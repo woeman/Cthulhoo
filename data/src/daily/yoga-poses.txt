@@ -9,7 +9,7 @@ rules: Any yoga posture (asana), by its English or Sanskrit name.
 1 Tree Pose | Tree | Vrksasana | Vrikshasana
 1 Warrior | Warrior Pose | Warrior One | Warrior I | Warrior 1 | Warrior Two | Warrior II | Warrior 2 | Warrior Three | Warrior III | Warrior 3 | Virabhadrasana | Virabhadrasana I | Virabhadrasana II | Virabhadrasana III
 1 Lotus | Lotus Pose | Padmasana | Full lotus | Half lotus | Ardha Padmasana
-1 Cobra | Cobra Pose | Bhujangasana
+1 Cobra | Cobra Pose | Bhujangasana | Baby Cobra
 1 Corpse Pose | Corpse | Savasana | Shavasana
 2 Mountain Pose | Mountain | Tadasana | Samasthiti
 2 Upward Dog | Upward-Facing Dog | Upward Facing Dog | Up Dog | Urdhva Mukha Svanasana
@@ -18,7 +18,7 @@ rules: Any yoga posture (asana), by its English or Sanskrit name.
 2 Bridge Pose | Bridge | Setu Bandhasana | Setu Bandha Sarvangasana
 2 Triangle Pose | Triangle | Trikonasana | Utthita Trikonasana | Extended Triangle
 2 Chair Pose | Chair | Utkatasana | Fierce pose | Awkward pose
-2 Pigeon Pose | Pigeon | Kapotasana | Eka Pada Rajakapotasana | Half pigeon | Sleeping pigeon
+2 Pigeon Pose | Pigeon | Kapotasana | Eka Pada Rajakapotasana | Half pigeon | Sleeping pigeon | Swan | Swan Pose | Sleeping Swan
 2 Boat Pose | Boat | Navasana | Paripurna Navasana
 2 Crow Pose | Crow | Bakasana | Crane | Kakasana
 2 Headstand | Sirsasana | Shirshasana | Salamba Sirsasana | Tripod headstand
@@ -31,15 +31,15 @@ rules: Any yoga posture (asana), by its English or Sanskrit name.
 2 Happy Baby | Happy Baby Pose | Ananda Balasana
 2 Eagle Pose | Eagle | Garudasana
 2 Half Moon | Half Moon Pose | Ardha Chandrasana
-2 Forward Fold | Forward Bend | Standing Forward Bend | Uttanasana
-2 Seated Forward Bend | Seated Forward Fold | Paschimottanasana
+2 Forward Fold | Forward Bend | Standing Forward Bend | Uttanasana | Ragdoll
+2 Seated Forward Bend | Seated Forward Fold | Paschimottanasana | Caterpillar | Caterpillar Pose
 2 Easy Pose | Cross-Legged | Sukhasana | Easy seat
 2 Lizard Pose | Lizard | Utthan Pristhasana
 2 Sphinx Pose | Sphinx | Salamba Bhujangasana
 2 Dancer Pose | Dancer | Lord of the Dance | Natarajasana
 2 Butterfly | Bound Angle | Bound Angle Pose | Cobbler's Pose | Baddha Konasana
 2 Locust | Locust Pose | Salabhasana | Shalabhasana
-2 Garland Pose | Garland | Yogi Squat | Malasana
+2 Garland Pose | Garland | Yogi Squat | Malasana | Squat | Yoga squat
 2 Side Plank | Vasisthasana
 3 Hero Pose | Hero | Virasana
 3 Reclining Hero | Supta Virasana
@@ -79,7 +79,7 @@ rules: Any yoga posture (asana), by its English or Sanskrit name.
 3 Monkey Pose | Splits | Hanumanasana
 3 Lion Pose | Lion | Simhasana
 3 Tortoise | Tortoise Pose | Kurmasana
-3 Fire Log | Double Pigeon | Agnistambhasana
+3 Fire Log | Double Pigeon | Agnistambhasana | Square Pose | Fire Log Pose | Ankle to Knee
 3 Noose | Pasasana
 3 Upward Plank | Reverse Plank | Purvottanasana
 3 Extended Hand-to-Big-Toe | Hand to Big Toe | Utthita Hasta Padangusthasana
@@ -102,4 +102,7 @@ rules: Any yoga posture (asana), by its English or Sanskrit name.
 6 Yoganidrasana | Yogic Sleep Pose :: Both feet are tucked behind the head while lying on the back. Its name means the pose of yogic sleep.
 x Yoga | Asana | Pose | Stretch | Namaste | Om | Pilates | Hot yoga | Bikram | Vinyasa | Hatha | Ashtanga | Pranayama :: A style or a word, not a pose. Which pose?
 # Widened 29 Nov 2026
-4+ Parivrtta Parsvakonasana / Revolved Side Angle | Ardha Uttanasana / Halfway lift | Urdhva Hastasana / Upward Salute | Eka Pada Koundinyasana | Bhujapidasana | Uttana Padasana | Jathara Parivartanasana | Ardha Chandra Chapasana / Sugarcane pose | Anahatasana | Salamba Kapotasana | Tolasana / Scale pose | Lolasana | Chandra Namaskar / Moon salutation | Tabletop / Table pose | Bird dog | Knees to chest / Apanasana | Wind-relieving pose / Pavanamuktasana | Revolved Head-to-Knee | Visvamitrasana | Koundinyasana | Bhairavasana | Durvasasana | Kala Bhairavasana | Padangusthasana / Big toe pose | Padahastasana / Hand under foot | Exalted Warrior
+4+ Parivrtta Parsvakonasana / Revolved Side Angle | Ardha Uttanasana / Halfway lift | Urdhva Hastasana / Upward Salute | Eka Pada Koundinyasana | Bhujapidasana | Uttana Padasana | Jathara Parivartanasana | Ardha Chandra Chapasana / Sugarcane pose | Anahatasana / Melting Heart / Melting Heart Pose | Salamba Kapotasana | Tolasana / Scale pose | Lolasana | Chandra Namaskar / Moon salutation | Tabletop / Table pose | Bird dog | Knees to chest / Apanasana | Wind-relieving pose / Pavanamuktasana | Revolved Head-to-Knee | Visvamitrasana | Koundinyasana | Bhairavasana | Durvasasana | Kala Bhairavasana | Padangusthasana / Big toe pose | Padahastasana / Hand under foot | Exalted Warrior
+# Widened 4 Dec 2026 (N36)
+4+ Fallen Angel / Devaduuta Panna Asana | Flying Crow | Bharadvaja's Twist / Bharadvajasana | Revolved Half Moon / Parivrtta Ardha Chandrasana | Standing Bow / Standing Bow Pulling / Dandayamana Dhanurasana | Standing Head to Knee / Dandayamana Janushirasana | Fixed Firm / Supta Vajrasana | Half Tortoise / Ardha Kurmasana | Separate Leg Stretching | Separate Leg Head to Knee | Wide-Legged Seated Forward Bend / Upavistha Konasana | Heron Pose / Krounchasana | Shoelace / Shoelace Pose | Dragon / Dragon Pose | Saddle / Saddle Pose | Bananasana / Banana Pose | Snail / Snail Pose | Deer / Deer Pose | Seal / Seal Pose | Toe Squat | Dragonfly / Dragonfly Pose | Twisted Roots | Windshield Wipers | Dead Bug | Grasshopper / Grasshopper Pose / Parsva Bhuja Dandasana | Elephant's Trunk / Eka Hasta Bhujasana | King Cobra / Raja Bhujangasana | Half Frog / Ardha Bhekasana | Reverse Tabletop / Reverse Table / Ardha Purvottanasana | Crab Pose / Crab | Two-Legged Inverted Staff / Dwi Pada Viparita Dandasana | One-Legged Wheel / Eka Pada Urdhva Dhanurasana | Star Pose / Utthita Tadasana / Star | Horse Stance / Horse Pose | Skandasana / Side Lunge | Revolved Pyramid / Parivrtta Parsvottanasana | Revolved Lunge / Twisted Lunge | Airplane / Airplane Pose / Dekasana | Superman / Superman Pose | Half Boat / Ardha Navasana | Rock the Baby / Cradle Pose / Hindolasana | Sleeping Tortoise / Supta Kurmasana | Foot Behind the Head / Eka Pada Sirsasana | Dolphin Plank | Knees, Chest and Chin / Knees Chest Chin / Eight-Limbed Pose / Ashtanga Namaskara | Seated Side Bend
+x Mudra | Bandha | Mantra | Kundalini | Yin yoga | Aerial yoga | Goat yoga :: Part of yoga, but not a pose. The deep wants a posture.

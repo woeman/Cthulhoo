@@ -6,7 +6,7 @@ Rules: Any television series made in Australia, from any era or genre, by its ti
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (384 answers)
+## Accepted now (517 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -363,7 +363,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rage
 - Video Hits
 
-### Tier 4: obscure (39)
+### Tier 4: obscure (172)
 
 - Mr Squiggle
 - The Ferals
@@ -404,14 +404,149 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Twelve
 - Population 11
 - Territory
+- Sea Patrol
+- The Secret Daughter
+- Wanted
+- Tangle
+- Satisfaction
+- Blue Murder
+- Killing Time
+- Fat Tony & Co
+- Informer 3838
+- Molly
+- Paper Giants — Paper Giants: The Birth of Cleo
+- Howzat! Kerry Packer's War — Howzat
+- Carlotta
+- Hawke
+- Peter Allen: Not the Boy Next Door
+- INXS: Never Tear Us Apart
+- House of Hancock
+- Power Games: The Packer-Murdoch Story — Power Games
+- Catching Milat
+- Brock
+- Bikie Wars: Brothers in Arms — Bikie Wars
+- The Principal
+- Hiding
+- The Secret River
+- The Slap
+- Barracuda
+- Rush
+- Wildside
+- Big Sky
+- Something in the Air
+- Head Start
+- Last Man Standing
+- Marshall Law
+- The Cooks
+- headLand
+- Out of the Blue
+- Pacific Drive
+- Echo Point
+- Breakers
+- Paradise Beach
+- Chances
+- Wild Boys
+- Acropolis Now
+- All Together Now
+- The Games
+- Stupid Stupid Man
+- Laid
+- Here Come the Habibs
+- Swift and Shift Couriers
+- Big Bite
+- Comedy Inc
+- Totally Full Frontal
+- The Wedge
+- John Safran vs God
+- The Katering Show
+- Superwog
+- Bogan Hunters
+- Aftertaste
+- Wellmania
+- The Other Guy
+- Kick
+- Little J & Big Cuz
+- Erky Perky
+- Dogstar
+- Prank Patrol
+- Toybox
+- Hi-5 House
+- The Wayne Manifesto
+- Holly's Heroes
+- Thunderstone
+- Crash Zone
+- Sky Trackers
+- The Lost Islands
+- Barrier Reef
+- Woobinda
+- Boney
+- Ryan
+- Homicide
+- Bellbird
+- The Box
+- Certain Women
+- Young Ramsay
+- Skyways
+- Bellamy
+- Landline
+- Catalyst
+- Compass
+- Stateline
+- 7.30 — The 7.30 Report
+- Lateline
+- The Drum
+- Dateline
+- Insight
+- The Feed
+- Today Tonight
+- Hinch
+- Sunday Night
+- The Morning Show
+- Studio 10
+- Kerri-Anne
+- Good Morning Australia
+- Burgo's Catch Phrase — Catch Phrase
+- Temptation
+- Perfect Match
+- Blind Date
+- It's a Knockout
+- Man O Man
+- New Faces
+- Australia's Funniest Home Videos — AFHV | Funniest Home Videos
+- The Apprentice Australia — Celebrity Apprentice Australia
+- Australia's Next Top Model
+- So You Think You Can Dance Australia — So You Think You Can Dance | SYTYCD
+- Popstars
+- Sounds — Sounds Unlimited
+- Bandstand
+- The Mavis Bramston Show
+- Postcards
+- The Living Room
+- Random Breath Testing — RBT
+- The Force: Behind the Line — The Force
+- Talking Footy
+- AFL 360
+- NRL 360
+- Bound for Glory
+- First Australians
+- Long Way to the Top
+- Love on the Spectrum
+- Kitchen Cabinet
+- Restoration Australia
+- Grand Designs Australia
+- The Weekly with Charlie Pickering — The Weekly
+- Question Everything
+- The Panel
 
 ### Tier 6: rare jackpots (1)
 
 - The Magic Boomerang
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - TV | TV show | Channel 9 | Channel Nine | Channel 7 | Channel Seven | ABC | SBS | Network Ten | Foxtel | Stan — "A channel, not a show. Which show?"
 - Doctor Who | Coronation Street | EastEnders | Friends | The Simpsons | Shortland Street | Outrageous Fortune — "A good show, but not made in Australia."
+- The Castle | Crocodile Dundee | Muriel's Wedding | Mad Max | Priscilla, Queen of the Desert | Strictly Ballroom — "An Australian film, not a TV show."
+- Priscilla | Red Dog | The Sapphires | Ten Canoes — "An Australian film, not a TV show."

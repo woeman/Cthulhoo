@@ -6,7 +6,7 @@ Rules: Any square from the London, US or Australian board, including corners, st
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (94 answers)
+## Accepted now (254 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -112,12 +112,177 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bank Error in Your Favour — Bank error
 - Get Out of Jail Free — Get out of jail | Get out of jail free card
 
+### Tier 4: obscure (160)
+
+- Rue de la Paix
+- Avenue des Champs-Élysées — Champs-Élysées
+- Boulevard de Belleville
+- Rue Lecourbe
+- Rue de Vaugirard
+- Rue de Courcelles
+- Avenue de la République
+- Boulevard de la Villette
+- Avenue de Neuilly
+- Rue de Paradis
+- Avenue Mozart
+- Boulevard Saint-Michel
+- Place Pigalle
+- Avenue Matignon
+- Boulevard Malesherbes
+- Avenue Henri-Martin
+- Faubourg Saint-Honoré
+- Place de la Bourse
+- Rue La Fayette
+- Avenue de Breteuil
+- Avenue Foch
+- Boulevard des Capucines
+- Gare Montparnasse
+- Gare de Lyon
+- Gare du Nord
+- Gare Saint-Lazare
+- Badstraße
+- Turmstraße
+- Chausseestraße
+- Elisenstraße
+- Poststraße
+- Seestraße
+- Hafenstraße
+- Neue Straße
+- Münchner Straße — Münchener Straße
+- Wiener Straße
+- Berliner Straße
+- Theaterstraße
+- Museumstraße
+- Opernplatz
+- Lessingstraße
+- Schillerstraße
+- Goethestraße
+- Rathausplatz
+- Hauptstraße
+- Bahnhofstraße
+- Parkstraße
+- Schlossallee
+- Südbahnhof
+- Westbahnhof
+- Nordbahnhof
+- Hauptbahnhof
+- Elektrizitätswerk
+- Wasserwerk
+- Dorpsstraat
+- Brink
+- Steenstraat
+- Ketelstraat
+- Velperplein
+- Barteljorisstraat
+- Zijlweg
+- Houtstraat
+- Neude
+- Biltstraat
+- Vreeburg
+- A-Kerkhof
+- Groote Markt
+- Heerestraat
+- Spui
+- Plein
+- Lange Poten
+- Hofplein
+- Blaak
+- Coolsingel
+- Leidschestraat — Leidsestraat
+- Kalverstraat
+- Vicolo Corto
+- Vicolo Stretto
+- Bastioni Gran Sasso
+- Viale Monterosa
+- Viale Vesuvio
+- Via Accademia
+- Corso Ateneo
+- Piazza Università
+- Via Verdi
+- Corso Raffaello
+- Piazza Dante
+- Via Marco Polo
+- Corso Magellano
+- Largo Colombo
+- Viale Costantino
+- Viale Traiano
+- Piazza Giulio Cesare
+- Via Roma
+- Corso Impero
+- Largo Augusto
+- Viale dei Giardini
+- Parco della Vittoria
+- Stazione Nord
+- Stazione Sud
+- Stazione Est
+- Stazione Ovest
+- Società Elettrica
+- Società Acqua Potabile
+- Ronda de Valencia
+- Plaza Lavapiés
+- Glorieta Cuatro Caminos
+- Avenida Reina Victoria
+- Calle Bravo Murillo
+- Glorieta de Bilbao
+- Calle Alberto Aguilera
+- Calle Fuencarral
+- Avenida Felipe II
+- Calle Velázquez
+- Calle Serrano
+- Avenida de América
+- Calle María de Molina
+- Calle Cea Bermúdez
+- Avenida de los Reyes Católicos
+- Calle Bailén
+- Plaza de España
+- Puerta del Sol
+- Calle Alcalá
+- Gran Vía
+- Paseo de la Castellana
+- Paseo del Prado
+- Estación de Goya
+- Estación de las Delicias
+- Estación del Mediodía
+- Estación del Norte
+- Go Back Three Spaces
+- Advance to Mayfair
+- Advance to Trafalgar Square
+- Advance to Pall Mall
+- Advance to Boardwalk
+- Advance to Illinois Avenue
+- Advance to St Charles Place
+- Take a trip to Marylebone Station — Take a trip to Marylebone
+- Take a ride on the Reading
+- Speeding fine
+- Drunk in charge
+- Doctor's fee
+- School fees — Pay school fees
+- Street repairs
+- General repairs
+- Beauty contest — Second prize in a beauty contest
+- It is your birthday — It's your birthday
+- Holiday fund matures
+- You inherit £100 — Inherit 100
+- Annuity matures
+- Building loan matures
+- Income tax refund
+- Sale of stock
+- Life insurance matures
+- Grand Opera Night — Grand Opera Opening
+- Hospital fees
+- Bank pays you dividend
+- Crossword competition
+- Chairman of the board
+- Poor tax
+
 ### Tier 6: rare jackpots (1)
 
 - Marvin Gardens — Marven Gardens | Marvins Gardens
 
-## Refused on purpose (1)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Monopoly | Board | Property | House | Hotel | Street | Square | Money | Dice | Car | Top hat | Boot | Thimble | Iron | Dog | Battleship | Wheelbarrow — "Part of the game, but which square on the board?"
+- Scottie dog | Scottie | Rubber duck | Penguin | Racecar | Horse and rider | Cannon | Money bag — "A token, not a square. Which square did it land on?"
+- Banker — "The banker keeps the money but has no square of its own."

@@ -6,7 +6,7 @@ Rules: Any feature film based on Marvel Comics, from the MCU, the X-Men and Spid
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (105 answers)
+## Accepted now (160 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -47,7 +47,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eternals
 - Spider-Man: Homecoming — Homecoming
 - Spider-Man: Far From Home — Far From Home
-- Spider-Man: No Way Home — No Way Home
+- Spider-Man: No Way Home — No Way Home | NWH
 - Spider-Man: Into the Spider-Verse — Into the Spider-Verse | Spider-Verse
 - Spider-Man: Across the Spider-Verse — Across the Spider-Verse
 - Spider-Man 2
@@ -65,12 +65,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - X-Men: The Last Stand — The Last Stand | X3 | X-Men 3
 - X-Men: First Class — First Class
 - X-Men: Days of Future Past — Days of Future Past
-- X-Men: Apocalypse
+- X-Men: Apocalypse — Apocalypse
 - Dark Phoenix — X-Men: Dark Phoenix
 - X-Men Origins: Wolverine — Wolverine | X-Men Origins | Wolverine Origins
 - Fantastic Four
 - Fantastic Four: Rise of the Silver Surfer — Rise of the Silver Surfer | Fantastic Four 2
-- The Fantastic Four: First Steps — Fantastic 4 First Steps
+- The Fantastic Four: First Steps — Fantastic 4 First Steps | First Steps
 - Thunderbolts — The New Avengers
 - Blade
 - Blade II
@@ -88,8 +88,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Big Hero 6
 - Spider-Man: Beyond the Spider-Verse — Beyond the Spider-Verse
 - Spider-Man: Brand New Day
-- Avengers: Doomsday
-- Avengers: Secret Wars
+- Avengers: Doomsday — Avengers 5
+- Avengers: Secret Wars — Avengers 6 | Secret Wars
 
 ### Tier 3: known to fans (18)
 
@@ -112,27 +112,83 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spider-Man: The Dragon's Challenge
 - Captain America II: Death Too Soon
 
-### Tier 4: obscure (10)
+### Tier 4: obscure (65)
 
 - Werewolf by Night
 - The Guardians of the Galaxy Holiday Special
 - Ultimate Avengers
 - Planet Hulk
-- Hulk Versus
+- Hulk Versus — Hulk Vs | Hulk vs Wolverine | Hulk vs Thor
 - Iron Man: Rise of Technovore
 - Next Avengers
 - The Invincible Iron Man
 - Doctor Strange: The Sorcerer Supreme
 - Thor: Tales of Asgard
+- Avengers Confidential: Black Widow & Punisher — Avengers Confidential
+- Marvel Rising: Secret Warriors — Marvel Rising
+- Hulk: Where Monsters Dwell
+- Iron Man & Hulk: Heroes United
+- Iron Man & Captain America: Heroes United
+- Ultimate Avengers 2
+- Lego Marvel Super Heroes: Maximum Overload
+- Lego Marvel Avengers: Climate Conundrum
+- Lego Marvel Avengers: Code Red
+- Lego Marvel Super Heroes: Black Panther
+- Spider-Man 1977 — The Amazing Spider-Man 1977
+- The Incredible Hulk 1977
+- Captain America 1979
+- The Consultant
+- A Funny Thing Happened on the Way to Thor's Hammer
+- Item 47
+- Agent Carter One-Shot
+- All Hail the King
+- Team Thor
+- I Am Groot
+- Kick-Ass
+- Kick-Ass 2
+- Kingsman: The Secret Service — Kingsman
+- Kingsman: The Golden Circle
+- Men in Black
+- Men in Black II
+- Men in Black 3
+- Men in Black: International
+- 3 Dev Adam — Three Giant Men
+- WandaVision
+- Loki
+- Hawkeye
+- Moon Knight
+- Ms. Marvel
+- She-Hulk — She-Hulk: Attorney at Law
+- Secret Invasion
+- Echo
+- Agatha All Along
+- Ironheart
+- The Falcon and the Winter Soldier
+- What If...?
+- Daredevil: Born Again
+- X-Men '97
+- Agents of S.H.I.E.L.D.
+- Agent Carter
+- Jessica Jones
+- Luke Cage
+- Iron Fist
+- The Defenders
+- Runaways
+- Cloak & Dagger
+- Legion
+- The Gifted
+- Inhumans
+- Helstrom
 
 ### Tier 6: rare jackpots (2)
 
 - Howard the Duck
 - Captain America 1944 — Captain America serial
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Marvel | MCU | Marvel film | Superhero film | Superhero movie | Disney | Stan Lee | Comic | Superhero — "Which film? The deep wants a title."
 - Batman | The Dark Knight | Superman | Man of Steel | Wonder Woman | Aquaman | Joker | Justice League | Shazam | The Flash | Suicide Squad | Watchmen | The Boys — "Not Marvel: that one is DC's, or someone else's."
+- Black Adam | Blue Beetle | Green Lantern | Birds of Prey | Constantine | Catwoman | Supergirl | Batman v Superman | Hellboy | Spawn | The Mask | Teenage Mutant Ninja Turtles | Invincible | The Incredibles | Megamind | Unbreakable | Hancock | Chronicle | Sky High | Mystery Men — "Not Marvel: that one is DC's, or someone else's."

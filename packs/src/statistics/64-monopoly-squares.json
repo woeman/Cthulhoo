@@ -746,6 +746,1473 @@
      "line": "Either of the two utilities. Fair enough."
     }
    ]
+  },
+  {
+   "answer": "Rue de la Paix",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Avenue des Champs-Élysées",
+   "tier": 4,
+   "aliases": [
+    "Champs-Élysées"
+   ],
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Boulevard de Belleville",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Rue Lecourbe",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Rue de Vaugirard",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Rue de Courcelles",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Avenue de la République",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Boulevard de la Villette",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Avenue de Neuilly",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Rue de Paradis",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Avenue Mozart",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Boulevard Saint-Michel",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Place Pigalle",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Avenue Matignon",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Boulevard Malesherbes",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Avenue Henri-Martin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Faubourg Saint-Honoré",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Place de la Bourse",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Rue La Fayette",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Avenue de Breteuil",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Avenue Foch",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Boulevard des Capucines",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Gare Montparnasse",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Gare de Lyon",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Gare du Nord",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Gare Saint-Lazare",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the French board, not the London, US or Australian one. The deep allows it, in French."
+    }
+   ]
+  },
+  {
+   "answer": "Badstraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Turmstraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Chausseestraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Elisenstraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Poststraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Seestraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Hafenstraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Neue Straße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Münchner Straße",
+   "tier": 4,
+   "aliases": [
+    "Münchener Straße"
+   ],
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Wiener Straße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Berliner Straße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Theaterstraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Museumstraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Opernplatz",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Lessingstraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Schillerstraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Goethestraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Rathausplatz",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Hauptstraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Bahnhofstraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Parkstraße",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Schlossallee",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Südbahnhof",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Westbahnhof",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Nordbahnhof",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Hauptbahnhof",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Elektrizitätswerk",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Wasserwerk",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the German board, not the London, US or Australian one. The deep allows it, gründlich."
+    }
+   ]
+  },
+  {
+   "answer": "Dorpsstraat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Brink",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Steenstraat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ketelstraat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Velperplein",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Barteljorisstraat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Zijlweg",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Houtstraat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Neude",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Biltstraat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Vreeburg",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "A-Kerkhof",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Groote Markt",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Heerestraat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Spui",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Plein",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lange Poten",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hofplein",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Blaak",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Coolsingel",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Leidschestraat",
+   "tier": 4,
+   "aliases": [
+    "Leidsestraat"
+   ],
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kalverstraat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Dutch board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Vicolo Corto",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Vicolo Stretto",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bastioni Gran Sasso",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Viale Monterosa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Viale Vesuvio",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Via Accademia",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Corso Ateneo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Piazza Università",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Via Verdi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Corso Raffaello",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Piazza Dante",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Via Marco Polo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Corso Magellano",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Largo Colombo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Viale Costantino",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Viale Traiano",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Piazza Giulio Cesare",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Via Roma",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Corso Impero",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Largo Augusto",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Viale dei Giardini",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Parco della Vittoria",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Stazione Nord",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Stazione Sud",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Stazione Est",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Stazione Ovest",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Società Elettrica",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Società Acqua Potabile",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Italian board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ronda de Valencia",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Plaza Lavapiés",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Glorieta Cuatro Caminos",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Avenida Reina Victoria",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Calle Bravo Murillo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Glorieta de Bilbao",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Calle Alberto Aguilera",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Calle Fuencarral",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Avenida Felipe II",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Calle Velázquez",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Calle Serrano",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Avenida de América",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Calle María de Molina",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Calle Cea Bermúdez",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Avenida de los Reyes Católicos",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Calle Bailén",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Plaza de España",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Puerta del Sol",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Calle Alcalá",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Gran Vía",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Paseo de la Castellana",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Paseo del Prado",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Estación de Goya",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Estación de las Delicias",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Estación del Mediodía",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Estación del Norte",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A square from the Spanish board, not the London, US or Australian one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Go Back Three Spaces",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Advance to Mayfair",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Advance to Trafalgar Square",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Advance to Pall Mall",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Advance to Boardwalk",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Advance to Illinois Avenue",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Advance to St Charles Place",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Take a trip to Marylebone Station",
+   "tier": 4,
+   "aliases": [
+    "Take a trip to Marylebone"
+   ],
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Take a ride on the Reading",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Speeding fine",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Drunk in charge",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Doctor's fee",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "School fees",
+   "tier": 4,
+   "aliases": [
+    "Pay school fees"
+   ],
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Street repairs",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "General repairs",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Beauty contest",
+   "tier": 4,
+   "aliases": [
+    "Second prize in a beauty contest"
+   ],
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "It is your birthday",
+   "tier": 4,
+   "aliases": [
+    "It's your birthday"
+   ],
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Holiday fund matures",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "You inherit £100",
+   "tier": 4,
+   "aliases": [
+    "Inherit 100"
+   ],
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Annuity matures",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Building loan matures",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Income tax refund",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Sale of stock",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Life insurance matures",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Grand Opera Night",
+   "tier": 4,
+   "aliases": [
+    "Grand Opera Opening"
+   ],
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Hospital fees",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Bank pays you dividend",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Crossword competition",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Chairman of the board",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Poor tax",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card, not a square. The deep lets it pass."
+    }
+   ]
   }
  ],
  "traps": [
@@ -770,6 +2237,23 @@
     "Wheelbarrow"
    ],
    "reason": "Part of the game, but which square on the board?"
+  },
+  {
+   "answer": "Scottie dog",
+   "aliases": [
+    "Scottie",
+    "Rubber duck",
+    "Penguin",
+    "Racecar",
+    "Horse and rider",
+    "Cannon",
+    "Money bag"
+   ],
+   "reason": "A token, not a square. Which square did it land on?"
+  },
+  {
+   "answer": "Banker",
+   "reason": "The banker keeps the money but has no square of its own."
   }
  ],
  "section": "Probability"

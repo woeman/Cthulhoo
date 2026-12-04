@@ -6,7 +6,7 @@ Rules: Any real robbery, heist or theft famous enough to have a name, by its nam
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (192 answers)
+## Accepted now (233 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -49,7 +49,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jesse James — James-Younger Gang | James Gang | Northfield | Northfield Raid | Gads Hill | Frank James | Younger brothers
 - Butch Cassidy — Sundance Kid | Wild Bunch | Hole-in-the-Wall Gang | Butch and Sundance | Butch Cassidy and the Sundance Kid
 - Bonnie and Clyde — Barrow Gang | Clyde Barrow | Bonnie Parker
-- John Dillinger — Dillinger | Dillinger Gang | Baby Face Nelson | Dillinger bank robberies
+- John Dillinger — Dillinger | Dillinger Gang | Baby Face Nelson | Dillinger bank robberies | Public Enemies
 - Willie Sutton — Sutton | Slick Willie
 - Patty Hearst — Hearst | SLA | Symbionese Liberation Army | Hibernia Bank
 - Ocean's Eleven — Danny Ocean
@@ -209,6 +209,50 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brian Robinson
 - Tiger kidnapping
 - Tiger robbery
+
+### Tier 4: obscure (41)
+
+- Skeleton Caper — Montreal Museum of Fine Arts heist
+- Great Pearl Robbery — Great Pearl Robbery of 1913
+- Berlin Volksbank tunnel — Steglitz tunnel heist | Berlin tunnel heist | Berlin bank tunnel | Volksbank tunnel
+- Blue Diamond Affair — Saudi jewel affair | Kriangkrai Techamong
+- Garde-Meuble robbery — Garde-Meuble heist | Garde-Meuble | French Crown Jewels theft
+- Mexico Anthropology Museum heist — National Museum of Anthropology heist
+- Västberga helicopter robbery — Stockholm helicopter heist
+- NOKAS robbery — NOKAS | Stavanger robbery
+- Manching gold theft — Manching
+- Security Express robbery — Security Express
+- Eastcastle Street robbery — Eastcastle Street
+- Rubel Ice robbery — Rubel Ice | Rubel Ice heist
+- Bling Ring
+- Pappygate — Bourbon heist
+- Great Canadian Maple Syrup Heist — Maple syrup heist
+- Pearson airport gold heist — Toronto gold heist | Pearson gold heist
+- Captain Starlight — Harry Readford
+- British Bank of the Middle East robbery — Beirut bank robbery
+- Dog Day Afternoon — John Wojtowicz
+- Transylvania University book heist — American Animals
+- The Thomas Crown Affair
+- Inside Man
+- Reservoir Dogs
+- Baby Driver
+- The Town
+- Hell or High Water
+- Logan Lucky
+- Now You See Me
+- Lupin
+- Fast Five
+- Rififi
+- Snatch
+- Den of Thieves
+- Hustle
+- Ocean's 8 — Ocean's Eight
+- Ocean's Twelve
+- Ocean's Thirteen
+- Inception
+- Die Hard
+- The Score
+- Sneakers
 
 ### Tier 6: rare jackpots (1)
 

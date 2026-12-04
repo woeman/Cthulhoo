@@ -6,7 +6,7 @@ Rules: Any lizard, wild or kept as a pet, by its common name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (207 answers)
+## Accepted now (321 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,9 +14,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Gecko — Geckos | Leopard gecko | House gecko | Geko | Gekko | Asian house gecko | Common house gecko | Fat-tailed gecko | African fat-tailed gecko | Gargoyle gecko | Giant day gecko
 - Komodo dragon — Komodo | Komodo monitor | Comodo dragon
-- Iguana — Green iguana | Iguanas | Iguna | Common iguana | Rhinoceros iguana | Desert iguana | Spiny-tailed iguana | Fiji iguana | Rock iguana
+- Iguana — Green iguana | Iguanas | Iguna | Common iguana | Rhinoceros iguana | Desert iguana | Spiny-tailed iguana | Fiji iguana | Rock iguana | Mexican spiny-tailed iguana
 - Chameleon — Chameleons | Chamelion | Chamaeleon | Cameleon | Chamelon
-- Goanna — Monitor lizard | Monitor | Lace monitor | Perentie | Gohanna | Lace goanna | Tree goanna | Perentie goanna | Black-headed monitor | Ackie | Ackie monitor | Spiny-tailed monitor | Mertens' water monitor | Emerald tree monitor | Crocodile monitor
+- Goanna — Monitor lizard | Monitor | Lace monitor | Perentie | Gohanna | Lace goanna | Tree goanna | Perentie goanna | Black-headed monitor | Ackie | Ackie monitor | Spiny-tailed monitor | Mertens' water monitor | Emerald tree monitor | Crocodile monitor | Varanus | Varanid | Spencer's goanna | Spencer's monitor
 - Bearded dragon — Beardie | Bearded dragons | Beardy | Central bearded dragon | Eastern bearded dragon
 - Blue-tongue lizard — Blue tongue | Bluey | Blue-tongued skink | Blue tongue skink | Blue-tongued lizard | Eastern blue-tongue | Northern blue-tongue | Blotched blue-tongue
 
@@ -49,7 +49,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 3: known to fans (175)
 
-- Knob-tailed gecko — Knob-tail gecko
+- Knob-tailed gecko — Knob-tail gecko | Prickly knob-tailed gecko | Smooth knob-tailed gecko | Centralian knob-tailed gecko
 - Velvet gecko
 - Collared lizard — Eastern collared lizard
 - Fence lizard — Western fence lizard | Eastern fence lizard
@@ -179,7 +179,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cat gecko
 - Bent-toed gecko
 - Mediterranean house gecko — Turkish gecko
-- Moorish gecko — Wall gecko | Crocodile gecko
+- Moorish gecko — Wall gecko | Crocodile gecko | Tarentola
 - Tropical house gecko
 - Golden gecko
 - Giant leaf-tailed gecko
@@ -203,13 +203,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fiji crested iguana
 - Black spiny-tailed iguana — Ctenosaur | Ctenosaura
 - Spiny lizard — Spiny lizards
-- Desert spiny lizard — Sceloporus
+- Desert spiny lizard — Sceloporus | Blue spiny lizard
 - Side-blotched lizard
 - Earless lizard
 - Zebra-tailed lizard
-- Leopard lizard
+- Leopard lizard — Long-nosed leopard lizard
 - Flat lizard — Augrabies flat lizard
-- Lava lizard
+- Lava lizard — Galapagos lava lizard
 - Tree runner
 - Tree iguana — Liolaemus
 - Red-sided curly-tailed lizard — Curly-tailed lizard
@@ -225,13 +225,132 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Knob-scaled lizard
 - Xenosaur
 
+### Tier 4: obscure (114)
+
+- Gilbert's dragon — Ta-ta lizard
+- Pebble dragon
+- Mallee dragon
+- Delicate skink — Plague skink
+- Grass skink
+- Garden sun skink
+- Southern rainbow skink
+- Eastern three-lined skink
+- Burrowing skink
+- Desert skink
+- Crevice skink
+- Ctenotus
+- Lerista
+- Chameleon gecko
+- Beaded gecko
+- Golden-tailed gecko
+- Marbled velvet gecko
+- Otago skink
+- Grand skink
+- Duvaucel's gecko
+- Forest gecko
+- Moko skink
+- Chahoua
+- Gold dust day gecko
+- Bibron's gecko
+- Texas banded gecko
+- Texas spiny lizard
+- Crevice spiny lizard
+- Sagebrush lizard
+- Tree lizard — Ornate tree lizard
+- Granite night lizard
+- Greater earless lizard
+- Lesser earless lizard
+- Regal horned lizard
+- Coast horned lizard
+- Short-horned lizard
+- Desert horned lizard
+- California legless lizard
+- Six-lined racerunner
+- New Mexico whiptail
+- Desert grassland whiptail
+- Eastern glass lizard
+- Cuban rock iguana — Cuban iguana
+- Anegada iguana
+- Jamaican iguana
+- Pink iguana — Galapagos pink iguana
+- Crested anole
+- Bark anole
+- Jamaican giant anole
+- Casque-headed lizard
+- Jaragua dwarf gecko — Dwarf gecko
+- Turnip-tailed gecko
+- Yellow-headed gecko
+- Giant ameiva
+- Starred agama
+- Painted agama
+- Rock agama
+- Steppe agama
+- Caucasian agama
+- Schneider's skink — Berber skink
+- Ornate monitor
+- Sudan plated lizard — Rough-scaled plated lizard
+- Oustalet's chameleon — Malagasy giant chameleon
+- Labord's chameleon
+- Nano-chameleon — Brookesia nana | Brookesia micra
+- Senegal chameleon
+- Fischer's chameleon
+- Graceful chameleon
+- Mediterranean chameleon — Common chameleon | European chameleon
+- Namaqua chameleon
+- Cape dwarf chameleon — Dwarf chameleon
+- Spectral pygmy chameleon
+- Henkel's leaf-tailed gecko
+- Ocelot gecko
+- Madagascar plated lizard — Zonosaurus
+- Madagascan collared iguana — Oplurus
+- Fan-throated lizard
+- Kangaroo lizard
+- Hump-nosed lizard
+- Green forest lizard
+- Indian chameleon
+- Japanese grass lizard — Long-tailed grass lizard
+- Japanese gecko
+- Common sun skink — Many-lined sun skink
+- Black roughneck monitor
+- Spiny-footed lizard
+- Iberian wall lizard
+- Erhard's wall lizard
+- Dalmatian wall lizard
+- Aeolian wall lizard
+- Tyrrhenian wall lizard
+- Balkan wall lizard
+- Bedriaga's rock lizard
+- Pyrenean rock lizard
+- Caucasian rock lizard
+- Snake-eyed lizard
+- Leaf-toed gecko — European leaf-toed gecko
+- Kotschy's gecko
+- La Gomera giant lizard
+- La Palma giant lizard
+- Megalania
+- Mosasaurus — Mosasaur
+- Worm lizard — Amphisbaenian | Amphisbaena
+- Mole lizard — Ajolote
+- Rango
+- Pascal
+- Gex
+- Geico gecko
+- Charmander
+- Treecko
+- Salandit
+- Helioptile
+- Heliolisk
+- Godzilla — Gojira
+
 ### Tier 6: rare jackpots (1)
 
 - Grand Cayman blue iguana — Blue iguana
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Lizard | Lizards | Reptile | Reptiles | Dragon | Dinosaur — "Which lizard? The deep wants a name."
 - Crocodile | Alligator | Snake | Turtle | Tortoise | Newt | Salamander | Axolotl — "A reptile or amphibian, but not a lizard."
+- Gharial | Frog | Olm | Hellbender | Mudpuppy | Caecilian — "A reptile or amphibian, but not a lizard."
+- Velociraptor | T-Rex | Pterodactyl | Stegosaurus | Brachiosaurus | Triceratops — "A dinosaur or flying reptile, not a lizard."

@@ -12,7 +12,11 @@
     "Lightning bug",
     "Lightning bugs",
     "Firefly beetle",
-    "Lampyridae"
+    "Lampyridae",
+    "Photinus",
+    "Photuris",
+    "Synchronous fireflies",
+    "Lampyris"
    ],
    "tier": 1
   },
@@ -21,7 +25,9 @@
    "aliases": [
     "Glowworms",
     "NZ glowworm",
-    "Arachnocampa"
+    "Arachnocampa",
+    "Lampyris noctiluca",
+    "Common glow-worm"
    ],
    "tier": 1
   },
@@ -108,7 +114,15 @@
     "Honey fungus",
     "Jack-o'-lantern mushroom",
     "Bitter oyster",
-    "Mycena"
+    "Mycena",
+    "Mycena chlorophos",
+    "Green pepe",
+    "Omphalotus",
+    "Panellus",
+    "Armillaria",
+    "Fairy fire",
+    "Shining wood",
+    "Bleeding fairy helmet"
    ],
    "tier": 2
   },
@@ -193,6 +207,14 @@
   {
    "answer": "Cat's eyes",
    "tier": 2,
+   "aliases": [
+    "Road reflectors",
+    "Reflectors",
+    "Road studs",
+    "Raised pavement markers",
+    "Eyeshine",
+    "Tapetum lucidum"
+   ],
    "lenient": [
     {
      "line": "They only reflect light, but the deep is not here to argue."
@@ -344,7 +366,15 @@
     "Wisp",
     "Ghost lights",
     "Spook lights",
-    "Marfa lights"
+    "Marfa lights",
+    "Corpse candle",
+    "Corpse candles",
+    "Corpse lights",
+    "Feu follet",
+    "Irrlicht",
+    "Boitata",
+    "Chir Batti",
+    "Hinkypunk"
    ],
    "tier": 2
   },
@@ -355,7 +385,8 @@
     "Firefly squid",
     "Hawaiian bobtail squid",
     "Bobtail squid",
-    "Glowing squid"
+    "Glowing squid",
+    "Sparkling enope squid"
    ],
    "tier": 2
   },
@@ -402,7 +433,8 @@
     "Glowing shark",
     "Kitefin shark",
     "Swell shark",
-    "Velvet belly"
+    "Velvet belly",
+    "Ninja lanternshark"
    ],
    "tier": 3
   },
@@ -516,7 +548,14 @@
     "Glowing rocks",
     "Autunite",
     "Scheelite",
-    "Hackmanite"
+    "Hackmanite",
+    "Sodalite",
+    "Ruby",
+    "Rubies",
+    "Benitoite",
+    "Aragonite",
+    "Scapolite",
+    "Franklin minerals"
    ],
    "tier": 3
   },
@@ -1022,6 +1061,623 @@
   {
    "answer": "Ectoplasm",
    "tier": 3
+  },
+  {
+   "answer": "Glowing earthworm",
+   "tier": 4,
+   "aliases": [
+    "Luminous earthworm"
+   ]
+  },
+  {
+   "answer": "Glowing centipede",
+   "tier": 4,
+   "aliases": [
+    "Geophilus"
+   ]
+  },
+  {
+   "answer": "Fire beetle",
+   "tier": 4
+  },
+  {
+   "answer": "Clusterwink snail",
+   "tier": 4,
+   "aliases": [
+    "Clusterwink"
+   ]
+  },
+  {
+   "answer": "Pinecone fish",
+   "tier": 4
+  },
+  {
+   "answer": "Ponyfish",
+   "tier": 4
+  },
+  {
+   "answer": "Midshipman fish",
+   "tier": 4,
+   "aliases": [
+    "Plainfin midshipman"
+   ]
+  },
+  {
+   "answer": "Gulper eel",
+   "tier": 4,
+   "aliases": [
+    "Pelican eel"
+   ]
+  },
+  {
+   "answer": "Stauroteuthis",
+   "tier": 4,
+   "aliases": [
+    "Glowing octopus"
+   ]
+  },
+  {
+   "answer": "Glowing sea cucumber",
+   "tier": 4
+  },
+  {
+   "answer": "Copepods",
+   "tier": 4,
+   "aliases": [
+    "Copepod"
+   ]
+  },
+  {
+   "answer": "Deep-sea shrimp",
+   "tier": 4,
+   "aliases": [
+    "Glowing shrimp",
+    "Acanthephyra"
+   ]
+  },
+  {
+   "answer": "Tomopteris",
+   "tier": 4
+  },
+  {
+   "answer": "Green bomber worm",
+   "tier": 4,
+   "aliases": [
+    "Swima"
+   ]
+  },
+  {
+   "answer": "Helmet jellyfish",
+   "tier": 4,
+   "aliases": [
+    "Periphylla"
+   ]
+  },
+  {
+   "answer": "Black seadevil",
+   "tier": 4
+  },
+  {
+   "answer": "Sirius",
+   "tier": 4
+  },
+  {
+   "answer": "Polaris",
+   "tier": 4,
+   "aliases": [
+    "North Star"
+   ]
+  },
+  {
+   "answer": "Betelgeuse",
+   "tier": 4
+  },
+  {
+   "answer": "Quasar",
+   "tier": 4,
+   "aliases": [
+    "Quasars"
+   ]
+  },
+  {
+   "answer": "Pulsar",
+   "tier": 4,
+   "aliases": [
+    "Pulsars"
+   ]
+  },
+  {
+   "answer": "Supernova",
+   "tier": 4,
+   "aliases": [
+    "Supernovae"
+   ]
+  },
+  {
+   "answer": "Magnetar",
+   "tier": 4
+  },
+  {
+   "answer": "White dwarf",
+   "tier": 4
+  },
+  {
+   "answer": "Red giant",
+   "tier": 4
+  },
+  {
+   "answer": "Red sprites",
+   "tier": 4,
+   "aliases": [
+    "Sprites"
+   ]
+  },
+  {
+   "answer": "Blue jets",
+   "tier": 4
+  },
+  {
+   "answer": "Earthquake lights",
+   "tier": 4
+  },
+  {
+   "answer": "Matches",
+   "tier": 4,
+   "aliases": [
+    "Match"
+   ]
+  },
+  {
+   "answer": "Lighter",
+   "tier": 4,
+   "aliases": [
+    "Zippo"
+   ]
+  },
+  {
+   "answer": "Pilot light",
+   "tier": 4
+  },
+  {
+   "answer": "Charcoal",
+   "tier": 4
+  },
+  {
+   "answer": "Tiki torch",
+   "tier": 4
+  },
+  {
+   "answer": "Diya",
+   "tier": 4,
+   "aliases": [
+    "Diyas"
+   ]
+  },
+  {
+   "answer": "Paper lanterns",
+   "tier": 4,
+   "aliases": [
+    "Sky lanterns"
+   ]
+  },
+  {
+   "answer": "Hurricane lamp",
+   "tier": 4
+  },
+  {
+   "answer": "Gas mantle",
+   "tier": 4
+  },
+  {
+   "answer": "Promethium",
+   "tier": 4
+  },
+  {
+   "answer": "Polonium",
+   "tier": 4
+  },
+  {
+   "answer": "Actinium",
+   "tier": 4
+  },
+  {
+   "answer": "Curium",
+   "tier": 4
+  },
+  {
+   "answer": "Fluorescein",
+   "tier": 4
+  },
+  {
+   "answer": "Antifreeze",
+   "tier": 4
+  },
+  {
+   "answer": "Banknotes under UV",
+   "tier": 4
+  },
+  {
+   "answer": "Optical brighteners",
+   "tier": 4,
+   "aliases": [
+    "White shirts under UV"
+   ]
+  },
+  {
+   "answer": "Glow slime",
+   "tier": 4
+  },
+  {
+   "answer": "Glow putty",
+   "tier": 4
+  },
+  {
+   "answer": "Glow-in-the-dark pebbles",
+   "tier": 4,
+   "aliases": [
+    "Glow stones"
+   ]
+  },
+  {
+   "answer": "Glowing roads",
+   "tier": 4,
+   "aliases": [
+    "Glow-in-the-dark road markings"
+   ]
+  },
+  {
+   "answer": "Fishing lures",
+   "tier": 4,
+   "aliases": [
+    "Glow lure",
+    "Glow-in-the-dark lures"
+   ]
+  },
+  {
+   "answer": "Light-up shoes",
+   "tier": 4,
+   "aliases": [
+    "Light-up sneakers"
+   ]
+  },
+  {
+   "answer": "Backlit keyboard",
+   "tier": 4,
+   "aliases": [
+    "Keyboard backlight"
+   ]
+  },
+  {
+   "answer": "RGB lighting",
+   "tier": 4,
+   "aliases": [
+    "RGB"
+   ]
+  },
+  {
+   "answer": "Router lights",
+   "tier": 4,
+   "aliases": [
+    "Modem lights"
+   ]
+  },
+  {
+   "answer": "Smoke alarm light",
+   "tier": 4,
+   "aliases": [
+    "Smoke detector light",
+    "Smoke alarm",
+    "Smoke detector"
+   ]
+  },
+  {
+   "answer": "Charger light",
+   "tier": 4
+  },
+  {
+   "answer": "Alarm clock",
+   "tier": 4,
+   "aliases": [
+    "Clock radio"
+   ]
+  },
+  {
+   "answer": "Smartwatch",
+   "tier": 4
+  },
+  {
+   "answer": "Fibre optic lamp",
+   "tier": 4,
+   "aliases": [
+    "Fiber optic lamp",
+    "Fibre optics"
+   ]
+  },
+  {
+   "answer": "Headlights",
+   "tier": 4
+  },
+  {
+   "answer": "Tail lights",
+   "tier": 4,
+   "aliases": [
+    "Brake lights"
+   ]
+  },
+  {
+   "answer": "Traffic lights",
+   "tier": 4
+  },
+  {
+   "answer": "Street lights",
+   "tier": 4,
+   "aliases": [
+    "Streetlamp"
+   ]
+  },
+  {
+   "answer": "Vending machine",
+   "tier": 4
+  },
+  {
+   "answer": "Bike lights",
+   "tier": 4
+  },
+  {
+   "answer": "Glow bowling",
+   "tier": 4,
+   "aliases": [
+    "Cosmic bowling"
+   ]
+  },
+  {
+   "answer": "Blacklight poster",
+   "tier": 4,
+   "aliases": [
+    "UV poster"
+   ]
+  },
+  {
+   "answer": "Kryptonite",
+   "tier": 4
+  },
+  {
+   "answer": "Green Lantern ring",
+   "tier": 4,
+   "aliases": [
+    "Green Lantern"
+   ]
+  },
+  {
+   "answer": "Tesseract",
+   "tier": 4
+  },
+  {
+   "answer": "Sting",
+   "tier": 4,
+   "aliases": [
+    "Bilbo's sword"
+   ]
+  },
+  {
+   "answer": "Phial of Galadriel",
+   "tier": 4,
+   "aliases": [
+    "Galadriel's phial"
+   ]
+  },
+  {
+   "answer": "Silmaril",
+   "tier": 4,
+   "aliases": [
+    "Silmarils"
+   ]
+  },
+  {
+   "answer": "Patronus",
+   "tier": 4
+  },
+  {
+   "answer": "Lumos",
+   "tier": 4
+  },
+  {
+   "answer": "E.T.'s finger",
+   "tier": 4
+  },
+  {
+   "answer": "Eye of Sauron",
+   "tier": 4
+  },
+  {
+   "answer": "Flux capacitor",
+   "tier": 4
+  },
+  {
+   "answer": "Light cycle",
+   "tier": 4,
+   "aliases": [
+    "Tron"
+   ]
+  },
+  {
+   "answer": "Glowing Ones",
+   "tier": 4,
+   "aliases": [
+    "Glowing One"
+   ]
+  },
+  {
+   "answer": "Nuka-Cola Quantum",
+   "tier": 4
+  },
+  {
+   "answer": "Flubber",
+   "tier": 4
+  },
+  {
+   "answer": "Na'vi",
+   "tier": 4
+  },
+  {
+   "answer": "Hawksbill turtle",
+   "tier": 4,
+   "aliases": [
+    "Sea turtle",
+    "Sea turtles"
+   ],
+   "lenient": [
+    {
+     "line": "It glows under UV light rather than in true dark. The deep was startled all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Puffin",
+   "tier": 4,
+   "aliases": [
+    "Puffins"
+   ],
+   "lenient": [
+    {
+     "line": "It glows under UV light rather than in true dark. The deep was startled all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Bilby",
+   "tier": 4,
+   "aliases": [
+    "Bilbies"
+   ],
+   "lenient": [
+    {
+     "line": "It glows under UV light rather than in true dark. The deep was startled all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Echidna",
+   "tier": 4,
+   "aliases": [
+    "Echidnas"
+   ],
+   "lenient": [
+    {
+     "line": "It glows under UV light rather than in true dark. The deep was startled all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Tasmanian devil",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It glows under UV light rather than in true dark. The deep was startled all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Opossum",
+   "tier": 4,
+   "aliases": [
+    "Opossums"
+   ],
+   "lenient": [
+    {
+     "line": "It glows under UV light rather than in true dark. The deep was startled all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Chameleon",
+   "tier": 4,
+   "aliases": [
+    "Chameleons"
+   ],
+   "lenient": [
+    {
+     "line": "It glows under UV light rather than in true dark. The deep was startled all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Pumpkin toadlet",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It glows under UV light rather than in true dark. The deep was startled all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Polka-dot tree frog",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It glows under UV light rather than in true dark. The deep was startled all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Hope Diamond",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It glows red for a while after a dose of UV light. The deep approves of cursed jewels that glow."
+    }
+   ]
+  },
+  {
+   "answer": "Venus",
+   "aliases": [
+    "Evening star",
+    "Morning star"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It only reflects the sun, like the Moon. The deep allows the brightest planet."
+    }
+   ]
+  },
+  {
+   "answer": "Hi-vis vest",
+   "aliases": [
+    "High-vis",
+    "Hi-vis",
+    "Reflective vest"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It only shines when light hits it, but the deep saw it coming a mile off."
+    }
+   ]
+  },
+  {
+   "answer": "Humans",
+   "aliases": [
+    "Human body"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "People give off light a thousand times too faint to see. The deep, with better eyes, counts it."
+    }
+   ]
+  },
+  {
+   "answer": "The Colour Out of Space",
+   "aliases": [
+    "Color out of space"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Lovecraft's unearthly colour glowed in the well at night. The deep knows it personally."
+    }
+   ]
   }
  ],
  "traps": [

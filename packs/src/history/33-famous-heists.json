@@ -389,7 +389,8 @@
     "Dillinger",
     "Dillinger Gang",
     "Baby Face Nelson",
-    "Dillinger bank robberies"
+    "Dillinger bank robberies",
+    "Public Enemies"
    ],
    "tier": 2
   },
@@ -1362,6 +1363,344 @@
   {
    "answer": "Flight 305",
    "tier": 2
+  },
+  {
+   "answer": "Skeleton Caper",
+   "tier": 4,
+   "aliases": [
+    "Montreal Museum of Fine Arts heist"
+   ]
+  },
+  {
+   "answer": "Great Pearl Robbery",
+   "tier": 4,
+   "aliases": [
+    "Great Pearl Robbery of 1913"
+   ]
+  },
+  {
+   "answer": "Berlin Volksbank tunnel",
+   "tier": 4,
+   "aliases": [
+    "Steglitz tunnel heist",
+    "Berlin tunnel heist",
+    "Berlin bank tunnel",
+    "Volksbank tunnel"
+   ]
+  },
+  {
+   "answer": "Blue Diamond Affair",
+   "tier": 4,
+   "aliases": [
+    "Saudi jewel affair",
+    "Kriangkrai Techamong"
+   ]
+  },
+  {
+   "answer": "Garde-Meuble robbery",
+   "tier": 4,
+   "aliases": [
+    "Garde-Meuble heist",
+    "Garde-Meuble",
+    "French Crown Jewels theft"
+   ]
+  },
+  {
+   "answer": "Mexico Anthropology Museum heist",
+   "tier": 4,
+   "aliases": [
+    "National Museum of Anthropology heist"
+   ]
+  },
+  {
+   "answer": "Västberga helicopter robbery",
+   "tier": 4,
+   "aliases": [
+    "Stockholm helicopter heist"
+   ]
+  },
+  {
+   "answer": "NOKAS robbery",
+   "tier": 4,
+   "aliases": [
+    "NOKAS",
+    "Stavanger robbery"
+   ]
+  },
+  {
+   "answer": "Manching gold theft",
+   "tier": 4,
+   "aliases": [
+    "Manching"
+   ]
+  },
+  {
+   "answer": "Security Express robbery",
+   "tier": 4,
+   "aliases": [
+    "Security Express"
+   ]
+  },
+  {
+   "answer": "Eastcastle Street robbery",
+   "tier": 4,
+   "aliases": [
+    "Eastcastle Street"
+   ]
+  },
+  {
+   "answer": "Rubel Ice robbery",
+   "tier": 4,
+   "aliases": [
+    "Rubel Ice",
+    "Rubel Ice heist"
+   ]
+  },
+  {
+   "answer": "Bling Ring",
+   "tier": 4
+  },
+  {
+   "answer": "Pappygate",
+   "tier": 4,
+   "aliases": [
+    "Bourbon heist"
+   ]
+  },
+  {
+   "answer": "Great Canadian Maple Syrup Heist",
+   "tier": 4,
+   "aliases": [
+    "Maple syrup heist"
+   ]
+  },
+  {
+   "answer": "Pearson airport gold heist",
+   "tier": 4,
+   "aliases": [
+    "Toronto gold heist",
+    "Pearson gold heist"
+   ]
+  },
+  {
+   "answer": "Captain Starlight",
+   "tier": 4,
+   "aliases": [
+    "Harry Readford"
+   ]
+  },
+  {
+   "answer": "British Bank of the Middle East robbery",
+   "tier": 4,
+   "aliases": [
+    "Beirut bank robbery"
+   ]
+  },
+  {
+   "answer": "Dog Day Afternoon",
+   "tier": 4,
+   "aliases": [
+    "John Wojtowicz"
+   ]
+  },
+  {
+   "answer": "Transylvania University book heist",
+   "tier": 4,
+   "aliases": [
+    "American Animals"
+   ]
+  },
+  {
+   "answer": "The Thomas Crown Affair",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Inside Man",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Reservoir Dogs",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Baby Driver",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "The Town",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Hell or High Water",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Logan Lucky",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Now You See Me",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Lupin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Fast Five",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Rififi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Snatch",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Den of Thieves",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Hustle",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Ocean's 8",
+   "tier": 4,
+   "aliases": [
+    "Ocean's Eight"
+   ],
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Ocean's Twelve",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Ocean's Thirteen",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Inception",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Die Hard",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "The Score",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
+  },
+  {
+   "answer": "Sneakers",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A heist from the screen rather than the record books. The deep was entertained."
+    }
+   ]
   }
  ],
  "traps": [

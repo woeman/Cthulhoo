@@ -289,7 +289,18 @@
     "Mung beans",
     "Kidney beans",
     "Navy beans",
-    "Green beans"
+    "Green beans",
+    "Snow peas",
+    "Sugar snap peas",
+    "Split peas",
+    "Grass pea",
+    "Urad",
+    "Black gram",
+    "Horse gram",
+    "Moth bean",
+    "Tepary bean",
+    "Lablab",
+    "Bambara groundnut"
    ],
    "tier": 2
   },
@@ -326,7 +337,9 @@
    "answer": "Millet",
    "aliases": [
     "Pearl millet",
-    "Finger millet"
+    "Finger millet",
+    "Proso millet",
+    "Foxtail millet"
    ],
    "tier": 3
   },
@@ -653,7 +666,10 @@
    "answer": "Spelt",
    "aliases": [
     "Emmer",
-    "Einkorn"
+    "Einkorn",
+    "Farro",
+    "Khorasan wheat",
+    "Kamut"
    ],
    "tier": 3
   },
@@ -1224,6 +1240,445 @@
   {
    "answer": "Saltbush",
    "tier": 2
+  },
+  {
+   "answer": "Kohlrabi",
+   "tier": 4
+  },
+  {
+   "answer": "Endive",
+   "tier": 4,
+   "aliases": [
+    "Chicory"
+   ]
+  },
+  {
+   "answer": "Radicchio",
+   "tier": 4
+  },
+  {
+   "answer": "Watercress",
+   "tier": 4
+  },
+  {
+   "answer": "Mizuna",
+   "tier": 4
+  },
+  {
+   "answer": "Tatsoi",
+   "tier": 4
+  },
+  {
+   "answer": "Choy sum",
+   "tier": 4
+  },
+  {
+   "answer": "Gai lan",
+   "tier": 4,
+   "aliases": [
+    "Chinese broccoli"
+   ]
+  },
+  {
+   "answer": "Daikon",
+   "tier": 4
+  },
+  {
+   "answer": "Bitter melon",
+   "tier": 4,
+   "aliases": [
+    "Bitter gourd"
+   ]
+  },
+  {
+   "answer": "Snake beans",
+   "tier": 4
+  },
+  {
+   "answer": "Winged bean",
+   "tier": 4
+  },
+  {
+   "answer": "Tomatillo",
+   "tier": 4
+  },
+  {
+   "answer": "Capers",
+   "tier": 4
+  },
+  {
+   "answer": "Longan",
+   "tier": 4
+  },
+  {
+   "answer": "Loquat",
+   "tier": 4
+  },
+  {
+   "answer": "Kumquat",
+   "tier": 4,
+   "aliases": [
+    "Cumquat"
+   ]
+  },
+  {
+   "answer": "Pomelo",
+   "tier": 4
+  },
+  {
+   "answer": "Yuzu",
+   "tier": 4
+  },
+  {
+   "answer": "Blood orange",
+   "tier": 4
+  },
+  {
+   "answer": "Tangelo",
+   "tier": 4
+  },
+  {
+   "answer": "Clementine",
+   "tier": 4
+  },
+  {
+   "answer": "Tamarillo",
+   "tier": 4
+  },
+  {
+   "answer": "Cape gooseberry",
+   "tier": 4,
+   "aliases": [
+    "Physalis"
+   ]
+  },
+  {
+   "answer": "Sapote",
+   "tier": 4
+  },
+  {
+   "answer": "Soursop",
+   "tier": 4
+  },
+  {
+   "answer": "Acai",
+   "tier": 4
+  },
+  {
+   "answer": "Goji berries",
+   "tier": 4,
+   "aliases": [
+    "Goji"
+   ]
+  },
+  {
+   "answer": "Sea buckthorn",
+   "tier": 4
+  },
+  {
+   "answer": "Aronia",
+   "tier": 4
+  },
+  {
+   "answer": "Haskap",
+   "tier": 4
+  },
+  {
+   "answer": "Lingonberries",
+   "tier": 4
+  },
+  {
+   "answer": "Cloudberries",
+   "tier": 4
+  },
+  {
+   "answer": "Saskatoon berries",
+   "tier": 4
+  },
+  {
+   "answer": "Loganberries",
+   "tier": 4
+  },
+  {
+   "answer": "Tayberries",
+   "tier": 4
+  },
+  {
+   "answer": "Marionberries",
+   "tier": 4
+  },
+  {
+   "answer": "Kiwiberries",
+   "tier": 4
+  },
+  {
+   "answer": "Job's tears",
+   "tier": 4
+  },
+  {
+   "answer": "Canary seed",
+   "tier": 4
+  },
+  {
+   "answer": "Camelina",
+   "tier": 4
+  },
+  {
+   "answer": "Crambe",
+   "tier": 4
+  },
+  {
+   "answer": "Niger seed",
+   "tier": 4
+  },
+  {
+   "answer": "Carinata",
+   "tier": 4
+  },
+  {
+   "answer": "Guar",
+   "tier": 4
+  },
+  {
+   "answer": "Sainfoin",
+   "tier": 4
+  },
+  {
+   "answer": "Serradella",
+   "tier": 4
+  },
+  {
+   "answer": "Medic",
+   "tier": 4
+  },
+  {
+   "answer": "Phalaris",
+   "tier": 4
+  },
+  {
+   "answer": "Kikuyu",
+   "tier": 4
+  },
+  {
+   "answer": "Rhodes grass",
+   "tier": 4
+  },
+  {
+   "answer": "Buffel grass",
+   "tier": 4
+  },
+  {
+   "answer": "Mangelwurzel",
+   "tier": 4,
+   "aliases": [
+    "Mangel",
+    "Fodder beet"
+   ]
+  },
+  {
+   "answer": "Forage rape",
+   "tier": 4
+  },
+  {
+   "answer": "Henequen",
+   "tier": 4
+  },
+  {
+   "answer": "Raffia",
+   "tier": 4
+  },
+  {
+   "answer": "Jatropha",
+   "tier": 4
+  },
+  {
+   "answer": "Pongamia",
+   "tier": 4
+  },
+  {
+   "answer": "Giant reed",
+   "tier": 4
+  },
+  {
+   "answer": "Guayule",
+   "tier": 4
+  },
+  {
+   "answer": "Chamomile",
+   "tier": 4
+  },
+  {
+   "answer": "Echinacea",
+   "tier": 4
+  },
+  {
+   "answer": "Valerian",
+   "tier": 4
+  },
+  {
+   "answer": "Calendula",
+   "tier": 4
+  },
+  {
+   "answer": "Damask rose",
+   "tier": 4,
+   "aliases": [
+    "Roses"
+   ]
+  },
+  {
+   "answer": "Jasmine",
+   "tier": 4
+  },
+  {
+   "answer": "Patchouli",
+   "tier": 4
+  },
+  {
+   "answer": "Vetiver",
+   "tier": 4
+  },
+  {
+   "answer": "Lemongrass",
+   "tier": 4
+  },
+  {
+   "answer": "Citronella",
+   "tier": 4
+  },
+  {
+   "answer": "Geranium",
+   "tier": 4
+  },
+  {
+   "answer": "Ylang-ylang",
+   "tier": 4
+  },
+  {
+   "answer": "Sumac",
+   "tier": 4
+  },
+  {
+   "answer": "Caraway",
+   "tier": 4
+  },
+  {
+   "answer": "Nigella",
+   "tier": 4,
+   "aliases": [
+    "Kalonji"
+   ]
+  },
+  {
+   "answer": "Annatto",
+   "tier": 4
+  },
+  {
+   "answer": "Long pepper",
+   "tier": 4
+  },
+  {
+   "answer": "Sichuan pepper",
+   "tier": 4,
+   "aliases": [
+    "Szechuan pepper"
+   ]
+  },
+  {
+   "answer": "Galangal",
+   "tier": 4
+  },
+  {
+   "answer": "Curry leaf",
+   "tier": 4
+  },
+  {
+   "answer": "Makrut lime",
+   "tier": 4,
+   "aliases": [
+    "Kaffir lime"
+   ]
+  },
+  {
+   "answer": "Bay leaf",
+   "tier": 4,
+   "aliases": [
+    "Bay"
+   ]
+  },
+  {
+   "answer": "Sage",
+   "tier": 4
+  },
+  {
+   "answer": "Tarragon",
+   "tier": 4
+  },
+  {
+   "answer": "Chives",
+   "tier": 4
+  },
+  {
+   "answer": "Marjoram",
+   "tier": 4
+  },
+  {
+   "answer": "Lovage",
+   "tier": 4
+  },
+  {
+   "answer": "Sorrel",
+   "tier": 4
+  },
+  {
+   "answer": "Shea",
+   "tier": 4,
+   "aliases": [
+    "Shea nut"
+   ]
+  },
+  {
+   "answer": "Argan",
+   "tier": 4
+  },
+  {
+   "answer": "Carob",
+   "tier": 4
+  },
+  {
+   "answer": "Pine nuts",
+   "tier": 4
+  },
+  {
+   "answer": "Bunya nuts",
+   "tier": 4
+  },
+  {
+   "answer": "Moringa",
+   "tier": 4
+  },
+  {
+   "answer": "Neem",
+   "tier": 4
+  },
+  {
+   "answer": "Truffles",
+   "tier": 4,
+   "aliases": [
+    "Black truffle"
+   ]
+  },
+  {
+   "answer": "Spirulina",
+   "aliases": [
+    "Algae"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Farmed in ponds rather than fields, but farmed all the same. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1255,6 +1710,13 @@
     "Eggs"
    ],
    "reason": "From a farm, but an animal or what it gives, not a crop."
+  },
+  {
+   "answer": "Honey",
+   "aliases": [
+    "Leather"
+   ],
+   "reason": "Farmed, but from animals, not plants. The deep wants a crop."
   }
  ],
  "section": "Australia"

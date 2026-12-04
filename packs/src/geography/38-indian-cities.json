@@ -22,7 +22,8 @@
     "Old Delhi",
     "Dehli",
     "New Dehli",
-    "Nayi Dilli"
+    "Nayi Dilli",
+    "Shahjahanabad"
    ],
    "tier": 1
   },
@@ -139,6 +140,9 @@
   },
   {
    "answer": "Kanpur",
+   "aliases": [
+    "Cawnpore"
+   ],
    "tier": 3
   },
   {
@@ -206,7 +210,8 @@
    "aliases": [
     "Vizag",
     "Vishakhapatnam",
-    "Waltair"
+    "Waltair",
+    "Vizagapatam"
    ],
    "tier": 3
   },
@@ -224,6 +229,10 @@
   },
   {
    "answer": "Patna",
+   "aliases": [
+    "Pataliputra",
+    "Patliputra"
+   ],
    "tier": 3
   },
   {
@@ -258,6 +267,9 @@
   },
   {
    "answer": "Guwahati",
+   "aliases": [
+    "Gauhati"
+   ],
    "tier": 3
   },
   {
@@ -357,7 +369,10 @@
   },
   {
    "answer": "Jabalpur",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Jubbulpore"
+   ]
   },
   {
    "answer": "Gwalior",
@@ -385,7 +400,10 @@
   },
   {
    "answer": "Vijayawada",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Bezwada"
+   ]
   },
   {
    "answer": "Guntur",
@@ -415,7 +433,10 @@
   },
   {
    "answer": "Kollam",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Quilon"
+   ]
   },
   {
    "answer": "Salem",
@@ -425,7 +446,8 @@
    "answer": "Tiruchirappalli",
    "tier": 4,
    "aliases": [
-    "Trichy"
+    "Trichy",
+    "Trichinopoly"
    ]
   },
   {
@@ -437,7 +459,10 @@
   },
   {
    "answer": "Kanchipuram",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Conjeevaram"
+   ]
   },
   {
    "answer": "Hubli",
@@ -547,7 +572,11 @@
   },
   {
    "answer": "Ujjain",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Ujjayini",
+    "Avantika"
+   ]
   },
   {
    "answer": "Dwarka",
@@ -612,7 +641,10 @@
   },
   {
    "answer": "Vasai-Virar",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Bassein"
+   ]
   },
   {
    "answer": "Bhiwandi",
@@ -983,7 +1015,10 @@
   },
   {
    "answer": "Kakinada",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Coconada"
+   ]
   },
   {
    "answer": "Rajahmundry",
@@ -1584,11 +1619,17 @@
   },
   {
    "answer": "Sri Ganganagar",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Ganganagar"
+   ]
   },
   {
    "answer": "Sagar",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Saugor"
+   ]
   },
   {
    "answer": "Rewa",
@@ -1701,7 +1742,10 @@
   },
   {
    "answer": "Rajgir",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Rajagriha"
+   ]
   },
   {
    "answer": "Sawai Madhopur",
@@ -1714,6 +1758,1699 @@
   {
    "answer": "Chitrakoot",
    "tier": 2
+  },
+  {
+   "answer": "Kaithal",
+   "tier": 4
+  },
+  {
+   "answer": "Jind",
+   "tier": 4
+  },
+  {
+   "answer": "Palwal",
+   "tier": 4
+  },
+  {
+   "answer": "Bahadurgarh",
+   "tier": 4
+  },
+  {
+   "answer": "Gurdaspur",
+   "tier": 4
+  },
+  {
+   "answer": "Barnala",
+   "tier": 4
+  },
+  {
+   "answer": "Fazilka",
+   "tier": 4
+  },
+  {
+   "answer": "Abohar",
+   "tier": 4
+  },
+  {
+   "answer": "Muktsar",
+   "tier": 4
+  },
+  {
+   "answer": "Sangrur",
+   "tier": 4
+  },
+  {
+   "answer": "Khanna",
+   "tier": 4
+  },
+  {
+   "answer": "Rajpura",
+   "tier": 4
+  },
+  {
+   "answer": "Zirakpur",
+   "tier": 4
+  },
+  {
+   "answer": "Phagwara",
+   "tier": 4
+  },
+  {
+   "answer": "Batala",
+   "tier": 4
+  },
+  {
+   "answer": "Tarn Taran",
+   "tier": 4
+  },
+  {
+   "answer": "Nabha",
+   "tier": 4
+  },
+  {
+   "answer": "Malerkotla",
+   "tier": 4
+  },
+  {
+   "answer": "Rupnagar",
+   "tier": 4,
+   "aliases": [
+    "Ropar"
+   ]
+  },
+  {
+   "answer": "Fatehgarh Sahib",
+   "tier": 4
+  },
+  {
+   "answer": "Nahan",
+   "tier": 4
+  },
+  {
+   "answer": "Sundernagar",
+   "tier": 4
+  },
+  {
+   "answer": "Keylong",
+   "tier": 4
+  },
+  {
+   "answer": "Kaza",
+   "tier": 4
+  },
+  {
+   "answer": "Manikaran",
+   "tier": 4
+  },
+  {
+   "answer": "Kashipur",
+   "tier": 4
+  },
+  {
+   "answer": "Pithoragarh",
+   "tier": 4
+  },
+  {
+   "answer": "Bageshwar",
+   "tier": 4
+  },
+  {
+   "answer": "Champawat",
+   "tier": 4
+  },
+  {
+   "answer": "Tehri",
+   "tier": 4
+  },
+  {
+   "answer": "Uttarkashi",
+   "tier": 4
+  },
+  {
+   "answer": "Joshimath",
+   "tier": 4
+  },
+  {
+   "answer": "Kotdwar",
+   "tier": 4
+  },
+  {
+   "answer": "Pauri",
+   "tier": 4
+  },
+  {
+   "answer": "Lansdowne",
+   "tier": 4
+  },
+  {
+   "answer": "Chakrata",
+   "tier": 4
+  },
+  {
+   "answer": "Kausani",
+   "tier": 4
+  },
+  {
+   "answer": "Mukteshwar",
+   "tier": 4
+  },
+  {
+   "answer": "Bhimtal",
+   "tier": 4
+  },
+  {
+   "answer": "Sopore",
+   "tier": 4
+  },
+  {
+   "answer": "Kupwara",
+   "tier": 4
+  },
+  {
+   "answer": "Pulwama",
+   "tier": 4
+  },
+  {
+   "answer": "Kathua",
+   "tier": 4
+  },
+  {
+   "answer": "Rajouri",
+   "tier": 4
+  },
+  {
+   "answer": "Poonch",
+   "tier": 4
+  },
+  {
+   "answer": "Doda",
+   "tier": 4
+  },
+  {
+   "answer": "Kishtwar",
+   "tier": 4
+  },
+  {
+   "answer": "Dras",
+   "tier": 4,
+   "aliases": [
+    "Drass"
+   ]
+  },
+  {
+   "answer": "Diskit",
+   "tier": 4
+  },
+  {
+   "answer": "Churu",
+   "tier": 4
+  },
+  {
+   "answer": "Pali",
+   "tier": 4
+  },
+  {
+   "answer": "Nagaur",
+   "tier": 4
+  },
+  {
+   "answer": "Hanumangarh",
+   "tier": 4
+  },
+  {
+   "answer": "Banswara",
+   "tier": 4
+  },
+  {
+   "answer": "Dungarpur",
+   "tier": 4
+  },
+  {
+   "answer": "Neemrana",
+   "tier": 4
+  },
+  {
+   "answer": "Osian",
+   "tier": 4
+  },
+  {
+   "answer": "Jhalawar",
+   "tier": 4
+  },
+  {
+   "answer": "Dholpur",
+   "tier": 4
+  },
+  {
+   "answer": "Karauli",
+   "tier": 4
+  },
+  {
+   "answer": "Dausa",
+   "tier": 4
+  },
+  {
+   "answer": "Beawar",
+   "tier": 4
+  },
+  {
+   "answer": "Kishangarh",
+   "tier": 4
+  },
+  {
+   "answer": "Makrana",
+   "tier": 4
+  },
+  {
+   "answer": "Sirohi",
+   "tier": 4
+  },
+  {
+   "answer": "Jalore",
+   "tier": 4
+  },
+  {
+   "answer": "Pratapgarh",
+   "tier": 4
+  },
+  {
+   "answer": "Bharuch",
+   "tier": 4,
+   "aliases": [
+    "Broach"
+   ]
+  },
+  {
+   "answer": "Ankleshwar",
+   "tier": 4
+  },
+  {
+   "answer": "Godhra",
+   "tier": 4
+  },
+  {
+   "answer": "Dahod",
+   "tier": 4
+  },
+  {
+   "answer": "Veraval",
+   "tier": 4
+  },
+  {
+   "answer": "Amreli",
+   "tier": 4
+  },
+  {
+   "answer": "Botad",
+   "tier": 4
+  },
+  {
+   "answer": "Gondal",
+   "tier": 4
+  },
+  {
+   "answer": "Jetpur",
+   "tier": 4
+  },
+  {
+   "answer": "Okha",
+   "tier": 4
+  },
+  {
+   "answer": "Mandvi",
+   "tier": 4
+  },
+  {
+   "answer": "Nadiad",
+   "tier": 4
+  },
+  {
+   "answer": "Kalol",
+   "tier": 4
+  },
+  {
+   "answer": "Himmatnagar",
+   "tier": 4
+  },
+  {
+   "answer": "Modasa",
+   "tier": 4
+  },
+  {
+   "answer": "Vyara",
+   "tier": 4
+  },
+  {
+   "answer": "Bardoli",
+   "tier": 4
+  },
+  {
+   "answer": "Khambhat",
+   "tier": 4,
+   "aliases": [
+    "Cambay"
+   ]
+  },
+  {
+   "answer": "Khandwa",
+   "tier": 4
+  },
+  {
+   "answer": "Khargone",
+   "tier": 4
+  },
+  {
+   "answer": "Shivpuri",
+   "tier": 4
+  },
+  {
+   "answer": "Guna",
+   "tier": 4
+  },
+  {
+   "answer": "Morena",
+   "tier": 4
+  },
+  {
+   "answer": "Bhind",
+   "tier": 4
+  },
+  {
+   "answer": "Datia",
+   "tier": 4
+  },
+  {
+   "answer": "Damoh",
+   "tier": 4
+  },
+  {
+   "answer": "Mandsaur",
+   "tier": 4
+  },
+  {
+   "answer": "Neemuch",
+   "tier": 4
+  },
+  {
+   "answer": "Hoshangabad",
+   "tier": 4,
+   "aliases": [
+    "Narmadapuram"
+   ]
+  },
+  {
+   "answer": "Sanchi",
+   "tier": 4
+  },
+  {
+   "answer": "Chanderi",
+   "tier": 4
+  },
+  {
+   "answer": "Amarkantak",
+   "tier": 4
+  },
+  {
+   "answer": "Itarsi",
+   "tier": 4
+  },
+  {
+   "answer": "Betul",
+   "tier": 4
+  },
+  {
+   "answer": "Seoni",
+   "tier": 4
+  },
+  {
+   "answer": "Balaghat",
+   "tier": 4
+  },
+  {
+   "answer": "Shahdol",
+   "tier": 4
+  },
+  {
+   "answer": "Sidhi",
+   "tier": 4
+  },
+  {
+   "answer": "Tikamgarh",
+   "tier": 4
+  },
+  {
+   "answer": "Chhatarpur",
+   "tier": 4
+  },
+  {
+   "answer": "Mhow",
+   "tier": 4
+  },
+  {
+   "answer": "Kushinagar",
+   "tier": 4
+  },
+  {
+   "answer": "Sarnath",
+   "tier": 4
+  },
+  {
+   "answer": "Fatehpur",
+   "tier": 4
+  },
+  {
+   "answer": "Unnao",
+   "tier": 4
+  },
+  {
+   "answer": "Hardoi",
+   "tier": 4
+  },
+  {
+   "answer": "Lalitpur",
+   "tier": 4
+  },
+  {
+   "answer": "Orai",
+   "tier": 4
+  },
+  {
+   "answer": "Mahoba",
+   "tier": 4
+  },
+  {
+   "answer": "Pilibhit",
+   "tier": 4
+  },
+  {
+   "answer": "Badaun",
+   "tier": 4
+  },
+  {
+   "answer": "Sambhal",
+   "tier": 4
+  },
+  {
+   "answer": "Amroha",
+   "tier": 4
+  },
+  {
+   "answer": "Bijnor",
+   "tier": 4
+  },
+  {
+   "answer": "Shamli",
+   "tier": 4
+  },
+  {
+   "answer": "Baghpat",
+   "tier": 4
+  },
+  {
+   "answer": "Kasganj",
+   "tier": 4
+  },
+  {
+   "answer": "Etah",
+   "tier": 4
+  },
+  {
+   "answer": "Kannauj",
+   "tier": 4
+  },
+  {
+   "answer": "Farrukhabad",
+   "tier": 4
+  },
+  {
+   "answer": "Barsana",
+   "tier": 4
+  },
+  {
+   "answer": "Gokul",
+   "tier": 4
+  },
+  {
+   "answer": "Govardhan",
+   "tier": 4
+  },
+  {
+   "answer": "Chunar",
+   "tier": 4
+  },
+  {
+   "answer": "Bhadohi",
+   "tier": 4
+  },
+  {
+   "answer": "Amethi",
+   "tier": 4
+  },
+  {
+   "answer": "Akbarpur",
+   "tier": 4
+  },
+  {
+   "answer": "Siddharthnagar",
+   "tier": 4
+  },
+  {
+   "answer": "Maharajganj",
+   "tier": 4
+  },
+  {
+   "answer": "Mau",
+   "tier": 4
+  },
+  {
+   "answer": "Robertsganj",
+   "tier": 4
+  },
+  {
+   "answer": "Nalanda",
+   "tier": 4
+  },
+  {
+   "answer": "Bihar Sharif",
+   "tier": 4
+  },
+  {
+   "answer": "Sasaram",
+   "tier": 4
+  },
+  {
+   "answer": "Dehri",
+   "tier": 4
+  },
+  {
+   "answer": "Buxar",
+   "tier": 4
+  },
+  {
+   "answer": "Siwan",
+   "tier": 4
+  },
+  {
+   "answer": "Gopalganj",
+   "tier": 4
+  },
+  {
+   "answer": "Bettiah",
+   "tier": 4
+  },
+  {
+   "answer": "Sitamarhi",
+   "tier": 4
+  },
+  {
+   "answer": "Madhubani",
+   "tier": 4
+  },
+  {
+   "answer": "Samastipur",
+   "tier": 4
+  },
+  {
+   "answer": "Saharsa",
+   "tier": 4
+  },
+  {
+   "answer": "Katihar",
+   "tier": 4
+  },
+  {
+   "answer": "Kishanganj",
+   "tier": 4
+  },
+  {
+   "answer": "Munger",
+   "tier": 4
+  },
+  {
+   "answer": "Jamalpur",
+   "tier": 4
+  },
+  {
+   "answer": "Jehanabad",
+   "tier": 4
+  },
+  {
+   "answer": "Nawada",
+   "tier": 4
+  },
+  {
+   "answer": "Vaishali",
+   "tier": 4
+  },
+  {
+   "answer": "Pawapuri",
+   "tier": 4
+  },
+  {
+   "answer": "Kesaria",
+   "tier": 4
+  },
+  {
+   "answer": "Giridih",
+   "tier": 4
+  },
+  {
+   "answer": "Ramgarh",
+   "tier": 4
+  },
+  {
+   "answer": "Daltonganj",
+   "tier": 4,
+   "aliases": [
+    "Medininagar"
+   ]
+  },
+  {
+   "answer": "Chaibasa",
+   "tier": 4
+  },
+  {
+   "answer": "Dumka",
+   "tier": 4
+  },
+  {
+   "answer": "Sahibganj",
+   "tier": 4
+  },
+  {
+   "answer": "Ghatshila",
+   "tier": 4
+  },
+  {
+   "answer": "Netarhat",
+   "tier": 4
+  },
+  {
+   "answer": "Balangir",
+   "tier": 4
+  },
+  {
+   "answer": "Bhadrak",
+   "tier": 4
+  },
+  {
+   "answer": "Baripada",
+   "tier": 4
+  },
+  {
+   "answer": "Jharsuguda",
+   "tier": 4
+  },
+  {
+   "answer": "Angul",
+   "tier": 4
+  },
+  {
+   "answer": "Talcher",
+   "tier": 4
+  },
+  {
+   "answer": "Paradip",
+   "tier": 4
+  },
+  {
+   "answer": "Koraput",
+   "tier": 4
+  },
+  {
+   "answer": "Rayagada",
+   "tier": 4
+  },
+  {
+   "answer": "Gopalpur",
+   "tier": 4
+  },
+  {
+   "answer": "Kendrapara",
+   "tier": 4
+  },
+  {
+   "answer": "Jajpur",
+   "tier": 4
+  },
+  {
+   "answer": "Dhenkanal",
+   "tier": 4
+  },
+  {
+   "answer": "Keonjhar",
+   "tier": 4
+  },
+  {
+   "answer": "Bargarh",
+   "tier": 4
+  },
+  {
+   "answer": "Bankura",
+   "tier": 4
+  },
+  {
+   "answer": "Purulia",
+   "tier": 4
+  },
+  {
+   "answer": "Medinipur",
+   "tier": 4,
+   "aliases": [
+    "Midnapore"
+   ]
+  },
+  {
+   "answer": "Tamluk",
+   "tier": 4
+  },
+  {
+   "answer": "Contai",
+   "tier": 4
+  },
+  {
+   "answer": "Jalpaiguri",
+   "tier": 4
+  },
+  {
+   "answer": "Cooch Behar",
+   "tier": 4
+  },
+  {
+   "answer": "Alipurduar",
+   "tier": 4
+  },
+  {
+   "answer": "Raiganj",
+   "tier": 4
+  },
+  {
+   "answer": "Balurghat",
+   "tier": 4
+  },
+  {
+   "answer": "Baharampur",
+   "tier": 4,
+   "aliases": [
+    "Berhampore"
+   ]
+  },
+  {
+   "answer": "Nabadwip",
+   "tier": 4
+  },
+  {
+   "answer": "Ranaghat",
+   "tier": 4
+  },
+  {
+   "answer": "Bishnupur",
+   "tier": 4
+  },
+  {
+   "answer": "Kalna",
+   "tier": 4
+  },
+  {
+   "answer": "Katwa",
+   "tier": 4
+  },
+  {
+   "answer": "Mirik",
+   "tier": 4
+  },
+  {
+   "answer": "Kurseong",
+   "tier": 4
+  },
+  {
+   "answer": "Bhatpara",
+   "tier": 4
+  },
+  {
+   "answer": "Kamarhati",
+   "tier": 4
+  },
+  {
+   "answer": "Barasat",
+   "tier": 4
+  },
+  {
+   "answer": "Bidhannagar",
+   "tier": 4,
+   "aliases": [
+    "Salt Lake"
+   ]
+  },
+  {
+   "answer": "Chinsurah",
+   "tier": 4,
+   "aliases": [
+    "Hooghly"
+   ]
+  },
+  {
+   "answer": "Uluberia",
+   "tier": 4
+  },
+  {
+   "answer": "Diamond Harbour",
+   "tier": 4
+  },
+  {
+   "answer": "Bandel",
+   "tier": 4
+  },
+  {
+   "answer": "Dharmanagar",
+   "tier": 4
+  },
+  {
+   "answer": "Kailashahar",
+   "tier": 4
+  },
+  {
+   "answer": "Lunglei",
+   "tier": 4
+  },
+  {
+   "answer": "Champhai",
+   "tier": 4
+  },
+  {
+   "answer": "Mokokchung",
+   "tier": 4
+  },
+  {
+   "answer": "Wokha",
+   "tier": 4
+  },
+  {
+   "answer": "Tuensang",
+   "tier": 4
+  },
+  {
+   "answer": "Jowai",
+   "tier": 4
+  },
+  {
+   "answer": "Nongstoin",
+   "tier": 4
+  },
+  {
+   "answer": "Bomdila",
+   "tier": 4
+  },
+  {
+   "answer": "Dirang",
+   "tier": 4
+  },
+  {
+   "answer": "Roing",
+   "tier": 4
+  },
+  {
+   "answer": "Tezu",
+   "tier": 4
+  },
+  {
+   "answer": "Naharlagun",
+   "tier": 4
+  },
+  {
+   "answer": "Thoubal",
+   "tier": 4
+  },
+  {
+   "answer": "Churachandpur",
+   "tier": 4
+  },
+  {
+   "answer": "Ukhrul",
+   "tier": 4
+  },
+  {
+   "answer": "Moreh",
+   "tier": 4
+  },
+  {
+   "answer": "Sivasagar",
+   "tier": 4
+  },
+  {
+   "answer": "Golaghat",
+   "tier": 4
+  },
+  {
+   "answer": "Bongaigaon",
+   "tier": 4
+  },
+  {
+   "answer": "Dhubri",
+   "tier": 4
+  },
+  {
+   "answer": "Goalpara",
+   "tier": 4
+  },
+  {
+   "answer": "Karimganj",
+   "tier": 4
+  },
+  {
+   "answer": "Haflong",
+   "tier": 4
+  },
+  {
+   "answer": "Diphu",
+   "tier": 4
+  },
+  {
+   "answer": "Kokrajhar",
+   "tier": 4
+  },
+  {
+   "answer": "Barpeta",
+   "tier": 4
+  },
+  {
+   "answer": "Nalbari",
+   "tier": 4
+  },
+  {
+   "answer": "North Lakhimpur",
+   "tier": 4
+  },
+  {
+   "answer": "Mangaldoi",
+   "tier": 4
+  },
+  {
+   "answer": "Ravangla",
+   "tier": 4
+  },
+  {
+   "answer": "Lachung",
+   "tier": 4
+  },
+  {
+   "answer": "Gyalshing",
+   "tier": 4
+  },
+  {
+   "answer": "Mangan",
+   "tier": 4
+  },
+  {
+   "answer": "Bagalkot",
+   "tier": 4
+  },
+  {
+   "answer": "Raichur",
+   "tier": 4
+  },
+  {
+   "answer": "Koppal",
+   "tier": 4
+  },
+  {
+   "answer": "Gadag",
+   "tier": 4
+  },
+  {
+   "answer": "Haveri",
+   "tier": 4
+  },
+  {
+   "answer": "Dharwad",
+   "tier": 4
+  },
+  {
+   "answer": "Chitradurga",
+   "tier": 4
+  },
+  {
+   "answer": "Kolar",
+   "tier": 4
+  },
+  {
+   "answer": "Chikkaballapur",
+   "tier": 4
+  },
+  {
+   "answer": "Ramanagara",
+   "tier": 4
+  },
+  {
+   "answer": "Channapatna",
+   "tier": 4
+  },
+  {
+   "answer": "Srirangapatna",
+   "tier": 4,
+   "aliases": [
+    "Seringapatam"
+   ]
+  },
+  {
+   "answer": "Shravanabelagola",
+   "tier": 4
+  },
+  {
+   "answer": "Belur",
+   "tier": 4
+  },
+  {
+   "answer": "Halebidu",
+   "tier": 4
+  },
+  {
+   "answer": "Sakleshpur",
+   "tier": 4
+  },
+  {
+   "answer": "Sirsi",
+   "tier": 4
+  },
+  {
+   "answer": "Dandeli",
+   "tier": 4
+  },
+  {
+   "answer": "Murudeshwar",
+   "tier": 4
+  },
+  {
+   "answer": "Kundapura",
+   "tier": 4
+  },
+  {
+   "answer": "Puttur",
+   "tier": 4
+  },
+  {
+   "answer": "Kalpetta",
+   "tier": 4
+  },
+  {
+   "answer": "Thalassery",
+   "tier": 4,
+   "aliases": [
+    "Tellicherry"
+   ]
+  },
+  {
+   "answer": "Vadakara",
+   "tier": 4
+  },
+  {
+   "answer": "Ponnani",
+   "tier": 4
+  },
+  {
+   "answer": "Perinthalmanna",
+   "tier": 4
+  },
+  {
+   "answer": "Muvattupuzha",
+   "tier": 4
+  },
+  {
+   "answer": "Kothamangalam",
+   "tier": 4
+  },
+  {
+   "answer": "Thodupuzha",
+   "tier": 4
+  },
+  {
+   "answer": "Changanassery",
+   "tier": 4
+  },
+  {
+   "answer": "Kayamkulam",
+   "tier": 4
+  },
+  {
+   "answer": "Attingal",
+   "tier": 4
+  },
+  {
+   "answer": "Neyyattinkara",
+   "tier": 4
+  },
+  {
+   "answer": "Punalur",
+   "tier": 4
+  },
+  {
+   "answer": "Adoor",
+   "tier": 4
+  },
+  {
+   "answer": "Thiruvalla",
+   "tier": 4
+  },
+  {
+   "answer": "Chalakudy",
+   "tier": 4
+  },
+  {
+   "answer": "Kodungallur",
+   "tier": 4,
+   "aliases": [
+    "Cranganore"
+   ]
+  },
+  {
+   "answer": "Irinjalakuda",
+   "tier": 4
+  },
+  {
+   "answer": "Kunnamkulam",
+   "tier": 4
+  },
+  {
+   "answer": "Ottapalam",
+   "tier": 4
+  },
+  {
+   "answer": "Shoranur",
+   "tier": 4
+  },
+  {
+   "answer": "Nilambur",
+   "tier": 4
+  },
+  {
+   "answer": "Mananthavady",
+   "tier": 4
+  },
+  {
+   "answer": "Bekal",
+   "tier": 4
+  },
+  {
+   "answer": "Kumarakom",
+   "tier": 4
+  },
+  {
+   "answer": "Fort Kochi",
+   "tier": 4,
+   "aliases": [
+    "Fort Cochin"
+   ]
+  },
+  {
+   "answer": "Mattancherry",
+   "tier": 4
+  },
+  {
+   "answer": "Avadi",
+   "tier": 4
+  },
+  {
+   "answer": "Tambaram",
+   "tier": 4
+  },
+  {
+   "answer": "Tiruvannamalai",
+   "tier": 4
+  },
+  {
+   "answer": "Villupuram",
+   "tier": 4
+  },
+  {
+   "answer": "Sivakasi",
+   "tier": 4
+  },
+  {
+   "answer": "Virudhunagar",
+   "tier": 4
+  },
+  {
+   "answer": "Rajapalayam",
+   "tier": 4
+  },
+  {
+   "answer": "Srivilliputhur",
+   "tier": 4
+  },
+  {
+   "answer": "Theni",
+   "tier": 4
+  },
+  {
+   "answer": "Karaikudi",
+   "tier": 4
+  },
+  {
+   "answer": "Pudukkottai",
+   "tier": 4
+  },
+  {
+   "answer": "Ramanathapuram",
+   "tier": 4
+  },
+  {
+   "answer": "Sivaganga",
+   "tier": 4
+  },
+  {
+   "answer": "Nagapattinam",
+   "tier": 4
+  },
+  {
+   "answer": "Velankanni",
+   "tier": 4
+  },
+  {
+   "answer": "Tiruvarur",
+   "tier": 4
+  },
+  {
+   "answer": "Mayiladuthurai",
+   "tier": 4
+  },
+  {
+   "answer": "Pollachi",
+   "tier": 4
+  },
+  {
+   "answer": "Udumalaipettai",
+   "tier": 4
+  },
+  {
+   "answer": "Mettupalayam",
+   "tier": 4
+  },
+  {
+   "answer": "Gobichettipalayam",
+   "tier": 4
+  },
+  {
+   "answer": "Ambur",
+   "tier": 4
+  },
+  {
+   "answer": "Vaniyambadi",
+   "tier": 4
+  },
+  {
+   "answer": "Arakkonam",
+   "tier": 4
+  },
+  {
+   "answer": "Ranipet",
+   "tier": 4
+  },
+  {
+   "answer": "Gudiyatham",
+   "tier": 4
+  },
+  {
+   "answer": "Dharmapuri",
+   "tier": 4
+  },
+  {
+   "answer": "Tiruchengode",
+   "tier": 4
+  },
+  {
+   "answer": "Rasipuram",
+   "tier": 4
+  },
+  {
+   "answer": "Ariyalur",
+   "tier": 4
+  },
+  {
+   "answer": "Perambalur",
+   "tier": 4
+  },
+  {
+   "answer": "Karaikal",
+   "tier": 4
+  },
+  {
+   "answer": "Yanam",
+   "tier": 4
+  },
+  {
+   "answer": "Tenali",
+   "tier": 4
+  },
+  {
+   "answer": "Machilipatnam",
+   "tier": 4,
+   "aliases": [
+    "Masulipatam"
+   ]
+  },
+  {
+   "answer": "Bhimavaram",
+   "tier": 4
+  },
+  {
+   "answer": "Tadepalligudem",
+   "tier": 4
+  },
+  {
+   "answer": "Narasaraopet",
+   "tier": 4
+  },
+  {
+   "answer": "Chirala",
+   "tier": 4
+  },
+  {
+   "answer": "Proddatur",
+   "tier": 4
+  },
+  {
+   "answer": "Hindupur",
+   "tier": 4
+  },
+  {
+   "answer": "Dharmavaram",
+   "tier": 4
+  },
+  {
+   "answer": "Nandyal",
+   "tier": 4
+  },
+  {
+   "answer": "Adoni",
+   "tier": 4
+  },
+  {
+   "answer": "Madanapalle",
+   "tier": 4
+  },
+  {
+   "answer": "Chittoor",
+   "tier": 4
+  },
+  {
+   "answer": "Srikalahasti",
+   "tier": 4
+  },
+  {
+   "answer": "Tadipatri",
+   "tier": 4
+  },
+  {
+   "answer": "Gudivada",
+   "tier": 4
+  },
+  {
+   "answer": "Palakollu",
+   "tier": 4
+  },
+  {
+   "answer": "Amalapuram",
+   "tier": 4
+  },
+  {
+   "answer": "Anakapalle",
+   "tier": 4
+  },
+  {
+   "answer": "Bheemunipatnam",
+   "tier": 4
+  },
+  {
+   "answer": "Araku",
+   "tier": 4,
+   "aliases": [
+    "Araku Valley"
+   ]
+  },
+  {
+   "answer": "Siddipet",
+   "tier": 4
+  },
+  {
+   "answer": "Mancherial",
+   "tier": 4
+  },
+  {
+   "answer": "Suryapet",
+   "tier": 4
+  },
+  {
+   "answer": "Miryalaguda",
+   "tier": 4
+  },
+  {
+   "answer": "Jagtial",
+   "tier": 4
+  },
+  {
+   "answer": "Kothagudem",
+   "tier": 4
+  },
+  {
+   "answer": "Bhadrachalam",
+   "tier": 4
+  },
+  {
+   "answer": "Wanaparthy",
+   "tier": 4
+  },
+  {
+   "answer": "Sangareddy",
+   "tier": 4
+  },
+  {
+   "answer": "Zaheerabad",
+   "tier": 4
+  },
+  {
+   "answer": "Kamareddy",
+   "tier": 4
+  },
+  {
+   "answer": "Bodhan",
+   "tier": 4
+  },
+  {
+   "answer": "Malegaon",
+   "tier": 4
+  },
+  {
+   "answer": "Dhule",
+   "tier": 4
+  },
+  {
+   "answer": "Nandurbar",
+   "tier": 4
+  },
+  {
+   "answer": "Bhusawal",
+   "tier": 4
+  },
+  {
+   "answer": "Buldhana",
+   "tier": 4
+  },
+  {
+   "answer": "Washim",
+   "tier": 4
+  },
+  {
+   "answer": "Yavatmal",
+   "tier": 4
+  },
+  {
+   "answer": "Wardha",
+   "tier": 4
+  },
+  {
+   "answer": "Chandrapur",
+   "tier": 4
+  },
+  {
+   "answer": "Gondia",
+   "tier": 4
+  },
+  {
+   "answer": "Bhandara",
+   "tier": 4
+  },
+  {
+   "answer": "Gadchiroli",
+   "tier": 4
+  },
+  {
+   "answer": "Parbhani",
+   "tier": 4
+  },
+  {
+   "answer": "Hingoli",
+   "tier": 4
+  },
+  {
+   "answer": "Beed",
+   "tier": 4
+  },
+  {
+   "answer": "Osmanabad",
+   "tier": 4,
+   "aliases": [
+    "Dharashiv"
+   ]
+  },
+  {
+   "answer": "Baramati",
+   "tier": 4
+  },
+  {
+   "answer": "Karad",
+   "tier": 4
+  },
+  {
+   "answer": "Ichalkaranji",
+   "tier": 4
+  },
+  {
+   "answer": "Panvel",
+   "tier": 4
+  },
+  {
+   "answer": "Ulhasnagar",
+   "tier": 4
+  },
+  {
+   "answer": "Ambernath",
+   "tier": 4
+  },
+  {
+   "answer": "Badlapur",
+   "tier": 4
+  },
+  {
+   "answer": "Dombivli",
+   "tier": 4
+  },
+  {
+   "answer": "Mira-Bhayandar",
+   "tier": 4,
+   "aliases": [
+    "Mira Road"
+   ]
+  },
+  {
+   "answer": "Palghar",
+   "tier": 4
+  },
+  {
+   "answer": "Dahanu",
+   "tier": 4
+  },
+  {
+   "answer": "Murud",
+   "tier": 4
+  },
+  {
+   "answer": "Ganpatipule",
+   "tier": 4
+  },
+  {
+   "answer": "Malvan",
+   "tier": 4
+  },
+  {
+   "answer": "Sawantwadi",
+   "tier": 4
+  },
+  {
+   "answer": "Chiplun",
+   "tier": 4
+  },
+  {
+   "answer": "Dapoli",
+   "tier": 4
+  },
+  {
+   "answer": "Igatpuri",
+   "tier": 4
+  },
+  {
+   "answer": "Trimbak",
+   "tier": 4
+  },
+  {
+   "answer": "Panchgani",
+   "tier": 4
+  },
+  {
+   "answer": "Khandala",
+   "tier": 4
+  },
+  {
+   "answer": "Amboli",
+   "tier": 4
+  },
+  {
+   "answer": "Daulatabad",
+   "tier": 4
+  },
+  {
+   "answer": "Paithan",
+   "tier": 4
+  },
+  {
+   "answer": "Jalna",
+   "tier": 4
+  },
+  {
+   "answer": "Ponda",
+   "tier": 4
+  },
+  {
+   "answer": "Calangute",
+   "tier": 4
+  },
+  {
+   "answer": "Candolim",
+   "tier": 4
+  },
+  {
+   "answer": "Anjuna",
+   "tier": 4
+  },
+  {
+   "answer": "Bicholim",
+   "tier": 4
+  },
+  {
+   "answer": "Pernem",
+   "tier": 4
+  },
+  {
+   "answer": "Canacona",
+   "tier": 4
+  },
+  {
+   "answer": "Old Goa",
+   "tier": 4,
+   "aliases": [
+    "Velha Goa"
+   ]
+  },
+  {
+   "answer": "Hastinapur",
+   "tier": 4
+  },
+  {
+   "answer": "Lothal",
+   "tier": 4
+  },
+  {
+   "answer": "Dholavira",
+   "tier": 4
   }
  ],
  "traps": [
@@ -1744,6 +3481,54 @@
     "Dhaka",
     "Kathmandu",
     "Colombo"
+   ],
+   "reason": "A great city, but not in India."
+  },
+  {
+   "answer": "Orissa",
+   "aliases": [
+    "Karnataka",
+    "Andhra Pradesh",
+    "Telangana",
+    "Madhya Pradesh",
+    "Jharkhand",
+    "Chhattisgarh",
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Haryana",
+    "Sikkim",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Arunachal Pradesh",
+    "Ladakh",
+    "Lakshadweep",
+    "Andaman and Nicobar",
+    "Deccan",
+    "Western Ghats",
+    "Thar Desert",
+    "Sundarbans",
+    "Yamuna",
+    "Narmada",
+    "Godavari",
+    "Kaveri"
+   ],
+   "reason": "A state, region or river, not a city."
+  },
+  {
+   "answer": "Thimphu",
+   "aliases": [
+    "Chittagong",
+    "Rawalpindi",
+    "Peshawar",
+    "Multan",
+    "Taxila",
+    "Mohenjo-daro",
+    "Harappa",
+    "Jaffna",
+    "Pokhara",
+    "Lhasa",
+    "Yangon"
    ],
    "reason": "A great city, but not in India."
   }

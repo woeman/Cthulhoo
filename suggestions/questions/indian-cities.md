@@ -6,14 +6,14 @@ Rules: Any city in India, by its current or former name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (377 answers)
+## Accepted now (786 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
 - Mumbai — Bombay | Mumbay | Bombai
-- Delhi — New Delhi | Dilli | Old Delhi | Dehli | New Dehli | Nayi Dilli
+- Delhi — New Delhi | Dilli | Old Delhi | Dehli | New Dehli | Nayi Dilli | Shahjahanabad
 - Kolkata — Calcutta | Kolkatta | Calcuta | Kalkata
 - Chennai — Madras | Chenai | Chennei
 - Bangalore — Bengaluru | Bengalooru | Banglore | Bangaluru
@@ -34,7 +34,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Navi Mumbai
 - Pimpri-Chinchwad
 - Kalyan
-- Vasai-Virar
+- Vasai-Virar — Bassein
 - Bhiwandi
 - Amravati
 - Akola
@@ -117,7 +117,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coonoor
 - Nellore
 - Kurnool
-- Kakinada
+- Kakinada — Coconada
 - Rajahmundry — Rajamahendravaram
 - Anantapur
 - Kadapa
@@ -262,8 +262,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jhunjhunu
 - Mandawa
 - Tonk
-- Sri Ganganagar
-- Sagar
+- Sri Ganganagar — Ganganagar
+- Sagar — Saugor
 - Rewa
 - Satna
 - Ratlam
@@ -289,7 +289,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Madikeri
 - Kedarnath
 - Badrinath
-- Rajgir
+- Rajgir — Rajagriha
 - Sawai Madhopur
 - Murshidabad
 - Chitrakoot
@@ -297,7 +297,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 3: known to fans (36)
 
 - Lucknow
-- Kanpur
+- Kanpur — Cawnpore
 - Udaipur
 - Jodhpur
 - Jaisalmer
@@ -310,18 +310,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Madurai
 - Coimbatore
 - Thiruvananthapuram — Trivandrum | Tiruvananthapuram | Trivandram
-- Visakhapatnam — Vizag | Vishakhapatnam | Waltair
+- Visakhapatnam — Vizag | Vishakhapatnam | Waltair | Vizagapatam
 - Bhopal
 - Indore
 - Nagpur
-- Patna
+- Patna — Pataliputra | Patliputra
 - Surat
 - Vadodara — Baroda
 - Srinagar
 - Leh
 - Gurgaon — Gurugram
 - Noida
-- Guwahati
+- Guwahati — Gauhati
 - Bhubaneswar
 - Mangalore — Mangaluru
 - Ooty — Ootacamandalam | Udhagamandalam
@@ -333,7 +333,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bodh Gaya — Gaya
 - Hampi
 
-### Tier 4: obscure (62)
+### Tier 4: obscure (471)
 
 - Nashik
 - Aurangabad — Chhatrapati Sambhajinagar
@@ -343,24 +343,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Meerut
 - Ghaziabad
 - Faridabad
-- Jabalpur
+- Jabalpur — Jubbulpore
 - Gwalior
 - Kota
 - Ajmer
 - Pushkar
 - Bikaner
 - Tirupati
-- Vijayawada
+- Vijayawada — Bezwada
 - Guntur
 - Warangal
 - Kozhikode — Calicut
 - Thrissur
 - Alappuzha — Alleppey
-- Kollam
+- Kollam — Quilon
 - Salem
-- Tiruchirappalli — Trichy
+- Tiruchirappalli — Trichy | Trichinopoly
 - Thanjavur — Tanjore
-- Kanchipuram
+- Kanchipuram — Conjeevaram
 - Hubli
 - Belgaum — Belagavi
 - Shillong
@@ -386,7 +386,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mussoorie
 - Nainital
 - Khajuraho
-- Ujjain
+- Ujjain — Ujjayini | Avantika
 - Dwarka
 - Somnath
 - Porbandar
@@ -397,14 +397,425 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bareilly
 - Gorakhpur
 - Ayodhya
+- Kaithal
+- Jind
+- Palwal
+- Bahadurgarh
+- Gurdaspur
+- Barnala
+- Fazilka
+- Abohar
+- Muktsar
+- Sangrur
+- Khanna
+- Rajpura
+- Zirakpur
+- Phagwara
+- Batala
+- Tarn Taran
+- Nabha
+- Malerkotla
+- Rupnagar — Ropar
+- Fatehgarh Sahib
+- Nahan
+- Sundernagar
+- Keylong
+- Kaza
+- Manikaran
+- Kashipur
+- Pithoragarh
+- Bageshwar
+- Champawat
+- Tehri
+- Uttarkashi
+- Joshimath
+- Kotdwar
+- Pauri
+- Lansdowne
+- Chakrata
+- Kausani
+- Mukteshwar
+- Bhimtal
+- Sopore
+- Kupwara
+- Pulwama
+- Kathua
+- Rajouri
+- Poonch
+- Doda
+- Kishtwar
+- Dras — Drass
+- Diskit
+- Churu
+- Pali
+- Nagaur
+- Hanumangarh
+- Banswara
+- Dungarpur
+- Neemrana
+- Osian
+- Jhalawar
+- Dholpur
+- Karauli
+- Dausa
+- Beawar
+- Kishangarh
+- Makrana
+- Sirohi
+- Jalore
+- Pratapgarh
+- Bharuch — Broach
+- Ankleshwar
+- Godhra
+- Dahod
+- Veraval
+- Amreli
+- Botad
+- Gondal
+- Jetpur
+- Okha
+- Mandvi
+- Nadiad
+- Kalol
+- Himmatnagar
+- Modasa
+- Vyara
+- Bardoli
+- Khambhat — Cambay
+- Khandwa
+- Khargone
+- Shivpuri
+- Guna
+- Morena
+- Bhind
+- Datia
+- Damoh
+- Mandsaur
+- Neemuch
+- Hoshangabad — Narmadapuram
+- Sanchi
+- Chanderi
+- Amarkantak
+- Itarsi
+- Betul
+- Seoni
+- Balaghat
+- Shahdol
+- Sidhi
+- Tikamgarh
+- Chhatarpur
+- Mhow
+- Kushinagar
+- Sarnath
+- Fatehpur
+- Unnao
+- Hardoi
+- Lalitpur
+- Orai
+- Mahoba
+- Pilibhit
+- Badaun
+- Sambhal
+- Amroha
+- Bijnor
+- Shamli
+- Baghpat
+- Kasganj
+- Etah
+- Kannauj
+- Farrukhabad
+- Barsana
+- Gokul
+- Govardhan
+- Chunar
+- Bhadohi
+- Amethi
+- Akbarpur
+- Siddharthnagar
+- Maharajganj
+- Mau
+- Robertsganj
+- Nalanda
+- Bihar Sharif
+- Sasaram
+- Dehri
+- Buxar
+- Siwan
+- Gopalganj
+- Bettiah
+- Sitamarhi
+- Madhubani
+- Samastipur
+- Saharsa
+- Katihar
+- Kishanganj
+- Munger
+- Jamalpur
+- Jehanabad
+- Nawada
+- Vaishali
+- Pawapuri
+- Kesaria
+- Giridih
+- Ramgarh
+- Daltonganj — Medininagar
+- Chaibasa
+- Dumka
+- Sahibganj
+- Ghatshila
+- Netarhat
+- Balangir
+- Bhadrak
+- Baripada
+- Jharsuguda
+- Angul
+- Talcher
+- Paradip
+- Koraput
+- Rayagada
+- Gopalpur
+- Kendrapara
+- Jajpur
+- Dhenkanal
+- Keonjhar
+- Bargarh
+- Bankura
+- Purulia
+- Medinipur — Midnapore
+- Tamluk
+- Contai
+- Jalpaiguri
+- Cooch Behar
+- Alipurduar
+- Raiganj
+- Balurghat
+- Baharampur — Berhampore
+- Nabadwip
+- Ranaghat
+- Bishnupur
+- Kalna
+- Katwa
+- Mirik
+- Kurseong
+- Bhatpara
+- Kamarhati
+- Barasat
+- Bidhannagar — Salt Lake
+- Chinsurah — Hooghly
+- Uluberia
+- Diamond Harbour
+- Bandel
+- Dharmanagar
+- Kailashahar
+- Lunglei
+- Champhai
+- Mokokchung
+- Wokha
+- Tuensang
+- Jowai
+- Nongstoin
+- Bomdila
+- Dirang
+- Roing
+- Tezu
+- Naharlagun
+- Thoubal
+- Churachandpur
+- Ukhrul
+- Moreh
+- Sivasagar
+- Golaghat
+- Bongaigaon
+- Dhubri
+- Goalpara
+- Karimganj
+- Haflong
+- Diphu
+- Kokrajhar
+- Barpeta
+- Nalbari
+- North Lakhimpur
+- Mangaldoi
+- Ravangla
+- Lachung
+- Gyalshing
+- Mangan
+- Bagalkot
+- Raichur
+- Koppal
+- Gadag
+- Haveri
+- Dharwad
+- Chitradurga
+- Kolar
+- Chikkaballapur
+- Ramanagara
+- Channapatna
+- Srirangapatna — Seringapatam
+- Shravanabelagola
+- Belur
+- Halebidu
+- Sakleshpur
+- Sirsi
+- Dandeli
+- Murudeshwar
+- Kundapura
+- Puttur
+- Kalpetta
+- Thalassery — Tellicherry
+- Vadakara
+- Ponnani
+- Perinthalmanna
+- Muvattupuzha
+- Kothamangalam
+- Thodupuzha
+- Changanassery
+- Kayamkulam
+- Attingal
+- Neyyattinkara
+- Punalur
+- Adoor
+- Thiruvalla
+- Chalakudy
+- Kodungallur — Cranganore
+- Irinjalakuda
+- Kunnamkulam
+- Ottapalam
+- Shoranur
+- Nilambur
+- Mananthavady
+- Bekal
+- Kumarakom
+- Fort Kochi — Fort Cochin
+- Mattancherry
+- Avadi
+- Tambaram
+- Tiruvannamalai
+- Villupuram
+- Sivakasi
+- Virudhunagar
+- Rajapalayam
+- Srivilliputhur
+- Theni
+- Karaikudi
+- Pudukkottai
+- Ramanathapuram
+- Sivaganga
+- Nagapattinam
+- Velankanni
+- Tiruvarur
+- Mayiladuthurai
+- Pollachi
+- Udumalaipettai
+- Mettupalayam
+- Gobichettipalayam
+- Ambur
+- Vaniyambadi
+- Arakkonam
+- Ranipet
+- Gudiyatham
+- Dharmapuri
+- Tiruchengode
+- Rasipuram
+- Ariyalur
+- Perambalur
+- Karaikal
+- Yanam
+- Tenali
+- Machilipatnam — Masulipatam
+- Bhimavaram
+- Tadepalligudem
+- Narasaraopet
+- Chirala
+- Proddatur
+- Hindupur
+- Dharmavaram
+- Nandyal
+- Adoni
+- Madanapalle
+- Chittoor
+- Srikalahasti
+- Tadipatri
+- Gudivada
+- Palakollu
+- Amalapuram
+- Anakapalle
+- Bheemunipatnam
+- Araku — Araku Valley
+- Siddipet
+- Mancherial
+- Suryapet
+- Miryalaguda
+- Jagtial
+- Kothagudem
+- Bhadrachalam
+- Wanaparthy
+- Sangareddy
+- Zaheerabad
+- Kamareddy
+- Bodhan
+- Malegaon
+- Dhule
+- Nandurbar
+- Bhusawal
+- Buldhana
+- Washim
+- Yavatmal
+- Wardha
+- Chandrapur
+- Gondia
+- Bhandara
+- Gadchiroli
+- Parbhani
+- Hingoli
+- Beed
+- Osmanabad — Dharashiv
+- Baramati
+- Karad
+- Ichalkaranji
+- Panvel
+- Ulhasnagar
+- Ambernath
+- Badlapur
+- Dombivli
+- Mira-Bhayandar — Mira Road
+- Palghar
+- Dahanu
+- Murud
+- Ganpatipule
+- Malvan
+- Sawantwadi
+- Chiplun
+- Dapoli
+- Igatpuri
+- Trimbak
+- Panchgani
+- Khandala
+- Amboli
+- Daulatabad
+- Paithan
+- Jalna
+- Ponda
+- Calangute
+- Candolim
+- Anjuna
+- Bicholim
+- Pernem
+- Canacona
+- Old Goa — Velha Goa
+- Hastinapur
+- Lothal
+- Dholavira
 
 ### Tier 6: rare jackpots (1)
 
 - Fatehpur Sikri
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - India | Kerala | Rajasthan | Punjab | Bengal | Kashmir | Tamil Nadu | Gujarat | Maharashtra | Uttar Pradesh | Bihar | Assam | Ganges | Himalayas — "A state, region or river, not a city."
 - Karachi | Lahore | Islamabad | Dhaka | Kathmandu | Colombo — "A great city, but not in India."
+- Orissa | Karnataka | Andhra Pradesh | Telangana | Madhya Pradesh | Jharkhand | Chhattisgarh | Uttarakhand | Himachal Pradesh | Haryana | Sikkim | Meghalaya | Mizoram | Nagaland | Arunachal Pradesh | Ladakh | Lakshadweep | Andaman and Nicobar | Deccan | Western Ghats | Thar Desert | Sundarbans | Yamuna | Narmada | Godavari | Kaveri — "A state, region or river, not a city."
+- Thimphu | Chittagong | Rawalpindi | Peshawar | Multan | Taxila | Mohenjo-daro | Harappa | Jaffna | Pokhara | Lhasa | Yangon — "A great city, but not in India."

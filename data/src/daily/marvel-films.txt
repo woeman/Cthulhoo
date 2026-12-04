@@ -28,16 +28,16 @@ rules: Any feature film based on Marvel Comics, from the MCU, the X-Men and Spid
 2 Black Widow
 2 Shang-Chi | Shang-Chi and the Legend of the Ten Rings | Shang Chi | Shang-Chi and the Legend of the 10 Rings
 2 Eternals | The Eternals
-2+ Spider-Man: Homecoming / Homecoming | Spider-Man: Far From Home / Far From Home | Spider-Man: No Way Home / No Way Home
+2+ Spider-Man: Homecoming / Homecoming | Spider-Man: Far From Home / Far From Home | Spider-Man: No Way Home / No Way Home / NWH
 2+ Spider-Man: Into the Spider-Verse / Into the Spider-Verse / Spider-Verse | Spider-Man: Across the Spider-Verse / Across the Spider-Verse
 2+ Spider-Man 2 | Spider-Man 3 | The Amazing Spider-Man / Amazing Spider-Man | The Amazing Spider-Man 2 / Amazing Spider-Man 2
 2+ Guardians of the Galaxy Vol. 2 / Guardians of the Galaxy Vol 2 / Guardians 2 / Guardians of the Galaxy Volume 2 / GOTG 2 / GOTG Vol 2 | Guardians of the Galaxy Vol. 3 / Guardians of the Galaxy Vol 3 / Guardians 3 / Guardians of the Galaxy Volume 3 / GOTG 3 / GOTG Vol 3
 2+ Deadpool | Deadpool 2 | Deadpool & Wolverine / Deadpool and Wolverine / Deadpool 3
 2 Logan | Wolverine 3
 2+ X-Men / X Men / Xmen | X2 / X2: X-Men United / X-Men United / X-Men 2 | X-Men: The Last Stand / The Last Stand / X3 / X-Men 3
-2+ X-Men: First Class / First Class | X-Men: Days of Future Past / Days of Future Past | X-Men: Apocalypse | Dark Phoenix / X-Men: Dark Phoenix
+2+ X-Men: First Class / First Class | X-Men: Days of Future Past / Days of Future Past | X-Men: Apocalypse / Apocalypse | Dark Phoenix / X-Men: Dark Phoenix
 2+ X-Men Origins: Wolverine / Wolverine / X-Men Origins / Wolverine Origins | The Wolverine
-2+ Fantastic Four / The Fantastic Four / Fantastic 4 | Fantastic Four: Rise of the Silver Surfer / Rise of the Silver Surfer / Fantastic Four 2 / Fantastic 4: Rise of the Silver Surfer | The Fantastic Four: First Steps / Fantastic Four: First Steps / Fantastic 4 First Steps
+2+ Fantastic Four / The Fantastic Four / Fantastic 4 | Fantastic Four: Rise of the Silver Surfer / Rise of the Silver Surfer / Fantastic Four 2 / Fantastic 4: Rise of the Silver Surfer | The Fantastic Four: First Steps / Fantastic Four: First Steps / Fantastic 4 First Steps / First Steps
 2 Thunderbolts | Thunderbolts* | The New Avengers
 2+ Blade | Blade II / Blade 2 | Blade: Trinity / Blade Trinity / Blade 3
 2+ Venom | Venom: Let There Be Carnage / Let There Be Carnage / Venom 2 | Venom: The Last Dance / Venom 3
@@ -49,10 +49,18 @@ rules: Any feature film based on Marvel Comics, from the MCU, the X-Men and Spid
 3 The New Mutants | New Mutants
 2~ Big Hero 6 :: A Disney film from a Marvel comic. The deep counts it.
 3+ Fant4stic | Captain America 1990 | The Punisher 1989 | Fantastic Four 1994 | Nick Fury: Agent of S.H.I.E.L.D. | Man-Thing | Generation X | Dr Strange 1978 | The Incredible Hulk Returns | The Trial of the Incredible Hulk | The Death of the Incredible Hulk | Spider-Man Strikes Back | Spider-Man: The Dragon's Challenge | Captain America II: Death Too Soon
-4+ Werewolf by Night | The Guardians of the Galaxy Holiday Special | Ultimate Avengers | Planet Hulk | Hulk Versus | Iron Man: Rise of Technovore | Next Avengers | The Invincible Iron Man | Doctor Strange: The Sorcerer Supreme | Thor: Tales of Asgard
+4+ Werewolf by Night | The Guardians of the Galaxy Holiday Special | Ultimate Avengers | Planet Hulk | Hulk Versus / Hulk Vs / Hulk vs Wolverine / Hulk vs Thor | Iron Man: Rise of Technovore | Next Avengers | The Invincible Iron Man | Doctor Strange: The Sorcerer Supreme | Thor: Tales of Asgard
 6 Howard the Duck :: Lucasfilm's 1986 film of Marvel's cigar-smoking duck flopped so hard it became a byword for disaster. Howard returned for cameos in the MCU.
 6 Captain America 1944 | Captain America serial :: Marvel's first screen hero was Captain America in a 1944 Republic serial of 15 chapters, though there he was a district attorney with no shield.
 x Marvel | MCU | Marvel film | Superhero film | Superhero movie | Disney | Stan Lee | Comic | Superhero :: Which film? The deep wants a title.
 x Batman | The Batman | The Dark Knight | Dark Knight | Superman | Man of Steel | Wonder Woman | Aquaman | Joker | Justice League | Shazam | The Flash | Suicide Squad | Watchmen | The Boys :: Not Marvel: that one is DC's, or someone else's.
 # Widened 29 Nov 2026
-2+ Spider-Man: Beyond the Spider-Verse / Beyond the Spider-Verse | Spider-Man: Brand New Day / Spider-Man Brand New Day | Avengers: Doomsday / Avengers Doomsday | Avengers: Secret Wars / Avengers Secret Wars
+2+ Spider-Man: Beyond the Spider-Verse / Beyond the Spider-Verse | Spider-Man: Brand New Day / Spider-Man Brand New Day | Avengers: Doomsday / Avengers Doomsday / Avengers 5 | Avengers: Secret Wars / Avengers Secret Wars / Avengers 6 / Secret Wars
+# Widened 4 Dec 2026 (N36)
+4+ Avengers Confidential: Black Widow & Punisher / Avengers Confidential | Marvel Rising: Secret Warriors / Marvel Rising | Hulk: Where Monsters Dwell | Iron Man & Hulk: Heroes United | Iron Man & Captain America: Heroes United | Ultimate Avengers 2 | Lego Marvel Super Heroes: Maximum Overload | Lego Marvel Avengers: Climate Conundrum | Lego Marvel Avengers: Code Red | Lego Marvel Super Heroes: Black Panther | Spider-Man 1977 / The Amazing Spider-Man 1977 | The Incredible Hulk 1977 | Captain America 1979
+4+~ The Consultant | A Funny Thing Happened on the Way to Thor's Hammer | Item 47 | Agent Carter One-Shot | All Hail the King | Team Thor | I Am Groot :: A Marvel short rather than a feature. The deep allows a short.
+4+~ Kick-Ass | Kick-Ass 2 | Kingsman: The Secret Service / Kingsman | Kingsman: The Golden Circle :: From a comic Marvel published under its Icon imprint. The deep allows the technicality.
+4+~ Men in Black | Men in Black II / Men in Black 2 | Men in Black 3 | Men in Black: International :: Its comic came from Malibu, which Marvel bought in 1994. The deep allows the paperwork.
+4~ 3 Dev Adam | Three Giant Men :: A 1973 Turkish film with Captain America and an evil Spider-Man, licensed by nobody. The deep was there.
+4+~ WandaVision | Loki | Hawkeye | Moon Knight | Ms. Marvel | She-Hulk / She-Hulk: Attorney at Law | Secret Invasion | Echo | Agatha All Along | Ironheart | The Falcon and the Winter Soldier | What If...? | Daredevil: Born Again | X-Men '97 | Agents of S.H.I.E.L.D. | Agent Carter | Jessica Jones | Luke Cage | Iron Fist | The Defenders | Runaways | Cloak & Dagger | Legion | The Gifted | Inhumans | Helstrom :: A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it.
+x Black Adam | Blue Beetle | Green Lantern | Birds of Prey | Constantine | Catwoman | Supergirl | Batman v Superman | Hellboy | Spawn | The Mask | Teenage Mutant Ninja Turtles | Invincible | The Incredibles | Megamind | Unbreakable | Hancock | Chronicle | Sky High | Mystery Men :: Not Marvel: that one is DC's, or someone else's.

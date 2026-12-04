@@ -58,7 +58,11 @@
    "aliases": [
     "Cellulose wall",
     "Cellulose cell wall",
-    "Peptidoglycan wall"
+    "Peptidoglycan wall",
+    "Peptidoglycan",
+    "Murein",
+    "Chitin",
+    "Cellulose"
    ],
    "tier": 1
   },
@@ -227,19 +231,27 @@
     "Microtubule",
     "Spindle fibres",
     "Spindle fibers",
-    "Mitotic spindle"
+    "Mitotic spindle",
+    "Tubulin"
    ],
    "tier": 3
   },
   {
    "answer": "Microfilaments",
    "aliases": [
-    "Actin filaments"
+    "Actin filaments",
+    "Actin",
+    "F-actin"
    ],
    "tier": 3
   },
   {
    "answer": "Intermediate filaments",
+   "aliases": [
+    "Keratin filaments",
+    "Keratin",
+    "Keratin intermediate filaments"
+   ],
    "tier": 3
   },
   {
@@ -264,7 +276,9 @@
     "Leucoplast",
     "Amyloplast",
     "Etioplast",
-    "Proplastid"
+    "Proplastid",
+    "Elaioplast",
+    "Proteinoplast"
    ],
    "tier": 3
   },
@@ -347,6 +361,9 @@
   },
   {
    "answer": "Tonoplast",
+   "aliases": [
+    "Vacuolar membrane"
+   ],
    "tier": 3
   },
   {
@@ -852,6 +869,127 @@
   {
    "answer": "Mitochondrial ribosomes",
    "tier": 3
+  },
+  {
+   "answer": "Euchromatin",
+   "tier": 4
+  },
+  {
+   "answer": "Heterochromatin",
+   "tier": 4
+  },
+  {
+   "answer": "Nucleosome",
+   "tier": 4,
+   "aliases": [
+    "Nucleosomes"
+   ]
+  },
+  {
+   "answer": "Lumen",
+   "tier": 4,
+   "aliases": [
+    "ER lumen"
+   ]
+  },
+  {
+   "answer": "Residual body",
+   "tier": 4
+  },
+  {
+   "answer": "Statolith",
+   "tier": 4,
+   "aliases": [
+    "Statoliths"
+   ]
+  },
+  {
+   "answer": "Raphides",
+   "tier": 4
+  },
+  {
+   "answer": "Endomembrane system",
+   "tier": 4
+  },
+  {
+   "answer": "Chloroplast envelope",
+   "tier": 4
+  },
+  {
+   "answer": "Nuclear pore complex",
+   "tier": 4
+  },
+  {
+   "answer": "Outer membrane",
+   "tier": 4
+  },
+  {
+   "answer": "Lipopolysaccharide",
+   "tier": 4,
+   "aliases": [
+    "LPS"
+   ]
+  },
+  {
+   "answer": "Flagellar motor",
+   "tier": 4
+  },
+  {
+   "answer": "Midpiece",
+   "tier": 4
+  },
+  {
+   "answer": "Axon",
+   "tier": 4
+  },
+  {
+   "answer": "Dendrite",
+   "tier": 4,
+   "aliases": [
+    "Dendrites"
+   ]
+  },
+  {
+   "answer": "Myelin sheath",
+   "tier": 4,
+   "aliases": [
+    "Myelin"
+   ]
+  },
+  {
+   "answer": "Axon terminal",
+   "tier": 4
+  },
+  {
+   "answer": "Soma",
+   "tier": 4,
+   "aliases": [
+    "Cell body"
+   ]
+  },
+  {
+   "answer": "Node of Ranvier",
+   "tier": 4
+  },
+  {
+   "answer": "Synaptic vesicle",
+   "tier": 4,
+   "aliases": [
+    "Synaptic vesicles"
+   ]
+  },
+  {
+   "answer": "Dendritic spine",
+   "tier": 4
+  },
+  {
+   "answer": "Synapse",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The gap between two nerve cells rather than a part of one. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -868,6 +1006,25 @@
     "Bacteria"
    ],
    "reason": "Which part of a cell? The deep wants a name."
+  },
+  {
+   "answer": "Mitosis",
+   "aliases": [
+    "Meiosis",
+    "Osmosis",
+    "Diffusion",
+    "Photosynthesis",
+    "Respiration",
+    "Cell division"
+   ],
+   "reason": "Something a cell does, not a part of it."
+  },
+  {
+   "answer": "Organelle",
+   "aliases": [
+    "Organelles"
+   ],
+   "reason": "That is every part of the cell at once. Which one?"
   }
  ],
  "section": "Cells"

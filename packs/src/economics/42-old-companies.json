@@ -2945,7 +2945,11 @@
   },
   {
    "answer": "Hapag",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Hamburg America Line",
+    "Hamburg-Amerika Linie"
+   ]
   },
   {
    "answer": "Norddeutscher Lloyd",
@@ -3461,6 +3465,2315 @@
   {
    "answer": "Washburn-Crosby",
    "tier": 2
+  },
+  {
+   "answer": "Takeda",
+   "tier": 4
+  },
+  {
+   "answer": "Kao",
+   "tier": 4
+  },
+  {
+   "answer": "Morinaga",
+   "tier": 4
+  },
+  {
+   "answer": "NEC",
+   "tier": 4,
+   "aliases": [
+    "Nippon Electric Company"
+   ]
+  },
+  {
+   "answer": "NYK Line",
+   "tier": 4,
+   "aliases": [
+    "Nippon Yusen"
+   ]
+  },
+  {
+   "answer": "Mikimoto",
+   "tier": 4
+  },
+  {
+   "answer": "Daimaru",
+   "tier": 4
+  },
+  {
+   "answer": "Matsuzakaya",
+   "tier": 4
+  },
+  {
+   "answer": "Sogo",
+   "tier": 4
+  },
+  {
+   "answer": "Isetan",
+   "tier": 4
+  },
+  {
+   "answer": "Kubota",
+   "tier": 4
+  },
+  {
+   "answer": "Tokio Marine",
+   "tier": 4
+  },
+  {
+   "answer": "Yebisu",
+   "tier": 4
+  },
+  {
+   "answer": "Mizkan",
+   "tier": 4
+  },
+  {
+   "answer": "Gekkeikan",
+   "tier": 4
+  },
+  {
+   "answer": "Toraya",
+   "tier": 4
+  },
+  {
+   "answer": "Ippodo",
+   "tier": 4
+  },
+  {
+   "answer": "Yamamotoyama",
+   "tier": 4
+  },
+  {
+   "answer": "Sudo Honke",
+   "tier": 4
+  },
+  {
+   "answer": "Ichimonjiya Wasuke",
+   "tier": 4
+  },
+  {
+   "answer": "Tanaka Iga",
+   "tier": 4
+  },
+  {
+   "answer": "Tong Ren Tang",
+   "tier": 4
+  },
+  {
+   "answer": "Quanjude",
+   "tier": 4
+  },
+  {
+   "answer": "Lee Kum Kee",
+   "tier": 4
+  },
+  {
+   "answer": "Zhang Xiaoquan",
+   "tier": 4
+  },
+  {
+   "answer": "Liubiju",
+   "tier": 4
+  },
+  {
+   "answer": "Daoxiangcun",
+   "tier": 4
+  },
+  {
+   "answer": "Rongbaozhai",
+   "tier": 4
+  },
+  {
+   "answer": "Doosan",
+   "tier": 4
+  },
+  {
+   "answer": "Dongwha",
+   "tier": 4
+  },
+  {
+   "answer": "Woori Bank",
+   "tier": 4
+  },
+  {
+   "answer": "Tata",
+   "tier": 4,
+   "aliases": [
+    "Tata Group",
+    "Tata Sons"
+   ]
+  },
+  {
+   "answer": "Wadia Group",
+   "tier": 4,
+   "aliases": [
+    "Wadia"
+   ]
+  },
+  {
+   "answer": "Godrej",
+   "tier": 4
+  },
+  {
+   "answer": "Dabur",
+   "tier": 4
+  },
+  {
+   "answer": "Kirloskar",
+   "tier": 4
+  },
+  {
+   "answer": "Britannia Industries",
+   "tier": 4,
+   "aliases": [
+    "Britannia biscuits"
+   ]
+  },
+  {
+   "answer": "Bombay Dyeing",
+   "tier": 4
+  },
+  {
+   "answer": "Bombay Burmah",
+   "tier": 4
+  },
+  {
+   "answer": "State Bank of India",
+   "tier": 4,
+   "aliases": [
+    "SBI",
+    "Bank of Calcutta"
+   ]
+  },
+  {
+   "answer": "Allahabad Bank",
+   "tier": 4
+  },
+  {
+   "answer": "Punjab National Bank",
+   "tier": 4,
+   "aliases": [
+    "PNB"
+   ]
+  },
+  {
+   "answer": "Times of India",
+   "tier": 4
+  },
+  {
+   "answer": "The Hindu",
+   "tier": 4
+  },
+  {
+   "answer": "Bombay Stock Exchange",
+   "tier": 4,
+   "aliases": [
+    "BSE"
+   ]
+  },
+  {
+   "answer": "Great Indian Peninsula Railway",
+   "tier": 4
+  },
+  {
+   "answer": "Cox & Kings",
+   "tier": 4
+  },
+  {
+   "answer": "Higginbotham's",
+   "tier": 4
+  },
+  {
+   "answer": "Mohan Meakin",
+   "tier": 4,
+   "aliases": [
+    "Old Monk"
+   ]
+  },
+  {
+   "answer": "De Beers",
+   "tier": 4
+  },
+  {
+   "answer": "Standard Bank",
+   "tier": 4
+  },
+  {
+   "answer": "Old Mutual",
+   "tier": 4
+  },
+  {
+   "answer": "South African Breweries",
+   "tier": 4,
+   "aliases": [
+    "SAB"
+   ]
+  },
+  {
+   "answer": "Castle Lager",
+   "tier": 4
+  },
+  {
+   "answer": "Nedbank",
+   "tier": 4
+  },
+  {
+   "answer": "Groot Constantia",
+   "tier": 4
+  },
+  {
+   "answer": "Ashanti Goldfields",
+   "tier": 4
+  },
+  {
+   "answer": "Elder Dempster",
+   "tier": 4
+  },
+  {
+   "answer": "Ottoman Bank",
+   "tier": 4,
+   "aliases": [
+    "Imperial Ottoman Bank"
+   ]
+  },
+  {
+   "answer": "Suez Canal Company",
+   "tier": 4,
+   "aliases": [
+    "Universal Company of the Maritime Suez Canal"
+   ]
+  },
+  {
+   "answer": "Panama Canal Company",
+   "tier": 4
+  },
+  {
+   "answer": "Russian-American Company",
+   "tier": 4
+  },
+  {
+   "answer": "Nobel Brothers",
+   "tier": 4,
+   "aliases": [
+    "Branobel"
+   ]
+  },
+  {
+   "answer": "Smirnoff",
+   "tier": 4
+  },
+  {
+   "answer": "Red October",
+   "tier": 4,
+   "aliases": [
+    "Einem"
+   ]
+  },
+  {
+   "answer": "Putilov",
+   "tier": 4,
+   "aliases": [
+    "Putilov Works"
+   ]
+  },
+  {
+   "answer": "Imperial Porcelain Factory",
+   "tier": 4,
+   "aliases": [
+    "Lomonosov Porcelain"
+   ]
+  },
+  {
+   "answer": "Tula Arms Plant",
+   "tier": 4
+  },
+  {
+   "answer": "José Cuervo",
+   "tier": 4,
+   "aliases": [
+    "Cuervo"
+   ]
+  },
+  {
+   "answer": "Sauza",
+   "tier": 4
+  },
+  {
+   "answer": "Cuauhtémoc Moctezuma",
+   "tier": 4,
+   "aliases": [
+    "Cerveceria Cuauhtemoc"
+   ]
+  },
+  {
+   "answer": "Banco do Brasil",
+   "tier": 4
+  },
+  {
+   "answer": "Banco de la Nación Argentina",
+   "tier": 4,
+   "aliases": [
+    "Banco Nacion"
+   ]
+  },
+  {
+   "answer": "Quilmes",
+   "tier": 4
+  },
+  {
+   "answer": "Bunge",
+   "tier": 4
+  },
+  {
+   "answer": "Concha y Toro",
+   "tier": 4
+  },
+  {
+   "answer": "Partagás",
+   "tier": 4
+  },
+  {
+   "answer": "H. Upmann",
+   "tier": 4,
+   "aliases": [
+    "Upmann"
+   ]
+  },
+  {
+   "answer": "Romeo y Julieta",
+   "tier": 4
+  },
+  {
+   "answer": "Hoyo de Monterrey",
+   "tier": 4
+  },
+  {
+   "answer": "Appleton Estate",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Gay",
+   "tier": 4
+  },
+  {
+   "answer": "Wray & Nephew",
+   "tier": 4
+  },
+  {
+   "answer": "Myers's rum",
+   "tier": 4
+  },
+  {
+   "answer": "Seagram",
+   "tier": 4,
+   "aliases": [
+    "Seagram's"
+   ]
+  },
+  {
+   "answer": "Sleeman",
+   "tier": 4
+  },
+  {
+   "answer": "Moosehead",
+   "tier": 4
+  },
+  {
+   "answer": "North West Company",
+   "tier": 4
+  },
+  {
+   "answer": "Eaton's",
+   "tier": 4,
+   "aliases": [
+    "T. Eaton Company"
+   ]
+  },
+  {
+   "answer": "Simpson's",
+   "tier": 4
+  },
+  {
+   "answer": "Birks",
+   "tier": 4
+  },
+  {
+   "answer": "Manulife",
+   "tier": 4
+  },
+  {
+   "answer": "Sun Life",
+   "tier": 4
+  },
+  {
+   "answer": "Great-West Life",
+   "tier": 4
+  },
+  {
+   "answer": "Ganong",
+   "tier": 4
+  },
+  {
+   "answer": "Redpath",
+   "tier": 4,
+   "aliases": [
+    "Redpath Sugar"
+   ]
+  },
+  {
+   "answer": "Imperial Oil",
+   "tier": 4
+  },
+  {
+   "answer": "Speight's",
+   "tier": 4
+  },
+  {
+   "answer": "Whittaker's",
+   "tier": 4
+  },
+  {
+   "answer": "Edmonds",
+   "tier": 4
+  },
+  {
+   "answer": "Kirkcaldie & Stains",
+   "tier": 4
+  },
+  {
+   "answer": "Ballantynes",
+   "tier": 4
+  },
+  {
+   "answer": "Shaw Savill",
+   "tier": 4
+  },
+  {
+   "answer": "Bendigo Bank",
+   "tier": 4,
+   "aliases": [
+    "Bendigo and Adelaide Bank"
+   ]
+  },
+  {
+   "answer": "QBE",
+   "tier": 4
+  },
+  {
+   "answer": "Howard Smith",
+   "tier": 4
+  },
+  {
+   "answer": "AGL",
+   "tier": 4,
+   "aliases": [
+    "Australian Gas Light Company"
+   ]
+  },
+  {
+   "answer": "Brambles",
+   "tier": 4
+  },
+  {
+   "answer": "Rio Tinto",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Lyell",
+   "tier": 4
+  },
+  {
+   "answer": "Swan Brewery",
+   "tier": 4,
+   "aliases": [
+    "Swan Lager"
+   ]
+  },
+  {
+   "answer": "West End Brewery",
+   "tier": 4,
+   "aliases": [
+    "West End Draught"
+   ]
+  },
+  {
+   "answer": "Uncle Tobys",
+   "tier": 4
+  },
+  {
+   "answer": "Akubra",
+   "tier": 4
+  },
+  {
+   "answer": "Driza-Bone",
+   "tier": 4
+  },
+  {
+   "answer": "Blundstone",
+   "tier": 4,
+   "aliases": [
+    "Blundstones"
+   ]
+  },
+  {
+   "answer": "John Martin's",
+   "tier": 4
+  },
+  {
+   "answer": "Gowings",
+   "tier": 4
+  },
+  {
+   "answer": "John Sands",
+   "tier": 4
+  },
+  {
+   "answer": "The Argus",
+   "tier": 4
+  },
+  {
+   "answer": "The Bulletin",
+   "tier": 4
+  },
+  {
+   "answer": "The Advertiser",
+   "tier": 4
+  },
+  {
+   "answer": "The Mercury",
+   "tier": 4
+  },
+  {
+   "answer": "The West Australian",
+   "tier": 4
+  },
+  {
+   "answer": "Sydney Stock Exchange",
+   "tier": 4
+  },
+  {
+   "answer": "Melbourne Stock Exchange",
+   "tier": 4
+  },
+  {
+   "answer": "Bank of Van Diemen's Land",
+   "tier": 4
+  },
+  {
+   "answer": "Hatchards",
+   "tier": 4
+  },
+  {
+   "answer": "Blackwell's",
+   "tier": 4
+  },
+  {
+   "answer": "Peter Jones",
+   "tier": 4
+  },
+  {
+   "answer": "Harvey Nichols",
+   "tier": 4
+  },
+  {
+   "answer": "Jenners",
+   "tier": 4
+  },
+  {
+   "answer": "Kendals",
+   "tier": 4
+  },
+  {
+   "answer": "Bentalls",
+   "tier": 4
+  },
+  {
+   "answer": "Fenwick",
+   "tier": 4
+  },
+  {
+   "answer": "House of Fraser",
+   "tier": 4
+  },
+  {
+   "answer": "Army & Navy Stores",
+   "tier": 4
+  },
+  {
+   "answer": "Whiteleys",
+   "tier": 4
+  },
+  {
+   "answer": "Mappin & Webb",
+   "tier": 4
+  },
+  {
+   "answer": "Smythson",
+   "tier": 4
+  },
+  {
+   "answer": "Penhaligon's",
+   "tier": 4
+  },
+  {
+   "answer": "Geo F Trumper",
+   "tier": 4,
+   "aliases": [
+    "Trumper's"
+   ]
+  },
+  {
+   "answer": "D R Harris",
+   "tier": 4
+  },
+  {
+   "answer": "Whittard",
+   "tier": 4,
+   "aliases": [
+    "Whittard of Chelsea"
+   ]
+  },
+  {
+   "answer": "Crawford's biscuits",
+   "tier": 4
+  },
+  {
+   "answer": "Walkers Shortbread",
+   "tier": 4
+  },
+  {
+   "answer": "Tunnock's",
+   "tier": 4
+  },
+  {
+   "answer": "Mackintosh's",
+   "tier": 4,
+   "aliases": [
+    "Mackintosh"
+   ]
+  },
+  {
+   "answer": "Callard & Bowser",
+   "tier": 4
+  },
+  {
+   "answer": "Fisherman's Friend",
+   "tier": 4
+  },
+  {
+   "answer": "Uncle Joe's Mint Balls",
+   "tier": 4
+  },
+  {
+   "answer": "Spillers",
+   "tier": 4
+  },
+  {
+   "answer": "A.G. Barr",
+   "tier": 4,
+   "aliases": [
+    "AG Barr",
+    "Irn-Bru"
+   ]
+  },
+  {
+   "answer": "R. White's",
+   "tier": 4
+  },
+  {
+   "answer": "Robinsons squash",
+   "tier": 4
+  },
+  {
+   "answer": "Young's brewery",
+   "tier": 4
+  },
+  {
+   "answer": "Adnams",
+   "tier": 4
+  },
+  {
+   "answer": "Marston's",
+   "tier": 4
+  },
+  {
+   "answer": "Theakston",
+   "tier": 4,
+   "aliases": [
+    "Theakston's"
+   ]
+  },
+  {
+   "answer": "Samuel Smith",
+   "tier": 4,
+   "aliases": [
+    "Samuel Smith's"
+   ]
+  },
+  {
+   "answer": "Timothy Taylor",
+   "tier": 4
+  },
+  {
+   "answer": "Wadworth",
+   "tier": 4
+  },
+  {
+   "answer": "Hook Norton",
+   "tier": 4
+  },
+  {
+   "answer": "Harveys brewery",
+   "tier": 4
+  },
+  {
+   "answer": "Thwaites",
+   "tier": 4
+  },
+  {
+   "answer": "Tennent's",
+   "tier": 4
+  },
+  {
+   "answer": "McEwan's",
+   "tier": 4
+  },
+  {
+   "answer": "Belhaven",
+   "tier": 4
+  },
+  {
+   "answer": "Glenmorangie",
+   "tier": 4
+  },
+  {
+   "answer": "Talisker",
+   "tier": 4
+  },
+  {
+   "answer": "Lagavulin",
+   "tier": 4
+  },
+  {
+   "answer": "Ardbeg",
+   "tier": 4
+  },
+  {
+   "answer": "Bowmore",
+   "tier": 4
+  },
+  {
+   "answer": "Highland Park",
+   "tier": 4
+  },
+  {
+   "answer": "Glenfarclas",
+   "tier": 4
+  },
+  {
+   "answer": "Bell's whisky",
+   "tier": 4
+  },
+  {
+   "answer": "Teacher's",
+   "tier": 4,
+   "aliases": [
+    "Teachers whisky"
+   ]
+  },
+  {
+   "answer": "Famous Grouse",
+   "tier": 4
+  },
+  {
+   "answer": "William Grant & Sons",
+   "tier": 4,
+   "aliases": [
+    "Grant's whisky"
+   ]
+  },
+  {
+   "answer": "Ballantine's",
+   "tier": 4
+  },
+  {
+   "answer": "Haig",
+   "tier": 4,
+   "aliases": [
+    "John Haig"
+   ]
+  },
+  {
+   "answer": "White Horse whisky",
+   "tier": 4
+  },
+  {
+   "answer": "Tullamore D.E.W.",
+   "tier": 4
+  },
+  {
+   "answer": "Powers whiskey",
+   "tier": 4
+  },
+  {
+   "answer": "Kilbeggan",
+   "tier": 4
+  },
+  {
+   "answer": "Booth's gin",
+   "tier": 4
+  },
+  {
+   "answer": "Greenall's",
+   "tier": 4
+  },
+  {
+   "answer": "Smithwick's",
+   "tier": 4
+  },
+  {
+   "answer": "Murphy's",
+   "tier": 4,
+   "aliases": [
+    "Murphy's stout"
+   ]
+  },
+  {
+   "answer": "Beamish",
+   "tier": 4
+  },
+  {
+   "answer": "Harland and Wolff",
+   "tier": 4
+  },
+  {
+   "answer": "Bewley's",
+   "tier": 4
+  },
+  {
+   "answer": "Camus",
+   "tier": 4
+  },
+  {
+   "answer": "Otard",
+   "tier": 4
+  },
+  {
+   "answer": "Grand Marnier",
+   "tier": 4
+  },
+  {
+   "answer": "Cointreau",
+   "tier": 4
+  },
+  {
+   "answer": "Bénédictine",
+   "tier": 4
+  },
+  {
+   "answer": "Chartreuse",
+   "tier": 4
+  },
+  {
+   "answer": "Pernod",
+   "tier": 4
+  },
+  {
+   "answer": "Lillet",
+   "tier": 4
+  },
+  {
+   "answer": "Noilly Prat",
+   "tier": 4
+  },
+  {
+   "answer": "Dubonnet",
+   "tier": 4
+  },
+  {
+   "answer": "Pol Roger",
+   "tier": 4
+  },
+  {
+   "answer": "Perrier-Jouët",
+   "tier": 4
+  },
+  {
+   "answer": "Louis Roederer",
+   "tier": 4,
+   "aliases": [
+    "Roederer"
+   ]
+  },
+  {
+   "answer": "Billecart-Salmon",
+   "tier": 4
+  },
+  {
+   "answer": "Gosset",
+   "tier": 4
+  },
+  {
+   "answer": "Charles Heidsieck",
+   "tier": 4
+  },
+  {
+   "answer": "Château Lafite",
+   "tier": 4,
+   "aliases": [
+    "Lafite Rothschild"
+   ]
+  },
+  {
+   "answer": "Château Margaux",
+   "tier": 4
+  },
+  {
+   "answer": "Château Latour",
+   "tier": 4
+  },
+  {
+   "answer": "Haut-Brion",
+   "tier": 4,
+   "aliases": [
+    "Château Haut-Brion"
+   ]
+  },
+  {
+   "answer": "Château d'Yquem",
+   "tier": 4,
+   "aliases": [
+    "Yquem"
+   ]
+  },
+  {
+   "answer": "Mouton Rothschild",
+   "tier": 4
+  },
+  {
+   "answer": "Crédit Agricole",
+   "tier": 4
+  },
+  {
+   "answer": "Banque de France",
+   "tier": 4
+  },
+  {
+   "answer": "Paribas",
+   "tier": 4
+  },
+  {
+   "answer": "Lanvin",
+   "tier": 4
+  },
+  {
+   "answer": "House of Worth",
+   "tier": 4,
+   "aliases": [
+    "Worth"
+   ]
+  },
+  {
+   "answer": "Goyard",
+   "tier": 4
+  },
+  {
+   "answer": "Moynat",
+   "tier": 4
+  },
+  {
+   "answer": "Lancel",
+   "tier": 4
+  },
+  {
+   "answer": "BHV",
+   "tier": 4,
+   "aliases": [
+    "Bazar de l'Hôtel de Ville"
+   ]
+  },
+  {
+   "answer": "Hédiard",
+   "tier": 4
+  },
+  {
+   "answer": "Panhard",
+   "tier": 4
+  },
+  {
+   "answer": "De Dion-Bouton",
+   "tier": 4
+  },
+  {
+   "answer": "Schneider-Creusot",
+   "tier": 4,
+   "aliases": [
+    "Schneider et Cie"
+   ]
+  },
+  {
+   "answer": "Opinel",
+   "tier": 4
+  },
+  {
+   "answer": "LU",
+   "tier": 4,
+   "aliases": [
+    "Lefèvre-Utile"
+   ]
+  },
+  {
+   "answer": "Poulain",
+   "tier": 4
+  },
+  {
+   "answer": "Menier",
+   "tier": 4
+  },
+  {
+   "answer": "Maille",
+   "tier": 4
+  },
+  {
+   "answer": "Grey Poupon",
+   "tier": 4
+  },
+  {
+   "answer": "Badoit",
+   "tier": 4
+  },
+  {
+   "answer": "Vittel",
+   "tier": 4
+  },
+  {
+   "answer": "Larousse",
+   "tier": 4
+  },
+  {
+   "answer": "Le Figaro",
+   "tier": 4
+  },
+  {
+   "answer": "Havas",
+   "tier": 4
+  },
+  {
+   "answer": "Lumière",
+   "tier": 4
+  },
+  {
+   "answer": "French Line",
+   "tier": 4,
+   "aliases": [
+    "Compagnie Générale Transatlantique"
+   ]
+  },
+  {
+   "answer": "Messageries Maritimes",
+   "tier": 4
+  },
+  {
+   "answer": "Bols",
+   "tier": 4
+  },
+  {
+   "answer": "De Kuyper",
+   "tier": 4
+  },
+  {
+   "answer": "Bavaria",
+   "tier": 4
+  },
+  {
+   "answer": "Verkade",
+   "tier": 4
+  },
+  {
+   "answer": "Van Lanschot",
+   "tier": 4
+  },
+  {
+   "answer": "Holland America Line",
+   "tier": 4
+  },
+  {
+   "answer": "C&A",
+   "tier": 4
+  },
+  {
+   "answer": "V&D",
+   "tier": 4,
+   "aliases": [
+    "Vroom & Dreesmann"
+   ]
+  },
+  {
+   "answer": "De Bijenkorf",
+   "tier": 4,
+   "aliases": [
+    "Bijenkorf"
+   ]
+  },
+  {
+   "answer": "Albert Heijn",
+   "tier": 4
+  },
+  {
+   "answer": "Brill",
+   "tier": 4
+  },
+  {
+   "answer": "Van Nelle",
+   "tier": 4
+  },
+  {
+   "answer": "Royal Delft",
+   "tier": 4,
+   "aliases": [
+    "De Porceleyne Fles"
+   ]
+  },
+  {
+   "answer": "Côte d'Or",
+   "tier": 4
+  },
+  {
+   "answer": "Callebaut",
+   "tier": 4
+  },
+  {
+   "answer": "Delhaize",
+   "tier": 4
+  },
+  {
+   "answer": "Solvay",
+   "tier": 4
+  },
+  {
+   "answer": "Société Générale de Belgique",
+   "tier": 4
+  },
+  {
+   "answer": "Gevaert",
+   "tier": 4
+  },
+  {
+   "answer": "FN Herstal",
+   "tier": 4,
+   "aliases": [
+    "Fabrique Nationale"
+   ]
+  },
+  {
+   "answer": "Rochefort",
+   "tier": 4
+  },
+  {
+   "answer": "Westvleteren",
+   "tier": 4
+  },
+  {
+   "answer": "Affligem",
+   "tier": 4
+  },
+  {
+   "answer": "Het Anker",
+   "tier": 4
+  },
+  {
+   "answer": "Red Star Line",
+   "tier": 4
+  },
+  {
+   "answer": "Zurich Insurance",
+   "tier": 4,
+   "aliases": [
+    "Zurich"
+   ]
+  },
+  {
+   "answer": "Swiss Life",
+   "tier": 4
+  },
+  {
+   "answer": "Julius Baer",
+   "tier": 4,
+   "aliases": [
+    "Julius Bär"
+   ]
+  },
+  {
+   "answer": "Pictet",
+   "tier": 4
+  },
+  {
+   "answer": "Lombard Odier",
+   "tier": 4
+  },
+  {
+   "answer": "Wegelin",
+   "tier": 4
+  },
+  {
+   "answer": "Wander",
+   "tier": 4,
+   "aliases": [
+    "Ovomaltine",
+    "Ovaltine"
+   ]
+  },
+  {
+   "answer": "Wenger",
+   "tier": 4
+  },
+  {
+   "answer": "Girard-Perregaux",
+   "tier": 4
+  },
+  {
+   "answer": "Chopard",
+   "tier": 4
+  },
+  {
+   "answer": "Piaget",
+   "tier": 4
+  },
+  {
+   "answer": "Baume & Mercier",
+   "tier": 4
+  },
+  {
+   "answer": "Breitling",
+   "tier": 4
+  },
+  {
+   "answer": "Bally",
+   "tier": 4
+  },
+  {
+   "answer": "Schindler",
+   "tier": 4
+  },
+  {
+   "answer": "Sulzer",
+   "tier": 4
+  },
+  {
+   "answer": "Georg Fischer",
+   "tier": 4
+  },
+  {
+   "answer": "Brown, Boveri",
+   "tier": 4,
+   "aliases": [
+    "BBC"
+   ]
+  },
+  {
+   "answer": "Rhaetian Railway",
+   "tier": 4
+  },
+  {
+   "answer": "Royal Copenhagen",
+   "tier": 4
+  },
+  {
+   "answer": "Orrefors",
+   "tier": 4
+  },
+  {
+   "answer": "Kosta",
+   "tier": 4,
+   "aliases": [
+    "Kosta Boda"
+   ]
+  },
+  {
+   "answer": "Husqvarna",
+   "tier": 4
+  },
+  {
+   "answer": "Atlas Copco",
+   "tier": 4
+  },
+  {
+   "answer": "ASEA",
+   "tier": 4
+  },
+  {
+   "answer": "Alfa Laval",
+   "tier": 4
+  },
+  {
+   "answer": "Sandvik",
+   "tier": 4
+  },
+  {
+   "answer": "Bofors",
+   "tier": 4
+  },
+  {
+   "answer": "Handelsbanken",
+   "tier": 4
+  },
+  {
+   "answer": "SEB",
+   "tier": 4,
+   "aliases": [
+    "Skandinaviska Enskilda Banken"
+   ]
+  },
+  {
+   "answer": "Fazer",
+   "tier": 4
+  },
+  {
+   "answer": "Iittala",
+   "tier": 4
+  },
+  {
+   "answer": "Arabia porcelain",
+   "tier": 4
+  },
+  {
+   "answer": "Fiskars",
+   "tier": 4
+  },
+  {
+   "answer": "Stockmann",
+   "tier": 4
+  },
+  {
+   "answer": "Sinebrychoff",
+   "tier": 4
+  },
+  {
+   "answer": "Wärtsilä",
+   "tier": 4
+  },
+  {
+   "answer": "Freia",
+   "tier": 4
+  },
+  {
+   "answer": "Ringnes",
+   "tier": 4
+  },
+  {
+   "answer": "Mustad",
+   "tier": 4
+  },
+  {
+   "answer": "DNB",
+   "tier": 4,
+   "aliases": [
+    "Den norske Bank"
+   ]
+  },
+  {
+   "answer": "Kongsberg",
+   "tier": 4
+  },
+  {
+   "answer": "Orkla",
+   "tier": 4
+  },
+  {
+   "answer": "Haniel",
+   "tier": 4
+  },
+  {
+   "answer": "Leica",
+   "tier": 4,
+   "aliases": [
+    "Leitz"
+   ]
+  },
+  {
+   "answer": "Miele",
+   "tier": 4
+  },
+  {
+   "answer": "Lambertz",
+   "tier": 4
+  },
+  {
+   "answer": "Niederegger",
+   "tier": 4
+  },
+  {
+   "answer": "Blüthner",
+   "tier": 4
+  },
+  {
+   "answer": "Henschel",
+   "tier": 4
+  },
+  {
+   "answer": "Borsig",
+   "tier": 4
+  },
+  {
+   "answer": "Schott",
+   "tier": 4
+  },
+  {
+   "answer": "Ravensburger",
+   "tier": 4
+  },
+  {
+   "answer": "NSU",
+   "tier": 4
+  },
+  {
+   "answer": "Horch",
+   "tier": 4
+  },
+  {
+   "answer": "Adler",
+   "tier": 4
+  },
+  {
+   "answer": "Dresdner Bank",
+   "tier": 4
+  },
+  {
+   "answer": "Hofbräu",
+   "tier": 4,
+   "aliases": [
+    "Hofbräuhaus"
+   ]
+  },
+  {
+   "answer": "Augustiner",
+   "tier": 4
+  },
+  {
+   "answer": "Hacker-Pschorr",
+   "tier": 4
+  },
+  {
+   "answer": "Weltenburger",
+   "tier": 4,
+   "aliases": [
+    "Weltenburg Abbey"
+   ]
+  },
+  {
+   "answer": "Franziskaner",
+   "tier": 4
+  },
+  {
+   "answer": "Radeberger",
+   "tier": 4
+  },
+  {
+   "answer": "Veltins",
+   "tier": 4
+  },
+  {
+   "answer": "Jever",
+   "tier": 4
+  },
+  {
+   "answer": "Underberg",
+   "tier": 4
+  },
+  {
+   "answer": "Einbecker",
+   "tier": 4
+  },
+  {
+   "answer": "Jacobs Kaffee",
+   "tier": 4
+  },
+  {
+   "answer": "Piaggio",
+   "tier": 4
+  },
+  {
+   "answer": "Ansaldo",
+   "tier": 4
+  },
+  {
+   "answer": "Breda",
+   "tier": 4
+  },
+  {
+   "answer": "Marzotto",
+   "tier": 4
+  },
+  {
+   "answer": "Borsalino",
+   "tier": 4
+  },
+  {
+   "answer": "Fernet-Branca",
+   "tier": 4,
+   "aliases": [
+    "Branca"
+   ]
+  },
+  {
+   "answer": "Cinzano",
+   "tier": 4
+  },
+  {
+   "answer": "Carpano",
+   "tier": 4
+  },
+  {
+   "answer": "Strega",
+   "tier": 4
+  },
+  {
+   "answer": "Galliano",
+   "tier": 4
+  },
+  {
+   "answer": "Nardini",
+   "tier": 4
+  },
+  {
+   "answer": "Lavazza",
+   "tier": 4
+  },
+  {
+   "answer": "Caffè Florian",
+   "tier": 4,
+   "aliases": [
+    "Florian"
+   ]
+  },
+  {
+   "answer": "Antico Caffè Greco",
+   "tier": 4,
+   "aliases": [
+    "Caffe Greco"
+   ]
+  },
+  {
+   "answer": "Venchi",
+   "tier": 4
+  },
+  {
+   "answer": "Caffarel",
+   "tier": 4
+  },
+  {
+   "answer": "Galbani",
+   "tier": 4
+  },
+  {
+   "answer": "Buitoni",
+   "tier": 4
+  },
+  {
+   "answer": "Bertolli",
+   "tier": 4
+  },
+  {
+   "answer": "De Cecco",
+   "tier": 4
+  },
+  {
+   "answer": "Garofalo",
+   "tier": 4
+  },
+  {
+   "answer": "Voiello",
+   "tier": 4
+  },
+  {
+   "answer": "Cirio",
+   "tier": 4
+  },
+  {
+   "answer": "Menabrea",
+   "tier": 4
+  },
+  {
+   "answer": "Generali",
+   "tier": 4,
+   "aliases": [
+    "Assicurazioni Generali"
+   ]
+  },
+  {
+   "answer": "Banco di Napoli",
+   "tier": 4
+  },
+  {
+   "answer": "Ricordi",
+   "tier": 4
+  },
+  {
+   "answer": "Bormioli",
+   "tier": 4
+  },
+  {
+   "answer": "Santa Maria Novella",
+   "tier": 4
+  },
+  {
+   "answer": "Mahou",
+   "tier": 4
+  },
+  {
+   "answer": "Estrella Damm",
+   "tier": 4,
+   "aliases": [
+    "Damm"
+   ]
+  },
+  {
+   "answer": "San Miguel",
+   "tier": 4
+  },
+  {
+   "answer": "Osborne",
+   "tier": 4
+  },
+  {
+   "answer": "González Byass",
+   "tier": 4,
+   "aliases": [
+    "Tio Pepe"
+   ]
+  },
+  {
+   "answer": "Marqués de Riscal",
+   "tier": 4
+  },
+  {
+   "answer": "Banco Santander",
+   "tier": 4,
+   "aliases": [
+    "Santander"
+   ]
+  },
+  {
+   "answer": "BBVA",
+   "tier": 4,
+   "aliases": [
+    "Banco de Bilbao"
+   ]
+  },
+  {
+   "answer": "Sobrino de Botín",
+   "tier": 4,
+   "aliases": [
+    "Botin"
+   ]
+  },
+  {
+   "answer": "Vista Alegre",
+   "tier": 4
+  },
+  {
+   "answer": "Bertrand bookshop",
+   "tier": 4,
+   "aliases": [
+    "Livraria Bertrand"
+   ]
+  },
+  {
+   "answer": "Pastéis de Belém",
+   "tier": 4
+  },
+  {
+   "answer": "Croft",
+   "tier": 4
+  },
+  {
+   "answer": "Warre's",
+   "tier": 4
+  },
+  {
+   "answer": "Fonseca",
+   "tier": 4
+  },
+  {
+   "answer": "Cockburn's",
+   "tier": 4
+  },
+  {
+   "answer": "Demel",
+   "tier": 4
+  },
+  {
+   "answer": "Sacher",
+   "tier": 4,
+   "aliases": [
+    "Hotel Sacher"
+   ]
+  },
+  {
+   "answer": "Manner",
+   "tier": 4
+  },
+  {
+   "answer": "Julius Meinl",
+   "tier": 4,
+   "aliases": [
+    "Meinl"
+   ]
+  },
+  {
+   "answer": "Swarovski",
+   "tier": 4
+  },
+  {
+   "answer": "Riedel",
+   "tier": 4
+  },
+  {
+   "answer": "Thonet",
+   "tier": 4
+  },
+  {
+   "answer": "Lobmeyr",
+   "tier": 4
+  },
+  {
+   "answer": "Augarten",
+   "tier": 4
+  },
+  {
+   "answer": "Steyr",
+   "tier": 4
+  },
+  {
+   "answer": "Stiegl",
+   "tier": 4
+  },
+  {
+   "answer": "Gösser",
+   "tier": 4
+  },
+  {
+   "answer": "Ottakringer",
+   "tier": 4
+  },
+  {
+   "answer": "Erste Bank",
+   "tier": 4
+  },
+  {
+   "answer": "Škoda",
+   "tier": 4,
+   "aliases": [
+    "Skoda Works"
+   ]
+  },
+  {
+   "answer": "Tatra",
+   "tier": 4
+  },
+  {
+   "answer": "Moser",
+   "tier": 4
+  },
+  {
+   "answer": "Becherovka",
+   "tier": 4
+  },
+  {
+   "answer": "Staropramen",
+   "tier": 4
+  },
+  {
+   "answer": "Kozel",
+   "tier": 4
+  },
+  {
+   "answer": "Bata",
+   "tier": 4
+  },
+  {
+   "answer": "Laurin & Klement",
+   "tier": 4
+  },
+  {
+   "answer": "Koh-i-Noor Hardtmuth",
+   "tier": 4
+  },
+  {
+   "answer": "Zwack",
+   "tier": 4,
+   "aliases": [
+    "Unicum"
+   ]
+  },
+  {
+   "answer": "Herend",
+   "tier": 4
+  },
+  {
+   "answer": "Zsolnay",
+   "tier": 4
+  },
+  {
+   "answer": "Ganz",
+   "tier": 4
+  },
+  {
+   "answer": "Tungsram",
+   "tier": 4
+  },
+  {
+   "answer": "Gerbeaud",
+   "tier": 4
+  },
+  {
+   "answer": "Wedel",
+   "tier": 4,
+   "aliases": [
+    "E. Wedel"
+   ]
+  },
+  {
+   "answer": "Żywiec",
+   "tier": 4
+  },
+  {
+   "answer": "Okocim",
+   "tier": 4
+  },
+  {
+   "answer": "Blikle",
+   "tier": 4
+  },
+  {
+   "answer": "Wyborowa",
+   "tier": 4
+  },
+  {
+   "answer": "Lorillard",
+   "tier": 4
+  },
+  {
+   "answer": "Philip Morris",
+   "tier": 4
+  },
+  {
+   "answer": "R. J. Reynolds",
+   "tier": 4
+  },
+  {
+   "answer": "American Tobacco Company",
+   "tier": 4
+  },
+  {
+   "answer": "Old Forester",
+   "tier": 4
+  },
+  {
+   "answer": "Buffalo Trace",
+   "tier": 4
+  },
+  {
+   "answer": "Morton Salt",
+   "tier": 4
+  },
+  {
+   "answer": "Arm & Hammer",
+   "tier": 4,
+   "aliases": [
+    "Church & Dwight"
+   ]
+  },
+  {
+   "answer": "King Arthur Flour",
+   "tier": 4,
+   "aliases": [
+    "King Arthur Baking"
+   ]
+  },
+  {
+   "answer": "Borden",
+   "tier": 4
+  },
+  {
+   "answer": "Carnation",
+   "tier": 4
+  },
+  {
+   "answer": "Libby's",
+   "tier": 4
+  },
+  {
+   "answer": "Welch's",
+   "tier": 4
+  },
+  {
+   "answer": "Smucker's",
+   "tier": 4
+  },
+  {
+   "answer": "Postum",
+   "tier": 4,
+   "aliases": [
+    "Post cereals"
+   ]
+  },
+  {
+   "answer": "French's mustard",
+   "tier": 4
+  },
+  {
+   "answer": "Oscar Mayer",
+   "tier": 4
+  },
+  {
+   "answer": "Vernors",
+   "tier": 4
+  },
+  {
+   "answer": "Whitman's",
+   "tier": 4
+  },
+  {
+   "answer": "Necco",
+   "tier": 4
+  },
+  {
+   "answer": "Cracker Jack",
+   "tier": 4
+  },
+  {
+   "answer": "Entenmann's",
+   "tier": 4
+  },
+  {
+   "answer": "Becton Dickinson",
+   "tier": 4
+  },
+  {
+   "answer": "Bausch & Lomb",
+   "tier": 4
+  },
+  {
+   "answer": "Corning",
+   "tier": 4
+  },
+  {
+   "answer": "PPG",
+   "tier": 4,
+   "aliases": [
+    "Pittsburgh Plate Glass"
+   ]
+  },
+  {
+   "answer": "Sherwin-Williams",
+   "tier": 4
+  },
+  {
+   "answer": "Benjamin Moore",
+   "tier": 4
+  },
+  {
+   "answer": "Underwood",
+   "tier": 4
+  },
+  {
+   "answer": "Baldwin Piano",
+   "tier": 4
+  },
+  {
+   "answer": "Conn",
+   "tier": 4
+  },
+  {
+   "answer": "Marlin",
+   "tier": 4
+  },
+  {
+   "answer": "Browning",
+   "tier": 4
+  },
+  {
+   "answer": "Schwinn",
+   "tier": 4
+  },
+  {
+   "answer": "Studebaker",
+   "tier": 4
+  },
+  {
+   "answer": "Oldsmobile",
+   "tier": 4
+  },
+  {
+   "answer": "Packard",
+   "tier": 4
+  },
+  {
+   "answer": "Pierce-Arrow",
+   "tier": 4
+  },
+  {
+   "answer": "Mack Trucks",
+   "tier": 4
+  },
+  {
+   "answer": "MassMutual",
+   "tier": 4
+  },
+  {
+   "answer": "Northwestern Mutual",
+   "tier": 4
+  },
+  {
+   "answer": "John Hancock",
+   "tier": 4
+  },
+  {
+   "answer": "Penn Mutual",
+   "tier": 4
+  },
+  {
+   "answer": "Marshall Field's",
+   "tier": 4
+  },
+  {
+   "answer": "Wanamaker's",
+   "tier": 4
+  },
+  {
+   "answer": "Filene's",
+   "tier": 4
+  },
+  {
+   "answer": "Gimbels",
+   "tier": 4
+  },
+  {
+   "answer": "Washington Post",
+   "tier": 4
+  },
+  {
+   "answer": "Associated Press",
+   "tier": 4
+  },
+  {
+   "answer": "Scribner's",
+   "tier": 4,
+   "aliases": [
+    "Scribner"
+   ]
+  },
+  {
+   "answer": "Little, Brown",
+   "tier": 4
+  },
+  {
+   "answer": "Putnam",
+   "tier": 4
+  },
+  {
+   "answer": "Doubleday",
+   "tier": 4
+  },
+  {
+   "answer": "Merriam-Webster",
+   "tier": 4
+  },
+  {
+   "answer": "Crayola",
+   "tier": 4,
+   "aliases": [
+    "Binney & Smith"
+   ]
+  },
+  {
+   "answer": "Louisville Slugger",
+   "tier": 4,
+   "aliases": [
+    "Hillerich & Bradsby"
+   ]
+  },
+  {
+   "answer": "Pinkerton",
+   "tier": 4,
+   "aliases": [
+    "Pinkertons"
+   ]
+  },
+  {
+   "answer": "Brink's",
+   "tier": 4
+  },
+  {
+   "answer": "New York Central",
+   "tier": 4
+  },
+  {
+   "answer": "Erie Railroad",
+   "tier": 4
+  },
+  {
+   "answer": "Santa Fe Railway",
+   "tier": 4,
+   "aliases": [
+    "Atchison, Topeka and Santa Fe"
+   ]
+  },
+  {
+   "answer": "Southern Pacific",
+   "tier": 4
+  },
+  {
+   "answer": "Northern Pacific",
+   "tier": 4
+  },
+  {
+   "answer": "Great Northern Railway",
+   "tier": 4
+  },
+  {
+   "answer": "Illinois Central",
+   "tier": 4
+  },
+  {
+   "answer": "Reading Railroad",
+   "tier": 4
+  },
+  {
+   "answer": "Panama Railroad",
+   "tier": 4
+  },
+  {
+   "answer": "Sveriges Riksbank",
+   "tier": 4,
+   "aliases": [
+    "Riksbank"
+   ]
+  },
+  {
+   "answer": "Bank of Japan",
+   "tier": 4
+  },
+  {
+   "answer": "Banca d'Italia",
+   "tier": 4,
+   "aliases": [
+    "Bank of Italy"
+   ]
+  },
+  {
+   "answer": "Reichsbank",
+   "tier": 4
+  },
+  {
+   "answer": "Bank of Spain",
+   "tier": 4,
+   "aliases": [
+    "Banco de España"
+   ]
+  },
+  {
+   "answer": "First Bank of the United States",
+   "tier": 4,
+   "aliases": [
+    "Bank of the United States"
+   ]
+  },
+  {
+   "answer": "Bank of North America",
+   "tier": 4
+  },
+  {
+   "answer": "Paris Bourse",
+   "tier": 4
+  },
+  {
+   "answer": "Frankfurt Stock Exchange",
+   "tier": 4
+  },
+  {
+   "answer": "Vienna Stock Exchange",
+   "tier": 4
+  },
+  {
+   "answer": "Tokyo Stock Exchange",
+   "tier": 4
+  },
+  {
+   "answer": "St. Peter Stiftskeller",
+   "tier": 4,
+   "aliases": [
+    "Stiftskeller St. Peter"
+   ]
+  },
+  {
+   "answer": "Staffelter Hof",
+   "tier": 4
+  },
+  {
+   "answer": "Monnaie de Paris",
+   "tier": 4,
+   "aliases": [
+    "Paris Mint"
+   ]
+  },
+  {
+   "answer": "Ye Olde Trip to Jerusalem",
+   "tier": 4
+  },
+  {
+   "answer": "Tuttle Farm",
+   "tier": 4
+  },
+  {
+   "answer": "Rolls-Royce",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Rolls and Royce shook hands in 1904 and founded the firm in 1906. Too late, but the deep was offered a lift."
+    }
+   ]
+  },
+  {
+   "answer": "IBM",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "IBM took its name in 1911, though the firms it grew from were ticking in the 1880s. The deep accepts the family tree."
+    }
+   ]
+  },
+  {
+   "answer": "General Motors",
+   "aliases": [
+    "GM"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Founded in 1908. Too late, but the deep was outvoted by the board."
+    }
+   ]
+  },
+  {
+   "answer": "Boeing",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "William Boeing got off the ground in 1916, well past the deadline. The deep waved it through security anyway."
+    }
+   ]
+  },
+  {
+   "answer": "BMW",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "BMW began in 1916. Too young, but it overtook the deep before it could object."
+    }
+   ]
   }
  ],
  "traps": [
@@ -3494,6 +5807,28 @@
     "Qantas",
     "Coles",
     "Disney"
+   ],
+   "reason": "Far too young: the deep wants a firm from before 1900."
+  },
+  {
+   "answer": "Adidas",
+   "aliases": [
+    "Starbucks",
+    "Walmart",
+    "Netflix",
+    "Twitter",
+    "Atlassian",
+    "Canva",
+    "KFC",
+    "Red Bull",
+    "Ferrari",
+    "Porsche",
+    "Hyundai",
+    "Lamborghini",
+    "Gucci",
+    "Prada",
+    "Bunnings",
+    "Kmart"
    ],
    "reason": "Far too young: the deep wants a firm from before 1900."
   }

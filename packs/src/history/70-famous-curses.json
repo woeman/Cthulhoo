@@ -104,7 +104,9 @@
   {
    "answer": "Curse of the Black Pearl",
    "aliases": [
-    "Black Pearl"
+    "Black Pearl",
+    "Aztec gold",
+    "Cursed Aztec gold"
    ],
    "tier": 2,
    "lenient": [
@@ -147,7 +149,10 @@
    "aliases": [
     "Otzi's curse",
     "Iceman's curse",
-    "Curse of Ötzi"
+    "Curse of Ötzi",
+    "Ötzi",
+    "Iceman",
+    "Ötzi the Iceman"
    ],
    "tier": 2
   },
@@ -158,7 +163,9 @@
     "Timur's tomb",
     "Timur's curse",
     "Curse of Timur",
-    "Tomb of Timur"
+    "Tomb of Timur",
+    "Tamerlane",
+    "Timur"
    ],
    "tier": 2
   },
@@ -360,7 +367,8 @@
    "aliases": [
     "Lost Dutchman's Gold Mine",
     "Lost Dutchman mine",
-    "Lost Dutchman curse"
+    "Lost Dutchman curse",
+    "Lost Dutchman"
    ],
    "tier": 3
   },
@@ -602,7 +610,8 @@
    "answer": "Cruciatus Curse",
    "tier": 3,
    "aliases": [
-    "Cruciatus"
+    "Cruciatus",
+    "Crucio"
    ]
   },
   {
@@ -688,14 +697,17 @@
    "answer": "Titanic curse",
    "tier": 3,
    "aliases": [
-    "Curse of the Titanic"
+    "Curse of the Titanic",
+    "Titanic"
    ]
   },
   {
    "answer": "Habsburg curse",
    "tier": 3,
    "aliases": [
-    "Curse of the Habsburgs"
+    "Curse of the Habsburgs",
+    "Hapsburg curse",
+    "Curse of the Hapsburgs"
    ]
   },
   {
@@ -755,6 +767,521 @@
      "line": "More a sailor's dread than a true curse. The deep, being fond of sailors, counts it."
     }
    ]
+  },
+  {
+   "answer": "Curse of 1940",
+   "tier": 4,
+   "aliases": [
+    "Rangers curse"
+   ]
+  },
+  {
+   "answer": "Curse of Muldoon",
+   "tier": 4,
+   "aliases": [
+    "Muldoon curse"
+   ]
+  },
+  {
+   "answer": "Andretti curse",
+   "tier": 4,
+   "aliases": [
+    "Curse of the Andrettis"
+   ]
+  },
+  {
+   "answer": "Curse of Norm Smith",
+   "tier": 4,
+   "aliases": [
+    "Norm Smith curse",
+    "Melbourne Demons curse"
+   ]
+  },
+  {
+   "answer": "Curse of Scotland",
+   "tier": 4,
+   "aliases": [
+    "Nine of diamonds"
+   ]
+  },
+  {
+   "answer": "Commentator's curse",
+   "tier": 4
+  },
+  {
+   "answer": "Heisman curse",
+   "tier": 4,
+   "aliases": [
+    "Heisman Trophy curse"
+   ]
+  },
+  {
+   "answer": "Oscar curse",
+   "tier": 4,
+   "aliases": [
+    "Oscar love curse",
+    "Best Actress curse"
+   ]
+  },
+  {
+   "answer": "Best New Artist curse",
+   "tier": 4,
+   "aliases": [
+    "Grammy curse"
+   ]
+  },
+  {
+   "answer": "Pelé's prediction curse",
+   "tier": 4,
+   "aliases": [
+    "Curse of Pelé's predictions"
+   ]
+  },
+  {
+   "answer": "World Cup holders curse",
+   "tier": 4,
+   "aliases": [
+    "Defending champions curse"
+   ]
+  },
+  {
+   "answer": "Unlucky Mummy",
+   "tier": 4,
+   "aliases": [
+    "Curse of the Unlucky Mummy",
+    "Mummy of Amen-Ra"
+   ]
+  },
+  {
+   "answer": "Curse of King Casimir",
+   "tier": 4,
+   "aliases": [
+    "Casimir curse",
+    "King Casimir",
+    "Casimir IV"
+   ]
+  },
+  {
+   "answer": "Grimaldi curse",
+   "tier": 4,
+   "aliases": [
+    "Curse of the Grimaldis"
+   ]
+  },
+  {
+   "answer": "Black Orlov",
+   "tier": 4,
+   "aliases": [
+    "Curse of the Black Orlov",
+    "Eye of Brahma"
+   ]
+  },
+  {
+   "answer": "Woman from Lemb",
+   "tier": 4,
+   "aliases": [
+    "Lady of Lemb"
+   ]
+  },
+  {
+   "answer": "Conjure Chest",
+   "tier": 4
+  },
+  {
+   "answer": "Mandy the doll",
+   "tier": 4,
+   "aliases": [
+    "Mandy doll"
+   ]
+  },
+  {
+   "answer": "Petrified Forest curse",
+   "tier": 4,
+   "aliases": [
+    "Petrified wood curse"
+   ]
+  },
+  {
+   "answer": "Bhangarh Fort",
+   "tier": 4,
+   "aliases": [
+    "Bhangarh curse",
+    "Bhangarh"
+   ]
+  },
+  {
+   "answer": "Kuldhara",
+   "tier": 4,
+   "aliases": [
+    "Kuldhara curse"
+   ]
+  },
+  {
+   "answer": "Bell Witch",
+   "tier": 4,
+   "aliases": [
+    "Bell Witch curse"
+   ]
+  },
+  {
+   "answer": "Curse tablets",
+   "tier": 4,
+   "aliases": [
+    "Defixiones",
+    "Bath curse tablets"
+   ]
+  },
+  {
+   "answer": "Ring of Silvianus",
+   "tier": 4,
+   "aliases": [
+    "Vyne ring"
+   ]
+  },
+  {
+   "answer": "The Monkey's Paw",
+   "tier": 4
+  },
+  {
+   "answer": "Hound of the Baskervilles",
+   "tier": 4,
+   "aliases": [
+    "Baskerville curse",
+    "Curse of the Baskervilles"
+   ]
+  },
+  {
+   "answer": "House of Usher",
+   "tier": 4,
+   "aliases": [
+    "Fall of the House of Usher"
+   ]
+  },
+  {
+   "answer": "The One Ring",
+   "tier": 4,
+   "aliases": [
+    "Isildur's Bane"
+   ]
+  },
+  {
+   "answer": "Fiona's curse",
+   "tier": 4,
+   "aliases": [
+    "Shrek curse"
+   ]
+  },
+  {
+   "answer": "Davy Jones",
+   "tier": 4,
+   "aliases": [
+    "Davy Jones' Locker",
+    "Davy Jones's Locker"
+   ]
+  },
+  {
+   "answer": "Curse of Macha",
+   "tier": 4,
+   "aliases": [
+    "Macha's curse"
+   ]
+  },
+  {
+   "answer": "Curse of Tantalus",
+   "tier": 4,
+   "aliases": [
+    "Tantalus"
+   ]
+  },
+  {
+   "answer": "Curse of Oedipus",
+   "tier": 4,
+   "aliases": [
+    "House of Thebes",
+    "Labdacid curse",
+    "Oedipus",
+    "Oedipus curse"
+   ]
+  },
+  {
+   "answer": "Curse of Narcissus",
+   "tier": 4,
+   "aliases": [
+    "Narcissus"
+   ]
+  },
+  {
+   "answer": "Curse of Tithonus",
+   "tier": 4,
+   "aliases": [
+    "Tithonus"
+   ]
+  },
+  {
+   "answer": "Picture of Dorian Gray",
+   "tier": 4,
+   "aliases": [
+    "Dorian Gray"
+   ]
+  },
+  {
+   "answer": "Sectumsempra",
+   "tier": 4
+  },
+  {
+   "answer": "Petrificus Totalus",
+   "tier": 4,
+   "aliases": [
+    "Full Body-Bind Curse"
+   ]
+  },
+  {
+   "answer": "Bat-Bogey Hex",
+   "tier": 4
+  },
+  {
+   "answer": "Furnunculus",
+   "tier": 4
+  },
+  {
+   "answer": "Curse of Strahd",
+   "tier": 4
+  },
+  {
+   "answer": "The Curse of Monkey Island",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "Curse of the Were-Rabbit",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "Curse of Chucky",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "The Curse of Frankenstein",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "Curse of the Pink Panther",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "Curse of the Golden Flower",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "The Curse of the Jade Scorpion",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "Night of the Demon",
+   "tier": 4,
+   "aliases": [
+    "Curse of the Demon"
+   ],
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "It Follows",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "Drag Me to Hell",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "Thinner",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "Smile",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "Hocus Pocus",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "Harry Potter and the Cursed Child",
+   "tier": 4,
+   "aliases": [
+    "Cursed Child"
+   ],
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "Curse of Atuk",
+   "tier": 4,
+   "aliases": [
+    "Atuk curse"
+   ],
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "The Omen curse",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "The Crow curse",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "The Blair Witch",
+   "tier": 4,
+   "aliases": [
+    "Blair Witch curse"
+   ],
+   "lenient": [
+    {
+     "line": "A curse with its own film poster. The deep has seen it twice."
+    }
+   ]
+  },
+  {
+   "answer": "Black cat",
+   "tier": 4,
+   "aliases": [
+    "Black cats"
+   ],
+   "lenient": [
+    {
+     "line": "Bad luck rather than a curse with a name. The deep crosses its path anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Friday the 13th",
+   "tier": 4,
+   "aliases": [
+    "Friday 13th"
+   ],
+   "lenient": [
+    {
+     "line": "Bad luck rather than a curse with a name. The deep crosses its path anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Seven years bad luck",
+   "tier": 4,
+   "aliases": [
+    "Broken mirror"
+   ],
+   "lenient": [
+    {
+     "line": "Bad luck rather than a curse with a name. The deep crosses its path anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Walking under a ladder",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Bad luck rather than a curse with a name. The deep crosses its path anyway."
+    }
+   ]
+  },
+  {
+   "answer": "The F-word",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Wrong kind of curse, but undeniably famous. The deep lets it through, blushing."
+    }
+   ]
+  },
+  {
+   "answer": "Vampirism",
+   "tier": 4,
+   "aliases": [
+    "Vampire",
+    "Vampire curse"
+   ]
   }
  ],
  "traps": [
@@ -769,6 +1296,16 @@
     "Evil eye"
    ],
    "reason": "Which curse? The deep wants a name."
+  },
+  {
+   "answer": "Swearing",
+   "aliases": [
+    "Swear word",
+    "Profanity",
+    "Cuss word",
+    "Bad word"
+   ],
+   "reason": "A different kind of curse. The deep wants a hex with a name."
   }
  ],
  "section": "World"

@@ -4,15 +4,15 @@ category: science
 flavor: Phosphor, foxfire and the lights of the abyss. Down here, everything that lives makes its own light.
 rules: Any living thing, substance or object that gives off its own light in the dark, glows after charging, or is known for glowing.
 ---
-1 Firefly | Fireflies | Lightning bug | Lightning bugs | Firefly beetle | Lampyridae
-1 Glow-worm | Glow worm | Glowworms | Glow worms | NZ glowworm | Arachnocampa
+1 Firefly | Fireflies | Lightning bug | Lightning bugs | Firefly beetle | Lampyridae | Photinus | Photuris | Synchronous fireflies | Lampyris
+1 Glow-worm | Glow worm | Glowworms | Glow worms | NZ glowworm | Arachnocampa | Lampyris noctiluca | Common glow-worm
 1 Glow stick | Glowstick | Glow sticks | Light stick | Chemical light | Cyalume
 1 Stars | Star | Glow-in-the-dark stars | Glow stars | Ceiling stars | Plastic stars
 1+~ Moon | The Moon :: It only reflects the sun, but the deep has gazed at it for ages. Allowed.
 2 Anglerfish | Angler fish | Angler | Anglerfishes | Deep sea anglerfish
 2 Jellyfish | Jelly | Comb jelly | Ctenophore | Jellyfishes | Crystal jelly | Aequorea | Comb jellies
 2 Bioluminescent plankton | Plankton | Dinoflagellates | Sea sparkle | Noctiluca | Bioluminescence | Glowing plankton | Phytoplankton | Glowing waves | Blue tears | Glowing algae
-2 Glowing mushrooms | Ghost fungus | Fungi | Fungus | Ghost mushroom | Foxfire | Bioluminescent fungi | Mushrooms | Glowing fungi | Glowing fungus | Honey fungus | Jack-o'-lantern mushroom | Bitter oyster | Mycena
+2 Glowing mushrooms | Ghost fungus | Fungi | Fungus | Ghost mushroom | Foxfire | Bioluminescent fungi | Mushrooms | Glowing fungi | Glowing fungus | Honey fungus | Jack-o'-lantern mushroom | Bitter oyster | Mycena | Mycena chlorophos | Green pepe | Omphalotus | Panellus | Armillaria | Fairy fire | Shining wood | Bleeding fairy helmet
 2 Luminous watch | Watch hands | Watch | Clock face | Luminous dial | Luminous watch hands | Watch face
 2 Phosphorus | Phosphorous | White phosphorus | Phosphor | Phosphorescence
 2 Radium | Radium paint | Radium dial | Radium girls
@@ -21,7 +21,7 @@ rules: Any living thing, substance or object that gives off its own light in the
 2 Scorpions | Scorpion | Scorpions under UV
 2 Lava | Magma | Volcano | Molten lava | Molten rock
 2 Embers | Coals | Hot coals | Glowing embers
-2+~ Cat's eyes | Cats eyes :: They only reflect light, but the deep is not here to argue.
+2+~ Cat's eyes / Road reflectors / Reflectors / Road studs / Raised pavement markers / Eyeshine / Tapetum lucidum | Cats eyes :: They only reflect light, but the deep is not here to argue.
 2 Exit sign | Exit signs | Emergency exit sign
 2 Light switch | Light switches
 2 Glow paint | Luminous paint | Glow-in-the-dark paint | Glow-in-the-dark | Strontium aluminate | Zinc sulfide | Zinc sulphide | Luminous ink
@@ -35,13 +35,13 @@ rules: Any living thing, substance or object that gives off its own light in the
 2 Lightning | Lightning bolt | Ball lightning
 2 Comets | Comet | Comet tail
 2+~ Ghost | Ghosts :: The deep has seen a few glowing ones, so it counts.
-2 Will-o'-the-wisp | Will o' the wisp | Ignis fatuus | Marsh gas | Min Min light | Wisp | Ghost lights | Spook lights | Marfa lights
-2 Squid | Vampire squid | Firefly squid | Hawaiian bobtail squid | Bobtail squid | Glowing squid
+2 Will-o'-the-wisp | Will o' the wisp | Ignis fatuus | Marsh gas | Min Min light | Wisp | Ghost lights | Spook lights | Marfa lights | Corpse candle | Corpse candles | Corpse lights | Feu follet | Irrlicht | Boitata | Chir Batti | Hinkypunk
+2 Squid | Vampire squid | Firefly squid | Hawaiian bobtail squid | Bobtail squid | Glowing squid | Sparkling enope squid
 3 Lanternfish | Lantern fish | Myctophid | Lanternfishes
 3 Dragonfish | Black dragonfish | Stoplight loosejaw | Loosejaw
 3 Deep sea fish | Viperfish | Hatchetfish | Deep sea creatures | Flashlight fish | Barreleye
 3 Krill | Euphausiids
-3 Sharks | Lantern shark | Cookiecutter shark | Glowing shark | Kitefin shark | Swell shark | Velvet belly
+3 Sharks | Lantern shark | Cookiecutter shark | Glowing shark | Kitefin shark | Swell shark | Velvet belly | Ninja lanternshark
 3 Click beetle | Headlight beetle | Cucujo
 3 Millipede | Motyxia
 3 Sea pens | Sea pen
@@ -53,7 +53,7 @@ rules: Any living thing, substance or object that gives off its own light in the
 3 Cherenkov radiation | Nuclear reactor | Cerenkov radiation | Reactor | Spent fuel
 3 Luminol | Blood under luminol
 3 Glow-in-the-dark toys | Glow toys | Glow bracelet | Glow necklace | Glow ball | Glow-in-the-dark stickers | Glow stickers | Glow-in-the-dark skeleton | Glow-in-the-dark t-shirt | Glow in the dark shoes | Glow-in-the-dark frisbee | Glow-in-the-dark yo-yo | Glow golf balls
-3 Fluorescent rocks | Fluorite | Willemite | Calcite | Fluorescent minerals | Glowing rocks | Autunite | Scheelite | Hackmanite
+3 Fluorescent rocks | Fluorite | Willemite | Calcite | Fluorescent minerals | Glowing rocks | Autunite | Scheelite | Hackmanite | Sodalite | Ruby | Rubies | Benitoite | Aragonite | Scapolite | Franklin minerals
 3+~ Platypus / Platypuses / Flying squirrels / Springhare | Wombats :: Their fur glows under UV light, not in pure dark. The deep was surprised too.
 3 Waitomo Caves | Glowworm caves | Waitomo | Waitomo Glowworm Caves | Glowworm Grotto | Te Anau caves
 3 Mosquito Bay | Bioluminescent bay | Vaadhoo | Glowing beach | Bioluminescent beach | Luminous Lagoon | Jervis Bay
@@ -65,3 +65,11 @@ x Light | Dark | Darkness | Glow | Shine | Night | Sun | The sun :: Which thing?
 3+ Green fluorescent protein / GFP | Luciferin | Luciferase | Aequorin | Firefly luciferase | Glowing bacteria / Bioluminescent bacteria / Vibrio fischeri / Aliivibrio | Photobacterium | Glowing snail / Glowing snails / Quantula | Fireworm / Fire worm | Pyrosome / Pyrosomes / Sea pickle / Fire body | Siphonophore / Siphonophores | Sea pansy | Cockroaches / Glowing cockroach / Lucihormetica | Rotting wood / Rotten wood / Glowing wood | Airglow | Zodiacal light | Gegenschein | St Elmo's fire / Saint Elmo's fire | Jack-o'-lantern / Jack-o-lantern / Pumpkin lantern / Carved pumpkin | Lantern man | Hitodama | Kitsunebi | Brown Mountain lights | Hessdalen lights | Naga fireballs | Neon paint | Glow tape | Glow in the dark tape | Emergency lighting | Flare / Flares / Distress flare | Sparklers / Sparkler | Fireworks
 # Widened 29 Nov 2026
 3+ Lava lamp | Plasma ball / Plasma globe | Fluorescent tube / Fluorescent light / Fluoro | LEDs | Laser / Lasers | Black light / Blacklight / UV light | Molten metal / Molten iron / Red-hot iron / Glowing metal / Forge | Furnace / Kiln | Toaster | Electric stove / Hot plate | Bar heater / Radiant heater | Cigarette / Cigar | Incense | Barbecue / BBQ | Oil lamp / Kerosene lamp | Gas lamp | Bunsen burner | Magnesium | Sodium lamp / Sodium lights | Lightsaber / Light saber | Rudolph's nose / Rudolph | Tinker Bell | Arc reactor | Microwave clock / Digital clock | Standby light | Milky Way | Shooting stars / Shooting star / Meteors | Nebula / Nebulae | Galaxies / Galaxy | Noctilucent clouds | Milky seas | Glowing frog | Firefly petunia | Brittle star | Fungus gnat | Atolla jellyfish | Bristlemouth | Glow-in-the-dark nail polish | UV tattoo / Glow tattoo | Wint-O-Green Life Savers / Wintergreen Life Savers | Fluorescence | Luminescence / Bioluminescent | Chemiluminescence | Phosphorescent | Radioactive waste | Plutonium | Spirit orbs / Orbs | Ectoplasm
+# Widened 4 Dec 2026 (N36)
+4+ Glowing earthworm / Luminous earthworm | Glowing centipede / Geophilus | Fire beetle | Clusterwink snail / Clusterwink | Pinecone fish | Ponyfish | Midshipman fish / Plainfin midshipman | Gulper eel / Pelican eel | Stauroteuthis / Glowing octopus | Glowing sea cucumber | Copepods / Copepod | Deep-sea shrimp / Glowing shrimp / Acanthephyra | Tomopteris | Green bomber worm / Swima | Helmet jellyfish / Periphylla | Black seadevil | Sirius | Polaris / North Star | Betelgeuse | Quasar / Quasars | Pulsar / Pulsars | Supernova / Supernovae | Magnetar | White dwarf | Red giant | Red sprites / Sprites | Blue jets | Earthquake lights | Matches / Match | Lighter / Zippo | Pilot light | Charcoal | Tiki torch | Diya / Diyas | Paper lanterns / Sky lanterns | Hurricane lamp | Gas mantle | Promethium | Polonium | Actinium | Curium | Fluorescein | Antifreeze | Banknotes under UV | Optical brighteners / White shirts under UV | Glow slime | Glow putty | Glow-in-the-dark pebbles / Glow stones | Glowing roads / Glow-in-the-dark road markings | Fishing lures / Glow lure / Glow-in-the-dark lures | Light-up shoes / Light-up sneakers | Backlit keyboard / Keyboard backlight | RGB lighting / RGB | Router lights / Modem lights | Smoke alarm light / Smoke detector light / Smoke alarm / Smoke detector | Charger light | Alarm clock / Clock radio | Smartwatch | Fibre optic lamp / Fiber optic lamp / Fibre optics | Headlights | Tail lights / Brake lights | Traffic lights | Street lights / Streetlamp | Vending machine | Bike lights | Glow bowling / Cosmic bowling | Blacklight poster / UV poster | Kryptonite | Green Lantern ring / Green Lantern | Tesseract | Sting / Bilbo's sword | Phial of Galadriel / Galadriel's phial | Silmaril / Silmarils | Patronus | Lumos | E.T.'s finger | Eye of Sauron | Flux capacitor | Light cycle / Tron | Glowing Ones / Glowing One | Nuka-Cola Quantum | Flubber | Na'vi
+4+~ Hawksbill turtle / Sea turtle / Sea turtles | Puffin / Puffins | Bilby / Bilbies | Echidna / Echidnas | Tasmanian devil | Opossum / Opossums | Chameleon / Chameleons | Pumpkin toadlet | Polka-dot tree frog :: It glows under UV light rather than in true dark. The deep was startled all the same.
+4~ Hope Diamond :: It glows red for a while after a dose of UV light. The deep approves of cursed jewels that glow.
+4~ Venus | Evening star | Morning star :: It only reflects the sun, like the Moon. The deep allows the brightest planet.
+4~ Hi-vis vest | High-vis | Hi-vis | Reflective vest :: It only shines when light hits it, but the deep saw it coming a mile off.
+4~ Humans | Human body :: People give off light a thousand times too faint to see. The deep, with better eyes, counts it.
+4~ The Colour Out of Space | Color out of space :: Lovecraft's unearthly colour glowed in the well at night. The deep knows it personally.

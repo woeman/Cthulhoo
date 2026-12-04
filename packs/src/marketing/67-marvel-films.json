@@ -245,7 +245,8 @@
    "answer": "Spider-Man: No Way Home",
    "tier": 2,
    "aliases": [
-    "No Way Home"
+    "No Way Home",
+    "NWH"
    ]
   },
   {
@@ -359,7 +360,10 @@
   },
   {
    "answer": "X-Men: Apocalypse",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Apocalypse"
+   ]
   },
   {
    "answer": "Dark Phoenix",
@@ -393,7 +397,8 @@
    "answer": "The Fantastic Four: First Steps",
    "tier": 2,
    "aliases": [
-    "Fantastic 4 First Steps"
+    "Fantastic 4 First Steps",
+    "First Steps"
    ]
   },
   {
@@ -574,7 +579,12 @@
   },
   {
    "answer": "Hulk Versus",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Hulk Vs",
+    "Hulk vs Wolverine",
+    "Hulk vs Thor"
+   ]
   },
   {
    "answer": "Iron Man: Rise of Technovore",
@@ -622,11 +632,466 @@
   },
   {
    "answer": "Avengers: Doomsday",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Avengers 5"
+   ]
   },
   {
    "answer": "Avengers: Secret Wars",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Avengers 6",
+    "Secret Wars"
+   ]
+  },
+  {
+   "answer": "Avengers Confidential: Black Widow & Punisher",
+   "tier": 4,
+   "aliases": [
+    "Avengers Confidential"
+   ]
+  },
+  {
+   "answer": "Marvel Rising: Secret Warriors",
+   "tier": 4,
+   "aliases": [
+    "Marvel Rising"
+   ]
+  },
+  {
+   "answer": "Hulk: Where Monsters Dwell",
+   "tier": 4
+  },
+  {
+   "answer": "Iron Man & Hulk: Heroes United",
+   "tier": 4
+  },
+  {
+   "answer": "Iron Man & Captain America: Heroes United",
+   "tier": 4
+  },
+  {
+   "answer": "Ultimate Avengers 2",
+   "tier": 4
+  },
+  {
+   "answer": "Lego Marvel Super Heroes: Maximum Overload",
+   "tier": 4
+  },
+  {
+   "answer": "Lego Marvel Avengers: Climate Conundrum",
+   "tier": 4
+  },
+  {
+   "answer": "Lego Marvel Avengers: Code Red",
+   "tier": 4
+  },
+  {
+   "answer": "Lego Marvel Super Heroes: Black Panther",
+   "tier": 4
+  },
+  {
+   "answer": "Spider-Man 1977",
+   "tier": 4,
+   "aliases": [
+    "The Amazing Spider-Man 1977"
+   ]
+  },
+  {
+   "answer": "The Incredible Hulk 1977",
+   "tier": 4
+  },
+  {
+   "answer": "Captain America 1979",
+   "tier": 4
+  },
+  {
+   "answer": "The Consultant",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel short rather than a feature. The deep allows a short."
+    }
+   ]
+  },
+  {
+   "answer": "A Funny Thing Happened on the Way to Thor's Hammer",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel short rather than a feature. The deep allows a short."
+    }
+   ]
+  },
+  {
+   "answer": "Item 47",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel short rather than a feature. The deep allows a short."
+    }
+   ]
+  },
+  {
+   "answer": "Agent Carter One-Shot",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel short rather than a feature. The deep allows a short."
+    }
+   ]
+  },
+  {
+   "answer": "All Hail the King",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel short rather than a feature. The deep allows a short."
+    }
+   ]
+  },
+  {
+   "answer": "Team Thor",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel short rather than a feature. The deep allows a short."
+    }
+   ]
+  },
+  {
+   "answer": "I Am Groot",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel short rather than a feature. The deep allows a short."
+    }
+   ]
+  },
+  {
+   "answer": "Kick-Ass",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From a comic Marvel published under its Icon imprint. The deep allows the technicality."
+    }
+   ]
+  },
+  {
+   "answer": "Kick-Ass 2",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From a comic Marvel published under its Icon imprint. The deep allows the technicality."
+    }
+   ]
+  },
+  {
+   "answer": "Kingsman: The Secret Service",
+   "tier": 4,
+   "aliases": [
+    "Kingsman"
+   ],
+   "lenient": [
+    {
+     "line": "From a comic Marvel published under its Icon imprint. The deep allows the technicality."
+    }
+   ]
+  },
+  {
+   "answer": "Kingsman: The Golden Circle",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From a comic Marvel published under its Icon imprint. The deep allows the technicality."
+    }
+   ]
+  },
+  {
+   "answer": "Men in Black",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Its comic came from Malibu, which Marvel bought in 1994. The deep allows the paperwork."
+    }
+   ]
+  },
+  {
+   "answer": "Men in Black II",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Its comic came from Malibu, which Marvel bought in 1994. The deep allows the paperwork."
+    }
+   ]
+  },
+  {
+   "answer": "Men in Black 3",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Its comic came from Malibu, which Marvel bought in 1994. The deep allows the paperwork."
+    }
+   ]
+  },
+  {
+   "answer": "Men in Black: International",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Its comic came from Malibu, which Marvel bought in 1994. The deep allows the paperwork."
+    }
+   ]
+  },
+  {
+   "answer": "3 Dev Adam",
+   "aliases": [
+    "Three Giant Men"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A 1973 Turkish film with Captain America and an evil Spider-Man, licensed by nobody. The deep was there."
+    }
+   ]
+  },
+  {
+   "answer": "WandaVision",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Loki",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hawkeye",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Moon Knight",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ms. Marvel",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "She-Hulk",
+   "tier": 4,
+   "aliases": [
+    "She-Hulk: Attorney at Law"
+   ],
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Secret Invasion",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Echo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Agatha All Along",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ironheart",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "The Falcon and the Winter Soldier",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "What If...?",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Daredevil: Born Again",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "X-Men '97",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Agents of S.H.I.E.L.D.",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Agent Carter",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Jessica Jones",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Luke Cage",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Iron Fist",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "The Defenders",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Runaways",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Cloak & Dagger",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Legion",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "The Gifted",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Inhumans",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Helstrom",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Marvel series rather than a film, but you watched it in one sitting anyway. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -659,6 +1124,31 @@
     "Suicide Squad",
     "Watchmen",
     "The Boys"
+   ],
+   "reason": "Not Marvel: that one is DC's, or someone else's."
+  },
+  {
+   "answer": "Black Adam",
+   "aliases": [
+    "Blue Beetle",
+    "Green Lantern",
+    "Birds of Prey",
+    "Constantine",
+    "Catwoman",
+    "Supergirl",
+    "Batman v Superman",
+    "Hellboy",
+    "Spawn",
+    "The Mask",
+    "Teenage Mutant Ninja Turtles",
+    "Invincible",
+    "The Incredibles",
+    "Megamind",
+    "Unbreakable",
+    "Hancock",
+    "Chronicle",
+    "Sky High",
+    "Mystery Men"
    ],
    "reason": "Not Marvel: that one is DC's, or someone else's."
   }

@@ -8,7 +8,7 @@ rules: Any organelle or structure found inside or around a living cell, plant or
 1 Mitochondria | Mitochondrion | Powerhouse of the cell | Mitocondria | Mitochondira | Mitochrondria | Mytochondria | Mitochondrial | Powerhouse | Mito
 1 Cell membrane | Plasma membrane | Membrane | Phospholipid bilayer | Lipid bilayer | Plasmalemma | Cell surface membrane
 1 Cytoplasm | Cytoplasim | Cytoplasma | Sytoplasm | Protoplasm
-1 Cell wall | Cellulose wall | Cellulose cell wall | Peptidoglycan wall
+1 Cell wall | Cellulose wall | Cellulose cell wall | Peptidoglycan wall | Peptidoglycan | Murein | Chitin | Cellulose
 1 Chloroplast | Chloroplasts | Cloroplast
 2 Ribosome | Ribosomes | Ribosone | Ribozome | Ribosomal | Ribosomes 80S | 70S ribosome
 2 Vacuole | Vacuoles | Central vacuole | Vaccuole | Vacuol | Large vacuole | Sap vacuole
@@ -25,12 +25,12 @@ rules: Any organelle or structure found inside or around a living cell, plant or
 2 Vesicle | Vesicles | Vesical | Secretory vesicle | Transport vesicle
 3 Peroxisome | Peroxisomes | Peroxysome | Microbody | Glyoxysome
 3 Cytosol
-3 Microtubules | Microtubule | Spindle fibres | Spindle fibers | Mitotic spindle
-3 Microfilaments | Actin filaments
-3 Intermediate filaments
+3 Microtubules | Microtubule | Spindle fibres | Spindle fibers | Mitotic spindle | Tubulin
+3 Microfilaments | Actin filaments | Actin | F-actin
+3 Intermediate filaments | Keratin filaments | Keratin | Keratin intermediate filaments
 3 Nuclear pore | Nuclear pores
 3 Plasmodesmata | Plasmodesma
-3 Plastid | Plastids | Chromoplast | Leucoplast | Amyloplast | Etioplast | Proplastid
+3 Plastid | Plastids | Chromoplast | Leucoplast | Amyloplast | Etioplast | Proplastid | Elaioplast | Proteinoplast
 3 Thylakoid | Thylakoids | Grana | Stroma | Granum | Thylakoid membrane | Lamellae | Pyrenoid
 3 Cristae | Matrix | Crista | Mitochondrial matrix | Inner mitochondrial membrane | Outer mitochondrial membrane | Intermembrane space
 3 Pili | Pilus | Fimbriae | Fimbria | Sex pilus | Conjugation pilus
@@ -40,7 +40,7 @@ rules: Any organelle or structure found inside or around a living cell, plant or
 3 Glycocalyx
 3 Microvilli | Microvillus | Brush border
 3 Endosome | Phagosome | Food vacuole | Contractile vacuole
-3 Tonoplast
+3 Tonoplast | Vacuolar membrane
 3 RNA | mRNA | Messenger RNA | Ribonucleic acid | tRNA | rRNA | Transfer RNA | Ribosomal RNA
 3 Mesosome
 3 Pseudopod | Pseudopodia | Pseudopodium | False foot
@@ -49,3 +49,8 @@ rules: Any organelle or structure found inside or around a living cell, plant or
 x Cell | Cells | Atom | Molecule | Protein | Tissue | Organ | Blood | Bacteria :: Which part of a cell? The deep wants a name.
 # Widened 29 Nov 2026
 3+ Centromere | Kinetochore | Telomere / Telomeres | Nuclear lamina / Lamina | Nucleoplasm | Karyoplasm | Chromatophore / Chromatophores | Carboxysome | Magnetosome | Gas vesicle | Inclusion bodies / Inclusion body | Granules / Granule | Glycogen granules | Lipid droplet / Lipid droplets / Oil body | Starch grain / Starch granule | Melanosome / Melanosomes | Acrosome | Sarcomere | Myofibril / Myofibrils | Sarcolemma | Cell junction / Cell junctions | Tight junction / Tight junctions | Gap junction / Gap junctions | Desmosome / Desmosomes | Hemidesmosome | Adherens junction | Middle lamella | Primary cell wall | Secondary cell wall | Pits / Pit | Cell plate | Phragmoplast | Spindle apparatus / Spindle | Aster | Kinetoplast | Hydrogenosome | Mitosome | Apicoplast | Contractile ring | Cleavage furrow | Proteasome / Proteasomes | Spliceosome | Exosome | Autophagosome | Caveolae / Caveola | Clathrin | Lipid raft / Lipid rafts | Channel proteins / Ion channel / Ion channels | Protein channel | Sodium-potassium pump / Sodium potassium pump | Transport protein | Glycoprotein / Glycoproteins | Glycolipid | Phospholipid / Phospholipids | Periplasm / Periplasmic space | S-layer | Endospore | Axoneme | Undulipodium | Trichocyst | Oral groove | Gullet | Macronucleus | Micronucleus | Pellicle | Frustule | Cnidocyte / Nematocyst | Cytostome | Anal pore | Stress fibres | Lamellipodium / Lamellipodia | Filopodia / Filopodium | Uropod | Primary cilium | Kinocilium | Stereocilia | Golgi vesicle | Cisternae / Cisterna | Trans Golgi network | Nuclear matrix | Cajal body | Paraspeckles | Nuclear speckles | P-bodies / P bodies | Stress granules | Centrosome matrix | Mitochondrial DNA / mtDNA | Chloroplast DNA | Polysome / Polyribosome | Sarcoplasm | T-tubule / T tubules | Cell coat | Mitochondrial ribosomes
+# Widened 4 Dec 2026 (N36)
+4+ Euchromatin | Heterochromatin | Nucleosome / Nucleosomes | Lumen / ER lumen | Residual body | Statolith / Statoliths | Raphides | Endomembrane system | Chloroplast envelope | Nuclear pore complex | Outer membrane | Lipopolysaccharide / LPS | Flagellar motor | Midpiece | Axon | Dendrite / Dendrites | Myelin sheath / Myelin | Axon terminal | Soma / Cell body | Node of Ranvier | Synaptic vesicle / Synaptic vesicles | Dendritic spine
+4~ Synapse :: The gap between two nerve cells rather than a part of one. The deep allows it.
+x Mitosis | Meiosis | Osmosis | Diffusion | Photosynthesis | Respiration | Cell division :: Something a cell does, not a part of it.
+x Organelle | Organelles :: That is every part of the cell at once. Which one?
