@@ -1,0 +1,91 @@
+id: omnivores
+text: Name an animal that eats both plants and meat.
+category: science
+flavor: Not fussy. Berries at breakfast, a beetle for lunch, whatever drifts down for dinner.
+rules: Any animal that normally eats both plant food and animal food (an omnivore), including people, by its common name.
+---
+1 Human | Humans | People | Person | Me | Us | Man | Homo sapiens
+1 Bear | Bears | Brown bear | Grizzly bear | Grizzly | Black bear | Kodiak bear | Grizly
+1 Pig | Pigs | Hog | Swine | Piglet | Boar | Wild boar | Feral pig | Sow
+1 Chicken | Chickens | Chook | Chooks | Hen | Rooster | Chiken
+1 Raccoon | Racoon | Raccoons | Trash panda
+1 Rat | Rats | Brown rat
+1 Mouse | Mice
+1 Fox | Foxes | Red fox
+1 Chimpanzee | Chimp | Chimps | Chimpanzees | Chimpanze
+1 Dog | Dogs | Doggo | Puppy
+2 Baboon | Baboons
+2 Monkey | Monkeys | Macaque | Capuchin | Vervet monkey
+2 Possum | Possums | Brushtail possum | Ringtail possum
+2 Opossum | Opossums | Virginia opossum
+2 Skunk | Skunks
+2 Hedgehog | Hedgehogs | Hedge hog
+2 Badger | Badgers | Honey badger
+2 Crow | Crows | Raven | Ravens
+2 Magpie | Magpies | Maggie
+2 Seagull | Seagulls | Gull | Gulls
+2 Emu | Emus
+2 Ostrich | Ostriches
+2 Cockroach | Cockroaches | Roach | Cockroch
+2 Ant | Ants
+2 Piranha | Piranhas | Pirahna
+2 Catfish | Cat fish
+2 Goldfish | Gold fish
+2 Carp
+2 Turtle | Turtles | Box turtle | Freshwater turtle
+2 Bearded dragon | Beardie | Beardies
+2 Blue-tongue lizard | Blue tongue | Bluey | Blue-tongued skink | Bluetongue
+2 Duck | Ducks | Mallard
+2 Hamster | Hamsters
+2 Squirrel | Squirrels | Chipmunk | Chipmunks
+2 Coyote | Coyotes | Jackal | Jackals
+2 Ibis | Bin chicken | White ibis | Tip turkey
+2 Crab | Crabs
+2 Lobster | Lobsters | Crayfish | Yabby | Yabbies
+2 Gerbil | Gerbils
+2 Armadillo | Armadillos
+2 Bandicoot | Bandicoots
+2 Sugar glider | Sugar gliders
+3 Sun bear | Sloth bear | Spectacled bear | Asiatic black bear | Moon bear
+3 Coati | Coatimundi
+3 Warthog | Warthogs
+3 Bonobo | Bonobos
+3 Cassowary | Cassowaries
+3 Rhea
+3 Turkey | Wild turkey
+3 Pheasant
+3 Peacock | Peafowl | Peahen
+3 Robin | Robins | American robin
+3 Starling | Starlings | Myna | Indian myna | Mynah
+3 Sparrow | Sparrows | House sparrow
+3 Blackbird | Blackbirds
+3 Toucan | Toucans
+3 Hornbill | Hornbills
+3 Jay | Blue jay | Jays
+3 Currawong | Currawongs
+3 Shrimp | Prawn | Prawns
+3 Clownfish | Clown fish
+3 Guppy | Guppies
+3 Tilapia
+3 Pacu
+3 Rat kangaroo | Potoroo | Bettong
+3 Tree shrew
+3 Kinkajou
+3 Ferret badger
+3 Mongoose | Mongooses
+3 Marmoset | Marmosets | Tamarin
+3 Lemur | Lemurs | Ring-tailed lemur
+3 Galago | Bushbaby | Bush baby
+3 Fiddler crab | Ghost crab | Hermit crab | Coconut crab | Robber crab
+3 Painted turtle | Red-eared slider
+3 Snapping turtle
+3 Cricket | Crickets
+3 Wasp | Wasps | Yellowjacket
+3 Earwig | Earwigs
+6 Kea :: New Zealand's alpine parrot eats roots and berries but also grubs and carrion, and was once blamed for attacking sheep.
+2~ Orangutan | Orangutans | Orang-utan :: Mostly fruit, but they do snack on insects and eggs. Fair enough.
+2~ Gorilla | Gorillas :: Almost all plants, but they eat ants and termites too. We'll count it.
+3~ Polar bear | Polar bears :: Nearly all meat, though they will nibble kelp and berries in summer. Lenient.
+x Lion | Tiger | Shark | Crocodile | Eagle | Snake | Wolf | Cat | Owl :: That one eats almost nothing but meat.
+x Cow | Sheep | Horse | Rabbit | Koala | Kangaroo | Elephant | Giraffe | Wombat | Zebra :: That one eats plants, not meat.
+x Omnivore | Carnivore | Herbivore | Animal :: That's a word for the diet. Name one animal.

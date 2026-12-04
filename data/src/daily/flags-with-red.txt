@@ -1,0 +1,168 @@
+id: flags-with-red
+text: Name a country with red on its flag.
+category: geography
+flavor: A crimson banner snaps above the wreck. Down here every colour fades except this one.
+rules: Any country whose national flag shows some red, even a thin stripe or a small emblem. Well-known home-nation and Aboriginal flags count too.
+---
+1 Canada | Canda | Cananda
+1 Japan | Japn | Nippon
+1 China | Chine | People's Republic of China | PRC
+1 United States | USA | US | America | United States of America | the States | U.S.A.
+1 United Kingdom | UK | Britain | Great Britain | Union Jack | GB | U.K.
+1 Australia | Aus | Oz | Straya | Australlia | Austraila
+1 Switzerland | Swiss | Switzerand | Swizerland | Switserland
+1 Turkey | Türkiye | Turkiye | Turky
+1 Denmark | Danmark | Denmerk
+2 France | Frence
+2 Germany | Germeny | Deutschland
+2 Italy | Itally | Italia
+2 Spain | España | Espana | Spane
+2 Portugal | Portugul
+2 Austria | Austrai
+2 Poland | Polland
+2 Belgium | Belguim | Belgum
+2 Netherlands | Holland | The Netherlands | Nederland | Netherland
+2 Norway | Norwey
+2 Iceland
+2 New Zealand | NZ | Aotearoa | New Zeland | Newzealand
+2 Russia | Russian Federation | Rusia
+2 Mexico | México | Mexco
+2 Chile | Chilie
+2 Peru | Perú
+2 Indonesia | Indonisia | Indonesa
+2 Singapore | Singapor | Singapure
+2 Malaysia | Malasia | Malaysa
+2 Thailand | Thiland | Tailand
+2 Vietnam | Viet Nam | Vietnamn
+2 South Korea | Korea | Republic of Korea | Sth Korea
+2 North Korea | DPRK | Nth Korea
+2 Egypt | Egipt
+2 South Africa | RSA | Sth Africa | Sth Afrika
+2 Kenya | Kenia
+2 Cuba
+2 Wales | Cymru | Welsh flag | Red dragon flag
+2 England | St George's Cross | St George Cross | Saint George's Cross
+2 Aboriginal flag | Aboriginal Australia | Australian Aboriginal flag
+2 Philippines | Phillipines | Philipines | Phillippines | The Philippines
+2 Hong Kong | Hongkong
+2 Taiwan | Republic of China | Taiwn
+2 Morocco | Marocco | Morroco
+2 Tonga | Kingdom of Tonga
+2 Samoa
+2 Fiji | Fidji
+2 Papua New Guinea | PNG | Papua
+3 Albania | Albenia
+3 Algeria | Algeira
+3 Andorra | Andora
+3 Angola
+3 Antigua and Barbuda | Antigua
+3 Armenia | Armenai
+3 Azerbaijan | Azerbaijian | Azerbajan
+3 Bahrain | Bahrein
+3 Bangladesh | Bangledesh | Bangladesch
+3 Belarus | Belorussia | Byelorussia
+3 Belize
+3 Benin
+3 Bolivia | Bolivea
+3 Brunei
+3 Bulgaria | Bulgeria
+3 Burkina Faso | Burkina
+3 Burundi
+3 Cambodia | Kampuchea | Cambodja
+3 Cameroon | Cameroun | Camaroon
+3 Cape Verde | Cabo Verde
+3 Central African Republic | CAR
+3 Chad
+3 Colombia | Columbia
+3 Comoros
+3 Republic of the Congo | Congo | Congo-Brazzaville | Congo Brazzaville
+3 Democratic Republic of the Congo | DRC | DR Congo | Congo-Kinshasa | Zaire
+3 Costa Rica | Costarica
+3 Croatia | Hrvatska | Croatsia
+3 Czech Republic | Czechia | Czech | Czechoslovakia | Chech Republic
+3 Djibouti | Jibouti
+3 Dominica
+3 Dominican Republic
+3 East Timor | Timor-Leste | Timor Leste | Timor
+3 Ecuador | Equador
+3 Equatorial Guinea
+3 Eritrea
+3 Eswatini | Swaziland
+3 Ethiopia | Ethiopa
+3 Gambia | The Gambia
+3 Georgia | Sakartvelo
+3 Ghana
+3 Grenada
+3 Guinea
+3 Guinea-Bissau | Guinea Bissau
+3 Guyana
+3 Haiti | Hayti
+3 Hungary | Hungry | Magyarorszag
+3 Iran | Persia
+3 Iraq | Irak
+3 Jordan
+3 Kiribati
+3 Kuwait | Kuwiat
+3 Kyrgyzstan | Kirgizstan | Kyrgystan | Kirghizia | Kyrgyz Republic
+3 Laos | Lao
+3 Latvia | Latvija
+3 Lebanon | Lebanan | Lebannon
+3 Liberia
+3 Libya | Lybia
+3 Liechtenstein | Lichtenstein | Liechtenstien
+3 Lithuania | Lithuana
+3 Luxembourg | Luxemburg
+3 Madagascar | Madagasgar
+3 Malawi
+3 Maldives | The Maldives
+3 Mali
+3 Malta
+3 Mauritius | Mauritious
+3 Moldova
+3 Monaco | Monacco
+3 Mongolia
+3 Montenegro
+3 Mozambique | Mozambik
+3 Myanmar | Burma
+3 Namibia
+3 Nepal
+3 North Macedonia | Macedonia
+3 Oman
+3 Palestine
+3 Panama
+3 Paraguay | Paraguai
+3 Qatar | Katar
+3 Romania | Rumania | Roumania
+3 Saint Kitts and Nevis | St Kitts and Nevis | St Kitts | Saint Kitts
+3 São Tomé and Príncipe | Sao Tome and Principe | Sao Tome
+3 Senegal
+3 Serbia
+3 Seychelles
+3 Slovakia
+3 Slovenia
+3 South Sudan
+3 Sri Lanka | Ceylon | Shri Lanka
+3 Sudan
+3 Suriname | Surinam
+3 Syria
+3 Tajikistan | Tadjikistan
+3 Togo
+3 Trinidad and Tobago | Trinidad
+3 Tunisia
+3 Turkmenistan
+3 Tuvalu
+3 Uganda
+3 United Arab Emirates | UAE | Emirates
+3 Uzbekistan
+3 Vanuatu
+3 Venezuela | Venezeula
+3 Yemen
+3 Zambia
+3 Zimbabwe | Zimbabwae
+3+ Northern Ireland / Ulster banner | Greenland | Puerto Rico | Bermuda | Cook Islands | Hawaii | Catalonia | Basque Country / Euskadi | Tibet
+6 Mauritania :: This country added two red stripes to its green flag in 2017, to honour those who fought for its independence.
+x Ireland | Eire :: Ireland's tricolour is green, white and orange. Orange is not quite red.
+x India :: India's top stripe is saffron, a deep orange.
+x Brazil | Argentina | Greece | Sweden | Finland | Estonia | Ukraine | Israel | Scotland | Jamaica | Saudi Arabia | Pakistan | Kazakhstan | Botswana | Uruguay :: No red anywhere on that flag.
+x Niger :: Niger's top stripe is orange, not red.
+x Red :: That's the colour. Which flag carries it?

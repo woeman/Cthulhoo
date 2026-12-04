@@ -1,0 +1,88 @@
+id: countries-with-rainforest
+text: Name a country that has rainforest.
+category: geography
+flavor: Dripping green canopy, mist in the valleys, rivers the colour of tea running down to the sea.
+rules: Any country with tropical or temperate rainforest inside its borders.
+---
+1 Brazil | Brasil | Amazon | Brazill
+1 Australia | Aus | Oz | Daintree | Queensland
+1 Indonesia | Indonisia | Borneo | Sumatra
+1 Malaysia | Malasia | Malaysa
+1 Costa Rica | Costarica | Costa Rika
+1 Peru | Perú
+1 Colombia | Columbia
+1 Congo | DR Congo | Democratic Republic of the Congo | DRC | Republic of the Congo | Congo-Brazzaville
+1 Papua New Guinea | PNG | New Guinea
+1 New Zealand | NZ | Aotearoa | New Zeland
+2 Ecuador | Equador
+2 Venezuela | Venezeula
+2 Bolivia
+2 Guyana
+2 Suriname | Surinam
+2 French Guiana
+2 Panama
+2 Nicaragua
+2 Honduras
+2 Guatemala
+2 Belize
+2 Mexico | México
+2 Cameroon
+2 Gabon
+2 Equatorial Guinea
+2 Central African Republic
+2 Nigeria
+2 Ghana
+2 Ivory Coast | Côte d'Ivoire | Cote d'Ivoire
+2 Liberia
+2 Sierra Leone
+2 Guinea
+2 Uganda
+2 Rwanda
+2 Madagascar
+2 India
+2 Sri Lanka
+2 Thailand
+2 Vietnam
+2 Cambodia
+2 Laos
+2 Myanmar | Burma
+2 Philippines | Phillipines
+2 Brunei
+2 Singapore
+2 Solomon Islands
+2 Vanuatu
+2 Fiji
+2 Samoa
+2 United States | USA | US | America | Hawaii | Puerto Rico
+2 Canada | British Columbia
+2 Chile
+3 Bangladesh
+3 China
+3 Japan
+3 Taiwan
+3 Tanzania
+3 Kenya
+3 Burundi
+3 Angola
+3 Trinidad and Tobago | Trinidad
+3 Jamaica
+3 Dominica
+3 Dominican Republic
+3 Haiti
+3 Cuba
+3 Saint Lucia | St Lucia
+3 Grenada
+3 El Salvador
+3 Argentina
+3 Paraguay
+3 East Timor | Timor-Leste
+3 Micronesia
+3 Palau
+3 Tonga
+3 Norway
+3 Ireland
+3 United Kingdom | UK | Britain | Scotland | Wales
+3 Georgia
+3 Turkey
+6 Seychelles :: Vallée de Mai on Praslin is a palm rainforest and home to the coco de mer, the world's heaviest seed.
+x Sahara | Egypt | Saudi Arabia | Libya | Mongolia | Iceland :: Desert or tundra there, no rainforest.

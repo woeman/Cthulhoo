@@ -1,0 +1,93 @@
+id: words-for-steal
+text: Name a word or phrase that means to steal.
+category: language
+flavor: Something down here has light fingers, eight of them. Keep an eye on your wallet.
+rules: Any verb or everyday phrase, including slang, for taking something that isn't yours.
+---
+1 Rob | Robbing | Robbed | Robbery
+1 Nick | Nicked | Nicking
+1 Pinch | Pinched | Pinching
+1 Swipe | Swiped | Swiping
+1 Shoplift | Shoplifting | Shoplifted | Shop lift
+1 Thieve | Thieving | Theft | Thief
+1 Burgle | Burglary | Burglarize | Burglarise | Burgled | Break in | Break and enter | Breaking and entering
+1 Snatch | Snatched | Bag snatch | Snatch and grab | Smash and grab
+1 Loot | Looting | Looted
+1 Pocket | Pocketed | Pickpocket | Pick pocket | Pickpocketing | Pick someone's pocket
+2 Pilfer | Pilfering | Pilfered
+2 Embezzle | Embezzlement | Embezzled
+2 Filch | Filched
+2 Lift | Lifted
+2 Nab | Nabbed
+2 Knock off | Knocked off | Knock it off
+2 Help yourself | Helped himself
+2 Rip off | Ripped off
+2 Snaffle | Snaffled
+2 Purloin | Purloined
+2 Poach | Poaching | Poached
+2 Plagiarise | Plagiarize | Plagiarism | Copy someone's work
+2 Hijack | Hijacked | Carjack | Carjacking
+2 Mug | Mugging | Mugged
+2 Hold up | Stick up | Holdup | Stickup
+2 Heist | Pull a heist | Pull a job
+2 Rustle | Cattle rustling | Rustler | Duffing | Cattle duffing
+2 Pirate | Piracy | Pirated
+2 Raid | Raided | Ransack | Plunder | Pillage | Sack
+2 Fleece | Fleeced
+2 Swindle | Con | Defraud | Fraud | Scam | Diddle | Rook
+2 Misappropriate | Misappropriation
+2 Half-inch | Half inch
+2 Five-finger discount | Five finger discount
+2 Walk off with | Make off with | Run off with
+2 Abscond | Abscond with
+2 Flog | Flogged
+2 Knock | Knocked
+2 Jack | Jacked
+2 Yoink | Yoinked
+2 Borrow without asking | Borrow permanently | Permanently borrow
+2 Liberate | Liberated
+2 Appropriate
+2 Pocket the change
+2~ Steal | Stealing | Stolen :: That's the very word in the question, but we won't nick it off you.
+2 Hot-wire | Hotwire | Joyride | Joyriding
+2 Ram raid | Ram-raid | Ram raiding
+2 Skim | Skimming | Skim off the top
+3 Snitch | Snitched
+3 Boost | Boosted
+3 Bag | Bagged
+3 Hook | Hooked
+3 Glom | Glommed
+3 Peculate | Peculation
+3 Defalcate
+3 Expropriate | Expropriation
+3 Usurp | Usurped
+3 Commandeer | Commandeered
+3 Highway robbery | Highwayman | Stand and deliver
+3 Bushranging | Bail up | Bailed up
+3 Cat burglary | Cat burglar
+3 Smuggle | Smuggling
+3 Rifle | Rifle through
+3 Clean out | Cleaned out
+3 Crib | Cribbing
+3 Bootleg | Bootlegging
+3 Rip | Ripped
+3 Scrump | Scrumping
+3 Bilk
+3 Sneak | Sneak off with
+3 Light-fingered | Sticky fingers | Sticky-fingered
+3 Go through someone's pockets
+3 Dip | Dipping
+3 Hustle
+3 Identity theft | Steal someone's identity
+3 Wage theft
+3 Hack | Hacking
+3 Catnap | Dognap | Dognapping | Catnapping
+4 Reave | Reive | Reiving | Border reivers
+4 Despoil | Spoliation
+4 Maraud | Marauding
+4 Freeboot | Freebooting
+4 Larceny | Petty larceny | Grand larceny
+5 Abstract
+6 Prig | Prigging | Prigged :: Old slang for stealing. In The Winter's Tale, the pickpocket Autolycus is called a prig.
+x Buy | Borrow | Rent :: Those are all fair and above board.
+x Hide :: Hiding something isn't taking it.

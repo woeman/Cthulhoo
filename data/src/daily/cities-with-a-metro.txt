@@ -1,0 +1,178 @@
+id: cities-with-a-metro
+text: Name a city that has a metro or underground train system.
+category: geography
+flavor: Tunnels under the streets, trains rushing through the dark. Not so different from the trenches down here.
+rules: Any city with a metro, subway or underground rapid-transit railway that carries passengers today.
+---
+1 London | The Tube | London Underground | Londn
+1 Paris | Paris Metro | Paris Métro
+1 New York | New York City | NYC | New York Subway
+1 Tokyo | Tokio
+1 Moscow | Moskva
+1 Sydney | Sydney Metro | Sydny
+1 Hong Kong | Hongkong | MTR
+1 Singapore | MRT | Singapor
+1 Berlin | U-Bahn | Berlin U-Bahn
+1 Madrid
+2 Barcelona
+2 Rome | Roma
+2 Milan | Milano
+2 Naples | Napoli
+2 Vienna | Wien
+2 Munich | München | Munchen
+2 Hamburg
+2 Frankfurt
+2 Amsterdam
+2 Rotterdam
+2 Brussels | Bruxelles
+2 Lisbon | Lisboa
+2 Porto
+2 Athens
+2 Istanbul
+2 Budapest
+2 Prague | Praha
+2 Warsaw | Warszawa
+2 Stockholm
+2 Oslo
+2 Copenhagen | København
+2 Helsinki
+2 St Petersburg | Saint Petersburg
+2 Kyiv | Kiev
+2 Glasgow | Clockwork Orange
+2 Newcastle | Tyne and Wear Metro
+2 Lyon | Lyons
+2 Marseille | Marseilles
+2 Lille
+2 Toulouse
+2 Seoul
+2 Busan | Pusan
+2 Beijing | Peking
+2 Shanghai
+2 Guangzhou | Canton
+2 Shenzhen
+2 Taipei
+2 Osaka
+2 Kyoto
+2 Nagoya
+2 Yokohama
+2 Bangkok
+2 Kuala Lumpur | KL
+2 Jakarta
+2 Manila
+2 Delhi | New Delhi
+2 Mumbai | Bombay
+2 Kolkata | Calcutta
+2 Bangalore | Bengaluru
+2 Chennai | Madras
+2 Dubai
+2 Doha
+2 Riyadh
+2 Tehran
+2 Cairo
+2 Algiers
+2 Washington | Washington DC | DC
+2 Boston
+2 Chicago
+2 Philadelphia | Philly
+2 San Francisco | BART
+2 Los Angeles | LA
+2 Atlanta
+2 Montreal | Montréal
+2 Toronto
+2 Mexico City | Ciudad de México
+2 São Paulo | Sao Paulo
+2 Rio de Janeiro | Rio
+2 Buenos Aires
+2 Santiago
+2 Caracas
+2 Lima
+2 Panama City
+2 Medellín | Medellin
+3 Nuremberg | Nürnberg
+3 Stuttgart
+3 Cologne | Köln
+3 Düsseldorf | Dusseldorf
+3 Rennes
+3 Turin | Torino
+3 Brescia
+3 Catania
+3 Genoa | Genova
+3 Valencia
+3 Bilbao
+3 Seville | Sevilla
+3 Málaga | Malaga
+3 Palma
+3 Thessaloniki
+3 Bucharest
+3 Sofia
+3 Minsk
+3 Kharkiv
+3 Dnipro
+3 Baku
+3 Tbilisi
+3 Yerevan
+3 Tashkent
+3 Almaty
+3 Novosibirsk
+3 Yekaterinburg
+3 Kazan
+3 Nizhny Novgorod
+3 Samara
+3 Lausanne
+3 Wuhan
+3 Chengdu
+3 Chongqing
+3 Nanjing
+3 Hangzhou
+3 Tianjin
+3 Xi'an | Xian
+3 Pyongyang
+3 Daegu
+3 Incheon
+3 Fukuoka
+3 Sapporo
+3 Kobe
+3 Sendai
+3 Hanoi
+3 Ho Chi Minh City | Saigon
+3 Lahore
+3 Dhaka
+3 Hyderabad
+3 Ahmedabad
+3 Pune
+3 Jaipur
+3 Lucknow
+3 Kochi
+3 Mecca
+3 Tel Aviv
+3 Ankara
+3 Izmir
+3 Lagos
+3 Addis Ababa
+3 Honolulu
+3 Seattle
+3 Miami
+3 Baltimore
+3 Cleveland
+3 Pittsburgh
+3 Vancouver
+3 Edmonton
+3 Calgary
+3 Guadalajara
+3 Monterrey
+3 Santo Domingo
+3 San Juan
+3 Brasília | Brasilia
+3 Belo Horizonte
+3 Recife
+3 Porto Alegre
+3 Salvador
+3 Fortaleza
+3 Valparaíso | Valparaiso
+3 Quito
+3 Perth | Perth Underground
+2 Melbourne | City Loop | Metro Tunnel
+6 Haifa :: Its Carmelit is one of the smallest metros on Earth: an underground funicular with six stations that climbs Mount Carmel.
+x Canberra | Hobart | Darwin | Gold Coast :: No underground railway there, at least not yet.
+x Venice | Venezia :: Venice gets around by boat, not by metro.
+x Metro | Subway | Underground | Tube :: That's the train. Which city?

@@ -1,0 +1,114 @@
+id: messaging-apps
+text: Name an app or service people use to send messages or chat.
+category: misc
+flavor: Two blue ticks, then nothing. Something down here read your message and chose not to reply.
+rules: Any app, program or service, past or present, mainly used for sending text messages, chatting or calling.
+---
+1 WhatsApp | Whatsapp | Whats App | Watsapp | Whatsap
+1 Messenger | Facebook Messenger | FB Messenger
+1 iMessage | Imessage | Apple Messages | Messages
+1 Snapchat | Snap | Snapchat app | Snap chat
+1 Instagram DMs | Instagram | Insta DMs | Insta | IG | Instagram Direct
+1 Discord | Discord app
+1 Telegram
+1 SMS | Text message | Texting | Text | Txt
+1 Signal
+1 Skype
+2 WeChat | Weixin | We Chat
+2 Viber
+2 Line | LINE app
+2 KakaoTalk | Kakao Talk | Kakao
+2 Microsoft Teams | Teams | MS Teams
+2 Slack
+2 Zoom | Zoom chat
+2 Google Chat | Google Hangouts | Hangouts | Google Talk | Gtalk | Allo | Google Allo
+2 Google Messages | Android Messages | RCS
+2 FaceTime | Facetime | Face Time
+2 MSN Messenger | MSN | Windows Live Messenger
+2 ICQ
+2 AIM | AOL Instant Messenger
+2 Yahoo Messenger | Yahoo! Messenger
+2 BlackBerry Messenger | BBM
+2 Kik | Kik Messenger
+2 X DMs | Twitter DMs | Twitter | X
+2 TikTok DMs | TikTok
+2 Email | E-mail | Gmail | Outlook
+2 Threema
+2 Wire
+2 Element | Matrix | Riot
+2 Facebook | Facebook chat
+2 Reddit chat | Reddit
+2 GroupMe | Group Me
+2 Marco Polo | MarcoPolo
+2 Voxer
+2 Zalo
+2 QQ | Tencent QQ
+2 Hike | Hike Messenger
+2 Imo | imo.im
+2 Botim
+2 Webex | Cisco Webex
+2 Google Duo | Duo | Google Meet | Meet
+2 Steam chat | Steam
+2 Xbox Live messages | Xbox messages | Xbox party chat | Xbox
+2 PlayStation messages | PSN messages | PlayStation party chat
+2 Twitch chat | Twitch
+2 LinkedIn messages | LinkedIn
+2 Teamspeak | TeamSpeak
+2 Ventrilo
+2 Mumble
+2 IRC | Internet Relay Chat | mIRC
+3 Bebo
+3 Myspace messages | Myspace | MySpace
+3 Friendster
+3 Hotmail
+3 Yahoo Mail
+3 Palringo
+3 Nimbuzz
+3 eBuddy
+3 Trillian
+3 Pidgin
+3 Adium
+3 Jabber | XMPP
+3 Mxit
+3 Nextdoor
+3 Band | BAND app
+3 Clubhouse
+3 Houseparty
+3 Yik Yak
+3 Ask.fm | Askfm
+3 Wickr
+3 Session | Session messenger
+3 Confide
+3 Rocket.Chat | Rocket Chat
+3 Mattermost
+3 Chanty
+3 Zulip
+3 Workplace from Meta | Workplace by Facebook
+3 Yammer | Viva Engage
+3 HipChat
+3 Campfire
+3 Lync | Skype for Business
+3 Sametime | IBM Sametime
+3 Messenger Kids
+3 Beeper
+3 Bluesky DMs | Bluesky
+3 Mastodon
+3 Threads
+3 Habbo | Habbo Hotel
+3 Club Penguin
+4 Yahoo Chat | Yahoo chat rooms
+4 AOL chat rooms
+4 Chatroulette
+4 Omegle
+4 Paltalk
+4 CompuServe | CompuServe CB
+4 Talk | Unix talk
+4 Briar
+4 Tox
+4 Delta Chat
+4 Olvid
+4 SimpleX | SimpleX Chat
+4 Jami
+6 Zephyr :: An instant messaging system built at MIT in the 1980s, years before ICQ, so students could message each other across campus computers.
+x Google | Chrome :: That's a search engine and a browser, not a way to send messages.
+x Phone call | Letter :: Name an app or messaging service.

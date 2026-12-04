@@ -1,0 +1,81 @@
+id: classroom-jobs
+text: Name a job or role a student can have at school.
+category: misc
+flavor: Somebody has to feed the class goldfish. Down here, the goldfish feeds on somebody.
+rules: Any classroom job, monitor role or student leadership position at primary or high school.
+---
+1 School captain | School captains | Captain | Head boy | Head girl | Head student | School capt | Scool captain
+1 Class captain | Class rep | Class representative | Class president | Form captain | Form rep
+1 Prefect | Prefects | Perfect | Prefict | School prefect
+1 Line leader | Line monitor | Leader of the line | First in line
+1 Monitor | Class monitor | Classroom monitor | Monitors
+1 House captain | Sports captain | Team captain | Vice-captain | Vice captain | Deputy captain
+1 Library monitor | Librarian | Library helper | Book monitor | Student librarian | Library assistant
+1 Bin monitor | Rubbish monitor | Recycling monitor | Bin person | Take out the bins | Compost monitor | Litter patrol
+1 Messenger | Office runner | Message runner | Note taker to the office | Runner
+1 Pet monitor | Feed the class pet | Fish feeder | Class pet carer | Pet feeder | Feed the fish
+2 Plant waterer | Plant monitor | Garden monitor | Water the plants | Gardener | Watering monitor
+2 Door holder | Door monitor | Doorkeeper | Door person
+2 Light monitor | Lights monitor | Light switcher | Turn off the lights
+2 Pencil monitor | Pencil sharpener | Sharpener monitor | Stationery monitor | Supplies monitor | Pencil sharpening
+2 Paper monitor | Paper passer | Book collector | Handing out books | Handing out worksheets | Paper collector
+2 Whiteboard monitor | Board cleaner | Board monitor | Blackboard monitor | Board wiper | Duster cleaner | Clean the board
+2 Lunch order monitor | Lunch monitor | Lunch box monitor | Canteen monitor | Lunch order runner
+2 Milk monitor | Ink monitor | Chalk monitor
+2 Tidy-up monitor | Tidy monitor | Cleaner | Floor sweeper | Desk cleaner | Tidy-up crew | Clean-up crew
+2 Line ender | Caboose | Line caboose | Back of the line | Line ender monitor
+2 Calendar monitor | Weather reporter | Date keeper | Weather watcher | Day and date helper
+2 Tech helper | Computer monitor | iPad monitor | Laptop monitor | Tech monitor | IT helper | Tech captain
+2 Equipment monitor | Sports equipment monitor | Ball monitor | Sport shed monitor
+2 Hall monitor | Corridor monitor
+2 SRC rep | SRC | Student representative council | Student council | Student council member | Student council president | Student representative
+2 Peer mediator | Peer support leader | Peer support | Buddy | Kindy buddy | Playground buddy | Mentor | Peer mentor
+2 Environment captain | Eco warrior | Green team | Sustainability captain | Enviro captain
+2 Music captain | Band captain | Choir captain | Music leader
+2 Library captain | Library leader
+2 Arts captain | Art captain | Creative arts captain | Drama captain | Dance captain
+2 Debating captain | Debate captain | Debater
+2 Assembly host | MC | Assembly leader | Master of ceremonies | Emcee
+2 Flag raiser | Flag monitor | Flag duty
+2 Bell ringer | Bell monitor
+2 Chair stacker | Chair monitor | Stack the chairs | Chair up monitor
+2 Window monitor | Blinds monitor | Window opener
+2 Attendance monitor | Roll monitor | Roll taker | Roll runner | Take the roll | Roll marker
+2 Timekeeper | Time keeper | Clock watcher
+2 Teacher's helper | Teachers assistant | Helper | Special helper | Star of the week | Student of the week
+2 Greeter | Welcome team | Visitor greeter | Office helper | Office monitor | Receptionist
+2 Tour guide | School ambassador | Ambassador | Student ambassador
+2 School leader | Student leader | Leadership team | Junior leader
+2 Mascot | School mascot
+2 Canteen helper | Canteen volunteer | Tuckshop helper
+2 Crossing guard | Safety patrol | Lollipop helper | Road safety monitor
+2 Sports leader | PE helper | Sport captain | PE monitor
+3 Yearbook editor | Newspaper editor | School newspaper | Student reporter | Journalist | School magazine
+3 Photographer | Class photographer
+3 Peacemaker | Conflict resolver | Problem solver
+3 Questioner | Question monitor
+3 Noise monitor | Quiet monitor | Volume monitor
+3 Homework monitor | Homework collector
+3 Song leader | Singer | Song chooser
+3 Story reader | Reader | Book reader | Read aloud helper
+3 Scribe | Secretary | Minute taker | Note taker
+3 Treasurer | Banker | Money collector | Excursion money collector
+3 Sanitiser monitor | Hand sanitiser monitor | Tissue monitor | Tissue box monitor
+3 Lost property monitor | Lost and found monitor
+3 Bag monitor | Bag rack monitor | Port monitor
+3 Hat monitor | Hat checker | Sun safety monitor
+3 Water bottle monitor | Drink bottle monitor
+3 Year captain | Year level captain | Grade captain
+3 Boarding captain | Dorm captain | Boarding house captain
+3 Cultural captain | Indigenous captain | Multicultural captain | Diversity captain
+3 Wellbeing captain | Wellbeing leader
+3 Science captain | STEM captain | STEM leader
+3 Robotics captain | Coding captain
+3 Audio-visual crew | AV crew | Sound and lights | Tech crew | Stage crew
+3 Usher | Event helper
+3 Debating team | Debate team member
+4 Dux | School dux
+4 Fire warden | Fire monitor | Evacuation helper
+4 Bus captain | Bus monitor | Bus leader
+6 Pupil-teacher | Pupil teacher | Monitorial system :: In 1800s schools, older pupils taught groups of younger ones; one master could run a school of hundreds this way.
+x Teacher | Principal :: Those are the grown-ups. Name a job a student could have.

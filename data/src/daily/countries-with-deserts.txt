@@ -1,0 +1,60 @@
+id: countries-with-deserts
+text: Name a country that has a desert.
+category: geography
+flavor: Once all of this was ocean floor. Dig in the dunes and you will still find shells.
+rules: Any country with a hot or cold desert inside its borders, even if the desert is shared with neighbours.
+---
+1 Egypt | Egipt | Eygpt
+1 Australia | Aus | Oz | Straya | Australlia
+1 Saudi Arabia | Saudi | KSA | Saudia Arabia
+1 United States | USA | US | America | United States of America
+1 Morocco | Marocco | Morroco
+1 China | Chine
+1 Mongolia
+1 Chile | Chilie
+1 United Arab Emirates | UAE | Emirates | Dubai | Abu Dhabi
+1 Namibia | Namibea
+2 Algeria | Algeira
+2 Libya | Lybia
+2 Tunisia
+2 Sudan
+2 Chad
+2 Niger
+2 Mali
+2 Mauritania
+2 Botswana
+2 South Africa | RSA | Sth Africa
+2 Angola
+2 Oman
+2 Yemen
+2 Qatar | Katar
+2 Kuwait
+2 Jordan
+2 Iraq | Irak
+2 Syria
+2 Israel
+2 Iran | Persia
+2 Afghanistan | Afganistan
+2 Pakistan
+2 India
+2 Mexico | México
+2 Peru | Perú
+2 Argentina
+2 Bahrain
+3 Western Sahara
+3 Ethiopia
+3 Eritrea
+3 Djibouti
+3 Somalia
+3 Kenya
+3 Turkmenistan
+3 Uzbekistan
+3 Kazakhstan
+3 Bolivia
+3 Palestine
+3 Greenland
+3 Iceland
+6 Spain :: Home to the Tabernas Desert in Almería, often called Europe's only true desert, where many spaghetti westerns were filmed.
+x Antarctica :: The largest desert on Earth, but it isn't a country.
+x Sahara | Gobi | Kalahari | Atacama | Outback | Simpson Desert | Arabian Desert :: That's the desert. Which country is it in?
+x Desert | Sand | Dunes :: Name a country, not the desert.

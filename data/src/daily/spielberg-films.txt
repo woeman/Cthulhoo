@@ -1,0 +1,64 @@
+id: spielberg-films
+text: Name a film directed by Steven Spielberg.
+category: culture
+flavor: A fin cuts the surface and the music starts low. No director has emptied more beaches than this one.
+rules: Any feature film or TV film directed by Steven Spielberg. Films he only produced get a lenient pass.
+---
+1 Jaws | Jaw's
+1 E.T. the Extra-Terrestrial | E.T. | ET | E.T | The Extra-Terrestrial | ET the Extra Terrestrial | Extra Terrestrial
+1 Jurassic Park | Jurrasic Park | Jurassic Parc | Jurasic Park
+1 Raiders of the Lost Ark | Raiders | Indiana Jones and the Raiders of the Lost Ark | Indiana Jones | Raiders of the Lost Arc
+1 Schindler's List | Schindlers List | Shindler's List | Schindler List
+1 Saving Private Ryan | Private Ryan | Saving Privat Ryan
+1 Close Encounters of the Third Kind | Close Encounters | Close Encounters of the 3rd Kind
+1 Indiana Jones and the Last Crusade | The Last Crusade | Last Crusade
+1 Indiana Jones and the Temple of Doom | Temple of Doom
+1 Catch Me If You Can | Catch Me if U Can
+2 Hook
+2 The Lost World: Jurassic Park | The Lost World | Lost World | Lost World Jurassic Park
+2 Indiana Jones and the Kingdom of the Crystal Skull | Kingdom of the Crystal Skull | Crystal Skull
+2 War of the Worlds | The War of the Worlds
+2 Minority Report
+2 A.I. Artificial Intelligence | AI | A.I. | Artificial Intelligence | AI Artificial Intelligence
+2 The Terminal | Terminal
+2 Lincoln
+2 War Horse | Warhorse
+2 The BFG | BFG | The Big Friendly Giant
+2 Ready Player One
+2 The Adventures of Tintin | Tintin | The Secret of the Unicorn | Adventures of Tintin
+2 Bridge of Spies
+2 The Color Purple | The Colour Purple | Color Purple
+2 Munich
+2 West Side Story | West Side Story 2021
+2 The Fabelmans | Fabelmans | The Fablemans
+2 The Post
+2 Empire of the Sun
+2 Amistad
+2 Duel
+3 1941 | Nineteen Forty-One
+3 The Sugarland Express | Sugarland Express
+3 Always
+3 Twilight Zone: The Movie | Twilight Zone The Movie | Twilight Zone movie
+3 Something Evil
+3 Disclosure Day
+3~ Gremlins | Gremlins 2 | Gremlins 2: The New Batch :: He produced that one; Joe Dante directed. Close enough to his name to let through.
+3~ Back to the Future :: Spielberg produced it, but Robert Zemeckis directed. We will let you have it.
+3~ The Goonies | Goonies :: His story and his money, but Richard Donner directed. Lenient pass.
+3~ Poltergeist :: Credited to Tobe Hooper, though Spielberg wrote and produced it. Fair enough.
+3~ Who Framed Roger Rabbit | Roger Rabbit :: Produced by Spielberg, directed by Robert Zemeckis. We will allow it.
+3~ Men in Black | MIB :: Spielberg was an executive producer; Barry Sonnenfeld directed. Lenient pass.
+3~ Transformers :: Spielberg was an executive producer; Michael Bay directed. We will let it slide.
+3~ Twister :: Produced by Spielberg's company, directed by Jan de Bont. Close enough.
+3~ An American Tail | Fievel Goes West :: An animated film he produced. Don Bluth directed, but we will allow it.
+3~ The Land Before Time | Land Before Time :: Spielberg produced it with George Lucas; Don Bluth directed. Fair enough.
+3~ Jurassic World | Jurassic World Dominion | Jurassic World: Fallen Kingdom | Jurassic World Fallen Kingdom :: He was executive producer, not director. Lenient pass.
+3~ Indiana Jones and the Dial of Destiny | Dial of Destiny :: James Mangold directed; Spielberg produced. We will allow it.
+3~ Super 8 :: J. J. Abrams directed; Spielberg produced. Close enough.
+3~ Casper :: Spielberg was an executive producer. Brad Silberling directed, but fine.
+3~ Arachnophobia :: Spielberg was an executive producer; Frank Marshall directed. Lenient pass.
+3+~ Band of Brothers | The Pacific :: TV series he produced, not films he directed. Lenient pass.
+3+~ Innerspace | Batteries Not Included | Flags of Our Fathers | Letters from Iwo Jima | Real Steel | The Mask of Zorro | Memoirs of a Geisha | The Money Pit | Deep Impact :: He produced or executive produced it, but did not direct it. Lenient pass.
+6 Firelight :: A sci-fi film Spielberg made at 17 for about 500 dollars, shown at a cinema in Phoenix in 1964. It was an early version of Close Encounters.
+6 Amblin' | Amblin :: A 1968 short film about two young hitchhikers. It won him a contract at Universal, and his company Amblin Entertainment is named after it.
+x Star Wars | The Matrix | Titanic | Avatar | The Lord of the Rings | Harry Potter | The Godfather :: Not one of his. That was another director.
+x Jaws 2 | Jaws 3 | Jaws: The Revenge :: The sequels were made by other people, without Spielberg.

@@ -1,0 +1,101 @@
+id: dress-styles
+text: Name a style or type of dress.
+category: culture
+flavor: Something drifts past in the current, all silk and lace, still swaying as if someone were dancing in it.
+rules: Any style, cut or kind of dress, gown or frock, including traditional dresses from around the world.
+---
+1 Maxi dress | Maxi | Maxi-dress | Maxie dress
+1 Mini dress | Mini | Minidress | Mini-dress
+1 Midi dress | Midi | Midi-dress
+1 Ball gown | Ballgown | Ball dress | Gown
+1 Wedding dress | Wedding gown | Bridal gown | Bride's dress
+1 Little black dress | LBD | Black dress
+1 Sundress | Sun dress | Summer dress
+1 Wrap dress | Wrap-dress | Wrap around dress
+1 Cocktail dress | Cocktail gown
+1 Evening gown | Evening dress
+3 Shift dress | Shift
+3 Sheath dress | Sheath
+2 A-line dress | A-line | A line dress
+3 Empire line | Empire waist | Empire dress | Empire line dress
+2 Shirt dress | Shirtdress | Shirt-dress | Shirtwaister | Shirtwaist dress
+2 Slip dress | Slip-dress
+2 Pinafore | Pinafore dress | Pinny
+3 Smock dress | Smock | Smocked dress
+3 Tea dress | Tea-dress
+2 Skater dress | Skater
+2 Bodycon dress | Bodycon | Body-con dress | Bandage dress
+3 Babydoll dress | Babydoll | Baby doll dress
+3 Peplum dress | Peplum
+2 Mermaid dress | Mermaid gown | Fishtail dress | Fishtail | Trumpet dress
+2 Prom dress | Formal dress | School formal dress | Formal | Debutante dress | Deb dress
+2 Bridesmaid dress | Bridesmaid's dress
+2 Strapless dress | Strapless | Bandeau dress | Tube dress
+2 Halterneck dress | Halter dress | Halterneck | Halter neck
+2 Off-the-shoulder dress | Off the shoulder | Bardot dress | Bardot
+2 One-shoulder dress | One shoulder dress | Asymmetric dress
+2 Sweater dress | Jumper dress | Knit dress | Knitted dress
+2 T-shirt dress | Tshirt dress
+2 Tunic dress | Tunic
+2 Kaftan | Caftan | Kaftan dress
+3 Muumuu | Mu'umu'u | Moo moo | Muu muu
+2 Sari | Saree
+2 Cheongsam | Qipao | Chi pao
+3 Áo dài | Ao dai
+2 Dirndl | Dirndl dress
+3 Hanbok
+3 Kebaya
+3 Abaya
+3 Lehenga | Lehnga | Lehenga choli
+3 Salwar kameez | Shalwar kameez | Salwar
+3 Flamenco dress | Traje de flamenca | Gypsy dress
+3~ Tutu | Ballet tutu :: A ballet skirt rather than a whole dress, but close enough to twirl in.
+3 Gingham dress | Check dress | Checked dress
+2 Floral dress | Flower dress
+3 Polka dot dress | Spotty dress
+3 Lace dress
+2 Sequin dress | Sequinned dress | Sparkly dress | Sequined dress
+3 Velvet dress
+3 Denim dress | Jean dress | Denim pinafore
+2 Party dress | Party frock | Frock
+3 Christening gown | Baptism gown
+2 Nightgown | Nightie | Nightdress | Night dress | Nighty
+2 Flapper dress | Flapper | Twenties dress | 1920s dress | Drop waist dress | Drop-waist dress
+2 Swing dress | Fifties dress | 1950s dress | Rockabilly dress | Circle dress
+3 Prairie dress | Prairie
+3 Peasant dress | Boho dress | Bohemian dress
+3 Shirred dress | Shirred
+3 Tiered dress | Tiered | Ruffle dress | Ruffled dress
+3 Princess dress | Princess line | Princess seam dress | Princess gown
+3 Crinoline | Hoop skirt | Hoop dress | Hooped dress
+3 Bustle dress | Bustle
+3 Corset dress | Corseted dress
+3 Pencil dress | Wiggle dress
+3 Trapeze dress
+3 Blazer dress | Tuxedo dress
+3 Coat dress | Coatdress
+3~ Jumpsuit :: Strictly an all-in-one with legs, not a dress, but plenty of people wear one to a formal. Fair enough.
+3 Cut-out dress | Cutout dress
+3 Backless dress | Open back dress
+3 High-low dress | Hi-lo dress | Mullet dress
+3 Handkerchief dress | Hanky hem dress
+3 Bubble dress | Puffball dress | Puffball skirt dress
+3 Column dress | Column gown
+3 Sack dress | Chemise | Chemise dress
+3 Peter Pan collar dress | Collared dress
+3 Puff sleeve dress | Puff-sleeve dress | Puffed sleeve dress
+3 Sailor dress | Sailor suit dress
+3 School dress | School uniform dress | Tunic uniform
+3 Tennis dress
+3 Cowl neck dress | Cowl dress | Cowl-neck dress
+3 Polo dress | Polo shirt dress
+3 Djellaba | Jellabiya | Galabiya
+3 Boubou | Grand boubou
+3 Kente dress | Kente
+3 Kitenge | Chitenge | Kanga dress
+3 Huipil
+3 Pollera
+3~ Pareo | Sarong :: A wrap rather than a dress, but often tied as one. Fair enough.
+6 Fortuny gown | Delphos gown | Delphos :: A finely pleated silk gown designed by Mariano Fortuny in Venice around 1907, inspired by ancient Greek statues.
+6 Mondrian dress :: Yves Saint Laurent's 1965 shift dresses in bold blocks of colour, based on the paintings of Piet Mondrian.
+x Skirt | Top | Blouse | Pants | Trousers | Shirt :: Not a dress. Name a style of dress or gown.

@@ -1,0 +1,122 @@
+id: reptiles
+text: Name a reptile.
+category: science
+flavor: Cold blood, dry scales, eyes that do not blink. Some of these were old when the dinosaurs were young.
+rules: Any living reptile (snake, lizard, turtle, tortoise, crocodilian or tuatara), by group or species name.
+---
+1 Snake | Snakes | Snek
+1 Lizard | Lizards | Lizzard
+1 Crocodile | Croc | Crocs | Crocodiles | Crocadile | Crocodil | Saltwater crocodile | Saltie | Salty | Freshwater crocodile | Freshie
+1 Alligator | Gator | Alligators | Aligator | Alligater
+1 Turtle | Turtles | Sea turtle | Turtel
+1 Tortoise | Tortoises | Tortise | Tortoyse | Giant tortoise
+1 Gecko | Geckos | Geckoes | Geko
+1 Iguana | Iguanas | Iguanna
+1 Chameleon | Chameleons | Chamelion | Camelion | Chamaeleon
+1 Komodo dragon | Komodo | Komodo dragons | Komodo lizard
+2 Python | Pythons | Carpet python | Diamond python | Reticulated python | Burmese python | Ball python | Royal python | Woma | Olive python
+2 Cobra | Cobras | King cobra | Spitting cobra
+2 Rattlesnake | Rattler | Rattlesnakes | Diamondback
+2 Boa constrictor | Boa | Boas | Constrictor
+2 Anaconda | Anacondas | Green anaconda
+2 Viper | Vipers | Adder | Death adder | Pit viper
+2 Taipan | Inland taipan | Coastal taipan | Fierce snake
+2 Brown snake | Eastern brown snake | Eastern brown | Western brown
+2 Tiger snake | Tiger snakes
+2 Red-bellied black snake | Red belly black snake | Redbelly | Black snake
+2 Copperhead
+2 Black mamba | Mamba | Green mamba
+2 Sea snake | Sea snakes
+2 Tree snake | Green tree snake | Brown tree snake
+2 Garter snake | Grass snake | Corn snake | King snake | Milk snake
+2 Goanna | Goannas | Lace monitor | Perentie | Sand goanna | Gowanna
+2 Monitor lizard | Monitor | Water monitor | Nile monitor
+2 Bearded dragon | Beardie | Bearded dragons
+2 Frill-necked lizard | Frilled lizard | Frillneck | Frilled-neck lizard | Frill neck lizard
+2 Thorny devil | Thorny dragon | Mountain devil
+2 Blue-tongue lizard | Blue-tongue | Bluetongue | Blue tongue | Bluey | Blue-tongued skink
+2 Skink | Skinks
+2 Water dragon | Eastern water dragon | Water dragons
+2 Shingleback | Sleepy lizard | Stumpy-tail | Bobtail | Bogeyman lizard
+2 Gila monster | Gila
+2 Horned lizard | Horny toad | Horned toad
+2 Leopard gecko
+2 Marine iguana
+2 Green iguana
+2 Basilisk | Jesus lizard | Basilisk lizard
+2 Flying dragon | Draco | Flying lizard
+2 Galapagos tortoise | Galápagos tortoise | Galapagos giant tortoise
+2 Aldabra tortoise | Aldabra giant tortoise
+2 Leatherback | Leatherback turtle
+2 Green turtle | Green sea turtle
+2 Loggerhead | Loggerhead turtle
+2 Hawksbill | Hawksbill turtle
+2 Flatback turtle | Flatback
+2 Snapping turtle | Alligator snapping turtle | Snapper
+2 Long-necked turtle | Snake-necked turtle | Eastern long-necked turtle
+2 Box turtle
+2 Red-eared slider | Slider
+2 Terrapin | Terrapins
+2 Caiman | Caimans | Cayman | Spectacled caiman
+2 Gharial | Gavial | Garial
+2 Tuatara | Tuataras
+3 Mary River turtle | Punk turtle | Green-haired turtle
+3 Pig-nosed turtle | Fly River turtle
+3 Kemp's ridley | Olive ridley | Ridley turtle | Ridley
+3 Painted turtle
+3 Softshell turtle | Soft-shelled turtle
+3 Matamata
+3 Gopher tortoise
+3 Sulcata tortoise | African spurred tortoise
+3 Leopard tortoise
+3 Hermann's tortoise | Greek tortoise | Spur-thighed tortoise
+3 Radiated tortoise
+3 Star tortoise | Indian star tortoise
+3 American crocodile | Nile crocodile | Mugger crocodile | Mugger | Siamese crocodile
+3 Chinese alligator
+3 Dwarf caiman | Black caiman
+3 False gharial | Tomistoma
+3 Crested gecko
+3 Tokay gecko | Tokay
+3 Leaf-tailed gecko
+3 Day gecko
+3 Panther chameleon | Veiled chameleon | Jackson's chameleon
+3 Anole | Green anole | Carolina anole
+3 Chuckwalla
+3 Mexican beaded lizard | Beaded lizard
+3 Glass lizard | Legless lizard | Slow worm | Slowworm
+3 Worm lizard | Amphisbaena
+3 Tegu | Argentine tegu
+3 Savannah monitor
+3 Mangrove monitor | Crocodile monitor
+3 Collared lizard
+3 Uromastyx | Spiny-tailed lizard
+3 Cunningham's skink
+3 Military dragon | Bicycle lizard | Dragon lizard
+3 Sidewinder | Horned viper
+3 Gaboon viper
+3 Puff adder
+3 Bushmaster
+3 Fer-de-lance
+3 Cottonmouth | Water moccasin
+3 Coral snake | Coral snakes
+3 Krait | Banded krait
+3 Boomslang
+3 Mulga snake | King brown
+3 Rough-scaled snake
+3 Red-bellied water snake
+3 Hognose snake | Hog-nosed snake
+3 Rat snake | Black rat snake
+3 Blind snake | Thread snake
+3 Vine snake
+3 Egg-eating snake
+3 Paradise tree snake | Flying snake
+3 Children's python | Spotted python | Stimson's python | Green tree python | Black-headed python | Scrub python | Amethystine python
+3 Rainbow boa | Emerald tree boa | Sand boa | Rosy boa
+3 Yellow-bellied sea snake
+3 Bandy-bandy
+6 Pygmy blue-tongue lizard | Pygmy blue-tongue | Pygmy bluetongue :: Thought extinct until 1992, when one turned up in the stomach of a dead brown snake in South Australia.
+x Frog | Toad | Salamander | Newt | Axolotl :: That's an amphibian, not a reptile.
+x Dinosaur | T. rex | Pterodactyl | Plesiosaur :: Extinct. Name a reptile that is still alive today.
+x Eel | Worm | Slug | Dragon :: Not a reptile.
+x Reptile :: That's the group. Name one.

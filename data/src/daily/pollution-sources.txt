@@ -1,0 +1,83 @@
+id: pollution-sources
+text: Name a source of pollution.
+category: science
+flavor: The deep keeps everything humans throw away. Bottles, nets and slicks drift down here in slow motion.
+rules: Anything that pollutes the air, water, land or environment, including noise and light, by its everyday name.
+---
+1 Cars | Car | Car exhaust | Exhaust | Exhaust fumes | Traffic | Vehicles | Cars and trucks
+1 Factories | Factory | Industry | Industrial waste | Smokestacks | Chimneys | Factory smoke
+1 Plastic | Plastics | Plastic bags | Plastic bottles | Single-use plastic | Plastic waste | Plastic straws
+1 Rubbish | Litter | Trash | Garbage | Waste | Littering
+1 Oil spill | Oil spills | Oil | Oil slick | Oil tanker
+1 Smoke | Fire smoke | Bushfire smoke | Wood smoke | Fireplaces | Wood fires
+1 Coal | Coal power | Coal-fired power station | Power stations | Power plants | Coal mines | Burning coal
+1 Planes | Aeroplanes | Airplanes | Aircraft | Flights | Jets
+1 Fossil fuels | Petrol | Gas | Diesel | Burning fossil fuels
+1 Cigarettes | Smoking | Cigarette butts | Cigarette smoke | Vapes | Vaping | Ciggies
+2 Trucks | Lorries | Buses | Motorbikes | Diesel trucks
+2 Ships | Cargo ships | Cruise ships | Boats | Shipping
+2 Sewage | Sewerage | Raw sewage | Wastewater | Toilets
+2 Chemicals | Toxic chemicals | Toxic waste | Hazardous waste | Chemical waste
+2 Pesticides | Insecticides | Herbicides | Weed killer | Roundup | Bug spray | Crop spraying
+2 Fertilisers | Fertilizers | Fertiliser runoff | Farm runoff | Agricultural runoff
+2 Landfill | Landfills | Tip | Rubbish dump | Dump | Garbage dump
+2 Mining | Mines | Mine tailings | Tailings
+2 Noise | Noise pollution | Loud music | Traffic noise | Construction noise | Leaf blowers
+2 Light pollution | Street lights | City lights | Lights
+2 Cows | Cattle | Cow farts | Cow burps | Livestock | Methane
+2 Microplastics | Microbeads | Microfibres | Nurdles
+2 Fishing nets | Ghost nets | Fishing line | Fishing gear
+2 Batteries | Old batteries | E-waste | Electronic waste | Old phones | Old computers
+2 Aerosols | Aerosol cans | Spray cans | CFCs | Hairspray
+2 Paint | Paints | Lead paint | Paint fumes
+2 Fireworks | Firecrackers
+2 Balloons | Balloon release
+2 Nappies | Disposable nappies | Diapers
+2 Coffee cups | Takeaway cups | Takeaway containers | Polystyrene | Styrofoam
+2 Fast fashion | Clothes | Textiles | Synthetic clothes
+2 Air conditioners | Refrigerators | Fridges | Refrigerants | HFCs
+2 Lawn mowers | Leaf blower | Two-stroke engines | Jet skis
+2 Bushfires | Wildfires | Forest fires | Burning off | Burn-offs
+2 Volcanoes | Volcanic eruptions | Volcanic ash | Dust storms
+2 Deforestation | Logging | Land clearing | Burning forests
+2 Oil refineries | Refinery | Petrochemical plants
+2 Steel mills | Steelworks | Smelters | Cement factories | Cement works
+2 Nuclear waste | Radioactive waste | Nuclear accidents
+2 Medical waste | Hospital waste | Syringes
+2 Detergents | Laundry detergent | Phosphates | Soap
+2 Stormwater | Stormwater drains | Runoff | Drains
+2 Dog poo | Pet waste | Animal waste
+2 Construction | Building sites | Demolition | Dust
+2 Asbestos
+2 Lead | Leaded petrol | Mercury | Heavy metals
+2 Carbon dioxide | CO2 | Greenhouse gases | Carbon emissions | Emissions
+2 Smog | Haze
+2 Acid rain | Sulphur dioxide | Sulfur dioxide
+3 Nitrogen oxides | NOx | Nitrogen dioxide
+3 Carbon monoxide | CO
+3 Ozone | Ground-level ozone
+3 Particulates | PM2.5 | Soot | Fine particles
+3 Fracking | Gas wells | Coal seam gas
+3 Space junk | Space debris
+3 Cruise ship waste | Bilge water | Ballast water
+3 Antifouling paint | Tributyltin | TBT
+3 Sunscreen | Oxybenzone
+3 Wet wipes | Cotton buds | Sanitary products
+3 Fly-tipping | Illegal dumping
+3 Tyre dust | Tyre wear | Brake dust
+3 Algal bloom | Algae blooms | Eutrophication
+3 Thermal pollution | Warm water discharge | Hot water outflows
+3 Pharmaceuticals | Medicines | Antibiotics
+3 PFAS | Forever chemicals | Firefighting foam
+3 Dioxins | PCBs
+3 Gold mining | Cyanide | Mercury mining
+3 Coal ash | Fly ash
+3 Bitcoin mining | Data centres | Data centers
+3 Sonar | Ship noise | Underwater noise
+3 Glitter
+3 Chewing gum | Gum
+3 Incinerators | Burning rubbish | Backyard burning
+3 Open fires | Wood heaters | Wood stoves
+3 Graffiti
+6 Great Pacific Garbage Patch :: A swirl of floating plastic between Hawaii and California, estimated at about 1.6 million square kilometres, more than twice the size of Texas.
+x Pollution | Environment | Earth | Climate change :: That's the problem or the place it harms, not the source.

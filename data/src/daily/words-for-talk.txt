@@ -1,0 +1,120 @@
+id: words-for-talk
+text: Name a word that means "talk".
+category: language
+flavor: Voices drift down through the water, chattering about the weather above. Nobody down here answers.
+rules: Any verb for talking or having a conversation, in any tense, from formal words to slang.
+---
+1 Chat | Chatted | Chatting | Chats
+1 Speak | Spoke | Speaking | Spoken | Speek
+1 Say | Said | Saying
+1 Chatter | Chattered | Chattering | Chater
+1 Gossip | Gossiped | Gossiping | Gosip | Gossipped
+1 Natter | Nattered | Nattering | Nater
+1 Converse | Conversed | Conversing | Conversation | Converce
+1 Discuss | Discussed | Discussing | Discussion | Discus
+1 Communicate | Communicated | Communicating | Comunicate
+1 Tell | Told | Telling
+2 Yak | Yakked | Yakking | Yack | Yackety-yak
+2 Gab | Gabbed | Gabbing | Gift of the gab
+2 Jabber | Jabbered | Jabbering
+2 Babble | Babbled | Babbling | Bable
+2 Blab | Blabbed | Blabbing
+2 Prattle | Prattled | Prattling | Pratle
+2 Ramble | Rambled | Rambling
+2 Rabbit on | Rabbit | Rabbiting on
+2 Waffle | Waffled | Waffling | Waffle on
+2 Blather | Blathered | Blather on | Blether
+2 Witter | Witter on | Wittering
+2 Gabble | Gabbled
+2 Mutter | Muttered | Muttering
+2 Mumble | Mumbled | Mumbling
+2 Murmur | Murmured | Murmuring
+2 Whisper | Whispered | Whispering | Wisper
+2 Utter | Uttered | Uttering
+2 Express | Expressed | Expressing
+2 Voice | Voiced
+2 Verbalise | Verbalize | Verbalised | Verbalized
+2 Articulate | Articulated
+2 State | Stated
+2 Declare | Declared
+2 Mention | Mentioned
+2 Remark | Remarked
+2 Comment | Commented
+2 Explain | Explained
+2 Describe | Described
+2 Lecture | Lectured
+2 Preach | Preached
+2 Address | Addressed
+2 Present | Presented
+2 Debate | Debated | Debating
+2 Argue | Argued | Arguing
+2 Negotiate | Negotiated
+2 Confer | Conferred
+2 Consult | Consulted
+2 Chinwag | Chin-wag | Chin wag
+2 Chew the fat
+2 Shoot the breeze
+2 Have a yarn | Yarn | Yarning | Spin a yarn
+2 Have a word | A word
+2 Catch up | Catching up | Catch-up
+2 Gas | Gasbag | Gassing
+2 Jaw | Jawing
+2 Rap | Rapping
+2 Prate
+2 Spout | Spouted | Spout off
+2 Pipe up | Piped up
+2 Speak up | Spoke up
+2 Open up | Opened up
+2 Confide | Confided
+2 Report | Reported
+2 Inform | Informed
+2 Relate | Related
+2 Recount | Recounted
+2 Narrate | Narrated
+2 Recite | Recited
+2 Pronounce | Pronounced
+3 Palaver | Pallaver
+3 Parley | Parleyed
+3 Powwow | Pow-wow
+3 Confabulate | Confab
+3 Hobnob | Hobnobbed
+3 Schmooze | Shmooze | Schmoozing
+3 Banter | Bantered
+3 Josh | Joshed
+3 Natter on
+3 Bend someone's ear | Bend your ear | Bend an ear
+3 Talk someone's ear off | Talk your ear off
+3 Run your mouth
+3 Bang on | Banging on
+3 Go on | Went on | Going on
+3 Harp on
+3 Drone | Droned | Drone on
+3 Rattle on | Rattle | Rattled on
+3 Mouth off
+3 Sound off
+3 Speechify
+3 Orate | Orated
+3 Pontificate | Pontificated
+3 Expound | Expounded
+3 Hold forth
+3 Discourse | Discoursed
+3 Dialogue | Dialog
+3 Correspond
+3 Enunciate | Enunciated
+3 Vocalise | Vocalize
+3 Intone
+3 Tattle | Tattled
+3 Dob | Dobbed
+3 Spill the beans | Spill
+3 Spill the tea
+3 Chit-chat | Chitchat | Chit chat
+3 Small talk
+3 Heart-to-heart | Heart to heart
+4 Jaw-jaw
+4 Gabfest
+4 Colloquy
+4 Perorate
+6 Bloviate | Bloviated | Bloviating :: An American word from the 1800s for talking at pompous length; US President Warren Harding was famous for it, and it fits him well.
+x Talk | Talked | Talking :: That is the word itself; give another one.
+x Listen | Hear :: That is the other half of a conversation.
+x Silent | Quiet | Shush :: That is the opposite.

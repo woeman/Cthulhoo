@@ -1,0 +1,177 @@
+id: cities-on-rivers
+text: Name a city that stands on a river.
+category: geography
+flavor: Every great river carries a city on its back, and everything that city drops ends up in the sea.
+rules: Any city or large town built on the banks of a river, anywhere in the world. Just name the city.
+---
+1 London | Londn | Londen
+1 Paris | Pariss
+1 Cairo | Kairo | Ciaro
+1 Rome | Roma
+1 Budapest | Budapesht | Budapast
+1 Vienna | Wien | Viena
+1 New York | New York City | NYC | Manhattan
+1 Brisbane | Brissy | Brisbain | Brisvegas
+1 Melbourne | Melb | Melbun | Melborne
+1 Prague | Praha | Prag
+2 Perth | Perth WA
+2 Adelaide | Adelade
+2 Hobart
+2 Albury | Albury-Wodonga | Wodonga
+2 Mildura
+2 Echuca
+2 Wagga Wagga | Wagga | Waga Waga
+2 Parramatta | Parramata | Paramatta
+2 Launceston | Launy | Lonceston
+2 Berlin
+2 Hamburg
+2 Cologne | Köln | Koln
+2 Dresden
+2 Frankfurt | Frankfurt am Main
+2 Munich | München | Munchen
+2 Florence | Firenze
+2 Pisa
+2 Seville | Sevilla
+2 Lisbon | Lisboa
+2 Porto | Oporto
+2 Warsaw | Warszawa
+2 Moscow | Moskva
+2 St Petersburg | Saint Petersburg | Leningrad
+2 Kyiv | Kiev
+2 Baghdad | Bagdad
+2 Khartoum
+2 Luxor | Thebes
+2 Aswan
+2 Varanasi | Benares | Banaras
+2 Kolkata | Calcutta
+2 Delhi | New Delhi
+2 Agra
+2 Bangkok
+2 Phnom Penh | Pnom Penh
+2 Shanghai
+2 Wuhan
+2 Chongqing | Chungking
+2 Seoul
+2 Tokyo
+2 Washington | Washington DC | Washington D.C. | DC
+2 Philadelphia | Philly
+2 Pittsburgh | Pittsburg
+2 St Louis | Saint Louis
+2 New Orleans | NOLA | Nawlins
+2 Memphis
+2 Minneapolis
+2 Montreal | Montréal
+2 Quebec City | Québec | Quebec
+2 Ottawa
+2 Portland
+2 Christchurch
+2 Hamilton
+2 Glasgow
+2 Newcastle | Newcastle upon Tyne
+2 Liverpool
+2 Bristol
+2 Oxford
+2 Cambridge
+2 York
+2 Dublin
+2 Amsterdam | Amsterdm
+2 Rotterdam
+2 Antwerp | Antwerpen
+2 Belgrade | Beograd
+2 Bratislava
+2 Manaus
+2 Buenos Aires
+2 Basel | Basle
+2 Geneva | Genève | Geneve
+2 Lyon | Lyons
+2 Bordeaux
+3 Canberra
+3 Rockhampton | Rocky
+3 Grafton
+3 Ipswich
+3 Bonn
+3 Düsseldorf | Dusseldorf
+3 Koblenz
+3 Mainz
+3 Heidelberg
+3 Stuttgart
+3 Magdeburg
+3 Bremen
+3 Hanover | Hannover
+3 Leipzig
+3 Regensburg
+3 Passau
+3 Ulm
+3 Linz
+3 Salzburg
+3 Strasbourg | Strassburg
+3 Rouen
+3 Avignon
+3 Orléans | Orleans
+3 Tours
+3 Nantes
+3 Toulouse
+3 Turin | Torino
+3 Verona
+3 Zaragoza | Saragossa
+3 Córdoba | Cordoba
+3 Toledo
+3 Coimbra
+3 Kraków | Krakow | Cracow
+3 Novi Sad
+3 Zagreb
+3 Ljubljana
+3 Bucharest | București
+3 Riga
+3 Vilnius
+3 Zürich | Zurich
+3 Bern | Berne
+3 Volgograd | Stalingrad
+3 Kazan
+3 Nizhny Novgorod
+3 Mosul
+3 Basra
+3 Damascus
+3 Kinshasa | Leopoldville
+3 Bamako
+3 Niamey
+3 Prayagraj | Allahabad
+3 Lahore
+3 Dhaka | Dacca
+3 Vientiane
+3 Ho Chi Minh City | Saigon | HCMC
+3 Hanoi
+3 Nanjing | Nanking
+3 Guangzhou | Canton
+3 Cincinnati
+3 Louisville
+3 Kansas City
+3 Omaha
+3 Sacramento
+3 Chicago
+3 Detroit
+3 Austin
+3 San Antonio
+3 Calgary
+3 Edmonton
+3 Winnipeg
+3 Saskatoon
+3 Montevideo
+3 Asunción | Asuncion
+3 Iquitos
+3 Cork
+3 Limerick
+3 Belfast
+3 Nottingham
+3 Exeter
+3 Chester
+3 Durham
+3 Shrewsbury
+3 Worcester
+3 Gloucester
+6 Brazzaville :: It faces Kinshasa across the Congo River: the two closest capital cities on Earth, apart from Rome and the Vatican.
+2~ Sydney | Sydny :: Sydney's real water is a harbour, though the Parramatta River runs through its suburbs. Fair enough.
+3~ Istanbul | Constantinople :: The Bosphorus is a strait, not a river, but the city also has streams feeding the Golden Horn. Let it pass.
+x Thames | Nile | Danube | Seine | Amazon | Mississippi | Yangtze | Rhine | Ganges | Tiber | Yarra | Hudson :: That's the river. Which city stands on it?
+x Venice | Venezia :: Venice sits on a lagoon threaded with canals, not on a river.
+x River | City :: Too general. Name one city.

@@ -1,0 +1,80 @@
+id: insulators
+text: Name a material that is a good insulator of heat or electricity.
+category: science
+flavor: The cold down here gets into everything. Only the right coat keeps a diver's warmth from leaking away.
+rules: Any material that blocks or slows the flow of heat or electricity, from everyday stuff to lab and building materials.
+---
+1 Plastic | Plastics | Plasic
+1 Rubber | Rubber gloves | Rubber boots | Gumboots
+1 Wood | Timber | Wooden
+1 Glass | Glas
+1 Wool | Woollen | Woolen | Wool jumper | Woollen blanket
+1 Air | Still air | Trapped air | Air gaps
+1 Polystyrene | Styrofoam | Foam | Polystyrene foam | Esky | Foam cup
+1 Pink batts | Batts | Insulation batts | Fibreglass | Fiberglass | Glass wool | Roof insulation
+1 Cork | Cork board
+2 Ceramic | Ceramics | Porcelain | Pottery | Clay
+2 Paper | Cardboard
+2 Cotton | Cloth | Fabric | Clothing | Clothes
+2 Feathers | Down | Down jacket | Duvet | Doona | Puffer jacket
+2 Fur | Animal fur | Blubber | Fat
+2 Leather
+2 Wetsuit | Neoprene
+2 Brick | Bricks | Mud brick | Mudbrick
+2 Stone | Rock
+2 Concrete
+2 Snow | Ice | Igloo
+2 Straw | Hay | Straw bales
+2 Rock wool | Rockwool | Mineral wool | Stone wool
+2 Cellulose insulation | Recycled paper insulation
+2 Vacuum | Vacuum flask | Thermos | Thermos flask | Keep cup
+2 Double glazing | Double-glazed windows
+2 Foil insulation | Reflective foil | Sisalation | Space blanket | Emergency blanket
+2 Silicone | Silicone mat | Oven mitt | Oven glove | Pot holder
+2 PVC | Polyvinyl chloride | Electrical tape | Insulation tape
+2 Nylon | Polyester | Fleece | Polar fleece | Acrylic
+2 Teflon | PTFE
+2 Bakelite
+2 Mica
+2 Asbestos
+2 Distilled water | Pure water | Deionised water
+2 Oil | Transformer oil | Mineral oil | Vegetable oil
+2 Wax | Paraffin wax | Candle wax | Beeswax
+2 Diamond | Diamonds
+2 Sand | Dry sand
+2 Soil | Earth | Dirt
+2 Carpet | Rugs | Underlay
+2 Curtains | Thick curtains | Blinds
+2 Blanket | Blankets | Quilt
+3 Aerogel | Aerogels
+3 Polyurethane foam | Spray foam | Expanding foam
+3 Polyisocyanurate | PIR board
+3 Fibreglass board | Insulation board
+3 Perlite | Vermiculite
+3 Kapok
+3 Hemp | Hempcrete
+3 Thatch | Thatched roof
+3 Bamboo
+3 Sawdust | Wood shavings
+3 Epoxy | Epoxy resin | Resin
+3 Enamel | Lacquer | Varnish
+3 Quartz | Sapphire
+3 Sulfur | Sulphur
+3 Boron nitride
+3 Alumina | Aluminium oxide
+3 Silica | Silicon dioxide
+3 Nitrogen gas | Argon | Argon gas | Krypton | Noble gases
+3 Ceramic tiles | Space shuttle tiles | Heat shield tiles
+3 Firebricks | Fire brick | Refractory brick
+3 Gloves | Ski gloves | Mittens
+3 Beanie | Thermal underwear | Thermals
+3 Sleeping bag
+3 Bubble wrap
+3 Cavity wall | Cavity walls
+3 Polypropylene
+3 Polyethylene | Polythene
+3 Acrylic glass | Perspex | Plexiglass
+6 Kapton :: A golden plastic film that works from near absolute zero to about 400°C. The five layers of the James Webb telescope sunshield are made of it.
+x Copper | Silver | Gold | Aluminium | Iron | Steel | Metal | Graphite :: That one is a conductor, letting heat or electricity through.
+x Salt water | Seawater | Tap water :: Water with salts in it conducts electricity.
+x Insulator | Insulation :: That's the category. Name a material.
