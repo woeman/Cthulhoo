@@ -6,7 +6,7 @@ Rules: Any professional or Olympic boxer, past or present, by name or famous nic
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (290 answers)
+## Accepted now (312 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,11 +23,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (33)
 
 - Sugar Ray Leonard — Ray Leonard
-- Sugar Ray Robinson — Ray Robinson
+- Sugar Ray Robinson — Ray Robinson | Sugar Ray
 - Joe Louis — The Brown Bomber
 - Jack Dempsey — Dempsey | The Manassa Mauler
 - Evander Holyfield — Holyfield | The Real Deal
-- Lennox Lewis — Lennox
+- Lennox Lewis — Lennox | Lewis
 - Tyson Fury — Fury | The Gypsy King
 - Anthony Joshua — AJ | Joshua
 - Oleksandr Usyk — Usyk | Alexander Usyk | Oleksandr Usik
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Claressa Shields — Shields
 - Nicola Adams
-- Laila Ali
+- Laila Ali — Laila
 - Jeff Fenech — Fenech | The Marrickville Mauler
 - Kostya Tszyu — Tszyu | Kostya Tzu
 - Tim Tszyu
@@ -73,8 +73,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Johnny Famechon — Famechon
 - Vasiliy Lomachenko — Lomachenko | Loma | Vasyl Lomachenko
 - Gennady Golovkin — GGG | Triple G | Golovkin
-- Wladimir Klitschko — Klitschko | Klitschko brothers | Dr Steelhammer
-- Vitali Klitschko
+- Wladimir Klitschko — Klitschko | Klitschko brothers | Dr Steelhammer | Wladimir
+- Vitali Klitschko — Vitali
 - Naoya Inoue — Inoue | The Monster
 - Terence Crawford — Crawford | Bud | Bud Crawford
 - Errol Spence — Errol Spence Jr
@@ -89,7 +89,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Buster Douglas — James Buster Douglas | James Douglas
 - Conor McGregor — McGregor
 
-### Tier 4: obscure (218)
+### Tier 4: obscure (240)
 
 - Michael Spinks — Spinks
 - Leon Spinks
@@ -120,28 +120,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alexis Argüello
 - Salvador Sánchez
 - Wilfredo Gómez
-- Carlos Monzón
+- Carlos Monzón — Monzon
 - Rubén Olivares
 - Aaron Pryor
 - Mike McCallum
 - Félix Trinidad — Tito Trinidad
-- Miguel Cotto
-- Shane Mosley — Sugar Shane Mosley
+- Miguel Cotto — Cotto
+- Shane Mosley — Sugar Shane Mosley | Sugar Shane
 - Zab Judah
 - Arturo Gatti
-- Micky Ward
+- Micky Ward — Irish Micky Ward
 - Erik Morales
 - Marco Antonio Barrera — Barrera
-- Juan Manuel Márquez
+- Juan Manuel Márquez — Marquez
 - Ricardo López — Finito
 - Prince Charles Martin
 - Michael Moorer
 - Hasim Rahman
-- David Haye — The Hayemaker
+- David Haye — The Hayemaker | Haye
 - Audley Harrison
-- Dereck Chisora — Del Boy
+- Dereck Chisora — Del Boy | Chisora
 - Dillian Whyte
-- Joseph Parker
+- Joseph Parker — Parker
 - Andy Ruiz Jr — Andy Ruiz
 - Luis Ortiz — King Kong
 - Daniel Dubois
@@ -197,11 +197,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Daniel Geale
 - Lucas Browne
 - Alex Leapai
-- George Kambosos — George Kambosos Jr
-- Jai Opetaia
+- George Kambosos — George Kambosos Jr | Kambosos
+- Jai Opetaia — Opetaia
 - Moloney brothers — Jason Moloney | Andrew Moloney
 - Andrew Tabiti
-- David Tua
+- David Tua — Tua
 - Shane Cameron
 - Logan Paul
 - KSI
@@ -211,12 +211,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Adrien Broner
 - Devin Haney
 - Teofimo Lopez
-- Jermell Charlo
+- Jermell Charlo — Charlo
 - Jermall Charlo
 - Andre Ward
-- Sergey Kovalev
-- Artur Beterbiev
-- Dmitry Bivol
+- Sergey Kovalev — Kovalev
+- Artur Beterbiev — Beterbiev
+- Dmitry Bivol — Bivol
 - David Benavidez
 - Jaime Munguía
 - Juan Francisco Estrada
@@ -227,7 +227,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Khaosai Galaxy
 - Fighting Harada — Masahiko Harada
 - Flash Elorde
-- Nonito Donaire
+- Nonito Donaire — Donaire
 - Donnie Nietes
 - Jerwin Ancajas
 - Pancho Villa
@@ -309,15 +309,40 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Felix Sturm
 - Marco Huck
 - Firat Arslan
+- Paul Briggs
+- Lovemore N'dou
+- Justis Huni
+- Rubin Carter — Rubin Hurricane Carter | Hurricane Carter | Hurricane
+- Jack Sharkey
+- Sandy Saddler
+- Shannon Briggs
+- Andre Berto
+- Antonio Tarver
+- Winky Wright
+- Julian Jackson
+- Jesse James Leija
+- Freddie Roach
+- Maggie Fitzgerald — Million Dollar Baby
+- Mickey Goldmill — Mighty Mick
+- Emanuel Steward
+- Teddy Atlas
+- Israel Adesanya — Adesanya | Izzy Adesanya
+- Rumble in the Jungle
+- Thrilla in Manila — Thrilla in Manilla
+- Ali Frazier — Ali vs Frazier
+- Fight of the Century
 
 ### Tier 6: rare jackpots (2)
 
 - Daniel Mendoza — Mendoza
 - Tom Molineaux
 
-## Refused on purpose (2)
+## Refused on purpose (5)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Boxer | Boxing | Champion | Heavyweight | Boxing glove | Gloves | Referee | Knockout | Ring | Promoter | Don King — "Which boxer? The deep wants a name."
-- Ronda Rousey | Jon Jones | Khabib — "A UFC fighter, not a boxer. Which boxer?"
+- Boxer | Boxing | Champion | Heavyweight | Boxing glove | Gloves | Referee | Knockout | Ring | Promoter | Don King | Frank Warren | Eddie Hearn | Bob Arum — "Which boxer? The deep wants a name."
+- Ronda Rousey | Jon Jones | Khabib | Alex Volkanovski | Volkanovski | Robert Whittaker — "A UFC fighter, not a boxer. Which boxer?"
+- Angelo Dundee | Cus D'Amato — "A trainer in the corner, not a boxer."
+- Bruce Lee | Jackie Chan — "A martial artist, not a boxer."
+- Brock Lesnar | Hulk Hogan | John Cena | Dwayne Johnson — "A wrestler, not a boxer."

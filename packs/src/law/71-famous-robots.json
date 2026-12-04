@@ -60,7 +60,8 @@
   {
    "answer": "Robocop",
    "aliases": [
-    "Alex Murphy"
+    "Alex Murphy",
+    "Murphy"
    ],
    "tier": 1
   },
@@ -101,6 +102,9 @@
   },
   {
    "answer": "Baymax",
+   "aliases": [
+    "Big Hero 6"
+   ],
    "tier": 2
   },
   {
@@ -110,7 +114,8 @@
     "Number 5",
     "No 5",
     "Short Circuit robot",
-    "Number Five"
+    "Number Five",
+    "Short Circuit"
    ],
    "tier": 2
   },
@@ -162,7 +167,9 @@
    "aliases": [
     "Rosie the Robot",
     "Rosey",
-    "Rosie the Robot Maid"
+    "Rosie the Robot Maid",
+    "The Jetsons",
+    "Jetsons robot"
    ],
    "tier": 2
   },
@@ -172,6 +179,9 @@
   },
   {
    "answer": "Sonny",
+   "aliases": [
+    "I, Robot"
+   ],
    "tier": 2
   },
   {
@@ -187,7 +197,8 @@
     "False Maria",
     "Maschinenmensch",
     "Machine Man",
-    "Metropolis robot"
+    "Metropolis robot",
+    "Metropolis"
    ],
    "tier": 2
   },
@@ -202,16 +213,26 @@
    "answer": "David",
    "aliases": [
     "David 8",
-    "Walter"
+    "Walter",
+    "AI Artificial Intelligence",
+    "A.I. Artificial Intelligence"
    ],
    "tier": 2
   },
   {
    "answer": "Ash",
+   "aliases": [
+    "Ash from Alien",
+    "Ash Alien"
+   ],
    "tier": 2
   },
   {
    "answer": "Bishop",
+   "aliases": [
+    "Bishop from Aliens",
+    "Bishop Aliens"
+   ],
    "tier": 2
   },
   {
@@ -219,7 +240,8 @@
    "aliases": [
     "Batty",
     "Replicant",
-    "Replicants"
+    "Replicants",
+    "Blade Runner"
    ],
    "tier": 2
   },
@@ -240,6 +262,9 @@
   },
   {
    "answer": "Ultron",
+   "aliases": [
+    "Ultron Avengers"
+   ],
    "tier": 2
   },
   {
@@ -298,7 +323,10 @@
   },
   {
    "answer": "Atlas",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Atlas and P-Body"
+   ]
   },
   {
    "answer": "Spot",
@@ -347,7 +375,8 @@
    "answer": "Twiki",
    "aliases": [
     "Dr Theopolis",
-    "Tweaky"
+    "Tweaky",
+    "Twiki Buck Rogers"
    ],
    "tier": 2
   },
@@ -357,7 +386,8 @@
     "Robot B-9",
     "B-9",
     "Danger Will Robinson",
-    "Lost in Space robot"
+    "Lost in Space robot",
+    "Robot from Lost in Space"
    ],
    "tier": 2,
    "lore": "The robot from Lost in Space, who was only ever called Robot."
@@ -423,7 +453,8 @@
    "answer": "Cyborg",
    "aliases": [
     "Victor Stone",
-    "Cyborg Teen Titans"
+    "Cyborg Teen Titans",
+    "Cyborg Justice League"
    ],
    "tier": 2
   },
@@ -434,7 +465,9 @@
   {
    "answer": "Sentinel",
    "aliases": [
-    "Sentinels"
+    "Sentinels",
+    "Squiddy",
+    "Squiddies"
    ],
    "tier": 2
   },
@@ -479,7 +512,10 @@
   },
   {
    "answer": "Ratchet",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Ratchet Transformers"
+   ]
   },
   {
    "answer": "Shockwave",
@@ -542,7 +578,12 @@
   },
   {
    "answer": "Dolores",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Hosts",
+    "Westworld",
+    "Westworld hosts"
+   ]
   },
   {
    "answer": "Maeve",
@@ -588,7 +629,8 @@
    "aliases": [
     "Dewey",
     "Louie",
-    "Huey Dewey and Louie"
+    "Huey Dewey and Louie",
+    "Silent Running"
    ],
    "tier": 3,
    "lore": "The little gardening drones of Silent Running (1972), not the ducks."
@@ -1357,7 +1399,10 @@
   },
   {
    "answer": "Hymie",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Get Smart"
+   ]
   },
   {
    "answer": "XJ-9",
@@ -1369,7 +1414,10 @@
   },
   {
    "answer": "Clank",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Ratchet and Clank"
+   ]
   },
   {
    "answer": "Mr Handy",
@@ -1398,7 +1446,9 @@
    "answer": "2B",
    "tier": 4,
    "aliases": [
-    "YoRHa 2B"
+    "YoRHa 2B",
+    "NieR",
+    "Nier Automata"
    ]
   },
   {
@@ -1407,7 +1457,10 @@
   },
   {
    "answer": "Rodney Copperbottom",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Robots film"
+   ]
   },
   {
    "answer": "Fender",
@@ -1437,7 +1490,8 @@
    "answer": "Jaeger",
    "tier": 4,
    "aliases": [
-    "Gipsy Danger"
+    "Gipsy Danger",
+    "Pacific Rim"
    ]
   },
   {
@@ -1550,6 +1604,292 @@
   {
    "answer": "Murderbot",
    "tier": 4
+  },
+  {
+   "answer": "Dot Matrix",
+   "tier": 3,
+   "aliases": [
+    "Spaceballs"
+   ]
+  },
+  {
+   "answer": "Red Tornado",
+   "tier": 3
+  },
+  {
+   "answer": "Metallo",
+   "tier": 3
+  },
+  {
+   "answer": "Gunslinger",
+   "tier": 3
+  },
+  {
+   "answer": "KIPP",
+   "tier": 3
+  },
+  {
+   "answer": "Cyborg 009",
+   "tier": 3
+  },
+  {
+   "answer": "Kamen Rider",
+   "tier": 3
+  },
+  {
+   "answer": "Proto Man",
+   "tier": 3
+  },
+  {
+   "answer": "Zero",
+   "tier": 3
+  },
+  {
+   "answer": "Aigis",
+   "tier": 3
+  },
+  {
+   "answer": "Eyebot",
+   "tier": 3
+  },
+  {
+   "answer": "343 Guilty Spark",
+   "tier": 3,
+   "aliases": [
+    "Guilty Spark"
+   ]
+  },
+  {
+   "answer": "Tombstone",
+   "tier": 3
+  },
+  {
+   "answer": "Giant Robo",
+   "tier": 3,
+   "aliases": [
+    "Johnny Sokko"
+   ]
+  },
+  {
+   "answer": "Clamps",
+   "tier": 3
+  },
+  {
+   "answer": "Crushinator",
+   "tier": 3
+  },
+  {
+   "answer": "Frenzy",
+   "tier": 3
+  },
+  {
+   "answer": "Ravage",
+   "tier": 3
+  },
+  {
+   "answer": "Laserbeak",
+   "tier": 3
+  },
+  {
+   "answer": "Inspector Gadget",
+   "tier": 3,
+   "aliases": [
+    "Gadget"
+   ]
+  },
+  {
+   "answer": "Steve Austin",
+   "tier": 3,
+   "aliases": [
+    "Six Million Dollar Man"
+   ]
+  },
+  {
+   "answer": "Jaime Sommers",
+   "tier": 3,
+   "aliases": [
+    "Bionic Woman"
+   ]
+  },
+  {
+   "answer": "Call",
+   "tier": 3
+  },
+  {
+   "answer": "Sentry bot",
+   "tier": 3
+  },
+  {
+   "answer": "Transformers",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A whole race of robots. The deep counts them all."
+    }
+   ]
+  },
+  {
+   "answer": "Robot Wars",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A whole arena of robots. The deep counts them all."
+    }
+   ]
+  },
+  {
+   "answer": "BattleBots",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A whole arena of robots. The deep counts them all."
+    }
+   ]
+  },
+  {
+   "answer": "Arnold Schwarzenegger",
+   "tier": 3,
+   "aliases": [
+    "Schwarzenegger"
+   ],
+   "lenient": [
+    {
+     "line": "An actor who played a robot, not the robot. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Peter Weller",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor who played a robot, not the robot. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Anthony Daniels",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor who played a robot, not the robot. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kenny Baker",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor who played a robot, not the robot. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Brent Spiner",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor who played a robot, not the robot. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Alicia Vikander",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor who played a robot, not the robot. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Michael Fassbender",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor who played a robot, not the robot. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Haley Joel Osment",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor who played a robot, not the robot. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Robin Williams",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor who played a robot, not the robot. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Yul Brynner",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor who played a robot, not the robot. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Winter Soldier",
+   "tier": 3,
+   "aliases": [
+    "Bucky",
+    "Bucky Barnes"
+   ],
+   "lenient": [
+    {
+     "line": "A man with metal limbs. Cyborg enough for the deep."
+    }
+   ]
+  },
+  {
+   "answer": "Doctor Octopus",
+   "tier": 3,
+   "aliases": [
+    "Doc Ock"
+   ],
+   "lenient": [
+    {
+     "line": "A man with metal limbs. Cyborg enough for the deep."
+    }
+   ]
+  },
+  {
+   "answer": "Iron Man",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A man in a metal suit, though some of the suits fly themselves. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "War Machine",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A man in a metal suit, though some of the suits fly themselves. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Holly",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The ship's computer in Red Dwarf, a face on a screen with no body. The deep lets it in."
+    }
+   ]
   }
  ],
  "traps": [

@@ -6,7 +6,7 @@ Rules: Any part or structure of a plant or flower, from root to seed.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (232 answers)
+## Accepted now (245 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -37,7 +37,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Filament
 - Sepal — Sepals | Sepals of a flower
 - Nectar — Nectary | Nectaries | Nectar gland
-- Shoot — Shoots | New growth
+- Shoot — Shoots | New growth | Sprout | Sprouts
 - Bulb — Bulbs
 - Tuber — Tubers
 - Vein — Veins | Leaf vein | Venation
@@ -49,7 +49,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cuticle — Waxy cuticle
 - Node — Internode
 
-### Tier 3: known to fans (198)
+### Tier 3: known to fans (211)
 
 - Root hair — Root hairs
 - Taproot
@@ -74,7 +74,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cortex
 - Epidermis — Upper epidermis | Lower epidermis
 - Guard cells
-- Palisade layer — Spongy layer | Mesophyll | Palisade cells | Palisade mesophyll | Spongy mesophyll
+- Palisade layer — Spongy layer | Mesophyll | Palisade cells | Palisade mesophyll | Spongy mesophyll | Palisade
 - Calyx — Calyxes
 - Corolla
 - Bract
@@ -134,7 +134,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Umbel
 - Spike
 - Spikelet
-- Capitulum — Flower head
+- Capitulum — Flower head | Flower heads
 - Disc florets — Ray florets
 - Cyme
 - Corymb
@@ -249,13 +249,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grain
 - Wheat germ
 - Flower spur
+- Seed head
+- Haw
+- Knot
+- Culm
+- Tiller — Tillers
+- Thallus
+- Rhizoid — Rhizoids
+- Gametophyte
+- Sporophyte
+- Archegonium
+- Antheridium
+- Burl — Burls
+- Plant cell — Plant cells
 
 ### Tier 6: rare jackpots (1)
 
 - Velamen
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Plant | Plants | Tree | Bush | Shrub | Grass | Weed | Garden | Soil | Water | Sunlight — "Which part? The deep wants a name."
+- Fungus | Fungi | Mushroom | Photosynthesis | Mould — "Not a part of a plant. Which part?"

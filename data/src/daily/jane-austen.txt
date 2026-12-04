@@ -19,7 +19,7 @@ rules: Any novel or unfinished work by Jane Austen, or any of her characters, by
 2 Mr Wickham | Wickham | George Wickham
 2 Mr Collins | Collins | William Collins
 2 Lady Catherine de Bourgh | Lady Catherine | De Bourgh | Anne de Bourgh | Lady Catherine De Burgh | Catherine de Bourgh
-2 Mrs Bennet | Mr Bennet | The Bennets | Bennet
+2 Mrs Bennet | Mr Bennet | The Bennets | Bennet | Bennet sisters | Bennet girls
 2 Lydia Bennet | Lydia
 2 Kitty Bennet | Kitty | Catherine Bennet
 2 Mary Bennet | Mary
@@ -31,7 +31,7 @@ rules: Any novel or unfinished work by Jane Austen, or any of her characters, by
 2 Colonel Brandon | Brandon | Christopher Brandon
 2 Edward Ferrars | Ferrars
 2 John Willoughby | Willoughby | Mr Willoughby
-2+ Lucy Steele | Mrs Dashwood / Fanny Dashwood / John Dashwood / Margaret Dashwood / Mrs Jennings / Sir John Middleton | Robert Ferrars
+2+ Lucy Steele | Mrs Dashwood / Fanny Dashwood / John Dashwood / Margaret Dashwood / Mrs Jennings / Sir John Middleton / The Dashwoods / Dashwood sisters | Robert Ferrars
 2 Anne Elliot | Anne
 2 Captain Wentworth | Wentworth | Frederick Wentworth
 2+ Sir Walter Elliot / Elizabeth Elliot | Mary Musgrove / Louisa Musgrove / Henrietta Musgrove / Charles Musgrove | Lady Russell | Mr Elliot / William Elliot | Admiral Croft / Mrs Croft / Sophia Croft | Captain Benwick / Captain Harville | Mrs Clay / Mrs Smith
@@ -60,3 +60,10 @@ x Jane Eyre | Mr Rochester | Rochester | Heathcliff | Catherine Earnshaw | Wuthe
 # Widened 29 Nov 2026
 4+ Henry Dashwood | Mr Phillips | Maria Lucas | Colonel Forster | Mrs Forster | Mr Denny / Denny | Susan Price | Mrs Rushworth | Tom Parker | Miss Lambe / Georgiana Lambe | Frederica Vernon | Reginald De Courcy | Volume the First | Plan of a Novel | Sir Charles Grandison | Lesley Castle | Catharine, or the Bower / Catharine | Elinor and Marianne | First Impressions | Susan | The Elliots
 4+ Hunsford | Randalls | Box Hill | Combe Magna | Camden Place | Portsmouth | Thornton Lacey | Fullerton | Woodston | Steventon | Chawton | Becoming Jane | Fire Island | Mr Darcy's wet shirt / Wet shirt | Romola Garai | Dakota Johnson | Sally Hawkins | Alan Rickman | Hugh Grant
+# Widened 4 Dec 2026 (N33)
+3+~ Rupert Penry-Jones | Ciarán Hinds | Amanda Root | Cosmo Jarvis | Henry Golding | Laurence Olivier | Greer Garson | Jonny Lee Miller / Johnny Lee Miller | Rosamund Pike | Carey Mulligan | Felicity Jones | Hattie Morahan | Dan Stevens | Jeremy Northam | Toni Collette | Alicia Silverstone :: An actor, not a character. The deep has seen the lake scene too.
+3 Lovers' Vows
+4 The Beautiful Cassandra | Cassandra
+3~ The Mysteries of Udolpho | Udolpho :: Catherine Morland's favourite novel, by Ann Radcliffe. The deep allows it.
+x Cassandra Austen | Henry Austen | Tom Lefroy :: Family and friends of Jane Austen, not her characters.
+x North and South | Mr Thornton | Tess of the d'Urbervilles | Vanity Fair | Becky Sharp | Great Expectations | Miss Havisham | Frankenstein | Dorothea Brooke | Mrs Dalloway :: Another writer's book or character, not Austen's.

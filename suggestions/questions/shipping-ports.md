@@ -6,7 +6,7 @@ Rules: Any port known for container, bulk or other cargo shipping, by the port o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (464 answers)
+## Accepted now (492 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,13 +22,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Los Angeles — LA | Port of Los Angeles
 - Long Beach — Port of Long Beach | San Pedro | San Pedro Bay
 - Hamburg — Port of Hamburg
-- Antwerp — Antwerpen | Antwerp-Bruges | Port of Antwerp
+- Antwerp — Antwerpen | Antwerp-Bruges | Port of Antwerp | Antwerpen-Brugge | Port of Antwerp-Bruges
 - Dubai — Jebel Ali | Port Rashid
 - Shenzhen — Yantian | Shekou | Chiwan | Port of Shenzhen
 - Busan — Pusan | Port of Busan
-- Sydney — Port Botany | Botany Bay | Port Jackson | Sydney Harbour
-- Melbourne — Port of Melbourne | Webb Dock | Swanson Dock
-- New York — New Jersey | Newark | Port Elizabeth | Port of New York | Port of New York and New Jersey | Bayonne | Staten Island
+- Sydney — Port Botany | Botany Bay | Port Jackson | Sydney Harbour | Port of Sydney | Botany
+- Melbourne — Port of Melbourne | Webb Dock | Swanson Dock | Port Phillip
+- New York — New Jersey | Newark | Port Elizabeth | Port of New York | Port of New York and New Jersey | Bayonne | Staten Island | New York and New Jersey
 
 ### Tier 3: known to fans (53)
 
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Genoa — Genova
 - Brisbane — Port of Brisbane
 - Fremantle — Perth | Port of Fremantle | Freo | Kwinana
-- Port Hedland
+- Port Hedland — Hedland
 - Newcastle — Port of Newcastle | Newcastle NSW
 - Tokyo
 - Yokohama
@@ -73,7 +73,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mombasa — Kilindini
 - Lagos — Apapa | Tin Can Island | Lekki
 - Liverpool
-- London — Tilbury | London Gateway
+- London — Tilbury | London Gateway | Port of London
 - St Petersburg — Leningrad
 - Gdansk — Danzig
 - Istanbul — Ambarli | Haydarpasa
@@ -86,7 +86,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ho Chi Minh City — Saigon | Cat Lai | Cai Mep
 - Laem Chabang — Bangkok
 
-### Tier 4: obscure (396)
+### Tier 4: obscure (424)
 
 - Tanjung Pelepas
 - Tangier Med — Tanger Med | Tangier
@@ -107,7 +107,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dampier
 - Gladstone
 - Hay Point
-- Port Kembla
+- Port Kembla — Wollongong
 - Geelong
 - Adelaide — Outer Harbor
 - Darwin
@@ -130,8 +130,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dakar
 - Cape Town
 - Port Elizabeth South Africa
-- Ngqura
-- Gothenburg
+- Ngqura — Gqeberha | Coega | Nelson Mandela Bay
+- Gothenburg — Göteborg
 - Aarhus
 - Zeebrugge
 - Dunkirk
@@ -146,7 +146,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lisbon
 - Sines
 - Baltimore
-- Norfolk
+- Norfolk — Virginia
 - Charleston
 - Jacksonville
 - Miami
@@ -366,7 +366,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nuku'alofa
 - Honolulu
 - Napier
-- Port Chalmers — Dunedin
+- Port Chalmers — Dunedin | Otago | Port Otago
 - Nelson
 - Timaru
 - Bluff
@@ -484,6 +484,34 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - São Luís — Itaqui
 - Belém
 - Manaus
+- King Abdullah Port
+- Taipei — Port of Taipei | Taipei Port
+- Glasgow
+- Ashdod
+- Chabahar
+- Toronto
+- Churchill
+- Basel
+- Sabetta
+- Richards Bay
+- Saldanha — Saldanha Bay
+- Banjul
+- Matadi
+- Takoradi
+- Tanga
+- Mtwara
+- Nacala
+- Massawa
+- Assab
+- Hodeidah
+- Aden
+- Mukalla
+- Duqm
+- Khalifa Bin Salman — Bahrain
+- Bushehr
+- Tuticorin — Thoothukudi
+- Batangas
+- Muara — Brunei
 
 ### Tier 6: rare jackpots (1)
 

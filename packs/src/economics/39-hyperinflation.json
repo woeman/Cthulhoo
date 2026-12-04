@@ -12,7 +12,9 @@
     "Zimbabway",
     "Zimbabwae",
     "Zimbawe",
-    "Republic of Zimbabwe"
+    "Republic of Zimbabwe",
+    "Zimbabwe dollar",
+    "Zimbabwean dollar"
    ],
    "tier": 1
   },
@@ -26,7 +28,10 @@
     "Weimar Germany 1923",
     "German Reich",
     "Deutschland",
-    "Germany 1923"
+    "Germany 1923",
+    "Papiermark",
+    "German mark",
+    "Weimar mark"
    ],
    "tier": 1
   },
@@ -35,7 +40,9 @@
    "aliases": [
     "Venezula",
     "Venezuala",
-    "Bolivarian Republic of Venezuela"
+    "Bolivarian Republic of Venezuela",
+    "Venezuelan bolívar",
+    "Bolívar soberano"
    ],
    "tier": 1
   },
@@ -52,7 +59,9 @@
    "aliases": [
     "Hungary 1946",
     "Magyarország",
-    "Kingdom of Hungary"
+    "Kingdom of Hungary",
+    "Pengő",
+    "Hungarian pengő"
    ],
    "tier": 2
   },
@@ -89,6 +98,10 @@
   },
   {
    "answer": "Poland",
+   "aliases": [
+    "Second Polish Republic",
+    "Polish mark"
+   ],
    "tier": 3
   },
   {
@@ -495,6 +508,219 @@
      "line": "Very high inflation, though not quite hyper. The deep rounds up."
     }
    ]
+  },
+  {
+   "answer": "Japan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Uruguay",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Afghanistan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Laos",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Cambodia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Cuba",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Sri Lanka",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Italy",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Haiti",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Pakistan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Egypt",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Nigeria",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Ethiopia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Eritrea",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Colombia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "South Korea",
+   "tier": 3,
+   "aliases": [
+    "Korea"
+   ],
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Albania",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Libya",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Yemen",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Guinea",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Very high inflation, though not quite hyper. The deep rounds up."
+    }
+   ]
+  },
+  {
+   "answer": "Kosovo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of Yugoslavia when its dinar ran wild. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "North Macedonia",
+   "tier": 4,
+   "aliases": [
+    "Macedonia"
+   ],
+   "lenient": [
+    {
+     "line": "Part of Yugoslavia when its dinar ran wild. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Slovenia",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Part of Yugoslavia when its dinar ran wild. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -516,6 +742,21 @@
     "Norway"
    ],
    "reason": "Prices there have stayed tame. The deep has never seen it."
+  },
+  {
+   "answer": "UK",
+   "aliases": [
+    "United Kingdom",
+    "Britain",
+    "Great Britain",
+    "Spain",
+    "Portugal",
+    "India",
+    "Bangladesh",
+    "Canada",
+    "New Zealand"
+   ],
+   "reason": "Inflation at times, but never near the 50 percent a month of hyperinflation."
   }
  ],
  "section": "Policy"

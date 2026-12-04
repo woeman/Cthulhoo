@@ -6,10 +6,10 @@ rules: Any hero, god, figure, place or object from the story of the Trojan War, 
 ---
 1 Achilles | Achillies | Achilleus | Akhilleus | Achiles | Pelides | Son of Peleus
 1 Helen of Troy | Helen | Helen of Sparta | Helena | Helen of Argos | The face that launched a thousand ships
-1 Trojan Horse | Wooden horse | The horse | Wooden Horse of Troy | Horse of Troy | Gift horse
+1 Trojan Horse | Wooden horse | The horse | Wooden Horse of Troy | Horse of Troy | Gift horse | Hollow horse
 1 Paris | Alexander | Alexandros | Prince Paris | Paris of Troy
-1 Hector | Hektor | Prince Hector | Hector of Troy
-1 Odysseus | Ulysses | Odyseus | Odysseas | Ulisses
+1 Hector | Hektor | Prince Hector | Hector of Troy | Hector's body
+1 Odysseus | Ulysses | Odyseus | Odysseas | Ulisses | Bow of Odysseus | Odysseus' bow
 2 Agamemnon | King Agamemnon | Agamenon
 2 Menelaus | Menelaos | King Menelaus
 2 Priam | King Priam | Priamos | Priam of Troy
@@ -25,7 +25,7 @@ rules: Any hero, god, figure, place or object from the story of the Trojan War, 
 2 Clytemnestra | Clytaemnestra | Klytaimnestra
 2 Briseis
 2 Chryseis
-2~ Achilles' heel | Achilles heel :: His one weak spot. The deep allows it.
+2~ Achilles' heel | Achilles heel | Achilles tendon :: His one weak spot. The deep allows it.
 2 Thetis
 2 Peleus
 2 Neoptolemus | Pyrrhus | Neoptolemos
@@ -62,9 +62,9 @@ rules: Any hero, god, figure, place or object from the story of the Trojan War, 
 3 Artemis | Diana
 3 Hephaestus | Shield of Achilles | Hephaistos | Vulcan | Armour of Achilles | Armor of Achilles
 3 Iris
-3 Troy | Ilium | Ilion | Troia | Troja | Walls of Troy | Ilios | City of Troy
+3 Troy | Ilium | Ilion | Troia | Troja | Walls of Troy | Ilios | City of Troy | Hisarlik | Hissarlik | Wilusa | Troy movie | Troy film
 3 Sparta
-3 Mycenae
+3 Mycenae | Mycenaean | Mycenaeans
 3 Aulis
 3 Scamander | Xanthus | Skamandros | River Scamander
 3 Myrmidons
@@ -78,7 +78,18 @@ rules: Any hero, god, figure, place or object from the story of the Trojan War, 
 x Hercules | Heracles | Perseus | Theseus | Jason | Medusa | Minotaur | Cyclops | Spartacus | Leonidas :: Greek, but not part of the Trojan War story.
 x War | Greek | Greeks | Trojan | Trojans | Ship | Ships | Sword | Shield :: Which one? The deep wants a name.
 # Widened 29 Nov 2026
-3+ Cycnus / Kyknos | Rhesus / Rhesos | Dolon | Euphorbus | Hippolochus | Pandarus' bow | Polydamas / Pulydamas | Paris' arrow | Agenor | Iphidamas | Coön | Polites | Lycaon | Asteropaios / Asteropaeus | Mentor | Mentes | Phoenix | Eudorus | Alcimus | Machaon | Podalirius | Thrasymedes | Meriones | Menestheus | Eurypylus | Tlepolemus | Nireus | Protesilaus / Protesilaos | Laodamia | Oenone | Corythus | Aesacus | Anchises | Ascanius / Iulus | Creusa | Laodice | Polydorus | Polymestor | Chryses | Briseus | Mynes | Lyrnessus | Tenedos | Tenes | Telephus | Mysia | Iphis | Diomede of Lesbos | Hesione | Laomedon | Tithonus | Eos | Ganymede | Tros | Ilus | Dardanus / Dardanians / Dardania | Teucrians | Mount Ida / Ida | Simois | Hellespont | Achaeans / Achaians | Danaans / Danaoi | Argives | Hellenes | Phrygians / Phrygia | Lycians / Lycia | Thracians | Paeonians | Ethiopians
-3+ Leda | Tyndareus | Castor and Pollux / Castor / Pollux / Dioscuri | Hermione | Orestes | Electra | Iphianassa | Chrysothemis | Aegisthus | Atreus | House of Atreus / Atreides / Atreidae | Thyestes | Pelops | Tantalus | Oath of Tyndareus | Thetis' wedding / Wedding of Peleus and Thetis | Chiron | Lycomedes | Deidamia | Scyros / Skyros | Achilles in drag / Achilles on Skyros | River Styx / Styx | Arms of Achilles / Judgement of Arms | Shield of Ajax | Trojan wall / Walls of Ilium | Scaean Gates / Scaean Gate | Skaian Gates | Pergamos / Pergamon citadel | Temple of Athena | Altar of Zeus | Funeral of Hector / Hector's funeral | Funeral games / Funeral games of Patroclus | Embassy to Achilles | Wrath of Achilles / Rage of Achilles | Ransom of Hector | Fall of Troy / Sack of Troy / Ilioupersis | Rape of Cassandra | Death of Achilles | Death of Hector | Death of Patroclus | Sacrifice of Iphigenia | Ten-year war | Epic Cycle | Cypria | Aethiopis | Little Iliad | Nostoi | Telegony | Aeneid | Trojan Women | Troilus and Cressida / Cressida / Criseyde
+3+ Cycnus / Kyknos | Rhesus / Rhesos | Dolon / Doloneia / Night raid | Euphorbus | Hippolochus | Pandarus' bow | Polydamas / Pulydamas | Paris' arrow | Agenor | Iphidamas | Coön | Polites | Lycaon | Asteropaios / Asteropaeus | Mentor | Mentes | Phoenix | Eudorus | Alcimus | Machaon | Podalirius | Thrasymedes | Meriones | Menestheus | Eurypylus | Tlepolemus | Nireus | Protesilaus / Protesilaos | Laodamia | Oenone | Corythus | Aesacus | Anchises | Ascanius / Iulus | Creusa | Laodice | Polydorus | Polymestor | Chryses | Briseus | Mynes | Lyrnessus | Tenedos | Tenes | Telephus | Mysia | Iphis | Diomede of Lesbos | Hesione | Laomedon | Tithonus | Eos / Aurora | Ganymede | Tros | Ilus | Dardanus / Dardanians / Dardania | Teucrians | Mount Ida / Ida | Simois | Hellespont / Dardanelles | Achaeans / Achaians | Danaans / Danaoi | Argives | Hellenes | Phrygians / Phrygia | Lycians / Lycia | Thracians | Paeonians | Ethiopians
+3+ Leda | Tyndareus | Castor and Pollux / Castor / Pollux / Dioscuri | Hermione | Orestes | Electra | Iphianassa | Chrysothemis | Aegisthus | Atreus | House of Atreus / Atreides / Atreidae | Thyestes | Pelops | Tantalus | Oath of Tyndareus | Thetis' wedding / Wedding of Peleus and Thetis | Chiron | Lycomedes | Deidamia | Scyros / Skyros | Achilles in drag / Achilles on Skyros | River Styx / Styx | Arms of Achilles / Judgement of Arms | Shield of Ajax | Trojan wall / Walls of Ilium | Scaean Gates / Scaean Gate | Skaian Gates | Pergamos / Pergamon citadel | Temple of Athena | Altar of Zeus | Funeral of Hector / Hector's funeral | Funeral games / Funeral games of Patroclus / Funeral of Patroclus | Embassy to Achilles | Wrath of Achilles / Rage of Achilles | Ransom of Hector | Fall of Troy / Sack of Troy / Ilioupersis / Siege of Troy / Ten-year siege / Iliupersis / Sack of Ilium | Rape of Cassandra | Death of Achilles | Death of Hector | Death of Patroclus | Sacrifice of Iphigenia | Ten-year war | Epic Cycle | Cypria | Aethiopis | Little Iliad | Nostoi | Telegony | Aeneid | Trojan Women | Troilus and Cressida / Cressida / Criseyde
 3+ Aegis | Zeus's scales / Golden scales | Arrows of Apollo / Plague arrows | Plague of Apollo | Xanthus and Balius / Balius / Xanthus the horse | Pedasus | Horses of Rhesus | Spear of Achilles / Pelian spear / Pelian ash spear | Boar's tusk helmet | Nestor's cup / Cup of Nestor | Sceptre of Agamemnon | Apple inscribed To the Fairest / To the fairest / Kallisti | Mount Olympus / Olympus | White Island / Leuke | Lemnos | Lesbos | Thebe | Phthia | Ithaca | Pylos | Argos | Salamis | Crete | Locris | Euboea | Thessaly | Boeotia | Arcadia
 3 Catalogue of Ships | Catalog of Ships
+# Widened 4 Dec 2026 (N33)
+3 Epeius | Epeios
+3+ Telamon | Deimos
+3+~ Orlando Bloom | Eric Bana | Diane Kruger | Sean Bean | Peter O'Toole | Rose Byrne | Brendan Gleeson :: Played a part in the 2004 film Troy. The deep allows it.
+3~ Virgil | Vergil :: The poet of the Aeneid, who told how Troy fell. The deep lets the poet in.
+3+~ Euripides | Sophocles | Aeschylus | Ovid | Quintus Smyrnaeus / Quintus of Smyrna | Stesichorus | Chaucer :: He told the tale of Troy rather than fought in it. The deep allows it.
+3~ Heinrich Schliemann | Schliemann :: He dug up Troy in the 1870s rather than fought there. The deep allows it.
+3+~ Polyphemus | Circe | Calypso | Sirens / Siren | Scylla | Charybdis | Lotus-eaters | Aeolus | Nausicaa | Tiresias / Teiresias | Eumaeus | Suitors / Penelope's suitors | Antinous | Laestrygonians | Cicones :: From the long voyage home after the war. The deep allows it.
+3~ Dido :: Queen of Carthage in the Aeneid, who loved a Trojan. The deep allows it.
+3~ Iphigenia in Aulis | Iphigeneia at Aulis :: A play rather than a person. The deep allows it.
+x Trojan virus | Trojan condoms | Troy Bolton :: A namesake, not part of the war.

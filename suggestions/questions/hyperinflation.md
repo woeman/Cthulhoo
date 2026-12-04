@@ -6,29 +6,29 @@ Rules: Any country or state where prices once ran out of control, at or near the
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (68 answers)
+## Accepted now (91 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (3)
 
-- Zimbabwe — Rhodesia | Zimbabway | Zimbabwae | Zimbawe | Republic of Zimbabwe
-- Germany — Weimar Germany | Weimar Republic | Weimar | Weimar era Germany | Weimar Germany 1923 | German Reich | Deutschland | Germany 1923
-- Venezuela — Venezula | Venezuala | Bolivarian Republic of Venezuela
+- Zimbabwe — Rhodesia | Zimbabway | Zimbabwae | Zimbawe | Republic of Zimbabwe | Zimbabwe dollar | Zimbabwean dollar
+- Germany — Weimar Germany | Weimar Republic | Weimar | Weimar era Germany | Weimar Germany 1923 | German Reich | Deutschland | Germany 1923 | Papiermark | German mark | Weimar mark
+- Venezuela — Venezula | Venezuala | Bolivarian Republic of Venezuela | Venezuelan bolívar | Bolívar soberano
 
 ### Tier 2: common (4)
 
 - Argentina — Argentine Republic | Argentinia
-- Hungary — Hungary 1946 | Magyarország | Kingdom of Hungary
+- Hungary — Hungary 1946 | Magyarország | Kingdom of Hungary | Pengő | Hungarian pengő
 - Yugoslavia — Serbia | FR Yugoslavia | Jugoslavia | Former Yugoslavia | Serbia and Montenegro | Montenegro
 - Brazil — Brasil
 
-### Tier 3: known to fans (29)
+### Tier 3: known to fans (49)
 
 - Peru
 - Bolivia
 - Nicaragua
-- Poland
+- Poland — Second Polish Republic | Polish mark
 - Austria — Austria-Hungary
 - Greece — Hellas | Occupied Greece
 - China — Republic of China | Nationalist China | Kuomintang China | KMT China
@@ -54,8 +54,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Estonia
 - Malaya
 - Burma — Myanmar
+- Japan
+- Uruguay
+- Afghanistan
+- Laos
+- Cambodia
+- Cuba
+- Sri Lanka
+- Italy
+- Haiti
+- Pakistan
+- Egypt
+- Nigeria
+- Ethiopia
+- Eritrea
+- Colombia
+- South Korea — Korea
+- Albania
+- Libya
+- Yemen
+- Guinea
 
-### Tier 4: obscure (26)
+### Tier 4: obscure (29)
 
 - Ukraine
 - Armenia
@@ -83,6 +103,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Republika Srpska
 - Krajina — Republic of Serbian Krajina
 - Transnistria
+- Kosovo
+- North Macedonia — Macedonia
+- Slovenia
 
 ### Tier 5: expert (5)
 
@@ -96,9 +119,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Free City of Danzig — Danzig | Gdansk
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Inflation | Hyperinflation | Money | Banknote | Wheelbarrow | Recession | Depression — "Which country? The deep wants a name."
 - Switzerland | Norway — "Prices there have stayed tame. The deep has never seen it."
+- UK | United Kingdom | Britain | Great Britain | Spain | Portugal | India | Bangladesh | Canada | New Zealand — "Inflation at times, but never near the 50 percent a month of hyperinflation."

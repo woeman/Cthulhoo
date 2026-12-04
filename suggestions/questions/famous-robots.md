@@ -6,7 +6,7 @@ Rules: Any named robot, android, cyborg or AI with a body, from film, TV, books,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (299 answers)
+## Accepted now (341 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -18,7 +18,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Terminator — T-800 | T-1000 | Arnie | Model 101 | T-X | Arnie Terminator
 - Optimus Prime — Optimus | Optimus Prime Transformer | Orion Pax
 - Bender — Bender Rodriguez | Bender Bending Rodriguez
-- Robocop — Alex Murphy
+- Robocop — Alex Murphy | Murphy
 
 ### Tier 2: common (66)
 
@@ -28,25 +28,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - BB-8
 - K-2SO — K2 | Kay-Tuesso
 - HAL 9000 — HAL
-- Baymax
-- Johnny 5 — Johnny Five | Number 5 | No 5 | Short Circuit robot | Number Five
+- Baymax — Big Hero 6
+- Johnny 5 — Johnny Five | Number 5 | No 5 | Short Circuit robot | Number Five | Short Circuit
 - Robby the Robot — Robby | Robbie the Robot
 - Marvin — Marvin the Paranoid Android | Paranoid Android
 - Dalek — Daleks
 - Davros
 - K9
 - Cybermen — Cyberman
-- Rosie — Rosie the Robot | Rosey | Rosie the Robot Maid
+- Rosie — Rosie the Robot | Rosey | Rosie the Robot Maid | The Jetsons | Jetsons robot
 - Iron Giant
-- Sonny
+- Sonny — I, Robot
 - Ava — Ex Machina
-- Maria — False Maria | Maschinenmensch | Machine Man | Metropolis robot
+- Maria — False Maria | Maschinenmensch | Machine Man | Metropolis robot | Metropolis
 - Gort — Klaatu barada nikto
-- David — David 8 | Walter
-- Ash
-- Bishop
-- Roy Batty — Batty | Replicant | Replicants
-- Ultron
+- David — David 8 | Walter | AI Artificial Intelligence | A.I. Artificial Intelligence
+- Ash — Ash from Alien | Ash Alien
+- Bishop — Bishop from Aliens | Bishop Aliens
+- Roy Batty — Batty | Replicant | Replicants | Blade Runner
+- Ultron — Ultron Avengers
 - Vision
 - Mechagodzilla
 - Astro Boy — Mighty Atom | Tetsuwan Atom | Atom Boy
@@ -57,23 +57,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - EVE
 - Asimo
 - Sophia — Sophia the robot
-- Atlas
+- Atlas — Atlas and P-Body
 - Spot — Spot the robot dog | Boston Dynamics Spot
 - BigDog
 - Roomba — Robot vacuum
 - Mars rover — Curiosity | Perseverance | Opportunity | Spirit | Sojourner | Lunokhod | Rover | Curiosity rover | Perseverance rover | Spirit rover | Opportunity rover
 - Aibo — Sony Aibo
-- Twiki — Dr Theopolis | Tweaky
-- Robot — Robot B-9 | B-9 | Danger Will Robinson | Lost in Space robot
+- Twiki — Dr Theopolis | Tweaky | Twiki Buck Rogers
+- Robot — Robot B-9 | B-9 | Danger Will Robinson | Lost in Space robot | Robot from Lost in Space
 - Kryten — Kryten 2X4B-523P
 - Metal Mickey
 - Tik-Tok
 - Tin Man — Tin Woodman | Tin Woodsman
 - Cylon — Cylons | Centurion | Number Six
 - Borg — Borg Queen | Locutus
-- Cyborg — Victor Stone | Cyborg Teen Titans
+- Cyborg — Victor Stone | Cyborg Teen Titans | Cyborg Justice League
 - Brainiac
-- Sentinel — Sentinels
+- Sentinel — Sentinels | Squiddy | Squiddies
 - Mazinger Z — Mazinger
 - Gundam — RX-78-2 | Mobile Suit Gundam
 - Voltron
@@ -89,7 +89,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Watson
 - AlphaGo
 
-### Tier 3: known to fans (140)
+### Tier 3: known to fans (182)
 
 - Rachael — Rachel
 - Pris
@@ -101,7 +101,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Starscream
 - Jazz
 - Ironhide
-- Ratchet
+- Ratchet — Ratchet Transformers
 - Shockwave
 - Arcee
 - Jetfire — Skyfire
@@ -113,13 +113,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Robot Jones
 - Gigolo Joe
 - Teddy
-- Dolores
+- Dolores — Hosts | Westworld | Westworld hosts
 - Maeve
 - Bernard
 - Kyoko
 - TARS
 - CASE
-- Huey — Dewey | Louie | Huey Dewey and Louie
+- Huey — Dewey | Louie | Huey Dewey and Louie | Silent Running
 - Robot Devil
 - Calculon
 - Hedonismbot
@@ -231,6 +231,48 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rosalind Franklin rover
 - Yutu
 - Zhurong
+- Dot Matrix — Spaceballs
+- Red Tornado
+- Metallo
+- Gunslinger
+- KIPP
+- Cyborg 009
+- Kamen Rider
+- Proto Man
+- Zero
+- Aigis
+- Eyebot
+- 343 Guilty Spark — Guilty Spark
+- Tombstone
+- Giant Robo — Johnny Sokko
+- Clamps
+- Crushinator
+- Frenzy
+- Ravage
+- Laserbeak
+- Inspector Gadget — Gadget
+- Steve Austin — Six Million Dollar Man
+- Jaime Sommers — Bionic Woman
+- Call
+- Sentry bot
+- Transformers
+- Robot Wars
+- BattleBots
+- Arnold Schwarzenegger — Schwarzenegger
+- Peter Weller
+- Anthony Daniels
+- Kenny Baker
+- Brent Spiner
+- Alicia Vikander
+- Michael Fassbender
+- Haley Joel Osment
+- Robin Williams
+- Yul Brynner
+- Winter Soldier — Bucky | Bucky Barnes
+- Doctor Octopus — Doc Ock
+- Iron Man
+- War Machine
+- Holly
 
 ### Tier 4: obscure (84)
 
@@ -276,24 +318,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lore
 - B-4
 - Talkie Toaster
-- Hymie
+- Hymie — Get Smart
 - XJ-9 — Jenny Wakeman | My Life as a Teenage Robot
-- Clank
+- Clank — Ratchet and Clank
 - Mr Handy — Codsworth
 - Liberty Prime
 - Protectron
 - Assaultron
 - Nick Valentine
-- 2B — YoRHa 2B
+- 2B — YoRHa 2B | NieR | Nier Automata
 - 9S
-- Rodney Copperbottom
+- Rodney Copperbottom — Robots film
 - Fender
 - Bigweld
 - Dum-E
 - JARVIS
 - FRIDAY
 - Iron Legion
-- Jaeger — Gipsy Danger
+- Jaeger — Gipsy Danger | Pacific Rim
 - Striker Eureka
 - Cherno Alpha
 - Sergeant Bash

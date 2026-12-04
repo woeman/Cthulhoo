@@ -6,7 +6,7 @@ Rules: Any word or phrase first recorded in, or made famous by, Shakespeare's pl
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (300 answers)
+## Accepted now (372 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,11 +14,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - To be or not to be — To be or not to be that is the question | That is the question
 - Break the ice — Breaking the ice | Broke the ice | Ice breaker
-- Wild-goose chase
+- Wild-goose chase — Wild goose
 - All that glitters is not gold — All that glisters is not gold | All that glitters isn't gold | Not all that glitters is gold | All that glistens is not gold
 - Green-eyed monster — Green with envy | Jealousy is the green-eyed monster
 
-### Tier 2: common (220)
+### Tier 2: common (233)
 
 - Bedroom
 - Swagger — Swaggering
@@ -217,11 +217,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - There are more things in heaven and earth
 - To sleep, perchance to dream — Perchance to dream
 - Shuffle off this mortal coil — Mortal coil
-- Slings and arrows — The slings and arrows of outrageous fortune
+- Slings and arrows — The slings and arrows of outrageous fortune | Outrageous fortune
 - The undiscovered country
 - Words, words, words
 - Once more unto the breach — Once more unto the breach, dear friends
-- Cry havoc — Cry havoc and let slip the dogs of war | Dogs of war
+- Cry havoc — Cry havoc and let slip the dogs of war | Dogs of war | Let slip the dogs of war
 - The fault, dear Brutus — The fault is not in our stars
 - Cowards die many times before their deaths
 - Lord, what fools these mortals be — What fools these mortals be
@@ -236,12 +236,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Out, out, brief candle — Brief candle
 - Sound and fury — Full of sound and fury | Signifying nothing
 - Uneasy lies the head that wears a crown
-- The better part of valour is discretion — Discretion is the better part of valour
+- The better part of valour is discretion — Discretion is the better part of valour | The better part of valour | Better part of valor
 - The quality of mercy — The quality of mercy is not strained
 - If you prick us, do we not bleed
-- Hell is empty and all the devils are here
+- Hell is empty and all the devils are here — Hell is empty
+- Thee
+- Thou
+- Forsooth
+- Wherefore
+- Alas
+- Fie
+- Methinks
+- Hark
+- Anon
+- Prithee
+- Zounds
+- Swounds
+- 'Sblood
 
-### Tier 3: known to fans (51)
+### Tier 3: known to fans (87)
 
 - Elbow
 - Generous
@@ -281,7 +294,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Neither here nor there
 - Off with his head — Off with her head | Off with their heads
 - Knock knock! Who's there? — Knock knock
-- The world's your oyster — The world is your oyster | The world is mine oyster
+- The world's your oyster — The world is your oyster | The world is mine oyster | The world's mine oyster | The world's my oyster | Why, then the world's mine oyster
 - Sorry sight
 - Seen better days — Have seen better days | We have seen better days
 - Lie low
@@ -294,8 +307,44 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - What's in a name
 - A rose by any other name — A rose by any other name would smell as sweet
 - Apparel oft proclaims the man — Clothes make the man
+- Puppy-dog
+- Hurried
+- Kissing
+- Arouse
+- Besmirch
+- Bet
+- Blushing
+- Discontent
+- Night owl
+- Spotless reputation
+- What's done is done — What's done cannot be undone
+- Faint-hearted
+- For goodness' sake
+- Lily-livered
+- Love letter
+- Cold comfort
+- Murder most foul
+- Fretful
+- Fortune-teller
+- Ladybird
+- Misquote
+- Retirement
+- Unlock
+- Upstairs
+- Dislocate
+- Stealthy
+- Sportive
+- Fool's paradise
+- Devil incarnate
+- Catch cold
+- Send packing — Sent packing
+- Yeoman's service
+- Without rhyme or reason — Rhyme or reason
+- Tongue-tied
+- Lean and hungry look
+- Much Ado About Nothing — Much ado
 
-### Tier 4: obscure (23)
+### Tier 4: obscure (46)
 
 - Parting is such sweet sorrow — Sweet sorrow
 - Et tu, Brute — Et tu Brutus | And you, Brutus
@@ -320,13 +369,37 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pomp and circumstance
 - Milk of human kindness
 - Cruel to be kind
+- More sinned against than sinning — I am a man more sinned against than sinning
+- Nothing will come of nothing
+- Sharper than a serpent's tooth — How sharper than a serpent's tooth
+- Kill all the lawyers — Let's kill all the lawyers | The first thing we do, let's kill all the lawyers
+- Sweets to the sweet
+- Screw your courage to the sticking place — Sticking place | Screw your courage
+- The play's the thing — The play's the thing wherein I'll catch the conscience of the king
+- Sea of troubles
+- Too too solid flesh — O that this too too solid flesh would melt
+- Witching hour — The witching time of night | Witching time
+- Mind's eye — In my mind's eye
+- Heart of hearts — In my heart of hearts
+- Unsex me here
+- Tide in the affairs of men — There is a tide in the affairs of men
+- Not a mouse stirring
+- Every inch a king
+- There's daggers in men's smiles
+- Love is a smoke
+- Fortune's fool — I am fortune's fool
+- What's past is prologue — Past is prologue
+- The evil that men do — The evil that men do lives after them
+- Be not afraid of greatness
+- Love all, trust a few
 
 ### Tier 6: rare jackpots (1)
 
 - Honorificabilitudinitatibus
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Shakespeare | Hamlet | Macbeth | Romeo | Juliet | Play | Sonnet | Bard — "A play, a person or the bard himself. Which word or phrase?"
+- Shakespeare | Hamlet | Macbeth | Romeo | Juliet | Play | Sonnet | Bard | Lady Macbeth | Othello | King Lear | Twelfth Night | The Tempest | Shakespeare's plays — "A play, a person or the bard himself. Which word or phrase?"
+- Gadzooks — "First recorded in the 1690s, long after the Bard was gone."

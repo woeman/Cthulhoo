@@ -183,7 +183,9 @@
    "answer": "Shoot",
    "aliases": [
     "Shoots",
-    "New growth"
+    "New growth",
+    "Sprout",
+    "Sprouts"
    ],
    "tier": 2
   },
@@ -411,7 +413,8 @@
     "Mesophyll",
     "Palisade cells",
     "Palisade mesophyll",
-    "Spongy mesophyll"
+    "Spongy mesophyll",
+    "Palisade"
    ],
    "tier": 3
   },
@@ -738,7 +741,8 @@
    "answer": "Capitulum",
    "tier": 3,
    "aliases": [
-    "Flower head"
+    "Flower head",
+    "Flower heads"
    ]
   },
   {
@@ -1296,6 +1300,70 @@
   {
    "answer": "Flower spur",
    "tier": 3
+  },
+  {
+   "answer": "Seed head",
+   "tier": 3
+  },
+  {
+   "answer": "Haw",
+   "tier": 3
+  },
+  {
+   "answer": "Knot",
+   "tier": 3
+  },
+  {
+   "answer": "Culm",
+   "tier": 3
+  },
+  {
+   "answer": "Tiller",
+   "tier": 3,
+   "aliases": [
+    "Tillers"
+   ]
+  },
+  {
+   "answer": "Thallus",
+   "tier": 3
+  },
+  {
+   "answer": "Rhizoid",
+   "tier": 3,
+   "aliases": [
+    "Rhizoids"
+   ]
+  },
+  {
+   "answer": "Gametophyte",
+   "tier": 3
+  },
+  {
+   "answer": "Sporophyte",
+   "tier": 3
+  },
+  {
+   "answer": "Archegonium",
+   "tier": 3
+  },
+  {
+   "answer": "Antheridium",
+   "tier": 3
+  },
+  {
+   "answer": "Burl",
+   "tier": 3,
+   "aliases": [
+    "Burls"
+   ]
+  },
+  {
+   "answer": "Plant cell",
+   "tier": 3,
+   "aliases": [
+    "Plant cells"
+   ]
   }
  ],
  "traps": [
@@ -1314,6 +1382,16 @@
     "Sunlight"
    ],
    "reason": "Which part? The deep wants a name."
+  },
+  {
+   "answer": "Fungus",
+   "aliases": [
+    "Fungi",
+    "Mushroom",
+    "Photosynthesis",
+    "Mould"
+   ],
+   "reason": "Not a part of a plant. Which part?"
   }
  ],
  "section": "Starters"

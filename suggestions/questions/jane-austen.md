@@ -6,7 +6,7 @@ Rules: Any novel or unfinished work by Jane Austen, or any of her characters, by
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (178 answers)
+## Accepted now (197 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -30,7 +30,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mr Wickham — Wickham | George Wickham
 - Mr Collins — Collins | William Collins
 - Lady Catherine de Bourgh — Lady Catherine | De Bourgh | Anne de Bourgh | Lady Catherine De Burgh | Catherine de Bourgh
-- Mrs Bennet — Mr Bennet | The Bennets | Bennet
+- Mrs Bennet — Mr Bennet | The Bennets | Bennet | Bennet sisters | Bennet girls
 - Lydia Bennet — Lydia
 - Kitty Bennet — Kitty | Catherine Bennet
 - Mary Bennet — Mary
@@ -43,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Edward Ferrars — Ferrars
 - John Willoughby — Willoughby | Mr Willoughby
 - Lucy Steele
-- Mrs Dashwood — Fanny Dashwood | John Dashwood | Margaret Dashwood | Mrs Jennings | Sir John Middleton
+- Mrs Dashwood — Fanny Dashwood | John Dashwood | Margaret Dashwood | Mrs Jennings | Sir John Middleton | The Dashwoods | Dashwood sisters
 - Robert Ferrars
 - Anne Elliot — Anne
 - Captain Wentworth — Wentworth | Frederick Wentworth
@@ -68,7 +68,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mrs Allen
 - Mr Allen
 
-### Tier 3: known to fans (84)
+### Tier 3: known to fans (102)
 
 - Harriet Smith — Harriet
 - Frank Churchill — Churchill
@@ -154,8 +154,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Colonel Campbell
 - Mr Cox
 - Mrs Bates
+- Rupert Penry-Jones
+- Ciarán Hinds
+- Amanda Root
+- Cosmo Jarvis
+- Henry Golding
+- Laurence Olivier
+- Greer Garson
+- Jonny Lee Miller — Johnny Lee Miller
+- Rosamund Pike
+- Carey Mulligan
+- Felicity Jones
+- Hattie Morahan
+- Dan Stevens
+- Jeremy Northam
+- Toni Collette
+- Alicia Silverstone
+- Lovers' Vows
+- The Mysteries of Udolpho — Udolpho
 
-### Tier 4: obscure (40)
+### Tier 4: obscure (41)
 
 - Henry Dashwood
 - Mr Phillips
@@ -197,15 +215,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sally Hawkins
 - Alan Rickman
 - Hugh Grant
+- The Beautiful Cassandra — Cassandra
 
 ### Tier 6: rare jackpots (2)
 
 - Pug
 - Nurse Rooke — Mrs Rooke
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Book | Novel | Regency | Ball | Proposal | Romance | Bonnet | Austen | Jane Austen — "Which book or character? The deep wants a name."
 - Jane Eyre | Mr Rochester | Rochester | Heathcliff | Catherine Earnshaw | Wuthering Heights | Middlemarch | Little Women | Jo March | Bridgerton | Daphne Bridgerton — "A fine heroine, but not one of Austen's."
+- Cassandra Austen | Henry Austen | Tom Lefroy — "Family and friends of Jane Austen, not her characters."
+- North and South | Mr Thornton | Tess of the d'Urbervilles | Vanity Fair | Becky Sharp | Great Expectations | Miss Havisham | Frankenstein | Dorothea Brooke | Mrs Dalloway — "Another writer's book or character, not Austen's."

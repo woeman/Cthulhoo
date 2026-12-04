@@ -4,28 +4,28 @@ category: sport
 flavor: Scrums, lineouts and anthems sung through tears. The deep has watched a few rucks tumble overboard.
 rules: Any country or national union with a men's or women's rugby union Test side, by its name or its team's nickname.
 ---
-1 New Zealand | NZ | All Blacks | Black Ferns | Aotearoa | Kiwis | New Zeland | Blacks | Maori All Blacks | NZ Maori | All Blacks Sevens
-1 Australia | Wallabies | Wallaroos | Aussies | Aus | Oz | Straya | Wallabies Sevens | Aussie Sevens
-1 South Africa | Springboks | Boks | Bokke | Springbokke | RSA | SA | Bok
+1 New Zealand | NZ | All Blacks | Black Ferns | Aotearoa | Kiwis | New Zeland | Blacks | Maori All Blacks | NZ Maori | All Blacks Sevens | All Black | Baby Blacks
+1 Australia | Wallabies | Wallaroos | Aussies | Aus | Oz | Straya | Wallabies Sevens | Aussie Sevens | Wallaby
+1 South Africa | Springboks | Boks | Bokke | Springbokke | RSA | SA | Bok | Springbok | Blitzboks | Blitzbokke
 1 England | Red Roses | English
-1 Wales | Cymru | Welsh | Dragons
+1 Wales | Cymru | Welsh | Dragons | Welsh Dragons
 1 Ireland | Irish | Eire
 1 Scotland | Scots | Scottish | Alba
 1 France | Les Bleus | Les Tricolores | French | Les Bleues
-2 Argentina | Los Pumas | Pumas | Las Pumas | Jaguares | Los Jaguares
+2 Argentina | Los Pumas | Pumas | Las Pumas | Jaguares | Los Jaguares | Puma | Pumitas | Los Pumitas
 2 Italy | Azzurri | Italia | Italian | Le Azzurre
-2 Fiji | Flying Fijians | Fijians | Fijiana | Fiji Drua
-2 Samoa | Manu Samoa | Western Samoa | Manu
+2 Fiji | Flying Fijians | Fijians | Fijiana | Fiji Drua | Flying Fijian | Fiji Sevens
+2 Samoa | Manu Samoa | Western Samoa | Manu | Samoa Sevens
 2 Tonga | Ikale Tahi | Sea Eagles | Tongans
 2 Japan | Brave Blossoms | Sakura | Cherry Blossoms | Nippon
 2 Georgia | Lelos | Sakartvelo | Georgian
-2 Uruguay | Los Teros
+2 Uruguay | Los Teros | Teros
 2 Romania | The Oaks | Stejarii | Stejarii Romaniei
 2 Canada | Canucks | Canadian
 2 United States | USA | US Eagles | America | US | United States of America | Eagles
 2 Portugal | Os Lobos | Lobos | Portuguese
 2 Namibia | Welwitschias
-2 Chile | Los Cóndores | Los Condores
+2 Chile | Los Cóndores | Los Condores | Condores
 2 Spain | Los Leones | España | Leones | Spanish
 2 Russia | The Bears | Medvedi
 2 Hong Kong | Hong Kong China
@@ -36,13 +36,13 @@ rules: Any country or national union with a men's or women's rugby union Test si
 2 Belgium | Black Devils
 3 Papua New Guinea | PNG
 3+ Cook Islands | Niue | Tahiti | American Samoa | Solomon Islands | Vanuatu | New Caledonia
-3+ South Korea / Korea | Sri Lanka | Malaysia | Singapore | Philippines | Kazakhstan | China | Taiwan / Chinese Taipei | Thailand | India | UAE / United Arab Emirates
-3+ Brazil / Tupis | Paraguay | Colombia | Mexico | Jamaica | Trinidad and Tobago | Cayman Islands | Bermuda | Guyana
+3+ South Korea / Korea | Sri Lanka | Malaysia | Singapore | Philippines / Volcanoes / Philippine Volcanoes | Kazakhstan | China | Taiwan / Chinese Taipei | Thailand | India | UAE / United Arab Emirates
+3+ Brazil / Tupis / Os Tupis | Paraguay | Colombia | Mexico | Jamaica | Trinidad and Tobago | Cayman Islands / Cayman | Bermuda | Guyana
 3+ Ivory Coast / Côte d'Ivoire | Morocco | Tunisia | Madagascar | Senegal | Uganda | Zambia | Nigeria | Algeria | Ghana / Ghana Eagles | Botswana
 3+ Poland | Switzerland | Sweden | Czechia / Czech Republic | Ukraine | Lithuania | Latvia | Croatia | Serbia | Malta | Moldova | Israel | Denmark | Norway | Finland | Hungary | Austria | Luxembourg | Andorra | Slovenia | Bulgaria
-3+~ British and Irish Lions / British & Irish Lions / Lions :: A touring side of four nations, not one country. The deep counts it.
+3+~ British and Irish Lions / British & Irish Lions / Lions / British Lions :: A touring side of four nations, not one country. The deep counts it.
 3~ Barbarians | Baa-Baas :: An invitational club, not a country. The deep lets it run on anyway.
-3~ Great Britain :: Britain plays rugby sevens at the Olympics. The deep counts it.
+3~ Great Britain | Britain | UK | United Kingdom | GB :: Britain plays rugby sevens at the Olympics. The deep counts it.
 6 Monaco :: Monaco's national rugby team has played in Europe's lower divisions and in sevens. The deep finds a team of a principality charming.
 6 Guam :: The tiny Pacific island has had its own rugby union, with a Test side that has played in Asian tournaments. The deep counts every islander.
 x Rugby | Rugby league | Union | League | Six Nations | World Cup | Tri Nations | Rugby Championship | Super Rugby :: A competition, not a country. Who plays in it?
@@ -52,3 +52,7 @@ x Rugby | Rugby league | Union | League | Six Nations | World Cup | Tri Nations 
 3+ Venezuela | Peru | Ecuador | Bolivia | Costa Rica | El Salvador | Guatemala | Honduras | Nicaragua | Panama | Cuba | Dominican Republic | Haiti | Puerto Rico | Barbados | Bahamas | St Lucia / Saint Lucia | St Vincent and the Grenadines | British Virgin Islands | US Virgin Islands | Curaçao | Suriname | Belize
 3+ Estonia | Slovakia | Bosnia and Herzegovina / Bosnia | Montenegro | North Macedonia / Macedonia | Greece | Cyprus | Turkey / Türkiye | Armenia | Belarus | Liechtenstein | Gibraltar | Isle of Man | Jersey | Guernsey
 3+~ Great Britain Sevens / GB Sevens / Team GB | Pacific Islanders / Pasifika | South Sea Islanders | Pacific Nations | Barbarians FC | Emerging Wallabies | Junior All Blacks | Australia A / England Saxons | World XV | Classic All Blacks :: A side made of nations, a second string or an invitation team rather than one country. The deep counts it.
+# Widened 4 Dec 2026 (N33)
+3~ Northern Ireland :: Plays its rugby as part of Ireland, one team for the whole island. The deep counts it.
+x Kangaroos :: That's Australia's rugby league side. In union they're the Wallabies.
+x Brumbies | Crusaders | Chiefs | Hurricanes | Highlanders | Waratahs | Stormers | Leinster | Munster | Connacht | Ulster | Toulouse | Saracens | Leicester Tigers | Harlequins :: A club or provincial side, not a country. Which nation does it play in?

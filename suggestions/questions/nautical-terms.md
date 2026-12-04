@@ -6,7 +6,7 @@ Rules: Any word for part of a ship or boat, or any term sailors use, by its name
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (371 answers)
+## Accepted now (437 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,7 +16,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Starboard — Starboard side | Stbd
 - Bow — Bows | Bow of a ship
 - Stern — Sternpost
-- Deck — Main deck | Upper deck | Lower deck | Top deck | Below deck
+- Deck — Main deck | Upper deck | Lower deck | Top deck | Below deck | Below decks
 - Mast
 - Anchor — Drop anchor | Weigh anchor | Anchors aweigh
 - Hull
@@ -25,20 +25,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Keel — Even keel | On an even keel
 - Rudder
-- Helm — Wheel | Tiller
+- Helm — Wheel | Tiller | Ship's wheel
 - Sail — Sails
 - Mainsail
 - Jib
 - Spinnaker
 - Galley — Ship's galley
-- Cabin — Berth | Bunk
+- Cabin — Berth | Bunk | Berthing
 - Hatch
 - Porthole — Scuttle hole
 - Crow's nest
 - Rigging — Standing rigging | Running rigging
 - Boom
-- Bilge — Bilges
-- Ahoy — Ahoy there | Land ahoy | Land ho
+- Bilge — Bilges | Bilge pump
+- Ahoy — Ahoy there | Land ahoy | Land ho | Ahoy matey
 - Aye aye — Aye | Aye aye captain | Aye aye sir
 - Avast — Avast ye
 - Knot — Knots | Bowline | Reef knot | Clove hitch | Sheet bend | Figure-eight knot | Figure of eight
@@ -50,14 +50,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fore — Forward
 - Abaft
 - Leeward — Windward | Lee | Windward side | Lee side | Leeward side | Weather side
-- Bulkhead
+- Bulkhead — Bulkhead door
 - Gangplank — Gangway | Gangboard
 - Poop deck
 - Forecastle — Fo'c'sle
 - Quarterdeck
 - Bowsprit
 - Figurehead
-- Yardarm — Yard
+- Yardarm — Yard | Sun over the yardarm | Sun's over the yardarm
 - Mizzen — Mizzenmast
 - Foremast — Mainmast
 - Abeam
@@ -135,7 +135,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Two six heave
 - Trim — Trim the sails
 - Reef — Reefing | Reef the sails
-- Furl — Furled
+- Furl — Furled | Furling
 - Luff — Luffing
 - Leech
 - Clew
@@ -183,7 +183,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - In irons
 - Bear away — Bear off
 - Head up
-- Come about — Coming about | Ready about | Lee-oh | Lee ho
+- Come about — Coming about | Ready about | Lee-oh | Lee ho | Hard alee | Helms a-lee
 - Gybe-oh — Jibe ho
 - Heel — Heeling
 - Pitch — Pitching
@@ -264,7 +264,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rowlock — Oarlock
 - Sculling — Scull
 - Shanghaied — Shanghai
-- Press gang — Pressganged
+- Press gang — Pressganged | Impressment
 - Mutiny — Mutineer
 - Cat o' nine tails
 - Flogging round the fleet
@@ -276,9 +276,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scallywag
 - Scurvy — Scurvy dog | Scurvy knave
 - Bilge water
-- Swab the deck — Swab the decks
+- Swab the deck — Swab the decks | Scrub the deck
 - Hornpipe — Sailor's hornpipe
-- Sea shanty — Shanty | Shanties
+- Sea shanty — Shanty | Shanties | Chantey | Sea chantey
 - Old salt — Salt | Sea dog
 - Jack tar — Tar
 - Matelot
@@ -311,7 +311,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sails close to the wind — Sailing close to the wind
 - Take the wind out of his sails
 
-### Tier 3: known to fans (65)
+### Tier 3: known to fans (131)
 
 - Capstan — Windlass
 - Davit
@@ -327,7 +327,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shipshape
 - Batten down the hatches — Batten the hatches | Batten down
 - Splice the mainbrace
-- Walk the plank
+- Walk the plank — Plank
 - Shiver me timbers
 - Davy Jones' locker — Davy Jones's locker | Davy Jones
 - Scuttle — Scuttlebutt
@@ -338,25 +338,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stem
 - Beam
 - Draught — Draft
-- Ballast
-- Brig
+- Ballast — Ballast tank | Ballast tanks
+- Brig — Brig cell
 - Hold — Cargo hold
-- Head
+- Head — Heads
 - Plimsoll line — Load line
 - Sextant
 - Compass — Binnacle
 - Log — Logbook
 - Ensign — Jolly Roger | Red Ensign | Blue Ensign | White Ensign
-- Tack — Tacking
+- Tack — Tacking | Port tack | Starboard tack
 - Jibe — Gybe
 - Heave to
 - Leeway
 - Keelhaul
 - Bilge rat
 - Grog
-- Hardtack
+- Hardtack — Ship's biscuit | Sea biscuit
 - Doldrums — In the doldrums
-- Dog watch — Watch | First watch | Middle watch | Morning watch | Forenoon watch | Afternoon watch
+- Dog watch — Watch | First watch | Middle watch | Morning watch | Forenoon watch | Afternoon watch | Graveyard watch
 - Bells — Eight bells | Ship's bell
 - Squall
 - Swell
@@ -378,6 +378,72 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Catamaran
 - Trimaran
 - Dinghy — Tender
+- League
+- Abandon ship
+- All hands on deck — All hands
+- Freeboard
+- Lifebuoy — Life ring | Lifebelt
+- Admiral
+- Commodore
+- Stem to stern — From stem to stern | Bow to stern
+- Anchorage
+- Sheepshank
+- Spyglass
+- Hull down
+- Bow wave
+- Propeller — Screw
+- Funnel — Smokestack
+- Steerage
+- Lazarette
+- Cockpit
+- Companionway
+- Deadlight
+- Paddle
+- Submarine
+- Periscope
+- Radar
+- Torpedo
+- Under way
+- Salvage
+- Trade winds
+- Roaring forties
+- Tide — Tides
+- High tide
+- Low tide
+- Ebb — Ebb tide
+- Flood tide
+- Slack water
+- Dead in the water
+- Steady as she goes
+- Hard a-port — Hard to port
+- Hard a-starboard — Hard to starboard
+- Topside
+- Pooped
+- Waterline
+- Bilge keel
+- Cutwater
+- Forefoot
+- Ribs — Frames
+- Planking
+- Strake
+- Caulk — Caulking
+- Oakum
+- Holystone
+- Rum ration — Tot of rum
+- Deep six
+- Run before the wind
+- Fend off
+- Thole pin
+- Telltale
+- First rate
+- Overhaul
+- Over a barrel
+- Clean slate
+- Feeling blue
+- Son of a gun
+- Slush fund
+- Fly-by-night
+- Arr — Arrr | Arrgh
 
 ### Tier 4: obscure (10)
 

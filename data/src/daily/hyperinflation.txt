@@ -4,17 +4,17 @@ category: geography
 flavor: Wheelbarrows of banknotes for a loaf of bread. The deep has notes with more zeros than it has fathoms.
 rules: Any country or state where prices once ran out of control, at or near the classic 50% a month, then or in the past.
 ---
-1 Zimbabwe | Rhodesia | Zimbabway | Zimbabwae | Zimbawe | Republic of Zimbabwe
-1 Germany | Weimar Germany | Weimar Republic | Weimar | Weimar era Germany | Weimar Germany 1923 | German Reich | Deutschland | Germany 1923
-1 Venezuela | Venezula | Venezuala | Bolivarian Republic of Venezuela
+1 Zimbabwe | Rhodesia | Zimbabway | Zimbabwae | Zimbawe | Republic of Zimbabwe | Zimbabwe dollar | Zimbabwean dollar
+1 Germany | Weimar Germany | Weimar Republic | Weimar | Weimar era Germany | Weimar Germany 1923 | German Reich | Deutschland | Germany 1923 | Papiermark | German mark | Weimar mark
+1 Venezuela | Venezula | Venezuala | Bolivarian Republic of Venezuela | Venezuelan bolívar | Bolívar soberano
 2 Argentina | Argentine Republic | Argentinia
-2 Hungary | Hungary 1946 | Magyarország | Kingdom of Hungary
+2 Hungary | Hungary 1946 | Magyarország | Kingdom of Hungary | Pengő | Hungarian pengő
 2 Yugoslavia | Serbia | FR Yugoslavia | Jugoslavia | Former Yugoslavia | Serbia and Montenegro | Montenegro
 2 Brazil | Brasil
 3 Peru
 3 Bolivia
 3 Nicaragua
-3 Poland
+3 Poland | Second Polish Republic | Polish mark
 3 Austria | Austria-Hungary
 3 Greece | Hellas | Occupied Greece
 3 China | Republic of China | Nationalist China | Kuomintang China | KMT China
@@ -49,3 +49,7 @@ x Switzerland | Norway :: Prices there have stayed tame. The deep has never seen
 4+ Republika Srpska | Krajina / Republic of Serbian Krajina | Transnistria
 5 Mexico | Mexican Revolution
 3+~ Ecuador | Suriname | Indonesia | Vietnam | Iraq | Ghana | Uganda | Mozambique | Sierra Leone | Malawi | Zambia | Romania | Latvia | Lithuania | Estonia | Malaya | Burma / Myanmar :: Very high inflation, though not quite hyper. The deep rounds up.
+# Widened 4 Dec 2026 (N33)
+3+~ Japan | Uruguay | Afghanistan | Laos | Cambodia | Cuba | Sri Lanka | Italy | Haiti | Pakistan | Egypt | Nigeria | Ethiopia | Eritrea | Colombia | South Korea / Korea | Albania | Libya | Yemen | Guinea :: Very high inflation, though not quite hyper. The deep rounds up.
+4+~ Kosovo | North Macedonia / Macedonia | Slovenia :: Part of Yugoslavia when its dinar ran wild. The deep counts it.
+x UK | United Kingdom | Britain | Great Britain | Spain | Portugal | India | Bangladesh | Canada | New Zealand :: Inflation at times, but never near the 50 percent a month of hyperinflation.

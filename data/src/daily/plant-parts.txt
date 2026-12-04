@@ -26,7 +26,7 @@ rules: Any part or structure of a plant or flower, from root to seed.
 2 Filament
 2 Sepal | Sepals | Sepals of a flower
 2 Nectar | Nectary | Nectaries | Nectar gland
-2 Shoot | Shoots | New growth
+2 Shoot | Shoots | New growth | Sprout | Sprouts
 2 Bulb | Bulbs
 2 Tuber | Tubers
 2 Vein | Veins | Leaf vein | Venation
@@ -60,7 +60,7 @@ rules: Any part or structure of a plant or flower, from root to seed.
 3 Cortex
 3 Epidermis | Upper epidermis | Lower epidermis
 3 Guard cells
-3 Palisade layer | Spongy layer | Mesophyll | Palisade cells | Palisade mesophyll | Spongy mesophyll
+3 Palisade layer | Spongy layer | Mesophyll | Palisade cells | Palisade mesophyll | Spongy mesophyll | Palisade
 3 Calyx | Calyxes
 3 Corolla
 3 Bract
@@ -90,7 +90,10 @@ rules: Any part or structure of a plant or flower, from root to seed.
 6 Velamen :: A spongy coat on the roots of many orchids that soaks up rain and dew from the air like blotting paper. It makes the roots look silvery white.
 x Plant | Plants | Tree | Bush | Shrub | Grass | Weed | Garden | Soil | Water | Sunlight :: Which part? The deep wants a name.
 # Widened 29 Nov 2026
-3+ Meristem / Meristems | Root cap | Root tip | Root nodule / Nodules | Lateral root | Fibrous roots / Fibrous root | Adventitious root / Adventitious roots | Buttress root / Buttress roots | Storage root | Tuberous root | Rootstock | Crown | Canopy | Limb | Bough | Sprig | Spur | Sucker / Suckers | Water shoot | Offset | Pup | Bulbil | Plantlet | Cladode | Phylloclade | Scape | Rachis | Inflorescence | Raceme | Panicle | Umbel | Spike | Spikelet | Capitulum / Flower head | Disc florets / Ray florets | Cyme | Corymb | Tepal / Tepals | Perianth | Hypanthium | Nectar guide | Anther sac | Pollen sac | Pollen tube | Micropyle | Funicle | Placenta | Locule | Septum | Hilum | Radicle | Plumule | Hypocotyl | Epicotyl | Coleoptile | Coleorhiza | Scutellum | Aleurone layer | Bran | Awn | Glume | Lemma | Palea | Chaff | Ear / Ear of corn / Cob | Silk / Corn silk | Tassel | Pericarp | Exocarp | Mesocarp | Endocarp | Aril | Elaiosome | Caruncle | Samara / Helicopter seed / Wing | Achene | Nut / Nutshell | Drupe | Pome | Legume | Capsule | Silique | Follicle | Caryopsis | Hip / Rose hip | Flavedo | Juice vesicles
+3+ Meristem / Meristems | Root cap | Root tip | Root nodule / Nodules | Lateral root | Fibrous roots / Fibrous root | Adventitious root / Adventitious roots | Buttress root / Buttress roots | Storage root | Tuberous root | Rootstock | Crown | Canopy | Limb | Bough | Sprig | Spur | Sucker / Suckers | Water shoot | Offset | Pup | Bulbil | Plantlet | Cladode | Phylloclade | Scape | Rachis | Inflorescence | Raceme | Panicle | Umbel | Spike | Spikelet | Capitulum / Flower head / Flower heads | Disc florets / Ray florets | Cyme | Corymb | Tepal / Tepals | Perianth | Hypanthium | Nectar guide | Anther sac | Pollen sac | Pollen tube | Micropyle | Funicle | Placenta | Locule | Septum | Hilum | Radicle | Plumule | Hypocotyl | Epicotyl | Coleoptile | Coleorhiza | Scutellum | Aleurone layer | Bran | Awn | Glume | Lemma | Palea | Chaff | Ear / Ear of corn / Cob | Silk / Corn silk | Tassel | Pericarp | Exocarp | Mesocarp | Endocarp | Aril | Elaiosome | Caruncle | Samara / Helicopter seed / Wing | Achene | Nut / Nutshell | Drupe | Pome | Legume | Capsule | Silique | Follicle | Caryopsis | Hip / Rose hip | Flavedo | Juice vesicles
 3+ Cell wall | Cellulose | Lignin | Vacuole | Central vacuole | Starch grain / Starch | Chromoplast | Amyloplast | Plasmodesmata | Collenchyma | Sclerenchyma | Parenchyma | Endodermis | Casparian strip | Pericycle | Vascular bundle / Vascular bundles | Vascular tissue | Ground tissue | Dermal tissue | Hypodermis | Bundle sheath | Cork | Phellem | Resin duct / Resin canal | Latex | Gum | Wax | Trichome / Trichomes / Leaf hairs / Hairs | Glandular hairs | Stinging hairs | Aerenchyma | Mycorrhiza / Mycorrhizae | Pseudobulb | Keiki | Climbing roots | Holdfast | Phyllode | Ocrea | Pulvinus | Sheath / Leaf sheath | Auricle | Leaf margin / Margin | Leaf tip / Apex | Leaf base | Serration | Lobe / Lobes | Sinus | Petiolule
 3+~ Sapling | Clove | Garlic clove | Acorn | Conker | Gumnut | Wattle | Thistle down / Thistledown | Dandelion clock :: More a plant product or kind than a part of one, but the deep lets it grow.
 3+ Wood / Timber | Grain | Wheat germ | Flower spur
+# Widened 4 Dec 2026 (N33)
+3+ Seed head | Haw | Knot | Culm | Tiller / Tillers | Thallus | Rhizoid / Rhizoids | Gametophyte | Sporophyte | Archegonium | Antheridium | Burl / Burls | Plant cell / Plant cells
+x Fungus | Fungi | Mushroom | Photosynthesis | Mould :: Not a part of a plant. Which part?
