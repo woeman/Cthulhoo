@@ -1,0 +1,81 @@
+id: things-with-a-face
+text: Name something that has a face.
+category: misc
+flavor: Everything down here has a face, if you look long enough. Some of them are looking back.
+rules: Anything with a face, whether a real face like a person or animal, or a thing we say has a face, like a clock or a cliff.
+---
+1 Clock | Clocks | Clock face | Alarm clock | Klock
+1 Watch | Watches | Wristwatch | Wrist watch | Watch face
+1 Person | People | Human | Humans | Me | You | Baby | Kid | Child
+1 Dog | Dogs | Puppy | Doggy | Doggo
+1 Cat | Cats | Kitten | Kitty
+1 Doll | Dolls | Teddy bear | Teddy | Soft toy | Stuffed animal | Barbie
+1 Emoji | Emojis | Smiley | Smiley face | Emoticon
+1 Coin | Coins | Head side of a coin | Heads
+1 Moon | Man in the Moon | Full moon
+1 Snowman | Snow man | Snowmen
+2 Cliff | Cliff face | Rock face | Cliffs | Climbing wall
+2 Mountain | North face | Mountainside
+2 Rubik's cube | Rubiks cube | Rubix cube
+2 Dice | Die
+2 3D shape | Cube | Cuboid | Pyramid | Prism | Cylinder
+2 Playing card | Face card | King | Queen | Jack | Cards
+2 Statue | Statues | Sculpture | Bust
+2 Painting | Portrait | Mona Lisa | Photo | Photograph | Selfie | Picture
+2 Monkey | Monkeys | Ape | Gorilla | Chimp | Orangutan
+2 Owl | Owls
+2 Fish | Fishes | Goldfish
+2 Horse | Horses | Pony
+2 Cow | Cows | Sheep | Pig | Goat | Farm animals
+2 Bear | Bears | Koala | Panda
+2 Lion | Tiger | Leopard | Big cat
+2 Frog | Frogs | Toad
+2 Bird | Birds | Parrot | Budgie
+2 Rabbit | Bunny | Rabbits
+2 Mouse | Mice | Rat | Hamster | Guinea pig
+2 Insect | Bee | Fly | Ant | Spider | Bug
+2 Robot | Robots | Android
+2 Puppet | Puppets | Muppet | Kermit | Sock puppet
+2 Mask | Masks | Halloween mask | Face mask
+2 Jack-o'-lantern | Jack o lantern | Pumpkin | Carved pumpkin | Halloween pumpkin
+2 Scarecrow | Scarecrows
+2 Gingerbread man | Gingerbread men | Gingerbread
+2 Cartoon character | Cartoon | Mickey Mouse | SpongeBob | Bluey
+2 Mr Potato Head | Potato Head
+2 Thomas the Tank Engine | Thomas | Train in Thomas
+2 Smiley face sticker | Sticker | Stickers
+2 Totem pole | Totem
+2 Mount Rushmore | Rushmore
+2 Sphinx | The Sphinx | Great Sphinx
+2 Easter Island heads | Moai | Easter Island statues
+2 Gargoyle | Gargoyles
+2 Ghost | Ghosts
+2 Alien | Aliens
+2 Monster | Monsters | Cookie Monster
+2 Clown | Clowns
+2 Mannequin | Dummy | Shop dummy | Manikin
+2 Phone | Smartphone | iPhone | Face ID | Phone screen
+2 Building | Facade | Façade | Front of a house | House front
+2 Coal face | Mine face | Quarry face
+2 Banknote | Bank note | Money | Note | Notes | Dollar note
+2 Stamp | Stamps | Postage stamp
+2 Book cover | Cover | Magazine cover
+2 Poster | Posters | Billboard
+2 Hammer | Hammer face | Golf club | Club face | Racquet face | Bat face
+2 Gemstone | Diamond | Crystal | Cut gem
+2 Wall | Wall face
+2 Glacier | Ice face | Ice cliff
+2~ Sun | Smiling sun :: In picture books the sun often has a smiling face. We will allow it.
+2 Snail | Slug | Worm
+2 Shark | Whale | Dolphin | Octopus | Seal
+2 Crab | Lobster
+2 Dinosaur | T-rex | Dinosaurs
+2 Turtle | Tortoise | Lizard | Snake | Crocodile
+3 Speedometer | Dial | Gauge | Compass
+3 Sundial | Sun dial
+3 Grandfather clock | Cuckoo clock | Big Ben
+3 Cameo | Locket | Brooch
+3 Ship's figurehead | Figurehead
+3 Font | Typeface | Bold face | Boldface
+6 Janus :: The two-faced Roman god of doors and beginnings, who looks forward and back at once. The month of January is named after him.
+x Face | Head | Eyes | Nose | Mouth :: That is part of a face. Name the thing that has one.

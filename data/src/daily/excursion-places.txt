@@ -1,0 +1,95 @@
+id: excursion-places
+text: Name a place a school class might go on an excursion.
+category: misc
+flavor: Hold hands with your buddy. Last year one class went to the aquarium and kept on going down.
+rules: Any kind of place a school group visits on an excursion or field trip, like a zoo, a museum or a farm.
+---
+1 Zoo | The zoo | Zoos | Wildlife park | Wildlife sanctuary | Animal park | Taronga Zoo | Taronga
+1 Museum | Museums | The museum | Natural history museum | Australian Museum
+1 Aquarium | Sea Life | Sea Life aquarium | Sealife | Aqarium | Acquarium
+1 Farm | Farms | Petting zoo | Farmyard | Dairy farm | Animal farm
+1 Science centre | Science center | Science museum | Questacon | Scienceworks
+1 Art gallery | Gallery | Galleries | Art museum | Art galery
+1 Library | State library | Local library | Libary
+1 Beach | The beach | Seaside | Rock pools | Rockpools
+1 Park | National park | Botanic gardens | Botanical gardens | Botanic garden | Gardens | Parklands
+1 Theatre | Theater | The theatre | Play | Musical | Show | Pantomime | Panto
+2 Planetarium | Observatory | Space centre | Space center
+2 Parliament | Parliament House | State Parliament | Capitol | Town hall | Council chambers | Council
+2 Fire station | Police station | Ambulance station | Courthouse | Court
+2 Historic house | Historic site | Heritage site | Old gaol | Old jail | Convict site | Pioneer village | Living history museum | Sovereign Hill
+2 Cinema | Movies | The movies | Movie theatre
+2 Concert | Orchestra | Symphony | Concert hall | Opera House | Sydney Opera House | Ballet
+2 Bakery | Chocolate factory | Factory | Factory tour | Lolly factory | Cheese factory
+2 Supermarket | Market | Markets | Farmers market | Fish market
+2 Post office | Bank | Shops | Shopping centre
+2 Swimming pool | Pool | Aquatic centre | Water park | Waterpark
+2 Ice skating | Ice rink | Skating rink | Roller skating | Bowling | Ten-pin bowling | Bowling alley | Laser tag | Trampoline park | Rock climbing | Indoor climbing
+2 Camp | School camp | Outdoor education centre | Bush camp | Scout camp
+2 Bush walk | Bushwalk | Bushwalking | Hike | Nature walk | Nature reserve | Bushland | Rainforest | Forest | Wetlands
+2 River | Creek | Lake | Waterfall | Lookout | Mountain | Cave | Caves | Jenolan Caves
+2 Showground | Royal Show | Easter Show | Show | Ekka | Agricultural show | Fair
+2 Theme park | Amusement park | Dreamworld | Movie World | Luna Park | Fun park
+2 University | Uni | TAFE | College | High school | Another school
+2 Church | Cathedral | Mosque | Temple | Synagogue | Gurdwara | Place of worship
+2 War memorial | Memorial | Shrine of Remembrance | Australian War Memorial | Cenotaph | Monument
+2 Mint | Royal Australian Mint | Coin mint
+2 Airport | Train station | Railway museum | Tram museum | Transport museum | Maritime museum | Ship | Tall ship | Submarine | Navy ship
+2 Recycling centre | Tip | Rubbish tip | Waste centre | Water treatment plant | Sewage treatment plant | Power station | Wind farm | Solar farm
+2 Hospital | Vet | Vet clinic | Dentist
+2 Newspaper | TV studio | Television studio | Radio station
+2 Sports stadium | Stadium | MCG | SCG | Olympic Park | Sports ground | Sports centre
+2 Restaurant | Cafe | Café | Pizza shop | McDonald's | Maccas
+2 Bird sanctuary | Bird park | Raptor centre | Reptile park | Australian Reptile Park | Koala sanctuary | Lone Pine | Healesville Sanctuary
+2 Marine park | Marine reserve | Whale watching | Dolphin cruise | Glass-bottom boat | Snorkelling
+2 Ferry | Boat cruise | Harbour cruise | Ferry ride
+2 Bridge climb | Harbour Bridge | Sydney Harbour Bridge | Tower | Sydney Tower | Eureka Skydeck | Skydeck
+2 Old Parliament House | Museum of Australian Democracy | National Museum | National Library | National Gallery | Canberra
+2 Indigenous cultural centre | Aboriginal cultural centre | Cultural centre | Keeping place | Rock art site | Rock art
+2 Fossil site | Dinosaur museum | Dinosaur park | Fossil museum
+2 Gold mine | Mine | Mine tour | Old mine
+2 Pet shop | Animal shelter | RSPCA | Dog shelter
+2 Nursing home | Aged care home | Retirement home | Retirement village
+2 Bunnings | Hardware store
+3 Lighthouse | Fort | Old fort
+3 Arboretum
+3 Herbarium
+3 Insectarium | Butterfly house | Butterfly garden | Bug museum
+3 Aviary
+3 Wildlife hospital | Wildlife rescue | Koala hospital
+3 Seed bank
+3 Weather station | Bureau of Meteorology
+3 Radio telescope | Parkes | Parkes Observatory | The Dish
+3 CSIRO | Research centre | Laboratory | Lab
+3 Dairy | Milk factory
+3 Flour mill | Windmill | Water mill
+3 Pottery studio | Glassblowing studio | Artist's studio
+3 Printing press | Print museum
+3 Puppet theatre | Puppet show
+3 Circus | Circus school
+3 Escape room
+3 Mini golf | Putt putt | Putt-putt
+3 Go-karts | Go karts | Go-karting
+3 Horse riding | Stables | Pony club | Equestrian centre
+3 Sheep station | Cattle station | Shearing shed
+3 Oyster farm | Fish farm | Aquaculture farm | Prawn farm
+3 Bee farm | Apiary | Honey farm
+3 Maze | Hedge maze
+3 Sculpture park | Sculpture by the Sea | Sculpture walk
+3 Chinatown | Cultural precinct
+3 Immigration museum | Migration museum | Hyde Park Barracks | The Rocks
+3 Penal colony | Port Arthur | Fremantle Prison | Old Melbourne Gaol | Cockatoo Island
+3 Desalination plant
+3 Dam | Hydro scheme | Snowy Hydro | Snowy Mountains
+3 Snowfields | Snow | Ski resort | Thredbo | Perisher
+3 Volcano | Crater | Volcanic crater
+3 Sand dunes | Desert
+3 Mangroves | Mangrove boardwalk | Salt marsh
+3 Island | Rottnest | Rottnest Island | Kangaroo Island | Phillip Island | Penguin parade
+3 Coral reef | Great Barrier Reef | Reef
+2 Garden centre | Nursery | Community garden | Orchard | Strawberry farm | Pick-your-own farm | Berry farm
+3 Castle | Palace
+3 Magic show
+6 Synchrotron | Australian Synchrotron :: A football-field-sized particle accelerator in Melbourne's Clayton that speeds electrons near light speed; school groups visit to see its beamlines.
+x School | Classroom | Home :: That is where you start; an excursion means going somewhere else.
+

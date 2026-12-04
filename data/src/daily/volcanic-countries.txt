@@ -1,0 +1,72 @@
+id: volcanic-countries
+text: Name a country that has an active or dormant volcano.
+category: geography
+flavor: The seafloor splits and glows. Lava meets cold water with a roar, and new land is born in the dark.
+rules: Any country or territory with at least one volcano that is active or only sleeping (dormant). Long-dead volcanic areas get a lenient pass.
+---
+1 Italy | Itally | Italia | Vesuvius | Etna | Mount Etna | Stromboli | Pompeii
+1 Japan | Japn | Nippon | Mount Fuji | Fuji
+1 Indonesia | Indonisia | Indonesa | Krakatoa | Bali | Java | Sumatra
+1 Iceland | Eyjafjallajokull | Eyjafjallajökull | Hekla
+1 United States | USA | US | America | Hawaii | Mount St Helens | Yellowstone | Alaska
+1 New Zealand | NZ | Aotearoa | New Zeland | White Island | Whakaari | Ruapehu
+1 Philippines | Phillipines | Philipines | Pinatubo | Mayon | Taal
+1 Mexico | México | Popocatépetl | Popocatepetl
+2 Chile | Chilie
+2 Ecuador | Equador | Cotopaxi
+2 Guatemala
+2 Costa Rica | Costarica | Arenal
+2 Nicaragua
+2 El Salvador
+2 Colombia | Columbia
+2 Peru | Perú
+2 Argentina
+2 Bolivia
+2 Russia | Kamchatka
+2 Tanzania | Kilimanjaro | Mount Kilimanjaro
+2 Kenya | Longonot
+2 DR Congo | Democratic Republic of the Congo | Congo | DRC | Nyiragongo
+2 Rwanda
+2 Ethiopia | Erta Ale
+2 Cameroon | Mount Cameroon
+2 Spain | Canary Islands | Tenerife | La Palma | Teide | Lanzarote
+2 Portugal | Azores | Madeira
+2 France | Réunion | Reunion | Martinique | Guadeloupe | Mount Pelée
+2 Greece | Santorini | Thera
+2 Turkey | Türkiye | Mount Ararat | Ararat
+2 Iran | Damavand
+2 Papua New Guinea | PNG | Rabaul
+2 Vanuatu | Yasur | Mount Yasur
+2 Tonga | Hunga Tonga
+2 Samoa
+2 Canada
+2 China | Changbai
+2 North Korea | Paektu | Mount Paektu
+2 South Korea | Jeju | Hallasan
+2 Taiwan
+3 Armenia | Aragats
+3 Georgia | Kazbek
+3 Azerbaijan | Mud volcanoes
+3 India | Barren Island
+3 Myanmar | Burma | Mount Popa
+3 Solomon Islands
+3 Fiji
+3 Eritrea
+3 Djibouti
+3 Yemen
+3 Saudi Arabia | Harrat
+3 Cape Verde | Cabo Verde | Fogo
+3 Comoros | Karthala
+3 Saint Vincent | St Vincent | St Vincent and the Grenadines | La Soufrière
+3 Saint Lucia | St Lucia
+3 Dominica
+3 Grenada | Kick 'em Jenny
+3 Panama | Barú
+3 Germany | Eifel | Laacher See
+3 Norway | Jan Mayen | Beerenberg
+3 Australia | Mount Gambier | Heard Island
+6 Montserrat :: Eruptions of its Soufrière Hills from 1995 buried the capital, Plymouth, in ash. It is still a ghost town today.
+3~ United Kingdom | UK | Britain :: Britain's own volcanoes are long extinct, but it has live ones in far-flung Caribbean territories. Fair enough.
+x Antarctica | Mount Erebus | Erebus :: Antarctica has a famous one, but it isn't a country.
+x Belgium | Finland | Egypt | Singapore | Switzerland | Ireland :: No active or sleeping volcano there.
+x Volcano | Lava | Magma :: Name the country, not the volcano part.

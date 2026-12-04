@@ -1,0 +1,113 @@
+id: workplaces
+text: Name a place where people go to work.
+category: misc
+flavor: Everyone clocks on somewhere. Down here the night shift never ends and the office has portholes.
+rules: Any kind of building or place where people commonly have their job.
+---
+1 Office | Offices | Office building | Ofice | Offis
+1 School | Schools | Primary school | High school | Skool
+1 Hospital | Hospitals | Hospitel | Hosptial
+1 Shop | Store | Shops | Stores | Retail store
+1 Factory | Factories | Factery | Plant | Manufacturing plant | Mill
+1 Farm | Farms | Station | Ranch | Dairy | Orchard
+1 Restaurant | Restaurants | Restuarant | Resturant | Diner
+1 Supermarket | Grocery store | Woolworths | Coles | Aldi
+1 Café | Cafe | Coffee shop | Caffe
+1 Building site | Construction site | Worksite | Work site | Site
+2 Bank | Banks
+2 Police station | Cop shop
+2 Fire station | Fire house | Firehouse
+2 Library | Libraries | Libary
+2 University | Uni | College | TAFE
+2 Airport | Airports
+2 Hotel | Motel | Resort | Hostel
+2 Mine | Mines | Coal mine | Gold mine | Mine site
+2 Warehouse | Warehouses | Distribution centre | Depot
+2 Doctor's surgery | Doctors | Medical centre | Clinic | GP | Surgery
+2 Dentist | Dental clinic | Dentist's surgery
+2 Vet | Vet clinic | Veterinary clinic | Animal hospital
+2 Zoo | Wildlife park | Aquarium
+2 Museum | Art gallery | Gallery
+2 Theatre | Theater | Cinema | Movie theatre | Concert hall | Opera house
+2 TV studio | Television studio | Radio station | Film studio | Studio
+2 Courthouse | Court | Law court
+2 Parliament | Parliament House | Town hall | Council | Council chambers
+2 Post office | Mail centre
+2 Gym | Fitness centre | Leisure centre | Swimming pool | Pool | Aquatic centre
+2 Garage | Mechanic | Workshop | Car repair shop | Auto shop
+2 Petrol station | Service station | Servo | Gas station
+2 Prison | Jail | Gaol | Correctional centre
+2 Army base | Military base | Barracks | Air base | Naval base
+2 Ship | Boat | Fishing boat | Cruise ship | Oil rig | Oil platform
+2 Train | Train station | Railway station | Bus | Bus depot | Tram depot
+2 Plane | Aeroplane | Airplane | Cockpit
+2 Truck | Lorry | Delivery van | Taxi | Car
+2 Kitchen | Commercial kitchen | Bakery | Butcher | Butcher shop | Butchery
+2 Pharmacy | Chemist | Drug store
+2 Hairdresser | Salon | Hair salon | Barber shop | Barbershop | Beauty salon | Nail salon
+2 Laboratory | Lab | Science lab | Research centre
+2 Call centre | Call center | Contact centre
+2 Home | Home office | Working from home | WFH | House
+2 Shopping centre | Mall | Shopping mall
+2 Market | Markets | Market stall
+2 Childcare centre | Childcare | Day care | Daycare | Kindergarten | Kindy | Preschool | Creche
+2 Aged care home | Nursing home | Retirement village | Aged care
+2 Church | Temple | Mosque | Synagogue | Cathedral
+2 Theme park | Amusement park | Fun park | Water park
+2 Stadium | Sports ground | Arena | Racecourse | Golf course
+2 Beach | Surf club | Lifeguard tower
+2 Embassy | Consulate
+2 Power station | Power plant | Wind farm | Solar farm
+2 Port | Docks | Dock | Wharf | Harbour | Shipyard
+2 Pub | Bar | Hotel bar | Tavern | Club
+2 Garden | Nursery | Garden centre | Park | National park | Botanic gardens
+2 Forest | Logging camp | Sawmill | Timber mill
+2 Fish market | Abattoir | Meatworks | Slaughterhouse
+2 Recycling centre | Tip | Dump | Rubbish tip | Landfill
+2 Space station | International Space Station | ISS | Mission control
+2 Ambulance station | Ambulance
+2 Hardware store | Bunnings | Lumber yard | Timber yard
+2 Car yard | Car dealership | Dealership
+2 Real estate office | Real estate agency
+3 Lighthouse
+3 Observatory
+3 Antarctic base | Research station | Antarctic station
+3 Vineyard | Winery | Brewery | Distillery
+3 Quarry
+3 Printing press | Printer | Print shop
+3 Stable | Stables | Kennel | Kennels | Cattery | Pet shop
+3 Racetrack | Race track
+3 Circus | Big top
+3 Monastery | Convent
+3 Castle | Palace | Royal palace | Buckingham Palace
+3 White House
+3 Mint | Royal Mint
+3 Data centre | Server farm
+3 Cemetery | Funeral home | Crematorium
+3 Laundromat | Laundry | Dry cleaner
+3 Toll booth | Ticket booth | Box office
+3 Ski resort | Ski field | Ski lodge
+3 Campground | Caravan park | Holiday park
+3 Bowling alley | Cinema complex
+3 Bookshop | Book store | Bookstore
+3 Toy shop | Toy store
+3 Florist | Flower shop
+3 Newsagent | Newsagency
+3 Car wash
+3 Fish farm | Oyster farm | Pearl farm
+3 Sheep station | Cattle station | Shearing shed | Woolshed
+3 Market garden | Greenhouse | Glasshouse
+3 Coworking space | Co-working space | Hot desk
+3 Recording studio
+3 Weather station
+3 Submarine
+3 Fire lookout tower | Fire tower
+4 Oil refinery | Refinery
+4 Nuclear power plant | Nuclear reactor
+4 Dam | Hydro station
+4 Signal box
+4 Telephone exchange
+4 Lock | Canal lock | Lock keeper's cottage
+5 Customs house
+6 Counting house | Counting-house :: Before modern offices, a merchant's books were kept in a counting house; in A Christmas Carol, Scrooge and Bob Cratchit work in one.
+x Holiday :: That's the opposite!

@@ -1,0 +1,84 @@
+id: words-for-funny
+text: Name a word that means "funny".
+category: language
+flavor: Something down here is laughing. It finds you very amusing, and it has been chuckling for centuries.
+rules: Any adjective that means funny or amusing, from everyday words to slang, like "hilarious" or "hysterical".
+---
+1 Hilarious | Hillarious | Hilarous | Hilairious | Hilarius
+1 Amusing | Amuseing | Amusin
+1 Comical | Comicle | Comic
+1 Humorous | Humourous | Humerous | Humorus
+1 Hysterical | Histerical | Hysterically funny
+1 Witty | Wity
+1 Silly | Sily
+1 Laughable | Laughible
+1 Entertaining | Entertainin
+2 Side-splitting | Side splitting | Sidesplitting
+2 Rib-tickling | Rib tickling
+2 Priceless
+2 Droll | Drole
+2 Jokey | Jokie | Joky
+2 Goofy | Goofey
+2 Wacky | Whacky
+2 Zany | Zaney
+2 Daft
+2 Ridiculous | Rediculous | Ridiculus
+2 Ludicrous | Ludicris | Ludacris
+2 Absurd | Absurb
+2 Farcical | Farcicle
+2 Slapstick
+2 Cheeky | Cheekey
+2 Playful
+2 Light-hearted | Lighthearted | Light hearted
+2 Clownish | Clownlike
+2 Uproarious | Uproarous
+2 Riotous
+2 Gut-busting | Gut busting
+2 Knee-slapping | Knee slapping | Knee-slapper
+2 Laugh-out-loud | Laugh out loud | LOL
+2 Mirthful | Mirthfull
+2 Corny | Cornie
+2 Punny
+2 Cracking | Crackup | Crack-up | A crack up | Cracker
+2 Dry | Deadpan
+2 Sarcastic | Sarcastick
+2 Quirky | Quirkey
+2 Nutty
+2 Wry
+2 A hoot | Hoot
+2 A scream | Screamingly funny
+2 A riot
+2 Lol-worthy
+3 Facetious | Facetous
+3 Jocular | Jocula
+3 Waggish
+3 Risible | Risable
+3 Whimsical | Whimsicle
+3 Tongue-in-cheek | Tongue in cheek
+3 Satirical | Satyrical
+3 Ironic | Ironical
+3 Absurdist
+3 Camp | Campy
+3 Kooky
+3 Screwball
+3 Madcap
+3 Hammy
+3 Puckish
+3 Impish
+3 Mischievous | Mischievious | Mischevious
+3 Jolly
+3 Chucklesome
+3 Giggly
+3 Funny ha-ha | Funny ha ha
+3 Diverting
+3 Joshing
+3 Gas | A gas
+3 Larky
+4 Jocose
+4 Burlesque
+4 Pythonesque
+4 Goonish
+6 Gelastic :: From the Greek gelastikos, "inclined to laugh"; it means relating to laughter and is used in medicine for gelastic seizures.
+x Funny :: That is the word itself; give another one that means the same.
+2~ Odd | Strange | Weird | Peculiar | Bizarre :: That is funny-peculiar, not funny-ha-ha, but it is still a meaning of funny, so it counts.
+x Sad | Serious | Boring :: That is the opposite of funny.

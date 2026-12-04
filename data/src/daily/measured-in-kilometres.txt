@@ -1,0 +1,77 @@
+id: measured-in-kilometres
+text: Name something that is usually measured in kilometres.
+category: science
+flavor: How far to the surface? Nobody down here counts in metres any more.
+rules: Any distance, length, height or speed normally given in kilometres (or km per hour), from road trips and races to rivers, coastlines and orbits.
+---
+1 Distance | Road distance | Distance between cities | How far | Distances | Distanse
+1 Speed | Speed limit | km/h | Kilometres per hour | Speedometer | Kph | Speeding
+1 Road trip | Journey | Trip | Drive | Driving distance | Travel | Commute
+1 Running race | Marathon | Run | Running | Fun run | Half marathon | 5k | 10k | Parkrun | City2Surf | City to Surf | Jog
+1 Car mileage | Odometer | Mileage | Kilometres on the clock | Kms | Clock | Odo
+1 Bike ride | Cycling | Cycle | Bike race | Tour de France | Ride
+1 Rivers | River | River length | Length of a river | Nile | Murray
+1 Roads | Road | Highway | Freeway | Motorway | Pacific Highway | Hume Highway
+1 Flight | Flights | Plane trip | Flight distance | Air miles
+2 Hike | Hiking | Walk | Walking | Bushwalk | Bush walk | Trek | Trail | Track | Kokoda Track | Camino
+2 Coastline | Coast | Beach length | Shoreline
+2 Border | Borders | Border length
+2 Wind speed | Cyclone winds | Gusts | Wind
+2 Earth | Circumference of Earth | Diameter of Earth | Earth's radius | Equator
+2 Distance to the Moon | Moon | Moon distance
+2 Distance to the Sun | Sun
+2 Orbit | Orbit height | Satellite orbit | ISS altitude | Space station
+2 Height of space | Karman line | Kármán line | Edge of space
+2 Atmosphere | Layers of the atmosphere | Stratosphere | Ozone layer
+2 Mountain range | Great Dividing Range | Andes | Himalayas | Rockies
+2 Great Wall of China | Great Wall
+2 Great Barrier Reef | Reef
+2 Rabbit-proof fence | Dingo fence | Dog fence | Fence
+2 Railway | Railway line | Train line | Train trip | Indian Pacific | The Ghan | Rail track
+2 Tunnel | Tunnels | Channel Tunnel | Chunnel
+2 Bridge length | Long bridge
+2 Island | Island length | Island size
+2 Lake | Lake length
+2 Desert | Desert crossing
+2 Ocean depth | Mariana Trench | Trench | Depth of the ocean | Deep sea
+2 Visibility | How far you can see | Horizon
+2 Range | Electric car range | Battery range | Fuel range | Range of a car
+2 Fuel economy | Litres per 100 km | Fuel consumption | km per litre
+2 Taxi fare | Uber | Taxi | Uber fare | Fare
+2 Delivery distance | Delivery radius | Delivery zone
+2 Swim | Open water swim | Ocean swim | Channel swim | English Channel
+2 Rowing | Kayak trip | Paddle | Canoe trip
+2 Triathlon | Ironman | Duathlon
+2 Ultramarathon | Ultra | Ultra marathon
+2 Cross-country | Cross country | Cross-country run
+2 Car race | Rally | Formula 1 race | F1 | Bathurst | Lap | Race track
+2 Sailing | Yacht race | Sydney to Hobart | Boat trip | Voyage
+2 Earthquake depth | Earthquake | Epicentre distance
+2 Volcano ash cloud | Ash cloud
+2 Bushfire front | Fire front | Bushfire
+3 Altitude of a plane | Cruising altitude
+3 Jet stream
+3 Meteor | Meteor height | Shooting star
+3 Crust | Earth's crust | Mantle | Earth's core | Core
+3 Glacier | Glacier length | Ice shelf
+3 Canyon | Grand Canyon | Gorge
+3 Cave system | Cave length
+3 Pipeline | Gas pipeline | Water pipeline
+3 Power lines | Transmission lines | Cables | Undersea cable
+3 Commute distance | Distance to work | Distance to school | School zone
+3 Tyre life | Service interval | Car service | Oil change
+3 Warranty | Car warranty
+3 Speed of sound | Speed of light
+3 Typhoon | Tornado path | Storm track
+3 Migration | Bird migration | Whale migration
+3 Home range | Territory | Range of an animal
+3 Radius of a city | City size | Suburb distance | Postcode distance
+3 Search area | Search radius
+3 Ultra trail | Trail run
+3 Asteroid | Asteroid size | Crater | Impact crater
+3 Planet size | Diameter of a planet | Diameter of Mars | Jupiter
+3 Moon size | Diameter of the Moon
+3 Solar flare | Sunspot
+6 Highway 1 | Highway One | National Highway 1 :: Australia's Highway 1 loops right around the continent for about 14,500 km, one of the longest national highways on Earth.
+x Kilometre | Kilometer | Km | Kilometres | Metre | Mile | Miles :: That's a unit. What gets measured?
+x Weight | Mass | Temperature | Time | Volume :: That's measured in other units, not kilometres.

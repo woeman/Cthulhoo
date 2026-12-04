@@ -1,0 +1,113 @@
+id: part-time-jobs
+text: Name a common first job or part-time job for a teenager.
+category: misc
+flavor: Your first shift starts at dusk and the manager has gills. At least the pay is in pearls.
+rules: Any job a teenager or student commonly does after school, on weekends or in the holidays.
+---
+1 Babysitter | Babysitting | Baby sitter | Babysiter | Nanny
+1 Checkout operator | Cashier | Checkout | Checkout chick | Checkout person | Register | Till operator | Cashier at a supermarket
+1 Fast food worker | Fast food | Fast-food worker | Crew member | Working at McDonald's | McDonald's | Maccas | Hungry Jack's | KFC
+1 Waiter | Waitress | Waiting tables | Waitstaff | Server | Wait staff | Food runner
+1 Paper round | Paperboy | Paper girl | Newspaper delivery | Delivering newspapers | Paper route | Paper boy
+1 Dog walker | Dog walking | Walking dogs
+1 Lawn mowing | Mowing lawns | Lawn mower | Mowing | Gardening | Gardener | Yard work
+1 Retail assistant | Shop assistant | Sales assistant | Retail | Retail worker | Shop worker | Salesperson
+1 Tutor | Tutoring | Homework tutor
+1 Lifeguard | Pool lifeguard | Lifesaver
+2 Barista | Coffee maker | Barrista
+2 Dishwasher | Kitchen hand | Kitchenhand | Dish pig | Washing dishes | Pot washer
+2 Shelf stacker | Shelf filler | Night filler | Stacking shelves | Stocker | Shelf packer | Shelf stocker
+2 Trolley collector | Trolley boy | Collecting trolleys | Cart pusher | Trolley pusher
+2 Pet sitter | Pet sitting | House sitter | House sitting | Cat sitter
+2 Car washer | Washing cars | Car wash
+2 Swimming teacher | Swim teacher | Swim instructor | Learn to swim instructor
+2 Sports coach | Coach | Junior coach | Assistant coach
+2 Referee | Ref | Umpire | Junior referee
+2 Leaflet delivery | Letterbox drop | Letterboxing | Flyer delivery | Catalogue delivery | Junk mail delivery | Pamphlet delivery
+2 Cinema attendant | Usher | Candy bar attendant | Working at the cinema | Ticket seller
+2 Bakery assistant | Bakery | Baker's assistant | Working at a bakery
+2 Ice cream scooper | Ice cream shop | Gelato server | Scooping ice cream
+2 Delivery driver | Pizza delivery | Delivery rider | Food delivery | Uber Eats | Bike courier | Deliveroo
+2 Grocery bagger | Bag packer | Packer | Bagger
+2 Camp counsellor | Camp counselor | Camp leader | Holiday camp leader
+2 Library assistant | Library page | Shelving books
+2 Receptionist | Front desk | Front of house
+2 Busser | Busboy | Bus boy | Glassie | Glass collector | Clearing tables
+2 Fruit picker | Fruit picking | Picking fruit | Farmhand | Farm hand | Strawberry picker
+2 Caddie | Caddy | Golf caddie
+2 Ball kid | Ball boy | Ball girl
+2 Influencer | YouTuber | Content creator | Streamer
+2 Model | Modelling
+2 Hairdresser's assistant | Salon assistant | Sweeping hair | Apprentice hairdresser
+2 Cleaner | Cleaning | House cleaner | Office cleaner
+2 Sandwich artist | Sandwich maker | Subway
+2 Pizza maker | Pizza shop
+2 Snow shoveller | Shovelling snow | Snow shoveling
+2 Lemonade stand | Selling lemonade
+3 Market stall holder | Market stall | Stallholder | Market stall assistant
+3 Kids' party entertainer | Party entertainer | Face painter | Clown
+3 Music teacher | Piano teacher | Guitar teacher
+3 Dance teacher | Dance assistant
+3 Tennis coach
+3 Swim school assistant
+3 Theme park worker | Ride operator | Amusement park worker
+3 Stable hand | Stablehand | Horse groomer | Mucking out stables
+3 Pet shop assistant | Pet store worker
+3 Garden centre assistant | Nursery hand | Garden center worker
+3 Hardware store assistant | Bunnings | Working at Bunnings
+3 Stocktaker | Stocktaking
+3 Usher at events | Event staff | Stadium worker | Event steward | Steward
+3 Ticket collector
+3 Call centre worker | Telemarketer | Call center worker
+3 Survey taker | Market researcher
+3 Pool attendant | Pool cleaner
+3 Data entry
+3 Tech helper | IT help | Fixing computers
+3 Window cleaner | Window washing
+3 Gutter cleaner | Gutter cleaning
+3 Leaf raker | Raking leaves
+3 Ironing | Ironing service
+3 Odd jobs | Handyman | Handy person
+3 Car park attendant | Parking attendant | Valet | Valet parking
+3 Hotel housekeeper | Housekeeping | Room attendant
+3 Sports store assistant | Rebel Sport
+3 Bookshop assistant | Bookstore clerk
+3 Florist assistant | Florist
+3 Butcher's assistant | Butcher shop
+3 Deli assistant | Deli worker
+3 Fish and chip shop | Fish and chips | Chippy
+3 Takeaway shop | Takeaway worker
+3 Cafe worker | Cafe | Café worker | Cafe hand | All-rounder
+3 Golf course worker | Greenkeeper | Groundskeeper
+3 Newsagent assistant | Newsagency
+3 Petrol station attendant | Servo | Gas station attendant | Console operator
+3 Mascot | Costume character | Wearing a costume
+3 Extra | Film extra | Background actor
+3 Busker | Busking | Street performer
+3 Selling crafts | Etsy seller | Making jewellery to sell
+3 Reselling | Selling on eBay | Flipping
+3 Apprentice | Apprenticeship | Trainee
+3 Work experience | Intern | Internship
+3 Sports canteen | Canteen worker | Canteen helper
+3 Toy shop assistant
+3 Christmas casual | Gift wrapper | Present wrapper | Santa's helper | Elf
+3 Photographer's assistant
+3 Sign spinner | Sign holder | Sign waver
+3 Tour guide
+3 Ski instructor | Snowboard instructor
+3 Surf instructor | Surf coach
+3 Bike mechanic
+4 Fruit and veg shop | Greengrocer | Grocer
+4 Chicken shop | Charcoal chicken
+4 Video store clerk | Blockbuster
+4 Cinema projectionist | Projectionist
+4 Shoe shop assistant | Shoe salesman
+4 Auskick coach | Auskick
+4 Gym receptionist | Gym
+4 Bowling alley | Bowling alley attendant
+4 Car detailing | Detailer
+5 Lolly shop | Candy store
+5 Dog groomer | Pet groomer | Dog washing
+6 Milko | Milk boy | Milkman's helper | Milk run :: Before supermarkets, Aussie kids ran beside the milk truck at dawn, leaving glass bottles on doorsteps and collecting the coins.
+x Doctor | Lawyer | Teacher | CEO :: Those take years of study first. Try something a teen can start this weekend.
+x Job | Work :: Name an actual job.

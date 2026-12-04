@@ -1,0 +1,67 @@
+id: capitals-of-the-americas
+text: Name the capital city of a country in North, Central or South America.
+category: geography
+flavor: From the Arctic ice to Cape Horn, one long coastline and a string of capitals, all facing the sea.
+rules: The capital of any country or territory in the Americas, including the Caribbean islands.
+---
+1 Washington | Washington DC | Washington D.C. | DC | Washington District of Columbia
+1 Ottawa | Otawa | Ottowa
+1 Mexico City | Ciudad de México | Ciudad de Mexico | CDMX | Mexico DF
+1 Buenos Aires | Buenos Aries | Bueno Aires | Buenos Ares
+1 Brasília | Brasilia | Brazilia
+1 Lima
+1 Santiago | Santiago de Chile
+1 Havana | La Habana | Havanna | Habana
+1 Bogotá | Bogota | Bogata
+1 Caracas | Caracus
+2 Quito | Kito
+2 La Paz | Lapaz
+2 Sucre
+2 Montevideo | Montivideo | Montevido
+2 Asunción | Asuncion | Asuncíon
+2 Kingston | Kingston Jamaica
+2 Panama City | Panama | Ciudad de Panamá
+2 San José | San Jose | San José Costa Rica
+2 Guatemala City | Ciudad de Guatemala | Guatemala
+2 San Salvador
+2 Tegucigalpa | Tegucigalpo | Tegucigalpa Honduras
+2 Managua
+2 Belmopan | Belmopen
+2 Port-au-Prince | Port au Prince
+2 Santo Domingo
+2 Nassau | Nasau
+2 Bridgetown | Bridge Town
+2 Port of Spain | Port-of-Spain
+2 Georgetown | George Town Guyana
+2 Paramaribo
+2 San Juan
+2 Nuuk | Godthåb | Godthab
+3 Castries
+3 Kingstown
+3 St George's | Saint George's | St Georges
+3 Roseau
+3 Basseterre
+3 St John's | Saint John's | St Johns
+3 Cayenne
+3 Hamilton | Hamilton Bermuda
+3 Stanley | Port Stanley
+3 Willemstad
+3 Oranjestad
+3 George Town | George Town Cayman
+3 Road Town
+3 Charlotte Amalie
+3 Fort-de-France | Fort de France
+3 Basse-Terre | Basse Terre
+3 The Valley
+3 Cockburn Town
+3 Philipsburg
+3 Marigot
+3 Gustavia
+3 Kralendijk
+3 Brades | Plymouth Montserrat
+3 Saint-Pierre | St Pierre
+6 Comayagüela | Comayaguela :: Honduras's constitution names two twin cities, Tegucigalpa and Comayagüela, together as its capital, the Central District.
+2~ Rio de Janeiro | Rio :: Brazil's capital until 1960, when the government moved inland. We'll let the old capital through.
+2~ Philadelphia | Philly | New York City | New York | NYC :: Both served as the US capital in its early years, before Washington was built. Fair enough.
+x Los Angeles | LA | Chicago | Miami | Vancouver | Montreal | Cancún | Cancun :: A big city, but not a national capital.
+x Brazil | Argentina | Mexico | Canada | Chile | Peru :: That's the country. Name its capital.

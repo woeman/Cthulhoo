@@ -1,0 +1,63 @@
+id: things-with-keys
+text: Name something that has keys or needs a key.
+category: misc
+flavor: A ring of old keys hangs on a hook in the wreck. Every one fits a door that should have stayed locked.
+rules: Anything with keys you press, like a piano or keyboard, or anything you open or start with a key, like a door or a car.
+---
+1 Piano | Pianos | Grand piano | Keyboard piano | Pianna
+1 Keyboard | Keyboards | Computer keyboard | Key board
+1 Door | Doors | Front door | House | Home
+1 Car | Cars | Car door | Ignition
+1 Lock | Locks | Padlock | Pad lock
+1 Computer | Laptop | Computers | PC | Laptops
+1 Typewriter | Type writer | Typewriters
+1 Phone | Mobile phone | Old phone | Keypad | Calculator
+1 Treasure chest | Chest | Treasure box
+1 Safe | Safes | Bank safe
+2 Map | Maps | Map key | Legend
+2 Organ | Church organ | Electric organ | Keyboard instrument
+2 Accordion | Piano accordion | Accordian
+2 Diary | Diaries | Secret diary | Journal
+2 Cupboard | Cabinet | Locker | Lockers | Filing cabinet
+2 Drawer | Desk drawer | Locked drawer
+2 Gate | Gates
+2 Shed | Garden shed | Garage | Garage door
+2 Window | Windows | Window lock
+2 Bike lock | Bike chain lock | Chain lock
+2 Mailbox | Letterbox | Letter box | Post box | PO box
+2 Suitcase | Luggage | Briefcase
+2 Jewellery box | Jewelry box | Music box
+2 Money box | Moneybox | Cash box | Cash register | Till
+2 Hotel room | Hotel | Key card | Keycard
+2 Motorbike | Motorcycle | Scooter | Moped
+2 Truck | Bus | Tractor | Van
+2 Boat | Jet ski | Jetski
+2 Wind-up toy | Clockwork toy | Music box key | Wind up toy
+2 Clock | Grandfather clock | Wind-up clock
+2 Handcuffs | Hand cuffs
+2 Prison | Jail | Cell | Prison cell
+2 Castle | Dungeon | Tower
+2 Bank | Bank vault | Vault | Safety deposit box
+2 School | Classroom | Office
+2 Remote control | Remote | TV remote
+2 ATM | Cash machine | Card machine | EFTPOS machine | Eftpos
+2 Game controller | Controller | Gamepad
+2 Synthesizer | Synth | Keytar | Melodica | Harpsichord
+2~ Xylophone | Glockenspiel :: Those have bars rather than keys, but they are laid out like a piano. Fair enough.
+3~ Sardine tin | Sardine can | Tin can :: Old sardine tins opened with a little key. We will allow it.
+2 Wardrobe | Narnia wardrobe | Closet
+2 Toilet | Bathroom | Bathroom door
+2 Shop | Shops | Store
+2 Piggy bank | Piggybank
+2 Secret box | Puzzle box | Locked box | Box
+3 Clarinet | Saxophone | Flute | Oboe | Bassoon
+3 Harmonium | Celesta | Clavichord | Spinet
+3 Telegraph | Morse code key | Telegraph key
+3 Cryptography | Encryption | Password key | Security key
+3 Basketball court | Key area | The paint
+3 Roller skates | Skate key
+3 Radiator | Radiator key | Bleed key
+3 Keystone | Arch | Stone arch
+3 Pin pad | PIN pad | Keypad lock | Combination lock
+6 Key to the City | Key to the city :: A big ceremonial key a city gives to honoured guests. It opens no real door, but it once stood for the freedom to come and go.
+x Key | Keys | Keyring | Key ring | Lock and key :: Name the thing that has the key or needs one.

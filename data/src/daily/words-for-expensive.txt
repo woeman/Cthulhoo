@@ -1,0 +1,92 @@
+id: words-for-expensive
+text: Name a word or phrase that means expensive.
+category: language
+flavor: The price tag is written in a script older than the sea. Somehow it still costs too much.
+rules: Any word or everyday phrase that describes something as costing a lot of money.
+---
+1 Pricey | Pricy | Pricee
+1 Costly | Costley
+1 Dear | Very dear
+1 Overpriced | Over-priced | Over priced
+1 Rip-off | Ripoff | Rip off | A rip-off
+1 Exorbitant | Exorbitent | Exhorbitant | Exorbatant
+1 Extortionate | Extortionite | Extortinate
+1 Steep | A bit steep
+2~ Expensive | Expencive | Exspensive :: That's the word in the question, but it would be rude to charge you for it.
+2 Luxury | Luxurious | Luxurius
+2 High-end | High end | Top end | Top-end
+2 Upmarket | Up-market | Up market | Upscale
+2 Premium
+2 Posh
+2 Swanky | Swank
+2 Fancy
+2 Lavish
+2 Extravagant | Extravagent
+2 Daylight robbery
+2 Cost an arm and a leg | Arm and a leg | An arm and a leg
+2 Astronomical
+2 Sky-high | Sky high
+2 Top dollar | Top-dollar
+2 Big-ticket | Big ticket
+2 Valuable
+2 Precious
+2 Priceless
+2 Inflated | Inflated price
+2 Highway robbery
+2 Cost a fortune | A fortune | Costs a fortune
+2 Cost a bomb | A bomb | Costs a bomb
+2 Cost a packet | A packet | Costs a packet
+2 Pretty penny | A pretty penny | Cost a pretty penny
+2 Spendy
+2 Bougie | Boujee | Boujie | Bougee
+2 Ritzy
+2 Plush
+2 Exclusive
+2 Designer
+2 Deluxe | De luxe
+3 Uneconomical
+3 Unaffordable
+3 Out of my price range | Out of my budget | Out of reach | Beyond my means | Out of my league
+3 Not cheap
+3 Big bucks
+3 Highly priced | High-priced | High priced
+3 Top-shelf | Top shelf
+3 Gold-plated | Gold plated
+3 Through the roof
+3 Eye-watering | Eye watering
+3 Jaw-dropping | Jaw dropping
+3 Wallet-busting | Wallet busting
+3 Budget-busting | Budget busting
+3 Cost a mint | A mint | Costs a mint
+3 Cost the earth | The earth | Costs the earth
+3 Cost a small fortune | A small fortune
+3 Break the bank | Breaks the bank
+3 Splurge-worthy
+3 Fancy-pants | Fancy pants
+3 Hefty | Hefty price
+3 Princely | A princely sum
+3 Sumptuous
+3 Opulent
+3 Ostentatious
+3 Steeply priced
+3 Overvalued
+3 Gouging | Price gouging
+3 Five-star | Five star
+3 First-class | First class
+3 Bespoke
+4 Prohibitive | Prohibitively expensive
+4 Dear as poison
+4 Ruinous
+4 Exorbitantly priced
+4 Immoderate
+4 Unreasonable
+4 Excessive
+4 Highfalutin | Hifalutin
+4 Swish
+4 Silly money
+4 Pay through the nose | Through the nose
+4 Fleeced
+5 Spenny
+6 Usurious :: Strictly about lending at crazy interest rates, but people also use it for any price that feels like a robbery.
+x Cheap | Bargain | Affordable :: That is the opposite: you want words for costing a lot.
+x Money :: Money is what you pay, not a word for a high price.

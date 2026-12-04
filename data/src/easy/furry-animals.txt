@@ -1,0 +1,89 @@
+id: furry-animals
+text: Name an animal that is furry.
+category: nature
+flavor: Warm fur is no use down here. Everything in the deep is slick, scaled or slimy, and none of it wants a cuddle.
+rules: Any animal with fur or a furry coat, wild or tame, from cats and dogs to bears, koalas and bumblebees.
+---
+1 Cat | Cats | Kitten | Kittens | Kitty | Moggy
+1 Dog | Dogs | Puppy | Puppies | Doggy | Pup
+1 Rabbit | Rabbits | Bunny | Bunnies | Rabbitt | Hare | Hares
+1 Bear | Bears | Brown bear | Grizzly bear | Grizzly | Black bear | Bear cub
+1 Koala | Koalas | Koala bear | Kaola
+1 Hamster | Hamsters | Hampster
+1 Guinea pig | Guinea pigs | Guineapig | Ginea pig
+1 Mouse | Mice | Rat | Rats
+1 Fox | Foxes | Red fox | Arctic fox | Fennec fox | Fennec
+1 Sheep | Lamb | Lambs | Ram | Ewe
+2 Polar bear | Polar bears
+2 Panda | Pandas | Giant panda | Red panda
+2 Lion | Lions | Lioness | Lion cub
+2 Tiger | Tigers | Tiger cub
+2 Leopard | Cheetah | Jaguar | Snow leopard | Panther | Cougar | Puma | Mountain lion | Lynx | Bobcat | Ocelot | Wildcat
+2 Wolf | Wolves | Dingo | Dingoes | Coyote | Jackal
+2 Monkey | Monkeys | Ape | Apes | Gorilla | Chimpanzee | Chimp | Orangutan | Orang-utan | Lemur | Baboon
+2 Squirrel | Squirrels | Chipmunk | Chipmunks | Flying squirrel
+2 Raccoon | Racoon | Raccoons
+2 Possum | Possums | Opossum | Brushtail possum | Ringtail possum
+2 Wombat | Wombats
+2 Kangaroo | Kangaroos | Wallaby | Wallabies | Joey | Quokka | Quokkas | Pademelon
+2 Sugar glider | Sugar gliders | Glider
+2 Chinchilla | Chinchillas | Gerbil | Gerbils | Degu
+2 Ferret | Ferrets | Stoat | Weasel | Mink | Ermine | Polecat
+2 Otter | Otters | Sea otter | River otter
+2 Beaver | Beavers
+2 Seal | Seals | Fur seal | Sea lion | Seal pup
+2 Alpaca | Alpacas | Llama | Llamas | Vicuña | Vicuna | Guanaco
+2 Goat | Goats | Angora goat | Cashmere goat | Mountain goat
+2 Yak | Yaks | Musk ox | Bison | Buffalo | Highland cow
+2 Horse | Horses | Pony | Ponies | Donkey | Foal
+2 Cow | Cows | Calf | Bull | Cattle
+2 Deer | Reindeer | Moose | Elk | Caribou | Fawn
+2 Camel | Camels | Dromedary
+2 Bat | Bats | Fruit bat | Flying fox | Microbat
+2 Sloth | Sloths
+2 Skunk | Skunks
+2 Badger | Badgers | Honey badger
+2 Bilby | Bilbies | Bandicoot | Bandicoots
+2 Tasmanian devil | Tassie devil | Devil
+2 Quoll | Quolls | Spotted-tail quoll
+2 Mole | Moles
+2 Meerkat | Meerkats | Mongoose
+2 Hyena | Hyenas
+2 Bumblebee | Bumble bee | Bee | Bees | Fuzzy bee
+2 Caterpillar | Woolly bear | Hairy caterpillar | Fuzzy caterpillar
+2 Lemming | Lemmings | Vole | Voles | Shrew | Shrews | Dormouse
+2 Prairie dog | Prairie dogs | Marmot | Groundhog | Woodchuck
+2 Mammoth | Woolly mammoth | Woolly rhino | Woolly rhinoceros
+3 Pika | Pikas
+3 Capybara | Capybaras
+3 Coati | Kinkajou | Ringtail | Cacomistle
+3 Binturong | Bearcat
+3 Wolverine
+3 Pine marten | Marten | Sable | Fisher
+3 Arctic hare | Snowshoe hare
+3 Takin
+3 Saiga | Saiga antelope
+3 Snub-nosed monkey | Golden snub-nosed monkey | Japanese macaque | Snow monkey
+3 Slow loris | Loris | Bushbaby | Bush baby | Galago | Aye-aye | Tarsier
+3 Colugo | Flying lemur
+3 Numbat | Numbats
+3 Antechinus | Dunnart | Pygmy possum | Feathertail glider | Greater glider
+3 Hairy-nosed wombat | Northern hairy-nosed wombat
+3 Cuscus | Tree kangaroo
+3 Aardwolf
+3 Serval | Caracal | Margay | Sand cat
+3 Maned wolf | Red wolf | Dhole | African wild dog | Painted dog
+3 Spectacled bear | Sun bear | Sloth bear | Moon bear | Kodiak bear
+3 Ringtail lemur | Ring-tailed lemur | Sifaka
+3 Angora rabbit
+3 Muskrat
+3 Nutria | Coypu
+2 Hedgehog | Hedgehogs
+2 Platypus | Platypuses
+2~ Tarantula | Hairy spider | Huntsman | Huntsman spider :: Spider hairs are not true fur, but they look furry enough, so we will let it through.
+2 Echidna | Echidnas
+2 Porcupine | Porcupines
+2 Anteater | Giant anteater
+6 Pallas's cat | Pallas cat | Manul :: A wild cat of the cold Asian steppes with the densest fur of any cat and a famously grumpy flat face; its round pupils are unusual for a small cat.
+x Snake | Lizard | Fish | Frog | Crocodile | Turtle | Shark | Bird | Chicken | Snail | Worm :: That has scales, slime, shells or feathers, but no fur.
+

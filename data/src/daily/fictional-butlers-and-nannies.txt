@@ -1,0 +1,67 @@
+id: fictional-butlers-and-nannies
+text: Name a fictional butler, maid, nanny or household servant.
+category: culture
+flavor: Will that be all, sir? The old house at the bottom of the sea still keeps a full staff, and they never sleep.
+rules: Any made-up butler, valet, maid, cook, housekeeper, nanny or governess from books, films, TV or games.
+---
+1 Alfred | Alfred Pennyworth | Alfred the butler | Batman's butler
+1 Mary Poppins | Mary Popins | Marry Poppins
+1 Jeeves | Jeeves the butler | Reginald Jeeves
+1 Nanny McPhee | Nanny Mcphee | Nanny MacPhee
+1 Mrs Doubtfire | Mrs. Doubtfire | Mrs Doubtfire nanny | Euphegenia Doubtfire
+1 Lurch | Lurch the butler
+1 Carson | Mr Carson | Charles Carson
+1 Dobby | Dobby the house-elf | Dobby the house elf | Dobbie
+1 Lumière | Lumiere | Lumier
+1 Cogsworth
+1 Mrs Potts | Mrs. Potts
+2 Mrs Hughes | Elsie Hughes
+2 Anna Bates | Anna | Anna Smith
+2 John Bates | Mr Bates | Bates
+2 Thomas Barrow | Barrow
+2 Mrs Patmore
+3 Daisy | Daisy Mason
+3 Mr Molesley | Molesley
+3 O'Brien | Miss O'Brien
+2 Kreacher | Kreacher the house-elf
+3 Winky
+2 Fran Fine | Fran | Nanny Fine
+2 Niles | Niles the butler
+3 Mr Belvedere | Lynn Belvedere
+3 Benson | Benson DuBois
+2 Geoffrey | Geoffrey Butler
+3 Hobson
+2 Mrs Danvers | Danvers
+3 Stevens | Mr Stevens
+2 Nana | Nana the dog
+2 Maria | Maria von Trapp | Fräulein Maria | Fraulein Maria
+2 Jane Eyre
+3 Mrs Fairfax
+2~ Mrs Hudson :: Strictly Sherlock's landlady, not his housekeeper, as she would tell you. We will let it through.
+3+ Mrs Bridges | Mr Hudson | Rose Buck
+3 Mrs Garrett | Edna Garrett
+3 Alice Nelson | Alice | Alice the housekeeper
+3 Hazel | Hazel Burke
+3 Rosario | Rosario Salazar
+3 Berta
+3 Passepartout
+3 Sam Weller
+3 Bunter | Mervyn Bunter
+2+ Igor | Fritz
+3 Wadsworth | Wadsworth the butler
+3 Yvette | Yvette the maid
+3 Cadbury | Cadbury the butler
+3~ Samwise Gamgee | Sam Gamgee | Samwise :: Strictly Frodo's gardener, but he does everything for him. Fair enough.
+3~ C-3PO | C3PO | See-Threepio :: A protocol droid rather than a butler, but he certainly serves. Fair enough.
+3 Jarvis | J.A.R.V.I.S. | Edwin Jarvis
+3 Mrs Pearce
+6 Grace Poole :: The servant at Thornfield Hall in Jane Eyre who gets the blame for the strange laughter heard from the attic.
+3 Nelly Dean | Ellen Dean | Nelly
+3 Mrs Bird
+6 Miss Prism :: The governess in The Importance of Being Earnest who once left a baby in a handbag at Victoria Station by mistake.
+3+ Lane | Merriman
+3 The Nurse | Juliet's nurse | Nurse
+2~ Cinderella :: Strictly a stepdaughter forced to work, but she spent the whole story as a maid. Fair enough.
+2+ Manuel | Polly / Polly Sherman
+3 Mr French | Giles French
+x Butler | Maid | Nanny | Servant | Housekeeper :: Which one? Give the character's name.

@@ -1,0 +1,75 @@
+id: solar-powered-things
+text: Name something that can run on solar power.
+category: science
+flavor: Sunlight never reaches this depth. Up top, though, whole machines drink it like water.
+rules: Any device, vehicle, building or system that can be powered by sunlight through solar panels or solar heating.
+---
+1 Calculator | Calculators | Solar calculator | Calculater
+1 Solar panels | Solar panel | Rooftop solar | Solar roof | House | Home | Houses | Solar pannels
+1 Garden lights | Solar lights | Solar garden lights | Path lights | Fairy lights | Solar fairy lights | Lamp | Outdoor lights
+1 Hot water system | Solar hot water | Hot water | Water heater | Solar water heater
+1 Satellite | Satellites | Satelite
+1 International Space Station | ISS | Space station
+1 Solar car | Car | Electric car | EV | Tesla | Cars
+1 Phone charger | Solar charger | Power bank | Solar power bank | Phone
+1 Watch | Solar watch | Clock
+2 Mars rover | Rover | Spirit | Opportunity | Sojourner | Mars rovers
+2 Space probe | Probe | Spacecraft | Juno
+2 Hubble | Hubble Space Telescope | Telescope
+2 Pool heating | Pool heater | Solar pool heating | Pool pump
+2 Street lights | Street light | Streetlight | Solar street light
+2 Traffic signs | Road signs | Speed sign | Speed camera | Electronic road sign | Variable message sign
+2 Parking meter | Parking meters | Ticket machine
+2 Electric fence | Solar electric fence | Fence energiser
+2 Water pump | Bore pump | Solar pump | Irrigation pump | Windmill pump
+2 Fountain | Solar fountain | Bird bath fountain | Pond pump
+2 Fan | Solar fan | Roof vent | Whirlybird | Attic fan
+2 Radio | Solar radio | Wind-up radio
+2 Torch | Flashlight | Lantern | Camping lantern | Solar lantern
+2 Boat | Solar boat | Ferry | Solar ferry
+2 Plane | Solar plane | Solar Impulse | Aeroplane | Airplane
+2 Bike | E-bike | Electric bike
+2 Caravan | RV | Campervan | Motorhome | Camper
+2 Fridge | Solar fridge | Esky | Camping fridge
+2 Air conditioner | Air con | Aircon | Heat pump
+2 Oven | Solar oven | Solar cooker | Cooker | Solar stove
+2 Battery | Home battery | Powerwall | Tesla Powerwall
+2 Toys | Solar toys | Toy car | Solar robot
+2 Laptop | Computer | Tablet | iPad
+2 Keyboard | Solar keyboard | Mouse
+2 Security camera | CCTV | Doorbell camera | Ring doorbell | Motion sensor light
+2 Gate opener | Garage door | Automatic gate
+2 Weather station | Rain gauge | Buoy | Weather buoy
+2 Shed | Cubby house | Granny flat | Tiny house
+2 School | Schools | Office | Offices | Factory | Hospital | Building | Buildings
+2 Solar farm | Power station | Solar power plant | Power grid | Electricity grid
+2 Bus shelter | Bus stop | Train station | Stadium
+2 Lighthouse | Navigation lights | Beacon
+2 Emergency phone | Phone tower | Mobile tower
+2 Desalination plant | Water purifier | Water filter
+2 Bin | Smart bin | Rubbish compactor | BigBelly bin
+2 Electric scooter | Scooter
+2 Lawn mower | Robot mower | Robot vacuum
+2 Greenhouse
+2 Bird scarer | Insect zapper | Bug zapper
+2 Speakers | Bluetooth speaker | Headphones
+3 Solar Impulse 2 | Solar Impulse plane
+3 Solar sail | Solar sails | IKAROS | LightSail
+3 Solar Challenge | World Solar Challenge | Sunswift
+3 Parker Solar Probe
+3 Rosetta | Philae
+3 Ingenuity | Mars helicopter
+3 Tiangong
+3 Starlink
+3 Ocean drone | Saildrone | Argo float
+3 Remote cattle station | Outback station | Off-grid cabin | Off-grid home
+3 Wildlife tracker | GPS collar | Animal tracker
+3 Thermometer | Pool thermometer
+3 Dancing flower | Flip flap | Solar dancing toy
+3 Bollard lights | Step lights | Deck lights
+3 Electric boat | Solar canoe
+3 Golf cart | Golf buggy
+3 Train | Solar train | Byron Bay train | Tram
+6 Vanguard 1 :: Launched in 1958, the first solar-powered satellite. It is still in orbit today, the oldest human-made object up there.
+x Sun | Sunlight | Solar | Solar power | Solar energy :: That's the power source. Name something it runs.
+2~ Plants | Plant | Trees | Leaves :: Photosynthesis is nature's own solar power. Fair enough.

@@ -1,0 +1,94 @@
+id: workplace-rules
+text: Name a common rule at work.
+category: misc
+flavor: Sign in at the airlock, wear your helmet, and never feed the thing in the break room.
+rules: Any rule or policy commonly found in workplaces, from offices and shops to building sites and kitchens.
+---
+1 Be on time | Don't be late | Arrive on time | No lateness | Punctuality | Be punctual | Turn up on time
+1 Wear your uniform | Uniform | Dress code | Wear the uniform | Dress appropriately | Smart casual
+1 No phones | No mobile phones | No personal phone use | Phones away | No phones on the floor
+1 Wash your hands | Hand washing | Handwashing | Wash hands
+1 Wear safety gear | PPE | Wear PPE | Hi-vis | High vis | Hi vis | Wear a hard hat | Hard hat | Safety boots | Steel caps | Safety glasses | Wear a helmet
+1 No smoking | Smoking outside only | No smoking inside | No vaping
+1 No drinking on the job | No alcohol | No drugs | Drug and alcohol policy | No drinking
+1 Clock in | Sign in | Clock on | Clock off | Clock out | Sign out | Swipe in | Punch in | Punch the clock
+1 Be respectful | Respect others | Respect | No bullying | No harassment | Be polite | Treat people with respect
+1 Keep it clean | Clean up after yourself | Tidy your workspace | Clean desk | Clear desk policy | Keep the kitchen clean | Clean as you go
+2 Call in if you're sick | Call in sick | Ring in sick | Tell your boss if you're sick | Sick leave | Medical certificate | Doctor's certificate
+2 Report accidents | Report injuries | Report hazards | Incident report | Report incidents
+2 No eating at your desk | No food at desks | Eat in the break room
+2 Take your breaks | Lunch break | Breaks | Tea break | Smoko | Smoko break | Morning tea
+2 Confidentiality | Keep secrets | Don't share secrets | Privacy | No gossip | Don't gossip | Non-disclosure | NDA
+2 No personal emails | Use the internet for work only | No social media | No Facebook at work
+2 Wear your name tag | Name badge | Name tag | Wear your ID | ID badge | Lanyard | Wear your lanyard
+2 Fire drill | Know the fire exits | Evacuation procedure | Fire evacuation | Emergency exits | Keep fire exits clear | Fire safety
+2 Lift with your knees | Lift safely | Manual handling | Bend your knees | Safe lifting
+2 No running | Walk don't run | Walk
+2 Follow instructions | Listen to your manager | Follow the boss | Do what the boss says
+2 Ask for leave in advance | Book holidays in advance | Request leave | Annual leave forms | Leave requests | Holiday requests
+2 No stealing | Don't steal | No theft | No taking stock
+2 Don't use company money for yourself | No fraud | Expenses policy | Keep receipts | Submit receipts
+2 Hairnet | Hair tied back | Tie your hair up | Hair up | Hairnets | Hair net
+2 No jewellery | No rings | Remove jewellery | No jewelry
+2 Closed-toe shoes | Closed shoes | Enclosed shoes | Covered shoes | No thongs | No open shoes | No sandals
+2 Customer is always right | The customer is always right | Smile at customers | Be friendly to customers | Customer service | Greet customers
+2 Wear gloves | Gloves | Use gloves
+2 Label everything | Label your food | Name your food | Label your lunch | Date and label
+2 Don't eat other people's food | Don't steal lunches | Don't take other people's lunch | Fridge etiquette | Clean the fridge
+2 Lock up | Lock the doors | Lock your computer | Lock your screen | Log off | Log out
+2 Use strong passwords | Don't share passwords | Passwords | Change your password | Cyber security | Don't click dodgy links
+2 Meeting etiquette | Mute on calls | Camera on | Cameras on | Be on time to meetings
+2 No personal visitors | Visitors must sign in | Visitor sign-in | Sign the visitor book
+2 Report to your supervisor | Report to the manager | Tell your supervisor
+2 No swearing | No bad language | Mind your language | Watch your language
+2 Shoes on | No bare feet
+2 Wear sunscreen | Sun safety | Slip slop slap | Hats outside
+2 Equal opportunity | No discrimination | Anti-discrimination | Diversity and inclusion
+2 Safety first | Work safely | Health and safety | OH&S | OHS | WHS | Work health and safety
+2 Induction | Do your induction | Safety induction | Training
+3 Two-person rule | Buddy system | Never work alone | Lone worker policy
+3 Lockout tagout | Lock out tag out | LOTO | Isolate the power
+3 Keep walkways clear | Clear walkways | No trip hazards
+3 Wipe up spills | Clean up spills | Wet floor sign | Put out a wet floor sign
+3 Fill in a timesheet | Timesheets | Timesheet
+3 Cash handling | Count the till | Balance the till | Till count | No cash in pockets
+3 Two-week notice | Give notice | Notice period | Resignation notice
+3 Probation period | Probation
+3 Performance review | Annual review | Appraisal
+3 Code of conduct | Code of ethics | Employee handbook | Staff handbook
+3 Conflict of interest | Declare conflicts | Declare gifts | No gifts | Gift register
+3 Hot-desking | Hot desking | Book a desk
+3 Reply to emails | Answer emails within a day | Email etiquette | Reply all
+3 Out of office | Out-of-office message | Set your out of office
+3 Use the right bin | Recycle | Recycling | Sort the rubbish
+3 Turn off the lights | Switch off lights | Save power | Turn off your computer
+3 Last one out turns off the lights
+3 No headphones | No earphones | No AirPods
+3 Food safety | Keep food at the right temperature | Use-by dates | FIFO | First in first out | Stock rotation
+3 Colour-coded chopping boards | Chopping boards
+3 Hand sanitiser | Sanitise | Hand sanitizer | Sanitise your hands
+3 Stay home when sick | Stay home if you're sick
+3 No horseplay | No mucking around | No skylarking | No pranks
+3 Seatbelts in work vehicles | Wear a seatbelt | Logbook | Vehicle logbook
+3 Speed limit on site | Site speed limit
+3 Escorted visitors | Escort visitors
+3 Hearing protection | Earmuffs | Earplugs | Ear protection
+3 Respirator | Dust mask | Face mask | Mask
+3 Harness | Fall protection | Working at heights | Tie off
+3 Permit to work | Hot work permit | Confined space permit
+3 Toolbox talk | Pre-start meeting | Prestart | Safety briefing
+3 First aid | First aider | First aid kit | Know the first aider
+3 Fatigue management | No more than 12 hours | Rest breaks
+3 Breathalyser test | Breath test | Drug test | Random drug testing
+3 Don't leave the till unattended | Never leave the register
+3 No personal calls
+4 Don't microwave fish | No fish in the microwave | Microwave etiquette
+4 Whoever finishes the milk buys more | Replace the milk | Buy the milk | Milk roster | Kitchen roster | Dishes roster
+4 Don't reply all | No reply all
+4 Casual Friday | Dress-down Friday | Mufti Friday
+4 Birthday cake roster | Bring cake on your birthday | Morning tea roster
+4 No pets | No dogs at work
+4 Bring your own mug | BYO mug
+5 No overtime without approval | Approved overtime | Overtime approval
+6 Jidoka | Andon cord | Andon | Pull the andon cord :: Toyota's rule that any factory worker who spots a fault can pull a cord and stop the whole production line.
+x Never take a break :: Breaks are a right, not something your boss can ban.

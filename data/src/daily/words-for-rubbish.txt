@@ -1,0 +1,82 @@
+id: words-for-rubbish
+text: Name a word that means "rubbish", the stuff you throw away.
+category: language
+flavor: Everything the world throws away sinks eventually. The seabed keeps it all, sorted by nobody.
+rules: Any noun for things thrown away, from everyday words to slang and dialect, like "trash" or "junk".
+---
+1 Trash | Trashh
+1 Garbage | Garbige | Garbadge
+1 Junk | Junque
+1 Litter | Liter | Littering
+1 Waste | Wastes | Waist
+1 Refuse
+1 Scraps | Scrap | Food scraps
+1 Debris | Debree | Debri
+1 Leftovers | Left overs
+1 Clutter | Cluter
+2 Recycling | Recyclables
+2 Landfill
+2 Dross
+2 Detritus | Detritis
+2 Odds and ends | Odds and sods
+2 Bits and pieces | Bits and bobs
+2 Flotsam | Flotsam and jetsam | Jetsam
+2 Dregs
+2 Muck | Muk
+2 Filth
+2 Slops | Slop
+2 Sweepings
+2 Offcuts | Off-cuts | Offcut
+2 Rejects | Reject
+2 Castoffs | Cast-offs | Cast offs
+2 Waste paper | Wastepaper | Scrap paper
+2 Peelings | Peels | Peel
+2 Compost | Green waste | Food waste
+2 Swill | Pigswill | Pig swill
+2 Sludge
+2 Grot
+2 Gunk
+2 Crud
+2 Dreck | Drek
+2 Lumber
+2 Bric-a-brac | Bric a brac
+2 Knick-knacks | Knickknacks | Nick nacks
+2 Tat
+2 Chaff
+2 Husks | Husk
+2 Rubble
+2 Wreckage
+2 Remains | Remnants | Remnant
+2 Residue
+2 E-waste | Electronic waste | Ewaste
+2 Hard rubbish | Hard waste | Bulky waste
+2 Domestic waste | Household waste | General waste
+2 Junk mail
+2 Space junk
+3 Scrapheap | Scrap heap
+3 Midden
+3 Leavings
+3 Orts
+3 Lees
+3 Sediment
+3 Shavings
+3 Sawdust
+3 Spoilage
+3 Effluent
+3 Sewage
+3 Wastage
+3 Discards | Discard
+3 Throwaways | Throwaway
+3 Odds | Oddments
+3 Dust
+3 Fluff
+3 Gubbins
+3 Mullock
+3 Spoil
+3 Tailings
+4 Cruft
+4 Spam
+6 Kipple :: Philip K. Dick's word, from his 1968 novel Do Androids Dream of Electric Sheep?, for useless junk that seems to multiply on its own.
+x Rubbish :: That is the word itself; give another one.
+x Bin | Wheelie bin | Rubbish bin :: That is what you put it in, not the stuff itself.
+x Treasure | Gold :: One person's trash, perhaps, but that is the opposite.

@@ -1,0 +1,103 @@
+id: parliament-roles
+text: Name a job or role in a parliament or government.
+category: history
+flavor: Order, order! The members of the deep take their seats, dripping, and the bells ring for a vote.
+rules: Any title or role held by people in a parliament, congress or national government, in Australia, Britain, the US or similar systems.
+---
+1 Prime Minister | PM | Prime Minster | Primeminister
+1 President | Presidents | Presedent
+1 Speaker | Speaker of the House | Mr Speaker | Madam Speaker
+1 Senator | Senators | Senater
+1 Minister | Ministers | Cabinet minister | Government minister | Minster
+1 Member of Parliament | MP | MPs | Member | Local member | Representative | Congressman | Congresswoman | Member of Congress
+1 Treasurer | Federal Treasurer | Treasury
+1 Leader of the Opposition | Opposition Leader | Opposition | Leader of the opposition
+1 Deputy Prime Minister | Deputy PM | Deputy
+1 Vice President | VP | Vice-President
+2 Whip | Chief Whip | Party whip | Government whip
+2 Backbencher | Backbench | Back bencher
+2 Frontbencher | Frontbench | Front bencher
+2 Shadow minister | Shadow Treasurer | Shadow cabinet | Shadow
+2 Cabinet | Cabinet member | Cabinet secretary
+2 Premier | State Premier
+2 Governor-General | Governor General | GG
+2 Governor | State governor
+2 Chancellor | Chancellor of the Exchequer | Chancellor of Germany
+2 Foreign Minister | Foreign Secretary | Secretary of State | Minister for Foreign Affairs
+2 Attorney-General | Attorney General | AG
+2 Home Secretary | Home Affairs Minister | Minister for Home Affairs | Interior Minister
+2 Defence Minister | Defense Secretary | Secretary of Defense | Minister for Defence
+2 Health Minister | Minister for Health | Health Secretary
+2 Education Minister | Minister for Education | Education Secretary
+2 Clerk | Clerk of the House | Clerk of the Senate | Clerk of the Parliament
+2 Usher of the Black Rod | Black Rod | Usher
+2 Serjeant-at-Arms | Sergeant-at-Arms | Serjeant at Arms | Sergeant at Arms
+2 President of the Senate | Senate President
+3 Leader of the House | Manager of Government Business
+2 Independent | Crossbencher | Crossbench | Independents | Teal | Teals
+2 Party leader | Leader | Leader of the party
+2 Deputy leader | Deputy Leader of the Opposition
+2 Majority leader | Minority leader | Senate majority leader | Senate minority leader | Majority Leader of the Senate
+2 Lord | Peer | Life peer | Member of the House of Lords | Baroness | Baron
+3 Lord Speaker
+2 Hansard reporter | Hansard | Parliamentary reporter
+2 Press secretary | Spokesperson | Spokesman | Government spokesperson | Press gallery | Journalist
+2 Political adviser | Adviser | Advisor | Staffer | Chief of staff | Ministerial adviser
+2 Public servant | Civil servant | Secretary of a department | Permanent secretary | Departmental secretary | Bureaucrat
+2 Lobbyist | Lobby groups
+3 Parliamentary secretary | Assistant minister | Junior minister | Minister of State
+2 Committee chair | Chair | Chairman | Committee member | Select committee
+3 Father of the House | Mother of the House | Father of the Senate
+3 Teller | Tellers
+3 Electoral officer | Electorate officer | Returning officer
+2 King | Queen | Monarch | Sovereign | Crown | Head of state
+2 Mayor | Lord Mayor | Councillor | Alderman
+2 Ambassador | Diplomat | High Commissioner | Consul
+3 First Minister | Chief Minister | First Minister of Scotland
+3 Doorkeeper | Attendant | Parliamentary attendant | Messenger
+3 Page | Senate page | Parliamentary page | Congressional page
+3 Parliamentary librarian | Librarian
+3 Intern | Parliamentary intern
+3 Parliamentary Budget Officer | Budget officer
+3 Ombudsman | Auditor-General | Auditor General
+3 Speechwriter
+3 Pollster
+2 Candidate | Election candidate
+3 Leader of the Government in the Senate | Government Senate leader
+3 Manager of Opposition Business
+3 Deputy Speaker | Chair of Committees | Deputy President
+3 Clerk Assistant | Deputy Clerk
+3 Mace bearer | Mace
+3 Leader of the House of Lords | Leader of the Lords
+3 Lord Chancellor
+3 Lord Privy Seal
+3 Chancellor of the Duchy of Lancaster
+3 Lord President of the Council
+3 Paymaster General
+3 Chief Secretary to the Treasury
+3 Solicitor General | Solicitor-General
+3 Senate Pro Tempore | President pro tempore | Pro tempore
+3 Parliamentarian
+3 Delegate | Non-voting delegate
+3 Resident Commissioner
+3 Floor leader
+3 Chief of Staff of the White House | White House Chief of Staff
+3 White House Press Secretary
+3 National Security Adviser | National Security Advisor
+3 Surgeon General
+3 Postmaster General
+3 Secretary of the Treasury
+3 Secretary of the Interior
+3 Minister without portfolio
+3 Party secretary | Party president | Party treasurer
+3 Campaign manager | Campaign director
+3 Clerk of the Parliaments
+4 Lord Great Chamberlain
+4 Comptroller of the Household | Treasurer of the Household | Vice-Chamberlain of the Household
+4 Yeoman Usher
+4 Speaker's Chaplain | Chaplain | Senate Chaplain
+4 Principal Doorkeeper
+4 Clerk of the Journals
+4 Parliamentary Counsel | Drafter | Legislative drafter
+6 Crown Steward and Bailiff of the Chiltern Hundreds | Chiltern Hundreds | Steward of the Chiltern Hundreds :: British MPs can't simply resign, so one who wants out is appointed to this old unpaid Crown post, which legally ends their seat.
+x Citizen | Voter :: They choose the parliament, but they don't hold a role in it.

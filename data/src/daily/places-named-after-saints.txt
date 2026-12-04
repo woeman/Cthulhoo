@@ -1,0 +1,111 @@
+id: places-named-after-saints
+text: Name a place that is named after a saint.
+category: geography
+flavor: Old sailors prayed to a holy name before each voyage, then named the harbour after it.
+rules: A city, town, suburb, island, country or famous landmark whose name honours a saint, in any language (San, Santa, São, Saint, St, Sankt).
+---
+1 San Francisco | SF | San Fran | Frisco | San Fransisco | San Francisko
+1 St Petersburg | Saint Petersburg | St. Petersburg | Sankt Peterburg | Saint Petersberg | St Petersberg
+1 San Diego | San Deigo
+1 St Louis | Saint Louis | St. Louis | St Lewis
+1 São Paulo | Sao Paulo | San Paulo | Sao Paolo
+1 Santiago | Santiago de Chile | Santiago de Compostela | Santiago de Cuba
+1 San Antonio | San Antonia
+1 San Jose | San José | San Jose California
+2 Santa Barbara | Santa Barbra
+2 Santa Monica | Santa Monika
+2 Santa Clara
+2 Santa Ana
+2 St Paul | Saint Paul | St. Paul | Saint Paul Minnesota
+2 St Ives | Saint Ives
+2 St Andrews | Saint Andrews | St. Andrews
+2 St Albans | Saint Albans
+2 St Moritz | Saint Moritz | Sankt Moritz | San Murezzan
+2 St Tropez | Saint-Tropez | Saint Tropez | St. Tropez
+2 Saint Lucia | St Lucia | St. Lucia
+2 San Marino | Sanmarino
+2 San Juan | San Juan Puerto Rico
+2 Santo Domingo
+2 St Helena | Saint Helena | St. Helena
+2 St John's | Saint John's | St Johns | Saint John | St John
+2 St Marys | St Mary's | Saint Marys
+2 St Peters | St Peter's | St Peter's Basilica | St Peter's Square | Saint Peter's Basilica
+2 St Paul's Cathedral | St Pauls | St Paul's | Saint Paul's Cathedral
+2 Mont-Saint-Michel | Mont Saint Michel | Mont St Michel
+2 St Patrick's Cathedral | St Patricks Cathedral | Saint Patrick's Cathedral
+2 St Mary's Cathedral | St Marys Cathedral | Saint Mary's Cathedral
+2 St Mark's Square | Piazza San Marco | St Mark's Basilica | San Marco | St Marks Square
+2 Saint Kitts | St Kitts | Saint Kitts and Nevis | St Kitts and Nevis | St Christopher
+2 Saint Vincent | St Vincent | Saint Vincent and the Grenadines
+2 St Augustine | Saint Augustine
+2 San Sebastián | San Sebastian | Donostia
+2 St Helens | Saint Helens
+2 St Basil's Cathedral | St Basils | Saint Basil's Cathedral | St Basil's
+2 Notre-Dame | Notre Dame | Notre-Dame de Paris | Notre Dame Cathedral
+3 San Bernardino
+3 San Luis Potosí | San Luis Potosi
+3 San Mateo
+3 San Rafael
+3 San Gabriel
+3 San Miguel | San Miguel de Allende
+3 San Pedro | San Pedro Sula
+3 San Cristóbal | San Cristobal | San Cristóbal de las Casas
+3 San Fernando | San Fernando Valley
+3 San Carlos
+3 San Clemente
+3 San Leandro
+3 San Benito
+3 San Isidro
+3 San Felipe
+3 San Pablo
+3 San Martín | San Martin | Saint Martin | Sint Maarten | St Martin | St Maarten
+3 Santa Rosa
+3 Santa Marta
+3 Santa Catarina
+3 Santa Clarita
+3 Santa Maria | Santa María
+3 Santa Lucía | Santa Lucia
+3 Santa Teresa
+3 São Luís | Sao Luis
+3 São Tomé | Sao Tome | São Tomé and Príncipe | Sao Tome and Principe
+3 Saint-Étienne | Saint Etienne | St Etienne
+3 Saint-Denis | Saint Denis | St Denis
+3 Saint-Malo | Saint Malo | St Malo
+3 Saint-Nazaire | Saint Nazaire
+3 St Gallen | Sankt Gallen | St. Gallen | Saint Gall
+3 Sankt Pölten | St Polten | St. Pölten | Sankt Polten
+3 St Anton | Sankt Anton | St Anton am Arlberg
+3 Saint Barthélemy | St Barts | St Barths | Saint Barthelemy | St Bart's
+3 Saint Pierre and Miquelon | Saint-Pierre | St Pierre
+3 St Thomas | Saint Thomas
+3 St George's | Saint George's | St Georges
+3 St Helier | Saint Helier
+3 St Peter Port | Saint Peter Port
+3 St Davids | St David's | Saint Davids | Tyddewi
+3 St Austell | Saint Austell
+3 St Neots | Saint Neots
+3 St Asaph | Saint Asaph | Llanelwy
+3 St Leonards | St Leonards-on-Sea | Saint Leonards
+3 St Michael's Mount | St Michaels Mount | Saint Michael's Mount
+3 St Pancras | Saint Pancras | St Pancras station
+3 St James's Park | St James Park | St James's Palace
+3 St Lawrence River | Saint Lawrence | St Lawrence | Gulf of St Lawrence | St Lawrence Seaway
+3 St Petersburg Florida
+3 Sault Ste. Marie | Sault Ste Marie | Sault Sainte Marie | Soo
+3 St Catharines | Saint Catharines
+3 St Charles | Saint Charles
+3 St Cloud | Saint Cloud | Saint-Cloud
+3 St Joseph | Saint Joseph
+3 St Gotthard | Gotthard Pass | St Gotthard Pass | Saint Gotthard
+3 St Bernard Pass | Great St Bernard Pass | Saint Bernard Pass
+3 St Stephen's Cathedral | Stephansdom | St Stephens Cathedral
+3 St Vitus Cathedral | Saint Vitus Cathedral
+2~ St Kilda | Saint Kilda | St. Kilda :: No saint called Kilda is known; the island's name may be a mapmaker's slip. We will still count it.
+2~ Los Angeles | LA | L.A. :: Founded as the town of Our Lady, Queen of the Angels, so Mary is in there. Count it.
+3~ San Salvador | El Salvador :: Named for the Holy Saviour, Jesus, rather than a saint. Close enough to let through.
+3~ Mount St Helens | Mt St Helens | Mount Saint Helens :: Named for a British baron whose title came from a saint's town. Indirect, but we'll take it.
+6 San Luis Obispo :: The Californian city's name means "Saint Louis the Bishop", honouring Louis of Toulouse, a 13th-century bishop.
+x Santa Fe :: Santa Fe means "holy faith", not a saint.
+x Santa Cruz | Vera Cruz | Veracruz :: That means "holy cross" or "true cross", not a saint.
+x Sacramento | Corpus Christi | Trinidad :: Named for a holy idea or the Trinity, not a saint.
+x Saint | Santa | San :: Half a name. Which place?

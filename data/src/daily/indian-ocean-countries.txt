@@ -1,0 +1,59 @@
+id: indian-ocean-countries
+text: Name a country with a coast on the Indian Ocean.
+category: geography
+flavor: The warmest of the great oceans. Monsoon winds push its waves onto three continents.
+rules: Any country or territory with coastline on the Indian Ocean or its arms, such as the Arabian Sea, Bay of Bengal, Red Sea, Persian Gulf or Timor Sea.
+---
+1 Australia | Aus | Oz | Straya | Australlia | Austraila
+1 India | Bharat | Indai
+1 South Africa | RSA | Sth Africa | South Afrika
+1 Indonesia | Indonisia | Indonesa | Bali | Java | Sumatra
+1 Madagascar | Madagasgar | Madagaskar
+1 Sri Lanka | Ceylon | Shri Lanka | Srilanka
+1 Maldives | The Maldives | Maldive Islands | Maldieves
+1 Mauritius | Mauritious | Moritius
+1 Kenya | Kenia
+2 Mozambique | Mozambik | Mosambique
+2 Tanzania | Tanzainia | Tanganyika | Zanzibar
+2 Somalia | Somaliland
+2 Seychelles | Seychelle | Seychells
+2 Comoros | Comoro Islands | Comores
+2 Pakistan | Pakisthan
+2 Bangladesh | Bangledesh | Bangladesch
+2 Myanmar | Burma
+2 Thailand | Thiland | Tailand | Phuket
+2 Malaysia | Malasia | Malaysa | Penang | Langkawi
+2 Oman | Muscat and Oman
+2 Yemen | Yeman
+2 Saudi Arabia | Saudi | KSA
+2 United Arab Emirates | UAE | Emirates | Dubai | Abu Dhabi
+2 Iran | Persia
+2 Egypt | Egipt
+2 Qatar | Katar
+2 Bahrain | Bahrein
+2 Kuwait | Kuwiat
+2 Iraq | Irak
+2 Sudan
+2 Eritrea
+2 Djibouti | Jibouti
+2 East Timor | Timor-Leste | Timor Leste | Timor
+3 Jordan | Aqaba
+3 Israel | Eilat
+3 Singapore | Singapor
+3 Réunion | Reunion | La Réunion
+3 Mayotte
+3 Christmas Island
+3 Cocos Islands | Cocos (Keeling) Islands | Keeling Islands | Cocos Keeling Islands
+3 Andaman Islands | Andaman and Nicobar Islands | Nicobar Islands | Andamans
+3 Socotra
+3 Heard Island | Heard and McDonald Islands
+3 Kerguelen Islands | Kerguelen | French Southern Territories
+3 Ashmore and Cartier Islands
+6 British Indian Ocean Territory | Chagos Islands | Chagos Archipelago | Diego Garcia | BIOT :: Home to the Diego Garcia air base. In 2025 Britain signed a treaty to hand the islands to Mauritius.
+3~ France :: France itself is on the Atlantic, but its islands of Réunion and Mayotte are out in this ocean. We'll allow it.
+3~ United Kingdom | UK | Britain :: Only through a far-flung island territory, but that still counts as a toe in the water.
+x Ethiopia | Afghanistan | Nepal | Zimbabwe | Zambia | Malawi | Uganda | Rwanda | Burundi | Botswana | Lesotho | Eswatini | Swaziland | Bhutan | Laos :: Landlocked. No coast at all.
+x Philippines | Vietnam | Cambodia | Japan | New Zealand | Papua New Guinea | China :: That coastline faces the Pacific side, not this ocean.
+x Namibia | Angola | Nigeria | Ghana | Brazil :: That coast is on the Atlantic.
+x Lebanon | Syria | Turkey | Greece | Cyprus :: That coast is on the Mediterranean.
+x Indian | Indian Ocean :: That's the ocean itself. Name a country on its shore.

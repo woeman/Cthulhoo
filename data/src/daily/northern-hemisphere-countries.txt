@@ -1,0 +1,75 @@
+id: northern-hemisphere-countries
+text: Name a country in the Northern Hemisphere.
+category: geography
+flavor: Up there the water drains the other way and the summer comes in July. Hard to believe from down under.
+rules: Any country with at least part of its land north of the equator. Countries the equator cuts through count too.
+---
+1 United States | USA | US | America | United States of America | The States
+1 United Kingdom | UK | Britain | Great Britain | England | Scotland | Wales | Northern Ireland
+1 Canada | Canda
+1 China | Chine | PRC
+1 Japan | Japn | Nippon
+1 Russia | Rusia | Russian Federation
+1 France | Frence
+1 Germany | Germeny | Deutschland
+1 India | Bharat
+1 Mexico | México | Mexco
+2 Italy | Itally | Italia
+2 Spain | España | Espana
+2 Portugal
+2 Ireland | Eire | Republic of Ireland
+2 Iceland
+2 Norway | Norwey
+2 Sweden | Sweeden
+2 Finland
+2 Denmark | Danmark
+2 Netherlands | Holland | The Netherlands
+2 Belgium | Belguim
+2 Switzerland | Swizerland | Switserland
+2 Austria
+2 Poland
+2 Greece
+2 Turkey | Türkiye | Turkiye
+2 Egypt | Egipt
+2 Israel
+2 Saudi Arabia | Saudi | KSA
+2 United Arab Emirates | UAE | Emirates | Dubai
+2 Iran | Persia
+2 Iraq | Irak
+2 Pakistan
+2 Afghanistan | Afganistan
+2 Nepal
+2 Bangladesh | Bangledesh
+2 Sri Lanka | Ceylon | Srilanka
+2 Thailand | Thiland
+2 Vietnam | Viet Nam
+2 Cambodia
+2 Laos
+2 Myanmar | Burma
+2 Malaysia | Malasia
+2 Singapore | Singapor
+2 Philippines | Phillipines | Philipines
+2 South Korea | Korea | Sth Korea
+2 North Korea | DPRK
+2 Taiwan
+2 Mongolia
+2 Kazakhstan | Kazakstan
+2 Ukraine | The Ukraine
+2 Cuba
+2 Jamaica
+2 Nigeria
+2 Ghana
+2 Morocco | Marocco
+2 Ethiopia | Ethiopa
+2 Kenya | Kenia
+2 Brazil | Brasil
+2 Colombia | Columbia
+2 Venezuela | Venezeula
+2 Ecuador | Equador
+2 Indonesia | Indonisia
+2 Maldives | The Maldives
+3+ Albania | Algeria | Andorra | Antigua and Barbuda / Antigua | Armenia | Azerbaijan | Bahamas / The Bahamas | Bahrain | Barbados | Belarus | Belize | Benin | Bhutan | Bosnia and Herzegovina / Bosnia | Brunei | Bulgaria | Burkina Faso | Cameroon | Cape Verde / Cabo Verde | Central African Republic / CAR | Chad | Republic of the Congo / Congo-Brazzaville | Democratic Republic of the Congo / DRC / DR Congo | Costa Rica | Croatia | Cyprus | Czech Republic / Czechia | Djibouti | Dominica | Dominican Republic | El Salvador | Equatorial Guinea | Eritrea | Estonia | Gabon | Gambia / The Gambia | Georgia | Grenada | Guatemala | Guinea | Guinea-Bissau / Guinea Bissau | Guyana | Haiti | Honduras | Hungary | Ivory Coast / Côte d'Ivoire / Cote d'Ivoire | Jordan | Kosovo | Kuwait | Kyrgyzstan | Latvia | Lebanon | Liberia | Libya | Liechtenstein | Lithuania | Luxembourg | Mali | Malta | Marshall Islands | Mauritania | Micronesia / Federated States of Micronesia | Moldova | Monaco | Montenegro | Niger | North Macedonia / Macedonia | Oman | Palau | Palestine | Panama | Qatar | Romania | Saint Kitts and Nevis / St Kitts | Saint Lucia / St Lucia | Saint Vincent and the Grenadines / St Vincent | San Marino | São Tomé and Príncipe / Sao Tome and Principe / Sao Tome | Senegal | Serbia | Sierra Leone | Slovakia | Slovenia | Somalia | South Sudan | Sudan | Suriname | Syria | Tajikistan | Togo | Trinidad and Tobago / Trinidad | Tunisia | Turkmenistan | Uganda | Uzbekistan | Vatican City / Vatican | Yemen | Nicaragua
+3+ Greenland | Hong Kong | Puerto Rico | Western Sahara | Faroe Islands
+6 Kiribati :: The only country in all four hemispheres: its islands lie north and south of the equator and east and west of the 180th meridian.
+x Australia | New Zealand | Argentina | Chile | South Africa | Madagascar | Peru | Bolivia | Paraguay | Uruguay | Fiji | Papua New Guinea | Tanzania | Zambia | Zimbabwe | Mozambique | Namibia | Botswana | Angola | Malawi | Lesotho | Rwanda | Burundi | Mauritius | Samoa | Tonga | Vanuatu | East Timor :: That country lies wholly south of the equator.
+x Antarctica | Arctic | North Pole :: Not a country.

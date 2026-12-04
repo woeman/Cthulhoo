@@ -1,0 +1,122 @@
+id: mammals
+text: Name a mammal.
+category: science
+flavor: Warm blood, a little fur, milk for the young. Even the great whales of the abyss surface for air.
+rules: Any mammal, living or recently extinct, by its everyday or species name. People count too.
+---
+1 Dog | Dogs | Puppy | Doggo
+1 Cat | Cats | Kitten | Kitty
+1 Human | Humans | People | Person | Me | Homo sapiens
+1 Whale | Whales | Blue whale | Humpback whale | Humpback | Killer whale | Orca | Sperm whale | Wale
+1 Elephant | Elephants | Elefant | Elephent
+1 Kangaroo | Kangaroos | Roo | Roos | Kangaru
+1 Horse | Horses | Pony | Foal
+1 Cow | Cows | Cattle | Bull | Calf
+1 Dolphin | Dolphins | Dolfin | Porpoise
+1 Lion | Lions
+1 Koala | Koalas | Koala bear
+2 Tiger | Tigers
+2 Bear | Bears | Polar bear | Grizzly bear | Brown bear | Black bear
+2 Monkey | Monkeys
+2 Gorilla | Gorillas
+2 Chimpanzee | Chimp | Chimps
+2 Orangutan | Orangutans | Orang-utan
+2 Giraffe | Giraffes | Girafe
+2 Zebra | Zebras
+2 Hippo | Hippopotamus | Hippos
+2 Rhino | Rhinoceros | Rhinos
+2 Wombat | Wombats
+2 Platypus | Duck-billed platypus | Platypuses
+2 Echidna | Echidnas | Spiny anteater
+2 Wallaby | Wallabies
+2 Possum | Possums | Opossum
+2 Tasmanian devil | Tassie devil
+2 Quokka | Quokkas
+2 Bat | Bats | Fruit bat | Flying fox
+2 Pig | Pigs | Hog | Boar
+2 Sheep | Lamb | Ram | Ewe
+2 Goat | Goats | Kid
+2 Rabbit | Rabbits | Bunny | Hare
+2 Mouse | Mice
+2 Rat | Rats
+2 Guinea pig | Guinea pigs | Cavy
+2 Hamster | Hamsters
+2 Squirrel | Squirrels
+2 Fox | Foxes
+2 Wolf | Wolves
+2 Deer | Reindeer | Moose | Elk | Stag | Caribou
+2 Camel | Camels | Dromedary | Llama | Alpaca
+2 Seal | Seals | Sea lion | Walrus
+2 Otter | Otters | Sea otter
+2 Leopard | Cheetah | Jaguar | Panther
+2 Panda | Giant panda | Red panda
+2 Sloth | Sloths
+2 Hedgehog | Hedgehogs
+2 Mole | Moles
+2 Beaver | Beavers
+2 Raccoon | Racoon
+2 Skunk
+2 Badger | Honey badger
+2 Meerkat | Meerkats
+2 Hyena | Hyenas | Hyaena
+2 Dingo | Dingoes
+2 Donkey | Mule | Ass
+2 Bison | Buffalo | Yak | Water buffalo
+2 Antelope | Gazelle | Impala | Wildebeest | Gnu
+2 Manatee | Dugong | Sea cow
+2 Anteater | Aardvark
+2 Armadillo
+2 Lemur | Lemurs
+2 Baboon | Mandrill
+2 Bandicoot | Bilby | Numbat | Quoll
+3 Narwhal | Beluga
+3 Pangolin
+3 Tapir
+3 Okapi
+3 Capybara
+3 Chinchilla
+3 Porcupine
+3 Ferret | Stoat | Weasel | Mink | Polecat
+3 Wolverine
+3 Lynx | Bobcat | Caracal | Serval | Ocelot
+3 Puma | Cougar | Mountain lion
+3 Snow leopard
+3 Gibbon | Bonobo
+3 Marmoset | Tamarin | Capuchin | Howler monkey | Spider monkey
+3 Tarsier | Slow loris | Loris | Aye-aye | Bushbaby
+3 Mongoose
+3 Jackal | Coyote
+3 African wild dog | Dhole
+3 Warthog
+3 Gerbil | Jerboa | Dormouse | Vole | Lemming
+3 Shrew | Tree shrew
+3 Mole rat | Naked mole rat
+3 Kinkajou | Coati
+3 Sugar glider | Glider
+3 Tree kangaroo
+3 Pademelon | Potoroo | Bettong
+3 Cuscus
+3 Hairy-nosed wombat
+3 Musk ox | Muskox
+3 Ibex | Chamois | Mountain goat
+3 Oryx | Kudu | Eland | Springbok | Gemsbok
+3 Hartebeest | Topi | Dik-dik
+3 Pronghorn
+3 Vicuña | Vicuna | Guanaco
+3 Zebu | Gaur | Banteng
+3 Elephant seal | Leopard seal | Fur seal
+3 Pilot whale | Minke whale | Fin whale | Bowhead whale | Right whale | Grey whale | Gray whale
+3 Fossa
+3 Binturong
+3 Civet | Genet
+3 Hyrax
+3 Mammoth | Woolly mammoth
+3 Thylacine | Tasmanian tiger
+3 Sabre-toothed cat | Sabre tooth tiger | Smilodon
+3 Giant sloth | Megatherium
+3 Steller's sea cow
+3 Diprotodon
+6 Solenodon :: A shrew-like Caribbean mammal that is one of very few venomous mammals, delivering toxic saliva through grooved teeth.
+x Shark | Fish | Crocodile | Snake | Lizard | Frog | Penguin | Eagle | Chicken | Bird :: Not a mammal.
+x Dinosaur | T. rex :: A reptile, and extinct. Not a mammal.
+x Mammal | Animal :: That's the group. Name one.

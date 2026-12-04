@@ -1,0 +1,119 @@
+id: company-founders
+text: Name a person who founded or co-founded a famous company.
+category: misc
+flavor: Every empire starts in a garage, a kitchen or a shed. Some of them started in a wreck on the seabed.
+rules: Anyone who founded or co-founded a well-known company or brand, by full name or surname.
+---
+1 Steve Jobs | Jobs | Steven Jobs | Steve Jobbs
+1 Bill Gates | Gates | William Gates | Bill Gate
+1 Mark Zuckerberg | Zuckerberg | Zuck | Mark Zuckerburg | Mark Zukerberg | Zuckerburg
+1 Jeff Bezos | Bezos | Jeff Bezo | Jeff Besos
+1 Elon Musk | Musk | Elon Must
+1 Henry Ford | Ford
+1 Walt Disney | Walter Disney | Walt Disny
+1 Colonel Sanders | Harland Sanders | Colonel Harland Sanders | The Colonel
+1 Richard Branson | Branson | Sir Richard Branson | Richard Bransen
+2 Steve Wozniak | Wozniak | Woz | Steve Wozniac
+2 Paul Allen
+2 Larry Page
+2 Sergey Brin | Sergei Brin | Brin
+2 Coco Chanel | Gabrielle Chanel | Chanel
+2 Phil Knight
+2 Adi Dassler | Adolf Dassler | Dassler
+2 Rudolf Dassler | Rudi Dassler
+2 Levi Strauss
+2 John Cadbury | Cadbury
+2 Milton Hershey | Hershey
+2 Will Keith Kellogg | W. K. Kellogg | WK Kellogg | Kellogg | John Harvey Kellogg
+2 Henry Heinz | H. J. Heinz | HJ Heinz | Heinz
+2 Enzo Ferrari | Ferrari
+2 Ferruccio Lamborghini | Lamborghini
+2 Soichiro Honda | Honda
+2 Ingvar Kamprad | Kamprad
+2 Jack Ma
+2 Sam Walton | Walton
+2+ Ben Cohen / Ben and Jerry | Jerry Greenfield
+2+ Richard McDonald / Dick McDonald / McDonald brothers | Maurice McDonald / Mac McDonald
+2 Oprah Winfrey | Oprah
+2 Estée Lauder | Estee Lauder
+2 Ralph Lauren | Lauren
+2 Larry Ellison | Ellison
+2 Michael Dell | Dell
+2 Jack Dorsey | Dorsey
+2 Reed Hastings
+2 Melanie Perkins
+2 Ferdinand Porsche | Porsche
+2 Karl Benz | Benz
+2+ Charles Rolls / Rolls | Henry Royce / Royce
+2+ William Harley | Arthur Davidson
+2 Anita Roddick | Roddick
+2~ Ray Kroc | Kroc :: The McDonald brothers opened the first one, but Kroc founded the company that franchised it. We'll allow it.
+2 Howard Hughes
+2 Thomas Edison | Edison
+2 Kylie Jenner
+2 Rihanna
+3 Jensen Huang
+3 Sam Altman | Altman
+3 Mike Cannon-Brookes | Cannon-Brookes | Mike Cannon Brookes
+3 Scott Farquhar | Farquhar
+3 Gerry Harvey
+3 Frank Lowy | Lowy
+3 Daniel Ek
+3 Jan Koum
+3 Kevin Systrom | Systrom
+3 Evan Spiegel | Spiegel
+3+ Chad Hurley | Steve Chen | Jawed Karim
+3 Brian Chesky | Chesky
+3 Travis Kalanick | Kalanick
+3 Pierre Omidyar | Omidyar
+3 Bill Hewlett | William Hewlett | Hewlett
+3 David Packard | Packard
+3+ Gordon Moore | Robert Noyce
+3 George Eastman | Eastman
+3 King Camp Gillette | King Gillette | Gillette
+3 Dave Thomas | Wendy's founder
+3 Glen Bell
+3 Tom Monaghan
+3~ Howard Schultz | Schultz :: He bought Starbucks and built it into a giant, though three others opened the first shop. Close enough.
+3 Amancio Ortega | Ortega
+3+ Akio Morita / Morita | Masaru Ibuka
+3 Konosuke Matsushita | Matsushita
+3 Sara Blakely | Blakely
+3 Mary Kay Ash | Mary Kay
+3 Helena Rubinstein | Rubinstein
+3 Elizabeth Arden
+3+ Ruth Handler | Elliot Handler
+3 Vera Wang
+3 Calvin Klein
+3 Tommy Hilfiger | Hilfiger
+3 Giorgio Armani | Armani
+3 Gianni Versace | Versace
+3 Guccio Gucci | Gucci
+3 Louis Vuitton | Vuitton
+3 Thierry Hermès | Thierry Hermes
+3 Christian Dior | Dior
+3 Hans Wilsdorf
+3 Louis Chevrolet | Chevrolet
+3+ John Dodge / Dodge brothers | Horace Dodge
+3 Ransom Olds
+3 William Boeing | Boeing
+3+ Orville Wright / Wright brothers | Wilbur Wright
+3 Dietrich Mateschitz | Mateschitz
+3 Martha Stewart
+3 Jessica Alba
+3 Victoria Beckham
+3 Mary Quant
+3 Vivienne Westwood | Westwood
+3 Whitney Wolfe Herd
+3 Arianna Huffington | Huffington
+3 Marc Andreessen | Andreessen
+3 Jimmy Wales
+3 Craig Newmark
+3+ Jerry Yang | David Filo
+3 Paul Orfalea
+3 Ole Kirk Christiansen | Ole Kirk Kristiansen
+6 Kiichiro Toyoda | Sakichi Toyoda | Toyoda :: Toyota began as the Toyoda loom works; the car company's name was changed to Toyota partly because it looked luckier written in Japanese.
+x Tim Cook :: He runs Apple now, but he joined years after it was founded.
+x Satya Nadella :: Microsoft's boss since 2014, not one of its founders.
+x Sundar Pichai :: He leads Google today; the founders were two Stanford students.
+x Warren Buffett :: A famous investor who bought Berkshire Hathaway rather than starting it.

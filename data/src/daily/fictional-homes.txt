@@ -1,0 +1,121 @@
+id: fictional-homes
+text: Name a famous fictional home or address.
+category: culture
+flavor: Every story needs a door to knock on. Some doors open onto stairs that go down much further than they should.
+rules: Any house, flat, mansion, castle home or street address where characters live in a book, film, TV show or game.
+---
+1 221B Baker Street | 221b Baker St | 221 Baker Street | Baker Street | Sherlock's flat | Sherlock Holmes house
+1 4 Privet Drive | Privet Drive | Number 4 Privet Drive | Dursleys house | Dursleys' house
+1 742 Evergreen Terrace | Evergreen Terrace | The Simpsons house | Simpsons house
+1 Wayne Manor | Bruce Wayne's mansion | Waynes Manor | Batman's mansion
+1 Bag End | Bilbo's house | Hobbit hole | Bagend
+1 Green Gables | Anne of Green Gables house
+1 The Burrow | Weasleys house | Weasley house | Burrow
+1 Downton Abbey | Downton | Downtown Abbey
+1 Hogwarts | Hogwarts Castle | Hogworts
+1 Ramsay Street | Ramsey Street | Ramsay St | Neighbours street
+2 Wisteria Lane | Wysteria Lane | Desperate Housewives street
+2 Sesame Street | Sesame St | 123 Sesame Street
+2 Coronation Street | Corrie | Weatherfield
+2 Albert Square | Walford | EastEnders square
+2 Pemberley | Pemberly | Pemberley House | Mr Darcy's house
+2 Manderley | Manderly | Rebecca house
+2 Thornfield Hall | Thornfield | Jane Eyre house
+2 Wuthering Heights | Wuthering Hights
+2 Tara | Tara plantation | Gone with the Wind house
+2 Toad Hall | Toad Hal | Mr Toad's house
+2 Bates Motel | Bates house | Psycho house
+2 Overlook Hotel | The Overlook | Shining hotel
+2 Xanadu | Citizen Kane mansion
+2 Satis House | Miss Havisham's house
+2 Bleak House
+2 Howards End | Howard's End | Howards End house
+2 Brideshead | Brideshead Castle
+2 Baskerville Hall
+2 Addams Family mansion | 0001 Cemetery Lane | Addams mansion | Addams house
+2 1313 Mockingbird Lane | Munsters house | Mockingbird Lane
+2 12 Grimmauld Place | Grimmauld Place | Number 12 Grimmauld Place | Black family house
+2 Malfoy Manor
+2 Shell Cottage
+2 Godric's Hollow | Godrics Hollow | Potters' cottage
+2 Hagrid's Hut | Hagrids hut
+2 Spinner's End | Spinners End
+2 Hundred Acre Wood | 100 Acre Wood | Pooh Corner | Pooh's house
+2 Owl's house | The Wolery
+2~ Gotham City :: That is a whole city rather than a home, but a fair-enough place to live.
+2 Fortress of Solitude | Superman's fortress
+2 Stark Tower | Avengers Tower | Avengers Mansion | Stark Mansion
+2 Baxter Building | Fantastic Four building
+2 Xavier's School | Xavier Mansion | Xavier's mansion | Xaviers School for Gifted Youngsters
+2 177A Bleecker Street | Sanctum Sanctorum | Doctor Strange's house
+2 Bedrock | Flintstones house | Flintstone house
+2 Skypad Apartments | Jetsons apartment | Orbit City
+2 SpongeBob's pineapple | Pineapple under the sea | Pineapple house | 124 Conch Street
+2+ Squidward's house / Squidwards house | Patrick's rock / Patricks rock
+2 Pride Rock
+2 Carl's house | Up house | Balloon house | Carl Fredricksen's house
+2 Smurf Village | Mushroom house | Smurf house
+2 Gingerbread house | Hansel and Gretel house | Candy house
+2 Seven Dwarfs' cottage | Dwarfs cottage | Snow White cottage
+2 Rapunzel's tower | Rapunzels tower
+2 Beast's castle | Beasts castle
+2 Cinderella Castle | Cinderella's castle
+2 Castle Dracula | Dracula's castle | Draculas castle
+2 Monica's apartment | Friends apartment | Monicas apartment
+2 Seinfeld's apartment | 129 West 81st Street | Jerry's apartment
+2~ Graceland :: That one is real, Elvis's home. We will let it through for the fame of it.
+2 The Brady house | Brady Bunch house | 4222 Clinton Way
+2 Full House house | 1882 Gerrard Street | Tanner house
+2 Bel-Air mansion | Fresh Prince mansion | Banks mansion | 805 St Cloud Road | Bel Air mansion
+2 31 Spooner Street | Spooner Street | Griffin house | Family Guy house
+2 Summer Bay | Summer Bay House
+2 Kath and Kim house | Fountain Lakes | Kath Day-Knight's house
+2 Bluey's house | Heeler house | Heelers house | Bluey house
+2 Peppa Pig's house | Peppa's house | Peppa house
+2 Paddington's house | 32 Windsor Gardens | Windsor Gardens | Brown family house
+2 17 Cherry Tree Lane | Cherry Tree Lane | Mary Poppins house | Banks family house
+2 The Shire | Hobbiton
+2 Rivendell
+2 Professor Kirke's house | Kirke house | The wardrobe house
+2 Willy Wonka's factory | Chocolate factory
+2 Buckets' cottage | Bucket house | Charlie Bucket's house
+2 Matilda's house | Wormwood house | Miss Honey's cottage
+2 The Grand Budapest Hotel | Grand Budapest
+2 Fawlty Towers
+2 Hotel Transylvania
+2 Hill House | The Haunting of Hill House
+2 Elm Street | 1428 Elm Street
+2 Peach's Castle | Princess Peach's castle | Peaches castle
+2 Pallet Town | Ash's house
+2~ Dunder Mifflin :: That is the office, not a home, but they practically lived there.
+3 Gatsby's mansion | West Egg | East Egg
+3 Thrushcross Grange
+3 Netherfield | Longbourn | Rosings
+3 Mansfield Park
+3 Norland Park | Barton Cottage
+3 Gormenghast
+3 Blandings Castle | Blandings
+3 Totleigh Towers
+3 Northanger Abbey
+3 Lowood | Gateshead Hall
+3 Collinwood | Collinwood Mansion
+3 Gryffindor Tower
+3 Moominhouse | Moomin house | Moominvalley
+3 Rupert's house | Rupert Bear house
+3 Brambly Hedge | Store Stump
+3 Hill Top | Mr McGregor's garden
+3 House-for-One | Noddy's house | Noddys house
+3 Ivory Tower | Fantasia
+3 Rovers Return
+3 Emmerdale Farm
+3 Ambridge | Brookfield Farm
+3 Gilmore house | Lorelai's house
+3 Little House on the Prairie | Ingalls house
+3 Southfork Ranch | Southfork
+3 Ponderosa | Ponderosa Ranch
+3 Burns Manor | Mr Burns mansion
+3 Bluth model home
+6 Bly | Bly Manor :: The country house in Henry James's The Turn of the Screw (1898), where a young governess becomes sure the two children in her care are haunted.
+6 Castle of Otranto | Otranto :: Setting of Horace Walpole's 1764 novel The Castle of Otranto, often called the very first Gothic novel.
+x House | Home | Mansion | Castle | Street :: Which one? Give the name of a fictional home.
+x White House | Buckingham Palace | Kensington Palace | 10 Downing Street | The Lodge Canberra | Kirribilli House :: A real home, not a made-up one.

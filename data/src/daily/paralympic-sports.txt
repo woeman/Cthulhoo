@@ -1,0 +1,46 @@
+id: paralympic-sports
+text: Name a Paralympic sport.
+category: sport
+flavor: The deep has its own games, held far below where the light gives out. Every athlete down here is a champion.
+rules: Any sport or event that is, or has been, on the Summer or Winter Paralympic programme, by its Paralympic name or the plain sport.
+---
+1 Wheelchair basketball | Wheelchair Basketball | Wheelchair basket ball
+1 Wheelchair rugby | Murderball | Quad rugby | Wheelchair Rugby
+1 Wheelchair tennis | Wheelchair Tennis
+1 Para swimming | Swimming | Paralympic swimming | Para-swimming
+1 Para athletics | Athletics | Track and field | Paralympic athletics | Para-athletics
+1 Boccia | Bocce | Bochia | Botcha
+1 Goalball | Goal ball | Goal-ball
+1 Sitting volleyball | Sitting Volleyball | Seated volleyball
+1 Wheelchair racing | Wheelchair race | Racing chair
+2 Wheelchair fencing | Fencing
+2 Para cycling | Cycling | Para-cycling | Handcycling | Hand cycling | Tandem cycling
+2 Para rowing | Rowing | Adaptive rowing
+2 Para canoe | Canoeing | Kayaking | Va'a | Para-canoe
+2 Para archery | Archery
+2 Para table tennis | Table tennis | Ping pong
+2 Para powerlifting | Powerlifting | Weightlifting
+2 Para judo | Judo | Blind judo
+2 Para taekwondo | Taekwondo | Tae kwon do
+2 Para badminton | Badminton
+2 Para triathlon | Triathlon
+2 Shooting para sport | Shooting | Para shooting
+2 Para equestrian | Equestrian | Para dressage | Dressage
+2 Blind football | Football 5-a-side | 5-a-side football | Five-a-side football | Football five-a-side
+2 Para sailing | Sailing
+2 Para ice hockey | Sled hockey | Sledge hockey | Ice sledge hockey
+2 Wheelchair curling | Curling
+2 Para alpine skiing | Alpine skiing | Sit-skiing | Sit skiing | Para skiing
+2 Para Nordic skiing | Cross-country skiing | Para cross-country skiing
+2 Para biathlon | Biathlon
+2 Para snowboard | Snowboarding | Para snowboarding | Banked slalom | Snowboard cross
+2+ Downhill | Slalom | Giant slalom | Super-G
+2 Wheelchair marathon | Marathon
+3 Seated throws | Club throw | Throwing frame
+3 Lawn bowls | Bowls
+3 Snooker | Wheelchair snooker
+3 Football 7-a-side | 7-a-side football | Cerebral palsy football | CP football
+3 Ice sledge speed racing | Sledge racing
+3 Volleyball standing | Standing volleyball
+6 Dartchery :: A mix of darts and archery, with archers shooting at a giant dartboard. It was a Paralympic event from 1960 to 1980.
+x Basketball | Rugby | Tennis | Netball | Cricket | Soccer | Golf :: Name the Paralympic version, like wheelchair basketball.

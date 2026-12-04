@@ -1,0 +1,104 @@
+id: at-the-shopping-centre
+text: Name something you might see or find at a shopping centre or mall.
+category: misc
+flavor: Escalators that go down and never come back up. The food court here stays open all night.
+rules: Anything commonly found at a shopping centre or mall: shops, places, people, things and features.
+---
+1 Shops | Stores | Shop | Store | Shopps
+1 Escalator | Escalators | Moving stairs | Escelator | Escalater
+1 Food court | Foodcourt | Food hall | Food courts
+1 Car park | Carpark | Parking | Parking lot | Parking garage | Car spaces
+1 Toilets | Toilet | Bathroom | Restroom | Loos | Loo | Dunny | Washroom | Toilettes
+1 Supermarket | Woolworths | Woolies | Coles | Aldi | IGA | Grocery store | Supermarkets
+1 Lift | Lifts | Elevator | Elevators
+1 Shopping trolley | Trolley | Trolleys | Shopping cart | Cart | Trolly
+1 People | Shoppers | Crowds | Customers | Teenagers
+1 Cinema | Movies | Movie theatre | Movie theater | Hoyts | Event Cinemas | Village Cinemas | Reading Cinemas
+2 ATM | Cash machine | Bank | Banks | Hole in the wall | Cashpoint
+2 Clothes shop | Clothing store | Fashion store | Boutique | Kmart | Target | Big W | Myer | David Jones | Department store
+2 Café | Cafe | Coffee shop | Coffee | Starbucks | Gloria Jean's | Barista
+2 Fast food | McDonald's | Maccas | KFC | Hungry Jack's | Subway | Burger King | Nando's | Sushi train | Sushi
+2 Bench | Benches | Seats | Seating | Chairs
+2 Security guard | Security | Guard | Security guards | Mall cop
+2 Information desk | Information booth | Concierge | Customer service | Help desk | Info desk
+2 Map | Directory | Mall map | You are here | Store directory
+2 Fountain | Water feature | Wishing well
+2 Santa | Santa Claus | Santa photos | Father Christmas | Christmas tree | Christmas decorations
+2 Kids' play area | Play area | Playground | Kids area | Play centre | Soft play
+2 Rides | Kiddie rides | Coin-operated rides | Merry-go-round | Carousel | Train ride
+2 Sale signs | Sales | Sale | Discounts | Specials | Clearance
+2 Chemist | Pharmacy | Chemist Warehouse | Priceline | Pharmacist
+2 Phone shop | Telstra shop | Optus shop | Phone repairs | Phone case kiosk | Kiosk | Kiosks | Stalls | Carts
+2 Hairdresser | Barber | Hair salon | Nail salon | Nail bar | Beauty salon | Eyebrow bar
+2 Bakery | Bakers Delight | Donut King | Muffin Break | Krispy Kreme
+2 Shoe shop | Shoe store | Shoes | Athlete's Foot | Foot Locker | Platypus
+2 Toy shop | Toy store | Toys | EB Games | Game shop | Smiggle | Lego store
+2 Newsagent | Newsagency | Bookshop | Bookstore | Dymocks | QBD
+2 Electronics store | JB Hi-Fi | Harvey Norman | The Good Guys | Apple Store | Apple store
+2 Jewellery shop | Jewellery store | Jeweller | Michael Hill | Pandora | Prouds
+2 Ice cream shop | Gelato | Frozen yoghurt | Bubble tea | Boost Juice | Juice bar | Smoothies
+2 Gym | Fitness centre | Anytime Fitness | Jetts
+2 Post office | Australia Post | Post box
+2 Bins | Rubbish bins | Recycling bins | Bin
+2 Glass roof | Skylights | Dome | Atrium
+2 Pot plants | Plants | Trees | Indoor plants
+2 Music | Background music | Muzak
+2 Announcements | PA system | Loudspeaker | Lost child announcement
+2 Stairs | Staircase | Steps | Travelator | Moving walkway | Ramp
+2 Signs | Exit signs | Shop signs | Neon signs | Billboards | Ads | Advertisements | Posters
+2 Mannequins | Mannequin | Dummies | Shop dummy | Window display | Shop window | Shop windows
+2 Change rooms | Changing rooms | Fitting rooms | Dressing rooms
+2 Checkouts | Registers | Cash register | Tills | Self-serve checkout | Self checkout | Cashier | Checkout
+2 Shopping bags | Bags | Plastic bags | Paper bags | Reusable bags
+2 Prams | Strollers | Pushers | Mums with prams | Parents room | Parents' room | Baby change room
+2 Wheelchairs | Mobility scooters | Disabled parking | Accessible toilet
+2 Taxi rank | Bus stop | Bus interchange | Train station | Uber pick-up
+2 Charity collectors | Raffle tickets | Charity stall | Fundraisers
+2 Promoters | Free samples | Samples | Spruikers | Survey people | Clipboard people
+2 Cleaners | Cleaner | Cleaning cart | Wet floor sign
+2 Vending machine | Vending machines | Claw machine | Arcade | Timezone | Arcade games
+2 Medical centre | Doctor | Dentist | Optometrist | Specsavers | OPSM | Physio
+2 Florist | Flowers | Flower stall
+2 Butcher | Fruit shop | Greengrocer | Deli | Fish shop | Fishmonger
+2 Pet shop | Pet store | Puppies | Petbarn | Aquarium
+2 Discount shop | Two dollar shop | $2 shop | Dollar store | Reject Shop | The Reject Shop
+2 Teenagers hanging out | Mall rats | Hanging out | Loitering
+2 Lost property | Lost and found
+2 Trolley collector | Trolley boy | Trolley bay | Trolley return
+2 Doors | Automatic doors | Sliding doors | Revolving door
+2 Clock | Clocks
+2 Mobile phone charging station | Charging station | Phone charger
+2 Wi-Fi | Free Wi-Fi | Wifi
+3 Easter Bunny | Easter display
+3 Car wash | Hand car wash
+3 Key cutting | Shoe repair | Mister Minit | Watch repair | Engraving
+3 Tax agent | H&R Block | Accountant
+3 Travel agent | Flight Centre | Travel agency
+3 Library | Council library | Community centre
+3 Bowling alley | Ten-pin bowling | Bowling | Laser tag | Mini golf | Ice rink | Ice skating rink | Trampoline park
+3 Escape room
+3 Massage chairs | Massage chair | Massage kiosk | Foot massage
+3 Photo booth | Passport photos | Photo printing
+3 Lotto shop | Lottery kiosk | Lotto | Tatts
+3 Money exchange | Currency exchange | Travelex
+3 Lockers | Bag lockers
+3 Stage | Fashion parade | Live performance | Concert | Event stage | Pop-up stage | Kids show
+3 Busker | Buskers | Street performer
+3 Pop-up shop | Pop-up stall | Market stall | Farmers' market
+3 Christmas wrapping | Gift wrapping | Gift wrapping stall
+3 Seagulls | Pigeons | Birds | Sparrows | Ibis | Bin chicken
+3 Loading dock | Delivery trucks | Service corridor | Storeroom
+3 CCTV | Security cameras | Cameras
+3 Defibrillator | AED | First aid room | First aid
+3 Fire extinguisher | Fire exit | Sprinklers | Emergency exit
+3 Water fountain | Bubbler | Drinking fountain
+3 Car showroom | Tesla showroom | Car display | Car on display | Raffle car
+3 Department store perfume counter | Perfume counter | Makeup counter | Make-up counter
+3 Tattoo parlour | Piercing studio | Ear piercing
+3 Pawn shop | Cash Converters
+3 Op shop | Thrift store | Vinnies | Salvos
+3 Opening hours sign | Opening hours | Late-night shopping | Late night shopping
+4 Mall walker | Mall walkers | Mall walking
+4 Indoor rollercoaster | Theme park | Indoor theme park
+6 Indoor ski slope | Ski slope | Ski Dubai | Snow slope :: Ski Dubai sits inside the Mall of the Emirates, with real snow, a chairlift and even penguins, in the middle of the desert.
+x Beach | Ocean | Bush :: Some malls are near one, but you won't find it inside.

@@ -1,0 +1,75 @@
+id: things-from-plants
+text: Name something people get from plants.
+category: science
+flavor: Even down here, seagrass meadows sway in the shallows. Up top, plants give us almost everything.
+rules: Any food, drink, material or product that comes from a plant, such as fruit, cotton, wood or sugar.
+---
+1 Fruit | Fruits | Apples | Bananas | Oranges | Grapes | Froot
+1 Vegetables | Veggies | Veg | Carrots | Potatoes | Lettuce | Vegtables | Vegetebles
+1 Wood | Timber | Logs | Planks | Firewood
+1 Paper | Cardboard | Books | Newspaper | Tissues | Toilet paper
+1 Cotton | Cotton clothes | Cotton T-shirt | Coton
+1 Oxygen | Air | Fresh air | O2 | Oxigen
+1 Sugar | Sugar cane | Sugarcane | Sugar beet | Shugar
+1 Flowers | Flower | Roses | Bouquet
+1 Bread | Flour | Wheat | Grain | Cereal | Oats | Rice | Pasta
+1 Coffee | Coffee beans | Cofee
+2 Tea | Tea leaves | Herbal tea | Green tea
+2 Chocolate | Cocoa | Cacao | Cocoa beans
+2 Medicine | Medicines | Aspirin | Herbal medicine | Aloe vera | Aloe
+2 Rubber | Natural rubber | Latex | Tyres
+2 Furniture | Tables | Chairs | Wooden furniture
+2 Houses | Wooden houses | Timber frame | Building materials
+2 Nuts | Peanuts | Almonds | Walnuts | Cashews | Macadamias
+2 Seeds | Sunflower seeds | Pumpkin seeds | Chia seeds | Sesame seeds
+2 Herbs | Spices | Basil | Mint | Pepper | Cinnamon | Vanilla | Ginger
+2 Olive oil | Vegetable oil | Canola oil | Coconut oil | Palm oil | Oil
+2 Maple syrup | Syrup | Golden syrup | Molasses
+2 Juice | Orange juice | Apple juice | Fruit juice
+2 Jam | Marmalade | Fruit salad
+2 Linen | Flax | Hemp | Jute | Hessian | Rope
+2 Bamboo | Bamboo straws | Bamboo toothbrush
+2 Cork | Wine corks
+2 Perfume | Essential oils | Lavender oil | Eucalyptus oil | Tea tree oil
+2 Shade | Shelter | Shade from trees
+2 Food for animals | Hay | Straw | Grass | Animal feed
+2 Peanut butter | Nutella | Tahini
+2 Tofu | Soy | Soy milk | Soybeans | Edamame
+2 Almond milk | Oat milk | Coconut milk | Rice milk
+2 Popcorn | Corn | Corn chips | Cornflakes
+2 Chips | Hot chips | Potato chips | Crisps
+2 Tomato sauce | Ketchup | Salsa | Pasta sauce
+2 Pencils | Pencil | Chopsticks | Toothpicks | Matches
+2 Baskets | Wicker | Rattan | Cane furniture
+2 Dyes | Indigo | Henna | Natural dyes
+2 Biofuel | Ethanol | Biodiesel | Charcoal
+2 Gum | Chewing gum | Chicle
+2 Coconut | Coconuts | Coconut water | Coir
+2~ Mushrooms | Fungi :: Fungi are not really plants, they are their own kingdom. Close enough here.
+2 Pine cones | Pinecones | Gumnuts | Acorns
+2 Christmas tree | Christmas trees | Wreath
+2 Vinegar | Wine vinegar | Apple cider vinegar
+2 Seaweed | Nori | Kelp
+2 Fibre | Fiber | Dietary fibre
+2 Vitamins | Vitamin C | Nutrients
+2 Rayon | Viscose | Bamboo fabric
+3 Quinine
+3 Digitalis | Foxglove
+3 Cellulose
+3 Resin | Amber | Pine resin | Turpentine
+3 Tannin | Tannins
+3 Agave | Agave syrup
+3 Kapok
+3 Sisal
+3 Carnauba wax | Car wax
+3 Papyrus
+3 Raffia
+3 Cocoa butter | Shea butter
+3 Gum arabic
+3 Frankincense | Myrrh
+3 Saffron
+3 Tapioca | Cassava
+3 Sago
+6 Cork oak :: Its bark is stripped by hand every nine years or so without killing the tree, and grows back to be harvested again.
+x Milk | Eggs | Wool | Leather | Meat | Silk | Pearls :: That comes from animals, not plants.
+x Metal | Glass | Salt :: That doesn't come from plants.
