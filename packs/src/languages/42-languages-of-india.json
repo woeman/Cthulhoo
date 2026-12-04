@@ -9,7 +9,10 @@
    "answer": "Hindi",
    "aliases": [
     "Hindhi",
-    "Khari Boli"
+    "Khari Boli",
+    "Hindavi",
+    "Standard Hindi",
+    "Modern Standard Hindi"
    ],
    "tier": 1
   },
@@ -24,7 +27,10 @@
    "answer": "Bengali",
    "aliases": [
     "Bangla",
-    "Bengoli"
+    "Bengoli",
+    "Bangala",
+    "Bangali",
+    "Bengalee"
    ],
    "tier": 1
   },
@@ -32,7 +38,8 @@
    "answer": "Tamil",
    "aliases": [
     "Thamizh",
-    "Tamizh"
+    "Tamizh",
+    "Thamil"
    ],
    "tier": 1
   },
@@ -42,7 +49,8 @@
     "Oordoo",
     "Dakhini",
     "Deccani",
-    "Hyderabadi Urdu"
+    "Hyderabadi Urdu",
+    "Rekhta"
    ],
    "tier": 1
   },
@@ -58,7 +66,9 @@
    "answer": "Telugu",
    "aliases": [
     "Telegu",
-    "Telgu"
+    "Telgu",
+    "Telungu",
+    "Tenugu"
    ],
    "tier": 2
   },
@@ -73,7 +83,9 @@
    "answer": "Gujarati",
    "aliases": [
     "Gujrati",
-    "Gujerati"
+    "Gujerati",
+    "Gujarathi",
+    "Gujerathi"
    ],
    "tier": 2
   },
@@ -83,7 +95,8 @@
     "Kanada",
     "Kannad",
     "Canarese",
-    "Kanarese"
+    "Kanarese",
+    "Kannadiga"
    ],
    "tier": 2
   },
@@ -91,7 +104,9 @@
    "answer": "Malayalam",
    "aliases": [
     "Malyalam",
-    "Malayalum"
+    "Malayalum",
+    "Malayali",
+    "Malayalee"
    ],
    "tier": 2
   },
@@ -99,7 +114,8 @@
    "answer": "Sanskrit",
    "aliases": [
     "Samskrit",
-    "Samskritam"
+    "Samskritam",
+    "Classical Sanskrit"
    ],
    "tier": 2
   },
@@ -107,18 +123,26 @@
    "answer": "Odia",
    "aliases": [
     "Oriya",
-    "Odiya"
+    "Odiya",
+    "Utkali"
    ],
    "tier": 2
   },
   {
    "answer": "Assamese",
+   "aliases": [
+    "Asamiya",
+    "Axomiya",
+    "Ahomiya"
+   ],
    "tier": 2
   },
   {
    "answer": "Kashmiri",
    "aliases": [
-    "Koshur"
+    "Koshur",
+    "Kashur",
+    "Kasheer"
    ],
    "tier": 2
   },
@@ -133,7 +157,8 @@
    "answer": "Nepali",
    "aliases": [
     "Gorkhali",
-    "Khaskura"
+    "Khaskura",
+    "Nepalese"
    ],
    "tier": 2
   },
@@ -157,7 +182,8 @@
   {
    "answer": "Bodo",
    "aliases": [
-    "Boro"
+    "Boro",
+    "Mech"
    ],
    "tier": 3
   },
@@ -189,7 +215,11 @@
     "Dhundhari",
     "Shekhawati",
     "Harauti",
-    "Wagdi"
+    "Wagdi",
+    "Bagri",
+    "Mewati",
+    "Godwari",
+    "Dhatki"
    ],
    "tier": 3
   },
@@ -201,7 +231,8 @@
    "answer": "Kodava",
    "aliases": [
     "Coorgi",
-    "Kodava takk"
+    "Kodava takk",
+    "Kodagu"
    ],
    "tier": 3
   },
@@ -219,6 +250,9 @@
   },
   {
    "answer": "Magahi",
+   "aliases": [
+    "Magadhi"
+   ],
    "tier": 3
   },
   {
@@ -227,6 +261,10 @@
   },
   {
    "answer": "Haryanvi",
+   "aliases": [
+    "Bangru",
+    "Ahirwati"
+   ],
    "tier": 3
   },
   {
@@ -235,6 +273,10 @@
   },
   {
    "answer": "Gondi",
+   "aliases": [
+    "Gond",
+    "Koitur"
+   ],
    "tier": 3
   },
   {
@@ -248,7 +290,8 @@
   {
    "answer": "Mizo",
    "aliases": [
-    "Lushai"
+    "Lushai",
+    "Duhlian"
    ],
    "tier": 3
   },
@@ -281,14 +324,16 @@
   {
    "answer": "Kokborok",
    "aliases": [
-    "Tripuri"
+    "Tripuri",
+    "Kakborak"
    ],
    "tier": 3
   },
   {
    "answer": "Bhili",
    "aliases": [
-    "Bhil"
+    "Bhil",
+    "Bhilodi"
    ],
    "tier": 3
   },
@@ -298,6 +343,9 @@
   },
   {
    "answer": "Mundari",
+   "aliases": [
+    "Munda"
+   ],
    "tier": 3
   },
   {
@@ -333,6 +381,11 @@
   },
   {
    "answer": "Hindustani",
+   "aliases": [
+    "Bambaiya",
+    "Bambaiya Hindi",
+    "Bombay Hindi"
+   ],
    "tier": 4
   },
   {
@@ -397,12 +450,20 @@
   },
   {
    "answer": "Indian Sign Language",
+   "aliases": [
+    "ISL",
+    "Indo-Pakistani Sign Language",
+    "IPSL"
+   ],
    "tier": 4
   },
   {
    "answer": "Great Andamanese",
    "aliases": [
-    "Jeru"
+    "Jeru",
+    "Aka-Bo",
+    "Bo",
+    "Aka-Jeru"
    ],
    "tier": 6,
    "lore": "Once the tongues of the Great Andamanese people, they now have only a handful of speakers. One language, Bo, died with its last speaker in 2010."
@@ -427,7 +488,9 @@
    "aliases": [
     "Banjari",
     "Lambani",
-    "Gor Boli"
+    "Gor Boli",
+    "Gormati",
+    "Banjara"
    ]
   },
   {
@@ -498,7 +561,10 @@
   },
   {
    "answer": "Sylheti",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Siloti"
+   ]
   },
   {
    "answer": "Chakma",
@@ -700,7 +766,12 @@
   },
   {
    "answer": "Kurumba",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Jenu Kurumba",
+    "Betta Kurumba",
+    "Alu Kurumba"
+   ]
   },
   {
    "answer": "Kota",
@@ -726,7 +797,10 @@
   },
   {
    "answer": "Nicobarese",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Car Nicobarese"
+   ]
   },
   {
    "answer": "Shompen",
@@ -879,6 +953,500 @@
      "line": "Prayed in by the Saint Thomas Christians of Kerala. The deep allows it."
     }
    ]
+  },
+  {
+   "answer": "Gojri",
+   "tier": 3
+  },
+  {
+   "answer": "Mandeali",
+   "tier": 3
+  },
+  {
+   "answer": "Chambeali",
+   "tier": 3
+  },
+  {
+   "answer": "Kullui",
+   "tier": 3,
+   "aliases": [
+    "Kulluvi"
+   ]
+  },
+  {
+   "answer": "Sirmauri",
+   "tier": 3
+  },
+  {
+   "answer": "Mahasu Pahari",
+   "tier": 3,
+   "aliases": [
+    "Mahasui"
+   ]
+  },
+  {
+   "answer": "Jaunsari",
+   "tier": 3
+  },
+  {
+   "answer": "Bhadarwahi",
+   "tier": 3
+  },
+  {
+   "answer": "Kishtwari",
+   "tier": 3
+  },
+  {
+   "answer": "Poguli",
+   "tier": 3
+  },
+  {
+   "answer": "Rajbanshi",
+   "tier": 3,
+   "aliases": [
+    "Rangpuri",
+    "Kamtapuri"
+   ]
+  },
+  {
+   "answer": "Goalpariya",
+   "tier": 3
+  },
+  {
+   "answer": "Tharu",
+   "tier": 3
+  },
+  {
+   "answer": "Buksa",
+   "tier": 3
+  },
+  {
+   "answer": "Surti",
+   "tier": 3
+  },
+  {
+   "answer": "Kathiyawadi",
+   "tier": 3
+  },
+  {
+   "answer": "Parsi Gujarati",
+   "tier": 3
+  },
+  {
+   "answer": "Vasavi",
+   "tier": 3
+  },
+  {
+   "answer": "Dhodia",
+   "tier": 3
+  },
+  {
+   "answer": "Chodri",
+   "tier": 3
+  },
+  {
+   "answer": "Gamit",
+   "tier": 3
+  },
+  {
+   "answer": "Kukna",
+   "tier": 3
+  },
+  {
+   "answer": "Varli",
+   "tier": 3,
+   "aliases": [
+    "Warli"
+   ]
+  },
+  {
+   "answer": "Dangi",
+   "tier": 3
+  },
+  {
+   "answer": "Pardhi",
+   "tier": 3
+  },
+  {
+   "answer": "Vaghri",
+   "tier": 3
+  },
+  {
+   "answer": "Bazigar",
+   "tier": 3
+  },
+  {
+   "answer": "Kanjari",
+   "tier": 3
+  },
+  {
+   "answer": "Doabi",
+   "tier": 3
+  },
+  {
+   "answer": "Majhi",
+   "tier": 3
+  },
+  {
+   "answer": "Puadhi",
+   "tier": 3
+  },
+  {
+   "answer": "Chang",
+   "tier": 3
+  },
+  {
+   "answer": "Phom",
+   "tier": 3
+  },
+  {
+   "answer": "Yimkhiungrü",
+   "tier": 3,
+   "aliases": [
+    "Yimchungru"
+   ]
+  },
+  {
+   "answer": "Sangtam",
+   "tier": 3
+  },
+  {
+   "answer": "Pochury",
+   "tier": 3
+  },
+  {
+   "answer": "Chakhesang",
+   "tier": 3
+  },
+  {
+   "answer": "Khiamniungan",
+   "tier": 3
+  },
+  {
+   "answer": "Zeme",
+   "tier": 3
+  },
+  {
+   "answer": "Liangmai",
+   "tier": 3
+  },
+  {
+   "answer": "Rongmei",
+   "tier": 3
+  },
+  {
+   "answer": "Mao",
+   "tier": 3
+  },
+  {
+   "answer": "Poumai",
+   "tier": 3
+  },
+  {
+   "answer": "Moyon",
+   "tier": 3
+  },
+  {
+   "answer": "Kom",
+   "tier": 3
+  },
+  {
+   "answer": "Gangte",
+   "tier": 3
+  },
+  {
+   "answer": "Vaiphei",
+   "tier": 3
+  },
+  {
+   "answer": "Simte",
+   "tier": 3
+  },
+  {
+   "answer": "Tagin",
+   "tier": 3
+  },
+  {
+   "answer": "Idu Mishmi",
+   "tier": 3,
+   "aliases": [
+    "Idu"
+   ]
+  },
+  {
+   "answer": "Digaru",
+   "tier": 3,
+   "aliases": [
+    "Taraon"
+   ]
+  },
+  {
+   "answer": "Miji",
+   "tier": 3
+  },
+  {
+   "answer": "Sherdukpen",
+   "tier": 3
+  },
+  {
+   "answer": "Aka",
+   "tier": 3,
+   "aliases": [
+    "Hruso"
+   ]
+  },
+  {
+   "answer": "Puroik",
+   "tier": 3,
+   "aliases": [
+    "Sulung"
+   ]
+  },
+  {
+   "answer": "Khamti",
+   "tier": 3,
+   "aliases": [
+    "Tai Khamti"
+   ]
+  },
+  {
+   "answer": "Singpho",
+   "tier": 3
+  },
+  {
+   "answer": "Tutsa",
+   "tier": 3
+  },
+  {
+   "answer": "Tai Phake",
+   "tier": 3
+  },
+  {
+   "answer": "Aiton",
+   "tier": 3
+  },
+  {
+   "answer": "Ahom",
+   "tier": 3,
+   "aliases": [
+    "Tai Ahom"
+   ]
+  },
+  {
+   "answer": "Toto",
+   "tier": 3
+  },
+  {
+   "answer": "Dhimal",
+   "tier": 3
+  },
+  {
+   "answer": "Rai",
+   "tier": 3
+  },
+  {
+   "answer": "Sunwar",
+   "tier": 3
+  },
+  {
+   "answer": "Byangsi",
+   "tier": 3
+  },
+  {
+   "answer": "Darma",
+   "tier": 3
+  },
+  {
+   "answer": "Rongpo",
+   "tier": 3
+  },
+  {
+   "answer": "Raji",
+   "tier": 3
+  },
+  {
+   "answer": "Jad",
+   "tier": 3
+  },
+  {
+   "answer": "Spiti Bhoti",
+   "tier": 3
+  },
+  {
+   "answer": "Birhor",
+   "tier": 3
+  },
+  {
+   "answer": "Asuri",
+   "tier": 3
+  },
+  {
+   "answer": "Korwa",
+   "tier": 3
+  },
+  {
+   "answer": "Turi",
+   "tier": 3
+  },
+  {
+   "answer": "Bonda",
+   "tier": 3,
+   "aliases": [
+    "Remo"
+   ]
+  },
+  {
+   "answer": "Gutob",
+   "tier": 3
+  },
+  {
+   "answer": "Didayi",
+   "tier": 3,
+   "aliases": [
+    "Gta"
+   ]
+  },
+  {
+   "answer": "Pengo",
+   "tier": 3
+  },
+  {
+   "answer": "Konda-Dora",
+   "tier": 3
+  },
+  {
+   "answer": "Naiki",
+   "tier": 3
+  },
+  {
+   "answer": "Ollari",
+   "tier": 3
+  },
+  {
+   "answer": "Duruwa",
+   "tier": 3
+  },
+  {
+   "answer": "Muria",
+   "tier": 3
+  },
+  {
+   "answer": "Madia",
+   "tier": 3
+  },
+  {
+   "answer": "Yerukala",
+   "tier": 3
+  },
+  {
+   "answer": "Kadar",
+   "tier": 3
+  },
+  {
+   "answer": "Muthuvan",
+   "tier": 3
+  },
+  {
+   "answer": "Kanikkaran",
+   "tier": 3
+  },
+  {
+   "answer": "Allar",
+   "tier": 3
+  },
+  {
+   "answer": "War",
+   "tier": 3,
+   "aliases": [
+    "War-Jaintia"
+   ]
+  },
+  {
+   "answer": "Tanglish",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A mix of English and a local tongue, heard in every city. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kanglish",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A mix of English and a local tongue, heard in every city. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hakka",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Spoken by Kolkata's old Chinese community, the families behind the city's Chinatown. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Dzongkha",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Bhutan's national tongue, also heard in Indian hill towns near the border. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Romani",
+   "aliases": [
+    "Romany"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Its roots are in India, though its speakers travelled west a thousand years ago. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Saraiki",
+   "aliases": [
+    "Multani"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Mostly heard across the border in Pakistan, but some families in India still speak it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Harappan",
+   "aliases": [
+    "Harappan language",
+    "Indus Valley language"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Nobody can yet read the Indus script, so its tongue has no proper name. The deep allows it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Koro",
+   "tier": 6,
+   "lore": "Linguists only found it in 2010, hidden in a few Arunachal villages. About 800 people speak it, and the outside world had never noticed."
+  },
+  {
+   "answer": "Korlai Creole",
+   "aliases": [
+    "Korlai Portuguese",
+    "Korlai"
+   ],
+   "tier": 6,
+   "lore": "A Portuguese creole kept alive since the 1500s in one fishing village south of Mumbai. Fewer than a thousand people still speak it."
   }
  ],
  "traps": [
@@ -887,9 +1455,31 @@
    "aliases": [
     "Indian language",
     "Dravidian",
-    "Indo-Aryan"
+    "Indo-Aryan",
+    "Austroasiatic",
+    "Tibeto-Burman",
+    "Sino-Tibetan",
+    "Indo-European",
+    "Indo-Iranian",
+    "Bhasha",
+    "Mother tongue",
+    "Tribal language",
+    "Regional language",
+    "Official language",
+    "Vernacular"
    ],
    "reason": "Which language? The deep wants a name."
+  },
+  {
+   "answer": "Devanagari",
+   "aliases": [
+    "Gurmukhi",
+    "Brahmi",
+    "Kharosthi",
+    "Nastaliq",
+    "Grantha"
+   ],
+   "reason": "A script for writing, not a language."
   }
  ],
  "section": "World languages"

@@ -14,7 +14,10 @@
     "Agent 007",
     "Bond James Bond",
     "Jame Bond",
-    "Commander Bond"
+    "Commander Bond",
+    "Bond 007",
+    "Agent James Bond",
+    "007 James Bond"
    ],
    "tier": 1
   },
@@ -32,7 +35,8 @@
    "aliases": [
     "Bourne",
     "David Webb",
-    "The Bourne Identity"
+    "The Bourne Identity",
+    "Bourne CIA"
    ],
    "tier": 1
   },
@@ -49,7 +53,9 @@
   {
    "answer": "Ethan Hunt",
    "aliases": [
-    "Mission Impossible"
+    "Mission Impossible",
+    "IMF agent",
+    "Impossible Missions Force"
    ],
    "tier": 1
   },
@@ -1969,6 +1975,589 @@
      "line": "Leaker or publisher more than spy, though the courts used the spying laws. The deep lets it pass."
     }
    ]
+  },
+  {
+   "answer": "Kitty Harris",
+   "tier": 3
+  },
+  {
+   "answer": "George Koval",
+   "tier": 3
+  },
+  {
+   "answer": "Sylvia Rafael",
+   "tier": 3
+  },
+  {
+   "answer": "Sidney Cotton",
+   "tier": 3
+  },
+  {
+   "answer": "Charles Spry",
+   "tier": 3,
+   "aliases": [
+    "Sir Charles Spry"
+   ]
+  },
+  {
+   "answer": "Witness K",
+   "tier": 3
+  },
+  {
+   "answer": "Yvonne Cormeau",
+   "tier": 3
+  },
+  {
+   "answer": "Cecily Lefort",
+   "tier": 3
+  },
+  {
+   "answer": "Diana Rowden",
+   "tier": 3
+  },
+  {
+   "answer": "Madeleine Damerment",
+   "tier": 3
+  },
+  {
+   "answer": "Sonia Butt",
+   "tier": 3
+  },
+  {
+   "answer": "Phyllis Latour",
+   "tier": 3
+  },
+  {
+   "answer": "Jan Karski",
+   "tier": 3
+  },
+  {
+   "answer": "Witold Pilecki",
+   "tier": 3,
+   "aliases": [
+    "Pilecki"
+   ]
+  },
+  {
+   "answer": "Hans Oster",
+   "tier": 3
+  },
+  {
+   "answer": "Fritz Kolbe",
+   "tier": 3,
+   "aliases": [
+    "George Wood"
+   ]
+  },
+  {
+   "answer": "Josef Jakobs",
+   "tier": 3
+  },
+  {
+   "answer": "Velvalee Dickinson",
+   "tier": 3,
+   "aliases": [
+    "Doll Woman"
+   ]
+  },
+  {
+   "answer": "Anatoliy Golitsyn",
+   "tier": 3,
+   "aliases": [
+    "Golitsyn"
+   ]
+  },
+  {
+   "answer": "Yuri Nosenko",
+   "tier": 3,
+   "aliases": [
+    "Nosenko"
+   ]
+  },
+  {
+   "answer": "Igor Gouzenko",
+   "tier": 3,
+   "aliases": [
+    "Gouzenko"
+   ]
+  },
+  {
+   "answer": "Pyotr Popov",
+   "tier": 3
+  },
+  {
+   "answer": "Robert Lipka",
+   "tier": 3
+  },
+  {
+   "answer": "Clayton Lonetree",
+   "tier": 3
+  },
+  {
+   "answer": "Christopher Steele",
+   "tier": 3
+  },
+  {
+   "answer": "Rainer Rupp",
+   "tier": 3,
+   "aliases": [
+    "Topaz"
+   ]
+  },
+  {
+   "answer": "Gabriele Gast",
+   "tier": 3
+  },
+  {
+   "answer": "Valerie Plame",
+   "tier": 3,
+   "aliases": [
+    "Plame"
+   ]
+  },
+  {
+   "answer": "Jeffrey Delisle",
+   "tier": 3
+  },
+  {
+   "answer": "Christine Fang",
+   "tier": 3,
+   "aliases": [
+    "Fang Fang"
+   ]
+  },
+  {
+   "answer": "Robert Cecil",
+   "tier": 3
+  },
+  {
+   "answer": "John Thurloe",
+   "tier": 3,
+   "aliases": [
+    "Thurloe"
+   ]
+  },
+  {
+   "answer": "Sarah Emma Edmonds",
+   "tier": 3,
+   "aliases": [
+    "Emma Edmonds"
+   ]
+  },
+  {
+   "answer": "Control",
+   "tier": 3
+  },
+  {
+   "answer": "Sun Tzu",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "He wrote the first great chapter on spies, if not a spy himself. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Robert Baden-Powell",
+   "aliases": [
+    "Baden-Powell"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The Scout founder sketched enemy forts as butterfly wings. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Noël Coward",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The playwright ran errands for British intelligence in the war. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Ernest Hemingway",
+   "aliases": [
+    "Hemingway"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The KGB signed him up as Argo, though he gave them nothing. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Sherlock Holmes",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A detective, but in His Last Bow he goes undercover against German spies. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mycroft Holmes",
+   "aliases": [
+    "Mycroft"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "He practically is the British government, secrets and all. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Nomi",
+   "tier": 3
+  },
+  {
+   "answer": "Paloma",
+   "tier": 3
+  },
+  {
+   "answer": "René Mathis",
+   "tier": 3,
+   "aliases": [
+    "Mathis"
+   ]
+  },
+  {
+   "answer": "Bill Tanner",
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Conklin",
+   "tier": 3,
+   "aliases": [
+    "Conklin"
+   ]
+  },
+  {
+   "answer": "Rollin Hand",
+   "tier": 3
+  },
+  {
+   "answer": "Cinnamon Carter",
+   "tier": 3
+  },
+  {
+   "answer": "Barney Collier",
+   "tier": 3
+  },
+  {
+   "answer": "Jerry Westerby",
+   "tier": 3
+  },
+  {
+   "answer": "Ricki Tarr",
+   "tier": 3
+  },
+  {
+   "answer": "Toby Esterhase",
+   "tier": 3
+  },
+  {
+   "answer": "Percy Alleline",
+   "tier": 3
+  },
+  {
+   "answer": "Magnus Pym",
+   "tier": 3
+  },
+  {
+   "answer": "Diana Taverner",
+   "tier": 3
+  },
+  {
+   "answer": "Roddy Ho",
+   "tier": 3
+  },
+  {
+   "answer": "Catherine Standish",
+   "tier": 3
+  },
+  {
+   "answer": "Shirley Dander",
+   "tier": 3
+  },
+  {
+   "answer": "Louisa Guy",
+   "tier": 3
+  },
+  {
+   "answer": "Min Harper",
+   "tier": 3
+  },
+  {
+   "answer": "Lucas North",
+   "tier": 3
+  },
+  {
+   "answer": "Zoe Reynolds",
+   "tier": 3
+  },
+  {
+   "answer": "Chloe O'Brian",
+   "tier": 3
+  },
+  {
+   "answer": "Tony Almeida",
+   "tier": 3
+  },
+  {
+   "answer": "Michael Vaughn",
+   "tier": 3
+  },
+  {
+   "answer": "Marcus Dixon",
+   "tier": 3
+  },
+  {
+   "answer": "Arvin Sloane",
+   "tier": 3
+  },
+  {
+   "answer": "Carolyn Martens",
+   "tier": 3
+  },
+  {
+   "answer": "Konstantin",
+   "tier": 3
+  },
+  {
+   "answer": "Jonathan Pine",
+   "tier": 3
+  },
+  {
+   "answer": "Angela Burr",
+   "tier": 3
+  },
+  {
+   "answer": "Malotru",
+   "tier": 3
+  },
+  {
+   "answer": "John Clark",
+   "tier": 3
+  },
+  {
+   "answer": "Owen Hendricks",
+   "tier": 3
+  },
+  {
+   "answer": "Mason Kane",
+   "tier": 3
+  },
+  {
+   "answer": "Nadia Sinh",
+   "tier": 3
+  },
+  {
+   "answer": "Helen Webb",
+   "tier": 3
+  },
+  {
+   "answer": "Cyril Figgis",
+   "tier": 3
+  },
+  {
+   "answer": "Pam Poovey",
+   "tier": 3
+  },
+  {
+   "answer": "Cheryl Tunt",
+   "tier": 3
+  },
+  {
+   "answer": "Ray Gillette",
+   "tier": 3
+  },
+  {
+   "answer": "Malory Archer",
+   "tier": 3
+  },
+  {
+   "answer": "Hymie",
+   "tier": 3
+  },
+  {
+   "answer": "Siegfried",
+   "tier": 3
+  },
+  {
+   "answer": "Alexander Waverly",
+   "tier": 3
+  },
+  {
+   "answer": "Tara King",
+   "tier": 3
+  },
+  {
+   "answer": "Cathy Gale",
+   "tier": 3
+  },
+  {
+   "answer": "Purdey",
+   "tier": 3
+  },
+  {
+   "answer": "Neil Burnside",
+   "tier": 3
+  },
+  {
+   "answer": "Nathan Muir",
+   "tier": 3
+  },
+  {
+   "answer": "Tom Bishop",
+   "tier": 3
+  },
+  {
+   "answer": "Roxy",
+   "tier": 3
+  },
+  {
+   "answer": "Lorraine Broughton",
+   "tier": 3
+  },
+  {
+   "answer": "Dominika Egorova",
+   "tier": 3
+  },
+  {
+   "answer": "Susan Cooper",
+   "tier": 3
+  },
+  {
+   "answer": "Rick Ford",
+   "tier": 3
+  },
+  {
+   "answer": "EVA",
+   "tier": 3
+  },
+  {
+   "answer": "Ada Wong",
+   "tier": 3
+  },
+  {
+   "answer": "Totally Spies",
+   "tier": 3
+  },
+  {
+   "answer": "Walter Beckett",
+   "tier": 3
+  },
+  {
+   "answer": "Agent Oso",
+   "tier": 3
+  },
+  {
+   "answer": "Spy Fox",
+   "tier": 3
+  },
+  {
+   "answer": "Lucy Wilde",
+   "tier": 3
+  },
+  {
+   "answer": "Yor Forger",
+   "tier": 3
+  },
+  {
+   "answer": "Sean Connery",
+   "tier": 3,
+   "aliases": [
+    "Connery"
+   ],
+   "lenient": [
+    {
+     "line": "The actor, not the spy, but he played one well. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Roger Moore",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The actor, not the spy, but he played one well. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Daniel Craig",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The actor, not the spy, but he played one well. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Pierce Brosnan",
+   "tier": 3,
+   "aliases": [
+    "Brosnan"
+   ],
+   "lenient": [
+    {
+     "line": "The actor, not the spy, but he played one well. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Timothy Dalton",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The actor, not the spy, but he played one well. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "George Lazenby",
+   "tier": 3,
+   "aliases": [
+    "Lazenby"
+   ],
+   "lenient": [
+    {
+     "line": "The actor, not the spy, but he played one well. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Matt Damon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The actor, not the spy, but he played one well. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Tom Cruise",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The actor, not the spy, but he played one well. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Alec Guinness",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The actor, not the spy, but he played one well. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1990,9 +2579,39 @@
     "KGB",
     "ASIO",
     "ASIS",
-    "FBI"
+    "FBI",
+    "SIS",
+    "GCHQ",
+    "NSA",
+    "Mossad",
+    "Stasi",
+    "SVR",
+    "FSB",
+    "GRU",
+    "SMERSH",
+    "SPECTRE",
+    "KAOS",
+    "Five Eyes",
+    "OSS",
+    "SOE",
+    "Cheka",
+    "NKVD",
+    "Spook",
+    "Spooks",
+    "Secret service",
+    "Intelligence agency"
    ],
    "reason": "An agency or a kind of spy. Which one?"
+  },
+  {
+   "answer": "Hercule Poirot",
+   "aliases": [
+    "Poirot",
+    "Miss Marple",
+    "Inspector Clouseau",
+    "Clouseau"
+   ],
+   "reason": "A detective, not a spy."
   }
  ],
  "section": "World"

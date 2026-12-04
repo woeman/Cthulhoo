@@ -6,20 +6,20 @@ Rules: Any word or phrase from golf: scores, shots, gear, the ground it is playe
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (281 answers)
+## Accepted now (317 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
-- Birdie — Birdy
-- Eagle
-- Bogey — Bogie
-- Par — Pars | Level par
-- Hole in one — Ace | Holed in one
-- Fore
+- Birdie — Birdy | Birdied
+- Eagle — Eagled
+- Bogey — Bogie | Bogeyed | Bogeys
+- Par — Pars | Level par | Parred
+- Hole in one — Ace | Holed in one | HIO
+- Fore — Fore left | Fore right
 - Putt — Putting | Putter | Putted
-- Tee — Tee off | Tee shot | Tees | Tee peg | Teeing off
+- Tee — Tee off | Tee shot | Tees | Tee peg | Teeing off | Tee up | Teed off | Golf tee
 
 ### Tier 2: common (43)
 
@@ -30,14 +30,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Green — Putting green
 - Fairway
 - Rough
-- Bunker — Sand trap | Trap | Pot bunker | Greenside bunker | Fairway bunker | Sand bunker
+- Bunker — Sand trap | Trap | Pot bunker | Greenside bunker | Fairway bunker | Sand bunker | Sand pit
 - Water hazard — Hazard | Penalty area | Lateral hazard | Red stakes | Yellow stakes
-- Out of bounds — OB
+- Out of bounds — OB | OOB
 - Fringe — Apron | Frog hair | Collar
 - Driving range — Range | Practice range
 - Clubhouse — 19th hole | Nineteenth hole
 - Caddie — Caddy | Looper
-- Handicap — Handicapper | Handicap index
+- Handicap — Handicapper | Handicap index | HCP
 - Mulligan
 - Gimme — Gimmie
 - Divot — Divot tool | Pitch repairer
@@ -53,9 +53,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hybrid — Rescue
 - Slice — Banana ball | Slicer
 - Hook — Duck hook | Snap hook
-- Draw
-- Fade
-- Shank — Shanks | Shanked | Hosel rocket
+- Draw — Baby draw
+- Fade — Power fade | Cut shot
+- Shank — Shanks | Shanked | Hosel rocket | Socket | Socketed
 - Duff
 - Fat
 - Thin
@@ -67,12 +67,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Follow-through
 - Swing
 
-### Tier 3: known to fans (224)
+### Tier 3: known to fans (260)
 
 - Grip — Interlocking grip | Overlapping grip
 - Stance
 - Dogleg — Dogleg left | Dogleg right
-- Links
+- Links — Links course | Links golf
 - Flag — Flagstick | Pin
 - Cup — Hole
 - Break — Borrow | Read
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sandbagger
 - Stroke play
 - Match play
-- Stableford
+- Stableford — Stableford points
 - Scramble
 - Ambrose
 - Best ball
@@ -93,7 +93,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Claret Jug
 - Ryder Cup
 - Majors — Major
-- The Masters
+- The Masters — US Masters | Masters Tournament | Augusta Masters
 - Open Championship — The Open | British Open
 - US Open
 - PGA Championship
@@ -102,17 +102,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scorecard
 - Up and down
 - Sand save — Sandy | Sandie
-- Lip out — Lipped out
+- Lip out — Lipped out | Horseshoe
 - Tap-in
-- Three-putt
+- Three-putt — Three-jack
 - Approach — Approach shot
 - Lay up
 - Carry
 - Backspin — Spin
 - Pin high
-- Plugged ball — Fried egg
+- Plugged ball — Fried egg | Plugged lie | Buried lie | Embedded ball
 - Ball marker — Pitch mark | Ball mark
-- Golf cart — Buggy
+- Golf cart — Buggy | Golf buggy | Cart
 - Tee time
 - Tee box — Teeing ground
 - Front nine
@@ -124,7 +124,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Over par
 - Hacker
 - Duffer
-- Worm burner
+- Worm burner — Grass cutter
 - Snowman — Snowman 8
 - Breakfast ball
 - Quadruple bogey
@@ -132,7 +132,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Par 4 — Par four
 - Par 5 — Par five
 - Gross score — Net score
-- Course rating — Slope rating
+- Course rating — Slope rating | Slope
 - Scratch — Scratch golfer
 - Honour
 - Provisional — Provisional ball
@@ -150,7 +150,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pull
 - Push
 - Punch shot — Stinger
-- Flop shot
+- Flop shot — Flop
 - Bump and run — Chip and run
 - Lag putt
 - Knee-knocker
@@ -183,9 +183,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Golf shoes — Golf spikes | Spikes
 - Pull buggy — Trolley | Push cart
 - Ball retriever
-- Yardage book — Yardage marker
+- Yardage book — Yardage marker | Yardage | 150 marker
 - Rangefinder
-- Pin position — Pin sheet
+- Pin position — Pin sheet | Pin placement | Hole location
 - Back tees — Championship tees | Blue tees
 - Red tees — Ladies' tees | Forward tees
 - Starter
@@ -197,10 +197,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Executive course
 - Parkland
 - Heathland
-- Island green
+- Island green — 17th at Sawgrass
 - Postage stamp
 - Amen Corner
-- Road Hole
+- Road Hole — Road hole bunker
 - Swilcan Bridge
 - Redan
 - Punchbowl
@@ -293,6 +293,42 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hole out — Holed out
 - In the hole
 - Bite
+- Four-putt
+- Chip-in
+- Lob shot — Lob
+- Rake — Bunker rake
+- Ball washer
+- Tee marker — Tee markers
+- Lift, clean and place — Preferred lies | Winter rules
+- Stroke index
+- World Handicap System — WHS
+- Golf widow
+- Tiger line
+- Short game
+- Long game
+- Course management
+- Swing thought
+- Sky ball — Skied | Pop-up
+- Headcover — Putter cover
+- Mallet putter
+- Shaft flex — Stiff shaft | Regular flex
+- Lie angle
+- Forged irons — Muscle back
+- Hogan's Bridge
+- Rae's Creek
+- Hell Bunker
+- Church Pews
+- Valley of Sin
+- Butler Cabin
+- Magnolia Lane
+- Champions Dinner
+- Par 3 Contest
+- Crow's Nest
+- Halfway house — Halfway hut
+- Buzzard
+- Mini golf — Putt-putt | Crazy golf
+- Disc golf — Frisbee golf
+- Footgolf
 
 ### Tier 4: obscure (5)
 
@@ -306,8 +342,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Ostrich
 
-## Refused on purpose (1)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Golf | Golfer | Sport | Score — "Which term? The deep wants a word from golf."
+- Tiger Woods | Jack Nicklaus | Greg Norman | Rory McIlroy | Adam Scott | Cameron Smith | Phil Mickelson | Scottie Scheffler | Karrie Webb | Minjee Lee — "A golfer, not a golf term."
+- Home run | Touchdown | Wicket | Hat-trick | Slam dunk | Checkmate — "A word from another game."

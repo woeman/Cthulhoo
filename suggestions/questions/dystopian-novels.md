@@ -6,16 +6,16 @@ Rules: Any novel or novella set in a grim, oppressive or collapsed society, by i
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (203 answers)
+## Accepted now (261 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (11)
 
-- Nineteen Eighty-Four — Big Brother | Orwell's 1984 | Ninteen Eighty Four
-- Brave New World — Brave New Word
-- The Handmaid's Tale — The Handmaiden's Tale
-- Fahrenheit 451 — Farenheit 451 | Fahrenheit | Farenheit
+- Nineteen Eighty-Four — Big Brother | Orwell's 1984 | Ninteen Eighty Four | Nineteen Eighty Four Orwell
+- Brave New World — Brave New Word | BNW | Brave New World Huxley
+- The Handmaid's Tale — The Handmaiden's Tale | The Handmaid
+- Fahrenheit 451 — Farenheit 451 | Fahrenheit | Farenheit | Farenheight 451 | Fahrenheit 451 Bradbury
 - The Hunger Games
 - Catching Fire
 - Mockingjay
@@ -28,16 +28,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - The Road
 - Divergent — Insurgent | Allegiant | Divergent series | Four
-- The Giver
-- The Maze Runner — The Scorch Trials | The Death Cure | The Kill Order | The Fever Code
-- A Clockwork Orange
+- The Giver — The Giver Quartet
+- The Maze Runner — The Scorch Trials | The Death Cure | The Kill Order | The Fever Code | Maze Runner series
+- A Clockwork Orange — Clockwork
 - Never Let Me Go
 - The Testaments
-- Do Androids Dream of Electric Sheep? — Blade Runner | Electric Sheep
+- Do Androids Dream of Electric Sheep? — Blade Runner | Electric Sheep | Do Androids Dream | Androids Dream of Electric Sheep
 - The Time Machine
 - The Children of Men — Children of Man
 - Station Eleven
-- Oryx and Crake — The Year of the Flood | MaddAddam
+- Oryx and Crake — The Year of the Flood | MaddAddam | Oryx
 - Uglies — Pretties | Specials | Extras
 - Ready Player One — Ready Player Two
 - Battle Royale
@@ -55,7 +55,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Drowned World
 - The Day of the Triffids — The Chrysalids | Triffids
 
-### Tier 3: known to fans (162)
+### Tier 3: known to fans (217)
 
 - On the Beach
 - Tomorrow, When the War Began — Tomorrow series | The Dead of the Night | The Third Day, the Frost | Darkness, Be My Friend | Burning for Revenge | The Night Is for Hunting | The Other Side of Dawn
@@ -67,11 +67,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Delirium — Pandemonium | Requiem
 - The Selection — The Elite | The One | The Heir | The Crown
 - Legend — Prodigy | Champion
-- Scythe — Thunderhead | The Toll
+- Scythe — Thunderhead | The Toll | Arc of a Scythe
 - Shatter Me
 - Red Queen — Glass Sword | King's Cage | War Storm
 - The 100 — The Hundred
-- Wool — Silo | Shift | Dust | Silo series
+- Wool — Silo | Shift | Dust | Silo series | Silo trilogy
 - Earth Abides
 - A Canticle for Leibowitz
 - Riddley Walker
@@ -158,7 +158,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bird Box
 - Metro 2033 — Metro 2034
 - Roadside Picnic
-- The Slynx
+- The Slynx — Kys
 - Day of the Oprichnik
 - Moscow 2042
 - Blue Lard
@@ -219,15 +219,77 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tender Is the Flesh
 - The Employees
 - Prophet Song
+- Gathering Blue — Messenger
+- Mortal Engines — Predator's Gold | Infernal Devices | A Darkling Plain
+- The House of the Scorpion
+- Among the Hidden — Shadow Children
+- City of Ember — The People of Sparks
+- Rot & Ruin
+- Across the Universe
+- Under the Never Sky
+- The Jewel
+- The Last Book in the Universe
+- The Adoration of Jenna Fox
+- The Book of Dave
+- The Heart Goes Last
+- High-Rise
+- Kingdom Come
+- The Unit
+- Moxyland
+- The Book of M
+- The Plot Against America
+- Fatherland
+- SS-GB
+- The Sound of His Horn
+- The Possibility of an Island
+- Submission
+- Shades of Grey
+- Infinite Detail
+- Level 7
+- Warday
+- Malevil
+- The Wild Shore
+- Hard to Be a God
+- The Ugly Swans
+- The Emissary — The Last Children of Tokyo
+- Harmony
+- Genocidal Organ
+- The Fat Years
+- Waste Tide
+- The Light Pirate
+- Our Missing Hearts
+- The School for Good Mothers
+- Chain-Gang All-Stars
+- Terra Nullius
+- The Old Lie
+- Clade
+- The Rain Heron
+- Metropolis
+- Island
+- Walden Two
+- Ecotopia
+- V for Vendetta
+- Snowpiercer — Le Transperceneige
+- Y: The Last Man
+- Akira
+- Ender's Game
+- Dune
+
+### Tier 4: obscure (3)
+
+- The Lottery
+- The Minority Report
+- 1Q84
 
 ### Tier 6: rare jackpots (2)
 
 - We
 - Kallocain
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Novel | Book | Dystopia | Dystopian | Sci-fi | Science fiction | YA | Young adult | Fiction | Apocalypse — "Which book? The deep wants a title."
-- The Lord of the Rings | Harry Potter | Dracula | The Hobbit | Pride and Prejudice — "A grim book in places, but not a dystopia."
+- The Lord of the Rings | Harry Potter | Dracula | The Hobbit | Pride and Prejudice | Frankenstein | Jane Eyre | Moby-Dick | Wuthering Heights | The Great Gatsby | To Kill a Mockingbird | The Catcher in the Rye | Of Mice and Men | Twilight | The Da Vinci Code — "A grim book in places, but not a dystopia."
+- Gattaca | The Matrix | Mad Max | Idiocracy | Equilibrium | The Purge | Elysium | Black Mirror | Squid Game | Westworld | Brazil — "A film or a show, not a novel."

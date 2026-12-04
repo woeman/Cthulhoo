@@ -6,47 +6,47 @@ Rules: Any introduced animal, plant, insect or disease that has become a pest in
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (210 answers)
+## Accepted now (256 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (4)
 
 - Cane toad — Cane toads | Toad | Toads | Bufo marinus | Rhinella marina | Giant toad | Marine toad
-- Rabbit — Rabbits | European rabbit | Bunnies | Bunny | Wild rabbit | Feral rabbit
+- Rabbit — Rabbits | European rabbit | Bunnies | Bunny | Wild rabbit | Feral rabbit | Bunny rabbit | Wild bunny
 - Fox — Foxes | Red fox | European red fox | Feral fox
-- Feral cat — Cats | Cat | Feral cats | Moggy | Domestic cat | Wild cat | Stray cat
+- Feral cat — Cats | Cat | Feral cats | Moggy | Domestic cat | Wild cat | Stray cat | Feral moggy
 
 ### Tier 2: common (26)
 
-- Camel — Camels | Feral camels | Dromedary | Dromedaries | One-humped camel
-- Carp — European carp | Common carp | Koi carp | Koi
-- Feral pig — Pigs | Wild boar | Feral pigs | Pig | Boar | Wild pig | Feral hog | Wild hog | Razorback
+- Camel — Camels | Feral camels | Dromedary | Dromedaries | One-humped camel | Feral camel | Wild camel
+- Carp — European carp | Common carp | Koi carp | Koi | Mirror carp | Carp fish
+- Feral pig — Pigs | Wild boar | Feral pigs | Pig | Boar | Wild pig | Feral hog | Wild hog | Razorback | Feral boar
 - Goat — Goats | Feral goats | Wild goat
 - Deer — Feral deer | Fallow deer | Red deer | Sambar | Chital | Wild deer | Rusa deer | Hog deer | Sambar deer
 - Horse — Brumbies | Brumby | Wild horses | Feral horses
 - Donkey — Donkeys | Feral donkeys
-- Water buffalo — Buffalo | Feral buffalo
-- Indian myna — Common myna | Myna | Mynah | Indian mynah | Indian minor | Myna bird | Mynah bird | Common mynah | Indian myna bird
-- Starling — Starlings | Common starling
+- Water buffalo — Buffalo | Feral buffalo | Swamp buffalo
+- Indian myna — Common myna | Myna | Mynah | Indian mynah | Indian minor | Myna bird | Mynah bird | Common mynah | Indian myna bird | Indian miner | Myna birds | Indian mynas | Myner
+- Starling — Starlings | Common starling | European starling
 - House mouse — Mice | Mouse | Mouse plague | Feral mouse
 - Rats — Rat | Black rat | Brown rat | Ship rat | Norway rat | Roof rat
 - Prickly pear — Opuntia
-- Lantana
+- Lantana — Lantana camara
 - Blackberry — Blackberries | Wild blackberry | Bramble
 - Fire ants — Red imported fire ant | Fire ant | Red fire ant | RIFA
 - European wasp — Wasps | Wasp | Yellowjacket
-- Varroa mite — Varroa | Varroa destructor
+- Varroa mite — Varroa | Varroa destructor | Varroa mites
 - Dingo
 - Willow — Willows | Crack willow | Weeping willow
-- Gorse
+- Gorse — Furze
 - Paterson's curse — Salvation Jane
 - Serrated tussock — Tussock
 - Rubber vine
 - Mimosa pigra — Giant sensitive plant
 - Gamba grass
 
-### Tier 3: known to fans (164)
+### Tier 3: known to fans (210)
 
 - Bitou bush
 - Boneseed
@@ -60,21 +60,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Buffel grass
 - Asparagus fern
 - Broom — Scotch broom | English broom | French broom | Montpellier broom
-- Crown of thorns starfish
+- Crown of thorns starfish — Crown-of-thorns
 - Northern Pacific seastar — Pacific seastar
 - Asian green mussel
 - European green crab — European shore crab
-- Mosquitofish — Gambusia | Plague minnow | Gambusia holbrooki
-- Tilapia — Mozambique tilapia
-- Redfin — Redfin perch | European perch
+- Mosquitofish — Gambusia | Plague minnow | Gambusia holbrooki | Eastern gambusia
+- Tilapia — Mozambique tilapia | Mozambique mouthbrooder
+- Redfin — Redfin perch | European perch | English perch
 - Brown trout — Rainbow trout | Trout
 - Asian house gecko — House gecko | Asian geckos
 - Red-eared slider — Slider turtle | Red-eared slider turtle
-- Spotted dove — Rock dove | Pigeons | Feral pigeon | Spotted turtle dove | Laughing dove
+- Spotted dove — Rock dove | Pigeons | Feral pigeon | Spotted turtle dove | Laughing dove | Rock pigeon | Pigeon
 - House sparrow — Sparrows | Sparrow
 - Blackbird — Common blackbird
 - Red-whiskered bulbul — Bulbul
-- Mallard
+- Mallard — Mallard duck
 - Banded snails — Snails | Garden snail | European garden snail | Common garden snail
 - Yellow crazy ant — Crazy ants
 - Argentine ant
@@ -212,16 +212,62 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kudzu
 - Lippia
 - Fireweed
+- Indian ringneck — Rose-ringed parakeet
+- Wild turkey — Feral turkey
+- Cockroach — German cockroach | American cockroach | Cockroaches
+- Bed bug — Bed bugs
+- Singapore ant
+- Asian date mussel
+- Panama disease — Panama TR4
+- White spot disease — White spot
+- Sarcoptic mange — Mange | Wombat mange
+- Singapore daisy — Wedelia
+- Morning glory — Blue morning glory
+- Ochna — Mickey Mouse plant
+- Broad-leaved pepper tree — Brazilian pepper tree | Pepper tree
+- Japanese honeysuckle — Honeysuckle
+- Kikuyu — Kikuyu grass
+- Paspalum
+- Fountain grass
+- Johnson grass
+- Spanish heath
+- Sycamore — Sycamore maple
+- Box elder
+- Dock — Curled dock
+- Dandelion — Dandelions
+- Flatweed — Catsear
+- Bindii — Bindi-eye | Bindi | Jo-jo weed
+- Cobbler's pegs — Farmer's friends
+- Khaki weed
+- Crofton weed
+- Mistflower
+- Groundsel bush
+- Gazania
+- Freesia
+- Montbretia
+- Cape tulip
+- Onion grass — Onion weed
+- Wild oats
+- Thornapple — Datura
+- Castor oil plant
+- Boxing glove cactus
+- Senegal tea plant
+- Yellow flag iris
+- Parrot's feather
+- Mother-in-law's tongue
+- Cootamundra wattle
+- Sweet pittosporum
+- Bluebell creeper
 
 ### Tier 4: obscure (15)
 
-- Fall armyworm
+- Fall armyworm — Armyworm
 - Myrtle rust — Austropuccinia
 - Phytophthora — Dieback | Root rot | Phytophthora cinnamomi | Jarrah dieback | Cinnamon fungus
 - Chytrid fungus — Chytrid | Amphibian chytrid | Chytridiomycosis
-- Foot-and-mouth disease — Foot and mouth
-- Blue-green algae
-- Cats claw creeper
+- Foot-and-mouth disease — Foot and mouth | FMD
+- Blue-green algae — Cyanobacteria
+- Cats claw creeper — Cat's claw
 - Madeira vine
 - Bridal creeper
 - Blackberry nightshade
@@ -240,4 +286,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Pest | Pests | Weed | Weeds | Feral | Invasive species | Vermin | Bugs — "Which one? The deep wants a name."
-- Kangaroo | Koala | Possum | Wombat | Emu | Platypus | Magpie | Ibis | Bin chicken — "A native, however much it annoys you. Not an invader."
+- Kangaroo | Koala | Possum | Wombat | Emu | Platypus | Magpie | Ibis | Bin chicken | Noisy miner | Echidna | Cockatoo | Galah | Kookaburra | Lyrebird | Flying fox | Fruit bat | Brush turkey | Bush turkey | Crocodile | Huntsman | Redback — "A native, however much it annoys you. Not an invader."

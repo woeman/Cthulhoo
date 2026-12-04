@@ -12,7 +12,12 @@
     "Zimbardo experiment",
     "Zimbardo",
     "Zimbardo prison experiment",
-    "Philip Zimbardo"
+    "Philip Zimbardo",
+    "Stanford prison study",
+    "SPE",
+    "Zimbardo study",
+    "Prison experiment",
+    "Zimbardo prison"
    ],
    "tier": 1
   },
@@ -25,7 +30,12 @@
     "Shock experiment",
     "Stanley Milgram",
     "Milgram shock experiment",
-    "Electric shock experiment"
+    "Electric shock experiment",
+    "Milgram study",
+    "Milgram obedience study",
+    "Obedience to authority",
+    "Obedience study",
+    "Milgram shock study"
    ],
    "tier": 1
   },
@@ -37,7 +47,11 @@
     "Tuskegee study",
     "Tuskegee Study of Untreated Syphilis",
     "Tuskeegee",
-    "Tuskagee"
+    "Tuskagee",
+    "Tuskegee syphilis experiment",
+    "Tuskegee Study of Untreated Syphilis in the Negro Male",
+    "USPHS syphilis study",
+    "Public Health Service syphilis study"
    ],
    "tier": 1
   },
@@ -49,7 +63,9 @@
     "Watson",
     "John B Watson",
     "John Watson",
-    "Baby Albert"
+    "Baby Albert",
+    "Little Albert study Watson",
+    "Albert B"
    ],
    "tier": 2
   },
@@ -65,7 +81,16 @@
     "Mengele twins",
     "Twin experiments Auschwitz",
     "Ravensbrück experiments",
-    "Buchenwald experiments"
+    "Buchenwald experiments",
+    "Hypothermia experiments",
+    "Freezing experiments",
+    "High-altitude experiments",
+    "Dachau hypothermia experiments",
+    "Sigmund Rascher",
+    "Rascher",
+    "Nazi doctors",
+    "Mengele experiments",
+    "Concentration camp experiments"
    ],
    "tier": 2
   },
@@ -73,7 +98,12 @@
    "answer": "Unit 731",
    "aliases": [
     "Shiro Ishii",
-    "Japanese biological warfare experiments"
+    "Japanese biological warfare experiments",
+    "Unit 731 experiments",
+    "Pingfang",
+    "Ishii Shiro",
+    "Japanese Unit 731",
+    "Unit 371"
    ],
    "tier": 2
   },
@@ -82,7 +112,12 @@
    "aliases": [
     "Project MKUltra",
     "CIA mind control",
-    "CIA LSD experiments"
+    "CIA LSD experiments",
+    "Mind control experiments",
+    "LSD experiments",
+    "Sidney Gottlieb",
+    "Gottlieb",
+    "Frank Olson"
    ],
    "tier": 2
   },
@@ -96,7 +131,11 @@
     "Wire mother",
     "Harlow monkeys",
     "Monkey love experiments",
-    "Surrogate mother experiment"
+    "Surrogate mother experiment",
+    "Harlow's monkeys",
+    "Monkey isolation experiments",
+    "Maternal deprivation experiments",
+    "Harlow experiment"
    ],
    "tier": 2
   },
@@ -105,7 +144,10 @@
    "aliases": [
     "Wendell Johnson",
     "Stuttering experiment",
-    "Monster stuttering study"
+    "Monster stuttering study",
+    "Iowa stuttering study",
+    "Monster stuttering experiment",
+    "Stuttering study"
    ],
    "tier": 2
   },
@@ -114,7 +156,10 @@
    "aliases": [
     "HeLa",
     "HeLa cells",
-    "Immortal Life of Henrietta Lacks"
+    "Immortal Life of Henrietta Lacks",
+    "Henrietta Lacks cells",
+    "HeLa cell line",
+    "Lacks"
    ],
    "tier": 2
   },
@@ -123,7 +168,9 @@
    "aliases": [
     "John Money",
     "John/Joan case",
-    "Bruce Reimer"
+    "Bruce Reimer",
+    "David Reimer case",
+    "Reimer"
    ],
    "tier": 2
   },
@@ -132,7 +179,11 @@
    "aliases": [
     "Guatemala syphilis study",
     "Guatemala experiments",
-    "Guatemalan syphilis experiments"
+    "Guatemalan syphilis experiments",
+    "Guatemalan syphilis study",
+    "John Cutler",
+    "Guatemala STD experiments",
+    "Guatemala syphilis"
    ],
    "tier": 2
   },
@@ -141,7 +192,11 @@
    "aliases": [
     "Facebook experiment",
     "Facebook mood experiment",
-    "Facebook emotion experiment"
+    "Facebook emotion experiment",
+    "Facebook emotional manipulation study",
+    "Facebook news feed experiment",
+    "Emotional contagion study",
+    "Facebook study"
    ],
    "tier": 2
   },
@@ -149,7 +204,9 @@
    "answer": "The Third Wave",
    "aliases": [
     "Third Wave experiment",
-    "Ron Jones"
+    "Ron Jones",
+    "The Wave",
+    "Third Wave Cubberley"
    ],
    "tier": 2
   },
@@ -157,7 +214,9 @@
    "answer": "Robbers Cave experiment",
    "aliases": [
     "Robbers Cave",
-    "Muzafer Sherif"
+    "Muzafer Sherif",
+    "Robbers Cave study",
+    "Rattlers and Eagles"
    ],
    "tier": 2
   },
@@ -165,7 +224,9 @@
    "answer": "Willowbrook hepatitis study",
    "aliases": [
     "Willowbrook",
-    "Willowbrook State School"
+    "Willowbrook State School",
+    "Willowbrook study",
+    "Saul Krugman"
    ],
    "tier": 3
   },
@@ -175,7 +236,9 @@
     "Chelmsford",
     "Deep sleep therapy",
     "Harry Bailey",
-    "Chelmsford deep sleep therapy"
+    "Chelmsford deep sleep therapy",
+    "Chelmsford hospital",
+    "Deep sleep treatment"
    ],
    "tier": 3
   },
@@ -186,7 +249,12 @@
     "British nuclear tests",
     "Emu Field",
     "Maralinga nuclear tests",
-    "Monte Bello Islands"
+    "Monte Bello Islands",
+    "Maralinga atomic tests",
+    "Operation Buffalo",
+    "Operation Antler",
+    "Operation Totem",
+    "British atomic tests"
    ],
    "tier": 3
   },
@@ -202,7 +270,10 @@
    "answer": "Plutonium injections",
    "aliases": [
     "Plutonium files",
-    "Human radiation experiments"
+    "Human radiation experiments",
+    "Plutonium experiments",
+    "Ebb Cade",
+    "Albert Stevens"
    ],
    "tier": 3
   },
@@ -308,7 +379,9 @@
     "Ewen Cameron",
     "Allan Memorial Institute",
     "Psychic driving",
-    "Donald Ewen Cameron"
+    "Donald Ewen Cameron",
+    "Cameron experiments",
+    "Allan Memorial"
    ],
    "tier": 3
   },
@@ -344,7 +417,9 @@
    "tier": 3,
    "aliases": [
     "Lobotomies",
-    "Walter Freeman"
+    "Walter Freeman",
+    "Ice pick lobotomy",
+    "Transorbital lobotomy"
    ]
   },
   {
@@ -485,7 +560,9 @@
    "answer": "Stateville Penitentiary malaria study",
    "tier": 3,
    "aliases": [
-    "Stateville malaria"
+    "Stateville malaria",
+    "Stateville",
+    "Stateville prison"
    ]
   },
   {
@@ -644,6 +721,208 @@
    "aliases": [
     "Lake Alice Hospital"
    ]
+  },
+  {
+   "answer": "Wakefield MMR study",
+   "aliases": [
+    "Wakefield",
+    "Andrew Wakefield",
+    "MMR autism study",
+    "Lancet MMR paper",
+    "Wakefield study",
+    "MMR study"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "J Marion Sims experiments",
+   "aliases": [
+    "J Marion Sims",
+    "James Marion Sims",
+    "Marion Sims",
+    "Sims experiments",
+    "Anarcha"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Neubauer twin study",
+   "aliases": [
+    "Neubauer",
+    "Peter Neubauer",
+    "Three Identical Strangers",
+    "Separated twins study",
+    "Louise Wise twin study"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hofling hospital experiment",
+   "aliases": [
+    "Hofling experiment",
+    "Hofling nurse experiment",
+    "Hofling"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "OkCupid experiments",
+   "aliases": [
+    "OkCupid experiment",
+    "OkCupid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "New York subway test",
+   "aliases": [
+    "Subway bacteria test",
+    "Subway experiment",
+    "Bacillus subtilis subway test"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Macchiarini",
+   "aliases": [
+    "Paolo Macchiarini",
+    "Synthetic trachea transplants",
+    "Karolinska trachea scandal"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lilly dolphin experiments",
+   "aliases": [
+    "NASA dolphin experiment",
+    "Margaret Howe Lovatt",
+    "Dolphin House",
+    "Peter the dolphin",
+    "John C Lilly"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Smoking beagles",
+   "aliases": [
+    "Beagle smoking experiments",
+    "Smoking dogs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Draize test",
+   "aliases": [
+    "Draize eye test",
+    "Draize"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Australian orphanage vaccine trials",
+   "aliases": [
+    "Orphanage vaccine trials",
+    "Orphan vaccine trials"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Thalidomide",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A drug disaster more than a study, but its untested harm is why trials changed. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Cambridge Analytica",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A data scandal more than a study, but millions were used without consent. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Bobo doll experiment",
+   "aliases": [
+    "Bobo doll",
+    "Bandura",
+    "Albert Bandura"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Debated more than condemned, but children were shown violence to copy. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Theranos",
+   "aliases": [
+    "Elizabeth Holmes"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A fraud more than a study, but real patients got false results. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Laika",
+   "aliases": [
+    "Space dogs"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Sent to die in orbit; even the scientists who sent her came to regret it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Edward Jenner",
+   "aliases": [
+    "Jenner",
+    "James Phipps",
+    "Smallpox vaccine experiment"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "It worked, but testing smallpox on a gardener's son would never pass an ethics board today. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Universe 25",
+   "aliases": [
+    "Mouse Utopia",
+    "John Calhoun",
+    "Rat utopia",
+    "Behavioral sink"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Grim rather than condemned, but the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Pavlov's dogs",
+   "aliases": [
+    "Pavlov",
+    "Ivan Pavlov"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Famous more than condemned, though the dogs had surgery for it. Counted."
+    }
+   ]
   }
  ],
  "traps": [
@@ -666,9 +945,39 @@
    "answer": "Schrödinger's cat",
    "aliases": [
     "Double-slit experiment",
-    "Marshmallow test"
+    "Marshmallow test",
+    "Asch conformity experiment",
+    "Asch experiment",
+    "Solomon Asch",
+    "Hawthorne experiment",
+    "Hawthorne effect",
+    "Skinner box"
    ],
    "reason": "A famous experiment, but not mainly remembered as unethical."
+  },
+  {
+   "answer": "Frankenstein",
+   "aliases": [
+    "Doctor Moreau",
+    "Island of Doctor Moreau",
+    "Truman Show",
+    "Squid Game",
+    "Severance",
+    "Umbrella Corporation"
+   ],
+   "reason": "From fiction; the deep wants a real study."
+  },
+  {
+   "answer": "Philadelphia Experiment",
+   "aliases": [
+    "Russian sleep experiment",
+    "Montauk Project"
+   ],
+   "reason": "A tall tale. It never happened."
+  },
+  {
+   "answer": "Tuskegee Airmen",
+   "reason": "Pilots, not a study."
   }
  ],
  "section": "Research ethics"

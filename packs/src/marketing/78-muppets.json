@@ -10,7 +10,8 @@
    "aliases": [
     "Kermit the Frog",
     "Kermie",
-    "Kermit Frog"
+    "Kermit Frog",
+    "Kermy"
    ],
    "tier": 1
   },
@@ -58,7 +59,8 @@
   {
    "answer": "Cookie Monster",
    "aliases": [
-    "Cookie"
+    "Cookie",
+    "Cookie Monsta"
    ],
    "tier": 1
   },
@@ -87,6 +89,10 @@
   },
   {
    "answer": "The Swedish Chef",
+   "aliases": [
+    "Swedish chef bork bork",
+    "Bork bork bork"
+   ],
    "tier": 2
   },
   {
@@ -835,6 +841,415 @@
   {
    "answer": "Lou the Poo",
    "tier": 3
+  },
+  {
+   "answer": "Baby Animal",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Rowlf",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Scooter",
+   "tier": 3
+  },
+  {
+   "answer": "Summer Penguin",
+   "tier": 3
+  },
+  {
+   "answer": "80s Robot",
+   "tier": 3,
+   "aliases": [
+    "Eighties Robot"
+   ]
+  },
+  {
+   "answer": "Waldo C. Graphic",
+   "tier": 3
+  },
+  {
+   "answer": "Nigel",
+   "tier": 3,
+   "aliases": [
+    "Nigel the Conductor"
+   ]
+  },
+  {
+   "answer": "Koozebanians",
+   "tier": 3,
+   "aliases": [
+    "Koozebane"
+   ]
+  },
+  {
+   "answer": "Fletcher Bird",
+   "tier": 3
+  },
+  {
+   "answer": "Lenny the Lizard",
+   "tier": 3
+  },
+  {
+   "answer": "Tango",
+   "tier": 3
+  },
+  {
+   "answer": "Wes",
+   "tier": 3
+  },
+  {
+   "answer": "Gabrielle",
+   "tier": 3
+  },
+  {
+   "answer": "Herbert Birdsfoot",
+   "tier": 3
+  },
+  {
+   "answer": "Don Music",
+   "tier": 3
+  },
+  {
+   "answer": "Harvey Kneeslapper",
+   "tier": 3
+  },
+  {
+   "answer": "Yip Yips",
+   "tier": 3,
+   "aliases": [
+    "Yip Yip Martians",
+    "Martians"
+   ]
+  },
+  {
+   "answer": "Alistair Cookie",
+   "tier": 3
+  },
+  {
+   "answer": "Kami",
+   "tier": 3
+  },
+  {
+   "answer": "Khokha",
+   "tier": 3
+  },
+  {
+   "answer": "Zari",
+   "tier": 3
+  },
+  {
+   "answer": "Raya",
+   "tier": 3
+  },
+  {
+   "answer": "Chamki",
+   "tier": 3
+  },
+  {
+   "answer": "Lily",
+   "tier": 3
+  },
+  {
+   "answer": "Karli",
+   "tier": 3
+  },
+  {
+   "answer": "Basma",
+   "tier": 3
+  },
+  {
+   "answer": "Jad",
+   "tier": 3
+  },
+  {
+   "answer": "Emmet Otter",
+   "tier": 3
+  },
+  {
+   "answer": "Ma Otter",
+   "tier": 3
+  },
+  {
+   "answer": "Riverbottom Nightmare Band",
+   "tier": 3
+  },
+  {
+   "answer": "Bob Cratchit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A part a Muppet played in a Muppet film. The deep counts the felt under the costume."
+    }
+   ]
+  },
+  {
+   "answer": "Tiny Tim",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A part a Muppet played in a Muppet film. The deep counts the felt under the costume."
+    }
+   ]
+  },
+  {
+   "answer": "Emily Cratchit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A part a Muppet played in a Muppet film. The deep counts the felt under the costume."
+    }
+   ]
+  },
+  {
+   "answer": "Fozziwig",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A part a Muppet played in a Muppet film. The deep counts the felt under the costume."
+    }
+   ]
+  },
+  {
+   "answer": "Marley brothers",
+   "tier": 3,
+   "aliases": [
+    "Jacob and Robert Marley"
+   ],
+   "lenient": [
+    {
+     "line": "A part a Muppet played in a Muppet film. The deep counts the felt under the costume."
+    }
+   ]
+  },
+  {
+   "answer": "Captain Smollett",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A part a Muppet played in a Muppet film. The deep counts the felt under the costume."
+    }
+   ]
+  },
+  {
+   "answer": "Benjamina Gunn",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A part a Muppet played in a Muppet film. The deep counts the felt under the costume."
+    }
+   ]
+  },
+  {
+   "answer": "Mr. Hooper",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A human of Sesame Street, not a Muppet, but the deep lets the neighbours in."
+    }
+   ]
+  },
+  {
+   "answer": "Maria",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A human of Sesame Street, not a Muppet, but the deep lets the neighbours in."
+    }
+   ]
+  },
+  {
+   "answer": "Luis",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A human of Sesame Street, not a Muppet, but the deep lets the neighbours in."
+    }
+   ]
+  },
+  {
+   "answer": "Gordon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A human of Sesame Street, not a Muppet, but the deep lets the neighbours in."
+    }
+   ]
+  },
+  {
+   "answer": "Susan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A human of Sesame Street, not a Muppet, but the deep lets the neighbours in."
+    }
+   ]
+  },
+  {
+   "answer": "Bob",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A human of Sesame Street, not a Muppet, but the deep lets the neighbours in."
+    }
+   ]
+  },
+  {
+   "answer": "Linda",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A human of Sesame Street, not a Muppet, but the deep lets the neighbours in."
+    }
+   ]
+  },
+  {
+   "answer": "Gina",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A human of Sesame Street, not a Muppet, but the deep lets the neighbours in."
+    }
+   ]
+  },
+  {
+   "answer": "Alan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A human of Sesame Street, not a Muppet, but the deep lets the neighbours in."
+    }
+   ]
+  },
+  {
+   "answer": "Chris",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A human of Sesame Street, not a Muppet, but the deep lets the neighbours in."
+    }
+   ]
+  },
+  {
+   "answer": "Hoggle",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Ludo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Sir Didymus",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Firey",
+   "tier": 4,
+   "aliases": [
+    "Fireys"
+   ],
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Skeksis",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Gelfling",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Aughra",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Bear in the Big Blue House",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Tutter",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Ojo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Treelo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Earl Sinclair",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Baby Sinclair",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Henson creature, if not quite a Muppet. The deep lets it in."
+    }
+   ]
   }
  ],
  "traps": [
@@ -860,7 +1275,25 @@
     "Teletubbies",
     "Tinky Winky",
     "Big Ted",
-    "Humphrey B. Bear"
+    "Humphrey B. Bear",
+    "Peppa Pig",
+    "Bluey",
+    "Thomas the Tank Engine",
+    "Shrek",
+    "Garfield",
+    "Snoopy",
+    "SpongeBob",
+    "The Wiggles",
+    "Paddington",
+    "Winnie the Pooh",
+    "Basil Brush",
+    "Sweep",
+    "Zippy",
+    "Mr Squiggle",
+    "ALF",
+    "Thunderbirds",
+    "Spitting Image",
+    "Team America"
    ],
    "reason": "A beloved character, but not a Muppet."
   }

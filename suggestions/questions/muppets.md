@@ -6,27 +6,27 @@ Rules: Any Muppet from The Muppet Show, the Muppet films, Sesame Street or Fragg
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (160 answers)
+## Accepted now (220 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (11)
 
-- Kermit — Kermit the Frog | Kermie | Kermit Frog
+- Kermit — Kermit the Frog | Kermie | Kermit Frog | Kermy
 - Miss Piggy — Piggy | Ms Piggy | Miss Piggie
 - Fozzie Bear — Fozzie | Fozzy | Fozzy Bear
 - Gonzo — The Great Gonzo | Gonzo the Great
 - Animal
 - Big Bird
 - Elmo — Baby Elmo
-- Cookie Monster — Cookie
+- Cookie Monster — Cookie | Cookie Monsta
 - Oscar the Grouch — Oscar | The Grouch | Oscar Grouch
 - Bert — Burt
 - Ernie — Erni
 
 ### Tier 2: common (45)
 
-- The Swedish Chef
+- The Swedish Chef — Swedish chef bork bork | Bork bork bork
 - Beaker
 - Dr. Bunsen Honeydew — Bunsen Honeydew | Bunsen | Honeydew
 - Statler — Waldorf | Statler and Waldorf
@@ -72,7 +72,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gorgs — Junior Gorg
 - Marjory the Trash Heap — The Trash Heap | Marjorie the Trash Heap | Marjorie
 
-### Tier 3: known to fans (103)
+### Tier 3: known to fans (150)
 
 - Hoots the Owl — Hoots
 - Forgetful Jones
@@ -177,6 +177,69 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Inkspots
 - Storyteller Fraggle
 - Lou the Poo
+- Baby Animal
+- Baby Rowlf
+- Baby Scooter
+- Summer Penguin
+- 80s Robot — Eighties Robot
+- Waldo C. Graphic
+- Nigel — Nigel the Conductor
+- Koozebanians — Koozebane
+- Fletcher Bird
+- Lenny the Lizard
+- Tango
+- Wes
+- Gabrielle
+- Herbert Birdsfoot
+- Don Music
+- Harvey Kneeslapper
+- Yip Yips — Yip Yip Martians | Martians
+- Alistair Cookie
+- Kami
+- Khokha
+- Zari
+- Raya
+- Chamki
+- Lily
+- Karli
+- Basma
+- Jad
+- Emmet Otter
+- Ma Otter
+- Riverbottom Nightmare Band
+- Bob Cratchit
+- Tiny Tim
+- Emily Cratchit
+- Fozziwig
+- Marley brothers — Jacob and Robert Marley
+- Captain Smollett
+- Benjamina Gunn
+- Mr. Hooper
+- Maria
+- Luis
+- Gordon
+- Susan
+- Bob
+- Linda
+- Gina
+- Alan
+- Chris
+
+### Tier 4: obscure (13)
+
+- Hoggle
+- Ludo
+- Sir Didymus
+- Firey — Fireys
+- Skeksis
+- Gelfling
+- Aughra
+- Bear in the Big Blue House
+- Tutter
+- Ojo
+- Treelo
+- Earl Sinclair
+- Baby Sinclair
 
 ### Tier 6: rare jackpots (1)
 
@@ -187,4 +250,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Muppet | Muppets | Puppet | Jim Henson | Henson | Frank Oz | Sesame Street | Fraggle Rock | The Muppet Show — "Which character? The deep wants a name."
-- Mickey Mouse | Bugs Bunny | Barney | Teletubbies | Tinky Winky | Big Ted | Humphrey B. Bear — "A beloved character, but not a Muppet."
+- Mickey Mouse | Bugs Bunny | Barney | Teletubbies | Tinky Winky | Big Ted | Humphrey B. Bear | Peppa Pig | Bluey | Thomas the Tank Engine | Shrek | Garfield | Snoopy | SpongeBob | The Wiggles | Paddington | Winnie the Pooh | Basil Brush | Sweep | Zippy | Mr Squiggle | ALF | Thunderbirds | Spitting Image | Team America — "A beloved character, but not a Muppet."

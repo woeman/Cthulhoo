@@ -4,44 +4,44 @@ category: geography
 flavor: Megacities glowing along the great rivers. The deep counts their lights from below.
 rules: Any city in mainland China, Hong Kong or Macau, by its current or older English name.
 ---
-1 Beijing | Peking | Peiking | Bejing | Beijin | Beiping | Khanbaliq | Dadu
-1 Shanghai | Shangai
-1 Hong Kong | HK | Kowloon
-2 Shenzhen | Shenzen
-2 Guangzhou | Canton | Kwangchow
-2 Wuhan
-2 Chengdu | Chengtu
-2 Xi'an | Xian | Sian | Chang'an
-2 Macau | Macao | Macao SAR
-2 Chongqing | Chungking
-2 Tianjin | Tientsin
-2 Nanjing | Nanking
-2 Hangzhou | Hangchow
-3 Suzhou | Soochow
-3 Harbin
-3 Qingdao | Tsingtao | Tsingtau
-3 Dalian | Dairen | Port Dalny
-3 Xiamen | Amoy
+1 Beijing | Peking | Peiking | Bejing | Beijin | Beiping | Khanbaliq | Dadu | Pekin | Peping | Cambaluc | Peking City | Beijing City
+1 Shanghai | Shangai | Shanghai City
+1 Hong Kong | HK | Kowloon | Hong Kong SAR | Victoria City | Heung Kong | Xianggang
+2 Shenzhen | Shenzen | Shumchun
+2 Guangzhou | Canton | Kwangchow | Kwangchou | Guangchow
+2 Wuhan | Hankou | Hankow | Wuchang
+2 Chengdu | Chengtu | Chengdo
+2 Xi'an | Xian | Sian | Chang'an | Hsi-an
+2 Macau | Macao | Macao SAR | Aomen | Ou Mun
+2 Chongqing | Chungking | Chongching | Chungching
+2 Tianjin | Tientsin | Tianjing
+2 Nanjing | Nanking | Nanching | Jinling | Jiankang | Nanjin
+2 Hangzhou | Hangchow | Quinsay | Kinsay
+3 Suzhou | Soochow | Suchow
+3 Harbin | Haerbin | Kharbin
+3 Qingdao | Tsingtao | Tsingtau | Chingtao
+3 Dalian | Dairen | Port Dalny | Dalny
+3 Xiamen | Amoy | Hsiamen
 3 Kunming | Yunnan-fu
 3 Guilin | Kweilin
 3 Lhasa | Lasa
-3 Shenyang | Mukden
+3 Shenyang | Mukden | Fengtian | Moukden
 3 Changsha
-3 Zhengzhou
+3 Zhengzhou | Chengchow
 3 Jinan | Tsinan
-3 Ningbo
-3 Fuzhou | Foochow
+3 Ningbo | Ningpo
+3 Fuzhou | Foochow | Fuchow
 3 Hefei
 3 Nanning
-3 Urumqi | Ürümqi | Wulumuqi | Urumchi
-3 Kashgar | Kashi
+3 Urumqi | Ürümqi | Wulumuqi | Urumchi | Tihwa | Dihua
+3 Kashgar | Kashi | Kashghar
 3 Dunhuang
-3 Luoyang
-3 Kaifeng
-3 Datong
+3 Luoyang | Loyang
+3 Kaifeng | Bianliang
+3 Datong | Tatung
 3 Pingyao
 3 Lijiang
-3 Dali
+3 Dali | Xiaguan
 3 Yangshuo
 3 Zhuhai
 3 Dongguan
@@ -50,14 +50,14 @@ rules: Any city in mainland China, Hong Kong or Macau, by its current or older E
 3 Haikou
 3 Shantou | Swatow
 3 Qufu
-3 Changchun
+3 Changchun | Hsinking
 3 Taiyuan | Taiyuen
-3 Shijiazhuang
+3 Shijiazhuang | Shihkiachwang
 3 Lanzhou | Lanchow
-3 Xining
+3 Xining | Sining
 3 Yinchuan
-3 Hohhot | Huhhot | Huhehaote
-3 Guiyang
+3 Hohhot | Huhhot | Huhehaote | Huhehot | Kweisui | Guisui
+3 Guiyang | Kweiyang
 3 Nanchang
 3 Wuxi
 3 Yangzhou
@@ -66,17 +66,27 @@ rules: Any city in mainland China, Hong Kong or Macau, by its current or older E
 3 Yiwu
 3 Zhangjiajie
 3 Chengde
-3 Baotou
+3 Baotou | Paotow
 3 Tangshan
-3 Yichang
+3 Yichang | Ichang
 3 Jingdezhen
-4+ Anshan | Fushun | Jilin | Daqing | Qiqihar | Mudanjiang | Jiamusi | Baoding | Handan | Zibo | Yantai | Weihai | Linyi | Weifang | Xuzhou | Lianyungang | Nantong | Changzhou | Zhenjiang | Huzhou | Jiaxing | Jinhua | Quanzhou | Zhangzhou | Putian | Ganzhou | Jiujiang | Wuhu | Anqing | Huangshan | Xiangyang | Jingzhou | Yueyang | Hengyang | Zhuzhou | Xiangtan | Shaoshan | Zhanjiang | Huizhou | Jiangmen | Zhongshan | Liuzhou | Beihai | Zunyi | Panzhihua | Mianyang | Leshan | Emeishan | Zigong | Yibin | Luzhou | Nanchong | Xianyang | Baoji | Yan'an / Yanan | Tianshui | Jiayuguan | Golmud | Karamay | Turpan | Hotan | Shigatse | Kaili | Yuxi | Jinghong
+4+ Anshan | Fushun | Jilin | Daqing | Qiqihar / Tsitsihar | Mudanjiang | Jiamusi | Baoding / Paoting | Handan | Zibo | Yantai / Chefoo / Zhifu | Weihai / Weihaiwei | Linyi | Weifang | Xuzhou | Lianyungang | Nantong | Changzhou | Zhenjiang / Chinkiang | Huzhou | Jiaxing | Jinhua | Quanzhou / Zaitun / Zayton | Zhangzhou | Putian | Ganzhou | Jiujiang / Kiukiang | Wuhu | Anqing | Huangshan / Tunxi | Xiangyang | Jingzhou / Shashi / Jiangling | Yueyang / Yochow | Hengyang | Zhuzhou | Xiangtan | Shaoshan | Zhanjiang | Huizhou | Jiangmen / Kongmoon | Zhongshan | Liuzhou | Beihai / Pakhoi | Zunyi | Panzhihua | Mianyang | Leshan | Emeishan | Zigong | Yibin | Luzhou | Nanchong | Xianyang | Baoji | Yan'an / Yanan / Yenan | Tianshui | Jiayuguan | Golmud / Ge'ermu / Golmo | Karamay | Turpan / Turfan / Tulufan | Hotan / Khotan / Hetian | Shigatse / Xigaze / Rikaze | Kaili | Yuxi | Jinghong / Xishuangbanna / Banna / Sipsongpanna
 6 Kangbashi | Ordos Kangbashi :: A gleaming new district of Ordos built for a million people in the 2000s. For years it stood almost empty, the most famous of China's ghost cities.
-x China | Tibet | Xinjiang | Guangdong | Sichuan | Yunnan | Inner Mongolia | Manchuria | Yangtze | Great Wall :: A province, region or landmark, not a city.
-x Taipei | Tokyo | Seoul | Singapore | Ulaanbaatar | Pyongyang | Hanoi :: A great city, but not in China.
+x China | Tibet | Xinjiang | Guangdong | Sichuan | Yunnan | Inner Mongolia | Manchuria | Yangtze | Great Wall | Shaanxi | Jiangsu | Heilongjiang | Forbidden City | Terracotta Army | Three Gorges | Three Gorges Dam | West Lake | The Bund | Potala Palace :: A province, region or landmark, not a city.
+x Taipei | Tokyo | Seoul | Singapore | Ulaanbaatar | Pyongyang | Hanoi | Vladivostok | Kathmandu | Bangkok | Kuala Lumpur | Manila | Osaka | Kyoto :: A great city, but not in China.
 # Widened 29 Nov 2026
-3+ Shaoguan | Meizhou | Chaozhou | Jieyang | Shanwei | Heyuan | Qingyuan | Zhaoqing | Yunfu | Maoming | Yangjiang | Wuzhou | Yulin | Guigang | Qinzhou | Fangchenggang | Baise | Hechi | Hezhou | Laibin | Chongzuo | Qujing | Baoshan | Zhaotong | Pu'er | Tengchong | Shangri-La / Zhongdian | Ruili | Liupanshui | Anshun | Tongren | Bijie | Dazhou | Guang'an | Suining | Neijiang | Ya'an | Deyang | Guangyuan | Bazhong | Meishan | Ziyang | Dujiangyan | Kangding | Wanzhou | Fuling | Hanzhong | Ankang | Shangluo | Weinan | Tongchuan | Pingliang | Qingyang | Wuwei | Zhangye | Jiuquan | Dingxi | Longnan | Linxia | Haidong | Shizuishan | Wuzhong | Guyuan | Zhongwei | Ordos | Chifeng | Tongliao | Hulunbuir / Hailar | Manzhouli | Erenhot | Ulanqab | Wuhai | Bayannur
-3+ Anyang | Xinxiang | Jiaozuo | Puyang | Xuchang | Luohe | Sanmenxia | Nanyang | Shangqiu | Xinyang | Zhoukou | Zhumadian | Pingdingshan | Hebi | Dengfeng | Jining | Tai'an / Taian | Liaocheng | Dezhou | Binzhou | Dongying | Rizhao | Zaozhuang | Heze | Laiwu | Penglai | Qinhuangdao | Beidaihe | Zhangjiakou | Langfang | Cangzhou | Hengshui | Xingtai | Xiong'an | Yangquan | Changzhi | Jincheng | Shuozhou | Jinzhong | Yuncheng | Xinzhou | Linfen | Lüliang / Luliang
+3+ Shaoguan | Meizhou | Chaozhou | Jieyang | Shanwei | Heyuan | Qingyuan | Zhaoqing | Yunfu | Maoming | Yangjiang | Wuzhou / Wuchow | Yulin | Guigang | Qinzhou | Fangchenggang | Baise | Hechi | Hezhou | Laibin | Chongzuo | Qujing | Baoshan | Zhaotong | Pu'er / Simao / Szemao | Tengchong / Tengyueh | Shangri-La / Zhongdian | Ruili | Liupanshui | Anshun | Tongren | Bijie | Dazhou | Guang'an | Suining | Neijiang | Ya'an | Deyang | Guangyuan | Bazhong | Meishan | Ziyang | Dujiangyan | Kangding | Wanzhou / Wanhsien / Wanxian | Fuling | Hanzhong | Ankang | Shangluo | Weinan | Tongchuan | Pingliang | Qingyang | Wuwei | Zhangye | Jiuquan | Dingxi | Longnan | Linxia | Haidong | Shizuishan | Wuzhong | Guyuan | Zhongwei | Ordos | Chifeng | Tongliao | Hulunbuir / Hailar | Manzhouli | Erenhot | Ulanqab | Wuhai | Bayannur
+3+ Anyang | Xinxiang | Jiaozuo | Puyang | Xuchang | Luohe | Sanmenxia | Nanyang | Shangqiu | Xinyang | Zhoukou | Zhumadian | Pingdingshan | Hebi | Dengfeng | Jining | Tai'an / Taian | Liaocheng | Dezhou | Binzhou | Dongying | Rizhao | Zaozhuang | Heze | Laiwu | Penglai | Qinhuangdao | Beidaihe | Zhangjiakou / Kalgan | Langfang | Cangzhou | Hengshui | Xingtai | Xiong'an | Yangquan | Changzhi | Jincheng | Shuozhou | Jinzhong | Yuncheng | Xinzhou | Linfen | Lüliang / Luliang
 3+ Huai'an / Huaian | Yancheng | Taizhou | Suqian | Kunshan | Changshu | Zhangjiagang | Jiangyin | Yixing | Wujiang | Zhoushan | Lishui | Quzhou | Wenling | Hengdian | Wuzhen | Tongxiang | Haining | Bengbu | Huainan | Huaibei | Ma'anshan / Maanshan | Tongling | Chuzhou | Fuyang | Lu'an | Bozhou | Chizhou | Xuancheng | Pingxiang | Xinyu | Yingtan | Ji'an | Yichun | Shangrao | Lushan | Longyan | Sanming | Nanping | Ningde | Wuyishan
-3+ Shiyan | Xiaogan | Huanggang | Xianning | Suizhou | Enshi | Ezhou | Huangshi | Jingmen | Shennongjia | Changde | Yiyang | Loudi | Shaoyang | Huaihua | Fenghuang | Chenzhou | Yongzhou | Siping | Liaoyuan | Tonghua | Baishan | Songyuan | Baicheng | Yanji | Hunchun | Dandong | Jinzhou | Yingkou | Fuxin | Liaoyang | Panjin | Tieling | Chaoyang | Huludao | Benxi | Lushun | Jixi | Hegang | Shuangyashan | Qitaihe | Heihe | Suihua | Mohe
-3+ Nyingchi | Qamdo / Chamdo | Nagqu | Gyantse | Tsetang / Zedang | Delingha | Yushu | Korla | Aksu | Yining / Ghulja | Altay | Hami / Kumul | Shihezi | Kuqa | Bole | Tacheng | Kuytun | Changji | Yarkand / Shache | Artux | Danzhou | Qionghai | Wenchang | Wanning | Boao | Sansha
+3+ Shiyan | Xiaogan | Huanggang | Xianning | Suizhou | Enshi | Ezhou | Huangshi | Jingmen | Shennongjia | Changde | Yiyang | Loudi | Shaoyang | Huaihua | Fenghuang | Chenzhou | Yongzhou | Siping | Liaoyuan | Tonghua | Baishan | Songyuan | Baicheng | Yanji | Hunchun | Dandong / Antung / Andong | Jinzhou | Yingkou / Newchwang | Fuxin | Liaoyang | Panjin | Tieling | Chaoyang | Huludao | Benxi | Lushun / Port Arthur / Ryojun | Jixi | Hegang | Shuangyashan | Qitaihe | Heihe | Suihua | Mohe
+3+ Nyingchi / Linzhi | Qamdo / Chamdo | Nagqu | Gyantse / Gyangze | Tsetang / Zedang | Delingha | Yushu | Korla / Kuerle | Aksu | Yining / Ghulja / Kuldja / Kulja | Altay | Hami / Kumul | Shihezi | Kuqa | Bole | Tacheng | Kuytun | Changji | Yarkand / Shache | Artux | Danzhou | Qionghai | Wenchang | Wanning | Boao | Sansha
+# Widened 4 Dec 2026 (N39)
+3+ Jiyuan | Gongyi | Xinzheng | Shouguang | Zoucheng | Longkou | Laizhou | Rongcheng | Jimo | Jiaozhou / Kiaochow | Zhuozhou | Dingzhou | Renqiu | Shanhaiguan | Jiexiu | Xiaoyi | Fenyang | Wutaishan / Wutai | Xilinhot | Ulanhot | Arxan / Arshan | Dongsheng | Wafangdian | Pulandian | Xingcheng | Meihekou | Tumen | Gongzhuling | Suifenhe | Wudalianchi | Hulin | Hailin | Ning'an | Acheng
+3+ Jinjiang | Shishi | Cixi | Yuyao | Zhuji | Dongyang | Rui'an | Yueqing | Taicang | Jishou | Liuyang | Liling | Ruijin | Jinggangshan | Xiantao | Tianmen | Qianjiang | Wudangshan / Wudang | Wuyuan | Xingyi | Duyun | Renhuai / Maotai / Moutai | Lincang | Chuxiong | Mengzi | Gejiu | Jianshui | Wenshan | Mangshi / Luxi | Langzhong | Xichang | Barkam / Ma'erkang | Guanghan | Songpan | Jiuzhaigou | Huayin | Hancheng | Lintong | Jinchang | Baiyin | Hezuo | Xiahe | Yumen | Lingwu | Qingtongxia | Wuzhishan | Dongfang | Lingshui | Dongxing | Yongchuan | Hechuan | Jiangjin | Fengjie | Wujiaqu | Alashankou | Khorgas / Horgos | Fukang | Tashkurgan | Shannan / Lhoka | Shiquanhe / Ngari | Tingri | Zhangmu
+4+~ Tsuen Wan | Sha Tin | Tuen Mun | Yuen Long | Tai Po | Tseung Kwan O | Tung Chung | Mong Kok | Causeway Bay | Lantau | Taipa | Coloane | Cotai :: A town or district of Hong Kong or Macau rather than the city itself. The deep allows it.
+4+~ Zhouzhuang | Tongli | Xitang | Nanxun | Luzhi | Zhujiajiao :: A canal town rather than a city, but the deep lets it drift in.
+4~ Xanadu :: Kublai Khan's summer capital, now grassy ruins in Inner Mongolia. The deep allows it.
+4~ Kowloon Walled City | Walled City :: Torn down in 1994, once the most crowded place on Earth. The deep allows it.
+6 Fengdu | Fengdu Ghost City | Ghost City | Ghost City of Fengdu :: A town on the Yangtze known as the Ghost City, its hillside temples built for judging the dead. Pilgrims cross its bridges holding one breath.
+x Cathay | Middle Kingdom :: An old name for China itself, not a city.
+x Chinatown :: A neighbourhood far from China, not a city in it.
