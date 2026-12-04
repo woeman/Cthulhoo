@@ -32,7 +32,9 @@
    "aliases": [
     "Leg before wicket",
     "Leg before",
-    "Leg before the wicket"
+    "Leg before the wicket",
+    "Plumb",
+    "Plumb LBW"
    ],
    "tier": 1
   },
@@ -71,7 +73,9 @@
    "answer": "Bat",
    "aliases": [
     "Cricket bat",
-    "Willow"
+    "Willow",
+    "English willow",
+    "Kashmir willow"
    ],
    "tier": 1
   },
@@ -170,6 +174,9 @@
   },
   {
    "answer": "Hat-trick",
+   "aliases": [
+    "Hat trick ball"
+   ],
    "tier": 2
   },
   {
@@ -186,7 +193,8 @@
    "aliases": [
     "Boundary",
     "Fours",
-    "Boundaries"
+    "Boundaries",
+    "Boundary four"
    ],
    "tier": 2
   },
@@ -202,7 +210,8 @@
    "tier": 2,
    "aliases": [
     "Maiden over",
-    "Maidens"
+    "Maidens",
+    "Wicket maiden"
    ]
   },
   {
@@ -264,7 +273,9 @@
    "aliases": [
     "Leggie",
     "Leg break",
-    "Leg spinner"
+    "Leg spinner",
+    "Wrist spin",
+    "Wrist spinner"
    ]
   },
   {
@@ -273,7 +284,8 @@
    "aliases": [
     "Off break",
     "Off spinner",
-    "Finger spin"
+    "Finger spin",
+    "Finger spinner"
    ]
   },
   {
@@ -376,6 +388,9 @@
   },
   {
    "answer": "Powerplay",
+   "aliases": [
+    "Powerplay overs"
+   ],
    "tier": 2
   },
   {
@@ -400,6 +415,9 @@
   },
   {
    "answer": "Nightwatchman",
+   "aliases": [
+    "Nightwatch"
+   ],
    "tier": 3
   },
   {
@@ -407,7 +425,8 @@
    "aliases": [
     "Rabbit",
     "Tail",
-    "Bunny"
+    "Bunny",
+    "Walking wicket"
    ],
    "tier": 3
   },
@@ -437,6 +456,9 @@
   },
   {
    "answer": "Pinch hitter",
+   "aliases": [
+    "Pinch hit"
+   ],
    "tier": 3
   },
   {
@@ -529,7 +551,9 @@
     "Inside edge",
     "Nicked it",
     "Snick",
-    "Feather"
+    "Feather",
+    "Edge behind",
+    "Get a nick"
    ],
    "tier": 3
   },
@@ -631,7 +655,8 @@
    "answer": "Pair",
    "tier": 3,
    "aliases": [
-    "Spectacles"
+    "Spectacles",
+    "Pair of spectacles"
    ]
   },
   {
@@ -663,7 +688,8 @@
    "tier": 3,
    "aliases": [
     "Triple hundred",
-    "300"
+    "300",
+    "Triple ton"
    ]
   },
   {
@@ -681,7 +707,9 @@
    "answer": "Run rate",
    "tier": 3,
    "aliases": [
-    "Required run rate"
+    "Required run rate",
+    "Target",
+    "Asking rate"
    ]
   },
   {
@@ -731,14 +759,17 @@
    "aliases": [
     "Ashes series",
     "Ashes urn",
-    "Little urn"
+    "Little urn",
+    "Urn"
    ],
    "tier": 3
   },
   {
    "answer": "Baggy green",
    "aliases": [
-    "Baggy greens"
+    "Baggy greens",
+    "Baggy green cap",
+    "Baggy"
    ],
    "tier": 3
   },
@@ -862,7 +893,8 @@
     "Lunch",
     "Drinks break",
     "Drinks",
-    "Stumps drawn"
+    "Stumps drawn",
+    "Close of play"
    ],
    "tier": 3
   },
@@ -892,7 +924,8 @@
    "tier": 2,
    "aliases": [
     "Backward point",
-    "Cover point"
+    "Cover point",
+    "Deep backward point"
    ]
   },
   {
@@ -1066,7 +1099,9 @@
     "Overthrows",
     "All run four",
     "Five penalty runs",
-    "Penalty runs"
+    "Penalty runs",
+    "Run two",
+    "Stolen single"
    ]
   },
   {
@@ -1128,7 +1163,11 @@
     "Sticky wicket",
     "Sticky dog",
     "Turner",
-    "Raging turner"
+    "Raging turner",
+    "Dead pitch",
+    "Bunsen",
+    "Bunsen burner",
+    "Minefield"
    ]
   },
   {
@@ -1203,7 +1242,8 @@
     "Coin toss",
     "Bat first",
     "Bowl first",
-    "Put in to bat"
+    "Put in to bat",
+    "Won the toss"
    ]
   },
   {
@@ -1244,12 +1284,18 @@
     "Short of a length",
     "Full",
     "Short ball",
-    "Short-pitched"
+    "Short-pitched",
+    "Length",
+    "Line"
    ]
   },
   {
    "answer": "Corridor of uncertainty",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Fourth stump",
+    "Channel"
+   ]
   },
   {
    "answer": "Fourth stump line",
@@ -1283,7 +1329,9 @@
     "Block",
     "Blocker",
     "Stonewall",
-    "Stonewaller"
+    "Stonewaller",
+    "Grind",
+    "Graft"
    ]
   },
   {
@@ -1313,7 +1361,12 @@
     "Heave",
     "Agricultural shot",
     "Cow shot",
-    "Hoick"
+    "Hoick",
+    "Tonk",
+    "Tonked",
+    "Biff",
+    "Swipe",
+    "Carted"
    ]
   },
   {
@@ -1322,7 +1375,8 @@
    "aliases": [
     "Leg glance",
     "Flick",
-    "Wristy flick"
+    "Wristy flick",
+    "Clip off the pads"
    ]
   },
   {
@@ -1391,7 +1445,8 @@
    "tier": 3,
    "aliases": [
     "Sun hat",
-    "Floppy hat"
+    "Floppy hat",
+    "Test cap"
    ]
   },
   {
@@ -1479,7 +1534,8 @@
     "New Year's Test",
     "Pink Test",
     "Gabba Test",
-    "Day-night Test"
+    "Day-night Test",
+    "Pink ball Test"
    ]
   },
   {
@@ -1708,6 +1764,329 @@
    "aliases": [
     "Number three",
     "Second drop"
+   ]
+  },
+  {
+   "answer": "Ranji Trophy",
+   "tier": 3
+  },
+  {
+   "answer": "Zooter",
+   "tier": 3
+  },
+  {
+   "answer": "Teesra",
+   "tier": 3
+  },
+  {
+   "answer": "Mystery spin",
+   "tier": 3,
+   "aliases": [
+    "Mystery spinner",
+    "Mystery ball"
+   ]
+  },
+  {
+   "answer": "Rough",
+   "tier": 3,
+   "aliases": [
+    "Footmarks"
+   ]
+  },
+  {
+   "answer": "Outfield",
+   "tier": 3
+  },
+  {
+   "answer": "Inside out",
+   "tier": 3,
+   "aliases": [
+    "Inside-out shot"
+   ]
+  },
+  {
+   "answer": "Through the gate",
+   "tier": 3,
+   "aliases": [
+    "Bowled through the gate"
+   ]
+  },
+  {
+   "answer": "Played on",
+   "tier": 3,
+   "aliases": [
+    "Chopped on",
+    "Dragged on"
+   ]
+  },
+  {
+   "answer": "Soft signal",
+   "tier": 3
+  },
+  {
+   "answer": "Benefit of the doubt",
+   "tier": 3
+  },
+  {
+   "answer": "Dead ball",
+   "tier": 3
+  },
+  {
+   "answer": "Groundsman",
+   "tier": 3,
+   "aliases": [
+    "Curator",
+    "Pitch curator"
+   ]
+  },
+  {
+   "answer": "Super sopper",
+   "tier": 3
+  },
+  {
+   "answer": "Fielding circle",
+   "tier": 3,
+   "aliases": [
+    "30-yard circle",
+    "Thirty-yard circle",
+    "Inner ring",
+    "Fielding restrictions"
+   ]
+  },
+  {
+   "answer": "Debut",
+   "tier": 3,
+   "aliases": [
+    "Debutant"
+   ]
+  },
+  {
+   "answer": "Sweet spot",
+   "tier": 3,
+   "aliases": [
+    "Middle of the bat",
+    "Meat of the bat"
+   ]
+  },
+  {
+   "answer": "Toe of the bat",
+   "tier": 3,
+   "aliases": [
+    "Toe"
+   ]
+  },
+  {
+   "answer": "Splice",
+   "tier": 3
+  },
+  {
+   "answer": "Bat handle",
+   "tier": 3,
+   "aliases": [
+    "Handle"
+   ]
+  },
+  {
+   "answer": "Blade",
+   "tier": 3
+  },
+  {
+   "answer": "Shoulder of the bat",
+   "tier": 3
+  },
+  {
+   "answer": "Bat grip",
+   "tier": 3,
+   "aliases": [
+    "Grip"
+   ]
+  },
+  {
+   "answer": "Linseed oil",
+   "tier": 3
+  },
+  {
+   "answer": "Knocking in",
+   "tier": 3,
+   "aliases": [
+    "Knock in",
+    "Knocking in the bat"
+   ]
+  },
+  {
+   "answer": "Mongoose bat",
+   "tier": 3
+  },
+  {
+   "answer": "Cricket jumper",
+   "tier": 3,
+   "aliases": [
+    "Cricket sweater"
+   ]
+  },
+  {
+   "answer": "Aluminium bat",
+   "aliases": [
+    "ComBat",
+    "Aluminum bat"
+   ],
+   "tier": 4,
+   "lore": "Dennis Lillee walked out with one in a 1979 Test. England complained, umpires argued, and Lillee threw it away. Bats must be wood ever since."
+  },
+  {
+   "answer": "Tape ball",
+   "tier": 3,
+   "aliases": [
+    "Tape-ball cricket"
+   ]
+  },
+  {
+   "answer": "Tennis ball cricket",
+   "tier": 3
+  },
+  {
+   "answer": "Indoor cricket",
+   "tier": 3
+  },
+  {
+   "answer": "French cricket",
+   "tier": 3
+  },
+  {
+   "answer": "Kanga cricket",
+   "tier": 3
+  },
+  {
+   "answer": "Last man stands",
+   "tier": 3
+  },
+  {
+   "answer": "Six and out",
+   "tier": 3
+  },
+  {
+   "answer": "One hand one bounce",
+   "tier": 3
+  },
+  {
+   "answer": "Electric wicket",
+   "tier": 3,
+   "aliases": [
+    "Auto wicket keeper",
+    "Automatic wicketkeeper"
+   ]
+  },
+  {
+   "answer": "Wheelie bin",
+   "tier": 3,
+   "aliases": [
+    "Wheelie bin wicket"
+   ]
+  },
+  {
+   "answer": "Esky",
+   "tier": 3,
+   "aliases": [
+    "Esky wicket"
+   ]
+  },
+  {
+   "answer": "Can't get out first ball",
+   "tier": 3,
+   "aliases": [
+    "Can't be out first ball"
+   ]
+  },
+  {
+   "answer": "Hit and giggle",
+   "tier": 3,
+   "aliases": [
+    "Slog and giggle"
+   ]
+  },
+  {
+   "answer": "Skier",
+   "tier": 3,
+   "aliases": [
+    "Skied",
+    "Sky ball"
+   ]
+  },
+  {
+   "answer": "Dolly",
+   "tier": 3,
+   "aliases": [
+    "Dolly catch",
+    "Sitter"
+   ]
+  },
+  {
+   "answer": "Dropped catch",
+   "tier": 3,
+   "aliases": [
+    "Drop",
+    "Grassed",
+    "Put down",
+    "Butterfingers"
+   ]
+  },
+  {
+   "answer": "Boundary catch",
+   "tier": 3,
+   "aliases": [
+    "Relay catch"
+   ]
+  },
+  {
+   "answer": "Screamer",
+   "tier": 3,
+   "aliases": [
+    "Blinder",
+    "Worldie"
+   ]
+  },
+  {
+   "answer": "Direct hit",
+   "tier": 3,
+   "aliases": [
+    "Shy at the stumps"
+   ]
+  },
+  {
+   "answer": "Backing up",
+   "tier": 3
+  },
+  {
+   "answer": "Yes no wait sorry",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The four calls of a run-out in the making. The deep has heard them all. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "It's not cricket",
+   "tier": 3,
+   "aliases": [
+    "Not cricket"
+   ],
+   "lenient": [
+    {
+     "line": "A saying about the game rather than a term in it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Gentleman's game",
+   "tier": 3,
+   "aliases": [
+    "Gentlemen's game"
+   ],
+   "lenient": [
+    {
+     "line": "A saying about the game rather than a term in it. The deep counts it."
+    }
    ]
   }
  ],

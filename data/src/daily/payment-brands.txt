@@ -4,7 +4,7 @@ category: misc
 flavor: The deep accepts every form of tribute. Tap, swipe or sign in blood.
 rules: Any card network, card, digital wallet, buy-now-pay-later firm or payment app, by brand.
 ---
-1 Visa | VISA | Visa card | Visa Debit | Visa Credit | Visa Electron | Visa Infinite | Visa Platinum | Visa Signature | Visa Gold | Visa prepaid | Viza
+1 Visa | VISA | Visa card | Visa Debit | Visa Credit | Visa Electron | Visa Infinite | Visa Platinum | Visa Signature | Visa Gold | Visa prepaid | Viza | Visa gift card
 1 Mastercard | MasterCard | Master Card | Master | Mastercard Debit | Maestro | Cirrus | Master card | Mastercard World | World Elite Mastercard | Mastercharge
 1+ American Express / Amex Gold | Amex / AmEx / AMEX / Am Ex / Amex card | Centurion | Black Card / Amex Black
 1 PayPal | Paypal | Pay Pal | PayPal Pay Later
@@ -21,25 +21,25 @@ rules: Any card network, card, digital wallet, buy-now-pay-later firm or payment
 2 Cash App | Square Cash | Cashapp | Square | Block | Square reader | Square terminal
 2 Stripe
 2 JCB | Japan Credit Bureau | JCB card
-2 UnionPay | Union Pay | China UnionPay | CUP
+2 UnionPay | Union Pay | China UnionPay | CUP | UnionPay QuickPass | Cloud QuickPass | QuickPass
 2 Alipay | Ali Pay | Alipay HK | Ant Pay | Alipay plus
 2 WeChat Pay | Wechat Pay | WeChatPay | Weixin Pay | Tenpay | Weixin
 2 BPAY | Bpay | B Pay | B-Pay
 2 PayID | Pay ID | Osko | NPP | New Payments Platform
 3+ Humm / Hummgroup / Humm90 | Flexigroup | Oxipay | Bundll | Openpay | Latitude Pay / LatitudePay | Laybuy
-3+ Latitude / Latitude Financial / Latitude Gem / Gem Visa | GE Money | Go Mastercard | 28 Degrees / 28 Degrees Mastercard / 28 Degrees card / Coles Mastercard | Woolworths card | Qantas Money / Qantas card | Virgin Money
+3+ Latitude / Latitude Financial / Latitude Gem / Gem Visa | GE Money | Go Mastercard | 28 Degrees / 28 Degrees Mastercard / 28 Degrees card / Coles Mastercard | Woolworths card | Qantas Money / Qantas card / Qantas Amex / Qantas American Express / Qantas Travel Money | Virgin Money
 3+ Zelle | Wise | TransferWise | Revolut | Western Union | MoneyGram / Money Gram | Remitly | WorldRemit | OFX | Payoneer
 3+ Paytm | PhonePe | UPI / Unified Payments Interface | M-Pesa / MPesa / M Pesa | Pix / PIX | Paystack | Flutterwave | GCash | GrabPay / Grab Pay | Dana | OVO | GoPay | Touch n Go / TNG eWallet | PayNow | PayMe | Kakao Pay | Naver Pay | Line Pay | PayPay | Rakuten Pay | Suica | Octopus / Octopus card
 3+ Opal / Opal card | Myki / myki | Go Card / go card | Oyster / Oyster card | SmartRider | MetroCard / Metro Card
-3+ Amazon Pay | Shop Pay / ShopPay / Shopify Pay | Meta Pay | Facebook Pay | Microsoft Pay | Click to Pay | Masterpass | Visa Checkout
+3+ Amazon Pay | Shop Pay / ShopPay / Shopify Pay / Shopify Payments | Meta Pay | Facebook Pay | Microsoft Pay | Click to Pay | Masterpass | Visa Checkout
 2 Bitcoin | Crypto | Crypto.com card | Coinbase Card | Binance Card | BTC | BNB
-3+ Barclaycard / Barclays card | Capital One | Chase Sapphire / Sapphire | Citi / Citibank card / Citi card | Amex Platinum / Platinum card | Gold card / Gold Amex | Bankcard / BankAmericard / BankAmericard Visa / Bankcard Australia | Access card / Access
-3+ Up | Up Bank | ING | Macquarie card | CommBank / Commbank | NetBank | Westpac | ANZ | NAB | Bankwest | Suncorp | St George | Bendigo Bank | Beem / Beem It / BeemIt
+3+ Barclaycard / Barclays card | Capital One | Chase Sapphire / Sapphire / Chase / Chase card | Citi / Citibank card / Citi card / Citibank | Amex Platinum / Platinum card | Gold card / Gold Amex | Bankcard / BankAmericard / BankAmericard Visa / Bankcard Australia | Access card / Access
+3+ Up | Up Bank | ING | Macquarie card | CommBank / Commbank / CommBank app / CommBank Yello | NetBank | Westpac | ANZ / ANZ Plus / ANZ app | NAB | Bankwest / Bankwest Breeze / Breeze card | Suncorp | St George | Bendigo Bank | Beem / Beem It / BeemIt
 3+ Payright | Brighte | Splitit | Affirm | Sezzle | Afterpay Card | Zip Plus | ApplePayLater | PayPal Pay in 4 | Pay in 4
 3+~ Cheque | Check | Bank transfer | Direct debit | Cash | Money order / Postal order | Traveller's cheque / Travellers cheque / Travelers check :: A way to pay, though not a brand. It counts.
 3 Mondex | Proton | Moneo | Geldkarte
 3+ Carte Bleue / Carte Bancaire / CB | Girocard | EC card | Bancontact | Maestro card | iDEAL / Ideal | Dankort | BankAxept | Swish | Vipps | MobilePay | Twint | Bizum | Multibanco | Blik / BLIK | Sofort | Giropay | Trustly | Satispay | Payconiq
-3+ Elo | Hipercard | RuPay / Rupay | Mir / MIR | Troy | Verve | BC Card | Interswitch | Napas | PromptPay | DuitNow | NETS / Nets | EasyCard | Jaringan Prima | GPN
+3+ Elo | Hipercard | RuPay / Rupay | Mir / MIR | Troy | Verve | BC Card | Interswitch | Napas | PromptPay | DuitNow | NETS / Nets / NETS FlashPay | EasyCard | Jaringan Prima | GPN
 3 Charge card | Charga-Plate | Charga Plate | Charge plate :: Before plastic: little metal plates that department stores issued from the 1930s.
 6+~ Hawala | Hundi | Fei qian | Flying money | Bill of exchange | Lettre de change :: Old ways to send money without moving coin: hawala brokers' trust, Italian bills of exchange, Tang China's "flying money" notes.
 x Card | Credit card | A credit card | Debit | Bank card | Plastic | Tap | Contactless | Wallet | Money :: Which brand? The deep wants a name stamped on the card.
@@ -52,3 +52,29 @@ x Card | Credit card | A credit card | Debit | Bank card | Plastic | Tap | Conta
 3+ Cashrewards | ShopBack | Rakuten / Rakuten Cashback | PayPass / Mastercard PayPass | payWave / Visa payWave | Laybuy NZ | Genoapay | Q Card / Q Mastercard | Farmers card | Gem Visa NZ | Kiwibank | ASB | Westpac NZ | BNZ | Paymark | Windcave / Payment Express | POLi NZ | Prezzy card / Prezzy
 3+~ Bitcoin ATM / Crypto ATM | ATM / Cash machine / Hole in the wall / Cashpoint / Redi teller / Redi Teller / Handybank :: A machine for paying, if not a brand. Counted.
 3~ Libra | Diem :: Facebook's own money, announced in 2019 and dropped in 2022. Counted as a brand that nearly was.
+# Widened 4 Dec 2026 (N30)
+4 Macquarie | Macquarie Bank
+4 Ubank
+5 86 400
+4 Zeller
+4 Smartpay
+5 Limepay
+4 SumUp
+4 Westpac Presto | Presto
+4 BPOINT
+5+ eWAY | Pin Payments
+4 Airwallex
+4+ Travelex | Cash Passport / Travelex Cash Passport
+4 Ultimate gift card | Ultimate card
+4 Steam Wallet
+4+ Atome | Tabby | Tamara | Scalapay | Paidy | Uplift | Katapult | Alma
+5+ Meeza | KNET | InstaPay | Przelewy24 | Neosurf | WebMoney | iPass | Coins.ph | VNPay
+4+ BACS | CHAPS | Bank Giro / Giro
+4+ JazzCash | Easypaisa | bKash | Nagad
+4+ Yoco | SnapScan | Zapper | Kaspi / Kaspi.kz | EZ-Link | JD Pay | T-money
+4 Mada
+5+ Humo | UzCard
+4+ Fitbit Pay | Garmin Pay
+5+ Clover | Elavon | Heartland Payment Systems | Lightspeed Payments
+3+~ IOU | Barter :: A way to pay, though not a brand. It counts.
+4+~ Monopoly money | Galleons / Gringotts | Bottle caps | Imperial credits | Latinum / Gold-pressed latinum | V-Bucks | Robux :: Money from a game or a story, not a brand you can tap. The deep takes it anyway.

@@ -17,7 +17,8 @@
     "Visa Signature",
     "Visa Gold",
     "Visa prepaid",
-    "Viza"
+    "Viza",
+    "Visa gift card"
    ],
    "tier": 1
   },
@@ -179,7 +180,10 @@
    "answer": "UnionPay",
    "aliases": [
     "China UnionPay",
-    "CUP"
+    "CUP",
+    "UnionPay QuickPass",
+    "Cloud QuickPass",
+    "QuickPass"
    ],
    "tier": 2
   },
@@ -280,7 +284,10 @@
    "answer": "Qantas Money",
    "tier": 3,
    "aliases": [
-    "Qantas card"
+    "Qantas card",
+    "Qantas Amex",
+    "Qantas American Express",
+    "Qantas Travel Money"
    ]
   },
   {
@@ -462,7 +469,8 @@
    "answer": "Shop Pay",
    "tier": 3,
    "aliases": [
-    "Shopify Pay"
+    "Shopify Pay",
+    "Shopify Payments"
    ]
   },
   {
@@ -516,7 +524,9 @@
    "answer": "Chase Sapphire",
    "tier": 3,
    "aliases": [
-    "Sapphire"
+    "Sapphire",
+    "Chase",
+    "Chase card"
    ]
   },
   {
@@ -524,7 +534,8 @@
    "tier": 3,
    "aliases": [
     "Citibank card",
-    "Citi card"
+    "Citi card",
+    "Citibank"
    ]
   },
   {
@@ -575,7 +586,11 @@
   },
   {
    "answer": "CommBank",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "CommBank app",
+    "CommBank Yello"
+   ]
   },
   {
    "answer": "NetBank",
@@ -587,7 +602,11 @@
   },
   {
    "answer": "ANZ",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "ANZ Plus",
+    "ANZ app"
+   ]
   },
   {
    "answer": "NAB",
@@ -595,7 +614,11 @@
   },
   {
    "answer": "Bankwest",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Bankwest Breeze",
+    "Breeze card"
+   ]
   },
   {
    "answer": "Suncorp",
@@ -864,7 +887,10 @@
   },
   {
    "answer": "NETS",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "NETS FlashPay"
+   ]
   },
   {
    "answer": "EasyCard",
@@ -1813,6 +1839,335 @@
    "lenient": [
     {
      "line": "Facebook's own money, announced in 2019 and dropped in 2022. Counted as a brand that nearly was."
+    }
+   ]
+  },
+  {
+   "answer": "Macquarie",
+   "aliases": [
+    "Macquarie Bank"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ubank",
+   "tier": 4
+  },
+  {
+   "answer": "86 400",
+   "tier": 5
+  },
+  {
+   "answer": "Zeller",
+   "tier": 4
+  },
+  {
+   "answer": "Smartpay",
+   "tier": 4
+  },
+  {
+   "answer": "Limepay",
+   "tier": 5
+  },
+  {
+   "answer": "SumUp",
+   "tier": 4
+  },
+  {
+   "answer": "Westpac Presto",
+   "aliases": [
+    "Presto"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "BPOINT",
+   "tier": 4
+  },
+  {
+   "answer": "eWAY",
+   "tier": 5
+  },
+  {
+   "answer": "Pin Payments",
+   "tier": 5
+  },
+  {
+   "answer": "Airwallex",
+   "tier": 4
+  },
+  {
+   "answer": "Travelex",
+   "tier": 4
+  },
+  {
+   "answer": "Cash Passport",
+   "tier": 4,
+   "aliases": [
+    "Travelex Cash Passport"
+   ]
+  },
+  {
+   "answer": "Ultimate gift card",
+   "aliases": [
+    "Ultimate card"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Steam Wallet",
+   "tier": 4
+  },
+  {
+   "answer": "Atome",
+   "tier": 4
+  },
+  {
+   "answer": "Tabby",
+   "tier": 4
+  },
+  {
+   "answer": "Tamara",
+   "tier": 4
+  },
+  {
+   "answer": "Scalapay",
+   "tier": 4
+  },
+  {
+   "answer": "Paidy",
+   "tier": 4
+  },
+  {
+   "answer": "Uplift",
+   "tier": 4
+  },
+  {
+   "answer": "Katapult",
+   "tier": 4
+  },
+  {
+   "answer": "Alma",
+   "tier": 4
+  },
+  {
+   "answer": "Meeza",
+   "tier": 5
+  },
+  {
+   "answer": "KNET",
+   "tier": 5
+  },
+  {
+   "answer": "InstaPay",
+   "tier": 5
+  },
+  {
+   "answer": "Przelewy24",
+   "tier": 5
+  },
+  {
+   "answer": "Neosurf",
+   "tier": 5
+  },
+  {
+   "answer": "WebMoney",
+   "tier": 5
+  },
+  {
+   "answer": "iPass",
+   "tier": 5
+  },
+  {
+   "answer": "Coins.ph",
+   "tier": 5
+  },
+  {
+   "answer": "VNPay",
+   "tier": 5
+  },
+  {
+   "answer": "BACS",
+   "tier": 4
+  },
+  {
+   "answer": "CHAPS",
+   "tier": 4
+  },
+  {
+   "answer": "Bank Giro",
+   "tier": 4,
+   "aliases": [
+    "Giro"
+   ]
+  },
+  {
+   "answer": "JazzCash",
+   "tier": 4
+  },
+  {
+   "answer": "Easypaisa",
+   "tier": 4
+  },
+  {
+   "answer": "bKash",
+   "tier": 4
+  },
+  {
+   "answer": "Nagad",
+   "tier": 4
+  },
+  {
+   "answer": "Yoco",
+   "tier": 4
+  },
+  {
+   "answer": "SnapScan",
+   "tier": 4
+  },
+  {
+   "answer": "Zapper",
+   "tier": 4
+  },
+  {
+   "answer": "Kaspi",
+   "tier": 4,
+   "aliases": [
+    "Kaspi.kz"
+   ]
+  },
+  {
+   "answer": "EZ-Link",
+   "tier": 4
+  },
+  {
+   "answer": "JD Pay",
+   "tier": 4
+  },
+  {
+   "answer": "T-money",
+   "tier": 4
+  },
+  {
+   "answer": "Mada",
+   "tier": 4
+  },
+  {
+   "answer": "Humo",
+   "tier": 5
+  },
+  {
+   "answer": "UzCard",
+   "tier": 5
+  },
+  {
+   "answer": "Fitbit Pay",
+   "tier": 4
+  },
+  {
+   "answer": "Garmin Pay",
+   "tier": 4
+  },
+  {
+   "answer": "Clover",
+   "tier": 5
+  },
+  {
+   "answer": "Elavon",
+   "tier": 5
+  },
+  {
+   "answer": "Heartland Payment Systems",
+   "tier": 5
+  },
+  {
+   "answer": "Lightspeed Payments",
+   "tier": 5
+  },
+  {
+   "answer": "IOU",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A way to pay, though not a brand. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Barter",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A way to pay, though not a brand. It counts."
+    }
+   ]
+  },
+  {
+   "answer": "Monopoly money",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Money from a game or a story, not a brand you can tap. The deep takes it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Galleons",
+   "tier": 4,
+   "aliases": [
+    "Gringotts"
+   ],
+   "lenient": [
+    {
+     "line": "Money from a game or a story, not a brand you can tap. The deep takes it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Bottle caps",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Money from a game or a story, not a brand you can tap. The deep takes it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Imperial credits",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Money from a game or a story, not a brand you can tap. The deep takes it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Latinum",
+   "tier": 4,
+   "aliases": [
+    "Gold-pressed latinum"
+   ],
+   "lenient": [
+    {
+     "line": "Money from a game or a story, not a brand you can tap. The deep takes it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "V-Bucks",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Money from a game or a story, not a brand you can tap. The deep takes it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Robux",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Money from a game or a story, not a brand you can tap. The deep takes it anyway."
     }
    ]
   }

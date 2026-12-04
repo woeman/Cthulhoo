@@ -6,14 +6,14 @@ Rules: Any notable man-made canal or ship canal, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (221 answers)
+## Accepted now (262 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (2)
 
 - Suez Canal — Suez | Suez Canal Egypt | Qanat as-Suways | Sues Canal | Suez Kanal
-- Panama Canal — Panama | Panama Kanal | Canal de Panamá
+- Panama Canal — Panama | Panama Kanal | Canal de Panamá | Panama Canal Zone | Canal Zone
 
 ### Tier 2: common (5)
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Corinth Canal — Corinth | Corinthian Canal
 - Manchester Ship Canal — Manchester Canal
 
-### Tier 3: known to fans (194)
+### Tier 3: known to fans (196)
 
 - Canal du Midi — Midi | Canal de Midi | Canal royal en Languedoc
 - Rideau Canal — Rideau | Rideau Canal Skateway
@@ -68,7 +68,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rochdale Canal
 - Huddersfield Narrow Canal — Standedge Tunnel
 - Montgomery Canal
-- Monmouthshire and Brecon Canal — Mon and Brec
+- Monmouthshire and Brecon Canal — Mon and Brec | Brecon Canal
 - Crinan Canal
 - Ulster Canal
 - Grand Canal Ireland — Grand Canal of Ireland
@@ -97,7 +97,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pocklington Canal
 - Ellesmere Port
 - Anderton Boat Lift — Anderton Lift
-- Canal du Centre — Canal du Centre Belgium
+- Canal du Centre — Canal du Centre Belgium | Strépy-Thieu
 - Canal du Nivernais — Nivernais
 - Canal de la Marne au Rhin — Marne–Rhine Canal
 - Canal latéral à la Garonne — Garonne Canal | Canal de Garonne
@@ -106,13 +106,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Canal Saint-Denis
 - Canal d'Orléans
 - Canal de Nantes à Brest — Nantes–Brest Canal
-- Rhône–Rhine Canal
+- Rhône–Rhine Canal — Canal du Rhône au Rhin
 - Ghent–Terneuzen Canal
 - Brussels–Charleroi Canal
 - Strépy-Thieu boat lift
 - Juliana Canal
 - Amsterdam–Rhine Canal
-- Noordhollandsch Kanaal
+- Noordhollandsch Kanaal — North Holland Canal
 - Twentekanaal
 - Dortmund–Ems Canal
 - Elbe–Lübeck Canal
@@ -121,10 +121,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Teltow Canal
 - Landwehr Canal — Landwehrkanal
 - Ludwig Canal — Ludwig-Donau-Main-Kanal | Fossa Carolina | Charlemagne's canal
-- Danube–Tisza–Danube Canal
+- Danube–Tisza–Danube Canal — Danube–Tisa–Danube Canal | Danube-Tisa-Danube | Danube-Tisza-Danube
 - Canal of Corinth
 - Canale Grande — Grand Canal Venice
-- Naviglio — Navigli | Naviglio Grande | Naviglio Pavese | Milan canals
+- Naviglio — Navigli | Naviglio Grande | Naviglio Pavese | Milan canals | Martesana | Naviglio Martesana
 - Canale di Cavour — Cavour Canal
 - Canal de Castilla
 - Canal Imperial de Aragón — Imperial Canal of Aragon
@@ -135,7 +135,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Augustów Canal
 - Elbląg Canal — Oberland Canal
 - Bega Canal
-- Volga–Baltic Waterway — Mariinsk Canal System
+- Volga–Baltic Waterway — Mariinsk Canal System | Mariinsk
 - Twente Canal
 - Chesapeake and Ohio Canal — C&O Canal
 - Delaware and Raritan Canal — D&R Canal
@@ -155,11 +155,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blackstone Canal
 - Lachine Canal
 - Trent–Severn Waterway — Trent-Severn
-- Sault Ste Marie Canal — Soo Locks | Sault Locks
+- Sault Ste Marie Canal — Soo Locks | Sault Locks | Sault Canal
 - Murray Canal
 - Shubenacadie Canal
 - Chambly Canal
-- Gulf Intracoastal Waterway — Intracoastal Waterway | Atlantic Intracoastal Waterway
+- Gulf Intracoastal Waterway — Intracoastal Waterway | Atlantic Intracoastal Waterway | ICW
 - Tennessee–Tombigbee Waterway — Tenn-Tom
 - All-American Canal
 - Los Angeles Aqueduct
@@ -174,7 +174,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dujiangyan
 - Hongqi Canal — Red Flag Canal
 - South–North Water Transfer — South-North Water Transfer Project
-- Bangkok canals — Khlongs | Klongs | Khlong | Khlong Saen Saep
+- Bangkok canals — Khlongs | Klongs | Khlong | Khlong Saen Saep | Bangkok klongs
 - Damnoen Saduak — Floating market
 - Suzhou canals — Venice of the East
 - Shanghai Suzhou Creek
@@ -195,7 +195,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Qanat — Qanats | Karez
 - Nahrawan Canal
 - Royal Canal of Babylon — Nahr Malka
-- Mandurah canals
+- Mandurah canals — Port Mandurah
 - Port Adelaide canals
 - Patterson Lakes
 - Sydney canals — Alexandra Canal | Alexandra Canal Sydney | Shea's Creek canal
@@ -219,8 +219,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Diolkos
 - Fossdyke
 - Ever Given
+- Nyhavn
+- Gowanus Canal — Gowanus
 
-### Tier 4: obscure (19)
+### Tier 4: obscure (35)
 
 - White Sea–Baltic Canal — White Sea Canal | Belomorkanal | White Sea–Baltic | Stalin White Sea–Baltic Canal | Belomor
 - Volga–Don Canal — Lenin Volga–Don Canal
@@ -241,14 +243,58 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bosphorus — Bosporus | Dardanelles | Strait of Gibraltar | Strait of Hormuz | Strait of Malacca | Panama Isthmus
 - Mars canals — Martian canals | Canals of Mars | Canali
 - Root canal — Ear canal | Alimentary canal | Birth canal
+- Iron Cove Creek — Iron Cove Creek canal | Dobroyd Canal
+- Gold Coast canal estates — Isle of Capri | Sanctuary Cove | Florida Gardens | Chevron Island | Paradise Point | Sovereign Islands | Hope Island
+- Noosa canals — Noosa Sound | Noosa Waters
+- Mooloolaba canals
+- Pelican Waters canals — Pelican Waters
+- Dawesville Cut — Dawesville Channel
+- Mulwala Canal
+- Murrumbidgee Main Canal — MIA Main Canal | Main Canal
+- Canal de Saint-Quentin — St Quentin Canal
+- Nieuwe Waterweg — New Waterway
+- Ghent canals
+- Utrecht canals
+- The Kelpies
+- Lake Washington Ship Canal
+- Narmada Canal — Sardar Sarovar canal
+- Suez Crisis
+
+### Tier 5: expert (23)
+
+- Coleambally canal — Coleambally
+- Waranga Western Channel
+- Ord irrigation channel — M1 channel
+- Fossa Drusiana
+- Ladoga Canal
+- Dnieper–Bug Canal
+- Bydgoszcz Canal
+- Gliwice Canal
+- Rhine–Herne Canal
+- Wesel–Datteln Canal
+- Södertälje Canal
+- Brenta Canal — Riviera del Brenta
+- Ulverston Canal
+- Monkland Canal
+- Lagan Canal — Lagan Navigation
+- Cross Florida Barge Canal
+- Ibrahimia Canal
+- Sheikh Zayed Canal
+- El Salam Canal — Peace Canal
+- Great Fergana Canal
+- Agra Canal
+- Western Yamuna Canal
+- Vinh Te Canal
 
 ### Tier 6: rare jackpots (1)
 
 - Canal of the Pharaohs — Necho's Canal | Ancient Suez Canal | Necho Canal | Darius Canal | Trajan's Canal | Ptolemy's Canal | Amnis Trajanus
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Canal | Waterway | Lock | River | Channel | Narrowboat | Barge — "Which canal? The deep wants a name."
-- Thames | Nile | Mississippi | Rhine | Danube | Amazon | Murray | English Channel — "A river or a strait, not a man-made canal."
+- Canal | Waterway | Lock | River | Channel | Narrowboat | Barge | Gondola | Canal boat | Houseboat | Channel Tunnel — "Which canal? The deep wants a name."
+- Thames | Nile | Mississippi | Rhine | Danube | Amazon | Murray | English Channel | Yarra | Ord River | Bass Strait — "A river or a strait, not a man-made canal."
+- Aqueduct | Ditch | Levee | Weir | Dam | Reservoir | Drain | Stormwater drain | Sewer | Gutter — "Water in a man-made channel, perhaps, but which canal? The deep wants a name."
+- Fjord | Lagoon | Estuary | Harbour | Harbor | Bay — "Water made by nature, not dug by people."

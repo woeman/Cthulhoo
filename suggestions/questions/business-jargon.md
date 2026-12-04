@@ -6,7 +6,7 @@ Rules: Any buzzword or stock phrase from offices and business-speak, in a few wo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (306 answers)
+## Accepted now (401 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -17,13 +17,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Touch base — Touching base
 - Think outside the box — Outside the box | Thinking outside the box
 - Low-hanging fruit — Low hanging fruits
-- Win-win — Win-win situation
+- Win-win — Win-win situation | Win-win-win
 
 ### Tier 2: common (28)
 
 - Deep dive — Deep diving
 - Take it offline — Offline | Take this offline | Let's take this offline
-- Move the needle — Moving the needle
+- Move the needle — Moving the needle | Move the dial | Needle mover
 - Paradigm shift — Paradigm | Shift the paradigm
 - Leverage — Leveraging | Leveraged
 - Bandwidth — Don't have the bandwidth | No bandwidth
@@ -38,8 +38,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Run it up the flagpole
 - Boil the ocean — Boiling the ocean
 - Pivot — Pivoting
-- Disrupt — Disruptor | Disruption | Disruptive | Disruptive innovation
-- Value add — Added value | Value-added
+- Disrupt — Disruptor | Disruption | Disruptive | Disruptive innovation | Disrupt or die
+- Value add — Added value | Value-added | Value-adding
 - Best practice — Best practices
 - Core competency — Core competencies | Core competence
 - Key takeaway — Takeaways | Key takeaways | Takeaway
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bottom line
 - Ballpark — Ballpark figure | In the ballpark
 
-### Tier 3: known to fans (214)
+### Tier 3: known to fans (240)
 
 - Quick win — Quick wins
 - Game changer
@@ -59,7 +59,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Helicopter view — 30,000-foot view | 10,000 foot view | 50,000 foot view | High level | At a high level
 - Big picture — Big-picture thinking
 - Granular — Granularity
-- Holistic — Holistically
+- Holistic — Holistically | Holistic approach
 - Scalable — Scale | Scalability | At scale | Scale up
 - Streamline — Streamlining
 - Empower — Empowerment | Empowered
@@ -67,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Learnings — Lessons learned | Lessons learnt
 - Onboarding — Onboard
 - Offboarding
-- Headcount
+- Headcount — Headcount freeze | Hiring freeze
 - Right-sizing — Right-size
 - Downsizing
 - Restructure — Restructuring
@@ -116,11 +116,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hustle and grind
 - Crush it — Crushing it
 - Killing it
-- Rockstar — Ninja | Guru | Wizard | Evangelist
+- Rockstar — Ninja | Guru | Wizard | Evangelist | Rockstar developer
 - 10x — 10x engineer | 10x developer
 - Fail fast — Fail fast fail often | Fail forward
 - Move fast and break things
-- Minimum viable product — MVP
+- Minimum viable product — MVP | Proof of concept | POC
 - Product-market fit
 - Go to market — GTM
 - Time to market
@@ -141,24 +141,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Best-in-class — World-class
 - Industry-leading — Market-leading | Market leader
 - Robust — Robust solution
-- Seamless — Seamlessly
-- End-to-end
+- Seamless — Seamlessly | Frictionless
+- End-to-end — E2E
 - Turnkey — Turnkey solution
 - Plug and play
 - Out of the box
 - Solution — Solutions | Solutioning | Solutionise
 - Use case — Use cases
 - Learnings and insights — Insights | Actionable insights
-- Alignment — Aligned | Let's align | Alignment meeting
+- Alignment — Aligned | Let's align | Alignment meeting | Get aligned
 - Cadence — Regular cadence
 - Bandwidth issue
 - Capacity
 - Resource — Resourcing | Under-resourced
-- Upskill — Upskilling | Reskilling
-- Talent — Talent acquisition | Human capital
+- Upskill — Upskilling | Reskilling | Reskill
+- Talent — Talent acquisition | Human capital | Human resources | HR | Headhunting
 - Culture fit — Cultural fit
 - Work-life balance
-- Quiet quitting — Quiet firing
+- Quiet quitting — Quiet firing | Great Resignation
 - Bare minimum Monday
 - Hybrid working — Hybrid
 - WFH — Working from home | Work from home
@@ -179,7 +179,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Socialise — Socialize | Socialise it
 - Swim lane — Swimlanes | Stay in your lane
 - Silo — Silos | Siloed | Break down silos
-- Joined-up thinking — Joined up
+- Joined-up thinking — Joined up | Join the dots | Connect the dots
 - Cross-functional
 - Matrix — Matrix management
 - Ladder up — Ladders up
@@ -199,7 +199,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Escalate — Escalation
 - Hard deadline
 - Due diligence — DD
-- Sanity check
+- Sanity check — Gut check | Reality check | Temperature check | Pulse check
 - Dot the i's and cross the t's — Dot the i's | Cross the t's
 - Tick the box — Tick-box | Box-ticking | Check the box | Checkbox exercise
 - Bells and whistles
@@ -230,8 +230,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Burn — Cash burn
 - Bootstrapping — Bootstrap
 - Pre-revenue — Post-revenue
-- Series A — Seed round | Funding round
-- Hockey stick — Hockey-stick growth
+- Series A — Seed round | Funding round | Seed funding
+- Hockey stick — Hockey-stick growth | J-curve
 - Up and to the right
 - Exponential growth — Hypergrowth | Blitzscaling
 - Network effects — Network effect
@@ -240,7 +240,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eyeballs
 - Engagement — Engagement metrics
 - Stickiness — Sticky
-- Growth mindset — Fixed mindset
+- Growth mindset — Fixed mindset | Abundance mindset | Scarcity mindset
 - Data-driven — Datafication
 - Big data
 - AI-powered — AI first
@@ -249,9 +249,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paradigm-shifting
 - Next-gen — Next generation
 - Future-proof — Future-proofing
-- Purpose-driven — Purpose | Our why | Find your why | Start with why
+- Purpose-driven — Purpose | Our why | Find your why | Start with why | Value-driven | Mission-driven
 - Authentic — Authenticity | Bring your whole self to work
-- Wellness — Wellbeing | Self-care
+- Wellness — Wellbeing | Self-care | Mindfulness
 - Resilience — Resilient
 - Pivot to video
 - Content — Thought leadership content
@@ -266,8 +266,34 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Huddle — Quick huddle
 - Not a problem, an opportunity — It's not a problem, it's an opportunity
 - Pivot table
+- Pilot — Pilot scheme | Pilot programme | Pilot program
+- Iterate — Iteration | Iterating
+- Double down — Doubling down
+- Greenfield — Greenfield project
+- Brownfield
+- Mission statement
+- Vision statement
+- Core values — Company values
+- We're a family — Work family | Work wife | Work husband
+- Burnout
+- Presenteeism
+- Champion — Champion it
+- Change agent
+- Thought partner
+- Bring to the table — Bring something to the table
+- Operationalise — Operationalize
+- Productise — Productize
+- Incentivise — Incentivize
+- 360-degree view — 360 view | 360-degree
+- Run it past — Run it by
+- Bounce ideas off — Bounce it off
+- Spitball — Spitballing
+- One-on-one — 1:1 | One to one
+- Skip level — Skip-level meeting
+- Catch-up — Quick catch-up
+- Check-in
 
-### Tier 4: obscure (57)
+### Tier 4: obscure (126)
 
 - Cascade
 - Tiger team
@@ -281,17 +307,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Unicorn
 - Burn rate
 - Runway
-- North star
+- North star — North Star metric
 - Flywheel
 - Moat
 - Ecosystem
 - Omnichannel
-- Customer journey
+- Customer journey — User journey
 - Thought shower
 - Brainstorm
 - Blamestorming
 - Bleeding edge
-- Cutting edge
+- Cutting edge — State of the art
 - Blamestorm — Blamestorming session
 - Mushroom treatment
 - Seagull manager — Seagull management
@@ -326,6 +352,75 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Golden thread
 - PowerPoint — Deck | Slide deck | Pitch deck
 - Spreadsheet — Excel | Gantt chart
+- Blockchain
+- Web3
+- Scrum master
+- Product owner
+- Sprint review — Sprint planning
+- Backlog
+- Kanban
+- Waterfall
+- Go live
+- Roll out
+- Ship it
+- Market share
+- Mindshare
+- Share of voice
+- Content is king
+- Cash is king
+- Customer-centric — Customer centricity | Customer-obsessed
+- User-centric — Human-centred design | Human-centered design
+- Design thinking
+- Empathy map
+- Persona — Personas
+- Touchpoint — Touchpoints
+- Value chain
+- Root cause — Root cause analysis
+- Five whys
+- PEST — PESTLE
+- Porter's five forces — Five forces
+- Balanced scorecard
+- Baseline
+- Redundancies — Made redundant
+- Let go — Letting go
+- Optimise — Optimize | Optimisation | Optimization
+- Cost-cutting
+- Belt-tightening — Tighten our belts
+- Do more with less
+- Lean and mean
+- Burning platform
+- Firefighting — Putting out fires | Fire drill
+- Bump this — Bumping this
+- Bubble up
+- Float an idea — Float it
+- Laser focus — Laser-focused
+- Elephant in the room
+- Tip of the iceberg
+- Drink from the firehose — Firehose
+- Lift and shift
+- Long pole in the tent
+- Critical path
+- Bottleneck
+- Blocker — Blockers
+- Dependencies
+- Dotted line — Dotted-line reporting
+- Reporting line
+- Org chart
+- Flat structure
+- Holacracy
+- Ownership — Take ownership | Own it
+- Accountability
+- RACI
+- Point person — Go-to person | Single point of contact | SPOC
+- Subject matter expert — SME
+- Influencer — Key opinion leader | KOL
+- Impactful — Make an impact
+- Big hairy audacious goal — BHAG
+- Stretch goal — Stretch target
+- Guardrails
+- IPO
+- Venture capital — VC
+- Angel investor
 
 ### Tier 6: rare jackpots (1)
 

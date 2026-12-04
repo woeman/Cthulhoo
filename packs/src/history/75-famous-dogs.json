@@ -220,7 +220,9 @@
    "answer": "Lucky",
    "tier": 2,
    "aliases": [
-    "Lucky from Bluey"
+    "Lucky from Bluey",
+    "Pizza Dog",
+    "Lucky the Pizza Dog"
    ]
   },
   {
@@ -1220,11 +1222,17 @@
   },
   {
    "answer": "Dog on the Tuckerbox",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Gundagai dog"
+   ]
   },
   {
    "answer": "Bob the Railway Dog",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Railway Bob"
+   ]
   },
   {
    "answer": "Nemo the war dog",
@@ -1309,7 +1317,10 @@
     "Muick",
     "Sandy",
     "Candy",
-    "Vulcan"
+    "Vulcan",
+    "Susan",
+    "Dookie",
+    "Monty"
    ]
   },
   {
@@ -1362,7 +1373,10 @@
   },
   {
    "answer": "Sam from I Am Legend",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Samantha"
+   ]
   },
   {
    "answer": "Shiloh",
@@ -1399,7 +1413,8 @@
    "answer": "Pudsey",
    "tier": 3,
    "aliases": [
-    "Pudsey the dog"
+    "Pudsey the dog",
+    "Ashleigh and Pudsey"
    ]
   },
   {
@@ -1554,7 +1569,8 @@
    "answer": "Rad Heeler",
    "tier": 3,
    "aliases": [
-    "Rad"
+    "Rad",
+    "Uncle Rad"
    ]
   },
   {
@@ -1730,7 +1746,9 @@
   {
    "answer": "Padfoot",
    "aliases": [
-    "Snuffles"
+    "Snuffles",
+    "Sirius Black",
+    "Sirius"
    ],
    "tier": 3,
    "lore": "Sirius Black as a great black dog in Harry Potter."
@@ -1891,6 +1909,371 @@
      "line": "A title with a dog in it. Counted."
     }
    ]
+  },
+  {
+   "answer": "Grandad Mort",
+   "tier": 3,
+   "aliases": [
+    "Mort Heeler"
+   ]
+  },
+  {
+   "answer": "Frisky",
+   "tier": 3
+  },
+  {
+   "answer": "Brandy",
+   "tier": 3,
+   "aliases": [
+    "Aunt Brandy"
+   ]
+  },
+  {
+   "answer": "Wilfred",
+   "tier": 3,
+   "lore": "The Australian comedy in which one man sees his neighbour's dog as a bloke in a dog suit."
+  },
+  {
+   "answer": "Fenton",
+   "aliases": [
+    "Fenton the dog",
+    "Jesus Christ Fenton"
+   ],
+   "tier": 3,
+   "lore": "The Labrador who chased the deer of Richmond Park in 2011, his owner shouting after him all the way."
+  },
+  {
+   "answer": "Seymour",
+   "aliases": [
+    "Seymour from Futurama"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mr Peanutbutter",
+   "aliases": [
+    "Mister Peanutbutter"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ren Hoek",
+   "aliases": [
+    "Ren"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Timmy",
+   "aliases": [
+    "Timmy the dog",
+    "Tim the dog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Scamper",
+   "tier": 4
+  },
+  {
+   "answer": "Shep",
+   "tier": 4,
+   "aliases": [
+    "Old Shep"
+   ]
+  },
+  {
+   "answer": "Petra",
+   "tier": 4
+  },
+  {
+   "answer": "Goldie",
+   "tier": 4
+  },
+  {
+   "answer": "Bonnie",
+   "tier": 4,
+   "aliases": [
+    "Blue Peter dog",
+    "Blue Peter dogs"
+   ]
+  },
+  {
+   "answer": "Schnorbitz",
+   "tier": 5
+  },
+  {
+   "answer": "Mick the Miller",
+   "tier": 4
+  },
+  {
+   "answer": "Yuki",
+   "tier": 4
+  },
+  {
+   "answer": "Rob Roy",
+   "tier": 4
+  },
+  {
+   "answer": "Asta",
+   "tier": 4
+  },
+  {
+   "answer": "Copernicus",
+   "tier": 4
+  },
+  {
+   "answer": "Georgette",
+   "tier": 4
+  },
+  {
+   "answer": "Bruno",
+   "tier": 4
+  },
+  {
+   "answer": "Little Brother",
+   "tier": 4
+  },
+  {
+   "answer": "Belle",
+   "tier": 4
+  },
+  {
+   "answer": "Marbles",
+   "tier": 4
+  },
+  {
+   "answer": "Olaf",
+   "tier": 4
+  },
+  {
+   "answer": "Cosmo",
+   "tier": 4,
+   "aliases": [
+    "Cosmo the Spacedog"
+   ]
+  },
+  {
+   "answer": "Lockjaw",
+   "tier": 4
+  },
+  {
+   "answer": "Sprocket",
+   "tier": 4
+  },
+  {
+   "answer": "Biscuit",
+   "tier": 4
+  },
+  {
+   "answer": "Harry the Dirty Dog",
+   "tier": 4
+  },
+  {
+   "answer": "Martha",
+   "tier": 4,
+   "aliases": [
+    "Martha Speaks"
+   ]
+  },
+  {
+   "answer": "Verdell",
+   "tier": 4
+  },
+  {
+   "answer": "Otis",
+   "aliases": [
+    "Otis the pug",
+    "Milo and Otis"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Cadpig",
+   "tier": 5
+  },
+  {
+   "answer": "Rex the Wonder Dog",
+   "tier": 5
+  },
+  {
+   "answer": "Tracker",
+   "tier": 4
+  },
+  {
+   "answer": "Ella",
+   "tier": 4
+  },
+  {
+   "answer": "Ruff",
+   "tier": 4
+  },
+  {
+   "answer": "Merrylegs",
+   "tier": 4
+  },
+  {
+   "answer": "Fly",
+   "aliases": [
+    "Fly from Babe"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dogmeat",
+   "tier": 4
+  },
+  {
+   "answer": "Duck Hunt dog",
+   "aliases": [
+    "Duck Hunt"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Vincent",
+   "aliases": [
+    "Vincent from Lost"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Hank",
+   "aliases": [
+    "Hank the Cowdog"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Murray",
+   "aliases": [
+    "Murray from Mad About You"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Stella",
+   "tier": 4
+  },
+  {
+   "answer": "Wellington",
+   "tier": 4
+  },
+  {
+   "answer": "Shiro",
+   "tier": 4
+  },
+  {
+   "answer": "Walter",
+   "tier": 4
+  },
+  {
+   "answer": "Growlithe",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon pup rather than a dog, but a named one. The deep pats it."
+    }
+   ]
+  },
+  {
+   "answer": "Arcanine",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon pup rather than a dog, but a named one. The deep pats it."
+    }
+   ]
+  },
+  {
+   "answer": "Rockruff",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon pup rather than a dog, but a named one. The deep pats it."
+    }
+   ]
+  },
+  {
+   "answer": "Lycanroc",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon pup rather than a dog, but a named one. The deep pats it."
+    }
+   ]
+  },
+  {
+   "answer": "Lillipup",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon pup rather than a dog, but a named one. The deep pats it."
+    }
+   ]
+  },
+  {
+   "answer": "Yamper",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon pup rather than a dog, but a named one. The deep pats it."
+    }
+   ]
+  },
+  {
+   "answer": "Houndour",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon pup rather than a dog, but a named one. The deep pats it."
+    }
+   ]
+  },
+  {
+   "answer": "Snubbull",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon pup rather than a dog, but a named one. The deep pats it."
+    }
+   ]
+  },
+  {
+   "answer": "Mr Bigglesworth",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cat. A famous one, certainly. The deep counts it with a hiss."
+    }
+   ]
+  },
+  {
+   "answer": "Grumpy Cat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cat. A famous one, certainly. The deep counts it with a hiss."
+    }
+   ]
+  },
+  {
+   "answer": "Puss in Boots",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cat. A famous one, certainly. The deep counts it with a hiss."
+    }
+   ]
+  },
+  {
+   "answer": "Cheshire Cat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cat. A famous one, certainly. The deep counts it with a hiss."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1909,9 +2292,48 @@
     "Labrador",
     "Kelpie",
     "Poodle",
-    "Dingo"
+    "Dingo",
+    "Cattle dog",
+    "Greyhound",
+    "Bulldog",
+    "Chihuahua",
+    "German Shepherd",
+    "Beagle",
+    "Pug",
+    "Dachshund",
+    "Golden retriever",
+    "Border collie"
    ],
    "reason": "Which dog? The deep wants a name on the collar."
+  },
+  {
+   "answer": "Hot dog",
+   "aliases": [
+    "Corn dog",
+    "Sausage dog"
+   ],
+   "reason": "A dog you eat, not one you walk."
+  },
+  {
+   "answer": "Coyote",
+   "aliases": [
+    "Jackal",
+    "Hyena",
+    "Fox"
+   ],
+   "reason": "A wild cousin, not anyone's dog."
+  },
+  {
+   "answer": "Mushu",
+   "aliases": [
+    "Abu",
+    "Pascal",
+    "Rajah",
+    "Sebastian",
+    "Meeko",
+    "Flounder"
+   ],
+   "reason": "A Disney sidekick, but not a dog."
   }
  ],
  "section": "World"

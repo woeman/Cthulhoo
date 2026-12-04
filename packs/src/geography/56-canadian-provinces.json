@@ -24,7 +24,8 @@
     "La Belle Province",
     "Quebeck",
     "Kebec",
-    "Quebek"
+    "Quebek",
+    "Que"
    ],
    "tier": 1
   },
@@ -34,7 +35,8 @@
     "BC",
     "Brit Columbia",
     "British Colombia",
-    "Province of British Columbia"
+    "Province of British Columbia",
+    "Beautiful British Columbia"
    ],
    "tier": 1
   },
@@ -43,7 +45,8 @@
    "aliases": [
     "AB",
     "Alta",
-    "Albera"
+    "Albera",
+    "Wild Rose Country"
    ],
    "tier": 2
   },
@@ -53,7 +56,9 @@
     "NS",
     "Nova Scocia",
     "Nova Scotsia",
-    "Nouvelle-Écosse"
+    "Nouvelle-Écosse",
+    "Canada's Ocean Playground",
+    "Bluenose country"
    ],
    "tier": 2
   },
@@ -63,7 +68,8 @@
     "MB",
     "Man.",
     "Manatoba",
-    "Manitobah"
+    "Manitobah",
+    "Friendly Manitoba"
    ],
    "tier": 2
   },
@@ -76,7 +82,8 @@
     "Saskachewan",
     "Saskatchewen",
     "Saskatchwan",
-    "Saskachawan"
+    "Saskachawan",
+    "Land of Living Skies"
    ],
    "tier": 3
   },
@@ -119,7 +126,12 @@
     "PE",
     "Prince Edward Isle",
     "Île-du-Prince-Édouard",
-    "Prince Edwards Island"
+    "Prince Edwards Island",
+    "Isle St John",
+    "Île Saint-Jean",
+    "St John's Island",
+    "Garden of the Gulf",
+    "Spud Island"
    ],
    "tier": 4
   },
@@ -199,10 +211,265 @@
   },
   {
    "answer": "Dominion of Newfoundland",
+   "aliases": [
+    "Newfoundland Colony",
+    "Colony of Newfoundland"
+   ],
    "tier": 4,
    "lenient": [
     {
      "line": "A country of its own until 1949, now part of a province. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Province of Canada",
+   "aliases": [
+    "United Province of Canada",
+    "Canada (1841)"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Upper and Lower Canada joined as one province from 1841 to 1867. The deep remembers the old maps. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "District of Assiniboia",
+   "tier": 4,
+   "aliases": [
+    "Assiniboia"
+   ],
+   "lenient": [
+    {
+     "line": "An old district of the North-West Territories. The deep remembers the old maps. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "District of Alberta",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An old district of the North-West Territories. The deep remembers the old maps. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "District of Saskatchewan",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An old district of the North-West Territories. The deep remembers the old maps. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "District of Athabasca",
+   "tier": 4,
+   "aliases": [
+    "Athabasca"
+   ],
+   "lenient": [
+    {
+     "line": "An old district of the North-West Territories. The deep remembers the old maps. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "District of Keewatin",
+   "tier": 4,
+   "aliases": [
+    "Keewatin"
+   ],
+   "lenient": [
+    {
+     "line": "An old district of the North-West Territories. The deep remembers the old maps. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "District of Mackenzie",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An old district of the North-West Territories. The deep remembers the old maps. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "District of Franklin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An old district of the North-West Territories. The deep remembers the old maps. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "District of Ungava",
+   "tier": 4,
+   "aliases": [
+    "Ungava"
+   ],
+   "lenient": [
+    {
+     "line": "An old district of the North-West Territories. The deep remembers the old maps. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "New Caledonia",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A colony before British Columbia joined Canada. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Columbia District",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A colony before British Columbia joined Canada. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Colony of British Columbia",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A colony before British Columbia joined Canada. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Colony of Vancouver Island",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A colony before British Columbia joined Canada. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "New France",
+   "tier": 4,
+   "aliases": [
+    "Nouvelle-France"
+   ],
+   "lenient": [
+    {
+     "line": "A colony or a short-lived state before the provinces. The deep remembers it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Red River Colony",
+   "tier": 4,
+   "aliases": [
+    "Selkirk Settlement",
+    "Assiniboia colony"
+   ],
+   "lenient": [
+    {
+     "line": "A colony or a short-lived state before the provinces. The deep remembers it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Republic of Manitobah",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A colony or a short-lived state before the provinces. The deep remembers it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Nunavik",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A region or island inside a province or territory, not one itself. The deep counts the land around it."
+    }
+   ]
+  },
+  {
+   "answer": "Nunatsiavut",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A region or island inside a province or territory, not one itself. The deep counts the land around it."
+    }
+   ]
+  },
+  {
+   "answer": "Klondike",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A region or island inside a province or territory, not one itself. The deep counts the land around it."
+    }
+   ]
+  },
+  {
+   "answer": "Haida Gwaii",
+   "tier": 4,
+   "aliases": [
+    "Queen Charlotte Islands"
+   ],
+   "lenient": [
+    {
+     "line": "A region or island inside a province or territory, not one itself. The deep counts the land around it."
+    }
+   ]
+  },
+  {
+   "answer": "Baffin Island",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A region or island inside a province or territory, not one itself. The deep counts the land around it."
+    }
+   ]
+  },
+  {
+   "answer": "Ellesmere Island",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A region or island inside a province or territory, not one itself. The deep counts the land around it."
+    }
+   ]
+  },
+  {
+   "answer": "Vinland",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Norse name for a coast of Canada, a thousand years before the provinces. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Markland",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Norse name for a coast of Canada, a thousand years before the provinces. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Helluland",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Norse name for a coast of Canada, a thousand years before the provinces. The deep counts it."
     }
    ]
   }
@@ -217,7 +484,36 @@
     "Calgary",
     "Edmonton",
     "Winnipeg",
-    "Halifax"
+    "Halifax",
+    "Regina",
+    "Saskatoon",
+    "Victoria",
+    "Fredericton",
+    "Charlottetown",
+    "St John's",
+    "Quebec City",
+    "Whitehorse",
+    "Yellowknife",
+    "Iqaluit",
+    "Hamilton",
+    "Moncton",
+    "Saint John",
+    "Thunder Bay",
+    "Sudbury",
+    "Kingston",
+    "Kelowna",
+    "Kamloops",
+    "Red Deer",
+    "Lethbridge",
+    "Brandon",
+    "Churchill",
+    "Inuvik",
+    "Dawson City",
+    "Fort McMurray",
+    "Banff",
+    "Whistler",
+    "Niagara Falls",
+    "London Ontario"
    ],
    "reason": "A city, not a province. Which province is it in?"
   },
@@ -227,7 +523,14 @@
     "Greenland",
     "Maine",
     "Michigan",
-    "Washington"
+    "Washington",
+    "Vermont",
+    "New York",
+    "Minnesota",
+    "Montana",
+    "Idaho",
+    "North Dakota",
+    "New Hampshire"
    ],
    "reason": "Close to Canada, but not part of it."
   },
@@ -237,9 +540,30 @@
     "Province",
     "Territory",
     "Maritimes",
-    "Prairies"
+    "Prairies",
+    "Dominion of Canada",
+    "Kanata",
+    "Atlantic Canada",
+    "Atlantic provinces",
+    "Central Canada",
+    "Western Canada",
+    "Eastern Canada",
+    "Northern Canada",
+    "The North",
+    "North of Sixty",
+    "True North",
+    "Great White North"
    ],
    "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Saint Pierre and Miquelon",
+   "aliases": [
+    "St Pierre and Miquelon",
+    "St Pierre",
+    "Miquelon"
+   ],
+   "reason": "Two small French islands in the North Atlantic, never part of Canada."
   }
  ],
  "section": "World"

@@ -5,25 +5,33 @@ flavor: Ten provinces, three territories, and a lot of cold water. The deep has 
 rules: Any of Canada's ten provinces or three territories, or a historical one, by name or common short form.
 ---
 1 Ontario | ON | Ont | Ontaria | Province of Ontario
-1 Quebec | Québec | QC | Québec province | Province of Quebec | La Belle Province | Quebeck | Kebec | Quebek
-1 British Columbia | BC | B.C. | Brit Columbia | British Colombia | Province of British Columbia
-2 Alberta | AB | Alta | Albera
-2 Nova Scotia | NS | Nova Scocia | Nova Scotsia | Nouvelle-Écosse
-2 Manitoba | MB | Man. | Manatoba | Manitobah
-3 Saskatchewan | Sask | SK | Saskatchawan | Saskachewan | Saskatchewen | Saskatchwan | Saskachawan
+1 Quebec | Québec | QC | Québec province | Province of Quebec | La Belle Province | Quebeck | Kebec | Quebek | Que
+1 British Columbia | BC | B.C. | Brit Columbia | British Colombia | Province of British Columbia | Beautiful British Columbia
+2 Alberta | AB | Alta | Albera | Wild Rose Country
+2 Nova Scotia | NS | Nova Scocia | Nova Scotsia | Nouvelle-Écosse | Canada's Ocean Playground | Bluenose country
+2 Manitoba | MB | Man. | Manatoba | Manitobah | Friendly Manitoba
+3 Saskatchewan | Sask | SK | Saskatchawan | Saskachewan | Saskatchewen | Saskatchwan | Saskachawan | Land of Living Skies
 3 New Brunswick | NB | Nouveau-Brunswick | New Brunswik
 3 Newfoundland and Labrador | Newfoundland | Labrador | NL | Nfld | Newfie | The Rock | Newfoundland and Labador | Terre-Neuve-et-Labrador
 3 Yukon | Yukon Territory | The Yukon | YT | Yukon Territories
-4 Prince Edward Island | PEI | P.E.I. | PE | Prince Edward Isle | Île-du-Prince-Édouard | Prince Edwards Island
+4 Prince Edward Island | PEI | P.E.I. | PE | Prince Edward Isle | Île-du-Prince-Édouard | Prince Edwards Island | Isle St John | Île Saint-Jean | St John's Island | Garden of the Gulf | Spud Island
 4 Northwest Territories | NWT | North West Territories | NT | Northwestern Territories | North West Territory
 5 Nunavut | NU | Nunavit | Nunavet | Nunuvut
 6 Rupert's Land :: A vast fur-trade territory owned by the Hudson's Bay Company, sold to Canada in 1870. Most of the prairie provinces were carved from it.
-x Toronto | Montreal | Vancouver | Ottawa | Calgary | Edmonton | Winnipeg | Halifax :: A city, not a province. Which province is it in?
-x Alaska | Greenland | Maine | Michigan | Washington :: Close to Canada, but not part of it.
-x Canada | Province | Territory | Maritimes | Prairies :: Which one? The deep wants a name.
+x Toronto | Montreal | Vancouver | Ottawa | Calgary | Edmonton | Winnipeg | Halifax | Regina | Saskatoon | Victoria | Fredericton | Charlottetown | St John's | Quebec City | Whitehorse | Yellowknife | Iqaluit | Hamilton | Moncton | Saint John | Thunder Bay | Sudbury | Kingston | Kelowna | Kamloops | Red Deer | Lethbridge | Brandon | Churchill | Inuvik | Dawson City | Fort McMurray | Banff | Whistler | Niagara Falls | London Ontario :: A city, not a province. Which province is it in?
+x Alaska | Greenland | Maine | Michigan | Washington | Vermont | New York | Minnesota | Montana | Idaho | North Dakota | New Hampshire :: Close to Canada, but not part of it.
+x Canada | Province | Territory | Maritimes | Prairies | Dominion of Canada | Kanata | Atlantic Canada | Atlantic provinces | Central Canada | Western Canada | Eastern Canada | Northern Canada | The North | North of Sixty | True North | Great White North :: Which one? The deep wants a name.
 # Widened 29 Nov 2026
 4~ Upper Canada | Canada West :: Ontario's old name before 1867. The deep remembers the old maps. Counted.
 4~ Lower Canada | Canada East :: Quebec's old name before 1867. Counted.
 4~ Acadia | Acadie :: The old French colony of the Maritimes, not a province. The deep allows it.
 4~ Vancouver Island | Cape Breton | Cape Breton Island :: An island inside a province. The deep counts the province around it.
-4~ Dominion of Newfoundland :: A country of its own until 1949, now part of a province. Counted.
+4~ Dominion of Newfoundland | Newfoundland Colony | Colony of Newfoundland :: A country of its own until 1949, now part of a province. Counted.
+# Widened 4 Dec 2026 (N30)
+4~ Province of Canada | United Province of Canada | Canada (1841) :: Upper and Lower Canada joined as one province from 1841 to 1867. The deep remembers the old maps. Counted.
+4+~ District of Assiniboia / Assiniboia | District of Alberta | District of Saskatchewan | District of Athabasca / Athabasca | District of Keewatin / Keewatin | District of Mackenzie | District of Franklin | District of Ungava / Ungava :: An old district of the North-West Territories. The deep remembers the old maps. Counted.
+4+~ New Caledonia | Columbia District | Colony of British Columbia | Colony of Vancouver Island :: A colony before British Columbia joined Canada. Counted.
+4+~ New France / Nouvelle-France | Red River Colony / Selkirk Settlement / Assiniboia colony | Republic of Manitobah :: A colony or a short-lived state before the provinces. The deep remembers it. Counted.
+4+~ Nunavik | Nunatsiavut | Klondike | Haida Gwaii / Queen Charlotte Islands | Baffin Island | Ellesmere Island :: A region or island inside a province or territory, not one itself. The deep counts the land around it.
+5+~ Vinland | Markland | Helluland :: A Norse name for a coast of Canada, a thousand years before the provinces. The deep counts it.
+x Saint Pierre and Miquelon | St Pierre and Miquelon | St Pierre | Miquelon :: Two small French islands in the North Atlantic, never part of Canada.

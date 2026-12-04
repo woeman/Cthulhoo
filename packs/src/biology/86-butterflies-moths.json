@@ -44,7 +44,8 @@
     "Fuscous swallowtail",
     "Common swallowtail",
     "Old World swallowtail",
-    "Scarce swallowtail"
+    "Scarce swallowtail",
+    "Anise swallowtail"
    ],
    "tier": 1
   },
@@ -64,7 +65,8 @@
     "Silkworm",
     "Silkworms",
     "Bombyx mori",
-    "Domestic silk moth"
+    "Domestic silk moth",
+    "Bombyx"
    ],
    "tier": 1
   },
@@ -121,7 +123,9 @@
   {
    "answer": "Atlas moth",
    "aliases": [
-    "Atlas moths"
+    "Atlas moths",
+    "Atlas",
+    "Attacus atlas"
    ],
    "tier": 2
   },
@@ -147,7 +151,9 @@
    "answer": "Death's-head hawkmoth",
    "aliases": [
     "Death's head moth",
-    "Death head moth"
+    "Death head moth",
+    "Death's-head",
+    "Silence of the Lambs moth"
    ],
    "tier": 2
   },
@@ -155,7 +161,8 @@
    "answer": "Emperor moth",
    "aliases": [
     "Emperor gum moth",
-    "Emperor moths"
+    "Emperor moths",
+    "Gum emperor"
    ],
    "tier": 2
   },
@@ -174,7 +181,8 @@
    "aliases": [
     "Clothes moths",
     "Common clothes moth",
-    "Webbing clothes moth"
+    "Webbing clothes moth",
+    "Carpet moth"
    ],
    "tier": 2
   },
@@ -216,7 +224,8 @@
     "Dark green fritillary",
     "Marsh fritillary",
     "Pearl-bordered fritillary",
-    "Gulf fritillary"
+    "Gulf fritillary",
+    "Variegated fritillary"
    ],
    "tier": 2
   },
@@ -295,6 +304,9 @@
   },
   {
    "answer": "Julia butterfly",
+   "aliases": [
+    "Julia"
+   ],
    "tier": 3
   },
   {
@@ -322,7 +334,8 @@
     "Large skipper",
     "Small skipper",
     "Silver-spotted skipper",
-    "Regent skipper"
+    "Regent skipper",
+    "Euschemon"
    ],
    "tier": 3
   },
@@ -341,7 +354,8 @@
    "aliases": [
     "Crow butterfly",
     "Oleander butterfly",
-    "Common crow butterfly"
+    "Common crow butterfly",
+    "Common Australian crow"
    ],
    "tier": 3
   },
@@ -355,7 +369,8 @@
   {
    "answer": "Common eggfly",
    "aliases": [
-    "Eggfly"
+    "Eggfly",
+    "Blue-banded eggfly"
    ],
    "tier": 3
   },
@@ -420,7 +435,8 @@
    "answer": "Cotton bollworm",
    "aliases": [
     "Corn earworm",
-    "Heliothis"
+    "Heliothis",
+    "Bollworm"
    ],
    "tier": 3
   },
@@ -435,6 +451,9 @@
   },
   {
    "answer": "Diamondback moth",
+   "aliases": [
+    "Diamondback"
+   ],
    "tier": 3
   },
   {
@@ -505,6 +524,9 @@
   },
   {
    "answer": "Lappet moth",
+   "aliases": [
+    "Lappet"
+   ],
    "tier": 3
   },
   {
@@ -513,6 +535,9 @@
   },
   {
    "answer": "Cinnabar moth",
+   "aliases": [
+    "Cinnabar"
+   ],
    "tier": 3
   },
   {
@@ -531,7 +556,8 @@
   {
    "answer": "Caterpillar",
    "aliases": [
-    "Hairy caterpillar"
+    "Hairy caterpillar",
+    "Very Hungry Caterpillar"
    ],
    "tier": 3,
    "lenient": [
@@ -737,7 +763,8 @@
    "answer": "Grass yellow",
    "tier": 3,
    "aliases": [
-    "Common grass yellow"
+    "Common grass yellow",
+    "Small grass yellow"
    ]
   },
   {
@@ -772,7 +799,8 @@
    "tier": 3,
    "aliases": [
     "Tailed emperor butterfly",
-    "Charaxes"
+    "Charaxes",
+    "Common tailed emperor"
    ]
   },
   {
@@ -846,7 +874,8 @@
    "answer": "Orange palm-dart",
    "tier": 3,
    "aliases": [
-    "Palm dart"
+    "Palm dart",
+    "Yellow palm dart"
    ]
   },
   {
@@ -875,7 +904,10 @@
   },
   {
    "answer": "Mistletoe moth",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Mistletoe brown-tail"
+   ]
   },
   {
    "answer": "Hawkmoth caterpillar",
@@ -950,7 +982,10 @@
   },
   {
    "answer": "Yellow-tail moth",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Gold-tail moth"
+   ]
   },
   {
    "answer": "Vapourer",
@@ -1006,7 +1041,8 @@
    "aliases": [
     "Underwing",
     "Yellow underwing",
-    "Large yellow underwing"
+    "Large yellow underwing",
+    "Rosy underwing"
    ]
   },
   {
@@ -1021,7 +1057,8 @@
    "tier": 3,
    "aliases": [
     "Cutworm moth",
-    "Bogong cutworm"
+    "Bogong cutworm",
+    "Army cutworm"
    ]
   },
   {
@@ -1058,7 +1095,9 @@
    "answer": "Sunset moth",
    "tier": 3,
    "aliases": [
-    "Madagascan sunset moth"
+    "Madagascan sunset moth",
+    "Urania",
+    "Chrysiridia"
    ]
   },
   {
@@ -1139,7 +1178,8 @@
    "tier": 3,
    "aliases": [
     "Crambid",
-    "Snout moth"
+    "Snout moth",
+    "Pyralid"
    ]
   },
   {
@@ -1194,7 +1234,8 @@
    "answer": "Tussock moth",
    "tier": 3,
    "aliases": [
-    "Tussock"
+    "Tussock",
+    "White-marked tussock moth"
    ]
   },
   {
@@ -1466,6 +1507,342 @@
      "line": "More cryptid than moth. The deep allows it."
     }
    ]
+  },
+  {
+   "answer": "Queen butterfly",
+   "aliases": [
+    "Danaus gilippus"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Big greasy",
+   "tier": 4,
+   "aliases": [
+    "Cressida"
+   ]
+  },
+  {
+   "answer": "Imperial hairstreak",
+   "tier": 4,
+   "aliases": [
+    "Jalmenus"
+   ]
+  },
+  {
+   "answer": "Small green-banded blue",
+   "tier": 4
+  },
+  {
+   "answer": "Purple crow",
+   "tier": 4
+  },
+  {
+   "answer": "Two-brand crow",
+   "tier": 4
+  },
+  {
+   "answer": "Dwarf crow",
+   "tier": 4
+  },
+  {
+   "answer": "Plain tiger",
+   "tier": 4,
+   "aliases": [
+    "African monarch"
+   ]
+  },
+  {
+   "answer": "Soldier butterfly",
+   "tier": 4
+  },
+  {
+   "answer": "Golden emperor",
+   "tier": 4
+  },
+  {
+   "answer": "Corn borer",
+   "tier": 4,
+   "aliases": [
+    "European corn borer"
+   ]
+  },
+  {
+   "answer": "Tent caterpillar",
+   "tier": 4,
+   "aliases": [
+    "Eastern tent caterpillar"
+   ]
+  },
+  {
+   "answer": "Webworm",
+   "tier": 4,
+   "aliases": [
+    "Fall webworm"
+   ]
+  },
+  {
+   "answer": "Angoumois grain moth",
+   "tier": 4,
+   "aliases": [
+    "Grain moth"
+   ]
+  },
+  {
+   "answer": "Ermine moth",
+   "tier": 4,
+   "aliases": [
+    "Buff ermine",
+    "White ermine"
+   ]
+  },
+  {
+   "answer": "Mother of pearl moth",
+   "tier": 4,
+   "aliases": [
+    "Mother of pearl"
+   ]
+  },
+  {
+   "answer": "Lobster moth",
+   "tier": 4
+  },
+  {
+   "answer": "Owl moth",
+   "tier": 4
+  },
+  {
+   "answer": "Giant peacock moth",
+   "tier": 4,
+   "aliases": [
+    "Great peacock moth"
+   ]
+  },
+  {
+   "answer": "Ailanthus silkmoth",
+   "tier": 4
+  },
+  {
+   "answer": "Tussar silk moth",
+   "tier": 4,
+   "aliases": [
+    "Tussar",
+    "Tussah"
+   ]
+  },
+  {
+   "answer": "Muga silk moth",
+   "tier": 4
+  },
+  {
+   "answer": "Eri silk moth",
+   "tier": 4
+  },
+  {
+   "answer": "Wild silk moth",
+   "tier": 4
+  },
+  {
+   "answer": "African moon moth",
+   "tier": 4
+  },
+  {
+   "answer": "Indian moon moth",
+   "tier": 4
+  },
+  {
+   "answer": "Spanish moon moth",
+   "tier": 4
+  },
+  {
+   "answer": "Cup moth",
+   "tier": 4,
+   "aliases": [
+    "Chinese junk caterpillar"
+   ]
+  },
+  {
+   "answer": "Granny moth",
+   "tier": 4
+  },
+  {
+   "answer": "Bent-wing swift moth",
+   "tier": 4
+  },
+  {
+   "answer": "Butterfly effect",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name with a butterfly in it. The deep counts it, fluttering."
+    }
+   ]
+  },
+  {
+   "answer": "Madame Butterfly",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name with a butterfly in it. The deep counts it, fluttering."
+    }
+   ]
+  },
+  {
+   "answer": "Butterfly stroke",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name with a butterfly in it. The deep counts it, fluttering."
+    }
+   ]
+  },
+  {
+   "answer": "Social butterfly",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name with a butterfly in it. The deep counts it, fluttering."
+    }
+   ]
+  },
+  {
+   "answer": "Iron Butterfly",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name with a butterfly in it. The deep counts it, fluttering."
+    }
+   ]
+  },
+  {
+   "answer": "Butterfly knife",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name with a butterfly in it. The deep counts it, fluttering."
+    }
+   ]
+  },
+  {
+   "answer": "Butterflies in my stomach",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name with a butterfly in it. The deep counts it, fluttering."
+    }
+   ]
+  },
+  {
+   "answer": "Absolem",
+   "tier": 4,
+   "aliases": [
+    "Blue Caterpillar",
+    "Hookah caterpillar"
+   ],
+   "lenient": [
+    {
+     "line": "A caterpillar of film and books, not yet winged. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Heimlich",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A caterpillar of film and books, not yet winged. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Butterfree",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon with the wings, or the makings, of a butterfly or moth. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Beautifly",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon with the wings, or the makings, of a butterfly or moth. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Dustox",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon with the wings, or the makings, of a butterfly or moth. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Venomoth",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon with the wings, or the makings, of a butterfly or moth. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mothim",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon with the wings, or the makings, of a butterfly or moth. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Vivillon",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon with the wings, or the makings, of a butterfly or moth. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Frosmoth",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon with the wings, or the makings, of a butterfly or moth. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Volcarona",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon with the wings, or the makings, of a butterfly or moth. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Caterpie",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon with the wings, or the makings, of a butterfly or moth. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Metapod",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Pokémon with the wings, or the makings, of a butterfly or moth. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1479,7 +1856,11 @@
     "Bug",
     "Larva",
     "Cocoon",
-    "Chrysalis"
+    "Chrysalis",
+    "Lepidoptera",
+    "Lepidopteran",
+    "Pupa",
+    "Imago"
    ],
    "reason": "Which one? The deep wants a name."
   },
@@ -1491,7 +1872,15 @@
     "Wasp",
     "Beetle",
     "Ladybird",
-    "Firefly"
+    "Firefly",
+    "Cicada",
+    "Grasshopper",
+    "Mantis",
+    "Praying mantis",
+    "Mayfly",
+    "Stonefly",
+    "Caddisfly",
+    "Sawfly"
    ],
    "reason": "A winged insect, but not a butterfly or moth."
   }

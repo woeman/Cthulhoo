@@ -6,12 +6,12 @@ rules: Any way of being dismissed in cricket, or any word or phrase from the gam
 ---
 1 Bowled | Bowled out | Clean bowled | Knocked over
 1 Caught | Caught out | Caught behind | Catch | Caught and bowled | C&B | Caught at slip | Caught in the deep
-1 LBW | Leg before wicket | Leg before | Leg before the wicket
+1 LBW | Leg before wicket | Leg before | Leg before the wicket | Plumb | Plumb LBW
 1 Run out
 1 Stumped | Stumping
 1 Duck | Golden duck | Diamond duck | Ducks | Out for a duck | Royal duck | Platinum duck
 1 Century | Ton | Hundred | A ton | 100
-1 Bat | Cricket bat | Willow | The willow
+1 Bat | Cricket bat | Willow | The willow | English willow | Kashmir willow
 1 Ball | Cricket ball | Red ball | Pink ball | Kookaburra | Kookaburra ball | Dukes ball | Dukes | White ball
 1 Batter | Batsman | Batswoman | Batsmen | Batters | Batting
 1 Bowler | Fast bowler | Spinner | Bowlers | Quick | Paceman | Pace bowler | Quick bowler | Spin bowler | Seam bowler | Swing bowler | Medium pacer
@@ -22,17 +22,17 @@ rules: Any way of being dismissed in cricket, or any word or phrase from the gam
 2 Hit the ball twice | Hitting the ball twice
 2+ Retired out | Retired hurt
 2 Mankad | Mankading | Mankaded | Non-striker run out
-2 Hat-trick | Hat trick
+2 Hat-trick | Hat trick | Hat trick ball
 2 Six | Sixer | 6 | Maximum | Sixes
-2 Four | Boundary | 4 | Fours | Boundaries
-2+ Over / Overs | Maiden / Maiden over / Maidens
+2 Four | Boundary | 4 | Fours | Boundaries | Boundary four
+2+ Over / Overs | Maiden / Maiden over / Maidens / Wicket maiden
 2+ Wicket / Wickets / Wkt | Stumps / Stump / Middle stump / Off stump / Leg stump | Bails / Bail
 2 Yorker | Yorkers | Toe-crusher
 2 Bouncer | Bouncers
 2 Googly | Wrong'un | Bosie | Googlies
 2 Doosra
-2+ Leg spin / Leggie / Leg break / Leg spinner
-2+ Off spin / Off break / Off spinner / Finger spin
+2+ Leg spin / Leggie / Leg break / Leg spinner / Wrist spin / Wrist spinner
+2+ Off spin / Off break / Off spinner / Finger spin / Finger spinner
 2 Flipper
 2 Topspinner | Top spin
 2 Slider
@@ -45,16 +45,16 @@ rules: Any way of being dismissed in cricket, or any word or phrase from the gam
 2 Wide | Wides | Wide ball
 2+ Bye / Byes | Leg bye / Leg byes | Extras / Sundries
 2 Free hit
-2 Powerplay
+2 Powerplay | Powerplay overs
 3 Duckworth–Lewis | DLS | Duckworth Lewis
 3 Follow-on | Follow on
 3 Declaration | Declare | Declared | Dec
-3 Nightwatchman
-3 Tail-ender | Tailender | Rabbit | Tail | The tail | Bunny
+3 Nightwatchman | Nightwatch
+3 Tail-ender | Tailender | Rabbit | Tail | The tail | Bunny | Walking wicket
 3 Opener | Openers | Opening batter | Opening batsman | Opening bowler
 3 All-rounder | Allrounder
 3 Wicketkeeper | Keeper | Keepy | Keepers gloves | Keeping gloves
-3 Pinch hitter
+3 Pinch hitter | Pinch hit
 3+ Cover drive / Off drive / On drive / Square drive | Drive | Straight drive
 3+ Pull / Pull shot | Hook / Hook shot
 3+ Cut / Square cut / Upper cut | Late cut
@@ -62,7 +62,7 @@ rules: Any way of being dismissed in cricket, or any word or phrase from the gam
 3 Switch hit
 3 Helicopter shot | Helicopter
 3 Dilscoop | Scoop | Ramp | Ramp shot
-3 Edge | Nick | Outside edge | Thick edge | Thin edge | Inside edge | Nicked it | Snick | Feather
+3 Edge | Nick | Outside edge | Thick edge | Thin edge | Inside edge | Nicked it | Snick | Feather | Edge behind | Get a nick
 3 Sledging | Sledge | Sledged | Mental disintegration
 3 Appeal | Howzat | How's that | Owzat
 3+ Umpire / Umpires / Ump / TV umpire / Match referee / Square leg umpire | Third umpire | DRS / Review / Decision Review System / Umpire's call
@@ -71,15 +71,15 @@ rules: Any way of being dismissed in cricket, or any word or phrase from the gam
 3+ Crease / Popping crease / Bowling crease | Return crease
 3 Stance | Guard | Taking guard | Middle and leg
 3 Nelson | Double Nelson | 111 | 222 | Triple Nelson
-3+ Pair / Spectacles / A pair | King pair
+3+ Pair / Spectacles / A pair / Pair of spectacles | King pair
 3 Five-for | Five-wicket haul | Fifer | Five-fer | Michelle | Michelle Pfeiffer
-3+ Double century / Double hundred / Double ton / 200 | Triple century / Triple hundred / 300
+3+ Double century / Double hundred / Double ton / 200 | Triple century / Triple hundred / 300 / Triple ton
 3 Fifty | Half century | 50
-3+ Strike rate | Run rate / Required run rate | Economy rate / Economy
+3+ Strike rate | Run rate / Required run rate / Target / Asking rate | Economy rate / Economy
 3 Average | Batting average | Bowling average
 3+ Test / Test match / Test cricket / Tests / Five-day cricket | ODI / One Day International / One-dayer / One-day cricket | T20 / Twenty20 / T20I
-3 Ashes | The Ashes | Ashes series | Ashes urn | Little urn
-3 Baggy green | Baggy greens | The baggy green
+3 Ashes | The Ashes | Ashes series | Ashes urn | Little urn | Urn
+3 Baggy green | Baggy greens | The baggy green | Baggy green cap | Baggy
 3+ Rain delay / Rain stopped play / Bad light stopped play | Bad light
 3 Dot ball | Dot balls | Dot
 3 Super over
@@ -94,19 +94,28 @@ rules: Any way of being dismissed in cricket, or any word or phrase from the gam
 4 Grubber | Underarm | Underarm delivery | Underarm bowling
 4+ Backyard cricket / Street cricket / Beach cricket / Tippity run | Tip and run / Tippy-go
 3 Leg theory | Leg trap | Bodyline | Fast leg theory
-3 Tea | Lunch | Drinks break | Drinks | Stumps drawn
+3 Tea | Lunch | Drinks break | Drinks | Stumps drawn | Close of play
 6 Timed out :: A batter must be ready within minutes of a wicket falling. In 2023 Angelo Mathews became the first man in men's international cricket given out this way.
-2+ Slips / Slip / Slip cordon / First slip / Second slip / Third slip / Fourth slip | Gully | Point / Backward point / Cover point | Mid-off / Mid off | Mid-on / Mid on | Square leg / Backward square leg | Fine leg / Deep fine leg | Third man / Short third man | Cover / Covers / Extra cover / Short cover / Covers on / Covers off | Silly point | Silly mid-off / Silly mid off | Short leg / Bat pad / Forward short leg | Mid-wicket / Midwicket / Deep midwicket | Long on | Long off | Deep square leg | Long leg | Wicketkeeper / Keeper / Wicket-keeper | Leg slip | Fly slip | Cow corner
+2+ Slips / Slip / Slip cordon / First slip / Second slip / Third slip / Fourth slip | Gully | Point / Backward point / Cover point / Deep backward point | Mid-off / Mid off | Mid-on / Mid on | Square leg / Backward square leg | Fine leg / Deep fine leg | Third man / Short third man | Cover / Covers / Extra cover / Short cover / Covers on / Covers off | Silly point | Silly mid-off / Silly mid off | Short leg / Bat pad / Forward short leg | Mid-wicket / Midwicket / Deep midwicket | Long on | Long off | Deep square leg | Long leg | Wicketkeeper / Keeper / Wicket-keeper | Leg slip | Fly slip | Cow corner
 x Cricket :: That is the game itself. Which term?
 # Widened 29 Nov 2026
 2+ Retired / Retired not out
 3+ Duckworth-Lewis-Stern / DL method / Duckworth–Lewis–Stern | Ten-for / Ten wicket match
 3+ Silly mid-on / Silly mid on | Deep cover | Sweeper / Sweeper cover | Leg gully | Short fine leg | Long stop / Longstop | Bowler's end / Striker's end / Non-striker / Striker / Non striker / Runner
-3+ Innings / Inning / First innings / Second innings | Run / Runs / Single / Quick single / Two / Three / Overthrow / Overthrows / All run four / Five penalty runs / Penalty runs | Partnership / Stand | Not out / Unbeaten / Red-inker | Draw / Drawn match / Tie / Tied match / Tied Test | Win by an innings | Follow-on enforced | Declaration bowling | Pitch / Wicket square / Square / Deck / Track / Strip | Green top / Greentop / Dustbowl / Dust bowl / Road / Flat track / Featherbed / Sticky wicket / Sticky dog / Turner / Raging turner | Roller / Heavy roller / Light roller | Sight screen / Sightscreen | Scoreboard / Scorer / Scorers / Scorecard / Scorebook | Boundary rope / Rope / Fence | Pavilion / Pavvy / Members / Long Room | Nets / Net session / Throwdowns / Throw-downs | Twelfth man / 12th man / Substitute fielder / Concussion substitute / Concussion sub | Captain / Skipper / Vice-captain | Toss / Coin toss / Bat first / Bowl first / Put in to bat | New ball / Second new ball / Old ball | Shine / Shining the ball / Spit and polish | Lacquer | Seam position / Upright seam / Wobble seam / Scrambled seam | Line and length / Good length / Back of a length / Short of a length / Full / Short ball / Short-pitched | Corridor of uncertainty | Fourth stump line | Round the wicket / Over the wicket | Arm ball | Chinaman / Left-arm wrist spin / Left-arm unorthodox / Left-arm orthodox
-3+ Forward defence / Forward defensive / Block / Blocker / Stonewall / Stonewaller | Front foot / Back foot / Footwork / Use your feet / Dancing down the wicket / Charge | Leave / Shoulder arms / Padding up | Slog / Slogger / Heave / Agricultural shot / Cow shot / Hoick | Glance / Leg glance / Flick / Wristy flick | Dab / Late dab / Steer / Nudge / Nurdle / Nurdling | Lofted drive / Loft / Over the top | French cut / Chinese cut / Harrow drive / Edge through the slips | Duck the bouncer / Duck and weave | Wear one / Hit on the helmet | Pads / Leg pads / Thigh pad / Box / Abdominal guard / Helmet / Gloves / Batting gloves / Arm guard / Chest guard | Spikes | Cap / Sun hat / Floppy hat | Sunscreen / Zinc / Zinc cream
-3+ Border-Gavaskar Trophy / Border Gavaskar | Frank Worrell Trophy / Worrell Trophy | Chappell-Hadlee / Chappell–Hadlee Trophy | Sheffield Shield / Shield | Marsh Cup / One-Day Cup | Big Bash / BBL / Big Bash League / WBBL | IPL / Indian Premier League | County Championship / County cricket | World Cup / Cricket World Cup / World Test Championship / WTC / Champions Trophy / T20 World Cup | Boxing Day Test / Sydney Test / New Year's Test / Pink Test / Gabba Test / Day-night Test / Day/night Test | Lord's / Home of cricket / MCG / G / SCG / Gabba / WACA / Adelaide Oval / Eden Gardens / Wankhede | MCC / Marylebone Cricket Club / Laws of Cricket / Spirit of cricket | ICC / International Cricket Council | Wisden / Wisden Cricketers' Almanack / Bible of cricket
+3+ Innings / Inning / First innings / Second innings | Run / Runs / Single / Quick single / Two / Three / Overthrow / Overthrows / All run four / Five penalty runs / Penalty runs / Run two / Stolen single | Partnership / Stand | Not out / Unbeaten / Red-inker | Draw / Drawn match / Tie / Tied match / Tied Test | Win by an innings | Follow-on enforced | Declaration bowling | Pitch / Wicket square / Square / Deck / Track / Strip | Green top / Greentop / Dustbowl / Dust bowl / Road / Flat track / Featherbed / Sticky wicket / Sticky dog / Turner / Raging turner / Dead pitch / Bunsen / Bunsen burner / Minefield | Roller / Heavy roller / Light roller | Sight screen / Sightscreen | Scoreboard / Scorer / Scorers / Scorecard / Scorebook | Boundary rope / Rope / Fence | Pavilion / Pavvy / Members / Long Room | Nets / Net session / Throwdowns / Throw-downs | Twelfth man / 12th man / Substitute fielder / Concussion substitute / Concussion sub | Captain / Skipper / Vice-captain | Toss / Coin toss / Bat first / Bowl first / Put in to bat / Won the toss | New ball / Second new ball / Old ball | Shine / Shining the ball / Spit and polish | Lacquer | Seam position / Upright seam / Wobble seam / Scrambled seam | Line and length / Good length / Back of a length / Short of a length / Full / Short ball / Short-pitched / Length / Line | Corridor of uncertainty / Fourth stump / Channel | Fourth stump line | Round the wicket / Over the wicket | Arm ball | Chinaman / Left-arm wrist spin / Left-arm unorthodox / Left-arm orthodox
+3+ Forward defence / Forward defensive / Block / Blocker / Stonewall / Stonewaller / Grind / Graft | Front foot / Back foot / Footwork / Use your feet / Dancing down the wicket / Charge | Leave / Shoulder arms / Padding up | Slog / Slogger / Heave / Agricultural shot / Cow shot / Hoick / Tonk / Tonked / Biff / Swipe / Carted | Glance / Leg glance / Flick / Wristy flick / Clip off the pads | Dab / Late dab / Steer / Nudge / Nurdle / Nurdling | Lofted drive / Loft / Over the top | French cut / Chinese cut / Harrow drive / Edge through the slips | Duck the bouncer / Duck and weave | Wear one / Hit on the helmet | Pads / Leg pads / Thigh pad / Box / Abdominal guard / Helmet / Gloves / Batting gloves / Arm guard / Chest guard | Spikes | Cap / Sun hat / Floppy hat / Test cap | Sunscreen / Zinc / Zinc cream
+3+ Border-Gavaskar Trophy / Border Gavaskar | Frank Worrell Trophy / Worrell Trophy | Chappell-Hadlee / Chappell–Hadlee Trophy | Sheffield Shield / Shield | Marsh Cup / One-Day Cup | Big Bash / BBL / Big Bash League / WBBL | IPL / Indian Premier League | County Championship / County cricket | World Cup / Cricket World Cup / World Test Championship / WTC / Champions Trophy / T20 World Cup | Boxing Day Test / Sydney Test / New Year's Test / Pink Test / Gabba Test / Day-night Test / Day/night Test / Pink ball Test | Lord's / Home of cricket / MCG / G / SCG / Gabba / WACA / Adelaide Oval / Eden Gardens / Wankhede | MCC / Marylebone Cricket Club / Laws of Cricket / Spirit of cricket | ICC / International Cricket Council | Wisden / Wisden Cricketers' Almanack / Bible of cricket
 3 Ferret :: A batter so bad he comes in after the rabbits. Worse than a tail-ender.
 3+~ Ball of the Century / Gatting ball :: Warne's first ball in Ashes cricket, 1993. A delivery, near enough a term. Counted.
 3+~ Underarm incident / Underarm 1981 :: Trevor Chappell's grubber, 1981. The deep still talks about it. Counted.
 
 3+ Bodyline series | Tied Test 1960 | Miracle of Headingley / Headingley 1981 / Headingley 2019 | Centurion | Golden arm | Death bowler / Death overs / At the death | Middle overs | Finisher | Anchor | Floater | Impact player | Strategic timeout | Dibbly dobbly / Dibbly-dobbly / Dibbly-dobblers | Buffet bowling / Pies / Pie chucker / Filth | Long hop / Rank long hop | Half-volley / Half volley | Beehive / Wagon wheel / Pitch map / Worm / Manhattan | Net run rate / NRR | Bonus points | Run chase / Chase / Chasing | Collapse / Batting collapse | Rearguard / Rearguard action / Last-wicket stand / Tenth-wicket stand | Slog overs | Nervous nineties / Nervous 90s / Nineties | Maiden century | Golden pair | Number eleven / Number 11 | First drop / Number three / Second drop
+# Widened 4 Dec 2026 (N30)
+3+ Ranji Trophy | Zooter | Teesra | Mystery spin / Mystery spinner / Mystery ball | Rough / Footmarks | Outfield | Inside out / Inside-out shot | Through the gate / Bowled through the gate | Played on / Chopped on / Dragged on
+3+ Soft signal | Benefit of the doubt | Dead ball | Groundsman / Curator / Pitch curator | Super sopper | Fielding circle / 30-yard circle / Thirty-yard circle / Inner ring / Fielding restrictions | Debut / Debutant
+3+ Sweet spot / Middle of the bat / Meat of the bat | Toe of the bat / Toe | Splice | Bat handle / Handle | Blade | Shoulder of the bat | Bat grip / Grip | Linseed oil | Knocking in / Knock in / Knocking in the bat | Mongoose bat | Cricket jumper / Cricket sweater
+4 Aluminium bat | ComBat | Aluminum bat :: Dennis Lillee walked out with one in a 1979 Test. England complained, umpires argued, and Lillee threw it away. Bats must be wood ever since.
+3+ Tape ball / Tape-ball cricket | Tennis ball cricket | Indoor cricket | French cricket | Kanga cricket | Last man stands | Six and out | One hand one bounce | Electric wicket / Auto wicket keeper / Automatic wicketkeeper | Wheelie bin / Wheelie bin wicket | Esky / Esky wicket | Can't get out first ball / Can't be out first ball | Hit and giggle / Slog and giggle
+3+ Skier / Skied / Sky ball | Dolly / Dolly catch / Sitter | Dropped catch / Drop / Grassed / Put down / Butterfingers | Boundary catch / Relay catch | Screamer / Blinder / Worldie | Direct hit / Shy at the stumps | Backing up
+3~ Yes no wait sorry :: The four calls of a run-out in the making. The deep has heard them all. Counted.
+3+~ It's not cricket / Not cricket | Gentleman's game / Gentlemen's game :: A saying about the game rather than a term in it. The deep counts it.

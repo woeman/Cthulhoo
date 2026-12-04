@@ -71,7 +71,8 @@
     "Palomar Observatory",
     "Hale Telescope",
     "Palomar Mountain",
-    "200-inch"
+    "200-inch",
+    "Hale"
    ],
    "tier": 2
   },
@@ -166,7 +167,8 @@
     "Mount Wilson Observatory",
     "Hooker Telescope",
     "Mt Wilson",
-    "100-inch"
+    "100-inch",
+    "Hooker"
    ],
    "tier": 2
   },
@@ -174,7 +176,9 @@
    "answer": "Yerkes Observatory",
    "aliases": [
     "Yerkes",
-    "Yerkes refractor"
+    "Yerkes refractor",
+    "Yerkes 40-inch",
+    "Yerkes Great Refractor"
    ],
    "tier": 2
   },
@@ -402,7 +406,9 @@
    "aliases": [
     "ATCA",
     "Narrabri",
-    "Paul Wild Observatory"
+    "Paul Wild Observatory",
+    "Culgoora",
+    "Culgoora radioheliograph"
    ],
    "tier": 3
   },
@@ -411,7 +417,9 @@
    "aliases": [
     "Canberra Deep Space Communication Complex",
     "CDSCC",
-    "Canberra Deep Space"
+    "Canberra Deep Space",
+    "DSS-43",
+    "Deep Space Station 43"
    ],
    "tier": 3
   },
@@ -420,7 +428,8 @@
    "aliases": [
     "Molonglo Observatory",
     "Mills Cross",
-    "MOST"
+    "MOST",
+    "Molonglo Observatory Synthesis Telescope"
    ],
    "tier": 3
   },
@@ -460,7 +469,8 @@
   {
    "answer": "Effelsberg",
    "aliases": [
-    "Effelsberg radio telescope"
+    "Effelsberg radio telescope",
+    "Effelsberg 100-m"
    ],
    "tier": 3
   },
@@ -546,18 +556,26 @@
   {
    "answer": "Lick Observatory",
    "aliases": [
-    "Mount Hamilton"
+    "Mount Hamilton",
+    "Lick",
+    "Lick 36-inch",
+    "Great Lick Refractor"
    ],
    "tier": 4
   },
   {
    "answer": "Pulkovo Observatory",
+   "aliases": [
+    "Pulkovo"
+   ],
    "tier": 4
   },
   {
    "answer": "BTA-6",
    "aliases": [
-    "Large Altazimuth Telescope"
+    "Large Altazimuth Telescope",
+    "Zelenchukskaya",
+    "Special Astrophysical Observatory"
    ],
    "tier": 4
   },
@@ -708,7 +726,10 @@
   },
   {
    "answer": "Zadko Telescope",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Zadko"
+   ]
   },
   {
    "answer": "UK Schmidt",
@@ -762,7 +783,9 @@
    "aliases": [
     "Blanco telescope",
     "Dark Energy Camera",
-    "DECam"
+    "DECam",
+    "Victor Blanco",
+    "Victor M. Blanco Telescope"
    ]
   },
   {
@@ -841,7 +864,11 @@
   },
   {
    "answer": "Big Bear Solar Observatory",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Big Bear",
+    "Big Bear Observatory"
+   ]
   },
   {
    "answer": "McMath–Pierce",
@@ -917,7 +944,8 @@
    "tier": 3,
    "aliases": [
     "South African Astronomical Observatory",
-    "SAAO"
+    "SAAO",
+    "Royal Observatory Cape of Good Hope"
    ]
   },
   {
@@ -1181,7 +1209,9 @@
    "aliases": [
     "ZTF",
     "Samuel Oschin Telescope",
-    "Oschin"
+    "Oschin",
+    "Samuel Oschin",
+    "Oschin Schmidt"
    ]
   },
   {
@@ -1502,6 +1532,12 @@
   {
    "answer": "Voyager",
    "tier": 3,
+   "aliases": [
+    "Galileo probe",
+    "Curiosity",
+    "Perseverance",
+    "Mars rover"
+   ],
    "lenient": [
     {
      "line": "A probe rather than a telescope, but it looked. Counted."
@@ -1552,6 +1588,220 @@
      "line": "A probe rather than a telescope, but it looked. Counted."
     }
    ]
+  },
+  {
+   "answer": "Deep Space Network",
+   "aliases": [
+    "DSN",
+    "NASA Deep Space Network"
+   ],
+   "tier": 4,
+   "lore": "NASA's three great dish sites, at Goldstone, Madrid and Tidbinbilla near Canberra."
+  },
+  {
+   "answer": "Mount Pleasant Radio Observatory",
+   "aliases": [
+    "Mount Pleasant Observatory",
+    "Hobart radio telescope"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dover Heights",
+   "aliases": [
+    "Dover Heights radio",
+    "Dover Heights interferometer"
+   ],
+   "tier": 6,
+   "lore": "Where Sydney radio astronomers in the late 1940s used a cliff and the sea below it as one huge interferometer."
+  },
+  {
+   "answer": "Ceduna",
+   "aliases": [
+    "Ceduna radio telescope"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Reber's telescope",
+   "aliases": [
+    "Grote Reber's telescope",
+    "Reber radio telescope"
+   ],
+   "tier": 5,
+   "lore": "Grote Reber built the first radio telescope dish in his Illinois backyard in 1937, then spent his last decades in Tasmania."
+  },
+  {
+   "answer": "Grote Reber",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The man, not the dish, but he built the first one. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Canada-France-Hawaii Telescope",
+   "aliases": [
+    "CFHT"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "UKIRT",
+   "tier": 5,
+   "aliases": [
+    "United Kingdom Infrared Telescope"
+   ]
+  },
+  {
+   "answer": "IRTF",
+   "tier": 5,
+   "aliases": [
+    "NASA Infrared Telescope Facility"
+   ]
+  },
+  {
+   "answer": "SOAR",
+   "aliases": [
+    "Southern Astrophysical Research Telescope"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Las Campanas",
+   "aliases": [
+    "Las Campanas Observatory"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "WIYN",
+   "tier": 5
+  },
+  {
+   "answer": "Shane telescope",
+   "tier": 5
+  },
+  {
+   "answer": "Lowell Discovery Telescope",
+   "aliases": [
+    "Discovery Channel Telescope"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dominion Astrophysical Observatory",
+   "tier": 5
+  },
+  {
+   "answer": "David Dunlap Observatory",
+   "tier": 5,
+   "aliases": [
+    "David Dunlap"
+   ]
+  },
+  {
+   "answer": "Crimean Astrophysical Observatory",
+   "tier": 5,
+   "aliases": [
+    "Crimean Observatory"
+   ]
+  },
+  {
+   "answer": "Ondřejov",
+   "tier": 5,
+   "aliases": [
+    "Ondřejov Observatory"
+   ]
+  },
+  {
+   "answer": "Einstein Telescope",
+   "tier": 5
+  },
+  {
+   "answer": "Cosmic Explorer",
+   "tier": 5
+  },
+  {
+   "answer": "RXTE",
+   "tier": 5,
+   "aliases": [
+    "Rossi X-ray Timing Explorer"
+   ]
+  },
+  {
+   "answer": "Hitomi",
+   "tier": 5,
+   "aliases": [
+    "ASTRO-H"
+   ]
+  },
+  {
+   "answer": "XRISM",
+   "tier": 5
+  },
+  {
+   "answer": "Einstein Probe",
+   "tier": 5
+  },
+  {
+   "answer": "Kuiper Airborne Observatory",
+   "tier": 5
+  },
+  {
+   "answer": "Swedish Solar Telescope",
+   "tier": 5
+  },
+  {
+   "answer": "Great Paris Exhibition Telescope",
+   "aliases": [
+    "Great Paris Telescope"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Maragheh",
+   "tier": 5,
+   "aliases": [
+    "Maragheh observatory",
+    "Maragha observatory"
+   ]
+  },
+  {
+   "answer": "El Caracol",
+   "tier": 5
+  },
+  {
+   "answer": "Beijing Ancient Observatory",
+   "tier": 5
+  },
+  {
+   "answer": "Hubble Deep Field",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A famous picture, not the eye that took it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Pillars of Creation",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A famous picture, not the eye that took it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Pale Blue Dot",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A famous picture, not the eye that took it. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1564,9 +1814,59 @@
     "Binoculars",
     "Microscope",
     "Lens",
-    "Satellite"
+    "Satellite",
+    "Spyglass",
+    "Refractor",
+    "Reflector",
+    "Sputnik"
    ],
    "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Dobsonian",
+   "aliases": [
+    "Cassegrain",
+    "Gregorian",
+    "Schmidt-Cassegrain",
+    "Maksutov"
+   ],
+   "reason": "A kind of telescope, not a named one."
+  },
+  {
+   "answer": "Planetarium",
+   "aliases": [
+    "Hayden Planetarium"
+   ],
+   "reason": "A dome that shows the sky, not a telescope that sees it."
+  },
+  {
+   "answer": "Periscope",
+   "aliases": [
+    "Kaleidoscope",
+    "Magnifying glass",
+    "Opera glasses"
+   ],
+   "reason": "Something to look through, but not at the sky."
+  },
+  {
+   "answer": "International Space Station",
+   "aliases": [
+    "ISS",
+    "Space station",
+    "Mir",
+    "Tiangong"
+   ],
+   "reason": "A space station, not a telescope, though the crew does look out."
+  },
+  {
+   "answer": "Celestron",
+   "aliases": [
+    "Sky-Watcher",
+    "Bushnell",
+    "Unistellar",
+    "Seestar"
+   ],
+   "reason": "A telescope maker, not a telescope with a name."
   }
  ],
  "section": "Practical skills"

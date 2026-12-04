@@ -6,7 +6,7 @@ Rules: Any butterfly or moth, by its common or scientific name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (237 answers)
+## Accepted now (286 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,9 +14,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Monarch — Monarch butterfly | Wanderer | Monarchs | Monarch butterflies | Wanderer butterfly | Milkweed butterfly
 - Cabbage white — Cabbage white butterfly | Small white | Large white | White butterfly | Cabbage butterfly | Cabbage moth | White cabbage butterfly
-- Swallowtail — Swallowtail butterfly | Orchard swallowtail | Swallowtails | Tiger swallowtail | Eastern tiger swallowtail | Black swallowtail | Citrus swallowtail | Dainty swallowtail | Fuscous swallowtail | Common swallowtail | Old World swallowtail | Scarce swallowtail
+- Swallowtail — Swallowtail butterfly | Orchard swallowtail | Swallowtails | Tiger swallowtail | Eastern tiger swallowtail | Black swallowtail | Citrus swallowtail | Dainty swallowtail | Fuscous swallowtail | Common swallowtail | Old World swallowtail | Scarce swallowtail | Anise swallowtail
 - Bogong moth — Bogong | Bogong moths | Bugong moth
-- Silkworm moth — Silk moth | Silkworm | Silkworms | Bombyx mori | Domestic silk moth
+- Silkworm moth — Silk moth | Silkworm | Silkworms | Bombyx mori | Domestic silk moth | Bombyx
 
 ### Tier 2: common (24)
 
@@ -25,19 +25,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peacock butterfly — Peacock | European peacock
 - Ulysses butterfly — Ulysses | Blue mountain swallowtail | Ulysses swallowtail | Mountain swallowtail
 - Cairns birdwing — Birdwing | Richmond birdwing | Cairns Birdwing butterfly | Birdwing butterfly | Birdwings
-- Atlas moth — Atlas moths
+- Atlas moth — Atlas moths | Atlas | Attacus atlas
 - Luna moth — Luna moths | Moon moth
 - Hawk moth — Sphinx moth | Hummingbird hawk-moth | Sphinx | Hummingbird moth
-- Death's-head hawkmoth — Death's head moth | Death head moth
-- Emperor moth — Emperor gum moth | Emperor moths
+- Death's-head hawkmoth — Death's head moth | Death head moth | Death's-head | Silence of the Lambs moth
+- Emperor moth — Emperor gum moth | Emperor moths | Gum emperor
 - Tiger moth — Garden tiger moth | Garden tiger | Danaids | Milkweed butterflies
-- Clothes moth — Clothes moths | Common clothes moth | Webbing clothes moth
+- Clothes moth — Clothes moths | Common clothes moth | Webbing clothes moth | Carpet moth
 - Codling moth — Codlin moth
 - Gypsy moth — Spongy moth | Gipsy moth
 - Peppered moth — Peppered moths
 - Brimstone
 - Comma
-- Fritillary — Fritillaries | Silver-washed fritillary | Dark green fritillary | Marsh fritillary | Pearl-bordered fritillary | Gulf fritillary
+- Fritillary — Fritillaries | Silver-washed fritillary | Dark green fritillary | Marsh fritillary | Pearl-bordered fritillary | Gulf fritillary | Variegated fritillary
 - Common blue — Blue | Common blue butterfly | Blue butterfly
 - Orange-tip
 - Tortoiseshell — Small tortoiseshell | Large tortoiseshell | Tortoiseshell butterfly
@@ -45,21 +45,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Glasswing — Glasswing butterfly | Glasswinged butterfly
 - Blue morpho — Morpho | Blue morpho butterfly | Morpho butterfly | Morphos
 
-### Tier 3: known to fans (201)
+### Tier 3: known to fans (202)
 
 - Owl butterfly — Owl butterflies
 - Queen Alexandra's birdwing — Queen Alexandra birdwing
 - Zebra longwing — Zebra butterfly | Zebra heliconian
 - Heliconius — Postman butterfly
-- Julia butterfly
+- Julia butterfly — Julia
 - Mourning cloak — Camberwell beauty
 - Purple emperor — Purple Emperor butterfly
 - Viceroy
-- Skipper — Skipper butterfly | Large skipper | Small skipper | Silver-spotted skipper | Regent skipper
+- Skipper — Skipper butterfly | Large skipper | Small skipper | Silver-spotted skipper | Regent skipper | Euschemon
 - Hairstreak — Purple hairstreak | Green hairstreak | White-letter hairstreak | Brown hairstreak
-- Common crow — Crow butterfly | Oleander butterfly | Common crow butterfly
+- Common crow — Crow butterfly | Oleander butterfly | Common crow butterfly | Common Australian crow
 - Blue tiger — Lesser wanderer
-- Common eggfly — Eggfly
+- Common eggfly — Eggfly | Blue-banded eggfly
 - Lemon migrant
 - Meadow argus
 - Common brown — Brown butterfly | Satyrid | Satyrs
@@ -67,9 +67,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Witchetty grub moth — Ghost moth | Rain moth | Swift moth | Witchetty moth | Witchety grub
 - Processionary caterpillar — Bag-shelter moth | Processionary caterpillars | Processionary moth | Pine processionary | Oak processionary
 - Bag moth — Case moth | Bagworm | Saunders' case moth
-- Cotton bollworm — Corn earworm | Heliothis
+- Cotton bollworm — Corn earworm | Heliothis | Bollworm
 - Fall armyworm — Armyworm | Armyworms | Armyworm moth
-- Diamondback moth
+- Diamondback moth — Diamondback
 - Light brown apple moth — LBAM
 - Wax moth — Bee moth | Greater wax moth | Lesser wax moth
 - Pantry moth — Indian meal moth | Meal moth | Flour moth | Mediterranean flour moth
@@ -79,12 +79,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Io moth
 - Rosy maple moth — Rosy maple
 - Puss moth — Southern flannel moth | Asp caterpillar
-- Lappet moth
+- Lappet moth — Lappet
 - Leopard moth
-- Cinnabar moth
+- Cinnabar moth — Cinnabar
 - Burnet moth — Six-spot burnet | Burnet | Six-spot burnet moth
 - Oleander hawk-moth
-- Caterpillar — Hairy caterpillar
+- Caterpillar — Hairy caterpillar | Very Hungry Caterpillar
 - Wood white
 - Green-veined white
 - Marbled white
@@ -125,14 +125,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Black jezebel
 - Imperial jezebel
 - Yellow-spotted jezebel
-- Grass yellow — Common grass yellow
+- Grass yellow — Common grass yellow | Small grass yellow
 - Orange migrant
 - Varied eggfly
 - Danaid eggfly
 - Australian rustic
 - Cruiser — Common cruiser
 - Lurcher
-- Tailed emperor — Tailed emperor butterfly | Charaxes
+- Tailed emperor — Tailed emperor butterfly | Charaxes | Common tailed emperor
 - Capaneus
 - Evening brown
 - Wonder brown
@@ -147,13 +147,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Moonbeam — Australian moonbeam
 - Copper jewel
 - Bronze flat
-- Orange palm-dart — Palm dart
+- Orange palm-dart — Palm dart | Yellow palm dart
 - Banded demon
 - Bardi grub moth
 - Hepialid
 - Giant wood moth — Giant wood moths | Endoxyla cinereus
 - Emperor gum caterpillar
-- Mistletoe moth
+- Mistletoe moth — Mistletoe brown-tail
 - Hawkmoth caterpillar — Hornworm | Tomato hornworm | Tobacco hornworm
 - Privet hawk-moth
 - Elephant hawk-moth
@@ -169,7 +169,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grapevine moth
 - Magpie moth
 - Brown-tail moth — Browntail
-- Yellow-tail moth
+- Yellow-tail moth — Gold-tail moth
 - Vapourer — Vapourer moth
 - Oak eggar
 - Fox moth
@@ -179,14 +179,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Angle shades
 - Herald moth
 - Old lady moth — Old lady
-- Red underwing — Underwing | Yellow underwing | Large yellow underwing
+- Red underwing — Underwing | Yellow underwing | Large yellow underwing | Rosy underwing
 - Silver Y — Silver Y moth
-- Cutworm — Cutworm moth | Bogong cutworm
+- Cutworm — Cutworm moth | Bogong cutworm | Army cutworm
 - Owlet moth — Owlet moths | Noctuid
 - Black witch moth — Black witch
 - White witch moth — White witch | Thysania agrippina
 - Comet moth — Madagascan moon moth
-- Sunset moth — Madagascan sunset moth
+- Sunset moth — Madagascan sunset moth | Urania | Chrysiridia
 - Isabella tiger moth — Woolly bear | Woolly bear caterpillar
 - Ruby tiger
 - Jersey tiger
@@ -199,7 +199,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Micro moth — Micro moths
 - Longhorn moth
 - Leaf miner — Leafminer moth | Citrus leafminer | Horse-chestnut leaf miner
-- Grass moth — Crambid | Snout moth
+- Grass moth — Crambid | Snout moth | Pyralid
 - Oriental fruit moth
 - Potato tuber moth — Potato moth
 - Cabbage looper — Looper | Inchworm | Geometer moth | Geometrid
@@ -209,7 +209,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Emerald moth — Large emerald
 - Ghost swift
 - Yucca moth
-- Tussock moth — Tussock
+- Tussock moth — Tussock | White-marked tussock moth
 - Silver-striped hawk-moth
 - Ulysses blue
 - Lycaenid — Lycaenids | Gossamer-winged butterflies
@@ -248,8 +248,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - American lady
 - Hackberry emperor
 - Tawny emperor
+- Queen butterfly — Danaus gilippus
 
-### Tier 4: obscure (6)
+### Tier 4: obscure (54)
 
 - Silkworm caterpillar
 - Mopane worm — Mopane worms
@@ -257,6 +258,54 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Butterfly fish
 - Mothra
 - Mothman
+- Big greasy — Cressida
+- Imperial hairstreak — Jalmenus
+- Small green-banded blue
+- Purple crow
+- Two-brand crow
+- Dwarf crow
+- Plain tiger — African monarch
+- Soldier butterfly
+- Golden emperor
+- Corn borer — European corn borer
+- Tent caterpillar — Eastern tent caterpillar
+- Webworm — Fall webworm
+- Angoumois grain moth — Grain moth
+- Ermine moth — Buff ermine | White ermine
+- Mother of pearl moth — Mother of pearl
+- Lobster moth
+- Owl moth
+- Giant peacock moth — Great peacock moth
+- Ailanthus silkmoth
+- Tussar silk moth — Tussar | Tussah
+- Muga silk moth
+- Eri silk moth
+- Wild silk moth
+- African moon moth
+- Indian moon moth
+- Spanish moon moth
+- Cup moth — Chinese junk caterpillar
+- Granny moth
+- Bent-wing swift moth
+- Butterfly effect
+- Madame Butterfly
+- Butterfly stroke
+- Social butterfly
+- Iron Butterfly
+- Butterfly knife
+- Butterflies in my stomach
+- Absolem — Blue Caterpillar | Hookah caterpillar
+- Heimlich
+- Butterfree
+- Beautifly
+- Dustox
+- Venomoth
+- Mothim
+- Vivillon
+- Frosmoth
+- Volcarona
+- Caterpie
+- Metapod
 
 ### Tier 6: rare jackpots (1)
 
@@ -266,5 +315,5 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Butterfly | Butterflies | Moth | Moths | Insect | Bug | Larva | Cocoon | Chrysalis — "Which one? The deep wants a name."
-- Dragonfly | Damselfly | Bee | Wasp | Beetle | Ladybird | Firefly — "A winged insect, but not a butterfly or moth."
+- Butterfly | Butterflies | Moth | Moths | Insect | Bug | Larva | Cocoon | Chrysalis | Lepidoptera | Lepidopteran | Pupa | Imago — "Which one? The deep wants a name."
+- Dragonfly | Damselfly | Bee | Wasp | Beetle | Ladybird | Firefly | Cicada | Grasshopper | Mantis | Praying mantis | Mayfly | Stonefly | Caddisfly | Sawfly — "A winged insect, but not a butterfly or moth."

@@ -9,7 +9,8 @@
    "answer": "Scary",
    "aliases": [
     "Scarey",
-    "Scarry"
+    "Scarry",
+    "Scary as"
    ],
    "tier": 1
   },
@@ -24,7 +25,8 @@
   {
    "answer": "Creepy",
    "aliases": [
-    "Creepie"
+    "Creepie",
+    "Creepy as"
    ],
    "tier": 1
   },
@@ -282,6 +284,9 @@
   },
   {
    "answer": "Bone-chilling",
+   "aliases": [
+    "Bone-freezing"
+   ],
    "tier": 3
   },
   {
@@ -898,7 +903,10 @@
   },
   {
    "answer": "Unspeakable",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Unutterable"
+   ]
   },
   {
    "answer": "Unmentionable",
@@ -1287,6 +1295,263 @@
   {
    "answer": "Witching-hour",
    "tier": 4
+  },
+  {
+   "answer": "Creeping",
+   "tier": 3
+  },
+  {
+   "answer": "Dreaded",
+   "tier": 3
+  },
+  {
+   "answer": "Direful",
+   "tier": 3
+  },
+  {
+   "answer": "Forbidding",
+   "tier": 3
+  },
+  {
+   "answer": "Disquieting",
+   "tier": 3
+  },
+  {
+   "answer": "Paralysing",
+   "tier": 3,
+   "aliases": [
+    "Paralyzing"
+   ]
+  },
+  {
+   "answer": "Terror-inducing",
+   "tier": 3
+  },
+  {
+   "answer": "Nightmare-inducing",
+   "tier": 3
+  },
+  {
+   "answer": "Shudder-inducing",
+   "tier": 3
+  },
+  {
+   "answer": "Fright-filled",
+   "tier": 3
+  },
+  {
+   "answer": "Frightsome",
+   "tier": 3
+  },
+  {
+   "answer": "Spooksome",
+   "tier": 3,
+   "aliases": [
+    "Spookish"
+   ]
+  },
+  {
+   "answer": "Creepish",
+   "tier": 3
+  },
+  {
+   "answer": "Bone-rattling",
+   "tier": 3
+  },
+  {
+   "answer": "Devilish",
+   "tier": 3
+  },
+  {
+   "answer": "Demoniacal",
+   "tier": 3
+  },
+  {
+   "answer": "Luciferian",
+   "tier": 3
+  },
+  {
+   "answer": "Mephistophelian",
+   "tier": 3
+  },
+  {
+   "answer": "Ungodly",
+   "tier": 3
+  },
+  {
+   "answer": "Godless",
+   "tier": 3
+  },
+  {
+   "answer": "Necromantic",
+   "tier": 3
+  },
+  {
+   "answer": "Necrotic",
+   "tier": 3
+  },
+  {
+   "answer": "Chthonic",
+   "tier": 3,
+   "aliases": [
+    "Chthonian"
+   ]
+  },
+  {
+   "answer": "Tartarean",
+   "tier": 3
+  },
+  {
+   "answer": "Plutonian",
+   "tier": 3
+  },
+  {
+   "answer": "Malicious",
+   "tier": 3
+  },
+  {
+   "answer": "Vampiric",
+   "tier": 3,
+   "aliases": [
+    "Vampirish"
+   ]
+  },
+  {
+   "answer": "Werewolfish",
+   "tier": 3
+  },
+  {
+   "answer": "Zombie-like",
+   "tier": 3,
+   "aliases": [
+    "Zombified"
+   ]
+  },
+  {
+   "answer": "Blood-soaked",
+   "tier": 3,
+   "aliases": [
+    "Bloodstained",
+    "Blood-spattered"
+   ]
+  },
+  {
+   "answer": "Sanguinary",
+   "tier": 3
+  },
+  {
+   "answer": "Gothic",
+   "tier": 3
+  },
+  {
+   "answer": "Claustrophobic",
+   "tier": 3
+  },
+  {
+   "answer": "Oppressive",
+   "tier": 3
+  },
+  {
+   "answer": "Brooding",
+   "tier": 3
+  },
+  {
+   "answer": "Alien",
+   "tier": 3
+  },
+  {
+   "answer": "Abnormal",
+   "tier": 3
+  },
+  {
+   "answer": "Worrying",
+   "tier": 3
+  },
+  {
+   "answer": "Perturbing",
+   "tier": 3
+  },
+  {
+   "answer": "Discomfiting",
+   "tier": 3
+  },
+  {
+   "answer": "Skeevy",
+   "tier": 3
+  },
+  {
+   "answer": "Fell",
+   "tier": 4,
+   "lore": "An old word for fierce and deadly, as in one fell swoop."
+  },
+  {
+   "answer": "Cosmic",
+   "aliases": [
+    "Primordial"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "As in cosmic horror, the deep's own kind. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Heebie-jeebies",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The feeling, not the word, but the deep knows it well."
+    }
+   ]
+  },
+  {
+   "answer": "Willies",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The feeling, not the word, but the deep knows it well."
+    }
+   ]
+  },
+  {
+   "answer": "Hitchcockian",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Named after a master of dread. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Lynchian",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Named after a master of dread. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Poe-like",
+   "tier": 4,
+   "aliases": [
+    "Poesque"
+   ],
+   "lenient": [
+    {
+     "line": "Named after a master of dread. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Kafkaesque",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Named after a master of dread. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
