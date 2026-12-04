@@ -6,7 +6,7 @@ Rules: Any pope recognised by the Catholic Church, from Peter to Leo XIV. A shar
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (268 answers)
+## Accepted now (270 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,7 +19,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (16)
 
-- Peter — Peter I | Pope Peter | Pope Peter I | Saint Peter | Saint Peter I | Simon Peter | Peter the Apostle | Apostle Peter | Saint Peter the Apostle | Cephas
+- Peter — Peter I | Pope Peter | Pope Peter I | Saint Peter | Saint Peter I | Simon Peter | Peter the Apostle | Apostle Peter | Saint Peter the Apostle | Cephas | Petrus | Saint Petrus
 - Leo I — Leo the Great | Pope Leo I | Pope Leo the Great | Saint Leo I | Saint Leo the Great | Saint Leo
 - Gregory I — Gregory the Great | Pope Gregory I | Pope Gregory the Great | Saint Gregory I | Saint Gregory the Great | Saint Gregory | Gregory | Pope Gregory
 - Urban II — Pope Urban II | Odo of Châtillon | Odo of Lagery | Otho of Lagery | Urban | Pope Urban
@@ -31,7 +31,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clement VII — Pope Clement VII | Giulio de' Medici | Clement | Pope Clement
 - Gregory XIII — Pope Gregory XIII | Ugo Boncompagni
 - Leo XIII — Pope Leo XIII | Gioacchino Pecci | Vincenzo Gioacchino Pecci | Pecci
-- Pius XII — Pio XII | Pope Pius XII | Pope Pio XII | Eugenio Pacelli | Pacelli | Pius | Pope Pius | Pope Pio | Pio
+- Pius XII — Pio XII | Pope Pius XII | Pope Pio XII | Eugenio Pacelli | Pacelli | Pius | Pope Pius | Pope Pio | Pio | Hitler's Pope
 - John XXIII — Good Pope John | Pope John XXIII | Pope Good Pope John | Saint John XXIII | Saint Good Pope John | Angelo Roncalli | Angelo Giuseppe Roncalli | Roncalli | Saint John | John | Pope John | Pope Jon
 - Paul VI — Pope Paul VI | Saint Paul VI | Giovanni Battista Montini | Montini | Paul | Pope Paul
 - John Paul I — Pope John Paul I | Albino Luciani | Luciani | Smiling Pope | Blessed John Paul I | Saint John Paul I | JP1 | JPI
@@ -243,7 +243,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pope Shenouda III — Shenouda III | Shenouda | Pope Shenouda
 - Tawadros II — Pope Tawadros II | Tawadros | Pope Tawadros
 
-### Tier 5: expert (44)
+### Tier 5: expert (46)
 
 - Evaristus — Evaristus I | Pope Evaristus | Pope Evaristus I | Saint Evaristus | Saint Evaristus I
 - Telesphorus — Telesphorus I | Pope Telesphorus | Pope Telesphorus I | Saint Telesphorus | Saint Telesphorus I
@@ -289,6 +289,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Damasus II — Pope Damasus II
 - Gelasius II — Pope Gelasius II
 - Kyrillos VI — Pope Kyrillos VI | Cyril VI | Pope Cyril VI
+- Athanasius I of Alexandria — Athanasius | Athanasius of Alexandria | Saint Athanasius | Pope Athanasius | Athanasius the Great | Pope Athanasius I
+- Cyril I of Alexandria — Cyril of Alexandria | Saint Cyril of Alexandria
 
 ### Tier 6: rare jackpots (3)
 
@@ -296,7 +298,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Formosus — Formosus I | Pope Formosus | Pope Formosus I
 - Lando — Landus | Lando I | Landus I | Pope Lando | Pope Landus | Pope Lando I | Pope Landus I
 
-## Refused on purpose (51)
+## Refused on purpose (67)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -320,7 +322,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Paschal | Pope Paschal | Pope Pascal | Pascal — "Two popes took that name. Add the number."
 - Marinus | Pope Marinus — "Two popes took that name, and some lists call them Martin. Add the number."
 - Leo XV | Pope Leo XV | Clement XV | Pope Clement XV | Alexander IX | Pope Alexander IX | Sixtus VI | Pope Sixtus VI | Victor V | Pope Victor V | Callixtus IV | Pope Callixtus IV | Urban IX | Pope Urban IX | Lucius IV | Pope Lucius IV | Felix VI | Pope Felix VI | Marcellus III | Pope Marcellus III | Sylvester V | Pope Sylvester V | Julius IV | Pope Julius IV | Damasus III | Pope Damasus III | Anastasius V | Pope Anastasius V | Boniface X | Pope Boniface X | Celestine VI | Pope Celestine VI | Gelasius III | Pope Gelasius III | John XXIV | Pope John XXIV | Agapetus III | Pope Agapetus III | Pelagius III | Pope Pelagius III | Benedict XVII | Pope Benedict XVII | Gregory XVII | Pope Gregory XVII | Adeodatus III | Pope Adeodatus III | Honorius V | Pope Honorius V | Theodore III | Pope Theodore III | Martin VI | Pope Martin VI | Eugene V | Pope Eugene V | Sergius V | Pope Sergius V | Paul VII | Pope Paul VII | Paschal IV | Pope Paschal IV | Nicholas VI | Pope Nicholas VI | Marinus III | Pope Marinus III | Francis II | Pope Francis II — "No pope has taken that number. Yet."
-- Pius XIII | Pope Pius XIII | Lenny Belardo — "A pope of television, from The Young Pope. No real pope has taken that number yet."
+- Pius XIII | Pope Pius XIII | Lenny Belardo | The Young Pope — "A pope of television, from The Young Pope. No real pope has taken that number yet."
 - John Paul III | Pope John Paul III — "A pope of television, from The New Pope. No real pope has taken that number yet."
 - Adrian VII | Hadrian VII | Pope Adrian VII | Pope Hadrian VII — "A pope of fiction, from Frederick Rolfe's 1904 novel. No real pope has taken that number."
 - Hippolytus | Antipope Hippolytus | Saint Hippolytus | Hippolytus of Rome — "The first antipope, a rival claimant. He died a martyr, and is now a saint."
@@ -340,7 +342,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Saint Francis | Francis of Assisi | Saint Francis of Assisi — "Francis of Assisi never became pope, though a pope of our own century took his name."
 - Constantine the Great | Emperor Constantine — "The emperor who embraced Christianity, not a pope. A pope of the 700s shared his name."
 - Cesare Borgia | Lucrezia Borgia — "A pope's child, never pope."
-- Cardinal Richelieu | Richelieu | Cardinal Wolsey | Wolsey | Thomas Wolsey | Cardinal Mazarin | Mazarin | John Henry Newman | Cardinal Newman | Newman | Reginald Pole | Cardinal Pole | Cardinal Manning | George Pell | Cardinal Pell | Cardinal George Pell | Cardinal Moran | Cardinal Gilroy — "A cardinal, but never pope."
+- Cardinal Richelieu | Richelieu | Cardinal Wolsey | Wolsey | Thomas Wolsey | Cardinal Mazarin | Mazarin | John Henry Newman | Cardinal Newman | Newman | Reginald Pole | Cardinal Pole | Cardinal Manning | George Pell | Cardinal Pell | Cardinal George Pell | Cardinal Moran | Cardinal Gilroy | Cardinal — "A cardinal, but never pope."
 - Martin Luther | Luther — "The great rebel against Rome, never its bishop."
 - Jesus | Jesus Christ | Christ — "The founder of the faith, not one of its bishops."
 - Alexander Pope — "A poet, not a pontiff."
@@ -350,4 +352,20 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Pope | Holy Father | Supreme Pontiff | Bishop of Rome | Vicar of Christ | Pontifex | Pontifex Maximus | Il Papa | His Holiness — "Which one? There have been 267 so far. Name him."
 - Mary MacKillop | Saint Mary MacKillop | St Mary MacKillop | Mary of the Cross | Saint Mary of the Cross | St Mary of the Cross | Mary MacKillop of the Cross — "Australia's first saint, canonised in 2010, but never a pope."
 - Innocent XIV | Pope Innocent XIV | Cardinal Benitez | Vincent Benitez | Cardinal Vincent Benitez — "The fictional pope at the end of Conclave, the 2024 film. No real pope has taken that number yet."
+- Kiril I | Kiril Lakota | Pope Kiril | Pope Kiril I | The Shoes of the Fisherman — "A pope of fiction, from Morris West's 1963 novel The Shoes of the Fisherman. No real pope has taken that name."
+- Pope Michael | David Bawden | Michael I | Pope Michael I — "David Bawden of Kansas, chosen by a handful of followers in 1990. Rome never recognised him."
+- Palmarian pope | Palmarian Church | Palmarian popes | Clemente Domínguez | Palmar de Troya — "Head of a breakaway church at El Palmar de Troya in Spain, never recognised by Rome."
+- Coptic pope | Pope of Alexandria | Coptic Pope of Alexandria — "Which one? Name him."
+- Patriarch | Ecumenical Patriarch | Patriarch of Constantinople — "A title of the heads of the Eastern churches, not a pope."
+- Dalai Lama — "The Tibetan Buddhist leader, not a pope."
+- Archbishop of Canterbury | Justin Welby | Rowan Williams | Sarah Mullally — "Head of the Church of England, not a pope."
+- Popemobile — "The pope's car, not the pope."
+- Iggy Pop — "A punk, not a pontiff."
+- Mother Teresa | Saint Teresa of Calcutta | Teresa of Calcutta — "A saint of Calcutta, but never pope."
+- Thomas Aquinas | Aquinas | Saint Thomas Aquinas | Augustine | Saint Augustine | Augustine of Hippo | Ignatius Loyola | Ignatius of Loyola | Saint Ignatius | Thomas More | Saint Thomas More | Thomas Becket | Saint Thomas Becket | Saint Patrick | Francis Xavier | Saint Francis Xavier | Saint Dominic — "A saint, but never pope."
+- Savonarola | Girolamo Savonarola — "A Florentine friar who defied a pope, never one himself."
+- Galileo | Galileo Galilei — "Tried by the Inquisition in 1633, never a pope."
+- Pontius Pilate | Pilate — "The Roman governor of Judaea, not a pope."
+- Antipope | Antipopes — "Antipopes don't count. Name a pope."
+- Cadaver Synod — "The trial of a dead pope in 897, not a pope."
 - Refused without a reason (near misses of real answers): Tiberius

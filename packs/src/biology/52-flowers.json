@@ -220,7 +220,9 @@
     "Chrysanthemum flower",
     "Mum flower",
     "Kiku",
-    "Chrysanthemum morifolium"
+    "Chrysanthemum morifolium",
+    "Chrissie",
+    "Chrissies"
    ],
    "tier": 2,
    "lore": "A symbol of Japan's emperor, whose seat is called the Chrysanthemum Throne.",
@@ -275,7 +277,8 @@
     "Hibiscus flower",
     "Bunga raya",
     "China rose",
-    "Hibiscus rosa-sinensis"
+    "Hibiscus rosa-sinensis",
+    "Native hibiscus"
    ],
    "tier": 2
   },
@@ -1007,7 +1010,8 @@
     "Wattle flower",
     "Silver wattle",
     "Acacia dealbata",
-    "Acacia"
+    "Acacia",
+    "Wattle blossom"
    ],
    "tier": 3
   },
@@ -1566,7 +1570,8 @@
   {
    "answer": "Easter Lily",
    "aliases": [
-    "Easter Lily flower"
+    "Easter Lily flower",
+    "Christmas lily"
    ],
    "tier": 4
   },
@@ -2646,7 +2651,11 @@
     "Red flowering gum",
     "Gum tree flower",
     "Tasmanian blue gum",
-    "Blue gum"
+    "Blue gum",
+    "Gum flowers",
+    "Eucalyptus",
+    "Gum tree",
+    "Eucalypt"
    ],
    "tier": 4,
    "lenient": [
@@ -2656,8 +2665,61 @@
       "Blue gum"
      ],
      "line": "A tree first, but its blossom is Tasmania's floral emblem. The deep counts it."
+    },
+    {
+     "said": [
+      "Eucalyptus",
+      "Gum tree",
+      "Eucalypt"
+     ],
+     "line": "A tree first, but its blossom feeds half the bush. The deep counts it."
     }
    ]
+  },
+  {
+   "answer": "Eremophila",
+   "aliases": [
+    "Emu bush",
+    "Poverty bush"
+   ],
+   "tier": 4,
+   "lore": "Australia's emu bushes, named for the emus said to eat their fruit."
+  },
+  {
+   "answer": "Hardenbergia",
+   "aliases": [
+    "Happy wanderer",
+    "Native wisteria",
+    "False sarsaparilla",
+    "Purple coral pea"
+   ],
+   "tier": 4,
+   "lore": "A purple-flowered Australian climber that blooms in late winter."
+  },
+  {
+   "answer": "Illawarra flame tree",
+   "aliases": [
+    "Brachychiton",
+    "Illawarra flame"
+   ],
+   "tier": 4,
+   "lore": "A tree of the New South Wales coast that drops its leaves and turns scarlet with flowers in early summer."
+  },
+  {
+   "answer": "Asphodel",
+   "aliases": [
+    "Asphodels",
+    "Asphodelus"
+   ],
+   "tier": 4,
+   "lore": "A pale lily of the Mediterranean. The Greeks planted whole meadows of it in the underworld."
+  },
+  {
+   "answer": "Marguerite daisy",
+   "aliases": [
+    "Argyranthemum"
+   ],
+   "tier": 4
   },
   {
    "answer": "Oxlip",
@@ -2905,7 +2967,8 @@
     "Rat ki rani",
     "Lady of the night",
     "Cestrum",
-    "Night-blooming Jessamine flower"
+    "Night-blooming Jessamine flower",
+    "Night-blooming jasmine"
    ],
    "tier": 5
   },
@@ -3142,7 +3205,8 @@
   {
    "answer": "Flying Duck Orchid",
    "aliases": [
-    "Flying Duck Orchid flower"
+    "Flying Duck Orchid flower",
+    "Duck orchid"
    ],
    "tier": 5,
    "lore": "Its flower looks just like a duck in flight."
@@ -4543,7 +4607,8 @@
    "answer": "Fringed Lily",
    "aliases": [
     "Thysanotus",
-    "Fringed Lily flower"
+    "Fringed Lily flower",
+    "Fringe lily"
    ],
    "tier": 5
   },
@@ -4633,6 +4698,140 @@
    "tier": 5
   },
   {
+   "answer": "Donkey orchid",
+   "aliases": [
+    "Diuris"
+   ],
+   "tier": 5,
+   "lore": "An Australian ground orchid whose two upright petals look like a donkey's ears."
+  },
+  {
+   "answer": "Spider orchid",
+   "aliases": [
+    "Caladenia"
+   ],
+   "tier": 5,
+   "lore": "Australian ground orchids with long, thread-like petals."
+  },
+  {
+   "answer": "Paperbark",
+   "aliases": [
+    "Melaleuca",
+    "Paperbark tree"
+   ],
+   "tier": 5,
+   "lore": "Melaleucas: papery-barked Australian trees with bottlebrush flowers."
+  },
+  {
+   "answer": "Spear lily",
+   "aliases": [
+    "Doryanthes palmeri"
+   ],
+   "tier": 5,
+   "lore": "A giant Australian lily, cousin of the Gymea lily, with red flowers on a spear-like stalk."
+  },
+  {
+   "answer": "Patersonia",
+   "aliases": [
+    "Bush iris",
+    "Purple flag",
+    "Native iris"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Dampiera",
+   "tier": 5,
+   "lore": "Blue-flowered Australian shrubs, named after the buccaneer William Dampier."
+  },
+  {
+   "answer": "Darwinia",
+   "tier": 5,
+   "lore": "Australian shrubs with bell-like flowers, named after Charles Darwin's grandfather."
+  },
+  {
+   "answer": "Hibbertia",
+   "aliases": [
+    "Guinea flower",
+    "Guinea flowers"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pandorea",
+   "aliases": [
+    "Wonga vine",
+    "Bower vine",
+    "Bower of beauty"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Mountain devil",
+   "aliases": [
+    "Lambertia"
+   ],
+   "tier": 5,
+   "lore": "A spiky Australian shrub whose woody seed pods look like little horned devils."
+  },
+  {
+   "answer": "Isopogon",
+   "aliases": [
+    "Drumsticks"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pink rock orchid",
+   "aliases": [
+    "Dendrobium kingianum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Greenhood",
+   "aliases": [
+    "Greenhood orchid",
+    "Pterostylis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sun orchid",
+   "aliases": [
+    "Thelymitra"
+   ],
+   "tier": 5,
+   "lore": "Australian orchids that open their flowers only in warm sunshine."
+  },
+  {
+   "answer": "Hyacinth orchid",
+   "aliases": [
+    "Dipodium"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Orchid cactus",
+   "aliases": [
+    "Epiphyllum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Deadly nightshade",
+   "aliases": [
+    "Belladonna",
+    "Atropa belladonna"
+   ],
+   "tier": 5,
+   "lore": "Purple bells and black berries, and poison from root to leaf."
+  },
+  {
+   "answer": "Arctotis",
+   "tier": 5
+  },
+  {
    "answer": "Skeleton Flower",
    "aliases": [
     "Diphylleia grayi",
@@ -4690,7 +4889,8 @@
     "Wreath",
     "Buttonhole",
     "Lei",
-    "Nosegay"
+    "Nosegay",
+    "Ikebana"
    ],
    "reason": "A bunch of flowers. Name one of them."
   },
@@ -4704,7 +4904,8 @@
     "Stamen",
     "Pistil",
     "Sepal",
-    "Buds"
+    "Buds",
+    "Floret"
    ],
    "reason": "Part of a flower. Name the whole thing."
   },
@@ -4818,7 +5019,8 @@
    "aliases": [
     "Kingsfoil",
     "Elanor",
-    "Simbelmynë"
+    "Simbelmynë",
+    "Niphredil"
    ],
    "reason": "A plant from Tolkien's Middle-earth."
   },
@@ -4863,7 +5065,8 @@
     "Mint",
     "Parsley",
     "Coriander",
-    "Oregano"
+    "Oregano",
+    "Thyme"
    ],
    "reason": "A herb grown for its leaves."
   },
@@ -4876,7 +5079,8 @@
    "aliases": [
     "Cacti",
     "Succulent",
-    "Succulents"
+    "Succulents",
+    "Aloe vera"
    ],
    "reason": "Most are grown for their shape and spines. Name one known for its flowers."
   },
@@ -4921,6 +5125,29 @@
     "Cedar"
    ],
    "reason": "A conifer: it bears cones, never flowers."
+  },
+  {
+   "answer": "Oak",
+   "aliases": [
+    "Oak tree",
+    "Maple"
+   ],
+   "reason": "A tree known for its leaves and acorns, not its flowers."
+  },
+  {
+   "answer": "Sundrop",
+   "aliases": [
+    "Sundrop flower"
+   ],
+   "reason": "The magic golden flower of Tangled."
+  },
+  {
+   "answer": "Capers",
+   "reason": "Pickled flower buds, eaten long before they could bloom."
+  },
+  {
+   "answer": "Bonsai",
+   "reason": "A way of growing a tree small, not a flower."
   }
  ],
  "section": "Plants"

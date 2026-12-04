@@ -268,7 +268,8 @@
     "Barbrossa",
     "Barbaossa",
     "Captain Barbrossa",
-    "Captain Barbaossa"
+    "Captain Barbaossa",
+    "Khizr"
    ],
    "tier": 2,
    "lore": "He began as a corsair and rose to be grand admiral of the Ottoman fleet."
@@ -658,7 +659,8 @@
     "Captain Roche Braziliano",
     "Captain Braziliano",
     "Captain Rock Brasiliano",
-    "Captain Roc Brasiliano"
+    "Captain Roc Brasiliano",
+    "Braziliano"
    ],
    "tier": 4
   },
@@ -754,7 +756,8 @@
     "Captain Jan Janszoon",
     "Captain Janszoon",
     "Murat Reis",
-    "Murad Reis"
+    "Murad Reis",
+    "Janszoon"
    ],
    "tier": 4
   },
@@ -830,7 +833,8 @@
     "Captain Jean Fleury",
     "Captain Fleury",
     "Captain Juan Florín",
-    "Captain Jean Florin"
+    "Captain Jean Florin",
+    "Fleury"
    ],
    "tier": 4
   },
@@ -928,7 +932,8 @@
    "aliases": [
     "Sir Henry Mainwaring",
     "Captain Henry Mainwaring",
-    "Captain Mainwaring"
+    "Captain Mainwaring",
+    "Mainwaring"
    ],
    "tier": 4
   },
@@ -1201,7 +1206,8 @@
    "answer": "Charles Gibbs",
    "aliases": [
     "Captain Charles Gibbs",
-    "Captain Gibbs"
+    "Captain Gibbs",
+    "Gibbs"
    ],
    "tier": 5
   },
@@ -1621,6 +1627,30 @@
    "tier": 5
   },
   {
+   "answer": "Thomas White",
+   "tier": 5,
+   "lore": "An English pirate of the Indian Ocean who settled on Madagascar and died there around 1708."
+  },
+  {
+   "answer": "Diego Grillo",
+   "tier": 5
+  },
+  {
+   "answer": "Diego el Mulato",
+   "aliases": [
+    "Diego de los Reyes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Albert Hicks",
+   "aliases": [
+    "Albert W. Hicks"
+   ],
+   "tier": 5,
+   "lore": "Hanged in 1860 for piracy and murder aboard an oyster sloop off New York."
+  },
+  {
    "answer": "Eustace the Monk",
    "aliases": [
     "Eustache the Monk",
@@ -1628,7 +1658,8 @@
     "Eustace Busket",
     "Captain Eustace the Monk",
     "Captain Eustache le Moine",
-    "Captain Eustace Busket"
+    "Captain Eustace Busket",
+    "Eustace"
    ],
    "tier": 6,
    "lore": "A monk turned pirate who fought for England and France in turn. Legend said he could make his ship invisible."
@@ -1726,7 +1757,11 @@
     "Captain Luffy",
     "Captain Will Turner",
     "Pirate Pete",
-    "Pegleg Pete"
+    "Pegleg Pete",
+    "Blind Pew",
+    "Roronoa Zoro",
+    "Whitebeard",
+    "Frederic"
    ],
    "reason": "A pirate of books, films or cartoons, not of history."
   },
@@ -1842,7 +1877,8 @@
   {
    "answer": "José Gaspar",
    "aliases": [
-    "Gasparilla"
+    "Gasparilla",
+    "Gaspar"
    ],
    "reason": "A Florida legend, toasted at Tampa's Gasparilla festival, with no proof he ever lived."
   },
@@ -1901,7 +1937,9 @@
     "Sea Peoples",
     "Brethren of the Coast",
     "Victual Brothers",
-    "Sea Dogs"
+    "Sea Dogs",
+    "Freebooter",
+    "Freebooters"
    ],
    "reason": "A whole crowd of pirates. Name just one."
   },
@@ -1985,9 +2023,18 @@
     "Captain Birdseye",
     "Captain Barnacles",
     "Captain Ahab",
-    "Popeye"
+    "Popeye",
+    "Captain Crunch",
+    "Cap'n Crunch"
    ],
    "reason": "A sea captain of fiction, and no pirate even there."
+  },
+  {
+   "answer": "Benito Bonito",
+   "aliases": [
+    "Benito of the Bloody Sword"
+   ],
+   "reason": "Said to have buried the Treasure of Lima on Cocos Island, but no record shows he lived."
   }
  ],
  "section": "World"

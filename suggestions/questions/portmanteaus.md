@@ -6,7 +6,7 @@ Rules: A word blended from parts of two or more others, like brunch or Brexit, n
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (322 answers)
+## Accepted now (359 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -129,9 +129,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Athleisure
 - Tex-Mex
 
-### Tier 4: obscure (123)
+### Tier 4: obscure (131)
 
-- Megxit
+- Megxit — Sussexit
 - Grexit
 - Brexiteer
 - TomKat
@@ -217,7 +217,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hacktivist — Hacktivism
 - Frankenfood
 - Fanzine
-- Tween
+- Tween — Tweenager
 - Snark
 - Konglish
 - Taglish
@@ -254,8 +254,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Adorkable
 - Mathlete — Mathletes
 - Obamacare
+- Frabjous
+- Slacktivism — Slacktivist
+- Bidenomics
+- Trumponomics
+- Bacne
+- Grapple
+- Mochaccino — Mochachino
+- Sushirrito
 
-### Tier 5: expert (87)
+### Tier 5: expert (116)
 
 - Comintern
 - Nabisco
@@ -344,17 +352,46 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Telstra
 - Vegemite
 - Spotify
+- Mollywood
+- Amerindian — Amerind
+- Dancercise
+- Shopportunity
+- Globish
+- Ballute
+- Clicktivism — Clicktivist
+- Wiktionary
+- Vaseline
+- Texaco
+- Floordrobe
+- Digerati
+- Celebutante
+- Cosmeceutical — Cosmeceuticals
+- Nutraceutical — Nutraceuticals
+- Agritourism — Agrotourism
+- Advergame
+- Mockbuster
+- Knork
+- Boatel
+- Floatel
+- Aquarobics
+- Peacotum
+- Jostaberry
+- Piecaken
+- Waffogato
+- Quesarito
+- Momzilla — Mumzilla
+- Sexploitation
 
 ### Tier 6: rare jackpots (2)
 
 - Slithy
 - Squarson
 
-## Refused on purpose (16)
+## Refused on purpose (19)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Toothbrush | Sunflower | Football | Butterfly | Rainbow | Cupcake | Keyboard | Snowman | Firework | Notebook | Bedroom | Cheesecake | Cheeseburger | Hashtag | Breakfast | Nightmare | Manspreading | Smartphone | Laptop | Website | Bluetooth | Facebook | YouTube | Snapchat | Skyscraper | Bookworm | Tupperware | Compound word | Compound — "A compound: both words kept whole, so not a blend."
+- Toothbrush | Sunflower | Football | Butterfly | Rainbow | Cupcake | Keyboard | Snowman | Firework | Notebook | Bedroom | Cheesecake | Cheeseburger | Hashtag | Breakfast | Nightmare | Manspreading | Smartphone | Laptop | Website | Bluetooth | Facebook | YouTube | Snapchat | Skyscraper | Bookworm | Tupperware | Compound word | Compound | Snowboard | Hoverboard | Hangover | Doughnut | Netbook | Bitcoin — "A compound: both words kept whole, so not a blend."
 - Scuba | Laser | Radar | Sonar | NATO | NASA | NIMBY | Yuppie | Ikea | ASAP | Acronym | Qantas — "An acronym, built from initial letters, not a blend."
 - Taser | Tazer — "An acronym: Thomas A. Swift's Electric Rifle."
 - Emoji | Emojis — "Japanese: e, picture, plus moji, character. Any echo of 'emotion' is a coincidence."
@@ -364,7 +401,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Hamburger — "Named after the city of Hamburg. There was never any ham in it."
 - Mule | Hinny — "A horse and donkey hybrid, but the word itself isn't a blend."
 - Audi — "Latin for 'listen!', a pun on its founder's surname, Horch. Not a blend."
-- Can't | Won't | Don't | Isn't | Contraction — "A contraction with an apostrophe, not a blend."
+- Can't | Won't | Don't | Isn't | Contraction | Ain't | Y'all — "A contraction with an apostrophe, not a blend."
 - Portmanteau | Blend | Portmanteau word — "Which one? Name a particular blend. The word itself is French for a coat-carrier."
-- Arvo | Brekky | Servo | Avo | Maccas | Straya | Ambo | Bottle-o — "Australian shorthand, clipped from a longer word rather than blended from two."
+- Arvo | Brekky | Servo | Avo | Maccas | Straya | Ambo | Bottle-o | Aussie | Chrissie | Sunnies | Boardies — "Australian shorthand, clipped from a longer word rather than blended from two."
+- Gonna | Wanna | Gotta | Dunno | Lemme — "A spoken phrase squashed up, not a blend of two words."
+- Boysenberry | Loganberry | Tayberry | Clementine | Youngberry | Marionberry — "Named after a person or a place, not blended from two words."
+- Broccolini | Brocolini | Baby broccoli — "A cross of broccoli and Chinese kale, but its name is just broccoli made small, not a blend."
 - Refused without a reason (near misses of real answers): Tiger | Horse | Donkey

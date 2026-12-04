@@ -6,7 +6,7 @@ Rules: Any named trophy, cup, shield, plate or belt in sport, plus famous prizes
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (452 answers)
+## Accepted now (459 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -100,7 +100,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gold Glove — Rawlings Gold Glove | Gold Glove Award
 - Golden Glove
 - Golden Ball
-- AFL premiership cup — Premiership cup | AFL trophy | AFL Cup | AFL premiership trophy | AFL Grand Final trophy
+- AFL premiership cup — Premiership cup | AFL trophy | AFL Cup | AFL premiership trophy | AFL Grand Final trophy | Premiership flag | Premiership pennant
 - Little Brown Jug
 - Meisterschale — Bundesliga trophy | Salad bowl | Salatschüssel
 - Super League trophy
@@ -110,7 +110,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - MLS Cup — Philip F. Anschutz Trophy | Anschutz Trophy | MLS trophy | Major League Soccer trophy
 - Bill Russell Trophy — Bill Russell NBA Finals MVP Award
 
-### Tier 4: obscure (99)
+### Tier 4: obscure (101)
 
 - Scottish League Cup — Premier Sports Cup | Viaplay Cup
 - Welsh Cup
@@ -211,8 +211,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Allan Border Medal — AB Medal
 - Netball World Cup trophy — Netball World Cup
 - Golden Slipper — Golden Slipper Stakes
+- AFL Rising Star — Rising Star | NAB Rising Star | Ron Evans Medal
+- Johnny Warren Medal
 
-### Tier 5: expert (259)
+### Tier 5: expert (264)
 
 - Anglo-Italian Cup
 - Full Members' Cup — Simod Cup | Zenith Data Systems Cup
@@ -473,6 +475,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Super Rugby trophy — Super Rugby Pacific trophy
 - Trofeo Senza Fine — Endless Trophy | Giro trophy | Giro d'Italia trophy
 - The Everest — Everest trophy
+- Joe Marston Medal
+- Golden Eagle
+- Sydney Cup
+- Doomben Cup
+- Garland of Roses — Blanket of roses
 
 ### Tier 6: rare jackpots (3)
 
@@ -480,12 +487,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Floyd of Rosedale
 - Challenge Belt — Open Championship belt
 
-## Refused on purpose (24)
+## Refused on purpose (27)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Champions League | UEFA Champions League | Europa League | UEFA Europa League | Conference League | Europa Conference League | UEFA Conference League | Nations League | UEFA Nations League — "That's the competition. Its trophy has a name of its own."
-- Premier League | La Liga | Serie A | Bundesliga | Ligue 1 | Super League | NRL | AFL | Eredivisie | Premiership | Six Nations | Six Nations Championship | MLS | Major League Soccer | NFL | NBA | NHL | MLB | IPL | Super Rugby | A-League | A-Leagues | Big Bash | Big Bash League | BBL | WBBL | NBL | WNBL | Super Netball | Suncorp Super Netball | AFLW | NRLW — "That's the league. Name its trophy."
+- Premier League | La Liga | Serie A | Bundesliga | Ligue 1 | Super League | NRL | AFL | Eredivisie | Premiership | Six Nations | Six Nations Championship | MLS | Major League Soccer | NFL | NBA | NHL | MLB | IPL | Super Rugby | A-League | A-Leagues | Big Bash | Big Bash League | BBL | WBBL | NBL | WNBL | Super Netball | Suncorp Super Netball | AFLW | NRLW | KFC Big Bash — "That's the league. Name its trophy."
 - Super Bowl — "That's the game. Its trophy is named after a famous coach."
 - World Series — "That's the series. Its trophy has a plainer name."
 - NBA Finals | NBA Championship — "That's the series. Its trophy is named after a former commissioner."
@@ -497,14 +504,17 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Olympics | Olympic Games | Commonwealth Games | Paralympics — "The Olympics hand out medals, not trophies."
 - Grand Slam | Golden Slam | Treble | Double | Quadruple — "A clean sweep, not a trophy."
 - Wooden spoon — "A booby prize for coming last, and not a real trophy."
-- Championship ring | Super Bowl ring | World Series ring | NBA ring — "Every champion gets one. Name a trophy."
+- Championship ring | Super Bowl ring | World Series ring | NBA ring | Ring — "Every champion gets one. Name a trophy."
 - WWE Championship | WWE belt | WWE title | Intercontinental Championship — "A prop in a scripted show, however shiny."
-- Oscar | Academy Award | BAFTA | Emmy | Grammy | Golden Globe | Palme d'Or — "That's for films. The deep doesn't do acting."
-- Trophy | Cup | Plate | Shield | Belt | Trophy cabinet — "Name one in particular."
+- Oscar | Academy Award | BAFTA | Emmy | Grammy | Golden Globe | Palme d'Or | Logie | Gold Logie | Logies — "That's for films. The deep doesn't do acting."
+- Trophy | Cup | Plate | Shield | Belt | Trophy cabinet | MVP | Loving cup | World title belt | Title belt — "Name one in particular."
 - Holy Grail — "A legend, not a sports trophy."
 - Lanterne rouge — "The name for the last rider home, not a prize."
 - State of Origin | State of Origin series | Origin — "That's the series. Its winners lift a shield."
 - Grand Final | NRL Grand Final | AFL Grand Final | AFLW Grand Final — "That's the match. Name the trophy its winners lift."
 - Bathurst 1000 | Bathurst | The Great Race — "That's the race. Its winners take home a trophy named after Peter Brock."
-- Kentucky Derby | Grand National | Indianapolis 500 | Indy 500 | Daytona 500 — "That's the race. Name the trophy its winner takes home."
+- Kentucky Derby | Grand National | Indianapolis 500 | Indy 500 | Daytona 500 | Stawell Gift | Doncaster Mile | Doncaster Handicap | Stradbroke Handicap | Magic Millions | Inglis Millennium | Kosciuszko | Thousand Guineas | Crown Oaks | VRC Oaks | Australian Derby | Victoria Derby | AJC Derby — "That's the race. Name the trophy its winner takes home."
 - Grand Final trophy — "Which grand final? The AFL and the NRL each lift a trophy of their own."
+- Olympic torch | Olympic flame | Olympic cauldron — "Carried to light the flame, not won."
+- Phar Lap | Winx | Makybe Diva | Black Caviar | Secretariat | Frankel | Seabiscuit | Red Rum — "A racehorse, not a trophy, though it won plenty."
+- Archibald Prize | Archibald | Walkley Award | Walkley | Nobel Prize | Booker Prize | Miles Franklin Award | Pulitzer Prize — "A prize, but not for sport."

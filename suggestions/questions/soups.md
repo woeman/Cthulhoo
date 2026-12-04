@@ -6,7 +6,7 @@ Rules: Any soup or broth, hot or cold, noodle soups included, named as a dish or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (326 answers)
+## Accepted now (330 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tomato soup — Cream of tomato | Cream of tomato soup | Tomato and basil soup | Tomato bisque | Roasted tomato soup | Tomato | Zupa pomidorowa | Pomidorowa | Sopa de tomate
 - Chicken soup — Cream of chicken | Cream of chicken soup | Jewish penicillin | Chicken broth | Caldo de pollo | Sopa de pollo | Chicken and rice soup | Chicken | Jewish penicillin soup | Chicken and mushroom soup | Chicken and mushroom | Chicken and vegetable soup | Chicken and vegetable
 - Vegetable soup — Veg soup | Veggie soup | Vegetable broth | Mixed vegetable soup | Garden vegetable soup | Vegetable
-- Mushroom soup — Cream of mushroom | Cream of mushroom soup | Wild mushroom soup | Mushroom and barley soup | Mushroom | Zupa grzybowa | Grzybowa
+- Mushroom soup — Cream of mushroom | Cream of mushroom soup | Wild mushroom soup | Mushroom and barley soup | Mushroom | Zupa grzybowa | Grzybowa | Mushroom barley soup | Mushroom and barley
 - Leek and potato soup — Leek and potato | Potato and leek soup | Potato and leek | Potage Parmentier | Leek soup | Leek
 - Minestrone — Minestra | Minestrone soup
 - French onion soup — French onion | Onion soup | Soupe à l'oignon | Onion | Gratinée | Soupe à l'oignon gratinée | Sopa de cebolla
@@ -23,14 +23,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pea soup — Pea and ham soup | Pea and ham | Ham and pea soup | Split pea soup | Split pea | Split pea and ham soup | Green pea soup | Erbsensuppe | Grochówka | Habitant pea soup | Pea | Grochówka soup | Pea and mint soup | Pea and mint | Potage Saint-Germain | Gule ærter | Ertesuppe | Ham and pea | Bacon and pea soup | Pea and bacon soup
 - Lentil soup — Red lentil soup | Spiced lentil soup | Lentil and bacon soup | Shorbat adas | Mercimek çorbası | Mercimek | Linsensuppe | Lentil | Mercimek soup | Tomato and lentil soup | Sopa de lentejas | Lentil and vegetable soup | Lentil and vegetable
 - Carrot and coriander soup — Carrot and coriander | Carrot soup | Carrot and ginger soup | Carrot and cilantro soup | Carrot | Potage Crécy | Crème Crécy
-- Oxtail soup — Oxtail | Sop buntut | Sop buntut soup | Sup ekor
+- Oxtail soup — Oxtail | Sop buntut | Sop buntut soup | Sup ekor | Sup buntut
 
 ### Tier 2: common (28)
 
-- Gazpacho — Gaspacho | Gazpacho andaluz | Andalusian gazpacho | Gazpacho soup | Gaspacho soup | Gazpacho andaluz soup | Andalusian gazpacho soup
+- Gazpacho — Gaspacho | Gazpacho andaluz | Andalusian gazpacho | Gazpacho soup | Gaspacho soup | Gazpacho andaluz soup | Andalusian gazpacho soup | Watermelon gazpacho
 - Borscht — Borsch | Borshch | Borsht | Bortsch | Barszcz | Beetroot soup | Beet soup | Red borscht | Borscht soup | Borsch soup | Borshch soup | Borsht soup | Bortsch soup | Barszcz soup | Red borscht soup | Beetroot | Beet
 - Miso soup — Miso | Misoshiru | Misoshiru soup
-- Ramen — Ramen noodles | Ramen noodle soup | Tonkotsu | Tonkotsu ramen | Shoyu ramen | Miso ramen | Shio ramen | Ramen soup | Tonkotsu soup | Tonkotsu ramen soup | Shoyu ramen soup | Miso ramen soup | Shio ramen soup | Ramyeon | Ramyun | Instant ramen | Tantanmen
+- Ramen — Ramen noodles | Ramen noodle soup | Tonkotsu | Tonkotsu ramen | Shoyu ramen | Miso ramen | Shio ramen | Ramen soup | Tonkotsu soup | Tonkotsu ramen soup | Shoyu ramen soup | Miso ramen soup | Shio ramen soup | Ramyeon | Ramyun | Instant ramen | Tantanmen | Instant noodles | 2-minute noodles | Two-minute noodles | Instant noodle soup
 - Pho — Pho soup | Pho bo | Pho ga | Beef pho | Chicken pho | Pho noodle soup | Pho bo soup | Pho ga soup | Beef pho soup | Chicken pho soup | Pho tai | Vegetable pho | Pho chay
 - Laksa — Curry laksa | Asam laksa | Assam laksa | Penang laksa | Sarawak laksa | Katong laksa | Laksa lemak | Laksa soup | Curry laksa soup | Asam laksa soup | Assam laksa soup | Penang laksa soup | Sarawak laksa soup | Katong laksa soup | Laksa lemak soup | Chicken laksa | Seafood laksa | Prawn laksa
 - Tom yum — Tom yam | Tom yum goong | Tom yum kung | Tom yam kung | Tom yum soup | Tom yam soup | Tom yum goong soup | Tom yum kung soup | Tom yam kung soup
@@ -51,7 +51,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gumbo — Seafood gumbo | Chicken gumbo | Gumbo z'herbes | Filé gumbo | Gumbo soup | Seafood gumbo soup | Chicken gumbo soup | Filé gumbo soup
 - Wonton soup — Wanton soup | Wonton noodle soup | Wonton noodles | Pancit molo | Molo soup | Wonton | Pancit molo soup | Short soup | Combination short soup | Wor wonton | Wor wonton soup
 - Hot and sour soup — Hot and sour | Suan la tang | Peking soup
-- Chicken and sweetcorn soup — Chicken and corn soup | Chicken sweetcorn soup | Sweetcorn soup | Corn soup | Crab and sweetcorn soup | Chicken and sweetcorn | Sweetcorn | Corn | Cream of corn | Cream of corn soup
+- Chicken and sweetcorn soup — Chicken and corn soup | Chicken sweetcorn soup | Sweetcorn soup | Corn soup | Crab and sweetcorn soup | Chicken and sweetcorn | Sweetcorn | Corn | Cream of corn | Cream of corn soup | Chicken and corn | Chinese chicken and corn soup
 - Egg drop soup — Egg drop | Egg flower soup | Egg ribbon soup | Dan hua tang | Egg | Egg soup | Tomato egg drop soup | Tomato and egg soup | Seaweed and egg soup
 - Broth — Bone broth | Beef broth | Meat broth | Clear broth | Bouillon | Brodo | Beef tea | Bouillon soup | Caldo
 - Noodle soup — Noodle broth | Noodle
@@ -104,7 +104,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Long soup — Combination long soup | Chinese long soup
 - Cup-a-Soup — Cuppa soup | Packet soup | Instant soup | Continental Cup-a-Soup
 
-### Tier 4: obscure (69)
+### Tier 4: obscure (70)
 
 - Stracciatella — Stracciatella soup
 - Pappa al pomodoro — Pappa al pomodoro soup
@@ -153,7 +153,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jerusalem artichoke soup — Artichoke soup | Sunchoke soup | Palestine soup | Jerusalem artichoke
 - Courgette soup — Zucchini soup | Courgette
 - Chestnut soup — Chestnut
-- Cucumber soup — Cold cucumber soup | Tarator | Cucumber | Tarator soup
+- Cucumber soup — Cold cucumber soup | Tarator | Cucumber | Tarator soup | Chilled cucumber soup
 - Chickpea soup — Garbanzo soup | Garbanzo bean soup | Chickpea
 - Cheese soup — Beer cheese soup | Cheddar soup
 - Fruit soup — Fruktsoppa | Fruktsuppe | Kaltschale | Kaltschale soup | Fruit
@@ -161,7 +161,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cawl — Welsh cawl | Cawl soup | Welsh cawl soup
 - Nabe — Nabemono | Chanko nabe | Yosenabe | Mizutaki | Shabu-shabu | Nabe soup | Nabemono soup | Chanko nabe soup | Yosenabe soup | Mizutaki soup | Shabu-shabu soup
 - Pot-au-feu — Pot-au-feu soup
-- Lamb soup — Lamb | Lamb and barley soup
+- Lamb soup — Lamb | Lamb and barley soup | Lamb shank soup | Lamb shank and barley soup
 - Duck soup — Duck | Duck noodle soup | Duck broth
 - Oyster stew — Oyster soup | Oyster
 - Bread soup — Brotsuppe | Panada | Sopa de pan | Bread | Panada soup
@@ -175,8 +175,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kangaroo tail soup — Roo tail soup | Kangaroo soup
 - Toheroa soup — Toheroa
 - Boil-up — Pork and puha | Puha and pork | Pork and puha boil-up | Pork bone boil-up | Māori boil-up
+- Ham hock soup — Ham bone soup
 
-### Tier 5: expert (169)
+### Tier 5: expert (172)
 
 - Partan bree
 - Hairst bree — Hotchpotch | Harvest broth | Hotchpotch soup
@@ -335,10 +336,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Khao tom — Thai rice soup | Khao tom soup
 - Kuay jab — Guay jub | Kuay jab soup | Guay jub soup
 - Ohn no khao swè — Burmese coconut noodle soup | Ohn no khao swè soup
-- Kuy teav
+- Kuy teav — Kway teow soup
 - Samlor korko — Samlor korko soup
 - Pan mee — Ban mian | Pan mee soup | Ban mian soup
-- Prawn mee — Hokkien prawn mee | Hae mee | Prawn noodle soup | Prawn mee soup | Hokkien prawn mee soup | Hae mee soup
+- Prawn mee — Hokkien prawn mee | Hae mee | Prawn noodle soup | Prawn mee soup | Hokkien prawn mee soup | Hae mee soup | Hokkien mee soup
 - Taco soup — Taco
 - Hamburger soup — Hamburger
 - Cocido — Cocido madrileño | Sopa de cocido | Cocido soup | Cocido madrileño soup
@@ -347,6 +348,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sayur lodeh — Lodeh
 - Mung bean soup — Green bean soup | Lu dou tang | Tau suan
 - Black sesame soup — Sesame soup | Zhi ma hu | Black sesame paste
+- Tanabour — Tanabur | Armenian yogurt soup | Spas soup
+- Cheng tng
+- Avocado soup — Chilled avocado soup
 
 ### Tier 6: rare jackpots (3)
 
@@ -354,17 +358,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Soup joumou — Soupe joumou | Joumou | Joumou soup
 - London particular — London particular soup
 
-## Refused on purpose (20)
+## Refused on purpose (21)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Soup | Soups | Soup of the day | Bowl of soup | Cream soup | Cold soup | Sopa | Zuppa | Suppe — "Which soup?"
-- Stew | Stews | Irish stew | Beef stew | Lamb stew | Lancashire hotpot | Casserole | Chilli | Chili | Chilli con carne | Chili con carne | Cassoulet | Ratatouille | Fabada | Brunswick stew | Burgoo | Mafé | Maafe | Feijoada | Boeuf bourguignon | Beef bourguignon | Coq au vin | Tagine | Scouse | Lobscouse | Étouffée | Stifado | Bigos | Eintopf | Ragout | Navarin | Dublin coddle | Coddle | Birria | Oil down — "A stew, not a soup."
-- Curry | Curries | Thai green curry | Green curry | Red curry | Korma | Tikka masala | Chicken tikka masala | Massaman curry | Vindaloo | Madras | Rogan josh | Jalfrezi | Balti | Dhansak | Katsu curry | Butter chicken — "A curry, not a soup."
+- Stew | Stews | Irish stew | Beef stew | Lamb stew | Lancashire hotpot | Casserole | Chilli | Chili | Chilli con carne | Chili con carne | Cassoulet | Ratatouille | Fabada | Brunswick stew | Burgoo | Mafé | Maafe | Feijoada | Boeuf bourguignon | Beef bourguignon | Coq au vin | Tagine | Scouse | Lobscouse | Étouffée | Stifado | Bigos | Eintopf | Ragout | Navarin | Dublin coddle | Coddle | Birria | Oil down | Nihari | Haleem — "A stew, not a soup."
+- Curry | Curries | Thai green curry | Green curry | Red curry | Korma | Tikka masala | Chicken tikka masala | Massaman curry | Vindaloo | Madras | Rogan josh | Jalfrezi | Balti | Dhansak | Katsu curry | Butter chicken | Fish head curry — "A curry, not a soup."
 - Stock | Stock cube | Bouillon cube | Dashi | Fumet | Oxo | Bovril | Court bouillon | Fish stock | Chicken stock | Beef stock | Vegetable stock — "A base for soup, not a soup itself."
 - Gravy | Sauce | Bisto | Jus | Au jus | Ragù | Bolognese | Béchamel | Hollandaise | Salsa | Pesto | Ketchup | Custard — "A sauce, not a soup."
-- Porridge | Gruel | Oatmeal | Oats | Grits | Polenta | Semolina — "A porridge, not a soup."
-- Heinz | Campbell's | Baxters | Knorr | Batchelors | New Covent Garden | Pot Noodle | Cup Noodles | Maruchan | Nissin | Top Ramen | Maggi | Progresso | Crosse & Blackwell — "A brand, not a soup."
+- Porridge | Gruel | Oatmeal | Oats | Grits | Polenta | Semolina | Bubur — "A porridge, not a soup."
+- Heinz | Campbell's | Baxters | Knorr | Batchelors | New Covent Garden | Pot Noodle | Cup Noodles | Maruchan | Nissin | Top Ramen | Maggi | Progresso | Crosse & Blackwell | Continental | Indomie — "A brand, not a soup."
 - Xiaolongbao | Soup dumplings | Soup dumpling | Tangbao — "A dumpling with soup inside, not a soup."
 - Sopa paraguaya — "Despite its name, a cornbread, not a soup."
 - Fufu | Foofoo | Foufou | Ugali | Banku | Eba | Pounded yam | Nshima | Sadza — "A dough to eat with soup, not a soup itself."
@@ -378,3 +382,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Sukiyaki — "Meat simmered in a shallow pan of sweet sauce, not a soup."
 - Zuppa inglese — "Despite its name, a custard trifle, not a soup."
 - Sopa seca — "A 'dry soup': pasta or rice with the broth cooked away."
+- Mi goreng | Mee goreng | Mie goreng — "Fried noodles: the broth never happens."

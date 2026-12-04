@@ -93,7 +93,9 @@
     "Peter the Apostle",
     "Apostle Peter",
     "Saint Peter the Apostle",
-    "Cephas"
+    "Cephas",
+    "Petrus",
+    "Saint Petrus"
    ],
    "tier": 2,
    "openSecret": true,
@@ -256,7 +258,8 @@
     "Pius",
     "Pope Pius",
     "Pope Pio",
-    "Pio"
+    "Pio",
+    "Hitler's Pope"
    ],
    "tier": 2,
    "lore": "Pope through the Second World War. The Vatican opened his archives to historians only in 2020."
@@ -2617,6 +2620,38 @@
    ]
   },
   {
+   "answer": "Athanasius I of Alexandria",
+   "aliases": [
+    "Athanasius",
+    "Athanasius of Alexandria",
+    "Saint Athanasius",
+    "Pope Athanasius",
+    "Athanasius the Great",
+    "Pope Athanasius I"
+   ],
+   "tier": 5,
+   "lore": "The twentieth Pope of Alexandria, from 328 to 373, exiled five times by four emperors.",
+   "lenient": [
+    {
+     "line": "Pope of Alexandria in the 300s, not bishop of Rome, but a pope all the same."
+    }
+   ]
+  },
+  {
+   "answer": "Cyril I of Alexandria",
+   "aliases": [
+    "Cyril of Alexandria",
+    "Saint Cyril of Alexandria"
+   ],
+   "tier": 5,
+   "lore": "Pope of Alexandria from 412 to 444, and a doctor of the Church.",
+   "lenient": [
+    {
+     "line": "Pope of Alexandria in the 400s, not bishop of Rome, but a pope all the same."
+    }
+   ]
+  },
+  {
    "answer": "Hormisdas",
    "aliases": [
     "Hormisdas I",
@@ -2875,7 +2910,8 @@
    "answer": "Pius XIII",
    "aliases": [
     "Pope Pius XIII",
-    "Lenny Belardo"
+    "Lenny Belardo",
+    "The Young Pope"
    ],
    "reason": "A pope of television, from The Young Pope. No real pope has taken that number yet."
   },
@@ -3092,7 +3128,8 @@
     "Cardinal Pell",
     "Cardinal George Pell",
     "Cardinal Moran",
-    "Cardinal Gilroy"
+    "Cardinal Gilroy",
+    "Cardinal"
    ],
    "reason": "A cardinal, but never pope."
   },
@@ -3177,6 +3214,134 @@
     "Cardinal Vincent Benitez"
    ],
    "reason": "The fictional pope at the end of Conclave, the 2024 film. No real pope has taken that number yet."
+  },
+  {
+   "answer": "Kiril I",
+   "aliases": [
+    "Kiril Lakota",
+    "Pope Kiril",
+    "Pope Kiril I",
+    "The Shoes of the Fisherman"
+   ],
+   "reason": "A pope of fiction, from Morris West's 1963 novel The Shoes of the Fisherman. No real pope has taken that name."
+  },
+  {
+   "answer": "Pope Michael",
+   "aliases": [
+    "David Bawden",
+    "Michael I",
+    "Pope Michael I"
+   ],
+   "reason": "David Bawden of Kansas, chosen by a handful of followers in 1990. Rome never recognised him."
+  },
+  {
+   "answer": "Palmarian pope",
+   "aliases": [
+    "Palmarian Church",
+    "Palmarian popes",
+    "Clemente Domínguez",
+    "Palmar de Troya"
+   ],
+   "reason": "Head of a breakaway church at El Palmar de Troya in Spain, never recognised by Rome."
+  },
+  {
+   "answer": "Coptic pope",
+   "aliases": [
+    "Pope of Alexandria",
+    "Coptic Pope of Alexandria"
+   ],
+   "reason": "Which one? Name him."
+  },
+  {
+   "answer": "Patriarch",
+   "aliases": [
+    "Ecumenical Patriarch",
+    "Patriarch of Constantinople"
+   ],
+   "reason": "A title of the heads of the Eastern churches, not a pope."
+  },
+  {
+   "answer": "Dalai Lama",
+   "reason": "The Tibetan Buddhist leader, not a pope."
+  },
+  {
+   "answer": "Archbishop of Canterbury",
+   "aliases": [
+    "Justin Welby",
+    "Rowan Williams",
+    "Sarah Mullally"
+   ],
+   "reason": "Head of the Church of England, not a pope."
+  },
+  {
+   "answer": "Popemobile",
+   "reason": "The pope's car, not the pope."
+  },
+  {
+   "answer": "Iggy Pop",
+   "reason": "A punk, not a pontiff."
+  },
+  {
+   "answer": "Mother Teresa",
+   "aliases": [
+    "Saint Teresa of Calcutta",
+    "Teresa of Calcutta"
+   ],
+   "reason": "A saint of Calcutta, but never pope."
+  },
+  {
+   "answer": "Thomas Aquinas",
+   "aliases": [
+    "Aquinas",
+    "Saint Thomas Aquinas",
+    "Augustine",
+    "Saint Augustine",
+    "Augustine of Hippo",
+    "Ignatius Loyola",
+    "Ignatius of Loyola",
+    "Saint Ignatius",
+    "Thomas More",
+    "Saint Thomas More",
+    "Thomas Becket",
+    "Saint Thomas Becket",
+    "Saint Patrick",
+    "Francis Xavier",
+    "Saint Francis Xavier",
+    "Saint Dominic"
+   ],
+   "reason": "A saint, but never pope."
+  },
+  {
+   "answer": "Savonarola",
+   "aliases": [
+    "Girolamo Savonarola"
+   ],
+   "reason": "A Florentine friar who defied a pope, never one himself."
+  },
+  {
+   "answer": "Galileo",
+   "aliases": [
+    "Galileo Galilei"
+   ],
+   "reason": "Tried by the Inquisition in 1633, never a pope."
+  },
+  {
+   "answer": "Pontius Pilate",
+   "aliases": [
+    "Pilate"
+   ],
+   "reason": "The Roman governor of Judaea, not a pope."
+  },
+  {
+   "answer": "Antipope",
+   "aliases": [
+    "Antipopes"
+   ],
+   "reason": "Antipopes don't count. Name a pope."
+  },
+  {
+   "answer": "Cadaver Synod",
+   "reason": "The trial of a dead pope in 897, not a pope."
   }
  ],
  "decoys": [

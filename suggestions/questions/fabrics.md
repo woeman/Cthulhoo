@@ -6,47 +6,47 @@ Rules: Any cloth, natural or synthetic, woven, knitted or felted, including name
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (279 answers)
+## Accepted now (299 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (11)
 
-- Cotton — Cotton cloth
+- Cotton — Cotton cloth | Organic cotton | Quilting cotton
 - Silk — Pure silk | Mulberry silk
 - Wool — Woollen | Woolen | Wool cloth | Virgin wool | Pure new wool
-- Linen — Flax | Irish linen | Linen cloth
+- Linen — Flax | Irish linen | Linen cloth | Belgian linen | French linen
 - Denim — Selvedge denim | Selvage denim | Raw denim | Stretch denim
-- Polyester — Poly | Terylene | Dacron
-- Nylon — Polyamide | Bri-Nylon
-- Velvet — Crushed velvet | Panne velvet | Silk velvet
+- Polyester — Poly | Terylene | Dacron | Recycled polyester | Trevira | Coolmax
+- Nylon — Polyamide | Bri-Nylon | Supplex | Tactel
+- Velvet — Crushed velvet | Panne velvet | Silk velvet | Chiffon velvet
 - Satin — Silk satin | Duchess satin
 - Corduroy — Cord | Needlecord | Jumbo cord | Cords | Pinwale
-- Tweed — Tweeds
+- Tweed — Tweeds | Wool tweed
 
 ### Tier 2: common (25)
 
 - Lycra — Spandex | Elastane
-- Fleece — Polar fleece | Microfleece | Polartec
+- Fleece — Polar fleece | Microfleece | Polartec | Sweatshirt fleece | Polyester fleece
 - Lace
-- Felt — Wool felt | Felted wool
-- Cashmere — Kashmir | Cachemire
-- Chiffon
+- Felt — Wool felt | Felted wool | Felting
+- Cashmere — Kashmir | Cachemire | Cashmere wool
+- Chiffon — Silk chiffon
 - Canvas — Cotton canvas
-- Flannel
-- Jersey — Jersey knit
+- Flannel — Wool flannel
+- Jersey — Jersey knit | Cotton jersey
 - Muslin — Mulmul | Muslin cloth
 - Taffeta
 - Hessian — Burlap | Gunny | Gunny cloth
 - Rayon — Viscose | Viscose rayon | Art silk | Artificial silk
 - Acrylic — Orlon
-- Gingham
+- Gingham — Gingham check
 - Tartan — Plaid
-- Calico
-- Twill
+- Calico — Unbleached calico
+- Twill — Silk twill | Cotton twill
 - Terrycloth — Terry | Towelling | Toweling | Terry towelling | French terry
-- Tulle
-- Mohair
+- Tulle — Tulle net | Bridal tulle
+- Mohair — Mohair wool
 - Angora — Angora wool
 - Merino — Merino wool
 - Hemp — Hemp cloth
@@ -55,22 +55,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 3: known to fans (49)
 
 - Chenille
-- Crêpe — Crape
+- Crêpe — Crape | Silk crepe | Wool crepe
 - Microfibre — Microfiber
 - Velour
 - Velveteen
 - Brocade
 - Damask
 - Jacquard
-- Organza
+- Organza — Silk organza
 - Seersucker
 - Polycotton — Polyester cotton | Terrycot | Terry cotton
 - Faux fur — Fake fur | Fun fur | Fur fabric | Imitation fur
 - Faux leather — Leatherette | Pleather | PU leather | Vegan leather | Artificial leather | Imitation leather | Fake leather | Rexine | Naugahyde | Vinyl | PVC
-- Alpaca
+- Alpaca — Alpaca wool
 - Herringbone — Herringbone tweed | Herringbone twill
 - Houndstooth — Dogtooth | Dog's-tooth | Houndstooth check
-- Gabardine — Gaberdine
+- Gabardine — Gaberdine | Wool gabardine
 - Serge
 - Worsted — Worsted wool
 - Pashmina
@@ -78,11 +78,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Harris Tweed
 - Gauze
 - Cheesecloth — Butter muslin
-- Voile
+- Voile — Swiss voile | Cotton voile
 - Georgette
 - Chambray
 - Poplin
-- Madras
+- Madras — Madras check
 - Chintz
 - Oxford cloth — Oxford
 - Percale
@@ -90,11 +90,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Piqué — Marcella
 - Chino — Chino cloth
 - Khaki — Khaki drill
-- Sateen
+- Sateen — Cotton sateen
 - Plush
 - Bouclé
 - Baize — Green baize | Billiard cloth
-- Mesh — Power mesh | Airtex
+- Mesh — Power mesh | Airtex | Spacer mesh
 - Batik
 - Kente — Kente cloth
 - Khadi — Khaddar
@@ -106,7 +106,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 4: obscure (65)
 
-- Lamé — Gold lamé | Silver lamé
+- Lamé — Gold lamé | Silver lamé | Tissue lamé
 - Cloth of gold — Gold cloth
 - Crêpe de Chine
 - Charmeuse
@@ -121,8 +121,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vicuña
 - Shetland wool — Shetland
 - Boiled wool
-- Melton
-- Loden
+- Melton — Melton wool | Melton cloth
+- Loden — Loden cloth
 - Duffel — Duffle | Duffel cloth
 - Broadcloth
 - Donegal tweed — Donegal
@@ -132,15 +132,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Moleskin
 - Drill — Cotton drill
 - Toile — Toile de Jouy
-- Lawn
+- Lawn — Cotton lawn
 - Batiste
 - Cambric
 - Organdie — Organdy
-- Eyelet — Broderie anglaise
+- Eyelet — Broderie anglaise | Eyelet lace
 - Waffle — Waffle knit | Waffle weave | Honeycomb
 - Ticking
 - Duck — Cotton duck | Duck canvas | Duck cloth
-- Sailcloth
+- Sailcloth — Spinnaker cloth
 - Tarpaulin — Tarp
 - Bunting
 - Crinoline
@@ -154,8 +154,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Raffia — Raffia cloth | Kuba cloth
 - Barkcloth — Tapa | Tapa cloth | Kapa | Ngatu | Masi | Siapo
 - Ikat
-- Ankara — African wax print | Dutch wax print | Wax print
-- Tapestry
+- Ankara — African wax print | Dutch wax print | Wax print | Dutch wax
+- Tapestry — Gobelins | Aubusson
 - Lyocell — Tencel
 - Modal
 - Acetate
@@ -164,7 +164,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Crimplene
 - Microsuede — Ultrasuede | Faux suede | Suedette
 - Alcantara
-- Sherpa — Sherpa fleece | Teddy fleece | Teddy
+- Sherpa — Sherpa fleece | Teddy fleece | Teddy | Faux shearling
 - Tie-dye
 - Interfacing — Vilene | Interlining
 - Aida — Aida cloth | Binca | Cross-stitch fabric
@@ -172,7 +172,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cordura
 - Possum merino — Possum wool | Merino possum | Possumdown
 
-### Tier 5: expert (126)
+### Tier 5: expert (146)
 
 - Pongee
 - Habotai — Habutai | China silk
@@ -185,7 +185,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mysore silk
 - Spider silk
 - Shahtoosh
-- Qiviut
+- Qiviut — Musk ox | Musk ox wool
 - Yak wool — Yak
 - Llama wool — Llama
 - Barathea
@@ -222,7 +222,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Holland
 - Lisle
 - Pima cotton — Supima
-- Sea Island cotton
+- Sea Island cotton — Sea Island
 - Leno
 - Bengaline
 - Ottoman
@@ -236,14 +236,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Honiton lace
 - Nottingham lace
 - Alençon lace
-- Guipure
+- Guipure — Guipure lace
 - Bobbinet
 - Marquisette
 - Ninon
 - Haircloth — Horsehair
 - Nettle cloth — Nettle | Nettle fibre | Nettle fiber | Nettle fabric
 - Abacá — Manila hemp
-- Piña — Pineapple cloth
+- Piña — Pineapple cloth | Piña cloth
 - Mudcloth — Bogolan | Bògòlanfini
 - Kitenge — Chitenge
 - Shweshwe
@@ -299,7 +299,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beaver cloth
 - Petersham — Petersham ribbon | Petersham cloth
 - Crépon
-- Batting — Wadding | Quilt batting | Cotton batting | Quilt wadding
+- Batting — Wadding | Quilt batting | Cotton batting | Quilt wadding | Thinsulate | PrimaLoft
+- Moss crepe
+- Soy fabric — Soy silk | Soybean fabric | Soya fabric
+- Piñatex — Pineapple leather
+- Shot silk — Shot taffeta | Changeable silk
+- Tana Lawn — Liberty lawn | Liberty Tana Lawn | Liberty print | Liberty fabric
+- Ballistic nylon — Ballistic cloth
+- Silnylon — Silicone nylon
+- Banana fibre — Banana fiber | Banana cloth | Bashofu
+- Covert cloth
+- Tattersall — Tattersall check
+- Glen check — Glen plaid | Glen Urquhart check | Prince of Wales check
+- Crochet lace — Irish crochet lace | Irish lace | Crochet | Crocheted
+- Leavers lace — Calais lace
+- Cloth of silver
+- Mikado — Silk mikado
+- Zibeline
+- Crepe-back satin — Satin-back crepe
+- Foulard
+- Guanaco — Guanaco wool
+- Cork fabric — Cork leather | Cork cloth
 
 ### Tier 6: rare jackpots (3)
 
@@ -307,18 +327,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grogram
 - Samite
 
-## Refused on purpose (11)
+## Refused on purpose (17)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Leather | Suede | Nubuck | Patent leather | Sheepskin | Shearling | Chamois | Snakeskin | Crocodile skin — "A hide, not a woven fabric. The faux kind counts."
-- Fur | Mink | Sable | Ermine | Rabbit fur | Possum fur — "A pelt, not a fabric. The faux kind counts."
+- Leather | Suede | Nubuck | Patent leather | Sheepskin | Shearling | Chamois | Snakeskin | Crocodile skin | Kangaroo leather | Kangaroo skin | Roo leather | Goatskin | Calfskin | Cowhide | Ostrich leather — "A hide, not a woven fabric. The faux kind counts."
+- Fur | Mink | Sable | Ermine | Rabbit fur | Possum fur | Chinchilla | Karakul | Persian lamb — "A pelt, not a fabric. The faux kind counts."
 - Rubber | Latex | Plastic | Polythene | Cellophane — "Rubber, not cloth."
-- Paisley | Polka dot | Polka dots | Stripes | Pinstripe | Argyle | Floral | Camouflage | Leopard print | Animal print | Check | Checks | Chevron — "A pattern, not a fabric. It turns up on all sorts of cloth."
-- Jeans | T-shirt | Jumper | Sweater | Shirt | Dress | Skirt | Kilt | Blazer | Cardigan | Hoodie | Trousers | Socks | Towel | Blanket | Curtains | Tablecloth | Duvet — "Made from cloth, not a cloth itself. Name what it's made of."
+- Paisley | Polka dot | Polka dots | Stripes | Pinstripe | Argyle | Floral | Camouflage | Leopard print | Animal print | Check | Checks | Chevron | Buffalo check — "A pattern, not a fabric. It turns up on all sorts of cloth."
+- Jeans | T-shirt | Jumper | Sweater | Shirt | Dress | Skirt | Kilt | Blazer | Cardigan | Hoodie | Trousers | Socks | Towel | Blanket | Curtains | Tablecloth | Duvet | Lavalava | Akubra | Swanndri — "Made from cloth, not a cloth itself. Name what it's made of."
 - Velcro | Hook and loop — "A fastener, though its hooks were inspired by burdock burrs."
-- Sisal | Kapok — "A fibre for ropes and mats, not a cloth."
+- Sisal | Kapok | Coconut fibre — "A fibre for ropes and mats, not a cloth."
 - Fabric | Cloth | Material | Textile | Textiles | Thread | Yarn | Fibre | Fiber | Synthetic | Natural — "Which fabric? The deep wants a name."
 - Chainmail — "Armour, not a fabric, however finely the rings are linked."
 - Linoleum | Linos — "A floor covering of linseed oil and cork, not a cloth."
+- Duck down | Goose down | Eiderdown | Down feathers — "Feathers for stuffing a quilt, not a cloth."
+- Sequins | Sequin | Glitter | Rhinestones | Diamanté | Spangles — "A sparkle sewn onto cloth, not a cloth."
+- String — "Twisted strands, not a cloth."
+- Paper — "Pulp pressed flat, not cloth, though paper dresses were a 1960s fad."
+- Weaving | Knitted | Weave | Non-woven — "A way of making cloth, not a cloth."
+- Embroidery | Patchwork | Appliqué | Cross-stitch | Quilting — "Needlework on cloth, not a cloth."
 - Refused without a reason (near misses of real answers): Wood

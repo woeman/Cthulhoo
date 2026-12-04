@@ -6,7 +6,7 @@ Rules: Any plant grown or known for its flowers, garden or wild, as a group or a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (535 answers)
+## Accepted now (558 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -32,11 +32,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Violet — Violet flower
 - Pansy — Pansies | Pansy flower
-- Chrysanthemum — Mum | Mums | Chrysanth | Chrysanthemum flower | Mum flower | Kiku | Chrysanthemum morifolium
+- Chrysanthemum — Mum | Mums | Chrysanth | Chrysanthemum flower | Mum flower | Kiku | Chrysanthemum morifolium | Chrissie | Chrissies
 - Hyacinth — Hyacinth flower
 - Lotus — Sacred lotus | Indian lotus | Kamal | Nelumbo | Lotus flower
 - Jasmine — Jasmin | Jessamine | Chameli | Common jasmine | Jasmine flower | Jasminum
-- Hibiscus — Gudhal | Rose mallow | Chinese hibiscus | Hibiscus flower | Bunga raya | China rose | Hibiscus rosa-sinensis
+- Hibiscus — Gudhal | Rose mallow | Chinese hibiscus | Hibiscus flower | Bunga raya | China rose | Hibiscus rosa-sinensis | Native hibiscus
 - Peony — Paeony | Paeonia | Peony flower | Tree peony | Mudan | Moutan | Peonie | Paeonia suffruticosa
 - Geranium — Pelargonium | Geranium flower
 - Begonia — Begonia flower
@@ -122,7 +122,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kangaroo Paw — Anigozanthos | Kangaroo Paw flower | Red and green kangaroo paw
 - Frangipani — Plumeria | Temple tree | Dok champa | Frangipani flower
 - Jacaranda — Jacaranda flower
-- Wattle — Golden wattle | Mimosa | Wattle flower | Silver wattle | Acacia dealbata | Acacia
+- Wattle — Golden wattle | Mimosa | Wattle flower | Silver wattle | Acacia dealbata | Acacia | Wattle blossom
 - Bottlebrush — Callistemon | Bottlebrush flower
 - Passionflower — Passiflora | Passionfruit flower | Maypop
 - Gentian — Gentiana | Gentian flower
@@ -169,7 +169,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - St John's Wort — Hypericum | Tutsan | St John's Wort flower
 - Monkshood — Aconitum | Aconite | Wolfsbane | Monkshood flower
 
-### Tier 4: obscure (143)
+### Tier 4: obscure (148)
 
 - Saffron Crocus — Saffron | Saffron Crocus flower
 - Tuberose — Rajnigandha | Polianthes | Tuberose flower
@@ -191,7 +191,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grevillea — Spider flower | Grevillea flower
 - Red Spider Lily — Higanbana | Lycoris | Hurricane lily | Red Spider Lily flower
 - Spider Lily — Hymenocallis | Spider Lily flower
-- Easter Lily — Easter Lily flower
+- Easter Lily — Easter Lily flower | Christmas lily
 - Madonna Lily — Madonna Lily flower
 - Blue Lotus — Blue water lily | Egyptian lotus | Blue Lotus flower | Nil manel | Nymphaea nouchali | Blue star water lily
 - Bearded Iris — German iris | Bearded Iris flower
@@ -313,9 +313,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Manuka — Manuka flower | Leptospermum | Tea tree | Tea tree flower | New Zealand tea tree
 - Kakabeak — Kōwhai ngutukākā | Clianthus | Clianthus puniceus
 - Pigface — Pig's face | Carpobrotus
-- Gum blossom — Gum flower | Eucalyptus flower | Eucalyptus blossom | Flowering gum | Red flowering gum | Gum tree flower | Tasmanian blue gum | Blue gum
+- Gum blossom — Gum flower | Eucalyptus flower | Eucalyptus blossom | Flowering gum | Red flowering gum | Gum tree flower | Tasmanian blue gum | Blue gum | Gum flowers | Eucalyptus | Gum tree | Eucalypt
+- Eremophila — Emu bush | Poverty bush
+- Hardenbergia — Happy wanderer | Native wisteria | False sarsaparilla | Purple coral pea
+- Illawarra flame tree — Brachychiton | Illawarra flame
+- Asphodel — Asphodels | Asphodelus
+- Marguerite daisy — Argyranthemum
 
-### Tier 5: expert (239)
+### Tier 5: expert (257)
 
 - Oxlip — Oxlip flower
 - Crown Imperial — Crown Imperial flower
@@ -347,7 +352,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Neelakurinji — Kurinji | Neelakurinji flower
 - Brahma Kamal — Brahma Kamal flower
 - Kanakambaram — Firecracker flower | Crossandra | Kanakambaram flower
-- Night-blooming Jessamine — Raat ki rani | Rat ki rani | Lady of the night | Cestrum | Night-blooming Jessamine flower
+- Night-blooming Jessamine — Raat ki rani | Rat ki rani | Lady of the night | Cestrum | Night-blooming Jessamine flower | Night-blooming jasmine
 - Bakul — Spanish cherry | Maulsari | Mimusops | Bakul flower
 - Champak — Champa | Champaca | Champak flower
 - Martagon Lily — Turk's cap lily | Martagon | Martagon Lily flower
@@ -376,7 +381,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Monkey Orchid — Monkey Orchid flower
 - Fly Orchid — Fly Orchid flower
 - Lizard Orchid — Lizard Orchid flower
-- Flying Duck Orchid — Flying Duck Orchid flower
+- Flying Duck Orchid — Flying Duck Orchid flower | Duck orchid
 - Naked Man Orchid — Naked Man Orchid flower
 - Dove Orchid — Holy Ghost orchid | Dove Orchid flower
 - Cattleya — Corsage orchid | Cattleya flower
@@ -545,7 +550,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Monja Blanca — White nun orchid | Lycaste skinneri | Monja Blanca flower
 - Hakea — Pincushion hakea | Hakea flower
 - Leschenaultia — Lechenaultia | Blue leschenaultia | Leschenaultia flower
-- Fringed Lily — Thysanotus | Fringed Lily flower
+- Fringed Lily — Thysanotus | Fringed Lily flower | Fringe lily
 - Billy Buttons — Craspedia | Billy balls | Woollyheads | Billy Buttons flower
 - Rata — Northern rata | Southern rata
 - Native violet — Australian native violet | Ivy-leaved violet | Viola hederacea
@@ -556,6 +561,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Harakeke — NZ flax | New Zealand flax | Phormium | Harakeke flower
 - Rewarewa — New Zealand honeysuckle | Knightia | Knightia excelsa
 - Mountain daisy — Celmisia | New Zealand mountain daisy
+- Donkey orchid — Diuris
+- Spider orchid — Caladenia
+- Paperbark — Melaleuca | Paperbark tree
+- Spear lily — Doryanthes palmeri
+- Patersonia — Bush iris | Purple flag | Native iris
+- Dampiera
+- Darwinia
+- Hibbertia — Guinea flower | Guinea flowers
+- Pandorea — Wonga vine | Bower vine | Bower of beauty
+- Mountain devil — Lambertia
+- Isopogon — Drumsticks
+- Pink rock orchid — Dendrobium kingianum
+- Greenhood — Greenhood orchid | Pterostylis
+- Sun orchid — Thelymitra
+- Hyacinth orchid — Dipodium
+- Orchid cactus — Epiphyllum
+- Deadly nightshade — Belladonna | Atropa belladonna
+- Arctotis
 
 ### Tier 6: rare jackpots (3)
 
@@ -563,14 +586,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Middlemist Red — Middlemist's Red | Middlemist camellia | Middlemist | Middlemist Red flower
 - Queen of the Andes — Puya raimondii | Puya | Queen of the Andes flower
 
-## Refused on purpose (34)
+## Refused on purpose (38)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Flower | Flowers | Blooms — "That's the question. Name one."
 - Wildflowers | Perennial | Annual | Biennial | Bedding plant — "That covers thousands of flowers. Name one."
-- Bouquet | Corsage | Garland | Wreath | Buttonhole | Lei | Nosegay — "A bunch of flowers. Name one of them."
-- Petal | Petals | Stems | Pollen | Nectar | Stamen | Pistil | Sepal | Buds — "Part of a flower. Name the whole thing."
+- Bouquet | Corsage | Garland | Wreath | Buttonhole | Lei | Nosegay | Ikebana — "A bunch of flowers. Name one of them."
+- Petal | Petals | Stems | Pollen | Nectar | Stamen | Pistil | Sepal | Buds | Floret — "Part of a flower. Name the whole thing."
 - Bulbs | Seed | Seeds | Corm | Tuber — "Plant it and see. Then name the flower."
 - Ferns | Bracken — "A fern never flowers. It grows from spores."
 - Mosss | Mosses — "A moss never flowers. It grows from spores."
@@ -586,18 +609,22 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Audrey II | Audrey 2 | Audrey Two — "The man-eating plant from Little Shop of Horrors."
 - Piranha Plant — "A biting plant from the Super Mario games."
 - Fire Flower — "A power-up from the Super Mario games."
-- Athelas | Kingsfoil | Elanor | Simbelmynë — "A plant from Tolkien's Middle-earth."
+- Athelas | Kingsfoil | Elanor | Simbelmynë | Niphredil — "A plant from Tolkien's Middle-earth."
 - Tudor rose | Fleur-de-lis | Fleur-de-lys — "A heraldic badge, not a flower you can grow."
 - Kaffir lily — "That old name uses a slur, and gardeners have dropped it. Most often it meant a flower named after a duchess of Northumberland."
 - Lily pad — "The floating leaf. Name the flower."
 - Cotton — "Grown for the fluff around its seeds, not its flowers."
 - Pine cone | Conifer — "A cone, not a flower: conifers never bloom."
 - Seaweed | Kelp | Algae — "An alga. It never flowers."
-- Basil | Mint | Parsley | Coriander | Oregano — "A herb grown for its leaves."
+- Basil | Mint | Parsley | Coriander | Oregano | Thyme — "A herb grown for its leaves."
 - Rose hip — "The fruit of a rose, left behind after the flower has gone."
-- Cactus | Cacti | Succulent | Succulents — "Most are grown for their shape and spines. Name one known for its flowers."
+- Cactus | Cacti | Succulent | Succulents | Aloe vera — "Most are grown for their shape and spines. Name one known for its flowers."
 - Philodendron | Pothos | Spider plant | Snake plant | Rubber plant | Aspidistra | Jade plant | Money plant | Swiss cheese plant | Monstera | Fiddle leaf fig | Croton | Coleus — "A houseplant grown for its leaves, not its flowers."
 - Leek | Leeks — "A vegetable, and an emblem of Wales. The Welsh flower is the other one, worn on St David's Day."
 - Wandering Jew — "That old name is now avoided as antisemitic. Gardeners name it after a small unit of length instead."
 - Fynbos — "A whole kind of Cape heathland, full of flowers. Name one."
 - Pine tree | Fir | Spruce | Cedar — "A conifer: it bears cones, never flowers."
+- Oak | Oak tree | Maple — "A tree known for its leaves and acorns, not its flowers."
+- Sundrop | Sundrop flower — "The magic golden flower of Tangled."
+- Capers — "Pickled flower buds, eaten long before they could bloom."
+- Bonsai — "A way of growing a tree small, not a flower."

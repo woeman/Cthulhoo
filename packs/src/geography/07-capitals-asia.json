@@ -144,7 +144,9 @@
    "answer": "Riyadh",
    "aliases": [
     "Riyad",
-    "Ar-Riyad"
+    "Ar-Riyad",
+    "Al-Riyadh",
+    "Ar Riyadh"
    ],
    "tier": 2
   },
@@ -166,7 +168,8 @@
   {
    "answer": "Beirut",
    "aliases": [
-    "Beyrouth"
+    "Beyrouth",
+    "Bayrut"
    ],
    "tier": 2
   },
@@ -316,7 +319,9 @@
    "answer": "Bandar Seri Begawan",
    "aliases": [
     "Brunei Town",
-    "BSB"
+    "BSB",
+    "Seri Begawan",
+    "Begawan"
    ],
    "tier": 4
   },
@@ -432,7 +437,14 @@
     "Wuhan",
     "Chengdu",
     "Tianjin",
-    "Harbin"
+    "Harbin",
+    "Kunming",
+    "Xiamen",
+    "Hangzhou",
+    "Suzhou",
+    "Dalian",
+    "Qingdao",
+    "Shenyang"
    ],
    "reason": "A huge Chinese city, but not the capital."
   },
@@ -880,6 +892,109 @@
     "Thebes"
    ],
    "reason": "Ancient Thebes, Egypt's capital long ago, but not now."
+  },
+  {
+   "answer": "Sukhumi",
+   "aliases": [
+    "Tskhinvali",
+    "North Nicosia",
+    "Stepanakert"
+   ],
+   "reason": "Seat of a breakaway region that few countries recognise, not of a country."
+  },
+  {
+   "answer": "Grozny",
+   "reason": "Capital of Chechnya, a republic within Russia, not of a country."
+  },
+  {
+   "answer": "Urumqi",
+   "reason": "Capital of Xinjiang, a region of China, not of a country."
+  },
+  {
+   "answer": "Kaesong",
+   "aliases": [
+    "Gaeseong"
+   ],
+   "reason": "Korea's capital under the Goryeo kings, until 1392, but not now."
+  },
+  {
+   "answer": "Da Nang",
+   "aliases": [
+    "Hai Phong",
+    "Nha Trang",
+    "Hoi An"
+   ],
+   "reason": "A Vietnamese city, but not the capital."
+  },
+  {
+   "answer": "Pokhara",
+   "aliases": [
+    "Biratnagar"
+   ],
+   "reason": "A Nepali city, but not the capital."
+  },
+  {
+   "answer": "Chittagong",
+   "aliases": [
+    "Chattogram",
+    "Sylhet",
+    "Khulna"
+   ],
+   "reason": "A Bangladeshi city, but not the capital."
+  },
+  {
+   "answer": "Tabriz",
+   "reason": "Persia's capital under the first Safavid shahs, but not Iran's now."
+  },
+  {
+   "answer": "Mashhad",
+   "aliases": [
+    "Meshed"
+   ],
+   "reason": "Persia's capital under Nader Shah in the 1700s, but not Iran's now."
+  },
+  {
+   "answer": "Homs",
+   "reason": "A Syrian city, but not the capital."
+  },
+  {
+   "answer": "Haifa",
+   "aliases": [
+    "Eilat"
+   ],
+   "reason": "An Israeli port city, but not the capital."
+  },
+  {
+   "answer": "Bethlehem",
+   "aliases": [
+    "Jericho",
+    "Hebron",
+    "Nablus"
+   ],
+   "reason": "A Palestinian city, but not the capital."
+  },
+  {
+   "answer": "Aqaba",
+   "aliases": [
+    "Irbid"
+   ],
+   "reason": "Jordan's port on the Red Sea, but not its capital."
+  },
+  {
+   "answer": "Dhahran",
+   "aliases": [
+    "Khobar",
+    "Al Khobar"
+   ],
+   "reason": "A Saudi city, but not the capital."
+  },
+  {
+   "answer": "Salalah",
+   "reason": "An Omani city, but not the capital."
+  },
+  {
+   "answer": "Victoria",
+   "reason": "Capital of the Seychelles, an African island country, not an Asian one."
   }
  ],
  "decoys": [
