@@ -1,0 +1,70 @@
+id: things-you-can-miss
+text: Name something you can miss.
+category: language
+flavor: The last ferry left an hour ago. Down here, everyone has missed something.
+rules: Anything that goes with the verb "miss": things you fail to catch, hit, attend or notice, and people or places you long for.
+---
+1 The bus | Bus | A bus | School bus | Last bus | Buss
+1 The train | Train | A train | Last train | Tram | Ferry
+1 A flight | Flight | Plane | Your flight | Connecting flight | Connection | Flite
+1 School | A day of school | Class | Classes | Lessons | Lesson | Lecture | Lectures | Uni | Assembly
+1 Home | Your home | Hometown | Home town | Country | Homeland | Old house
+1 Family | Your family | Mum | Dad | Parents | Grandma | Grandpa | Grandparents | Brother | Sister | Siblings
+1 Friends | Friend | Best friend | Mates | Your friends | Old friends
+1 A goal | Goal | Penalty | Penalty kick | Shot | Open goal | Kick | Free kick | Conversion | Field goal
+1 A deadline | Deadline | Due date | Cut-off | Cutoff | Closing date
+1 The point | Point | Joke | Punchline | The joke | Hint | Message
+2 A call | Call | Phone call | Calls | Missed call | Text
+2 An appointment | Appointment | Doctor's appointment | Dentist | Meeting | Interview
+2 A party | Party | Birthday | Birthday party | Wedding | Event | Concert | Show | Gig
+2 The target | Target | Bullseye | Bull's eye | Mark | Dartboard | Hoop | Basket | Net | Rim
+2 A catch | Catch | Ball | Dropped catch | Catches
+2 A turn | Turn | Exit | Turn-off | Turnoff | Stop | Your stop | Street | Driveway | Off-ramp
+2 A chance | Chance | Opportunity | Opportunities | Window
+2 A meal | Breakfast | Lunch | Dinner | Tea | Meals | Recess | Snack
+2 A step | Step | Stair | Stairs | Footing | Beat | A beat
+2 A pet | Pet | Dog | Cat | Old dog | Puppy
+2 A sale | Sale | Bargain | Deal | Special | Discount | Black Friday
+2 The start | Start | Beginning | Kick-off | Kickoff | Opening | First half | Intro
+2 The end | End | Ending | Finale | Final | Grand final | Last episode | Climax
+2 A word | Word | Words | Letter | Line | Sentence | Page | Question | Answer
+2 A mistake | Mistake | Error | Typo | Spelling mistake | Bug
+2 A payment | Payment | Bill | Rent | Repayment | Instalment | Installment
+2 Free throw | Three pointer | Putt | Serve | Basket shot
+2 A note | Note | Notes | Cue | Your cue | Entrance | Timing
+2 Sleep | Nap | Bedtime | Your sleep | Rest
+2 A season | Season | Summer | Winter | Holiday | Holidays | Christmas | Easter
+2 The good old days | Old days | Childhood | Youth | Past | Old times | The past
+2 A teacher | Teacher | Coach | Old teacher | Classmate | Classmates | Colleagues | Workmates
+2 Work | A day of work | Shift | Job | Training | Practice | Rehearsal
+2 The news | News | TV show | Episode | Episodes | Movie | Series
+2 The boat | Bandwagon | Missed the boat
+2 A dose | Dose | Medication | Medicine | Pill | Tablet | Vaccine
+2 A sign | Sign | Signs | Warning | Warning sign | Clue | Clues | Detail | Details
+2 A person you love | Partner | Boyfriend | Girlfriend | Husband | Wife | Crush
+2 Food | Mum's cooking | Home cooking | Grandma's cooking | Favourite food | Takeaway
+2 A place | Place | City | Beach | Old school | Neighbourhood | Holiday spot
+2 A heartbeat | Heartbeat | Breath
+2 A period | Period | Lesson period | Recess bell | Bell | Lunch bell
+2 Out | Out on | Missing out | FOMO | Fear of missing out | Out on the fun
+2 Weather | Snow | Rain | Sunshine | Sun | Warm weather | Cold weather
+2 Pitch | Bouncer
+2 A kiss | Kiss | Hug | Cuddle | Hugs
+2 A spot | Spot | Bit | Patch
+2 Mail | Delivery | Parcel | Package | Courier
+2 Recording | Live stream | Livestream | Stream | Broadcast | Premiere | Launch | Release
+2 Fireworks | Sunset | Sunrise | Eclipse | Comet | Shooting star | Meteor shower
+3 The cut | Cut | Selection | Final team | Squad | Team | Shortlist | Grade
+3 Forecast | Estimate | Earnings forecast
+3 A trick | Trick | Easter egg | Plot twist
+3 Penalty shootout | Shootout | Tiebreaker | Tie-break | Sudden death | Match point | Set point
+3 Pocket | Cue ball | Black ball | Pot | Snooker shot | Pool shot
+3 The chorus | Chorus | Verse | The drop
+3 Payday | Pay day | Pay | Wages | Bonus
+3 A sitting | Exam sitting | Exam | Test | Quiz | Assessment
+3 Opening night | Premiere night | Matinee | Encore | Curtain call
+3 Old phone | Old car | Old toys | Toys | Teddy | Blankie | Old games
+3 A trend | Trend | Craze | Fad | Meme | Joke online
+3 Last entry | Last admission | Closing time
+6 Missed approach :: When pilots abandon a landing they fly a "missed approach", a set escape route published for every instrument approach to a runway.
+x Hit | Score | Catch it | Make it :: That's the opposite of missing!

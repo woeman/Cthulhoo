@@ -1,0 +1,95 @@
+id: sports-played-on-grass
+text: Name a sport usually played on grass.
+category: sport
+flavor: Seagrass sways like a footy oval in a slow wind. Something has marked out the lines down here.
+rules: Any sport whose usual playing surface is a grass field, pitch, oval, lawn, course or track.
+---
+1 Cricket | Crikket
+1 Soccer | Football | Association football | Futbol | Soccor
+1 Australian rules football | AFL | Aussie rules | Footy | Australian football | Aussie rules footy
+1 Rugby league | League | NRL
+1 Rugby union | Rugby | Union
+1 Golf | Golph
+1 Tennis | Lawn tennis | Grass court tennis
+1 Lawn bowls | Bowls | Lawn bowling
+1 Baseball | Base ball
+1 Softball | Soft ball
+2 Hockey | Field hockey
+2 Croquet
+2 Polo
+2 Horse racing | Racing | Flat racing | Steeplechase | Jumps racing | The races
+2 Touch football | Touch | Oztag | Touch rugby | Tag rugby
+2 Rugby sevens | Sevens
+2 American football | Gridiron | NFL
+2 Canadian football
+2 Gaelic football | Gaelic
+2 Hurling
+2 Camogie
+2 Lacrosse
+2 Ultimate frisbee | Ultimate | Frisbee
+2 Disc golf | Frisbee golf | Frolf
+2 Rounders
+2 Tee-ball | T-ball | Tee ball | Teeball
+2 Kickball
+2 Cross-country running | Cross country | Cross-country
+2 Athletics field events | Javelin | Discus | Hammer throw | Shot put
+2 Archery | Field archery | Target archery
+2 Shinty
+2 Pétanque | Petanque | Boules
+2 Bocce | Bocci | Boccie
+2 Quoits
+2 Horseshoes | Horseshoe pitching
+2 Cornhole | Bean bag toss
+2 Kubb
+2 Lawn darts | Jarts
+2 Badminton | Garden badminton
+2 Volleyball | Grass volleyball
+2 Tug of war | Tug-of-war
+2 Sack race | Egg and spoon race | Three-legged race
+2 Pitch and putt | Pitch & putt
+2 Footgolf
+2 Show jumping
+2 Dressage
+2 Eventing | Three-day eventing | Cross-country riding
+2 Polocrosse
+2 Campdrafting
+2 International rules football | International rules
+2 Flag football
+2 Walking football
+2 Cyclo-cross | Cyclocross
+2 Orienteering
+2 Fell running
+2 Highland games | Caber toss | Tossing the caber
+2 Quidditch | Quadball
+2 Gateball
+2 Roque
+2 Kilikiti
+2 Marn Grook
+2 Ki-o-rahi
+2 Pony club games | Mounted games | Gymkhana
+2 Sheepdog trials
+2 Rugby league nines | Nines
+3 Stoolball
+3 Trap ball
+3 Bat and trap
+3 Knurr and spell
+3 Pall-mall | Pall mall
+3 Lapta
+3 Pesäpallo | Pesapallo | Finnish baseball
+3 Oină | Oina
+3 Buzkashi
+3 Tent pegging
+3 Horseball
+3 Elephant polo
+3 Camel racing
+3 Mob football | Shrovetide football | Royal Shrovetide Football
+3 Haxey Hood
+3 Cheese rolling | Cooper's Hill Cheese-Rolling
+3 Welly wanging | Welly throwing | Boot throwing
+3 Mölkky | Molkky
+3 Ladder golf | Ladder ball
+3 Spikeball | Roundnet
+3 Swingball | Totem tennis
+3 Backyard cricket | Street cricket
+6 Vigoro :: A cross between cricket and tennis invented in England in 1901. It became a women's sport in Australia, played in Sydney and Brisbane for decades.
+x Swimming | Surfing | Ice hockey | Basketball | Squash | Snooker | Ten-pin bowling | Skiing :: Not on grass. Wrong surface entirely.

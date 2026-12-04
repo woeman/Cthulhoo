@@ -1,0 +1,73 @@
+id: council-services
+text: Name something your local council looks after or provides.
+category: misc
+flavor: The council of the drowned town still meets each month. Nobody has dared to skip the rates.
+rules: Any service, place or job that local councils commonly run, maintain or regulate.
+---
+1 Rubbish collection | Rubbish | Garbage collection | Bins | Bin collection | Garbage | Trash | Waste collection | Rubbish bins | Wheelie bins | Garbage bins | Rubish
+1 Recycling | Recycling bins | Recycling collection | Yellow bin | Recyling | Recycleing
+1 Parks | Park | Local parks | Reserves | Reserve | Parkland | Public parks
+1 Roads | Local roads | Road repairs | Potholes | Pothole repair | Road maintenance | Streets
+1 Libraries | Library | Local library | Public library | Libary | Liberry
+1 Footpaths | Footpath | Sidewalks | Pavements | Paths | Foot paths
+1 Swimming pools | Pool | Pools | Public pool | Swimming pool | Aquatic centre | Aquatic center | Leisure centre
+1 Playgrounds | Playground | Play equipment | Play areas
+2 Parking | Parking fines | Parking tickets | Parking meters | Parking rangers | Car parks | Parking permits | Resident parking
+2 Green waste | Garden waste | Green bin | Lawn clippings | FOGO | Food scraps bin
+2 Street lights | Street lighting | Streetlights | Lights
+2 Street trees | Trees | Tree planting | Tree removal | Tree pruning | Tree lopping
+2 Dog registration | Pet registration | Pet rego | Dog rego | Animal registration | Cat registration
+2 Rangers | Council rangers | Animal control | Dog catcher | Pound | Animal shelter | Lost dogs
+2 Building approvals | Development applications | DAs | DA | Planning | Planning permits | Building permits | Town planning | Zoning
+2 Sports fields | Sports grounds | Ovals | Oval | Sporting fields | Football fields | Cricket ovals | Netball courts | Tennis courts
+2 Beaches | Beach cleaning | Lifeguards | Beach patrols | Beach showers
+2 Public toilets | Toilets | Public loos | Restrooms | Amenities | Toilet blocks
+2 Community centres | Community halls | Community hall | Town hall | Halls | Community center
+2 Events | Community events | Festivals | Fireworks | Christmas carols | Australia Day events | Markets | Farmers markets
+2 Drains | Stormwater | Stormwater drains | Gutters | Drainage | Kerbs | Curbs | Kerb and gutter
+2 Rates | Council rates | Land rates | Rates notices
+2 Graffiti removal | Graffiti | Graffiti cleaning
+2 Street cleaning | Street sweeping | Street sweepers | Litter | Litter bins | Public bins
+2 Bike paths | Cycleways | Bike lanes | Shared paths | Cycle paths
+2 Bus shelters | Bus stops | Benches | Park benches | Seats
+2 Council clean-up | Kerbside clean-up | Hard rubbish | Bulky waste | Kerbside collection | Council cleanup | Clean up day
+2 Tip | Rubbish tip | Waste transfer station | Dump | Recycling centre | Landfill
+2 Childcare | Child care | Day care | Daycare | Preschools | Family day care
+2 Senior services | Meals on Wheels | Aged care | Home care | Seniors centres | Seniors
+2 Youth centre | Youth services | Youth programs | Skate parks | Skate park
+2 Health inspections | Food inspections | Restaurant inspections | Food safety | Health inspectors
+2 Signage | Street signs | Road signs | Signs
+3 Speed bumps | Speed humps | Traffic calming | Roundabouts | Pedestrian crossings | Zebra crossings
+3 Noise complaints | Noise | Barking dogs | Nuisance complaints
+3 Citizenship ceremonies | Citizenship ceremony
+3 Cemeteries | Cemetery | Crematorium
+3 Sports centres | Gyms | Recreation centres | Indoor sports centre | Basketball stadium
+3 Art galleries | Gallery | Regional gallery | Museums | Museum | Historical society
+3 Theatres | Civic theatre | Performing arts centre | Concert hall | Entertainment centre
+3 Mowing | Grass cutting | Verge mowing | Nature strips | Verges | Median strips
+3 Bushcare | Weed control | Bush regeneration | Bushland | Nature reserves | Wetlands | Creeks
+3 Flood protection | Flood levees | Levees | Sea walls | Seawall | Sandbags
+3 Bushfire hazard reduction | Hazard reduction | Firebreaks | Fire trails
+3 Mosquito control | Pest control | Weeds | Noxious weeds | Rat control
+3 Boat ramps | Wharves | Jetties | Marinas | Boat ramp | Jetty
+3 Caravan parks | Holiday parks | Camping grounds | Campgrounds
+3 Tourist information | Visitor centre | Visitor information centre | Tourism
+3 Footbridges | Bridges | Local bridges
+3 Waste education | Composting | Compost bins | Worm farms | Free mulch | Mulch
+3 Street parties | Road closures | Event permits | Busking permits | Footpath dining permits | Outdoor dining
+3 Swimming lessons | Learn to swim | Holiday programs | School holiday activities | Vacation programs
+3 Local laws | By-laws | Bylaws | Council laws | Fines
+3 Electoral wards | Councillors | Mayor | Council meetings | Council elections
+3 Public art | Murals | Statues | Memorials | War memorials | Monuments | Sculptures
+3 Water supply | Sewerage | Sewage | Water and sewerage | Town water
+3 Airport | Local airport | Regional airport | Aerodrome
+3 Saleyards | Showgrounds | Showground | Racecourse
+3 Dog parks | Off-leash areas | Dog off-leash areas | Leash-free parks
+3 Barbecues | BBQs | Public barbecues | Picnic tables | Picnic shelters
+3 Pool fencing inspections | Pool inspections | Pool safety certificates
+3 Fences | Dividing fences | Retaining walls
+3 Street numbers | House numbers | Street naming | Suburb names | Addresses
+3 Libraries of things | Toy library | Tool library | Seed library
+6 Nightsoil collection | Night soil | Dunny man | Dunnyman :: Before sewers reached many Aussie towns, council nightsoil carters collected backyard toilet pans after dark.
+x Hospitals | Police | Schools | Army | Universities | Medicare :: State or federal governments run that one in Australia, not your local council.
+x Electricity | Power | Internet :: Usually a private company or the state looks after that one.

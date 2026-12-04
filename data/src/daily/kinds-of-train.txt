@@ -1,0 +1,60 @@
+id: kinds-of-train
+text: Name a kind of train or railway vehicle.
+category: misc
+flavor: A whistle sounds from the drowned tunnel. No timetable lists the train that answers it.
+rules: Any type of train, railway or rail vehicle, named by its power, job or style. Named famous trains do not count.
+---
+1 Steam train | Steam engine | Steam locomotive | Steam | Choo choo | Choo-choo train | Stream train
+1 Bullet train | High-speed train | High speed train | Shinkansen | Bullet trains | Bulllet train
+1 Freight train | Goods train | Cargo train | Freight | Coal train | Ore train | Grain train | Freigt train
+1 Passenger train | Commuter train | Suburban train | Passenger | Commuter rail | City train
+1 Tram | Trams | Streetcar | Trolley | Trolley car | Light rail | Tramcar
+1 Monorail | Mono rail | Monorails
+1 Subway | Metro | Underground | Tube | Subway train | Metro train | Underground train | Subway car
+1 Diesel train | Diesel locomotive | Diesel engine | Diesel | Diesel electric
+1 Electric train | Electric locomotive | Electric | EMU | Electric multiple unit
+1 Toy train | Model train | Train set | Model railway | Thomas the Tank Engine | Tank engine
+2 Sleeper train | Night train | Sleeper | Overnight train | Sleeping car train
+2 Maglev | Magnetic levitation train | Mag lev | Maglev train
+2 Cable car | Cable tram | Funicular | Cog railway | Rack railway | Incline railway | Inclinator
+2 Locomotive | Engine | Loco | Shunter | Shunting engine | Switcher | Yard engine
+2 Mail train | Postal train | Travelling post office
+2 Tourist train | Heritage train | Scenic train | Historic train | Vintage train | Heritage railway | Tourist railway
+2 Mine train | Mining train | Coal mine train | Cane train | Sugar cane train | Narrow gauge train
+2 Miniature railway | Miniature train | Park train | Kiddie train
+2~ Roller coaster | Rollercoaster | Ghost train :: A fun-park ride on rails. Close enough!
+2 Express train | Express | Limited stopper | All stations | Stopping train | Local train | Regional train | Country train | Intercity | Inter-city
+2 Double-decker train | Double decker | Double deck train | Bilevel
+2 Rail motor | Railcar | Rail car | Diesel railcar | DMU | Diesel multiple unit | Railbus
+2 Armoured train | Armored train | Military train | Troop train | Hospital train
+2 Royal train | Presidential train | State train
+2 Luxury train | Dining car | Observation car | Club car | Lounge car | Pullman | Pullman car
+2 Handcar | Hand car | Pump trolley | Velocipede car | Draisine | Track inspection car | Gangers trolley
+2 Snow train | Snowplough train | Rotary snowplough
+2 Work train | Maintenance train | Ballast train | Track machine | Tamper | Engineering train
+2 Hybrid train | Battery train | Hydrogen train | Hydrail | Bi-mode | Bimodal train
+2 Rack train | Mountain train | Mountain railway | Zigzag railway
+2 Airport train | Airport link | Airport express | People mover | Skytrain | Automated people mover
+2 Driverless train | Automated train | Driverless metro | Autonomous train
+2 Car train | Motorail | Auto train | Car carrier train | Piggyback train | Container train | Intermodal
+2 Tilting train | Tilt train | Pendolino
+2 Boxcar | Box car | Freight car | Flatcar | Flat wagon | Tanker wagon | Tank car | Hopper | Hopper wagon | Gondola car | Wagons | Carriages | Carriage
+2 Caboose | Guard's van | Brake van | Guards van
+2 Interurban | Radial railway | Light railway
+3 Atmospheric railway | Atmospheric train | Pneumatic railway
+3 Hyperloop | Vactrain | Vacuum tube train
+3 Gas turbine train | Turbotrain | Turbine train
+3 Fireless locomotive | Fireless engine
+3 Mallet | Garratt | Beyer-Garratt | Articulated locomotive | Shay | Geared locomotive
+3 Push-pull train | Push pull | Top and tail | Banker | Banking engine
+3 Low-floor tram | Tram-train | Tramtrain
+3 Suspended railway | Schwebebahn | Suspension railway | Hanging monorail
+3 Pleasure train | Excursion train | Charter train
+3 Ballast wagon | Spoil train | Rail grinder | Measurement train | Inspection train
+3 Rail-road truck | Hi-rail | Hy-rail | Road-rail vehicle | Rail-road vehicle
+3 Outback train | Cattle train | Livestock train | Milk train | Banana train
+3 Stock train | Fruit train | Fish train | Newspaper train
+3 Garden railway | Ride-on railway | Live steam | Backyard railway
+6 Fell locomotive | Fell system :: A rack-free mountain engine design that gripped a raised centre rail with extra horizontal wheels; New Zealand's Rimutaka Incline used it until 1955.
+x Train | Trains | Railway :: That's just a train. Which kind?
+x The Ghan | Indian Pacific | Orient Express | Hogwarts Express | Flying Scotsman | Polar Express :: That's a named train, not a kind of train.

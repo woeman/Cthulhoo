@@ -1,0 +1,96 @@
+id: juicy-foods
+text: Name a food that is juicy.
+category: food
+flavor: Bite down and it runs down your chin like the tide coming in. Down here, everything is juicy.
+rules: Any food that is full of juice when you bite or cut it, from fruit and vegetables to meat.
+---
+1 Watermelon | Water melon | Watermellon | Watamelon | Melon | Watermelon slice
+1 Orange | Oranges | Navel orange | Valencia orange | Orang | Blood orange
+1 Peach | Peaches | Peech | White peach | Yellow peach
+1 Mango | Mangoes | Mangos | Mangoe | Mangow
+1 Grapes | Grape | Green grapes | Red grapes | Graps
+1 Pineapple | Pineapples | Pine apple | Pinapple | Pineaple
+1 Strawberries | Strawberry | Strawbery | Strawberrys | Strawbs
+1 Apple | Apples | Appel | Red apple | Green apple | Granny Smith | Pink Lady
+1 Pear | Pears | Nashi | Nashi pear | Pare
+1 Tomato | Tomatoes | Tomatos | Tomatoe | Cherry tomatoes | Cherry tomato
+2 Steak | Steaks | Juicy steak | Rare steak | Medium rare steak | Stake
+2 Burger | Burgers | Hamburger | Cheeseburger | Hamburgers | Burgr
+2 Plum | Plums | Plumb
+2 Nectarine | Nectarines | Nectarene | Nectorine
+2+ Mandarin / Mandarins / Mandarine | Tangerine / Tangerines | Clementine / Clementines | Satsuma
+2 Kiwifruit | Kiwi fruit | Kiwi | Kiwis | Kiwifruits
+2 Cherries | Cherry | Cherrys | Cheries
+2 Lemon | Lemons | Lemmon
+2 Lime | Limes
+2 Grapefruit | Grapefruits | Grape fruit | Ruby grapefruit
+2 Cucumber | Cucumbers | Cucumba | Cucumbre | Lebanese cucumber | Cuke
+2 Lychee | Lychees | Lichee | Litchi | Lichi
+2+ Rockmelon / Rock melon / Cantaloupe / Cantaloup | Honeydew / Honeydew melon
+2 Passionfruit | Passion fruit | Passionfruits
+2 Pawpaw | Papaya | Paw paw | Papaw
+2 Blueberries | Blueberry | Blue berries | Blueberrys
+2 Raspberries | Raspberry | Rasberry | Rasberries | Razzberries
+2+ Blackberries / Blackberry / Black berries | Boysenberries / Boysenberry | Mulberries / Mulberry
+2 Apricot | Apricots | Apricott
+2 Chicken | Roast chicken | Chicken thigh | Chicken wings | Rotisserie chicken | Chook
+2+ Sausage / Sausages / Snags / Bratwurst | Hot dog / Hot dogs
+2+ Dumplings / Dumpling / Soup dumplings / Xiao long bao | Dim sims / Dim sim
+2+ Pork / Pork belly / Pulled pork / Roast pork | Ribs / Pork ribs / Spare ribs
+2 Lamb | Lamb chops | Roast lamb | Lamb shanks | Lamb shoulder | Pulled lamb
+2 Celery | Celery sticks
+2 Lettuce | Iceberg lettuce | Iceberg
+2 Corn | Corn on the cob | Sweetcorn | Sweet corn
+2 Dragonfruit | Dragon fruit | Pitaya
+2 Pomegranate | Pomegranates | Pomegranite
+2 Persimmon | Persimmons | Sharon fruit
+2 Guava | Guavas
+2 Fig | Figs | Fresh figs
+2 Capsicum | Capsicums | Red capsicum | Bell pepper | Peppers
+2+ Oysters / Oyster | Mussels / Mussel | Clams / Clam
+2+ Prawns / Prawn / Shrimp | Lobster | Crab
+2+ Ice block / Icy pole / Ice blocks / Icy poles / Ice lolly / Zooper Dooper | Sorbet
+2 Brisket | Smoked brisket | Barbecue brisket
+2+ Meatballs / Meatball | Meatloaf | Rissoles / Rissole
+3 Starfruit | Star fruit | Carambola
+3 Rambutan | Rambutans
+3 Mangosteen | Mangosteens
+3 Longan | Longans | Dragon eye
+3 Feijoa | Feijoas | Pineapple guava
+3 Loquat | Loquats
+3 Jackfruit | Jack fruit
+3 Durian | Durians
+3+ Soursop | Custard apple / Cherimoya | Sugar apple
+3 Tamarillo | Tree tomato
+3+ Gooseberries / Gooseberry | Cape gooseberry / Physalis
+3+ Redcurrants / Red currants | Blackcurrants / Black currants
+3 Cranberries | Cranberry
+3 Quince | Quinces
+3+ Pomelo / Pomelos | Yuzu | Kumquat / Cumquat
+3 Prickly pear | Cactus fruit
+3 Snow pear | Asian pear | Korean pear
+3 Water chestnut | Water chestnuts
+3 Jicama | Yam bean
+3 Radish | Radishes | Daikon
+3 Zucchini | Courgette | Zuchini
+3+ Bok choy / Pak choi | Wombok / Chinese cabbage
+3 Bean sprouts | Beansprouts
+3 Grilled mushrooms | Mushrooms | Mushroom
+3+ Kebab / Kebabs / Shish kebab / Doner kebab | Souvlaki | Gyros
+3+ Fried chicken / KFC | Buffalo wings
+3 Duck | Roast duck | Peking duck
+3 Turkey | Roast turkey
+3 Ham | Glazed ham
+3+ Salmon | Fish | Barramundi | Tuna
+3 Scallops | Scallop
+3 Fruit cup | Fruit cups | Tinned peaches | Canned fruit | Tinned fruit
+3+ Poached pears | Stewed fruit
+3 Orange quarters | Orange segments | Orange wedges
+3 Heirloom tomatoes | Roma tomatoes | Beefsteak tomato | Grape tomatoes
+3+ Tangelo / Tangelos | Ugli fruit
+3+ Salak / Snake fruit | Wax apple / Jambu | Rose apple
+3+ Sapodilla / Chikoo | Sapote
+3 Sugar cane | Sugarcane
+6 Ambarella | June plum :: A tropical cousin of the mango and cashew, eaten crisp and juicy while still green, often dipped in salt and chilli in South-East Asia.
+x Juice | Orange juice | Apple juice | Smoothie | Water | Soup :: That is a drink, not a juicy food you bite into!
+x Bread | Crackers | Chips | Rice cakes | Biscuits | Toast | Nuts :: That is dry, not juicy!

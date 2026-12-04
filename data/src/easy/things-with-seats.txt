@@ -1,0 +1,66 @@
+id: things-with-seats
+text: Name something that has seats.
+category: misc
+flavor: Every seat in the drowned theatre is taken. The audience has not moved in a hundred years.
+rules: Any vehicle, place, building or object that commonly has seats or a seat for people to sit on.
+---
+1 Car | Cars | Kar | Car seat
+1 Bus | Buses | Busses | School bus | Coach | Coaches
+1 Train | Trains | Tram | Trams | Light rail | Metro | Subway
+1 Plane | Aeroplane | Airplane | Planes | Jet | Aircraft | Aeroplain
+1 Cinema | Movie theatre | Movie theater | Movies | Picture theatre | Cinemas | Sinema
+1 Stadium | Stadiums | Sports ground | Grandstand | Arena | Oval | Stadiem
+1 Bike | Bicycle | Bikes | Push bike | Pushbike | Tricycle | Trike
+1 Motorbike | Motorcycle | Scooter | Moped | Motor bike
+1 Toilet | Toilets | Loo | Toilet seat | Dunny | Toylet
+1 Classroom | School | Classrooms | Lecture theatre | Lecture hall
+2 Theatre | Theater | Opera house | Concert hall | Auditorium | Playhouse
+2 Restaurant | Cafe | Café | Restaurants | Food court | Diner | Pub
+2 Boat | Ship | Ferry | Boats | Ships | Yacht | Canoe | Kayak | Rowboat | Row boat | Cruise ship
+2 Church | Churches | Cathedral | Chapel | Temple | Mosque | Synagogue
+2 Parliament | Senate | House of Representatives | Council chamber | Courtroom | Court
+2 Helicopter | Helicopters | Chopper | Hot air balloon
+2 Tractor | Tractors | Ride-on mower | Ride on mower | Lawn mower | Forklift | Digger | Excavator | Golf cart | Golf buggy
+2 Truck | Trucks | Ute | Van | Vans | Taxi | Uber | Limo | Limousine | Ambulance | Fire truck
+2 Roller coaster | Rollercoaster | Ride | Rides | Theme park ride | Ferris wheel | Dodgems | Bumper cars | Merry-go-round | Carousel
+2 Swing | Swings | Seesaw | See-saw | Playground | Park
+2 Bench | Benches | Park bench | Picnic table | Picnic bench
+2 Wheelchair | Wheelchairs | Mobility scooter | Walker | Wheel chair
+2 Pram | Stroller | Highchair | High chair | Baby seat | Booster seat | Pusher
+2~ Horse | Saddle | Pony | Camel | Elephant ride :: A saddle is a seat of a sort, so the deep lets you ride on.
+2 Rocket | Spaceship | Space shuttle | Capsule | Space station | Submarine
+2 Office | Desk | Office chair | Meeting room | Waiting room | Reception
+2 Hospital | Doctor's | Doctor's surgery | Dentist | Dentist's chair | Barber | Hairdresser
+2 Library | Libraries | Museum | Gallery
+2 Airport | Airport lounge | Departure lounge | Train station | Bus stop | Bus shelter
+2 Tent | Camping chair | Deckchair | Deck chair | Beach chair | Folding chair
+2 Baby capsule | Baby car seat
+2 Sofa | Couch | Lounge | Armchair | Recliner | Settee | Loveseat | Futon
+2 Kitchen table | Dining table | Table | Dinner table | Kitchen bench | Breakfast bar
+2 Bar | Stools | Bar stools | Stool | Pub stools
+2 Horse and cart | Cart | Carriage | Wagon | Stagecoach | Sleigh | Chariot
+2 Go-kart | Go kart | Kart | Billycart | Race car | Racing car | F1 car
+2 Gym | Exercise bike | Rowing machine | Weight bench | Spin bike
+2 Toboggan | Sled | Sledge | Bobsled | Ski lift | Chairlift | Chair lift | Cable car | Gondola
+2 Jet ski | Jetski | Speedboat | Quad bike | Dune buggy | Snowmobile
+2~ Lift | Elevator :: Only some lifts have a fold-down seat, but close enough!
+2 Concert | Festival | Show | Circus | Circus tent | Big top | Rodeo
+2 Waiting area | Train platform | Platform
+2 Parliament House | Town hall | Community hall | School hall | Hall
+2 Tandem | Tandem bike | Unicycle
+2 Throne | Thrones | Royal throne
+2 Piano | Piano stool | Organ | Drum kit | Drum stool | Drum throne
+2 Spa | Hot tub | Jacuzzi | Sauna | Swimming pool | Pool
+3 Cockpit | Flight deck | Pilot's seat | Ejector seat | Ejection seat
+3 Commentary box | Corporate box | Dugout | Bench for subs | Interchange bench | Players' box
+3 Rickshaw | Tuk-tuk | Tuk tuk | Pedicab | Sedan chair | Palanquin
+3 Paddle boat | Pedal boat | Pedalo | Swan boat | Dinghy | Raft | Gondola boat
+3 Committee | Board | Board of directors | Council | Parliament seat | Seat in parliament
+3 Barber's chair | Massage chair | Salon chair | Tattoo chair
+3 Bleachers | Terraces | Hill | Members stand | Members' stand | Stands
+3 Hammock chair | Egg chair | Bean bag | Beanbag | Ottoman | Pouffe | Pouf
+3 Wheelbarrow | Lawn chair | Garden chair | Garden bench | Swing seat | Porch swing
+3 Bike trailer | Child bike seat | Kids bike seat | Sidecar
+6 Misericord | Misericords :: A hinged choir seat in old churches with a small ledge underneath, so monks could half-sit during long services while seeming to stand.
+x Seat | Seats :: That is the seat itself. What has seats?
+2~ Chair | Chairs :: A chair is mostly one seat, but nobody can say it lacks one. Fair enough.

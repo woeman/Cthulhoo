@@ -1,0 +1,57 @@
+id: words-for-a-car
+text: Name a word or slang term for a car.
+category: language
+flavor: Something old and rusty idles at the bottom of the harbour. Its owner calls it by a pet name.
+rules: Any English word, nickname or slang term for a car in general, including words for old, fast or flashy cars. Brands do not count.
+---
+1 Automobile | Auto | Automobiles | Automobil | Autombile
+1 Vehicle | Vehicles | Motor vehicle | Vehical | Vehicel
+1 Motor | Motor car | Motorcar | Motors
+1 Wheels | Set of wheels | Wheelz
+1 Ride | Sweet ride | Whip
+1 Bomb | Old bomb | Bomby | Bombs
+1 Banger | Old banger | Bangers
+1 Jalopy | Jalopies | Jallopy | Jalopie
+1 Rust bucket | Rustbucket | Rust-bucket | Bucket of rust
+1 Lemon | Lemons
+2 Clunker | Clunkers | Klunker | Beater
+2 Heap | Old heap | Heap of junk | Pile of junk | Junker
+2 Hot rod | Hotrod | Street machine | Muscle car | Rod
+2 Sports car | Supercar | Speedster | Speed machine | Racer
+2 Limo | Limousine | Stretch | Stretch limo
+2 Cab | Taxi | Taxicab
+2~ Ute | Wagon | Sedan | Hatchback | Hatch | Coupe | Convertible :: Those are kinds of car more than slang, but the deep accepts them.
+2 Roadster | Cruiser | Tourer | Grand tourer
+2 Horseless carriage
+2 Runabout | Run-around | Runaround | Little runabout
+2 Hoon car | Hoon | Hoonmobile | Doof car
+2 Tin can | Tin box | Sardine can
+2 Rattletrap | Rattle trap | Rattler
+2 Chariot | Steed | Trusty steed | Carriage | Coach
+2 Buggy | Machine | Rig
+2 Rental | Hire car | Company car | Fleet car | Loan car | Courtesy car
+2 Daily driver | Daily | Runner | Commuter
+2 Project car | Project | Barn find | Restoration | Resto | Classic | Vintage | Veteran
+2 Gas guzzler | Guzzler | Fuel guzzler | Petrol guzzler | Gas-guzzler
+2 Boat | Land yacht | Land barge | Tank | Bus
+2~ Toy car | Matchbox car | Dinky | Go-kart | Kart | Billycart :: Tiny, but still cars of a sort. The deep lets it roll.
+2~ Batmobile | Mystery Machine :: Famous made-up cars rather than words for one, but close enough!
+2 Dream car | Dream machine | Pride and joy
+2 Paddock basher | Bush basher | Farm ute | Paddock car
+2 Mum's taxi | Mum taxi | Dad's taxi
+2 Bucket | Old bucket | Bucket of bolts
+3+ Flivver | Tin Lizzie
+3 Sled | Crate | Box | Old crate
+3 Hoopty
+3 Lead sled | Rat rod | Low rider | Lowrider | Slammer
+3 Sleeper | Q-car | Wolf in sheep's clothing
+3 Grocery getter
+3 Tin top | Tintop | Saloon | Saloon car | Estate | Estate car
+3 Old girl | Old dear | Old faithful | Old reliable
+3 Wreck | Write-off | Written off | Scrap | Scrapper | Scrap heap
+3 Death trap | Deathtrap
+3 Ride share | Rideshare | Uber
+3 People mover | Minivan | Family wagon | Kid hauler | Soccer mum van
+3 Pony car | Pocket rocket | Hot hatch
+6 Jitney :: A 1910s American word for a cheap shared car that carried riders for a nickel, itself nicknamed a jitney.
+x Bike | Motorbike | Truck | Bus driver | Train | Plane :: That's a different vehicle (or a person). Name a word for a car.

@@ -1,0 +1,141 @@
+id: indoor-sports
+text: Name a sport usually played indoors.
+category: sport
+flavor: A ballroom on a sunken liner, the lights long out. Squeaking shoes still echo on its warped floor.
+rules: Any sport normally played inside a hall, gym, rink, pool building, court or arena, from team games to solo events.
+---
+1 Basketball | Basket ball | Bball
+1 Volleyball | Indoor volleyball | Voleyball
+1 Badminton | Badmington | Badmitton
+1 Table tennis | Ping pong | Ping-pong | Pingpong
+1 Squash
+1 Ten-pin bowling | Tenpin bowling | Bowling | Ten pin bowling
+1 Gymnastics | Artistic gymnastics | Gym
+1 Futsal | Indoor soccer | Indoor football
+1 Ice hockey | Ice Hocky
+1 Boxing
+2 Netball | Indoor netball
+2 Handball | Team handball
+2 Fencing
+2 Judo
+2 Karate
+2 Taekwondo | Tae kwon do | Tae Kwon Do
+2 Wrestling | Freestyle wrestling | Greco-Roman wrestling
+2 Sumo | Sumo wrestling
+2 Kickboxing
+2 Muay Thai
+2 Mixed martial arts | MMA | Cage fighting
+2 Jiu-jitsu | Brazilian jiu-jitsu | BJJ | Jujitsu
+2 Kung fu | Wushu
+2 Darts
+2 Snooker
+2 Pool | Eight ball | 8 ball | Nine ball
+2 Billiards
+2 Curling
+2 Figure skating | Ice skating | Skating
+2 Speed skating | Short track speed skating | Short track
+2 Ice dancing | Ice dance
+2 Trampolining | Trampoline
+2 Rhythmic gymnastics
+2 Acrobatic gymnastics | Acro
+2 Cheerleading | Cheer
+2 Dancesport | Ballroom dancing
+2 Rock climbing | Indoor climbing | Bouldering | Sport climbing | Climbing
+2 Weightlifting | Olympic weightlifting
+2 Powerlifting
+2 Bodybuilding
+2 CrossFit | Crossfit
+2 Track cycling | Velodrome cycling | Keirin
+2 Diving
+2 Swimming | Indoor swimming
+2 Synchronised swimming | Artistic swimming | Synchronized swimming
+2 Water polo
+2 Racquetball
+2 Pickleball
+2 Padel
+2 Dodgeball
+2 Floorball
+2 Korfball
+2 Indoor cricket
+2 Indoor hockey
+2 Roller derby
+2 Roller skating
+2 Wheelchair basketball
+2 Wheelchair rugby | Murderball
+2 Goalball
+2 Boccia
+2 Sitting volleyball
+2 Archery | Indoor archery
+2 Shooting | Air rifle | Air pistol
+2 Rowing machine racing | Indoor rowing | Ergo rowing
+2 Esports | E-sports | Competitive gaming
+2 Chess | Speed chess
+2 Laser tag
+2 Paintball | Indoor paintball
+2 Skee-ball
+2 Arena football
+2 Box lacrosse | Indoor lacrosse
+2 Bandy
+2 Ringette
+2 Sledge hockey | Para ice hockey
+2 Indoor bowls | Carpet bowls | Short mat bowls
+2 Table football | Foosball | Table soccer
+2 Air hockey
+2 Shuffleboard
+2 Sepak takraw | Sepaktakraw | Kick volleyball
+2 Kabaddi
+2 Capoeira
+2 Aikido
+2 Hapkido
+2 Krav Maga
+2 Kendo
+2 Sambo
+2 Savate
+2 Pencak silat | Silat
+2 Wing Chun
+2 Tai chi
+2 Pole fitness | Pole sport | Pole dancing sport
+2 Aerobic gymnastics | Sport aerobics
+2 Tumbling
+2 Parkour | Indoor parkour
+2 Real tennis | Royal tennis | Court tennis
+2 Fives | Eton fives | Rugby fives
+2 Rackets | Racquets
+2 Jai alai | Basque pelota | Fronton
+2 American handball | Wallball
+2 Tchoukball
+2 Kin-Ball | Kinball
+2 Slamball
+2 Teqball
+2 Bossaball
+2 Candlepin bowling | Duckpin bowling
+2 Skittles | Nine-pin bowling | Ninepins
+2 Indoor skydiving | Wind tunnel flying
+3 Rope climbing
+3 Rope skipping | Skipping | Jump rope | Double Dutch
+3 Ballet
+3 Synchronised skating | Synchronized skating
+3 Track and field indoor | Indoor athletics
+3 Arm wrestling
+3 Thumb wrestling
+3 Underwater hockey | Octopush
+3 Underwater rugby
+3 Finswimming
+3 Fistball
+3 Throwball
+3 Ringball
+3 Rinkball
+3 Broomball
+3 Speed cubing | Speedcubing | Rubik's cube racing
+3 Sport stacking | Cup stacking
+3 Mini golf | Putt putt | Glow golf
+3 Bar billiards
+3 Carom billiards | Three-cushion billiards
+3 Table shuffleboard
+3 Poker | Competitive poker
+3 Bridge | Contract bridge
+3 Scrabble | Competitive Scrabble
+3 Go | Weiqi | Baduk
+3 Gaga | Gaga ball
+6 Cycle ball | Radball :: A sport played on fixed-gear bikes in a hall, where two-player teams steer a ball into the goal using only their bikes, mostly the wheels.
+x Golf | Cricket | Rugby | Rugby league | Rugby union | AFL | Australian rules football | Surfing | Sailing | Skiing | Horse racing :: Mostly an outdoor game. The deep can't fit it in a hall.

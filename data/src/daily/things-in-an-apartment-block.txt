@@ -1,0 +1,77 @@
+id: things-in-an-apartment-block
+text: Name something you would find in or around an apartment block.
+category: misc
+flavor: Forty storeys of drowned flats, every window dark but one. Who is still awake on level nine?
+rules: Any shared space, feature, fitting or person you commonly find in or around a block of flats or apartments.
+---
+1 Lift | Elevator | Lifts | Elevators | Elavator | Elevater
+1 Stairs | Stairwell | Staircase | Stairway | Steps | Fire stairs | Stair well
+1 Letterboxes | Letterbox | Mailboxes | Mailbox | Post boxes | Mail room | Letter boxes
+1 Balcony | Balconies | Terrace | Ballcony | Balcany
+1 Car park | Parking | Carpark | Underground car park | Garage | Basement parking | Parking space | Car space
+1 Neighbours | Neighbour | Neighbors | Neighbor | Residents | Tenants | Owners | Nieghbours
+1 Front door | Doors | Door | Apartment door | Entrance | Front entrance | Main entrance
+1 Intercom | Buzzer | Doorbell | Intercom panel | Video intercom | Entry phone | Interkom
+1 Hallway | Hallways | Corridor | Corridors | Hall | Landing | Halway
+2 Lobby | Foyer | Reception | Entrance hall | Vestibule | Atrium
+2 Security door | Swipe card | Fob | Key fob | Access card | Security gate | Key card | Keys | Swipe tag
+2 Bins | Bin room | Rubbish room | Garbage chute | Rubbish chute | Recycling bins | Garbage room | Wheelie bins
+2 Pool | Swimming pool | Rooftop pool | Lap pool | Spa | Sauna | Jacuzzi
+2 Gym | Fitness room | Gymnasium | Exercise room
+2 Rooftop | Roof terrace | Rooftop garden | Roof deck | Communal terrace | Rooftop barbecue
+2 Barbecue | BBQ | Barbecue area | BBQ area | Communal barbecue
+2 Laundry | Laundry room | Shared laundry | Washing machines | Dryers | Clothesline | Clothes line | Drying room
+2 Storage cage | Storage | Storage unit | Storage room | Cage | Bike storage | Bike room | Bike racks | Lockers
+2 Concierge | Doorman | Door man | Porter | Front desk | Security guard | Guard | Building manager | Caretaker | Super | Superintendent | Janitor
+2 CCTV | Security cameras | Cameras | Camera
+2 Fire alarm | Fire alarms | Smoke detector | Smoke alarm | Smoke detectors | Fire alarm panel | Sprinklers | Fire sprinklers | Sprinkler
+2 Fire extinguisher | Fire extinguishers | Fire hose | Hose reel | Fire hose reel | Fire blanket
+2 Fire exit | Fire door | Fire doors | Exit signs | Emergency exit | Exit sign | Evacuation plan | Evacuation map
+2 Noticeboard | Notice board | Notices | Building notices | Rules | By-laws | House rules
+2 Parcel lockers | Parcel room | Packages | Parcels | Deliveries | Delivery lockers
+2 Garden | Gardens | Courtyard | Communal garden | Lawn | Plants | Pot plants | Planter boxes | Pots
+2 Windows | Window | Sliding doors | Glass doors | Balcony door | Flyscreens | Fly screens
+2 Units | Flats | Apartments | Studio | Studios | Penthouse | Granny flat | One bedroom | Two bedroom
+2+ Kitchen / Kitchenette | Bathroom / Ensuite | Bedroom | Living room / Lounge room
+2 Carpet | Carpets | Floorboards | Tiles | Floor tiles | Lino
+2 Door numbers | Unit numbers | Apartment numbers | Floor numbers | Level numbers | Level signs | Signs
+2 Peephole | Spyhole | Door viewer | Deadlock | Lock | Locks | Door chain | Security chain
+2 Water meter | Electricity meter | Meter box | Meters | Gas meter | Meter room
+2 Air conditioners | Aircon | Air con | AC units | Split system | Ceiling fans | Fans | Heater | Heaters
+2 Pets | Dogs | Dog | Cats | Cat | Fish | Budgie
+2 Noise | Noisy neighbours | Music | Footsteps upstairs | Stomping | Barking | Party | Parties
+2 Strata | Body corporate | Owners corporation | Strata fees | Strata manager | Strata levies | Levies | Body corp
+2 Real estate agent | Agent | Property manager | Landlord | Landlady | Lease | Rent | Bond
+2 Moving truck | Removalists | Furniture | Boxes | Moving boxes | Lift padding | Lift blankets
+2 Bike | Bikes | Scooters | Pram | Prams | Strollers | Shopping trolley | Trolley | Trolleys
+2 Plumbing | Pipes | Water pipes | Drains | Hot water system | Hot water | Boiler
+3 Visitor parking | Visitor car spaces | Loading dock | Loading zone | Driveway | Car lift | Boom gate | Roller door | Garage door
+3 Common room | Residents' lounge | Function room | Games room | Cinema room | Theatre room | Library room | Co-working space
+3 Playground | Kids' play area | Children's playground | Sandpit
+3 Tennis court | Squash court | Basketball hoop | Half court | Putting green
+3 Dog wash | Pet wash | Dog washing area | Car wash bay | Car wash
+3 Rubbish chute door | Chute | Recycling chute | Compost bins | Worm farm
+3 Plant room | Pump room | Boiler room | Switch room | Comms room | Electrical room | Lift motor room
+3 Fire stairs signs | Emergency lighting | Emergency lights | Exit lights
+3 Balcony plants | Herbs | Tomato plants | Washing on the balcony | Clothes airer | Clotheshorse | Clothes horse
+3 Doormat | Doormats | Welcome mat | Shoes outside the door | Shoe rack
+3 Skylight | Atrium roof | Light well | Lightwell | Courtyard light well
+3 Mailroom key | Mailbox key | Brass numbers | Name plates | Name plate | Directory | Resident directory
+3 Lift mirror | Lift buttons | Lift music | Lift inspection certificate | Lift alarm button
+3 Glass balustrade | Balustrade | Railings | Railing | Handrails | Handrail | Bannister | Banister
+3 Sound insulation | Thin walls | Walls | Ceiling | Ceilings | Floors
+3 Graffiti | Scuffs | Marks on walls | Dents in the lift
+3 Ground floor shops | Shops | Cafe | Corner shop | Convenience store | Retail space
+3 Strata meeting | AGM | Owners meeting | Committee meeting | Newsletter
+3 Visitor | Visitors | Guests | Friends | Family | Delivery driver | Courier | Postie | Pizza delivery
+3 Cleaner | Cleaners | Cleaning cupboard | Mop | Vacuum cleaner | Bucket
+3 Window cleaners | Abseiling window cleaners | Gondola | Cradle | Building maintenance unit
+3 Satellite dish | Antenna | TV antenna | Aerials | Aerial
+3 Solar panels | Batteries | EV chargers | EV charging | Electric car chargers
+3 Water tank | Rainwater tank | Grey water | Rainwater
+3 Pigeons | Pigeon | Bird spikes | Bird netting | Possums | Cockroaches | Ants | Mice
+3 Wheelchair ramp | Ramp | Ramps | Accessible entry | Accessible lift
+3 Fire indicator panel | Fire panel | Assembly area | Fire warden | Evacuation point
+3 Party wall | Firewall | Shared wall
+6 Dumbwaiter | Dumb waiter | Dumb-waiter :: A tiny lift for food or goods, not people, found in some grand old apartment blocks and hotels.
+x House | Mansion | Backyard | Paddock | Farm | Tree house :: That's more of a house than an apartment block.

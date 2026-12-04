@@ -1,0 +1,117 @@
+id: wheeled-sports
+text: Name a sport or kind of race done on wheels.
+category: sport
+flavor: Spokes turn slowly on a wreck in the trench, as if the rider has only paused for breath.
+rules: Any sport, race or competition where the athletes ride, drive or roll on wheels, powered by muscle or motor.
+---
+1 Cycling | Bike racing | Bicycle racing | Road cycling | Road racing | Cycle racing | Bike riding
+1 Formula One | Formula 1 | F1 | Grand Prix racing | Formular One
+1 Skateboarding | Skating | Skateboard | Skate boarding
+1 BMX | BMX racing | BMX freestyle | Bmx
+1 Motocross | Motorbike racing | Motorcycle racing | MotoGP | Moto GP | Dirt bike racing
+1 Roller skating | Rollerskating | Roller blading | Rollerblading | Inline skating | In-line skating
+1 Supercars | V8 Supercars | V8s | Bathurst | Touring car racing | Supercars Championship
+1 Go-karting | Karting | Go karts | Go-karts | Gokarts
+1 NASCAR | Stock car racing | Nascar
+1 Mountain biking | Mountain bike racing | MTB | Downhill mountain biking
+2 Track cycling | Velodrome cycling | Keirin | Sprint cycling | Pursuit
+2 Cyclo-cross | Cyclocross
+2 Time trial | Time trialling
+2 Tour de France
+2 Triathlon
+2 Duathlon
+2 Para-cycling | Handcycling | Hand cycling
+2 Wheelchair racing | Wheelchair athletics
+2 Wheelchair basketball
+2 Wheelchair rugby | Murderball
+2 Wheelchair tennis
+2 Roller derby
+2 Roller hockey | Rink hockey | Inline hockey
+2 Scootering | Scooter riding | Freestyle scooter | Scooter tricks
+2 Rally driving | Rallying | Rally | World Rally Championship | WRC
+2 Rallycross
+2 Drag racing
+2 Drifting
+2 IndyCar | Indy 500 | Indianapolis 500 | IndyCar racing
+2 Le Mans | 24 Hours of Le Mans | Endurance racing | Sports car racing
+2 Formula E
+2 Formula 2 | Formula Two | Formula 3 | Formula Three | Formula Ford
+2 Speedway | Motorcycle speedway
+2 Superbikes | World Superbikes | Superbike racing
+2 Isle of Man TT | TT races | Road racing motorbikes
+2 Trials riding | Motorcycle trials | Trials
+2 Freestyle motocross | FMX
+2 Supercross
+2 Enduro
+2 Quad bike racing | ATV racing
+2 Monster trucks | Monster Jam | Monster truck racing
+2 Demolition derby
+2 Banger racing
+2 Sprintcars | Sprint car racing | Speedway cars
+2 Truck racing
+2 Hill climb | Hillclimbing
+2 Land speed records | Land speed racing
+2 Soapbox derby | Billycart racing | Billy cart racing | Soapbox racing | Go-cart racing
+2 Downhill skateboarding | Longboarding | Longboard racing
+2 Street luge
+2 Unicycling | Unicycle hockey | Unicycle racing
+2 Artistic cycling
+2 Cycle ball | Radball
+2 Bike polo | Bicycle polo | Cycle polo
+2 Penny-farthing racing | Penny farthing racing
+2 Tandem cycling | Tandem
+2 Recumbent racing | Recumbent cycling
+2 Gravel racing | Gravel cycling
+2 Dirt jumping
+2 Enduro mountain biking
+2 Four-cross | 4X
+2 Trials cycling | Bike trials
+2 Flatland BMX
+2 Speed skating inline | Inline speed skating
+2 Aggressive inline skating | Aggressive skating
+2 Artistic roller skating | Roller figure skating
+2 Roller disco
+2 Rollerski | Roller skiing
+2 Mountainboarding
+2 Land sailing | Land yachting | Sand yachting | Blokarting | Blokart
+2 Electric scooter racing | E-scooter racing
+2 Lawn mower racing | Lawnmower racing
+2 Wheelbarrow race | Wheelbarrow racing
+2 Pram racing | Pram race
+2 Office chair racing
+2 Chariot racing
+2 Harness racing | Trotting | Pacing | The trots
+2 Carriage driving | Combined driving
+2 Pedal car racing | Pedal cars
+2 Remote control car racing | RC car racing | RC racing | Radio controlled cars
+2 Slot car racing | Scalextric
+2 Robot combat | Robot Wars | BattleBots
+2 Solar car racing | World Solar Challenge | Bridgestone World Solar Challenge
+2 Dakar Rally | Paris-Dakar
+2 Off-road racing | Baja 1000 | Finke Desert Race | Finke
+3 Grasstrack racing | Grass track
+3 Sidecar racing | Sidecar motocross
+3 Midget car racing | Midgets
+3 Figure 8 racing | Figure-eight racing
+3 Autocross | Gymkhana | Autotest | Motorkhana
+3 Time attack
+3 Burnout competition | Burnouts | Summernats
+3 Tractor pulling | Truck and tractor pulling
+3 Six-day racing | Six Day racing | Madison
+3 Omnium
+3 Derny racing | Motor-paced racing
+3 Velomobile racing
+3 Hour record | The Hour
+3 Alleycat racing | Alleycat
+3 Pump track racing | Pump track
+3 Skate cross | Roller skate cross
+3 Freestyle skateboarding
+3 Slalom skateboarding
+3 Skateboard park | Park skating | Bowl skating
+3 Vert skating | Vert
+3 Rollerball
+3 Wheelchair motocross | WCMX
+3 Power chair football | Powerchair football
+6 Rhönrad | Rhoenrad | German wheel | Wheel gymnastics :: A gymnastics sport in which the athlete stands inside a giant two-hooped wheel and rolls, spins and tumbles with it across the floor.
+x Ice skating | Figure skating | Skiing | Snowboarding | Bobsleigh | Luge | Surfing | Sailing :: Blades, boards or runners, but no wheels.
+x Running | Swimming | Horse riding :: Legs, arms or hooves, but no wheels.

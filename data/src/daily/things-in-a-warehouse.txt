@@ -1,0 +1,71 @@
+id: things-in-a-warehouse
+text: Name something you would find in a warehouse.
+category: misc
+flavor: Aisle after aisle of crates in the drowned depot. Something in row forty is still being delivered.
+rules: Any equipment, fitting, worker or item commonly found in a storage warehouse or distribution centre.
+---
+1 Boxes | Box | Cardboard boxes | Cartons | Carton | Cardboard | Boxs
+1 Forklift | Forklifts | Fork lift | Forklift truck | Fork-lift | Forklfit
+1 Shelves | Shelf | Shelving | Racks | Racking | Pallet racking | Shelfs
+1 Pallets | Pallet | Wooden pallets | Skids | Pallettes | Palets
+1 Workers | Worker | Staff | Warehouse workers | Employees | Storemen | Storeman | Storeperson | Pickers | Packers
+1 Trucks | Truck | Delivery trucks | Lorries | Semi-trailers | Semis | Vans
+1 Crates | Crate | Wooden crates | Plastic crates | Tubs | Bins | Totes
+1 Ladders | Ladder | Step ladder | Steps | Rolling ladder
+1 Loading dock | Loading docks | Loading bay | Dock | Docks | Loading area | Dock doors
+2 Pallet jack | Pallet jacks | Hand pallet truck | Pallet truck | Jigger | Hand jack | Pallet mover
+2 Trolley | Trolleys | Hand trolley | Hand truck | Sack truck | Dolly | Dollies | Cart | Carts
+2 Conveyor belt | Conveyor | Conveyors | Conveyer belt | Conveyor belts | Rollers
+2 Barcode scanner | Scanner | Scanners | Scan gun | Handheld scanner | RF scanner
+2 Barcodes | Barcode | Labels | Label | Shipping labels | QR codes | Stickers
+2 Packing tape | Tape | Tape gun | Tape dispenser | Sticky tape | Duct tape | Strapping
+2 Shrink wrap | Stretch wrap | Pallet wrap | Plastic wrap | Cling wrap | Glad wrap | Wrapping
+2 Bubble wrap | Packing peanuts | Foam | Polystyrene | Air pillows | Padding | Packaging | Packing paper
+2 Hi-vis vest | Hi-vis | High vis | Safety vest | Fluoro vest | Hi viz | Hi-vis shirt | Fluoro
+2 Steel-capped boots | Steel caps | Safety boots | Work boots | Steel toe boots | Boots
+2 Hard hats | Hard hat | Helmet | Helmets | Safety helmet
+2 Gloves | Work gloves | Safety gloves
+2 Roller doors | Roller door | Roller shutters | Big doors | Garage doors | Shutter doors
+2 Stock | Inventory | Goods | Products | Parcels | Packages | Orders | Merchandise | Freight | Cargo
+2 Clipboard | Clipboards | Paperwork | Packing slips | Invoices | Delivery dockets | Dockets | Manifest | Consignment notes
+2 Computers | Computer | Tablets | Printer | Label printer | Laptops
+2 Supervisor | Manager | Warehouse manager | Boss | Team leader | Foreman | Shift manager
+2 Office | Warehouse office | Lunch room | Break room | Lunchroom | Kitchen | Toilets | Lockers
+2 Security cameras | CCTV | Cameras | Alarm | Alarm system | Security guard | Gate | Fences | Fence | Security gate
+2 Fire extinguishers | Fire extinguisher | Sprinklers | Fire sprinklers | Fire hose reel | Smoke alarms | Exit signs
+2 Safety signs | Signs | Warning signs | Floor markings | Yellow lines | Aisle markings | Hazard tape | Safety barriers | Bollards
+2 Aisles | Aisle | Rows | Bays | Bay numbers | Aisle numbers | Locations
+2 Lights | Fluorescent lights | High bay lights | Floodlights | LED lights | Skylights
+2 Concrete floor | Floor | Concrete | Slab
+2 Dust | Cobwebs | Spiders | Rats | Mice | Pigeons | Birds
+2 Rubbish bins | Skip | Skip bin | Recycling | Cardboard baler | Baler | Compactor | Dumpster
+2 Scales | Scale | Weighing scales | Pallet scales | Weighbridge | Floor scales
+2 Reach truck | Order picker | Stock picker | Stacker | Walkie stacker | Turret truck | Electric pallet truck
+2 Cherry picker | Scissor lift | Boom lift | EWP | Elevated work platform
+2 Packing station | Packing bench | Workbench | Benches | Tables | Packing table
+2 Radio | Music | Two-way radios | Walkie-talkies | Walkie talkies | PA system | Loudspeaker
+2 Air conditioning | Fans | Big fans | Industrial fans | Heaters | Ceiling fans
+2 Stanley knife | Box cutter | Utility knife | Knife | Scissors | Cutter | Safety knife
+2 Markers | Marker | Sharpie | Texta | Pens | Pen | Permanent marker
+2 Freezers | Cold room | Coolroom | Cool room | Freezer room | Fridges | Chillers
+2 Drums | Barrels | Oil drums | IBCs | Containers | Shipping containers | Sea containers
+2 Mezzanine | Mezzanine floor | Upper level | Platform | Stairs | Staircase
+3 Dock leveller | Dock leveler | Dock plate | Dock shelter | Dock seals | Wheel chocks | Chocks
+3 Robots | Robot | Robotic arms | Automated guided vehicles | AGVs | Drones | Kiva robots
+3 Strapping machine | Banding machine | Stretch wrapper | Pallet wrapper | Wrapping machine
+3 Spill kit | First aid kit | Eyewash station | Eye wash | Safety shower | Defibrillator
+3 Goods-in | Goods-out | Despatch | Dispatch | Receiving | Shipping area | Returns area | Quarantine area
+3 Pick list | Picking list | Pick slip | Picking slip | Stocktake | Stock count | Cycle count
+3 Time clock | Bundy clock | Bundy | Clock-in machine | Timesheet | Roster | Rosters
+3 Pallet racking guards | Rack protectors | Column guards | Upright guards | Safety mesh
+3 Hoist | Crane | Gantry crane | Overhead crane | Chain block | Jib crane
+3 Charging station | Battery charging | Forklift charger | Battery room | LPG bottles | Gas bottles
+3 Sweeper | Floor sweeper | Scrubber | Ride-on sweeper | Brooms | Broom | Mop
+3 Carousel | Sortation system | Sorter | Chutes | Spiral conveyor | Gravity rollers
+3 Bulk bags | Bulka bags | Sacks | Bags | Sandbags | Pallet of bags
+3 Shipping container ramp | Container ramp | Yard ramp | Truck ramp | Ramp
+3 Tow tractor | Tugger | Tug | Burden carrier
+3 Stillages | Cages | Roll cages | Cage trolleys | Pallet cages | Wire cages
+3 Fire doors | Firewalls | Fire curtains | Smoke curtains
+6 Pick-to-light | Put-to-light | Pick to light :: A system where small lights on shelves flash to show a picker which bin to take from or fill, with a count beside it.
+x Shop | Checkout | Cash register | Customers | Shoppers :: A warehouse stores and ships goods; the shop is where they are sold.

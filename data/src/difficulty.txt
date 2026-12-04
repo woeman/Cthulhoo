@@ -148,6 +148,17 @@ hard: australian-lakes, australian-mountains, cities-in-california, cities-with-
 hard: places-ending-in-bury, places-ending-in-field, website-endings, world-heritage-sites
 hard: famous-spaniards, famous-scots, motor-racing-terms, footy-terms, famous-marys
 
+# more daily questions, batch 12, 4 Dec 2026
+easy: animals-that-climb, animals-with-long-legs, animals-with-long-noses, city-animals, hot-drinks
+easy: kinds-of-bed, kinds-of-chair, things-you-can-boil, things-you-can-roast, things-you-can-mash
+easy: words-for-bad, words-for-clean, words-for-food, words-for-hard, words-for-no, words-for-start
+easy: words-starting-with-air, words-starting-with-hand, words-starting-with-water, words-ending-in-ball
+easy: kinds-of-car, kinds-of-bike, parts-of-a-car, things-on-a-roof, things-you-can-save, things-you-can-miss
+easy: peppa-pig-characters, fathers-day-gifts, sports-with-goals, indoor-sports, sports-played-on-grass
+easy: films-with-numbers, school-films, things-in-a-rock-pool, things-you-can-compost, made-of-cardboard
+hard: kitchen-measurements, things-at-a-polling-place, sixties-films, classic-hollywood-stars
+hard: countries-in-the-tropics, flags-with-green, things-that-use-steam, things-from-the-1940s, kinds-of-wood
+
 # ---------------------------------------------------------------- class packs
 easy: anatomy-bones, anatomy-specialties
 hard: anatomy-nerves, anatomy-hormones

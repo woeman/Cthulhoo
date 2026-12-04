@@ -1,0 +1,66 @@
+id: things-with-a-window
+text: Name something that has a window.
+category: misc
+flavor: A face presses against the porthole from outside. You are forty metres down.
+rules: Anything that commonly has a window or a see-through panel you can look through, from houses and cars to envelopes and ovens.
+---
+1 House | Houses | Home | Homes | Hous
+1 Car | Cars | Car window | Windscreen | Kar
+1 Bus | Buses | Busses | School bus
+1 Train | Trains | Tram | Trams | Carriage | Train carriage
+1 Plane | Aeroplane | Airplane | Planes | Jet | Aircraft | Aeroplain
+1 Shop | Shops | Shop window | Store | Shopfront | Shop front | Store window
+1 School | Classroom | Classrooms | Schools | Skool
+1 Building | Buildings | Office | Office building | Skyscraper | Apartment | Apartments | Flat | Flats | Bilding
+1 Boat | Ship | Boats | Ships | Ferry | Yacht | Cruise ship | Porthole
+1 Oven | Ovens | Oven door | Stove
+2 Microwave | Microwaves | Microwave door | Mikrowave
+2 Washing machine | Front loader | Washer | Dryer | Clothes dryer | Washing machine door
+2 Envelope | Envelopes | Window envelope | Window envelopes
+2 Computer | Computer screen | Windows | Microsoft Windows | PC | Laptop | Computer program
+2 Truck | Trucks | Ute | Van | Vans | Lorry | Fire truck | Police car | Ambulance | Taxi
+2 Church | Churches | Cathedral | Stained glass window | Stained glass | Chapel | Mosque | Temple
+2 Castle | Castles | Tower | Towers | Lighthouse | Palace
+2 Caravan | Caravans | Campervan | Motorhome | Camper | Camper van
+2 Shed | Sheds | Garage | Barn | Cubby house | Cubby | Treehouse | Tree house | Playhouse
+2 Helicopter | Helicopters | Chopper | Hot air balloon
+2 Submarine | Submarines | Sub | Spaceship | Space shuttle | Rocket | Space station | Capsule
+2 Tent | Tents | Tent window | Swag
+2 Door | Doors | Front door | Back door | Car door | Glass door | Sliding door
+2 Box | Packaging | Toy box | Toy packaging | Cake box | Pasta box | Box with a window
+2 Restaurant | Cafe | Café | Takeaway shop | Drive-through | Drive thru | Ticket booth | Booth
+2 Bank | Teller window | Post office | Counter | Ticket office | Ticket window
+2 Hospital | Hospitals | Doctor's surgery | Clinic
+2 Aquarium | Fish tank | Tank | Aquariums
+2 Cinema | Theatre | Movie theatre | Projection booth
+2 Hotel | Motel | Hotels | Hotel room | Room | Bedroom | Kitchen | Bathroom | Living room | Lounge room
+2 Library | Museum | Gallery | Town hall | Parliament | Court
+2 Lift | Elevator | Lift door
+2 Toaster oven | Air fryer | Pie warmer | Bread maker | Slow cooker
+2 Dishwasher | Fridge | Wine fridge | Drinks fridge | Bar fridge | Display fridge | Freezer
+2 Phone booth | Phone box | Telephone box | Bus shelter | Bus stop
+2 Tractor | Tractors | Digger | Excavator | Crane | Forklift | Bulldozer | Harvester
+2 Doll's house | Dolls house | Dollhouse | Toy house | Lego house
+2 Greenhouse | Glasshouse | Hothouse | Conservatory | Sunroom
+2 Dog kennel | Kennel | Bird cage | Hutch | Rabbit hutch | Chicken coop
+2 Advent calendar | Calendar | Card with a window
+2 Cupboard | Display cabinet | China cabinet | Cabinet | Glass cabinet | Bookcase
+2 Lantern | Lanterns | Lamp | Street lamp | Lamp post
+2 Ticket machine | Vending machine | Claw machine | Arcade machine | Gumball machine | Lolly machine
+2 Snow globe | Snowglobe | Hourglass | Clock | Watch | Watch face | Kaleidoscope
+2 Stadium | Stadiums | Corporate box | Commentary box
+2~ Time | Window of time | Window of opportunity | Opportunity :: A "window" of time is not glass, but it is clever. The deep allows it.
+2 Flight deck | Cockpit | Control tower | Air traffic control tower
+3 Bathyscaphe | Diving bell | Bathysphere | Deep-sea sub | Glass-bottom boat | Glass bottom boat
+3 Mailbox | Letterbox | Parcel locker
+3 Igloo | Ice window | Ice hotel
+3 Stagecoach | Horse carriage
+3 Cable car | Gondola | Chairlift | Ferris wheel | Ferris wheel capsule | Observation wheel
+3 Display case | Shop counter | Bakery counter | Deli counter | Ice cream freezer
+3 Bird hide | Bird blind | Lookout | Observation deck | Fire lookout tower
+3 Rubbish truck | Garbage truck | Bin truck | Street sweeper
+3 Sailing boat | Houseboat | Canal boat | Narrowboat
+3 Pie oven | Pizza oven | Wood-fired oven
+3 Humidicrib | Incubator | Egg incubator | Hatchery
+6 Wardian case | Wardian cases :: A sealed glass plant case invented by Nathaniel Ward around 1829; it let living plants survive long voyages by sea.
+x Window | Windows sill | Glass | Curtains | Blinds :: That's part of a window. What has one?

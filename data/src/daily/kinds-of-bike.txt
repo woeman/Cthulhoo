@@ -1,0 +1,66 @@
+id: kinds-of-bike
+text: Name a kind of bicycle or bike.
+category: sport
+flavor: A bell rings twice in the dark below the jetty. Someone is still pedalling home through the deep.
+rules: Any type of bicycle or pedal cycle, named by its style or use. Brands do not count; motorbikes are a stretch.
+---
+1 Mountain bike | MTB | Mountain bicycle | Mountainbike | Mountin bike
+1 BMX | BMX bike | Bmx bike | Bicycle motocross | B.M.X.
+1 Road bike | Racing bike | Racer | Road racer | Racing bicycle | Road bicycle | Roadbike
+1 Tandem | Tandem bike | Bicycle built for two | Tandem bicycle | Tandum
+1 Tricycle | Trike | Tricycles | Three-wheeler | Tricicle | Trycycle
+1 Electric bike | E-bike | Ebike | Electric bicycle | E bike | Pedelec
+1 Balance bike | Run bike | Strider | Balance bicycle
+1 Unicycle | Uni | Unicycles | Unicicle
+2 Penny-farthing | Penny farthing | High wheeler | Ordinary | Penny-farthing bicycle | Penny farthin
+2 Kids bike | Children's bike | Training wheels bike | Bike with training wheels | Trainer wheels
+2 Folding bike | Folding bicycle | Fold-up bike | Foldable bike | Brompton
+2 Cruiser | Beach cruiser | Cruiser bike | Beach bike
+2 Hybrid bike | Hybrid | Commuter bike | City bike | Town bike | Urban bike
+2 Fixie | Fixed gear | Fixed-gear bike | Fixed wheel | Track bike | Single speed | Single-speed
+2 Recumbent | Recumbent bike | Recumbent bicycle | Recumbent trike
+2 Cargo bike | Bakfiets | Box bike | Longtail | Long tail | Cargo bicycle | Freight bike
+2 Exercise bike | Stationary bike | Spin bike | Exercycle | Gym bike | Peloton | Indoor bike
+2 Gravel bike | Gravel | Adventure bike
+2 Cyclocross bike | Cyclocross | Cross bike | CX bike
+2 Time trial bike | TT bike | Triathlon bike | Tri bike
+2 Fat bike | Fatbike | Fat tyre bike | Fat tire bike | Snow bike
+2 Dirt jumper | Dirt jump bike | Jump bike | Street bike | Trials bike | Trial bike
+2 Downhill bike | Enduro bike | Trail bike | Cross-country bike | XC bike | Freeride bike | All-mountain bike | Dual suspension | Full suspension | Hardtail
+2 Touring bike | Tourer | Bikepacking bike | Touring bicycle
+2 Dutch bike | Omafiets | Roadster | Opafiets | Granny bike | Step-through | Step through
+2 Lowrider bike | Lowrider | Chopper | Chopper bike | Banana seat bike | Dragster bike
+2 Rickshaw | Cycle rickshaw | Pedicab | Bike taxi | Trishaw | Becak
+2 Share bike | Bike share | Hire bike | Rental bike | Public bike | Dockless bike | Lime bike
+2 Postie bike | Mail bike | Delivery bike | Butcher's bike | Bread bike
+2 Police bike | Police bicycle
+2 Track cycling bike | Velodrome bike | Pursuit bike | Sprint bike
+2 Velocipede | Boneshaker | Draisine | Dandy horse | Hobby horse | Laufmaschine
+2 Ice cream bike | Coffee bike | Food bike | Vending bike
+2 Clown bike | Tall bike | Mini bike | Circus bike | Miniature bike
+2~ Motorbike | Motorcycle | Dirt bike | Moped | Scooter bike | Motorcross bike | Motocross bike :: Not pedal-powered, but nobody can say it isn't a bike.
+3 Quadricycle | Four-wheeler bicycle | Surrey | Surrey bike | Pedal car | Four-wheel bike
+3 Handcycle | Hand bike | Handbike | Arm bike
+3 Adaptive bike | Adaptive tricycle | Adult trike | Adult tricycle
+3 Bamboo bike | Wooden bike | Titanium bike | Carbon bike | Steel bike | Aluminium bike
+3 Belt-drive bike | Shaft-drive bike | Chainless bike | Internal hub bike
+3 Polo bike | Bike polo bike | Artistic cycling bike | Cycleball bike
+3 Conference bike | Party bike | Beer bike | Pedal pub
+3 Water bike | Pedal boat | Pedalo | Hydrobike | Aqua cycle
+3 Elliptical bike | Stand-up bike
+3 Trailer bike | Tag-along | Tagalong | Trail-a-bike
+3 Monocycle | Monowheel | Dicycle
+3 Crank-forward bike | Semi-recumbent | Comfort bike
+3 Aero bike | Aero road bike | Climbing bike | Endurance bike | Sportive bike
+3 Single-speed mountain bike | Rigid bike | Rigid mountain bike | 29er | 650b | 27.5
+3 Velomobile | Bike car | Enclosed recumbent
+3 Tilting trike | Delta trike | Tadpole trike
+3 Military bicycle | Army bike | Folding army bike
+3 Bike with a basket | Shopping bike | Shopper bike | Basket bike
+3 Tour de France bike | Pro bike | Racing road bike | Criterium bike | Crit bike
+3 Stunt bike | Flatland bike | Freestyle bike | Park bike
+3 Ladies bike | Women's bike | Men's bike | Diamond frame | Crossbar bike
+3 Vintage bike | Retro bike | Classic bike | Antique bicycle | Old bike
+6 Rover safety bicycle | Safety bicycle | Rover :: The 1885 Rover by John Kemp Starley had two equal wheels and chain drive, the shape almost every bike since has followed.
+x Bicycle | Bike | Cycle | Push bike for adults :: That's just a bike. Which kind?
+x Trek | Giant | Specialized | Cannondale | Malvern Star | Mongoose | Schwinn | Raleigh :: That's a brand, not a kind of bike.

@@ -1,0 +1,81 @@
+id: kinds-of-chair
+text: Name a kind of chair or seat.
+category: misc
+flavor: Pull up a seat. The drowned dining room has places set for everyone, and the guests never leave.
+rules: Any type of chair, stool, sofa or seat by its everyday name.
+---
+1 Armchair | Arm chair | Armchairs | Armchiar
+1 Rocking chair | Rocker | Rocking chairs | Rockin chair
+1 Highchair | High chair | Baby chair
+1+ Stool / Stools | Bar stool / Barstool / Kitchen stool
+1 Beanbag | Bean bag | Beanbags | Bean bag chair
+1 Deckchair | Deck chair | Beach chair | Deck chairs
+1+ Office chair / Desk chair / Computer chair | Swivel chair
+1 Wheelchair | Wheel chair | Wheelchairs
+1 Sofa | Couch | Lounge | Settee | Sofas | Couches | Lounge suite
+1 Recliner | Reclining chair | Lazy Boy | La-Z-Boy | Lazyboy | Recliner chair
+2 Dining chair | Kitchen chair | Dining room chair
+2+ Folding chair / Fold-up chair / Foldable chair | Camp chair / Camping chair
+2 Gaming chair | Gamer chair
+2 Throne | Thrones
+2+ Bench / Park bench / Benches | Pew / Pews / Church pew
+2+ Ottoman | Footstool | Pouffe / Pouf / Hassock / Tuffet
+2+ Stacking chair | Plastic chair / Monobloc | Classroom chair / School chair
+2 Director's chair | Directors chair
+2+ Car seat / Baby seat | Booster seat / Booster
+2+ Sun lounger / Lounger / Banana lounge / Sunlounger | Chaise longue / Chaise lounge / Chaise
+2 Wingback chair | Wing chair | Wingback
+2+ Swing chair / Hanging chair / Hammock chair | Egg chair
+2 Love seat | Loveseat
+2 Chesterfield | Chesterfield sofa | Chesterfield couch
+2+ Sofa bed / Couch bed | Futon
+2 Massage chair
+2+ Dentist's chair / Dentist chair | Barber's chair / Barber chair / Hairdresser's chair
+2 Adirondack chair | Muskoka chair
+2 Saddle | Bike seat | Bicycle seat
+2+ Booth | Banquette
+2 Window seat
+2+ Ergonomic chair | Kneeling chair | Saddle chair
+2+ Lift chair / Riser recliner | Stairlift
+2+ Wooden chair | Ladderback / Ladder-back chair | Windsor chair
+2+ Cane chair / Wicker chair / Rattan chair | Peacock chair
+2+ Tub chair | Bucket seat / Bucket chair
+2+ Accent chair / Occasional chair | Slipper chair | Side chair
+2 Tulip chair | Pedestal chair
+3+ Club chair | Bergere / Bergère | Fauteuil
+3+ Corner chair | Captain's chair / Captains chair
+3+ Bentwood chair / Thonet chair | Cafe chair / Bistro chair / Tolix chair
+3+ Eames chair / Eames lounge chair | Barcelona chair | Wassily chair | Panton chair | Ghost chair
+3 Butterfly chair | Hardoy chair
+3+ Papasan / Papasan chair | Moon chair
+3 Cantilever chair
+3+ Fainting couch | Daybed / Day bed | Recamier / Récamier
+3+ Divan | Davenport | Sectional / Modular couch / Corner sofa / L-shaped couch
+3+ Glider / Rocking glider | Nursing chair
+3+ Sedan chair | Palanquin / Litter
+3+ Bath chair | Shower chair | Commode
+3 Shooting stick | Seat stick
+3 Milking stool | Three-legged stool | Tripod stool
+3 Step stool | Kick stool
+3+ Piano stool / Piano bench | Organ bench
+3 Drum throne | Drum stool
+3+ Settle | Monk's bench
+3 Chair lift | Chairlift | Ski lift
+3 Ejector seat | Ejection seat
+3+ Jump seat | Dickey seat / Rumble seat
+3+ Pillion | Sidecar
+3 Bosun's chair | Bosuns chair
+3+ Lifeguard chair | Umpire's chair / Umpire chair
+3+ Bleachers | Stadium seat / Grandstand seat
+3 Storage bench | Ottoman bench
+3+ Bumbo | Baby bouncer / Bouncer
+3+ Hammock | Porch swing / Swing seat / Garden swing
+3+ Camp stool | Fishing chair / Fishing stool
+3+ Faldstool | Folding stool
+3+ Zaisu / Floor chair | Floor cushion / Zabuton
+3 Meditation cushion | Zafu
+3+ Lawn chair | Garden chair / Patio chair
+3+ Curule chair | Savonarola chair | Cathedra / Bishop's chair
+6 Misericord :: A little ledge under a folding church choir seat, so monks could half-lean while appearing to stand through long services; many are carved with odd scenes.
+6 Klismos :: An ancient Greek chair with sweeping curved legs and a curved back rail, shown on old vases and copied by furniture makers around 1800.
+x Chair | Seat | Table | Desk | Bed :: That is just "chair" itself, or not a seat at all.

@@ -1,0 +1,292 @@
+# Name a TV series about police, detectives or solving crimes.
+
+Question id: `crime-tv-shows` · category: culture · source: `data/daily-more.json`
+
+Rules: Any television series centred on police, detectives, investigators, crime labs or courtroom cases, from any country.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (263 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Law & Order — Law & Order: SVU | Law & Order: Special Victims Unit | Law & Order: Criminal Intent
+- CSI — CSI: Crime Scene Investigation | CSI: Miami | CSI: NY | CSI: Cyber | CSI: Vegas
+- NCIS — NCIS: Los Angeles | NCIS: New Orleans | NCIS: Hawai'i | NCIS: Sydney
+- Brooklyn Nine-Nine — B99
+- Sherlock — BBC Sherlock
+- Criminal Minds
+- Midsomer Murders — Midsummer Murders
+- Blue Heelers — Blue Healers
+- Bones
+- Castle
+
+### Tier 2: common (140)
+
+- Line of Duty
+- Luther
+- The Bill
+- Underbelly — Underbelly: A Tale of Two Cities | Underbelly: The Golden Mile
+- Water Rats
+- Rush
+- City Homicide
+- Miss Fisher's Murder Mysteries — Miss Fisher | Ms Fisher's Modern Murder Mysteries
+- The Doctor Blake Mysteries — Dr Blake
+- Jack Irish
+- Janet King
+- Mystery Road — Mystery Road: Origin
+- Halifax f.p. — Halifax: Retribution
+- Stingers
+- Homicide 1964 — Homicide (Australian series)
+- Division 4
+- Matlock Police
+- Cop Shop
+- The Rookie
+- Columbo
+- Murder, She Wrote
+- Monk
+- Psych
+- The Mentalist
+- Lie to Me
+- Elementary
+- Blue Bloods
+- Dexter — Dexter: New Blood | Dexter: Original Sin
+- Cold Case
+- Without a Trace
+- Numb3rs — Numbers
+- The Closer
+- Major Crimes
+- Rizzoli & Isles
+- Hawaii Five-O — Hawaii Five-0
+- Magnum, P.I. — Magnum
+- Miami Vice
+- Starsky & Hutch
+- Kojak
+- The Rockford Files
+- CHiPs
+- T. J. Hooker
+- Hill Street Blues
+- Cagney & Lacey
+- NYPD Blue
+- Homicide: Life on the Street
+- The Wire
+- The Shield
+- Southland
+- Chicago P.D.
+- Dragnet
+- Perry Mason
+- Matlock
+- Ironside
+- McCloud
+- Quincy, M.E. — Quincy
+- Diagnosis: Murder
+- Walker, Texas Ranger
+- Moonlighting
+- Remington Steele
+- Death in Paradise
+- Vera
+- Shetland
+- Inspector Morse — Morse
+- Lewis — Inspector Lewis
+- Endeavour
+- A Touch of Frost — Frost
+- Prime Suspect
+- Taggart
+- Rebus
+- Wycliffe
+- Inspector Lynley — The Inspector Lynley Mysteries
+- Dalziel and Pascoe
+- Silent Witness
+- Waking the Dead
+- New Tricks
+- Life on Mars — Ashes to Ashes
+- Broadchurch
+- Happy Valley
+- Unforgotten
+- Bodyguard
+- Hercule Poirot — Agatha Christie's Poirot | Poirot
+- Miss Marple — Agatha Christie's Marple | Marple
+- Father Brown
+- Grantchester
+- Foyle's War
+- Heartbeat
+- The Sweeney
+- Dixon of Dock Green
+- Z-Cars
+- Juliet Bravo
+- Bergerac
+- Cracker
+- Ripper Street
+- Whitechapel
+- Wallander
+- The Killing — Forbrydelsen
+- The Bridge — Bron/Broen | Bron
+- Derrick
+- Inspector Montalbano — Montalbano
+- Maigret
+- Murdoch Mysteries — Murdoch
+- Due South
+- Republic of Doyle
+- Rookie Blue
+- Flashpoint
+- The Brokenwood Mysteries — Brokenwood
+- Scooby-Doo, Where Are You! — Scooby-Doo
+- Inspector Gadget
+- Sherlock Holmes 1984 — The Adventures of Sherlock Holmes | Granada Sherlock Holmes
+- Only Murders in the Building
+- True Detective
+- Mare of Easttown
+- Mindhunter
+- Narcos
+- The Night Of
+- The Killing US
+- Bosch — Bosch: Legacy
+- Reacher
+- Justified
+- Longmire
+- Veronica Mars
+- White Collar
+- Leverage
+- Person of Interest
+- The Blacklist
+- FBI — FBI: Most Wanted | FBI: International
+- Chicago Justice
+- The Good Wife
+- Boston Legal
+- The Practice
+- L.A. Law
+- Judge Judy
+- Crimewatch
+- America's Most Wanted
+- Cops
+- Border Security — Border Security: Australia's Front Line
+- Highway Patrol
+- RBT
+- The Force: Behind the Line — The Force
+
+### Tier 3: known to fans (112)
+
+- The Untouchables
+- 77 Sunset Strip
+- The Streets of San Francisco
+- Police Woman
+- Police Squad!
+- Hunter
+- Cannon
+- Barnaby Jones
+- Banacek
+- Baretta
+- The FBI 1965
+- Mannix
+- Spenser: For Hire
+- Simon & Simon
+- Hardcastle and McCormick
+- Riptide
+- Hart to Hart
+- 21 Jump Street
+- Wiseguy
+- Crime Story
+- In the Heat of the Night
+- The Commish
+- Silk Stalkings
+- Nash Bridges
+- Profiler
+- Millennium
+- Crossing Jordan
+- Medium
+- Life
+- Raines
+- The Chicago Code
+- Detroit 1-8-7
+- Lucifer
+- Grimm
+- The Good Cop
+- Murder in the First
+- American Crime Story — The People v. O. J. Simpson
+- Fargo
+- Sharp Objects
+- The Undoing
+- Poker Face
+- High Potential
+- Tracker
+- Will Trent
+- The Lincoln Lawyer
+- Elsbeth
+- Deadloch
+- Harrow
+- Black Snow
+- Troppo
+- Savage River
+- The Twelve
+- Scrublands
+- Hyde & Seek
+- Wildside
+- Phoenix
+- Murder Call
+- Young Lions
+- White Collar Blue
+- East West 101
+- The Code
+- Crownies
+- Rake
+- Hamish Macbeth
+- Shoestring
+- Van der Valk
+- The Professionals
+- Pie in the Sky
+- Rosemary & Thyme
+- Agatha Raisin
+- McDonald & Dodds
+- Beyond Paradise
+- Ridley
+- DCI Banks
+- Scott & Bailey
+- The Responder
+- Blue Lights
+- Strike — C.B. Strike | Cormoran Strike
+- Inspector George Gently — George Gently
+- The Inspector Alleyn Mysteries — Inspector Alleyn
+- Cadfael
+- Sister Boniface Mysteries — Sister Boniface
+- The Mallorca Files
+- Shakespeare & Hathaway
+- Hinterland — Y Gwyll
+- Keeping Faith
+- Sherwood
+- Grace
+- Annika
+- Karen Pirie
+- Bancroft
+- Marcella
+- The Fall
+- Collateral
+- Top of the Lake
+- Inspector Rex — Kommissar Rex
+- Spiral — Engrenages
+- Trapped — Ófærð
+- Beck
+- Bordertown — Sorjonen
+- Babylon Berlin
+- Tatort
+- Detective Conan — Case Closed
+- Breaking Bad
+- The Sopranos
+- Peaky Blinders
+- Money Heist — La Casa de Papel
+- Ozark
+- Prison Break
+- Lupin
+- Better Call Saul
+- Suits
+
+### Tier 6: rare jackpots (1)
+
+- Sherlock Hound
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Grey's Anatomy | ER | House | Scrubs — "A hospital drama. Plenty of mysteries, but nobody is solving a crime."

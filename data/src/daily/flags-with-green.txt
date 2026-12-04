@@ -1,0 +1,105 @@
+id: flags-with-green
+text: Name a country whose national flag has green on it.
+category: geography
+flavor: A flag still flutters on the mast of the wreck, its colours faded by the salt. One colour never fades.
+rules: Any country whose official national flag includes some green, even a small green part in a badge or coat of arms.
+---
+1 Brazil | Brasil | Brazill
+1 Italy | Itally | Italia
+1 Ireland | Republic of Ireland | Eire | Éire | Irland
+1 Mexico | Mexiko | Méjico
+1 India | Indya
+1 Nigeria | Nigera
+1 South Africa | RSA | Sth Africa
+1 Jamaica | Jamacia | Jamiaca
+1 Saudi Arabia | Saudi | KSA
+1 Pakistan | Pakistaan | Pakisthan
+2 Bangladesh | Bangledesh | Bangaldesh
+2 Portugal | Portugul
+2 Kenya | Kenia
+2 Hungary | Hungry | Hungery
+2 Bulgaria | Bulgeria
+2 Lithuania | Lithuana | Lithunia
+2 Belarus | Byelorussia | White Russia
+2 Iran | Persia | Iraan
+2 Libya | Lybia | Libia
+2 Algeria | Algiers
+2 Morocco | Marocco | Morroco
+2 Ethiopia | Ethopia | Ethiopa | Abyssinia
+2 Ghana | Gana
+2 Cameroon | Cameroun
+2 Senegal
+2 Mali
+2 Zambia
+2 Zimbabwe
+2 Tanzania | Tansania | Tanzaina
+2 Mozambique | Mozambik
+2 Ivory Coast | Côte d'Ivoire | Cote d'Ivoire
+2 Sierra Leone | Siera Leone
+2 United Arab Emirates | UAE | The Emirates | Emirates
+2 Kuwait
+2 Jordan
+2 Lebanon | Lebanan
+2 Palestine | State of Palestine
+2 Sri Lanka | Srilanka | Ceylon
+2 Maldives | The Maldives
+2 Wales | Cymru
+2 Bolivia
+2 Guyana
+2 Suriname | Surinam
+3 Iraq
+3 Syria
+3 Oman
+3 Uzbekistan
+3 Turkmenistan
+3 Tajikistan
+3 Azerbaijan | Azerbajan
+3 Myanmar | Burma
+3 Sudan
+3 South Sudan
+3 Eritrea
+3 Djibouti
+4~ Somaliland :: Not widely recognised as a country, but its flag is green, white and red. Lenient.
+3 Rwanda | Ruanda
+3 Burundi
+3 Madagascar | Madagasgar
+3 Malawi
+3 Namibia
+3 Lesotho
+3 Gabon
+3 Republic of the Congo | Congo | Congo-Brazzaville
+3 Central African Republic | CAR
+3 Equatorial Guinea
+3 Guinea
+3 Guinea-Bissau | Guinea Bissau
+3 Burkina Faso
+3 Benin
+3 Togo
+3 Niger
+3 Mauritania
+3 Mauritius
+3 Seychelles | The Seychelles
+3 Comoros | The Comoros
+3 São Tomé and Príncipe | Sao Tome and Principe | Sao Tome
+3 The Gambia | Gambia
+3 Dominica
+3 Grenada
+3 Saint Vincent and the Grenadines | St Vincent | St Vincent and the Grenadines
+3 Saint Kitts and Nevis | St Kitts and Nevis | St Kitts
+3 Belize
+3 Solomon Islands | Solomons
+3 Vanuatu
+4 Guatemala
+4 El Salvador
+4 Nicaragua
+4 Costa Rica
+4 Dominican Republic
+4 Haiti
+4 Paraguay
+4 Ecuador
+5 Fiji
+6 Afghanistan :: Its old republic flag of black, red and green is still used by many Afghans abroad, though the country's rulers now fly a white flag.
+x Australia | New Zealand :: No green on the national flag, though our sporting colours are green and gold!
+x Germany | Belgium | France | Spain | Japan | China | USA | United States | Canada | UK | United Kingdom :: No green on that one. Have another look.
+x Uganda | Egypt | Yemen | Tunisia | Somalia | Turkey :: Red, white, black or yellow, but no green.
+x Green | Green flag :: Which country? The deep wants a name.

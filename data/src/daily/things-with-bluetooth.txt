@@ -1,0 +1,85 @@
+id: things-with-bluetooth
+text: Name a device that can connect by Bluetooth.
+category: science
+flavor: Searching for devices... One found nearby. It has no name, and it is somewhere under the boat.
+rules: Any gadget or machine that commonly pairs with other devices using Bluetooth.
+---
+1 Phone | Mobile phone | Mobile | Smartphone | Cell phone | iPhone | Android | Samsung | Fone
+1 Headphones | Earphones | Wireless headphones | Headset | Headphone | Head phones
+1 Earbuds | AirPods | Air Pods | Ear buds | Wireless earbuds | Galaxy Buds | Pods
+1 Speaker | Bluetooth speaker | Speakers | Portable speaker | Wireless speaker | JBL | Boombox
+1 Laptop | Computer | Notebook | MacBook | PC | Desktop
+1 Smartwatch | Smart watch | Apple Watch | Watch | Galaxy Watch
+1 Car | Car stereo | Car radio | Car audio | Car speakers | Hands-free car kit | Car kit
+1 Tablet | iPad | Ipad | Galaxy Tab
+1 Keyboard | Wireless keyboard | Keyboards
+1 Mouse | Wireless mouse | Computer mouse | Trackpad | Magic Mouse
+2 Game controller | Controller | PS5 controller | PlayStation controller | Xbox controller | Joy-Con | Joycon | Gamepad | DualSense
+2 Fitness tracker | Fitbit | Activity tracker | Step counter | Garmin | Whoop
+2 Smart TV | TV | Television | Telly
+2 Printer | Wireless printer | Label printer
+2 Hearing aid | Hearing aids | Cochlear implant
+2 Smart lock | Smart door lock | Keyless lock
+2 Item tracker | AirTag | Air Tag | Tile | Tracker | Key finder | SmartTag
+2 Game console | Nintendo Switch | Switch | PlayStation | PS5 | Xbox | Console
+2 Soundbar | Sound bar | Home theatre | Home theater
+2 Smart speaker | Echo | Amazon Echo | Alexa | Google Home | Google Nest | HomePod
+2 Electric toothbrush | Smart toothbrush | Toothbrush
+2 Bathroom scales | Smart scales | Scales | Weighing scales
+2 Selfie stick | Camera remote | Remote shutter
+2 Camera | Digital camera | GoPro | Action camera | Go Pro
+2 Drone | Drones
+2 Motorbike helmet | Helmet intercom | Bike intercom | Helmet
+2 Heart rate monitor | Chest strap | Heart monitor
+2 Blood glucose monitor | Glucose monitor | CGM | Insulin pump
+2 Smart light | Smart bulb | Smart light bulb | Philips Hue | Smart lights | LED strip
+2 Projector | Mini projector
+2 Bike computer | Bike light | E-bike | Electric scooter | E-scooter
+2 Stylus | Apple Pencil | S Pen | Smart pen
+2 VR headset | Virtual reality headset | Meta Quest | Oculus | Oculus Quest | Quest
+3 Turntable | Record player | Hi-fi | Stereo | Amplifier | Receiver
+3 Radio | Clock radio | Digital radio | DAB radio
+3 Smart glasses | Ray-Ban Meta | Smart sunglasses
+3 Kindle | E-reader | Ereader | eReader
+3 Barcode scanner | Scanner | Handheld scanner
+3 Card reader | EFTPOS machine | Eftpos | Payment terminal | Square reader
+3 Smart ring | Oura ring
+3 Smart thermostat | Thermostat | Air conditioner | Aircon | Heat pump
+3 Robot vacuum | Robot vacuum cleaner | Roomba | Robovac
+3 Smart fridge | Fridge | Washing machine | Dishwasher | Oven | Coffee machine
+3 Smart plug | Power point | Smart switch
+3 Doorbell | Video doorbell | Ring doorbell | Security camera
+3 Baby monitor | Smart baby monitor
+3 Dash cam | Dashcam | Reversing camera
+3 Garage door opener | Gate opener | Gate remote
+3 Electric skateboard | Hoverboard | Electric unicycle
+3 Treadmill | Exercise bike | Peloton | Rowing machine | Smart trainer | Zwift trainer
+3 Golf rangefinder | Rangefinder | Golf watch
+3 Pet tracker | Dog collar | Smart collar | Pet door | Cat flap | Smart pet feeder
+3 Toy robot | Robot toy | Sphero | LEGO robot | Lego Mindstorms | Robot
+3 Musical keyboard | Digital piano | MIDI keyboard | Electric piano
+3 Guitar amp | Smart guitar | Guitar pedal | Page turner
+3 Microphone | Wireless microphone | Karaoke microphone | Mic
+3 Translator | Pocket translator | Translation earbuds
+3 Breath tester | Breathalyser | Breathalyzer
+3 Thermometer | Smart thermometer | Meat thermometer | BBQ thermometer
+3 Kitchen scales | Smart kitchen scales
+3 Fishing sonar | Fish finder | Deeper sonar
+3 Sprinkler | Smart sprinkler | Irrigation controller | Tap timer
+3 Smart pillow | Sleep tracker | Sleep mask
+3 Shower head | Smart shower | Shower speaker
+3 Hearing protection | Ear muffs | Earmuffs
+3 Massage gun | Theragun
+3 Tyre pressure sensor | TPMS
+3 Medical alert | Personal alarm | Alert pendant
+3 Raspberry Pi | Arduino | Micro:bit | Microbit
+4 Bluetooth beacon | Beacon | iBeacon
+4 Smart bike lock | Smart padlock
+4 Smart mug | Ember mug | Smart bottle | Smart water bottle
+4 Smart toothbrush for kids | Smart hairbrush
+4 Smart inhaler
+4 Ski helmet | Smart ski goggles
+6 Pacemaker | Heart pacemaker :: Some modern pacemakers use Bluetooth Low Energy to send heart readings to an app on the patient's phone.
+x Bluetooth | Wireless | Wi-Fi | Wifi | Internet | Signal :: Which device? The deep wants a gadget.
+x Fax machine | VCR | Video recorder :: Too old for Bluetooth. Which modern device?
+x Harald Bluetooth :: The Danish king the name comes from, not a device. Which gadget?

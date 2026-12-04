@@ -1,0 +1,296 @@
+# Name a book by an Australian author.
+
+Question id: `australian-books` · category: culture · source: `data/daily-more.json`
+
+Rules: Any book, picture book, novel, poem collection or non-fiction title written by an Australian or Australia-based author.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (266 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (13)
+
+- Possum Magic — Possom Magic | Possum Majic
+- Where Is the Green Sheep — Wheres the Green Sheep | The Green Sheep
+- Diary of a Wombat — Dairy of a Wombat
+- The Magic Pudding
+- Snugglepot and Cuddlepie — Snugglepot | Cuddlepie | Gumnut Babies
+- Blinky Bill — The Complete Adventures of Blinky Bill
+- The Book Thief
+- Tomorrow, When the War Began — Tomorrow series
+- Looking for Alibrandi — Looking for Alabrandi
+- Storm Boy
+- Wombat Stew
+- Animalia
+- Edward the Emu — Edwina the Emu
+
+### Tier 2: common (173)
+
+- The 13-Storey Treehouse — The 26-Storey Treehouse | The 39-Storey Treehouse | The 52-Storey Treehouse | The 65-Storey Treehouse | The 78-Storey Treehouse | The 91-Storey Treehouse | The 104-Storey Treehouse | The Treehouse books | Treehouse series
+- The Bad Guys
+- Pig the Pug — Pig the Pug books
+- Thelma the Unicorn
+- Grug
+- Koala Lou
+- Hattie and the Fox
+- Wilfrid Gordon McDonald Partridge — Wilfred Gordon McDonald Partridge
+- Ten Little Fingers and Ten Little Toes
+- Time for Bed
+- Whoever You Are
+- Tough Boris
+- Night Noises
+- Feathers and Fools
+- Magic Beach
+- Are We There Yet — Are We There Yet? A Journey Around Australia
+- Noni the Pony
+- Imagine
+- The Very Cranky Bear
+- Mr McGee
+- Who Sank the Boat — Who Sank the Boat? book
+- Bertie and the Bear
+- Mr Archimedes' Bath
+- The Bunyip of Berkeley's Creek
+- John Brown, Rose and the Midnight Cat
+- There's a Hippopotamus on Our Roof Eating Cake
+- Where the Forest Meets the Sea
+- Window
+- Belonging
+- The Arrival
+- The Lost Thing
+- The Red Tree
+- Tales from Outer Suburbia
+- Rules of Summer
+- The Rabbits
+- The Waterhole
+- The Eleventh Hour
+- Fox
+- The Very Best of Friends
+- Way Home
+- Seven Little Australians
+- Dot and the Kangaroo
+- The Muddle-Headed Wombat
+- Ginger Meggs
+- Playing Beatie Bow
+- The Harp in the South
+- Poor Man's Orange
+- Hating Alison Ashley
+- Penny Pollard's Diary — Penny Pollard
+- Came Back to Show You I Could Fly
+- So Much to Tell You
+- Letters from the Inside
+- Two Weeks with the Queen
+- Once
+- Boy Overboard
+- Girl Underground
+- Misery Guts
+- Bumface
+- Toad Rage
+- Wicked!
+- Deadly!
+- Unreal!
+- Uncanny!
+- Unbelievable!
+- Unbearable!
+- Quirky Tails
+- The Paw Thing
+- Spooner or Later
+- Just Annoying! — Just Stupid! | Just Crazy! | Just Disgusting! | Just Macbeth! | Just Tricking! | The Just series
+- The Day My Butt Went Psycho!
+- Zombie Bums from Uranus
+- What Bumosaur Is That?
+- Weirdo
+- Ninja Kid
+- Wolf Girl
+- The Happiest Refugee
+- Specky Magee
+- Lockie Leonard, Human Torpedo — Lockie Leonard
+- Blueback
+- I Am Jack
+- The Silver Donkey
+- Nim's Island
+- Deltora Quest
+- Rowan of Rin
+- Fairy Realm
+- Teen Power Inc.
+- Ranger's Apprentice
+- Obernewtyn — The Obernewtyn Chronicles
+- Tashi
+- Zac Power
+- Billie B. Brown
+- Hey Jack!
+- Go Girl!
+- EJ12 Girl Hero — EJ12
+- Farmer Schulz's Ducks
+- Sun on the Stubble
+- Blue Fin
+- Fire in the Stone
+- February Dragon
+- Cloudstreet
+- Dirt Music
+- Breath
+- The Riders
+- Shallows
+- The Shepherd's Hut
+- Jasper Jones
+- Honeybee
+- The Slap
+- Barracuda
+- The Thorn Birds
+- Tim
+- The First Man in Rome
+- The Power of One
+- Jessica
+- Tandia
+- The Potato Factory
+- The Persimmon Tree
+- Oscar and Lucinda
+- True History of the Kelly Gang
+- Illywhacker
+- Jack Maggs
+- Bliss
+- The Narrow Road to the Deep North
+- Gould's Book of Fish
+- The Secret River
+- The Lieutenant
+- Sarah Thornhill
+- Boy Swallows Universe
+- All Our Shimmering Skies
+- The Dry
+- Force of Nature
+- The Lost Man
+- The Survivors
+- Big Little Lies
+- The Husband's Secret
+- Nine Perfect Strangers
+- What Alice Forgot
+- Truly Madly Guilty
+- Apples Never Fall
+- The Rosie Project — The Rosie Effect | The Rosie Result
+- Shantaram
+- Mao's Last Dancer
+- The Barefoot Investor
+- The Light Between Oceans
+- Burial Rites
+- The Lost Flowers of Alice Hart
+- A Fortunate Life
+- My Place
+- Follow the Rabbit-Proof Fence — Rabbit-Proof Fence
+- Dark Emu
+- Picnic at Hanging Rock
+- My Brilliant Career
+- The Getting of Wisdom
+- My Brother Jack
+- They're a Weird Mob
+- On the Beach
+- A Town Like Alice
+- Wake in Fright
+- The Shiralee
+- Robbery Under Arms
+- For the Term of His Natural Life
+- We of the Never Never
+- The Man from Snowy River
+- Clancy of the Overflow
+- Mulga Bill's Bicycle
+- My Country — I Love a Sunburnt Country
+- The Drover's Wife
+- Kokoda
+- Tobruk
+- The Lucky Country
+- The Fatal Shore
+- Schindler's Ark — Schindler's List book
+- The Chant of Jimmie Blacksmith
+
+### Tier 3: known to fans (79)
+
+- Voss
+- The Tree of Man
+- The Eye of the Storm
+- Riders in the Chariot
+- The Vivisector
+- The Fortunes of Richard Mahony
+- The Man Who Loved Children
+- For Love Alone
+- Come In Spinner
+- Capricornia
+- Power Without Glory
+- Careful, He Might Hear You
+- Johnno
+- Remembering Babylon
+- An Imaginary Life
+- Fly Away Peter
+- Lilian's Story
+- The Idea of Perfection
+- Monkey Grip
+- The Spare Room
+- Cosmo Cosmolino
+- Joe Cinque's Consolation
+- This House of Grief
+- Praise
+- The White Earth
+- Eucalyptus
+- Carpentaria
+- The Swan Book
+- Benang
+- That Deadman Dance
+- Too Much Lip
+- Mullumbimby
+- The Yield
+- Talking to My Country
+- Welcome to Country
+- The Natural Way of Things
+- The Weekend
+- The Good People
+- Death of a River Guide
+- The Sound of One Hand Clapping
+- Wanting
+- First Person
+- Question 7
+- Parrot and Olivier in America
+- His Illegal Self
+- The Tax Inspector
+- Theft: A Love Story
+- That Eye, the Sky
+- Eyrie
+- Juice
+- An Open Swimmer
+- Loaded
+- Dead Europe
+- The Messenger — I Am the Messenger
+- Bridge of Clay
+- The Underdog
+- Fighting Ruben Wolfe
+- Getting the Girl — When Dogs Cry
+- Rhubarb
+- Lola in the Mirror
+- Exiles
+- Here One Moment
+- The Ladies of Missalonghi
+- Four Fires
+- Matthew Flinders' Cat
+- Brother Fish
+- Whitethorn
+- The Midnight Zoo
+- Thursday's Child
+- Of a Boy
+- The Witches of Eileanan
+- Finders Keepers
+- Thing
+- The Ellie Chronicles
+- Mirror
+- The Story of Rosy Dock
+- Let the Celebrations Begin!
+- Ned Kelly
+- The Sentimental Bloke — The Songs of a Sentimental Bloke
+
+### Tier 6: rare jackpots (1)
+
+- Bottersnikes and Gumbles — Bottersnikes
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Hairy Maclary from Donaldson's Dairy | Hairy Maclary | The Luminaries — "By a New Zealand author. Just across the ditch, but not Australian."
+- The Very Hungry Caterpillar | The Gruffalo | Where's Wally | Harry Potter | The Cat in the Hat — "A much-loved book, but its author is not Australian."

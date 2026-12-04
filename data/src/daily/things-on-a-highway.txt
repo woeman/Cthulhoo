@@ -1,0 +1,73 @@
+id: things-on-a-highway
+text: Name something you might see on or beside a highway or motorway.
+category: misc
+flavor: The coast road runs straight into the sea and keeps going. Mind the lanes; nothing down here indicates.
+rules: Anything commonly seen on, over or beside a major road, from road markings and signs to vehicles and stops.
+---
+1 Cars | Car | Traffic | Vehicles | Utes | Caravans | Caravan
+1 Trucks | Truck | Semi-trailers | Semis | Lorries | Road trains | Road train | B-doubles | Big rigs
+1 Lanes | Lane | Lane markings | Line markings | White lines | Lines | Painted lines | Dividing lines | Broken lines | Unbroken lines
+1 Road signs | Signs | Sign | Street signs | Green signs | Direction signs | Exit signs | Distance signs
+1 Speed signs | Speed limit signs | Speed limit | Speed sign | 110 sign | 100 sign | Speed zone
+1 Petrol station | Servo | Service station | Gas station | Petrol stations | Servos | Fuel stop
+1 Bridges | Bridge | Overpass | Overpasses | Flyover | Overbridge | Underpass | Viaduct
+1 Roadworks | Road works | Construction | Witches hats | Witches' hats | Traffic cones | Cones | Lollipop men | Traffic controllers | Stop slow sign
+1 Speed cameras | Speed camera | Fixed speed camera | Point-to-point cameras | Average speed cameras | Radar
+1 Police | Police cars | Highway patrol | Cops | Police car | Speed trap | Random breath testing | RBT | Booze bus
+2 Toll booths | Tolls | Toll gantry | Toll gates | Toll road | E-tag | Etag | Toll plaza | Toll point | Tollway
+2 Rest stop | Rest area | Rest areas | Rest stops | Stop revive survive | Driver reviver | Driver Reviver | Truck stop | Lay-by | Layby
+2 Guard rails | Guardrail | Crash barriers | Barriers | Wire rope barriers | Armco | Concrete barriers | Jersey barriers
+2 On-ramp | Off-ramp | On ramp | Off ramp | Exit | Exits | Slip road | Slip lane | Entry ramp | Exit ramp
+2 Median strip | Median | Central reservation | Median barrier | Nature strip | Grass verge | Verge
+2 Shoulder | Hard shoulder | Emergency lane | Breakdown lane | Road shoulder | Edge line
+2 Kangaroos | Kangaroo | Roos | Wildlife | Wombats | Cows | Cattle | Sheep | Emus | Birds | Eagles | Crows
+2 Billboards | Billboard | Advertisements | Ads | Big signs
+2 Motorbikes | Motorcycles | Motorbike | Bikes | Cyclists | Bicycles
+2 Buses | Bus | Coaches | Coach | Greyhound bus
+2 Fast food | McDonald's | Maccas | Hungry Jack's | KFC | Drive-through | Drive thru | Roadhouse | Roadside cafe | Diner
+2 Breakdowns | Broken-down car | Broken down car | Tow truck | Tow trucks | NRMA | RACV | RACQ | Roadside assistance
+2 Crash | Accident | Car crash | Car accident | Collision | Pile-up | Prang
+2 Traffic jam | Traffic jams | Congestion | Gridlock | Bumper to bumper | Peak hour | Rush hour
+2 Overhead signs | Gantries | Gantry | Variable message signs | Electronic signs | Digital signs | Message boards
+2 Street lights | Streetlights | Lights | Light poles | Lamp posts | Lamp poles
+2 Cat's eyes | Cats eyes | Reflectors | Road reflectors | Raised pavement markers | Guide posts | Guideposts | White posts
+2 Rumble strips | Rumble strip | Audio tactile line | Wake-up line | Vibraline
+2 Roundabout | Roundabouts | Intersection | Intersections | Traffic lights | Interchange | Cloverleaf | Junction
+2 Tunnels | Tunnel | Motorway tunnel
+2 Fences | Fence | Noise walls | Noise barriers | Sound walls | Wildlife fences | Animal fences
+2 Emergency phones | Emergency phone | SOS phone | Help phone | Roadside phone
+2 Road trains warning | Wide load | Oversize load | Pilot vehicle | Escort vehicle | Long vehicle sign
+2 Potholes | Pothole | Cracks | Bumps | Gravel | Loose gravel | Loose stones
+2 Hitchhikers | Hitchhiker | Pedestrians
+2 Litter | Rubbish | Tyre bits | Retreads | Shredded tyres | Hubcaps | Lost hubcap
+2 Animal warning signs | Kangaroo sign | Wildlife crossing sign | Cow sign | Koala sign | Wombat sign
+2 Fatigue signs | Take a break signs | Microsleep signs | Rest area ahead signs
+2 Ambulance | Ambulances | Fire trucks | Fire engines | Emergency vehicles | SES
+2 Trees | Gum trees | Bush | Paddocks | Farms | Fields | Hills | Mountains | Scenery
+2 Towns | Town | Town sign | Welcome signs | Country towns | Bypass
+2 Railway crossing | Level crossing | Train tracks | Railway | Trains | Boom gates
+2 Fruit stalls | Roadside stall | Honesty box | Farm gate stall | Produce stall | Cherry stall | Mango stall
+2 Big things | Big Banana | Big Merino | Big Prawn | Big Pineapple | Big Lobster | Big Ram
+2 Overtaking lane | Overtaking lanes | Passing lane | Climbing lane | Truck lane | Keep left unless overtaking
+2 Transit lane | T2 lane | T3 lane | Bus lane | Carpool lane | HOV lane | Bus only lane
+3 Weigh station | Weighbridge | Heavy vehicle checking station | Truck inspection station
+3 Runaway truck ramp | Arrester bed | Safety ramp | Escape ramp
+3 Kilometre posts | Km posts | Distance markers | Mile markers | Road markers
+3 Floodway | Flood signs | Flood markers | Flood depth markers | Causeway | Dip | Dips
+3 Cattle grid | Cattle grids | Stock crossing | Grid
+3 Variable speed limit | Ramp meters | Ramp signals | Motorway lights | Incident response vehicle
+3 Speed humps | Chicane | Chicanes | Slow points
+3 Truckies | Truck drivers | CB radios | Truckie
+3 Dust | Smoke | Bushfire | Fog | Mist | Rain | Sun glare | Heat haze | Mirage
+3 Wind turbines | Wind farms | Power lines | Powerlines | Transmission towers | Pylons | Silos | Grain silos
+3 Picnic tables | BBQs | Public toilets | Toilets | Dump point | Water tap
+3 Hazard markers | Chevron signs | Chevrons | Curve signs | Corner signs | Winding road sign
+3 Give way sign | Stop sign | Merge sign | Merge lane | Zip merge | Lane ends sign
+3 Highway number | Route number | Shield | M1 sign | A1 sign | Alphanumeric route
+3 Breakdown bay | Emergency stopping bay | Stopping bay | Pull-over bay
+3 Deer | Camels | Horses | Goats | Pigs | Feral pigs | Foxes | Dingoes
+3 Car carriers | Livestock trucks | Cattle trucks | Fuel tankers | Tankers | Logging trucks
+3 Speed check zone | Speed check markings | Painted speed check marks
+3 Flashing lights | Hazard lights | Warning lights | Variable signs | Arrow boards
+6 Botts' dots | Botts dots :: Round raised lane-marker bumps used on Californian roads, named after Caltrans engineer Elbert Botts, who worked on them in the 1950s.
+x Footpath | Bike path | Playground | Bus shelter seat | Letterbox :: That's more of a suburban street thing than a highway.

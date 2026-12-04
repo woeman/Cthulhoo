@@ -1,0 +1,74 @@
+id: things-on-a-roof
+text: Name something you might find on a roof.
+category: misc
+flavor: Below the waves the old roofs still stand, slick and black. What has crawled up there to rest?
+rules: Anything that is often part of a roof, fixed to it, or found sitting or living on top of a building.
+---
+1 Tiles | Roof tiles | Tile | Terracotta tiles | Clay tiles | Concrete tiles | Tyles
+1 Chimney | Chimneys | Chimmney | Chimny | Chimeny
+1 Solar panels | Solar panel | Solar | Solar cells | Solar system | Solar pannels | Solar hot water
+1 Gutters | Gutter | Guttering | Roof gutters | Gutter guard | Guters
+1 Antenna | TV antenna | Aerial | TV aerial | Antena | Ariel
+1 Birds | Bird | Pigeons | Pigeon | Seagulls | Gulls | Crows | Magpies | Cockatoos | Ibis | Birds nest | Bird's nest | Nests | Nest
+1 Leaves | Leaf | Dead leaves | Gum leaves | Sticks | Branches | Twigs
+1 Satellite dish | Dish | Satellite | Foxtel dish | Sattelite dish
+1 Ball | Balls | Tennis ball | Footballs | Frisbee | Frisbees | Lost ball
+1 Possums | Possum | Possom
+2 Corrugated iron | Tin | Tin roof | Iron sheeting | Metal roof | Colorbond | Roofing iron | Corrugated
+2 Shingles | Shingle | Slate | Slates | Slate tiles | Wooden shingles
+2 Thatch | Thatched roof | Straw | Reeds
+2 Snow | Ice | Icicles | Frost
+2 Moss | Lichen | Mould | Mold | Algae | Weeds | Grass
+2 Skylight | Skylights | Roof window | Roof windows | Sky light | Velux | Solar tube | Skytube
+2 Weather vane | Weathervane | Wind vane | Weathercock | Weather cock | Rooster
+2 Downpipe | Downpipes | Drainpipe | Down pipe | Drain pipe | Spout | Gutters downpipe
+2 Whirlybird | Whirlybirds | Roof vent | Roof ventilator | Ventilator | Vents | Vent | Turbine vent
+2 Air conditioner | Air conditioning unit | Aircon unit | AC unit | Air con | Condenser | Evaporative cooler | Swamp cooler
+2 Water tank | Hot water tank | Water tower | Header tank | Water heater
+2 Lightning rod | Lightning conductor | Lighting rod
+2 Ridge capping | Ridge | Ridge cap | Ridge tiles | Ridgeline | Peak | Apex
+2 Flashing | Flashings | Lead flashing | Valley | Valleys | Eaves | Fascia | Soffit | Barge board | Bargeboard
+2 Roofer | Roofers | Builder | Tradie | Plumber | Electrician | Solar installer | Antenna man
+2 Ladder | Ladders | Harness | Safety rail | Scaffolding | Scaffold
+2 Santa | Santa Claus | Father Christmas | Reindeer | Sleigh | Christmas lights | Fairy lights | Decorations | Christmas decorations
+2 Cat | Cats | Possum family | Rats | Rat | Mice | Bats | Flying fox | Squirrels
+2 Spiders | Spider | Spider webs | Cobwebs | Webs | Insects | Wasps | Wasp nest | Bees | Beehive | Ants
+2 Rooftop garden | Roof garden | Green roof | Plants | Pot plants | Garden | Vegetable garden | Beehives
+2 Rooftop bar | Rooftop pool | Pool | Swimming pool | Deck | Terrace | Barbecue | Tables and chairs | Umbrellas
+2 Helipad | Helicopter pad | Helicopter | Heliport
+2 Flag | Flagpole | Flag pole | Banner
+2 Sign | Signs | Billboard | Advertising sign | Neon sign | Logo | Company name
+2 Clock | Clock tower | Bell tower | Bell | Bells | Spire | Steeple | Dome | Turret | Weather station
+2 Phone tower | Mobile phone tower | Cell tower | Phone mast | Mast | Transmitter | Radio mast
+2 Rain | Puddles | Water | Rainwater | Hail | Hailstones
+2 Gargoyles | Gargoyle | Statues | Statue | Finials | Finial | Ornaments
+2 Dormer | Dormer window | Dormer windows | Attic window | Loft window
+2 Toys | Kite | Kites | Shuttlecock | Badminton birdie | Paper plane | Drone | Model plane
+2 Rubbish | Litter | Plastic bags | Chip packets | Bottles | Cans
+2 Shoes | Shoe | Joggers | Sneakers | Thong | Hat | Hats | Clothes
+2 Sun | Sunlight | Shade | Shadow | Sunshine
+2 Nails | Screws | Roofing screws | Roofing nails | Bolts | Rivets | Clips
+2 Insulation | Sarking | Roof membrane | Waterproofing | Tar | Bitumen | Felt | Roofing felt | Sealant | Silicone
+2 Fire escape | Roof hatch | Roof access | Access hatch | Trapdoor | Stairs
+3 Pergola | Awning | Verandah roof | Veranda | Carport | Patio roof
+3 Battens | Rafters | Trusses | Purlins | Roof frame | Beams
+3 Cupola | Lantern | Belvedere | Widow's walk | Lookout
+3 Pinnacle | Crenellations | Battlements | Parapet | Parapets | Ramparts
+3 Gutter guard mesh | Mesh | Wire mesh | Bird spikes | Spikes | Anti-pigeon spikes | Netting | Bird netting
+3 Security camera | CCTV | Floodlight | Floodlights | Sensor light | Spotlight
+3 Exhaust fan | Flue | Flues | Range hood flue | Heater flue | Stack | Smokestack | Smoke stack
+3 Snow guards | Snow fence | Snow stops
+3 Window cleaning cradle | Cradle | Gondola | Building maintenance unit | Abseilers | Window cleaners
+3 Wind turbine | Small wind turbine | Rooftop turbine | Anemometer
+3 Cooling tower | Cooling towers | Plant room | Lift motor room | Machine room
+3 Tennis court | Basketball court | Running track | Soccer pitch | Mini golf
+3 Observation deck | Viewing platform | Sky deck | Skywalk
+3 Cricket ball | Netball | Basketball | Soccer ball | Rugby ball
+3 Hailstone dents | Dents | Rust | Rusty iron | Cracked tiles | Broken tiles | Leaks | Holes
+3 Lizards | Geckos | Skinks | Snake | Snakes | Possum poo | Bird poo | Bird droppings
+3 Rooftop solar battery | Inverter | EV charger
+3 Chimney pot | Chimney pots | Chimney cowl | Cowl | Spark arrestor
+3 Sculpture | Mural | Rooftop art | Christmas star | Light display
+3 Stork nest | Storks | Storks nest
+6 Witch's hat turret | Witches hat :: A tall cone-shaped roof on a round corner tower, common on grand Victorian and Federation houses.
+x House | Building | Wall | Floor | Basement | Door | Front door :: That's not on the roof. Look up!

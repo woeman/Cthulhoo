@@ -1,0 +1,78 @@
+id: animals-with-two-legs
+text: Name an animal that walks on two legs.
+category: nature
+flavor: Something on the seabed stands up on two legs and looks at you. That is not how fish are meant to behave.
+rules: Any animal that has two legs or usually walks, runs or hops on two legs, including every kind of bird.
+---
+1 Chicken | Chickens | Chook | Chooks | Hen | Hens | Rooster | Cockerel | Chiken | Chikin | Chick | Chicks
+1 Kangaroo | Kangaroos | Roo | Roos | Kangaru | Red kangaroo | Grey kangaroo
+1 Penguin | Penguins | Pengiun | Pengwin | Emperor penguin | Little penguin | Fairy penguin
+1 Ostrich | Ostriches | Ostritch
+1 Emu | Emus | Emoo
+1 Human | Humans | People | Person | Humen | Human being | Human beings
+1 Duck | Ducks | Duckling | Ducklings
+1 Bird | Birds | Any bird | Burd
+1 Flamingo | Flamingos | Flamingoes | Flamingo bird
+1 Wallaby | Wallabies | Walaby | Wallabie
+2 Owl | Owls | Barn owl | Powerful owl
+2+ Parrot / Parrots | Cockatoo / Cockatoos | Galah / Galahs | Budgie / Budgies / Budgerigar | Lorikeet / Rainbow lorikeet
+2 Eagle | Eagles | Wedge-tailed eagle | Bald eagle
+2+ Pigeon / Pigeons / Pidgeon | Dove / Doves
+2 Seagull | Seagulls | Gull | Gulls
+2+ Crow / Crows | Raven / Ravens
+2 Magpie | Magpies | Maggie
+2 Kookaburra | Kookaburras | Kookaburah
+2+ Turkey / Turkeys | Brush turkey / Bush turkey
+2 Goose | Geese | Gander
+2 Swan | Swans | Black swan
+2 Peacock | Peacocks | Peahen | Peafowl
+2 Cassowary | Cassowaries | Casowary
+2 Kiwi | Kiwis | Kiwi bird
+2+ Robin / Robins | Sparrow / Sparrows | Finch / Finches | Wren / Wrens / Fairy-wren
+2+ Heron / Herons | Stork / Storks | Crane / Cranes | Egret / Egrets | Ibis / Bin chicken | Brolga
+2 Pelican | Pelicans
+2+ Hawk / Hawks | Falcon / Falcons | Kite | Kestrel
+2+ T rex / T-rex / Tyrannosaurus / Tyrannosaurus rex | Velociraptor / Velociraptors / Raptor / Raptors
+2 Gorilla | Gorillas | Gorrila
+2+ Chimpanzee / Chimp / Chimps | Bonobo / Bonobos
+2 Orangutan | Orangutang | Orangutans
+2 Gibbon | Gibbons
+2 Meerkat | Meerkats | Merkat
+2+ Kangaroo rat / Kangaroo rats | Jerboa / Jerboas | Hopping mouse / Spinifex hopping mouse
+2 Basilisk lizard | Basilisk | Jesus lizard
+2 Frill-necked lizard | Frilled lizard | Frillneck | Frilled-neck lizard
+2 Roadrunner | Road runner | Roadrunners
+2 Rhea | Rheas
+2+ Quail / Quails | Pheasant / Pheasants | Partridge
+2 Woodpecker | Woodpeckers
+2 Hummingbird | Hummingbirds
+2 Lyrebird | Lyrebirds | Lyre bird
+2 Quokka | Quokkas
+2+ Pademelon / Pademelons | Rat-kangaroo | Potoroo | Bettong
+2 Tree kangaroo | Tree kangaroos
+3 Secretary bird | Secretarybird
+3 Shoebill | Shoebill stork
+3 Bustard | Australian bustard | Plains turkey
+3 Jacana | Lotusbird | Lily trotter
+3+ Plover / Plovers | Masked lapwing / Lapwing
+3+ Sandpiper | Curlew | Stilt | Avocet
+3+ Moa / Moas | Elephant bird | Dodo / Dodos
+3+ Puffin / Puffins | Auk | Guillemot
+3+ Albatross / Albatrosses | Petrel | Shearwater
+3+ Cormorant / Shag | Darter
+3+ Kakapo / Kakapos | Kea
+3+ Takahe | Pukeko / Swamphen | Weka | Moorhen | Coot
+3+ Tawny frogmouth / Frogmouth | Nightjar
+3 Springhare | Spring hare | Springhaas
+3~ Octopus | Coconut octopus | Veined octopus :: Eight arms, no legs, but some octopuses really do tiptoe along the seabed on two arms. Close enough!
+3+ Allosaurus | Spinosaurus | Giganotosaurus | Carnotaurus | Dilophosaurus | Gallimimus | Oviraptor | Deinonychus | Troodon | Compsognathus | Utahraptor | Coelophysis | Archaeopteryx
+3+ Gallinule | Rail | Crake / Corncrake
+3+ Grebe | Loon
+3+ Toucan | Hornbill | Kingfisher | Bee-eater
+3+ Myna / Mynah | Starling | Blackbird | Thrush
+3+ Willie wagtail / Wagtail | Magpie-lark / Peewee
+3+ Collared lizard | Water dragon
+6 Sifaka | Sifakas | Dancing lemur :: A Madagascar lemur that crosses open ground by springing sideways on its back legs, arms waving, so it looks like it is dancing.
+x Snake | Fish | Worm | Snail | Slug | Jellyfish :: That animal has no legs at all!
+x Dog | Cat | Horse | Cow | Sheep | Pig | Lion | Elephant | Giraffe :: That animal walks on four legs, not two.
+x Spider | Ant | Beetle | Centipede | Crab :: That one has lots of legs, more than two!

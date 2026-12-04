@@ -1,0 +1,63 @@
+id: kinds-of-aircraft
+text: Name a kind of aircraft.
+category: misc
+flavor: Something circles above the waves at night, never landing. The deep is patient; it always comes down.
+rules: Any type of flying machine, named by its shape, power or job. Brands and model names do not count.
+---
+1 Plane | Aeroplane | Airplane | Aircraft | Planes | Aeroplain | Areoplane
+1 Jet | Jet plane | Jumbo jet | Jumbo | Airliner | Passenger jet | Passenger plane | Jetliner | Jets
+1 Helicopter | Chopper | Helo | Heli | Helicopters | Helecopter | Helicoptor
+1 Hot air balloon | Balloon | Hot-air balloon | Hot air baloon | Balloons
+1 Glider | Sailplane | Gliders | Hang glider | Hang-glider | Glyder
+1 Drone | Drones | Quadcopter | UAV | Unmanned aerial vehicle | Remote control plane
+1 Seaplane | Floatplane | Float plane | Flying boat | Sea plane | Amphibian | Amphibious plane
+1 Fighter jet | Fighter | Fighter plane | Jet fighter | Warplane | Military jet
+1 Airship | Blimp | Zeppelin | Dirigible | Blimps | Air ship
+1 Biplane | Bi-plane | Bi plane | Triplane | Tri-plane
+2 Private jet | Business jet | Bizjet | Corporate jet | Learjet
+2 Cargo plane | Freighter | Freight plane | Cargo aircraft | Transport plane | Air freighter
+2 Bomber | Bombers | Bomber plane | Stealth bomber
+2 Propeller plane | Prop plane | Turboprop | Turbo prop | Light aircraft | Light plane | Single engine plane | Twin engine plane
+2 Crop duster | Cropduster | Agricultural plane | Ag plane | Crop sprayer | Top dresser
+2 Water bomber | Air tanker | Firefighting plane | Firefighting helicopter | Helitanker
+2 Air ambulance | Flying doctor plane | Medical helicopter | Rescue helicopter | Medevac
+2 Paraglider | Paragliding wing | Paramotor | Powered paraglider | Parachute | Parasail
+2 Microlight | Ultralight | Ultra-light | Trike | Weight-shift trike | Micro light
+2 Gyrocopter | Autogyro | Gyroplane | Autogiro
+2 Spy plane | Reconnaissance plane | Surveillance plane | AWACS | Spotter plane
+2 Ski plane | Snow plane
+2 Supersonic jet | Supersonic airliner | Concorde | SST
+2 Tiltrotor | Tilt-rotor | Osprey | Tiltwing | Tilt-wing
+2 Air taxi | Flying taxi | eVTOL | Flying car | Air car
+2 Stunt plane | Aerobatic plane | Display plane | Racer | Air racer
+2 Trainer | Training aircraft | Training plane | Trainer jet
+2 Tanker plane | Refuelling tanker | Aerial refueller | Air-to-air tanker
+2 Gunship | Attack helicopter | Combat helicopter | Military helicopter
+2 Rocket plane | Spaceplane | Space plane | Space shuttle | Shuttle
+2~ Model plane | Model aircraft | Paper plane | Paper aeroplane | Kite :: Tiny, but they really do fly!
+2 Bush plane | Outback plane | Mail plane | STOL plane | STOL
+2 Monoplane | Mono-plane | Low-wing | High-wing
+2 Flying wing | Blended wing | Delta wing | Swept wing
+2 Widebody | Wide-body | Narrowbody | Narrow-body | Double-decker plane | Superjumbo
+2 Regional jet | Commuter plane | Commuter aircraft | Short-haul plane | Long-haul plane
+2~ Hovercraft :: Not really an aircraft, but it does float on air, just a few centimetres up.
+3 Ornithopter | Flapping-wing aircraft
+3 Rotorcraft | Compound helicopter | Coaxial helicopter | Tandem rotor
+3 Ekranoplan | Ground effect vehicle | Wing-in-ground craft | WIG craft
+3 Motor glider | Self-launching glider | Touring motor glider
+3 Gas balloon | Hydrogen balloon | Helium balloon | Weather balloon | Barrage balloon | Solar balloon
+3 Jetpack | Jet pack | Rocket belt | Flyboard | Hoverboard
+3 Canard | Pusher | Pusher plane | Tail-dragger | Taildragger | Tricycle gear
+3 Flying hospital | Flying Eye Hospital
+3 Maritime patrol aircraft | Patrol plane | Sub hunter | Anti-submarine aircraft
+3 Jump jet | VTOL | STOVL | Vertical take-off jet
+3 Airborne laboratory | Flying laboratory | Hurricane hunter | Weather plane | Vomit comet | Zero-g plane
+3 Solar plane | Solar-powered aircraft | Electric plane | Electric aircraft | Hydrogen plane
+3 Rotor kite | Man-lifting kite | Gyro glider
+3 Sky crane | Flying crane | Heavy-lift helicopter
+3 Carrier plane | Carrier aircraft | Naval aircraft | Shipborne helicopter
+3 Target drone | Loitering drone | Delivery drone | Racing drone | FPV drone | Camera drone
+3 Mothership | Launch aircraft
+6 Flying flea | Pou-du-Ciel | Pou du ciel :: A tiny 1930s French homebuilt plane by Henri Mignet; thousands were built by amateurs before design flaws grounded it.
+x Boeing | Airbus | Cessna | 747 | A380 | Spitfire | Black Hawk :: That's a brand or model, not a kind of aircraft.
+x Rocket | Satellite | Bird | Superman :: That flies, but it isn't an aircraft.

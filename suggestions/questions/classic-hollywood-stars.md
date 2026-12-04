@@ -1,0 +1,337 @@
+# Name a star of old Hollywood, from the silent era to the 1960s.
+
+Question id: `classic-hollywood-stars` · category: culture · source: `data/daily-more.json`
+
+Rules: Any film actor or actress who became a Hollywood star before about 1970, by name or famous nickname.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (308 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (13)
+
+- Marilyn Monroe — Marylin Monroe | Marilyn Munroe | Norma Jeane
+- Audrey Hepburn — Audrey Hepbern
+- Charlie Chaplin — Charles Chaplin | Chaplin | The Little Tramp
+- Humphrey Bogart — Bogart | Bogie | Bogey
+- Cary Grant — Carey Grant
+- Judy Garland — Judy Garlend
+- James Dean
+- John Wayne — The Duke
+- Elizabeth Taylor — Liz Taylor
+- Grace Kelly — Princess Grace
+- Marlon Brando — Brando
+- Clark Gable
+- Shirley Temple
+
+### Tier 2: common (145)
+
+- Fred Astaire — Fred Astair
+- Ginger Rogers
+- Gene Kelly
+- Katharine Hepburn — Katherine Hepburn
+- Bette Davis — Betty Davis
+- Ingrid Bergman
+- Vivien Leigh — Vivian Leigh
+- Errol Flynn
+- Greta Garbo
+- Rita Hayworth
+- Doris Day
+- James Stewart — Jimmy Stewart
+- Henry Fonda
+- Spencer Tracy
+- Gregory Peck
+- Paul Newman
+- Steve McQueen
+- Sophia Loren
+- Lauren Bacall
+- Buster Keaton
+- Rudolph Valentino — Valentino
+- Mae West
+- Jean Harlow
+- Lana Turner
+- Ava Gardner
+- Kirk Douglas
+- Burt Lancaster
+- Frank Sinatra — Sinatra
+- Dean Martin
+- Bing Crosby
+- Bob Hope
+- Jerry Lewis
+- Lucille Ball
+- Joan Crawford
+- Gloria Swanson
+- Mary Pickford
+- Douglas Fairbanks
+- Charlton Heston
+- Rock Hudson
+- Debbie Reynolds
+- Natalie Wood
+- Kim Novak
+- Jayne Mansfield
+- Orson Welles
+- Boris Karloff
+- Bela Lugosi
+- Vincent Price
+- Yul Brynner
+- Gary Cooper
+- James Cagney
+- Edward G. Robinson
+- Olivia de Havilland — Olivia de Haviland
+- Joan Fontaine
+- Barbara Stanwyck
+- Claudette Colbert
+- Maureen O'Hara
+- Deborah Kerr
+- Julie Andrews
+- Dick Van Dyke
+- Elvis Presley — Elvis
+- Laurel and Hardy — Stan Laurel | Oliver Hardy
+- The Marx Brothers — Groucho Marx | Harpo Marx | Chico Marx | Zeppo Marx
+- Abbott and Costello — Bud Abbott | Lou Costello
+- The Three Stooges — Moe Howard | Larry Fine | Curly Howard
+- Harold Lloyd
+- W. C. Fields
+- Mickey Rooney
+- Jack Lemmon
+- Tony Curtis
+- Sidney Poitier
+- Dorothy Dandridge
+- Hattie McDaniel
+- Montgomery Clift
+- William Holden
+- Robert Mitchum
+- Glenn Ford
+- Alan Ladd
+- Tyrone Power
+- Robert Taylor
+- Robert Redford
+- Peter O'Toole
+- Omar Sharif
+- Richard Burton
+- Laurence Olivier
+- Alec Guinness
+- David Niven
+- Sean Connery
+- Anthony Quinn
+- Ernest Borgnine
+- Lee Marvin
+- Clint Eastwood
+- Steve Reeves
+- Johnny Weissmuller — Tarzan actor
+- Lon Chaney — Lon Chaney Jr.
+- Fay Wray
+- Clara Bow
+- Louise Brooks
+- Lillian Gish
+- Theda Bara
+- Marlene Dietrich
+- Hedy Lamarr
+- Veronica Lake
+- Gene Tierney
+- Esther Williams
+- Cyd Charisse
+- Leslie Caron
+- Rosalind Russell
+- Myrna Loy
+- William Powell
+- Carole Lombard
+- Jane Russell
+- Betty Grable
+- Jane Fonda
+- Jane Wyman
+- Ronald Reagan
+- Shirley MacLaine
+- Angela Lansbury
+- Janet Leigh
+- Tippi Hedren
+- Eva Marie Saint
+- Ann-Margret
+- Raquel Welch
+- Brigitte Bardot
+- Anne Bancroft
+- Sal Mineo
+- Troy Donahue
+- Tab Hunter
+- Gene Autry
+- Roy Rogers
+- Randolph Scott
+- Joel McCrea
+- Walter Brennan
+- Peter Lorre
+- Sydney Greenstreet
+- Claude Rains
+- Basil Rathbone
+- Ronald Colman
+- Leslie Howard
+- Fredric March
+- Paul Muni
+- Jimmy Durante
+- Danny Kaye
+- Red Skelton
+- Sammy Davis Jr.
+- Peter Lawford
+
+### Tier 3: known to fans (149)
+
+- Merle Oberon
+- Greer Garson
+- Norma Shearer
+- Jeanette MacDonald
+- Nelson Eddy
+- Irene Dunne
+- Loretta Young
+- Teresa Wright
+- Jennifer Jones
+- Susan Hayward
+- Ida Lupino
+- Gloria Grahame
+- Lizabeth Scott
+- June Allyson
+- Van Johnson
+- Jane Powell
+- Howard Keel
+- Kathryn Grayson
+- Mario Lanza
+- Ann Miller
+- Vera-Ellen
+- Eleanor Powell
+- Ruby Keeler
+- Dick Powell
+- Alice Faye
+- Sonja Henie
+- Carmen Miranda
+- Dolores del Río
+- Ramon Novarro
+- Gilbert Roland
+- Cesar Romero
+- Ricardo Montalbán
+- Anna May Wong
+- Sessue Hayakawa
+- Philip Ahn
+- Lena Horne
+- Paul Robeson
+- Bill Robinson — Bojangles
+- Harry Belafonte
+- Jean Arthur
+- Jean Simmons
+- Jean Peters
+- Jean Seberg
+- Joanne Woodward
+- Lee Remick
+- Julie Harris
+- Patricia Neal
+- Piper Laurie
+- Geraldine Page
+- Eve Arden
+- Thelma Ritter
+- Agnes Moorehead
+- Margaret Hamilton
+- Billie Burke
+- Ray Bolger
+- Bert Lahr
+- Jack Haley
+- Frank Morgan
+- Ruth Gordon
+- Celeste Holm
+- Anne Baxter
+- Linda Darnell
+- Dana Andrews
+- Victor Mature
+- John Garfield
+- Sterling Hayden
+- Richard Widmark
+- Robert Ryan
+- Robert Preston
+- Robert Wagner
+- Robert Stack
+- Rod Steiger
+- Karl Malden
+- Lee J. Cobb
+- Eli Wallach
+- Paul Henreid
+- Conrad Veidt
+- Erich von Stroheim
+- Emil Jannings
+- Wallace Beery
+- Marie Dressler
+- Lionel Barrymore
+- John Barrymore
+- Ethel Barrymore
+- Tallulah Bankhead
+- Miriam Hopkins
+- Kay Francis
+- Constance Bennett
+- Joan Blondell
+- Ann Sheridan
+- Ann Sothern
+- Paulette Goddard
+- Dorothy Lamour
+- Bob Cummings — Robert Cummings
+- Fred MacMurray
+- Ray Milland
+- Franchot Tone
+- Melvyn Douglas
+- George Raft
+- George Sanders
+- Charles Laughton
+- Elsa Lanchester
+- Edward Everett Horton
+- William Boyd — Hopalong Cassidy
+- Tom Mix
+- William S. Hart
+- Hoot Gibson
+- Buck Jones
+- Rin Tin Tin
+- Lassie
+- Trigger
+- Cheeta
+- Jackie Coogan
+- Freddie Bartholomew
+- Deanna Durbin
+- Margaret O'Brien
+- Hayley Mills
+- Fess Parker
+- Annette Funicello
+- Frankie Avalon
+- Sandra Dee
+- Pat Boone
+- Rhonda Fleming
+- Arlene Dahl
+- Virginia Mayo
+- Yvonne De Carlo
+- Gina Lollobrigida
+- Claudia Cardinale
+- Anita Ekberg
+- Ursula Andress
+- Honor Blackman
+- Julie Christie
+- Rod Taylor
+- Peter Finch
+- Chips Rafferty
+- Mary Astor
+- Zasu Pitts
+- Marion Davies
+- Pola Negri
+- Norma Talmadge
+- Francis X. Bushman
+- John Gilbert
+- Wallace Reid
+- Fatty Arbuckle — Roscoe Arbuckle
+- Ben Turpin
+- Mabel Normand
+- Harry Langdon
+- Charley Chase
+- Our Gang — The Little Rascals | Spanky McFarland | Alfalfa
+
+### Tier 6: rare jackpots (1)
+
+- Annette Kellerman — Annette Kellermann
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Tom Hanks | Leonardo DiCaprio | Meryl Streep | Tom Cruise | Julia Roberts | Brad Pitt | Harrison Ford — "A star from much later. Old Hollywood had closed its doors by then."

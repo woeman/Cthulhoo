@@ -1,0 +1,74 @@
+id: city-sounds
+text: Name a sound you might hear in a busy city.
+category: misc
+flavor: Even the drowned city hums. Press your ear to the hull and listen to the streets below.
+rules: Any noise or sound commonly heard in a city, named by its source or by the sound itself.
+---
+1 Car horns | Horn | Horns | Car horn | Honking | Beeping | Tooting | Hooting | Honk
+1 Sirens | Siren | Ambulance siren | Police siren | Fire engine siren | Sirens wailing | Ambulance | Police car | Fire truck | Fire engine
+1 Traffic | Cars | Traffic noise | Engines | Car engines | Motors | Road noise
+1 People talking | Talking | Chatter | Voices | Crowds | Crowd | Conversation | People | Chatting | Talk
+1 Buses | Bus | Bus brakes | Bus engine | Buses hissing
+1 Construction | Building work | Construction work | Building site | Roadworks | Road works | Construction noise
+1 Jackhammer | Jack hammer | Jackhammers | Pneumatic drill | Drill | Drilling | Jackhamer
+1 Music | Street music | Busker | Buskers | Busking | Street performer | Guitar | Live music
+1 Trains | Train | Train horn | Train tracks | Rattling train | Subway | Metro | Underground train
+2 Motorbikes | Motorbike | Motorcycles | Motorcycle | Revving | Revving engines | Engine revving
+2 Trams | Tram | Tram bell | Tram bells | Light rail | Streetcar | Tram dinging
+2 Pedestrian crossing beeps | Crossing signal | Crossing beeps | Pedestrian signal | Tick-tock crossing | Walk signal | Crossing button | Tick tick tick
+2 Pigeons | Pigeon | Cooing | Pigeons cooing | Birds | Seagulls | Gulls | Ibis | Bin chickens | Crows | Mynas | Mynah birds | Birdsong
+2 Dogs barking | Barking | Dog | Dogs | Barking dogs
+2 Footsteps | Walking | High heels | Heels clicking | Shoes | Feet
+2 Rubbish trucks | Garbage truck | Bin truck | Bins being emptied | Rubbish truck | Glass bottles smashing | Recycling truck
+2 Helicopters | Helicopter | Chopper | Choppers | Police helicopter | News helicopter
+2 Planes | Plane | Aeroplane | Airplane | Jets | Jet | Aircraft overhead | Planes overhead
+2 Car alarms | Car alarm | Alarm | Alarms | Burglar alarm | Shop alarm
+2 Phones ringing | Phone | Phones | Ringtone | Ringtones | Mobile phones | Phone notifications
+2 Kids playing | Children | Children playing | Kids | Laughing | Laughter | School bell | Playground
+2 Brakes squealing | Screeching | Screeching brakes | Tyres screeching | Skidding | Squealing tyres
+2 Bells | Church bells | Clock tower | Chimes | Bell ringing | Ringing bells
+2 Wind | Wind whistling | Gusts | Wind tunnel
+2 Rain | Rain on the footpath | Thunder | Storm | Rain on roofs
+2 Leaf blower | Leaf blowers | Lawn mower | Lawnmower | Hedge trimmer | Whipper snipper | Mowing
+2 Air conditioners | Air conditioning | Air con | Aircon | Humming | Hum | Fans | Vents | Exhaust fans
+2 Coffee machines | Coffee machine | Espresso machine | Milk frother | Cafe noise | Cafes | Clinking cups | Cutlery | Dishes
+2 Street sweeper | Street sweepers | Road sweeper | Sweeping
+2 Shouting | Yelling | Shouts | Calls | Spruiker | Spruikers | Market stall holders | Hawkers | Newspaper seller
+2 Skateboards | Skateboard | Skaters | Scooters | E-scooters | Electric scooters | Bikes | Bicycle bells | Bike bell | Bike bells
+2 Trucks | Truck | Reversing beeps | Reversing trucks | Air brakes | Truck brakes | Delivery trucks
+2 Doors | Doors slamming | Car doors | Shop doors | Automatic doors | Door slamming | Sliding doors
+2 Announcements | Train announcements | Station announcements | PA system | Loudspeaker | Megaphone | Loudspeakers
+2 Fireworks | Firework | Crackers
+2 Protest | Protesters | Chanting | Marching | Parade | Marching band | Drums | Drumming
+2 Sports crowd | Stadium | Cheering | Cheers | Applause | Clapping | Crowd roar
+2 Hammering | Hammer | Banging | Nail gun | Power tools | Saws | Saw | Angle grinder | Grinder
+2 Crane | Cranes | Beeping crane | Machinery | Excavator | Bulldozer | Diggers
+2 Taxis | Taxi | Taxi horn | Rideshare
+2 Ferry horn | Ferry | Ferries | Ship horn | Boat horn | Foghorn | Fog horn | Ships
+2 Ticket gates | Opal reader | Card reader | Tap on | Tap-on beep | Turnstiles | Barriers beeping | Myki reader
+2 EFTPOS beeps | Checkout beeps | Scanners | Barcode scanners | Cash register | Till | Tills
+2 Ice cream van | Mr Whippy | Ice cream truck
+2 Water | Fountain | Fountains | Running water | Drains | Gurgling drains
+2 Coughing | Sneezing | Sniffing | Whistling | Humming a tune | Singing
+2 Restaurant noise | Clatter | Clattering | Plates
+3 Garage door | Roller door | Roller doors | Shutters | Shop shutters
+3 Lift ding | Elevator ding | Lift bell | Lifts
+3 Car stereo | Doof doof | Bass | Loud music from cars | Car music
+3 Revolving doors | Escalator | Escalators | Travelator
+3 Charity collector | Chuggers | Collection tins
+3 Possums | Possum | Bats | Flying foxes | Fruit bats | Cicadas | Crickets | Frogs | Lorikeets | Cockatoos
+3 Generators | Generator | Compressor | Concrete mixer | Cement mixer | Concrete pump
+3 Wheelie bins | Bins rolling | Wheelie bins on bin night | Bottle bank
+3 Trolleys | Shopping trolleys | Trolley wheels | Suitcase wheels | Wheelie suitcases | Prams
+3 Clock tower chimes | Town hall clock | GPO clock | Bongs
+3 Waves | Harbour | Water lapping | Boats
+3 Hissing | Steam | Hissing pipes | Steam vents
+3+ Rattling | Clanking | Clanging | Rumbling / Rumble | Thudding | Booming | Whirring
+3 Electricity hum | Power lines | Transformers | Neon hum | Buzzing lights
+3 Dripping | Drip | Gutters dripping | Dripping taps
+3 Text alert | Notification | Ping | Pings | Message tone | Buzz | Vibration
+3 Rooftop bar | Party | Parties | Neighbours | Neighbour's TV | Television
+3 Radio | Talkback radio | Radio news
+3 Gurneys | Pressure cleaner | Pressure washer | Gerni | Water blaster
+6 Audio tactile signal | Accessible pedestrian signal | Rapid ticking :: The fast tick-tick at a pedestrian crossing tells people with low vision when it is safe to walk; it slows to a tock when waiting.
+x Silent | Nothing :: Name a sound. Cities are rarely silent!

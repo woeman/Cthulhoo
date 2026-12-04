@@ -1,0 +1,135 @@
+id: countries-in-the-tropics
+text: Name a country that is at least partly in the tropics.
+category: geography
+flavor: Between the two lines the water runs warm and slow, and something large is basking just below.
+rules: Any country with some of its land between the Tropic of Cancer and the Tropic of Capricorn.
+---
+1 Brazil | Brasil | Brazill
+1 Indonesia | Indonisia | Indonesa | Indoneisa
+1 Thailand | Thiland | Tailand | Thialand
+1 Australia | Austraila | Australa | Straya
+1 Philippines | Phillipines | Philipines | Phillippines | The Philippines | Philipenes
+1 India | Indya
+1 Mexico | Méjico | Mexiko
+1 Fiji | Fijji
+1 Jamaica | Jamacia | Jamiaca
+1 Kenya | Kenia
+2 Colombia | Columbia | Colombai
+2 Ecuador | Equador | Ecquador
+2 Peru | Perú
+2 Venezuela | Venezuala | Venesuela
+2 Vietnam | Viet Nam | Veitnam
+2 Malaysia | Malasia | Malaysa
+2 Singapore | Singapoor | Singapor
+2 Cambodia | Cambodja | Kampuchea
+2 Laos | Lao | Lao PDR
+2 Myanmar | Burma | Myanmer
+2 Sri Lanka | Shri Lanka | Ceylon | Srilanka
+2 Maldives | The Maldives | Maldeves
+2 Papua New Guinea | PNG | Papua | Papua New Guniea
+2 Samoa | Western Samoa
+2 Tonga
+2 Vanuatu | New Hebrides | Vanuatoo
+2 Solomon Islands | The Solomons | Solomons
+2 Cuba | Cubar
+2 Bahamas | The Bahamas
+2 Barbados | Barbadoes
+2 Costa Rica | Costarica
+2 Panama | Panamá
+2 Nigeria | Nigera
+2 Ghana | Gana
+2 Tanzania | Tanzaina | Tansania
+2 Uganda | Ugander
+2 Ethiopia | Ethopia | Ethiopa | Abyssinia
+2 Madagascar | Madagasgar | Madagaskar
+2 Egypt | Egipt
+3 Bolivia | Bolivar
+3 Paraguay | Paraguai
+3 Chile | Chili
+3 Argentina | Argentine
+3 Guyana | British Guiana
+3 Suriname | Surinam | Dutch Guiana
+3 Guatemala | Guatamala
+3 Belize | British Honduras
+3 Honduras
+3 El Salvador | Salvador
+3 Nicaragua | Nicuragua | Nicaraugua
+3 Haiti | Hayti
+3 Dominican Republic | The Dominican Republic | DR
+3 Trinidad and Tobago | Trinidad | Tobago | Trinidad & Tobago
+3 Grenada
+3 Saint Lucia | St Lucia | St. Lucia
+3 Antigua and Barbuda | Antigua | Barbuda
+3 Saint Kitts and Nevis | St Kitts and Nevis | St Kitts | Nevis
+3 Saint Vincent and the Grenadines | St Vincent | St Vincent and the Grenadines | The Grenadines
+3 Dominica
+3 China | People's Republic of China | PRC
+3 Taiwan | Formosa
+3 Bangladesh | Bangledesh | East Pakistan
+3 Brunei | Brunei Darussalam
+3 East Timor | Timor-Leste | Timor Leste | Timor
+3 United States | USA | United States of America | America | US | Hawaii
+3 Saudi Arabia | Saudi
+3 Yemen
+3 Oman
+3 Somalia
+3 Rwanda | Ruanda
+3 Burundi
+3 Democratic Republic of the Congo | DR Congo | DRC | Congo-Kinshasa | Zaire
+3 Republic of the Congo | Congo | Congo-Brazzaville
+3 Gabon
+3 Cameroon | Cameroun
+3 Senegal
+3 Gambia | The Gambia
+3 Sierra Leone
+3 Liberia
+3 Ivory Coast | Côte d'Ivoire | Cote d'Ivoire | Cote dIvoire
+3 Mali
+3 Niger
+3 Chad
+3 Sudan
+3 South Sudan
+3 Angola
+3 Zambia
+3 Zimbabwe | Rhodesia
+3 Mozambique | Mozambik | Mosambique
+3 Malawi | Nyasaland
+3 Namibia
+3 Botswana
+3 South Africa | RSA | Limpopo
+3 Mauritius | Mauritious
+3 Seychelles | The Seychelles
+4 Kiribati | Gilbert Islands
+4 Tuvalu | Ellice Islands
+4 Nauru
+4 Marshall Islands
+4 Micronesia | Federated States of Micronesia
+4 Palau | Belau
+4 Eritrea
+4 Djibouti
+4 Equatorial Guinea
+4 São Tomé and Príncipe | Sao Tome and Principe | Sao Tome
+4 Guinea
+4 Guinea-Bissau | Guinea Bissau
+4 Burkina Faso | Upper Volta
+4 Togo
+4 Benin | Dahomey
+4 Central African Republic | CAR
+4 Mauritania
+4 Cape Verde | Cabo Verde
+4 Comoros | The Comoros
+4 Algeria
+4 Libya
+4 United Arab Emirates | UAE | The Emirates
+4 France | French Guiana | Réunion | Reunion | New Caledonia | Tahiti | French Polynesia | Guadeloupe | Martinique | Mayotte
+5 Netherlands | Bonaire | Holland | The Netherlands
+6 Japan | Nippon :: Japan's tiny reef Okinotorishima sits at about 20 degrees north, inside the tropics. Japan has built concrete walls to stop it washing away.
+2~ Puerto Rico :: A US territory rather than a country, but it is in the tropics, so the deep lets it through.
+3~ United Kingdom | UK | Britain | Cayman Islands | British Virgin Islands | Turks and Caicos | Anguilla | Montserrat :: Not the UK itself, but its island territories sit in the tropics. Lenient.
+4~ New Zealand | Tokelau | Cook Islands | Niue :: Not the main islands, but NZ's Pacific realm reaches the tropics. Lenient.
+x Pakistan :: Its southern tip stops just north of the Tropic of Cancer.
+x Qatar | Bahrain | Kuwait :: These Gulf states lie north of the Tropic of Cancer.
+x Uruguay :: The whole country lies south of the Tropic of Capricorn.
+x Nepal | Bhutan :: Just north of the line. Close, but not tropical.
+x New Guinea :: That island is shared by two countries. Which one?
+x Tropics | Equator | Jungle | Rainforest | Caribbean | Africa | Pacific :: Which country? The deep wants a name.
