@@ -22,6 +22,88 @@
       "note": "The orders are typed. The last line was added in pencil."
     },
     {
+      "id": "statement-meeting",
+      "at": { "dives": 2 },
+      "title": "A statement, not hers",
+      "found": "Folded in the sphere's ballast locker, in a hand that is not hers",
+      "voice": "hand",
+      "text": [
+        "St. Louis, 1908. A meeting of learned men, the sort that argues for a week about a potsherd.",
+        "On the second afternoon a police inspector came in from the rain with a parcel under his arm. He was not on the programme. He set the parcel on the table and took the sacking off, and the room went quiet.",
+        "A small stone figure, crouched on a block carved with writing. Nobody in that room could say what stone it was. Its age was not in doubt. Its art belonged to no people and no time any of them had studied.",
+        "\"We took it in a raid, in the swamps south of New Orleans,\" he said. \"Can any of you tell me what it is.\""
+      ],
+      "note": "Someone has torn the name off the top of every sheet. The tears are old and very neat."
+    },
+    {
+      "id": "statement-ice",
+      "at": { "dives": 3 },
+      "title": "The same words twice",
+      "found": "The second sheet, in the same locker",
+      "voice": "hand",
+      "text": [
+        "One old professor in that room had seen its like before, forty years earlier, far up the coast of Greenland, among a people the other peoples of the ice would not speak of. They kept a carved thing of their own, and they danced around it when the lights leapt over the ice cliffs.",
+        "He had written down what they sang. The inspector had written down what the men in the swamp sang. They read their notebooks aloud to one another, one line at a time.",
+        "It was the same phrase. Word for word, from the top of the world and the bottom of a swamp, in a tongue that neither singer understood.",
+        "I will not copy it here. The ink would run, and I would rather it ran on someone else's page."
+      ],
+      "note": ""
+    },
+    {
+      "id": "statement-swamp",
+      "at": { "dives": 4 },
+      "title": "Where day never came",
+      "found": "The third sheet, water-stained along one edge",
+      "voice": "hand",
+      "text": [
+        "November 1907. A frantic summons came to the police from the lagoon country south of the city. Women and children had gone missing in the night. There had been drums.",
+        "Twenty men went down by carriage until the road gave out, and then for miles on foot through the cypress woods, where day never came, up to their knees in black water.",
+        "The squatters there would go no further. Every one of them refused, point-blank. They spoke of a hidden lake that no one living had seen, and of a huge, pale, formless thing in it with lamps for eyes, and they said the woods had been bad since before there were woods."
+      ],
+      "note": ""
+    },
+    {
+      "id": "statement-ring",
+      "at": { "dives": 6 },
+      "title": "The ring of fire",
+      "found": "The fourth sheet, scorched at the corner",
+      "voice": "hand",
+      "text": [
+        "They heard it before they saw it. Only poetry or madness could do justice to the noise: a well-drilled chorus of hoarse voices rising and falling on that one phrase, over and over.",
+        "In a clearing ringed with fire stood a granite monolith eight feet high, and on top of it, absurdly small, sat the stone figure. Around it the worshippers leapt and howled.",
+        "Four of the policemen reeled. One fainted. One, who was excitable and would not be quiet about it afterwards, said that beyond the furthest trees he heard great wings beating, and saw shining eyes, and a white bulk as large as a hill."
+      ],
+      "note": "The scorch is on the inside of the fold, where no fire could have reached it."
+    },
+    {
+      "id": "statement-prisoner",
+      "at": { "dives": 8 },
+      "title": "What the old prisoner said",
+      "found": "The fifth sheet, in a smaller, hurried hand",
+      "voice": "hand",
+      "text": [
+        "What they learned, they learned from one prisoner, a man so old that no one could guess his age.",
+        "He said they worshipped the ones who were here before there were any men, who came down to the young world out of the sky. He said those ones were not dead. They lay in stone houses in a great city under the sea, kept by their own spells, dreaming, and they would wake when the stars came right again.",
+        "He said there was a couplet that explained it, and he said it twice so the clerk could take it down.",
+        "*That is not dead which can eternal lie, and with strange aeons even death may die.*"
+      ],
+      "note": ""
+    },
+    {
+      "id": "statement-learned",
+      "at": { "dives": 11 },
+      "title": "I have learned much now",
+      "found": "The last sheet, with her own note pinned to it",
+      "voice": "log",
+      "text": [
+        "The last sheet is a different man again, a nephew writing years later. He went down to New Orleans himself, saw the figure, and spoke to the inspector and the men who were there. He came home believing that his uncle, who had collected all of this, had not died a natural death.",
+        "\"I think he died because he knew too much, or because he was likely to learn too much. Whether I shall go as he did remains to be seen, for I have learned much now.\"",
+        "Her note, typed, pinned through the corner:",
+        "The Society packs this statement with every sphere and has never told a diver why. I have read it nine times on the way down. He thought his city was asleep under the sea. I do not think it is asleep. I think it is listening, and I think it is listening for the things we know that no one else does."
+      ],
+      "note": "There is a tenth tally mark in pencil beside hers. Nobody on the ship admits to it."
+    },
+    {
       "id": "midnight-line",
       "at": { "career": 1000 },
       "title": "The time of day",

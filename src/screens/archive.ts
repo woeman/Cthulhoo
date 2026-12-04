@@ -5,11 +5,11 @@
 // single faint line of the story on it. The others on the shelf have dissolved
 // past reading: only fragments of their titles are left.
 //
-// The comic panels come later, from a separate project. This file only knows
-// the shelf, the chapters and which pages have been found.
+// The comic's panels and words are in src/game/comic.ts (Chapters I and II so far).
+// This file only knows the shelf, the chapters and which pages have been found.
 
 import '../styles/freedive.css';
-import { CH1_LETTERS, CH1_PAGES, panelSrc, type ComicPage, type Letter } from '../game/comic';
+import { CH1_LETTERS, CH1_PAGES, CH2_LETTERS, CH2_PAGES, panelSrc, type ComicPage, type Letter } from '../game/comic';
 import { loadFreeDive } from '../game/storage';
 import { h } from '../ui/dom';
 
@@ -92,7 +92,7 @@ export function archiveBody(): HTMLElement[] {
   );
   const list = h('ol', { class: 'archive-chapters' });
   for (const ch of ARCHIVE_BOOK.chapters) {
-    const pages = ch.id === 'coc-1' ? CH1_PAGES : [];
+    const pages = ch.id === 'coc-1' ? CH1_PAGES : ch.id === 'coc-2' ? CH2_PAGES : [];
     const got = pages.filter((p) => found.has(p.id));
     const has = found.has(ch.id) || got.length > 0;
     list.append(
@@ -117,33 +117,64 @@ export function archiveBody(): HTMLElement[] {
 /** The surfaced pages of a chapter, a column of lettered panels; the rest wait below. */
 function chapterReader(pages: ComicPage[], found: Set<string>): HTMLElement {
   const body = h('div', { class: 'comic' });
+  const got = pages.filter((p) => found.has(p.id));
   for (const pg of pages) {
     if (!found.has(pg.id)) {
       body.append(h('p', { class: 'comic-below' }, `Page ${String(pg.n).padStart(2, '0')} is still below. A Free Dive to ${pg.at.toLocaleString('en-GB')} m may bring it up.`));
       continue;
     }
-    body.append(h('p', { class: 'comic-page__num' }, `Page ${String(pg.n).padStart(2, '0')}`));
+    body.append(h('p', { class: 'comic-page__num', id: `pg-${pg.id}`, tabindex: '-1' }, `Page ${String(pg.n).padStart(2, '0')}`));
     for (const pn of pg.panels) {
       const fig = h(
         'figure',
         { class: `comic-panel${pn.silent ? ' silent' : ''}`, style: `aspect-ratio:${pn.w}/${pn.h}` },
         h('img', { src: panelSrc(pn.id), width: String(pn.w), height: String(pn.h), alt: '', loading: 'lazy', decoding: 'async' }),
       );
-      const words = CH1_LETTERS.filter((l) => l.p === pn.id);
+      const words = [...CH1_LETTERS, ...CH2_LETTERS].filter((l) => l.p === pn.id);
       for (const l of words) fig.append(letter(l));
       if (words.some((l) => typeof l.y === 'number' && l.y < 0)) fig.classList.add('lifted');
-      if (words.some((l) => l.y === 'gap')) fig.classList.add('gapped');
+      if (words.some((l) => l.y === 'gap' || (typeof l.y === 'number' && l.y > 95))) fig.classList.add('gapped');
       body.append(fig);
     }
+    // Scroll on, or tap to the page before or after
+    const i = got.indexOf(pg);
+    body.append(pageTurn(got[i - 1], got[i + 1]));
   }
   return h('details', { class: 'comic-reader', open: '' }, h('summary', {}, 'Read the surfaced pages'), body);
 }
 
+function pageTurn(prev: ComicPage | undefined, next: ComicPage | undefined): HTMLElement {
+  const go = (p: ComicPage) => () => {
+    const el = document.getElementById(`pg-${p.id}`);
+    if (!el) return;
+    el.scrollIntoView({ behavior: document.documentElement.classList.contains('reduced-motion') ? 'auto' : 'smooth', block: 'start' });
+    el.focus({ preventScroll: true });
+  };
+  const num = (p: ComicPage) => String(p.n).padStart(2, '0');
+  return h(
+    'nav',
+    { class: 'page-turn', 'aria-label': 'Turn the page' },
+    prev ? h('button', { class: 'btn ghost page-turn__prev', type: 'button', onclick: go(prev) }, `‹ Page ${num(prev)}`) : h('span'),
+    next ? h('button', { class: 'btn ghost page-turn__next', type: 'button', onclick: go(next) }, `Page ${num(next)} ›`) : h('span'),
+  );
+}
+
 function letter(l: Letter): HTMLElement {
   const w = ((l.w ?? 300) / 720) * 100;
-  if (l.k === 'big') return h('p', { class: 'comic-big', style: `top:${l.y}%` }, l.s);
-  if (l.k === 'cap') return h('p', { class: 'comic-cap', style: `left:${Math.min(l.x ?? 0, 100 - w)}%;top:${l.y}%;width:${w}%` }, l.s);
+  if (l.k === 'big') {
+    const at = l.bw ? `left:${l.x ?? 0}%;right:auto;width:${l.bw}%;` : '';
+    const size = l.f ? `font-size:${(100 / l.f).toFixed(2)}cqw;` : '';
+    const el = h('p', { class: `comic-big${l.ink ? ' ink' : ''}`, style: `${at}${size}top:${l.y}%`, 'aria-label': l.s });
+    for (const [i, ln] of (l.lines ?? [l.s]).entries()) {
+      if (i) el.append(h('br'));
+      el.append(ln);
+    }
+    return el;
+  }
+  if (l.k === 'cap') return h('p', { class: `comic-cap${l.v ? ` ${l.v}` : ''}`, style: `left:${Math.min(l.x ?? 0, 100 - w)}%;top:${l.y}%;width:${w}%` }, l.s);
   const top = l.y === 'gap' ? 'calc(100% + 1.6em)' : `${l.y}%`;
-  const left = Math.max(w / 2 + 2, Math.min(l.x ?? 50, 98 - w / 2));
-  return h('p', { class: `comic-say${l.jag ? ' jag' : ''}`, style: `left:${left}%;top:${top};width:${w * 1.1}%` }, l.s);
+  // a long speech in a narrow balloon is widened so a phone's larger type still fits
+  const bw = Math.min(60, Math.max(w * 1.1, l.s.length * 0.5));
+  const left = Math.max(bw / 2 + 1, Math.min(l.x ?? 50, 99 - bw / 2));
+  return h('p', { class: `comic-say${l.jag ? ' jag' : ''}`, style: `left:${left}%;top:${top};width:${bw}%` }, l.s);
 }

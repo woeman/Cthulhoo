@@ -249,4 +249,6 @@ export interface Settings {
   haptics: boolean;
   /** The recorded music under the game's own sound. */
   music: boolean;
+  /** Rare glimpses of the comic's panels flashing up as you play. */
+  visions: boolean;
 }

@@ -40,6 +40,7 @@ import { STORY, storyBody, storyFacts, storyNote, storyNotice, storyProgress } f
 import { breathsLeft, codexPages, loadRiddleDeck, todaysRiddle, type RiddleDeck, type RiddleResult } from './game/riddles';
 import { codexBody, riddleScreen } from './screens/riddle';
 import { classScreen } from './screens/classroom';
+import { installVisions } from './ui/visions';
 import { revisionScreen } from './screens/revision';
 import { cultBody, loadPass, postDiveToCult, seanceScreen, type SeanceEnv } from './screens/seance';
 import { loadCult } from './screens/cult';
@@ -558,6 +559,7 @@ export class App {
       this.openClass({ sign: cls }, false);
       return;
     }
+    this.startVisions();
     // A link to a séance, or a reload in the middle of one, goes straight back to the circle.
     if (sign || (hasRelay() && loadSeat())) {
       this.openSeance({ sign: sign ?? undefined, table: q.has('table') }, false);
@@ -581,6 +583,19 @@ export class App {
     if (cult) this.openCult(cult);
     // The surveyors' own way in (?surveyors): every answer divers have disputed.
     else if (q.has('surveyors')) void this.openDesk();
+  }
+
+  /** Now and then a tap brings a glimpse of the comic: never in a class, never over the opening pages. */
+  private visionsOn = false;
+  private startVisions() {
+    if (this.visionsOn) return;
+    this.visionsOn = true;
+    installVisions({
+      enabled: () => this.settings.visions,
+      reduced: () => this.reduced,
+      quiet: () => !!document.querySelector('.class-screen, .prologue'),
+      sound: this.sound,
+    });
   }
 
   // ================================================================ career
@@ -2617,6 +2632,12 @@ export class App {
       saveSettings(this.settings);
       this.music.setEnabled(music.checked);
     });
+    const visions = h('input', { type: 'checkbox' }) as HTMLInputElement;
+    visions.checked = this.settings.visions;
+    visions.addEventListener('change', () => {
+      this.settings.visions = visions.checked;
+      saveSettings(this.settings);
+    });
     // Only phones that can vibrate are offered vibration.
     const canBuzz = typeof navigator.vibrate === 'function';
     this.sheet('Settings', [
@@ -2624,6 +2645,7 @@ export class App {
       h('label', { class: 'setting' }, h('span', {}, 'Music'), music),
       h('label', { class: 'setting' }, h('span', {}, 'Volume'), vol),
       h('label', { class: 'setting' }, h('span', {}, 'Reduce motion'), motion),
+      h('label', { class: 'setting' }, h('span', {}, 'Visions (glimpses of the comic)'), visions),
       canBuzz ? h('label', { class: 'setting' }, h('span', {}, 'Vibration'), haptics) : null,
       h('p', { class: 'flavor' }, 'No sound on an iPhone? Check the silent switch. Everything you play is kept only in this browser.'),
       ...this.eslSection(),
