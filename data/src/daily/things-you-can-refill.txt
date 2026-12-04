@@ -1,0 +1,86 @@
+id: things-you-can-refill
+text: Name something you can refill.
+category: misc
+flavor: Top it up and drink it down. The sea refills itself forever, and so do its hungers.
+rules: Any item people commonly refill, top up or reload once it runs low or empty.
+---
+1 Water bottle | Drink bottle | Bottle | Reusable bottle | Water bottel | Drink bottel | Waterbottle
+1 Cup | Coffee cup | Mug | Keep cup | KeepCup | Reusable cup | Cuppa | Cups
+1 Glass | Your glass | Wine glass | Glass of water
+1 Petrol tank | Petrol | Fuel tank | Gas tank | Fill up the car | Fuel | Car | Petrol tank of a car
+1 Pen | Fountain pen | Ink pen | Biro | Ballpoint pen | Pens
+1 Printer ink | Ink cartridge | Printer cartridge | Toner | Ink | Cartridge | Ink cartrige
+1 Prescription | Medicine | Script | Repeat prescription | Medication | Repeat script | Perscription
+1 Soap dispenser | Soap | Hand wash | Handwash | Soap pump | Liquid soap | Hand soap
+1 Gas bottle | BBQ gas | LPG bottle | Gas cylinder | Barbecue gas | Swap and go | LPG
+1 Kettle | Electric kettle | Jug | Kettel
+2 Lighter | Gas lighter | Zippo | Cigarette lighter
+2 Stapler | Staples
+2 Salt shaker | Salt | Salt grinder | Salt cellar
+2 Pepper grinder | Pepper shaker | Pepper | Pepper mill
+2 Ice cube tray | Ice tray | Ice cube trays | Ice
+2 Dog bowl | Pet bowl | Water bowl | Cat bowl | Food bowl | Pet food bowl
+2 Pool | Swimming pool | Paddling pool | Spa | Hot tub | Kiddie pool
+2 Fish tank | Aquarium | Fishtank
+2 Watering can
+2 Spray bottle | Mister | Squirt bottle | Plant mister
+2 Shampoo | Shampoo bottle | Conditioner | Body wash | Refill pack
+2 Sugar bowl | Sugar | Sugar jar
+2 Tyres | Tyre | Air in tyres | Tires | Tire | Pump up tyres | Car tyres | Bike tyres
+2 Windscreen washer | Washer fluid | Wiper fluid | Washer bottle | Windscreen wiper fluid
+2 Engine oil | Oil | Car oil | Motor oil
+2 Coolant | Radiator | Radiator water
+2 Phone credit | Top up | Recharge | Prepaid credit | Mobile credit | Data | Phone top up
+2 Opal card | Travel card | Myki | Go card | Oyster card | Transport card | Opal | Metrocard | Smartrider
+2 Coffee machine | Coffee maker | Espresso machine | Nespresso | Coffee pod machine
+2 Teapot | Pot of tea | Tea pot | Tea
+2 Water jug | Pitcher | Carafe | Jug of water
+2 Plate | Bowl | Seconds | Second helping | Go back for seconds | Plate of food
+2 Soft drink | Soda | Fountain drink | Free refill | Coke | Fizzy drink | Pop
+2 Slushie | Slurpee | Slushy | Frozen Coke
+2 Mechanical pencil | Clutch pencil | Pencil lead | Lead | Propelling pencil | Pacer
+2 Hand sanitiser | Sanitiser | Hand sanitizer | Sanitizer
+2 Hot water bottle | Hottie | Hot-water bottle
+2 Water pistol | Water gun | Super Soaker | Squirt gun | Water blaster
+2 Thermos | Flask | Vacuum flask | Drink flask | Thermos flask
+3 Bird feeder | Bird bath | Birdbath | Bird seed
+3 Popcorn bucket | Popcorn | Popcorn tub
+3 Highlighter | Whiteboard marker | Marker | Texta | Marker pen | Felt pen
+3 Tape dispenser | Sticky tape | Tape | Sellotape | Sticky tape dispenser
+3 Toilet roll holder | Toilet paper | Loo roll | Toilet roll | Paper towel dispenser | Paper towel
+3 Dishwashing liquid | Dishwasher | Dish soap | Washing up liquid | Rinse aid | Detergent | Dishwashing detergent
+3 Perfume | Cologne | Perfume bottle | Aftershave
+3 Spice jar | Spice rack | Spices | Herb jar | Spice jars
+3 Jar | Jars | Mason jar | Glass jar | Container | Containers | Tupperware | Bulk food jar
+3 Rainwater tank | Water tank | Rain tank | Rainwater tanks
+3 Scuba tank | Dive tank | Air tank | Oxygen tank | Scuba cylinder | Dive cylinder
+3 Fire extinguisher | Extinguisher
+3 Lawnmower | Mower | Lawn mower | Ride-on mower | Chainsaw | Leaf blower
+3 Bath | Bathtub | Bath tub
+3 Sauce bottle | Tomato sauce | Ketchup | Sauce | Condiments | Sauce bottel
+3 Shelves | Restock shelves | Stock shelves | Supermarket shelves | Shelf
+3 Fridge | Pantry | Cupboards | Restock the fridge | Refrigerator
+3 Water balloon | Water balloons | Water bomb | Water bombs
+3 Baby bottle | Sippy cup | Babies bottle
+3 Gift card | Store card | Reloadable card | Prepaid card | Travel money card
+3 Lunchbox | Lunch box
+3 Water filter | Brita | Filter jug | Water filter jug
+3 Humidifier | Diffuser | Oil diffuser | Essential oil diffuser
+4 Ink pad | Stamp pad
+4 Inkwell | Ink well | Ink pot | Ink bottle
+4 Pill box | Pill organiser | Dosette box | Webster pack | Pill organizer
+4 Glue gun | Hot glue gun | Glue sticks
+4 Staple gun
+4 Hydration pack | Camelbak | Water bladder | CamelBak
+4 Kerosene lamp | Hurricane lamp | Oil lamp | Lantern | Kero lamp
+4 Pond | Fish pond | Garden pond
+4 Dam | Reservoir | Dams
+4 Water trough | Trough | Horse trough | Chook waterer | Chicken feeder
+4 ATM | Cash machine | Cash register | Till
+4 Napkin dispenser | Serviette dispenser | Serviettes
+4 Esky | Cooler | Ice box
+4 Deodorant | Roll-on | Refillable deodorant
+5 Dishwasher salt | Salt for the dishwasher
+6 Soda siphon | Seltzer bottle | Siphon :: A pressurised, refillable bottle that squirts fizzy water, once a must-have on every 1950s drinks trolley.
+2~ Battery | Batteries | Rechargeable battery | Power bank :: You recharge it rather than refill it, but energy is going back in, so we'll allow it.
+x Empty | Full | Refillable | Refill :: Name the thing you would refill, not the word itself.

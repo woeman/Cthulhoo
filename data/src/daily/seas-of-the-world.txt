@@ -1,0 +1,83 @@
+id: seas-of-the-world
+text: Name a sea.
+category: geography
+flavor: Every sea on the map drains, in the end, to the same black floor. The deep knows them all by name.
+rules: Any named sea on Earth, including inland seas and the seas around the edges of the oceans, but not the oceans themselves.
+---
+1 Mediterranean Sea | Mediterranean | The Med | Med | Mediteranean | Mediterranian | Meditteranean
+1 Caribbean Sea | Caribbean | Carribean | Caribean | Carribbean
+1 Red Sea | Red
+1 Dead Sea | Dead
+1 Black Sea | Black
+1 North Sea | North
+1 Tasman Sea | Tasman | The Tasman | The Ditch | Tasmin Sea
+1 Coral Sea | Coral
+2 Baltic Sea | Baltic | Baltik
+2 Caspian Sea | Caspian | Caspien
+2 Arabian Sea | Arabian
+2 South China Sea | South China
+2 East China Sea | East China
+2 Yellow Sea | Yellow | Huang Hai
+2 Sea of Japan | East Sea | Japan Sea
+2 Bering Sea | Bering | Behring Sea
+2 Aral Sea | Aral
+2 Adriatic Sea | Adriatic | Adriatc
+2 Aegean Sea | Aegean | Agean | Aegan
+2 Ionian Sea | Ionian
+2 Tyrrhenian Sea | Tyrrhenian | Tyrrenian | Tirrenian
+2 Irish Sea | Irish
+2 Arafura Sea | Arafura
+2 Timor Sea | Timor
+2 Sargasso Sea | Sargasso
+2 Weddell Sea | Weddell
+2 Ross Sea | Ross
+2 Barents Sea | Barents
+2 Norwegian Sea | Norwegian
+2 Sea of Galilee | Lake of Galilee | Kinneret | Lake Tiberias
+2 Salton Sea | Salton
+2 Philippine Sea | Philippine
+2 Java Sea | Java
+2 Andaman Sea | Andaman
+2 Labrador Sea | Labrador
+2 Beaufort Sea | Beaufort
+2 Ligurian Sea | Ligurian
+2 Celtic Sea | Celtic
+2 Sea of Marmara | Marmara | Marmara Sea
+2 Sea of Azov | Azov
+2 Sea of Okhotsk | Okhotsk
+2 Greenland Sea | Greenland
+3 Solomon Sea | Solomon
+3 Bismarck Sea | Bismarck
+3 Banda Sea | Banda
+3 Celebes Sea | Sulawesi Sea | Celebes
+3 Sulu Sea | Sulu
+3 Kara Sea | Kara
+3 Laptev Sea | Laptev
+3 East Siberian Sea | East Siberian
+3 Chukchi Sea | Chukchi
+3 Scotia Sea | Scotia
+3 Bellingshausen Sea | Bellingshausen
+3 Amundsen Sea | Amundsen
+3 Balearic Sea | Balearic | Iberian Sea
+3 Alboran Sea | Alboran | Alborán Sea
+6 Wadden Sea | Wadden :: Along the Dutch, German and Danish coasts this shallow sea drains almost dry at low tide, so people walk across its floor to islands.
+3 Hebrides Sea | Sea of the Hebrides
+3 Salish Sea | Salish
+3 White Sea | White
+3 Levantine Sea | Levantine
+3 Libyan Sea | Libyan
+3 Cretan Sea | Sea of Crete
+3 Flores Sea | Flores
+3 Savu Sea | Sawu Sea | Savu
+3 Bali Sea | Bali
+3 Molucca Sea | Moluccas Sea | Maluku Sea
+3 Seram Sea | Ceram Sea
+3 Halmahera Sea | Halmahera
+3 Lakshadweep Sea | Laccadive Sea
+3 Seto Inland Sea | Inland Sea | Seto Naikai
+3 Davis Sea | Mawson Sea | D'Urville Sea | Dumont d'Urville Sea
+3 Riiser-Larsen Sea | Lazarev Sea | Cosmonauts Sea | Cooperation Sea
+2~ Gulf of Mexico | Persian Gulf | Arabian Gulf | Bay of Bengal | Gulf of Carpentaria | Hudson Bay | Gulf of Thailand :: Strictly a gulf or a bay, but it is big enough to be called a sea, so in it goes.
+x Pacific Ocean | Atlantic Ocean | Indian Ocean | Arctic Ocean | Southern Ocean | Pacific | Atlantic :: That is a whole ocean, not a sea.
+x Lake Eyre | Great Lakes | Lake Superior | Lake Victoria :: That is a lake, not a sea.
+x Sea of Tranquility | Sea of Tranquillity :: That one is on the Moon, and it is dry dust.

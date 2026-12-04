@@ -1,0 +1,54 @@
+id: things-with-a-bell
+text: Name something that has a bell.
+category: misc
+flavor: Far below the waves, a ship's bell rings once. There is no one on board to ring it.
+rules: Anything with a bell, from bikes and doors to churches, clocks, animals' collars and musical instruments.
+---
+1 Bike | Bicycle | Bikes | Bicycles | Bike bell | Bicycle bell | Bycicle | Bicyle
+1 Door | Doorbell | Door bell | Front door | Doorbel | Dorbell
+1 Church | Churches | Church bell | Church bells | Church tower | Bell tower | Steeple | Chruch
+1 School | Schools | School bell | Skool | Shool
+1 Clock | Clocks | Alarm clock | Clock tower | Grandfather clock | Cuckoo clock | Clok
+1 Cat collar | Cat | Cats | Collar | Kitten | Cat colar
+1 Cow | Cows | Cowbell | Cow bell | Cattle | Goat | Goats | Sheep
+1 Ship | Ships | Ship's bell | Ships bell | Boat | Boats | Sailing ship
+1 Ice cream van | Ice cream truck | Mr Whippy | Ice-cream van | Icecream van | Ice cream man
+1 Big Ben | Big ben | Elizabeth Tower | Westminster clock
+2 Tram | Trams | Trolley | Cable car | Streetcar
+2 Fire engine | Fire truck | Fire engines | Fire trucks | Firetruck | Old fire engine
+2 Boxing ring | Boxing | Boxing match | Wrestling ring
+2 Hotel reception | Reception | Reception desk | Front desk | Hotel desk | Service bell | Counter bell | Shop counter | Desk bell
+2 Shop door | Shop | Shops | Corner shop | Shop door bell
+2 Christmas tree | Christmas | Sleigh | Sleigh bells | Santa's sleigh | Jingle bells | Reindeer | Christmas decorations
+2 Tambourine | Tambourines | Tamborine | Tamberine
+2 Trumpet | Trumpets | Trombone | Tuba | French horn | Saxophone | Clarinet | Brass instruments | Horn
+2 Glockenspiel | Xylophone | Handbells | Hand bell | Hand bells | Tubular bells | Chimes | Wind chime | Wind chimes
+2 Telephone | Phone | Old phone | Rotary phone | Landline | Telephones
+2 Typewriter | Typewriters | Old typewriter
+2 Liberty Bell | The Liberty Bell
+2 Toy | Toys | Baby toy | Rattle | Baby rattle | Pet toy | Cat toy | Bird toy | Budgie toy | Bird cage
+2 Train | Trains | Train station | Level crossing | Railway crossing | Train crossing
+2 Lighthouse | Buoy | Bell buoy | Fog bell
+2 Temple | Temples | Shrine | Monastery | Pagoda
+2 Town hall | Town Hall | Town crier | Clock tower bell
+2 Sports day | Running race | Last lap bell | Athletics track | Racecourse
+2 Dog | Dogs | Dog collar | Puppy
+2 Jester | Jester's hat | Court jester | Morris dancers | Morris dancing
+2 Restaurant kitchen | Kitchen | Order bell | Service bell kitchen
+2 Wedding | Weddings | Wedding bells
+2 Bus | Buses | Bus stop button | Bus bell
+2 Fishing rod | Fishing rods | Fishing line
+2 Kitchen timer | Egg timer | Wind-up timer | Oven timer
+3 Horse | Horses | Horse harness | Sleigh horse | Camel | Camels | Elephant | Elephants | Yak
+3 Carillon | Carillons | Bell ringers | Change ringing | Belfry
+3 Bell tree | Sleigh bell stick | Jingle stick
+3 Anklet | Ankle bells | Dancer's bells | Bracelet | Bell bracelet
+3~ Bell pepper | Bell jar | Bell-bottoms | Bellbird | Bell frog | Bellflower | Bluebell | Taco Bell :: That only has a bell in its name, but we'll let the pun ring.
+3~ Dumbbell | Dumbbells | Barbell | Kettlebell :: No ding-dong there, just a bell in the name. We'll allow it.
+3 Fire alarm | Fire bell | Fire alarm bell | School fire alarm
+3 Stock exchange | Stock exchange bell | Opening bell | Closing bell
+3 Ship's watch | Eight bells | Watch bells
+3 Quiz show | Game show | Buzzer
+6 Moscow Kremlin | Kremlin | Tsar Bell | Tsar Kolokol :: The Kremlin's Tsar Bell, cast in the 1730s, is the biggest bell in the world, but it cracked in a fire and has never been rung.
+x Bell :: That is the bell itself; we want something that has one.
+x Siren | Car horn | Hooter :: That makes a noise, but not with a bell.

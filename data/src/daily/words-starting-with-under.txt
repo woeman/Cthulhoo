@@ -1,0 +1,92 @@
+id: words-starting-with-under
+text: Name a word that starts with "under".
+category: language
+flavor: Below the surface, below the shelf, below the trench floor. Down here everything is beneath something.
+rules: Any English word that begins with under, like underwear or understand. Plurals and past tenses of the same word count as one.
+---
+1 Underwear | Under wear | Underware
+1 Understand | Understood | Understanding | Understandable | Undrestand
+1 Underground | Under ground | Undergound
+1 Underwater | Under water | Underwaters
+1 Underline | Underlined | Underlining
+1 Underneath | Underneeth
+1 Underpants | Under pants
+1 Underdog | Underdogs
+1 Underage | Under age
+1 Undercover | Under cover
+2 Underarm | Underarms
+2 Underestimate | Underestimated | Underestimating
+2 Underpass | Underpasses
+2 Underworld
+2 Undercooked | Undercook
+2 Underpaid | Underpay
+2 Undertake | Undertaking | Undertook | Undertaken
+2 Undertaker | Undertakers
+2 Undershirt | Undershirts
+2 Underside
+2 Underweight
+2 Undergo | Underwent | Undergone
+2 Undergraduate | Undergrad | Undergrads
+2 Undergrowth
+2 Underlying | Underlie
+2 Undermine | Undermined
+2 Underrated | Underrate
+2 Undersea
+2 Underskirt
+2 Understatement | Understate | Understated
+2 Understudy
+2 Underfoot
+2 Underfloor | Underfloor heating
+2 Underhand | Underhanded
+2 Underachiever | Underachieve | Underachieving
+2 Undercut | Undercutting
+2 Underdone
+2 Underfed
+2 Underlay
+2 Underling | Underlings
+2 Underpin | Underpinning | Underpinned
+2 Underscore | Underscores
+2 Undersized | Undersize
+2 Understaffed
+2 Underwhelming | Underwhelmed | Underwhelm
+2 Underwire | Underwired
+2 Underwriter | Underwrite | Underwriting
+3 Underbelly
+3 Underbrush
+3 Undercarriage
+3 Undercoat
+3 Undercurrent | Undercurrents
+3 Underexposed | Underexpose
+3 Underfund | Underfunded
+3 Undergarment | Undergarments
+3 Underlip
+3 Undermost
+3 Underpowered
+3 Underprivileged
+3 Underripe
+3 Undersell | Undersold
+3 Undersigned
+3 Underspend | Underspent
+3 Understory | Understorey
+3 Undertone | Undertones
+3 Undertow
+3 Undervalue | Undervalued
+3 Underutilised | Underutilized | Underuse | Underused
+3 Undershoot | Undershot
+3 Underperform | Underperforming
+3 Undercroft
+3 Underclass
+3 Underclothes | Underclothing
+3 Underlayment
+3 Underbid
+3 Underbody
+3 Undergird
+3 Underglaze
+3 Underpopulated
+3 Undershorts
+3 Underslung
+3 Undersecretary | Under-secretary
+3 Underwing
+6 Underfelt :: A felt or rag underlay once laid beneath carpets in British and Australian homes, before foam rubber took over the job.
+x Under :: That is the word on its own. Add more letters after it.
+x Thunder | Wonder | Plunder | Blunder | Asunder | Flounder :: Those end with under. We want words that start with it.

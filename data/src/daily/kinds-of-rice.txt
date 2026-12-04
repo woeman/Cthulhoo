@@ -1,0 +1,80 @@
+id: kinds-of-rice
+text: Name a kind or variety of rice.
+category: food
+flavor: The drowned fields still hold their rows. Tiny grains drift up from the mud like pale snow.
+rules: Any variety or type of rice grain you could buy or cook, by name, grain length, colour or use. Rice dishes like risotto or paella do not count on their own.
+---
+1 Basmati | Basmati rice | Basmatti | Basmathi
+1 Jasmine | Jasmine rice | Jasmin rice | Thai jasmine
+1 Brown rice | Brown | Wholegrain rice | Whole grain rice
+1 White rice | White
+1 Arborio | Arborio rice | Arborrio | Risotto rice
+1 Wild rice | Wild
+1 Long grain | Long-grain rice | Long grain rice | Long grain white
+1 Sushi rice | Japanese rice | Short grain sushi rice
+1 Sticky rice | Glutinous rice | Sweet rice | Sticky
+1 Black rice | Forbidden rice | Black
+2 Red rice | Red | Red cargo rice | Bhutanese red rice | Camargue red rice
+2 Short grain | Short-grain rice | Short grain rice
+2 Medium grain | Medium-grain rice | Medium grain rice | Calrose
+2 Instant rice | Minute rice | Quick-cook rice | Microwave rice | Uncle Ben's | Ben's Original
+2 Parboiled rice | Converted rice | Parboiled
+2 Carnaroli
+2 Vialone Nano | Vialone
+2 Bomba | Bomba rice | Paella rice | Calasparra
+2 Puffed rice | Rice Bubbles | Rice Krispies | Rice puffs
+2 Rice flour | Ground rice
+2 Pudding rice
+2 Sona Masoori | Sona masuri | Sona Masuri
+2 Doongara | Low GI rice
+2 Koshihikari
+2 Thai rice | Thai fragrant rice | Fragrant rice | Hom Mali
+2 Ponni | Ponni rice
+2 Matta rice | Kerala red rice | Rosematta | Palakkadan matta
+2 Kalijira | Baby basmati
+2 Mochi rice | Mochigome
+2 Purple rice | Purple sticky rice | Black sticky rice
+3 Texmati
+3 Della | Della rice
+3 Jasmati
+3 Basmati brown | Brown basmati
+3 Sella basmati | Golden sella
+3 Japonica | Japonica rice
+3 Indica | Indica rice
+3 Javanica | Javanica rice
+3 African rice | Oryza glaberrima
+3 Golden rice
+3 Carolina Gold
+3 Baldo
+3 Roma rice
+3 Originario
+3 Sushi Nishiki | Nishiki
+3 Akitakomachi
+3 Sasanishiki
+3 Hitomebore
+3 Tsuyahime
+3 Haiga rice | Haiga-mai | Germinated rice | GABA rice
+3 Kokuho Rose
+3 Gobindobhog
+3 Joha rice
+3 Wehani
+3 Black japonica
+3 Chak-hao | Manipur black rice
+3 Ambemohar
+3 Jeera samba | Seeraga samba | Jeerakasala
+3 Idli rice
+3 Poha | Flattened rice | Beaten rice | Rice flakes
+3 Semi-brown rice | Half-milled rice
+3 Sprouted brown rice
+3 Basmati 370 | Pusa basmati
+3 Paddy rice | Paddy | Rough rice
+3 Broken rice | Com tam
+3 Upland rice
+3 Deepwater rice | Floating rice
+3 Bahia rice
+3 Senia
+3 Basmati 1121
+6 Kala namak | Kalanamak :: A fragrant, black-husked rice from northern India, nicknamed the Buddha's rice from a legend that he gave it as a gift. It still grows near his birthplace.
+2~ Cauliflower rice | Cauli rice | Riced cauliflower :: Not a grain of rice in it, but it does a fine impression.
+x Risotto | Paella | Fried rice | Biryani | Pilaf | Sushi :: That is a rice dish, not a kind of rice.
+x Quinoa | Couscous | Barley | Oats | Millet | Wheat :: That is a different grain.

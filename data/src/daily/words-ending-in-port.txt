@@ -1,0 +1,48 @@
+id: words-ending-in-port
+text: Name a word or phrase that ends in "port".
+category: language
+flavor: Every ship needs somewhere to dock. Ours tie up in a harbour that never shows on any chart.
+rules: Any English word, place or common phrase whose last part is "port", written as one word or two.
+---
+1 Airport | Air port | Aiport
+1 Passport | Pass port | Pasport
+1 Transport | Trans port | Public transport | Transportation
+1 Report | Re port | School report | Reports
+1 Support | Suport | Tech support | Life support
+1 Sport | Sports
+1 Import | Imports
+1 Export | Exports
+2 Seaport | Sea port
+2 Carport | Car port
+2 Heliport | Heli port
+2 Spaceport | Space port
+2 Teleport | Tele port
+2 Deport | Deportation
+2 Rapport | Rapore
+2 USB port | Charging port | USB-C port
+2 Southport
+2 Newport
+3 HDMI port | Ethernet port | Serial port | Parallel port | Audio port
+3 Home port
+3 Any port in a storm | Safe port
+3 Davenport
+3 Hoverport
+3 Viewport
+3 Misreport
+3 Freeport | Free port
+3 Comport
+3 Purport
+3 Container port | Cruise port | River port | Fishing port
+4 Stockport
+4 Shreveport
+4 Jetport
+4 Westport
+4 Bridport
+4 Gosport
+4 Outport
+4 Treaty port
+5 Disport
+5 Cinque Ports | Cinque Port
+6 Sally port | Sallyport :: A small, easily guarded gate in a castle or fort wall, used by defenders to rush out ("sally") at attackers.
+x Port | Ports :: That is just the ending on its own. Put something in front!
+x Portable | Porthole | Portfolio | Portrait | Portion :: Those start with "port"; we want words that end with it.

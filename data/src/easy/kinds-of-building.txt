@@ -1,0 +1,106 @@
+id: kinds-of-building
+text: Name a kind of building.
+category: misc
+flavor: Brick, glass and steel up top. Down here, the buildings are made of coral and nobody remembers who built them.
+rules: Any kind of building people live, work, learn, shop, worship or play in.
+---
+1 House | Home | Houses | Hous | Homes
+1 School | Schools | Scool | Skool
+1 Hospital | Hospitals | Hospitle | Hospitol
+1 Church | Churches | Chapel | Chruch
+1 Skyscraper | Skyscrapers | High-rise | Highrise | Skyscaper
+1 Apartment | Apartment block | Flats | Units | Apartment building | Unit block | Flat | Apartments | Appartment
+1 Shop | Store | Shops | Stores
+1 Library | Libary | Librarey | Libraries
+1 Office | Office block | Office building | Offices | Office tower
+1 Castle | Castles | Castel
+1 Factory | Factories | Factery
+1 Barn | Barns
+2 Shed | Sheds | Garden shed
+2 Tower | Towers | Tower block
+2 Cathedral | Cathedrals
+2 Supermarket | Supermarkets
+2 Shopping centre | Mall | Shopping mall | Shopping center
+2 Museum | Museums | Musuem
+2 Art gallery | Gallery | Galleries
+2 Cinema | Movie theatre | Movies | Picture theatre
+2 Theatre | Theater | Playhouse
+2 Stadium | Arena | Sports centre | Stadiums
+2 Airport | Terminal | Airport terminal
+2 Train station | Station | Railway station | Bus station
+2 Police station
+2 Fire station
+2 Post office
+2 Bank | Banks
+2 Hotel | Hotels | Resort
+2 Motel | Hostel | Motels
+2 Restaurant | Restaurants | Restraunt
+2 Cafe | Café | Coffee shop
+2 Mosque | Mosques
+2 Temple | Temples
+2 Synagogue | Synagogues
+2 Palace | Palaces
+2 Mansion | Mansions
+2 Cottage | Cottages
+2 Cabin | Log cabin | Hut | Huts
+2 Bungalow | Villa | Bungalows
+2 Townhouse | Terrace | Duplex | Terrace house
+2 Lighthouse | Lighthouses
+2 Garage | Carport
+2 Greenhouse | Glasshouse | Hothouse
+2 Igloo | Igloos
+2 Treehouse | Cubby house | Tree house | Cubby
+2 Town hall | Council chambers | Council building
+2 Parliament | Parliament House | Houses of Parliament
+2 Courthouse | Court | Law courts
+2 Prison | Jail | Gaol
+2 University | Uni | College
+2 Gym | Leisure centre | Fitness centre
+2 Aquatic centre | Swimming pool | Pool | Swim centre
+2 Petrol station | Servo | Service station | Gas station
+2 Pyramid | Pyramids
+2 Opera house | Sydney Opera House
+2 Warehouse | Warehouses
+2 Fort | Fortress
+2 Hangar | Aircraft hangar
+2 Silo | Grain silo | Silos
+2 Windmill | Mill
+2 Bakery | Bakeries
+2 Car park | Multi-storey car park | Parking garage
+2 Kindergarten | Preschool | Childcare centre | Daycare | Child care centre
+2 Nursing home | Retirement home | Aged care home | Retirement village
+2 Community hall | Community centre | Hall | Scout hall | Church hall
+2 Farmhouse | Homestead | Farm house
+2 Pub | Tavern | Hotel bar
+3 Embassy | Embassies
+3 Observatory
+3 Power station | Power plant
+3 Water tower
+3 Stable | Stables
+3 Boatshed | Boathouse | Boat shed
+3 Pagoda
+3 Shack | Beach shack
+3 Woolshed | Shearing shed
+3 Surf club | Surf lifesaving club | Clubhouse
+3 Kiosk | Canteen
+3 Monastery | Convent | Abbey
+3 Aquarium
+3 Laboratory | Lab
+3 Pavilion | Gazebo | Rotunda
+3 Granny flat
+3 Chalet | Lodge
+3 Toilet block | Amenities block | Public toilets
+3 Bus shelter
+3 Visitor centre | Information centre
+4 Bunker
+4 Barracks
+4 Data centre | Data center
+4 Dome | Geodesic dome
+4 Yurt | Ger
+4 Tipi | Teepee | Tepee
+4 Signal box
+5 Ziggurat
+5 Stupa
+5 Longhouse
+6 Folly :: A building made purely for decoration, such as a fake ruined tower in a grand garden, with no real use at all.
+x Tent | Car | Boat | Bridge | Fence | Road :: That's not really a building.

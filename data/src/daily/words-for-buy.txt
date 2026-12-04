@@ -1,0 +1,62 @@
+id: words-for-buy
+text: Name a word or phrase that means to buy something.
+category: language
+flavor: A pearl for the trader, a coin for the ferryman. Everything down here has its price.
+rules: Any word or common phrase meaning to buy or get something by paying for it.
+---
+1 Purchase | Purchace | Purchasing | Purchased | Purchse
+1 Shop | Go shopping | Shopping | Shop for | Shop around
+1 Pay for | Paid for | Paying for
+1 Get | Go get | Getting
+1 Pick up | Picked up | Pick up a bargain
+1 Order | Ordered | Order online | Ordering
+1 Acquire | Aquire | Acquired | Acquisition
+1 Spend | Spend money on | Spending | Spent
+2 Splash out | Splash out on | Splash the cash
+2 Snap up | Snapped up
+2 Splurge | Splurge on | Splurged
+2 Grab | Grab one | Grabbed
+2 Invest in | Invest | Investing
+2 Procure | Procurement | Procured
+2 Obtain | Obtained
+2 Score | Score a bargain | Scored a bargain | Scored
+2 Shell out | Shell out for | Shelled out
+2 Fork out | Fork out for | Forked out
+2 Stock up | Stock up on | Stocked up
+2 Bulk buy | Buy in bulk | Bulk-buy
+2 Treat yourself | Treat | Treat myself
+2 Pre-order | Preorder | Pre order
+2 Impulse buy | Impulse purchase | Impulse buying
+2 Check out | Checkout | Go to checkout
+2 Add to cart | Add to basket | Add to trolley
+2 I'll take it | I'll take two | I'll have it | Take it
+2 Shopping spree | Spree | Go on a spree
+2 Bag a bargain | Bag | Bagged a bargain
+3 Cough up | Coughed up
+3 Book | Reserve | Book a ticket | Book tickets
+3 Bid | Bid on | Win at auction | Bid for
+3 Lay-by | Layby | Put on layby | Afterpay | Buy now, pay later | Buy now pay later
+3 Buy up | Buy out | Buyout
+3 Bargain hunt | Bargain hunting | Bargain hunter
+3 Nab | Nabbed
+3 Secure | Secure a deal | Secured
+3 Subscribe | Sign up | Subscribe to
+3 Charge it | Put it on the card | Put it on credit | On credit | Buy on credit | Put it on my tab
+3 Tap and go | Tap | Pay by card | Pay cash
+3 Retail therapy
+3 Go halves | Chip in | Go halves on | Split the cost
+3 Get your hands on | Get hold of
+3 Click and collect | Click-and-collect
+4 Snaffle | Snaffled
+4 Spring for | Spring for it
+4 Pony up | Ponied up
+4 Commission | Commissioned
+4 Redeem | Redeemed
+4 Corner the market
+4 Haul | Shopping haul
+5 Patronise | Patronize
+5 Requisition | Requisitioned
+6 Emption :: An old legal word for the act of buying. It lives on in "pre-emption", the right to buy something before anyone else may.
+2~ Barter | Trade | Swap | Trade for :: Swapping isn't quite buying, but money is a fairly new idea anyway.
+x Buy | Bought | Buying :: That's the word itself. Find another way to say it.
+x Sell | Sold | Rent | Borrow | Window shop | Window shopping :: That doesn't get you anything to keep.

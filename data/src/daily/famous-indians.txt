@@ -1,0 +1,53 @@
+id: famous-indians
+text: Name a famous person from India.
+category: culture
+flavor: A cricket ball and a string of marigolds drift past together. Someone from India has been here before you.
+rules: Any famous real person who is or was Indian by birth or nationality, from any time and any field.
+---
+1 Mahatma Gandhi | Gandhi | Mohandas Gandhi | Mohandas Karamchand Gandhi | Ghandi | Mahatma Ghandi
+1 Sachin Tendulkar | Tendulkar | Sachin | Sachin Tendulker | The Little Master
+1 Virat Kohli | Kohli | Virat | Virat Kholi
+1 MS Dhoni | Dhoni | Mahendra Singh Dhoni | M.S. Dhoni | Mahi
+1 Shah Rukh Khan | SRK | Shahrukh Khan | Shah Ruk Khan | King Khan
+1 Priyanka Chopra | Priyanka Chopra Jonas | Priyanka
+1 Narendra Modi | Modi | PM Modi
+1 Jawaharlal Nehru | Nehru | Pandit Nehru
+1 Indira Gandhi | Indira
+1 Mother Teresa | Saint Teresa of Calcutta | Mother Theresa
+2 Amitabh Bachchan | Big B | Amitabh | Bachchan
+2 Aishwarya Rai | Aishwarya Rai Bachchan | Aishwarya
+2+ Aamir Khan | Salman Khan | Hrithik Roshan | Ranveer Singh | Ranbir Kapoor | Akshay Kumar
+2+ Deepika Padukone | Alia Bhatt | Kajol | Madhuri Dixit | Katrina Kaif | Kareena Kapoor
+2 Rajinikanth | Rajni | Thalaivar
+2 Rabindranath Tagore | Tagore
+2 Srinivasa Ramanujan | Ramanujan
+2 A. P. J. Abdul Kalam | Abdul Kalam | APJ Abdul Kalam
+2 B. R. Ambedkar | Ambedkar | Babasaheb Ambedkar
+2 Sardar Patel | Vallabhbhai Patel
+2 Subhas Chandra Bose | Netaji | Subhas Bose
+2 Bhagat Singh | Bhagat
+2 Rani Lakshmibai | Rani of Jhansi | Lakshmibai
+2 Ashoka | Ashoka the Great | Emperor Ashoka
+2 Akbar | Akbar the Great
+2 Shah Jahan | Shahjahan
+2 Shivaji | Chhatrapati Shivaji
+2 Swami Vivekananda | Vivekananda
+2+ Ratan Tata / Tata | Jamsetji Tata
+2+ Mukesh Ambani / Ambani | Gautam Adani / Adani
+2+ Sundar Pichai / Pichai | Satya Nadella / Nadella
+2 Indra Nooyi | Nooyi
+2+ Kalpana Chawla | Rakesh Sharma
+2+ A. R. Rahman / AR Rahman | Ravi Shankar | Zakir Hussain | Lata Mangeshkar | Arijit Singh
+2 Satyajit Ray | Ray
+2+ Kapil Dev | Sunil Gavaskar / Gavaskar
+2+ Rahul Dravid / Dravid | Sourav Ganguly / Ganguly | Anil Kumble / Kumble | Jasprit Bumrah / Bumrah | Rohit Sharma | Ravindra Jadeja / Jadeja | Yuvraj Singh | Harbhajan Singh / Harbhajan | Virender Sehwag / Sehwag | Ravichandran Ashwin / Ashwin | Shubman Gill | Smriti Mandhana | Mithali Raj | Harmanpreet Kaur
+2+ PV Sindhu / P. V. Sindhu | Saina Nehwal | Neeraj Chopra | Abhinav Bindra | Mary Kom | Milkha Singh | Viswanathan Anand / Vishy Anand | Leander Paes | Sania Mirza | Mahesh Bhupathi | Vijay Amritraj | Dhyan Chand | D. Gukesh / Gukesh
+3+ Aryabhata | Chanakya | Kalidasa | Chandragupta Maurya | Tipu Sultan | Babur | Aurangzeb | Humayun | Prithviraj Chauhan
+3+ C. V. Raman / CV Raman | Homi Bhabha | Vikram Sarabhai | Jagadish Chandra Bose | Satyendra Nath Bose / S. N. Bose | Har Gobind Khorana | Venki Ramakrishnan | Amartya Sen | Abhijit Banerjee
+3+ Vikram Seth | Salman Rushdie | Arundhati Roy | R. K. Narayan | Ruskin Bond | Chetan Bhagat | Sarojini Naidu | Kiran Desai | Anita Desai
+3+ Azim Premji | N. R. Narayana Murthy / Narayana Murthy | Sudha Murty | Kiran Bedi | Shashi Tharoor | Manmohan Singh | Rajiv Gandhi | Sonia Gandhi | Rahul Gandhi | Droupadi Murmu | Pratibha Patil
+3+ Raj Kapoor | Dilip Kumar | Madhubala | Nargis | Sridevi | Irrfan Khan | Kamal Haasan | Mohanlal | Prabhas | Allu Arjun | S. S. Rajamouli / Rajamouli | Ram Charan | Jr NTR
+3+ Kishore Kumar | Asha Bhosle | Mohammed Rafi | Shreya Ghoshal
+6 Sake Dean Mahomed :: An 18th-century traveller from Patna who opened Britain's first Indian restaurant in London in 1810 and helped bring "shampooing" to England.
+x Malala Yousafzai | Malala | Imran Khan | Wasim Akram :: From Pakistan, not India.
+x Dalai Lama :: Tibetan; he has lived in India since 1959, but he is not Indian by birth.

@@ -1,0 +1,97 @@
+id: animals-with-webbed-feet
+text: Name an animal with webbed feet.
+category: nature
+flavor: Something paddles slowly above you, its feet spread like small dark fans against the light.
+rules: Any animal whose feet have skin or webbing stretched between the toes, by its common name. Kinds of duck, goose or frog count separately if named.
+---
+1 Duck | Ducks | Duckling | Ducklings | Duk
+1 Frog | Frogs
+1 Goose | Geese | Gosling | Goslings | Gooses
+1 Swan | Swans | Black swan | Cygnet
+1 Platypus | Platypuses | Platypi | Duck-billed platypus | Platapus | Platypuss
+1 Penguin | Penguins | Pengiun | Little penguin | Fairy penguin | Emperor penguin | King penguin
+1 Otter | Otters | Sea otter | River otter
+1 Beaver | Beavers
+1 Seagull | Gull | Gulls | Seagulls | Silver gull
+1 Pelican | Pelicans | Pelikan
+2 Toad | Toads | Cane toad
+2 Newt | Newts
+2 Salamander | Salamanders | Salamandar
+2 Axolotl | Axolotls | Axolotol | Axalotl
+2 Albatross | Albatrosses | Albatros
+2 Puffin | Puffins
+2 Flamingo | Flamingos | Flamingoes
+2 Seal | Seals | Fur seal
+2 Sea lion | Sea lions
+2 Walrus | Walruses
+2 Turtle | Turtles | Freshwater turtle
+2 Crocodile | Crocodiles | Croc | Saltwater crocodile | Saltie
+2 Alligator | Alligators | Gator
+2 Cormorant | Cormorants | Shag
+2 Gannet | Gannets
+2 Mallard | Mallards
+2 Tern | Terns
+2 Booby | Boobies | Blue-footed booby
+2 Muskrat | Muskrats
+2 Capybara | Capybaras | Capybarra
+2 Mink
+2 Water rat | Rakali
+2 Polar bear | Polar bears
+2 Newfoundland | Newfoundland dog
+2 Labrador | Labrador retriever | Lab
+2 Muscovy duck | Muscovy
+2 Wood duck | Australian wood duck
+2 Petrel | Petrels | Storm petrel
+2 Shearwater | Shearwaters | Muttonbird
+2 Skua | Skuas
+2 Tree frog | Green tree frog | Tree frogs
+2 Bullfrog | Bull frog
+3 Pied cormorant
+3 Darter | Snakebird | Anhinga
+3 Frigatebird | Frigate bird
+3 Tropicbird | Tropic bird
+3 Loon | Loons | Diver
+3 Merganser
+3 Eider | Eider duck
+3 Teal
+3 Shelduck
+3 Pintail
+3 Wigeon | Widgeon
+3 Shoveler
+3 Pochard
+3 Canvasback
+3 Magpie goose
+3 Cape Barren goose
+3 Canada goose
+3 Kittiwake
+3 Guillemot
+3 Razorbill
+3 Auk | Auks | Little auk | Great auk
+3 Fulmar
+3 Prion
+3 Avocet
+3 Noddy
+3 Skimmer
+3 Musk duck
+3 Freckled duck
+3 Plumed whistling duck | Whistling duck
+3 Pacific black duck | Black duck
+3 Hardhead
+3 Chestnut teal
+3 Mandarin duck
+3 Steamer duck
+3 Desman
+3 Hippopotamus | Hippo
+3 Wallace's flying frog | Flying frog
+3 Web-footed gecko | Namib web-footed gecko
+3 Water dog | Portuguese water dog
+3 Otterhound
+3 Chesapeake Bay retriever
+3 Weimaraner
+3 Dachshund
+3 Poodle | Standard poodle
+3 Spaniel | Irish water spaniel
+3 Nutria | Coypu
+6 Yapok | Water opossum :: Also called the water opossum, it is the only living marsupial with webbed hind feet, and both males and females have a waterproof pouch.
+x Fish | Shark | Dolphin | Whale :: Great swimmers, but they have no feet at all, webbed or otherwise.
+x Chicken | Eagle | Owl | Parrot | Emu :: Those birds have separate toes, no webbing.

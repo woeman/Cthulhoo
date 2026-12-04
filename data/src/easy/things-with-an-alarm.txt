@@ -1,0 +1,54 @@
+id: things-with-an-alarm
+text: Name something that has an alarm.
+category: misc
+flavor: An alarm wails somewhere in the flooded corridors. It has been going off for a hundred years.
+rules: Anything with a built-in alarm that rings, beeps or sounds to wake, warn or alert people.
+---
+1 Alarm clock | Clock | Clocks | Alarm clocks | Clock radio | Alarm clok
+1 Phone | Mobile | Mobile phone | Smartphone | iPhone | Cell phone | Fone
+1 Car | Cars | Car alarm | Car alarms | Kar
+1 House | Home | Burglar alarm | Home security | Security system | Security alarm | Houses | Burgler alarm
+1 Smoke alarm | Smoke detector | Smoke alarms | Fire alarm | Fire alarms | Smoke dector | Smok alarm
+1 Watch | Watches | Smartwatch | Smart watch | Apple Watch | Digital watch | Fitbit | Wristwatch
+1 Shop | Shops | Store | Stores | Supermarket | Shop door | Security gates | Shoplifting alarm
+1 Bank | Banks | Bank vault | Vault | Safe | Safes
+1 School | Schools | Fire drill | School fire alarm | Lockdown alarm
+1 Microwave | Oven | Oven timer | Kitchen timer | Timer | Microwave oven
+2 Fridge | Refrigerator | Fridge door alarm | Freezer
+2 Carbon monoxide detector | CO detector | Carbon monoxide alarm | Gas detector | Gas alarm
+2 Baby monitor | Baby monitors
+2 Museum | Museums | Art gallery | Gallery | Painting | Jewellery store | Jewelry store
+2 Ship | Ships | Submarine | Boat | Boats | Ship's horn
+2 Plane | Planes | Cockpit | Aeroplane | Airplane | Stall warning
+2 Hospital | Heart monitor | Patient monitor | Hospital bed | Ventilator | Drip machine | Pulse oximeter
+2 Office | Office building | Building | Buildings | Factory | Factories | Warehouse
+2 Train | Trains | Train door | Level crossing | Railway crossing | Boom gate
+2 Lift | Elevator | Lift alarm button
+2 Dishwasher | Washing machine | Dryer | Clothes dryer
+2 Computer | Laptop | Tablet | iPad
+2 Bike | Bike lock | Bike alarm | Motorbike | Motorcycle | Scooter
+2 Garage | Garage door | Shed | Gate | Front gate
+2 Swimming pool | Pool | Pool alarm | Pool gate
+2 Tsunami warning | Tsunami siren | Tsunami warning system | Flood warning | Flood siren | Bushfire siren
+2 Stopwatch | Timer clock | Sports clock
+2 Seatbelt | Seatbelt warning | Reversing sensor | Parking sensor | Reverse beeper | Truck reversing
+2 Medical alert | Personal alarm | Medical alert button | Panic button | Duress alarm
+2 Fish tank | Aquarium | Incubator | Greenhouse
+2 Diving computer | Dive computer | Scuba computer | Depth gauge
+2 Thermostat | Air conditioner | Heater | Hot water system
+2 Wallet | Key finder | AirTag | Tile tracker | Luggage | Suitcase | Smart luggage
+2 Prison | Jail | Gaol | Police station
+2 Airport | Airport security | Metal detector | Security scanner | Body scanner
+2 Fire station | Fire engine | Fire truck
+2 Nuclear power plant | Power station | Dam | Mine | Mines
+2 Sleep app | Sleep tracker | Smart ring
+2 Rice cooker | Slow cooker | Air fryer | Coffee machine
+2 Water leak detector | Leak detector | Flood sensor
+2 Server room | Data centre | Data center
+3 Seismograph | Earthquake warning | Earthquake alarm | Earthquake early warning
+3 Volcano observatory | Lahar alarm | Volcano warning
+3~ Rooster | Roosters | Rooster crowing | Kookaburra | Kookaburras :: Not a gadget, but nature's own alarm clock. We'll allow it.
+3 Avalanche transceiver | Avalanche beacon | Avalanche alarm
+6 Plato's water clock | Plato's alarm clock | Plato :: The Greek thinker Plato is said to have built a water clock that pushed air through a whistle to wake his students for dawn lessons.
+x Alarm :: That is the alarm itself; name something that has one.
+2 Doorbell | Door bell | Video doorbell | Ring doorbell

@@ -1,0 +1,83 @@
+id: jobs-that-work-weekends
+text: Name a job where people often have to work on weekends.
+category: misc
+flavor: Saturday, Sunday, it's all the same below the surface. The deep never closes for the weekend.
+rules: Any real job where weekend shifts are a normal part of the work.
+---
+1 Chef | Cook | Chefs | Cooks
+1 Waiter | Waitress | Waitstaff | Server | Waiting tables | Wait staff
+1 Shop assistant | Retail worker | Sales assistant | Retail | Shop worker | Salesperson
+1 Nurse | Nurses | Nurce
+1 Doctor | Emergency doctor | ER doctor | Doctors
+1 Police officer | Police | Cop | Policeman | Policewoman | Cops
+1 Firefighter | Fireman | Firie | Firefighters
+1 Barista | Baristas | Coffee maker
+1 Paramedic | Ambo | Ambulance officer | Ambulance driver | Paramedics
+1 Lifeguard | Lifesaver | Surf lifesaver | Pool lifeguard | Lifeguards
+2 Bartender | Barman | Barmaid | Bar staff | Bar worker
+2 Hotel receptionist | Hotel worker | Concierge | Front desk
+2 Housekeeper | Hotel housekeeper | Room attendant
+2 Pilot | Airline pilot
+2 Flight attendant | Cabin crew | Air hostess | Steward
+2 Bus driver | Bus drivers
+2 Train driver | Tram driver
+2 Taxi driver | Uber driver | Rideshare driver | Cab driver
+2 Delivery driver | Food delivery rider | Courier | Delivery rider | Pizza delivery driver
+2 Cinema worker | Usher | Candy bar attendant | Cinema attendant
+2 Referee | Umpire | Sports referee | Ref
+2 Athlete | Footballer | Professional athlete | Sportsperson | Cricketer | Netballer
+2 Coach | Sports coach
+2 Musician | Singer | Band member | Wedding singer
+2 DJ | Disc jockey
+2 Actor | Theatre actor | Performer | Actress
+2 Zookeeper | Zoo keeper
+2 Farmer | Dairy farmer
+2 Real estate agent | Estate agent
+2 Photographer | Wedding photographer
+2 Wedding planner | Event planner | Celebrant | Marriage celebrant
+2 Security guard | Bouncer | Security
+2 Cleaner | Cleaners
+2 Hairdresser | Barber | Hair stylist
+2 Personal trainer | Gym instructor | Fitness instructor
+2 Swimming instructor | Swim teacher | Swimming teacher
+2 Theme park worker | Ride operator
+2 Market stallholder | Stallholder | Market seller
+2 Fast food worker | Fast food crew | McDonald's worker
+2 Supermarket worker | Checkout operator | Cashier | Shelf stacker
+2 Pharmacist | Chemist
+2 Vet | Emergency vet | Veterinarian
+2 Aged care worker | Carer | Nursing home worker | Aged carer
+2 Midwife | Midwives
+2 Journalist | Reporter | Sports reporter | News reporter
+2 Newsreader | TV presenter | Radio host | Presenter
+2 Commentator | Sports commentator
+2 Tour guide
+2 Baker | Bakers
+2 Car salesperson | Car salesman | Car dealer
+2 Kitchen hand | Dishwasher | Dishie
+2 Caterer | Catering staff
+3 Priest | Minister | Pastor | Vicar
+3 Prison officer | Corrections officer
+3 Servo attendant | Petrol station attendant | Service station worker
+3 Event staff | Stadium worker | Event manager | Usher at the footy
+3 Air traffic controller
+3 Ski instructor
+3 Surf instructor
+3 Park ranger | Ranger
+3 Magician | Clown | Children's entertainer | Party entertainer
+3 Roadside assistance | NRMA patrol | RACV patrol | Roadside mechanic
+3 Ferry crew | Deckhand | Ferry master
+3 Jockey | Horse trainer
+3 Groundskeeper | Groundsperson | Groundsman
+4 Florist
+4 Circus performer
+4 Museum attendant | Gallery attendant | Museum guide
+4 Librarian
+4 Fruit picker
+4 Locksmith | Emergency plumber | On-call plumber
+4 Soldier | Sailor
+4 Call centre worker | Triple zero operator | 000 operator
+4 Newsagent
+4 Butcher
+6 Curator | Cricket curator | Pitch curator :: In Australian cricket, the person who prepares the pitch is called the curator, and their work stretches across every match weekend.
+3~ Teacher :: Officially the weekend is free, but all that marking says otherwise.

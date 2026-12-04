@@ -1,0 +1,46 @@
+id: words-starting-with-star
+text: Name a word that starts with "star".
+category: language
+flavor: No stars reach this far down, yet the deep keeps saying words that begin with them.
+rules: Any real English word or common compound that begins with the letters s-t-a-r, such as starfish or start.
+---
+1 Starfish | Star fish | Starfishes | Starfsh
+1 Start | Starts | Started | Starting | Starter | Starters | Strat
+1 Stare | Stares | Stared | Staring
+1 Starve | Starving | Starved | Starvation | Starves
+1 Starlight | Star light | Starlit
+1 Stardust | Star dust
+1 Starry | Starry night
+1 Star | Stars | Starred | Starring
+1 Startle | Startled | Startling | Startles
+1 Starboard | Star board
+2 Starch | Starchy | Starched | Starches
+2 Stargaze | Stargazer | Stargazing | Star gazing | Star gazer
+2 Starling | Starlings
+2 Stark | Starkly | Starker
+2 Starlet | Starlets
+2 Starship | Star ship | Starships
+2 Starstruck | Star struck | Star-struck
+2 Starburst | Star burst | Starbursts
+2 Startup | Start-up | Start up | Startups
+2 Starfruit | Star fruit | Carambola
+2 Star sign | Star signs | Starsign
+2 Star anise | Staranise
+2 Star jump | Star jumps | Starjump | Jumping jack
+2 Starless | Starlike
+2 Starmap | Star map | Star chart
+2 Starshine
+2 Star-spangled | Star spangled | Star Spangled Banner
+2~ Star Wars | Star Trek | Starbucks | Starburst lollies :: Those are names more than plain words, but they do begin with s-t-a-r.
+2 Star player | Star pupil | Star student
+2 Star-crossed | Star crossed
+2 Starter motor | Starter pistol | Starting block | Starting blocks | Starting line | Starting gun
+2 Stardom
+2 Star power | Star quality | Starring role | Star turn
+3 Starveling | Starkness
+3 Starflower | Starwort | Star jasmine | Stargazer lily | Star apple | Star thistle
+3 Starfield | Starscape | Starfire
+3 Starfighter | Starbase | Starfleet
+6 Star-nosed mole | Star nosed mole | Starnose mole :: A North American mole with 22 pink fleshy feelers on its nose; it can find and swallow a snack in under a quarter of a second.
+x Stair | Stairs | Steer | Stern :: Close, but that word does not begin with s-t-a-r.
+x Moon | Sun | Planet | Comet :: Up in the sky, but it does not begin with s-t-a-r.

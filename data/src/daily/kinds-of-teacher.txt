@@ -1,0 +1,97 @@
+id: kinds-of-teacher
+text: Name a kind of teacher.
+category: misc
+flavor: Every school has its favourites. In the drowned schoolhouse, the staff never retire.
+rules: Any kind of teacher, by subject, school level, role or skill taught; instructors and coaches count.
+---
+1 Maths teacher | Math teacher | Mathematics teacher | Maths teachers
+1 English teacher | English teachers
+1 Science teacher | Science teachers
+1 PE teacher | Sport teacher | Gym teacher | Physical education teacher | Sports teacher | PDHPE teacher | Health teacher
+1 Music teacher | Music teachers
+1 Art teacher | Visual arts teacher | Art teachers
+1 Primary school teacher | Primary teacher | Elementary teacher | Grade school teacher | Elementary school teacher
+1 High school teacher | Secondary teacher | Secondary school teacher | Highschool teacher
+1 Kindergarten teacher | Kindy teacher | Kinder teacher | Prep teacher
+1 History teacher | History teachers
+1 Relief teacher | Substitute teacher | Supply teacher | Casual teacher | Sub | Substitute | Casual relief teacher | CRT
+2 Preschool teacher | Early childhood teacher | Daycare teacher | Childcare teacher
+2 Drama teacher
+2 Dance teacher | Ballet teacher | Dance instructor
+2 Geography teacher
+2 Language teacher | Foreign language teacher | Languages teacher
+2 French teacher
+2 Piano teacher
+2 Guitar teacher
+2 Singing teacher | Voice teacher | Voice coach | Vocal coach
+2 Swimming teacher | Swim teacher | Swimming instructor | Swim instructor | Swim coach
+2 Driving instructor | Driving teacher
+2 Special education teacher | Special ed teacher | Special needs teacher | Learning support teacher | Special school teacher
+2 Principal | Headmaster | Headmistress | Headteacher | Head teacher | Head of school
+2 Deputy principal | Deputy head | Assistant principal | Vice principal | Deputy
+2 Class teacher | Classroom teacher | Homeroom teacher | Form teacher | Roll call teacher | Home group teacher
+2 Tutor | Private tutor | Tutors
+2 Lecturer | University lecturer | Uni lecturer
+2 Professor | Prof | Professors
+2 Yoga teacher | Yoga instructor
+2 Ski instructor | Snowboard instructor | Ski teacher
+2 Surf instructor | Surfing teacher | Surf coach
+2 Tennis coach | Tennis teacher
+2 Computer teacher | IT teacher | Technology teacher | Computing teacher | Digital technologies teacher | Coding teacher
+2 Woodwork teacher | Shop teacher | Industrial arts teacher | Metalwork teacher
+2 Cooking teacher | Food tech teacher | Home economics teacher | Home ec teacher | Hospitality teacher | Food technology teacher
+2 Chemistry teacher
+2 Physics teacher
+2 Biology teacher
+2 Economics teacher
+2 ESL teacher | English as a second language teacher | EAL teacher | TESOL teacher | EAL/D teacher | EFL teacher
+2 Teacher librarian | Librarian | School librarian
+2 Teacher's aide | Teacher aide | Teaching assistant | SLSO | Learning support officer | Teachers aide
+2 Student teacher | Prac teacher | Trainee teacher | Pre-service teacher | Practicum teacher
+2 Coach | Sports coach | Footy coach | Netball coach
+2 Martial arts instructor | Karate teacher | Sensei | Taekwondo instructor | Kung fu teacher | Karate instructor
+3 Japanese teacher
+3 Spanish teacher
+3 Italian teacher
+3 German teacher
+3 Chinese teacher | Mandarin teacher
+3 Latin teacher
+3 Violin teacher
+3 Drum teacher | Drumming teacher
+3 Business studies teacher | Commerce teacher | Business teacher
+3 Religion teacher | RE teacher | Scripture teacher | Religious education teacher | SRE teacher
+3 Sunday school teacher
+3 Reading teacher | Reading recovery teacher | Literacy teacher | Phonics teacher
+3 Montessori teacher | Steiner teacher | Waldorf teacher
+3 Home educator | Homeschool teacher | Homeschooling parent
+3 Graduate teacher | New teacher | First-year teacher | Beginning teacher
+3 Personal trainer | PT | Fitness instructor
+3 Riding instructor | Horse riding teacher | Riding teacher
+3 Flight instructor | Flying instructor
+3 Careers adviser | Careers counsellor | Careers teacher | Careers advisor
+3 School counsellor | Counsellor | School psychologist
+3 Year adviser | Year coordinator | Year advisor | Head of year
+3 Band teacher | Band director | Band leader | Conductor
+4 Indonesian teacher
+4 Legal studies teacher
+4 Gifted and talented teacher | GATS teacher | Gifted teacher
+4 Chess coach | Chess teacher
+4 Debating coach | Debating teacher
+4 Head of department | HOD | Faculty head
+4 Distance education teacher | School of the Air teacher | Online teacher
+4 Guru
+4 Governess
+4 Schoolmistress | Schoolmaster | Schoolmarm
+4 Auslan teacher | Sign language teacher
+4 Speech and drama teacher | Elocution teacher | Speech teacher
+4 STEM teacher
+4 Agriculture teacher | Ag teacher
+4 Textiles teacher
+4 Philosophy teacher
+4 Psychology teacher
+4 Pottery teacher | Ceramics teacher
+5 Braille teacher
+5 Docent
+5 Don
+6 Pedagogue :: An old word for a teacher. In ancient Greece, the "paidagogos" was the servant who walked a boy to school and back.
+x Student | Pupil | Class | School | Classroom :: That's who gets taught, or where, not who does the teaching.

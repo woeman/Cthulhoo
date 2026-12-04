@@ -1,0 +1,71 @@
+id: things-you-can-perform
+text: Name something you can perform.
+category: misc
+flavor: A stage lies on the seabed with its curtain still swaying. The audience down here never claps, but it watches.
+rules: Anything that fits "perform a ...", on stage or off: shows, acts, tricks, routines, tasks and procedures.
+---
+1 A song | Song | Songs | Sing a song | Singing | Sing
+1 A dance | Dance | Dances | Dancing | A dance routine | Dance routine | Danse
+1 A magic trick | Magic trick | Magic tricks | Magic | A magic show | Magic show | Magik trick
+1 A play | Play | Plays | A school play | School play | Theatre | Theater
+1 A skit | Skit | Skits | A sketch | Sketch | Comedy sketch
+1 A poem | Poem | Poems | Poetry | Recite a poem | A poetry reading
+1 A concert | Concert | Concerts | A gig | Gig | A show | Show
+1 Stand-up comedy | Stand-up | Stand up comedy | Comedy | Comedy routine | Jokes
+1 A trick | Trick | Tricks | Card trick | Card tricks | Skateboard trick
+1 Surgery | An operation | Operation | Operations | Operate
+2 A speech | Speech | Speeches | Public speaking | A talk
+2 A stunt | Stunt | Stunts | Stunt show
+2 A solo | Solo | A guitar solo | Drum solo
+2 A duet | Duet | Duets
+2 A musical | Musical | Musicals | Musical theatre
+2 A puppet show | Puppet show | Puppets | Puppetry
+2 A rap | Rap | Rapping
+2 A monologue | Monologue | Monolog
+2 An experiment | Experiment | Experiments | Science experiment
+2 CPR | First aid | Mouth-to-mouth | Resuscitation
+2 A cartwheel | Cartwheel | Cartwheels | A handstand | Handstand
+2 A backflip | Backflip | Somersault | A somersault | Flip
+2 A routine | Routine | Gymnastics routine | Floor routine
+2 Karaoke | Karaoky | Karioke
+2 A haka | Haka | The haka
+2 A recital | Recital | Piano recital | Music recital
+2 An encore | Encore
+2 Mime | A mime | Miming
+2 Ballet | A ballet | Ballet dancing
+2 Juggling | A juggling act | Juggle
+2 A circus act | Circus act | Circus | Acrobatics | Trapeze | Tightrope walking | Tightrope
+2 A rescue | Rescue | Rescues
+2 A task | Task | Tasks | A job | Job | Your duties | Duty | Duties
+2 A check | Check | Checks | Safety check | System check
+2 A calculation | Calculation | Calculations | Sum | Sums
+2 A wedding | Wedding | Wedding ceremony | A ceremony | Ceremony
+2 Improv | Improvisation | Theatre sports | Theatresports
+2 An opera | Opera | Operas
+2 A scene | Scene | Scenes
+2 A tap dance | Tap dance | Tap dancing | Tap
+2 Ventriloquism | Ventriloquist act | Ventriloquist
+2 Fire-breathing | Fire breathing | Fire twirling | Fire twirling act
+2 A miracle | Miracle | Miracles
+2 A piece of music | Piece | Music | Symphony | A symphony | Concerto
+2 A drum roll | Drum roll | Drumroll
+2 Busking | Busk | Street performance | Street performing
+2 A lap of honour | Lap of honour | Victory lap
+2 Tricks on a bike | BMX tricks | Bike tricks | Wheelie | A wheelie
+2 Yo-yo tricks | Yo-yo trick | Around the world | Walk the dog
+2 A slam dunk | Slam dunk | Dunk
+2 A pirouette | Pirouette | Pirouettes
+2 Cheerleading | A cheer | Cheer | Cheer routine
+2 Hip hop | Breakdance | Breakdancing | Breaking
+2 A comedy show | Comedy show
+3 An audit | Audit | Audits
+3 A test | Test | Tests | A blood test | Blood test
+3 A transplant | Transplant | Heart transplant
+3 A ritual | Ritual | Rituals
+3 A soliloquy | Soliloquy
+3 An aria | Aria | Arias
+3 A sonata | Sonata
+3 An overture | Overture
+3 Sleight of hand | Sleight-of-hand | Close-up magic
+6 A Kabuki play | Kabuki :: A traditional Japanese theatre form over 400 years old, with bold make-up and dramatic poses called mie, performed by all-male casts.
+x Perform | Performer | Stage | Audience | Actor :: That's who or where. What gets performed?

@@ -1,0 +1,58 @@
+id: famous-fountains
+text: Name a famous fountain.
+category: geography
+flavor: Throw a coin into the water and make a wish. Down here, every coin ever thrown comes to rest.
+rules: Any famous named fountain anywhere in the world, by its usual name; the city alone does not count.
+---
+1 Trevi Fountain | Trevi | Fontana di Trevi | Trevi fountain | Trevvi Fountain | Treevi Fountain
+1 Bellagio Fountains | Fountains of Bellagio | Bellagio | Bellagio fountain | Belagio fountains
+1 Dubai Fountain | The Dubai Fountain | Burj Khalifa fountain | Dubai fountains
+1 El Alamein Fountain | El Alamein | Kings Cross fountain | Kings Cross Fountain | El Alamain Fountain
+1 Archibald Fountain | Archibald | Archibald fountain | Archibold Fountain
+1 Manneken Pis | Mannekin Pis | Manikin Pis
+1 Jet d'Eau | Jet d'eau | Geneva fountain | Jet deau | Geneva Water Jet
+1 Buckingham Fountain | Clarence Buckingham Memorial Fountain | Buckingham fountain Chicago
+2 Fountain of the Four Rivers | Four Rivers Fountain | Fontana dei Quattro Fiumi | Bernini's fountain
+2 Trafalgar Square fountains | Trafalgar Square fountain
+2 Shaftesbury Memorial Fountain | Eros | Eros statue | Piccadilly Circus fountain
+2 Diana Memorial Fountain | Princess Diana Memorial Fountain | Diana fountain
+2 Crown Fountain | Crown fountain Chicago
+2 Captain Cook Memorial Jet | Captain Cook Jet | Lake Burley Griffin fountain | Canberra jet
+2 Fontaine Saint-Michel | Saint-Michel fountain | St Michel fountain
+2 Fontaine des Innocents | Fountain of the Innocents
+2 Fountains of Versailles | Versailles fountains | Latona Fountain | Apollo Fountain
+2 Peterhof fountains | Peterhof | Samson Fountain | Grand Cascade
+2 Magic Fountain of Montjuïc | Magic Fountain | Montjuic fountain | Font màgica
+2 Fountain of Neptune | Neptune Fountain | Fontana del Nettuno
+2 Fontana della Barcaccia | Barcaccia | Spanish Steps fountain
+2 Fontana del Tritone | Triton Fountain
+2 Fountain of Wealth | Suntec fountain
+2 Banpo Bridge Rainbow Fountain | Moonlight Rainbow Fountain | Banpo Bridge fountain
+2 King Fahd's Fountain | King Fahd Fountain | Jeddah Fountain
+2 Bethesda Fountain | Angel of the Waters
+2 Fountain of Time | Pulitzer Fountain | Revson Fountain
+2 Washington Square fountain | Washington Square Park fountain
+2 Swann Memorial Fountain | Swann Fountain
+2 J.C. Nichols Memorial Fountain | JC Nichols Fountain | Nichols Fountain
+2 Stravinsky Fountain | Fontaine Stravinsky
+2 Medici Fountain | Fontaine Médicis | Fontaine Medicis
+2 Neptunbrunnen | Neptune Fountain Berlin
+2 Schöner Brunnen | Schoner Brunnen | Beautiful Fountain
+2 Court of the Lions | Fountain of Lions | Alhambra fountain | Lion Fountain
+2 Turtle Fountain | Fontana delle Tartarughe
+2 Fontana dell'Acqua Paola | Il Fontanone | Acqua Paola
+2 Fontana Pretoria | Pretoria Fountain
+2 Fontana delle Api | Fountain of the Bees
+2 Fontana Maggiore
+2 Forsyth Park Fountain | Forsyth Fountain
+2 Keller Fountain | Ira Keller Fountain
+2 Unisphere
+2 Three Rivers Fountain | Victoria Square fountain | Adelaide fountain
+2 Hochgurtel Fountain | Exhibition Gardens fountain
+2 Nasoni | Nasone | Rome drinking fountains
+2~ Fountain of Youth :: Only a legend, though a park in Florida really does sell water from one. Fair enough.
+6 Wallace fountains | Wallace fountain | Fontaine Wallace :: Paris's green cast-iron drinking fountains, gifted by Englishman Richard Wallace in 1872, still give free water in the streets.
+x Cloud Gate | The Bean :: That is a giant mirrored sculpture, with no water at all.
+x Wishing well :: A well is dug down to water, not a fountain.
+x Niagara Falls | Waterfall :: That is a waterfall, not a fountain.
+x Old Faithful | Geyser :: That is a natural geyser; we want built fountains.

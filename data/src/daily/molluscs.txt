@@ -1,0 +1,94 @@
+id: molluscs
+text: Name a mollusc.
+category: nature
+flavor: Soft bodies, hard shells, and some with no shell at all. They slide across the seabed in the dark.
+rules: Any snail, slug, shellfish, octopus, squid or other mollusc, by its common name, on land or in the sea.
+---
+1 Snail | Snails | Garden snail | Land snail | Snale | Snial
+1 Slug | Slugs | Garden slug | Leopard slug
+1 Octopus | Octopuses | Octopi | Octopusses | Octapus | Octopus's | Common octopus
+1 Squid | Squids | Calamari | Sqiud
+1 Oyster | Oysters | Rock oyster | Sydney rock oyster | Pacific oyster | Pearl oyster | Oister
+1 Mussel | Mussels | Blue mussel | Green-lipped mussel | Green lipped mussel | Muscle | Muscles | Mussle
+1 Clam | Clams | Giant clam | Quahog
+1 Scallop | Scallops | Scollop | Scalop
+2 Cuttlefish | Cuttle fish | Giant cuttlefish | Cutlefish | Cuttlefsh
+2 Nautilus | Chambered nautilus | Nautiluses | Nautalis | Nautilis
+2 Abalone | Abalones | Paua | Ormer | Abalonie | Abelone
+2 Cockle | Cockles | Cockel
+2 Pipi | Pipis | Pippi | Pippies | Surf clam
+2 Periwinkle | Winkle | Winkles | Periwinkles
+2 Whelk | Whelks | Welk
+2 Limpet | Limpets | Limpit
+2 Conch | Conch shell | Queen conch | Conk
+2 Cowrie | Cowry | Cowries | Cowrie shell | Tiger cowrie
+2 Sea slug | Sea slugs
+2 Nudibranch | Nudibranchs | Nudibranck | Nudibrank
+2 Sea hare | Sea hares
+2 Blue-ringed octopus | Blue ringed octopus | Blue ring octopus | Blue-ring octopus
+2 Giant squid | Giant squids
+2 Colossal squid
+2 Vampire squid | Vampire squids
+2 Dumbo octopus | Dumbo octopuses
+2 Giant Pacific octopus | Giant octopus
+2 Mimic octopus
+2 Cone snail | Cone shell | Cone snails
+2 Sea snail | Sea snails | Marine snail
+2 Freshwater snail | Pond snail | Water snail | Ramshorn snail | Apple snail | Mystery snail
+2 Giant African land snail | Giant African snail | African land snail
+2 Escargot | Roman snail | Burgundy snail | Edible snail
+2 Banana slug | Banana slugs
+2 Chiton | Chitons | Coat-of-mail shell
+2 Tusk shell | Tusk shells | Tooth shell | Scaphopod
+2 Shipworm | Ship worm | Teredo | Naval shipworm
+2 Geoduck | Geoduc | Gooey duck | Goeduck
+2 Razor clam | Razor shell | Razorfish | Razor fish
+2 Argonaut | Paper nautilus | Paper nautiluses
+2 Sea butterfly | Pteropod | Sea angel | Sea butterflies
+2 Bivalve | Bivalves
+2 Gastropod | Gastropods | Gastropoda
+2 Cephalopod | Cephalopods | Cephalopoda
+2 Ammonite | Ammonites | Amonite
+2 Belemnite | Belemnites
+3 Cockscomb oyster | Coxcomb oyster
+3 Pearl mussel | Freshwater mussel | Freshwater pearl mussel
+3+ Zebra mussel | Quagga mussel
+3 Venus clam | Venus shell
+3 Trochus | Top shell | Top snail
+3 Turban shell | Turban snail | Turbo
+3 Murex | Murex snail | Rock snail
+3 Moon snail | Moon shell | Necklace shell
+3 Olive shell | Olive snail
+3 Auger shell | Auger snail
+3 Volute | Volutes | Baler shell | Bailer shell
+3 Triton | Triton's trumpet | Giant triton
+3 Helmet shell
+3 Spanish dancer
+3 Blue dragon | Glaucus | Blue sea slug | Sea swallow
+3 Pen shell | Fan mussel
+3 Ark clam | Ark shell
+3 Jingle shell
+3 Thorny oyster
+3 Flying squid | Humboldt squid | Jumbo squid
+3 Bobtail squid | Hawaiian bobtail squid
+3 Glass squid
+3 Firefly squid
+3 Southern calamari | Southern calamary
+3 Seven-arm octopus | Seven arm octopus
+3 Coconut octopus | Veined octopus
+3 Wonderpus
+3 Flamboyant cuttlefish
+3 Monoplacophoran | Neopilina
+3 Solenogaster | Aplacophoran
+3 Sea lemon
+3+ Lettuce sea slug | Leaf sheep
+3 Semi-slug | Semislug
+3 Keeled slug
+3 Amber snail
+3 Glass snail
+6 Scaly-foot snail | Scaly foot snail | Scaly-foot gastropod | Volcano snail :: A deep-sea snail from hot vents in the Indian Ocean whose foot is armoured with plates of iron sulfide.
+x Starfish | Sea star | Sea urchin | Sea cucumber :: These are echinoderms, a different group from molluscs.
+x Crab | Lobster | Prawn | Shrimp | Barnacle | Crayfish :: These are crustaceans, not molluscs.
+x Jellyfish | Coral | Sea anemone :: These are cnidarians, not molluscs.
+x Earthworm | Worm | Leech :: Worms are a separate group, not molluscs.
+x Hermit crab :: A crab living in a borrowed snail shell, but still a crab.
