@@ -819,7 +819,10 @@
   },
   {
    "answer": "Serape",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Sarape"
+   ]
   },
   {
    "answer": "Tamale",
@@ -935,6 +938,442 @@
    "aliases": [
     "Rancheros"
    ]
+  },
+  {
+   "answer": "Guerrillero",
+   "tier": 4
+  },
+  {
+   "answer": "Pistolero",
+   "tier": 4
+  },
+  {
+   "answer": "Bandido",
+   "tier": 4,
+   "aliases": [
+    "Bandito"
+   ]
+  },
+  {
+   "answer": "Vaquero",
+   "tier": 4
+  },
+  {
+   "answer": "Remuda",
+   "tier": 4
+  },
+  {
+   "answer": "Presidio",
+   "tier": 4
+  },
+  {
+   "answer": "Alcalde",
+   "tier": 4
+  },
+  {
+   "answer": "Doubloon",
+   "tier": 4
+  },
+  {
+   "answer": "Peso",
+   "tier": 4
+  },
+  {
+   "answer": "Majordomo",
+   "tier": 4
+  },
+  {
+   "answer": "Duenna",
+   "tier": 4
+  },
+  {
+   "answer": "Infanta",
+   "tier": 4
+  },
+  {
+   "answer": "Infante",
+   "tier": 4
+  },
+  {
+   "answer": "Compadre",
+   "tier": 4
+  },
+  {
+   "answer": "Muchacho",
+   "tier": 4
+  },
+  {
+   "answer": "Chico",
+   "tier": 4
+  },
+  {
+   "answer": "Chica",
+   "tier": 4
+  },
+  {
+   "answer": "Mestizo",
+   "tier": 4
+  },
+  {
+   "answer": "Criollo",
+   "tier": 4
+  },
+  {
+   "answer": "Latino",
+   "tier": 4
+  },
+  {
+   "answer": "Latina",
+   "tier": 4
+  },
+  {
+   "answer": "Chicano",
+   "tier": 4
+  },
+  {
+   "answer": "Caudillo",
+   "tier": 4
+  },
+  {
+   "answer": "Camarilla",
+   "tier": 4
+  },
+  {
+   "answer": "Cordillera",
+   "tier": 4
+  },
+  {
+   "answer": "Altiplano",
+   "tier": 4
+  },
+  {
+   "answer": "Llano",
+   "tier": 4
+  },
+  {
+   "answer": "Saguaro",
+   "tier": 4
+  },
+  {
+   "answer": "Ocotillo",
+   "tier": 4
+  },
+  {
+   "answer": "Jojoba",
+   "tier": 4
+  },
+  {
+   "answer": "Marijuana",
+   "tier": 4,
+   "aliases": [
+    "Marihuana"
+   ]
+  },
+  {
+   "answer": "Garbanzo",
+   "tier": 4
+  },
+  {
+   "answer": "Dulce de leche",
+   "tier": 4
+  },
+  {
+   "answer": "Horchata",
+   "tier": 4
+  },
+  {
+   "answer": "Ceviche",
+   "tier": 4
+  },
+  {
+   "answer": "Sofrito",
+   "tier": 4
+  },
+  {
+   "answer": "Tostada",
+   "tier": 4
+  },
+  {
+   "answer": "Taqueria",
+   "tier": 4
+  },
+  {
+   "answer": "Salsa verde",
+   "tier": 4
+  },
+  {
+   "answer": "Mole sauce",
+   "tier": 4
+  },
+  {
+   "answer": "Cerveza",
+   "tier": 4
+  },
+  {
+   "answer": "Quinceañera",
+   "tier": 4
+  },
+  {
+   "answer": "Habanera",
+   "tier": 4
+  },
+  {
+   "answer": "Corrida",
+   "tier": 4
+  },
+  {
+   "answer": "Banderilla",
+   "tier": 4
+  },
+  {
+   "answer": "Rancher",
+   "tier": 4
+  },
+  {
+   "answer": "Ranchero",
+   "tier": 4
+  },
+  {
+   "answer": "Loco weed",
+   "tier": 4
+  },
+  {
+   "answer": "Pinto beans",
+   "tier": 4
+  },
+  {
+   "answer": "Albacore",
+   "tier": 4
+  },
+  {
+   "answer": "Hasta la vista",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Used in English, though it still carries its Spanish passport. The deep waves it through."
+    }
+   ]
+  },
+  {
+   "answer": "Hasta la vista baby",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Used in English, though it still carries its Spanish passport. The deep waves it through."
+    }
+   ]
+  },
+  {
+   "answer": "Hasta luego",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Used in English, though it still carries its Spanish passport. The deep waves it through."
+    }
+   ]
+  },
+  {
+   "answer": "Gracias",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Used in English, though it still carries its Spanish passport. The deep waves it through."
+    }
+   ]
+  },
+  {
+   "answer": "Hola",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Used in English, though it still carries its Spanish passport. The deep waves it through."
+    }
+   ]
+  },
+  {
+   "answer": "Que sera sera",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Used in English, though it still carries its Spanish passport. The deep waves it through."
+    }
+   ]
+  },
+  {
+   "answer": "Mi casa es su casa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Used in English, though it still carries its Spanish passport. The deep waves it through."
+    }
+   ]
+  },
+  {
+   "answer": "Arriba",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Used in English, though it still carries its Spanish passport. The deep waves it through."
+    }
+   ]
+  },
+  {
+   "answer": "Andale",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Used in English, though it still carries its Spanish passport. The deep waves it through."
+    }
+   ]
+  },
+  {
+   "answer": "Vamos",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Used in English, though it still carries its Spanish passport. The deep waves it through."
+    }
+   ]
+  },
+  {
+   "answer": "No problemo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Used in English, though it still carries its Spanish passport. The deep waves it through."
+    }
+   ]
+  },
+  {
+   "answer": "Flamingo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Portuguese or Spanish, the dictionaries argue. The deep sides with you."
+    }
+   ]
+  },
+  {
+   "answer": "Albatross",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Portuguese or Spanish, the dictionaries argue. The deep sides with you."
+    }
+   ]
+  },
+  {
+   "answer": "Molasses",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Portuguese or Spanish, the dictionaries argue. The deep sides with you."
+    }
+   ]
+  },
+  {
+   "answer": "Commando",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Portuguese or Spanish, the dictionaries argue. The deep sides with you."
+    }
+   ]
+  },
+  {
+   "answer": "Veranda",
+   "tier": 4,
+   "aliases": [
+    "Verandah"
+   ],
+   "lenient": [
+    {
+     "line": "Portuguese or Spanish, the dictionaries argue. The deep sides with you."
+    }
+   ]
+  },
+  {
+   "answer": "Chia",
+   "tier": 4
+  },
+  {
+   "answer": "Jicama",
+   "tier": 4
+  },
+  {
+   "answer": "Chayote",
+   "tier": 4
+  },
+  {
+   "answer": "Torero",
+   "tier": 4
+  },
+  {
+   "answer": "Marimba",
+   "tier": 4
+  },
+  {
+   "answer": "Maracas",
+   "tier": 4,
+   "aliases": [
+    "Maraca"
+   ]
+  },
+  {
+   "answer": "Ten-gallon hat",
+   "tier": 4
+  },
+  {
+   "answer": "Creole",
+   "tier": 4
+  },
+  {
+   "answer": "Cherimoya",
+   "tier": 4
+  },
+  {
+   "answer": "Mole",
+   "tier": 4
+  },
+  {
+   "answer": "Flan",
+   "tier": 4
+  },
+  {
+   "answer": "Pozole",
+   "tier": 4
+  },
+  {
+   "answer": "Carnitas",
+   "tier": 4
+  },
+  {
+   "answer": "Jamón",
+   "tier": 4
+  },
+  {
+   "answer": "Manchego",
+   "tier": 4
+  },
+  {
+   "answer": "Mosey",
+   "tier": 4
+  },
+  {
+   "answer": "Telenovela",
+   "tier": 4
+  },
+  {
+   "answer": "Reggaeton",
+   "tier": 4
+  },
+  {
+   "answer": "Paseo",
+   "tier": 4
+  },
+  {
+   "answer": "Alameda",
+   "tier": 4
   }
  ],
  "traps": [
@@ -947,6 +1386,21 @@
     "Mexico"
    ],
    "reason": "Which word? The deep wants an example."
+  },
+  {
+   "answer": "Fiancé",
+   "aliases": [
+    "Ballet",
+    "Croissant",
+    "Kindergarten",
+    "Spaghetti",
+    "Karaoke",
+    "Tsunami",
+    "Safari",
+    "Kayak",
+    "Opera"
+   ],
+   "reason": "Borrowed, but from another language, not Spanish."
   }
  ],
  "section": "Borrowed words"

@@ -43,7 +43,11 @@
     "Natal chart",
     "Western astrology",
     "Reading the stars",
-    "Zodiac"
+    "Zodiac",
+    "Stars",
+    "Sun sign",
+    "Moon sign",
+    "Rising sign"
    ],
    "tier": 1
   },
@@ -70,7 +74,12 @@
     "Tasseomancy",
     "Coffee grounds",
     "Reading coffee grounds",
-    "Turkish coffee reading"
+    "Turkish coffee reading",
+    "Coffee reading",
+    "Coffee cup reading",
+    "Kahve falı",
+    "Tea cup reading",
+    "Turkish coffee"
    ],
    "tier": 1
   },
@@ -237,7 +246,9 @@
    "answer": "Oracle bones",
    "aliases": [
     "Pyromancy",
-    "Plastromancy"
+    "Plastromancy",
+    "Fire gazing",
+    "Fire scrying"
    ],
    "tier": 2
   },
@@ -300,7 +311,8 @@
     "Candle wax",
     "Wax dripping",
     "Lead pouring",
-    "Bleigiessen"
+    "Bleigiessen",
+    "Candle reading"
    ],
    "tier": 2
   },
@@ -360,7 +372,10 @@
    "tier": 3,
    "aliases": [
     "Clairvoyant",
-    "Second sight"
+    "Second sight",
+    "Clairaudience",
+    "Clairsentience",
+    "Sixth sense"
    ]
   },
   {
@@ -487,7 +502,8 @@
     "Ifa divination",
     "Opele",
     "Merindinlogun",
-    "Dilogun"
+    "Dilogun",
+    "Diloggún"
    ],
    "tier": 3
   },
@@ -697,7 +713,11 @@
   },
   {
    "answer": "Nephomancy",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Cloud reading",
+    "Cloud divination"
+   ]
   },
   {
    "answer": "Oenomancy",
@@ -780,7 +800,10 @@
   },
   {
    "answer": "Tephramancy",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Tephromancy"
+   ]
   },
   {
    "answer": "Theomancy",
@@ -1190,6 +1213,548 @@
     "Cowrie shell divination",
     "Cowries"
    ]
+  },
+  {
+   "answer": "Pessomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Gelomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Macharomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Ololygmancy",
+   "tier": 4
+  },
+  {
+   "answer": "Papyromancy",
+   "tier": 4
+  },
+  {
+   "answer": "Scatomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Xenomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Anemomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Anthomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Cyclomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Dendromancy",
+   "tier": 4
+  },
+  {
+   "answer": "Hieromancy",
+   "tier": 4
+  },
+  {
+   "answer": "Idolomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Lychnomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Nephelomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Oculomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Ossomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Pedomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Sortilege",
+   "tier": 4
+  },
+  {
+   "answer": "Stolisomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Axinomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Scyphomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Sternomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Retromancy",
+   "tier": 4
+  },
+  {
+   "answer": "Kephalonomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Ceroscopy",
+   "tier": 4
+  },
+  {
+   "answer": "Tin pouring",
+   "tier": 4,
+   "aliases": [
+    "Uudenvuodentina"
+   ]
+  },
+  {
+   "answer": "Shoe throwing",
+   "tier": 4,
+   "aliases": [
+    "Shoe toss"
+   ]
+  },
+  {
+   "answer": "Pea pod",
+   "tier": 4,
+   "aliases": [
+    "Nine peas"
+   ]
+  },
+  {
+   "answer": "Kale pulling",
+   "tier": 4
+  },
+  {
+   "answer": "Bobbing for apples",
+   "tier": 4,
+   "aliases": [
+    "Apple bobbing"
+   ]
+  },
+  {
+   "answer": "Chinese almanac",
+   "tier": 4,
+   "aliases": [
+    "Tong Shu",
+    "Tung Shing"
+   ]
+  },
+  {
+   "answer": "Nine Star Ki",
+   "tier": 4
+  },
+  {
+   "answer": "Lo Shu square",
+   "tier": 4
+  },
+  {
+   "answer": "Human Design",
+   "tier": 4
+  },
+  {
+   "answer": "Akashic records",
+   "tier": 4
+  },
+  {
+   "answer": "Remote viewing",
+   "tier": 4
+  },
+  {
+   "answer": "Spirit box",
+   "tier": 4
+  },
+  {
+   "answer": "Mediumship",
+   "tier": 4
+  },
+  {
+   "answer": "Trance",
+   "tier": 4
+  },
+  {
+   "answer": "Witch of Endor",
+   "tier": 4
+  },
+  {
+   "answer": "Oracle of Apollo",
+   "tier": 4
+  },
+  {
+   "answer": "Tea leaf reader",
+   "tier": 4
+  },
+  {
+   "answer": "Weather forecast",
+   "tier": 4,
+   "aliases": [
+    "Weather forecasting"
+   ],
+   "lenient": [
+    {
+     "line": "Science rather than sorcery, but it's still telling the future. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Opinion poll",
+   "tier": 4,
+   "aliases": [
+    "Opinion polls",
+    "Polling"
+   ],
+   "lenient": [
+    {
+     "line": "Science rather than sorcery, but it's still telling the future. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Prediction market",
+   "tier": 4,
+   "aliases": [
+    "Prediction markets"
+   ],
+   "lenient": [
+    {
+     "line": "Science rather than sorcery, but it's still telling the future. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Betting odds",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Science rather than sorcery, but it's still telling the future. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Delphi method",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Science rather than sorcery, but it's still telling the future. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Futurology",
+   "tier": 4,
+   "aliases": [
+    "Futurism"
+   ],
+   "lenient": [
+    {
+     "line": "Science rather than sorcery, but it's still telling the future. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mani the parakeet",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An animal oracle picking football winners. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Achilles the cat",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An animal oracle picking football winners. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Palantír",
+   "tier": 4,
+   "aliases": [
+    "Seeing stone"
+   ],
+   "lenient": [
+    {
+     "line": "Fiction's own way of peeking ahead. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mirror of Galadriel",
+   "tier": 4,
+   "aliases": [
+    "Galadriel's mirror"
+   ],
+   "lenient": [
+    {
+     "line": "Fiction's own way of peeking ahead. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Precogs",
+   "tier": 4,
+   "aliases": [
+    "Precog"
+   ],
+   "lenient": [
+    {
+     "line": "Fiction's own way of peeking ahead. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Crystals",
+   "tier": 4,
+   "aliases": [
+    "Crystal",
+    "Crystal healing"
+   ],
+   "lenient": [
+    {
+     "line": "More for healing than foretelling, but they sit beside the tarot cards. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Enneagram",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It reads character rather than the future. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Myers-Briggs",
+   "tier": 4,
+   "aliases": [
+    "MBTI"
+   ],
+   "lenient": [
+    {
+     "line": "It reads character rather than the future. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Personality test",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It reads character rather than the future. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kipper cards",
+   "tier": 4
+  },
+  {
+   "answer": "Sibilla cards",
+   "tier": 4,
+   "aliases": [
+    "Sibilla"
+   ]
+  },
+  {
+   "answer": "Angel numbers",
+   "tier": 4
+  },
+  {
+   "answer": "Mirror hours",
+   "tier": 4,
+   "aliases": [
+    "Mirror hour"
+   ]
+  },
+  {
+   "answer": "Obi divination",
+   "tier": 4
+  },
+  {
+   "answer": "Solar return",
+   "tier": 4
+  },
+  {
+   "answer": "Transits",
+   "tier": 4
+  },
+  {
+   "answer": "Synastry",
+   "tier": 4
+  },
+  {
+   "answer": "Tibetan astrology",
+   "tier": 4
+  },
+  {
+   "answer": "Mahabote",
+   "tier": 4,
+   "aliases": [
+    "Burmese astrology"
+   ]
+  },
+  {
+   "answer": "Qi Men Dun Jia",
+   "tier": 4,
+   "aliases": [
+    "Qimen"
+   ]
+  },
+  {
+   "answer": "Da Liu Ren",
+   "tier": 4,
+   "aliases": [
+    "Liu Ren"
+   ]
+  },
+  {
+   "answer": "Plum Blossom numerology",
+   "tier": 4,
+   "aliases": [
+    "Mei Hua Yi Shu"
+   ]
+  },
+  {
+   "answer": "Raml",
+   "tier": 4,
+   "aliases": [
+    "Ilm al-raml"
+   ]
+  },
+  {
+   "answer": "Tripudium",
+   "tier": 4,
+   "aliases": [
+    "Sacred chickens"
+   ]
+  },
+  {
+   "answer": "Theriomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Batrachomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Floromancy",
+   "tier": 4
+  },
+  {
+   "answer": "Heliomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Psephomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Haematomancy",
+   "tier": 4,
+   "aliases": [
+    "Hematomancy"
+   ]
+  },
+  {
+   "answer": "Splanchnomancy",
+   "tier": 4
+  },
+  {
+   "answer": "Mystic Meg",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A seer, not a method, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Baba Vanga",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A seer, not a method, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Edgar Cayce",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A seer, not a method, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Cassandra",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A seer, not a method, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tiresias",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A seer, not a method, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Merlin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A seer, not a method, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mother Shipton",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A seer, not a method, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Professor Trelawney",
+   "tier": 4,
+   "aliases": [
+    "Trelawney"
+   ],
+   "lenient": [
+    {
+     "line": "A seer, not a method, but the deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1204,6 +1769,17 @@
     "Witch"
    ],
    "reason": "Which method? The deep wants a name."
+  },
+  {
+   "answer": "Horseshoe",
+   "aliases": [
+    "Four-leaf clover",
+    "Rabbit's foot",
+    "Lucky charm",
+    "Amulet",
+    "Talisman"
+   ],
+   "reason": "A charm for luck, not a way to see ahead."
   }
  ],
  "section": "Cognition"

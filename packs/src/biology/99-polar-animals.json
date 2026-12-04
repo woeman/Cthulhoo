@@ -12,7 +12,9 @@
     "Ice bear",
     "White bear",
     "Nanook",
-    "Nanuq"
+    "Nanuq",
+    "Arctic bear",
+    "Snow bear"
    ],
    "tier": 1
   },
@@ -34,7 +36,15 @@
     "Gentoo",
     "Chinstrap",
     "Adelie",
-    "Emperor"
+    "Emperor",
+    "Snares penguin",
+    "Erect-crested penguin",
+    "Yellow-eyed penguin",
+    "Hoiho",
+    "Fiordland penguin",
+    "Tawaki",
+    "Northern rockhopper penguin",
+    "Magellanic penguin"
    ],
    "tier": 1
   },
@@ -251,7 +261,12 @@
     "South polar skua",
     "Great skua",
     "Jaeger",
-    "Pomarine skua"
+    "Pomarine skua",
+    "Arctic skua",
+    "Long-tailed skua",
+    "Parasitic jaeger",
+    "Long-tailed jaeger",
+    "Brown skua"
    ],
    "tier": 2
   },
@@ -361,7 +376,8 @@
   {
    "answer": "Arctic ground squirrel",
    "aliases": [
-    "Siksik"
+    "Siksik",
+    "Arctic squirrel"
    ],
    "tier": 3
   },
@@ -1057,6 +1073,345 @@
   {
    "answer": "Blackfly",
    "tier": 3
+  },
+  {
+   "answer": "Antarctic prion",
+   "tier": 4
+  },
+  {
+   "answer": "Antarctic petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Kerguelen petrel",
+   "tier": 4
+  },
+  {
+   "answer": "White-chinned petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Arctic warbler",
+   "tier": 4
+  },
+  {
+   "answer": "Bluethroat",
+   "tier": 4
+  },
+  {
+   "answer": "Northern wheatear",
+   "tier": 4,
+   "aliases": [
+    "Wheatear"
+   ]
+  },
+  {
+   "answer": "Crystal krill",
+   "tier": 4,
+   "aliases": [
+    "Ice krill"
+   ]
+  },
+  {
+   "answer": "Antarctic minke whale",
+   "tier": 4
+  },
+  {
+   "answer": "Southern bottlenose whale",
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy right whale",
+   "tier": 4
+  },
+  {
+   "answer": "Spectacled porpoise",
+   "tier": 4
+  },
+  {
+   "answer": "Arctic lamprey",
+   "tier": 4
+  },
+  {
+   "answer": "Antarctic sea star",
+   "tier": 4
+  },
+  {
+   "answer": "Antarctic sea urchin",
+   "tier": 4
+  },
+  {
+   "answer": "Antarctic cod",
+   "tier": 4
+  },
+  {
+   "answer": "Antarctic jellyfish",
+   "tier": 4
+  },
+  {
+   "answer": "Stygiomedusa",
+   "tier": 4,
+   "aliases": [
+    "Giant phantom jelly"
+   ]
+  },
+  {
+   "answer": "Humboldt penguin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A penguin of warmer shores, nowhere near the ice. The deep lets the family in."
+    }
+   ]
+  },
+  {
+   "answer": "African penguin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A penguin of warmer shores, nowhere near the ice. The deep lets the family in."
+    }
+   ]
+  },
+  {
+   "answer": "Galapagos penguin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A penguin of warmer shores, nowhere near the ice. The deep lets the family in."
+    }
+   ]
+  },
+  {
+   "answer": "Little penguin",
+   "tier": 4,
+   "aliases": [
+    "Fairy penguin",
+    "Little blue penguin"
+   ],
+   "lenient": [
+    {
+     "line": "A penguin of warmer shores, nowhere near the ice. The deep lets the family in."
+    }
+   ]
+  },
+  {
+   "answer": "Lynx",
+   "tier": 4,
+   "aliases": [
+    "Canada lynx",
+    "Eurasian lynx"
+   ],
+   "lenient": [
+    {
+     "line": "More forest than tundra, but it wanders north. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Snowshoe hare",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More forest than tundra, but it wanders north. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Sable",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More forest than tundra, but it wanders north. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Pine marten",
+   "tier": 4,
+   "aliases": [
+    "Marten"
+   ],
+   "lenient": [
+    {
+     "line": "More forest than tundra, but it wanders north. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mink",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More forest than tundra, but it wanders north. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Wood bison",
+   "tier": 4,
+   "aliases": [
+    "Bison"
+   ],
+   "lenient": [
+    {
+     "line": "More forest than tundra, but it wanders north. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Shoggoth",
+   "tier": 4,
+   "aliases": [
+    "Shoggoths"
+   ],
+   "lenient": [
+    {
+     "line": "Lovecraft's Antarctic horrors, asleep beneath the Mountains of Madness. The deep knows them well."
+    }
+   ]
+  },
+  {
+   "answer": "Elder Thing",
+   "tier": 4,
+   "aliases": [
+    "Elder Things",
+    "Old Ones"
+   ],
+   "lenient": [
+    {
+     "line": "Lovecraft's Antarctic horrors, asleep beneath the Mountains of Madness. The deep knows them well."
+    }
+   ]
+  },
+  {
+   "answer": "Pingu",
+   "tier": 4,
+   "aliases": [
+    "Penguins of Madagascar",
+    "Skipper",
+    "Feathers McGraw",
+    "Kowalski"
+   ],
+   "lenient": [
+    {
+     "line": "A creature of fiction's cold ends. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mumble",
+   "tier": 4,
+   "aliases": [
+    "Happy Feet"
+   ],
+   "lenient": [
+    {
+     "line": "A creature of fiction's cold ends. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Iorek Byrnison",
+   "tier": 4,
+   "aliases": [
+    "Armoured bear",
+    "Armored bear",
+    "Panserbjørn"
+   ],
+   "lenient": [
+    {
+     "line": "A creature of fiction's cold ends. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Rudolph",
+   "tier": 4,
+   "aliases": [
+    "Rudolph the Red-Nosed Reindeer"
+   ],
+   "lenient": [
+    {
+     "line": "A creature of fiction's cold ends. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tauntaun",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A creature of fiction's cold ends. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Wampa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A creature of fiction's cold ends. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Antarctic tern",
+   "tier": 4
+  },
+  {
+   "answer": "South Georgia shag",
+   "tier": 4
+  },
+  {
+   "answer": "South Georgia pintail",
+   "tier": 4
+  },
+  {
+   "answer": "Northern bottlenose whale",
+   "tier": 4
+  },
+  {
+   "answer": "Sub-Antarctic fur seal",
+   "tier": 4
+  },
+  {
+   "answer": "Snow sheep",
+   "tier": 4
+  },
+  {
+   "answer": "Wolffish",
+   "tier": 4,
+   "aliases": [
+    "Atlantic wolffish",
+    "Spotted wolffish"
+   ]
+  },
+  {
+   "answer": "Greenland cod",
+   "tier": 4
+  },
+  {
+   "answer": "Arctic flounder",
+   "tier": 4
+  },
+  {
+   "answer": "Notothen",
+   "tier": 4,
+   "aliases": [
+    "Emerald rockcod"
+   ]
+  },
+  {
+   "answer": "Arctic krill",
+   "tier": 4
+  },
+  {
+   "answer": "Wolf spider",
+   "tier": 4,
+   "aliases": [
+    "Arctic wolf spider"
+   ]
   }
  ],
  "traps": [
@@ -1075,9 +1430,31 @@
    "aliases": [
     "Woolly mammoth",
     "Sabre-tooth tiger",
-    "Yeti"
+    "Yeti",
+    "Steller's sea cow",
+    "Sea cow",
+    "Great auk"
    ],
    "reason": "Long gone, or never was. Not a polar animal today."
+  },
+  {
+   "answer": "Snow leopard",
+   "aliases": [
+    "Snow monkey",
+    "Japanese macaque",
+    "Yak"
+   ],
+   "reason": "Cold, but high in the mountains, not at the poles."
+  },
+  {
+   "answer": "Lichen",
+   "aliases": [
+    "Antarctic hair grass",
+    "Pearlwort",
+    "Snow algae",
+    "Algae"
+   ],
+   "reason": "A polar plant or alga, not an animal."
   }
  ],
  "section": "Ecology"

@@ -1554,6 +1554,179 @@
   {
    "answer": "Emily Calandrelli",
    "tier": 3
+  },
+  {
+   "answer": "Fiona Stanley",
+   "tier": 4
+  },
+  {
+   "answer": "Sharon Lewin",
+   "tier": 4
+  },
+  {
+   "answer": "Kathryn North",
+   "tier": 4
+  },
+  {
+   "answer": "Georgina Long",
+   "tier": 4
+  },
+  {
+   "answer": "Marita Cheng",
+   "tier": 4
+  },
+  {
+   "answer": "Lyn Beazley",
+   "tier": 4
+  },
+  {
+   "answer": "Margaret Sheil",
+   "tier": 4
+  },
+  {
+   "answer": "Nalini Joshi",
+   "tier": 4
+  },
+  {
+   "answer": "Cheryl Praeger",
+   "tier": 4
+  },
+  {
+   "answer": "Hanna Neumann",
+   "tier": 4
+  },
+  {
+   "answer": "Siouxsie Wiles",
+   "tier": 4
+  },
+  {
+   "answer": "Joan Wiffen",
+   "tier": 4
+  },
+  {
+   "answer": "Margaret Cruickshank",
+   "tier": 4
+  },
+  {
+   "answer": "Mileva Marić",
+   "tier": 4
+  },
+  {
+   "answer": "Hélène Langevin-Joliot",
+   "tier": 4
+  },
+  {
+   "answer": "Margaret Cavendish",
+   "tier": 4
+  },
+  {
+   "answer": "Ruth Benerito",
+   "tier": 4
+  },
+  {
+   "answer": "Patsy Sherman",
+   "tier": 4
+  },
+  {
+   "answer": "Ann Tsukamoto",
+   "tier": 4
+  },
+  {
+   "answer": "Marie Van Brittan Brown",
+   "tier": 4
+  },
+  {
+   "answer": "Alice Parker",
+   "tier": 4
+  },
+  {
+   "answer": "Mary Brunkow",
+   "tier": 4
+  },
+  {
+   "answer": "Maryna Viazovska",
+   "tier": 4
+  },
+  {
+   "answer": "Ingrid Daubechies",
+   "tier": 4
+  },
+  {
+   "answer": "Julia Robinson",
+   "tier": 4
+  },
+  {
+   "answer": "Olga Ladyzhenskaya",
+   "tier": 4
+  },
+  {
+   "answer": "Grace Chisholm Young",
+   "tier": 4
+  },
+  {
+   "answer": "Dusa McDuff",
+   "tier": 4
+  },
+  {
+   "answer": "Cathleen Morawetz",
+   "tier": 4
+  },
+  {
+   "answer": "Mary Everest Boole",
+   "tier": 4
+  },
+  {
+   "answer": "Olga Taussky-Todd",
+   "tier": 4
+  },
+  {
+   "answer": "Eugenia Cheng",
+   "tier": 4
+  },
+  {
+   "answer": "Mina Rees",
+   "tier": 4
+  },
+  {
+   "answer": "Ruth Lawrence",
+   "tier": 4
+  },
+  {
+   "answer": "Lorna Wing",
+   "tier": 4
+  },
+  {
+   "answer": "Charlotte Angas Scott",
+   "tier": 4
+  },
+  {
+   "answer": "Henrietta Lacks",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Her cells, taken without her consent, changed medicine. The deep honours her."
+    }
+   ]
+  },
+  {
+   "answer": "Maria Goeppert Mayer",
+   "tier": 4
+  },
+  {
+   "answer": "Anna Mani",
+   "tier": 4
+  },
+  {
+   "answer": "Mavis Batey",
+   "tier": 4
+  },
+  {
+   "answer": "Rózsa Péter",
+   "tier": 4
+  },
+  {
+   "answer": "Catherine Hamlin",
+   "tier": 4
   }
  ],
  "traps": [
@@ -1565,7 +1738,8 @@
     "Nurse",
     "Engineer",
     "Mathematician",
-    "Astronaut"
+    "Astronaut",
+    "Professor"
    ],
    "reason": "Which woman? The deep wants a name."
   },
@@ -1575,7 +1749,26 @@
     "Isaac Newton",
     "Charles Darwin",
     "Stephen Hawking",
-    "Nikola Tesla"
+    "Nikola Tesla",
+    "Einstein"
+   ],
+   "reason": "A great scientist, but not a woman."
+  },
+  {
+   "answer": "Pierre Curie",
+   "aliases": [
+    "Thomas Edison",
+    "Galileo",
+    "Alan Turing",
+    "Louis Pasteur",
+    "Alexander Fleming",
+    "Dr Karl",
+    "Karl Kruszelnicki",
+    "Neil deGrasse Tyson",
+    "Bill Nye",
+    "Brian Cox",
+    "David Attenborough",
+    "Carl Sagan"
    ],
    "reason": "A great scientist, but not a woman."
   }

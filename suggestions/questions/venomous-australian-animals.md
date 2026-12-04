@@ -6,7 +6,7 @@ Rules: Any venomous animal found in Australia or its waters, land or sea, by its
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (175 answers)
+## Accepted now (195 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -31,9 +31,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Copperhead — Lowland copperhead | Copperhead snake | Highland copperhead | Pygmy copperhead | Austrelaps
 - Bluebottle — Portuguese man o' war | Portuguese man-of-war | Man o' war | Man-of-war | Physalia
 - Cone snail — Cone shell | Geographer cone | Textile cone | Conus
-- Sea snake — Sea snakes | Olive sea snake | Beaked sea snake | Yellow-bellied sea snake | Sea krait | Stokes' sea snake | Turtle-headed sea snake
+- Sea snake — Sea snakes | Olive sea snake | Beaked sea snake | Yellow-bellied sea snake | Sea krait | Stokes' sea snake | Turtle-headed sea snake | Banded sea krait
 - Stingray — Stingrays | Ray | Smooth stingray | Eagle ray | Bull ray | Fiddler ray | Stingaree
-- Bull ant — Bull ants | Jack jumper | Jack jumper ant | Inchman | Bulldog ant | Jumper ant | Hopper ant | Green-head ant | Green-headed ant | Myrmecia
+- Bull ant — Bull ants | Jack jumper | Jack jumper ant | Inchman | Bulldog ant | Jumper ant | Hopper ant | Green-head ant | Green-headed ant | Myrmecia | Jumping ant
 - Scorpion — Scorpions | Desert scorpion | Marbled scorpion | Black rock scorpion | Wood scorpion
 - Centipede — Centipedes | Giant centipede | Giant desert centipede | Banded centipede | Scolopendra
 - White-tailed spider — White tail spider | White-tail | Lampona
@@ -42,12 +42,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wolf spider
 - Bees — Honey bee | European honey bee | Native bee | Blue-banded bee | Carpenter bee | Bumblebee
 - Paper wasp — Wasps | European wasp | Hornet | Mud dauber | Mud wasp | Spider wasp | Cicada killer | Thynnid wasp | Flower wasp
-- Gympie-Gympie
+- Gympie-Gympie — Stinging tree | Gympie stinger
 - Lionfish — Firefish | Red lionfish | Zebrafish
 
 ### Tier 3: known to fans (145)
 
-- Scorpionfish — Butterfly cod
+- Scorpionfish — Butterfly cod | Red scorpionfish
 - Crown-of-thorns starfish — Crown of thorns | COTS
 - Fire coral — Stinging coral
 - Stinging hydroid — Hydroids | Fern hydroid
@@ -88,7 +88,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ornamental snake
 - Curl snake — Myall snake
 - De Vis' banded snake
-- Marsh snake
+- Marsh snake — Swamp snake
 - White-lipped snake
 - Crowned snake
 - Grey snake
@@ -193,13 +193,37 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Indo-Pacific man o' war
 - Glaucus — Blue dragon | Blue sea dragon | Blue glaucus
 
+### Tier 4: obscure (20)
+
+- Velvet ant — Cow killer
+- Chimaera — Elephant fish | Ghost shark
+- Spiny dogfish
+- Moon jellyfish
+- Sea lice
+- Bolas spider
+- Tailed spider
+- Red-headed centipede
+- Brown widow spider
+- Goanna — Lace monitor | Monitor lizard
+- Cane toad
+- Pufferfish — Toadfish | Blowfish
+- Gurnard perch
+- Port Jackson shark
+- Teddy bear bee
+- Bee killer
+- Backswimmer
+- House centipede
+- Fishing spider
+- Cupboard spider — False widow
+
 ### Tier 6: rare jackpots (1)
 
 - Morbakka — Morbakka jellyfish | Moreton Bay stinger | Fire jelly
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Snake | Snakes | Spider | Spiders | Jellyfish | Fish | Insect | Bug — "Which one? The deep wants a name."
 - Saltwater crocodile | Crocodile | Croc | Shark | Great white | Cassowary | Dropbear — "Deadly, but not venomous."
+- Kangaroo | Koala | Emu | Wombat | Possum | Magpie | Kookaburra | Dingo — "It may bite, scratch or swoop, but it has no venom."

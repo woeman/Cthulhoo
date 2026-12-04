@@ -189,6 +189,9 @@
   },
   {
    "answer": "Westport",
+   "aliases": [
+    "Kawatiri"
+   ],
    "tier": 3
   },
   {
@@ -204,6 +207,9 @@
   },
   {
    "answer": "Masterton",
+   "aliases": [
+    "Whakaoriori"
+   ],
    "tier": 3
   },
   {
@@ -769,7 +775,10 @@
   },
   {
    "answer": "Mangawhai",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Mangawhai Heads"
+   ]
   },
   {
    "answer": "Waipu",
@@ -1460,6 +1469,1315 @@
   {
    "answer": "Herbertville",
    "tier": 2
+  },
+  {
+   "answer": "Ponsonby",
+   "tier": 4
+  },
+  {
+   "answer": "Parnell",
+   "tier": 4
+  },
+  {
+   "answer": "Devonport",
+   "tier": 4
+  },
+  {
+   "answer": "Takapuna",
+   "tier": 4
+  },
+  {
+   "answer": "Albany",
+   "tier": 4
+  },
+  {
+   "answer": "Henderson",
+   "tier": 4
+  },
+  {
+   "answer": "Howick",
+   "tier": 4
+  },
+  {
+   "answer": "Botany Downs",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Eden",
+   "tier": 4,
+   "aliases": [
+    "Mt Eden"
+   ]
+  },
+  {
+   "answer": "Remuera",
+   "tier": 4
+  },
+  {
+   "answer": "Newmarket",
+   "tier": 4
+  },
+  {
+   "answer": "Grey Lynn",
+   "tier": 4
+  },
+  {
+   "answer": "Glen Eden",
+   "tier": 4
+  },
+  {
+   "answer": "Titirangi",
+   "tier": 4
+  },
+  {
+   "answer": "Piha",
+   "tier": 4
+  },
+  {
+   "answer": "Muriwai",
+   "tier": 4
+  },
+  {
+   "answer": "Oneroa",
+   "tier": 4,
+   "aliases": [
+    "Waiheke",
+    "Waiheke Island"
+   ]
+  },
+  {
+   "answer": "Tryphena",
+   "tier": 4,
+   "aliases": [
+    "Great Barrier Island"
+   ]
+  },
+  {
+   "answer": "Māngere",
+   "tier": 4
+  },
+  {
+   "answer": "Ōtara",
+   "tier": 4
+  },
+  {
+   "answer": "Papatoetoe",
+   "tier": 4
+  },
+  {
+   "answer": "Manukau",
+   "tier": 4
+  },
+  {
+   "answer": "Pakuranga",
+   "tier": 4
+  },
+  {
+   "answer": "Glenfield",
+   "tier": 4
+  },
+  {
+   "answer": "Birkenhead",
+   "tier": 4
+  },
+  {
+   "answer": "Northcote",
+   "tier": 4
+  },
+  {
+   "answer": "Browns Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Torbay",
+   "tier": 4
+  },
+  {
+   "answer": "Avondale",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Albert",
+   "tier": 4,
+   "aliases": [
+    "Mt Albert"
+   ]
+  },
+  {
+   "answer": "Mount Roskill",
+   "tier": 4,
+   "aliases": [
+    "Mt Roskill"
+   ]
+  },
+  {
+   "answer": "Epsom",
+   "tier": 4
+  },
+  {
+   "answer": "Ellerslie",
+   "tier": 4
+  },
+  {
+   "answer": "Penrose",
+   "tier": 4
+  },
+  {
+   "answer": "Panmure",
+   "tier": 4
+  },
+  {
+   "answer": "Glen Innes",
+   "tier": 4
+  },
+  {
+   "answer": "St Heliers",
+   "tier": 4
+  },
+  {
+   "answer": "Mission Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Herne Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Kingsland",
+   "tier": 4
+  },
+  {
+   "answer": "Sandringham",
+   "tier": 4
+  },
+  {
+   "answer": "Blockhouse Bay",
+   "tier": 4
+  },
+  {
+   "answer": "New Lynn",
+   "tier": 4
+  },
+  {
+   "answer": "Te Atatū",
+   "tier": 4
+  },
+  {
+   "answer": "Hobsonville",
+   "tier": 4
+  },
+  {
+   "answer": "Whenuapai",
+   "tier": 4
+  },
+  {
+   "answer": "Riverhead",
+   "tier": 4
+  },
+  {
+   "answer": "Waimauku",
+   "tier": 4
+  },
+  {
+   "answer": "Drury",
+   "tier": 4
+  },
+  {
+   "answer": "Karaka",
+   "tier": 4
+  },
+  {
+   "answer": "Clevedon",
+   "tier": 4
+  },
+  {
+   "answer": "Maraetai",
+   "tier": 4
+  },
+  {
+   "answer": "Beachlands",
+   "tier": 4
+  },
+  {
+   "answer": "Whitford",
+   "tier": 4
+  },
+  {
+   "answer": "Bombay",
+   "tier": 4
+  },
+  {
+   "answer": "Patumahoe",
+   "tier": 4
+  },
+  {
+   "answer": "Waiwera",
+   "tier": 4
+  },
+  {
+   "answer": "Puhoi",
+   "tier": 4
+  },
+  {
+   "answer": "Matakana",
+   "tier": 4
+  },
+  {
+   "answer": "Leigh",
+   "tier": 4
+  },
+  {
+   "answer": "Snells Beach",
+   "tier": 4
+  },
+  {
+   "answer": "Omaha",
+   "tier": 4
+  },
+  {
+   "answer": "Point Wells",
+   "tier": 4
+  },
+  {
+   "answer": "Thorndon",
+   "tier": 4
+  },
+  {
+   "answer": "Kelburn",
+   "tier": 4
+  },
+  {
+   "answer": "Newtown",
+   "tier": 4
+  },
+  {
+   "answer": "Kilbirnie",
+   "tier": 4
+  },
+  {
+   "answer": "Brooklyn",
+   "tier": 4
+  },
+  {
+   "answer": "Khandallah",
+   "tier": 4
+  },
+  {
+   "answer": "Ngaio",
+   "tier": 4
+  },
+  {
+   "answer": "Wadestown",
+   "tier": 4
+  },
+  {
+   "answer": "Hataitai",
+   "tier": 4
+  },
+  {
+   "answer": "Lyall Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Seatoun",
+   "tier": 4
+  },
+  {
+   "answer": "Oriental Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Te Aro",
+   "tier": 4
+  },
+  {
+   "answer": "Naenae",
+   "tier": 4
+  },
+  {
+   "answer": "Taitā",
+   "tier": 4
+  },
+  {
+   "answer": "Trentham",
+   "tier": 4
+  },
+  {
+   "answer": "Silverstream",
+   "tier": 4
+  },
+  {
+   "answer": "Whitby",
+   "tier": 4
+  },
+  {
+   "answer": "Titahi Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Paremata",
+   "tier": 4
+  },
+  {
+   "answer": "Pāuatahanui",
+   "tier": 4
+  },
+  {
+   "answer": "Riccarton",
+   "tier": 4
+  },
+  {
+   "answer": "Papanui",
+   "tier": 4
+  },
+  {
+   "answer": "Hornby",
+   "tier": 4
+  },
+  {
+   "answer": "Merivale",
+   "tier": 4
+  },
+  {
+   "answer": "Fendalton",
+   "tier": 4
+  },
+  {
+   "answer": "Addington",
+   "tier": 4
+  },
+  {
+   "answer": "Sydenham",
+   "tier": 4
+  },
+  {
+   "answer": "Cashmere",
+   "tier": 4
+  },
+  {
+   "answer": "Redcliffs",
+   "tier": 4
+  },
+  {
+   "answer": "Burnside",
+   "tier": 4
+  },
+  {
+   "answer": "Bishopdale",
+   "tier": 4
+  },
+  {
+   "answer": "Aranui",
+   "tier": 4
+  },
+  {
+   "answer": "Linwood",
+   "tier": 4
+  },
+  {
+   "answer": "Woolston",
+   "tier": 4
+  },
+  {
+   "answer": "Shirley",
+   "tier": 4
+  },
+  {
+   "answer": "St Albans",
+   "tier": 4
+  },
+  {
+   "answer": "Spreydon",
+   "tier": 4
+  },
+  {
+   "answer": "Wigram",
+   "tier": 4
+  },
+  {
+   "answer": "Belfast",
+   "tier": 4
+  },
+  {
+   "answer": "Burwood",
+   "tier": 4
+  },
+  {
+   "answer": "Avonhead",
+   "tier": 4
+  },
+  {
+   "answer": "Ilam",
+   "tier": 4
+  },
+  {
+   "answer": "St Kilda",
+   "tier": 4
+  },
+  {
+   "answer": "St Clair",
+   "tier": 4
+  },
+  {
+   "answer": "Mornington",
+   "tier": 4
+  },
+  {
+   "answer": "Roslyn",
+   "tier": 4
+  },
+  {
+   "answer": "Māori Hill",
+   "tier": 4
+  },
+  {
+   "answer": "Andersons Bay",
+   "tier": 4
+  },
+  {
+   "answer": "North East Valley",
+   "tier": 4
+  },
+  {
+   "answer": "Caversham",
+   "tier": 4
+  },
+  {
+   "answer": "Green Island",
+   "tier": 4
+  },
+  {
+   "answer": "Abbotsford",
+   "tier": 4
+  },
+  {
+   "answer": "Fairfield",
+   "tier": 4
+  },
+  {
+   "answer": "Waldronville",
+   "tier": 4
+  },
+  {
+   "answer": "Outram",
+   "tier": 4
+  },
+  {
+   "answer": "Hillcrest",
+   "tier": 4
+  },
+  {
+   "answer": "Chartwell",
+   "tier": 4
+  },
+  {
+   "answer": "Rototuna",
+   "tier": 4
+  },
+  {
+   "answer": "Dinsdale",
+   "tier": 4
+  },
+  {
+   "answer": "Nawton",
+   "tier": 4
+  },
+  {
+   "answer": "Mangakino",
+   "tier": 4
+  },
+  {
+   "answer": "Ātiamuri",
+   "tier": 4
+  },
+  {
+   "answer": "Kinloch",
+   "tier": 4
+  },
+  {
+   "answer": "Acacia Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Motuoapa",
+   "tier": 4
+  },
+  {
+   "answer": "Te Kopuru",
+   "tier": 4
+  },
+  {
+   "answer": "Matakohe",
+   "tier": 4
+  },
+  {
+   "answer": "Waipapa",
+   "tier": 4
+  },
+  {
+   "answer": "Hikurangi",
+   "tier": 4
+  },
+  {
+   "answer": "Ngunguru",
+   "tier": 4
+  },
+  {
+   "answer": "Tūtūkākā",
+   "tier": 4
+  },
+  {
+   "answer": "Whananaki",
+   "tier": 4
+  },
+  {
+   "answer": "Ōākura",
+   "tier": 4
+  },
+  {
+   "answer": "Urenui",
+   "tier": 4
+  },
+  {
+   "answer": "Tongaporutu",
+   "tier": 4
+  },
+  {
+   "answer": "Awakino",
+   "tier": 4
+  },
+  {
+   "answer": "Kaitangata",
+   "tier": 4
+  },
+  {
+   "answer": "Clinton",
+   "tier": 4
+  },
+  {
+   "answer": "Tapanui",
+   "tier": 4
+  },
+  {
+   "answer": "Heriot",
+   "tier": 4
+  },
+  {
+   "answer": "Mandeville",
+   "tier": 4
+  },
+  {
+   "answer": "Drummond",
+   "tier": 4
+  },
+  {
+   "answer": "Nightcaps",
+   "tier": 4
+  },
+  {
+   "answer": "Ohai",
+   "tier": 4
+  },
+  {
+   "answer": "Colac Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Orepuki",
+   "tier": 4
+  },
+  {
+   "answer": "Ikamatua",
+   "tier": 4
+  },
+  {
+   "answer": "Ahaura",
+   "tier": 4
+  },
+  {
+   "answer": "Nelson Creek",
+   "tier": 4
+  },
+  {
+   "answer": "Bruce Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Jackson Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Okuru",
+   "tier": 4
+  },
+  {
+   "answer": "Rotherham",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Somers",
+   "tier": 4
+  },
+  {
+   "answer": "Rakaia",
+   "tier": 4
+  },
+  {
+   "answer": "Dunsandel",
+   "tier": 4
+  },
+  {
+   "answer": "Doyleston",
+   "tier": 4
+  },
+  {
+   "answer": "Tinwald",
+   "tier": 4
+  },
+  {
+   "answer": "Hinds",
+   "tier": 4
+  },
+  {
+   "answer": "Mayfield",
+   "tier": 4
+  },
+  {
+   "answer": "Glentunnel",
+   "tier": 4
+  },
+  {
+   "answer": "Coalgate",
+   "tier": 4
+  },
+  {
+   "answer": "Hororata",
+   "tier": 4
+  },
+  {
+   "answer": "Kirwee",
+   "tier": 4
+  },
+  {
+   "answer": "Burnham",
+   "tier": 4
+  },
+  {
+   "answer": "West Melton",
+   "tier": 4
+  },
+  {
+   "answer": "Templeton",
+   "tier": 4
+  },
+  {
+   "answer": "Tai Tapu",
+   "tier": 4
+  },
+  {
+   "answer": "Governors Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Okains Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Le Bons Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Duvauchelle",
+   "tier": 4
+  },
+  {
+   "answer": "Birdlings Flat",
+   "tier": 4
+  },
+  {
+   "answer": "Motunau",
+   "tier": 4
+  },
+  {
+   "answer": "Scargill",
+   "tier": 4
+  },
+  {
+   "answer": "Hawarden",
+   "tier": 4
+  },
+  {
+   "answer": "Waipara",
+   "tier": 4
+  },
+  {
+   "answer": "Leithfield",
+   "tier": 4
+  },
+  {
+   "answer": "Sefton",
+   "tier": 4
+  },
+  {
+   "answer": "Cust",
+   "tier": 4
+  },
+  {
+   "answer": "Ōhoka",
+   "tier": 4
+  },
+  {
+   "answer": "Swannanoa",
+   "tier": 4
+  },
+  {
+   "answer": "Waikuku",
+   "tier": 4
+  },
+  {
+   "answer": "Pines Beach",
+   "tier": 4
+  },
+  {
+   "answer": "Cave",
+   "tier": 4
+  },
+  {
+   "answer": "Albury",
+   "tier": 4
+  },
+  {
+   "answer": "Kimbell",
+   "tier": 4
+  },
+  {
+   "answer": "Burkes Pass",
+   "tier": 4
+  },
+  {
+   "answer": "St Andrews",
+   "tier": 4
+  },
+  {
+   "answer": "Makikihi",
+   "tier": 4
+  },
+  {
+   "answer": "Morven",
+   "tier": 4
+  },
+  {
+   "answer": "Glenavy",
+   "tier": 4
+  },
+  {
+   "answer": "Duntroon",
+   "tier": 4
+  },
+  {
+   "answer": "Ngapara",
+   "tier": 4
+  },
+  {
+   "answer": "Enfield",
+   "tier": 4
+  },
+  {
+   "answer": "Weston",
+   "tier": 4
+  },
+  {
+   "answer": "Kakanui",
+   "tier": 4
+  },
+  {
+   "answer": "Hampden",
+   "tier": 4
+  },
+  {
+   "answer": "Moeraki",
+   "tier": 4
+  },
+  {
+   "answer": "Herbert",
+   "tier": 4
+  },
+  {
+   "answer": "Maheno",
+   "tier": 4
+  },
+  {
+   "answer": "Tikitiki",
+   "tier": 4
+  },
+  {
+   "answer": "Te Karaka",
+   "tier": 4
+  },
+  {
+   "answer": "Matawai",
+   "tier": 4
+  },
+  {
+   "answer": "Frasertown",
+   "tier": 4
+  },
+  {
+   "answer": "Nūhaka",
+   "tier": 4
+  },
+  {
+   "answer": "Māhia",
+   "tier": 4
+  },
+  {
+   "answer": "Bay View",
+   "tier": 4
+  },
+  {
+   "answer": "Haumoana",
+   "tier": 4
+  },
+  {
+   "answer": "Te Awanga",
+   "tier": 4
+  },
+  {
+   "answer": "Avarua",
+   "tier": 4,
+   "aliases": [
+    "Rarotonga"
+   ],
+   "lenient": [
+    {
+     "line": "In the Realm of New Zealand, if not in New Zealand itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Alofi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "In the Realm of New Zealand, if not in New Zealand itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Fakaofo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "In the Realm of New Zealand, if not in New Zealand itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Nukunonu",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "In the Realm of New Zealand, if not in New Zealand itself. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Scott Base",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "New Zealand's outpost on the Antarctic ice, home to about 80 people in summer. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "The Shire",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Middle-earth rather than New Zealand, though you can visit the film sets. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Rivendell",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Middle-earth rather than New Zealand, though you can visit the film sets. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Edoras",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Middle-earth rather than New Zealand, though you can visit the film sets. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Minas Tirith",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Middle-earth rather than New Zealand, though you can visit the film sets. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Chatham Islands",
+   "aliases": [
+    "Chathams"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Islands rather than a town, though Waitangi there is the main settlement. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ōhinemutu",
+   "tier": 4
+  },
+  {
+   "answer": "Whakarewarewa",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Wellington",
+   "tier": 4,
+   "aliases": [
+    "Mt Wellington"
+   ]
+  },
+  {
+   "answer": "Mount Victoria",
+   "tier": 4,
+   "aliases": [
+    "Mt Victoria"
+   ]
+  },
+  {
+   "answer": "Massey",
+   "tier": 4
+  },
+  {
+   "answer": "Kelston",
+   "tier": 4
+  },
+  {
+   "answer": "Swanson",
+   "tier": 4
+  },
+  {
+   "answer": "Ranui",
+   "tier": 4
+  },
+  {
+   "answer": "Long Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Red Beach",
+   "tier": 4
+  },
+  {
+   "answer": "Stanmore Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Gulf Harbour",
+   "tier": 4
+  },
+  {
+   "answer": "Days Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Hoon Hay",
+   "tier": 4
+  },
+  {
+   "answer": "Beckenham",
+   "tier": 4
+  },
+  {
+   "answer": "Opawa",
+   "tier": 4
+  },
+  {
+   "answer": "St Martins",
+   "tier": 4
+  },
+  {
+   "answer": "Mount Pleasant",
+   "tier": 4
+  },
+  {
+   "answer": "Arthurs Point",
+   "tier": 4
+  },
+  {
+   "answer": "Jacks Point",
+   "tier": 4
+  },
+  {
+   "answer": "Kelvin Heights",
+   "tier": 4
+  },
+  {
+   "answer": "Lake Hayes",
+   "tier": 4
+  },
+  {
+   "answer": "Cardrona",
+   "tier": 4
+  },
+  {
+   "answer": "Albert Town",
+   "tier": 4
+  },
+  {
+   "answer": "St Bathans",
+   "tier": 4
+  },
+  {
+   "answer": "Oturehua",
+   "tier": 4
+  },
+  {
+   "answer": "Patearoa",
+   "tier": 4
+  },
+  {
+   "answer": "Waipiata",
+   "tier": 4
+  },
+  {
+   "answer": "Wallacetown",
+   "tier": 4
+  },
+  {
+   "answer": "Woodlands",
+   "tier": 4
+  },
+  {
+   "answer": "Granity",
+   "tier": 4
+  },
+  {
+   "answer": "Hector",
+   "tier": 4
+  },
+  {
+   "answer": "Waimangaroa",
+   "tier": 4
+  },
+  {
+   "answer": "Seddonville",
+   "tier": 4
+  },
+  {
+   "answer": "Inangahua",
+   "tier": 4
+  },
+  {
+   "answer": "Dobson",
+   "tier": 4
+  },
+  {
+   "answer": "Barrytown",
+   "tier": 4
+  },
+  {
+   "answer": "Spring Creek",
+   "tier": 4
+  },
+  {
+   "answer": "Rarangi",
+   "tier": 4
+  },
+  {
+   "answer": "Okiwi Bay",
+   "tier": 4
+  },
+  {
+   "answer": "French Pass",
+   "tier": 4
+  },
+  {
+   "answer": "Stoke",
+   "tier": 4
+  },
+  {
+   "answer": "Tāhunanui",
+   "tier": 4
+  },
+  {
+   "answer": "Atawhai",
+   "tier": 4
+  },
+  {
+   "answer": "Upper Moutere",
+   "tier": 4,
+   "aliases": [
+    "Moutere"
+   ]
+  },
+  {
+   "answer": "Riwaka",
+   "tier": 4
+  },
+  {
+   "answer": "Pāpāmoa",
+   "tier": 4
+  },
+  {
+   "answer": "Welcome Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Bethlehem",
+   "tier": 4
+  },
+  {
+   "answer": "Maketu",
+   "tier": 4
+  },
+  {
+   "answer": "Pukehina",
+   "tier": 4
+  },
+  {
+   "answer": "Meremere",
+   "tier": 4
+  },
+  {
+   "answer": "Mercer",
+   "tier": 4
+  },
+  {
+   "answer": "Tamahere",
+   "tier": 4
+  },
+  {
+   "answer": "Matangi",
+   "tier": 4
+  },
+  {
+   "answer": "Ōhaupō",
+   "tier": 4
+  },
+  {
+   "answer": "Kihikihi",
+   "tier": 4
+  },
+  {
+   "answer": "Egmont Village",
+   "tier": 4
+  },
+  {
+   "answer": "Normanby",
+   "tier": 4
+  },
+  {
+   "answer": "Pohangina",
+   "tier": 4
+  },
+  {
+   "answer": "Bunnythorpe",
+   "tier": 4
+  },
+  {
+   "answer": "Longburn",
+   "tier": 4
+  },
+  {
+   "answer": "Rongotea",
+   "tier": 4
+  },
+  {
+   "answer": "Halcombe",
+   "tier": 4
+  },
+  {
+   "answer": "Tūtira",
+   "tier": 4
+  },
+  {
+   "answer": "Ongaonga",
+   "tier": 4
+  },
+  {
+   "answer": "Wainui",
+   "tier": 4
+  },
+  {
+   "answer": "Makaraka",
+   "tier": 4
+  },
+  {
+   "answer": "Manutuke",
+   "tier": 4
+  },
+  {
+   "answer": "Patutahi",
+   "tier": 4
+  },
+  {
+   "answer": "Matauri Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Cable Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Waimamaku",
+   "tier": 4
+  },
+  {
+   "answer": "Towai",
+   "tier": 4
+  },
+  {
+   "answer": "Parua Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Onerahi",
+   "tier": 4
+  },
+  {
+   "answer": "Kamo",
+   "tier": 4
+  },
+  {
+   "answer": "Tikipunga",
+   "tier": 4
+  },
+  {
+   "answer": "Maungakaramea",
+   "tier": 4
+  },
+  {
+   "answer": "Waipu Cove",
+   "tier": 4
+  },
+  {
+   "answer": "Langs Beach",
+   "tier": 4
+  },
+  {
+   "answer": "Baylys Beach",
+   "tier": 4
+  },
+  {
+   "answer": "Aratapu",
+   "tier": 4
   }
  ],
  "traps": [
@@ -1490,6 +2808,33 @@
     "Nouméa"
    ],
    "reason": "A good town, but across the ditch."
+  },
+  {
+   "answer": "Hawke's Bay",
+   "aliases": [
+    "Taranaki",
+    "Marlborough",
+    "Southland",
+    "Bay of Plenty",
+    "Manawatū",
+    "Wairarapa",
+    "Westland",
+    "Central Otago",
+    "King Country"
+   ],
+   "reason": "A region, not a town."
+  },
+  {
+   "answer": "Adelaide",
+   "aliases": [
+    "Darwin",
+    "Canberra",
+    "Gold Coast",
+    "Cairns",
+    "Nuku'alofa",
+    "Port Vila"
+   ],
+   "reason": "A good town, but not in New Zealand."
   }
  ],
  "section": "Our region"

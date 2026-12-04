@@ -6,7 +6,7 @@ Rules: Any curry dish from anywhere in the world, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (265 answers)
+## Accepted now (346 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,26 +14,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Butter chicken — Murgh makhani | Chicken makhani | Murg makhani | Chicken makhanwala
 - Tikka masala — Chicken tikka masala | Tikka | Chicken tikka
-- Korma — Chicken korma | Lamb korma | Vegetable korma | Navratan korma | Shahi korma | Kurma | Kuruma
-- Vindaloo — Pork vindaloo | Chicken vindaloo | Lamb vindaloo | Vindalho | Carne de vinha d'alhos | Pork vindalho
-- Green curry — Thai green curry | Gaeng keow wan | Green chicken curry | Gaeng keaw wan | Kaeng khiao wan | Gang keow wan | Gaeng keow wan gai
-- Red curry — Thai red curry | Red chicken curry | Gaeng phet | Kaeng phet | Red duck curry | Gaeng phed | Gaeng phet pet yang
+- Korma — Chicken korma | Lamb korma | Vegetable korma | Navratan korma | Shahi korma | Kurma | Kuruma | Qorma | Chicken kurma
+- Vindaloo — Pork vindaloo | Chicken vindaloo | Lamb vindaloo | Vindalho | Carne de vinha d'alhos | Pork vindalho | Beef vindaloo | Prawn vindaloo | Vegetable vindaloo
+- Green curry — Thai green curry | Gaeng keow wan | Green chicken curry | Gaeng keaw wan | Kaeng khiao wan | Gang keow wan | Gaeng keow wan gai | Beef green curry | Green curry beef | Prawn green curry | Green curry prawns | Fish green curry
+- Red curry — Thai red curry | Red chicken curry | Gaeng phet | Kaeng phet | Red duck curry | Gaeng phed | Gaeng phet pet yang | Gaeng daeng | Kaeng daeng | Beef red curry | Red curry beef | Red curry prawns
 - Massaman — Massaman curry | Mussaman | Massaman beef | Beef massaman | Matsaman | Massaman curry beef
 
 ### Tier 2: common (201)
 
 - Rogan josh — Lamb rogan josh | Roghan josh | Rogan gosht | Rogan josht
 - Madras — Madras curry | Beef madras | Chicken madras | Lamb madras
-- Jalfrezi — Chicken jalfrezi | Jalfrazi | Jhal frezi
-- Saag — Sag | Palak | Palak paneer | Saag paneer | Saag aloo | Saag gosht | Sag paneer | Palak chicken | Sarson ka saag
+- Jalfrezi — Chicken jalfrezi | Jalfrazi | Jhal frezi | Lamb jalfrezi | Beef jalfrezi | Prawn jalfrezi
+- Saag — Sag | Palak | Palak paneer | Saag paneer | Saag aloo | Saag gosht | Sag paneer | Palak chicken | Sarson ka saag | Sarson da saag | Chicken saag | Lamb saag
 - Dal — Dhal | Daal | Lentil curry | Dal makhani | Tarka dal | Dahl | Daal tadka | Dal tadka | Tadka dal | Chana dal | Moong dal | Masoor dal | Toor dal | Dal fry | Dal bukhara
-- Biryani
+- Biryani — Chicken biryani | Lamb biryani | Hyderabadi biryani | Dum biryani | Biriyani
 - Balti — Chicken balti
-- Dopiaza — Do pyaza | Dupiaza | Dopiyaza
-- Bhuna — Bhuna gosht | Bhoona | Bhuna chicken
+- Dopiaza — Do pyaza | Dupiaza | Dopiyaza | Chicken dopiaza | Lamb dopiaza
+- Bhuna — Bhuna gosht | Bhoona | Bhuna chicken | Chicken bhuna | Beef bhuna
 - Phall — Phaal | Phal
-- Dhansak — Dhansaak | Lamb dhansak
-- Pasanda
+- Dhansak — Dhansaak | Lamb dhansak | Chicken dhansak
+- Pasanda — Lamb pasanda | Chicken pasanda
 - Chana masala — Chole | Chickpea curry | Chole masala | Chhole | Chole bhature | Chickpea masala
 - Aloo gobi
 - Paneer tikka masala — Paneer butter masala | Matar paneer | Kadai paneer | Paneer makhani | Shahi paneer | Mattar paneer | Mutter paneer
@@ -43,8 +43,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jungle curry — Gaeng pa
 - Khao soi — Khao soi gai | Khao soy
 - Japanese curry — Katsu curry | Kare raisu | Curry rice | Karē | Kare rice | Curry udon | Katsu kare
-- Laksa — Curry laksa | Curry mee | Laksa lemak | Curry noodles
-- Rendang — Beef rendang | Chicken rendang | Rendang daging
+- Laksa — Curry laksa | Curry mee | Laksa lemak | Curry noodles | Kari laksa | Laksa curry | Chicken laksa | Prawn laksa
+- Rendang — Beef rendang | Chicken rendang | Rendang daging | Lamb rendang
 - Gulai — Gulai kambing
 - Fish head curry
 - Chicken curry — Kari ayam | Jamaican curry | Jamaican curry chicken
@@ -172,7 +172,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kari kambing
 - Kari kepala ikan
 - Kari ikan
-- Kapitan curry — Chicken kapitan
+- Kapitan curry — Chicken kapitan | Kari kapitan | Kapitan
 - Devil's curry — Curry debal | Curry Devil
 - Gulai ikan
 - Gulai nangka
@@ -229,7 +229,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Curry goat — Jamaican curry goat
 - Bunny chow
 - Doro wat — Wat | Doro wot | Misir wat | Misir wot
-- Kofta curry — Malai kofta | Meatball curry | Kofte
+- Kofta curry — Malai kofta | Meatball curry | Kofte | Ball curry
 - Nihari
 - Karahi — Kadai chicken | Kadai | Chicken karahi | Kadhai | Kadai gosht | Karahi gosht | Karahi chicken | Chicken korai
 - Haleem
@@ -279,16 +279,103 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Curry ramen
 - Currywurst
 - Bobotie
-- Curry pie — Curry pies
+- Curry pie — Curry pies | Balti pie | Chicken curry pie
 - Curry bread — Kare pan
 - Dal bhat
+
+### Tier 4: obscure (81)
+
+- Pathia — Patia
+- Ceylon — Ceylon curry
+- Malaya — Malaya curry
+- Chasni — Chicken chasni
+- Naga — Naga curry | Naga chilli curry
+- Tindaloo
+- Bombay potatoes — Bombay aloo
+- Afghani curry — Chicken Afghani
+- Methi gosht
+- Murgh cholay
+- Butter prawns
+- Prawn bhuna
+- Lamb bhuna
+- Chicken ghee roast — Ghee roast
+- Kori rotti — Kori gassi rotti
+- Doi maach — Doi mach
+- Sorshe chingri
+- Tomato curry
+- Spinach curry
+- Paneer curry — Paneer
+- Kidney bean curry
+- Lentil and spinach curry
+- Khua kling — Kua kling
+- Kaeng khua — Gaeng kua
+- Pineapple curry — Gaeng kua sapparot
+- Pad prik khing
+- Sayur lodeh — Lodeh
+- Ayam masak merah
+- Kari daging
+- Gulai daun singkong
+- Opor
+- Fish curry Fiji
+- Dhal curry
+- Seafood curry
+- Pumpkin and chickpea curry
+- Sweet potato curry
+- Thai pumpkin curry
+- Massaman lamb
+- Lamb shank curry
+- Duck red curry
+- Penang beef
+- Kare-kare
+- Golden Curry — S&B Golden Curry
+- Vermont Curry
+- Java Curry
+- Bon Curry
+- CoCo Ichibanya — CoCo Curry House | Coco Ichi
+- Tandoori chicken — Tandoori
+- Egg masala
+- Fish tikka masala
+- Lamb tikka masala
+- Prawn tikka masala
+- Goan curry
+- Bengali curry
+- Punjabi curry
+- Mughlai curry — Mughlai chicken
+- Awadhi curry
+- Parsi curry
+- Railway mutton curry — Railway curry
+- Dak bungalow curry
+- Kukul mas curry — Kukul mas
+- Isso curry
+- Wambatu moju — Brinjal moju
+- Kunna gosht
+- Shab deg
+- Aloo tama
+- Vindaye
+- Fish kari — Kari poisson
+- Curry duck — Curried duck
+- Curry shrimp — Curried shrimp
+- Curry chana and aloo — Channa and aloo
+- Navy curry — Kaigun curry | Yokosuka curry
+- Omu curry
+- Curry doria
+- Macau curry crab
+- Gulai tunjang
+- Dalca — Dhalcha
+- Chicken curry kapitan
+- Coronation chicken
+- Kedgeree
+- Doubles
 
 ### Tier 6: rare jackpots (1)
 
 - Country Captain
 
-## Refused on purpose (1)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Curry | Curries | Spice | Spices | Garam masala | Turmeric | Naan | Rice | Poppadom — "Which curry? The deep wants a name."
+- Pilau rice | Mango chutney | Chutney | Samosa | Onion bhaji | Chapati | Paratha — "A side on the curry table, not a curry."
+- Curry powder | Curry paste | Curry leaves | Curry leaf — "The makings of a curry, not the dish."
+- Goulash | Chilli con carne | Chili con carne | Beef stroganoff | Gumbo | Casserole | Tagine | Stroganoff — "A stew, but not a curry."

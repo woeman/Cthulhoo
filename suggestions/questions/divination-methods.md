@@ -6,7 +6,7 @@ Rules: Any method of fortune-telling or divination, by its name, including the -
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (194 answers)
+## Accepted now (282 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,9 +14,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Tarot — Tarot cards | Tarot reading | Taro cards | Tarrot | Tarot card reading | Tarot spread | Reading tarot
 - Palm reading — Palmistry | Reading palms | Chiromancy | Palmestry | Reading your palm | Hand reading | Chirology
-- Astrology — Horoscope | Horoscopes | Star signs | Astrologer | Zodiac signs | Birth chart | Natal chart | Western astrology | Reading the stars | Zodiac
+- Astrology — Horoscope | Horoscopes | Star signs | Astrologer | Zodiac signs | Birth chart | Natal chart | Western astrology | Reading the stars | Zodiac | Stars | Sun sign | Moon sign | Rising sign
 - Crystal ball — Crystal gazing | Scrying | Crystallomancy | Scrying mirror | Black mirror | Mirror gazing | Catoptromancy
-- Tea leaves — Tea leaf reading | Tasseography | Reading tea leaves | Tea leaf | Tasseomancy | Coffee grounds | Reading coffee grounds | Turkish coffee reading
+- Tea leaves — Tea leaf reading | Tasseography | Reading tea leaves | Tea leaf | Tasseomancy | Coffee grounds | Reading coffee grounds | Turkish coffee reading | Coffee reading | Coffee cup reading | Kahve falı | Tea cup reading | Turkish coffee
 - Ouija board — Ouija | Spirit board | Talking board | Weegee board
 
 ### Tier 2: common (163)
@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oracle — Oracle of Delphi | Pythia | Delphi | Delphic oracle | Consulting an oracle | Sibyl | Sibylline Books
 - Augury — Bird signs | Reading birds | Auspices | Auspicy | Flight of birds | Augurs
 - Entrails — Haruspicy | Extispicy | Reading entrails | Liver reading | Hepatoscopy | Hepatomancy | Animal entrails
-- Oracle bones — Pyromancy | Plastromancy
+- Oracle bones — Pyromancy | Plastromancy | Fire gazing | Fire scrying
 - Dream interpretation — Oneiromancy | Dreams | Dream reading | Reading dreams | Dream analysis
 - Cartomancy — Playing cards | Card reading | Lenormand | Lenormand cards | Oracle cards | Angel cards
 - Lithomancy
@@ -43,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hydromancy
 - Aeromancy
 - Capnomancy — Smoke reading | Libanomancy
-- Ceromancy — Wax reading | Molybdomancy | Molten lead | Candle wax | Wax dripping | Lead pouring | Bleigiessen
+- Ceromancy — Wax reading | Molybdomancy | Molten lead | Candle wax | Wax dripping | Lead pouring | Bleigiessen | Candle reading
 - Bibliomancy — Sortes Biblicae
 - Rhabdomancy
 - Ornithomancy
@@ -89,7 +89,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Margaritomancy
 - Metopomancy
 - Moleosophy
-- Nephomancy
+- Nephomancy — Cloud reading | Cloud divination
 - Oenomancy
 - Oinomancy
 - Omphalomancy
@@ -108,7 +108,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spodomancy
 - Stichomancy
 - Sycomancy
-- Tephramancy
+- Tephramancy — Tephromancy
 - Theomancy
 - Uromancy
 - Xylomancy
@@ -192,7 +192,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Face reading — Physiognomy | Mien shiang | Metoposcopy
 - Graphology — Handwriting analysis
 - Psychic
-- Clairvoyance — Clairvoyant | Second sight
+- Clairvoyance — Clairvoyant | Second sight | Clairaudience | Clairsentience | Sixth sense
 - Medium
 - Séance
 - Prophecy — Prophet | Visions | Prophesy | Seers | Psychic reading | Channelling | Channeling | ESP | Precognition | Premonition
@@ -206,18 +206,110 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vedic astrology — Jyotisha | Jyotish | Hindu astrology | Indian astrology
 - Kau cim — Chien tung | Fortune sticks | Kau chim | Chi chi sticks | Lottery poetry | Chinese fortune sticks | Kau cim sticks
 - Omikuji
-- Ifá — Ifa divination | Opele | Merindinlogun | Dilogun
+- Ifá — Ifa divination | Opele | Merindinlogun | Dilogun | Diloggún
 - Sortes — Sortes Virgilianae | Sortes Homericae
 - Ailuromancy — Cat behaviour
 - Myomancy
 - Cowrie shells — Cowrie shell divination | Cowries
 
+### Tier 4: obscure (88)
+
+- Pessomancy
+- Gelomancy
+- Macharomancy
+- Ololygmancy
+- Papyromancy
+- Scatomancy
+- Xenomancy
+- Anemomancy
+- Anthomancy
+- Cyclomancy
+- Dendromancy
+- Hieromancy
+- Idolomancy
+- Lychnomancy
+- Nephelomancy
+- Oculomancy
+- Ossomancy
+- Pedomancy
+- Sortilege
+- Stolisomancy
+- Axinomancy
+- Scyphomancy
+- Sternomancy
+- Retromancy
+- Kephalonomancy
+- Ceroscopy
+- Tin pouring — Uudenvuodentina
+- Shoe throwing — Shoe toss
+- Pea pod — Nine peas
+- Kale pulling
+- Bobbing for apples — Apple bobbing
+- Chinese almanac — Tong Shu | Tung Shing
+- Nine Star Ki
+- Lo Shu square
+- Human Design
+- Akashic records
+- Remote viewing
+- Spirit box
+- Mediumship
+- Trance
+- Witch of Endor
+- Oracle of Apollo
+- Tea leaf reader
+- Weather forecast — Weather forecasting
+- Opinion poll — Opinion polls | Polling
+- Prediction market — Prediction markets
+- Betting odds
+- Delphi method
+- Futurology — Futurism
+- Mani the parakeet
+- Achilles the cat
+- Palantír — Seeing stone
+- Mirror of Galadriel — Galadriel's mirror
+- Precogs — Precog
+- Crystals — Crystal | Crystal healing
+- Enneagram
+- Myers-Briggs — MBTI
+- Personality test
+- Kipper cards
+- Sibilla cards — Sibilla
+- Angel numbers
+- Mirror hours — Mirror hour
+- Obi divination
+- Solar return
+- Transits
+- Synastry
+- Tibetan astrology
+- Mahabote — Burmese astrology
+- Qi Men Dun Jia — Qimen
+- Da Liu Ren — Liu Ren
+- Plum Blossom numerology — Mei Hua Yi Shu
+- Raml — Ilm al-raml
+- Tripudium — Sacred chickens
+- Theriomancy
+- Batrachomancy
+- Floromancy
+- Heliomancy
+- Psephomancy
+- Haematomancy — Hematomancy
+- Splanchnomancy
+- Mystic Meg
+- Baba Vanga
+- Edgar Cayce
+- Cassandra
+- Tiresias
+- Merlin
+- Mother Shipton
+- Professor Trelawney — Trelawney
+
 ### Tier 6: rare jackpots (1)
 
 - Tyromancy — Tiromancy
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Fortune | Future | Fate | Destiny | Luck | Magic | Witch — "Which method? The deep wants a name."
+- Horseshoe | Four-leaf clover | Rabbit's foot | Lucky charm | Amulet | Talisman — "A charm for luck, not a way to see ahead."

@@ -6,7 +6,7 @@ Rules: Any English word taken from Spanish, or through Spanish from the language
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (215 answers)
+## Accepted now (301 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -124,7 +124,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Quixotic
 - Sangria
 - Sarsaparilla
-- Serape
+- Serape — Sarape
 - Tamale
 - Tequila
 - Tilde
@@ -223,7 +223,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Iguana
 - Señor / Senor — Senora / Señora
 
-### Tier 4: obscure (10)
+### Tier 4: obscure (96)
 
 - Armadillo
 - Barracuda
@@ -235,13 +235,100 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Escapade
 - Peccadillo
 - Silo
+- Guerrillero
+- Pistolero
+- Bandido — Bandito
+- Vaquero
+- Remuda
+- Presidio
+- Alcalde
+- Doubloon
+- Peso
+- Majordomo
+- Duenna
+- Infanta
+- Infante
+- Compadre
+- Muchacho
+- Chico
+- Chica
+- Mestizo
+- Criollo
+- Latino
+- Latina
+- Chicano
+- Caudillo
+- Camarilla
+- Cordillera
+- Altiplano
+- Llano
+- Saguaro
+- Ocotillo
+- Jojoba
+- Marijuana — Marihuana
+- Garbanzo
+- Dulce de leche
+- Horchata
+- Ceviche
+- Sofrito
+- Tostada
+- Taqueria
+- Salsa verde
+- Mole sauce
+- Cerveza
+- Quinceañera
+- Habanera
+- Corrida
+- Banderilla
+- Rancher
+- Ranchero
+- Loco weed
+- Pinto beans
+- Albacore
+- Hasta la vista
+- Hasta la vista baby
+- Hasta luego
+- Gracias
+- Hola
+- Que sera sera
+- Mi casa es su casa
+- Arriba
+- Andale
+- Vamos
+- No problemo
+- Flamingo
+- Albatross
+- Molasses
+- Commando
+- Veranda — Verandah
+- Chia
+- Jicama
+- Chayote
+- Torero
+- Marimba
+- Maracas — Maraca
+- Ten-gallon hat
+- Creole
+- Cherimoya
+- Mole
+- Flan
+- Pozole
+- Carnitas
+- Jamón
+- Manchego
+- Mosey
+- Telenovela
+- Reggaeton
+- Paseo
+- Alameda
 
 ### Tier 6: rare jackpots (1)
 
 - Hoosegow
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Spanish | Spain | Español | Word | Mexico — "Which word? The deep wants an example."
+- Fiancé | Ballet | Croissant | Kindergarten | Spaghetti | Karaoke | Tsunami | Safari | Kayak | Opera — "Borrowed, but from another language, not Spanish."
