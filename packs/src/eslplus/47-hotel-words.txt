@@ -1,0 +1,19 @@
+id: eslplus-hotel-words
+text: Name a word you might hear or use at a hotel.
+category: misc
+flavor: The hotel at Innsmouth has one room free. It always has one room free. The guests never check out.
+rules: Any word or phrase to do with staying at a hotel, like reception, booking or room service.
+section: Travel
+---
+1 Room | Rooms | Hotel room
+1 Reception | Front desk | Receptionist | Recepshun
+1 Booking | Book | Reservation | Reserve | Bookings
+1 Key | Room key | Key card | Keycard
+1 Check in | Check-in | Checkin | Checking in
+1 Check out | Check-out | Checkout | Checking out
+2+ Bed / Beds | Single room / Single bed | Double room / Double bed | Twin room / Twin beds | Queen bed / King bed / Queen / King | Suite | Family room | Lift / Elevator | Stairs | Lobby / Foyer | Bathroom / Ensuite / En suite | Shower | Towels / Towel | Sheets / Bedding | Pillow / Pillows | Blanket | Minibar / Mini bar / Mini-fridge | Room service | Housekeeping / Cleaner / Maid | Do not disturb / Do Not Disturb sign | Wake-up call / Wake up call | Breakfast / Breakfast included / Buffet | Restaurant | Bar | Pool / Swimming pool | Gym | Spa | Sauna | Wi-Fi password / Free Wi-Fi | Concierge | Porter / Bellboy / Bellhop | Luggage / Bags / Suitcase | Luggage room | Taxi | Airport shuttle / Shuttle | Parking / Car park / Valet / Valet parking | Manager | Staff | Guest / Guests | Price / Rate / Room rate | Deposit | Credit card | Bill / Invoice | Receipt | Late check-out / Late checkout | Early check-in | Upgrade | Cancel / Cancellation | Refund | Confirmation / Booking number | Passport / ID | Fully booked / No vacancy / No vacancies | Vacancy | View / Sea view / Ocean view / City view | Balcony | Air conditioning / Air con | Heater | TV / Television | Safe / Room safe | Hairdryer / Hair dryer | Iron | Kettle | Tea and coffee | Toiletries / Shampoo / Soap | Slippers / Bathrobe / Robe | Floor | Corridor / Hallway | Fire exit | Complaint | Noise / Noisy | Clean / Dirty | Star rating / Five-star / 5 star | Hotel | Motel | Hostel | Resort | Inn | B&B / Bed and breakfast | Airbnb | Holiday / Vacation | Business trip | Tourist | Review / Reviews | Tip / Tipping
+3+ Turndown service | Chocolate on the pillow | Late fee | Incidentals | Bond | Pre-authorisation / Pre-authorization | Overbooked | No-show | Walk-in | Rack rate | Peak season / Off-peak / High season / Low season | All-inclusive | Half board / Full board | Continental breakfast | Room only | Adjoining rooms / Connecting rooms | Accessible room | Smoking room / Non-smoking | Cot / Extra bed / Rollaway | Pillow menu | Lost property / Lost and found | Doorman | Night porter | Bell desk | Front of house | Guest relations | Loyalty program / Points | Penthouse | Presidential suite | Honeymoon suite | Studio | Kitchenette | Laundry service / Dry cleaning | Ice machine | Vending machine | Business centre / Business center | Conference room / Function room | Ballroom | Rooftop bar | Infinity pool | Jacuzzi / Hot tub | Boutique hotel | Serviced apartment | Guesthouse | Lodge | Chalet
+4+ Concierge desk | Maître d' / Maitre d | Sommelier | Chambermaid | Bell captain | Yukata | Onsen | Futon
+5 Capsule hotel :: A Japanese hotel of tiny sleeping pods stacked like drawers; the first opened in Osaka in 1979.
+6 Ryokan :: A traditional Japanese inn with tatami mats, futon beds and often hot spring baths; some have run for over 1,000 years.
+x Classroom | Hospital ward :: That's not a hotel word.

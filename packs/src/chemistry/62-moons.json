@@ -28,7 +28,18 @@
     "Lunar",
     "La Luna",
     "Mond",
-    "Lune"
+    "Lune",
+    "Strawberry Moon",
+    "Pink Moon",
+    "Snow Moon",
+    "Worm Moon",
+    "Sturgeon Moon",
+    "Buck Moon",
+    "Beaver Moon",
+    "Cold Moon",
+    "Flower Moon",
+    "Corn Moon",
+    "Cynthia"
    ],
    "tier": 1,
    "lore": "The fifth-largest moon in the solar system, and the only one anyone has walked on.",
@@ -50,6 +61,12 @@
       "Selene"
      ],
      "line": "Selene is the goddess who drove the Moon across the sky. The deep counts the Moon itself."
+    },
+    {
+     "said": [
+      "Cynthia"
+     ],
+     "line": "Cynthia is a poet's name for the Moon, after the goddess born on Mount Cynthus. The deep counts the Moon itself."
     }
    ]
   },
@@ -185,7 +202,8 @@
   {
    "answer": "Rhea",
    "aliases": [
-    "Rhea moon"
+    "Rhea moon",
+    "Rea"
    ],
    "tier": 3
   },
@@ -1605,6 +1623,16 @@
    ],
    "tier": 6,
    "lore": "A small moon of Neptune, probably a chip knocked off its neighbour Proteus by an ancient impact."
+  },
+  {
+   "answer": "MK2",
+   "aliases": [
+    "S/2015 (136472) 1",
+    "Makemake's moon",
+    "Moon of Makemake"
+   ],
+   "tier": 6,
+   "lore": "Makemake's only known moon, a dark speck spotted by Hubble and announced in 2016."
   }
  ],
  "traps": [
@@ -1630,6 +1658,10 @@
   },
   {
    "answer": "Death Star",
+   "aliases": [
+    "That's no moon",
+    "That's no moon, it's a space station"
+   ],
    "reason": "That's no moon. It's a space station."
   },
   {
@@ -1656,7 +1688,9 @@
   {
    "answer": "Endor",
    "aliases": [
-    "Forest moon of Endor"
+    "Forest moon of Endor",
+    "Moon of Endor",
+    "Endor moon"
    ],
    "reason": "Fictional. The Ewoks are also fictional, sadly."
   },
@@ -1677,7 +1711,10 @@
     "3753 Cruithne",
     "Kamoʻoalewa",
     "Second moon",
-    "Mini moon"
+    "Mini moon",
+    "2016 HO3",
+    "Quasi-moon",
+    "Quasi-satellite"
    ],
    "reason": "An asteroid that shadows Earth around the Sun. Some call it a second moon, but it orbits the Sun, not us."
   },
@@ -1720,7 +1757,12 @@
     "Starlink",
     "Mir",
     "Tiangong",
-    "Skylab"
+    "Skylab",
+    "Apollo 11",
+    "Lunar module",
+    "Lunar lander",
+    "Moon lander",
+    "Moon landing"
    ],
    "reason": "Built by people. The deep wants the natural kind."
   },
@@ -1739,6 +1781,49 @@
   {
    "answer": "Lilith",
    "reason": "A dark second moon of Earth, claimed in 1898 and kept alive by astrologers. Nobody has seen it."
+  },
+  {
+   "answer": "Sailor Moon",
+   "aliases": [
+    "Keith Moon",
+    "Moon Unit",
+    "Moon Unit Zappa",
+    "Moonwalk",
+    "Moonwalker",
+    "Mooncake",
+    "Honeymoon",
+    "Moonlight",
+    "Moon River",
+    "Moonshine",
+    "Moon boot",
+    "Moon boots",
+    "Moon Knight",
+    "Man in the Moon",
+    "Moonraker",
+    "Moonbeam",
+    "Moonstone",
+    "Ban Ki-moon",
+    "Moon Jae-in"
+   ],
+   "reason": "Moon in name only. The deep checked the sky anyway."
+  },
+  {
+   "answer": "Sea of Tranquility",
+   "aliases": [
+    "Tranquility",
+    "Tranquillity",
+    "Sea of Tranquillity",
+    "Tranquility Base",
+    "Tranquillity Base",
+    "Mare Tranquillitatis",
+    "Dark side of the Moon",
+    "Far side of the Moon",
+    "Tycho crater",
+    "Copernicus crater",
+    "Mare Imbrium",
+    "Ocean of Storms"
+   ],
+   "reason": "A place on the Moon, not a moon. The Moon itself would have counted."
   }
  ],
  "section": "Starters"

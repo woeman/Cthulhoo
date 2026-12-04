@@ -527,6 +527,9 @@
     "Piña colada cocktail",
     "Pina",
     "Cosmo",
+    "Cosmo Royale",
+    "Cosmopolitan martini",
+    "Cosmo martini",
     "Daquiri",
     "Daiquiry",
     "Strawberry daiquiri",
@@ -3865,7 +3868,10 @@
     "Gin tonic",
     "Gin tonica",
     "Gin and tonic water",
-    "GT"
+    "GT",
+    "Pink gin and tonic",
+    "Pink G&T",
+    "Pink gin tonic"
    ]
   },
   {
@@ -4963,6 +4969,13 @@
    ]
   },
   {
+   "answer": "Miami Vice",
+   "tier": 5,
+   "aliases": [
+    "Miami Vice cocktail"
+   ]
+  },
+  {
    "answer": "Navy Grog",
    "tier": 5
   },
@@ -5970,6 +5983,25 @@
   {
    "answer": "Lemon Sour",
    "tier": 5
+  },
+  {
+   "answer": "Fluffy Duck",
+   "tier": 5,
+   "aliases": [
+    "Fluffy Duck cocktail"
+   ]
+  },
+  {
+   "answer": "Purple Nurple",
+   "tier": 5
+  },
+  {
+   "answer": "Gin Buck",
+   "tier": 5,
+   "aliases": [
+    "Gin and ginger ale",
+    "Gin ginger ale"
+   ]
   },
   {
    "answer": "Satan's Whiskers",

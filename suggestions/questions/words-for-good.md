@@ -52,7 +52,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mint — Minty | In mint condition
 - Wicked — Wikkid | Wiked
 - Rad — Radical | Tubular | Gnarly | Bodacious
-- Groovy — Grooovy | Far out | Outta sight | Dig it
+- Groovy — Grooovy | Far out | Outta sight | Out of sight | Dig it
 - Swell — Peachy | Peachy keen | Keen | Nifty | Neato | Neat | Jim-dandy
 - Ripper — Rippa | Bonzer | Bonza | Beaut | Bewdy | You beauty | Grouse | Corker | Cracker | Bottler | Beauty
 - Sweet — Sweet as | Choice | Chur | Mean | Mean as

@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Constantine the Great — Constantine | Constantine I | Constantine 1 | Emperor Constantine the Great | Emperor Constantine | Emperor Constantine I | Constantinus | Saint Constantine | Constantine I the Great | Emperor Constantine 1 | Emperor Constantinus | Emperor Saint Constantine | Emperor Constantine I the Great
 - Claudius — Emperor Claudius | Tiberius Claudius Caesar | Claudius Caesar | Claudius I | Emperor Tiberius Claudius Caesar | Emperor Claudius Caesar | Emperor Claudius I | Tiberius Claudius Caesar Augustus Germanicus | Tiberius Claudius Caesar Augustus | Tiberius Claudius Drusus Nero Germanicus
 - Tiberius — Emperor Tiberius | Tiberius Caesar | Tiberius Caesar Augustus | Tiberius Claudius Nero | Tiberius I | Emperor Tiberius Caesar | Emperor Tiberius Caesar Augustus | Emperor Tiberius Claudius Nero | Emperor Tiberius I | Tiberius Claudius | Tiberius Nero
-- Commodus — Emperor Commodus | Lucius Aurelius Commodus | Emperor Lucius Aurelius Commodus | Commodus Aurelius
+- Commodus — Emperor Commodus | Lucius Aurelius Commodus | Emperor Lucius Aurelius Commodus | Commodus Aurelius | Commodore
 
 ### Tier 2: common (14)
 
@@ -46,7 +46,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vitellius — Emperor Vitellius | Aulus Vitellius | Emperor Aulus Vitellius
 - Lucius Verus — Verus | Emperor Lucius Verus | Emperor Verus | Lucius
 - Pertinax — Emperor Pertinax | Publius Helvius Pertinax | Emperor Publius Helvius Pertinax
-- Didius Julianus — Didius Julian | Emperor Didius Julianus | Emperor Didius Julian
+- Didius Julianus — Didius Julian | Emperor Didius Julianus | Emperor Didius Julian | Didius
 - Geta — Emperor Geta
 - Macrinus — Emperor Macrinus
 - Severus Alexander — Alexander Severus | Emperor Severus Alexander | Emperor Alexander Severus | Alexianus
@@ -241,7 +241,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Domitianus II — Domitian II | Emperor Domitianus II | Emperor Domitian II
 - Sponsian — Sponsianus | Emperor Sponsian | Emperor Sponsianus
 
-## Refused on purpose (46)
+## Refused on purpose (53)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -276,12 +276,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Pontius Pilate | Pilate | Emperor Pontius Pilate | Emperor Pilate — "A governor of Judaea, never emperor."
 - Napoleon | Napoleon Bonaparte | Emperor Napoleon | Emperor Napoleon Bonaparte — "Emperor of the French, not of the Romans."
 - Holy Roman Emperor | Holy Roman Emperors | Frederick Barbarossa | Barbarossa | Otto the Great | Otto I | Charles V | Francis II | Frederick II | Henry IV | Rudolf II — "A later Western line, crowned by popes from 800 on. The deep wants the older Rome."
-- Palpatine | Emperor Palpatine | Darth Sidious | Zurg | Emperor Zurg | Caesar Flickerman | Coriolanus Snow | President Snow | Titus Andronicus | Lucius Vorenus | Titus Pullo — "A creature of fiction. Rome's real emperors were stranger."
+- Palpatine | Emperor Palpatine | Darth Sidious | Zurg | Emperor Zurg | Caesar Flickerman | Coriolanus Snow | President Snow | Titus Andronicus | Lucius Vorenus | Titus Pullo | Ming the Merciless | Emperor Ming | Ben-Hur | Judah Ben-Hur | Messala | Emperor Kuzco | Kuzco — "A creature of fiction. Rome's real emperors were stranger."
 - Seneca | Seneca the Younger — "Nero's tutor, never an emperor. His pupil ordered him to die."
 - Virgil | Ovid | Horace | Pliny | Pliny the Elder | Pliny the Younger | Livy | Suetonius | Plutarch | Juvenal | Catullus | Lucretius | Vitruvius — "A writer of Rome, not a ruler of it."
 - Herod the Great | King Herod | Herod Antipas — "A client king in Judaea, ruling by Rome's leave. Never emperor."
 - Stilicho | Flavius Aetius | Ricimer | Arbogast — "The power behind a weak emperor's throne, never on it."
-- Kaiser | Tsar | Czar — "A title that grew from Caesar's own name, centuries on. Name one of the Romans who wore the original."
+- Kaiser | Tsar | Czar | Kaiser Wilhelm | Kaiser Wilhelm II | Wilhelm II | Kaiser Bill | Franz Joseph | Franz Josef | Emperor Franz Joseph | Nicholas II | Tsar Nicholas II | Peter the Great | Ivan the Terrible — "A title that grew from Caesar's own name, centuries on. Name one of the Romans who wore the original."
 - Imperator | Princeps | Basileus — "A title, not a man. Name one who held it."
 - Pope | Pontifex Maximus | Saint Peter | St Peter — "He inherited the emperors' old priestly title, and their city, but not their throne."
 - Mussolini | Benito Mussolini | Il Duce | Victor Emmanuel | Victor Emmanuel III | Garibaldi — "Rome again, but two thousand years late."
@@ -291,3 +291,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Antinous — "Hadrian's beloved, made a god after he drowned in the Nile. Never an emperor."
 - Tetrarchy | Triumvirate | First Triumvirate | Second Triumvirate | Five Good Emperors | Year of the Four Emperors | Julio-Claudians | Flavians — "More than one man. Name one of them."
 - Hadrian's Wall | Trajan's Column | Arch of Titus | Arch of Constantine | Baths of Caracalla | Baths of Diocletian | Colosseum | Pantheon | Constantinople | Antonine Wall | Aurelian Walls | Trajan's Market — "A thing an emperor built, not the emperor. Name the man behind it."
+- Numa Pompilius | Numa | Servius Tullius | Ancus Marcius | Tullus Hostilius | Tarquinius Priscus | Lucius Tarquinius Priscus | Tarquin the Elder — "One of Rome's seven kings, centuries before the emperors."
+- Joaquin Phoenix | Peter Ustinov | Derek Jacobi | Malcolm McDowell | Richard Harris | Christopher Plummer | John Hurt | Joseph Quinn | Fred Hechinger | Charles Laughton — "An actor who played an emperor. The deep wants the emperor himself."
+- Vercingetorix | Asterix | Obelix | Ambiorix | Getafix — "A Gaul who fought Rome, not one who ruled it."
+- Rome | SPQR | Roman Empire | Byzantium | Byzantine Empire | Eastern Roman Empire | Western Roman Empire | Ancient Rome — "The empire, not an emperor. Name the man in purple."
+- Caesar salad | Little Caesars — "Lunch, not an emperor. The salad's Caesar ran a restaurant in Tijuana."
+- Augustus Gloop — "He fell into a chocolate river. He never wore the purple."
+- Emperor penguin | Emperor penguins | Penguin — "A penguin. It huddles in the cold and has never ruled anything."

@@ -1,0 +1,55 @@
+id: esl-a-language
+text: Name a language.
+category: language
+flavor: The deep speaks a language no one has learned. Name one that people speak.
+rules: Any language people speak, sign or once spoke. Common spellings count.
+section: Words
+---
+1 English | Englsh | Inglish
+1 Chinese | Mandarin | Mandarin Chinese | Putonghua | Chineese
+1 Japanese | Japaneese | Nihongo
+1 Spanish | Spanich | Espanol | Español
+1 French | Frensh | Francais | Français
+1 Korean | Corean
+2 Cantonese | Cantoneese
+2 Vietnamese | Vietnameese
+2 Thai | Tai
+2 Hindi
+2 Arabic | Arab | Arabian
+2 German | Deutsch | Germen
+2 Italian | Itallian
+2 Portuguese | Portugese | Portugeese
+2 Russian | Rusian
+2 Indonesian | Bahasa Indonesia | Bahasa
+2 Malay | Bahasa Melayu
+2 Tagalog | Filipino | Pilipino
+2+ Greek | Turkish | Hebrew
+2 Persian | Farsi
+2+ Punjabi | Urdu | Tamil | Nepali | Sinhala | Gujarati | Telugu | Marathi
+2 Bengali | Bangla
+2+ Dutch | Swedish | Norwegian | Danish | Finnish | Polish
+2 Sign language | Auslan | ASL | Sign
+2 Latin
+2 Maori | Māori | Te Reo | Te Reo Maori
+3+ Khmer | Lao | Burmese | Mongolian | Tibetan
+3+ Hokkien | Teochew | Hakka | Shanghainese
+3+ Swahili | Amharic | Somali | Zulu | Xhosa | Afrikaans | Yoruba | Hausa | Igbo
+3 Irish | Irish Gaelic
+3+ Welsh | Scottish Gaelic
+3+ Ukrainian | Czech | Hungarian | Romanian | Croatian | Serbian | Bulgarian
+3+ Pashto | Dari | Kurdish | Uzbek | Kazakh
+3+ Samoan | Tongan | Fijian | Hawaiian | Tok Pisin | Bislama
+3 Aboriginal languages | Indigenous languages | Aboriginal
+3+ Warlpiri | Pitjantjatjara | Kriol | Arrernte
+3 Yolngu Matha | Yolngu
+3 Torres Strait Creole | Yumplatok
+3+ Esperanto | Klingon | Elvish
+4+ Sanskrit | Ancient Greek | Old English
+4+ Basque | Catalan | Icelandic | Estonian | Latvian | Lithuanian
+4+ Wiradjuri | Noongar | Kaurna | Dharug | Gamilaraay
+4+ Malayalam | Kannada | Odia | Sindhi
+4+ Yiddish | Aramaic | Armenian | Georgian
+5+ Ainu | Cornish | Manx
+6 Silbo Gomero :: A whistled form of Spanish used on La Gomera in the Canary Islands to talk across deep valleys; children learn it at school.
+x Australian | American :: That's a nationality, not a language: Australians mostly speak English.
+x Chinese characters | Kanji | Hieroglyphics :: Those are writing systems, not languages.

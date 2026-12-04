@@ -102,7 +102,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Puggle — Pug Beagle | Puggle dog | Pug Beagle dog
 - Maltipoo — Moodle | Maltepoo | Maltapoo | Maltese Poodle | Maltipoo dog | Moodle dog | Maltepoo dog | Maltapoo dog | Maltese Poodle dog
 - Australian Cattle Dog — Blue Heeler | Heeler | Red Heeler | Queensland Heeler | Cattle dog | Queensland Blue Heeler | Blue heeler dog | Heeler dog | Red Heeler dog | Queensland Heeler dog | Queensland Blue Heeler dog | Bluey | Cattle dog cross | Cattle dog x | Cattle dog mix | Blue heeler cross | Blue heeler x | Blue heeler mix | Red heeler cross | Red heeler x | Red heeler mix | Heeler cross | Heeler x | Heeler mix
-- Kelpie — Australian Kelpie | Working Kelpie | Show Kelpie | Kelpie dog | Australian Kelpie dog | Working Kelpie dog | Show Kelpie dog | Kelpie cross | Kelpie x | Kelpie mix
+- Kelpie — Australian Kelpie | Working Kelpie | Show Kelpie | Kelpie dog | Australian Kelpie dog | Working Kelpie dog | Show Kelpie dog | Kelpie cross | Kelpie x | Kelpie mix | Red Kelpie | Red and tan Kelpie | Black and tan Kelpie | Blue Kelpie
 - Belgian Malinois — Malinois | Mal | Belgian Shepherd Malinois | Mechelaar | Belgian Malinois dog | Malinois dog | Belgian Shepherd Malinois dog | Mechelaar dog
 - German Shorthaired Pointer — GSP | Deutsch Kurzhaar | Kurzhaar | German Shorthaired Pointer dog | Deutsch Kurzhaar dog | Kurzhaar dog
 - Bearded Collie — Bearded Collie dog
@@ -111,7 +111,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chinese Crested — Chinese Crested Dog
 - Cairn Terrier — Cairn Terrier dog
 - Fox Terrier — Wire Fox Terrier | Smooth Fox Terrier | Wire-haired Fox Terrier | Wire Fox | Smooth Fox | Fox Terrier dog | Wire Fox Terrier dog | Smooth Fox Terrier dog | Wire-haired Fox Terrier dog | Wire Fox dog | Smooth Fox dog | Foxie | Foxy | Foxies | Foxie cross | Foxie x | Foxie mix | Fox terrier cross | Fox terrier x | Fox terrier mix
-- American Staffordshire Terrier — AmStaff | Staffordshire Terrier | American Staffordshire Terrier dog | AmStaff dog | Staffordshire Terrier dog
+- American Staffordshire Terrier — AmStaff | Staffordshire Terrier | American Staffordshire Terrier dog | AmStaff dog | Staffordshire Terrier dog | American Staffy | American Staffie
 - Patterdale Terrier — Patterdale | Black Fell Terrier | Patterdale Terrier dog | Patterdale dog | Black Fell Terrier dog
 - Lurcher — Lurcher dog
 - American Bulldog
@@ -209,7 +209,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bergamasco — Bergamasco dog
 - Pyrenean Mastiff — Mastín del Pirineo | Pyrenean Mastiff dog | Mastín del Pirineo dog
 - Estrela Mountain Dog — Cão da Serra da Estrela | Estrela | Cão da Serra da Estrela dog | Estrela dog
-- Plott Hound — Plott Hound dog
+- Plott Hound — Plott Hound dog | Plott | Plott dog
 - Bluetick Coonhound — Bluetick | Bluetick Hound | Bluetick Coonhound dog | Bluetick dog | Bluetick Hound dog
 - Redbone Coonhound — Redbone Coonhound dog | Redbone
 - Treeing Walker Coonhound — Walker Hound | Treeing Walker | Treeing Walker Coonhound dog | Walker Hound dog | Treeing Walker dog
@@ -644,7 +644,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Norwegian Lundehund — Lundehund | Puffin dog | Norwegian Lundehund dog | Lundehund dog
 - Turnspit Dog — Turnspit | Kitchen dog | Vernepator Cur | Vernepator | Vernepator Cur dog | Vernepator dog
 
-## Refused on purpose (24)
+## Refused on purpose (25)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -671,4 +671,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Bingo | Bandit | Chilli | Bandit Heeler | Chilli Heeler | Bingo Heeler — "A cartoon dog, not a breed. Name the kind of dog the family is."
 - Dog | Dogs | Puppy | Puppies | Pup | Doggo — "The whole species. Which breed?"
 - Hot dog | Dagwood dog | Pluto pup | Chilli dog | Chili dog — "That is lunch."
-- Pluto | Goofy | Brian Griffin | Old Yeller | Dug | Krypto | Courage | Muttley | Droopy | Astro | Hairy Maclary | Dog Man | Snowy | Dogmatix | Greyfriars Bobby | Dog on the Tuckerbox | Paw Patrol | Spot | Fluffy | Tramp | Lady and the Tramp | K9 — "A famous dog, not a breed. Name the kind of dog it was."
+- Pluto | Goofy | Brian Griffin | Old Yeller | Dug | Krypto | Courage | Muttley | Droopy | Astro | Hairy Maclary | Dog Man | Snowy | Dogmatix | Greyfriars Bobby | Dog on the Tuckerbox | Paw Patrol | Spot | Fluffy | Tramp | Lady and the Tramp | K9 | Perdita | Slinky Dog | Scrappy-Doo — "A famous dog, not a breed. Name the kind of dog it was."
+- Cat | Kitten — "Not a dog. The deep has noted where your loyalties lie."

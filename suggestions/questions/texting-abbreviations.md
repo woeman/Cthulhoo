@@ -29,11 +29,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - IMO — In my opinion
 - IMHO — In my humble opinion | In my honest opinion
 - SMH — Shaking my head
-- NGL — Not gonna lie
+- NGL — Not gonna lie | Not going to lie
 - IRL — In real life
 - FOMO — Fear of missing out
 - YOLO — You only live once
-- GTG — G2G | Got to go
+- GTG — G2G | Got to go | Gotta go
 - NVM — Never mind | NM
 - NP — No problem | No probs
 - THX — TX | Tnx

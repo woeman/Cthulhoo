@@ -13,7 +13,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 1: what most people say (4)
 
 - Lewis Hamilton — Hamilton | Sir Lewis Hamilton | Lewis | Sir Lewis | LH44 | Lewis Carl Hamilton | Hammer Time | Ham | Hamilton Lewis
-- Michael Schumacher — Schumacher | Schumi | Michael | Red Baron | Schuey | Shumacher | Schumaker | Michael Schumacher Sr | Schumacher Senior | Regenmeister | Rain Master | Schumacher Michael
+- Michael Schumacher — Schumacher | Schumi | Michael | Red Baron | Schuey | Shumacher | Schumaker | Michael Schumacher Sr | Schumacher Senior | Regenmeister | Rain Master | Schumacher Michael | Schumacher brothers | Michael and Ralf Schumacher
 - Ayrton Senna — Senna | Ayrton | Magic Senna | Ayrton Senna da Silva | Senna da Silva | Beco | Senna Ayrton
 - Max Verstappen — Verstappen | Max | Mad Max | Super Max | Max Emilian Verstappen | MV33 | MV1 | Verstappen Max
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sebastian Vettel — Vettel | Seb Vettel | Sebastian | Seb | Baby Schumi | Super Seb | Vettel Sebastian
 - Fernando Alonso — Alonso | Fernando | Nando | El Nano | Fernando Alonso Díaz | Fred | El Plan | Magic Alonso | Teflonso | Alonso Fernando
 - Alain Prost — Prost | The Professor | Alain | Le Professeur | Alain Marie Pascal Prost | Prost Alain
-- Niki Lauda — Lauda | Niki | Nikki Lauda | Nicki Lauda | Andreas Nikolaus Lauda | Nikolaus Lauda | The Rat | Lauda Niki
+- Niki Lauda — Lauda | Niki | Nikki Lauda | Nicki Lauda | Andreas Nikolaus Lauda | Nikolaus Lauda | The Rat | Lauda Niki | Lauder
 - Kimi Räikkönen — Räikkönen | Iceman | Kimi | Kimi-Matias Räikkönen | Raikonen | Kimi Raikonen | Räikkönen Kimi
 - Jenson Button — Button | Jenson | JB | Jensen Button | Jense | Button Jenson
 - Nigel Mansell — Mansell | Nigel | Nige | Our Nige | Il Leone | Red Five | Red 5 | Mansell Nigel
@@ -79,7 +79,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - David Coulthard | Coulthard | DC — "Thirteen wins, but never champion."
 - Rubens Barrichello | Barrichello | Rubens | Rubinho — "Eleven wins and 322 starts, but never champion."
 - Felipe Massa | Massa | Felipe — "Champion for about half a minute in 2008, until Hamilton passed Glock on the final lap."
-- Mark Webber | Webber — "Nine wins, never champion."
+- Mark Webber | Webber | Webber Mark — "Nine wins, never champion."
 - Valtteri Bottas | Bottas | Valtteri — "Ten wins and twice runner-up, never champion."
 - Charles Leclerc | Leclerc | Charles — "Ferrari's great hope, and not yet champion."
 - Oscar Piastri | Piastri — "Led the 2025 title fight for months, but his teammate took the crown."

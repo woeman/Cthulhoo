@@ -60,10 +60,10 @@
         {"answer": "Alfa", "aliases": ["Alpha"], "tier": 1, "lore": "Spelled with an F so that speakers of other languages don't say 'alpa'."},
         {"answer": "Bravo", "tier": 1},
         {"answer": "Charlie", "aliases": ["Charley", "Charly", "Checkpoint Charlie", "Charlie Company"], "tier": 1},
-        {"answer": "Delta", "aliases": ["Delta Force"], "tier": 1},
-        {"answer": "Echo", "aliases": ["Eko"], "tier": 1},
+        {"answer": "Delta", "aliases": ["Delta Force", "Delter"], "tier": 1},
+        {"answer": "Echo", "aliases": ["Eko", "Eco"], "tier": 1},
         {"answer": "Foxtrot", "tier": 1},
-        {"answer": "Tango", "tier": 1},
+        {"answer": "Tango", "aliases": ["Tango Down"], "tier": 1},
         {"answer": "Zulu", "aliases": ["Zooloo", "Zulu time"], "tier": 1, "lore": "Also the military name for Greenwich time, since the time zones are lettered and Z is zero."},
         {"answer": "Golf", "tier": 2},
         {"answer": "Hotel", "tier": 2},
@@ -137,14 +137,18 @@
         {"answer": "Yoke", "tier": 6, "lore": "The Y of the wartime Able Baker alphabet, spoken over the radio until NATO's Yankee replaced it in 1956."}
       ],
       "traps": [
-        {"answer": "Over", "aliases": ["Out", "Over and out", "Mayday", "Wilco", "Copy", "Affirmative", "Negative", "Ten-four", "Pan-pan", "Roger that", "Copy that", "Say again", "Standby", "Break", "Breaker", "Come in", "Sécurité"], "reason": "Radio talk, not a letter."},
-        {"answer": "Niner", "aliases": ["Fife", "Tree", "Fower", "Wun", "Tousand", "Hundred", "Thousand", "Decimal", "One"], "reason": "A number as radio operators say it, not a letter."},
+        {"answer": "Over", "aliases": ["Out", "Over and out", "Mayday", "Wilco", "Copy", "Affirmative", "Negative", "Ten-four", "Pan-pan", "Roger that", "Copy that", "Say again", "Standby", "Break", "Breaker", "Come in", "Sécurité", "Stop", "Breaker breaker"], "reason": "Radio talk, not a letter."},
+        {"answer": "Niner", "aliases": ["Fife", "Tree", "Fower", "Wun", "Tousand", "Hundred", "Thousand", "Decimal", "One", "Two", "Too", "Four", "Six", "Seven", "Eight", "Ait", "Ten", "Dayseemal"], "reason": "A number as radio operators say it, not a letter."},
         {"answer": "Lima Charlie", "reason": "Two letters: loud and clear. Just one, please."},
         {"answer": "Beta", "aliases": ["Gamma", "Epsilon", "Omega", "Sigma", "Theta", "Lambda", "Omicron", "Iota", "Upsilon", "Rho", "Tau", "Phi", "Chi", "Psi", "Eta", "Nu", "Mu", "Xi", "Pi"], "reason": "Greek, not NATO."},
         {"answer": "Ball", "aliases": ["Cat", "Boy", "Banana", "Elephant", "Xylophone", "Umbrella", "Yacht", "Zoo"], "reason": "A child's alphabet, not a radio one."},
         {"answer": "Adam", "aliases": ["Adam-12", "David", "Frank", "Henry", "Ida", "Lincoln", "Nora", "Ocean", "Sam", "Tom", "Union", "Young"], "reason": "The police radio alphabet of American television. NATO's is another one."},
         {"answer": "Zed", "aliases": ["Zee"], "reason": "That is the letter's own name. Its code word is Zulu."},
-        {"answer": "Whiskey Tango Foxtrot", "aliases": ["WTF", "Tango Foxtrot", "Charlie Foxtrot", "Oscar Mike", "Bravo Zulu", "Alpha Bravo Charlie", "Alfa Bravo Charlie", "Alpha Bravo", "Alfa Bravo", "Alpha Bravo Charlie Delta", "Tango Uniform", "Sierra Hotel", "November Golf", "Charlie Mike", "Whiskey Delta", "Hotel Sierra", "Lima Oscar Lima", "Foxtrot Uniform", "Victor Charlie", "Alfa Romeo", "Alpha Romeo", "Kilo Bravo", "Delta Charlie", "Charlie Alpha", "Juliet Papa", "Tango Charlie", "Bravo Tango", "Whiskey Tango", "Able Baker", "Dog Easy", "Sugar Dog", "How Able", "Romeo and Juliet", "Pip Emma", "Ack Emma"], "reason": "More than one letter there. The deep takes them one at a time."}
+        {"answer": "Whiskey Tango Foxtrot", "aliases": ["WTF", "Tango Foxtrot", "Charlie Foxtrot", "Oscar Mike", "Bravo Zulu", "Alpha Bravo Charlie", "Alfa Bravo Charlie", "Alpha Bravo", "Alfa Bravo", "Alpha Bravo Charlie Delta", "Tango Uniform", "Sierra Hotel", "November Golf", "Charlie Mike", "Whiskey Delta", "Hotel Sierra", "Lima Oscar Lima", "Foxtrot Uniform", "Victor Charlie", "Alfa Romeo", "Alpha Romeo", "Kilo Bravo", "Delta Charlie", "Charlie Alpha", "Juliet Papa", "Tango Charlie", "Bravo Tango", "Whiskey Tango", "Able Baker", "Dog Easy", "Sugar Dog", "How Able", "Romeo and Juliet", "Pip Emma", "Ack Emma"], "reason": "More than one letter there. The deep takes them one at a time."},
+        {"answer": "Coca", "aliases": ["Metro", "Nectar"], "reason": "From ICAO's first try in 1951, replaced five years later. The deep takes NATO's words and the wartime ones."},
+        {"answer": "Aitch", "aliases": ["Haitch", "Cee", "Dee", "Gee", "Jay", "Kay", "Ell", "Em", "En", "Pee", "Cue", "Ar", "Tee", "Vee", "Double-u", "Double you", "Ex", "Wye", "Why", "Oh", "You"], "reason": "That is the letter's own name, not its code word."},
+        {"answer": "Phonetic alphabet", "aliases": ["NATO alphabet", "NATO phonetic alphabet", "Spelling alphabet", "ICAO alphabet", "Alphabet", "ABC"], "reason": "That is the whole alphabet. The deep wants one word from it."},
+        {"answer": "Morse code", "aliases": ["Morse", "Semaphore", "Flag semaphore"], "reason": "Another way to send letters, not one of NATO's words."}
       ]
     },
     {
@@ -1465,7 +1469,7 @@
         {"answer": "Avid diva", "aliases": ["Diva avid"], "tier": 3},
         {"answer": "Wet stew", "tier": 3},
         {"answer": "Desserts stressed", "tier": 3},
-        {"answer": "Amor, Roma", "tier": 3},
+        {"answer": "Amor, Roma", "aliases": ["Amore, Roma"], "tier": 3},
         {"answer": "Roma amor", "tier": 3},
         {"answer": "A Toyota's a Toyota", "tier": 3},
         {"answer": "Ten animals I slam in a net", "tier": 3},
@@ -1594,6 +1598,8 @@
         {"answer": "Ni talar bra latin", "tier": 4},
         {"answer": "Ésope reste ici et se repose", "tier": 4},
         {"answer": "Engage le jeu que je le gagne", "tier": 4},
+        {"answer": "I", "tier": 4, "lore": "One letter. Technically flawless, and the deep resents it."},
+        {"answer": "A", "tier": 4, "lore": "One letter. Technically flawless, and the deep resents it."},
         {"answer": "Detartrated", "tier": 5, "lore": "Eleven letters, from chemistry, and one of the longest palindromes in English dictionaries."},
         {"answer": "Rotavator", "tier": 5, "lore": "A garden machine, and one of the longest palindromes in everyday British English."},
         {"answer": "Kinnikinnik", "tier": 5, "lore": "A smoking mixture of leaves and bark, from an Algonquian word."},
@@ -1897,18 +1903,23 @@
         {"answer": "Stab bats", "aliases": ["Bats stab"], "tier": 5},
         {"answer": "Sway yaws", "aliases": ["Yaws sway"], "tier": 5},
         {"answer": "Diaper repaid", "aliases": ["Repaid diaper"], "tier": 5},
+        {"answer": "Eevee", "tier": 5},
+        {"answer": "Name now one man", "tier": 5, "lore": "Not the famous one, which is Name no one man, but it reads both ways all the same."},
         {"answer": "Saippuakivikauppias", "tier": 6, "lore": "Finnish for a soapstone seller. Nineteen letters, the longest palindrome in everyday use."},
-        {"answer": "Tattarrattat", "tier": 6, "lore": "James Joyce's word for a knock at the door in Ulysses, and in the Oxford English Dictionary."}
+        {"answer": "Tattarrattat", "tier": 6, "lore": "James Joyce's word for a knock at the door in Ulysses, and in the Oxford English Dictionary."},
+        {"answer": "Uwu", "tier": 6, "lore": "Internet noise, but it reads both ways. The deep is ashamed of itself."}
       ],
       "traps": [
         {"answer": "Redrum", "reason": "Murder spelled backwards. A reversal, not a palindrome. Ask the boy in The Shining."},
-        {"answer": "Palindrome", "reason": "The word itself isn't one. Check."},
+        {"answer": "Palindrome", "aliases": ["Palindromes"], "reason": "The word itself isn't one. Check."},
         {"answer": "Stressed", "aliases": ["Desserts", "Live", "Evil", "Stop", "Pots", "Drawer", "Reward", "Star", "Rats", "Diaper", "Repaid", "Dog", "God", "Devil", "Lived", "Regal", "Lager", "Wolf", "Flow", "Nametag", "Gateman", "Time", "Emit", "Nap", "Pan", "Tip", "Pit", "Ten", "Net", "Won", "Now", "Saw", "Was", "Raw", "War", "Tab", "Bat", "Mug", "Gum", "Stun", "Nuts", "Pool", "Loop", "Peek", "Keep", "Deer", "Reed", "Trap", "Part", "Tips", "Spit", "Pets", "Step", "Warts", "Straw", "Paws", "Swap", "Naive", "Evian", "Diva", "Avid", "Tide", "Edit", "Decaf", "Faced", "Deliver", "Reviled", "Parts", "Strap", "Spoons", "Snoops", "Pals", "Slap", "Tuba", "Abut", "Knits", "Stink", "Bus", "Sub", "Mood", "Doom", "Bad", "Dab", "Smart", "Trams", "Sleep", "Peels", "Snug", "Guns"], "reason": "It reverses into another word. Close, but not a palindrome."},
-        {"answer": "Racecars", "aliases": ["Kayaks", "Levels", "Radars", "Moms", "Dads", "Mums", "Hannahs", "Rotors", "Madams", "Noons", "Eyes", "Bobs", "Pups", "Peeps", "Deeds", "Toots", "Nuns", "Refers", "Tenets"], "reason": "The S spoils it."},
+        {"answer": "Racecars", "aliases": ["Kayaks", "Levels", "Radars", "Moms", "Dads", "Mums", "Hannahs", "Rotors", "Madams", "Noons", "Eyes", "Bobs", "Pups", "Peeps", "Deeds", "Toots", "Nuns", "Refers", "Tenets", "Tacocats"], "reason": "The S spoils it."},
         {"answer": "Mama", "aliases": ["Papa", "Nana", "Dada", "Haha", "Yoyo", "Lulu", "Coco", "Toto", "Kiki", "Mimi", "Gigi", "Bobo", "Dodo", "Tutu", "Hehe", "Xoxo", "Bonbon", "Murmur", "Tartar", "Cancan", "Beriberi", "Couscous", "Bye-bye", "Night night", "No-no", "Pompom", "Tomtom", "So-so", "Go-go", "Boo-boo", "Choo-choo", "Tsetse", "Dumdum", "Juju", "Mahi-mahi", "Wagga Wagga", "Woy Woy", "Kurri Kurri", "Bora Bora", "Baden-Baden", "Walla Walla", "Pago Pago", "Sing Sing", "Duran Duran", "Tintin", "Dik-dik", "Aye-aye", "Gaga", "Fifi", "Jojo", "Pepe", "Titi", "Vivi", "Zaza"], "reason": "It repeats, but it does not mirror. Read it backwards and see."},
         {"answer": "Banana", "aliases": ["Mississippi", "Abracadabra", "Bookkeeper", "Hello", "Mother", "Dessert", "Desert", "Taco", "Cat", "Mirror", "Backwards", "Anagram", "Palindromic", "Onomatopoeia"], "reason": "It has a rhythm to it, but it does not read the same backwards."},
         {"answer": "Semordnilap", "aliases": ["Emordnilap"], "reason": "The name for a word that reverses into a different word. It is 'palindromes' backwards, and not one itself."},
-        {"answer": "101", "aliases": ["11", "22", "33", "44", "55", "66", "77", "88", "99", "111", "121", "131", "141", "151", "161", "171", "181", "191", "202", "212", "222", "232", "242", "252", "262", "272", "282", "292", "303", "313", "323", "333", "343", "353", "363", "373", "383", "393", "404", "414", "424", "434", "444", "454", "464", "474", "484", "494", "505", "515", "525", "535", "545", "555", "565", "575", "585", "595", "606", "616", "626", "636", "646", "656", "666", "676", "686", "696", "707", "717", "727", "737", "747", "757", "767", "777", "787", "797", "808", "818", "828", "838", "848", "858", "868", "878", "888", "898", "909", "919", "929", "939", "949", "959", "969", "979", "989", "999", "1001", "1111", "1221", "1331", "1441", "1551", "1661", "1771", "1881", "1991", "2002", "2112", "2222", "2332", "2442", "2552", "2662", "2772", "2882", "2992", "3003", "3113", "3223", "3333", "3443", "3553", "3663", "3773", "3883", "3993", "4004", "4114", "4224", "4334", "4444", "4554", "4664", "4774", "4884", "4994", "5005", "5115", "5225", "5335", "5445", "5555", "5665", "5775", "5885", "5995", "6006", "6116", "6226", "6336", "6446", "6556", "6666", "6776", "6886", "6996", "7007", "7117", "7227", "7337", "7447", "7557", "7667", "7777", "7887", "7997", "8008", "8118", "8228", "8338", "8448", "8558", "8668", "8778", "8888", "8998", "9009", "9119", "9229", "9339", "9449", "9559", "9669", "9779", "9889", "9999", "12321", "1234321", "123321", "02/02/2020", "22/02/2022", "11/11/11", "12/02/2021", "20/02/2002"], "reason": "A palindromic number, true. The deep wants words."}
+        {"answer": "101", "aliases": ["11", "22", "33", "44", "55", "66", "77", "88", "99", "111", "121", "131", "141", "151", "161", "171", "181", "191", "202", "212", "222", "232", "242", "252", "262", "272", "282", "292", "303", "313", "323", "333", "343", "353", "363", "373", "383", "393", "404", "414", "424", "434", "444", "454", "464", "474", "484", "494", "505", "515", "525", "535", "545", "555", "565", "575", "585", "595", "606", "616", "626", "636", "646", "656", "666", "676", "686", "696", "707", "717", "727", "737", "747", "757", "767", "777", "787", "797", "808", "818", "828", "838", "848", "858", "868", "878", "888", "898", "909", "919", "929", "939", "949", "959", "969", "979", "989", "999", "1001", "1111", "1221", "1331", "1441", "1551", "1661", "1771", "1881", "1991", "2002", "2112", "2222", "2332", "2442", "2552", "2662", "2772", "2882", "2992", "3003", "3113", "3223", "3333", "3443", "3553", "3663", "3773", "3883", "3993", "4004", "4114", "4224", "4334", "4444", "4554", "4664", "4774", "4884", "4994", "5005", "5115", "5225", "5335", "5445", "5555", "5665", "5775", "5885", "5995", "6006", "6116", "6226", "6336", "6446", "6556", "6666", "6776", "6886", "6996", "7007", "7117", "7227", "7337", "7447", "7557", "7667", "7777", "7887", "7997", "8008", "8118", "8228", "8338", "8448", "8558", "8668", "8778", "8888", "8998", "9009", "9119", "9229", "9339", "9449", "9559", "9669", "9779", "9889", "9999", "12321", "1234321", "123321", "02/02/2020", "22/02/2022", "11/11/11", "12/02/2021", "20/02/2002", "2020-02-02", "0", "1"], "reason": "A palindromic number, true. The deep wants words."},
+        {"answer": "Madame", "reason": "The E spoils it. Madam, on her own, reads both ways."},
+        {"answer": "Level up", "aliases": ["Racecar driver", "Radar gun", "Civic duty", "Honda Civic", "Kayak race", "Mom and dad", "Mum and dad", "Dad and mum", "Hannah and Anna", "Eve and Adam", "Rotator cuff"], "reason": "Only part of it reads both ways. The deep wants the whole thing to."}
       ]
     },
     {

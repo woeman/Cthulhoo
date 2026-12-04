@@ -68,6 +68,20 @@ describe('gentle spelling', () => {
     expect(gentleMatch(fruit, 'Calot')).toBeNull(); // as near the trap Carrot as any fruit
   });
 
+  it('a sound-alike must still be close in letters', () => {
+    // played 3 Dec 2026: "Austrailia" was sealed as Ice block (alias Ice lolly) on "something to do with summer"
+    const summer: PromptDef = { id: 't-summer', text: 'Name something to do with summer.', category: 'misc', answers: [{ answer: 'Ice block', aliases: ['Ice lolly'], tier: 1 }] };
+    expect(gentleMatch(summer, 'Austrailia')).toBeNull();
+  });
+
+  it('turns away words that only look alike, and keeps learners\' spellings', () => {
+    const tools: PromptDef = { id: 't-tools', text: 'Name a tool.', category: 'misc', answers: [{ answer: 'Gliders', tier: 1 }, { answer: 'Chihuahua', tier: 1 }] };
+    expect(gentleMatch(tools, 'Pliers')).toBeNull(); // the same letters, other sounds
+    const pets: PromptDef = { id: 't-pets', text: 'Name a pet.', category: 'misc', answers: [{ answer: 'Spider', tier: 1 }, { answer: 'Hamster', tier: 1 }] };
+    expect(gentleMatch(pets, 'Spaidar')?.answer).toBe('Spider');
+    expect(gentleMatch(pets, 'Hemstur')?.answer).toBe('Hamster');
+  });
+
   it('never picks between two right answers', () => {
     const p: PromptDef = { id: 't', text: 'Name a thing.', category: 'misc', answers: [{ answer: 'Bread', tier: 1 }, { answer: 'Break', tier: 1 }] };
     expect(gentleMatch(p, 'Breat')).toBeNull();

@@ -424,11 +424,11 @@
         {"answer": "Gobi", "aliases": ["Gobi Desert", "Govi", "Khongoryn Els", "Flaming Cliffs", "Bayanzag"], "tier": 1, "lenient": [{"said": ["Flaming Cliffs", "Bayanzag", "Khongoryn Els"], "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."}]},
         {"answer": "Kalahari", "aliases": ["Kalahari Desert", "Kgalagadi", "Kalahari Basin"], "tier": 2},
         {"answer": "Atacama", "aliases": ["Atacama Desert", "Desierto de Atacama"], "tier": 2, "lore": "Parts of it have never recorded rain. NASA tests Mars rovers there."},
-        {"answer": "Mojave", "aliases": ["Mojave Desert", "Mohave", "Mohave Desert", "High Desert", "Death Valley", "Death Valley Desert"], "tier": 2, "lenient": [{"said": ["Death Valley", "Death Valley Desert"], "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."}]},
+        {"answer": "Mojave", "aliases": ["Mojave Desert", "Mohave", "Mohave Desert", "High Desert", "Death Valley", "Death Valley Desert", "Joshua Tree", "Joshua Tree National Park", "Mojave National Preserve"], "tier": 2, "lenient": [{"said": ["Death Valley", "Death Valley Desert"], "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."}]},
         {"answer": "Sonoran", "aliases": ["Sonoran Desert", "Sonora", "Sonora Desert", "Desierto de Sonora", "Gila Desert"], "tier": 2},
         {"answer": "Arabian Desert", "aliases": ["Arabian"], "tier": 2},
         {"answer": "Antarctic Desert", "aliases": ["Antarctica", "Antarctic", "Antarctic Polar Desert", "South Pole"], "tier": 2, "openSecret": true, "lore": "The largest desert on Earth. Deserts are defined by how little falls from the sky, not by heat.", "lenient": [{"said": ["South Pole"], "line": "A point on a map, not a desert. Around it lies the biggest desert there is, so it counts."}]},
-        {"answer": "Namib", "aliases": ["Namib Desert", "Namib-Naukluft", "Namib Sand Sea", "Namibian", "Namibian Desert", "Sossusvlei", "Deadvlei", "Skeleton Coast"], "tier": 3, "lenient": [{"said": ["Skeleton Coast", "Sossusvlei", "Deadvlei"], "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."}]},
+        {"answer": "Namib", "aliases": ["Namib Desert", "Namib-Naukluft", "Namib Sand Sea", "Namibian", "Namibian Desert", "Sossusvlei", "Deadvlei", "Skeleton Coast", "Moçâmedes Desert", "Moçâmedes"], "tier": 3, "lenient": [{"said": ["Skeleton Coast", "Sossusvlei", "Deadvlei"], "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."}]},
         {"answer": "Great Victoria Desert", "aliases": ["Great Victoria", "Victoria Desert"], "tier": 3},
         {"answer": "Thar", "aliases": ["Thar Desert", "Great Indian Desert", "Marusthali", "Marusthal", "Indian Desert", "Tar", "India Desert"], "tier": 3},
         {"answer": "Taklamakan", "aliases": ["Taklimakan", "Taklamakan Desert", "Teklimakan", "Taklimakan Desert", "Taklamakan Shamo", "Tarim Basin", "Tarim"], "tier": 3, "lenient": [{"said": ["Tarim Basin", "Tarim"], "line": "{said} is one corner of a desert, not the desert itself. The deep has widened the view. Counted."}]},
@@ -465,7 +465,7 @@
         {"answer": "Badain Jaran", "aliases": ["Badain Jaran Desert"], "tier": 5, "lore": "Home to some of the tallest stationary sand dunes on Earth, with lakes hidden between them."},
         {"answer": "Tengger Desert", "aliases": ["Tengger"], "tier": 5},
         {"answer": "Kumtag Desert", "aliases": ["Kumtag"], "tier": 5},
-        {"answer": "Gurbantünggüt", "aliases": ["Gurbantunggut Desert", "Dzungarian Desert", "Junggar Desert"], "tier": 5},
+        {"answer": "Gurbantünggüt", "aliases": ["Gurbantunggut Desert", "Dzungarian Desert", "Junggar Desert", "Dzungarian"], "tier": 5, "lore": "The desert of the Dzungarian Basin in China's far west, near the point on land farthest from any sea."},
         {"answer": "Chalbi Desert", "aliases": ["Chalbi"], "tier": 5},
         {"answer": "Eastern Desert", "aliases": ["Eastern", "Eastern Desert of Egypt"], "tier": 5},
         {"answer": "Owyhee Desert", "aliases": ["Owyhee"], "tier": 5},
@@ -492,7 +492,7 @@
         {"answer": "Taukum", "aliases": ["Taukum Desert"], "tier": 5},
         {"answer": "Paran", "aliases": ["Desert of Paran", "Paran Desert"], "tier": 5},
         {"answer": "Hami Desert", "aliases": ["Hami"], "tier": 5},
-        {"answer": "Ryn Desert", "aliases": ["Ryn", "Ryn Sands"], "tier": 5},
+        {"answer": "Ryn Desert", "aliases": ["Ryn", "Ryn Sands", "Ryn-Peski", "Naryn Sands"], "tier": 5, "lore": "Sand between the Volga and the Ural, across the border of Russia and Kazakhstan."},
         {"answer": "Taru Desert", "aliases": ["Taru"], "tier": 5},
         {"answer": "Guban", "aliases": ["Guban Desert"], "tier": 5},
         {"answer": "Puna", "aliases": ["Puna de Atacama", "Puna Desert"], "tier": 5},
@@ -571,24 +571,26 @@
         {"answer": "Jornada del Muerto", "aliases": ["Jornada del Muerto Desert"], "tier": 6, "lore": "Its name means 'journey of the dead man'. The first atomic bomb was tested there in 1945."}
       ],
       "traps": [
-        {"answer": "Dessert", "reason": "That is pudding. The deep has no sweet tooth."},
+        {"answer": "Dessert", "aliases": ["Pavlova", "Pav", "Tiramisu", "Cheesecake", "Sticky date pudding", "Lamington", "Trifle", "Ice cream", "Cake", "Chocolate", "Pudding", "Sundae", "Brownie"], "reason": "That is pudding. The deep has no sweet tooth."},
         {"answer": "Sahel", "aliases": ["Sahel Desert", "Sahel region"], "reason": "The semi-arid belt south of the Sahara. Dry, but not desert."},
-        {"answer": "Outback", "aliases": ["Red Centre", "Red Center", "Central Australia", "Australian Outback", "Great Australian Desert", "Australian Desert", "Central Desert", "The bush", "Never Never", "Back of Bourke", "Channel Country"], "reason": "A vast region, not one desert, though it holds several."},
+        {"answer": "Outback", "aliases": ["Red Centre", "Red Center", "Central Australia", "Australian Outback", "Great Australian Desert", "Australian Desert", "Central Desert", "The bush", "Never Never", "Back of Bourke", "Channel Country", "Sunset Country"], "reason": "A vast region, not one desert, though it holds several."},
         {"answer": "Arrakis", "aliases": ["Dune"], "reason": "Fictional. The spice, regrettably, does not flow."},
-        {"answer": "Tatooine", "aliases": ["Jakku", "Wasteland", "Mad Max", "Fury Road"], "reason": "Fictional. The deep has checked every sky."},
+        {"answer": "Tatooine", "aliases": ["Jakku", "Wasteland", "Mad Max", "Fury Road", "Jedha", "Vulcan's Forge"], "reason": "Fictional. The deep has checked every sky."},
         {"answer": "Serengeti", "reason": "A savanna, not a desert."},
-        {"answer": "Tundra", "aliases": ["Savannah", "Savanna", "Prairie", "Pampas", "Great Plains", "Badlands", "Taiga"], "reason": "A kind of landscape, not a named desert."},
+        {"answer": "Tundra", "aliases": ["Savannah", "Savanna", "Prairie", "Pampas", "Great Plains", "Badlands", "Taiga", "Steppe", "Mallee", "Mallee scrub", "Scrubland"], "reason": "A kind of landscape, not a named desert."},
         {"answer": "Grand Canyon", "reason": "A canyon, not a desert."},
         {"answer": "Nullarbor", "aliases": ["Nullarbor Plain"], "reason": "A vast flat plain, dry and treeless, but not a desert by name."},
         {"answer": "Desert", "aliases": ["Deserts", "Sand dunes", "Dunes", "Sand", "Polar desert", "Sandy desert", "Rocky desert", "Dry desert", "Biggest desert", "Largest desert", "Driest desert", "Erg", "Reg", "Hamada", "Oasis"], "reason": "The deep wants one by name."},
-        {"answer": "Lake Eyre", "aliases": ["Kati Thanda", "Kati Thanda-Lake Eyre", "Salar de Uyuni", "Uyuni", "Bonneville Salt Flats", "Bonneville", "Salt flats", "Salt lake", "Dead Sea", "Makgadikgadi", "Etosha", "Etosha Pan"], "reason": "A salt lake or a salt pan, not a desert, though a desert is likely all around it."},
-        {"answer": "Uluru", "aliases": ["Ayers Rock", "Alice Springs", "Coober Pedy", "Birdsville", "Kata Tjuta", "The Olgas", "Kings Canyon", "Monument Valley", "Petra", "Giza", "Valley of the Kings", "Las Vegas", "Timbuktu", "Palm Springs", "Area 51", "Burning Man"], "reason": "Somewhere in a desert, not the desert itself."},
-        {"answer": "Egypt", "aliases": ["Arizona", "Nevada", "Texas", "Mexico", "Africa", "Australia", "Middle East", "Saudi Arabia", "Chile", "Utah", "New Mexico", "California", "Morocco", "China", "India", "Tibet", "Iceland", "Greenland"], "reason": "A country or region with desert in it, not a desert. Name the desert itself."},
+        {"answer": "Lake Eyre", "aliases": ["Kati Thanda", "Kati Thanda-Lake Eyre", "Salar de Uyuni", "Uyuni", "Bonneville Salt Flats", "Bonneville", "Salt flats", "Salt lake", "Dead Sea", "Makgadikgadi", "Etosha", "Etosha Pan", "Lake Mungo", "Mungo", "Mungo National Park"], "reason": "A salt lake or a salt pan, not a desert, though a desert is likely all around it."},
+        {"answer": "Uluru", "aliases": ["Ayers Rock", "Alice Springs", "Coober Pedy", "Birdsville", "Kata Tjuta", "The Olgas", "Kings Canyon", "Monument Valley", "Petra", "Giza", "Valley of the Kings", "Las Vegas", "Timbuktu", "Palm Springs", "Area 51", "Burning Man", "Tibesti", "Tibesti Mountains", "Liwa Oasis", "Siwa Oasis", "Broken Hill", "Oodnadatta", "Woomera", "Tucson"], "reason": "Somewhere in a desert, not the desert itself."},
+        {"answer": "Egypt", "aliases": ["Arizona", "Nevada", "Texas", "Mexico", "Africa", "Australia", "Middle East", "Saudi Arabia", "Chile", "Utah", "New Mexico", "California", "Morocco", "China", "India", "Tibet", "Iceland", "Greenland", "Mongolia"], "reason": "A country or region with desert in it, not a desert. Name the desert itself."},
         {"answer": "The Moon", "aliases": ["Planet Mars", "The Red Planet"], "reason": "A desert from pole to pole, but the question keeps its feet on Earth."},
-        {"answer": "Desert island", "aliases": ["Deserted island"], "reason": "Deserted, not desert. A different sort of empty."}
+        {"answer": "Desert island", "aliases": ["Deserted island"], "reason": "Deserted, not desert. A different sort of empty."},
+        {"answer": "Camel", "aliases": ["Camels", "Cactus", "Cacti", "Tumbleweed", "Mirage", "Scorpion", "Thorny devil", "Sandstorm"], "reason": "Found in a desert, not a desert. The deep wants one by name."},
+        {"answer": "Desert Storm", "aliases": ["Operation Desert Storm", "Desert Fox", "Desert Rat", "Desert Rats", "Desert Eagle", "Desert Rose", "The Desert Song", "Desert Island Discs", "Priscilla, Queen of the Desert", "Desert boots"], "reason": "Named after a desert, not a desert itself."}
       ],
       "decoys": [
-        "Steppe", "Siberia", "Mongolia", "Sarah"
+        "Siberia", "Sarah"
       ]
     },
     {

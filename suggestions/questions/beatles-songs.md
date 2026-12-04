@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Here Comes the Sun — Sun Sun Sun Here It Comes
 - Come Together — Come Together Right Now | Here Come Old Flat Top
 - Twist and Shout — Shake It Up Baby
-- I Want to Hold Your Hand — Hold Your Hand
+- I Want to Hold Your Hand — I Wanna Hold Your Hand | Hold Your Hand
 - All You Need Is Love — Love Is All You Need | All You Need | Love Love Love
 - Love Me Do — Love Love Me Do
 - She Loves You — She Loves You Yeah Yeah Yeah | Yeah Yeah Yeah
@@ -71,7 +71,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Don't Let Me Down
 - I Saw Her Standing There — She Was Just Seventeen
 - Taxman
-- Got to Get You into My Life
+- Got to Get You into My Life — Gotta Get You into My Life
 - Good Day Sunshine
 - Dear Prudence
 - The Fool on the Hill
@@ -332,7 +332,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Why (Can't You Love Me Again)
 - Take Out Some Insurance on Me, Baby — If You Love Me, Baby | Take Out Some Insurance
 - A Picture of You
-- Gimme Some Truth
+- Gimme Some Truth — Give Me Some Truth
 - The Walk
 - Fancy My Chances with You
 - Wake Up Little Susie

@@ -1,0 +1,63 @@
+id: esl-a-country
+text: Name a country.
+category: geography
+flavor: Divers come to the deep from every country. Name one, and the sea will remember it.
+rules: Any country in the world today. Common short names and spellings count.
+section: Places
+---
+1 Australia | Austrailia | Australlia | Ostralia | Aussie
+1 China | Chaina | Chine
+1 Japan | Japon | Nippon | Nihon
+1 America | USA | US | United States | United States of America | Amerika
+1 England | Inglend | Ingland
+1 India | Indya
+1 Canada | Kanada
+1 France | Frace | Frans
+2 Italy | Itali | Italia
+2 Germany | Germeny | Deutschland
+2 Spain | Espana | España | Spane
+2 Korea | South Korea | Corea | Republic of Korea
+2 Vietnam | Viet Nam | Vietnum
+2 Thailand | Tailand | Thai land
+2 Indonesia | Indonisia
+2 Brazil | Brasil
+2 Mexico | Mejico | México
+2 Russia | Rusia
+2 New Zealand | NZ | Aotearoa | New Zeland
+2 United Kingdom | UK | Britain | Great Britain
+2 Philippines | Philipines | Phillipines | Filipinas
+2 Malaysia | Malasia
+2 Singapore | Singapur
+2 Egypt | Egipt
+2 Greece | Grece
+2 Ireland | Irland
+2+ Scotland | Wales
+2+ Nepal | Pakistan | Bangladesh | Sri Lanka
+2+ Saudi Arabia | Iran | Iraq | Israel
+2 Turkey | Türkiye | Turkiye
+2+ Argentina | Chile | Peru | Colombia
+2+ South Africa | Nigeria | Kenya | Ethiopia | Ghana
+2 Netherlands | Holland
+2+ Belgium | Switzerland | Sweden | Norway | Denmark | Finland | Poland | Portugal | Austria
+2+ Fiji | Samoa | Tonga
+2 Papua New Guinea | PNG
+2+ Cambodia | Laos | Mongolia | Taiwan
+2 Myanmar | Burma
+3+ Ukraine | Hungary | Romania | Croatia | Serbia | Iceland
+3 Czechia | Czech Republic
+3+ Cuba | Jamaica | Haiti | Venezuela | Ecuador | Bolivia | Uruguay | Paraguay
+3+ Morocco | Algeria | Tunisia | Libya | Sudan | Tanzania | Uganda | Zimbabwe | Zambia | Somalia
+3 United Arab Emirates | UAE
+3+ Qatar | Kuwait | Oman | Jordan | Lebanon | Syria | Afghanistan
+3+ Kazakhstan | Uzbekistan | Brunei | Bhutan | Maldives
+3 Timor-Leste | East Timor
+4+ Vanuatu | Solomon Islands | Kiribati | Tuvalu | Nauru | Palau
+4+ Liechtenstein | Luxembourg | Monaco | Andorra | San Marino | Malta | Vatican City
+4+ Lesotho | Djibouti | Comoros | Burundi | Eritrea
+4 Eswatini | Swaziland
+5+ Kyrgyzstan | Tajikistan | Turkmenistan
+5 Sao Tome and Principe | São Tomé and Príncipe
+5+ Equatorial Guinea | Guinea-Bissau
+6 Saint Vincent and the Grenadines :: A Caribbean country of 32 islands; its main island has an active volcano, La Soufrière.
+x Europe | Asia | Africa :: That's a continent, not a country.
+x Sydney | London | Tokyo :: That's a city.

@@ -1,0 +1,19 @@
+id: eslplus-ment-words
+text: Name a word that ends in "-ment".
+category: language
+flavor: The diver's last movement was a slow wave. To whom, nobody could say. Name a word that ends in "-ment".
+rules: Any English noun ending in -ment, like government or excitement.
+section: Word building
+---
+1 Government | Goverment | Govenment
+1 Movement | Movment
+1 Payment | Paymant
+1 Excitement | Excitment
+1 Apartment | Appartment | Apartmant
+1 Environment | Enviroment | Enviornment
+2+ Agreement | Disagreement | Argument | Arguement | Development | Department | Treatment | Equipment | Entertainment | Advertisement | Announcement | Appointment | Assessment | Assignment | Achievement | Improvement | Employment | Unemployment | Retirement | Investment | Management | Measurement | Statement | Punishment | Settlement | Shipment | Experiment | Instrument | Document | Monument | Moment | Element | Comment | Basement | Pavement | Tournament | Parliament | Requirement | Replacement | Enjoyment | Encouragement | Disappointment | Embarrassment | Amazement | Amusement | Astonishment | Arrangement | Engagement | Involvement | Commitment | Judgement / Judgment | Acknowledgement / Acknowledgment | Accomplishment | Adjustment | Advancement | Attachment | Compliment | Complement | Fragment | Segment | Garment | Ornament | Supplement | Sentiment | Torment | Cement | Enrolment / Enrollment | Placement | Refreshment | Resentment | Contentment | Bewilderment | Abandonment | Bombardment | Imprisonment | Harassment | Establishment | Fulfilment / Fulfillment
+3+ Predicament | Detriment | Temperament | Impediment | Sediment | Rudiment | Ailment | Allotment | Lament | Testament | Increment | Decrement | Merriment | Pigment | Filament | Ligament | Tenement | Battlement | Encampment | Entanglement | Enchantment | Disenchantment | Estrangement | Banishment | Wonderment | Concealment | Containment | Confinement | Internment | Interment | Enlightenment | Embodiment | Endowment | Enforcement | Entitlement | Entrapment | Bereavement | Reinforcement | Impeachment | Indictment | Disarmament | Discernment
+4+ Emolument | Habiliment | Blandishment | Aggrandisement / Aggrandizement | Divertissement
+5 Firmament :: An old word for the sky, imagined as a solid dome over the earth; from the Latin "firmamentum", a support.
+6 Cerement | Cerements :: Waxed cloth once wrapped around a dead body for burial; from the Latin "cera", meaning wax.
+x Mint | Meant | Men :: That doesn't end in -ment.

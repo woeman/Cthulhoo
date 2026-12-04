@@ -69,7 +69,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - A dime a dozen
 - Hang ten — Hanging ten
 - Top ten
-- High five — Hi five | Gimme five
+- High five — Hi five | Gimme five | Give me five
 - Take five
 - Pleading the fifth — Plead the fifth
 - Fifth wheel

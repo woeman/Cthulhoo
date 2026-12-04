@@ -1,0 +1,61 @@
+id: esl-a-city
+text: Name a city.
+category: geography
+flavor: A drowned city lies under the waves. Name a city above them.
+rules: Any city or big town in the world. Common spellings count.
+section: Places
+---
+1 Sydney | Sidney | Sydny
+1 Melbourne | Melborn | Melbourn | Melburn
+1 London | Londen
+1 Tokyo | Tokio | Toukyou
+1 Paris | Pari
+1 New York | New York City | NYC | Newyork
+1 Beijing | Peking | Bejing
+1 Brisbane | Brisban
+2+ Perth | Adelaide | Hobart | Darwin | Canberra | Gold Coast
+2 Shanghai | Shanghi
+2 Hong Kong | Hongkong
+2 Seoul | Soul
+2+ Osaka | Kyoto | Nagoya | Sapporo | Yokohama
+2 Los Angeles | LA
+2+ San Francisco | Chicago | Las Vegas | Miami
+2 Washington | Washington DC
+2+ Bangkok | Hanoi | Manila | Jakarta | Bali
+2 Ho Chi Minh City | Ho Chi Minh | HCMC | Saigon
+2 Singapore
+2 Kuala Lumpur | KL
+2 Delhi | New Delhi
+2 Mumbai | Bombay
+2+ Kolkata | Bangalore | Chennai
+2 Rome | Roma
+2+ Milan | Venice | Florence | Madrid | Barcelona | Lisbon
+2+ Berlin | Munich | Vienna | Amsterdam | Brussels | Zurich | Geneva
+2+ Moscow | Istanbul | Athens | Cairo | Dubai
+2+ Auckland | Wellington | Christchurch | Toronto | Vancouver | Montreal
+2 Rio de Janeiro | Rio
+2 Sao Paulo | São Paulo
+2+ Buenos Aires | Mexico City | Lima
+2+ Guangzhou | Shenzhen | Chengdu | Wuhan | Chongqing | Hangzhou | Nanjing | Tianjin
+2 Xi'an | Xian
+2+ Taipei | Busan | Fukuoka | Hiroshima | Nara | Kobe
+3+ Edinburgh | Manchester | Liverpool | Dublin | Glasgow
+3+ Prague | Budapest | Warsaw | Stockholm | Oslo | Copenhagen | Helsinki
+3+ Mecca | Riyadh | Tehran | Baghdad | Jerusalem | Tel Aviv | Doha | Abu Dhabi
+3+ Nairobi | Lagos | Johannesburg | Cape Town | Casablanca | Marrakech | Addis Ababa
+3+ Karachi | Lahore | Dhaka | Kathmandu | Colombo | Kabul
+3+ Phnom Penh | Vientiane | Ulaanbaatar | Da Nang | Hue | Cebu | Penang
+3 Yangon | Rangoon
+3+ Boston | Seattle | Houston | Dallas | Philadelphia | New Orleans | Honolulu
+3+ Newcastle | Wollongong | Geelong | Townsville | Cairns | Alice Springs | Ballarat | Bendigo
+3+ Harbin | Suzhou | Qingdao | Dalian | Kunming | Xiamen | Lhasa | Macau
+4+ Reykjavik | Tallinn | Riga | Vilnius | Ljubljana | Zagreb | Belgrade
+4 Kyiv | Kiev
+4+ Minsk | Tbilisi | Yerevan | Baku | Almaty | Tashkent | Samarkand
+4+ Suva | Apia | Port Moresby | Port Vila | Honiara | Noumea
+4 Nuku'alofa | Nukualofa
+4+ Kanazawa | Sendai | Kagoshima | Naha | Hakodate
+5+ Timbuktu | Ouagadougou | Antananarivo
+6 Kalgoorlie :: A gold-rush city in Western Australia, home to the Super Pit, an open-cut gold mine nearly 4 km long.
+x Australia | China | Japan :: That's a country, not a city.
+x Asia | Europe :: That's a continent.

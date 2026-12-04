@@ -91,7 +91,7 @@
         {"answer": "Puggle", "aliases": ["Pug Beagle", "Puggle dog", "Pug Beagle dog"], "tier": 3},
         {"answer": "Maltipoo", "aliases": ["Moodle", "Maltepoo", "Maltapoo", "Maltese Poodle", "Maltipoo dog", "Moodle dog", "Maltepoo dog", "Maltapoo dog", "Maltese Poodle dog"], "tier": 3},
         {"answer": "Australian Cattle Dog", "aliases": ["Blue Heeler", "Heeler", "Red Heeler", "Queensland Heeler", "Cattle dog", "Queensland Blue Heeler", "Blue heeler dog", "Heeler dog", "Red Heeler dog", "Queensland Heeler dog", "Queensland Blue Heeler dog", "Bluey", "Cattle dog cross", "Cattle dog x", "Cattle dog mix", "Blue heeler cross", "Blue heeler x", "Blue heeler mix", "Red heeler cross", "Red heeler x", "Red heeler mix", "Heeler cross", "Heeler x", "Heeler mix"], "tier": 3, "lenient": [{"said": ["Bluey"], "line": "You named a cartoon. Bluey is a blue heeler, so the deep counts the breed. Counted."}, {"said": ["Blue heeler cross", "Blue heeler x", "Blue heeler mix", "Red heeler cross", "Red heeler x", "Red heeler mix", "Heeler cross", "Heeler x", "Heeler mix"], "line": "{said}: half the breed at best, and half a mystery. The deep counts the half it knows."}]},
-        {"answer": "Kelpie", "aliases": ["Australian Kelpie", "Working Kelpie", "Show Kelpie", "Kelpie dog", "Australian Kelpie dog", "Working Kelpie dog", "Show Kelpie dog", "Kelpie cross", "Kelpie x", "Kelpie mix"], "tier": 3},
+        {"answer": "Kelpie", "aliases": ["Australian Kelpie", "Working Kelpie", "Show Kelpie", "Kelpie dog", "Australian Kelpie dog", "Working Kelpie dog", "Show Kelpie dog", "Kelpie cross", "Kelpie x", "Kelpie mix", "Red Kelpie", "Red and tan Kelpie", "Black and tan Kelpie", "Blue Kelpie"], "tier": 3},
         {"answer": "Belgian Malinois", "aliases": ["Malinois", "Mal", "Belgian Shepherd Malinois", "Mechelaar", "Belgian Malinois dog", "Malinois dog", "Belgian Shepherd Malinois dog", "Mechelaar dog"], "tier": 3},
         {"answer": "German Shorthaired Pointer", "aliases": ["GSP", "Deutsch Kurzhaar", "Kurzhaar", "German Shorthaired Pointer dog", "Deutsch Kurzhaar dog", "Kurzhaar dog"], "tier": 3},
         {"answer": "Bearded Collie", "aliases": ["Bearded Collie dog"], "tier": 3},
@@ -100,7 +100,7 @@
         {"answer": "Chinese Crested", "aliases": ["Chinese Crested Dog"], "tier": 3},
         {"answer": "Cairn Terrier", "aliases": ["Cairn Terrier dog"], "tier": 3},
         {"answer": "Fox Terrier", "aliases": ["Wire Fox Terrier", "Smooth Fox Terrier", "Wire-haired Fox Terrier", "Wire Fox", "Smooth Fox", "Fox Terrier dog", "Wire Fox Terrier dog", "Smooth Fox Terrier dog", "Wire-haired Fox Terrier dog", "Wire Fox dog", "Smooth Fox dog", "Foxie", "Foxy", "Foxies", "Foxie cross", "Foxie x", "Foxie mix", "Fox terrier cross", "Fox terrier x", "Fox terrier mix"], "tier": 3, "lenient": [{"said": ["Foxie cross", "Foxie mix"], "line": "{said}: half the breed at best, and half a mystery. The deep counts the half it knows."}]},
-        {"answer": "American Staffordshire Terrier", "aliases": ["AmStaff", "Staffordshire Terrier", "American Staffordshire Terrier dog", "AmStaff dog", "Staffordshire Terrier dog"], "tier": 3},
+        {"answer": "American Staffordshire Terrier", "aliases": ["AmStaff", "Staffordshire Terrier", "American Staffordshire Terrier dog", "AmStaff dog", "Staffordshire Terrier dog", "American Staffy", "American Staffie"], "tier": 3},
         {"answer": "Patterdale Terrier", "aliases": ["Patterdale", "Black Fell Terrier", "Patterdale Terrier dog", "Patterdale dog", "Black Fell Terrier dog"], "tier": 3},
         {"answer": "Lurcher", "aliases": ["Lurcher dog"], "tier": 3},
         {"answer": "American Bulldog", "tier": 3},
@@ -195,7 +195,7 @@
         {"answer": "Bergamasco", "aliases": ["Bergamasco dog"], "tier": 4},
         {"answer": "Pyrenean Mastiff", "aliases": ["Mastín del Pirineo", "Pyrenean Mastiff dog", "Mastín del Pirineo dog"], "tier": 4},
         {"answer": "Estrela Mountain Dog", "aliases": ["Cão da Serra da Estrela", "Estrela", "Cão da Serra da Estrela dog", "Estrela dog"], "tier": 4},
-        {"answer": "Plott Hound", "aliases": ["Plott Hound dog"], "tier": 4},
+        {"answer": "Plott Hound", "aliases": ["Plott Hound dog", "Plott", "Plott dog"], "tier": 4},
         {"answer": "Bluetick Coonhound", "aliases": ["Bluetick", "Bluetick Hound", "Bluetick Coonhound dog", "Bluetick dog", "Bluetick Hound dog"], "tier": 4},
         {"answer": "Redbone Coonhound", "aliases": ["Redbone Coonhound dog", "Redbone"], "tier": 4},
         {"answer": "Treeing Walker Coonhound", "aliases": ["Walker Hound", "Treeing Walker", "Treeing Walker Coonhound dog", "Walker Hound dog", "Treeing Walker dog"], "tier": 4},
@@ -648,7 +648,8 @@
         {"answer": "Bingo", "aliases": ["Bandit", "Chilli", "Bandit Heeler", "Chilli Heeler", "Bingo Heeler"], "reason": "A cartoon dog, not a breed. Name the kind of dog the family is."},
         {"answer": "Dog", "aliases": ["Dogs", "Puppy", "Puppies", "Pup", "Doggo"], "reason": "The whole species. Which breed?"},
         {"answer": "Hot dog", "aliases": ["Dagwood dog", "Pluto pup", "Chilli dog", "Chili dog"], "reason": "That is lunch."},
-        {"answer": "Pluto", "aliases": ["Goofy", "Brian Griffin", "Old Yeller", "Dug", "Krypto", "Courage", "Muttley", "Droopy", "Astro", "Hairy Maclary", "Dog Man", "Snowy", "Dogmatix", "Greyfriars Bobby", "Dog on the Tuckerbox", "Paw Patrol", "Spot", "Fluffy", "Tramp", "Lady and the Tramp", "K9"], "reason": "A famous dog, not a breed. Name the kind of dog it was."}
+        {"answer": "Pluto", "aliases": ["Goofy", "Brian Griffin", "Old Yeller", "Dug", "Krypto", "Courage", "Muttley", "Droopy", "Astro", "Hairy Maclary", "Dog Man", "Snowy", "Dogmatix", "Greyfriars Bobby", "Dog on the Tuckerbox", "Paw Patrol", "Spot", "Fluffy", "Tramp", "Lady and the Tramp", "K9", "Perdita", "Slinky Dog", "Scrappy-Doo"], "reason": "A famous dog, not a breed. Name the kind of dog it was."},
+        {"answer": "Cat", "aliases": ["Kitten"], "reason": "Not a dog. The deep has noted where your loyalties lie."}
       ]
     },
     {

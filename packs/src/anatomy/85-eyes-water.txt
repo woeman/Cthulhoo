@@ -12,7 +12,7 @@ section: Senses
 1 Yawning | Yawn | Being tired | Tiredness | Tired
 2 Hay fever | Allergies | Pollen | Dust | Cat hair | Pet hair | Allergy
 2 Chilli | Spicy food | Wasabi | Hot mustard | Horseradish | Mustard | Hot mustard | Horseradish
-2 Something in your eye | Dust in your eye | Eyelash in your eye | Sand in your eye | Grit | Eyelash
+2 Something in your eye | Dust in your eye | Eyelash in your eye | Sand in your eye | Grit | Eyelash | Sand
 2 Chlorine | Swimming pool | Pool water | Salt water | Sea water
 2 Soap | Shampoo | Soap in your eye | Sunscreen in your eyes | Sunscreen | Sunscreen in your eye
 2 Bright light | Sunlight | Sun | Glare | Looking at the sun
@@ -24,7 +24,7 @@ section: Senses
 2 Pain | Stubbing your toe | Getting hurt | Being hit in the nose
 2 Perfume | Strong smells | Ammonia | Bleach | Cleaning products | Fumes
 2 Plucking eyebrows | Eyebrow waxing | Pulling a nose hair
-2 Rubbing your eyes | Poking your eye
+2 Rubbing your eyes | Poking your eye | A poke in the eye | Poke in the eye
 2 Screens | Staring at a screen | Dry eyes
 2 Peeling | Garlic | Leeks | Shallots
 2 Mascara | Eye makeup | Eyeliner
