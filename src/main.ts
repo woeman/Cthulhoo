@@ -2,6 +2,7 @@ import '../art/tokens/tokens.css';
 import '../art/css/fonts.css';
 import '../art/css/components.css';
 import './styles/app.css';
+import './styles/grain.css';
 import { App } from './app';
 import { installArt } from './ui/art';
 import { setEphemeral } from './game/storage';
