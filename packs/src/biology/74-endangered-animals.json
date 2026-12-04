@@ -16,7 +16,8 @@
     "Malayan tiger",
     "Indochinese tiger",
     "South China tiger",
-    "Tigre"
+    "Tigre",
+    "Sunda tiger"
    ],
    "tier": 1
   },
@@ -49,7 +50,12 @@
     "Northern white rhino",
     "Indian rhino",
     "Greater one-horned rhinoceros",
-    "Rhinocerous"
+    "Rhinocerous",
+    "Black rhinoceros",
+    "White rhinoceros",
+    "Javan rhinoceros",
+    "Sumatran rhinoceros",
+    "Rhinoceroses"
    ],
    "tier": 1
   },
@@ -62,14 +68,17 @@
     "African forest elephant",
     "Forest elephant",
     "Bornean elephant",
-    "Indian elephant"
+    "Indian elephant",
+    "Sri Lankan elephant"
    ],
    "tier": 1
   },
   {
    "answer": "Koala",
    "aliases": [
-    "Koalas"
+    "Koalas",
+    "Koala bear",
+    "Koala bears"
    ],
    "tier": 1
   },
@@ -96,6 +105,9 @@
   },
   {
    "answer": "Blue whale",
+   "aliases": [
+    "Pygmy blue whale"
+   ],
    "tier": 2
   },
   {
@@ -121,7 +133,8 @@
    "aliases": [
     "Chimp",
     "Bonobo",
-    "Pygmy chimpanzee"
+    "Pygmy chimpanzee",
+    "Western chimpanzee"
    ],
    "tier": 2
   },
@@ -134,7 +147,12 @@
    "aliases": [
     "Pangolins",
     "Chinese pangolin",
-    "Scaly anteater"
+    "Scaly anteater",
+    "Ground pangolin",
+    "Tree pangolin",
+    "Indian pangolin",
+    "Philippine pangolin",
+    "Giant pangolin"
    ],
    "tier": 2
   },
@@ -153,6 +171,10 @@
   },
   {
    "answer": "Cheetah",
+   "aliases": [
+    "Saharan cheetah",
+    "Northwest African cheetah"
+   ],
    "tier": 2
   },
   {
@@ -220,6 +242,9 @@
   },
   {
    "answer": "Lion",
+   "aliases": [
+    "West African lion"
+   ],
    "tier": 2
   },
   {
@@ -233,7 +258,8 @@
   {
    "answer": "Bactrian camel",
    "aliases": [
-    "Wild camel"
+    "Wild camel",
+    "Wild Bactrian camel"
    ],
    "tier": 2
   },
@@ -267,7 +293,8 @@
   {
    "answer": "Hector's dolphin",
    "aliases": [
-    "Maui dolphin"
+    "Maui dolphin",
+    "Maui's dolphin"
    ],
    "tier": 3
   },
@@ -292,6 +319,11 @@
   },
   {
    "answer": "Manatee",
+   "aliases": [
+    "Florida manatee",
+    "West Indian manatee",
+    "Amazonian manatee"
+   ],
    "tier": 3
   },
   {
@@ -309,7 +341,8 @@
     "Hammerhead",
     "Scalloped hammerhead",
     "Hammerhead shark",
-    "Great hammerhead"
+    "Great hammerhead",
+    "Great white"
    ],
    "tier": 3
   },
@@ -407,6 +440,9 @@
   },
   {
    "answer": "Carnaby's cockatoo",
+   "aliases": [
+    "Carnaby's black cockatoo"
+   ],
    "tier": 3
   },
   {
@@ -421,7 +457,8 @@
    "answer": "Spotted handfish",
    "aliases": [
     "Handfish",
-    "Red handfish"
+    "Red handfish",
+    "Ziebell's handfish"
    ],
    "tier": 3
   },
@@ -442,6 +479,9 @@
   },
   {
    "answer": "Iberian lynx",
+   "aliases": [
+    "Lynx"
+   ],
    "tier": 3
   },
   {
@@ -521,7 +561,14 @@
    "answer": "Lemur",
    "tier": 4,
    "aliases": [
-    "Ring-tailed lemur"
+    "Ring-tailed lemur",
+    "Ruffed lemur",
+    "Black-and-white ruffed lemur",
+    "Red ruffed lemur",
+    "Mouse lemur",
+    "Golden bamboo lemur",
+    "Greater bamboo lemur",
+    "Bamboo lemur"
    ]
   },
   {
@@ -563,12 +610,19 @@
    "tier": 4,
    "aliases": [
     "Hainan gibbon",
-    "Lar gibbon"
+    "Lar gibbon",
+    "Hoolock gibbon",
+    "Black crested gibbon",
+    "Cao-vit gibbon"
    ]
   },
   {
    "answer": "Slow loris",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Javan slow loris",
+    "Pygmy slow loris"
+   ]
   },
   {
    "answer": "Tarsier",
@@ -599,7 +653,10 @@
   },
   {
    "answer": "Spider monkey",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Brown spider monkey"
+   ]
   },
   {
    "answer": "Howler monkey",
@@ -615,7 +672,10 @@
   },
   {
    "answer": "Ploughshare tortoise",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Angonoka"
+   ]
   },
   {
    "answer": "Komodo dragon",
@@ -670,7 +730,11 @@
   },
   {
    "answer": "Irrawaddy dolphin",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Snubfin dolphin",
+    "Australian snubfin dolphin"
+   ]
   },
   {
    "answer": "Ganges river dolphin",
@@ -850,7 +914,11 @@
    "aliases": [
     "White-backed vulture",
     "Hooded vulture",
-    "Rüppell's vulture"
+    "Rüppell's vulture",
+    "Egyptian vulture",
+    "Indian vulture",
+    "Cape vulture",
+    "Lappet-faced vulture"
    ]
   },
   {
@@ -877,7 +945,10 @@
   },
   {
    "answer": "Dama gazelle",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Mhorr gazelle"
+   ]
   },
   {
    "answer": "Mountain bongo",
@@ -972,7 +1043,10 @@
   },
   {
    "answer": "Clouded leopard",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Sunda clouded leopard"
+   ]
   },
   {
    "answer": "Fishing cat",
@@ -1035,7 +1109,10 @@
   },
   {
    "answer": "Kangaroo rat",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Giant kangaroo rat"
+   ]
   },
   {
    "answer": "Vancouver Island marmot",
@@ -1194,7 +1271,10 @@
   },
   {
    "answer": "Western ground parrot",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Ground parrot"
+   ]
   },
   {
    "answer": "Princess parrot",
@@ -1214,7 +1294,10 @@
   },
   {
    "answer": "Gang-gang cockatoo",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Gang gang"
+   ]
   },
   {
    "answer": "Superb parrot",
@@ -1323,7 +1406,8 @@
    "tier": 4,
    "aliases": [
     "Largetooth sawfish",
-    "Green sawfish"
+    "Green sawfish",
+    "Smalltooth sawfish"
    ]
   },
   {
@@ -1373,7 +1457,8 @@
    "aliases": [
     "Beluga sturgeon",
     "Chinese sturgeon",
-    "Lake sturgeon"
+    "Lake sturgeon",
+    "Gulf sturgeon"
    ]
   },
   {
@@ -1388,7 +1473,8 @@
    "answer": "Humphead wrasse",
    "tier": 4,
    "aliases": [
-    "Napoleon wrasse"
+    "Napoleon wrasse",
+    "Napoleon fish"
    ]
   },
   {
@@ -1412,11 +1498,17 @@
   },
   {
    "answer": "Gooty sapphire tarantula",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Peacock tarantula"
+   ]
   },
   {
    "answer": "Monarch butterfly",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Monarch"
+   ]
   },
   {
    "answer": "Rusty patched bumblebee",
@@ -1424,7 +1516,11 @@
   },
   {
    "answer": "Queen Alexandra's birdwing",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Birdwing butterfly",
+    "Birdwing"
+   ]
   },
   {
    "answer": "Richmond birdwing",
@@ -1501,7 +1597,10 @@
   },
   {
    "answer": "Grizzly bear",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Grizzly"
+   ]
   },
   {
    "answer": "Gopher tortoise",
@@ -1540,6 +1639,1473 @@
   {
    "answer": "Puaiohi",
    "tier": 4
+  },
+  {
+   "answer": "Whale",
+   "tier": 2,
+   "aliases": [
+    "Whales",
+    "Bowhead whale",
+    "Narwhal",
+    "Minke whale"
+   ],
+   "lenient": [
+    {
+     "line": "Which one? Plenty of them are in trouble, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Shark",
+   "tier": 2,
+   "aliases": [
+    "Sharks",
+    "Tiger shark"
+   ],
+   "lenient": [
+    {
+     "line": "Which one? Plenty of them are in trouble, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Dolphin",
+   "tier": 2,
+   "aliases": [
+    "Dolphins"
+   ],
+   "lenient": [
+    {
+     "line": "Which one? Plenty of them are in trouble, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Penguin",
+   "tier": 2,
+   "aliases": [
+    "Penguins"
+   ],
+   "lenient": [
+    {
+     "line": "Which one? Plenty of them are in trouble, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Tortoise",
+   "tier": 2,
+   "aliases": [
+    "Tortoises"
+   ],
+   "lenient": [
+    {
+     "line": "Which one? Plenty of them are in trouble, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Sea lion",
+   "tier": 2,
+   "aliases": [
+    "Sea lions"
+   ],
+   "lenient": [
+    {
+     "line": "Which one? Plenty of them are in trouble, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Otter",
+   "tier": 2,
+   "aliases": [
+    "Otters"
+   ],
+   "lenient": [
+    {
+     "line": "Which one? Plenty of them are in trouble, so the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Frog",
+   "tier": 2,
+   "aliases": [
+    "Frogs"
+   ],
+   "lenient": [
+    {
+     "line": "Not every one, but enough are endangered that the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bee",
+   "tier": 2,
+   "aliases": [
+    "Bees",
+    "Honey bee"
+   ],
+   "lenient": [
+    {
+     "line": "Not every one, but enough are endangered that the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bumblebee",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not every one, but enough are endangered that the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bat",
+   "tier": 2,
+   "aliases": [
+    "Bats"
+   ],
+   "lenient": [
+    {
+     "line": "Not every one, but enough are endangered that the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Eagle",
+   "tier": 2,
+   "aliases": [
+    "Eagles",
+    "Golden eagle"
+   ],
+   "lenient": [
+    {
+     "line": "Not every one, but enough are endangered that the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Crocodile",
+   "tier": 2,
+   "aliases": [
+    "Crocodiles"
+   ],
+   "lenient": [
+    {
+     "line": "Not every one, but enough are endangered that the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Alligator",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not every one, but enough are endangered that the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Parrot",
+   "tier": 2,
+   "aliases": [
+    "Parrots"
+   ],
+   "lenient": [
+    {
+     "line": "Not every one, but enough are endangered that the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Salamander",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Not every one, but enough are endangered that the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Zebra",
+   "tier": 2,
+   "aliases": [
+    "Zebras"
+   ],
+   "lenient": [
+    {
+     "line": "Not every one, but enough are endangered that the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bandicoot",
+   "tier": 3,
+   "aliases": [
+    "Bandicoots"
+   ],
+   "lenient": [
+    {
+     "line": "Not every kind, but some are close to gone. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Wombat",
+   "tier": 3,
+   "aliases": [
+    "Wombats"
+   ],
+   "lenient": [
+    {
+     "line": "Not every kind, but some are close to gone. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Wallaby",
+   "tier": 3,
+   "aliases": [
+    "Wallabies"
+   ],
+   "lenient": [
+    {
+     "line": "Not every kind, but some are close to gone. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Possum",
+   "tier": 3,
+   "aliases": [
+    "Possums"
+   ],
+   "lenient": [
+    {
+     "line": "Not every kind, but some are close to gone. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Orca",
+   "aliases": [
+    "Killer whale",
+    "Southern resident orca",
+    "Southern resident killer whale"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Its Southern Resident pods off Seattle are listed as endangered. The deep counts it, from a respectful distance."
+    }
+   ]
+  },
+  {
+   "answer": "Beluga",
+   "aliases": [
+    "Beluga whale"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The Cook Inlet belugas of Alaska are critically endangered. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Humpback whale",
+   "aliases": [
+    "Humpback"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Endangered until the end of whaling let it bounce back. The deep counts it, and sings along."
+    }
+   ]
+  },
+  {
+   "answer": "Grey whale",
+   "aliases": [
+    "Gray whale",
+    "Western grey whale",
+    "Western gray whale"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Its western Pacific population is endangered. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Rice's whale",
+   "aliases": [
+    "Gulf of Mexico whale"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wolf",
+   "aliases": [
+    "Wolves",
+    "Grey wolf",
+    "Gray wolf",
+    "Iberian wolf"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The grey wolf is safe enough, but the red and Ethiopian wolves are not. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Jaguar",
+   "aliases": [
+    "Jaguars"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Near threatened, and gone from much of its old range. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Wolverine",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Listed as threatened in the lower 48 United States since 2023. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Walrus",
+   "aliases": [
+    "Walruses"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bison",
+   "aliases": [
+    "European bison",
+    "Wisent",
+    "American bison",
+    "Buffalo"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Near threatened now, after coming back from a few hundred animals. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Caribou",
+   "aliases": [
+    "Reindeer",
+    "Woodland caribou",
+    "Mountain caribou"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chinchilla",
+   "aliases": [
+    "Chinchillas",
+    "Short-tailed chinchilla",
+    "Long-tailed chinchilla"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "European rabbit",
+   "aliases": [
+    "Rabbit",
+    "Rabbits"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Endangered in its native Spain and Portugal. Australia would happily send some back."
+    }
+   ]
+  },
+  {
+   "answer": "Red squirrel",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Endangered in Britain, where the grey squirrel pushed it out. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Scottish wildcat",
+   "aliases": [
+    "Wildcat"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Down to a few hundred in the Highlands, if any are still pure. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Water vole",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Endangered in Britain if not the world. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Hazel dormouse",
+   "tier": 4,
+   "aliases": [
+    "Dormouse"
+   ],
+   "lenient": [
+    {
+     "line": "Endangered in Britain if not the world. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Gobi bear",
+   "tier": 4
+  },
+  {
+   "answer": "Marsican bear",
+   "tier": 4,
+   "aliases": [
+    "Marsican brown bear"
+   ]
+  },
+  {
+   "answer": "Bornean bay cat",
+   "tier": 4,
+   "aliases": [
+    "Bay cat"
+   ]
+  },
+  {
+   "answer": "Andean cat",
+   "tier": 4,
+   "aliases": [
+    "Andean mountain cat"
+   ]
+  },
+  {
+   "answer": "Black-footed cat",
+   "tier": 4
+  },
+  {
+   "answer": "Kouprey",
+   "tier": 4
+  },
+  {
+   "answer": "Walia ibex",
+   "tier": 4,
+   "aliases": [
+    "Ethiopian ibex"
+   ]
+  },
+  {
+   "answer": "Nubian ibex",
+   "tier": 4
+  },
+  {
+   "answer": "Dorcas gazelle",
+   "tier": 4
+  },
+  {
+   "answer": "Slender-horned gazelle",
+   "tier": 4,
+   "aliases": [
+    "Rhim gazelle"
+   ]
+  },
+  {
+   "answer": "Cuvier's gazelle",
+   "tier": 4
+  },
+  {
+   "answer": "Golden monkey",
+   "tier": 4
+  },
+  {
+   "answer": "Red colobus",
+   "tier": 4,
+   "aliases": [
+    "Zanzibar red colobus"
+   ]
+  },
+  {
+   "answer": "Lion-tailed macaque",
+   "tier": 4
+  },
+  {
+   "answer": "Pig-tailed macaque",
+   "tier": 4
+  },
+  {
+   "answer": "Woolly monkey",
+   "tier": 4,
+   "aliases": [
+    "Yellow-tailed woolly monkey"
+   ]
+  },
+  {
+   "answer": "Uakari",
+   "tier": 4,
+   "aliases": [
+    "Bald uakari"
+   ]
+  },
+  {
+   "answer": "Pied tamarin",
+   "tier": 4
+  },
+  {
+   "answer": "Giant sable antelope",
+   "aliases": [
+    "Giant sable",
+    "Palanca"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Sable antelope",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Least concern as a species, but its giant Angolan form is critically endangered. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Yak",
+   "aliases": [
+    "Wild yak"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The wild yak is vulnerable. The tame ones are doing fine. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Great hornbill",
+   "tier": 4,
+   "aliases": [
+    "Hornbill",
+    "Rhinoceros hornbill"
+   ]
+  },
+  {
+   "answer": "Military macaw",
+   "tier": 4
+  },
+  {
+   "answer": "Red-fronted macaw",
+   "tier": 4
+  },
+  {
+   "answer": "Hihi",
+   "tier": 4,
+   "aliases": [
+    "Stitchbird"
+   ]
+  },
+  {
+   "answer": "Chatham Island taiko",
+   "tier": 4,
+   "aliases": [
+    "Taiko",
+    "Magenta petrel"
+   ]
+  },
+  {
+   "answer": "Bermuda petrel",
+   "tier": 4,
+   "aliases": [
+    "Cahow"
+   ]
+  },
+  {
+   "answer": "Black-capped petrel",
+   "tier": 4
+  },
+  {
+   "answer": "Forest owlet",
+   "tier": 4
+  },
+  {
+   "answer": "Snowy owl",
+   "tier": 4
+  },
+  {
+   "answer": "Echo parakeet",
+   "tier": 4,
+   "aliases": [
+    "Mauritius parakeet"
+   ]
+  },
+  {
+   "answer": "Tooth-billed pigeon",
+   "tier": 4,
+   "aliases": [
+    "Manumea"
+   ]
+  },
+  {
+   "answer": "Akikiki",
+   "tier": 4
+  },
+  {
+   "answer": "Palila",
+   "tier": 4
+  },
+  {
+   "answer": "Hawaiian honeycreeper",
+   "tier": 4
+  },
+  {
+   "answer": "Javan green magpie",
+   "tier": 4
+  },
+  {
+   "answer": "Sumatran laughingthrush",
+   "tier": 4
+  },
+  {
+   "answer": "Straw-headed bulbul",
+   "tier": 4
+  },
+  {
+   "answer": "Sociable lapwing",
+   "tier": 4
+  },
+  {
+   "answer": "Oriental stork",
+   "tier": 4
+  },
+  {
+   "answer": "Saker falcon",
+   "tier": 4
+  },
+  {
+   "answer": "Steppe eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Madagascar fish eagle",
+   "tier": 4
+  },
+  {
+   "answer": "Regent parrot",
+   "tier": 4
+  },
+  {
+   "answer": "Fairy tern",
+   "tier": 4,
+   "aliases": [
+    "Australian fairy tern"
+   ]
+  },
+  {
+   "answer": "Rufous scrub-bird",
+   "tier": 4
+  },
+  {
+   "answer": "Macaw",
+   "aliases": [
+    "Macaws",
+    "Scarlet macaw"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Not every macaw, but most are in trouble and a few are nearly gone. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bald eagle",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Endangered in the lower 48 states until a ban on DDT let it bounce back. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Wedge-tailed eagle",
+   "aliases": [
+    "Tasmanian wedge-tailed eagle",
+    "Wedgie"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Endangered in Tasmania, where only a few hundred pairs nest. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Black cockatoo",
+   "aliases": [
+    "Black cockatoos"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Three of the West Australian kinds are endangered. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bush stone-curlew",
+   "tier": 4,
+   "aliases": [
+    "Bush thick-knee"
+   ],
+   "lenient": [
+    {
+     "line": "Endangered in parts of Australia if not the whole country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Little tern",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Endangered in parts of Australia if not the whole country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Brolga",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Endangered in parts of Australia if not the whole country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Jabiru",
+   "tier": 4,
+   "aliases": [
+    "Black-necked stork"
+   ],
+   "lenient": [
+    {
+     "line": "Endangered in parts of Australia if not the whole country. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Green and golden bell frog",
+   "aliases": [
+    "Golden bell frog"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Baw Baw frog",
+   "tier": 4
+  },
+  {
+   "answer": "Spotted tree frog",
+   "tier": 4
+  },
+  {
+   "answer": "Mountain chicken",
+   "tier": 4,
+   "aliases": [
+    "Mountain chicken frog"
+   ]
+  },
+  {
+   "answer": "Lake Titicaca water frog",
+   "tier": 4,
+   "aliases": [
+    "Titicaca frog",
+    "Titicaca water frog"
+   ]
+  },
+  {
+   "answer": "Kihansi spray toad",
+   "tier": 4
+  },
+  {
+   "answer": "Wyoming toad",
+   "tier": 4
+  },
+  {
+   "answer": "Purple frog",
+   "tier": 4
+  },
+  {
+   "answer": "Hula painted frog",
+   "tier": 4
+  },
+  {
+   "answer": "Ivory-billed woodpecker",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Last seen for sure in 1944, though some swear it still hangs on in the swamps. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mary River turtle",
+   "tier": 4
+  },
+  {
+   "answer": "Bellinger River turtle",
+   "tier": 4
+  },
+  {
+   "answer": "Pig-nosed turtle",
+   "tier": 4
+  },
+  {
+   "answer": "Burmese star tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Spider tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Egyptian tortoise",
+   "tier": 4
+  },
+  {
+   "answer": "Yangtze giant softshell turtle",
+   "tier": 4,
+   "aliases": [
+    "Swinhoe's softshell turtle"
+   ]
+  },
+  {
+   "answer": "Golden coin turtle",
+   "tier": 4
+  },
+  {
+   "answer": "Painted terrapin",
+   "tier": 4
+  },
+  {
+   "answer": "River terrapin",
+   "tier": 4,
+   "aliases": [
+    "Batagur"
+   ]
+  },
+  {
+   "answer": "False gharial",
+   "tier": 4,
+   "aliases": [
+    "Tomistoma"
+   ]
+  },
+  {
+   "answer": "Blue iguana",
+   "tier": 4,
+   "aliases": [
+    "Grand Cayman blue iguana"
+   ]
+  },
+  {
+   "answer": "Fiji crested iguana",
+   "tier": 4
+  },
+  {
+   "answer": "Marine iguana",
+   "tier": 4
+  },
+  {
+   "answer": "Pygmy blue-tongue lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Grassland earless dragon",
+   "tier": 4
+  },
+  {
+   "answer": "Antiguan racer",
+   "tier": 4
+  },
+  {
+   "answer": "Lister's gecko",
+   "tier": 4
+  },
+  {
+   "answer": "King cobra",
+   "tier": 4
+  },
+  {
+   "answer": "Atlantic cod",
+   "tier": 4,
+   "aliases": [
+    "Cod"
+   ]
+  },
+  {
+   "answer": "Australian grayling",
+   "tier": 4
+  },
+  {
+   "answer": "Red-finned blue-eye",
+   "tier": 4
+  },
+  {
+   "answer": "Northern river shark",
+   "tier": 4
+  },
+  {
+   "answer": "Wedgefish",
+   "tier": 4,
+   "aliases": [
+    "Guitarfish",
+    "Bowmouth guitarfish"
+   ]
+  },
+  {
+   "answer": "Devil ray",
+   "tier": 4,
+   "aliases": [
+    "Mobula"
+   ]
+  },
+  {
+   "answer": "Japanese eel",
+   "tier": 4,
+   "aliases": [
+    "American eel",
+    "Eel",
+    "Eels"
+   ]
+  },
+  {
+   "answer": "Huchen",
+   "tier": 4,
+   "aliases": [
+    "Danube salmon"
+   ]
+  },
+  {
+   "answer": "Asian arowana",
+   "tier": 4,
+   "aliases": [
+    "Dragon fish"
+   ]
+  },
+  {
+   "answer": "Giant barb",
+   "tier": 4
+  },
+  {
+   "answer": "Mahseer",
+   "tier": 4,
+   "aliases": [
+    "Golden mahseer"
+   ]
+  },
+  {
+   "answer": "Banggai cardinalfish",
+   "tier": 4
+  },
+  {
+   "answer": "Giant freshwater stingray",
+   "tier": 4
+  },
+  {
+   "answer": "Orange roughy",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Fished nearly out in the 1990s, and now listed as conservation dependent. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Franklin's bumblebee",
+   "tier": 4
+  },
+  {
+   "answer": "Giant weta",
+   "tier": 4,
+   "aliases": [
+    "Weta",
+    "Wetapunga"
+   ]
+  },
+  {
+   "answer": "Giant clam",
+   "tier": 4
+  },
+  {
+   "answer": "Fan mussel",
+   "tier": 4,
+   "aliases": [
+    "Noble pen shell"
+   ]
+  },
+  {
+   "answer": "Freshwater pearl mussel",
+   "tier": 4
+  },
+  {
+   "answer": "Horseshoe crab",
+   "tier": 4,
+   "aliases": [
+    "Tri-spine horseshoe crab"
+   ]
+  },
+  {
+   "answer": "Abalone",
+   "tier": 4,
+   "aliases": [
+    "White abalone",
+    "Black abalone"
+   ]
+  },
+  {
+   "answer": "Partula snail",
+   "tier": 4
+  },
+  {
+   "answer": "Hawaiian tree snail",
+   "tier": 4,
+   "aliases": [
+    "Achatinella"
+   ]
+  },
+  {
+   "answer": "Karner blue butterfly",
+   "tier": 4,
+   "aliases": [
+    "Karner blue"
+   ]
+  },
+  {
+   "answer": "Miami blue",
+   "tier": 4
+  },
+  {
+   "answer": "Great Barrier Reef",
+   "aliases": [
+    "Coral reef",
+    "Coral reefs"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A home more than an animal, but its corals are animals and many are in trouble. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Giant armadillo",
+   "tier": 4
+  },
+  {
+   "answer": "Marine otter",
+   "tier": 4
+  },
+  {
+   "answer": "Hairy-nosed otter",
+   "tier": 4
+  },
+  {
+   "answer": "Asian small-clawed otter",
+   "tier": 4,
+   "aliases": [
+    "Small-clawed otter"
+   ]
+  },
+  {
+   "answer": "Marbled polecat",
+   "tier": 4
+  },
+  {
+   "answer": "Key deer",
+   "tier": 4
+  },
+  {
+   "answer": "Utah prairie dog",
+   "tier": 4
+  },
+  {
+   "answer": "Mexican prairie dog",
+   "tier": 4
+  },
+  {
+   "answer": "Hutia",
+   "tier": 4
+  },
+  {
+   "answer": "Salt marsh harvest mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Amami rabbit",
+   "tier": 4
+  },
+  {
+   "answer": "Sumatran striped rabbit",
+   "tier": 4
+  },
+  {
+   "answer": "Hispid hare",
+   "tier": 4
+  },
+  {
+   "answer": "Indiana bat",
+   "tier": 4
+  },
+  {
+   "answer": "Gray bat",
+   "tier": 4,
+   "aliases": [
+    "Grey bat"
+   ]
+  },
+  {
+   "answer": "Mariana fruit bat",
+   "tier": 4
+  },
+  {
+   "answer": "Rodrigues flying fox",
+   "tier": 4
+  },
+  {
+   "answer": "Livingstone's fruit bat",
+   "tier": 4
+  },
+  {
+   "answer": "Indus river dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Tucuxi",
+   "tier": 4
+  },
+  {
+   "answer": "Humpback dolphin",
+   "tier": 4,
+   "aliases": [
+    "Australian humpback dolphin",
+    "Atlantic humpback dolphin"
+   ]
+  },
+  {
+   "answer": "Taiwanese white dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "Burrunan dolphin",
+   "tier": 4
+  },
+  {
+   "answer": "New Zealand sea lion",
+   "tier": 4,
+   "aliases": [
+    "Hooker's sea lion"
+   ]
+  },
+  {
+   "answer": "Galápagos sea lion",
+   "tier": 4
+  },
+  {
+   "answer": "Galápagos fur seal",
+   "tier": 4
+  },
+  {
+   "answer": "Guadalupe fur seal",
+   "tier": 4
+  },
+  {
+   "answer": "Harbour porpoise",
+   "aliases": [
+    "Harbor porpoise"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Critically endangered in the Baltic, where only a few hundred are left. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Rockhopper penguin",
+   "tier": 3,
+   "aliases": [
+    "Rockhopper",
+    "Southern rockhopper penguin",
+    "Northern rockhopper penguin"
+   ]
+  },
+  {
+   "answer": "Macaroni penguin",
+   "tier": 3
+  },
+  {
+   "answer": "Humboldt penguin",
+   "tier": 3
+  },
+  {
+   "answer": "Erect-crested penguin",
+   "tier": 4
+  },
+  {
+   "answer": "Japanese giant salamander",
+   "tier": 4
+  },
+  {
+   "answer": "Sierra Nevada bighorn sheep",
+   "tier": 4
+  },
+  {
+   "answer": "Marbled cat",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Near threatened, one step short of the list. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Rusty-spotted cat",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Near threatened, one step short of the list. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Markhor",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Near threatened, one step short of the list. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mohua",
+   "tier": 3,
+   "aliases": [
+    "Yellowhead"
+   ],
+   "lenient": [
+    {
+     "line": "Near threatened, one step short of the list. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Gila monster",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Near threatened, one step short of the list. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Maned wolf",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Near threatened, one step short of the list. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Albert's lyrebird",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Near threatened, one step short of the list. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Lyrebird",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Near threatened, one step short of the list. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Echidna",
+   "aliases": [
+    "Echidnas"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Common in Australia, but its long-beaked cousins in New Guinea are critically endangered. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Fruit bat",
+   "aliases": [
+    "Fruit bats",
+    "Flying foxes"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Several flying foxes are threatened, the spectacled flying fox among them. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Butterfly",
+   "aliases": [
+    "Butterflies"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Many are threatened, the monarch among them. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Stingray",
+   "aliases": [
+    "Stingrays"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Many rays are threatened. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Rattlesnake",
+   "aliases": [
+    "Rattlesnakes"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Several are threatened, the Aruba Island rattlesnake among them. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Fur seal",
+   "aliases": [
+    "Fur seals"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Hunted nearly to nothing once, and the Galápagos fur seal is endangered still. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Canada lynx",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Listed as threatened in the United States, though plentiful in Canada. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ocelot",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Endangered in the United States, though common further south. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Puma",
+   "aliases": [
+    "Cougar",
+    "Mountain lion"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Common across the Americas, but the Florida panther is endangered. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ibex",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The Walia ibex of Ethiopia is endangered. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Arctic fox",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Endangered in Scandinavia, if common further north. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Pine marten",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Nearly wiped out in Britain and still rare there. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Brown bear",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Plentiful in places, but the Gobi bear is critically endangered. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Black bear",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The Asiatic black bear is vulnerable. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1552,7 +3118,18 @@
     "Mammoth",
     "Passenger pigeon",
     "Dinosaur",
-    "Quagga"
+    "Quagga",
+    "Golden toad",
+    "Gastric-brooding frog",
+    "Steller's sea cow",
+    "Great auk",
+    "Caribbean monk seal",
+    "Sea mink",
+    "Western black rhino",
+    "Bramble Cay melomys",
+    "Christmas Island pipistrelle",
+    "Pinta Island tortoise",
+    "Lonesome George"
    ],
    "reason": "Not endangered any more: it is gone for good."
   },
@@ -1565,6 +3142,18 @@
     "Wildlife"
    ],
    "reason": "Which animal? The deep wants a name."
+  },
+  {
+   "answer": "Kangaroo",
+   "aliases": [
+    "Kangaroos",
+    "Eastern grey kangaroo"
+   ],
+   "reason": "Plentiful, not endangered. Tree kangaroos are another story."
+  },
+  {
+   "answer": "Emu",
+   "reason": "Common across the mainland, though two island kinds are long gone."
   }
  ],
  "section": "Ecology"

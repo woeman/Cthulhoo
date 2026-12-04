@@ -13,8 +13,8 @@ rules: Any named game, strategy, puzzle or concept from game theory, by its comm
 2 Tragedy of the commons | The tragedy of the commons | Tragedy of commons
 2 Ultimatum game | The ultimatum game
 2 Dictator game
-2 Rock paper scissors | Rock, paper, scissors | Paper scissors rock | Scissors paper rock | Roshambo | Jan-ken-pon
-2 Battle of the sexes
+2 Rock paper scissors | Rock, paper, scissors | Paper scissors rock | Scissors paper rock | Roshambo | Jan-ken-pon | Rochambeau | Paper rock scissors | Scissors paper stone | Janken
+2 Battle of the sexes | Bach or Stravinsky
 2 Mutually assured destruction | MAD | Mutual assured destruction
 2 Pareto efficiency | Pareto optimal | Pareto optimality | Pareto efficient | Pareto improvement | Pareto
 2 Dominant strategy
@@ -25,52 +25,52 @@ rules: Any named game, strategy, puzzle or concept from game theory, by its comm
 2 Matching pennies
 2 Minimax | Minimax theorem | Maximin | Minmax
 2 Iterated prisoner's dilemma | Repeated game
-2~ Monty Hall problem | Monty Hall | Let's Make a Deal problem :: Strictly a probability puzzle, but game theorists love it. The deep switches doors.
+2~ Monty Hall problem | Monty Hall | Let's Make a Deal problem | Three prisoners problem :: Strictly a probability puzzle, but game theorists love it. The deep switches doors.
 2 First-mover advantage | First mover advantage | First mover
 2 Brinkmanship
 2 Bargaining | Nash bargaining
-2 Auction | Vickrey auction | Second-price auction | English auction | Dutch auction | Sealed-bid auction | First-price sealed-bid auction
-3 Centipede game
+2 Auction | Vickrey auction | Second-price auction | English auction | Dutch auction | Sealed-bid auction | First-price sealed-bid auction | Vickrey | William Vickrey | Japanese auction | Candle auction | Spectrum auction
+3 Centipede game | Centipede
 3 Keynesian beauty contest | Beauty contest | Guess two-thirds of the average | p-beauty contest | Guess 2/3 of the average
 3 Volunteer's dilemma
 3 Traveller's dilemma | Traveler's dilemma
-3 Dollar auction
+3 Dollar auction | Penny auction
 3 Pirate game
 3 El Farol Bar problem | El Farol | El Farol problem
 3 Colonel Blotto | Blotto game
 3 Nim
 3 Coordination game
 3 Assurance game
-3 Signalling game | Signaling game
+3 Signalling game | Signaling game | Signalling | Signaling | Signalling theory
 3 Cheap talk
 3 Mixed strategy
 3 Pure strategy
 3 Subgame perfect equilibrium | Subgame perfection | Subgame perfect Nash equilibrium | SPNE
 3 Backward induction
-3 Bayesian game | Bayesian Nash equilibrium
-3 Evolutionarily stable strategy | ESS | Evolutionary stable strategy
-3 Shapley value
+3 Bayesian game | Bayesian Nash equilibrium | Bayesian
+3 Evolutionarily stable strategy | ESS | Evolutionary stable strategy | John Maynard Smith
+3 Shapley value | Lloyd Shapley
 3 Grim trigger
 3 Folk theorem
-3 Prisoner's dilemma tournament | Axelrod tournament | Axelrod
+3 Prisoner's dilemma tournament | Axelrod tournament | Axelrod | Robert Axelrod
 3 Diner's dilemma | Unscrupulous diner's dilemma
 3 Peace war game
 3 Cournot competition | Cournot | Bertrand competition | Bertrand | Stackelberg | Stackelberg competition | Bertrand model | Bertrand paradox | Stackelberg model
-3 Braess's paradox | Braess paradox
-3 Arrow's impossibility theorem | Arrow's theorem
-3 Condorcet paradox
+3 Braess's paradox | Braess paradox | Braess
+3 Arrow's impossibility theorem | Arrow's theorem | Kenneth Arrow
+3 Condorcet paradox | Condorcet | Condorcet winner
 3 Kingmaker scenario | Kingmaker
 3 Hotelling's law | Hotelling
-3 Schelling point | Focal point
+3 Schelling point | Focal point | Schelling | Thomas Schelling
 3 Truel
 3 Duel | Silent duel
 3 Rubinstein bargaining
-3 Gale–Shapley algorithm | Stable marriage problem | Stable matching
+3 Gale–Shapley algorithm | Stable marriage problem | Stable matching | Gale-Shapley | Deferred acceptance | Deferred acceptance algorithm
 3 Winner's curse
 3 Market for lemons | Lemons problem
 3 Tic-tac-toe | Noughts and crosses
-3 Chess | Zermelo's theorem
-3 Poker
+3 Chess | Zermelo's theorem | Zermelo
+3 Poker | Texas hold'em | Kuhn poker
 3 Hex
 3 Go
 3 Sprouts
@@ -80,4 +80,15 @@ rules: Any named game, strategy, puzzle or concept from game theory, by its comm
 x Game | Strategy | Theory | Economics | Maths | Mathematics | Win | Lose | Draw :: Which game or idea? The deep wants a name.
 x Monopoly | Cluedo | Scrabble | Snakes and ladders | Fortnite | Minecraft :: A fine game, but not one from game theory.
 # Widened 29 Nov 2026
-4+ Tacit collusion | Kinked demand curve | Game tree / Extensive form | Normal form / Payoff matrix | Rationality / Rational player | Bounded rationality | Common knowledge | Perfect information | Imperfect information | Incomplete information | Asymmetric information | Adverse selection | Moral hazard | Principal-agent problem / Principal–agent problem | Mechanism design | Revelation principle | All-pay auction | Revenue equivalence | Median voter theorem | Gibbard–Satterthwaite theorem | Matching market | Cooperative game | Non-cooperative game | Core | Nucleolus | Bargaining problem / Nash bargaining solution | Kalai–Smorodinsky | Sequential game | Simultaneous game | Infinitely repeated game | Correlated equilibrium | Trembling hand perfect equilibrium / Trembling hand | Perfect Bayesian equilibrium | Sequential equilibrium | Quantal response equilibrium | Level-k thinking | Credible threat | Commitment device | Burning bridges | Doomsday device / Doomsday machine | Madman theory | Salami tactics | Arms race | Security dilemma | War of attrition | Coordination failure | Bank run | Diamond–Dybvig model | Job market signalling / Spence signalling | Screening | Handicap principle | Costly signalling | Sender–receiver game | Inspection game | Two envelopes problem | Newcomb's paradox / Newcomb's problem | Unexpected hanging paradox | Split or Steal / Golden Balls | Odds and evens | Morra | Mora | Chopsticks | Checkers / Draughts | Dots and boxes | Sim | Hackenbush | Kayles | Wythoff's game | Sprague–Grundy theorem | Combinatorial game theory | Strategy-stealing argument | Shapley–Shubik index | Banzhaf power index | Prisoners and hats / Hat puzzle | Blue-eyed islanders puzzle / Blue eyes puzzle | Muddy children puzzle | Coordinated attack problem / Two generals problem | Byzantine generals problem | Secretary problem | Gambler's ruin | St Petersburg paradox | Allais paradox | Ellsberg paradox | Parrondo's paradox | Abilene paradox | Paradox of voting | Tyranny of small decisions | Social dilemma | Collective action problem | Common-pool resource | Coase theorem | Vickrey–Clarke–Groves / VCG | Envy-free | Win-stay lose-shift / Pavlov | Generous tit for tat
+4+ Tacit collusion | Kinked demand curve | Game tree / Extensive form | Normal form / Payoff matrix | Rationality / Rational player | Bounded rationality | Common knowledge | Perfect information | Imperfect information | Incomplete information | Asymmetric information | Adverse selection | Moral hazard | Principal-agent problem / Principal–agent problem / Principal-agent | Mechanism design | Revelation principle | All-pay auction | Revenue equivalence | Median voter theorem / Median voter | Gibbard–Satterthwaite theorem | Matching market | Cooperative game | Non-cooperative game | Core | Nucleolus | Bargaining problem / Nash bargaining solution | Kalai–Smorodinsky | Sequential game | Simultaneous game | Infinitely repeated game | Correlated equilibrium | Trembling hand perfect equilibrium / Trembling hand | Perfect Bayesian equilibrium | Sequential equilibrium | Quantal response equilibrium | Level-k thinking | Credible threat | Commitment device | Burning bridges | Doomsday device / Doomsday machine | Madman theory | Salami tactics | Arms race | Security dilemma | War of attrition | Coordination failure | Bank run | Diamond–Dybvig model | Job market signalling / Spence signalling | Screening | Handicap principle | Costly signalling | Sender–receiver game | Inspection game | Two envelopes problem / Two envelopes / Two envelope problem | Newcomb's paradox / Newcomb's problem | Unexpected hanging paradox / Unexpected hanging / Surprise exam / Surprise examination paradox / Surprise test paradox | Split or Steal / Golden Balls | Odds and evens | Morra | Mora | Chopsticks | Checkers / Draughts | Dots and boxes | Sim | Hackenbush | Kayles | Wythoff's game | Sprague–Grundy theorem | Combinatorial game theory | Strategy-stealing argument | Shapley–Shubik index | Banzhaf power index | Prisoners and hats / Hat puzzle | Blue-eyed islanders puzzle / Blue eyes puzzle | Muddy children puzzle / Muddy children | Coordinated attack problem / Two generals problem | Byzantine generals problem / Byzantine generals | Secretary problem / Sultan's dowry / Optimal stopping / Marriage problem | Gambler's ruin | St Petersburg paradox | Allais paradox | Ellsberg paradox | Parrondo's paradox | Abilene paradox | Paradox of voting | Tyranny of small decisions | Social dilemma | Collective action problem | Common-pool resource | Coase theorem | Vickrey–Clarke–Groves / VCG | Envy-free | Win-stay lose-shift / Pavlov | Generous tit for tat
+# Widened 4 Dec 2026 (N34)
+3+~ John von Neumann / von Neumann | Oskar Morgenstern / Morgenstern | Theory of Games and Economic Behavior | John Harsanyi / Harsanyi | Reinhard Selten / Selten | Robert Aumann / Aumann | Roger Myerson / Myerson | Alvin Roth | Paul Milgrom | Jean Tirole :: A game theorist, not a game. The deep counts the mind behind it.
+3~ A Beautiful Mind :: The film about John Nash. The deep counts it, bar scene and all.
+3+ Payoff | Utility / Expected utility | Strategy profile | Best response | Dominated strategy / Iterated elimination of dominated strategies | Weakly dominant strategy | Strictly dominant strategy | Rationalizability | Strategic form | Information set | Constant-sum game | Symmetric game | Asymmetric game | Coalition / Coalitional game | Gift exchange game | Evolutionary game theory | Replicator dynamics | Deterrence / Nuclear deterrence | Oligopoly | Duopoly | Collusion | Cartel | Price war | Entry deterrence | Limit pricing | Predatory pricing | Chain store paradox | Hospital residents matching / Residency match | Kidney exchange | School choice | Top trading cycles | Market design | Moving knife | Strategic voting / Tactical voting | Borda count | Tragedy of the anticommons | Deadlock | Harmony game | Leader game | Hero game | Pure coordination game | Penalty kick game / Penalty shootout | Shadow of the future | Reciprocity / Reciprocal altruism | Cooperation
+3+~ Cooperate | Defect / Defection :: The two moves of the prisoner's dilemma. The deep always defects.
+3~ Equilibrium :: Which one? Nash's, most likely. The deep counts it.
+3+ Connect Four / Connect 4 | Mancala / Kalah | Gomoku / Five in a row | Liar's dice | Liar's poker | Bluffing / Bluff | Princess and monster game
+3+~ Dr Strangelove | WarGames :: A film built on game theory's darkest game. The deep counts it.
+3~ Cheryl's birthday :: A logic puzzle about who knows what, which is game theory's home turf. The deep counts it.
+6 Homicidal chauffeur problem | Homicidal chauffeur :: Rufus Isaacs's 1951 puzzle of a fast car that turns badly chasing a nimble walker. It helped start the theory of pursuit games.
+6 Bankruptcy problem | Talmud problem | Marriage contract problem :: A Talmud rule for sharing out a dead man's estate puzzled readers for centuries. In 1985 Aumann and Maschler showed it was a game's nucleolus.

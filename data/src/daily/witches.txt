@@ -20,13 +20,13 @@ rules: Any witch, sorceress or enchantress from folklore, fiction, film, TV or h
 2 The Sanderson Sisters | Winifred Sanderson | Sarah Sanderson | Mary Sanderson | Hocus Pocus | Winnie Sanderson
 2 Wanda Maximoff | Scarlet Witch | Wanda
 2 Willow Rosenberg | Willow
-2+ Samantha Stephens / Samantha | Endora | Tabitha / Tabitha Stephens
-2+ Prue Halliwell | Piper Halliwell | Phoebe Halliwell | Paige Matthews | The Halliwells / Charmed
+2+ Samantha Stephens / Samantha / Bewitched | Endora | Tabitha / Tabitha Stephens
+2+ Prue Halliwell / Prue / Prudence Halliwell | Piper Halliwell / Piper | Phoebe Halliwell / Phoebe | Paige Matthews / Paige | The Halliwells / Charmed
 2 Mildred Hubble | The Worst Witch
-2+ Granny Weatherwax | Nanny Ogg / Gytha Ogg | Magrat Garlick | Tiffany Aching
+2+ Granny Weatherwax / Esme Weatherwax / Esmerelda Weatherwax | Nanny Ogg / Gytha Ogg | Magrat Garlick / Magrat | Tiffany Aching
 2 Minerva McGonagall | McGonagall | Professor McGonagall
 2 Bellatrix Lestrange | Bellatrix
-2+ Luna Lovegood | Ginny Weasley | Molly Weasley | Nymphadora Tonks / Tonks
+2+ Luna Lovegood / Luna | Ginny Weasley / Ginny / Ginevra Weasley | Molly Weasley / Mrs Weasley | Nymphadora Tonks / Tonks
 2 Kiki | Kiki's Delivery Service
 2 Grotbags
 2 Meg | Meg and Mog
@@ -34,7 +34,7 @@ rules: Any witch, sorceress or enchantress from folklore, fiction, film, TV or h
 2 The Grand High Witch | Grand High Witch
 2 Yubaba | Zeniba
 2 The Witch of the Waste | Witch of the Waste
-2 Mother Gothel
+2 Mother Gothel | Dame Gothel
 3 Madam Mim
 3 Hansel and Gretel witch | Gingerbread house witch | The witch in Hansel and Gretel
 3+ The Three Witches / Weird Sisters / Three witches of Macbeth
@@ -45,7 +45,7 @@ rules: Any witch, sorceress or enchantress from folklore, fiction, film, TV or h
 3+ Pendle witches / Pendle | Alice Nutter | Demdike
 3+ Agnes Sampson / North Berwick witches
 3 Isobel Gowdie
-3 Mother Shipton
+3 Mother Shipton | Ursula Southeil | Ursula Sontheil
 3~ Matthew Hopkins :: The Witchfinder General, hunter not witch. The deep allows it, grudgingly.
 3 Moll Dyer
 3 Bell Witch
@@ -53,13 +53,13 @@ rules: Any witch, sorceress or enchantress from folklore, fiction, film, TV or h
 3 Morgause
 3+ Nimue / Lady of the Lake / Vivien
 3 Melisandre
-3+ Yennefer / Yennefer of Vengerberg | Triss Merigold
+3+ Yennefer / Yennefer of Vengerberg | Triss Merigold / Triss
 3 Agatha Harkness | Agatha
 3 Nancy Downs | The Craft
 3~ Mary Poppins :: More nanny than witch, but plenty of magic. The deep allows it.
 3~ Galadriel :: An elf-queen called a witch by those who fear her. The deep counts it.
 3~ Nanny McPhee :: A magic nanny rather than a witch. The deep allows it.
-3~ Morticia Addams :: Witchy if not a witch. The deep allows it.
+3~ Morticia Addams | Morticia :: Witchy if not a witch. The deep allows it.
 3 Tia Dalma | Calypso
 3 Lilith
 3 La Befana | Befana
@@ -67,7 +67,39 @@ rules: Any witch, sorceress or enchantress from folklore, fiction, film, TV or h
 3 Yuki-onna
 3 Morrigan | The Morrígan
 6 Agnes Waterhouse :: The first woman hanged for witchcraft in England, in 1566. Her cat was said to be named Satan.
-x Witch | Witches | Wizard | Warlock | Magic | Spell | Broomstick | Cauldron | Coven :: Which witch? The deep wants a name.
-x Gandalf | Merlin | Harry Potter | Dumbledore | Voldemort | Doctor Strange :: A wizard, not a witch.
+x Witch | Witches | Wizard | Warlock | Magic | Spell | Broomstick | Cauldron | Coven | Enchantress | Bruja | Hag | Crone | Sorceress | Witchcraft | Wicca :: Which witch? The deep wants a name.
+x Gandalf | Merlin | Harry Potter | Dumbledore | Voldemort | Doctor Strange | Ron Weasley | Ron | Hagrid | Rubeus Hagrid | Snape | Severus Snape | Saruman | Rincewind | Jafar | Prospero | Sirius Black | Lucius Malfoy | Draco Malfoy | Neville Longbottom | Arthur Weasley | Albus Dumbledore | Mickey Mouse :: A wizard, not a witch.
 # Widened 29 Nov 2026
-4+ Agnes Nitt | Witch Hazel | Broom-Hilda / Broom Hilda | Witchiepoo | Aunt Clara | Hilda Spellman / Aunt Hilda | Zelda Spellman / Aunt Zelda | Bonnie Bennett | Freya Mikaelson | Davina Claire | Cordelia Goode | Fiona Goode | Madison Montgomery | Myrtle Snow | Misty Day | Zoe Benson | Queenie | Tara Maclay | Amy Madison | Jenny Calendar | Gillian Owens / Sally Owens / The Owens sisters | Ethel Hallow | Miss Cackle | Miss Hardbroom / Hardbroom | Maud Spellbody | Enid Nightshade | Professor Sprout / Pomona Sprout | Professor Trelawney / Sybill Trelawney | Dolores Umbridge / Umbridge | Rowena Ravenclaw | Helga Hufflepuff | Madame Pomfrey | Merope Gaunt | Queenie Goldstein | Tina Goldstein / Porpentina Goldstein | Amora / Amora the Enchantress | Zatanna | Madame Xanadu | Nimueh | Flemeth | Rita Repulsa | Wicked Queen / Evil Queen / The Queen / Grimhilde | Regina Mills | Zelena | Queen Narissa | Madame Medusa | Mombi | Hagatha | Duessa | Acrasia | Alcina | Armida | Kundry | Kikimora | Black Annis | Gentle Annie | Mother Holle / Frau Holle | Perchta | Hag of Beara / Cailleach | Jenny Greenteeth | Peg Powler | Nelly Longarms | Yama-uba / Yamauba | Witch of Wookey Hole | Mother Demdike / Elizabeth Southerns | Old Chattox / Anne Whittle | Jennet Device | Alizon Device | Janet Horne | Margaret Jones | Rebecca Nurse | Sarah Good | Sarah Osborne | Grace Sherwood | Lisbet Nypan | Anna Göldi / Anna Goldi | Walpurga Hausmannin | Merga Bien | Ursula Kemp | Elizabeth Sawyer | Mother Samuel / Alice Samuel | Joan Prentice | Helen Duncan | Dorothy Clutterbuck | Doreen Valiente | Sybil Leek | Starhawk | Laurie Cabot | Rosaleen Norton / The Witch of Kings Cross | Aradia | Freyja / Freya | Gullveig | Heiðr / Heidr | Völva / Volva | Seiðkona | Witch of Wenham | Bridget Cleary | Biddy Early | Alice Kyteler / Dame Alice Kyteler | Petronella de Meath | Geillis Duncan | Euphame MacCalzean | Wicked Witch of the East
+4+ Agnes Nitt | Witch Hazel | Broom-Hilda / Broom Hilda | Witchiepoo | Aunt Clara | Hilda Spellman / Aunt Hilda | Zelda Spellman / Aunt Zelda | Bonnie Bennett | Freya Mikaelson | Davina Claire | Cordelia Goode | Fiona Goode | Madison Montgomery | Myrtle Snow | Misty Day | Zoe Benson | Queenie | Tara Maclay | Amy Madison | Jenny Calendar | Gillian Owens / Sally Owens / The Owens sisters / Practical Magic | Ethel Hallow | Miss Cackle | Miss Hardbroom / Hardbroom | Maud Spellbody | Enid Nightshade | Professor Sprout / Pomona Sprout | Professor Trelawney / Sybill Trelawney | Dolores Umbridge / Umbridge | Rowena Ravenclaw | Helga Hufflepuff | Madame Pomfrey / Poppy Pomfrey | Merope Gaunt | Queenie Goldstein | Tina Goldstein / Porpentina Goldstein | Amora / Amora the Enchantress | Zatanna | Madame Xanadu | Nimueh | Flemeth | Rita Repulsa | Wicked Queen / Evil Queen / The Queen / Grimhilde | Regina Mills | Zelena | Queen Narissa | Madame Medusa | Mombi | Hagatha | Duessa | Acrasia | Alcina | Armida | Kundry | Kikimora | Black Annis | Gentle Annie | Mother Holle / Frau Holle | Perchta | Hag of Beara / Cailleach | Jenny Greenteeth | Peg Powler | Nelly Longarms | Yama-uba / Yamauba | Witch of Wookey Hole | Mother Demdike / Elizabeth Southerns | Old Chattox / Anne Whittle | Jennet Device | Alizon Device | Janet Horne | Margaret Jones | Rebecca Nurse | Sarah Good | Sarah Osborne | Grace Sherwood | Lisbet Nypan | Anna Göldi / Anna Goldi | Walpurga Hausmannin | Merga Bien | Ursula Kemp | Elizabeth Sawyer | Mother Samuel / Alice Samuel | Joan Prentice | Helen Duncan | Dorothy Clutterbuck | Doreen Valiente | Sybil Leek | Starhawk | Laurie Cabot | Rosaleen Norton / The Witch of Kings Cross | Aradia | Freyja / Freya | Gullveig | Heiðr / Heidr | Völva / Volva | Seiðkona | Witch of Wenham / Jane Wenham | Bridget Cleary | Biddy Early | Alice Kyteler / Dame Alice Kyteler | Petronella de Meath | Geillis Duncan | Euphame MacCalzean | Wicked Witch of the East / Nessarose / Nessarose Thropp
+# Widened 4 Dec 2026 (N34)
+3+ Lily Potter / Lily Evans | Narcissa Malfoy | Fleur Delacour | Cho Chang | Rita Skeeter | Moaning Myrtle / Myrtle | Witches of Eastwick / Eastwick | Bayonetta | Strega Nona | Ceridwen / Cerridwen | Serafina Pekkala | Grandmama Addams / Grandmama
+4+ Lavender Brown | Parvati Patil | Padma Patil | Hannah Abbott | Pansy Parkinson | Madam Hooch / Rolanda Hooch | Madame Maxime / Olympe Maxime | Andromeda Tonks | Bathilda Bagshot | Grey Lady / Helena Ravenclaw | Madam Pince / Irma Pince | Ariana Dumbledore | Kendra Dumbledore | Romilda Vane | Delphini / Delphi | Hepzibah Smith | Amelia Bones | Susan Bones | Angelina Johnson | Katie Bell | Charity Burbage | Aurora Sinistra | Septima Vector | Millicent Bulstrode | Marietta Edgecombe | Hestia Jones | Emmeline Vance | Gabrielle Delacour | Walburga Black | Bertha Jorkins | Leta Lestrange | Seraphina Picquery | Lally Hicks | Rose Granger-Weasley | Lily Luna Potter | Auntie Muriel | Mafalda Hopkirk
+4~ Arabella Figg | Mrs Figg :: A Squib, with no magic of her own, only a great many cats. The deep allows it.
+x Petunia Dursley | Aunt Petunia | Petunia :: A Muggle, and very proud of it. Not a witch.
+4+ Letice Earwig / Mrs Earwig | Lilith Weatherwax / Lily Weatherwax | Black Aliss | Miss Tick | Miss Level | Annagramma Hawkin / Annagramma | Petulia Gristle | Mrs Gogol | Mrs Proust
+4+ Madame Morrible / Morrible | Evanora | Theodora
+4 Lady of the Green Kirtle | Green Witch | Queen of Underland
+3 The Witch from Brave | Brave witch | The Witch in Brave | The Woodcarver
+3 Eglantine Price | Miss Price | Miss Eglantine Price | Bedknobs and Broomsticks
+3 The witch from Room on the Broom | Room on the Broom
+3 The Witch from Into the Woods | Into the Woods witch | Into the Woods | The Witch in Into the Woods
+4~ Mama Odie :: A voodoo priestess of the bayou rather than a witch. The deep counts her.
+4~ Yzma :: More potion-mad adviser than witch, but she does have a secret lab. The deep allows it.
+4~ Madame Leota :: A medium in a crystal ball, which is witch enough for the deep.
+4~ Elsa :: Ice magic and no broom. The deep lets it go.
+4~ Fairy Godmother :: A fairy with a wand rather than a witch. Close enough, bibbidi-bobbidi.
+4~ Wednesday Addams | Wednesday :: Psychic, not a witch, and she would rather you didn't ask. The deep allows it.
+4+ The Snow Queen | June Moone | Esmeralda | Serena | Diana Bishop / A Discovery of Witches | Rochelle Zimmerman / Rochelle | Bonnie Harper | Sarah Bailey | Minnie Castevet | Helena Markos / Mother Suspiriorum / Suspiria | Alexandra Medford | Jane Spofford | Sukie Ridgemont | Louise Miller / Teen Witch | Gil Holroyd / Bell, Book and Candle | Aggie Cromwell / Halloweentown | Marnie Piper / Marnie Cromwell | Akko Kagari / Little Witch Academia | Shiny Chariot | Sucy Manbavaran | Lotte Jansson | Doremi Harukaze / Doremi | Elaina / Wandering Witch | Eda Clawthorne / Eda / The Owl Lady / The Owl House | Luz Noceda | Ruta Skadi | Lettie Hempstock | Lamia | Ravenna | Lena Duchannes | Thomasin | Vanessa Ives | Rowan Mayfair / Mayfair Witches | Cassie Nightingale | Cora Mills | Billie Jenkins | Melinda Warren | Prudence Blackwood | Joanna Beauchamp | Freya Beauchamp | Ingrid Beauchamp | Rio Vidal | Lilia Calderu | Sea Hag | Gruntilda | Lina Inverse | Jaina Proudmoore | Nico Minoru | Clea | Magik / Illyana Rasputin | Raven | Fringilla Vigo | Philippa Eilhart | Cirilla | Ann Hibbins / Mistress Hibbins | Hannah Tupper / The Witch of Blackbird Pond | Kit Tyler | Madam Mumblechook
+4+ Pasiphae | Erictho | Canidia | Sagana | Pamphile | Meroe | Agamede | Perimede | Thessalian witches | Jezibaba | Thorbjorg / Thorbjorg the Little Volva | Huld
+4~ Jezebel :: Accused of witchcrafts in the Second Book of Kings. The deep counts her.
+3~ Joan of Arc | Jeanne d'Arc :: Accused of sorcery among much else, burned in 1431 and made a saint in 1920. The deep counts her.
+4+ Martha Corey | Mary Easty / Mary Eastey | Susannah Martin | Elizabeth Proctor | Martha Carrier | Ann Pudeator | Alice Parker | Wilmot Redd | Margaret Scott | Sarah Wildes | Elizabeth Howe / Elizabeth How | Dorothy Good / Dorcas Good | Ann Glover / Goody Glover | Alse Young | Alice Molland | Molly Leigh | Joan Wytte | Florence Newton
+4~ Abigail Williams :: An accuser at Salem rather than one of the accused. The deep counts her among the trials' names.
+4+~ Gerald Gardner | Alex Sanders | Maxine Sanders | Raymond Buckland | Silver RavenWolf | Z Budapest | Selena Fox | Janet Farrar | Scott Cunningham :: A name in modern witchcraft. The deep counts it.
+4~ Aleister Crowley :: An occultist who called himself a magician, not a witch. The deep counts him anyway.
+4~ Margaret Murray :: She wrote the witch-cult theory rather than casting spells. The deep counts her.
+4~ Stevie Nicks :: Rock's favourite witch, though she says she isn't one. The deep allows it.
+x Geralt | Geralt of Rivia | The Witcher :: A witcher, not a witch. One letter makes all the difference.
+x Cruella de Vil | Cruella | Cruella De Ville :: Wicked, yes, but no magic, only fur. Not a witch.
+x Salem Saberhagen | Salem the cat :: A warlock in a cat's body, so not a witch. Sabrina counts.
+4~ Alex Russo | Wizards of Waverly Place :: A wizard by the show's own word, but a girl with a wand. The deep allows it.

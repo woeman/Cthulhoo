@@ -6,7 +6,7 @@ Rules: Any football (soccer) club from a European country other than England, by
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (454 answers)
+## Accepted now (621 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,27 +25,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Celtic — Celtic FC | Glasgow Celtic | The Bhoys | Celtic Glasgow
 - Rangers — Glasgow Rangers | Rangers FC | The Gers
 - Ajax — Ajax Amsterdam | AFC Ajax
-- Borussia Dortmund — Dortmund | BVB | Borussia Dortmund FC
+- Borussia Dortmund — Dortmund | BVB | Borussia Dortmund FC | Borussia
 - Atlético Madrid — Atletico | Atleti
 - Benfica — SL Benfica | Sport Lisboa e Benfica | Benfica Lisbon
 - Porto — FC Porto
 - Sporting — Sporting CP | Sporting Lisbon
-- Napoli
+- Napoli — SSC Napoli | Naples | Napoli FC
 - Roma — AS Roma
-- Lazio
-- Fiorentina
+- Lazio — SS Lazio
+- Fiorentina — ACF Fiorentina | La Viola
 - Atalanta
-- Sevilla
+- Sevilla — Sevilla FC
 - Valencia
 - Villarreal
 - Real Sociedad
-- Athletic Bilbao — Athletic Club | Bilbao
+- Athletic Bilbao — Athletic Club | Bilbao | Athletic
 - Real Betis — Betis
 - Bayer Leverkusen — Leverkusen
 - RB Leipzig — Leipzig
 - Schalke — Schalke 04
 - Borussia Mönchengladbach — Gladbach
-- Eintracht Frankfurt — Frankfurt
+- Eintracht Frankfurt — Frankfurt | Eintracht
 - Werder Bremen — Bremen
 - Hamburg — Hamburger SV | HSV
 - VfB Stuttgart — Stuttgart
@@ -56,59 +56,59 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Lyon — Olympique Lyonnais | OL
 - Monaco — AS Monaco
-- Lille
+- Lille — LOSC | LOSC Lille | Lille OSC
 - Nice — OGC Nice
 - PSV — PSV Eindhoven
 - Feyenoord
 - AZ Alkmaar — AZ
 - Anderlecht
 - Club Brugge — Brugge
-- Galatasaray
+- Galatasaray — Gala | Galatasaray SK
 - Fenerbahçe
 - Beşiktaş
 - Olympiacos — Olympiakos
 - Panathinaikos
-- AEK Athens
+- AEK Athens — AEK
 - Red Star Belgrade — Crvena Zvezda | Red Star
 - Partizan — Partizan Belgrade
-- Dinamo Zagreb
-- Hajduk Split
+- Dinamo Zagreb — GNK Dinamo | GNK Dinamo Zagreb
+- Hajduk Split — Hajduk
 - Dynamo Kyiv — Dynamo Kiev
 - Shakhtar Donetsk — Shakhtar
-- Spartak Moscow
-- CSKA Moscow
+- Spartak Moscow — Spartak
+- CSKA Moscow — CSKA
 - Zenit — Zenit St Petersburg
-- Lokomotiv Moscow
-- Steaua Bucharest — FCSB
-- Ferencváros
-- Sparta Prague — Slavia Prague | Slavia Praha
-- Legia Warsaw
+- Lokomotiv Moscow — Lokomotiv
+- Steaua Bucharest — FCSB | Steaua
+- Ferencváros — Fradi | Ferencvárosi TC
+- Sparta Prague — Slavia Prague | Slavia Praha | Sparta Praha | Slavia | AC Sparta Prague
+- Legia Warsaw — Legia | Legia Warszawa
 - Red Bull Salzburg — Salzburg
-- Rapid Vienna — Austria Vienna | Austria Wien
+- Rapid Vienna — Austria Vienna | Austria Wien | Rapid | Rapid Wien | SK Rapid
 - Basel
 - Young Boys
-- FC Zürich
+- FC Zürich — Zurich
 - Grasshoppers
 - Copenhagen — FC Copenhagen
 - Brøndby
 - Malmö
 - AIK
-- IFK Göteborg
+- IFK Göteborg — IFK Gothenburg | Gothenburg | Goteborg
 - Rosenborg
 - Molde
 - Bodø/Glimt
-- HJK Helsinki
-- Hearts
-- Hibernian — Hibs
+- HJK Helsinki — HJK
+- Hearts — Heart of Midlothian | Heart of Midlothian FC
+- Hibernian — Hibs | Hibernian FC
 - Aberdeen
-- Dundee United
-- Dundee
+- Dundee United — Dundee Utd
+- Dundee — Dundee FC
 - Wrexham
-- Cardiff City
-- Swansea City
+- Cardiff City — Cardiff
+- Swansea City — Swansea | Swans
 - Linfield — Glentoran
 - Shamrock Rovers
-- Bohemians
+- Bohemians — Bohemian FC
 - Shelbourne
 - Sampdoria
 - Genoa
@@ -122,19 +122,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Espanyol
 - Málaga
 - Getafe
-- Saint-Étienne
+- Saint-Étienne — ASSE
 - Bordeaux
 - Nantes
-- Lens
+- Lens — RC Lens | Racing Club de Lens
 - Rennes
 
-### Tier 4: obscure (344)
+### Tier 4: obscure (509)
 
 - Union Berlin
-- Hertha Berlin — Hertha
+- Hertha Berlin — Hertha | Hertha BSC
 - Freiburg
 - Mainz
-- Köln — Cologne
+- Köln — Cologne | 1. FC Köln | FC Köln
 - St. Pauli
 - Real Zaragoza
 - Rayo Vallecano
@@ -299,11 +299,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Queen of the South
 - Stenhousemuir
 - Cowdenbeath
-- Forfar Athletic
+- Forfar Athletic — Forfar
 - Arbroath
 - Montrose
-- Elgin City
-- Brechin City
+- Elgin City — Elgin
+- Brechin City — Brechin
 - Peterhead
 - East Fife
 - Alloa Athletic
@@ -348,7 +348,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hannover 96 — Hannover
 - Fortuna Düsseldorf
 - Bochum — VfL Bochum
-- Hoffenheim
+- Hoffenheim — TSG Hoffenheim
 - Augsburg
 - Darmstadt
 - Heidenheim
@@ -474,14 +474,182 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thun
 - Winterthur
 - Neuchâtel Xamax — Xamax
+- Le Havre
+- Clermont — Clermont Foot
+- Amiens
+- Dijon
+- Waldhof Mannheim
+- Kickers Offenbach
+- Stuttgarter Kickers
+- Preussen Munster
+- Elversberg — SV Elversberg
+- VfL Osnabruck — Osnabrück
+- Saarbrucken — 1. FC Saarbrücken
+- Erzgebirge Aue — Aue
+- Chemnitzer FC — Chemnitz
+- Lokomotive Leipzig — Lok Leipzig
+- Modena
+- Cesena
+- Piacenza
+- Foggia
+- Benevento
+- Crotone
+- Catanzaro
+- Cosenza
+- SPAL
+- Novara
+- Mantova
+- Juve Stabia
+- Sudtirol
+- Cittadella
+- Avellino
+- Messina
+- Taranto
+- Ancona
+- Arezzo
+- Lucchese
+- Carrarese
+- Sambenedettese
+- Pisa
+- Reggiana
+- Logrones
+- Castellon
+- Racing Ferrol
+- Eldense
+- Cartagena — FC Cartagena
+- Lugo — CD Lugo
+- Ponferradina
+- FC Andorra
+- Real Union
+- Sabadell
+- Lleida
+- Extremadura
+- Merida
+- Salamanca
+- Compostela
+- Real Jaen
+- Rayo Majadahonda
+- Fuenlabrada
+- Alcorcon
+- Real Madrid Castilla — Castilla
+- Santa Clara
+- Vizela
+- Pacos de Ferreira
+- Tondela
+- Feirense
+- Leixoes
+- Beira-Mar
+- Almere City
+- RKC Waalwijk — RKC
+- Volendam — FC Volendam
+- MVV Maastricht — MVV
+- FC Emmen — Emmen
+- VVV-Venlo — VVV | Venlo
+- FC Dordrecht — Dordrecht
+- Kortrijk
+- OH Leuven — Oud-Heverlee Leuven | Leuven
+- Sint-Truiden — STVV
+- Eupen
+- Seraing
+- Beerschot
+- RWD Molenbeek — Molenbeek
+- Aarau
+- Yverdon
+- Wolfsberger AC — WAC
+- Austria Klagenfurt — Klagenfurt
+- Admira Wacker — Admira
+- SV Ried — Ried
+- Altach — SCR Altach
+- Hartberg
+- Grazer AK — GAK
+- Blau-Weiss Linz
+- Austria Lustenau — Lustenau
+- First Vienna
+- Viborg
+- Vejle
+- Esbjerg
+- Lyngby
+- Horsens
+- SonderjyskE
+- Kalmar — Kalmar FF
+- Orebro
+- Halmstad
+- Orgryte
+- Sirius
+- Mjallby
+- Degerfors
+- Sarpsborg — Sarpsborg 08
+- Odd
+- Haugesund
+- Aalesund
+- Sandefjord
+- IK Start — Start
+- Stabaek
+- HamKam
+- Fredrikstad
+- Kristiansund
+- SJK
+- Ilves
+- Haka
+- FC Lahti — Lahti
+- IA Akranes — Akranes
+- Stjarnan
+- Fram Reykjavik — Fram
+- IBV
+- KA Akureyri
+- B36 Torshavn
+- Dumbarton
+- Annan Athletic
+- Stranraer
+- Edinburgh City
+- Kelty Hearts
+- Bonnyrigg Rose
+- Third Lanark
+- Clydebank
+- East Stirlingshire
+- Spartans
+- Caernarfon Town
+- Aberystwyth Town
+- Bangor City
+- Rhyl
+- Haverfordwest — Haverfordwest County
+- Penybont
+- Cefn Druids
+- Colwyn Bay
+- Llanelli — Llanelli Town
+- Glenavon
+- Portadown
+- Ballymena United
+- Dungannon Swifts
+- Lisburn Distillery — Distillery
+- Belfast Celtic
+- Carrick Rangers
+- Drogheda United — Drogheda
+- Waterford — Waterford FC
+- Galway United
+- UCD
+- Finn Harps
+- Longford Town
+- Bray Wanderers
+- Athlone Town
+- Limerick — Limerick FC
+- Treaty United
+- Hapoel Tel Aviv
+- Hapoel Be'er Sheva
+- Beitar Jerusalem
+- Guernsey FC
+- Jersey Bulls
 
-### Tier 6: rare jackpots (1)
+### Tier 6: rare jackpots (3)
 
 - Dukla Prague
+- BFC Dynamo — Dynamo Berlin
+- Östersunds FK — Ostersund
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Manchester United | Man United | Liverpool | Arsenal | Chelsea | Manchester City | Tottenham | Spurs | Newcastle | Everton | Aston Villa | West Ham — "An English club. The deep asked for one from anywhere else in Europe."
-- Football | Soccer | Club | Team | Champions League | Europa League | Serie A | La Liga | Bundesliga — "A league or the game. Which club?"
+- Manchester United | Man United | Liverpool | Arsenal | Chelsea | Manchester City | Tottenham | Spurs | Newcastle | Everton | Aston Villa | West Ham | Man City | Leeds United | Leicester | Leicester City | Southampton | Nottingham Forest | Brighton | Wolves | Wolverhampton Wanderers | Fulham | Crystal Palace | Brentford | Bournemouth | Sunderland | Sheffield United | Sheffield Wednesday | Burnley | Ipswich | Ipswich Town | Norwich | Norwich City | Middlesbrough | Blackburn | Blackburn Rovers | Bolton Wanderers | Derby County | Stoke | Stoke City | West Brom | West Bromwich Albion | QPR | Queens Park Rangers | Coventry | Coventry City | Portsmouth | Hull City | Birmingham | Birmingham City | Charlton | Millwall | Wimbledon | AFC Wimbledon | Luton Town | Plymouth | Plymouth Argyle | Reading | Reading FC — "An English club. The deep asked for one from anywhere else in Europe."
+- Football | Soccer | Club | Team | Champions League | Europa League | Serie A | La Liga | Bundesliga | Ligue 1 | Eredivisie | Primeira Liga | Scottish Premiership | SPL | Super Lig | UEFA | Premier League | World Cup | Serie B | Allsvenskan | Eliteserien | Conference League | Copa del Rey | Coppa Italia | DFB-Pokal | Coupe de France — "A league or the game. Which club?"
+- Boca Juniors | River Plate | Flamengo | Corinthians | Palmeiras | Fluminense | Sao Paulo | Gremio | Penarol | Colo-Colo | LA Galaxy | Inter Miami | Seattle Sounders | Atlanta United | Toronto FC | Al Nassr | Al Hilal | Al Ittihad | Al Ahly | Kaizer Chiefs | Orlando Pirates | Urawa Reds | Sydney FC | Melbourne Victory | Melbourne City | Western Sydney Wanderers | Adelaide United | Brisbane Roar | Perth Glory | Wellington Phoenix | Auckland City | Club America | Monterrey | Tigres — "A fine club, but not in Europe. The deep asked for one from Europe outside England."

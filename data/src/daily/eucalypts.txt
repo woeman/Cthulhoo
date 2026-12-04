@@ -4,25 +4,25 @@ category: nature
 flavor: Peeling bark, blue haze and koalas asleep in the forks. The deep smells the oil on the wind.
 rules: Any species of Eucalyptus, Corymbia or Angophora, by its common or scientific name.
 ---
-1 River red gum | Red gum | River gum | Eucalyptus camaldulensis | Murray red gum
+1 River red gum | Red gum | River gum | Eucalyptus camaldulensis | Murray red gum | Red river gum
 1 Blue gum | Tasmanian blue gum | Southern blue gum | Eucalyptus globulus | Sydney blue gum | Eucalyptus saligna
 1 Mountain ash | Eucalyptus regnans | Swamp gum | Giant ash | Victorian ash
-1 Ghost gum | Corymbia aparrerinja | Eucalyptus papuana | Corymbia papuana
+1 Ghost gum | Corymbia aparrerinja | Eucalyptus papuana | Corymbia papuana | Corymbia bella
 1 Snow gum | Eucalyptus pauciflora | White sallee
 2 Jarrah | Eucalyptus marginata
 2 Karri | Eucalyptus diversicolor
 2 Scribbly gum | Scribbly gums | Eucalyptus haemastoma | Eucalyptus racemosa | Eucalyptus rossii | Scribbly
-2 Spotted gum | Corymbia maculata | Corymbia citriodora variegata | Eucalyptus maculata
+2 Spotted gum | Corymbia maculata | Corymbia citriodora variegata | Eucalyptus maculata | Corymbia henryi | Large-leaved spotted gum
 2 Lemon-scented gum | Lemon scented gum | Corymbia citriodora | Eucalyptus citriodora | Lemon gum
 2 Coolabah | Coolibah | Eucalyptus coolabah | Eucalyptus microtheca
-2 Ironbark | Red ironbark | Grey ironbark | Mugga ironbark | Narrow-leaved ironbark | Silver-leaved ironbark | Eucalyptus sideroxylon | Eucalyptus paniculata | Mugga
-2 Stringybark | Messmate | Red stringybark | Messmate stringybark | Brown stringybark | Yellow stringybark | Eucalyptus obliqua
-2 Box | Grey box | Yellow box | White box | Red box | Black box | Coast grey box | Eucalyptus melliodora | Eucalyptus albens
-2 Mallee | Blue mallee | Red mallee | Bull mallee | Eucalyptus polybractea
+2 Ironbark | Red ironbark | Grey ironbark | Mugga ironbark | Narrow-leaved ironbark | Silver-leaved ironbark | Eucalyptus sideroxylon | Eucalyptus paniculata | Mugga | Eucalyptus tricarpa | Eucalyptus crebra | Eucalyptus fibrosa | Broad-leaved ironbark | Gum-topped ironbark | Beyer's ironbark
+2 Stringybark | Messmate | Red stringybark | Messmate stringybark | Brown stringybark | Yellow stringybark | Eucalyptus obliqua | Eucalyptus baxteri | Eucalyptus macrorhyncha | Mealy stringybark | Silver stringybark | Narrow-leaved stringybark
+2 Box | Grey box | Yellow box | White box | Red box | Black box | Coast grey box | Eucalyptus melliodora | Eucalyptus albens | Eucalyptus largiflorens | Eucalyptus moluccana | Eucalyptus bosistoana | Long-leaved box | Peppermint box | Eucalyptus odorata
+2 Mallee | Blue mallee | Red mallee | Bull mallee | Eucalyptus polybractea | Eucalyptus socialis | Eucalyptus dumosa | Eucalyptus oleosa | Eucalyptus incrassata | Oil mallee | Green mallee | Sand mallee | Coastal white mallee
 2 Manna gum | Ribbon gum | Eucalyptus viminalis | White gum
-2 Yellow gum
+2 Yellow gum | Eucalyptus leucoxylon | South Australian blue gum | SA blue gum
 2 Flooded gum | Rose gum | Eucalyptus grandis
-2 Sydney red gum | Smooth-barked apple | Angophora costata | Angophora | Rusty gum
+2 Sydney red gum | Smooth-barked apple | Angophora costata | Angophora | Rusty gum | Angophora leiocarpa
 2 Rainbow eucalyptus | Rainbow gum | Mindanao gum | Eucalyptus deglupta | Rainbow eucalypt
 2 Marri | Corymbia calophylla | Eucalyptus calophylla
 2 Wandoo
@@ -30,7 +30,7 @@ rules: Any species of Eucalyptus, Corymbia or Angophora, by its common or scient
 2 Tallowwood | Eucalyptus microcorys
 2 Blackbutt | Eucalyptus pilularis
 3 Red flowering gum | Corymbia ficifolia | Albany red flowering gum | Eucalyptus ficifolia | Flowering gum
-3 Sugar gum
+3 Sugar gum | Eucalyptus cladocalyx
 3 Swamp mahogany | Eucalyptus robusta
 3 Forest red gum | Queensland blue gum | Eucalyptus tereticornis
 3 Alpine ash | Eucalyptus delegatensis
@@ -38,24 +38,33 @@ rules: Any species of Eucalyptus, Corymbia or Angophora, by its common or scient
 3 Silver dollar gum | Silver dollar | Eucalyptus cinerea | Argyle apple | Eucalyptus polyanthemos
 3 Spinning gum | Eucalyptus perriniana
 3 Brittle gum
-3 Peppermint | Narrow-leaved peppermint | Willow peppermint | Broad-leaved peppermint | Black peppermint | Eucalyptus radiata | Eucalyptus dives | Eucalyptus nicholii | Peppermint gum
-3 Bloodwood | Red bloodwood | Corymbia gummifera | Corymbia opaca | Desert bloodwood
+3 Peppermint | Narrow-leaved peppermint | Willow peppermint | Broad-leaved peppermint | Black peppermint | Eucalyptus radiata | Eucalyptus dives | Eucalyptus nicholii | Peppermint gum | Eucalyptus amygdalina | Eucalyptus tenuiramis | Eucalyptus pulchella | Tasmanian silver peppermint | Swamp peppermint | White peppermint
+3 Bloodwood | Red bloodwood | Corymbia gummifera | Corymbia opaca | Desert bloodwood | Corymbia terminalis | Corymbia trachyphloia | Corymbia ptychocarpa | Brown bloodwood | Swamp bloodwood
 3 Salmon gum | Eucalyptus salmonophloia
 3 Gimlet | Eucalyptus salubris
 3 Tingle | Red tingle | Yellow tingle | Eucalyptus jacksonii
-3 Moort
+3 Moort | Eucalyptus platypus
 3 Mottlecah | Rose of the west | Eucalyptus macrocarpa
 3 Coral gum
 3 Darwin woollybutt | Woollybutt
 3 Cabbage gum
-3 Red mahogany
-3 Grey gum
+3 Red mahogany | Eucalyptus resinifera
+3 Grey gum | Eucalyptus punctata
 3 Snappy gum
-3 Gungurru
-3 Mallet
-3 Bangalay
+3 Gungurru | Eucalyptus caesia
+3 Mallet | Eucalyptus spathulata | Swamp mallet
+3 Bangalay | Eucalyptus botryoides
 3 Apple box
 6 Centurion :: A mountain ash in Tasmania's Arve Valley, about 100 m tall, the tallest flowering plant known on Earth. It survived bushfires in 2019.
-x Gum tree | Gum | Eucalyptus | Eucalypt | Tree | Wattle | Banksia | Bottlebrush | Paperbark | Tea tree | Waratah :: A plant of the bush, but which gum? The deep wants a species.
+x Gum tree | Gum | Eucalyptus | Eucalypt | Tree | Wattle | Banksia | Bottlebrush | Paperbark | Tea tree | Waratah | Corymbia | Eucalyptus tree | Melaleuca :: A plant of the bush, but which gum? The deep wants a species.
 # Widened 29 Nov 2026
-4+ Yate / Eucalyptus cornuta | Flat-topped yate | Tasmanian snow gum / Eucalyptus coccifera | Mountain grey gum / Eucalyptus cypellocarpa | Mountain gum / Eucalyptus dalrympleana | Shining gum / Eucalyptus nitens | Smithton peppermint | Black gum / Eucalyptus aggregata | Brown barrel / Eucalyptus fastigata | Sydney peppermint / Eucalyptus piperita | Whitetopped box / White-topped box | Fuzzy box | Gum-topped box | Bimble box / Poplar box / Eucalyptus populnea | Pilliga box | Inland grey box / Eucalyptus microcarpa | River peppermint | Blakely's red gum / Eucalyptus blakelyi | Dwyer's red gum | Tumbledown gum | Candlebark / Eucalyptus rubida | Broad-leaved sally | Yellow bloodwood | Leichhardt's rusty jacket / Rusty jacket | Carbeen / Corymbia tessellaris | Moreton Bay ash | Cadaghi / Corymbia torelliana | Silver princess | Tallerack | Rose mallee / Eucalyptus rhodantha | Bell-fruited mallee | Square-fruited mallee | Pear-fruited mallee | Fuchsia gum / Eucalyptus forrestiana | Illyarrie / Eucalyptus erythrocorys | Blue mallet | Brown mallet | Swamp yate | Bushy yate | Coastal moort | York gum / Eucalyptus loxophleba | Red morrel / Eucalyptus longicornis | Black morrel | Merrit | Goldfields blackbutt | Kalgoorlie white gum | Snap and rattle | Mallee box | Ridge-fruited mallee | Yorrell | Wheatbelt wandoo | Powderbark wandoo | Darwin stringybark / Eucalyptus tetrodonta | Darwin box | Cullen's ironbark | Narrow-leaved red ironbark | Gympie messmate | Queensland peppermint | Tasmanian peppermint | Gully gum | Kangaroo Island narrow-leaved mallee | Eucalyptus kitsoniana / Gippsland mallee gum | Mount Wellington peppermint | Risdon peppermint | Tasmanian alpine yellow gum | Varnished gum | Dwarf apple | Narrow-leaved apple | Rough-barked apple / Angophora floribunda | Cabbage apple | Blue box | Western grey box | Silver-top ash / Eucalyptus sieberi | White mahogany | Grey mahogany | Pink bloodwood
+4+ Yate / Eucalyptus cornuta | Flat-topped yate | Tasmanian snow gum / Eucalyptus coccifera | Mountain grey gum / Eucalyptus cypellocarpa | Mountain gum / Eucalyptus dalrympleana | Shining gum / Eucalyptus nitens / Errinundra shining gum | Smithton peppermint | Black gum / Eucalyptus aggregata | Brown barrel / Eucalyptus fastigata | Sydney peppermint / Eucalyptus piperita | Whitetopped box / White-topped box | Fuzzy box | Gum-topped box | Bimble box / Poplar box / Eucalyptus populnea | Pilliga box | Inland grey box / Eucalyptus microcarpa | River peppermint / Eucalyptus elata | Blakely's red gum / Eucalyptus blakelyi | Dwyer's red gum | Tumbledown gum | Candlebark / Eucalyptus rubida | Broad-leaved sally | Yellow bloodwood / Corymbia eximia | Leichhardt's rusty jacket / Rusty jacket | Carbeen / Corymbia tessellaris | Moreton Bay ash | Cadaghi / Corymbia torelliana | Silver princess | Tallerack | Rose mallee / Eucalyptus rhodantha | Bell-fruited mallee | Square-fruited mallee | Pear-fruited mallee | Fuchsia gum / Eucalyptus forrestiana | Illyarrie / Eucalyptus erythrocorys | Blue mallet / Eucalyptus gardneri | Brown mallet / Eucalyptus astringens | Swamp yate / Eucalyptus occidentalis | Bushy yate / Eucalyptus lehmannii | Coastal moort | York gum / Eucalyptus loxophleba | Red morrel / Eucalyptus longicornis | Black morrel | Merrit | Goldfields blackbutt | Kalgoorlie white gum | Snap and rattle | Mallee box | Ridge-fruited mallee | Yorrell | Wheatbelt wandoo | Powderbark wandoo / Eucalyptus accedens | Darwin stringybark / Eucalyptus tetrodonta | Darwin box | Cullen's ironbark | Narrow-leaved red ironbark | Gympie messmate | Queensland peppermint | Tasmanian peppermint | Gully gum / Eucalyptus smithii | Kangaroo Island narrow-leaved mallee / Kangaroo Island mallee | Eucalyptus kitsoniana / Gippsland mallee gum | Mount Wellington peppermint | Risdon peppermint | Tasmanian alpine yellow gum | Varnished gum | Dwarf apple / Angophora hispida | Narrow-leaved apple / Angophora bakeri | Rough-barked apple / Angophora floribunda | Cabbage apple | Blue box / Eucalyptus baueriana | Western grey box | Silver-top ash / Eucalyptus sieberi | White mahogany | Grey mahogany | Pink bloodwood / Corymbia intermedia
+# Widened 4 Dec 2026 (N34)
+3 Baby blue | Baby blue eucalyptus | Baby blue gum | Silver-leaved mountain gum | Eucalyptus pulverulenta
+3 Black sallee | Eucalyptus stellulata
+4+ Tingiringi gum / Eucalyptus glaucescens | Mountain swamp gum / Eucalyptus camphora | Strzelecki gum / Eucalyptus strzeleckii | Maiden's gum / Eucalyptus maidenii | Eurabbie / Victorian blue gum / Eucalyptus bicostata | Marble gum / Eucalyptus gongylocarpa | Lemon-flowered gum / Eucalyptus woodwardii | Morrisby's gum / Eucalyptus morrisbyi | Urn gum / Eucalyptus urnigera | Pink gum / Eucalyptus fasciculosa | Timor mountain gum / Eucalyptus urophylla | Dunn's white gum | Round-leaved mallee / Eucalyptus orbifolia | Twin-leaf mallee / Eucalyptus gamophylla | Book-leaf mallee / Eucalyptus kruseana / Kruse's mallee | Prickly bark / Eucalyptus todtiana | Large-fruited mallee / Eucalyptus youngiana | Dundas mahogany / Eucalyptus brockwayi | Strickland's gum / Eucalyptus stricklandii | Broad-leaved apple / Angophora subvelutina | Coolabah apple / Angophora melanoxylon | Heart-leaved silver gum / Eucalyptus cordata | Buxton gum / Buxton silver gum / Eucalyptus crenulata
+x Turpentine | Brush box | Lophostemon | Tristania | Water gum | Tristaniopsis :: A cousin of the gums in the myrtle family, but not a eucalypt.
+6 Tree of Knowledge :: A ghost gum at Barcaldine, Queensland, where striking shearers met in 1891, a birth of the Labor Party. Someone poisoned it in 2006.
+6 Dig Tree :: The coolibah on Cooper Creek where Burke and Wills's men buried supplies in 1861 and carved DIG in its trunk. It still stands.
+6 El Grande :: A Tasmanian swamp gum about 79 m tall, the biggest tree in Australia by volume, until a forestry burn killed it in 2003.
+6 Separation Tree :: A river red gum in Melbourne's Botanic Gardens where crowds marked Victoria's split from New South Wales in 1850. Vandals ringbarked it in 2010.

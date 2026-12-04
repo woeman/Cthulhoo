@@ -6,7 +6,7 @@ Rules: Any onomatopoeia: a word that imitates the sound it names, like bang or s
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (254 answers)
+## Accepted now (328 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -66,7 +66,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Growl
 - Grunt
 
-### Tier 3: known to fans (63)
+### Tier 3: known to fans (115)
 
 - Oink — Oink oink
 - Baa — Baaa | Baa baa | Maa
@@ -131,8 +131,60 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yawn
 - Sniff
 - Sob
+- Ping-pong — Ping-pong ball
+- Grr — Grrr
+- Bok bok — Buk buk | Bawk bawk
+- Nicker
+- Kaw
+- Meep meep
+- Yoohoo
+- Woohoo
+- Thwomp
+- Hubbub
+- Skrrt — Skrt
+- Putt-putt — Put put
+- Pop pop
+- Whoop whoop
+- Ack-ack
+- Tom-tom
+- Ugh
+- Eek
+- Ooh
+- Aah — Ahh
+- Argh — Aargh | Arrgh
+- Hmph — Humph
+- Bah — Bah humbug
+- Pah
+- Tch
+- Ta-da — Ta-dah
+- Ba dum tss — Ba dum tsss | Rimshot
+- Dun dun dun — Dun dun
+- Bada bing — Bada bing bada boom
+- Wah wah — Wah wah wah | Sad trombone
+- Mwahaha — Muahaha | Bwahaha
+- Nyah nyah
+- Kookaburra
+- Chickadee
+- Whip-poor-will
+- Bobwhite
+- Chiffchaff
+- Peewee
+- Peewit
+- Morepork
+- Curlew
+- Kittiwake
+- Killdeer
+- Hoopoe
+- Towhee
+- Pewee
+- Gecko
+- Tokay
+- Dik-dik
+- Tuk-tuk
+- Zipper
+- Didgeridoo
 
-### Tier 4: obscure (140)
+### Tier 4: obscure (162)
 
 - Blub
 - Brrr
@@ -274,6 +326,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Er — Um | Erm
 - Bash
 - Ker-pow
+- Cocorico
+- Kikeriki
+- Quiquiriquí
+- Wan wan
+- Nyan
+- Guau guau
+- Ouaf ouaf
+- Wau wau
+- Kero kero
+- Gero gero
+- Doki doki
+- Snikt
+- Zowie
+- D'oh
+- Pikachu
+- Boo
+- Kiwi
+- Kea
+- Frou-frou
+- Hullabaloo
+- Hooray — Hurray | Hurrah
+- Om nom nom — Nom nom nom
 
 ### Tier 6: rare jackpots (1)
 

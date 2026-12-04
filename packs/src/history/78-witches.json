@@ -135,7 +135,8 @@
    "answer": "Samantha Stephens",
    "tier": 2,
    "aliases": [
-    "Samantha"
+    "Samantha",
+    "Bewitched"
    ]
   },
   {
@@ -151,19 +152,32 @@
   },
   {
    "answer": "Prue Halliwell",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Prue",
+    "Prudence Halliwell"
+   ]
   },
   {
    "answer": "Piper Halliwell",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Piper"
+   ]
   },
   {
    "answer": "Phoebe Halliwell",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Phoebe"
+   ]
   },
   {
    "answer": "Paige Matthews",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Paige"
+   ]
   },
   {
    "answer": "The Halliwells",
@@ -181,7 +195,11 @@
   },
   {
    "answer": "Granny Weatherwax",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Esme Weatherwax",
+    "Esmerelda Weatherwax"
+   ]
   },
   {
    "answer": "Nanny Ogg",
@@ -192,7 +210,10 @@
   },
   {
    "answer": "Magrat Garlick",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Magrat"
+   ]
   },
   {
    "answer": "Tiffany Aching",
@@ -215,15 +236,25 @@
   },
   {
    "answer": "Luna Lovegood",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Luna"
+   ]
   },
   {
    "answer": "Ginny Weasley",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Ginny",
+    "Ginevra Weasley"
+   ]
   },
   {
    "answer": "Molly Weasley",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Mrs Weasley"
+   ]
   },
   {
    "answer": "Nymphadora Tonks",
@@ -274,6 +305,9 @@
   },
   {
    "answer": "Mother Gothel",
+   "aliases": [
+    "Dame Gothel"
+   ],
    "tier": 2
   },
   {
@@ -344,6 +378,10 @@
   },
   {
    "answer": "Mother Shipton",
+   "aliases": [
+    "Ursula Southeil",
+    "Ursula Sontheil"
+   ],
    "tier": 3
   },
   {
@@ -392,7 +430,10 @@
   },
   {
    "answer": "Triss Merigold",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Triss"
+   ]
   },
   {
    "answer": "Agatha Harkness",
@@ -437,6 +478,9 @@
   },
   {
    "answer": "Morticia Addams",
+   "aliases": [
+    "Morticia"
+   ],
    "tier": 3,
    "lenient": [
     {
@@ -570,7 +614,8 @@
    "tier": 4,
    "aliases": [
     "Sally Owens",
-    "The Owens sisters"
+    "The Owens sisters",
+    "Practical Magic"
    ]
   },
   {
@@ -627,7 +672,10 @@
   },
   {
    "answer": "Madame Pomfrey",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Poppy Pomfrey"
+   ]
   },
   {
    "answer": "Merope Gaunt",
@@ -915,7 +963,10 @@
   },
   {
    "answer": "Witch of Wenham",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Jane Wenham"
+   ]
   },
   {
    "answer": "Bridget Cleary",
@@ -946,7 +997,973 @@
   },
   {
    "answer": "Wicked Witch of the East",
+   "tier": 4,
+   "aliases": [
+    "Nessarose",
+    "Nessarose Thropp"
+   ]
+  },
+  {
+   "answer": "Lily Potter",
+   "tier": 3,
+   "aliases": [
+    "Lily Evans"
+   ]
+  },
+  {
+   "answer": "Narcissa Malfoy",
+   "tier": 3
+  },
+  {
+   "answer": "Fleur Delacour",
+   "tier": 3
+  },
+  {
+   "answer": "Cho Chang",
+   "tier": 3
+  },
+  {
+   "answer": "Rita Skeeter",
+   "tier": 3
+  },
+  {
+   "answer": "Moaning Myrtle",
+   "tier": 3,
+   "aliases": [
+    "Myrtle"
+   ]
+  },
+  {
+   "answer": "Witches of Eastwick",
+   "tier": 3,
+   "aliases": [
+    "Eastwick"
+   ]
+  },
+  {
+   "answer": "Bayonetta",
+   "tier": 3
+  },
+  {
+   "answer": "Strega Nona",
+   "tier": 3
+  },
+  {
+   "answer": "Ceridwen",
+   "tier": 3,
+   "aliases": [
+    "Cerridwen"
+   ]
+  },
+  {
+   "answer": "Serafina Pekkala",
+   "tier": 3
+  },
+  {
+   "answer": "Grandmama Addams",
+   "tier": 3,
+   "aliases": [
+    "Grandmama"
+   ]
+  },
+  {
+   "answer": "Lavender Brown",
    "tier": 4
+  },
+  {
+   "answer": "Parvati Patil",
+   "tier": 4
+  },
+  {
+   "answer": "Padma Patil",
+   "tier": 4
+  },
+  {
+   "answer": "Hannah Abbott",
+   "tier": 4
+  },
+  {
+   "answer": "Pansy Parkinson",
+   "tier": 4
+  },
+  {
+   "answer": "Madam Hooch",
+   "tier": 4,
+   "aliases": [
+    "Rolanda Hooch"
+   ]
+  },
+  {
+   "answer": "Madame Maxime",
+   "tier": 4,
+   "aliases": [
+    "Olympe Maxime"
+   ]
+  },
+  {
+   "answer": "Andromeda Tonks",
+   "tier": 4
+  },
+  {
+   "answer": "Bathilda Bagshot",
+   "tier": 4
+  },
+  {
+   "answer": "Grey Lady",
+   "tier": 4,
+   "aliases": [
+    "Helena Ravenclaw"
+   ]
+  },
+  {
+   "answer": "Madam Pince",
+   "tier": 4,
+   "aliases": [
+    "Irma Pince"
+   ]
+  },
+  {
+   "answer": "Ariana Dumbledore",
+   "tier": 4
+  },
+  {
+   "answer": "Kendra Dumbledore",
+   "tier": 4
+  },
+  {
+   "answer": "Romilda Vane",
+   "tier": 4
+  },
+  {
+   "answer": "Delphini",
+   "tier": 4,
+   "aliases": [
+    "Delphi"
+   ]
+  },
+  {
+   "answer": "Hepzibah Smith",
+   "tier": 4
+  },
+  {
+   "answer": "Amelia Bones",
+   "tier": 4
+  },
+  {
+   "answer": "Susan Bones",
+   "tier": 4
+  },
+  {
+   "answer": "Angelina Johnson",
+   "tier": 4
+  },
+  {
+   "answer": "Katie Bell",
+   "tier": 4
+  },
+  {
+   "answer": "Charity Burbage",
+   "tier": 4
+  },
+  {
+   "answer": "Aurora Sinistra",
+   "tier": 4
+  },
+  {
+   "answer": "Septima Vector",
+   "tier": 4
+  },
+  {
+   "answer": "Millicent Bulstrode",
+   "tier": 4
+  },
+  {
+   "answer": "Marietta Edgecombe",
+   "tier": 4
+  },
+  {
+   "answer": "Hestia Jones",
+   "tier": 4
+  },
+  {
+   "answer": "Emmeline Vance",
+   "tier": 4
+  },
+  {
+   "answer": "Gabrielle Delacour",
+   "tier": 4
+  },
+  {
+   "answer": "Walburga Black",
+   "tier": 4
+  },
+  {
+   "answer": "Bertha Jorkins",
+   "tier": 4
+  },
+  {
+   "answer": "Leta Lestrange",
+   "tier": 4
+  },
+  {
+   "answer": "Seraphina Picquery",
+   "tier": 4
+  },
+  {
+   "answer": "Lally Hicks",
+   "tier": 4
+  },
+  {
+   "answer": "Rose Granger-Weasley",
+   "tier": 4
+  },
+  {
+   "answer": "Lily Luna Potter",
+   "tier": 4
+  },
+  {
+   "answer": "Auntie Muriel",
+   "tier": 4
+  },
+  {
+   "answer": "Mafalda Hopkirk",
+   "tier": 4
+  },
+  {
+   "answer": "Arabella Figg",
+   "aliases": [
+    "Mrs Figg"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Squib, with no magic of her own, only a great many cats. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Letice Earwig",
+   "tier": 4,
+   "aliases": [
+    "Mrs Earwig"
+   ]
+  },
+  {
+   "answer": "Lilith Weatherwax",
+   "tier": 4,
+   "aliases": [
+    "Lily Weatherwax"
+   ]
+  },
+  {
+   "answer": "Black Aliss",
+   "tier": 4
+  },
+  {
+   "answer": "Miss Tick",
+   "tier": 4
+  },
+  {
+   "answer": "Miss Level",
+   "tier": 4
+  },
+  {
+   "answer": "Annagramma Hawkin",
+   "tier": 4,
+   "aliases": [
+    "Annagramma"
+   ]
+  },
+  {
+   "answer": "Petulia Gristle",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Gogol",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Proust",
+   "tier": 4
+  },
+  {
+   "answer": "Madame Morrible",
+   "tier": 4,
+   "aliases": [
+    "Morrible"
+   ]
+  },
+  {
+   "answer": "Evanora",
+   "tier": 4
+  },
+  {
+   "answer": "Theodora",
+   "tier": 4
+  },
+  {
+   "answer": "Lady of the Green Kirtle",
+   "aliases": [
+    "Green Witch",
+    "Queen of Underland"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Witch from Brave",
+   "aliases": [
+    "Brave witch",
+    "The Witch in Brave",
+    "The Woodcarver"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eglantine Price",
+   "aliases": [
+    "Miss Price",
+    "Miss Eglantine Price",
+    "Bedknobs and Broomsticks"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The witch from Room on the Broom",
+   "aliases": [
+    "Room on the Broom"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The Witch from Into the Woods",
+   "aliases": [
+    "Into the Woods witch",
+    "Into the Woods",
+    "The Witch in Into the Woods"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mama Odie",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A voodoo priestess of the bayou rather than a witch. The deep counts her."
+    }
+   ]
+  },
+  {
+   "answer": "Yzma",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More potion-mad adviser than witch, but she does have a secret lab. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Madame Leota",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A medium in a crystal ball, which is witch enough for the deep."
+    }
+   ]
+  },
+  {
+   "answer": "Elsa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Ice magic and no broom. The deep lets it go."
+    }
+   ]
+  },
+  {
+   "answer": "Fairy Godmother",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A fairy with a wand rather than a witch. Close enough, bibbidi-bobbidi."
+    }
+   ]
+  },
+  {
+   "answer": "Wednesday Addams",
+   "aliases": [
+    "Wednesday"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Psychic, not a witch, and she would rather you didn't ask. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "The Snow Queen",
+   "tier": 4
+  },
+  {
+   "answer": "June Moone",
+   "tier": 4
+  },
+  {
+   "answer": "Esmeralda",
+   "tier": 4
+  },
+  {
+   "answer": "Serena",
+   "tier": 4
+  },
+  {
+   "answer": "Diana Bishop",
+   "tier": 4,
+   "aliases": [
+    "A Discovery of Witches"
+   ]
+  },
+  {
+   "answer": "Rochelle Zimmerman",
+   "tier": 4,
+   "aliases": [
+    "Rochelle"
+   ]
+  },
+  {
+   "answer": "Bonnie Harper",
+   "tier": 4
+  },
+  {
+   "answer": "Sarah Bailey",
+   "tier": 4
+  },
+  {
+   "answer": "Minnie Castevet",
+   "tier": 4
+  },
+  {
+   "answer": "Helena Markos",
+   "tier": 4,
+   "aliases": [
+    "Mother Suspiriorum",
+    "Suspiria"
+   ]
+  },
+  {
+   "answer": "Alexandra Medford",
+   "tier": 4
+  },
+  {
+   "answer": "Jane Spofford",
+   "tier": 4
+  },
+  {
+   "answer": "Sukie Ridgemont",
+   "tier": 4
+  },
+  {
+   "answer": "Louise Miller",
+   "tier": 4,
+   "aliases": [
+    "Teen Witch"
+   ]
+  },
+  {
+   "answer": "Gil Holroyd",
+   "tier": 4,
+   "aliases": [
+    "Bell, Book and Candle"
+   ]
+  },
+  {
+   "answer": "Aggie Cromwell",
+   "tier": 4,
+   "aliases": [
+    "Halloweentown"
+   ]
+  },
+  {
+   "answer": "Marnie Piper",
+   "tier": 4,
+   "aliases": [
+    "Marnie Cromwell"
+   ]
+  },
+  {
+   "answer": "Akko Kagari",
+   "tier": 4,
+   "aliases": [
+    "Little Witch Academia"
+   ]
+  },
+  {
+   "answer": "Shiny Chariot",
+   "tier": 4
+  },
+  {
+   "answer": "Sucy Manbavaran",
+   "tier": 4
+  },
+  {
+   "answer": "Lotte Jansson",
+   "tier": 4
+  },
+  {
+   "answer": "Doremi Harukaze",
+   "tier": 4,
+   "aliases": [
+    "Doremi"
+   ]
+  },
+  {
+   "answer": "Elaina",
+   "tier": 4,
+   "aliases": [
+    "Wandering Witch"
+   ]
+  },
+  {
+   "answer": "Eda Clawthorne",
+   "tier": 4,
+   "aliases": [
+    "Eda",
+    "The Owl Lady",
+    "The Owl House"
+   ]
+  },
+  {
+   "answer": "Luz Noceda",
+   "tier": 4
+  },
+  {
+   "answer": "Ruta Skadi",
+   "tier": 4
+  },
+  {
+   "answer": "Lettie Hempstock",
+   "tier": 4
+  },
+  {
+   "answer": "Lamia",
+   "tier": 4
+  },
+  {
+   "answer": "Ravenna",
+   "tier": 4
+  },
+  {
+   "answer": "Lena Duchannes",
+   "tier": 4
+  },
+  {
+   "answer": "Thomasin",
+   "tier": 4
+  },
+  {
+   "answer": "Vanessa Ives",
+   "tier": 4
+  },
+  {
+   "answer": "Rowan Mayfair",
+   "tier": 4,
+   "aliases": [
+    "Mayfair Witches"
+   ]
+  },
+  {
+   "answer": "Cassie Nightingale",
+   "tier": 4
+  },
+  {
+   "answer": "Cora Mills",
+   "tier": 4
+  },
+  {
+   "answer": "Billie Jenkins",
+   "tier": 4
+  },
+  {
+   "answer": "Melinda Warren",
+   "tier": 4
+  },
+  {
+   "answer": "Prudence Blackwood",
+   "tier": 4
+  },
+  {
+   "answer": "Joanna Beauchamp",
+   "tier": 4
+  },
+  {
+   "answer": "Freya Beauchamp",
+   "tier": 4
+  },
+  {
+   "answer": "Ingrid Beauchamp",
+   "tier": 4
+  },
+  {
+   "answer": "Rio Vidal",
+   "tier": 4
+  },
+  {
+   "answer": "Lilia Calderu",
+   "tier": 4
+  },
+  {
+   "answer": "Sea Hag",
+   "tier": 4
+  },
+  {
+   "answer": "Gruntilda",
+   "tier": 4
+  },
+  {
+   "answer": "Lina Inverse",
+   "tier": 4
+  },
+  {
+   "answer": "Jaina Proudmoore",
+   "tier": 4
+  },
+  {
+   "answer": "Nico Minoru",
+   "tier": 4
+  },
+  {
+   "answer": "Clea",
+   "tier": 4
+  },
+  {
+   "answer": "Magik",
+   "tier": 4,
+   "aliases": [
+    "Illyana Rasputin"
+   ]
+  },
+  {
+   "answer": "Raven",
+   "tier": 4
+  },
+  {
+   "answer": "Fringilla Vigo",
+   "tier": 4
+  },
+  {
+   "answer": "Philippa Eilhart",
+   "tier": 4
+  },
+  {
+   "answer": "Cirilla",
+   "tier": 4
+  },
+  {
+   "answer": "Ann Hibbins",
+   "tier": 4,
+   "aliases": [
+    "Mistress Hibbins"
+   ]
+  },
+  {
+   "answer": "Hannah Tupper",
+   "tier": 4,
+   "aliases": [
+    "The Witch of Blackbird Pond"
+   ]
+  },
+  {
+   "answer": "Kit Tyler",
+   "tier": 4
+  },
+  {
+   "answer": "Madam Mumblechook",
+   "tier": 4
+  },
+  {
+   "answer": "Pasiphae",
+   "tier": 4
+  },
+  {
+   "answer": "Erictho",
+   "tier": 4
+  },
+  {
+   "answer": "Canidia",
+   "tier": 4
+  },
+  {
+   "answer": "Sagana",
+   "tier": 4
+  },
+  {
+   "answer": "Pamphile",
+   "tier": 4
+  },
+  {
+   "answer": "Meroe",
+   "tier": 4
+  },
+  {
+   "answer": "Agamede",
+   "tier": 4
+  },
+  {
+   "answer": "Perimede",
+   "tier": 4
+  },
+  {
+   "answer": "Thessalian witches",
+   "tier": 4
+  },
+  {
+   "answer": "Jezibaba",
+   "tier": 4
+  },
+  {
+   "answer": "Thorbjorg",
+   "tier": 4,
+   "aliases": [
+    "Thorbjorg the Little Volva"
+   ]
+  },
+  {
+   "answer": "Huld",
+   "tier": 4
+  },
+  {
+   "answer": "Jezebel",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Accused of witchcrafts in the Second Book of Kings. The deep counts her."
+    }
+   ]
+  },
+  {
+   "answer": "Joan of Arc",
+   "aliases": [
+    "Jeanne d'Arc"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Accused of sorcery among much else, burned in 1431 and made a saint in 1920. The deep counts her."
+    }
+   ]
+  },
+  {
+   "answer": "Martha Corey",
+   "tier": 4
+  },
+  {
+   "answer": "Mary Easty",
+   "tier": 4,
+   "aliases": [
+    "Mary Eastey"
+   ]
+  },
+  {
+   "answer": "Susannah Martin",
+   "tier": 4
+  },
+  {
+   "answer": "Elizabeth Proctor",
+   "tier": 4
+  },
+  {
+   "answer": "Martha Carrier",
+   "tier": 4
+  },
+  {
+   "answer": "Ann Pudeator",
+   "tier": 4
+  },
+  {
+   "answer": "Alice Parker",
+   "tier": 4
+  },
+  {
+   "answer": "Wilmot Redd",
+   "tier": 4
+  },
+  {
+   "answer": "Margaret Scott",
+   "tier": 4
+  },
+  {
+   "answer": "Sarah Wildes",
+   "tier": 4
+  },
+  {
+   "answer": "Elizabeth Howe",
+   "tier": 4,
+   "aliases": [
+    "Elizabeth How"
+   ]
+  },
+  {
+   "answer": "Dorothy Good",
+   "tier": 4,
+   "aliases": [
+    "Dorcas Good"
+   ]
+  },
+  {
+   "answer": "Ann Glover",
+   "tier": 4,
+   "aliases": [
+    "Goody Glover"
+   ]
+  },
+  {
+   "answer": "Alse Young",
+   "tier": 4
+  },
+  {
+   "answer": "Alice Molland",
+   "tier": 4
+  },
+  {
+   "answer": "Molly Leigh",
+   "tier": 4
+  },
+  {
+   "answer": "Joan Wytte",
+   "tier": 4
+  },
+  {
+   "answer": "Florence Newton",
+   "tier": 4
+  },
+  {
+   "answer": "Abigail Williams",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An accuser at Salem rather than one of the accused. The deep counts her among the trials' names."
+    }
+   ]
+  },
+  {
+   "answer": "Gerald Gardner",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name in modern witchcraft. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Alex Sanders",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name in modern witchcraft. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Maxine Sanders",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name in modern witchcraft. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Raymond Buckland",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name in modern witchcraft. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Silver RavenWolf",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name in modern witchcraft. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Z Budapest",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name in modern witchcraft. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Selena Fox",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name in modern witchcraft. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Janet Farrar",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name in modern witchcraft. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Scott Cunningham",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A name in modern witchcraft. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Aleister Crowley",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An occultist who called himself a magician, not a witch. The deep counts him anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Margaret Murray",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "She wrote the witch-cult theory rather than casting spells. The deep counts her."
+    }
+   ]
+  },
+  {
+   "answer": "Stevie Nicks",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Rock's favourite witch, though she says she isn't one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Alex Russo",
+   "aliases": [
+    "Wizards of Waverly Place"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A wizard by the show's own word, but a girl with a wand. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -960,7 +1977,14 @@
     "Spell",
     "Broomstick",
     "Cauldron",
-    "Coven"
+    "Coven",
+    "Enchantress",
+    "Bruja",
+    "Hag",
+    "Crone",
+    "Sorceress",
+    "Witchcraft",
+    "Wicca"
    ],
    "reason": "Which witch? The deep wants a name."
   },
@@ -971,9 +1995,57 @@
     "Harry Potter",
     "Dumbledore",
     "Voldemort",
-    "Doctor Strange"
+    "Doctor Strange",
+    "Ron Weasley",
+    "Ron",
+    "Hagrid",
+    "Rubeus Hagrid",
+    "Snape",
+    "Severus Snape",
+    "Saruman",
+    "Rincewind",
+    "Jafar",
+    "Prospero",
+    "Sirius Black",
+    "Lucius Malfoy",
+    "Draco Malfoy",
+    "Neville Longbottom",
+    "Arthur Weasley",
+    "Albus Dumbledore",
+    "Mickey Mouse"
    ],
    "reason": "A wizard, not a witch."
+  },
+  {
+   "answer": "Petunia Dursley",
+   "aliases": [
+    "Aunt Petunia",
+    "Petunia"
+   ],
+   "reason": "A Muggle, and very proud of it. Not a witch."
+  },
+  {
+   "answer": "Geralt",
+   "aliases": [
+    "Geralt of Rivia",
+    "The Witcher"
+   ],
+   "reason": "A witcher, not a witch. One letter makes all the difference."
+  },
+  {
+   "answer": "Cruella de Vil",
+   "aliases": [
+    "Cruella",
+    "Cruella De Ville"
+   ],
+   "reason": "Wicked, yes, but no magic, only fur. Not a witch."
+  },
+  {
+   "answer": "Salem Saberhagen",
+   "aliases": [
+    "Salem the cat"
+   ],
+   "reason": "A warlock in a cat's body, so not a witch. Sabrina counts."
   }
  ],
  "section": "World"

@@ -6,7 +6,7 @@ Rules: Any witch, sorceress or enchantress from folklore, fiction, film, TV or h
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (181 answers)
+## Accepted now (358 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -31,24 +31,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Sanderson Sisters — Winifred Sanderson | Sarah Sanderson | Mary Sanderson | Hocus Pocus | Winnie Sanderson
 - Wanda Maximoff — Scarlet Witch | Wanda
 - Willow Rosenberg — Willow
-- Samantha Stephens — Samantha
+- Samantha Stephens — Samantha | Bewitched
 - Endora
 - Tabitha — Tabitha Stephens
-- Prue Halliwell
-- Piper Halliwell
-- Phoebe Halliwell
-- Paige Matthews
+- Prue Halliwell — Prue | Prudence Halliwell
+- Piper Halliwell — Piper
+- Phoebe Halliwell — Phoebe
+- Paige Matthews — Paige
 - The Halliwells — Charmed
 - Mildred Hubble — The Worst Witch
-- Granny Weatherwax
+- Granny Weatherwax — Esme Weatherwax | Esmerelda Weatherwax
 - Nanny Ogg — Gytha Ogg
-- Magrat Garlick
+- Magrat Garlick — Magrat
 - Tiffany Aching
 - Minerva McGonagall — McGonagall | Professor McGonagall
 - Bellatrix Lestrange — Bellatrix
-- Luna Lovegood
-- Ginny Weasley
-- Molly Weasley
+- Luna Lovegood — Luna
+- Ginny Weasley — Ginny | Ginevra Weasley
+- Molly Weasley — Mrs Weasley
 - Nymphadora Tonks — Tonks
 - Kiki — Kiki's Delivery Service
 - Grotbags
@@ -57,9 +57,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Grand High Witch
 - Yubaba — Zeniba
 - The Witch of the Waste
-- Mother Gothel
+- Mother Gothel — Dame Gothel
 
-### Tier 3: known to fans (34)
+### Tier 3: known to fans (51)
 
 - Madam Mim
 - Hansel and Gretel witch — Gingerbread house witch | The witch in Hansel and Gretel
@@ -73,7 +73,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Demdike
 - Agnes Sampson — North Berwick witches
 - Isobel Gowdie
-- Mother Shipton
+- Mother Shipton — Ursula Southeil | Ursula Sontheil
 - Matthew Hopkins
 - Moll Dyer
 - Bell Witch
@@ -82,21 +82,38 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nimue — Lady of the Lake | Vivien
 - Melisandre
 - Yennefer — Yennefer of Vengerberg
-- Triss Merigold
+- Triss Merigold — Triss
 - Agatha Harkness — Agatha
 - Nancy Downs — The Craft
 - Mary Poppins
 - Galadriel
 - Nanny McPhee
-- Morticia Addams
+- Morticia Addams — Morticia
 - Tia Dalma — Calypso
 - Lilith
 - La Befana — Befana
 - Grýla
 - Yuki-onna
 - Morrigan
+- Lily Potter — Lily Evans
+- Narcissa Malfoy
+- Fleur Delacour
+- Cho Chang
+- Rita Skeeter
+- Moaning Myrtle — Myrtle
+- Witches of Eastwick — Eastwick
+- Bayonetta
+- Strega Nona
+- Ceridwen — Cerridwen
+- Serafina Pekkala
+- Grandmama Addams — Grandmama
+- The Witch from Brave — Brave witch | The Witch in Brave | The Woodcarver
+- Eglantine Price — Miss Price | Miss Eglantine Price | Bedknobs and Broomsticks
+- The witch from Room on the Broom — Room on the Broom
+- The Witch from Into the Woods — Into the Woods witch | Into the Woods | The Witch in Into the Woods
+- Joan of Arc — Jeanne d'Arc
 
-### Tier 4: obscure (103)
+### Tier 4: obscure (263)
 
 - Agnes Nitt
 - Witch Hazel
@@ -118,7 +135,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tara Maclay
 - Amy Madison
 - Jenny Calendar
-- Gillian Owens — Sally Owens | The Owens sisters
+- Gillian Owens — Sally Owens | The Owens sisters | Practical Magic
 - Ethel Hallow
 - Miss Cackle
 - Miss Hardbroom — Hardbroom
@@ -129,7 +146,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dolores Umbridge — Umbridge
 - Rowena Ravenclaw
 - Helga Hufflepuff
-- Madame Pomfrey
+- Madame Pomfrey — Poppy Pomfrey
 - Merope Gaunt
 - Queenie Goldstein
 - Tina Goldstein — Porpentina Goldstein
@@ -193,22 +210,186 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Heiðr
 - Völva
 - Seiðkona
-- Witch of Wenham
+- Witch of Wenham — Jane Wenham
 - Bridget Cleary
 - Biddy Early
 - Alice Kyteler — Dame Alice Kyteler
 - Petronella de Meath
 - Geillis Duncan
 - Euphame MacCalzean
-- Wicked Witch of the East
+- Wicked Witch of the East — Nessarose | Nessarose Thropp
+- Lavender Brown
+- Parvati Patil
+- Padma Patil
+- Hannah Abbott
+- Pansy Parkinson
+- Madam Hooch — Rolanda Hooch
+- Madame Maxime — Olympe Maxime
+- Andromeda Tonks
+- Bathilda Bagshot
+- Grey Lady — Helena Ravenclaw
+- Madam Pince — Irma Pince
+- Ariana Dumbledore
+- Kendra Dumbledore
+- Romilda Vane
+- Delphini — Delphi
+- Hepzibah Smith
+- Amelia Bones
+- Susan Bones
+- Angelina Johnson
+- Katie Bell
+- Charity Burbage
+- Aurora Sinistra
+- Septima Vector
+- Millicent Bulstrode
+- Marietta Edgecombe
+- Hestia Jones
+- Emmeline Vance
+- Gabrielle Delacour
+- Walburga Black
+- Bertha Jorkins
+- Leta Lestrange
+- Seraphina Picquery
+- Lally Hicks
+- Rose Granger-Weasley
+- Lily Luna Potter
+- Auntie Muriel
+- Mafalda Hopkirk
+- Arabella Figg — Mrs Figg
+- Letice Earwig — Mrs Earwig
+- Lilith Weatherwax — Lily Weatherwax
+- Black Aliss
+- Miss Tick
+- Miss Level
+- Annagramma Hawkin — Annagramma
+- Petulia Gristle
+- Mrs Gogol
+- Mrs Proust
+- Madame Morrible — Morrible
+- Evanora
+- Theodora
+- Lady of the Green Kirtle — Green Witch | Queen of Underland
+- Mama Odie
+- Yzma
+- Madame Leota
+- Elsa
+- Fairy Godmother
+- Wednesday Addams — Wednesday
+- The Snow Queen
+- June Moone
+- Esmeralda
+- Serena
+- Diana Bishop — A Discovery of Witches
+- Rochelle Zimmerman — Rochelle
+- Bonnie Harper
+- Sarah Bailey
+- Minnie Castevet
+- Helena Markos — Mother Suspiriorum | Suspiria
+- Alexandra Medford
+- Jane Spofford
+- Sukie Ridgemont
+- Louise Miller — Teen Witch
+- Gil Holroyd — Bell, Book and Candle
+- Aggie Cromwell — Halloweentown
+- Marnie Piper — Marnie Cromwell
+- Akko Kagari — Little Witch Academia
+- Shiny Chariot
+- Sucy Manbavaran
+- Lotte Jansson
+- Doremi Harukaze — Doremi
+- Elaina — Wandering Witch
+- Eda Clawthorne — Eda | The Owl Lady | The Owl House
+- Luz Noceda
+- Ruta Skadi
+- Lettie Hempstock
+- Lamia
+- Ravenna
+- Lena Duchannes
+- Thomasin
+- Vanessa Ives
+- Rowan Mayfair — Mayfair Witches
+- Cassie Nightingale
+- Cora Mills
+- Billie Jenkins
+- Melinda Warren
+- Prudence Blackwood
+- Joanna Beauchamp
+- Freya Beauchamp
+- Ingrid Beauchamp
+- Rio Vidal
+- Lilia Calderu
+- Sea Hag
+- Gruntilda
+- Lina Inverse
+- Jaina Proudmoore
+- Nico Minoru
+- Clea
+- Magik — Illyana Rasputin
+- Raven
+- Fringilla Vigo
+- Philippa Eilhart
+- Cirilla
+- Ann Hibbins — Mistress Hibbins
+- Hannah Tupper — The Witch of Blackbird Pond
+- Kit Tyler
+- Madam Mumblechook
+- Pasiphae
+- Erictho
+- Canidia
+- Sagana
+- Pamphile
+- Meroe
+- Agamede
+- Perimede
+- Thessalian witches
+- Jezibaba
+- Thorbjorg — Thorbjorg the Little Volva
+- Huld
+- Jezebel
+- Martha Corey
+- Mary Easty — Mary Eastey
+- Susannah Martin
+- Elizabeth Proctor
+- Martha Carrier
+- Ann Pudeator
+- Alice Parker
+- Wilmot Redd
+- Margaret Scott
+- Sarah Wildes
+- Elizabeth Howe — Elizabeth How
+- Dorothy Good — Dorcas Good
+- Ann Glover — Goody Glover
+- Alse Young
+- Alice Molland
+- Molly Leigh
+- Joan Wytte
+- Florence Newton
+- Abigail Williams
+- Gerald Gardner
+- Alex Sanders
+- Maxine Sanders
+- Raymond Buckland
+- Silver RavenWolf
+- Z Budapest
+- Selena Fox
+- Janet Farrar
+- Scott Cunningham
+- Aleister Crowley
+- Margaret Murray
+- Stevie Nicks
+- Alex Russo — Wizards of Waverly Place
 
 ### Tier 6: rare jackpots (1)
 
 - Agnes Waterhouse
 
-## Refused on purpose (2)
+## Refused on purpose (6)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Witch | Witches | Wizard | Warlock | Magic | Spell | Broomstick | Cauldron | Coven — "Which witch? The deep wants a name."
-- Gandalf | Merlin | Harry Potter | Dumbledore | Voldemort | Doctor Strange — "A wizard, not a witch."
+- Witch | Witches | Wizard | Warlock | Magic | Spell | Broomstick | Cauldron | Coven | Enchantress | Bruja | Hag | Crone | Sorceress | Witchcraft | Wicca — "Which witch? The deep wants a name."
+- Gandalf | Merlin | Harry Potter | Dumbledore | Voldemort | Doctor Strange | Ron Weasley | Ron | Hagrid | Rubeus Hagrid | Snape | Severus Snape | Saruman | Rincewind | Jafar | Prospero | Sirius Black | Lucius Malfoy | Draco Malfoy | Neville Longbottom | Arthur Weasley | Albus Dumbledore | Mickey Mouse — "A wizard, not a witch."
+- Petunia Dursley | Aunt Petunia | Petunia — "A Muggle, and very proud of it. Not a witch."
+- Geralt | Geralt of Rivia | The Witcher — "A witcher, not a witch. One letter makes all the difference."
+- Cruella de Vil | Cruella | Cruella De Ville — "Wicked, yes, but no magic, only fur. Not a witch."
+- Salem Saberhagen | Salem the cat — "A warlock in a cat's body, so not a witch. Sabrina counts."

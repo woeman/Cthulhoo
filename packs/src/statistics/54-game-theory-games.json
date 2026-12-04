@@ -75,12 +75,19 @@
     "Paper scissors rock",
     "Scissors paper rock",
     "Roshambo",
-    "Jan-ken-pon"
+    "Jan-ken-pon",
+    "Rochambeau",
+    "Paper rock scissors",
+    "Scissors paper stone",
+    "Janken"
    ],
    "tier": 2
   },
   {
    "answer": "Battle of the sexes",
+   "aliases": [
+    "Bach or Stravinsky"
+   ],
    "tier": 2
   },
   {
@@ -156,7 +163,8 @@
    "answer": "Monty Hall problem",
    "aliases": [
     "Monty Hall",
-    "Let's Make a Deal problem"
+    "Let's Make a Deal problem",
+    "Three prisoners problem"
    ],
    "tier": 2,
    "lenient": [
@@ -191,12 +199,20 @@
     "English auction",
     "Dutch auction",
     "Sealed-bid auction",
-    "First-price sealed-bid auction"
+    "First-price sealed-bid auction",
+    "Vickrey",
+    "William Vickrey",
+    "Japanese auction",
+    "Candle auction",
+    "Spectrum auction"
    ],
    "tier": 2
   },
   {
    "answer": "Centipede game",
+   "aliases": [
+    "Centipede"
+   ],
    "tier": 3
   },
   {
@@ -222,6 +238,9 @@
   },
   {
    "answer": "Dollar auction",
+   "aliases": [
+    "Penny auction"
+   ],
    "tier": 3
   },
   {
@@ -258,7 +277,10 @@
   {
    "answer": "Signalling game",
    "aliases": [
-    "Signaling game"
+    "Signaling game",
+    "Signalling",
+    "Signaling",
+    "Signalling theory"
    ],
    "tier": 3
   },
@@ -290,7 +312,8 @@
   {
    "answer": "Bayesian game",
    "aliases": [
-    "Bayesian Nash equilibrium"
+    "Bayesian Nash equilibrium",
+    "Bayesian"
    ],
    "tier": 3
   },
@@ -298,12 +321,16 @@
    "answer": "Evolutionarily stable strategy",
    "aliases": [
     "ESS",
-    "Evolutionary stable strategy"
+    "Evolutionary stable strategy",
+    "John Maynard Smith"
    ],
    "tier": 3
   },
   {
    "answer": "Shapley value",
+   "aliases": [
+    "Lloyd Shapley"
+   ],
    "tier": 3
   },
   {
@@ -318,7 +345,8 @@
    "answer": "Prisoner's dilemma tournament",
    "aliases": [
     "Axelrod tournament",
-    "Axelrod"
+    "Axelrod",
+    "Robert Axelrod"
    ],
    "tier": 3
   },
@@ -350,19 +378,25 @@
   {
    "answer": "Braess's paradox",
    "aliases": [
-    "Braess paradox"
+    "Braess paradox",
+    "Braess"
    ],
    "tier": 3
   },
   {
    "answer": "Arrow's impossibility theorem",
    "aliases": [
-    "Arrow's theorem"
+    "Arrow's theorem",
+    "Kenneth Arrow"
    ],
    "tier": 3
   },
   {
    "answer": "Condorcet paradox",
+   "aliases": [
+    "Condorcet",
+    "Condorcet winner"
+   ],
    "tier": 3
   },
   {
@@ -382,7 +416,9 @@
   {
    "answer": "Schelling point",
    "aliases": [
-    "Focal point"
+    "Focal point",
+    "Schelling",
+    "Thomas Schelling"
    ],
    "tier": 3
   },
@@ -405,7 +441,10 @@
    "answer": "Gale–Shapley algorithm",
    "aliases": [
     "Stable marriage problem",
-    "Stable matching"
+    "Stable matching",
+    "Gale-Shapley",
+    "Deferred acceptance",
+    "Deferred acceptance algorithm"
    ],
    "tier": 3
   },
@@ -430,12 +469,17 @@
   {
    "answer": "Chess",
    "aliases": [
-    "Zermelo's theorem"
+    "Zermelo's theorem",
+    "Zermelo"
    ],
    "tier": 3
   },
   {
    "answer": "Poker",
+   "aliases": [
+    "Texas hold'em",
+    "Kuhn poker"
+   ],
    "tier": 3
   },
   {
@@ -531,7 +575,10 @@
   },
   {
    "answer": "Principal-agent problem",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Principal-agent"
+   ]
   },
   {
    "answer": "Mechanism design",
@@ -551,7 +598,10 @@
   },
   {
    "answer": "Median voter theorem",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Median voter"
+   ]
   },
   {
    "answer": "Gibbard–Satterthwaite theorem",
@@ -707,7 +757,11 @@
   },
   {
    "answer": "Two envelopes problem",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Two envelopes",
+    "Two envelope problem"
+   ]
   },
   {
    "answer": "Newcomb's paradox",
@@ -718,7 +772,13 @@
   },
   {
    "answer": "Unexpected hanging paradox",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Unexpected hanging",
+    "Surprise exam",
+    "Surprise examination paradox",
+    "Surprise test paradox"
+   ]
   },
   {
    "answer": "Split or Steal",
@@ -806,7 +866,10 @@
   },
   {
    "answer": "Muddy children puzzle",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Muddy children"
+   ]
   },
   {
    "answer": "Coordinated attack problem",
@@ -817,11 +880,19 @@
   },
   {
    "answer": "Byzantine generals problem",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Byzantine generals"
+   ]
   },
   {
    "answer": "Secretary problem",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Sultan's dowry",
+    "Optimal stopping",
+    "Marriage problem"
+   ]
   },
   {
    "answer": "Gambler's ruin",
@@ -892,6 +963,438 @@
   {
    "answer": "Generous tit for tat",
    "tier": 4
+  },
+  {
+   "answer": "John von Neumann",
+   "tier": 3,
+   "aliases": [
+    "von Neumann"
+   ],
+   "lenient": [
+    {
+     "line": "A game theorist, not a game. The deep counts the mind behind it."
+    }
+   ]
+  },
+  {
+   "answer": "Oskar Morgenstern",
+   "tier": 3,
+   "aliases": [
+    "Morgenstern"
+   ],
+   "lenient": [
+    {
+     "line": "A game theorist, not a game. The deep counts the mind behind it."
+    }
+   ]
+  },
+  {
+   "answer": "Theory of Games and Economic Behavior",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A game theorist, not a game. The deep counts the mind behind it."
+    }
+   ]
+  },
+  {
+   "answer": "John Harsanyi",
+   "tier": 3,
+   "aliases": [
+    "Harsanyi"
+   ],
+   "lenient": [
+    {
+     "line": "A game theorist, not a game. The deep counts the mind behind it."
+    }
+   ]
+  },
+  {
+   "answer": "Reinhard Selten",
+   "tier": 3,
+   "aliases": [
+    "Selten"
+   ],
+   "lenient": [
+    {
+     "line": "A game theorist, not a game. The deep counts the mind behind it."
+    }
+   ]
+  },
+  {
+   "answer": "Robert Aumann",
+   "tier": 3,
+   "aliases": [
+    "Aumann"
+   ],
+   "lenient": [
+    {
+     "line": "A game theorist, not a game. The deep counts the mind behind it."
+    }
+   ]
+  },
+  {
+   "answer": "Roger Myerson",
+   "tier": 3,
+   "aliases": [
+    "Myerson"
+   ],
+   "lenient": [
+    {
+     "line": "A game theorist, not a game. The deep counts the mind behind it."
+    }
+   ]
+  },
+  {
+   "answer": "Alvin Roth",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A game theorist, not a game. The deep counts the mind behind it."
+    }
+   ]
+  },
+  {
+   "answer": "Paul Milgrom",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A game theorist, not a game. The deep counts the mind behind it."
+    }
+   ]
+  },
+  {
+   "answer": "Jean Tirole",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A game theorist, not a game. The deep counts the mind behind it."
+    }
+   ]
+  },
+  {
+   "answer": "A Beautiful Mind",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The film about John Nash. The deep counts it, bar scene and all."
+    }
+   ]
+  },
+  {
+   "answer": "Payoff",
+   "tier": 3
+  },
+  {
+   "answer": "Utility",
+   "tier": 3,
+   "aliases": [
+    "Expected utility"
+   ]
+  },
+  {
+   "answer": "Strategy profile",
+   "tier": 3
+  },
+  {
+   "answer": "Best response",
+   "tier": 3
+  },
+  {
+   "answer": "Dominated strategy",
+   "tier": 3,
+   "aliases": [
+    "Iterated elimination of dominated strategies"
+   ]
+  },
+  {
+   "answer": "Weakly dominant strategy",
+   "tier": 3
+  },
+  {
+   "answer": "Strictly dominant strategy",
+   "tier": 3
+  },
+  {
+   "answer": "Rationalizability",
+   "tier": 3
+  },
+  {
+   "answer": "Strategic form",
+   "tier": 3
+  },
+  {
+   "answer": "Information set",
+   "tier": 3
+  },
+  {
+   "answer": "Constant-sum game",
+   "tier": 3
+  },
+  {
+   "answer": "Symmetric game",
+   "tier": 3
+  },
+  {
+   "answer": "Asymmetric game",
+   "tier": 3
+  },
+  {
+   "answer": "Coalition",
+   "tier": 3,
+   "aliases": [
+    "Coalitional game"
+   ]
+  },
+  {
+   "answer": "Gift exchange game",
+   "tier": 3
+  },
+  {
+   "answer": "Evolutionary game theory",
+   "tier": 3
+  },
+  {
+   "answer": "Replicator dynamics",
+   "tier": 3
+  },
+  {
+   "answer": "Deterrence",
+   "tier": 3,
+   "aliases": [
+    "Nuclear deterrence"
+   ]
+  },
+  {
+   "answer": "Oligopoly",
+   "tier": 3
+  },
+  {
+   "answer": "Duopoly",
+   "tier": 3
+  },
+  {
+   "answer": "Collusion",
+   "tier": 3
+  },
+  {
+   "answer": "Cartel",
+   "tier": 3
+  },
+  {
+   "answer": "Price war",
+   "tier": 3
+  },
+  {
+   "answer": "Entry deterrence",
+   "tier": 3
+  },
+  {
+   "answer": "Limit pricing",
+   "tier": 3
+  },
+  {
+   "answer": "Predatory pricing",
+   "tier": 3
+  },
+  {
+   "answer": "Chain store paradox",
+   "tier": 3
+  },
+  {
+   "answer": "Hospital residents matching",
+   "tier": 3,
+   "aliases": [
+    "Residency match"
+   ]
+  },
+  {
+   "answer": "Kidney exchange",
+   "tier": 3
+  },
+  {
+   "answer": "School choice",
+   "tier": 3
+  },
+  {
+   "answer": "Top trading cycles",
+   "tier": 3
+  },
+  {
+   "answer": "Market design",
+   "tier": 3
+  },
+  {
+   "answer": "Moving knife",
+   "tier": 3
+  },
+  {
+   "answer": "Strategic voting",
+   "tier": 3,
+   "aliases": [
+    "Tactical voting"
+   ]
+  },
+  {
+   "answer": "Borda count",
+   "tier": 3
+  },
+  {
+   "answer": "Tragedy of the anticommons",
+   "tier": 3
+  },
+  {
+   "answer": "Deadlock",
+   "tier": 3
+  },
+  {
+   "answer": "Harmony game",
+   "tier": 3
+  },
+  {
+   "answer": "Leader game",
+   "tier": 3
+  },
+  {
+   "answer": "Hero game",
+   "tier": 3
+  },
+  {
+   "answer": "Pure coordination game",
+   "tier": 3
+  },
+  {
+   "answer": "Penalty kick game",
+   "tier": 3,
+   "aliases": [
+    "Penalty shootout"
+   ]
+  },
+  {
+   "answer": "Shadow of the future",
+   "tier": 3
+  },
+  {
+   "answer": "Reciprocity",
+   "tier": 3,
+   "aliases": [
+    "Reciprocal altruism"
+   ]
+  },
+  {
+   "answer": "Cooperation",
+   "tier": 3
+  },
+  {
+   "answer": "Cooperate",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The two moves of the prisoner's dilemma. The deep always defects."
+    }
+   ]
+  },
+  {
+   "answer": "Defect",
+   "tier": 3,
+   "aliases": [
+    "Defection"
+   ],
+   "lenient": [
+    {
+     "line": "The two moves of the prisoner's dilemma. The deep always defects."
+    }
+   ]
+  },
+  {
+   "answer": "Equilibrium",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Which one? Nash's, most likely. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Connect Four",
+   "tier": 3
+  },
+  {
+   "answer": "Mancala",
+   "tier": 3,
+   "aliases": [
+    "Kalah"
+   ]
+  },
+  {
+   "answer": "Gomoku",
+   "tier": 3,
+   "aliases": [
+    "Five in a row"
+   ]
+  },
+  {
+   "answer": "Liar's dice",
+   "tier": 3
+  },
+  {
+   "answer": "Liar's poker",
+   "tier": 3
+  },
+  {
+   "answer": "Bluffing",
+   "tier": 3,
+   "aliases": [
+    "Bluff"
+   ]
+  },
+  {
+   "answer": "Princess and monster game",
+   "tier": 3
+  },
+  {
+   "answer": "Dr Strangelove",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A film built on game theory's darkest game. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "WarGames",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A film built on game theory's darkest game. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Cheryl's birthday",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A logic puzzle about who knows what, which is game theory's home turf. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Homicidal chauffeur problem",
+   "aliases": [
+    "Homicidal chauffeur"
+   ],
+   "tier": 6,
+   "lore": "Rufus Isaacs's 1951 puzzle of a fast car that turns badly chasing a nimble walker. It helped start the theory of pursuit games."
+  },
+  {
+   "answer": "Bankruptcy problem",
+   "aliases": [
+    "Talmud problem",
+    "Marriage contract problem"
+   ],
+   "tier": 6,
+   "lore": "A Talmud rule for sharing out a dead man's estate puzzled readers for centuries. In 1985 Aumann and Maschler showed it was a game's nucleolus."
   }
  ],
  "traps": [

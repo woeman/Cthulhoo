@@ -7,10 +7,18 @@
  "answers": [
   {
    "answer": "Adam",
+   "aliases": [
+    "Adam and Eve"
+   ],
    "tier": 1
   },
   {
    "answer": "Eve",
+   "aliases": [
+    "Hawwa",
+    "Chava",
+    "Mother Eve"
+   ],
    "tier": 1
   },
   {
@@ -18,7 +26,9 @@
    "aliases": [
     "Noach",
     "Nuh",
-    "Noe"
+    "Noe",
+    "Noah's Ark",
+    "Noah and the ark"
    ],
    "tier": 1
   },
@@ -28,7 +38,10 @@
     "Moshe",
     "Mosheh",
     "Musa",
-    "Moises"
+    "Moises",
+    "Moses the lawgiver",
+    "Moshe Rabbenu",
+    "Prophet Moses"
    ],
    "tier": 1
   },
@@ -38,7 +51,8 @@
     "Abram",
     "Avraham",
     "Ibrahim",
-    "Father Abraham"
+    "Father Abraham",
+    "Abraham the patriarch"
    ],
    "tier": 1
   },
@@ -47,7 +61,9 @@
    "aliases": [
     "King David",
     "Dawid",
-    "Dovid"
+    "Dovid",
+    "Daud",
+    "Dawood"
    ],
    "tier": 1
   },
@@ -55,7 +71,8 @@
    "answer": "Goliath",
    "aliases": [
     "Goliath of Gath",
-    "Goliah"
+    "Goliah",
+    "Jalut"
    ],
    "tier": 1
   },
@@ -74,14 +91,17 @@
    "aliases": [
     "Jonas",
     "Yonah",
-    "Yunus"
+    "Yunus",
+    "Jonah and the whale",
+    "Prophet Jonah"
    ],
    "tier": 2
   },
   {
    "answer": "Samson",
    "aliases": [
-    "Shimshon"
+    "Shimshon",
+    "Samson the strongman"
    ],
    "tier": 2
   },
@@ -94,10 +114,19 @@
   },
   {
    "answer": "Cain",
+   "aliases": [
+    "Cain and Abel",
+    "Kayin",
+    "Qayin"
+   ],
    "tier": 2
   },
   {
    "answer": "Abel",
+   "aliases": [
+    "Habil",
+    "Hevel"
+   ],
    "tier": 2
   },
   {
@@ -115,7 +144,11 @@
    "aliases": [
     "Israel",
     "Yaakov",
-    "Yakov"
+    "Yakov",
+    "Yaqub",
+    "Yaqoob",
+    "Yakub",
+    "Jacob's ladder"
    ],
    "tier": 2
   },
@@ -123,12 +156,20 @@
    "answer": "Joseph",
    "aliases": [
     "Yosef",
-    "Yusuf"
+    "Yusuf",
+    "Joseph and his brothers",
+    "Joseph with the coat",
+    "Joseph and the coat of many colours"
    ],
    "tier": 2
   },
   {
    "answer": "Daniel",
+   "aliases": [
+    "Belteshazzar",
+    "Daniel in the lions' den",
+    "Prophet Daniel"
+   ],
    "tier": 2
   },
   {
@@ -141,10 +182,17 @@
   },
   {
    "answer": "Ruth",
+   "aliases": [
+    "Rut"
+   ],
    "tier": 2
   },
   {
    "answer": "Job",
+   "aliases": [
+    "Ayyub",
+    "Iyov"
+   ],
    "tier": 2
   },
   {
@@ -152,7 +200,10 @@
    "aliases": [
     "Elias",
     "Eliyahu",
-    "Ilyas"
+    "Ilyas",
+    "Prophet Elijah",
+    "Elijah the prophet",
+    "Elijah the Tishbite"
    ],
    "tier": 2
   },
@@ -160,7 +211,9 @@
    "answer": "Isaiah",
    "aliases": [
     "Isaias",
-    "Yeshayahu"
+    "Yeshayahu",
+    "Prophet Isaiah",
+    "Isaiah the prophet"
    ],
    "tier": 2
   },
@@ -168,14 +221,19 @@
    "answer": "Jeremiah",
    "aliases": [
     "Jeremias",
-    "Yirmiyahu"
+    "Yirmiyahu",
+    "Prophet Jeremiah",
+    "Jeremiah the prophet"
    ],
    "tier": 2
   },
   {
    "answer": "Ezekiel",
    "aliases": [
-    "Ezechiel"
+    "Ezechiel",
+    "Yehezkel",
+    "Yechezkel",
+    "Prophet Ezekiel"
    ],
    "tier": 2
   },
@@ -207,6 +265,9 @@
   },
   {
    "answer": "Rachel",
+   "aliases": [
+    "Rachael"
+   ],
    "tier": 2
   },
   {
@@ -215,6 +276,10 @@
   },
   {
    "answer": "Aaron",
+   "aliases": [
+    "Harun",
+    "Haroun"
+   ],
    "tier": 2
   },
   {
@@ -223,6 +288,12 @@
   },
   {
    "answer": "Joshua",
+   "aliases": [
+    "Yehoshua",
+    "Joshua son of Nun",
+    "Joshua bin Nun",
+    "Yehoshua bin Nun"
+   ],
    "tier": 2
   },
   {
@@ -235,17 +306,25 @@
   },
   {
    "answer": "Samuel",
+   "aliases": [
+    "Prophet Samuel"
+   ],
    "tier": 2
   },
   {
    "answer": "Saul",
    "aliases": [
-    "King Saul"
+    "King Saul",
+    "Talut"
    ],
    "tier": 2
   },
   {
    "answer": "Jonathan",
+   "aliases": [
+    "Yehonatan",
+    "Yonatan"
+   ],
    "tier": 2
   },
   {
@@ -261,33 +340,51 @@
   },
   {
    "answer": "Absalom",
+   "aliases": [
+    "Avshalom"
+   ],
    "tier": 2
   },
   {
    "answer": "Jezebel",
+   "aliases": [
+    "Izevel"
+   ],
    "tier": 2
   },
   {
    "answer": "Ahab",
    "aliases": [
-    "King Ahab"
+    "King Ahab",
+    "Achab"
    ],
    "tier": 3
   },
   {
    "answer": "Elisha",
+   "aliases": [
+    "Al-Yasa",
+    "Eliseus",
+    "Elisha the prophet",
+    "Prophet Elisha"
+   ],
    "tier": 3
   },
   {
    "answer": "Nebuchadnezzar",
    "aliases": [
     "Nebuchadrezzar",
-    "Nebuchadnezzer"
+    "Nebuchadnezzer",
+    "Nabuchodonosor"
    ],
    "tier": 3
   },
   {
    "answer": "Belshazzar",
+   "aliases": [
+    "Baltasar",
+    "Baltassar"
+   ],
    "tier": 3
   },
   {
@@ -304,12 +401,17 @@
   },
   {
    "answer": "Pharaoh",
+   "aliases": [
+    "Firaun",
+    "Firawn"
+   ],
    "tier": 3
   },
   {
    "answer": "Lot",
    "aliases": [
-    "Lot's wife"
+    "Lot's wife",
+    "Lut"
    ],
    "tier": 3
   },
@@ -319,6 +421,9 @@
   },
   {
    "answer": "Ishmael",
+   "aliases": [
+    "Ismail"
+   ],
    "tier": 3
   },
   {
@@ -331,6 +436,9 @@
   },
   {
    "answer": "Enoch",
+   "aliases": [
+    "Idris"
+   ],
    "tier": 3
   },
   {
@@ -339,7 +447,10 @@
   },
   {
    "answer": "Shem",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Sem"
+   ]
   },
   {
    "answer": "Ham",
@@ -367,6 +478,10 @@
   },
   {
    "answer": "Judah",
+   "aliases": [
+    "Yehudah",
+    "Yehuda"
+   ],
    "tier": 3
   },
   {
@@ -422,6 +537,9 @@
   },
   {
    "answer": "Balaam",
+   "aliases": [
+    "Bilam"
+   ],
    "tier": 3
   },
   {
@@ -438,6 +556,9 @@
   },
   {
    "answer": "Naomi",
+   "aliases": [
+    "Noemi"
+   ],
    "tier": 3
   },
   {
@@ -446,6 +567,10 @@
   },
   {
    "answer": "Hannah",
+   "aliases": [
+    "Chana",
+    "Channah"
+   ],
    "tier": 3
   },
   {
@@ -466,6 +591,11 @@
   },
   {
    "answer": "Nathan",
+   "aliases": [
+    "Natan",
+    "Nathan the prophet",
+    "Prophet Nathan"
+   ],
    "tier": 3
   },
   {
@@ -482,10 +612,17 @@
   },
   {
    "answer": "Hezekiah",
+   "aliases": [
+    "Chizkiyahu",
+    "Hizkiyahu"
+   ],
    "tier": 3
   },
   {
    "answer": "Josiah",
+   "aliases": [
+    "Yoshiyahu"
+   ],
    "tier": 3
   },
   {
@@ -494,10 +631,18 @@
   },
   {
    "answer": "Ezra",
+   "aliases": [
+    "Uzair",
+    "Esdras"
+   ],
    "tier": 3
   },
   {
    "answer": "Nehemiah",
+   "aliases": [
+    "Nechemya",
+    "Nehemya"
+   ],
    "tier": 3
   },
   {
@@ -512,7 +657,9 @@
    "answer": "Ahasuerus",
    "aliases": [
     "Xerxes",
-    "King Xerxes"
+    "King Xerxes",
+    "Achashverosh",
+    "Ahashverosh"
    ],
    "tier": 3
   },
@@ -541,10 +688,17 @@
   },
   {
    "answer": "Obadiah",
+   "aliases": [
+    "Abdias"
+   ],
    "tier": 3
   },
   {
    "answer": "Micah",
+   "aliases": [
+    "Micheas",
+    "Michaeas"
+   ],
    "tier": 3
   },
   {
@@ -557,10 +711,17 @@
   },
   {
    "answer": "Zephaniah",
+   "aliases": [
+    "Sophonias"
+   ],
    "tier": 4
   },
   {
    "answer": "Haggai",
+   "aliases": [
+    "Aggeus",
+    "Aggaeus"
+   ],
    "tier": 4
   },
   {
@@ -569,6 +730,9 @@
   },
   {
    "answer": "Malachi",
+   "aliases": [
+    "Malachias"
+   ],
    "tier": 4
   },
   {
@@ -615,10 +779,18 @@
   },
   {
    "answer": "Jethro",
+   "aliases": [
+    "Yitro",
+    "Reuel"
+   ],
    "tier": 4
   },
   {
    "answer": "Phinehas",
+   "aliases": [
+    "Pinchas",
+    "Pinhas"
+   ],
    "tier": 4
   },
   {
@@ -849,7 +1021,12 @@
   },
   {
    "answer": "Jochebed",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Moses' mother",
+    "Moses's mother",
+    "Mother of Moses"
+   ]
   },
   {
    "answer": "Amram",
@@ -1516,6 +1693,205 @@
   {
    "answer": "Eleazar the martyr",
    "tier": 4
+  },
+  {
+   "answer": "Noah's wife",
+   "aliases": [
+    "Emzara",
+    "Wife of Noah"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lot's daughters",
+   "aliases": [
+    "Daughters of Lot"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Job's wife",
+   "aliases": [
+    "Wife of Job"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pharaoh's daughter",
+   "aliases": [
+    "Bithiah",
+    "Bithia",
+    "Daughter of Pharaoh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Jephthah's daughter",
+   "tier": 4
+  },
+  {
+   "answer": "Naboth",
+   "tier": 4
+  },
+  {
+   "answer": "Achish",
+   "tier": 4
+  },
+  {
+   "answer": "Rabshakeh",
+   "tier": 4
+  },
+  {
+   "answer": "Nebuzaradan",
+   "tier": 4
+  },
+  {
+   "answer": "Shelah",
+   "tier": 4
+  },
+  {
+   "answer": "Gershom",
+   "tier": 4
+  },
+  {
+   "answer": "Zeruiah",
+   "tier": 4
+  },
+  {
+   "answer": "Merab",
+   "tier": 4
+  },
+  {
+   "answer": "Elisheba",
+   "tier": 4
+  },
+  {
+   "answer": "Basemath",
+   "tier": 4,
+   "aliases": [
+    "Bashemath"
+   ]
+  },
+  {
+   "answer": "Mehetabel",
+   "tier": 4
+  },
+  {
+   "answer": "Ramesses",
+   "aliases": [
+    "Ramses",
+    "Ramesses II",
+    "Rameses",
+    "Ramses II"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Not named in the Bible, but often cast as the pharaoh of the Exodus. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Gabriel",
+   "tier": 4,
+   "aliases": [
+    "Angel Gabriel"
+   ],
+   "lenient": [
+    {
+     "line": "An angel rather than a person, named in Daniel or in Tobit. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Michael",
+   "tier": 4,
+   "aliases": [
+    "Archangel Michael",
+    "Michael the Archangel"
+   ],
+   "lenient": [
+    {
+     "line": "An angel rather than a person, named in Daniel or in Tobit. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Raphael",
+   "tier": 4,
+   "aliases": [
+    "Archangel Raphael"
+   ],
+   "lenient": [
+    {
+     "line": "An angel rather than a person, named in Daniel or in Tobit. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ben Sira",
+   "aliases": [
+    "Sirach",
+    "Jesus ben Sira",
+    "Ben Sirach"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Wrote the Book of Sirach, in the Catholic and Orthodox Old Testament. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Heliodorus",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "In the Catholic and Orthodox Old Testament, not the Hebrew Bible. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Qoheleth",
+   "aliases": [
+    "Kohelet",
+    "Koheleth",
+    "The Preacher"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The voice of Ecclesiastes, whom tradition takes to be Solomon. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Micah the Ephraimite",
+   "aliases": [
+    "Micah of Ephraim"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Dhul-Kifl",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A prophet of the Quran, often taken to be Ezekiel. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Shuayb",
+   "aliases": [
+    "Shuaib"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A prophet of the Quran, often linked with Jethro. The deep counts him."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1528,7 +1904,20 @@
     "Judas",
     "John the Baptist",
     "Pontius Pilate",
-    "Lazarus"
+    "Lazarus",
+    "Herod",
+    "King Herod",
+    "Herod the Great",
+    "Matthew",
+    "Luke",
+    "Thomas",
+    "Andrew",
+    "Mary Magdalene",
+    "Martha",
+    "Nicodemus",
+    "Barabbas",
+    "Zacchaeus",
+    "Elizabeth"
    ],
    "reason": "From the New Testament, not the Old."
   },

@@ -4,8 +4,8 @@ category: culture
 flavor: Lunch is for wimps, said the man on the screen. The deep has never once stopped for lunch.
 rules: Any film, drama or documentary, whose story turns on money, markets, business, fraud or a company.
 ---
-1 The Wolf of Wall Street | Wolf of Wall Street | Wolf of Wallstreet
-1 Wall Street | Wall Street Money Never Sleeps | Money Never Sleeps | Gordon Gekko | Wall Street 2
+1 The Wolf of Wall Street | Wolf of Wall Street | Wolf of Wallstreet | Wolf of Wall St | The Wolf
+1 Wall Street | Wall Street Money Never Sleeps | Money Never Sleeps | Gordon Gekko | Wall Street 2 | Wall St
 1 The Big Short | Big Short
 1 The Social Network | Social Network
 1 Margin Call
@@ -24,7 +24,7 @@ rules: Any film, drama or documentary, whose story turns on money, markets, busi
 2 Dumb Money
 2 Air
 2 BlackBerry
-2 Steve Jobs | Jobs
+2 Steve Jobs | Jobs | Steve Jobs movie | Steve Jobs film
 2 Pirates of Silicon Valley
 2 The Founder | Founder
 2 Joy
@@ -86,10 +86,34 @@ rules: Any film, drama or documentary, whose story turns on money, markets, busi
 3~ The Castle :: A film about a house, a lawyer and "the vibe". Not money exactly. The deep tells him he's dreamin', then lets it in.
 3+~ Industry | Billions | Mad Men | The Apprentice | Shark Tank | Dragons' Den / Dragon's Den :: A series, not a film. The deep binge-watched it anyway and lets it count.
 3+ The Hudsucker Proxy | Executive Suite | Patterns | Network | Rollerball | Sweet Smell of Success | How to Succeed in Business Without Really Trying | The Apartment | Baby Boom | Tucker / Tucker: The Man and His Dream | The Aviator | The Men Who Built America | The Merchant of Venice | Bulworth | Regarding Henry | Mr Deeds / Mr. Deeds Goes to Town | Mr Smith Goes to Washington | Meet John Doe
-3+ Master of the Game | Quiz Show | The Informant! / The Informant | The International | Duplicity | Cosmopolis | Two for the Money | Freakonomics | Capitalism: A Love Story | Roger & Me / Roger and Me | Food Inc / Food Inc. | The Money Pit | Silicon Cowboys | General Magic | Print the Legend | Banking on Bitcoin | Becoming Warren Buffett | Madoff: The Monster of Wall Street | Trust Me | Chasing Madoff | Bitconned
+3+ Master of the Game | Quiz Show | The Informant! / The Informant | The International | Duplicity | Cosmopolis | Two for the Money | Freakonomics | Capitalism: A Love Story / Capitalism | Roger & Me / Roger and Me | Food Inc / Food Inc. | The Money Pit | Silicon Cowboys | General Magic | Print the Legend | Banking on Bitcoin | Becoming Warren Buffett | Madoff: The Monster of Wall Street | Trust Me | Chasing Madoff | Bitconned
 3+ Hard Times | Modern Times | Wall-E / WALL-E | Brazil | Sorry to Bother You | Triangle of Sadness | Glass Onion | Knives Out | The Menu | Saltburn | Blue Jasmine | The Great Gatsby / Great Gatsby / Gatsby | Pretty Woman | Coming to America | Arthur | Crazy Rich Asians | Clueless
 6 Greed | Greed 1924 :: Erich von Stroheim's 1924 epic about a dentist ruined by a lottery win ran nearly eight hours. The studio cut it to two and burned the rest.
 6 Metropolis :: Fritz Lang's 1927 vision of a city where the rich play in gardens above and workers toil in machines below. A robot Maria stirs the workers to riot.
 x Film | Movie | Documentary | Money | Business | Wall Street film | Netflix | Hollywood :: Which film? The deep wants a title.
 # Widened 29 Nov 2026
 4+ Floored | The China Hustle | Betting on Zero | Inside Man | The Bank Job | The Italian Job | Hell or High Water | A Simple Plan | Shallow Grave | Lock, Stock and Two Smoking Barrels / Lock Stock | Snatch | Layer Cake | Blow | American Gangster | Casino | Goodfellas | The Laundromat | The Big Kahuna | Tin Men | Blank Check | Fun with Dick and Jane | Tower Heist | Ruthless People | Dirty Rotten Scoundrels | Matchstick Men | The Sting | Paper Moon | The Producers | The Thomas Crown Affair | How to Steal a Million | Rififi | The Banker | The Company Men | In Good Company | Disclosure | Nine to Five / 9 to 5 | The Secret of My Success / Secret of My Success | A Face in the Crowd | The Fountainhead | Giant | Chinatown | The Treasure of the Sierra Madre | Money Train | Wrath of Man | Easy Money / Snabba Cash | 99 Homes | The Beanie Bubble | Ford v Ferrari / Le Mans '66 | Big Eyes | House of Gucci | Confessions of a Shopaholic | Eat the Rich: The GameStop Saga | Trust No One: The Hunt for the Crypto King | Fyre Fraud | Bad Vegan | The Tinder Swindler | Downfall: The Case Against Boeing | American Made | War Dogs | Lord of War | Blood Diamond | Syriana | Wall Street Warriors | Cash McCall
+# Widened 4 Dec 2026 (N34)
+3 The Gambler
+3 All the Money in the World
+3 Kinky Boots
+3 Big Business
+3 The Million Pound Note
+3 Waking Ned | Waking Ned Devine
+4+ Mississippi Grind | The Cooler | Croupier | Ferrari | Coco Before Chanel | Unfrosted | Dallas Buyers Club | Money for Nothing | The Price of Everything | Generation Wealth | The Queen of Versailles | Born Rich | Who Killed the Electric Car? | The True Cost | Inequality for All | The Last Days of Lehman Brothers | Tommy Boy | Draft Day | Million Dollar Arm | A Civil Action | Norma Rae | The Associate | Toni Erdmann | Guru | Rocket Singh / Rocket Singh: Salesman of the Year | The Big Bull | Corporate | Default | Tampopo | Hagetaka | Gold | Ladies in Black | Death of a Salesman | Salesman | Cadillac Man | Used Cars | The Man in the Gray Flannel Suit / The Man in the Grey Flannel Suit | Desk Set | Gung Ho | The Bonfire of the Vanities | The Hummingbird Project | Rising Sun | Made in Dagenham | The Man in the White Suit | I'm All Right Jack | Local Hero | The Bank | You Can't Take It with You | Gold Diggers of 1933 | Christmas in July | Mildred Pierce | Putney Swope | Le Capital / Capital | Two Days, One Night | Human Capital / Il capitale umano | Inside Bill's Brain | Requiem for the American Dream | Sour Grapes | The Other Guys | The Boss | Money Talks | For Love or Money | It Could Happen to You | Lottery Ticket | Pain & Gain
+4~ The Greatest Showman :: P.T. Barnum selling a show, loudly and in song. The deep counts the box office.
+4~ Saving Mr Banks :: A rights deal over Mary Poppins, with a bank manager for a father. The deep counts it.
+4+~ The Town | Heat | Point Break | Dog Day Afternoon | Logan Lucky | Den of Thieves | The Lavender Hill Mob | The Ladykillers | Money Heist / La Casa de Papel | Baby Driver | Widows | Triple Frontier | The Score | Reservoir Dogs :: A heist: money, if not business. The deep lets it get away.
+4+~ No Country for Old Men | Fargo | Ransom | Bonnie and Clyde | Rat Race | It's a Mad, Mad, Mad, Mad World | Dumb and Dumber | Two Hands :: A chase after a pile of cash. The deep counts the cash.
+4~ Horrible Bosses :: Office revenge more than business, but there's a boss in every frame. The deep allows it.
+x Million Dollar Baby :: A boxing film, despite the title. Which money film?
+4~ Slumdog Millionaire :: A quiz show for twenty million rupees drives the whole story. The deep counts it.
+3~ Monsters, Inc. | Monsters Incorporated :: A power company that runs on screams. The deep knows the business well.
+4~ Ratatouille :: A restaurant to run and a rat in the kitchen. The deep counts it as small business.
+4~ The Lego Movie :: The villain is called Lord Business. The deep read the name and counted it.
+4~ Annie :: Daddy Warbucks has the billions and the orphan wins him over. The deep counts it.
+4~ Kenny :: A man and his portaloo business. The deep counts it, holding its nose.
+4~ The Lorax :: The Once-ler's business, biggering and biggering. The deep counts it.
+4~ Despicable Me :: Gru borrows from the Bank of Evil. The deep keeps an account there too.
+4~ The Boss Baby :: A baby in a suit, sent by a company. The deep counts it.
+4+~ Scam 1992 | The Playlist | Dirty Money | Black Monday | Halt and Catch Fire | Silicon Valley | The Office | Bad Banks | Mr Selfridge | The Gilded Age | Dallas | Yellowstone :: A series rather than a film, but it's all business. The deep counts it.

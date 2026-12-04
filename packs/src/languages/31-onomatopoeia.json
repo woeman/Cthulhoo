@@ -1308,6 +1308,484 @@
   {
    "answer": "Ker-pow",
    "tier": 4
+  },
+  {
+   "answer": "Ping-pong",
+   "aliases": [
+    "Ping-pong ball"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grr",
+   "tier": 3,
+   "aliases": [
+    "Grrr"
+   ]
+  },
+  {
+   "answer": "Bok bok",
+   "tier": 3,
+   "aliases": [
+    "Buk buk",
+    "Bawk bawk"
+   ]
+  },
+  {
+   "answer": "Nicker",
+   "tier": 3
+  },
+  {
+   "answer": "Kaw",
+   "tier": 3
+  },
+  {
+   "answer": "Meep meep",
+   "tier": 3
+  },
+  {
+   "answer": "Yoohoo",
+   "tier": 3
+  },
+  {
+   "answer": "Woohoo",
+   "tier": 3
+  },
+  {
+   "answer": "Thwomp",
+   "tier": 3
+  },
+  {
+   "answer": "Hubbub",
+   "tier": 3
+  },
+  {
+   "answer": "Skrrt",
+   "tier": 3,
+   "aliases": [
+    "Skrt"
+   ]
+  },
+  {
+   "answer": "Putt-putt",
+   "tier": 3,
+   "aliases": [
+    "Put put"
+   ]
+  },
+  {
+   "answer": "Pop pop",
+   "tier": 3
+  },
+  {
+   "answer": "Whoop whoop",
+   "tier": 3
+  },
+  {
+   "answer": "Ack-ack",
+   "tier": 3
+  },
+  {
+   "answer": "Tom-tom",
+   "tier": 3
+  },
+  {
+   "answer": "Ugh",
+   "tier": 3
+  },
+  {
+   "answer": "Eek",
+   "tier": 3
+  },
+  {
+   "answer": "Ooh",
+   "tier": 3
+  },
+  {
+   "answer": "Aah",
+   "tier": 3,
+   "aliases": [
+    "Ahh"
+   ]
+  },
+  {
+   "answer": "Argh",
+   "tier": 3,
+   "aliases": [
+    "Aargh",
+    "Arrgh"
+   ]
+  },
+  {
+   "answer": "Hmph",
+   "tier": 3,
+   "aliases": [
+    "Humph"
+   ]
+  },
+  {
+   "answer": "Bah",
+   "tier": 3,
+   "aliases": [
+    "Bah humbug"
+   ]
+  },
+  {
+   "answer": "Pah",
+   "tier": 3
+  },
+  {
+   "answer": "Tch",
+   "tier": 3
+  },
+  {
+   "answer": "Ta-da",
+   "tier": 3,
+   "aliases": [
+    "Ta-dah"
+   ]
+  },
+  {
+   "answer": "Ba dum tss",
+   "tier": 3,
+   "aliases": [
+    "Ba dum tsss",
+    "Rimshot"
+   ]
+  },
+  {
+   "answer": "Dun dun dun",
+   "tier": 3,
+   "aliases": [
+    "Dun dun"
+   ]
+  },
+  {
+   "answer": "Bada bing",
+   "tier": 3,
+   "aliases": [
+    "Bada bing bada boom"
+   ]
+  },
+  {
+   "answer": "Wah wah",
+   "tier": 3,
+   "aliases": [
+    "Wah wah wah",
+    "Sad trombone"
+   ]
+  },
+  {
+   "answer": "Mwahaha",
+   "tier": 3,
+   "aliases": [
+    "Muahaha",
+    "Bwahaha"
+   ]
+  },
+  {
+   "answer": "Nyah nyah",
+   "tier": 3
+  },
+  {
+   "answer": "Cocorico",
+   "tier": 4
+  },
+  {
+   "answer": "Kikeriki",
+   "tier": 4
+  },
+  {
+   "answer": "Quiquiriquí",
+   "tier": 4
+  },
+  {
+   "answer": "Wan wan",
+   "tier": 4
+  },
+  {
+   "answer": "Nyan",
+   "tier": 4
+  },
+  {
+   "answer": "Guau guau",
+   "tier": 4
+  },
+  {
+   "answer": "Ouaf ouaf",
+   "tier": 4
+  },
+  {
+   "answer": "Wau wau",
+   "tier": 4
+  },
+  {
+   "answer": "Kero kero",
+   "tier": 4
+  },
+  {
+   "answer": "Gero gero",
+   "tier": 4
+  },
+  {
+   "answer": "Doki doki",
+   "tier": 4
+  },
+  {
+   "answer": "Snikt",
+   "tier": 4
+  },
+  {
+   "answer": "Zowie",
+   "tier": 4
+  },
+  {
+   "answer": "D'oh",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An exclamation more than a sound word, but the deep hears Homer every time."
+    }
+   ]
+  },
+  {
+   "answer": "Kookaburra",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Chickadee",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Whip-poor-will",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bobwhite",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Chiffchaff",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Peewee",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Peewit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Morepork",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Curlew",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kittiwake",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Killdeer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hoopoe",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Towhee",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Pewee",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Gecko",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tokay",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Dik-dik",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for its own call. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tuk-tuk",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for the noise it makes, or so the word-sleuths say. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Zipper",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for the noise it makes, or so the word-sleuths say. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Didgeridoo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Named for the noise it makes, or so the word-sleuths say. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Pikachu",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Pika is a sparkle and chu a squeak, in Japanese. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Boo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More a scare than a sound word, but it is one either way. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kiwi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A bird named after its own call. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Kea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A bird named after its own call. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Frou-frou",
+   "tier": 4
+  },
+  {
+   "answer": "Hullabaloo",
+   "tier": 4
+  },
+  {
+   "answer": "Hooray",
+   "tier": 4,
+   "aliases": [
+    "Hurray",
+    "Hurrah"
+   ]
+  },
+  {
+   "answer": "Om nom nom",
+   "tier": 4,
+   "aliases": [
+    "Nom nom nom"
+   ]
   }
  ],
  "traps": [
