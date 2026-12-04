@@ -1,0 +1,99 @@
+id: healthy-foods
+text: Name a healthy food.
+category: food
+flavor: Eat your greens, the old sailors said, or the deep will take your teeth. They were partly right.
+rules: Any food usually thought of as healthy or good for you, such as fruit, vegetables, nuts, grains, beans and lean protein.
+---
+1 Apple | Apples | Appel | Aple | Green apple | Red apple
+1 Banana | Bananas | Bananna | Banana's | Banan
+1 Broccoli | Brocoli | Brocolli | Broccolli | Brockoli | Brokkoli
+1 Carrot | Carrots | Carot | Carrott | Carrotts
+1 Salad | Salads | Salid | Green salad | Garden salad | Sallad
+1 Spinach | Spinich | Spinnach | Baby spinach
+1 Orange | Oranges | Orang
+1 Fruit | Fruits | Fresh fruit | Fruit salad | Froot
+1 Vegetables | Veggies | Vegies | Vegetable | Veg | Vegtables | Vegetebles | Greens
+1+ Fish / Grilled fish / Steamed fish | Salmon / Samon | Tuna | Sardines | Barramundi | Mackerel
+2 Avocado | Avo | Avocados | Avacado | Avocardo
+2 Kale | Kale chips | Cale
+2+ Blueberries / Blueberry / Blue berries / Blueberrys | Berries | Strawberries / Strawberry | Raspberries / Raspberry
+2 Oats | Porridge | Oatmeal | Rolled oats | Overnight oats | Oates
+2+ Nuts / Mixed nuts | Almonds / Almands | Walnuts | Cashews | Brazil nuts | Pistachios | Macadamias | Peanuts
+2 Eggs | Egg | Boiled egg | Boiled eggs
+2 Yoghurt | Yogurt | Greek yoghurt | Greek yogurt | Yougurt | Yoghert
+2 Milk | Skim milk | Low-fat milk
+2 Brown rice | Wholegrain rice | Wild rice
+2+ Wholemeal bread / Wholegrain bread / Brown bread / Multigrain bread | Rye bread | Sourdough
+2 Lentils | Lentil | Dal | Dhal
+2+ Beans / Beens / Legumes | Chickpeas | Kidney beans | Black beans | Baked beans
+2 Chicken | Chicken breast | Grilled chicken | Chiken
+2 Tomato | Tomatoes | Tomatos | Cherry tomatoes
+2 Cucumber | Cucumbers | Cucumba
+2 Sweet potato | Sweet potatoes | Kumara
+2 Quinoa | Keenwa | Kinwa | Quinoa salad
+2 Pear | Pears
+2 Grapes | Grape
+2+ Watermelon / Water melon / Melon | Rockmelon / Cantaloupe | Honeydew
+2 Kiwifruit | Kiwi | Kiwi fruit
+2 Mango | Mangoes | Mangos
+2 Pineapple | Pineapples | Pinapple
+2+ Peas / Green peas | Snow peas | Sugar snap peas
+2 Green beans | String beans
+2 Cauliflower | Caulifower | Cauli
+2 Zucchini | Courgette | Zuchini
+2 Capsicum | Bell pepper | Peppers | Red capsicum
+2+ Lettuce / Cos lettuce / Iceberg lettuce | Rocket / Arugula
+2 Celery | Celery sticks
+2 Pumpkin | Butternut pumpkin | Squash
+2+ Cabbage / Red cabbage | Coleslaw
+2 Brussels sprouts | Brussel sprouts | Sprouts
+2 Asparagus | Asparagas
+2 Beetroot | Beets | Beatroot
+2 Mushrooms | Mushroom
+2+ Onion / Onions | Garlic
+2+ Tofu | Tempeh | Edamame / Soy beans / Soybeans
+2+ Seeds | Chia seeds / Chia | Flaxseed / Linseed | Pumpkin seeds / Pepitas | Sunflower seeds
+2+ Cottage cheese | Ricotta | Cheese
+2+ Muesli | Granola | Bran | Weet-Bix / Weetbix / Weetabix / Wheat biscuits | Cereal / Wholegrain cereal
+2~ Water | Wotter :: Water is a drink rather than a food, but it is the healthiest thing going, so in it goes.
+2+ Lean meat / Lean beef | Steak | Kangaroo / Kangaroo meat | Turkey
+2+ Seafood | Prawns / Prawn | Oysters | Mussels
+2+ Corn / Corn on the cob / Sweetcorn | Popcorn
+2+ Peach / Peaches | Nectarine / Nectarines | Plum / Plums | Apricot / Apricots | Cherries / Cherry
+2+ Lemon / Lemons | Lime / Limes | Grapefruit | Mandarin / Mandarins
+2+ Dates | Figs / Fig | Prunes | Dried fruit | Sultanas | Raisins
+2 Hummus | Houmous | Hommus
+2+ Olive oil | Olives
+2+ Sushi | Sashimi | Poke bowl / Poke
+3+ Bok choy / Pak choi | Choy sum | Chinese broccoli / Gai lan
+3 Silverbeet | Swiss chard | Chard
+3+ Leek / Leeks | Fennel
+3+ Radish / Radishes | Turnip | Parsnip | Swede
+3 Eggplant | Aubergine
+3 Artichoke | Artichokes
+3 Pomegranate | Pomegranates
+3 Papaya | Pawpaw
+3 Passionfruit | Passion fruit
+3+ Dragon fruit / Dragonfruit | Lychee / Lychees
+3+ Goji berries | Acai / Açaí / Acai bowl
+3+ Seaweed / Nori / Kelp | Spirulina
+3+ Barley | Buckwheat | Millet | Bulgur | Freekeh | Spelt | Farro | Amaranth
+3+ Wholemeal pasta / Wholegrain pasta | Soba noodles / Soba
+3+ Kefir | Kombucha | Sauerkraut | Kimchi | Miso
+3+ Alfalfa | Bean sprouts | Microgreens | Watercress
+3+ Herbs | Parsley | Basil | Coriander
+3+ Ginger | Turmeric
+3+ Rice cakes | Rice crackers | Vita-Weat / Ryvita | Corn thins
+3+ Peanut butter / Natural peanut butter | Almond butter / Nut butter | Tahini
+3~ Dark chocolate | Cacao :: Still chocolate, but the dark stuff has a healthy name, so we will let it slide.
+3+ Vegetable soup / Soup | Minestrone
+3 Stir-fry | Stir fry | Vegetable stir-fry
+3+ Egg whites | Omelette / Omelet
+3+ Carrot sticks / Baby carrots / Veggie sticks | Crudites / Crudités
+3 Fruit platter | Fruit cup
+3 Trail mix | Scroggin
+3 Okra | Ladies fingers | Lady's fingers
+3+ Jicama | Kohlrabi | Celeriac
+6 Natto :: Sticky fermented soybeans from Japan, famous for their strong smell and stringy threads; they are packed with protein and vitamin K2.
+6 Moringa :: Leaves of the drumstick tree from South Asia, cooked like spinach or dried into powder, and rich in vitamins, iron and calcium.
+x Chips | Lollies | Lolly | Chocolate | Cake | Doughnut | Donut | Pizza | Soft drink | Coke | Ice cream | Hot chips | Fries :: Yum, but that is a treat, not a healthy food!

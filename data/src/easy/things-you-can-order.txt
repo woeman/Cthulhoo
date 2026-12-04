@@ -1,0 +1,71 @@
+id: things-you-can-order
+text: Name something you can order.
+category: food
+flavor: The kitchen in the drowned diner is still open. Order anything; just don't ask what's in the soup.
+rules: Anything you commonly order from a shop, cafe, restaurant, app or service, or that goes with the verb "order".
+---
+1 Pizza | Pizzas | Peetza | Piza | Pizza delivery
+1 Food | Takeaway | Take-away | Take out | Takeout | Delivery | Dinner | Lunch | Meal | Meals
+1 Coffee | Coffees | Latte | Flat white | Cappuccino | Cappucino | Long black | Iced coffee | Coffie
+1 Burger | Burgers | Hamburger | Cheeseburger | Hamburgers | Burgor
+1 Drink | Drinks | Soft drink | Milkshake | Smoothie | Juice | Tea | Hot chocolate | Thickshake
+1 Taxi | Cab | Uber | Rideshare | Ride share | Lift | Taxy
+1 Fish and chips | Chips | Hot chips | Fries | Fish & chips | Fish n chips
+1 Clothes | Clothing | Shoes | Dress | Shirt | T-shirt | Jeans | Hoodie | Clothes online
+1 A book | Book | Books | Library book | Textbook | Bok
+1 Groceries | Shopping | Grocery delivery | Food shopping | Supermarket order | Online shopping | Grocerys
+2 Chinese | Chinese food | Dumplings | Fried rice | Noodles | Sweet and sour pork | Dim sum
+2 Indian | Indian food | Curry | Butter chicken | Naan | Naan bread
+2 Thai | Thai food | Pad thai | Green curry | Tom yum
+2 Sushi | Sushi rolls | Ramen | Japanese | Japanese food | Teriyaki
+2 Kebab | Kebabs | Souvlaki | Gyros | Yeros | HSP | Halal snack pack
+2 Fried chicken | KFC | Chicken nuggets | Nuggets | Chicken | Chicken wings | Wings
+2 Ice cream | Gelato | Sundae | Cone | Soft serve | Frozen yoghurt | Froyo
+2 Cake | Birthday cake | Cupcakes | Wedding cake | Pastries | Croissant | Pie | Pies | Sausage roll
+2 Salad | Salads | Soup | Sandwich | Sandwiches | Wrap | Wraps | Toastie | Toasted sandwich
+2 Breakfast | Brunch | Eggs | Bacon and eggs | Pancakes | Waffles | Avo toast | Smashed avo | Eggs Benedict
+2 Dessert | Desserts | Pudding | Sticky date pudding | Pavlova | Brownie | Cheesecake
+2 Steak | Steaks | Parma | Parmy | Chicken parma | Schnitzel | Chicken schnitzel | Roast
+2 Lunch order | Canteen order | School lunch order | Lunch orders
+2 A parcel | Parcel | Package | Online order | Courier
+2 Furniture | Couch | Sofa | Bed | Table | Desk | Chair | Mattress | Wardrobe
+2 Phone | Mobile phone | New phone | Phone case | Charger | Headphones | Laptop | Computer | Tablet
+2 Flowers | Bouquet | Roses | Flower delivery | Plants | Pot plants
+2 Gift | Gifts | Present | Presents | Birthday present | Christmas presents | Gift card | Voucher
+2 Tickets | Ticket | Concert tickets | Movie tickets | Train tickets | Plane tickets | Event tickets
+2 Room service | Hotel room service | Breakfast in bed | Mini bar
+2 Medicine | Medication | Prescription | Repeat prescription | Vitamins | Contact lenses | Glasses
+2 Parts | Spare parts | Car parts | Replacement part | Parts for a bike
+2 Stock | Supplies | Inventory | Office supplies | Stationery | Paper | Printer ink | Ink
+2 Mocktail | Mocktails | Lemonade | Lemon lime and bitters | LLB | Spider | Coke
+2 Pasta | Spaghetti | Spaghetti bolognese | Lasagne | Lasagna | Carbonara | Gnocchi | Risotto
+2 Tacos | Taco | Burrito | Burritos | Nachos | Quesadilla | Mexican | Mexican food
+2 Doughnuts | Donuts | Doughnut | Donut | Bagels | Muffins | Muffin | Scones
+2 Lollies | Chocolate | Chocolates | Sweets | Candy | Lolly bag
+2 Bread | Rolls | Bread rolls | Sourdough | Baguette
+2 Pet food | Dog food | Cat food | Fish food | Bird seed | Kitty litter | Cat litter
+2 Toys | Toy | Lego | Games | Video games | Board games | Puzzles
+2 Makeup | Make-up | Perfume | Skincare | Shampoo | Toiletries
+2 Paint | Tools | Timber | Hardware | Bricks | Tiles | Concrete | Sand | Mulch | Soil
+2 Fruit and veg | Fruit box | Veggie box | Vegie box | Meal kit | Meal kits | HelloFresh
+2 Catering | Platters | Party food | Finger food | Sausage rolls | Party pies
+2 Seafood | Prawns | Oysters | Calamari | Salt and pepper squid | Crab | Lobster
+2 Sides | Garlic bread | Wedges | Onion rings | Coleslaw | Potato salad | Mashed potato | Gravy
+2 Water | Bottled water | Sparkling water | Mineral water | Tap water | Ice
+2 Specials | The special | Chef's special | Daily special | Set menu | Combo | Meal deal | Value meal | Kids meal | Happy Meal
+2 Seconds | More | Another round | Refill | Top up | The same again
+3 Printing | Business cards | Photos | Photo prints | Prints | Posters | Banners | Signs
+3 A uniform | School uniform | Work uniform | Hi-vis | Team jerseys | Jerseys | Kits
+3 Pizza toppings | Extra cheese | Extra toppings | Add bacon | Dipping sauce | Sauce
+3 A replacement card | New card | Bank card | Cheque book | Credit card
+3 Wood | Firewood | Gas bottle | LPG | Heating oil
+3 Glasses prescription | Hearing aids | Wheelchair | Walking frame
+3 Seeds | Seedlings | Bulbs | Fertiliser | Fertilizer | Compost
+3 Pizza oven | Barbecue | BBQ | Outdoor furniture | Trampoline | Pool
+3 Removalists | Skip bin | Skip | Portaloo | Portable toilet
+3 Tests | Blood test | Scan | X-ray | Ultrasound
+3 Silence | Quiet
+3 A retreat | Attack | Ceasefire | Evacuation | Lockdown
+3 Things alphabetically | Alphabetical order | Numbers | Cards | Books on a shelf
+6 Omakase :: Japanese for "I will leave it to you": at a sushi bar, ordering omakase means the chef chooses every course for you.
+x Menu | Waiter | Waitress | Restaurant | Cafe :: That's where or how you order, not what you order.

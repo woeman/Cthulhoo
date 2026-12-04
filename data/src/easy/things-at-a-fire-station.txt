@@ -1,0 +1,71 @@
+id: things-at-a-fire-station
+text: Name something you might see at a fire station.
+category: misc
+flavor: The alarm bell rings in the drowned fire station. Oddly, there is plenty of water down here.
+rules: Anything commonly found at a fire station: vehicles, gear, people, rooms and equipment.
+---
+1 Fire truck | Fire engine | Firetruck | Fire trucks | Fire engines | Fire-truck | Fire engin | Fire truk
+1 Firefighters | Firefighter | Firemen | Fireman | Firies | Firie | Fire fighters | Firewoman | Fire crew | Firefigher
+1 Hoses | Hose | Fire hose | Fire hoses | Hose reel | Hoze
+1 Ladder | Ladders | Extension ladder | Aerial ladder | Ladder truck | Ladar
+1 Helmet | Helmets | Fire helmet | Hard hat | Helmit
+1 Fire pole | Pole | Firemans pole | Fireman's pole | Sliding pole | Brass pole
+1 Siren | Sirens | Alarm | Fire alarm | Alarm bell | Siran
+1 Uniform | Uniforms | Fire suit | Turnout gear | Bunker gear | Protective gear | Fire coat | Jacket | Yellow jacket | Uniforme
+1 Boots | Fire boots | Gumboots | Work boots | Steel-capped boots
+1 Axe | Axes | Fire axe | Ax | Halligan bar | Crowbar
+2 Fire extinguisher | Fire extinguishers | Extinguisher | Extinguishers | Fire extinguisor
+2 Water | Water tank | Water tanks | Tanker | Fire tanker | Water truck
+2 Breathing apparatus | Oxygen tank | Air tank | Air tanks | Oxygen mask | Gas mask | BA | Mask | Masks
+2 Gloves | Fire gloves | Heat-proof gloves
+2 Dalmatian | Dog | Fire dog | Station dog | Dalmation | Dalmatian dog
+2 Garage | Big doors | Roller doors | Engine bay | Truck bay | Apparatus bay | Station doors | Engine room
+2 Kitchen | Station kitchen | Dinner | Meals | Cooking | Barbecue | Mess room | Dining room
+2 Beds | Bunks | Bunk beds | Bunk room | Dormitory | Sleeping quarters | Beds for night shift
+2 Lights | Flashing lights | Red lights | Emergency lights | Beacons
+2 Chief | Fire chief | Captain | Station officer | Commander | Boss | Officer
+2 Hydrant | Fire hydrant | Fire plug | Standpipe | Hydrent
+2 Gym | Exercise equipment | Weights | Treadmill | Training room
+2 Radio | Radios | Two-way radio | Walkie-talkie | Walkie talkie | Pager | Pagers | Phone
+2 Map | Maps | Map board | Street map | Computer | Computers | Dispatch screen
+2 Sign | Fire danger sign | Fire danger rating sign | Fire danger rating | Station sign | Fire station sign
+2 Red paint | Red | Red doors | Red trucks | Red and white
+2 Rescue tools | Jaws of life | Jaws of Life | Hydraulic cutters | Spreaders | Cutters | Rescue equipment
+2 First aid kit | First aid | Defibrillator | Defib | Stretcher | Oxygen | Medical kit | Bandages
+2 Rope | Ropes | Harness | Harnesses | Rope rescue gear | Carabiners
+2 Fire blanket | Fire blankets | Blankets
+2 Foam | Fire foam | Foam tanks | Foam truck | Fire retardant
+2 Training tower | Drill tower | Tower
+2 Visitors | School group | Kids | Children | Open day | Tours | Station tour
+2 Torch | Torches | Flashlight | Headlamp | Spotlight | Floodlight
+2 Lockers | Locker room | Change room | Showers | Shower | Toilets
+2 Pumps | Pump | Fire pump | Portable pump | Water pump
+2 Hand tools | Shovel | Rake | Rakehoe | McLeod tool | Fire rake | Beater | Fire beater
+2 Chainsaw | Chainsaws | Saw | Power saw | Circular saw
+2 Thermal camera | Thermal imaging camera | Heat camera | Infrared camera
+2 Car | Cars | Command car | Chief's car | Ute | Rescue van | Rescue truck | Hazmat truck
+2 Flag | Flags | Flagpole | Station flag
+2 Training | Drills | Fire drill | Practice | Training ground | Burn building
+2 Smoke alarm | Smoke alarms | Smoke detector | Smoke detectors | Smoke alarm batteries
+2 Couch | Lounge | TV | Television | Common room | Rec room
+2 Trophies | Medals | Awards | Photos | Old photos | Memorial | Honour board
+2 Volunteers | Volunteer | Rural Fire Service | RFS | CFA | SES | Brigade | Volunteer brigade
+2 Hats | Cap | Caps | Station cap | Badge | Badges
+2 Bell | Brass bell | Old bell | Fire bell
+2 Fire hose nozzle | Nozzle | Nozzles | Branch | Hose branch
+2 Helicopter | Water bomber | Helitack | Planes
+3 Hazmat suit | Hazmat suits | Chemical suit | Splash suit | Spill kit
+3 Turntable ladder | Aerial platform | Bronto | Cherry picker | Snorkel
+3 Wheel chocks | Chocks | Tow rope | Winch
+3 Station log | Logbook | Roster | Whiteboard | Turnout board
+3 Pump operator | Driver | Engine driver | Crew leader | Probationary firefighter | Recruit
+3 Hose layer | Hose trailer | Hose cart | Reel cart
+3 Fire danger rating board | Fire danger meter | Fire danger dial | Catastrophic sign
+3 Old fire engine | Vintage fire engine | Antique fire engine | Horse-drawn fire engine | Old hand pump
+3 Coffee machine | Kettle | Coffee | Tea | Fridge | Microwave
+3 Washing machine | Gear dryer | Drying room | Laundry
+3 Ventilation fan | Smoke fan | PPV fan | Blower
+3 Life jackets | Rescue boat | Boat | Inflatable boat | Water rescue gear
+3 Ear muffs | Goggles | Safety glasses | Visor | Face shield | Flash hood | Balaclava
+6 Hose tower | Hose drying tower | Drying tower :: Canvas hoses once had to be hung in a tall tower to dry so they would not rot, which is why old fire stations have one.
+x Police car | Handcuffs | Ambulance driver | Prison | Jail :: That belongs to the police or ambulance, not the fire station.

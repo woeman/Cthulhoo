@@ -1,0 +1,297 @@
+# Name a book or play with a character's name in its title.
+
+Question id: `books-named-after-characters` · category: culture · source: `data/daily-more.json`
+
+Rules: Any book or play whose title includes the name of one of its characters, from picture books to classics.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (268 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (21)
+
+- Harry Potter and the Philosopher's Stone — Harry Potter | Harry Potter and the Sorcerer's Stone | Harry Potter and the Chamber of Secrets | Harry Potter and the Prisoner of Azkaban | Harry Potter and the Goblet of Fire | Harry Potter and the Order of the Phoenix | Harry Potter and the Half-Blood Prince | Harry Potter and the Deathly Hallows | Harry Potter books
+- Matilda — Matlida
+- Charlie and the Chocolate Factory — Charlie and the Great Glass Elevator | Charlie and the Chocolate Factroy
+- Peter Pan — Peter and Wendy | Peter Pan and Wendy
+- Winnie-the-Pooh — The House at Pooh Corner | Winnie the Poo
+- Oliver Twist — Oliver Twisst
+- Jane Eyre — Jane Air
+- Romeo and Juliet
+- Hamlet
+- Macbeth
+- Heidi
+- Pinocchio — The Adventures of Pinocchio | Pinnochio | Pinochio
+- Anne of Green Gables — Ann of Green Gables
+- Frankenstein — Frankenstien
+- Dracula
+- Robinson Crusoe
+- Alice's Adventures in Wonderland — Alice in Wonderland | Alice Through the Looking-Glass | Through the Looking-Glass
+- The Adventures of Tom Sawyer — Tom Sawyer
+- James and the Giant Peach
+- Charlotte's Web
+- Percy Jackson and the Lightning Thief — Percy Jackson | The Lightning Thief | Percy Jackson and the Olympians
+
+### Tier 2: common (161)
+
+- Adventures of Huckleberry Finn — Huckleberry Finn | Huck Finn
+- Emma
+- Rebecca
+- David Copperfield
+- Moby-Dick
+- Danny, the Champion of the World
+- George's Marvellous Medicine — George's Marvelous Medicine
+- Fantastic Mr Fox
+- The BFG
+- The Twits
+- Mary Poppins
+- Pippi Longstocking — Pippi Longstockings
+- Stuart Little
+- A Bear Called Paddington — Paddington | Paddington Bear
+- The Tale of Peter Rabbit — Peter Rabbit
+- The Tale of Jemima Puddle-Duck — Jemima Puddle-Duck | The Tale of Squirrel Nutkin | The Tale of Mrs. Tiggy-Winkle | The Tale of Benjamin Bunny | The Tale of Tom Kitten | The Tale of Mr. Jeremy Fisher
+- Black Beauty
+- Lassie Come-Home — Lassie
+- Old Yeller
+- Bambi
+- Elmer — Elmer the Elephant
+- Where's Spot — Spot | Where's Spot? book
+- Where's Wally — Where's Waldo
+- Hairy Maclary from Donaldson's Dairy — Hairy Maclary
+- The Gruffalo — The Gruffalo's Child
+- Zog
+- Stick Man
+- Tiddler
+- Madeline
+- Eloise
+- Curious George
+- Clifford the Big Red Dog — Clifford
+- Olivia
+- Corduroy
+- Harold and the Purple Crayon
+- Pete the Cat — Pete the Cat: I Love My White Shoes
+- Fancy Nancy
+- Horton Hears a Who! — Horton Hatches the Egg
+- How the Grinch Stole Christmas! — The Grinch
+- The Lorax
+- Yertle the Turtle
+- Shrek!
+- Thomas the Tank Engine — The Railway Series
+- Mog the Forgetful Cat — Meg and Mog | Mog
+- Kipper
+- Maisy — Maisy books
+- Charlie and Lola — I Will Not Ever Never Eat a Tomato
+- Hugless Douglas
+- Lyle, Lyle, Crocodile
+- Franklin in the Dark — Franklin
+- Amelia Bedelia
+- Junie B. Jones
+- Nancy Drew
+- The Hardy Boys
+- Encyclopedia Brown
+- Ramona the Pest — Ramona Quimby, Age 8 | Ramona
+- Henry Huggins
+- Ivy + Bean — Ivy and Bean
+- Judy Moody
+- Geronimo Stilton
+- Horrid Henry
+- The Story of Tracy Beaker — Tracy Beaker
+- Flat Stanley
+- Captain Underpants — The Adventures of Captain Underpants
+- Dog Man
+- Big Nate
+- Mr. Tickle — Mr. Happy | Mr. Greedy | Mr. Bump | Mr. Men books | Little Miss Sunshine
+- Mr Gum — You're a Bad Man, Mr Gum!
+- Grug
+- Blinky Bill
+- Edward the Emu
+- Pig the Pug
+- Thelma the Unicorn
+- Koala Lou
+- Wilfrid Gordon McDonald Partridge
+- Mr Archimedes' Bath
+- Tashi
+- Billie B. Brown
+- Zac Power
+- Specky Magee
+- Lockie Leonard, Human Torpedo — Lockie Leonard
+- Penny Pollard's Diary
+- Hating Alison Ashley
+- Looking for Alibrandi
+- Playing Beatie Bow
+- Ginger Meggs
+- Jasper Jones
+- Artemis Fowl
+- Eragon
+- Coraline
+- Ella Enchanted
+- Esperanza Rising
+- Bud, Not Buddy
+- Maniac Magee
+- Ender's Game
+- The Invention of Hugo Cabret — Hugo Cabret
+- Othello
+- King Lear
+- Julius Caesar
+- Antony and Cleopatra
+- Richard III — Richard the Third
+- Henry V — Henry the Fifth | Henry IV
+- Oedipus Rex — Oedipus the King | Oedipus
+- Antigone
+- Medea
+- Don Quixote — Don Quijote
+- Madame Bovary
+- Anna Karenina
+- Doctor Zhivago — Dr Zhivago
+- The Great Gatsby
+- Ulysses
+- Tess of the d'Urbervilles — Tess
+- Jude the Obscure
+- Silas Marner
+- Nicholas Nickleby
+- Little Dorrit
+- The Pickwick Papers
+- Barnaby Rudge
+- Martin Chuzzlewit
+- Dombey and Son
+- Ivanhoe
+- Rob Roy
+- Moll Flanders
+- Gulliver's Travels
+- Tom Jones
+- Candide
+- Faust
+- Strange Case of Dr Jekyll and Mr Hyde — Dr Jekyll and Mr Hyde | Jekyll and Hyde
+- The Picture of Dorian Gray — Dorian Gray
+- The Adventures of Sherlock Holmes — Sherlock Holmes
+- Tarzan of the Apes — Tarzan
+- Kim
+- Rikki-Tikki-Tavi
+- Lord Jim
+- Forrest Gump
+- Carrie
+- Christine
+- Eleanor Oliphant Is Completely Fine — Eleanor Oliphant
+- A Man Called Ove
+- The Seven Husbands of Evelyn Hugo — Evelyn Hugo
+- Daisy Jones & The Six
+- The Adventures of Tintin — Tintin
+- Asterix the Gaul — Asterix
+- The Story of Babar — Babar
+- Finn Family Moomintroll — Moomin | Moomins
+- Emil and the Detectives
+- Noddy
+- Milly-Molly-Mandy
+- Just William
+- Biggles
+- The Story of Doctor Dolittle — Doctor Dolittle | Dr Dolittle
+- Pollyanna
+- Rebecca of Sunnybrook Farm
+- Little Lord Fauntleroy
+- Jo's Boys
+- Emily of New Moon
+- The Story of Ferdinand — Ferdinand
+- Frog and Toad Are Friends — Frog and Toad
+- Strega Nona
+- Shiloh
+- Tarka the Otter
+
+### Tier 3: known to fans (85)
+
+- Agnes Grey
+- Shirley
+- Adam Bede
+- Daniel Deronda
+- Lady Susan
+- Pamela
+- Clarissa
+- Evelina
+- Tristram Shandy — The Life and Opinions of Tristram Shandy
+- Eugene Onegin
+- Oblomov
+- Zorba the Greek
+- Siddhartha
+- Demian
+- Daisy Miller
+- Sister Carrie
+- Babbitt
+- Elmer Gantry
+- Arrowsmith
+- Herzog
+- Lucky Jim
+- Rabbit, Run
+- Nostromo
+- Coriolanus
+- Titus Andronicus
+- Timon of Athens
+- Pericles
+- Cymbeline
+- Troilus and Cressida
+- Electra
+- Peer Gynt
+- Hedda Gabler
+- Cyrano de Bergerac — Cyrano
+- Tartuffe
+- Uncle Vanya
+- Pygmalion
+- Saint Joan
+- Educating Rita
+- Shirley Valentine
+- Amadeus
+- Dolores Claiborne
+- Gerald's Game
+- Rosemary's Baby
+- Olive Kitteridge
+- Shuggie Bain
+- Artemis
+- Thea Stilton
+- Amos & Boris
+- Bartholomew and the Oobleck
+- Gertrude McFuzz
+- Thidwick the Big-Hearted Moose
+- Arthur's Nose — Arthur
+- Elephant and Piggie
+- Tabby McTat
+- Jennings
+- Billy Bunter — Billy Bunter of Greyfriars School
+- Nils Holgersson — The Wonderful Adventures of Nils
+- Momo
+- Le Petit Nicolas — Little Nicholas
+- Conan the Barbarian — Conan
+- Rosie Project
+- Stig of the Dump
+- Mrs Frisby and the Rats of NIMH
+- Mrs. Piggle-Wiggle
+- Ozma of Oz
+- Mister Magnolia
+- Doctor Faustus — Dr Faustus
+- Beowulf
+- Gilgamesh — The Epic of Gilgamesh
+- Sir Gawain and the Green Knight — Gawain
+- Orlando
+- Mrs Dalloway
+- Zuleika Dobson
+- Goodbye, Mr. Chips
+- Mary Barton
+- Martin Eden
+- Lorna Doone
+- Tom Brown's School Days
+- Hans Brinker — Hans Brinker, or the Silver Skates
+- The Little Prince
+- The Hobbit
+- The Cat in the Hat
+- The Hungry Caterpillar — The Very Hungry Caterpillar
+- The Little Mermaid
+- The Ugly Duckling
+
+### Tier 6: rare jackpots (1)
+
+- Struwwelpeter — Shockheaded Peter | Slovenly Peter
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Holes | Wonder | Little Women | The Hunger Games | Twilight | Lord of the Flies | Wuthering Heights | Pride and Prejudice — "No character's name in that title."

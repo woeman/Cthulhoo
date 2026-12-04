@@ -1,0 +1,62 @@
+id: words-for-a-town
+text: Name a word for a town, city or place where people live together.
+category: language
+flavor: The drowned settlement has had many names. The deep calls them all home now.
+rules: Any noun for a populated place of any size, from a tiny settlement to a giant city, in everyday English.
+---
+1 City | Cities | Citty
+1 Town | Towns | Township
+1 Village | Villages | Vilage | Villige
+1 Suburb | Suburbs | Burbs | The burbs | Suberb | Suburbia
+1 Metropolis | Metropolitan area | Metro area | Metro | Metropolis city | Metropolus
+1 Hamlet | Hamlets | Hamlit
+1 Capital | Capital city | Capitals | Capitol
+1 Community | Communities | Comunity
+1 Settlement | Settlements | Setlement
+2 Megacity | Mega city | Megalopolis | Mega-city
+2 Borough | Boro | Burgh | Borrough
+2 Municipality | Municipal | Shire | Council area | Local government area | LGA | District
+2 County | Counties | Parish | Ward | Region | Province
+2 Neighbourhood | Neighborhood | Hood | Neighbourhoods | 'Hood
+2 Outpost | Frontier town | Trading post
+2 Hub | Centre | Center | Regional centre | Urban centre | Urban center
+2 Downtown | CBD | Central business district | City centre | City center | Inner city | Uptown | Midtown
+2 Conurbation | Urban area | Urban sprawl | Sprawl | Built-up area
+2 Market town | Country town | Rural town | Regional town | Bush town | Outback town
+2 Ghost town | Ghosttown | Abandoned town
+2 Boomtown | Boom town | Mining town | Gold rush town
+2 Port | Port town | Harbour town | Seaport | Fishing village | Coastal town | Seaside town | Beach town
+2 Cow town | Hick town | One-horse town | Podunk | Sticks | Backwater | Woop Woop | Whoop Whoop | Back of Bourke
+2 Big smoke | The big smoke | Big city
+2 Commune | Collective | Kibbutz | Co-op village
+2 Enclave | Quarter | Precinct | Zone | Sector
+2 Estate | Housing estate | Subdivision | Development | Gated community | Housing development
+2 Hometown | Home town | Birthplace
+2 Locality | Locale | Place | Spot | Area
+2 Satellite town | Satellite city | Commuter town | Dormitory town | Bedroom community | Commuter belt
+2 Resort town | Holiday town | Tourist town | Ski village | Ski town
+2 Company town | Mill town | Railway town | Factory town
+2 Twin town | Sister city | Twin city | Sister cities
+2 Garrison town | Fort | Fortress | Citadel | Castle town
+2 Camp | Encampment | Shanty town | Shantytown | Tent city | Slum | Favela
+2 City-state | City state | Polis
+2 Nation's capital | Seat of government | Administrative centre
+2 Cathedral city | University town | College town | Uni town
+2 Cosmopolis | Global city | World city | Alpha city
+3 Burg | Burb | Ville | -ville
+3 Thorp | Thorpe
+3+ Pueblo | Kampong / Kampung | Barrio
+3 Bastide | Walled town | Walled city | Fortified town
+3 Exurb | Exurbia | Periurban | Peri-urban | Fringe | Outskirts | Edge city
+3 Inner suburb | Outer suburb | Middle ring | Satellite suburb
+3 Colony | Colonial settlement | Penal settlement | Mission | Mission station
+3 Cantonment | Garrison | Barracks
+3 Nucleated village | Linear village | Ribbon development
+3 Rural community | Farming community | Farm town | Agricultural town
+3 Urban village | Lifestyle village | Retirement village | Over-55s village
+3 Smart city | Planned city | New town | Garden city | Model village
+3 Metroplex | Metropolitan region
+3 Bush camp | Mining camp | Work camp | Donga camp | Fly-in fly-out camp | FIFO camp
+3 Megaregion | Megapolis
+6 Ecumenopolis :: A planet-wide city, a word coined by Greek planner Constantinos Doxiadis in 1967.
+x House | Home | Building | Street | Road | Country | Nation | Planet :: That's smaller or bigger than a town. Name a word for a place people live together.

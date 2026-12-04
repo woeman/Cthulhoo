@@ -1,0 +1,82 @@
+id: things-with-a-roof
+text: Name something that has a roof.
+category: misc
+flavor: The old house slid into the sea in a storm. Its roof is still on, and something lives in the attic.
+rules: Any building, vehicle or shelter with a roof or top covering, plus things like a mouth that has a roof.
+---
+1 House | Houses | Home | Homes | Hous
+1 Car | Cars | Car roof | Sunroof | Convertible
+1 Bus | Buses | School bus | Busses
+1 School | Schools | Classroom | Classrooms
+1 Shed | Sheds | Garden shed | Tool shed
+1 Garage | Garages | Carport | Car port
+1 Tent | Tents | Camping tent
+1 Church | Churches | Cathedral | Chapel | Temple | Mosque | Synagogue
+1 Barn | Barns | Farm shed | Stable | Stables | Hay shed
+1 Train | Trains | Train carriage | Tram | Trams
+1 Shop | Shops | Shopping centre | Mall | Supermarket | Store
+1 Cubby house | Cubby | Treehouse | Tree house | Playhouse | Cubbyhouse
+2 Apartment | Apartments | Flat | Flats | Unit | Units | Block of flats
+2 Skyscraper | Skyscrapers | Office building | Office block | Tower
+2 Hospital | Hospitals | Doctor's surgery | Clinic
+2 Library | Libraries | Museum | Museums | Art gallery
+2 Castle | Castles | Palace | Palaces
+2 Stadium | Stadiums | Arena | Indoor stadium | Gym | Gymnasium | Sports hall
+2 Airport | Airports | Terminal | Hangar | Hangars
+2 Train station | Railway station | Station | Bus station
+2 Bus stop | Bus shelter | Tram stop
+2 Petrol station | Servo | Gas station
+2 Hotel | Hotels | Motel | Motels | Resort
+2 Cinema | Cinemas | Movie theatre | Theatre | Theater
+2 Restaurant | Restaurants | Café | Cafe | Pub
+2 Factory | Factories | Warehouse | Warehouses
+2 Kennel | Dog kennel | Kennels | Doghouse | Dog house
+2 Chicken coop | Chook pen | Chook shed | Hen house | Henhouse
+2 Birdhouse | Bird house | Nesting box | Aviary
+2 Hutch | Rabbit hutch | Guinea pig hutch
+2 Caravan | Caravans | Campervan | Motorhome | Camper van | RV
+2 Truck | Trucks | Ute | Van | Vans | Lorry
+2 Taxi | Taxis | Cab | Uber
+2 Ambulance | Fire engine | Fire truck | Police car
+2 Igloo | Igloos | Snow house
+2 Hut | Huts | Cabin | Cabins | Log cabin | Shack
+2 Gazebo | Pergola | Rotunda | Pavilion | Bandstand
+2 Verandah | Veranda | Porch | Patio | Deck
+2 Mouth | Roof of your mouth | Palate
+2 Cave | Caves | Tunnel | Tunnels
+2 Bridge | Covered bridge | Footbridge
+2 Lighthouse | Lighthouses
+2 Windmill | Windmills
+2 Pagoda | Pagodas
+2 Opera House | Sydney Opera House
+2 Lift | Elevator | Lifts
+2 Plane | Aeroplane | Airplane | Helicopter
+2 Boat | Houseboat | Ferry | Cruise ship | Ship | Cabin cruiser
+2 Bunk bed | Four-poster bed | Canopy bed
+2 Pram | Stroller | Baby pram
+2 Golf cart | Golf buggy
+2 Tuk-tuk | Rickshaw | Carriage | Horse and carriage | Stagecoach
+2 Dollhouse | Dolls house | Doll's house
+2 Market stall | Stall | Food truck | Ice cream van
+2 Toilet block | Public toilet | Dunny | Outhouse | Long drop
+2 Phone box | Phone booth | Telephone box | Ticket booth
+2 Lifeguard tower | Surf club | Surf lifesaving club
+3 Greenhouse | Glasshouse | Hothouse
+3 Stable block | Hayloft | Silo
+3 Shopping arcade | Arcade | Covered market | Food court
+3 Railway platform | Platform shelter
+3 Wigwam | Tipi | Teepee | Yurt | Hogan | Longhouse
+3 Dome | Domes | Observatory | Planetarium
+3 Bunker
+3 Beach hut | Beach shed | Bathing box | Bathing boxes
+3 Tractor cab | Tractor | Digger | Bulldozer
+3 Space station | ISS | Spaceship | Rocket
+3 Submarine | Submarines
+3 Car park | Multistorey car park | Parking garage
+3 Bike shelter | Bike shed
+3 Horse float
+3 Kiosk | Canteen | Tuckshop | Tuck shop
+3 Barbecue shelter | Picnic shelter | Shelter shed
+6 Pantheon | The Pantheon :: Rome's Pantheon is about 1,900 years old, and its roof is still the biggest dome of unreinforced concrete in the world.
+x Roof | Roofs | Rooves | Tiles | Ceiling | Gutter :: What has one? The deep wants a thing or place.
+x Sky | Beach | Field | Oval :: Out in the open, with no roof at all!

@@ -1,0 +1,90 @@
+id: made-of-steel
+text: Name something that is usually made of steel.
+category: science
+flavor: The wreck groaned all night. By morning it had stopped groaning, and started to rust.
+rules: Anything commonly made mostly of steel or stainless steel, from cutlery and tools to bridges, ships and cars.
+---
+1 Cutlery | Knife | Knives | Fork | Forks | Spoon | Spoons | Silverware | Steak knife
+1 Car | Cars | Car body | Ute | Truck | Bus
+1 Bridge | Bridges | Sydney Harbour Bridge | Harbour Bridge | Coathanger | Golden Gate Bridge
+1 Nails | Nail | Screws | Screw | Bolts | Bolt | Nuts and bolts
+1 Sink | Kitchen sink | Stainless steel sink | Laundry tub
+1 Ship | Ships | Boat | Cargo ship | Container ship | Ferry | Cruise ship | Navy ship | Warship
+1 Train | Trains | Railway tracks | Train tracks | Rails | Railway line | Tram
+1 Saucepan | Pot | Pots | Pans | Frying pan | Wok | Cookware
+1 Skyscraper | Skyscrapers | Building frame | Steel beams | Girders | I-beam | Beam
+1 Scissors | Sizzors | Shears
+2 Hammer | Spanner | Wrench | Screwdriver | Pliers | Tools | Saw | Chisel | Drill bit
+2 Fridge | Refrigerator | Washing machine | Dishwasher | Oven | Stove | Barbecue | BBQ
+2 Shipping container | Container | Sea container
+2 Can | Tin can | Food can | Tin | Tins | Baked bean can
+2 Water bottle | Drink bottle | Stainless steel bottle | Thermos | Keep cup | Flask
+2 Paper clip | Paperclip | Paper clips | Staples | Staple | Stapler
+2 Sword | Swords | Dagger | Axe | Machete
+2 Bike | Bicycle | Bike frame | Bike chain
+2 Fence | Steel fence | Pool fence | Chain-link fence | Barbed wire | Gate
+2 Roof | Tin roof | Corrugated iron | Colorbond | Roofing | Gutters
+2 Shed | Garden shed | Garage | Carport
+2 Rebar | Reinforcing bar | Steel mesh | Reinforced concrete
+2 Pipes | Pipe | Water pipe | Gas pipe | Pipeline | Scaffolding
+2 Locker | Lockers | Filing cabinet | Safe
+2 Wire | Wires | Steel cable | Cable | Wire coat hanger
+2 Springs | Spring | Mattress springs | Trampoline springs
+2 Razor | Razor blade | Blade | Blades
+2 Wheelbarrow | Shovel | Spade | Rake | Garden fork
+2 Needle | Needles | Pins | Safety pin | Sewing needle
+2 Trampoline frame | Swing set | Monkey bars | Playground
+2 Anchor | Anchors | Chain | Chains
+2 Watch | Wristwatch | Watch band | Watch strap
+2 Tank | Army tank | Armour | Armor
+2 Crane | Cranes | Forklift | Bulldozer | Excavator
+2 Railings | Handrail | Hand rail | Balustrade | Stairs
+2~ Eiffel Tower | Eiffel Tour :: Mostly wrought iron, steel's close cousin. Lenient.
+3 Kettle | Toaster | Coffee machine | Espresso machine
+3 Grater | Peeler | Whisk | Tongs | Ladle | Cheese grater
+3 Cake tin | Baking tray | Muffin tin | Roasting pan
+3 Rubbish bin | Pedal bin | Trash can
+3 Mailbox | Letterbox | Postbox
+3 Barbell | Dumbbell | Dumbbells | Weights | Kettlebell
+3 Golf club | Golf clubs
+3 Ice skates | Skate blades | Skates
+3 Guitar strings | Piano wire | Strings
+3 Car engine | Engine | Engine block | Gearbox | Exhaust | Muffler
+3 Wheel rim | Rims | Steel wheels | Hubcaps
+3 Ball bearings | Bearings | Ball bearing
+3 Lock | Padlock | Keys | Key | Door hinge | Hinges
+3 Surgical instruments | Scalpel | Surgical tools | Dental tools | Braces
+3 Jewellery | Stainless steel ring | Earrings | Bracelet | Piercing
+3 Wind turbine | Wind turbines | Power pylon | Pylon | Transmission tower | Electricity tower
+3 Oil rig | Offshore platform | Oil tanker | Tanker
+3 Rollercoaster | Roller coaster | Ferris wheel
+3 Stadium roof | Grandstand | Stadium
+3 Gas cylinder | Gas bottle | Scuba tank | Fire extinguisher
+3 Rocket | Starship | SpaceX Starship
+3 Steel-capped boots | Steel caps | Work boots | Steelcaps
+3 Helmet | Hard hat | Knight's armour | Chain mail
+3 Shopping trolley | Trolley
+3 Drink can | Steel can | Aerosol can | Spray can
+3 Bike lock | Chain lock | Handcuffs
+3 Desk | Office chair | Bunk bed | Bed frame | Steel bed
+3 Ship's hull | Hull | Submarine
+3 Tunnel boring machine | Drill | Power drill | Angle grinder
+3 Steel drum | Steel pan | Oil drum | Drum
+3 Railway sleepers | Steel sleepers | Points
+3 Wrench set | Socket set | Allen key | Allen keys | Hex key
+3 Fish hook | Hooks | Hook
+3 Tent pegs | Tent poles | Star pickets | Star picket
+3 Car jack | Jack | Tyre lever
+4 Bow saw | Hacksaw | Hacksaw blade | File | Rasp
+4 Chopping knife | Chef's knife | Cleaver | Santoku
+4 Crash barrier | Guard rail | Guardrail | Armco
+4 Sheet pile | Pile | Piles | Steel piles
+4 Bimetallic strip | Thermostat
+4 Cables of a suspension bridge | Suspension cables
+4 Statue of Liberty frame | Statue of Liberty
+5 Angel of the North
+5 Atomium
+6 Damascus steel :: A famous patterned steel used for sword blades in the old Middle East. Its exact recipe was lost, and smiths still argue about how it was made.
+x Gold | Silver | Copper | Aluminium | Aluminum | Brass | Bronze :: Another metal, not steel. Which object?
+x Steel | Iron | Metal | Stainless steel :: Which object? The deep wants a thing made of it.
+x Superman | Man of Steel :: A nickname, not a thing made of steel.

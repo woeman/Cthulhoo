@@ -1,0 +1,96 @@
+id: words-starting-with-air
+text: Name a word or phrase that starts with "air".
+category: language
+flavor: Every diver counts it in the tank, breath by breath. Down here it is the one thing you cannot find.
+rules: Any English word or common phrase whose first part is "air", written as one word or two.
+---
+1 Airport | Air port | Airprt | Aiport
+1 Airplane | Air plane | Aireplane | Airoplane
+2~ Aeroplane | Aeroplanes :: It starts with "aero", not "air", but it sounds the same, so we'll let it take off.
+1 Airline | Airlines | Air line
+1 Air conditioner | Air conditioning | Aircon | Air con | Air-con | Air conditionor
+1 Airbag | Air bag | Airbags
+1 Aircraft | Air craft | Aircrafts
+1 Air fryer | Airfryer | Air frier | Airfrier
+1+ Air hostess / Air hostesses | Air steward / Air stewardess
+1 Airmail | Air mail
+2 Air force | Airforce | Royal Australian Air Force
+2 Airship | Air ship | Airships
+2+ Airbed / Air bed | Air mattress
+2 Air freshener | Airfreshener | Air fresher
+2 Airtight | Air tight
+2 Airspace | Air space
+2+ Airstrip / Air strip | Airfield / Air field
+2 Airbus | Air bus
+2 Airwaves | Air waves
+2 Airway | Airways | Air way
+2 Air pump | Airpump
+2 Air guitar | Airguitar
+2+ Air raid | Air raid siren / Air-raid siren | Air raid shelter
+2 Air pressure | Air-pressure
+2 Air quality
+2 Air pollution
+2 Airlock | Air lock
+2 Airhead | Air head
+2 Airtime | Air time
+2 Airborne | Air borne
+2 Airbrush | Air brush | Airbrushed
+2 Airlift | Air lift
+2 Air bubble | Air bubbles
+2+ Air rifle | Air gun / Airgun
+2 Air ambulance
+2+ Air traffic control | Air traffic controller | Air traffic
+2 Air show | Airshow
+2 Air kiss | Air-kiss
+2 Air vent | Air vents
+2 Airman | Airmen | Airwoman
+2 Air horn | Airhorn
+2 Airflow | Air flow
+2+ Air filter | Air purifier
+2 Air miles
+2 AirPods | Air Pods
+2+ Air Jordans / Air Jordan | Air Max | Air Force 1 / Air Force Ones
+2 Air hockey
+2 Airball | Air ball
+2+ Airy | Airily | Airiness
+2 Airless
+3+ Air tank | Air cylinder | Air bottle
+3 Airworthy | Airworthiness
+3 Airsick | Airsickness | Air sickness
+3 Airframe | Air frame
+3 Airfare | Air fare
+3 Airdrop | Air drop
+3 Airbase | Air base
+3 Airliner | Air liner
+3 Air bridge | Airbridge
+3+ Air marshal / Air marshall | Air commodore | Air vice-marshal
+3 Air cadet | Air cadets
+3+ Air corridor | Air lane | Air route
+3+ Air pocket | Air hole / Air holes
+3 Air plant | Air plants
+3 Air layering | Air layer
+3+ Air sac / Air sacs | Air bladder
+3 Air mass | Air masses
+3+ Air current / Air currents | Airstream / Air stream
+3 Air cushion | Aircushion
+3 Air brake | Air brakes
+3 Air compressor
+3 Air duct | Air ducts
+3+ Air intake | Air inlet
+3 Air drum | Air drumming
+3 Air quotes | Air quote
+3+ Air pistol | Airsoft / Air-soft
+3 Air taxi
+3+ Air hammer | Air tool / Air tools
+3 Air dried | Air-dried | Air-dry | Air dry
+3 Air-cooled | Air cooled
+3 Air canister
+3 Air letter
+3+ Air freight / Airfreight | Air cargo
+3 AirTag | Air Tag | AirTags
+3 Air BnB | Airbnb | Air bnb
+3+ Air New Zealand | Air Canada | Air India | Air France | Air China | AirAsia / Air Asia
+3 Airedale | Airedale terrier
+6 Airglow :: A faint light given off by the high atmosphere even on the darkest night, so the night sky is never truly black; astronauts see it as a thin green band.
+x Air | Airs | Fresh air | Hot air | Heir | Hair :: That is just the starting word on its own, or sounds like it. Add more!
+x Fair | Chair | Stairs | Repair | Midair | Mid-air | Open-air :: Those end in "air"; we want words that start with it.

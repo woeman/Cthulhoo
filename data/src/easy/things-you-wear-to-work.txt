@@ -1,0 +1,70 @@
+id: things-you-wear-to-work
+text: Name something people wear to work.
+category: misc
+flavor: The night shift still clocks on in the drowned factory. Their uniforms never quite dry.
+rules: Any clothing, uniform, safety gear or accessory commonly worn for a job, from suits and ties to hard hats and scrubs.
+---
+1 Suit | Suits | Business suit | Work suit | Pantsuit | Suite
+1 Tie | Ties | Necktie | Bow tie | Bowtie
+1 Uniform | Uniforms | Work uniform | Work clothes | Workwear | Uniforme
+1 Shirt | Shirts | Business shirt | Collared shirt | Dress shirt | Polo shirt | Polo | Work shirt
+1 Hard hat | Hardhat | Hard hats | Helmet | Safety helmet | Hard-hat
+1 Hi-vis | High vis | Hi vis | Hi-vis vest | Fluoro vest | Safety vest | Fluoro | Hi-viz | High visibility vest | Hivis
+1 Boots | Work boots | Steel caps | Steel-capped boots | Steel toe boots | Safety boots | Blundstones | Blunnies
+1 Shoes | Work shoes | Dress shoes | Heels | High heels | Flats | Loafers | Sneakers | Runners | Joggers
+1 Apron | Aprons | Pinny | Pinafore | Smock
+1 Name badge | Name tag | Badge | ID badge | Lanyard | ID card | Security pass | Swipe card
+2 Scrubs | Scrub top | Hospital scrubs | Nurse's uniform | Nurses uniform
+2 Lab coat | White coat | Lab coats | Doctor's coat
+2 Gloves | Rubber gloves | Work gloves | Safety gloves | Latex gloves | Disposable gloves | Gardening gloves
+2 Safety glasses | Goggles | Safety goggles | Eye protection | Protective glasses
+2 Ear muffs | Earmuffs | Ear plugs | Earplugs | Hearing protection
+2 Mask | Face mask | Masks | Dust mask | Respirator | Surgical mask | N95
+2 Hairnet | Hair net | Chef's hat | Chef hat | Toque | Cap | Hat | Hats | Beanie
+2 Skirt | Skirts | Pencil skirt | Dress | Dresses | Work dress
+2 Trousers | Pants | Slacks | Chinos | Work pants | Cargo pants | Jeans | Shorts | Work shorts
+2 Blazer | Jacket | Sports coat | Suit jacket | Cardigan | Jumper | Vest | Waistcoat
+2 Overalls | Coveralls | Boiler suit | Dungarees | Jumpsuit
+2 Watch | Wristwatch | Smartwatch | Fob watch | Nurse's watch
+2 Glasses | Reading glasses | Sunglasses | Sunnies | Spectacles
+2 Jewellery | Jewelry | Earrings | Necklace | Ring | Wedding ring | Cufflinks | Tie clip | Tie pin
+2 Belt | Belts | Tool belt | Toolbelt | Utility belt | Duty belt | Harness | Safety harness
+2 Makeup | Make-up | Lipstick | Perfume | Cologne | Deodorant
+2 Headset | Headphones | Earpiece | Microphone
+2 Chef's whites | Chef jacket | Chef's jacket | Chef's uniform | Checked pants | Chef pants
+2 Police uniform | Police hat | Police badge | Bulletproof vest | Body armour | Body camera | Body cam
+2 Firefighter's gear | Turnout gear | Fire suit | Fire helmet | Firefighter uniform
+2 Wetsuit | Wet suit | Diving suit | Lifeguard uniform | Swimsuit | Rashie | Rash vest
+2 Raincoat | Rain jacket | Spray jacket | Oilskin | Driza-Bone | Poncho | Coat | Overcoat | Trench coat
+2 Sun hat | Wide-brim hat | Broad-brimmed hat | Akubra | Cowboy hat | Bucket hat | Legionnaire hat
+2 Sunscreen | Sunblock | Zinc | Sun cream | Lip balm
+2 Gumboots | Wellingtons | Wellies | Rubber boots | Galoshes
+2 Cap and gown | Robe | Gown | Judge's robe | Barrister's wig | Wig | Wigs
+2 Pilot's uniform | Pilot's hat | Wings badge | Flight attendant uniform | Scarf | Neck scarf
+2 Army uniform | Military uniform | Camouflage | Camo | Fatigues | Beret | Slouch hat
+2 Tool vest | Fishing vest | Utility vest | Cargo vest
+2 Leotard | Tights | Tutu | Ballet shoes | Costume | Costumes | Stage makeup
+2 Clown costume | Mascot suit | Mascot costume | Santa suit | Santa costume
+2 Socks | Stockings | Pantyhose | Compression socks | Thermal socks | Undershirt | Thermals | Singlet
+2 Knee pads | Kneepads | Elbow pads | Shin guards | Steel-toe caps
+2 Blouse | Blouses | Top | Tops | Sweater | Turtleneck | Skivvy
+2 Lanyard pass | Visitor badge | Visitor's pass | Contractor badge
+2~ Work bag | Handbag | Briefcase | Satchel | Backpack | Laptop bag :: Not quite worn, but carried every single day. Close enough!
+3 Kilt | Sporran
+3 Nun's habit | Habit | Clerical collar | Robes | Vestments | Cassock
+3 Jockey silks | Silks | Riding helmet | Jodhpurs | Riding boots
+3 Bee suit | Beekeeper suit | Bee veil | Veil | Bee hat
+3 Welding mask | Welding helmet | Welding gloves | Welding jacket | Leather apron
+3 Hazmat suit | Chemical suit | Radiation suit | Cleanroom suit | Bunny suit
+3 Spacesuit | Space suit | Pressure suit | Flight suit | G-suit
+3 Clogs | Crocs | Nursing clogs | Non-slip shoes | Slip-resistant shoes
+3 Sleeve garters | Arm garters | Visor | Green visor | Eyeshade
+3 Tabard | Tunic | Smock frock
+3 Ermine | Mayoral chain | Chain of office | Mayor's chain | Sash
+3 Bearskin | Busby | Guardsman's hat | Ceremonial uniform | Plume
+3 Doorman's coat | Bellhop uniform | Bellhop cap | Pillbox hat | Livery
+3 Hairpiece | Toupee | Fake tan | False eyelashes | Nail polish | Acrylic nails
+3 Head torch | Headlamp | Miner's lamp | Cap lamp | Miner's helmet | Self-rescuer
+6 Mortarboard | Square academic cap :: A flat square cap with a tassel worn by academics and graduates, named for its likeness to a builder's mortar board.
+3~ Pyjamas | Pajamas | Trackies | Trackpants | Dressing gown | Slippers :: Only if you work from home. The deep won't tell your boss.
+x Desk | Computer | Car | Office :: You can't wear that one, even to work.

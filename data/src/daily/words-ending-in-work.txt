@@ -1,0 +1,97 @@
+id: words-ending-in-work
+text: Name a word that ends in "work".
+category: language
+flavor: The deep never clocks off. Its slow labours have been going on since before the first shift began.
+rules: Any English word or common phrase whose last part is "work", written as one word or two.
+---
+1 Homework | Home work | Homwork | Homewerk
+1 Housework | House work | Housewrk
+1 Teamwork | Team work | Teemwork
+1 Artwork | Art work | Artworks
+1 Fireworks | Firework | Fire works | Fireworx
+1 Paperwork | Paper work
+1 Network | Net work | Networks | Netwerk
+1 Schoolwork | School work
+1 Woodwork | Wood work | Woodworking
+2 Framework | Frame work | Frameworks
+2 Clockwork | Clock work
+2 Needlework | Needle work
+2 Patchwork | Patch work
+2 Metalwork | Metal work
+2 Groundwork | Ground work
+2 Guesswork | Guess work
+2 Legwork | Leg work
+2 Footwork | Foot work
+2 Handiwork | Handywork | Hand work | Handwork
+2 Roadwork | Roadworks | Road work | Road works
+2 Brickwork | Brick work
+2 Stonework | Stone work
+2 Ironwork | Iron work | Ironworks
+2 Bodywork | Body work
+2 Coursework | Course work
+2 Overwork | Over work | Overworked
+2 Classwork | Class work
+2 Waxwork | Waxworks | Wax work
+2 Latticework | Lattice work
+2 Spadework | Spade work
+2 Busywork | Busy work
+2 Shift work | Shiftwork
+2 Piecework | Piece work
+2 Casework | Case work
+2 Glasswork | Glass work
+2 Beadwork | Bead work
+2 Earthworks | Earthwork | Earth works
+2 Bridgework | Bridge work
+2 Social work
+2 Field work | Fieldwork
+2 Lab work | Labwork
+2 Craftwork | Craft work
+2 Steelwork | Steelworks | Steel works
+2 Paintwork | Paint work
+2 Ductwork | Duct work
+2 Pipework | Pipe work
+2 Plasterwork | Plaster work
+2 Tilework | Tile work
+2 Cabinetwork | Cabinet work
+2 Hard work | Hardwork
+2+ Volunteer work | Charity work
+2+ Part-time work / Part time work | Full-time work / Full time work
+2+ Office work | Desk work
+2 Farm work | Farmwork
+2 Dirty work
+3 Fretwork | Fret work
+3 Openwork | Open work
+3 Lacework | Lace work
+3 Scrollwork | Scroll work
+3 Basketwork | Basket work
+3 Wickerwork | Wicker work
+3 Knotwork | Knot work
+3 Quillwork | Quill work
+3 Brushwork | Brush work
+3 Linework | Line work
+3 Camerawork | Camera work
+3 Outwork | Outworks
+3 Gasworks | Gas works
+3 Waterworks | Water works
+3 Ropework | Rope work
+3 Leatherwork | Leather work
+3 Goldwork | Gold work | Silverwork
+3 Bookwork | Book work
+3 Donkey work
+3 Grunt work | Gruntwork
+3 Make-work | Makework
+3 Nightwork | Night work
+3+ Contract work | Freelance work | Temp work
+3 Lifework | Life's work
+3 Masterwork | Master work
+3 Rework | Re-work | Reworked
+3 Co-work | Coworking | Co-working
+3 Wirework | Wire work
+3 Crewelwork | Crewel work
+3 Cutwork
+3+ Detective work | Police work | Remote work
+3+ Blackwork | Whitework | Strapwork
+6 Stumpwork | Stump work :: Raised embroidery popular in 1600s England, padded so that flowers, fruit and little figures stand up off the cloth like tiny sculptures.
+6 Pokerwork | Poker work :: Pictures burned into wood with a hot metal point, once a heated poker; today it is often called pyrography.
+x Work | Works | Worked | Worker | Working :: That is just the ending on its own. Put something in front!
+x Workshop | Workout | Workbook | Workplace | Workforce | Workbench | Workload :: Those start with "work"; we want words that end with it.

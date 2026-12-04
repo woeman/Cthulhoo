@@ -1,0 +1,87 @@
+id: animals-that-climb
+text: Name an animal that climbs.
+category: nature
+flavor: Up the wet rock, up the rotten pylon, up the anchor chain. Some things climb out of the deep at night.
+rules: Any animal that regularly climbs trees, rocks, cliffs or walls, by its common name.
+---
+1 Monkey | Monkeys | Monkies | Munkey
+1 Koala | Koalas | Kwala | Koala bear
+1 Possum | Possums | Opossum | Brushtail possum | Ringtail possum | Posum
+1 Squirrel | Squirrels | Squirel | Squrrel | Red squirrel | Grey squirrel
+1 Cat | Cats | Kitten | Kitty | Moggy
+1 Gecko | Geckos | Geckoes | Gekko
+1 Sloth | Sloths | Three-toed sloth | Two-toed sloth
+1 Spider | Spiders | Spidder
+1+ Goat / Goats | Mountain goat / Mountain goats
+1 Chimpanzee | Chimp | Chimps | Chimpanzees | Chimpanze
+2 Orangutan | Orangutang | Orang-utan | Orangutans | Orang utan
+2 Gorilla | Gorillas | Gorrila | Gorila
+2 Gibbon | Gibbons | Siamang
+2 Lemur | Lemurs | Ring-tailed lemur
+2+ Leopard / Leopards / Lepard | Snow leopard | Clouded leopard
+2 Jaguar | Jaguars | Jagwar
+2 Tree kangaroo | Tree kangaroos | Tree-kangaroo
+2+ Sugar glider / Sugar gliders / Glider | Squirrel glider | Feathertail glider
+2+ Lizard / Lizards | Goanna / Goannas / Monitor lizard / Lace monitor | Tree monitor / Emerald tree monitor | Mangrove monitor
+2 Chameleon | Chameleons | Chamelion | Chameleon lizard
+2+ Snake / Snakes | Python / Pythons / Carpet python / Green tree python | Tree snake / Brown tree snake / Common tree snake | Vine snake | Flying snake
+2+ Ant / Ants | Green ant / Weaver ant | Termite / Termites
+2+ Snail / Snails | Slug / Slugs
+2 Caterpillar | Caterpillars | Catapillar
+2+ Frog / Frogs | Tree frog / Treefrog / Green tree frog
+2 Raccoon | Racoon | Raccoons | Racoons
+2+ Bear / Bears | Black bear | Sun bear | Sloth bear | Giant panda / Panda | Red panda / Lesser panda
+2+ Mouse / Mice | Rat / Rats / Black rat / Roof rat
+2+ Parrot / Parrots | Cockatoo / Cockatoos | Lorikeet | Parakeet
+2+ Woodpecker / Woodpeckers | Treecreeper | Nuthatch
+2 Ibex | Ibexes | Alpine ibex | Nubian ibex
+2+ Bighorn sheep / Bighorn / Mountain sheep | Chamois | Klipspringer
+2+ Crab / Crabs | Coconut crab / Robber crab
+2+ Lynx | Bobcat | Ocelot | Margay
+2 Mountain lion | Cougar | Puma | Panther
+2+ Marten / Pine marten | Fisher | Weasel
+2 Kinkajou | Honey bear
+2 Binturong | Bearcat
+2+ Baboon / Baboons | Macaque / Macaques | Mandrill | Capuchin | Spider monkey | Howler monkey | Squirrel monkey
+2+ Beetle / Beetles | Ladybird / Ladybug | Insect / Insects
+2 Cockroach | Cockroaches | Roach
+2+ Stick insect / Stick insects / Phasmid | Praying mantis / Mantis
+2+ Tarsier / Tarsiers | Bushbaby / Bush baby / Galago | Slow loris / Loris
+3 Cuscus | Spotted cuscus | Common spotted cuscus
+3+ Greater glider | Yellow-bellied glider | Mahogany glider
+3 Rock wallaby | Rock-wallaby | Yellow-footed rock wallaby | Brush-tailed rock wallaby
+3+ Antechinus | Phascogale / Tuan
+3 Quoll | Spotted-tailed quoll | Tiger quoll
+3 Frill-necked lizard | Frilled lizard | Frillneck
+3+ Water dragon / Eastern water dragon | Bearded dragon
+3 Hyrax | Tree hyrax | Rock hyrax | Dassie
+3 Aye-aye | Aye aye
+3+ Tamarin / Golden lion tamarin | Marmoset
+3 Bonobo | Bonobos
+3+ Colobus / Colobus monkey | Langur / Leaf monkey
+3 Dormouse | Hazel dormouse | Edible dormouse
+3 Chipmunk | Chipmunks
+3 Tree shrew | Treeshrew
+3 Tree porcupine | Coendou
+3 Mudskipper | Mudskippers
+3+ Huntsman / Huntsman spider | Jumping spider
+3 Scorpion | Scorpions
+3+ Centipede | Millipede
+3 Inchworm | Looper
+3+ Cicada / Cicadas | Treehopper
+3 Tree weta | Weta | Wētā
+3+ Leaf-tailed gecko | Tokay gecko | Crested gecko
+3 Anole | Green anole | Anoles
+3 Iguana | Green iguana | Iguanas
+3+ Silky anteater / Pygmy anteater | Tamandua
+3 Coati | Coatimundi
+3 Ringtail cat | Cacomistle
+3 Harvest mouse
+3+ Woolly monkey | Uakari | Saki monkey
+3+ Barbary sheep / Aoudad | Mouflon | Markhor | Tahr
+3+ Marmot | Pika
+3+ Kea | Kakapo
+6 Fossa :: Madagascar's top predator, a cat-like cousin of the mongoose that can run head-first down trees thanks to ankles that turn backwards.
+6 Climbing perch :: An Asian fish long said to climb trees. It really wriggles over land between ponds on its gill covers, breathing air as it goes.
+x Tree | Rock | Wall | Ladder | Vine :: That is what gets climbed, not the animal climbing it.
+x Fish | Whale | Shark | Dolphin | Seal | Penguin :: That animal swims; it doesn't climb.
