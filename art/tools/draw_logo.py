@@ -1,4 +1,4 @@
-"""Draws the Cthulhoo wordmark, the porthole-eye mark, the app icon and the favicon.
+"""Draws the Cthulhoo wordmark and the porthole-eye mark (the app icons and favicon: draw_app_icon.py).
 
     python3 art/tools/draw_logo.py
 
@@ -199,38 +199,7 @@ def main():
     write(os.path.join(OUT, 'mark.svg'), svg(4 * R + 26, 2 * R + 12, body, title='Cthulhoo mark',
           desc='The double O: two porthole eyes. Uses currentColor.'))
 
-    # App icon, 512 x 512, full bleed (the platform rounds the corners).
-    write(os.path.join(OUT, 'app-icon.svg'), svg(512, 512, app_icon(), title='Cthulhoo app icon',
-          desc='Two porthole eyes glowing in the Stygian Dark. Full bleed; the platform applies its own corner mask.'))
-
-    # Maskable app icon: the same picture with the portholes pulled into the safe circle
-    # (radius 40 % of the icon) that every Android launcher shape keeps, so a circle or
-    # squircle mask never cuts a rim. The sea still runs to every edge.
-    R, gap = 86, 8
-    reach = 2 * R + gap                         # from the icon's centre to either porthole's outer rim
-    assert reach <= 0.4 * 512 * 0.9, reach      # keep a tenth of the safe radius spare
-    write(os.path.join(OUT, 'app-icon-maskable.svg'), svg(512, 512, app_icon(R=R, cy=256, gap=gap, halo=(220, 150)),
-          title='Cthulhoo app icon (maskable)',
-          desc='Two porthole eyes glowing in the Stygian Dark, drawn inside the central safe circle for Android and installed web apps. Full bleed.'))
-
-    # Monochrome icon for Android's themed icons. Only its shape counts: the system paints it
-    # in the user's colours. White on transparent, the two portholes alone, a little smaller
-    # than the maskable art, with fewer and bolder iris strokes so it holds up at launcher size.
-    R, gap = 72, 7
-    assert 2 * R + gap <= 0.4 * 512 * 0.9, 2 * R + gap
-    parts = (porthole_eye(256 - R - gap, 256, R, seed=3, detail=0.6, weight=1.8)
-             + porthole_eye(256 + R + gap, 256, R, seed=5, rot=math.radians(-7), detail=0.6, weight=1.8))
-    body = '<g fill="#fff">' + ''.join(f'<path data-part="{n}" fill-rule="evenodd" d="{d}"/>' for n, d in parts) + '</g>'
-    write(os.path.join(OUT, 'app-icon-monochrome.svg'), svg(512, 512, body, title='Cthulhoo app icon (monochrome)',
-          desc='The two porthole eyes in white on transparent, inside the central safe circle, for Android themed icons. Only the shape is used.'))
-
-    # Favicon: one porthole eye, bold.
-    R = 30
-    parts = porthole_eye(32, 32, R, seed=3, rivets=6, detail=0.6)
-    col = {'frame': '#9fb3b8', 'iris': '#7fe6f5', 'limbus': '#58d3ea', 'glint': '#dcf4f5', 'pupil': '#010406'}
-    fav = (f'<rect width="64" height="64" rx="12" fill="#061420"/>'
-           f'<circle cx="32" cy="32" r="{f(R * 0.8)}" fill="#0b3a46"/>' + draw(parts, col))
-    write(os.path.join(OUT, 'favicon.svg'), svg(64, 64, fav, title='Cthulhoo'))
+    # The app icons and the favicon are drawn by draw_app_icon.py (the Sleeper rising, since Dec 2026).
     print('logo assets written to', OUT)
 
 
