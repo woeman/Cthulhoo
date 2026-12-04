@@ -1,0 +1,73 @@
+id: things-on-a-parcel
+text: Name something you might see written or stuck on a parcel.
+category: misc
+flavor: A box washes up, soggy and taped twice over. Someone far below wants it delivered, and wants it signed for.
+rules: Anything usually written, printed or stuck on the outside of a posted parcel or package.
+---
+1 Address | Addresses | Delivery address | Adress | Addres | Street address
+1 Name | Names | Recipient name | Recipient | Addressee | Who it's to
+1 Stamp | Stamps | Postage stamp | Postage | Postage paid | Postage label | Stamps on it
+1 Fragile | Fragile sticker | Fragil | Handle with care | Fragile label | Handle with care sticker
+1 Tape | Packing tape | Sticky tape | Sellotape | Duct tape | Parcel tape | Masking tape
+1 Postcode | Post code | Zip code | Zip | Zipcode | Postal code | Postcodes
+1 Barcode | Bar code | Barcodes | QR code | Shipping label | Label | Labels | Address label
+1 Return address | Sender | Sender's address | Senders address | From address | From
+2 Tracking number | Tracking | Tracking code | Consignment number | Consignment note | Article number | Reference number
+2 This way up | This side up | Arrows | Up arrows | Keep upright | Upright
+2 Express | Express post | Express Post | Priority | Priority mail | Urgent | Overnight
+2 Courier | Courier label | Courier company | Delivery company | Australia Post | Post office | Post logo
+2 Signature required | Sign for | Signature on delivery | Signature | Authority to leave | ATL | Leave in safe place | Safe drop
+2 Customs form | Customs declaration | Customs sticker | Customs label | Declaration | Contents | Contents list
+2 Weight | Kilograms | Kg | Kilos
+2 Phone number | Contact number | Mobile number
+2 Do not bend | Do not crush | Don't bend | Don't crush | Do not stack | Don't stack | Do not drop
+2 Keep dry | Keep dry umbrella | Umbrella symbol | Wet sign | Keep away from water | This side dry
+2 Glass | Glass symbol | Wine glass symbol | Broken glass symbol | Contains glass | Glassware
+2 Perishable | Perishables | Keep cold | Keep refrigerated | Keep frozen | Refrigerate on arrival
+2 Country | Destination | Destination country | Country name | Australia
+2 Suburb | State | Town | City | Unit number | Apartment number | Flat number | PO Box | Post box | Post office box
+2 Company logo | Logo | Amazon logo | Brand logo | Brand name | Shop name | Store name
+2 Order number | Invoice | Packing slip | Packing list | Docket
+2 Postmark | Post mark | Date stamp | Franking | Franked
+2 Do not open | Do not open until Christmas | Private | Private and confidential | Confidential
+2 Heavy | Heavy item | Team lift | Two person lift | Two-person lift | Lift with care
+2 Return label | Returns label | Return slip
+2 Dangerous goods | Lithium battery | Lithium batteries | Battery warning | Flammable | Hazardous
+2 Name of the shop | Seller | Merchant
+2 Handwriting | Writing | Marker | Texta | Sharpie | Pen
+2 Sticker | Stickers | Doodles | Drawings
+2 Recycle symbol | Recycling symbol | Recyclable | Please recycle | Recycling logo
+2 Cardboard | Box | Brown paper | String | Twine | Bubble mailer | Satchel | Prepaid satchel
+3 Size | Dimensions | Measurements | Box size
+3 Card to collect | Missed delivery card | Sorry we missed you | Collection notice | We tried to deliver
+3 Airmail | Air mail | Par avion | By air | Sea mail | Surface mail
+3 Registered post | Registered | Registered mail | Certified mail
+3 Insured | Extra cover | Insurance | Insured value
+3 Cash on delivery | COD | C.O.D.
+3 Gift | Gift message | Happy birthday | Merry Christmas | Gift note | Present
+3 Thank you | Thank you for your order | Thanks
+3 Batch number | Lot number | Serial number
+3 Country of origin | Made in China | Made in Australia
+3 Value | Declared value | Item value
+3 Postage meter | Meter mark | Postage meter mark
+3 Delivery instructions | Leave at door | Leave with neighbour | Leave at back door | Instructions
+3 Parcel locker | Parcel locker code | Collection code | Pick-up code
+3 Opened for inspection | Inspected | Customs inspected | Opened by customs | Biosecurity
+3 Discreet packaging | Plain packaging
+3 Damaged | Damaged in transit | Sorry, damaged | Crushed | Water damage
+3 Address correction | Redirected | Redirection | Forwarded | Mail redirection
+3 Return to sender | Not known at this address | Moved | Unclaimed | Insufficient address
+3 Sorting code | Sorting number | Route number | Depot code | Run number
+3 Temperature | Keep cool | Keep in a cool place | Protect from heat | Store below 25
+3 Live animals | Live insects | Live plants | Live crustacean | Bees
+3 Quarantine | Quarantine sticker | Biosecurity label
+3 Fold here | Tear here | Open here | Pull to open | Zip strip | Tear strip
+4 Air waybill | Airway bill | Waybill | Bill of lading | Manifest
+4 Excise | Duty paid | GST paid | Tariff code | HS code | Harmonised code
+4 Postage due | Underpaid | Postage to pay | Surcharge
+4 Hand stamp | Rubber stamp | Ink stamp
+4 Chain of custody | Proof of delivery | POD
+4 Tilt indicator | Shock indicator | Shockwatch | Tip indicator
+4 Pallet number | Pallet | Carton number | Box 1 of 2 | 1 of 2 | Piece count
+6 Use no hooks | No hooks | Hook symbol :: A standard shipping mark, a cargo hook crossed out, telling dock workers not to lift the box with a hook.
+x Toy | Shoes | Book | Clothes :: That might be inside, but what is written on the outside?

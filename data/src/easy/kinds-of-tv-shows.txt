@@ -1,0 +1,114 @@
+id: kinds-of-tv-shows
+text: Name a kind of TV show.
+category: culture
+flavor: Flick through the channels late at night. Somewhere between them is a show that only plays down here.
+rules: Any genre or type of television program, by its everyday name. A well-known example of a type counts too.
+---
+1 Cartoon | Cartoons | Animated | Animation | Kids' cartoons | Cartoon show | Cartoonz
+1 News | The news | News program | Newscast | Nightly news | News show
+1 Game show | Gameshow | Game shows | Quiz show | Quiz | Quiz shows
+1 Reality show | Reality TV | Reality | Reality television | Reality shows
+1 Cooking show | Cooking | Cooking program | MasterChef | Masterchef | Cooking shows
+1 Sitcom | Sitcoms | Comedy | Situation comedy | Comedy show | Sit com
+1 Documentary | Documentaries | Doco | Docos | Docco | Documentry
+1 Soap opera | Soap | Soaps | Soapie | Soapies | Soap operas
+1 Sport | Sports | Sports show | Footy | Live sport | Sports shows
+1 Kids' show | Kids shows | Children's TV | Children's show | Kids TV | Kids program | Kids show
+1 Drama | Dramas | TV drama | Drama series
+1 Talk show | Talk shows | Chat show | Talkshow
+1 Weather | Weather report | Weather forecast | Forecast
+2 Crime show | Crime | Police show | Cop show | Detective show | Crime drama | Mystery | Whodunnit
+2 Medical drama | Hospital show | Doctor show | Hospital drama
+2 Sci-fi | Science fiction | Sci fi | Science-fiction | Scifi
+2 Fantasy
+2 Horror | Scary show | Scary
+2 Action | Action series | Action show
+2 Thriller | Thrillers
+2 Western | Westerns | Cowboy show
+2 Anime
+2 Nature show | Nature documentary | Wildlife show | Animal show | Nature
+2 Travel show | Travel
+2 Renovation show | The Block | DIY show | Home renovation | Home show
+2 Gardening show | Gardening | Garden show
+2 Dating show | Dating | The Bachelor
+2 Talent show | Talent | Got Talent | Australia's Got Talent | Singing show | The Voice | Idol
+2 Breakfast show | Breakfast TV | Morning show | Morning TV | Sunrise | Today
+2 Current affairs | Current affair | A Current Affair | 60 Minutes
+2 Variety show | Variety
+2 Sketch show | Sketch comedy | Sketches
+2 Stand-up | Stand up comedy | Comedy special | Stand-up comedy
+2 Panel show | Panel | Q&A
+2 Competition show | Competition | Reality competition
+2 Makeover show | Makeover | Makeovers
+2 Baking show | Bake Off | Great British Bake Off | Baking
+2 Mini-series | Miniseries | Limited series
+2 Period drama | Costume drama | Historical drama | History show | History
+2 Teen drama | Teen show | Teen series
+2 Educational show | Educational | Education | Learning show | Behind the News | BTN
+2 Science show | Science
+2 Music show | Music videos | Rage | Music video show
+2 Preschool show | Preschool | Toddler show | Play School | Baby show
+2 Puppet show | Puppets | Muppets
+2 Superhero show | Superhero | Superheroes
+2 Spy show | Spy | Spies
+2 Legal drama | Courtroom drama | Lawyer show | Court show | Law show
+2 Mockumentary
+2 Telenovela | Telenovelas
+2 K-drama | Korean drama | Kdrama | K drama
+2 Shopping channel | Home shopping | Infomercial | Infomercials
+2 Award show | Awards | Award ceremony | The Oscars | The Logies | Logies | Awards night
+2 Telethon | Live event | Live broadcast | Special event
+2 Fishing show | Fishing
+2 Car show | Motoring show | Top Gear | Cars
+2 Lifestyle show | Lifestyle
+2 Health show | Fitness show | Medical show
+2 Political show | Politics | Debate | Election coverage | Election night
+2 Survival show | Survivor | Survival
+2 Adventure show | Adventure
+2 Paranormal | Ghost hunting | Ghost show
+2 True crime
+2 Prank show | Pranks | Hidden camera | Candid camera
+2 Home videos | Funniest home videos | Funny videos | Bloopers
+2 Romance | Romantic comedy | Romcom | Rom-com
+2 Family show | Family sitcom | Family drama
+2 Vet show | Animal rescue | Bondi Vet | Animal hospital
+2 Border Security | Customs show | Airport show
+2 Bondi Rescue | Lifeguard show | Beach rescue
+2 Antiques show | Antiques Roadshow | Antiques
+2 Late-night show | Late show | Late night talk show | Late night
+2 Interview show | Interview | Interviews
+2 Christmas special | Special | Holiday special
+2 Reboot | Remake
+2 Spin-off | Spinoff | Spin off
+2 Procedural | Police procedural
+2 Dramedy
+2 Docudrama | Dramatised documentary
+2 Anthology series | Anthology
+2 Lottery draw | Lotto draw | Lotto
+2 Religious show | Church service
+2 Movie | Movies | TV movie | Film
+2 Cartoons for adults | Adult animation | Adult cartoon
+2 Black and white show | Old show | Classic TV | Reruns | Repeats
+2 Kids' game show | Kids quiz
+2 Cooking competition | Cook-off | Cook off
+2 Celebrity show | Celebrity | Celebrities
+2 Fashion show | Fashion | Project Runway
+2 Dance show | Dancing | Dancing with the Stars | So You Think You Can Dance
+2 Gossip show | Entertainment news | Showbiz news
+2 Finance news | Business news | Stock market report
+3 Slice of life
+3 Space opera
+3 Supernatural
+3 Murder mystery
+3 Cosy mystery | Cozy mystery
+3 Tokusatsu
+3 Wrestling | WWE
+3 Esports | Gaming show | Video game show
+3 Magic show | Magician show
+3 Talent quest
+3 Choose your own adventure | Interactive show
+3 Serial | Series
+3 Pilot
+6 Test card | Test pattern :: Before 24-hour TV, stations showed a still pattern when nothing was on; the BBC's famous one shows a girl and a clown doll at noughts and crosses.
+2~ Ads | Advertisements | Commercials | Ad break | Adverts :: Not a show, but there's more of it on TV than anything else. We'll allow it.
+x Netflix | Stan | ABC | Channel 9 | Channel Nine | Foxtel | YouTube | Remote | Couch | Television | TV set :: That's where you watch it, not a kind of show.

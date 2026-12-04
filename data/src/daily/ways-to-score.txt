@@ -1,0 +1,120 @@
+id: ways-to-score
+text: Name a word for a score or scoring play in any sport.
+category: sport
+flavor: The scoreboard ticks over. Down in the deep, something keeps its own tally, and it is winning.
+rules: Any word for a score, point or scoring play from any sport, including score calls like tennis's deuce.
+---
+1 Goal | Goals | Gaol | Gole
+1 Try | Tries | Tri
+1 Point | Points | Pt
+1 Run | Runs
+1 Touchdown | TD | Touch down | Touchdowns
+1 Basket | Bucket | Baskets | Hoop
+1 Home run | Homer | Homerun | Home-run | Dinger
+1 Behind | Behinds
+1 Six | Sixer | Sixes | Six runs
+1 Four | Boundary | Fours | Four runs
+1 Ace | Aces | Hole in one | Hole-in-one
+1 Birdie | Birdy
+1 Strike | Strikes
+1 Bullseye | Bull's eye | Bull | Bulls eye | Bull's-eye
+2 Eagle
+2 Albatross | Double eagle
+2 Par
+2 Bogey | Bogie | Double bogey
+2 Spare | Spares
+2 Conversion | Converted try | Convert
+2 Penalty goal | Penalty kick goal
+2 Penalty | Penalty kick | Pen | Spot kick
+2 Penalty try
+2 Drop goal | Dropped goal
+2 Field goal | One-pointer
+2 Three-pointer | Three pointer | 3-pointer | Three | Trey
+2 Two-pointer | Two pointer | 2-pointer
+2 Slam dunk | Dunk | Slam
+2 Free throw | Foul shot | Free throws
+2 Lay-up | Layup | Lay up
+2 Alley-oop | Alley oop
+2 Hat-trick | Hat trick | Hattrick
+2 Century | Hundred | Ton | Double century
+2 Fifty | Half-century | Half century
+2 Duck | Golden duck
+2 Wicket | Wickets
+2 Grand slam
+2 Own goal | OG
+2 Golden goal
+2 Golden point
+2 Equaliser | Equalizer
+2 Free kick | Free-kick
+2 Header | Headed goal
+2 Love | Love all
+2 Deuce
+2 Advantage | Ad in | Ad out | Advantage in
+2+ Game | Set | Match
+2 Fifteen | Fifteen-love
+2 Thirty
+2 Forty
+2 180 | One hundred and eighty | One-eighty | Ton-eighty
+2 Double | Double top
+2 Treble | Triple | Triple twenty | Treble twenty
+2 Knockout | KO | Knock out
+2 Perfect 10 | Perfect ten | Perfect score
+2 Pot | Potted
+2 Break | Break of serve
+2 Maximum | 147 | Maximum break
+2 Extra point | PAT | Point after
+2 Two-point conversion
+2 Safety
+2 Super shot | Supershot
+2 Rushed behind
+2 Clean sheet | Shutout | Shut out
+3 Brace
+3 Tap-in | Tap in
+3 Bicycle kick | Overhead kick
+3 Volley | Volleyed goal
+3 Penalty shootout | Shootout
+3 Winner | Clean winner
+3 Match point | Set point | Break point | Championship point
+3 Tiebreak | Tie-break | Tiebreaker
+3 Bagel
+3 Breadstick
+3 Maiden | Maiden over
+3 Five-for | Five-wicket haul | Fifer | Michelle
+3 Extras | Sundries | Wide | No-ball | No ball | Bye | Leg bye
+3 Overthrow | Overthrows
+3 RBI | Run batted in
+3 Walk-off | Walk-off home run
+3 Inside-the-park home run
+3 And-one | And one | And 1
+3 Buzzer beater | Buzzer-beater
+3 Swish
+3 Jump shot
+3 Hook shot
+3 Turkey
+3 Perfect game | 300 game
+3 Nine-darter | Nine-dart finish
+3 Checkout
+3 Pick-six | Pick six
+3 Power-play goal | Power play goal
+3 Empty-netter | Empty net goal
+3 Short-handed goal
+3 TKO | Technical knockout
+3 Points decision | On points | Decision | Split decision
+3 Kill
+3 Block
+3 Touché | Touche | Hit | Touch
+3 Rounder | Half-rounder
+3 Gold | Inner ten | X | X-ring
+3 Shot | Shots
+3 Toucher
+3 Hoop point | Running a hoop | Peg out
+3 Steal
+3 Frame
+4 Supergoal | Super goal
+4 Hole out | Holed out
+4 Ippon
+4 Waza-ari
+4 Yuko
+2~ Catching the Snitch | Snitch | Golden Snitch :: Only on a broomstick, but 150 points is 150 points. We'll count it.
+6 Condor :: A golf score of four under par on one hole, like a hole in one on a par 5; only a handful have ever been recorded.
+x Win | Victory | Trophy | Medal | Foul | Offside | Draw | Tie | Loss :: That's a result or a rule, not a score.

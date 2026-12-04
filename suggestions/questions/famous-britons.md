@@ -1,0 +1,399 @@
+# Name a famous person from the United Kingdom.
+
+Question id: `famous-britons` · category: culture · source: `data/daily-more.json`
+
+Rules: Any well-known person from England, Scotland, Wales or Northern Ireland, living or historical, real people only.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (370 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (25)
+
+- King Charles — King Charles III | Charles III | Prince Charles | Charles
+- Queen Elizabeth II — Queen Elizabeth | Elizabeth II | The Queen | Queen Elizabeth the Second | Queen Lizzie
+- Princess Diana — Diana | Lady Di | Diana Spencer | Princess Di
+- Prince William — William | Prince of Wales
+- Prince Harry — Harry | Duke of Sussex
+- William Shakespeare — Shakespeare | Shakespear | Shakspeare | The Bard
+- Winston Churchill — Churchill | Winston Churchil
+- David Beckham — Beckham | Becks | David Bekham
+- J.K. Rowling — Rowling | Joanne Rowling | JK Rowlings
+- The Beatles
+- Paul McCartney — McCartney
+- John Lennon — Lennon | John Lenon
+- Ed Sheeran — Sheeran | Ed Sheerin
+- Adele — Adele Adkins
+- Harry Styles — Styles
+- David Attenborough — Attenborough | Sir David Attenborough | David Attenbrough
+- Isaac Newton — Newton | Sir Isaac Newton | Issac Newton
+- Charles Darwin — Darwin
+- Mr Bean — Rowan Atkinson | Rowan Atkinsen
+- Daniel Radcliffe — Radcliffe | Daniel Ratcliffe
+- Emma Watson — Emma Watsen
+- Gordon Ramsay — Ramsay | Gordon Ramsey
+- Elton John — Sir Elton John | Elton
+- Freddie Mercury — Freddy Mercury | Mercury
+- Lewis Hamilton — Hamilton | Louis Hamilton
+
+### Tier 2: common (169)
+
+- Kate Middleton — Catherine, Princess of Wales | Princess Kate | Kate | Catherine Middleton
+- Queen Victoria — Victoria
+- Henry VIII — Henry the Eighth | King Henry VIII | Henry 8th
+- Elizabeth I — Queen Elizabeth I | Elizabeth the First
+- Margaret Thatcher — Thatcher | Maggie Thatcher | The Iron Lady
+- Boris Johnson — Boris
+- Tony Blair — Blair
+- Keir Starmer — Starmer | Kier Starmer
+- Rishi Sunak — Sunak
+- Theresa May
+- David Cameron
+- Charles Dickens — Dickens
+- Jane Austen — Austen | Jane Austin
+- Roald Dahl — Dahl | Ronald Dahl
+- Agatha Christie — Christie | Agatha Christy
+- J.R.R. Tolkien — Tolkien | Tolkein
+- C.S. Lewis
+- Beatrix Potter
+- George Orwell — Orwell
+- Lewis Carroll — Lewis Caroll
+- Enid Blyton
+- David Walliams — Walliams
+- Julia Donaldson
+- Terry Pratchett
+- Arthur Conan Doyle — Conan Doyle | Sir Arthur Conan Doyle
+- Robert Louis Stevenson
+- Charlotte Brontë
+- Emily Brontë
+- Mary Shelley
+- Ian Fleming
+- Stephen Hawking — Hawking | Steven Hawking
+- Alan Turing — Turing
+- Alexander Fleming
+- Florence Nightingale — Nightingale
+- Ada Lovelace
+- Tim Berners-Lee
+- Michael Faraday — Faraday
+- Rosalind Franklin
+- Jane Goodall
+- Isambard Kingdom Brunel — Brunel
+- James Watt
+- Alexander Graham Bell
+- Edward Jenner
+- John Logie Baird
+- Captain James Cook — Captain Cook | James Cook
+- Ernest Shackleton — Shackleton
+- Robert Falcon Scott — Captain Scott | Scott of the Antarctic
+- Rupert Grint
+- Tom Holland
+- Benedict Cumberbatch — Cumberbatch
+- Judi Dench
+- Helen Mirren
+- Maggie Smith
+- Ian McKellen — Sir Ian McKellen
+- Patrick Stewart
+- Anthony Hopkins
+- Michael Caine
+- Sean Connery
+- Daniel Craig
+- Hugh Grant
+- Kate Winslet
+- Keira Knightley
+- Emma Thompson
+- Idris Elba
+- Henry Cavill
+- Tom Hiddleston
+- Orlando Bloom
+- Jude Law
+- Colin Firth
+- Gary Oldman
+- Christian Bale
+- Charlie Chaplin — Chaplin
+- Alfred Hitchcock — Hitchcock
+- Julie Andrews
+- Millie Bobby Brown
+- Florence Pugh
+- Dev Patel
+- Olivia Colman
+- Ricky Gervais
+- John Cleese
+- Stephen Fry
+- James Corden
+- Simon Cowell
+- Jamie Oliver
+- Nigella Lawson
+- Mary Berry
+- Paul Hollywood
+- Ringo Starr
+- George Harrison
+- David Bowie — Bowie
+- Mick Jagger — Jagger
+- Dua Lipa
+- Amy Winehouse
+- Sting
+- Robbie Williams
+- Rod Stewart
+- Tom Jones
+- Victoria Beckham — Posh Spice
+- Stormzy
+- Lewis Capaldi
+- Sam Smith
+- Ozzy Osbourne — Ozzy
+- Phil Collins
+- Eric Clapton
+- Shirley Bassey
+- Andy Murray
+- Emma Raducanu
+- Wayne Rooney — Rooney
+- Harry Kane
+- Jude Bellingham
+- Bukayo Saka
+- Gareth Bale
+- Mo Farah
+- Jessica Ennis-Hill — Jessica Ennis
+- Bradley Wiggins
+- Chris Hoy
+- Tom Daley
+- Steve Redgrave
+- Daley Thompson
+- Sebastian Coe — Seb Coe
+- Paula Radcliffe
+- Kelly Holmes
+- Jonny Wilkinson
+- Ben Stokes
+- Joe Root
+- Freddie Flintoff — Andrew Flintoff | Flintoff
+- Ian Botham
+- Jenson Button
+- Nigel Mansell
+- Stirling Moss
+- Lando Norris
+- George Russell
+- Rory McIlroy
+- Tyson Fury
+- Anthony Joshua
+- Ronnie O'Sullivan
+- Bobby Charlton
+- Bobby Moore
+- Gary Lineker
+- Steven Gerrard
+- Frank Lampard
+- Alan Shearer
+- Banksy
+- Guy Fawkes
+- William Wallace
+- Robert the Bruce
+- Richard the Lionheart — Richard I
+- Oliver Cromwell — Cromwell
+- Bear Grylls
+- Richard Branson
+- James Dyson
+- Kate Moss
+- Naomi Campbell
+- Twiggy
+- Vivienne Westwood
+- Princess Anne
+- Prince Philip
+- Princess Margaret
+- King George VI — George VI
+- Anne Boleyn
+- Richard III
+- Boudica — Boadicea
+- Henry V
+- King Alfred — Alfred the Great
+- Emmeline Pankhurst — Pankhurst
+- Charles Babbage
+- Peter Higgs
+- Joseph Lister
+- Dylan Thomas
+
+### Tier 3: known to fans (174)
+
+- Thomas Gainsborough
+- J.M.W. Turner — William Turner
+- John Constable
+- David Hockney
+- L.S. Lowry
+- Damien Hirst
+- Christopher Wren
+- Capability Brown
+- Lord Byron — Byron
+- Percy Shelley
+- John Keats — Keats
+- William Wordsworth — Wordsworth
+- Robert Burns — Rabbie Burns
+- Geoffrey Chaucer — Chaucer
+- Thomas Hardy
+- Virginia Woolf
+- Kazuo Ishiguro
+- Philip Pullman
+- Michael Morpurgo
+- Jacqueline Wilson
+- Anthony Horowitz
+- Neil Gaiman
+- Douglas Adams
+- A.A. Milne — AA Milne
+- Rudyard Kipling — Kipling
+- H.G. Wells
+- Aldous Huxley
+- Dick Turpin
+- Francis Drake — Sir Francis Drake
+- Walter Raleigh — Sir Walter Raleigh
+- Horatio Nelson — Admiral Nelson | Lord Nelson
+- Duke of Wellington — Wellington
+- Mary, Queen of Scots
+- Edith Cavell
+- Grace Darling
+- Elizabeth Fry
+- Rowland Hill
+- George Stephenson
+- Richard Trevithick
+- Frank Whittle
+- Dorothy Hodgkin
+- Paul Dirac
+- James Clerk Maxwell
+- Joseph Banks
+- Francis Crick
+- Brian Cox
+- Patrick Moore
+- Richard Dawkins
+- Eddie Redmayne
+- Daniel Day-Lewis
+- Ralph Fiennes
+- Kenneth Branagh
+- Emily Blunt
+- Carey Mulligan
+- Kate Beckinsale
+- Jason Statham
+- Tom Hardy
+- Andrew Garfield
+- Robert Pattinson
+- Matt Smith
+- David Tennant
+- Peter Capaldi
+- Jodie Whittaker
+- Ncuti Gatwa
+- Martin Freeman
+- Simon Pegg
+- Nick Frost
+- Sacha Baron Cohen
+- David Mitchell
+- Jimmy Carr
+- Michael McIntyre
+- Lenny Henry
+- Dawn French
+- Joanna Lumley
+- Billy Connolly
+- Ewan McGregor
+- Gerard Butler
+- James McAvoy
+- Karen Gillan
+- Catherine Zeta-Jones
+- Christopher Nolan
+- Ridley Scott
+- Guy Ritchie
+- Danny Boyle
+- Sam Mendes
+- Andrew Lloyd Webber
+- George Michael
+- Annie Lennox
+- Bonnie Tyler
+- Cliff Richard
+- Rita Ora
+- Ellie Goulding
+- Jess Glynne
+- Olly Murs
+- Cheryl — Cheryl Cole
+- Geri Halliwell — Ginger Spice
+- Mel B — Scary Spice
+- Mel C — Sporty Spice
+- Emma Bunton — Baby Spice
+- Noel Gallagher
+- Liam Gallagher
+- Chris Martin
+- Thom Yorke
+- Mark Ronson
+- Calvin Harris
+- Raye
+- Central Cee
+- Dave
+- Ant and Dec — Ant McPartlin | Declan Donnelly
+- Holly Willoughby
+- Piers Morgan
+- Gary Barlow
+- Joe Wicks
+- Paul Scholes
+- Ryan Giggs
+- Kenny Dalglish
+- Gareth Southgate
+- Paul Gascoigne — Gazza
+- Kevin Keegan
+- Raheem Sterling
+- Marcus Rashford
+- Phil Foden
+- Declan Rice
+- Jack Grealish
+- Jordan Pickford
+- Leah Williamson
+- Lucy Bronze
+- Beth Mead
+- Chloe Kelly
+- Mary Earps
+- Tim Henman
+- Fred Perry
+- Virginia Wade
+- Jack Draper
+- Katie Boulter
+- Laura Trott — Laura Kenny
+- Jason Kenny
+- Mark Cavendish
+- Chris Froome
+- Geraint Thomas
+- Adam Peaty
+- Rebecca Adlington
+- Max Whitlock
+- Ellie Simmonds
+- Tanni Grey-Thompson
+- Denise Lewis
+- Linford Christie
+- Colin Jackson
+- Steve Ovett
+- Roger Bannister
+- Nick Faldo
+- Justin Rose
+- Tommy Fleetwood
+- Frank Bruno
+- Joe Calzaghe
+- Ricky Hatton
+- Steve Davis
+- Stephen Hendry
+- Judd Trump
+- Phil Taylor
+- Luke Littler
+- Martin Johnson
+- Gareth Edwards
+- Jim Clark
+- Jackie Stewart
+- James Hunt
+- Damon Hill
+- Graham Hill
+- Lord Sugar — Alan Sugar
+- Stella McCartney
+- Alexander McQueen
+- Mary Quant
+- Darcey Bussell
+- Torvill and Dean — Jayne Torvill | Christopher Dean
+
+### Tier 6: rare jackpots (2)
+
+- John Harrison
+- Mary Anning
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Hugh Jackman | Taylor Swift | Tom Hanks | Barack Obama | Justin Bieber | Bono | Conor McGregor | Celine Dion — "Famous, but not from the UK."

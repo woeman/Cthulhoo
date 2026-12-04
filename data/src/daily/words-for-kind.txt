@@ -1,0 +1,63 @@
+id: words-for-kind
+text: Name a word that means "kind", as in nice to others.
+category: language
+flavor: A hand reaches out of the dark to steady you. Be grateful. Do not ask whose hand it is.
+rules: Any English adjective or set phrase, including Aussie and British slang, that means kind, caring or generous to others.
+---
+1 Nice | Nise
+1 Caring | Careing | Carring
+1 Generous | Generus | Genorous | Generouse
+1 Friendly | Freindly | Frendly | Friendley
+1 Gentle | Gentel | Gentil
+1 Thoughtful | Thoughtfull | Thotful | Thougthful
+1 Helpful | Helpfull | Helpfu
+1 Sweet | Sweeet
+1 Considerate | Considerat | Concidirate | Considerite
+1 Compassionate | Compassionat | Compasionate | Compassionite
+2 Warm | Warm-hearted | Warmhearted | Warm hearted
+2 Kind-hearted | Kindhearted | Kind hearted
+2 Big-hearted | Bighearted | Big hearted
+2 Good-hearted | Goodhearted | Good hearted | Heart of gold | Has a heart of gold
+2 Soft-hearted | Softhearted | Soft hearted | Tender-hearted | Tenderhearted
+2 Benevolent | Benevolant | Benevelent
+2 Charitable | Charitible
+2 Giving
+2 Unselfish | Selfless | Self-less
+2 Sympathetic | Simpathetic | Sympathetick
+2 Empathetic | Empathic | Empathetick
+2 Understanding
+2 Loving | Lovin
+2 Affectionate | Affectionite | Afectionate
+2 Tender
+2 Good | Good-natured | Good natured | Goodnatured
+2 Kindly
+2 Polite | Pollite
+2 Courteous | Curteous | Courtious
+2 Gracious | Gratious
+2 Humane | Humain
+2 Decent | Decant
+2 Lovely | Lovley
+2 Neighbourly | Neighborly | Neighbourley
+2 Hospitable | Hospitible | Welcoming
+2 Patient | Pacient
+2 Supportive | Supportiv
+2 Good Samaritan | Samaritan
+2 Angelic | Angel | An angel | Angelick
+2 Altruistic | Altruistick
+2 Philanthropic | Philanthropick
+2 Obliging | Accommodating
+2 Attentive
+2 Good egg | A good egg | Good sort | A good sort | Top bloke | Diamond | Gem | A gem | Salt of the earth
+2 Sweetheart | Sweetie | Darling | Dear | A dear | Treasure | A treasure
+3 Magnanimous | Magnanimus
+3 Munificent | Bountiful | Bounteous
+3 Beneficent
+3 Clement | Lenient | Merciful
+3 Solicitous
+3 Amiable | Amicable | Affable | Genial | Cordial
+3 Avuncular
+3 Openhanded | Open-handed | Free-handed
+3 Mensch | Mensh
+6 Eleemosynary :: A real word meaning charitable or given as charity, from the Greek "eleemosyne", pity or alms. It also gave English the word alms.
+x Mean | Cruel | Nasty | Unkind | Selfish :: That is the opposite. Even the deep has better manners.
+x Type | Sort :: That is "kind" as in a type of thing. We meant the nice meaning.

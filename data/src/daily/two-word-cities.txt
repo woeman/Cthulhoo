@@ -1,0 +1,38 @@
+id: two-word-cities
+text: Name a city or large town whose name is two or more words.
+category: geography
+flavor: Some names need two breaths to say. The sunken towns below need three, and nobody finishes the last.
+rules: Any real city or large town whose usual English name has two or more separate words (New York, Gold Coast, Hong Kong). Hyphenated names count too.
+---
+1 New York | New York City | NYC | Newyork | New Yourk
+1 Los Angeles | LA | L.A. | Los Angelas | Los Angles
+1 Hong Kong | Hongkong | Hong Kon
+1 Gold Coast | Goldcoast | The Gold Coast
+1 San Francisco | San Fran | Frisco | San Fransisco | San Francisco City
+1 Las Vegas | Vegas | Las Vagas
+1 Rio de Janeiro | Rio | Rio de Janiero | Rio De Janero
+1 Buenos Aires | Buenos Ares | Buenos Aries
+1 Cape Town | Capetown | Cape Twon
+1 Kuala Lumpur | KL | Kuala Lumper | Kualalumpur
+1 Mexico City | Ciudad de Mexico | CDMX
+1 Alice Springs | Alice | Alice Spring
+2+ New Delhi | New Orleans | San Diego | San Jose | San Antonio | Salt Lake City / Salt Lake | St Louis / Saint Louis | St Petersburg / Saint Petersburg / St. Petersburg | Abu Dhabi | Tel Aviv / Tel Aviv-Yafo
+2+ Sunshine Coast | Central Coast | Wagga Wagga / Wagga | Coffs Harbour | Byron Bay | Hervey Bay | Mount Gambier | Broken Hill | Mount Isa | Palmerston North | Port Macquarie | Port Augusta | Port Lincoln | Port Hedland | Port Pirie
+2+ Ho Chi Minh City / Saigon / Ho Chi Minh | Phnom Penh | Sao Paulo / São Paulo | Santo Domingo | Panama City | Guatemala City | Kuwait City | Vatican City | Quebec City
+2+ Kansas City | Oklahoma City | Jersey City | Atlantic City | Carson City | Long Beach | Santa Monica | Santa Barbara | Santa Fe | Santa Cruz | Palm Springs | Palm Beach | West Palm Beach | Fort Worth | Fort Lauderdale | El Paso | Baton Rouge | Little Rock | Des Moines | Corpus Christi | Virginia Beach | Colorado Springs | Grand Rapids | Green Bay | Ann Arbor
+2+ Port Moresby | Port Louis | Port Vila | Port of Spain | Port-au-Prince | Port Elizabeth | Port Said | Port Harcourt
+3+ Addis Ababa | Dar es Salaam | Porto Novo / Porto-Novo | La Paz | San Salvador | San Juan | Santa Cruz de Tenerife | Las Palmas | Santiago de Chile | Belo Horizonte | Porto Alegre
+3+ Kota Kinabalu | Bandar Seri Begawan | Ulan Bator / Ulaanbaatar | Nur-Sultan | Chiang Mai | Siem Reap | Da Nang | Hai Phong
+3+ Milton Keynes | Newcastle upon Tyne | Stoke-on-Trent / Stoke on Trent | Kingston upon Hull / Hull | Southend-on-Sea | Stratford-upon-Avon | Weston-super-Mare | St Andrews | St Albans | St Ives | St Davids | Bury St Edmunds | Tunbridge Wells | Royal Leamington Spa
+3+ Frankfurt am Main | Baden-Baden | Aix-en-Provence | Le Havre | Le Mans | La Rochelle | Saint-Tropez / St Tropez | Monte Carlo | San Sebastian | San Marino | La Coruna / A Coruna
+3+ Den Haag / The Hague | Den Bosch
+3+ Woy Woy | Kurri Kurri | Batemans Bay | Nelson Bay | Lakes Entrance | Victor Harbor | Glen Innes | Swan Hill | Surfers Paradise | Charters Towers | Kalgoorlie-Boulder | Tennant Creek | Mount Barker | Murray Bridge | George Town | New Norfolk
+3+ Sharm el-Sheikh / Sharm El Sheikh
+3+ Las Cruces | Santa Clarita | Rancho Cucamonga | Thousand Oaks | Daly City | Redwood City | Sioux Falls | Cedar Rapids | Fort Wayne | South Bend | Bowling Green | Boca Raton | Coral Gables | Key West | Myrtle Beach | Hilton Head | Saint Paul / St Paul | Twin Falls | Idaho Falls | Great Falls | Rapid City | Bar Harbor
+3+ Thunder Bay | Niagara Falls | Prince George | Red Deer | Medicine Hat | Grande Prairie | St John's | Saint John | Trois-Rivieres / Trois-Rivières
+3+ New Plymouth | Upper Hutt | Lower Hutt | Te Awamutu | Te Anau
+3+ Bandar Abbas | Ras al-Khaimah / Ras Al Khaimah | Umm al-Quwain | Al Ain
+3+ Kota Bharu | Johor Bahru | Petaling Jaya | Shah Alam | Alor Setar | Kuala Terengganu
+6 Truth or Consequences | Truth or Consequences New Mexico :: This New Mexico city renamed itself after a radio quiz show in 1950, after the host offered to broadcast from any town that took its name.
+6 Krung Thep Maha Nakhon | Krung Thep :: Bangkok's ceremonial Thai name, Krung Thep Maha Nakhon and many more words, is often listed as the longest city name in the world.
+x Sydney | Melbourne | Brisbane | Perth | Paris | London | Tokyo :: That's a one-word name.

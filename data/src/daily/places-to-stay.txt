@@ -1,0 +1,90 @@
+id: places-to-stay
+text: Name a kind of place you can pay to stay the night.
+category: misc
+flavor: Vacancy, flickers the sign above the drowned inn. Check-in is any time. Check-out has never been tried.
+rules: Any kind of paid accommodation for travellers, by its general type (not a particular brand or hotel name).
+---
+1 Hotel | Hotels | Hotell | Hotal
+1 Motel | Motels | Motor inn | Motor lodge
+1 Hostel | Hostels | Youth hostel | Backpackers | Backpacker hostel | YHA
+1 Airbnb | Air bnb | AirBnB | Holiday rental | Holiday house | Holiday home | Short-term rental | Stayz | Vrbo
+1 Bed and breakfast | B&B | B and B | Bed & breakfast | BnB | Guesthouse | Guest house
+1 Caravan park | Caravan parks | Holiday park | Tourist park | Trailer park | RV park
+1 Campsite | Campground | Camping ground | Camping | Camp site | Campsites | Tent site
+1 Resort | Resorts | Holiday resort | Beach resort | All-inclusive resort | Ski resort
+2 Cabin | Cabins | Log cabin | Holiday cabin
+2 Cottage | Cottages | Holiday cottage | Farm cottage
+2 Inn | Inns | Pub | Pub room | Country pub | Tavern
+2 Lodge | Lodges | Ski lodge | Hunting lodge | Safari lodge | Mountain lodge
+2 Apartment | Serviced apartment | Apartments | Holiday apartment | Apartment hotel | Aparthotel
+2 Villa | Villas | Holiday villa
+2 Chalet | Chalets | Ski chalet
+2 Cruise ship | Cruise | Cabin on a ship | Ship cabin | Stateroom
+2 Sleeper train | Overnight train | Train sleeper | Sleeper carriage | Sleeper car
+2 Glamping | Glamping tent | Safari tent | Bell tent | Yurt | Yurts
+2 Treehouse | Tree house | Treehouses
+2 Houseboat | House boat | Houseboats | Canal boat | Narrowboat
+2 Farm stay | Farmstay | Station stay | Homestead | Farmhouse
+2 Homestay | Home stay | Host family
+2 Boutique hotel | Boutique hotels | Luxury hotel | Five-star hotel | 5 star hotel | Budget hotel
+2 Capsule hotel | Capsule hotels | Pod hotel | Sleep pod | Sleeping pod
+2 Ryokan | Ryokans | Japanese inn
+2 Castle | Castle hotel | Chateau | Château | Manor house | Country house | Stately home
+2 Lighthouse | Lighthouse keeper's cottage | Lighthouse cottage
+2 Igloo | Ice hotel | Igloo hotel | Glass igloo
+2 Campervan | Camper van | Motorhome | RV | Caravan | Camper
+2 Bungalow | Bungalows | Beach bungalow | Overwater bungalow | Beach hut | Beach shack | Shack
+2 Hotel suite | Suite | Penthouse | Presidential suite | Honeymoon suite
+2 Airport hotel | Transit hotel | Airport lounge | Sleep lounge
+2 Dorm | Dormitory | Dorms | Dorm room | Bunk room | Bunkhouse | Bunk house
+2 Boarding house | Rooming house | Lodging house | Lodgings | Digs
+2 Retreat | Wellness retreat | Spa resort | Spa hotel | Yoga retreat | Health retreat
+2 Eco lodge | Ecolodge | Eco-lodge | Eco resort
+2 Hut | Huts | Mountain hut | Alpine hut | Bush hut | Refuge | Mountain refuge
+2 Hotel room | Room | Rooms | Double room | Twin room | Family room | Single room
+2 Holiday camp | Summer camp | Camp | School camp | Camp cabins
+2 University college | College room | Student accommodation | Student hall | Halls of residence
+2 Shearers' quarters | Shearers quarters | Station accommodation
+3 Pension | Pensione | Pensión
+3 Riad | Riads
+3 Hacienda | Haciendas | Estancia | Finca
+3 Agriturismo | Farm holiday
+3 Parador | Paradores
+3 Monastery | Monastery stay | Convent | Temple stay | Temple lodging | Shukubo | Abbey
+3 Hanok stay | Hanok
+3 Minshuku
+3 Gite | Gîte | Gites | Gîtes
+3 Rifugio | Rifugios
+3 Dude ranch | Ranch | Guest ranch
+3 Safari camp | Tented camp | Game lodge
+3 Wilderness lodge | Fishing lodge | Fishing camp
+3 Train hotel | Railway carriage stay | Train carriage | Caboose
+3 Shepherd's hut | Shepherds hut | Shepherd hut
+3 Tiny house | Tiny home | Tiny houses
+3 Pod | Camping pod | Glamping pod | Pods
+3 Shipping container | Container hotel | Container home
+3 Bothy | Bothies
+3 Manga cafe | Internet cafe | Manga kissa
+3 Motor camp | Holiday park cabin | Park cabin
+3 Roadhouse | Roadhouse motel | Truck stop
+3 Cattle station | Sheep station | Outback station
+3 Underground hotel | Dugout | Underground home | Coober Pedy dugout
+3 Floating hotel | Floating villa | Floating cabin
+3 Bubble tent | Bubble hotel | Dome | Geodesic dome | Eco dome
+3 Overnight ferry | Ferry cabin | Spirit of Tasmania cabin
+3 Hostel pod | Private room | Ensuite room
+3 Wine estate | Vineyard stay | Winery accommodation
+3 Island resort | Private island | Overwater villa
+3 Heritage hotel | Historic hotel | Grand hotel | Palace hotel | Palace
+3 Hotel ship | Boatel | Botel
+3 Tipi | Teepee | Tepee | Wigwam
+3 Cave hotel | Cave house | Cave
+3 Hammock | Hammock camping | Swag
+3 Lighthouse hotel | Fort | Fort hotel | Tower stay
+3 Observatory | Stargazing lodge
+3 Zoo stay | Zoo lodge
+4 Posada | Posadas
+4 Dak bungalow | Rest house | Circuit house
+4 Coaching inn | Coaching inns
+6 Caravanserai | Caravansary | Caravansarai :: A roadside inn along old trade routes like the Silk Road, where camel caravans rested overnight around a big open courtyard.
+x Home | House | My house | Grandma's house :: Lovely, but not a place you pay to stay.

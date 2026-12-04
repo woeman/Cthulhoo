@@ -1,0 +1,67 @@
+id: things-on-a-receipt
+text: Name something printed on a shop receipt.
+category: misc
+flavor: A long paper strip curls out of the machine, still warm. It lists everything you ever bought from the deep.
+rules: Anything usually printed on a shop, cafe or supermarket receipt or tax invoice.
+---
+1 Total | Total price | Grand total | Amount | Total amount | Totle
+1 Date | Date of purchase | Purchase date
+1 Time | Time of purchase
+1 Price | Prices | Item prices | Cost
+1 Items | Item | Products | Items bought | List of items | Things you bought
+1 Store name | Shop name | Business name | Name of the shop | Name of the store | Shop's name
+1 GST | Tax | Sales tax | VAT | GST included | Includes GST | Goods and services tax | G.S.T.
+1 Change | Change given | Your change
+2 Address | Store address | Shop address
+2 Phone number | Store phone number | Phone
+2 ABN | Australian Business Number | A.B.N. | Business number
+2 Barcode | Bar code | QR code | Barcodes
+2 Receipt number | Transaction number | Invoice number | Docket number | Reference number | Order number
+2 Subtotal | Sub-total | Sub total
+2 Discount | Discounts | Savings | You saved | Total savings | Specials
+2 Payment method | Card | Cash | EFTPOS | Eftpos | Credit card | Debit card | Card type | Paid by card
+2 Card number | Last four digits | Last 4 digits | Masked card number
+2 Quantity | Qty | Number of items | Item count
+2 Tax invoice
+2 Logo | Store logo | Shop logo
+2 Thank you | Thank you for shopping | Thanks | Thank you message | Thank you for shopping with us | Come again
+2 Return policy | Refund policy | Returns policy | Exchange policy | Returns info
+2 Cashier | Cashier name | Served by | Staff name | Operator | Register number | Till number | Checkout number
+2 Website | Web address | URL
+2 Loyalty points | Points | Rewards points | Points earned | Points balance | Member number
+2 Cash tendered | Amount tendered | Tendered | Amount paid
+2 Approved | Approval code | Authorisation code | Auth code | Accepted
+2 Rounding | Rounding adjustment
+3 Weight | Price per kilo | Price per kg | Kilograms | Unit price
+3 Surcharge | Card surcharge | Card fee | Public holiday surcharge
+3 Tip | Gratuity | Service charge
+3 Table number
+3 Survey | Feedback survey | Rate us | Customer survey | Win a prize
+3 Coupon | Voucher | Discount voucher | Fuel voucher | Docket
+3 Opening hours | Trading hours
+3 Store number | Branch number
+3 Social media | Instagram | Facebook | Social media handle
+3 Promotion | Promo | Advert | Ad | Special offer
+3 Gift card balance | Gift card | Remaining balance
+3 Terminal ID | Terminal number | Merchant ID | Merchant number | TID | MID
+3 Account type | Cheque | Savings account | Credit account
+3 Contactless | Tap | Tap and go | PayWave | PayPass
+3 Customer copy | Merchant copy | Copy
+3 Delivery fee | Delivery charge | Shipping
+3 Deposit | Container deposit
+3 Item codes | Product codes | SKU | PLU | Product numbers
+3 Order type | Dine in | Takeaway | Take away
+3 Price check | Price match
+3 Refund | Refunded | Credit
+3 Layby | Lay-by | Balance owing
+4 Warranty | Warranty information | Keep for warranty
+4 Tax rate | 10% | 10 percent
+4 Asterisk | GST-free items marked | Star next to item
+4 Bag fee | Shopping bag | Bags
+4 Transaction type | Purchase | Sale
+4 Signature | Sign here | Signature line
+4 Duplicate | Reprint | Duplicate receipt
+4 Pump number | Fuel type | Litres
+6 Merchant category code :: A four-digit code given to each kind of business by the card networks; it is how a bank knows whether you paid a cafe, a chemist or a servo.
+x Money | Coins | Notes :: That is what you hand over. What is printed on the paper?
+x Bag :: You carry it home in that. What is printed on the slip?

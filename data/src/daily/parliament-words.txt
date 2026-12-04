@@ -1,0 +1,105 @@
+id: parliament-words
+text: Name a word or phrase used about how parliament works.
+category: history
+flavor: In the drowned chamber the bells still ring for a vote, and the benches fill with members who never left.
+rules: Any common word or phrase for parliament's parts, processes, documents or customs (not the names of particular politicians).
+---
+1 Bill | Bills | Bil
+1 Law | Laws | Act | Acts | Act of Parliament | Legislation | Legislations
+1 Vote | Votes | Voting | Vote on a bill
+1 Debate | Debates | Debating | Debait
+1 Question time | Questions without notice | Question Time
+1 Prime Minister | PM | Premier | Prime minster | Primeminister
+1 Opposition | The Opposition | Opposition leader | Leader of the Opposition | Opposition Leader | Oposition
+1 Government | Govt | Gov | The government | Goverment | Govenment
+1 Speaker | The Speaker | Mr Speaker | Madam Speaker | Speaker of the House
+2 Senate | Senators | Senator | Upper house | Upper House | Legislative Council
+2 House of Representatives | Lower house | Lower House | House of Reps | The House | Legislative Assembly | House of Commons
+2 Minister | Ministers | Cabinet minister | Cabinet | Ministry
+2 Backbencher | Backbenchers | Backbench | Back bench | Backbenches
+2 Frontbencher | Frontbenchers | Frontbench | Front bench | Shadow minister | Shadow cabinet | Shadow ministry
+2 Crossbench | Crossbenchers | Crossbencher | Cross bench | Independents | Independent
+2 Member of Parliament | MP | MPs | Member | Members | Member of parliament | Local member
+2 First reading | Second reading | Third reading | Reading | Readings
+2 Amendment | Amendments | Amend
+2 Motion | Motions | Move a motion
+2 Division | Divisions | Call a division | Ring the bells | Division bells | Bells
+2 Majority | Minority government | Hung parliament | Majority government
+2 Coalition | Coalitions | Coalition government
+2 Party | Political party | Parties | Political parties | Party room
+2 Whip | Whips | Party whip | Chief whip
+2 Hansard | Hansard record | Parliamentary record
+2 Committee | Committees | Senate committee | Senate estimates | Estimates | Inquiry | Inquiries
+2 Budget | Budget night | Budget speech | Federal budget
+2 Election | Elections | Federal election | General election | Polls
+2 Electorate | Electorates | Seat | Seats | Constituency | Division of | Marginal seat | Safe seat
+2 Royal assent | Assent | Governor-General | Governor General | Governor
+2 Constitution | The Constitution | Constitutional
+2 Referendum | Referendums | Referenda | Plebiscite
+2 Maiden speech | First speech | Inaugural speech
+2 Point of order | Points of order
+2 Sitting | Sittings | Sitting day | Sitting week | Sitting days
+2 Recess | Parliamentary recess | Winter break | Rise | Parliament rises
+2 Gallery | Public gallery | Press gallery | Visitors gallery | Galleries
+2 Mace | The mace | Black Rod | Usher of the Black Rod | Serjeant-at-Arms | Sergeant at arms
+2 Despatch box | Dispatch box | Despatch boxes
+2 Filibuster | Filibusters | Filibustering
+2 Conscience vote | Free vote
+2 Leader of the House | Manager of Opposition Business
+2 Dissolution | Dissolve parliament | Prorogue | Prorogation | Double dissolution
+2 Treasurer | Chancellor | Chancellor of the Exchequer
+2 Minister for | Portfolio | Portfolios
+2 Spill | Leadership spill | Leadership challenge | Party room ballot
+2 No confidence | No-confidence motion | Vote of no confidence | Censure | Censure motion
+2 Suspended | Suspension | Named | Thrown out | Ejected | Sin bin | Standing order 94a | 94a
+2 Parliament House | Houses of Parliament | Capitol | Chamber | Chambers
+2 Order | Order order | Order! Order!
+3 Hear hear | Hear, hear
+3 Standing orders | Standing order
+3 Gag | Guillotine | Closure motion | Gag motion
+3 Quorum | Quorum call
+3 Pairs | Pairing | Pair
+3 Tabled | Tabling | Table a document | Table
+3 Explanatory memorandum | Second reading speech
+3 Private member's bill | Private members bill | Private members' bill
+3 Money bill | Appropriation bill | Supply | Supply bill | Blocking supply
+3 Delegated legislation | Regulations | Regulation | Disallowance
+3 Bicameral | Unicameral | Two houses
+3 Westminster system | Westminster | Responsible government
+3 Separation of powers | Executive | Legislature | Judiciary
+3 Caucus | Party meeting
+3 Quota | Preferences | Preferential voting | Proportional representation
+3 Pecuniary interests | Register of interests | Declaration of interests
+3 Parliamentary privilege | Privilege
+3 Matter of public importance | MPI | Urgency motion
+3 Adjournment debate | Adjournment | Adjourned
+3 Notice paper | Daily program | Order of business | Business paper
+3 Petition | Petitions | E-petition
+3 Grievance debate | Members' statements | Ninety second statements | 90 second statements
+3 Dorothy Dixer | Dorothy Dix | Dixer
+3 Clerk | Clerk of the House | Clerk of the Senate | Clerks
+3 Usher | Attendants | Chamber attendants
+3 Bar of the House | The Bar
+3 Opening of Parliament | Opening ceremony | Speech from the throne | King's Speech | Governor-General's speech
+3 Oath of allegiance | Affirmation | Swearing in | Sworn in
+3 Caretaker period | Caretaker government | Caretaker mode
+3 Hansard reporter | Parliamentary reporter
+3 Joint sitting | Joint committee
+3 Casting vote | Deciding vote
+3 Leave of the House | By leave | Seek leave
+3 Sunset clause | Sunset provision
+3 Consideration in detail | Committee of the whole | Committee stage
+4 Third reading debate | Report stage
+4 Ayes and noes | Ayes | Noes | The ayes have it | The noes have it
+4 Tellers | Teller
+4 Deputy Speaker | Chair of committees | President of the Senate | Deputy President
+4 Hybrid bill | Omnibus bill | Omnibus
+4 Shuttle | Navette | Ping-pong
+4 Legislative instrument | Statutory instrument
+4 Crossing the floor | Cross the floor
+4 Hansard Society
+4 Contempt of parliament
+4 Writ | Writs | Issue the writs
+6 Ten minute rule bill :: A UK House of Commons custom: a backbencher gets ten minutes to argue for a new bill; few become law but they often grab headlines.
+x Court | Judge | Jury | Police :: That's the courts and police, not parliament.
+x King | Queen | Monarch | Royal family :: The Crown gives assent, but which parliament word?

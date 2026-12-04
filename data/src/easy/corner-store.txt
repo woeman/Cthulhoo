@@ -1,0 +1,99 @@
+id: corner-store
+text: Name something you can buy at a corner shop or milk bar.
+category: misc
+flavor: The little shop on the corner never closes. The bell rings when you enter, and again when something else does.
+rules: Anything commonly sold at a small local corner shop, milk bar, convenience store or deli.
+---
+1 Milk | Milks | Carton of milk | Bottle of milk | Mylk | Chocolate milk | Flavoured milk | Iced coffee
+1 Bread | Loaf of bread | Bred | White bread | Bread rolls | Rolls | Brown bread | Wholemeal bread
+1 Lollies | Lolly | Lollys | Sweets | Candy | Mixed lollies | Lolly bag | Bag of lollies | Lollie
+1 Chocolate | Chocolates | Choc | Chocolate bar | Chocolate bars | Choclate | Chocolat | Freddo
+1 Ice cream | Ice-cream | Icecream | Ice creams | Icy pole | Icypole | Ice block | Paddle pop | Ice lolly | Ice blocks | Golden Gaytime | Cornetto | Magnum
+1 Chips | Crisps | Packet of chips | Potato chips | Chippies | Chip
+1 Soft drink | Soft drinks | Soda | Fizzy drink | Coke | Cola | Lemonade | Pop | Can of drink | Softdrink
+1 Newspaper | Newspapers | Paper | The paper | Newspapper
+1 Eggs | Egg | Dozen eggs | Carton of eggs
+1 Water | Bottled water | Bottle of water | Water bottle
+2 Butter | Margarine | Marg
+2 Cheese | Cheeses | Sliced cheese | Cheese slices
+2 Ham | Sliced ham | Devon | Fritz | Salami | Deli meats | Cold meats
+2 Juice | Juices | Orange juice | Apple juice | Juice box | Popper | Poppers
+2 Sandwiches | Sandwich | Sandwhich | Sangas | Sanga | Toasted sandwich | Toastie | Toasties
+2 Pies | Pie | Meat pie | Meat pies | Party pies
+2 Sausage rolls | Sausage roll | Sausage rools
+2 Hot chips | Chips and gravy | Potato scallops | Scallops | Potato cakes
+2 Milkshake | Milkshakes | Milk shake | Thickshake | Thick shake | Spider | Malted milkshake
+2 Coffee | Coffees | Instant coffee | Tin of coffee | Cappuccino | Flat white
+2 Tea | Tea bags | Teabags | Box of tea
+2 Sugar | Bag of sugar | Suger
+2 Biscuits | Biscuit | Bickies | Cookies | Cookie | Tim Tams | Tim Tam | Arnotts
+2 Cereal | Cereals | Breakfast cereal | Corn flakes | Weet-Bix | Weetbix | Weeties
+2 Tinned food | Canned food | Tins | Tin of beans | Baked beans | Spaghetti in a tin | Tinned tomatoes | Tuna | Tin of tuna | Canned soup | Soup
+2 Pasta | Spaghetti | Noodles | Instant noodles | 2 minute noodles | Two minute noodles | Maggi noodles | Cup noodles
+2 Rice | Bag of rice
+2 Fruit | Apples | Apple | Bananas | Banana | Oranges | Orange
+2 Vegetables | Vegies | Veggies | Veg | Potatoes | Onions | Tomatoes
+2 Magazines | Magazine | Mags | Comics | Comic | Puzzle book | Crossword book
+2 Lotto tickets | Lotto | Lottery ticket | Scratchies | Scratchie | Instant scratchies | Powerball
+2 Stamps | Stamp | Envelopes | Postcards
+2 Phone credit | Phone recharge | Recharge card | Prepaid credit | Top up | Mobile credit | SIM card
+2 Toilet paper | Loo paper | Toilet roll | Toilet rolls | Dunny roll
+2 Tissues | Tissue | Box of tissues | Kleenex
+2 Batteries | Battery | AA batteries | Batterys
+2 Light bulbs | Light bulb | Globes | Light globe
+2 Soap | Dishwashing liquid | Dish soap | Detergent | Washing powder | Laundry powder
+2 Toothpaste | Toothbrush | Tooth paste
+2 Shampoo | Conditioner | Deodorant | Razors
+2 Painkillers | Panadol | Paracetamol | Headache tablets | Nurofen | Ibuprofen | Band-aids | Bandaids
+2 Sunscreen | Suncream | Sunblock
+2 Chewing gum | Gum | Bubblegum | Bubble gum | Mints | Mentos | Tic Tacs | Tic tac
+2 Cordial | Cordials | Lemon cordial | Raspberry cordial
+2 Sports drink | Sports drinks | Gatorade | Powerade | Energy drink | Energy drinks
+2 Hot dog rolls | Burger buns | Buns
+2 Jam | Peanut butter | Vegemite | Honey | Nutella | Spreads | Spread
+2 Yoghurt | Yogurt | Yoghurts | Custard | Dairy desserts
+2 Frozen food | Frozen peas | Frozen pizza | Fish fingers | Frozen chips | Frozen vegies
+2 Ice | Bag of ice | Ice bag
+2 Dog food | Cat food | Pet food | Dog biscuits | Bird seed
+2 Snacks | Snack | Muesli bars | Muesli bar | Nuts | Peanuts | Popcorn | Pretzels | Crackers | Rice crackers
+2 Hamburger | Hamburgers | Burger | Burgers | Steak sandwich | Hot dog | Hot dogs
+2 Fish and chips | Fish & chips | Battered fish | Dim sims | Dim sim | Spring rolls | Spring roll
+2 Slushie | Slushies | Slurpee | Slushy | Frozen Coke | Frozen drink
+2 Donuts | Doughnuts | Donut | Doughnut | Cakes | Cake | Muffins | Muffin | Vanilla slice | Lamington | Lamingtons
+2 Flour | Plain flour | Self-raising flour | Baking powder
+2 Cooking oil | Oil | Olive oil | Vegetable oil
+2 Salt | Pepper | Salt and pepper | Tomato sauce | Sauce | Barbecue sauce | Mayonnaise | Mayo
+2 Matches | Lighter | Candles | Birthday candles
+2 Plastic bags | Bin bags | Garbage bags | Bin liners | Cling wrap | Glad wrap | Foil | Alfoil | Baking paper
+2 Greeting cards | Birthday cards | Cards | Card
+2 Toys | Small toys | Bouncy balls | Bouncy ball | Water pistols | Bubbles | Stickers | Cheap toys
+2 Pens | Pen | Pencils | Notebooks | Exercise books | Sticky tape | Glue
+3 Penny lollies | Mixed lolly bag | Twenty cent mixes | 20 cent mix | Cobbers | Milk bottles | Snakes | Redskins | Freckles
+3 Choc-top | Choc top | Choc tops | Bubble O' Bill | Bubble O Bill | Splice | Zooper Dooper | Zooper Doopers | Sunny Boy | Sunnyboy
+3 Groceries | Grocerys
+3 Raffle tickets | Charity raffle
+3 Firewood | Kindling | Charcoal | Heat beads
+3 Gas bottle | Gas refill | LPG
+3 Thongs | Flip-flops | Beach balls | Beach ball | Buckets and spades | Pool noodles
+3 Umbrella | Ponchos | Rain poncho
+3 Phone charger | Charging cable | Earphones
+3 Gift wrap | Wrapping paper | Sticky tape for presents
+3 Fishing bait | Bait | Prawns for bait | Squid bait | Fishing tackle | Hooks
+3 Local paper | Weekly paper | Racing form | Form guide | TV guide
+3 Flowers | Bunch of flowers
+3 Big M | Farmers Union | Oak | Dare
+3 Pikelets | Crumpets | English muffins | Croissants | Raisin toast | Fruit loaf
+3 Cheese and bacon roll | Pizza roll | Pizza slice | Pizza | Pizza pockets
+3 Corn chips | Doritos | Cheezels | Twisties | Burger Rings | Smiths | Shapes
+3 Two-dollar toys | Yo-yo | Yoyo | Marbles | Footy cards | Trading cards | Pokemon cards
+3 Hair ties | Bobby pins | Hair clips | Combs
+3 Pegs | Clothes pegs | Sponges | Scourers | Steel wool | Dish cloth
+3 Mouse traps | Fly spray | Mosquito coil | Insect repellent | Aeroguard | Rid
+3 Lip balm | Hand cream | Moisturiser
+3 Nappies | Baby wipes | Baby food | Formula
+4 Camera film | Disposable camera
+4 Bus tickets | Myki top-up | Opal top-up | Travel card top-up
+4 Bag of mixed nuts | Trail mix | Scroggin
+4+ Musk sticks / Musk stick | Sherbet / Sherbert | Wizz Fizz | Fantales | Jaffas
+6 Sarsaparilla | Sarsparilla | Sasparilla :: An old-fashioned fizzy drink flavoured with root extracts, sold in Aussie milk bars for generations and still found in some corner shops.
+x Shop | Shopkeeper | Counter | Fridge | Till :: That's the shop, not something you buy there.

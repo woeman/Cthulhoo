@@ -1,0 +1,377 @@
+id: famous-britons
+text: Name a famous person from the United Kingdom.
+category: culture
+flavor: Grey skies, cold tea and old stone. Off the coast, the North Sea keeps its own counsel.
+rules: Any well-known person from England, Scotland, Wales or Northern Ireland, living or historical, real people only.
+---
+1 King Charles | King Charles III | Charles III | Prince Charles | Charles
+1 Queen Elizabeth II | Queen Elizabeth | Elizabeth II | The Queen | Queen Elizabeth the Second | Queen Lizzie
+1 Princess Diana | Diana | Lady Di | Diana Spencer | Princess Di
+1 Prince William | William | Prince of Wales
+1 Prince Harry | Harry | Duke of Sussex
+1 William Shakespeare | Shakespeare | Shakespear | Shakspeare | The Bard
+1 Winston Churchill | Churchill | Winston Churchil
+1 David Beckham | Beckham | Becks | David Bekham
+1 J.K. Rowling | JK Rowling | Rowling | Joanne Rowling | JK Rowlings
+1 The Beatles | Beatles
+1 Paul McCartney | McCartney | Paul Mccartney
+1 John Lennon | Lennon | John Lenon
+1 Ed Sheeran | Sheeran | Ed Sheerin
+1 Adele | Adele Adkins
+1 Harry Styles | Styles
+1 David Attenborough | Attenborough | Sir David Attenborough | David Attenbrough
+1 Isaac Newton | Newton | Sir Isaac Newton | Issac Newton
+1 Charles Darwin | Darwin
+1 Mr Bean | Rowan Atkinson | Rowan Atkinsen
+1 Daniel Radcliffe | Radcliffe | Daniel Ratcliffe
+1 Emma Watson | Emma Watsen
+1 Gordon Ramsay | Ramsay | Gordon Ramsey
+1 Elton John | Sir Elton John | Elton
+1 Freddie Mercury | Freddy Mercury | Mercury
+1 Lewis Hamilton | Hamilton | Louis Hamilton
+2 Kate Middleton | Catherine, Princess of Wales | Princess Kate | Kate | Catherine Middleton
+2 Queen Victoria | Victoria
+2 Henry VIII | Henry the Eighth | King Henry VIII | Henry 8th
+2 Elizabeth I | Queen Elizabeth I | Elizabeth the First
+2 Margaret Thatcher | Thatcher | Maggie Thatcher | The Iron Lady
+2 Boris Johnson | Boris
+2 Tony Blair | Blair
+2 Keir Starmer | Starmer | Kier Starmer
+2 Rishi Sunak | Sunak
+2 Theresa May
+2 David Cameron
+2 Charles Dickens | Dickens
+2 Jane Austen | Austen | Jane Austin
+2 Roald Dahl | Dahl | Ronald Dahl
+2 Agatha Christie | Christie | Agatha Christy
+2 J.R.R. Tolkien | JRR Tolkien | Tolkien | Tolkein
+2 C.S. Lewis | CS Lewis
+2 Beatrix Potter
+2 George Orwell | Orwell
+2 Lewis Carroll | Lewis Caroll
+2 Enid Blyton
+2 David Walliams | Walliams
+2 Julia Donaldson
+2 Terry Pratchett
+2 Arthur Conan Doyle | Conan Doyle | Sir Arthur Conan Doyle
+2 Robert Louis Stevenson
+2 Charlotte Brontë | Charlotte Bronte
+2 Emily Brontë | Emily Bronte
+2 Mary Shelley
+2 Ian Fleming
+2 Stephen Hawking | Hawking | Steven Hawking
+2 Alan Turing | Turing
+2 Alexander Fleming
+2 Florence Nightingale | Nightingale
+2 Ada Lovelace
+2 Tim Berners-Lee | Tim Berners Lee
+2 Michael Faraday | Faraday
+2 Rosalind Franklin
+2 Jane Goodall
+2 Isambard Kingdom Brunel | Brunel
+2 James Watt
+2 Alexander Graham Bell
+2 Edward Jenner
+2 John Logie Baird
+2 Captain James Cook | Captain Cook | James Cook
+2 Ernest Shackleton | Shackleton
+2 Robert Falcon Scott | Captain Scott | Scott of the Antarctic
+2 Rupert Grint
+2 Tom Holland
+2 Benedict Cumberbatch | Cumberbatch
+2 Judi Dench
+2 Helen Mirren
+2 Maggie Smith
+2 Ian McKellen | Sir Ian McKellen
+2 Patrick Stewart
+2 Anthony Hopkins
+2 Michael Caine
+2 Sean Connery
+2 Daniel Craig
+2 Hugh Grant
+2 Kate Winslet
+2 Keira Knightley
+2 Emma Thompson
+2 Idris Elba
+2 Henry Cavill
+2 Tom Hiddleston
+2 Orlando Bloom
+2 Jude Law
+2 Colin Firth
+2 Gary Oldman
+2 Christian Bale
+2 Charlie Chaplin | Chaplin
+2 Alfred Hitchcock | Hitchcock
+2 Julie Andrews
+2 Millie Bobby Brown
+2 Florence Pugh
+2 Dev Patel
+2 Olivia Colman
+2 Ricky Gervais
+2 John Cleese
+2 Stephen Fry
+2 James Corden
+2 Simon Cowell
+2 Jamie Oliver
+2 Nigella Lawson
+2 Mary Berry
+2 Paul Hollywood
+2 Ringo Starr
+2 George Harrison
+2 David Bowie | Bowie
+2 Mick Jagger | Jagger
+2 Dua Lipa
+2 Amy Winehouse
+2 Sting
+2 Robbie Williams
+2 Rod Stewart
+2 Tom Jones
+2 Victoria Beckham | Posh Spice
+2 Stormzy
+2 Lewis Capaldi
+2 Sam Smith
+2 Ozzy Osbourne | Ozzy
+2 Phil Collins
+2 Eric Clapton
+2 Shirley Bassey
+2 Andy Murray
+2 Emma Raducanu
+2 Wayne Rooney | Rooney
+2 Harry Kane
+2 Jude Bellingham
+2 Bukayo Saka
+2 Gareth Bale
+2 Mo Farah
+2 Jessica Ennis-Hill | Jessica Ennis
+2 Bradley Wiggins
+2 Chris Hoy
+2 Tom Daley
+2 Steve Redgrave
+2 Daley Thompson
+2 Sebastian Coe | Seb Coe
+2 Paula Radcliffe
+2 Kelly Holmes
+2 Jonny Wilkinson
+2 Ben Stokes
+2 Joe Root
+2 Freddie Flintoff | Andrew Flintoff | Flintoff
+2 Ian Botham
+2 Jenson Button
+2 Nigel Mansell
+2 Stirling Moss
+2 Lando Norris
+2 George Russell
+2 Rory McIlroy
+2 Tyson Fury
+2 Anthony Joshua
+2 Ronnie O'Sullivan
+2 Bobby Charlton
+2 Bobby Moore
+2 Gary Lineker
+2 Steven Gerrard
+2 Frank Lampard
+2 Alan Shearer
+2 Banksy
+2 Guy Fawkes
+2 William Wallace
+2 Robert the Bruce
+2 Richard the Lionheart | Richard I
+2 Oliver Cromwell | Cromwell
+2 Bear Grylls
+2 Richard Branson
+2 James Dyson
+2 Kate Moss
+2 Naomi Campbell
+2 Twiggy
+2 Vivienne Westwood
+2 Princess Anne
+2 Prince Philip
+2 Princess Margaret
+2 King George VI | George VI
+2 Anne Boleyn
+2 Richard III
+2 Boudica | Boadicea
+2 Henry V
+2 King Alfred | Alfred the Great
+2 Emmeline Pankhurst | Pankhurst
+2 Charles Babbage
+2 Peter Higgs
+2 Joseph Lister
+2 Dylan Thomas
+3 Thomas Gainsborough
+3 J.M.W. Turner | JMW Turner | William Turner
+3 John Constable
+3 David Hockney
+3 L.S. Lowry | LS Lowry
+3 Damien Hirst
+3 Christopher Wren
+3 Capability Brown
+3 Lord Byron | Byron
+3 Percy Shelley
+3 John Keats | Keats
+3 William Wordsworth | Wordsworth
+3 Robert Burns | Rabbie Burns
+3 Geoffrey Chaucer | Chaucer
+3 Thomas Hardy
+3 Virginia Woolf
+3 Kazuo Ishiguro
+3 Philip Pullman
+3 Michael Morpurgo
+3 Jacqueline Wilson
+3 Anthony Horowitz
+3 Neil Gaiman
+3 Douglas Adams
+3 A.A. Milne | AA Milne
+3 Rudyard Kipling | Kipling
+3 H.G. Wells | HG Wells
+3 Aldous Huxley
+3 Dick Turpin
+3 Francis Drake | Sir Francis Drake
+3 Walter Raleigh | Sir Walter Raleigh
+3 Horatio Nelson | Admiral Nelson | Lord Nelson
+3 Duke of Wellington | Wellington
+3 Mary, Queen of Scots | Mary Queen of Scots
+3 Edith Cavell
+3 Grace Darling
+3 Elizabeth Fry
+3 Rowland Hill
+3 George Stephenson
+3 Richard Trevithick
+3 Frank Whittle
+3 Dorothy Hodgkin
+3 Paul Dirac
+3 James Clerk Maxwell
+3 Joseph Banks
+3 Francis Crick
+3 Brian Cox
+3 Patrick Moore
+3 Richard Dawkins
+3 Eddie Redmayne
+3 Daniel Day-Lewis
+3 Ralph Fiennes
+3 Kenneth Branagh
+3 Emily Blunt
+3 Carey Mulligan
+3 Kate Beckinsale
+3 Jason Statham
+3 Tom Hardy
+3 Andrew Garfield
+3 Robert Pattinson
+3 Matt Smith
+3 David Tennant
+3 Peter Capaldi
+3 Jodie Whittaker
+3 Ncuti Gatwa
+3 Martin Freeman
+3 Simon Pegg
+3 Nick Frost
+3 Sacha Baron Cohen
+3 David Mitchell
+3 Jimmy Carr
+3 Michael McIntyre
+3 Lenny Henry
+3 Dawn French
+3 Joanna Lumley
+3 Billy Connolly
+3 Ewan McGregor
+3 Gerard Butler
+3 James McAvoy
+3 Karen Gillan
+3 Catherine Zeta-Jones
+3 Christopher Nolan
+3 Ridley Scott
+3 Guy Ritchie
+3 Danny Boyle
+3 Sam Mendes
+3 Andrew Lloyd Webber
+3 George Michael
+3 Annie Lennox
+3 Bonnie Tyler
+3 Cliff Richard
+3 Rita Ora
+3 Ellie Goulding
+3 Jess Glynne
+3 Olly Murs
+3 Cheryl | Cheryl Cole
+3 Geri Halliwell | Ginger Spice
+3 Mel B | Scary Spice
+3 Mel C | Sporty Spice
+3 Emma Bunton | Baby Spice
+3 Noel Gallagher
+3 Liam Gallagher
+3 Chris Martin
+3 Thom Yorke
+3 Mark Ronson
+3 Calvin Harris
+3 Raye
+3 Central Cee
+3 Dave
+3 Ant and Dec | Ant McPartlin | Declan Donnelly
+3 Holly Willoughby
+3 Piers Morgan
+3 Gary Barlow
+3 Joe Wicks
+3 Paul Scholes
+3 Ryan Giggs
+3 Kenny Dalglish
+3 Gareth Southgate
+3 Paul Gascoigne | Gazza
+3 Kevin Keegan
+3 Raheem Sterling
+3 Marcus Rashford
+3 Phil Foden
+3 Declan Rice
+3 Jack Grealish
+3 Jordan Pickford
+3 Leah Williamson
+3 Lucy Bronze
+3 Beth Mead
+3 Chloe Kelly
+3 Mary Earps
+3 Tim Henman
+3 Fred Perry
+3 Virginia Wade
+3 Jack Draper
+3 Katie Boulter
+3 Laura Trott | Laura Kenny
+3 Jason Kenny
+3 Mark Cavendish
+3 Chris Froome
+3 Geraint Thomas
+3 Adam Peaty
+3 Rebecca Adlington
+3 Max Whitlock
+3 Ellie Simmonds
+3 Tanni Grey-Thompson
+3 Denise Lewis
+3 Linford Christie
+3 Colin Jackson
+3 Steve Ovett
+3 Roger Bannister
+3 Nick Faldo
+3 Justin Rose
+3 Tommy Fleetwood
+3 Frank Bruno
+3 Joe Calzaghe
+3 Ricky Hatton
+3 Steve Davis
+3 Stephen Hendry
+3 Judd Trump
+3 Phil Taylor
+3 Luke Littler
+3 Martin Johnson
+3 Gareth Edwards
+3 Jim Clark
+3 Jackie Stewart
+3 James Hunt
+3 Damon Hill
+3 Graham Hill
+3 Lord Sugar | Alan Sugar
+3 Stella McCartney
+3 Alexander McQueen
+3 Mary Quant
+3 Darcey Bussell
+3 Torvill and Dean | Jayne Torvill | Christopher Dean
+6 John Harrison :: A Yorkshire carpenter who built the marine chronometer, finally solving how to find longitude at sea in the 1700s.
+6 Mary Anning :: A self-taught fossil hunter from Lyme Regis who, with her brother, uncovered a famous ichthyosaur skeleton when she was about 12.
+x Hugh Jackman | Taylor Swift | Tom Hanks | Barack Obama | Justin Bieber | Bono | Conor McGregor | Celine Dion :: Famous, but not from the UK.

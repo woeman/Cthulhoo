@@ -1,0 +1,78 @@
+id: self-service-things
+text: Name something you can often do or use self-service.
+category: misc
+flavor: No staff, no voices, only a screen that glows in the dark water and says "Unexpected item".
+rules: Any machine, kiosk or service where customers usually serve themselves without a staff member.
+---
+1 Self-checkout | Self checkout | Self-serve checkout | Self service checkout | Self-checkouts | Self check out | Selfcheckout
+1 Petrol | Petrol pump | Fuel | Filling up | Petrol station | Bowser | Gas pump | Servo
+1 ATM | Cash machine | ATMs | Cashpoint | Hole in the wall
+1 Buffet | Buffets | All-you-can-eat | Smorgasbord | Salad bar
+1 Car wash | Carwash | Self-serve car wash | Coin car wash
+1 Vending machine | Vending machines | Vending
+1 Frozen yoghurt | Froyo | Frozen yogurt | Self-serve frozen yoghurt
+1 Airport check-in | Check-in kiosk | Check in | Check-in | Bag drop | Self bag drop | Boarding pass
+2 Ordering kiosk | Ordering screen | Touch screen ordering | Self-order kiosk | Kiosk | Kiosks | McDonald's kiosk
+2 Library borrowing | Library | Self-checkout at the library | Book returns | Returning books
+2 Laundromat | Laundry | Washing machines | Coin laundry | Dryers
+2 Ticket machine | Ticket machines | Parking ticket | Parking meter | Parking machine
+2 Water | Water fountain | Bubbler | Water station | Water jug
+2 Soft drink fountain | Drink refills | Free refills | Soda fountain | Refills
+2 Online banking | Internet banking | Banking app | Bank transfer | Mobile banking
+2 Online shopping | Shopping online | Ordering online | Online orders
+2 Tea and coffee | Coffee machine | Coffee | Tea station | Hot water urn
+2 Cutlery | Sauces | Condiments | Napkins | Serviettes | Straws | Sauce station
+2 Lollies | Pick and mix | Pick 'n' mix | Pic n mix | Bulk lollies | Scoop lollies
+2 Bulk food | Bulk foods | Bulk bins | Nuts | Scoop your own
+2 Tyre air | Air pump | Air for tyres | Tyre pump
+2 Passport gates | SmartGate | Smart gate | ePassport gates | Passport control | Customs gates
+2 Photo booth | Photobooth | Passport photos | Photo printing | Photo kiosk
+2 Hotel check-in | Hotel key | Digital key
+2 Ice | Ice machine
+2 Bike hire | Bike share | Scooter hire | E-scooter | Lime scooter | Share bikes
+2 Car hire | Car share | GoGet | Car sharing
+2 Train tickets | Bus tickets | Top-up machine | Opal top-up | Travel card top-up | Myki top-up | Card top-up
+2 Breakfast | Hotel breakfast | Continental breakfast | Toast | Toaster | Cereal
+2 Bread rolls | Bakery | Bread slicer | Bread slicing machine | Slicing bread
+3 Parcel lockers | Parcel locker | Pickup locker | Lockers | Locker
+3 Library printing | Printing | Photocopier | Photocopying | Printer | Scanner
+3 Gym | 24-hour gym | Gym entry
+3 Toll | Toll booth | E-tag
+3 Ice cream | Soft serve | Soft-serve machine | Sundae bar
+3 Fruit stall | Honesty box | Honesty stall | Farm gate stall | Egg stall | Roadside stall
+3 Movie tickets | Cinema tickets | Ticket kiosk | Cinema kiosk
+3 Recycling machine | Reverse vending machine | Container return | Bottle return | Can return
+3 Coin counter | Coin machine | Coin counting machine | Coin deposit
+3 Phone charging | Charging station | Charging locker | Phone charger
+3 EV charging | Electric car charger | EV charger
+3 Bank deposits | Deposit machine | Smart ATM | Cash deposit
+3 Postage | Post office kiosk | Self-serve postage | Postage machine | Stamps machine
+3 Key cutting machine | Key cutting
+3 Blood pressure machine | Blood pressure | Weight scales | Scales
+3 Car park payment | Pay station | Paying for parking
+3 Doctor check-in | Medical check-in | Hospital check-in | Patient kiosk
+3 Hand sanitiser | Hand sanitizer | Sanitiser
+3 Popcorn | Popcorn machine | Slushie | Slushy | Slurpee | Slushie machine
+3 Hot food | Hot food bar | Bain-marie | Hot dogs
+3 Pancake machine | Waffle maker | Waffles
+3 Pizza vending | Bread vending | Egg vending machine
+3 Salad | Salads | Salad station
+3 Dog wash | Pet wash | Self-serve dog wash
+3 Jukebox
+3 Tablet ordering | QR code ordering | Order at table | Order from table | Table ordering
+3 Bike pump | Bike repair station
+3 Gift wrapping | Wrapping station
+3 Tax return | Online tax | myGov | MyGov
+3 Ticket scanning | Ticket gates | Opal gates | Turnstile | Turnstiles | Tap on | Tap off
+3 Library holds | Reserve shelf | Hold shelf
+4 Self-scanning gun | Scan as you shop | Handheld scanner | Scan and go
+4 Paint mixing | Paint colour matching
+4 Shoe shine machine | Shoe shine
+4 Massage chair | Massage chairs
+4 Car vacuum | Vacuum
+4 Bottle filling station | Water refill station
+4 Weighbridge | Self-weigh scales | Produce scales
+4 Sushi train | Conveyor sushi
+4 Automat | Automats
+6 Piggly Wiggly :: The first true self-service grocery store, opened in Memphis in 1916; before then a clerk fetched every item from behind the counter.
+x Staff | Shop assistant | Waiter | Cashier | Server :: That's the opposite of self-service.

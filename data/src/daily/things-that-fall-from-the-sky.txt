@@ -1,0 +1,40 @@
+id: things-that-fall-from-the-sky
+text: Name something that can fall from the sky.
+category: science
+flavor: Rain, hail and the odd shooting star. Everything that falls long enough ends up down here.
+rules: Any weather, natural object, living thing or human-made object that can drop or come down out of the sky.
+---
+1 Rain | Raindrops | Rain drops | Drizzle | Showers | Rane | Downpour
+1 Snow | Snowflakes | Snowflake | Sleet | Snow flakes
+1 Hail | Hailstones | Hailstone | Hale
+1 Meteor | Meteors | Meteorite | Meteorites | Shooting star | Shooting stars | Meteroite
+1 Leaves | Leaf | Autumn leaves
+1 Bird poo | Bird droppings | Bird poop | Bird dropping | Seagull poo
+1 Lightning | Lightening | Lighting bolt | Lightning bolt | Thunderbolt
+1 Feathers | Feather
+1 Parachute | Parachutist | Skydiver | Skydivers | Parachutists
+1 Balls | Ball | Cricket ball | Footy | Tennis ball | Frisbee
+2+ Asteroid / Asteroids | Comet / Comets | Space junk / Space debris / Old satellites / Satellite | Space capsule / Re-entry capsule / Soyuz capsule / Rocket booster | Fireball / Bolide | Cosmic dust / Space dust | Stardust
+2+ Dew | Fog / Mist | Frost | Ice pellets / Graupel | Freezing rain | Virga | Ice crystals / Diamond dust | Acid rain
+2+ Volcanic ash / Ash | Dust / Red dust / Dust storm | Sand | Smoke / Embers / Bushfire embers | Pollen | Seeds / Dandelion seeds / Helicopter seeds | Spores
+2+ Fish / Raining fish | Frogs / Raining frogs | Spiders / Spider rain / Ballooning spiders | Insects / Bugs / Locusts
+2+ Birds / Bird | Bats / Bat | Eagle / Hawk / Diving bird / Gannet | Duck / Ducks | Pelican
+2+ Water balloon / Water balloons | Paper plane / Paper aeroplane | Kite / Kites | Balloon / Balloons / Weather balloon | Drone / Drones | Model rocket / Rocket
+2+ Confetti / Ticker tape / Streamers | Fake snow | Bubbles | Glitter | Petals / Rose petals / Cherry blossom / Blossom | Jacaranda flowers
+2+ Plane / Planes / Aeroplane | Helicopter | Hot air balloon | Glider / Hang glider / Paraglider | Airship / Blimp
+2+ Food drop / Aid drop / Air drop / Care package / Supply drop | Water bomb / Water bomber drop / Fire retardant | Flyers / Leaflets
+2+ Icicles | Ice / Ice chunks / Blue ice | Snow off a roof / Roof snow
+2+ Fruit / Apples / Apple / Coconut / Coconuts / Mangoes / Pine cones / Acorns / Gumnuts / Nuts | Sticks / Branches / Twigs
+2+ Martian meteorite | Lunar meteorite | Tektites | Micrometeorites
+2+ Sunlight / Sunbeams / Sunshine | Moonlight | Starlight | Cosmic rays | Northern lights / Aurora
+2+ Golf ball | Baseball | Shuttlecock | Javelin | Discus | Arrow / Arrows | Boomerang | Water rocket
+2+ Space Shuttle tiles / Heat shield | Mir / Mir space station | Tiangong / Tiangong-1
+2~ Cats and dogs | Raining cats and dogs :: Only in the old saying, but we'll let it rain.
+3+ Red rain / Blood rain | Black rain | Yellow snow / Watermelon snow | Golf-ball hail / Giant hail
+3+ Ball lightning | Heat lightning | Dry lightning
+3+ Starfall / Meteor shower / Perseids / Geminids / Leonids / Orionids | Moldavite
+3+ Space probe / Genesis capsule / Hayabusa capsule / Stardust capsule / OSIRIS-REx capsule / Sample return capsule
+6 Skylab | Skylab debris | Skylab Esperance :: When Skylab fell to Earth in 1979, pieces landed around Esperance, WA. The shire jokingly fined NASA $400 for littering.
+6 Murchison meteorite | Murchison :: The Murchison meteorite fell in Victoria in 1969 and was found to hold dozens of amino acids, the building blocks of proteins.
+x Clouds | Cloud :: Clouds float up there; it's what drops out of them that falls.
+x Sun | Moon :: That stays up in the sky. It doesn't fall.

@@ -1,0 +1,87 @@
+id: puzzle-types
+text: Name a kind of puzzle or brain teaser.
+category: misc
+flavor: Some locks open with a key. Others open only when the mind gives up on sleep.
+rules: Any type of puzzle, brain teaser or puzzle toy, by its general name or a famous name for it.
+---
+1 Jigsaw | Jigsaw puzzle | Jig saw | Jigsore | Jigsaws | Jigsaw puzzles
+1 Crossword | Crossword puzzle | Cross word | Crosswords | Quick crossword | Crosword
+1 Sudoku | Soduku | Suduko | Sudoko | Sodoku | Su doku
+1 Word search | Wordsearch | Word find | Word seek | Find-a-word | Find a word | Word serch
+1 Rubik's Cube | Rubiks cube | Rubix cube | Rubik cube | Rubics cube | Rubix | Rubik's | Cube | Speedcube | Rubiks
+1 Maze | Mazes | Labyrinth | Hedge maze | Corn maze | Maize maze | Amazing maze
+1 Riddle | Riddles | Ridle
+1 Wordle | Wordel | Wurdle
+1 Brain teaser | Brainteaser | Brain teasers | Brain-teaser
+2 Dot-to-dot | Dot to dot | Join the dots | Connect the dots | Dot to dots
+2 Spot the difference | Spot the differences | Spot the diff
+2 Logic puzzle | Logic puzzles | Logic grid | Logic problem
+2 Cryptic crossword | Cryptic | Cryptics | Cryptic crosswords
+2 Anagram | Anagrams | Anagramme
+2 Kakuro | Cross sums | Kakoro
+2 KenKen | Ken Ken | Calcudoku | Mathdoku
+2 Nonogram | Picross | Griddlers | Hanjie | Nonograms | Paint by numbers puzzle
+2 Tangram | Tangrams | Tangrem
+2 Sliding puzzle | Slide puzzle | Fifteen puzzle | 15 puzzle | Sliding tile puzzle | Sliding block puzzle
+2 Tower of Hanoi | Towers of Hanoi | Tower of Hanoy
+2 Lateral thinking puzzle | Lateral thinking | Situation puzzle
+2 Rebus | Rebus puzzle | Rebuses | Picture word puzzle
+2 Codeword | Code word | Code cracker | Codecracker
+2 Cryptogram | Cryptograms
+2 Cipher | Ciphers | Cypher | Secret code | Code breaking | Codebreaking
+2 Escape room | Escape rooms | Escape game
+2 Treasure hunt | Scavenger hunt
+2 Magic square | Magic squares
+2 Matchstick puzzle | Matchstick puzzles | Match puzzle
+2 3D puzzle | 3D jigsaw | 3-D puzzle
+2 Puzzle box | Secret box | Trick box | Puzzle boxes
+2 Minesweeper | Mine sweeper
+2 Tetris | Tetrus
+2 Connections | NYT Connections
+2 Hangman | Hang man
+2 Where's Wally | Where's Waldo | Wally | Wheres Wally | Waldo
+2 Odd one out | Odd one out puzzle
+2 Killer sudoku | Killer
+2 Word ladder | Doublets | Word ladders
+2 Number sequence | Sequence puzzle | What comes next | Number pattern
+2 Mastermind | Code breaker | Codebreaker
+3+ Pyraminx | Megaminx | Rubik's Revenge / 4x4 cube | Rubik's Snake / Snake puzzle | Skewb | Square-1 / Square One | Mirror cube
+3 Burr puzzle | Burr | Interlocking puzzle | Wooden puzzle
+3 Wire puzzle | Metal puzzle | Disentanglement puzzle | Ring puzzle
+3 Peg solitaire | Solo noble | Pegs puzzle
+3 Rush Hour | Traffic jam puzzle
+3 Kriss Kross | Criss cross | Fill-in | Fill it in | Fill-ins
+3 Arrowword | Arrow word | Arrowords | Scandinavian crossword | Arrow words
+3 Acrostic | Acrostics
+3 Word wheel | Wordwheel | Target puzzle | Nine-letter word
+3 Spelling Bee | NYT Spelling Bee
+3 Quordle
+3 Hidden object | Hidden picture | Hidden objects
+3 Chess puzzle | Chess problem | Mate in two | Mate in one
+3 Match three | Match-3 | Candy Crush | Bejeweled | Match 3
+3 Futoshiki
+3 Samurai sudoku
+4 Klotski
+4 Hitori
+4 Slitherlink
+4 Star Battle
+4 Nurikabe
+4 Masyu
+4 Kakurasu
+4 Cryptarithm | Alphametic | Verbal arithmetic
+4 Knight's tour | Knights tour
+4 Eight queens | Eight queens puzzle | 8 queens
+4 Pentomino | Pentominoes | Polyomino
+4 Soma cube
+4 Snake cube
+4 Lights Out
+4 Sokoban
+4 Puzzle ring
+4 Waffle
+4 Nerdle
+4 Worldle
+4 Wordament
+2~ Solitaire | Patience :: A card game really, but you play it alone against the deck, so we'll let it count.
+6 Tavern puzzle :: Bent-iron puzzles once forged by blacksmiths and left on tables at old inns to keep guests busy untangling them.
+6 Hashiwokakero | Hashi | Bridges puzzle :: A Japanese logic puzzle where you link numbered islands with bridges; the name means "build bridges!"
+x Puzzle | Puzzles | Game | Board game | Chess | Monopoly | Scrabble | Cards :: That's a game, or too general. Which kind of puzzle?

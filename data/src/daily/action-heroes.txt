@@ -1,0 +1,184 @@
+id: action-heroes
+text: Name a hero from a live-action action or adventure film.
+category: culture
+flavor: Explosions behind, no looking back. Heroes never glance down into the water. They should.
+rules: Any hero character of a live-action action or adventure film, superheroes included, by character name.
+---
+1 James Bond | Bond | 007 | Jame Bond | James Bonde | Double O Seven
+1 Indiana Jones | Indy | Indiana | Indianna Jones | Indiana Jone | Dr Jones | Henry Jones Jr
+1 Rambo | John Rambo | Rambow
+1 Ethan Hunt | Ethan Hunter
+1 Jason Bourne | Bourne | Jason Born
+1 John McClane | McClane | John McLane | John Mclain | John McClain
+1 Rocky Balboa | Rocky | Rocky Bilboa
+1 Lara Croft | Lara | Laura Croft | Lara Kroft
+1 The Terminator | Terminator | T-800 | T800
+1 John Wick | Wick | John Wik
+1 Luke Skywalker | Luke | Skywalker | Luke Skywalkr
+1 Han Solo | Han | Hans Solo | Hann Solo
+2 Neo | Thomas Anderson | Neeo
+2 Mad Max | Max Rockatansky | Max | Mad Maxx
+2 Furiosa | Imperator Furiosa | Furiousa
+2 Ellen Ripley | Ripley | Ripely
+2 Sarah Connor | Sarah Conner
+2 Dominic Toretto | Dom Toretto | Dom | Toretto | Dominic Torreto
+2 Brian O'Conner | Brian O'Connor | Brian
+2 Jack Sparrow | Captain Jack Sparrow | Captain Jack | Jack Sparow
+2 Marty McFly | Marty | Marty Mcfly | Marty McFlye
+2 Crocodile Dundee | Mick Dundee | Dundee | Croc Dundee | Crocodile Dundy
+2 Zorro | Zoro | Don Diego de la Vega
+2 Robin Hood | Robinhood | Robin Hud
+2 Maverick | Pete Mitchell | Pete 'Maverick' Mitchell | Mav
+2 Katniss Everdeen | Katniss | Katness | Katnis
+2 Jack Ryan | Jack Rayan
+2 Jack Reacher | Reacher
+2 Axel Foley | Axel | Axel Foly
+2 Martin Riggs | Riggs
+2 Roger Murtaugh | Murtaugh | Murtagh
+2 Dirty Harry | Harry Callahan | Inspector Callahan
+2 Maximus | Maximus Decimus Meridius | Gladiator
+2 William Wallace | Braveheart | Wallace
+2 Trinity
+2 Morpheus | Morphius
+2 Rick O'Connell | Rick O'Connel | O'Connell
+2 Ben Gates | Benjamin Gates | Benjamin Franklin Gates
+2 Owen Grady | Owen
+2 Alan Grant | Dr Grant | Dr Alan Grant
+2 Batman | Bruce Wayne | The Batman | Bat man | Batmen
+2 Superman | Clark Kent | Man of Steel | Super man
+2 Spider-Man | Spiderman | Spider Man | Peter Parker | Spidey | Spider-man
+2 Iron Man | Ironman | Tony Stark | Iron-Man
+2 Wonder Woman | Diana Prince | Wonderwoman
+2 Captain America | Steve Rogers | Cap | Captain Americia
+2 Thor | Thorr
+2 Black Panther | T'Challa | Tchalla
+2 Black Widow | Natasha Romanoff | Natasha Romanov
+2 The Hulk | Hulk | Bruce Banner | Incredible Hulk
+2 Wolverine | Logan | Wolverene
+2 Aquaman | Aqua man | Arthur Curry
+2 Captain Marvel | Carol Danvers
+2 Ant-Man | Antman | Ant Man | Scott Lang
+2 Doctor Strange | Dr Strange | Stephen Strange
+2 The Flash | Flash | Barry Allen
+2 Hawkeye | Hawk eye | Clint Barton
+2 Harry Potter | Harry | Harry Poter
+2 Hermione Granger | Hermione | Hermoine
+2 Frodo Baggins | Frodo | Frodo Bagins
+2 Aragorn | Strider | Aragon
+2 Legolas | Legalos
+2 Gandalf | Gandalf the Grey | Gandalf the White | Gandolf
+2 Princess Leia | Leia | Leia Organa | Princess Leah
+2 Rey | Rey Skywalker
+2 Obi-Wan Kenobi | Obi-Wan | Obi Wan | Ben Kenobi | Obiwan
+2 Optimus Prime | Optimus
+2 Bumblebee | Bumble bee
+2 Tarzan | Tarzen
+2 Conan the Barbarian | Conan
+2 Hercules | Heracles
+2 King Arthur | Arthur
+2 Mulan | Hua Mulan
+2 Austin Powers | Austin Power
+2 Doc Brown | Emmett Brown | Doc
+3 John Matrix | Matrix
+3 Dutch | Major Dutch Schaefer | Dutch Schaefer
+3 Snake Plissken | Snake | Plissken
+3 Bryan Mills | Brian Mills
+3 Kyle Reese | Reese
+3 John Connor | Connor
+3 Allan Quatermain | Alan Quatermain | Quatermain
+3 Evelyn Carnahan | Evie | Evelyn O'Connell
+3 Nathan Drake | Nate Drake
+3 Leonidas | King Leonidas
+3 Achilles | Akilles
+3 D'Artagnan | Dartagnan | D'Artagnon
+3 Will Turner
+3 Elizabeth Swann | Elizabeth Swan
+3 Marion Ravenwood | Marion
+3 Short Round
+3 Sallah
+3 Ilsa Faust
+3 Q
+3 Felix Leiter
+3 Moneypenny | Miss Moneypenny
+3 Hobbs | Luke Hobbs
+3 Deckard Shaw | Shaw
+3 Letty | Letty Ortiz
+3 Kevin Flynn | Flynn | Sam Flynn
+3 Jack Traven
+3 Eggsy | Gary Unwin | Harry Hart | Galahad
+3 Jake Sully | Sully
+3 Neytiri
+3 Peter Quill | Star-Lord | Starlord | Star Lord
+3 Gamora
+3 Drax
+3 Rocket | Rocket Raccoon
+3 Groot
+3 Scarlet Witch | Wanda Maximoff | Wanda
+3 Vision
+3 Falcon | Sam Wilson
+3 Winter Soldier | Bucky Barnes | Bucky
+3 Shang-Chi | Shang Chi
+3 Black Adam
+3 Shazam
+3 Cyborg
+3 Green Lantern | Hal Jordan
+3 Supergirl
+3 Batgirl
+3 Catwoman | Selina Kyle
+3 Robin | Dick Grayson
+3 Daredevil | Matt Murdock
+3 Ghost Rider
+3 Blade
+3 Deadpool | Wade Wilson
+3 Storm | Ororo Munroe
+3 Cyclops | Scott Summers
+3 Jean Grey
+3 Professor X | Charles Xavier | Professor Xavier
+3 Mystique
+3 Hellboy
+3 Judge Dredd | Dredd
+3 RoboCop | Robocop | Alex Murphy
+3 Korben Dallas | Korben
+3 Leeloo | Leelu
+3 Riddick
+3 Blade Runner | Rick Deckard | Deckard
+3 Ace Ventura
+3 Paul Atreides | Paul | Muad'Dib
+3 Chani
+4 Jack Burton
+4 Ash Williams | Ash
+4 Snake Eyes
+4 Duke | Conrad Hauser
+4 Maria Hill
+4 Nick Fury | Fury
+4 Phil Coulson | Coulson
+4 Okoye
+4 Shuri
+4 Valkyrie
+4 Jack Harper
+4 Cole Trickle
+4 Tank Girl
+4 Selene
+4 Æon Flux | Aeon Flux
+4 Barbarella
+4 Flash Gordon
+4 Buck Rogers
+4 The Phantom | Phantom
+4 Rocketeer | The Rocketeer | Cliff Secord
+4 Dick Tracy
+4 The Shadow
+4 Zatoichi
+2~ Arnold Schwarzenegger | Arnie | Schwarzenegger | Arnold | Arnold Schwarzeneger :: That's the actor, not a character, but he's the action hero of our hearts. Fine.
+2~ Tom Cruise | Cruise :: That's the actor rather than a character, but he does his own stunts, so fine.
+2~ Bruce Willis | Willis :: The actor, not the role, but yippee-ki-yay, we'll count it.
+2~ Sylvester Stallone | Stallone | Sly | Sly Stallone :: That's the actor, not the hero. Close enough; he's played two.
+2~ Keanu Reeves | Keanu | Keanu Reaves :: The actor, not the character, but he's a hero to most. Fine.
+2~ Jackie Chan | Jacky Chan :: The actor, not a character, but he does the stunts himself. We'll count it.
+2~ Bruce Lee | Brucelee :: The actor and martial artist, not a role, but an action legend. Fine.
+2~ Harrison Ford | Harison Ford :: The actor, not a character, though he played two of them. Counted.
+2~ Dwayne Johnson | The Rock | Rock | Dwayne 'The Rock' Johnson :: The actor rather than a character, but sure, he's an action hero.
+2~ Jason Statham | Statham :: The actor, not a role, but he's an action hero all the same. Fine.
+2~ Vin Diesel | Diesel :: The actor rather than a character, but family is family. Counted.
+6 Doc Savage :: A pulp hero from 1930s magazines, the "Man of Bronze", played on film by Ron Ely in 1975; he helped inspire Superman.
+x Hero | Villain | Explosion | Car chase | Stuntman :: Too general. Which hero?
+x Joker | The Joker | Darth Vader | Voldemort | Thanos | Hans Gruber | Blofeld :: That's a villain, not the hero.

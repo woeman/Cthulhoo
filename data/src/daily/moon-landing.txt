@@ -1,0 +1,63 @@
+id: moon-landing
+text: Name a person, thing, place or word linked with the Apollo Moon landings.
+category: history
+flavor: Grey dust, a crackling voice and a flag that never waves. Some footprints will outlast the sea itself.
+rules: Any astronaut, spacecraft, place, object, quote or event tied to the race to the Moon and NASA's Apollo missions (1961 to 1972).
+---
+1 Neil Armstrong | Armstrong | Niel Armstrong | Neil Armstong | Neil Armstrog
+1 Buzz Aldrin | Aldrin | Edwin Aldrin | Buz Aldrin | Buzz Aldren
+1 Apollo 11 | Apollo eleven | Apolo 11 | Appollo 11
+1 NASA | Nasa | N.A.S.A.
+1 One small step | One small step for man | That's one small step for man | One giant leap | One giant leap for mankind | Giant leap
+1 American flag | Flag | US flag | Stars and Stripes | Flag on the Moon
+1 Footprint | Footprints | Bootprint | Boot print | First footprint
+1+ Rocket | Saturn V / Saturn 5 / Saturn Five / Saturn rocket
+1+ Spacesuit / Space suit / Spacesuits / Helmet | Moon boots
+1 Michael Collins | Collins | Micheal Collins
+2 Lunar module | LM | Lunar lander | Lander | Moon lander | LEM | Lunar excursion module
+2 Eagle | The Eagle | The Eagle has landed
+2 Columbia | Command module | Command and service module | CSM
+2 Houston | Houston we have a problem | Mission Control | Mission control Houston
+2 Moon rocks | Moon rock | Lunar samples | Moon dust | Regolith | Lunar soil
+2 Sea of Tranquility | Sea of Tranquillity | Tranquility Base | Tranquillity Base | Mare Tranquillitatis
+2 Kennedy | John F Kennedy | JFK | President Kennedy | We choose to go to the Moon
+2 Kennedy Space Center | Cape Canaveral | Cape Kennedy | Launch pad 39A | Florida
+2 Space race | Race to the Moon | Cold War space race
+2+ Apollo 13 / Apollo thirteen | Jim Lovell / Lovell
+2 Lunar rover | Moon buggy | Moon car | Lunar Roving Vehicle | LRV | Rover
+2 Splashdown | Splash down | Pacific Ocean | Ocean landing
+2 Astronauts | Astronaut | Spacemen | Moonwalkers | Moonwalker
+2 Countdown | Lift off | Liftoff | Blast off | Launch
+2 Parkes | Parkes dish | Parkes telescope | The Dish | Parkes radio telescope
+2 Television broadcast | TV broadcast | Live on TV | Black and white TV | Moon landing on TV
+2 Moonwalk | Moon walk | Moonwalking | Spacewalk | EVA
+2 Gravity | Low gravity | One-sixth gravity | Bouncing | Hopping
+2+ Apollo 12 | Pete Conrad | Alan Bean
+2+ Apollo 14 | Alan Shepard | Golf on the Moon / Moon golf / Golf balls
+2+ Apollo 17 / Last Moon landing | Gene Cernan / Eugene Cernan / Last man on the Moon | Harrison Schmitt
+2+ Apollo 8 / First to orbit the Moon | Earthrise / Earthrise photo
+2 Apollo 1 | Apollo One
+2 Wernher von Braun | Von Braun | Werner von Braun
+2 Plaque | Moon plaque | We came in peace for all mankind
+2 Mission patch | Patch | Mission patches
+2 Lunar orbit | Orbit | Moon orbit
+2 Re-entry | Reentry | Heat shield
+2 Quarantine | Mobile Quarantine Facility
+2+ Hasselblad / Hasselblad camera / Camera | Moon photos / Photographs
+2 Moon | The Moon | Luna
+2 1969 | July 1969 | 20 July 1969 | 21 July 1969
+2+ Gemini / Project Gemini | Mercury / Project Mercury
+3+ Apollo 15 / Dave Scott / David Scott | Apollo 16 / John Young / Charlie Duke | Apollo 10 / Snoopy and Charlie Brown | Apollo 9 | Apollo 7
+3+ USS Hornet | Margaret Hamilton / Apollo guidance computer / Guidance computer | Katherine Johnson / Hidden Figures | Gene Kranz / Failure is not an option | Walter Cronkite
+3+ Retroreflector / Laser reflector / Lunar laser ranging | Seismometer / Moonquake | Solar wind collector | Hammer and feather / Feather and hammer | Fallen Astronaut statue
+3+ Ocean of Storms | Hadley Rille / Hadley | Fra Mauro | Taurus-Littrow | Descartes Highlands
+3+ Command module pilot | Lunar module pilot | Commander | Capcom / CAPCOM | Flight director
+3+ Program alarm / 1202 alarm / 1201 alarm | Fuel warning / Low fuel | Contact light
+3+ Ticker-tape parade | Goodwill messages / Silicon disc | Space food / Freeze-dried food / Tang
+3+ Vehicle Assembly Building / VAB | Crawler-transporter / Crawler | Launch escape tower / Escape tower | Service module | Descent stage | Ascent stage
+3+ Grumman | North American Aviation | Boeing | MIT Instrumentation Lab
+3 Snoopy cap | Snoopy hat | Comms cap
+3+ Apollo program / Project Apollo / Apollo programme | Skylab | Soyuz | Luna 2 | Sputnik | Yuri Gagarin / Gagarin
+6 Honeysuckle Creek | Honeysuckle Creek tracking station :: This tracking station near Canberra sent the world the first TV pictures of Armstrong stepping onto the Moon in July 1969.
+6 Felt-tip pen | Felt tip pen | Aldrin's pen :: Buzz Aldrin used a felt-tip pen to push a broken circuit breaker on the lunar module so the engine could fire and lift them off the Moon.
+x Mars :: No one has landed on Mars. The Apollo crews went to the Moon.

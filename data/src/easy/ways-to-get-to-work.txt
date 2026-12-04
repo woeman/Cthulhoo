@@ -1,0 +1,65 @@
+id: ways-to-get-to-work
+text: Name a way people get to work or school.
+category: misc
+flavor: Some commute by bus, some by bike. Down here, a few just sink slowly until they arrive.
+rules: Any common way of travelling to work or school, by its everyday name.
+---
+1 Car | Driving | Drive | By car | Cars | Kar | Get a lift | Lift | Getting a lift | Mum drives me | Dad drives me
+1 Bus | Buses | Busses | By bus | School bus | Coach
+1 Train | Trains | By train | Railway | Rail | Trane
+1 Walk | Walking | Walked | On foot | Foot | Wlak
+1 Bike | Bicycle | Cycling | Ride a bike | Riding | Push bike | Pushbike | Bycicle | Bicycle riding | Cycle
+1 Scooter | Scooters | Kick scooter | Razor scooter | Scooting
+1 Tram | Trams | Light rail | Streetcar | Trolley car
+1 Ferry | Ferries | Ferrys | Boat | By boat | Water taxi | Rivercat | River ferry
+2 Taxi | Taxis | Cab | Cabs | Taxi cab
+2 Uber | Rideshare | Ride share | Ride-share | Didi | Ola | Lyft
+2 Motorbike | Motorcycle | Motor bike | Motor cycle | Motorbikes | Moped | Vespa | Motor scooter
+2 E-scooter | Electric scooter | E scooter | Lime scooter | Lime | Beam | Neuron
+2 E-bike | Electric bike | Ebike | E bike | Electric bicycle
+2 Carpool | Car pool | Car pooling | Carpooling | Lift share
+2 Metro | Subway | Underground | Tube | Metro train
+2 Skateboard | Skateboarding | Skate | Skating | Longboard
+2 Rollerblades | Rollerblading | Roller skates | Roller skating | Inline skates
+2 Run | Running | Jog | Jogging | Run commute
+2 Plane | Flying | Fly | Aeroplane | Airplane | Fly in fly out | FIFO | Charter flight
+2 Helicopter | Chopper
+2 Horse | Horse riding | On horseback | Riding a horse | Pony
+2 Monorail | Cable car | Gondola | Funicular
+2 Ute | Truck | Work van | Van | Company car | Work ute
+2 Electric car | EV | Tesla | Hybrid
+2 Park and ride | Park & ride | Kiss and ride | Kiss and drop | Drop-off | Drop off
+2 Unicycle | Unicycling
+2 Kayak | Kayaking | Canoe | Paddleboard | Stand up paddleboard | Rowing boat | Row boat
+2 Work from home | Working from home | WFH | Remote work | Home | Stay home | Online | Zoom
+2 School of the Air | Distance education | Home school | Homeschooling | Home schooling
+2 Tandem bike | Tandem | Cargo bike | Bakfiets | Trike | Tricycle
+2 Wheelchair | Mobility scooter | Power chair
+2 Pram | Stroller | Carried | Piggyback | Piggy back | Shoulders
+2 Coach bus | Express bus | Bus rapid transit | Rapid bus | B-Line | Night bus
+2 Shuttle | Shuttle bus | Courtesy bus | Work bus | Mine bus
+2 Walking school bus | Walking bus
+3 Snowmobile | Ski | Skiing | Cross-country skiing | Snowshoes | Snowshoe
+3 Tractor | Quad bike | Four-wheeler | Dirt bike | Farm bike
+3 Rickshaw | Tuk-tuk | Tuk tuk | Auto rickshaw | Pedicab | Cycle rickshaw
+3 Jet ski | Speedboat | Dinghy | Tinnie | Tinny
+3 Hovercraft | Seaplane | Floatplane | Water plane
+3 Segway | Hoverboard | Electric skateboard | Onewheel | Electric unicycle
+3 Motorised wheelchair | Mobility aid
+3 Car share | GoGet | Flexicar | Hire car | Rental car
+3 Overnight train | Sleeper train | Long-distance train | Country train | Regional train
+3 Ute tray | Back of a ute
+3 Camel | Donkey | Mule | Elephant | Dog sled | Sled | Sleigh
+3 Zip line | Zipline | Flying fox
+3 Chairlift | Ski lift
+3 Escalator | Elevator | Travelator | Moving walkway
+3 Swim | Swimming
+3 Rowing | Sculling | Sailing | Yacht | Sailboat
+3 Limo | Limousine | Chauffeur | Chauffeur-driven car
+3 Golf cart | Golf buggy | Buggy
+3 Paddle steamer | Steamboat | Riverboat
+3 Penny-farthing | Penny farthing | Velocipede
+4 Bus lane | Transit lane | T2 lane
+4 Gyrocopter | Microlight | Ultralight
+6 Wuppertal Schwebebahn :: A suspended monorail in Germany where carriages hang beneath the rail; since 1901 locals have ridden it to work over the river.
+x Teleport | Teleporting | Magic carpet | Broomstick | Rocket :: Only in the deep's dreams.

@@ -1,0 +1,84 @@
+id: sizes
+text: Name a size that products are commonly sold in.
+category: misc
+flavor: In the deep, everything comes in one size: larger than you expected.
+rules: Any word, letter or label used for the size of clothes, drinks, beds, paper, eggs or other everyday products.
+---
+1 Small | Smal | S | Sml | Smaller
+1 Medium | M | Med | Meduim | Midium
+1 Large | L | Lrg | Lg | Larg
+1 Extra large | XL | X-large | Xtra large | Extra-large
+1 King | King size | King-size | King-sized | Kingsize
+1 Queen | Queen size | Queen-size | Queen-sized
+1 Single | Single bed | Single size
+1 Double | Double bed | Double size
+2 Extra small | XS | X-small | Xtra small | Extra-small
+2 XXL | 2XL | Double extra large | Extra extra large
+2 XXXL | 3XL | Triple extra large
+2 XXS | 2XS | Double extra small
+2 Regular | Reg | Standard | Normal | Regular size
+2 Jumbo | Jumbo size | Jumbo-sized
+2 Family size | Family | Family pack | Family-size
+2 Mini | Minis | Miniature | Mini size | Fun size | Fun-size
+2 Kids size | Kids | Children's | Child size | Junior | Youth | Toddler
+2 Petite | Petites
+2 Plus size | Plus-size | Plus | Curve
+2 Tall | Talls | Long | Longs
+2 Short | Shorts size | Short leg
+2+ Grande | Venti | Trenta
+2 Super size | Supersize | Supersized | Super-size
+2 Economy size | Economy | Value pack | Value size | Bulk | Bulk pack
+2 Travel size | Travel-size | Trial size | Sample size | Sample
+2 Snack size | Snack pack | Snack-size | Bite size | Bite-size | Bite-sized
+2 Party size | Party pack | Sharing size | Sharing bag | Share pack
+2 One size | One size fits all | OSFA | Free size
+2 A4 | A4 paper
+2+ A3 | A5 | A6 | A2 | A1 | A0
+2 Letter | Legal | US letter | Letter size | Legal size
+2+ Pint / Pints | Schooner | Middy / Pot | Half pint
+2 Litre | Litres | 1 litre | Two litre | 2 litre | 600 ml | 375 ml | Can | Bottle
+2+ Dozen | Half dozen / Half a dozen | Baker's dozen
+2 Newborn | 0000 | 000 | Baby size | Infant | 0-3 months
+2 King single | King-single | Long single
+2 Super king | Super king size | California king | Cal king
+2+ Twin / Twin size | Twin XL
+2 Pocket size | Pocket-size | Pocket-sized | Handbag size
+2 Full size | Full-size | Full-sized
+2 Compact | Compact size
+2 Personal | Personal size | Personal pizza
+2+ Slim / Slim fit | Regular fit | Relaxed fit
+2 Wide | Extra wide | Narrow | Wide-fit
+2 Baby | Teeny | Tiny
+2 Giant | Giant size | Mega | Massive | Huge
+2 Bonus size | Bonus pack | 20% extra free | Extra free
+2 Size 10 | Size 8 | Size 12 | Size 14 | Size 16 | Dress size | Shoe size | Numbered sizes
+3 Extra large eggs | Jumbo eggs | Large eggs | Small eggs | 600 gram eggs | 700 gram eggs | Egg sizes
+3+ Magnum | Jeroboam | Methuselah | Nebuchadnezzar | Split / Piccolo
+3 Half size | Half | Half portion | Half serve | Kids serve | Entree size | Main size
+3 Sharing platter | Platter | Banquet
+3 Trial pack | Starter pack | Starter size
+3 Box size | Small box | Large box | Archive box
+3 Twin pack | Multipack | Multi-pack | Six pack | Six-pack | Four pack | 4 pack
+3 Carry-on | Carry on | Cabin size | Checked size | Large suitcase | Medium suitcase
+3 Trade size | Jumbo roll | Commercial size | Catering size | Food service size
+3 Toddler size | Toddler bed | Cot size | Bassinet size
+3 DL | C4 | C5 | C6 | DL envelope | Envelope sizes
+3 Shot | Double shot | Single shot | Triple shot | Piccolo latte
+3 Jug | Pitcher
+3 Lunchbox size | Lunch size | Kids pack
+3 Tester | Testers | Deluxe sample | Deluxe size
+3 Double length | Mega roll | Double roll | Triple roll
+3+ Midi | Maxi | Midsize / Mid-size
+3 Kingsize bar | Share size | King size bar
+3+ XXXXL / 4XL | 5XL
+3 Junior size | Youth size | Size 5 ball | Size 4 ball | Size 3 ball | Mini ball
+3+ Three-quarter size / 3/4 size | Quarter size / 1/4 size
+3+ Gallon / Gallons | Quart / Quarts
+3 Sachet | Single serve | Single-serve | Portion pack
+4+ Foolscap | Quarto | Octavo | Folio | Broadsheet | Tabloid | Demy
+4+ Rehoboam | Salmanazar | Balthazar | Melchior
+4+ AAA | AA
+4+ Firkin | Kilderkin | Hogshead
+4 Short stack | Tall stack
+6 Melchizedek | Midas :: The biggest named champagne bottle, holding 30 litres, as much as 40 ordinary bottles.
+x Size | Sizes | Big size :: That's the word in the question. Which size?

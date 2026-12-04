@@ -1,0 +1,93 @@
+id: wedding-costs
+text: Name something a couple might pay for when planning a wedding.
+category: misc
+flavor: The bills arrive long after the party, carried in by the tide one envelope at a time.
+rules: Any good, service, fee or supplier that couples commonly pay for as part of a wedding.
+---
+1 Venue | Reception venue | Ceremony venue | Wedding venue | Venue hire | Function centre | Hall hire | Venu
+1 Wedding dress | Dress | Bridal gown | Wedding gown | Gown | Weding dress
+1 Rings | Ring | Wedding rings | Wedding ring | Wedding bands | Wedding band | Engagement ring
+1 Catering | Food | Caterer | Caterers | Reception dinner | Dinner | Meals | Wedding breakfast
+1 Wedding cake | Cake | Cakes | Cupcakes | Dessert table
+1 Photographer | Photography | Photos | Wedding photographer | Fotographer | Photo album | Wedding album
+1 Flowers | Florist | Bouquet | Bouquets | Floral arrangements | Buttonholes | Corsages | Boquet
+1 Honeymoon | Honey moon | Honeymoon trip | Honeymoon flights
+2 Celebrant | Marriage celebrant | Officiant | Minister | Priest | Celebrant fee | Church fee
+2 Suit | Suits | Tuxedo | Tux | Suit hire | Groom's suit | Tuxedo hire
+2 Videographer | Video | Wedding video | Videography | Filming
+2 Invitations | Invites | Wedding invitations | Save the dates | Save-the-dates | Stationery | Place cards | Menus
+2 Drinks | Bar tab | Alcohol | Champagne | Wine | Beverage package | Drinks package
+2 DJ | Band | Musicians | Music | Live music | String quartet | Singer | Disc jockey
+2 Decorations | Decor | Décor | Styling | Stylist | Centrepieces | Centerpieces | Fairy lights | Candles
+2 Hair | Hairdresser | Hair stylist | Hairstylist | Bridal hair
+2 Makeup | Make-up | Makeup artist | Make-up artist | Bridal makeup
+2 Bridesmaid dresses | Bridesmaids dresses | Bridesmaid dress | Bridal party outfits | Groomsmen suits
+2 Wedding car | Wedding cars | Limo | Limousine | Car hire | Transport | Vintage car | Bus hire
+2 Shoes | Wedding shoes | Heels
+2 Veil | Veils | Tiara | Headpiece | Hair accessories
+2 Marriage licence | Marriage license | Notice of intended marriage | Marriage certificate | Registry fee | Registry office
+2 Wedding planner | Planner | Coordinator | Wedding coordinator | Day-of coordinator
+2 Favours | Favors | Wedding favours | Bonbonniere | Bomboniere | Bonbonnière
+2 Accommodation | Hotel | Hotel room | Bridal suite | Wedding night
+2 Hens night | Hen's night | Hens party | Bachelorette party | Bucks night | Buck's night | Bucks party | Bachelor party | Stag do
+2 Engagement party | Engagement | Engagement photos
+2 Gifts for the bridal party | Bridal party gifts | Thank you gifts | Gifts
+2 Chairs | Chair hire | Tables | Table hire | Marquee | Marquee hire | Tent | Furniture hire | Linen | Tablecloths
+2 Lighting | Lights | Sound system | PA system | Microphone | Audio
+2 MC | Master of ceremonies | Emcee
+2 Thank you cards | Thank-you cards | Thank you notes | Postage | Stamps
+2 Wedding website | Website
+2 Signage | Signs | Welcome sign | Seating chart | Seating plan
+2 Dance lessons | First dance | Dance classes
+2 Lingerie | Garter | Underwear
+2 Jewellery | Jewelry | Earrings | Necklace | Cufflinks
+2 Confetti | Petals | Rose petals | Sparklers | Bubbles
+2 Photo booth | Photobooth | Selfie booth | Props
+2 Guest book | Guestbook | Signing book
+2 Ring bearer pillow | Ring pillow | Ring box
+2 Rehearsal dinner | Rehearsal | Welcome drinks
+2 Babysitter | Kids entertainer | Childminder | Childcare
+3 Dress alterations | Alterations | Tailor | Tailoring | Dress fittings
+3 Wedding insurance | Insurance
+3 Tips | Tipping | Gratuities | Service charge | Venue staff | Wait staff | Waiters
+3 Cake knife | Cake topper | Cake cutting fee | Cake stand | Cutting fee
+3 Corkage | Corkage fee
+3 Dessert | Late-night snacks | Supper | Food truck | Grazing table | Canapes | Canapés
+3 Coffee cart | Coffee van | Coffee
+3 Hair trial | Makeup trial | Trial
+3 Skincare | Facials | Spray tan | Manicure | Nails | Pedicure
+3 Teeth whitening | Personal trainer | Wedding diet
+3 Wedding rings engraving | Engraving
+3 Pre-marriage course | Marriage course | Pre-marriage counselling
+3 Fireworks | Drone show | Sky lanterns
+3 Bubbles machine | Smoke machine | Dry ice | Cold sparks | Dance floor | Dance floor hire
+3 Toilets | Portaloo | Toilet hire | Generator | Generator hire
+3 Cleaning | Cleaning fee | Cleaners | Bond | Security deposit
+3 Security | Security guard | Security guards
+3 Parking | Valet | Valet parking | Shuttle bus | Guest shuttle
+3 Calligraphy | Calligrapher | Escort cards | Name cards
+3 Ushers | Usher gifts
+3 Wedding arch | Arbor | Arch | Floral arch | Backdrop | Flower wall
+3 Aisle runner | Red carpet | Carpet
+3 Programs | Order of service | Ceremony booklets
+3 Live painter | Wedding painter | Artist | Caricaturist | Magician | Entertainer
+3 Hashtag sign | Polaroid camera | Disposable cameras | Instant camera
+3 Prenup | Prenuptial agreement | Lawyer
+3 Name change | Name change fee | New passport
+3 Second outfit | Reception dress | Going away outfit | Getaway car
+3 Bridal shower | Kitchen tea | Wedding shower
+3 Dress bag | Dress preservation | Dry cleaning
+3 Celebrant travel | Travel costs | Flights | Destination wedding
+3 Hire of glassware | Glassware | Crockery | Cutlery | Plates | Glasses | Napkins | Serviettes
+3 Umbrellas | Parasols | Fans | Wet weather plan
+4 Ring sizing | Ring resizing
+4 Unity candle | Sand ceremony | Handfasting cord | Handfasting
+4 Bagpiper | Harpist | Choir | Organist
+4 Bridal party breakfast | Getting-ready venue | Getting ready
+4 Pet in the wedding | Dog handler | Pet chaperone
+4 Releasing doves | Doves | Dove release | Butterflies
+4 Livestream | Live streaming
+4 Wedding stamps | Postage for invitations
+6 Croquembouche | Croquembouch | Croque en bouche :: A tall cone of cream puffs stuck together with caramel, the traditional French wedding cake.
+x Wedding gifts | Presents from guests | Envelope :: Guests pay for those, not the couple.
+x Bride | Groom | Husband | Wife :: You marry them; you don't pay for them!
