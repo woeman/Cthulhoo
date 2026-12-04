@@ -46,7 +46,8 @@
     "El Chupacabra",
     "Chupacabre",
     "Chupakabra",
-    "Goat sucker"
+    "Goat sucker",
+    "Chupa"
    ],
    "tier": 1
   },
@@ -107,7 +108,8 @@
   {
    "answer": "Kraken",
    "aliases": [
-    "Krakken"
+    "Krakken",
+    "Kraken sea monster"
    ],
    "tier": 2
   },
@@ -160,7 +162,8 @@
     "Beast of Bodmin Moor",
     "Beast of Exmoor",
     "Big cat",
-    "Bodmin beast"
+    "Bodmin beast",
+    "Exmoor beast"
    ],
    "tier": 2
   },
@@ -454,6 +457,9 @@
   },
   {
    "answer": "Lagarfljót Worm",
+   "aliases": [
+    "Iceland worm"
+   ],
    "tier": 4
   },
   {
@@ -482,7 +488,8 @@
    "aliases": [
     "Alien big cat",
     "Phantom cats",
-    "British big cats"
+    "British big cats",
+    "ABC"
    ]
   },
   {
@@ -735,7 +742,11 @@
   },
   {
    "answer": "St Augustine monster",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Giant octopus",
+    "Octopus giganteus"
+   ]
   },
   {
    "answer": "Montauk monster carcass",
@@ -832,7 +843,10 @@
   },
   {
    "answer": "Indrid Cold",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Grinning man"
+   ]
   },
   {
    "answer": "Sheepsquatch",
@@ -874,7 +888,8 @@
    "answer": "Black Shuck",
    "tier": 3,
    "aliases": [
-    "Shuck"
+    "Shuck",
+    "Black dog"
    ]
   },
   {
@@ -882,7 +897,9 @@
    "tier": 3,
    "aliases": [
     "Am Fear Liath Mòr",
-    "Ferlas Mor"
+    "Ferlas Mor",
+    "Fear liath",
+    "Big Grey Man of Ben Macdhui"
    ]
   },
   {
@@ -907,7 +924,10 @@
   },
   {
    "answer": "Morag",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Loch Morar monster"
+   ]
   },
   {
    "answer": "Nessiteras rhombopteryx",
@@ -1123,6 +1143,179 @@
    ],
    "tier": 3,
    "lore": "A Highland joke animal, said to have legs shorter on one side for running round hills."
+  },
+  {
+   "answer": "Bessie",
+   "aliases": [
+    "Lake Erie monster",
+    "South Bay Bessie"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Rougarou",
+   "aliases": [
+    "Rugaru",
+    "Loup-garou"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Werewolf",
+   "aliases": [
+    "Werewolves"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A creature of legend more than a cryptid, but some swear by it. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Barghest",
+   "tier": 4
+  },
+  {
+   "answer": "Kushtaka",
+   "tier": 4
+  },
+  {
+   "answer": "Honey Island Swamp Monster",
+   "tier": 3
+  },
+  {
+   "answer": "Mogollon Monster",
+   "tier": 4
+  },
+  {
+   "answer": "Megalania",
+   "tier": 3
+  },
+  {
+   "answer": "Living moa",
+   "aliases": [
+    "Moa",
+    "Moa sightings"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Ponik",
+   "tier": 5
+  },
+  {
+   "answer": "Kempenfelt Kelly",
+   "tier": 5
+  },
+  {
+   "answer": "Bergman's bear",
+   "tier": 5
+  },
+  {
+   "answer": "Batutut",
+   "tier": 5
+  },
+  {
+   "answer": "Nguoi rung",
+   "tier": 5
+  },
+  {
+   "answer": "Mamlambo",
+   "tier": 4
+  },
+  {
+   "answer": "Orang bati",
+   "tier": 4
+  },
+  {
+   "answer": "Fiji mermaid",
+   "aliases": [
+    "Feejee mermaid"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Jenny Haniver",
+   "tier": 4
+  },
+  {
+   "answer": "Minnesota Iceman",
+   "tier": 4
+  },
+  {
+   "answer": "Beast of Busco",
+   "aliases": [
+    "Oscar the turtle"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Shunka warakin",
+   "tier": 4
+  },
+  {
+   "answer": "Hoop snake",
+   "aliases": [
+    "Hoop snakes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Joint snake",
+   "tier": 4
+  },
+  {
+   "answer": "Fur-bearing trout",
+   "tier": 3
+  },
+  {
+   "answer": "Sidehill gouger",
+   "tier": 4
+  },
+  {
+   "answer": "Squonk",
+   "tier": 4
+  },
+  {
+   "answer": "Fearsome critters",
+   "tier": 4
+  },
+  {
+   "answer": "Cartoon Cat",
+   "tier": 4
+  },
+  {
+   "answer": "Black-eyed children",
+   "aliases": [
+    "Black eyed kids"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Little green men",
+   "tier": 4
+  },
+  {
+   "answer": "Men in Black",
+   "tier": 4
+  },
+  {
+   "answer": "Elwedritsche",
+   "tier": 5
+  },
+  {
+   "answer": "Dahu",
+   "tier": 4
+  },
+  {
+   "answer": "Harry and the Hendersons",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A film Bigfoot, but still a Bigfoot. Counted."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1145,9 +1338,24 @@
     "Phoenix",
     "Centaur",
     "Minotaur",
-    "Medusa"
+    "Medusa",
+    "Dragon",
+    "Unicorn",
+    "Hydra",
+    "Cerberus",
+    "Chimera",
+    "Basilisk"
    ],
    "reason": "A creature of myth, but hardly anyone swears it is real today."
+  },
+  {
+   "answer": "Vampire",
+   "aliases": [
+    "Vampires",
+    "Zombie",
+    "Zombies"
+   ],
+   "reason": "A creature of horror stories, not one people go out hunting for."
   }
  ],
  "section": "World"

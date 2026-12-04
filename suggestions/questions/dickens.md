@@ -6,7 +6,7 @@ Rules: Any novel, novella or story by Charles Dickens, or any of his characters,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (417 answers)
+## Accepted now (553 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Uriah Heep — Heep | Uriah Heap | Uriah
 - Mr Micawber — Micawber | Wilkins Micawber | Mrs Micawber
 - Betsey Trotwood — Aunt Betsey | Betsy Trotwood | Trotwood
-- Peggotty — Clara Peggotty | Dan Peggotty | Little Em'ly
+- Peggotty — Clara Peggotty | Dan Peggotty | Little Em'ly | Little Emily | Em'ly | Emily
 - Steerforth — James Steerforth
 - Agnes Wickfield — Agnes
 - Sydney Carton — Carton | Sidney Carton
@@ -59,28 +59,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mickey's Christmas Carol
 - Bah humbug
 
-### Tier 3: known to fans (368)
+### Tier 3: known to fans (375)
 
 - Madame Defarge — Defarge | Madam Defarge | Ernest Defarge | Monsieur Defarge | Defarges
-- Lucie Manette — Doctor Manette | Dr Manette
+- Lucie Manette — Doctor Manette | Dr Manette | Manette | Lucie Darnay | Lucie
 - Wackford Squeers — Squeers | Smike
 - Sam Weller — Weller
 - Quilp — Daniel Quilp
-- Esther Summerson
+- Esther Summerson — Esther | Dame Durden
 - Lady Dedlock — Honoria Dedlock
 - Jarndyce — Jarndyce and Jarndyce
 - Mr Tulkinghorn — Tulkinghorn
 - Krook
 - Jo
-- Inspector Bucket
-- Mr Guppy
-- Harold Skimpole
-- Mrs Jellyby
+- Inspector Bucket — Bucket
+- Mr Guppy — Guppy | William Guppy
+- Harold Skimpole — Skimpole
+- Mrs Jellyby — Jellyby
 - Mr Gradgrind — Gradgrind | Thomas Gradgrind
 - Josiah Bounderby — Bounderby
 - Sissy Jupe
 - Stephen Blackpool
-- Mrs Gamp — Sairey Gamp | Pecksniff | Seth Pecksniff
+- Mrs Gamp — Sairey Gamp | Pecksniff | Seth Pecksniff | Gamp
 - Mr Brownlow — Brownlow
 - Noah Claypole
 - Monks
@@ -100,33 +100,33 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barkis
 - Mr Wickfield
 - Mr Fezziwig — Fezziwig | Fred | Belle | Scrooge's nephew Fred
-- Mr Turveydrop
-- Mr Sleary
-- Mrs Sparsit
-- Mr Merdle
+- Mr Turveydrop — Turveydrop | Old Turveydrop
+- Mr Sleary — Sleary
+- Mrs Sparsit — Sparsit
+- Mr Merdle — Merdle
 - Flora Finching
-- Arthur Clennam
+- Arthur Clennam — Clennam
 - Mr Pocket
 - Barnaby — Grip | Grip the raven
 - Silas Wegg
-- Mr Boffin — Noddy Boffin
-- Bradley Headstone
+- Mr Boffin — Noddy Boffin | Boffin | Golden Dustman
+- Bradley Headstone — Headstone
 - Lizzie Hexam — Gaffer Hexam
-- Eugene Wrayburn
+- Eugene Wrayburn — Wrayburn
 - Jenny Wren
-- Mr Podsnap
-- John Jasper — Rosa Bud | Neville Landless
+- Mr Podsnap — Podsnap | Podsnappery
+- John Jasper — Rosa Bud | Neville Landless | Jasper | Rosa | Pussy
 - Mrs Jarley — Dick Swiveller | Sampson Brass | Sally Brass | Kit Nubbles
-- Mr Toots
+- Mr Toots — Toots
 - Major Bagstock
-- Captain Cuttle
+- Captain Cuttle — Cuttle | Ned Cuttle
 - Walter Gay
 - Edith Granger
 - Mr Carker
 - Mr Tupman
 - Mr Snodgrass
 - Mr Winkle
-- Mr Jingle
+- Mr Jingle — Jingle
 - Mrs Bardell
 - Fat Boy — Joe the fat boy
 - Vincent Crummles — Crummles
@@ -136,7 +136,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Cheerybles
 - Madeline Bray
 - Kate Nickleby
-- Tom Pinch — Mark Tapley | Montague Tigg | Jonas Chuzzlewit
+- Tom Pinch — Mark Tapley | Montague Tigg | Jonas Chuzzlewit | Tigg Montague | Tapley | Pinch
 - Sketches by Boz — Boz
 - The Chimes — The Cricket on the Hearth | The Battle of Life | The Haunted Man | Christmas Books
 - The Signal-Man
@@ -163,13 +163,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fanny Dorrit
 - Tip Dorrit — Tip
 - Edward Dorrit
-- Simon Tappertit — Sim Tappertit
+- Simon Tappertit — Sim Tappertit | Tappertit
 - Dolly Varden
-- Gabriel Varden
+- Gabriel Varden — Varden
 - Miggs
 - Lord George Gordon
-- Dennis the hangman
-- Sir John Chester
+- Dennis the hangman — Dennis | Ned Dennis
+- Sir John Chester — Chester
 - Hugh
 - Emma Haredale
 - Joe Willet
@@ -184,11 +184,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - John Browdie
 - Fanny Squeers
 - Dotheboys Hall
-- Mr Venus
+- Mr Venus — Venus
 - Bella Wilfer
 - John Harmon — John Rokesmith
 - Riderhood — Rogue Riderhood
-- Mr Veneering
+- Mr Veneering — Veneering | Veneerings
 - Mrs Veneering
 - Lammle
 - Fledgeby
@@ -197,14 +197,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Betty Higden
 - Charley Hexam
 - Mrs Joe Gargery
-- Mr Pumblechook
+- Mr Pumblechook — Uncle Pumblechook
 - Mr Wopsle — Wopsle
 - Bentley Drummle — Drummle
 - Startop
 - Compeyson
 - Molly
 - Clara Barley
-- Mr Wemmick — Wemmick's Aged | The Aged P | Aged Parent
+- Mr Wemmick — Wemmick's Aged | The Aged P | Aged Parent | Mr Wemmick's Aged
 - Matthew Pocket
 - Sarah Pocket
 - Camilla
@@ -221,7 +221,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mrs Gummidge
 - Martha Endell
 - Mr Omer
-- Mr Chillip
+- Mr Chillip — Chillip
 - Dr Strong
 - Annie Strong
 - Jack Maldon
@@ -247,7 +247,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mr Gamfield
 - Jerry Cruncher — Cruncher
 - Miss Pross
-- Mr Lorry — Jarvis Lorry
+- Mr Lorry — Jarvis Lorry | Lorry
 - Marquis St Evrémonde — Evremonde
 - Stryver
 - John Barsad — Barsad
@@ -255,14 +255,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gaspard
 - Little Lucie
 - Sir Leicester Dedlock — Leicester Dedlock
-- Ada Clare
+- Ada Clare — Ada
 - Richard Carstone
 - John Jarndyce
-- Mr Snagsby
-- Miss Flite
+- Mr Snagsby — Snagsby
+- Miss Flite — Flite
 - Grandfather Smallweed — Smallweed
-- Mr Vholes
-- Mr Chadband
+- Mr Vholes — Vholes
+- Mr Chadband — Chadband
 - Caddy Jellyby
 - Mrs Pardiggle
 - Hortense
@@ -277,7 +277,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mr M'Choakumchild — M'Choakumchild
 - Rachael
 - Mrs Pegler
-- James Harthouse
+- James Harthouse — Harthouse
 - Mr Sleary's circus
 - Mr Pecksniff
 - Charity Pecksniff
@@ -288,9 +288,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Old Martin Chuzzlewit
 - Mary Graham
 - Ruth Pinch
-- John Westlock
-- Chevy Slyme
-- Mr Mould
+- John Westlock — Westlock
+- Chevy Slyme — Slyme
+- Mr Mould — Mould
 - Lewsome
 - Bailey
 - Mr Dombey
@@ -332,15 +332,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mr Nupkins
 - Arabella Allen
 - Miss Twinkleton
-- Mr Grewgious
-- Mr Crisparkle
+- Mr Grewgious — Grewgious
+- Mr Crisparkle — Crisparkle
 - Helena Landless
 - Durdles
-- Mr Sapsea
+- Mr Sapsea — Sapsea
 - Datchery — Dick Datchery
 - Princess Puffer
-- Mr Tartar
-- Mr Haredale
+- Mr Tartar — Tartar
+- Mr Haredale — Haredale
 - Geoffrey Haredale
 - Barnaby Rudge senior
 - Mrs Rudge
@@ -367,10 +367,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mr Wititterly
 - Affery — Affery Flintwinch
 - Jeremiah Flintwinch — Flintwinch
-- Henry Gowan
-- Mr Plornish
+- Henry Gowan — Gowan
+- Mr Plornish — Plornish
 - Mrs Plornish
-- Daniel Doyce
+- Daniel Doyce — Doyce
 - Cavalletto
 - Maggy
 - Miss Wade
@@ -400,7 +400,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tom Tiddler's Ground
 - A House to Let
 - The Seven Poor Travellers
-- The Holly-Tree
+- The Holly-Tree — The Holly Tree Inn
 - The Wreck of the Golden Mary
 - Mrs Lirriper — Mrs Lirriper's Lodgings
 - Somebody's Luggage
@@ -429,22 +429,165 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Doctor Jeddler
 - Marion Jeddler
 - Bull's-eye — Bullseye the dog
+- God bless us, every one
+- Please, sir, I want some more — I want some more | Please sir can I have some more
+- It was the best of times — It was the best of times it was the worst of times
+- Kermit — Kermit the Frog
+- Gonzo — The Great Gonzo
+- Rizzo — Rizzo the Rat
+- Miss Piggy
 
-### Tier 4: obscure (4)
+### Tier 4: obscure (124)
 
 - The Muppet Christmas Carol
 - Dickensian London
 - Marshalsea
 - Marshalsea prison
+- Mr Losberne — Losberne | Dr Losberne
+- Brittles
+- Tom Chitling
+- Kags
+- Bet — Betsy
+- Little Dick
+- Mrs Thingummy
+- Old Bill Barley — Bill Barley
+- Trabb's boy
+- Mr Trabb — Trabb
+- Arthur Havisham
+- Miss Skiffins — Skiffins
+- The Avenger — Pepper
+- Sophy Crewler — Sophy Traddles
+- Jip
+- Mr Jorkins — Jorkins | Spenlow and Jorkins
+- Tungay
+- Miss Mowcher — Mowcher
+- Minnie Omer
+- Mrs Markleham — The Old Soldier
+- Janet
+- Mr Quinion — Quinion
+- Mealy Potatoes
+- Mick Walker
+- Julia Mills
+- Mr Waterbrook
+- Dick Wilkins
+- Belinda Cratchit
+- Mrs Fred — Fred's wife
+- Jacques
+- Jacques One
+- Jacques Two
+- Jacques Three
+- Foulon
+- Gabelle
+- Roger Cly — Cly
+- Young Jerry — Young Jerry Cruncher
+- The Mender of Roads
+- The Seamstress
+- Captain Hawdon
+- Lawrence Boythorn — Boythorn
+- Mr Bagnet — Matthew Bagnet | Bagnet
+- Mrs Bagnet
+- Gridley — The man from Shropshire
+- Charley Neckett — Charley
+- Volumnia Dedlock — Volumnia
+- Prince Turveydrop
+- Judy Smallweed
+- Bart Smallweed
+- Tony Jobling — Weevle
+- Lady Jane
+- Mr Kenge — Conversation Kenge | Kenge
+- Signor Jupe
+- Merrylegs
+- Frederick Dorrit
+- Tilda Price — Matilda Price
+- Mr Pluck — Pluck
+- Mr Pyke — Pyke
+- Mr Gregsbury
+- Emily Wardle
+- Isabella Wardle
+- Mrs Cluppins
+- Peter Magnus
+- Mrs Nubbles
+- Barbara
+- Mr Chuckster — Chuckster
+- The Schoolmaster — Mr Marton
+- Whisker — Whisker the pony
+- Pleasant Riderhood
+- Mrs Chick
+- Miss Tox — Lucretia Tox
+- Alice Marwood
+- Good Mrs Brown
+- Mr Feeder
+- Jack Bunsby — Bunsby | Captain Bunsby
+- Mrs MacStinger
+- Harriet Carker
+- Anthony Chuzzlewit
+- Chuffey
+- Elijah Pogram
+- Hannibal Chollop
+- Jefferson Brick
+- Colonel Diver
+- General Choke
+- Mr Nadgett — Nadgett
+- Mr Scadder
+- Gashford
+- Deputy
+- Bazzard
+- Mr Honeythunder — Honeythunder
+- Mr Tope — Mrs Tope
+- Lilian Fern
+- Mr Filer
+- Edward Plummer
+- May Fielding
+- Boxer
+- Michael Warden
+- Clemency Newcome
+- Benjamin Britain
+- Snitchey and Craggs
+- The Lazy Tour of Two Idle Apprentices
+- Mrs Lirriper's Legacy
+- Going into Society
+- The Trial for Murder
+- To Be Read at Dusk
+- A Message from the Sea
+- Captain Murderer
+- Nurse's Stories
+- The Ghost in the Bride's Chamber
+- The Bagman's Story
+- Gabriel Grub — The Story of the Goblins Who Stole a Sexton | The Goblins Who Stole a Sexton
+- Satis House
+- Coketown
+- Eatanswill
+- Cloisterham
+- Dingley Dell
+- Court of Chancery — Chancery
+- Blackadder's Christmas Carol — Ebenezer Blackadder
+- Mr. Magoo's Christmas Carol
+- Spirited
+
+### Tier 5: expert (9)
+
+- Major Jackman — Major Jemmy Jackman
+- Barbox Brothers
+- Lamps
+- Captain Boldheart
+- Mrs Orange
+- Mr Minns
+- The Tuggses
+- Watkins Tottle
+- Horatio Sparkins
 
 ### Tier 6: rare jackpots (2)
 
 - Mr F's Aunt
 - The Marchioness
 
-## Refused on purpose (2)
+## Refused on purpose (6)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Book | Novel | Victorian | Orphan | Workhouse | Ghost | Christmas | London | Dickensian — "Which book or character? The deep wants a name."
 - Sherlock Holmes | Jane Eyre | Heathcliff | Dorian Gray | Frankenstein | Dracula | Mr Darcy | Elizabeth Bennet | Tess | Middlemarch | Wuthering Heights | Vanity Fair — "Victorian, but not by Dickens."
+- Tom Sawyer | Huckleberry Finn | Huck Finn | Treasure Island | Robinson Crusoe | Gulliver's Travels | Les Misérables | Jekyll and Hyde | Silas Marner | Little Women | Black Beauty | Moby Dick | The Moonstone | The Woman in White | Pride and Prejudice — "A classic, but not by Dickens."
+- Jane Austen | Charlotte Brontë | Emily Brontë | Thomas Hardy | George Eliot | Mark Twain | William Thackeray | Wilkie Collins — "Another writer, not a Dickens book or character."
+- Phiz | Hablot Browne | Hablot Knight Browne | George Cruikshank | Cruikshank — "He drew Dickens's people, but is not one of them."
+- Ellen Ternan | Catherine Dickens | Catherine Hogarth | John Forster — "Someone in Dickens's own life, not in his books."

@@ -6,7 +6,7 @@ Rules: Any notable basketball player, past or present, from the NBA, WNBA, NBL o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (393 answers)
+## Accepted now (507 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,8 +25,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kareem Abdul-Jabbar — Kareem | Lew Alcindor | Abdul-Jabbar | Kareem Abdul-Jabar
 - Wilt Chamberlain — Wilt | Chamberlain | Wilt the Stilt | The Big Dipper
 - Bill Russell — Russell
-- Tim Duncan — Duncan | The Big Fundamental
-- Kevin Durant — Durant | KD | Slim Reaper | Easy Money Sniper
+- Tim Duncan — Duncan | The Big Fundamental | Timmy D
+- Kevin Durant — Durant | KD | Slim Reaper | Easy Money Sniper | Durantula
 - Giannis Antetokounmpo — Giannis | Greek Freak | Antetokounmpo | Yannis
 - Nikola Jokić — Jokic | Joker | Nikola Yokich
 - Luka Dončić — Luka | Doncic | Luka Magic
@@ -36,7 +36,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dirk Nowitzki — Dirk | Nowitzki | Nowitski
 - Hakeem Olajuwon — Hakeem | The Dream | Hakeem the Dream | Olajuwon | Akeem Olajuwon
 - Patrick Ewing — Ewing
-- Charles Barkley — Barkley | Sir Charles
+- Charles Barkley — Barkley | Sir Charles | Chuck | The Round Mound of Rebound
 - Karl Malone — The Mailman | Malone
 - John Stockton — Stockton
 - Kevin Garnett — KG | Garnett | The Big Ticket
@@ -46,78 +46,78 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - James Harden — Harden
 - Kawhi Leonard — Kawhi | The Klaw
 - Jayson Tatum — Tatum
-- Joel Embiid — Embiid
+- Joel Embiid — Embiid | The Process
 - Anthony Davis — AD | The Brow
 - Kyrie Irving — Kyrie | Uncle Drew
 - Damian Lillard — Dame | Lillard | Dame Time
-- Ja Morant — Morant
-- Russell Westbrook — Westbrook
+- Ja Morant — Morant | Ja
+- Russell Westbrook — Westbrook | Russ
 - Chris Paul — CP3 | The Point God
 - Klay Thompson — Klay | Thompson
 
-### Tier 3: known to fans (205)
+### Tier 3: known to fans (211)
 
 - Draymond Green — Draymond
 - Carmelo Anthony — Melo
-- Vince Carter — Vinsanity | Air Canada
+- Vince Carter — Vinsanity | Air Canada | Vince | Half Man Half Amazing
 - Tracy McGrady — T-Mac | McGrady
-- Paul Pierce
+- Paul Pierce — The Truth
 - Ray Allen
-- Reggie Miller
+- Reggie Miller — Reggie
 - Steve Nash — Nash
 - Jason Kidd — Kidd
-- Pau Gasol — Gasol
+- Pau Gasol — Gasol | Pau
 - Marc Gasol
 - Tony Parker
 - Manu Ginóbili — Ginobili | Manu
-- Jerry West
+- Jerry West — Mr Clutch
 - Elgin Baylor
 - Oscar Robertson — Big O
 - Julius Erving — Dr J
-- Moses Malone
-- Bob Cousy
-- George Mikan
+- Moses Malone — Moses
+- Bob Cousy — Cousy
+- George Mikan — Mikan
 - Pete Maravich — Pistol Pete
-- Isiah Thomas
+- Isiah Thomas — Isiah
 - Grant Hill
 - Penny Hardaway — Anfernee Hardaway | Penny
-- Muggsy Bogues — Muggsy | Tyrone Bogues
+- Muggsy Bogues — Muggsy | Tyrone Bogues | Bogues
 - Spud Webb — Anthony Webb
 - Gheorghe Mureșan — Gheorge Muresan | Muresan
-- Derrick Rose
-- Blake Griffin
-- Dwight Howard — Superman Dwight
+- Derrick Rose — D-Rose
+- Blake Griffin — Blake
+- Dwight Howard — Superman Dwight | Dwight
 - Chris Bosh
 - Shai Gilgeous-Alexander — SGA | Shai | Gilgeous-Alexander
 - Anthony Edwards — Ant | Ant-Man
 - Zion Williamson — Zion
-- Caitlin Clark
-- A'ja Wilson
-- Diana Taurasi
+- Caitlin Clark — Caitlin
+- A'ja Wilson — A'ja
+- Diana Taurasi — Taurasi | DT
 - Sue Bird
-- Candace Parker
+- Candace Parker — Candace
 - Lisa Leslie
-- Sheryl Swoopes
-- Breanna Stewart
+- Sheryl Swoopes — Swoopes
+- Breanna Stewart — Stewie
 - Maya Moore
 - Lauren Jackson — LJ
-- Patty Mills
+- Patty Mills — Patty
 - Andrew Bogut — Bogut
 - Ben Simmons — Simmons
 - Luc Longley — Longley
 - Joe Ingles — Ingles | Jingles
 - Josh Giddey — Giddey | Gidds
 - Andrew Gaze — Gaze | Gazey
-- Matthew Dellavedova — Delly
-- Dyson Daniels
+- Matthew Dellavedova — Delly | Dellavedova
+- Dyson Daniels — Dyson
 - Jock Landale
 - Josh Green
-- Dante Exum
-- Thon Maker
+- Dante Exum — Exum
+- Thon Maker — Thon
 - Bill Walton — Walton
 - Kevin McHale — McHale
-- Robert Parish — The Chief
-- Dominique Wilkins — Nique | The Human Highlight Film
+- Robert Parish — The Chief | Parish
+- Dominique Wilkins — Nique | The Human Highlight Film | Dominique
 - Clyde Drexler — Clyde the Glide | Drexler
 - James Worthy — Big Game James | Worthy
 - Alonzo Mourning — Zo
@@ -127,40 +127,40 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shawn Kemp — The Reign Man | Kemp
 - Chris Mullin — Mullin
 - Kevin Love
-- Paul George — PG13
-- Jimmy Butler — Jimmy Buckets
+- Paul George — PG13 | PG
+- Jimmy Butler — Jimmy Buckets | Butler
 - Devin Booker — Book
 - Donovan Mitchell — Spida
 - Trae Young — Ice Trae
 - Jalen Brunson — Brunson
-- Tyrese Haliburton — Haliburton
+- Tyrese Haliburton — Haliburton | Hali
 - Jaylen Brown — JB
 - Bam Adebayo — Bam
 - Domantas Sabonis — Sabonis
 - Arvydas Sabonis
-- Karl-Anthony Towns — KAT
+- Karl-Anthony Towns — KAT | Towns
 - Zach LaVine — LaVine
 - DeMar DeRozan — DeRozan
 - Bradley Beal — Beal
-- Rudy Gobert — Gobert
-- Lauri Markkanen
+- Rudy Gobert — Gobert | Stifle Tower
+- Lauri Markkanen — Markkanen
 - Paolo Banchero — Banchero
 - Chet Holmgren — Chet
 - Cade Cunningham
-- LaMelo Ball — Melo Ball
+- LaMelo Ball — Melo Ball | LaMelo
 - Lonzo Ball — Lonzo
 - Jamal Murray
 - Kristaps Porziņģis — Porzingis | The Unicorn
-- Pascal Siakam — Siakam
+- Pascal Siakam — Siakam | Spicy P
 - Cooper Flagg — Flagg
 - Bronny James — Bronny
 - Kyle Lowry — Lowry
-- DeMarcus Cousins — Boogie
+- DeMarcus Cousins — Boogie | Cousins
 - Rajon Rondo — Rondo
-- Andre Iguodala — Iguodala
+- Andre Iguodala — Iguodala | Iggy
 - Kevin Martin
-- Gilbert Arenas — Agent Zero
-- Amar'e Stoudemire — STAT
+- Gilbert Arenas — Agent Zero | Hibachi
+- Amar'e Stoudemire — STAT | Amare
 - Lamar Odom — Odom
 - Jerry Sloan
 - Dennis Johnson
@@ -198,7 +198,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Zach Randolph — Z-Bo
 - Tony Allen
 - Mike Conley
-- Marc Jackson
+- Marc Jackson — Mark Jackson
 - Brandon Roy
 - Greg Oden
 - Kevin Johnson
@@ -262,8 +262,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bryce Cotton
 - Kevin Lisch
 - Tyler Johnson
+- Darryl Dawkins — Chocolate Thunder
+- Jason Williams — White Chocolate
+- Chris Webber — C-Webb
+- Phil Jackson
+- Troy Bolton
+- Dream Team
 
-### Tier 4: obscure (127)
+### Tier 4: obscure (225)
 
 - Liz Cambage — Cambage
 - Steven Adams — Adams
@@ -382,7 +388,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tobias Harris
 - Nate Robinson — KryptoNate
 - Earl Boykins
-- Space Jam
+- Space Jam — Tune Squad
 - Monstars
 - Air Bud
 - Teen Wolf
@@ -392,8 +398,106 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sidney Deane
 - Jeffrey Jordan
 - Marcus Jordan
+- Allan Houston
+- Steve Smith
+- Glenn Robinson — Big Dog
+- Dennis Scott
+- Nick Anderson
+- Horace Grant
+- BJ Armstrong
+- John Paxson
+- Ron Harper
+- Bill Cartwright
+- Michael Finley
+- Antoine Walker
+- Jermaine O'Neal
+- Elton Brand
+- Shareef Abdur-Rahim
+- Stephon Marbury — Starbury
+- Kenny Anderson
+- Jason Terry
+- Josh Smith
+- Al Horford
+- Joakim Noah
+- Andre Drummond
+- DeAndre Jordan
+- Tyson Chandler
+- Serge Ibaka
+- Monta Ellis
+- Paul Millsap
+- Gordon Hayward
+- Danny Granger
+- Rudy Gay
+- Andrea Bargnani
+- Lou Williams
+- Jamal Crawford
+- JR Smith
+- Nick Young — Swaggy P
+- Tristan Thompson
+- Kyle Korver
+- Sam Perkins
+- Kenny Smith
+- Charles Oakley
+- Anthony Mason
+- John Starks
+- Larry Nance
+- Brad Daugherty
+- Ralph Sampson
+- Dan Majerle — Thunder Dan
+- Tom Chambers
+- Jeff Hornacek
+- Jalen Rose
+- Juwan Howard
+- Mookie Blaylock
+- Pat Riley
+- Doc Rivers
+- Stephon Castle
+- Zaccharie Risacher
+- Jared McCain
+- Amen Thompson
+- Ausar Thompson
+- Scoot Henderson
+- Brandon Miller
+- Jabari Smith
+- Keegan Murray
+- Jaden Ivey
+- Derrick White
+- Jaime Jaquez
+- Johnny Furphy
+- Tyrese Proctor
+- Tess Madgen
+- Cayla George
+- Leilani Mitchell
+- Marianna Tolo
+- Bec Allen — Rebecca Allen
+- Sara Blicavs
+- Shyla Heal
+- Kelsey Mitchell
+- Aliyah Boston
+- Cameron Brink
+- Kamilla Cardoso
+- JuJu Watkins
+- Swin Cash
+- Seimone Augustus
+- Lindsay Whalen
+- Rebecca Lobo
+- Teresa Weatherspoon
+- Chamique Holdsclaw
+- Bo Cruz
+- Calvin Cambridge
+- Jackie Moon
+- Quincy McCall
+- Monica Wright
+- Bugs Bunny
+- Hoosiers
+- White Men Can't Jump
+- He Got Game
+- Hoop Dreams
+- Coach Carter
+- Like Mike
+- Blue Chips
 
-### Tier 5: expert (21)
+### Tier 5: expert (31)
 
 - Lou Hudson
 - Jack Twyman
@@ -416,13 +520,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scott Fisher
 - Lanard Copeland
 - Ray Gordon
+- Wally Szczerbiak
+- Alex Toohey
+- Will Magnay
+- Jack McVeigh
+- Isobel Borlase
+- Rickea Jackson
+- Hailey Van Lith
+- Yolanda Griffith
+- Neon Boudeaux
+- Butch McRae
 
 ### Tier 6: rare jackpots (1)
 
 - Manute Bol — Bol
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Basketball | NBA | Player | Lakers | Bulls | Celtics | Warriors | Hoop — "A team or the game. Which player?"
+- Basketball | NBA | Player | Lakers | Bulls | Celtics | Warriors | Hoop | Sydney Kings | Perth Wildcats | Chicago Bulls | Boomers | Opals — "A team or the game. Which player?"
+- Gregg Popovich | Pop | Red Auerbach | Ken Carter — "A coach, not a player."

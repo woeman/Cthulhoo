@@ -29,7 +29,8 @@
    "answer": "Moolah",
    "aliases": [
     "Moola",
-    "Mula"
+    "Mula",
+    "Mullah"
    ],
    "tier": 1
   },
@@ -111,7 +112,11 @@
    "answer": "Benjamins",
    "aliases": [
     "Benjamin",
-    "Bens"
+    "Bens",
+    "Bennies",
+    "Benjis",
+    "Benji",
+    "Benjies"
    ],
    "tier": 2
   },
@@ -120,7 +125,9 @@
    "aliases": [
     "Grands",
     "G",
-    "Bag of sand"
+    "Bag of sand",
+    "Gs",
+    "Thou"
    ],
    "tier": 2
   },
@@ -303,7 +310,10 @@
   },
   {
    "answer": "Tenner",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Ten-spot"
+   ]
   },
   {
    "answer": "Twenty",
@@ -359,7 +369,8 @@
   {
    "answer": "C-note",
    "aliases": [
-    "Century"
+    "Century",
+    "Cs"
    ],
    "tier": 3
   },
@@ -466,6 +477,9 @@
   {
    "answer": "Small change",
    "tier": 3,
+   "aliases": [
+    "Pocket change"
+   ],
    "lenient": [
     {
      "line": "For a little money. The deep counts it."
@@ -482,7 +496,8 @@
   {
    "answer": "Cha-ching",
    "aliases": [
-    "Ka-ching"
+    "Ka-ching",
+    "Kerching"
    ],
    "tier": 4,
    "lenient": [
@@ -503,7 +518,8 @@
    "aliases": [
     "Spondulix",
     "Spondoolies",
-    "Spondoolicks"
+    "Spondoolicks",
+    "Sponduliks"
    ],
    "tier": 6,
    "lore": "An old American word for money from the 1850s. Nobody is quite sure where it came from, which the deep finds charming."
@@ -614,7 +630,10 @@
   },
   {
    "answer": "Zack",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Zac"
+   ]
   },
   {
    "answer": "Deener",
@@ -854,7 +873,8 @@
    "answer": "Stacks",
    "tier": 3,
    "aliases": [
-    "Stack"
+    "Stack",
+    "Fat stacks"
    ]
   },
   {
@@ -1117,6 +1137,90 @@
      "line": "Change, really. The deep lets it jingle."
     }
    ]
+  },
+  {
+   "answer": "Gravy",
+   "tier": 4
+  },
+  {
+   "answer": "Swag",
+   "aliases": [
+    "Booty"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Treasure or plunder more than money. Close enough for the deep."
+    }
+   ]
+  },
+  {
+   "answer": "Splosh",
+   "tier": 4
+  },
+  {
+   "answer": "Spon",
+   "tier": 4
+  },
+  {
+   "answer": "Bees and honey",
+   "tier": 4
+  },
+  {
+   "answer": "Bread and honey",
+   "tier": 4
+  },
+  {
+   "answer": "Sausage and mash",
+   "tier": 4
+  },
+  {
+   "answer": "Nugget",
+   "tier": 4
+  },
+  {
+   "answer": "Cream",
+   "tier": 3
+  },
+  {
+   "answer": "Scrilla",
+   "aliases": [
+    "Skrilla",
+    "Scrill",
+    "Scrillah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sugar",
+   "tier": 4
+  },
+  {
+   "answer": "Plastic",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Cards rather than cash, but the deep takes plastic."
+    }
+   ]
+  },
+  {
+   "answer": "Dollarydoos",
+   "aliases": [
+    "Dollarydoo"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chump change",
+   "tier": 3
+  },
+  {
+   "answer": "Farthing",
+   "aliases": [
+    "Farthings"
+   ],
+   "tier": 4
   }
  ],
  "traps": [

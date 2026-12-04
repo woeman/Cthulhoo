@@ -6,7 +6,7 @@ Rules: Any slang or informal word for money, cash or a particular note or sum, f
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (187 answers)
+## Accepted now (202 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dough
 - Cash — Cold hard cash | Cold cash | Hard cash
 - Bucks — Buck
-- Moolah — Moola | Mula
+- Moolah — Moola | Mula | Mullah
 - Bread — Breadsticks
 - Quid
 - Dosh — Doshes
@@ -31,8 +31,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brass
 - Folding — Folding stuff | Folding money
 - Greenbacks — Greenback
-- Benjamins — Benjamin | Bens
-- Grand — Grands | G | Bag of sand
+- Benjamins — Benjamin | Bens | Bennies | Benjis | Benji | Benjies
+- Grand — Grands | G | Bag of sand | Gs | Thou
 - K — Ks
 - Pineapple — Pineapples
 - Lobster — Lobsters | Red lobster
@@ -51,7 +51,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dollars and cents — Dollaz | Dollas
 - Notes and coins
 
-### Tier 3: known to fans (131)
+### Tier 3: known to fans (135)
 
 - Wad
 - Stash
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cabbage — Cabbages
 - Bob — Bob's worth | Shilling
 - Fiver
-- Tenner
+- Tenner — Ten-spot
 - Twenty
 - Fifty
 - Hundred
@@ -77,7 +77,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shrapnel
 - Bits — Two bits
 - Sawbuck — Fin | Double sawbuck
-- C-note — Century
+- C-note — Century | Cs
 - Large — Large ones
 - Racks — Rack
 - Bands — Band | Bandz
@@ -91,7 +91,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Monopoly money
 - Peanuts
 - Chicken feed
-- Small change
+- Small change — Pocket change
 - Bankroll
 - Wedge
 - Wodge
@@ -110,7 +110,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thruppence
 - Ha'penny
 - Two bob
-- Zack
+- Zack — Zac
 - Deener — Deaner
 - Quid's worth
 - Pinkie — Pinky
@@ -155,7 +155,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Motza — Motser | Motzer
 - Squillions — Squillion | Zillions | Gazillions
 - Cheddar cheese
-- Stacks — Stack
+- Stacks — Stack | Fat stacks
 - Racks on racks
 - Blue faces — Blue strips
 - Hunnids — Hundos | Hunnies
@@ -184,11 +184,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Slush fund
 - Dough-re-mi — Do re mi
 - Iron — Iron horse
+- Cream
+- Scrilla — Skrilla | Scrill | Scrillah
+- Dollarydoos — Dollarydoo
+- Chump change
 
-### Tier 4: obscure (20)
+### Tier 4: obscure (31)
 
 - Megabucks — Big bucks
-- Cha-ching — Ka-ching
+- Cha-ching — Ka-ching | Kerching
 - Brass razoo — Razoo
 - Pelf
 - Mammon
@@ -207,10 +211,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Two cents
 - Bling bling
 - Spare change
+- Gravy
+- Swag — Booty
+- Splosh
+- Spon
+- Bees and honey
+- Bread and honey
+- Sausage and mash
+- Nugget
+- Sugar
+- Plastic
+- Farthing — Farthings
 
 ### Tier 6: rare jackpots (1)
 
-- Spondulicks — Spondulix | Spondoolies | Spondoolicks
+- Spondulicks — Spondulix | Spondoolies | Spondoolicks | Sponduliks
 
 ## Refused on purpose (1)
 
