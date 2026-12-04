@@ -219,11 +219,14 @@ game's own matcher must give the same result for every input.
 - `&` becomes "and", `+` becomes "plus", `#` becomes "sharp", so C, C++ and C#
   stay different.
 - Any other punctuation becomes a space.
-- Spoken short forms are one with the long ones: "want to" is "wanna",
-  "going to" is "gonna", "got to" is "gotta", and likewise "outta", "lemme",
-  "gimme", "gotcha" and "dunno". So "I Want to Dance with Somebody" is the
-  Whitney Houston song however the bank spells it. Never list both forms.
 - A leading "the", "a" or "an" is dropped.
+
+**Spoken short forms.** Every spelling also counts said the other way:
+"want to" and "wanna", "going to" and "gonna", "got to" and "gotta", and
+likewise "outta", "lemme", "gimme", "gotcha" and "dunno". So "I want to dance
+with somebody" is the Whitney Houston song however the bank spells it. These
+extra spellings are exact only, and only where the question has nothing else
+with that key; a typo is forgiven against the spelling as written.
 
 The **key** is the tidied text with the spaces removed. So "New Zealand",
 "new-zealand" and "NewZealand" all have the key `newzealand`.

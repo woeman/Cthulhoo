@@ -5,13 +5,22 @@
 // docs/content.md ("Matching answers"). Zero dependencies, runs in Node or a
 // browser.
 
-/** Spoken short forms, so "I Wanna Dance with Somebody" and "I want to dance" are one title. */
-const SPOKEN_FORMS = {
-  "want to": "wanna", "going to": "gonna", "got to": "gotta",
-  "out of": "outta", "let me": "lemme", "give me": "gimme",
-  "got you": "gotcha", "dont know": "dunno",
-};
-const SPOKEN = /\b(?:want to|going to|got to|out of|let me|give me|got you|dont know)\b/g;
+/** Spoken short forms and their long ones: "I Wanna Dance with Somebody" is also "I want to dance with somebody". */
+const SPOKEN_PAIRS = [
+  ["want to", "wanna"], ["going to", "gonna"], ["got to", "gotta"], ["out of", "outta"],
+  ["let me", "lemme"], ["give me", "gimme"], ["got you", "gotcha"], ["dont know", "dunno"],
+];
+/** A tidied spelling with every long form said short and every short form said long, when it has any. */
+export function spokenReadings(normalized) {
+  const out = [];
+  let short = normalized, long = normalized;
+  for (const [l, s] of SPOKEN_PAIRS) {
+    short = short.replace(new RegExp(`\\b${l}\\b`, "g"), s);
+    long = long.replace(new RegExp(`\\b${s}\\b`, "g"), l);
+  }
+  for (const r of [short, long]) if (r !== normalized && !out.includes(r)) out.push(r);
+  return out;
+}
 const APOSTROPHES = /['‘’ʻʼ`´]/g;
 // Chinese and Japanese letters a key keeps: kana (katakana read as hiragana,
 // so フランス meets ふらんす), the voicing marks, the long-vowel mark, kanji and
@@ -37,7 +46,6 @@ export function normalize(input) {
   s = s.replace(/&/g, " and ").replace(/\+/g, " plus ").replace(/#/g, " sharp ");
   s = s.replace(KATAKANA, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
   s = s.replace(NOT_LETTER, " ").trim();
-  s = s.replace(SPOKEN, (m) => SPOKEN_FORMS[m]);
   s = s.replace(/^(the|a|an) (?=\S)/, "");
   return s;
 }
@@ -309,6 +317,18 @@ export function compilePrompt(prompt) {
   const exact = new Map();
   for (const entry of entries) {
     if (!exact.has(entry.key)) exact.set(entry.key, entry);
+  }
+  // Every spelling said with its spoken short forms swapped ("want to" and "wanna"), exact only,
+  // where the question has nothing with that key already.
+  for (const entry of [...entries]) {
+    for (const said of exactMode ? [] : spokenReadings(normalize(entry.form))) {
+      for (const key of keysOf(said)) {
+        if (exact.has(key)) continue;
+        const d = { ...entry, key, typo: false, digits: digitsOf(key) };
+        entries.push(d);
+        exact.set(key, d);
+      }
+    }
   }
   // A riddle's text is its verse, which says nothing about what kind of answer it wants.
   const generic = prompt?.category === "riddle" ? new Set() : genericWords(prompt?.text);
