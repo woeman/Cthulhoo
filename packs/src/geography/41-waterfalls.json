@@ -44,7 +44,10 @@
     "Iguassu Falls",
     "Iguassu",
     "Cataratas del Iguazú",
-    "Foz do Iguaçu"
+    "Foz do Iguaçu",
+    "Devil's Throat",
+    "Garganta del Diablo",
+    "Cataratas"
    ],
    "tier": 2
   },
@@ -73,6 +76,9 @@
   },
   {
    "answer": "Twin Falls",
+   "aliases": [
+    "Twin Falls Springbrook"
+   ],
    "tier": 3
   },
   {
@@ -128,6 +134,10 @@
   },
   {
    "answer": "Rhine Falls",
+   "aliases": [
+    "Rheinfall",
+    "Rheinfall Schaffhausen"
+   ],
    "tier": 2
   },
   {
@@ -149,6 +159,10 @@
   },
   {
    "answer": "Kaieteur Falls",
+   "aliases": [
+    "Kaiteur",
+    "Kaieteur Falls Guyana"
+   ],
    "tier": 2
   },
   {
@@ -178,7 +192,8 @@
    "aliases": [
     "Bridalveil Fall",
     "Bridal Veil",
-    "Bridal Falls"
+    "Bridal Falls",
+    "Bridal Veil Falls Blue Mountains"
    ],
    "tier": 2
   },
@@ -250,6 +265,10 @@
   },
   {
    "answer": "Murchison Falls",
+   "aliases": [
+    "Kabalega Falls",
+    "Kabalega"
+   ],
    "tier": 3
   },
   {
@@ -262,6 +281,9 @@
   },
   {
    "answer": "Ouzoud Falls",
+   "aliases": [
+    "Cascades d'Ouzoud"
+   ],
    "tier": 3
   },
   {
@@ -322,6 +344,9 @@
   },
   {
    "answer": "Montmorency Falls",
+   "aliases": [
+    "Chute Montmorency"
+   ],
    "tier": 3
   },
   {
@@ -1180,7 +1205,10 @@
    "answer": "Yellowstone Falls",
    "tier": 3,
    "aliases": [
-    "Lower Yellowstone Falls"
+    "Lower Yellowstone Falls",
+    "Lower Falls",
+    "Lower Falls of the Yellowstone",
+    "Upper Falls of the Yellowstone"
    ]
   },
   {
@@ -1253,7 +1281,9 @@
    "answer": "Horsetail Falls",
    "tier": 3,
    "aliases": [
-    "Horsetail Fall"
+    "Horsetail Fall",
+    "Firefall",
+    "Yosemite Firefall"
    ]
   },
   {
@@ -2931,6 +2961,129 @@
     "Hin Lat"
    ],
    "tier": 3
+  },
+  {
+   "answer": "Helmcken Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Virginia Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Kakabeka Falls",
+   "tier": 3
+  },
+  {
+   "answer": "Vettisfossen",
+   "tier": 3
+  },
+  {
+   "answer": "Mardalsfossen",
+   "tier": 3
+  },
+  {
+   "answer": "Kjelsfossen",
+   "tier": 3
+  },
+  {
+   "answer": "Dog Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Silver Strand Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Feather Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Karuma Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Rere Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Rjukanfossen",
+   "tier": 4
+  },
+  {
+   "answer": "Ramnefossen",
+   "tier": 4
+  },
+  {
+   "answer": "The Suitor",
+   "tier": 4,
+   "aliases": [
+    "Friaren"
+   ]
+  },
+  {
+   "answer": "Gaping Gill",
+   "tier": 4
+  },
+  {
+   "answer": "Horseshoe Falls Tasmania",
+   "tier": 4,
+   "aliases": [
+    "Horseshoe Falls Mount Field"
+   ]
+  },
+  {
+   "answer": "Sylvia Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Hunlen Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Ithaca Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Spokane Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Sentinel Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Bash Bish Falls",
+   "tier": 4
+  },
+  {
+   "answer": "Catarata del Toro",
+   "tier": 4
+  },
+  {
+   "answer": "Chutes de Boali",
+   "tier": 4
+  },
+  {
+   "answer": "Cachoeira da Fumaça",
+   "tier": 4,
+   "aliases": [
+    "Fumaça Falls"
+   ]
+  },
+  {
+   "answer": "Moconá Falls",
+   "tier": 4,
+   "aliases": [
+    "Saltos del Moconá"
+   ]
+  },
+  {
+   "answer": "Saltos del Monday",
+   "tier": 4,
+   "aliases": [
+    "Monday Falls"
+   ]
   }
  ],
  "traps": [
@@ -2951,7 +3104,13 @@
     "Nile",
     "Zambezi",
     "Lake Victoria",
-    "Grand Canyon"
+    "Grand Canyon",
+    "Ningaloo",
+    "Uluru",
+    "Great Barrier Reef",
+    "Hoover Dam",
+    "Trevi Fountain",
+    "Fountain"
    ],
    "reason": "A river, lake or landmark, not a waterfall."
   }

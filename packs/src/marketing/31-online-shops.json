@@ -54,7 +54,8 @@
    "answer": "Etsy",
    "aliases": [
     "Etsy.com",
-    "Etsey"
+    "Etsey",
+    "Etsy shop"
    ],
    "tier": 1
   },
@@ -84,7 +85,8 @@
   {
    "answer": "AliExpress",
    "aliases": [
-    "Aliexpres"
+    "Aliexpres",
+    "Ali"
    ],
    "tier": 2
   },
@@ -97,7 +99,10 @@
   },
   {
    "answer": "Taobao",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Taobao.com"
+   ]
   },
   {
    "answer": "Tmall",
@@ -146,7 +151,8 @@
    "aliases": [
     "Kogan.com",
     "Dick Smith online",
-    "Kogan Australia"
+    "Kogan Australia",
+    "Dick Smith"
    ],
    "tier": 2
   },
@@ -397,6 +403,9 @@
   {
    "answer": "Grab Food",
    "tier": 3,
+   "aliases": [
+    "Grab"
+   ],
    "lenient": [
     {
      "line": "A food delivery app. The deep has ordered from the abyss at 2 am."
@@ -648,13 +657,19 @@
   },
   {
    "answer": "Dell.com",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Dell"
+   ]
   },
   {
    "answer": "Apple Store",
    "tier": 4,
    "aliases": [
-    "Apple Store app"
+    "Apple Store app",
+    "Apple",
+    "Apple online store",
+    "apple.com"
    ]
   },
   {
@@ -663,7 +678,11 @@
   },
   {
    "answer": "Samsung Shop",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Samsung",
+    "Samsung online"
+   ]
   },
   {
    "answer": "Steam",
@@ -2472,25 +2491,34 @@
   },
   {
    "answer": "Gymshark online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Gymshark"
+   ]
   },
   {
    "answer": "Lululemon online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Lululemon"
+   ]
   },
   {
    "answer": "Nike app",
    "tier": 3,
    "aliases": [
     "Nike online",
-    "Nike.com"
+    "Nike.com",
+    "Nike"
    ]
   },
   {
    "answer": "Adidas online",
    "tier": 3,
    "aliases": [
-    "Adidas app"
+    "Adidas app",
+    "Adidas",
+    "Adidas.com"
    ]
   },
   {
@@ -2499,26 +2527,41 @@
   },
   {
    "answer": "Foot Locker online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Foot Locker"
+   ]
   },
   {
    "answer": "Platypus online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Platypus",
+    "Platypus Shoes"
+   ]
   },
   {
    "answer": "Hype DC online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Hype DC"
+   ]
   },
   {
    "answer": "Rebel online",
    "tier": 3,
    "aliases": [
-    "Rebel Sport online"
+    "Rebel Sport online",
+    "Rebel Sport",
+    "Rebel"
    ]
   },
   {
    "answer": "Anaconda online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Anaconda"
+   ]
   },
   {
    "answer": "BCF",
@@ -2526,11 +2569,17 @@
   },
   {
    "answer": "Kathmandu online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Kathmandu"
+   ]
   },
   {
    "answer": "Macpac online",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Macpac"
+   ]
   },
   {
    "answer": "Wild Earth",
@@ -3383,6 +3432,281 @@
      "line": "Not quite a shop, but money changes hands there. The deep counts it."
     }
    ]
+  },
+  {
+   "answer": "Zappos",
+   "tier": 3
+  },
+  {
+   "answer": "Very",
+   "tier": 3,
+   "aliases": [
+    "Very.co.uk"
+   ]
+  },
+  {
+   "answer": "Next",
+   "tier": 3,
+   "aliases": [
+    "Next.co.uk"
+   ]
+  },
+  {
+   "answer": "Allbirds",
+   "tier": 3
+  },
+  {
+   "answer": "Warby Parker",
+   "tier": 3
+  },
+  {
+   "answer": "Casper",
+   "tier": 3
+  },
+  {
+   "answer": "Amart Furniture",
+   "tier": 3
+  },
+  {
+   "answer": "OLX",
+   "tier": 3
+  },
+  {
+   "answer": "Freedom Furniture",
+   "tier": 3,
+   "aliases": [
+    "Freedom"
+   ]
+  },
+  {
+   "answer": "Fantastic Furniture",
+   "tier": 3
+  },
+  {
+   "answer": "Patagonia",
+   "tier": 3
+  },
+  {
+   "answer": "REI",
+   "tier": 3
+  },
+  {
+   "answer": "Glassons",
+   "tier": 3
+  },
+  {
+   "answer": "Superdrug",
+   "tier": 4
+  },
+  {
+   "answer": "Lyst",
+   "tier": 4
+  },
+  {
+   "answer": "Lenovo",
+   "tier": 4
+  },
+  {
+   "answer": "CafePress",
+   "tier": 4
+  },
+  {
+   "answer": "Shipt",
+   "tier": 4
+  },
+  {
+   "answer": "Gopuff",
+   "tier": 4
+  },
+  {
+   "answer": "Ecosa",
+   "tier": 4
+  },
+  {
+   "answer": "Emma mattress",
+   "tier": 4
+  },
+  {
+   "answer": "Bed Threads",
+   "tier": 4
+  },
+  {
+   "answer": "Pottery Barn",
+   "tier": 4
+  },
+  {
+   "answer": "West Elm",
+   "tier": 4
+  },
+  {
+   "answer": "Snooze",
+   "tier": 4
+  },
+  {
+   "answer": "Forty Winks",
+   "tier": 4
+  },
+  {
+   "answer": "Glasses Direct",
+   "tier": 4
+  },
+  {
+   "answer": "Clearly",
+   "tier": 4
+  },
+  {
+   "answer": "OPSM",
+   "tier": 4
+  },
+  {
+   "answer": "Brooklinen",
+   "tier": 4
+  },
+  {
+   "answer": "Boxed",
+   "tier": 4
+  },
+  {
+   "answer": "Thrive Market",
+   "tier": 4
+  },
+  {
+   "answer": "Imperfect Foods",
+   "tier": 4
+  },
+  {
+   "answer": "Misfits Market",
+   "tier": 4
+  },
+  {
+   "answer": "Caviar",
+   "tier": 4
+  },
+  {
+   "answer": "Takeaway.com",
+   "tier": 4
+  },
+  {
+   "answer": "Magazine Luiza",
+   "tier": 4
+  },
+  {
+   "answer": "Linio",
+   "tier": 4
+  },
+  {
+   "answer": "Falabella",
+   "tier": 4
+  },
+  {
+   "answer": "Blocket",
+   "tier": 4
+  },
+  {
+   "answer": "Finn.no",
+   "tier": 4
+  },
+  {
+   "answer": "Kleinanzeigen",
+   "tier": 4,
+   "aliases": [
+    "eBay Kleinanzeigen"
+   ]
+  },
+  {
+   "answer": "Willhaben",
+   "tier": 4
+  },
+  {
+   "answer": "Ricardo",
+   "tier": 4
+  },
+  {
+   "answer": "Galaxus",
+   "tier": 4
+  },
+  {
+   "answer": "Digitec",
+   "tier": 4
+  },
+  {
+   "answer": "Wehkamp",
+   "tier": 4
+  },
+  {
+   "answer": "MediaMarkt",
+   "tier": 4
+  },
+  {
+   "answer": "Saturn",
+   "tier": 4
+  },
+  {
+   "answer": "Conrad",
+   "tier": 4
+  },
+  {
+   "answer": "Alza",
+   "tier": 4
+  },
+  {
+   "answer": "Mall.cz",
+   "tier": 4
+  },
+  {
+   "answer": "eMAG",
+   "tier": 4
+  },
+  {
+   "answer": "Empik",
+   "tier": 4
+  },
+  {
+   "answer": "Notino",
+   "tier": 4
+  },
+  {
+   "answer": "Lamoda",
+   "tier": 4
+  },
+  {
+   "answer": "About You",
+   "tier": 4
+  },
+  {
+   "answer": "Blibli",
+   "tier": 4
+  },
+  {
+   "answer": "Farmfoods",
+   "tier": 4
+  },
+  {
+   "answer": "Adorama",
+   "tier": 4
+  },
+  {
+   "answer": "Moosejaw",
+   "tier": 4
+  },
+  {
+   "answer": "Backcountry",
+   "tier": 4
+  },
+  {
+   "answer": "Frank Green",
+   "tier": 4
+  },
+  {
+   "answer": "H Mart",
+   "tier": 4
+  },
+  {
+   "answer": "Purple",
+   "tier": 4,
+   "aliases": [
+    "Purple mattress"
+   ]
   }
  ],
  "traps": [
@@ -3399,7 +3723,14 @@
     "Web shop",
     "Shop",
     "Delivery",
-    "Click and collect"
+    "Click and collect",
+    "Web store",
+    "E-commerce",
+    "Retailer",
+    "Supermarket",
+    "Shopping centre",
+    "Shopping mall",
+    "Marketplace website"
    ],
    "reason": "Which site? The deep wants a name in the address bar."
   }

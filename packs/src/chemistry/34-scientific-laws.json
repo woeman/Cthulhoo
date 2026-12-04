@@ -21,7 +21,11 @@
     "Newton's 3rd law",
     "Newton's 1st law",
     "Newton's 2nd law",
-    "Every action has an equal and opposite reaction"
+    "Every action has an equal and opposite reaction",
+    "Newton",
+    "Isaac Newton",
+    "Newtonian mechanics",
+    "Classical mechanics"
    ],
    "tier": 1
   },
@@ -36,7 +40,10 @@
     "Gravitational theory",
     "Universal gravitation",
     "Newton's law of universal gravitation",
-    "Newtonian gravity"
+    "Newtonian gravity",
+    "Newton's law of gravitation",
+    "Law of gravitation",
+    "Theory of gravitation"
    ],
    "tier": 1
   },
@@ -52,7 +59,11 @@
     "Theory of special relativity",
     "Mass-energy equivalence",
     "Galilean relativity",
-    "Galilean invariance"
+    "Galilean invariance",
+    "Einstein's theory",
+    "Einstein",
+    "Albert Einstein",
+    "Einstein's relativity"
    ],
    "tier": 1
   },
@@ -67,7 +78,10 @@
     "Darwin's theory",
     "Darwin's theory of evolution",
     "Evolutionary theory",
-    "Evolution by natural selection"
+    "Evolution by natural selection",
+    "Darwin",
+    "Charles Darwin",
+    "Evolution theory"
    ],
    "tier": 1
   },
@@ -82,27 +96,47 @@
   {
    "answer": "Archimedes' principle",
    "aliases": [
-    "Eureka"
+    "Eureka",
+    "Archimedes",
+    "Archimedes' law",
+    "Law of buoyancy",
+    "Buoyancy"
    ],
    "tier": 2
   },
   {
    "answer": "Ohm's law",
+   "aliases": [
+    "Ohm"
+   ],
    "tier": 2
   },
   {
    "answer": "Boyle's law",
+   "aliases": [
+    "Boyle",
+    "Robert Boyle",
+    "Boyle–Mariotte law",
+    "Mariotte's law"
+   ],
    "tier": 2
   },
   {
    "answer": "Charles's law",
    "aliases": [
-    "Charles' law"
+    "Charles' law",
+    "Charles",
+    "Law of volumes"
    ],
    "tier": 2
   },
   {
    "answer": "Hooke's law",
+   "aliases": [
+    "Hooke",
+    "Robert Hooke",
+    "Law of elasticity"
+   ],
    "tier": 2
   },
   {
@@ -116,7 +150,11 @@
     "Zeroth law of thermodynamics",
     "Third law of thermodynamics",
     "Law of conservation of energy",
-    "Law of entropy"
+    "Law of entropy",
+    "Zeroth law",
+    "Energy conservation",
+    "Law of thermodynamics",
+    "Thermodynamic laws"
    ],
    "tier": 2
   },
@@ -124,7 +162,10 @@
    "answer": "Kepler's laws",
    "aliases": [
     "Kepler's laws of planetary motion",
-    "Kepler's law"
+    "Kepler's law",
+    "Kepler",
+    "Johannes Kepler",
+    "Laws of planetary motion"
    ],
    "tier": 2
   },
@@ -132,14 +173,18 @@
    "answer": "Bernoulli's principle",
    "aliases": [
     "Bernoulli principle",
-    "Bernoulli's law"
+    "Bernoulli's law",
+    "Bernoulli",
+    "Bernoulli's equation",
+    "Bernoulli equation"
    ],
    "tier": 2
   },
   {
    "answer": "Pascal's law",
    "aliases": [
-    "Pascal's principle"
+    "Pascal's principle",
+    "Pascal"
    ],
    "tier": 2
   },
@@ -148,7 +193,11 @@
    "aliases": [
     "Uncertainty principle",
     "Heisenberg",
-    "Heisenberg uncertainty principle"
+    "Heisenberg uncertainty principle",
+    "Uncertainty",
+    "Heisenberg principle",
+    "Heisenberg's principle",
+    "Principle of uncertainty"
    ],
    "tier": 2
   },
@@ -163,7 +212,9 @@
     "Quantum chromodynamics",
     "QCD",
     "Quantum entanglement",
-    "Entanglement"
+    "Entanglement",
+    "Quantum",
+    "Quantum physics theory"
    ],
    "tier": 2
   },
@@ -222,6 +273,9 @@
   },
   {
    "answer": "Murphy's law",
+   "aliases": [
+    "Murphy"
+   ],
    "tier": 2,
    "lenient": [
     {
@@ -232,12 +286,18 @@
   {
    "answer": "Snell's law",
    "aliases": [
-    "Law of refraction"
+    "Law of refraction",
+    "Snell",
+    "Snell–Descartes law"
    ],
    "tier": 2
   },
   {
    "answer": "Coulomb's law",
+   "aliases": [
+    "Coulomb",
+    "Law of electrostatic attraction"
+   ],
    "tier": 2
   },
   {
@@ -259,14 +319,22 @@
     "Laws of inheritance",
     "Mendel's laws of inheritance",
     "Law of dominance",
-    "Mendelian genetics"
+    "Mendelian genetics",
+    "Mendel",
+    "Gregor Mendel",
+    "Mendelism"
    ],
    "tier": 2
   },
   {
    "answer": "Hubble's law",
    "aliases": [
-    "Hubble–Lemaître law"
+    "Hubble–Lemaître law",
+    "Hubble",
+    "Edwin Hubble",
+    "Hubble constant",
+    "Hubble's constant",
+    "Hubble law"
    ],
    "tier": 2
   },
@@ -275,7 +343,9 @@
    "aliases": [
     "Exclusion principle",
     "Pauli principle",
-    "Pauli's exclusion principle"
+    "Pauli's exclusion principle",
+    "Pauli",
+    "Wolfgang Pauli"
    ],
    "tier": 2
   },
@@ -289,16 +359,27 @@
   {
    "answer": "Faraday's law",
    "aliases": [
-    "Faraday's law of induction"
+    "Faraday's law of induction",
+    "Faraday",
+    "Michael Faraday",
+    "Electromagnetic induction",
+    "Law of induction",
+    "Faraday's law of electromagnetic induction"
    ],
    "tier": 2
   },
   {
    "answer": "Lenz's law",
+   "aliases": [
+    "Lenz"
+   ],
    "tier": 3
   },
   {
    "answer": "Gay-Lussac's law",
+   "aliases": [
+    "Gay-Lussac"
+   ],
    "tier": 3
   },
   {
@@ -310,10 +391,17 @@
   },
   {
    "answer": "Henry's law",
+   "aliases": [
+    "Henry"
+   ],
    "tier": 3
   },
   {
    "answer": "Moore's law",
+   "aliases": [
+    "Moore",
+    "Gordon Moore"
+   ],
    "tier": 3,
    "lenient": [
     {
@@ -334,6 +422,10 @@
   },
   {
    "answer": "Occam's razor",
+   "aliases": [
+    "Occam",
+    "William of Ockham"
+   ],
    "tier": 3,
    "lenient": [
     {
@@ -357,6 +449,11 @@
   },
   {
    "answer": "Wien's law",
+   "aliases": [
+    "Wien",
+    "Wien's displacement law",
+    "Wien displacement law"
+   ],
    "tier": 3
   },
   {
@@ -365,7 +462,9 @@
     "Planck constant",
     "Planck's constant",
     "Planck's quantum theory",
-    "Quantum hypothesis"
+    "Quantum hypothesis",
+    "Planck",
+    "Max Planck"
    ],
    "tier": 3
   },
@@ -373,12 +472,17 @@
    "answer": "Hund's rule",
    "aliases": [
     "Aufbau principle",
-    "Pauli and Hund"
+    "Pauli and Hund",
+    "Hund",
+    "Hund's rules"
    ],
    "tier": 3
   },
   {
    "answer": "Bragg's law",
+   "aliases": [
+    "Bragg"
+   ],
    "tier": 3
   },
   {
@@ -386,41 +490,67 @@
    "aliases": [
     "Kirchhoff's current law",
     "Kirchhoff's voltage law",
-    "Kirchoff's laws"
+    "Kirchoff's laws",
+    "Kirchhoff",
+    "Kirchhoff's law of thermal radiation"
    ],
    "tier": 3
   },
   {
    "answer": "Ampère's law",
+   "aliases": [
+    "Ampère"
+   ],
    "tier": 3
   },
   {
    "answer": "Gauss's law",
+   "aliases": [
+    "Gauss law",
+    "Gauss",
+    "Gauss's law of electricity"
+   ],
    "tier": 3
   },
   {
    "answer": "Maxwell's equations",
+   "aliases": [
+    "Maxwell",
+    "James Clerk Maxwell"
+   ],
    "tier": 3
   },
   {
    "answer": "Fick's law",
    "aliases": [
-    "Fick's law of diffusion"
+    "Fick's law of diffusion",
+    "Fick",
+    "Fick's laws"
    ],
    "tier": 3
   },
   {
    "answer": "Graham's law",
+   "aliases": [
+    "Graham",
+    "Graham's law of effusion",
+    "Graham's law of diffusion"
+   ],
    "tier": 3
   },
   {
    "answer": "Raoult's law",
+   "aliases": [
+    "Raoult"
+   ],
    "tier": 3
   },
   {
    "answer": "Beer–Lambert law",
    "aliases": [
-    "Beer's law"
+    "Beer's law",
+    "Beer-Lambert",
+    "Beer–Lambert–Bouguer law"
    ],
    "tier": 3
   },
@@ -429,7 +559,9 @@
    "aliases": [
     "Law of superposition",
     "Superposition",
-    "Principle of superposition"
+    "Principle of superposition",
+    "Steno",
+    "Nicolas Steno"
    ],
    "tier": 3
   },
@@ -446,6 +578,10 @@
   },
   {
    "answer": "Endosymbiotic theory",
+   "aliases": [
+    "Endosymbiosis",
+    "Endosymbiont theory"
+   ],
    "tier": 3
   },
   {
@@ -466,6 +602,10 @@
   },
   {
    "answer": "Coriolis effect",
+   "aliases": [
+    "Coriolis force",
+    "Coriolis"
+   ],
    "tier": 3
   },
   {
@@ -474,10 +614,16 @@
   },
   {
    "answer": "Placebo effect",
+   "aliases": [
+    "Placebo"
+   ],
    "tier": 3
   },
   {
    "answer": "Dunning–Kruger effect",
+   "aliases": [
+    "Dunning-Kruger"
+   ],
    "tier": 3,
    "lenient": [
     {
@@ -490,7 +636,9 @@
    "aliases": [
     "Heliocentrism",
     "Heliocentric theory",
-    "Copernican model"
+    "Copernican model",
+    "Copernicus",
+    "Nicolaus Copernicus"
    ],
    "tier": 3
   },
@@ -504,28 +652,41 @@
   },
   {
    "answer": "Mach's principle",
+   "aliases": [
+    "Mach"
+   ],
    "tier": 3
   },
   {
    "answer": "Huygens' principle",
+   "aliases": [
+    "Huygens",
+    "Huygens–Fresnel principle"
+   ],
    "tier": 3
   },
   {
    "answer": "Fermat's principle",
    "aliases": [
-    "Principle of least time"
+    "Principle of least time",
+    "Fermat",
+    "Fermat's principle of least time"
    ],
    "tier": 3
   },
   {
    "answer": "Bode's law",
    "aliases": [
-    "Titius–Bode law"
+    "Titius–Bode law",
+    "Bode"
    ],
    "tier": 3
   },
   {
    "answer": "Benford's law",
+   "aliases": [
+    "Benford"
+   ],
    "tier": 3,
    "lenient": [
     {
@@ -535,6 +696,9 @@
   },
   {
    "answer": "Zipf's law",
+   "aliases": [
+    "Zipf"
+   ],
    "tier": 4
   },
   {
@@ -547,14 +711,20 @@
   {
    "answer": "Haeckel's law",
    "aliases": [
-    "Recapitulation theory"
+    "Recapitulation theory",
+    "Haeckel",
+    "Ontogeny recapitulates phylogeny"
    ],
    "tier": 4
   },
   {
    "answer": "Lamarckism",
    "aliases": [
-    "Lamarck"
+    "Lamarck",
+    "Lamarckian inheritance",
+    "Inheritance of acquired characteristics",
+    "Inheritance of acquired traits",
+    "Lamarckian evolution"
    ],
    "tier": 4
   },
@@ -582,7 +752,8 @@
   {
    "answer": "Stigler's law",
    "aliases": [
-    "Stigler's law of eponymy"
+    "Stigler's law of eponymy",
+    "Stigler"
    ],
    "tier": 6,
    "lore": "No discovery is named after whoever found it first. Stephen Stigler said the idea was really Robert Merton's, proving it."
@@ -615,7 +786,9 @@
    "tier": 2,
    "aliases": [
     "Mendeleev's periodic law",
-    "Periodic table"
+    "Periodic table",
+    "Mendeleev",
+    "Dmitri Mendeleev"
    ]
   },
   {
@@ -703,7 +876,10 @@
    "tier": 2,
    "aliases": [
     "PV=nRT",
-    "Ideal gas equation"
+    "Ideal gas equation",
+    "Gas laws",
+    "Gas law",
+    "General gas equation"
    ]
   },
   {
@@ -958,7 +1134,11 @@
    "answer": "Law of falling bodies",
    "tier": 2,
    "aliases": [
-    "Galileo's law of falling bodies"
+    "Galileo's law of falling bodies",
+    "Galileo",
+    "Galileo's law",
+    "Galileo Galilei",
+    "Law of free fall"
    ]
   },
   {
@@ -1031,7 +1211,11 @@
   },
   {
    "answer": "Black hole theory",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Black hole",
+    "Black holes"
+   ]
   },
   {
    "answer": "Chandrasekhar limit",
@@ -1190,7 +1374,10 @@
   },
   {
    "answer": "Cope's rule",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Cope's law"
+   ]
   },
   {
    "answer": "Dollo's law",
@@ -1691,7 +1878,9 @@
    "tier": 2,
    "aliases": [
     "Three Laws of Robotics",
-    "Laws of robotics"
+    "Laws of robotics",
+    "Asimov's three laws",
+    "Asimov"
    ],
    "lenient": [
     {
@@ -1740,6 +1929,235 @@
      "line": "Not science, strictly. The deep lets it in with a smirk, because it has seen stranger laws obeyed."
     }
    ]
+  },
+  {
+   "answer": "Brownian motion",
+   "tier": 3
+  },
+  {
+   "answer": "Observer effect",
+   "tier": 3
+  },
+  {
+   "answer": "Quantum tunnelling",
+   "tier": 3,
+   "aliases": [
+    "Quantum tunneling",
+    "Tunnelling"
+   ]
+  },
+  {
+   "answer": "Superposition principle",
+   "tier": 3,
+   "aliases": [
+    "Quantum superposition",
+    "Wave superposition"
+   ]
+  },
+  {
+   "answer": "Law of reflection",
+   "tier": 3,
+   "aliases": [
+    "Laws of reflection"
+   ]
+  },
+  {
+   "answer": "Big Crunch",
+   "tier": 3
+  },
+  {
+   "answer": "Big Rip",
+   "tier": 3
+  },
+  {
+   "answer": "Heat death",
+   "tier": 3,
+   "aliases": [
+    "Heat death of the universe"
+   ]
+  },
+  {
+   "answer": "Multiverse",
+   "tier": 3,
+   "aliases": [
+    "Multiverse theory",
+    "Multiverse hypothesis"
+   ]
+  },
+  {
+   "answer": "Time dilation",
+   "tier": 3
+  },
+  {
+   "answer": "Length contraction",
+   "tier": 3,
+   "aliases": [
+    "Lorentz contraction"
+   ]
+  },
+  {
+   "answer": "Twin paradox",
+   "tier": 3
+  },
+  {
+   "answer": "Relativity of simultaneity",
+   "tier": 3
+  },
+  {
+   "answer": "Geocentric model",
+   "tier": 3,
+   "aliases": [
+    "Geocentrism",
+    "Geocentric theory",
+    "Ptolemaic system",
+    "Ptolemaic model"
+   ]
+  },
+  {
+   "answer": "Nocebo effect",
+   "tier": 4,
+   "aliases": [
+    "Nocebo"
+   ]
+  },
+  {
+   "answer": "Newlands' law of octaves",
+   "tier": 4,
+   "aliases": [
+    "Law of octaves"
+   ]
+  },
+  {
+   "answer": "Great Filter",
+   "tier": 4
+  },
+  {
+   "answer": "Grandfather paradox",
+   "tier": 4
+  },
+  {
+   "answer": "Simulation hypothesis",
+   "tier": 4,
+   "aliases": [
+    "Simulation theory"
+   ]
+  },
+  {
+   "answer": "Luminiferous aether",
+   "tier": 4,
+   "aliases": [
+    "Aether",
+    "Aether theory",
+    "Ether theory"
+   ],
+   "lenient": [
+    {
+     "line": "An old theory, long since disproved. The deep allows it for old times' sake."
+    }
+   ]
+  },
+  {
+   "answer": "Caloric theory",
+   "tier": 4,
+   "aliases": [
+    "Caloric"
+   ],
+   "lenient": [
+    {
+     "line": "An old theory, long since disproved. The deep allows it for old times' sake."
+    }
+   ]
+  },
+  {
+   "answer": "Law of attraction",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Newton's pull of masses counts. The wishing kind gets in on the deep's goodwill."
+    }
+   ]
+  },
+  {
+   "answer": "Streisand effect",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A law of people rather than of nature. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Law of the instrument",
+   "tier": 3,
+   "aliases": [
+    "Maslow's hammer"
+   ],
+   "lenient": [
+    {
+     "line": "A law of people rather than of nature. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Pythagorean theorem",
+   "tier": 3,
+   "aliases": [
+    "Pythagoras' theorem",
+    "Pythagoras"
+   ],
+   "lenient": [
+    {
+     "line": "A law of maths, which science leans on. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Fermat's Last Theorem",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A law of maths, which science leans on. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Event horizon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A thing in space more than a law, but Einstein's theory made it. The deep lets it pull you in."
+    }
+   ]
+  },
+  {
+   "answer": "Centrifugal force",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A force more than a law, but Newton wrote its rules. The deep spins and lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Centripetal force",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A force more than a law, but Newton wrote its rules. The deep spins and lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Tidal force",
+   "tier": 3,
+   "aliases": [
+    "Tides"
+   ],
+   "lenient": [
+    {
+     "line": "A force more than a law, but Newton wrote its rules. The deep spins and lets it in."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1754,9 +2172,20 @@
     "Biology",
     "Hypothesis",
     "Experiment",
-    "Fact"
+    "Fact",
+    "Theorem",
+    "Equation",
+    "Formula",
+    "Rule"
    ],
    "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Flat earth",
+   "aliases": [
+    "Flat Earth theory"
+   ],
+   "reason": "Not a theory science holds. The deep has seen the curve from below."
   }
  ],
  "section": "History of chemistry"

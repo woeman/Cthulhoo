@@ -117,7 +117,8 @@
     "Gaussian",
     "Normal curve",
     "Bell-shaped curve",
-    "Gauss curve"
+    "Gauss curve",
+    "Normal"
    ],
    "tier": 2
   },
@@ -167,7 +168,9 @@
   {
    "answer": "P-value",
    "aliases": [
-    "p < 0.05"
+    "p < 0.05",
+    "p",
+    "Probability value"
    ],
    "tier": 2
   },
@@ -175,12 +178,17 @@
    "answer": "Confidence interval",
    "aliases": [
     "95% confidence interval",
-    "Confidence level"
+    "Confidence level",
+    "CI",
+    "Interval estimate"
    ],
    "tier": 2
   },
   {
    "answer": "Margin of error",
+   "aliases": [
+    "Margin"
+   ],
    "tier": 2
   },
   {
@@ -260,7 +268,8 @@
     "Continuous variable",
     "Discrete variable",
     "Qualitative",
-    "Quantitative"
+    "Quantitative",
+    "Control variable"
    ],
    "tier": 2
   },
@@ -294,6 +303,9 @@
   },
   {
    "answer": "Control group",
+   "aliases": [
+    "Control"
+   ],
    "tier": 2
   },
   {
@@ -314,6 +326,10 @@
   },
   {
    "answer": "Standard error",
+   "aliases": [
+    "SE",
+    "Std error"
+   ],
    "tier": 2
   },
   {
@@ -395,12 +411,16 @@
    "aliases": [
     "Bayesian",
     "Bayesian inference",
-    "Bayes' rule"
+    "Bayes' rule",
+    "Bayes"
    ],
    "tier": 3
   },
   {
    "answer": "Central limit theorem",
+   "aliases": [
+    "CLT"
+   ],
    "tier": 3
   },
   {
@@ -427,6 +447,10 @@
   },
   {
    "answer": "Degrees of freedom",
+   "aliases": [
+    "df",
+    "DoF"
+   ],
    "tier": 3
   },
   {
@@ -520,7 +544,9 @@
    "answer": "Confounding variable",
    "aliases": [
     "Confounder",
-    "Lurking variable"
+    "Lurking variable",
+    "Confounding",
+    "Confounding factor"
    ],
    "tier": 3
   },
@@ -538,7 +564,9 @@
     "Blinding",
     "Randomised control trial",
     "Randomized controlled trial",
-    "Clinical trial"
+    "Clinical trial",
+    "Blind",
+    "Blinded"
    ],
    "tier": 3
   },
@@ -593,7 +621,9 @@
   {
    "answer": "Student's t-distribution",
    "aliases": [
-    "T-distribution"
+    "T-distribution",
+    "Student's t",
+    "Student t"
    ],
    "tier": 3
   },
@@ -713,7 +743,9 @@
    "answer": "Measures of central tendency",
    "tier": 2,
    "aliases": [
-    "Central tendency"
+    "Central tendency",
+    "Centre",
+    "Center"
    ]
   },
   {
@@ -856,7 +888,9 @@
    "aliases": [
     "Mann-Whitney",
     "Wilcoxon",
-    "Wilcoxon signed-rank"
+    "Wilcoxon signed-rank",
+    "Wilcoxon signed-rank test",
+    "Signed-rank test"
    ]
   },
   {
@@ -886,7 +920,8 @@
    "answer": "Tukey's test",
    "tier": 2,
    "aliases": [
-    "Tukey HSD"
+    "Tukey HSD",
+    "Tukey"
    ]
   },
   {
@@ -927,7 +962,11 @@
   },
   {
    "answer": "Sampling error",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Statistical error",
+    "Error"
+   ]
   },
   {
    "answer": "Non-sampling error",
@@ -1222,7 +1261,8 @@
    "answer": "Bernoulli distribution",
    "tier": 2,
    "aliases": [
-    "Bernoulli trial"
+    "Bernoulli trial",
+    "Bernoulli"
    ]
   },
   {
@@ -1235,7 +1275,10 @@
   },
   {
    "answer": "Hypergeometric distribution",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Hypergeometric"
+   ]
   },
   {
    "answer": "Multinomial",
@@ -1259,7 +1302,10 @@
   },
   {
    "answer": "Weibull distribution",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Weibull"
+   ]
   },
   {
    "answer": "Pareto distribution",
@@ -1270,7 +1316,11 @@
   },
   {
    "answer": "Zipf distribution",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Zipf's law",
+    "Zipf"
+   ]
   },
   {
    "answer": "Standard normal",
@@ -1375,7 +1425,8 @@
    "tier": 2,
    "aliases": [
     "Contingency table",
-    "Cross-tab"
+    "Cross-tab",
+    "Cross tabulation"
    ]
   },
   {
@@ -1471,7 +1522,11 @@
   },
   {
    "answer": "Lies, damned lies and statistics",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Damn lies",
+    "Damned lies"
+   ]
   },
   {
    "answer": "Spurious correlation",
@@ -1781,7 +1836,8 @@
    "tier": 2,
    "aliases": [
     "68-95-99.7 rule",
-    "68–95–99.7"
+    "68–95–99.7",
+    "Three sigma rule"
    ]
   },
   {
@@ -1800,7 +1856,8 @@
    "answer": "Pareto principle",
    "tier": 2,
    "aliases": [
-    "80/20 rule"
+    "80/20 rule",
+    "Pareto"
    ]
   },
   {
@@ -2006,6 +2063,221 @@
     "Sample statistic"
    ],
    "tier": 2
+  },
+  {
+   "answer": "Deviation",
+   "aliases": [
+    "Deviations"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "T-score",
+   "tier": 3
+  },
+  {
+   "answer": "Kendall's tau",
+   "tier": 3,
+   "aliases": [
+    "Kendall tau",
+    "Kendall rank correlation"
+   ]
+  },
+  {
+   "answer": "Ordinal data",
+   "tier": 3,
+   "aliases": [
+    "Ordinal"
+   ]
+  },
+  {
+   "answer": "Nominal data",
+   "tier": 3,
+   "aliases": [
+    "Nominal"
+   ]
+  },
+  {
+   "answer": "Interval data",
+   "tier": 3,
+   "aliases": [
+    "Interval",
+    "Interval scale"
+   ]
+  },
+  {
+   "answer": "Ratio data",
+   "tier": 3,
+   "aliases": [
+    "Ratio scale"
+   ]
+  },
+  {
+   "answer": "Level of measurement",
+   "tier": 3,
+   "aliases": [
+    "Levels of measurement"
+   ]
+  },
+  {
+   "answer": "Frequentist",
+   "tier": 3,
+   "aliases": [
+    "Frequentist statistics",
+    "Frequentism"
+   ]
+  },
+  {
+   "answer": "Non-parametric",
+   "tier": 3,
+   "aliases": [
+    "Non-parametric test"
+   ]
+  },
+  {
+   "answer": "Parametric",
+   "tier": 3,
+   "aliases": [
+    "Parametric test"
+   ]
+  },
+  {
+   "answer": "McNemar's test",
+   "tier": 3,
+   "aliases": [
+    "McNemar"
+   ]
+  },
+  {
+   "answer": "Sign test",
+   "tier": 3
+  },
+  {
+   "answer": "Error term",
+   "tier": 3,
+   "aliases": [
+    "Disturbance term"
+   ]
+  },
+  {
+   "answer": "Homoscedasticity",
+   "tier": 3,
+   "aliases": [
+    "Homoskedasticity"
+   ]
+  },
+  {
+   "answer": "Dimensionality reduction",
+   "tier": 3
+  },
+  {
+   "answer": "Classification",
+   "tier": 3
+  },
+  {
+   "answer": "Lorenz curve",
+   "tier": 3
+  },
+  {
+   "answer": "Likert scale",
+   "tier": 3,
+   "aliases": [
+    "Likert"
+   ]
+  },
+  {
+   "answer": "Root mean square",
+   "tier": 3,
+   "aliases": [
+    "RMS"
+   ]
+  },
+  {
+   "answer": "Probability distribution",
+   "tier": 3
+  },
+  {
+   "answer": "Marginal distribution",
+   "tier": 3
+  },
+  {
+   "answer": "Experimental group",
+   "tier": 3,
+   "aliases": [
+    "Treatment group"
+   ]
+  },
+  {
+   "answer": "MCMC",
+   "tier": 4,
+   "aliases": [
+    "Markov chain Monte Carlo"
+   ]
+  },
+  {
+   "answer": "Friedman test",
+   "tier": 4
+  },
+  {
+   "answer": "Post hoc test",
+   "tier": 4,
+   "aliases": [
+    "Post hoc"
+   ]
+  },
+  {
+   "answer": "Structural equation modelling",
+   "tier": 4,
+   "aliases": [
+    "Structural equation modeling"
+   ]
+  },
+  {
+   "answer": "Reliability",
+   "tier": 4
+  },
+  {
+   "answer": "Validity",
+   "tier": 4
+  },
+  {
+   "answer": "Cronbach's alpha",
+   "tier": 4
+  },
+  {
+   "answer": "Inter-rater reliability",
+   "tier": 4
+  },
+  {
+   "answer": "Cohen's kappa",
+   "tier": 4,
+   "aliases": [
+    "Kappa"
+   ]
+  },
+  {
+   "answer": "Pilot study",
+   "tier": 4
+  },
+  {
+   "answer": "Data point",
+   "tier": 4,
+   "aliases": [
+    "Observation"
+   ]
+  },
+  {
+   "answer": "Data science",
+   "tier": 4
+  },
+  {
+   "answer": "Average Joe",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A person, not a term, but he is the mean made flesh. The deep counts him."
+    }
+   ]
   }
  ],
  "traps": [

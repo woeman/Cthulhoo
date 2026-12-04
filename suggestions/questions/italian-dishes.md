@@ -6,25 +6,26 @@ Rules: Any dish, food, drink or dessert from Italian cooking, by its Italian or 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (387 answers)
+## Accepted now (412 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (7)
+### Tier 1: what most people say (8)
 
-- Pizza — Margherita | Pizza margherita | Pizza Napoletana | Neapolitan pizza | Pizza marinara
-- Spaghetti bolognese — Spag bol | Bolognese | Ragù | Spaghetti bolognaise | Spag bog | Bolognaise | Ragù alla bolognese | Tagliatelle al ragù
+- Pizza — Margherita | Pizza margherita | Pizza Napoletana | Neapolitan pizza | Pizza marinara | Pizza pie | Pizza bread
+- Spaghetti bolognese — Spag bol | Bolognese | Ragù | Spaghetti bolognaise | Spag bog | Bolognaise | Ragù alla bolognese | Tagliatelle al ragù | Spaghetti bol | Spag | Lasagne alla bolognese
 - Lasagne — Lasagna | Lasagne al forno | Lasagna Bolognese | Lasagne verdi
-- Risotto — Risotto alla milanese | Saffron risotto | Mushroom risotto | Risotto ai funghi
+- Risotto — Risotto alla milanese | Saffron risotto | Mushroom risotto | Risotto ai funghi | Risotto Milanese
 - Tiramisu — Tiramasu
 - Gelato — Gelati
 - Carbonara — Spaghetti carbonara | Pasta carbonara | Spaghetti alla carbonara
+- Pasta — Pasta dish | Italian pasta
 
 ### Tier 2: common (38)
 
 - Ravioli — Raviolo | Ravioli di ricotta
 - Gnocchi — Potato gnocchi | Gnocchi di patate | Nocchi
-- Pesto — Pesto Genovese | Basil pesto | Pesto alla genovese | Trofie al pesto
+- Pesto — Pesto Genovese | Basil pesto | Pesto alla genovese | Trofie al pesto | Pasta al pesto | Pesto pasta
 - Bruschetta — Bruchetta | Brushetta
 - Minestrone — Minestrone soup
 - Calzone
@@ -43,7 +44,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Provolone
 - Arancini — Arancino | Arancina | Arancine | Rice balls
 - Osso buco — Osso bucco | Ossobuco alla milanese
-- Veal parmigiana — Parmigiana | Chicken parmigiana | Parma | Parmy | Eggplant parmigiana | Melanzane alla parmigiana
+- Veal parmigiana — Parmigiana | Chicken parmigiana | Parma | Parmy | Eggplant parmigiana | Melanzane alla parmigiana | Eggplant parm | Chicken parmi | Parmigiana di melanzane
 - Cannoli
 - Panna cotta
 - Biscotti — Cantucci | Cantuccini
@@ -59,23 +60,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fettuccine alfredo — Alfredo
 - Amatriciana — Bucatini all'amatriciana | All'amatriciana | Matriciana
 - Cacio e pepe — Cacio pepe | Spaghetti cacio e pepe
-- Aglio e olio — Spaghetti aglio e olio
+- Aglio e olio — Spaghetti aglio e olio | Spaghetti aglio olio e peperoncino | Aglio olio e peperoncino
 
-### Tier 3: known to fans (341)
+### Tier 3: known to fans (355)
 
-- Puttanesca
-- Arrabbiata — Penne all'arrabbiata
-- Vongole — Spaghetti alle vongole
-- Marinara
+- Puttanesca — Spaghetti alla puttanesca | Pasta puttanesca
+- Arrabbiata — Penne all'arrabbiata | All'arrabbiata | Arrabiata
+- Vongole — Spaghetti alle vongole | Linguine alle vongole | Linguine with clams | Spaghetti with clams
+- Marinara — Pasta marinara | Marinara pasta | Seafood marinara | Spaghetti marinara | Marinara di mare
 - Pasta e fagioli — Pasta fazool
 - Tortellini — Tortelloni | Tortellini in brodo | Cappelletti
 - Cannelloni
-- Saltimbocca
-- Vitello tonnato
+- Saltimbocca — Saltimbocca alla romana
+- Vitello tonnato — Vitel tonné
 - Carpaccio
 - Bistecca alla fiorentina — Florentine steak | Fiorentina | T-bone Florentine
 - Porchetta
-- Cotoletta — Cotoletta alla milanese | Milanese | Veal Milanese | Cotoletta milanese
+- Cotoletta — Cotoletta alla milanese | Milanese | Veal Milanese | Cotoletta milanese | Chicken Milanese
 - Pollo alla cacciatora — Cacciatore | Chicken cacciatore
 - Ribollita
 - Panzanella
@@ -143,7 +144,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bigoli — Bigoli in salsa
 - Spaghetti alla chitarra — Chitarra
 - Busiate
-- Pasta alla Norma
+- Pasta alla Norma — Norma | Spaghetti alla Norma
 - Pasta con le sarde
 - Pasta alla gricia — Gricia
 - Spaghetti all'assassina — Assassina
@@ -160,8 +161,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ragù napoletano — Neapolitan ragù
 - Sugo — Sugo di pomodoro
 - Pomodoro — Spaghetti al pomodoro | Pasta al pomodoro
-- Pasta alla vodka — Penne alla vodka
-- Pasta primavera
+- Pasta alla vodka — Penne alla vodka | Vodka pasta | Penne vodka
+- Pasta primavera — Primavera
 - Pasta e ceci
 - Pasta e patate
 - Pasta alla zozzona
@@ -182,7 +183,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Quattro stagioni — Pizza quattro stagioni
 - Capricciosa — Pizza capricciosa
 - Pizza Napoli — Napoletana
-- Pizza Romana
+- Pizza Romana — Romana
 - Pinsa — Pinsa romana
 - Sfincione
 - Scaccia
@@ -247,7 +248,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coniglio — Rabbit cacciatore | Coniglio alla ligure
 - Fegato alla veneziana
 - Polpettone
-- Veal marsala — Chicken marsala
+- Veal marsala — Chicken marsala | Marsala
 - Ossobuco con gremolata — Gremolata
 - Cacciucco
 - Brodetto
@@ -404,6 +405,33 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tuscan chicken
 - Pasta bake
 - Fettuccine — Fettuccini | Fettucine
+- Gnocchi alla sorrentina — Gnocchi sorrentina
+- Manicotti
+- Orzo — Risoni
+- Olive ascolane — Olive all'ascolana
+- Risotto al nero di seppia — Black risotto | Squid ink risotto
+- Spaghetti allo scoglio — Pasta allo scoglio
+- Gnudi
+- Passatelli
+- Spaghetti Napoletana — Pasta Napoli | Napoli sauce | Spaghetti Napoli | Spaghetti napolitana
+- Supreme pizza — Supreme
+- Meatlovers — Meat lovers pizza
+- Vegetarian pizza — Veggie pizza
+- Sunday gravy
+- Mac and cheese — Macaroni cheese | Mac n cheese
+
+### Tier 4: obscure (10)
+
+- Insalata mista — Mixed salad
+- Brodo — Brodo di carne
+- Frittata di pasta
+- Panelle — Pane e panelle
+- Fregola — Fregula
+- Pizzoccheri
+- Canederli
+- Sartù di riso
+- Polenta concia
+- Malfatti
 
 ### Tier 6: rare jackpots (1)
 

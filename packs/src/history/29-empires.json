@@ -32,7 +32,9 @@
     "UK",
     "Britannia",
     "British Raj",
-    "The Raj"
+    "The Raj",
+    "Indian Empire",
+    "Empire of India"
    ],
    "tier": 1
   },
@@ -119,7 +121,9 @@
    "answer": "Holy Roman Empire",
    "aliases": [
     "HRE",
-    "Sacrum Imperium Romanum"
+    "Sacrum Imperium Romanum",
+    "Holy Roman",
+    "First Reich"
    ],
    "tier": 2
   },
@@ -155,7 +159,8 @@
     "Napoleon's empire",
     "French colonial empire",
     "Napoleon Bonaparte",
-    "Second Empire"
+    "Second Empire",
+    "Napoleon"
    ],
    "tier": 2
   },
@@ -193,7 +198,9 @@
    "aliases": [
     "Qing",
     "Qing dynasty",
-    "Manchu Empire"
+    "Manchu Empire",
+    "Manchu",
+    "Manchu dynasty"
    ]
   },
   {
@@ -230,7 +237,9 @@
     "Empire of Japan",
     "Imperial Japan",
     "Japan",
-    "Greater Japan"
+    "Greater Japan",
+    "Empire of the Rising Sun",
+    "Empire of the Sun"
    ],
    "tier": 2
   },
@@ -308,7 +317,10 @@
     "Alexander's empire",
     "Macedonia",
     "Macedon",
-    "Hellenistic empire"
+    "Hellenistic empire",
+    "Greek Empire",
+    "Ancient Greek Empire",
+    "Hellenistic"
    ],
    "tier": 2
   },
@@ -361,7 +373,10 @@
    "aliases": [
     "Mali",
     "Mansa Musa",
-    "Malian Empire"
+    "Malian Empire",
+    "Empire of Mali",
+    "Sundiata",
+    "Sundiata Keita"
    ],
    "tier": 2
   },
@@ -369,7 +384,9 @@
    "answer": "Songhai Empire",
    "aliases": [
     "Songhai",
-    "Songhay"
+    "Songhay",
+    "Askia",
+    "Askia Muhammad"
    ],
    "tier": 2
   },
@@ -440,7 +457,9 @@
    "answer": "Galactic Empire",
    "tier": 2,
    "aliases": [
-    "The Empire"
+    "The Empire",
+    "Star Wars Empire",
+    "Imperial Empire Star Wars"
    ],
    "lenient": [
     {
@@ -522,7 +541,10 @@
   },
   {
    "answer": "Rashidun",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Rashidun Caliphate"
+   ]
   },
   {
    "answer": "Fatimid",
@@ -670,7 +692,9 @@
    "aliases": [
     "Ashanti Empire",
     "Asante Empire",
-    "Ashanti"
+    "Ashanti",
+    "Empire of the Ashanti",
+    "Ashanti Kingdom"
    ]
   },
   {
@@ -696,7 +720,10 @@
    "answer": "Aksum",
    "tier": 2,
    "aliases": [
-    "Aksumite Empire"
+    "Aksumite Empire",
+    "Kingdom of Aksum",
+    "Kingdom of Axum",
+    "Axumite Empire"
    ]
   },
   {
@@ -851,7 +878,12 @@
   },
   {
    "answer": "Göktürks",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Göktürk Khaganate",
+    "Turkic Khaganate",
+    "First Turkic Khaganate"
+   ]
   },
   {
    "answer": "Uyghur Khaganate",
@@ -905,7 +937,10 @@
   },
   {
    "answer": "Pala Empire",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Pala"
+   ]
   },
   {
    "answer": "Rashtrakuta",
@@ -981,7 +1016,8 @@
    "answer": "Ayyubid",
    "tier": 3,
    "aliases": [
-    "Ayyubids"
+    "Ayyubids",
+    "Saladin"
    ]
   },
   {
@@ -1012,7 +1048,11 @@
   },
   {
    "answer": "Nicaean Empire",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Empire of Nicaea",
+    "Nicaea"
+   ]
   },
   {
    "answer": "Bulgarian Empire",
@@ -1058,7 +1098,10 @@
   },
   {
    "answer": "Toungoo Empire",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Taungoo Empire"
+   ]
   },
   {
    "answer": "Konbaung",
@@ -1407,7 +1450,10 @@
    "tier": 3,
    "aliases": [
     "Tokugawa",
-    "Edo Japan"
+    "Edo Japan",
+    "Shogunate",
+    "Tokugawa Japan",
+    "Edo shogunate"
    ]
   },
   {
@@ -1630,7 +1676,10 @@
   },
   {
    "answer": "Funj Sultanate",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Sennar"
+   ]
   },
   {
    "answer": "Zagwe",
@@ -1646,7 +1695,10 @@
   },
   {
    "answer": "Ajuran Sultanate",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Ajuran"
+   ]
   },
   {
    "answer": "Kilwa Sultanate",
@@ -2135,7 +2187,11 @@
    "answer": "Omani Empire",
    "aliases": [
     "Zanzibar Sultanate",
-    "Sultanate of Zanzibar"
+    "Sultanate of Zanzibar",
+    "Oman",
+    "Sultanate of Oman",
+    "Muscat and Oman",
+    "Omani Sultanate"
    ],
    "tier": 3
   },
@@ -2274,6 +2330,119 @@
      "line": "More a civilisation or confederacy than an empire. The deep allows it."
     }
    ]
+  },
+  {
+   "answer": "Central African Empire",
+   "tier": 3,
+   "aliases": [
+    "Bokassa"
+   ]
+  },
+  {
+   "answer": "Nanda Empire",
+   "tier": 3,
+   "aliases": [
+    "Nanda dynasty"
+   ]
+  },
+  {
+   "answer": "Magadha",
+   "tier": 3,
+   "aliases": [
+    "Magadha Empire"
+   ]
+  },
+  {
+   "answer": "Kingdom of Georgia",
+   "tier": 3,
+   "aliases": [
+    "Georgian Empire"
+   ]
+  },
+  {
+   "answer": "Wassoulou Empire",
+   "tier": 3,
+   "aliases": [
+    "Wassoulou"
+   ]
+  },
+  {
+   "answer": "Toucouleur Empire",
+   "tier": 3,
+   "aliases": [
+    "Tukulor Empire"
+   ]
+  },
+  {
+   "answer": "Jolof Empire",
+   "tier": 3,
+   "aliases": [
+    "Wolof Empire"
+   ]
+  },
+  {
+   "answer": "Kaabu",
+   "tier": 3,
+   "aliases": [
+    "Kaabu Empire"
+   ]
+  },
+  {
+   "answer": "Kong Empire",
+   "tier": 3
+  },
+  {
+   "answer": "Sultanate of Darfur",
+   "tier": 3
+  },
+  {
+   "answer": "Hanseatic League",
+   "tier": 3,
+   "aliases": [
+    "The Hanse"
+   ],
+   "lenient": [
+    {
+     "line": "A league of trading towns more than an empire, but it ruled the Baltic. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "East India Company",
+   "tier": 3,
+   "aliases": [
+    "British East India Company",
+    "EIC"
+   ],
+   "lenient": [
+    {
+     "line": "A company that ruled lands like an empire. The deep allows the merchants their crown."
+    }
+   ]
+  },
+  {
+   "answer": "Dutch East India Company",
+   "tier": 3,
+   "aliases": [
+    "VOC"
+   ],
+   "lenient": [
+    {
+     "line": "A company that ruled lands like an empire. The deep allows the merchants their crown."
+    }
+   ]
+  },
+  {
+   "answer": "Hudson's Bay Company",
+   "tier": 3,
+   "aliases": [
+    "Hudson Bay Company"
+   ],
+   "lenient": [
+    {
+     "line": "A company that ruled lands like an empire. The deep allows the merchants their crown."
+    }
+   ]
   }
  ],
  "traps": [
@@ -2286,7 +2455,12 @@
     "Colonies",
     "Dynasty",
     "Republic",
-    "Emperor"
+    "Emperor",
+    "Commonwealth",
+    "Monarchy",
+    "Colonialism",
+    "Imperialism",
+    "Superpower"
    ],
    "reason": "Which empire? The deep wants it by name."
   },
@@ -2295,9 +2469,38 @@
    "aliases": [
     "Empire Strikes Back",
     "Boardwalk Empire",
-    "Empire magazine"
+    "Empire magazine",
+    "Empire Records",
+    "Empire biscuit",
+    "Empire Theatre",
+    "Empire State",
+    "Empire Earth",
+    "Age of Empires",
+    "Total War",
+    "Rome Total War",
+    "Civilization",
+    "Lego Empire"
    ],
    "reason": "That is only a namesake. Which real empire?"
+  },
+  {
+   "answer": "Google",
+   "aliases": [
+    "Apple",
+    "Microsoft",
+    "McDonald's",
+    "Disney",
+    "Facebook"
+   ],
+   "reason": "A business empire is still a business. The deep wants one with a throne."
+  },
+  {
+   "answer": "Timbuktu",
+   "aliases": [
+    "Gao",
+    "Mesopotamia"
+   ],
+   "reason": "A great city or land of empires, but not one by name."
   }
  ],
  "section": "World"

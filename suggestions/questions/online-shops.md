@@ -6,7 +6,7 @@ Rules: Any website or app where people buy things online, from marketplaces to g
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (604 answers)
+## Accepted now (669 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,26 +16,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - eBay — eBay.com.au | eBay Australia | Ebay app
 - Temu — Temu app | Temmu
 - Shein — Sheen | Shien | Shein app
-- Etsy — Etsy.com | Etsey
+- Etsy — Etsy.com | Etsey | Etsy shop
 - Catch — Catch.com.au | Catch of the Day
 - Facebook Marketplace — Marketplace | FB Marketplace | Meta Marketplace | Facebook | FB
 
 ### Tier 2: common (10)
 
 - Gumtree
-- AliExpress — Aliexpres
+- AliExpress — Aliexpres | Ali
 - Alibaba — Alibaba.com
 - ASOS — As Seen On Screen
 - The Iconic — TheIconic
-- Kogan — Kogan.com | Dick Smith online | Kogan Australia
+- Kogan — Kogan.com | Dick Smith online | Kogan Australia | Dick Smith
 - Wish — Wish.com
 - Depop
 - Vinted
 - Zalando
 
-### Tier 3: known to fans (506)
+### Tier 3: known to fans (519)
 
-- Taobao
+- Taobao — Taobao.com
 - Tmall
 - JD.com
 - JD
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Foodpanda
 - Swiggy
 - Zomato
-- Grab Food
+- Grab Food — Grab
 - Seamless
 - Shopify — Shopify store
 - WooCommerce
@@ -360,19 +360,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pharmacy4Less
 - Mr Vitamins
 - Myprotein
-- Gymshark online
-- Lululemon online
-- Nike app — Nike online | Nike.com
-- Adidas online — Adidas app
+- Gymshark online — Gymshark
+- Lululemon online — Lululemon
+- Nike app — Nike online | Nike.com | Nike
+- Adidas online — Adidas app | Adidas | Adidas.com
 - JD Sports online
-- Foot Locker online
-- Platypus online
-- Hype DC online
-- Rebel online — Rebel Sport online
-- Anaconda online
+- Foot Locker online — Foot Locker
+- Platypus online — Platypus | Platypus Shoes
+- Hype DC online — Hype DC
+- Rebel online — Rebel Sport online | Rebel Sport | Rebel
+- Anaconda online — Anaconda
 - BCF
-- Kathmandu online
-- Macpac online
+- Kathmandu online — Kathmandu
+- Macpac online — Macpac
 - Wild Earth
 - Snowys
 - Paddy Pallin online
@@ -541,8 +541,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hey You
 - Mr Yum
 - Me&u
+- Zappos
+- Very — Very.co.uk
+- Next — Next.co.uk
+- Allbirds
+- Warby Parker
+- Casper
+- Amart Furniture
+- OLX
+- Freedom Furniture — Freedom
+- Fantastic Furniture
+- Patagonia
+- REI
+- Glassons
 
-### Tier 4: obscure (79)
+### Tier 4: obscure (131)
 
 - Newegg
 - Mwave
@@ -554,10 +567,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - B&H
 - B&H Photo
 - Micro Center
-- Dell.com
-- Apple Store — Apple Store app
+- Dell.com — Dell
+- Apple Store — Apple Store app | Apple | Apple online store | apple.com
 - Microsoft Store
-- Samsung Shop
+- Samsung Shop — Samsung | Samsung online
 - Rakuten — Rakuten Ichiba
 - Mercari
 - Yahoo Auctions — Yahoo Shopping
@@ -623,6 +636,58 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Musicians Friend
 - Guitar Center
 - Music Direct
+- Superdrug
+- Lyst
+- Lenovo
+- CafePress
+- Shipt
+- Gopuff
+- Ecosa
+- Emma mattress
+- Bed Threads
+- Pottery Barn
+- West Elm
+- Snooze
+- Forty Winks
+- Glasses Direct
+- Clearly
+- OPSM
+- Brooklinen
+- Boxed
+- Thrive Market
+- Imperfect Foods
+- Misfits Market
+- Caviar
+- Takeaway.com
+- Magazine Luiza
+- Linio
+- Falabella
+- Blocket
+- Finn.no
+- Kleinanzeigen — eBay Kleinanzeigen
+- Willhaben
+- Ricardo
+- Galaxus
+- Digitec
+- Wehkamp
+- MediaMarkt
+- Saturn
+- Conrad
+- Alza
+- Mall.cz
+- eMAG
+- Empik
+- Notino
+- Lamoda
+- About You
+- Blibli
+- Farmfoods
+- Adorama
+- Moosejaw
+- Backcountry
+- Frank Green
+- H Mart
+- Purple — Purple mattress
 
 ### Tier 6: rare jackpots (2)
 
@@ -633,4 +698,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Online | Online shopping | Website | Internet | App | The web | Google | Online store | Web shop | Shop | Delivery | Click and collect — "Which site? The deep wants a name in the address bar."
+- Online | Online shopping | Website | Internet | App | The web | Google | Online store | Web shop | Shop | Delivery | Click and collect | Web store | E-commerce | Retailer | Supermarket | Shopping centre | Shopping mall | Marketplace website — "Which site? The deep wants a name in the address bar."

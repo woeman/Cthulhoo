@@ -6,51 +6,51 @@ Rules: Any breed of domestic chicken, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (211 answers)
+## Accepted now (229 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (4)
 
-- Rhode Island Red — Rhode Island | RIR | Rhodie | Rhode Island red hen
+- Rhode Island Red — Rhode Island | RIR | Rhodie | Rhode Island red hen | Rocky Rhodes | Rocky
 - Leghorn — White Leghorn | Brown Leghorn | Livorno | Foghorn Leghorn
 - Silkie — Silkies | Silky | Silkie bantam
 - Australorp — Black Australorp | Australian Orpington
 
 ### Tier 2: common (26)
 
-- Plymouth Rock — Barred Rock | Barred Plymouth Rock | White Rock | White Plymouth Rock | Rock
-- Orpington — Buff Orpington | Black Orpington | Blue Orpington | Lavender Orpington | Jubilee Orpington
+- Plymouth Rock — Barred Rock | Barred Plymouth Rock | White Rock | White Plymouth Rock | Rock | Plymouth
+- Orpington — Buff Orpington | Black Orpington | Blue Orpington | Lavender Orpington | Jubilee Orpington | Chocolate Orpington
 - Sussex — Light Sussex | Speckled Sussex | Red Sussex | Coronation Sussex | Buff Sussex
-- Wyandotte — Silver-laced Wyandotte | Gold-laced Wyandotte | Blue-laced red Wyandotte | Columbian Wyandotte | Partridge Wyandotte
+- Wyandotte — Silver-laced Wyandotte | Gold-laced Wyandotte | Blue-laced red Wyandotte | Columbian Wyandotte | Partridge Wyandotte | Wyandotte bantam
 - Isa Brown — Isa Browns | ISA | Isa Brown hen
 - Bantam — Bantams
 - Pekin — Pekin bantam
 - Brahma — Light Brahma | Dark Brahma | Buff Brahma
 - Cochin — Cochin bantam | Pekin Cochin
-- Polish — Poland | Polish chicken | Polish crested | Polish frizzle | Tophat
-- Faverolles — Salmon Faverolles
-- Araucana — Rumpless Araucana
-- Ameraucana — Easter Egger
-- Marans — Cuckoo Marans | Black Copper Marans | French Marans | Copper Marans
-- Hamburg
+- Polish — Poland | Polish chicken | Polish crested | Polish frizzle | Tophat | Tolbunt
+- Faverolles — Salmon Faverolles | Faverolle
+- Araucana — Rumpless Araucana | Lavender Araucana
+- Ameraucana — Easter Egger | Blue Egger
+- Marans — Cuckoo Marans | Black Copper Marans | French Marans | Copper Marans | Maran
+- Hamburg — Silver Spangled Hamburg
 - Ancona
 - Minorca
 - Andalusian — Blue Andalusian
-- Sebright
+- Sebright — Silver Sebright | Golden Sebright
 - Frizzle — Frizzled
 - Barnevelder
 - Welsummer
 - Dorking
-- Cornish — Indian Game | Cornish Game | Cornish Cross | Cornish Rock | Cornish hen
+- Cornish — Indian Game | Cornish Game | Cornish Cross | Cornish Rock | Cornish hen | Cornish Game hen | Rock Cornish | Rock Cornish hen
 - Old English Game — Game | Gamefowl | OEG | English Game
 - Malay
 
-### Tier 3: known to fans (180)
+### Tier 3: known to fans (192)
 
 - Aseel — Asil | Asseel
 - Shamo
-- Belgian d'Uccle — d'Uccle | Booted bantam | Mille Fleur | Millefleur d'Uccle | Barbu d'Uccle
+- Belgian d'Uccle — d'Uccle | Booted bantam | Mille Fleur | Millefleur d'Uccle | Barbu d'Uccle | Booted
 - Appenzeller
 - Houdan
 - La Flèche
@@ -64,13 +64,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chantecler
 - Naked Neck — Turken
 - Onagadori — Yokohama
-- Phoenix
+- Phoenix — Phoenix chicken
 - Serama — Malaysian Serama
-- Japanese bantam — Chabo
+- Japanese bantam — Chabo | Japanese
 - Lakenvelder — Lakenfelder
 - Campine
 - Scots Dumpy — Scots Grey
-- Derbyshire Redcap
+- Derbyshire Redcap — Redcap
 - Ixworth
 - Modern Game
 - Transylvanian Naked Neck
@@ -83,7 +83,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rhode Island White
 - Sicilian Buttercup — Buttercup
 - Vorwerk
-- Olive Egger
+- Olive Egger — Green Egger
 - Cream Legbar — Legbar
 - Crested Cream Legbar
 - Bielefelder
@@ -92,7 +92,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Icelandic chicken — Icelandic
 - Norwegian Jærhøns — Jaerhon | Jærhøns
 - Hedemora
-- Ölandsk dvärghöna
+- Ölandsk dvärghöna — Olandsk | Öland dwarf hen
 - Dutch bantam — Dutch
 - Friesian
 - Drenthe Fowl
@@ -126,13 +126,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ayam Pelung — Pelung
 - Ayam Ketawa — Laughing chicken
 - Ayam Kampung — Kampung chicken
-- Ayam Bekisar
+- Ayam Bekisar — Bekisar
 - Malines — Mechelen | Coucou de Malines
 - Bergische Kräher — Bergische Crower
 - Augsburger
 - Sundheimer
 - Westfälische Totleger — Westphalian Totleger
-- Ostfriesische Möwen — East Frisian Gull
+- Ostfriesische Möwen — East Frisian Gull | Ostfriesische Möwe
 - Thüringer Barthühner
 - Altsteirer
 - Sulmtaler
@@ -180,13 +180,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tosa Jidori
 - Hinai Jidori
 - Ehime Jidori
-- Kosovo Longcrower
+- Kosovo Longcrower — Kosova Longcrower
 - Denizli — Denizli longcrower
 - Gerze
 - Sultan — Sultans
 - Egyptian Fayoumi — Fayoumi
 - Dandarawi
-- Kadaknath
+- Kadaknath — Kadaknath chicken | Kali Masi
 - Kalahasthi
 - Ghagus
 - Busra
@@ -228,14 +228,36 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hubbard — Hubbard broiler
 - Arbor Acres
 - Vencobb
+- Marsh Daisy
+- Norfolk Grey
+- Yorkshire Pheasant — Pheasant fowl | Old English Pheasant Fowl
+- Brakel
+- Ko Shamo
+- Cubalaya
+- Potchefstroom Koekoek — Koekoek
+- Boschveld
+- Red junglefowl — Junglefowl
+- Grey junglefowl
+- Green junglefowl
+- Ceylon junglefowl — Sri Lanka junglefowl
+
+### Tier 4: obscure (6)
+
+- Rheinländer
+- Burmese bantam
+- Ga Noi
+- Thai Game — Gai Chon
+- Venda chicken — Venda
+- Ovambo chicken — Ovambo
 
 ### Tier 6: rare jackpots (1)
 
-- Ayam Cemani
+- Ayam Cemani — Cemani
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Chicken | Chickens | Hen | Hens | Rooster | Cockerel | Chook | Chooks | Pullet | Chick — "Which breed? The deep wants a name."
+- Chicken | Chickens | Hen | Hens | Rooster | Cockerel | Chook | Chooks | Pullet | Chick | Hybrid | Layer | Capon | Battery hen | Free range | Spring chicken | Fowl | Poultry — "Which breed? The deep wants a name."
 - Turkey | Duck | Goose | Quail | Pheasant | Emu | Ostrich | Peacock | Guinea fowl — "A bird of the farmyard, but not a chicken."
+- Chicken Little | Ginger | Babs | Mrs Tweedy | Hei Hei | Camilla | Big Bird | KFC | Kentucky Fried Chicken | Chicken Run — "A famous name from screen or menu, but not a breed."

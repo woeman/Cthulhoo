@@ -6,7 +6,7 @@ Rules: Any acronym or abbreviation common in business, work, finance or the offi
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (379 answers)
+## Accepted now (506 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -30,7 +30,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - ROI — Return on investment
 - B2B — Business to business
 - B2C — Business to consumer
-- IPO — Initial public offering | Float | Initial public offer
+- IPO — Initial public offering | Float | Initial public offer | IPO'd
 - GDP — Gross domestic product
 - VAT — Value added tax
 - ABN — Australian Business Number
@@ -53,14 +53,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - PR — Public relations
 - IT — Information technology
 
-### Tier 3: known to fans (314)
+### Tier 3: known to fans (403)
 
-- R&D — Research and development
+- R&D — Research and development | RnD
 - P&L — Profit and loss | Profit and loss statement | PnL
 - EBITDA — Earnings before interest, taxes, depreciation and amortisation | Earnings before interest tax depreciation and amortization
 - EBIT — Earnings before interest and tax | Earnings before interest and taxes
 - EPS — Earnings per share
-- P/E — PE ratio | Price to earnings
+- P/E — PE ratio | Price to earnings | PE fund | PE firm
 - NPV — Net present value
 - IRR — Internal rate of return
 - CAGR — Compound annual growth rate
@@ -369,11 +369,100 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - IoT — Internet of things
 - UX — User experience
 - UI — User interface
+- SCM — Supply chain management
+- MBO — Management by objectives | Management buyout
+- GNP — Gross national product
+- PPI — Producer price index
+- EGM — Extraordinary general meeting
+- BOD — Board of directors
+- CLV — CLTV | Customer lifetime value
+- CSAT — Customer satisfaction score
+- CES — Customer effort score
+- MAU — Monthly active users
+- DAU — Daily active users
+- ARPU — Average revenue per user
+- AOV — Average order value
+- CTR — Click-through rate
+- CPC — Cost per click
+- CPM — Cost per mille | Critical path method
+- CPL — Cost per lead
+- SEM — Search engine marketing
+- SMM — Social media marketing
+- UGC — User-generated content
+- UVP — Unique value proposition
+- PEST — PEST analysis
+- PESTLE — PESTEL | PESTLE analysis
+- BPO — Business process outsourcing
+- KPO — Knowledge process outsourcing
+- TQM — Total quality management
+- ISO — ISO 9001
+- BBA — Bachelor of Business Administration
+- FTC — Federal Trade Commission
+- IRS — Internal Revenue Service
+- HMRC
+- ECB — European Central Bank
+- Fed — Federal Reserve
+- IMF — International Monetary Fund
+- WTO — World Trade Organization
+- OECD
+- OPEC
+- DBA — Doing business as
+- APR — Annual percentage rate
+- APY — Annual percentage yield
+- LVR — Loan to value ratio
+- LMI — Lenders mortgage insurance
+- HELOC
+- CTF — Counter-terrorism financing
+- PCI — PCI DSS
+- HIPAA
+- FATCA
+- BI — Business intelligence
+- FIFO — First in first out
+- LIFO — Last in first out
+- BOM — Bill of materials
+- GRN — Goods received note
+- UAT — User acceptance testing
+- SDLC
+- PMP
+- PRINCE2
+- WBS — Work breakdown structure
+- RACI — RACI matrix
+- PERT
+- RAG — RAG status
+- GTM — Go to market
+- TAM — Total addressable market
+- SAM — Serviceable addressable market
+- SOM — Serviceable obtainable market
+- ICP — Ideal customer profile
+- ABM — Account-based marketing
+- SDR — Sales development representative
+- BDR — Business development representative
+- AE — Account executive
+- CSM — Customer success manager
+- AM — Account manager
+- NATO
+- UN — United Nations
+- EU — European Union
+- NAFTA
+- USMCA
+- G20
+- G7
+- BRICS
+- ML — Machine learning
+- VR — Virtual reality
+- CMS — Content management system
+- CDN
+- DNS
+- HTML
+- SQL
+- PDF
+- JPEG — JPG
+- GIF
 
-### Tier 4: obscure (27)
+### Tier 4: obscure (65)
 
 - JV — Joint venture
-- OHS
+- OHS — OH&S
 - WHS — Work health and safety
 - PAYG — Pay as you go
 - FBT — Fringe benefits tax
@@ -399,13 +488,52 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - NPS — Net promoter score
 - ARR
 - MRR
+- BRD — Business requirements document
+- PRD — Product requirements document
+- MRD — Market requirements document
+- RevOps — Revenue operations
+- DevOps
+- SRE — Site reliability engineering
+- MBR — Monthly business review
+- EBR — Executive business review
+- NRR — Net revenue retention
+- GRR — Gross revenue retention
+- NDR — Net dollar retention
+- DPO — Days payable outstanding
+- DSO — Days sales outstanding
+- DIO — Days inventory outstanding
+- CCC — Cash conversion cycle
+- GMV — Gross merchandise value
+- NOPAT
+- WC — NWC | Working capital | Net working capital
+- PPE — PP&E | Property, plant and equipment | Personal protective equipment
+- MRO — Maintenance, repair and operations
+- LOB — Line of business
+- BU — Business unit
+- SBU — Strategic business unit
+- HQ — Headquarters
+- Exec — Executive
+- ExCo — Executive committee
+- NED — Non-executive director
+- T&D — Training and development
+- R&M — Repairs and maintenance
+- PaaS — Platform as a service
+- IaaS — Infrastructure as a service
+- EBITDAR
+- FYA — For your action
+- SpA
+- DIY — Do it yourself
+- TLC — Tender loving care
+- BTW — By the way
+- WTF
 
 ### Tier 6: rare jackpots (1)
 
 - Quango
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Acronym | Abbreviation | Business | Office | Meeting | Email — "Which one? The deep wants the letters."
+- Acronym | Abbreviation | Business | Office | Meeting | Email | Initialism | Minutes | Sole trader — "Which one? The deep wants the letters."
+- Synergy | Leverage | Paradigm | Circle back | Deep dive | Low-hanging fruit | Blue sky thinking | Think outside the box | Move the needle | Bandwidth | Touch base | Win-win | Value add | Pivot | Disrupt | Six Sigma | Agile | Scrum | Gantt chart | Gantt | Burn rate | Runway | Unicorn | Decacorn | Jargon | Buzzword — "Business jargon, but no letters to shorten it. The deep wants an acronym."

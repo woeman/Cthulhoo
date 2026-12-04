@@ -4,16 +4,16 @@ category: food
 flavor: Nonna's sauce, simmering since dawn. The deep's own recipe uses squid ink, naturally.
 rules: Any dish, food, drink or dessert from Italian cooking, by its Italian or English name.
 ---
-1 Pizza | Margherita | Pizza margherita | Pizza Napoletana | Neapolitan pizza | Pizza marinara
-1 Spaghetti bolognese | Spag bol | Bolognese | Ragù | Ragu | Spaghetti bolognaise | Spag bog | Bolognaise | Ragù alla bolognese | Tagliatelle al ragù
+1 Pizza | Margherita | Pizza margherita | Pizza Napoletana | Neapolitan pizza | Pizza marinara | Pizza pie | Pizza bread
+1 Spaghetti bolognese | Spag bol | Bolognese | Ragù | Ragu | Spaghetti bolognaise | Spag bog | Bolognaise | Ragù alla bolognese | Tagliatelle al ragù | Spaghetti bol | Spag | Lasagne alla bolognese
 1 Lasagne | Lasagna | Lasagne al forno | Lasagna Bolognese | Lasagne verdi
-1 Risotto | Risotto alla milanese | Saffron risotto | Mushroom risotto | Risotto ai funghi
+1 Risotto | Risotto alla milanese | Saffron risotto | Mushroom risotto | Risotto ai funghi | Risotto Milanese
 1 Tiramisu | Tiramisù | Tiramasu
 1 Gelato | Gelati
 1 Carbonara | Spaghetti carbonara | Pasta carbonara | Spaghetti alla carbonara
 2 Ravioli | Raviolo | Ravioli di ricotta
 2 Gnocchi | Potato gnocchi | Gnocchi di patate | Nocchi
-2 Pesto | Pesto Genovese | Basil pesto | Pesto alla genovese | Trofie al pesto
+2 Pesto | Pesto Genovese | Basil pesto | Pesto alla genovese | Trofie al pesto | Pasta al pesto | Pesto pasta
 2 Bruschetta | Bruchetta | Brushetta
 2 Minestrone | Minestrone soup
 2 Calzone
@@ -27,7 +27,7 @@ rules: Any dish, food, drink or dessert from Italian cooking, by its Italian or 
 2+ Mascarpone | Ricotta | Pecorino | Gorgonzola | Provolone
 2 Arancini | Arancino | Arancina | Arancine | Rice balls
 2 Osso buco | Ossobuco | Osso bucco | Ossobuco alla milanese
-2 Veal parmigiana | Parmigiana | Chicken parmigiana | Parma | Parmy | Eggplant parmigiana | Melanzane alla parmigiana
+2 Veal parmigiana | Parmigiana | Chicken parmigiana | Parma | Parmy | Eggplant parmigiana | Melanzane alla parmigiana | Eggplant parm | Chicken parmi | Parmigiana di melanzane
 2 Cannoli
 2 Panna cotta
 2 Biscotti | Cantucci | Cantuccini
@@ -40,20 +40,20 @@ rules: Any dish, food, drink or dessert from Italian cooking, by its Italian or 
 2 Fettuccine alfredo | Alfredo
 2 Amatriciana | Bucatini all'amatriciana | All'amatriciana | Matriciana
 2 Cacio e pepe | Cacio pepe | Spaghetti cacio e pepe
-2 Aglio e olio | Spaghetti aglio e olio
-3 Puttanesca
-3 Arrabbiata | Penne all'arrabbiata
-3 Vongole | Spaghetti alle vongole
-3 Marinara
+2 Aglio e olio | Spaghetti aglio e olio | Spaghetti aglio olio e peperoncino | Aglio olio e peperoncino
+3 Puttanesca | Spaghetti alla puttanesca | Pasta puttanesca
+3 Arrabbiata | Penne all'arrabbiata | All'arrabbiata | Arrabiata
+3 Vongole | Spaghetti alle vongole | Linguine alle vongole | Linguine with clams | Spaghetti with clams
+3 Marinara | Pasta marinara | Marinara pasta | Seafood marinara | Spaghetti marinara | Marinara di mare
 3 Pasta e fagioli | Pasta fazool
 3 Tortellini | Tortelloni | Tortellini in brodo | Cappelletti
 3 Cannelloni
-3 Saltimbocca
-3 Vitello tonnato
+3 Saltimbocca | Saltimbocca alla romana
+3 Vitello tonnato | Vitel tonné
 3 Carpaccio
 3 Bistecca alla fiorentina | Florentine steak | Fiorentina | T-bone Florentine
 3 Porchetta
-3 Cotoletta | Cotoletta alla milanese | Milanese | Veal Milanese | Cotoletta milanese
+3 Cotoletta | Cotoletta alla milanese | Milanese | Veal Milanese | Cotoletta milanese | Chicken Milanese
 3 Pollo alla cacciatora | Cacciatore | Chicken cacciatore
 3 Ribollita
 3 Panzanella
@@ -82,11 +82,16 @@ rules: Any dish, food, drink or dessert from Italian cooking, by its Italian or 
 6 Casu marzu :: A Sardinian sheep's cheese left for flies to lay eggs in, then eaten with the live maggots still wriggling. It is banned from sale under EU food law.
 x Italy | Italian | Italian food | Cheese | Bread | Wine | Sauce | Tomato :: Which dish? The deep wants a name.
 # Widened 29 Nov 2026
-3+ Pappardelle / Pappardelle al cinghiale | Bucatini | Paccheri | Ziti / Baked ziti | Maccheroni / Macaroni | Strozzapreti | Trofie | Pici / Pici cacio e pepe | Garganelli | Cavatelli | Malloreddus | Culurgiones | Casoncelli | Agnolotti / Agnolotti del plin / Plin | Cappellacci | Tortelli / Tortelli di zucca | Anolini | Pansoti | Mezzelune | Sorrentino | Tagliolini / Tagliolini al tartufo | Tajarin | Bigoli / Bigoli in salsa | Spaghetti alla chitarra / Chitarra | Busiate | Pasta alla Norma | Pasta con le sarde | Pasta alla gricia / Gricia | Spaghetti all'assassina / Assassina | Spaghetti alla nerano / Nerano | Spaghetti al nero di seppia / Squid ink pasta / Nero di seppia | Linguine allo scoglio / Scoglio | Spaghetti ai frutti di mare / Frutti di mare | Linguine al pesto | Orecchiette con cime di rapa / Cime di rapa | Pasta al forno | Timballo / Timpano | Vincisgrassi | Pasta alla genovese / Genovese | Ragù napoletano / Neapolitan ragù | Sugo / Sugo di pomodoro | Pomodoro / Spaghetti al pomodoro / Pasta al pomodoro | Pasta alla vodka / Penne alla vodka | Pasta primavera | Pasta e ceci | Pasta e patate | Pasta alla zozzona | Tagliatelle ai funghi porcini / Porcini pasta | Risi e bisi | Risotto al nero | Risotto alla pescatora | Risotto ai frutti di mare | Risotto alla parmigiana | Risotto al radicchio | Risotto alla Piemontese | Riso al salto
-3+ Pizza bianca | Pizza al taglio / Pizza by the slice | Pizza fritta / Fried pizza | Pizza Diavola / Diavola | Quattro formaggi / Pizza quattro formaggi / Four cheese pizza | Quattro stagioni / Pizza quattro stagioni | Capricciosa / Pizza capricciosa | Pizza Napoli / Napoletana | Pizza Romana | Pinsa / Pinsa romana | Sfincione | Scaccia | Panzerotti / Panzerotto | Pizzette | Schiacciata | Farinata / Cecina | Sardenaira | Torta al testo | Crescia | Gnocco fritto | Tigelle / Crescentine | Taralli | Friselle / Frisella | Pane carasau / Carta da musica | Pane di Altamura | Pane toscano | Michetta / Rosetta | Pane casereccio | Ciambella | Crostini / Crostini toscani | Fettunta | Tramezzino / Tramezzini | Mozzarella in carrozza | Fritto misto / Fritto misto di mare | Frittelle | Fiori di zucca / Fried zucchini flowers / Zucchini flowers | Carciofi alla giudia / Jewish-style artichokes | Carciofi alla romana | Caponata | Peperonata | Melanzane ripiene | Insalata di mare | Insalata russa | Puntarelle | Vignarola | Giardiniera | Bagna càuda / Bagna cauda | Fonduta | Pinzimonio
-3+ Bollito misto | Brasato al Barolo / Brasato | Stracotto | Peposo | Tagliata / Tagliata di manzo | Abbacchio / Abbacchio alla scottadito | Coda alla vaccinara | Trippa / Trippa alla romana / Lampredotto | Cotechino / Cotechino con lenticchie | Zampone | Salsiccia / Italian sausage | Luganega | Arrosticini | Bombette | Involtini | Braciole / Braciola / Braciolone | Spiedini | Scaloppine / Scaloppini / Veal scaloppine | Piccata / Chicken piccata / Veal piccata | Pollo alla diavola | Pollo al mattone | Coniglio / Rabbit cacciatore / Coniglio alla ligure | Fegato alla veneziana | Polpettone | Veal marsala / Chicken marsala | Ossobuco con gremolata / Gremolata | Cacciucco | Brodetto | Baccalà / Baccala / Baccalà mantecato | Stoccafisso | Sarde in saor / Sarde a beccafico | Fritto di paranza | Branzino / Spigola | Acqua pazza / Pesce all'acqua pazza | Cozze / Impepata di cozze | Calamari fritti / Fried calamari / Calamari | Polpo alla luciana | Bottarga | Alici marinate | Crudo / Pesce crudo | Cioppino | Zuppa di pesce | Stracciatella soup / Stracciatella | Pasta in brodo | Acquacotta | Pappa al pomodoro | Zuppa toscana | Zuppa inglese | Minestra | Pancotto
+3+ Pappardelle / Pappardelle al cinghiale | Bucatini | Paccheri | Ziti / Baked ziti | Maccheroni / Macaroni | Strozzapreti | Trofie | Pici / Pici cacio e pepe | Garganelli | Cavatelli | Malloreddus | Culurgiones | Casoncelli | Agnolotti / Agnolotti del plin / Plin | Cappellacci | Tortelli / Tortelli di zucca | Anolini | Pansoti | Mezzelune | Sorrentino | Tagliolini / Tagliolini al tartufo | Tajarin | Bigoli / Bigoli in salsa | Spaghetti alla chitarra / Chitarra | Busiate | Pasta alla Norma / Norma / Spaghetti alla Norma | Pasta con le sarde | Pasta alla gricia / Gricia | Spaghetti all'assassina / Assassina | Spaghetti alla nerano / Nerano | Spaghetti al nero di seppia / Squid ink pasta / Nero di seppia | Linguine allo scoglio / Scoglio | Spaghetti ai frutti di mare / Frutti di mare | Linguine al pesto | Orecchiette con cime di rapa / Cime di rapa | Pasta al forno | Timballo / Timpano | Vincisgrassi | Pasta alla genovese / Genovese | Ragù napoletano / Neapolitan ragù | Sugo / Sugo di pomodoro | Pomodoro / Spaghetti al pomodoro / Pasta al pomodoro | Pasta alla vodka / Penne alla vodka / Vodka pasta / Penne vodka | Pasta primavera / Primavera | Pasta e ceci | Pasta e patate | Pasta alla zozzona | Tagliatelle ai funghi porcini / Porcini pasta | Risi e bisi | Risotto al nero | Risotto alla pescatora | Risotto ai frutti di mare | Risotto alla parmigiana | Risotto al radicchio | Risotto alla Piemontese | Riso al salto
+3+ Pizza bianca | Pizza al taglio / Pizza by the slice | Pizza fritta / Fried pizza | Pizza Diavola / Diavola | Quattro formaggi / Pizza quattro formaggi / Four cheese pizza | Quattro stagioni / Pizza quattro stagioni | Capricciosa / Pizza capricciosa | Pizza Napoli / Napoletana | Pizza Romana / Romana | Pinsa / Pinsa romana | Sfincione | Scaccia | Panzerotti / Panzerotto | Pizzette | Schiacciata | Farinata / Cecina | Sardenaira | Torta al testo | Crescia | Gnocco fritto | Tigelle / Crescentine | Taralli | Friselle / Frisella | Pane carasau / Carta da musica | Pane di Altamura | Pane toscano | Michetta / Rosetta | Pane casereccio | Ciambella | Crostini / Crostini toscani | Fettunta | Tramezzino / Tramezzini | Mozzarella in carrozza | Fritto misto / Fritto misto di mare | Frittelle | Fiori di zucca / Fried zucchini flowers / Zucchini flowers | Carciofi alla giudia / Jewish-style artichokes | Carciofi alla romana | Caponata | Peperonata | Melanzane ripiene | Insalata di mare | Insalata russa | Puntarelle | Vignarola | Giardiniera | Bagna càuda / Bagna cauda | Fonduta | Pinzimonio
+3+ Bollito misto | Brasato al Barolo / Brasato | Stracotto | Peposo | Tagliata / Tagliata di manzo | Abbacchio / Abbacchio alla scottadito | Coda alla vaccinara | Trippa / Trippa alla romana / Lampredotto | Cotechino / Cotechino con lenticchie | Zampone | Salsiccia / Italian sausage | Luganega | Arrosticini | Bombette | Involtini | Braciole / Braciola / Braciolone | Spiedini | Scaloppine / Scaloppini / Veal scaloppine | Piccata / Chicken piccata / Veal piccata | Pollo alla diavola | Pollo al mattone | Coniglio / Rabbit cacciatore / Coniglio alla ligure | Fegato alla veneziana | Polpettone | Veal marsala / Chicken marsala / Marsala | Ossobuco con gremolata / Gremolata | Cacciucco | Brodetto | Baccalà / Baccala / Baccalà mantecato | Stoccafisso | Sarde in saor / Sarde a beccafico | Fritto di paranza | Branzino / Spigola | Acqua pazza / Pesce all'acqua pazza | Cozze / Impepata di cozze | Calamari fritti / Fried calamari / Calamari | Polpo alla luciana | Bottarga | Alici marinate | Crudo / Pesce crudo | Cioppino | Zuppa di pesce | Stracciatella soup / Stracciatella | Pasta in brodo | Acquacotta | Pappa al pomodoro | Zuppa toscana | Zuppa inglese | Minestra | Pancotto
 3+ Cannolo / Cannoli siciliani | Babà / Baba / Rum baba / Babà al rum | Pastiera / Pastiera napoletana | Zeppole di San Giuseppe | Struffoli | Chiacchiere / Crostoli / Frappe / Bugie | Castagnole | Frittelle di carnevale | Crostata | Torta caprese | Torta della nonna | Torta di riso | Torta Barozzi | Sbrisolona | Panforte | Ricciarelli | Brutti ma buoni | Baci di dama | Amaretti di Saronno | Savoiardi / Ladyfingers | Pizzelle | Biscotti di Prato | Cuccidati | Pignoli | Ossi dei morti | Colomba / Colomba pasquale | Buccellato | Pandolce | Pan di Spagna | Maritozzi / Maritozzo | Bombolone | Cornetto / Cornetti | Brioche col tuppo | Bigné / Profiteroles | Sfinci | Sfogliatelle frolle | Cassata siciliana | Cassatella | Frutta martorana / Marzipan fruit | Gianduja / Gianduiotto | Bonet | Zuccotto | Spumoni | Tartufo / Tartufo di Pizzo | Stracciatella gelato | Sorbetto | Bicerin | Caffè corretto | Ristretto | Lungo | Marocchino | Shakerato / Caffè shakerato | Espresso martini | Moka | Granita di caffè
 3+~ Grappa | Amaretto | Sambuca | Frangelico | Marsala wine | Vin santo | Lambrusco | Montepulciano | Sangiovese | Nero d'Avola | Bellini | Spritz / Hugo spritz | Americano | Sgroppino | Amaro / Averna / Fernet / Fernet-Branca | Cynar | Aperol | Martini | San Pellegrino :: A drink rather than a dish. The deep raises a glass.
 3+ Stracchino | Taleggio | Fontina | Asiago | Scamorza | Caciocavallo | Fior di latte | Stracciatella cheese | Robiola | Castelmagno | Montasio | Bel Paese | Ricotta salata | Pecorino Romano | Pecorino Sardo | Pecorino Toscano | Provola | Bocconcini | Ovoline | Ciliegine | Toma | Bitto | Crescenza | Squacquerone | Lardo / Lardo di Colonnata | Speck | Culatello | Soppressata / Sopressa | Finocchiona | Salame Milano / Milano salami | Cacciatorini | Salame Napoli | Lonza | Prosciutto cotto | Capocollo | Ciauscolo | Sanguinaccio
 3+~ Garlic bread | Chicken parm | Pepperoni pizza | Hawaiian pizza | Chicago deep dish / Deep dish pizza | New York pizza | Italian beef sandwich | Muffuletta | Hero / Hoagie / Sub | Mostaccioli | Lasagna roll-ups | Garlic knots | Fried ravioli / Toasted ravioli | Chicken alfredo | Shrimp scampi / Scampi | Italian wedding soup / Wedding soup | Pasta salad | Tuscan chicken | Pasta bake :: Italian-ish, born abroad. The deep allows it, rolling its eyes like a nonna.
 3 Fettuccine | Fettuccini | Fettucine
+# Widened 4 Dec 2026 (N32)
+1 Pasta | Pasta dish | Italian pasta
+3+ Gnocchi alla sorrentina / Gnocchi sorrentina | Manicotti | Orzo / Risoni | Olive ascolane / Olive all'ascolana | Risotto al nero di seppia / Black risotto / Squid ink risotto | Spaghetti allo scoglio / Pasta allo scoglio | Gnudi | Passatelli | Spaghetti Napoletana / Pasta Napoli / Napoli sauce / Spaghetti Napoli / Spaghetti napolitana
+4+ Insalata mista / Mixed salad | Brodo / Brodo di carne | Frittata di pasta | Panelle / Pane e panelle | Fregola / Fregula | Pizzoccheri | Canederli | Sartù di riso | Polenta concia | Malfatti
+3+~ Supreme pizza / Supreme | Meatlovers / Meat lovers pizza | Vegetarian pizza / Veggie pizza | Sunday gravy | Mac and cheese / Macaroni cheese / Mac n cheese :: A dish of Italian-American or Aussie kitchens more than Italy's. The deep allows it.

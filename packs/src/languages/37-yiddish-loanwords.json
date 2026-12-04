@@ -27,7 +27,8 @@
     "Schmoozing",
     "Schmoozer",
     "Shmoozing",
-    "Schmoose"
+    "Schmoose",
+    "Shmoozer"
    ],
    "tier": 1
   },
@@ -35,7 +36,8 @@
    "answer": "Klutz",
    "aliases": [
     "Klutzy",
-    "Klots"
+    "Klots",
+    "Klutziness"
    ],
    "tier": 1
   },
@@ -52,7 +54,8 @@
    "aliases": [
     "Bagels",
     "Beigel",
-    "Beygl"
+    "Beygl",
+    "Bagel and lox"
    ],
    "tier": 1
   },
@@ -245,6 +248,10 @@
   },
   {
    "answer": "Nudnik",
+   "aliases": [
+    "Noodnik",
+    "Nudnick"
+   ],
    "tier": 2
   },
   {
@@ -323,12 +330,18 @@
   },
   {
    "answer": "Gelt",
+   "aliases": [
+    "Chanukah gelt",
+    "Hanukkah gelt"
+   ],
    "tier": 3
   },
   {
    "answer": "Ganef",
    "aliases": [
-    "Gonif"
+    "Gonif",
+    "Ganiff",
+    "Gonof"
    ],
    "tier": 3
   },
@@ -365,6 +378,10 @@
   },
   {
    "answer": "Fress",
+   "aliases": [
+    "Fresser",
+    "Fressing"
+   ],
    "tier": 3
   },
   {
@@ -381,7 +398,8 @@
   {
    "answer": "Megillah",
    "aliases": [
-    "Whole megillah"
+    "Whole megillah",
+    "Gantse megillah"
    ],
    "tier": 3
   },
@@ -475,7 +493,9 @@
     "Tuches",
     "Tukhes",
     "Tochis",
-    "Tuchis"
+    "Tuchis",
+    "Tokhes",
+    "Tuchas"
    ],
    "tier": 3
   },
@@ -565,7 +585,8 @@
    "answer": "Goy",
    "tier": 2,
    "aliases": [
-    "Goyim"
+    "Goyim",
+    "Goyish"
    ]
   },
   {
@@ -843,7 +864,9 @@
    "answer": "Punim",
    "tier": 2,
    "aliases": [
-    "Ponem"
+    "Ponem",
+    "Shayna punim",
+    "Shaina punim"
    ]
   },
   {
@@ -858,7 +881,9 @@
    "tier": 2,
    "aliases": [
     "Bubeleh",
-    "Bubele"
+    "Bubele",
+    "Bubala",
+    "Bubbala"
    ]
   },
   {
@@ -899,7 +924,8 @@
    "answer": "Machatunim",
    "tier": 2,
    "aliases": [
-    "Machetunim"
+    "Machetunim",
+    "Mechutanim"
    ]
   },
   {
@@ -1012,7 +1038,8 @@
    "answer": "Kasha",
    "tier": 2,
    "aliases": [
-    "Kasha varnishkes"
+    "Kasha varnishkes",
+    "Varnishkes"
    ]
   },
   {
@@ -1043,7 +1070,9 @@
    "aliases": [
     "Matzah ball",
     "Knaidel",
-    "Kneidlach"
+    "Kneidlach",
+    "Matzah ball soup",
+    "Matzo ball soup"
    ]
   },
   {
@@ -1116,6 +1145,355 @@
     "Shpilkis"
    ],
    "tier": 2
+  },
+  {
+   "answer": "Dreidel",
+   "aliases": [
+    "Dreidl",
+    "Dreydl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Daven",
+   "tier": 3,
+   "aliases": [
+    "Davening",
+    "Davenen",
+    "Doven"
+   ]
+  },
+  {
+   "answer": "Rebbe",
+   "tier": 3
+  },
+  {
+   "answer": "Tallis",
+   "tier": 3,
+   "aliases": [
+    "Tallit"
+   ]
+  },
+  {
+   "answer": "Sheitel",
+   "tier": 3,
+   "aliases": [
+    "Shaytl"
+   ]
+  },
+  {
+   "answer": "Peyos",
+   "tier": 3,
+   "aliases": [
+    "Payos",
+    "Payot"
+   ]
+  },
+  {
+   "answer": "Golem",
+   "tier": 3,
+   "aliases": [
+    "Goylem"
+   ]
+  },
+  {
+   "answer": "Dybbuk",
+   "tier": 3,
+   "aliases": [
+    "Dibbuk"
+   ]
+  },
+  {
+   "answer": "Chazerai",
+   "tier": 3,
+   "aliases": [
+    "Chazzerai",
+    "Hazerai"
+   ]
+  },
+  {
+   "answer": "Chazzer",
+   "tier": 3,
+   "aliases": [
+    "Chazer"
+   ]
+  },
+  {
+   "answer": "Alter kocker",
+   "tier": 3,
+   "aliases": [
+    "Alte kaker",
+    "Alter kaker"
+   ]
+  },
+  {
+   "answer": "Potch",
+   "tier": 3
+  },
+  {
+   "answer": "Zaftig",
+   "tier": 3,
+   "aliases": [
+    "Zoftig",
+    "Zaftik"
+   ]
+  },
+  {
+   "answer": "Boychik",
+   "tier": 3,
+   "aliases": [
+    "Boychick"
+   ]
+  },
+  {
+   "answer": "Shemozzle",
+   "tier": 3,
+   "aliases": [
+    "Schemozzle",
+    "Schlemozzle",
+    "Shlemozzle"
+   ]
+  },
+  {
+   "answer": "Mishegas",
+   "tier": 3,
+   "aliases": [
+    "Mishegoss",
+    "Mishigas"
+   ]
+  },
+  {
+   "answer": "Yutz",
+   "tier": 3
+  },
+  {
+   "answer": "Ongepotchket",
+   "tier": 4,
+   "aliases": [
+    "Ungapatchka"
+   ]
+  },
+  {
+   "answer": "Shtarker",
+   "tier": 4
+  },
+  {
+   "answer": "Glatt",
+   "tier": 4,
+   "aliases": [
+    "Glatt kosher"
+   ]
+  },
+  {
+   "answer": "Shayna maidel",
+   "tier": 4,
+   "aliases": [
+    "Maideleh"
+   ]
+  },
+  {
+   "answer": "Hoo-ha",
+   "tier": 4,
+   "aliases": [
+    "Hoohah"
+   ]
+  },
+  {
+   "answer": "Yontif",
+   "tier": 4,
+   "aliases": [
+    "Yontiff"
+   ]
+  },
+  {
+   "answer": "Mechaye",
+   "tier": 4,
+   "aliases": [
+    "Mekhaye"
+   ]
+  },
+  {
+   "answer": "Yold",
+   "tier": 4
+  },
+  {
+   "answer": "Shidduch",
+   "tier": 4,
+   "aliases": [
+    "Shiddukh"
+   ]
+  },
+  {
+   "answer": "Shadchen",
+   "tier": 4,
+   "aliases": [
+    "Shadkhn",
+    "Shadchan"
+   ]
+  },
+  {
+   "answer": "Hondel",
+   "tier": 4,
+   "aliases": [
+    "Handel"
+   ]
+  },
+  {
+   "answer": "Torah",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Talmud",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Rabbi",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Shabbat",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Menorah",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Hanukkah",
+   "tier": 3,
+   "aliases": [
+    "Chanukah",
+    "Hanukah"
+   ],
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Seder",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Yom Kippur",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Rosh Hashanah",
+   "tier": 3,
+   "aliases": [
+    "Rosh Hashana"
+   ],
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Kippah",
+   "tier": 3,
+   "aliases": [
+    "Kippa"
+   ],
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Shofar",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Tefillin",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Kibbutz",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Purim",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mezuzah",
+   "tier": 3,
+   "aliases": [
+    "Mezuza"
+   ],
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bimah",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1124,7 +1502,8 @@
    "aliases": [
     "Hebrew",
     "Jewish",
-    "German"
+    "German",
+    "Yiddishism"
    ],
    "reason": "Which word? The deep wants an example."
   }
