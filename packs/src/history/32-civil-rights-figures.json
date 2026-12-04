@@ -71,7 +71,8 @@
   {
    "answer": "Malcolm X",
    "aliases": [
-    "El-Hajj Malik El-Shabazz"
+    "El-Hajj Malik El-Shabazz",
+    "Malcolm Little"
    ],
    "tier": 1
   },
@@ -153,7 +154,8 @@
   {
    "answer": "Harvey Milk",
    "aliases": [
-    "Milk"
+    "Milk",
+    "Harvey"
    ],
    "tier": 2
   },
@@ -242,12 +244,18 @@
   {
    "answer": "Medgar Evers",
    "aliases": [
-    "Evers"
+    "Evers",
+    "Medgar"
    ],
    "tier": 2
   },
   {
    "answer": "Jesse Jackson",
+   "aliases": [
+    "Jesse Jackson Sr",
+    "Reverend Jesse Jackson",
+    "Rev Jesse Jackson"
+   ],
    "tier": 2
   },
   {
@@ -268,19 +276,24 @@
   {
    "answer": "Booker T Washington",
    "aliases": [
-    "Booker Washington"
+    "Booker Washington",
+    "Booker T"
    ],
    "tier": 2
   },
   {
    "answer": "Ida B Wells",
    "aliases": [
-    "Ida Wells"
+    "Ida Wells",
+    "Ida B"
    ],
    "tier": 2
   },
   {
    "answer": "Thurgood Marshall",
+   "aliases": [
+    "Thurgood"
+   ],
    "tier": 2
   },
   {
@@ -315,7 +328,8 @@
   {
    "answer": "Muhammad Ali",
    "aliases": [
-    "Ali"
+    "Ali",
+    "Cassius Clay"
    ],
    "tier": 2
   },
@@ -410,14 +424,17 @@
   {
    "answer": "Olaudah Equiano",
    "aliases": [
-    "Equiano"
+    "Equiano",
+    "Gustavus Vassa"
    ],
    "tier": 2
   },
   {
    "answer": "Abraham Lincoln",
    "aliases": [
-    "Lincoln"
+    "Lincoln",
+    "Abe Lincoln",
+    "Honest Abe"
    ],
    "tier": 2
   },
@@ -476,6 +493,9 @@
   },
   {
    "answer": "Eleanor Roosevelt",
+   "aliases": [
+    "Eleanor"
+   ],
    "tier": 2
   },
   {
@@ -487,12 +507,18 @@
   },
   {
    "answer": "Mother Teresa",
+   "aliases": [
+    "Mother Teresa of Calcutta",
+    "Saint Teresa of Calcutta"
+   ],
    "tier": 2
   },
   {
    "answer": "Oscar Romero",
    "aliases": [
-    "Romero"
+    "Romero",
+    "Saint Oscar Romero",
+    "St Oscar Romero"
    ],
    "tier": 2
   },
@@ -745,7 +771,8 @@
    "answer": "Bayard Rustin",
    "tier": 3,
    "aliases": [
-    "Rustin"
+    "Rustin",
+    "Bayard"
    ]
   },
   {
@@ -771,7 +798,8 @@
    "tier": 3,
    "aliases": [
     "Carmichael",
-    "Kwame Ture"
+    "Kwame Ture",
+    "Stokely"
    ]
   },
   {
@@ -808,7 +836,8 @@
    "answer": "Toussaint Louverture",
    "tier": 3,
    "aliases": [
-    "Louverture"
+    "Louverture",
+    "Toussaint"
    ]
   },
   {
@@ -820,7 +849,10 @@
   },
   {
    "answer": "Narges Mohammadi",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Mohammadi"
+   ]
   },
   {
    "answer": "Jane Addams",
@@ -852,7 +884,10 @@
   },
   {
    "answer": "Rigoberta Menchu",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Menchu"
+   ]
   },
   {
    "answer": "Leymah Gbowee",
@@ -926,7 +961,10 @@
   },
   {
    "answer": "Pat Dodson",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Patrick Dodson"
+   ]
   },
   {
    "answer": "Galarrwuy Yunupingu",
@@ -1154,7 +1192,11 @@
   },
   {
    "answer": "Michael Kirby",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Kirby",
+    "Justice Kirby"
+   ]
   },
   {
    "answer": "Julian Burnside",
@@ -1201,7 +1243,8 @@
    "answer": "Winnie Mandela",
    "tier": 3,
    "aliases": [
-    "Winnie Madikizela-Mandela"
+    "Winnie Madikizela-Mandela",
+    "Winnie"
    ]
   },
   {
@@ -1749,7 +1792,11 @@
   },
   {
    "answer": "Michael Anderson",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Ghillar Michael Anderson",
+    "Ghillar"
+   ]
   },
   {
    "answer": "Tony Coorey",
@@ -3711,6 +3758,386 @@
      "line": "Better known for something else, but they stood up for a cause. The deep allows it."
     }
    ]
+  },
+  {
+   "answer": "Kofi Annan",
+   "tier": 3,
+   "aliases": [
+    "Annan"
+   ]
+  },
+  {
+   "answer": "Jimmy Carter",
+   "tier": 3
+  },
+  {
+   "answer": "Rosalie Kunoth-Monks",
+   "tier": 3,
+   "aliases": [
+    "Kunoth-Monks"
+   ]
+  },
+  {
+   "answer": "Elizabeth Evatt",
+   "tier": 3,
+   "aliases": [
+    "Evatt"
+   ]
+  },
+  {
+   "answer": "Pat Eatock",
+   "tier": 3
+  },
+  {
+   "answer": "Evelyn Scott",
+   "tier": 3
+  },
+  {
+   "answer": "Jackie Huggins",
+   "tier": 3
+  },
+  {
+   "answer": "Truganini",
+   "tier": 3,
+   "aliases": [
+    "Truganinni"
+   ]
+  },
+  {
+   "answer": "William Barak",
+   "tier": 3
+  },
+  {
+   "answer": "Simon Wonga",
+   "tier": 3
+  },
+  {
+   "answer": "Larry Itliong",
+   "tier": 3
+  },
+  {
+   "answer": "Frantz Fanon",
+   "tier": 3,
+   "aliases": [
+    "Fanon"
+   ]
+  },
+  {
+   "answer": "Jomo Kenyatta",
+   "tier": 3
+  },
+  {
+   "answer": "Dadabhai Naoroji",
+   "tier": 3
+  },
+  {
+   "answer": "Edith Windsor",
+   "tier": 3
+  },
+  {
+   "answer": "Jim Obergefell",
+   "tier": 3
+  },
+  {
+   "answer": "Whina Cooper",
+   "tier": 3,
+   "aliases": [
+    "Dame Whina Cooper",
+    "Whina"
+   ]
+  },
+  {
+   "answer": "Te Puea Hērangi",
+   "tier": 3,
+   "aliases": [
+    "Te Puea"
+   ]
+  },
+  {
+   "answer": "Te Whiti o Rongomai",
+   "tier": 3,
+   "aliases": [
+    "Te Whiti"
+   ]
+  },
+  {
+   "answer": "Tohu Kākahi",
+   "tier": 3
+  },
+  {
+   "answer": "Titewhai Harawira",
+   "tier": 3
+  },
+  {
+   "answer": "Syd Jackson",
+   "tier": 3
+  },
+  {
+   "answer": "Eva Rickard",
+   "tier": 3,
+   "aliases": [
+    "Rickard"
+   ]
+  },
+  {
+   "answer": "Louisa Wall",
+   "tier": 3
+  },
+  {
+   "answer": "Georgina Beyer",
+   "tier": 3,
+   "aliases": [
+    "Beyer"
+   ]
+  },
+  {
+   "answer": "Matiu Rata",
+   "tier": 3
+  },
+  {
+   "answer": "Moana Jackson",
+   "tier": 3
+  },
+  {
+   "answer": "Tame Iti",
+   "tier": 3
+  },
+  {
+   "answer": "Ngā Tamatoa",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Māori land march",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Freedom Ride of 1965",
+   "tier": 3,
+   "aliases": [
+    "1965 Freedom Ride"
+   ],
+   "lenient": [
+    {
+     "line": "A group rather than one campaigner. The deep counts the whole crowd as one."
+    }
+   ]
+  },
+  {
+   "answer": "Dundalli",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A warrior for his country more than a campaigner. The deep honours him."
+    }
+   ]
+  },
+  {
+   "answer": "Multuggerah",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A warrior for his country more than a campaigner. The deep honours him."
+    }
+   ]
+  },
+  {
+   "answer": "Tunnerminnerwait",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A warrior for his country more than a campaigner. The deep honours him."
+    }
+   ]
+  },
+  {
+   "answer": "Mannalargenna",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A warrior for his country more than a campaigner. The deep honours him."
+    }
+   ]
+  },
+  {
+   "answer": "Peter Greste",
+   "tier": 3
+  },
+  {
+   "answer": "Mike King",
+   "tier": 3
+  },
+  {
+   "answer": "Hone Harawira",
+   "tier": 3
+  },
+  {
+   "answer": "David Unaipon",
+   "tier": 3
+  },
+  {
+   "answer": "Jack Charles",
+   "tier": 3,
+   "aliases": [
+    "Uncle Jack Charles"
+   ]
+  },
+  {
+   "answer": "Mahsa Amini",
+   "tier": 3
+  },
+  {
+   "answer": "Hone Heke",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A warrior for his country more than a campaigner. The deep honours him."
+    }
+   ]
+  },
+  {
+   "answer": "Paul Kelly",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Yothu Yindi",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Peter Garrett",
+   "tier": 3,
+   "aliases": [
+    "Midnight Oil"
+   ],
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Albert Namatjira",
+   "tier": 3,
+   "aliases": [
+    "Namatjira"
+   ],
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Fred Hollows",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Briggs",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tim Winton",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Jimmy Little",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Better known for something else, but they stood up for a cause. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Gough Whitlam",
+   "tier": 3,
+   "aliases": [
+    "Whitlam"
+   ],
+   "lenient": [
+    {
+     "line": "A leader who moved a cause along from the top. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kevin Rudd",
+   "tier": 3,
+   "aliases": [
+    "Rudd"
+   ],
+   "lenient": [
+    {
+     "line": "A leader who moved a cause along from the top. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Paul Keating",
+   "tier": 3,
+   "aliases": [
+    "Keating"
+   ],
+   "lenient": [
+    {
+     "line": "A leader who moved a cause along from the top. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Harold Holt",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A leader who moved a cause along from the top. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Barack Obama",
+   "tier": 3,
+   "aliases": [
+    "Obama"
+   ],
+   "lenient": [
+    {
+     "line": "A leader who moved a cause along from the top. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -3727,7 +4154,9 @@
     "Feminist",
     "Freedom fighter",
     "Black Lives Matter",
-    "BLM"
+    "BLM",
+    "Suffragists",
+    "Suffragist"
    ],
    "reason": "A cause or a kind of campaigner. Who?"
   }

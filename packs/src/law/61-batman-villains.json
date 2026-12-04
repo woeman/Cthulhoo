@@ -11,7 +11,13 @@
     "Mr J",
     "Clown Prince of Crime",
     "Jack Napier",
-    "Arthur Fleck"
+    "Arthur Fleck",
+    "Mister J",
+    "Puddin",
+    "Lego Joker",
+    "Joker Batman",
+    "Batman's Joker",
+    "Jokerr"
    ],
    "tier": 1
   },
@@ -23,7 +29,11 @@
     "Pengiun",
     "Oswald Copplepot",
     "Cobblepot",
-    "Ozzie"
+    "Ozzie",
+    "Oswald",
+    "Oz",
+    "Oswald Chesterfield Cobblepot",
+    "Mr Penguin"
    ],
    "tier": 1
   },
@@ -31,7 +41,9 @@
    "answer": "Catwoman",
    "aliases": [
     "Selina Kyle",
-    "Selena Kyle"
+    "Selena Kyle",
+    "Selina",
+    "Selina Kyle Catwoman"
    ],
    "tier": 1
   },
@@ -52,7 +64,10 @@
    "answer": "Two-Face",
    "aliases": [
     "Harvey Dent",
-    "Two Faced"
+    "Two Faced",
+    "Harvey",
+    "Harvey Two-Face",
+    "Two-Face Harvey Dent"
    ],
    "tier": 1
   },
@@ -64,12 +79,19 @@
     "Harlequin",
     "Harley Quin",
     "Harly Quinn",
-    "Dr Harleen Quinzel"
+    "Dr Harleen Quinzel",
+    "Harleen",
+    "Dr Quinzel",
+    "Harley Q"
    ],
    "tier": 1
   },
   {
    "answer": "Bane",
+   "aliases": [
+    "Bain",
+    "Baine"
+   ],
    "tier": 1
   },
   {
@@ -89,7 +111,9 @@
     "Mister Freeze",
     "Dr Freeze",
     "Freeze",
-    "Dr Victor Fries"
+    "Dr Victor Fries",
+    "Mr Zero",
+    "Mister Zero"
    ],
    "tier": 1
   },
@@ -110,7 +134,8 @@
     "Raz al Ghul",
     "Ras al Ghoul",
     "Demon's Head",
-    "Henri Ducard"
+    "Henri Ducard",
+    "Ras"
    ],
    "tier": 2
   },
@@ -194,7 +219,11 @@
    "answer": "Hugo Strange",
    "aliases": [
     "Professor Hugo Strange",
-    "Dr Hugo Strange"
+    "Dr Hugo Strange",
+    "Professor Strange",
+    "Hugo",
+    "Prof Strange",
+    "Strange"
    ],
    "tier": 3
   },
@@ -234,7 +263,8 @@
    "answer": "Deathstroke",
    "aliases": [
     "Slade Wilson",
-    "Deathstroke the Terminator"
+    "Deathstroke the Terminator",
+    "Slade"
    ],
    "tier": 3
   },
@@ -272,7 +302,8 @@
   {
    "answer": "Professor Pyg",
    "aliases": [
-    "Lazlo Valentin"
+    "Lazlo Valentin",
+    "Pyg"
    ],
    "tier": 3
   },
@@ -607,7 +638,8 @@
    "answer": "Nyssa al Ghul",
    "tier": 3,
    "aliases": [
-    "Nyssa Raatko"
+    "Nyssa Raatko",
+    "Nyssa"
    ]
   },
   {
@@ -669,7 +701,9 @@
    "answer": "Jerome Valeska",
    "tier": 3,
    "aliases": [
-    "Jeremiah Valeska"
+    "Jeremiah Valeska",
+    "Jerome",
+    "Jeremiah"
    ]
   },
   {
@@ -687,7 +721,8 @@
    "answer": "Tabitha Galavan",
    "tier": 3,
    "aliases": [
-    "Tigress"
+    "Tigress",
+    "Tabitha"
    ]
   },
   {
@@ -1067,6 +1102,377 @@
      "line": "An actor who played one. The deep counts the face under the paint."
     }
    ]
+  },
+  {
+   "answer": "Black Widow",
+   "tier": 4,
+   "aliases": [
+    "Black Widow 1966"
+   ]
+  },
+  {
+   "answer": "The Puzzler",
+   "tier": 4
+  },
+  {
+   "answer": "Minerva",
+   "tier": 4
+  },
+  {
+   "answer": "Lord Ffogg",
+   "tier": 4,
+   "aliases": [
+    "Lord Marmaduke Ffogg"
+   ]
+  },
+  {
+   "answer": "Lady Penelope Peasoup",
+   "tier": 4
+  },
+  {
+   "answer": "Olga, Queen of the Cossacks",
+   "tier": 4,
+   "aliases": [
+    "Olga"
+   ]
+  },
+  {
+   "answer": "Colonel Gumm",
+   "tier": 4,
+   "aliases": [
+    "Col Gumm"
+   ]
+  },
+  {
+   "answer": "Dr Cassandra",
+   "tier": 4
+  },
+  {
+   "answer": "Nora Clavicle",
+   "tier": 4
+  },
+  {
+   "answer": "The Mad Monk",
+   "tier": 4
+  },
+  {
+   "answer": "Dollmaker",
+   "tier": 4
+  },
+  {
+   "answer": "Blight",
+   "tier": 4,
+   "aliases": [
+    "Derek Powers"
+   ]
+  },
+  {
+   "answer": "Curaré",
+   "tier": 4
+  },
+  {
+   "answer": "HARDAC",
+   "tier": 4
+  },
+  {
+   "answer": "Mutant Leader",
+   "tier": 4,
+   "aliases": [
+    "Mutants"
+   ]
+  },
+  {
+   "answer": "Carl Grissom",
+   "tier": 4,
+   "aliases": [
+    "Grissom"
+   ]
+  },
+  {
+   "answer": "Bob the Goon",
+   "tier": 4
+  },
+  {
+   "answer": "Lau",
+   "tier": 4
+  },
+  {
+   "answer": "Gambol",
+   "tier": 4
+  },
+  {
+   "answer": "John Daggett",
+   "tier": 4,
+   "aliases": [
+    "Daggett"
+   ]
+  },
+  {
+   "answer": "Butch Gilzean",
+   "tier": 4,
+   "aliases": [
+    "Butch"
+   ]
+  },
+  {
+   "answer": "Black Spider",
+   "tier": 4
+  },
+  {
+   "answer": "Deacon Blackfire",
+   "tier": 4
+  },
+  {
+   "answer": "Nocturna",
+   "tier": 4
+  },
+  {
+   "answer": "Ten-Eyed Man",
+   "tier": 4
+  },
+  {
+   "answer": "Orca",
+   "tier": 4
+  },
+  {
+   "answer": "Cornelius Stirk",
+   "tier": 4
+  },
+  {
+   "answer": "Onomatopoeia",
+   "tier": 4
+  },
+  {
+   "answer": "Gearhead",
+   "tier": 4
+  },
+  {
+   "answer": "Lew Moxon",
+   "tier": 4
+  },
+  {
+   "answer": "Professor Milo",
+   "tier": 4
+  },
+  {
+   "answer": "The Black Glove",
+   "tier": 4
+  },
+  {
+   "answer": "King Shark",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Count Vertigo",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Monsieur Mallah",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Killer Frost",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Metallo",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Margot Robbie",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Lady Gaga",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Lee Meriwether",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Vincent Price",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Victor Buono",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Otto Preminger",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Eli Wallach",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "George Sanders",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Marion Cotillard",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Zach Galifianakis",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Jack Palance",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "John Glover",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Cameron Monaghan",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Robin Lord Taylor",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Jada Pinkett Smith",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Cory Michael Smith",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Camren Bicondova",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
+  },
+  {
+   "answer": "Amanda Waller",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "A DC villain, not Batman's own. The deep counts the multiverse."
+    }
+   ]
+  },
+  {
+   "answer": "Ben Mendelsohn",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "An actor who played one. The deep counts the face under the paint."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1096,6 +1502,54 @@
     "Darth Vader"
    ],
    "reason": "A villain, but not one of Batman's."
+  },
+  {
+   "answer": "Robert Pattinson",
+   "aliases": [
+    "Christian Bale",
+    "Michael Keaton",
+    "Adam West",
+    "George Clooney",
+    "Ben Affleck",
+    "Val Kilmer",
+    "Kevin Conroy",
+    "Lewis Wilson",
+    "Robert Lowery"
+   ],
+   "reason": "An actor who played Batman himself. The deep wants the other side."
+  },
+  {
+   "answer": "Alfred",
+   "aliases": [
+    "Alfred Pennyworth",
+    "Pennyworth",
+    "Commissioner Gordon",
+    "Jim Gordon",
+    "James Gordon",
+    "Nightwing",
+    "Dick Grayson",
+    "Tim Drake",
+    "Lucius Fox",
+    "Oracle",
+    "Barbara Gordon",
+    "Damian Wayne",
+    "Batgirl",
+    "Spoiler",
+    "Stephanie Brown"
+   ],
+   "reason": "One of Batman's friends, not his foes."
+  },
+  {
+   "answer": "Gotham City",
+   "aliases": [
+    "Blackgate",
+    "Blackgate Prison",
+    "Iceberg Lounge",
+    "Wayne Manor",
+    "Batcave",
+    "Wayne Enterprises"
+   ],
+   "reason": "A place in Gotham, not a villain."
   }
  ],
  "section": "Culture"

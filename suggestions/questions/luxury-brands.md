@@ -6,37 +6,37 @@ Rules: Any high-end fashion, leather goods, jewellery or watch house, by its bra
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (479 answers)
+## Accepted now (523 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
 - Gucci — Guccio Gucci | Guci | Gucchi | House of Gucci
-- Louis Vuitton — LV | Vuitton | Louis Vitton | Luis Vuitton | Louis Viton | Louis Vutton | Louie Vuitton | Louis Vuiton | Lewis Vuitton | Louie V | LVMH
+- Louis Vuitton — LV | Vuitton | Louis Vitton | Luis Vuitton | Louis Viton | Louis Vutton | Louie Vuitton | Louis Vuiton | Lewis Vuitton | Louie V | LVMH | Bernard Arnault | Speedy | Neverfull
 - Chanel — Coco Chanel | Channel | Gabrielle Chanel | Chanell | House of Chanel | Chanel No 5
-- Prada — Miu Miu | Pradda | Prada Milano
+- Prada — Miu Miu | Pradda | Prada Milano | Miuccia Prada | Mario Prada
 - Versace — Gianni Versace | Donatella Versace | Versachi | Versarche | Versace Jeans
 - Dior — Christian Dior | Dior Homme | Christian Diore | House of Dior | Miss Dior
 - Armani — Giorgio Armani | Emporio Armani | Armani Exchange | Georgio Armani | Giorgio Armani Privé | Armani Privé
 
 ### Tier 2: common (33)
 
-- Hermes — Hermes Paris | Ermes | Air-mez | Hermes Birkin | Birkin | Birkin bag | Kelly bag
-- Burberry — Burberrys | Burbury | Burberry London | Burberry check | Burberry trench
+- Hermes — Hermes Paris | Ermes | Air-mez | Hermes Birkin | Birkin | Birkin bag | Kelly bag | Thierry Hermès
+- Burberry — Burberrys | Burbury | Burberry London | Burberry check | Burberry trench | Thomas Burberry | Burberry Prorsum
 - Yves Saint Laurent — YSL | Saint Laurent | Saint Laurent Paris | Yves St Laurent | YSL Beauty
 - Givenchy — Hubert de Givenchy | Givenchey
 - Balenciaga — Cristobal Balenciaga | Balenciagga | Balenciaga Paris
 - Fendi — Fendi Baguette | Fendy
 - Dolce & Gabbana — D&G | Dolce Gabbana | Dolce | Dolce n Gabbana | Dolce and Gabana
 - Valentino — Valentino Garavani | Valentino Rockstud
-- Cartier — Cartier Paris | Love bracelet
-- Tiffany — Tiffany & Co | Tiffanys | Tiffanys and Co
-- Rolex — Rolex watches | Rollex
+- Cartier — Cartier Paris | Love bracelet | Louis Cartier | Cartier Tank
+- Tiffany — Tiffany & Co | Tiffanys | Tiffanys and Co | Charles Lewis Tiffany | Tiffany Blue
+- Rolex — Rolex watches | Rollex | Hans Wilsdorf | Rolex Submariner
 - Calvin Klein — CK | Calvin Kline | Calvin Klein Jeans
-- Ralph Lauren — Polo Ralph Lauren | Polo | Ralph Loren | Polo by Ralph Lauren
+- Ralph Lauren — Polo Ralph Lauren | Polo | Ralph Loren | Polo by Ralph Lauren | Ralph Lauren Purple Label | Purple Label
 - Tommy Hilfiger — Hilfiger | Tommy | Tommy H
-- Michael Kors — Kors | Micheal Kors | MK
+- Michael Kors — Kors | Micheal Kors | MK | Michael Kors Collection
 - Coach — Coach New York
 - Kate Spade — Kate Spade New York
 - Marc Jacobs — Marc by Marc Jacobs
@@ -56,7 +56,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lacoste — Lacoste crocodile
 - Zimmermann — Zimmerman | Zimmermann Australia
 
-### Tier 3: known to fans (268)
+### Tier 3: known to fans (312)
 
 - Diesel — Diesel Jeans
 - Moncler — Moncler jackets
@@ -103,7 +103,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Patek Philippe — Patek
 - Audemars Piguet — AP
 - Omega
-- TAG Heuer
+- TAG Heuer — TAG
 - Breitling
 - IWC
 - Jaeger-LeCoultre — JLC
@@ -326,6 +326,50 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cruella — Cruella de Vil | House of Baroness
 - Kmart
 - Target
+- Helmut Lang
+- John Galliano — Galliano
+- Strathberry
+- Aspinal of London — Aspinal
+- WORLD
+- Zambesi
+- Common Projects
+- Self-Portrait
+- Nicolas Ghesquière — Ghesquière
+- Alessandro Michele
+- Pharrell Williams — Pharrell
+- Kim Jones
+- Hedi Slimane
+- Maria Grazia Chiuri
+- Matthieu Blazy
+- Sarah Burton
+- Kering — François Pinault
+- Richemont
+- David Jones — DJs
+- Myer
+- Harrods
+- Selfridges
+- Saks Fifth Avenue — Saks
+- Neiman Marcus
+- Bergdorf Goodman
+- Galeries Lafayette
+- Le Bon Marché
+- Lamborghini
+- Porsche — Porsche Design
+- Aston Martin
+- Maserati
+- Bugatti
+- McLaren
+- Grand Seiko
+- Bucherer — Carl F. Bucherer
+- Stüssy
+- Seiko
+- Swatch
+- Fossil
+- Casio
+- Daniel Wellington
+- Michael Hill
+- Prouds
+- Angus & Coote
 
 ### Tier 4: obscure (169)
 
@@ -492,7 +536,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aquazzura
 - Sergio Rossi — Rossi | Gianvito Rossi
 - Stuart Weitzman — Weitzman
-- Bally
+- Bally — Bally Shoes
 - Church's
 - John Lobb — Lobb
 - Edward Green

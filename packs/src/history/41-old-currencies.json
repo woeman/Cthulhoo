@@ -84,7 +84,8 @@
     "Australian shilling",
     "British shilling",
     "Two-shilling",
-    "Florin two shillings"
+    "Florin two shillings",
+    "Shilling coin"
    ],
    "tier": 1
   },
@@ -212,7 +213,8 @@
    "aliases": [
     "Threepenny bit",
     "Trey",
-    "Trey bit"
+    "Trey bit",
+    "Silver threepence"
    ]
   },
   {
@@ -232,7 +234,10 @@
   },
   {
    "answer": "Zack",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Zac"
+   ]
   },
   {
    "answer": "Florin coin",
@@ -244,7 +249,8 @@
    "aliases": [
     "Half crown",
     "Half a crown",
-    "Double florin"
+    "Double florin",
+    "Crown coin"
    ]
   },
   {
@@ -274,7 +280,11 @@
   },
   {
    "answer": "Pounds shillings and pence",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Pre-decimal currency",
+    "Pre-decimal"
+   ]
   },
   {
    "answer": "£sd",
@@ -791,7 +801,8 @@
    "answer": "Mon",
    "tier": 2,
    "aliases": [
-    "Wadō kaichin"
+    "Wadō kaichin",
+    "Mon coin"
    ]
   },
   {
@@ -825,7 +836,8 @@
    "tier": 2,
    "aliases": [
     "Star pagoda",
-    "Varaha"
+    "Varaha",
+    "Hun"
    ]
   },
   {
@@ -1331,7 +1343,8 @@
    "answer": "Palestine pound",
    "tier": 2,
    "aliases": [
-    "Palestinian pound"
+    "Palestinian pound",
+    "Palestine mil"
    ]
   },
   {
@@ -1535,7 +1548,8 @@
    "answer": "Mun",
    "tier": 3,
    "aliases": [
-    "Sangpyeong Tongbo"
+    "Sangpyeong Tongbo",
+    "Korean mun"
    ]
   },
   {
@@ -1765,7 +1779,9 @@
    "answer": "Australian one pound note",
    "tier": 3,
    "aliases": [
-    "Quid note"
+    "Quid note",
+    "One pound note",
+    "Pound note"
    ]
   },
   {
@@ -1787,7 +1803,8 @@
     "Dollar note",
     "Paper dollar",
     "$2 note",
-    "Two-dollar note"
+    "Two-dollar note",
+    "Paper dollar note"
    ]
   },
   {
@@ -1840,6 +1857,192 @@
      "line": "The money of a story. The deep counts the coin of any realm."
     }
    ]
+  },
+  {
+   "answer": "Bulgarian lev",
+   "aliases": [
+    "Lev",
+    "Leva"
+   ],
+   "tier": 3,
+   "lore": "Bulgaria swapped the lev for the euro on 1 January 2026, the newest of the dead."
+  },
+  {
+   "answer": "Austro-Hungarian krone",
+   "aliases": [
+    "Korona",
+    "Austrian krone",
+    "Hungarian korona"
+   ],
+   "tier": 3,
+   "lore": "The crown of Austria-Hungary, from 1892 until the empire broke apart after 1918."
+  },
+  {
+   "answer": "West African pound",
+   "tier": 4,
+   "aliases": [
+    "British West African pound"
+   ]
+  },
+  {
+   "answer": "Fapi",
+   "tier": 4,
+   "aliases": [
+    "Chinese fapi"
+   ]
+  },
+  {
+   "answer": "Gold yuan",
+   "tier": 4,
+   "aliases": [
+    "Gold yuan certificate"
+   ]
+  },
+  {
+   "answer": "Akçe",
+   "tier": 4,
+   "aliases": [
+    "Asper"
+   ]
+  },
+  {
+   "answer": "Qiran",
+   "tier": 4
+  },
+  {
+   "answer": "Gold dinar",
+   "tier": 4,
+   "aliases": [
+    "Islamic dinar"
+   ]
+  },
+  {
+   "answer": "Polish marka",
+   "tier": 4
+  },
+  {
+   "answer": "Gulf rupee",
+   "tier": 4,
+   "aliases": [
+    "Persian Gulf rupee",
+    "Trucial States rupee"
+   ]
+  },
+  {
+   "answer": "Samoan pound",
+   "tier": 4
+  },
+  {
+   "answer": "Tongan pound",
+   "tier": 4
+  },
+  {
+   "answer": "Maravedí",
+   "tier": 4
+  },
+  {
+   "answer": "Dobla",
+   "tier": 4
+  },
+  {
+   "answer": "British trade dollar",
+   "tier": 4
+  },
+  {
+   "answer": "Ostrubel",
+   "tier": 5
+  },
+  {
+   "answer": "Mark banco",
+   "tier": 5,
+   "aliases": [
+    "Hamburg mark"
+   ]
+  },
+  {
+   "answer": "Conventionsthaler",
+   "tier": 5,
+   "aliases": [
+    "Konventionstaler"
+   ]
+  },
+  {
+   "answer": "Excelente",
+   "tier": 5
+  },
+  {
+   "answer": "Vintém",
+   "tier": 5
+  },
+  {
+   "answer": "Tostão",
+   "tier": 5
+  },
+  {
+   "answer": "Miliarense",
+   "tier": 5
+  },
+  {
+   "answer": "Mithqal",
+   "tier": 5
+  },
+  {
+   "answer": "Tanka",
+   "tier": 5,
+   "aliases": [
+    "Tankah"
+   ]
+  },
+  {
+   "answer": "Jital",
+   "tier": 5
+  },
+  {
+   "answer": "Karshapana",
+   "tier": 5,
+   "aliases": [
+    "Kahapana"
+   ]
+  },
+  {
+   "answer": "Sultani",
+   "tier": 5
+  },
+  {
+   "answer": "Mecidiye",
+   "tier": 5
+  },
+  {
+   "answer": "Qatar and Dubai riyal",
+   "tier": 5
+  },
+  {
+   "answer": "South Arabian dinar",
+   "tier": 5
+  },
+  {
+   "answer": "South Yemeni dinar",
+   "tier": 5,
+   "aliases": [
+    "Yemeni dinar"
+   ]
+  },
+  {
+   "answer": "Ethiopian dollar",
+   "tier": 5
+  },
+  {
+   "answer": "Italian East African lira",
+   "tier": 5
+  },
+  {
+   "answer": "Brass razoo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Never minted, never spent, so certainly no longer used. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1873,7 +2076,18 @@
     "Krona",
     "Krone",
     "Won",
-    "Rouble Russian"
+    "Rouble Russian",
+    "US dollar",
+    "Australian dollar",
+    "NZ dollar",
+    "Renminbi",
+    "Baht",
+    "Ringgit",
+    "Swiss franc",
+    "Złoty",
+    "Mexican peso",
+    "Egyptian pound",
+    "Saudi riyal"
    ],
    "reason": "That one is still in pockets today."
   }

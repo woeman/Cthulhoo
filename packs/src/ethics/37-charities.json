@@ -17,7 +17,9 @@
     "Red Cross Red Crescent",
     "Australian Red Cross Lifeblood",
     "Lifeblood",
-    "Red Cross Blood Service"
+    "Red Cross Blood Service",
+    "Red Cross Lifeblood",
+    "Blood bank"
    ],
    "tier": 1
   },
@@ -92,7 +94,8 @@
     "St Vinnies",
     "Society of St Vincent de Paul",
     "St Vincent de Paul Society",
-    "Vincent de Paul"
+    "Vincent de Paul",
+    "CEO Sleepout"
    ],
    "tier": 2
   },
@@ -109,12 +112,16 @@
   },
   {
    "answer": "Greenpeace",
+   "aliases": [
+    "Greenpeace Australia"
+   ],
    "tier": 2
   },
   {
    "answer": "Amnesty International",
    "aliases": [
-    "Amnesty"
+    "Amnesty",
+    "Amnesty Australia"
    ],
    "tier": 2
   },
@@ -165,7 +172,8 @@
    "aliases": [
     "Ronald McDonald House Charities",
     "RMHC",
-    "Ronald McDonald House Australia"
+    "Ronald McDonald House Australia",
+    "Ronald McDonald"
    ],
    "tier": 2
   },
@@ -195,7 +203,8 @@
   {
    "answer": "Habitat for Humanity",
    "aliases": [
-    "Habitat for Humanity Australia"
+    "Habitat for Humanity Australia",
+    "Habitat"
    ],
    "tier": 2
   },
@@ -210,6 +219,9 @@
   },
   {
    "answer": "Mission Australia",
+   "aliases": [
+    "Sydney City Mission"
+   ],
    "tier": 2
   },
   {
@@ -239,7 +251,9 @@
     "Seeing Eye Dogs",
     "Guide Dogs UK",
     "Guide Dogs for the Blind Association",
-    "The Seeing Eye"
+    "The Seeing Eye",
+    "Guide Dogs NSW",
+    "Guide Dogs Victoria"
    ],
    "tier": 2
   },
@@ -299,7 +313,8 @@
    "aliases": [
     "Returned and Services League",
     "RSL Australia",
-    "RSL Queensland"
+    "RSL Queensland",
+    "Anzac appeal"
    ],
    "tier": 2
   },
@@ -335,7 +350,11 @@
   {
    "answer": "McGrath Foundation",
    "aliases": [
-    "McGrath Foundation Pink"
+    "McGrath Foundation Pink",
+    "Glenn McGrath",
+    "Jane McGrath",
+    "Pink Stumps Day",
+    "Pink Test"
    ],
    "tier": 2
   },
@@ -400,7 +419,8 @@
    "tier": 3,
    "aliases": [
     "Lions Clubs",
-    "Lions Clubs International"
+    "Lions Clubs International",
+    "Lions"
    ]
   },
   {
@@ -584,7 +604,10 @@
   },
   {
    "answer": "Sea Shepherd",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Sea Shepherd Australia"
+   ]
   },
   {
    "answer": "Animals Australia",
@@ -869,7 +892,11 @@
   },
   {
    "answer": "Tearfund",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "TEAR",
+    "TEAR Australia"
+   ]
   },
   {
    "answer": "Caritas",
@@ -1148,7 +1175,10 @@
   },
   {
    "answer": "Mark Hughes Foundation",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Beanie for Brain Cancer"
+   ]
   },
   {
    "answer": "Children's Cancer Institute",
@@ -1657,7 +1687,8 @@
    "answer": "Telethon",
    "tier": 3,
    "aliases": [
-    "Channel 7 Telethon"
+    "Channel 7 Telethon",
+    "Perth Telethon"
    ]
   },
   {
@@ -1673,7 +1704,8 @@
    "tier": 3,
    "aliases": [
     "World's Greatest Shave",
-    "Greatest Shave"
+    "Greatest Shave",
+    "Shave for a Cure"
    ]
   },
   {
@@ -1700,7 +1732,8 @@
    "tier": 3,
    "aliases": [
     "Jeans for Genes Day",
-    "Children's Medical Research Institute"
+    "Children's Medical Research Institute",
+    "CMRI"
    ]
   },
   {
@@ -2497,7 +2530,8 @@
    "answer": "Minderoo",
    "tier": 3,
    "aliases": [
-    "Minderoo Foundation"
+    "Minderoo Foundation",
+    "Andrew Forrest"
    ]
   },
   {
@@ -3124,6 +3158,171 @@
   {
    "answer": "Australian Doctors International",
    "tier": 3
+  },
+  {
+   "answer": "CareFlight",
+   "tier": 3
+  },
+  {
+   "answer": "Westpac Rescue Helicopter",
+   "tier": 3,
+   "aliases": [
+    "Westpac Life Saver Rescue Helicopter"
+   ]
+  },
+  {
+   "answer": "Yourtown",
+   "tier": 3
+  },
+  {
+   "answer": "Children's Hospital Foundation",
+   "tier": 3
+  },
+  {
+   "answer": "Brotherhood of St Laurence",
+   "tier": 3
+  },
+  {
+   "answer": "Victor Chang Cardiac Research Institute",
+   "tier": 3,
+   "aliases": [
+    "Victor Chang Institute",
+    "Victor Chang"
+   ]
+  },
+  {
+   "answer": "Ted Noffs Foundation",
+   "tier": 3,
+   "aliases": [
+    "Noffs"
+   ]
+  },
+  {
+   "answer": "Wayside Chapel",
+   "tier": 3
+  },
+  {
+   "answer": "Edhi Foundation",
+   "tier": 3,
+   "aliases": [
+    "Edhi"
+   ]
+  },
+  {
+   "answer": "Cure Brain Cancer",
+   "tier": 4
+  },
+  {
+   "answer": "Peter MacCallum Cancer Foundation",
+   "tier": 4,
+   "aliases": [
+    "Peter Mac"
+   ]
+  },
+  {
+   "answer": "Garvan Institute",
+   "tier": 4
+  },
+  {
+   "answer": "Lort Smith",
+   "tier": 4
+  },
+  {
+   "answer": "Cat Protection Society",
+   "tier": 4
+  },
+  {
+   "answer": "Sydney Dogs and Cats Home",
+   "tier": 4
+  },
+  {
+   "answer": "Edgar's Mission",
+   "tier": 4
+  },
+  {
+   "answer": "Bully Zero",
+   "tier": 4
+  },
+  {
+   "answer": "Team Trees",
+   "tier": 4
+  },
+  {
+   "answer": "Wounded Heroes",
+   "tier": 4
+  },
+  {
+   "answer": "Bravery Trust",
+   "tier": 4
+  },
+  {
+   "answer": "Police Legacy",
+   "tier": 4
+  },
+  {
+   "answer": "Duke of Edinburgh's Award",
+   "tier": 4,
+   "aliases": [
+    "Duke of Edinburgh"
+   ]
+  },
+  {
+   "answer": "Matthew Talbot Hostel",
+   "tier": 4,
+   "aliases": [
+    "Matthew Talbot"
+   ]
+  },
+  {
+   "answer": "Mission Beat",
+   "tier": 4
+  },
+  {
+   "answer": "Homes for Homes",
+   "tier": 4
+  },
+  {
+   "answer": "Muscular Dystrophy Australia",
+   "tier": 4,
+   "aliases": [
+    "Muscular Dystrophy"
+   ]
+  },
+  {
+   "answer": "Smiling Mind",
+   "tier": 4
+  },
+  {
+   "answer": "Barefoot College",
+   "tier": 4
+  },
+  {
+   "answer": "Hadassah",
+   "tier": 4
+  },
+  {
+   "answer": "Magen David Adom",
+   "tier": 4
+  },
+  {
+   "answer": "Norwegian Refugee Council",
+   "tier": 4
+  },
+  {
+   "answer": "Reporters Without Borders",
+   "tier": 4
+  },
+  {
+   "answer": "Transparency International",
+   "tier": 4
+  },
+  {
+   "answer": "Khan Academy",
+   "tier": 4
+  },
+  {
+   "answer": "Nobel Foundation",
+   "tier": 4
   }
  ],
  "traps": [

@@ -6,7 +6,7 @@ Rules: Any rodent, wild or kept as a pet, by its common name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (246 answers)
+## Accepted now (319 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,7 +16,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rat — Rats | Brown rat | Black rat
 - Squirrel — Squirrels | Red squirrel | Grey squirrel
 - Hamster — Hamsters | Syrian hamster | Dwarf hamster
-- Guinea pig — Guinea pigs | Cavy
+- Guinea pig — Guinea pigs | Cavy | Cuy
 - Beaver — Beavers
 
 ### Tier 2: common (60)
@@ -33,8 +33,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Groundhog — Woodchuck
 - Prairie dog — Prairie dogs
 - Gopher — Pocket gopher
-- Muskrat
-- Naked mole-rat — Mole rat
+- Muskrat — Musquash
+- Naked mole-rat — Mole rat | Naked mole
 - Jerboa
 - Degu
 - Coypu — Nutria
@@ -43,11 +43,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mara — Patagonian mara
 - Flying squirrel
 - Water rat — Rakali
-- Hopping mouse — Spinifex hopping mouse
+- Hopping mouse — Spinifex hopping mouse | Hopping mice
 - Kangaroo rat
 - Pack rat — Woodrat
 - Hutia
-- Fancy rat — Pet rat | Norway rat | Sewer rat | Roof rat | Ship rat
+- Fancy rat — Pet rat | Norway rat | Sewer rat | Roof rat | Ship rat | Dumbo rat
 - Fancy mouse — Pet mouse | White mouse | Lab mouse | Laboratory mouse
 - Roborovski hamster — Robo hamster | Roborovski
 - Campbell's hamster — Russian dwarf hamster | Winter white hamster | Djungarian hamster
@@ -59,7 +59,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Remy — Ratatouille
 - Splinter — Master Splinter
 - Pikachu
-- Scabbers
+- Scabbers — Peter Pettigrew | Wormtail
 - Chip — Dale | Chip and Dale | Chip 'n' Dale
 - Rocky — Rocky the Flying Squirrel
 - Scrat
@@ -82,7 +82,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sandy Cheeks
 - Punxsutawney Phil
 
-### Tier 3: known to fans (148)
+### Tier 3: known to fans (185)
 
 - Viscacha
 - Tuco-tuco
@@ -90,7 +90,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Springhare
 - Cane rat — Grasscutter
 - Bandicoot rat
-- Giant pouched rat — Gambian pouched rat | Hero rat
+- Giant pouched rat — Gambian pouched rat | Hero rat | Gambian rat | African giant pouched rat
 - Pika
 - Rabbit
 - Hare
@@ -221,7 +221,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Western pebble-mound mouse
 - Delicate mouse
 - Sandy inland mouse
-- New Holland mouse
+- New Holland mouse — Pookila
 - Heath mouse
 - Silky mouse
 - False water rat
@@ -232,8 +232,45 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lord Howe Island rat
 - Christmas Island rat — Maclear's rat
 - Bulldog rat
+- Jumping mouse — Meadow jumping mouse
+- Bugs Bunny
+- Peter Rabbit
+- Roger Rabbit
+- Easter Bunny
+- Itchy
+- Mighty Mouse
+- Topo Gigio
+- Angelina Ballerina
+- Maisy — Maisy Mouse
+- Geronimo Stilton
+- Squirrel Nutkin — Nutkin
+- Hammy
+- Chuck E. Cheese
+- Bernard and Bianca — Bernard | Bianca
+- Mr Jingles
+- Nicodemus
+- Hunca Munca
+- Gadget Hackwrench
+- Monterey Jack
+- Penfold
+- Algernon
+- Tucker Mouse
+- Roland Rat
+- Mr Ratburn — Ratburn
+- Raichu
+- Rattata
+- Bidoof
+- Raticate
+- Dedenne
+- Pachirisu
+- Professor Ratigan — Ratigan
+- Rufus
+- Nibbles — Tuffy
+- Rodents of Unusual Size
+- Thumper
+- Brer Rabbit
 
-### Tier 4: obscure (31)
+### Tier 4: obscure (67)
 
 - Hispaniolan hutia
 - Desmarest's hutia — Cuban hutia
@@ -266,6 +303,42 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brush mouse
 - Florida mouse
 - Oldfield mouse — Beach mouse
+- Birch mouse
+- Hastings River mouse
+- Shark Bay mouse — Djoongari
+- Lesser stick-nest rat
+- Northern hopping mouse
+- Long-tailed hopping mouse
+- Short-tailed hopping mouse
+- Big-eared hopping mouse
+- Darling Downs hopping mouse
+- Gould's mouse
+- Blue-grey mouse
+- Pilliga mouse
+- Western chestnut mouse
+- Brush-tailed tree-rat
+- Kakadu pebble-mound mouse
+- Central pebble-mound mouse
+- Grassland melomys
+- Cape York melomys
+- Canefield rat
+- Pale field rat
+- Dusky rat
+- Cape York rat
+- Masked white-tailed rat
+- Lakeland Downs mouse
+- Bolam's mouse
+- Desert mouse
+- Kimberley rock rat
+- Magawa — Magawa the hero rat
+- Tunney's rat
+- Japanese dwarf flying squirrel
+- Chinchilla rat
+- Desert dormouse
+- Hispid cotton rat
+- Steppe lemming
+- Octodont
+- Coruro
 
 ### Tier 6: rare jackpots (1)
 
@@ -275,5 +348,5 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Rodent | Rodents | Vermin | Pest | Pet | Critter — "Which rodent? The deep wants a name."
-- Possum | Ferret | Weasel | Stoat | Bat | Mongoose | Meerkat | Wombat — "Small and furry, but not a rodent."
+- Rodent | Rodents | Vermin | Pest | Pet | Critter | Rodentia — "Which rodent? The deep wants a name."
+- Possum | Ferret | Weasel | Stoat | Bat | Mongoose | Meerkat | Wombat | Antechinus | Dunnart | Bandicoot | Flying fox | Fruit bat | Otter | Platypus | Echidna | Bilby | Quokka | Koala | Kangaroo | Wallaby | Tasmanian devil | Numbat | Quoll | Raccoon | Skunk | Sloth — "Small and furry, but not a rodent."

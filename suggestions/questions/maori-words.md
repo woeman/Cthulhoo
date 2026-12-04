@@ -6,14 +6,14 @@ Rules: Any word from te reo Māori that is used in everyday New Zealand English,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (319 answers)
+## Accepted now (356 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Kia ora — Kia Ora koe
-- Haka — Ka mate | Ka Mate haka | Kapa o Pango
+- Kia ora — Kia Ora koe | Kia ora koutou | Kia ora bro | Kia ora e hoa | Ki ora
+- Haka — Ka mate | Ka Mate haka | Kapa o Pango | Haka pōwhiri
 - Kiwi
 - Aotearoa
 - Hāngī
@@ -32,7 +32,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wairua
 - Whare — Whare kai
 - Puku
-- Ka pai
+- Ka pai — Pai | Ka pai tō mahi
 - Kia kaha
 - Haere mai — Haere rā | Haere atu | Haere
 - Mōrena — Ata mārie
@@ -43,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hapū
 - Tamariki — Tamaiti
 - Mokopuna
-- Kaumātua — Kuia | Koro | Koroua
+- Kaumātua — Kuia | Koro | Koroua | Kui
 - Tikanga — Tikanga Māori
 - Kaitiaki — Kaitiakitanga
 - Manaakitanga — Manaaki
@@ -102,13 +102,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pari
 - Tīpare
 
-### Tier 3: known to fans (219)
+### Tier 3: known to fans (256)
 
 - Awa — Te Awa
 - Roto — Rotorua
 - Puke
-- Kūmara — Kumera | Kumura
-- Pāua — Paua shell
+- Kūmara — Kumera | Kumura | Kumara chips
+- Pāua — Paua shell | Pāua fritters
 - Kina
 - Pipi — Pipis
 - Tuatua
@@ -264,7 +264,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pikopiko
 - Kamokamo
 - Taewa
-- Kānga — Kanga pirau | Kānga kōpiro
+- Kānga — Kanga pirau | Kānga kōpiro | Kaanga | Kaanga wai | Kānga wai
 - Parāoa parai
 - Tītī
 - Boil-up
@@ -323,6 +323,43 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jandals — Togs | Chilly bin | Bach | Crib | Dairy | Tramping | Sweet as | Chur | Yeah nah | Hokey pokey | Pavlova | L&P | Buzzy Bee
 - All Blacks — Black Ferns | Silver Ferns | Kiwis league | Tall Blacks
 - Aloha — Mahalo | Ohana | Talofa | Malo e lelei | Bula | Kia orana
+- Motu — Te motu
+- Patu
+- Horopito
+- Hei konā rā — Hei konā
+- Mana whenua
+- Ngāti
+- Tauiwi
+- Tūmeke
+- Rongoā
+- Manu — Manu dive
+- Mako
+- Hoki
+- Kurī
+- Koromiko
+- Tarakihi — Terakihi
+- Haurangi
+- Pakaru
+- Tūtae
+- Ka mau te wehi
+- Rōpū
+- Tumuaki
+- Kaiārahi
+- Kaimahi
+- Tewhatewha
+- Pou — Pouwhenua
+- Waewae tapu
+- Kiore
+- Kōtare
+- Ngaio
+- Rīwai
+- Huhu — Huhu grub
+- Ngeru
+- Mataku
+- Tauranga
+- Whakatāne
+- Kaikōura
+- Timaru
 
 ### Tier 4: obscure (13)
 
@@ -333,7 +370,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ako — Ako Aotearoa
 - Kōrero — Kōrerorero
 - Ngā mihi
-- Puha
+- Puha — Puha and pork
 - Rewena — Rēwena bread | Rewena paraoa | Paraoa
 - Tangata whenua
 - Kaupapa
@@ -344,8 +381,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Matariki — Puanga
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - New Zealand | NZ | Maori | Language | Word — "Which word? The deep wants the kupu."
+- Boomerang | Kookaburra | Billabong | Wallaby | Wombat — "An Aboriginal word from across the Tasman, not a Māori one."

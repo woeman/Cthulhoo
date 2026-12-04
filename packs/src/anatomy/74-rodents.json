@@ -44,7 +44,8 @@
    "answer": "Guinea pig",
    "aliases": [
     "Guinea pigs",
-    "Cavy"
+    "Cavy",
+    "Cuy"
    ],
    "tier": 1
   },
@@ -145,12 +146,16 @@
   },
   {
    "answer": "Muskrat",
+   "aliases": [
+    "Musquash"
+   ],
    "tier": 2
   },
   {
    "answer": "Naked mole-rat",
    "aliases": [
-    "Mole rat"
+    "Mole rat",
+    "Naked mole"
    ],
    "tier": 2
   },
@@ -198,7 +203,8 @@
   {
    "answer": "Hopping mouse",
    "aliases": [
-    "Spinifex hopping mouse"
+    "Spinifex hopping mouse",
+    "Hopping mice"
    ],
    "tier": 2
   },
@@ -248,7 +254,9 @@
    "answer": "Giant pouched rat",
    "aliases": [
     "Gambian pouched rat",
-    "Hero rat"
+    "Hero rat",
+    "Gambian rat",
+    "African giant pouched rat"
    ],
    "tier": 3
   },
@@ -419,7 +427,8 @@
     "Norway rat",
     "Sewer rat",
     "Roof rat",
-    "Ship rat"
+    "Ship rat",
+    "Dumbo rat"
    ]
   },
   {
@@ -986,7 +995,10 @@
   },
   {
    "answer": "New Holland mouse",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Pookila"
+   ]
   },
   {
    "answer": "Heath mouse",
@@ -1236,6 +1248,10 @@
   {
    "answer": "Scabbers",
    "tier": 2,
+   "aliases": [
+    "Peter Pettigrew",
+    "Wormtail"
+   ],
    "lenient": [
     {
      "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
@@ -1454,6 +1470,511 @@
      "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
     }
    ]
+  },
+  {
+   "answer": "Jumping mouse",
+   "tier": 3,
+   "aliases": [
+    "Meadow jumping mouse"
+   ]
+  },
+  {
+   "answer": "Birch mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Hastings River mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Shark Bay mouse",
+   "tier": 4,
+   "aliases": [
+    "Djoongari"
+   ]
+  },
+  {
+   "answer": "Lesser stick-nest rat",
+   "tier": 4
+  },
+  {
+   "answer": "Northern hopping mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Long-tailed hopping mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Short-tailed hopping mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Big-eared hopping mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Darling Downs hopping mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Gould's mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Blue-grey mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Pilliga mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Western chestnut mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Brush-tailed tree-rat",
+   "tier": 4
+  },
+  {
+   "answer": "Kakadu pebble-mound mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Central pebble-mound mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Grassland melomys",
+   "tier": 4
+  },
+  {
+   "answer": "Cape York melomys",
+   "tier": 4
+  },
+  {
+   "answer": "Canefield rat",
+   "tier": 4
+  },
+  {
+   "answer": "Pale field rat",
+   "tier": 4
+  },
+  {
+   "answer": "Dusky rat",
+   "tier": 4
+  },
+  {
+   "answer": "Cape York rat",
+   "tier": 4
+  },
+  {
+   "answer": "Masked white-tailed rat",
+   "tier": 4
+  },
+  {
+   "answer": "Lakeland Downs mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Bolam's mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Desert mouse",
+   "tier": 4
+  },
+  {
+   "answer": "Kimberley rock rat",
+   "tier": 4
+  },
+  {
+   "answer": "Bugs Bunny",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon rabbit, so a lagomorph and not a rodent. The deep is generous."
+    }
+   ]
+  },
+  {
+   "answer": "Peter Rabbit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon rabbit, so a lagomorph and not a rodent. The deep is generous."
+    }
+   ]
+  },
+  {
+   "answer": "Roger Rabbit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon rabbit, so a lagomorph and not a rodent. The deep is generous."
+    }
+   ]
+  },
+  {
+   "answer": "Easter Bunny",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon rabbit, so a lagomorph and not a rodent. The deep is generous."
+    }
+   ]
+  },
+  {
+   "answer": "Itchy",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Mighty Mouse",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Topo Gigio",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Angelina Ballerina",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Maisy",
+   "tier": 3,
+   "aliases": [
+    "Maisy Mouse"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Geronimo Stilton",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Squirrel Nutkin",
+   "tier": 3,
+   "aliases": [
+    "Nutkin"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Hammy",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Chuck E. Cheese",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Bernard and Bianca",
+   "tier": 3,
+   "aliases": [
+    "Bernard",
+    "Bianca"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Mr Jingles",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Nicodemus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Hunca Munca",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Gadget Hackwrench",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Monterey Jack",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Penfold",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Algernon",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Tucker Mouse",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Roland Rat",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Mr Ratburn",
+   "tier": 3,
+   "aliases": [
+    "Ratburn"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Raichu",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Rattata",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Bidoof",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Magawa",
+   "aliases": [
+    "Magawa the hero rat"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The giant pouched rat who found 71 landmines and 38 other bombs in Cambodia and won a gold medal for bravery in 2020. The deep salutes him."
+    }
+   ]
+  },
+  {
+   "answer": "Raticate",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Dedenne",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Pachirisu",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Professor Ratigan",
+   "tier": 3,
+   "aliases": [
+    "Ratigan"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Rufus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Nibbles",
+   "tier": 3,
+   "aliases": [
+    "Tuffy"
+   ],
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Rodents of Unusual Size",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A rodent of cartoons and fiction. The deep counts it and wipes its feet."
+    }
+   ]
+  },
+  {
+   "answer": "Thumper",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon rabbit, so a lagomorph and not a rodent. The deep is generous."
+    }
+   ]
+  },
+  {
+   "answer": "Brer Rabbit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A cartoon rabbit, so a lagomorph and not a rodent. The deep is generous."
+    }
+   ]
+  },
+  {
+   "answer": "Tunney's rat",
+   "tier": 4
+  },
+  {
+   "answer": "Japanese dwarf flying squirrel",
+   "tier": 4
+  },
+  {
+   "answer": "Chinchilla rat",
+   "tier": 4
+  },
+  {
+   "answer": "Desert dormouse",
+   "tier": 4
+  },
+  {
+   "answer": "Hispid cotton rat",
+   "tier": 4
+  },
+  {
+   "answer": "Steppe lemming",
+   "tier": 4
+  },
+  {
+   "answer": "Octodont",
+   "tier": 4
+  },
+  {
+   "answer": "Coruro",
+   "tier": 4
   }
  ],
  "traps": [
@@ -1464,7 +1985,8 @@
     "Vermin",
     "Pest",
     "Pet",
-    "Critter"
+    "Critter",
+    "Rodentia"
    ],
    "reason": "Which rodent? The deep wants a name."
   },
@@ -1477,7 +1999,26 @@
     "Bat",
     "Mongoose",
     "Meerkat",
-    "Wombat"
+    "Wombat",
+    "Antechinus",
+    "Dunnart",
+    "Bandicoot",
+    "Flying fox",
+    "Fruit bat",
+    "Otter",
+    "Platypus",
+    "Echidna",
+    "Bilby",
+    "Quokka",
+    "Koala",
+    "Kangaroo",
+    "Wallaby",
+    "Tasmanian devil",
+    "Numbat",
+    "Quoll",
+    "Raccoon",
+    "Skunk",
+    "Sloth"
    ],
    "reason": "Small and furry, but not a rodent."
   }

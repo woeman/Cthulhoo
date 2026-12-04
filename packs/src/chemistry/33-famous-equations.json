@@ -11,7 +11,14 @@
     "Mass-energy equivalence",
     "E equals mc squared",
     "E=mc squared",
-    "Einstein's equation"
+    "Einstein's equation",
+    "Relativity",
+    "Theory of relativity",
+    "Einstein's theory of relativity",
+    "Albert Einstein",
+    "Einstein",
+    "Einstein's relativity",
+    "E=mc² Einstein"
    ],
    "tier": 1
   },
@@ -27,7 +34,8 @@
     "Pythagorus theorem",
     "Pythagorean",
     "Pythagoras's theorem",
-    "a squared plus b squared equals c squared"
+    "a squared plus b squared equals c squared",
+    "Pythagoras of Samos"
    ],
    "tier": 1
   },
@@ -80,7 +88,8 @@
    "answer": "Speed equals distance over time",
    "aliases": [
     "Speed = distance / time",
-    "s=d/t"
+    "s=d/t",
+    "v=d/t"
    ],
    "tier": 2
   },
@@ -101,7 +110,9 @@
     "e^iπ=-1",
     "e to the i pi",
     "Euler identity",
-    "e^iθ=cosθ+isinθ"
+    "e^iθ=cosθ+isinθ",
+    "Leonhard Euler",
+    "Euler"
    ],
    "tier": 2
   },
@@ -154,12 +165,18 @@
    "aliases": [
     "Schrödinger's equation",
     "Schroedinger equation",
-    "Wave function equation"
+    "Wave function equation",
+    "Erwin Schrödinger",
+    "Schrödinger"
    ],
    "tier": 2
   },
   {
    "answer": "Maxwell's equations",
+   "aliases": [
+    "James Clerk Maxwell",
+    "Maxwell"
+   ],
    "tier": 2
   },
   {
@@ -171,7 +188,12 @@
     "Newton's law of gravity",
     "Law of gravity",
     "Gravity equation",
-    "Inverse square law"
+    "Inverse square law",
+    "Gravitation",
+    "Universal law of gravitation",
+    "Newton's gravity",
+    "Newton's law of gravitation",
+    "Law of universal gravitation"
    ],
    "tier": 2
   },
@@ -207,7 +229,9 @@
    "answer": "Density = mass / volume",
    "aliases": [
     "Density formula",
-    "D=m/V"
+    "D=m/V",
+    "Density",
+    "Density equation"
    ],
    "tier": 2
   },
@@ -235,7 +259,8 @@
   {
    "answer": "Work = force × distance",
    "aliases": [
-    "W=Fd"
+    "W=Fd",
+    "Work = force x distance"
    ],
    "tier": 2
   },
@@ -245,7 +270,8 @@
     "P=VI",
     "Power = IV",
     "P=IV",
-    "Electrical power"
+    "Electrical power",
+    "Power"
    ],
    "tier": 2
   },
@@ -264,12 +290,18 @@
    "aliases": [
     "Field equations",
     "General relativity equations",
-    "Einstein's field equations"
+    "Einstein's field equations",
+    "General relativity",
+    "Cosmological constant"
    ],
    "tier": 2
   },
   {
    "answer": "Dirac equation",
+   "aliases": [
+    "Paul Dirac",
+    "Dirac"
+   ],
    "tier": 2
   },
   {
@@ -284,7 +316,10 @@
    "aliases": [
     "Bayes's theorem",
     "Bayes rule",
-    "Bayes' law"
+    "Bayes' law",
+    "Bayes",
+    "Bayes' formula",
+    "Bayesian theorem"
    ],
    "tier": 2
   },
@@ -306,13 +341,18 @@
   },
   {
    "answer": "Drake equation",
+   "aliases": [
+    "Drake"
+   ],
    "tier": 3
   },
   {
    "answer": "Fermat's Last Theorem",
    "aliases": [
     "a^n+b^n=c^n",
-    "FLT"
+    "FLT",
+    "Pierre de Fermat",
+    "Fermat"
    ],
    "tier": 3
   },
@@ -341,21 +381,27 @@
     "E=hf",
     "E=hν",
     "Planck relation",
-    "Planck–Einstein relation"
+    "Planck–Einstein relation",
+    "Planck's constant",
+    "Max Planck",
+    "Planck"
    ],
    "tier": 3
   },
   {
    "answer": "de Broglie equation",
    "aliases": [
-    "λ=h/p"
+    "λ=h/p",
+    "De Broglie wavelength",
+    "de Broglie relation"
    ],
    "tier": 3
   },
   {
    "answer": "Hubble's law",
    "aliases": [
-    "v=H0d"
+    "v=H0d",
+    "Hubble constant"
    ],
    "tier": 3
   },
@@ -366,7 +412,8 @@
   {
    "answer": "Lotka–Volterra equations",
    "aliases": [
-    "Predator-prey equations"
+    "Predator-prey equations",
+    "Lotka-Volterra"
    ],
    "tier": 3
   },
@@ -454,12 +501,17 @@
   {
    "answer": "Shannon's entropy",
    "aliases": [
-    "Information entropy"
+    "Information entropy",
+    "Shannon"
    ],
    "tier": 3
   },
   {
    "answer": "Lorentz transformation",
+   "aliases": [
+    "Special relativity",
+    "Gamma factor"
+   ],
    "tier": 3
   },
   {
@@ -472,7 +524,8 @@
     "Law of cosines",
     "Pythagorean identity",
     "sin²+cos²=1",
-    "Trig identities"
+    "Trig identities",
+    "Trigonometric identity"
    ],
    "tier": 3
   },
@@ -504,12 +557,19 @@
   },
   {
    "answer": "Cauchy–Riemann equations",
+   "aliases": [
+    "Cauchy-Riemann"
+   ],
    "tier": 3
   },
   {
    "answer": "Riemann hypothesis",
    "aliases": [
-    "Riemann zeta function"
+    "Riemann zeta function",
+    "Zeta function",
+    "Riemann zeta",
+    "Bernhard Riemann",
+    "Riemann"
    ],
    "tier": 3
   },
@@ -534,16 +594,23 @@
    "aliases": [
     "p²+2pq+q²=1",
     "Hardy Weinberg principle",
-    "Hardy-Weinberg equilibrium"
+    "Hardy-Weinberg equilibrium",
+    "Hardy-Weinberg"
    ],
    "tier": 4
   },
   {
    "answer": "Henderson–Hasselbalch equation",
+   "aliases": [
+    "Henderson-Hasselbalch"
+   ],
    "tier": 4
   },
   {
    "answer": "Nernst equation",
+   "aliases": [
+    "Nernst"
+   ],
    "tier": 4
   },
   {
@@ -556,6 +623,9 @@
   },
   {
    "answer": "Michaelis–Menten equation",
+   "aliases": [
+    "Michaelis-Menten"
+   ],
    "tier": 4
   },
   {
@@ -732,7 +802,8 @@
    "answer": "Archimedes' principle",
    "tier": 2,
    "aliases": [
-    "Buoyancy"
+    "Buoyancy",
+    "Archimedes"
    ]
   },
   {
@@ -740,7 +811,9 @@
    "tier": 2,
    "aliases": [
     "Bernoulli's principle",
-    "Bernoulli equation"
+    "Bernoulli equation",
+    "Daniel Bernoulli",
+    "Bernoulli"
    ]
   },
   {
@@ -841,7 +914,9 @@
    "tier": 2,
    "aliases": [
     "Kepler's third law",
-    "T²∝a³"
+    "T²∝a³",
+    "Johannes Kepler",
+    "Kepler"
    ]
   },
   {
@@ -863,7 +938,9 @@
    "tier": 2,
    "aliases": [
     "Heisenberg uncertainty principle",
-    "ΔxΔp≥ħ/2"
+    "ΔxΔp≥ħ/2",
+    "Werner Heisenberg",
+    "Heisenberg"
    ]
   },
   {
@@ -1000,7 +1077,8 @@
    "tier": 2,
    "aliases": [
     "Beer-Lambert",
-    "A=εlc"
+    "A=εlc",
+    "Beer's law"
    ]
   },
   {
@@ -1571,7 +1649,8 @@
    "answer": "Price to earnings",
    "tier": 2,
    "aliases": [
-    "P/E ratio"
+    "P/E ratio",
+    "Price-to-earnings ratio"
    ]
   },
   {
@@ -1641,7 +1720,8 @@
    "answer": "DuPont analysis",
    "tier": 2,
    "aliases": [
-    "DuPont identity"
+    "DuPont identity",
+    "DuPont equation"
    ]
   },
   {
@@ -1725,7 +1805,9 @@
    "tier": 2,
    "aliases": [
     "i squared equals minus one",
-    "Imaginary unit"
+    "Imaginary unit",
+    "Square root of minus one",
+    "Square root of negative one"
    ]
   },
   {
@@ -1740,7 +1822,10 @@
    "tier": 2,
    "aliases": [
     "Hawking radiation",
-    "S=kc³A/4Għ"
+    "S=kc³A/4Għ",
+    "Stephen Hawking",
+    "Hawking",
+    "Bekenstein-Hawking"
    ]
   },
   {
@@ -1781,7 +1866,8 @@
    "answer": "Elo rating",
    "tier": 2,
    "aliases": [
-    "Elo formula"
+    "Elo formula",
+    "Elo"
    ]
   },
   {
@@ -1974,6 +2060,285 @@
     "Standard deviation formula"
    ],
    "tier": 2
+  },
+  {
+   "answer": "Joule's law",
+   "tier": 3,
+   "aliases": [
+    "Joule heating"
+   ]
+  },
+  {
+   "answer": "Divergence theorem",
+   "tier": 3,
+   "aliases": [
+    "Gauss's theorem",
+    "Gauss's divergence theorem"
+   ]
+  },
+  {
+   "answer": "Radioactive decay",
+   "tier": 3,
+   "aliases": [
+    "Half-life",
+    "Half-life equation",
+    "Decay equation"
+   ]
+  },
+  {
+   "answer": "Lens equation",
+   "tier": 3,
+   "aliases": [
+    "Thin lens equation",
+    "Lensmaker's equation",
+    "Mirror equation"
+   ]
+  },
+  {
+   "answer": "Standard Model",
+   "tier": 3,
+   "aliases": [
+    "Standard Model Lagrangian"
+   ]
+  },
+  {
+   "answer": "Noether's theorem",
+   "tier": 3
+  },
+  {
+   "answer": "Green's theorem",
+   "tier": 3
+  },
+  {
+   "answer": "Stokes' theorem",
+   "tier": 3,
+   "aliases": [
+    "Kelvin–Stokes theorem"
+   ]
+  },
+  {
+   "answer": "Logistic map",
+   "tier": 3
+  },
+  {
+   "answer": "Lorenz equations",
+   "tier": 3,
+   "aliases": [
+    "Lorenz attractor",
+    "Lorenz system"
+   ]
+  },
+  {
+   "answer": "Reynolds number",
+   "tier": 3
+  },
+  {
+   "answer": "Mach number",
+   "tier": 3
+  },
+  {
+   "answer": "Le Chatelier's principle",
+   "tier": 3
+  },
+  {
+   "answer": "Fundamental theorem of algebra",
+   "tier": 3
+  },
+  {
+   "answer": "Euclid's theorem",
+   "tier": 3
+  },
+  {
+   "answer": "Poincaré conjecture",
+   "tier": 3
+  },
+  {
+   "answer": "Nash equilibrium",
+   "tier": 3
+  },
+  {
+   "answer": "Newton–Raphson",
+   "tier": 3,
+   "aliases": [
+    "Newton-Raphson method",
+    "Newton's method"
+   ]
+  },
+  {
+   "answer": "Simpson's rule",
+   "tier": 3
+  },
+  {
+   "answer": "Trapezoidal rule",
+   "tier": 3,
+   "aliases": [
+    "Trapezium rule"
+   ]
+  },
+  {
+   "answer": "L'Hôpital's rule",
+   "tier": 3,
+   "aliases": [
+    "L'Hospital's rule"
+   ]
+  },
+  {
+   "answer": "Cramer's rule",
+   "tier": 3
+  },
+  {
+   "answer": "Laplace transform",
+   "tier": 3
+  },
+  {
+   "answer": "CO2",
+   "tier": 3,
+   "aliases": [
+    "Carbon dioxide"
+   ]
+  },
+  {
+   "answer": "NaCl",
+   "tier": 3,
+   "aliases": [
+    "Sodium chloride"
+   ]
+  },
+  {
+   "answer": "Darcy's law",
+   "tier": 4
+  },
+  {
+   "answer": "Raoult's law",
+   "tier": 4
+  },
+  {
+   "answer": "Laplace's law",
+   "tier": 4
+  },
+  {
+   "answer": "Frank–Starling law",
+   "tier": 4
+  },
+  {
+   "answer": "Fitts's law",
+   "tier": 4,
+   "aliases": [
+    "Fitts' law"
+   ]
+  },
+  {
+   "answer": "Hick's law",
+   "tier": 4,
+   "aliases": [
+    "Hick–Hyman law"
+   ]
+  },
+  {
+   "answer": "Weber–Fechner law",
+   "tier": 4
+  },
+  {
+   "answer": "Yerkes–Dodson law",
+   "tier": 4
+  },
+  {
+   "answer": "Alveolar gas equation",
+   "tier": 4
+  },
+  {
+   "answer": "Mean arterial pressure",
+   "tier": 4
+  },
+  {
+   "answer": "Thévenin's theorem",
+   "tier": 4
+  },
+  {
+   "answer": "Fresnel equations",
+   "tier": 4
+  },
+  {
+   "answer": "Compton scattering",
+   "tier": 4,
+   "aliases": [
+    "Compton formula"
+   ]
+  },
+  {
+   "answer": "Photoelectric equation",
+   "tier": 4,
+   "aliases": [
+    "Photoelectric effect",
+    "Einstein's photoelectric equation"
+   ]
+  },
+  {
+   "answer": "Rutherford scattering",
+   "tier": 4,
+   "aliases": [
+    "Rutherford formula"
+   ]
+  },
+  {
+   "answer": "Passer rating",
+   "tier": 4,
+   "aliases": [
+    "NFL passer rating"
+   ]
+  },
+  {
+   "answer": "Murphy's law",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A law of life, not of maths. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Parkinson's law",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A law of life, not of maths. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Sod's law",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A law of life, not of maths. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Schrödinger's cat",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A thought experiment, not the equation. The deep counts it, alive and dead."
+    }
+   ]
+  },
+  {
+   "answer": "Lift equation",
+   "tier": 4
+  },
+  {
+   "answer": "Orbital velocity",
+   "tier": 4
+  },
+  {
+   "answer": "Occam's razor",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A law of life, not of maths. The deep counts it anyway."
+    }
+   ]
   }
  ],
  "traps": [

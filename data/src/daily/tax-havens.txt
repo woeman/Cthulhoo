@@ -4,38 +4,38 @@ category: geography
 flavor: Sunny islands where money goes to hide. The deep knows a thing or two about burying treasure.
 rules: Any country, territory, state or city widely described as a tax haven or offshore financial centre.
 ---
-1 Cayman Islands | Caymans | The Caymans | Grand Cayman | Cayman | Caymen Islands | Caiman Islands | Georgetown Cayman
+1 Cayman Islands | Caymans | The Caymans | Grand Cayman | Cayman | Caymen Islands | Caiman Islands | Georgetown Cayman | George Town
 1 Switzerland | Swiss | Zurich | Geneva | Swiss bank accounts | Genève | Lugano | Zug | Swiss Confederation
-1 Panama | Panama City | Republic of Panama | Panama Papers | Offshore trust | Shell corporation | Numbered account | Brass plate company | Letterbox company | Paradise Papers | Pandora Papers | Swiss Leaks | Offshore Leaks
+1 Panama | Panama City | Republic of Panama | Panama Papers | Offshore trust | Shell corporation | Numbered account | Brass plate company | Letterbox company | Paradise Papers | Pandora Papers | Swiss Leaks | Offshore Leaks | Colón Free Zone
 1 Bermuda | Hamilton Bermuda
 2 Bahamas | The Bahamas | Nassau | Bahama Islands | Commonwealth of the Bahamas
 2 British Virgin Islands | BVI | Virgin Islands | Tortola | BVIs | British Virgin Isles | Road Town
-2 Luxembourg | Luxemburg | Luxembourg City | Grand Duchy of Luxembourg | LuxLeaks
-2 Monaco | Monte Carlo | Principality of Monaco
+2 Luxembourg | Luxemburg | Luxembourg City | Grand Duchy of Luxembourg | LuxLeaks | Lux
+2 Monaco | Monte Carlo | Principality of Monaco | Monaco-Ville
 2 Jersey | Bailiwick of Jersey | St Helier
-2 Isle of Man | Douglas Isle of Man | Manx
+2 Isle of Man | Douglas Isle of Man | Manx | Douglas
 2 Ireland | Dublin | Republic of Ireland | Éire | Double Irish | Double Irish with a Dutch Sandwich
 2 Liechtenstein | Lichtenstein | Vaduz
 2 Singapore | Singapura
-2 Delaware | Wilmington | Delaware company | 1209 North Orange Street
+2 Delaware | Wilmington | Delaware company | 1209 North Orange Street | Delaware USA | Wilmington Delaware
 3 Guernsey | Bailiwick of Guernsey | St Peter Port | Sark | Alderney | Channel Islands
-3 Hong Kong | HK
+3 Hong Kong | HK | Hong Kong SAR
 3 Netherlands | Holland | Amsterdam | Dutch sandwich | Dutch
-3 Cyprus | Limassol | Nicosia | Republic of Cyprus | Northern Cyprus
+3 Cyprus | Limassol | Nicosia | Republic of Cyprus | Northern Cyprus | Larnaca
 3 Malta | Valletta
 3 Andorra | Andorra la Vella
 3 Gibraltar | Gib | The Rock
-3 Dubai | United Arab Emirates | UAE | Emirates | Abu Dhabi | Ras Al Khaimah | Jebel Ali | DIFC
-3 Mauritius | Port Louis
+3 Dubai | United Arab Emirates | UAE | Emirates | Abu Dhabi | Ras Al Khaimah | Jebel Ali | DIFC | Dubai International Financial Centre
+3 Mauritius | Port Louis | Ebene
 3 Vanuatu | Port Vila
 3 Belize | Belize City
 3 Seychelles | Victoria Seychelles
 3 Barbados | Bridgetown
 3 Bahrain | Manama
-4 Cook Islands | Rarotonga
+4 Cook Islands | Rarotonga | Avarua
 4 Samoa | Apia
 4 Marshall Islands | Majuro
-4 Nevis | St Kitts and Nevis | Saint Kitts and Nevis | St Kitts | Saint Kitts
+4 Nevis | St Kitts and Nevis | Saint Kitts and Nevis | St Kitts | Saint Kitts | Basseterre | Charlestown
 4 Antigua | Antigua and Barbuda
 4 Anguilla | The Valley
 4 Turks and Caicos | Turks and Caicos Islands | TCI | Providenciales
@@ -45,11 +45,14 @@ rules: Any country, territory, state or city widely described as a tax haven or 
 4 Labuan | Labuan IBFC
 4 Puerto Rico | San Juan
 4 San Marino
-4+ Montserrat | St Lucia / Saint Lucia | Grenada | St Vincent / Saint Vincent and the Grenadines / St Vincent and the Grenadines / SVG | Dominica
-4+ Nevada / Reno / Las Vegas | Wyoming / Cheyenne | South Dakota / Sioux Falls
+4+ Montserrat | St Lucia / Saint Lucia / Castries | Grenada / St George's | St Vincent / Saint Vincent and the Grenadines / St Vincent and the Grenadines / SVG / Kingstown | Dominica / Roseau
+4+ Nevada / Reno / Las Vegas / Nevada USA | Wyoming / Cheyenne / Wyoming USA | South Dakota / Sioux Falls
 3~ City of London | London | Square Mile | United Kingdom | UK | Britain | Great Britain | England :: More financial hub than island hideaway, but its web of offshore territories earns it a place. The deep allows it.
-6 Nauru :: In the 1990s tiny Nauru licensed hundreds of offshore banks, many no more than a mailbox, and was accused of handling billions in Russian money.
+6 Nauru | Yaren :: In the 1990s tiny Nauru licensed hundreds of offshore banks, many no more than a mailbox, and was accused of handling billions in Russian money.
 x Tax haven | Offshore | Island | Bank | Swiss bank | Bank account | Shell company :: Which place? The deep wants a name.
 # Widened 29 Nov 2026
 3+~ Atlantis / El Dorado / Narnia / Neverland / Mordor / Gringotts / Scrooge McDuck's money bin / Money bin / Fort Knox :: A place of story. The deep counts any vault that hides gold.
-3+ US Virgin Islands / USVI / St Thomas / St Croix | American Samoa | Guam | Palau | Niue | Liberia | Brunei / Brunei Darussalam | Qatar / Doha | Lebanon / Beirut | Costa Rica | Uruguay / Punta del Este | Jamaica | Trinidad and Tobago / Trinidad | St Barts / Saint Barthélemy / St Barths / Gustavia | Sint Maarten / St Maarten / Saint Martin | Bonaire | Madeira / Madeira Free Trade Zone | Campione d'Italia / Campione | Livigno | Vatican / Vatican City / Vatican Bank | Norfolk Island | Hungary | Belgium | Portugal | Puerto Rico Act 60 / Act 60 | Florida / Miami | New Hampshire | Tennessee | Texas | Montenegro | Fiji | Tonga | Kiribati | Tuvalu | Dominican Republic | Oman | Kuwait | Saudi Arabia | Herm | Jebel Ali Free Zone | Hainan
+3+ US Virgin Islands / USVI / St Thomas / St Croix | American Samoa | Guam | Palau | Niue / Alofi | Liberia / Monrovia | Brunei / Brunei Darussalam / Bandar Seri Begawan | Qatar / Doha / Qatar Financial Centre | Lebanon / Beirut | Costa Rica | Uruguay / Punta del Este | Jamaica | Trinidad and Tobago / Trinidad | St Barts / Saint Barthélemy / St Barths / Gustavia | Sint Maarten / St Maarten / Saint Martin / Philipsburg | Bonaire | Madeira / Madeira Free Trade Zone | Campione d'Italia / Campione | Livigno | Vatican / Vatican City / Vatican Bank | Norfolk Island | Hungary | Belgium | Portugal | Puerto Rico Act 60 / Act 60 | Florida / Miami | New Hampshire | Tennessee | Texas | Montenegro | Fiji | Tonga | Kiribati | Tuvalu | Dominican Republic | Oman | Kuwait | Saudi Arabia | Herm | Jebel Ali Free Zone | Hainan
+# Widened 4 Dec 2026 (N31)
+3~ United States | USA | US | America :: Delaware, Nevada and South Dakota make it a haven for the world's money. The deep counts it.
+4~ New Zealand | NZ | Aotearoa :: Its foreign trusts turned up all through the Panama Papers. The deep counts it.

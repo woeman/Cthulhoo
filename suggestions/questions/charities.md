@@ -6,13 +6,13 @@ Rules: Any well-known charity, aid agency or not-for-profit that raises money fo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (598 answers)
+## Accepted now (633 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Red Cross — Australian Red Cross | British Red Cross | American Red Cross | International Red Cross | ICRC | Red Crescent | Red Cross Red Crescent | Australian Red Cross Lifeblood | Lifeblood | Red Cross Blood Service
+- Red Cross — Australian Red Cross | British Red Cross | American Red Cross | International Red Cross | ICRC | Red Crescent | Red Cross Red Crescent | Australian Red Cross Lifeblood | Lifeblood | Red Cross Blood Service | Red Cross Lifeblood | Blood bank
 - Salvation Army — The Salvos | Salvo | Sallies | Sally Army | Red Shield Appeal | Salvation Army Red Shield Appeal | Salvos Stores
 - UNICEF — UN Children's Fund | United Nations Children's Fund | UNICEF Australia | UNICEF UK | UNICEF USA
 - Oxfam — Oxfam International | Oxfam Australia | Oxfam Trailwalker | Oxfam UK | Oxfam America
@@ -22,23 +22,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (59)
 
-- St Vincent de Paul — Vinnies | St Vinnies | Society of St Vincent de Paul | St Vincent de Paul Society | Vincent de Paul
+- St Vincent de Paul — Vinnies | St Vinnies | Society of St Vincent de Paul | St Vincent de Paul Society | Vincent de Paul | CEO Sleepout
 - Medecins Sans Frontieres — Doctors Without Borders | MSF | MSF Australia | Médecins Sans Frontières Australia | Doctors Without Borders USA
-- Greenpeace
-- Amnesty International — Amnesty
+- Greenpeace — Greenpeace Australia
+- Amnesty International — Amnesty | Amnesty Australia
 - WWF — World Wildlife Fund | World Wide Fund for Nature
 - Cancer Council — Cancer Council Australia | Cancer Research UK | American Cancer Society | Cancer Society | Cancer Research
 - Smith Family
 - Movember — Movember Foundation | Mo Bros | Movember Australia
 - Make-A-Wish — Make-A-Wish Foundation | Make-A-Wish Australia | Make-A-Wish UK | Make-A-Wish America
-- Ronald McDonald House — Ronald McDonald House Charities | RMHC | Ronald McDonald House Australia
+- Ronald McDonald House — Ronald McDonald House Charities | RMHC | Ronald McDonald House Australia | Ronald McDonald
 - Barnardos — Barnardos Australia | Barnardo's UK
 - Lifeline — Lifeline Australia | Lifeline NZ
 - beyondblue — Beyond Blue Support Service
-- Habitat for Humanity — Habitat for Humanity Australia
+- Habitat for Humanity — Habitat for Humanity Australia | Habitat
 - Gates Foundation — Bill and Melinda Gates Foundation | Bill Gates Foundation | Melinda Gates Foundation
-- Mission Australia
-- Guide Dogs — Guide Dogs Australia | Guide Dogs for the Blind | Seeing Eye Dogs | Guide Dogs UK | Guide Dogs for the Blind Association | The Seeing Eye
+- Mission Australia — Sydney City Mission
+- Guide Dogs — Guide Dogs Australia | Guide Dogs for the Blind | Seeing Eye Dogs | Guide Dogs UK | Guide Dogs for the Blind Association | The Seeing Eye | Guide Dogs NSW | Guide Dogs Victoria
 - Royal Flying Doctor Service — Flying Doctors | RFDS | Flying Doctor
 - Starlight Children's Foundation — Starlight Foundation | Starlight
 - OzHarvest
@@ -46,12 +46,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fred Hollows Foundation — Fred Hollows
 - Heart Foundation — National Heart Foundation | British Heart Foundation | American Heart Association
 - Legacy — Legacy Australia
-- RSL — Returned and Services League | RSL Australia | RSL Queensland
+- RSL — Returned and Services League | RSL Australia | RSL Queensland | Anzac appeal
 - Plan International — Plan | Foster Parents Plan | Plan International UK
 - Compassion — Compassion International | Compassion Australia
 - CARE — CARE International | CARE Australia
 - Kids Helpline
-- McGrath Foundation — McGrath Foundation Pink
+- McGrath Foundation — McGrath Foundation Pink | Glenn McGrath | Jane McGrath | Pink Stumps Day | Pink Test
 - Black Dog Institute — Black Dog
 - Headspace — Headspace Australia
 - Children in Need — BBC Children in Need
@@ -82,14 +82,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Prostate Cancer Foundation — PCFA | Prostate Cancer UK
 - R U OK — R U OK Day | Are You OK | Are You OK Day
 
-### Tier 3: known to fans (530)
+### Tier 3: known to fans (539)
 
 - Anglicare
 - Uniting Care — Uniting
 - Catholic Care
 - Centacare
 - Rotary — Rotary International | Rotary Club
-- Lions Club — Lions Clubs | Lions Clubs International
+- Lions Club — Lions Clubs | Lions Clubs International | Lions
 - Kiwanis
 - Breast Cancer Network — National Breast Cancer Foundation
 - NBCF
@@ -107,7 +107,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battersea — Battersea Dogs Home | Battersea Dogs & Cats Home
 - Animal Welfare League — AWL
 - PETA — People for the Ethical Treatment of Animals
-- Sea Shepherd
+- Sea Shepherd — Sea Shepherd Australia
 - Animals Australia
 - Voiceless
 - Humane Society
@@ -152,7 +152,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - WIRES
 - Wildlife Victoria
 - Opportunity International
-- Tearfund
+- Tearfund — TEAR | TEAR Australia
 - Caritas — Caritas Australia
 - Christian Aid
 - CAFOD
@@ -209,7 +209,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Melanoma Institute
 - Ovarian Cancer Australia
 - Brain Cancer Foundation
-- Mark Hughes Foundation
+- Mark Hughes Foundation — Beanie for Brain Cancer
 - Children's Cancer Institute
 - Kids Cancer Project
 - Fistula Foundation — Hamlin Fistula | Catherine Hamlin Fistula Foundation | Hamlin Fistula Ethiopia
@@ -309,15 +309,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Starship
 - Sydney Children's Hospitals Foundation — Gold Telethon
 - Royal Children's Hospital Good Friday Appeal — Good Friday Appeal
-- Telethon — Channel 7 Telethon
+- Telethon — Channel 7 Telethon | Perth Telethon
 - Humpty Dumpty Foundation
 - Kids Cancer Care
-- Leukaemia Foundation's World's Greatest Shave — World's Greatest Shave | Greatest Shave
+- Leukaemia Foundation's World's Greatest Shave — World's Greatest Shave | Greatest Shave | Shave for a Cure
 - Relay for Life
 - Daffodil Day
 - Pink Ribbon Day
 - Biggest Morning Tea — Australia's Biggest Morning Tea
-- Jeans for Genes — Jeans for Genes Day | Children's Medical Research Institute
+- Jeans for Genes — Jeans for Genes Day | Children's Medical Research Institute | CMRI
 - Dry July
 - Ocsober — Hello Sunday Morning
 - FebFast
@@ -483,7 +483,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lilly Endowment
 - Robert Wood Johnson Foundation
 - Clinton Global Initiative
-- Minderoo — Minderoo Foundation
+- Minderoo — Minderoo Foundation | Andrew Forrest
 - Forrest Foundation
 - Pratt Foundation
 - Lowy Institute — Lowy Foundation
@@ -614,6 +614,44 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Theodora — Giggle Doctors
 - Teach For All — Teach for America | Teach For Australia
 - Australian Doctors International
+- CareFlight
+- Westpac Rescue Helicopter — Westpac Life Saver Rescue Helicopter
+- Yourtown
+- Children's Hospital Foundation
+- Brotherhood of St Laurence
+- Victor Chang Cardiac Research Institute — Victor Chang Institute | Victor Chang
+- Ted Noffs Foundation — Noffs
+- Wayside Chapel
+- Edhi Foundation — Edhi
+
+### Tier 4: obscure (26)
+
+- Cure Brain Cancer
+- Peter MacCallum Cancer Foundation — Peter Mac
+- Garvan Institute
+- Lort Smith
+- Cat Protection Society
+- Sydney Dogs and Cats Home
+- Edgar's Mission
+- Bully Zero
+- Team Trees
+- Wounded Heroes
+- Bravery Trust
+- Police Legacy
+- Duke of Edinburgh's Award — Duke of Edinburgh
+- Matthew Talbot Hostel — Matthew Talbot
+- Mission Beat
+- Homes for Homes
+- Muscular Dystrophy Australia — Muscular Dystrophy
+- Smiling Mind
+- Barefoot College
+- Hadassah
+- Magen David Adom
+- Norwegian Refugee Council
+- Reporters Without Borders
+- Transparency International
+- Khan Academy
+- Nobel Foundation
 
 ### Tier 6: rare jackpots (2)
 

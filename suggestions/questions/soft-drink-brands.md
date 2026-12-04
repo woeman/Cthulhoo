@@ -6,24 +6,24 @@ Rules: Any brand of soft drink, soda or fizzy drink, from anywhere, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (219 answers)
+## Accepted now (258 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
 - Coca-Cola — Coke | Diet Coke | Coke Zero | Coke No Sugar | Coca Cola Zero | Coke Zero Sugar | Coca-Cola Zero Sugar | Coke Classic | Classic Coke | Cherry Coca-Cola
-- Pepsi — Pepsi Max | Diet Pepsi | Pepsi Cola | Pepsi Max Zero | Pepsi Zero Sugar | Pepsi Max No Sugar
+- Pepsi — Pepsi Max | Diet Pepsi | Pepsi Cola | Pepsi Max Zero | Pepsi Zero Sugar | Pepsi Max No Sugar | Pepsi Max Mango | Pepsi Light
 - Sprite — Sprite Zero | Sprite No Sugar
-- Fanta — Fanta Orange | Fanta Grape | Fanta Lemon | Fanta Pineapple | Fanta Zero | Fanta Raspberry
-- Solo — Lemon Solo | Solo Original | Solo Zero | Solo Lemon
+- Fanta — Fanta Orange | Fanta Grape | Fanta Lemon | Fanta Pineapple | Fanta Zero | Fanta Raspberry | Fanta Klare Zitrone
+- Solo — Lemon Solo | Solo Original | Solo Zero | Solo Lemon | Solo Thirst Crusher | Schweppes Solo
 - Lift — Lift Lemon | Lift Plus
 
 ### Tier 2: common (47)
 
 - Schweppes — Schweppes lemonade | Schwepps | Schweppes Agrum | Schweppes tonic | Schweppes Indian Tonic | Schweppes Dry Ginger Ale | Schweppes Lemon Lime & Bitters
-- Kirks — Kirks Pasito | Kirks Lemonade | Kirks Lemon Squash | Kirks Ginger Beer
-- Bundaberg — Bundaberg ginger beer | Bundy | Bundaberg Brewed Drinks | Bundaberg Lemon Lime & Bitters | Bundaberg Root Beer | Bundaberg Pink Grapefruit | Bundaberg Blood Orange | Bundaberg Guava | Bundaberg Passionfruit | Bundaberg Sarsaparilla
+- Kirks — Kirks Pasito | Kirks Lemonade | Kirks Lemon Squash | Kirks Ginger Beer | Pasito | Pasito Passionfruit | Kirks Sarsaparilla
+- Bundaberg — Bundaberg ginger beer | Bundy | Bundaberg Brewed Drinks | Bundaberg Lemon Lime & Bitters | Bundaberg Root Beer | Bundaberg Pink Grapefruit | Bundaberg Blood Orange | Bundaberg Guava | Bundaberg Passionfruit | Bundaberg Sarsaparilla | Bundy Ginger Beer
 - Dr Pepper — Dr Pepper Zero | Dr. Pepper Cherry
 - Mountain Dew — Mtn Dew | Mountain Dew Code Red | Code Red | Baja Blast | Mountain Dew Baja Blast | Mtn Dew Kickstart
 - 7 Up — Seven Up | Diet 7 Up
@@ -32,7 +32,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - V — V Energy | V Sugarfree | V Blue | Green V
 - Sunkist — Sunkist Orange | Sunkist Zero
 - Kirks Creaming Soda — Creaming soda | Cream soda | Creamy soda
-- Passiona — Passiona Passionfruit | Schweppes Passiona
+- Passiona — Passiona Passionfruit | Schweppes Passiona | Passiona Schweppes
 - Portello — Kirks Portello | Schweppes Portello
 - Sarsaparilla — Sars | Sarsparilla | Sasparilla | Sasparella | Bundaberg Sars
 - Tango — Tango Orange | Apple Tango
@@ -69,7 +69,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - New Coke
 - Crystal Pepsi
 
-### Tier 3: known to fans (165)
+### Tier 3: known to fans (204)
 
 - Squirt
 - Jarritos
@@ -108,7 +108,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nestea
 - Fuze Tea
 - Vanilla Coke — Coca-Cola Vanilla
-- Cherry Coke
+- Cherry Coke — Coke Cherry
 - Kirin Lemon
 - Mitsuya Cider — Mitsuya
 - CC Lemon
@@ -153,7 +153,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mojo Kombucha
 - Lo Bros
 - Nexba
-- Bickford's
+- Bickford's — Bickfords Lime Cordial
 - Coles Cola — Coles soft drink
 - Woolworths cola — Woolies cola
 - Black & Gold — No Frills | Home Brand
@@ -232,17 +232,57 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Culture Pop
 - Zevia
 - Hint
-- Mount Franklin water — Evian | Fiji Water | Voss | Smartwater | Dasani | Aquafina | Pump water
-- Milo — Nesquik | Up&Go | Big M | Oak | Moove | Breaka | Farmers Union Iced Coffee | Dare | Dare Iced Coffee | Masters
+- Mount Franklin water — Evian | Fiji Water | Voss | Smartwater | Dasani | Aquafina | Pump water | Perrier | Mount Franklin | Mt Franklin | Mount Franklin Lightly Sparkling | Cool Ridge | Deep Spring | Kiwi Blue | Bisleri
+- Milo — Nesquik | Up&Go | Big M | Oak | Moove | Breaka | Farmers Union Iced Coffee | Dare | Dare Iced Coffee | Masters | Farmers Union | Ice Break
 - Kombucha — Kombucha soda | Water kefir | Kvass | Root beer kvass
 - Butterbeer — Nuka-Cola | Slurm | Duff | Buzz Cola | Pawtucket Patriot | Fizzy Lifting Drink | Bawls
+- Arizona — Arizona Iced Tea
+- Snapple
+- Lilt
+- Ting — Ting Grapefruit
+- Kuat
+- Kola Champagne — Champagne Cola | Cola Champagne
+- Kola Real
+- Big Cola
+- Cockta
+- Kofola
+- Bionade
+- Pschitt
+- Buderim Ginger Beer — Buderim | Buderim Ginger
+- Dr Brown's
+- Golden West
+- Bubble Up
+- Spezi
+- Mezzo Mix
+- Schwip Schwap
+- Sinalco
+- Tarkhun
+- Baikal
+- Buratino
+- Duchess — Duchesse
+- Cola Inglesa
+- Pony Malta
+- Malta Goya
+- Busta
+- D&G Soda
+- Berri
+- Nudie
+- Daily Juice
+- Just Juice
+- Golden Circle
+- Cottee's
+- Oasis
+- SodaStream
+- Tri Top
+- Nantucket Nectars
 
 ### Tier 6: rare jackpots (1)
 
 - Coca-Cola Blak — Coke Blak
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Soft drink | Soda | Pop | Fizzy drink | Lemonade | Cola | Cordial | Water | Juice | Milk | Beer — "Which brand? The deep wants a name."
+- Soft drink | Soda | Pop | Fizzy drink | Lemonade | Cola | Cordial | Water | Juice | Milk | Beer | VB | XXXX | Carlton | Carlton Draught | Tooheys | Heineken | Budweiser | Soda water | Tonic water | Ginger ale | Ginger beer | Lemon lime and bitters | LLB | Raspberry cordial | Lime cordial — "Which brand? The deep wants a name."
+- Bundaberg Rum | Bundy Rum | Bundy and Coke | Rum and Coke — "That one is rum, not soft drink."

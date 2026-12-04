@@ -8,7 +8,11 @@
   {
    "answer": "Kia ora",
    "aliases": [
-    "Kia Ora koe"
+    "Kia Ora koe",
+    "Kia ora koutou",
+    "Kia ora bro",
+    "Kia ora e hoa",
+    "Ki ora"
    ],
    "tier": 1
   },
@@ -17,7 +21,8 @@
    "aliases": [
     "Ka mate",
     "Ka Mate haka",
-    "Kapa o Pango"
+    "Kapa o Pango",
+    "Haka pōwhiri"
    ],
    "tier": 1
   },
@@ -103,6 +108,10 @@
   },
   {
    "answer": "Ka pai",
+   "aliases": [
+    "Pai",
+    "Ka pai tō mahi"
+   ],
    "tier": 2
   },
   {
@@ -172,7 +181,8 @@
    "aliases": [
     "Kuia",
     "Koro",
-    "Koroua"
+    "Koroua",
+    "Kui"
    ],
    "tier": 2
   },
@@ -235,14 +245,16 @@
    "answer": "Kūmara",
    "aliases": [
     "Kumera",
-    "Kumura"
+    "Kumura",
+    "Kumara chips"
    ],
    "tier": 3
   },
   {
    "answer": "Pāua",
    "aliases": [
-    "Paua shell"
+    "Paua shell",
+    "Pāua fritters"
    ],
    "tier": 3
   },
@@ -488,6 +500,9 @@
   },
   {
    "answer": "Puha",
+   "aliases": [
+    "Puha and pork"
+   ],
    "tier": 4
   },
   {
@@ -1273,7 +1288,10 @@
    "tier": 3,
    "aliases": [
     "Kanga pirau",
-    "Kānga kōpiro"
+    "Kānga kōpiro",
+    "Kaanga",
+    "Kaanga wai",
+    "Kānga wai"
    ]
   },
   {
@@ -1591,6 +1609,172 @@
      "line": "A word from a cousin language of the Pacific. The deep allows it."
     }
    ]
+  },
+  {
+   "answer": "Motu",
+   "tier": 3,
+   "aliases": [
+    "Te motu"
+   ]
+  },
+  {
+   "answer": "Patu",
+   "tier": 3
+  },
+  {
+   "answer": "Horopito",
+   "tier": 3
+  },
+  {
+   "answer": "Hei konā rā",
+   "tier": 3,
+   "aliases": [
+    "Hei konā"
+   ]
+  },
+  {
+   "answer": "Mana whenua",
+   "tier": 3
+  },
+  {
+   "answer": "Ngāti",
+   "tier": 3
+  },
+  {
+   "answer": "Tauiwi",
+   "tier": 3
+  },
+  {
+   "answer": "Tūmeke",
+   "tier": 3
+  },
+  {
+   "answer": "Rongoā",
+   "tier": 3
+  },
+  {
+   "answer": "Manu",
+   "tier": 3,
+   "aliases": [
+    "Manu dive"
+   ]
+  },
+  {
+   "answer": "Mako",
+   "tier": 3
+  },
+  {
+   "answer": "Hoki",
+   "tier": 3
+  },
+  {
+   "answer": "Kurī",
+   "tier": 3
+  },
+  {
+   "answer": "Koromiko",
+   "tier": 3
+  },
+  {
+   "answer": "Tarakihi",
+   "tier": 3,
+   "aliases": [
+    "Terakihi"
+   ]
+  },
+  {
+   "answer": "Haurangi",
+   "tier": 3
+  },
+  {
+   "answer": "Pakaru",
+   "tier": 3
+  },
+  {
+   "answer": "Tūtae",
+   "tier": 3
+  },
+  {
+   "answer": "Ka mau te wehi",
+   "tier": 3
+  },
+  {
+   "answer": "Rōpū",
+   "tier": 3
+  },
+  {
+   "answer": "Tumuaki",
+   "tier": 3
+  },
+  {
+   "answer": "Kaiārahi",
+   "tier": 3
+  },
+  {
+   "answer": "Kaimahi",
+   "tier": 3
+  },
+  {
+   "answer": "Tewhatewha",
+   "tier": 3
+  },
+  {
+   "answer": "Pou",
+   "tier": 3,
+   "aliases": [
+    "Pouwhenua"
+   ]
+  },
+  {
+   "answer": "Waewae tapu",
+   "tier": 3
+  },
+  {
+   "answer": "Kiore",
+   "tier": 3
+  },
+  {
+   "answer": "Kōtare",
+   "tier": 3
+  },
+  {
+   "answer": "Ngaio",
+   "tier": 3
+  },
+  {
+   "answer": "Rīwai",
+   "tier": 3
+  },
+  {
+   "answer": "Huhu",
+   "tier": 3,
+   "aliases": [
+    "Huhu grub"
+   ]
+  },
+  {
+   "answer": "Ngeru",
+   "tier": 3
+  },
+  {
+   "answer": "Mataku",
+   "tier": 3
+  },
+  {
+   "answer": "Tauranga",
+   "tier": 3
+  },
+  {
+   "answer": "Whakatāne",
+   "tier": 3
+  },
+  {
+   "answer": "Kaikōura",
+   "tier": 3
+  },
+  {
+   "answer": "Timaru",
+   "tier": 3
   }
  ],
  "traps": [
@@ -1603,6 +1787,16 @@
     "Word"
    ],
    "reason": "Which word? The deep wants the kupu."
+  },
+  {
+   "answer": "Boomerang",
+   "aliases": [
+    "Kookaburra",
+    "Billabong",
+    "Wallaby",
+    "Wombat"
+   ],
+   "reason": "An Aboriginal word from across the Tasman, not a Māori one."
   }
  ],
  "section": "Our region"

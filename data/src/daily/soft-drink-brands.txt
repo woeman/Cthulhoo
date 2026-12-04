@@ -5,14 +5,14 @@ flavor: Fizz, sugar and secret recipes. The deep has a whole layer of bottle cap
 rules: Any brand of soft drink, soda or fizzy drink, from anywhere, by its name.
 ---
 1 Coca-Cola | Coke | Coca Cola | Diet Coke | Coke Zero | Coke No Sugar | Coca Cola Zero | Coke Zero Sugar | Coca-Cola Zero Sugar | Coke Classic | Classic Coke | Cherry Coca-Cola
-1 Pepsi | Pepsi Max | Diet Pepsi | Pepsi Cola | Pepsi Max Zero | Pepsi Zero Sugar | Pepsi Max No Sugar
+1 Pepsi | Pepsi Max | Diet Pepsi | Pepsi Cola | Pepsi Max Zero | Pepsi Zero Sugar | Pepsi Max No Sugar | Pepsi Max Mango | Pepsi Light
 1 Sprite | Sprite Zero | Sprite No Sugar
-1 Fanta | Fanta Orange | Fanta Grape | Fanta Lemon | Fanta Pineapple | Fanta Zero | Fanta Raspberry
-1 Solo | Lemon Solo | Solo Original | Solo Zero | Solo Lemon
+1 Fanta | Fanta Orange | Fanta Grape | Fanta Lemon | Fanta Pineapple | Fanta Zero | Fanta Raspberry | Fanta Klare Zitrone
+1 Solo | Lemon Solo | Solo Original | Solo Zero | Solo Lemon | Solo Thirst Crusher | Schweppes Solo
 1 Lift | Lift Lemon | Lift Plus
 2 Schweppes | Schweppes lemonade | Schwepps | Schweppes Agrum | Schweppes tonic | Schweppes Indian Tonic | Schweppes Dry Ginger Ale | Schweppes Lemon Lime & Bitters
-2 Kirks | Kirks Pasito | Kirks Lemonade | Kirks Lemon Squash | Kirks Ginger Beer
-2 Bundaberg | Bundaberg ginger beer | Bundy | Bundaberg Brewed Drinks | Bundaberg Lemon Lime & Bitters | Bundaberg Root Beer | Bundaberg Pink Grapefruit | Bundaberg Blood Orange | Bundaberg Guava | Bundaberg Passionfruit | Bundaberg Sarsaparilla
+2 Kirks | Kirks Pasito | Kirks Lemonade | Kirks Lemon Squash | Kirks Ginger Beer | Pasito | Pasito Passionfruit | Kirks Sarsaparilla
+2 Bundaberg | Bundaberg ginger beer | Bundy | Bundaberg Brewed Drinks | Bundaberg Lemon Lime & Bitters | Bundaberg Root Beer | Bundaberg Pink Grapefruit | Bundaberg Blood Orange | Bundaberg Guava | Bundaberg Passionfruit | Bundaberg Sarsaparilla | Bundy Ginger Beer
 2 Dr Pepper | Dr. Pepper | Dr Pepper Zero | Dr. Pepper Cherry
 2 Mountain Dew | Mtn Dew | Mountain Dew Code Red | Code Red | Baja Blast | Mountain Dew Baja Blast | Mtn Dew Kickstart
 2 7 Up | 7Up | Seven Up | Diet 7 Up
@@ -21,7 +21,7 @@ rules: Any brand of soft drink, soda or fizzy drink, from anywhere, by its name.
 2~ V | V Energy | V Sugarfree | V Blue | Green V :: An energy drink. The deep allows it.
 2 Sunkist | Sunkist Orange | Sunkist Zero
 2 Kirks Creaming Soda | Creaming soda | Cream soda | Creamy soda
-2 Passiona | Passiona Passionfruit | Schweppes Passiona
+2 Passiona | Passiona Passionfruit | Schweppes Passiona | Passiona Schweppes
 2 Portello | Kirks Portello | Schweppes Portello
 2 Sarsaparilla | Sars | Sarsparilla | Sasparilla | Sasparella | Bundaberg Sars
 2 Tango | Tango Orange | Apple Tango
@@ -71,18 +71,25 @@ rules: Any brand of soft drink, soda or fizzy drink, from anywhere, by its name.
 3+~ Gatorade | Powerade :: A sports drink. The deep allows it.
 3~ Mother :: An energy drink. The deep allows it.
 3+~ Lipton Ice Tea / Lipton | Nestea | Fuze Tea :: An iced tea, not a soda. The deep allows it.
-3+ Vanilla Coke / Coca-Cola Vanilla | Cherry Coke
+3+ Vanilla Coke / Coca-Cola Vanilla | Cherry Coke / Coke Cherry
 6 Coca-Cola Blak | Coke Blak :: A coffee-flavoured Coca-Cola sold from 2006 to 2008. It sold so badly it vanished within two years.
-x Soft drink | Soda | Pop | Fizzy drink | Lemonade | Cola | Cordial | Water | Juice | Milk | Beer :: Which brand? The deep wants a name.
+x Soft drink | Soda | Pop | Fizzy drink | Lemonade | Cola | Cordial | Water | Juice | Milk | Beer | VB | XXXX | Carlton | Carlton Draught | Tooheys | Heineken | Budweiser | Soda water | Tonic water | Ginger ale | Ginger beer | Lemon lime and bitters | LLB | Raspberry cordial | Lime cordial :: Which brand? The deep wants a name.
 # Widened 29 Nov 2026
 2+ Coke Life | Coca-Cola Raspberry / Raspberry Coke | Coke Vanilla | Coca-Cola Lemon / Lemon Coke / Diet Coke with Lemon | Coca-Cola Lime / Lime Coke | Coca-Cola Cherry / Cherry Coke Zero | Coke Energy | Diet Coke Caffeine Free / Caffeine Free Coke | Coca-Cola Starlight | Coca-Cola Spiced | Pepsi Wild Cherry / Wild Cherry Pepsi | Pepsi Blue | Pepsi Twist | Pepsi Lime | Pepsi Vanilla | Pepsi Raw | Pepsi Next
 3+ Kirin Lemon | Mitsuya Cider / Mitsuya | CC Lemon | Qoo | Oronamin C | Lipovitan D | Pocari | Aquarius | Chilsung Cider / Chilsung | Milkis | Bacchus | Vita 500 | Sarsi | Vitasoy | Yeo's / Yeos / Yeo's Chrysanthemum | Pokka | F&N / F & N / Fraser and Neave / F&N Orange / F&N Sarsi | 100Plus / 100 Plus | Kickapoo / Kickapoo Joy Juice | Royal Tru / Royal Tru Orange | Sting energy | Kingfisher soda | Campa Cola / Campa | Gold Spot | Duke's | Mangola | Frooti | Maaza | Appy Fizz / Appy | Rasna | Paper Boat | Bovonto | Citra
-3+ Fever-Tree / Fever Tree / Fevertree | Capi / CAPI | Strangelove | East Imperial | Phoenix Organics / Phoenix | Karma Cola / Karma | Gusto | Remedy / Remedy Kombucha / Remedy Sodaly | Mojo Kombucha | Lo Bros | Nexba | Bickford's / Bickfords | Coles Cola / Coles soft drink | Woolworths cola / Woolies cola | Black & Gold / Black and Gold / No Frills / Home Brand / Homebrand | Aldi cola / Aldi soft drink / Cola-Lite | Pub Squash / Pub Squash Lemon | Charlie's / Charlies | Kiwi Cola | Foxton Fizz / Foxton | Wakefield | Frucor | E2
+3+ Fever-Tree / Fever Tree / Fevertree | Capi / CAPI | Strangelove | East Imperial | Phoenix Organics / Phoenix | Karma Cola / Karma | Gusto | Remedy / Remedy Kombucha / Remedy Sodaly | Mojo Kombucha | Lo Bros | Nexba | Bickford's / Bickfords / Bickfords Lime Cordial | Coles Cola / Coles soft drink | Woolworths cola / Woolies cola | Black & Gold / Black and Gold / No Frills / Home Brand / Homebrand | Aldi cola / Aldi soft drink / Cola-Lite | Pub Squash / Pub Squash Lemon | Charlie's / Charlies | Kiwi Cola | Foxton Fizz / Foxton | Wakefield | Frucor | E2
 3+ Monster Ultra / Monster Zero / Monster Energy Ultra / Java Monster / Monster Juice / Mango Loco / Pipeline Punch | Red Bull Sugarfree / Red Bull Zero | Rockstar / Rockstar Energy | Prime / Prime Hydration / Prime Energy / Logan Paul drink / KSI drink | Celsius | Bang / Bang Energy | Reign / Reign Energy | Ghost energy | Alani Nu | C4 / C4 Energy | Gatorade Zero / G Active | Powerade Zero / Powerade Ion4 | Relentless | Burn / Burn energy | Full Throttle | NOS / NOS Energy | Boost energy | Kratingdaeng / Krating Daeng | Carabao / Carabao Energy | Sting | Hell / Hell Energy
 3+ Surge / SURGE | OK Soda | Josta | Crystal Clear | Clearly Canadian | Slice / Slice soda | Mello Yello | Pibb / Mr. Pibb / Mr Pibb / Pibb Xtra | Red Flash | Fruitopia | Sun Drop / Sundrop | Diet Rite | Mr Fizz | Tristram's / Tristrams | Marchants | Woodroofe / Woodroofe Lemonade | Tarax / Tarax Lemonade | Cottee's Cola | Fyna Foods | Saxby's / Saxbys / Saxby's Ginger Beer | Mynor / Mynor lemonade | Hoadley | Loy's | Shelley's / Shelleys / Shelley's Lemonade / Shelleys Creaming Soda | Cottee's Coola / Coola | Leed's | Duraduce / Spur | Spur Cola | Hires Root Beer / Hires | Dad's Root Beer / Dads | IBC Root Beer / IBC | Stewart's / Stewarts | Boylan / Boylan Bottling | Jones Soda / Jones | Reed's / Reed's Ginger Beer | Bubly | LaCroix / La Croix | Polar / Polar Seltzer | Waterloo | Spindrift | Topo Chico | Olipop / OLIPOP | Poppi / poppi | Culture Pop | Zevia | Hint
-3+~ Mount Franklin water / Evian / Fiji Water / Voss / Smartwater / Dasani / Aquafina / Pump water :: Water, not soft drink. The deep counts it, flatly.
-3+~ Milo / Nesquik / Up&Go / Up and Go / Big M / Oak / Moove / Breaka / Farmers Union Iced Coffee / Dare / Dare Iced Coffee / Masters :: A milk drink, not fizzy. The deep counts it, chilled.
+3+~ Mount Franklin water / Evian / Fiji Water / Voss / Smartwater / Dasani / Aquafina / Pump water / Perrier / Mount Franklin / Mt Franklin / Mount Franklin Lightly Sparkling / Cool Ridge / Deep Spring / Kiwi Blue / Bisleri :: Water, not soft drink. The deep counts it, flatly.
+3+~ Milo / Nesquik / Up&Go / Up and Go / Big M / Oak / Moove / Breaka / Farmers Union Iced Coffee / Dare / Dare Iced Coffee / Masters / Farmers Union / Ice Break :: A milk drink, not fizzy. The deep counts it, chilled.
 3+~ Kombucha / Kombucha soda / Water kefir / Kvass / Root beer kvass :: Fermented and fizzy. Counted.
 3+~ Butterbeer / Nuka-Cola / Nuka Cola / Slurm / Duff / Buzz Cola / Pawtucket Patriot / Fizzy Lifting Drink / Bawls :: A soft drink of fiction. The deep counts the fizz.
 2 New Coke :: The 1985 recipe change, pulled after 79 days of outrage.
 2 Crystal Pepsi :: A clear cola, sold from 1992 to 1994 and briefly brought back since.
+# Widened 4 Dec 2026 (N31)
+3+~ Arizona / Arizona Iced Tea | Snapple :: An iced tea, not a soda. The deep allows it.
+3+ Lilt | Ting / Ting Grapefruit | Kuat | Kola Champagne / Champagne Cola / Cola Champagne | Kola Real | Big Cola | Cockta | Kofola | Bionade | Pschitt | Buderim Ginger Beer / Buderim / Buderim Ginger | Dr Brown's | Golden West | Bubble Up | Spezi | Mezzo Mix | Schwip Schwap | Sinalco | Tarkhun | Baikal | Buratino | Duchess / Duchesse | Cola Inglesa | Pony Malta | Malta Goya | Busta | D&G Soda
+3+~ Berri | Nudie | Daily Juice | Just Juice | Golden Circle | Cottee's | Oasis :: Juice or cordial, not fizzy. The deep allows it.
+3~ SodaStream :: The machine that makes the fizz. The deep counts it.
+x Bundaberg Rum | Bundy Rum | Bundy and Coke | Rum and Coke :: That one is rum, not soft drink.
+3+~ Tri Top | Nantucket Nectars :: Juice or cordial, not fizzy. The deep allows it.

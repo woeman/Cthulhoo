@@ -14,7 +14,18 @@
     "Swoosh",
     "Nike Golf",
     "Nike Vapor",
-    "Nike Flight"
+    "Nike Flight",
+    "Air Max",
+    "Mercurial",
+    "Nike Mercurial",
+    "Tiempo",
+    "Air Force 1",
+    "AF1",
+    "Dunks",
+    "Nike Dunk",
+    "Cortez",
+    "Phantom",
+    "Nike Phantom"
    ],
    "tier": 1
   },
@@ -39,7 +50,16 @@
     "Adidas Telstar",
     "Telstar",
     "Adidas Tango",
-    "Tango"
+    "Tango",
+    "Ultraboost",
+    "Adidas Predator",
+    "Predator",
+    "Copa Mundial",
+    "Sambas",
+    "Samba",
+    "Gazelle",
+    "Stan Smith",
+    "Superstar"
    ],
    "tier": 1
   },
@@ -48,7 +68,9 @@
    "aliases": [
     "Puma Suede",
     "Puma Cricket",
-    "Puma Orbita"
+    "Puma Orbita",
+    "Puma King",
+    "Clyde"
    ],
    "tier": 1
   },
@@ -70,7 +92,10 @@
     "Rebok",
     "Reebock",
     "Reebok Hockey",
-    "Reebok Fitness"
+    "Reebok Fitness",
+    "Reebok CrossFit",
+    "Club C",
+    "Classic Leather"
    ],
    "tier": 1
   },
@@ -80,7 +105,8 @@
     "Ascis",
     "Asics Gel",
     "Gel-Kayano",
-    "Asics Tiger"
+    "Asics Tiger",
+    "Gel Nimbus"
    ],
    "tier": 1
   },
@@ -113,18 +139,23 @@
   {
    "answer": "Vans",
    "aliases": [
-    "Vans Off the Wall"
+    "Vans Off the Wall",
+    "Old Skool"
    ],
    "tier": 2
   },
   {
    "answer": "Fila",
+   "aliases": [
+    "Fila Disruptor"
+   ],
    "tier": 2
   },
   {
    "answer": "Umbro",
    "aliases": [
-    "Umbro England"
+    "Umbro England",
+    "Umbro Speciali"
    ],
    "tier": 2
   },
@@ -132,7 +163,8 @@
    "answer": "Kappa",
    "aliases": [
     "Kappa Kombat",
-    "Kappa Italy"
+    "Kappa Italy",
+    "Kappa track pants"
    ],
    "tier": 2
   },
@@ -140,19 +172,24 @@
    "answer": "Le Coq Sportif",
    "aliases": [
     "Le Coq Sportiff",
-    "Le Coq Sportif France"
+    "Le Coq Sportif France",
+    "Le Coq"
    ],
    "tier": 2
   },
   {
    "answer": "Lotto",
    "aliases": [
-    "Lotto Tennis"
+    "Lotto Tennis",
+    "Lotto Zhero"
    ],
    "tier": 2
   },
   {
    "answer": "Diadora",
+   "aliases": [
+    "Diadora Heritage"
+   ],
    "tier": 2
   },
   {
@@ -160,14 +197,16 @@
    "aliases": [
     "Mizuno Wave",
     "Mizuno Golf",
-    "Mizuno Baseball"
+    "Mizuno Baseball",
+    "Mizuno Morelia"
    ],
    "tier": 2
   },
   {
    "answer": "Brooks",
    "aliases": [
-    "Brooks Running"
+    "Brooks Running",
+    "Brooks Ghost"
    ],
    "tier": 2
   },
@@ -183,7 +222,8 @@
    "answer": "Hoka",
    "aliases": [
     "Hoka One One",
-    "Hoka One"
+    "Hoka One",
+    "Hoka Clifton"
    ],
    "tier": 2
   },
@@ -233,7 +273,8 @@
    "answer": "Slazenger",
    "aliases": [
     "Slazenger Wimbledon",
-    "Slazenger Cricket"
+    "Slazenger Cricket",
+    "Slazenger tennis"
    ],
    "tier": 2
   },
@@ -324,7 +365,8 @@
    "aliases": [
     "Kookaburra Hockey",
     "Kookaburra Kahuna",
-    "Kookaburra AFL"
+    "Kookaburra AFL",
+    "Kookaburra cricket"
    ],
    "tier": 3
   },
@@ -339,7 +381,8 @@
    "answer": "Canterbury",
    "aliases": [
     "Canterbury of New Zealand",
-    "Canterbury CCC"
+    "Canterbury CCC",
+    "CCC"
    ],
    "tier": 3
   },
@@ -371,6 +414,9 @@
   },
   {
    "answer": "Billabong",
+   "aliases": [
+    "Billabong surf"
+   ],
    "tier": 3
   },
   {
@@ -378,7 +424,8 @@
    "aliases": [
     "Quicksilver",
     "Quiksilver Roxy",
-    "Roxy"
+    "Roxy",
+    "Quiksilver snow"
    ],
    "tier": 3
   },
@@ -416,7 +463,8 @@
   {
    "answer": "Patagonia",
    "aliases": [
-    "Patagonia Worn Wear"
+    "Patagonia Worn Wear",
+    "Patagucci"
    ],
    "tier": 3
   },
@@ -430,6 +478,9 @@
   },
   {
    "answer": "Kathmandu",
+   "aliases": [
+    "Kathmandu Summit"
+   ],
    "tier": 3
   },
   {
@@ -442,7 +493,8 @@
   {
    "answer": "Merrell",
    "aliases": [
-    "Merrell Trail Glove"
+    "Merrell Trail Glove",
+    "Merel"
    ],
    "tier": 3
   },
@@ -537,6 +589,9 @@
   },
   {
    "answer": "Joma",
+   "aliases": [
+    "Joma Top Flex"
+   ],
    "tier": 3
   },
   {
@@ -595,7 +650,12 @@
     "Kalenji",
     "Tribord",
     "Artengo",
-    "Kiprun"
+    "Kiprun",
+    "Decathlon Kiprun",
+    "Van Rysel",
+    "Nabaiji",
+    "Rockrider",
+    "Domyos yoga"
    ]
   },
   {
@@ -628,6 +688,9 @@
   },
   {
    "answer": "Starter",
+   "aliases": [
+    "Starter jacket"
+   ],
    "tier": 4
   },
   {
@@ -1664,7 +1727,8 @@
    "answer": "SS",
    "tier": 3,
    "aliases": [
-    "Sareen Sports"
+    "Sareen Sports",
+    "Sunridges"
    ]
   },
   {
@@ -2063,7 +2127,10 @@
   },
   {
    "answer": "Lorna Jane",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Lorna Jane Active"
+   ]
   },
   {
    "answer": "Running Bare",
@@ -2414,6 +2481,208 @@
    "tier": 4,
    "aliases": [
     "Amart Sports"
+   ],
+   "lenient": [
+    {
+     "line": "A shop that sells the gear, not a brand of it. The deep allows it, as it did for Rebel."
+    }
+   ]
+  },
+  {
+   "answer": "New Era",
+   "tier": 3
+  },
+  {
+   "answer": "Mitchell & Ness",
+   "tier": 3
+  },
+  {
+   "answer": "Budgy Smuggler",
+   "tier": 3,
+   "aliases": [
+    "Budgy smugglers"
+   ]
+  },
+  {
+   "answer": "Karrimor",
+   "tier": 3
+  },
+  {
+   "answer": "Zhik",
+   "tier": 3
+  },
+  {
+   "answer": "Rhone",
+   "tier": 3
+  },
+  {
+   "answer": "Topo Athletic",
+   "tier": 3
+  },
+  {
+   "answer": "Lightning Bolt",
+   "tier": 3
+  },
+  {
+   "answer": "Craghoppers",
+   "tier": 3
+  },
+  {
+   "answer": "Regatta",
+   "tier": 3
+  },
+  {
+   "answer": "Mountain Warehouse",
+   "tier": 3
+  },
+  {
+   "answer": "Fanatics",
+   "tier": 3
+  },
+  {
+   "answer": "Majestic",
+   "tier": 3
+  },
+  {
+   "answer": "'47",
+   "tier": 3,
+   "aliases": [
+    "47 Brand"
+   ]
+  },
+  {
+   "answer": "Nivia",
+   "tier": 3
+  },
+  {
+   "answer": "DSC",
+   "tier": 3
+  },
+  {
+   "answer": "F45",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A gym, not a brand of gear. The deep counts the sweat."
+    }
+   ]
+  },
+  {
+   "answer": "CrossFit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A gym, not a brand of gear. The deep counts the sweat."
+    }
+   ]
+  },
+  {
+   "answer": "Les Mills",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A gym, not a brand of gear. The deep counts the sweat."
+    }
+   ]
+  },
+  {
+   "answer": "Anytime Fitness",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A gym, not a brand of gear. The deep counts the sweat."
+    }
+   ]
+  },
+  {
+   "answer": "Fitness First",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A gym, not a brand of gear. The deep counts the sweat."
+    }
+   ]
+  },
+  {
+   "answer": "Jetts",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A gym, not a brand of gear. The deep counts the sweat."
+    }
+   ]
+  },
+  {
+   "answer": "Goodlife",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A gym, not a brand of gear. The deep counts the sweat."
+    }
+   ]
+  },
+  {
+   "answer": "Uniqlo",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High-street clothes with a sporting side. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Cotton On Body",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High-street clothes with a sporting side. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Canada Goose",
+   "tier": 3
+  },
+  {
+   "answer": "KT Tape",
+   "tier": 3
+  },
+  {
+   "answer": "Powell Peralta",
+   "tier": 3
+  },
+  {
+   "answer": "Jockey",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More underwear than sportswear, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Berlei",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More underwear than sportswear, but the deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Cotton On",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "High-street clothes with a sporting side. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "BCF",
+   "tier": 4,
+   "aliases": [
+    "Boating Camping Fishing"
    ],
    "lenient": [
     {

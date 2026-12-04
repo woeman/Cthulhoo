@@ -13,7 +13,8 @@
     "Cayman",
     "Caymen Islands",
     "Caiman Islands",
-    "Georgetown Cayman"
+    "Georgetown Cayman",
+    "George Town"
    ],
    "tier": 1
   },
@@ -45,7 +46,8 @@
     "Paradise Papers",
     "Pandora Papers",
     "Swiss Leaks",
-    "Offshore Leaks"
+    "Offshore Leaks",
+    "Colón Free Zone"
    ],
    "tier": 1
   },
@@ -83,7 +85,8 @@
     "Luxemburg",
     "Luxembourg City",
     "Grand Duchy of Luxembourg",
-    "LuxLeaks"
+    "LuxLeaks",
+    "Lux"
    ],
    "tier": 2
   },
@@ -91,7 +94,8 @@
    "answer": "Monaco",
    "aliases": [
     "Monte Carlo",
-    "Principality of Monaco"
+    "Principality of Monaco",
+    "Monaco-Ville"
    ],
    "tier": 2
   },
@@ -107,7 +111,8 @@
    "answer": "Isle of Man",
    "aliases": [
     "Douglas Isle of Man",
-    "Manx"
+    "Manx",
+    "Douglas"
    ],
    "tier": 2
   },
@@ -142,7 +147,9 @@
    "aliases": [
     "Wilmington",
     "Delaware company",
-    "1209 North Orange Street"
+    "1209 North Orange Street",
+    "Delaware USA",
+    "Wilmington Delaware"
    ],
    "tier": 2
   },
@@ -160,7 +167,8 @@
   {
    "answer": "Hong Kong",
    "aliases": [
-    "HK"
+    "HK",
+    "Hong Kong SAR"
    ],
    "tier": 3
   },
@@ -180,7 +188,8 @@
     "Limassol",
     "Nicosia",
     "Republic of Cyprus",
-    "Northern Cyprus"
+    "Northern Cyprus",
+    "Larnaca"
    ],
    "tier": 3
   },
@@ -215,14 +224,16 @@
     "Abu Dhabi",
     "Ras Al Khaimah",
     "Jebel Ali",
-    "DIFC"
+    "DIFC",
+    "Dubai International Financial Centre"
    ],
    "tier": 3
   },
   {
    "answer": "Mauritius",
    "aliases": [
-    "Port Louis"
+    "Port Louis",
+    "Ebene"
    ],
    "tier": 3
   },
@@ -264,7 +275,8 @@
   {
    "answer": "Cook Islands",
    "aliases": [
-    "Rarotonga"
+    "Rarotonga",
+    "Avarua"
    ],
    "tier": 4
   },
@@ -286,7 +298,9 @@
    "answer": "Nevis",
    "aliases": [
     "St Kitts and Nevis",
-    "St Kitts"
+    "St Kitts",
+    "Basseterre",
+    "Charlestown"
    ],
    "tier": 4
   },
@@ -361,11 +375,17 @@
   },
   {
    "answer": "St Lucia",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Castries"
+   ]
   },
   {
    "answer": "Grenada",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "St George's"
+   ]
   },
   {
    "answer": "St Vincent",
@@ -373,26 +393,32 @@
    "aliases": [
     "Saint Vincent and the Grenadines",
     "St Vincent and the Grenadines",
-    "SVG"
+    "SVG",
+    "Kingstown"
    ]
   },
   {
    "answer": "Dominica",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Roseau"
+   ]
   },
   {
    "answer": "Nevada",
    "tier": 4,
    "aliases": [
     "Reno",
-    "Las Vegas"
+    "Las Vegas",
+    "Nevada USA"
    ]
   },
   {
    "answer": "Wyoming",
    "tier": 4,
    "aliases": [
-    "Cheyenne"
+    "Cheyenne",
+    "Wyoming USA"
    ]
   },
   {
@@ -422,6 +448,9 @@
   },
   {
    "answer": "Nauru",
+   "aliases": [
+    "Yaren"
+   ],
    "tier": 6,
    "lore": "In the 1990s tiny Nauru licensed hundreds of offshore banks, many no more than a mailbox, and was accused of handling billions in Russian money."
   },
@@ -467,24 +496,32 @@
   },
   {
    "answer": "Niue",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Alofi"
+   ]
   },
   {
    "answer": "Liberia",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Monrovia"
+   ]
   },
   {
    "answer": "Brunei",
    "tier": 3,
    "aliases": [
-    "Brunei Darussalam"
+    "Brunei Darussalam",
+    "Bandar Seri Begawan"
    ]
   },
   {
    "answer": "Qatar",
    "tier": 3,
    "aliases": [
-    "Doha"
+    "Doha",
+    "Qatar Financial Centre"
    ]
   },
   {
@@ -530,7 +567,8 @@
    "tier": 3,
    "aliases": [
     "St Maarten",
-    "Saint Martin"
+    "Saint Martin",
+    "Philipsburg"
    ]
   },
   {
@@ -652,6 +690,33 @@
   {
    "answer": "Hainan",
    "tier": 3
+  },
+  {
+   "answer": "United States",
+   "aliases": [
+    "USA",
+    "US",
+    "America"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Delaware, Nevada and South Dakota make it a haven for the world's money. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "New Zealand",
+   "aliases": [
+    "NZ",
+    "Aotearoa"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Its foreign trusts turned up all through the Panama Papers. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [

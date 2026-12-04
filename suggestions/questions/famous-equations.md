@@ -6,14 +6,14 @@ Rules: Any well-known equation, formula or identity from maths, science or finan
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (288 answers)
+## Accepted now (336 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (3)
 
-- E=mc² — Mass-energy equivalence | E equals mc squared | E=mc squared | Einstein's equation
-- Pythagorean theorem — Pythagoras' theorem | Pythagoras | a²+b²=c² | a^2+b^2=c^2 | Pythagorean theorum | Pythagoras theorum | Pythagorus theorem | Pythagorean | Pythagoras's theorem | a squared plus b squared equals c squared
+- E=mc² — Mass-energy equivalence | E equals mc squared | E=mc squared | Einstein's equation | Relativity | Theory of relativity | Einstein's theory of relativity | Albert Einstein | Einstein | Einstein's relativity | E=mc² Einstein
+- Pythagorean theorem — Pythagoras' theorem | Pythagoras | a²+b²=c² | a^2+b^2=c^2 | Pythagorean theorum | Pythagoras theorum | Pythagorus theorem | Pythagorean | Pythagoras's theorem | a squared plus b squared equals c squared | Pythagoras of Samos
 - Area of a circle — πr² | pi r squared | Pi r² | Circle area
 
 ### Tier 2: common (241)
@@ -21,30 +21,30 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - F=ma — Newton's second law | Force equals mass times acceleration | Force = mass x acceleration | Newton's second law of motion
 - Quadratic formula — Quadratic equation | x = (-b ± √(b²-4ac))/2a | Minus b plus or minus | -b±√(b²-4ac)/2a | ax²+bx+c=0
 - Circumference of a circle — 2πr | Pi d | πd | C=2πr | C=πd | 2 pi r | Pi times diameter | Circle circumference
-- Speed equals distance over time — Speed = distance / time | s=d/t
+- Speed equals distance over time — Speed = distance / time | s=d/t | v=d/t
 - V=IR — Ohm's law | I=V/R | R=V/I
-- Euler's identity — e^iπ + 1 = 0 | Euler's formula | e^iπ=-1 | e to the i pi | Euler identity | e^iθ=cosθ+isinθ
+- Euler's identity — e^iπ + 1 = 0 | Euler's formula | e^iπ=-1 | e to the i pi | Euler identity | e^iθ=cosθ+isinθ | Leonhard Euler | Euler
 - Compound interest — Compound interest formula | A=P(1+r/n)^nt | A = P(1+r)^n | FV=PV(1+r)^n
 - Simple interest — I=PRT
 - Pi
 - Golden ratio
 - Phi
-- Schrödinger equation — Schrödinger's equation | Schroedinger equation | Wave function equation
-- Maxwell's equations
-- Newton's law of universal gravitation — Law of gravitation | F=Gm1m2/r² | Universal gravitation | Newton's law of gravity | Law of gravity | Gravity equation | Inverse square law
+- Schrödinger equation — Schrödinger's equation | Schroedinger equation | Wave function equation | Erwin Schrödinger | Schrödinger
+- Maxwell's equations — James Clerk Maxwell | Maxwell
+- Newton's law of universal gravitation — Law of gravitation | F=Gm1m2/r² | Universal gravitation | Newton's law of gravity | Law of gravity | Gravity equation | Inverse square law | Gravitation | Universal law of gravitation | Newton's gravity | Newton's law of gravitation | Law of universal gravitation
 - Ideal gas law — PV=nRT | Ideal gas equation | General gas equation | Gas law
 - Photosynthesis equation — Photosynthesis | 6CO2 + 6H2O → C6H12O6 + 6O2 | Carbon dioxide + water = glucose + oxygen
 - Respiration equation — Respiration | Cellular respiration | C6H12O6 + 6O2 → 6CO2 + 6H2O
-- Density = mass / volume — Density formula | D=m/V
+- Density = mass / volume — Density formula | D=m/V | Density | Density equation
 - Kinetic energy — ½mv² | KE=½mv² | E=½mv²
 - Potential energy — mgh | PE=mgh | Gravitational potential energy | Ep=mgh | GPE | U=-GMm/r
-- Work = force × distance — W=Fd
-- Power = work / time — P=VI | Power = IV | P=IV | Electrical power
+- Work = force × distance — W=Fd | Work = force x distance
+- Power = work / time — P=VI | Power = IV | P=IV | Electrical power | Power
 - Black–Scholes — Black Scholes formula | Black–Scholes equation | Black-Scholes-Merton | Black Scholes model
-- Einstein field equations — Field equations | General relativity equations | Einstein's field equations
-- Dirac equation
+- Einstein field equations — Field equations | General relativity equations | Einstein's field equations | General relativity | Cosmological constant
+- Dirac equation — Paul Dirac | Dirac
 - Navier–Stokes equations — Navier-Stokes
-- Bayes' theorem — Bayes's theorem | Bayes rule | Bayes' law
+- Bayes' theorem — Bayes's theorem | Bayes rule | Bayes' law | Bayes | Bayes' formula | Bayesian theorem
 - Fourier transform — Fourier series | Fourier
 - Wave equation
 - Speed of light — c = 299,792,458 m/s
@@ -66,8 +66,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Impulse — FΔt
 - Momentum conservation — Conservation of momentum
 - Conservation of energy
-- Archimedes' principle — Buoyancy
-- Bernoulli's equation — Bernoulli's principle | Bernoulli equation
+- Archimedes' principle — Buoyancy | Archimedes
+- Bernoulli's equation — Bernoulli's principle | Bernoulli equation | Daniel Bernoulli | Bernoulli
 - Boyle's law — PV=k | P1V1=P2V2
 - Charles's law — Charles' law | V/T=k
 - Gay-Lussac's law
@@ -84,10 +84,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lorentz force — F=q(E+v×B)
 - Newton's law of cooling
 - Newton's first law — Newton's third law | Newton's laws | Newton's laws of motion
-- Kepler's laws — Kepler's third law | T²∝a³
+- Kepler's laws — Kepler's third law | T²∝a³ | Johannes Kepler | Kepler
 - Escape velocity — v=√(2GM/r)
 - Schwarzschild radius — r=2GM/c²
-- Uncertainty principle — Heisenberg uncertainty principle | ΔxΔp≥ħ/2
+- Uncertainty principle — Heisenberg uncertainty principle | ΔxΔp≥ħ/2 | Werner Heisenberg | Heisenberg
 - Klein–Gordon equation — Klein-Gordon
 - Yang–Mills — Yang-Mills equations
 - Hamilton's equations — Hamiltonian
@@ -108,7 +108,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gibbs free energy — ΔG=ΔH−TΔS | Gibbs equation
 - Clausius–Clapeyron — Clausius-Clapeyron equation
 - Van der Waals equation
-- Beer–Lambert law — Beer-Lambert | A=εlc
+- Beer–Lambert law — Beer-Lambert | A=εlc | Beer's law
 - Born–Haber cycle — Hess's law
 - Mole formula — n=m/M | Moles = mass | molar mass
 - Concentration — c=n/V
@@ -198,7 +198,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Break-even — Break-even point | Break-even formula
 - Return on investment — ROI
 - Return on equity — ROE
-- Price to earnings — P/E ratio
+- Price to earnings — P/E ratio | Price-to-earnings ratio
 - Earnings per share — EPS
 - Gordon growth model — Dividend discount model
 - Weighted average cost of capital — WACC
@@ -209,7 +209,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sharpe ratio
 - Markowitz — Modern portfolio theory | Efficient frontier
 - Altman Z-score
-- DuPont analysis — DuPont identity
+- DuPont analysis — DuPont identity | DuPont equation
 - Current ratio
 - Gross margin — Profit margin
 - Markup
@@ -224,16 +224,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - 1+1=2 — One plus one equals two | Ramanujan sum | 1+2+3+…=−1/12
 - 2+2=4
 - 2+2=5 — Two plus two equals five
-- i²=−1 — i squared equals minus one | Imaginary unit
+- i²=−1 — i squared equals minus one | Imaginary unit | Square root of minus one | Square root of negative one
 - 0.999…=1 — 0.999 recurring = 1
-- Bekenstein–Hawking entropy — Hawking radiation | S=kc³A/4Għ
+- Bekenstein–Hawking entropy — Hawking radiation | S=kc³A/4Għ | Stephen Hawking | Hawking | Bekenstein-Hawking
 - Hawking temperature
 - Chandrasekhar limit
 - Eddington limit
 - Tsiolkovsky equation — Δv=ve ln(m0/mf)
 - Sabermetrics — Pythagorean expectation
 - Duckworth–Lewis — DLS | Duckworth–Lewis–Stern
-- Elo rating — Elo formula
+- Elo rating — Elo formula | Elo
 - Body surface area
 - Harris–Benedict equation — Harris-Benedict | BMR formula
 - Cockcroft–Gault — eGFR
@@ -260,18 +260,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Benford's law
 - Standard deviation — Standard deviation formula
 
-### Tier 3: known to fans (35)
+### Tier 3: known to fans (65)
 
 - Heat equation
-- Drake equation
-- Fermat's Last Theorem — a^n+b^n=c^n | FLT
+- Drake equation — Drake
+- Fermat's Last Theorem — a^n+b^n=c^n | FLT | Pierre de Fermat | Fermat
 - Euler's polyhedron formula — V−E+F=2 | Euler's formula for polyhedra | Euler characteristic
 - Second law of thermodynamics — Entropy | Laws of thermodynamics | First law of thermodynamics | Thermodynamics
-- Planck's equation — E=hf | E=hν | Planck relation | Planck–Einstein relation
-- de Broglie equation — λ=h/p
-- Hubble's law — v=H0d
+- Planck's equation — E=hf | E=hν | Planck relation | Planck–Einstein relation | Planck's constant | Max Planck | Planck
+- de Broglie equation — λ=h/p | De Broglie wavelength | de Broglie relation
+- Hubble's law — v=H0d | Hubble constant
 - Logistic equation
-- Lotka–Volterra equations — Predator-prey equations
+- Lotka–Volterra equations — Predator-prey equations | Lotka-Volterra
 - Fibonacci sequence — Fibonacci | Fibonacci numbers | Fibonacci series
 - Fisher equation
 - Quantity theory of money — MV=PT | MV = PY | Equation of exchange
@@ -283,31 +283,79 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kelly criterion
 - Tsiolkovsky rocket equation — Rocket equation
 - Boltzmann's entropy formula — S = k log W
-- Shannon's entropy — Information entropy
-- Lorentz transformation
-- Sine rule — Cosine rule | SOH CAH TOA | Trigonometry | Law of sines | Law of cosines | Pythagorean identity | sin²+cos²=1 | Trig identities
+- Shannon's entropy — Information entropy | Shannon
+- Lorentz transformation — Special relativity | Gamma factor
+- Sine rule — Cosine rule | SOH CAH TOA | Trigonometry | Law of sines | Law of cosines | Pythagorean identity | sin²+cos²=1 | Trig identities | Trigonometric identity
 - Gradient — y=mx+c | y = mx + b | Equation of a line | Slope formula | Slope-intercept form | m=(y2-y1)/(x2-x1) | Rise over run
 - Volume of a sphere — 4/3πr³ | V=4/3πr³ | Sphere volume
 - Euler–Lagrange equation
-- Cauchy–Riemann equations
-- Riemann hypothesis — Riemann zeta function
+- Cauchy–Riemann equations — Cauchy-Riemann
+- Riemann hypothesis — Riemann zeta function | Zeta function | Riemann zeta | Bernhard Riemann | Riemann
 - Mandelbrot set — z²+c | Mandelbrot | z→z²+c
 - Equation of Time
 - Formula One — F1
 - Baby formula
 - Secret formula — Krabby Patty formula | Coca-Cola formula
 - Magic formula
+- Joule's law — Joule heating
+- Divergence theorem — Gauss's theorem | Gauss's divergence theorem
+- Radioactive decay — Half-life | Half-life equation | Decay equation
+- Lens equation — Thin lens equation | Lensmaker's equation | Mirror equation
+- Standard Model — Standard Model Lagrangian
+- Noether's theorem
+- Green's theorem
+- Stokes' theorem — Kelvin–Stokes theorem
+- Logistic map
+- Lorenz equations — Lorenz attractor | Lorenz system
+- Reynolds number
+- Mach number
+- Le Chatelier's principle
+- Fundamental theorem of algebra
+- Euclid's theorem
+- Poincaré conjecture
+- Nash equilibrium
+- Newton–Raphson — Newton-Raphson method | Newton's method
+- Simpson's rule
+- Trapezoidal rule — Trapezium rule
+- L'Hôpital's rule — L'Hospital's rule
+- Cramer's rule
+- Laplace transform
+- CO2 — Carbon dioxide
+- NaCl — Sodium chloride
+- Murphy's law
+- Parkinson's law
+- Sod's law
+- Schrödinger's cat
+- Occam's razor
 
-### Tier 4: obscure (8)
+### Tier 4: obscure (26)
 
 - Stefan–Boltzmann law — Stefan-Boltzmann
-- Hardy–Weinberg equation — p²+2pq+q²=1 | Hardy Weinberg principle | Hardy-Weinberg equilibrium
-- Henderson–Hasselbalch equation
-- Nernst equation
+- Hardy–Weinberg equation — p²+2pq+q²=1 | Hardy Weinberg principle | Hardy-Weinberg equilibrium | Hardy-Weinberg
+- Henderson–Hasselbalch equation — Henderson-Hasselbalch
+- Nernst equation — Nernst
 - Arrhenius equation — Rate equation | Rate law
-- Michaelis–Menten equation
+- Michaelis–Menten equation — Michaelis-Menten
 - BMI
 - Body mass index
+- Darcy's law
+- Raoult's law
+- Laplace's law
+- Frank–Starling law
+- Fitts's law — Fitts' law
+- Hick's law — Hick–Hyman law
+- Weber–Fechner law
+- Yerkes–Dodson law
+- Alveolar gas equation
+- Mean arterial pressure
+- Thévenin's theorem
+- Fresnel equations
+- Compton scattering — Compton formula
+- Photoelectric equation — Photoelectric effect | Einstein's photoelectric equation
+- Rutherford scattering — Rutherford formula
+- Passer rating — NFL passer rating
+- Lift equation
+- Orbital velocity
 
 ### Tier 6: rare jackpots (1)
 

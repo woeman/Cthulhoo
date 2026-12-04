@@ -6,7 +6,7 @@ Rules: Any situation comedy made for television, from anywhere, by its title.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (591 answers)
+## Accepted now (615 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,13 +26,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Frasier — Fraiser | Frazier
 - Cheers
-- Parks and Recreation — Parks and Rec
-- Brooklyn Nine-Nine — B99
-- Arrested Development
+- Parks and Recreation — Parks and Rec | Parks
+- Brooklyn Nine-Nine — B99 | Brooklyn
+- Arrested Development — Arrested
 - Curb Your Enthusiasm — Curb | Curb Your Enthusiam
 - It's Always Sunny in Philadelphia — Always Sunny | It's Always Sunny | Sunny
 - Blackadder — Blackadder Goes Forth | Blackadder II | Blackadder the Third
-- Only Fools and Horses
+- Only Fools and Horses — Only fools
 - Father Ted
 - The IT Crowd
 - Peep Show
@@ -40,7 +40,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kath & Kim
 - Mother and Son
 - Upper Middle Bogan
-- Utopia
+- Utopia — Utopia ABC
 - Schitt's Creek — Schitt Creek
 - Ted Lasso
 - Community
@@ -48,7 +48,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - 30 Rock
 - Two and a Half Men
 - That '70s Show — That Seventies Show
-- Malcolm in the Middle
+- Malcolm in the Middle — Malcolm
 - Everybody Loves Raymond
 - The Fresh Prince of Bel-Air — Fresh Prince
 - Family Guy
@@ -444,7 +444,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clipped
 - Gliding On
 
-### Tier 3: known to fans (93)
+### Tier 3: known to fans (105)
 
 - Young Sheldon
 - The Golden Girls
@@ -478,7 +478,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Vicar of Dibley
 - The Inbetweeners
 - Miranda
-- Ghosts
+- Ghosts — Ghosts BBC | Ghosts US | Ghosts CBS
 - Derry Girls
 - Fleabag
 - Spaced
@@ -493,7 +493,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hey Dad..!
 - Frontline
 - Housos
-- Fat Pizza
+- Fat Pizza — Pizza
 - Summer Heights High
 - We Can Be Heroes
 - Angry Boys
@@ -539,10 +539,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Proud Family
 - Hey Arnold!
 - Big City Greens
+- Leave It to Beaver
+- My Name Is Earl
+- Jonah from Tonga
+- The Hollowmen
+- The Brittas Empire
+- The Parkers
+- Life's Too Short
+- Derek
+- Seven Periods with Mr Gormsby
+- Glee
+- Desperate Housewives
+- Round the Twist
 
-### Tier 4: obscure (59)
+### Tier 4: obscure (71)
 
-- The Larry Sanders Show
+- The Larry Sanders Show — Larry Sanders
 - Atlanta
 - Insecure
 - Black-ish — Grown-ish | Mixed-ish
@@ -568,7 +580,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Growing Pains
 - Saved by the Bell
 - Boy Meets World
-- Sabrina the Teenage Witch
+- Sabrina the Teenage Witch — Sabrina
 - Hannah Montana
 - iCarly
 - Drake & Josh
@@ -597,10 +609,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Goodnight Sweetheart
 - 2point4 Children — 2.4 Children | Two Point Four Children
 - My Family
-- Two Pints of Lager and a Packet of Crisps
+- Two Pints of Lager and a Packet of Crisps — Two Pints of Lager | Two Pints
 - Him & Her
 - Friday Night Dinner
 - Plebs
+- Review with Myles Barlow
+- The Office Australia
+- Chandon Pictures
+- Sando
+- Garth Marenghi's Darkplace
+- The Unicorn
+- The McCarthys
+- Superior Donuts
+- Call Me Kat
+- The Hughleys
+- Duckman
+- Hullraisers
 
 ### Tier 5: expert (10)
 
@@ -624,4 +648,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Sitcom | Comedy | TV show | Cartoon | Laugh track | Netflix | BBC | Sketch show — "Which show? The deep wants a title."
-- Breaking Bad | Game of Thrones | The Sopranos | Neighbours | Home and Away | Doctor Who | Taskmaster | Saturday Night Live | SNL | Monty Python's Flying Circus | Monty Python — "A TV show, but not a sitcom."
+- Breaking Bad | Game of Thrones | The Sopranos | Neighbours | Home and Away | Doctor Who | Taskmaster | Saturday Night Live | SNL | Monty Python's Flying Circus | Monty Python | Hey Hey It's Saturday | The Kids in the Hall | SCTV | Little Britain | Catherine Tate Show | The Fast Show | Smack the Pony | Goodness Gracious Me | Brass Eye | Dexter | Mad Men | Grey's Anatomy | Sherlock | Stranger Things | Squid Game | The Crown | Downton Abbey | Mr Squiggle | Flying Circus — "A TV show, but not a sitcom."
