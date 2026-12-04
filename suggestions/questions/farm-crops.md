@@ -6,7 +6,7 @@ Rules: Any plant grown as a farm crop for food, fibre, fuel or trade.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (204 answers)
+## Accepted now (301 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -47,7 +47,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Avocados — Avocado
 - Almonds — Macadamias | Nuts | Walnuts | Pecans | Pistachios | Hazelnuts | Cashews | Chestnuts
 - Olives — Olive | Olive trees
-- Chickpeas — Lentils | Peas | Beans | Pulses | Lupins | Field peas | Faba beans | Fava beans | Broad beans | Mung beans | Kidney beans | Navy beans | Green beans
+- Chickpeas — Lentils | Peas | Beans | Pulses | Lupins | Field peas | Faba beans | Fava beans | Broad beans | Mung beans | Kidney beans | Navy beans | Green beans | Snow peas | Sugar snap peas | Split peas | Grass pea | Urad | Black gram | Horse gram | Moth bean | Tepary bean | Lablab | Bambara groundnut
 - Hay — Lucerne | Alfalfa | Pasture | Clover | Silage | Fodder | Ryegrass
 - Hemp — Cannabis | Industrial hemp
 - Flax — Linseed | Flaxseed
@@ -170,7 +170,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 3: known to fans (51)
 
-- Millet — Pearl millet | Finger millet
+- Millet — Pearl millet | Finger millet | Proso millet | Foxtail millet
 - Quinoa
 - Buckwheat
 - Triticale
@@ -218,17 +218,118 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stevia
 - Kenaf
 - Teff
-- Spelt — Emmer | Einkorn
+- Spelt — Emmer | Einkorn | Farro | Khorasan wheat | Kamut
 - Fonio
 - Durum — Durum wheat
+
+### Tier 4: obscure (97)
+
+- Kohlrabi
+- Endive — Chicory
+- Radicchio
+- Watercress
+- Mizuna
+- Tatsoi
+- Choy sum
+- Gai lan — Chinese broccoli
+- Daikon
+- Bitter melon — Bitter gourd
+- Snake beans
+- Winged bean
+- Tomatillo
+- Capers
+- Longan
+- Loquat
+- Kumquat — Cumquat
+- Pomelo
+- Yuzu
+- Blood orange
+- Tangelo
+- Clementine
+- Tamarillo
+- Cape gooseberry — Physalis
+- Sapote
+- Soursop
+- Acai
+- Goji berries — Goji
+- Sea buckthorn
+- Aronia
+- Haskap
+- Lingonberries
+- Cloudberries
+- Saskatoon berries
+- Loganberries
+- Tayberries
+- Marionberries
+- Kiwiberries
+- Job's tears
+- Canary seed
+- Camelina
+- Crambe
+- Niger seed
+- Carinata
+- Guar
+- Sainfoin
+- Serradella
+- Medic
+- Phalaris
+- Kikuyu
+- Rhodes grass
+- Buffel grass
+- Mangelwurzel — Mangel | Fodder beet
+- Forage rape
+- Henequen
+- Raffia
+- Jatropha
+- Pongamia
+- Giant reed
+- Guayule
+- Chamomile
+- Echinacea
+- Valerian
+- Calendula
+- Damask rose — Roses
+- Jasmine
+- Patchouli
+- Vetiver
+- Lemongrass
+- Citronella
+- Geranium
+- Ylang-ylang
+- Sumac
+- Caraway
+- Nigella — Kalonji
+- Annatto
+- Long pepper
+- Sichuan pepper — Szechuan pepper
+- Galangal
+- Curry leaf
+- Makrut lime — Kaffir lime
+- Bay leaf — Bay
+- Sage
+- Tarragon
+- Chives
+- Marjoram
+- Lovage
+- Sorrel
+- Shea — Shea nut
+- Argan
+- Carob
+- Pine nuts
+- Bunya nuts
+- Moringa
+- Neem
+- Truffles — Black truffle
+- Spirulina — Algae
 
 ### Tier 6: rare jackpots (1)
 
 - Indigo
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Crop | Crops | Farm | Field | Grain | Cereal | Vegetable | Fruit | Food | Plant | Harvest — "Which crop? The deep wants a name."
 - Cattle | Cows | Sheep | Pigs | Chickens | Wool | Milk | Eggs — "From a farm, but an animal or what it gives, not a crop."
+- Honey | Leather — "Farmed, but from animals, not plants. The deep wants a crop."

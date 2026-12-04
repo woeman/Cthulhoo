@@ -6,14 +6,14 @@ Rules: Any living thing, substance or object that gives off its own light in the
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (138 answers)
+## Accepted now (235 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- Firefly — Fireflies | Lightning bug | Lightning bugs | Firefly beetle | Lampyridae
-- Glow-worm — Glowworms | NZ glowworm | Arachnocampa
+- Firefly — Fireflies | Lightning bug | Lightning bugs | Firefly beetle | Lampyridae | Photinus | Photuris | Synchronous fireflies | Lampyris
+- Glow-worm — Glowworms | NZ glowworm | Arachnocampa | Lampyris noctiluca | Common glow-worm
 - Glow stick — Glow sticks | Light stick | Chemical light | Cyalume
 - Stars — Star | Glow-in-the-dark stars | Glow stars | Ceiling stars | Plastic stars
 - Moon
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Anglerfish — Angler | Anglerfishes | Deep sea anglerfish
 - Jellyfish — Jelly | Comb jelly | Ctenophore | Jellyfishes | Crystal jelly | Aequorea | Comb jellies
 - Bioluminescent plankton — Plankton | Dinoflagellates | Sea sparkle | Noctiluca | Bioluminescence | Glowing plankton | Phytoplankton | Glowing waves | Blue tears | Glowing algae
-- Glowing mushrooms — Ghost fungus | Fungi | Fungus | Ghost mushroom | Foxfire | Bioluminescent fungi | Mushrooms | Glowing fungi | Glowing fungus | Honey fungus | Jack-o'-lantern mushroom | Bitter oyster | Mycena
+- Glowing mushrooms — Ghost fungus | Fungi | Fungus | Ghost mushroom | Foxfire | Bioluminescent fungi | Mushrooms | Glowing fungi | Glowing fungus | Honey fungus | Jack-o'-lantern mushroom | Bitter oyster | Mycena | Mycena chlorophos | Green pepe | Omphalotus | Panellus | Armillaria | Fairy fire | Shining wood | Bleeding fairy helmet
 - Luminous watch — Watch hands | Watch | Clock face | Luminous dial | Luminous watch hands | Watch face
 - Phosphorus — Phosphorous | White phosphorus | Phosphor | Phosphorescence
 - Radium — Radium paint | Radium dial | Radium girls
@@ -32,7 +32,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scorpions — Scorpion | Scorpions under UV
 - Lava — Magma | Volcano | Molten lava | Molten rock
 - Embers — Coals | Hot coals | Glowing embers
-- Cat's eyes
+- Cat's eyes — Road reflectors | Reflectors | Road studs | Raised pavement markers | Eyeshine | Tapetum lucidum
 - Exit sign — Exit signs | Emergency exit sign
 - Light switch — Light switches
 - Glow paint — Luminous paint | Glow-in-the-dark paint | Glow-in-the-dark | Strontium aluminate | Zinc sulfide | Zinc sulphide | Luminous ink
@@ -47,8 +47,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Comets — Comet | Comet tail
 - Ghost
 - Ghosts
-- Will-o'-the-wisp — Ignis fatuus | Marsh gas | Min Min light | Wisp | Ghost lights | Spook lights | Marfa lights
-- Squid — Vampire squid | Firefly squid | Hawaiian bobtail squid | Bobtail squid | Glowing squid
+- Will-o'-the-wisp — Ignis fatuus | Marsh gas | Min Min light | Wisp | Ghost lights | Spook lights | Marfa lights | Corpse candle | Corpse candles | Corpse lights | Feu follet | Irrlicht | Boitata | Chir Batti | Hinkypunk
+- Squid — Vampire squid | Firefly squid | Hawaiian bobtail squid | Bobtail squid | Glowing squid | Sparkling enope squid
 
 ### Tier 3: known to fans (103)
 
@@ -56,7 +56,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dragonfish — Black dragonfish | Stoplight loosejaw | Loosejaw
 - Deep sea fish — Viperfish | Hatchetfish | Deep sea creatures | Flashlight fish | Barreleye
 - Krill — Euphausiids
-- Sharks — Lantern shark | Cookiecutter shark | Glowing shark | Kitefin shark | Swell shark | Velvet belly
+- Sharks — Lantern shark | Cookiecutter shark | Glowing shark | Kitefin shark | Swell shark | Velvet belly | Ninja lanternshark
 - Click beetle — Headlight beetle | Cucujo
 - Millipede — Motyxia
 - Sea pens — Sea pen
@@ -68,7 +68,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cherenkov radiation — Nuclear reactor | Cerenkov radiation | Reactor | Spent fuel
 - Luminol — Blood under luminol
 - Glow-in-the-dark toys — Glow toys | Glow bracelet | Glow necklace | Glow ball | Glow-in-the-dark stickers | Glow stickers | Glow-in-the-dark skeleton | Glow-in-the-dark t-shirt | Glow in the dark shoes | Glow-in-the-dark frisbee | Glow-in-the-dark yo-yo | Glow golf balls
-- Fluorescent rocks — Fluorite | Willemite | Calcite | Fluorescent minerals | Glowing rocks | Autunite | Scheelite | Hackmanite
+- Fluorescent rocks — Fluorite | Willemite | Calcite | Fluorescent minerals | Glowing rocks | Autunite | Scheelite | Hackmanite | Sodalite | Ruby | Rubies | Benitoite | Aragonite | Scapolite | Franklin minerals
 - Platypus — Platypuses | Flying squirrels | Springhare
 - Wombats
 - Waitomo Caves — Glowworm caves | Waitomo | Waitomo Glowworm Caves | Glowworm Grotto | Te Anau caves
@@ -155,6 +155,106 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plutonium
 - Spirit orbs — Orbs
 - Ectoplasm
+
+### Tier 4: obscure (97)
+
+- Glowing earthworm — Luminous earthworm
+- Glowing centipede — Geophilus
+- Fire beetle
+- Clusterwink snail — Clusterwink
+- Pinecone fish
+- Ponyfish
+- Midshipman fish — Plainfin midshipman
+- Gulper eel — Pelican eel
+- Stauroteuthis — Glowing octopus
+- Glowing sea cucumber
+- Copepods — Copepod
+- Deep-sea shrimp — Glowing shrimp | Acanthephyra
+- Tomopteris
+- Green bomber worm — Swima
+- Helmet jellyfish — Periphylla
+- Black seadevil
+- Sirius
+- Polaris — North Star
+- Betelgeuse
+- Quasar — Quasars
+- Pulsar — Pulsars
+- Supernova — Supernovae
+- Magnetar
+- White dwarf
+- Red giant
+- Red sprites — Sprites
+- Blue jets
+- Earthquake lights
+- Matches — Match
+- Lighter — Zippo
+- Pilot light
+- Charcoal
+- Tiki torch
+- Diya — Diyas
+- Paper lanterns — Sky lanterns
+- Hurricane lamp
+- Gas mantle
+- Promethium
+- Polonium
+- Actinium
+- Curium
+- Fluorescein
+- Antifreeze
+- Banknotes under UV
+- Optical brighteners — White shirts under UV
+- Glow slime
+- Glow putty
+- Glow-in-the-dark pebbles — Glow stones
+- Glowing roads — Glow-in-the-dark road markings
+- Fishing lures — Glow lure | Glow-in-the-dark lures
+- Light-up shoes — Light-up sneakers
+- Backlit keyboard — Keyboard backlight
+- RGB lighting — RGB
+- Router lights — Modem lights
+- Smoke alarm light — Smoke detector light | Smoke alarm | Smoke detector
+- Charger light
+- Alarm clock — Clock radio
+- Smartwatch
+- Fibre optic lamp — Fiber optic lamp | Fibre optics
+- Headlights
+- Tail lights — Brake lights
+- Traffic lights
+- Street lights — Streetlamp
+- Vending machine
+- Bike lights
+- Glow bowling — Cosmic bowling
+- Blacklight poster — UV poster
+- Kryptonite
+- Green Lantern ring — Green Lantern
+- Tesseract
+- Sting — Bilbo's sword
+- Phial of Galadriel — Galadriel's phial
+- Silmaril — Silmarils
+- Patronus
+- Lumos
+- E.T.'s finger
+- Eye of Sauron
+- Flux capacitor
+- Light cycle — Tron
+- Glowing Ones — Glowing One
+- Nuka-Cola Quantum
+- Flubber
+- Na'vi
+- Hawksbill turtle — Sea turtle | Sea turtles
+- Puffin — Puffins
+- Bilby — Bilbies
+- Echidna — Echidnas
+- Tasmanian devil
+- Opossum — Opossums
+- Chameleon — Chameleons
+- Pumpkin toadlet
+- Polka-dot tree frog
+- Hope Diamond
+- Venus — Evening star | Morning star
+- Hi-vis vest — High-vis | Hi-vis | Reflective vest
+- Humans — Human body
+- The Colour Out of Space — Color out of space
 
 ### Tier 6: rare jackpots (1)
 

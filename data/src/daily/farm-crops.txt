@@ -36,11 +36,11 @@ rules: Any plant grown as a farm crop for food, fibre, fuel or trade.
 2 Avocados | Avocado
 2 Almonds | Macadamias | Nuts | Walnuts | Pecans | Pistachios | Hazelnuts | Cashews | Chestnuts
 2 Olives | Olive | Olive trees
-2 Chickpeas | Lentils | Peas | Beans | Pulses | Lupins | Field peas | Faba beans | Fava beans | Broad beans | Mung beans | Kidney beans | Navy beans | Green beans
+2 Chickpeas | Lentils | Peas | Beans | Pulses | Lupins | Field peas | Faba beans | Fava beans | Broad beans | Mung beans | Kidney beans | Navy beans | Green beans | Snow peas | Sugar snap peas | Split peas | Grass pea | Urad | Black gram | Horse gram | Moth bean | Tepary bean | Lablab | Bambara groundnut
 2 Hay | Lucerne | Alfalfa | Pasture | Clover | Silage | Fodder | Ryegrass
 2 Hemp | Cannabis | Industrial hemp
 2 Flax | Linseed | Flaxseed
-3 Millet | Pearl millet | Finger millet
+3 Millet | Pearl millet | Finger millet | Proso millet | Foxtail millet
 3 Quinoa
 3 Buckwheat
 3 Triticale
@@ -83,7 +83,7 @@ rules: Any plant grown as a farm crop for food, fibre, fuel or trade.
 3 Stevia
 3 Kenaf
 3 Teff
-3 Spelt | Emmer | Einkorn
+3 Spelt | Emmer | Einkorn | Farro | Khorasan wheat | Kamut
 3 Fonio
 3 Durum | Durum wheat
 6 Indigo :: A plant farmed for its deep blue dye. In 1700s South Carolina it was second only to rice as an export, grown by enslaved people.
@@ -91,3 +91,7 @@ x Crop | Crops | Farm | Field | Grain | Cereal | Vegetable | Fruit | Food | Plan
 x Cattle | Cows | Sheep | Pigs | Chickens | Wool | Milk | Eggs :: From a farm, but an animal or what it gives, not a crop.
 # Widened 29 Nov 2026
 2+ Lychees | Papaya | Pawpaw | Guava | Passionfruit / Passion fruit | Kiwifruit / Kiwi fruit / Kiwi | Figs / Fig | Dates | Pomegranates / Pomegranate | Persimmons | Quinces / Quince | Rhubarb | Radishes / Radish | Turnips / Turnip | Swedes / Swede / Rutabaga | Parsnips / Parsnip | Celeriac | Fennel | Artichokes / Artichoke | Eggplant / Aubergine / Eggplants | Okra | Bok choy / Pak choi | Chinese cabbage / Wombok / Napa cabbage | Silverbeet / Chard / Swiss chard | Rocket / Arugula | Basil | Parsley | Coriander / Cilantro | Mint | Peppermint | Oregano | Thyme | Rosemary | Dill | Cumin | Fenugreek | Cardamom | Cloves | Nutmeg | Cinnamon | Allspice | Star anise / Anise | Poppies / Opium poppy / Poppy | Coca | Khat | Betel / Betel nut / Areca nut | Kava | Yerba mate / Mate | Guarana | Kola nut / Cola nut | Brazil nuts | Wattleseed | Bush tomato | Quandong | Finger lime | Lemon myrtle | Kakadu plum | Breadfruit | Jackfruit | Durian | Rambutan | Mangosteen | Dragon fruit | Starfruit | Custard apple | Feijoa | Boysenberries | Mulberries | Elderberries | Cotton seed / Cottonseed | Sugar palm | Jojoba | Castor / Castor beans / Castor oil plant | Bamboo | Willow | Poplar | Teak | Mahogany | Cork oak / Cork | Ramie | Abaca / Manila hemp | Coir | Kapok | Henna | Woad | Madder | Pyrethrum | Tea tree | Sandalwood | Bluegrass | Switchgrass | Miscanthus | Sugar maple / Maple | Ginseng | Wasabi | Horseradish | Lotus | Water chestnuts | Arrowroot | Sago | Yam bean / Jicama | Vetch | Field beans | Cowpeas / Black-eyed peas | Pigeon peas | Adzuki beans | Lima beans / Butter beans | Pinto beans | Black beans | Microgreens | Wild rice | Amaranth | Chia | Oyster mushrooms | Shiitake | Saltbush
+# Widened 4 Dec 2026 (N36)
+4+ Kohlrabi | Endive / Chicory | Radicchio | Watercress | Mizuna | Tatsoi | Choy sum | Gai lan / Chinese broccoli | Daikon | Bitter melon / Bitter gourd | Snake beans | Winged bean | Tomatillo | Capers | Longan | Loquat | Kumquat / Cumquat | Pomelo | Yuzu | Blood orange | Tangelo | Clementine | Tamarillo | Cape gooseberry / Physalis | Sapote | Soursop | Acai | Goji berries / Goji | Sea buckthorn | Aronia | Haskap | Lingonberries | Cloudberries | Saskatoon berries | Loganberries | Tayberries | Marionberries | Kiwiberries | Job's tears | Canary seed | Camelina | Crambe | Niger seed | Carinata | Guar | Sainfoin | Serradella | Medic | Phalaris | Kikuyu | Rhodes grass | Buffel grass | Mangelwurzel / Mangel / Fodder beet | Forage rape | Henequen | Raffia | Jatropha | Pongamia | Giant reed | Guayule | Chamomile | Echinacea | Valerian | Calendula | Damask rose / Roses | Jasmine | Patchouli | Vetiver | Lemongrass | Citronella | Geranium | Ylang-ylang | Sumac | Caraway | Nigella / Kalonji | Annatto | Long pepper | Sichuan pepper / Szechuan pepper | Galangal | Curry leaf | Makrut lime / Kaffir lime | Bay leaf / Bay | Sage | Tarragon | Chives | Marjoram | Lovage | Sorrel | Shea / Shea nut | Argan | Carob | Pine nuts | Bunya nuts | Moringa | Neem | Truffles / Black truffle
+4~ Spirulina | Algae :: Farmed in ponds rather than fields, but farmed all the same. The deep allows it.
+x Honey | Leather :: Farmed, but from animals, not plants. The deep wants a crop.

@@ -6,7 +6,7 @@ Rules: Any organelle or structure found inside or around a living cell, plant or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (135 answers)
+## Accepted now (158 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,7 +16,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mitochondria — Mitochondrion | Powerhouse of the cell | Mitocondria | Mitochondira | Mitochrondria | Mytochondria | Mitochondrial | Powerhouse | Mito
 - Cell membrane — Plasma membrane | Membrane | Phospholipid bilayer | Lipid bilayer | Plasmalemma | Cell surface membrane
 - Cytoplasm — Cytoplasim | Cytoplasma | Sytoplasm | Protoplasm
-- Cell wall — Cellulose wall | Cellulose cell wall | Peptidoglycan wall
+- Cell wall — Cellulose wall | Cellulose cell wall | Peptidoglycan wall | Peptidoglycan | Murein | Chitin | Cellulose
 - Chloroplast — Chloroplasts | Cloroplast
 
 ### Tier 2: common (13)
@@ -39,12 +39,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Peroxisome — Peroxisomes | Peroxysome | Microbody | Glyoxysome
 - Cytosol
-- Microtubules — Microtubule | Spindle fibres | Spindle fibers | Mitotic spindle
-- Microfilaments — Actin filaments
-- Intermediate filaments
+- Microtubules — Microtubule | Spindle fibres | Spindle fibers | Mitotic spindle | Tubulin
+- Microfilaments — Actin filaments | Actin | F-actin
+- Intermediate filaments — Keratin filaments | Keratin | Keratin intermediate filaments
 - Nuclear pore — Nuclear pores
 - Plasmodesmata — Plasmodesma
-- Plastid — Plastids | Chromoplast | Leucoplast | Amyloplast | Etioplast | Proplastid
+- Plastid — Plastids | Chromoplast | Leucoplast | Amyloplast | Etioplast | Proplastid | Elaioplast | Proteinoplast
 - Thylakoid — Thylakoids | Grana | Stroma | Granum | Thylakoid membrane | Lamellae | Pyrenoid
 - Cristae — Matrix | Crista | Mitochondrial matrix | Inner mitochondrial membrane | Outer mitochondrial membrane | Intermembrane space
 - Pili — Pilus | Fimbriae | Fimbria | Sex pilus | Conjugation pilus
@@ -54,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Glycocalyx
 - Microvilli — Microvillus | Brush border
 - Endosome — Phagosome | Food vacuole | Contractile vacuole
-- Tonoplast
+- Tonoplast — Vacuolar membrane
 - RNA — mRNA | Messenger RNA | Ribonucleic acid | tRNA | rRNA | Transfer RNA | Ribosomal RNA
 - Mesosome
 - Pseudopod — Pseudopodia | Pseudopodium | False foot
@@ -153,12 +153,40 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cell coat
 - Mitochondrial ribosomes
 
+### Tier 4: obscure (23)
+
+- Euchromatin
+- Heterochromatin
+- Nucleosome — Nucleosomes
+- Lumen — ER lumen
+- Residual body
+- Statolith — Statoliths
+- Raphides
+- Endomembrane system
+- Chloroplast envelope
+- Nuclear pore complex
+- Outer membrane
+- Lipopolysaccharide — LPS
+- Flagellar motor
+- Midpiece
+- Axon
+- Dendrite — Dendrites
+- Myelin sheath — Myelin
+- Axon terminal
+- Soma — Cell body
+- Node of Ranvier
+- Synaptic vesicle — Synaptic vesicles
+- Dendritic spine
+- Synapse
+
 ### Tier 6: rare jackpots (1)
 
 - Vault — Vaults | Vault organelle
 
-## Refused on purpose (1)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Cell | Cells | Atom | Molecule | Protein | Tissue | Organ | Blood | Bacteria — "Which part of a cell? The deep wants a name."
+- Mitosis | Meiosis | Osmosis | Diffusion | Photosynthesis | Respiration | Cell division — "Something a cell does, not a part of it."
+- Organelle | Organelles — "That is every part of the cell at once. Which one?"

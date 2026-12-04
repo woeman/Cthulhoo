@@ -1806,6 +1806,579 @@
   {
    "answer": "Saturday Night Footy",
    "tier": 2
+  },
+  {
+   "answer": "Sea Patrol",
+   "tier": 4
+  },
+  {
+   "answer": "The Secret Daughter",
+   "tier": 4
+  },
+  {
+   "answer": "Wanted",
+   "tier": 4
+  },
+  {
+   "answer": "Tangle",
+   "tier": 4
+  },
+  {
+   "answer": "Satisfaction",
+   "tier": 4
+  },
+  {
+   "answer": "Blue Murder",
+   "tier": 4
+  },
+  {
+   "answer": "Killing Time",
+   "tier": 4
+  },
+  {
+   "answer": "Fat Tony & Co",
+   "tier": 4
+  },
+  {
+   "answer": "Informer 3838",
+   "tier": 4
+  },
+  {
+   "answer": "Molly",
+   "tier": 4
+  },
+  {
+   "answer": "Paper Giants",
+   "tier": 4,
+   "aliases": [
+    "Paper Giants: The Birth of Cleo"
+   ]
+  },
+  {
+   "answer": "Howzat! Kerry Packer's War",
+   "tier": 4,
+   "aliases": [
+    "Howzat"
+   ]
+  },
+  {
+   "answer": "Carlotta",
+   "tier": 4
+  },
+  {
+   "answer": "Hawke",
+   "tier": 4
+  },
+  {
+   "answer": "Peter Allen: Not the Boy Next Door",
+   "tier": 4
+  },
+  {
+   "answer": "INXS: Never Tear Us Apart",
+   "tier": 4
+  },
+  {
+   "answer": "House of Hancock",
+   "tier": 4
+  },
+  {
+   "answer": "Power Games: The Packer-Murdoch Story",
+   "tier": 4,
+   "aliases": [
+    "Power Games"
+   ]
+  },
+  {
+   "answer": "Catching Milat",
+   "tier": 4
+  },
+  {
+   "answer": "Brock",
+   "tier": 4
+  },
+  {
+   "answer": "Bikie Wars: Brothers in Arms",
+   "tier": 4,
+   "aliases": [
+    "Bikie Wars"
+   ]
+  },
+  {
+   "answer": "The Principal",
+   "tier": 4
+  },
+  {
+   "answer": "Hiding",
+   "tier": 4
+  },
+  {
+   "answer": "The Secret River",
+   "tier": 4
+  },
+  {
+   "answer": "The Slap",
+   "tier": 4
+  },
+  {
+   "answer": "Barracuda",
+   "tier": 4
+  },
+  {
+   "answer": "Rush",
+   "tier": 4
+  },
+  {
+   "answer": "Wildside",
+   "tier": 4
+  },
+  {
+   "answer": "Big Sky",
+   "tier": 4
+  },
+  {
+   "answer": "Something in the Air",
+   "tier": 4
+  },
+  {
+   "answer": "Head Start",
+   "tier": 4
+  },
+  {
+   "answer": "Last Man Standing",
+   "tier": 4
+  },
+  {
+   "answer": "Marshall Law",
+   "tier": 4
+  },
+  {
+   "answer": "The Cooks",
+   "tier": 4
+  },
+  {
+   "answer": "headLand",
+   "tier": 4
+  },
+  {
+   "answer": "Out of the Blue",
+   "tier": 4
+  },
+  {
+   "answer": "Pacific Drive",
+   "tier": 4
+  },
+  {
+   "answer": "Echo Point",
+   "tier": 4
+  },
+  {
+   "answer": "Breakers",
+   "tier": 4
+  },
+  {
+   "answer": "Paradise Beach",
+   "tier": 4
+  },
+  {
+   "answer": "Chances",
+   "tier": 4
+  },
+  {
+   "answer": "Wild Boys",
+   "tier": 4
+  },
+  {
+   "answer": "Acropolis Now",
+   "tier": 4
+  },
+  {
+   "answer": "All Together Now",
+   "tier": 4
+  },
+  {
+   "answer": "The Games",
+   "tier": 4
+  },
+  {
+   "answer": "Stupid Stupid Man",
+   "tier": 4
+  },
+  {
+   "answer": "Laid",
+   "tier": 4
+  },
+  {
+   "answer": "Here Come the Habibs",
+   "tier": 4
+  },
+  {
+   "answer": "Swift and Shift Couriers",
+   "tier": 4
+  },
+  {
+   "answer": "Big Bite",
+   "tier": 4
+  },
+  {
+   "answer": "Comedy Inc",
+   "tier": 4
+  },
+  {
+   "answer": "Totally Full Frontal",
+   "tier": 4
+  },
+  {
+   "answer": "The Wedge",
+   "tier": 4
+  },
+  {
+   "answer": "John Safran vs God",
+   "tier": 4
+  },
+  {
+   "answer": "The Katering Show",
+   "tier": 4
+  },
+  {
+   "answer": "Superwog",
+   "tier": 4
+  },
+  {
+   "answer": "Bogan Hunters",
+   "tier": 4
+  },
+  {
+   "answer": "Aftertaste",
+   "tier": 4
+  },
+  {
+   "answer": "Wellmania",
+   "tier": 4
+  },
+  {
+   "answer": "The Other Guy",
+   "tier": 4
+  },
+  {
+   "answer": "Kick",
+   "tier": 4
+  },
+  {
+   "answer": "Little J & Big Cuz",
+   "tier": 4
+  },
+  {
+   "answer": "Erky Perky",
+   "tier": 4
+  },
+  {
+   "answer": "Dogstar",
+   "tier": 4
+  },
+  {
+   "answer": "Prank Patrol",
+   "tier": 4
+  },
+  {
+   "answer": "Toybox",
+   "tier": 4
+  },
+  {
+   "answer": "Hi-5 House",
+   "tier": 4
+  },
+  {
+   "answer": "The Wayne Manifesto",
+   "tier": 4
+  },
+  {
+   "answer": "Holly's Heroes",
+   "tier": 4
+  },
+  {
+   "answer": "Thunderstone",
+   "tier": 4
+  },
+  {
+   "answer": "Crash Zone",
+   "tier": 4
+  },
+  {
+   "answer": "Sky Trackers",
+   "tier": 4
+  },
+  {
+   "answer": "The Lost Islands",
+   "tier": 4
+  },
+  {
+   "answer": "Barrier Reef",
+   "tier": 4
+  },
+  {
+   "answer": "Woobinda",
+   "tier": 4
+  },
+  {
+   "answer": "Boney",
+   "tier": 4
+  },
+  {
+   "answer": "Ryan",
+   "tier": 4
+  },
+  {
+   "answer": "Homicide",
+   "tier": 4
+  },
+  {
+   "answer": "Bellbird",
+   "tier": 4
+  },
+  {
+   "answer": "The Box",
+   "tier": 4
+  },
+  {
+   "answer": "Certain Women",
+   "tier": 4
+  },
+  {
+   "answer": "Young Ramsay",
+   "tier": 4
+  },
+  {
+   "answer": "Skyways",
+   "tier": 4
+  },
+  {
+   "answer": "Bellamy",
+   "tier": 4
+  },
+  {
+   "answer": "Landline",
+   "tier": 4
+  },
+  {
+   "answer": "Catalyst",
+   "tier": 4
+  },
+  {
+   "answer": "Compass",
+   "tier": 4
+  },
+  {
+   "answer": "Stateline",
+   "tier": 4
+  },
+  {
+   "answer": "7.30",
+   "tier": 4,
+   "aliases": [
+    "The 7.30 Report"
+   ]
+  },
+  {
+   "answer": "Lateline",
+   "tier": 4
+  },
+  {
+   "answer": "The Drum",
+   "tier": 4
+  },
+  {
+   "answer": "Dateline",
+   "tier": 4
+  },
+  {
+   "answer": "Insight",
+   "tier": 4
+  },
+  {
+   "answer": "The Feed",
+   "tier": 4
+  },
+  {
+   "answer": "Today Tonight",
+   "tier": 4
+  },
+  {
+   "answer": "Hinch",
+   "tier": 4
+  },
+  {
+   "answer": "Sunday Night",
+   "tier": 4
+  },
+  {
+   "answer": "The Morning Show",
+   "tier": 4
+  },
+  {
+   "answer": "Studio 10",
+   "tier": 4
+  },
+  {
+   "answer": "Kerri-Anne",
+   "tier": 4
+  },
+  {
+   "answer": "Good Morning Australia",
+   "tier": 4
+  },
+  {
+   "answer": "Burgo's Catch Phrase",
+   "tier": 4,
+   "aliases": [
+    "Catch Phrase"
+   ]
+  },
+  {
+   "answer": "Temptation",
+   "tier": 4
+  },
+  {
+   "answer": "Perfect Match",
+   "tier": 4
+  },
+  {
+   "answer": "Blind Date",
+   "tier": 4
+  },
+  {
+   "answer": "It's a Knockout",
+   "tier": 4
+  },
+  {
+   "answer": "Man O Man",
+   "tier": 4
+  },
+  {
+   "answer": "New Faces",
+   "tier": 4
+  },
+  {
+   "answer": "Australia's Funniest Home Videos",
+   "tier": 4,
+   "aliases": [
+    "AFHV",
+    "Funniest Home Videos"
+   ]
+  },
+  {
+   "answer": "The Apprentice Australia",
+   "tier": 4,
+   "aliases": [
+    "Celebrity Apprentice Australia"
+   ]
+  },
+  {
+   "answer": "Australia's Next Top Model",
+   "tier": 4
+  },
+  {
+   "answer": "So You Think You Can Dance Australia",
+   "tier": 4,
+   "aliases": [
+    "So You Think You Can Dance",
+    "SYTYCD"
+   ]
+  },
+  {
+   "answer": "Popstars",
+   "tier": 4
+  },
+  {
+   "answer": "Sounds",
+   "tier": 4,
+   "aliases": [
+    "Sounds Unlimited"
+   ]
+  },
+  {
+   "answer": "Bandstand",
+   "tier": 4
+  },
+  {
+   "answer": "The Mavis Bramston Show",
+   "tier": 4
+  },
+  {
+   "answer": "Postcards",
+   "tier": 4
+  },
+  {
+   "answer": "The Living Room",
+   "tier": 4
+  },
+  {
+   "answer": "Random Breath Testing",
+   "tier": 4,
+   "aliases": [
+    "RBT"
+   ]
+  },
+  {
+   "answer": "The Force: Behind the Line",
+   "tier": 4,
+   "aliases": [
+    "The Force"
+   ]
+  },
+  {
+   "answer": "Talking Footy",
+   "tier": 4
+  },
+  {
+   "answer": "AFL 360",
+   "tier": 4
+  },
+  {
+   "answer": "NRL 360",
+   "tier": 4
+  },
+  {
+   "answer": "Bound for Glory",
+   "tier": 4
+  },
+  {
+   "answer": "First Australians",
+   "tier": 4
+  },
+  {
+   "answer": "Long Way to the Top",
+   "tier": 4
+  },
+  {
+   "answer": "Love on the Spectrum",
+   "tier": 4
+  },
+  {
+   "answer": "Kitchen Cabinet",
+   "tier": 4
+  },
+  {
+   "answer": "Restoration Australia",
+   "tier": 4
+  },
+  {
+   "answer": "Grand Designs Australia",
+   "tier": 4
+  },
+  {
+   "answer": "The Weekly with Charlie Pickering",
+   "tier": 4,
+   "aliases": [
+    "The Weekly"
+   ]
+  },
+  {
+   "answer": "Question Everything",
+   "tier": 4
+  },
+  {
+   "answer": "The Panel",
+   "tier": 4
   }
  ],
  "traps": [
@@ -1836,6 +2409,26 @@
     "Outrageous Fortune"
    ],
    "reason": "A good show, but not made in Australia."
+  },
+  {
+   "answer": "The Castle",
+   "aliases": [
+    "Crocodile Dundee",
+    "Muriel's Wedding",
+    "Mad Max",
+    "Priscilla, Queen of the Desert",
+    "Strictly Ballroom"
+   ],
+   "reason": "An Australian film, not a TV show."
+  },
+  {
+   "answer": "Priscilla",
+   "aliases": [
+    "Red Dog",
+    "The Sapphires",
+    "Ten Canoes"
+   ],
+   "reason": "An Australian film, not a TV show."
   }
  ],
  "section": "Promotion"

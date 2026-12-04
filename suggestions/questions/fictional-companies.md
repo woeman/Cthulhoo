@@ -6,7 +6,7 @@ Rules: Any made-up company, corporation, shop or brand from film, TV, books, com
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (271 answers)
+## Accepted now (431 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Acme — Acme Corporation | Acme Corp
 - Wayne Enterprises — Wayne Industries | Wayne Corp | Wayne Tech
 - Stark Industries — Stark Enterprises | Stark Tech | Stark Corp
-- Wonka — Wonka Industries | Willy Wonka's Chocolate Factory | Wonka Chocolate Factory | Wonka Factory | Wonka's | Wonka's Factory
+- Wonka — Wonka Industries | Willy Wonka's Chocolate Factory | Wonka Chocolate Factory | Wonka Factory | Wonka's | Wonka's Factory | Willy Wonka's factory | Willy Wonka factory | Wonka's chocolate factory
 - Umbrella Corporation — Umbrella | Umbrella Corp
 - Dunder Mifflin — Dunder Mifflin Paper Company | Dunder Miflin | Dunder Mifflin Sabre
 - Monsters Inc — Monsters Incorporated
@@ -172,7 +172,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dalmatian Plantation — Cruella's | House of DeVil | De Vil
 - Nation Building Authority — NBA
 
-### Tier 4: obscure (117)
+### Tier 4: obscure (277)
 
 - Arkham Asylum
 - Ace Chemicals
@@ -181,7 +181,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kord Omniversal
 - Wayne Foundation
 - Ferris Aircraft
-- Ellingson Mineral — Ellingson
+- Ellingson Mineral — Ellingson | Ellingson Mineral Company
 - Gattaca
 - Tessier-Ashpool
 - Hosaka
@@ -291,14 +291,175 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - ATN
 - Gortz Media — Big Gortz
 - Hooli
+- Buy More
+- Sabre
+- Michael Scott Paper Company
+- Prince Family Paper
+- Athlead — Athleap
+- Schrute Farms
+- Tom's Bistro
+- Rent-A-Swag
+- Snakehole Lounge
+- Reynholm Industries — Reynholm
+- Black Books
+- Top Bun
+- Anti-Pesto
+- Rovers Return
+- Queen Vic — The Queen Victoria
+- The Woolpack
+- Nag's Head
+- Fat Pizza
+- Figgis Agency
+- Cobra Kai
+- Miyagi-Do
+- Paper Street Soap Company — Paper Street Soap
+- Slugworth
+- Fickelgruber
+- Prodnose
+- Gusteau's
+- Dinoco
+- Rust-eze
+- Litwak's — Litwak's Arcade
+- Weenie Hut Jr's — Weenie Hut Jr
+- Goofy Goober — Goofy Goober's
+- Mystery Inc — Mystery Incorporated
+- Insuricare
+- DevTech
+- Krei Tech
+- Bank of Evil
+- Octan
+- Mendl's
+- Globo Gym — Globo Gym Purple Cobras
+- Average Joe's — Average Joe's Gym
+- Fidelity Fiduciary Bank
+- Bailey Building and Loan — Bailey Bros Building and Loan
+- Lou's Café
+- Biff's Pleasure Paradise
+- Café 80's
+- Innovative Online Industries — IOI
+- Gregarious Games
+- Wallace Corporation
+- Townsend Agency
+- Carver Media Group
+- Zorin Industries
+- Osato Chemicals
+- Auric Enterprises
+- Heisler — Heisler Beer
+- Ubik
+- LuthorCorp
+- Nelson & Murdock
+- Parker Industries
+- Rand Enterprises
+- Cross Technologies
+- Wakandan Design Group
+- Grunnings
+- Gambol and Japes
+- Quality Quidditch Supplies
+- Eeylops Owl Emporium
+- Hog's Head
+- Madam Puddifoot's — Puddifoot's
+- Scrivenshaft's
+- Dervish and Banges
+- Twilfitt and Tatting's
+- Magical Menagerie
+- Slug & Jiggers
+- Florean Fortescue's — Fortescue's
+- Scrooge and Marley
+- Dombey and Son
+- Spenlow and Jorkins
+- Murdstone and Grinby
+- Cheeryble Brothers
+- Bachmanity
+- Vamonos Pest
+- A1A Car Wash
+- Wexler McGill
+- Mesa Verde
+- Sandpiper Crossing
+- Blue Cat Lodge
+- Cardiff Electric
+- Mutiny
+- Axe Capital
+- Pierpoint & Co — Pierpoint
+- Café Tropical
+- Rose Apothecary
+- Dragonfly Inn
+- Independence Inn
+- Doose's Market — Dooses
+- Goliath National Bank — GNB
+- Cloud 9
+- Kabletown
+- Sheinhardt Wig Company
+- Café Nervosa
+- Sunshine Cab Company
+- Scoops Ahoy
+- Surfer Boy Pizza
+- Double R Diner
+- Great Northern Hotel
+- Vesuvio
+- Mel's Diner
+- Mr Plow
+- Plow King
+- Gulp 'n' Blow
+- Barney's Bowlarama
+- Herman's Military Antiques
+- Fishy Joe's
+- Elzar's Fine Cuisine
+- Pawtucket Brewery
+- The Drunken Clam
+- Happy-Go-Lucky Toy Factory
+- Tegridy Farms
+- City Wok
+- Harbucks
+- Raisins
+- Blips and Chitz
+- Quark's — Quark's Bar
+- Cluckin' Bell
+- Burger Shot
+- Sprunk
+- eCola
+- Ammu-Nation
+- Pisswasser
+- Hyperion
+- Maliwan
+- Jakobs
+- Tediore
+- Torgue
+- Vladof
+- Atlas Corporation
+- Silph Co — Silph Company
+- Devon Corporation
+- Poké Mart
+- Pokémon Center
+- Kaiba Corp
+- Nook Inc — Nook's Cranny
+- Able Sisters
+- UAC — Union Aerospace Corporation
+- Seegson
+- Concordance Extraction Corporation — CEC
+- Vishkar Corporation — Vishkar
+- Blume
+- JojaMart — Joja | Joja Corporation
+- Pierre's General Store — Pierre's
+- Freddy Fazbear's Pizza — Fazbear Entertainment | Freddy Fazbear's
+- Alterra
+- Sunset Sarsaparilla
+- Red Rocket
+- BlasTech
+- SoroSuub
+- Cygnus Spaceworks
+- Trade Federation
+- InterGalactic Banking Clan — Banking Clan
+- Techno Union
+- Stay Puft — Stay Puft Marshmallows
 
 ### Tier 6: rare jackpots (1)
 
 - Sirius Cybernetics Corporation — Sirius Cybernetics
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Corporation | Corp | Business | Firm | Megacorp | Evil corporation | Startup | Shop | Brand | Factory — "Which one? The deep wants a name on the letterhead."
 - Apple | Google | Microsoft | Amazon | Enron | Tesla | Coca-Cola | McDonald's | Nike | Disney | Pixar | Marvel | Warner Bros — "That one is all too real. The deep wants an invented company."
+- Theranos | WeWork | Lehman Brothers | Netflix | Facebook | Samsung | Nintendo — "A real company, however much it sounds made up."

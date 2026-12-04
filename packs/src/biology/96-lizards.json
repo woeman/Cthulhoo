@@ -42,7 +42,8 @@
     "Desert iguana",
     "Spiny-tailed iguana",
     "Fiji iguana",
-    "Rock iguana"
+    "Rock iguana",
+    "Mexican spiny-tailed iguana"
    ],
    "tier": 1
   },
@@ -74,7 +75,11 @@
     "Spiny-tailed monitor",
     "Mertens' water monitor",
     "Emerald tree monitor",
-    "Crocodile monitor"
+    "Crocodile monitor",
+    "Varanus",
+    "Varanid",
+    "Spencer's goanna",
+    "Spencer's monitor"
    ],
    "tier": 1
   },
@@ -351,7 +356,10 @@
   {
    "answer": "Knob-tailed gecko",
    "aliases": [
-    "Knob-tail gecko"
+    "Knob-tail gecko",
+    "Prickly knob-tailed gecko",
+    "Smooth knob-tailed gecko",
+    "Centralian knob-tailed gecko"
    ],
    "tier": 3
   },
@@ -1026,7 +1034,8 @@
    "tier": 3,
    "aliases": [
     "Wall gecko",
-    "Crocodile gecko"
+    "Crocodile gecko",
+    "Tarentola"
    ]
   },
   {
@@ -1152,7 +1161,8 @@
    "answer": "Desert spiny lizard",
    "tier": 3,
    "aliases": [
-    "Sceloporus"
+    "Sceloporus",
+    "Blue spiny lizard"
    ]
   },
   {
@@ -1169,7 +1179,10 @@
   },
   {
    "answer": "Leopard lizard",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Long-nosed leopard lizard"
+   ]
   },
   {
    "answer": "Flat lizard",
@@ -1180,7 +1193,10 @@
   },
   {
    "answer": "Lava lizard",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Galapagos lava lizard"
+   ]
   },
   {
    "answer": "Tree runner",
@@ -1246,6 +1262,598 @@
   {
    "answer": "Xenosaur",
    "tier": 3
+  },
+  {
+   "answer": "Gilbert's dragon",
+   "tier": 4,
+   "aliases": [
+    "Ta-ta lizard"
+   ]
+  },
+  {
+   "answer": "Pebble dragon",
+   "tier": 4
+  },
+  {
+   "answer": "Mallee dragon",
+   "tier": 4
+  },
+  {
+   "answer": "Delicate skink",
+   "tier": 4,
+   "aliases": [
+    "Plague skink"
+   ]
+  },
+  {
+   "answer": "Grass skink",
+   "tier": 4
+  },
+  {
+   "answer": "Garden sun skink",
+   "tier": 4
+  },
+  {
+   "answer": "Southern rainbow skink",
+   "tier": 4
+  },
+  {
+   "answer": "Eastern three-lined skink",
+   "tier": 4
+  },
+  {
+   "answer": "Burrowing skink",
+   "tier": 4
+  },
+  {
+   "answer": "Desert skink",
+   "tier": 4
+  },
+  {
+   "answer": "Crevice skink",
+   "tier": 4
+  },
+  {
+   "answer": "Ctenotus",
+   "tier": 4
+  },
+  {
+   "answer": "Lerista",
+   "tier": 4
+  },
+  {
+   "answer": "Chameleon gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Beaded gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Golden-tailed gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Marbled velvet gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Otago skink",
+   "tier": 4
+  },
+  {
+   "answer": "Grand skink",
+   "tier": 4
+  },
+  {
+   "answer": "Duvaucel's gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Forest gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Moko skink",
+   "tier": 4
+  },
+  {
+   "answer": "Chahoua",
+   "tier": 4
+  },
+  {
+   "answer": "Gold dust day gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Bibron's gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Texas banded gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Texas spiny lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Crevice spiny lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Sagebrush lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Tree lizard",
+   "tier": 4,
+   "aliases": [
+    "Ornate tree lizard"
+   ]
+  },
+  {
+   "answer": "Granite night lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Greater earless lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Lesser earless lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Regal horned lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Coast horned lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Short-horned lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Desert horned lizard",
+   "tier": 4
+  },
+  {
+   "answer": "California legless lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Six-lined racerunner",
+   "tier": 4
+  },
+  {
+   "answer": "New Mexico whiptail",
+   "tier": 4
+  },
+  {
+   "answer": "Desert grassland whiptail",
+   "tier": 4
+  },
+  {
+   "answer": "Eastern glass lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Cuban rock iguana",
+   "tier": 4,
+   "aliases": [
+    "Cuban iguana"
+   ]
+  },
+  {
+   "answer": "Anegada iguana",
+   "tier": 4
+  },
+  {
+   "answer": "Jamaican iguana",
+   "tier": 4
+  },
+  {
+   "answer": "Pink iguana",
+   "tier": 4,
+   "aliases": [
+    "Galapagos pink iguana"
+   ]
+  },
+  {
+   "answer": "Crested anole",
+   "tier": 4
+  },
+  {
+   "answer": "Bark anole",
+   "tier": 4
+  },
+  {
+   "answer": "Jamaican giant anole",
+   "tier": 4
+  },
+  {
+   "answer": "Casque-headed lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Jaragua dwarf gecko",
+   "tier": 4,
+   "aliases": [
+    "Dwarf gecko"
+   ]
+  },
+  {
+   "answer": "Turnip-tailed gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Yellow-headed gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Giant ameiva",
+   "tier": 4
+  },
+  {
+   "answer": "Starred agama",
+   "tier": 4
+  },
+  {
+   "answer": "Painted agama",
+   "tier": 4
+  },
+  {
+   "answer": "Rock agama",
+   "tier": 4
+  },
+  {
+   "answer": "Steppe agama",
+   "tier": 4
+  },
+  {
+   "answer": "Caucasian agama",
+   "tier": 4
+  },
+  {
+   "answer": "Schneider's skink",
+   "tier": 4,
+   "aliases": [
+    "Berber skink"
+   ]
+  },
+  {
+   "answer": "Ornate monitor",
+   "tier": 4
+  },
+  {
+   "answer": "Sudan plated lizard",
+   "tier": 4,
+   "aliases": [
+    "Rough-scaled plated lizard"
+   ]
+  },
+  {
+   "answer": "Oustalet's chameleon",
+   "tier": 4,
+   "aliases": [
+    "Malagasy giant chameleon"
+   ]
+  },
+  {
+   "answer": "Labord's chameleon",
+   "tier": 4
+  },
+  {
+   "answer": "Nano-chameleon",
+   "tier": 4,
+   "aliases": [
+    "Brookesia nana",
+    "Brookesia micra"
+   ]
+  },
+  {
+   "answer": "Senegal chameleon",
+   "tier": 4
+  },
+  {
+   "answer": "Fischer's chameleon",
+   "tier": 4
+  },
+  {
+   "answer": "Graceful chameleon",
+   "tier": 4
+  },
+  {
+   "answer": "Mediterranean chameleon",
+   "tier": 4,
+   "aliases": [
+    "Common chameleon",
+    "European chameleon"
+   ]
+  },
+  {
+   "answer": "Namaqua chameleon",
+   "tier": 4
+  },
+  {
+   "answer": "Cape dwarf chameleon",
+   "tier": 4,
+   "aliases": [
+    "Dwarf chameleon"
+   ]
+  },
+  {
+   "answer": "Spectral pygmy chameleon",
+   "tier": 4
+  },
+  {
+   "answer": "Henkel's leaf-tailed gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Ocelot gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Madagascar plated lizard",
+   "tier": 4,
+   "aliases": [
+    "Zonosaurus"
+   ]
+  },
+  {
+   "answer": "Madagascan collared iguana",
+   "tier": 4,
+   "aliases": [
+    "Oplurus"
+   ]
+  },
+  {
+   "answer": "Fan-throated lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Kangaroo lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Hump-nosed lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Green forest lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Indian chameleon",
+   "tier": 4
+  },
+  {
+   "answer": "Japanese grass lizard",
+   "tier": 4,
+   "aliases": [
+    "Long-tailed grass lizard"
+   ]
+  },
+  {
+   "answer": "Japanese gecko",
+   "tier": 4
+  },
+  {
+   "answer": "Common sun skink",
+   "tier": 4,
+   "aliases": [
+    "Many-lined sun skink"
+   ]
+  },
+  {
+   "answer": "Black roughneck monitor",
+   "tier": 4
+  },
+  {
+   "answer": "Spiny-footed lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Iberian wall lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Erhard's wall lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Dalmatian wall lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Aeolian wall lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Tyrrhenian wall lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Balkan wall lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Bedriaga's rock lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Pyrenean rock lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Caucasian rock lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Snake-eyed lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Leaf-toed gecko",
+   "tier": 4,
+   "aliases": [
+    "European leaf-toed gecko"
+   ]
+  },
+  {
+   "answer": "Kotschy's gecko",
+   "tier": 4
+  },
+  {
+   "answer": "La Gomera giant lizard",
+   "tier": 4
+  },
+  {
+   "answer": "La Palma giant lizard",
+   "tier": 4
+  },
+  {
+   "answer": "Megalania",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A goanna as long as a car, gone for 40,000 years. The deep keeps the bones."
+    }
+   ]
+  },
+  {
+   "answer": "Mosasaurus",
+   "aliases": [
+    "Mosasaur"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A sea lizard the size of a bus, gone with the dinosaurs. The deep remembers it fondly."
+    }
+   ]
+  },
+  {
+   "answer": "Worm lizard",
+   "tier": 4,
+   "aliases": [
+    "Amphisbaenian",
+    "Amphisbaena"
+   ],
+   "lenient": [
+    {
+     "line": "Not quite a lizard, more a lizard's burrowing cousin. The deep, which also lives underground, allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mole lizard",
+   "tier": 4,
+   "aliases": [
+    "Ajolote"
+   ],
+   "lenient": [
+    {
+     "line": "Not quite a lizard, more a lizard's burrowing cousin. The deep, which also lives underground, allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Rango",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cartoon lizard, but a lizard. The deep lets it bask."
+    }
+   ]
+  },
+  {
+   "answer": "Pascal",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cartoon lizard, but a lizard. The deep lets it bask."
+    }
+   ]
+  },
+  {
+   "answer": "Gex",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cartoon lizard, but a lizard. The deep lets it bask."
+    }
+   ]
+  },
+  {
+   "answer": "Geico gecko",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cartoon lizard, but a lizard. The deep lets it bask."
+    }
+   ]
+  },
+  {
+   "answer": "Charmander",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cartoon lizard, but a lizard. The deep lets it bask."
+    }
+   ]
+  },
+  {
+   "answer": "Treecko",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cartoon lizard, but a lizard. The deep lets it bask."
+    }
+   ]
+  },
+  {
+   "answer": "Salandit",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cartoon lizard, but a lizard. The deep lets it bask."
+    }
+   ]
+  },
+  {
+   "answer": "Helioptile",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cartoon lizard, but a lizard. The deep lets it bask."
+    }
+   ]
+  },
+  {
+   "answer": "Heliolisk",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cartoon lizard, but a lizard. The deep lets it bask."
+    }
+   ]
+  },
+  {
+   "answer": "Godzilla",
+   "aliases": [
+    "Gojira"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Officially a prehistoric sea monster, but everyone calls it a giant lizard. The deep, a fellow sea monster, agrees."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1272,6 +1880,28 @@
     "Axolotl"
    ],
    "reason": "A reptile or amphibian, but not a lizard."
+  },
+  {
+   "answer": "Gharial",
+   "aliases": [
+    "Frog",
+    "Olm",
+    "Hellbender",
+    "Mudpuppy",
+    "Caecilian"
+   ],
+   "reason": "A reptile or amphibian, but not a lizard."
+  },
+  {
+   "answer": "Velociraptor",
+   "aliases": [
+    "T-Rex",
+    "Pterodactyl",
+    "Stegosaurus",
+    "Brachiosaurus",
+    "Triceratops"
+   ],
+   "reason": "A dinosaur or flying reptile, not a lizard."
   }
  ],
  "section": "Animals"

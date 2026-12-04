@@ -6,7 +6,7 @@ Rules: Any curse from legend, history, sport or popular belief, by its usual nam
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (92 answers)
+## Accepted now (157 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,13 +24,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - 27 Club — Curse of 27 | Forever 27 | Club 27
 - The Flying Dutchman
 - Curse of Tippecanoe — Tecumseh's curse | Zero-year curse | Tippecanoe curse | Twenty-year curse
-- Curse of the Black Pearl — Black Pearl
+- Curse of the Black Pearl — Black Pearl | Aztec gold | Cursed Aztec gold
 - Curse of Oak Island — Oak Island | Oak Island money pit
 - Superman curse — Curse of Superman
 - Poltergeist curse — Curse of Poltergeist
 - The Exorcist curse — Curse of The Exorcist
-- Ötzi curse — Otzi's curse | Iceman's curse | Curse of Ötzi
-- Tamerlane's curse — Curse of Tamerlane | Timur's tomb | Timur's curse | Curse of Timur | Tomb of Timur
+- Ötzi curse — Otzi's curse | Iceman's curse | Curse of Ötzi | Ötzi | Iceman | Ötzi the Iceman
+- Tamerlane's curse — Curse of Tamerlane | Timur's tomb | Timur's curse | Curse of Timur | Tomb of Timur | Tamerlane | Timur
 - Shakespeare's curse — Shakespeare's grave | Cursed be he that moves my bones | Curse on Shakespeare's grave
 - Curse of the Ninth — Ninth symphony curse | Curse of the 9th | Beethoven's ninth curse
 - Madden curse — Madden NFL curse | Madden cover curse | Curse of Madden
@@ -55,7 +55,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Curse of Atreus — House of Atreus | Atreus curse | Curse of the Atreides | Curse of the House of Atreus
 - Sleeping Beauty curse — Spinning wheel curse | Maleficent's curse | Curse of Sleeping Beauty | Sleeping Beauty
 - Curse of the Templars — Jacques de Molay's curse | Templar curse | Knights Templar curse | Molay curse
-- Curse of the Lost Dutchman — Lost Dutchman's Gold Mine | Lost Dutchman mine | Lost Dutchman curse
+- Curse of the Lost Dutchman — Lost Dutchman's Gold Mine | Lost Dutchman mine | Lost Dutchman curse | Lost Dutchman
 - Curse of La Llorona — La Llorona
 - Curse of Montezuma — Montezuma's revenge
 - Curse of the Colonel — Colonel Sanders curse | Colonel curse | Hanshin Tigers curse | Colonel Sanders statue
@@ -86,7 +86,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hands Resist Him
 - Basano Vase — Basano vase curse
 - Blue Diamond Affair — Saudi blue diamond
-- Cruciatus Curse — Cruciatus
+- Cruciatus Curse — Cruciatus | Crucio
 - Avada Kedavra — Killing Curse
 - Imperius Curse — Imperius
 - Curse of the Defence Against the Dark Arts job — Defence Against the Dark Arts curse | DADA curse
@@ -98,8 +98,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Curse of Cassandra — Cassandra
 - Curse of Echo — Echo
 - Curse of Arachne — Arachne
-- Titanic curse — Curse of the Titanic
-- Habsburg curse — Curse of the Habsburgs
+- Titanic curse — Curse of the Titanic | Titanic
+- Habsburg curse — Curse of the Habsburgs | Hapsburg curse | Curse of the Hapsburgs
 - Romanov curse — Curse of the Romanovs
 - Fisher King — Curse of the Fisher King
 - Lady of Shalott
@@ -110,12 +110,81 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Black Spot
 - A Jonah
 
+### Tier 4: obscure (65)
+
+- Curse of 1940 — Rangers curse
+- Curse of Muldoon — Muldoon curse
+- Andretti curse — Curse of the Andrettis
+- Curse of Norm Smith — Norm Smith curse | Melbourne Demons curse
+- Curse of Scotland — Nine of diamonds
+- Commentator's curse
+- Heisman curse — Heisman Trophy curse
+- Oscar curse — Oscar love curse | Best Actress curse
+- Best New Artist curse — Grammy curse
+- Pelé's prediction curse — Curse of Pelé's predictions
+- World Cup holders curse — Defending champions curse
+- Unlucky Mummy — Curse of the Unlucky Mummy | Mummy of Amen-Ra
+- Curse of King Casimir — Casimir curse | King Casimir | Casimir IV
+- Grimaldi curse — Curse of the Grimaldis
+- Black Orlov — Curse of the Black Orlov | Eye of Brahma
+- Woman from Lemb — Lady of Lemb
+- Conjure Chest
+- Mandy the doll — Mandy doll
+- Petrified Forest curse — Petrified wood curse
+- Bhangarh Fort — Bhangarh curse | Bhangarh
+- Kuldhara — Kuldhara curse
+- Bell Witch — Bell Witch curse
+- Curse tablets — Defixiones | Bath curse tablets
+- Ring of Silvianus — Vyne ring
+- The Monkey's Paw
+- Hound of the Baskervilles — Baskerville curse | Curse of the Baskervilles
+- House of Usher — Fall of the House of Usher
+- The One Ring — Isildur's Bane
+- Fiona's curse — Shrek curse
+- Davy Jones — Davy Jones' Locker | Davy Jones's Locker
+- Curse of Macha — Macha's curse
+- Curse of Tantalus — Tantalus
+- Curse of Oedipus — House of Thebes | Labdacid curse | Oedipus | Oedipus curse
+- Curse of Narcissus — Narcissus
+- Curse of Tithonus — Tithonus
+- Picture of Dorian Gray — Dorian Gray
+- Sectumsempra
+- Petrificus Totalus — Full Body-Bind Curse
+- Bat-Bogey Hex
+- Furnunculus
+- Curse of Strahd
+- The Curse of Monkey Island
+- Curse of the Were-Rabbit
+- Curse of Chucky
+- The Curse of Frankenstein
+- Curse of the Pink Panther
+- Curse of the Golden Flower
+- The Curse of the Jade Scorpion
+- Night of the Demon — Curse of the Demon
+- It Follows
+- Drag Me to Hell
+- Thinner
+- Smile
+- Hocus Pocus
+- Harry Potter and the Cursed Child — Cursed Child
+- Curse of Atuk — Atuk curse
+- The Omen curse
+- The Crow curse
+- The Blair Witch — Blair Witch curse
+- Black cat — Black cats
+- Friday the 13th — Friday 13th
+- Seven years bad luck — Broken mirror
+- Walking under a ladder
+- The F-word
+- Vampirism — Vampire | Vampire curse
+
 ### Tier 6: rare jackpots (1)
 
 - Busby's Stoop Chair — Busby's chair | Busby's curse | Busby chair curse | Dead Man's Chair | Chair of death
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Curse | Hex | Jinx | Spell | Witch | Bad luck | Evil eye — "Which curse? The deep wants a name."
+- Swearing | Swear word | Profanity | Cuss word | Bad word — "A different kind of curse. The deep wants a hex with a name."

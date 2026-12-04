@@ -6,7 +6,7 @@ Rules: Any company or bank founded before 1900, still trading or long gone, by i
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (713 answers)
+## Accepted now (1214 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -570,7 +570,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wüsthof
 - Voigtländer
 - Rodenstock
-- Hapag
+- Hapag — Hamburg America Line | Hamburg-Amerika Linie
 - Norddeutscher Lloyd
 - Hamburg Süd
 - Bertelsmann
@@ -730,14 +730,519 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Greene King
 - Fuller's
 
+### Tier 4: obscure (501)
+
+- Takeda
+- Kao
+- Morinaga
+- NEC — Nippon Electric Company
+- NYK Line — Nippon Yusen
+- Mikimoto
+- Daimaru
+- Matsuzakaya
+- Sogo
+- Isetan
+- Kubota
+- Tokio Marine
+- Yebisu
+- Mizkan
+- Gekkeikan
+- Toraya
+- Ippodo
+- Yamamotoyama
+- Sudo Honke
+- Ichimonjiya Wasuke
+- Tanaka Iga
+- Tong Ren Tang
+- Quanjude
+- Lee Kum Kee
+- Zhang Xiaoquan
+- Liubiju
+- Daoxiangcun
+- Rongbaozhai
+- Doosan
+- Dongwha
+- Woori Bank
+- Tata — Tata Group | Tata Sons
+- Wadia Group — Wadia
+- Godrej
+- Dabur
+- Kirloskar
+- Britannia Industries — Britannia biscuits
+- Bombay Dyeing
+- Bombay Burmah
+- State Bank of India — SBI | Bank of Calcutta
+- Allahabad Bank
+- Punjab National Bank — PNB
+- Times of India
+- The Hindu
+- Bombay Stock Exchange — BSE
+- Great Indian Peninsula Railway
+- Cox & Kings
+- Higginbotham's
+- Mohan Meakin — Old Monk
+- De Beers
+- Standard Bank
+- Old Mutual
+- South African Breweries — SAB
+- Castle Lager
+- Nedbank
+- Groot Constantia
+- Ashanti Goldfields
+- Elder Dempster
+- Ottoman Bank — Imperial Ottoman Bank
+- Suez Canal Company — Universal Company of the Maritime Suez Canal
+- Panama Canal Company
+- Russian-American Company
+- Nobel Brothers — Branobel
+- Smirnoff
+- Red October — Einem
+- Putilov — Putilov Works
+- Imperial Porcelain Factory — Lomonosov Porcelain
+- Tula Arms Plant
+- José Cuervo — Cuervo
+- Sauza
+- Cuauhtémoc Moctezuma — Cerveceria Cuauhtemoc
+- Banco do Brasil
+- Banco de la Nación Argentina — Banco Nacion
+- Quilmes
+- Bunge
+- Concha y Toro
+- Partagás
+- H. Upmann — Upmann
+- Romeo y Julieta
+- Hoyo de Monterrey
+- Appleton Estate
+- Mount Gay
+- Wray & Nephew
+- Myers's rum
+- Seagram — Seagram's
+- Sleeman
+- Moosehead
+- North West Company
+- Eaton's — T. Eaton Company
+- Simpson's
+- Birks
+- Manulife
+- Sun Life
+- Great-West Life
+- Ganong
+- Redpath — Redpath Sugar
+- Imperial Oil
+- Speight's
+- Whittaker's
+- Edmonds
+- Kirkcaldie & Stains
+- Ballantynes
+- Shaw Savill
+- Bendigo Bank — Bendigo and Adelaide Bank
+- QBE
+- Howard Smith
+- AGL — Australian Gas Light Company
+- Brambles
+- Rio Tinto
+- Mount Lyell
+- Swan Brewery — Swan Lager
+- West End Brewery — West End Draught
+- Uncle Tobys
+- Akubra
+- Driza-Bone
+- Blundstone — Blundstones
+- John Martin's
+- Gowings
+- John Sands
+- The Argus
+- The Bulletin
+- The Advertiser
+- The Mercury
+- The West Australian
+- Sydney Stock Exchange
+- Melbourne Stock Exchange
+- Bank of Van Diemen's Land
+- Hatchards
+- Blackwell's
+- Peter Jones
+- Harvey Nichols
+- Jenners
+- Kendals
+- Bentalls
+- Fenwick
+- House of Fraser
+- Army & Navy Stores
+- Whiteleys
+- Mappin & Webb
+- Smythson
+- Penhaligon's
+- Geo F Trumper — Trumper's
+- D R Harris
+- Whittard — Whittard of Chelsea
+- Crawford's biscuits
+- Walkers Shortbread
+- Tunnock's
+- Mackintosh's — Mackintosh
+- Callard & Bowser
+- Fisherman's Friend
+- Uncle Joe's Mint Balls
+- Spillers
+- A.G. Barr — AG Barr | Irn-Bru
+- R. White's
+- Robinsons squash
+- Young's brewery
+- Adnams
+- Marston's
+- Theakston — Theakston's
+- Samuel Smith — Samuel Smith's
+- Timothy Taylor
+- Wadworth
+- Hook Norton
+- Harveys brewery
+- Thwaites
+- Tennent's
+- McEwan's
+- Belhaven
+- Glenmorangie
+- Talisker
+- Lagavulin
+- Ardbeg
+- Bowmore
+- Highland Park
+- Glenfarclas
+- Bell's whisky
+- Teacher's — Teachers whisky
+- Famous Grouse
+- William Grant & Sons — Grant's whisky
+- Ballantine's
+- Haig — John Haig
+- White Horse whisky
+- Tullamore D.E.W.
+- Powers whiskey
+- Kilbeggan
+- Booth's gin
+- Greenall's
+- Smithwick's
+- Murphy's — Murphy's stout
+- Beamish
+- Harland and Wolff
+- Bewley's
+- Camus
+- Otard
+- Grand Marnier
+- Cointreau
+- Bénédictine
+- Chartreuse
+- Pernod
+- Lillet
+- Noilly Prat
+- Dubonnet
+- Pol Roger
+- Perrier-Jouët
+- Louis Roederer — Roederer
+- Billecart-Salmon
+- Gosset
+- Charles Heidsieck
+- Château Lafite — Lafite Rothschild
+- Château Margaux
+- Château Latour
+- Haut-Brion — Château Haut-Brion
+- Château d'Yquem — Yquem
+- Mouton Rothschild
+- Crédit Agricole
+- Banque de France
+- Paribas
+- Lanvin
+- House of Worth — Worth
+- Goyard
+- Moynat
+- Lancel
+- BHV — Bazar de l'Hôtel de Ville
+- Hédiard
+- Panhard
+- De Dion-Bouton
+- Schneider-Creusot — Schneider et Cie
+- Opinel
+- LU — Lefèvre-Utile
+- Poulain
+- Menier
+- Maille
+- Grey Poupon
+- Badoit
+- Vittel
+- Larousse
+- Le Figaro
+- Havas
+- Lumière
+- French Line — Compagnie Générale Transatlantique
+- Messageries Maritimes
+- Bols
+- De Kuyper
+- Bavaria
+- Verkade
+- Van Lanschot
+- Holland America Line
+- C&A
+- V&D — Vroom & Dreesmann
+- De Bijenkorf — Bijenkorf
+- Albert Heijn
+- Brill
+- Van Nelle
+- Royal Delft — De Porceleyne Fles
+- Côte d'Or
+- Callebaut
+- Delhaize
+- Solvay
+- Société Générale de Belgique
+- Gevaert
+- FN Herstal — Fabrique Nationale
+- Rochefort
+- Westvleteren
+- Affligem
+- Het Anker
+- Red Star Line
+- Zurich Insurance — Zurich
+- Swiss Life
+- Julius Baer — Julius Bär
+- Pictet
+- Lombard Odier
+- Wegelin
+- Wander — Ovomaltine | Ovaltine
+- Wenger
+- Girard-Perregaux
+- Chopard
+- Piaget
+- Baume & Mercier
+- Breitling
+- Bally
+- Schindler
+- Sulzer
+- Georg Fischer
+- Brown, Boveri — BBC
+- Rhaetian Railway
+- Royal Copenhagen
+- Orrefors
+- Kosta — Kosta Boda
+- Husqvarna
+- Atlas Copco
+- ASEA
+- Alfa Laval
+- Sandvik
+- Bofors
+- Handelsbanken
+- SEB — Skandinaviska Enskilda Banken
+- Fazer
+- Iittala
+- Arabia porcelain
+- Fiskars
+- Stockmann
+- Sinebrychoff
+- Wärtsilä
+- Freia
+- Ringnes
+- Mustad
+- DNB — Den norske Bank
+- Kongsberg
+- Orkla
+- Haniel
+- Leica — Leitz
+- Miele
+- Lambertz
+- Niederegger
+- Blüthner
+- Henschel
+- Borsig
+- Schott
+- Ravensburger
+- NSU
+- Horch
+- Adler
+- Dresdner Bank
+- Hofbräu — Hofbräuhaus
+- Augustiner
+- Hacker-Pschorr
+- Weltenburger — Weltenburg Abbey
+- Franziskaner
+- Radeberger
+- Veltins
+- Jever
+- Underberg
+- Einbecker
+- Jacobs Kaffee
+- Piaggio
+- Ansaldo
+- Breda
+- Marzotto
+- Borsalino
+- Fernet-Branca — Branca
+- Cinzano
+- Carpano
+- Strega
+- Galliano
+- Nardini
+- Lavazza
+- Caffè Florian — Florian
+- Antico Caffè Greco — Caffe Greco
+- Venchi
+- Caffarel
+- Galbani
+- Buitoni
+- Bertolli
+- De Cecco
+- Garofalo
+- Voiello
+- Cirio
+- Menabrea
+- Generali — Assicurazioni Generali
+- Banco di Napoli
+- Ricordi
+- Bormioli
+- Santa Maria Novella
+- Mahou
+- Estrella Damm — Damm
+- San Miguel
+- Osborne
+- González Byass — Tio Pepe
+- Marqués de Riscal
+- Banco Santander — Santander
+- BBVA — Banco de Bilbao
+- Sobrino de Botín — Botin
+- Vista Alegre
+- Bertrand bookshop — Livraria Bertrand
+- Pastéis de Belém
+- Croft
+- Warre's
+- Fonseca
+- Cockburn's
+- Demel
+- Sacher — Hotel Sacher
+- Manner
+- Julius Meinl — Meinl
+- Swarovski
+- Riedel
+- Thonet
+- Lobmeyr
+- Augarten
+- Steyr
+- Stiegl
+- Gösser
+- Ottakringer
+- Erste Bank
+- Škoda — Skoda Works
+- Tatra
+- Moser
+- Becherovka
+- Staropramen
+- Kozel
+- Bata
+- Laurin & Klement
+- Koh-i-Noor Hardtmuth
+- Zwack — Unicum
+- Herend
+- Zsolnay
+- Ganz
+- Tungsram
+- Gerbeaud
+- Wedel — E. Wedel
+- Żywiec
+- Okocim
+- Blikle
+- Wyborowa
+- Lorillard
+- Philip Morris
+- R. J. Reynolds
+- American Tobacco Company
+- Old Forester
+- Buffalo Trace
+- Morton Salt
+- Arm & Hammer — Church & Dwight
+- King Arthur Flour — King Arthur Baking
+- Borden
+- Carnation
+- Libby's
+- Welch's
+- Smucker's
+- Postum — Post cereals
+- French's mustard
+- Oscar Mayer
+- Vernors
+- Whitman's
+- Necco
+- Cracker Jack
+- Entenmann's
+- Becton Dickinson
+- Bausch & Lomb
+- Corning
+- PPG — Pittsburgh Plate Glass
+- Sherwin-Williams
+- Benjamin Moore
+- Underwood
+- Baldwin Piano
+- Conn
+- Marlin
+- Browning
+- Schwinn
+- Studebaker
+- Oldsmobile
+- Packard
+- Pierce-Arrow
+- Mack Trucks
+- MassMutual
+- Northwestern Mutual
+- John Hancock
+- Penn Mutual
+- Marshall Field's
+- Wanamaker's
+- Filene's
+- Gimbels
+- Washington Post
+- Associated Press
+- Scribner's — Scribner
+- Little, Brown
+- Putnam
+- Doubleday
+- Merriam-Webster
+- Crayola — Binney & Smith
+- Louisville Slugger — Hillerich & Bradsby
+- Pinkerton — Pinkertons
+- Brink's
+- New York Central
+- Erie Railroad
+- Santa Fe Railway — Atchison, Topeka and Santa Fe
+- Southern Pacific
+- Northern Pacific
+- Great Northern Railway
+- Illinois Central
+- Reading Railroad
+- Panama Railroad
+- Sveriges Riksbank — Riksbank
+- Bank of Japan
+- Banca d'Italia — Bank of Italy
+- Reichsbank
+- Bank of Spain — Banco de España
+- First Bank of the United States — Bank of the United States
+- Bank of North America
+- Paris Bourse
+- Frankfurt Stock Exchange
+- Vienna Stock Exchange
+- Tokyo Stock Exchange
+- St. Peter Stiftskeller — Stiftskeller St. Peter
+- Staffelter Hof
+- Monnaie de Paris — Paris Mint
+- Ye Olde Trip to Jerusalem
+- Tuttle Farm
+- Rolls-Royce
+- IBM
+- General Motors — GM
+- Boeing
+- BMW
+
 ### Tier 6: rare jackpots (2)
 
 - Kongō Gumi
 - Stora Kopparberg — Stora | Stora Enso
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Company | Firm | Business | Corporation | Bank | Shop | Brewery | Factory | Guild | Trading company — "Which one? The deep wants the old firm's name."
 - Apple | Google | Microsoft | Amazon | Facebook | Tesla | McDonald's | Toyota | Sony | Samsung | Qantas | Coles | Disney — "Far too young: the deep wants a firm from before 1900."
+- Adidas | Starbucks | Walmart | Netflix | Twitter | Atlassian | Canva | KFC | Red Bull | Ferrari | Porsche | Hyundai | Lamborghini | Gucci | Prada | Bunnings | Kmart — "Far too young: the deep wants a firm from before 1900."

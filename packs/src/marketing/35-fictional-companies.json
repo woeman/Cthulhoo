@@ -39,7 +39,10 @@
     "Wonka Chocolate Factory",
     "Wonka Factory",
     "Wonka's",
-    "Wonka's Factory"
+    "Wonka's Factory",
+    "Willy Wonka's factory",
+    "Willy Wonka factory",
+    "Wonka's chocolate factory"
    ],
    "tier": 1
   },
@@ -973,7 +976,8 @@
    "answer": "Ellingson Mineral",
    "tier": 4,
    "aliases": [
-    "Ellingson"
+    "Ellingson",
+    "Ellingson Mineral Company"
    ]
   },
   {
@@ -1480,6 +1484,735 @@
   {
    "answer": "Hooli",
    "tier": 4
+  },
+  {
+   "answer": "Buy More",
+   "tier": 4
+  },
+  {
+   "answer": "Sabre",
+   "tier": 4
+  },
+  {
+   "answer": "Michael Scott Paper Company",
+   "tier": 4
+  },
+  {
+   "answer": "Prince Family Paper",
+   "tier": 4
+  },
+  {
+   "answer": "Athlead",
+   "tier": 4,
+   "aliases": [
+    "Athleap"
+   ]
+  },
+  {
+   "answer": "Schrute Farms",
+   "tier": 4
+  },
+  {
+   "answer": "Tom's Bistro",
+   "tier": 4
+  },
+  {
+   "answer": "Rent-A-Swag",
+   "tier": 4
+  },
+  {
+   "answer": "Snakehole Lounge",
+   "tier": 4
+  },
+  {
+   "answer": "Reynholm Industries",
+   "tier": 4,
+   "aliases": [
+    "Reynholm"
+   ]
+  },
+  {
+   "answer": "Black Books",
+   "tier": 4
+  },
+  {
+   "answer": "Top Bun",
+   "tier": 4
+  },
+  {
+   "answer": "Anti-Pesto",
+   "tier": 4
+  },
+  {
+   "answer": "Rovers Return",
+   "tier": 4
+  },
+  {
+   "answer": "Queen Vic",
+   "tier": 4,
+   "aliases": [
+    "The Queen Victoria"
+   ]
+  },
+  {
+   "answer": "The Woolpack",
+   "tier": 4
+  },
+  {
+   "answer": "Nag's Head",
+   "tier": 4
+  },
+  {
+   "answer": "Fat Pizza",
+   "tier": 4
+  },
+  {
+   "answer": "Figgis Agency",
+   "tier": 4
+  },
+  {
+   "answer": "Cobra Kai",
+   "tier": 4
+  },
+  {
+   "answer": "Miyagi-Do",
+   "tier": 4
+  },
+  {
+   "answer": "Paper Street Soap Company",
+   "tier": 4,
+   "aliases": [
+    "Paper Street Soap"
+   ]
+  },
+  {
+   "answer": "Slugworth",
+   "tier": 4
+  },
+  {
+   "answer": "Fickelgruber",
+   "tier": 4
+  },
+  {
+   "answer": "Prodnose",
+   "tier": 4
+  },
+  {
+   "answer": "Gusteau's",
+   "tier": 4
+  },
+  {
+   "answer": "Dinoco",
+   "tier": 4
+  },
+  {
+   "answer": "Rust-eze",
+   "tier": 4
+  },
+  {
+   "answer": "Litwak's",
+   "tier": 4,
+   "aliases": [
+    "Litwak's Arcade"
+   ]
+  },
+  {
+   "answer": "Weenie Hut Jr's",
+   "tier": 4,
+   "aliases": [
+    "Weenie Hut Jr"
+   ]
+  },
+  {
+   "answer": "Goofy Goober",
+   "tier": 4,
+   "aliases": [
+    "Goofy Goober's"
+   ]
+  },
+  {
+   "answer": "Mystery Inc",
+   "tier": 4,
+   "aliases": [
+    "Mystery Incorporated"
+   ]
+  },
+  {
+   "answer": "Insuricare",
+   "tier": 4
+  },
+  {
+   "answer": "DevTech",
+   "tier": 4
+  },
+  {
+   "answer": "Krei Tech",
+   "tier": 4
+  },
+  {
+   "answer": "Bank of Evil",
+   "tier": 4
+  },
+  {
+   "answer": "Octan",
+   "tier": 4
+  },
+  {
+   "answer": "Mendl's",
+   "tier": 4
+  },
+  {
+   "answer": "Globo Gym",
+   "tier": 4,
+   "aliases": [
+    "Globo Gym Purple Cobras"
+   ]
+  },
+  {
+   "answer": "Average Joe's",
+   "tier": 4,
+   "aliases": [
+    "Average Joe's Gym"
+   ]
+  },
+  {
+   "answer": "Fidelity Fiduciary Bank",
+   "tier": 4
+  },
+  {
+   "answer": "Bailey Building and Loan",
+   "tier": 4,
+   "aliases": [
+    "Bailey Bros Building and Loan"
+   ]
+  },
+  {
+   "answer": "Lou's Café",
+   "tier": 4
+  },
+  {
+   "answer": "Biff's Pleasure Paradise",
+   "tier": 4
+  },
+  {
+   "answer": "Café 80's",
+   "tier": 4
+  },
+  {
+   "answer": "Innovative Online Industries",
+   "tier": 4,
+   "aliases": [
+    "IOI"
+   ]
+  },
+  {
+   "answer": "Gregarious Games",
+   "tier": 4
+  },
+  {
+   "answer": "Wallace Corporation",
+   "tier": 4
+  },
+  {
+   "answer": "Townsend Agency",
+   "tier": 4
+  },
+  {
+   "answer": "Carver Media Group",
+   "tier": 4
+  },
+  {
+   "answer": "Zorin Industries",
+   "tier": 4
+  },
+  {
+   "answer": "Osato Chemicals",
+   "tier": 4
+  },
+  {
+   "answer": "Auric Enterprises",
+   "tier": 4
+  },
+  {
+   "answer": "Heisler",
+   "tier": 4,
+   "aliases": [
+    "Heisler Beer"
+   ]
+  },
+  {
+   "answer": "Ubik",
+   "tier": 4
+  },
+  {
+   "answer": "LuthorCorp",
+   "tier": 4
+  },
+  {
+   "answer": "Nelson & Murdock",
+   "tier": 4
+  },
+  {
+   "answer": "Parker Industries",
+   "tier": 4
+  },
+  {
+   "answer": "Rand Enterprises",
+   "tier": 4
+  },
+  {
+   "answer": "Cross Technologies",
+   "tier": 4
+  },
+  {
+   "answer": "Wakandan Design Group",
+   "tier": 4
+  },
+  {
+   "answer": "Grunnings",
+   "tier": 4
+  },
+  {
+   "answer": "Gambol and Japes",
+   "tier": 4
+  },
+  {
+   "answer": "Quality Quidditch Supplies",
+   "tier": 4
+  },
+  {
+   "answer": "Eeylops Owl Emporium",
+   "tier": 4
+  },
+  {
+   "answer": "Hog's Head",
+   "tier": 4
+  },
+  {
+   "answer": "Madam Puddifoot's",
+   "tier": 4,
+   "aliases": [
+    "Puddifoot's"
+   ]
+  },
+  {
+   "answer": "Scrivenshaft's",
+   "tier": 4
+  },
+  {
+   "answer": "Dervish and Banges",
+   "tier": 4
+  },
+  {
+   "answer": "Twilfitt and Tatting's",
+   "tier": 4
+  },
+  {
+   "answer": "Magical Menagerie",
+   "tier": 4
+  },
+  {
+   "answer": "Slug & Jiggers",
+   "tier": 4
+  },
+  {
+   "answer": "Florean Fortescue's",
+   "tier": 4,
+   "aliases": [
+    "Fortescue's"
+   ]
+  },
+  {
+   "answer": "Scrooge and Marley",
+   "tier": 4
+  },
+  {
+   "answer": "Dombey and Son",
+   "tier": 4
+  },
+  {
+   "answer": "Spenlow and Jorkins",
+   "tier": 4
+  },
+  {
+   "answer": "Murdstone and Grinby",
+   "tier": 4
+  },
+  {
+   "answer": "Cheeryble Brothers",
+   "tier": 4
+  },
+  {
+   "answer": "Bachmanity",
+   "tier": 4
+  },
+  {
+   "answer": "Vamonos Pest",
+   "tier": 4
+  },
+  {
+   "answer": "A1A Car Wash",
+   "tier": 4
+  },
+  {
+   "answer": "Wexler McGill",
+   "tier": 4
+  },
+  {
+   "answer": "Mesa Verde",
+   "tier": 4
+  },
+  {
+   "answer": "Sandpiper Crossing",
+   "tier": 4
+  },
+  {
+   "answer": "Blue Cat Lodge",
+   "tier": 4
+  },
+  {
+   "answer": "Cardiff Electric",
+   "tier": 4
+  },
+  {
+   "answer": "Mutiny",
+   "tier": 4
+  },
+  {
+   "answer": "Axe Capital",
+   "tier": 4
+  },
+  {
+   "answer": "Pierpoint & Co",
+   "tier": 4,
+   "aliases": [
+    "Pierpoint"
+   ]
+  },
+  {
+   "answer": "Café Tropical",
+   "tier": 4
+  },
+  {
+   "answer": "Rose Apothecary",
+   "tier": 4
+  },
+  {
+   "answer": "Dragonfly Inn",
+   "tier": 4
+  },
+  {
+   "answer": "Independence Inn",
+   "tier": 4
+  },
+  {
+   "answer": "Doose's Market",
+   "tier": 4,
+   "aliases": [
+    "Dooses"
+   ]
+  },
+  {
+   "answer": "Goliath National Bank",
+   "tier": 4,
+   "aliases": [
+    "GNB"
+   ]
+  },
+  {
+   "answer": "Cloud 9",
+   "tier": 4
+  },
+  {
+   "answer": "Kabletown",
+   "tier": 4
+  },
+  {
+   "answer": "Sheinhardt Wig Company",
+   "tier": 4
+  },
+  {
+   "answer": "Café Nervosa",
+   "tier": 4
+  },
+  {
+   "answer": "Sunshine Cab Company",
+   "tier": 4
+  },
+  {
+   "answer": "Scoops Ahoy",
+   "tier": 4
+  },
+  {
+   "answer": "Surfer Boy Pizza",
+   "tier": 4
+  },
+  {
+   "answer": "Double R Diner",
+   "tier": 4
+  },
+  {
+   "answer": "Great Northern Hotel",
+   "tier": 4
+  },
+  {
+   "answer": "Vesuvio",
+   "tier": 4
+  },
+  {
+   "answer": "Mel's Diner",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Plow",
+   "tier": 4
+  },
+  {
+   "answer": "Plow King",
+   "tier": 4
+  },
+  {
+   "answer": "Gulp 'n' Blow",
+   "tier": 4
+  },
+  {
+   "answer": "Barney's Bowlarama",
+   "tier": 4
+  },
+  {
+   "answer": "Herman's Military Antiques",
+   "tier": 4
+  },
+  {
+   "answer": "Fishy Joe's",
+   "tier": 4
+  },
+  {
+   "answer": "Elzar's Fine Cuisine",
+   "tier": 4
+  },
+  {
+   "answer": "Pawtucket Brewery",
+   "tier": 4
+  },
+  {
+   "answer": "The Drunken Clam",
+   "tier": 4
+  },
+  {
+   "answer": "Happy-Go-Lucky Toy Factory",
+   "tier": 4
+  },
+  {
+   "answer": "Tegridy Farms",
+   "tier": 4
+  },
+  {
+   "answer": "City Wok",
+   "tier": 4
+  },
+  {
+   "answer": "Harbucks",
+   "tier": 4
+  },
+  {
+   "answer": "Raisins",
+   "tier": 4
+  },
+  {
+   "answer": "Blips and Chitz",
+   "tier": 4
+  },
+  {
+   "answer": "Quark's",
+   "tier": 4,
+   "aliases": [
+    "Quark's Bar"
+   ]
+  },
+  {
+   "answer": "Cluckin' Bell",
+   "tier": 4
+  },
+  {
+   "answer": "Burger Shot",
+   "tier": 4
+  },
+  {
+   "answer": "Sprunk",
+   "tier": 4
+  },
+  {
+   "answer": "eCola",
+   "tier": 4
+  },
+  {
+   "answer": "Ammu-Nation",
+   "tier": 4
+  },
+  {
+   "answer": "Pisswasser",
+   "tier": 4
+  },
+  {
+   "answer": "Hyperion",
+   "tier": 4
+  },
+  {
+   "answer": "Maliwan",
+   "tier": 4
+  },
+  {
+   "answer": "Jakobs",
+   "tier": 4
+  },
+  {
+   "answer": "Tediore",
+   "tier": 4
+  },
+  {
+   "answer": "Torgue",
+   "tier": 4
+  },
+  {
+   "answer": "Vladof",
+   "tier": 4
+  },
+  {
+   "answer": "Atlas Corporation",
+   "tier": 4
+  },
+  {
+   "answer": "Silph Co",
+   "tier": 4,
+   "aliases": [
+    "Silph Company"
+   ]
+  },
+  {
+   "answer": "Devon Corporation",
+   "tier": 4
+  },
+  {
+   "answer": "Poké Mart",
+   "tier": 4
+  },
+  {
+   "answer": "Pokémon Center",
+   "tier": 4
+  },
+  {
+   "answer": "Kaiba Corp",
+   "tier": 4
+  },
+  {
+   "answer": "Nook Inc",
+   "tier": 4,
+   "aliases": [
+    "Nook's Cranny"
+   ]
+  },
+  {
+   "answer": "Able Sisters",
+   "tier": 4
+  },
+  {
+   "answer": "UAC",
+   "tier": 4,
+   "aliases": [
+    "Union Aerospace Corporation"
+   ]
+  },
+  {
+   "answer": "Seegson",
+   "tier": 4
+  },
+  {
+   "answer": "Concordance Extraction Corporation",
+   "tier": 4,
+   "aliases": [
+    "CEC"
+   ]
+  },
+  {
+   "answer": "Vishkar Corporation",
+   "tier": 4,
+   "aliases": [
+    "Vishkar"
+   ]
+  },
+  {
+   "answer": "Blume",
+   "tier": 4
+  },
+  {
+   "answer": "JojaMart",
+   "tier": 4,
+   "aliases": [
+    "Joja",
+    "Joja Corporation"
+   ]
+  },
+  {
+   "answer": "Pierre's General Store",
+   "tier": 4,
+   "aliases": [
+    "Pierre's"
+   ]
+  },
+  {
+   "answer": "Freddy Fazbear's Pizza",
+   "tier": 4,
+   "aliases": [
+    "Fazbear Entertainment",
+    "Freddy Fazbear's"
+   ]
+  },
+  {
+   "answer": "Alterra",
+   "tier": 4
+  },
+  {
+   "answer": "Sunset Sarsaparilla",
+   "tier": 4
+  },
+  {
+   "answer": "Red Rocket",
+   "tier": 4
+  },
+  {
+   "answer": "BlasTech",
+   "tier": 4
+  },
+  {
+   "answer": "SoroSuub",
+   "tier": 4
+  },
+  {
+   "answer": "Cygnus Spaceworks",
+   "tier": 4
+  },
+  {
+   "answer": "Trade Federation",
+   "tier": 4
+  },
+  {
+   "answer": "InterGalactic Banking Clan",
+   "tier": 4,
+   "aliases": [
+    "Banking Clan"
+   ]
+  },
+  {
+   "answer": "Techno Union",
+   "tier": 4
+  },
+  {
+   "answer": "Stay Puft",
+   "tier": 4,
+   "aliases": [
+    "Stay Puft Marshmallows"
+   ]
   }
  ],
  "traps": [
@@ -1515,6 +2248,18 @@
     "Warner Bros"
    ],
    "reason": "That one is all too real. The deep wants an invented company."
+  },
+  {
+   "answer": "Theranos",
+   "aliases": [
+    "WeWork",
+    "Lehman Brothers",
+    "Netflix",
+    "Facebook",
+    "Samsung",
+    "Nintendo"
+   ],
+   "reason": "A real company, however much it sounds made up."
   }
  ],
  "section": "Brands"

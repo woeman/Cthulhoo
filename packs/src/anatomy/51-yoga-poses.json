@@ -65,7 +65,8 @@
    "answer": "Cobra",
    "aliases": [
     "Cobra Pose",
-    "Bhujangasana"
+    "Bhujangasana",
+    "Baby Cobra"
    ],
    "tier": 1
   },
@@ -155,7 +156,10 @@
     "Kapotasana",
     "Eka Pada Rajakapotasana",
     "Half pigeon",
-    "Sleeping pigeon"
+    "Sleeping pigeon",
+    "Swan",
+    "Swan Pose",
+    "Sleeping Swan"
    ],
    "tier": 2
   },
@@ -271,7 +275,8 @@
    "aliases": [
     "Forward Bend",
     "Standing Forward Bend",
-    "Uttanasana"
+    "Uttanasana",
+    "Ragdoll"
    ],
    "tier": 2
   },
@@ -279,7 +284,9 @@
    "answer": "Seated Forward Bend",
    "aliases": [
     "Seated Forward Fold",
-    "Paschimottanasana"
+    "Paschimottanasana",
+    "Caterpillar",
+    "Caterpillar Pose"
    ],
    "tier": 2
   },
@@ -341,7 +348,9 @@
    "aliases": [
     "Garland",
     "Yogi Squat",
-    "Malasana"
+    "Malasana",
+    "Squat",
+    "Yoga squat"
    ],
    "tier": 2
   },
@@ -659,7 +668,10 @@
    "answer": "Fire Log",
    "aliases": [
     "Double Pigeon",
-    "Agnistambhasana"
+    "Agnistambhasana",
+    "Square Pose",
+    "Fire Log Pose",
+    "Ankle to Knee"
    ],
    "tier": 3
   },
@@ -857,7 +869,11 @@
   },
   {
    "answer": "Anahatasana",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Melting Heart",
+    "Melting Heart Pose"
+   ]
   },
   {
    "answer": "Salamba Kapotasana",
@@ -947,6 +963,309 @@
   {
    "answer": "Exalted Warrior",
    "tier": 4
+  },
+  {
+   "answer": "Fallen Angel",
+   "tier": 4,
+   "aliases": [
+    "Devaduuta Panna Asana"
+   ]
+  },
+  {
+   "answer": "Flying Crow",
+   "tier": 4
+  },
+  {
+   "answer": "Bharadvaja's Twist",
+   "tier": 4,
+   "aliases": [
+    "Bharadvajasana"
+   ]
+  },
+  {
+   "answer": "Revolved Half Moon",
+   "tier": 4,
+   "aliases": [
+    "Parivrtta Ardha Chandrasana"
+   ]
+  },
+  {
+   "answer": "Standing Bow",
+   "tier": 4,
+   "aliases": [
+    "Standing Bow Pulling",
+    "Dandayamana Dhanurasana"
+   ]
+  },
+  {
+   "answer": "Standing Head to Knee",
+   "tier": 4,
+   "aliases": [
+    "Dandayamana Janushirasana"
+   ]
+  },
+  {
+   "answer": "Fixed Firm",
+   "tier": 4,
+   "aliases": [
+    "Supta Vajrasana"
+   ]
+  },
+  {
+   "answer": "Half Tortoise",
+   "tier": 4,
+   "aliases": [
+    "Ardha Kurmasana"
+   ]
+  },
+  {
+   "answer": "Separate Leg Stretching",
+   "tier": 4
+  },
+  {
+   "answer": "Separate Leg Head to Knee",
+   "tier": 4
+  },
+  {
+   "answer": "Wide-Legged Seated Forward Bend",
+   "tier": 4,
+   "aliases": [
+    "Upavistha Konasana"
+   ]
+  },
+  {
+   "answer": "Heron Pose",
+   "tier": 4,
+   "aliases": [
+    "Krounchasana"
+   ]
+  },
+  {
+   "answer": "Shoelace",
+   "tier": 4,
+   "aliases": [
+    "Shoelace Pose"
+   ]
+  },
+  {
+   "answer": "Dragon",
+   "tier": 4,
+   "aliases": [
+    "Dragon Pose"
+   ]
+  },
+  {
+   "answer": "Saddle",
+   "tier": 4,
+   "aliases": [
+    "Saddle Pose"
+   ]
+  },
+  {
+   "answer": "Bananasana",
+   "tier": 4,
+   "aliases": [
+    "Banana Pose"
+   ]
+  },
+  {
+   "answer": "Snail",
+   "tier": 4,
+   "aliases": [
+    "Snail Pose"
+   ]
+  },
+  {
+   "answer": "Deer",
+   "tier": 4,
+   "aliases": [
+    "Deer Pose"
+   ]
+  },
+  {
+   "answer": "Seal",
+   "tier": 4,
+   "aliases": [
+    "Seal Pose"
+   ]
+  },
+  {
+   "answer": "Toe Squat",
+   "tier": 4
+  },
+  {
+   "answer": "Dragonfly",
+   "tier": 4,
+   "aliases": [
+    "Dragonfly Pose"
+   ]
+  },
+  {
+   "answer": "Twisted Roots",
+   "tier": 4
+  },
+  {
+   "answer": "Windshield Wipers",
+   "tier": 4
+  },
+  {
+   "answer": "Dead Bug",
+   "tier": 4
+  },
+  {
+   "answer": "Grasshopper",
+   "tier": 4,
+   "aliases": [
+    "Grasshopper Pose",
+    "Parsva Bhuja Dandasana"
+   ]
+  },
+  {
+   "answer": "Elephant's Trunk",
+   "tier": 4,
+   "aliases": [
+    "Eka Hasta Bhujasana"
+   ]
+  },
+  {
+   "answer": "King Cobra",
+   "tier": 4,
+   "aliases": [
+    "Raja Bhujangasana"
+   ]
+  },
+  {
+   "answer": "Half Frog",
+   "tier": 4,
+   "aliases": [
+    "Ardha Bhekasana"
+   ]
+  },
+  {
+   "answer": "Reverse Tabletop",
+   "tier": 4,
+   "aliases": [
+    "Reverse Table",
+    "Ardha Purvottanasana"
+   ]
+  },
+  {
+   "answer": "Crab Pose",
+   "tier": 4,
+   "aliases": [
+    "Crab"
+   ]
+  },
+  {
+   "answer": "Two-Legged Inverted Staff",
+   "tier": 4,
+   "aliases": [
+    "Dwi Pada Viparita Dandasana"
+   ]
+  },
+  {
+   "answer": "One-Legged Wheel",
+   "tier": 4,
+   "aliases": [
+    "Eka Pada Urdhva Dhanurasana"
+   ]
+  },
+  {
+   "answer": "Star Pose",
+   "tier": 4,
+   "aliases": [
+    "Utthita Tadasana",
+    "Star"
+   ]
+  },
+  {
+   "answer": "Horse Stance",
+   "tier": 4,
+   "aliases": [
+    "Horse Pose"
+   ]
+  },
+  {
+   "answer": "Skandasana",
+   "tier": 4,
+   "aliases": [
+    "Side Lunge"
+   ]
+  },
+  {
+   "answer": "Revolved Pyramid",
+   "tier": 4,
+   "aliases": [
+    "Parivrtta Parsvottanasana"
+   ]
+  },
+  {
+   "answer": "Revolved Lunge",
+   "tier": 4,
+   "aliases": [
+    "Twisted Lunge"
+   ]
+  },
+  {
+   "answer": "Airplane",
+   "tier": 4,
+   "aliases": [
+    "Airplane Pose",
+    "Dekasana"
+   ]
+  },
+  {
+   "answer": "Superman",
+   "tier": 4,
+   "aliases": [
+    "Superman Pose"
+   ]
+  },
+  {
+   "answer": "Half Boat",
+   "tier": 4,
+   "aliases": [
+    "Ardha Navasana"
+   ]
+  },
+  {
+   "answer": "Rock the Baby",
+   "tier": 4,
+   "aliases": [
+    "Cradle Pose",
+    "Hindolasana"
+   ]
+  },
+  {
+   "answer": "Sleeping Tortoise",
+   "tier": 4,
+   "aliases": [
+    "Supta Kurmasana"
+   ]
+  },
+  {
+   "answer": "Foot Behind the Head",
+   "tier": 4,
+   "aliases": [
+    "Eka Pada Sirsasana"
+   ]
+  },
+  {
+   "answer": "Dolphin Plank",
+   "tier": 4
+  },
+  {
+   "answer": "Knees, Chest and Chin",
+   "tier": 4,
+   "aliases": [
+    "Knees Chest Chin",
+    "Eight-Limbed Pose",
+    "Ashtanga Namaskara"
+   ]
+  },
+  {
+   "answer": "Seated Side Bend",
+   "tier": 4
   }
  ],
  "traps": [
@@ -967,6 +1286,18 @@
     "Pranayama"
    ],
    "reason": "A style or a word, not a pose. Which pose?"
+  },
+  {
+   "answer": "Mudra",
+   "aliases": [
+    "Bandha",
+    "Mantra",
+    "Kundalini",
+    "Yin yoga",
+    "Aerial yoga",
+    "Goat yoga"
+   ],
+   "reason": "Part of yoga, but not a pose. The deep wants a posture."
   }
  ],
  "section": "Muscles"

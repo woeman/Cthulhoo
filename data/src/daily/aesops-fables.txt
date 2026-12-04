@@ -4,23 +4,23 @@ category: myth
 flavor: Old animals whisper old lessons down here, and every one ends with a moral that nobody heeds.
 rules: Any fable traditionally credited to Aesop, by its usual title or a clear description (the dog with the bone, the hare who napped).
 ---
-1 The Tortoise and the Hare | Tortoise and the Hare | The Hare and the Tortoise | Hare and the Tortoise | Tortise and the Hare | The Tortoise and The Hair
+1 The Tortoise and the Hare | Tortoise and the Hare | The Hare and the Tortoise | Hare and the Tortoise | Tortise and the Hare | The Tortoise and The Hair | Slow and steady wins the race | Slow and steady
 1 The Boy Who Cried Wolf | Boy Who Cried Wolf | The Shepherd Boy and the Wolf | Shepherd Boy | Cry wolf | The Boy Who Cryed Wolf
 1 The Fox and the Grapes | Fox and the Grapes | Sour grapes | The Fox and the Sour Grapes
 1 The Ant and the Grasshopper | Ant and the Grasshopper | The Grasshopper and the Ant | Grasshopper and the Ants | The Ants and the Grasshopper
-1 The Lion and the Mouse | Lion and the Mouse | The Mouse and the Lion
-1 The Goose That Laid the Golden Eggs | Golden goose | The Golden Goose | The Hen That Laid the Golden Eggs | Goose that laid the golden egg
-1 The Crow and the Pitcher | Crow and the Pitcher | The Thirsty Crow | The Crow and the Jug
-1 The Town Mouse and the Country Mouse | Town Mouse and Country Mouse | The Country Mouse and the Town Mouse | City Mouse and Country Mouse | Country Mouse and the City Mouse
+1 The Lion and the Mouse | Lion and the Mouse | The Mouse and the Lion | The Mouse Who Freed the Lion | The Mouse and the Net
+1 The Goose That Laid the Golden Eggs | Golden goose | The Golden Goose | The Hen That Laid the Golden Eggs | Goose that laid the golden egg | Killing the goose that laid the golden eggs | The Goose With the Golden Eggs
+1 The Crow and the Pitcher | Crow and the Pitcher | The Thirsty Crow | The Crow and the Jug | The Crow and the Stones
+1 The Town Mouse and the Country Mouse | Town Mouse and Country Mouse | The Country Mouse and the Town Mouse | City Mouse and Country Mouse | Country Mouse and the City Mouse | Country Mouse | Town Mouse
 1 The Wolf in Sheep's Clothing | Wolf in sheep's clothing | Wolf in Sheeps Clothing
 1 The North Wind and the Sun | The Wind and the Sun | North Wind and the Sun | The Sun and the Wind
-2 The Fox and the Crow | Fox and the Crow | The Crow and the Fox | The Fox and the Cheese
+2 The Fox and the Crow | Fox and the Crow | The Crow and the Fox | The Fox and the Cheese | The Crow and the Cheese
 2 The Fox and the Stork | Fox and the Stork | The Fox and the Crane | The Stork and the Fox
-2 The Dog and Its Reflection | The Dog and the Bone | The Dog and His Shadow | Dog and his reflection | The Dog and the Shadow
+2 The Dog and Its Reflection | The Dog and the Bone | The Dog and His Shadow | Dog and his reflection | The Dog and the Shadow | The Dog With the Bone | Dog with a bone
 2 The Frogs Who Desired a King | The Frogs and the King | King Log and King Stork | The Frogs Who Wanted a King
 2 The Ass in the Lion's Skin | The Donkey in the Lion's Skin | Ass in the Lion's Skin
-2 Belling the Cat | The Mice in Council | Who will bell the cat | The Mice and the Cat's Bell
-2 The Milkmaid and Her Pail | The Milkmaid | Don't count your chickens | The Milkmaid and Her Bucket
+2 Belling the Cat | The Mice in Council | Who will bell the cat | The Mice and the Cat's Bell | Bell the cat
+2 The Milkmaid and Her Pail | The Milkmaid | Don't count your chickens | The Milkmaid and Her Bucket | Counting your chickens before they hatch | Don't count your chickens before they hatch
 2 The Oak and the Reed | The Oak and the Reeds | The Reed and the Oak
 2 The Bundle of Sticks | The Father and His Sons | The Old Man and His Sons | Bundle of sticks
 2 The Wolf and the Lamb | Wolf and the Lamb
@@ -110,3 +110,8 @@ x The Scorpion and the Frog :: A famous fable, but it appears centuries after Ae
 x The Three Little Pigs | Little Red Riding Hood | Goldilocks :: A fairy tale, not one of Aesop's fables.
 x The Ugly Duckling | The Emperor's New Clothes :: A story by Hans Christian Andersen, not Aesop.
 x The Very Hungry Caterpillar :: A much-loved picture book, not an ancient fable.
+# Widened 4 Dec 2026 (N36)
+4+ The Cat and the Fox / The Fox and the Cat | The Hare and the Hound / The Hound and the Hare | The Ass and the Wolf | The Ass and His Purchaser / The Ass and His Masters | The Ass Carrying the Image / The Ass and the Idol | The Lion, the Fox and the Stag / The Ass's Brains | The Bear and the Fox | The Boy and the Filberts / The Boy and the Nuts | The Boy Bathing | The Boy and the Nettle | The Bull and the Goat | The Bull and the Calf | The Cat and the Birds | The Cat and the Cock | The Charcoal-Burner and the Fuller | The Crow and the Sheep | The Crow and the Swan | The Dog and the Oyster | The Dog and the Sow | The Dogs and the Hides | The Eagle and the Jackdaw | The Fighting Cocks and the Eagle / The Two Cocks and the Eagle | The Farmer and the Stork | The Fawn and Her Mother | The Fisherman Piping / The Fisherman and His Flute | The Flea and the Man | The Fox and the Bramble | The Fox and the Leopard | The Fox and the Monkey | The Gnat and the Lion | The Goat and the Goatherd | The Hares and the Lions | The Horse and the Groom | The Horse and the Stag | The Hunter and the Woodman | The Jackdaw and the Doves | The Kingdom of the Lion | The Kites and the Pigeons / The Doves and the Hawk | The Lamp | The Lion and the Boar | The Lion and the Statue | The Lion, the Wolf and the Fox | Androcles and the Lion / Androcles / The Slave and the Lion | The Man and the Wooden God | The Man Bitten by a Dog | The Mice and the Weasels | The Mole and Her Mother | The Monkey and the Camel | The Old Woman and the Physician / The Old Woman and the Doctor | The Old Woman and the Wine-Jar | The Old Hound | The One-Eyed Doe | The Oxen and the Axle-Trees | The Peacock and Juno | The Quack Frog | The Raven and the Swan | The Rich Man and the Tanner | The Serpent and the Eagle | The Sick Stag | The Swallow and the Crow | The Thief and His Mother / The Young Thief and His Mother | The Thief and the Housedog | The Three Tradesmen | The Traveller and His Dog | The Travellers and the Plane-Tree / The Plane Tree | The Trumpeter Taken Prisoner | The Two Bags / The Two Wallets | The Wolf and the Goat | The Wolf and the Horse | The Wolf and His Shadow | The Wolf and the Sheep | Mercury and the Sculptor / Hermes and the Statue | Jupiter and the Tortoise / Zeus and the Tortoise | The Lion and the Hare | The Ass and the Frogs
+x Chicken Little | Henny Penny | The Little Red Hen | The Gingerbread Man | Jack and the Beanstalk | The Frog Prince | Puss in Boots | The Fox and the Hound | Brer Rabbit :: A fine tale, but not one of Aesop's.
+x Aesop | Moral of the story :: That is the storyteller, or the lesson. Which fable?
+4+ The Dog and the Hare | The Frog and the Mouse / The Mouse and the Frog
