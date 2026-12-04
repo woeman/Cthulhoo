@@ -78,7 +78,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Niue — Savage Island | Niuean
 
-## Refused on purpose (40)
+## Refused on purpose (42)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -86,21 +86,21 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Faroe Islands | Faroes | Faeroe Islands | Faeroes — "Self-governing, but part of the Danish realm."
 - England | Scotland | Wales | Northern Ireland | Anglesey | Isle of Skye | Skye | Orkney | Hebrides | Isle of Wight — "Part of the United Kingdom, which is the island country here."
 - Isle of Man | Jersey | Guernsey | Channel Islands | Alderney | Sark — "A Crown dependency, not a sovereign state."
-- Bermuda | Cayman Islands | Caymans | Turks and Caicos | British Virgin Islands | Falkland Islands | Falklands | Montserrat | Anguilla | Saint Helena | St Helena | Pitcairn Islands | Pitcairn | Tristan da Cunha | Ascension Island | Diego Garcia | British Indian Ocean Territory | South Georgia — "A British Overseas Territory, not a sovereign state."
+- Bermuda | Cayman Islands | Caymans | Turks and Caicos | British Virgin Islands | Falkland Islands | Falklands | Montserrat | Anguilla | Saint Helena | St Helena | Pitcairn Islands | Pitcairn | Tristan da Cunha | Ascension Island | Diego Garcia | British Indian Ocean Territory | South Georgia | Malvinas | Islas Malvinas | Gibraltar — "A British Overseas Territory, not a sovereign state."
 - Puerto Rico | Guam | US Virgin Islands | Northern Mariana Islands | Virgin Islands — "A territory of the United States, not a sovereign state."
 - American Samoa — "A territory of the United States. Its western neighbour is another matter."
 - Hawaii — "A US state, out in the Pacific."
-- New Caledonia | French Polynesia | Tahiti | Réunion | Martinique | Guadeloupe | Mayotte | Wallis and Futuna | Saint Barthélemy | St Barts | St Barths | Saint Pierre and Miquelon | Kerguelen Islands — "Part of France overseas, not a sovereign state."
+- New Caledonia | French Polynesia | Tahiti | Réunion | Martinique | Guadeloupe | Mayotte | Wallis and Futuna | Saint Barthélemy | St Barts | St Barths | Saint Pierre and Miquelon | Kerguelen Islands | Bora Bora | Moorea | Marquesas Islands | Society Islands — "Part of France overseas, not a sovereign state."
 - Aruba | Curaçao | Sint Maarten | Saint Martin | Bonaire — "A country within the Kingdom of the Netherlands, not a sovereign state."
 - Hong Kong | Macau | Macao — "A special administrative region of China, not a sovereign state."
 - Tokelau — "A territory of New Zealand, not a self-governing state."
-- Zanzibar — "Part of Tanzania since 1964."
+- Zanzibar | Pemba | Unguja — "Part of Tanzania since 1964."
 - Bougainville — "Voted for independence in 2019, but is still an autonomous region, not yet a country."
 - Northern Cyprus | TRNC | North Cyprus — "Recognised as a country only by Turkey."
 - Sealand | Principality of Sealand — "A wartime sea fort off the Suffolk coast that calls itself a principality. Nobody else agrees."
-- Atlantis — "Legend says it sank. The deep is not saying."
+- Atlantis | Lemuria | Mu — "Legend says it sank. The deep is not saying."
 - Tasmania | Van Diemen's Land | Lutruwita — "A state of Australia, not a country of its own."
-- Sicily | Sardinia | Corsica | Crete | Majorca | Mallorca | Ibiza | Tenerife | Gran Canaria | Rhodes | Corfu | Capri | Elba | Gotland | Bornholm | Svalbard | Åland | Socotra | Hainan | Zealand | Jeju | Jeju Island | Andaman Islands | Andaman and Nicobar Islands | Nicobar Islands | Lakshadweep | Easter Island | Rapa Nui | Galápagos | Galápagos Islands | Tierra del Fuego | Chiloé | Vancouver Island | Baffin Island | Long Island | Manhattan | Newfoundland | Prince Edward Island | Cape Breton Island | Sakhalin — "An island, but part of a country with a mainland."
+- Sicily | Sardinia | Corsica | Crete | Majorca | Mallorca | Ibiza | Tenerife | Gran Canaria | Rhodes | Corfu | Capri | Elba | Gotland | Bornholm | Svalbard | Åland | Socotra | Hainan | Zealand | Jeju | Jeju Island | Andaman Islands | Andaman and Nicobar Islands | Nicobar Islands | Lakshadweep | Easter Island | Rapa Nui | Galápagos | Galápagos Islands | Tierra del Fuego | Chiloé | Vancouver Island | Baffin Island | Long Island | Manhattan | Newfoundland | Prince Edward Island | Cape Breton Island | Sakhalin | Phuket | Ko Samui | Koh Samui | Langkawi | Penang | Santorini | Mykonos | Bioko | Fernando Po | Sylt — "An island, but part of a country with a mainland."
 - Bali | Sumatra | Sulawesi | Lombok | Flores | Komodo | Sumba | Bintan | Batam | Madura | Halmahera | Seram | Ambon | Ternate | Moluccas | Maluku | Gili Islands | Gili Trawangan | Nusa Penida | Nusa Lembongan | Bangka | Belitung | Mentawai Islands | Raja Ampat — "An island of Indonesia, not a country of its own."
 - Canary Islands | Canaries | Azores | Madeira | Balearic Islands | Balearics | Madera | Madira — "Islands that belong to Spain or Portugal, not countries of their own."
 - Christmas Island | Norfolk Island | Cocos Islands | Cocos (Keeling) Islands | Lord Howe Island | Kangaroo Island | K'gari | Fraser Island | Rottnest Island | Rottnest | Phillip Island | Torres Strait Islands | Thursday Island | Magnetic Island | Hamilton Island | Whitsunday Islands | Whitsundays | Moreton Island | Stradbroke Island | North Stradbroke Island | Straddie | Bruny Island | King Island | Flinders Island | Melville Island | Tiwi Islands | Groote Eylandt | Dirk Hartog Island | Heron Island | Lady Elliot Island | Hinchinbrook Island | Fitzroy Island | Bribie Island | Great Keppel Island | Daydream Island | Lizard Island | Macquarie Island | Heard Island | French Island | Maria Island — "Australian, not a country of its own."
@@ -113,10 +113,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Malaysia — "Half of it is on Borneo, but the other half is on the mainland."
 - Equatorial Guinea — "Its old capital, Malabo, is on an island, but most of the country is on the mainland, where a new capital was declared in 2026."
 - Tanzania — "Zanzibar is islands, but the rest of the country is mainland."
-- Greece | Italy | Norway | Croatia | Chile | Canada | Estonia | Sweden | Finland | Spain | France | Scotland mainland — "Plenty of islands, but a mainland too."
+- Greece | Italy | Norway | Croatia | Chile | Canada | Estonia | Sweden | Finland | Spain | France | Scotland mainland | Portugal | Netherlands — "Plenty of islands, but a mainland too."
 - Antarctica — "A continent, and nobody's country."
 - North Island | South Island | Te Ika-a-Māui | Te Waipounamu | Stewart Island | Rakiura | Waiheke Island | Waiheke | Great Barrier Island | Chatham Islands | Rangitoto | Rangitoto Island | Kapiti Island | White Island | Whakaari | Auckland Islands | Campbell Island | Kermadec Islands — "Part of New Zealand, not a country of its own."
-- Luzon | Mindanao | Visayas | Palawan | Boracay | Bohol | Mindoro | Leyte — "An island of the Philippines, not a country of its own."
-- Viti Levu | Vanua Levu | Taveuni | Upolu | Savai'i | Tongatapu | Efate | Espiritu Santo | Guadalcanal | Rarotonga | Aitutaki | Gozo | Tarawa | Funafuti | Majuro | Babeldaob | Mahé | Grande Comore | New Britain | New Ireland — "One island of an island country. Name the country."
+- Luzon | Mindanao | Visayas | Palawan | Boracay | Bohol | Mindoro | Leyte | Siargao — "An island of the Philippines, not a country of its own."
+- Viti Levu | Vanua Levu | Taveuni | Upolu | Savai'i | Tongatapu | Efate | Espiritu Santo | Guadalcanal | Rarotonga | Aitutaki | Gozo | Tarawa | Funafuti | Majuro | Babeldaob | Mahé | Grande Comore | New Britain | New Ireland | Kadavu | Malekula | Praslin | La Digue | Anjouan | Mohéli | Carriacou | Bequia | Mustique | Andros | Grand Bahama | Abaco | Eleuthera | Exuma | Sentosa | Kiritimati | Yap | Pohnpei | Chuuk | Kosrae | Koror — "One island of an island country. Name the country."
 - British Isles — "Home to two island countries, the United Kingdom and Ireland. Name one."
+- Canberra | Wellington | Tokyo | Jakarta | Manila | Port Moresby | Port Vila | Honiara | Nuku'alofa | Avarua | Alofi | Colombo | Port Louis | Antananarivo | Moroni | Praia | Valletta | Nicosia | Reykjavik | Dublin | London | Kingston | Havana | Nassau | Bridgetown | Port of Spain | Castries | Roseau | Basseterre | Kingstown | Port-au-Prince | Santo Domingo | Ngerulmud | Palikir | Yaren — "A capital city, not a country. Name the country instead."
+- Treasure Island | Lilliput | Blefuscu | Skull Island | Isla Nublar | Isla Sorna | Themyscira | Neverland | Never Never Land | Sodor | Island of Sodor | Amity Island | Krakoa | Utopia | Gilligan's Island | Fantasy Island | Craggy Island | Summerisle | Monster Island | Bali Ha'i — "An island of fiction, not a country."
 - Refused without a reason (near misses of real answers): Western Sahara | Juba | Nice

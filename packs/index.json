@@ -46,7 +46,7 @@
    "asOf": "2026-11-28",
    "file": "anatomy.json",
    "prompts": 100,
-   "answers": 10531
+   "answers": 10533
   },
   {
    "id": "chemistry",
@@ -70,7 +70,7 @@
    "asOf": "2026-11-28",
    "file": "geography.json",
    "prompts": 100,
-   "answers": 21642
+   "answers": 21649
   },
   {
    "id": "languages",
@@ -82,7 +82,7 @@
    "asOf": "2026-11-28",
    "file": "languages.json",
    "prompts": 100,
-   "answers": 19266
+   "answers": 19297
   },
   {
    "id": "history",
@@ -118,7 +118,7 @@
    "asOf": "2026-11-28",
    "file": "marketing.json",
    "prompts": 100,
-   "answers": 21300
+   "answers": 21328
   },
   {
    "id": "law",
@@ -142,7 +142,7 @@
    "asOf": "2026-11-28",
    "file": "psychology.json",
    "prompts": 100,
-   "answers": 8189
+   "answers": 8190
   },
   {
    "id": "statistics",
@@ -166,7 +166,7 @@
    "asOf": "2026-11-30",
    "file": "biology.json",
    "prompts": 100,
-   "answers": 18350
+   "answers": 18404
   },
   {
    "id": "esl",

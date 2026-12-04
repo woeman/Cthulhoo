@@ -272,7 +272,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nucleus accumbens — Accumbens | Pleasure centre | Pleasure center | Reward centre | Reward center
 - Diencephalon — Interbrain
 - Mammillary bodies — Mammillary body | Mamillary bodies | Mamillary body
-- Cingulate gyrus — Cingulate cortex | Anterior cingulate cortex | Anterior cingulate | Posterior cingulate cortex | Cingulum | Cingulate
+- Cingulate gyrus — Cingulate cortex | Anterior cingulate cortex | Anterior cingulate | Posterior cingulate cortex | Cingulum | Cingulate | ACC
 - Gyri — Gyrus | Convolutions
 - Sulci — Sulcus | Fissures | Fissure
 - Central sulcus — Fissure of Rolando | Rolandic fissure | Central fissure
@@ -284,7 +284,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Reticular formation — Reticular activating system
 - Vermis — Cerebellar vermis
 - Longitudinal fissure — Great longitudinal fissure | Interhemispheric fissure
-- Suprachiasmatic nucleus — SCN | Suprachiasmatic nuclei
+- Suprachiasmatic nucleus — SCN | Suprachiasmatic nuclei | Body clock | Master clock
 - Orbitofrontal cortex — OFC
 - Entorhinal cortex
 - Dentate gyrus
@@ -302,7 +302,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cerebellar peduncles — Cerebellar peduncle
 - Red nucleus
 - Ventral tegmental area — VTA
-- Periaqueductal grey — Periaqueductal gray | Central grey | Central gray
+- Periaqueductal grey — Periaqueductal gray | Central grey | Central gray | PAG
 - Raphe nuclei — Raphe nucleus
 - Olive — Olivary body | Olivary nucleus | Olives
 - Medullary pyramids — Pyramids | Pyramids of the medulla

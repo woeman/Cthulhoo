@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Goalkeeper — Goalie | Keeper | Goaltender | Netminder | GK | Custodian | Shot-stopper
 - Defender — Defence | Defense
-- Midfielder — Midfield | Middie | Mid
+- Midfielder — Midfield | Middie | Mid | Onballer
 - Striker — Strike | Stiker | Sriker | Lone striker
 - Forward
 - Winger — Wide man | Wide player | Wide forward
@@ -70,7 +70,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - False nine — False 9
 - Target man — Target striker
 - Libero
-- Half-back — Halves
+- Half-back — Halves | Halves pairing
 - Left wing — Left winger | Outside left
 - Right wing — Right winger | Outside right
 - Attacker — Attack
@@ -126,7 +126,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Middle blocker — Middle hitter
 - All-rounder
 - Opener — Opening batsman | Opening batter | Opening bowler
-- Spin bowler — Spinner | Spiner | Slow bowler | Left-arm spinner | Left-arm orthodox spinner | Slow left-arm orthodox | Left-arm orthodox | SLA
+- Spin bowler — Spinner | Spiner | Slow bowler | Left-arm spinner | Left-arm orthodox spinner | Slow left-arm orthodox | Left-arm orthodox | SLA | Spinner bowler
 - Fast bowler — Pace bowler | Paceman | Quick bowler | Quick | Tearaway
 - Full-forward
 - Corner-forward
@@ -310,7 +310,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tekong
 - Feeder
 - Death bowler — Death-overs bowler
-- Change bowler — First-change bowler
+- Change bowler — First-change bowler | First change
 - Part-time bowler — Part-timer
 - Mystery spinner
 - Rim protector
@@ -333,14 +333,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Raumdeuter
 - Long stop
 
-## Refused on purpose (16)
+## Refused on purpose (17)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Captain | Skipper | Vice-captain — "A job, not a position. Captains can play anywhere."
 - Substitute | Sub | Reserve | Bench | Benchwarmer | Replacement | Interchange | Super-sub | Impact sub | Impact player | Substitute fielder | Interchange player | Bench player | Concussion sub | Concussion substitute | Blood replacement — "Not a position, just a long wait on the bench."
-- Manager | Coach | Head coach | Offensive coordinator | Defensive coordinator | Physio | Kit man | Water boy | Mascot | Cheerleader | Ball boy | Ball girl | Chairman | Selector | Commentator | Stretcher bearer — "Off the field, not a playing position."
-- Referee | Umpire | Linesman | Assistant referee | Touch judge | Fourth official | VAR | Line judge | Third umpire | Timekeeper | 3rd umpire | 4th official | Video referee | Video ref | TMO | Television match official | Goal umpire | Boundary umpire | Field umpire | Goal judge — "Officials don't play."
+- Manager | Coach | Head coach | Offensive coordinator | Defensive coordinator | Physio | Kit man | Water boy | Mascot | Cheerleader | Ball boy | Ball girl | Chairman | Selector | Commentator | Stretcher bearer | Assistant coach — "Off the field, not a playing position."
+- Referee | Umpire | Linesman | Assistant referee | Touch judge | Fourth official | VAR | Line judge | Third umpire | Timekeeper | 3rd umpire | 4th official | Video referee | Video ref | TMO | Television match official | Goal umpire | Boundary umpire | Field umpire | Goal judge | Ref — "Officials don't play."
 - Fan | Fans | Supporter | Ultras | Spectator — "The loudest member of the team, but not on the pitch."
 - Back four | Back five | Back three | Front three | Midfield three | Back line | Pack | Front five | Tight five | Backfield | Secondary | Bullpen | Battery — "A group of players, not one position."
 - Formation | 4-4-2 | 4-3-3 | Line-up | Starting eleven | Batting order | Rotation — "A shape for the whole team, not one position."
@@ -353,3 +353,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Chinaman bowler | Chinaman — "That old name gives offence. The bowling is now called left-arm wrist spin."
 - Most valuable player | MVP | Star player | Marquee player | Designated player | Franchise player | Veteran — "A label for a player, not a place on the field."
 - Brownlow Medal | Brownlow | Brownlow Medallist | Best and fairest | Dally M | Dally M Medal | Clive Churchill Medal | Norm Smith Medal | Coleman Medal | Golden Boot | Ballon d'Or | Man of the match | Player of the match | Top scorer | Leading goalkicker — "A prize for playing well, not a position to play in."
+- Touchdown | Try | Home run | Behind | Slam dunk | Hat-trick | Field goal | Conversion — "A way to score, not a position."

@@ -6,17 +6,17 @@ Rules: Any weapon or magical object from myth, legend, folklore, scripture, epic
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (417 answers)
+## Accepted now (432 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
-- Excalibur — Caliburn | Caledfwlch | Caliburnus | Escalibor | King Arthur's sword | Arthur's sword | Sword of Arthur
+- Excalibur — Caliburn | Caledfwlch | Caliburnus | Escalibor | King Arthur's sword | Arthur's sword | Sword of Arthur | Excalibur sword | Sword Excalibur
 - Holy Grail — Grail | Sangreal | Holy Chalice | Sangraal | Cup of Christ | Gral | Grai | Holy Chalice of Valencia | Santo Cáliz | Nanteos Cup | Chalice of Christ | Cup of the Last Supper | Last Supper cup
 - Mjölnir — Mjollnir | Thor's hammer | Hammer of Thor | Mjölner
 - Pandora's box — Pandora's jar | Pithos | Box of Pandora | Jar of Pandora | Pandora's casket
-- Golden Fleece — Fleece of gold | Jason's fleece | Fleece | Golden ram's fleece
+- Golden Fleece — Fleece of gold | Jason's fleece | Fleece | Golden ram's fleece | Golden Fleece of Colchis | Fleece of Colchis
 - Philosopher's stone — Sorcerer's stone | Lapis philosophorum
 - Aladdin's lamp — Magic lamp | Genie's lamp | Genie lamp | Aladdin's magic lamp | Wonderful lamp | Lamp | Lamp of Aladdin
 - Magic carpet — Flying carpet | Kovyor-samolyot | Solomon's carpet | Carpet of Solomon
@@ -44,7 +44,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Broomstick — Witch's broom | Broom | Flying broom | Besom | Broomstick of a witch | Magic broom | Magic broomstick
 - Magic wand — Wand | Fairy wand | Wizard's wand | Fairy godmother's wand
 - Crystal ball — Scrying ball | Seer's crystal
-- Kusanagi — Kusanagi no Tsurugi | Ame-no-Murakumo | Grass-Cutting Sword | Grass Cutter | Sword of Kusanagi | Murakumo | Murakumo no Tsurugi | Ame-no-Murakumo no Tsurugi | Sword of the Gathering Clouds
+- Kusanagi — Kusanagi no Tsurugi | Ame-no-Murakumo | Grass-Cutting Sword | Grass Cutter | Sword of Kusanagi | Murakumo | Murakumo no Tsurugi | Ame-no-Murakumo no Tsurugi | Sword of the Gathering Clouds | Kusanagi sword
 - Ruyi Jingu Bang — Ruyi Bang | Jingu Bang | Monkey King's staff | Sun Wukong's staff | Golden-hooped rod | Ruyi Jingu | Golden Cudgel | Gold-banded cudgel | Monkey's staff | Monkey's stick | Dinghai Shenzhen | Nyoibō | Nyoibou | Power Pole
 - Apple of Discord — Apple of Eris | Golden apple of Eris | Golden apple of discord | Eris's apple | Paris's apple | Golden apple
 - Medusa's head — Head of Medusa | Gorgon's head | Gorgoneion | Medusa head
@@ -63,12 +63,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Draupnir — Odin's ring | Ring of Odin
 - Gleipnir — Fenrir's fetter | Gleipner | Fenrir's chain
-- Brísingamen — Freyja's necklace | Brising necklace | Necklace of Freyja
+- Brísingamen — Freyja's necklace | Brising necklace | Necklace of Freyja | Brisingamen necklace
 - Skíðblaðnir — Skithblathnir | Freyr's ship | Frey's ship | Ship of Freyr
 - Gjallarhorn — Heimdall's horn | Horn of Heimdall
-- Gram — Balmung | Nothung | Notung | Sigurd's sword | Siegfried's sword | Nothun
+- Gram — Balmung | Nothung | Notung | Sigurd's sword | Siegfried's sword | Nothun | Gram sword
 - Apples of Iðunn — Idun's apples | Iðunn's apples | Golden apples of Idunn
-- Lia Fáil — Stone of Fál | Coronation stone of Tara
+- Lia Fáil — Stone of Fál | Coronation stone of Tara | Lia Fáil stone
 - Spear of Lugh — Lugh's spear | Areadbhair | Assal | Spear of Assal
 - Claíomh Solais — Claidheamh Soluis | Sword of Light | Sword of Nuada | Nuada's sword
 - Cauldron of the Dagda — Dagda's cauldron | Undry | Cauldron of plenty | Coire Ansic | Undry cauldron
@@ -109,7 +109,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Manaiakalani — Maui's fish-hook | Maui's hook | Fish-hook of Maui | Maui's jawbone
 - Tablet of Destinies — Tablet of Destiny | Tablets of Destiny
 - Cup of Jamshid — Jam-e Jam | Jam-e Jahan-nama | Jamshid's cup | Cup of Jam | Jam's cup
-- Hand of Glory
+- Hand of Glory — Glory hand
 - Spindle — Spinning wheel | Sleeping Beauty's spindle | Cursed spindle | Spinning wheel spindle
 - Pied Piper's pipe — Pipe of the Pied Piper | Magic pipe | Pied Piper's flute
 - Magic porridge pot — Sweet porridge pot | Porridge pot | Magic pot
@@ -129,7 +129,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Golem — Golem of Prague | Prague Golem | Clay golem
 - Plant of immortality — Plant of youth | Gilgamesh's plant | Plant of rejuvenation | Plant of heartbeat
 
-### Tier 4: obscure (142)
+### Tier 4: obscure (143)
 
 - Andvaranaut — Andvari's ring | Ring of the Nibelung | Nibelung ring | Ring of the Nibelungs
 - Mead of Poetry — Mead of Suttungr | Poetic mead | Kvasir's mead | Mead of Suttung | Óðrerir | Odhroerir
@@ -140,15 +140,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lævateinn — Lævatein
 - Naglfar — Naglfari | Ship of nails
 - Hliðskjálf — Odin's throne | Odin's high seat
-- Hrunting
+- Hrunting — Hrunting sword
 - Nægling — Nagling
 - Tarnkappe — Tarnhelm | Tarnkap | Siegfried's cloak
-- Fragarach — Freagarthach | The Answerer | Retaliator
-- Dagda's harp — Uaithne | Harp of the Dagda
+- Fragarach — Freagarthach | The Answerer | Retaliator | Fragarach the Answerer
+- Dagda's harp — Uaithne | Harp of the Dagda | Harp of Dagda
 - Cauldron of Rebirth — Pair Dadeni | Peir Dadeni | Cauldron of regeneration
 - Carnwennan — Arthur's dagger | Carnwenhau
 - Rhongomyniad — Rhongomiant | Arthur's spear | Rhon | Ron
-- Prydwen — Pridwen | Arthur's ship
+- Prydwen — Pridwen | Arthur's ship | Arthur's shield | Shield of Arthur
 - Siege Perilous — Perilous Seat
 - Clarent
 - Arondight — Aroundight | Lancelot's sword
@@ -183,10 +183,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Uchide no kozuchi — Magic mallet | Lucky mallet | Lucky hammer | Mallet of luck | Issun-bōshi's mallet
 - Tamatebako — Urashima's box | Urashima Tarō's box
 - Hagoromo — Feather robe | Feathered robe | Celestial robe | Feather mantle | Robe of feathers | Swan maiden's robe
-- Plantain Fan — Palm-leaf fan | Banana-leaf fan | Iron Fan Princess's fan | Bajiao Shan | Iron fan | Banana fan | Princess Iron Fan's fan
+- Plantain Fan — Palm-leaf fan | Banana-leaf fan | Iron Fan Princess's fan | Bajiao Shan | Iron fan | Banana fan | Princess Iron Fan's fan | Fan of Iron Fan Princess
 - Green Dragon Crescent Blade — Guan Yu's blade | Green Dragon Blade | Qinglong Yanyue Dao | Guan Dao
 - Gan Jiang and Mo Ye — Ganjiang | Mo Ye
-- Joyeuse — Charlemagne's sword
+- Joyeuse — Charlemagne's sword | Joyeuse sword
 - Olifant — Oliphant | Roland's horn
 - Tizona — Tizón | El Cid's sword
 - Colada
@@ -194,7 +194,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water of life — Water of life and death | Living water | Dead water | Water of death | Living and dead water
 - Fortunatus's purse — Bottomless purse | Purse of Fortunatus | Fortunatus' purse | Magic purse
 - Red shoes
-- Tinderbox
+- Tinderbox — Magic tinderbox
 - Snow Queen's mirror — Troll mirror | Devil's mirror | Mirror of the Snow Queen | Troll's mirror
 - Alkahest — Universal solvent | Alcahest
 - Mandrake — Mandragora | Mandrake root | Mandragora root
@@ -273,8 +273,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dreamcatcher — Asabikeshiinh
 - Hope Diamond — Hope diamond curse | Cursed Hope Diamond
 - Koh-i-Noor — Koh-i-Noor diamond | Mountain of Light
+- Emperor's new clothes — Emperor's clothes
 
-### Tier 5: expert (162)
+### Tier 5: expert (176)
 
 - Dáinsleif
 - Hringhorni
@@ -297,9 +298,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Xiuhcoatl — Fire serpent of Huitzilopochtli
 - Tezcatlipoca's mirror — Smoking mirror | Obsidian mirror
 - Derafsh Kaviani — Kaveh's banner | Kaviani banner | Banner of Kaveh | Kaveh's apron
-- Self-laying tablecloth — Skatert-samobranka | Magic tablecloth | Self-spreading tablecloth
+- Self-laying tablecloth — Skatert-samobranka | Magic tablecloth | Self-spreading tablecloth | Tablecloth of plenty
 - Ebony horse — Enchanted horse | Flying ebony horse
-- Golden ball — Frog Prince's golden ball
+- Golden ball — Frog Prince's golden ball | Frog Prince's ball
 - Beast's rose — Enchanted rose | Beauty's rose
 - Princess's pea — Pea | Princess and the Pea's pea
 - Koschei's needle — Koschei's death | Needle of Koschei | Koschei's egg | Egg of Koschei | Needle in the egg
@@ -321,7 +322,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coat of Padarn Beisrudd — Coat of Padarn | Padarn's coat
 - Crock and Dish of Rhygenydd — Crock and Dish of Rhygenydd the Cleric | Dish of Rhygenydd | Crock of Rhygenydd
 - Chessboard of Gwenddoleu — Gwenddoleu's chessboard | Chessboard of Gwenddolau
-- Mantle of Arthur — Arthur's mantle | Llen Arthur | Arthur's cloak
+- Mantle of Arthur — Arthur's mantle | Llen Arthur | Arthur's cloak | Cloak of Arthur
 - Ring of Eluned — Eluned's ring | Stone of Eluned | Luned's ring | Ring of Luned | Stone and Ring of Eluned
 - Mantle of Tegau — Tegau's mantle | Mantle of Tegau Eurfron
 - Curtana — Cortana | Sword of Mercy | Ogier's sword | Courtain | Cortain
@@ -374,7 +375,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eldhrímnir
 - Dragvandil — Egil's sword
 - Angurvadal — Frithiof's sword
-- Silver Branch — Silver bough | Cormac's branch
+- Silver Branch — Silver bough | Cormac's branch | Apple branch | Silver apple branch
 - Mac an Luin — Fionn's sword | Finn's sword
 - Moralltach — Diarmuid's sword
 - Gáe Dearg — Diarmuid's spear | Gáe Derg
@@ -385,7 +386,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Adder stone — Hag stone | Holey stone | Witch stone | Druid's egg | Anguinum | Glain neidr | Serpent's egg
 - Lee Penny — Lockhart's penny
 - Glastonbury Thorn — Holy Thorn | Joseph of Arimathea's staff
-- Sword of the Strange Belt — Sword of the Strange Girdle | Sword with the Strange Hangings | Galahad's sword
+- Sword of the Strange Belt — Sword of the Strange Girdle | Sword with the Strange Hangings | Galahad's sword | Grail sword | Sword of the Grail
 - Murgleis — Ganelon's sword
 - Eckesachs — Eckesax | Ecke's sword
 - Holy Ampulla — Sainte Ampoule | Holy Ampoule
@@ -438,6 +439,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scales of Anubis — Anubis's scales | Scales of Ma'at | Scales of judgement
 - Taming Sari — Keris Taming Sari | Hang Tuah's kris | Hang Tuah's keris
 - Keris Mpu Gandring — Mpu Gandring | Kris of Mpu Gandring
+- Merlin's mirror — Merlin's glass | Merlin's magic mirror
+- Green Knight's axe — Green Knight axe
+- Fail-not — Arc-qui-ne-faut | Tristan's bow
+- Gideon's fleece — Fleece of Gideon
+- Mambrino's helmet — Helmet of Mambrino
+- Balm of Fierabras — Fierabras balm | Balsam of Fierabras | Fierabras's balm
+- Legbiter — Leggbítr
+- Fire-tipped spear — Nezha's spear
+- Night-shining pearl — Luminous pearl | Night pearl | Night-glowing pearl
+- Seven Star Sword — Seven Star Blade
+- Nagamani — Snake jewel | Snake pearl
+- Toadstone — Bufonite
+- Beagalltach — Little Fury
+- Gáe Buide — Gáe Buidhe
 
 ### Tier 6: rare jackpots (3)
 
@@ -445,7 +460,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Skofnung
 - Grótti — Grótti mill | Frodi's mill | Mill of Frodi
 
-## Refused on purpose (48)
+## Refused on purpose (50)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -479,7 +494,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Medusa | Gorgon — "The Gorgon herself. Think of what Perseus carried away."
 - Midas touch | Golden touch | King Midas | Midas — "A gift, or a curse, rather than an object."
 - Achilles' heel — "A weak spot, rather than an object."
-- Dragon | Pegasus | Sleipnir | Unicorn | Phoenix | Minotaur | Cerberus | Kraken | Griffin | Hydra | Arion | Bucephalus | Firebird | Red Hare | Bayard | Nemean lion | Leviathan | Ceryneian Hind | Bunyip | Yowie | Taniwha — "A creature, not an object."
+- Dragon | Pegasus | Sleipnir | Unicorn | Phoenix | Minotaur | Cerberus | Kraken | Griffin | Hydra | Arion | Bucephalus | Firebird | Red Hare | Bayard | Nemean lion | Leviathan | Ceryneian Hind | Bunyip | Yowie | Taniwha | Kamadhenu | Veillantif | Rocinante — "A creature, not an object."
 - Atlantis | Camelot | El Dorado | Mount Olympus | Valhalla | Asgard | Labyrinth | Bifröst | Garden of Eden | Tower of Babel — "A place, rather than an object."
 - Yggdrasil | World tree | Yggdrasill — "A tree that links the nine worlds, rather than an object."
 - Thirteen Treasures of Britain | Thirteen Treasures | Thirteen Treasures of the Island of Britain — "All thirteen at once. Name one of them."
@@ -494,4 +509,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Power Sword | Sword of Grayskull | Sword of Omens — "Invented for a cartoon of the 1980s."
 - Tree of knowledge | Tree of life | Tree of the knowledge of good and evil — "A tree, rather than an object. What grew on it is another matter."
 - Voodoo doll — "Pin dolls owe more to European folk magic and old films than to the Vodou faith."
+- Rainbow Serpent — "A creator being of Aboriginal Australia, not an object."
+- Boomerang | Boomerangs — "A real tool, made for hunting and sport, not an object of legend."
 - Refused without a reason (near misses of real answers): Golden Hind | Holy book | Magic door

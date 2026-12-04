@@ -2001,7 +2001,8 @@
     "Anterior cingulate",
     "Posterior cingulate cortex",
     "Cingulum",
-    "Cingulate"
+    "Cingulate",
+    "ACC"
    ],
    "tier": 5
   },
@@ -2094,9 +2095,20 @@
    "answer": "Suprachiasmatic nucleus",
    "aliases": [
     "SCN",
-    "Suprachiasmatic nuclei"
+    "Suprachiasmatic nuclei",
+    "Body clock",
+    "Master clock"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Body clock",
+      "Master clock"
+     ],
+     "line": "Your body clock is the suprachiasmatic nucleus, a speck above the crossed optic nerves. The deep accepts the nickname."
+    }
+   ]
   },
   {
    "answer": "Orbitofrontal cortex",
@@ -2202,7 +2214,8 @@
    "aliases": [
     "Periaqueductal gray",
     "Central grey",
-    "Central gray"
+    "Central gray",
+    "PAG"
    ],
    "tier": 5
   },

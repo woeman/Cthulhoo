@@ -68,7 +68,8 @@
   {
    "answer": "Simlish",
    "aliases": [
-    "Sim speak"
+    "Sim speak",
+    "Sims language"
    ],
    "tier": 2
   },
@@ -133,7 +134,8 @@
    "aliases": [
     "Dragon language",
     "Dragon tongue",
-    "Thu'um"
+    "Thu'um",
+    "Dovah"
    ],
    "tier": 3,
    "lenient": [
@@ -823,6 +825,29 @@
    "tier": 5
   },
   {
+   "answer": "Hymmnos",
+   "tier": 5,
+   "lore": "The song language invented for the Ar tonelico games."
+  },
+  {
+   "answer": "Doriathrin",
+   "tier": 5,
+   "lore": "Tolkien's language of the Grey-elves of Doriath, a cousin of Sindarin."
+  },
+  {
+   "answer": "Avarin",
+   "tier": 5,
+   "lore": "Tolkien's name for the tongues of the Avari, the Elves who refused the Great Journey."
+  },
+  {
+   "answer": "Common Eldarin",
+   "aliases": [
+    "Eldarin"
+   ],
+   "tier": 5,
+   "lore": "Tolkien's ancestor of all his Elvish tongues, reconstructed by his Elvish loremasters."
+  },
+  {
    "answer": "Lingua Ignota",
    "aliases": [
     "Ignota lingua"
@@ -894,7 +919,8 @@
     "Australian Kriol",
     "Torres Strait Creole",
     "Yumplatok",
-    "Chinook Jargon"
+    "Chinook Jargon",
+    "Russenorsk"
    ],
    "reason": "Pidgins and creoles grow up naturally, not by design."
   },
@@ -923,7 +949,8 @@
     "Rumantsch Grischun",
     "Euskara Batua",
     "Bokmål",
-    "Høgnorsk"
+    "Høgnorsk",
+    "Norwegian Nynorsk"
    ],
    "reason": "A written standard built from real dialects, not an invented language."
   },
@@ -1132,7 +1159,11 @@
     "Cyrillic",
     "Runes",
     "Futhark",
-    "Ogham"
+    "Ogham",
+    "Cuneiform",
+    "Hieroglyphics",
+    "Hieroglyphs",
+    "Elder Futhark"
    ],
    "reason": "An alphabet invented for a real language, not a language itself."
   },
@@ -1144,6 +1175,24 @@
     "Duolingo"
    ],
    "reason": "A way across languages, not a language itself."
+  },
+  {
+   "answer": "Proto-Indo-European",
+   "aliases": [
+    "PIE",
+    "Proto-Germanic",
+    "Proto-Semitic"
+   ],
+   "reason": "Pieced together by scholars from its descendants, not invented."
+  },
+  {
+   "answer": "Revived Cornish",
+   "aliases": [
+    "Kernewek",
+    "Manx",
+    "Manx Gaelic"
+   ],
+   "reason": "Revived from old books and the last speakers, not invented."
   }
  ],
  "section": "Languages",

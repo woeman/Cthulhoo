@@ -6,7 +6,7 @@ Rules: Any named strait, plus the channels, sounds and passages that do a strait
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (205 answers)
+## Accepted now (212 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -52,7 +52,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Korea Strait — Tsushima Strait | Korean Strait | Strait of Korea | Strait of Tsushima | Tsushima
 - Strait of Bonifacio — Bonifacio | Bonifacio Strait | Straits of Bonifacio
 - Beagle Channel
-- Sunda Strait — Strait of Sunda
+- Sunda Strait — Strait of Sunda | Selat Sunda
 - Denmark Strait — Strait of Denmark
 - Straits of Mackinac — Mackinac | Mackinac Strait | Mackinac Straits | Strait of Mackinac
 - Singapore Strait — Strait of Singapore
@@ -85,7 +85,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Foveaux Strait — Foveaux | Strait of Foveaux
 - McMurdo Sound
 - Lancaster Sound
-- Johor Strait — Strait of Johor
+- Johor Strait — Strait of Johor | Tebrau Strait | Straits of Tebrau
 - La Pérouse Strait — Sōya Strait | Strait of La Pérouse
 - Tacoma Narrows
 - Kanmon Straits — Shimonoseki Strait | Kanmon Strait | Strait of Kanmon
@@ -103,7 +103,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lemaire Channel
 - Great Sandy Strait
 
-### Tier 5: expert (122)
+### Tier 5: expert (129)
 
 - Le Maire Strait — Le Maire | Strait of Le Maire
 - Qiongzhou Strait — Hainan Strait | Strait of Qiongzhou
@@ -227,13 +227,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kafireas Strait — Cavo Doro | Kafireas
 - Mykale Strait — Mycale Strait | Strait of Mycale
 - Chios Strait — Strait of Chios
+- Badung Strait — Selat Badung
+- Sydney Heads
+- Chatham Strait
+- Robeson Channel
+- Strait of Salamis — Salamis Strait | Straits of Salamis
+- Riau Strait — Selat Riau
+- Gaspar Strait — Selat Gelasa
 
 ### Tier 6: rare jackpots (2)
 
 - Corryvreckan — Gulf of Corryvreckan | Strait of Corryvreckan | Corryvreckan Whirlpool
 - Euripus Strait — Euripus | Evripos | Euripos | Strait of Euripus
 
-## Refused on purpose (31)
+## Refused on purpose (32)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -255,7 +262,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Strait of Anián | Anian Strait — "A half-legendary strait on old maps. The real one was sailed by Dezhnev in 1648, and later named after Bering."
 - Dire Straits — "A band, named after a tight spot rather than a stretch of sea."
 - Adam's Bridge | Ram Setu | Rama's Bridge — "A chain of shoals and islets between India and Sri Lanka, not a strait."
-- Irish Sea | Celtic Sea | North Sea | Baltic Sea | Red Sea | Black Sea | Caribbean Sea | Tasman Sea | Coral Sea | Arafura Sea | Timor Sea | Sea of Azov | Azov | Mediterranean | Mediterranean Sea | Caribbean | Salish Sea | Solomon Sea | Bismarck Sea — "A sea, not a strait."
+- Irish Sea | Celtic Sea | North Sea | Baltic Sea | Red Sea | Black Sea | Caribbean Sea | Tasman Sea | Coral Sea | Arafura Sea | Timor Sea | Sea of Azov | Azov | Mediterranean | Mediterranean Sea | Caribbean | Salish Sea | Solomon Sea | Bismarck Sea | Molucca Sea | Banda Sea | Java Sea | South China Sea — "A sea, not a strait."
 - Scapa Flow — "A great natural harbour in Orkney, not a strait."
 - Niagara River — "A river, waterfall and all, not a strait."
 - Shatt al-Arab | Arvand Rud — "A river, formed where the Tigris and Euphrates meet, not a strait."
@@ -266,4 +273,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Gallipoli Peninsula | Gelibolu | Anzac Cove — "Land on the Gallipoli peninsula, not water. The Dardanelles would count."
 - The Straits Times — "Singapore's newspaper, not a strait."
 - Straits Settlements — "A British colony named for the Strait of Malacca. The strait would count."
+- Straitjacket | Straightjacket | Strait-laced | Straight-laced — "A jacket, not a strait, though strait once meant tight."
 - Refused without a reason (near misses of real answers): Iran | Tirana

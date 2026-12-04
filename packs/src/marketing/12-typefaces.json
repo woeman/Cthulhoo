@@ -43,7 +43,8 @@
     "Comic Sans Italic",
     "Comic Sans Light",
     "Comic Sans Regular",
-    "Comic Sans Pro"
+    "Comic Sans Pro",
+    "Comic"
    ],
    "tier": 1,
    "lore": "Vincent Connare drew it in 1994 for the speech bubbles of a cartoon dog in Microsoft Bob."
@@ -279,7 +280,8 @@
     "Lucida Bold",
     "Lucida Italic",
     "Lucida Light",
-    "Lucida Regular"
+    "Lucida Regular",
+    "Lucida Blackletter"
    ],
    "tier": 2
   },
@@ -337,7 +339,8 @@
     "Franklin Gothic Italic",
     "Franklin Gothic Light",
     "Franklin Gothic Regular",
-    "Franklin"
+    "Franklin",
+    "Franklin Gothic Medium"
    ],
    "tier": 2
   },
@@ -876,6 +879,9 @@
   },
   {
    "answer": "Corbel",
+   "aliases": [
+    "Corbel Light"
+   ],
    "tier": 4
   },
   {
@@ -953,6 +959,9 @@
   },
   {
    "answer": "Bradley Hand",
+   "aliases": [
+    "Bradley Hand ITC"
+   ],
    "tier": 4
   },
   {
@@ -1324,6 +1333,9 @@
   },
   {
    "answer": "Hiragino",
+   "aliases": [
+    "Hiragino Sans"
+   ],
    "tier": 5
   },
   {
@@ -1649,7 +1661,11 @@
   },
   {
    "answer": "Blackadder ITC",
-   "tier": 5
+   "aliases": [
+    "Blackadder"
+   ],
+   "tier": 5,
+   "lore": "A spiky, scratchy script by Bob Anderton, shipped with Microsoft Office."
   },
   {
    "answer": "Gigi",
@@ -2698,6 +2714,11 @@
   },
   {
    "answer": "Thesis",
+   "aliases": [
+    "TheSans",
+    "TheSerif",
+    "TheMix"
+   ],
    "tier": 5
   },
   {
@@ -2823,6 +2844,150 @@
    "tier": 5
   },
   {
+   "answer": "Dyslexie",
+   "aliases": [
+    "Dyslexie font"
+   ],
+   "tier": 5,
+   "lore": "A typeface for readers with dyslexia by the Dutch designer Christian Boer, with heavy bottoms so letters don't seem to flip."
+  },
+  {
+   "answer": "D'Nealian",
+   "aliases": [
+    "D'Nealian Manuscript"
+   ],
+   "tier": 5,
+   "lore": "An American school handwriting style of 1978, its letters given little tails, and sold as fonts for teachers."
+  },
+  {
+   "answer": "Zaner-Bloser",
+   "tier": 5,
+   "lore": "The American school handwriting method, sold as fonts for printing worksheets."
+  },
+  {
+   "answer": "Spencerian",
+   "aliases": [
+    "Spencerian Script"
+   ],
+   "tier": 5,
+   "lore": "The flowing American business hand of the 1800s, the script of the Coca-Cola logo, and still sold as fonts."
+  },
+  {
+   "answer": "Apple Color Emoji",
+   "tier": 5,
+   "lore": "The font that draws the emoji on iPhones and Macs."
+  },
+  {
+   "answer": "Minecraftia",
+   "aliases": [
+    "Minecraft font"
+   ],
+   "tier": 5,
+   "lore": "A free pixel font drawn after the lettering of Minecraft."
+  },
+  {
+   "answer": "Cousine",
+   "tier": 5,
+   "lore": "A free monospace by Steve Matteson for Chrome OS, cut to match Courier New's widths."
+  },
+  {
+   "answer": "Caladea",
+   "tier": 5,
+   "lore": "A free serif cut to match Cambria's widths, so Word files open without Microsoft's fonts."
+  },
+  {
+   "answer": "Kievit",
+   "aliases": [
+    "FF Kievit"
+   ],
+   "tier": 5,
+   "lore": "A humanist sans by Mike Abbink, released by FontFont in 2001."
+  },
+  {
+   "answer": "Cabinet Grotesk",
+   "tier": 5,
+   "lore": "A free grotesque display face from the Indian Type Foundry's Fontshare."
+  },
+  {
+   "answer": "Neue Haas Unica",
+   "aliases": [
+    "Unica"
+   ],
+   "tier": 5,
+   "lore": "A Swiss grotesque of 1980 meant to bridge Helvetica and Univers, revived by Monotype in 2015."
+  },
+  {
+   "answer": "Aharoni",
+   "tier": 5,
+   "lore": "A bold Hebrew and Latin typeface that comes with Windows."
+  },
+  {
+   "answer": "Phosphate",
+   "tier": 5,
+   "lore": "A chunky inline display face that comes with every Mac."
+  },
+  {
+   "answer": "Trattatello",
+   "tier": 5,
+   "lore": "A decorative display face that comes with every Mac."
+  },
+  {
+   "answer": "Party LET",
+   "tier": 5,
+   "lore": "A loopy Letraset script that comes with Macs."
+  },
+  {
+   "answer": "Athelas",
+   "tier": 5,
+   "lore": "A book serif by Veronika Burian and José Scaglione of TypeTogether, shipped with Macs."
+  },
+  {
+   "answer": "Seravek",
+   "tier": 5,
+   "lore": "A humanist sans by Eric Olson of Process Type Foundry, shipped with Macs and iPhones."
+  },
+  {
+   "answer": "Superclarendon",
+   "tier": 5,
+   "lore": "A sturdy slab serif after the Victorian Clarendons, shipped with Macs."
+  },
+  {
+   "answer": "Luminari",
+   "tier": 5,
+   "lore": "A medieval-flavoured display face that comes with Macs."
+  },
+  {
+   "answer": "Thonburi",
+   "tier": 5,
+   "lore": "The Thai system font on Macs and iPhones."
+  },
+  {
+   "answer": "Euphemia",
+   "aliases": [
+    "Euphemia UCAS"
+   ],
+   "tier": 5,
+   "lore": "A typeface for the syllabics of Inuktitut and Cree, by Ross Mills of Tiro Typeworks."
+  },
+  {
+   "answer": "Apple SD Gothic Neo",
+   "tier": 5,
+   "lore": "The Korean system font on Macs and iPhones."
+  },
+  {
+   "answer": "Songti",
+   "aliases": [
+    "Songti SC"
+   ],
+   "tier": 5,
+   "lore": "The Song-style Chinese serif that comes with Macs."
+  },
+  {
+   "answer": "Klee",
+   "tier": 5,
+   "lore": "A Japanese typeface with the feel of pencil handwriting, shipped with Macs."
+  },
+  {
    "answer": "Doves Type",
    "aliases": [
     "Doves",
@@ -2873,7 +3038,11 @@
     "Uppercase",
     "Roman",
     "Fat Face",
-    "Egyptian"
+    "Egyptian",
+    "Pixel font",
+    "Bitmap font",
+    "Display font",
+    "Script font"
    ],
    "reason": "A family trait, not a typeface. Name one."
   },
@@ -2896,7 +3065,10 @@
     "Shorthand",
     "Emoji",
     "Hieroglyphics",
-    "Cuneiform"
+    "Cuneiform",
+    "Cyrillic",
+    "Unicode",
+    "ASCII"
    ],
    "reason": "A code or a script, not a typeface."
   },
@@ -2921,9 +3093,20 @@
     "Linotype",
     "Adobe",
     "Adobe Fonts",
-    "Google Fonts"
+    "Google Fonts",
+    "Lineto"
    ],
    "reason": "A type foundry, not a typeface. Name one of its fonts."
+  },
+  {
+   "answer": "Dafont",
+   "aliases": [
+    "Dafont.com",
+    "1001 Fonts",
+    "Font Squirrel",
+    "Fontshare"
+   ],
+   "reason": "A website full of free fonts, not a font. Name one of them."
   }
  ],
  "section": "Design"

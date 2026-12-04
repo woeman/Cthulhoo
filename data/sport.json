@@ -3434,7 +3434,7 @@
       "answers": [
         {"answer": "Goalkeeper", "aliases": ["Goalie", "Keeper", "Goaltender", "Netminder", "GK", "Custodian", "Shot-stopper"], "tier": 1},
         {"answer": "Defender", "aliases": ["Defence", "Defense"], "tier": 1},
-        {"answer": "Midfielder", "aliases": ["Midfield", "Middie", "Mid"], "tier": 1},
+        {"answer": "Midfielder", "aliases": ["Midfield", "Middie", "Mid", "Onballer"], "tier": 1},
         {"answer": "Striker", "aliases": ["Strike", "Stiker", "Sriker", "Lone striker"], "tier": 1},
         {"answer": "Forward", "tier": 1},
         {"answer": "Winger", "aliases": ["Wide man", "Wide player", "Wide forward"], "tier": 1},
@@ -3484,7 +3484,7 @@
         {"answer": "False nine", "aliases": ["False 9"], "tier": 3},
         {"answer": "Target man", "aliases": ["Target striker"], "tier": 3},
         {"answer": "Libero", "tier": 3, "lore": "Italian for 'free'. In volleyball the libero wears a different colour from the rest of the team."},
-        {"answer": "Half-back", "aliases": ["Halves"], "tier": 3},
+        {"answer": "Half-back", "aliases": ["Halves", "Halves pairing"], "tier": 3},
         {"answer": "Left wing", "aliases": ["Left winger", "Outside left"], "tier": 3},
         {"answer": "Right wing", "aliases": ["Right winger", "Outside right"], "tier": 3},
         {"answer": "Attacker", "aliases": ["Attack"], "tier": 3},
@@ -3540,7 +3540,7 @@
         {"answer": "Middle blocker", "aliases": ["Middle hitter"], "tier": 3},
         {"answer": "All-rounder", "tier": 3},
         {"answer": "Opener", "aliases": ["Opening batsman", "Opening batter", "Opening bowler"], "tier": 3},
-        {"answer": "Spin bowler", "aliases": ["Spinner", "Spiner", "Slow bowler", "Left-arm spinner", "Left-arm orthodox spinner", "Slow left-arm orthodox", "Left-arm orthodox", "SLA"], "tier": 3},
+        {"answer": "Spin bowler", "aliases": ["Spinner", "Spiner", "Slow bowler", "Left-arm spinner", "Left-arm orthodox spinner", "Slow left-arm orthodox", "Left-arm orthodox", "SLA", "Spinner bowler"], "tier": 3},
         {"answer": "Fast bowler", "aliases": ["Pace bowler", "Paceman", "Quick bowler", "Quick", "Tearaway"], "tier": 3},
         {"answer": "Full-forward", "tier": 3},
         {"answer": "Corner-forward", "tier": 3},
@@ -3718,7 +3718,7 @@
         {"answer": "Tekong", "tier": 5},
         {"answer": "Feeder", "tier": 5},
         {"answer": "Death bowler", "aliases": ["Death-overs bowler"], "tier": 5},
-        {"answer": "Change bowler", "aliases": ["First-change bowler"], "tier": 5},
+        {"answer": "Change bowler", "aliases": ["First-change bowler", "First change"], "tier": 5},
         {"answer": "Part-time bowler", "aliases": ["Part-timer"], "tier": 5},
         {"answer": "Mystery spinner", "tier": 5},
         {"answer": "Rim protector", "tier": 5},
@@ -3741,8 +3741,8 @@
       "traps": [
         {"answer": "Captain", "aliases": ["Skipper", "Vice-captain"], "reason": "A job, not a position. Captains can play anywhere."},
         {"answer": "Substitute", "aliases": ["Sub", "Reserve", "Bench", "Benchwarmer", "Replacement", "Interchange", "Super-sub", "Impact sub", "Impact player", "Substitute fielder", "Interchange player", "Bench player", "Concussion sub", "Concussion substitute", "Blood replacement"], "reason": "Not a position, just a long wait on the bench."},
-        {"answer": "Manager", "aliases": ["Coach", "Head coach", "Offensive coordinator", "Defensive coordinator", "Physio", "Kit man", "Water boy", "Mascot", "Cheerleader", "Ball boy", "Ball girl", "Chairman", "Selector", "Commentator", "Stretcher bearer"], "reason": "Off the field, not a playing position."},
-        {"answer": "Referee", "aliases": ["Umpire", "Linesman", "Assistant referee", "Touch judge", "Fourth official", "VAR", "Line judge", "Third umpire", "Timekeeper", "3rd umpire", "4th official", "Video referee", "Video ref", "TMO", "Television match official", "Goal umpire", "Boundary umpire", "Field umpire", "Goal judge"], "reason": "Officials don't play."},
+        {"answer": "Manager", "aliases": ["Coach", "Head coach", "Offensive coordinator", "Defensive coordinator", "Physio", "Kit man", "Water boy", "Mascot", "Cheerleader", "Ball boy", "Ball girl", "Chairman", "Selector", "Commentator", "Stretcher bearer", "Assistant coach"], "reason": "Off the field, not a playing position."},
+        {"answer": "Referee", "aliases": ["Umpire", "Linesman", "Assistant referee", "Touch judge", "Fourth official", "VAR", "Line judge", "Third umpire", "Timekeeper", "3rd umpire", "4th official", "Video referee", "Video ref", "TMO", "Television match official", "Goal umpire", "Boundary umpire", "Field umpire", "Goal judge", "Ref"], "reason": "Officials don't play."},
         {"answer": "Fan", "aliases": ["Fans", "Supporter", "Ultras", "Spectator"], "reason": "The loudest member of the team, but not on the pitch."},
         {"answer": "Back four", "aliases": ["Back five", "Back three", "Front three", "Midfield three", "Back line", "Pack", "Front five", "Tight five", "Backfield", "Secondary", "Bullpen", "Battery"], "reason": "A group of players, not one position."},
         {"answer": "Formation", "aliases": ["4-4-2", "4-3-3", "Line-up", "Starting eleven", "Batting order", "Rotation"], "reason": "A shape for the whole team, not one position."},
@@ -3754,7 +3754,8 @@
         {"answer": "Golden Snitch", "aliases": ["Snitch", "Quaffle", "Bludger"], "reason": "That's the ball, not a player."},
         {"answer": "Chinaman bowler", "aliases": ["Chinaman"], "reason": "That old name gives offence. The bowling is now called left-arm wrist spin."},
         {"answer": "Most valuable player", "aliases": ["MVP", "Star player", "Marquee player", "Designated player", "Franchise player", "Veteran"], "reason": "A label for a player, not a place on the field."},
-        {"answer": "Brownlow Medal", "aliases": ["Brownlow", "Brownlow Medallist", "Best and fairest", "Dally M", "Dally M Medal", "Clive Churchill Medal", "Norm Smith Medal", "Coleman Medal", "Golden Boot", "Ballon d'Or", "Man of the match", "Player of the match", "Top scorer", "Leading goalkicker"], "reason": "A prize for playing well, not a position to play in."}
+        {"answer": "Brownlow Medal", "aliases": ["Brownlow", "Brownlow Medallist", "Best and fairest", "Dally M", "Dally M Medal", "Clive Churchill Medal", "Norm Smith Medal", "Coleman Medal", "Golden Boot", "Ballon d'Or", "Man of the match", "Player of the match", "Top scorer", "Leading goalkicker"], "reason": "A prize for playing well, not a position to play in."},
+        {"answer": "Touchdown", "aliases": ["Try", "Home run", "Behind", "Slam dunk", "Hat-trick", "Field goal", "Conversion"], "reason": "A way to score, not a position."}
       ]
     },
     {

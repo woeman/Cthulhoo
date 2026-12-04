@@ -6670,7 +6670,17 @@
     "Bhutto",
     "Bhutto family",
     "Sharif family",
-    "Marcos family"
+    "Marcos family",
+    "Bushes",
+    "Trumps",
+    "Clinton",
+    "Clintons",
+    "Murdochs",
+    "Packer",
+    "Packer family",
+    "Hilton",
+    "Hiltons",
+    "Nehru-Gandhi"
    ],
    "reason": "A political or business family. It never ruled a state by right of birth."
   },
@@ -6743,7 +6753,8 @@
     "French kings",
     "English kings",
     "Kings of England",
-    "Kings of France"
+    "Kings of France",
+    "Kingdom"
    ],
    "reason": "There are rather a lot of those. Name one of the families."
   },
@@ -6905,7 +6916,9 @@
     "Queen Elizabeth",
     "Queen Elizabeth II",
     "King Charles",
-    "King Charles III"
+    "King Charles III",
+    "Prince Harry",
+    "Prince William"
    ],
    "reason": "A monarch, not a house. Their family name would count."
   },
@@ -7025,6 +7038,18 @@
     "Alhambra"
    ],
    "reason": "A palace, not a family. Name who lived in it."
+  },
+  {
+   "answer": "Edwardian",
+   "aliases": [
+    "Jacobean",
+    "Regency",
+    "Edwardian era",
+    "Victorian era",
+    "Elizabethan era",
+    "Georgian era"
+   ],
+   "reason": "An age named after a monarch, not a house. The family name would count."
   }
  ],
  "decoys": [

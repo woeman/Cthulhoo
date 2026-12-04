@@ -6,7 +6,7 @@ Rules: Any language made up on purpose: for the world, for fiction or as an expe
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (143 answers)
+## Accepted now (147 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - High Valyrian — Valyrian
 - Na'vi
 - Newspeak
-- Simlish — Sim speak
+- Simlish — Sim speak | Sims language
 - Parseltongue
 - Minionese — Minion | Minion language | Minions | Minion speak
 
@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ido
 - Lojban
 - Nadsat — Nadsat slang
-- Dovahzul — Dragon language | Dragon tongue | Thu'um
+- Dovahzul — Dragon language | Dragon tongue | Thu'um | Dovah
 - Huttese
 - Vulcan — Golic Vulcan | Vulcanian
 - Black Speech — Black Tongue | Orcish | Language of Mordor
@@ -64,7 +64,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chakobsa — Fremen
 - Interslavic — Medžuslovjansky
 
-### Tier 5: expert (98)
+### Tier 5: expert (102)
 
 - Lingua Franca Nova — Elefen | LFN
 - Kotava
@@ -164,6 +164,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Smurfish — Smurf language | Smurf
 - Australasian Signed English — Signed English | Australian Signed English
 - Key Word Sign — Key Word Sign Australia | KWS
+- Hymmnos
+- Doriathrin
+- Avarin
+- Common Eldarin — Eldarin
 
 ### Tier 6: rare jackpots (3)
 
@@ -171,7 +175,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kobaïan
 - Utopian
 
-## Refused on purpose (32)
+## Refused on purpose (34)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -179,10 +183,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Rhyming slang | Cockney rhyming slang | Polari | Thieves' cant | Text speak | Slang | Cant — "Slang laid over English, not an invented language."
 - Cockney — "A real dialect of London, not an invented one."
 - Shelta — "A real language of Irish Travellers, not an invented one."
-- Pidgin | Creole | Tok Pisin | Bislama | Pidgin English | Haitian Creole | Kriol | Australian Kriol | Torres Strait Creole | Yumplatok | Chinook Jargon — "Pidgins and creoles grow up naturally, not by design."
+- Pidgin | Creole | Tok Pisin | Bislama | Pidgin English | Haitian Creole | Kriol | Australian Kriol | Torres Strait Creole | Yumplatok | Chinook Jargon | Russenorsk — "Pidgins and creoles grow up naturally, not by design."
 - Spanglish | Franglais | Hinglish | Denglisch | Taglish | Singlish — "A natural mix of two languages, not an invented one."
 - Hebrew | Modern Hebrew — "Revived, not invented: Hebrew has been read and prayed in for about three thousand years."
-- Nynorsk | Landsmål | Rumantsch Grischun | Euskara Batua | Bokmål | Høgnorsk — "A written standard built from real dialects, not an invented language."
+- Nynorsk | Landsmål | Rumantsch Grischun | Euskara Batua | Bokmål | Høgnorsk | Norwegian Nynorsk — "A written standard built from real dialects, not an invented language."
 - Latin — "Real, if dead: the Romans spoke it."
 - Sanskrit | Ancient Greek | Old English | Sumerian — "A real language that grew up naturally, not an invented one."
 - Python | Java | JavaScript | C++ | HTML | COBOL | Fortran | BASIC | Rust | Ruby | Perl | SQL | Lisp | Scratch | Programming language | Code | C | C# | Swift | Kotlin | PHP — "A programming language. Invented, but for computers, not people."
@@ -205,5 +209,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Strine | Aussie English | Australian English | Strayan | Ocker — "Australian English, spelt the way it sounds. Real, not invented."
 - Zamenhof | L. L. Zamenhof | Ludwik Zamenhof | Tolkien | J. R. R. Tolkien | David J. Peterson | David Peterson | Marc Okrand | Paul Frommer | Schleyer | Johann Martin Schleyer — "A person who made languages, not a language. Name one they made."
 - Shorthand | Pitman | Pitman shorthand | Gregg shorthand | Teeline — "A quick way to write a language down, not a language of its own."
-- Hangul | Hangeul | Shavian | Shavian alphabet | Deseret alphabet | Deseret | Quikscript | Unifon | Initial Teaching Alphabet | ITA | Visible Speech | Cherokee syllabary | N'Ko | Adlam | Glagolitic | Cyrillic | Runes | Futhark | Ogham — "An alphabet invented for a real language, not a language itself."
+- Hangul | Hangeul | Shavian | Shavian alphabet | Deseret alphabet | Deseret | Quikscript | Unifon | Initial Teaching Alphabet | ITA | Visible Speech | Cherokee syllabary | N'Ko | Adlam | Glagolitic | Cyrillic | Runes | Futhark | Ogham | Cuneiform | Hieroglyphics | Hieroglyphs | Elder Futhark — "An alphabet invented for a real language, not a language itself."
 - Babel fish | Universal translator | Rosetta Stone | Duolingo — "A way across languages, not a language itself."
+- Proto-Indo-European | PIE | Proto-Germanic | Proto-Semitic — "Pieced together by scholars from its descendants, not invented."
+- Revived Cornish | Kernewek | Manx | Manx Gaelic — "Revived from old books and the last speakers, not invented."

@@ -6,7 +6,7 @@ Rules: Any insect, living or extinct, as a group or a single species, young ones
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (757 answers)
+## Accepted now (810 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -31,11 +31,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bumblebee — Humblebee | Bombus
 - Honeybee — Western honeybee | Queen bee | Worker bee | Drone | Drone bee | Apis mellifera
 - Hornet — Hornets
-- Termite — White ant | Termites | Isoptera
+- Termite — White ant | Termites | Isoptera | Soldier termite | Termite queen
 - Flea — Fleas | Siphonaptera
-- Louse — Lice | Phthiraptera | Pediculus humanus
+- Louse — Lice | Phthiraptera | Pediculus humanus | Sucking louse
 - Aphid — Greenfly | Plant louse | Aphids
-- Cicada — Cicadas
+- Cicada — Cicadas | Cicada nymph
 - Praying Mantis — Mantis | Mantid | Preying mantis | Mantodea
 - Stick Insect — Walking stick | Stick bug | Phasmid | Giant stick insect | Phasmatodea
 - Earwig — Common earwig | European earwig | Forficula | Dermaptera
@@ -98,7 +98,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bombardier Beetle
 - Tiger Beetle
 - Ground Beetle
-- Diving Beetle — Great diving beetle
+- Diving Beetle — Great diving beetle | Predaceous diving beetle | Predacious diving beetle
 - Colorado Beetle — Colorado potato beetle | Potato beetle
 - Japanese Beetle
 - Boll Weevil
@@ -117,7 +117,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Red Ant
 - Weaver Ant — Green ant | Green tree ant | Oecophylla
 - Honeypot Ant — Honey ant
-- Carpenter Bee
+- Carpenter Bee — Great carpenter bee
 - Mason Bee — Red mason bee
 - Leafcutter Bee — Leafcutting bee | Megachile
 - Killer Bee — Africanised bee | Africanised honeybee
@@ -139,7 +139,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treehopper
 - Scale Insect — Scale
 - Mealybug
-- Whitefly
+- Whitefly — Glasshouse whitefly | Silverleaf whitefly
 - Cochineal
 - Assassin Bug
 - Kissing Bug — Triatomine
@@ -171,7 +171,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Elephant Hawk-moth
 - Emperor Moth
 - Peppered Moth — Biston betularia
-- Clothes Moth — Clothing moth
+- Clothes Moth — Clothing moth | Webbing clothes moth
 - Tiger Moth
 - Cinnabar Moth — Cinnabar
 - Comma — Comma butterfly
@@ -184,9 +184,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fritillary — Fritillary butterfly
 - Skipper — Skipper butterfly
 - True Bug — Hemiptera
-- Witchetty Grub — Witchety grub | Witjuti grub | Bardi grub | Witchetty
+- Witchetty Grub — Witchety grub | Witjuti grub | Bardi grub | Witchetty | Witjuti
 
-### Tier 4: obscure (222)
+### Tier 4: obscure (225)
 
 - Oriental Cockroach
 - Jerusalem Cricket — Potato bug
@@ -274,8 +274,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Harlequin Ladybird — Harlequin ladybug | Harmonia axyridis
 - Cardinal Beetle
 - Mining Bee
-- Sweat Bee
-- Stingless Bee — Sugarbag bee | Australian stingless bee
+- Sweat Bee — Halictid
+- Stingless Bee — Sugarbag bee | Australian stingless bee | Native stingless bee | Tetragonula | Austroplebeia | Sugarbag
 - Orchid Bee
 - Cuckoo Bee
 - Spider Wasp
@@ -292,8 +292,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Argentine Ant
 - Driver Ant — Siafu
 - Trap-jaw Ant
-- Jack Jumper — Jack jumper ant | Jumping jack | Jumping jack ant | Hopper ant
-- Bulldog Ant — Bull ant
+- Jack Jumper — Jack jumper ant | Jumping jack | Jumping jack ant | Hopper ant | Jumper ant
+- Bulldog Ant — Bull ant | Inch ant | Inchman | Inchman ant
 - Harvester Ant
 - Squash Bug
 - Milkweed Bug
@@ -345,17 +345,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wireworm
 - Drain Fly — Moth fly | Sewer fly | Owl midge | Psychodid
 - Louse Fly — Ked | Sheep ked | Deer ked | Forest fly | Hippoboscid
-- Ghost Moth — Swift moth | Hepialid
+- Ghost Moth — Swift moth | Hepialid | Rain moth
 - Green Darner — Common green darner | Anax junius
 - Mopane Worm — Mopani worm | Gonimbrasia belina
 - Woolly Bear — Woolly bear caterpillar | Woolly worm | Isabella tiger moth
 - Hornworm — Tomato hornworm | Tobacco hornworm | Manduca
 - Armyworm — Fall armyworm
 - Cutworm
-- Bollworm — Cotton bollworm | Corn earworm | Helicoverpa
+- Bollworm — Cotton bollworm | Corn earworm | Helicoverpa | Heliothis
 - Bagworm — Bagworm moth | Case moth | Case moths
 - Tent Caterpillar
-- Leaf Miner
+- Leaf Miner — Citrus leafminer
 - Palm Weevil — Red palm weevil | Sago grub | Sago worm | Rhynchophorus
 - Bush Fly — Musca vetustissima
 - March Fly — Bibionid | Lovebug
@@ -410,8 +410,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tree Weta — Wellington tree weta
 - Cave Weta
 - New Zealand Glow-worm — NZ glow-worm | Arachnocampa | Arachnocampa luminosa | Titiwai | Waitomo glow-worm
+- Flower mantis — Flower mantises
+- Common grass blue — Grass blue
+- Green vegetable bug
 
-### Tier 5: expert (365)
+### Tier 5: expert (415)
 
 - Buckeye — Common buckeye
 - Question Mark
@@ -424,7 +427,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Common Crow
 - Common Mormon
 - Lime Butterfly — Lime swallowtail | Chequered swallowtail | Lemon butterfly | Papilio demoleus
-- Common Jezebel
+- Common Jezebel — Jezebel
 - Southern Birdwing
 - Kaiser-i-Hind
 - Indian Leafwing — Oakleaf butterfly | Dead leaf butterfly | Orange oakleaf | Kallima
@@ -467,7 +470,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bald-faced Hornet
 - Panda Ant
 - Crazy Ant — Yellow crazy ant
-- Sugar Ant
+- Sugar Ant — Banded sugar ant
 - Meat Ant
 - Dracula Ant
 - Titanomyrma
@@ -536,11 +539,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Great Yellow Bumblebee
 - Rusty Patched Bumblebee — Bombus affinis
 - Dwarf Honey Bee — Apis florea
-- Teddy Bear Bee
-- Blue-banded Bee — Amegilla
+- Teddy Bear Bee — Teddy bear
+- Blue-banded Bee — Amegilla | Blue banded
 - Hairy-footed Flower Bee — Anthophora plumipes
 - Plasterer Bee — Polyester bee | Colletes
-- Yellow-faced Bee — Hylaeus
+- Yellow-faced Bee — Hylaeus | Masked bee
 - Digger Bee
 - Tree Wasp
 - Median Wasp
@@ -562,7 +565,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vapourer — Vapourer moth | Rusty tussock moth
 - Herald — Herald moth
 - Angle Shades
-- Old Lady — Old lady moth
+- Old Lady — Old lady moth | Granny moth
 - Red Underwing
 - Mother Shipton
 - Scarlet Tiger
@@ -587,7 +590,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tasar Silkworm — Tussah | Tussar | Antheraea mylitta
 - Muga Silkmoth — Antheraea assamensis
 - Eri Silkmoth — Eri silkworm | Samia ricini
-- Emperor Gum Moth
+- Emperor Gum Moth — Gum emperor | Gum emperor moth
 - Zodiac Moth
 - Puss Caterpillar — Asp caterpillar | Southern flannel moth
 - Saddleback Caterpillar
@@ -713,11 +716,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hemlock Woolly Adelgid — Adelgid
 - Cottony Cushion Scale
 - Dog-day Cicada — Annual cicada
-- Yellow Monday
+- Yellow Monday — Yellow Monday cicada
 - Black Prince — Black Prince cicada
-- Cherry Nose
-- Floury Baker
-- Double Drummer
+- Cherry Nose — Cherry nose cicada
+- Floury Baker — Floury baker cicada
+- Double Drummer — Double drummer cicada
 - Brown Locust
 - Red Locust
 - Australian Plague Locust — Plague locust
@@ -768,16 +771,66 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lobster Roach — Nauphoeta cinerea
 - Glow-spot Cockroach
 - Magnetic Termite — Compass termite
-- Cathedral Termite
+- Cathedral Termite — Spinifex termite
 - Drywood Termite
 - Subterranean Termite
-- Giant Northern Termite — Mastotermes
+- Giant Northern Termite — Mastotermes | Darwin termite
 - Razor Grinder — Razor grinder cicada
 - Green-head Ant — Metallic pony ant | Rhytidoponera metallica
 - Bag-shelter Moth — Bag moth | Ochrogaster lunifer
 - Cup Moth — Cup moths | Chinese junk caterpillar | Mottled cup moth | Doratifera
 - Grapevine Moth — Phalaenoides glycinae
 - Bush Cockroach — Ellipsidion | Ellipsidion australe
+- Redeye cicada — Redeye
+- Bladder cicada
+- Bronze orange bug
+- Light brown apple moth — LBAM
+- Hairy cicada — Hairy cicadas | Tettigarcta
+- Dinosaur ant — Nothomyrmecia
+- Coastal brown ant — Big-headed ant
+- Little fire ant — Electric ant
+- Ghost ant
+- Blue ant
+- Flower wasp — Thynnid wasp | Thynnid
+- Orchid dupe wasp — Orchid dupe
+- Helena gum moth
+- White cedar moth
+- Saunders case moth
+- Giant wood moth
+- Varied eggfly — Common eggfly
+- Blue-banded eggfly
+- Orange palmdart
+- Cycad blue
+- Imperial white
+- Black jezebel
+- Big greasy — Clearwing swallowtail
+- Purple crow
+- Lemon migrant
+- Australian admiral — Yellow admiral
+- Large grass yellow
+- Caper gull
+- Macleay's swallowtail
+- Crusader bug
+- Spined predatory shield bug
+- Cotton harlequin bug — Hibiscus harlequin bug
+- Rutherglen bug
+- Needle bug — Water stick insect
+- Toad bug
+- Pie dish beetle
+- Museum beetle
+- Mountain katydid
+- Leichhardt's grasshopper
+- Giant grasshopper — Valanga
+- Matchstick grasshopper
+- Monkey grasshopper
+- Wingless grasshopper
+- Raspy cricket
+- Resin bee
+- Neon cuckoo bee
+- Reed bee
+- Green carpenter bee
+- Steelblue sawfly
+- Railroad worm
 
 ### Tier 6: rare jackpots (3)
 
@@ -785,7 +838,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Heel-walker — Gladiator | Mantophasmatodea | Mantophasmid
 - Diabolical Ironclad Beetle — Ironclad beetle | Phloeodes diabolicus
 
-## Refused on purpose (35)
+## Refused on purpose (36)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -804,7 +857,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Springtail | Springtails | Proturan | Dipluran | Snow flea — "A six-legged cousin of the insects, but no longer counted as one."
 - Tardigrade | Water bear | Moss piglet — "A water bear, with eight stubby legs. Not an insect."
 - Trilobite | Trilobites | Sea scorpion | Eurypterid — "An ancient sea creature with jointed legs, not an insect."
-- Crabs | Lobster | Shrimp | Krill | Reef lobsters | Red lobsters | Green lobster | Rock lobster | Spiny lobster | Slipper lobster | Squat lobster | Blue lobster | Landhoppers | Sandhopper | Beach flea | Lawn shrimp | Sea louses | Fish louse | Barnacle | Water flea | Daphnia | Copepod | Brine shrimp | Sea monkey | Fairy shrimp | Tadpole shrimp | Sea slater | Isopod — "A crustacean, not an insect."
+- Crabs | Lobster | Shrimp | Krill | Reef lobsters | Red lobsters | Green lobster | Rock lobster | Spiny lobster | Slipper lobster | Squat lobster | Blue lobster | Landhoppers | Sandhopper | Beach flea | Lawn shrimp | Sea louses | Fish louse | Barnacle | Water flea | Daphnia | Copepod | Brine shrimp | Sea monkey | Fairy shrimp | Tadpole shrimp | Sea slater | Isopod | Yabby | Yabbies | Prawn | Prawns — "A crustacean, not an insect."
 - Gypsy moth — "Dropped in America in 2021 because it contains a slur. The moth's new name, from 2022, comes from its soft, sponge-like egg masses."
 - Cuckoo spit — "Froth, not an insect, though a young insect hides inside it."
 - Chrysalis | Pupa | Pupae | Cocoon | Larva | Larvae | Nymph — "A stage of life, not a kind of insect. Name the insect."
@@ -824,3 +877,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Horseshoe crab — "A sea creature closer kin to spiders than to insects."
 - Tapeworm | Nematode | Roundworm | Flatworm | Planarian — "A worm with no legs at all, and not an insect."
 - Arthropod | Invertebrate | Hexapod — "Too broad. Name an insect."
+- Cane toad | Cane toads | Green tree frog — "A toad, not an insect, though it eats plenty of them."

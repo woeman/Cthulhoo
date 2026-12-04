@@ -6,7 +6,7 @@ Rules: Any named typeface or font family, from hand-set metal type to the fonts 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (508 answers)
+## Accepted now (532 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Times New Roman — Times | Times Roman | TNR | New Times Roman | Times New Roman Bold | Times New Roman Italic | Times New Roman Light | Times New Roman Regular
 - Arial — Ariel | Arial Black | Arial Unicode | Arial Nova | Arial Bold | Arial Italic | Arial Light | Arial Regular
-- Comic Sans — Comic Sans MS | Comic Sans Bold | Comic Sans Italic | Comic Sans Light | Comic Sans Regular | Comic Sans Pro
+- Comic Sans — Comic Sans MS | Comic Sans Bold | Comic Sans Italic | Comic Sans Light | Comic Sans Regular | Comic Sans Pro | Comic
 - Helvetica — Helvetica Neue | Neue Haas Grotesk | Neue Helvetica | Helvetica Now | Helvetica Narrow | Helvetica Bold | Helvetica Italic | Helvetica Light | Helvetica Regular
 - Calibri — Calibri Bold | Calibri Italic | Calibri Regular
 - Verdana — Verdana Bold | Verdana Italic | Verdana Light | Verdana Regular | Verdana Pro
@@ -35,11 +35,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trebuchet MS — Trebuchet | Trebuchet MS Bold | Trebuchet MS Italic | Trebuchet MS Light | Trebuchet MS Regular
 - Cambria — Cambria Math | Cambria Bold | Cambria Italic | Cambria Light | Cambria Regular
 - Century Gothic — Century Gothic Bold | Century Gothic Italic | Century Gothic Light | Century Gothic Regular
-- Lucida — Lucida Sans | Lucida Bright | Lucida Sans Unicode | Lucida Fax | Lucida Bold | Lucida Italic | Lucida Light | Lucida Regular
+- Lucida — Lucida Sans | Lucida Bright | Lucida Sans Unicode | Lucida Fax | Lucida Bold | Lucida Italic | Lucida Light | Lucida Regular | Lucida Blackletter
 - Palatino — Palatino Linotype | Palatino Bold | Palatino Italic | Palatino Light | Palatino Regular
 - Bodoni — Bodoni MT | Bodoni 72 | Bauer Bodoni | Bodoni Poster | ITC Bodoni | Bodoni Bold | Bodoni Italic | Bodoni Light | Bodoni Regular | Giambattista Bodoni
 - Rockwell — Rockwell Extra Bold | Rockwell Bold | Rockwell Italic | Rockwell Light | Rockwell Regular
-- Franklin Gothic — ITC Franklin Gothic | Franklin Gothic Bold | Franklin Gothic Italic | Franklin Gothic Light | Franklin Gothic Regular | Franklin
+- Franklin Gothic — ITC Franklin Gothic | Franklin Gothic Bold | Franklin Gothic Italic | Franklin Gothic Light | Franklin Gothic Regular | Franklin | Franklin Gothic Medium
 - Segoe UI — Segoe | Segoe UI Emoji | Segoe UI Variable | Segoe UI Symbol | Segoe UI Bold | Segoe UI Italic | Segoe UI Light | Segoe UI Regular | Segoe Pro
 - Roboto — Roboto Mono | Roboto Slab | Roboto Condensed | Roboto Flex | Roboto Serif | Roboto Bold | Roboto Italic | Roboto Light | Roboto Regular
 - Open Sans — Open Sans Bold | Open Sans Italic | Open Sans Light | Open Sans Regular | Open Sans Condensed
@@ -122,7 +122,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mrs Eaves
 - Candara
 - Constantia
-- Corbel
+- Corbel — Corbel Light
 - Microsoft Sans Serif — MS Sans Serif
 - Geneva
 - Chicago
@@ -139,7 +139,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Curlz — Curlz MT
 - Chiller
 - Kristen ITC
-- Bradley Hand
+- Bradley Hand — Bradley Hand ITC
 - Lucida Handwriting
 - Segoe Script
 - Mistral
@@ -185,7 +185,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Interstate
 - Sassoon — Sassoon Primary | Sassoon Infant
 
-### Tier 5: expert (343)
+### Tier 5: expert (367)
 
 - Microgramma
 - Syntax
@@ -219,7 +219,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - SimSun
 - Microsoft YaHei
 - PingFang
-- Hiragino
+- Hiragino — Hiragino Sans
 - Apple Chancery
 - Skia
 - Herculanum
@@ -294,7 +294,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Palace Script
 - Vladimir Script
 - Viner Hand
-- Blackadder ITC
+- Blackadder ITC — Blackadder
 - Gigi
 - Harlow Solid — Harlow
 - Forte
@@ -509,7 +509,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Century Expanded
 - Antique Olive
 - Rotis
-- Thesis
+- Thesis — TheSans | TheSerif | TheMix
 - Officina
 - Fedra
 - Greta
@@ -530,21 +530,46 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Victorian Modern Cursive — Victorian Cursive | Vic Modern Cursive
 - Queensland Modern Cursive — Queensland Beginners | Queensland Cursive | QLD Beginners
 - SA Pre-cursive — South Australian Pre-cursive
+- Dyslexie — Dyslexie font
+- D'Nealian — D'Nealian Manuscript
+- Zaner-Bloser
+- Spencerian — Spencerian Script
+- Apple Color Emoji
+- Minecraftia — Minecraft font
+- Cousine
+- Caladea
+- Kievit — FF Kievit
+- Cabinet Grotesk
+- Neue Haas Unica — Unica
+- Aharoni
+- Phosphate
+- Trattatello
+- Party LET
+- Athelas
+- Seravek
+- Superclarendon
+- Luminari
+- Thonburi
+- Euphemia — Euphemia UCAS
+- Apple SD Gothic Neo
+- Songti — Songti SC
+- Klee
 
 ### Tier 6: rare jackpots (2)
 
 - Doves Type — Doves | Doves Press type | Doves Press
 - Poliphilus — Monotype Poliphilus
 
-## Refused on purpose (8)
+## Refused on purpose (9)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Font | Typeface | Fonts | Default font | Text — "Which font? The deep wants its name."
-- Serif | Sans serif | Sans | Slab serif | Monospace | Script | Handwriting | Italic | Bold | Cursive | Calligraphy | Blackletter | Gothic | Capitals | Small caps | Lowercase | Uppercase | Roman | Fat Face | Egyptian — "A family trait, not a typeface. Name one."
+- Serif | Sans serif | Sans | Slab serif | Monospace | Script | Handwriting | Italic | Bold | Cursive | Calligraphy | Blackletter | Gothic | Capitals | Small caps | Lowercase | Uppercase | Roman | Fat Face | Egyptian | Pixel font | Bitmap font | Display font | Script font — "A family trait, not a typeface. Name one."
 - Microsoft Word | Word | Photoshop | Google Docs | Canva | InDesign — "A program, not a typeface."
-- Morse code | Braille | Semaphore | Shorthand | Emoji | Hieroglyphics | Cuneiform — "A code or a script, not a typeface."
+- Morse code | Braille | Semaphore | Shorthand | Emoji | Hieroglyphics | Cuneiform | Cyrillic | Unicode | ASCII — "A code or a script, not a typeface."
 - Lorem ipsum — "Placeholder text, not a typeface."
 - Gutenberg | Johannes Gutenberg — "The man who brought movable type to Europe, not a typeface."
 - William Caxton — "The printer who brought the press to England in 1476, not a typeface."
-- Monotype | Linotype | Adobe | Adobe Fonts | Google Fonts — "A type foundry, not a typeface. Name one of its fonts."
+- Monotype | Linotype | Adobe | Adobe Fonts | Google Fonts | Lineto — "A type foundry, not a typeface. Name one of its fonts."
+- Dafont | Dafont.com | 1001 Fonts | Font Squirrel | Fontshare — "A website full of free fonts, not a font. Name one of them."

@@ -614,16 +614,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sayfawa — Sayfuwa | Sefuwa | House of Sayfawa | Sayfawa dynasty | Sayfawa family
 - Kaanul — Snake dynasty | Snake Kingdom | House of Kaanul | Kaanul dynasty | Kaanul family
 
-## Refused on purpose (27)
+## Refused on purpose (28)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - House Stark | Lannister | House Lannister | Targaryen | House Targaryen | Baratheon | Tyrell | Martell | Greyjoy | Tully | Arryn | Bolton | Frey | Velaryon | Hightower | House of the Dragon | Atreides | House Atreides | Harkonnen | Corrino | Gryffindor | Slytherin | Hufflepuff | Ravenclaw | Carrington | Ewing | Roy family | Crawley | Bridgerton | Corleone | Skywalker | Elendil | Aragorn | House of Usher | Usher | House of Cards | House of Anubis | House of Lies | Addams Family — "A house of fiction, not of history."
-- Kennedy | Kennedys | Kennedy family | Rothschild | Rothschilds | Rothschild family | Bush family | Nehru–Gandhi family | Gandhi family | Rockefeller | Rockefellers | Vanderbilt | Kardashian | Kardashians | Murdoch | Trump family | Gucci | House of Gucci | Agnelli | Getty | Clinton family | Adams family | Kennedy dynasty | Bush dynasty | Trump dynasty | Clinton dynasty | Jackson family | Nehru | Gandhi | Nehru-Gandhi dynasty | Bhutto | Bhutto family | Sharif family | Marcos family — "A political or business family. It never ruled a state by right of birth."
+- Kennedy | Kennedys | Kennedy family | Rothschild | Rothschilds | Rothschild family | Bush family | Nehru–Gandhi family | Gandhi family | Rockefeller | Rockefellers | Vanderbilt | Kardashian | Kardashians | Murdoch | Trump family | Gucci | House of Gucci | Agnelli | Getty | Clinton family | Adams family | Kennedy dynasty | Bush dynasty | Trump dynasty | Clinton dynasty | Jackson family | Nehru | Gandhi | Nehru-Gandhi dynasty | Bhutto | Bhutto family | Sharif family | Marcos family | Bushes | Trumps | Clinton | Clintons | Murdochs | Packer | Packer family | Hilton | Hiltons | Nehru-Gandhi — "A political or business family. It never ruled a state by right of birth."
 - Shah of Iran | Shah of Persia | Shahs of Iran | Caesar | Tsar | Czar | Kaiser | Sultan | Emperor | Caliph | Shogun | Maharaja | Pharaoh | King | Queen | Shah | Khan | Great Khan | Emir | Raja | Rajah | Rama | Nawab | Negus | Tlatoani | Khedive | Doge | Mansa | Kabaka — "A title, not a house. Name the family that held it."
 - Egyptian dynasty | Dynasty of Egypt | Egyptian | Ancient Egyptian dynasty | Pharaonic dynasty | Egyptian pharaohs | Pharaohs of Egypt — "Egypt had more than thirty. Name one of them."
 - Chinese dynasty | Chinese | Chinese imperial family | Dynasty of China | Chinese royal family — "China had dozens. Name one of them."
-- Royal family | Royals | Royal house | Royal dynasty | Imperial family | Monarchy | Indian royal family | Dynasty | French kings | English kings | Kings of England | Kings of France — "There are rather a lot of those. Name one of the families."
+- Royal family | Royals | Royal house | Royal dynasty | Imperial family | Monarchy | Indian royal family | Dynasty | French kings | English kings | Kings of England | Kings of France | Kingdom — "There are rather a lot of those. Name one of the families."
 - Rashidun | Rashidun Caliphate | Rashidun caliphs — "Four caliphs who did not inherit the role, so not a dynasty."
 - Old Kingdom | Middle Kingdom | New Kingdom | Late Period | Intermediate Period | First Intermediate Period | Second Intermediate Period | Third Intermediate Period | Early Dynastic Period | Predynastic | Amarna Period — "An age of Egyptian history, not a dynasty."
 - Five Dynasties | Five Dynasties and Ten Kingdoms | Ten Kingdoms | Three Kingdoms | Warring States | Northern and Southern dynasties | Southern dynasties | Northern dynasties | Sixteen Kingdoms | Spring and Autumn | Spring and Autumn period — "An age of several dynasties, not one. Name one of them."
@@ -632,7 +632,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Wars of the Roses | War of the Roses | Cousins' War — "A war between two houses, not a house itself."
 - Spencer | Spencers | Spencer family | Middleton | Middletons | Bowes-Lyon | Markle | Boleyn | Boleyns | Seymour | Seymours | Parr | Teck — "A family that married into royalty but never reigned."
 - Dracula | Count Dracula | Vlad the Impaler | Vlad Dracula — "One prince of Wallachia, and a count in a novel. His family would count, under its own name."
-- Henry VIII | Elizabeth I | Elizabeth II | Queen Victoria | Victoria | Charles III | Napoleon | Charlemagne | Alexander the Great | Cleopatra | Genghis Khan | Louis XIV | Peter the Great | Tutankhamun | Ramesses II | Akbar | Ashoka | Kublai Khan | Lady Jane Grey | Montezuma | Moctezuma | Macbeth | Meiji | Meiji dynasty | Ranjit Singh | Queen Elizabeth | Queen Elizabeth II | King Charles | King Charles III — "A monarch, not a house. Their family name would count."
+- Henry VIII | Elizabeth I | Elizabeth II | Queen Victoria | Victoria | Charles III | Napoleon | Charlemagne | Alexander the Great | Cleopatra | Genghis Khan | Louis XIV | Peter the Great | Tutankhamun | Ramesses II | Akbar | Ashoka | Kublai Khan | Lady Jane Grey | Montezuma | Moctezuma | Macbeth | Meiji | Meiji dynasty | Ranjit Singh | Queen Elizabeth | Queen Elizabeth II | King Charles | King Charles III | Prince Harry | Prince William — "A monarch, not a house. Their family name would count."
 - House of Lords | House of Commons | Houses of Parliament | House of Representatives | House of Keys — "A chamber of Parliament, not a royal house."
 - House of Wisdom | Bayt al-Hikma — "A great library of medieval Baghdad, not a royal house."
 - House of Fraser | House of Chanel | House of Dior | House of Fun | House of Blues | House of Hearts — "Not that kind of house."
@@ -644,4 +644,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Neville | Nevilles | Percy | Percys | Howard | Howards | Beaufort | Beauforts | Douglas | Douglases | Campbell | Campbells | Mortimer | Mortimers | Cecil | Cecils | Ibelin | House of Ibelin | Hamilton | House of Hamilton — "A great noble family, but one that never reigned."
 - Han Solo — "A smuggler from Star Wars, not a dynasty. The Han ruled China without him."
 - Buckingham Palace | Kensington Palace | Balmoral | Balmoral Castle | Sandringham | Versailles | Palace of Versailles | Forbidden City | Topkapı Palace | Hampton Court | Hampton Court Palace | Schönbrunn | Schönbrunn Palace | Neuschwanstein | Alhambra — "A palace, not a family. Name who lived in it."
+- Edwardian | Jacobean | Regency | Edwardian era | Victorian era | Elizabethan era | Georgian era — "An age named after a monarch, not a house. The family name would count."
 - Refused without a reason (near misses of real answers): Duck Dynasty
