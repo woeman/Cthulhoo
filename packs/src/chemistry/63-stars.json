@@ -2581,6 +2581,9 @@
   },
   {
    "answer": "LBV 1806-20",
+   "aliases": [
+    "LBV 1806"
+   ],
    "tier": 5
   },
   {
@@ -2618,7 +2621,8 @@
   {
    "answer": "Sakurai's Object",
    "aliases": [
-    "V4334 Sagittarii"
+    "V4334 Sagittarii",
+    "Sakurai"
    ],
    "tier": 5
   },
@@ -2666,7 +2670,9 @@
     "Tycho's Supernova",
     "Tycho's Nova",
     "SN 1572",
-    "B Cassiopeiae"
+    "B Cassiopeiae",
+    "Tycho star",
+    "Tycho supernova"
    ],
    "tier": 5
   },
@@ -3040,7 +3046,8 @@
   {
    "answer": "Hatysa",
    "aliases": [
-    "Iota Orionis"
+    "Iota Orionis",
+    "Nair al Saif"
    ],
    "tier": 5
   },
@@ -4156,7 +4163,8 @@
    "answer": "Algenubi",
    "aliases": [
     "Epsilon Leonis",
-    "Ras Elased Australis"
+    "Ras Elased Australis",
+    "Ras Elased"
    ],
    "tier": 5
   },
@@ -4520,6 +4528,143 @@
    "tier": 5
   },
   {
+   "answer": "Godzilla",
+   "aliases": [
+    "Godzilla star"
+   ],
+   "tier": 5,
+   "lore": "A star in a galaxy billions of light years away, magnified thousands of times by a cluster of galaxies in front of it."
+  },
+  {
+   "answer": "Mothra",
+   "aliases": [
+    "Mothra star"
+   ],
+   "tier": 5,
+   "lore": "A far-off lensed star found by the Webb telescope in 2023, named to keep Godzilla company."
+  },
+  {
+   "answer": "Theta Carinae",
+   "tier": 5,
+   "lore": "The brightest star of the Southern Pleiades, a hot young blue star in Carina."
+  },
+  {
+   "answer": "Gamma Centauri",
+   "aliases": [
+    "Muhlifain"
+   ],
+   "tier": 5,
+   "lore": "A close pair of white stars in the Centaur's waist, easy to see from Australia."
+  },
+  {
+   "answer": "Beta Lupi",
+   "tier": 5,
+   "lore": "The second-brightest star of the Wolf, a blue giant near the Southern Cross."
+  },
+  {
+   "answer": "Alpha Muscae",
+   "tier": 5,
+   "lore": "The brightest star of the Fly, just below the Southern Cross."
+  },
+  {
+   "answer": "Alpha Pictoris",
+   "tier": 5,
+   "lore": "The brightest star of the Painter's Easel, a white star near Canopus."
+  },
+  {
+   "answer": "Alpha Indi",
+   "tier": 5,
+   "lore": "The brightest star of the Indian, an orange giant of the southern sky."
+  },
+  {
+   "answer": "Alpha Doradus",
+   "tier": 5,
+   "lore": "The brightest star of the Swordfish, the constellation that holds the Large Magellanic Cloud."
+  },
+  {
+   "answer": "Alpha Hydri",
+   "tier": 5,
+   "lore": "The brightest star of the Little Water Snake, near Achernar in the far southern sky."
+  },
+  {
+   "answer": "Alpha Arae",
+   "tier": 5,
+   "lore": "The brightest star of the Altar, a blue star of the southern Milky Way."
+  },
+  {
+   "answer": "Beta Arae",
+   "tier": 5,
+   "lore": "An orange giant, the brightest star of the Altar after Alpha."
+  },
+  {
+   "answer": "Epsilon Centauri",
+   "tier": 5,
+   "lore": "A blue giant of Centaurus that pulses slightly in brightness."
+  },
+  {
+   "answer": "Zeta Scorpii",
+   "tier": 5,
+   "lore": "A pair of stars in the Scorpion's tail, one of them among the brightest supergiants known."
+  },
+  {
+   "answer": "Eta Scorpii",
+   "tier": 5,
+   "lore": "A white star in the curve of the Scorpion's tail."
+  },
+  {
+   "answer": "Iota Scorpii",
+   "tier": 5,
+   "lore": "A yellow supergiant near the Scorpion's sting."
+  },
+  {
+   "answer": "Tau Bootis",
+   "tier": 5,
+   "lore": "A star in Boötes with a giant planet so close that it has locked the star's spin to its orbit."
+  },
+  {
+   "answer": "KELT-9",
+   "tier": 5,
+   "lore": "A blazing blue star whose planet is the hottest yet found, hotter than many stars."
+  },
+  {
+   "answer": "WASP-76",
+   "tier": 5,
+   "lore": "A star whose planet is so hot that iron rains on its night side."
+  },
+  {
+   "answer": "HAT-P-7",
+   "tier": 5,
+   "lore": "A star whose hot planet orbits backwards and has clouds of corundum."
+  },
+  {
+   "answer": "CoRoT-7",
+   "tier": 5,
+   "lore": "A star with one of the first rocky planets found beyond the Sun, in 2009."
+  },
+  {
+   "answer": "TOI-270",
+   "tier": 5,
+   "lore": "A small red dwarf with three planets, one of them perhaps an ocean world."
+  },
+  {
+   "answer": "Melnick 34",
+   "tier": 5,
+   "lore": "A pair of giant stars in the Tarantula Nebula, one of the heaviest pairs known."
+  },
+  {
+   "answer": "WR 25",
+   "tier": 5,
+   "lore": "A blazing Wolf-Rayet star in the Carina Nebula, among the brightest in the galaxy."
+  },
+  {
+   "answer": "HD 93129",
+   "aliases": [
+    "HD 93129 A"
+   ],
+   "tier": 5,
+   "lore": "One of the brightest and heaviest stars in the Milky Way, in the Carina Nebula."
+  },
+  {
    "answer": "Przybylski's Star",
    "aliases": [
     "HD 101065",
@@ -4599,7 +4744,9 @@
    "answer": "Pluto",
    "aliases": [
     "Ceres",
-    "Eris"
+    "Eris",
+    "Haumea",
+    "Makemake"
    ],
    "reason": "A dwarf planet, not a star."
   },
@@ -4646,7 +4793,9 @@
    "answer": "International Space Station",
    "aliases": [
     "ISS",
-    "Space station"
+    "Space station",
+    "Satellite",
+    "Starlink"
    ],
    "reason": "A space station, shining by reflected sunlight. It is often mistaken for a star."
   },
@@ -4772,7 +4921,8 @@
     "Trapezium",
     "Trapezium Cluster",
     "Theta Orionis",
-    "Theta1 Orionis"
+    "Theta1 Orionis",
+    "Kappa Crucis"
    ],
    "reason": "A cluster of stars, not a single one."
   },
@@ -4799,7 +4949,9 @@
     "Small Magellanic Cloud",
     "Triangulum Galaxy",
     "Whirlpool Galaxy",
-    "Sombrero Galaxy"
+    "Sombrero Galaxy",
+    "LMC",
+    "SMC"
    ],
    "reason": "Our galaxy, not a star. It holds a few hundred billion of them."
   },
@@ -4894,16 +5046,24 @@
    "answer": "Star of Bethlehem",
    "aliases": [
     "Christmas Star",
-    "Bethlehem Star"
+    "Bethlehem Star",
+    "Star of Wonder"
    ],
    "reason": "Nobody knows what it was: a comet, a conjunction or a miracle. It's no named star."
   },
   {
    "answer": "Death Star",
+   "aliases": [
+    "Star Wars",
+    "Star Trek"
+   ],
    "reason": "A fictional space station. That's no moon, and no star either."
   },
   {
    "answer": "Tatooine",
+   "aliases": [
+    "Twin suns"
+   ],
    "reason": "A fictional planet with two suns of its own."
   },
   {
@@ -4974,7 +5134,8 @@
     "Beta Pictoris b",
     "Gliese 876 d",
     "LTT 9779 b",
-    "Alpha Centauri Bb"
+    "Alpha Centauri Bb",
+    "Dimidium"
    ],
    "reason": "A planet circling a star, not the star itself."
   },
@@ -5006,9 +5167,29 @@
     "Star anise",
     "Starfruit",
     "Star sign",
-    "Wishing star"
+    "Wishing star",
+    "Patrick Star"
    ],
    "reason": "A star of a different kind. The deep wants one that burns in the sky."
+  },
+  {
+   "answer": "Star of David",
+   "aliases": [
+    "Pentagram",
+    "Five-pointed star"
+   ],
+   "reason": "A six-pointed shape, not a star in the sky."
+  },
+  {
+   "answer": "Tycho Brahe",
+   "aliases": [
+    "Hipparcos",
+    "Johann Bayer",
+    "John Flamsteed",
+    "Flamsteed",
+    "Lacaille"
+   ],
+   "reason": "An astronomer, not a star, though one exploding star bears his name."
   }
  ],
  "section": "Starters"

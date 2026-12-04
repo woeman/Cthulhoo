@@ -6,7 +6,7 @@ Rules: Any fish of sea or fresh water, living or extinct, as a group or a single
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1097 answers)
+## Accepted now (1193 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -31,33 +31,33 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (36)
 
 - Sardine — Sardines | Sardine fish | Pacific sardine | Iwashi | Mathi | Chaala | Oil sardine | Indian oil sardine
-- Anchovy — Anchovie | Anchovies | Anchovy fish | Northern anchovy | Boquerones | Nethili | Kozhuva
+- Anchovy — Anchovie | Anchovies | Anchovy fish | Northern anchovy | Boquerones | Nethili | Kozhuva | Australian anchovy | Engraulis australis
 - Plaice — European plaice | Pleuronectes platessa
 - Sole — Common sole | Sole fish
 - Halibut — Atlantic halibut | Pacific halibut | Halibut fish
 - Hake — European hake | Cape hake | Hake fish | Merluza | Merlu | Merluzzo
 - Pollock — Pollack | Alaska pollock | Walleye pollock | Atlantic pollock | Pollock fish
-- Flounder — European flounder | Platichthys flesus | Hirame | Karei
+- Flounder — European flounder | Platichthys flesus | Hirame | Karei | Greenback flounder | Small-toothed flounder | Smalltooth flounder
 - Sea Bass — European sea bass | Branzino | Loup de mer | Lubina | Spigola | Suzuki
-- Perch — European perch | Perch fish | Redfin | Redfin perch
+- Perch — European perch | Perch fish | Redfin | Redfin perch | English perch
 - Minnow
 - Guppy — Guppy fish | Guppie | Poecilia reticulata
 - Piranha — Red-bellied piranha | Pirahna | Piranha fish
-- Eel — Eels | Elver | Glass eel | Eel fish | Short-finned eel | Long-finned eel
+- Eel — Eels | Elver | Glass eel | Eel fish | Short-finned eel | Long-finned eel | Longfin eel | Shortfin eel | Speckled longfin eel | Anguilla reinhardtii | Anguilla australis
 - Seahorse
 - Pufferfish — Puffer | Blowfish | Fugu | Globefish | Balloonfish
 - Marlin — Marlin fish
-- Barracuda — Barracuda fish | Cuda | Great barracuda
-- Stingray
+- Barracuda — Barracuda fish | Cuda | Great barracuda | Sea pike | Snook pike | Pickhandle barracuda | Striped seapike
+- Stingray — Blue-spotted stingray | Blue-spotted maskray
 - Ray — Rays
-- Great White Shark — Great white | White shark | White pointer | Carcharodon | Carcharodon carcharias
+- Great White Shark — Great white | White shark | White pointer | Carcharodon | Carcharodon carcharias | White pointer shark | White pointers
 - Whale Shark — Rhincodon | Rhincodon typus
 - Angelfish — Freshwater angelfish | Marine angelfish | Scalare
 - Koi — Koi carp | Nishikigoi | Koi fish
 - Tilapia — St Peter's fish | Tilapia fish | Nile tilapia | Mozambique tilapia | Red tilapia | Oreochromis
 - Sturgeon — Sturgeon fish
 - Monkfish — Goosefish | Lophius | Lotte | Anko
-- Snapper — Squire | Snapper fish | Pink snapper | Tamure | Pagrus auratus
+- Snapper — Squire | Snapper fish | Pink snapper | Tamure | Pagrus auratus | Squire snapper
 - Rainbow Trout — Rainbow | Steelhead | Steelhead trout | Ocean trout
 - Moray Eel — Moray
 - Electric Eel — Electric knifefish
@@ -67,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hammerhead Shark — Hammerhead | Sphyrna
 - Manta Ray — Manta | Giant manta | Oceanic manta | Reef manta | Mobula birostris
 
-### Tier 3: known to fans (150)
+### Tier 3: known to fans (151)
 
 - Turbot
 - Whiting — Whiting fish
@@ -97,11 +97,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coho Salmon — Coho | Silver salmon
 - Bluefin Tuna — Atlantic bluefin | Southern bluefin tuna | Bluefin | Thunnus thynnus
 - Yellowfin Tuna — Yellowfin | Ahi
-- Skipjack Tuna — Skipjack | Katsuo | Aku
+- Skipjack Tuna — Skipjack | Katsuo | Aku | Striped tuna
 - Albacore — Albacore tuna | Longfin tuna
-- Bonito
+- Bonito — Australian bonito | Oriental bonito | Atlantic bonito
 - Sprat — Brisling
-- Pilchard
+- Pilchard — Australian pilchard
 - Whitebait
 - Shad — Allis shad | Twaite shad | American shad
 - Smelt — Sparling | Rainbow smelt
@@ -115,15 +115,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barramundi — Barra | Asian sea bass | Bhetki | Bekti | Giant perch | Barramundi fish
 - Murray Cod
 - Flathead — Dusky flathead | Flatty | Bluespot flathead | Blue-spotted flathead
-- Grouper — Grouper fish
+- Grouper — Grouper fish | Rock cod
 - Goliath Grouper
 - Red Snapper — Huachinango
-- Mullet — Grey mullet | Striped mullet | Flathead mullet | Mullet fish | Thick-lipped grey mullet | Thin-lipped grey mullet | Golden grey mullet | Flathead grey mullet | Sea mullet
+- Mullet — Grey mullet | Striped mullet | Flathead mullet | Mullet fish | Thick-lipped grey mullet | Thin-lipped grey mullet | Golden grey mullet | Flathead grey mullet | Sea mullet | Poddy mullet | Poddies | Poddy | Bluespot mullet | Bluetail mullet
 - Red Mullet — Surmullet | Rouget
 - Gurnard — Red gurnard | Grey gurnard | Tub gurnard | Sea robin
-- Wrasse
-- Blenny — Montagu's blenny
-- Goby — Gobies | Rock goby | Black goby | Common goby | Painted goby
+- Wrasse — Bluethroat wrasse | Crimson-banded wrasse | Senator wrasse
+- Blenny — Montagu's blenny | Tasmanian blenny
+- Goby — Gobies | Rock goby | Black goby | Common goby | Painted goby | Mangrove goby | Bridled goby | Desert goby
 - Mudskipper
 - John Dory — Dory
 - Dogfish — Rock salmon | Huss | Lesser spotted dogfish | Rock eel | Small-spotted catshark | Lesser-spotted catshark | Scyliorhinus canicula | Dogfish shark
@@ -134,12 +134,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coelacanth — Latimeria | West Indian Ocean coelacanth | Latimeria chalumnae | Gombessa
 - Blobfish — Psychrolutes | Smooth-head blobfish
 - Anglerfish — Anglefish | Angler | Deep-sea anglerfish | Deep sea angler | Sea devil | Ceratioid
-- Stonefish
-- Lionfish — Turkeyfish
+- Stonefish — Estuarine stonefish | Reef stonefish | Synanceia
+- Lionfish — Turkeyfish | Butterfly cod | Red lionfish | Zebra lionfish | Devil firefish | Pterois
 - Scorpionfish — Rascasse
 - Sailfish
 - Mahi-mahi — Mahi | Dorado | Dolphinfish | Mahi-mahi fish
-- Parrotfish
+- Parrotfish — Blue parrotfish | Steephead parrotfish
 - Butterflyfish
 - Triggerfish
 - Boxfish — Spotted boxfish | Yellow boxfish
@@ -162,9 +162,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gar
 - Alligator Gar
 - Paddlefish — Spoonbill | Polyodon
-- Bluefish — Tailor | Elf
+- Bluefish — Tailor | Elf | Chopper | Choppers | Chopper tailor
 - Snook — Robalo
-- Tarpon — Tarpon fish
+- Tarpon — Tarpon fish | Ox-eye herring | Indo-Pacific tarpon | Megalops cyprinoides
 - Bonefish
 - Amberjack — Greater amberjack | Kampachi | Kanpachi
 - Yellowtail — Yellowtail kingfish | Hamachi | Buri | Japanese amberjack | Kingie | Kingy
@@ -181,7 +181,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thresher Shark — Thresher | Alopias
 - Skate — Common skate | Skate wing
 - Eagle Ray
-- Electric Ray — Torpedo ray | Numbfish | Torpedo | Atlantic torpedo | Pacific electric ray | Marbled electric ray | Lesser electric ray
+- Electric Ray — Torpedo ray | Numbfish | Torpedo | Atlantic torpedo | Pacific electric ray | Marbled electric ray | Lesser electric ray | Tasmanian numbfish
 - Sawfish
 - Cichlid — Cichlid fish | African cichlid
 - Tetra — Tetra fish
@@ -219,13 +219,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beluga Sturgeon — Beluga | Huso | Great sturgeon
 - Greenland Shark — Gurry shark | Grey shark | Greenland sleeper | Somniosus microcephalus
 - Bony Fish — Osteichthyes | Osteichthyan
+- Whaler Shark — Whaler sharks | Whaler | Whalers | Carcharhinidae
 
 ### Tier 4: obscure (266)
 
 - Brill
 - Dab — Common dab | Limanda limanda
 - Rudd
-- Gudgeon — Purple-spotted gudgeon
+- Gudgeon — Purple-spotted gudgeon | Carp gudgeon | Flathead gudgeon | Blind cave gudgeon | Firetail gudgeon
 - Bleak
 - Ide — Orfe | Golden orfe
 - Ruffe — Pope
@@ -297,7 +298,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spotted Seatrout — Speckled trout | Speck
 - Totoaba
 - Meagre
-- Mulloway — Kob | Kabeljou | Dusky kob | Argyrosomus japonicus
+- Mulloway — Kob | Kabeljou | Dusky kob | Argyrosomus japonicus | Soapie | Soapies | Soapy
 - Permit
 - Pompano — Florida pompano
 - Cobia — Lemonfish | Rachycentron | Black kingfish
@@ -311,30 +312,30 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hogfish
 - Sheepshead
 - Red Emperor — Emperor red snapper
-- Coral Trout — Coral grouper | Plectropomus
+- Coral Trout — Coral grouper | Plectropomus | Bar cheek coral trout | Leopard coral trout | Passionfruit coral trout | Common coral trout | Blue-spot coral trout
 - Blue Groper — Eastern blue groper | Western blue groper
 - Gummy Shark — Flake | Gummy
-- Australian Salmon — Kahawai
-- Leatherjacket
-- King George Whiting
+- Australian Salmon — Kahawai | Western Australian salmon | Eastern Australian salmon | Arripis trutta | Arripis truttaceus
+- Leatherjacket — Leatherjackets | Jacket | Six-spined leatherjacket | Fanbellied leatherjacket | Yellowtail leatherjacket | Mosaic leatherjacket | Horseshoe leatherjacket
+- King George Whiting — KG whiting | KG | KGW | Spotted whiting | King George | Sillaginodes punctatus
 - Blue Cod
 - Hoki — Blue grenadier | Blue hake
 - Snoek — Barracouta | Couta
 - Opah — Moonfish
 - Patagonian Toothfish — Chilean sea bass | Toothfish | Mero
 - Escolar — Walu
-- Halfbeak
+- Halfbeak — River garfish | Sea garfish | Southern garfish | Eastern sea garfish | Snub-nosed garfish
 - Saury — Pacific saury | Sanma
 - Needlefish — Long tom
 - Flashlight Fish
 - Squirrelfish
 - Hawkfish
 - Goatfish
-- Rabbitfish — Spinefoot
+- Rabbitfish — Spinefoot | Black spinefoot | Happy moments | Siganus
 - Unicornfish
 - Moorish Idol
 - Damselfish — Damsel
-- Cowfish — Longhorn cowfish
+- Cowfish — Longhorn cowfish | Ornate cowfish | Shaw's cowfish | Thornback cowfish
 - Porcupinefish — Porcupine puffer | Porcupine pufferfish
 - Filefish — Orange-spotted filefish | Harlequin filefish
 - Picasso Triggerfish — Lagoon triggerfish | Huma huma | Blackbar triggerfish | Rhinecanthus aculeatus
@@ -345,14 +346,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Humphead Wrasse — Napoleon wrasse | Maori wrasse
 - Ballan Wrasse
 - Cuckoo Wrasse
-- Giant Grouper — Queensland grouper | Queensland groper | Giant groper
+- Giant Grouper — Queensland grouper | Queensland groper | Giant groper | Giant Queensland groper | Queensland giant groper
 - Nassau Grouper
 - Yellowtail Snapper
 - Grunt
 - Batfish — Deep-sea batfish | Ogcocephalid
 - Red-lipped Batfish
 - Frogfish
-- Toadfish — Oyster toadfish | Toado | Toadie
+- Toadfish — Oyster toadfish | Toado | Toadie | Blowie | Blowies | Common blowfish | Common toadfish | Smooth toadfish
 - Stargazer
 - Lizardfish
 - Weedy Seadragon
@@ -396,7 +397,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tiger Barb
 - Killifish
 - Mosquitofish — Gambusia | Western mosquitofish | Eastern mosquitofish
-- Rainbowfish — Murray River rainbowfish
+- Rainbowfish — Murray River rainbowfish | Murray-Darling rainbowfish | Crimson-spotted rainbowfish | Eastern rainbowfish | Splendid rainbowfish
 - Silver Dollar
 - Cardinal Tetra
 - Rasbora
@@ -454,7 +455,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Humpback Anglerfish — Black seadevil | Humpback angler | Melanocetus
 - Black Scabbardfish — Black scabbard | Espada | Aphanopus
 - Alfonsino — Splendid alfonsino | Kinmedai | Beryx
-- Black Bream — Spondyliosoma cantharus
+- Black Bream — Spondyliosoma cantharus | Southern black bream | Acanthopagrus butcheri
 - Tompot Blenny — Tompot | Parablennius gattorugine
 - Blonde Ray — Raja brachyura
 - Undulate Ray — Raja undulata
@@ -489,7 +490,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trumpeter — Striped trumpeter | Tasmanian trumpeter | Tassie trumpeter
 - Estuary cod — Gold-spot cod | Estuary rockcod | Orange-spotted grouper
 
-### Tier 5: expert (627)
+### Tier 5: expert (722)
 
 - Pouting — Bib
 - Poor Cod
@@ -533,7 +534,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ropefish — Reedfish
 - Leaf Fish
 - Climbing Perch
-- Glassfish
+- Glassfish — Olive perchlet | Perchlet | Ambassis
 - Pencilfish
 - Harlequin Rasbora
 - White Cloud Mountain Minnow
@@ -582,7 +583,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grey Reef Shark — Gray Reef Shark
 - Silky Shark — Silky
 - Blue-spotted Ray — Bluespotted ribbontail ray
-- Shovelnose Ray
+- Shovelnose Ray — Shovelnose shark | Shovel-nosed ray | Giant shovelnose ray
 - Wedgefish
 - Butterfly Ray
 - Giant Freshwater Stingray
@@ -601,12 +602,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Atka Mackerel — Hokke
 - Chub Mackerel
 - Rainbow Runner
-- Queenfish
+- Queenfish — Talang queenfish | Giant queenfish | Leatherskin | Scomberoides
 - Lookdown
-- Ladyfish — Ten-pounder
+- Ladyfish — Ten-pounder | Giant herring | Hawaiian ladyfish | Elops
 - Ballyhoo
 - Houndfish
-- Pinecone Fish — Pineapple fish
+- Pinecone Fish — Pineapple fish | Knightfish | Australian pineapplefish | Cleidopus gloriamaris
 - Ponyfish
 - Soldierfish
 - Banggai Cardinalfish
@@ -620,14 +621,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Porkfish
 - Spangled Emperor
 - Sooty Grunter
-- Golden Perch — Callop | Yellowbelly | Macquaria ambigua
+- Golden Perch — Callop | Yellowbelly | Macquaria ambigua | Murray perch
 - Silver Perch
 - Australian Bass
 - Saratoga — Jardini
-- Dhufish — West Australian dhufish | Westralian dhufish
-- Luderick
-- Morwong
-- Tarakihi
+- Dhufish — West Australian dhufish | Westralian dhufish | WA dhufish | Dhuie | Glaucosoma hebraicum
+- Luderick — Girella tricuspidata
+- Morwong — Morwongs
+- Tarakihi — Terakihi
 - Kingklip
 - Oilfish
 - Snake Mackerel
@@ -758,7 +759,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Finetooth Shark
 - Whitecheek Shark
 - Creek Whaler
-- Australian Blacktip Shark
+- Australian Blacktip Shark — Australian blacktip
 - Hardnose Shark
 - Spot-tail Shark
 - Sliteye Shark
@@ -931,30 +932,30 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sea Raven — Hemitripterus americanus
 - Tarwhine — Rhabdosargus sarba
 - Jungle Perch — Kuhlia rupestris
-- Sweetlips — Plectorhinchus
-- Nannygai — Centroberyx affinis
+- Sweetlips — Plectorhinchus | Painted sweetlips | Slatey bream | Diagramma
+- Nannygai — Centroberyx affinis | Eastern nannygai | Red nannygai
 - Trout Cod — Maccullochella macquariensis
 - Macquarie Perch — Macquaria australasica
 - Estuary Perch — Percalates colonorum
-- Eel-tailed Catfish — Tandan | Tandanus tandanus
+- Eel-tailed Catfish — Tandan | Tandanus tandanus | Freshwater catfish | Freshwater cobbler
 - Spangled Perch — Spangled grunter | Leiopotherapon unicolor
 - Barramundi Cod — Humpback grouper | Panther grouper | Cromileptes altivelis
 - Baldchin Groper — Choerodon rubescens
 - Pearl Perch — Glaucosoma scapulare
 - Teraglin
-- Dart — Swallowtail dart | Trachinotus botla
-- Tommy Ruff — Australian herring | Arripis georgianus | Ruff
+- Dart — Swallowtail dart | Trachinotus botla | Snub-nosed dart | Snubnose dart
+- Tommy Ruff — Australian herring | Arripis georgianus | Ruff | Ruffie | Ruffies | Tommy rough | Tommy ruffs
 - Blue Mackerel — Slimy mackerel | Scomber australasicus
 - Old Wife — Enoplosus armatus
 - Rig — Spotted estuary smooth-hound | Mustelus lenticulatus
-- Warehou — Blue warehou | Seriolella brama
+- Warehou — Blue warehou | Seriolella brama | Silver warehou | Spotted warehou | Seriolella
 - Gemfish — Rexea solandri
 - Red Cod — Pseudophycis bachus
 - Bluenose — Bluenose warehou | Hyperoglyphe antarctica
 - Blue Moki — Moki | Latridopsis ciliaris
-- Inanga — Galaxias maculatus
+- Inanga — Galaxias maculatus | Jollytail | Common jollytail | Common galaxias
 - Kokopu — Giant kokopu | Banded kokopu
-- Galaxias — Galaxiid | Mountain galaxias
+- Galaxias — Galaxiid | Mountain galaxias | Climbing galaxias | Koaro | Spotted galaxias | Golden galaxias | Barred galaxias
 - New Zealand Grayling — Upokororo | Prototroctes oxyrhynchus
 - Galjoen — Dichistius capensis
 - Geelbek — Cape salmon
@@ -976,7 +977,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tengra — Tangra | Mystus
 - Pabda — Ompok pabda
 - Wallago — Boal | Wallago attu
-- Threadfin Bream — Pink perch | Rani | Rani fish | Nemipterus
+- Threadfin Bream — Pink perch | Rani | Rani fish | Nemipterus | Butterfly bream
 - Mojarra — Silver biddy | Gerreid
 - Giant Snakehead — Channa micropeltes
 - Chambo — Oreochromis karongae
@@ -1048,7 +1049,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Potato Cod — Potato grouper | Epinephelus tukula
 - Peacock Grouper — Roi | Cephalopholis argus
 - Spadefish — Atlantic spadefish | Chaetodipterus faber
-- Sweeper — Glassy sweeper | Pempheris
+- Sweeper — Glassy sweeper | Pempheris | Bullseye | Bullseyes | Common bullseye | Rough bullseye
 - Crocodilefish — Cymbacephalus beauforti
 - Leaf Scorpionfish — Paperfish | Taenianotus triacanthus
 - Seamoth — Pegasid
@@ -1118,6 +1119,101 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fingermark — Golden snapper | Fingermark bream
 - Venus tuskfish — Bluebone | Blue tuskfish
 - Bony bream — Bony herring
+- Grey Mackerel — Broad-barred mackerel | Broadbarred Spanish mackerel | Scomberomorus semifasciatus
+- Stripey Snapper — Stripey sea perch | Spanish flag snapper | Lutjanus carponotatus
+- Mado sweep — Atypichthys strigatus
+- Weedfish — Weedfishes | Common weedfish | Heteroclinus
+- Sharpnose Puffer — Sharp-nosed puffer | Canthigaster
+- Goldband Snapper — Goldband jobfish | Pristipomoides multidens
+- Blue-eye trevalla — Blue-eye | Blue-eye cod | Blueye trevalla | Deep sea trevalla | Blue-eye trevally
+- Mackerel Scad — Decapterus macarellus
+- Spotted Scat — Scatophagus argus
+- Frostfish — Silver scabbardfish | Southern frostfish | Lepidopus caudatus
+- Shark Mackerel — Scaly mackerel | Grammatorcynus bicarinatus
+- Sharpnose Shark — Rhizoprionodon
+- Australian Sharpnose Shark — Rhizoprionodon taylori
+- Scabbardfish
+- Long-finned Pike — Longfin pike | Long-finned sea pike | Dinolestes lewini
+- Mirror dory — Zenopsis nebulosa
+- Silver Dory — Cyttus australis
+- Ocean Jacket — Ocean leatherjacket | Nelusetta ayraud
+- Rock Flathead — Grass flathead | Platycephalus laevigatus
+- Bartail Flathead — Bartailed flathead | Indian flathead | Platycephalus indicus
+- Yellowtail Flathead
+- Silver Trevally — White trevally | Skipjack trevally | Pseudocaranx georgianus
+- Golden Trevally — Golden kingfish | Gnathanodon speciosus
+- Bludger Trevally — Bludger | Carangoides gymnostethus
+- Diamond Trevally — Alectis indica | Indian threadfish
+- Bigeye Trevally — Caranx sexfasciatus
+- Turrum — Gold-spotted trevally | Carangoides fulvoguttatus
+- Brassy Trevally — Caranx papuensis
+- Spotted Mackerel — Australian spotted mackerel | Scomberomorus munroi
+- School Mackerel — Queensland school mackerel | Doggie mackerel | Scomberomorus queenslandicus
+- Grass Emperor — Grassy sweetlip | Grass sweetlip | Lethrinus laticaudis
+- Redthroat Emperor — Redthroat | Sweetlip emperor | Lethrinus miniatus
+- Threadfin Emperor — Lethrinus genivittatus
+- Longnose Emperor — Long-nosed emperor | Lethrinus olivaceus
+- Moses Perch — Moses snapper | Russell's snapper | Lutjanus russellii
+- Wirrah — Wirrah cod | Acanthistius ocellatus
+- Banded Morwong — Cheilodactylus spectabilis
+- Red Morwong — Cheilodactylus fuscus
+- Blue Morwong — Queen snapper | Nemadactylus valenciennesi
+- Jackass Morwong — Jackass fish | Nemadactylus macropterus
+- Bastard Trumpeter — Copper moki | Latridopsis forsteri
+- Latchet — Sharpbeak gurnard | Pterygotrigla polyommata
+- Gurnard Perch — Common gurnard perch | Neosebastes scorpaenoides
+- Sweep — Silver sweep | Sea sweep | Banded sweep | Scorpis
+- Yellowtail Scad — Yakka | Yakkas | Yellowtail horse mackerel | Trachurus novaezelandiae
+- Eastern Freshwater Cod — Clarence River cod | Maccullochella ikei
+- Mary River Cod — Maccullochella mariensis
+- Pygmy Perch — Pigmy perch | Southern pygmy perch | Yarra pygmy perch | Nannoperca
+- Australian Grayling — Cucumber herring | Prototroctes maraena
+- Blackspot Tuskfish — Blue parrot | Choerodon schoenleinii
+- Bight Redfish — Centroberyx gerrardi
+- Swallowtail — Swallowtail nannygai | Centroberyx lineatus
+- Harlequin Fish — Othos dentex
+- Coronation Trout — Lyretail grouper | Yellow-edged lyretail | Variola louti
+- Red Bass — Two-spot red snapper | Lutjanus bohar
+- Pikey Bream — Acanthopagrus pacificus
+- School Whiting — Eastern school whiting | Red spot whiting | Sillago flindersi
+- Trumpeter Whiting — Winter whiting | Sillago maculata
+- Yellowfin Whiting — Western sand whiting | Sillago schomburgkii
+- Mackerel Tuna — Kawakawa | Euthynnus affinis
+- Longtail Tuna — Longtail | Thunnus tonggol
+- Leaping Bonito — Watson's leaping bonito | Cybiosarda elegans
+- Frigate Mackerel — Frigate tuna | Bullet tuna | Auxis thazard
+- Hardyhead — Hardyheads | Silverside | Silversides | Atherinid
+- Fortescue — Eastern fortescue | Centropogon australis
+- Red Rock Cod — Eastern red scorpionfish | Scorpaena cardinalis
+- Coral Hind — Coral cod | Coral rockcod | Cephalopholis miniata
+- Bearded Cod — Bearded rock cod | Southern rock cod | Pseudophycis barbata
+- Big-belly Seahorse — Pot-bellied seahorse | Big-bellied seahorse | Potbelly seahorse | Hippocampus abdominalis
+- White's Seahorse — Sydney seahorse | Hippocampus whitei
+- Pygmy Pipehorse — Idiotropiscis
+- Drummer — Silver drummer | Rock blackfish | Black drummer | Kyphosus
+- Sleepy Cod — Oxyeleotris lineolata
+- River Blackfish — Gadopsis
+- Crimson Snapper — Crimson seaperch | Small-mouth nannygai | Lutjanus erythropterus
+- Saddletail Snapper — Saddle-tailed snapper | Large-mouth nannygai | Malabar snapper | Lutjanus malabaricus
+- Rosy Jobfish
+- Hussar — Lutjanus adetii
+- Breaksea Cod — Epinephelides armatus
+- Sandy Sprat — Hyperlophus vittatus
+- Eastern Blue Devil — Southern blue devil | Paraplesiops bleekeri
+- Estuary Catfish — Cobbler | Estuary cobbler | Cnidoglanis macrocephalus
+- Striped Eel Catfish — Striped catfish | Plotosus lineatus
+- Fork-tailed Catfish — Forktail catfish | Salmon catfish | Ariid
+- Pike Eel — Pike conger | Daggertooth pike conger | Muraenesox
+- Pouched Lamprey — Geotria australis
+- Stars and Stripes Puffer — White-spotted puffer | Arothron hispidus
+- Goblinfish — Glyptauchen panduratus
+- Red Bigeye — Catalufa | Priacanthus
+- Javelin Fish — Javelin grunter | Silver grunter | Spotted javelin fish | Grunter | Pomadasys
+- Barred Grunter — Amniataba percoides
+- Rock Cale
+- Moonlighter — Tilodon sexfasciatus
+- Australian Angelshark — Squatina australis
+- Spotted Wobbegong — Orectolobus maculatus
 
 ### Tier 6: rare jackpots (3)
 
@@ -1125,24 +1221,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sarcastic Fringehead — Neoclinus blanchardi
 - Devils Hole Pupfish
 
-## Refused on purpose (43)
+## Refused on purpose (44)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Fish | Fishes — "That's the question. Name one."
 - Tropical fish | Freshwater fish | Saltwater fish | Oily fish | Coarse fish | Game fish | Bait fish | Reef fish | Round fish | Pond fish | Sport fish | Deep-sea fish | Marine fish | Aquarium fish | Cold-water fish — "There are thousands of those. Name one."
-- Jellyfish | Portuguese man o' war | Man o' war | Box jellyfish — "A cnidarian, not a fish. It has no bones and no brain."
+- Jellyfish | Portuguese man o' war | Man o' war | Box jellyfish | Bluebottle | Irukandji | Box jelly — "A cnidarian, not a fish. It has no bones and no brain."
 - Starfish | Sea star | Brittle star — "An echinoderm, not a fish, which is why marine biologists call it a sea star."
 - Cuttlefish | Cuttle — "A mollusc, a cousin of the octopus."
-- Octopus | Squids | Nautilus | Calamari | Tako | Ika — "A mollusc, all arms and no bones."
-- Shellfish | Oyster | Mussel | Clam | Scallop | Cockle | Whelk | Winkle | Hotate | Limpet | Abalone | Conch | Razor clam — "Molluscs and crustaceans, not fish, whatever the menu says."
-- Crayfish | Crawfish | Crawdad | Yabby | Murray crayfish — "A freshwater crustacean, a small cousin of the lobster."
-- Lobster | Crabs | Shrimp | Prawns | Langoustine | Scampi | Krill | Sea louse | Fish louse | Mantis shrimp | Barnacle | Copepod | Sea slater | Ebi | Amaebi — "A crustacean, not a fish."
+- Octopus | Squids | Nautilus | Calamari | Tako | Ika | Blue-ringed octopus — "A mollusc, all arms and no bones."
+- Shellfish | Oyster | Mussel | Clam | Scallop | Cockle | Whelk | Winkle | Hotate | Limpet | Abalone | Conch | Razor clam | Pippies | Sydney rock oyster | Rock oyster | Pacific oyster | Green-lipped mussel — "Molluscs and crustaceans, not fish, whatever the menu says."
+- Crayfish | Crawfish | Crawdad | Yabby | Murray crayfish | Redclaw | Koonac | Spiny crayfish | Murray cray | Giant freshwater crayfish — "A freshwater crustacean, a small cousin of the lobster."
+- Lobster | Crabs | Shrimp | Prawns | Langoustine | Scampi | Krill | Sea louse | Fish louse | Mantis shrimp | Barnacle | Copepod | Sea slater | Ebi | Amaebi | Moreton Bay bug | Balmain bug | Slipper lobster | Bay bug | Bug | Rock lobster | Southern rock lobster | Spiny lobster | Painted crayfish | Blue swimmer | Blue swimmer crab | Spanner crab | Banana prawn | Tiger prawn | King prawn | School prawn — "A crustacean, not a fish."
 - Silverfish — "A small, wingless insect that lives in damp corners of houses."
 - Whale | Blue whale | Killer whale | Orcas | Humpback whale | Sperm whale | Narwhal — "A mammal. It breathes air and feeds its young on milk."
 - Dolphin | Porpoise | Bottlenose dolphin — "A mammal, though it swims like a fish. The fish that anglers call dolphin goes by a longer name."
 - Seal | Sea lion | Walrus | Otters | Sea otter | Manatee | Dugong — "A mammal, and it eats fish."
-- Sea turtle | Turtle | Sea snake | Crocodile | Tortoise | Terrapin | Alligator | Sea krait | Water snake | Marine iguana | Cobra | Crush | Squirts — "A reptile, not a fish."
+- Sea turtle | Turtle | Sea snake | Crocodile | Tortoise | Terrapin | Alligator | Sea krait | Water snake | Marine iguana | Cobra | Crush | Squirts | Saltwater crocodile | Saltwater croc | Freshie — "A reptile, not a fish."
 - Penguin — "A bird that swims like a fish."
 - Axolotl | Mexican walking fish | Mudpuppy | Waterdog — "Nicknamed the Mexican walking fish, but an amphibian."
 - Tadpole — "A young frog or toad, not a fish."
@@ -1172,3 +1268,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Finding Nemo | Nemos — "A film. Nemo is a clownfish, if you want the species."
 - Fry | Fingerling — "A young fish, not a kind of fish. Name the fish."
 - Bruce — "A character from Finding Nemo, who swore off eating fish. Name his species."
+- Platypus | Duck-billed platypus — "A mammal that lays eggs. It hunts underwater but breathes air."

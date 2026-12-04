@@ -6,7 +6,7 @@ Rules: Any appliance, utensil, piece of cookware, fitting or food you would find
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2597 answers)
+## Accepted now (2616 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -106,7 +106,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Olive oil
 - Vinegar
 
-### Tier 4: obscure (643)
+### Tier 4: obscure (644)
 
 - Mezzaluna
 - Tagine
@@ -542,16 +542,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ketchup — Tomato ketchup | Catsup | Catchup | Red sauce | Heinz ketchup | Catsup sauce | Catchup sauce | Hunt's ketchup | Rosella | Dead horse | Kissan | Tommy sauce | Tommy K | Fountain
 - Mayonnaise — Mayo | Mayonaise | Hellmann's | Best Foods | Duke's | Hellmann's sauce | Best Foods sauce
 - Brown sauce — Fruity sauce
-- BBQ sauce — Barbecue sauce | Barbeque sauce | BBQ | Barbecue | Barbeque | Bar-B-Q sauce | Kansas City barbecue sauce | Sweet Baby Ray's | Stubb's | KC Masterpiece | Bull's-Eye | Honey BBQ | Honey barbecue | Honey BBQ sauce | Barbie sauce | Smoky BBQ | Smoky barbecue | Hickory BBQ | Hickory barbecue
-- Soy sauce — Soy | Soya sauce | Soya | Shoyu | Light soy sauce | Dark soy sauce | Kikkoman | Shoyu sauce | Kikkoman sauce | Korean soy sauce | Ganjang
-- Gravy — Onion gravy | Bisto | Brown gravy | Turkey gravy | Roast gravy | Giblet gravy | Bisto sauce | Gravy sauce | Gravox
-- Hot sauce — Chilli sauce | Chili sauce | Hot pepper sauce | Louisiana hot sauce | Scotch bonnet sauce | Habanero sauce | Chilli pepper sauce | Louisiana | Chilli garlic sauce | Chili garlic sauce | Garlic chilli sauce
+- BBQ sauce — Barbecue sauce | Barbeque sauce | BBQ | Barbecue | Barbeque | Bar-B-Q sauce | Kansas City barbecue sauce | Sweet Baby Ray's | Stubb's | KC Masterpiece | Bull's-Eye | Honey BBQ | Honey barbecue | Honey BBQ sauce | Barbie sauce | Smoky BBQ | Smoky barbecue | Hickory BBQ | Hickory barbecue | Kansas City BBQ sauce | Smoky barbecue sauce
+- Soy sauce — Soy | Soya sauce | Soya | Shoyu | Light soy sauce | Dark soy sauce | Kikkoman | Shoyu sauce | Kikkoman sauce | Korean soy sauce | Ganjang | Light soy | Dark soy
+- Gravy — Onion gravy | Bisto | Brown gravy | Turkey gravy | Roast gravy | Giblet gravy | Bisto sauce | Gravy sauce | Gravox | Mushroom gravy | Chicken gravy
+- Hot sauce — Chilli sauce | Chili sauce | Hot pepper sauce | Louisiana hot sauce | Scotch bonnet sauce | Habanero sauce | Chilli pepper sauce | Louisiana | Chilli garlic sauce | Chili garlic sauce | Garlic chilli sauce | Dave's Insanity
 - Sweet chilli sauce — Sweet chilli | Sweet chili | Sweet chili sauce | Thai sweet chilli | Sweet chilli dip | Nam chim kai | Thai sweet chilli sauce | Nam chim kai sauce
-- Pesto — Pesto alla genovese | Pesto genovese | Genovese | Basil pesto | Green pesto | Pesto sauce | Pesto alla genovese sauce | Pesto genovese sauce | Genovese sauce | Basil pesto sauce | Green pesto sauce
+- Pesto — Pesto alla genovese | Pesto genovese | Genovese | Basil pesto | Green pesto | Pesto sauce | Pesto alla genovese sauce | Pesto genovese sauce | Genovese sauce | Basil pesto sauce | Green pesto sauce | Rocket pesto | Kale pesto
 - Bolognese — Ragù alla bolognese | Bolognaise | Spag bol sauce | Bolognese ragù | Bolognese sauce | Ragù alla bolognese sauce | Bolognaise sauce | Bolognese ragù sauce | Spag bol | Spag bog | Spaghetti bolognese | Spaghetti bolognaise
-- Tomato sauce — Sugo | Sugo di pomodoro | Salsa di pomodoro | Pomodoro | Napoletana | Napolitana | Neapolitan sauce | Sauce tomate | Tomato and basil sauce | Sugo sauce | Sugo di pomodoro sauce | Salsa di pomodoro sauce | Pomodoro sauce | Napoletana sauce | Napolitana sauce | Napoli | Napoli sauce
-- Salsa — Tomato salsa | Mexican salsa | Hot salsa | Mild salsa | Salsa dip | Salsa sauce | Mexican salsa sauce | Hot salsa sauce | Mild salsa sauce | Picante sauce | Picante | Pace picante
-- Worcestershire sauce — Worcestershire | Worcester sauce | Lea & Perrins | Wooster sauce | Worchestershire sauce | Lea & Perrins sauce | Worcester | Wostershire | Woostershire | Worstershire | Woostersheer
+- Tomato sauce — Sugo | Sugo di pomodoro | Salsa di pomodoro | Pomodoro | Napoletana | Napolitana | Neapolitan sauce | Sauce tomate | Tomato and basil sauce | Sugo sauce | Sugo di pomodoro sauce | Salsa di pomodoro sauce | Pomodoro sauce | Napoletana sauce | Napolitana sauce | Napoli | Napoli sauce | Passata | Tomato passata
+- Salsa — Tomato salsa | Mexican salsa | Hot salsa | Mild salsa | Salsa dip | Salsa sauce | Mexican salsa sauce | Hot salsa sauce | Mild salsa sauce | Picante sauce | Picante | Pace picante | Mango salsa | Pineapple salsa | Salsa de molcajete
+- Worcestershire sauce — Worcestershire | Worcester sauce | Lea & Perrins | Wooster sauce | Worchestershire sauce | Lea & Perrins sauce | Worcester | Wostershire | Woostershire | Worstershire | Woostersheer | Holbrooks
 - Mustard — Yellow mustard | American mustard | French's | French's mustard | Mustard sauce | Hot dog mustard | Sauce moutarde | Yellow mustard sauce | American mustard sauce | French's sauce | French's mustard sauce | Hot dog mustard sauce
 - Sweet and sour — Sweet and sour sauce | Sweet n sour | Sweet n sour sauce
 - Hollandaise — Sauce hollandaise | Hollandaise sauce
@@ -569,28 +569,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tabasco — Tabasco sauce
 - HP Sauce — HP | HP brown sauce | HP Fruity | HP Fruity sauce
 - Peri-peri — Piri piri | Pili pili | Nando's | Peri-peri sauce | Piri-piri sauce | Pili pili sauce | Nando's sauce | Perinaise
-- Aioli — Allioli | Alioli | Garlic mayonnaise | Garlic mayo | Aioli sauce | Allioli sauce | Alioli sauce
+- Aioli — Allioli | Alioli | Garlic mayonnaise | Garlic mayo | Aioli sauce | Allioli sauce | Alioli sauce | Garlic aioli | Allioli de membrillo
 - Tartare sauce — Tartar sauce | Tartar | Sauce tartare
 - Mint sauce — Mint
 - Apple sauce — Bramley apple sauce
 - Cranberry sauce — Cranberry jelly | Jellied cranberry sauce | Cranberry relish | Cranberry jelly sauce
 - Horseradish sauce — Creamed horseradish | Horseradish cream | Hot horseradish | Chrain | Meerrettich | Creamed horseradish sauce | Horseradish cream sauce | Hot horseradish sauce | Chrain sauce | Meerrettich sauce
-- Peppercorn sauce — Peppercorn | Pepper sauce | Au poivre | Sauce au poivre | Green peppercorn sauce | Black pepper sauce | Au poivre sauce
+- Peppercorn sauce — Peppercorn | Pepper sauce | Au poivre | Sauce au poivre | Green peppercorn sauce | Black pepper sauce | Au poivre sauce | Pepper gravy
 - Cheese sauce — Cheese | Cheddar sauce
 - Ranch — Ranch dressing | Ranch dip | Hidden Valley | Ranch sauce | Hidden Valley sauce
 - Thousand Island — Thousand Island dressing | Thousand Island sauce
 - Curry sauce — Curry | Chip shop curry | Chip shop curry sauce | Chinese curry sauce | Curry gravy
 - Salad cream — Heinz Salad Cream | Salad cream sauce | Heinz Salad Cream sauce
-- Garlic sauce — Garlic and herb | Garlic dip | Kebab garlic sauce
-- Satay sauce — Satay | Peanut sauce | Peanut | Sate sauce | Satésaus | Bumbu kacang | Satésaus sauce | Bumbu kacang sauce
+- Garlic sauce — Garlic and herb | Garlic dip | Kebab garlic sauce | Kebab sauce | Doner sauce | Garlic sauce kebab | Halal snack pack sauce | Snack pack sauce
+- Satay sauce — Satay | Peanut sauce | Peanut | Sate sauce | Satésaus | Bumbu kacang | Satésaus sauce | Bumbu kacang sauce | Gado gado sauce
 - Paprika sauce — Hungarian paprika sauce | Paprika cream sauce
 - Bread sauce — Bread
 - Puttanesca — Alla puttanesca | Puttanesca sauce | Alla puttanesca sauce
 - Amatriciana — Matriciana | All'amatriciana | Amatriciana sauce | Matriciana sauce | All'amatriciana sauce
-- Ragù — Ragù napoletano | Meat sauce | Sugo di carne | Ragù bianco | Ragù sauce | Ragù napoletano sauce | Sugo di carne sauce | Ragù bianco sauce
+- Ragù — Ragù napoletano | Meat sauce | Sugo di carne | Ragù bianco | Ragù sauce | Ragù napoletano sauce | Sugo di carne sauce | Ragù bianco sauce | Ragout
 - Vodka sauce — Alla vodka | Penne alla vodka | Alla vodka sauce | Penne alla vodka sauce
 - Cacio e pepe — Cacio pepe | Cacio e pepe sauce | Cacio pepe sauce
-- Salsa verde — Green sauce | Sauce verte | Salsa verde mexicana | Salsa verde sauce | Salsa verde mexicana sauce
+- Salsa verde — Green sauce | Sauce verte | Salsa verde mexicana | Salsa verde sauce | Salsa verde mexicana sauce | Tomatillo salsa | Salsa verde cruda
 - Chimichurri — Chimichuri | Chimmichurri | Chimichurri sauce | Chimichuri sauce | Chimmichurri sauce
 - Guacamole — Guac
 - Pico de gallo — Salsa fresca | Salsa mexicana | Pico | Salsa cruda | Pico de gallo sauce | Salsa fresca sauce | Salsa mexicana sauce | Pico sauce | Salsa cruda sauce
@@ -612,14 +612,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Szechuan sauce — Sichuan sauce | Szechwan sauce | Schezwan sauce | McDonald's Szechuan sauce | Szechuan | Sichuan | Szechwan | Schezwan
 - Katsu curry sauce — Katsu curry | Katsu | Japanese curry sauce | Japanese curry
 - Buffalo sauce — Buffalo | Wing sauce | Buffalo wing sauce | Hot wing sauce
-- Steak sauce — A1 | A1 sauce | A1 steak sauce | Heinz 57 | Steak | Heinz 57 sauce
+- Steak sauce — A1 | A1 sauce | A1 steak sauce | Heinz 57 | Steak | Heinz 57 sauce | A.1. | A.1. sauce
 - Honey mustard — Honey mustard dressing | Honey Dijon | Honey mustard sauce | Honey Dijon sauce
 - Dijon mustard — Dijon | Grey Poupon | Moutarde de Dijon | Dijon mustard sauce | Dijon sauce | Grey Poupon sauce | Moutarde de Dijon sauce | Maille
 - English mustard — Colman's | Colman's mustard | Hot English mustard | English mustard sauce | Colman's sauce | Colman's mustard sauce | Hot English mustard sauce
 - Blue cheese dressing — Blue cheese sauce | Blue cheese dip | Bleu cheese dressing | Roquefort dressing | Roquefort sauce
-- Italian dressing — Italian vinaigrette | Italian vinaigrette sauce
+- Italian dressing — Italian vinaigrette | Italian vinaigrette sauce | Italian
 - French dressing — French salad dressing
-- Vinaigrette — Vinegrette | Oil and vinegar | Balsamic vinaigrette | Raspberry vinaigrette | House dressing | Vinaigrette sauce | Vinegrette sauce | Balsamic vinaigrette sauce | Raspberry vinaigrette sauce
+- Vinaigrette — Vinegrette | Oil and vinegar | Balsamic vinaigrette | Raspberry vinaigrette | House dressing | Vinaigrette sauce | Vinegrette sauce | Balsamic vinaigrette sauce | Raspberry vinaigrette sauce | Vinaigrette dressing
 - Caesar dressing — Caesar | Caesar sauce | Cesar dressing
 - Cocktail sauce — Seafood cocktail sauce | Shrimp cocktail sauce
 - Marie Rose — Seafood sauce | Prawn cocktail sauce | Salsa rosa | Cocktail dressing | Marie Rose sauce | Salsa rosa sauce
@@ -656,11 +656,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nacho cheese sauce — Nacho cheese | Nacho sauce | Cheez Whiz | Nacho cheese dip | Cheez Whiz sauce
 - Lemon sauce — Lemon chicken sauce
 - Pizza sauce — Pizzaiola | Alla pizzaiola | Pizzaiola sauce | Alla pizzaiola sauce
-- Wasabi — Wasabi sauce
+- Wasabi — Wasabi sauce | Wasabi paste
 - Cherry sauce — Black cherry sauce | Sour cherry sauce
 - Strawberry sauce — Strawberry topping | Raspberry sauce | Raspberry topping | Monkey's blood | Strawberry topping sauce | Raspberry topping sauce | Monkey's blood sauce
 - Lingonberry sauce
 - Boscaiola — Boscaiola sauce | Alla boscaiola
+- Tomato relish — Tomato chutney relish
 - Basil — Thai basil | Holy basil | Tulsi | Dried Basil | Fresh Basil | Sweet basil | Genovese basil | Lemon basil | Purple basil
 - Oregano — Dried Oregano | Fresh Oregano | Mexican oregano | Greek oregano | Wild marjoram
 - Thyme — Dried Thyme | Fresh Thyme | Lemon thyme | Wild thyme | Common thyme
@@ -752,7 +753,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pili nut — Pili
 - Soy nut — Soya nut | Roasted soybean | Roasted soybean nut
 
-### Tier 5: expert (1866)
+### Tier 5: expert (1884)
 
 - Cross-peen hammer — Cross pein hammer | Warrington hammer
 - Pin hammer
@@ -2237,7 +2238,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sauce Robert — Robert sauce
 - Charcutière — Sauce charcutière | Charcutière sauce
 - Lyonnaise — Sauce lyonnaise | Lyonnaise sauce
-- Madeira sauce — Sauce madère | Madère | Madère sauce
+- Madeira sauce — Sauce madère | Madère | Madère sauce | Madeira
 - Périgueux — Sauce Périgueux | Périgourdine | Sauce périgourdine | Périgueux sauce | Périgourdine sauce
 - Sauce diable — Diable | Diable sauce | Devil sauce | Devilled sauce
 - Bigarade — Sauce bigarade | Sauce à l'orange | Duck à l'orange sauce | Bigarade sauce
@@ -2250,7 +2251,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pistou — Pistou sauce
 - Poivrade — Sauce poivrade | Poivrade sauce
 - Marchand de vin — Sauce marchand de vin | Marchand de vin sauce
-- Cumberland sauce
+- Cumberland sauce — Cumberland | Oxford sauce
 - Bagna càuda — Bagna caôda | Bagna càuda sauce | Bagna caôda sauce
 - Agrodolce — Sweet and sour Italian sauce | Agrodolce sauce
 - Mojo — Mojo picón | Mojo rojo | Mojo verde | Mojo criollo | Cuban mojo | Mojo sauce | Mojo picón sauce | Mojo rojo sauce | Mojo verde sauce | Mojo criollo sauce | Cuban mojo sauce
@@ -2264,7 +2265,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Adobo sauce — Adobo | Chipotles in adobo | Chipotles in adobo sauce
 - Taco sauce — Taco
 - Cholula — Cholula sauce
-- Kecap manis — Ketjap manis | Sweet soy sauce | Sweet soy | Kicap manis | Kecap manis sauce | Ketjap manis sauce | Kicap manis sauce
+- Kecap manis — Ketjap manis | Sweet soy sauce | Sweet soy | Kicap manis | Kecap manis sauce | Ketjap manis sauce | Kicap manis sauce | Ketjap
 - Nuoc cham — Nuoc mam cham | Nuoc cham sauce | Nuoc mam cham sauce
 - Tonkatsu sauce — Tonkatsu | Katsu sauce | Bulldog sauce
 - Okonomiyaki sauce — Okonomi sauce | Otafuku | Otafuku sauce | Takoyaki sauce
@@ -2303,7 +2304,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chick-fil-A sauce — Chick-fil-A
 - Russian dressing — Russian | Russian sauce
 - Green goddess — Green goddess dressing | Green goddess sauce
-- Spicy mayo — Sriracha mayo | Sriracha mayonnaise | Spicy mayonnaise
+- Spicy mayo — Sriracha mayo | Sriracha mayonnaise | Spicy mayonnaise | Gochujang mayo
 - Chipotle mayo — Chipotle mayonnaise | Chipotle sauce | Chipotle
 - Miracle Whip — Salad dressing spread
 - Rosé sauce — Pink sauce | Tomato cream sauce | Rosa sauce
@@ -2312,7 +2313,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Redcurrant sauce
 - Port sauce — Port wine sauce | Port reduction | Port jus | Port reduction sauce
 - Lobster sauce — Sauce homard | Lobster cream sauce
-- Clam sauce — White clam sauce | Red clam sauce | Vongole sauce | Salsa alle vongole | Salsa alle vongole sauce
+- Clam sauce — White clam sauce | Red clam sauce | Vongole sauce | Salsa alle vongole | Salsa alle vongole sauce | Vongole | Alle vongole
 - Tonnato — Salsa tonnata | Tonnato sauce | Tuna sauce | Salsa tonnata sauce
 - Aglio e olio — Aglio olio | Garlic and oil | Aglio e olio sauce | Aglio olio sauce
 - Carolina vinegar sauce — Vinegar sauce | Vinegar barbecue sauce | Eastern Carolina sauce | Lexington dip | Vinegar pepper sauce
@@ -2336,6 +2337,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coffee sauce
 - Honey soy — Honey soy sauce | Honey and soy | Honey soy marinade
 - Lemon butter sauce — Lemon butter | Beurre citron
+- Onion relish — Caramelised onion relish | Caramelized onion relish | Onion marmalade
+- Pan sauce — Pan gravy | Pan reduction
+- Ice Magic — Magic shell | Magic Shell topping | Choc shell | Chocolate shell
+- Garlic butter — Garlic butter sauce
 - Américaine — Sauce américaine | Armoricaine | Sauce armoricaine | Américaine sauce | Armoricaine sauce
 - Cardinal — Sauce cardinal | Cardinal sauce
 - Smitane — Sauce smitane | Smitane sauce
@@ -2347,7 +2352,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grand veneur — Sauce grand veneur | Grand veneur sauce
 - Bourguignonne — Sauce bourguignonne | Bourguignonne sauce
 - Meurette — Sauce meurette | Meurette sauce
-- Reform sauce
+- Reform sauce — Reform
 - Albert sauce
 - Egg sauce — Sauce aux oeufs
 - Caper sauce — Capers sauce
@@ -2382,7 +2387,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ti-Malice — Sauce Ti-Malice | Ti-Malice sauce
 - Bajan pepper sauce — Bajan hot sauce | Barbados pepper sauce
 - Nam prik — Nam phrik | Nam prik pao | Nam phrik phao | Nam prik sauce | Nam phrik sauce | Nam prik pao sauce | Nam phrik phao sauce
-- Nam jim jaew — Nam jim | Nam chim | Nam jim jaew sauce | Nam jim sauce | Nam chim sauce
+- Nam jim jaew — Nam jim | Nam chim | Nam jim jaew sauce | Nam jim sauce | Nam chim sauce | Jaew
 - Prik nam pla — Phrik nam pla | Prik nam pla sauce | Phrik nam pla sauce
 - Yakisoba sauce
 - Mentsuyu — Tsuyu | Mentsuyu sauce | Tsuyu sauce
@@ -2460,6 +2465,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toyomansi — Calamansi sauce | Calamansi soy sauce | Toyomansi sauce
 - Wafu dressing
 - Walnut ketchup
+- Beetroot relish
+- Liquid aminos — Bragg | Bragg Liquid Aminos | Coconut aminos
+- Mango amba — Amba mango pickle
+- Lyutenitsa — Lutenitsa | Ljutenica | Lyutenitza
+- Pindjur — Pinjur | Pinđur
+- Salsa di noci — Walnut sauce | Sugo di noci
+- Agliata
+- Pearà
+- Maître d'hôtel butter — Beurre maître d'hôtel | Parsley butter
+- Compound butter — Herb butter | Flavoured butter
+- Salsa taquera
+- Xnipec — Xnipek
+- Ancho chile sauce — Ancho chilli sauce | Ancho chili sauce
+- Bagnet ross
 - Garum — Liquamen | Garum sauce | Liquamen sauce
 - Monkey gland sauce — Monkey gland
 - Salsa golf — Golf sauce | Salsa golf sauce
