@@ -6,7 +6,7 @@ Rules: Any style of beer, from lager and stout to the rarest sours. Brands, brew
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (175 answers)
+## Accepted now (176 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -31,7 +31,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Amber ale — Amber | American amber ale | American amber | Amber beer | American amber beer
 - Blonde ale — Blonde | Blond ale | Blond | Blond beer | Blonde beer
 - Light lager — Light beer | Lite beer | American light lager | Light lager beer | American light lager beer
-- Hefeweizen — Hefe | Weissbier | Weizen | Weizenbier | Hefeweissbier | Weisse | Weiss | Bavarian wheat beer | German wheat beer | Hefeweizen beer | Hefe beer | Weizen beer | Weisse beer | Weiss beer
+- Hefeweizen — Hefe | Weissbier | Weizen | Weizenbier | Hefeweissbier | Weisse | Weiss | Bavarian wheat beer | German wheat beer | Hefeweizen beer | Hefe beer | Weizen beer | Weisse beer | Weiss beer | Hefeweisse
 - Witbier — Wit | White beer | White | Belgian white | Belgian wheat beer | Bière blanche | Blanche | Belgian witbier | Belgian white beer | Blanche beer
 - Dunkel — Munich dunkel | Dunkles | Dunkel lager | Munich dark | Dunkel beer | Munich dunkel beer | Dunkles beer | Dunkel lager beer | Munich dark beer
 - Helles — Munich helles | Hell | Helles lager | Münchner Hell | Helles beer | Munich helles beer | Hell beer | Helles lager beer | Münchner Hell beer
@@ -51,7 +51,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - New England IPA — NEIPA | Hazy IPA | Hazy | Juicy IPA | East Coast IPA | Vermont IPA | New England IPA beer | NEIPA beer | Hazy IPA beer | Hazy beer | Juicy IPA beer | Vermont IPA beer
 - Best bitter — Best | Special bitter | Special bitter beer
 - Extra special bitter — ESB | Extra special | Strong bitter | Premium bitter | Extra special bitter beer | Extra special beer | Strong bitter beer | Premium bitter beer
-- Fruit beer — Fruit | Fruit lager | Fruit lager beer
+- Fruit beer — Fruit | Fruit lager | Fruit lager beer | Mango beer | Mango ale
 
 ### Tier 3: known to fans (41)
 
@@ -73,7 +73,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kellerbier — Keller | Zwickelbier | Zwickel | Cellar beer | Ungespundet | Keller beer | Zwickel beer | Ungespundet beer
 - Festbier — Fest beer
 - Vienna lager — Vienna | Wiener lager | Viennese lager | Vienna lager beer | Vienna beer | Wiener lager beer | Viennese lager beer
-- Pale lager — International pale lager | Premium lager | Euro lager | Continental lager | European lager | Premium lager beer | Euro lager beer | Continental lager beer | European lager beer | Australian lager | International lager
+- Pale lager — International pale lager | Premium lager | Euro lager | Continental lager | European lager | Premium lager beer | Euro lager beer | Continental lager beer | European lager beer | Australian lager | International lager | Aussie lager | Golden lager
 - Dark lager — International dark lager | Dark lager beer | International dark lager beer
 - Amber lager — Red lager | International amber lager | Amber lager beer | Red lager beer | International amber lager beer
 - American lager — American adjunct lager | Adjunct lager | Standard American lager | American pale lager | American lager beer | American adjunct lager beer | Adjunct lager beer | Standard American lager beer
@@ -143,7 +143,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Strong lager — Super lager | Super-strength lager | Strong lager beer | Super lager beer | Super-strength lager beer
 - Australian pale ale — Australian-style pale ale | Aussie pale ale
 
-### Tier 5: expert (52)
+### Tier 5: expert (53)
 
 - Cold IPA — Cold IPA beer
 - Sour IPA — Sour IPA beer
@@ -172,7 +172,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Small beer — Small ale
 - Gotlandsdricka — Gotland ale | Gotlandsdricka beer
 - Chilli beer — Chili beer
-- Dry beer — Karakuchi | Karakuchi beer
+- Dry beer — Karakuchi | Karakuchi beer | Dry lager | Extra dry | Super dry | Japanese dry lager | Dry lager beer
 - Ice beer — Ice lager | Ice lager beer
 - Wet hop ale — Fresh hop ale | Harvest ale | Green hop beer | Wet hop beer
 - Tella — Talla | Tella beer | Talla beer
@@ -197,21 +197,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pre-Prohibition porter — Pre-Prohibition porter beer
 - Pacific ale — Pacific-style ale
 - Tesgüino — Tiswin
+- Rye wine
 
 ### Tier 6: rare jackpots (2)
 
 - Sahti — Sahti beer
 - Zoigl — Zoiglbier | Zoigl beer
 
-## Refused on purpose (31)
+## Refused on purpose (32)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Beer | Beers | Pint of beer | Booze | Ale and lager — "Which style?"
+- Beer | Beers | Pint of beer | Booze | Ale and lager | Cerveza | Bière | Brewski | Frothy | Amber fluid | Grog — "Which style?"
 - Real ale | Cask ale | Cask beer | Cask-conditioned ale | Cask — "A way of keeping and serving beer, not a style: many styles come as real ale."
 - Draught | Draft | Draught beer | Draft beer | Keg | Keg beer | Bottled beer | Canned beer | Home brew | Australian draught — "A way of serving, not a style."
 - Craft beer | Craft | Craft ale | Craft lager | Microbrew | Indie beer — "A kind of brewery, not a style: craft brewers make every style going."
-- Alcohol-free beer | Alcohol-free | Non-alcoholic beer | Non-alcoholic | Low-alcohol beer | Low alcohol | Zero alcohol | Near beer — "A strength, not a style: there are alcohol-free lagers, stouts and IPAs."
+- Alcohol-free beer | Alcohol-free | Non-alcoholic beer | Non-alcoholic | Low-alcohol beer | Low alcohol | Zero alcohol | Near beer | NA beer | Zero-alcohol beer | No-alcohol beer | Non-alc | 0% beer — "A strength, not a style: there are alcohol-free lagers, stouts and IPAs."
 - Gluten-free beer | Gluten-free — "A diet, not a style: gluten-free lagers and ales both exist."
 - Trappist | Trappist beer | Trappist ale | Abbey beer | Abbey ale | Abbey | Monastery beer — "A label for monastery beers, not a single style."
 - Imperial | Imperial beer — "Imperial what? The word goes on several styles."
@@ -230,11 +231,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Stein | Tankard | Pint | Pint glass | Schooner | Yard of ale | Growler | Flagon | Pot | Longneck | Stubby | Stubbie | Tinnie | Tinny | Can | Butcher — "Something to drink it from, not a style."
 - Guinness | Murphy's | Beamish — "A brand, not a style. It's a stout."
 - Pilsner Urquell — "A brand, not a style, though it was the first pilsner."
-- Budweiser | Bud | Bud Light | Coors | Coors Light | Miller | Miller Lite | Michelob | Pabst | Pabst Blue Ribbon | PBR | Busch | Natty Light | Keystone | Yuengling | Corona | Modelo | Dos Equis | Pacifico | Sol | Tecate | Labatt | Molson | Moosehead | Heineken | Carlsberg | Stella Artois | Stella | Peroni | Moretti | Birra Moretti | Foster's | Carling | Tennent's | Kronenbourg | Beck's | Grolsch | Amstel | San Miguel | Estrella Damm | Mahou | Cruzcampo | Mythos | Efes | Desperados | Cobra | Kingfisher | Tiger | Singha | Chang | Asahi | Sapporo | Kirin | Tsingtao | Red Stripe | Castle Lager | Tusker | Brahma | Skol | Quilmes | XXXX | VB | Victoria Bitter | Tooheys | Carlton Draught | Coopers | Steinlager | Tui | Speight's | Budvar | Staropramen | Kozel | Tyskie | Lech | Żywiec | Baltika | Jupiler | Fourex | XXXX Gold | Tooheys New | Tooheys Old | Great Northern | Furphy | Stone & Wood | Little Creatures | James Squire | Hahn SuperDry | Crown Lager | Pure Blonde | Bintang | Lion Red | Swan Lager | Emu Bitter | Boag's | James Boag | Coopers Pale Ale | Coopers Sparkling Ale | Carlton Dry | Resch's | West End Draught | Gage Roads | Mountain Goat | Feral | Matso's | Byron Bay Premium Lager — "A brand, not a style."
-- Leffe | Hoegaarden | Chimay | Westmalle | Orval | Rochefort | Westvleteren | La Trappe | Delirium | Kwak | Lindemans | Cantillon | Rodenbach | Erdinger | Paulaner | Franziskaner | Weihenstephaner | Spaten | Löwenbräu | Hofbräu | Augustiner | Warsteiner | Bitburger | Krombacher | Radeberger | Schneider Weisse | Schlenkerla — "A brewery or brand, not a style."
+- Budweiser | Bud | Bud Light | Coors | Coors Light | Miller | Miller Lite | Michelob | Pabst | Pabst Blue Ribbon | PBR | Busch | Natty Light | Keystone | Yuengling | Corona | Modelo | Dos Equis | Pacifico | Sol | Tecate | Labatt | Molson | Moosehead | Heineken | Carlsberg | Stella Artois | Stella | Peroni | Moretti | Birra Moretti | Foster's | Carling | Tennent's | Kronenbourg | Beck's | Grolsch | Amstel | San Miguel | Estrella Damm | Mahou | Cruzcampo | Mythos | Efes | Desperados | Cobra | Kingfisher | Tiger | Singha | Chang | Asahi | Sapporo | Kirin | Tsingtao | Red Stripe | Castle Lager | Tusker | Brahma | Skol | Quilmes | XXXX | VB | Victoria Bitter | Tooheys | Carlton Draught | Coopers | Steinlager | Tui | Speight's | Budvar | Staropramen | Kozel | Tyskie | Lech | Żywiec | Baltika | Jupiler | Fourex | XXXX Gold | Tooheys New | Tooheys Old | Great Northern | Furphy | Stone & Wood | Little Creatures | James Squire | Hahn SuperDry | Crown Lager | Pure Blonde | Bintang | Lion Red | Swan Lager | Emu Bitter | Boag's | James Boag | Coopers Pale Ale | Coopers Sparkling Ale | Carlton Dry | Resch's | West End Draught | Gage Roads | Mountain Goat | Feral | Matso's | Byron Bay Premium Lager | Coopers Pale | Coopers Stout | Coopers Best Extra Stout | Coopers Mild | Coopers Vintage Ale | Coopers Session Ale | Coopers Original Pale Ale | Sheaf Stout | Hahn Premium Light | Carlton | Carlton Mid | Emu Export | Tooheys Extra Dry | XXXX Bitter | Melbourne Bitter | Tooheys Red | Swan Draught | Matilda Bay | Fat Yak | Young Henrys | Pirate Life | Colonial | Bentspoke | Capital | Burleigh | Brookvale Union | Michelob Ultra | Ultra | Icehouse — "A brand, not a style."
+- Leffe | Hoegaarden | Chimay | Westmalle | Orval | Rochefort | Westvleteren | La Trappe | Delirium | Kwak | Lindemans | Cantillon | Rodenbach | Erdinger | Paulaner | Franziskaner | Weihenstephaner | Spaten | Löwenbräu | Hofbräu | Augustiner | Warsteiner | Bitburger | Krombacher | Radeberger | Schneider Weisse | Schlenkerla | Saison Dupont | Tripel Karmeliet | La Chouffe — "A brewery or brand, not a style."
 - Doom Bar | Old Speckled Hen | London Pride | Spitfire | Bombardier | Hobgoblin | Abbot Ale | Greene King IPA | Newcastle Brown Ale | Newcastle Brown | Newkie Brown | Boddingtons | John Smith's | Tetley's | Theakston | Old Peculier | Landlord | Timothy Taylor's | Adnams | Fuller's | Shepherd Neame | Pedigree | Wainwright | Sam Smith's | Hook Norton | Black Sheep | Bishops Finger | Ruddles | Watneys | Bass | Worthington | Caffrey's | Kilkenny | Smithwick's | Harp | McEwan's | Belhaven | Innis & Gunn | BrewDog | Punk IPA | Camden Hells | Beavertown | Neck Oil | Jaipur — "A brand, not a style."
 - Sierra Nevada | Samuel Adams | Sam Adams | Blue Moon | Goose Island | Lagunitas | Brooklyn Lager | Anchor Steam | Dogfish Head | New Belgium | Fat Tire | Pliny the Elder | Heady Topper | Shiner Bock — "A brewery or brand, not a style."
-- Session beer | Session ale | Session lager | Mid-strength | Full strength — "A strength, not a style: any style can be brewed light enough for a long session."
+- Session beer | Session ale | Session lager | Mid-strength | Full strength | Mid-strength beer | Full strength beer — "A strength, not a style: any style can be brewed light enough for a long session."
 - Pulque — "Fermented agave sap, not a beer."
-- Slab | Six pack — "That's how many you're buying, not a style."
-- Low-carb beer | Low carb — "A diet label, not a style: there are low-carb lagers and ales alike."
+- Slab | Six pack | Case of beer | 24-pack — "That's how many you're buying, not a style."
+- Low-carb beer | Low carb | Low-carb lager | Low-carb ale — "A diet label, not a style: there are low-carb lagers and ales alike."
+- Goon bag | Goon sack | Cask wine | Box wine | Chateau Cardboard — "Cask wine, not beer."

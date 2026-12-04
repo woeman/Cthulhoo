@@ -638,14 +638,30 @@
    "answer": "Flinders Ranges",
    "aliases": [
     "Flinders Range",
-    "Flinders"
+    "Flinders",
+    "Southern Flinders Ranges",
+    "Southern Flinders",
+    "Northern Flinders Ranges",
+    "Wilpena Pound",
+    "Ikara-Wilpena Pound"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Wilpena Pound",
+      "Ikara-Wilpena Pound"
+     ],
+     "line": "A ring of ridges rather than a range of its own, but it sits in the Flinders Ranges. Counted as those."
+    }
+   ]
   },
   {
    "answer": "Australian Alps",
    "aliases": [
-    "Victorian Alps"
+    "Victorian Alps",
+    "High Country",
+    "Victorian High Country"
    ],
    "tier": 3
   },
@@ -5634,6 +5650,102 @@
    "tier": 5
   },
   {
+   "answer": "Gammon Ranges",
+   "aliases": [
+    "Vulkathunha-Gammon Ranges",
+    "Vulkathunha",
+    "Gammon Range"
+   ],
+   "tier": 5,
+   "lore": "Rugged ranges at the northern end of the Flinders, now a national park."
+  },
+  {
+   "answer": "Chace Range",
+   "tier": 5,
+   "lore": "A range of the central Flinders, east of Wilpena Pound."
+  },
+  {
+   "answer": "Heavitree Range",
+   "tier": 5,
+   "lore": "The ridge of the MacDonnell Ranges that runs right past Alice Springs."
+  },
+  {
+   "answer": "Stuart Range",
+   "tier": 5,
+   "lore": "A low range by Coober Pedy, where the opal fields lie."
+  },
+  {
+   "answer": "Barossa Range",
+   "tier": 5,
+   "lore": "The hills along the eastern side of South Australia's Barossa Valley."
+  },
+  {
+   "answer": "Victorian Pyrenees",
+   "aliases": [
+    "Pyrenees Ranges Victoria",
+    "Pyrenees Range Victoria"
+   ],
+   "tier": 5,
+   "lore": "Hills of central Victoria, named by Major Mitchell after the range between France and Spain."
+  },
+  {
+   "answer": "Hume Range",
+   "tier": 5,
+   "lore": "Part of the Great Dividing Range north of Melbourne."
+  },
+  {
+   "answer": "Plenty Ranges",
+   "aliases": [
+    "Plenty Range"
+   ],
+   "tier": 5,
+   "lore": "Ranges north-east of Melbourne where the Plenty River rises."
+  },
+  {
+   "answer": "Brisbane Ranges",
+   "aliases": [
+    "Brisbane Range"
+   ],
+   "tier": 5,
+   "lore": "Low ranges west of Geelong in Victoria, named after Governor Brisbane, not the city."
+  },
+  {
+   "answer": "Yarra Ranges",
+   "aliases": [
+    "Yarra Range"
+   ],
+   "tier": 5,
+   "lore": "Forested ranges east of Melbourne where the Yarra River rises."
+  },
+  {
+   "answer": "Macalister Range",
+   "tier": 5,
+   "lore": "Coastal ranges between Cairns and Port Douglas in Queensland."
+  },
+  {
+   "answer": "McIlwraith Range",
+   "aliases": [
+    "McIlwraith Ranges"
+   ],
+   "tier": 5,
+   "lore": "Rainforest ranges on Cape York Peninsula."
+  },
+  {
+   "answer": "Tweed Range",
+   "tier": 5,
+   "lore": "The western rim of the old Tweed Volcano's caldera, on the New South Wales–Queensland border."
+  },
+  {
+   "answer": "Nightcap Range",
+   "tier": 5,
+   "lore": "A rainforest range on the southern rim of the old Tweed caldera in New South Wales."
+  },
+  {
+   "answer": "Hunter Range",
+   "tier": 5,
+   "lore": "Sandstone ranges between the Hunter Valley and the Hawkesbury in New South Wales."
+  },
+  {
    "answer": "Gamburtsev Mountains",
    "aliases": [
     "Gamburtsev Subglacial Mountains",
@@ -5770,7 +5882,8 @@
    "aliases": [
     "Mount Kosciuszko",
     "Mount Kosciusko",
-    "Kosciusko"
+    "Kosciusko",
+    "Kosci"
    ],
    "reason": "A single peak, the highest in mainland Australia."
   },
@@ -5938,7 +6051,15 @@
     "Mount Zeil",
     "Mount Kaputar",
     "Mount Aspiring",
-    "Mount Hutt"
+    "Mount Hutt",
+    "Mount Baw Baw",
+    "Mount Buffalo",
+    "Mount Barney",
+    "Mount Field",
+    "Mount Conner",
+    "Mount Disappointment",
+    "Feathertop",
+    "Mount Lindesay"
    ],
    "reason": "A single mountain, not a range."
   },
@@ -5990,7 +6111,11 @@
    "aliases": [
     "Eryri",
     "Alpine National Park",
-    "Kosciuszko National Park"
+    "Kosciuszko National Park",
+    "Lamington National Park",
+    "Walls of Jerusalem",
+    "Kanangra-Boyd National Park",
+    "Cradle Mountain-Lake St Clair National Park"
    ],
    "reason": "A national park full of mountains, not one range. Name one of its ranges."
   },
@@ -6048,7 +6173,17 @@
     "Anatolian Plateau",
     "Golan Heights",
     "Hardangervidda",
-    "Kerguelen Plateau"
+    "Kerguelen Plateau",
+    "Atherton Tableland",
+    "New England Tableland",
+    "Northern Tablelands",
+    "Kimberley Plateau",
+    "Arnhem Land Plateau",
+    "Buffalo Plateau",
+    "Comboyne Plateau",
+    "Bogong High Plains",
+    "Central Plateau",
+    "Baw Baw Plateau"
    ],
    "reason": "A plateau, not a range."
   },
@@ -6062,6 +6197,9 @@
   },
   {
    "answer": "Grand Canyon",
+   "aliases": [
+    "Kings Canyon"
+   ],
    "reason": "A canyon, which is more or less a mountain range turned inside out."
   },
   {
@@ -6141,6 +6279,37 @@
   {
    "answer": "Montana",
    "reason": "A state, whose name comes from the Spanish for 'mountain'."
+  },
+  {
+   "answer": "Thredbo",
+   "aliases": [
+    "Perisher",
+    "Falls Creek",
+    "Charlotte Pass",
+    "Selwyn Snowfields",
+    "Dinner Plain",
+    "Smiggin Holes",
+    "Guthega"
+   ],
+   "reason": "A ski resort, not a range."
+  },
+  {
+   "answer": "Kimberley",
+   "aliases": [
+    "Pilbara",
+    "Red Centre",
+    "Top End"
+   ],
+   "reason": "A region, not a range. Name a range in it."
+  },
+  {
+   "answer": "Snowy Mountains Scheme",
+   "aliases": [
+    "Snowy Hydro",
+    "Snowy 2.0",
+    "Snowy Scheme"
+   ],
+   "reason": "A hydro-electric scheme, not a range, though the mountains it tunnels through would count."
   }
  ],
  "decoys": [

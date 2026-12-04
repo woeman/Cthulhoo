@@ -574,7 +574,16 @@
     "DM",
     "TB",
     "NB",
-    "HR"
+    "HR",
+    "PJ",
+    "Mt",
+    "Ft",
+    "Ty",
+    "Np",
+    "Bf",
+    "Gf",
+    "Aus",
+    "NZ"
    ],
    "reason": "An abbreviation, and Scrabble doesn't allow those."
   },
@@ -601,7 +610,8 @@
     "JE",
     "NI",
     "SE",
-    "SU"
+    "SU",
+    "Oui"
    ],
    "reason": "French, not English, so not allowed."
   },
@@ -675,7 +685,27 @@
     "Lah",
     "Sol",
     "Bye",
-    "AAA"
+    "AAA",
+    "Eww",
+    "Ouch",
+    "Ooh",
+    "Yah",
+    "Yes",
+    "Gee",
+    "Bae",
+    "Bro",
+    "Lol",
+    "Omg",
+    "Wtf",
+    "Uh oh",
+    "Huh",
+    "Meh",
+    "Nope",
+    "Yup",
+    "Wow",
+    "Phew",
+    "Ahh",
+    "Ohh"
    ],
    "reason": "Over two letters. Many have a two-letter cousin that counts, like HM, OK or YA."
   }

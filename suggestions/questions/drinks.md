@@ -6,7 +6,7 @@ Rules: Any drink, hot or cold, with or without alcohol, by its everyday name, it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1295 answers)
+## Accepted now (1296 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -354,7 +354,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Amber ale — Amber | American amber ale | American amber | Amber beer | American amber beer
 - Blonde ale — Blonde | Blond ale | Blond | Blond beer | Blonde beer
 - Light lager — Light beer | Lite beer | American light lager | Light lager beer | American light lager beer
-- Hefeweizen — Hefe | Weissbier | Weizen | Weizenbier | Hefeweissbier | Weisse | Weiss | Bavarian wheat beer | German wheat beer | Hefeweizen beer | Hefe beer | Weizen beer | Weisse beer | Weiss beer
+- Hefeweizen — Hefe | Weissbier | Weizen | Weizenbier | Hefeweissbier | Weisse | Weiss | Bavarian wheat beer | German wheat beer | Hefeweizen beer | Hefe beer | Weizen beer | Weisse beer | Weiss beer | Hefeweisse
 - Witbier — Wit | White beer | Belgian white | Belgian wheat beer | Bière blanche | Blanche | Belgian witbier | Belgian white beer | Blanche beer
 - Dunkel — Munich dunkel | Dunkles | Dunkel lager | Munich dark | Dunkel beer | Munich dunkel beer | Dunkles beer | Dunkel lager beer | Munich dark beer
 - Helles — Munich helles | Hell | Helles lager | Münchner Hell | Helles beer | Munich helles beer | Hell beer | Helles lager beer | Münchner Hell beer
@@ -374,7 +374,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - New England IPA — NEIPA | Hazy IPA | Hazy | Juicy IPA | East Coast IPA | Vermont IPA | New England IPA beer | NEIPA beer | Hazy IPA beer | Hazy beer | Juicy IPA beer | Vermont IPA beer
 - Best bitter — Best | Special bitter | Special bitter beer
 - Extra special bitter — ESB | Extra special | Strong bitter | Premium bitter | Extra special bitter beer | Extra special beer | Strong bitter beer | Premium bitter beer
-- Fruit beer — Fruit | Fruit lager | Fruit lager beer
+- Fruit beer — Fruit | Fruit lager | Fruit lager beer | Mango beer | Mango ale
 - Dubbel — Double | Belgian dubbel | Belgian double | Dubble | Dubbel beer | Double beer | Belgian dubbel beer | Belgian double beer | Dubble beer | Abbey dubbel | Trappist dubbel
 - Tripel — Belgian tripel | Triple | Belgian triple | Trippel | Tripel beer | Belgian tripel beer | Triple beer | Belgian triple beer | Trippel beer | Abbey tripel | Trappist tripel
 - Quadrupel — Belgian quad | Quadruple | Quadrupel beer | Quad beer | Belgian quad beer | Quadruple beer
@@ -393,7 +393,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kellerbier — Keller | Zwickelbier | Zwickel | Cellar beer | Ungespundet | Keller beer | Zwickel beer | Ungespundet beer
 - Festbier — Fest beer
 - Vienna lager — Wiener lager | Viennese lager | Vienna lager beer | Vienna beer | Wiener lager beer | Viennese lager beer
-- Pale lager — International pale lager | Premium lager | Euro lager | Continental lager | European lager | Premium lager beer | Euro lager beer | Continental lager beer | European lager beer | Australian lager | International lager
+- Pale lager — International pale lager | Premium lager | Euro lager | Continental lager | European lager | Premium lager beer | Euro lager beer | Continental lager beer | European lager beer | Australian lager | International lager | Aussie lager | Golden lager
 - Dark lager — International dark lager | Dark lager beer | International dark lager beer
 - Amber lager — Red lager | International amber lager | Amber lager beer | Red lager beer | International amber lager beer
 - American lager — American adjunct lager | Adjunct lager | Standard American lager | American pale lager | American lager beer | American adjunct lager beer | Adjunct lager beer | Standard American lager beer
@@ -416,7 +416,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ordinary bitter — Ordinary | Session bitter | Session bitter beer
 - Spiced beer — Spice beer | Spiced ale | Herb beer | Herb and spice beer
 
-### Tier 5: expert (900)
+### Tier 5: expert (901)
 
 - Cortadito
 - Café de olla — Spiced coffee
@@ -1291,7 +1291,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Small beer — Small ale
 - Gotlandsdricka — Gotland ale | Gotlandsdricka beer
 - Chilli beer — Chili beer
-- Dry beer — Karakuchi | Karakuchi beer
+- Dry beer — Karakuchi | Karakuchi beer | Dry lager | Extra dry | Super dry | Japanese dry lager | Dry lager beer
 - Ice beer — Ice lager | Ice lager beer
 - Wet hop ale — Fresh hop ale | Harvest ale | Green hop beer | Wet hop beer
 - Tella — Talla | Tella beer | Talla beer
@@ -1316,6 +1316,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pre-Prohibition porter — Pre-Prohibition porter beer
 - Pacific ale — Pacific-style ale
 - Tesgüino — Tiswin
+- Rye wine
 - Sahti — Sahti beer
 - Zoigl — Zoiglbier | Zoigl beer
 

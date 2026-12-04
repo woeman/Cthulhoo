@@ -6,7 +6,7 @@ Rules: Any named range or chain of mountains or hills, large or small, including
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (941 answers)
+## Accepted now (956 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -91,8 +91,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Transantarctic Mountains — Transantarctic
 - Rwenzori Mountains — Ruwenzori | Ruwenzori Mountains | Mountains of the Moon | Rwenzori
 - Snowy Mountains — Snowys | The Snowies
-- Flinders Ranges — Flinders Range | Flinders
-- Australian Alps — Victorian Alps
+- Flinders Ranges — Flinders Range | Flinders | Southern Flinders Ranges | Southern Flinders | Northern Flinders Ranges | Wilpena Pound | Ikara-Wilpena Pound
+- Australian Alps — Victorian Alps | High Country | Victorian High Country
 - Mid-Ocean Ridge — Mid-Oceanic Ridge | Global Mid-Ocean Ridge | Oceanic Ridge
 
 ### Tier 4: obscure (140)
@@ -238,7 +238,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - North Pennines
 - Titiwangsa Mountains — Banjaran Titiwangsa | Titiwangsa
 
-### Tier 5: expert (722)
+### Tier 5: expert (737)
 
 - Qilian Mountains — Qilian Shan | Qilian
 - Hengduan Mountains — Hengduan
@@ -962,6 +962,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kakanui Range
 - Puketoi Range
 - Aorangi Range — Haurangi Range
+- Gammon Ranges — Vulkathunha-Gammon Ranges | Vulkathunha | Gammon Range
+- Chace Range
+- Heavitree Range
+- Stuart Range
+- Barossa Range
+- Victorian Pyrenees — Pyrenees Ranges Victoria | Pyrenees Range Victoria
+- Hume Range
+- Plenty Ranges — Plenty Range
+- Brisbane Ranges — Brisbane Range
+- Yarra Ranges — Yarra Range
+- Macalister Range
+- McIlwraith Range — McIlwraith Ranges
+- Tweed Range
+- Nightcap Range
+- Hunter Range
 
 ### Tier 6: rare jackpots (3)
 
@@ -969,7 +984,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tenzing Montes — Norgay Montes
 - Carlsberg Ridge
 
-## Refused on purpose (59)
+## Refused on purpose (62)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -988,7 +1003,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Table Mountain — "A single flat-topped mountain, looking down on Cape Town."
 - Uluru | Ayers Rock — "A single great rock, not a range."
 - Aconcagua — "A single peak, the highest in the Americas."
-- Kosciuszko | Mount Kosciuszko | Mount Kosciusko | Kosciusko — "A single peak, the highest in mainland Australia."
+- Kosciuszko | Mount Kosciuszko | Mount Kosciusko | Kosciusko | Kosci — "A single peak, the highest in mainland Australia."
 - Elbrus | Mount Elbrus — "A single peak, often called the highest in Europe."
 - Mount Kenya — "A single old volcano, not a range."
 - Mount Rushmore | Rushmore — "A single mountain with four presidents carved into it. Its range would count."
@@ -996,23 +1011,23 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Mount Sinai | Jabal Musa — "A single mountain, where Moses is said to have received the Ten Commandments."
 - Mount Vinson | Vinson — "Antarctica's highest peak, not a range."
 - Pen y Fan — "A single peak, the highest in the Brecon Beacons."
-- Mount Kailash | Eiger | Jungfrau | Zugspitze | Triglav | Mont Ventoux | Grossglockner | Brocken | Aneto | Mulhacén | Monte Perdido | Kangchenjunga | Kanchenjunga | Lhotse | Makalu | Cho Oyu | Dhaulagiri | Manaslu | Nanga Parbat | Annapurna | Broad Peak | Shishapangma | Ama Dablam | Kailash | Nanda Devi | Mount Damavand | Damavand | Mount Kinabalu | Kinabalu | Mount Cook | Aoraki | Mount Logan | Mount Whitney | Mount Rainier | Mount Hood | Mount Shasta | Mount Washington | Pikes Peak | Longs Peak | Grand Teton | Half Dome | El Capitan | Mauna Kea | Mauna Loa | Chimborazo | Cotopaxi | Huascarán | Illimani | Mount Etna | Etna | Vesuvius | Mount Vesuvius | Teide | Mount Teide | Stromboli | Krakatoa | Mount St Helens | Popocatépetl | Mount Ida | Mount Parnassus | Parnassus | Mount Athos | Mount Hermon | Mount Tabor | Mount Zion | Helvellyn | Skiddaw | Cadair Idris | Cader Idris | Ben Lomond | Ben Macdui | Schiehallion | Slieve Donard | Carrauntoohil | Croagh Patrick | Arthur's Seat | The Wrekin | Kinder Scout | Cross Fell | Pendle Hill | Glastonbury Tor | Mount Erebus | Puncak Jaya | Carstensz Pyramid | Mount Apo | Mount Pinatubo | Mount Bromo | Mount Merapi | Mount Agung | Toubkal | Jebel Toubkal | Mount Cameroon | Mount Elgon | Mount Meru | Ras Dashen | Mount Wellington | Mount Roraima | Mount Ruapehu | Ruapehu | Mount Ngauruhoe | Ngauruhoe | Mount Buller | Mount Hotham | Mount Bogong | kunanyi | Mount Townsend | Mount Bartle Frere | Mount Warning | Wollumbin | Mount Feathertop | Cradle Mountain | Mount Ossa | Mount Coot-tha | Mount Dandenong | Mount Macedon | Mount Augustus | Mount Zeil | Mount Kaputar | Mount Aspiring | Mount Hutt — "A single mountain, not a range."
+- Mount Kailash | Eiger | Jungfrau | Zugspitze | Triglav | Mont Ventoux | Grossglockner | Brocken | Aneto | Mulhacén | Monte Perdido | Kangchenjunga | Kanchenjunga | Lhotse | Makalu | Cho Oyu | Dhaulagiri | Manaslu | Nanga Parbat | Annapurna | Broad Peak | Shishapangma | Ama Dablam | Kailash | Nanda Devi | Mount Damavand | Damavand | Mount Kinabalu | Kinabalu | Mount Cook | Aoraki | Mount Logan | Mount Whitney | Mount Rainier | Mount Hood | Mount Shasta | Mount Washington | Pikes Peak | Longs Peak | Grand Teton | Half Dome | El Capitan | Mauna Kea | Mauna Loa | Chimborazo | Cotopaxi | Huascarán | Illimani | Mount Etna | Etna | Vesuvius | Mount Vesuvius | Teide | Mount Teide | Stromboli | Krakatoa | Mount St Helens | Popocatépetl | Mount Ida | Mount Parnassus | Parnassus | Mount Athos | Mount Hermon | Mount Tabor | Mount Zion | Helvellyn | Skiddaw | Cadair Idris | Cader Idris | Ben Lomond | Ben Macdui | Schiehallion | Slieve Donard | Carrauntoohil | Croagh Patrick | Arthur's Seat | The Wrekin | Kinder Scout | Cross Fell | Pendle Hill | Glastonbury Tor | Mount Erebus | Puncak Jaya | Carstensz Pyramid | Mount Apo | Mount Pinatubo | Mount Bromo | Mount Merapi | Mount Agung | Toubkal | Jebel Toubkal | Mount Cameroon | Mount Elgon | Mount Meru | Ras Dashen | Mount Wellington | Mount Roraima | Mount Ruapehu | Ruapehu | Mount Ngauruhoe | Ngauruhoe | Mount Buller | Mount Hotham | Mount Bogong | kunanyi | Mount Townsend | Mount Bartle Frere | Mount Warning | Wollumbin | Mount Feathertop | Cradle Mountain | Mount Ossa | Mount Coot-tha | Mount Dandenong | Mount Macedon | Mount Augustus | Mount Zeil | Mount Kaputar | Mount Aspiring | Mount Hutt | Mount Baw Baw | Mount Buffalo | Mount Barney | Mount Field | Mount Conner | Mount Disappointment | Feathertop | Mount Lindesay — "A single mountain, not a range."
 - Mountains of Madness | At the Mountains of Madness — "From H. P. Lovecraft's story At the Mountains of Madness, and found on no real map."
 - Lonely Mountain | Erebor | Mount Doom | Orodruin — "A single mountain, and Tolkien's besides."
 - Big Rock Candy Mountains | Big Rock Candy Mountain — "A hobo's paradise from an old folk song. The lemonade springs are not real."
 - Mountains of Kong | Kong Mountains — "Drawn on maps of West Africa for most of the 19th century. They never existed."
 - Brokeback Mountain — "Fictional, from a short story and the film made of it."
 - Highlands | Scottish Highlands | Highlands of Scotland | Northwest Highlands — "A region of Scotland, not one range. The Grampians would count."
-- Snowdonia | Eryri | Alpine National Park | Kosciuszko National Park — "A national park full of mountains, not one range. Name one of its ranges."
+- Snowdonia | Eryri | Alpine National Park | Kosciuszko National Park | Lamington National Park | Walls of Jerusalem | Kanangra-Boyd National Park | Cradle Mountain-Lake St Clair National Park — "A national park full of mountains, not one range. Name one of its ranges."
 - Lake District | Lakeland — "A national park, not a range, though the mountains in it would count."
 - Peak District | The Peaks | Dark Peak | White Peak — "A national park at the southern end of the Pennines."
 - Yorkshire Dales — "Valleys and the fells between them. The Pennines run through them."
 - Dartmoor | Exmoor | Bodmin Moor | North York Moors — "A moor, not a range."
 - Tibetan Plateau | Tibet | Qinghai-Tibet Plateau — "A vast high plateau, ringed by ranges but not one itself."
 - Roof of the World — "A nickname claimed by a plateau and a range alike. Name the range."
-- Deccan Plateau | Deccan | Altiplano | Colorado Plateau | Ethiopian Highlands | Guiana Highlands | Brazilian Highlands | Iranian Plateau | Anatolian Plateau | Golan Heights | Hardangervidda | Kerguelen Plateau — "A plateau, not a range."
+- Deccan Plateau | Deccan | Altiplano | Colorado Plateau | Ethiopian Highlands | Guiana Highlands | Brazilian Highlands | Iranian Plateau | Anatolian Plateau | Golan Heights | Hardangervidda | Kerguelen Plateau | Atherton Tableland | New England Tableland | Northern Tablelands | Kimberley Plateau | Arnhem Land Plateau | Buffalo Plateau | Comboyne Plateau | Bogong High Plains | Central Plateau | Baw Baw Plateau — "A plateau, not a range."
 - Great Rift Valley | Rift Valley | East African Rift — "A valley torn in the earth, not a range."
-- Grand Canyon — "A canyon, which is more or less a mountain range turned inside out."
+- Grand Canyon | Kings Canyon — "A canyon, which is more or less a mountain range turned inside out."
 - Ring of Fire | Pacific Ring of Fire — "A horseshoe of volcanoes and trenches around the Pacific, not one range."
 - Mariana Trench | Marianas Trench — "A trench. Mountains go the other way."
 - Balkans | Balkan Peninsula — "A peninsula and a region, not a range."
@@ -1026,4 +1041,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Montenegro — "A country, though its name means 'black mountain'."
 - Sierra Leone — "A country, though its name means 'lion mountains'."
 - Montana — "A state, whose name comes from the Spanish for 'mountain'."
+- Thredbo | Perisher | Falls Creek | Charlotte Pass | Selwyn Snowfields | Dinner Plain | Smiggin Holes | Guthega — "A ski resort, not a range."
+- Kimberley | Pilbara | Red Centre | Top End — "A region, not a range. Name a range in it."
+- Snowy Mountains Scheme | Snowy Hydro | Snowy 2.0 | Snowy Scheme — "A hydro-electric scheme, not a range, though the mountains it tunnels through would count."
 - Refused without a reason (near misses of real answers): Flanders | Riga | Juba | Honduras | Shanghai | Chiang Mai

@@ -6,7 +6,7 @@ Rules: Any named volcano, active, dormant or long extinct, on land, under the se
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (497 answers)
+## Accepted now (504 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -164,7 +164,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ischia — Monte Epomeo | Epomeo | Mount Ischia | Ischia Volcano
 - Doom Mons — Mount Doom
 
-### Tier 5: expert (352)
+### Tier 5: expert (359)
 
 - Cerro Negro
 - Izalco — Mount Izalco | Izalco Volcano
@@ -229,7 +229,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ulawun — Mount Ulawun | Ulawun Volcano
 - Kavachi — Sharkcano | Mount Kavachi | Kavachi Volcano
 - Mount Gambier — Gambier Volcano | Blue Lake | Blue Lake Mount Gambier
-- Wollumbin — Mount Warning | Mount Wollumbin | Wollumbin Volcano | Tweed Volcano | Tweed Shield Volcano
+- Wollumbin — Mount Warning | Mount Wollumbin | Wollumbin Volcano | Tweed Volcano | Tweed Shield Volcano | Mount Tamborine | Tamborine Mountain | Tamborine
 - Budj Bim — Mount Eccles
 - Big Ben — Mawson Peak | Heard Island
 - Mount Terror — Terror Volcano
@@ -518,6 +518,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wolf Volcano — Wolf
 - Iwo Jima — Mount Suribachi | Iōtō
 - Eifel — Volcanic Eifel | Vulkaneifel | Eifel volcanic field
+- Mount Shadwell — Shadwell
+- Mount Kolor
+- Newer Volcanics Province — Newer Volcanic Province | Newer Volcanics | Victorian volcanic plains | Western Victorian volcanic plains
+- Ebor Volcano
+- Focal Peak — Focal Peak volcano
+- Takarunga — Mount Victoria | Takarunga Mount Victoria
+- Te Pane o Mataaho — Māngere Mountain | Mount Mangere
 
 ### Tier 6: rare jackpots (3)
 
@@ -525,7 +532,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kamaʻehuakanaloa — Lōʻihi | Lōʻihi Seamount | Kamaʻehuakanaloa Seamount | Mount Kamaʻehuakanaloa | Kamaʻehuakanaloa Volcano
 - Ferdinandea — Graham Island | Isola Ferdinandea | Empedocles | Mount Ferdinandea | Ferdinandea Volcano
 
-## Refused on purpose (39)
+## Refused on purpose (40)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -560,4 +567,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Io | Io volcano | Enceladus — "A moon with volcanoes, not a volcano itself."
 - Mantle plume | Hotspot — "What feeds a volcano, not a volcano itself."
 - Old Faithful | Strokkur | Geysir | Great Geysir | Geyser | Yellowstone Old Faithful — "A geyser, not a volcano, though the same underground heat drives it."
+- Lava flow | Molten rock — "What a volcano spills, not a volcano. Name one."
 - Refused without a reason (near misses of real answers): Fiji | Peru | Togo | Karachi | Shanghai | Chiang Mai | Hiroshima | Madras

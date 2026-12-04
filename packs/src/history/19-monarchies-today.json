@@ -461,7 +461,11 @@
     "Dominion of New Zealand",
     "New Zealander",
     "Kiwi",
-    "Kingdom of New Zealand"
+    "Kingdom of New Zealand",
+    "Kiwiland",
+    "Godzone",
+    "Enzed",
+    "Shaky Isles"
    ],
    "tier": 2,
    "lenient": [
@@ -510,7 +514,9 @@
     "Brunei Darussalam",
     "Bruneian",
     "Kingdom of Brunei",
-    "Sultanate of Brunei"
+    "Sultanate of Brunei",
+    "Nation of Brunei",
+    "Nation of Brunei, the Abode of Peace"
    ],
    "tier": 3,
    "lore": "Its sultan is also its prime minister, and has reigned since 1967.",
@@ -1040,7 +1046,8 @@
     "PNG",
     "Papua",
     "New Guinea",
-    "Papua New Guinean"
+    "Papua New Guinean",
+    "Independent State of Papua New Guinea"
    ],
    "tier": 6,
    "lore": "It chose to keep the British monarch at independence in 1975. Over 800 languages are spoken there, more than anywhere else.",
@@ -1319,6 +1326,9 @@
   },
   {
    "answer": "Samoa",
+   "aliases": [
+    "Western Samoa"
+   ],
    "reason": "Its head of state is elected for five-year terms, so it isn't counted as a monarchy."
   },
   {
@@ -1364,7 +1374,11 @@
     "Bunyoro",
     "Wallis and Futuna",
     "Yogyakarta",
-    "Kingdom of Benin"
+    "Kingdom of Benin",
+    "Zulu",
+    "Zulu nation",
+    "Bunyoro-Kitara",
+    "Tooro"
    ],
    "reason": "A kingdom within a larger country, not a sovereign state."
   },
@@ -1414,7 +1428,22 @@
     "Pitcairn Islands",
     "Tokelau",
     "Norfolk Island",
-    "Puerto Rico"
+    "Puerto Rico",
+    "Pitcairn",
+    "New Caledonia",
+    "French Polynesia",
+    "Tahiti",
+    "Christmas Island",
+    "Cocos Islands",
+    "Cocos (Keeling) Islands",
+    "Coral Sea Islands",
+    "American Samoa",
+    "Northern Mariana Islands",
+    "US Virgin Islands",
+    "Ascension Island",
+    "Tristan da Cunha",
+    "Heard Island",
+    "Australian Antarctic Territory"
    ],
    "reason": "A dependent territory, not a sovereign state in its own right."
   },
@@ -1449,7 +1478,15 @@
     "Seborga",
     "Hutt River",
     "Hutt River Province",
-    "Principality of Hutt River"
+    "Principality of Hutt River",
+    "Kingdom of the Coral Sea Islands",
+    "Gay and Lesbian Kingdom of the Coral Sea Islands",
+    "Atlantium",
+    "Empire of Atlantium",
+    "Principality of Seborga",
+    "Liberland",
+    "Molossia",
+    "Republic of Molossia"
    ],
    "reason": "A self-proclaimed micronation, not a recognised country."
   },
@@ -1465,7 +1502,18 @@
     "Florin",
     "Gondor",
     "Grand Fenwick",
-    "Latveria"
+    "Latveria",
+    "Andalasia",
+    "Far Far Away",
+    "Agrabah",
+    "Guilder",
+    "Aldovia",
+    "Lilliput",
+    "Camelot",
+    "Asgard",
+    "Hyrule",
+    "Mushroom Kingdom",
+    "Duchy of Grand Fenwick"
    ],
    "reason": "A kingdom of fiction."
   },
@@ -1538,7 +1586,16 @@
     "Bangladesh",
     "Cameroon",
     "Namibia",
-    "Mozambique"
+    "Mozambique",
+    "Indonesia",
+    "Philippines",
+    "Timor-Leste",
+    "East Timor",
+    "Marshall Islands",
+    "Micronesia",
+    "Federated States of Micronesia",
+    "Israel",
+    "Chile"
    ],
    "reason": "A republic from the day of its independence."
   },
@@ -1589,6 +1646,34 @@
     "The Crown"
    ],
    "reason": "A monarch, not a country. Name a country they reign over."
+  },
+  {
+   "answer": "Tibet",
+   "reason": "A region governed by China, not a sovereign state."
+  },
+  {
+   "answer": "Kīngitanga",
+   "aliases": [
+    "Kiingitanga",
+    "Māori King",
+    "Māori Queen",
+    "Maori King Movement"
+   ],
+   "reason": "The Māori King leads a movement within a country, not a sovereign state."
+  },
+  {
+   "answer": "Hong Kong",
+   "reason": "Part of China, a republic, since 1997."
+  },
+  {
+   "answer": "Order of Malta",
+   "aliases": [
+    "Sovereign Military Order of Malta",
+    "Knights of Malta",
+    "Knights Hospitaller",
+    "Malta Order"
+   ],
+   "reason": "A sovereign order of knights, with no country of its own."
   }
  ],
  "section": "World"

@@ -159,9 +159,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- TV | PC | UK | EU | DJ | IQ | CD | GP | MP | PM | PR | PS | VR | BC | CV | DC | FM | GB | HQ | OJ | PH | RV | UV | VP | XL | OZ | CO | MR | MS | DR | VS | ML | KG | KM | CM | LB | AC | DM | TB | NB | HR — "An abbreviation, and Scrabble doesn't allow those."
+- TV | PC | UK | EU | DJ | IQ | CD | GP | MP | PM | PR | PS | VR | BC | CV | DC | FM | GB | HQ | OJ | PH | RV | UV | VP | XL | OZ | CO | MR | MS | DR | VS | ML | KG | KM | CM | LB | AC | DM | TB | NB | HR | PJ | Mt | Ft | Ty | Np | Bf | Gf | Aus | NZ — "An abbreviation, and Scrabble doesn't allow those."
 - CU | ZN | PB | SN | HG | MG | CA | KR | AU — "A chemical symbol, not a word."
-- LE | IL | DU | TU | JE | NI | SE | SU — "French, not English, so not allowed."
+- LE | IL | DU | TU | JE | NI | SE | SU | Oui — "French, not English, so not allowed."
 - XO — "Hugs and kisses, but not a word Scrabble knows."
 - I | O | B | C | D | E | F | G | H | J | K | L | M | N | P | Q | R | S | T | U | V | W | X | Y | Z — "One letter. The question wants two."
-- Hmm | Mmm | Shh | Ssh | Psst | Brr | Pfft | Tsk | Zzz | Grr | Uhh | Umm | Err | Erm | Oops | Aha | Ah ha | Okay | Okey | Yeah | Yep | Nah | Nay | Yay | Hey | Hah | Oh no | Doh | Ray | Fah | Soh | Lah | Sol | Bye | AAA — "Over two letters. Many have a two-letter cousin that counts, like HM, OK or YA."
+- Hmm | Mmm | Shh | Ssh | Psst | Brr | Pfft | Tsk | Zzz | Grr | Uhh | Umm | Err | Erm | Oops | Aha | Ah ha | Okay | Okey | Yeah | Yep | Nah | Nay | Yay | Hey | Hah | Oh no | Doh | Ray | Fah | Soh | Lah | Sol | Bye | AAA | Eww | Ouch | Ooh | Yah | Yes | Gee | Bae | Bro | Lol | Omg | Wtf | Uh oh | Huh | Meh | Nope | Yup | Wow | Phew | Ahh | Ohh — "Over two letters. Many have a two-letter cousin that counts, like HM, OK or YA."

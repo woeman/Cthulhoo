@@ -1032,25 +1032,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Le devin du village — The Village Soothsayer
 - Treemonisha — Treemonisha Joplin | Joplin's Treemonisha
 
-## Refused on purpose (65)
+## Refused on purpose (68)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Les Misérables | Les Mis | Cats | Wicked | The Lion King | Hamilton | Mamma Mia! | Chicago | Cabaret | Oklahoma! | The Sound of Music | Evita | Show Boat | Hadestown | Grease | My Fair Lady | Carmen Jones | Joseph and the Amazing Technicolor Dreamcoat — "A musical, not an opera, for all its singing."
+- Les Misérables | Les Mis | Cats | Wicked | The Lion King | Hamilton | Mamma Mia! | Chicago | Cabaret | Oklahoma! | The Sound of Music | Evita | Show Boat | Hadestown | Grease | My Fair Lady | Carmen Jones | Joseph and the Amazing Technicolor Dreamcoat | Kiss Me Kate | Musical | Priscilla Queen of the Desert | Priscilla | The Boy from Oz | Muriel's Wedding | Strictly Ballroom | Moulin Rouge | Six | Dear Evan Hansen | Matilda the Musical | Come From Away | Oliver! | Mary Poppins | The Rocky Horror Show | Rocky Horror | Jersey Boys | Fiddler on the Roof | Hairspray | Little Shop of Horrors — "A musical, not an opera, for all its singing."
 - Sweeney Todd | West Side Story — "A musical, though opera houses love it."
 - The Phantom of the Opera | Phantom | Jerry Springer: The Opera — "A musical, despite its name."
-- Jesus Christ Superstar | Tommy | The Who's Tommy | Rock opera — "A rock opera, but on stage it's a musical."
+- Jesus Christ Superstar | Tommy | The Who's Tommy | Rock opera | American Idiot — "A rock opera, but on stage it's a musical."
 - Rent | Miss Saigon — "A musical, based on an opera."
 - Soap opera | Space opera | Horse opera — "Not that kind of opera."
 - Peking opera | Chinese opera | Cantonese opera | Kunqu | Kabuki | Noh | Beijing opera — "A whole theatre tradition, not one opera."
 - Swan Lake | The Nutcracker | Giselle | Coppélia | The Sleeping Beauty | The Rite of Spring | The Firebird | Petrushka | Spartacus | La Bayadère — "A ballet, not an opera."
-- Messiah | The Creation | Elijah | St Matthew Passion | The Dream of Gerontius | Belshazzar's Feast | Handel's Messiah | Messiah Handel — "An oratorio, not an opera: no sets, no costumes."
+- Messiah | The Creation | Elijah | St Matthew Passion | The Dream of Gerontius | Belshazzar's Feast | Handel's Messiah | Messiah Handel | Oratorio — "An oratorio, not an opera: no sets, no costumes."
 - Carmina Burana — "A cantata, not an opera."
 - Requiem | War Requiem | Verdi's Requiem | Mozart's Requiem — "A requiem mass, not an opera."
 - Peter and the Wolf | The Planets | The Four Seasons | Boléro — "A concert piece, not an opera."
 - Mozart | Verdi | Giuseppe Verdi | Puccini | Giacomo Puccini | Wagner | Richard Wagner | Rossini | Handel | Bizet | Donizetti | Bellini | Monteverdi | Britten | Benjamin Britten | Richard Strauss | Strauss | Tchaikovsky | Gilbert and Sullivan | Philip Glass | Purcell | Gluck | Beethoven | Offenbach | Janáček | Massenet | Gounod | Wolfgang Amadeus Mozart — "The name behind the operas, not an opera."
-- Pavarotti | Luciano Pavarotti | Maria Callas | Callas | Plácido Domingo | Domingo | José Carreras | The Three Tenors | Andrea Bocelli | Bocelli | Katherine Jenkins | Kiri Te Kanawa | Enrico Caruso | Caruso | Joan Sutherland | Jenny Lind | Renée Fleming | Bryn Terfel | Montserrat Caballé — "A singer, not an opera."
-- La Scala | Teatro alla Scala | The Met | Metropolitan Opera | Covent Garden | Royal Opera House | Glyndebourne | Sydney Opera House | Bayreuth | English National Opera | Palais Garnier | Paris Opera | Vienna State Opera | La Fenice | Opera Australia | The Australian Opera | Victorian Opera | Opera Queensland | State Opera South Australia | West Australian Opera | New Zealand Opera | Welsh National Opera | Scottish Opera | Opera North | San Francisco Opera | Bolshoi Theatre | Bolshoi | Mariinsky Theatre — "An opera house or company, not an opera."
+- Pavarotti | Luciano Pavarotti | Maria Callas | Callas | Plácido Domingo | Domingo | José Carreras | The Three Tenors | Andrea Bocelli | Bocelli | Katherine Jenkins | Kiri Te Kanawa | Enrico Caruso | Caruso | Joan Sutherland | Jenny Lind | Renée Fleming | Bryn Terfel | Montserrat Caballé | Nellie Melba | Dame Nellie Melba | Dame Joan Sutherland | Yvonne Kenny | Emma Matthews | Lisa Gasteen | Teddy Tahu Rhodes | Dame Kiri | Opera singer | Soprano | Tenor | Baritone | Cecilia Bartoli | Anna Netrebko | Jonas Kaufmann | Danielle de Niese — "A singer, not an opera."
+- La Scala | Teatro alla Scala | The Met | Metropolitan Opera | Covent Garden | Royal Opera House | Glyndebourne | Sydney Opera House | Bayreuth | English National Opera | Palais Garnier | Paris Opera | Vienna State Opera | La Fenice | Opera Australia | The Australian Opera | Victorian Opera | Opera Queensland | State Opera South Australia | West Australian Opera | New Zealand Opera | Welsh National Opera | Scottish Opera | Opera North | San Francisco Opera | Bolshoi Theatre | Bolshoi | Mariinsky Theatre | Opera House | Sydney Opera | Royal Opera | Joan Sutherland Theatre | Mariinsky | Teatro Colón | Semperoper — "An opera house or company, not an opera."
 - Iphigénie | Iphigenia — "Gluck wrote two Iphigénie operas. Give the full title."
 - Nessun dorma — "An aria, from Turandot. Name the opera."
 - Habanera | Toreador Song | Toreador — "An aria, from Carmen. Name the opera."
@@ -1100,4 +1100,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Bell Song — "An aria, from a Delibes opera set in India. Name the opera."
 - Bohemian Rhapsody — "A Queen song with an operatic stretch, not an opera."
 - Judas Maccabaeus | Israel in Egypt | Saul | Solomon | Jephtha | Athalia | Deborah | Belshazzar | Theodora | St John Passion | Christmas Oratorio | A Child of Our Time — "An oratorio, not an opera: no sets, no costumes."
-- Opera | Operas | Operetta | Zarzuela | Grand opera | Light opera | Comic opera | Chamber opera | Opera seria | Opera buffa | Opéra comique | Singspiel | Verismo — "Which one? The deep wants a title."
+- Opera | Operas | Operetta | Zarzuela | Grand opera | Light opera | Comic opera | Chamber opera | Opera seria | Opera buffa | Opéra comique | Singspiel | Verismo | Folk opera | Ballad opera — "Which one? The deep wants a title."
+- Quadrophenia | Pink Floyd The Wall — "A rock opera on record, not an opera."
+- Peach Melba — "A dessert named for a soprano, not an opera."
+- Grand Ole Opry | Grand Old Opry — "A country music show in Nashville, not an opera."
