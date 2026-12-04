@@ -6,13 +6,13 @@ Rules: Any named demon or kind of demon from the world's faiths, folklore and gr
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (320 answers)
+## Accepted now (364 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
-- Satan — The Devil | Old Nick | Old Scratch | Prince of Darkness | The Adversary | Satanas | Mr Scratch | The Fiend | Foul Fiend | Lord of Darkness | Old Harry | Old Hornie | Auld Clootie | Clootie | Auld Nick | Father of Lies | Prince of Lies | Diablo | El Diablo | Diabolus | Diable | Diavolo | Teufel | The devil himself | The Evil One | The Tempter | The Serpent | Old Serpent | Great Red Dragon | Red Dragon | The Great Dragon | Snake | Serpent of Eden | Serpent in the Garden | Snake in the Garden | Eden serpent | Lord of Hell | King of Hell
+- Satan — The Devil | Old Nick | Old Scratch | Prince of Darkness | The Adversary | Satanas | Mr Scratch | The Fiend | Foul Fiend | Lord of Darkness | Old Harry | Old Hornie | Auld Clootie | Clootie | Auld Nick | Father of Lies | Prince of Lies | Diablo | El Diablo | Diabolus | Diable | Diavolo | Teufel | The devil himself | The Evil One | The Tempter | The Serpent | Old Serpent | Great Red Dragon | Red Dragon | The Great Dragon | Snake | Serpent of Eden | Serpent in the Garden | Snake in the Garden | Eden serpent | Lord of Hell | King of Hell | Satanael | Satanail
 - Lucifer — Morning Star | Lightbringer | Light-bearer | Son of the Morning | Dis | Lucifer Morningstar | Lucipher
 - Beelzebub — Belzebub | Beelzebul | Baalzebub | Belzebuth | Lord of the Flies
 - Lilith — Lilitu | Lilit | Liltu | Liliu | Lilt | Lili | Lilut
@@ -23,36 +23,36 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (14)
 
-- Asmodeus — Asmoday | Asmodai | Ashmedai | Asmodee
+- Asmodeus — Asmoday | Asmodai | Ashmedai | Asmodee | Sydonay
 - Belial — Beliar
 - Baal — Bael
 - Mammon — Mamon
-- Moloch — Molech | Molekh
-- Abaddon — Apollyon
+- Moloch — Molech | Molekh | Molok | Moleck
+- Abaddon — Apollyon | Abbadon | Abadon
 - Legion
 - Pazuzu
 - Azazel — Azazil | Azael | Azzael | Azrzel | Azaael | Azarel | Arael | Azrel
 - Leviathan — Leviatan
 - Krampus
-- Astaroth — Ashtaroth | Astarot
+- Astaroth — Ashtaroth | Astarot | Astarte
 - Baphomet — Bafomet | Baphamet
 - Oni
 
 ### Tier 3: known to fans (20)
 
-- Belphegor
+- Belphegor — Baal-Peor
 - Samael — Sammael | Samiel
 - Behemoth
-- Iblis — Eblis
+- Iblis — Eblis | Iblees
 - Shaitan — Shaytan | Sheitan | Shayatin
-- Jinn — Djinn | Djinni | Jinni | Genie | Jann
+- Jinn — Djinn | Djinni | Jinni | Genie | Jann | Jin
 - Ifrit — Efreet | Afreet | Afrit | Ifreet | Efrit
 - Ghoul — Ghul
 - Demogorgon
 - Rakshasa — Rakshas | Rakshasi
 - Asura
 - Ravana
-- Mara
+- Mara — Mara Papiyas
 - Ahriman — Angra Mainyu | Ahreman
 - Paimon — Paymon
 - Lamashtu
@@ -61,7 +61,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hellhound — Black Shuck | Barghest | Gytrash | Cŵn Annwn | Gwyllgi | Black dog | Moddey Dhoo | Yeth hound | Hound of hell | Hounds of hell | Devil dog
 - Familiar — Familiar spirit | Familiars
 
-### Tier 4: obscure (74)
+### Tier 4: obscure (78)
 
 - Mastema — Mastemah
 - Dagon
@@ -74,7 +74,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aeshma — Aeshma-daeva | Aesma
 - Azi Dahaka — Zahhak | Zahak | Dahak
 - Daeva — Div | Daiva
-- Mahishasura
+- Mahishasura — Mahisha
 - Holika
 - Vritra
 - Pishacha — Pisacha | Pishach
@@ -82,7 +82,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marid
 - Shedim — Shed | Sheddim
 - Alp
-- Mare — Nightmare | Zmora | Nocnitsa | Night hag | Old Hag | Sleep paralysis demon
+- Mare — Nightmare | Zmora | Nocnitsa | Night hag | Old Hag | Sleep paralysis demon | Nachtmahr | Nachtmar
 - Chort — Chert | Czort | Cert
 - Bull Demon King — Niu Mowang
 - Yaoguai — Yaomo
@@ -100,18 +100,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stolas
 - Marchosias
 - Phenex — Pheynix | Phoenix | Phoeniex
-- Halphas
+- Halphas — Malthus
 - Malphas — Malpas
 - Furfur
-- Gremory — Gamori
+- Gremory — Gamori | Gomory
 - Valac — Valak | Volac | Valu | The Nun | Valak the nun | Demon nun
 - Andras
 - Dantalion
 - Zagan
-- Naberius — Cerberus | Naberus
+- Naberius — Cerberus | Naberus | Cerbere
 - Glasya-Labolas — Caacrinolaas | Glasya
 - Bune — Bime
-- Berith — Bofry | Baal Berith
+- Berith — Bofry | Baal Berith | Bolfri
 - Forneus
 - Focalor — Forcalor
 - Sabnock — Savnok | Sabnac
@@ -137,8 +137,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yōkai — Youkai
 - Tengu
 - Bunyip — Bunyips
+- Bhoota
+- Huli jing — Fox demon | Nine-tailed fox | Kumiho | Gumiho | Kyubi | Kyuubi | Kyubi no kitsune | Jiuweihu
+- Malebranche — Evil Claws
+- Tamamo-no-Mae
 
-### Tier 5: expert (202)
+### Tier 5: expert (242)
 
 - Samigina — Gamigin
 - Valefor — Malephar | Valefar
@@ -150,11 +154,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Purson — Pursan | Curson
 - Marax — Morax | Foraii
 - Ipos — Ipes | Ayperos
-- Aim — Haborym
+- Aim — Haborym | Aym
 - Ronove — Ronwe | Roneve
 - Foras — Forcas | Furcas the Lesser
 - Gaap — Goap | Tap
-- Vepar
+- Vepar — Separ
 - Vual — Uvall
 - Crocell — Procel | Pucel
 - Furcas
@@ -188,7 +192,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ornias
 - Agrat bat Mahlat — Agrat
 - Naamah
-- Eisheth Zenunim
+- Eisheth Zenunim — Eisheth | Eishet Zenunim
 - Mazzikim
 - Ketev Meriri
 - Qarin — Qareen | Qarina
@@ -286,7 +290,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wekufe — Huecuvu | Huecufe | Wekufu
 - Chernobog — Chernabog | Czernobog | Crnobog | Black God
 - Mogwai — Mogui
-- Krasue
+- Krasue — Phi Krasue
 - Tiyanak
 - Batibat — Bangungot
 - Bakhtak
@@ -342,6 +346,46 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mamu
 - Namorrodor — Namorrodo
 - Yara-ma-yha-who
+- Kitsune — Nogitsune
+- Jorōgumo — Jorougumo
+- Dokkaebi — Tokkaebi
+- Tikbalang — Tigbalang
+- Edimmu — Ekimmu
+- Plutus
+- Frimost
+- Klepoth
+- Surgat
+- Mersilde
+- Clauneck
+- Musisin
+- Bechard
+- Frucissière
+- Guland
+- Huictiigaras
+- Mormolyke — Mormolyce | Mormolykeia
+- Akhkharu
+- Indar
+- Saurva — Sovar
+- Taromaiti — Taromati | Tarômat
+- Zairica — Zairich
+- Nanghaithya — Naonghaithya | Naunghas
+- Hidimba — Hidimbasura
+- Kirmira
+- Tripurasura — Tripura demons
+- Kiyohime
+- Yamauba — Yamanba
+- Tsuchigumo
+- Bakeneko
+- Nekomata
+- Langsuir — Langsuyar
+- Polong
+- Pelesit
+- Hantu raya
+- Buto ijo
+- Wewe gombel
+- Genderuwo
+- Sigbin
+- Phi Pop — Phi pob
 
 ### Tier 6: rare jackpots (2)
 
@@ -352,22 +396,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Demon | Demons | Daemon | Daimon | Evil spirit | Unclean spirit — "That's the question. Name one."
+- Demon | Demons | Daemon | Daimon | Evil spirit | Unclean spirit | Archdemon | Greater demon | Lesser demon — "That's the question. Name one."
 - Fallen angel | Fallen angels — "Which one? In Christian lore, nearly all of them were."
-- Michael | Gabriel | Raphael | Uriel | Metatron | Archangel | Angel | Cherub | Seraph | Azrael | Angel of Death — "An angel, and on the other side."
+- Michael | Gabriel | Raphael | Uriel | Metatron | Archangel | Angel | Cherub | Seraph | Azrael | Angel of Death | Castiel — "An angel, and on the other side."
 - Hell | Gehenna | Pandemonium | Inferno | Sheol | Tartarus | Abyss | Bottomless Pit | Underworld | Xibalba | Jahannam | Purgatory | Limbo | Helheim | Diyu — "The place, not one of its residents."
 - Hades | Thanatos | Pluto | Anubis | Hel | Osiris | Yama | Ereshkigal | Mictlantecuhtli | Ah Puch | Kisin | Cizin | Persephone — "A god of the dead, not a demon."
 - Eshu | Elegua | Esu | Exu | Eleggua — "A Yoruba orisha, a trickster and messenger. Missionaries wrongly called him the Devil."
 - Cain — "The first murderer in Genesis. A man, not a demon."
-- Antichrist | The Beast | 666 | Number of the Beast | Dajjal | Al-Masih ad-Dajjal — "A deceiver foretold in scripture, usually thought of as human rather than a demon."
-- Vampire | Werewolf | Zombie | Ghost | Witch | Banshee | Poltergeist | Dracula | Golem | Goblin | Troll | Minotaur | Hydra | Cyclops | Harpy | Chimera | Typhon | Orc | Gremlin | Giant | Mummy | Kraken | Sphinx | Siren | Mermaid | Leprechaun | Baba Yaga | Skinwalker | Nosferatu | Strigoi | Jiangshi | Vrykolakas | Hobgoblin | Kelpie | Selkie | Pixie | Elf | Gnome | Dwarf | Wraith | Spectre | Phantom | La Llorona — "A creature of folklore, but not a demon."
-- Grim Reaper | Death | The Reaper — "Death personified, not a demon."
+- Antichrist | The Beast | 666 | Number of the Beast | Dajjal | Al-Masih ad-Dajjal | Damien Thorn — "A deceiver foretold in scripture, usually thought of as human rather than a demon."
+- Vampire | Werewolf | Zombie | Ghost | Witch | Banshee | Poltergeist | Dracula | Golem | Goblin | Troll | Minotaur | Hydra | Cyclops | Harpy | Chimera | Typhon | Orc | Gremlin | Giant | Mummy | Kraken | Sphinx | Siren | Mermaid | Leprechaun | Baba Yaga | Skinwalker | Nosferatu | Strigoi | Jiangshi | Vrykolakas | Hobgoblin | Kelpie | Selkie | Pixie | Elf | Gnome | Dwarf | Wraith | Spectre | Phantom | La Llorona | Bloody Mary | Fenrir | Yūrei | Onryō — "A creature of folklore, but not a demon."
+- Grim Reaper | Death | The Reaper | Shinigami | Jeoseung saja — "Death personified, not a demon."
 - Gargoyle — "Carved stone, though it looks the part."
 - Boogeyman | Bogeyman | El Coco | El Cucuy | Cucuy | Sack Man — "A bogey to frighten children, not a demon of any faith."
 - Screwtape | Wormwood — "C. S. Lewis's invented tempter, from The Screwtape Letters."
 - Crowley | Aleister Crowley — "A demon from Good Omens, or a real occultist. Neither counts."
-- Hellboy | Ghost Rider | Pennywise | Freddy Krueger | Balrog | Vecna | Mind Flayer | Hastur | Ligur | Etrigan | Lord of Terror | Babadook | Slender Man | Annabelle | Bughuul | Zuul | Gozer | Dormammu | Trigon | Sauron | Morgoth | Voldemort | Dementor | Darth Vader | Thanos | Muzan | Muzan Kibutsuji | Nezuko | Tanjiro | Demon Slayer | Inuyasha | Sesshomaru | Kurama | Sebastian Michaelis | Charlie Morningstar | Angel Dust | Blitzo | Hazbin Hotel | Helluva Boss | Bill Cipher | Aku | Maleficent | Ursula | Jafar | Cyberdemon | Baron of Hell | Icon of Sin | Doom Slayer | Illidan | Sargeras | Archimonde | Kil'jaeden | Mannoroth | Pinhead | Cenobite | Slimer | Tiefling | Graz'zt | Mundus | Sam Winchester — "Invented for modern fiction."
-- Cthulhu | Azathoth | Nyarlathotep | Yog-Sothoth — "A monster from H. P. Lovecraft's stories, not a demon of any faith."
+- Hellboy | Ghost Rider | Pennywise | Freddy Krueger | Balrog | Vecna | Mind Flayer | Hastur | Ligur | Etrigan | Lord of Terror | Babadook | Slender Man | Annabelle | Bughuul | Zuul | Gozer | Dormammu | Trigon | Sauron | Morgoth | Voldemort | Dementor | Darth Vader | Thanos | Muzan | Muzan Kibutsuji | Nezuko | Tanjiro | Demon Slayer | Inuyasha | Sesshomaru | Kurama | Sebastian Michaelis | Charlie Morningstar | Angel Dust | Blitzo | Hazbin Hotel | Helluva Boss | Bill Cipher | Aku | Maleficent | Ursula | Jafar | Cyberdemon | Baron of Hell | Icon of Sin | Doom Slayer | Illidan | Sargeras | Archimonde | Kil'jaeden | Mannoroth | Pinhead | Cenobite | Slimer | Tiefling | Graz'zt | Mundus | Sam Winchester | Chucky | Candyman | Ghostface | Michael Myers | Jason Voorhees — "Invented for modern fiction."
+- Cthulhu | Azathoth | Nyarlathotep | Yog-Sothoth | Shub-Niggurath | Great Old Ones — "A monster from H. P. Lovecraft's stories, not a demon of any faith."
 - Kaali | Kali Ma | Goddess Kali | Mahakali | Kali Mata — "The goddess fights demons. She is not one."
 - Tiamat — "A Babylonian goddess of the primeval sea, not a demon, though Dungeons & Dragons made her one."
 - Judas | Judas Iscariot — "The apostle who betrayed Jesus. A man, not a demon."

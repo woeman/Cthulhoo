@@ -114,7 +114,8 @@
    "aliases": [
     "Berks",
     "Royal County of Berkshire",
-    "County of Berkshire"
+    "County of Berkshire",
+    "Royal Berkshire"
    ],
    "tier": 2
   },
@@ -399,10 +400,19 @@
    "aliases": [
     "IOW",
     "Wight",
-    "Vectis"
+    "Vectis",
+    "Isle of White"
    ],
    "tier": 3,
-   "lore": "The only English county that is entirely an island."
+   "lore": "The only English county that is entirely an island.",
+   "lenient": [
+    {
+     "said": [
+      "Isle of White"
+     ],
+     "line": "It's Wight, from the Roman Vectis. Nothing white about it but the Needles. Counted."
+    }
+   ]
   },
   {
    "answer": "Tyne and Wear",
@@ -830,7 +840,19 @@
   {
    "answer": "Cotswolds",
    "aliases": [
-    "Cotswold Hills"
+    "Cotswold Hills",
+    "Chilterns",
+    "Chiltern Hills",
+    "Mendips",
+    "Mendip Hills",
+    "Pennines",
+    "The Weald",
+    "Lincolnshire Wolds",
+    "Yorkshire Wolds",
+    "Malvern Hills",
+    "North Downs",
+    "Quantocks",
+    "Quantock Hills"
    ],
    "reason": "Hills spread across several counties, not a county."
   },
@@ -867,7 +889,10 @@
     "The Fens",
     "Fenland",
     "Thames Valley",
-    "The North"
+    "The North",
+    "Anglia",
+    "Yorkshire and the Humber",
+    "Yorkshire and Humber"
    ],
    "reason": "A region, not a county."
   },
@@ -888,6 +913,10 @@
   },
   {
    "answer": "Craven",
+   "aliases": [
+    "Ryedale",
+    "Hambleton"
+   ],
    "reason": "An old district of North Yorkshire, abolished in 2023, not a county."
   },
   {
@@ -924,6 +953,10 @@
   },
   {
    "answer": "Northumbria",
+   "aliases": [
+    "Northumbria kingdom",
+    "Kingdom of Northumbria"
+   ],
    "reason": "An Anglo-Saxon kingdom and today a region. The county is Northumberland."
   },
   {
@@ -976,7 +1009,8 @@
   {
    "answer": "The Shire",
    "aliases": [
-    "Hobbiton"
+    "Hobbiton",
+    "Middle-earth"
    ],
    "reason": "Tolkien's. The hobbits are not taking visitors."
   },
@@ -1150,7 +1184,10 @@
     "Warrington",
     "Bournemouth, Christchurch and Poole",
     "West Surrey",
-    "East Surrey"
+    "East Surrey",
+    "Southend",
+    "Stoke-on-Trent",
+    "BCP"
    ],
    "reason": "A unitary council area, not a county. Try the county it sits in."
   },
@@ -1238,6 +1275,86 @@
     "Sherwood"
    ],
    "reason": "A forest in Nottinghamshire, outlaws included. Not a county."
+  },
+  {
+   "answer": "Westminster",
+   "aliases": [
+    "City of Westminster"
+   ],
+   "reason": "A city and a borough of London, not a county."
+  },
+  {
+   "answer": "Orange County",
+   "aliases": [
+    "Los Angeles County",
+    "LA County",
+    "Miami-Dade County",
+    "Miami-Dade",
+    "King County",
+    "Kings County",
+    "Harris County",
+    "Westchester County"
+   ],
+   "reason": "A county, but in California. The deep wants England's."
+  },
+  {
+   "answer": "Bournemouth",
+   "reason": "A seaside town in Dorset, and in Hampshire before 1974. Not a county."
+  },
+  {
+   "answer": "Yorkshire Dales",
+   "aliases": [
+    "Dartmoor",
+    "Exmoor",
+    "North York Moors",
+    "New Forest",
+    "South Downs",
+    "Norfolk Broads",
+    "The Broads"
+   ],
+   "reason": "A national park, not a county."
+  },
+  {
+   "answer": "Norhamshire",
+   "aliases": [
+    "Islandshire",
+    "Bedlingtonshire"
+   ],
+   "reason": "A shire of North Durham, part of County Durham until 1844 and then of Northumberland. Never a county of its own."
+  },
+  {
+   "answer": "Sefton",
+   "aliases": [
+    "Knowsley",
+    "St Helens",
+    "Saint Helens",
+    "Rochdale",
+    "Oldham",
+    "Tameside",
+    "Trafford",
+    "Kirklees",
+    "Calderdale",
+    "North Tyneside",
+    "South Tyneside",
+    "Walsall",
+    "Dudley",
+    "Sandwell",
+    "Solihull",
+    "Metropolitan borough"
+   ],
+   "reason": "A metropolitan borough, not a county. Try the county it sits in."
+  },
+  {
+   "answer": "Amounderness",
+   "aliases": [
+    "Lonsdale",
+    "Lonsdale hundred",
+    "Blackburnshire",
+    "Leyland hundred",
+    "Salford hundred",
+    "West Derby hundred"
+   ],
+   "reason": "An old hundred of Lancashire, not a county."
   }
  ],
  "section": "World"

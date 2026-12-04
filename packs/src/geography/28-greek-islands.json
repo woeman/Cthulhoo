@@ -1251,6 +1251,14 @@
    "tier": 5
   },
   {
+   "answer": "Venetiko",
+   "aliases": [
+    "Venetiko island"
+   ],
+   "tier": 5,
+   "lore": "A rocky islet off the southern tip of the Peloponnese."
+  },
+  {
    "answer": "Gavdos",
    "aliases": [
     "Gavdhos",
@@ -1383,7 +1391,8 @@
     "Sithonia",
     "Pelion",
     "Mani",
-    "Attica"
+    "Attica",
+    "Methana"
    ],
    "reason": "A peninsula of the mainland, not an island."
   },
@@ -1409,7 +1418,8 @@
     "Kardamena",
     "Sidari",
     "Kassiopi",
-    "Parikia"
+    "Parikia",
+    "Perissa"
    ],
    "reason": "A town on a Greek island, not an island of its own."
   },
@@ -1428,6 +1438,9 @@
   },
   {
    "answer": "Ogygia",
+   "aliases": [
+    "Calypso's island"
+   ],
    "reason": "Calypso's island in the Odyssey. No one knows where it was."
   },
   {
@@ -1481,7 +1494,10 @@
    "aliases": [
     "Ionian Sea",
     "Libyan Sea",
-    "Cretan Sea"
+    "Cretan Sea",
+    "Ionian",
+    "Mediterranean",
+    "Mediterranean Sea"
    ],
    "reason": "A sea, not an island."
   },
@@ -1517,7 +1533,8 @@
     "Super Paradise",
     "Porto Katsiki",
     "Sarakiniko",
-    "Samaria Gorge"
+    "Samaria Gorge",
+    "Palace of Knossos"
    ],
    "reason": "A famous sight on a Greek island, not an island of its own."
   },
@@ -1541,6 +1558,28 @@
     "Paradise Island"
    ],
    "reason": "Fiction: the island of Wonder Woman and her Amazons."
+  },
+  {
+   "answer": "Greece",
+   "aliases": [
+    "Hellas",
+    "Ellada"
+   ],
+   "reason": "The whole country. Name one of its islands."
+  },
+  {
+   "answer": "Turkey",
+   "aliases": [
+    "Türkiye"
+   ],
+   "reason": "Greece's neighbour across the Aegean, and no island."
+  },
+  {
+   "answer": "Thrinacia",
+   "aliases": [
+    "Thrinakia"
+   ],
+   "reason": "The island of the Sun god's cattle in the Odyssey. Some put it at Sicily."
   }
  ],
  "decoys": [

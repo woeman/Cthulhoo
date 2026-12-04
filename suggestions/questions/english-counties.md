@@ -28,7 +28,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (27)
 
-- Berkshire — Berks | Royal County of Berkshire | County of Berkshire
+- Berkshire — Berks | Royal County of Berkshire | County of Berkshire | Royal Berkshire
 - Oxfordshire — Oxon | County of Oxfordshire
 - Cambridgeshire — Cambs | County of Cambridgeshire
 - Hertfordshire — Herts | County of Hertfordshire
@@ -64,7 +64,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Northamptonshire — Northants | County of Northamptonshire
 - Herefordshire — Herefs | County of Herefordshire
 - Rutland — Rutlandshire | County of Rutland
-- Isle of Wight — IOW | Wight | Vectis
+- Isle of Wight — IOW | Wight | Vectis | Isle of White
 - Tyne and Wear
 - Cumberland — County of Cumberland
 - Westmorland — Westmoreland | County of Westmorland
@@ -101,7 +101,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hexhamshire — Liberty of Hexhamshire | County of Hexhamshire
 - Winchcombeshire — Winchcombshire | County of Winchcombeshire
 
-## Refused on purpose (65)
+## Refused on purpose (72)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -113,21 +113,21 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Isle of Man — "A Crown dependency with its own parliament, not part of England."
 - Jersey | Guernsey | Channel Islands | Alderney | Sark — "A Crown dependency, not part of England."
 - Isles of Scilly | Scilly | Scilly Isles — "Part of Cornwall, though the islands run their own council."
-- Cotswolds | Cotswold Hills — "Hills spread across several counties, not a county."
+- Cotswolds | Cotswold Hills | Chilterns | Chiltern Hills | Mendips | Mendip Hills | Pennines | The Weald | Lincolnshire Wolds | Yorkshire Wolds | Malvern Hills | North Downs | Quantocks | Quantock Hills — "Hills spread across several counties, not a county."
 - Lake District | The Lakes | Lakeland — "A national park, in Cumbria."
 - Peak District | The Peaks — "A national park, mostly in Derbyshire."
 - Home Counties — "A nickname for the counties around London. Name one of them."
-- West Country | East Anglia | Midlands | East Midlands | North East | North West | South East | South West | Black Country | The Fens | Fenland | Thames Valley | The North — "A region, not a county."
+- West Country | East Anglia | Midlands | East Midlands | North East | North West | South East | South West | Black Country | The Fens | Fenland | Thames Valley | The North | Anglia | Yorkshire and the Humber | Yorkshire and Humber — "A region, not a county."
 - Wessex — "An Anglo-Saxon kingdom, and the setting of Thomas Hardy's novels, but never a county."
 - Mercia | Kingdom of Mercia — "An Anglo-Saxon kingdom of the Midlands, far bigger than any county."
 - Danelaw — "The part of England under Danish law in Viking times, not a county."
-- Craven — "An old district of North Yorkshire, abolished in 2023, not a county."
+- Craven | Ryedale | Hambleton — "An old district of North Yorkshire, abolished in 2023, not a county."
 - Holderness — "A flat stretch of the Yorkshire coast, not a county."
 - Cinque Ports — "A league of old Channel ports with ancient privileges, not a county."
 - Inner London | Outer London | Central London — "Part of Greater London, not a county of its own."
 - Berwick-upon-Tweed | Berwick — "A town that changed hands between England and Scotland many times. It is in Northumberland now."
 - Lichfield | Poole | Hullshire | County of the City of York — "A town or city that was once a county of itself, but isn't a county now."
-- Northumbria — "An Anglo-Saxon kingdom and today a region. The county is Northumberland."
+- Northumbria | Northumbria kingdom | Kingdom of Northumbria — "An Anglo-Saxon kingdom and today a region. The county is Northumberland."
 - Wirral — "A peninsula, split between Merseyside and Cheshire."
 - Furness — "A peninsula and district, once part of Lancashire and now in Cumbria."
 - Teesside — "An area of towns along the Tees. The county created for it in 1974 is gone now."
@@ -139,7 +139,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Borsetshire — "Home of The Archers, and entirely fictional."
 - Loamshire — "A stand-in county for novelists, found on no map."
 - South Riding — "Winifred Holtby's fictional riding of Yorkshire."
-- The Shire | Hobbiton — "Tolkien's. The hobbits are not taking visitors."
+- The Shire | Hobbiton | Middle-earth — "Tolkien's. The hobbits are not taking visitors."
 - Oxford | Cambridge | Bedford | Hertford | Buckingham | Northampton | Nottingham | Leicester | Derby | Lincoln | Warwick | Stafford | Worcester | Hereford | Gloucester | Huntingdon | Lancaster | Chester | York | Shrewsbury | Monmouth — "That's a town or city, not a county, though a county takes its name from it."
 - Manchester | Salford | Bolton | Wigan | Stockport — "A city or town. Its metropolitan county is Greater Manchester."
 - Liverpool — "A city in Merseyside."
@@ -157,7 +157,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Bath — "A city in Somerset."
 - Ely — "A cathedral city. Its isle was a county once, though; try the full name."
 - Peterborough — "A city. Its soke was a county once, though; try the full name."
-- North Somerset | South Gloucestershire | Bath and North East Somerset | BANES | West Berkshire | Central Bedfordshire | Cheshire East | Cheshire West and Chester | North Lincolnshire | North East Lincolnshire | North Northamptonshire | West Northamptonshire | Westmorland and Furness | Redcar and Cleveland | Telford and Wrekin | Blackburn with Darwen | Windsor and Maidenhead | Bracknell Forest | Brighton and Hove | Medway | Thurrock | Halton | Torbay | Milton Keynes | Swindon | Luton | Southend-on-Sea | Wokingham | Slough | Reading | Stockton-on-Tees | Hartlepool | Darlington | Middlesbrough | Warrington | Bournemouth, Christchurch and Poole | West Surrey | East Surrey — "A unitary council area, not a county. Try the county it sits in."
+- North Somerset | South Gloucestershire | Bath and North East Somerset | BANES | West Berkshire | Central Bedfordshire | Cheshire East | Cheshire West and Chester | North Lincolnshire | North East Lincolnshire | North Northamptonshire | West Northamptonshire | Westmorland and Furness | Redcar and Cleveland | Telford and Wrekin | Blackburn with Darwen | Windsor and Maidenhead | Bracknell Forest | Brighton and Hove | Medway | Thurrock | Halton | Torbay | Milton Keynes | Swindon | Luton | Southend-on-Sea | Wokingham | Slough | Reading | Stockton-on-Tees | Hartlepool | Darlington | Middlesbrough | Warrington | Bournemouth, Christchurch and Poole | West Surrey | East Surrey | Southend | Stoke-on-Trent | BCP — "A unitary council area, not a county. Try the county it sits in."
 - England — "That's the whole country. Name one of its counties."
 - Wales | Scotland | Ireland | Northern Ireland | Britain | Great Britain | UK | United Kingdom — "A country, not an English county."
 - Norfolk Island — "An Australian territory in the Pacific, named after a Duchess of Norfolk. The county is plain Norfolk."
@@ -170,3 +170,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Edinburgh | Glasgow | Cardiff | Swansea | Belfast | Aberdeen | Dundee | Inverness — "A city, and not an English one."
 - Isle of Skye | Skye | Hebrides | Outer Hebrides — "A Scottish island, not an English county."
 - Sherwood Forest | Sherwood — "A forest in Nottinghamshire, outlaws included. Not a county."
+- Westminster | City of Westminster — "A city and a borough of London, not a county."
+- Orange County | Los Angeles County | LA County | Miami-Dade County | Miami-Dade | King County | Kings County | Harris County | Westchester County — "A county, but in California. The deep wants England's."
+- Bournemouth — "A seaside town in Dorset, and in Hampshire before 1974. Not a county."
+- Yorkshire Dales | Dartmoor | Exmoor | North York Moors | New Forest | South Downs | Norfolk Broads | The Broads — "A national park, not a county."
+- Norhamshire | Islandshire | Bedlingtonshire — "A shire of North Durham, part of County Durham until 1844 and then of Northumberland. Never a county of its own."
+- Sefton | Knowsley | St Helens | Saint Helens | Rochdale | Oldham | Tameside | Trafford | Kirklees | Calderdale | North Tyneside | South Tyneside | Walsall | Dudley | Sandwell | Solihull | Metropolitan borough — "A metropolitan borough, not a county. Try the county it sits in."
+- Amounderness | Lonsdale | Lonsdale hundred | Blackburnshire | Leyland hundred | Salford hundred | West Derby hundred — "An old hundred of Lancashire, not a county."

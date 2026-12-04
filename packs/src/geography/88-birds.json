@@ -39,7 +39,13 @@
     "Aquila chrysaetos",
     "Eaglehawk",
     "Wedge-tail",
-    "Aquila audax"
+    "Aquila audax",
+    "Wedgy",
+    "Wedgey",
+    "Wedgie eagle",
+    "Wedgy eagle",
+    "Wedgetail eagle",
+    "Wedge-tailed"
    ],
    "tier": 1
   },
@@ -1398,7 +1404,8 @@
    "answer": "Brahminy Kite",
    "tier": 4,
    "aliases": [
-    "Red-backed Sea Eagle"
+    "Red-backed Sea Eagle",
+    "Brahminy"
    ]
   },
   {
@@ -1570,7 +1577,8 @@
     "Ninox",
     "Boobook owl",
     "Southern boobook owl",
-    "Mopoke owl"
+    "Mopoke owl",
+    "Mopoak"
    ]
   },
   {
@@ -1758,7 +1766,10 @@
   },
   {
    "answer": "Little Eagle",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Australian little eagle"
+   ]
   },
   {
    "answer": "Lesser Spotted Eagle",
@@ -1915,7 +1926,8 @@
    "tier": 5,
    "aliases": [
     "Black hawk",
-    "Buteogallus anthracinus"
+    "Buteogallus anthracinus",
+    "Mangrove black hawk"
    ]
   },
   {
@@ -2001,7 +2013,8 @@
    "answer": "Black Sparrowhawk",
    "tier": 5,
    "aliases": [
-    "Black Goshawk"
+    "Black Goshawk",
+    "Great sparrowhawk"
    ]
   },
   {
@@ -2455,7 +2468,11 @@
   },
   {
    "answer": "Sanford's Sea Eagle",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Solomons sea eagle",
+    "Solomon sea eagle"
+   ]
   },
   {
    "answer": "Madagascar Fish Eagle",
@@ -3197,7 +3214,8 @@
    "answer": "Papuan Hawk-Owl",
    "tier": 5,
    "aliases": [
-    "Uroglaux dimorpha"
+    "Uroglaux dimorpha",
+    "Papuan boobook"
    ]
   },
   {
@@ -3213,6 +3231,60 @@
    "aliases": [
     "Bubo jalca"
    ]
+  },
+  {
+   "answer": "Black Honey Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Long-tailed Honey Buzzard",
+   "tier": 5
+  },
+  {
+   "answer": "Chestnut-shouldered Goshawk",
+   "tier": 5,
+   "aliases": [
+    "Chestnut-shouldered hawk"
+   ]
+  },
+  {
+   "answer": "Norfolk Island Boobook",
+   "tier": 5,
+   "aliases": [
+    "Norfolk Island owl",
+    "Norfolk boobook",
+    "Norfolk Island morepork"
+   ]
+  },
+  {
+   "answer": "Lord Howe Boobook",
+   "tier": 5,
+   "aliases": [
+    "Lord Howe Island boobook",
+    "Lord Howe owl"
+   ]
+  },
+  {
+   "answer": "Cuban Pygmy Owl",
+   "tier": 5
+  },
+  {
+   "answer": "Unspotted Saw-whet Owl",
+   "tier": 5,
+   "aliases": [
+    "Unspotted saw-whet"
+   ]
+  },
+  {
+   "answer": "Golden Masked Owl",
+   "tier": 5,
+   "aliases": [
+    "New Britain masked owl"
+   ]
+  },
+  {
+   "answer": "Sulawesi Masked Owl",
+   "tier": 5
   },
   {
    "answer": "Palm-nut Vulture",

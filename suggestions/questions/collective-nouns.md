@@ -6,13 +6,13 @@ Rules: The word for the group, like pride, not the animal. Writing it out in ful
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (328 answers)
+## Accepted now (334 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (12)
 
-- Herd — Herd of cows | Herd of cattle | Herd of elephants | Herd of deer | Herd of buffalo | Herd of bison | Herd of horses | Herd of zebras | Herd of goats | Herd of antelope | Herd of wildebeest | Herd of reindeer | Herd of giraffes | Herd of hippos | Herd of yaks | Herd of pigs | Herd of swine | Herd of camels | Herd of llamas | Herd of elk | Herd of moose | Herd of sheep | Herd of seals | Herd of whales | Herd of swans | Herd of cranes | Herd of curlews | Herd of rhinos | Herd of caribou | Herd of gazelles | Herd of donkeys | Herd of ponies | Herd of animals | Herd of oxen | Herd of walruses | Herd of hippopotamuses | Herd of rhinoceroses | Herd of impala | Herd of impalas | Herd of mules | Herd of ox | Herd of kangaroos | Herd of roos | Herd of alpacas | Herd of brumbies | Herd of seahorses | Herd of dinosaurs | Herd of wrens | Bachelor herd
+- Herd — Herd of cows | Herd of cattle | Herd of elephants | Herd of deer | Herd of buffalo | Herd of bison | Herd of horses | Herd of zebras | Herd of goats | Herd of antelope | Herd of wildebeest | Herd of reindeer | Herd of giraffes | Herd of hippos | Herd of yaks | Herd of pigs | Herd of swine | Herd of camels | Herd of llamas | Herd of elk | Herd of moose | Herd of sheep | Herd of seals | Herd of whales | Herd of swans | Herd of cranes | Herd of curlews | Herd of rhinos | Herd of caribou | Herd of gazelles | Herd of donkeys | Herd of ponies | Herd of animals | Herd of oxen | Herd of walruses | Herd of hippopotamuses | Herd of rhinoceroses | Herd of impala | Herd of impalas | Herd of mules | Herd of ox | Herd of kangaroos | Herd of roos | Herd of alpacas | Herd of brumbies | Herd of seahorses | Herd of dinosaurs | Herd of wrens | Bachelor herd | Herd of rabbits | Herd of dolphins
 - Flock — Flock of sheep | Flock of birds | Flock of geese | Flock of pigeons | Flock of seagulls | Flock of gulls | Flock of ducks | Flock of chickens | Flock of starlings | Flock of parrots | Flock of goats | Flock of camels | Flock of lambs | Flock of doves | Flock of sparrows | Flock of turkeys | Flock of hens | Flock of crows | Flock of swallows | Flock of finches | Flock of emus | Flock of flamingos | Flock of ostriches | Flock of budgies | Flock of budgerigars | Flock of parakeets | Flock of pelicans | Flock of cockatoos | Flock of penguins | Flock of jackdaws | Flock of magpies | Flock of canaries | Flock of goose | Flock of kookaburras | Flock of galahs | Flock of lorikeets | Flock of ibis | Flock of ibises | Flock of cockies | Flock of rosellas | Flock of corellas | Flock of cockatiels | Flock of bin chickens | Flock of bats
 - Pack — Pack of wolves | Pack of dogs | Pack of hounds | Pack of hyenas | Pack of coyotes | Pack of jackals | Pack of rats | Pack of mules | Pack of grouse | Pack of weasels | Pack of foxes | Pack of wild dogs | Pack of dingoes | Pack of huskies | Pack of wolf
 - Swarm — Swarm of bees | Swarm of insects | Swarm of flies | Swarm of locusts | Swarm of wasps | Swarm of ants | Swarm of hornets | Swarm of mosquitoes | Swarm of gnats | Swarm of eels | Swarm of butterflies | Swarm of midges | Swarm of termites | Swarm of rats | Swarm of mice | Swarm of grasshoppers | Swarm of cockroaches | Swarm of krill | Swarm of beetles | Swarm of jellyfish | Swarm of mouse | Warm | Sworm
@@ -37,14 +37,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tower — Tower of giraffes
 - Dazzle — Dazzle of zebras
 - Business — Business of ferrets | Business of flies
-- Unkindness — Unkindness of ravens
+- Unkindness — Unkindness of ravens | Unkindness of crows
 - Conspiracy — Conspiracy of ravens | Conspiracy of lemurs
 - Mischief — Mischief of mice | Mischief of rats | Mischief of magpies | Mischief of mouse
 - Bloat — Bloat of hippos | Bloat of hippopotamuses | Bloat of hippopotami
 - Skulk — Skulk of foxes
-- Mob — Mob of kangaroos | Mob of meerkats | Mob of emus | Mob of sheep | Mob of cattle | Mob of wallabies | Mob of roos | Mob of wombats | Mob of brumbies | Mob of horses | Mob of deer | Mob of cows | Mob of camels | Mob of koalas | Mob of dingoes
+- Mob — Mob of kangaroos | Mob of meerkats | Mob of emus | Mob of sheep | Mob of cattle | Mob of wallabies | Mob of roos | Mob of wombats | Mob of brumbies | Mob of horses | Mob of deer | Mob of cows | Mob of camels | Mob of koalas | Mob of dingoes | Mob of possums | Mob of goats | Mob of brumby | Mob of magpies
 - Army — Army of ants | Army of frogs | Army of caterpillars | Army of herring | Amry
-- Nest — Nest of vipers | Nest of snakes | Nest of ants | Nest of wasps | Nest of hornets | Nest of mice | Nest of rabbits | Nest of mouse
+- Nest — Nest of vipers | Nest of snakes | Nest of ants | Nest of wasps | Nest of hornets | Nest of mice | Nest of rabbits | Nest of mouse | Nest of rattlesnakes
 - Drove — Drove of cattle | Drove of sheep | Drove of pigs | Drove of donkeys | Drove of hares | Drove of oxen | Drove of swine | Drove of ox
 - Flight — Flight of birds | Flight of pigeons | Flight of doves | Flight of swallows | Flight of butterflies | Flight of dragons | Flight of cormorants | Flight of geese
 - Clowder — Clowder of cats
@@ -55,7 +55,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pandemonium — Pandemonium of parrots
 - Flamboyance — Flamboyance of flamingos | Flamboyance of flamingoes
 - Shiver — Shiver of sharks
-- Plague — Plague of locusts | Plague of rats | Plague of mice
+- Plague — Plague of locusts | Plague of rats | Plague of mice | Plague of grasshoppers | Plague of frogs
 
 ### Tier 3: known to fans (46)
 
@@ -63,18 +63,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cete — Cete of badgers
 - Romp — Romp of otters
 - Raft — Raft of otters | Raft of ducks | Raft of coots | Raft of penguins | Raft of puffins | Raft of sea otters | Raft of hippos
-- Prickle — Prickle of porcupines | Prickle of hedgehogs
+- Prickle — Prickle of porcupines | Prickle of hedgehogs | Prickle of echidnas
 - Leap — Lepe | Leep | Leap of leopards | Lepe of leopards | Leep of leopards
 - Ambush — Ambush of tigers
 - Streak — Streak of tigers | Sreak | Steak
 - Cackle — Cackle of hyenas
 - Coalition — Coalition of cheetahs | Coalition of lions
-- Parade — Parade of elephants
+- Parade — Parade of elephants | Parade of echidnas
 - Memory — Memory of elephants
 - Kettle — Kettle of hawks | Kettle of vultures | Kettle of buzzards
 - Wake — Wake of vultures | Wake of buzzards
 - Ostentation — Ostentation of peacocks
-- Bevy — Bevy of quail | Bevy of swans | Bevy of otters | Bevy of larks | Bevy of deer
+- Bevy — Bevy of quail | Bevy of swans | Bevy of otters | Bevy of larks | Bevy of deer | Bevy of roe deer
 - Covey — Cove | Covey of partridges | Covey of grouse | Covey of quail | Cove of partridges | Cove of grouse | Cove of quail
 - Team — Team of horses | Team of oxen | Team of ducks | Team of dolphins | Team of ox
 - Rookery — Rookery of penguins | Rookery of seals | Rookery of rooks
@@ -85,7 +85,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fluffle — Fluffle of rabbits | Fluffle of bunnies
 - Warren — Warren of rabbits
 - Knot — Knot of toads | Knot of frogs | Knot of snakes
-- Rhumba — Rumba | Rhumba of rattlesnakes | Rumba of rattlesnakes
+- Rhumba — Rumba | Rhumba of rattlesnakes | Rumba of rattlesnakes | Rhumba of snakes
 - Lounge — Lounge of lizards | Longe | Louge
 - Bask — Bask of crocodiles
 - Implausibility — Implausibility of gnus | Implausibility of wildebeest
@@ -98,7 +98,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bloom — Bloom of jellyfish
 - Frenzy — Frenzy of sharks
 - Kaleidoscope — Kaleidoscope of butterflies | Kaleidoscope of giraffes
-- Cloud — Cloud of gnats | Cloud of flies | Cloud of bats | Cloud of grasshoppers | Cloud of starlings | Cloud of locusts
+- Cloud — Cloud of gnats | Cloud of flies | Cloud of bats | Cloud of grasshoppers | Cloud of starlings | Cloud of locusts | Cloud of mosquitoes | Cloud of mosquitos
 - Huddle — Huddle of penguins | Huddle of walruses | Huddle of hippos
 - Harem — Harem of seals
 - Clutch — Clutch of chicks | Clutch of eggs | Cutch | Cltch
@@ -143,9 +143,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Loveliness — Loveliness of ladybirds | Loveliness of ladybugs
 - Grist — Grist of bees
 - Cauldron — Cauldron of bats
-- Camp — Camp of bats
+- Camp — Camp of bats | Camp of flying foxes | Camp of fruit bats
 - Run — Run of salmon | Run of fish
-- Leash — Leash of greyhounds | Leash of foxes | Leash of hounds
+- Leash — Leash of greyhounds | Leash of foxes | Leash of hounds | Leash of deer
 - Cry — Cry of hounds
 - Mute — Mute of hounds
 - Kennel — Kennel of dogs
@@ -161,7 +161,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Farrow — Farrow of piglets
 - Cartload — Cartload of monkeys
 - Whoop — Whoop of gorillas
-- Congress — Congress of baboons
+- Congress — Congress of baboons | Congress of salamanders
 - Flange — Flange of baboons
 - Gang — Gang of elk | Gang of buffalo | Gang of turkeys | Gang of meerkats | Gang of weasels
 - Confusion — Confusion of wildebeest
@@ -207,13 +207,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drift — Drift of swine | Drift of pigs | Drift of bees | Drift of quail | Drift of hogs
 - Stable — Stable of horses | Stable of ponies | Stable of racehorses
 - Brace — Brace of pheasants | Brace of partridges | Brace of grouse | Brace of ducks | Brace of greyhounds | Brace of raccoons | Brace of mallards
-- Train — Train of camels | Train of jackdaws
+- Train — Train of camels | Train of jackdaws | Train of echidnas | Echidna train
 - Corps — Corps of giraffes
 - Embarrassment — Embarrassment of pandas
 
-### Tier 5: expert (131)
+### Tier 5: expert (137)
 
-- Span — Span of mules
+- Span — Span of mules | Span of oxen
 - Volery — Volery of birds
 - Chirm — Chirm of finches | Chirm of goldfinches
 - Dissimulation — Dissimulation of birds
@@ -243,7 +243,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pitying — Pitying of turtle doves | Pitying of doves
 - Hover — Hover of crows | Hover of trout | Hover of hummingbirds
 - Thunder — Thunder of hippos | Thunder of dragons
-- Court — Court of kangaroos
+- Court — Court of kangaroos | Court of wallabies
 - Rangale — Rangale of deer
 - Dout — Dout of wild cats | Dout of wild cat
 - Nuisance — Nuisance of cats
@@ -252,7 +252,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Harras — Haras | Harras of horses | Haras of horses
 - Remuda — Remuda of horses
 - Rag — Rag of colts
-- Rake — Rake of colts
+- Rake — Rake of colts | Rake of mules
 - Barren — Barren of mules
 - Bury — Bury of rabbits | Bury of conies
 - Fesnying — Fesnyng | Fesnying of ferrets | Fesnyng of ferrets
@@ -344,6 +344,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jamboree — Jamboree of jaguars
 - Hood — Hood of snails
 - Aerie — Eyrie | Aerie of eagles | Aerie of hawks | Eyrie of eagles | Eyrie of hawks
+- Grind of whales — Grind of pilot whales | Grind of blackfish
+- Flink of cows — Flink of cattle
+- Glide — Glide of flying fish
+- Cuddle of koalas
+- Maelstrom — Maelstrom of salamanders
+- Mission — Mission of monkeys
 
 ### Tier 6: rare jackpots (8)
 
@@ -356,7 +362,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sault — Sault of lions | Sawt | Sawt of lions | Sowse | Sowse of lions
 - Steam — Steam of minnows
 
-## Refused on purpose (11)
+## Refused on purpose (12)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -365,9 +371,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Vixen | Stallion | Sow | Ewe | Ram | Drake | Gander | Jill | Hob | Doe | Buck | Cob | Bull | Hen | Rooster | Cockerel | Billy | Nanny | Tom | Queen — "That's the name for one animal, not a group."
 - Roar | Bark | Moo | Neigh | Caw | Quack | Baa | Oink | Bray | Purr | Hiss | Croak | Buzz | Chirp | Squeak | Growl | Tweet — "A sound, not a group."
 - Group | Bunch | Collection | Crowd | Gathering | Lot | Mass | Heap | Collective | Collective noun | Assembly — "Too general. Each animal has a word of its own."
-- Fleet | Armada | Flotilla — "Ships come in fleets. Animals don't."
+- Fleet | Armada | Flotilla | Fleet of ships | Fleet of cars — "Ships come in fleets. Animals don't."
 - Coven — "Witches gather in covens. Animals have more sense."
 - Choir — "Angels may come in choirs, but angels aren't animals."
 - Zoo | Aviary | Aquarium | Sty | Paddock | Ark | Noah's Ark — "A place, not a group."
 - Sett | Holt | Burrow | Web | Dovecote | Anthill — "That's where they live, not what you call them together."
 - Species | Phylum | Kingdom | Subspecies — "A rank in the classification of life, not a word for a gathering."
+- Deck of cards | Bunch of flowers | Bouquet of flowers | Bunch of grapes | Library of books | Board of directors | Bevy of beauties | Pack of cards | Pack of lies | Bundle of sticks | Flight of stairs — "A collective noun, but not one for animals."
