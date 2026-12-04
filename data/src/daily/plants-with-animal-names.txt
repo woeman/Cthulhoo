@@ -1,0 +1,109 @@
+id: plants-with-animal-names
+text: Name a plant or flower with an animal in its name.
+category: nature
+flavor: In the drowned gardens, some blooms have teeth and some have tails. Best not to pick them.
+rules: Any real plant, flower, tree, fungus or seaweed whose everyday name includes an animal's name, like "kangaroo paw".
+---
+1 Kangaroo paw | Kangaroo paws | Kangaroo-paw | Kangaroo paw plant
+1 Snapdragon | Snap dragon | Snapdragons
+1 Dandelion | Dandelions | Dandylion | Dandelyon
+1 Tiger lily | Tiger lilies | Tigerlily | Tiger lilly
+1 Foxglove | Foxgloves | Fox glove
+1 Spider plant | Spider plants | Spiderplant
+1 Snake plant | Snake plants
+1 Bird of paradise | Bird-of-paradise | Birds of paradise
+1+ Catnip / Cat nip | Catmint
+1 Butterfly bush
+2 Horse chestnut | Horse chestnuts
+2 Dogwood | Dog wood
+2 Cowslip | Cowslips
+2 Larkspur | Larkspurs
+2 Elephant ears | Elephant ear | Elephant's ear
+2 Lamb's ears | Lambs ears | Lamb's ear | Lambs ear
+2 Pussy willow | Pussywillow
+2 Monkey puzzle | Monkey puzzle tree
+2 Crabapple | Crab apple | Crab apples
+2 Hen and chicks | Hens and chicks | Hens and chickens
+2 Bee balm
+2+ Bee orchid | Fly orchid | Spider orchid
+2 Cattail | Cattails | Cat's tail
+2 Horsetail | Horse tail
+2 Oxeye daisy | Ox-eye daisy | Oxeye
+2 Goatsbeard | Goat's beard
+2 Wolfsbane | Wolf's bane
+2 Toadflax | Toad flax
+2 Hound's tongue | Houndstongue
+2+ Zebra plant | Zebra grass
+2 Peacock plant
+2 Swan plant
+2 Cockscomb | Cock's comb
+2+ Pigface / Pig face | Pigweed
+2+ Mouse-ear / Mouse ear chickweed | Mousetail
+2 Elephant grass
+2 Crocodile fern
+2+ Rabbit's foot fern | Hare's foot fern | Bear's paw fern
+2 Bird's nest fern | Birds nest fern
+2+ Staghorn fern / Staghorn | Elkhorn fern / Elkhorn
+2+ Kangaroo grass | Kangaroo apple
+2 Emu bush
+2+ Goosefoot | Goosegrass / Goose grass
+2+ Henbane | Henbit
+2 Chickweed | Chick weed
+2 Duckweed | Duck weed
+2+ Fishbone fern | Fishtail palm
+2+ Dragon fruit / Dragonfruit | Dragon tree / Dragon's blood tree
+2 Monkey flower
+2 Turtlehead | Turtle head
+2 Bear's breeches | Bear's breech
+2 Cat's claw creeper | Cat's claw | Catclaw
+2+ Dog rose | Dog violet
+2 Horseradish | Horse radish
+2 Bat flower | Black bat flower
+2+ Parrot's beak | Parrot tulip
+2 Ostrich fern
+2 Lion's tail | Lion's ear
+3 Wallaby grass
+3 Rattlesnake plant | Rattlesnake master
+3+ Scorpion grass | Scorpion orchid
+3 Lobster claw | Lobster claws
+3 Shrimp plant
+3+ Cranesbill / Crane's bill | Storksbill / Stork's bill
+3 Pheasant's eye
+3 Partridge berry | Partridgeberry
+3 Turkey tail | Turkey tail mushroom
+3+ Chicken of the woods | Hen of the woods
+3 Lion's mane | Lion's mane mushroom
+3 Pigeon pea
+3 Chickpea | Chick pea
+3 Cowpea | Cow pea
+3 Horse gram
+3 Moth orchid | Moth orchids
+3+ Butterfly pea | Butterfly weed | Butterfly orchid
+3 Snake's head fritillary | Snakeshead | Snake's head
+3+ Adder's tongue | Viper's bugloss
+3 Wolfberry
+3+ Bearberry | Bear grass / Beargrass
+3 Deer fern
+3 Camel thorn | Camelthorn
+3+ Hare's tail | Harebell / Hare bell
+3+ Bunny ears cactus / Bunny ears | Bunny tails
+3 String of turtles
+3 Fishhook cactus
+3 Goldfish plant
+3+ Spider lily | Spider flower
+3 Snail vine
+3 Cobra lily | Cobra plant
+3 Ox tongue | Oxtongue
+3 Staghorn sumac | Stag's horn sumac
+3+ Mosquito plant | Mosquito fern
+3 Fleabane | Flea bane
+3 Horse mint | Horsemint
+3 Catchfly
+3 Oxlip
+3+ Crowberry | Crowfoot / Crow's foot
+3 Squirrel tail grass | Squirreltail
+3 Cat's whiskers
+6 Possumhaw :: A North American holly whose bright red winter berries are eaten by opossums, which gave the shrub its name.
+6 Wombat berry :: An Australian rainforest vine with orange berries, Eustrephus latifolius; its small sweet roots were dug and eaten as bush tucker.
+x Dog | Cat | Horse | Animal | Flower | Plant | Tree :: We want the plant, not just the animal!
+x Rosemary | Daisy | Lily | Violet | Holly :: Pretty names, but no animal in sight.

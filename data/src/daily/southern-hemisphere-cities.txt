@@ -1,0 +1,157 @@
+id: southern-hemisphere-cities
+text: Name a city in the Southern Hemisphere.
+category: geography
+flavor: Down here the water drains the other way, and so does everything else that sinks.
+rules: Any city or large town that lies south of the equator, anywhere in the world.
+---
+1 Sydney | Sidney | Sydny
+1 Melbourne | Melbs | Melborne | Melbourn
+1 Brisbane | Brissie | Brisvegas | Brisbain
+1 Perth
+1 Auckland | Aukland | Auckand
+1 Rio de Janeiro | Rio | Rio de Janiero | Rio de Janero
+1 Cape Town | Capetown | Kaapstad
+1 Buenos Aires | Buenos Ares | Beunos Aires | Buenos Aries
+1 Adelaide | Adelaid | Adelade
+2 Hobart
+2 Darwin
+2 Canberra | Canbera | Canberrra
+2 Gold Coast | The Gold Coast | Surfers Paradise
+2 Newcastle
+2 Wollongong | The Gong | Wollongog
+2 Cairns
+2 Townsville
+2 Geelong
+2 Wellington | Welington
+2 Christchurch | Christ Church | Chrischurch
+2 Queenstown
+2 Dunedin
+2 Johannesburg | Jo'burg | Joburg | Jozi | Johannesberg
+2 Durban
+2 Pretoria | Tshwane
+2 São Paulo | Sao Paulo | San Paulo
+2 Brasília | Brasilia
+2 Santiago | Santiago de Chile
+2 Lima
+2 Montevideo | Montevidio
+2 Jakarta | Djakarta | Batavia
+2 Denpasar | Bali | Kuta | Ubud
+2 Nairobi | Nairobbi
+2 Port Moresby | Moresby
+2 Suva
+3 Launceston
+3 Ballarat | Ballaarat
+3 Bendigo
+3 Toowoomba
+3 Sunshine Coast | Noosa | Maroochydore | Caloundra | Mooloolaba
+3 Mackay
+3 Rockhampton | Rocky
+3 Alice Springs | Alice | The Alice
+3 Bunbury
+3 Kalgoorlie | Kalgoorlie-Boulder | Kalgoorie
+3 Mandurah
+3 Fremantle | Freo
+3 Albury | Wodonga | Albury-Wodonga
+3 Wagga Wagga | Wagga
+3 Dubbo
+3 Orange
+3 Bathurst
+3 Tamworth
+3 Coffs Harbour | Coffs
+3 Port Macquarie
+3 Broome
+3 Geraldton
+3 Mount Gambier
+3 Hamilton
+3 Tauranga
+3 Napier
+3 Nelson
+3 Rotorua
+3 Palmerston North
+3 Invercargill
+3 Port Elizabeth | Gqeberha
+3 Bloemfontein
+3 Soweto
+3 Windhoek
+3 Gaborone
+3 Harare | Salisbury
+3 Lusaka
+3 Maputo | Lourenço Marques
+3 Luanda
+3 Kinshasa | Léopoldville | Leopoldville
+3 Brazzaville
+3 Dar es Salaam | Dar
+3 Zanzibar | Stone Town
+3 Mombasa
+3 Antananarivo | Tana
+3 Port Louis
+3 Salvador | Salvador da Bahia
+3 Recife
+3 Fortaleza
+3 Belo Horizonte
+3 Curitiba
+3 Porto Alegre
+3 Manaus
+3 Florianópolis | Florianopolis
+3 Córdoba | Cordoba
+3 Rosario
+3 Mendoza
+3 Ushuaia
+3 Valparaíso | Valparaiso
+3 Punta Arenas
+3 La Paz
+3 Sucre
+3 Santa Cruz | Santa Cruz de la Sierra
+3 Asunción | Asuncion
+3 Cusco | Cuzco
+3 Arequipa
+3 Quito
+3 Guayaquil
+3 Surabaya
+3 Bandung
+3 Yogyakarta | Jogja | Jogjakarta
+3 Nouméa | Noumea
+3 Apia
+3 Nuku'alofa | Nukualofa
+3 Port Vila
+3 Honiara
+3 Papeete
+3 Lae
+3 Dili
+4 Mar del Plata
+4 Bahía Blanca | Bahia Blanca
+4 Punta del Este
+4 Iquique
+4 Antofagasta
+4 Arica
+4 Trujillo
+4 Belém | Belem
+4 Natal
+4 Campinas
+4 Goiânia | Goiania
+4 Pietermaritzburg
+4 East London
+4 Polokwane
+4 Mbabane
+4 Maseru
+4 Lilongwe
+4 Blantyre
+4 Bulawayo
+4 Lubumbashi
+4 Kigali
+4 Bujumbura
+4 Dodoma
+4 Arusha
+4 Moroni
+4 Lobito
+4 Makassar | Ujung Pandang
+4 Semarang
+4 Malang
+5 Funafuti
+5 Avarua
+6 Puerto Williams :: A small Chilean naval town on Navarino Island, often called the southernmost town in the world, further south than Ushuaia.
+x Singapore | Kuala Lumpur | Bangkok | Manila :: North of the equator, though not by much.
+x Bogotá | Bogota | Caracas | Medellín | Medellin | Panama City :: These cities lie north of the equator.
+x Lagos | Accra | Addis Ababa | Kampala :: North of the equator. Kampala misses by only a sliver.
+x Honolulu | Hawaii :: Tropical, but in the Northern Hemisphere.
+x McMurdo | Antarctica | Tasmania | Australia | New Zealand :: A place, base or country, not a city. Which city?

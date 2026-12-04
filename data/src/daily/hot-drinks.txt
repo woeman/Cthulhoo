@@ -1,0 +1,78 @@
+id: hot-drinks
+text: Name a hot drink.
+category: food
+flavor: Steam curls off the cup like a ghost leaving. Hold it close; the water down here is very cold.
+rules: Any drink usually served hot, by its everyday name, brand-style nickname or cafe name.
+---
+1 Tea | Cup of tea | Cuppa | Cuppa tea | Black tea | English breakfast | English breakfast tea | Tee
+1 Coffee | Cup of coffee | Cofee | Coffe | Black coffee | Filter coffee | Brewed coffee
+1 Hot chocolate | Hot choc | Hot cocoa | Cocoa | Drinking chocolate | Hot chocolat | Hot chockolate
+1 Cappuccino | Cappucino | Capuccino | Cappuchino | Cappo | Capp | Cap
+1 Latte | Caffe latte | Café latte | Lattè | Lattay
+1 Flat white | Flatwhite | Flat wite
+1 Green tea | Sencha | Gunpowder tea
+1 Milo | Hot Milo | Mylo
+2 Chai | Chai latte | Masala chai | Chai tea | Spiced tea | Dirty chai | Chai tea latte
+2 Mocha | Mochaccino | Caffe mocha | Mocca
+2 Espresso | Short black | Expresso | Espreso | Doppio | Double espresso | Ristretto
+2 Long black | Americano | Long blac
+2 Macchiato | Long macchiato | Short macchiato | Machiato | Macchiatto
+2 Piccolo | Piccolo latte | Piccalo
+2 Chamomile tea | Chamomile | Camomile | Camomile tea | Chamomille
+2 Peppermint tea | Mint tea | Peppermint | Moroccan mint tea
+2 Herbal tea | Fruit tea | Herbal infusion | Tisane
+2 Earl Grey | Earl Grey tea | Earl Gray | London Fog
+2 Turmeric latte | Golden milk | Turmeric milk
+2 Matcha | Matcha latte | Macha
+2 Soup | Broth | Bone broth | Cup-a-Soup | Cup of soup | Consomme | Stock
+2 Hot water | Hot water with lemon | Lemon water | Hot lemon | Honey and lemon | Lemon and honey | Hot lemon and honey
+2 Warm milk | Hot milk | Steamed milk | Milk
+2 Babyccino | Babycino | Babychino | Fluffy | Froth
+2 Bonox | Bovril | Beef tea | Oxo
+2 Ovaltine | Horlicks | Malted milk | Akta-Vite
+2 Rooibos | Red tea | Redbush | Rooibos tea | Roibos
+2 Ginger tea | Lemon and ginger | Lemon and ginger tea | Ginger
+2 Spiced apple cider | Hot cider | Mulled cider | Hot apple cider | Apple cider
+2 Hot toddy | Toddy | Hot Toddy
+2 Irish coffee
+2 Mulled wine | Gluhwein | Glühwein | Gluwein | Mulled wine punch
+2 Oolong | Oolong tea
+2 Jasmine tea | Jasmine
+2 White chocolate | White hot chocolate | Hot white chocolate
+2 Vienna coffee | Vienna | Einspänner
+2 Cortado | Gibraltar | Magic | Magic coffee
+3 Turkish coffee | Greek coffee | Arabic coffee | Qahwa | Cezve coffee
+3 Vietnamese coffee | Ca phe sua da | Egg coffee | Ca phe trung
+3 Yerba mate | Mate | Maté | Chimarrão
+3 Sake | Hot sake | Warm sake
+3 Atole | Champurrado
+3 Wassail
+3 Eggnog | Egg nog | Hot eggnog
+3 Hot Ribena | Hot blackcurrant | Hot Vimto | Hot Bovril
+3 Yuzu tea | Yuja-cha | Citron tea
+3 Barley tea | Mugicha | Boricha | Hojicha | Genmaicha | Kukicha
+3 Pu-erh | Puer | Pu'er | Pu erh tea
+3 Lapsang souchong | Lapsang | Darjeeling | Assam | Ceylon | Ceylon tea | Russian Caravan
+3 Teh tarik | Pulled tea | Kopi | Kopi-o | Kopi tarik
+3 Butter tea | Po cha | Yak butter tea
+3 Salep | Sahlab | Sahlep
+3 Bulletproof coffee | Butter coffee | Keto coffee
+3 Dandelion coffee | Dandelion tea | Chicory coffee | Chicory | Caro | Inka
+3 Cafe au lait | Café au lait | Café con leche | Cafe con leche
+3 Cafe bombon | Bombon | Cafe de olla
+3 Hot buttered rum | Grog | Glogg | Glögg | Bisschopswijn
+3 Lemsip | Cold and flu drink | Hot honey drink | Honey water
+3 Hot chocolate with marshmallows | Marshmallow hot chocolate | Mocha latte
+3 Rose tea | Hibiscus tea | Lemongrass tea | Lavender tea | Nettle tea | Fennel tea | Licorice tea
+3 Bubble tea | Hot bubble tea | Hot milk tea | Milk tea | Hong Kong milk tea
+3 Pumpkin spice latte | PSL | Gingerbread latte | Caramel latte | Vanilla latte | Hazelnut latte
+3 Beetroot latte | Red velvet latte | Chocolate chai | Charcoal latte | Blue latte | Mushroom coffee
+3 Kahwah | Kashmiri tea | Noon chai | Pink tea
+3 Sikhye | Sujeonggwa | Ginseng tea | Insam cha
+3 Postum | Ersatz coffee | Acorn coffee
+3 Cha yen | Thai tea | Thai milk tea
+3 Agua de panela | Aguapanela
+6 Bajigur :: A sweet hot drink from West Java made with coconut milk, palm sugar and ginger, sold by street sellers on cool mountain evenings.
+6 Sbiten | Sbitien :: A spiced honey drink sold hot from samovars in Russian winters for centuries, long before tea became the usual drink there.
+x Iced tea | Iced chocolate | Frappe | Frappuccino | Milkshake | Smoothie | Slushie | Coke | Lemonade | Juice :: That is served cold. Try something steaming!
+x Water :: Plain water isn't usually a hot drink. Hot water, though...

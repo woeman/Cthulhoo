@@ -1,0 +1,81 @@
+id: water-plants
+text: Name a plant that grows in or on water.
+category: nature
+flavor: Long green fronds sway in the current, combing the dark. Some of them are plants.
+rules: Any plant, seaweed or alga that grows in water, floats on it, or grows rooted in ponds, swamps, rivers or the sea.
+---
+1 Water lily | Waterlily | Water lilies | Lily pad | Lily pads | Lilypad | Water lilly | Pond lily
+1 Lotus | Lotus flower | Sacred lotus | Lotuses
+1 Seaweed | Seaweeds | Sea weed | Seeweed
+1 Kelp | Giant kelp | Bull kelp | Kelp forest
+1 Algae | Alga | Pond scum | Green algae | Algea | Chlorella | Volvox
+1 Reeds | Reed | Common reed
+1 Duckweed | Duck weed | Duckweeds
+1 Bulrush | Bulrushes | Cattail | Cattails | Cumbungi | Typha | Bull rush
+1 Mangrove | Mangroves | Mangrove tree
+2 Rice | Rice plant | Paddy rice | Rice paddy
+2 Water hyacinth | Water hyacinths | Water hyacynth
+2 Papyrus | Papyrus sedge
+2 Seagrass | Sea grass | Eelgrass | Eel grass | Strapweed | Turtle grass
+2 Watercress | Water cress
+2 Water lettuce | Water cabbage
+2 Hornwort | Coontail
+2+ Pondweed / Pond weed | Elodea / Canadian pondweed / Waterweed
+2+ Sedge / Sedges | Rush / Rushes / Soft rush / Juncus | Spike rush / Spikerush
+2 Moss | Java moss | Water moss
+2+ Water fern / Fern | Azolla / Mosquito fern
+2 Bald cypress | Swamp cypress | Cypress
+2 Willow | Willows | Weeping willow
+2 Water chestnut | Water chestnuts | Chinese water chestnut
+2 Taro | Kalo | Dasheen
+2 Water iris | Iris | Yellow flag | Flag iris | Louisiana iris
+2 Sea lettuce | Ulva
+2 Nori | Laver | Purple laver
+2+ Kombu | Wakame | Dulse
+2 Spirulina
+2 Water mint
+2 Arrowhead | Duck potato | Sagittaria
+2 Pickerel weed | Pickerelweed | Pickerel rush
+2 Marsh marigold | Kingcup
+2 Water spinach | Kangkong | Ong choy
+2 Amazon water lily | Giant water lily | Victoria amazonica | Victoria water lily | Giant lily pad
+2 Sargassum | Gulfweed | Sargasso weed
+2+ Phytoplankton / Plankton | Diatoms / Diatom
+3+ Anubias | Java fern | Amazon sword | Cryptocoryne | Vallisneria / Ribbonweed / Tape grass | Hygrophila | Cabomba | Rotala | Bacopa | Marimo / Moss ball | Water wisteria
+3+ Water poppy | Water snowflake / Nymphoides / Marshwort
+3+ Frogbit | Water soldier
+3+ Water milfoil / Milfoil | Parrot's feather
+3 Water plantain | Alisma
+3 Water crowfoot | Water buttercup
+3+ Mare's tail | Horsetail / Equisetum
+3 Bogbean | Bog bean | Buckbean
+3 Sphagnum | Sphagnum moss | Peat moss
+3 Cranberry | Cranberries | Cranberry bog
+3 Wild rice | Zizania
+3 Water caltrop | Bat nut | Devil pod | Singhara
+3 Makhana | Fox nut | Gorgon plant | Euryale
+3 Sweet flag | Calamus | Acorus
+3 Bur-reed | Bur reed
+3 Flowering rush
+3 Water hawthorn | Cape pondweed | Aponogeton
+3 Salvinia | Giant salvinia | Kariba weed
+3+ Alligator weed | Water primrose / Ludwigia
+3 Nardoo
+3+ Nipa palm / Nypa
+3 Swamp paperbark | Paperbark | Melaleuca
+3 River red gum | Red gum
+3 Tupelo | Water tupelo
+3 Swamp hibiscus | Swamp rose mallow
+3+ Bladderwrack / Wrack / Rockweed | Neptune's necklace / Bubbleweed
+3+ Red algae / Coralline algae | Brown algae | Blue-green algae / Cyanobacteria
+3 Sea grapes | Caulerpa | Umibudo
+3+ Irish moss / Carrageen | Agar / Agar agar / Gracilaria
+3+ Golden kelp / Ecklonia | String kelp | Crayweed
+3 Water clover | Marsilea
+3 Stonewort | Chara | Muskgrass
+3+ Brazilian waterweed / Egeria | Hydrilla
+3 Quillwort | Isoetes
+6 Wolffia :: The world's smallest flowering plant: a floating green dot smaller than a grain of rice, found on still ponds, which can double in number in days.
+6 Neptune grass :: A Mediterranean seagrass; one clone off Ibiza is thought to be tens of thousands of years old, among the oldest living things on Earth.
+x Water | Pond | River | Lake | Sea | Ocean | Swamp :: That is where it grows, not the plant.
+x Coral | Sponge | Sea anemone | Jellyfish :: Looks like a plant, but it is really an animal!

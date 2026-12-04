@@ -1,0 +1,217 @@
+id: famous-jameses
+text: Name a famous person, real or fictional, called James, Jim or Jamie.
+category: culture
+flavor: The name is shaken, not stirred, and it sinks all the same. The deep keeps a James on every wreck.
+rules: Any well-known real or fictional person whose first name is James, Jim, Jimmy, Jamie or Jimi, with a surname or title.
+---
+1 James Bond | 007 | Bond | Jame Bond
+1 Captain James Cook | James Cook | Captain Cook | Cook
+1 James Corden | James Cordon
+1 Jim Carrey | Jim Carey
+1 Jamie Oliver | Jamie Olliver
+1 James Dean
+1 James Cameron
+1 Jimmy Fallon | Jimmy Falon
+1 James Potter | Lily and James Potter
+1 Jimmy Neutron
+1 Jimmy Barnes | Barnesy
+2 James Blunt
+2 James Taylor
+2 James Arthur
+2 James Bay
+2 James Hetfield
+2 Jimi Hendrix | Jimmy Hendrix
+2 Jimmy Page
+2 Jim Morrison
+2 James Morrison
+2 Jamie Cullum
+2 Jamie Foxx | Jamie Fox
+2 James Earl Jones
+2 James Stewart | Jimmy Stewart
+2 James Gandolfini
+2 James McAvoy
+2 James Spader
+2 James Caan
+2 James Marsden
+2 James Van Der Beek
+2 James Nesbitt
+2 James Martin
+2 James May
+2 James Acaster
+2 Jim Henson
+2 Jim Parsons
+2 Jim Broadbent
+2 Jim Caviezel
+2 Jimmy Kimmel
+2 Jimmy Carr
+2 Jimmy Carter
+2 James Madison
+2 James Monroe
+2 James Watt
+2 James Clerk Maxwell
+2 James Joyce
+2 James Patterson
+2 James Herriot
+2 James Hird
+2 James Tedesco | Teddy
+2 James Magnussen
+2 James Packer
+2 James Hunt
+2 James Anderson | Jimmy Anderson
+2 James Pattinson
+2 James Faulkner
+2 James Milner
+2 James Rodríguez | James Rodriguez
+2 James Harden
+2 James Naismith
+2 James Dyson
+2 Jim Hacker
+2 Jim Halpert
+2 Jim Hawkins
+2 Jim Kirk | James T. Kirk | James T Kirk | Captain Kirk
+2 James Moriarty | Professor Moriarty
+2 James Sullivan | Sulley | James P. Sullivan
+2 James Henry Trotter | James and the Giant Peach
+2 Jimmy Olsen
+2 Jim Hopper
+2 Jamie Durie
+2 Jamie Dornan
+2 Jamie Bell
+2 Jamie Lee Curtis
+2 Jamie Redknapp
+2 Jamie Vardy
+2 Jamie Carragher
+2 Jamie Murray
+2 Jamie Whincup
+2 Jamie Fraser
+2 Jim Stynes
+2 Jimmy Connors
+2 Jimmy White
+2 Jimmy Choo
+2 Jimmy Wales
+2 Jimmy Greaves
+2 Jimmy Buffett
+2 Jim Jefferies
+2 Jim Gaffigan
+2 Jim Davis
+2 Jim Lovell
+2 Jim Thorpe
+2 Jimmy Hoffa
+3 James Mason
+3 James Cagney
+3 James Garner
+3 James Coburn
+3 James Brolin
+3 James Remar
+3 James Cromwell
+3 James Purefoy
+3 James Norton
+3 James Bolam
+3 James Callis
+3 James Frain
+3 James Roday | James Roday Rodriguez
+3 James Denton
+3 James Gunn
+3 James Wan
+3 James Ivory
+3 James Whale
+3 James Mangold
+3 James Ellroy
+3 James Baldwin
+3 James Thurber
+3 James Michener
+3 James Fenimore Cooper
+3 James Hilton
+3 James Clavell
+3 James Dashner
+3 James Frey
+3 James Boswell
+3 James Barrie | J. M. Barrie | JM Barrie
+3 James Hargreaves
+3 James Prescott Joule | Joule
+3 James Chadwick
+3 James Lovelock
+3 James Simpson
+3 James Hutton
+3 James Lind
+3 James Wolfe
+3 James Stirling
+3 James Polk | James K. Polk
+3 James Buchanan
+3 James Garfield
+3 James Callaghan
+3 James Cleverly
+3 James Comey
+3 James Mattis
+3 James Neesham | Jimmy Neesham
+3 James Vince
+3 James Sutherland
+3 James Sicily
+3 James Graham
+3 James Roberts
+3 James Maloney
+3 James O'Connor | James OConnor
+3 James Slipper
+3 James Horwill
+3 James Haskell
+3 James Hook | Captain James Hook | Captain Hook
+3 James Toseland
+3 James Courtney
+3 James Hinchcliffe
+3 James Cracknell
+3 James DeGale
+3 James Tomkins
+3 James Chester
+3 James Maddison
+3 James Ward-Prowse
+3 James Tavernier
+3 James Forrest
+3 James McClean
+3 James Troisi
+3 Jim Courier
+3 Jim Furyk
+3 Jim Brown
+3 Jim Kelly
+3 Jim Harbaugh
+3 Jim Leighton
+3 Jim Baxter
+3 Jim Rosenthal
+3 Jim Waley
+3 Jim Moir
+3 Jim Bowen
+3 Jim Davidson
+3 Jim Belushi
+3 Jim Varney
+3 Jim Nabors
+3 Jim Backus
+3 Jim Cummings
+3 Jim Croce
+3 Jim Reeves
+3 Jim Kerr
+3 Jimmy Cliff
+3 Jimmy Somerville
+3 Jimmy Nail
+3 Jimmy Tarbuck
+3 Jimmy Hill
+3 Jimmy Bullard
+3 Jimmy Floyd Hasselbaink
+3 Jimmy Butler
+3 Jimmy Garoppolo
+3 Jimmy Little
+3 Jimmy Sharman
+3 Jimmy Giggle
+3 Jimmy McGill
+3 Jamie Hyneman
+3 Jamie T
+3 Jamie Theakston
+3 Jamie Laing
+3 Jamie Chadwick
+3 Jamie Soward
+3 Jamie Lyon
+3 Jamie Elliott
+3 Jamie Lynn Spears
+3 Jamie Campbell Bower
+6 James Squire :: A convict who arrived on the First Fleet in 1788 and became Australia's first known commercial brewer, growing hops at Kissing Point in Sydney.
+3+~ Seamus Heaney / Seamus | Jacques Cousteau / Cousteau | Hamish Macbeth :: Seamus, Jacques and Hamish are all James in another tongue. The deep counts them.
+x James :: Just the first name. Which James, exactly.
+x LeBron James | Etta James | Rick James | Jesse James | Henry James | Clive James | P. D. James | Sid James :: James is the surname there, not the first name.

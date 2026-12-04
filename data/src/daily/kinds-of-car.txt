@@ -1,0 +1,70 @@
+id: kinds-of-car
+text: Name a kind or body style of car.
+category: misc
+flavor: The drowned car yard never closes. Every model comes in one colour down here: black.
+rules: Any type, body shape or class of car, like a sedan or a ute. Brands and model names do not count.
+---
+1 Sedan | Saloon | Sedan car | Sedans | Seden | Sedaan
+1 Hatchback | Hatch | Hatchbacks | Hatch back | Hot hatch
+1 SUV | Sport utility vehicle | Four-wheel drive | 4WD | 4x4 | Four wheel drive | 4 wheel drive | Four by four | Off-roader | Crossover | Soft-roader
+1 Station wagon | Wagon | Estate | Estate car | Stationwagon | Station-wagon
+1 Ute | Pickup | Pick-up | Utility | Pickup truck | Dual cab | Single cab | Yute
+1 Convertible | Cabriolet | Cabrio | Soft top | Ragtop | Drop-top | Roadster | Convertable
+1 Sports car | Sportscar | Sports-car | Supercar | Hypercar | Super car
+1 Electric car | EV | Electric vehicle | Battery electric | Electic car | Electric
+1 Taxi | Cab | Taxicab | Taxi cab | Taxy
+1 Limousine | Limo | Stretch limo | Stretch limousine | Limosine | Limozine
+2 Coupe | Coupé | Two-door | Two door | Coup
+2 Hybrid | Hybrid car | Plug-in hybrid | PHEV | Hybrid electric
+2 People mover | Minivan | MPV | Multi-purpose vehicle | People carrier | Seven-seater | 7 seater
+2 Van | Panel van | Campervan | Camper van | Kombi | Microbus | Minibus
+2 Police car | Cop car | Patrol car | Squad car | Highway patrol car | Paddy wagon | Divvy van
+2 Race car | Racing car | Racecar | Formula One car | F1 car | Formula 1 car | Indy car | IndyCar | V8 Supercar | Stock car | Rally car | Dragster | Drag car | Go-kart | Kart
+2 Muscle car | Muscle cars | Pony car
+2 Hot rod | Hotrod | Street rod | Rat rod
+2 Vintage car | Classic car | Antique car | Veteran car | Old car | Oldtimer | Vintage
+2 Luxury car | Luxury sedan | Executive car | Prestige car
+2 Small car | Mini | City car | Compact | Compact car | Light car | Micro car | Microcar | Bubble car | Kei car
+2 Family car | Family sedan | Mid-size | Midsize car | Medium car | Large car | Full-size
+2 Self-driving car | Driverless car | Autonomous car | Robotaxi | Robo-taxi
+2 Diesel | Diesel car | Petrol car | Gas car
+2 Dune buggy | Beach buggy | Buggy | Sand buggy | Moke | Mini Moke
+2 Golf cart | Golf buggy | Buggie
+2 Ambulance | Ambo
+2 Hearse
+2 Emergency vehicle | Rescue car
+2 Rental car | Hire car | Rent-a-car | Company car | Fleet car | Pool car
+2 Second-hand car | Used car | Bomb | Banger | Jalopy | Lemon | Rust bucket | Old bomb
+2 Learner car | L-plate car | Driving school car | Dual control car
+2 Shooting brake | Fastback | Liftback | Notchback
+2 Targa | Targa top | T-top | Hardtop | Hard top
+2 Two-seater | Two seater
+2 Sleeper | Sleeper car | Q-car
+2 Lowrider | Low rider | Lowriders
+3 Grand tourer | GT | Gran turismo | Grand touring car
+3 Off-road vehicle | All-terrain vehicle | Overlander | Expedition vehicle | Bush basher
+3 Shuttle car | Courtesy car | Loan car | Courtesy bus
+3 Tuk-tuk | Tuk tuk | Auto rickshaw | Autorickshaw | Three-wheeler | Trike
+3 Amphibious car | Amphicar | Duck | Car boat
+3 Flying car | Hover car
+3 Solar car | Solar-powered car | Hydrogen car | Fuel cell car | Hydrogen fuel cell car
+3 Armoured car | Armored car | Bulletproof car | State car | Presidential car
+3 Kit car | Replica | Homebuilt car
+3 Show car | Concept car | Prototype
+3 Drift car | Touring car | GT car | Sprint car | Midget car
+3 Soapbox car | Billycart | Billy cart | Soap box car | Pedal car | Gravity racer
+3 Bumper car | Dodgem | Dodgems | Bumper cars
+3 Coupe utility | Coupé utility | Ute coupe
+3 Crew cab | Extra cab | Space cab | King cab | Cab chassis | Tray back | Tray-back
+3 Woodie | Woody | Wood-panelled wagon
+3 Three-door | Five-door | Four-door | 3-door | 5-door | 4-door
+3 Landau | Brougham | Town car | Phaeton | Tourer
+3 Speedster | Spyder | Spider | Barchetta
+3 Microvan | Kei truck | Kei van
+3 Quadricycle | Neighbourhood electric vehicle | NEV
+3 Police interceptor | Pursuit car | Unmarked car | Unmarked police car
+3 Cabover van | Motorhome | RV | Recreational vehicle | Camper
+3 Funny car | Top fuel dragster | Rail dragster
+6 Horseless carriage :: An early name for the motor car, used around 1900 when people still compared cars to horse-drawn carriages.
+x Toyota | Holden | Ford | Ferrari | BMW | Tesla | Mazda | Hyundai | Kia | Mercedes | Porsche | Volkswagen :: That's a brand. What kind of car is it?
+x Corolla | Commodore | Falcon | Camry | Model 3 | Mustang | Hilux :: That's one model, not a kind of car.

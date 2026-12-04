@@ -1,0 +1,63 @@
+id: animals-with-long-noses
+text: Name an animal with a long nose or snout.
+category: nature
+flavor: Something down here sniffs along the seabed in the dark, nose first, following your trail.
+rules: Any animal known for a long nose, snout, trunk or beak-like snout, by its common name.
+---
+1 Elephant | Elephants | Elefant | Elephent | African elephant | Asian elephant
+1 Anteater | Ant eater | Giant anteater | Anteaters | Ant-eater
+1 Echidna | Echidnas | Ekidna | Echidner | Spiny anteater
+1 Aardvark | Ardvark | Aardvarc | Ant bear
+1 Crocodile | Crocodiles | Croc | Crocs | Crocodyle
+1 Alligator | Alligators | Gator | Aligator
+1+ Pig / Pigs / Hog / Piglet | Wild boar / Boar
+1 Tapir | Tapirs | Tapier | Malayan tapir
+1 Swordfish | Sword fish
+1+ Dog / Dogs | Greyhound | Dachshund / Sausage dog | Borzoi | Collie
+2 Bandicoot | Bandicoots | Long-nosed bandicoot | Bandycoot
+2 Platypus | Platypuses | Platipus | Duck-billed platypus
+2+ Shrew / Shrews | Elephant shrew / Sengi / Rufous sengi
+2 Proboscis monkey | Proboscis | Long-nosed monkey | Proboscus monkey
+2 Elephant seal | Elephant seals | Southern elephant seal | Sea elephant
+2+ Mole / Moles | Star-nosed mole / Starnose mole
+2 Sawfish | Saw fish
+2 Gharial | Gavial | Gharials | Garial
+2+ Dolphin / Dolphins / Bottlenose dolphin / Bottle-nosed dolphin | River dolphin / Boto
+2 Narwhal | Narwal | Narwhale
+2 Horse | Horses | Pony
+2 Fox | Foxes | Red fox
+2+ Wolf / Wolves | Coyote | Jackal
+2 Kiwi | Kiwis | Kiwi bird
+2 Weevil | Weevils | Snout beetle | Elephant weevil
+2 Saiga | Saiga antelope
+2 Moose
+2+ Goblin shark | Sawshark / Saw shark
+2 Coati | Coatimundi | Coatis
+2 Numbat | Numbats | Banded anteater
+2 Bilby | Bilbies | Greater bilby | Bilbie
+3+ Snipe | Curlew | Woodcock
+2+ Seahorse / Sea horse / Seahorses | Seadragon / Sea dragon / Leafy seadragon
+2 Pangolin | Pangolins | Scaly anteater
+2 Armadillo | Armadillos
+2 Hedgehog | Hedgehogs
+3 Solenodon | Solenodons
+3 Desman | Pyrenean desman | Russian desman
+3 Antechinus | Long-nosed antechinus
+3 Long-nosed fur seal | New Zealand fur seal
+3 Elephantnose fish | Elephant nose fish | Elephant-nose fish | Peters' elephantnose
+3+ Longnose gar / Gar | Garfish | Needlefish
+3 Paddlefish | Spoonbill fish
+3 Sturgeon | Sturgeons
+3+ Pipefish | Trumpetfish | Cornetfish / Flutemouth
+3+ Marlin | Sailfish | Spearfish
+3 Bottlenose whale | Beaked whale | Northern bottlenose whale
+3+ Hognose snake / Hog-nosed snake | Vine snake / Long-nosed tree snake
+3 Pig-nosed turtle | Fly River turtle
+3+ Long-nosed bat | Tube-nosed bat
+3+ Babirusa | Warthog | Bush pig | Peccary / Javelina
+3 Long-nosed chimaera | Ratfish | Ghost shark
+3 Long-beaked echidna | Western long-beaked echidna | Attenborough's echidna
+3 Tenrec | Tenrecs | Streaked tenrec
+6 Long-nosed potoroo | Potoroo | Potoroos :: A small hopping marsupial of south-east Australia that digs for truffle-like fungi with its long snout, spreading their spores as it goes.
+6 Leaf-nosed bat | Leafnosed bat :: Many bats in this family have a fleshy nose shaped like a leaf, which helps them aim the calls they use to find their way in the dark.
+x Nose | Snout | Trunk | Beak | Animal :: That is the body part, not the animal.

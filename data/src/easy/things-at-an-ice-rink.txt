@@ -1,0 +1,78 @@
+id: things-at-an-ice-rink
+text: Name something you might see at an ice rink.
+category: sport
+flavor: The deep freezes over at the top, just once a century. Something below glides in slow circles.
+rules: Anything you would find at an ice-skating rink: gear, people, sports, parts of the rink and things to eat or do.
+---
+1 Ice | Ice rink | Rink | Ice surface | Frozen ice
+1 Ice skates | Skates | Skate | Ice skate | Iceskates | Hire skates
+1 Skaters | Skater | Ice skaters | People skating
+1 Helmet | Helmets
+1 Gloves | Mittens | Glove
+1 Ice hockey | Hockey | Hockey game | Hockey match
+1 Figure skating | Figure skaters | Figure skater | Spins | Jumps | Axel | Triple axel | Twirls
+1 Zamboni | Ice resurfacer | Ice machine | Ice cleaning machine | Resurfacer
+1 Hot chocolate | Hot chocolates | Hot choc | Hot drink | Coffee
+1 Barriers | Barrier | Boards | Railing | Rails | Rail | Wall | Fence | Edge
+2 Hockey stick | Hockey sticks | Stick | Sticks
+2 Puck | Pucks | Hockey puck
+2 Goals | Goal | Net | Hockey net | Hockey goal | Goalie | Goalkeeper
+2 Jersey | Jerseys | Uniform | Pads | Padding | Shoulder pads | Knee pads | Mouthguard | Face mask
+2 Penalty box | Sin bin | Bench | Benches | Players' bench
+2 Scoreboard | Score board | Clock | Timer
+2 Referee | Ref | Linesman | Whistle
+2 Coach | Coaches | Instructor | Skating lessons | Lessons | Learn to skate
+2 Skating aids | Penguin | Skating penguin | Skate aid | Seal skate aid | Walker | Frame | Skate helper
+2 Kids | Children | Families | Parents | Teenagers | Friends | Crowd
+2 Falling over | Falls | Slipping | Bruises | Wet bum | Wet pants | Sore bum
+2 Music | Speakers | Loud music | DJ | Disco | Disco lights | Ice disco | Lights | Spotlights
+2 Cold | Freezing | Chilly | Frost | Fog | Mist | Cold air
+2 Jacket | Jackets | Coat | Coats | Jumper | Hoodie | Beanie | Scarf | Beanies | Thermals | Leggings
+2 Socks | Thick socks | Long socks
+2 Lockers | Locker | Change rooms | Changing rooms | Benches for lacing | Shoe racks | Shoe storage
+2 Skate hire | Hire desk | Front desk | Counter | Ticket booth | Tickets | Entry | Admission
+2 Skate sharpening | Sharpener | Blade guards | Skate guards | Blades | Blade
+2 Laces | Shoe laces | Skate laces
+2 Canteen | Kiosk | Snack bar | Cafe | Café | Food court | Food
+2 Chips | Hot chips | Hot dog | Hot dogs | Nachos | Popcorn | Lollies | Slushie | Slushies | Doughnuts | Donuts | Pizza
+2 Toilets | Toilet | Bathroom
+2 Seats | Seating | Stands | Grandstand | Bleachers | Spectators | Audience
+2 Ice dancing | Ice dance | Pairs skating | Pairs | Lifts
+2 Speed skating | Speed skaters | Short track | Short-track
+2 Curling | Curling stones | Stones | Brooms | Sweeping | Sweepers | House
+2 Ice show | Disney on Ice | Ice performance | Ice ballet
+2 Costumes | Sparkly costumes | Leotard | Skating dress | Sequins
+2 Medals | Trophy | Trophies | Competition | Competitions | Judges | Scores | Scorecards
+2 Lines | Red line | Blue line | Blue lines | Centre circle | Face-off circle | Faceoff spot | Markings
+2 Birthday party | Birthday parties | Party | School excursion | Excursion | School trip
+2 Hand holding | Holding hands | Couples | Dates | Date night
+2 Snow | Snow pile | Shavings | Ice shavings | Slush | Puddles | Water
+2 Cameras | Photos | Phone | Selfies
+2 Rubber mats | Mats | Rubber floor | Rubber flooring
+2 Ice cream | Ice creams | Ice block | Icy pole
+2 Glass | Plexiglass | Perspex | Glass panels | Safety glass
+2 Exit | Door | Gate | Gates | Entrance
+2 Christmas tree | Christmas lights | Fairy lights | Decorations
+2 Signs | Rules | Rink rules | Signs on the wall
+2 Staff | Rink guards | Marshals | Attendants | Rink attendant | Supervisors
+2 First aid | First aid kit | Ice pack | Bandaid | Band-aid | Plasters
+3 Toe pick | Toe picks
+3 Chiller | Refrigeration plant | Freezer | Pipes | Cooling pipes
+3 Dasher boards | Dashers
+3 Crease | Goal crease
+3 Hockey bag | Gear bag | Skate bag
+3 Tape | Stick tape | Hockey tape
+3 Sledge | Sled | Sledge hockey | Para ice hockey | Ice sled
+3 Broomball
+3 Ringette
+3 Bumper cars on ice | Ice bumper cars | Ice karts | Ice go karts
+3 Ice slide | Toboggan | Ice tubing
+3 Ice sculpture | Ice sculptures
+3 Snowman | Fake snow | Snow machine | Bubble machine
+3 Organ | Rink organ
+3 Mascot
+3 Kiss and cry | Kiss and cry area | Kiss-and-cry
+3 Camel spin | Sit spin | Spiral | Lutz | Salchow | Toe loop | Flip | Loop | Biellmann
+3 Backwards skating | Crossovers | Hockey stop | Snowplough stop | Snowplow stop
+6 Brine pipes :: Many rinks keep the ice frozen by pumping very cold salty water through pipes laid under the floor, since salt water stays liquid well below zero.
+x Snowboard | Skis | Ski lift | Chairlift | Toboggan run | Surfboard | Roller skates :: Wrong kind of cold, or wrong kind of wheels. Not at an ice rink.

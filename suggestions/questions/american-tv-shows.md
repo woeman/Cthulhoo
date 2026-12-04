@@ -1,0 +1,593 @@
+# Name an American TV series.
+
+Question id: `american-tv-shows` · category: culture · source: `data/daily-more.json`
+
+Rules: Any television series made in the United States, from any decade: sitcoms, dramas, cartoons, kids' shows and more.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (563 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Friends — Freinds
+- The Simpsons — The Simsons
+- Seinfeld — Seinfield
+- Stranger Things — Stranger Thing
+- The Office — The Office US
+- Breaking Bad
+- Game of Thrones — Game of Throne | GoT
+- Grey's Anatomy — Grays Anatomy
+- How I Met Your Mother — HIMYM
+- The Big Bang Theory
+- Modern Family
+
+### Tier 2: common (217)
+
+- Brooklyn Nine-Nine — B99
+- Parks and Recreation — Parks and Rec
+- The Fresh Prince of Bel-Air — Fresh Prince
+- Full House — Fuller House
+- Family Guy
+- South Park
+- SpongeBob SquarePants — Spongebob
+- Sesame Street
+- The Sopranos
+- The Wire
+- Mad Men
+- Lost
+- The X-Files
+- ER
+- Frasier — Fraser
+- Cheers
+- M*A*S*H
+- Happy Days
+- I Love Lucy
+- The Brady Bunch
+- Gilligan's Island
+- The Addams Family — Adams Family
+- The Munsters
+- Bewitched
+- I Dream of Jeannie — I Dream of Genie
+- Star Trek — Star Trek: The Next Generation | Star Trek Voyager | Star Trek Deep Space Nine | Star Trek Discovery | Star Trek: Strange New Worlds
+- The Twilight Zone
+- Baywatch
+- Beverly Hills, 90210 — 90210
+- Saved by the Bell
+- Boy Meets World — Girl Meets World
+- Hannah Montana
+- iCarly
+- Wizards of Waverly Place
+- The Suite Life of Zack & Cody — The Suite Life on Deck
+- That's So Raven — Raven's Home
+- Lizzie McGuire
+- Glee
+- Gossip Girl
+- Gilmore Girls
+- Desperate Housewives
+- Sex and the City
+- Dawson's Creek
+- One Tree Hill
+- The O.C.
+- Buffy the Vampire Slayer — Buffy
+- Charmed
+- Smallville
+- Heroes
+- 24
+- Prison Break
+- Dexter
+- House — House M.D.
+- Scrubs
+- Suits
+- Bones
+- Castle
+- NCIS — NCIS: Los Angeles | NCIS: New Orleans | NCIS Hawai'i
+- CSI — CSI: Crime Scene Investigation | CSI: Miami | CSI: NY
+- Law & Order — Law & Order: SVU
+- Criminal Minds
+- Two and a Half Men
+- The King of Queens
+- Everybody Loves Raymond
+- Malcolm in the Middle
+- That '70s Show — Thats 70s Show
+- Arrested Development
+- 30 Rock
+- New Girl
+- The Good Place
+- Community
+- Young Sheldon
+- Two Broke Girls
+- Mike & Molly
+- The Walking Dead
+- Westworld
+- Succession
+- Ted Lasso
+- The Last of Us
+- The Mandalorian
+- Andor
+- WandaVision
+- Loki
+- Cobra Kai
+- Yellowstone
+- This Is Us
+- The Bear
+- Only Murders in the Building
+- Euphoria
+- Orange Is the New Black
+- House of Cards
+- Ozark
+- Better Call Saul
+- Bridgerton
+- Rugrats
+- Hey Arnold!
+- The Fairly OddParents
+- Phineas and Ferb
+- Adventure Time
+- Gravity Falls
+- Avatar: The Last Airbender — The Last Airbender
+- Scooby-Doo, Where Are You! — Scooby-Doo
+- The Flintstones
+- The Jetsons
+- Teenage Mutant Ninja Turtles — Ninja Turtles | TMNT
+- Dexter's Laboratory — Dexter's Lab
+- The Powerpuff Girls
+- Johnny Bravo
+- Courage the Cowardly Dog
+- Ed, Edd n Eddy — Ed Edd and Eddy
+- Kim Possible
+- Recess
+- Doug
+- Animaniacs
+- Pinky and the Brain
+- Batman: The Animated Series
+- Arthur
+- The Magic School Bus
+- Blue's Clues
+- Dora the Explorer — Dora
+- Barney & Friends — Barney
+- Mister Rogers' Neighborhood — Mr Rogers Neighborhood | Mister Rogers
+- Bill Nye the Science Guy — Bill Nye
+- The Golden Girls
+- Married... with Children
+- Roseanne — The Conners
+- Home Improvement
+- Family Matters
+- Step by Step
+- Sabrina the Teenage Witch — Sabrina
+- Seventh Heaven — 7th Heaven
+- Little House on the Prairie
+- The Waltons
+- Bonanza
+- Gunsmoke
+- The Lone Ranger
+- Lassie
+- Flipper
+- The Dukes of Hazzard
+- Knight Rider
+- The A-Team — A-Team
+- MacGyver — McGyver
+- Magnum, P.I. — Magnum
+- Miami Vice
+- Hawaii Five-O — Hawaii Five-0
+- Charlie's Angels
+- Wonder Woman 1975 — Wonder Woman TV series
+- The Incredible Hulk 1977 — The Incredible Hulk TV series
+- Dallas
+- Dynasty
+- Columbo
+- Murder, She Wrote
+- Twin Peaks
+- Quantum Leap
+- Alf
+- The Wonder Years
+- Growing Pains
+- Punky Brewster
+- Diff'rent Strokes — Different Strokes
+- Mork & Mindy
+- Laverne & Shirley
+- Taxi
+- The Jeffersons
+- All in the Family
+- The Mary Tyler Moore Show — Mary Tyler Moore
+- The Andy Griffith Show — Andy Griffith
+- The Dick Van Dyke Show
+- Get Smart
+- Batman 1966 — Batman TV series | Batman 66
+- Lost in Space
+- Mister Ed — Mr. Ed
+- The Partridge Family
+- Leave It to Beaver
+- The Love Boat
+- Fantasy Island
+- Will & Grace
+- Ally McBeal
+- The West Wing
+- Ugly Betty
+- Veronica Mars
+- Supernatural
+- The Vampire Diaries
+- Pretty Little Liars
+- Riverdale
+- The Flash
+- Arrow
+- Daredevil
+- The Boys
+- Severance
+- The White Lotus
+- Abbott Elementary
+- Lab Rats
+- Jessie
+- Good Luck Charlie
+- Austin & Ally
+- Victorious
+- Drake & Josh
+- Zoey 101
+- All That
+- Kenan & Kel
+- Henry Danger
+- The Thundermans
+- Bunk'd
+- Ned's Declassified School Survival Guide — Neds Declassified
+- Even Stevens
+- The Proud Family
+- Bob's Burgers
+- King of the Hill
+- Futurama
+- American Dad!
+- The Cleveland Show
+- Rick and Morty
+- BoJack Horseman
+- Big Mouth
+- Daria
+- Beavis and Butt-Head
+- Wednesday — Wenesday
+
+### Tier 3: known to fans (334)
+
+- Saturday Night Live — SNL
+- The Tonight Show — The Tonight Show Starring Jimmy Fallon | The Tonight Show Starring Johnny Carson
+- Late Show with David Letterman — The Late Show with Stephen Colbert | The Late Show
+- The Daily Show
+- Jimmy Kimmel Live!
+- The Ellen DeGeneres Show — Ellen
+- The Oprah Winfrey Show — Oprah
+- Jeopardy!
+- Wheel of Fortune
+- The Price Is Right
+- Survivor
+- The Amazing Race
+- American Idol
+- America's Got Talent
+- The Bachelor — The Bachelorette
+- Keeping Up with the Kardashians — Kardashians
+- Jersey Shore
+- Shark Tank
+- Top Chef
+- Project Runway
+- RuPaul's Drag Race — Drag Race
+- MythBusters
+- Cosmos — Cosmos: A Spacetime Odyssey
+- Reading Rainbow
+- Zoom
+- Electric Company
+- Square One TV — Square One Television
+- Captain Kangaroo
+- Howdy Doody — The Howdy Doody Show
+- The Honeymooners
+- The Lucy Show — Here's Lucy
+- Green Acres
+- Petticoat Junction
+- The Beverly Hillbillies
+- Hogan's Heroes
+- F Troop
+- McHale's Navy
+- Gomer Pyle, U.S.M.C. — Gomer Pyle
+- The Patty Duke Show
+- My Three Sons
+- Father Knows Best
+- The Fugitive
+- Perry Mason
+- Dragnet
+- The Rockford Files
+- Kojak
+- Starsky & Hutch
+- CHiPs
+- T. J. Hooker
+- Hill Street Blues
+- Cagney & Lacey
+- St. Elsewhere
+- L.A. Law
+- Moonlighting
+- Remington Steele
+- Thirtysomething
+- Northern Exposure
+- Picket Fences
+- Chicago Hope
+- NYPD Blue
+- Homicide: Life on the Street — Homicide
+- Party of Five
+- Melrose Place
+- Dharma & Greg
+- Just Shoot Me!
+- Spin City
+- 3rd Rock from the Sun — Third Rock from the Sun
+- Mad About You
+- NewsRadio
+- Wings
+- Coach
+- Murphy Brown
+- Designing Women
+- Night Court
+- Newhart — The Bob Newhart Show
+- Barney Miller
+- Welcome Back, Kotter
+- Sanford and Son
+- Good Times
+- What's Happening!!
+- One Day at a Time
+- WKRP in Cincinnati — WKRP
+- Soap
+- Benson
+- The Facts of Life
+- Silver Spoons
+- Who's the Boss?
+- Perfect Strangers
+- Small Wonder
+- Webster
+- Mr. Belvedere
+- Charles in Charge
+- Head of the Class
+- Doogie Howser, M.D. — Doogie Howser
+- Blossom
+- Sister, Sister
+- Moesha
+- Clarissa Explains It All — Clarissa
+- Are You Afraid of the Dark?
+- Eerie, Indiana
+- Sweet Valley High
+- Hercules: The Legendary Journeys — Hercules
+- Xena: Warrior Princess — Xena
+- Walker, Texas Ranger
+- Diagnosis: Murder
+- Touched by an Angel
+- Highway to Heaven
+- Dr. Quinn, Medicine Woman — Dr Quinn
+- Babylon 5
+- Battlestar Galactica
+- Firefly
+- Stargate SG-1 — Stargate
+- Fringe
+- Alias
+- Felicity
+- Roswell
+- Angel
+- Entourage
+- The Newsroom
+- Boardwalk Empire
+- True Blood
+- True Detective
+- The Leftovers
+- Big Little Lies
+- Mare of Easttown
+- Mr. Robot
+- Halt and Catch Fire
+- Silicon Valley
+- Veep
+- Curb Your Enthusiasm — Curb
+- Atlanta
+- Insecure
+- Barry
+- Girls
+- The Marvelous Mrs. Maisel — Mrs Maisel
+- Fargo
+- The Handmaid's Tale
+- The Morning Show
+- Shrinking
+- Hacks
+- Reservation Dogs
+- What We Do in the Shadows
+- Superstore
+- The Middle
+- Last Man Standing
+- Fresh Off the Boat
+- Black-ish
+- Everybody Hates Chris
+- My Name Is Earl
+- Reno 911!
+- Monk
+- Psych
+- Burn Notice
+- White Collar
+- The Mentalist
+- Lie to Me
+- Elementary
+- Blue Bloods
+- The Good Wife
+- The Rookie
+- 9-1-1
+- Chicago Fire — Chicago P.D. | Chicago Med
+- Station 19
+- Private Practice
+- Nurse Jackie
+- The Resident
+- New Amsterdam
+- The Good Doctor
+- The Blacklist
+- Person of Interest
+- Homeland
+- The Americans
+- Justified
+- Sons of Anarchy
+- Deadwood
+- Six Feet Under
+- Oz
+- Big Love
+- Weeds
+- Jessica Jones
+- Luke Cage
+- Iron Fist
+- The Punisher
+- Agents of S.H.I.E.L.D.
+- Agent Carter
+- Hawkeye
+- Ms. Marvel
+- She-Hulk: Attorney at Law — She-Hulk
+- Moon Knight
+- The Falcon and the Winter Soldier
+- Secret Invasion
+- Agatha All Along
+- Daredevil: Born Again
+- The Book of Boba Fett
+- Obi-Wan Kenobi
+- Ahsoka
+- The Acolyte
+- Star Wars: The Clone Wars — The Clone Wars
+- Star Wars Rebels
+- Supergirl
+- Titans
+- Doom Patrol
+- Peacemaker
+- Gotham
+- Lucifer
+- Legends of Tomorrow — DC's Legends of Tomorrow
+- Lois & Clark
+- Teen Wolf
+- The 100
+- Once Upon a Time
+- Grimm
+- Haven
+- Outer Banks
+- Ginny & Georgia
+- Never Have I Ever
+- Emily in Paris
+- The Umbrella Academy
+- Tiger King
+- Sonny with a Chance
+- Shake It Up
+- Liv and Maddie
+- K.C. Undercover
+- Andi Mack
+- High School Musical: The Musical: The Series
+- The Secret Life of the American Teenager
+- Big Time Rush
+- True Jackson, VP — True Jackson
+- Sam & Cat
+- The Amanda Show
+- The Adventures of Pete & Pete — Pete and Pete
+- Salute Your Shorts
+- Hey Dude
+- Wishbone
+- Pee-wee's Playhouse
+- Lamb Chop's Play-Along
+- Shining Time Station
+- Bear in the Big Blue House
+- Little Bear
+- The Backyardigans
+- Wonder Pets
+- Go, Diego, Go!
+- Doc McStuffins
+- Sofia the First
+- Mickey Mouse Clubhouse
+- The Mickey Mouse Club
+- Jake and the Never Land Pirates
+- Handy Manny
+- Little Einsteins
+- Special Agent Oso
+- Vampirina
+- Daniel Tiger's Neighborhood — Daniel Tiger
+- Curious George
+- Clifford the Big Red Dog
+- Martha Speaks
+- Cyberchase
+- WordGirl
+- Super Why!
+- Sid the Science Kid
+- Dinosaur Train
+- Wild Kratts
+- Peg + Cat — Peg and Cat
+- Molly of Denali
+- The Cat in the Hat Knows a Lot About That!
+- Rocko's Modern Life
+- The Ren & Stimpy Show — Ren and Stimpy
+- CatDog
+- The Angry Beavers
+- The Wild Thornberrys
+- Rocket Power
+- As Told by Ginger
+- Invader Zim
+- Jimmy Neutron — The Adventures of Jimmy Neutron
+- Danny Phantom
+- Avatar: The Legend of Korra — The Legend of Korra | Korra
+- Samurai Jack
+- Foster's Home for Imaginary Friends
+- Codename: Kids Next Door — Kids Next Door
+- The Grim Adventures of Billy & Mandy — Billy and Mandy
+- Camp Lazlo
+- Chowder
+- Flapjack
+- The Marvelous Misadventures of Flapjack
+- Regular Show
+- Steven Universe
+- We Bare Bears
+- Teen Titans — Teen Titans Go!
+- Star vs. the Forces of Evil
+- Amphibia
+- The Owl House
+- DuckTales
+- Chip 'n Dale: Rescue Rangers — Rescue Rangers
+- TaleSpin
+- Darkwing Duck
+- Gargoyles
+- Goof Troop
+- Bonkers
+- Quack Pack
+- Timon & Pumbaa
+- The Smurfs 1981 — The Smurfs cartoon
+- He-Man and the Masters of the Universe — He-Man | Masters of the Universe
+- She-Ra: Princess of Power — She-Ra | She-Ra and the Princesses of Power
+- ThunderCats
+- G.I. Joe: A Real American Hero — GI Joe
+- Transformers 1984 — The Transformers cartoon
+- My Little Pony — My Little Pony: Friendship Is Magic
+- Care Bears
+- Jem — Jem and the Holograms
+- Inspector Gadget
+- Captain Planet and the Planeteers — Captain Planet
+- The Real Ghostbusters
+- Alvin and the Chipmunks
+- Garfield and Friends
+- Muppet Babies
+- Fat Albert and the Cosby Kids — Fat Albert
+- Super Friends
+- Josie and the Pussycats
+- Wacky Races
+- The Yogi Bear Show — Yogi Bear
+- Top Cat
+- Huckleberry Hound — The Huckleberry Hound Show
+- The Pink Panther Show
+- The Bugs Bunny Show — The Bugs Bunny Road Runner Show | Looney Tunes
+- Tiny Toon Adventures — Tiny Toons
+- Freakazoid!
+- Taz-Mania
+- X-Men: The Animated Series — X-Men 97
+- Spider-Man: The Animated Series — Spider-Man and His Amazing Friends
+- Batman Beyond
+- Justice League — Justice League Unlimited
+- Static Shock
+- The Cosby Show
+- The Muppet Show
+- Fraggle Rock
+- The Amazing World of Gumball — Gumball
+
+### Tier 6: rare jackpots (1)
+
+- Mister Peepers
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Neighbours | Home and Away | Bluey | Doctor Who | Fawlty Towers | Mr Bean | Blackadder | Peppa Pig | Thomas the Tank Engine | Sherlock — "Made outside the United States. The deep hears a different accent."
+- The Crown | Planet Earth | Paw Patrol | Squid Game | Schitt's Creek | Degrassi — "Made by a studio outside the US, even if it streams there. Not American-made."

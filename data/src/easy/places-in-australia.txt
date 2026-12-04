@@ -1,0 +1,125 @@
+id: places-in-australia
+text: Name a place in Australia.
+category: geography
+flavor: A big brown land with a long blue coast. Out past the reef, the water drops away into the dark.
+rules: Any city, town, state, territory, island, region or famous natural place in Australia.
+---
+1 Sydney | Sidney | Sydny | Syd
+1 Melbourne | Melbs | Melborne | Melbourn | Melbun
+1 Brisbane | Brissie | Brisvegas | Brisbain | Brisbin
+1 Perth | Pirth
+1 Adelaide | Adelaid | Adelade | Adalaide
+1 Canberra | Canbera | Canberrra | Canbra
+1 Hobart | Hobbart
+1 Darwin | Darwen
+1 Gold Coast | The Gold Coast | Goldcoast | Surfers Paradise | Surfers
+1 Uluru | Ayers Rock | Ayer's Rock | Ularu | Uluru-Kata Tjuta
+1 New South Wales | NSW | N.S.W.
+1 Victoria | Vic | Victorai
+1 Queensland | QLD | Qld | Queenslan | Queens land
+1 Western Australia | WA | W.A.
+1 South Australia | SA | S.A.
+1 Tasmania | Tassie | Tasmaina | Tazmania | Tas
+1 Northern Territory | NT | The Territory | Top End
+1 Australian Capital Territory | ACT | A.C.T.
+1 Great Barrier Reef | The Reef | Barrier Reef | Great Barrier reef
+2 Cairns | Cains | Carins
+2 Townsville | Townsvile
+2 Newcastle | Newy
+2 Wollongong | The Gong | Wollongog | Woolongong
+2 Geelong | Geelong city
+2 Sunshine Coast | Noosa | Maroochydore | Caloundra | Mooloolaba
+2 Byron Bay | Byron | Byron bay
+2 Alice Springs | Alice | The Alice
+2 Bondi | Bondi Beach | Bondai
+2 Manly | Manly Beach
+2 Blue Mountains | Katoomba | The Blue Mountains | Three Sisters
+2 Kakadu | Kakadu National Park
+2 Kangaroo Island | KI
+2 Rottnest Island | Rottnest | Rotto
+2 Fraser Island | K'gari | Kgari
+2 Whitsundays | Whitsunday Islands | Whitehaven Beach | Airlie Beach
+2 Phillip Island | Philip Island
+2 Ballarat | Balarat
+2 Bendigo | Bendigoo
+2 Launceston | Lonnie | Launcestan
+2 Toowoomba | Toowomba
+2 Broome | Brume
+2 Fremantle | Freo
+2 Bathurst | Mount Panorama
+2 Dubbo
+2 Wagga Wagga | Wagga
+2 Albury | Wodonga | Albury-Wodonga
+2 Orange
+2 Tamworth
+2 Mackay
+2 Rockhampton | Rocky
+2 Bundaberg | Bundy
+2 Port Macquarie | Port Mac
+2 Coffs Harbour | Coffs | Big Banana
+2 Kalgoorlie | Kalgoorlie-Boulder | Kal
+2 Mildura
+2 Shepparton | Shep
+2 Warrnambool
+2 Great Ocean Road | Twelve Apostles | 12 Apostles
+2 Snowy Mountains | The Snowies | Thredbo | Perisher | Mount Kosciuszko | Kosciuszko | Mt Kosciusko | Kosciusko
+2 Murray River | The Murray | River Murray
+2 Sydney Harbour | Sydney Opera House | Opera House | Harbour Bridge | Sydney Harbour Bridge
+2 Parramatta | Penrith | Liverpool | Blacktown | Cronulla | Bankstown
+2 Hunter Valley | The Hunter
+2 Barossa Valley | Barossa | Hahndorf | McLaren Vale
+2 Margaret River
+2 Daintree | Daintree Rainforest | Cape Tribulation
+2 Outback | The Outback | Bush | The bush | Never Never
+2 Nullarbor | Nullarbor Plain | The Nullarbor
+2 Kimberley | The Kimberley | Bungle Bungles | Purnululu
+2 Coober Pedy | Cooberpedy | Coober Peedy
+2 Mount Gambier | Mt Gambier | Blue Lake
+2 Port Arthur | Cradle Mountain | Freycinet | Wineglass Bay | Bruny Island
+2 Lord Howe Island | Lord Howe
+2 Norfolk Island | Christmas Island | Cocos Islands | Cocos Keeling Islands
+2 Torres Strait | Torres Strait Islands | Thursday Island
+2 Cape York | Cape York Peninsula | The Cape
+2 Katherine | Katherine Gorge | Nitmiluk
+2 Kata Tjuta | The Olgas
+2 Shark Bay | Monkey Mia | Ningaloo | Ningaloo Reef | Exmouth
+2 Esperance | Albany | Bunbury | Geraldton | Mandurah
+2 Wilsons Promontory | Wilsons Prom | The Prom | Mornington Peninsula
+2 Lake Eyre | Kati Thanda | Lake Eyre Basin
+2 Gippsland | Lakes Entrance | Bairnsdale
+2 Jervis Bay | Hyams Beach | Huskisson
+2 Gosford | Central Coast | Terrigal
+3 Tennant Creek | Mount Isa | Longreach | Winton | Charleville | Birdsville
+3 Broken Hill | Silverton
+3 Lightning Ridge | White Cliffs
+3 Bourke | Back of Bourke
+3 Gundagai | Dog on the Tuckerbox
+3 Kiama | Blowhole | Kiama Blowhole
+3 Goulburn | Big Merino
+3 Echuca | Swan Hill
+3 Devonport | Burnie | Strahan | Queenstown
+3 Hervey Bay | Maryborough | Gympie
+3 Port Douglas | Mission Beach | Magnetic Island
+3 Arnhem Land | Tiwi Islands | Groote Eylandt
+3 Pilbara | Karijini | Port Hedland | Karratha
+3 Pinnacles | Nambung | Wave Rock | Hyden
+3 Flinders Ranges | Wilpena Pound | Ikara
+3 Grampians | Gariwerd | Halls Gap
+3 Dandenongs | Dandenong Ranges | Puffing Billy
+3 Glass House Mountains | Australia Zoo | Beerwah
+3 Springbrook | Lamington National Park | Tamborine Mountain
+3 Atherton Tablelands | Kuranda | Mareeba
+3 Yarra Valley | Healesville | Lilydale
+3 Bright | Falls Creek | Mount Hotham | Mount Buller | Beechworth
+3 Victor Harbor | Cape Jervis
+3 Port Lincoln | Eyre Peninsula | Whyalla | Port Augusta
+3 Uluru-Kata Tjuta National Park | Yulara
+3 Kings Canyon | Watarrka | West MacDonnell Ranges | Standley Chasm
+3 Litchfield | Litchfield National Park | Mindil Beach
+3 Moreton Island | Stradbroke Island | Straddie | North Stradbroke
+3 Heron Island | Lady Elliot Island | Hamilton Island | Hayman Island
+3 Maria Island | Flinders Island | King Island
+3 Macquarie Island | Heard Island | Australian Antarctic Territory
+6 Mount Augustus | Burringurrah :: A huge rock in outback WA, often called the biggest rock in the world. It is about two and a half times the size of Uluru.
+x Australia | Oz | Down Under :: Which place in Australia? The deep wants a name.
+x Auckland | Wellington | New Zealand | Fiji | Bali :: Close by, but not in Australia.

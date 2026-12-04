@@ -1,0 +1,74 @@
+id: kinds-of-truck
+text: Name a kind of truck.
+category: misc
+flavor: Headlights on the seabed road, eighteen wheels and no driver. Some loads are best left unopened.
+rules: Any type of truck or lorry, named by its job, shape or common name. Brands do not count.
+---
+1 Fire truck | Fire engine | Firetruck | Fire-truck | Fire tender | Fire engin
+1 Garbage truck | Rubbish truck | Bin truck | Trash truck | Bin lorry | Dustcart | Dust cart | Garbage lorry | Garbidge truck | Rubish truck
+1 Dump truck | Tipper | Tip truck | Tipper truck | Dumper truck | Dumptruck | Tipping truck
+1 Tow truck | Tow-truck | Wrecker | Breakdown truck | Tilt tray | Tilt-tray | Tow truk | Toe truck
+1 Semi-trailer | Semi | Semitrailer | Semi trailer | Articulated lorry | Artic | Prime mover | Big rig | Eighteen-wheeler | 18-wheeler | Tractor-trailer | Semi truck | Simi trailer
+1 Cement mixer | Concrete mixer | Concrete truck | Cement truck | Mixer truck | Agitator | Cement mixer truck
+1 Monster truck | Monster trucks | Monstertruck
+1 Pickup truck | Pickup | Pick-up | Pick up truck | Pick-up truck
+1 Ute | Utility | Utility vehicle | Utes | Yute
+1 Delivery truck | Delivery van | Parcel truck | Courier truck | Box truck | Van
+2 Road train | Roadtrain | Road-train | B-double | B double | B-triple | Triple road train
+2 Tanker | Fuel tanker | Petrol tanker | Tanker truck | Oil tanker truck | Milk tanker | Water tanker | Water truck
+2 Car carrier | Car transporter | Car-carrier | Auto transporter | Car hauler
+2 Flatbed | Flatbed truck | Flat-bed | Flat tray | Tray truck | Tabletop truck | Tray back
+2 Ice cream truck | Ice cream van | Mr Whippy | Mr Whippy van | Ice-cream truck | Icecream van
+2 Food truck | Food van | Taco truck | Coffee van | Burger van
+2 Removal truck | Moving truck | Removalist truck | Furniture van | Pantechnicon | Removals van | Moving van
+2 Refrigerated truck | Reefer | Freezer truck | Fridge truck | Refrigerated lorry | Chiller truck
+2 Logging truck | Log truck | Timber truck | Jinker | Logging lorry
+2 Livestock truck | Cattle truck | Stock truck | Sheep truck | Cattle crate | Animal transporter | Horse float | Horse truck
+2 Crane truck | Mobile crane | Franna | Franna crane | Hiab | Truck-mounted crane
+2 Cherry picker | Boom lift | Bucket truck | Elevated work platform | EWP
+2 Street sweeper | Road sweeper | Sweeper truck | Street-sweeper
+2 Armoured truck | Armored truck | Security van | Armoured car | Armored car | Cash van | Brinks truck
+2 Mail truck | Post truck | Postal van | Mail van | Royal Mail van
+2 Army truck | Military truck | Troop carrier | Unimog | Humvee | Supply truck
+2 Snow plough | Snowplow | Snow plow | Snowplough | Plough truck
+2 Forklift | Fork lift | Forklift truck | Fork-lift
+2 Mining truck | Haul truck | Dump hauler | Off-highway truck | Ore truck
+2 Light truck | Medium truck | Heavy truck | Rigid truck | Heavy rigid | Medium rigid | Light rigid
+2 Sewage truck | Septic truck | Sucker truck | Vacuum truck | Pump truck | Honey wagon | Vac truck
+2 Concrete pump | Concrete pump truck | Line pump | Boom pump
+2 Recovery truck | Rotator | Heavy recovery truck | Heavy wrecker
+2 Grain truck | Tipper trailer | Side tipper | Bulk tipper | Grain hauler
+2 Horsebox | Horse box | Horse float truck
+2 Ladder truck | Aerial ladder | Ladder engine | Turntable ladder | Hook and ladder
+2~ Ambulance | Ambo | Ambulances :: More of a van than a truck, but plenty are built on truck bases. Lights on, you pass.
+2 Fuel truck | Bowser truck | Refueller | Aviation refueller | Airport fuel truck
+2 Catering truck | Airline catering truck | Hi-lift truck | Highloader
+2 Box van | Pantech | Curtainsider | Curtain sider | Tautliner | Curtain-sider
+2 Skip truck | Skip bin truck | Hook lift | Hooklift truck | Roll-off truck | Bin lift truck
+2 Water cart | Dust suppression truck | Spray truck | Water cannon truck
+3 Tractor unit | Cab-over | Cabover | Conventional cab | Bonneted truck | Long-nose truck | Sleeper cab
+3 Lowboy | Low loader | Low-loader | Float | Machinery float | Drop-deck | Drop deck | Lowbed
+3 Gully sucker | Drain cleaner | Jetter truck | Hydro excavator | Vac excavator
+3 Bitumen sprayer | Asphalt truck | Tar truck | Road roller | Line marking truck | Linemarker
+3 Dangerous goods truck | Gas truck | LPG tanker | Gas tanker
+3 Dairy truck | Milk truck | Milk float | Bread van | Bakery truck
+3 Soft-serve van | Mobile coffee truck | Mobile library | Bookmobile | Library bus
+3 TV truck | Outside broadcast van | OB van | Broadcast truck | Satellite truck
+3 Fire tanker | Bushfire tanker | Cat 1 tanker | Brush truck | Water tender
+3 Rescue truck | Hazmat truck | Hazmat unit | Command vehicle | Bomb squad truck
+3 Police van | Paddy wagon | Divvy van | Prison van | Police truck
+3 Garbage compactor | Side loader | Rear loader | Front loader | Front-loader truck | Compactor truck
+3 Bale truck | Hay truck | Hay carter | Cotton module truck | Cane truck | Cane haulout
+3 Glass truck | Glass carrier | Container truck | Container carrier | Side lifter | Sidelifter
+3 Cattle road train | Triple | Quad road train | Double road train | Quad
+3 Mobile kitchen | Field kitchen | Canteen truck | Lunch truck | Roach coach
+3 Billboard truck | Advertising truck | Mobile billboard
+3 Mobile crane truck | All-terrain crane | Rough terrain crane | Pick and carry crane
+3 Stake truck | Stake bed | Cattle body | Drop-side | Dropside | Dropside truck
+3 Kei truck | Mini truck | Micro truck | Tuk-tuk truck
+3 Fire pumper | Pumper | Pumper truck | Rescue pumper
+3 Airport fire truck | Crash tender | Airport crash tender | ARFF truck
+3 Bin washer truck | Bin cleaning truck
+6 Gully emptier | Gulley emptier :: A truck that sucks muck out of roadside drains and gully pots so stormwater can flow again.
+x Lorry | Truck | Big truck | Trucks :: That's just the word truck. Which kind?
+x Kenworth | Mack | Volvo | Scania | Isuzu | Hino | Peterbilt | Western Star | Freightliner | Iveco :: That's a brand, not a kind. Brands do not count here.

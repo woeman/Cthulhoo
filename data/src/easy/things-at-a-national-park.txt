@@ -1,0 +1,83 @@
+id: things-at-a-national-park
+text: Name something you might see or do at a national park.
+category: nature
+flavor: The track ends high above the sea. The sign says the view is lovely. It does not say what looks back.
+rules: Anything you could see, find, use or do in a national park, from plants and animals to tracks, signs and camping.
+---
+1 Trees | Tree | Gum trees | Gum tree | Forest | Bush | The bush
+1 Walking track | Track | Trail | Hiking trail | Bushwalk | Bush walk | Bushwalking | Hiking | Hike | Path
+1 Kangaroo | Kangaroos | Roo | Wallaby | Wallabies
+1 Birds | Bird | Kookaburra | Cockatoo | Lyrebird | Parrots | Lorikeet
+1 Waterfall | Waterfalls | Water fall | Falls
+1 Lookout | Look out | Lookouts | Viewing platform | View | Views
+1 Ranger | Rangers | Park ranger | National park ranger
+1 Camping | Campsite | Camp site | Campground | Tent | Tents | Camp
+1 Picnic | Picnic area | Picnic table | Picnic tables | Barbecue | BBQ
+1 River | Creek | Stream | Lake | Waterhole | Swimming hole
+1 Mountains | Mountain | Hills | Hill | Cliff | Cliffs | Gorge | Valley
+1 Rocks | Rock | Boulders | Rock pool | Rock formation
+2 Koala | Koalas | Wombat | Wombats | Echidna | Echidnas | Possum | Possums
+2 Snake | Snakes | Lizard | Lizards | Goanna | Skink | Water dragon
+2 Spider | Spiders | Insects | Ants | Bugs | Beetles | Butterflies | Mosquitoes | Leeches
+2 Emu | Emus | Dingo | Dingoes | Platypus | Quokka
+2 Frog | Frogs | Tadpoles
+2 Flowers | Wildflowers | Wild flowers | Wattle | Banksia | Waratah | Bottlebrush
+2 Ferns | Fern | Tree fern | Moss | Mushrooms | Fungi | Lichen
+2 Rainforest | Rain forest | Jungle | Vines
+2 Beach | Beaches | Sand | Sand dunes | Dunes | Coast | Headland
+2 Cave | Caves | Rock shelter | Overhang
+2 Rock art | Aboriginal rock art | Cave paintings | Rock carvings | Engravings | Hand stencils
+2 Signs | Sign | Information sign | Map | Maps | Trail map | Track marker | Signpost
+2 Visitor centre | Visitor center | Information centre | Park office
+2 Car park | Carpark | Parking | Park entry | Entry fee | Park pass | Gate
+2 Toilets | Toilet | Drop toilet | Long drop | Dunny | Amenities
+2 Bridge | Footbridge | Boardwalk | Board walk | Stairs | Steps
+2 Bins | Rubbish bin | Take your rubbish home | Litter
+2 Water tap | Tap | Water bottle | Drinking water | Rainwater tank
+2 Backpack | Hiking boots | Boots | Hat | Sunscreen | Insect repellent | First aid kit
+2 Binoculars | Camera | Photos | Photography | Bird watching | Birdwatching
+2 Swimming | Swim | Kayaking | Canoeing | Fishing | Snorkelling
+2 Mountain biking | Bike riding | Cycling | Horse riding
+2 Rock climbing | Climbing | Abseiling | Canyoning
+2 Campfire | Fire pit | Fireplace | Firewood | Marshmallows
+2 Stars | Night sky | Milky Way | Stargazing | Moon
+2 Sunrise | Sunset
+2 Fire danger sign | Fire danger rating | Total fire ban | Fire trail | Bushfire
+2 Cabin | Cabins | Hut | Huts | Lodge | Glamping
+2 Caravan | Campervan | Four-wheel drive | 4WD | 4x4 | Dirt road | Gravel road
+2 Picnic rug | Esky | Sandwiches | Lunch | Thermos
+2 Leaves | Sticks | Bark | Logs | Fallen log | Gumnuts | Pine cones
+2 Mud | Puddles | Dirt
+2 Wind | Rain | Fog | Mist | Snow
+3 Lyrebird call | Bird calls | Birdsong | Frog calls | Cicadas
+3 Glow worms | Glow-worms | Glowworm cave
+3 Bats | Flying foxes | Fruit bats
+3 Owl | Owls | Tawny frogmouth | Powerful owl
+3 Eagle | Wedge-tailed eagle | Sea eagle | Hawk | Falcon
+3 Black cockatoo | Gang-gang | Rosella | King parrot | Fairy-wren | Wren | Robin
+3 Quoll | Bandicoot | Bilby | Sugar glider | Glider | Potoroo | Pademelon
+3 Seals | Whales | Whale watching | Dolphins | Penguins
+3 Crocodile | Crocodiles | Croc warning sign | Croc sign
+3 Leech | Tick | Ticks | March fly | Sandflies | Flies
+3 Termite mound | Termite mounds | Ant hill
+3 Grass tree | Grass trees | Cycads | Palms | Palm trees | Strangler fig
+3 Snow gum | Ghost gum | Red gum | Scribbly gum | Paperbark | Mangroves
+3 Wildflower season | Orchids | Flannel flowers | Kangaroo paw | Sturt's desert pea
+3 Volcano | Crater | Crater lake
+3 Arch | Rock arch | Natural bridge | Blowhole
+3 Lighthouse | Old lighthouse | Ruins | Heritage hut
+3 Ranger talk | Guided walk | Tour | Tour bus
+3 Junior ranger | School excursion | School camp
+3 Compass | GPS | Trail app | Emergency beacon | PLB
+3 Hammock | Sleeping bag | Swag | Camp chair | Torch | Head torch
+3 Walking stick | Walking poles | Hiking poles
+3 Wildlife crossing | Wildlife bridge | Road sign | Animal crossing sign
+3 Snakes warning sign | Danger sign | Cliff edge sign | Keep to the track
+3 Fence | Railing | Safety rail
+3 Footprints | Animal tracks | Scats | Poo
+3 Feathers | Feather | Bones | Shed snake skin | Snake skin
+3 Nest | Nests | Burrow | Burrows | Hollow | Tree hollow
+3 Uluru | Kakadu | Blue Mountains | Grampians | Royal National Park | Cradle Mountain | Daintree | Yellowstone | Yosemite
+6 Wollemi pine :: A tree once known only from fossils, found alive in 1994 in a gorge in Wollemi National Park. Its exact location is kept secret to protect it.
+x National park | Park :: What is there? The deep wants a thing.
+x Shopping centre | Mall | Skyscraper | Traffic lights | Supermarket :: That belongs in a city, not a national park.

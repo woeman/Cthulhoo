@@ -1,0 +1,82 @@
+id: made-of-concrete
+text: Name something that is usually made of concrete.
+category: science
+flavor: They poured it into the harbour to hold the pier. Nobody asked what was already down there.
+rules: Anything commonly built mostly of concrete or cement, including famous buildings and structures.
+---
+1 Footpath | Footpaths | Sidewalk | Pavement | Path | Paths | Foot path
+1 Driveway | Drive way | Driveways
+1 Road | Roads | Freeway | Motorway | Highway | Concrete road
+1 Dam | Dams | Dam wall | Hoover Dam | Warragamba Dam | Snowy dam
+1 Bridge | Bridges | Overpass | Flyover | Bridge pillar | Pylon
+1 Building | Buildings | Apartment block | Apartments | Unit block | Office block | Tower block | Skyscraper
+1 Skate park | Skatepark | Skate ramp | Skate bowl | Half-pipe
+1 Swimming pool | Pool | Pools | In-ground pool | Pool deck
+1 Kerb | Curb | Gutter | Kerb and gutter | Gutters
+1 Car park | Carpark | Parking lot | Multistorey car park | Parking garage
+2 Foundations | Foundation | House slab | Slab | Concrete slab | Floor slab
+2 Stairs | Steps | Staircase | Stairway
+2 Wall | Walls | Retaining wall | Sea wall | Seawall | Breakwater | Barrier
+2 Tunnel | Tunnels | Underpass | Subway tunnel
+2 Pier | Wharf | Jetty | Boat ramp | Dock
+2 Runway | Runways | Airport runway
+2 Stadium | Stadiums | Grandstand | Arena
+2 Sydney Opera House | Opera House | Opera House shells
+2 Colosseum | Coliseum | Roman Colosseum
+2 Pantheon | The Pantheon
+2 Pillar | Pillars | Column | Columns | Post | Posts
+2 Garage floor | Garage | Shed slab | Shed floor | Floor | Floors | Basement
+2 Garden pot | Pot plant pot | Planter | Planter box
+2 Bird bath | Birdbath | Fountain
+2 Garden statue | Statue | Garden gnome | Garden ornament
+2 Bench | Park bench | Seat | Picnic table | Table
+2 Bollard | Bollards | Road barrier | Jersey barrier | Crash barrier
+2 Water tank | Concrete tank | Septic tank | Rainwater tank
+2 Pipe | Pipes | Stormwater drain | Drain | Drains | Culvert | Storm drain | Sewer
+2 Train platform | Railway platform | Platform
+2 Railway sleepers | Sleepers | Concrete sleepers
+2 Bunker | Pillbox | Air raid shelter | Shelter
+2 Lighthouse | Lighthouses
+2 Power station | Cooling tower | Nuclear power station
+2 Silo | Silos | Grain silo
+3 Paving | Pavers | Paving stones | Stepping stones | Patio | Courtyard
+3 Concrete mixer | Cement mixer | Wheelbarrow of concrete
+3 Fence post | Fence posts | Letterbox post | Clothesline base
+3 Mailbox | Letterbox | Post box
+3 Light pole | Telegraph pole | Power pole | Stobie pole
+3 Speed hump | Speed bump | Roundabout | Traffic island | Median strip
+3 Wheel stop | Car stop | Parking block
+3 Tennis court | Basketball court | Netball court | Court | Cricket pitch
+3 Water tower | Reservoir | Water tank tower
+3 Canal | Canal lining | Channel | Spillway
+3 Sea pool | Ocean pool | Rock pool | Bondi Icebergs pool
+3 Tetrapod | Tetrapods | Wave breaker | Groyne | Groynes
+3 Bus stop | Bus shelter | Tram stop
+3 Barbecue | BBQ area | Pizza oven | Outdoor fireplace | Fire pit
+3 Public toilet | Toilet block | Amenities block
+3 Sink | Laundry tub | Concrete sink | Benchtop | Kitchen bench | Countertop
+3 Fireplace | Chimney | Hearth
+3 Garden edging | Edging | Garden border
+3 Pipe culvert | Drainage pit | Manhole | Gully pit
+3 Tilt-up wall | Precast panel | Concrete panel | Concrete blocks | Besser block | Besser blocks | Cinder block | Breeze block
+3 Concrete boat | Concrete ship | Concrete canoe
+3 Concrete house | 3D printed house | Brutalist building
+3 Bus station | Train station | Station
+3 Hospital | School | Library | Shopping centre | Mall
+4 Big Banana
+3 Monument | Memorial | War memorial
+3 Parliament House | High Court
+3 Vault | Bank vault | Panic room
+3 CN Tower | Burj Khalifa | Petronas Towers
+3 Christ the Redeemer
+4 Three Gorges Dam | Itaipu Dam | Hume Dam
+4 Fallingwater | Guggenheim Museum | Guggenheim
+4 Barbican | Barbican Centre | National Theatre
+4 Brasilia Cathedral | Brasília Cathedral
+4 Roman harbour | Caesarea | Roman aqueduct | Aqueduct
+4 Floating bridge | Pontoon | Floating dock
+4 Mulberry harbour | Mulberry harbours
+4 Reactor building | Nuclear reactor shield
+6 SS Palo Alto | Palo Alto :: A concrete tanker ship built around 1919. It was later sunk off a Californian beach to become a pier and dance hall, and its cracked hull is still there.
+x Cement | Concrete | Gravel | Sand | Rock | Stone :: Which thing is built from it? The deep wants an object.
+x Brick | Bricks | Wood | Steel | Glass :: Another building material, not concrete.

@@ -1,0 +1,121 @@
+id: kinds-of-wood
+text: Name a kind of wood or timber.
+category: nature
+flavor: The old hull was built from timber that floats. Then why is it down here, and why is it warm?
+rules: Any kind of wood used for building, furniture, crafts or fuel, by its tree or timber name, plus common manufactured boards.
+---
+1 Oak | Oak wood | Oakwood | Oke
+1 Pine | Pinewood | Pine wood | Radiata pine | Radiata | Treated pine
+1 Maple | Maple wood | Sugar maple | Rock maple
+1 Mahogany | Mahogony | Mahagony | Mahoganey
+1 Cedar | Western red cedar | Ceder | Cedarwood
+1 Teak | Teakwood | Teek
+1 Bamboo | Bambo
+1 Balsa | Balsa wood | Balsawood | Balsar
+1 Walnut | Walnut wood | Black walnut
+1 Ebony | Ebony wood | Ebany
+2 Birch | Silver birch | Birchwood | Birch plywood
+2 Ash | Ash wood | White ash
+2 Beech | Beechwood | Beach wood
+2 Cherry | Cherry wood | Cherrywood | American cherry
+2 Rosewood | Rose wood | Brazilian rosewood | Indian rosewood
+2 Spruce | Sitka spruce | Spruce wood
+2 Fir | Douglas fir | Oregon | Oregon pine | Fir wood
+2 Redwood | Red wood | Sequoia | Californian redwood
+2 Elm | Elm wood | English elm
+2 Willow | Willow wood | Cricket bat willow | English willow
+2 Cypress | Cypress pine | White cypress
+2 Sandalwood | Sandal wood
+2 Jarrah | Jarah
+2 Karri
+2 Huon pine | Huon
+2 Tasmanian oak | Tassie oak | Vic ash | Victorian ash | Mountain ash | Alpine ash
+2 Ironbark | Iron bark | Red ironbark | Grey ironbark
+2 Spotted gum | Spotted gum timber
+2 Blackbutt | Black butt
+2 Gum | Gum tree | Eucalyptus | Eucalypt | Red gum | River red gum | Blue gum | Sydney blue gum
+2 Plywood | Ply | Ply wood | Marine ply
+2 MDF | Medium density fibreboard | Medium-density fiberboard | Fibreboard
+2 Chipboard | Particle board | Particleboard
+2 Hickory | Hickory wood
+2 Poplar | Tulipwood | Tulip poplar | Yellow poplar
+2 Olive | Olive wood | Olivewood
+2 Cork | Cork oak
+3 Yew | Yew wood
+3 Larch | Larchwood
+3 Alder | Red alder
+3 Basswood | Linden | Lime wood | Limewood | Lime tree
+3 Hemlock | Western hemlock
+3 Kauri | Kauri pine | Swamp kauri
+3 Rimu
+3 Tōtara | Totara
+3 Blackwood | Tasmanian blackwood | Australian blackwood
+3 Merbau
+3 Meranti | Lauan | Philippine mahogany
+3 Sapele
+3 Iroko
+3 Wenge | Wengé
+3 Zebrawood | Zebrano
+3 Purpleheart | Amaranth
+3 Padauk | Padouk
+3 Bubinga
+3 Cocobolo
+3 Lignum vitae | Ironwood | Guaiacum
+3 Boxwood | Box wood | Box
+3 Apple wood | Applewood | Apple
+3 Pear wood | Pearwood
+3 Hazel | Hazel wood | Hazelwood
+3 Chestnut | Sweet chestnut
+3 Sycamore | Plane | London plane
+3 Hornbeam
+3 Acacia | Wattle | Acacia wood
+3 Mango wood | Mango
+3 Rubberwood | Rubber wood | Parawood
+3 Camphor | Camphor laurel
+3 Red cedar | Australian red cedar | Toona
+3 Hoop pine | Bunya pine | Araucaria
+3 Brush box | Brushbox | Queensland box
+3 Turpentine | Turpentine timber
+3 Messmate | Stringybark | Messmate stringybark
+3 Silky oak | Southern silky oak | Grevillea
+3 Myrtle | Tasmanian myrtle | Myrtle beech
+3 Sassafras
+3 Celery top pine | Celery-top pine
+3 King Billy pine | King William pine
+3 Gidgee | Gidgee wood
+3 Mulga | Mulga wood
+3 Coolabah | Coolibah
+3 Sheoak | She-oak | Casuarina | Bull oak
+3 Driftwood | Drift wood
+3 Bog oak | Bog wood | Bogwood
+3 Burl | Burr | Burl wood | Burr walnut
+3 Oak veneer | Veneer | Wood veneer
+3 Hardboard | Masonite | Pegboard
+3 OSB | Oriented strand board | Strandboard
+3 Glulam | Laminated timber | CLT | Cross-laminated timber
+3 Bamboo flooring | Strand bamboo
+3 Hardwood | Softwood | Seasoned timber | Hardwood timber | Softwood timber | Kiln-dried timber
+4 Ramin
+4 Jelutong
+4 Obeche | Ayous
+4 Afrormosia
+4 Greenheart
+4 Zelkova | Keyaki
+4 Hinoki | Japanese cypress
+4 Paulownia | Kiri | Empress tree
+4 Agarwood | Oud | Aloeswood
+4 Snakewood | Letterwood
+4 Kingwood
+4 Satinwood
+4 Bloodwood | Red bloodwood
+4 Tallowwood
+4 Gympie messmate | Grey box | Yellow box
+4 Wandoo
+4 Marri
+4 Tuart
+4 Western myall | Myall | Boree
+5 Queensland maple
+5 Black bean | Moreton Bay chestnut
+5 Red mahogany | Swamp mahogany
+6 Holly :: Holly is one of the whitest woods of all. Craftspeople once dyed it black to make cheap imitation ebony for piano keys and inlays.
+x Wood | Timber | Lumber | Log | Logs | Plank | Planks | Tree :: Which kind of wood? The deep wants a name.

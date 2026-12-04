@@ -1,0 +1,89 @@
+id: holiday-destinations
+text: Name a place people go on holiday.
+category: geography
+flavor: Sun, sand and a cocktail umbrella. The brochure did not mention what swims under the jetty.
+rules: Any country, city, island, resort town or kind of place that people travel to for a holiday.
+---
+1 Bali | Baly | Balli | Kuta | Seminyak | Ubud
+1 Gold Coast | The Gold Coast | Goldcoast | Surfers Paradise
+1 Fiji | Fijji | Figi
+1 Hawaii | Hawai | Hawii | Honolulu | Waikiki | Maui
+1 Paris | Pariss | Paree
+1 Japan | Tokyo | Toyko | Kyoto | Osaka
+1 London | Londen | Lundon
+1 New York | New York City | NYC | Manhattan | The Big Apple
+1 Disneyland | Disney World | Disneyworld | Walt Disney World | Disney | Disneyland Paris | Tokyo Disney
+1 Beach | The beach | Seaside | The coast | Beech
+1 New Zealand | NZ | Kiwiland | Aotearoa
+1 Thailand | Phuket | Bangkok | Thiland | Koh Samui | Chiang Mai
+1 Italy | Rome | Venice | Florence | Itally
+1 Queenstown | Queenstown NZ
+2 Byron Bay | Byron
+2 Sunshine Coast | Noosa | Mooloolaba
+2 Cairns | Port Douglas | Great Barrier Reef | The Reef | Barrier Reef
+2 Whitsundays | Whitsunday Islands | Hamilton Island | Airlie Beach | Whitehaven Beach
+2 Uluru | Ayers Rock | Ayer's Rock | Red Centre
+2 Tasmania | Tassie | Hobart | Cradle Mountain
+2 Melbourne | Sydney | Perth | Adelaide | Brisbane | Darwin | Canberra
+2 Rottnest Island | Rottnest | Rotto
+2 Snow | The snow | Thredbo | Perisher | Falls Creek | Mount Buller | Ski resort | Ski fields | Snowfields
+2 Camping | Campground | Caravan park | Campsite | National park | The bush
+2 Spain | Barcelona | Madrid | Ibiza | Majorca | Mallorca
+2 France | Nice | French Riviera | Côte d'Azur | Provence
+2 Greece | Greek islands | Santorini | Mykonos | Athens | Crete
+2 Croatia | Dubrovnik | Split
+2 Portugal | Lisbon | Algarve
+2 England | UK | United Kingdom | Scotland | Edinburgh | Ireland | Dublin | Wales
+2 Germany | Berlin | Munich | Switzerland | Swiss Alps | Austria | Vienna
+2 Netherlands | Amsterdam | Holland
+2 Iceland | Norway | Fjords | Northern lights | Lapland | Finland
+2 USA | America | United States | Los Angeles | LA | Las Vegas | Vegas | San Francisco | Miami | Orlando
+2 Canada | Vancouver | Toronto | Banff | Whistler
+2 Mexico | Cancún | Cancun | Tulum
+2 Caribbean | Jamaica | Bahamas | Barbados | Cuba
+2 Singapore | Singapur | Singapoor
+2 Vietnam | Hanoi | Ho Chi Minh City | Ha Long Bay | Hoi An
+2 Malaysia | Kuala Lumpur | Penang | Langkawi
+2 Philippines | Phillipines | Boracay | Manila | Palawan
+2 Indonesia | Lombok | Gili Islands | Jakarta
+2 China | Beijing | Shanghai | Great Wall of China | Great Wall
+2 Hong Kong | Macau
+2 Korea | South Korea | Seoul
+2 India | Goa | Taj Mahal | Agra | Delhi | Jaipur
+2 Sri Lanka | Maldives | The Maldives
+2 Dubai | Abu Dhabi | United Arab Emirates | UAE
+2 Egypt | Pyramids | Cairo | Nile cruise
+2 Morocco | Marrakesh | Marrakech
+2 South Africa | Cape Town | Safari | Kenya | Kruger
+2 Vanuatu | New Caledonia | Noumea | Cook Islands | Rarotonga | Samoa | Tonga
+2 Tahiti | Bora Bora | French Polynesia
+2 Peru | Machu Picchu | Cusco
+2 Brazil | Rio | Rio de Janeiro | Argentina | Buenos Aires | Chile | Patagonia
+2 Antarctica | Antarctic cruise
+2 Cruise | Cruise ship | Cruising | Ocean cruise
+2 Theme park | Dreamworld | Movie World | Sea World | Wet'n'Wild | Wet n Wild | Universal Studios | Luna Park
+2 Grandma's house | Grandparents' house | Nan's place | Relatives | Family
+2 Farm stay | Farmstay | Country | The country | Countryside
+2 Lake | Lakeside | River | Houseboat | Murray River
+2 Mountains | Blue Mountains | The mountains | Alps
+2 Island | Tropical island | Island resort | Resort
+3 Kangaroo Island | Phillip Island | Fraser Island | K'gari | Magnetic Island | Lord Howe Island
+3 Great Ocean Road | Twelve Apostles | Grampians | Margaret River | Broome | Kakadu | Kimberley
+3 Hunter Valley | Barossa | Barossa Valley | Yarra Valley
+3 Jervis Bay | Port Stephens | Coffs Harbour | Port Macquarie | South Coast | Batemans Bay
+3 Daintree | Mission Beach
+3 Monaco | Monte Carlo | Malta | Cyprus | Sicily | Sardinia | Amalfi Coast | Capri | Lake Como | Cinque Terre
+3 Prague | Budapest | Kraków | Krakow | Czech Republic | Hungary | Poland
+3 Turkey | Türkiye | Istanbul | Cappadocia | Gallipoli
+3 Israel | Jordan | Petra
+3 Cambodia | Angkor Wat | Siem Reap | Laos | Luang Prabang | Myanmar
+3 Nepal | Kathmandu | Everest | Bhutan
+3 Taiwan | Taipei
+3 Mauritius | Seychelles | Zanzibar | Madagascar
+3 Tanzania | Serengeti | Kilimanjaro | Botswana | Okavango
+3 Costa Rica | Panama | Galápagos | Galapagos | Ecuador
+3 Alaska | Yellowstone | Grand Canyon | Yosemite | Niagara Falls
+3 Disneyland Hong Kong | Legoland
+6 Tristan da Cunha :: The most remote inhabited island on Earth, in the South Atlantic. There is no airport, so visitors must sail for about six days from Cape Town.
+x Home | Work | School | Office :: That is where you go when the holiday is over!
+x Holiday | Vacation | Hotel | Airport :: Where? The deep wants a place.

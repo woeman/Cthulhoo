@@ -1,0 +1,73 @@
+id: words-for-bad
+text: Name a word that means "bad".
+category: language
+flavor: Some things rot slowly in the dark, and some were never good to begin with. The deep has met both.
+rules: Any adjective meaning bad or poor, from everyday words to slang.
+---
+1 Terrible | Terible | Terrable | Terrbile
+1 Awful | Awfull | Aweful
+1 Horrible | Horible | Horrable | Horrid
+1 Dreadful | Dredful | Dreadfull
+1 Poor | Pour | Poorly
+1 Rubbish | Rubish | Garbage | Trash | Trashy | Junk
+1 Rotten | Roten | Rotton
+1 Lousy | Lousey | Lowsy
+1 Crummy | Crumby | Crumy
+2 Nasty | Narsty
+2 Shocking | Shockin
+2 Atrocious | Atrotious | Atroshus
+2 Appalling | Appaling | Apalling
+2 Abysmal | Abismal | Abysmall
+2 Woeful | Woefull | Wofull
+2 Naughty | Naughtie | Norty
+2 Wicked | Wiked
+2 Evil | Evill
+2 Inferior | Inferiour
+2 Substandard | Sub-standard | Sub par | Subpar | Below par
+2 Unpleasant | Unplesant
+2 Faulty | Defective | Broken | Busted
+2 Pathetic | Pathetik
+2 Useless | Usless | Hopeless
+2 Dire | Diabolical | Diabolic
+2 Ghastly | Gastly
+2 Hideous | Hidious
+2 Unacceptable | Unacceptible
+2 Second-rate | Second rate | Third-rate | Third rate
+2 Mediocre | Medicore | Average
+2 Disappointing | Dissapointing | Disapointing
+2 Dodgy | Dodgey | Shonky | Shoddy | Shodd
+2 Mouldy | Moldy | Off | Gone off | Spoiled | Spoilt
+2 Wrong | Rong
+2 Harmful | Damaging | Hurtful
+3 Pants | Pony | Ropey | Ropy | Naff | Duff
+3 Sucky | Sucks | Stinks | Stinky | Lame
+3 Wack | Whack | Janky | Jank | Mid
+3 Cheap | Cheap and nasty | Tacky | Tatty | Tinny
+3 Feeble | Weak | Flimsy | Lacklustre | Lackluster
+3 Sorry | Sad | Pitiful | Pitiable | Lamentable | Deplorable
+3 Unsatisfactory | Inadequate | Deficient | Wanting
+3 Poor-quality | Low-quality | Low-grade | Bottom-shelf | Cut-rate
+3 Gross | Disgusting | Revolting | Vile | Foul | Repulsive | Yucky | Icky
+3 Wretched | Miserable | Abominable | Execrable | Egregious | Heinous
+3 Detrimental | Injurious | Deleterious | Pernicious | Noxious | Toxic
+3 Wicked-bad | Baddie | Baddy | Bad egg
+3 Rank | Rancid | Putrid | Off-colour
+3 Malicious | Villainous | Sinister | Mean | Cruel | Vicious
+3 Unfavourable | Unfavorable | Adverse | Unfortunate | Unlucky | Ill
+3 Grim | Bleak | Dismal | Gloomy
+3 Corrupt | Crooked | Bent | Dishonest
+3 Mischievous | Mischevious | Cheeky | Disobedient | Badly behaved
+3 Unwell | Sick | Crook
+3 Ugly | Unsightly
+3 Severe | Serious | Grave
+3 Not good | No good | Not great | Not nice | Not up to scratch | Not up to much
+3 Shabby | Scrappy | Sloppy | Slipshod | Slapdash | Botched
+3 Bush-league | Amateurish | Half-baked
+3 Hellish | Infernal | Nightmarish
+3 Unpalatable | Inedible | Unfit
+3 Rough | Grotty | Manky
+3 Iffy | Suss | Sus | Questionable | Dubious
+3 Bad news | Not flash | No great shakes
+6 Bodgie | Bodgy :: Australian slang for shoddy or fake, as in a bodgie repair job; probably from British "bodge", meaning to botch something.
+6 Pessimal :: The exact opposite of "optimal": the worst possible, a word coined by mathematicians and still used in computer science.
+x Bad | Good | Great | Excellent | Nice :: That is the word itself, or its opposite.

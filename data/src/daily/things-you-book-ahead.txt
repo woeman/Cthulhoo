@@ -1,0 +1,74 @@
+id: things-you-book-ahead
+text: Name something you often book or reserve ahead of time.
+category: misc
+flavor: Reserved for one, at a table by the dark water. The deep never forgets a reservation.
+rules: Anything people commonly reserve or set up a time for in advance, from tables to trips.
+---
+1 Restaurant | Restaurant table | Table | Dinner reservation | Resturant | Restraunt | Restaurant booking | Dinner
+1 Flight | Flights | Plane ticket | Plane tickets | Airline ticket | Plane | Plane flight | Airfare
+1 Hotel | Hotel room | Hotels | Room | Motel | Motel room | Accommodation | Accomodation | Hotle
+1 Doctor | Doctor's appointment | Doctors appointment | GP | GP appointment | Doctor appointment | Docter | Medical appointment
+1 Haircut | Hairdresser | Hair appointment | Barber | Hair cut | Hairdressers | Haircutt
+1 Holiday | Holidays | Vacation | Trip | Getaway | Holiday package | Package holiday
+1 Dentist | Dentist appointment | Dental appointment | Dentists | Check-up | Checkup
+1 Concert | Concert tickets | Concert ticket | Gig | Gig tickets | Show
+1 Movie | Movie tickets | Movies | Cinema | Cinema tickets | Film | Movie ticket
+2 Taxi | Cab | Uber | Rideshare | Ride share | Airport transfer | Shuttle | Taxy
+2 Train | Train ticket | Train tickets | Train seat | Sleeper train
+2 Cruise | Cruises | Cruise ship | Cruse
+2 Campsite | Camping spot | Camping site | Camp site | Camping | Campground | Caravan park
+2 Theatre | Theatre tickets | Theater | Musical | Play | Musical tickets | Ballet | Opera
+2 Hire car | Rental car | Car hire | Car rental | Rent a car | Hire a car
+2 Massage | Spa | Spa day | Facial | Day spa
+2 Tour | Tours | Guided tour | Day tour | Bus tour | Walking tour
+2 Venue | Function room | Hall | Function venue | Reception venue
+2 Wedding | Wedding venue | Wedding photographer | Celebrant | Wedding band
+2 Party | Birthday party | Party venue | Kids party | Party room
+2 Tennis court | Court | Squash court | Basketball court | Netball court
+2 Golf | Tee time | Tee off time | Round of golf | Golf game
+2 Vet | Vet appointment | Vets | Vet visit
+2 Physio | Physiotherapist | Physiotherapy | Chiro | Chiropractor | Osteo | Osteopath
+2 Driving test | Driving lesson | Driving lessons | Driver's test | Licence test | License test
+2 Car service | Service | Mechanic | Car repair | Rego check | Pink slip | Roadworthy
+2 Nails | Manicure | Nail appointment | Pedicure | Nail salon | Mani pedi
+2 Sports match | Footy tickets | Game tickets | Match tickets | Sporting event | Grand final tickets
+2 Airbnb | Holiday house | Holiday home | Holiday rental | Beach house | Cabin | Cottage | Shack
+2 Cooking class | Class | Lesson | Lessons | Classes | Yoga class | Gym class | Dance class | Swimming lessons
+2 Babysitter | Nanny | Childcare | Day care | Daycare | Before school care | Vacation care
+2 Tradesman | Tradie | Plumber | Electrician | Builder
+2 Eye test | Optometrist | Eye check | Glasses fitting
+2 Theme park | Theme park tickets | Zoo | Zoo tickets | Aquarium | Museum | Museum tickets | Gallery | Escape room
+2 Seat | Seats | Aisle seat | Window seat | Seat on a plane
+2 Ferry | Ferry ticket | Boat | Boat trip | Boat ride | Whale watching
+3 Bus ticket | Coach | Coach ticket | Long distance bus
+3 Parking | Car park | Parking spot | Airport parking | Parking space
+3 Hospital | Surgery | Operation | Hospital bed | Scan | X-ray | Ultrasound | Blood test
+3 Vaccination | Vaccine | Flu shot | Jab | Immunisation | Immunization | Booster
+3 Hot air balloon | Balloon ride | Scenic flight | Helicopter ride | Skydive | Skydiving | Bungee jump
+3 Ski trip | Ski lessons | Ski hire | Ski lodge | Snow trip | Lift pass
+3 Removalist | Removalists | Moving truck | Movers | Removal van | Moving van
+3 Meeting | Meeting room | Conference room | Job interview | Interview
+3 Conference | Conference ticket | Seminar | Workshop | Course
+3 Photographer | Photo shoot | Family photos | Photoshoot
+3 Caterer | Catering | Cake | Birthday cake | Wedding cake
+3 DJ | Band | Entertainer | Clown | Magician | Jumping castle | Bouncy castle
+3 Limo | Limousine | Wedding car | Formal car
+3 Lawyer | Solicitor | Accountant | Tax agent | Financial adviser | Financial advisor
+3 Counsellor | Counselor | Psychologist | Therapist | Therapy
+3 Tattoo | Tattoo appointment | Tattoo artist | Piercing | Ear piercing
+3 Pet sitter | Dog sitter | Kennel | Kennels | Cattery | Dog walker | Dog groomer | Grooming
+3 Cleaner | Cleaners | Carpet cleaning | House cleaner | Window cleaner
+3 Exam | Test | Sitting an exam | Citizenship test
+3 Passport appointment | Passport interview | Visa appointment | Visa | Embassy appointment
+3 Library book | Library hold | Reserve a book | Library reservation
+3 Room at school | Library room | Study room | Music room | Practice room
+3 Barbecue area | BBQ area | Picnic shelter | Picnic area | Rotunda
+3 Kayak | Kayak hire | Bike hire | Boat hire | Surf lesson | Surf lessons
+3 High tea | Brunch | Lunch | Christmas lunch | Christmas party | Work party
+3 Cabin on a ship | Cabin berth | Berth | Sleeper | Sleeping car
+3 Glamping | Safari | Safari tent | Lodge | Resort | Bed and breakfast | B&B | Hostel
+3 Driving range | Mini golf | Putt putt | Bowling | Bowling lane | Laser tag | Go karts | Go-karts
+3 Polling booth | Postal vote | Early voting
+3 Delivery | Delivery slot | Click and collect | Grocery delivery | Home delivery
+6 Wake-up call | Wake up call :: Many hotels still let you book a morning phone call to your room, a service that dates back to hotel switchboard operators.
+x Ticket | Tickets | Booking | Reservation | Appointment book :: That is what you make, not what you book. Book what?

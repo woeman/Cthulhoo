@@ -1,0 +1,90 @@
+id: kitchen-measurements
+text: Name a measurement or amount used in recipes.
+category: food
+flavor: A pinch of salt, a cup of brine, a dash of something dark. The old recipes down here are never written down.
+rules: Any unit, measure or everyday amount a recipe might ask for, from cups and grams to a pinch or a knob.
+---
+1 Cup | Cups | Cupful | Half a cup | Half cup | Quarter cup | Third of a cup
+1 Teaspoon | Teaspoons | Tsp | Tea spoon | Teaspoonful | Half a teaspoon
+1 Tablespoon | Tablespoons | Tbsp | Tbs | Table spoon | Tablespoonful
+1 Gram | Grams | Gramme | Grammes | G | Gm
+1 Pinch | Pinches | Pinch of salt
+1 Kilogram | Kilograms | Kilo | Kilos | Kg | Kilogramme
+1 Millilitre | Millilitres | Milliliter | Milliliters | Ml | Mls
+1 Litre | Litres | Liter | Liters | L
+1 Dash | Dashes | A dash
+2 Ounce | Ounces | Oz
+2 Pound | Pounds | Lb | Lbs
+2 Pint | Pints | Half a pint
+2 Fluid ounce | Fluid ounces | Fl oz
+2 Handful | Handfuls | A handful
+2 Knob | Knob of butter | Knobs
+2 Splash | Splashes | A splash
+2 Drop | Drops | A few drops
+2 Sprinkle | A sprinkle | Sprinkling
+2 Dollop | Dollops | A dollop
+2 Clove | Cloves | Clove of garlic
+2 Sprig | Sprigs | Sprig of rosemary
+2 Bunch | Bunches | Bunch of parsley
+2 Stick | Stick of butter | Sticks
+2 Slice | Slices
+2 Scoop | Scoops
+2 Can | Cans | Tin | Tins
+2+ Packet / Packets / Pack | Sachet / Sachets
+2 Smidgen | Smidge | Smidgeon | Smidgin
+2 Dessertspoon | Dessert spoon | Dessertspoons | Dsp
+2 Heaped teaspoon | Heaped spoon | Heaped tablespoon | Heaping teaspoon | Rounded teaspoon
+2 Level teaspoon | Level spoon | Level tablespoon | Level cup
+2 Gallon | Gallons
+2 Quart | Quarts
+2 Squeeze | Squeeze of lemon
+2 Glug | Glugs | A glug
+2 To taste | Salt to taste
+2 Stalk | Stalks | Stick of celery
+2+ Piece / Pieces | Chunk / Chunks
+2 Mug | Mugful | Mugs
+2 Bowl | Bowlful | Bowls
+2 Spoonful | Spoonfuls
+3 Rasher | Rashers
+3 Pat | Pats | Pat of butter
+3 Shot | Shots
+3 Jigger | Jiggers
+3 Cube | Cubes
+3 Leaf | Leaves
+3+ Head / Head of lettuce / Head of garlic | Bulb / Bulb of garlic
+3+ Ear / Ear of corn | Cob
+3 Thumb | Thumb of ginger | Thumb-sized piece
+3 Fillet | Fillets
+3 Sheet | Sheets | Sheet of pastry
+3+ Grind / Grinds / A few grinds | Twist / Twist of pepper | Crack of pepper
+3 Wedge | Wedges | Wedge of lemon
+3 Zest | Zest of a lemon
+3 Punnet | Punnets
+3+ Teacup / Teacupful | Breakfast cup | Coffee cup
+3+ Glass / Glassful | Wineglass / Wineglassful
+3+ Coffee spoon / Coffeespoon
+3 Drizzle | A drizzle
+3 Gill | Gills
+3 Dram | Drams
+3+ Peck | Bushel
+3+ Centilitre / Centilitres / Cl | Decilitre / Decilitres / Dl
+3 Milligram | Milligrams | Mg
+3+ Celsius / Degrees Celsius / Degrees | Fahrenheit / Degrees Fahrenheit | Gas mark
+3+ Serving / Servings / Serve / Serves | Portion / Portions | Helping
+3+ Batch / Batches | Dozen / Half a dozen | Baker's dozen
+3 Scant | Scant cup | Scant teaspoon
+3+ Hint / A hint | Touch / A touch | Trace
+3+ Splosh | Splodge | Blob
+3+ Tad / A tad | A little / Bit / A bit
+3 Thimble | Thimbleful
+3 Ladle | Ladleful | Ladlefuls
+3+ Carton / Cartons | Bottle / Bottles | Jar / Jars
+3+ Tub / Tubs | Pot / Pots
+3 Loaf | Loaves
+3+ Block / Block of chocolate | Bar | Square / Squares
+3 Strand | Strands | Threads
+3 Shake | Shakes | A few shakes
+3+ Stone / Stones | Hundredweight | Microgram / Micrograms
+6 Saltspoon | Salt spoon :: An old recipe measure, about a quarter of a teaspoon, named after the tiny spoons once set beside open salt cellars at the table.
+6 Go | Gou :: A traditional Japanese measure, about 180 ml; rice cookers in Japan still use it, and the cup that comes with them holds one go.
+x Recipe | Spoon | Scales | Measuring cup | Measuring jug :: That is the recipe or the gear, not the amount.

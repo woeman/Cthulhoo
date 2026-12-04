@@ -1,0 +1,339 @@
+# Name a TV series that was on air in the 1990s.
+
+Question id: `nineties-tv-shows` · category: culture · source: `data/daily-more.json`
+
+Rules: Any television series from any country that screened new episodes at some point between 1990 and 1999.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (309 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- Friends — Freinds
+- The Simpsons — The Simsons
+- Seinfeld — Seinfield
+- The Fresh Prince of Bel-Air — Fresh Prince
+- Neighbours — Neighbors
+- Home and Away
+- Full House
+- Saved by the Bell
+- Mr. Bean
+- Frasier — Fraser
+- The X-Files
+- Buffy the Vampire Slayer — Buffy
+
+### Tier 2: common (255)
+
+- Bananas in Pyjamas — Bananas in Pajamas
+- The Wiggles
+- Play School
+- Hi-5 — Hi Five
+- Round the Twist
+- Heartbreak High
+- Blue Heelers — Blue Healers
+- Water Rats
+- Hey Dad..!
+- A Country Practice
+- Police Rescue
+- Sale of the Century
+- Wheel of Fortune
+- Hey Hey It's Saturday
+- Australia's Funniest Home Video Show — Funniest Home Videos | AFHV
+- Gladiators — Australian Gladiators | Gladiators UK | American Gladiators
+- Burke's Backyard
+- Better Homes and Gardens
+- Getaway
+- The Late Show — The Late Show (Australian)
+- Frontline
+- Good News Week
+- Full Frontal
+- Seachange
+- Halifax f.p.
+- All Saints
+- Stingers
+- Ocean Girl
+- Spellbinder
+- Lift Off
+- Totally Wild
+- Cheez TV — Cheese TV
+- Agro's Cartoon Connection — Agro
+- Blinky Bill — The Adventures of Blinky Bill
+- Mission Top Secret
+- The Girl from Tomorrow
+- Johnson and Friends
+- Fat Cat and Friends — Here's Fat Cat
+- Mr Squiggle — Mr Squiggle and Friends
+- Comedy Company
+- Fast Forward
+- Pugwall — Pugwall's Summer
+- Absolutely Fabulous — Ab Fab
+- Red Dwarf
+- Only Fools and Horses
+- Keeping Up Appearances
+- The Vicar of Dibley
+- Men Behaving Badly
+- Father Ted
+- Goodnight Sweetheart
+- Birds of a Feather
+- The Thin Blue Line
+- The Bill
+- Heartbeat
+- Casualty
+- EastEnders
+- Coronation Street — Corrie
+- Emmerdale
+- Brookside
+- Byker Grove
+- Grange Hill
+- Art Attack
+- Teletubbies — Teletubbys
+- Tots TV
+- Rosie and Jim
+- Bob the Builder
+- Fireman Sam
+- Postman Pat
+- Thomas the Tank Engine & Friends — Thomas the Tank Engine | Thomas and Friends
+- Noddy's Toyland Adventures — Noddy
+- Animals of Farthing Wood
+- The Queen's Nose
+- Goosebumps
+- Are You Afraid of the Dark?
+- Rugrats
+- Hey Arnold!
+- Doug
+- Rocko's Modern Life
+- The Ren & Stimpy Show — Ren and Stimpy
+- Animaniacs
+- Pinky and the Brain
+- Tiny Toon Adventures — Tiny Toons
+- Batman: The Animated Series
+- X-Men: The Animated Series — X-Men cartoon
+- Spider-Man: The Animated Series — Spider-Man cartoon
+- Teenage Mutant Ninja Turtles — Ninja Turtles | TMNT
+- Mighty Morphin Power Rangers — Power Rangers | Power Rangers Zeo | Power Rangers Turbo
+- Captain Planet and the Planeteers — Captain Planet
+- Dexter's Laboratory — Dexter's Lab
+- The Powerpuff Girls
+- Johnny Bravo
+- Cow and Chicken
+- Ed, Edd n Eddy — Ed Edd and Eddy
+- Courage the Cowardly Dog
+- CatDog
+- The Angry Beavers
+- The Wild Thornberrys
+- SpongeBob SquarePants — Spongebob
+- Arthur
+- The Magic School Bus
+- Bill Nye the Science Guy — Bill Nye
+- Recess
+- Pepper Ann
+- DuckTales
+- Darkwing Duck
+- TaleSpin
+- Chip 'n Dale: Rescue Rangers — Rescue Rangers
+- Gargoyles
+- Goof Troop
+- Timon & Pumbaa
+- Aladdin cartoon — Aladdin TV series
+- Sailor Moon
+- Dragon Ball Z — DBZ
+- Pokémon — Pokemon anime
+- Digimon — Digimon Adventure
+- Beast Wars — Beast Wars: Transformers
+- Sonic the Hedgehog cartoon — Adventures of Sonic the Hedgehog | Sonic Underground
+- Captain N
+- Bobby's World
+- The Tick
+- ReBoot
+- Beetlejuice cartoon — Beetlejuice
+- Earthworm Jim
+- Biker Mice from Mars
+- Street Sharks
+- Swat Kats
+- Sabrina the Teenage Witch — Sabrina
+- Sister, Sister
+- Boy Meets World
+- Family Matters
+- Step by Step
+- Home Improvement
+- Roseanne
+- Married... with Children
+- The Nanny
+- Mad About You
+- Everybody Loves Raymond
+- 3rd Rock from the Sun — Third Rock from the Sun
+- Will & Grace
+- Dharma & Greg
+- Ally McBeal
+- Just Shoot Me!
+- Spin City
+- NewsRadio
+- King of the Hill
+- That '70s Show
+- Futurama
+- Family Guy
+- South Park
+- The Wonder Years
+- Blossom
+- Doogie Howser, M.D. — Doogie Howser
+- Clarissa Explains It All — Clarissa
+- Kenan & Kel
+- All That
+- Moesha
+- Cheers
+- Murphy Brown
+- Wings
+- Coach
+- Night Court
+- Designing Women
+- The Golden Girls
+- Murder, She Wrote
+- Diagnosis: Murder
+- Walker, Texas Ranger
+- Baywatch — Baywatch Nights
+- Beverly Hills, 90210 — 90210
+- Melrose Place
+- Party of Five
+- Dawson's Creek
+- Felicity
+- Charmed
+- Angel
+- Roswell
+- 7th Heaven — Seventh Heaven
+- Touched by an Angel
+- Dr. Quinn, Medicine Woman — Dr Quinn
+- Xena: Warrior Princess — Xena
+- Hercules: The Legendary Journeys — Hercules
+- Star Trek: The Next Generation — Star Trek TNG | The Next Generation
+- Star Trek: Deep Space Nine — Deep Space Nine | DS9
+- Star Trek: Voyager
+- Babylon 5
+- Quantum Leap
+- Stargate SG-1 — Stargate
+- Sliders
+- Lois & Clark: The New Adventures of Superman — Lois and Clark
+- Twin Peaks
+- Northern Exposure
+- Picket Fences
+- ER
+- Chicago Hope
+- NYPD Blue
+- Law & Order
+- Homicide: Life on the Street
+- The Sopranos
+- Oz
+- The West Wing
+- Sex and the City
+- Due South
+- Degrassi High
+- Highlander: The Series — Highlander
+- Sweet Valley High
+- California Dreams
+- Hang Time
+- Who Wants to Be a Millionaire?
+- The Crystal Maze
+- You've Been Framed
+- America's Funniest Home Videos
+- Jerry Springer — The Jerry Springer Show
+- The Oprah Winfrey Show — Oprah
+- The Ricki Lake Show — Ricki Lake
+- The Rosie O'Donnell Show — Rosie O'Donnell
+- Late Show with David Letterman — David Letterman | Letterman
+- The Tonight Show with Jay Leno — Jay Leno
+- Saturday Night Live — SNL
+- MADtv
+- In Living Color
+- Unsolved Mysteries
+- Rescue 911
+- The Real World
+- Pingu
+- Barney & Friends — Barney
+- Shining Time Station
+- Mister Rogers' Neighborhood — Mr Rogers Neighborhood | Mister Rogers
+- Sesame Street
+- The Muppets Tonight
+- Bear in the Big Blue House
+- Blue's Clues
+- Wishbone
+- Zoboomafoo
+- Kratts' Creatures
+- Reading Rainbow
+- Ghostwriter
+- Where in the World Is Carmen Sandiego? — Carmen Sandiego
+- Eerie, Indiana
+- The Secret World of Alex Mack — Alex Mack
+- Salute Your Shorts
+- The Adventures of Pete & Pete — Pete and Pete
+- Hey Dude
+- Legends of the Hidden Temple
+- Double Dare — Family Double Dare
+- Nickelodeon GUTS — GUTS
+- Figure It Out
+- Animorphs
+- Healthy, Wealthy and Wise
+- One Foot in the Grave
+- A Current Affair — ACA
+- 60 Minutes — Sixty Minutes
+- Earth 2
+- The Steve Harvey Show
+- Lamb Chop's Play-Along
+- The Little Mermaid TV series — The Little Mermaid cartoon
+- The Big Breakfast
+
+### Tier 3: known to fans (41)
+
+- Mother and Son
+- The Flying Doctors
+- G.P.
+- E Street
+- Paradise Beach
+- Pacific Drive
+- Echo Point
+- Breakers
+- Wildside
+- Murder Call
+- Phoenix
+- Janus
+- Snowy River: The McGregor Saga — Snowy River
+- Big Sky
+- Thunderstone
+- Ship to Shore
+- The Genie from Down Under
+- The Ferals
+- Crash Zone
+- Sky Trackers
+- Escape from Jupiter
+- Mirror, Mirror
+- Bony
+- The Footy Show
+- The Midday Show — Midday
+- Our House
+- Burgo's Catch Phrase — Catch Phrase
+- Man O Man
+- The Big Arvo
+- Here's Humphrey
+- Ready Steady Cook
+- Beyond 2000
+- Quantum
+- Today Tonight
+- Club Buggery
+- The Panel
+- The Games
+- The Adventures of Skippy
+- Family Feud — Family Feud Australia
+- Who Dares Wins
+- The Price Is Right
+
+### Tier 6: rare jackpots (1)
+
+- Halfway Across the Galaxy and Turn Left
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Bluey | Stranger Things | The Office US | Breaking Bad | Game of Thrones | Paw Patrol | Peppa Pig — "That started well after 1999. Still in the future when the nineties ended."
+- Fawlty Towers | Happy Days | MASH | The Brady Bunch | Skippy the Bush Kangaroo | Gilligan's Island — "Finished well before 1990. Reruns don't count."
