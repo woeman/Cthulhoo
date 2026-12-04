@@ -6,7 +6,7 @@ Rules: Any named national economic programme, reform or doctrine from history, s
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (302 answers)
+## Accepted now (373 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,7 +16,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marshall Plan — European Recovery Program | European Recovery Programme | Marshal Plan | Marshall Aid | ERP
 - Five-Year Plan — Five-Year Plans | First Five-Year Plan | Stalin's Five-Year Plan | Soviet Five-Year Plan | Piatiletka
 - Great Leap Forward — Great Leap | Mao's Great Leap Forward
-- Reaganomics — Reagan economics | Trickle-down | Trickle down economics | Supply-side economics | Supply side | Reaganonmics
+- Reaganomics — Reagan economics | Trickle-down | Trickle down economics | Supply-side economics | Supply side | Reaganonmics | Voodoo economics | Laffer curve
 - Thatcherism — Thatcher's reforms | Privatisation | Privatization | Thatcherite reforms | Thatcher privatisation
 
 ### Tier 2: common (117)
@@ -52,8 +52,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - End of the gold standard
 - Bimetallism
 - Silver standard
-- Keynesianism — Keynesian economics | Keynesian
-- Monetarism — Monetarist
+- Keynesianism — Keynesian economics | Keynesian | Keynes | John Maynard Keynes
+- Monetarism — Monetarist | Milton Friedman | Friedman
 - Laissez-faire
 - Free trade
 - Mercantilism
@@ -139,7 +139,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Reconstruction and Development Programme — RDP
 - GEAR
 
-### Tier 3: known to fans (177)
+### Tier 3: known to fans (246)
 
 - Josephine reforms
 - Physiocracy
@@ -204,7 +204,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nixon price controls — Wage and price controls
 - Volcker rule
 - Cash for Clunkers
-- Paycheck Protection Program — PPP loans
+- Paycheck Protection Program — PPP loans | PPP
 - CARES Act
 - NAFTA — North American Free Trade Agreement
 - USMCA
@@ -259,7 +259,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Future Made in Australia
 - NDIS — National Disability Insurance Scheme
 - Whitlam tariff cut — 25 per cent tariff cut
-- Bank nationalisation
+- Bank nationalisation — Bank nationalization
 - Post-war reconstruction
 - Premiers' Plan
 - Lang Plan
@@ -318,6 +318,80 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Distributism
 - Social credit — Douglas social credit
 - Austrian economics
+- One Big Beautiful Bill — One Big Beautiful Bill Act | Big Beautiful Bill
+- Build Back Better
+- Department of Government Efficiency — DOGE
+- Obamanomics
+- Atmanirbhar Bharat
+- Digital India
+- Western Development — Go West campaign
+- Positive non-interventionism
+- Ten Major Construction Projects
+- Fujishock
+- Byungjin
+- Balcerowicz Plan
+- Loans for shares
+- Voucher privatisation — Voucher privatization
+- Erdoganomics
+- Structural adjustment — Structural Adjustment Programme | Structural Adjustment Program
+- Israeli stabilization plan — 1985 Economic Stabilization Plan
+- Arusha Declaration
+- Mahalanobis model — Nehru-Mahalanobis model
+- Garibi Hatao
+- MGNREGA — NREGA | Rural employment guarantee
+- Jan Dhan Yojana — Jan Dhan
+- Bank War
+- Report on Manufactures
+- Sherman Antitrust Act — Sherman Act
+- Colombo Plan
+- Point Four Program — Point Four
+- Alliance for Progress
+- Molotov Plan
+- Comecon
+- Virgin Lands Campaign — Virgin Lands
+- Mississippi Scheme — Mississippi Bubble | John Law's System
+- South Sea Scheme — South Sea Bubble
+- Great Debasement
+- Coinage Act of 1873 — Crime of '73
+- Assignats
+- Law of the Maximum — General Maximum
+- Turgot reforms
+- Stein-Hardenberg reforms — Prussian reforms
+- Zollverein
+- Self-Strengthening Movement
+- GATT — General Agreement on Tariffs and Trade
+- Trans-Pacific Partnership — TPP | CPTPP
+- European Free Trade Association — EFTA
+- Swedish model — Nordic model | Rehn-Meidner model
+- Folkhemmet — People's Home
+- Oil fund — Government Pension Fund Global | Norwegian oil fund
+- Flexicurity
+- Polder model — Wassenaar Agreement
+- Debt brake — Schuldenbremse
+- Kurzarbeit — Short-time work
+- Energiewende
+- Black Wednesday
+- Campbell Report
+- Wallis Inquiry
+- Future Fund
+- Fair Work Act — Fair Work
+- Robodebt
+- Free TAFE
+- Paid Parental Leave
+- Negative gearing
+- Capital gains tax discount — CGT discount
+- Franking credits — Dividend imputation
+- Snowy 2.0 — Snowy Hydro 2.0
+- National Broadband Network — NBN
+- Murray-Darling Basin Plan
+- Sale of Telstra — Telstra privatisation
+- KiwiSaver
+- Working for Families
+
+### Tier 4: obscure (2)
+
+- Celtic Tiger
+- Domesday Book
 
 ### Tier 6: rare jackpots (2)
 

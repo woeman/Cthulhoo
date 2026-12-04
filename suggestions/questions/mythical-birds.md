@@ -6,14 +6,14 @@ Rules: Any mythical, legendary or fictional bird or bird creature, or a famous n
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (190 answers)
+## Accepted now (365 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
 - Phoenix — Pheonix | Fenix | Fawkes | Phenix
-- Thunderbird — Thunderbirds
+- Thunderbird — Thunderbirds | Frank the Thunderbird
 - Griffin — Gryphon | Griffon | Gryffin
 - Big Bird
 - Tweety — Tweety Bird | Tweety Pie
@@ -26,11 +26,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (148)
 
 - Roc — Rukh | Rok | Rukh bird
-- Simurgh — Simorgh | Simurg
-- Garuda — Garula
+- Simurgh — Simorgh | Simurg | Saena | Senmurv | Senmurw
+- Garuda — Garula | Karura | Garuda Pancasila
 - Fenghuang — Chinese phoenix | Fung wong
 - Harpy — Harpies | Harpie
-- Siren — Sirens
+- Siren — Sirens | Syren
 - Stymphalian birds — Birds of Stymphalia
 - Huginn — Hugin | Odin's ravens
 - Muninn — Munin
@@ -38,7 +38,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ziz
 - Bennu — Benu
 - Anzû — Imdugud
-- Yatagarasu — Three-legged crow | Sanzuwu
+- Yatagarasu — Three-legged crow | Sanzuwu | Samjok-o | Samjogo | Jinwu | Golden crow | Sun crow
 - Firebird — Zhar-ptitsa
 - Alkonost
 - Sirin
@@ -55,10 +55,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hamsa
 - Ganda Bherunda — Gandaberunda
 - Raven — Raven the trickster
-- Owl of Athena — Athena's owl | Glaukopis
+- Owl of Athena — Athena's owl | Glaukopis | Owl of Minerva | Minerva's owl
 - Ibis of Thoth — Thoth's ibis
 - Horus
-- Chamrosh
+- Chamrosh — Chamrosh bird | Kamros
 - Huma — Huma bird
 - Anqa — Anka
 - Lightning bird — Impundulu
@@ -174,14 +174,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nigel the pelican — Nigel from Finding Nemo
 - Mine seagulls — Mine mine seagulls | Finding Nemo seagulls
 
-### Tier 3: known to fans (21)
+### Tier 3: known to fans (59)
 
 - Aethon
 - Ethon
 - Alerion
 - Allerion
 - Veðrfölnir
-- Gullinkambi
+- Gullinkambi — Goldcomb | Salgofnir
 - Fjalar
 - Víðópnir
 - Aves de Rhiannon — Birds of Rhiannon
@@ -197,8 +197,46 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Manaia
 - Gagana
 - Stratim
+- Spearow
+- Fearow
+- Doduo
+- Dodrio
+- Natu
+- Xatu
+- Murkrow
+- Honchkrow
+- Delibird
+- Skarmory
+- Taillow
+- Starly
+- Staravia
+- Pidove
+- Unfezant
+- Rufflet
+- Braviary
+- Vullaby
+- Mandibuzz
+- Fletchinder
+- Trumbeak
+- Rookidee
+- Corvisquire
+- Squawkabilly
+- Wattrel
+- Quaxly
+- Quaquaval
+- Archen
+- Archeops
+- Swablu
+- Altaria
+- Pidgeotto
+- Dartrix
+- Prinplup
+- Combusken
+- Yveltal
+- Hawlucha
+- Sigilyph
 
-### Tier 4: obscure (10)
+### Tier 4: obscure (147)
 
 - Feng
 - Luan
@@ -210,14 +248,152 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jiufeng — Nine-headed bird
 - Shang-Yang — Shangyang rainbird
 - Hō-ō
+- Eagle of Zeus — Aetos Dios | Zeus's eagle
+- Caucasian Eagle — Prometheus's eagle | Eagle of Prometheus
+- Peacock of Hera — Hera's peacock | Argus peacock
+- Swan maiden — Swan maidens
+- Children of Lir — Swans of Lir
+- Caer Ibormeith
+- Wild Swans
+- Pelican in her piety — Pelican in its piety
+- Ba bird
+- Chakora
+- Chataka
+- Kalavinka — Karyobinga
+- Karshipta
+- Rarog — Rarohg
+- Finist — Finist the Bright Falcon | Finist the Falcon
+- Itsumade
+- Onmoraki
+- Basan
+- Aosagibi
+- Chongming bird — Chongmingniao
+- Bar Juchne — Bar Yokhani
+- Milcham
+- Sankofa
+- Ngani-vatu
+- Halulu
+- Tlanuwa
+- Vucub Caquix — Seven Macaw
+- Muan bird
+- Chonchon — Tue tue
+- Oozlum bird — Ouzelum bird
+- Gillygaloo
+- Bunjil — Bunjil the eagle
+- Quetzalcoatl — Kukulkan | Feathered Serpent
+- Huitzilopochtli — Hummingbird of the South
+- Morrigan
+- Badb
+- Basilisk
+- Double-headed eagle — Two-headed eagle
+- Barnacle goose — Tree goose
+- Shantak — Shantak-bird | Shantaks
+- Byakhee — Byakhees
+- Occamy
+- Augurey — Irish phoenix
+- Fwooper
+- Diricawl
+- Jobberknoll
+- Snidget — Golden Snidget
+- Hermes the owl
+- Gwaihir — Great Eagles | Eagles of Manwe | Eagles of Middle-earth
+- Thorondor
+- Landroval
+- Meneldor
+- Crebain
+- Roac — Carc
+- Glimfeather
+- Mockingjay — Mockingjays
+- Jabberjay — Jabberjays
+- Jubjub bird — Jubjub
+- Chanticleer — Chauntecleer | Chantecler
+- Pertelote
+- Cock Robin — Who Killed Cock Robin
+- Mayzie — Mayzie the lazy bird
+- Gertrude McFuzz
+- Owl and the Pussycat
+- Kes
+- Edward the Emu
+- Albatross — Ancient Mariner's albatross | Albatross of the Ancient Mariner
+- Maltese Falcon
+- Flit
+- Diablo — Diaval
+- Wilbur the albatross
+- Gabble sisters — Abigail Gabble | Amelia Gabble
+- Ludwig Von Drake
+- Jose Carioca
+- Panchito Pistoles — Panchito
+- Gladstone Gander
+- Launchpad McQuack — Launchpad
+- Webby Vanderquack — Webby
+- Gyro Gearloose
+- Della Duck
+- Fethry Duck
+- Clara Cluck
+- Lady Kluck
+- Jungle Book vultures — Buzzie | Flaps | Ziggy
+- Mr Stork
+- Piper
+- Fowler
+- Bunty
+- Nigel the cockatoo
+- Rafael the toucan
+- Lord Shen — Shen
+- Master Crane
+- Mr Ping
+- Cody Maverick
+- Valiant
+- Soren
+- Ezylryb
+- Nyra
+- Kludd
+- Guardians of Ga'Hoole
+- Junior the stork
+- Paulie
+- Count Duckula — Duckula
+- Henery Hawk
+- Plucky Duck
+- Beaky Buzzard
+- Yakky Doodle
+- Heckle and Jeckle — Heckle | Jeckle
+- Baby Huey
+- Super Chicken
+- Yankee Doodle Pigeon
+- Sam Eagle
+- Camilla the Chicken
+- Mordecai
+- Birdperson
+- Rod Hull's Emu
+- Sonny the Cuckoo Bird — Sonny the Cuckoo
+- Aflac Duck
+- Cornelius Rooster — Cornelius
+- Pigeon from Mo Willems — Don't Let the Pigeon Drive the Bus
+- Flappy Bird
+- Untitled Goose — Untitled Goose Game | Horrible goose
+- Blathers
+- Celeste the owl
+- Revali
+- Teba
+- Kass
+- Medli
+- Tulin
+- Cucco — Cuccos
+- Dyna Blade
+- King Dedede
+- Clockwerk
+- Duck Hunt duck
+- Aarakocra
+- Kenku
+- Owlbear
 
 ### Tier 6: rare jackpots (1)
 
 - Cinnamologus — Cinnamon bird
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Bird | Eagle | Crow | Parrot | Magpie — "That is a real bird, not a creature of legend. Name one with a story."
+- Bird | Eagle | Crow | Parrot | Magpie | Robin | Sparrow | Seagull | Kookaburra | Emu | Cockatoo | Galah | Ostrich | Chicken | Turkey | Vulture | Hummingbird | Woodpecker | Toucan | Blackbird | Kingfisher | Heron | Budgie | Hawk — "That is a real bird, not a creature of legend. Name one with a story."
 - Pterodactyl | Pteranodon | Archaeopteryx — "A real prehistoric animal, not a myth, diver."
+- Sylvester | Sylvester the cat — "The cat who chases the bird, not the bird."

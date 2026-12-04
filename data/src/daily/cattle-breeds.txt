@@ -5,22 +5,22 @@ flavor: Horns, humps and a lot of grass. The deep has only sea cows, and they do
 rules: Any breed of domestic cattle, beef or dairy, by its name.
 ---
 1 Angus | Aberdeen Angus | Black Angus | Red Angus | Angus beef | Certified Angus
-1 Hereford | Herefords | Polled Hereford | Black Hereford | Herford
+1 Hereford | Herefords | Polled Hereford | Black Hereford | Herford | Poll Hereford
 1 Holstein | Friesian | Holstein Friesian | Holstein-Friesian | Holstein cow | Friesian cow | British Friesian
 1 Jersey | Jerseys | Jersey cow
-1 Wagyu | Kobe | Kobe beef | Wagyu beef | Japanese Black | Kuroge Washu | Waygu | Wagu | Matsusaka | Japanese Brown | Akaushi
+1 Wagyu | Kobe | Kobe beef | Wagyu beef | Japanese Black | Kuroge Washu | Waygu | Wagu | Matsusaka | Japanese Brown | Akaushi | Tajima | Hida beef | Omi beef | Japanese Shorthorn | Japanese Polled | Australian Wagyu | Red Wagyu
 2 Brahman | Brahmin | American Brahman | Brahma
-2 Highland | Highland cattle | Scottish Highland | Hairy coo | Highland cow | Highland coo | Hieland coo | Kyloe | Heelan coo
+2 Highland | Highland cattle | Scottish Highland | Hairy coo | Highland cow | Highland coo | Hieland coo | Kyloe | Heelan coo | Hairy cow
 2 Charolais | Charolaise | Charlois
 2 Limousin | Limousine
-2 Shorthorn | Durham | Beef Shorthorn | Dairy Shorthorn | Milking Shorthorn
+2 Shorthorn | Durham | Beef Shorthorn | Dairy Shorthorn | Milking Shorthorn | Polled Shorthorn
 2 Simmental | Fleckvieh | Simmenthal
 2 Guernsey | Guernsey cow
 2 Texas Longhorn | Longhorn | Longhorns
 2 Murray Grey | Murray Gray
 2 Droughtmaster
 2 Santa Gertrudis
-2 Brangus | Black Brangus
+2 Brangus | Black Brangus | Australian Brangus
 2 Belted Galloway | Galloway | Beltie
 2 Dexter | Irish Dexter
 2 Ayrshire
@@ -80,12 +80,15 @@ rules: Any breed of domestic cattle, beef or dairy, by its name.
 3~ Yak :: A cousin of cattle, kept like cattle in the Himalayas. The deep lets it graze.
 3~ Water buffalo | Buffalo :: A cousin of cattle, kept like cattle in much of Asia. The deep allows it.
 3~ Beefalo :: Part bison, part cow. The deep lets it in.
-x Cow | Cows | Cattle | Bull | Steer | Heifer | Calf | Ox | Dairy | Beef :: Which breed? The deep wants a name.
+x Cow | Cows | Cattle | Bull | Steer | Heifer | Calf | Ox | Dairy | Beef | Bos taurus | Moo cow | Bullock | Beef cattle | Dairy cattle :: Which breed? The deep wants a name.
 x Bison | American bison | Wisent :: A wild cousin, not a breed of domestic cattle.
 # Widened 29 Nov 2026
 3 English Longhorn | Old Longhorn
-3+ Australian Braford / Braford | Charbray | Brahmousin | Simbrah | Barzona | Bonsmara | Drakensberger | Afrigus | Hallikar | Amrit Mahal | Kangayam | Tharparkar | Rathi | Hariana | Deoni | Vechur | Punganur | Kasaragod | Bali cattle | Madura | Hanwoo | Mishima | Yanbian | Qinchuan | Luxi | Mongolian cattle | Yakutian | Kalmyk | Kostroma | Yaroslavl | Kholmogory | Bestuzhev | Ukrainian Grey | Grauvieh / Tyrolean Grey | Pustertaler | Murnau-Werdenfels | Hinterwald | Vorderwald | Angler | German Black Pied | Rotes Höhenvieh | Glan | Evolène | Hérens / Herens | Eringer | Abondance | Vosgienne | Bretonne Pie Noir | Parthenaise | Bazadaise | Gasconne | Mirandaise | Villard-de-Lans | Ferrandaise | Flamande | Rouge des Prés | Casta | Corsican | Lourdaise | Betizu | Pirenaica | Rubia Gallega | Asturiana de los Valles | Asturiana de la Montaña | Avileña-Negra Ibérica / Avilena | Morucha | Retinta | Lidia / Spanish fighting bull / Toro bravo | Berrenda | Tudanca | Alentejana | Mertolenga | Barrosã / Barrosa | Mirandesa | Maronesa | Arouquesa | Cachena | Mostrenca | Maremmana | Valdostana | Rendena | Cabannina | Modicana | Cinisara | Reggiana | Bianca Modenese | Agerolese | Sardo-Modicana | Pezzata Rossa | Busha | Boškarin / Istrian cattle | Slavonian Syrmian Podolian | Rhodopean Shorthorn | Greek Shorthorn | Anatolian Black | East Anatolian Red | South Anatolian Red | Damascus cattle / Shami | Baladi | Kenana | Butana | Fulani / White Fulani | Sokoto Gudali | N'Dama | Muturu | Baoulé | Lagune | Somba | Sheko | Fogera | Horro | Arsi | Karamojong | Sanga | Tswana | Mpwapwa | Criollo | Romosinuano | Blanco Orejinegro | Costeño con Cuernos | Caracu | Crioulo Lageano | Pantaneiro | Curraleiro | Indo-Brazil / Indubrasil | Guzerat / Guzera | Tabapuã / Tabapua | Pineywoods | Corriente | Ankina | American Milking Devon | Milking Devon | Dutch Belted / Lakenvelder | Groningen White-headed / Groninger Blaarkop | Meuse-Rhine-Issel / MRI | Kempen | Blanc-Bleu Mixte | Dutch Friesian | Fries Roodbont | Jutland cattle | Red Danish | Finncattle / Finnish cattle | Swedish Mountain / Fjällko | Telemark | Vestland Fjord | Icelandic cattle | Faroe cattle | Shetland cattle | Irish Moiled | Gloucester | British White | Northern Dairy Shorthorn | Whitebred Shorthorn | Blue Grey | Luing | Glamorgan | Pembroke | Hereford Black Baldy / Black Baldy | Norfolk Red | Suffolk Dun | Dairy Devon | British Blue | Stabiliser
+3+ Australian Braford / Braford | Charbray | Brahmousin | Simbrah | Barzona | Bonsmara | Drakensberger | Afrigus | Hallikar | Amrit Mahal | Kangayam | Tharparkar | Rathi | Hariana | Deoni | Vechur | Punganur | Kasaragod | Bali cattle | Madura | Hanwoo | Mishima | Yanbian | Qinchuan | Luxi | Mongolian cattle | Yakutian | Kalmyk | Kostroma | Yaroslavl | Kholmogory | Bestuzhev | Ukrainian Grey | Grauvieh / Tyrolean Grey / Tiroler Grauvieh / Tyrol Grey | Pustertaler | Murnau-Werdenfels | Hinterwald / Hinterwälder | Vorderwald / Vorderwälder | Angler | German Black Pied | Rotes Höhenvieh | Glan | Evolène | Hérens / Herens | Eringer | Abondance | Vosgienne | Bretonne Pie Noir | Parthenaise | Bazadaise | Gasconne | Mirandaise | Villard-de-Lans | Ferrandaise | Flamande | Rouge des Prés | Casta | Corsican | Lourdaise | Betizu | Pirenaica | Rubia Gallega | Asturiana de los Valles | Asturiana de la Montaña | Avileña-Negra Ibérica / Avilena | Morucha | Retinta | Lidia / Spanish fighting bull / Toro bravo | Berrenda | Tudanca | Alentejana | Mertolenga | Barrosã / Barrosa | Mirandesa | Maronesa | Arouquesa | Cachena | Mostrenca | Maremmana | Valdostana | Rendena | Cabannina | Modicana | Cinisara | Reggiana | Bianca Modenese | Agerolese | Sardo-Modicana | Pezzata Rossa | Busha | Boškarin / Istrian cattle | Slavonian Syrmian Podolian | Rhodopean Shorthorn / Rodopi | Greek Shorthorn | Anatolian Black | East Anatolian Red | South Anatolian Red | Damascus cattle / Shami | Baladi | Kenana | Butana | Fulani / White Fulani | Sokoto Gudali | N'Dama | Muturu | Baoulé | Lagune | Somba | Sheko | Fogera | Horro | Arsi | Karamojong | Sanga | Tswana | Mpwapwa | Criollo | Romosinuano | Blanco Orejinegro | Costeño con Cuernos | Caracu | Crioulo Lageano | Pantaneiro | Curraleiro | Indo-Brazil / Indubrasil | Guzerat / Guzera | Tabapuã / Tabapua | Pineywoods | Corriente | Ankina | American Milking Devon | Milking Devon | Dutch Belted / Lakenvelder | Groningen White-headed / Groninger Blaarkop | Meuse-Rhine-Issel / MRI / MRIJ | Kempen | Blanc-Bleu Mixte | Dutch Friesian | Fries Roodbont | Jutland cattle | Red Danish | Finncattle / Finnish cattle | Swedish Mountain / Fjällko / Fjall cattle | Telemark | Vestland Fjord | Icelandic cattle | Faroe cattle | Shetland cattle | Irish Moiled | Gloucester | British White | Northern Dairy Shorthorn | Whitebred Shorthorn | Blue Grey | Luing | Glamorgan | Pembroke | Hereford Black Baldy / Black Baldy | Norfolk Red | Suffolk Dun | Dairy Devon | British Blue | Stabiliser
 3+ Australian Friesian Sahiwal | Australian Red | Mandalong Special | Greyman | Square Meater | Red Brangus | Tasmanian Grey | Wokalup | Belmont Adaptaur / Adaptaur
-3+~ Miniature Hereford | Miniature Zebu | Mini cow / Miniature cow :: A tiny version of a real breed. The deep lets the little cow graze.
+3+~ Miniature Hereford / Miniature Jersey / Mini Jersey / Miniature Highland / Mini Highland / Panda cow | Miniature Zebu | Mini cow / Miniature cow :: A tiny version of a real breed. The deep lets the little cow graze.
 x Gaur | Banteng | Aurochs | Musk ox | Muskox | Kouprey :: A wild cousin, not a breed of domestic cattle.
 3~ Gayal | Mithun :: A tamed gaur, kept by hill farmers in India and Myanmar. Not quite a cattle breed, but the deep lets it graze.
+# Widened 4 Dec 2026 (N38)
+4+ Belted Welsh | Pajuna | Camargue / Raço di Biòu | Limpurger | Tux-Zillertaler / Tux | Estonian Native / Estonian Red | Lithuanian Red / Lithuanian Light Grey | Polish Red | Witrik | Bordelaise | Siboney / Siboney de Cuba | Mafriwal | Pedi | Barotse | Angoni | Nanyang | Tibetan cattle | Kuchinoshima | Heck cattle | Tauros
+x Ferdinand | Ferdinand the Bull | Minotaur | Babe the Blue Ox | Clarabelle Cow | Ermintrude :: A famous cow or bull, but not a breed.

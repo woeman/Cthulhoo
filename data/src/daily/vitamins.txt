@@ -4,40 +4,40 @@ category: science
 flavor: A to K, plus iron, zinc and the rest. The deep gets its iodine from the source.
 rules: Any vitamin, by letter or chemical name, or any dietary mineral or trace element the body needs.
 ---
-1 Vitamin C | C | Ascorbic acid | Vit C | Vitamine C | Ascorbate | L-ascorbic acid
+1 Vitamin C | C | Ascorbic acid | Vit C | Vitamine C | Ascorbate | L-ascorbic acid | Sodium ascorbate | Calcium ascorbate | Ester-C | Vitamin C tablets
 1 Vitamin D | D | Sunshine vitamin | D3 | Vitamin D3 | Cholecalciferol | Vit D | Vitamin D2 | Ergocalciferol | Calciferol | Calcitriol
 1 Vitamin A | A | Retinol | Vit A | Retinal | Retinoic acid | Retinoids | Vitamin A1
-1 Iron | Fe | Ferrous | Ferritin | Haem iron | Heme iron
-1 Calcium | Ca | Calcuim
-2 Vitamin B12 | B12 | Cobalamin | Cyanocobalamin | Vit B12 | Methylcobalamin | Cobalamine
-2 Vitamin E | E | Tocopherol | Vit E | Tocotrienol | Alpha-tocopherol
-2 Vitamin K | K | Phylloquinone | K2 | Vit K | Vitamin K1 | Menaquinone | Phytonadione
+1 Iron | Fe | Ferrous | Ferritin | Haem iron | Heme iron | Ferrous sulfate | Ferrous sulphate | Ferrous gluconate | Ferrous fumarate | Ferric iron | Iron tablets | Iron supplement
+1 Calcium | Ca | Calcuim | Calcium carbonate | Calcium citrate | Calcium tablets
+2 Vitamin B12 | B12 | Cobalamin | Cyanocobalamin | Vit B12 | Methylcobalamin | Cobalamine | Hydroxocobalamin | Adenosylcobalamin
+2 Vitamin E | E | Tocopherol | Vit E | Tocotrienol | Alpha-tocopherol | Tocopheryl acetate | Vitamin E oil | Tocopherols
+2 Vitamin K | K | Phylloquinone | K2 | Vit K | Vitamin K1 | Menaquinone | Phytonadione | Vitamin K2 | MK-7 | MK-4 | Menadione | Vitamin K3
 2 Vitamin B | B | B vitamins | B complex | Vitamin B complex | Vit B | B group vitamins
-2 Zinc | Zn
-2 Magnesium | Mg | Magnesuim
-2 Potassium | Potasium
-2 Sodium | Salt | Na | Sodium chloride
-2 Iodine | Iodide
-2 Folate | Folic acid | Vitamin B9 | B9 | Folacin | Vitamin M
-2 Vitamin B6 | B6 | Pyridoxine | Pyridoxal | Pyridoxamine
-2 Thiamine | Thiamin | Vitamin B1 | B1 | Vit B1 | Aneurin
-2 Riboflavin | Vitamin B2 | B2 | Riboflavine | Vit B2
-2 Niacin | Vitamin B3 | B3 | Nicotinic acid | Niacinamide | Nicotinamide | Vitamin PP
-2 Biotin | Vitamin B7 | B7 | Vitamin H | Vit B7
-2 Pantothenic acid | Vitamin B5 | B5 | Pantothenate
+2 Zinc | Zn | Zinc gluconate | Zinc picolinate | Zinc sulfate | Zinc sulphate
+2 Magnesium | Mg | Magnesuim | Magnesium citrate | Magnesium glycinate | Magnesium oxide | Magnesium sulfate | Magnesium sulphate | Epsom salts
+2 Potassium | Potasium | Potassium chloride | Potassium citrate
+2 Sodium | Salt | Na | Sodium chloride | Natrium | Table salt | Sea salt | Rock salt | Himalayan salt
+2 Iodine | Iodide | Iodised salt | Iodized salt | Potassium iodide
+2 Folate | Folic acid | Vitamin B9 | B9 | Folacin | Vitamin M | Methylfolate | L-methylfolate | Folinic acid | Vitamin B11 | B11
+2 Vitamin B6 | B6 | Pyridoxine | Pyridoxal | Pyridoxamine | Pyridoxal phosphate | P5P
+2 Thiamine | Thiamin | Vitamin B1 | B1 | Vit B1 | Aneurin | Benfotiamine
+2 Riboflavin | Vitamin B2 | B2 | Riboflavine | Vit B2 | Vitamin G
+2 Niacin | Vitamin B3 | B3 | Nicotinic acid | Niacinamide | Nicotinamide | Vitamin PP | Nicotinamide riboside
+2 Biotin | Vitamin B7 | B7 | Vitamin H | Vit B7 | Coenzyme R
+2 Pantothenic acid | Vitamin B5 | B5 | Pantothenate | Calcium pantothenate | Panthenol | Dexpanthenol
 2 Phosphorus | Phosphate | Phosphorous
-2 Selenium | Se
-2 Copper | Cu
+2 Selenium | Se | Selenomethionine
+2 Copper | Cu | Copper gluconate
 3 Manganese | Mn
-3 Chromium | Cr
+3 Chromium | Cr | Chromium picolinate
 3 Fluoride | Fluorine
 3 Chloride | Chlorine
-3 Molybdenum | Mo
+3 Molybdenum | Mo | Molybdate
 3 Cobalt
 3 Sulfur | Sulphur | Sulfate | Sulphate
-3 Choline | Vitamin B4
+3 Choline | Vitamin B4 | Choline bitartrate | Phosphatidylcholine
 3 Beta-carotene | Beta carotene | Carotene | Carotenoids | Provitamin A
-3~ Omega-3 | Omega 3 | Fish oil :: A fat, not a vitamin, but the body needs it all the same. The deep, full of fish, approves.
+3~ Omega-3 | Omega 3 | Fish oil | DHA | EPA | Cod liver oil | Krill oil | Alpha-linolenic acid | Omega-3 fatty acids | Omega 3s :: A fat, not a vitamin, but the body needs it all the same. The deep, full of fish, approves.
 3 Electrolytes
 3+ Boron | Silicon | Nickel | Vanadium
 6 Vitamin F :: Once a name for essential fatty acids, dropped once they were found not to be vitamins. Most letters past K were renamed or abandoned the same way.
@@ -45,3 +45,14 @@ x Vitamin | Vitamins | Mineral | Minerals | Supplement | Multivitamin | Protein 
 x Gold | Silver | Lead | Mercury | Arsenic | Uranium | Plutonium :: An element, but not one the body needs. Some of these the deep keeps for poisoning.
 # Widened 29 Nov 2026
 3+ Lithium | Strontium
+# Widened 4 Dec 2026 (N38)
+4+~ Vitamin B8 / B8 / Inositol / Myo-inositol | Vitamin B10 / B10 / PABA / Para-aminobenzoic acid | Vitamin P / Bioflavonoids / Flavonoids / Rutin / Hesperidin | Vitamin B13 / Orotic acid | Vitamin B15 / Pangamic acid | Vitamin U | Vitamin Q / Coenzyme Q10 / CoQ10 / Ubiquinone :: Once handed a vitamin letter, later stripped of it. The deep still lets it through.
+4~ Omega-6 | Linoleic acid | Essential fatty acids :: A fat, not a vitamin, though the body cannot make it. The deep counts it.
+4+~ Lysine | Leucine | Isoleucine | Valine | Tryptophan | Methionine | Phenylalanine | Threonine | Histidine | Essential amino acids / Amino acids :: An amino acid, not a vitamin, but the body cannot make it. The deep lets it in.
+4+~ Oxygen | Carbon | Hydrogen | Nitrogen :: Most of you is made of it, though nobody sells it as a tablet. The deep counts it.
+5~ Bromine :: A 2014 study found animals need it to build collagen. Essential enough for the deep.
+4~ Sunlight | Sunshine :: Not a vitamin, but it makes vitamin D in your skin. The deep, which never sees it, is jealous.
+4+~ Lutein | Lycopene | Zeaxanthin | Astaxanthin :: A carotenoid the body likes, though it is no vitamin. The deep counts it.
+x Vitamin B17 | B17 | Laetrile | Amygdalin :: Not a vitamin at all: laetrile releases cyanide and was sold as a false cancer cure.
+x Collagen | Creatine | Melatonin | Probiotics | Protein powder | Glucosamine | Turmeric | Ashwagandha | Spirulina | Caffeine | Glucose | Sugar | Cholesterol :: A supplement or something the body uses, but not a vitamin or mineral.
+x Helium | Titanium | Aluminium | Aluminum | Platinum | Tungsten | Thallium | Polonium | Radon | Xenon | Krypton | Bismuth | Beryllium :: An element, but not one the body needs.

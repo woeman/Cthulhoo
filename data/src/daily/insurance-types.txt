@@ -4,26 +4,26 @@ category: misc
 flavor: Pay a little every month against the day the sea rises. The sea always rises.
 rules: Any kind of insurance cover, by what it protects against or what it is called in the trade.
 ---
-1+ Car insurance | Car | Motor insurance / Motor | Auto insurance / Auto | Vehicle insurance | Comprehensive / Comprehensive car insurance / Comprehensive insurance | Fully comp | Third party / Third party property / Third party fire and theft / Third party insurance
+1+ Car insurance | Car | Motor insurance / Motor | Auto insurance / Auto | Vehicle insurance | Comprehensive / Comprehensive car insurance / Comprehensive insurance / Agreed value / Market value / Agreed value insurance / Electric vehicle insurance / EV insurance | Fully comp | Third party / Third party property / Third party fire and theft / Third party insurance
 1+ Home insurance / Home | House insurance / House | Building insurance / Buildings insurance / Buildings | Homeowners insurance / Homeowner's insurance / Home and contents
 1+ Health insurance / Health | Private health / Private health insurance | Medical insurance / Medical | Hospital cover / Extras cover / Extras / Hospital insurance
 1+ Life insurance / Life / Life cover / Life assurance | Term life / Term life insurance | Whole life / Whole of life | Death cover
 1 Travel insurance | Travel | Holiday insurance | Travel cover | Overseas travel insurance | Trip insurance | Trip cancellation insurance | Holiday cover
-1 Contents insurance | Contents | Home contents | Contents cover | Personal effects insurance
+1 Contents insurance | Contents | Home contents | Contents cover | Personal effects insurance | New for old | New for old cover
 2 Pet insurance | Pet | Pets | Dog insurance | Cat insurance | Pet cover | Animal insurance | Horse insurance | Equine insurance | Vet insurance
-2 Income protection | Income protection insurance | Salary continuance | Disability income | Income insurance | Salary protection | Wage protection
+2 Income protection | Income protection insurance | Salary continuance | Disability income | Income insurance | Salary protection | Wage protection | Sick pay insurance
 3+ Landlord insurance / Landlord / Landlords insurance | Rental property insurance / Renters insurance / Renter's insurance | Tenant insurance / Tenants insurance
 2 CTP | Compulsory third party | Green slip | Greenslip | Pink slip | Compulsory Third Party insurance | CTP insurance
-2 Funeral insurance | Funeral | Funeral cover | Funeral plan | Burial insurance | Final expense insurance | Funeral expenses cover
+2 Funeral insurance | Funeral | Funeral cover | Funeral plan | Burial insurance | Final expense insurance | Funeral expenses cover | Burial club
 2 Dental insurance | Dental | Dental cover | Dental plan
 2 Business insurance | Business | Commercial insurance | Small business insurance | Business interruption | Business interruption insurance
 2 Public liability | Public liability insurance | Liability | Liability insurance | General liability | Third party liability
 3+ Professional indemnity / Professional indemnity insurance / PI | PI insurance | Indemnity | Malpractice / Malpractice insurance | Errors and omissions / E&O
 2 Workers compensation | Workers comp | Workers' compensation | Workcover | WorkCover | Work cover | Workers compensation insurance | Employers liability | Workman's compensation | Workmans comp
-2 Flood insurance | Flood | Flood cover | Flood damage insurance
+2 Flood insurance | Flood | Flood cover | Flood damage insurance | Flood Re
 2 Fire insurance | Fire | Fire cover | Fire and theft
-2 Earthquake insurance | Earthquake | Earthquake cover
-3+ Storm insurance / Storm | Cyclone insurance | Hurricane insurance | Natural disaster / Natural disaster insurance | Bushfire insurance
+2 Earthquake insurance | Earthquake | Earthquake cover | EQC | Earthquake Commission | Natural Hazards Commission
+3+ Storm insurance / Storm / Volcano insurance / Tsunami insurance | Cyclone insurance | Hurricane insurance | Natural disaster / Natural disaster insurance | Bushfire insurance
 2 Theft insurance | Theft | Burglary insurance | Burglary | Burglary cover | Robbery insurance
 2 Total and permanent disability | TPD | Total permanent disability | Disability insurance | Disability
 2 Trauma insurance | Trauma | Critical illness | Critical illness insurance | Recovery insurance
@@ -36,10 +36,10 @@ rules: Any kind of insurance cover, by what it protects against or what it is ca
 2 Car hire insurance | Rental car insurance | Rental car excess | Hire car excess | Excess insurance
 2 Gap insurance | GAP insurance | Gap cover | Gap
 2 Cyber insurance | Cyber | Cyber liability | Cybersecurity insurance | Data breach insurance
-3+ Crop insurance / Crop | Farm insurance / Farm | Livestock insurance / Livestock | Hail insurance / Hail
+3+ Crop insurance / Crop / Vineyard insurance | Farm insurance / Farm / Beehive insurance | Livestock insurance / Livestock | Hail insurance / Hail
 2 Wedding insurance | Wedding | Event insurance | Event cancellation | Cancellation insurance | Wedding cover | Event liability
 3+ Phone insurance / Mobile phone insurance | Gadget insurance | Device insurance | Extended warranty / Warranty | AppleCare
-2 Key person insurance | Keyman insurance | Key man insurance | Key person | Key employee insurance
+2 Key person insurance | Keyman insurance | Key man insurance | Key person | Key employee insurance | Buy-sell insurance
 2 Directors and officers | D&O | Directors and officers insurance | D and O
 2 Product liability | Product liability insurance | Product recall insurance | Product recall
 2 Strata insurance | Strata | Body corporate insurance | Condo insurance | Strata cover | Owners corporation insurance | HOA insurance | Condominium insurance
@@ -53,25 +53,29 @@ rules: Any kind of insurance cover, by what it protects against or what it is ca
 3+ Fidelity insurance / Fidelity bond / Fidelity guarantee | Crime insurance | Surety / Surety bond
 3+ Builders warranty / Home warranty / Home building compensation | Construction insurance | Contract works / Contractors all risk / Builders risk
 2 Aviation insurance | Aviation | Aircraft insurance | Space insurance | Satellite insurance | Drone insurance | Plane insurance | Airline insurance
-3+ Terrorism insurance / Terrorism | Political risk / Political risk insurance / War risk / War risk insurance | Kidnap and ransom / K&R / Kidnap insurance / Ransom insurance
+3+ Terrorism insurance / Terrorism / Pool Re | Political risk / Political risk insurance / War risk / War risk insurance | Kidnap and ransom / K&R / Kidnap insurance / Ransom insurance / Hostage insurance
 2 Environmental insurance | Pollution insurance | Pollution liability | Environmental liability
 2 Parametric insurance | Catastrophe bond | Cat bond | Weather insurance | Rain insurance | Index insurance | Drought insurance | Weather derivative
 2~ Medicare | NHS | Social insurance | National insurance | Social security :: Public cover, paid through tax. The deep counts it.
-3+ Self insurance / Self-insurance | Captive insurance / Captive | Mutual insurance | Takaful | Lloyd's / Lloyds / Lloyd's of London
+3+ Self insurance / Self-insurance | Captive insurance / Captive | Mutual insurance / Fraternal insurance / Friendly society | Takaful | Lloyd's / Lloyds / Lloyd's of London
 3 Body part insurance | Leg insurance | Voice insurance | Hand insurance | Celebrity body part insurance
-3 Alien abduction insurance | Abduction insurance | Ghost insurance | Zombie insurance
-3 Pluvius insurance | Pluvius | Hole in one | Hole in one insurance | Hole-in-one insurance | Prize indemnity
+3 Alien abduction insurance | Abduction insurance | Ghost insurance | Zombie insurance | Vampire insurance | Werewolf insurance | Asteroid insurance | UFO insurance
+3 Pluvius insurance | Pluvius | Hole in one | Hole in one insurance | Hole-in-one insurance | Prize indemnity | Competition insurance
 3 Respondentia | General average | Jettison
 6 Tontine :: A pool where each member pays in and the last survivors share the lot. Named after Lorenzo de Tonti, banned in many places as a motive for murder.
 6 Bottomry | Bottomry bond | Sea loan :: Ancient Greek merchants borrowed against their ship at sky-high interest. If the ship sank, the debt sank with it: insurance's ancestor.
-x Insurance | Cover | A policy | Policy | Premium | Excess | Claim | Insurer | Underwriter | Broker | Allianz | AAMI | NRMA | Budget Direct | Suncorp | QBE | Medibank | Bupa | HCF | NIB | Youi | RACV | RACQ | GIO :: That is the insurer or the paperwork. Which kind of cover?
+x Insurance | Cover | A policy | Policy | Premium | Excess | Claim | Insurer | Underwriter | Broker | Allianz | AAMI | NRMA | Budget Direct | Suncorp | QBE | Medibank | Bupa | HCF | NIB | Youi | RACV | RACQ | GIO | Deductible | Escrow | Geico | Progressive | State Farm | Allstate | Aviva | Direct Line | Admiral | AXA | Zurich | AIA | MLC | TAL | Compare the Market | iSelect :: That is the insurer or the paperwork. Which kind of cover?
 # Widened 29 Nov 2026
 3+ Umbrella insurance / Umbrella / Umbrella policy / Excess liability | Fleet insurance / Fleet | Commercial vehicle insurance / Truck insurance / Taxi insurance / Uber insurance / Rideshare insurance | Classic car insurance / Vintage car insurance | Learner driver insurance | Breakdown cover / Breakdown insurance / Roadside assistance / Roadside assist | Windscreen cover / Windscreen insurance / Glass insurance | Tyre and rim insurance / Tire insurance | No claims bonus protection / Rating protection | Pay as you drive / Usage-based insurance / Telematics insurance | Black box insurance
-3+ Accidental damage / Accidental damage cover | Portable contents / Valuables insurance | Jewellery insurance / Jewelry insurance | Engagement ring insurance | Art insurance / Fine art insurance | Collectibles insurance | Musical instrument insurance | Camera insurance | Laptop insurance | Bike theft insurance | Glasses insurance | Hearing aid insurance
+3+ Accidental damage / Accidental damage cover | Portable contents / Valuables insurance | Jewellery insurance / Jewelry insurance | Engagement ring insurance / Wedding ring insurance | Art insurance / Fine art insurance | Collectibles insurance / Stamp collection insurance / Coin collection insurance / Wine collection insurance | Musical instrument insurance / Guitar insurance | Camera insurance | Laptop insurance | Bike theft insurance | Glasses insurance | Hearing aid insurance
 3+ Optical insurance / Vision insurance | Maternity insurance / Pregnancy cover | IVF cover | Cancer insurance | Hospital cash / Hospital cash insurance | Accidental death / Accidental death and dismemberment / AD&D | Overseas student health cover / OSHC | Expat insurance / International health insurance | Medigap / Medicare supplement | Medicare Advantage | Medicaid | Obamacare / Affordable Care Act | Mental health cover | Ambulance cover / Ambulance insurance | Physio cover
 3+ Group life / Group insurance | Superannuation insurance / Super insurance / Insurance through super | Joint life | Survivorship life / Second to die | Decreasing term | Level term | Convertible term | Return of premium | Indexed universal life | Variable annuity | Fixed annuity | Pension insurance | Retirement insurance | Child insurance / Children's insurance / Child life insurance | Education insurance | Investment-linked insurance / Unit-linked / ULIP
 3+ Professional liability | Medical malpractice / Medical indemnity | Management liability | Employment practices liability / EPLI | Statutory liability | Trustee liability | Goods in transit / Transit insurance | Freight insurance | Shipping insurance / Parcel insurance / Package insurance | Hull and machinery | Marine cargo | Yacht insurance / Jet ski insurance | Port insurance | Energy insurance / Offshore insurance / Oil rig insurance | Mining insurance | Nuclear insurance | Equipment breakdown / Machinery breakdown / Boiler insurance | Plant insurance / Tool insurance / Tools insurance | Stock insurance / Inventory insurance | Glass breakage | Money insurance / Cash in transit | Business overheads insurance | Loss of profits / Loss of rent / Rent default insurance / Rent guarantee insurance | Shop insurance / Restaurant insurance / Cafe insurance / Pub insurance / Retail insurance | Tradie insurance / Tradesman insurance / Contractor insurance | Sole trader insurance / Freelancer insurance | Charity insurance / Volunteer insurance | Club insurance / Sports club insurance | School insurance / Student insurance | Church insurance
 3+ Film insurance / Production insurance / Entertainment insurance | Cast insurance | Non-appearance insurance | Contingency insurance | Sports injury insurance / Athlete insurance / Career-ending injury | Race horse insurance / Bloodstock insurance | Aquaculture insurance | Forestry insurance / Timber insurance | Greenhouse insurance | Beekeeping insurance
-3+ Deposit insurance / FDIC | Export credit insurance / Export insurance | Bond insurance / Financial guarantee insurance | Political violence insurance | Riot insurance / Civil commotion | Pandemic insurance / Epidemic insurance | Piracy insurance | Identity theft insurance / ID theft insurance | Divorce insurance | Pet liability / Dog liability | Appliance insurance | Plumbing and drains cover / Home emergency cover | Lock and key insurance | Key cover / Car key insurance
+3+ Deposit insurance / FDIC | Export credit insurance / Export insurance | Bond insurance / Financial guarantee insurance | Political violence insurance | Riot insurance / Civil commotion / Strike insurance / SRCC / Strikes riots and civil commotion | Pandemic insurance / Epidemic insurance | Piracy insurance | Identity theft insurance / ID theft insurance | Divorce insurance | Pet liability / Dog liability | Appliance insurance | Plumbing and drains cover / Home emergency cover | Lock and key insurance | Key cover / Car key insurance
 3+~ Wedding dress insurance | Beard insurance | Moustache insurance | Taste bud insurance | Nose insurance | Smile insurance :: Odd, but somebody, somewhere, has insured it. The deep lets the policy stand.
 3 Protection and indemnity | P&I club | Protection and indemnity insurance
+# Widened 4 Dec 2026 (N38)
+3 ACC | Accident Compensation | Accident Compensation Corporation | No-fault accident insurance
+3+ Microinsurance | Peer-to-peer insurance / P2P insurance | Industrial life insurance / Penny policy | Mobility scooter insurance / Wheelchair insurance | Multiple birth insurance
+x Insurance fraud :: That is a crime, not a cover.

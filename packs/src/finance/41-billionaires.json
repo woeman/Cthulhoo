@@ -475,7 +475,8 @@
     "Koch brothers",
     "Koch Industries",
     "Bill Koch",
-    "Fred Koch"
+    "Fred Koch",
+    "Julia Koch"
    ],
    "tier": 2
   },
@@ -1993,7 +1994,10 @@
   },
   {
    "answer": "Xu Jiayin",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Hui Ka Yan"
+   ]
   },
   {
    "answer": "Richard Liu",
@@ -2361,6 +2365,170 @@
   {
    "answer": "Robin Khuda",
    "tier": 3
+  },
+  {
+   "answer": "He Xiangjian",
+   "tier": 3
+  },
+  {
+   "answer": "Takemitsu Takizaki",
+   "tier": 3,
+   "aliases": [
+    "Takizaki"
+   ]
+  },
+  {
+   "answer": "Kim Beom-su",
+   "tier": 3,
+   "aliases": [
+    "Brian Kim"
+   ]
+  },
+  {
+   "answer": "Reinhold Würth",
+   "tier": 3,
+   "aliases": [
+    "Würth"
+   ]
+  },
+  {
+   "answer": "Gianluigi Aponte",
+   "tier": 3,
+   "aliases": [
+    "Rafaela Aponte",
+    "Aponte"
+   ]
+  },
+  {
+   "answer": "Andrea Pignataro",
+   "tier": 3
+  },
+  {
+   "answer": "Emmanuel Besnier",
+   "tier": 3
+  },
+  {
+   "answer": "Dietmar Hopp",
+   "tier": 3
+  },
+  {
+   "answer": "Daniel Křetínský",
+   "tier": 3
+  },
+  {
+   "answer": "Petr Kellner",
+   "tier": 3
+  },
+  {
+   "answer": "Victor Pinchuk",
+   "tier": 3
+  },
+  {
+   "answer": "Ernesto Bertarelli",
+   "tier": 3
+  },
+  {
+   "answer": "Hans Rausing",
+   "tier": 3,
+   "aliases": [
+    "Kirsten Rausing",
+    "Rausing"
+   ]
+  },
+  {
+   "answer": "Alex Karp",
+   "tier": 3
+  },
+  {
+   "answer": "Bobby Murphy",
+   "tier": 3
+  },
+  {
+   "answer": "Joe Gebbia",
+   "tier": 3
+  },
+  {
+   "answer": "Nathan Blecharczyk",
+   "tier": 3
+  },
+  {
+   "answer": "Tim Sweeney",
+   "tier": 3
+  },
+  {
+   "answer": "Gabe Newell",
+   "tier": 3,
+   "aliases": [
+    "Gaben"
+   ]
+  },
+  {
+   "answer": "Bobby Kotick",
+   "tier": 3
+  },
+  {
+   "answer": "Ivan Glasenberg",
+   "tier": 3
+  },
+  {
+   "answer": "Mark Creasy",
+   "tier": 3
+  },
+  {
+   "answer": "Nicola Forrest",
+   "tier": 3
+  },
+  {
+   "answer": "Hui Wing Mau",
+   "tier": 3
+  },
+  {
+   "answer": "Judith Neilson",
+   "tier": 3
+  },
+  {
+   "answer": "Brett Blundy",
+   "tier": 3
+  },
+  {
+   "answer": "Clive Berghofer",
+   "tier": 3
+  },
+  {
+   "answer": "Kerr Neilson",
+   "tier": 3
+  },
+  {
+   "answer": "Paul Little",
+   "tier": 3
+  },
+  {
+   "answer": "Stan Perron",
+   "tier": 3
+  },
+  {
+   "answer": "Terry Snow",
+   "tier": 3
+  },
+  {
+   "answer": "Croesus",
+   "aliases": [
+    "King Croesus"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Rich as Croesus, the saying goes, though nobody kept the books in 550 BC. The deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Hassanal Bolkiah",
+   "aliases": [
+    "Sultan of Brunei",
+    "Bolkiah"
+   ],
+   "tier": 3
   }
  ],
  "traps": [
@@ -2380,7 +2548,20 @@
     "Bruce Wayne",
     "Tony Stark",
     "Lex Luthor",
-    "Smaug"
+    "Smaug",
+    "King Midas",
+    "Midas",
+    "Jay Gatsby",
+    "Gatsby",
+    "Daddy Warbucks",
+    "Mr Monopoly",
+    "Rich Uncle Pennybags",
+    "Christian Grey",
+    "Logan Roy",
+    "Charles Foster Kane",
+    "Willy Wonka",
+    "Mr Moneybags",
+    "Thurston Howell"
    ],
    "reason": "Rich beyond dreams, but not real. The deep counts only true fortunes."
   },

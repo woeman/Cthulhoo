@@ -13,7 +13,11 @@
     "Vit C",
     "Vitamine C",
     "Ascorbate",
-    "L-ascorbic acid"
+    "L-ascorbic acid",
+    "Sodium ascorbate",
+    "Calcium ascorbate",
+    "Ester-C",
+    "Vitamin C tablets"
    ],
    "tier": 1
   },
@@ -53,7 +57,14 @@
     "Ferrous",
     "Ferritin",
     "Haem iron",
-    "Heme iron"
+    "Heme iron",
+    "Ferrous sulfate",
+    "Ferrous sulphate",
+    "Ferrous gluconate",
+    "Ferrous fumarate",
+    "Ferric iron",
+    "Iron tablets",
+    "Iron supplement"
    ],
    "tier": 1
   },
@@ -61,7 +72,10 @@
    "answer": "Calcium",
    "aliases": [
     "Ca",
-    "Calcuim"
+    "Calcuim",
+    "Calcium carbonate",
+    "Calcium citrate",
+    "Calcium tablets"
    ],
    "tier": 1
   },
@@ -73,7 +87,9 @@
     "Cyanocobalamin",
     "Vit B12",
     "Methylcobalamin",
-    "Cobalamine"
+    "Cobalamine",
+    "Hydroxocobalamin",
+    "Adenosylcobalamin"
    ],
    "tier": 2
   },
@@ -84,7 +100,10 @@
     "Tocopherol",
     "Vit E",
     "Tocotrienol",
-    "Alpha-tocopherol"
+    "Alpha-tocopherol",
+    "Tocopheryl acetate",
+    "Vitamin E oil",
+    "Tocopherols"
    ],
    "tier": 2
   },
@@ -97,7 +116,12 @@
     "Vit K",
     "Vitamin K1",
     "Menaquinone",
-    "Phytonadione"
+    "Phytonadione",
+    "Vitamin K2",
+    "MK-7",
+    "MK-4",
+    "Menadione",
+    "Vitamin K3"
    ],
    "tier": 2
   },
@@ -116,7 +140,11 @@
   {
    "answer": "Zinc",
    "aliases": [
-    "Zn"
+    "Zn",
+    "Zinc gluconate",
+    "Zinc picolinate",
+    "Zinc sulfate",
+    "Zinc sulphate"
    ],
    "tier": 2
   },
@@ -124,14 +152,22 @@
    "answer": "Magnesium",
    "aliases": [
     "Mg",
-    "Magnesuim"
+    "Magnesuim",
+    "Magnesium citrate",
+    "Magnesium glycinate",
+    "Magnesium oxide",
+    "Magnesium sulfate",
+    "Magnesium sulphate",
+    "Epsom salts"
    ],
    "tier": 2
   },
   {
    "answer": "Potassium",
    "aliases": [
-    "Potasium"
+    "Potasium",
+    "Potassium chloride",
+    "Potassium citrate"
    ],
    "tier": 2
   },
@@ -140,14 +176,22 @@
    "aliases": [
     "Salt",
     "Na",
-    "Sodium chloride"
+    "Sodium chloride",
+    "Natrium",
+    "Table salt",
+    "Sea salt",
+    "Rock salt",
+    "Himalayan salt"
    ],
    "tier": 2
   },
   {
    "answer": "Iodine",
    "aliases": [
-    "Iodide"
+    "Iodide",
+    "Iodised salt",
+    "Iodized salt",
+    "Potassium iodide"
    ],
    "tier": 2
   },
@@ -158,7 +202,12 @@
     "Vitamin B9",
     "B9",
     "Folacin",
-    "Vitamin M"
+    "Vitamin M",
+    "Methylfolate",
+    "L-methylfolate",
+    "Folinic acid",
+    "Vitamin B11",
+    "B11"
    ],
    "tier": 2
   },
@@ -168,7 +217,9 @@
     "B6",
     "Pyridoxine",
     "Pyridoxal",
-    "Pyridoxamine"
+    "Pyridoxamine",
+    "Pyridoxal phosphate",
+    "P5P"
    ],
    "tier": 2
   },
@@ -179,7 +230,8 @@
     "Vitamin B1",
     "B1",
     "Vit B1",
-    "Aneurin"
+    "Aneurin",
+    "Benfotiamine"
    ],
    "tier": 2
   },
@@ -189,7 +241,8 @@
     "Vitamin B2",
     "B2",
     "Riboflavine",
-    "Vit B2"
+    "Vit B2",
+    "Vitamin G"
    ],
    "tier": 2
   },
@@ -201,7 +254,8 @@
     "Nicotinic acid",
     "Niacinamide",
     "Nicotinamide",
-    "Vitamin PP"
+    "Vitamin PP",
+    "Nicotinamide riboside"
    ],
    "tier": 2
   },
@@ -211,7 +265,8 @@
     "Vitamin B7",
     "B7",
     "Vitamin H",
-    "Vit B7"
+    "Vit B7",
+    "Coenzyme R"
    ],
    "tier": 2
   },
@@ -220,7 +275,10 @@
    "aliases": [
     "Vitamin B5",
     "B5",
-    "Pantothenate"
+    "Pantothenate",
+    "Calcium pantothenate",
+    "Panthenol",
+    "Dexpanthenol"
    ],
    "tier": 2
   },
@@ -235,14 +293,16 @@
   {
    "answer": "Selenium",
    "aliases": [
-    "Se"
+    "Se",
+    "Selenomethionine"
    ],
    "tier": 2
   },
   {
    "answer": "Copper",
    "aliases": [
-    "Cu"
+    "Cu",
+    "Copper gluconate"
    ],
    "tier": 2
   },
@@ -256,7 +316,8 @@
   {
    "answer": "Chromium",
    "aliases": [
-    "Cr"
+    "Cr",
+    "Chromium picolinate"
    ],
    "tier": 3
   },
@@ -277,7 +338,8 @@
   {
    "answer": "Molybdenum",
    "aliases": [
-    "Mo"
+    "Mo",
+    "Molybdate"
    ],
    "tier": 3
   },
@@ -297,7 +359,9 @@
   {
    "answer": "Choline",
    "aliases": [
-    "Vitamin B4"
+    "Vitamin B4",
+    "Choline bitartrate",
+    "Phosphatidylcholine"
    ],
    "tier": 3
   },
@@ -313,7 +377,14 @@
   {
    "answer": "Omega-3",
    "aliases": [
-    "Fish oil"
+    "Fish oil",
+    "DHA",
+    "EPA",
+    "Cod liver oil",
+    "Krill oil",
+    "Alpha-linolenic acid",
+    "Omega-3 fatty acids",
+    "Omega 3s"
    ],
    "tier": 3,
    "lenient": [
@@ -354,6 +425,295 @@
   {
    "answer": "Strontium",
    "tier": 3
+  },
+  {
+   "answer": "Vitamin B8",
+   "tier": 4,
+   "aliases": [
+    "B8",
+    "Inositol",
+    "Myo-inositol"
+   ],
+   "lenient": [
+    {
+     "line": "Once handed a vitamin letter, later stripped of it. The deep still lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Vitamin B10",
+   "tier": 4,
+   "aliases": [
+    "B10",
+    "PABA",
+    "Para-aminobenzoic acid"
+   ],
+   "lenient": [
+    {
+     "line": "Once handed a vitamin letter, later stripped of it. The deep still lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Vitamin P",
+   "tier": 4,
+   "aliases": [
+    "Bioflavonoids",
+    "Flavonoids",
+    "Rutin",
+    "Hesperidin"
+   ],
+   "lenient": [
+    {
+     "line": "Once handed a vitamin letter, later stripped of it. The deep still lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Vitamin B13",
+   "tier": 4,
+   "aliases": [
+    "Orotic acid"
+   ],
+   "lenient": [
+    {
+     "line": "Once handed a vitamin letter, later stripped of it. The deep still lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Vitamin B15",
+   "tier": 4,
+   "aliases": [
+    "Pangamic acid"
+   ],
+   "lenient": [
+    {
+     "line": "Once handed a vitamin letter, later stripped of it. The deep still lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Vitamin U",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Once handed a vitamin letter, later stripped of it. The deep still lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Vitamin Q",
+   "tier": 4,
+   "aliases": [
+    "Coenzyme Q10",
+    "CoQ10",
+    "Ubiquinone"
+   ],
+   "lenient": [
+    {
+     "line": "Once handed a vitamin letter, later stripped of it. The deep still lets it through."
+    }
+   ]
+  },
+  {
+   "answer": "Omega-6",
+   "aliases": [
+    "Linoleic acid",
+    "Essential fatty acids"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A fat, not a vitamin, though the body cannot make it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Lysine",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An amino acid, not a vitamin, but the body cannot make it. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Leucine",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An amino acid, not a vitamin, but the body cannot make it. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Isoleucine",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An amino acid, not a vitamin, but the body cannot make it. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Valine",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An amino acid, not a vitamin, but the body cannot make it. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Tryptophan",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An amino acid, not a vitamin, but the body cannot make it. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Methionine",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An amino acid, not a vitamin, but the body cannot make it. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Phenylalanine",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An amino acid, not a vitamin, but the body cannot make it. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Threonine",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An amino acid, not a vitamin, but the body cannot make it. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Histidine",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An amino acid, not a vitamin, but the body cannot make it. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Essential amino acids",
+   "tier": 4,
+   "aliases": [
+    "Amino acids"
+   ],
+   "lenient": [
+    {
+     "line": "An amino acid, not a vitamin, but the body cannot make it. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Oxygen",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Most of you is made of it, though nobody sells it as a tablet. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Carbon",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Most of you is made of it, though nobody sells it as a tablet. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Hydrogen",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Most of you is made of it, though nobody sells it as a tablet. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Nitrogen",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Most of you is made of it, though nobody sells it as a tablet. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bromine",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A 2014 study found animals need it to build collagen. Essential enough for the deep."
+    }
+   ]
+  },
+  {
+   "answer": "Sunlight",
+   "aliases": [
+    "Sunshine"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Not a vitamin, but it makes vitamin D in your skin. The deep, which never sees it, is jealous."
+    }
+   ]
+  },
+  {
+   "answer": "Lutein",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A carotenoid the body likes, though it is no vitamin. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Lycopene",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A carotenoid the body likes, though it is no vitamin. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Zeaxanthin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A carotenoid the body likes, though it is no vitamin. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Astaxanthin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A carotenoid the body likes, though it is no vitamin. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -384,6 +744,51 @@
     "Plutonium"
    ],
    "reason": "An element, but not one the body needs. Some of these the deep keeps for poisoning."
+  },
+  {
+   "answer": "Vitamin B17",
+   "aliases": [
+    "B17",
+    "Laetrile",
+    "Amygdalin"
+   ],
+   "reason": "Not a vitamin at all: laetrile releases cyanide and was sold as a false cancer cure."
+  },
+  {
+   "answer": "Collagen",
+   "aliases": [
+    "Creatine",
+    "Melatonin",
+    "Probiotics",
+    "Protein powder",
+    "Glucosamine",
+    "Turmeric",
+    "Ashwagandha",
+    "Spirulina",
+    "Caffeine",
+    "Glucose",
+    "Sugar",
+    "Cholesterol"
+   ],
+   "reason": "A supplement or something the body uses, but not a vitamin or mineral."
+  },
+  {
+   "answer": "Helium",
+   "aliases": [
+    "Titanium",
+    "Aluminium",
+    "Aluminum",
+    "Platinum",
+    "Tungsten",
+    "Thallium",
+    "Polonium",
+    "Radon",
+    "Xenon",
+    "Krypton",
+    "Bismuth",
+    "Beryllium"
+   ],
+   "reason": "An element, but not one the body needs."
   }
  ],
  "section": "Starters"

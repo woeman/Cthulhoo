@@ -6,7 +6,7 @@ Rules: Any notable mathematician, past or present, by name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (239 answers)
+## Accepted now (375 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -244,7 +244,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Simon Singh
 - Martin Gardner — Gardner
 
-### Tier 4: obscure (13)
+### Tier 4: obscure (149)
 
 - Karen Uhlenbeck — Uhlenbeck
 - Cédric Villani
@@ -259,14 +259,151 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Qin Jiushao
 - Seki Takakazu
 - Albert Einstein — Einstein
+- Johann Heinrich Lambert — Lambert
+- Alfred North Whitehead — Whitehead
+- Frank Ramsey — Frank P Ramsey
+- William Kingdon Clifford — Clifford
+- George Gabriel Stokes — Stokes
+- Claude-Louis Navier — Navier
+- Yutaka Taniyama — Taniyama
+- Goro Shimura — Shimura
+- Oskar Morgenstern
+- Helge von Koch — Von Koch
+- Charles Sanders Peirce — Peirce
+- Benjamin Peirce
+- John Venn — Venn
+- Maxim Kontsevich — Kontsevich
+- Isadore Singer
+- Raoul Bott
+- William Thurston — Thurston
+- Michael Freedman
+- Simon Donaldson
+- Heisuke Hironaka — Hironaka
+- Shigefumi Mori
+- Kunihiko Kodaira — Kodaira
+- Kenkichi Iwasawa — Iwasawa
+- Peter Shor
+- Stephen Wolfram — Wolfram
+- John Pell
+- William Brouncker — Brouncker
+- Roger Cotes
+- Thomas Simpson
+- James Stirling
+- Alexis Clairaut — Clairaut
+- Joseph Gergonne — Gergonne
+- Julius Plücker — Plücker
+- Jakob Steiner
+- Otto Hesse
+- Johann Benedict Listing
+- Émile Picard
+- Paul Painlevé — Painlevé
+- Élie Cartan — Henri Cartan | Cartan
+- Claude Chevalley — Chevalley
+- Jean Dieudonné — Dieudonné
+- Jean-Christophe Yoccoz
+- Artur Avila
+- Alessio Figalli — Figalli
+- Caucher Birkar — Birkar
+- Hugo Duminil-Copin
+- James Maynard
+- Elon Lindenstrauss
+- Stanislav Smirnov
+- Andrei Okounkov — Okounkov
+- Timothy Gowers — Tim Gowers | Gowers
+- Richard Borcherds — Borcherds
+- Curtis McMullen
+- Efim Zelmanov
+- Laurent Lafforgue — Vincent Lafforgue
+- Vladimir Drinfeld — Drinfeld
+- Vaughan Jones
+- David Mumford — Mumford
+- Charles Fefferman — Fefferman
+- Daniel Quillen — Quillen
+- Grigory Margulis — Gregory Margulis | Margulis
+- Alan Baker
+- John G Thompson
+- Lars Hörmander
+- Lars Ahlfors — Ahlfors
+- Oscar Zariski — Zariski
+- Lev Pontryagin — Pontryagin
+- Nikolai Luzin — Nikolai Lusin | Luzin
+- Ivan Vinogradov — Vinogradov
+- Cathleen Morawetz
+- Cheryl Praeger
+- Nalini Joshi
+- John Edensor Littlewood — J E Littlewood | Littlewood
+- Prasanta Chandra Mahalanobis — Mahalanobis
+- D R Kaprekar — Kaprekar
+- Shakuntala Devi
+- Nathaniel Bowditch
+- Rudolf Kalman
+- Richard Bellman
+- George Dantzig — Dantzig
+- Marston Morse
+- George David Birkhoff — Garrett Birkhoff | Birkhoff
+- Oswald Veblen — Veblen
+- E H Moore — R L Moore
+- Solomon Lefschetz — Lefschetz
+- Samuel Eilenberg — Eilenberg
+- Saunders Mac Lane
+- Arthur Benjamin
+- John Charles Fields — J C Fields | Fields
+- Archytas
+- Hippocrates of Chios
+- Philolaus
+- Varahamihira
+- Nilakantha Somayaji — Nilakantha
+- Sridhara
+- Jyesthadeva
+- Al-Karaji
+- Ibn Yunus
+- Al-Battani
+- Abu Kamil
+- Al-Uqlidisi
+- Al-Samawal
+- Sharaf al-Din al-Tusi
+- Ulugh Beg
+- Lodovico Ferrari
+- Rafael Bombelli — Bombelli
+- Thomas Bradwardine
+- Jordanus Nemorarius — Jordanus
+- Johannes de Sacrobosco — Sacrobosco
+- Gerbert of Aurillac
+- Paul Dirac — Dirac
+- Richard Feynman — Feynman
+- James Clerk Maxwell — Maxwell
+- Lord Kelvin — Kelvin
+- Josiah Willard Gibbs — Gibbs
+- Max Planck — Planck
+- Erwin Schrödinger — Schrödinger
+- Werner Heisenberg — Heisenberg
+- Niels Bohr — Bohr
+- Enrico Fermi
+- Satyendra Nath Bose
+- Subrahmanyan Chandrasekhar — Chandrasekhar
+- Nicolaus Copernicus — Copernicus
+- Tycho Brahe — Brahe
+- Edmond Halley — Edmund Halley | Halley
+- Leonardo da Vinci — Da Vinci
+- Plato
+- Aristotle
+- Democritus
+- M C Escher — Escher | Maurits Escher
+- Will Hunting — Good Will Hunting
+- Professor Moriarty — Moriarty
+- Charlie Eppes
+- Carol Vorderman — Vorderman
+- Rachel Riley
+- Bill Gates
 
 ### Tier 6: rare jackpots (1)
 
 - Nicolas Bourbaki — Bourbaki
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Maths | Mathematics | Mathematician | Algebra | Calculus | Geometry | Teacher — "Which mathematician? The deep wants a name."
-- Charles Darwin | Marie Curie | Nikola Tesla — "A great scientist, but famous for other things than maths."
+- Charles Darwin | Marie Curie | Nikola Tesla | Carl Sagan | Neil deGrasse Tyson | Thomas Edison | Sigmund Freud | Tesla — "A great scientist, but famous for other things than maths."
+- Steve Jobs | Elon Musk | Mark Zuckerberg | Sheldon Cooper — "Clever with something, but not famous for maths."
