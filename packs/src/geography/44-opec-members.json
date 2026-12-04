@@ -12,7 +12,8 @@
     "KSA",
     "Kingdom of Saudi Arabia",
     "Saudia Arabia",
-    "The Kingdom"
+    "The Kingdom",
+    "Riyadh"
    ],
    "tier": 1
   },
@@ -20,14 +21,18 @@
    "answer": "Iran",
    "aliases": [
     "Islamic Republic of Iran",
-    "Islamic Republic"
+    "Islamic Republic",
+    "Tehran",
+    "Teheran"
    ],
    "tier": 1
   },
   {
    "answer": "Iraq",
    "aliases": [
-    "Republic of Iraq"
+    "Republic of Iraq",
+    "Irak",
+    "Baghdad"
    ],
    "tier": 1
   },
@@ -35,7 +40,9 @@
    "answer": "Kuwait",
    "aliases": [
     "State of Kuwait",
-    "Quwait"
+    "Quwait",
+    "Koweit",
+    "Kuwait City"
    ],
    "tier": 1
   },
@@ -44,7 +51,8 @@
    "aliases": [
     "Venezuala",
     "Venezeula",
-    "Bolivarian Republic of Venezuela"
+    "Bolivarian Republic of Venezuela",
+    "Caracas"
    ],
    "tier": 2
   },
@@ -60,7 +68,9 @@
   {
    "answer": "Nigeria",
    "aliases": [
-    "Federal Republic of Nigeria"
+    "Federal Republic of Nigeria",
+    "Abuja",
+    "Lagos"
    ],
    "tier": 2
   },
@@ -68,14 +78,18 @@
    "answer": "Libya",
    "aliases": [
     "Lybia",
-    "Libia"
+    "Libia",
+    "Libyan Arab Jamahiriya",
+    "State of Libya",
+    "Tripoli"
    ],
    "tier": 2
   },
   {
    "answer": "Algeria",
    "aliases": [
-    "Algiers"
+    "Algiers",
+    "People's Democratic Republic of Algeria"
    ],
    "tier": 3
   },
@@ -84,14 +98,17 @@
    "aliases": [
     "Quatar",
     "Katar",
-    "Qatr"
+    "Qatr",
+    "State of Qatar",
+    "Doha"
    ],
    "tier": 3
   },
   {
    "answer": "Angola",
    "aliases": [
-    "Republic of Angola"
+    "Republic of Angola",
+    "Luanda"
    ],
    "tier": 3
   },
@@ -99,7 +116,9 @@
    "answer": "Ecuador",
    "aliases": [
     "Equador",
-    "Ecquador"
+    "Ecquador",
+    "Republic of Ecuador",
+    "Quito"
    ],
    "tier": 4
   },
@@ -107,14 +126,16 @@
    "answer": "Indonesia",
    "aliases": [
     "Indonasia",
-    "Republic of Indonesia"
+    "Republic of Indonesia",
+    "Jakarta"
    ],
    "tier": 4
   },
   {
    "answer": "Gabon",
    "aliases": [
-    "Gabonese Republic"
+    "Gabonese Republic",
+    "Libreville"
    ],
    "tier": 5
   },
@@ -161,7 +182,10 @@
    "answer": "Equatorial Guinea",
    "aliases": [
     "Equitorial Guinea",
-    "Eq Guinea"
+    "Eq Guinea",
+    "Guinea Ecuatorial",
+    "Republic of Equatorial Guinea",
+    "Malabo"
    ],
    "tier": 6,
    "lore": "One of Africa's smallest countries, rich from offshore oil found in the 1990s, joined OPEC in 2017."
@@ -183,6 +207,60 @@
      "line": "Saudi Arabia, near enough. The deep allows it."
     }
    ]
+  },
+  {
+   "answer": "Sharjah",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An emirate of a country that is in OPEC. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ajman",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An emirate of a country that is in OPEC. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Fujairah",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An emirate of a country that is in OPEC. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ras Al Khaimah",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An emirate of a country that is in OPEC. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Umm Al Quwain",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An emirate of a country that is in OPEC. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Babylon",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Iraq's ancient city. The deep remembers it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -202,7 +280,14 @@
     "Brazil",
     "United States",
     "USA",
-    "Canada"
+    "Canada",
+    "China",
+    "United Kingdom",
+    "UK",
+    "Britain",
+    "Colombia",
+    "Guyana",
+    "Argentina"
    ],
    "reason": "A big oil producer, some in OPEC+, but never a full member."
   },
@@ -213,9 +298,42 @@
     "Petrol",
     "Barrel",
     "Middle East",
-    "Arab"
+    "Arab",
+    "Persian Gulf",
+    "Gulf states",
+    "Arab states"
    ],
    "reason": "Which country? The deep wants a name."
+  },
+  {
+   "answer": "Egypt",
+   "aliases": [
+    "Tunisia"
+   ],
+   "reason": "In OAPEC, the Arab oil club, but never in OPEC itself."
+  },
+  {
+   "answer": "Yemen",
+   "aliases": [
+    "Jordan",
+    "Israel",
+    "Turkey",
+    "Lebanon",
+    "Afghanistan",
+    "Pakistan"
+   ],
+   "reason": "In the region, but never in OPEC."
+  },
+  {
+   "answer": "Democratic Republic of the Congo",
+   "aliases": [
+    "DRC",
+    "DR Congo",
+    "Zaire",
+    "Congo-Kinshasa",
+    "Kinshasa"
+   ],
+   "reason": "The bigger country across the river, never in OPEC."
   }
  ],
  "section": "World"

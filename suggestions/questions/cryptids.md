@@ -6,7 +6,7 @@ Rules: Any creature from folklore or modern sightings whose existence is claimed
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (192 answers)
+## Accepted now (226 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Loch Ness Monster — Nessie | Loch Ness | Lock Ness Monster | Loch Ness Monstor | Nessy | Nessie the Loch Ness Monster
 - Bigfoot — Sasquatch | Sasquatsch | Sasquach | Saskwatch | Squatch
 - Yeti — Abominable Snowman | Yetis | Abominable Snowmen | Migoi | Meh-teh
-- Chupacabra — Chupacabras | El Chupacabra | Chupacabre | Chupakabra | Goat sucker
+- Chupacabra — Chupacabras | El Chupacabra | Chupacabre | Chupakabra | Goat sucker | Chupa
 - Yowie — Yowies | Yowie man | Yahoo
 
 ### Tier 2: common (31)
@@ -25,14 +25,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jersey Devil — Leeds Devil
 - Drop bear — Drop bears
 - Thylacine — Tasmanian tiger
-- Kraken — Krakken
+- Kraken — Krakken | Kraken sea monster
 - Megalodon — Meg
 - Ogopogo — Naitaka
 - Champ — Champy
 - Mokele-mbembe
 - Skunk ape
 - Wendigo — Windigo | Wendago | Wetiko
-- Beast of Bodmin — Beast of Bodmin Moor | Beast of Exmoor | Big cat | Bodmin beast
+- Beast of Bodmin — Beast of Bodmin Moor | Beast of Exmoor | Big cat | Bodmin beast | Exmoor beast
 - Flatwoods monster
 - Dover Demon
 - Thunderbird — Thunderbirds
@@ -46,13 +46,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yeren
 - Mongolian death worm — Death worm | Olgoi-khorkhoi
 - Kappa — Kappas
-- Alien big cats — Alien big cat | Phantom cats | British big cats
+- Alien big cats — Alien big cat | Phantom cats | British big cats | ABC
 - Black panther sightings — Black panther
 - Penrith panther — Blue Mountains panther | Lithgow panther | Blue Mountains big cat
 - Beast of Buchan
 - Grampians puma
 
-### Tier 3: known to fans (137)
+### Tier 3: known to fans (145)
 
 - Tsuchinoko
 - Mapinguari — Mapinguary | Mapinguari beast
@@ -131,7 +131,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trunko
 - Zuiyo-maru carcass — Zuiyo Maru
 - Steller's sea ape
-- St Augustine monster
+- St Augustine monster — Giant octopus | Octopus giganteus
 - Montauk monster carcass
 - Cardiff Giant
 - Chupacabra Texas
@@ -149,21 +149,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flatwoods — Braxton County monster
 - Hopkinsville goblins — Kelly–Hopkinsville goblins
 - Mothman Prophecies
-- Indrid Cold
+- Indrid Cold — Grinning man
 - Sheepsquatch
 - White Thing
 - Snipe — Snipe hunt
 - Tatzelwurm — Tatzelwurms | Stollenwurm
 - Wolpertinger — Wolperdinger | Rasselbock | Skvader
 - Beast of Gevaudan wolf
-- Black Shuck — Shuck
-- Big Grey Man — Am Fear Liath Mòr | Ferlas Mor
+- Black Shuck — Shuck | Black dog
+- Big Grey Man — Am Fear Liath Mòr | Ferlas Mor | Fear liath | Big Grey Man of Ben Macdhui
 - Owlman of Mawnan
 - Surrey puma
 - Fen tiger
 - Beast of Dartmoor
 - Shug Monkey
-- Morag
+- Morag — Loch Morar monster
 - Nessiteras rhombopteryx
 - Ahool bat
 - Kongamato bird
@@ -191,8 +191,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Komodo dragon
 - Platypus
 - Wild haggis — Haggis
+- Rougarou — Rugaru | Loup-garou
+- Werewolf — Werewolves
+- Honey Island Swamp Monster
+- Megalania
+- Fiji mermaid — Feejee mermaid
+- Hoop snake — Hoop snakes
+- Fur-bearing trout
+- Black-eyed children — Black eyed kids
 
-### Tier 4: obscure (18)
+### Tier 4: obscure (38)
 
 - Bunny Man
 - Snallygaster
@@ -204,7 +212,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nahuelito
 - Selma — Seljordsorm
 - Storsjöodjuret — Storsie | Storsjö monster
-- Lagarfljót Worm
+- Lagarfljót Worm — Iceland worm
 - Issie
 - Kasai rex
 - Bukit Timah monkey man — Monkey man
@@ -212,14 +220,44 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Siren Head
 - Pyramid Head
 - Backrooms
+- Bessie — Lake Erie monster | South Bay Bessie
+- Barghest
+- Kushtaka
+- Mogollon Monster
+- Living moa — Moa | Moa sightings
+- Mamlambo
+- Orang bati
+- Jenny Haniver
+- Minnesota Iceman
+- Beast of Busco — Oscar the turtle
+- Shunka warakin
+- Joint snake
+- Sidehill gouger
+- Squonk
+- Fearsome critters
+- Cartoon Cat
+- Little green men
+- Men in Black
+- Dahu
+- Harry and the Hendersons
+
+### Tier 5: expert (6)
+
+- Ponik
+- Kempenfelt Kelly
+- Bergman's bear
+- Batutut
+- Nguoi rung
+- Elwedritsche
 
 ### Tier 6: rare jackpots (1)
 
 - Gloucester sea serpent
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Monster | Creature | Beast | Ghost | Alien | UFO | Dinosaur — "Which one? The deep wants a name."
-- Griffin | Pegasus | Phoenix | Centaur | Minotaur | Medusa — "A creature of myth, but hardly anyone swears it is real today."
+- Griffin | Pegasus | Phoenix | Centaur | Minotaur | Medusa | Dragon | Unicorn | Hydra | Cerberus | Chimera | Basilisk — "A creature of myth, but hardly anyone swears it is real today."
+- Vampire | Vampires | Zombie | Zombies — "A creature of horror stories, not one people go out hunting for."

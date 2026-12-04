@@ -25,14 +25,14 @@ rules: Any disease, syndrome or condition named after a person, usually the doct
 2 Kaposi's sarcoma | Kaposi sarcoma | Kaposi
 2 Burkitt lymphoma | Burkitt's lymphoma | Burkitt's
 2 Tay–Sachs disease | Tay-Sachs | Tay Sachs
-2 Bright's disease
+2 Bright's disease | Bright's
 2 Osgood–Schlatter disease | Osgood-Schlatter | Osgood Schlatter | Osgood Schlatters
 2 Sjögren's syndrome | Sjogren's | Sjogrens | Sjogren syndrome
 2 Paget's disease | Paget's | Paget's disease of bone
 2 Dupuytren's contracture | Dupuytren's | Dupuytren contracture | Viking disease
 2 Munchausen syndrome | Munchausen | Münchausen | Munchausen by proxy | Munchausen's | Munchausen syndrome by proxy | Factitious disorder imposed on another
-2~ Stockholm syndrome :: Named after a city, not a person, and not a disease, but the deep is fond of captives.
-2~ Legionnaires' disease | Legionnaires | Legionellosis :: Named after a convention of the American Legion, not one person. The deep allows it.
+2~ Stockholm syndrome | Stockholm :: Named after a city, not a person, and not a disease, but the deep is fond of captives.
+2~ Legionnaires' disease | Legionnaires | Legionellosis | Legionella :: Named after a convention of the American Legion, not one person. The deep allows it.
 2 Klinefelter syndrome | Klinefelter's | Klinefelter | Klinefelter's syndrome
 2 Turner syndrome | Turner's syndrome | Turner's
 3 Marfan syndrome | Marfan's | Marfan | Marfan's syndrome
@@ -58,7 +58,7 @@ rules: Any disease, syndrome or condition named after a person, usually the doct
 3 Patau syndrome | Patau's syndrome | Trisomy 13
 3 Reye's syndrome | Reye syndrome
 3 Kawasaki disease | Kawasaki's
-3 Still's disease
+3 Still's disease | Still's | Adult-onset Still's disease
 3 Peyronie's disease | Peyronies
 3 Tietze syndrome | Tietze's syndrome
 3 Brugada syndrome | Brugada
@@ -68,15 +68,15 @@ rules: Any disease, syndrome or condition named after a person, usually the doct
 3 Hirschsprung's disease | Hirschsprungs | Hirschsprung disease
 3 Charcot–Marie–Tooth disease | Charcot-Marie-Tooth | CMT
 3 Barrett's oesophagus | Barrett's esophagus | Barrett's
-3 Whipple's disease | Whipple disease
+3 Whipple's disease | Whipple disease | Whipple
 3 Conn's syndrome
 3 Sheehan's syndrome | Sheehan syndrome
 3 Sydenham's chorea | Sydenham chorea | St Vitus' dance | Saint Vitus dance
-3 Pott's disease
+3 Pott's disease | Pott's
 3 Buerger's disease
-3 Kienböck's disease
+3 Kienböck's disease | Kienbock | Kienbock's
 3 Legg–Calvé–Perthes disease | Perthes disease | Legg–Calvé–Perthes | Perthes
-3 Sever's disease
+3 Sever's disease | Sever's
 3 Bowen's disease
 3 Batten disease | Batten's disease
 3 Capgras delusion | Capgras syndrome | Capgras
@@ -84,17 +84,17 @@ rules: Any disease, syndrome or condition named after a person, usually the doct
 3 De Clérambault's syndrome | De Clerambault syndrome | Erotomania
 6 Stendhal syndrome :: Named after the French writer Stendhal, who felt faint and dizzy on seeing the art of Florence in 1817. Visitors there still report it.
 x Disease | Syndrome | Illness | Condition | Virus | Cancer | Flu | Cold :: Which one? The deep wants a name.
-x Diabetes | Asthma | Measles | Arthritis | Malaria | Cholera :: A disease, but not named after a person.
+x Diabetes | Asthma | Measles | Arthritis | Malaria | Cholera | Covid | Covid-19 | Polio | Smallpox | Tuberculosis | TB | HIV | AIDS | Leukaemia | Leukemia | Pneumonia | Chickenpox | Mumps | Rabies | Tetanus | Scurvy | Rickets | Gout | Migraine | Epilepsy | Schizophrenia | Plague | Black Death | Typhoid | Yellow fever | Dengue | Hepatitis | Influenza | Shingles | Lupus | Psoriasis | Eczema | Glaucoma :: A disease, but not named after a person.
 # Widened 29 Nov 2026
-3+ Lewy body dementia / Dementia with Lewy bodies / Lewy body disease / Lewy bodies | Pick's disease / Picks disease | Wernicke's aphasia | Broca's aphasia / Brocas aphasia | Bell's mania | Ganser syndrome | Diogenes syndrome | Peter Pan syndrome | Cinderella syndrome | Othello syndrome | Ondine's curse / Ondine's syndrome | Alice in Wonderland syndrome / Todd's syndrome | Jerusalem syndrome | Paris syndrome | Florence syndrome
+3+ Lewy body dementia / Dementia with Lewy bodies / Lewy body disease / Lewy bodies | Pick's disease / Picks disease | Wernicke's aphasia | Broca's aphasia / Brocas aphasia / Broca / Broca's area | Bell's mania | Ganser syndrome | Diogenes syndrome | Peter Pan syndrome | Cinderella syndrome | Othello syndrome | Ondine's curse / Ondine's syndrome | Alice in Wonderland syndrome / Todd's syndrome | Jerusalem syndrome | Paris syndrome | Florence syndrome
 3+ Lesch–Nyhan syndrome / Lesch-Nyhan / Lesch Nyhan | Fragile X | Noonan syndrome / Noonan's | DiGeorge syndrome / Di George syndrome | Cri du chat | Waardenburg syndrome | Treacher Collins syndrome / Treacher Collins | Crouzon syndrome | Apert syndrome | Sturge–Weber syndrome / Sturge-Weber | Von Hippel–Lindau disease / Von Hippel-Lindau / VHL | Von Willebrand disease / Von Willebrands / Von Willebrand's | Hartnup disease | Menkes disease | Alport syndrome | Bartter syndrome | Gilbert's syndrome / Gilberts syndrome / Gilbert syndrome | Crigler–Najjar syndrome / Crigler-Najjar | Dubin–Johnson syndrome / Dubin-Johnson
-3+ Hashimoto's encephalopathy | Grave's ophthalmopathy | Addisonian crisis | Zollinger–Ellison syndrome / Zollinger-Ellison | Mallory–Weiss tear / Mallory-Weiss | Boerhaave syndrome | Budd–Chiari syndrome / Budd-Chiari | Goodpasture syndrome / Goodpasture's | Wegener's granulomatosis / Wegeners | Churg–Strauss syndrome / Churg-Strauss | Takayasu's arteritis / Takayasu arteritis | Henoch–Schönlein purpura / Henoch-Schonlein purpura / HSP | Kimura disease | Castleman disease | Hand–Schüller–Christian disease | Letterer–Siwe disease | Waldenström macroglobulinemia / Waldenstrom's | Ewing's sarcoma / Ewing sarcoma / Ewings | Wilms' tumour / Wilms tumor / Wilms tumour | Merkel cell carcinoma | Hürthle cell / Hurthle cell carcinoma | Krukenberg tumour | Pancoast tumour / Pancoast tumor
-3+ Baker's cyst / Bakers cyst | Morton's neuroma / Mortons neuroma | De Quervain's tenosynovitis / De Quervain's / De Quervains | Scheuermann's disease / Scheuermann's kyphosis | Freiberg's disease | Köhler disease / Kohler disease | Madelung's deformity | Volkmann's contracture | Sudeck's atrophy | Colles' fracture / Colles fracture | Smith's fracture | Pott's fracture | Jones fracture | Bennett's fracture | Monteggia fracture | Galeazzi fracture | Maisonneuve fracture | Barton's fracture | Boxer's fracture
-3+ Lobstein syndrome | Romano–Ward syndrome / Long QT / Romano-Ward | Jervell and Lange-Nielsen syndrome | Hutchinson–Gilford progeria / Hutchinson-Gilford / Progeria | Werner syndrome | Cockayne syndrome | Bloom syndrome | Usher syndrome | Leber's congenital amaurosis / Leber | Stargardt disease / Stargardt's | Coats' disease / Coats disease | Best disease | Eales disease | Fuchs' dystrophy / Fuchs dystrophy | Horner's syndrome / Horner syndrome | Adie's pupil / Adie syndrome | Argyll Robertson pupil | Ramsay Hunt syndrome / Ramsay Hunt | Bell's phenomenon | Arnold–Chiari malformation / Chiari malformation / Arnold-Chiari | Dandy–Walker syndrome / Dandy-Walker | Moyamoya / Moya moya | Binswanger's disease | Gerstmann–Sträussler–Scheinker / Gerstmann-Straussler-Scheinker / GSS | Kluver–Bucy syndrome / Klüver–Bucy / Kluver-Bucy | Kleine–Levin syndrome / Kleine-Levin / Sleeping Beauty syndrome | Tourette's disorder
-3+ Plummer–Vinson syndrome | Plummer's disease | Graves–Basedow / Basedow's disease / Basedow | Riedel's thyroiditis | De Quervain's thyroiditis | Nelson's syndrome | Simmonds' disease | Kallmann syndrome / Kallmann | Laron syndrome | Sotos syndrome | Beckwith–Wiedemann syndrome / Beckwith-Wiedemann | Russell–Silver syndrome / Silver-Russell | Cornelia de Lange syndrome | Smith–Magenis syndrome | Rubinstein–Taybi syndrome | Wiskott–Aldrich syndrome / Wiskott-Aldrich | Chediak–Higashi syndrome | Job syndrome | Bruton's agammaglobulinemia | Kostmann syndrome | Diamond–Blackfan anaemia / Diamond-Blackfan
+3+ Hashimoto's encephalopathy | Grave's ophthalmopathy | Addisonian crisis | Zollinger–Ellison syndrome / Zollinger-Ellison | Mallory–Weiss tear / Mallory-Weiss | Boerhaave syndrome | Budd–Chiari syndrome / Budd-Chiari | Goodpasture syndrome / Goodpasture's | Wegener's granulomatosis / Wegeners | Churg–Strauss syndrome / Churg-Strauss | Takayasu's arteritis / Takayasu arteritis | Henoch–Schönlein purpura / Henoch-Schonlein purpura / HSP | Kimura disease | Castleman disease / Castleman's | Hand–Schüller–Christian disease | Letterer–Siwe disease / Letterer-Siwe | Waldenström macroglobulinemia / Waldenstrom's | Ewing's sarcoma / Ewing sarcoma / Ewings | Wilms' tumour / Wilms tumor / Wilms tumour | Merkel cell carcinoma | Hürthle cell / Hurthle cell carcinoma | Krukenberg tumour / Krukenberg tumor | Pancoast tumour / Pancoast tumor
+3+ Baker's cyst / Bakers cyst | Morton's neuroma / Mortons neuroma | De Quervain's tenosynovitis / De Quervain's / De Quervains | Scheuermann's disease / Scheuermann's kyphosis / Scheuermann | Freiberg's disease | Köhler disease / Kohler disease | Madelung's deformity | Volkmann's contracture | Sudeck's atrophy | Colles' fracture / Colles fracture / Colles | Smith's fracture | Pott's fracture | Jones fracture | Bennett's fracture | Monteggia fracture | Galeazzi fracture | Maisonneuve fracture | Barton's fracture / Barton fracture | Boxer's fracture
+3+ Lobstein syndrome | Romano–Ward syndrome / Long QT / Romano-Ward | Jervell and Lange-Nielsen syndrome | Hutchinson–Gilford progeria / Hutchinson-Gilford / Progeria | Werner syndrome | Cockayne syndrome | Bloom syndrome | Usher syndrome | Leber's congenital amaurosis / Leber | Stargardt disease / Stargardt's | Coats' disease / Coats disease | Best disease | Eales disease | Fuchs' dystrophy / Fuchs dystrophy | Horner's syndrome / Horner syndrome | Adie's pupil / Adie syndrome / Adie pupil / Holmes-Adie syndrome | Argyll Robertson pupil | Ramsay Hunt syndrome / Ramsay Hunt / Ramsay Hunt's | Bell's phenomenon | Arnold–Chiari malformation / Chiari malformation / Arnold-Chiari | Dandy–Walker syndrome / Dandy-Walker | Moyamoya / Moya moya | Binswanger's disease | Gerstmann–Sträussler–Scheinker / Gerstmann-Straussler-Scheinker / GSS | Kluver–Bucy syndrome / Klüver–Bucy / Kluver-Bucy | Kleine–Levin syndrome / Kleine-Levin / Sleeping Beauty syndrome | Tourette's disorder
+3+ Plummer–Vinson syndrome | Plummer's disease | Graves–Basedow / Basedow's disease / Basedow | Riedel's thyroiditis | De Quervain's thyroiditis | Nelson's syndrome | Simmonds' disease | Kallmann syndrome / Kallmann | Laron syndrome | Sotos syndrome | Beckwith–Wiedemann syndrome / Beckwith-Wiedemann | Russell–Silver syndrome / Silver-Russell | Cornelia de Lange syndrome | Smith–Magenis syndrome | Rubinstein–Taybi syndrome | Wiskott–Aldrich syndrome / Wiskott-Aldrich | Chediak–Higashi syndrome | Job syndrome / Hyper-IgE syndrome | Bruton's agammaglobulinemia / Bruton's agammaglobulinaemia / Bruton's | Kostmann syndrome | Diamond–Blackfan anaemia / Diamond-Blackfan
 3+~ Zika | Ebola | Marburg virus / Marburg | West Nile virus / West Nile | Lassa fever / Lassa | Rocky Mountain spotted fever | Coxsackie / Coxsackie virus | Norwalk virus / Norovirus | Hantavirus / Hanta | Japanese encephalitis | Spanish flu | Bornholm disease | Q fever :: Named after a place, not a person. The deep lets it pass.
 3+~ Tommy John surgery | Salk vaccine :: Named after a person, if not a disease. The deep allows it.
-3+~ Achilles tendinitis / Achilles heel / Achilles tendon :: Named after a hero, not a doctor. The deep counts the heel.
+3+~ Achilles tendinitis / Achilles heel / Achilles tendon / Achilles / Achilles tendonitis :: Named after a hero, not a doctor. The deep counts the heel.
 3+~ Oedipus complex / Electra complex / Narcissism / Narcissistic personality disorder / Sadism / Masochism / Priapism :: Named after a figure of myth or a writer. The deep allows it.
 3+~ Munchausen by internet :: A name for a pattern, not a diagnosis. The deep counts it.
 3+~ Elephant Man disease / Proteus syndrome :: Joseph Merrick had it. The deep counts the man.
@@ -105,4 +105,50 @@ x Diabetes | Asthma | Measles | Arthritis | Malaria | Cholera :: A disease, but 
 3+~ Rickettsia | Escherichia coli / E coli / E. coli | Klebsiella | Neisseria | Shigella / Shigellosis | Yersinia :: Named after the person who found the bug. The deep counts it.
 
 3 Christmas disease | Haemophilia B | Hemophilia B :: Haemophilia B, named after Stephen Christmas, the first patient described, in 1952.
-3~ Tommy John injury :: Named after a pitcher whose elbow was rebuilt in 1974. An injury, not a disease. Counted.
+3~ Tommy John injury | Tommy John :: Named after a pitcher whose elbow was rebuilt in 1974. An injury, not a disease. Counted.
+# Widened 4 Dec 2026 (N29)
+3 Hansen's disease | Hansen's | Hansen disease
+3~ Leprosy :: Known to doctors as Hansen's disease, after Gerhard Hansen, who found its cause. The deep counts it.
+3~ Motor neurone disease | Motor neuron disease | MND | ALS | Amyotrophic lateral sclerosis :: Lou Gehrig's disease by its other name, and Charcot's disease in France. The deep counts it.
+3 Weil's disease | Weil disease
+4~ Leptospirosis :: Weil's disease is its worst form, named after Adolf Weil. The deep counts it.
+4 Pfeiffer's disease | Pfeiffer's glandular fever
+4~ Glandular fever | Mononucleosis | Mono | Kissing disease :: Germans still call it Pfeiffer's disease, after the doctor Emil Pfeiffer. The deep counts it.
+4~ Epstein–Barr virus | Epstein-Barr | EBV :: A virus named after the two people who found it. The deep counts it.
+3 Tetralogy of Fallot | Fallot | Fallot's tetralogy | TOF
+3 Erb's palsy | Erb palsy | Erb–Duchenne palsy
+4 Klumpke's palsy | Klumpke palsy | Klumpke
+4 Friedreich's ataxia | Friedreich ataxia
+4 Lynch syndrome | Lynch
+4 Li–Fraumeni syndrome | Li-Fraumeni
+4 Peutz–Jeghers syndrome | Peutz-Jeghers
+4 Von Recklinghausen disease | Von Recklinghausen's disease | Recklinghausen | Neurofibromatosis | NF1
+4 Bourneville disease | Tuberous sclerosis
+4 Willis–Ekbom disease | Willis-Ekbom | Ekbom syndrome | Ekbom | Restless legs syndrome | Restless leg syndrome
+4 Pickwickian syndrome | Pickwickian | Obesity hypoventilation syndrome :: Named after Joe, the fat boy in The Pickwick Papers, who falls asleep wherever he stands.
+4 Reiter's syndrome | Reiter syndrome | Reactive arthritis
+4 Osler–Weber–Rendu disease | Osler-Weber-Rendu | Hereditary haemorrhagic telangiectasia | HHT
+4+ Hunter syndrome / Hunter's syndrome / Hunter's disease | Hurler syndrome / Hurler's syndrome | Sanfilippo syndrome / Sanfilippo | Morquio syndrome / Morquio
+4+ Krabbe disease / Krabbe | Canavan disease / Canavan | Zellweger syndrome / Zellweger | Refsum disease / Refsum | Sandhoff disease / Sandhoff | Wolman disease | Von Gierke disease / Von Gierke's | McArdle disease / McArdle's | Pelizaeus–Merzbacher disease / Pelizaeus-Merzbacher | Hallervorden–Spatz disease / Hallervorden-Spatz
+4+ Felty syndrome / Felty's syndrome | West syndrome | Sweet's syndrome / Sweet syndrome | Kanner syndrome / Kanner's syndrome | Gerstmann syndrome / Gerstmann's syndrome | Gitelman syndrome | Costello syndrome | Lofgren syndrome | Mendelson's syndrome / Mendelson syndrome | Cowden syndrome | Turcot syndrome | Lazarus syndrome / Lazarus phenomenon
+4 Poland syndrome :: Named after Alfred Poland, a London surgeon, not the country.
+4+ Asherman syndrome | Caplan syndrome | Meigs syndrome | Duane syndrome | Evans syndrome | Gardner syndrome | Anton syndrome / Anton–Babinski syndrome | Liddle syndrome | Pendred syndrome | Wolfram syndrome | Stickler syndrome | Alagille syndrome | Jacobsen syndrome | Goldenhar syndrome | Netherton syndrome | Maffucci syndrome
+4+ Kartagener syndrome / Kartagener's | Eisenmenger syndrome / Eisenmenger's | Ebstein's anomaly / Ebstein anomaly | Dressler syndrome / Dressler's | Libman–Sacks endocarditis / Libman-Sacks | Prinzmetal angina / Prinzmetal's angina | Stokes–Adams attacks / Stokes-Adams / Adams-Stokes | Barlow's syndrome | Holt–Oram syndrome / Holt-Oram | Hamman–Rich syndrome / Hamman-Rich
+4+ Lennox–Gastaut syndrome / Lennox-Gastaut | Landau–Kleffner syndrome / Landau-Kleffner | Dravet syndrome / Dravet | Rasmussen's encephalitis / Rasmussen encephalitis | Jacksonian seizure / Jacksonian march | Todd's paralysis / Todd's palsy | Lambert–Eaton syndrome / Lambert-Eaton / Eaton-Lambert | Miller Fisher syndrome | Devic's disease / Devic disease | Schilder's disease | Tolosa–Hunt syndrome / Tolosa-Hunt | Moebius syndrome / Möbius syndrome | Charles Bonnet syndrome | Balint's syndrome | Fregoli delusion / Fregoli syndrome | Briquet's syndrome
+4+ Kearns–Sayre syndrome / Kearns-Sayre | Emery–Dreifuss muscular dystrophy / Emery-Dreifuss | Loeys–Dietz syndrome / Loeys-Dietz | Smith–Lemli–Opitz syndrome / Smith-Lemli-Opitz | Wolf–Hirschhorn syndrome / Wolf-Hirschhorn | McCune–Albright syndrome / McCune-Albright | Pierre Robin sequence / Pierre Robin syndrome | Potter sequence / Potter syndrome | Riley–Day syndrome / Riley-Day | Shy–Drager syndrome / Shy-Drager | Stein–Leventhal syndrome / Stein-Leventhal | Fitz-Hugh–Curtis syndrome / Fitz-Hugh-Curtis | Mayer–Rokitansky–Küster–Hauser syndrome / MRKH
+4+ Bernard–Soulier syndrome / Bernard-Soulier | Glanzmann thrombasthenia / Glanzmann's | Cooley's anaemia / Cooley's anemia | Sézary syndrome | Kikuchi disease / Kikuchi's | Langerhans cell histiocytosis
+4+ Meckel's diverticulum / Meckel diverticulum | Zenker's diverticulum / Zenker diverticulum | Caroli disease | Mondor's disease | Dercum's disease | Darier disease / Darier's | Hailey–Hailey disease / Hailey-Hailey | Lyell's syndrome | Fordyce spots | Spitz naevus / Spitz nevus | Sutton naevus | Klippel–Trénaunay syndrome / Klippel-Trenaunay | Muir–Torre syndrome / Muir-Torre | Gorlin syndrome
+4+ Vincent's angina | Ludwig's angina | Fournier's gangrene | Carrión's disease | Leishmaniasis | Babesiosis | Ehrlichiosis | Nocardiosis | Donovanosis | Kaposi's varicelliform eruption
+4+ Blount's disease | Caffey disease | Ollier disease | Panner disease | Sinding-Larsen–Johansson / Sinding-Larsen-Johansson syndrome | Sprengel's deformity | Klippel–Feil syndrome / Klippel-Feil | Ledderhose disease | Haglund's deformity | Lisfranc injury / Lisfranc fracture | Hill–Sachs lesion / Hill-Sachs | Bankart lesion | Segond fracture | Charcot joint / Charcot foot
+4+ Brown-Séquard syndrome / Brown-Sequard | Vogt–Koyanagi–Harada disease / Vogt-Koyanagi-Harada | Mikulicz disease
+3+~ Nipah virus / Nipah | Rift Valley fever | Barmah Forest virus / Barmah Forest | Crimean–Congo haemorrhagic fever / Crimean-Congo fever :: Named after a place, not a person. The deep lets it pass.
+4+~ Lima syndrome :: Named after a city, not a person. The deep lets it pass.
+4+ Rapunzel syndrome | Napoleon complex
+3+~ Dunning–Kruger effect / Dunning-Kruger | Mandela effect :: An effect named after people, not a disease. The deep counts it.
+4~ Typhoid Mary :: A carrier, not a disease, but Mary Mallon's nickname stuck. The deep counts her.
+4+~ Osler's nodes / Osler nodes | Koplik spots / Koplik's spots | Kayser–Fleischer rings / Kayser-Fleischer | Virchow's node | Sister Mary Joseph nodule | Babinski sign / Babinski reflex | Murphy's sign | Cheyne–Stokes breathing / Cheyne-Stokes / Cheyne-Stokes respiration | Kussmaul breathing / Kussmaul respiration | Trousseau's sign | Chvostek's sign | Battle's sign | Romberg's sign / Romberg test | Hutchinson's teeth | Heberden's nodes | Bouchard's nodes :: A sign of a disease, named after a doctor. The deep counts it.
+3+~ Heimlich manoeuvre / Heimlich maneuver / Heimlich | Apgar score / Apgar | Pap smear / Pap test | Kegel exercises / Kegels | Whipple procedure :: Named after a person, if not a disease. The deep allows it.
+
+4+ Pfeiffer syndrome | Werdnig–Hoffmann disease / Werdnig-Hoffmann
+4+~ Bartonella / Bartonellosis | Burkholderia :: Named after the person who found the bug. The deep counts it.
+4~ Caesarean section | Caesarean | C-section | Cesarean section | Cesarean :: Said to be named after Julius Caesar, and not a disease. The deep allows it.

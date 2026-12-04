@@ -6,20 +6,20 @@ Rules: Any lolly, candy or sweet, by brand or common name. Chocolate bars count 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (278 answers)
+## Accepted now (353 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
 - Jelly Babies — Jelly Baby | Jelly babys
-- Snakes — Snake | Jelly snakes | Allen's Snakes | Snakes Alive | Jelly snake | Lolly snakes
+- Snakes — Snake | Jelly snakes | Allen's Snakes | Snakes Alive | Jelly snake | Lolly snakes | Gummy snakes | Sour snakes
 - Freddo — Freddo Frog | Freddos | Freddo Frogs
 - Redskins — Redskin
 - Minties — Mintie
 - Mentos — Mento
-- Gummy bears — Gummi bears | Gummy bear | Jelly bears | Gummies | Gummy | Gummi
-- Chupa Chups — Lollipop | Lollipops | Lollypop | Chuppa Chups | Chupa Chup | Lollypops | Suckers | Sucker
+- Gummy bears — Gummi bears | Gummy bear | Jelly bears | Gummies | Gummy | Gummi | Haribo goldbears
+- Chupa Chups — Lollipop | Lollipops | Lollypop | Chuppa Chups | Chupa Chup | Lollypops | Suckers | Sucker | Chuppa | Chuppa Chupps
 
 ### Tier 2: common (33)
 
@@ -27,12 +27,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jaffas — Jaffa | Jaffa balls
 - Clinkers — Clinker
 - Milk Bottles — Milk bottle
-- Sherbet — Sherbet cone | Sherbet bomb | Sherbet Bombs
+- Sherbet — Sherbet cone | Sherbet bomb | Sherbet Bombs | Sherbet straws
 - Wizz Fizz — Wiz Fiz
 - Musk sticks — Musk stick | Musk
 - Bananas — Allen's Bananas
 - Freckles — Freckle | Hundreds and thousands
-- Chicos
+- Chicos — Chico babies
 - Cobbers
 - Killer Pythons — Killer Python
 - Red Frogs — Frogs | Allen's Red Frogs | Red frog
@@ -41,8 +41,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Strawberries and cream
 - Raspberries — Raspberry lollies
 - Teeth — Lolly teeth | Jelly teeth | Fangs
-- Spearmint leaves
-- Marshmallow — Marshmallows | Pascall marshmallows
+- Spearmint leaves — Mint leaves
+- Marshmallow — Marshmallows | Pascall marshmallows | Pink and whites | Pink and white marshmallows
 - Fairy floss — Cotton candy | Candy floss
 - Rock candy — Rock | Seaside rock
 - Candy cane — Candy canes
@@ -53,11 +53,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Starburst — Opal Fruits | Starbursts
 - Maltesers — Malteser
 - Tic Tac — Tic Tacs
-- Life Savers
+- Life Savers — Musk Life Savers
 - Lolly bag — Party bag | Mixed lollies | Pick and mix | Pick n mix
 - Mint — Mints
 
-### Tier 3: known to fans (228)
+### Tier 3: known to fans (258)
 
 - Fruit Tingles
 - Polo — Polo mints
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Werther's Original — Werthers | Butterscotch
 - Toffee — Toffees
 - Caramel — Caramels
-- Caramello Koala — Caramel Koala | Caramello
+- Caramello Koala — Caramel Koala | Caramello | Koala | Koalas
 - Fudge
 - Nougat
 - Turkish delight
@@ -73,7 +73,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Liquorice allsorts — Allsorts
 - Sour Patch Kids
 - Sour Worms — Jelly worms | Gummy worms
-- Sour Straps — Sour strap
+- Sour Straps — Sour strap | Sour belts
 - Warheads
 - Nerds
 - Pop Rocks — Popping candy
@@ -84,7 +84,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bubble gum — Chewing gum | Gum
 - Juicy Fruit
 - Wrigley's
-- Pez
+- Pez — Pez dispenser
 - Chewits
 - Wine Gums
 - Fruit pastilles — Rowntree's Fruit Pastilles
@@ -102,7 +102,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cola bottles — Fizzy cola bottles | Fizzy cola
 - Peppermint crisp
 - Chokito
-- Cherry Ripe
+- Cherry Ripe — Cherry Ripe bar
 - Violet Crumble
 - Crunchie
 - Picnic
@@ -111,17 +111,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kit Kat
 - Twix
 - Milky Way
-- Bounty
+- Bounty — Bounty bar
 - Polly Waffle
 - Golden Rough
 - Aniseed balls
 - Candy corn
 - Peeps
 - Tootsie Roll
-- Reese's Pieces — Reese's
+- Reese's Pieces — Reese's | Reese's Peanut Butter Cups | Peanut butter cups
 - Dum Dums
 - Ring Pop
-- Natural Confectionery — Natural Confectionery Company
+- Natural Confectionery — Natural Confectionery Company | Natural Confectionery snakes
 - Pascall
 - Allen's
 - Kool Mints
@@ -133,7 +133,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mega Fizzers
 - Chomp
 - Wonka Nerds
-- Bertie Bott's — Bertie Bott's Every Flavour Beans
+- Bertie Bott's — Bertie Bott's Every Flavour Beans | Every Flavour Beans | Every Flavor Beans
 - Golden Gaytime — Gaytime
 - Curly Wurly
 - Crunchie bar
@@ -143,7 +143,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boost — Boost bar
 - Time Out
 - Moro
-- Lion bar
+- Lion bar — Lion
 - Toblerone
 - Milkybar
 - Buttons — Chocolate buttons
@@ -159,7 +159,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Daim
 - Crunch
 - Lindt balls — Lindor
-- Ferrero Rocher — Ferrero Roche | Rocher
+- Ferrero Rocher — Ferrero Roche | Rocher | Ferrero
 - Kinder Bueno — Bueno
 - Hershey's Kisses — Hershey's | Kisses
 - Butterfinger
@@ -199,7 +199,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pixy Stix — Pixie Sticks | Pixy Sticks
 - Sugar Daddy
 - Bit-O-Honey
-- Necco Wafers
+- Necco Wafers — Necco
 - Atomic Fireball — Fireballs
 - Big League Chew
 - Bazooka — Bazooka Joe
@@ -244,9 +244,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sour Patch
 - Toxic Waste
 - Cry Baby — Cry Babies
-- Wonka Bar
+- Wonka Bar — Wonka
 - Nerds Rope
-- Rainbow straps — Strap | Straps
+- Rainbow straps — Strap | Straps | Rainbow belts
 - Bubble tape — Hubba Bubba Bubble Tape
 - Bubblicious
 - Hubba Bubba gum
@@ -259,7 +259,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Daifuku
 - Hello Panda
 - Pocky
-- Botan rice candy — White Rabbit | White Rabbit candy
+- Botan rice candy — White Rabbit | White Rabbit candy | Botan
 - Haw flakes
 - Lokum
 - Halwa
@@ -275,8 +275,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mazapán
 - Pulparindo
 - Duvalín
-- Salmiak — Salty liquorice | Salt liquorice
-- Tyrkisk Peber
+- Salmiak — Salty liquorice | Salt liquorice | Salmiakki
+- Tyrkisk Peber — Turkish pepper
 - Ga-Jol
 - Kinder Joy
 - Kinder
@@ -287,8 +287,38 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flumps
 - Foam bananas — Foam shrimps | Shrimps
 - Jelly Babies Bassetts — Bassetts
+- Cadbury
+- Nestlé
+- Favourites — Cadbury Favourites
+- Celebrations
+- Quality Street
+- Heroes
+- Tim Tam — Tim Tams
+- Wagon Wheel — Wagon Wheels
+- Iced VoVo
+- Monte Carlo
+- Jersey caramels
+- Choc buds — Chocolate buds | Milk choc buds
+- Caramel buds
+- Bullets — Liquorice bullets | Licorice bullets | Choc bullets | Chocolate bullets
+- Mint bullets
+- Lemon drops
+- Bertie Beetle — Bertie Beetles
+- Wicked Fizz
+- Choo Choo bars — Choo Choo bar
+- Fads — Fads candy sticks | Candy cigarettes | Lolly cigarettes
+- Jubes — Fruit jubes
+- Gumdrops
+- Gumballs — Gumball
+- Fruit by the Foot
+- Fruit Roll-Ups — Roll-Ups
+- Flying saucers
+- Dip Dab — Sherbet Dip Dab
+- Fried eggs
+- Cola cubes — Kola kubes
+- Bonbons — Strawberry bonbons | Lemon bonbons | Toffee bonbons
 
-### Tier 4: obscure (8)
+### Tier 4: obscure (46)
 
 - Push Pop
 - Kinder Surprise — Kinder egg
@@ -296,8 +326,56 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Halva
 - Gulab jamun
 - Barfi
-- Ladoo
+- Ladoo — Laddu | Laddoo
 - Jalebi
+- Pods
+- Teasers — Maltesers Teasers
+- Crunchie Rocks
+- Aniseed rings
+- Fruchocs
+- Columbines
+- Anticol
+- Eucalyptus drops
+- Ricola
+- Sour Punch
+- Trolli
+- PayDay
+- Charleston Chew
+- Heath bar
+- Goobers
+- Raisinets
+- Sno-Caps
+- Dots
+- Good & Plenty
+- Jujubes
+- Jujyfruits
+- Chuckles
+- Circus peanuts
+- 100 Grand
+- Mr. Goodbar
+- Whatchamacallit
+- Oh Henry!
+- Sweethearts
+- Wham bar — Wham bars
+- Highland toffee
+- Spangles
+- Rainbow drops
+- Pineapple chunks
+- Chocolate limes
+- Buttermints
+- Sports mixture
+- Edinburgh rock
+- Tablet
+
+### Tier 5: expert (7)
+
+- Zagnut
+- Mary Jane
+- Abba-Zaba
+- Chick-O-Stick
+- Clark Bar
+- Cow Tales
+- Soor plooms
 
 ### Tier 6: rare jackpots (1)
 

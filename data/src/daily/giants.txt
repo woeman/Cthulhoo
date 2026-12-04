@@ -4,7 +4,7 @@ category: myth
 flavor: Footprints on the sea floor, each one big enough to drown a town. Whatever made them is still walking.
 rules: Any named giant, titan, ogre or very large person from mythology, folklore, the Bible, books, films, TV or games.
 ---
-1 Goliath | Goliath of Gath | Golliath | Goliah
+1 Goliath | Goliath of Gath | Golliath | Goliah | David and Goliath
 1 The BFG | BFG | Big Friendly Giant | The Big Friendly Giant | Big Freindly Giant
 1 Hagrid | Rubeus Hagrid | Hagred
 1 Cyclops | Polyphemus | Cyclopes | Cyclopse | Polephemus
@@ -13,7 +13,7 @@ rules: Any named giant, titan, ogre or very large person from mythology, folklor
 1 Jack and the Beanstalk giant | The giant from Jack and the Beanstalk | Fee-fi-fo-fum | Blunderbore
 2~ Shrek :: An ogre, and ogres are giants in the old stories. Counted.
 1 Ymir | Aurgelmir | Ymer
-1 Kronos | Cronus | Cronos | Kronus
+1 Kronos | Cronus | Cronos | Kronus | Saturn
 2 Titans | Titan | The Titans
 2 Prometheus
 2 Oceanus | Okeanos
@@ -21,7 +21,7 @@ rules: Any named giant, titan, ogre or very large person from mythology, folklor
 2 Rhea | Rheia
 2 Typhon | Typhoeus
 2 Antaeus | Antaios
-2 Talos
+2 Talos | Talos of Crete
 2 Orion
 2 Briareus | Hecatoncheires | Hundred-Handed Ones | Hekatonkheires | Aegaeon
 2 Enceladus
@@ -29,7 +29,7 @@ rules: Any named giant, titan, ogre or very large person from mythology, folklor
 2 Otus and Ephialtes | Aloadae | Otus | Ephialtes
 2 Argus | Argus Panoptes | Argos
 2 Gogmagog | Gog and Magog | Gog | Magog
-2 Fionn mac Cumhaill | Finn McCool | Fionn MacCool | Finn MacCool
+2 Fionn mac Cumhaill | Finn McCool | Fionn MacCool | Finn MacCool | Fionn | Fingal | Finn
 2 Benandonner | Scottish giant
 2 Bran the Blessed | Bendigeidfran | Brân
 2 Ysbaddaden | Ysbaddaden Pencawr
@@ -39,7 +39,7 @@ rules: Any named giant, titan, ogre or very large person from mythology, folklor
 2 Skrymir | Útgarða-Loki | Utgard-Loki
 2 Surtr | Surt | Surtur
 2 Hrungnir
-2 Thiazi | Þjazi | Thjazi
+2 Thiazi | Þjazi | Thjazi | Thiassi
 2 Skaði | Skadi
 2 Gerðr | Gerd
 2 Angrboða | Angrboda
@@ -55,7 +55,7 @@ rules: Any named giant, titan, ogre or very large person from mythology, folklor
 2 Pangu | Pan Gu
 2 Kuafu | Kua Fu
 2 Daidarabotchi | Daidara-bocchi
-2 Nephilim
+2 Nephilim | Gibborim
 2 Og | Og of Bashan | King Og
 2 Anakim | Anak
 2 Humbaba | Huwawa
@@ -88,10 +88,10 @@ rules: Any named giant, titan, ogre or very large person from mythology, folklor
 2 André the Giant | Andre the Giant | André René Roussimoff
 2 Galactus
 2 Colossus
-2 Attack on Titan titans | Colossal Titan | Armored Titan | Attack Titan
+2 Attack on Titan titans | Colossal Titan | Armored Titan | Attack Titan | Eren Yeager | Eren Jaeger
 2 The Giant from Into the Woods
 2 Grawp
-2 Madame Maxime :: Half-giant, and headmistress of Beauxbatons. Counted.
+2 Madame Maxime | Olympe Maxime :: Half-giant, and headmistress of Beauxbatons. Counted.
 2 Fezzik
 2 Bigfoot | Big Foot | Sasquatch
 2 Yeti | Abominable Snowman
@@ -99,8 +99,65 @@ rules: Any named giant, titan, ogre or very large person from mythology, folklor
 2 Colossal Titan | Armored Titan | Attack Titan | Beast Titan | Female Titan | Founding Titan
 2 The Giant from Into the Woods | Giant's wife | Giantess
 2 Tom Hickathrift | Hickathrift
-2 Babe the Blue Ox | Babe
+2 Babe the Blue Ox | Babe | Paul Bunyan's ox
 3+ Ravana | Bhima | Oni | Troll / Trolls | Gargamelle | Gaia / Gaea | Iapetus | Coeus | Crius | Mnemosyne | Tethys | Theia | Phoebe | Themis | Epimetheus | Menoetius | Ophion | Mimas | Pallas | Polybotes | Clytius | Eurytus | Gration | Agrius | Thoon | Tityos / Tityus | Geryon | Cacus | Amycus | Laestrygonians / Laestrygones | Arges / Brontes / Steropes | Cottus / Gyges | Hrimthursar / Rime giants | Fornjót | Kári | Logi | Bestla | Bölþorn | Járnsaxa | Gjálp / Greip | Hrimgerðr | Hraesvelgr / Hræsvelgr | Vafþrúðnir / Vafthrudnir | Gymir | Gunnlöð | Fárbauti | Laufey | Gilling | Geirröd / Geirrod | Thokk | Hyrrokkin | Hrímnir | Aurboða | Balor / Balor of the Evil Eye | Fomorians / Fomori | Cethlenn | Bres | Elatha | Gwrnach / Gwrnach Gawr | Cawr | Nimrod | Lahmi | Ishbi-benob | Sippai / Saph | Emim / Rephaim / Zamzummim | Hiranyaksha | Hiranyakashipu | Tataka | Bakasura | Kirmira | Ōnyūdō | Ashinaga-tenaga / Ashinaga and Tenaga | Mikoshi-nyūdō | Gashadokuro | Xingtian | Fangfeng | Gong Gong | Chiyou / Chi You | Wendigo / Windigo | Stone Coats / Stone Giants of Iroquois / Genonsgwa | Dzunukwa / Tsonoqua | Kiwakwe | Yeitso | Chenoo | Quinametzin | Xelhua | Patagon / Patagonians | Morgante | Fierabras / Ferumbras | Ferragus | Ferracutus | Margutte | Caligorante | Giant Grumbo / Grumbo
 4+ Hurlothrumbo | Thunderdell | Cheeroonear | Gayant | Reuze / Reuzen | Druon Antigoon | Lange Wapper | Rübezahl | Antero Vipunen / Vipunen | Kalevipoeg | Toell the Great / Suur Tõll / Tõll | Leiger
-x Gnome | Dwarf | Elf | Hobbit | Leprechaun :: The opposite, diver. Tiny folk, not giants.
+x Gnome | Dwarf | Elf | Hobbit | Leprechaun | Dwarves | Pixie | Fairy | Goblin | Lilliputian | Lilliputians | Tom Thumb | Thumbelina :: The opposite, diver. Tiny folk, not giants.
 6 Ascapart :: A thirty-foot giant of English romance, beaten by Sir Bevis of Hampton, who then made him his page. His effigy stood at Southampton's Bargate.
+# Widened 4 Dec 2026 (N29)
+3 Gigantes
+4 Eurymedon
+3+ Helios | Selene | Eos | Asteria | Astraeus | Perses | Metis | Dione | Clymene
+4 Chrysaor
+5 Damasen
+4 Grandgousier
+5 Hurtaly
+5+ Pope and Pagan | Giant Slay-good | Giant Grim
+4 Giant Maul
+5+ Orgoglio | Ollyphant
+5 Wandil
+4 Albion
+3 Wun Wun | Wun Wun Dar Wun
+4 Mag the Mighty
+3~ The Mountain | Gregor Clegane | The Mountain That Rides :: A very big knight, not a giant. The deep counts him anyway.
+3 Giant-Man
+3+ Fire giants / Fire giant | Hill giant / Hill giants | Cloud giant / Cloud giants | Storm giant / Storm giants
+3 Ettin | Ettins
+4 Firbolg | Firbolgs
+4 Twin Peaks giant | The Giant from Twin Peaks
+2 Jolly Green Giant | Green Giant
+4~ Beorn :: A skin-changer, not a giant, but a huge one. The deep counts him.
+2 Grendel
+3 Grendel's mother | Grendel's mum
+3 Rán
+4 Mökkurkálfi
+4 Svyatogor | Sviatogor
+3 Glooscap | Gluskap | Glooskap | Kluskap
+4 Si-Te-Cah
+3 Old Stormalong | Stormalong | Alfred Bulltop Stormalong
+4 Joe Magarac
+4 Big Joe Mufferaw | Joe Mufferaw
+5+ Febold Feboldson | Tony Beaver
+3~ Giant's Causeway :: A causeway, but a giant built it, or so they say in Antrim. Counted.
+3 Cailleach | Cailleach Bheur | Beira
+4+ Tartalo | Jentilak / Jentil
+3~ Rakshasa | Rakshasas :: Demons, and many of them giant. The deep counts them.
+4+ Daityas / Daitya | Danavas / Danava
+3~ Loki :: Born to giants, raised among the gods. The deep counts him.
+3 Big Show | Paul Wight
+3 The Great Khali | Khali | Dalip Singh Rana
+3 Giant Haystacks | Haystacks
+4 Giant Gonzalez | Jorge González
+4 Big John Studd | John Studd
+3 Sultan Kösen
+4 Angus MacAskill | Cape Breton Giant | Giant MacAskill
+4 Charles Byrne | The Irish Giant
+5 Patrick Cotter O'Brien | Patrick Cotter
+5+ Anna Haining Bates / Anna Swan | Edouard Beaupré | Leonid Stadnyk | Zeng Jinlian | Fyodor Machnov | Bao Xishun
+3 Karl the Giant | Big Fish giant | Matthew McGrory
+3~ Jaws | Richard Kiel :: A very tall henchman, not a giant. The deep counts him, steel teeth and all.
+3~ King Kong | Kong :: A giant ape, not a giant. The deep lets him through.
+3~ Godzilla :: A giant monster, not a giant. The deep lets it through.
+3~ Colossus of Rhodes :: A giant bronze statue, not a giant. The deep counts it.
+x Giant panda | Giant squid | Giant tortoise | Giant clam | Giant anteater | Giant octopus :: A big animal with giant in its name, not a giant.
+x Heracles | Hercules | Samson | Jack the Giant Killer | Odysseus :: A hero who fought giants, not one himself.

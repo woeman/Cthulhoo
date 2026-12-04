@@ -4,26 +4,32 @@ category: geography
 flavor: Twelve nations and a lot of barrels. The deep remembers when oil was just old sea life.
 rules: Any current or former member of the Organization of the Petroleum Exporting Countries, by country name.
 ---
-1 Saudi Arabia | Saudi | KSA | Kingdom of Saudi Arabia | Saudia Arabia | The Kingdom
-1 Iran | Islamic Republic of Iran | Islamic Republic
-1 Iraq | Republic of Iraq
-1 Kuwait | State of Kuwait | Quwait
-2 Venezuela | Venezuala | Venezeula | Bolivarian Republic of Venezuela
+1 Saudi Arabia | Saudi | KSA | Kingdom of Saudi Arabia | Saudia Arabia | The Kingdom | Riyadh
+1 Iran | Islamic Republic of Iran | Islamic Republic | Tehran | Teheran
+1 Iraq | Republic of Iraq | Irak | Baghdad
+1 Kuwait | State of Kuwait | Quwait | Koweit | Kuwait City
+2 Venezuela | Venezuala | Venezeula | Bolivarian Republic of Venezuela | Caracas
 2 United Arab Emirates | UAE | U.A.E. | Emirates | The Emirates | Arab Emirates
-2 Nigeria | Federal Republic of Nigeria
-2 Libya | Lybia | Libia
-3 Algeria | Algiers
-3 Qatar | Quatar | Katar | Qatr
-3 Angola | Republic of Angola
-4 Ecuador | Equador | Ecquador
-4 Indonesia | Indonasia | Republic of Indonesia
-5 Gabon | Gabonese Republic
+2 Nigeria | Federal Republic of Nigeria | Abuja | Lagos
+2 Libya | Lybia | Libia | Libyan Arab Jamahiriya | State of Libya | Tripoli
+3 Algeria | Algiers | People's Democratic Republic of Algeria
+3 Qatar | Quatar | Katar | Qatr | State of Qatar | Doha
+3 Angola | Republic of Angola | Luanda
+4 Ecuador | Equador | Ecquador | Republic of Ecuador | Quito
+4 Indonesia | Indonasia | Republic of Indonesia | Jakarta
+5 Gabon | Gabonese Republic | Libreville
 5 Republic of the Congo | Congo | Congo-Brazzaville | Congo Brazzaville | Republic of Congo | Congo Republic | Congo-Brazaville | Brazzaville
 2~ Persia :: Iran's older name. The deep has been around long enough to use it too.
 3+~ Abu Dhabi | Dubai :: An emirate, not the whole country. Abu Dhabi did join OPEC alone in 1967. The deep counts it.
-6 Equatorial Guinea | Equitorial Guinea | Eq Guinea :: One of Africa's smallest countries, rich from offshore oil found in the 1990s, joined OPEC in 2017.
-x Russia | Mexico | Norway | Kazakhstan | Oman | Bahrain | Brunei | Malaysia | Sudan | South Sudan | Azerbaijan | Brazil | United States | USA | Canada :: A big oil producer, some in OPEC+, but never a full member.
-x OPEC | Oil | Petrol | Barrel | Middle East | Arab :: Which country? The deep wants a name.
+6 Equatorial Guinea | Equitorial Guinea | Eq Guinea | Guinea Ecuatorial | Republic of Equatorial Guinea | Malabo :: One of Africa's smallest countries, rich from offshore oil found in the 1990s, joined OPEC in 2017.
+x Russia | Mexico | Norway | Kazakhstan | Oman | Bahrain | Brunei | Malaysia | Sudan | South Sudan | Azerbaijan | Brazil | United States | USA | Canada | China | United Kingdom | UK | Britain | Colombia | Guyana | Argentina :: A big oil producer, some in OPEC+, but never a full member.
+x OPEC | Oil | Petrol | Barrel | Middle East | Arab | Persian Gulf | Gulf states | Arab states :: Which country? The deep wants a name.
 # Widened 29 Nov 2026
 3~ Mesopotamia :: Iraq's land of old. The deep remembers the rivers.
 3~ Arabia :: Saudi Arabia, near enough. The deep allows it.
+# Widened 4 Dec 2026 (N29)
+4+~ Sharjah | Ajman | Fujairah | Ras Al Khaimah | Umm Al Quwain :: An emirate of a country that is in OPEC. The deep counts it.
+4~ Babylon :: Iraq's ancient city. The deep remembers it.
+x Egypt | Tunisia :: In OAPEC, the Arab oil club, but never in OPEC itself.
+x Yemen | Jordan | Israel | Turkey | Lebanon | Afghanistan | Pakistan :: In the region, but never in OPEC.
+x Democratic Republic of the Congo | DRC | DR Congo | Zaire | Congo-Kinshasa | Kinshasa :: The bigger country across the river, never in OPEC.

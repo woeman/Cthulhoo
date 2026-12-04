@@ -301,7 +301,10 @@
    "aliases": [
     "Clara Peggotty",
     "Dan Peggotty",
-    "Little Em'ly"
+    "Little Em'ly",
+    "Little Emily",
+    "Em'ly",
+    "Emily"
    ],
    "tier": 2
   },
@@ -349,7 +352,10 @@
    "answer": "Lucie Manette",
    "aliases": [
     "Doctor Manette",
-    "Dr Manette"
+    "Dr Manette",
+    "Manette",
+    "Lucie Darnay",
+    "Lucie"
    ],
    "tier": 3
   },
@@ -377,7 +383,11 @@
   },
   {
    "answer": "Esther Summerson",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Esther",
+    "Dame Durden"
+   ]
   },
   {
    "answer": "Lady Dedlock",
@@ -410,19 +420,32 @@
   },
   {
    "answer": "Inspector Bucket",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Bucket"
+   ]
   },
   {
    "answer": "Mr Guppy",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Guppy",
+    "William Guppy"
+   ]
   },
   {
    "answer": "Harold Skimpole",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Skimpole"
+   ]
   },
   {
    "answer": "Mrs Jellyby",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Jellyby"
+   ]
   },
   {
    "answer": "Mr Gradgrind",
@@ -452,7 +475,8 @@
    "aliases": [
     "Sairey Gamp",
     "Pecksniff",
-    "Seth Pecksniff"
+    "Seth Pecksniff",
+    "Gamp"
    ],
    "tier": 3
   },
@@ -555,19 +579,32 @@
   },
   {
    "answer": "Mr Turveydrop",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Turveydrop",
+    "Old Turveydrop"
+   ]
   },
   {
    "answer": "Mr Sleary",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Sleary"
+   ]
   },
   {
    "answer": "Mrs Sparsit",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Sparsit"
+   ]
   },
   {
    "answer": "Mr Merdle",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Merdle"
+   ]
   },
   {
    "answer": "Flora Finching",
@@ -575,7 +612,10 @@
   },
   {
    "answer": "Arthur Clennam",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Clennam"
+   ]
   },
   {
    "answer": "Mr Pocket",
@@ -598,12 +638,17 @@
    "answer": "Mr Boffin",
    "tier": 3,
    "aliases": [
-    "Noddy Boffin"
+    "Noddy Boffin",
+    "Boffin",
+    "Golden Dustman"
    ]
   },
   {
    "answer": "Bradley Headstone",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Headstone"
+   ]
   },
   {
    "answer": "Lizzie Hexam",
@@ -614,7 +659,10 @@
   },
   {
    "answer": "Eugene Wrayburn",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Wrayburn"
+   ]
   },
   {
    "answer": "Jenny Wren",
@@ -622,13 +670,20 @@
   },
   {
    "answer": "Mr Podsnap",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Podsnap",
+    "Podsnappery"
+   ]
   },
   {
    "answer": "John Jasper",
    "aliases": [
     "Rosa Bud",
-    "Neville Landless"
+    "Neville Landless",
+    "Jasper",
+    "Rosa",
+    "Pussy"
    ],
    "tier": 3
   },
@@ -644,7 +699,10 @@
   },
   {
    "answer": "Mr Toots",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Toots"
+   ]
   },
   {
    "answer": "Major Bagstock",
@@ -652,7 +710,11 @@
   },
   {
    "answer": "Captain Cuttle",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Cuttle",
+    "Ned Cuttle"
+   ]
   },
   {
    "answer": "Walter Gay",
@@ -680,7 +742,10 @@
   },
   {
    "answer": "Mr Jingle",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Jingle"
+   ]
   },
   {
    "answer": "Mrs Bardell",
@@ -729,7 +794,10 @@
    "aliases": [
     "Mark Tapley",
     "Montague Tigg",
-    "Jonas Chuzzlewit"
+    "Jonas Chuzzlewit",
+    "Tigg Montague",
+    "Tapley",
+    "Pinch"
    ],
    "tier": 3
   },
@@ -860,7 +928,8 @@
    "answer": "Simon Tappertit",
    "tier": 3,
    "aliases": [
-    "Sim Tappertit"
+    "Sim Tappertit",
+    "Tappertit"
    ]
   },
   {
@@ -869,7 +938,10 @@
   },
   {
    "answer": "Gabriel Varden",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Varden"
+   ]
   },
   {
    "answer": "Miggs",
@@ -881,11 +953,18 @@
   },
   {
    "answer": "Dennis the hangman",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Dennis",
+    "Ned Dennis"
+   ]
   },
   {
    "answer": "Sir John Chester",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Chester"
+   ]
   },
   {
    "answer": "Hugh",
@@ -945,7 +1024,10 @@
   },
   {
    "answer": "Mr Venus",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Venus"
+   ]
   },
   {
    "answer": "Bella Wilfer",
@@ -967,7 +1049,11 @@
   },
   {
    "answer": "Mr Veneering",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Veneering",
+    "Veneerings"
+   ]
   },
   {
    "answer": "Mrs Veneering",
@@ -1013,7 +1099,10 @@
   },
   {
    "answer": "Mr Pumblechook",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Uncle Pumblechook"
+   ]
   },
   {
    "answer": "Mr Wopsle",
@@ -1051,7 +1140,8 @@
    "aliases": [
     "Wemmick's Aged",
     "The Aged P",
-    "Aged Parent"
+    "Aged Parent",
+    "Mr Wemmick's Aged"
    ]
   },
   {
@@ -1132,7 +1222,10 @@
   },
   {
    "answer": "Mr Chillip",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Chillip"
+   ]
   },
   {
    "answer": "Dr Strong",
@@ -1251,7 +1344,8 @@
    "answer": "Mr Lorry",
    "tier": 3,
    "aliases": [
-    "Jarvis Lorry"
+    "Jarvis Lorry",
+    "Lorry"
    ]
   },
   {
@@ -1293,7 +1387,10 @@
   },
   {
    "answer": "Ada Clare",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Ada"
+   ]
   },
   {
    "answer": "Richard Carstone",
@@ -1305,11 +1402,17 @@
   },
   {
    "answer": "Mr Snagsby",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Snagsby"
+   ]
   },
   {
    "answer": "Miss Flite",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Flite"
+   ]
   },
   {
    "answer": "Grandfather Smallweed",
@@ -1320,11 +1423,17 @@
   },
   {
    "answer": "Mr Vholes",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Vholes"
+   ]
   },
   {
    "answer": "Mr Chadband",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Chadband"
+   ]
   },
   {
    "answer": "Caddy Jellyby",
@@ -1390,7 +1499,10 @@
   },
   {
    "answer": "James Harthouse",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Harthouse"
+   ]
   },
   {
    "answer": "Mr Sleary's circus",
@@ -1434,15 +1546,24 @@
   },
   {
    "answer": "John Westlock",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Westlock"
+   ]
   },
   {
    "answer": "Chevy Slyme",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Slyme"
+   ]
   },
   {
    "answer": "Mr Mould",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Mould"
+   ]
   },
   {
    "answer": "Lewsome",
@@ -1623,11 +1744,17 @@
   },
   {
    "answer": "Mr Grewgious",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Grewgious"
+   ]
   },
   {
    "answer": "Mr Crisparkle",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Crisparkle"
+   ]
   },
   {
    "answer": "Helena Landless",
@@ -1639,7 +1766,10 @@
   },
   {
    "answer": "Mr Sapsea",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Sapsea"
+   ]
   },
   {
    "answer": "Datchery",
@@ -1654,11 +1784,17 @@
   },
   {
    "answer": "Mr Tartar",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Tartar"
+   ]
   },
   {
    "answer": "Mr Haredale",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Haredale"
+   ]
   },
   {
    "answer": "Geoffrey Haredale",
@@ -1781,11 +1917,17 @@
   },
   {
    "answer": "Henry Gowan",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Gowan"
+   ]
   },
   {
    "answer": "Mr Plornish",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Plornish"
+   ]
   },
   {
    "answer": "Mrs Plornish",
@@ -1793,7 +1935,10 @@
   },
   {
    "answer": "Daniel Doyce",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Doyce"
+   ]
   },
   {
    "answer": "Cavalletto",
@@ -1913,7 +2058,10 @@
   },
   {
    "answer": "The Holly-Tree",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "The Holly Tree Inn"
+   ]
   },
   {
    "answer": "The Wreck of the Golden Mary",
@@ -2118,6 +2266,761 @@
    ],
    "tier": 3,
    "lore": "Bill Sikes's dog in Oliver Twist, who follows his master to the end."
+  },
+  {
+   "answer": "Mr Losberne",
+   "tier": 4,
+   "aliases": [
+    "Losberne",
+    "Dr Losberne"
+   ]
+  },
+  {
+   "answer": "Brittles",
+   "tier": 4
+  },
+  {
+   "answer": "Tom Chitling",
+   "tier": 4
+  },
+  {
+   "answer": "Kags",
+   "tier": 4
+  },
+  {
+   "answer": "Bet",
+   "tier": 4,
+   "aliases": [
+    "Betsy"
+   ]
+  },
+  {
+   "answer": "Little Dick",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Thingummy",
+   "tier": 4
+  },
+  {
+   "answer": "Old Bill Barley",
+   "tier": 4,
+   "aliases": [
+    "Bill Barley"
+   ]
+  },
+  {
+   "answer": "Trabb's boy",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Trabb",
+   "tier": 4,
+   "aliases": [
+    "Trabb"
+   ]
+  },
+  {
+   "answer": "Arthur Havisham",
+   "tier": 4
+  },
+  {
+   "answer": "Miss Skiffins",
+   "tier": 4,
+   "aliases": [
+    "Skiffins"
+   ]
+  },
+  {
+   "answer": "The Avenger",
+   "tier": 4,
+   "aliases": [
+    "Pepper"
+   ]
+  },
+  {
+   "answer": "Sophy Crewler",
+   "tier": 4,
+   "aliases": [
+    "Sophy Traddles"
+   ]
+  },
+  {
+   "answer": "Jip",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Jorkins",
+   "tier": 4,
+   "aliases": [
+    "Jorkins",
+    "Spenlow and Jorkins"
+   ]
+  },
+  {
+   "answer": "Tungay",
+   "tier": 4
+  },
+  {
+   "answer": "Miss Mowcher",
+   "tier": 4,
+   "aliases": [
+    "Mowcher"
+   ]
+  },
+  {
+   "answer": "Minnie Omer",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Markleham",
+   "tier": 4,
+   "aliases": [
+    "The Old Soldier"
+   ]
+  },
+  {
+   "answer": "Janet",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Quinion",
+   "tier": 4,
+   "aliases": [
+    "Quinion"
+   ]
+  },
+  {
+   "answer": "Mealy Potatoes",
+   "tier": 4
+  },
+  {
+   "answer": "Mick Walker",
+   "tier": 4
+  },
+  {
+   "answer": "Julia Mills",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Waterbrook",
+   "tier": 4
+  },
+  {
+   "answer": "Dick Wilkins",
+   "tier": 4
+  },
+  {
+   "answer": "Belinda Cratchit",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Fred",
+   "tier": 4,
+   "aliases": [
+    "Fred's wife"
+   ]
+  },
+  {
+   "answer": "Jacques",
+   "tier": 4
+  },
+  {
+   "answer": "Jacques One",
+   "tier": 4
+  },
+  {
+   "answer": "Jacques Two",
+   "tier": 4
+  },
+  {
+   "answer": "Jacques Three",
+   "tier": 4
+  },
+  {
+   "answer": "Foulon",
+   "tier": 4
+  },
+  {
+   "answer": "Gabelle",
+   "tier": 4
+  },
+  {
+   "answer": "Roger Cly",
+   "tier": 4,
+   "aliases": [
+    "Cly"
+   ]
+  },
+  {
+   "answer": "Young Jerry",
+   "tier": 4,
+   "aliases": [
+    "Young Jerry Cruncher"
+   ]
+  },
+  {
+   "answer": "The Mender of Roads",
+   "tier": 4
+  },
+  {
+   "answer": "The Seamstress",
+   "tier": 4
+  },
+  {
+   "answer": "Captain Hawdon",
+   "tier": 4
+  },
+  {
+   "answer": "Lawrence Boythorn",
+   "tier": 4,
+   "aliases": [
+    "Boythorn"
+   ]
+  },
+  {
+   "answer": "Mr Bagnet",
+   "tier": 4,
+   "aliases": [
+    "Matthew Bagnet",
+    "Bagnet"
+   ]
+  },
+  {
+   "answer": "Mrs Bagnet",
+   "tier": 4
+  },
+  {
+   "answer": "Gridley",
+   "tier": 4,
+   "aliases": [
+    "The man from Shropshire"
+   ]
+  },
+  {
+   "answer": "Charley Neckett",
+   "tier": 4,
+   "aliases": [
+    "Charley"
+   ]
+  },
+  {
+   "answer": "Volumnia Dedlock",
+   "tier": 4,
+   "aliases": [
+    "Volumnia"
+   ]
+  },
+  {
+   "answer": "Prince Turveydrop",
+   "tier": 4
+  },
+  {
+   "answer": "Judy Smallweed",
+   "tier": 4
+  },
+  {
+   "answer": "Bart Smallweed",
+   "tier": 4
+  },
+  {
+   "answer": "Tony Jobling",
+   "tier": 4,
+   "aliases": [
+    "Weevle"
+   ]
+  },
+  {
+   "answer": "Lady Jane",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Kenge",
+   "tier": 4,
+   "aliases": [
+    "Conversation Kenge",
+    "Kenge"
+   ]
+  },
+  {
+   "answer": "Signor Jupe",
+   "tier": 4
+  },
+  {
+   "answer": "Merrylegs",
+   "tier": 4
+  },
+  {
+   "answer": "Frederick Dorrit",
+   "tier": 4
+  },
+  {
+   "answer": "Tilda Price",
+   "tier": 4,
+   "aliases": [
+    "Matilda Price"
+   ]
+  },
+  {
+   "answer": "Mr Pluck",
+   "tier": 4,
+   "aliases": [
+    "Pluck"
+   ]
+  },
+  {
+   "answer": "Mr Pyke",
+   "tier": 4,
+   "aliases": [
+    "Pyke"
+   ]
+  },
+  {
+   "answer": "Mr Gregsbury",
+   "tier": 4
+  },
+  {
+   "answer": "Emily Wardle",
+   "tier": 4
+  },
+  {
+   "answer": "Isabella Wardle",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Cluppins",
+   "tier": 4
+  },
+  {
+   "answer": "Peter Magnus",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Nubbles",
+   "tier": 4
+  },
+  {
+   "answer": "Barbara",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Chuckster",
+   "tier": 4,
+   "aliases": [
+    "Chuckster"
+   ]
+  },
+  {
+   "answer": "The Schoolmaster",
+   "tier": 4,
+   "aliases": [
+    "Mr Marton"
+   ]
+  },
+  {
+   "answer": "Whisker",
+   "tier": 4,
+   "aliases": [
+    "Whisker the pony"
+   ]
+  },
+  {
+   "answer": "Pleasant Riderhood",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Chick",
+   "tier": 4
+  },
+  {
+   "answer": "Miss Tox",
+   "tier": 4,
+   "aliases": [
+    "Lucretia Tox"
+   ]
+  },
+  {
+   "answer": "Alice Marwood",
+   "tier": 4
+  },
+  {
+   "answer": "Good Mrs Brown",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Feeder",
+   "tier": 4
+  },
+  {
+   "answer": "Jack Bunsby",
+   "tier": 4,
+   "aliases": [
+    "Bunsby",
+    "Captain Bunsby"
+   ]
+  },
+  {
+   "answer": "Mrs MacStinger",
+   "tier": 4
+  },
+  {
+   "answer": "Harriet Carker",
+   "tier": 4
+  },
+  {
+   "answer": "Anthony Chuzzlewit",
+   "tier": 4
+  },
+  {
+   "answer": "Chuffey",
+   "tier": 4
+  },
+  {
+   "answer": "Elijah Pogram",
+   "tier": 4
+  },
+  {
+   "answer": "Hannibal Chollop",
+   "tier": 4
+  },
+  {
+   "answer": "Jefferson Brick",
+   "tier": 4
+  },
+  {
+   "answer": "Colonel Diver",
+   "tier": 4
+  },
+  {
+   "answer": "General Choke",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Nadgett",
+   "tier": 4,
+   "aliases": [
+    "Nadgett"
+   ]
+  },
+  {
+   "answer": "Mr Scadder",
+   "tier": 4
+  },
+  {
+   "answer": "Gashford",
+   "tier": 4
+  },
+  {
+   "answer": "Deputy",
+   "tier": 4
+  },
+  {
+   "answer": "Bazzard",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Honeythunder",
+   "tier": 4,
+   "aliases": [
+    "Honeythunder"
+   ]
+  },
+  {
+   "answer": "Mr Tope",
+   "tier": 4,
+   "aliases": [
+    "Mrs Tope"
+   ]
+  },
+  {
+   "answer": "Lilian Fern",
+   "tier": 4
+  },
+  {
+   "answer": "Mr Filer",
+   "tier": 4
+  },
+  {
+   "answer": "Edward Plummer",
+   "tier": 4
+  },
+  {
+   "answer": "May Fielding",
+   "tier": 4
+  },
+  {
+   "answer": "Boxer",
+   "tier": 4
+  },
+  {
+   "answer": "Michael Warden",
+   "tier": 4
+  },
+  {
+   "answer": "Clemency Newcome",
+   "tier": 4
+  },
+  {
+   "answer": "Benjamin Britain",
+   "tier": 4
+  },
+  {
+   "answer": "Snitchey and Craggs",
+   "tier": 4
+  },
+  {
+   "answer": "Major Jackman",
+   "tier": 5,
+   "aliases": [
+    "Major Jemmy Jackman"
+   ]
+  },
+  {
+   "answer": "Barbox Brothers",
+   "tier": 5
+  },
+  {
+   "answer": "Lamps",
+   "tier": 5
+  },
+  {
+   "answer": "Captain Boldheart",
+   "tier": 5
+  },
+  {
+   "answer": "Mrs Orange",
+   "tier": 5
+  },
+  {
+   "answer": "Mr Minns",
+   "tier": 5
+  },
+  {
+   "answer": "The Tuggses",
+   "tier": 5
+  },
+  {
+   "answer": "Watkins Tottle",
+   "tier": 5
+  },
+  {
+   "answer": "Horatio Sparkins",
+   "tier": 5
+  },
+  {
+   "answer": "The Lazy Tour of Two Idle Apprentices",
+   "tier": 4
+  },
+  {
+   "answer": "Mrs Lirriper's Legacy",
+   "tier": 4
+  },
+  {
+   "answer": "Going into Society",
+   "tier": 4
+  },
+  {
+   "answer": "The Trial for Murder",
+   "tier": 4
+  },
+  {
+   "answer": "To Be Read at Dusk",
+   "tier": 4
+  },
+  {
+   "answer": "A Message from the Sea",
+   "tier": 4
+  },
+  {
+   "answer": "Captain Murderer",
+   "tier": 4
+  },
+  {
+   "answer": "Nurse's Stories",
+   "tier": 4
+  },
+  {
+   "answer": "The Ghost in the Bride's Chamber",
+   "tier": 4
+  },
+  {
+   "answer": "The Bagman's Story",
+   "tier": 4
+  },
+  {
+   "answer": "Gabriel Grub",
+   "aliases": [
+    "The Story of the Goblins Who Stole a Sexton",
+    "The Goblins Who Stole a Sexton"
+   ],
+   "tier": 4,
+   "lore": "The gravedigger in The Pickwick Papers whom goblins carry underground one Christmas Eve, a first sketch for Scrooge."
+  },
+  {
+   "answer": "God bless us, every one",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A famous line of his, not a book or a person. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Please, sir, I want some more",
+   "tier": 3,
+   "aliases": [
+    "I want some more",
+    "Please sir can I have some more"
+   ],
+   "lenient": [
+    {
+     "line": "A famous line of his, not a book or a person. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "It was the best of times",
+   "tier": 3,
+   "aliases": [
+    "It was the best of times it was the worst of times"
+   ],
+   "lenient": [
+    {
+     "line": "A famous line of his, not a book or a person. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Satis House",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A place in his books, not a person. The deep has been there."
+    }
+   ]
+  },
+  {
+   "answer": "Coketown",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A place in his books, not a person. The deep has been there."
+    }
+   ]
+  },
+  {
+   "answer": "Eatanswill",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A place in his books, not a person. The deep has been there."
+    }
+   ]
+  },
+  {
+   "answer": "Cloisterham",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A place in his books, not a person. The deep has been there."
+    }
+   ]
+  },
+  {
+   "answer": "Dingley Dell",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A place in his books, not a person. The deep has been there."
+    }
+   ]
+  },
+  {
+   "answer": "Court of Chancery",
+   "tier": 4,
+   "aliases": [
+    "Chancery"
+   ],
+   "lenient": [
+    {
+     "line": "A place in his books, not a person. The deep has been there."
+    }
+   ]
+  },
+  {
+   "answer": "Kermit",
+   "tier": 3,
+   "aliases": [
+    "Kermit the Frog"
+   ],
+   "lenient": [
+    {
+     "line": "A Muppet with a part in The Muppet Christmas Carol. The deep counts the felt."
+    }
+   ]
+  },
+  {
+   "answer": "Gonzo",
+   "tier": 3,
+   "aliases": [
+    "The Great Gonzo"
+   ],
+   "lenient": [
+    {
+     "line": "A Muppet with a part in The Muppet Christmas Carol. The deep counts the felt."
+    }
+   ]
+  },
+  {
+   "answer": "Rizzo",
+   "tier": 3,
+   "aliases": [
+    "Rizzo the Rat"
+   ],
+   "lenient": [
+    {
+     "line": "A Muppet with a part in The Muppet Christmas Carol. The deep counts the felt."
+    }
+   ]
+  },
+  {
+   "answer": "Miss Piggy",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A Muppet with a part in The Muppet Christmas Carol. The deep counts the felt."
+    }
+   ]
+  },
+  {
+   "answer": "Blackadder's Christmas Carol",
+   "tier": 4,
+   "aliases": [
+    "Ebenezer Blackadder"
+   ],
+   "lenient": [
+    {
+     "line": "A take on A Christmas Carol, not the book itself. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mr. Magoo's Christmas Carol",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A take on A Christmas Carol, not the book itself. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Spirited",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A take on A Christmas Carol, not the book itself. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -2151,6 +3054,58 @@
     "Vanity Fair"
    ],
    "reason": "Victorian, but not by Dickens."
+  },
+  {
+   "answer": "Tom Sawyer",
+   "aliases": [
+    "Huckleberry Finn",
+    "Huck Finn",
+    "Treasure Island",
+    "Robinson Crusoe",
+    "Gulliver's Travels",
+    "Les Misérables",
+    "Jekyll and Hyde",
+    "Silas Marner",
+    "Little Women",
+    "Black Beauty",
+    "Moby Dick",
+    "The Moonstone",
+    "The Woman in White",
+    "Pride and Prejudice"
+   ],
+   "reason": "A classic, but not by Dickens."
+  },
+  {
+   "answer": "Jane Austen",
+   "aliases": [
+    "Charlotte Brontë",
+    "Emily Brontë",
+    "Thomas Hardy",
+    "George Eliot",
+    "Mark Twain",
+    "William Thackeray",
+    "Wilkie Collins"
+   ],
+   "reason": "Another writer, not a Dickens book or character."
+  },
+  {
+   "answer": "Phiz",
+   "aliases": [
+    "Hablot Browne",
+    "Hablot Knight Browne",
+    "George Cruikshank",
+    "Cruikshank"
+   ],
+   "reason": "He drew Dickens's people, but is not one of them."
+  },
+  {
+   "answer": "Ellen Ternan",
+   "aliases": [
+    "Catherine Dickens",
+    "Catherine Hogarth",
+    "John Forster"
+   ],
+   "reason": "Someone in Dickens's own life, not in his books."
   }
  ],
  "section": "Word play"

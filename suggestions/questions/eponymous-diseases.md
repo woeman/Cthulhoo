@@ -6,7 +6,7 @@ Rules: Any disease, syndrome or condition named after a person, usually the doct
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (235 answers)
+## Accepted now (421 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -36,18 +36,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kaposi's sarcoma — Kaposi sarcoma | Kaposi
 - Burkitt lymphoma — Burkitt's lymphoma | Burkitt's
 - Tay–Sachs disease — Tay-Sachs
-- Bright's disease
+- Bright's disease — Bright's
 - Osgood–Schlatter disease — Osgood-Schlatter | Osgood Schlatters
 - Sjögren's syndrome — Sjogren's | Sjogren syndrome
 - Paget's disease — Paget's | Paget's disease of bone
 - Dupuytren's contracture — Dupuytren's | Dupuytren contracture | Viking disease
 - Munchausen syndrome — Munchausen | Munchausen by proxy | Munchausen's | Munchausen syndrome by proxy | Factitious disorder imposed on another
-- Stockholm syndrome
-- Legionnaires' disease — Legionnaires | Legionellosis
+- Stockholm syndrome — Stockholm
+- Legionnaires' disease — Legionnaires | Legionellosis | Legionella
 - Klinefelter syndrome — Klinefelter's | Klinefelter | Klinefelter's syndrome
 - Turner syndrome — Turner's syndrome | Turner's
 
-### Tier 3: known to fans (203)
+### Tier 3: known to fans (220)
 
 - Marfan syndrome — Marfan's | Marfan | Marfan's syndrome
 - Ehlers–Danlos syndrome — Ehlers-Danlos | EDS
@@ -73,7 +73,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Patau syndrome — Patau's syndrome | Trisomy 13
 - Reye's syndrome — Reye syndrome
 - Kawasaki disease — Kawasaki's
-- Still's disease
+- Still's disease — Still's | Adult-onset Still's disease
 - Peyronie's disease — Peyronies
 - Tietze syndrome — Tietze's syndrome
 - Brugada syndrome — Brugada
@@ -83,15 +83,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hirschsprung's disease — Hirschsprungs | Hirschsprung disease
 - Charcot–Marie–Tooth disease — Charcot-Marie-Tooth | CMT
 - Barrett's oesophagus — Barrett's esophagus | Barrett's
-- Whipple's disease — Whipple disease
+- Whipple's disease — Whipple disease | Whipple
 - Conn's syndrome
 - Sheehan's syndrome — Sheehan syndrome
 - Sydenham's chorea — Sydenham chorea | St Vitus' dance
-- Pott's disease
+- Pott's disease — Pott's
 - Buerger's disease
-- Kienböck's disease
+- Kienböck's disease — Kienbock | Kienbock's
 - Legg–Calvé–Perthes disease — Perthes disease | Legg–Calvé–Perthes | Perthes
-- Sever's disease
+- Sever's disease — Sever's
 - Bowen's disease
 - Batten disease — Batten's disease
 - Capgras delusion — Capgras syndrome | Capgras
@@ -100,7 +100,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lewy body dementia — Dementia with Lewy bodies | Lewy body disease | Lewy bodies
 - Pick's disease
 - Wernicke's aphasia
-- Broca's aphasia
+- Broca's aphasia — Broca | Broca's area
 - Bell's mania
 - Ganser syndrome
 - Diogenes syndrome
@@ -144,26 +144,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Takayasu's arteritis — Takayasu arteritis
 - Henoch–Schönlein purpura — HSP
 - Kimura disease
-- Castleman disease
+- Castleman disease — Castleman's
 - Hand–Schüller–Christian disease
-- Letterer–Siwe disease
+- Letterer–Siwe disease — Letterer-Siwe
 - Waldenström macroglobulinemia — Waldenstrom's
 - Ewing's sarcoma — Ewing sarcoma | Ewings
 - Wilms' tumour — Wilms tumor
 - Merkel cell carcinoma
 - Hürthle cell — Hurthle cell carcinoma
-- Krukenberg tumour
+- Krukenberg tumour — Krukenberg tumor
 - Pancoast tumour — Pancoast tumor
 - Baker's cyst
 - Morton's neuroma
 - De Quervain's tenosynovitis — De Quervain's
-- Scheuermann's disease — Scheuermann's kyphosis
+- Scheuermann's disease — Scheuermann's kyphosis | Scheuermann
 - Freiberg's disease
 - Köhler disease
 - Madelung's deformity
 - Volkmann's contracture
 - Sudeck's atrophy
-- Colles' fracture
+- Colles' fracture — Colles
 - Smith's fracture
 - Pott's fracture
 - Jones fracture
@@ -171,7 +171,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Monteggia fracture
 - Galeazzi fracture
 - Maisonneuve fracture
-- Barton's fracture
+- Barton's fracture — Barton fracture
 - Boxer's fracture
 - Lobstein syndrome
 - Romano–Ward syndrome — Long QT | Romano-Ward
@@ -188,9 +188,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eales disease
 - Fuchs' dystrophy
 - Horner's syndrome — Horner syndrome
-- Adie's pupil — Adie syndrome
+- Adie's pupil — Adie syndrome | Adie pupil | Holmes-Adie syndrome
 - Argyll Robertson pupil
-- Ramsay Hunt syndrome — Ramsay Hunt
+- Ramsay Hunt syndrome — Ramsay Hunt | Ramsay Hunt's
 - Bell's phenomenon
 - Arnold–Chiari malformation — Chiari malformation | Arnold-Chiari
 - Dandy–Walker syndrome — Dandy-Walker
@@ -217,8 +217,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rubinstein–Taybi syndrome
 - Wiskott–Aldrich syndrome — Wiskott-Aldrich
 - Chediak–Higashi syndrome
-- Job syndrome
-- Bruton's agammaglobulinemia
+- Job syndrome — Hyper-IgE syndrome
+- Bruton's agammaglobulinemia — Bruton's agammaglobulinaemia | Bruton's
 - Kostmann syndrome
 - Diamond–Blackfan anaemia — Diamond-Blackfan
 - Zika
@@ -236,7 +236,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Q fever
 - Tommy John surgery
 - Salk vaccine
-- Achilles tendinitis — Achilles heel | Achilles tendon
+- Achilles tendinitis — Achilles heel | Achilles tendon | Achilles | Achilles tendonitis
 - Oedipus complex — Electra complex | Narcissism | Narcissistic personality disorder | Sadism | Masochism | Priapism
 - Munchausen by internet
 - Elephant Man disease — Proteus syndrome
@@ -251,7 +251,196 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shigella — Shigellosis
 - Yersinia
 - Christmas disease — Haemophilia B | Hemophilia B
-- Tommy John injury
+- Tommy John injury — Tommy John
+- Hansen's disease — Hansen's | Hansen disease
+- Leprosy
+- Motor neurone disease — Motor neuron disease | MND | ALS | Amyotrophic lateral sclerosis
+- Weil's disease — Weil disease
+- Tetralogy of Fallot — Fallot | Fallot's tetralogy | TOF
+- Erb's palsy — Erb palsy | Erb–Duchenne palsy
+- Nipah virus — Nipah
+- Rift Valley fever
+- Barmah Forest virus — Barmah Forest
+- Crimean–Congo haemorrhagic fever — Crimean-Congo fever
+- Dunning–Kruger effect — Dunning-Kruger
+- Mandela effect
+- Heimlich manoeuvre — Heimlich maneuver | Heimlich
+- Apgar score — Apgar
+- Pap smear — Pap test
+- Kegel exercises — Kegels
+- Whipple procedure
+
+### Tier 4: obscure (169)
+
+- Leptospirosis
+- Pfeiffer's disease — Pfeiffer's glandular fever
+- Glandular fever — Mononucleosis | Mono | Kissing disease
+- Epstein–Barr virus — Epstein-Barr | EBV
+- Klumpke's palsy — Klumpke palsy | Klumpke
+- Friedreich's ataxia — Friedreich ataxia
+- Lynch syndrome — Lynch
+- Li–Fraumeni syndrome — Li-Fraumeni
+- Peutz–Jeghers syndrome — Peutz-Jeghers
+- Von Recklinghausen disease — Von Recklinghausen's disease | Recklinghausen | Neurofibromatosis | NF1
+- Bourneville disease — Tuberous sclerosis
+- Willis–Ekbom disease — Willis-Ekbom | Ekbom syndrome | Ekbom | Restless legs syndrome | Restless leg syndrome
+- Pickwickian syndrome — Pickwickian | Obesity hypoventilation syndrome
+- Reiter's syndrome — Reiter syndrome | Reactive arthritis
+- Osler–Weber–Rendu disease — Osler-Weber-Rendu | Hereditary haemorrhagic telangiectasia | HHT
+- Hunter syndrome — Hunter's syndrome | Hunter's disease
+- Hurler syndrome — Hurler's syndrome
+- Sanfilippo syndrome — Sanfilippo
+- Morquio syndrome — Morquio
+- Krabbe disease — Krabbe
+- Canavan disease — Canavan
+- Zellweger syndrome — Zellweger
+- Refsum disease — Refsum
+- Sandhoff disease — Sandhoff
+- Wolman disease
+- Von Gierke disease — Von Gierke's
+- McArdle disease — McArdle's
+- Pelizaeus–Merzbacher disease — Pelizaeus-Merzbacher
+- Hallervorden–Spatz disease — Hallervorden-Spatz
+- Felty syndrome — Felty's syndrome
+- West syndrome
+- Sweet's syndrome — Sweet syndrome
+- Kanner syndrome — Kanner's syndrome
+- Gerstmann syndrome — Gerstmann's syndrome
+- Gitelman syndrome
+- Costello syndrome
+- Lofgren syndrome
+- Mendelson's syndrome — Mendelson syndrome
+- Cowden syndrome
+- Turcot syndrome
+- Lazarus syndrome — Lazarus phenomenon
+- Poland syndrome
+- Asherman syndrome
+- Caplan syndrome
+- Meigs syndrome
+- Duane syndrome
+- Evans syndrome
+- Gardner syndrome
+- Anton syndrome — Anton–Babinski syndrome
+- Liddle syndrome
+- Pendred syndrome
+- Wolfram syndrome
+- Stickler syndrome
+- Alagille syndrome
+- Jacobsen syndrome
+- Goldenhar syndrome
+- Netherton syndrome
+- Maffucci syndrome
+- Kartagener syndrome — Kartagener's
+- Eisenmenger syndrome — Eisenmenger's
+- Ebstein's anomaly — Ebstein anomaly
+- Dressler syndrome — Dressler's
+- Libman–Sacks endocarditis — Libman-Sacks
+- Prinzmetal angina — Prinzmetal's angina
+- Stokes–Adams attacks — Stokes-Adams | Adams-Stokes
+- Barlow's syndrome
+- Holt–Oram syndrome — Holt-Oram
+- Hamman–Rich syndrome — Hamman-Rich
+- Lennox–Gastaut syndrome — Lennox-Gastaut
+- Landau–Kleffner syndrome — Landau-Kleffner
+- Dravet syndrome — Dravet
+- Rasmussen's encephalitis — Rasmussen encephalitis
+- Jacksonian seizure — Jacksonian march
+- Todd's paralysis — Todd's palsy
+- Lambert–Eaton syndrome — Lambert-Eaton | Eaton-Lambert
+- Miller Fisher syndrome
+- Devic's disease — Devic disease
+- Schilder's disease
+- Tolosa–Hunt syndrome — Tolosa-Hunt
+- Moebius syndrome — Möbius syndrome
+- Charles Bonnet syndrome
+- Balint's syndrome
+- Fregoli delusion — Fregoli syndrome
+- Briquet's syndrome
+- Kearns–Sayre syndrome — Kearns-Sayre
+- Emery–Dreifuss muscular dystrophy — Emery-Dreifuss
+- Loeys–Dietz syndrome — Loeys-Dietz
+- Smith–Lemli–Opitz syndrome — Smith-Lemli-Opitz
+- Wolf–Hirschhorn syndrome — Wolf-Hirschhorn
+- McCune–Albright syndrome — McCune-Albright
+- Pierre Robin sequence — Pierre Robin syndrome
+- Potter sequence — Potter syndrome
+- Riley–Day syndrome — Riley-Day
+- Shy–Drager syndrome — Shy-Drager
+- Stein–Leventhal syndrome — Stein-Leventhal
+- Fitz-Hugh–Curtis syndrome — Fitz-Hugh-Curtis
+- Mayer–Rokitansky–Küster–Hauser syndrome — MRKH
+- Bernard–Soulier syndrome — Bernard-Soulier
+- Glanzmann thrombasthenia — Glanzmann's
+- Cooley's anaemia — Cooley's anemia
+- Sézary syndrome
+- Kikuchi disease — Kikuchi's
+- Langerhans cell histiocytosis
+- Meckel's diverticulum — Meckel diverticulum
+- Zenker's diverticulum — Zenker diverticulum
+- Caroli disease
+- Mondor's disease
+- Dercum's disease
+- Darier disease — Darier's
+- Hailey–Hailey disease — Hailey-Hailey
+- Lyell's syndrome
+- Fordyce spots
+- Spitz naevus — Spitz nevus
+- Sutton naevus
+- Klippel–Trénaunay syndrome — Klippel-Trenaunay
+- Muir–Torre syndrome — Muir-Torre
+- Gorlin syndrome
+- Vincent's angina
+- Ludwig's angina
+- Fournier's gangrene
+- Carrión's disease
+- Leishmaniasis
+- Babesiosis
+- Ehrlichiosis
+- Nocardiosis
+- Donovanosis
+- Kaposi's varicelliform eruption
+- Blount's disease
+- Caffey disease
+- Ollier disease
+- Panner disease
+- Sinding-Larsen–Johansson — Sinding-Larsen-Johansson syndrome
+- Sprengel's deformity
+- Klippel–Feil syndrome — Klippel-Feil
+- Ledderhose disease
+- Haglund's deformity
+- Lisfranc injury — Lisfranc fracture
+- Hill–Sachs lesion — Hill-Sachs
+- Bankart lesion
+- Segond fracture
+- Charcot joint — Charcot foot
+- Brown-Séquard syndrome — Brown-Sequard
+- Vogt–Koyanagi–Harada disease — Vogt-Koyanagi-Harada
+- Mikulicz disease
+- Lima syndrome
+- Rapunzel syndrome
+- Napoleon complex
+- Typhoid Mary
+- Osler's nodes — Osler nodes
+- Koplik spots — Koplik's spots
+- Kayser–Fleischer rings — Kayser-Fleischer
+- Virchow's node
+- Sister Mary Joseph nodule
+- Babinski sign — Babinski reflex
+- Murphy's sign
+- Cheyne–Stokes breathing — Cheyne-Stokes | Cheyne-Stokes respiration
+- Kussmaul breathing — Kussmaul respiration
+- Trousseau's sign
+- Chvostek's sign
+- Battle's sign
+- Romberg's sign — Romberg test
+- Hutchinson's teeth
+- Heberden's nodes
+- Bouchard's nodes
+- Pfeiffer syndrome
+- Werdnig–Hoffmann disease — Werdnig-Hoffmann
+- Bartonella — Bartonellosis
+- Burkholderia
+- Caesarean section — Caesarean | C-section | Cesarean section | Cesarean
 
 ### Tier 6: rare jackpots (1)
 
@@ -262,4 +451,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Disease | Syndrome | Illness | Condition | Virus | Cancer | Flu | Cold — "Which one? The deep wants a name."
-- Diabetes | Asthma | Measles | Arthritis | Malaria | Cholera — "A disease, but not named after a person."
+- Diabetes | Asthma | Measles | Arthritis | Malaria | Cholera | Covid | Covid-19 | Polio | Smallpox | Tuberculosis | TB | HIV | AIDS | Leukaemia | Leukemia | Pneumonia | Chickenpox | Mumps | Rabies | Tetanus | Scurvy | Rickets | Gout | Migraine | Epilepsy | Schizophrenia | Plague | Black Death | Typhoid | Yellow fever | Dengue | Hepatitis | Influenza | Shingles | Lupus | Psoriasis | Eczema | Glaucoma — "A disease, but not named after a person."

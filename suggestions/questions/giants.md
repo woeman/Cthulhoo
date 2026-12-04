@@ -6,13 +6,13 @@ Rules: Any named giant, titan, ogre or very large person from mythology, folklor
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (201 answers)
+## Accepted now (277 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (9)
 
-- Goliath — Goliath of Gath | Golliath | Goliah
+- Goliath — Goliath of Gath | Golliath | Goliah | David and Goliath
 - The BFG — Big Friendly Giant | Big Freindly Giant
 - Hagrid — Rubeus Hagrid | Hagred
 - Cyclops — Polyphemus | Cyclopes | Cyclopse | Polephemus
@@ -20,9 +20,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paul Bunyan — Bunyan | Paul Bunyon
 - Jack and the Beanstalk giant — The giant from Jack and the Beanstalk | Fee-fi-fo-fum | Blunderbore
 - Ymir — Aurgelmir | Ymer
-- Kronos — Cronus | Cronos | Kronus
+- Kronos — Cronus | Cronos | Kronus | Saturn
 
-### Tier 2: common (86)
+### Tier 2: common (88)
 
 - Shrek
 - Titans — Titan
@@ -32,7 +32,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rhea — Rheia
 - Typhon — Typhoeus
 - Antaeus — Antaios
-- Talos
+- Talos — Talos of Crete
 - Orion
 - Briareus — Hecatoncheires | Hundred-Handed Ones | Hekatonkheires | Aegaeon
 - Enceladus
@@ -40,7 +40,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Otus and Ephialtes — Aloadae | Otus | Ephialtes
 - Argus — Argus Panoptes | Argos
 - Gogmagog — Gog and Magog | Gog | Magog
-- Fionn mac Cumhaill — Finn McCool | Fionn MacCool | Finn MacCool
+- Fionn mac Cumhaill — Finn McCool | Fionn MacCool | Finn MacCool | Fionn | Fingal | Finn
 - Benandonner — Scottish giant
 - Bran the Blessed — Bendigeidfran | Brân
 - Ysbaddaden — Ysbaddaden Pencawr
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Skrymir — Útgarða-Loki | Utgard-Loki
 - Surtr — Surt | Surtur
 - Hrungnir
-- Thiazi — Þjazi
+- Thiazi — Þjazi | Thiassi
 - Skaði
 - Gerðr — Gerd
 - Angrboða
@@ -66,7 +66,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pangu
 - Kuafu
 - Daidarabotchi — Daidara-bocchi
-- Nephilim
+- Nephilim — Gibborim
 - Og — Og of Bashan | King Og
 - Anakim — Anak
 - Humbaba — Huwawa
@@ -99,9 +99,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - André the Giant — André René Roussimoff
 - Galactus
 - Colossus
-- Attack on Titan titans — Colossal Titan | Armored Titan | Attack Titan
+- Attack on Titan titans — Colossal Titan | Armored Titan | Attack Titan | Eren Yeager | Eren Jaeger
 - The Giant from Into the Woods
-- Madame Maxime
+- Madame Maxime — Olympe Maxime
 - Fezzik
 - Sasquatch
 - Yeti — Abominable Snowman
@@ -109,9 +109,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beast Titan — Female Titan | Founding Titan
 - Giant's wife — Giantess
 - Tom Hickathrift — Hickathrift
-- Babe the Blue Ox — Babe
+- Babe the Blue Ox — Babe | Paul Bunyan's ox
+- Jolly Green Giant — Green Giant
+- Grendel
 
-### Tier 3: known to fans (94)
+### Tier 3: known to fans (129)
 
 - Ravana
 - Bhima
@@ -207,8 +209,43 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Margutte
 - Caligorante
 - Giant Grumbo — Grumbo
+- Gigantes
+- Helios
+- Selene
+- Eos
+- Asteria
+- Astraeus
+- Perses
+- Metis
+- Dione
+- Clymene
+- Wun Wun — Wun Wun Dar Wun
+- The Mountain — Gregor Clegane | The Mountain That Rides
+- Giant-Man
+- Fire giants — Fire giant
+- Hill giant — Hill giants
+- Cloud giant — Cloud giants
+- Storm giant — Storm giants
+- Ettin — Ettins
+- Grendel's mother — Grendel's mum
+- Rán
+- Glooscap — Gluskap | Glooskap | Kluskap
+- Old Stormalong — Stormalong | Alfred Bulltop Stormalong
+- Giant's Causeway
+- Cailleach — Cailleach Bheur | Beira
+- Rakshasa — Rakshasas
+- Loki
+- Big Show — Paul Wight
+- The Great Khali — Khali | Dalip Singh Rana
+- Giant Haystacks — Haystacks
+- Sultan Kösen
+- Karl the Giant — Big Fish giant | Matthew McGrory
+- Jaws — Richard Kiel
+- King Kong — Kong
+- Godzilla
+- Colossus of Rhodes
 
-### Tier 4: obscure (11)
+### Tier 4: obscure (33)
 
 - Hurlothrumbo
 - Thunderdell
@@ -221,13 +258,57 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kalevipoeg
 - Toell the Great — Suur Tõll | Tõll
 - Leiger
+- Eurymedon
+- Chrysaor
+- Grandgousier
+- Giant Maul
+- Albion
+- Mag the Mighty
+- Firbolg — Firbolgs
+- Twin Peaks giant — The Giant from Twin Peaks
+- Beorn
+- Mökkurkálfi
+- Svyatogor — Sviatogor
+- Si-Te-Cah
+- Joe Magarac
+- Big Joe Mufferaw — Joe Mufferaw
+- Tartalo
+- Jentilak — Jentil
+- Daityas — Daitya
+- Danavas — Danava
+- Giant Gonzalez — Jorge González
+- Big John Studd — John Studd
+- Angus MacAskill — Cape Breton Giant | Giant MacAskill
+- Charles Byrne — The Irish Giant
+
+### Tier 5: expert (17)
+
+- Damasen
+- Hurtaly
+- Pope and Pagan
+- Giant Slay-good
+- Giant Grim
+- Orgoglio
+- Ollyphant
+- Wandil
+- Febold Feboldson
+- Tony Beaver
+- Patrick Cotter O'Brien — Patrick Cotter
+- Anna Haining Bates — Anna Swan
+- Edouard Beaupré
+- Leonid Stadnyk
+- Zeng Jinlian
+- Fyodor Machnov
+- Bao Xishun
 
 ### Tier 6: rare jackpots (1)
 
 - Ascapart
 
-## Refused on purpose (1)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Gnome | Dwarf | Elf | Hobbit | Leprechaun — "The opposite, diver. Tiny folk, not giants."
+- Gnome | Dwarf | Elf | Hobbit | Leprechaun | Dwarves | Pixie | Fairy | Goblin | Lilliputian | Lilliputians | Tom Thumb | Thumbelina — "The opposite, diver. Tiny folk, not giants."
+- Giant panda | Giant squid | Giant tortoise | Giant clam | Giant anteater | Giant octopus — "A big animal with giant in its name, not a giant."
+- Heracles | Hercules | Samson | Jack the Giant Killer | Odysseus — "A hero who fought giants, not one himself."
