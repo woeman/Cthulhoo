@@ -1,0 +1,79 @@
+/* Background grain from Will's Gemini textures (art/textures/gemini/).
+   Four fixed layers sit between the abyss (z 0) and the screens (z 10), so the
+   painted water and paper pick up a little tooth without touching a word:
+
+     html::before  paper fibre   overlay   the Shallows only
+     html::after   ink blooms    multiply  the Shallows only, very faint
+     body::before  murk          screen    below the surface
+     body::after   phosphor snow screen    below the surface, brighter with depth,
+                                           sinking slowly (still for reduced motion)
+
+   The layers fade as the zone changes, never pop. All four tile seamlessly. */
+
+html::before,
+html::after,
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-murk, 1);
+  pointer-events: none;
+  background-repeat: repeat;
+  opacity: 0;
+  transition: opacity var(--dur-descent, 2400ms) linear;
+}
+
+html::before {
+  background-image: url('../../art/textures/gemini/paper-fibre.webp');
+  background-size: 640px 640px;
+  mix-blend-mode: overlay;
+}
+
+html::after {
+  background-image: url('../../art/textures/gemini/ink-bloom.webp');
+  background-size: 1400px 1400px;
+  background-position: 37% 61%;
+  mix-blend-mode: multiply;
+}
+
+body::before {
+  background-image: url('../../art/textures/gemini/murk-water.webp');
+  background-size: 900px 900px;
+  mix-blend-mode: screen;
+}
+
+body::after {
+  /* taller than the screen by one tile, so the sinking loop never shows an edge */
+  inset: -720px 0 0 0;
+  background-image: url('../../art/textures/gemini/phosphor-specks.webp');
+  background-size: 720px 720px;
+  mix-blend-mode: screen;
+  animation: cth-snow 160s linear infinite;
+  will-change: transform;
+}
+
+@keyframes cth-snow {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(0, 720px, 0); }
+}
+
+/* The Shallows: printed on paper. */
+html[data-zone='surface']::before { opacity: 0.55; }
+html[data-zone='surface']::after { opacity: 0.07; }
+
+/* Everywhere else is water. */
+html:not([data-zone='surface']) body::before { opacity: 0.5; }
+html:not([data-zone='surface']) body::after { opacity: calc(0.35 + var(--depth, 0) * 0.45); }
+
+html.reduced-motion body::after { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  body::after { animation: none; }
+}
+
+@media print {
+  html::before,
+  html::after,
+  body::before,
+  body::after { display: none; }
+}

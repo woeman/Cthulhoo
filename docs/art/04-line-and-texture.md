@@ -75,6 +75,15 @@ All in [`art/textures/`](../../art/textures/). Every tile repeats without a visi
 | `film-grain.png` (256 px, transparent) | neutral grain for dark water | **overlay** at 20 to 40 %; jump its position every few frames to animate it |
 | `murk.png` (512 px, grey) | soft drifting fog noise | **screen** over deep water, scrolled slowly; or as a mask for fog banks |
 
+Will's Gemini textures (4 Dec 2026) live in `art/textures/gemini/`, made from his 1024 px originals (kept in the project files under `art/textures/source/`). The game lays them as four fixed layers between the abyss and the screens in `src/styles/grain.css`:
+
+| File | Made from | How the game uses it |
+|---|---|---|
+| `paper-fibre.webp` (1024 px, grey 50 %) | `paper` with its seams healed and its vignette taken out | **overlay** at 55 %, the Shallows only |
+| `ink-bloom.webp` (768 px) | `ink-wash`, lightened so bare paper is white | **multiply** at 7 %, shown at 1400 px, the Shallows only |
+| `murk-water.webp` (512 px) | `murk` with its top and bottom seam healed | **screen** at 50 %, shown at 900 px, below the surface |
+| `phosphor-specks.webp` (1024 px) | `glow` | **screen** at 35 % rising to 80 % at the floor, sinking one tile every 160 s (still for reduced motion) |
+
 ## Hatching tiles
 
 Small SVG tiles for CSS masks and backgrounds, drawn in black so they work as masks:
