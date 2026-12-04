@@ -600,7 +600,13 @@
     "Wedgie",
     "Eaglehawk",
     "Wedge-tail",
-    "Aquila audax"
+    "Aquila audax",
+    "Wedgy",
+    "Wedgey",
+    "Wedgie eagle",
+    "Wedgy eagle",
+    "Wedgetail eagle",
+    "Wedge-tailed"
    ],
    "tier": 3
   },
@@ -786,7 +792,8 @@
   {
    "answer": "Brahminy Kite",
    "aliases": [
-    "Red-backed Sea Eagle"
+    "Red-backed Sea Eagle",
+    "Brahminy"
    ],
    "tier": 3
   },
@@ -961,7 +968,8 @@
     "Ninox",
     "Boobook owl",
     "Southern boobook owl",
-    "Mopoke owl"
+    "Mopoke owl",
+    "Mopoak"
    ],
    "tier": 3
   },
@@ -1153,6 +1161,9 @@
   },
   {
    "answer": "Little Eagle",
+   "aliases": [
+    "Australian little eagle"
+   ],
    "tier": 4
   },
   {
@@ -1309,7 +1320,8 @@
    "answer": "Common Black Hawk",
    "aliases": [
     "Black hawk",
-    "Buteogallus anthracinus"
+    "Buteogallus anthracinus",
+    "Mangrove black hawk"
    ],
    "tier": 4
   },
@@ -1395,7 +1407,8 @@
   {
    "answer": "Black Sparrowhawk",
    "aliases": [
-    "Black Goshawk"
+    "Black Goshawk",
+    "Great sparrowhawk"
    ],
    "tier": 4
   },
@@ -1851,6 +1864,10 @@
   },
   {
    "answer": "Sanford's Sea Eagle",
+   "aliases": [
+    "Solomons sea eagle",
+    "Solomon sea eagle"
+   ],
    "tier": 5
   },
   {
@@ -2595,7 +2612,8 @@
   {
    "answer": "Papuan Hawk-Owl",
    "aliases": [
-    "Uroglaux dimorpha"
+    "Uroglaux dimorpha",
+    "Papuan boobook"
    ],
    "tier": 5
   },
@@ -2613,6 +2631,69 @@
    ],
    "tier": 5,
    "lore": "Described in 2026 from the high grasslands of northern Peru. It looks almost exactly like its relatives and was told apart by its call."
+  },
+  {
+   "answer": "Black Honey Buzzard",
+   "tier": 5,
+   "lore": "A dark forest hawk found only on New Britain, off Papua New Guinea."
+  },
+  {
+   "answer": "Long-tailed Honey Buzzard",
+   "tier": 5,
+   "lore": "A New Guinea forest hawk with a very long tail."
+  },
+  {
+   "answer": "Chestnut-shouldered Goshawk",
+   "aliases": [
+    "Chestnut-shouldered hawk"
+   ],
+   "tier": 5,
+   "lore": "A rarely seen hawk of New Guinea's lowland forests."
+  },
+  {
+   "answer": "Norfolk Island Boobook",
+   "aliases": [
+    "Norfolk Island owl",
+    "Norfolk boobook",
+    "Norfolk Island morepork"
+   ],
+   "tier": 5,
+   "lore": "By the late 1980s one female was left. Paired with New Zealand moreporks, her line lives on."
+  },
+  {
+   "answer": "Lord Howe Boobook",
+   "aliases": [
+    "Lord Howe Island boobook",
+    "Lord Howe owl"
+   ],
+   "tier": 5,
+   "lore": "An owl of Lord Howe Island, not seen since the 1950s."
+  },
+  {
+   "answer": "Cuban Pygmy Owl",
+   "tier": 5,
+   "lore": "The smallest owl in Cuba, found nowhere else."
+  },
+  {
+   "answer": "Unspotted Saw-whet Owl",
+   "aliases": [
+    "Unspotted saw-whet"
+   ],
+   "tier": 5,
+   "lore": "A plain brown saw-whet owl of Central America's cloud forests."
+  },
+  {
+   "answer": "Golden Masked Owl",
+   "aliases": [
+    "New Britain masked owl"
+   ],
+   "tier": 5,
+   "lore": "A golden barn owl found only on New Britain."
+  },
+  {
+   "answer": "Sulawesi Masked Owl",
+   "tier": 5,
+   "lore": "A large barn owl of the Indonesian island of Sulawesi."
   },
   {
    "answer": "Palm-nut Vulture",
@@ -2649,7 +2730,9 @@
    "answer": "Velociraptor",
    "aliases": [
     "Utahraptor",
-    "Deinonychus"
+    "Deinonychus",
+    "Archaeopteryx",
+    "Microraptor"
    ],
    "reason": "A feathered dinosaur, not a bird of prey."
   },
@@ -2854,9 +2937,26 @@
     "Penguin",
     "Ostrich",
     "Mockingbird",
-    "Robin"
+    "Robin",
+    "Albatross",
+    "Toucan",
+    "Hornbill"
    ],
    "reason": "A bird, but not a bird of prey."
+  },
+  {
+   "answer": "Errol",
+   "aliases": [
+    "Pigwidgeon"
+   ],
+   "reason": "The Weasleys' ancient owl, from Harry Potter. Name a real bird."
+  },
+  {
+   "answer": "Falcon 9",
+   "aliases": [
+    "Falcon Heavy"
+   ],
+   "reason": "A SpaceX rocket. It lands better than most birds, but it isn't one."
   }
  ],
  "section": "Animals"

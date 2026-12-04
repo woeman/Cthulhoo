@@ -38,7 +38,10 @@
     "NaCN",
     "Cyanide pill",
     "Cyanide capsule",
-    "Cyanide poisoning"
+    "Cyanide poisoning",
+    "Sianide",
+    "Cynide",
+    "Cyanyde"
    ],
    "tier": 1,
    "lore": "Some people smell bitter almonds on it. Many can't smell it at all, through a quirk of their genes."
@@ -46,7 +49,9 @@
   {
    "answer": "Strychnine",
    "aliases": [
-    "Strychnine poisoning"
+    "Strychnine poisoning",
+    "Strychnine sulfate",
+    "Strychnine sulphate"
    ],
    "tier": 1,
    "lore": "In the 1904 Olympic marathon, the winner, Thomas Hicks, was given doses of it as a stimulant during the race."
@@ -106,10 +111,25 @@
     "Quicksilver",
     "Mercury poisoning",
     "Mercury vapour",
-    "Mercury vapor"
+    "Mercury vapor",
+    "Mad hatter",
+    "Mad hatter disease",
+    "Mad hatter's disease",
+    "Erethism"
    ],
    "tier": 1,
-   "lore": "Hatters used it to make felt, which may lie behind the phrase 'mad as a hatter'."
+   "lore": "Hatters used it to make felt, which may lie behind the phrase 'mad as a hatter'.",
+   "lenient": [
+    {
+     "said": [
+      "Mad hatter",
+      "Mad hatter disease",
+      "Mad hatter's disease",
+      "Erethism"
+     ],
+     "line": "Hatters went mad from the mercury in their felt. The one at the tea party had no excuse. Counted."
+    }
+   ]
   },
   {
    "answer": "Lead",
@@ -194,7 +214,8 @@
     "A-234",
     "Novichok poisoning",
     "A-232",
-    "A-230"
+    "A-230",
+    "Novichok A-234"
    ],
    "tier": 2,
    "lore": "Its name is Russian for newcomer."
@@ -275,7 +296,8 @@
     "Blowie",
     "Blue ring octopus",
     "Blue ringed",
-    "Blue ring"
+    "Blue ring",
+    "Blue-ringed octopus venom"
    ],
    "tier": 2,
    "lore": "In Japan, chefs train for years and need a licence before they may prepare fugu.",
@@ -300,7 +322,8 @@
     "Arrow poison",
     "Poison arrow",
     "Poisoned arrow",
-    "Dart poison"
+    "Dart poison",
+    "Poison dart"
    ],
    "tier": 2,
    "lore": "A South American arrow poison that paralyses the muscles. It was later used in surgery."
@@ -452,7 +475,8 @@
   {
    "answer": "Warfarin",
    "aliases": [
-    "Warfarin poisoning"
+    "Warfarin poisoning",
+    "Warfarin sodium"
    ],
    "tier": 2,
    "lore": "Launched as a rat poison in 1948, it later became one of the most prescribed blood thinners."
@@ -475,7 +499,8 @@
     "Bark scorpion",
     "Arizona bark scorpion",
     "Fat-tailed scorpion",
-    "Indian red scorpion"
+    "Indian red scorpion",
+    "Deathstalker venom"
    ],
    "tier": 2
   },
@@ -569,14 +594,16 @@
   {
    "answer": "Paraquat",
    "aliases": [
-    "Paraquat poisoning"
+    "Paraquat poisoning",
+    "Paraquat dichloride"
    ],
    "tier": 3
   },
   {
    "answer": "Agent Orange",
    "aliases": [
-    "Agent Orange poisoning"
+    "Agent Orange poisoning",
+    "2,4,5-T"
    ],
    "tier": 3
   },
@@ -609,7 +636,8 @@
    "answer": "White phosphorus",
    "aliases": [
     "Phosphorus",
-    "White phosphorus poisoning"
+    "White phosphorus poisoning",
+    "Yellow phosphorus"
    ],
    "tier": 3
   },
@@ -617,7 +645,8 @@
    "answer": "Cadmium",
    "aliases": [
     "Cadium",
-    "Cadmium poisoning"
+    "Cadmium poisoning",
+    "Cadmium oxide"
    ],
    "tier": 3
   },
@@ -743,7 +772,11 @@
    "aliases": [
     "Ergot fungus",
     "Claviceps purpurea",
-    "Ergot poisoning"
+    "Ergot poisoning",
+    "Ergot of rye",
+    "St Anthony's fire",
+    "Saint Anthony's fire",
+    "Ergotism"
    ],
    "tier": 3,
    "lore": "A fungus of rye that caused outbreaks of St Anthony's fire in the Middle Ages."
@@ -786,7 +819,8 @@
     "Hooded pitohui",
     "Batrachotoxin poisoning",
     "Poison arrow frog",
-    "Arrow frog"
+    "Arrow frog",
+    "Phyllobates terribilis"
    ],
    "tier": 3,
    "lore": "Hunters in Colombia rubbed their blowgun darts on the backs of golden poison frogs."
@@ -818,7 +852,9 @@
    "answer": "Anthrax toxin",
    "aliases": [
     "Anthrax",
-    "Anthrax toxin poisoning"
+    "Anthrax toxin poisoning",
+    "Anthrax lethal toxin",
+    "Lethal factor"
    ],
    "tier": 3
   },
@@ -838,7 +874,8 @@
     "Amanita virosa",
     "Amanita bisporigera",
     "Amanita ocreata",
-    "Destroying angel poisoning"
+    "Destroying angel poisoning",
+    "Death angel"
    ],
    "tier": 3
   },
@@ -861,7 +898,8 @@
     "Castor oil plant",
     "Castor plant",
     "Ricinus communis",
-    "Castor bean poisoning"
+    "Castor bean poisoning",
+    "Ricinus"
    ],
    "tier": 3,
    "lore": "The source of ricin, and also of castor oil, which is safe."
@@ -1015,14 +1053,16 @@
     "Chironex",
     "Stinger",
     "Marine stinger",
-    "Marine stingers"
+    "Marine stingers",
+    "Irukandji venom"
    ],
    "tier": 3
   },
   {
    "answer": "Stonefish venom",
    "aliases": [
-    "Stonefish"
+    "Stonefish",
+    "Verrucotoxin"
    ],
    "tier": 3,
    "lore": "The stonefish is the most venomous fish known, and its spines can pierce a beach shoe."
@@ -1045,21 +1085,24 @@
   {
    "answer": "Phosphine",
    "aliases": [
-    "Phosphine poisoning"
+    "Phosphine poisoning",
+    "Phosphine gas"
    ],
    "tier": 4
   },
   {
    "answer": "Beryllium",
    "aliases": [
-    "Beryllium poisoning"
+    "Beryllium poisoning",
+    "Beryllium oxide"
    ],
    "tier": 4
   },
   {
    "answer": "Barium",
    "aliases": [
-    "Barium poisoning"
+    "Barium poisoning",
+    "Barium carbonate"
    ],
    "tier": 4
   },
@@ -1282,7 +1325,9 @@
     "Sodium fluoroacetate poisoning",
     "Fox bait",
     "Dingo bait",
-    "Wild dog bait"
+    "Wild dog bait",
+    "Sodium monofluoroacetate",
+    "Monofluoroacetate"
    ],
    "tier": 4,
    "lore": "Called 1080 after its laboratory catalogue number. New Zealand uses it against possums."
@@ -1319,7 +1364,10 @@
   {
    "answer": "Shiga toxin",
    "aliases": [
-    "Shiga toxin poisoning"
+    "Shiga toxin poisoning",
+    "Verotoxin",
+    "Verocytotoxin",
+    "Shiga-like toxin"
    ],
    "tier": 4
   },
@@ -1437,7 +1485,10 @@
   {
    "answer": "Picrotoxin",
    "aliases": [
-    "Picrotoxin poisoning"
+    "Picrotoxin poisoning",
+    "Cocculus indicus",
+    "Anamirta",
+    "Fishberry"
    ],
    "tier": 4
   },
@@ -1465,7 +1516,9 @@
     "Cane toad",
     "Toad poison",
     "Toad",
-    "Bufotoxin poisoning"
+    "Bufotoxin poisoning",
+    "Colorado River toad",
+    "Sonoran Desert toad"
    ],
    "tier": 4
   },
@@ -1473,7 +1526,8 @@
    "answer": "Ciguatoxin",
    "aliases": [
     "Ciguatera",
-    "Ciguatoxin poisoning"
+    "Ciguatoxin poisoning",
+    "Ciguatera poisoning"
    ],
    "tier": 4
   },
@@ -1500,7 +1554,10 @@
     "Cone snail venom",
     "Cone shell",
     "Conotoxin poisoning",
-    "Cone shells"
+    "Cone shells",
+    "Geographer cone",
+    "Textile cone",
+    "Geography cone"
    ],
    "tier": 4
   },
@@ -1612,7 +1669,8 @@
   {
    "answer": "Mistletoe",
    "aliases": [
-    "Mistletoe poisoning"
+    "Mistletoe poisoning",
+    "Viscumin"
    ],
    "tier": 4
   },
@@ -1649,7 +1707,8 @@
    "aliases": [
     "Manioc",
     "Bitter cassava",
-    "Cassava poisoning"
+    "Cassava poisoning",
+    "Cassava cyanide"
    ],
    "tier": 4,
    "lore": "Its roots must be soaked or cooked to get rid of the compounds that turn into cyanide."
@@ -1676,7 +1735,10 @@
     "Gympie stinger",
     "Gympie",
     "Suicide plant",
-    "Giant stinging tree"
+    "Giant stinging tree",
+    "Gympie gympie toxin",
+    "Moroidin",
+    "Gympietide"
    ],
    "tier": 4,
    "lore": "Australia's stinging tree. Its sting can hurt for months."
@@ -1746,7 +1808,9 @@
     "Taipan",
     "Inland taipan",
     "Fierce snake",
-    "Coastal taipan"
+    "Coastal taipan",
+    "Inland taipan venom",
+    "Coastal taipan venom"
    ],
    "tier": 4,
    "lore": "The inland taipan has the most toxic venom of any land snake, yet it is shy and seldom bites."
@@ -1759,7 +1823,8 @@
     "Saw-scaled viper",
     "Gaboon viper",
     "Pit viper",
-    "Puff adder"
+    "Puff adder",
+    "Russell's viper venom"
    ],
    "tier": 4
   },
@@ -1804,7 +1869,11 @@
     "Funnel-web spider",
     "Funnel-web",
     "Sydney funnel-web",
-    "Atracotoxin"
+    "Atracotoxin",
+    "Funnel web spider venom",
+    "Robustoxin",
+    "Funnel-web toxin",
+    "Delta-atracotoxin"
    ],
    "tier": 4
   },
@@ -1915,7 +1984,9 @@
     "Laurel",
     "Common laurel",
     "Prunus laurocerasus",
-    "Cherry laurel poisoning"
+    "Cherry laurel poisoning",
+    "Laurel water",
+    "Cherry laurel water"
    ],
    "tier": 4,
    "lore": "Its crushed leaves give off cyanide. Victorian insect collectors used them in their killing jars."
@@ -2027,7 +2098,9 @@
     "Jumping jack",
     "Jumper ant",
     "Bull ant",
-    "Bulldog ant"
+    "Bulldog ant",
+    "Fire ant venom",
+    "Bullet ant venom"
    ],
    "tier": 4
   },
@@ -2058,6 +2131,16 @@
     "Pingers"
    ],
    "tier": 4
+  },
+  {
+   "answer": "Dinitrophenol",
+   "aliases": [
+    "DNP",
+    "2,4-Dinitrophenol",
+    "2,4-DNP"
+   ],
+   "tier": 4,
+   "lore": "Once sold as a slimming pill. It burns the body from the inside."
   },
   {
    "answer": "Osmium tetroxide",
@@ -2552,7 +2635,8 @@
     "Cyanobacteria",
     "Cyanotoxin",
     "Algal bloom",
-    "Toxic algae"
+    "Toxic algae",
+    "Cyanobacteria toxin"
    ],
    "tier": 5
   },
@@ -2582,7 +2666,9 @@
    "answer": "T-2 toxin",
    "aliases": [
     "Yellow rain",
-    "T-2 toxin poisoning"
+    "T-2 toxin poisoning",
+    "Trichothecene",
+    "Trichothecenes"
    ],
    "tier": 5
   },
@@ -2730,7 +2816,9 @@
     "Phytohemagglutinin",
     "Raw kidney beans",
     "Kidney beans",
-    "Phytohaemagglutinin poisoning"
+    "Phytohaemagglutinin poisoning",
+    "Lectin",
+    "Lectins"
    ],
    "tier": 5
   },
@@ -2979,7 +3067,9 @@
    "answer": "Pokeweed",
    "aliases": [
     "Pokeberry",
-    "Pokeweed poisoning"
+    "Pokeweed poisoning",
+    "Phytolacca",
+    "Poke root"
    ],
    "tier": 5
   },
@@ -3053,7 +3143,8 @@
   {
    "answer": "Tiger snake venom",
    "aliases": [
-    "Tiger snake"
+    "Tiger snake",
+    "Notexin"
    ],
    "tier": 5
   },
@@ -3067,7 +3158,9 @@
     "Dugite",
     "Gwardar",
     "Western brown snake",
-    "Western brown"
+    "Western brown",
+    "Eastern brown snake venom",
+    "Textilotoxin"
    ],
    "tier": 5
   },
@@ -3131,7 +3224,8 @@
     "Portuguese man o' war",
     "Man o' war",
     "Bluebottle",
-    "Bluebottles"
+    "Bluebottles",
+    "Bluebottle venom"
    ],
    "tier": 5
   },
@@ -3401,7 +3495,8 @@
    "aliases": [
     "Daphne",
     "Daphne mezereum",
-    "Mezereon poisoning"
+    "Mezereon poisoning",
+    "Spurge laurel"
    ],
    "tier": 5
   },
@@ -3559,7 +3654,10 @@
     "Mulga snake",
     "King brown",
     "King brown snake",
-    "Mulga"
+    "Mulga",
+    "Mulga venom",
+    "King brown venom",
+    "King brown snake venom"
    ],
    "tier": 5,
    "lore": "Also called the king brown. It delivers more venom in one bite than any other Australian snake."
@@ -3848,6 +3946,126 @@
    "lore": "The sleeping draught of the golden age of crime fiction: Agatha Christie killed with Veronal more than once."
   },
   {
+   "answer": "Tomatine",
+   "aliases": [
+    "Tomato leaves",
+    "Tomato plant"
+   ],
+   "tier": 5,
+   "lore": "The bitter defence of tomato leaves and green tomatoes."
+  },
+  {
+   "answer": "Prunasin",
+   "tier": 5,
+   "lore": "A cousin of amygdalin in cherry leaves and bitter almonds. It breaks down into cyanide."
+  },
+  {
+   "answer": "Cyanogen",
+   "aliases": [
+    "Cyanogen gas"
+   ],
+   "tier": 5,
+   "lore": "A colourless gas that smells of almonds. Earth passed through Halley's tail in 1910 and people panicked about it."
+  },
+  {
+   "answer": "Orpiment",
+   "aliases": [
+    "Auripigment"
+   ],
+   "tier": 5,
+   "lore": "A golden arsenic mineral that painters used as yellow for centuries."
+  },
+  {
+   "answer": "Realgar",
+   "tier": 5,
+   "lore": "A red arsenic mineral that crumbles to orange dust in the light."
+  },
+  {
+   "answer": "Kepone",
+   "aliases": [
+    "Chlordecone"
+   ],
+   "tier": 5,
+   "lore": "A banned insecticide that poisoned the James River in Virginia in the 1970s."
+  },
+  {
+   "answer": "Tellurium",
+   "aliases": [
+    "Tellurium poisoning"
+   ],
+   "tier": 5,
+   "lore": "A tiny dose leaves the breath smelling of garlic for weeks."
+  },
+  {
+   "answer": "Aniline",
+   "aliases": [
+    "Aniline poisoning"
+   ],
+   "tier": 5,
+   "lore": "The dye chemist's base, and a poison that turns the blood brown."
+  },
+  {
+   "answer": "Coumarin",
+   "aliases": [
+    "Tonka bean",
+    "Tonka beans"
+   ],
+   "tier": 5,
+   "lore": "The sweet smell of tonka beans and new-mown hay, and a liver poison in large doses."
+  },
+  {
+   "answer": "Gifblaar",
+   "aliases": [
+    "Dichapetalum cymosum"
+   ],
+   "tier": 5,
+   "lore": "A South African shrub whose leaves make fluoroacetate. It kills cattle."
+  },
+  {
+   "answer": "Pituri",
+   "aliases": [
+    "Duboisia hopwoodii",
+    "Pituri bush"
+   ],
+   "tier": 5,
+   "lore": "A desert shrub whose nicotine-laden leaves were chewed and traded across Australia."
+  },
+  {
+   "answer": "Cunjevoi",
+   "aliases": [
+    "Cunjevoi lily",
+    "Alocasia brisbanensis"
+   ],
+   "tier": 5,
+   "lore": "A rainforest lily whose sap burns the mouth and throat."
+  },
+  {
+   "answer": "Epibatidine",
+   "tier": 5,
+   "lore": "A frog alkaloid two hundred times stronger than morphine at killing pain, and deadly with it."
+  },
+  {
+   "answer": "Histrionicotoxin",
+   "tier": 5,
+   "lore": "A poison from the skin of the harlequin poison frog."
+  },
+  {
+   "answer": "Pumiliotoxin",
+   "tier": 5,
+   "lore": "A frog toxin borrowed from the mites and ants the frogs eat."
+  },
+  {
+   "answer": "Scombroid poisoning",
+   "aliases": [
+    "Scombroid",
+    "Scombrotoxin",
+    "Histamine fish poisoning",
+    "Histamine poisoning"
+   ],
+   "tier": 5,
+   "lore": "Fish left warm makes histamine. Tuna that tastes peppery is the warning."
+  },
+  {
    "answer": "Mad honey",
    "aliases": [
     "Deli bal",
@@ -4041,7 +4259,8 @@
   {
    "answer": "Basilisk venom",
    "aliases": [
-    "Basilisk"
+    "Basilisk",
+    "Draught of Living Death"
    ],
    "reason": "Fiction: from Harry Potter."
   },

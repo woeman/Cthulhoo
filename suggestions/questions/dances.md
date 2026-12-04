@@ -6,7 +6,7 @@ Rules: Any named dance or dance style, from ballroom, stage, street, folk tradit
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (465 answers)
+## Accepted now (530 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,10 +16,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tango — Ballroom tango | Tango dance | Tango dancing | Ballroom tango dance | Ballroom tango dancing
 - Salsa — Cuban salsa | Salsa dancing | Salsa dance | Cuban salsa dance | Cuban salsa dancing
 - Ballet — Classical ballet | Ballet dance | Ballet dancing | Classical ballet dance | Classical ballet dancing | Ballay | Balley | Ballett
-- Tap dance — Tap | Tap dancing
+- Tap dance — Tap | Tap dancing | Rhythm tap | Broadway tap | Jazz tap | Hoofing
 - Foxtrot — Slow foxtrot | Foxtrot dance | Foxtrot dancing | Slow foxtrot dance | Slow foxtrot dancing
 - Cha-cha — Cha-cha-cha | Cha-cha dance | Cha-cha dancing | Cha-cha-cha dance | Cha-cha-cha dancing
-- Samba — Samba dance | Samba dancing
+- Samba — Samba dance | Samba dancing | Samba no pé
 
 ### Tier 2: common (28)
 
@@ -31,7 +31,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jive — Jive dance | Jive dancing
 - Charleston — Charleston dance | Charleston dancing
 - Flamenco — Flamenco dance | Flamenco dancing
-- Twist — Twist dance | Twist dancing
+- Twist — Twist dance | Twist dancing | Peppermint Twist
 - Limbo — Limbo dance | Limbo dancing
 - Disco — Disco dancing | Disco dance
 - Breakdancing — Breakdance | Breaking | B-boying | B-girling
@@ -42,11 +42,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Morris dance — Morris dancing | Morris | Border Morris | Border Morris dance | Border Morris dancing
 - Maypole dance — Maypole dancing | Maypole
 - Hula — Hula dance | Hula dancing | Hula kahiko | Hula auana | Hula kahiko dance | Hula kahiko dancing | Hula auana dance | Hula auana dancing | Hoola
-- Haka — Haka dance | Haka dancing | Kapa haka | Kapa haka dance | Kapa haka dancing
-- Belly dance — Belly dancing | Raqs sharqi | Oriental dance | Raqs sharqi dance | Raqs sharqi dancing | Belly
-- Can-can — Can-can dance | Can-can dancing
+- Haka — Haka dance | Haka dancing | Kapa haka | Kapa haka dance | Kapa haka dancing | Haka pōwhiri
+- Belly dance — Belly dancing | Raqs sharqi | Oriental dance | Raqs sharqi dance | Raqs sharqi dancing | Belly | Raqs baladi
+- Can-can — Can-can dance | Can-can dancing | French cancan
 - Polka — Polka dance | Polka dancing | Pola | Polk | Polke
-- Hokey cokey — Hokey pokey | Okey cokey | Hokey cokey dance | Hokey cokey dancing | Hokey pokey dance | Hokey pokey dancing | Okey cokey dance | Okey cokey dancing
+- Hokey cokey — Hokey pokey | Okey cokey | Hokey cokey dance | Hokey cokey dancing | Hokey pokey dance | Hokey pokey dancing | Okey cokey dance | Okey cokey dancing | Hoki koki | Hokey tokey | Hokey kokey | Okey kokey | Hoky poky | Hokie pokie
 - Irish dancing — Irish dance | Irish step dance | Irish step dancing | Irish | Irish step
 - Jig — Irish jig | Irish jig dance | Irish jig dancing | Jig dance | Jig dancing
 - Ballroom dancing — Ballroom | Ballroom dance | DanceSport
@@ -61,10 +61,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lindy Hop — Lindy | Lindy Hop dance | Lindy Hop dancing | Lindy dance | Lindy dancing | Liny | Lind | Liney
 - Jitterbug — Jitterbug dance | Jitterbug dancing
 - Rock and roll — Rock 'n' roll | Rock and roll dancing | Rock and roll dance | Rock 'n' roll dance | Rock 'n' roll dancing | Rockabilly | Rockabilly jive
-- Hustle — Hustle dance | Hustle dancing
+- Hustle — Hustle dance | Hustle dancing | Latin hustle | New York hustle
 - Slow dance — Slow dancing | Slow
 - Lambada — Lambada dance | Lambada dancing
-- Merengue — Merengue dance | Merengue dancing
+- Merengue — Merengue dance | Merengue dancing | Merengue típico
 - Bachata — Bachata dance | Bachata dancing
 - Cumbia — Cumbia dance | Cumbia dancing
 - Fandango — Fandango dance | Fandango dancing
@@ -101,14 +101,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Moonwalk — Moonwalking | Backslide | Moonwalk dance | Moonwalk dancing | Backslide dance | Backslide dancing
 - Floss — Flossing | Floss dance | Floss dancing
 - Twerking — Twerk | Twerk dance | Twerk dancing
-- Vogue — Voguing | Vogueing | Vogue dance | Vogue dancing
+- Vogue — Voguing | Vogueing | Vogue dance | Vogue dancing | Vogue femme
 - Chicken dance — Birdie Song | Birdy Song | Birdie Song dance | Birdie Song dancing | Birdy Song dance | Birdy Song dancing | Chicken | Bird dance | Birdie dance | Birdy dance | Chicken song
 - Time Warp — Time Warp dance | Time Warp dancing
 - Electric Slide — Electric Slide dance | Electric Slide dancing
 - Cha-Cha Slide — Cha-Cha Slide dance | Cha-Cha Slide dancing
 - Nutbush — Nutbush City Limits
 
-### Tier 4: obscure (86)
+### Tier 4: obscure (94)
 
 - East Coast Swing
 - West Coast Swing
@@ -123,13 +123,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Quadrille — Quadrille dance | Quadrille dancing
 - Cotillion — Cotillon | Cotillion dance | Cotillion dancing | Cotillon dance | Cotillon dancing
 - Galop — Gallop | Galop dance | Galop dancing | Gallop dance | Gallop dancing
-- Schottische — Schottische dance | Schottische dancing
+- Schottische — Schottische dance | Schottische dancing | Schottis
 - Farandole — Farandole dance | Farandole dancing
 - Country dance — English country dance | Contredanse | Playford dance | Contredanse dance | Contredanse dancing | Country dancing | English country dancing | Country | English country | Playford
 - Cakewalk — Cakewalk dance | Cakewalk dancing
 - Shimmy — Shimmy dance | Shimmy dancing
 - Strathspey — Strathspey dance | Strathspey dancing
-- Eightsome reel — Eightsome reel dance | Eightsome reel dancing
+- Eightsome reel — Eightsome reel dance | Eightsome reel dancing | Eightsome
 - Dashing White Sergeant — Dashing White Sergeant dance | Dashing White Sergeant dancing
 - Virginia reel — Virginia reel dance | Virginia reel dancing
 - Scottish country dance — Scottish country dancing | Scottish country
@@ -168,7 +168,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Krumping — Krump | Krump dance | Krump dancing | Krumping dance
 - House dance — House dancing | House
 - Shuffle — Melbourne shuffle | Cutting shapes | Shuffle dance | Shuffle dancing | Melbourne shuffle dance | Melbourne shuffle dancing | Cutting shapes dance | Cutting shapes dancing | Shuffling
-- Running man — Running man dance | Running man dancing
+- Running man — Running man dance | Running man dancing | Running man challenge
 - Worm — Worm dance | Worm dancing
 - Dab — Dabbing
 - Carlton — Carlton dance | Carlton dancing
@@ -196,11 +196,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pride of Erin — Pride of Erin waltz
 - Sprinkler
 - First dance — Wedding dance | Bridal waltz | Wedding waltz | Father-daughter dance
+- Cajun dance — Cajun | Cajun jig | Cajun two-step | Cajun jitterbug | Cajun dancing
+- Zydeco — Zydeco dance | Zydeco dancing
+- Ballet folklórico — Folklorico | Baile folklórico
+- Son cubano — Cuban son
+- Huayno — Huaino | Wayno
+- Diablada — Dance of the Devils
+- Samba de roda
+- Nautch — Nautch dance
 
-### Tier 5: expert (287)
+### Tier 5: expert (344)
 
-- Balboa — Balboa dance | Balboa dancing
-- Shag — Carolina shag | Collegiate shag | Shag dance | Shag dancing | Carolina shag dance | Carolina shag dancing | Collegiate shag dance | Collegiate shag dancing
+- Balboa — Balboa dance | Balboa dancing | Bal-swing
+- Shag — Carolina shag | Collegiate shag | Shag dance | Shag dancing | Carolina shag dance | Carolina shag dancing | Collegiate shag dance | Collegiate shag dancing | St. Louis shag
 - Black Bottom — Black Bottom dance | Black Bottom dancing
 - Turkey trot — Turkey trot dance | Turkey trot dancing
 - Bunny hug — Bunny hug dance | Bunny hug dancing
@@ -217,7 +225,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bump — Bump dance | Bump dancing
 - Bus Stop — Bus Stop dance | Bus Stop dancing
 - Boogaloo — Electric boogaloo | Boogaloo dance | Boogaloo dancing | Electric boogaloo dance | Electric boogaloo dancing
-- Dougie — Dougie dance | Dougie dancing
+- Dougie — Dougie dance | Dougie dancing | Teach me how to dougie
 - Nae Nae — Whip and Nae Nae | Nae Nae dance | Nae Nae dancing | Whip and Nae Nae dance | Whip and Nae Nae dancing | Whip | Whip Nae Nae | Watch Me
 - Griddy — Hit the Griddy | Griddy dance | Griddy dancing | Hit the Griddy dance | Hit the Griddy dancing
 - Thriller — Thriller dance | Thriller dancing
@@ -228,11 +236,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sequence dancing — Sequence dance | Sequence | Old time dancing | Old time dance | Old-time
 - Jazzercise — Jazzercise dance | Jazzercise dancing
 - Waacking — Whacking | Punking
-- Tutting — Tutting dance
+- Tutting — Tutting dance | Finger tutting
 - Litefeet — Litefeet dance | Litefeet dancing
-- Flexing — Flexing dance | Flexing dancing
-- Footwork — Juke | Footwork dance | Footwork dancing | Juke dance | Juke dancing
-- Jookin — Jookin dance | Jookin dancing
+- Flexing — Flexing dance | Flexing dancing | Bone breaking
+- Footwork — Juke | Footwork dance | Footwork dancing | Juke dance | Juke dancing | Chicago footwork
+- Jookin — Jookin dance | Jookin dancing | Memphis jookin
 - Turfing — Turfing dance
 - C-Walk — Crip walk | Clown walk | C-Walk dance | C-Walk dancing | Crip walk dance | Crip walk dancing | Clown walk dance | Clown walk dancing
 - Stepping
@@ -357,7 +365,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ghost Dance — Ghost dancing | Ghost
 - Stomp dance — Stomp dancing
 - Grass dance — Grass dancing | Grass
-- Jingle dress dance — Jingle dress
+- Jingle dress dance — Jingle dress | Jingle dance
 - Dance of the Seven Veils — Seven veils | Dance of the Seven Veils dance | Dance of the Seven Veils dancing | Seven veils dance | Seven veils dancing
 - Fire dancing — Fire dance | Fire poi | Fire poi dance | Fire poi dancing | Fire
 - Buck dance — Buck dancing
@@ -430,7 +438,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Carimbó — Carimbó dance | Carimbó dancing
 - Guaguancó — Guaguancó dance | Guaguancó dancing
 - Punta — Punta dance | Punta dancing
-- Wining
+- Wining — Soca dance | Soca dancing
 - Voladores — Danza de los Voladores | Voladores dance | Voladores dancing | Danza de los Voladores dance | Danza de los Voladores dancing
 - Round dance
 - Snake Dance — Snake
@@ -476,7 +484,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hit the Quan
 - Stanky Leg — Stanky legg
 - Single Ladies — Single Ladies dance
-- Ketchup Song — Asereje | Las Ketchup
+- Ketchup Song — Asereje | Las Ketchup | Ketchup dance
 - Saturday Night — Saturday Night dance | Whigfield
 - Grinding — Grind | Bump and grind
 - Dad dancing — Dad dance | Daggy dancing | Daggy dance
@@ -486,6 +494,63 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fire knife dance — Siva afi | Fire knife | Fire knife dancing
 - Pas de deux — Grand pas de deux
 - K-pop dance — K-pop | K-pop dancing
+- Orange Justice
+- Hitch hike
+- Truckin' — Trucking
+- Suzie Q — Susie Q | Suzy Q
+- Cape Breton step dance — Cape Breton step dancing
+- Reel of Tulloch — Reel o' Tulloch | Hullachan
+- Petronella
+- Haymakers' jig
+- Springar — Springleik
+- Farruca
+- Alegrías
+- Bulerías
+- Soleá — Soleares
+- Tanguillo — Tanguillos
+- Rumba flamenca — Catalan rumba | Rumba catalana
+- Guaracha
+- Saya afroboliviana — Afro-Bolivian saya
+- Caporales
+- Tinku
+- Morenada
+- Chamamé
+- Lundu
+- Samba reggae
+- Samba de gafieira — Gafieira | Samba gafieira
+- Lambazouk
+- Makossa
+- Agbadza
+- Zeybek — Zeibek
+- Kolbasti
+- Khorumi
+- Yalli
+- Tor-tor
+- Jaipongan
+- Ronggeng
+- Joget
+- Zapin
+- Maglalatik
+- Itik-itik
+- Ramvong — Ram wong | Lam vong | Romvong
+- Lakhon
+- Waiata-a-ringa
+- 'Ote'a
+- Aparima
+- Fa'ataupati — Samoan slap dance
+- Eagle dance
+- Buffalo dance
+- Deer dance — Yaqui deer dance
+- Smoke dance
+- Calumet dance
+- Jersey club — Jersey club dance
+- Cat Daddy
+- Shmoney dance — Shmoney
+- Kiki challenge — In My Feelings challenge | In my feelings dance
+- Umxhentso
+- Superman dance — Gioca jouer
+- Hand dancing — DC hand dancing
+- Liquid dancing
 
 ### Tier 6: rare jackpots (3)
 
@@ -499,11 +564,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 
 - Dance | Dancing | Folk dance | Folk dancing | Social dance | Social dancing | Greek dancing | Spanish dancing | Indian dance | African dance | Chinese dance | Aboriginal dance | Aboriginal dancing | Indigenous dance | Islander dance — "Which dance? The deep wants a name."
 - Pirouette | Plié | Jeté | Grand jeté | Arabesque | Entrechat | Fouetté | Pas de chat | Splits | Cartwheel | Jazz hands | Box step | Twirl | Pointe | En pointe | Pointe work — "A single step or move, not a whole dance."
-- Rave | Powwow | Disco party | Dance party | Masked ball | Masquerade | Proms — "A party where dances happen. Name one of them."
+- Rave | Powwow | Disco party | Dance party | Masked ball | Masquerade | Proms | Debutante ball | Deb ball | School formal | Dance-off — "A party where dances happen. Name one of them."
 - Riverdance | Lord of the Dance — "A stage show, not a dance, though the Irish dancing in it counts."
 - Swan Lake | The Nutcracker | Giselle | The Rite of Spring | Sleeping Beauty | Coppélia | La Bayadère — "A ballet, one work rather than a kind of dance."
 - Strictly Come Dancing | Strictly | Dancing with the Stars | Dancing on Ice | So You Think You Can Dance — "A television show. Name a dance from it."
-- Dirty Dancing | Footloose | Billy Elliot | Flashdance | Saturday Night Fever | Step Up — "A film. Name a dance from it."
+- Dirty Dancing | Footloose | Billy Elliot | Flashdance | Saturday Night Fever | Step Up | Black Swan | Happy Feet | La La Land | West Side Story | Strictly Ballroom — "A film. Name a dance from it."
 - St Vitus' dance | Saint Vitus' dance — "An old name for an illness, Sydenham's chorea. Not a dance."
 - Dancing plague | Dancing mania | Choreomania — "A strange outbreak of 1518, when crowds in Strasbourg danced for days on end. A malady, not a dance."
 - Danse macabre | Dance of Death | Totentanz — "The Dance of Death: an allegory painted on church walls, not a dance anyone does."

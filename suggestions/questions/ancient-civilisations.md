@@ -6,7 +6,7 @@ Rules: Any civilisation, culture or people of the ancient world before about AD 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (552 answers)
+## Accepted now (600 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,8 +14,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Ancient Egypt — Egyptians | Ancient Egyptians | Egypt | Egyptian | Kemet | Egyptian civilisation | Ancient Egyptian civilisation | Ancient Egyptian | Ancient Kemet | Egypt civilisation | Kemet civilisation | Egyptian Empire | Egypt Empire | Kingdom of Egypt | Old Kingdom | New Kingdom | Pharaonic Egypt | Predynastic Egypt
 - Ancient Rome — Romans | Ancient Romans | Rome | Roman | Roman Empire | Roman Republic | Roman civilisation | Ancient Roman | Rome civilisation | Roma Empire | Western Roman Empire | Roman Kingdom | SPQR
-- Ancient Greece — Greeks | Ancient Greeks | Greece | Greek | Hellenes | Hellenistic Greeks | Greek civilisation | Greek Empire | Hellenistic | Hellenistic civilisation | Classical Greece | Ancient Greek | Ancient Hellenes | Ancient Hellenistic Greeks | Ancient Hellenistic | Ancient Classical Greece | Greece civilisation | Hellenes civilisation | Hellas | Greek city-states
-- Maya — Mayans | Mayan | Maya civilisation | Ancient Maya | Ancient Mayans | Ancient Mayas | Ancient Mayan | Mayan civilisation | Mayan Empire | Maya Empire
+- Ancient Greece — Greeks | Ancient Greeks | Greece | Greek | Hellenes | Hellenistic Greeks | Greek civilisation | Greek Empire | Hellenistic | Hellenistic civilisation | Classical Greece | Ancient Greek | Ancient Hellenes | Ancient Hellenistic Greeks | Ancient Hellenistic | Ancient Classical Greece | Greece civilisation | Hellenes civilisation | Hellas | Greek city-states | Grecians | Ancient Grecians
+- Maya — Mayans | Mayan | Maya civilisation | Ancient Maya | Ancient Mayans | Ancient Mayas | Ancient Mayan | Mayan civilisation | Mayan Empire | Maya Empire | Classic Maya | Classic Mayans
 - Aztecs — Aztec | Mexica | Aztec Empire | Ancient Aztecs | Aztec civilisation | Ancient Aztec | Ancient Mexica | Mexica civilisation
 - Incas — Inca | Inka | Incan | Inca Empire | Tawantinsuyu | Ancient Incas | Inca civilisation | Incan civilisation | Quechua | Ancient Inca | Ancient Inka | Ancient Incan | Ancient Tawantinsuyu | Ancient Quechua | Inka civilisation | Tawantinsuyu civilisation | Quechua civilisation
 - Sumer — Sumerians | Sumerian | Ancient Sumer | Ancient Sumerians | Sumerian civilisation | Ancient Sumerian | Sumer civilisation | Sumeria
@@ -25,8 +25,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Babylonians — Babylon | Babylonia | Babylonian | Ancient Babylon | Ancient Babylonians | Babylonian civilisation | Babylonian Empire | Chaldeans | Chaldea | Neo-Babylonians | Neo-Babylonian Empire | Ancient Babylonia | Ancient Babylonian | Ancient Chaldeans | Ancient Chaldea | Ancient Neo-Babylonians | Babylon civilisation | Babylonia civilisation | Chaldeans civilisation | Chaldea civilisation | Neo-Babylonians civilisation | Old Babylonian | Old Babylonian Empire | Neo-Babylonian
 - Assyrians — Assyria | Assyrian | Assyrian Empire | Ancient Assyria | Ancient Assyrians | Assyrian civilisation | Neo-Assyrians | Ancient Assyrian | Ancient Neo-Assyrians | Assyria civilisation | Neo-Assyrians civilisation
 - Persians — Persia | Persian Empire | Achaemenids | Achaemenid Empire | Ancient Persia | Persian civilisation | Ancient Persians | Ancient Achaemenids | Persians civilisation | Persia civilisation | Achaemenids civilisation | Ancient Iran | Ancient Iranians
-- Ancient China — Chinese | China | Ancient Chinese | Zhou | Zhou dynasty | Qin | Qin dynasty | Han | Han dynasty | Han Chinese | Chinese civilisation | Xia | Imperial China | Tang dynasty | Tang | Song dynasty | Song | Yuan dynasty | Yuan | Ancient Zhou | Ancient Qin | Ancient Han | Ancient Han Chinese | Ancient Xia | Ancient Imperial China | Ancient Tang | Ancient Song | Ancient Yuan | China civilisation | Zhou civilisation | Qin civilisation | Han civilisation | Xia civilisation | Tang civilisation | Song civilisation | Yuan civilisation | Chinese Empire | Yellow River civilisation | Yellow River | Three Kingdoms | Warring States | Spring and Autumn | Sui | Sui dynasty | Jin dynasty
-- Indus Valley Civilisation — Indus Valley | Indus Valley Civilization | Indus civilisation | Harappans | Harappan civilisation | Harappan | Meluhha | Indus | Ancient Indus Valley | Ancient Harappans | Ancient Harappan | Ancient Meluhha | Ancient Indus | Meluhha civilisation | Harappa | Indus River Valley | Indus River
+- Ancient China — Chinese | China | Ancient Chinese | Zhou | Zhou dynasty | Qin | Qin dynasty | Han | Han dynasty | Han Chinese | Chinese civilisation | Xia | Imperial China | Tang dynasty | Tang | Song dynasty | Song | Yuan dynasty | Yuan | Ancient Zhou | Ancient Qin | Ancient Han | Ancient Han Chinese | Ancient Xia | Ancient Imperial China | Ancient Tang | Ancient Song | Ancient Yuan | China civilisation | Zhou civilisation | Qin civilisation | Han civilisation | Xia civilisation | Tang civilisation | Song civilisation | Yuan civilisation | Chinese Empire | Yellow River civilisation | Yellow River | Three Kingdoms | Warring States | Spring and Autumn | Sui | Sui dynasty | Jin dynasty | Xia dynasty | Western Zhou | Eastern Zhou | Han China
+- Indus Valley Civilisation — Indus Valley | Indus Valley Civilization | Indus civilisation | Harappans | Harappan civilisation | Harappan | Meluhha | Indus | Ancient Indus Valley | Ancient Harappans | Ancient Harappan | Ancient Meluhha | Ancient Indus | Meluhha civilisation | Harappa | Indus River Valley | Indus River | Harrapa | Harapa | Harrappa
 - Ancient India — India | Vedic civilisation | Vedic India | Vedic period | Indian civilisation | Vedic people | Indo-Aryans | Ancient Vedic India | Ancient Indo-Aryans | India civilisation | Indo-Aryans civilisation | Ancient Indians | Vedic | Vedic culture | Aryans | Vedic Aryans
 - Mesopotamia — Mesopotamians | Mesopotamian | Ancient Mesopotamia | Mesopotamian civilisation | Ancient Mesopotamians | Ancient Mesopotamian | Mesopotamia civilisation | Ancient Iraq | Iraq
 - Phoenicians — Phoenicia | Phoenician | Ancient Phoenicians | Phoenician civilisation | Ancient Phoenicia | Ancient Phoenician | Phoenicia civilisation | Ancient Lebanon | Lebanon
@@ -63,7 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Byzantines — Byzantine Empire | Byzantium | Eastern Roman Empire | Ancient Byzantines | Ancient Byzantium | Byzantines civilisation | Byzantium civilisation
 - Maurya Empire — Mauryas | Mauryan Empire | Maurya | Ancient Mauryas | Ancient Maurya | Maurya civilisation
 - Gupta Empire — Guptas | Gupta | Ancient Guptas | Ancient Gupta | Gupta civilisation
-- Shang — Shang dynasty | Shang civilisation | Ancient Shang
+- Shang — Shang dynasty | Shang civilisation | Ancient Shang | Shang China
 - Ancient Japan — Japan | Japanese | Yamato | Heian Japan | Heian period | Ancient Japanese | Ancient Yamato | Ancient Heian Japan | Japan civilisation | Japanese civilisation | Yamato civilisation | Heian | Nara period | Asuka period | Kamakura | Kamakura period
 - Khmer — Khmer Empire | Angkor | Ancient Khmer | Khmer civilisation | Ancient Angkor | Angkor civilisation | Angkor Empire
 - Aksum — Axum | Aksumites | Kingdom of Aksum | Axumite Empire | Abyssinia | Ancient Ethiopia | Ancient Aksum | Ancient Axum | Ancient Aksumites | Ancient Abyssinia | Aksum civilisation | Axum civilisation | Aksumites civilisation | Abyssinia civilisation | Ethiopia | Ethiopians
@@ -74,14 +74,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mali Empire — Mali | Malian Empire | Ancient Mali | Mali civilisation
 - Songhai — Songhai Empire | Songhay | Ancient Songhai | Ancient Songhay | Songhai civilisation | Songhay civilisation | Gao
 - Great Zimbabwe — Kingdom of Zimbabwe | Shona | Zimbabwe | Ancient Zimbabwe | Ancient Great Zimbabwe | Ancient Shona | Great Zimbabwe civilisation | Shona civilisation | Zimbabwe civilisation
-- Benin Empire — Kingdom of Benin | Edo | Benin | Ancient Edo | Ancient Benin | Edo civilisation | Benin civilisation
-- Toltecs — Toltec | Ancient Toltecs | Ancient Toltec | Toltec civilisation
+- Benin Empire — Kingdom of Benin | Edo | Benin | Ancient Edo | Ancient Benin | Edo civilisation | Benin civilisation | Benin Kingdom
+- Toltecs — Toltec | Ancient Toltecs | Ancient Toltec | Toltec civilisation | Toltec Empire
 - Zapotecs — Zapotec | Ancient Zapotecs | Ancient Zapotec | Zapotec civilisation
 - Teotihuacan — Teotihuacanos | Ancient Teotihuacan | Ancient Teotihuacanos | Teotihuacan civilisation | Teotihuacanos civilisation
-- Moche — Mochica | Ancient Moche | Ancient Mochica | Moche civilisation | Mochica civilisation
+- Moche — Mochica | Ancient Moche | Ancient Mochica | Moche civilisation | Mochica civilisation | Moche culture
 - Nazca — Nasca | Nazca culture | Ancient Nazca | Ancient Nasca | Nazca civilisation | Nasca civilisation
 - Norte Chico — Caral-Supe | Caral | Caral civilisation | Ancient Norte Chico | Ancient Caral-Supe | Ancient Caral | Norte Chico civilisation | Caral-Supe civilisation
-- Ancestral Puebloans — Anasazi | Puebloans | Pueblo | Pueblo peoples | Ancient Ancestral Puebloans | Ancient Anasazi | Ancient Puebloans | Ancient Pueblo | Ancestral Puebloans civilisation | Anasazi civilisation | Puebloans civilisation | Pueblo civilisation
+- Ancestral Puebloans — Anasazi | Puebloans | Pueblo | Pueblo peoples | Ancient Ancestral Puebloans | Ancient Anasazi | Ancient Puebloans | Ancient Pueblo | Ancestral Puebloans civilisation | Anasazi civilisation | Puebloans civilisation | Pueblo civilisation | Anasazi people
 - Aboriginal Australians — Aborigines | Aboriginal Australian | Indigenous Australians | First Australians | Ancient Aboriginal Australians | Ancient Aborigines | Ancient Aboriginal Australian | Ancient Indigenous Australians | Ancient First Australians | Aborigines civilisation | First Nations | Ancient First Nations | First Nations people | First Nations peoples | First Nations Australians | First Peoples | Indigenous peoples | Indigenous | Indigenous Australia | Aboriginal | Aboriginals | Aboriginal people | Aboriginal peoples | Aboriginal Australia | Australian Aboriginals | Australian Aborigines | Aboriginal and Torres Strait Islander | Aboriginal and Torres Strait Islanders | Aboriginal and Torres Strait Islander peoples | Australia | Koori | Koorie | Kooris | Murri | Murris | Goori
 - Polynesians — Polynesian | Ancient Polynesians | Ancient Polynesian | Polynesian civilisation
 - Rapa Nui — Easter Islanders | Ancient Rapa Nui | Rapa Nui civilisation | Easter Island
@@ -133,7 +133,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Luwians — Luwian | Ancient Luwians | Ancient Luwian | Luwian civilisation
 - Urartu — Urartians | Kingdom of Van | Ancient Urartu | Ancient Urartians | Urartu civilisation | Urartians civilisation
 - Hurrians — Hurrian | Ancient Hurrians | Ancient Hurrian | Hurrian civilisation
-- Mitanni — Mittani | Ancient Mitanni | Ancient Mittani | Mitanni civilisation | Mittani civilisation
+- Mitanni — Mittani | Ancient Mitanni | Ancient Mittani | Mitanni civilisation | Mittani civilisation | Mitanni kingdom | Kingdom of Mitanni
 - Kassites — Kassite | Ancient Kassites | Ancient Kassite | Kassite civilisation
 - Amorites — Amorite | Ancient Amorites | Ancient Amorite | Amorite civilisation | Amurru
 - Arameans — Aramaeans | Aramean | Ancient Arameans | Ancient Aramaeans | Ancient Aramean | Aramaeans civilisation | Aramean civilisation
@@ -146,7 +146,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bactrians — Bactria | Greco-Bactrians | Bactrian | Ancient Bactrians | Ancient Bactria | Ancient Greco-Bactrians | Ancient Bactrian | Bactria civilisation | Greco-Bactrians civilisation | Bactrian civilisation
 - Sogdians — Sogdia | Sogdiana | Sogdian | Ancient Sogdians | Ancient Sogdia | Ancient Sogdiana | Ancient Sogdian | Sogdia civilisation | Sogdiana civilisation | Sogdian civilisation
 - Kushan Empire — Kushans | Kushan | Ancient Kushans | Ancient Kushan | Kushan civilisation
-- Xiongnu — Ancient Xiongnu | Xiongnu civilisation
+- Xiongnu — Ancient Xiongnu | Xiongnu civilisation | Xiongnu Empire
 - Magadha — Ancient Magadha | Magadha civilisation
 - Cholas — Chola Empire | Chola | Ancient Cholas | Ancient Chola | Chola civilisation
 - Jōmon — Jomon culture | Ancient Jōmon | Jōmon civilisation | Jomon Japan
@@ -161,17 +161,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Majapahit — Ancient Majapahit | Majapahit civilisation
 - Kerma — Kerma culture | Ancient Kerma | Kerma civilisation
 - Punt — Land of Punt | Ancient Punt | Punt civilisation
-- Mapungubwe — Ancient Mapungubwe | Mapungubwe civilisation | Bambandyanalo
+- Mapungubwe — Ancient Mapungubwe | Mapungubwe civilisation | Bambandyanalo | Kingdom of Mapungubwe | Mapungubwe kingdom
 - Swahili — Swahili coast | Swahili city-states | Ancient Swahili | Ancient Swahili coast | Ancient Swahili city-states | Swahili civilisation
 - Ife — Ile-Ife | Ancient Ife | Ancient Ile-Ife | Ife civilisation | Ile-Ife civilisation
 - Kanem — Kanem Empire | Kanem-Bornu | Bornu | Bornu Empire | Ancient Kanem | Ancient Kanem-Bornu | Ancient Bornu | Kanem civilisation | Kanem-Bornu civilisation | Bornu civilisation | Borno
-- Kongo — Kingdom of Kongo | Ancient Kongo | Kongo civilisation
+- Kongo — Kingdom of Kongo | Ancient Kongo | Kongo civilisation | Kongo kingdom | Kongo Empire
 - Mixtecs — Mixtec | Ancient Mixtecs | Ancient Mixtec | Mixtec civilisation
 - Totonacs — Totonac | Ancient Totonacs | Ancient Totonac | Totonac civilisation
 - Tarascans — Purépecha | Tarascan | Ancient Tarascans | Ancient Purépecha | Ancient Tarascan | Purépecha civilisation | Tarascan civilisation
 - Chavín — Chavin culture | Ancient Chavín | Chavín civilisation
 - Paracas — Paracas culture | Ancient Paracas | Paracas civilisation
-- Tiwanaku — Tiahuanaco | Ancient Tiwanaku | Ancient Tiahuanaco | Tiwanaku civilisation | Tiahuanaco civilisation
+- Tiwanaku — Tiahuanaco | Ancient Tiwanaku | Ancient Tiahuanaco | Tiwanaku civilisation | Tiahuanaco civilisation | Tiwanaku Empire | Tiwanaku culture
 - Wari — Huari | Ancient Wari | Ancient Huari | Wari civilisation | Huari civilisation
 - Chimú — Chimor | Ancient Chimú | Ancient Chimor | Chimú civilisation | Chimor civilisation
 - Chachapoya — Chachapoyas | Ancient Chachapoya | Ancient Chachapoyas | Chachapoya civilisation
@@ -179,9 +179,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tairona — Ancient Tairona | Tairona civilisation
 - Taíno — Ancient Taíno | Taíno civilisation
 - Arawaks — Arawak | Ancient Arawaks | Ancient Arawak | Arawak civilisation
-- Hohokam — Ancient Hohokam | Hohokam civilisation
+- Hohokam — Ancient Hohokam | Hohokam civilisation | Hohokam culture
 - Mogollon — Ancient Mogollon | Mogollon civilisation
-- Mississippians — Mississippian culture | Ancient Mississippians | Mississippians civilisation | Cahokia
+- Mississippians — Mississippian culture | Ancient Mississippians | Mississippians civilisation | Cahokia | Cahokians | Moundville | Etowah | Spiro Mounds
 - Hopewell — Hopewell culture | Ancient Hopewell | Hopewell civilisation
 - Clovis — Clovis culture | Ancient Clovis | Clovis civilisation
 - Lapita — Lapita culture | Ancient Lapita | Lapita civilisation
@@ -237,7 +237,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Noongar — Nyungar | Nyoongar | Nyoongah | Nyungah
 - Bantu peoples — Bantu | Bantus | Bantu expansion
 
-### Tier 5: expert (334)
+### Tier 5: expert (382)
 
 - Angles — Ancient Angles | Angles civilisation
 - Jutes — Ancient Jutes | Jutes civilisation
@@ -282,7 +282,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Qatabanians — Qataban | Ancient Qatabanians | Ancient Qataban | Qatabanians civilisation | Qataban civilisation
 - Minaeans — Ancient Minaeans | Minaeans civilisation
 - Magan — Ancient Magan | Magan civilisation
-- Halaf culture
+- Halaf culture — Halafian | Halafian culture
 - Jemdet Nasr — Ancient Jemdet Nasr | Jemdet Nasr civilisation
 - Samarra culture
 - Oxus Civilisation — BMAC | Bactria-Margiana | Ancient Bactria-Margiana | Bactria-Margiana civilisation | Oxus | Margiana
@@ -294,7 +294,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kalinga — Ancient Kalinga | Kalinga civilisation
 - Kofun — Kofun period | Ancient Kofun | Kofun civilisation
 - Baekje — Paekche | Ancient Baekje | Ancient Paekche | Baekje civilisation | Paekche civilisation
-- Funan — Ancient Funan | Funan civilisation
+- Funan — Ancient Funan | Funan civilisation | Funan kingdom | Kingdom of Funan
 - Pyu — Pyu city-states | Ancient Pyu | Ancient Pyu city-states | Pyu civilisation
 - Dvaravati — Ancient Dvaravati | Dvaravati civilisation
 - Pagan Kingdom — Pagan | Bagan
@@ -573,6 +573,54 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Leopard's Kopje
 - Toutswe
 - Khami — Butua | Kingdom of Butua | Torwa
+- Lagash — Ancient Lagash | Lagash civilisation
+- Eshnunna
+- Kültepe — Kanesh-Kültepe | Ancient Kanesh
+- Arzawa kingdom — Kingdom of Arzawa | Arzawan kingdom
+- Subartu
+- Alalakh — Tell Atchana
+- Hassuna culture — Hassuna
+- Larsa dynasty — Kingdom of Larsa | Ancient Larsa | City of Larsa
+- Erligang culture — Erligang
+- Okhotsk culture — Okhotsk people
+- Loulan — Kroraina | Loulan Kingdom | Kingdom of Loulan
+- Yelang — Kingdom of Yelang
+- Samhan — Byeonhan | Byeonjin | Three Han
+- Ikshvaku dynasty — Ikshvakus
+- Bunyoro — Bunyoro-Kitara | Kingdom of Bunyoro | Kitara Empire
+- Luba Empire — Kingdom of Luba | Luba kingdom
+- K'iche' Maya — Quiché Maya | K'iche' people
+- Kaqchikel — Cakchiquel | Kaqchikel Maya
+- Lenca people — Lenca peoples
+- Pipil people — Pipiles
+- Chorotega
+- Greater Nicoya — Nicoya | Nicoya culture
+- Diquís — Diquís culture
+- Gran Coclé — Coclé culture
+- Chiriquí — Gran Chiriquí | Chiriquí culture
+- Zenú culture — Sinú culture | Zenú people
+- Calima culture
+- La Tolita — Tumaco-La Tolita | La Tolita culture
+- Machalilla culture — Machalilla
+- Chorrera culture — Chorrera
+- Cajamarca culture — Cajamarca
+- Chancay — Chancay culture
+- Ychsma — Ichma
+- Killke culture
+- Atacameños — Atacameño | Atacama culture | Likan Antai | Lickanantay
+- Ciboney — Siboney
+- Lucayans — Lucayan | Lucayan Taíno
+- Tapajós — Santarém culture
+- Patayan — Patayan culture
+- Sinagua — Sinagua culture
+- Salado culture
+- Plaquemine culture — Plaquemine
+- Fort Ancient — Fort Ancient culture
+- Coles Creek culture — Coles Creek
+- Woodland culture — Woodland period | Woodland people | Eastern Woodland culture
+- Paleo-Eskimos — Paleo-Eskimo | Palaeo-Eskimos | Palaeo-Eskimo | Paleo-Inuit
+- Folsom culture — Folsom | Folsom people
+- Moriori
 
 ### Tier 6: rare jackpots (3)
 
@@ -593,13 +641,13 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Barbarians | Barbarian | Ancient Barbarians | Ancient Barbarian | Barbarian civilisation — "A Roman and Greek word for outsiders, not one people."
 - Native Americans | American Indians | Pre-Columbian | Mesoamericans | Plains Indians | Indians of the Americas | Ancient Native Americans | Ancient American Indians | Ancient Pre-Columbian | Ancient Mesoamericans | Ancient Plains Indians | Native Americans civilisation | Pre-Columbian civilisation | Mesoamericans civilisation | Ancient America | Ancient Americas | Ancient Americans — "Many peoples, not one civilisation. Name one of them."
 - Neanderthals | Neanderthal | Cavemen | Caveman | Cro-Magnon | Homo erectus | Denisovans | Ancient Neanderthals | Ancient Neanderthal | Ancient Cavemen | Ancient Caveman | Ancient Cro-Magnon | Ancient Homo erectus | Ancient Denisovans | Neanderthal civilisation | Cavemen civilisation | Caveman civilisation | Cro-Magnon civilisation | Denisovans civilisation — "Early humans, not a civilisation."
-- Stone Age | Bronze Age | Iron Age | Neolithic | Palaeolithic | Paleolithic | Antiquity | Classical antiquity | Ancient Neolithic | Ancient Palaeolithic | Ancient Paleolithic | Ancient Antiquity | Ancient Classical antiquity | Neolithic civilisation | Palaeolithic civilisation | Paleolithic civilisation | Antiquity civilisation — "An age, not a civilisation."
+- Stone Age | Bronze Age | Iron Age | Neolithic | Palaeolithic | Paleolithic | Antiquity | Classical antiquity | Ancient Neolithic | Ancient Palaeolithic | Ancient Paleolithic | Ancient Antiquity | Ancient Classical antiquity | Neolithic civilisation | Palaeolithic civilisation | Paleolithic civilisation | Antiquity civilisation | Ice Age | Middle Ages | Dark Ages | Medieval | Medieval times | Renaissance — "An age, not a civilisation."
 - Atlantis | Atlanteans | Lemuria | Lemurians | Mu | Hyperborea | Hyperboreans | Amazons | El Dorado | Agartha | Rama Empire | Ancient Atlantis | Ancient Atlanteans | Ancient Lemuria | Ancient Lemurians | Ancient Mu | Ancient Hyperborea | Ancient Hyperboreans | Ancient Amazons | Ancient El Dorado | Ancient Agartha | Atlantis civilisation | Atlanteans civilisation | Lemuria civilisation | Lemurians civilisation | Mu civilisation | Hyperborea civilisation | Hyperboreans civilisation | Amazons civilisation | Agartha civilisation | Shangri-La | Camelot | Avalon | Shambhala | Lyonesse | Tartaria | Tartarian Empire | Kumari Kandam — "A legend, not a real civilisation."
 - Anunnaki | Nephilim | Titans | Olympians | Aesir | Asgard | Asgardians | Ancient Anunnaki | Ancient Nephilim | Ancient Titans | Ancient Olympians | Ancient Aesir | Ancient Asgard | Ancient Asgardians | Anunnaki civilisation | Nephilim civilisation | Titans civilisation | Olympians civilisation | Aesir civilisation | Asgard civilisation | Asgardians civilisation — "Gods or giants of myth, not a people."
 - Wakanda | Wakandans | Klingons | Kryptonians | Numenor | Numenoreans | Gondor | Elves | Na'vi | Valyria | Valyrians | Dothraki | Hobbits | Middle-earth | Ancient Wakanda | Ancient Wakandans | Ancient Klingons | Ancient Kryptonians | Ancient Numenor | Ancient Numenoreans | Ancient Gondor | Ancient Elves | Ancient Na'vi | Ancient Valyria | Ancient Valyrians | Ancient Dothraki | Ancient Hobbits | Ancient Middle-earth | Wakanda civilisation | Wakandans civilisation | Klingons civilisation | Kryptonians civilisation | Numenor civilisation | Numenoreans civilisation | Gondor civilisation | Elves civilisation | Na'vi civilisation | Valyria civilisation | Valyrians civilisation | Dothraki civilisation | Hobbits civilisation | Middle-earth civilisation — "A civilisation of fiction."
 - Elder Things | Old Ones | Great Race | Great Race of Yith | Yithians | Deep Ones | Mi-Go — "From H. P. Lovecraft's stories, not from history."
 - Ancient aliens | Aliens | Ancient astronauts | Aliens civilisation — "Not on the evidence so far."
-- Machu Picchu | Petra | Pompeii | Chichen Itza | Tikal | Palenque | Persepolis | Knossos | Mohenjo-daro | Angkor Wat | Tenochtitlan | Ur | Nineveh | Hattusa | Cusco | Cuzco | Chan Chan | Timbuktu | Jericho | Palmyra | Ancient Machu Picchu | Ancient Petra | Ancient Pompeii | Ancient Chichen Itza | Ancient Tikal | Ancient Palenque | Ancient Persepolis | Ancient Knossos | Ancient Mohenjo-daro | Ancient Angkor Wat | Ancient Tenochtitlan | Ancient Ur | Ancient Nineveh | Ancient Hattusa | Ancient Cusco | Ancient Cuzco | Ancient Chan Chan | Ancient Timbuktu | Ancient Jericho | Ancient Palmyra | Machu Picchu civilisation | Petra civilisation | Pompeii civilisation | Tikal civilisation | Palenque civilisation | Persepolis civilisation | Knossos civilisation | Mohenjo-daro civilisation | Tenochtitlan civilisation | Ur civilisation | Nineveh civilisation | Hattusa civilisation | Cusco civilisation | Cuzco civilisation | Timbuktu civilisation | Jericho civilisation | Palmyra civilisation | Memphis | Alexandria | Luxor | Jerusalem | Delphi | Olympia | Ephesus | Constantinople — "A city rather than a civilisation. Name the people who built it."
+- Machu Picchu | Petra | Pompeii | Chichen Itza | Tikal | Palenque | Persepolis | Knossos | Mohenjo-daro | Angkor Wat | Tenochtitlan | Ur | Nineveh | Hattusa | Cusco | Cuzco | Chan Chan | Timbuktu | Jericho | Palmyra | Ancient Machu Picchu | Ancient Petra | Ancient Pompeii | Ancient Chichen Itza | Ancient Tikal | Ancient Palenque | Ancient Persepolis | Ancient Knossos | Ancient Mohenjo-daro | Ancient Angkor Wat | Ancient Tenochtitlan | Ancient Ur | Ancient Nineveh | Ancient Hattusa | Ancient Cusco | Ancient Cuzco | Ancient Chan Chan | Ancient Timbuktu | Ancient Jericho | Ancient Palmyra | Machu Picchu civilisation | Petra civilisation | Pompeii civilisation | Tikal civilisation | Palenque civilisation | Persepolis civilisation | Knossos civilisation | Mohenjo-daro civilisation | Tenochtitlan civilisation | Ur civilisation | Nineveh civilisation | Hattusa civilisation | Cusco civilisation | Cuzco civilisation | Timbuktu civilisation | Jericho civilisation | Palmyra civilisation | Memphis | Alexandria | Luxor | Jerusalem | Delphi | Olympia | Ephesus | Constantinople | Eridu | Nippur | Byblos | Tyre — "A city rather than a civilisation. Name the people who built it."
 - Stonehenge | Göbekli Tepe | Newgrange | Carnac | Avebury | Ancient Stonehenge | Ancient Göbekli Tepe | Ancient Newgrange | Ancient Carnac | Ancient Avebury | Stonehenge civilisation | Newgrange civilisation | Carnac civilisation | Avebury civilisation — "A monument whose builders left no name of their own."
 - Civilisation | Civilization | Ancient civilisation | Ancient civilization | Lost civilisation | Ancient people | Ancient culture | Ancient empire — "That's every answer at once. Name one civilisation."
 - Peruvians | Ancient Peruvians | Ancient Peru | Peruvians civilisation — "Many peoples lived in ancient Peru. Name one of them."

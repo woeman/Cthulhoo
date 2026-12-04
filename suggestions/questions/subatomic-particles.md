@@ -6,7 +6,7 @@ Rules: Any particle smaller than an atom, elementary or composite, matter or ant
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (177 answers)
+## Accepted now (178 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (20)
 
 - Positron — Antielectron | Positive electron
-- Muon — Mu meson | Mu lepton | Mu particle | Mu | Mesotron
+- Muon — Mu meson | Mu lepton | Mu particle | Mu | Mesotron | Negative muon
 - Gluon
 - Boson
 - Fermion
@@ -37,7 +37,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Antineutrino
 - Alpha particle — Alpha | Alpha ray | Helium nucleus | Helium-4 nucleus | Alpha radiation | Alpha rays
 - Beta particle — Beta | Beta ray | Beta radiation | Beta minus | Beta plus | Beta-minus particle | Beta-plus particle
-- Atomic nucleus — Nucleus | Nucleus of an atom | Nucleus of the atom
+- Atomic nucleus — Nucleus | Nucleus of an atom | Nucleus of the atom | Atomic nuclei
 - Up quark — Up | U quark
 - Down quark — Down | D quark
 - Top quark — Top | Truth quark | Truth | T quark
@@ -56,10 +56,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Antiparticle
 - Antimuon — Positive muon
 - Gauge boson — Force carrier | Force particle | Exchange particle | Messenger particle
-- Kaon — K meson | Kaon plus | Kaon minus | Neutral kaon | K-long | K-short | K zero | K plus | K minus | Strange meson
+- Kaon — K meson | Kaon plus | Kaon minus | Neutral kaon | K-long | K-short | K zero | K plus | K minus | Strange meson | Kaon zero
 - J/psi meson — J/psi | Psi meson | J particle | Psi particle | Psi
 - Electron neutrino
-- Tachyon
+- Tachyon — Tachyons
 - Axion
 - Tetraquark
 - Pentaquark
@@ -104,7 +104,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dark photon — Hidden photon | Heavy photon | Paraphoton
 - Weak boson — Intermediate vector boson | W and Z bosons | Weak gauge boson
 
-### Tier 5: expert (92)
+### Tier 5: expert (93)
 
 - Muon antineutrino
 - Tau antineutrino
@@ -140,7 +140,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Omega-b baryon — Omega b
 - Xi-cc baryon — Doubly charmed baryon | Xi cc
 - Roper resonance
-- Hexaquark — Dibaryon | H dibaryon | Sexaquark
+- Hexaquark — Dibaryon | H dibaryon | Sexaquark | d-star hexaquark
 - Hybrid meson
 - Exotic hadron — Exotic meson | Exotic baryon
 - Odderon
@@ -198,6 +198,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Diquark
 - Pomeron
 - Reggeon
+- Oh-My-God particle — OMG particle
 
 ### Tier 6: rare jackpots (3)
 
@@ -213,7 +214,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Atom | Rydberg atom — "Too big: atoms are built from subatomic particles."
 - Molecule | Compound | Water | H2O | Water molecule | Molecule of water | DNA — "Too big: a molecule is built from atoms."
 - Ion | Cation | Anion — "An atom with an electric charge, too big to be subatomic."
-- Element | Hydrogen | Helium | Carbon | Oxygen | Uranium | Plutonium | Deuterium | Tritium | Isotope — "A kind of atom, too big to be subatomic."
+- Element | Hydrogen | Helium | Carbon | Oxygen | Uranium | Plutonium | Deuterium | Tritium | Isotope | Radium | Nitrogen | Lithium — "A kind of atom, too big to be subatomic."
 - Positronium | Muonium | Protonium | Pionium | Exotic atom — "An exotic atom: two particles orbiting each other like a tiny atom."
 - Phonon | Magnon | Exciton | Polaron | Plasmon | Polariton | Hole | Electron hole | Soliton | Skyrmion | Fluxon | Spinon | Dropleton | Quasiparticle | Orbiton | Plasmaron | Biexciton | Fracton — "A quasiparticle: a ripple in a solid that behaves like a particle, not a particle in its own right."
 - Cooper pair — "Two electrons paired across hundreds of atoms in a superconductor: far bigger than an atom."

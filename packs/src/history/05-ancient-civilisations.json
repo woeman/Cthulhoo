@@ -80,7 +80,9 @@
     "Greece civilisation",
     "Hellenes civilisation",
     "Hellas",
-    "Greek city-states"
+    "Greek city-states",
+    "Grecians",
+    "Ancient Grecians"
    ],
    "tier": 1,
    "lore": "The Greeks called themselves Hellenes. The name Greek comes from the Romans, who called them Graeci."
@@ -97,7 +99,9 @@
     "Ancient Mayan",
     "Mayan civilisation",
     "Mayan Empire",
-    "Maya Empire"
+    "Maya Empire",
+    "Classic Maya",
+    "Classic Mayans"
    ],
    "tier": 1,
    "lore": "The Maya never vanished. Millions of their descendants still speak Mayan languages today."
@@ -269,7 +273,11 @@
     "Spring and Autumn",
     "Sui",
     "Sui dynasty",
-    "Jin dynasty"
+    "Jin dynasty",
+    "Xia dynasty",
+    "Western Zhou",
+    "Eastern Zhou",
+    "Han China"
    ],
    "tier": 2
   },
@@ -292,7 +300,10 @@
     "Meluhha civilisation",
     "Harappa",
     "Indus River Valley",
-    "Indus River"
+    "Indus River",
+    "Harrapa",
+    "Harapa",
+    "Harrappa"
    ],
    "tier": 2,
    "lore": "Its cities had covered drains, but its script has never been deciphered."
@@ -825,7 +836,8 @@
    "aliases": [
     "Shang dynasty",
     "Shang civilisation",
-    "Ancient Shang"
+    "Ancient Shang",
+    "Shang China"
    ],
    "tier": 3
   },
@@ -994,7 +1006,8 @@
     "Ancient Edo",
     "Ancient Benin",
     "Edo civilisation",
-    "Benin civilisation"
+    "Benin civilisation",
+    "Benin Kingdom"
    ],
    "tier": 3
   },
@@ -1004,7 +1017,8 @@
     "Toltec",
     "Ancient Toltecs",
     "Ancient Toltec",
-    "Toltec civilisation"
+    "Toltec civilisation",
+    "Toltec Empire"
    ],
    "tier": 3
   },
@@ -1036,7 +1050,8 @@
     "Ancient Moche",
     "Ancient Mochica",
     "Moche civilisation",
-    "Mochica civilisation"
+    "Mochica civilisation",
+    "Moche culture"
    ],
    "tier": 3
   },
@@ -1080,7 +1095,8 @@
     "Ancestral Puebloans civilisation",
     "Anasazi civilisation",
     "Puebloans civilisation",
-    "Pueblo civilisation"
+    "Pueblo civilisation",
+    "Anasazi people"
    ],
    "tier": 3
   },
@@ -1695,7 +1711,9 @@
     "Ancient Mitanni",
     "Ancient Mittani",
     "Mitanni civilisation",
-    "Mittani civilisation"
+    "Mittani civilisation",
+    "Mitanni kingdom",
+    "Kingdom of Mitanni"
    ],
    "tier": 4
   },
@@ -1835,7 +1853,8 @@
    "answer": "Xiongnu",
    "aliases": [
     "Ancient Xiongnu",
-    "Xiongnu civilisation"
+    "Xiongnu civilisation",
+    "Xiongnu Empire"
    ],
    "tier": 4
   },
@@ -1980,7 +1999,9 @@
    "aliases": [
     "Ancient Mapungubwe",
     "Mapungubwe civilisation",
-    "Bambandyanalo"
+    "Bambandyanalo",
+    "Kingdom of Mapungubwe",
+    "Mapungubwe kingdom"
    ],
    "tier": 4
   },
@@ -2029,7 +2050,9 @@
    "aliases": [
     "Kingdom of Kongo",
     "Ancient Kongo",
-    "Kongo civilisation"
+    "Kongo civilisation",
+    "Kongo kingdom",
+    "Kongo Empire"
    ],
    "tier": 4
   },
@@ -2091,7 +2114,9 @@
     "Ancient Tiwanaku",
     "Ancient Tiahuanaco",
     "Tiwanaku civilisation",
-    "Tiahuanaco civilisation"
+    "Tiahuanaco civilisation",
+    "Tiwanaku Empire",
+    "Tiwanaku culture"
    ],
    "tier": 4
   },
@@ -2168,7 +2193,8 @@
    "answer": "Hohokam",
    "aliases": [
     "Ancient Hohokam",
-    "Hohokam civilisation"
+    "Hohokam civilisation",
+    "Hohokam culture"
    ],
    "tier": 4
   },
@@ -2186,7 +2212,11 @@
     "Mississippian culture",
     "Ancient Mississippians",
     "Mississippians civilisation",
-    "Cahokia"
+    "Cahokia",
+    "Cahokians",
+    "Moundville",
+    "Etowah",
+    "Spiro Mounds"
    ],
    "tier": 4
   },
@@ -3235,6 +3265,10 @@
   },
   {
    "answer": "Halaf culture",
+   "aliases": [
+    "Halafian",
+    "Halafian culture"
+   ],
    "tier": 5
   },
   {
@@ -3336,7 +3370,9 @@
    "answer": "Funan",
    "aliases": [
     "Ancient Funan",
-    "Funan civilisation"
+    "Funan civilisation",
+    "Funan kingdom",
+    "Kingdom of Funan"
    ],
    "tier": 5
   },
@@ -5634,6 +5670,361 @@
    "tier": 5
   },
   {
+   "answer": "Lagash",
+   "aliases": [
+    "Ancient Lagash",
+    "Lagash civilisation"
+   ],
+   "tier": 5,
+   "lore": "A Sumerian city-state whose king Gudea filled its temples with statues of himself."
+  },
+  {
+   "answer": "Eshnunna",
+   "tier": 5,
+   "lore": "A city-state on the Diyala river whose law code is older than Hammurabi's."
+  },
+  {
+   "answer": "Kültepe",
+   "aliases": [
+    "Kanesh-Kültepe",
+    "Ancient Kanesh"
+   ],
+   "tier": 5,
+   "lore": "Ancient Kanesh, where Assyrian merchants left over twenty thousand clay letters at this Anatolian trading town."
+  },
+  {
+   "answer": "Arzawa kingdom",
+   "aliases": [
+    "Kingdom of Arzawa",
+    "Arzawan kingdom"
+   ],
+   "tier": 5,
+   "lore": "A western Anatolian kingdom that wrote to Egypt and fought the Hittites."
+  },
+  {
+   "answer": "Subartu",
+   "tier": 5
+  },
+  {
+   "answer": "Alalakh",
+   "aliases": [
+    "Tell Atchana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Hassuna culture",
+   "aliases": [
+    "Hassuna"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Larsa dynasty",
+   "aliases": [
+    "Kingdom of Larsa",
+    "Ancient Larsa",
+    "City of Larsa"
+   ],
+   "tier": 5,
+   "lore": "A Sumerian city of the sun god that fell to Hammurabi."
+  },
+  {
+   "answer": "Erligang culture",
+   "aliases": [
+    "Erligang"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Okhotsk culture",
+   "aliases": [
+    "Okhotsk people"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Loulan",
+   "aliases": [
+    "Kroraina",
+    "Loulan Kingdom",
+    "Kingdom of Loulan"
+   ],
+   "tier": 5,
+   "lore": "An oasis kingdom on the Silk Road by Lop Nur, swallowed by the desert."
+  },
+  {
+   "answer": "Yelang",
+   "aliases": [
+    "Kingdom of Yelang"
+   ],
+   "tier": 5,
+   "lore": "Its king asked a Han envoy which was bigger, Han or Yelang. China still uses the story for arrogance."
+  },
+  {
+   "answer": "Samhan",
+   "aliases": [
+    "Byeonhan",
+    "Byeonjin",
+    "Three Han"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ikshvaku dynasty",
+   "aliases": [
+    "Ikshvakus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bunyoro",
+   "aliases": [
+    "Bunyoro-Kitara",
+    "Kingdom of Bunyoro",
+    "Kitara Empire"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Luba Empire",
+   "aliases": [
+    "Kingdom of Luba",
+    "Luba kingdom"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "K'iche' Maya",
+   "aliases": [
+    "Quiché Maya",
+    "K'iche' people"
+   ],
+   "tier": 5,
+   "lore": "Their Popol Vuh tells how the gods made people from maize."
+  },
+  {
+   "answer": "Kaqchikel",
+   "aliases": [
+    "Cakchiquel",
+    "Kaqchikel Maya"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lenca people",
+   "aliases": [
+    "Lenca peoples"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pipil people",
+   "aliases": [
+    "Pipiles"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chorotega",
+   "tier": 5
+  },
+  {
+   "answer": "Greater Nicoya",
+   "aliases": [
+    "Nicoya",
+    "Nicoya culture"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Diquís",
+   "aliases": [
+    "Diquís culture"
+   ],
+   "tier": 5,
+   "lore": "Its people carved hundreds of near-perfect stone spheres in Costa Rica."
+  },
+  {
+   "answer": "Gran Coclé",
+   "aliases": [
+    "Coclé culture"
+   ],
+   "tier": 5,
+   "lore": "Panama's gold-working chiefdoms, buried with hammered gold breastplates."
+  },
+  {
+   "answer": "Chiriquí",
+   "aliases": [
+    "Gran Chiriquí",
+    "Chiriquí culture"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Zenú culture",
+   "aliases": [
+    "Sinú culture",
+    "Zenú people"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Calima culture",
+   "tier": 5
+  },
+  {
+   "answer": "La Tolita",
+   "aliases": [
+    "Tumaco-La Tolita",
+    "La Tolita culture"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Machalilla culture",
+   "aliases": [
+    "Machalilla"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chorrera culture",
+   "aliases": [
+    "Chorrera"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cajamarca culture",
+   "aliases": [
+    "Cajamarca"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Chancay",
+   "aliases": [
+    "Chancay culture"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ychsma",
+   "aliases": [
+    "Ichma"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Killke culture",
+   "tier": 5
+  },
+  {
+   "answer": "Atacameños",
+   "aliases": [
+    "Atacameño",
+    "Atacama culture",
+    "Likan Antai",
+    "Lickanantay"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ciboney",
+   "aliases": [
+    "Siboney"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lucayans",
+   "aliases": [
+    "Lucayan",
+    "Lucayan Taíno"
+   ],
+   "tier": 5,
+   "lore": "The first people Columbus met, in the Bahamas."
+  },
+  {
+   "answer": "Tapajós",
+   "aliases": [
+    "Santarém culture"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Patayan",
+   "aliases": [
+    "Patayan culture"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sinagua",
+   "aliases": [
+    "Sinagua culture"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Salado culture",
+   "tier": 5
+  },
+  {
+   "answer": "Plaquemine culture",
+   "aliases": [
+    "Plaquemine"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Fort Ancient",
+   "aliases": [
+    "Fort Ancient culture"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Coles Creek culture",
+   "aliases": [
+    "Coles Creek"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Woodland culture",
+   "aliases": [
+    "Woodland period",
+    "Woodland people",
+    "Eastern Woodland culture"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paleo-Eskimos",
+   "aliases": [
+    "Paleo-Eskimo",
+    "Palaeo-Eskimos",
+    "Palaeo-Eskimo",
+    "Paleo-Inuit"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Folsom culture",
+   "aliases": [
+    "Folsom",
+    "Folsom people"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moriori",
+   "tier": 5,
+   "lore": "The people of the Chatham Islands, east of New Zealand."
+  },
+  {
    "answer": "Garamantes",
    "aliases": [
     "Ancient Garamantes",
@@ -5884,7 +6275,13 @@
     "Neolithic civilisation",
     "Palaeolithic civilisation",
     "Paleolithic civilisation",
-    "Antiquity civilisation"
+    "Antiquity civilisation",
+    "Ice Age",
+    "Middle Ages",
+    "Dark Ages",
+    "Medieval",
+    "Medieval times",
+    "Renaissance"
    ],
    "reason": "An age, not a civilisation."
   },
@@ -6091,7 +6488,11 @@
     "Delphi",
     "Olympia",
     "Ephesus",
-    "Constantinople"
+    "Constantinople",
+    "Eridu",
+    "Nippur",
+    "Byblos",
+    "Tyre"
    ],
    "reason": "A city rather than a civilisation. Name the people who built it."
   },

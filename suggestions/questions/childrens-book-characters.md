@@ -1,0 +1,361 @@
+# Name a character from a children's book.
+
+Question id: `childrens-book-characters` · category: culture · source: `data/daily-more.json`
+
+Rules: Any character who first appeared in a children's picture book, chapter book or classic children's novel.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (332 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- Harry Potter — Harry Poter | Hary Potter
+- Winnie-the-Pooh — Pooh Bear | Pooh | Winnie the Poo
+- Peter Rabbit — Peter Rabit
+- The Very Hungry Caterpillar — Hungry Caterpillar
+- The Gruffalo — Gruffallo
+- The Cat in the Hat
+- Paddington Bear — Paddington | Paddinton
+- Charlie Bucket — Charlie | Charlie and the Chocolate Factory
+- Matilda — Matilda Wormwood
+- Peter Pan — Peter Pann
+- Alice — Alice in Wonderland
+- The Grinch
+
+### Tier 2: common (232)
+
+- Hermione Granger — Hermione | Hermoine
+- Ron Weasley — Ron
+- Hagrid
+- Dumbledore — Albus Dumbledore
+- Voldemort
+- Draco Malfoy — Draco
+- Piglet
+- Eeyore — Eyore | Eeyor
+- Tigger
+- Christopher Robin
+- Kanga
+- Roo
+- Owl
+- Rabbit
+- Heffalump
+- Willy Wonka — Wonka
+- Oompa-Loompas
+- Augustus Gloop
+- Veruca Salt
+- Violet Beauregarde
+- Mike Teavee
+- The BFG
+- Miss Trunchbull — Trunchbull
+- Miss Honey
+- Fantastic Mr Fox — Mr Fox
+- James Henry Trotter — James and the Giant Peach
+- The Twits — Mr Twit | Mrs Twit
+- George Kranky — George's Marvellous Medicine
+- Tinker Bell
+- Captain Hook — Hook
+- Wendy — Wendy Darling
+- Smee — Mr Smee
+- Tiger Lily
+- The Lost Boys
+- Mad Hatter — Hatter
+- White Rabbit
+- Cheshire Cat
+- Queen of Hearts
+- March Hare
+- Caterpillar
+- Mr Toad — Toad | Toad of Toad Hall
+- Ratty — Rat | Water Rat
+- Mole — Mr Mole
+- Badger — Mr Badger
+- Dorothy — Dorothy Gale
+- Toto
+- Scarecrow
+- Tin Man — Tin Woodman
+- Cowardly Lion
+- Wicked Witch of the West
+- Aslan
+- Lucy Pevensie — Lucy
+- Edmund — Edmund Pevensie
+- Susan — Susan Pevensie
+- Peter Pevensie
+- White Witch — Jadis
+- Mr Tumnus — Tumnus
+- Bilbo Baggins — Bilbo
+- Gandalf
+- Smaug
+- Gollum
+- Thorin — Thorin Oakenshield
+- Charlotte
+- Wilbur
+- Fern
+- Templeton
+- Stuart Little
+- Margalo
+- Max
+- The Wild Things
+- Mog — Mog the cat
+- Meg — Meg and Mog
+- The Tiger Who Came to Tea — Tiger
+- Sophie
+- Spot — Spot the dog
+- Elmer — Elmer the elephant
+- Hairy Maclary — Hairy McLary | Hairy Maclary from Donaldson's Dairy
+- Scarface Claw
+- Slinky Malinki — Slinky Malinky
+- Bottomley Potts
+- Hercules Morse
+- Bitzer Maloney
+- Schnitzel von Krumm
+- Hush — Possum Magic
+- Grandma Poss
+- Wombat Stew
+- Blinky Bill — Blinky
+- Snugglepot — Snugglepot and Cuddlepie
+- Cuddlepie
+- Little Ragged Blossom
+- Banksia Men — Big Bad Banksia Man
+- Mrs Tiggy-Winkle
+- Jemima Puddle-Duck
+- Squirrel Nutkin
+- Benjamin Bunny
+- Mr McGregor
+- Tom Kitten
+- Jeremy Fisher — Mr Jeremy Fisher
+- Flopsy — Mopsy | Cottontail
+- Horrid Henry
+- Perfect Peter
+- Moody Margaret
+- Greg Heffley — Greg | Wimpy Kid | Diary of a Wimpy Kid
+- Rowley — Rowley Jefferson
+- Rodrick — Rodrick Heffley
+- Captain Underpants
+- George Beard
+- Harold Hutchins
+- Dog Man
+- Tracy Beaker
+- Hetty Feather
+- Pippi Longstocking — Pippi | Pipi Longstocking
+- Karlsson-on-the-Roof — Karlsson
+- Emil
+- Heidi
+- Clara
+- Peter the goatherd
+- Anne Shirley — Anne of Green Gables
+- Gilbert Blythe
+- Marilla
+- Matthew Cuthbert
+- Diana Barry
+- Jo March — Jo
+- Meg March
+- Beth March
+- Amy March
+- Laurie
+- Black Beauty
+- Pinocchio
+- Jiminy Cricket — Talking Cricket
+- Geppetto — Gepetto
+- Mowgli
+- Baloo
+- Bagheera
+- Shere Khan — Shere Kan
+- Kaa
+- Curious George — George
+- The Man with the Yellow Hat — Man in the Yellow Hat
+- Clifford — Clifford the Big Red Dog
+- Emily Elizabeth
+- Thing One
+- Thing Two
+- The Lorax
+- Horton — Horton the elephant
+- Sam-I-Am
+- Yertle the Turtle — Yertle
+- The Once-ler
+- Cindy Lou Who
+- The Witch — Room on the Broom
+- Zog
+- Stick Man
+- The Snail and the Whale
+- Tiddler
+- Superworm
+- The Smartest Giant in Town
+- Tabby McTat
+- Zeraffa Giraffa
+- The Gingerbread Man
+- The Little Red Hen
+- Thomas the Tank Engine — Thomas
+- Gordon
+- Percy
+- James the Red Engine
+- Henry the Green Engine
+- The Fat Controller
+- Sir Topham Hatt
+- Noddy
+- Big Ears
+- Mr Plod
+- Tessie Bear
+- The Famous Five
+- Julian
+- Dick
+- Anne
+- Georgina — George Kirrin
+- Timmy — Timmy the dog
+- The Secret Seven
+- Moonface
+- Silky
+- Saucepan Man
+- The Faraway Tree — Magic Faraway Tree
+- Dame Washalot
+- Lyra — Lyra Belacqua
+- Pantalaimon — Pan
+- Iorek Byrnison
+- Will Parry
+- Percy Jackson
+- Annabeth Chase — Annabeth
+- Grover Underwood
+- Count Olaf
+- Lemony Snicket
+- Violet Baudelaire
+- Klaus Baudelaire
+- Sunny Baudelaire
+- The Baudelaires
+- Tom Sawyer
+- Huckleberry Finn — Huck Finn | Huck
+- Becky Thatcher
+- Jim Hawkins
+- Long John Silver
+- Ben Gunn
+- Mary Poppins — Mary Popins
+- Bert
+- Jane Banks
+- Michael Banks
+- Dr Dolittle
+- Polynesia
+- Pushmi-pullyu — Pushmepullyou
+- Dab-Dab
+- Gub-Gub
+- Jip
+- Rupert Bear — Rupert
+- Bill Badger
+- Podgy Pig
+- Tintin
+- Snowy
+- Captain Haddock
+- Professor Calculus
+- Thomson and Thompson
+- Asterix
+- Obelix
+- Dogmatix
+- Getafix
+- Wally — Where's Wally | Waldo | Where's Waldo
+- Bunyip Bluegum — Bunyip
+- Bill Barnacle
+- Sam Sawnoff
+- Albert — Albert the Magic Pudding | The Magic Pudding
+- Diary of a Wombat
+- Edward the Emu
+- Edwina the Emu
+- Pig the Pug — Pig
+
+### Tier 3: known to fans (86)
+
+- Mr Gum
+- Flat Stanley — Stanley Lambchop
+- Ramona — Ramona Quimby
+- Beezus
+- Henry Huggins
+- Ribsy
+- Mary Lennox
+- Colin Craven
+- Dickon
+- Babar — Babar the elephant
+- Celeste
+- Madeline
+- Miss Clavel
+- Olivia — Olivia the pig
+- Fancy Nancy
+- Pete the Cat
+- Llama Llama
+- The Pigeon — Don't Let the Pigeon Drive the Bus
+- Gerald — Gerald the elephant | Elephant and Piggie
+- Piggie
+- Knuffle Bunny
+- Gerald the giraffe — Giraffes Can't Dance
+- The Rainbow Fish
+- Corduroy — Corduroy the bear
+- Frog and Toad — Frog
+- Amelia Bedelia
+- Arthur — Arthur the aardvark
+- D.W.
+- Buster Baxter
+- The Berenstain Bears — Berenstein Bears
+- Franklin — Franklin the turtle
+- Little Critter
+- Miffy
+- Kipper — Kipper the dog
+- Milly-Molly-Mandy
+- Paddington's Aunt Lucy — Aunt Lucy
+- Mr Brown
+- Mrs Brown
+- Mr Gruber
+- Mr Curry
+- The Borrowers
+- Arrietty
+- Pod
+- Homily
+- Mrs Frisby
+- Artemis Fowl
+- Jess Aarons
+- Leslie Burke
+- Jonas
+- The Giver
+- Auggie — Auggie Pullman
+- The Snowman
+- Mr Majeika
+- Worzel Gummidge
+- The Owl Who Was Afraid of the Dark — Plop
+- Mrs Armitage
+- Alfie — Alfie and Annie Rose
+- Burglar Bill
+- The Velveteen Rabbit
+- The Little Prince
+- Edward Tulane
+- Despereaux
+- Coraline
+- Other Mother
+- Nobody Owens — Bod
+- The Iron Man — Iron Giant
+- Hogarth
+- Fudge — Fudge Hatcher
+- Peter Hatcher
+- Sheila Tubman
+- Junie B. Jones
+- Nate the Great
+- Encyclopedia Brown
+- Geronimo Stilton
+- Nancy Drew
+- The Hardy Boys
+- Tom Gates
+- Danny Champion of the World — Danny
+- Mr Stink
+- Grandpa Joe
+- Grandma Josephine
+- Grug
+- Mr Chicken
+- Andy — Andy Griffiths
+- Terry — Terry Denton
+- Jill
+
+### Tier 6: rare jackpots (2)
+
+- Struwwelpeter — Shockheaded Peter | Slovenly Peter
+- Orlando — Orlando the Marmalade Cat
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Book | Story | Author | Roald Dahl | Dr Seuss | Enid Blyton | JK Rowling — "Name a character, not the writer."
