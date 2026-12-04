@@ -1,0 +1,44 @@
+id: places-ending-in-chester
+text: Name a place whose name ends in "-chester", "-cester" or "-caster".
+category: geography
+flavor: The Romans built forts all over Britain. Their old Latin word for a camp still hides in the map.
+rules: Any real city, town, village or district whose name ends in -chester, -cester or -caster, anywhere in the world.
+---
+1 Manchester | Manchster | Manchestor | Manchister
+1 Chester | Chestor
+1 Leicester | Lester | Leister | Leicster | Liecester
+1 Worcester | Wooster | Worchester | Worcestor
+1 Gloucester | Gloster | Glouster | Glocester
+1 Winchester | Winchster | Winchestor
+1 Colchester | Colchster
+1 Doncaster | Doncastor
+1 Lancaster | Lancastor | Lancastar
+2 Chichester | Chichster
+2 Dorchester | Dorchster
+2 Rochester | Rochster
+2 Cirencester | Ciren | Cirencster
+2 Bicester | Bister
+2 Tadcaster
+2 Towcester
+2 Alcester
+2 Ilchester
+2 Grantchester
+2 Portchester | Porchester
+2 Silchester
+2 Ribchester
+2 Westchester
+3 Brancaster
+3 Ancaster
+3 Kenchester
+3 Woodchester
+3 Frocester
+3 Muncaster
+3 Rocester
+3 Ebchester
+3 Binchester
+3 Port Chester
+3 Little Chester
+6 Godmanchester :: A Cambridgeshire town that is not about God or men at all: the name means the Roman fort of a Saxon called Godmund.
+3~ Exeter :: Once Exanceaster, the fort on the Exe. The "-cester" wore down over the centuries, so we will let it through.
+x Chesterfield | Chester-le-Street | Chesterton :: That starts with chester rather than ending with it.
+x Leicestershire | Gloucestershire | Worcestershire | Lancashire | Cheshire :: That's the county. Name the town itself.

@@ -1,0 +1,61 @@
+id: places-to-swim
+text: Name a place where people go swimming.
+category: geography
+flavor: A cool dip on a hot day. Just don't swim out too far, or too deep.
+rules: Any kind of place people swim, by its everyday name or a famous example.
+---
+1 Beach | Beaches | The beach | Bech | Beech
+1 Swimming pool | Pool | Pools | Public pool | Swiming pool | Pool at home | Backyard pool
+1 Ocean | The ocean | Sea | The sea | Surf
+1 River | Rivers | Creek | Creeks | Stream
+1 Lake | Lakes | Lagoon | Lagoons
+1 Dam | Dams | Farm dam | Reservoir
+1 Waterhole | Water hole | Swimming hole | Billabong | Rock pool | Rockpool | Rock pools
+1 Bath | Bathtub | Bath tub | Spa | Hot tub | Jacuzzi
+1 Water park | Waterpark | Wet 'n' Wild | Wet n Wild | Waterslide | Water slide
+1 Aquatic centre | Aquatic center | Leisure centre | Swim centre | Swimming centre | Gym pool
+2 Ocean pool | Sea pool | Rock pool baths | Ocean baths | Tidal pool | Bogey Hole
+2 Bondi | Bondi Beach | Bondi Icebergs | Icebergs
+2 Manly | Manly Beach | Coogee | Bronte | Cronulla | Maroubra
+2 Gold Coast | Surfers Paradise | Byron Bay | Noosa | Sunshine Coast
+2 St Kilda | Glenelg | Cottesloe | Scarborough
+2 Harbour | Sydney Harbour | Harbour pool | Netted pool
+2 Waterfall | Waterfalls | Plunge pool | Gorge
+2 Hot springs | Thermal springs | Thermal pools | Peninsula Hot Springs
+2 Hotel pool | Resort pool | Infinity pool | Rooftop pool
+2 Olympic pool | Lap pool | Diving pool
+2 School pool | Swimming lessons | Swim school | Learn-to-swim
+2 Inflatable pool | Paddling pool | Wading pool | Splash pad | Kiddie pool | Clam shell pool
+2 Bay | Bays | Cove | Inlet | Estuary | Harbour beach
+2 Reef | Great Barrier Reef | Coral reef
+2 Island | Islands | Tropical island | Bali | Fiji | Hawaii
+2 Cruise ship | Cruise ship pool
+2 Jetty | Pier | Wharf | Boat ramp | Pontoon
+2 Lido | Lidos
+2 Canal | Canals
+2 Quarry | Old quarry
+2 Dead Sea
+2 Salt lake | Pink lake
+2 Blue Lagoon | Blue Lagoon Iceland
+2 Mermaid pool | Mermaid Pools
+2 Rottnest | Rottnest Island | Whitsundays | Whitehaven Beach
+2 Cenote | Cenotes
+2 Gorge pool | Litchfield | Wangi Falls | Kakadu
+2 Florence Falls | Buley Rockhole
+2 Murray River | The Murray
+2 Ice hole | Ice swimming | Polar plunge
+2 English Channel | Channel swim
+2 Lake Taupo | Lake Taupō
+2 Jellyfish Lake | Palau
+3 Figure Eight Pools
+3 Wylie's Baths | Wylies Baths | Giles Baths | McIver's Ladies Baths
+3 Fairy Bower | Shelly Beach
+3 Bronte Baths | Mahon Pool | North Sydney Olympic Pool
+3 Fitzroy Pool | Brighton Baths
+3 Champagne Pools
+3 Sea caves | Grotto | Blue Grotto
+3 Thermae Bath Spa
+3 Natural pools | Natural pool
+6 Merewether Ocean Baths :: In Newcastle, NSW, said to be the largest ocean baths in the Southern Hemisphere, carved into the rock shelf in the 1930s.
+x Puddle | Bathroom sink | Sink | Bucket :: Too small for a swim. Try again.
+x Swimming | Swim | Water :: That's the activity or the stuff. Name a place.

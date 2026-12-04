@@ -1,0 +1,74 @@
+id: duty-free
+text: Name something people often buy at an airport duty-free shop.
+category: misc
+flavor: Last chance to shop before the long dive. Tax-free, pressure-sealed, and gift-wrapped in kelp.
+rules: Anything commonly sold in airport duty-free or departure shops, by product type or famous brand.
+---
+1 Perfume | Perfumes | Fragrance | Cologne | Aftershave | Eau de toilette | Parfum | Perfum
+1 Alcohol | Grog | Spirits | Liquor | Booze | Duty-free alcohol
+1 Chocolate | Chocolates | Toblerone | Lindt | Chocolate bar | Big Toblerone | Giant Toblerone | Ferrero Rocher | M&M's | Cadbury
+1 Makeup | Cosmetics | Lipstick | Mascara | Make-up | Foundation | Eyeshadow
+1 Sunglasses | Sunnies | Ray-Bans | Ray-Ban | Oakley | Shades
+1 Watches | Watch | Rolex | Omega | Swatch | Tag Heuer | Seiko
+1 Lollies | Sweets | Candy | Jelly beans | Gummy bears | Haribo | Mints | Gum | Chewing gum
+1 Skincare | Skin care | Moisturiser | Moisturizer | Face cream | Serum | Lip balm | Hand cream
+1 Electronics | Headphones | Earphones | AirPods | Camera | Cameras | Tablet | iPad | Phone charger | Power bank | Chargers
+2 Whisky | Whiskey | Scotch | Bourbon | Johnnie Walker | Jack Daniel's
+2 Wine | Champagne | Red wine | Sparkling wine | Prosecco
+2 Gin | Vodka | Rum | Tequila | Baileys | Liqueur | Cognac | Brandy
+2 Handbags | Handbag | Bags | Designer bags | Purse | Wallet | Wallets | Clutch
+2 Jewellery | Jewelry | Necklace | Earrings | Bracelet | Rings | Pandora | Swarovski
+2 Souvenirs | Souvenir | Fridge magnets | Magnets | Keyrings | Key rings | Snow globe | Postcards | Tea towels
+2 Stuffed toys | Soft toys | Teddy bear | Plush toys | Toy koala | Toy kangaroo | Koala | Kangaroo toy | Toys
+2 Neck pillow | Travel pillow | Eye mask | Earplugs | Travel kit | Sleep mask
+2 Travel adaptor | Adaptor | Power adaptor | Plug adaptor | Travel adapter | Adapter
+2 Magazines | Books | Newspapers | Novels | Paperbacks | Travel guides | Puzzle books
+2 Snacks | Chips | Nuts | Biscuits | Cookies | Shortbread | Macadamias | Pringles | Crisps
+2 Scarves | Scarf | Silk scarf | Pashmina | Ties | Tie
+2 Hats | Cap | Akubra | Sun hat
+2 Clothes | T-shirts | Hoodies | Jumpers | Socks | Swimwear | Ugg boots | Uggs | Thongs | Flip-flops
+2 Luggage | Suitcase | Carry-on | Backpack | Luggage tags | Luggage scales | Luggage locks | Packing cubes
+2 Drinks | Water | Bottled water | Soft drinks | Coffee | Juice
+2 Tea | Tea bags | Twinings | Fortnum & Mason
+2 Gift sets | Gift packs | Hampers | Gift boxes
+2 Toiletries | Travel-size toiletries | Toothpaste | Toothbrush | Shampoo | Deodorant | Razor | Hand sanitiser | Sunscreen
+2 Pens | Mont Blanc | Montblanc | Pen | Stationery | Notebook
+2 Cigarettes | Tobacco | Cigars | Cigarillos
+2 Macarons | Ladurée | Laduree | Pastries
+2 Vegemite | Tim Tams | Manuka honey | Honey | Maple syrup
+2 Lego | Board games | Puzzles | Jigsaw | Colouring books
+2 Chanel | Dior | Gucci | Louis Vuitton | Hermès | Hermes | Prada | Burberry | Designer goods | Luxury brands
+2 Lancôme | Lancome | Estée Lauder | Estee Lauder | Clinique | MAC | Clarins | Shiseido | SK-II
+2 Phone accessories | Phone case | Charging cable | Selfie stick | SIM card
+3 Cheese | Smoked salmon | Salami | Caviar | Foie gras
+3 Opals | Opal | Pearls | South Sea pearls | Diamonds | Jade
+3 Belts | Belt | Cufflinks
+3 Shoes | Sneakers | Trainers
+3 Umbrellas | Umbrella
+3 Laptops | Laptop | Computer
+3 Drones | Drone
+3 Gaming | Nintendo Switch | Video games
+3 Kindle | E-reader
+3 Hair dryer | Hair straightener | GHD | Dyson | Dyson Airwrap
+3 Electric toothbrush | Shaver | Electric razor
+3 Nail polish | Nail varnish
+3 Face masks | Sheet masks | Korean skincare
+3 Ginseng | Red ginseng
+3 Saffron | Spices
+3 Dates | Turkish delight | Baklava | Halva
+3 Biltong | Beef jerky | Jerky
+3 Mooncakes | Pineapple cakes
+3 Kit Kats | Japanese Kit Kats | Matcha Kit Kat | Royce chocolate | Tokyo Banana
+3 Duty-free bag | Shopping bag | Tote bag | Tote
+3 Currency exchange | Foreign currency | Money exchange | Cash
+3 Lottery ticket | Raffle ticket | Supercar raffle | Car raffle
+3 Flowers | Bouquet | Orchids
+3 Model planes | Model aeroplane | Model airplane | Toy plane
+3 Compression socks | Flight socks
+3 Sake | Soju | Baijiu | Ouzo | Limoncello | Grappa | Arak | Aquavit | Port | Sherry | Absinthe
+4 Ice wine | Icewine
+4 Kahlúa | Kahlua | Cointreau | Grand Marnier | Amaretto | Disaronno
+5 Gold bars | Gold | Gold coins | Gold bullion
+6 Mozartkugel | Mozartkugeln | Mozart balls | Mozart chocolates :: Salzburg's marzipan-and-pistachio chocolate balls, first made in 1890 by the confectioner Paul Fürst and named after Mozart.
+x Duty | Tax :: The whole point is that you don't pay those.
+x Plane ticket | Boarding pass :: Those come from the airline, not the shop.

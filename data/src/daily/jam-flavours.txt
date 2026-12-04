@@ -1,0 +1,118 @@
+id: jam-flavours
+text: Name a flavour of jam.
+category: food
+flavor: A jar of jam went down with the ship. The seal held. Nobody down here has worked out how to open it.
+rules: Any fruit or flavour sold or made as jam, jelly, conserve or marmalade, like strawberry, apricot or plum.
+---
+1 Strawberry | Strawbery | Strawberry jam | Strawberries
+1 Raspberry | Rasberry | Raspberry jam | Raspberries | Razzberry
+1 Apricot | Apricot jam | Apricots | Aprocot
+1 Plum | Plum jam | Plums
+1 Blackberry | Blackberry jam | Blackberries | Bramble
+1 Cherry | Cherry jam | Black cherry | Cherries
+1 Blueberry | Blueberry jam | Blueberries
+1 Orange marmalade | Marmalade | Orange | Seville orange | Seville orange marmalade | Marmelade
+1 Mixed berry | Mixed berries | Berry | Mixed fruit | Forest fruits | Fruits of the forest | Summer fruits
+1 Fig | Fig jam | Figs
+2 Peach | Peach jam | Peaches
+2 Grape | Grape jelly | Concord grape | Grapes
+2 Blackcurrant | Black currant | Blackcurrant jam | Cassis
+2 Redcurrant | Red currant | Redcurrant jelly
+2 Gooseberry | Gooseberries
+2 Rhubarb | Strawberry and rhubarb | Rhubarb and ginger
+2 Lemon | Lemon marmalade | Lemon curd | Lemon butter
+2 Lime | Lime marmalade | Lime curd
+2 Grapefruit | Grapefruit marmalade | Pink grapefruit
+2 Cumquat | Kumquat | Cumquat marmalade | Kumquat marmalade
+2 Mandarin | Tangerine | Clementine | Mandarin marmalade
+2 Three fruit marmalade | Three fruits | Three-fruit marmalade
+2 Ginger | Ginger marmalade | Ginger jam
+2 Quince | Quince paste | Quince jelly | Membrillo
+2 Passionfruit | Passion fruit | Passionfruit curd | Passionfruit butter
+2 Pineapple | Pineapple jam
+2 Pear | Pear jam | Pear and ginger
+2 Apple | Apple jelly | Apple butter | Apple jam
+2 Banana | Banana jam
+2 Kiwi fruit | Kiwifruit | Kiwi
+2 Watermelon | Watermelon rind jam | Melon
+2 Rosella | Rosella jam | Hibiscus | Wild hibiscus
+2 Boysenberry | Boysenberries
+2 Loganberry | Loganberries
+2 Mulberry | Mulberries
+2 Cranberry | Cranberry sauce | Cranberries | Cranberry jelly
+2 Elderberry | Elderberries | Elderflower
+2 Damson | Damson plum | Damsons
+2 Greengage | Greengages | Mirabelle | Mirabelle plum
+2 Nectarine | Nectarines
+2 Guava | Guava jelly | Guava paste
+2 Papaya | Pawpaw
+2 Coconut | Coconut jam | Kaya | Kaya jam
+2 Tomato | Tomato jam
+2 Chilli | Chili | Chilli jam | Chili jam | Pepper jelly | Hot pepper jelly | Red pepper jelly
+2 Onion | Onion jam | Caramelised onion | Onion marmalade | Red onion jam
+2 Bacon jam | Bacon
+2 Mint | Mint jelly
+2 Dulce de leche | Milk jam | Confiture de lait | Cajeta
+2 Salted caramel | Caramel
+2 Lingonberry | Lingonberries | Lingonberry jam
+2 Huckleberry | Huckleberries
+2 Marionberry
+2 Sour cherry | Morello cherry | Morello
+2 Rose | Rose petal | Rose petal jam
+2 Seedless raspberry | Seedless
+2 Feijoa | Feijoas
+2 Persimmon
+2 Lilly pilly | Lillypilly | Lilly-pilly | Riberry
+2 Davidson plum | Davidson's plum
+2 Kakadu plum | Kakadu plum jam
+2 Quandong
+2 Finger lime | Finger lime marmalade
+2 Desert lime
+2 Muntries | Muntrie
+3 Sloe | Sloes | Blackthorn
+3 Rowan | Rowanberry | Rowan jelly
+3 Crabapple | Crab apple | Crab apple jelly
+3 Medlar | Medlar jelly
+3 Japonica | Japonica jelly | Flowering quince
+3 Hawthorn | Haw jelly | Haws
+3 Rosehip | Rose hip | Rosehip jelly
+3 Bilberry | Bilberries | Whortleberry
+3 Jostaberry
+3 Tayberry
+3 Dewberry
+3 Salmonberry
+3 Saskatoon | Saskatoon berry | Serviceberry | Juneberry
+3 Chokecherry
+3 Sea buckthorn | Seabuckthorn
+3 Aronia | Chokeberry
+3 Physalis | Cape gooseberry | Golden berry | Goldenberry
+3 Tamarillo | Tree tomato
+3 Carambola | Star fruit | Starfruit
+3 Jackfruit
+3 Lychee | Litchi | Lychees
+3 Pumpkin | Pumpkin jam | Pumpkin butter
+3 Carrot | Carrot jam
+3 Beetroot | Beet jam
+3 Zucchini | Marrow | Marrow and ginger
+3 Green tomato
+3 Pomegranate | Pomegranate jelly
+3 Prickly pear | Cactus pear
+3 Date | Dates | Date jam
+3 Bergamot | Bergamot marmalade
+3 Yuzu | Yuzu marmalade
+3 Blood orange | Blood orange marmalade
+3 Pomelo
+3 Citron
+3 Calamansi | Calamondin
+3 Red bean | Adzuki | Azuki | Sweet bean paste | Red bean paste
+3 Chestnut | Chestnut jam | Crème de marrons | Chestnut spread
+3 Violet | Violet jam
+3 Dandelion | Dandelion jelly
+3 Pine cone | Pinecone jam
+3 Sweet potato | Ube | Ube jam | Ube halaya
+2 Mango | Mango jam
+2 Lavender | Lavender jelly
+6 Cloudberry | Cloudberries | Bakeapple | Hjortron :: A rare amber berry of Arctic bogs; Scandinavians make it into a treasured jam, and Finland puts it on its 2-euro coin.
+x Jam :: That is the jam itself; name a flavour.
+x Vegemite | Marmite | Peanut butter | Nutella | Honey :: That is a spread, but it is not a jam.
+

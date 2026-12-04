@@ -1,0 +1,75 @@
+id: words-for-shout
+text: Name a word that means "shout".
+category: language
+flavor: Up there you can raise your voice. Down here the water swallows every cry before it reaches the light.
+rules: Any verb for speaking very loudly, in any tense, like "yell", "holler" or "bellow".
+---
+1 Yell | Yelled | Yelling | Yells | Yel
+1 Scream | Screamed | Screaming | Screams | Screem
+1 Scream out
+1 Call out | Called out | Calling out | Call
+1 Cry out | Cried out | Cry | Cried
+1 Holler | Hollered | Hollering | Hollar | Holla
+1 Bellow | Bellowed | Bellowing | Bellows | Bello
+1 Roar | Roared | Roaring | Roars
+1 Bawl | Bawled | Bawling | Bawls
+1 Shriek | Shrieked | Shrieking | Shreik | Shrieks
+2 Screech | Screeched | Screeching | Screach
+2 Squeal | Squealed | Squealing
+2 Howl | Howled | Howling
+2 Exclaim | Exclaimed | Exclaiming | Exclame
+2 Bark | Barked | Barking
+2 Bluster | Blustered
+2 Thunder | Thundered | Thundering
+2 Boom | Boomed | Booming
+2 Cheer | Cheered | Cheering
+2 Whoop | Whooped | Whooping | Woop
+2 Squawk | Squawked | Squawking | Squark
+2 Shrill | Shrilled
+2 Wail | Wailed | Wailing | Whail
+2 Raise your voice | Raised your voice | Raise voice
+2 Blare | Blared | Blaring
+2 Hoot | Hooted | Hooting
+2 Snap | Snapped
+2 Rant | Ranted | Ranting
+2 Rave | Raved | Raving
+2 Rage | Raged | Raging
+2 Growl | Growled | Growling
+2 Hail | Hailed
+2 Clamour | Clamor | Clamoured | Clamored
+2 Shout out | Shouted out | Shout-out
+2 Belt out | Belted out
+2 Sing out | Sang out
+2 Yowl | Yowled
+2 Yelp | Yelped
+2 Yap | Yapped
+2 Bray | Brayed
+2 Trumpet | Trumpeted
+2 Blast | Blasted
+2 Proclaim | Proclaimed
+2 Announce | Announced
+3 Ululate | Ululated
+3 Caterwaul | Caterwauled | Caterwalled
+3 Yawp | Yawped
+3 Halloo | Hallooed | Hallo
+3 Whoop it up
+3 Give a shout
+3 Bawl out
+3 Chew out
+3 Tell off
+3 Let rip | Let rip at
+3 Blow your top
+3 Go off | Went off
+3 Lose it
+3 Fly off the handle
+3 Hit the roof
+3 Have a go at
+3 Rip into
+3 Berate | Berated
+3 Harangue | Harangued
+3 Upbraid | Upbraided
+3 Squall | Squalled
+6 Vociferate | Vociferated | Vociferating :: From Latin vox, "voice", and ferre, "to carry"; it means to shout or cry out loudly, as a vociferous crowd does.
+x Shout | Shouted | Shouting :: That is the word itself; give another one.
+x Whisper | Mutter | Mumble :: That is the opposite: far too quiet.
+x Loud :: That describes the sound; we want the word for doing it.

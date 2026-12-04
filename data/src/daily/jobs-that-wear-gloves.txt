@@ -1,0 +1,98 @@
+id: jobs-that-wear-gloves
+text: Name a job where people often wear gloves while they work.
+category: misc
+flavor: Rubber, leather or chain mail. Down here the gloves are worn by things with more than five fingers.
+rules: Any job whose workers commonly wear gloves for safety, hygiene, grip or warmth.
+---
+1 Surgeon | Surgeons | Doctor | Doctors | Surgen
+1 Nurse | Nurses | Nurce
+1 Dentist | Dentists | Dental nurse | Dental hygienist | Dental assistant
+1 Gardener | Gardeners | Landscaper | Horticulturist
+1 Boxer | Boxers | Fighter | Kickboxer
+1 Goalkeeper | Goalie | Keeper | Wicketkeeper | Wicket keeper | Catcher | Baseball catcher
+1 Mechanic | Mechanics | Car mechanic | Motor mechanic
+1 Builder | Builders | Construction worker | Labourer | Laborer | Tradie | Bricklayer | Brickie
+1 Cleaner | Cleaners | Janitor | Housekeeper | Custodian
+1 Firefighter | Firefighters | Fireman | Firemen | Fire fighter
+2 Chef | Cook | Kitchen hand | Food handler | Sandwich maker | Deli worker
+2 Butcher | Butchers | Meat worker | Abattoir worker | Boner | Slaughterman
+2 Vet | Veterinarian | Vet nurse | Veterinary nurse
+2 Paramedic | Ambulance officer | Ambo | EMT
+2 Police officer | Police | Cop | Forensic officer | Detective
+2 Forensic scientist | Crime scene investigator | CSI | Crime scene officer | Pathologist
+2 Scientist | Lab technician | Laboratory technician | Chemist | Microbiologist | Researcher
+2 Welder | Welders | Boilermaker | Metalworker | Fabricator
+2 Electrician | Sparky | Lineworker | Linesman
+2 Plumber | Plumbers
+2 Beekeeper | Apiarist
+2 Tattoo artist | Tattooist | Piercer
+2 Hairdresser | Hair colourist | Colourist | Barber
+2 Beautician | Nail technician | Manicurist | Beauty therapist | Spray tanner
+2 Garbage collector | Garbo | Rubbish collector | Bin man | Garbage man | Waste collector | Sanitation worker
+2 Farmer | Farmhand | Farm worker | Dairy farmer | Shearer | Jackaroo | Jillaroo
+2 Fisherman | Fisher | Deckhand | Fishmonger | Trawlerman
+2 Pilot | Fighter pilot
+2 Motorcycle courier | Motorbike rider | Motorcycle cop | Delivery rider | Cyclist | Courier
+2 Racing driver | Race car driver | F1 driver | Formula 1 driver | Rally driver
+2 Jockey | Jockeys | Horse rider | Stablehand
+2 Cricketer | Batsman | Batter | Cricket player
+2 Baseball player | Fielder | Softball player
+2 Golfer | Golfers
+2 Skier | Ski instructor | Ski patrol | Snowboarder | Ski lift operator
+2 Ice hockey player | Hockey player
+2 Mountaineer | Climber | Rock climber | Sherpa | Mountain guide
+2 Astronaut | Astronauts | Cosmonaut
+2 Diver | Scuba diver | Commercial diver | Divemaster
+2 Magician | Magicians | Illusionist
+2 Butler | Footman | Valet | Doorman
+2 Waiter | Silver service waiter | Ballroom waiter
+2 Mortician | Undertaker | Embalmer | Funeral director
+2 Pest controller | Exterminator | Pest control
+2 Arborist | Tree lopper | Tree surgeon | Lumberjack | Logger
+2 Glazier | Glass cutter | Glassblower | Window installer
+2 Roofer | Tiler | Concreter | Plasterer | Carpenter | Chippy | Joiner
+2 Painter | House painter | Spray painter
+2 Removalist | Mover | Furniture removalist | Warehouse worker | Storeperson | Forklift driver
+2 Factory worker | Process worker | Machine operator
+2 Miner | Coal miner | Underground miner
+2 Traffic controller | Lollipop man | Lollipop lady | Crossing guard
+2 Zookeeper | Zoo keeper | Animal handler | Wildlife carer | Snake handler
+2 Archaeologist | Conservator | Museum curator | Archivist | Restorer
+2 Jeweller | Jeweler | Silversmith | Goldsmith
+2 Security guard | Bouncer
+2 Soldier | Army | Military
+2 Fencer | Fencing contractor
+2 Pharmacist | Pharmacy assistant
+2 Phlebotomist | Pathology collector | Blood collector
+2 Midwife | Midwives
+3 Biohazard cleaner | Crime scene cleaner | Hazmat worker | Hazmat team
+3 Asbestos removalist | Asbestos remover
+3 Sewer worker | Drain cleaner
+3 Chimney sweep
+3 Blacksmith | Farrier | Metalsmith
+3 Oyster shucker | Shucker
+3 Upholsterer
+3 Taxidermist
+3 Bomb disposal | Bomb disposal technician | Bomb squad
+3 Polo player | Equestrian
+3 Royal guard | Guardsman | Queen's Guard | King's Guard | Palace guard
+3 Military band | Marching band | Drum major
+3 Chauffeur | Limo driver
+3 Art handler | Gallery technician | Museum technician
+3 Rare book librarian | Book conservator | Manuscript handler
+3 Coin dealer | Numismatist | Stamp dealer
+3 Clean-room technician | Chip maker | Semiconductor technician
+3 Fish farmer | Aquaculture worker
+3 Florist | Rose grower
+3 Recycling worker | Tip worker | Scrap metal worker
+3 Ice road trucker | Truck driver | Truckie
+3 Polar researcher | Antarctic expeditioner | Antarctic scientist
+3 Snake catcher | Snake wrangler | Reptile handler
+3 Bike mechanic
+4 Pelota player | Jai alai player | Handball player
+4 Hedge layer | Dry stone waller | Stonemason
+4 Thatcher
+4 Saddler | Leatherworker | Tanner
+4 Glove maker | Glover
+6 Falconer | Falconers | Falconry | Hawker :: Falconers wear a thick leather gauntlet on one hand, usually the left, so a hawk can grip it with its talons without drawing blood.
+x Pianist :: Gloves would make those jobs nearly impossible.

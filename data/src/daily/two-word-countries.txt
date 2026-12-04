@@ -1,0 +1,77 @@
+id: two-word-countries
+text: Name a country whose name has more than one word.
+category: geography
+flavor: Some names are too long for one breath. The deep hears them anyway, syllable by syllable.
+rules: Any present-day or well-known former country whose usual English name is two or more words, hyphenated names included.
+---
+1 United States | United States of America | USA | The United States | Unites States | Untied States
+1 United Kingdom | UK | The United Kingdom | United Kindom | United Kingdon
+1 New Zealand | NZ | New Zeland | Newzealand | New Zealnd | New Zeeland
+1 South Africa | RSA | Sth Africa | South Afrika | Sout Africa
+1 Saudi Arabia | Saudi | KSA | Saudia Arabia | Saudi Arabea
+1 Sri Lanka | Shri Lanka | Sri Lanca | Srilanka
+1 Costa Rica | Costarica | Costa Rika
+1 North Korea | DPRK | Nth Korea | Democratic People's Republic of Korea
+1 South Korea | Sth Korea | Republic of Korea
+2 Papua New Guinea | PNG | Papua New Ginea | Papua New Guinnea
+2 El Salvador | Salvador
+2 Czech Republic | Chech Republic | Czeck Republic
+2 Dominican Republic | Dominican Rep | Dominican
+2 United Arab Emirates | UAE | The Emirates | United Arab Emerates
+2 Great Britain | GB | Grate Britain | Great Britian
+2 Northern Ireland | Nth Ireland | Norn Iron
+2 Sierra Leone | Sierra Leon | Siera Leone
+2 San Marino | Sanmarino
+2 Vatican City | Vatican | Vatican City State | Holy See
+2 Burkina Faso | Burkina | Burkino Faso
+2 Solomon Islands | Solomons | The Solomons | Solomon Island
+2 Trinidad and Tobago | Trinidad & Tobago | Trinidad | Trinidad and Tobego
+2 Bosnia and Herzegovina | Bosnia | Bosnia-Herzegovina | Bosnia Herzegovina | Bosnia and Hercegovina
+2 Ivory Coast | Côte d'Ivoire | Cote d'Ivoire | Cote dIvoire | Cote d Ivoire
+2 Cape Verde | Cabo Verde | Cape Verdi
+2 East Timor | Timor-Leste | Timor Leste
+2 Marshall Islands | Marshalls | Marshal Islands
+2 Central African Republic | CAR | Central Africa Republic
+2 Democratic Republic of the Congo | DRC | DR Congo | Democratic Republic of Congo | Congo-Kinshasa
+2 Republic of the Congo | Republic of Congo | Congo-Brazzaville | Congo Brazzaville
+2 Equatorial Guinea | Equitorial Guinea | Equatorial Ginea
+2 South Sudan | Sth Sudan
+2 North Macedonia | Nth Macedonia
+2 Soviet Union | USSR | The Soviet Union | Union of Soviet Socialist Republics | Soviet Russia
+2 East Germany | GDR | DDR | German Democratic Republic
+2 West Germany | FRG | Federal Republic of Germany
+3 Antigua and Barbuda | Antigua & Barbuda | Antigua
+3 Saint Lucia | St Lucia | St. Lucia
+3 Saint Kitts and Nevis | St Kitts and Nevis | St Kitts | Saint Kitts | St Christopher and Nevis
+3 Saint Vincent and the Grenadines | St Vincent and the Grenadines | St Vincent | Saint Vincent
+3 São Tomé and Príncipe | Sao Tome and Principe | Sao Tome | São Tomé
+3 Guinea-Bissau | Guinea Bissau
+3 Federated States of Micronesia | FSM
+3 Republic of Ireland | Irish Republic
+3 Cook Islands | The Cook Islands
+3 North Vietnam | Democratic Republic of Vietnam
+3 South Vietnam | Republic of Vietnam
+3 Austria-Hungary | Austro-Hungarian Empire | Austria Hungary | Austro-Hungary
+3 Ottoman Empire | The Ottoman Empire | Ottomans
+3 Holy Roman Empire
+3 North Yemen | South Yemen | Yemen Arab Republic
+3 Republic of Texas
+3 Kingdom of Hawaii | Hawaiian Kingdom
+3~ The Gambia :: Officially "The Gambia", with "The" built in, so we will count it.
+3~ The Bahamas :: The Bahamas really does keep "The" in its official name. Fair enough.
+3~ The Netherlands | Kingdom of the Netherlands :: Most people add "The". Close enough to two words for us.
+3~ Hong Kong | Hongkong :: Part of China, not its own country, but it does have its own flag and Olympic team.
+3~ Puerto Rico | Porto Rico | Puerto Rica :: A US territory rather than a country, but we will let it sail through.
+3~ Western Sahara :: A disputed territory rather than a recognised country. We will let it pass.
+3~ Faroe Islands | Faroes | Faeroe Islands :: A self-governing part of Denmark, with its own football team. Close enough.
+3~ Isle of Man :: A Crown dependency, not quite a country, but it runs its own affairs.
+3~ New Caledonia :: A French territory in the Pacific, not a country. Lenient this time.
+3~ Falkland Islands | Falklands | The Falklands :: A British overseas territory, not a country. We will let it pass.
+3~ Cayman Islands | Caymans | British Virgin Islands | Turks and Caicos :: British territories rather than countries, but close enough.
+3~ American Samoa | US Virgin Islands | Northern Mariana Islands :: US territories rather than countries. Lenient this time.
+3~ French Polynesia | Tahiti :: A French overseas collectivity, not a country. Lenient this time.
+6 Upper Volta :: Burkina Faso's name until 1984. The new name means roughly "land of upright people".
+x New Guinea :: That's an island, shared by two countries. Add a word.
+x South America | North America | Central America :: That's a region or continent, not a country.
+x America | Britain | Czechia | Holland | Congo | Korea | Timor :: One word. Which longer country name do you mean?
+x Saudi Arabian :: That describes a person. Name the country.

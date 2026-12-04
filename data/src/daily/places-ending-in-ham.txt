@@ -1,0 +1,89 @@
+id: places-ending-in-ham
+text: Name a place whose name ends in "-ham".
+category: geography
+flavor: An Old English word for a homestead. A thousand villages took it, and a few grew into cities.
+rules: Any real city, town, suburb or district whose name ends in the letters -ham, anywhere in the world.
+---
+1 Birmingham | Brum | Birmingam | Birmingham Alabama | Brimingham
+1 Nottingham | Nottingam | Notingham | Nottinham
+1 Tottenham | Tottenhan | Totenham
+1 West Ham | Westham | East Ham
+1 Fulham | Fullham
+1 Durham | Durham North Carolina | Durrham
+1 Oldham | Old Ham
+1 Cheltenham | Chelt | Cheltnam | Cheltenam
+1 Lewisham | Lewishm | Lewisam
+1 Petersham
+2 Rotherham | Rotheram
+2 Twickenham | Twickers | Twickenam
+2 Streatham | Streetham
+2 Clapham | Clapam
+2 Peckham | Peckam
+2 Dagenham | Dagenam
+2 Chatham | Chattham
+2 Gillingham | Gilingham
+2 Chippenham | Chipenham
+2 Evesham | Eavesham
+2 Wrexham | Wrexam | Wrecsam
+2 Horsham | Horshum
+2 Faversham | Feversham
+2 Amersham | Amersam
+2 Chesham | Chesam
+2 Grantham | Grantam
+2 Feltham | Feltam
+2 Eltham | Eltam
+2 Mitcham | Mitchum
+2 Sandringham | Sandringam
+2 Beckenham | Beckenam
+2 Sydenham | Sydnam
+2 Newham | New Ham
+2 Rainham
+2 Rockingham | Rockingam
+2 Wokingham | Wokingam
+2 Bellingham | Belingham
+2 Buckingham
+2 Waltham
+2 Framingham
+2 Wickham
+2 Caterham
+2 Cobham
+2 Hexham
+2 Ham | Ham London
+3 Lytham
+3 Oakham
+3 Wymondham
+3 Wareham
+3 Chobham
+3 Swaffham
+3 Fakenham
+3 Topsham
+3 Kirkham
+3 Lavenham
+3 Bosham
+3 Corsham
+3 Frodsham
+3 Masham
+3 Melksham
+3 Thatcham
+3 Billingham
+3 Sheringham
+3 Cottingham
+3 Bingham
+3 Trentham
+3 Odiham
+3 Shoreham
+3 Measham
+3 Mottingham
+3 Barnham
+3 Gotham
+3 Effingham
+3 Pelham
+3 Needham
+3 Dedham
+3 Hingham
+3 Wenham
+3 Gresham
+3 Graham
+6 Altrincham :: A Cheshire town ending in -cham that famously trips up spellers. Locals say it "ALT-ring-um".
+x Hampton | Hamburg | Hamilton | Hampstead :: That starts with ham. It needs to end with it.
+x Southampton | Northampton | Wolverhampton | Littlehampton :: Close, but that ends in -hampton, not -ham.

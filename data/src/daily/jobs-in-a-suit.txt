@@ -1,0 +1,91 @@
+id: jobs-in-a-suit
+text: Name a job where people usually wear a suit to work.
+category: misc
+flavor: Pressed, buttoned and knotted at the neck. Even the drowned keep their ties straight down here.
+rules: Any job whose workers commonly wear a suit, tuxedo or formal business wear on the job.
+---
+1 Lawyer | Lawyers | Solicitor | Barrister | Attorney | Lawer | Laywer
+1 Banker | Bankers | Investment banker | Bank manager | Bank teller
+1 Politician | Politicians | MP | Senator | Prime Minister | President | Member of Parliament | Premier | Minister
+1 Accountant | Accountants | Accountent | Auditor | Chartered accountant
+1 Businessman | Businesswoman | Business person | Businessperson | Executive | Executives | Business executive
+1 CEO | Chief executive | Boss | Managing director | Company director | Director | Manager | Chief executive officer
+1 Real estate agent | Estate agent | Realtor | Real-estate agent | Property agent
+1 Salesman | Salesperson | Sales rep | Car salesman | Sales representative | Saleswoman | Car salesperson
+1 Newsreader | News anchor | Newsreaders | Anchorman | Newscaster | TV presenter | Presenter | Host | Game show host
+1 Butler | Butlers | Footman | Valet | Majordomo
+2 Waiter | Head waiter | Maître d' | Maitre d | Sommelier | Fine dining waiter
+2 Concierge | Hotel concierge | Doorman | Hotel manager
+2 Bodyguard | Secret Service agent | Security detail | Close protection officer
+2 Spy | Secret agent | James Bond | Intelligence officer | Agent
+2 Detective | Detectives | Police detective | Private investigator | PI | Private eye
+2 Funeral director | Undertaker | Mortician | Celebrant
+2 Diplomat | Ambassador | Consul | Diplomats
+2 Stockbroker | Trader | Financial adviser | Financial advisor | Fund manager | Broker | Investment adviser
+2 Insurance agent | Insurance broker | Insurance salesman
+2 Mortgage broker | Loan officer
+2 Consultant | Management consultant
+2 Judge | Magistrate
+2 Mayor | Councillor | Lord Mayor
+2 Conductor | Orchestra conductor
+2 Musician | Orchestra musician | Pianist | Violinist | Singer | Crooner | Jazz musician
+2 Magician | Illusionist
+2 Ringmaster
+2 Usher | Wedding planner | Event manager
+2 Journalist | Reporter | Political reporter | Foreign correspondent
+2 Professor | Lecturer | Academic | Dean | Vice-chancellor
+2 Principal | Headmaster | Headmistress | Head teacher | School principal
+2 Chauffeur | Limo driver | Driver
+2 Pilot | Airline pilot | Captain
+2 Flight attendant | Cabin crew | Air hostess | Steward | Stewardess
+2 Receptionist | Front desk | Hotel receptionist
+2 HR manager | Human resources | Recruiter | Headhunter
+2 Marketing executive | Advertising executive | Ad man | Mad Men
+2 Lobbyist | Political adviser | Political advisor | Adviser | Press secretary | Spin doctor
+2 Public servant | Civil servant | Bureaucrat
+2 Sports commentator | Commentator | Football coach | Coach | Sports coach | Coach on the sidelines
+2 Football manager | Soccer manager
+3 Tailor | Suit salesman | Menswear salesman | Fashion designer
+3 Model | Fashion model | Male model
+2 Talk show host | Late-night host | Chat show host
+2 Auctioneer
+2 Croupier | Casino dealer | Dealer | Pit boss | Casino manager
+2 Security guard | Bouncer | Door security
+3 Property developer | Developer
+3 Economist | Treasurer | Governor of the Reserve Bank | Central banker
+3 Notary | Notary public | Conveyancer | Paralegal | Legal secretary
+2 Prosecutor | Crown prosecutor | District attorney | DA | Public defender
+2 Company secretary | Secretary | Personal assistant | PA | Executive assistant
+2 Financial planner | Wealth manager | Private banker
+2 Venture capitalist | Investor | Hedge fund manager | Private equity
+3 Analyst | Business analyst | Financial analyst
+2 Office worker | Office job | Corporate job | White-collar worker | Clerk | Desk job
+3 Insurance assessor | Claims adjuster | Loss adjuster
+3 Valuer | Appraiser | Property valuer
+3 Jeweller | Jeweler | Watch salesman
+3 Luxury shop assistant | Department store assistant | Shop floor manager | Floorwalker
+3 Bartender | Cocktail bartender | Mixologist
+3 Lift operator | Elevator operator | Bellhop | Bellboy | Porter
+3 Toastmaster | MC | Master of ceremonies | Emcee
+3 Ballroom dancer | Dance teacher | Ballroom dancing instructor
+3 Opera singer | Tenor | Baritone
+3 Chancellor | Chancellor of the Exchequer
+3 FBI agent | Federal agent | G-man
+3 Pallbearer | Hearse driver
+3 Interpreter | Translator | UN interpreter
+3 Speechwriter
+3 Gentleman's outfitter | Haberdasher | Shirtmaker
+3 Hotelier | Restaurateur | Restaurant manager
+3 Racing steward | Race steward | Steward at the races
+3 Sports administrator | Club president | Club chairman | Chairman | Chairperson | Chair
+3 Weather presenter | Weatherman | Weather girl | Meteorologist on TV
+3 Quiz show host | Quizmaster
+3 Ventriloquist
+4 Sergeant-at-arms | Serjeant-at-arms | Black Rod | Usher of the Black Rod
+4 Clerk of the House | Clerk of Parliament
+4 Ombudsman | Auditor-General
+4 Equerry
+4 Private secretary
+6 Gentleman's gentleman | Gentleman's personal gentleman :: An old name for a valet, the servant who dressed his employer, like Jeeves in P. G. Wodehouse's stories.
+x Builder | Plumber | Electrician | Tradie :: Hard hats and hi-vis, not jackets and ties.
+x Lifeguard | Swimmer :: Wrong kind of suit. Nice try.

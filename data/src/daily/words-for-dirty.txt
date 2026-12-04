@@ -1,0 +1,96 @@
+id: words-for-dirty
+text: Name a word that means "dirty".
+category: language
+flavor: The silt down here never settles. Whatever sinks this deep comes back up a different colour.
+rules: Any adjective for something unclean or messy, like "filthy" or "grubby", from everyday words to slang.
+---
+1 Filthy | Filthey | Filty
+1 Grubby | Grubbie | Gruby
+1 Muddy | Mudy
+1 Messy | Mesy
+1 Mucky | Mucky pup | Muckey
+1 Grimy | Grimey
+1 Unclean
+1 Dusty | Dustey
+1 Stained | Stainy
+1 Disgusting | Discusting | Disgustin
+2 Grotty | Grotti
+2 Gross
+2 Yucky | Yukky | Yuck
+2 Icky
+2 Grungy | Grungey
+2 Greasy | Greesy
+2 Oily
+2 Sooty | Sootie
+2 Smudged | Smudgy | Smeared
+2 Spotted
+2 Soiled
+2 Sullied
+2 Tarnished
+2 Polluted
+2 Contaminated
+2 Unwashed
+2 Squalid | Squallid
+2 Sordid
+2 Foul
+2 Nasty
+2 Sticky
+2 Slimy
+2 Scummy | Scuzzy
+2 Skanky
+2 Manky | Mankey
+2 Feral
+2 Rank
+2 Smelly | Stinky | Pongy
+2 Gungy | Gunky | Gooey
+2 Cruddy | Crusty
+2 Dingy | Dingey
+2 Murky
+2 Germy | Germ-ridden | Germ-infested
+2 Unhygienic | Unhigenic | Unhygenic
+2 Unsanitary | Insanitary
+2 Untidy | Untidey
+2 Scruffy | Scruffey
+2 Shabby
+2 Slovenly
+2 Sloppy
+2 Bedraggled | Bedragled
+2 Unkempt
+2 Dishevelled | Disheveled
+2 Black | Blackened
+2 Dirt-encrusted | Encrusted | Caked
+2 Mud-splattered | Splattered | Spattered
+2 Mouldy | Moldy
+3 Begrimed
+3 Befouled | Fouled
+3 Besmirched | Smirched
+3 Bespattered
+3 Defiled
+3 Seedy
+3 Insalubrious
+3 Fetid | Foetid
+3 Rancid
+3 Putrid
+3 Rotten
+3 Festering
+3 Fusty
+3 Musty
+3 Rusty
+3 Slatternly
+3 Slobby
+3 Piggy | Like a pigsty | Pigsty
+3 Turbid
+3 Silty
+3 Sludgy
+3 Cloudy
+3 Miry
+3 Claggy
+3 Daggy
+3 Grody | Grody to the max
+3 Minging | Mingin
+3 Rotted
+4 Feculent
+6 Maculate :: From Latin macula, "a spot"; maculate means spotted or stained, and is the rarely used opposite of immaculate.
+x Dirty :: That is the word itself; give another one.
+x Clean | Spotless | Tidy :: That is the opposite of dirty.
+x Dirt | Mud | Dust :: That is the stuff itself; we want the word that describes it.

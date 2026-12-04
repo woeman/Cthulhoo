@@ -1,0 +1,69 @@
+id: words-for-cheap
+text: Name a word or phrase that means cheap or low in price.
+category: language
+flavor: Down here the prices sink with everything else. Some things are going for a song in the dark.
+rules: Any word or everyday phrase that describes something as costing very little. Words for stingy people do not count.
+---
+1 Inexpensive | Inexpencive | Unexpensive
+1 Affordable | Affordible | Afordable
+1 Bargain | A bargain | Bargin | Bargian
+1 Budget | Budget-friendly | Budget friendly
+1 Cheap as chips | Cheap-as-chips
+1 Discount | Discounted | Discount price
+1 Reduced | Marked down | Markdown | Reduced price
+1 On sale | On special | Sale price | Specials
+1 Dirt cheap | Dirt-cheap
+2~ Cheap | Cheaper | Cheapest :: That's the word in the question. We'll let it go for a song.
+2 Low-cost | Low cost | Lowcost
+2 Low-priced | Low priced | Low price
+2 Cut-price | Cut price | Cut-rate | Cut rate
+2 Economical | Economic | Economy
+2 Cheapo | El cheapo
+2 A steal | Steal | Stolen
+2 Good value | Value | Great value | Value for money | Good value for money
+2 Reasonable | Reasonably priced
+2 Half price | Half-price | Half off | 50% off
+2 Knock-down | Knockdown | Knock-down price
+2 Bargain-basement | Bargain basement
+2 Rock-bottom | Rock bottom | Rock-bottom price
+2 Clearance | On clearance
+2 A snip | Snip
+2 Going for a song | For a song | Song
+2 Two-bob | Two bob
+2 Peanuts | For peanuts
+2 Next to nothing | For next to nothing
+2 Bargain bin
+2 Mates' rates | Mates rates
+2 Cheap and cheerful
+3 Pocket-friendly | Pocket friendly
+3 Wallet-friendly | Wallet friendly
+3 Two-dollar | Two dollar | Dollar store | Two-dollar shop
+3 No-frills | No frills
+3 Generic | Home brand | Homebrand | Own brand | Store brand
+3 Bottom dollar
+3 Bang for your buck | Bang for buck
+3 Fire sale
+3 Giveaway | Giveaway price | Practically free | Almost free
+3 Low-end | Low end | Entry-level | Entry level
+3 Nominal | Nominal fee
+3 Pittance
+3 Underpriced | Under-priced
+3 Cheapie | Cheapy
+3 Moderate | Moderately priced
+3 Modest
+4 Bargain-priced
+4 Keen | Keenly priced
+4 Competitive | Competitively priced
+4 Undervalued
+4 Cheap at half the price
+4 Buttons | For buttons
+4 Chump change
+4 Two a penny | Ten a penny | Dime a dozen | A dime a dozen
+4 Nickel-and-dime
+4 Shoestring | On a shoestring
+5 Gimcrack
+5 Cheap as dirt
+6 Brummagem :: An old word for cheap and showy goods, from a local way of saying Birmingham, once famous for mass-made trinkets.
+x Stingy | Tight | Miserly | Tight-fisted :: Those describe a person who hates spending, not a low price.
+x Free :: Free costs nothing at all, so it is not a price.
+x Expensive | Pricey :: Wrong way round.

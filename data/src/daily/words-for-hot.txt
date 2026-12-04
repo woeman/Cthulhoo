@@ -1,0 +1,68 @@
+id: words-for-hot
+text: Name a word that means "hot", as in the weather or temperature.
+category: language
+flavor: Far below, vents breathe heat into the cold black water. Up on the beach, the sand is worse.
+rules: Any adjective for a high temperature, like "boiling" or "sweltering", including slang and Aussie words.
+---
+1 Boiling | Boilin | Boiling hot
+1 Scorching | Scorchin | Scortching | Scorcher | A scorcher
+1 Sweltering | Sweltring | Swelter
+1 Warm | Wawm
+1 Baking | Baking hot
+1 Roasting | Roasting hot | Rosting
+1 Burning | Burning hot
+1 Sizzling | Sizling | Sizzler
+1 Steaming | Steamy
+1 Humid | Humidd
+2 Blistering | Blistering hot | Blisterring
+2 Searing | Seering
+2 Sultry | Sultrey
+2 Muggy | Muggi
+2 Sticky
+2 Stifling | Stiffling
+2 Stuffy
+2 Close
+2 Oppressive
+2 Torrid
+2 Tropical
+2 Fiery | Firey
+2 Red-hot | Red hot
+2 White-hot | White hot
+2 Piping hot | Piping
+2 Scalding | Scolding hot | Scalding hot
+2 Blazing | Blazing hot
+2 Flaming
+2 Toasty | Toastie
+2 Balmy | Barmy
+2 Heated
+2 Feverish | Fevered
+2 Sunny
+2 Summery
+2 Sun-baked | Sunbaked
+2 Parched
+2 Sweaty
+2 Stinking hot | Stinkin hot
+2 Like an oven | Oven-like
+2 Like a sauna
+2 Thermal
+2 Molten
+2 Simmering
+2 Smouldering | Smoldering
+2 Glowing
+2 Incandescent
+3 Sweltry
+3 Broiling
+3 Equatorial
+3 Saharan
+3 Infernal
+3 Hellish
+3 Sun-drenched | Sundrenched
+3 Sun-scorched
+3 Stewing
+3 Cooking
+3 Frying
+2~ Lukewarm | Luke warm | Tepid :: Only just warm, which is a long way from hot, but it beats cold, so we will let it through.
+6 Canicular :: From Latin canicula, "little dog", the star Sirius; it describes the hot dog days of summer, when Sirius rises with the sun.
+x Hot :: That is the word itself; give another one.
+x Cold | Freezing | Chilly :: That is the opposite of hot.
+x Spicy :: That is the other kind of hot; we mean temperature.

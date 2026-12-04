@@ -1,0 +1,84 @@
+id: resume-sections
+text: Name something you would put on a resume or CV.
+category: misc
+flavor: The deep is hiring. List your experience, your references, and how long you can hold your breath.
+rules: Any section, detail or piece of information people commonly include on a resume or CV.
+---
+1 Name | Full name | Your name
+1 Phone number | Phone | Mobile number | Contact number | Mobile | Phone no
+1 Email address | Email | E-mail | Email adress
+1 Work experience | Experience | Employment history | Work history | Previous jobs | Job history | Past jobs | Career history | Employment
+1 Education | Schooling | Qualifications | Education history | School | Studies
+1 Skills | Key skills | Skill set | Skillset | Abilities
+1 References | Referees | Reference | Referee | Reference list
+1 Address | Home address | Location | Suburb | City
+2 Career objective | Objective | Career goal | Goals | Career aim
+2 Summary | Professional summary | Profile | Personal statement | About me | Personal profile | Career summary | Bio
+2 Hobbies | Interests | Hobbies and interests | Pastimes
+2 Achievements | Accomplishments | Accomplishment
+2 Awards | Honours | Honors | Prizes | Awards and honours
+2 Certificates | Certifications | Certificate | Licences | Licenses | Tickets
+2 Volunteer work | Volunteering | Volunteer experience | Community service
+2 Languages | Languages spoken | Second language
+2 Degree | University degree | Uni degree | Bachelor's | Diploma
+2 Job titles | Job title | Position | Positions held | Role | Roles
+2 Dates | Dates of employment | Start and end dates | Years
+2 Employer names | Employer | Company name | Companies | Workplaces
+2 Duties | Responsibilities | Duties and responsibilities | Tasks
+2 LinkedIn | LinkedIn profile | LinkedIn URL
+2 Computer skills | IT skills | Technical skills | Software skills | Microsoft Office
+2 Driver's licence | Drivers licence | Driving licence | Driver's license | Drivers license | Car licence
+2 Training | Courses | Short courses | Professional development | PD
+2 Photo | Headshot | Photograph
+2 Soft skills | Communication skills | Teamwork | People skills | Interpersonal skills
+2 Internships | Internship | Work experience placement | Placement
+2 School results | Grades | Marks | ATAR | GPA | Exam results | HSC | VCE | A levels | GCSEs | WACE
+2 Website | Portfolio | Online portfolio | Personal website
+2 Leadership roles | Leadership | Captaincy | School captain | Prefect
+2 Extracurricular activities | Extracurriculars | Extra-curricular | Clubs
+2 Sport | Sports | Sports teams
+2 Availability | Available hours | When you can work | Start date
+3 Publications | Papers published
+3 Projects | Key projects
+3 Professional memberships | Memberships | Associations | Affiliations
+3 Working with Children Check | WWCC | Blue card | DBS check | Police check | Background check
+3 First aid certificate | First aid | CPR
+3 RSA | Responsible service of alcohol
+3 White card | Forklift licence | Forklift ticket
+3 Headline | Tagline
+3 Key achievements | Highlights | Career highlights
+3 Visa status | Work rights | Right to work | Citizenship | Nationality
+3 Salary expectations | Expected salary
+3 Reason for leaving
+3 Gaps explained | Career break | Gap year
+3 Pronouns
+3 Social media | Social media links | Instagram | Twitter
+3 GitHub | GitHub profile
+3 Conferences | Talks | Presentations
+3 Patents
+3 Military service | Army service | Service history
+3 Mentoring | Coaching
+3 Testimonials | Quotes from referees
+3 Typing speed | Words per minute | WPM
+3 Keywords
+3 Thesis | Dissertation
+3 Major | Majors | Minor | Subjects | Subjects studied
+3 Scholarships | Scholarship
+3 Dean's list | Honour roll | Honor roll | Merit list
+3 QR code
+3 Date of birth | DOB | Birthday | Age
+4 Marital status
+4 Personal details | Personal information | Contact details | Contact info
+4 Signature
+4 Declaration | Statement of truth
+4 Postcode | Zip code
+4 Middle name
+4 Clubs and societies | Societies
+4 Musical instruments | Music grades | AMEB
+4 Duke of Edinburgh | Duke of Ed | Duke of Edinburgh Award | DofE
+4 Scouts | Girl Guides | Cadets
+4 Coding languages | Programming languages | Python | JavaScript
+5 Selection criteria | Key selection criteria | KSC
+6 Europass :: The EU has its own official CV template, used across Europe since 2005, with the same boxes in every language.
+x Password | Bank details | PIN :: Never put those on a CV. Scammers love job ads.
+x Interview :: That comes after the CV gets you through the door.
