@@ -119,7 +119,9 @@
     "Erotesis",
     "Rhetorical",
     "Rhetorical Q",
-    "Rhetorical questioning"
+    "Rhetorical questioning",
+    "Interrogation",
+    "Interrogatio"
    ],
    "tier": 2
   },
@@ -144,7 +146,9 @@
   {
    "answer": "Synecdoche",
    "aliases": [
-    "Synecdoky"
+    "Synecdoky",
+    "Synecdote",
+    "Synecdoch"
    ],
    "tier": 2
   },
@@ -304,16 +308,35 @@
    "answer": "Malapropism",
    "aliases": [
     "Dogberryism",
-    "Malaprop"
+    "Malaprop",
+    "Bushism",
+    "Yogiism",
+    "Yogi Berra-ism",
+    "Goldwynism",
+    "Colemanballs"
    ],
    "tier": 2,
-   "lore": "Named after Mrs Malaprop in Sheridan's 1775 play The Rivals, who praises 'the very pineapple of politeness'."
+   "lore": "Named after Mrs Malaprop in Sheridan's 1775 play The Rivals, who praises 'the very pineapple of politeness'.",
+   "lenient": [
+    {
+     "said": [
+      "Bushism",
+      "Yogiism",
+      "Yogi Berra-ism",
+      "Goldwynism",
+      "Colemanballs"
+     ],
+     "line": "A verbal blunder named after its maker. The deep files it with malapropisms. Counted."
+    }
+   ]
   },
   {
    "answer": "Double entendre",
    "aliases": [
     "Double meaning",
-    "Double entente"
+    "Double entente",
+    "Entendre",
+    "Equivoque"
    ],
    "tier": 2
   },
@@ -346,7 +369,20 @@
   },
   {
    "answer": "Apostrophe",
-   "tier": 3
+   "aliases": [
+    "Invocation",
+    "Invocation of the Muse"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Invocation",
+      "Invocation of the Muse"
+     ],
+     "line": "Calling on a god or the Muse, which rhetoric files under apostrophe. Counted."
+    }
+   ]
   },
   {
    "answer": "Tautology",
@@ -492,6 +528,10 @@
   },
   {
    "answer": "Meiosis",
+   "aliases": [
+    "Diminution",
+    "Diminutio"
+   ],
    "tier": 4
   },
   {
@@ -611,9 +651,20 @@
   {
    "answer": "Anthimeria",
    "aliases": [
-    "Antimeria"
+    "Antimeria",
+    "Verbing",
+    "Verbification"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Verbing",
+      "Verbification"
+     ],
+     "line": "Turning a noun into a verb has a figure's name: anthimeria. The deep counts it. Counted."
+    }
+   ]
   },
   {
    "answer": "Dead metaphor",
@@ -828,6 +879,64 @@
    "lore": "Personification run backwards: a person given the qualities of a thing."
   },
   {
+   "answer": "Amphiboly",
+   "aliases": [
+    "Amphibology",
+    "Amphibolia"
+   ],
+   "tier": 5,
+   "lore": "A sentence that can be read two ways because of its grammar."
+  },
+  {
+   "answer": "Parataxis",
+   "tier": 5,
+   "lore": "Clauses set side by side without joining words: I came, I saw, I conquered."
+  },
+  {
+   "answer": "Hypotaxis",
+   "tier": 5,
+   "lore": "Clauses ranked under one another with joining words like because and although."
+  },
+  {
+   "answer": "Mesodiplosis",
+   "tier": 5,
+   "lore": "The same word repeated in the middle of successive clauses."
+  },
+  {
+   "answer": "Epanodos",
+   "tier": 5,
+   "lore": "Repeating the key words of a sentence in reverse order."
+  },
+  {
+   "answer": "Commoratio",
+   "tier": 5,
+   "lore": "Dwelling on the strongest point by saying it again in other words."
+  },
+  {
+   "answer": "Solecism",
+   "aliases": [
+    "Solecismus"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A grammar blunder rather than a figure, but the old rhetoric books list it among the vices of speech. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Barbarism",
+   "aliases": [
+    "Barbarismus"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A misused or foreign word rather than a figure, but the old rhetoric books list it among the vices of speech. Counted."
+    }
+   ]
+  },
+  {
    "answer": "Adynaton",
    "tier": 6,
    "lore": "Hyperbole stretched to the impossible, like 'when pigs fly', or Burns's love lasting 'till a' the seas gang dry'."
@@ -878,7 +987,33 @@
     "Deafening silence",
     "Bittersweet",
     "Passed away",
-    "I could eat a horse"
+    "I could eat a horse",
+    "Pretty ugly",
+    "Act naturally",
+    "As cold as ice",
+    "Life is a highway",
+    "The pen is mightier than the sword",
+    "All hands on deck",
+    "Hands on deck",
+    "Crash",
+    "Tick-tock",
+    "Woof",
+    "Moo",
+    "Sally sells seashells",
+    "I've told you a million times",
+    "Starving",
+    "Cool as a cucumber",
+    "Strong as an ox",
+    "Not bad",
+    "Not unlike",
+    "The Crown",
+    "Wheels",
+    "Suits",
+    "White House",
+    "Hollywood",
+    "Canberra",
+    "Downing Street",
+    "Wall Street"
    ],
    "reason": "An example of one. Name the figure itself."
   },
@@ -966,7 +1101,8 @@
     "Narrator",
     "Narration",
     "Frame narrative",
-    "Backstory"
+    "Backstory",
+    "Anachronism"
    ],
    "reason": "A storytelling device, not a figure of speech."
   },
@@ -998,7 +1134,12 @@
     "Speech",
     "Myth",
     "Legend",
-    "Fairy tale"
+    "Fairy tale",
+    "Caricature",
+    "Burlesque",
+    "Travesty",
+    "Mock-heroic",
+    "Knock-knock joke"
    ],
    "reason": "A kind of work, not a figure of speech."
   },
@@ -1021,7 +1162,8 @@
     "Blank verse",
     "Quatrain",
     "Syllable",
-    "Line break"
+    "Line break",
+    "Poetry"
    ],
    "reason": "A matter of metre and form, not a figure of speech."
   },
@@ -1058,7 +1200,10 @@
     "Past tense",
     "Present tense",
     "Exclamatory sentence",
-    "Declarative sentence"
+    "Declarative sentence",
+    "Grammar",
+    "Sentence",
+    "Paragraph"
    ],
    "reason": "A part of grammar, not a figure of speech."
   },
@@ -1078,7 +1223,11 @@
     "Abbreviation",
     "Jargon",
     "Slang",
-    "Colloquialism"
+    "Colloquialism",
+    "Rhyming slang",
+    "Cockney rhyming slang",
+    "Acrostic",
+    "Buzzword"
    ],
    "reason": "A kind of word, not a figure of speech."
   },
@@ -1114,7 +1263,9 @@
     "Appeal to emotion",
     "Call to action",
     "Persuasive language",
-    "Loaded language"
+    "Loaded language",
+    "Doublespeak",
+    "Weasel words"
    ],
    "reason": "A persuasive technique, but not a figure of speech."
   },
@@ -1141,6 +1292,14 @@
   {
    "answer": "Emphasis",
    "reason": "What many figures are for, not a figure itself. Name one that does the emphasising."
+  },
+  {
+   "answer": "Purple prose",
+   "aliases": [
+    "Bombast",
+    "Grandiloquence"
+   ],
+   "reason": "A style, and an overwrought one, not a figure of speech."
   }
  ],
  "section": "Languages",

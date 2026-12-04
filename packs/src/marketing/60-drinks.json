@@ -53,6 +53,8 @@
     "Single shot espresso",
     "Shot",
     "Italian coffee",
+    "Un caffè",
+    "Caffè normale",
     "Caffè latte",
     "Café latte",
     "Oat latte",
@@ -88,6 +90,10 @@
     "Lahtay",
     "Three quarter latte",
     "3/4 latte",
+    "Long latte",
+    "Bowl latte",
+    "Bowl of latte",
+    "Latte bowl",
     "Cappucino",
     "Capuccino",
     "Cappa",
@@ -165,6 +171,7 @@
     "Flatty",
     "Soy flattie",
     "Oat flattie",
+    "Short white",
     "Café mocha",
     "Caffè mocha",
     "Mochaccino",
@@ -214,6 +221,11 @@
     "Iced coffee milk",
     "Carton iced coffee",
     "Japanese iced coffee",
+    "Breaka iced coffee",
+    "Moove iced coffee",
+    "Moove coffee",
+    "Big M",
+    "Breaka",
     "Tall black"
    ],
    "tier": 1
@@ -1048,7 +1060,8 @@
    "tier": 4,
    "aliases": [
     "Café serré",
-    "Double ristretto"
+    "Double ristretto",
+    "Caffè ristretto"
    ]
   },
   {
@@ -1065,7 +1078,8 @@
    "tier": 4,
    "aliases": [
     "Double espresso",
-    "Double shot"
+    "Double shot",
+    "Caffè doppio"
    ]
   },
   {
@@ -1105,7 +1119,8 @@
     "Milk and one sugar",
     "Milk and sugar",
     "Milk no sugar",
-    "Milk coffee"
+    "Milk coffee",
+    "Long white"
    ]
   },
   {
@@ -1438,7 +1453,10 @@
   },
   {
    "answer": "Café de olla",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Spiced coffee"
+   ]
   },
   {
    "answer": "Café bombón",
@@ -1483,7 +1501,8 @@
     "Iced shaken espresso",
     "Brown sugar oat shaken espresso",
     "Brown sugar oat milk shaken espresso",
-    "Iced brown sugar oatmilk shaken espresso"
+    "Iced brown sugar oatmilk shaken espresso",
+    "Espresso shakerato"
    ]
   },
   {
@@ -1595,7 +1614,8 @@
     "Tea with coffee",
     "Coffee milk tea",
     "Coffee bubble tea",
-    "Coffee boba"
+    "Coffee boba",
+    "Hong Kong milk tea coffee"
    ]
   },
   {
@@ -1644,7 +1664,10 @@
   },
   {
    "answer": "Magic",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Melbourne magic"
+   ]
   },
   {
    "answer": "Half-caf",
@@ -1709,7 +1732,8 @@
     "Long mac",
     "Long mac topped up",
     "Topped up long mac",
-    "Long macchiato topped up"
+    "Long macchiato topped up",
+    "Mac topped up"
    ]
   },
   {
@@ -1800,7 +1824,10 @@
   },
   {
    "answer": "Mudslide",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Frozen mudslide"
+   ]
   },
   {
    "answer": "Barraquito",
@@ -1912,7 +1939,8 @@
    "tier": 5,
    "aliases": [
     "Jebena buna",
-    "Ethiopian coffee"
+    "Ethiopian coffee",
+    "Ethiopian coffee ceremony"
    ]
   },
   {

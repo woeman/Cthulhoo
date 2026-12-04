@@ -16,7 +16,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Romeo — Romeo Montague | Romio
 - Juliet — Juliet Capulet | Juliette
 - Macbeth — King Macbeth | Thane of Glamis | Thane of Cawdor
-- Lady Macbeth — Gruoch | Macbeth's Wife | Lady M
+- Lady Macbeth — Gruoch | Macbeth's Wife | Lady M | Lady Mac
 - Othello — The Moor of Venice | The Moor
 - Iago — Honest Iago
 - King Lear — Lear
@@ -33,9 +33,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Desdemona — Othello's wife
 - Mercutio
 - Tybalt — Prince of Cats | King of Cats | Tibault | Tybault | Juliet's cousin
-- Bottom — Nick Bottom | Bottom the Weaver
-- Oberon — King of the Fairies | Titania's husband
-- Titania — Queen of the Fairies | Fairy Queen | Tatiana | Titiana | Oberon's wife
+- Bottom — Nick Bottom | Bottom the Weaver | Nick Bottom the weaver
+- Oberon — King of the Fairies | Titania's husband | Oberon King of the Fairies
+- Titania — Queen of the Fairies | Fairy Queen | Tatiana | Titiana | Oberon's wife | Titania Queen of the Fairies
 - Caliban — Prospero's slave
 - Ariel — Aerial
 - Miranda — Prospero's daughter
@@ -176,7 +176,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Antigonus
 - Autolycus
 - Mamillius
-- The Bear
+- The Bear — Exit, pursued by a bear
 - Antipholus — Antipholus of Syracuse | Antipholus of Ephesus
 - Dromio — Dromio of Syracuse | Dromio of Ephesus
 - Adriana
@@ -289,7 +289,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Menelaus
 - Aeneas
 - Berowne — Biron | Biroune
-- Ferdinand — King of Navarre | Ferdinand of Navarre
+- Ferdinand — King of Navarre | Ferdinand of Navarre | Navarre
 - Longaville
 - Dumaine
 - Princess of France — The Princess
@@ -328,7 +328,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trinculo
 - Stephano
 - Sycorax
-- Emilia — Aemilia
+- Emilia — Aemilia | Abbess
 - Cassio — Michael Cassio
 - Roderigo
 - Brabantio
@@ -539,7 +539,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lucianus
 - Gonzago — Duke Gonzago
 - Paddock
-- Abraham
+- Abraham — Abram
 - Potpan
 - Susan
 - Wall
@@ -780,7 +780,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Setebos
 - Violenta
 
-## Refused on purpose (36)
+## Refused on purpose (37)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -788,14 +788,14 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - William Shakespeare | Shakespeare | The Bard | Will Shakespeare | Bard of Avon | Will — "The playwright himself. Tradition says he acted in his plays, but he isn't a character."
 - Romeo and Juliet | Antony and Cleopatra | Troilus and Cressida | Pyramus and Thisbe — "That's the play. Name one of the pair."
 - Rosencrantz and Guildenstern — "Two characters, famously interchangeable. Name one."
-- Doctor Faustus | Faustus | Dr Faustus | Mephistopheles | Mephistophilis | Tamburlaine | Barabas — "Christopher Marlowe's, not Shakespeare's."
+- Doctor Faustus | Faustus | Dr Faustus | Mephistopheles | Mephistophilis | Tamburlaine | Barabas | Jew of Malta — "Christopher Marlowe's, not Shakespeare's."
 - The Duchess of Malfi | Bosola — "John Webster's, not Shakespeare's."
 - Volpone — "Ben Jonson's fox, not Shakespeare's."
 - Robin Hood — "Not in Shakespeare, though the exiles in As You Like It live 'like the old Robin Hood of England'."
 - King Arthur — "Camelot's king never reached Shakespeare's stage."
 - Merlin — "Not a character, though Lear's Fool jokes about a prophecy Merlin will one day make."
 - Tinker Bell — "J. M. Barrie's, not Shakespeare's."
-- Venus | Adonis | Lucrece — "From one of his long poems, not a play."
+- Venus | Adonis | Lucrece | Tarquin — "From one of his long poems, not a play."
 - Dark Lady | Fair Youth | Rival Poet — "From the Sonnets, not the plays."
 - Richard Burbage | Burbage — "The actor who first played Hamlet, Lear and Othello. Not a character."
 - Will Kemp | Kemp | William Kempe | Kempe — "The star comic actor of Shakespeare's company. An actor, not a character."
@@ -809,7 +809,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - James I | King James | James VI — "The king of his later years, but never a character in a play."
 - Messenger | Herald | Servant | Soldier | Citizen | Gentleman | Officer | Attendant | Senator | Guard — "A nameless walk-on found in dozens of plays. Name a character."
 - Nero | Herod — "Named in passing, never on stage."
-- Susanna Hall | Judith Shakespeare | Susanna Shakespeare | Judith Quiney — "Shakespeare's daughter, not one of his characters."
+- Susanna Hall | Judith Shakespeare | Susanna Shakespeare | Judith Quiney | Judith — "Shakespeare's daughter, not one of his characters."
 - Edward Alleyn | Alleyn — "The rival company's star, famous for Marlowe's heroes. An actor, not a character."
 - Richard I | King Richard I | Richard the Lionheart | Richard the Lionhearted | Richard Coeur de Lion | Coeur de Lion — "Richard the Lionheart is only mentioned, never seen. Check the number."
 - The Tempest | Twelfth Night | A Midsummer Night's Dream | Much Ado About Nothing | Much Ado | As You Like It | The Merchant of Venice | The Taming of the Shrew | The Winter's Tale | Measure for Measure | The Comedy of Errors | Love's Labour's Lost | All's Well That Ends Well | The Merry Wives of Windsor | The Two Gentlemen of Verona | The Two Noble Kinsmen — "A play, not a person. Name someone in it."
@@ -820,3 +820,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Kenneth Branagh | Branagh | Laurence Olivier | Ian McKellen | Judi Dench | David Tennant | Leonardo DiCaprio | Claire Danes | Benedict Cumberbatch | Tom Hiddleston | Denzel Washington | John Gielgud | Patrick Stewart | Mel Gibson | Orson Welles — "An actor who has played his characters, not one of them."
 - Christopher Marlowe | Marlowe | Kit Marlowe | Ben Jonson | Jonson | Thomas Kyd | John Fletcher | Thomas Middleton | Francis Bacon — "A fellow playwright, not a character."
 - Stratford-upon-Avon | Stratford | Globe Theatre | The Globe | Elsinore | Birnam Wood | Dunsinane | Forest of Arden | Illyria — "A place, not a person."
+- Lear's daughters | King Lear's daughters — "Three of them. Name one: Goneril, Regan or Cordelia."

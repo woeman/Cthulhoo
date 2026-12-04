@@ -75,7 +75,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eggnog — Brandy eggnog | Rum eggnog
 - Snowball
 - Champagne cocktail
-- Mudslide
+- Mudslide — Frozen mudslide
 - B-52
 - Kamikaze
 - Lemon Drop — Lemon Drop Martini | Lemon drop shot

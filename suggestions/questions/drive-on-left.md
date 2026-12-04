@@ -12,12 +12,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (7)
 
-- United Kingdom — UK | Britain | Great Britain | United Kingdom of Great Britain and Northern Ireland | England | Scotland | Wales | Northern Ireland | GB | Eng | British Isles | Nth Ireland
+- United Kingdom — UK | Britain | Great Britain | United Kingdom of Great Britain and Northern Ireland | England | Scotland | Wales | Northern Ireland | GB | Eng | British Isles | Nth Ireland | English | Scottish | Welsh | Brit | Brits | Pom | Pommy land
 - Australia — Aus | Aust | Oz | Straya | Aussie | Down Under | Commonwealth of Australia
-- Japan — Nippon | Nihon
+- Japan — Nippon | Nihon | Japanese
 - India — Bharat | Inda | Indi
-- Ireland — Republic of Ireland | Eire | Southern Ireland | ROI | Irish Republic
-- New Zealand — NZ | Aotearoa | Aotearoa New Zealand | New Zealand Aotearoa | Kiwiland | N Zealand
+- Ireland — Republic of Ireland | Eire | Southern Ireland | ROI | Irish Republic | Irish
+- New Zealand — NZ | Aotearoa | Aotearoa New Zealand | New Zealand Aotearoa | Kiwiland | N Zealand | Kiwi
 - South Africa — RSA | SA | S Africa | Sth Africa | Republic of South Africa
 
 ### Tier 2: common (15)
@@ -28,75 +28,75 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Indonesia — Indo | Republic of Indonesia
 - Pakistan
 - Sri Lanka — Ceylon
-- Bangladesh
+- Bangladesh — East Pakistan
 - Jamaica
 - Kenya
-- Malta
-- Cyprus — Cypress
-- Fiji
-- Barbados
-- Bahamas
+- Malta — Maltese
+- Cyprus — Cypress | Cypriot
+- Fiji — Fijian
+- Barbados — Barbadian | Bajan
+- Bahamas — Bahamian
 - Zimbabwe — Rhodesia | Southern Rhodesia
 
 ### Tier 3: known to fans (18)
 
-- Nepal
-- Bhutan
-- Brunei — Brunei Darussalam
-- Maldives
+- Nepal — Nepalese
+- Bhutan — Bhutanese
+- Brunei — Brunei Darussalam | Bruneian
+- Maldives — Maldivian
 - Botswana — Bechuanaland
 - Namibia — South West Africa | Nambia
 - Zambia — Northern Rhodesia
-- Malawi — Nyasaland
+- Malawi — Nyasaland | Malawian
 - Tanzania — Tanganyika
 - Uganda
 - Mauritius
 - Seychelles
-- Trinidad and Tobago — Trinidad | Tobago
-- Guyana — British Guiana
+- Trinidad and Tobago — Trinidad | Tobago | Trinidadian | Trini
+- Guyana — British Guiana | Guyanese
 - Papua New Guinea — PNG | Papua | Papua Niugini
 - Tonga
-- Lesotho — Basutoland
-- Eswatini — Swaziland
+- Lesotho — Basutoland | Basotho | Kingdom of Lesotho
+- Eswatini — Swaziland | Swazi
 
 ### Tier 4: obscure (11)
 
-- Mozambique
+- Mozambique — Mozambican
 - Suriname — Surinam | Dutch Guiana
 - Timor-Leste — East Timor
 - Antigua and Barbuda — Antigua | Barbuda
-- Grenada
-- Saint Lucia — St Lucia
+- Grenada — Grenadian
+- Saint Lucia — St Lucia | Saint Lucian | St Lucian
 - Dominica
 - Solomon Islands — Solomons
 - Kiribati — Gilbert Islands | Kiribas
-- Tuvalu — Ellice Islands
-- Nauru
+- Tuvalu — Ellice Islands | Tuvaluan
+- Nauru — Nauruan
 
 ### Tier 5: expert (3)
 
-- Saint Kitts and Nevis — Saint Kitts | St Kitts | Nevis | Saint Christopher and Nevis
-- Saint Vincent and the Grenadines — Saint Vincent | St Vincent | SVG
+- Saint Kitts and Nevis — Saint Kitts | St Kitts | Nevis | Saint Christopher and Nevis | Kittitian
+- Saint Vincent and the Grenadines — Saint Vincent | St Vincent | SVG | Vincentian
 - Cook Islands — The Cooks
 
 ### Tier 6: rare jackpots (2)
 
 - Samoa — Western Samoa
-- Niue
+- Niue — Niuean
 
-## Refused on purpose (43)
+## Refused on purpose (45)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Hong Kong | Macau | Macao | HK | Hong Kong SAR — "Drives on the left, but it's part of China."
-- Bermuda | Cayman Islands | Turks and Caicos Islands | Turks and Caicos | British Virgin Islands | Anguilla | Montserrat | Falkland Islands | Falklands | Saint Helena | Pitcairn Islands | Pitcairn | BVI | Akrotiri and Dhekelia — "Drives on the left, but it's a British overseas territory."
-- Isle of Man | Jersey | Guernsey | Channel Islands — "Drives on the left, but the British Crown dependencies aren't countries."
-- US Virgin Islands | United States Virgin Islands — "Drives on the left, but it's a US territory."
-- Christmas Island | Cocos Islands | Cocos (Keeling) Islands | Norfolk Island | Tasmania | New South Wales | NSW | Queensland | Victoria | Western Australia | South Australia | Northern Territory | Lord Howe Island | Sydney | Melbourne — "Drives on the left, but it's Australian."
+- Hong Kong | Macau | Macao | HK | Hong Kong SAR | Macau SAR | Macao SAR — "Drives on the left, but it's part of China."
+- Bermuda | Cayman Islands | Turks and Caicos Islands | Turks and Caicos | British Virgin Islands | Anguilla | Montserrat | Falkland Islands | Falklands | Saint Helena | Pitcairn Islands | Pitcairn | BVI | Akrotiri and Dhekelia | Tristan da Cunha | Ascension Island | Saint Helena, Ascension and Tristan da Cunha — "Drives on the left, but it's a British overseas territory."
+- Isle of Man | Jersey | Guernsey | Channel Islands | Sark | Alderney — "Drives on the left, but the British Crown dependencies aren't countries."
+- US Virgin Islands | United States Virgin Islands | USVI — "Drives on the left, but it's a US territory."
+- Christmas Island | Cocos Islands | Cocos (Keeling) Islands | Norfolk Island | Tasmania | New South Wales | NSW | Queensland | Victoria | Western Australia | South Australia | Northern Territory | Lord Howe Island | Sydney | Melbourne | Gold Coast | Brisbane | Perth | Adelaide — "Drives on the left, but it's Australian."
 - Tokelau — "A territory of New Zealand, not a country."
 - Northern Cyprus — "Drives on the left, but only Turkey recognises it."
 - Okinawa — "Drives on the left, as part of Japan, since switching back in 1978."
-- Zanzibar | Rarotonga | Aitutaki | Phuket | Penang | Langkawi | Goa | Kerala — "Drives on the left, but it's part of a larger country."
+- Zanzibar | Rarotonga | Aitutaki | Phuket | Penang | Langkawi | Goa | Kerala | Hokkaido | Honshu | Kyushu | Shikoku | Sabah | Sarawak | Isle of Wight | Anglesey | Pemba — "Drives on the left, but it's part of a larger country."
 - Bali | Sumatra | Lombok — "Not a country that drives on the left. Bali and Sumatra do, but they belong to Indonesia."
 - Gozo — "Drives on the left, but it's part of Malta."
 - Borneo — "An island shared by three countries. Name one of them."
@@ -129,4 +129,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Hawaii — "Part of the United States, which drives on the right."
 - Palau — "Palau drives on the right."
 - United States | USA | America | France | Germany | Spain | Italy | Greece | Brazil | Mexico | Russia | Netherlands | Holland | Slovenia | Marshall Islands | Micronesia | Federated States of Micronesia | Philippines | Kuwait | Qatar | United Arab Emirates | Oman | Yemen | Somalia | Cameroon | Liberia | Guinea | Equatorial Guinea | South Sudan | Angola | Madagascar | Vietnam | Cambodia | Laos | Mongolia | Afghanistan | Iran | Iraq | Saudi Arabia | UAE | Dubai | Abu Dhabi | Turkey | Türkiye | Jordan | Lebanon | Syria | Ethiopia | Morocco | Algeria | Tunisia | Libya | Senegal | Ivory Coast | DR Congo | Democratic Republic of the Congo | Chile | Peru | Colombia | Venezuela | Ecuador | Bolivia | Paraguay | Cuba | Haiti | Panama | Costa Rica | Guatemala | Honduras | El Salvador | Nicaragua | Poland | Switzerland | Belgium | Luxembourg | Denmark | Norway | Finland | Estonia | Latvia | Lithuania | Croatia | Serbia | Bosnia | Montenegro | Albania | North Macedonia | Bulgaria | Romania | Ukraine | Belarus | Moldova | Georgia | Armenia | Azerbaijan | Kazakhstan | Uzbekistan — "Drives on the right."
+- London | Tokyo | Mumbai | Delhi | New Delhi | Auckland | Wellington | Cape Town | Johannesburg | Kingston | Nairobi | Kolkata | Bangkok | Kuala Lumpur | Jakarta | Dhaka | Colombo | Kathmandu | Karachi | Lahore | Islamabad | Dublin | Edinburgh | Osaka — "A city, not a country. Its country drives on the left, though. Name that."
+- Commonwealth | British Commonwealth | Commonwealth of Nations | British Empire | Former British colonies | British colonies — "Most of it drives on the left, but it's a club of countries. Name one."
 - Refused without a reason (near misses of real answers): Málaga | Nice

@@ -46,7 +46,8 @@
    "aliases": [
     "Gruoch",
     "Macbeth's Wife",
-    "Lady M"
+    "Lady M",
+    "Lady Mac"
    ],
    "tier": 1
   },
@@ -177,7 +178,8 @@
    "answer": "Bottom",
    "aliases": [
     "Nick Bottom",
-    "Bottom the Weaver"
+    "Bottom the Weaver",
+    "Nick Bottom the weaver"
    ],
    "tier": 2
   },
@@ -185,7 +187,8 @@
    "answer": "Oberon",
    "aliases": [
     "King of the Fairies",
-    "Titania's husband"
+    "Titania's husband",
+    "Oberon King of the Fairies"
    ],
    "tier": 2
   },
@@ -196,7 +199,8 @@
     "Fairy Queen",
     "Tatiana",
     "Titiana",
-    "Oberon's wife"
+    "Oberon's wife",
+    "Titania Queen of the Fairies"
    ],
    "tier": 2
   },
@@ -1150,8 +1154,19 @@
   },
   {
    "answer": "The Bear",
+   "aliases": [
+    "Exit, pursued by a bear"
+   ],
    "tier": 3,
-   "lore": "Antigonus leaves the stage in The Winter's Tale by Shakespeare's most famous direction: 'Exit, pursued by a bear.'"
+   "lore": "Antigonus leaves the stage in The Winter's Tale by Shakespeare's most famous direction: 'Exit, pursued by a bear.'",
+   "lenient": [
+    {
+     "said": [
+      "Exit, pursued by a bear"
+     ],
+     "line": "A stage direction, but the bear it sends on is a character. The deep counts it. Counted."
+    }
+   ]
   },
   {
    "answer": "Antipholus",
@@ -1896,7 +1911,8 @@
    "answer": "Ferdinand",
    "aliases": [
     "King of Navarre",
-    "Ferdinand of Navarre"
+    "Ferdinand of Navarre",
+    "Navarre"
    ],
    "tier": 3
   },
@@ -2109,7 +2125,8 @@
   {
    "answer": "Emilia",
    "aliases": [
-    "Aemilia"
+    "Aemilia",
+    "Abbess"
    ],
    "tier": 3
   },
@@ -3291,6 +3308,9 @@
   },
   {
    "answer": "Abraham",
+   "aliases": [
+    "Abram"
+   ],
    "tier": 5
   },
   {
@@ -4598,7 +4618,8 @@
     "Mephistopheles",
     "Mephistophilis",
     "Tamburlaine",
-    "Barabas"
+    "Barabas",
+    "Jew of Malta"
    ],
    "reason": "Christopher Marlowe's, not Shakespeare's."
   },
@@ -4633,7 +4654,8 @@
    "answer": "Venus",
    "aliases": [
     "Adonis",
-    "Lucrece"
+    "Lucrece",
+    "Tarquin"
    ],
    "reason": "From one of his long poems, not a play."
   },
@@ -4743,7 +4765,8 @@
    "aliases": [
     "Judith Shakespeare",
     "Susanna Shakespeare",
-    "Judith Quiney"
+    "Judith Quiney",
+    "Judith"
    ],
    "reason": "Shakespeare's daughter, not one of his characters."
   },
@@ -4889,6 +4912,13 @@
     "Illyria"
    ],
    "reason": "A place, not a person."
+  },
+  {
+   "answer": "Lear's daughters",
+   "aliases": [
+    "King Lear's daughters"
+   ],
+   "reason": "Three of them. Name one: Goneril, Regan or Cordelia."
   }
  ],
  "section": "Word play"

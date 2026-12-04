@@ -6,15 +6,15 @@ Rules: Any car brand, past or present. Model names, like the Mustang, don't coun
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (433 answers)
+## Accepted now (444 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (9)
 
-- Ford — Ford Motor Company | Ford Motor Co | Ford Falcon | Ford Ranger | Ford Mustang | Ford Territory | Ford Focus | Ford Fiesta | Ford Everest | Ford Escape | Ford Mondeo | Ford Laser | Ford Cortina | Ford Escort | Ford Capri | Ford F-150 | Ford Model T | Ford Transit | Ford Fairlane | Ford Fairmont | Ford GT | Ford Bronco | Ford Puma | Ford Explorer | Ford Thunderbird | Ford ute
-- Toyota — Toyota Motor | Toyoda | Yota | Toyota Motor Corporation | Toyota Hilux | Toyota Corolla | Toyota Camry | Toyota LandCruiser | Toyota Prado | Toyota RAV4 | Toyota Kluger | Toyota Yaris | Toyota Prius | Toyota Supra | Toyota Celica | Toyota 86 | Toyota HiAce | Toyota Aurion | Toyota Tarago | Toyota Echo | Toyota Crown | Toyota Cressida | Toyota Corona | Toyota C-HR | Toyota Fortuner | Toyota MR2 | Toyota ute
-- BMW — Beemer | Bimmer | Beamer | Bayerische Motoren Werke | Bavarian Motor Works | BMW 3 Series | BMW 5 Series | BMW X5 | BMW X3 | BMW M3 | BMW M5
+- Ford — Ford Motor Company | Ford Motor Co | Ford Falcon | Ford Ranger | Ford Mustang | Ford Territory | Ford Focus | Ford Fiesta | Ford Everest | Ford Escape | Ford Mondeo | Ford Laser | Ford Cortina | Ford Escort | Ford Capri | Ford F-150 | Ford Model T | Ford Transit | Ford Fairlane | Ford Fairmont | Ford GT | Ford Bronco | Ford Puma | Ford Explorer | Ford Thunderbird | Ford ute | Ford Australia | Ford Motor Company of Australia
+- Toyota — Toyota Motor | Toyoda | Yota | Toyota Motor Corporation | Toyota Hilux | Toyota Corolla | Toyota Camry | Toyota LandCruiser | Toyota Prado | Toyota RAV4 | Toyota Kluger | Toyota Yaris | Toyota Prius | Toyota Supra | Toyota Celica | Toyota 86 | Toyota HiAce | Toyota Aurion | Toyota Tarago | Toyota Echo | Toyota Crown | Toyota Cressida | Toyota Corona | Toyota C-HR | Toyota Fortuner | Toyota MR2 | Toyota ute | Toyota Australia | TRD | Toyota Racing Development | Gazoo Racing | Toyota Gazoo Racing | GR
+- BMW — Beemer | Bimmer | Beamer | Bayerische Motoren Werke | Bavarian Motor Works | BMW 3 Series | BMW 5 Series | BMW X5 | BMW X3 | BMW M3 | BMW M5 | BMW Isetta
 - Mercedes-Benz — Mercedes | Merc | Benz | AMG | Mercedes-AMG | Daimler-Benz | Merc Benz | Mercedes-Benz A-Class | Mercedes-Benz C-Class | Mercedes-Benz E-Class | Mercedes-Benz S-Class | Mercedes-Benz G-Wagon | Mercedes-Benz Sprinter | Mercedes A-Class | Mercedes C-Class | Mercedes E-Class | Mercedes S-Class | Mercedes G-Wagon | Mercedes Sprinter | Merc A-Class | Merc C-Class | Merc E-Class | Merc S-Class | Merc G-Wagon | Merc Sprinter
 - Volkswagen — VW | Vee-Dub | V-Dub | Volksy | Volkswagen AG | Volkswagen Golf | Volkswagen Polo | Volkswagen Beetle | Volkswagen Kombi | Volkswagen Passat | Volkswagen Tiguan | Volkswagen Amarok | Volkswagen Touareg | Volkswagen Jetta | Volkswagen Transporter | VW Golf | VW Polo | VW Beetle | VW Kombi | VW Passat | VW Tiguan | VW Amarok | VW Touareg | VW Jetta | VW Transporter
 - Honda — Hond | Honda Motor | Honda Motor Company | Honda Civic | Honda Accord | Honda CR-V | Honda Jazz | Honda HR-V | Honda Odyssey | Honda NSX | Honda Integra | Honda Prelude
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (35)
 
-- Nissan — Nissan Motor | Nissan Motor Company | Nissan Patrol | Nissan Navara | Nissan X-Trail | Nissan Qashqai | Nissan Pulsar | Nissan Skyline | Nissan GT-R | Nissan Micra | Nissan Juke | Nissan Leaf | Nissan Pathfinder | Nissan 350Z | Nissan Silvia | Nissan Dualis
+- Nissan — Nissan Motor | Nissan Motor Company | Nissan Patrol | Nissan Navara | Nissan X-Trail | Nissan Qashqai | Nissan Pulsar | Nissan Skyline | Nissan GT-R | Nissan Micra | Nissan Juke | Nissan Leaf | Nissan Pathfinder | Nissan 350Z | Nissan Silvia | Nissan Dualis | Nissan Australia | Nismo
 - Porsche — Porsh | Porsche 911 | Porsche Cayenne | Porsche Boxster | Porsche Macan | Porsche Taycan | Porsche Cayman | Porsche Carrera
 - Lamborghini — Lambo | Lamborghini Countach | Lamborghini Aventador | Lamborghini Huracan | Lamborghini Diablo | Lamborghini Urus | Lamborghini Miura
 - Chevrolet — Chevy | Chev | Chevvy | Chevrolet Camaro | Chevrolet Corvette | Chevrolet Silverado | Chevrolet Impala | Chevrolet Bel Air | Chevy Camaro | Chevy Corvette | Chevy Silverado | Chevy Impala | Chevy Bel Air
@@ -41,11 +41,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bentley
 - Aston Martin — Aston | Aton | Ason | Asto | Aston Martin DB5 | Aston Martin DB9 | Aston Martin Vantage
 - Mini — Mini Cooper | BMW Mini | Mini Minor | Mini Moke | Mini Countryman
-- Subaru — Subie | Subaroo | Subaru WRX | Subaru Forester | Subaru Outback | Subaru Impreza | Subaru Liberty | Subaru XV | Subaru Crosstrek | Subaru BRZ | Subaru Brumby
-- Mitsubishi — Mitsi | Mitsu | Mitsy | Mitsubishi Motors | Mitsubishi Lancer | Mitsubishi Triton | Mitsubishi Pajero | Mitsubishi Outlander | Mitsubishi Magna | Mitsubishi ASX | Mitsubishi Mirage | Mitsubishi Evo | Mitsubishi Sigma | Mitsubishi Colt
+- Subaru — Subie | Subaroo | Subaru WRX | Subaru Forester | Subaru Outback | Subaru Impreza | Subaru Liberty | Subaru XV | Subaru Crosstrek | Subaru BRZ | Subaru Brumby | STI | Subaru Tecnica International
+- Mitsubishi — Mitsi | Mitsu | Mitsy | Mitsubishi Motors | Mitsubishi Lancer | Mitsubishi Triton | Mitsubishi Pajero | Mitsubishi Outlander | Mitsubishi Magna | Mitsubishi ASX | Mitsubishi Mirage | Mitsubishi Evo | Mitsubishi Sigma | Mitsubishi Colt | Mitsubishi Australia | Ralliart
 - Lexus — Lexus IS | Lexus RX | Lexus LFA
 - Jeep — Jeep Wrangler | Jeep Cherokee | Jeep Grand Cherokee | Jeep Compass | Jeep Gladiator
-- Vauxhall
+- Vauxhall — Vauxhall Motors
 - Citroën — Citroën 2CV | Citroën DS | Citroën C3
 - Maserati
 - Bugatti — Buggati | Buggatti | Bugatti Veyron | Bugatti Chiron
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Buick — Buic
 - GMC
 - Lincoln
-- Chrysler — Chrysler Valiant | Chrysler 300C | Chrysler 300
+- Chrysler — Chrysler Valiant | Chrysler 300C | Chrysler 300 | Chrysler Australia
 - Ram — Ram Trucks
 - Infiniti
 - Acura
@@ -86,12 +86,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Proton — Roton | Poton | Priton | Riton
 - Tata — Tata Motors
 - Mahindra — Mahindra & Mahindra
-- Holden — Holden Commodore | Holden Monaro | Holden Torana | Holden Kingswood | Holden ute | Holden Barina | Holden Astra | Holden Cruze | Holden Colorado | Holden Captiva | Holden Gemini | Holden Camira | Holden Statesman | Holden Caprice | Holden Rodeo | Holden Sandman | Holden Calais | Holden Trax
+- Holden — Holden Commodore | Holden Monaro | Holden Torana | Holden Kingswood | Holden ute | Holden Barina | Holden Astra | Holden Cruze | Holden Colorado | Holden Captiva | Holden Gemini | Holden Camira | Holden Statesman | Holden Caprice | Holden Rodeo | Holden Sandman | Holden Calais | Holden Trax | Holden HQ | GM Holden | GMH | General Motors-Holden
 - Pontiac — Pontiac GTO | Pontiac Firebird | Pontiac Trans Am
 - Hummer — Hummer H1 | Hummer H2
 - Daihatsu
 - Isuzu — Isuzu D-Max | Isuzu MU-X | Isuzu ute
-- Rover
+- Rover — Rover SD1 | Rover P5 | Rover P6
 - Triumph
 - Morgan
 - TVR
@@ -107,7 +107,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Datsun — Datsun 120Y | Datsun 240Z | Datsun 180B | Datsun 1600 | Datsun 260Z
 - SsangYong — KGM | KG Mobility
 - Scion
-- Austin — Austin Mini | Austin 7 | Austin Seven
+- Austin — Austin Mini | Austin 7 | Austin Seven | Austin Metro | Austin Maestro | Austin Montego | Austin Allegro | Austin Princess
 
 ### Tier 4: obscure (67)
 
@@ -179,7 +179,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - LDV — Leyland DAF Vans | LDV Maxus
 - Brabham — Brabham Automotive
 
-### Tier 5: expert (273)
+### Tier 5: expert (284)
 
 - Sunbeam
 - Humber
@@ -199,7 +199,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - ZiL — ZiS
 - UAZ
 - DAF
-- Hindustan — Hindustan Motors
+- Hindustan — Hindustan Motors | Hindustan Ambassador
 - Saleen
 - Hennessey
 - Vector
@@ -427,7 +427,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Excalibur
 - Foton — Foton Motor
 - FPV — Ford Performance Vehicles
-- Lightburn — Lightburn Zeta
+- Lightburn — Lightburn Zeta | Zeta
 - Hartnett
 - Australian Six — Aussie Six
 - Purvis — Purvis Eureka
@@ -454,6 +454,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - PRB
 - Alpha Sports
 - Kaditcha
+- Tickford — Ford Tickford
+- Walkinshaw — Walkinshaw Automotive
+- HRG — HRG Engineering
+- Albion — Albion Motors
+- Thornycroft
+- Dennis — Dennis Brothers
+- Guy — Guy Motors
+- Trojan
+- Zündapp
+- Goliath
+- Stoewer
 
 ### Tier 6: rare jackpots (3)
 
@@ -465,14 +476,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Mustang | Corvette | Beetle | Golf | Civic | Corolla | Model T | Model S | Prius | Camaro | Fiesta | Focus | Escort | Cortina | Capri | Mondeo | Astra | Corsa | Clio | Polo | Panda | Punto | Twingo | Micra | Qashqai | Land Cruiser | Hilux | F-150 | Charger | Challenger | Wrangler | Thunderbird | Countach | Diablo | Aventador | Veyron | Chiron | Enzo | Testarossa | Passat | Jetta | Cayenne | Countryman | Model 3 | Model Y | Model X | Cybertruck | Accord | Camry | Altima | Sentra | Leaf | Skyline | GT-R | Supra | RAV4 | CR-V | Outback | Impreza | Lancer | Miata | MX-5 | Boxster | Cayman | Macan | Defender | Discovery | Evoque | Silverado | Tahoe | Suburban | Escalade | Navigator | Explorer | Bronco | Ranger | Transit | Kuga | Zafira | Insignia | Vectra | Cavalier | Megane | Scenic | Laguna | 2CV | Octavia | Fabia | Ibiza | Juke | Almera | Yaris | Aygo | Celica | Tundra | Tacoma | Odyssey | Jazz | Prelude | NSX | E-Type | F-Type | Huracan | Urus | Gallardo | Murcielago | Miura | LaFerrari | F40 | GT40 | DB5 | Vantage | Phantom | Silver Ghost | Bentayga | Viper | Durango | Cherokee | Impala | Malibu | Bel Air | El Camino | Firebird | Trans Am | Spitfire | Allegro | Anglia | Esprit | Elise | Cobra | Commodore | Falcon | Kingswood | Monaro | Torana | Kombi | Barina | Cruze | Territory | Triton | Navara | Patrol | Pajero | Magna | Swift | Jimny | WRX | Forester | Kluger | Prado | Tarago | CX-5 | RX-7 | Silvia | Pulsar | X-Trail | i30 | Tucson | Santa Fe | Sportage | Cerato | Rio | Carnival | Stinger | Captiva | Colorado | D-Max | BT-50 | Amarok | Maloo | Statesman | Caprice | Camira | Fairlane | Fairmont | Festiva | Hiace | Brumby | Tiguan | Outlander | Liberty | MU-X | Sorento | 911 | Ghost | Sandman | P76 | Gemini | Bluebird | Corona | Crown | Cressida | MR2 | Troopy | Troop Carrier | LTD | GTS | GT-HO | Falcon GT | XY GT | XY Falcon | A9X | Brock Commodore | Kingswood ute | Landcruiser ute | Vanguard | Everest | Escape | Seltos | Picanto | HR-V | Pathfinder | Dualis | ASX | Mirage | XV | Crosstrek | BRZ | Touareg | Transporter | Taycan | Carrera | GTO | Aurion | Fortuner | Baleno | Ignis | Compass | Gladiator | Integra | Koleos | Jolion — "A model, not a make of car."
+- Mustang | Corvette | Beetle | Golf | Civic | Corolla | Model T | Model S | Prius | Camaro | Fiesta | Focus | Escort | Cortina | Capri | Mondeo | Astra | Corsa | Clio | Polo | Panda | Punto | Twingo | Micra | Qashqai | Land Cruiser | Hilux | F-150 | Charger | Challenger | Wrangler | Thunderbird | Countach | Diablo | Aventador | Veyron | Chiron | Enzo | Testarossa | Passat | Jetta | Cayenne | Countryman | Model 3 | Model Y | Model X | Cybertruck | Accord | Camry | Altima | Sentra | Leaf | Skyline | GT-R | Supra | RAV4 | CR-V | Outback | Impreza | Lancer | Miata | MX-5 | Boxster | Cayman | Macan | Defender | Discovery | Evoque | Silverado | Tahoe | Suburban | Escalade | Navigator | Explorer | Bronco | Ranger | Transit | Kuga | Zafira | Insignia | Vectra | Cavalier | Megane | Scenic | Laguna | 2CV | Octavia | Fabia | Ibiza | Juke | Almera | Yaris | Aygo | Celica | Tundra | Tacoma | Odyssey | Jazz | Prelude | NSX | E-Type | F-Type | Huracan | Urus | Gallardo | Murcielago | Miura | LaFerrari | F40 | GT40 | DB5 | Vantage | Phantom | Silver Ghost | Bentayga | Viper | Durango | Cherokee | Impala | Malibu | Bel Air | El Camino | Firebird | Trans Am | Spitfire | Allegro | Anglia | Esprit | Elise | Cobra | Commodore | Falcon | Kingswood | Monaro | Torana | Kombi | Barina | Cruze | Territory | Triton | Navara | Patrol | Pajero | Magna | Swift | Jimny | WRX | Forester | Kluger | Prado | Tarago | CX-5 | RX-7 | Silvia | Pulsar | X-Trail | i30 | Tucson | Santa Fe | Sportage | Cerato | Rio | Carnival | Stinger | Captiva | Colorado | D-Max | BT-50 | Amarok | Maloo | Statesman | Caprice | Camira | Fairlane | Fairmont | Festiva | Hiace | Brumby | Tiguan | Outlander | Liberty | MU-X | Sorento | 911 | Ghost | Sandman | P76 | Gemini | Bluebird | Corona | Crown | Cressida | MR2 | Troopy | Troop Carrier | LTD | GTS | GT-HO | Falcon GT | XY GT | XY Falcon | A9X | Brock Commodore | Kingswood ute | Landcruiser ute | Vanguard | Everest | Escape | Seltos | Picanto | HR-V | Pathfinder | Dualis | ASX | Mirage | XV | Crosstrek | BRZ | Touareg | Transporter | Taycan | Carrera | GTO | Aurion | Fortuner | Baleno | Ignis | Compass | Gladiator | Integra | Koleos | Jolion | Ambassador | HQ | Maestro | Montego — "A model, not a make of car."
 - General Motors | GM | Stellantis | Volkswagen Group | Hyundai Motor Group | Jaguar Land Rover | JLR | British Leyland | Fiat Chrysler | FCA | Fiat Chrysler Automobiles | Groupe PSA | PSA Group | Renault-Nissan Alliance | British Motor Corporation | Rootes Group | SAIC | Daimler AG | Mercedes-Benz Group | Geely Holding | BMC | Rootes | PSA | VAG | VW Group | BMW Group — "A carmaking group, not a make. Name one of its brands."
 - Harley-Davidson | Ducati | Yamaha | Kawasaki | Royal Enfield | Indian | Norton | Vespa | Aprilia | MV Agusta | Moto Guzzi | Husqvarna | Buell | Harley — "Motorcycles, not cars."
-- Scania | MAN | Iveco | Kenworth | Peterbilt | Mack | Freightliner | KamAZ | Fuso | UD Trucks | Western Star — "Trucks and buses, not cars."
+- Scania | MAN | Iveco | Kenworth | Peterbilt | Mack | Freightliner | KamAZ | Fuso | UD Trucks | Western Star | ERF | Seddon Atkinson | Atkinson | Scammell | AEC | Leyland trucks | Karrier — "Trucks and buses, not cars."
 - Caterpillar | JCB | John Deere | Komatsu | Kubota | Massey Ferguson | New Holland | Bobcat — "Diggers and bulldozers, not cars."
 - Michelin | Pirelli | Goodyear | Bridgestone | Dunlop — "Tyres, not cars."
-- Herbie | KITT | Christine | General Lee | Batmobile | Lightning McQueen | Chitty Chitty Bang Bang | Ecto-1 | Bumblebee | Mystery Machine | Bluesmobile | Greased Lightning | Mach 5 — "A famous car, not a make. Name the maker."
-- Ute | Utes | SUV | Hatchback | Hatch | Station wagon | Wagon | 4WD | Four-wheel drive | 4x4 | Van | Car | Truck | Coupe | Convertible | People mover | Electric car | Limousine | Sports car | Race car | Racing car | Hot rod | Minivan | Pickup | Pickup truck | Campervan | Motorhome | Bus | Motorbike | Motorcycle — "A kind of car, not a make. Who built it?"
+- Herbie | KITT | Christine | General Lee | Batmobile | Lightning McQueen | Chitty Chitty Bang Bang | Ecto-1 | Bumblebee | Mystery Machine | Bluesmobile | Greased Lightning | Mach 5 | Interceptor | V8 Interceptor | Pursuit Special | Flintstones car | Eleanor — "A famous car, not a make. Name the maker."
+- Ute | Utes | SUV | Hatchback | Hatch | Station wagon | Wagon | 4WD | Four-wheel drive | 4x4 | Van | Car | Truck | Coupe | Convertible | People mover | Electric car | Limousine | Sports car | Race car | Racing car | Hot rod | Minivan | Pickup | Pickup truck | Campervan | Motorhome | Bus | Motorbike | Motorcycle | Roadster | Lorry | Muscle car | Supercar | Panel van — "A kind of car, not a make. Who built it?"
 - Boeing | Cessna | Lockheed Martin | Qantas — "Aircraft, not cars."
 - Castrol | BP | Mobil | Caltex | Ampol | Valvoline | Penrite — "Fuel and oil, not cars."
-- Hot Wheels | Matchbox | Scalextric | Tamiya | Micro Machines — "Toy cars. The deep wants the full-size kind."
+- Hot Wheels | Matchbox | Scalextric | Tamiya | Micro Machines | Corgi Toys | Dinky | Dinky Toys — "Toy cars. The deep wants the full-size kind."

@@ -110,10 +110,19 @@
    "aliases": [
     "C/1973 E1",
     "Kohoutek",
-    "Kohoutek comet"
+    "Kohoutek comet",
+    "Comet of the century"
    ],
    "tier": 2,
-   "lore": "Hyped in 1973 as the comet of the century, it fizzled, and its name became a byword for anticlimax."
+   "lore": "Hyped in 1973 as the comet of the century, it fizzled, and its name became a byword for anticlimax.",
+   "lenient": [
+    {
+     "said": [
+      "Comet of the century"
+     ],
+     "line": "Kohoutek was sold as the comet of the century in 1973, then fizzled. The deep counts it as Kohoutek. Counted."
+    }
+   ]
   },
   {
    "answer": "67P/Churyumov–Gerasimenko",
@@ -177,7 +186,9 @@
     "Encke",
     "Encke comet",
     "2P",
-    "Comet 2P"
+    "Comet 2P",
+    "Comet Encke-Backlund",
+    "Encke-Backlund"
    ],
    "tier": 2,
    "lore": "Returns every 3.3 years, more often than any other well-known comet."
@@ -252,7 +263,9 @@
     "Lovejoy comet",
     "Christmas comet",
     "Great Christmas Comet",
-    "Great Christmas Comet of 2011"
+    "Great Christmas Comet of 2011",
+    "Comet Q2 Lovejoy",
+    "Q2 Lovejoy"
    ],
    "tier": 3,
    "lore": "In 2011 one Comet Lovejoy dived through the Sun's outer atmosphere and, to astronomers' surprise, came out the other side."
@@ -291,7 +304,10 @@
     "C/1965 S1",
     "Great Comet of 1965",
     "Ikeya–Seki",
-    "Ikeya–Seki comet"
+    "Ikeya–Seki comet",
+    "Comet Ikeya",
+    "Ikeya",
+    "Comet Seki"
    ],
    "tier": 3,
    "lore": "A sungrazer of 1965 that passed so close to the Sun it could be seen in daylight, and then broke apart."
@@ -357,7 +373,8 @@
     "Comet 12P",
     "Comet Pons",
     "Mother of Dragons comet",
-    "Mother of Dragons"
+    "Mother of Dragons",
+    "Devil horns comet"
    ],
    "tier": 3,
    "lore": "Nicknamed the Devil Comet after outbursts in 2023 gave its cloud two horns. It was at its brightest in April 2024."
@@ -453,7 +470,9 @@
     "Giacobini–Zinner",
     "Giacobini–Zinner comet",
     "21P",
-    "Comet 21P"
+    "Comet 21P",
+    "Comet Giacobini",
+    "Giacobini"
    ],
    "tier": 4,
    "lore": "In 1985 it became the first comet visited by a spacecraft."
@@ -510,7 +529,8 @@
     "C/1956 R1",
     "Arend–Roland",
     "Arend–Roland comet",
-    "Great Comet of 1957"
+    "Great Comet of 1957",
+    "Comet Arend"
    ],
    "tier": 4
   },
@@ -519,7 +539,12 @@
    "aliases": [
     "C/1983 H1",
     "IRAS–Araki–Alcock",
-    "IRAS–Araki–Alcock comet"
+    "IRAS–Araki–Alcock comet",
+    "Araki",
+    "Alcock",
+    "Comet IRAS",
+    "Comet Alcock",
+    "Comet Araki"
    ],
    "tier": 4
   },
@@ -579,7 +604,9 @@
     "C/2006 M4",
     "SWAN",
     "SWAN comet",
-    "C/2025 F2"
+    "C/2025 F2",
+    "Comet R2 SWAN",
+    "R2 SWAN"
    ],
    "tier": 4
   },
@@ -599,7 +626,9 @@
     "C/2024 G3",
     "Comet C/2024 G3 (ATLAS)",
     "C/2024 G3 (ATLAS) comet",
-    "Great Comet of 2025"
+    "Great Comet of 2025",
+    "Comet G3 ATLAS",
+    "Comet ATLAS G3"
    ],
    "tier": 4,
    "lore": "Blazed in southern skies in January 2025, then crumbled after rounding the Sun."
@@ -730,7 +759,9 @@
     "Grigg–Skjellerup",
     "Grigg–Skjellerup comet",
     "26P",
-    "Comet 26P"
+    "Comet 26P",
+    "Skjellerup",
+    "Comet Skjellerup"
    ],
    "tier": 4,
    "lore": "The spacecraft Giotto flew past it in 1992, six years after visiting Halley's Comet."
@@ -1022,7 +1053,9 @@
     "Machholz",
     "Machholz comet",
     "96P",
-    "Comet 96P"
+    "Comet 96P",
+    "Machholz 1",
+    "Comet Machholz 1"
    ],
    "tier": 5
   },
@@ -1156,7 +1189,10 @@
     "Great Comet 1769",
     "1769 Great Comet",
     "Comet of 1769",
-    "1769 comet"
+    "1769 comet",
+    "Comet Messier",
+    "Messier",
+    "Messier comet"
    ],
    "tier": 5
   },
@@ -1567,7 +1603,12 @@
     "Herschel–Rigollet",
     "Herschel–Rigollet comet",
     "35P",
-    "Comet 35P"
+    "Comet 35P",
+    "Caroline Herschel",
+    "Comet Caroline",
+    "Comet Caroline Herschel",
+    "Caroline's comet",
+    "Comet Herschel"
    ],
    "tier": 5,
    "lore": "Found by Caroline Herschel in 1788. She discovered eight comets, and George III paid her a salary as an astronomer."
@@ -1657,7 +1698,10 @@
     "Honda–Mrkos–Pajdušáková",
     "Honda–Mrkos–Pajdušáková comet",
     "45P",
-    "Comet 45P"
+    "Comet 45P",
+    "Honda",
+    "Comet Honda",
+    "Pajdusakova"
    ],
    "tier": 5
   },
@@ -2016,6 +2060,31 @@
    "tier": 5
   },
   {
+   "answer": "Comet LONEOS",
+   "aliases": [
+    "LONEOS"
+   ],
+   "tier": 5,
+   "lore": "Named for the Lowell Observatory survey that found it, one of many."
+  },
+  {
+   "answer": "Comet Spacewatch",
+   "aliases": [
+    "Spacewatch"
+   ],
+   "tier": 5,
+   "lore": "Named for the Arizona survey that found it."
+  },
+  {
+   "answer": "Comet Wells",
+   "aliases": [
+    "Wells",
+    "C/1882 F1"
+   ],
+   "tier": 5,
+   "lore": "The bright comet of 1882 whose light first showed sodium."
+  },
+  {
    "answer": "Lexell's Comet",
    "aliases": [
     "Comet Lexell",
@@ -2107,7 +2176,9 @@
     "Comet tail",
     "Ion tail",
     "Dust tail",
-    "Anti-tail"
+    "Anti-tail",
+    "Nucleus",
+    "Comet nucleus"
    ],
    "reason": "Part of a comet, not a comet."
   },
@@ -2158,7 +2229,10 @@
     "Ultima Thule",
     "Quaoar",
     "Gonggong",
-    "Orcus"
+    "Orcus",
+    "Kuiper belt object",
+    "KBO",
+    "Trans-Neptunian object"
    ],
    "reason": "A dwarf planet or another icy world beyond Neptune, not a comet."
   },
@@ -2332,6 +2406,13 @@
     "Sputnik"
    ],
    "reason": "Something else in the sky, not a comet."
+  },
+  {
+   "answer": "Centaur",
+   "aliases": [
+    "Centaurs"
+   ],
+   "reason": "A class of icy bodies between Jupiter and Neptune, not a comet's name. One centaur does count, by its own name."
   }
  ],
  "section": "Starters"

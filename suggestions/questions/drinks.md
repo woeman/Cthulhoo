@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Water — Tap water | Mineral water | Sparkling water | Soda water | Bottled water | H2O | Aqua
 - Milk — Chocolate milk | Flavoured milk | Strawberry milk | Iced chocolate | Hot chocolate | Milo | Cocoa
-- Coffee — Latte | Cappuccino | Flat white | Espresso | Long black | Iced coffee | Mocha | Expresso | Café solo | Caffè espresso | Shot of espresso | Single espresso | Single shot | Espresso shot | Shot of coffee | Coffee shot | Single shot espresso | Shot | Italian coffee | Caffè latte | Café latte | Oat latte | Oat milk latte | Soy latte | Skinny latte | Soy milk latte | Almond latte | Almond milk latte | Skim latte | Skim milk latte | Coconut latte | Coconut milk latte | Macadamia latte | Macadamia milk latte | Lactose free latte | Full cream latte | Decaf latte | Large latte | Small latte | Regular latte | Medium latte | Strong latte | Weak latte | Double shot latte | Extra hot latte | Hot latte | Takeaway latte | Half strength latte | Latty | Lattay | Latay | Lahtay | Three quarter latte | 3/4 latte | Cappucino | Capuccino | Cappa | Wet cappuccino | Dry cappuccino | Caramel cappuccino | Soy cappuccino | Soy milk cappuccino | Oat cappuccino | Oat milk cappuccino | Almond cappuccino | Almond milk cappuccino | Skim cappuccino | Skim milk cappuccino | Skinny cappuccino | Coconut cappuccino | Coconut milk cappuccino | Macadamia cappuccino | Macadamia milk cappuccino | Lactose free cappuccino | Full cream cappuccino | Decaf cappuccino | Large cappuccino | Small cappuccino | Regular cappuccino | Medium cappuccino | Strong cappuccino | Weak cappuccino | Double shot cappuccino | Extra hot cappuccino | Hot cappuccino | Takeaway cappuccino | Half strength cappuccino | Cap | Soy cap | Skinny cap | Almond cap | Oat cap | Skim cap | Cuppachino | Cuppaccino | Capaccino | Mugaccino | Mugachino | Muggachino | Flattie | Soy flat white | Soy milk flat white | Oat flat white | Oat milk flat white | Almond flat white | Almond milk flat white | Skim flat white | Skim milk flat white | Skinny flat white | Coconut flat white | Coconut milk flat white | Macadamia flat white | Macadamia milk flat white | Lactose free flat white | Full cream flat white | Decaf flat white | Large flat white | Small flat white | Regular flat white | Medium flat white | Strong flat white | Weak flat white | Double shot flat white | Extra hot flat white | Hot flat white | Takeaway flat white | Half strength flat white | Flat | Flatty | Soy flattie | Oat flattie | Café mocha | Caffè mocha | Mochaccino | Mocha latte | Hot mocha | Mocha coffee | Mocha cappuccino | Soy mocha | Oat mocha | Almond mocha | Skim mocha | Skinny mocha | Decaf mocha | Large mocha | Small mocha | Strong mocha | Moka | Choc coffee | Chocolate coffee | Cocoa coffee | Hot chocolate with coffee | Hot chocolate with a shot | Coffee hot chocolate | Mocachino | Mochachino | Mocaccino | Moccachino | Milo coffee | Coffee Milo | Milo with a shot | Ice coffee | Iced | Café glacé | Cold coffee | Farmers Union Iced Coffee | Farmers Union | FUIC | Dare Iced Coffee | Dare | Ice Break | Oak Iced Coffee | Big M Iced Coffee | Barista Bros | Pauls Iced Coffee | Masters Iced Coffee | Norco Iced Coffee | Iced coffee milk | Carton iced coffee | Japanese iced coffee | Tall black
+- Coffee — Latte | Cappuccino | Flat white | Espresso | Long black | Iced coffee | Mocha | Expresso | Café solo | Caffè espresso | Shot of espresso | Single espresso | Single shot | Espresso shot | Shot of coffee | Coffee shot | Single shot espresso | Shot | Italian coffee | Un caffè | Caffè normale | Caffè latte | Café latte | Oat latte | Oat milk latte | Soy latte | Skinny latte | Soy milk latte | Almond latte | Almond milk latte | Skim latte | Skim milk latte | Coconut latte | Coconut milk latte | Macadamia latte | Macadamia milk latte | Lactose free latte | Full cream latte | Decaf latte | Large latte | Small latte | Regular latte | Medium latte | Strong latte | Weak latte | Double shot latte | Extra hot latte | Hot latte | Takeaway latte | Half strength latte | Latty | Lattay | Latay | Lahtay | Three quarter latte | 3/4 latte | Long latte | Bowl latte | Bowl of latte | Latte bowl | Cappucino | Capuccino | Cappa | Wet cappuccino | Dry cappuccino | Caramel cappuccino | Soy cappuccino | Soy milk cappuccino | Oat cappuccino | Oat milk cappuccino | Almond cappuccino | Almond milk cappuccino | Skim cappuccino | Skim milk cappuccino | Skinny cappuccino | Coconut cappuccino | Coconut milk cappuccino | Macadamia cappuccino | Macadamia milk cappuccino | Lactose free cappuccino | Full cream cappuccino | Decaf cappuccino | Large cappuccino | Small cappuccino | Regular cappuccino | Medium cappuccino | Strong cappuccino | Weak cappuccino | Double shot cappuccino | Extra hot cappuccino | Hot cappuccino | Takeaway cappuccino | Half strength cappuccino | Cap | Soy cap | Skinny cap | Almond cap | Oat cap | Skim cap | Cuppachino | Cuppaccino | Capaccino | Mugaccino | Mugachino | Muggachino | Flattie | Soy flat white | Soy milk flat white | Oat flat white | Oat milk flat white | Almond flat white | Almond milk flat white | Skim flat white | Skim milk flat white | Skinny flat white | Coconut flat white | Coconut milk flat white | Macadamia flat white | Macadamia milk flat white | Lactose free flat white | Full cream flat white | Decaf flat white | Large flat white | Small flat white | Regular flat white | Medium flat white | Strong flat white | Weak flat white | Double shot flat white | Extra hot flat white | Hot flat white | Takeaway flat white | Half strength flat white | Flat | Flatty | Soy flattie | Oat flattie | Short white | Café mocha | Caffè mocha | Mochaccino | Mocha latte | Hot mocha | Mocha coffee | Mocha cappuccino | Soy mocha | Oat mocha | Almond mocha | Skim mocha | Skinny mocha | Decaf mocha | Large mocha | Small mocha | Strong mocha | Moka | Choc coffee | Chocolate coffee | Cocoa coffee | Hot chocolate with coffee | Hot chocolate with a shot | Coffee hot chocolate | Mocachino | Mochachino | Mocaccino | Moccachino | Milo coffee | Coffee Milo | Milo with a shot | Ice coffee | Iced | Café glacé | Cold coffee | Farmers Union Iced Coffee | Farmers Union | FUIC | Dare Iced Coffee | Dare | Ice Break | Oak Iced Coffee | Big M Iced Coffee | Barista Bros | Pauls Iced Coffee | Masters Iced Coffee | Norco Iced Coffee | Iced coffee milk | Carton iced coffee | Japanese iced coffee | Breaka iced coffee | Moove iced coffee | Moove coffee | Big M | Breaka | Tall black
 - Tea — Cup of tea | Cuppa | Green tea | Black tea | Iced tea | Chai | Herbal tea | Green | Chinese green tea | Japanese green tea | Lu cha | Black | Hong cha | Hong cha tea | Kocha | Masala chai | Chai tea | Chai latte | Masala tea | Indian chai | Cutting chai | Dirty chai | Masala chai tea | Chai latte tea | Indian chai tea | Cutting chai tea | Dirty chai tea | Herbal | Herbal infusion | Tisane | Infusion | Herb tea | Herbal infusion tea | Tisane tea | Infusion tea | Ice tea | Lemon iced tea | Peach iced tea | Arizona Iced Tea | Arizona Ice Tea | Arizona tea | Lipton Ice Tea | Lipton Iced Tea | Nestea Iced Tea
 - Juice — Orange juice | OJ | Apple juice | Fruit juice | Pineapple juice | Grape juice | Cranberry juice | Tomato juice | Juice box
 - Coke — Coca-Cola | Cola | Pepsi | Diet Coke | Coke Zero
@@ -79,12 +79,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Turkish coffee — Türk kahvesi | Turkish | Ibrik coffee | Cezve coffee | Serbian coffee | Domaća kafa | Balkan coffee
 - Cold brew — Cold-brew coffee | Cold brewed coffee | Sweet cream cold brew | Vanilla sweet cream cold brew | Cold press | Cold press coffee | Cold foam cold brew
 - Affogato — Affogato al caffè | Afagato | Coffee with ice cream | Ice cream coffee | Espresso with ice cream | Ice cream with espresso | Coffee over ice cream
-- Ristretto — Café serré | Double ristretto
+- Ristretto — Café serré | Double ristretto | Caffè ristretto
 - Lungo — Caffè lungo | Café allongé | Allongé
-- Doppio — Double espresso | Double shot
+- Doppio — Double espresso | Double shot | Caffè doppio
 - Piccolo — Piccolo latte
 - Latte macchiato — Vanilla macchiato | Hazelnut macchiato | Iced macchiato
-- White coffee — Coffee with milk | Milky coffee | White | Ipoh white coffee | Coffee with cream | Coffee and cream | Coffee and milk | Coffee with milk and sugar | White with one | White with two | White with sugar | White and one | White and two | Milk and two sugars | Milk and one sugar | Milk and sugar | Milk no sugar | Milk coffee
+- White coffee — Coffee with milk | Milky coffee | White | Ipoh white coffee | Coffee with cream | Coffee and cream | Coffee and milk | Coffee with milk and sugar | White with one | White with two | White with sugar | White and one | White and two | Milk and two sugars | Milk and one sugar | Milk and sugar | Milk no sugar | Milk coffee | Long white
 - Iced latte — Iced oat latte | Iced vanilla latte
 - Greek coffee — Ellinikos | Cypriot coffee | Greek | Cypriot
 - Vietnamese coffee — Vietnamese iced coffee | Cà phê sữa đá | Cà phê đá | Cà phê phin | Ca phe | Viet coffee | Vietnamese drip coffee | Vietnamese drip | Phin coffee | Vietnamese | Viet
@@ -419,14 +419,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 5: expert (900)
 
 - Cortadito
-- Café de olla
+- Café de olla — Spiced coffee
 - Café bombón — Café bonbon | Bombón
 - Café con hielo
 - Bicerin
 - Marocchino — Caffè marocchino
 - Einspänner
 - Wiener Melange — Melange
-- Shakerato — Caffè shakerato | Shaken espresso | Iced shaken espresso | Brown sugar oat shaken espresso | Brown sugar oat milk shaken espresso | Iced brown sugar oatmilk shaken espresso
+- Shakerato — Caffè shakerato | Shaken espresso | Iced shaken espresso | Brown sugar oat shaken espresso | Brown sugar oat milk shaken espresso | Iced brown sugar oatmilk shaken espresso | Espresso shakerato
 - Freddo espresso
 - Freddo cappuccino
 - Eiskaffee — Eiscafé | Coffee float | Iced coffee with ice cream | Float
@@ -442,13 +442,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mexican coffee — Mexican
 - Café royale — Coffee royale | Café royal | Royal coffee | Royale
 - Black Russian
-- Yuanyang — Yuenyeung | Kopi cham | Coffee with tea | Coffee tea | Tea coffee | Coffee and tea | Tea with coffee | Coffee milk tea | Coffee bubble tea | Coffee boba
+- Yuanyang — Yuenyeung | Kopi cham | Coffee with tea | Coffee tea | Tea coffee | Coffee and tea | Tea with coffee | Coffee milk tea | Coffee bubble tea | Coffee boba | Hong Kong milk tea coffee
 - Kopi — Kopi susu | Kopi peng | Kopi ais | Kopi tarik
 - Thai iced coffee — Oliang | Thai coffee | Thai ice coffee | Thai | Thai iced
 - Cowboy coffee — Cowboy
 - Percolated coffee — Percolator coffee | Percolator | Perc coffee | Perked coffee | Perc | Perked
 - Gibraltar
-- Magic
+- Magic — Melbourne magic
 - Half-caf
 - Double-double
 - Chicory coffee — Coffee and chicory | Café au lait with chicory | Chicory
@@ -458,7 +458,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hazelnut latte
 - Iced flat white
 - Frozen coffee — Blended coffee | Ice blended | Coffee Coolatta | Coffee smoothie | Coffee slushie | Coffee slushy | Frozen latte
-- Long macchiato — Long mac | Long mac topped up | Topped up long mac | Long macchiato topped up
+- Long macchiato — Long mac | Long mac topped up | Topped up long mac | Long macchiato topped up | Mac topped up
 - Toffee nut latte
 - Salted caramel latte
 - Bosnian coffee — Bosanska kahva | Bosnian
@@ -471,7 +471,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Iced Capp — Ice Capp
 - Armenian coffee — Soorj | Surj | Armenian
 - B-52
-- Mudslide
+- Mudslide — Frozen mudslide
 - Barraquito
 - Café del tiempo
 - Leche y leche
@@ -493,7 +493,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Caffè freddo
 - Keoke coffee — Keoke
 - Qishr
-- Buna — Jebena buna | Ethiopian coffee
+- Buna — Jebena buna | Ethiopian coffee | Ethiopian coffee ceremony
 - Cascara latte
 - Siphon coffee — Vacuum coffee | Syphon coffee | Siphon
 - Cold drip — Kyoto coffee | Dutch coffee | Kyoto-style cold drip

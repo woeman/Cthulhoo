@@ -6,7 +6,7 @@ Rules: Any named or numbered comet, from Halley's to the latest finds, including
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (175 answers)
+## Accepted now (178 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,11 +20,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Comet Hyakutake — C/1996 B2 | Great Comet of 1996 | Hyakutake | Hyakutake comet
 - Comet NEOWISE — C/2020 F3 | Great Comet of 2020 | NEOWISE | NEOWISE comet
-- Comet Kohoutek — C/1973 E1 | Kohoutek | Kohoutek comet
+- Comet Kohoutek — C/1973 E1 | Kohoutek | Kohoutek comet | Comet of the century
 - 67P/Churyumov–Gerasimenko — 67P | Comet 67P | Churyumov–Gerasimenko | Comet Churyumov–Gerasimenko | Churyumov | Chury | Rosetta's comet | Rubber duck comet | Comet 67P/Churyumov–Gerasimenko | 67P/Churyumov–Gerasimenko comet | Rubber duck | Rosetta comet | Comet Rosetta | Philae's comet
 - Comet ISON — C/2012 S1 | ISON | ISON comet
 - Comet Swift–Tuttle — 109P/Swift–Tuttle | Swift | Comet Swift | Swift–Tuttle | Swift–Tuttle comet | 109P | Comet 109P
-- Comet Encke — Encke's Comet | 2P/Encke | Encke | Encke comet | 2P | Comet 2P
+- Comet Encke — Encke's Comet | 2P/Encke | Encke | Encke comet | 2P | Comet 2P | Comet Encke-Backlund | Encke-Backlund
 - 'Oumuamua — 1I/'Oumuamua | 1I/2017 U1 | 1I | A/2017 U1 | C/2017 U1 | Comet 'Oumuamua | 'Oumuamua comet | Comet 1I | Oumoumoua | Omuamoa | Oumuamoa | Umuamua
 - Comet Tsuchinshan–ATLAS — C/2023 A3 | Tsuchinshan | Comet Tsuchinshan | Zijinshan–ATLAS | Great Comet of 2024 | Tsuchinshan–ATLAS | Tsuchinshan–ATLAS comet | Comet A3 | A3
 - 3I/ATLAS — C/2025 N1 | C/2025 N1 (ATLAS) | 3I | Comet 3I/ATLAS | 3I/ATLAS comet | Three I Atlas | Third interstellar object
@@ -32,15 +32,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 3: known to fans (14)
 
 - Comet McNaught — Great Comet of 2007 | C/2006 P1 | McNaught | McNaught comet
-- Comet Lovejoy — Great Comet of 2011 | C/2011 W3 | C/2014 Q2 | Lovejoy | Lovejoy comet | Christmas comet | Great Christmas Comet | Great Christmas Comet of 2011
+- Comet Lovejoy — Great Comet of 2011 | C/2011 W3 | C/2014 Q2 | Lovejoy | Lovejoy comet | Christmas comet | Great Christmas Comet | Great Christmas Comet of 2011 | Comet Q2 Lovejoy | Q2 Lovejoy
 - Tempel 1 — 9P/Tempel | Tempel | Comet Tempel | Temple 1 | Comet Temple | Comet Tempel 1 | Tempel 1 comet | 9P | Comet 9P | Deep Impact comet
 - Comet West — C/1975 V1 | Great Comet of 1976 | West | West comet
-- Comet Ikeya–Seki — C/1965 S1 | Great Comet of 1965 | Ikeya–Seki | Ikeya–Seki comet
+- Comet Ikeya–Seki — C/1965 S1 | Great Comet of 1965 | Ikeya–Seki | Ikeya–Seki comet | Comet Ikeya | Ikeya | Comet Seki
 - Comet Tempel–Tuttle — 55P/Tempel–Tuttle | Tempel–Tuttle | Tempel–Tuttle comet | 55P | Comet 55P
 - Comet Biela — Biela's Comet | 3D/Biela | Biela | Biela comet | 3D | Comet 3D
 - Donati's Comet — Comet Donati | Donati | C/1858 L1 | Great Comet of 1858
 - Comet Holmes — 17P/Holmes | Holmes | Holmes comet | 17P | Comet 17P
-- Comet Pons–Brooks — 12P/Pons–Brooks | Devil Comet | Devil's Comet | Horned comet | Pons–Brooks | Pons–Brooks comet | 12P | Comet 12P | Comet Pons | Mother of Dragons comet | Mother of Dragons
+- Comet Pons–Brooks — 12P/Pons–Brooks | Devil Comet | Devil's Comet | Horned comet | Pons–Brooks | Pons–Brooks comet | 12P | Comet 12P | Comet Pons | Mother of Dragons comet | Mother of Dragons | Devil horns comet
 - 2I/Borisov — Borisov | Comet Borisov | C/2019 Q4 | 2I | Comet 2I/Borisov | 2I/Borisov comet
 - Comet PanSTARRS — C/2011 L4 | PanSTARRS | PanSTARRS comet
 - Comet ATLAS — C/2019 Y4 | ATLAS | ATLAS comet
@@ -51,21 +51,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Comet Wild 2 — 81P/Wild | Comet Wild | Wild | Vilt 2 | Wild 2 | Wild 2 comet | 81P | Comet 81P
 - Comet Hartley 2 — 103P/Hartley | Hartley | Comet Hartley | Hartley 2 | Hartley 2 comet | 103P | Comet 103P
 - Comet Borrelly — 19P/Borrelly | Borrelly | Borrelly comet | 19P | Comet 19P
-- Comet Giacobini–Zinner — 21P/Giacobini–Zinner | Giacobini–Zinner | Giacobini–Zinner comet | 21P | Comet 21P
+- Comet Giacobini–Zinner — 21P/Giacobini–Zinner | Giacobini–Zinner | Giacobini–Zinner comet | 21P | Comet 21P | Comet Giacobini | Giacobini
 - Comet Wirtanen — 46P/Wirtanen | Wirtanen | Wirtanen comet | 46P | Comet 46P
 - Schwassmann–Wachmann 1 — 29P/Schwassmann–Wachmann | Comet Schwassmann–Wachmann 1 | Schwassmann–Wachmann 1 comet | 29P | Comet 29P | Schwassmann–Wachmann | Comet Schwassmann–Wachmann
 - Schwassmann–Wachmann 3 — 73P/Schwassmann–Wachmann | Comet Schwassmann–Wachmann 3 | Schwassmann–Wachmann 3 comet | 73P | Comet 73P
 - Comet Bennett — C/1969 Y1 | Bennett | Bennett comet | Great Comet of 1970
-- Comet Arend–Roland — C/1956 R1 | Arend–Roland | Arend–Roland comet | Great Comet of 1957
-- Comet IRAS–Araki–Alcock — C/1983 H1 | IRAS–Araki–Alcock | IRAS–Araki–Alcock comet
+- Comet Arend–Roland — C/1956 R1 | Arend–Roland | Arend–Roland comet | Great Comet of 1957 | Comet Arend
+- Comet IRAS–Araki–Alcock — C/1983 H1 | IRAS–Araki–Alcock | IRAS–Araki–Alcock comet | Araki | Alcock | Comet IRAS | Comet Alcock | Comet Araki
 - Comet Elenin — C/2010 X1 | Elenin | Elenin comet
 - Comet Siding Spring — C/2013 A1 | Siding Spring | Siding Spring comet
 - Comet Leonard — C/2021 A1 | Leonard | Leonard comet
 - Comet Nishimura — C/2023 P1 | Nishimura | Nishimura comet
 - Comet Lemmon — C/2025 A6 | C/2012 F6 | Lemmon | Lemmon comet
-- Comet SWAN — C/2025 R2 | C/2020 F8 | C/2006 M4 | SWAN | SWAN comet | C/2025 F2
+- Comet SWAN — C/2025 R2 | C/2020 F8 | C/2006 M4 | SWAN | SWAN comet | C/2025 F2 | Comet R2 SWAN | R2 SWAN
 - Comet MAPS — C/2026 A1 | MAPS | MAPS comet
-- C/2024 G3 (ATLAS) — C/2024 G3 | Comet C/2024 G3 (ATLAS) | C/2024 G3 (ATLAS) comet | Great Comet of 2025
+- C/2024 G3 (ATLAS) — C/2024 G3 | Comet C/2024 G3 (ATLAS) | C/2024 G3 (ATLAS) comet | Great Comet of 2025 | Comet G3 ATLAS | Comet ATLAS G3
 - Comet Bernardinelli–Bernstein — C/2014 UN271 | Comet BB | Bernardinelli–Bernstein | Bernardinelli–Bernstein comet | Mega comet
 - Great Comet of 1577 — C/1577 V1 | Tycho's Comet | Great Comet 1577 | 1577 Great Comet | Comet of 1577 | 1577 comet
 - Great Comet of 1680 — Kirch's Comet | Newton's Comet | C/1680 V1 | Great Comet 1680 | 1680 Great Comet | Comet of 1680 | 1680 comet | Comet Kirch | Kirch | Kirch's
@@ -74,12 +74,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Great Comet of 1861 — Tebbutt's Comet | Comet Tebbutt | C/1861 J1 | Great Comet 1861 | 1861 Great Comet | Comet of 1861 | 1861 comet | Tebbutt | Tebbutt's
 - Great Comet of 1882 — Great September Comet | C/1882 R1 | Great Comet 1882 | 1882 Great Comet | Comet of 1882 | 1882 comet | Great September
 - Great January Comet of 1910 — Daylight Comet | Great Comet of 1910 | C/1910 A1 | Great Comet 1910 | 1910 Great Comet | Comet of 1910 | 1910 comet | Great January Comet | Great Daylight Comet | Great January
-- Comet Grigg–Skjellerup — 26P/Grigg–Skjellerup | Grigg–Skjellerup | Grigg–Skjellerup comet | 26P | Comet 26P
+- Comet Grigg–Skjellerup — 26P/Grigg–Skjellerup | Grigg–Skjellerup | Grigg–Skjellerup comet | 26P | Comet 26P | Skjellerup | Comet Skjellerup
 - Chiron — 95P/Chiron | 2060 Chiron | Comet Chiron | Chiron comet | 95P | Comet 95P
 - C/2024 S1 (ATLAS) — C/2024 S1 | Comet C/2024 S1 | Comet C/2024 S1 (ATLAS) | C/2024 S1 (ATLAS) comet
 - C/2025 R3 (PanSTARRS) — C/2025 R3 | Comet C/2025 R3 | Comet C/2025 R3 (PanSTARRS) | C/2025 R3 (PanSTARRS) comet
 
-### Tier 5: expert (115)
+### Tier 5: expert (118)
 
 - Comet Mrkos — C/1957 P1 | Mrkos | Mrkos comet
 - Comet Seki–Lines — C/1962 C1 | Seki–Lines | Seki–Lines comet | Great Comet of 1962
@@ -107,7 +107,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Comet Garradd — C/2009 P1 | Garradd | Garradd comet
 - Comet Catalina — C/2013 US10 | Catalina | Catalina comet
 - Comet Johnson — C/2015 V2 | 48P/Johnson | Johnson | Johnson comet | 48P | Comet 48P
-- Comet Machholz — C/2004 Q2 | 96P/Machholz | Machholz | Machholz comet | 96P | Comet 96P
+- Comet Machholz — C/2004 Q2 | 96P/Machholz | Machholz | Machholz comet | 96P | Comet 96P | Machholz 1 | Comet Machholz 1
 - Comet Wierzchoś — C/2024 E1 | Wierzchoś | Wierzchoś comet
 - Comet Ikeya–Zhang — 153P/Ikeya–Zhang | Ikeya–Zhang | Ikeya–Zhang comet | 153P | Comet 153P
 - Comet SOHO — 322P/SOHO | SOHO comet | 322P | Comet 322P | SOHO
@@ -119,7 +119,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Great Comet of 1402 — C/1402 D1 | Great Comet 1402 | 1402 Great Comet | Comet of 1402 | 1402 comet
 - Great Comet of 1618 — C/1618 W1 | Great Comet 1618 | 1618 Great Comet | Comet of 1618 | 1618 comet
 - Great Comet of 1664 — C/1664 W1 | Great Comet 1664 | 1664 Great Comet | Comet of 1664 | 1664 comet
-- Great Comet of 1769 — Messier's Comet | C/1769 P1 | Great Comet 1769 | 1769 Great Comet | Comet of 1769 | 1769 comet
+- Great Comet of 1769 — Messier's Comet | C/1769 P1 | Great Comet 1769 | 1769 Great Comet | Comet of 1769 | 1769 comet | Comet Messier | Messier | Messier comet
 - Great Comet of 1807 — C/1807 R1 | Great Comet 1807 | 1807 Great Comet | Comet of 1807 | 1807 comet
 - Great Comet of 1819 — Tralles' Comet | C/1819 N1 | Great Comet 1819 | 1819 Great Comet | Comet of 1819 | 1819 comet | Comet Tralles | Tralles
 - Great Comet of 1823 — C/1823 Y1 | Great Comet 1823 | 1823 Great Comet | Comet of 1823 | 1823 comet
@@ -155,7 +155,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Comet Comas Solà — 32P/Comas Solà | Comas Solà | Comas Solà comet | 32P | Comet 32P
 - Comet Daniel — 33P/Daniel | Daniel | Daniel comet | 33P | Comet 33P
 - Comet Gale — 34D/Gale | Gale | Gale comet | 34D | Comet 34D
-- Comet Herschel–Rigollet — 35P/Herschel–Rigollet | Caroline Herschel's Comet | Herschel–Rigollet | Herschel–Rigollet comet | 35P | Comet 35P
+- Comet Herschel–Rigollet — 35P/Herschel–Rigollet | Caroline Herschel's Comet | Herschel–Rigollet | Herschel–Rigollet comet | 35P | Comet 35P | Caroline Herschel | Comet Caroline | Comet Caroline Herschel | Caroline's comet | Comet Herschel
 - Comet Whipple — 36P/Whipple | Whipple | Whipple comet | 36P | Comet 36P
 - Comet Forbes — 37P/Forbes | Forbes | Forbes comet | 37P | Comet 37P
 - Comet Stephan–Oterma — 38P/Stephan–Oterma | Stephan–Oterma | Stephan–Oterma comet | 38P | Comet 38P
@@ -163,7 +163,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Comet Väisälä — 40P/Väisälä | Väisälä | Väisälä comet | 40P | Comet 40P
 - Comet Tuttle–Giacobini–Kresák — 41P/Tuttle–Giacobini–Kresák | Tuttle–Giacobini–Kresák | Tuttle–Giacobini–Kresák comet | 41P | Comet 41P
 - Comet Wolf–Harrington — 43P/Wolf–Harrington | Wolf–Harrington | Wolf–Harrington comet | 43P | Comet 43P
-- Comet Honda–Mrkos–Pajdušáková — 45P/Honda–Mrkos–Pajdušáková | Honda–Mrkos–Pajdušáková | Honda–Mrkos–Pajdušáková comet | 45P | Comet 45P
+- Comet Honda–Mrkos–Pajdušáková — 45P/Honda–Mrkos–Pajdušáková | Honda–Mrkos–Pajdušáková | Honda–Mrkos–Pajdušáková comet | 45P | Comet 45P | Honda | Comet Honda | Pajdusakova
 - Comet Ashbrook–Jackson — 47P/Ashbrook–Jackson | Ashbrook–Jackson | Ashbrook–Jackson comet | 47P | Comet 47P
 - Comet Arend–Rigaux — 49P/Arend–Rigaux | Arend–Rigaux | Arend–Rigaux comet | 49P | Comet 49P
 - Comet Harrington–Abell — 52P/Harrington–Abell | Harrington–Abell | Harrington–Abell comet | 52P | Comet 52P
@@ -196,6 +196,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Comet Tsuchinshan 1 — 60P/Tsuchinshan | 60P | Tsuchinshan 1 | Tsuchinshan 1 comet | Comet 60P
 - Comet Tsuchinshan 2 — 62P/Tsuchinshan | 62P | Tsuchinshan 2 | Tsuchinshan 2 comet | Comet 62P
 - C/2017 K2 (PanSTARRS) — C/2017 K2 | Comet C/2017 K2 (PanSTARRS) | C/2017 K2 (PanSTARRS) comet
+- Comet LONEOS — LONEOS
+- Comet Spacewatch — Spacewatch
+- Comet Wells — Wells | C/1882 F1
 
 ### Tier 6: rare jackpots (3)
 
@@ -203,7 +206,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Caesar's Comet — Sidus Iulium | Comet of 44 BC | Great Comet of 44 BC | Julian Star | Comet Caesar | Julius Caesar's comet | Comet of Caesar | Caesar's
 - Great Comet of 1744 — Comet de Chéseaux | Klinkenberg's Comet | C/1743 X1 | Great Comet 1744 | 1744 Great Comet | Comet of 1744 | 1744 comet | de Chéseaux's Comet | Klinkenberg | Chéseaux | Chéseaux's Comet
 
-## Refused on purpose (26)
+## Refused on purpose (27)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -212,10 +215,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Kreutz sungrazer | Kreutz group | Kreutz | Sungrazer | Sungrazing comet — "A whole family of comets that skim the Sun. Name one."
 - Interstellar object | Interstellar comet — "Three are known so far. Name one."
 - Periodic comet | Long-period comet | Short-period comet | Jupiter-family comet | Halley-type comet | Main-belt comet | Dark comet | Dirty snowball — "A kind of comet, not a named one. Name one."
-- Coma | Comet tail | Ion tail | Dust tail | Anti-tail — "Part of a comet, not a comet."
+- Coma | Comet tail | Ion tail | Dust tail | Anti-tail | Nucleus | Comet nucleus — "Part of a comet, not a comet."
 - Asteroid | Ceres | Vesta | Pallas | Eros | Apophis | Bennu | Ryugu | Itokawa | Dimorphos | Didymos | Psyche | Kamo'oalewa | Toutatis | Gaspra | Ida | Mathilde | Lutetia | Steins | Dinkinesh | Pholus | Chariklo | Asteroids | Asteroid belt — "A rocky asteroid, not a comet."
 - Phaethon | 3200 Phaethon — "Parent of the Geminid meteors, but classed as an asteroid, not a comet."
-- Pluto | Eris | Sedna | Makemake | Haumea | Arrokoth | Ultima Thule | Quaoar | Gonggong | Orcus — "A dwarf planet or another icy world beyond Neptune, not a comet."
+- Pluto | Eris | Sedna | Makemake | Haumea | Arrokoth | Ultima Thule | Quaoar | Gonggong | Orcus | Kuiper belt object | KBO | Trans-Neptunian object — "A dwarf planet or another icy world beyond Neptune, not a comet."
 - Perseids | Perseid meteor shower | Leonids | Geminids | Quadrantids | Lyrids | Orionids | Eta Aquariids | Draconids | Taurids | Ursids | Andromedids | Meteor shower | Meteor storm — "A meteor shower: dust left along a comet's or an asteroid's path, not a comet."
 - Meteor | Meteorite | Shooting star | Fireball | Bolide | Meteoroid — "A speck of rock burning up in the air, not a comet."
 - Oort cloud | Kuiper belt | Scattered disc — "Where many comets come from, not a comet itself."
@@ -233,3 +236,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Sozin's Comet | Sozin — "Fiction: the comet in Avatar: The Last Airbender."
 - Edmond Halley | Edmund Halley | Sir Edmond Halley — "The astronomer who worked out that it returns, not the comet. It carries his name."
 - Planet | Sun | Supernova | Black hole | Milky Way | Andromeda | Galaxy | Nebula | Jupiter | Saturn | Venus | Mercury | Uranus | Neptune | Earth | North Star | Polaris | Sirius | Southern Cross | Northern Lights | Aurora | UFO | Satellite | Sputnik — "Something else in the sky, not a comet."
+- Centaur | Centaurs — "A class of icy bodies between Jupiter and Neptune, not a comet's name. One centaur does count, by its own name."
