@@ -19,7 +19,14 @@
     "GB",
     "Eng",
     "British Isles",
-    "Nth Ireland"
+    "Nth Ireland",
+    "English",
+    "Scottish",
+    "Welsh",
+    "Brit",
+    "Brits",
+    "Pom",
+    "Pommy land"
    ],
    "tier": 1,
    "lenient": [
@@ -59,7 +66,8 @@
    "answer": "Japan",
    "aliases": [
     "Nippon",
-    "Nihon"
+    "Nihon",
+    "Japanese"
    ],
    "tier": 1,
    "openSecret": true,
@@ -81,7 +89,8 @@
     "Eire",
     "Southern Ireland",
     "ROI",
-    "Irish Republic"
+    "Irish Republic",
+    "Irish"
    ],
    "tier": 1
   },
@@ -93,7 +102,8 @@
     "Aotearoa New Zealand",
     "New Zealand Aotearoa",
     "Kiwiland",
-    "N Zealand"
+    "N Zealand",
+    "Kiwi"
    ],
    "tier": 1
   },
@@ -150,6 +160,9 @@
   },
   {
    "answer": "Bangladesh",
+   "aliases": [
+    "East Pakistan"
+   ],
    "tier": 2
   },
   {
@@ -162,25 +175,39 @@
   },
   {
    "answer": "Malta",
+   "aliases": [
+    "Maltese"
+   ],
    "tier": 2
   },
   {
    "answer": "Cyprus",
    "aliases": [
-    "Cypress"
+    "Cypress",
+    "Cypriot"
    ],
    "tier": 2
   },
   {
    "answer": "Fiji",
+   "aliases": [
+    "Fijian"
+   ],
    "tier": 2
   },
   {
    "answer": "Barbados",
+   "aliases": [
+    "Barbadian",
+    "Bajan"
+   ],
    "tier": 2
   },
   {
    "answer": "Bahamas",
+   "aliases": [
+    "Bahamian"
+   ],
    "tier": 2
   },
   {
@@ -193,21 +220,31 @@
   },
   {
    "answer": "Nepal",
+   "aliases": [
+    "Nepalese"
+   ],
    "tier": 3
   },
   {
    "answer": "Bhutan",
+   "aliases": [
+    "Bhutanese"
+   ],
    "tier": 3
   },
   {
    "answer": "Brunei",
    "aliases": [
-    "Brunei Darussalam"
+    "Brunei Darussalam",
+    "Bruneian"
    ],
    "tier": 3
   },
   {
    "answer": "Maldives",
+   "aliases": [
+    "Maldivian"
+   ],
    "tier": 3
   },
   {
@@ -235,7 +272,8 @@
   {
    "answer": "Malawi",
    "aliases": [
-    "Nyasaland"
+    "Nyasaland",
+    "Malawian"
    ],
    "tier": 3
   },
@@ -262,14 +300,17 @@
    "answer": "Trinidad and Tobago",
    "aliases": [
     "Trinidad",
-    "Tobago"
+    "Tobago",
+    "Trinidadian",
+    "Trini"
    ],
    "tier": 3
   },
   {
    "answer": "Guyana",
    "aliases": [
-    "British Guiana"
+    "British Guiana",
+    "Guyanese"
    ],
    "tier": 3
   },
@@ -289,19 +330,25 @@
   {
    "answer": "Lesotho",
    "aliases": [
-    "Basutoland"
+    "Basutoland",
+    "Basotho",
+    "Kingdom of Lesotho"
    ],
    "tier": 3
   },
   {
    "answer": "Eswatini",
    "aliases": [
-    "Swaziland"
+    "Swaziland",
+    "Swazi"
    ],
    "tier": 3
   },
   {
    "answer": "Mozambique",
+   "aliases": [
+    "Mozambican"
+   ],
    "tier": 4,
    "lore": "A former Portuguese colony that drives on the left, like all of its neighbours."
   },
@@ -331,12 +378,17 @@
   },
   {
    "answer": "Grenada",
+   "aliases": [
+    "Grenadian"
+   ],
    "tier": 4
   },
   {
    "answer": "Saint Lucia",
    "aliases": [
-    "St Lucia"
+    "St Lucia",
+    "Saint Lucian",
+    "St Lucian"
    ],
    "tier": 4
   },
@@ -362,12 +414,16 @@
   {
    "answer": "Tuvalu",
    "aliases": [
-    "Ellice Islands"
+    "Ellice Islands",
+    "Tuvaluan"
    ],
    "tier": 4
   },
   {
    "answer": "Nauru",
+   "aliases": [
+    "Nauruan"
+   ],
    "tier": 4
   },
   {
@@ -376,7 +432,8 @@
     "Saint Kitts",
     "St Kitts",
     "Nevis",
-    "Saint Christopher and Nevis"
+    "Saint Christopher and Nevis",
+    "Kittitian"
    ],
    "tier": 5
   },
@@ -385,7 +442,8 @@
    "aliases": [
     "Saint Vincent",
     "St Vincent",
-    "SVG"
+    "SVG",
+    "Vincentian"
    ],
    "tier": 5
   },
@@ -406,6 +464,9 @@
   },
   {
    "answer": "Niue",
+   "aliases": [
+    "Niuean"
+   ],
    "tier": 6,
    "lore": "A single coral island in free association with New Zealand, home to fewer than 2,000 people."
   }
@@ -417,7 +478,9 @@
     "Macau",
     "Macao",
     "HK",
-    "Hong Kong SAR"
+    "Hong Kong SAR",
+    "Macau SAR",
+    "Macao SAR"
    ],
    "reason": "Drives on the left, but it's part of China."
   },
@@ -436,7 +499,10 @@
     "Pitcairn Islands",
     "Pitcairn",
     "BVI",
-    "Akrotiri and Dhekelia"
+    "Akrotiri and Dhekelia",
+    "Tristan da Cunha",
+    "Ascension Island",
+    "Saint Helena, Ascension and Tristan da Cunha"
    ],
    "reason": "Drives on the left, but it's a British overseas territory."
   },
@@ -445,14 +511,17 @@
    "aliases": [
     "Jersey",
     "Guernsey",
-    "Channel Islands"
+    "Channel Islands",
+    "Sark",
+    "Alderney"
    ],
    "reason": "Drives on the left, but the British Crown dependencies aren't countries."
   },
   {
    "answer": "US Virgin Islands",
    "aliases": [
-    "United States Virgin Islands"
+    "United States Virgin Islands",
+    "USVI"
    ],
    "reason": "Drives on the left, but it's a US territory."
   },
@@ -472,7 +541,11 @@
     "Northern Territory",
     "Lord Howe Island",
     "Sydney",
-    "Melbourne"
+    "Melbourne",
+    "Gold Coast",
+    "Brisbane",
+    "Perth",
+    "Adelaide"
    ],
    "reason": "Drives on the left, but it's Australian."
   },
@@ -497,7 +570,16 @@
     "Penang",
     "Langkawi",
     "Goa",
-    "Kerala"
+    "Kerala",
+    "Hokkaido",
+    "Honshu",
+    "Kyushu",
+    "Shikoku",
+    "Sabah",
+    "Sarawak",
+    "Isle of Wight",
+    "Anglesey",
+    "Pemba"
    ],
    "reason": "Drives on the left, but it's part of a larger country."
   },
@@ -776,6 +858,46 @@
     "Uzbekistan"
    ],
    "reason": "Drives on the right."
+  },
+  {
+   "answer": "London",
+   "aliases": [
+    "Tokyo",
+    "Mumbai",
+    "Delhi",
+    "New Delhi",
+    "Auckland",
+    "Wellington",
+    "Cape Town",
+    "Johannesburg",
+    "Kingston",
+    "Nairobi",
+    "Kolkata",
+    "Bangkok",
+    "Kuala Lumpur",
+    "Jakarta",
+    "Dhaka",
+    "Colombo",
+    "Kathmandu",
+    "Karachi",
+    "Lahore",
+    "Islamabad",
+    "Dublin",
+    "Edinburgh",
+    "Osaka"
+   ],
+   "reason": "A city, not a country. Its country drives on the left, though. Name that."
+  },
+  {
+   "answer": "Commonwealth",
+   "aliases": [
+    "British Commonwealth",
+    "Commonwealth of Nations",
+    "British Empire",
+    "Former British colonies",
+    "British colonies"
+   ],
+   "reason": "Most of it drives on the left, but it's a club of countries. Name one."
   }
  ],
  "decoys": [

@@ -3060,7 +3060,7 @@
       "answers": [
         {"answer": "Lionel Messi", "aliases": ["Leo Messi", "Lionel Andrés Messi", "La Pulga", "The Flea", "Messi"], "tier": 1, "lore": "Has won it a record eight times, the last in 2023."},
         {"answer": "Cristiano Ronaldo", "aliases": ["CR7", "Cristiano", "Cristiano Ronaldo dos Santos Aveiro", "Ronaldo (Portugal)", "Portuguese Ronaldo", "C Ronaldo", "Ronaldo", "Portugal Ronaldo", "Ronaldo CR7", "CR7 Ronaldo", "Ronaldo 7", "Ronaldo the Portuguese"], "tier": 1, "lore": "Has won it five times, more than anyone but Messi."},
-        {"answer": "Ronaldo Nazário", "aliases": ["Ronaldo (Brazil)", "Brazilian Ronaldo", "Ronaldo Luís Nazário de Lima", "Ronaldo de Lima", "R9", "O Fenômeno", "Il Fenomeno", "El Fenómeno", "The Phenomenon", "Original Ronaldo", "Fat Ronaldo", "Real Ronaldo", "OG Ronaldo", "Old Ronaldo", "Ronaldo 9", "Ronaldo R9", "R9 Ronaldo", "Ronaldo Luis Nazario", "Ronaldo Nazario de Lima", "Ronaldo the Brazilian", "Ronaldo Fenomeno", "First Ronaldo", "Brazil Ronaldo"], "tier": 1},
+        {"answer": "Ronaldo Nazário", "aliases": ["Ronaldo (Brazil)", "Brazilian Ronaldo", "Ronaldo Luís Nazário de Lima", "Ronaldo de Lima", "R9", "O Fenômeno", "Il Fenomeno", "El Fenómeno", "The Phenomenon", "Original Ronaldo", "Fat Ronaldo", "Real Ronaldo", "OG Ronaldo", "Old Ronaldo", "Ronaldo 9", "Ronaldo R9", "R9 Ronaldo", "Ronaldo Luis Nazario", "Ronaldo Nazario de Lima", "Ronaldo the Brazilian", "Ronaldo Fenomeno", "First Ronaldo", "Brazil Ronaldo", "Luís Nazário de Lima"], "tier": 1},
         {"answer": "Zinedine Zidane", "aliases": ["Zizou", "Zidane", "Zinedine Yazid Zidane", "Zizu"], "tier": 1},
         {"answer": "Ronaldinho", "aliases": ["Ronaldinho Gaúcho", "Ronaldo de Assis Moreira", "R10"], "tier": 1},
         {"answer": "Kaká", "aliases": ["Ricardo Kaká", "Ricardo Izecson dos Santos Leite"], "tier": 1, "lore": "Won in 2007, the last winner before Messi and Ronaldo shared it between them for a decade."},
@@ -3068,7 +3068,7 @@
         {"answer": "Karim Benzema", "aliases": ["KB9", "Benzema"], "tier": 1},
         {"answer": "Harry Kane", "aliases": ["Kane"], "tier": 1, "lore": "Won in 2026, the first English winner since Michael Owen, a quarter of a century before."},
         {"answer": "Michael Owen", "aliases": ["Owen"], "tier": 1, "openSecret": true, "lore": "In 2001 he became the first English winner since Kevin Keegan in 1979."},
-        {"answer": "Johan Cruyff", "aliases": ["Johan Cruijff", "Cruijff", "Hendrik Johannes Cruijff", "Cruyff"], "tier": 1, "lore": "The first player to win it three times, in 1971, 1973 and 1974."},
+        {"answer": "Johan Cruyff", "aliases": ["Johan Cruijff", "Cruijff", "Hendrik Johannes Cruijff", "Cruyff", "The Flying Dutchman"], "tier": 1, "lore": "The first player to win it three times, in 1971, 1973 and 1974."},
         {"answer": "George Best", "aliases": ["Georgie Best", "El Beatle", "The Fifth Beatle", "Best"], "tier": 2, "lenient": [{"said": ["The Fifth Beatle"], "line": "Several people have been called the fifth Beatle. The deep gave you George Best. Counted."}]},
         {"answer": "Bobby Charlton", "aliases": ["Sir Bobby Charlton", "Robert Charlton", "Sir Bobby", "Charlton"], "tier": 2},
         {"answer": "Franz Beckenbauer", "aliases": ["Der Kaiser", "The Kaiser", "Kaiser Franz", "Beckenbauer"], "tier": 2},
@@ -3085,7 +3085,7 @@
         {"answer": "Kevin Keegan", "aliases": ["Mighty Mouse", "King Kev", "Keegan"], "tier": 2},
         {"answer": "Ruud Gullit", "aliases": ["Gullit"], "tier": 2},
         {"answer": "Alexia Putellas", "aliases": ["Alexia", "Putellas"], "tier": 2, "lore": "Won in 2021 and 2022, and again in 2026."},
-        {"answer": "Aitana Bonmatí", "aliases": ["Aitana", "Bonmatí"], "tier": 2, "lore": "Won three in a row, from 2023 to 2025."},
+        {"answer": "Aitana Bonmatí", "aliases": ["Aitana", "Bonmatí", "Aitana Bonmatí Conca"], "tier": 2, "lore": "Won three in a row, from 2023 to 2025."},
         {"answer": "Megan Rapinoe", "aliases": ["Pinoe", "Rapinoe"], "tier": 2, "lore": "Won in 2019, the year she took the Golden Ball and the Golden Boot at the World Cup."},
         {"answer": "Alfredo Di Stéfano", "aliases": ["La Saeta Rubia", "The Blond Arrow", "The Blonde Arrow", "Di Stéfano"], "tier": 3},
         {"answer": "Stanley Matthews", "aliases": ["Sir Stanley Matthews", "Stan Matthews", "Sir Stan Matthews", "The Wizard of the Dribble", "Matthews"], "tier": 3, "lore": "Won the very first Ballon d'Or, in 1956, at the age of 41."},
@@ -3114,7 +3114,7 @@
       "traps": [
         {"answer": "Lionel", "aliases": ["Leo", "Zinedine", "Luka", "Karim", "Harry", "Michael", "Johan", "George", "Bobby", "Franz", "Michel", "Marco", "Luis", "Andriy", "Fabio", "Ousmane", "Roberto", "Kevin", "Ruud", "Ada", "Alfredo", "Stanley", "Stan", "Lothar", "Gerd", "Lev", "Denis", "Paolo", "Pavel", "Hristo", "Karl-Heinz", "Raymond", "Jean-Pierre", "Gianni", "Omar", "Oleg", "Allan", "Igor", "Josef", "Flórián"], "reason": "First names won't do here. The deep wants a surname."},
         {"answer": "Pelé", "reason": "Only Europeans could win it in his day. He was given an honorary one in 2014."},
-        {"answer": "Diego Maradona", "aliases": ["Maradona", "Diego Armando Maradona"], "reason": "Only Europeans could win it in his day, so he never did."},
+        {"answer": "Diego Maradona", "aliases": ["Maradona", "Diego Armando Maradona", "El Pibe de Oro"], "reason": "Only Europeans could win it in his day, so he never did."},
         {"answer": "Sócrates", "reason": "An award on the night bears his name, but only Europeans could win in his day."},
         {"answer": "Romário", "reason": "FIFA's World Player of the Year in 1994, but never the Ballon d'Or."},
         {"answer": "Robert Lewandowski", "aliases": ["Lewandowski", "Lewy"], "reason": "Second in 2021, and the 2020 award was cancelled. He has never won it."},
@@ -3158,12 +3158,12 @@
         {"answer": "Lucy Bronze", "aliases": ["Bronze"], "reason": "Second in 2019, but never the winner."},
         {"answer": "Ewa Pajor", "aliases": ["Pajor"], "reason": "Second in 2026, but never the winner."},
         {"answer": "Khadija Shaw", "aliases": ["Bunny Shaw", "Shaw"], "reason": "Third in 2026, but never the winner."},
-        {"answer": "Sam Kerr", "aliases": ["Kerr", "Alex Morgan", "Mary Earps", "Earps", "Leah Williamson", "Vivianne Miedema", "Miedema", "Pernille Harder", "Jenni Hermoso", "Caroline Graham Hansen", "Alessia Russo", "Chloe Kelly", "Lauren James", "Ellen White", "Mary Fowler", "Ellie Carpenter", "Caitlin Foord", "Steph Catley", "Hayley Raso", "Mackenzie Arnold", "Katrina Gorry", "Kyra Cooney-Cross", "Lauren Hemp", "Keira Walsh", "Mapi León", "Salma Paralluelo", "Trinity Rodman", "Sophia Smith", "Wendie Renard", "Christine Sinclair", "Fran Kirby"], "reason": "She has never won it."},
+        {"answer": "Sam Kerr", "aliases": ["Kerr", "Alex Morgan", "Mary Earps", "Earps", "Leah Williamson", "Vivianne Miedema", "Miedema", "Pernille Harder", "Jenni Hermoso", "Caroline Graham Hansen", "Alessia Russo", "Chloe Kelly", "Lauren James", "Ellen White", "Mary Fowler", "Ellie Carpenter", "Caitlin Foord", "Steph Catley", "Hayley Raso", "Mackenzie Arnold", "Katrina Gorry", "Kyra Cooney-Cross", "Lauren Hemp", "Keira Walsh", "Mapi León", "Salma Paralluelo", "Trinity Rodman", "Sophia Smith", "Wendie Renard", "Christine Sinclair", "Fran Kirby", "Harder", "Carli Lloyd", "Lieke Martens", "Martens", "Sam Mewis"], "reason": "She has never won it."},
         {"answer": "Mia Hamm", "aliases": ["Abby Wambach", "Wambach", "Birgit Prinz", "Kelly Smith", "Hamm", "Prinz"], "reason": "The women's award only began in 2018, after her day."},
         {"answer": "GOAT", "aliases": ["Greatest of all time"], "reason": "Opinions differ on who that is. Name the player."},
         {"answer": "Pep Guardiola", "aliases": ["Guardiola", "Alex Ferguson", "Sir Alex Ferguson", "Ferguson", "José Mourinho", "Mourinho", "Jürgen Klopp", "Carlo Ancelotti", "Ancelotti", "Arsène Wenger", "Wenger", "Ange Postecoglou", "Postecoglou", "Mikel Arteta", "Arteta", "Graham Arnold", "Tony Popovic"], "reason": "A manager. The Ballon d'Or goes to players."},
         {"answer": "Real Madrid", "aliases": ["Barcelona", "Barça", "Manchester United", "Man United", "Manchester City", "Man City", "Liverpool", "Arsenal", "Chelsea", "Tottenham", "Spurs", "Bayern Munich", "Juventus", "AC Milan", "Inter Milan", "PSG", "Paris Saint-Germain", "Argentina", "Brazil", "France", "Portugal", "England", "Germany", "Italy", "Netherlands", "Socceroos", "Matildas", "Australia"], "reason": "A team. The Ballon d'Or goes to one player."},
-        {"answer": "Golden Boot", "aliases": ["Golden Ball", "Golden Glove", "World Cup", "FIFA World Cup", "Champions League", "FIFA World Player of the Year", "Kopa Trophy", "Yashin Trophy", "Puskás Award", "Golden Shoe", "European Golden Shoe", "Golden Boy"], "reason": "A different prize. Name a player who has won the Ballon d'Or."}
+        {"answer": "Golden Boot", "aliases": ["Golden Ball", "Golden Glove", "World Cup", "FIFA World Cup", "Champions League", "FIFA World Player of the Year", "Kopa Trophy", "Yashin Trophy", "Puskás Award", "Golden Shoe", "European Golden Shoe", "Golden Boy", "Gerd Müller Trophy"], "reason": "A different prize. Name a player who has won the Ballon d'Or."}
       ]
     },
     {

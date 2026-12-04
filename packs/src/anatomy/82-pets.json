@@ -338,6 +338,13 @@
     "Persian cross",
     "Persian x",
     "Persian mix",
+    "Blue Persian",
+    "Tabby Persian",
+    "Flat-faced Persian",
+    "Cream Persian",
+    "White Persian",
+    "Black Persian",
+    "Red Persian",
     "Maine Coon cat",
     "Coon cat",
     "American Longhair",
@@ -6702,7 +6709,11 @@
     "Bengal kitten",
     "Bengal cross",
     "Bengal x",
-    "Bengal mix"
+    "Bengal mix",
+    "Bengal Snow",
+    "Silver Bengal",
+    "Marbled Bengal",
+    "Marble Bengal"
    ]
   },
   {
@@ -6771,7 +6782,8 @@
     "Scottish Fold kitten",
     "Scottish Fold cross",
     "Scottish Fold x",
-    "Scottish Fold mix"
+    "Scottish Fold mix",
+    "Longhair Fold"
    ]
   },
   {
@@ -7385,7 +7397,8 @@
     "Thai cat",
     "Traditional Siamese",
     "Applehead Siamese",
-    "Classic Siamese"
+    "Classic Siamese",
+    "Applehead"
    ]
   },
   {

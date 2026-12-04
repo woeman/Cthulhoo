@@ -983,7 +983,9 @@
     "Asia-Pacific War",
     "Greater East Asia War",
     "War in the Pacific",
-    "Asia-Pacific"
+    "Asia-Pacific",
+    "Pacific Theatre",
+    "Pacific Theater"
    ],
    "tier": 3
   },
@@ -1838,7 +1840,9 @@
     "44-Day War",
     "Karabakh",
     "Artsakh",
-    "44-Day"
+    "44-Day",
+    "Armenian–Azerbaijani war",
+    "Armenia–Azerbaijan war"
    ],
    "tier": 4
   },
@@ -2043,7 +2047,8 @@
   {
    "answer": "Chaco War",
    "aliases": [
-    "Chaco"
+    "Chaco",
+    "Gran Chaco War"
    ],
    "tier": 4
   },
@@ -2336,9 +2341,20 @@
     "Austro-Sardinian War",
     "Second War of Italian Independence",
     "Italian Unification",
-    "Italian Independence"
+    "Italian Independence",
+    "Risorgimento",
+    "Italian Risorgimento"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Risorgimento",
+      "Italian Risorgimento"
+     ],
+     "line": "The Risorgimento was fought in parliaments as much as on battlefields, but its wars count. Counted."
+    }
+   ]
   },
   {
    "answer": "Schleswig Wars",
@@ -2682,9 +2698,18 @@
    "aliases": [
     "Hungarian War of Independence",
     "Hungarian War of Independence of 1848",
-    "Hungarian Revolution of 1848–49"
+    "Hungarian Revolution of 1848–49",
+    "Hungarian Revolution"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Hungarian Revolution"
+     ],
+     "line": "1848 or 1956? The deep counts the war of 1848. The rising of 1956 was crushed in under three weeks. Counted."
+    }
+   ]
   },
   {
    "answer": "Pastry War",
@@ -3183,7 +3208,9 @@
   {
    "answer": "War in Abkhazia",
    "aliases": [
-    "Abkhazia"
+    "Abkhazia",
+    "Abkhaz–Georgian conflict",
+    "Georgian–Abkhaz war"
    ],
    "tier": 5
   },
@@ -4090,6 +4117,39 @@
    "tier": 5
   },
   {
+   "answer": "Bacon's Rebellion",
+   "tier": 5,
+   "lore": "Virginia, 1676: settlers against the colony's governor, until Jamestown burned."
+  },
+  {
+   "answer": "Shays' Rebellion",
+   "aliases": [
+    "Shays's Rebellion"
+   ],
+   "tier": 5,
+   "lore": "Massachusetts farmers against the debt courts, 1786 to 1787."
+  },
+  {
+   "answer": "La Violencia",
+   "tier": 5,
+   "lore": "Colombia's decade of civil war between Liberals and Conservatives, from 1948."
+  },
+  {
+   "answer": "Korean DMZ Conflict",
+   "aliases": [
+    "Korean Demilitarized Zone conflict",
+    "DMZ Conflict",
+    "Second Korean War"
+   ],
+   "tier": 5,
+   "lore": "Raids and firefights along the border between the Koreas, 1966 to 1969."
+  },
+  {
+   "answer": "Polish–Lithuanian War",
+   "tier": 5,
+   "lore": "Fought in 1920 over Vilnius."
+  },
+  {
    "answer": "Kettle War",
    "aliases": [
     "Kettle"
@@ -4332,7 +4392,16 @@
     "Battle of Berlin",
     "Operation Market Garden",
     "Monte Cassino",
-    "Operation Overlord"
+    "Operation Overlord",
+    "Hundred Regiments Offensive",
+    "Gallipoli campaign",
+    "Dardanelles campaign",
+    "Battle of Tobruk",
+    "Messines",
+    "Battle of Messines",
+    "Darwin bombing",
+    "Malayan campaign",
+    "Expedition of the Thousand"
    ],
    "reason": "A single battle or campaign, not a whole war."
   },
@@ -4431,6 +4500,13 @@
   },
   {
    "answer": "Blitzkrieg",
+   "aliases": [
+    "Total war",
+    "Nuclear war",
+    "Guerrilla war",
+    "Guerrilla warfare",
+    "Trench warfare"
+   ],
    "reason": "A way of waging war, not a war itself."
   },
   {
@@ -4589,12 +4665,24 @@
     "Gears of War",
     "World of Warcraft",
     "Warcraft",
-    "Halo"
+    "Halo",
+    "Robert's Rebellion",
+    "Avengers: Infinity War",
+    "Endgame",
+    "Second Wizarding War",
+    "Battlefield",
+    "Warhammer",
+    "Warhammer 40,000",
+    "Horus Heresy"
    ],
    "reason": "A war of fiction, not of history."
   },
   {
    "answer": "Prague Spring",
+   "aliases": [
+    "Soviet invasion of Czechoslovakia",
+    "Invasion of Czechoslovakia"
+   ],
    "reason": "A season of reform, ended by invasion in 1968. No war was fought."
   },
   {
@@ -4648,6 +4736,27 @@
     "Diggers"
    ],
    "reason": "A side in a war, not the war. Name the war it fought."
+  },
+  {
+   "answer": "War",
+   "reason": "Which one? Give it its name."
+  },
+  {
+   "answer": "Burma Railway",
+   "aliases": [
+    "Thai-Burma Railway",
+    "Death Railway",
+    "Sandakan",
+    "Sandakan death marches"
+   ],
+   "reason": "Built by prisoners of war at a terrible cost. Part of the Second World War, not a war of its own."
+  },
+  {
+   "answer": "Iran–Contra affair",
+   "aliases": [
+    "Iran–Contra"
+   ],
+   "reason": "A scandal over secret arms sales, not a war."
   }
  ],
  "section": "World history",

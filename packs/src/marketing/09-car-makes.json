@@ -33,7 +33,9 @@
     "Ford Puma",
     "Ford Explorer",
     "Ford Thunderbird",
-    "Ford ute"
+    "Ford ute",
+    "Ford Australia",
+    "Ford Motor Company of Australia"
    ],
    "tier": 1
   },
@@ -66,7 +68,13 @@
     "Toyota C-HR",
     "Toyota Fortuner",
     "Toyota MR2",
-    "Toyota ute"
+    "Toyota ute",
+    "Toyota Australia",
+    "TRD",
+    "Toyota Racing Development",
+    "Gazoo Racing",
+    "Toyota Gazoo Racing",
+    "GR"
    ],
    "tier": 1
   },
@@ -83,7 +91,8 @@
     "BMW X5",
     "BMW X3",
     "BMW M3",
-    "BMW M5"
+    "BMW M5",
+    "BMW Isetta"
    ],
    "tier": 1
   },
@@ -257,7 +266,9 @@
     "Nissan Pathfinder",
     "Nissan 350Z",
     "Nissan Silvia",
-    "Nissan Dualis"
+    "Nissan Dualis",
+    "Nissan Australia",
+    "Nismo"
    ],
    "tier": 2
   },
@@ -490,7 +501,9 @@
     "Subaru XV",
     "Subaru Crosstrek",
     "Subaru BRZ",
-    "Subaru Brumby"
+    "Subaru Brumby",
+    "STI",
+    "Subaru Tecnica International"
    ],
    "tier": 2
   },
@@ -510,7 +523,9 @@
     "Mitsubishi Mirage",
     "Mitsubishi Evo",
     "Mitsubishi Sigma",
-    "Mitsubishi Colt"
+    "Mitsubishi Colt",
+    "Mitsubishi Australia",
+    "Ralliart"
    ],
    "tier": 2
   },
@@ -536,6 +551,9 @@
   },
   {
    "answer": "Vauxhall",
+   "aliases": [
+    "Vauxhall Motors"
+   ],
    "tier": 2
   },
   {
@@ -661,7 +679,8 @@
    "aliases": [
     "Chrysler Valiant",
     "Chrysler 300C",
-    "Chrysler 300"
+    "Chrysler 300",
+    "Chrysler Australia"
    ],
    "tier": 3
   },
@@ -805,7 +824,11 @@
     "Holden Rodeo",
     "Holden Sandman",
     "Holden Calais",
-    "Holden Trax"
+    "Holden Trax",
+    "Holden HQ",
+    "GM Holden",
+    "GMH",
+    "General Motors-Holden"
    ],
    "tier": 3
   },
@@ -841,6 +864,11 @@
   },
   {
    "answer": "Rover",
+   "aliases": [
+    "Rover SD1",
+    "Rover P5",
+    "Rover P6"
+   ],
    "tier": 3
   },
   {
@@ -933,7 +961,12 @@
    "aliases": [
     "Austin Mini",
     "Austin 7",
-    "Austin Seven"
+    "Austin Seven",
+    "Austin Metro",
+    "Austin Maestro",
+    "Austin Montego",
+    "Austin Allegro",
+    "Austin Princess"
    ],
    "tier": 3
   },
@@ -1402,7 +1435,8 @@
   {
    "answer": "Hindustan",
    "aliases": [
-    "Hindustan Motors"
+    "Hindustan Motors",
+    "Hindustan Ambassador"
    ],
    "tier": 5
   },
@@ -2444,7 +2478,8 @@
   {
    "answer": "Lightburn",
    "aliases": [
-    "Lightburn Zeta"
+    "Lightburn Zeta",
+    "Zeta"
    ],
    "tier": 5
   },
@@ -2612,6 +2647,79 @@
   {
    "answer": "Kaditcha",
    "tier": 5
+  },
+  {
+   "answer": "Tickford",
+   "aliases": [
+    "Ford Tickford"
+   ],
+   "tier": 5,
+   "lore": "Tuned Fords in Australia before FPV, and built bodies for Aston Martin before that."
+  },
+  {
+   "answer": "Walkinshaw",
+   "aliases": [
+    "Walkinshaw Automotive"
+   ],
+   "tier": 5,
+   "lore": "Built the HSV range with Holden, and now remakes American pickups for Australian roads."
+  },
+  {
+   "answer": "HRG",
+   "aliases": [
+    "HRG Engineering"
+   ],
+   "tier": 5,
+   "lore": "A small British sports car maker, 1936 to 1956."
+  },
+  {
+   "answer": "Albion",
+   "aliases": [
+    "Albion Motors"
+   ],
+   "tier": 5,
+   "lore": "Glasgow's lorry maker built cars first, until 1915."
+  },
+  {
+   "answer": "Thornycroft",
+   "tier": 5,
+   "lore": "Lorries and warships, and cars from 1903 to 1913."
+  },
+  {
+   "answer": "Dennis",
+   "aliases": [
+    "Dennis Brothers"
+   ],
+   "tier": 5,
+   "lore": "Fire engines later, but cars first, from 1899."
+  },
+  {
+   "answer": "Guy",
+   "aliases": [
+    "Guy Motors"
+   ],
+   "tier": 5,
+   "lore": "Wolverhampton's bus and lorry maker, which built a V8 car in 1919."
+  },
+  {
+   "answer": "Trojan",
+   "tier": 5,
+   "lore": "The Trojan Utility Car of the 1920s, then a bubble car in the 1960s."
+  },
+  {
+   "answer": "Zündapp",
+   "tier": 5,
+   "lore": "A motorbike maker that built one car, the Janus, with a door at each end."
+  },
+  {
+   "answer": "Goliath",
+   "tier": 5,
+   "lore": "Borgward's small-car brand of the 1950s."
+  },
+  {
+   "answer": "Stoewer",
+   "tier": 5,
+   "lore": "A car maker of Stettin, 1899 to 1945."
   },
   {
    "answer": "Isotta Fraschini",
@@ -2869,7 +2977,11 @@
     "Gladiator",
     "Integra",
     "Koleos",
-    "Jolion"
+    "Jolion",
+    "Ambassador",
+    "HQ",
+    "Maestro",
+    "Montego"
    ],
    "reason": "A model, not a make of car."
   },
@@ -2935,7 +3047,14 @@
     "KamAZ",
     "Fuso",
     "UD Trucks",
-    "Western Star"
+    "Western Star",
+    "ERF",
+    "Seddon Atkinson",
+    "Atkinson",
+    "Scammell",
+    "AEC",
+    "Leyland trucks",
+    "Karrier"
    ],
    "reason": "Trucks and buses, not cars."
   },
@@ -2976,7 +3095,12 @@
     "Mystery Machine",
     "Bluesmobile",
     "Greased Lightning",
-    "Mach 5"
+    "Mach 5",
+    "Interceptor",
+    "V8 Interceptor",
+    "Pursuit Special",
+    "Flintstones car",
+    "Eleanor"
    ],
    "reason": "A famous car, not a make. Name the maker."
   },
@@ -3011,7 +3135,12 @@
     "Motorhome",
     "Bus",
     "Motorbike",
-    "Motorcycle"
+    "Motorcycle",
+    "Roadster",
+    "Lorry",
+    "Muscle car",
+    "Supercar",
+    "Panel van"
    ],
    "reason": "A kind of car, not a make. Who built it?"
   },
@@ -3042,7 +3171,10 @@
     "Matchbox",
     "Scalextric",
     "Tamiya",
-    "Micro Machines"
+    "Micro Machines",
+    "Corgi Toys",
+    "Dinky",
+    "Dinky Toys"
    ],
    "reason": "Toy cars. The deep wants the full-size kind."
   }

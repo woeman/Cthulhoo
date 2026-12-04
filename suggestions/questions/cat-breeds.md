@@ -13,9 +13,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 1: what most people say (7)
 
 - Siamese — Meezer | Siamese cat | Modern Siamese | Siamese Shorthair | Seal Point Siamese | Blue Point Siamese | Siamese kitten | Siamese cross | Siamese x | Siamese mix
-- Persian — Persian cat | Persian Longhair | Doll-face Persian | Peke-face Persian | Traditional Persian | Shirazi | Iranian cat | Persian Longhaired | Chinchilla | Chinchilla Persian | Chinchilla Longhair | Silver Persian | Teacup Persian | Peke-face | Peke-faced Persian | Flat face cat | Flat-faced cat | Squishy face | Persian kitten | Persian cross | Persian x | Persian mix
+- Persian — Persian cat | Persian Longhair | Doll-face Persian | Peke-face Persian | Traditional Persian | Shirazi | Iranian cat | Persian Longhaired | Chinchilla | Chinchilla Persian | Chinchilla Longhair | Silver Persian | Teacup Persian | Peke-face | Peke-faced Persian | Flat face cat | Flat-faced cat | Squishy face | Persian kitten | Persian cross | Persian x | Persian mix | Blue Persian | Tabby Persian | Flat-faced Persian | Cream Persian | White Persian | Black Persian | Red Persian
 - Maine Coon — Maine Coon cat | Coon cat | American Longhair | Maine Shag | Maine Coon Polydactyl | Maine cat | Maine | Mainie | Coonie | Coon | Giant Maine Coon | Maine Coon kitten | Maine Coon cross | Maine Coon x | Maine Coon mix
-- Bengal — Bengal cat | Cashmere Bengal | Bengal Longhair | Snow Bengal | Bengal kitten | Bengal cross | Bengal x | Bengal mix
+- Bengal — Bengal cat | Cashmere Bengal | Bengal Longhair | Snow Bengal | Bengal kitten | Bengal cross | Bengal x | Bengal mix | Bengal Snow | Silver Bengal | Marbled Bengal | Marble Bengal
 - Sphynx — Sphinx | Hairless cat | Canadian Hairless | Sphynx cat | Hairless | Sphynx hairless | Naked cat | Bald cat | Sphynx kitten | Sphynx cross | Sphynx x | Sphynx mix
 - Ragdoll — Ragdoll cat | Raggie | Blue Ragdoll | Ragdoll kitten | Ragdoll cross | Ragdoll x | Ragdoll mix
 - British Shorthair — British Blue | British Shorthair cat | BSH | British | British cat | Blue British Shorthair | British Shorthair Blue | British Shorthair kitten | British Shorthair cross | British Shorthair x | British Shorthair mix
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (17)
 
 - Russian Blue — Archangel Blue | Russian Blue cat | Russian Shorthair | Archangel Cat | Foreign Blue | Russian | Blue Russian | Russian Blue kitten | Russian Blue cross | Russian Blue x | Russian Blue mix
-- Scottish Fold — Scottish Fold cat | Fold | Highland Fold | Scottish Fold Longhair | Coupari | Lop-eared cat | Scottish | Scottish Fold kitten | Scottish Fold cross | Scottish Fold x | Scottish Fold mix
+- Scottish Fold — Scottish Fold cat | Fold | Highland Fold | Scottish Fold Longhair | Coupari | Lop-eared cat | Scottish | Scottish Fold kitten | Scottish Fold cross | Scottish Fold x | Scottish Fold mix | Longhair Fold
 - Abyssinian — Abyssinian cat | Aby | Abyssinian kitten | Abyssinian cross | Abyssinian x | Abyssinian mix
 - Burmese — Burmese cat | American Burmese | Contemporary Burmese | Burmese kitten | Burmese cross | Burmese x | Burmese mix
 - Birman — Birman cat | Sacred Cat of Burma | Sacred Birman | Birman kitten | Birman cross | Birman x | Birman mix
@@ -94,7 +94,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - German Rex — German Rex cat
 - Chantilly-Tiffany — Chantilly-Tiffany cat | Chantilly | Tiffany | Foreign Longhair
 - Cheetoh — Cheetoh cat
-- Thai — Wichienmaat | Old-style Siamese | Thai cat | Traditional Siamese | Applehead Siamese | Classic Siamese
+- Thai — Wichienmaat | Old-style Siamese | Thai cat | Traditional Siamese | Applehead Siamese | Classic Siamese | Applehead
 - European Burmese — Burmese (European)
 
 ### Tier 5: expert (49)
@@ -160,7 +160,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 
 - Tabby — "A coat pattern found in many breeds, not a breed itself."
 - Tortoiseshell | Tortie | Calico | Ginger | Tuxedo | Marmalade | Black cat | Tabby cat | Torbie | Bicolour | Bicolor | Tricolour | Tricolor | Ginger tom | Orange tabby | Orange cat | White cat | Grey cat | Gray cat | Seal point | Blue point | Lilac point | Chocolate point | Flame point | Lynx point | Tabby point — "A coat colour, not a breed."
-- Moggy | Moggie | Domestic shorthair | Domestic longhair | Alley cat | Mog | Mixed breed | Mongrel | Crossbreed | Tomcat | Barn cat | Feral cat | House cat | Stray | Stray cat | Domestic medium hair | DSH | DLH | DMH | Feral | Rescue cat | Shelter cat | Street cat — "Beloved, but not a breed."
+- Moggy | Moggie | Domestic shorthair | Domestic longhair | Alley cat | Mog | Mixed breed | Mongrel | Crossbreed | Tomcat | Barn cat | Feral cat | House cat | Stray | Stray cat | Domestic medium hair | DSH | DLH | DMH | Feral | Rescue cat | Shelter cat | Street cat | Domestic cat | Moggy cross | Bitsa | Teacup cat | Toy cat — "Beloved, but not a breed."
 - Lion | Tiger | Leopard | Cheetah | Jaguar | Lynx | Wildcat | Scottish wildcat | European wildcat | African wildcat | Puma | Cougar | Mountain lion | Panther | Black panther | Snow leopard | Clouded leopard | Bobcat | Sand cat | Pallas's cat | Manul | Jungle cat | Fishing cat | Margay | Leopard cat | Black-footed cat | Kodkod | Oncilla | Jaguarundi | Rusty-spotted cat | Chinese mountain cat | Iberian lynx | Canada lynx | Eurasian lynx | Asian golden cat | Marbled cat | Geoffroy's cat | Andean cat | Pampas cat | Asian leopard cat | Bengal tiger — "Not a domestic cat. The deep admires your ambition."
 - Ocelot — "A wild cat, though one domestic breed was made to look like it."
 - Serval — "A wild cat. The Savannah breed is part serval."
@@ -168,7 +168,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Cheshire Cat — "Fictional. It is only grinning at you."
 - Bastet — "The Egyptian cat goddess, not a breed."
 - Garfield — "Fictional, and lazy."
-- Puss in Boots | Felix | Felix the Cat | Sylvester | Tom | Hello Kitty | Grumpy Cat | Crookshanks | Hobbes | Top Cat | Pink Panther | Salem | Mrs Norris | Macavity | Bagpuss | Nyan Cat | Doraemon | Duchess | Figaro | Simba | Cat in the Hat | Jellicle | Jellicle cat | Keyboard Cat | Schrödinger's cat — "Fictional, though he wears it well."
+- Puss in Boots | Felix | Felix the Cat | Sylvester | Tom | Hello Kitty | Grumpy Cat | Crookshanks | Hobbes | Top Cat | Pink Panther | Salem | Mrs Norris | Macavity | Bagpuss | Nyan Cat | Doraemon | Duchess | Figaro | Simba | Cat in the Hat | Jellicle | Jellicle cat | Keyboard Cat | Schrödinger's cat | Mr Bigglesworth | Bigglesworth | Snowball | Heathcliff | Scratchy | Thomas O'Malley | O'Malley | Toulouse | Berlioz | Si and Am | Lucifer | Catwoman | Thundercats | Catdog | Aristocats | Dinah — "Fictional, though he wears it well."
 - Shorthair | Shorthaired | Longhair | Longhaired — "Half a name. Which shorthair, or which longhair?"
 - Kitten | Kittens | Kitty | Pussycat | Cat — "Every breed starts as one. Which breed?"
-- Labrador | Golden Retriever | German Shepherd | Pug | Dog | Dogs | Kelpie | Cattle dog | Beagle | Bulldog — "A dog. The cats would like a word."
+- Labrador | Golden Retriever | German Shepherd | Pug | Dog | Dogs | Kelpie | Cattle dog | Beagle | Bulldog | Siberian Husky | Husky — "A dog. The cats would like a word."

@@ -6,7 +6,7 @@ Rules: Any real field of study whose name ends in -ology or -logy. Words that on
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (536 answers)
+## Accepted now (541 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Theology — Christian theology | Catholic theology | Islamic theology | Theologist | Christian theologist | Catholic theologist | Islamic theologist | Theologian
 - Astrology — Atrology | Asrology | Astrologist | Atrologist | Asrologist | Astrologer
 - Ecology — Ecologist
-- Anthropology — Anthro | Anthropologist
+- Anthropology — Anthro | Anthropologist | Anthrology
 - Criminology — Criminologist
 - Radiology — Radiologist
 - Cardiology — Caridology | Cadriology | Cardology | Cartiology | Cardiologist | Caridologist | Cadriologist | Cardologist | Cartiologist
@@ -38,7 +38,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oncology — Onchology | Oncologist | Onchologist
 - Gynaecology — Gynecology | Gynaecologist | Gynecologist
 - Ophthalmology — Opthomology | Ophthomology | Opthamology | Opthalmology | Ophthalmologist | Opthomologist | Ophthomologist | Opthamologist | Opthalmologist
-- Entomology — Entymology | Entomologist | Entymologist
+- Entomology — Entymology | Entomologist | Entymologist | Bugology | Insectology
 - Ornithology — Ornithologist
 - Egyptology — Egyptologist
 - Cosmology — Cosmologist
@@ -67,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ufology — Ufologist
 - Cryptozoology — Cryptozoologist
 - Herpetology — Herpetologist
-- Ichthyology — Ichthyologist
+- Ichthyology — Ichthyologist | Fishology
 - Mycology — Mycologist
 - Volcanology — Vulcanology | Volcanologist | Vulcanologist
 - Hydrology — Hydrologist
@@ -119,7 +119,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Histopathology — Histopathologist
 - Zoopsychology — Animal psychology | Zoopsychologist | Animal psychologist
 
-### Tier 4: obscure (102)
+### Tier 4: obscure (104)
 
 - Glaciology — Glaciologist
 - Speleology — Spelaeology | Speleologist | Spelaeologist
@@ -223,8 +223,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Polemology — Polemologist
 - Periodontology — Periodontologist
 - Symbology — Symbologist
+- Somnology — Somnologist
+- Ideology
 
-### Tier 5: expert (332)
+### Tier 5: expert (334)
 
 - Palynology — Palynologist
 - Bryology — Bryologist
@@ -277,9 +279,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Phlebology — Phlebologist
 - Perinatology — Perinatologist
 - Potamology — Potamologist
-- Cynology — Cynologist
+- Cynology — Cynologist | Dogology
 - Felinology — Felinologist
-- Ophiology — Ophiologist
+- Ophiology — Ophiologist | Snakeology
 - Iconology — Iconologist
 - Onomatology — Onomatologist
 - Edaphology — Edaphologist
@@ -558,13 +560,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vertebrate zoology — Vertebrate zoologist
 - Vertebrate palaeontology — Vertebrate paleontology | Vertebrate palaeontologist | Vertebrate paleontologist
 - Invertebrate palaeontology — Invertebrate paleontology | Invertebrate palaeontologist | Invertebrate paleontologist
+- Immunobiology — Immunobiologist
+- Pharmacoepidemiology — Pharmacoepidemiologist
 
-### Tier 6: rare jackpots (2)
+### Tier 6: rare jackpots (3)
 
 - Teuthology — Teuthologist
 - Batology — Batologist
+- Thremmatology
 
-## Refused on purpose (9)
+## Refused on purpose (10)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -574,6 +579,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Ology | Ologies | Logy — "Which one?"
 - Astronomy — "No -ology in it. Astrology is the other one."
 - Pedagogy — "-agogy, not -ology."
-- Ideology — "A system of beliefs, not a field of study."
-- Agronomy | Economy | Economics | Anatomy | Botany | Chemistry | Physics | Maths | Mathematics | Taxonomy | Gastronomy | Geography | History | Medicine | Science | Engineering | Philosophy | Psychiatry | Dentistry | Forestry | Geometry | Optometry | Podiatry | Oceanography | Linguistics | Genetics | Paediatrics | Pediatrics | Obstetrics | Statistics | Trigonometry | Algebra | Calculus | Biochemistry | Astrophysics | Geophysics | Accounting | Finance | Commerce | Politics | Political science | Computer science | Nursing | Architecture | Law | Literature | Earth science | Environmental science | Robotics | Electronics | Ethics | Logic | Semantics | Phonetics | Orthopaedics | Orthopedics | Geriatrics | Orthodontics | Cartography | Demography | Numismatics | Thermodynamics | English | Music | Art | Drama | PE — "A field of study, but with no -ology in its name."
-- Cthulhuology | Cthulhology | Dinosaurology — "Not a recognised field. Not yet."
+- Agronomy | Economy | Economics | Anatomy | Botany | Chemistry | Physics | Maths | Mathematics | Taxonomy | Gastronomy | Geography | History | Medicine | Science | Engineering | Philosophy | Psychiatry | Dentistry | Forestry | Geometry | Optometry | Podiatry | Oceanography | Linguistics | Genetics | Paediatrics | Pediatrics | Obstetrics | Statistics | Trigonometry | Algebra | Calculus | Biochemistry | Astrophysics | Geophysics | Accounting | Finance | Commerce | Politics | Political science | Computer science | Nursing | Architecture | Law | Literature | Earth science | Environmental science | Robotics | Electronics | Ethics | Logic | Semantics | Phonetics | Orthopaedics | Orthopedics | Geriatrics | Orthodontics | Cartography | Demography | Numismatics | Thermodynamics | English | Music | Art | Drama | PE | Philately | Pharmacogenomics | Genomics | Proteomics — "A field of study, but with no -ology in its name."
+- Cthulhuology | Cthulhology | Dinosaurology | Cheeseology | Pizzaology | Coffeeology | Kangarology | Kangarooology | Koalaology | Bogan studies — "Not a recognised field. Not yet."
+- ENT — "Ear, nose and throat: the doctors, not the -ology. The deep wants the long word for their field."
+- Study of life | Study of rocks | Study of the mind | Study of animals — "That is what it studies. Name the -ology."

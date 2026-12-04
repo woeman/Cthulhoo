@@ -6,7 +6,7 @@ Rules: Any named war, ancient or modern, legendary ones like the Trojan War incl
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (416 answers)
+## Accepted now (421 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -97,7 +97,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Austro-Prussian War — Seven Weeks' War | Prussian–Austrian War | Austro-Prussian-Italian War | Seven Weeks'
 - Winter War — Russo-Finnish War | Soviet–Finnish War | Winter
 - Great Patriotic War — Great Fatherland War | Patriotic War
-- Pacific War — Asia-Pacific War | Greater East Asia War | War in the Pacific | Asia-Pacific
+- Pacific War — Asia-Pacific War | Greater East Asia War | War in the Pacific | Asia-Pacific | Pacific Theatre | Pacific Theater
 - Second Sino-Japanese War — 2nd Sino-Japanese War | War of Resistance Against Japan | Anti-Japanese War | Sino-Japanese War of 1937 | War of Resistance | War of Resistance Against Japanese Aggression | Chinese People's War of Resistance Against Japanese Aggression | Sino-Japanese War
 - Taiping Rebellion — Taiping Civil War | Taiping Revolution | Taiping
 - Boxer Rebellion — Boxer Uprising | Yihetuan Movement | Boxer War | Boxer | Boxers
@@ -173,7 +173,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Greek Civil War — Greek Civil
 - Finnish Civil War
 - Turkish invasion of Cyprus — Cyprus War | Cyprus conflict
-- Nagorno-Karabakh War — First Nagorno-Karabakh War | 1st Nagorno-Karabakh War | Second Nagorno-Karabakh War | 2nd Nagorno-Karabakh War | Karabakh war | Artsakh war | 44-Day War | Karabakh | Artsakh | 44-Day
+- Nagorno-Karabakh War — First Nagorno-Karabakh War | 1st Nagorno-Karabakh War | Second Nagorno-Karabakh War | 2nd Nagorno-Karabakh War | Karabakh war | Artsakh war | 44-Day War | Karabakh | Artsakh | 44-Day | Armenian–Azerbaijani war | Armenia–Azerbaijan war
 - Rwandan Civil War — Rwanda
 - Angolan Civil War — Angolan war | Angola
 - Mozambican Civil War
@@ -198,7 +198,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nicaraguan Revolution — Contra War | Nicaraguan Civil War | Contra
 - Colombian conflict — Colombian civil war | Colombian armed conflict
 - Dirty War — Guerra Sucia | Argentine Dirty War
-- Chaco War — Chaco
+- Chaco War — Chaco | Gran Chaco War
 - Paraguayan War — War of the Triple Alliance | Triple Alliance War | Paraguayan
 - War of the Pacific
 - Banana Wars — Banana War | Banana
@@ -227,7 +227,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - War of the Polish Succession — Polish Succession
 - War of the Bavarian Succession — Potato War | Bavarian Succession | Potato
 - Ottoman–Habsburg wars — Habsburg–Ottoman wars | Ottoman wars in Europe | Austro-Turkish War | Austro-Turkish Wars | Ottoman–Habsburg | Habsburg–Ottoman
-- Italian Wars of Independence — Wars of Italian Unification | Wars of Italian Independence | First Italian War of Independence | Second Italian War of Independence | Third Italian War of Independence | Franco-Austrian War | Austro-Sardinian War | Second War of Italian Independence | Italian Unification | Italian Independence
+- Italian Wars of Independence — Wars of Italian Unification | Wars of Italian Independence | First Italian War of Independence | Second Italian War of Independence | Third Italian War of Independence | Franco-Austrian War | Austro-Sardinian War | Second War of Italian Independence | Italian Unification | Italian Independence | Risorgimento | Italian Risorgimento
 - Schleswig Wars — Schleswig War | First Schleswig War | 1st Schleswig War | Second Schleswig War | 2nd Schleswig War | Danish–Prussian War | Second War of Schleswig | Dano-Prussian War | Schleswig
 - Carlist Wars — Carlist War | First Carlist War | 1st Carlist War | Second Carlist War | 2nd Carlist War | Third Carlist War | 3rd Carlist War | Carlist | 1st Carlist | 2nd Carlist | 3rd Carlist
 - The Anarchy — Stephen and Matilda | English Civil War of 1135
@@ -255,9 +255,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Intifada — First Intifada | Second Intifada | Al-Aqsa Intifada | Intifadas | Al-Aqsa
 - 2025 Cambodia–Thailand conflict — Cambodia–Thailand war | Thai–Cambodian war | Cambodian–Thai border conflict | Thailand–Cambodia conflict | Cambodia–Thailand border war | Thai–Cambodian border conflict | 2025 Cambodia–Thailand | Thailand–Cambodia | Cambodia–Thailand
 - 2026 Afghanistan–Pakistan war — Afghanistan–Pakistan war | Pakistan–Afghanistan war | Afghan–Pakistani war | Pakistan–Taliban war
-- Hungarian Revolution of 1848 — Hungarian War of Independence | Hungarian War of Independence of 1848 | Hungarian Revolution of 1848–49
+- Hungarian Revolution of 1848 — Hungarian War of Independence | Hungarian War of Independence of 1848 | Hungarian Revolution of 1848–49 | Hungarian Revolution
 
-### Tier 5: expert (178)
+### Tier 5: expert (183)
 
 - Pastry War — First French intervention in Mexico | Pastry
 - Toledo War — Toledo
@@ -321,7 +321,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - North Yemen Civil War — North Yemen
 - Tajikistani Civil War
 - Transnistria War
-- War in Abkhazia — Abkhazia
+- War in Abkhazia — Abkhazia | Abkhaz–Georgian conflict | Georgian–Abkhaz war
 - Lapland War — Finnish–German war | Lapland
 - Polish–Ukrainian War
 - Hungarian–Romanian War
@@ -437,6 +437,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Saxon Wars — Saxon War | Charlemagne's Saxon Wars | Saxon | Charlemagne's Saxon
 - Conquest of Wales by Edward I — Edwardian conquest of Wales | Conquest of Wales | Welsh Wars | Edward I's conquest of Wales
 - Viking invasions of England — Viking invasions | Viking invasion of England | Great Heathen Army | Danish invasion of England
+- Bacon's Rebellion
+- Shays' Rebellion — Shays's Rebellion
+- La Violencia
+- Korean DMZ Conflict — Korean Demilitarized Zone conflict | DMZ Conflict | Second Korean War
+- Polish–Lithuanian War
 
 ### Tier 6: rare jackpots (3)
 
@@ -444,11 +449,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - War of the Bucket — War of the Oaken Bucket | Bucket War | Bucket | Oaken Bucket
 - Whisky War — Whiskey War | Whisky Wars | Hans Island dispute | Whisky | Whiskey
 
-## Refused on purpose (39)
+## Refused on purpose (42)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Battle of Hastings | Hastings | Waterloo | Battle of Waterloo | Agincourt | Battle of Agincourt | Gettysburg | Battle of Gettysburg | Stalingrad | Battle of Stalingrad | Trafalgar | Battle of Trafalgar | Bosworth | Battle of Bosworth | Culloden | Battle of Culloden | Thermopylae | Battle of Thermopylae | Marathon | Battle of Marathon | Salamis | Battle of Salamis | Bannockburn | Battle of Bannockburn | Somme | Battle of Somme | Verdun | Battle of Verdun | Gallipoli | Battle of Gallipoli | Ypres | Battle of Ypres | Passchendaele | Battle of Passchendaele | Dunkirk | Battle of Dunkirk | Normandy | Battle of Normandy | Midway | Battle of Midway | Alamo | Battle of Alamo | Little Bighorn | Battle of Little Bighorn | Isandlwana | Battle of Isandlwana | Rorke's Drift | Battle of Rorke's Drift | Balaclava | Battle of Balaclava | El Alamein | Battle of El Alamein | Dien Bien Phu | Battle of Dien Bien Phu | Lepanto | Battle of Lepanto | Arnhem | Battle of Arnhem | Kursk | Battle of Kursk | Iwo Jima | Battle of Iwo Jima | Okinawa | Battle of Okinawa | Guadalcanal | Battle of Guadalcanal | Antietam | Battle of Antietam | Bull Run | Battle of Bull Run | Shiloh | Battle of Shiloh | Saratoga | Battle of Saratoga | Yorktown | Battle of Yorktown | Bunker Hill | Battle of Bunker Hill | Austerlitz | Battle of Austerlitz | Borodino | Battle of Borodino | Leipzig | Battle of Leipzig | Blenheim | Battle of Blenheim | Naseby | Battle of Naseby | Marston Moor | Battle of Marston Moor | Edgehill | Battle of Edgehill | Flodden | Battle of Flodden | Boyne | Battle of Boyne | Plassey | Battle of Plassey | Cannae | Battle of Cannae | Zama | Battle of Zama | Actium | Battle of Actium | Teutoburg Forest | Battle of Teutoburg Forest | Hattin | Battle of Hattin | Crecy | Battle of Crecy | Poitiers | Battle of Poitiers | Stamford Bridge | Battle of Stamford Bridge | Manzikert | Battle of Manzikert | Kadesh | Battle of Kadesh | Mons | Battle of Mons | Jutland | Battle of Jutland | Fallujah | Battle of Fallujah | Mogadishu | Battle of Mogadishu | Bakhmut | Battle of Bakhmut | Tannenberg | Battle of Tannenberg | Marne | Battle of Marne | Battle of the Somme | Battle of the Boyne | Battle of the Bulge | Battle of Britain | Battle of the Atlantic | Battle of the Little Bighorn | Battle of the Marne | Charge of the Light Brigade | D-Day | Normandy landings | Pearl Harbor | Pearl Harbour | Attack on Pearl Harbor | Tet Offensive | Spanish Armada | Armada | Blitz | Operation Barbarossa | Barbarossa | Sherman's March to the Sea | Warsaw Uprising | Bay of Pigs | Bay of Pigs invasion | Siege of Leningrad | Siege of Sarajevo | Siege of Mafeking | Siege of Orleans | Siege of Constantinople | Fall of Constantinople | Siege of Vienna | Siege of Masada | Siege of Jerusalem | Siege of Mariupol | Siege of Stalingrad | Battle of Red Cliffs | Siege of Malta | Siege of Tobruk | Siege of Kut | Siege of Lucknow | Battle of Alesia | Siege of Alesia | Kokoda | Kokoda Track | Kokoda Trail | Kokoda Track campaign | Tobruk | Long Tan | Battle of Long Tan | Kapyong | Battle of Kapyong | Coral Sea | Battle of the Coral Sea | Milne Bay | Battle of Milne Bay | Fromelles | Pozières | Villers-Bretonneux | Beersheba | Battle of Beersheba | Bombing of Darwin | Fall of Singapore | Hiroshima | Bombing of Hiroshima | Battle of Brisbane | Vimy Ridge | Lone Pine | The Nek | Hamel | Battle of Crete | Khe Sanh | Inchon | Custer's Last Stand | Wounded Knee | Battle of Berlin | Operation Market Garden | Monte Cassino | Operation Overlord — "A single battle or campaign, not a whole war."
+- Battle of Hastings | Hastings | Waterloo | Battle of Waterloo | Agincourt | Battle of Agincourt | Gettysburg | Battle of Gettysburg | Stalingrad | Battle of Stalingrad | Trafalgar | Battle of Trafalgar | Bosworth | Battle of Bosworth | Culloden | Battle of Culloden | Thermopylae | Battle of Thermopylae | Marathon | Battle of Marathon | Salamis | Battle of Salamis | Bannockburn | Battle of Bannockburn | Somme | Battle of Somme | Verdun | Battle of Verdun | Gallipoli | Battle of Gallipoli | Ypres | Battle of Ypres | Passchendaele | Battle of Passchendaele | Dunkirk | Battle of Dunkirk | Normandy | Battle of Normandy | Midway | Battle of Midway | Alamo | Battle of Alamo | Little Bighorn | Battle of Little Bighorn | Isandlwana | Battle of Isandlwana | Rorke's Drift | Battle of Rorke's Drift | Balaclava | Battle of Balaclava | El Alamein | Battle of El Alamein | Dien Bien Phu | Battle of Dien Bien Phu | Lepanto | Battle of Lepanto | Arnhem | Battle of Arnhem | Kursk | Battle of Kursk | Iwo Jima | Battle of Iwo Jima | Okinawa | Battle of Okinawa | Guadalcanal | Battle of Guadalcanal | Antietam | Battle of Antietam | Bull Run | Battle of Bull Run | Shiloh | Battle of Shiloh | Saratoga | Battle of Saratoga | Yorktown | Battle of Yorktown | Bunker Hill | Battle of Bunker Hill | Austerlitz | Battle of Austerlitz | Borodino | Battle of Borodino | Leipzig | Battle of Leipzig | Blenheim | Battle of Blenheim | Naseby | Battle of Naseby | Marston Moor | Battle of Marston Moor | Edgehill | Battle of Edgehill | Flodden | Battle of Flodden | Boyne | Battle of Boyne | Plassey | Battle of Plassey | Cannae | Battle of Cannae | Zama | Battle of Zama | Actium | Battle of Actium | Teutoburg Forest | Battle of Teutoburg Forest | Hattin | Battle of Hattin | Crecy | Battle of Crecy | Poitiers | Battle of Poitiers | Stamford Bridge | Battle of Stamford Bridge | Manzikert | Battle of Manzikert | Kadesh | Battle of Kadesh | Mons | Battle of Mons | Jutland | Battle of Jutland | Fallujah | Battle of Fallujah | Mogadishu | Battle of Mogadishu | Bakhmut | Battle of Bakhmut | Tannenberg | Battle of Tannenberg | Marne | Battle of Marne | Battle of the Somme | Battle of the Boyne | Battle of the Bulge | Battle of Britain | Battle of the Atlantic | Battle of the Little Bighorn | Battle of the Marne | Charge of the Light Brigade | D-Day | Normandy landings | Pearl Harbor | Pearl Harbour | Attack on Pearl Harbor | Tet Offensive | Spanish Armada | Armada | Blitz | Operation Barbarossa | Barbarossa | Sherman's March to the Sea | Warsaw Uprising | Bay of Pigs | Bay of Pigs invasion | Siege of Leningrad | Siege of Sarajevo | Siege of Mafeking | Siege of Orleans | Siege of Constantinople | Fall of Constantinople | Siege of Vienna | Siege of Masada | Siege of Jerusalem | Siege of Mariupol | Siege of Stalingrad | Battle of Red Cliffs | Siege of Malta | Siege of Tobruk | Siege of Kut | Siege of Lucknow | Battle of Alesia | Siege of Alesia | Kokoda | Kokoda Track | Kokoda Trail | Kokoda Track campaign | Tobruk | Long Tan | Battle of Long Tan | Kapyong | Battle of Kapyong | Coral Sea | Battle of the Coral Sea | Milne Bay | Battle of Milne Bay | Fromelles | Pozières | Villers-Bretonneux | Beersheba | Battle of Beersheba | Bombing of Darwin | Fall of Singapore | Hiroshima | Bombing of Hiroshima | Battle of Brisbane | Vimy Ridge | Lone Pine | The Nek | Hamel | Battle of Crete | Khe Sanh | Inchon | Custer's Last Stand | Wounded Knee | Battle of Berlin | Operation Market Garden | Monte Cassino | Operation Overlord | Hundred Regiments Offensive | Gallipoli campaign | Dardanelles campaign | Battle of Tobruk | Messines | Battle of Messines | Darwin bombing | Malayan campaign | Expedition of the Thousand — "A single battle or campaign, not a whole war."
 - World War III | Third World War | WW3 | WWIII | World War Three | 3rd World War — "Not yet."
 - Star Wars | Clone Wars | Galactic Civil War — "A war in a galaxy far, far away, and fiction besides."
 - Ragnarök | Titanomachy | Gigantomachy | War in Heaven | Aesir-Vanir War — "A war of myth, not of history."
@@ -459,7 +464,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - War and Peace | War Horse | Saving Private Ryan | Apocalypse Now — "A story set in a war, not the war itself."
 - Art of War — "A book of strategy, not a war."
 - Cuban Missile Crisis | Missile Crisis — "A standoff of thirteen days, in which war never broke out."
-- Blitzkrieg — "A way of waging war, not a war itself."
+- Blitzkrieg | Total war | Nuclear war | Guerrilla war | Guerrilla warfare | Trench warfare — "A way of waging war, not a war itself."
 - Great Game — "A rivalry between Britain and Russia over Central Asia, fought mostly by spies."
 - Spanish Inquisition — "A court of the Church, not a war."
 - Easter Rising | Easter Rebellion | 1916 Rising — "A rising of six days in 1916, not a war. A war did follow it."
@@ -481,9 +486,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Greek War | Greek Wars — "Greece has fought a great many wars. Give this one its full name."
 - Roman War | Roman Wars — "Rome fought hundreds of wars. Give this one its full name."
 - Eureka Stockade | Eureka Rebellion | Battle of the Eureka Stockade — "A rebellion crushed in a single morning in 1854, not a war."
-- War of the Worlds | War of the Ring | War of the Five Kings | Dance of the Dragons | Time War | Infinity War | Kree–Skrull War | Dominion War | Wizarding War | Robot Wars | Game of Thrones | Hunger Games | Battle of Hogwarts | Call of Duty | Gears of War | World of Warcraft | Warcraft | Halo — "A war of fiction, not of history."
-- Prague Spring — "A season of reform, ended by invasion in 1968. No war was fought."
+- War of the Worlds | War of the Ring | War of the Five Kings | Dance of the Dragons | Time War | Infinity War | Kree–Skrull War | Dominion War | Wizarding War | Robot Wars | Game of Thrones | Hunger Games | Battle of Hogwarts | Call of Duty | Gears of War | World of Warcraft | Warcraft | Halo | Robert's Rebellion | Avengers: Infinity War | Endgame | Second Wizarding War | Battlefield | Warhammer | Warhammer 40,000 | Horus Heresy — "A war of fiction, not of history."
+- Prague Spring | Soviet invasion of Czechoslovakia | Invasion of Czechoslovakia — "A season of reform, ended by invasion in 1968. No war was fought."
 - Venezuela war | US–Venezuela war | Invasion of Venezuela | Venezuela | Operation Absolute Resolve | US intervention in Venezuela | United States intervention in Venezuela — "A raid and an intervention, not a named war."
 - Rum Rebellion — "A coup against Governor Bligh in Sydney in 1808, won without a battle. Not a war."
 - Castle Hill rebellion | Castle Hill convict rebellion | Battle of Vinegar Hill | Vinegar Hill — "A convict rising of 1804, put down within days. Not a war."
 - Viet Cong | Tamil Tigers | Khmer Rouge | Taliban | Al-Qaeda | Irish Republican Army | Provisional IRA | Nazis | Nazi Germany | Allies | Axis | Confederacy | Confederates | Roundheads | Cavaliers | Yorkists | Lancastrians | Mujahideen | Red Army | NATO | Anzacs | Diggers — "A side in a war, not the war. Name the war it fought."
+- War — "Which one? Give it its name."
+- Burma Railway | Thai-Burma Railway | Death Railway | Sandakan | Sandakan death marches — "Built by prisoners of war at a terrible cost. Part of the Second World War, not a war of its own."
+- Iran–Contra affair | Iran–Contra — "A scandal over secret arms sales, not a war."
