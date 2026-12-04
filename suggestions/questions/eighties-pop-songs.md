@@ -38,7 +38,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Last Christmas
 - Do They Know It's Christmas?
 - We Are the World
-- I Wanna Dance with Somebody — I Wanna Dance With Somebody (Who Loves Me)
+- I Wanna Dance with Somebody — I Wanna Dance With Somebody (Who Loves Me) | Dance with Somebody | I Wanna Dance with Someone | I Want to Dance with Someone | Somebody Who Loves Me
 - Greatest Love of All
 - Footloose
 - Ghostbusters

@@ -1,0 +1,110 @@
+id: coats-and-jackets
+text: Name a type of coat or jacket.
+category: misc
+flavor: The wind off the black water bites through anything. Pick a coat, diver, and button it up tight.
+rules: Any kind of coat, jacket or warm outer top, by its everyday name, style or trade name.
+---
+1 Raincoat | Rain coat | Raincoats | Rain jacket | Raincote
+1 Puffer jacket | Puffer | Puffer coat | Puffa | Puffa jacket | Down jacket | Down coat | Puffy jacket | Quilted jacket
+1 Hoodie | Hoody | Hooded jacket | Hoodies | Zip hoodie
+1 Leather jacket | Leather coat | Lether jacket | Biker jacket | Motorcycle jacket
+1 Denim jacket | Jean jacket | Jeans jacket | Denim jaket
+1 Trench coat | Trenchcoat | Trench | Trentch coat
+1 Blazer | Blazers | School blazer | Blazor
+1 Parka | Parkas | Parker | Parca
+1 Windcheater | Wind cheater | Windbreaker | Wind breaker | Spray jacket
+1 Fleece | Fleece jacket | Polar fleece | Polar fleece jacket | Fleecy | Flece
+1 Cardigan | Cardi | Cardy | Cardigen
+1 Bomber jacket | Bomber | Flight jacket | Flying jacket | Bombers
+2 Overcoat | Over coat | Greatcoat | Great coat | Topcoat | Top coat
+2 Anorak | Anoraks | Cagoule | Kagool | Cagool | Kagoule
+2 Poncho | Ponchos | Rain poncho
+2 Cape | Capes | Cloak | Cloaks
+2 Duffel coat | Duffle coat | Duffel | Toggle coat
+2 Pea coat | Peacoat | Pea jacket | Reefer jacket | Reefer
+2 Mac | Mackintosh | Macintosh | Mack
+2 Sports coat | Sport coat | Sports jacket
+2 Suit jacket | Dinner jacket | Tuxedo jacket | Tux | Tuxedo | Tailcoat | Tails | Morning coat | Dress coat
+2 Tracksuit top | Trackie top | Track jacket | Trackie jacket | Tracky top | Warm-up jacket
+2 Varsity jacket | Letterman jacket | Letter jacket | Baseball jacket | College jacket
+2 Gilet | Vest | Puffer vest | Body warmer | Bodywarmer | Sleeveless jacket | Waistcoat
+2 Ski jacket | Snow jacket | Ski coat | Snowboard jacket
+2 Shell jacket | Hard shell | Soft shell | Softshell | Goretex jacket | Gore-Tex jacket | Waterproof
+2 Fur coat | Faux fur coat | Fur | Faux fur | Mink coat
+2 Shearling jacket | Sheepskin jacket | Sheepskin coat | Shearling coat | Aviator jacket
+2 Lab coat | Labcoat | White coat
+2 Hi-vis jacket | High-vis jacket | Hi vis | High visibility jacket | Fluoro jacket | Safety vest
+2 Life jacket | Lifejacket | Life vest | PFD | Buoyancy vest
+2 Wax jacket | Waxed jacket | Barbour | Oilskin | Drizabone | Driza-Bone | Drizzabone | Oilskin coat :: The Driza-Bone is the classic Aussie stockman's oilskin.
+2 Field jacket | M65 jacket | Army jacket | Military jacket | Combat jacket
+2 Flannel jacket | Shacket | Shirt jacket | Overshirt | Flanno | Flannie
+2 Harrington jacket | Harrington
+2 Safari jacket | Bush jacket
+2 Norfolk jacket
+2 Nehru jacket | Mandarin jacket | Mao jacket | Mao suit
+2 Kimono | Kimonos | Haori | Happi coat | Happi
+2 Smock | Smocks
+2~ Dressing gown | Bathrobe | Robe | Housecoat | House coat :: Indoor wear, but it is a sort of coat. Fine.
+2 Coatigan
+2~ Jumper | Sweater | Pullover | Sloppy joe | Jersey | Sweatshirt :: A warm top, if not quite a coat. Pull it on anyway.
+2 Bolero | Shrug | Bolero jacket
+2 Cropped jacket | Crop jacket
+2 Tweed jacket | Tweed coat | Hacking jacket
+2 Riding jacket | Hacking coat | Show jacket
+2 Smoking jacket
+2 Mess jacket
+2 Chef's jacket | Chef jacket | Chef's whites
+2 Frock coat | Frockcoat
+2 Redingote | Riding coat
+2 Car coat
+2 Chesterfield coat | Chesterfield
+2 Crombie | Crombie coat
+2 Covert coat
+2 Ulster | Ulster coat
+2 Inverness cape | Inverness coat
+2 Balmacaan
+2 Wrap coat | Belted coat | Wrap
+2 Teddy coat | Teddy bear coat | Teddy jacket | Sherpa jacket | Sherpa
+2 Camel coat | Camel hair coat
+2 Opera coat | Evening coat
+2 Sou'wester | Souwester | Oilskins | Foul weather gear
+2 Dry robe | Dryrobe | Changing robe | Surf poncho
+2~ Wetsuit jacket | Wetsuit top | Rash vest | Rashie :: For the water rather than the weather, but close enough.
+2 Jerkin | Leather jerkin
+2 Doublet
+2 Blouson | Blouson jacket
+2 Spencer | Spencer jacket
+2 Mackinaw | Mackinaw jacket | Mackinaw coat
+2 Lumberjack jacket | Buffalo check jacket | Plaid jacket
+2 Racing jacket | Moto jacket
+3 Afghan coat | Afghan
+3 Kurta jacket | Achkan | Sherwani | Bandhgala :: Indian coats and long jackets.
+3 Chapan :: A Central Asian robe-coat.
+3 Deel :: The Mongolian long coat.
+3 Changshan
+3 Hanbok jacket | Jeogori | Durumagi
+3 Amauti | Amautik :: The Inuit parka with a pouch for carrying a baby.
+3 Atigi
+3 Ruana
+3 Serape | Sarape :: A Mexican blanket-shawl.
+3 Gabardine | Gaberdine | Gabardine coat
+3 Burberry | Burberry trench
+3 Loden | Loden coat
+3 Janker
+3 Tabard
+3 Surcoat
+3 Pelisse
+3 Dolman | Dolman jacket
+3 Hussar jacket | Mente
+3 Duster | Duster coat | Drover coat | Drovers coat
+3 Capote | Hudson's Bay coat | Blanket coat
+3 Mantle | Manteau
+3 Domino
+3 Paletot
+3 Cocoon coat
+3 Swing coat
+3 Utility jacket | Chore jacket | Chore coat | Work jacket | Donkey jacket :: The donkey jacket is the classic British workman's coat.
+3 Bed jacket
+3 Monkey jacket
+6 Paenula :: An ancient Roman hooded travelling cloak of heavy wool, a bit like a poncho, worn by Romans in bad weather.
+x Shirt | T-shirt | Dress | Pants | Jeans | Scarf | Beanie | Gloves | Boots :: Clothing, but not a coat or jacket.

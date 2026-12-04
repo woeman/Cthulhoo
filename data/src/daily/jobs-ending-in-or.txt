@@ -1,0 +1,120 @@
+id: jobs-ending-in-or
+text: Name a job that ends in -or.
+category: language
+flavor: A low groan rolls through the trench, a long round "orrr", as if the deep itself is clocking on.
+rules: Any real job, title or profession whose usual English name ends in -or, like doctor or tailor.
+---
+1 Doctor | Doctors | Docter | Doctur | Dr
+1 Actor | Actors | Acter | Film actor | Stage actor
+1 Author | Authors | Auther | Arthur
+1 Sailor | Sailors | Sailer
+1 Tailor | Tailors | Tailer | Taylor
+1 Professor | Professors | Proffesor | Profesor | Proffessor | Prof
+1 Director | Directors | Directer | Film director | Managing director
+1 Editor | Editors | Editer | Video editor | Film editor
+1 Inspector | Inspectors | Inspecter | Building inspector | Police inspector | Health inspector
+1 Tutor | Tutors | Tuter | Private tutor
+1 Mayor | Mayors | Mayer | Lord Mayor | Lord mayor
+2 Instructor | Instructors | Instructer | Driving instructor | Swimming instructor | Ski instructor | Fitness instructor
+2 Counsellor | Counselor | Counsellors | Councellor | School counsellor | Guidance counselor
+2 Councillor | Councilor | Councillors | Local councillor | Town councillor
+2 Senator | Senators | Senater
+2 Governor | Governors | Governer | Governor-General | Governor General | State governor
+2 Ambassador | Ambassadors | Ambasador | Embassador
+2 Conductor | Conductors | Conducter | Bus conductor | Train conductor | Orchestra conductor
+2 Investigator | Investigators | Private investigator | PI | Investigater
+2 Translator | Translators | Translater
+2 Operator | Operators | Machine operator | Crane operator | Telephone operator | Camera operator | Tour operator
+2 Supervisor | Supervisors | Supervisser | Supervizor
+2 Contractor | Contractors | Contracter | Building contractor | Subcontractor
+2 Decorator | Decorators | Interior decorator | Painter and decorator | Cake decorator
+2 Illustrator | Illustrators | Illustrater
+2 Sculptor | Sculptors | Sculpter
+2 Surveyor | Surveyors | Surveyer | Land surveyor | Quantity surveyor
+2 Auditor | Auditors | Auditer
+2 Solicitor | Solicitors | Solicitur | Solisitor
+2 Prosecutor | Prosecutors | Public prosecutor | Crown prosecutor | District attorney | Prosecuter
+2 Curator | Curators | Museum curator | Curater
+2 Janitor | Janitors | Janiter
+2 Administrator | Administrators | Admin | Administrater | System administrator
+2 Animator | Animators | Animater
+2 Chiropractor | Chiropractors | Chiro | Kiropractor | Chiropracter
+2 Navigator | Navigators | Navigater
+2 Aviator | Aviators | Aviater
+2 Mentor | Mentors | Menter
+2 Investor | Investors | Invester
+2 Realtor | Realtors | Realator
+2 Chancellor | Chancellors | Chancelor | Vice-chancellor | Vice chancellor
+2 Coordinator | Co-ordinator | Coordinators | Event coordinator | Coordinater
+2 Moderator | Moderators | Mod | Moderater
+2 Vendor | Vendors | Street vendor | Vender
+2 Executor | Executors
+2 Narrator | Narrators | Narrater
+2 Creator | Creators | Content creator | Creater
+3 Assessor | Assessors | Tax assessor | Loss assessor
+3 Collector | Collectors | Tax collector | Debt collector | Bill collector | Rubbish collector | Garbage collector
+3 Distributor | Distributors | Distributer
+3 Legislator | Legislators
+3 Mediator | Mediators | Mediater
+3 Negotiator | Negotiators | Hostage negotiator
+3 Regulator | Regulators
+3 Commentator | Commentators | Sports commentator | Commentater
+3 Demonstrator | Demonstrators | Lab demonstrator
+3 Facilitator | Facilitators
+3 Invigilator | Invigilators | Exam invigilator
+3 Proctor | Proctors
+3 Rector | Rectors
+3 Prior | Priors
+3 Pastor | Pastors | Paster
+3 Cantor | Cantors
+3 Confessor | Confessors
+3 Precentor | Precentors
+3 Emperor | Emperors | Emporer
+3 Monitor | Hall monitor | Lab monitor
+3 Elevator operator | Lift operator
+3 Liquidator | Liquidators
+3 Arbitrator | Arbitrators | Arbiter
+3 Conciliator | Conciliators
+3 Adjudicator | Adjudicators
+3 Advisor | Adviser | Advisors | Financial advisor | Financial adviser
+3 Protector | Protectors
+3 Conservator | Conservators | Art conservator
+3 Compositor | Compositors
+3 Copy editor | Sub-editor | Subeditor
+3 Orchestrator | Orchestrators
+3 Impersonator | Impersonators | Celebrity impersonator
+3 Visual effects supervisor | VFX supervisor
+3 Production coordinator | Production supervisor
+3 Inventor | Inventors | Invertor
+3 Educator | Educators | Educater
+3 Director-General | Director General
+3 Comptroller | Controller | Financial controller | Comptrollers
+3 Constructor | Constructors
+3 Fabricator | Fabricators | Metal fabricator
+3 Renovator | Renovators | House renovator
+3 Exterminator | Exterminators | Pest exterminator
+3 Fumigator | Fumigators
+3 Concretor | Concreter | Concretors
+3 Speculator | Speculators
+3 Prospector | Prospectors | Gold prospector
+3 Conquistador | Conquistadors
+3+ Matador / Matadors / Toreador | Picador
+3 Gladiator | Gladiators
+3 Praetor | Praetors | Pretor
+3 Censor | Censors | Film censor
+3 Lictor | Lictors
+3 Tenor | Tenors
+3 Armourer | Armorer
+3 Interrogator | Interrogators
+3 Forensic investigator | Crime scene investigator | CSI
+3+ Fraud investigator | Insurance investigator | Accident investigator
+3+ Safety inspector | Fire inspector | Ticket inspector | Tax inspector | Food inspector
+3 Estimator | Estimators | Cost estimator
+4+ Proprietor | Purveyor | Procurator / Procurator fiscal | Preceptor | Exhibitor | Orator | Contributor | Valuator
+4 Jailor | Jailer | Gaoler
+4 Adjustor | Adjuster | Claims adjustor | Loss adjustor
+4 Elector | Prince-elector
+5+ Lector | Succentor | Prosector | Quaestor / Questor | Inquisitor
+6 Factor | Estate factor :: In Scotland a factor manages a landed estate for its owner, and the Hudson's Bay Company called the chiefs of its fur-trading posts factors.
+x Teacher | Nurse | Lawyer | Chef | Pilot | Plumber | Programmer | Developer | Banker :: That job does not end in -or.
+x Tractor | Escalator | Calculator | Elevator | Motor | Excavator | Generator :: That is a machine, not a person with a job.

@@ -1,0 +1,61 @@
+id: scottish-monarchs
+text: Name a king or queen of Scotland.
+category: history
+flavor: Crowned on a sacred stone, buried under rain and legend. The old kings of the north still guard their glens.
+rules: Any reigning monarch of Scotland, from Kenneth MacAlpin to Queen Anne in 1707. A shared name counts for the best known holder.
+---
+1 Robert the Bruce | Robert I | Robert 1 | Robert the First | Robert Bruce | The Bruce | Robert de Brus | Robert | King Robert | Robert the Brus | Robert Da Bruce
+1 Mary, Queen of Scots | Mary Queen of Scots | Mary I of Scotland | Mary Stuart | Mary Stewart | Queen Mary of Scots | Mary of Scotland | Mary Queen of Scotts
+1 Macbeth | MacBeth | Mac Bethad | Mac Beth | Makbeth | King Macbeth
+1 James VI | James VI and I | James 6 | James the Sixth | James I of England | King James VI | James
+1 Kenneth MacAlpin | Kenneth I | Kenneth 1 | Kenneth mac Alpin | Cináed mac Ailpín | Kenneth McAlpin | Kenneth MacAlpine | Kenneth
+1 Duncan I | Duncan 1 | Duncan the First | King Duncan | Duncan
+1 Malcolm III | Malcolm Canmore | Malcolm 3 | Malcolm the Third | Máel Coluim | Malcolm Ceann Mor | Malcolm Canmor | Malcolm
+2 William the Lion | William I of Scotland | William the Lyon | William 1 of Scotland
+2 David I | David 1 | David the First | Saint David of Scotland | David
+2 David II | David 2 | David the Second
+2 Alexander III | Alexander 3 | Alexander the Third | Alexander
+2 Alexander II | Alexander 2 | Alexander the Second
+2 Alexander I | Alexander 1 | Alexander the Fierce
+2 John Balliol | Toom Tabard | John Baliol | King John of Scotland | Empty Coat
+2 Edward Balliol | Edward Baliol
+2 Margaret, Maid of Norway | Maid of Norway | Margaret of Norway | Margaret Maid of Norway
+2 Robert II | Robert 2 | Robert the Steward | Robert Stewart | Auld Blearie
+2 Robert III | Robert 3 | John Stewart
+2 James I | James 1 of Scotland | James the First of Scotland
+2 James II | James 2 | Fiery Face | James of the Fiery Face
+2 James III | James 3
+2 James IV | James 4 | James the Fourth
+2 James V | James 5 | James the Fifth | The Gudeman of Ballengeich | King of the Commons
+2 Charles I | Charles 1 | Charles the First
+2 Charles II | Charles 2 | Charles the Second | The Merry Monarch
+2 James VII | James VII and II | James 7 | James II of England | James the Seventh
+2 William II of Scotland | William III | William of Orange | King Billy | William II and III
+2 Mary II | Mary 2 | Queen Mary II | William and Mary
+2 Anne | Queen Anne | Ann | Anne Stuart
+2 Malcolm II | Malcolm 2
+2 Malcolm IV | Malcolm the Maiden | Malcolm 4 | Malcolm Virgo
+2 Donald III | Donald Bane | Donald Bàn | Domnall Bán | Donald Ban
+2 Duncan II | Duncan 2
+2 Edgar | King Edgar | Edgar of Scotland | Edgar the Peaceable
+2 Lulach | Lulach the Fool | Lulach the Simple | Lulaich
+3 Constantine II | Constantine 2 | Causantín mac Áeda | Constantine
+3 Constantine I | Constantine 1 | Causantín mac Cináeda
+3 Constantine III | Constantine 3
+3 Donald I | Donald 1 | Domnall mac Ailpín | Donald
+3 Donald II | Donald 2 | Domnall mac Causantín
+3 Malcolm I | Malcolm 1 | Máel Coluim mac Domnaill
+3 Kenneth II | Kenneth 2 | Cináed mac Maíl Coluim
+3 Kenneth III | Kenneth 3
+3 Áed | Aed | Aedh | Áed mac Cináeda | Hugh
+3 Giric | Giric mac Dúngail | Gregory the Great of Scotland | Grig
+3 Eochaid | Eochaid of Strathclyde
+3 Indulf | Ildulb | Indulf the Aggressor
+3 Dub | Dubh | Duff | King Duff
+3 Cuilén | Cuilen | Culen | Colin
+6 Amlaíb | Amlaib | Olaf :: A shadowy king of the 970s, known almost only from a line or two in the Irish annals. Many king lists leave him out entirely.
+2~ Saint Margaret | Margaret of Scotland | Queen Margaret :: She was Malcolm III's queen consort, not a ruler in her own right. A famous queen all the same, so it counts.
+2~ Bonnie Prince Charlie | Charles Edward Stuart | The Young Pretender :: He claimed the throne in 1745 but never wore the crown. Fine, a wee nod to the Jacobites.
+2+~ Elizabeth II | Charles III | Victoria | George III :: After 1707 Scotland shares the British crown, so this one wore it too. We will count it.
+x William Wallace | Braveheart :: Wallace was Guardian of Scotland, never its king.
+x Henry VIII | Elizabeth I :: That monarch ruled England only; Scotland had its own crown then.

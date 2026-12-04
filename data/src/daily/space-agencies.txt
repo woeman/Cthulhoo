@@ -1,0 +1,126 @@
+id: space-agencies
+text: Name a space agency, space company or space centre.
+category: science
+flavor: They send machines up into the black, and listen. The ocean floor is less mapped than the Moon.
+rules: Any space agency, company that builds or launches spacecraft, or space centre or launch site, by name or initials.
+---
+1 NASA | National Aeronautics and Space Administration | Nasa | N.A.S.A.
+1 SpaceX | Space X | Space Exploration Technologies | SpaceEx
+1 ESA | European Space Agency
+1 Roscosmos | Russian Space Agency | Soviet space program | Soviet space programme
+1 Blue Origin | BlueOrigin
+1 Australian Space Agency | ASA | Aussie space agency
+1 JAXA | Japan Aerospace Exploration Agency | Japanese space agency
+1 ISRO | Indian Space Research Organisation | Indian Space Research Organization | Indian space agency
+1 CNSA | China National Space Administration | Chinese space agency
+2 Virgin Galactic | Virgin Orbit
+2 Rocket Lab | RocketLab
+2 Boeing
+2 Lockheed Martin | Lockheed
+2 Northrop Grumman | Northrop | Orbital ATK | Orbital Sciences
+2 United Launch Alliance | ULA
+2 Arianespace | Ariane
+2 Airbus Defence and Space | Airbus
+2 Canadian Space Agency | CSA | Agence spatiale canadienne
+2 UK Space Agency | UKSA | British space agency
+2 CNES | French space agency | Centre national d'études spatiales
+2 DLR | German Aerospace Center | German space agency
+2 ASI | Italian Space Agency | Agenzia Spaziale Italiana
+2 KASA | Korea Aerospace Administration | KARI | Korea Aerospace Research Institute
+2 Israel Space Agency | ISA
+2 UAE Space Agency | Mohammed bin Rashid Space Centre | MBRSC
+2 Brazilian Space Agency | AEB | Agência Espacial Brasileira
+2 CONAE | Argentine space agency
+2 SANSA | South African National Space Agency
+2 Ukrainian space agency | SSAU | State Space Agency of Ukraine
+2 Kazakh space agency | Kazcosmos
+2 Iranian Space Agency
+2 NZ Space Agency | New Zealand Space Agency
+2 Philippine Space Agency | PhilSA
+2 Mexican Space Agency | AEM
+2 Turkish Space Agency | TUA
+2 Saudi Space Agency
+2 Luxembourg Space Agency
+2 Swedish National Space Agency | Swedish space agency
+2 Norwegian Space Agency
+2 Spanish Space Agency | AEE
+2 Polish Space Agency | POLSA
+2 Gilmour Space | Gilmour Space Technologies
+2 Fleet Space | Fleet Space Technologies
+2 Southern Launch
+2 Equatorial Launch Australia | Arnhem Space Centre
+2 Relativity Space
+2 Firefly Aerospace | Firefly
+2 Astra
+2 Sierra Space | Sierra Nevada Corporation | Dream Chaser
+2 Axiom Space | Axiom
+2 Intuitive Machines
+2 Astrobotic
+2 ispace
+2 Planet Labs
+2 Maxar | Maxar Technologies
+2 Thales Alenia Space | Thales Alenia
+2 Surrey Satellite Technology | SSTL
+2 OneWeb
+2 Starlink
+2 Skyroot Aerospace | Skyroot
+2 Agnikul
+2 LandSpace
+2 Galactic Energy
+2 CASC | China Aerospace Science and Technology Corporation
+2 Energia | RSC Energia
+2 Khrunichev
+2 NPO Lavochkin | Lavochkin
+2 Mitsubishi Heavy Industries | MHI
+2 Interstellar Technologies
+2 Isar Aerospace
+2 Rocket Factory Augsburg | RFA
+2 Orbex
+2 Skyrora
+2 PLD Space
+2 Exolaunch
+2 Momentus
+2 Vast
+2 Varda Space | Varda
+2 Stoke Space
+2 ABL Space
+2 Space Perspective
+2 Zero 2 Infinity
+2 Bigelow Aerospace | Bigelow
+3 JPL | Jet Propulsion Laboratory
+3 Kennedy Space Center | Cape Canaveral
+3 Johnson Space Center | Mission Control Houston | Houston
+3 Goddard Space Flight Center | Goddard
+3 Marshall Space Flight Center
+3 Ames Research Center
+3 Baikonur | Baikonur Cosmodrome
+3 Plesetsk
+3 Vostochny
+3 Jiuquan
+3 Wenchang
+3 Xichang
+3 Taiyuan
+3 Tanegashima
+3 Sriharikota | Satish Dhawan Space Centre
+3 Kourou | Guiana Space Centre
+3 Esrange
+3 Andøya | Andoya
+3 Mahia | Mahia Peninsula
+3 Wallops
+3 Vandenberg
+3 Starbase | Boca Chica
+3 CSIRO Space and Astronomy | CSIRO
+3 Tidbinbilla | Canberra Deep Space Communication Complex
+3 Parkes | Murriyang
+3 ESOC | European Space Operations Centre
+3 ESTEC
+3 NASDA | National Space Development Agency of Japan
+3 ISAS | Institute of Space and Astronautical Science
+3 OKB-1 | Korolev design bureau
+3 Interkosmos
+3 ELDO | European Launcher Development Organisation
+3 ESRO | European Space Research Organisation
+6 Woomera | Woomera Range | Woomera Test Range :: In 1967 Australia launched its first satellite, WRESAT, from this South Australian rocket range: one of the first nations to do it from home soil.
+x Starfleet | Starfleet Command | Weyland-Yutani | Cyberdyne :: That is from science fiction.
+x Hubble | ISS | International Space Station :: That is a spacecraft or telescope, not an agency or company.
+x Apollo | Artemis | Gemini :: That is a mission or programme, not an agency.

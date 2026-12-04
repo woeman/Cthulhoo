@@ -1,0 +1,103 @@
+id: acronym-words
+text: Name an acronym that people say as a word.
+category: language
+flavor: Letters stacked up like stones on the sea floor, worn smooth until they read like a single word.
+rules: Any set of first letters that is spoken as a word, not letter by letter, such as NASA or scuba.
+---
+1 NASA | Nasa | Nassa :: National Aeronautics and Space Administration.
+1 Scuba | SCUBA | Scooba :: Self-contained underwater breathing apparatus.
+1 Laser | LASER | Lazer | Lasers :: Light amplification by stimulated emission of radiation.
+1 Radar | RADAR | Raydar :: Radio detection and ranging.
+1 ASAP | Asap | A.S.A.P. | Ay-sap :: As soon as possible. Some say it as a word, some spell it out.
+1 YOLO | Yolo :: You only live once.
+1 LOL | Lol :: Laugh out loud. Often said as a word: "lol".
+1 NATO | Nato | Naito :: North Atlantic Treaty Organization.
+1 Sonar | SONAR | Sonnar :: Sound navigation and ranging.
+1 PIN | Pin number | PIN number :: Personal identification number.
+1 ANZAC | Anzac | Anzacs | Anzak :: Australian and New Zealand Army Corps.
+2 FOMO | Fomo | Fomoe :: Fear of missing out.
+2 GIF | Gif | Jif | Giff :: Graphics interchange format. Hard G or soft G, the argument never ends.
+2 JPEG | Jpeg | Jaypeg | JPG | Jpg :: Joint Photographic Experts Group.
+2 UNESCO | Unesco :: United Nations Educational, Scientific and Cultural Organization.
+2 UNICEF | Unicef | Unisef :: Originally United Nations International Children's Emergency Fund.
+2 Qantas | QANTAS | Quantas | Qantis :: Queensland and Northern Territory Aerial Services.
+2 TAFE | Tafe | Tafey :: Technical and further education.
+2 Taser | TASER | Tazer :: Named after "Thomas A. Swift's Electric Rifle", from a boys' adventure book.
+2 Zip code | ZIP | ZIP code :: Zone Improvement Plan, in the US.
+2 AWOL | Awol | A-wol :: Absent without leave.
+2 SWAT | Swat | SWAT team :: Special Weapons and Tactics.
+2 RAM | Ram :: Random access memory.
+2 ROM | CD-ROM | Rom :: Read-only memory.
+2 SIM | SIM card | Sim card | Sim :: Subscriber identity module.
+2 CAPTCHA | Captcha | Capcha :: Completely Automated Public Turing test to tell Computers and Humans Apart.
+2 ASCII | Ascii | Askey | Asky :: American Standard Code for Information Interchange.
+2 BASIC | Basic :: Beginner's All-purpose Symbolic Instruction Code, a programming language.
+2 COVID | Covid | COVID-19 | Covid-19 :: Coronavirus disease 2019.
+2~ Modem | Modems :: Strictly a squashed-together word, not first letters, but close enough to count.
+2~ Pixel | Pixels :: Strictly a squashed-together word, not first letters, but close enough to count.
+2~ Codec | Codecs :: Strictly a squashed-together word, not first letters, but close enough to count.
+2 OPEC | Opec | Opeck :: Organization of the Petroleum Exporting Countries.
+2 ASEAN | Asean | Azian :: Association of Southeast Asian Nations.
+2 FIFA | Fifa | Feefa :: Fédération Internationale de Football Association.
+2 NAPLAN | Naplan :: National Assessment Program – Literacy and Numeracy, the Aussie school tests.
+2 ATAR | Atar | Ataar :: Australian Tertiary Admission Rank.
+2 HECS | Hecs :: Higher Education Contribution Scheme.
+2 ASIO | Asio | Aysio :: Australian Security Intelligence Organisation.
+2 NAIDOC | Naidoc | Naydock :: National Aborigines and Islanders Day Observance Committee.
+2 Ikea | IKEA | Ikia :: Ingvar Kamprad Elmtaryd Agunnaryd, the founder and where he grew up.
+2~ Nabisco | NABISCO :: Strictly a squashed-together word, not first letters, but close enough to count.
+2~ Aldi | ALDI :: Strictly a squashed-together word, not first letters, but close enough to count.
+2~ Haribo | HARIBO | Harribo :: Strictly a squashed-together word, not first letters, but close enough to count.
+2 Fiat | FIAT | Feeat :: Fabbrica Italiana Automobili Torino.
+2 Saab | SAAB :: Svenska Aeroplan Aktiebolaget.
+2 SARS | Sars :: Severe acute respiratory syndrome.
+2~ Interpol | INTERPOL :: Strictly a squashed-together word, not first letters, but close enough to count.
+2 Snafu | SNAFU | Snafoo :: Situation normal, all fouled up (army slang, politely put).
+2 Nimby | NIMBY | Nimbyism :: Not in my back yard.
+2 Yuppie | Yuppies | Yuppy :: Young urban professional.
+2 DINK | Dinks :: Double income, no kids.
+3 Maser | MASER :: Microwave amplification by stimulated emission of radiation, laser's older cousin.
+3 Lidar | LIDAR | LiDAR :: Light detection and ranging.
+3~ Quasar | Quasars :: Strictly a squashed-together word, not first letters, but close enough to count.
+3~ Benelux | BENELUX :: Strictly a squashed-together word, not first letters, but close enough to count.
+3~ Fortran | FORTRAN :: Strictly a squashed-together word, not first letters, but close enough to count.
+3 COBOL | Cobol :: Common Business-Oriented Language.
+3 SQL | Sequel :: Structured Query Language, often said "sequel".
+3 GUI | Gooey :: Graphical user interface, said "gooey".
+3 WYSIWYG | Wizzywig | Wysiwyg :: What you see is what you get.
+3 Scuzzy | SCSI :: Small Computer System Interface, said "scuzzy".
+3 POTUS | Potus | FLOTUS | SCOTUS :: President of the United States, and the First Lady and Supreme Court versions.
+3~ Texaco | TEXACO :: Strictly a squashed-together word, not first letters, but close enough to count.
+3 Esso | ESSO :: From the letters S.O., Standard Oil.
+3~ Sunoco | SUNOCO :: Strictly a squashed-together word, not first letters, but close enough to count.
+3 Arco | ARCO :: Atlantic Richfield Company.
+3 UEFA | Uefa | You-ay-fa :: Union of European Football Associations.
+3 CONCACAF | Concacaf :: Confederation of North, Central American and Caribbean Association Football.
+3 Fifo | FIFO | Fly-in fly-out :: Fly-in fly-out, in Aussie mining, or first in, first out.
+3 Lifo | LIFO :: Last in, first out.
+3 GIGO | Gigo :: Garbage in, garbage out.
+3 Kiss | KISS principle :: Keep it simple, stupid.
+3 UFO | Ufo | Yoofo :: Unidentified flying object. Some say it as a word, "yoofo".
+3 MIDI | Midi :: Musical Instrument Digital Interface.
+3 Dos | DOS | MS-DOS | MSDOS :: Disk Operating System.
+3 Bios | BIOS :: Basic input/output system.
+3 IMAX | Imax :: Image Maximum.
+3 NAFTA | Nafta :: North American Free Trade Agreement.
+3 ANZUS | Anzus :: Australia, New Zealand and United States security treaty.
+3 AUKUS | Aukus :: Australia, the UK and the US security pact.
+3 APEC | Apec :: Asia-Pacific Economic Cooperation.
+3 CERN | Cern :: From the French Conseil Européen pour la Recherche Nucléaire.
+3 DARPA | Darpa :: Defense Advanced Research Projects Agency.
+3 SETI | Seti :: Search for Extraterrestrial Intelligence.
+3~ Seabee | Seabees :: Strictly a squashed-together word, not first letters, but close enough to count.
+3~ Hazmat | HAZMAT :: Strictly a squashed-together word, not first letters, but close enough to count.
+3~ Ofsted | OFSTED :: Strictly a squashed-together word, not first letters, but close enough to count.
+3~ Ofcom | OFCOM :: Strictly a squashed-together word, not first letters, but close enough to count.
+3 Moma | MoMA :: Museum of Modern Art in New York.
+3 Lacma | LACMA
+4 Sohcahtoa | SOH CAH TOA | Soh cah toa :: The trigonometry memory trick: sine, cosine, tangent.
+4 Bodmas | BODMAS | Bidmas | Pemdas | PEMDAS :: Brackets, orders, division, multiplication, addition, subtraction.
+4 Roygbiv | ROYGBIV | Roy G Biv :: The colours of the rainbow.
+4 Homes | HOMES :: Huron, Ontario, Michigan, Erie, Superior: the Great Lakes.
+6 Pakistan :: The name was coined in 1933 partly from the initials of regions: Punjab, Afghania (the north-west), Kashmir, and Sindh, plus "stan" from Baluchistan.
+x BBC | ABC | USA | UK | FBI | CIA | DVD | ATM | TV | PC | CEO :: That is spelled out letter by letter, not said as a word.

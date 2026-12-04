@@ -1,0 +1,151 @@
+id: canberra-suburbs
+text: Name a suburb of Canberra.
+category: geography
+flavor: A city drawn on paper before a single street was laid. Some lines on the old plan lead into the lake.
+rules: Any suburb, town centre or district of Canberra in the ACT, plus Queanbeyan and Jerrabomberra just over the border.
+---
+1 Civic | City | Canberra City | Canberra CBD | The CBD
+1 Belconnen | Belco | Belconen | Belconnon | Bellconnen | Belconnen Town Centre
+1 Woden | Woden Valley | Woden Town Centre | Wodden
+1 Tuggeranong | Tuggers | Tuggeranog | Tuggaranong | Tuggranong
+1 Gungahlin | Gunghalin | Gungahlen | Gungalin | Gungarlin
+1 Braddon | Bradden
+1 Kingston
+1 Manuka | Manooka | Manukah
+1 Dickson | Dixon
+1 Barton
+2 Weston Creek | Weston Ck
+2 Molonglo | Molonglo Valley | Molonglow
+2 Fyshwick | Fishwick | Fyshwic
+2 Mitchell
+2 Ainslie | Ainsley | Ainslee
+2 Turner
+2 Reid
+2 Campbell | Campbel
+2 Parkes
+2 Acton
+2 Griffith
+2 Red Hill | Redhill
+2 Forrest | Forest
+2 Deakin
+2 Yarralumla | Yarralumbla | Yaralumla | Yarrolumla
+2 Narrabundah | Narrabunda | Narabundah
+2 Lyneham | Lynham
+2 O'Connor | OConnor | O Connor
+2 Watson
+2 Downer
+2 Hackett
+2 Bruce
+2 Kaleen | Kaleene
+2 Giralang | Giralan
+2 Lawson
+2 Macquarie
+2 Cook
+2 Aranda
+2 Hawker
+2 Page
+2 Scullin
+2 Weetangera | Weetangara
+2 Higgins
+2 Holt
+2 Kippax
+2 Macgregor | MacGregor | McGregor
+2 Dunlop
+2 Fraser
+2 Spence
+2 Charnwood
+2 Florey
+2 Latham
+2 Melba
+2 Evatt
+2 McKellar | Mckellar
+2 Phillip
+2 Curtin
+2 Hughes
+2 Garran
+2 Lyons
+2 Chifley
+2 Pearce
+2 Torrens
+2 Mawson
+2 Farrer
+2 Isaacs
+2 O'Malley | OMalley
+2 Kambah | Kamba
+2 Wanniassa | Waniassa | Wanniasa
+2 Greenway
+2 Erindale
+2 Ngunnawal | Ngunawal | Gunnawal
+2 Amaroo | Amaru
+2 Nicholls | Nichols
+2 Palmerston
+2 Harrison
+2 Franklin
+2 Casey
+2 Forde
+2 Bonner
+2 Crace
+2 Queanbeyan | Queanbayan | Quinbeyan | Queanbeyen | Queanbeyon
+2 Jerrabomberra | Jerra | Jerrabombera | Jerabomberra
+3 Duffy
+3 Holder
+3 Rivett
+3 Chapman
+3 Stirling
+3 Waramanga | Warramanga
+3 Fisher
+3 Weston
+3 Coombs
+3 Wright
+3 Denman Prospect | Denman
+3 Whitlam
+3 Strathnairn | Strathnaim
+3 Macnamara | McNamara
+3 Calwell | Calwel
+3 Conder
+3 Gordon
+3 Banks
+3 Theodore
+3 Chisholm | Chisolm
+3 Gowrie | Gowery
+3 Fadden
+3 Macarthur | McArthur
+3 Monash
+3 Oxley
+3 Richardson
+3 Isabella Plains | Isabella
+3 Bonython
+3 Gilmore
+3 Hume
+3 Symonston | Symonstone
+3 Beard
+3 Majura
+3 Pialligo | Pialigo
+3 Russell
+3 Kowen
+3 Hall
+3 Throsby
+3 Jacka
+3 Moncrieff | Moncrief
+3 Taylor
+3 Kenny
+3 Capital Hill
+3 Tharwa
+3 Uriarra | Uriarra Village
+3 Williamsdale
+3 Karabar | Karabah
+3 Crestwood
+3 Greenleigh
+3 Tralee
+4 Swinger Hill
+4 Pierces Creek
+4 Stromlo
+4 Coree
+4 Paddys River
+4 Tennent
+4 Rendezvous Creek
+4 Booth
+4 Cotter River
+6 Oaks Estate | Oaks :: A tiny pocket on the Queanbeyan border that is older than Canberra itself. The territory border drawn in 1911 left it on the ACT side.
+x Goulburn | Yass | Murrumbateman :: Those are NSW towns down the road, not part of Canberra.
+x Lake Burley Griffin :: That is the lake in the middle of town, not a suburb.

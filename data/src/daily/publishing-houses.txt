@@ -1,0 +1,177 @@
+id: publishing-houses
+text: Name a book publisher.
+category: culture
+flavor: Waterlogged books drift past, their spines swollen. You can still make out the little logos at the bottom.
+rules: Any real book publishing company or imprint, past or present, from anywhere in the world.
+---
+1 Penguin | Penguin Books | Penguin Random House | Pengiun | Pengwin | Penguin Classics
+1 Random House | Randomhouse | Random House Books
+1 HarperCollins | Harper Collins | Harper | Harper & Row | Harper and Row | Harpercollins Publishers | Harper Colins
+1 Simon & Schuster | Simon and Schuster | Simon & Shuster | Simon and Shuster | S&S
+1 Scholastic | Scholastic Books | Scolastic | Sholastic
+1 Bloomsbury | Bloomsbury Publishing | Bloomsberry | Bloomsbery
+1 Macmillan | Pan Macmillan | Pan | MacMillan | McMillan | Macmillian
+1 Hachette | Hachette Livre | Hachette Australia | Hatchette | Hachet
+1 Puffin | Puffin Books | Puffins
+1 Allen & Unwin | Allen and Unwin | Allen & Unwyn | Allen and Unwyn
+2 Oxford University Press | OUP | Oxford Press | Oxford
+2 Cambridge University Press | CUP | Cambridge Press
+2 Pearson | Pearson Education | Pearsons
+2 Faber & Faber | Faber and Faber | Faber | Fabre
+2 Little, Brown | Little Brown | Little, Brown and Company | Little Brown Book Group
+2 Usborne | Usborne Books | Usbourne | Usborn
+2 Ladybird | Ladybird Books | Lady Bird Books
+2 Walker Books | Walker
+2 Egmont | Egmont Books
+2 Golden Books | Little Golden Books | Golden Press
+2 Doubleday | Double Day | Doubleday Books
+2 Knopf | Alfred A. Knopf | Alfred Knopf | Nopf | Knoph
+2 Vintage | Vintage Books | Vintage Classics
+2 Bantam | Bantam Books | Bantam Press
+2 Ballantine | Ballantine Books | Del Rey | Del Ray
+2 Tor | Tor Books | Tor.com
+2 Orbit | Orbit Books
+2 Gollancz | Victor Gollancz | Golancz
+2 Harlequin | Harlequin Romance | Harlequinn
+2 Mills & Boon | Mills and Boon | Mills & Boone
+2 Dorling Kindersley | DK | DK Books | Dorling Kindersly
+2 Lonely Planet | Lonely Planet Guides
+2 Marvel | Marvel Comics
+2 DC Comics | DC | Detective Comics
+2 Dark Horse | Dark Horse Comics
+2 Image Comics | Image
+2 Viz Media | Viz
+2 Shueisha | Shūeisha | Shueisya
+2 Kodansha | Kōdansha
+2 Text Publishing | Text
+2 Picador | Picador Books
+2 Collins | William Collins | Collins Dictionaries | Collins Gem
+2 Heinemann | William Heinemann | Heineman
+2 Wiley | John Wiley & Sons | John Wiley and Sons | Wiley-Blackwell
+2 McGraw-Hill | McGraw Hill | McGrawHill
+2 Houghton Mifflin | Houghton Mifflin Harcourt | HMH | Harcourt | Houghton Mifflan
+2 Scribner | Charles Scribner's Sons | Scribners | Scribner's
+2 W. W. Norton | Norton | WW Norton | W.W. Norton & Company
+2 Hodder & Stoughton | Hodder and Stoughton | Hodder | Hodder Children's Books
+2 Orion | Orion Books | Orion Publishing
+2 Transworld | Transworld Publishers | Corgi | Corgi Books
+2 Headline | Headline Publishing
+2 Viking | Viking Press | Viking Books
+2 Signet | Signet Classics
+2 Pocket Books | Pocket
+2 Avon | Avon Books
+2 Dover | Dover Publications | Dover Thrift
+2 Wordsworth Editions | Wordsworth Classics | Wordsworth
+2 Everyman's Library | Everyman | Everymans Library
+2 Elsevier | Elsevir
+2 Springer | Springer Nature | Springer Verlag
+2 Routledge | Taylor & Francis | Taylor and Francis | Routlege
+2 Merriam-Webster | Merriam Webster | Webster's
+2 Encyclopaedia Britannica | Britannica | Encyclopedia Britannica
+2 Reader's Digest | Readers Digest
+2 National Geographic | Nat Geo | National Geographic Books
+3 Jonathan Cape | Cape
+3 Chatto & Windus | Chatto and Windus | Chatto
+3 Secker & Warburg | Secker and Warburg | Harvill Secker
+3 Hamish Hamilton | Hamish Hamilton Ltd
+3 Michael Joseph | Michael Joseph Ltd
+3 Allen Lane | Pelican | Pelican Books
+3 Quercus | Quercus Books
+3 Canongate | Canongate Books
+3 Granta | Granta Books
+3 Virago | Virago Press | Virago Modern Classics
+3 Profile Books | Profile
+3 Verso | Verso Books
+3 Farrar, Straus and Giroux | Farrar Straus Giroux | FSG
+3 Grove Press | Grove Atlantic | Grove
+3 Atlantic Books | Atlantic
+3 New Directions | New Directions Publishing
+3 Riverhead | Riverhead Books
+3 Putnam | G. P. Putnam's Sons | GP Putnam | Putnam's
+3 Dutton | E. P. Dutton | Dutton Books
+3 Henry Holt | Henry Holt and Company | Holt
+3 St. Martin's Press | St Martin's Press | St Martins | St. Martin's
+3 Crown | Crown Publishing | Crown Publishers
+3 Berkley | Berkley Books
+3 Ace Books | Ace
+3 DAW Books | DAW
+3 Baen | Baen Books
+3 Grand Central Publishing | Grand Central | Warner Books
+3 Atria | Atria Books
+3 Candlewick | Candlewick Press
+3 Chicken House | The Chicken House
+3 Nosy Crow | Nosey Crow
+3 Andersen Press | Anderson Press
+3 Templar | Templar Publishing
+3 Barefoot Books | Barefoot
+3 Chronicle Books | Chronicle
+3 Workman | Workman Publishing
+3 Abrams | Harry N. Abrams | Abrams Books
+3 Rough Guides | Rough Guide
+3 Methuen | Methuen Publishing
+3 Hutchinson | Hutchinson Heinemann
+3 Constable | Constable & Robinson | Constable and Robinson
+3 Longman | Longmans
+3 Blackwell | Blackwell Publishing | Basil Blackwell
+3 Chambers | Chambers Harrap | Harrap
+3 Sage | Sage Publications
+3 MIT Press | The MIT Press
+3 Princeton University Press | Princeton UP
+3 Yale University Press | Yale UP
+3 Harvard University Press | Harvard UP
+3 Hardie Grant | Hardie Grant Books
+3 Murdoch Books | Murdoch
+3 Angus & Robertson | Angus and Robertson
+3 University of Queensland Press | UQP
+3 Black Inc. | Black Inc | Black Ink
+3 Scribe | Scribe Publications
+3 Affirm Press | Affirm
+3 Magabala Books | Magabala
+3 Fremantle Press | Fremantle Arts Centre Press
+3 Wakefield Press | Wakefield
+3 Lothian | Lothian Books
+3 Gallimard | Éditions Gallimard | Editions Gallimard
+3 Flammarion | Éditions Flammarion
+3 Bertelsmann | Bertlesmann
+3 Suhrkamp | Suhrkamp Verlag
+3 Mondadori | Arnoldo Mondadori
+3 Einaudi | Giulio Einaudi
+3 Feltrinelli | Giangiacomo Feltrinelli
+3 Planeta | Grupo Planeta | Editorial Planeta
+3 Anagrama | Editorial Anagrama
+3 Shogakukan | Shōgakukan
+3 Kadokawa | Kadokawa Shoten
+3 Amazon Publishing | Kindle Direct Publishing | KDP
+3 Time-Life | Time Life Books
+3 Lerner | Lerner Publishing
+4 Giramondo | Giramondo Publishing
+4+ UWA Publishing | Melbourne University Press / MUP | NewSouth / NewSouth Publishing
+4 Pantheon | Pantheon Books
+4 Tin House | Tin House Books
+4 Graywolf | Graywolf Press
+4 McSweeney's | McSweeneys
+4 Fitzcarraldo | Fitzcarraldo Editions
+4 Pushkin Press | Pushkin
+4 Persephone Books | Persephone
+4 Folio Society | The Folio Society
+4 Bodley Head | The Bodley Head
+4 Edward Arnold | Arnold
+4 Ward Lock | Ward, Lock & Co
+4 Harvill | Harvill Press
+4 Fourth Estate | 4th Estate
+4 Weidenfeld & Nicolson | Weidenfeld and Nicolson | W&N
+4 Sphere | Sphere Books
+4 Klutz | Klutz Press
+4+ Gecko Press | Huia Publishers
+4 Seuil | Éditions du Seuil | Le Seuil
+4+ Actes Sud | Albin Michel
+4+ Fischer / S. Fischer Verlag | Rowohlt | Carlsen
+4+ Ediciones B | Alfaguara | Tusquets | Salamandra
+4+ Iwanami Shoten / Iwanami | Shinchosha | Bungeishunju
+5 Aldine Press | Aldine | Aldus Manutius
+5 Kelmscott Press | Kelmscott
+5 Hogarth Press | Hogarth
+5 Golden Cockerel Press | Golden Cockerel
+6 John Murray | John Murray Publishers :: For seven generations this family firm published giants: Lord Byron, Jane Austen's Emma and Charles Darwin's On the Origin of Species.
+x Amazon | Kindle | Audible | Booktopia | Dymocks | Waterstones | Barnes & Noble | Borders | QBD | Big W :: A bookshop or seller. Which company publishes the books?
+x J. K. Rowling | Roald Dahl | Stephen King :: An author. Which house published them?

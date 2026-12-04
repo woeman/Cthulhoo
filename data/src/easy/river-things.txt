@@ -1,0 +1,96 @@
+id: river-things
+text: Name something you might see or find at a river.
+category: geography
+flavor: The river runs brown and slow toward the sea. Whatever goes in upstream, the ocean gets to keep.
+rules: Anything you might see, find, do or hear in, on or beside a river or creek.
+---
+1 Water | Fresh water | Freshwater | Wawter
+1 Fish | Fishes | Fishy | Trout | Salmon | Perch | Carp | Murray cod | Cod | Bass | Eel | Eels | Yabby | Yabbies
+1 Ducks | Duck | Ducklings | Duckling
+1 Rocks | Rock | Stones | Stone | Pebbles | Pebble | Boulders | River stones | Skimming stones
+1 Bridge | Bridges | Footbridge | Foot bridge
+1 Boat | Boats | Rowboat | Row boat | Dinghy | Tinnie | Tinny
+1 Frogs | Frog | Tadpoles | Tadpole | Toad | Toads
+1 Trees | Tree | Willow | Willows | Weeping willow | River red gum | Red gum | Gum trees | Gum tree
+1 Mud | Muddy | Mudd | Sludge
+1 Fishing rod | Fishing | Rod | Fishing line | Fishing pole | Fisherman | Fishermen | Angler | Bait | Hook
+2 Canoe | Canoes | Kayak | Kayaks | Canoeing | Kayaking | Paddle | Paddles | Oar | Oars
+2 Raft | Rafting | White-water rafting | Whitewater rafting | Rafts
+2 Waterfall | Waterfalls | Falls | Rapids | White water | Whitewater | Cascade
+2 Sand | Sandbank | Sand bar | Sandbar | Riverbank | River bank | Bank | Banks
+2 Reeds | Reed | Bulrushes | Bulrush | Rushes | Cattails | Cattail | Water reeds
+2 Water lilies | Water lily | Lily pads | Lily pad | Lilypad
+2 Swans | Swan | Black swan | Black swans
+2 Geese | Goose
+2 Pelican | Pelicans
+2 Heron | Herons | Egret | Egrets | Ibis
+2 Kingfisher | Kingfishers | Kookaburra
+2 Platypus | Platypuses | Platypi | Platipus | Platypusses
+2 Turtle | Turtles | Tortoise | Long-necked turtle
+2 Water dragon | Water dragons | Lizard | Lizards
+2 Snake | Snakes | Water snake
+2 Crocodile | Crocodiles | Croc | Crocs | Alligator
+2 Hippo | Hippos | Hippopotamus
+2 Beaver | Beavers | Beaver dam
+2 Otter | Otters
+2 Water rat | Rakali | Rats | Water vole | Ratty
+2 Dragonfly | Dragonflies | Damselfly
+2 Mosquitoes | Mosquito | Mozzies | Mozzie | Mossies | Midges | Sandflies
+2 Insects | Bugs | Water boatman | Pond skater | Water skater | Water bugs | Water beetles
+2 Leeches | Leech
+2 Snails | Snail | Mussels | Freshwater mussels
+2 Algae | Pond scum | Slime | Green slime
+2 Moss | Mossy rocks
+2 Weed | Weeds | Waterweed | River weed
+2 Logs | Log | Driftwood | Fallen tree | Snag | Snags | Branches | Sticks | Stick
+2 Leaves | Leaf | Autumn leaves
+2 Rope swing | Rope | Tyre swing | Swing
+2 Swimming | Swimmers | Swimming hole | Waterhole | Water hole | Billabong
+2 Jumping in | Bombing | Bombs | Splash | Splashing
+2 Picnic | Picnics | Picnic blanket | Picnic table | BBQ | Barbecue
+2 Camping | Tent | Tents | Campsite | Campfire | Camp fire
+2 Ferry | Ferries | Punt | Car ferry
+2 Paddle steamer | Paddle boat | Riverboat | River boat | Steamboat | Houseboat | Houseboats
+2 Jetty | Pier | Wharf | Dock | Boat ramp | Mooring
+2 Lock | Locks | Weir | Weirs | Dam | Dams | Floodgate
+2 Water mill | Watermill | Mill | Water wheel | Waterwheel
+2 Current | Currents | Flow | Ripples | Ripple | Waves | Eddy | Whirlpool
+2 Bend | Bends | Meander | Meanders | Oxbow | Oxbow lake
+2 Island | Islands | Islet | River island
+2 Mouth | River mouth | Estuary | Delta
+2 Source | Spring | Stream | Creek | Brook | Tributary
+2 Flood | Floods | Flooding | Floodwater
+2 Gold | Gold panning | Panning for gold | Gold nuggets
+2 Path | Walking track | Track | Bike path | Riverwalk | Boardwalk
+2 Bench | Park bench | Seat
+2 Bin | Rubbish | Litter | Plastic bottle | Shopping trolley | Trolley
+2 Sign | Signs | No swimming sign
+2 Dog | Dogs | Dog swimming
+2 Cows | Cattle | Cow | Sheep | Horses | Kangaroos | Kangaroo | Wallaby
+2 Bird | Birds | Cormorant | Cormorants | Darter
+2 Bubbles | Bubble
+2 Reflection | Reflections
+2 Sunset | Sunrise | Sunshine
+2 Mist | Fog
+2 Ice | Frozen river
+3~ Bunyip | Bunyips :: A creature of legend said to lurk in billabongs. Nobody has caught one yet, but we will count it.
+3 Lyrebird
+3 Water spider | Fishing spider
+3 Crayfish | Freshwater crayfish | Crawfish | Marron | Redclaw
+3 Shrimp | Freshwater shrimp | Prawns
+3 Mayfly | Mayflies | Caddisfly
+3 Salamander | Newt | Axolotl
+3 Piranha | Piranhas
+3 Sturgeon | Pike | Catfish | Barramundi | Barra
+3 Eel trap | Fish trap | Fish weir
+3 Stepping stones | Stepping stone
+3 Ford | Causeway | Crossing
+3 Levee | Embankment
+3 Gorge | Canyon | Valley
+3 Gauge | Water level marker | Flood marker
+3 Rowing | Rowers | Rowing eight | Regatta
+3 Dragon boat | Dragon boats
+3 Lifejacket | Life jacket | PFD
+3 Bull shark | Bull sharks | Shark | Sharks
+6 Archerfish | Archer fish :: A fish of tropical rivers that knocks insects off overhanging leaves by spitting a jet of water at them.
+x Coral | Coral reef :: Coral lives in the salty sea, not in rivers.

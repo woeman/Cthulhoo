@@ -1,0 +1,134 @@
+id: dangerous-jobs
+text: Name a dangerous job.
+category: misc
+flavor: Down here even clocking on takes nerve. Check your air, check your line, and mind the dark.
+rules: Any real job known for its physical risks, from heights, fire, sea, machinery, animals or explosives.
+---
+1 Firefighter | Fireman | Firemen | Firefighters | Fire fighter | Firie | Firey | Fire officer
+1 Police officer | Police | Policeman | Policewoman | Cop | Cops | Copper | Police officer | Polise
+1 Soldier | Soldiers | Army | Military | Solider | Soilder | Infantry
+1 Miner | Miners | Coal miner | Mine worker | Gold miner | Minor
+1 Stuntman | Stunt performer | Stuntwoman | Stunt double | Stunt man | Stunts
+1 Lumberjack | Logger | Loggers | Timber cutter | Tree feller | Lumber jack | Lumberjak
+1 Astronaut | Astronauts | Austronaut | Astronaught | Cosmonaut
+1 Fisherman | Fisher | Commercial fisherman | Fishermen | Crab fisherman | Deep sea fisherman
+1 Electrician | Electricians | Sparky | Lineworker | Linesman | Lineman | Power line worker
+1 Pilot | Pilots | Test pilot | Crop duster | Aerial firefighter
+2 Roofer | Roofers | Roof plumber | Roof tiler
+2 Construction worker | Builder | Builders | Labourer | Laborer | Construction labourer | Builder's labourer | Brickie
+2 Scaffolder | Scaffolders | Scaffolder rigger | Skaffolder
+2 Crane operator | Crane driver | Tower crane operator | Dogman | Dogger
+2 Truck driver | Truckie | Trucker | Lorry driver | Long-haul truck driver | Road train driver
+2 Bomb disposal | Bomb disposal expert | Bomb squad | Bomb technician | EOD technician | Explosive ordnance disposal
+2 Deep sea diver | Commercial diver | Diver | Saturation diver | Underwater welder | Pearl diver | Abalone diver
+2 Window cleaner | Skyscraper window cleaner | High-rise window cleaner | Window washer
+2 Paramedic | Ambulance officer | Ambo | EMT | Paramedics
+2 Lifeguard | Lifesaver | Surf lifesaver | Lifeguards | Life guard
+2 Zookeeper | Zoo keeper | Big cat keeper | Snake handler | Crocodile handler | Reptile handler | Snake catcher
+2 Bull rider | Rodeo rider | Rodeo clown | Bullfighter | Bull fighter | Matador | Rodeo cowboy
+2 Racing driver | Race car driver | F1 driver | Formula One driver | Motorcycle racer | Speedway rider | Rally driver
+2 Jockey | Jockeys | Jockie | Jocky
+2 Security guard | Bodyguard | Bouncer | Security officer | Close protection officer
+2 Prison officer | Prison guard | Corrections officer | Correctional officer | Warder | Screw
+2 Volcanologist | Vulcanologist | Volcano scientist
+2 Storm chaser | Storm chasers | Tornado chaser
+2 Farmer | Farmers | Farm worker | Farmhand | Farm labourer | Jackaroo | Jillaroo | Station hand
+2 Mountain guide | Sherpa | Climbing guide | Mountaineer | Everest guide
+2 Oil rig worker | Oil rigger | Roughneck | Roustabout | Offshore oil worker | Oil driller | Driller
+2 Welder | Welders | Boilermaker
+2 War reporter | War correspondent | War photographer | Combat photographer | Foreign correspondent | Journalist
+2 Lion tamer | Animal trainer | Big cat trainer | Tiger trainer
+2 Sailor | Sailors | Seaman | Merchant sailor | Navy sailor | Deckhand
+2 Coast guard | Coastguard | Sea rescue | Lifeboat crew | Rescue swimmer | Rescue diver
+2 Tree surgeon | Arborist | Tree lopper | Tree climber | Arborists
+2 Skyscraper worker | Ironworker | Steel erector | Steelworker | Rigger | High-rise worker
+2 Demolition worker | Demolition | Demolition expert | Blaster | Explosives expert | Shotfirer
+2 Wildland firefighter | Bushfire fighter | Smokejumper | Smoke jumper | Hotshot | RFS volunteer | CFA volunteer
+2 Garbage collector | Garbo | Rubbish collector | Bin man | Binman | Refuse collector | Sanitation worker | Waste collector
+2 Taxi driver | Taxi drivers | Cabbie | Cab driver | Rideshare driver
+2 Bus driver | Bus drivers
+2 Traffic controller | Lollipop person | Road worker | Roadworker | Highway worker
+2 Spy | Secret agent | Undercover agent | Undercover cop | Intelligence officer | Special agent
+2 Special forces | SAS | Navy SEAL | Commando | Commandos | Paratrooper | Marine
+3 Mine rescuer | Mine rescue worker | Mines rescue
+3 Search and rescue | SAR | Rescue worker | Mountain rescue | Cave rescuer | Cave diver
+3 Helicopter pilot | Chopper pilot | Rescue helicopter pilot | Heli-logger
+3 Bush pilot | Flying doctor pilot | RFDS pilot
+3 Snake milker | Venom collector | Venom extractor
+3 Shark researcher | Shark biologist | Shark diver | Shark wrangler
+3 Crocodile farmer | Croc wrangler | Crocodile catcher | Croc catcher
+3 Beekeeper | Apiarist | Bee keeper
+3 Wildlife ranger | Park ranger | Game warden | Ranger | Anti-poaching ranger
+3 Wildlife photographer | Nature photographer | Wildlife filmmaker | Cameraman
+3 Explorer | Polar explorer | Antarctic expeditioner | Expeditioner
+3 Steeplejack | Steeple jack | Chimney worker
+3 Bridge painter | Tower climber | Telecom tower climber | Mobile tower climber | Wind turbine technician
+3 Chemical plant worker | Chemical worker | Refinery worker | Factory worker | Machine operator
+3 Sawmill worker | Mill worker | Sawmiller | Sawyer
+3 Steelworks worker | Foundry worker | Furnace worker | Smelter worker | Blast furnace worker
+3 Nuclear plant worker | Nuclear technician | Radiation worker | Nuclear engineer
+3 Pyrotechnician | Fireworks maker | Firework technician | Pyrotechnics expert
+3 Explosives manufacturer | Munitions worker | Ammunition factory worker
+3 Hazmat worker | Hazardous materials worker | Asbestos removalist | Asbestos remover
+3 Sewer worker | Flusher | Sewerage worker | Tunnel worker | Tunneller | Sandhog
+3 Quarry worker | Quarryman | Stone quarrier
+3 Shearer | Shearers | Sheep shearer
+3 Stockman | Drover | Cattle musterer | Musterer | Cowboy | Ringer
+3 Horse breaker | Horse trainer | Bronco buster | Horse wrangler
+3 Bodyguard of the president | Secret Service agent | Protection officer
+3 Detective | Homicide detective | Police detective
+3 Riot police | Riot officer | SWAT | SWAT officer | Tactical police | Special operations
+3 Border patrol | Border force officer | Customs officer
+3 Military medic | Combat medic | Army medic
+3 Jet pilot | Navy pilot | Top Gun
+3 Submariner | Submarine crew | Submarine sailor
+3 Mine clearer | Deminer | Mine clearance expert | Landmine clearer
+3 Peacekeeper | UN peacekeeper | Blue helmet
+3 Aid worker | Humanitarian worker | Relief worker | Red Cross worker
+3 Emergency doctor | ER doctor | Trauma surgeon | Flying doctor
+3 Nurse | Emergency nurse | ER nurse | Nurses
+3 Ebola doctor | Infectious disease doctor | Epidemiologist | Virologist | Lab scientist
+3 Daredevil | Stunt rider | Motorcycle stuntman | Human cannonball | Escape artist | Escapologist
+3 Wingwalker | Wing walker | Stunt pilot | Aerobatic pilot | Air show pilot
+3 Skydiving instructor | Skydiver | Parachute instructor | BASE jumper | Wingsuit flyer
+3 Big wave surfer | Pro surfer | Surfer
+3 Free diver | Freediver | Free-diver
+3 Ice road trucker | Ice road driver
+3 Long-line fisherman | Crab fisher | Lobster fisherman | Cray fisherman | Crayfisherman | Trawlerman
+3 Ship captain | Sea captain | Tugboat captain | Harbour pilot | Marine pilot
+3 Dock worker | Docker | Wharfie | Stevedore | Longshoreman | Port worker
+3 Railway worker | Track worker | Fettler | Shunter | Train driver
+3 Elevator mechanic | Lift mechanic | Lift technician
+3 Mechanic | Mechanics | Car mechanic | Diesel mechanic
+3 Glazier | Glass installer | Glaziers
+3 Plumber | Plumbers | Gas fitter | Gasfitter
+3 Pest controller | Exterminator | Fumigator | Pest control
+3 Chef | Cook | Kitchen hand :: Hot oil, sharp knives and slippery floors make kitchens risky places.
+3 Butcher | Slaughterman | Meatworker | Abattoir worker | Boner | Meat packer
+3 Avalanche controller | Ski patroller | Ski patrol
+3 Glacier guide | Ice climber | Climbing instructor | Rock climbing guide
+3 Caving guide | Cave guide | Speleologist | Caver
+3 White-water rafting guide | Rafting guide | River guide
+3 Bull catcher | Buffalo catcher | Camel catcher | Brumby runner
+3 Tornado scientist | Hurricane hunter | Hurricane hunter pilot | Meteorologist
+3 Antarctic scientist | Polar scientist | Expedition scientist
+3 Elephant keeper | Mahout | Elephant handler
+3 Bear wrangler | Animal wrangler | Wrangler
+3 Gold prospector | Prospector | Opal miner | Fossicker
+3 Oil firefighter | Well firefighter | Oil well firefighter
+3 Stunt coordinator | Fight coordinator
+4 Bounty hunter | Bail enforcement agent | Bail bondsman
+4 Cable car technician | Rope access technician | Abseiler | Rope access worker
+4 Bridge builder | Bridge worker | Bridge construction worker
+4 Lighthouse keeper | Lighthouse keepers
+4 Tightrope walker | Highwire walker | Funambulist | Trapeze artist | Acrobat | Circus performer
+4 Fire breather | Fire eater | Fire performer | Knife thrower | Sword swallower
+4 Alligator wrestler | Gator wrestler | Crocodile wrestler
+4 Radiographer | X-ray technician | Radiologist
+4 Tunnel boring machine operator | TBM operator | Tunnel driller
+4 Snow plough driver | Snowplow driver | Grader driver
+5 Shark net contractor | Shark net worker | Drum line contractor
+2 Fighter pilot | Fighter pilots
+6 Powder monkey :: On old warships, powder monkeys were boys who ran gunpowder from the magazine up to the cannons during battle. Later miners used the name for explosives handlers.
+x Teacher | Accountant | Librarian | Receptionist | Office worker | Banker | Florist | Cashier :: Paper cuts aside, that job is fairly safe. Name a risky one.
+x Danger | Risk | Hazard | Job :: Which job? The deep wants a trade.

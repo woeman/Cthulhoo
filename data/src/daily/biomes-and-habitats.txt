@@ -1,0 +1,143 @@
+id: biomes-and-habitats
+text: Name a type of habitat, biome or ecosystem.
+category: science
+flavor: Every creature has a home it is built for. The trench, the vent, the black water: those are homes too.
+rules: Any kind of natural (or man-made) habitat, biome or ecosystem where living things live, by its general type.
+---
+1 Rainforest | Rain forest | Tropical rainforest | Jungle | Rainforrest | Rainforests
+1 Desert | Deserts | Hot desert | Dessert
+1 Ocean | Sea | Open ocean | Marine | Oceans
+1 Coral reef | Reef | Coral reefs | Corel reef
+1 Grassland | Grasslands | Prairie | Steppe | Pampas | Plains
+1 Savanna | Savannah | Savana | Savanah
+1 Tundra | Arctic tundra | Tundrah
+1 Forest | Forests | Woodland | Woods | Forrest
+1 Wetland | Wetlands | Marsh | Swamp | Bog
+1 Mountains | Mountain | Alpine | Alps
+2 Temperate forest | Temperate rainforest | Deciduous forest | Broadleaf forest
+2 Taiga | Boreal forest | Coniferous forest | Snow forest | Tiga
+2 Polar | Polar region | Ice cap | Arctic | Antarctic | Ice sheet
+2 Sea ice | Pack ice | Ice floe
+2 Mangrove | Mangroves | Mangrove swamp | Mangrove forest
+2 Estuary | Estuaries | Estury
+2 River | Rivers | Stream | Creek | Freshwater river
+2 Lake | Lakes | Freshwater lake
+2 Pond | Ponds | Billabong | Waterhole | Water hole
+2 Rock pool | Rockpool | Rock pools | Tide pool | Tidepool | Intertidal zone | Intertidal
+2 Beach | Sandy beach | Seashore | Shore | Coast | Coastline
+2 Sand dunes | Dunes | Dune
+2 Rocky shore | Cliffs | Sea cliffs | Cliff
+2 Kelp forest | Kelp forests | Kelp bed
+2 Seagrass meadow | Seagrass | Seagrass bed | Sea grass
+2 Deep sea | Deep ocean | Abyss | Abyssal zone | Abyssal plain
+2 Ocean trench | Trench | Hadal zone | Deep-sea trench
+2 Hydrothermal vent | Hydrothermal vents | Deep-sea vent | Black smoker
+2 Open sea | Pelagic zone | Pelagic
+2 Sunlight zone | Epipelagic | Twilight zone | Midnight zone
+2 Continental shelf | Shelf sea
+2 Outback | The bush | Bushland | Scrubland | Scrub | Mallee
+2 Heathland | Heath | Moorland | Moor | Moors
+2 Shrubland | Chaparral | Mediterranean scrub | Maquis | Fynbos
+2 Cloud forest | Montane forest
+2 Alpine meadow | Alpine grassland | Meadow | Meadows
+2 Cave | Caves | Cavern
+2 Rainforest canopy | Canopy | Forest floor | Understorey | Understory | Emergent layer
+2 Monsoon forest | Dry forest | Tropical dry forest
+2 Eucalypt forest | Eucalyptus forest | Gum forest | Sclerophyll forest | Dry sclerophyll | Wet sclerophyll
+2 Woodland savanna | Open woodland
+2 Floodplain | Flood plain | Floodplains
+2 Delta | River delta
+2 Salt marsh | Saltmarsh | Salt marshes
+2 Salt lake | Salt flat | Salt pan | Salt lakes
+2 Fen | Fens
+2 Peat bog | Peatland | Peat
+2 Oasis | Oases
+2 Volcanic island | Island | Islands
+2 Glacier | Glaciers | Ice field
+2 Permafrost
+2 Lagoon | Lagoons
+2 Atoll | Atolls
+2 Fjord | Fjords | Fiord
+2 Freshwater | Freshwater habitat
+2 Marine habitat | Saltwater
+2 Urban | City | Urban habitat | Towns | Cities
+2 Farmland | Farm | Fields | Paddock | Agricultural land
+2 Garden | Gardens | Backyard
+2 Park | Parks | Parkland
+2 Hedgerow | Hedge | Hedges
+2 Log | Rotting log | Dead wood
+2 Leaf litter | Leaf mould
+2 Soil | Underground | Burrow | Burrows
+2 Tree hollow | Tree hollows | Hollow
+3 Bamboo forest
+3 Pine forest | Pine plantation
+3 Old-growth forest | Ancient woodland | Primary forest
+3 Secondary forest | Regrowth
+3 Riparian zone | Riparian | Riverbank | River bank
+3 Benthic zone | Seabed | Sea floor | Seafloor | Ocean floor
+3 Littoral zone
+3 Neritic zone
+3 Cold seep | Cold seeps
+3 Whale fall | Whale falls
+3 Seamount | Seamounts
+3 Sponge garden
+3 Oyster reef | Shellfish reef
+3 Mudflat | Mudflats | Tidal flats
+3 Sea cave | Sea caves
+3 Blue hole | Blue holes
+3 Cenote | Cenotes
+3 Underground river | Subterranean river
+3 Aquifer | Groundwater
+3 Spring | Springs | Hot spring | Hot springs | Geothermal pool
+3 Mound spring | Mound springs | Great Artesian Basin springs
+3 Gibber plain | Gibber | Stony desert
+3 Spinifex | Spinifex grassland | Hummock grassland
+3 Mulga | Mulga woodland
+3 Brigalow
+3 Saltbush plain | Saltbush | Chenopod shrubland
+3 Rangeland | Rangelands
+3 Tropical savanna | Top End savanna
+3 Vine thicket | Dry rainforest
+3 Subtropical rainforest
+3 Cool temperate rainforest
+3 Button grass plain | Buttongrass moorland | Buttongrass
+3 Snow gum woodland | Snow gums
+3 Alpine bog | Sphagnum bog
+3 Ice shelf
+3 Polar desert
+3 Cold desert
+3 Semi-desert | Semi-arid
+3 Xeric shrubland
+3 Sand plain
+3 Thornscrub | Thorn forest
+3 Miombo woodland | Miombo
+3 Llanos
+3 Cerrado
+3 Pantanal
+3 Veld | Veldt
+3 Outback gorge | Gorge | Gorges | Canyon
+3 Rocky outcrop | Outcrop | Inselberg | Kopje
+3 Scree slope | Scree
+3 Treeline | Tree line
+3 Krummholz
+3 Páramo | Paramo
+3 Puna
+3 Wadi | Wadis
+3 Playa
+3 Ephemeral wetland | Claypan | Gilgai
+3 Vernal pool | Vernal pools
+3 Rice paddy | Paddy field | Rice field
+3 Orchard | Orchards
+3 Plantation
+3 Reservoir | Dam
+3 Canal | Canals
+3 Ditch
+3 Sewer | Sewers
+3 Rubbish dump | Landfill | Tip
+3 Roof | Rooftop | Green roof
+3 Wall | Stone wall | Dry stone wall
+3 Shipwreck | Artificial reef
+3 Harbour | Marina | Pier | Jetty
+3 Epiphyte | Epiphytes
+6 Phytotelma | Bromeliad pool | Phytotelmata :: A tiny pool of rainwater held by a plant, such as in a bromeliad's leaves. Frogs, insects and even crabs can live in one.
+x Weather | Climate :: Climate shapes a biome, but is not one itself.

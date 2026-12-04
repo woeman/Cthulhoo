@@ -276,7 +276,11 @@
     "Show Kelpie dog",
     "Kelpie cross",
     "Kelpie x",
-    "Kelpie mix"
+    "Kelpie mix",
+    "Red Kelpie",
+    "Red and tan Kelpie",
+    "Black and tan Kelpie",
+    "Blue Kelpie"
    ],
    "tier": 1
   },
@@ -2104,7 +2108,9 @@
     "Staffordshire Terrier",
     "American Staffordshire Terrier dog",
     "AmStaff dog",
-    "Staffordshire Terrier dog"
+    "Staffordshire Terrier dog",
+    "American Staffy",
+    "American Staffie"
    ]
   },
   {
@@ -3013,7 +3019,9 @@
    "answer": "Plott Hound",
    "tier": 5,
    "aliases": [
-    "Plott Hound dog"
+    "Plott Hound dog",
+    "Plott",
+    "Plott dog"
    ]
   },
   {

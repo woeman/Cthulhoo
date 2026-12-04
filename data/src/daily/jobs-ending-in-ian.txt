@@ -1,0 +1,59 @@
+id: jobs-ending-in-ian
+text: Name a job that ends in -ian.
+category: language
+flavor: The trench keeps a staff of strange specialists, and every name tag finishes with the same soft sigh.
+rules: Any real job, profession or role whose usual English name ends in -ian, like librarian or electrician.
+---
+1 Librarian | Librarians | Libarian | Librarien | Liberian
+1 Electrician | Electricians | Sparky | Electrition | Electricain | Electrican
+1 Musician | Musicians | Musition | Musican
+1 Magician | Magicians | Magition | Magican
+1 Comedian | Comedians | Comedien | Comedan | Stand-up comedian
+1 Politician | Politicians | Politition | Politican
+1 Technician | Technicians | Tech | Technition | Lab technician | Dental technician
+1 Vet | Veterinarian | Veterinarians | Veternarian | Veterinarien :: Veterinarian ends in -ian; the deep accepts the short vet too.
+1 Historian | Historians | Historien
+1 Physician | Physicians | Physition | Phisician
+2 Optician | Opticians | Optition | Optican
+2 Beautician | Beauticians | Beautition | Beautitian
+2 Dietitian | Dietician | Dieticians | Dietitians | Dietition
+2 Mathematician | Mathematicians | Mathematition | Mathmatician
+2 Paediatrician | Pediatrician | Paediatricians | Pediatricians | Pedeatrician
+2 Statistician | Statisticians | Statistition | Statistican
+2 Mortician | Morticians | Mortition
+2 Guardian | Guardians | Legal guardian
+2 Custodian | Custodians | Custodien
+2 Clinician | Clinicians
+2 Academician | Academicians
+2 Theologian | Theologians | Theologan
+2 Grammarian | Grammarians | Grammerian
+2 Obstetrician | Obstetricians | Obstetrition | Obstretician
+2 Logistician | Logisticians
+2 Cosmetician | Cosmeticians
+2~ Comedienne :: The feminine form of comedian, ending in -enne. Close enough to a sigh for the deep.
+2 Tragedian | Tragedians
+3 Geriatrician | Geriatricians
+3 Diagnostician | Diagnosticians
+4 Rhetorician | Rhetoricians
+4 Phonetician | Phoneticians
+4 Dialectician | Dialecticians
+4 Arithmetician | Arithmeticians
+4 Geometrician | Geometricians
+4 Metaphysician | Metaphysicians
+3 Logician | Logicians
+3 Tactician | Tacticians
+3 Theoretician | Theoreticians
+5 Mechanician | Mechanicians
+4 Econometrician | Econometricians
+3 Parliamentarian | Parliamentarians
+3 Antiquarian | Antiquarians | Antiquarian bookseller
+3 Humanitarian | Humanitarian worker
+3 Thespian | Thespians
+3 Equestrian | Equestrians
+2 Esthetician | Aesthetician | Estheticians | Aestheticians | Esthetition
+2+ Pharmacy technician | IT technician | Computer technician | Vet technician | Veterinary technician
+3 Physician assistant | Physician associate
+6 Acoustician | Acousticians :: An acoustician is a scientist of sound who shapes concert halls, recording studios and quiet offices so that they sound just right.
+x Teacher | Doctor | Nurse | Lawyer | Plumber | Chef | Pilot | Dentist | Pianist :: That job does not end in -ian.
+x Civilian | Pedestrian | Vegetarian | Barbarian | Valedictorian | Egyptian :: It ends in -ian, but it is not a job.
+x Sacristan | Chieftain | Chamberlain | Artisan | Partisan :: It ends in -an, not quite -ian.

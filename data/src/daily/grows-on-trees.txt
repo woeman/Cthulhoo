@@ -1,0 +1,165 @@
+id: grows-on-trees
+text: Name something that grows on a tree.
+category: nature
+flavor: Some trees grow where no light reaches. What hangs from their branches does not bear thinking about.
+rules: Any fruit, nut, seed, pod, leaf, flower or other living thing that grows on trees, by its everyday name.
+---
+1 Apple | Apples | Aple | Appel
+1 Orange | Oranges | Orang
+1 Leaf | Leaves | Leafs | Leeves | Leef
+1~ Banana | Bananas | Bannana | Banan :: A banana plant is really a giant herb, not a tree. We'll let it grow.
+1 Coconut | Coconuts | Cocunut | Coconutt | Cocconut
+1 Lemon | Lemons | Lemmon
+1 Mango | Mangoes | Mangos | Mangoe
+1 Pear | Pears | Pare
+1 Cherry | Cherries | Cherrys | Chery
+1 Peach | Peaches | Peech
+1 Acorn | Acorns | Akorn
+1 Pine cone | Pinecone | Pine cones | Pinecones | Cone | Cones
+1 Nut | Nuts
+1 Blossom | Blossoms | Flower | Flowers | Cherry blossom | Apple blossom | Bloom | Blossum
+1 Plum | Plums | Plumb
+1 Fruit | Fruits | Froot
+2 Lime | Limes
+2 Mandarin | Mandarins | Tangerine | Mandarine | Clementine | Satsuma
+2 Grapefruit | Grapefruits | Grape fruit
+2 Apricot | Apricots | Apricott | Aprecot
+2 Nectarine | Nectarines | Nectarene
+2 Fig | Figs
+2 Avocado | Avocados | Avo | Avocadoes | Avacado | Avacardo
+2 Olive | Olives | Olieve
+2 Walnut | Walnuts | Wallnut
+2 Almond | Almonds | Almon
+2 Pecan | Pecans | Peecan
+2 Chestnut | Chestnuts | Chesnut | Conker | Conkers | Horse chestnut
+2 Hazelnut | Hazelnuts | Hazel nut | Filbert | Cobnut
+2 Macadamia | Macadamias | Macadamia nut | Macadamia nuts | Macca | Macadamea | Bauple nut
+2 Cashew | Cashews | Cashew nut | Cashew apple
+2 Pistachio | Pistachios | Pistacio | Pistachio nut
+2 Brazil nut | Brazil nuts
+2 Pine nut | Pine nuts | Pinenut | Pignoli
+2 Bark | Tree bark
+2 Branch | Branches | Twig | Twigs | Stick | Sticks | Bough
+2 Seed | Seeds | Seed pod | Seedpod | Pods | Pod
+2 Gumnut | Gumnuts | Gum nut | Gum nuts
+2 Moss | Mosses | Mos
+2 Lichen | Lichens | Liken | Lychen
+2 Mistletoe | Missletoe | Misteltoe
+2 Mushroom | Mushrooms | Fungus | Fungi | Bracket fungus | Shelf fungus | Toadstool
+2 Sap | Resin | Gum | Maple syrup :: Sap oozes from the trunk; maple syrup is boiled-down sap.
+2 Ivy | Vine | Vines | Creeper | Creepers | Liana | Lianas
+2 Orchid | Orchids | Staghorn | Staghorn fern | Elkhorn | Elkhorn fern | Birds nest fern | Epiphyte
+2 Cocoa pod | Cocoa | Cacao | Cocoa beans | Cacao pod
+2 Coffee | Coffee cherry | Coffee beans :: (A coffee bush can grow into a small tree.)
+2 Papaya | Pawpaw | Paw paw | Papaw
+2 Guava | Guavas
+2 Lychee | Lychees | Litchi | Lichee
+2 Longan | Longans
+2 Rambutan | Rambutans
+2 Durian | Durians | Durien
+2 Jackfruit | Jack fruit | Jakfruit
+2 Breadfruit | Bread fruit
+2 Starfruit | Star fruit | Carambola
+2 Persimmon | Persimmons | Sharon fruit | Kaki
+2 Quince | Quinces
+2 Pomegranate | Pomegranates | Pomegranite | Pomgranate
+2 Loquat | Loquats
+2 Mulberry | Mulberries | Mulbery
+2 Date | Dates | Medjool | Date palm
+2 Kumquat | Cumquat | Kumquats
+2 Custard apple | Cherimoya | Soursop | Sugar apple
+2 Tamarind | Tamarinds
+2 Carob | Carob pod | Carob pods
+2 Nutmeg | Mace
+2 Cinnamon :: The spice is the dried inner bark.
+2 Cloves | Clove :: Dried flower buds of the clove tree.
+2 Allspice | Pimento
+2 Bay leaf | Bay leaves | Bay
+2 Curry leaf | Curry leaves
+2 Makrut lime leaf | Makrut lime | Lime leaves | Makrut lime leaves
+2 Wattle | Wattle flowers | Wattleseed | Wattle seed
+2 Bottlebrush | Bottle brush | Callistemon
+2 Banksia | Banksias | Banksia cone
+2 Jacaranda flowers | Jacaranda | Jacarandas
+2 Gum blossom | Eucalyptus flowers | Gum flowers
+2 Catkin | Catkins | Pussy willow
+2 Helicopter seeds | Helicopters | Samara | Samaras | Sycamore seeds | Maple keys | Whirlybirds | Keys
+2~ Bird's nest | Nest | Nests | Birds nest :: Built in a tree rather than grown on it, but fair enough.
+2~ Bees' nest | Beehive | Hive | Wasp nest | Wasps nest :: Built in a tree rather than grown on it, but fair enough.
+2~ Caterpillar | Caterpillars | Grubs | Bugs | Insects :: They live on trees rather than grow there, but fair enough.
+3 Gall | Galls | Oak apple :: Galls are swellings that trees grow around insect eggs or fungus.
+2 Thorn | Thorns | Spike | Spikes | Prickles
+2 Buds | Bud | Leaf bud
+2 Rubber | Latex
+2 Cork | Cork bark
+2 Kapok | Silk cotton
+2 Spanish moss | Old man's beard
+3 Ackee | Akee
+3 Mangosteen | Mangosteens
+3 Salak | Snake fruit
+3 Langsat | Lanzones | Duku
+3 Santol
+3 Marula | Marula fruit
+3 Baobab fruit | Baobab | Monkey bread
+3 Shea nut | Shea | Shea butter nut
+3 Kola nut | Cola nut | Kola
+3 Betel nut | Areca nut | Areca
+3 Candlenut | Kukui nut
+3 Quandong | Quandongs | Desert peach
+3 Davidson's plum | Davidson plum
+3 Lilly pilly | Lillypilly | Lilli pilli | Riberry
+3 Finger lime | Finger limes | Caviar lime
+3 Kakadu plum | Gubinge | Billygoat plum
+3 Bunya nut | Bunya | Bunya pine nut
+3 Illawarra plum
+3 Monkey puzzle nut | Araucaria nut
+3 Ginkgo nut | Ginkgo | Ginko nut | Gingko
+3 Butternut | White walnut
+3 Hickory nut | Hickory
+3 Beech nut | Beechnut | Beechmast | Mast
+3 Sloe | Sloes | Blackthorn
+3 Rowan berries | Rowan | Mountain ash berries
+3 Elderberry | Elderberries | Elderflower | Elder
+3 Hawthorn berries | Haws | Haw
+3 Crab apple | Crab apples | Crabapple
+3 Medlar | Medlars
+3 Service berry | Serviceberry | Saskatoon | Juneberry
+3 Asimina | American pawpaw
+3 Jujube | Jujubes | Chinese date | Red date
+3 Sapodilla | Chikoo | Chico
+3 Mamey | Mamey sapote | Sapote | Black sapote
+3 Feijoa | Feijoas | Pineapple guava
+3 Tamarillo | Tree tomato | Tamarillos
+3 Jabuticaba | Jaboticaba
+3 Açaí | Acai | Acai berry | Açaí berries
+3 Miracle fruit | Miracle berry
+3 Sausage tree | Sausage fruit :: An African tree whose fruit hangs like giant sausages.
+3 Cannonball tree | Cannonball fruit
+3 Calabash | Calabash tree
+3 Magnolia | Magnolias | Magnolia flowers
+3 Frangipani | Plumeria | Frangipanis
+3 Poinciana | Flame tree | Flamboyant
+3 Mimosa
+3 Burl | Burr | Burls :: A knobbly growth on a trunk, prized by woodworkers.
+3 Witches' broom :: A dense clump of twigs caused by fungus, insects or mistletoe.
+3 Bromeliad | Bromeliads
+3 Algae | Green algae
+4 Ambarella | June plum
+4 Jambu | Rose apple | Water apple | Wax apple
+4 Bilimbi | Belimbing
+4 Pulasan
+4 Marang
+4 Cempedak
+4 Abiu
+4 Rollinia | Biribá
+4 Cupuaçu | Cupuacu
+4 Pequi
+4 Pili nut | Pili
+4 Mongongo nut | Mongongo
+4 Bael | Bael fruit | Wood apple
+4 Amla | Indian gooseberry
+4 Chironji
+6 Dragon's blood :: The deep red resin that oozes from dragon's blood trees on Socotra island, once used as dye, varnish and medicine.
+x Tree | Trees :: That is the tree itself. What grows on it?
+x Grape | Grapes | Strawberry | Strawberries | Watermelon | Pineapple | Potato | Carrot | Tomato | Peanut :: That grows on a vine, a bush or the ground, not a tree.
+x Money :: Sadly not. Money doesn't grow on trees.

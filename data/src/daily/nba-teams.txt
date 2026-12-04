@@ -1,0 +1,71 @@
+id: nba-teams
+text: Name an NBA basketball team.
+category: sport
+flavor: Tip-off under drowned arena lights. The shot clock ticks, and something tall waits in the key.
+rules: Any current or former team in the NBA (or its first league, the BAA), by nickname, with or without its city.
+---
+1 Los Angeles Lakers | Lakers | LA Lakers | L.A. Lakers | Lakkers | Laykers | Los Angles Lakers
+1 Chicago Bulls | Bulls | Chicago Bull | Chigago Bulls
+1 Boston Celtics | Celtics | Seltics | Celtic | Boston Celtic | Celtix | Keltics
+1 Golden State Warriors | Warriors | GSW | Dubs | Golden State | Golden St Warriors | Worriors
+1 Miami Heat | Heat | Maimi Heat
+1 New York Knicks | Knicks | Knickerbockers | New York Knickerbockers | NY Knicks | Nicks | Knics
+1 Toronto Raptors | Raptors | Raptor | Rapters | Raptas
+1 Cleveland Cavaliers | Cavaliers | Cavs | Cavalliers | Cavilers | Cleveland Cavs
+2 Brooklyn Nets | Nets | Brooklyn
+2 Philadelphia 76ers | 76ers | Sixers | Seventy-Sixers | Seventy Sixers | Philly Sixers | Philadelphia Sixers | Phila 76ers
+2 Phoenix Suns | Suns | Pheonix Suns | Phenix Suns
+2 San Antonio Spurs | Spurs | San Antonio
+2 Dallas Mavericks | Mavericks | Mavs | Maverick | Mavricks | Mavericks Dallas
+2 Houston Rockets | Rockets | Rocket | Huston Rockets
+2 Denver Nuggets | Nuggets | Nuggs | Nugget
+2 Milwaukee Bucks | Bucks | Milwaukie Bucks | Milwalkee Bucks
+2 Oklahoma City Thunder | Thunder | OKC | OKC Thunder | Oklahoma Thunder
+2 Utah Jazz | Jazz | Yuta Jazz
+2 Orlando Magic | Magic
+2 Sacramento Kings | Kings | Sacremento Kings | Sacramento
+2 Los Angeles Clippers | Clippers | LA Clippers | L.A. Clippers | Clips | Clipers
+2 Portland Trail Blazers | Trail Blazers | Blazers | Trailblazers | Portland Trailblazers | Rip City
+2 Detroit Pistons | Pistons | Piston | Bad Boys Pistons
+2 Atlanta Hawks | Hawks | Hawk
+2 Indiana Pacers | Pacers | Pacer | Indianapolis Pacers
+2 Memphis Grizzlies | Grizzlies | Grizzles | Grizz | Grizzly | Memphis Grizzlys
+2 Minnesota Timberwolves | Timberwolves | Wolves | T-Wolves | Timber Wolves | Timberwolfs
+2 New Orleans Pelicans | Pelicans | Pels | Pelican | Pellicans
+2 Charlotte Hornets | Hornets | Hornet | Charlotte
+2 Washington Wizards | Wizards | Wizzards | Wizard
+3 Seattle SuperSonics | SuperSonics | Sonics | Seattle Sonics | Super Sonics | Supersonics
+3 Vancouver Grizzlies | Vancouver Grizzlys | Vancouver Grizzles
+3 New Jersey Nets | NJ Nets | New York Nets
+3 Charlotte Bobcats | Bobcats | Bobcat
+3 Washington Bullets | Bullets | Baltimore Bullets | Capital Bullets
+3 New Orleans Hornets | New Orleans/Oklahoma City Hornets
+3 Minneapolis Lakers | Minneapolis Laker
+3 San Diego Clippers
+3 Buffalo Braves | Braves
+4 Kansas City Kings | Kansas City-Omaha Kings | KC Kings
+4 Cincinnati Royals | Rochester Royals | Royals
+4 Syracuse Nationals | Nationals | Syracuse Nats | Nats
+4 San Francisco Warriors | Philadelphia Warriors
+4 St. Louis Hawks | St Louis Hawks | Saint Louis Hawks | Milwaukee Hawks | Tri-Cities Blackhawks
+4 Fort Wayne Pistons | Fort Wayne Zollner Pistons
+4 San Diego Rockets
+4 New Orleans Jazz
+4 Chicago Zephyrs | Zephyrs | Chicago Packers
+5 Chicago Stags | Stags
+5 St. Louis Bombers | St Louis Bombers | Bombers
+5 Washington Capitols | Capitols
+5 Providence Steamrollers | Steamrollers
+5 Indianapolis Olympians | Olympians
+5 Anderson Packers
+5 Waterloo Hawks
+5 Detroit Falcons | Falcons
+5 Cleveland Rebels | Rebels
+5 Pittsburgh Ironmen | Ironmen
+5 Indianapolis Jets
+6 Toronto Huskies :: The Huskies hosted the very first game of the BAA, the league that became the NBA, losing to the New York Knicks in Toronto on 1 November 1946.
+x Harlem Globetrotters | Globetrotters :: The Globetrotters are a famous exhibition team, never an NBA club.
+x Sydney Kings | Perth Wildcats | Melbourne United :: That is an Australian NBL team, not an NBA one.
+x Washington Generals :: They were the Globetrotters' long-suffering opponents, not an NBA team.
+x Los Angeles Sparks | Las Vegas Aces | New York Liberty :: That is a WNBA team, the women's league, not the NBA.
+x Chicago Bears | Dallas Cowboys | Green Bay Packers :: That is an NFL gridiron team, not a basketball one.

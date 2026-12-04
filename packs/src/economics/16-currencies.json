@@ -145,7 +145,13 @@
     "Niue dollar",
     "Kiwi",
     "Continental",
-    "Continental currency"
+    "Continental currency",
+    "A$",
+    "AU$",
+    "US$",
+    "NZ$",
+    "Petrodollar",
+    "Eurodollar"
    ],
    "tier": 1,
    "lenient": [
@@ -161,6 +167,13 @@
       "Kiwi"
      ],
      "line": "{said} is slang. The deep has converted it at the official rate. Counted."
+    },
+    {
+     "said": [
+      "Petrodollar",
+      "Eurodollar"
+     ],
+     "line": "US dollars living abroad, or paid for oil. Still dollars. Counted."
     }
    ]
   },
@@ -275,7 +288,9 @@
     "Franco",
     "Katanga franc",
     "Franc Pacifique",
-    "Pacific franc"
+    "Pacific franc",
+    "Franc germinal",
+    "Germinal franc"
    ],
    "tier": 2
   },
@@ -511,7 +526,9 @@
     "Deener",
     "Deaner",
     "Two bob",
-    "Ten bob"
+    "Ten bob",
+    "Shilling coin",
+    "Shilling coins"
    ],
    "tier": 2,
    "lenient": [
@@ -2259,6 +2276,46 @@
    "lore": "A local currency for one district of south London, launched in 2009. David Bowie is on the ten."
   },
   {
+   "answer": "Rum",
+   "aliases": [
+    "Rum currency",
+    "Rum money"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Colonial Sydney paid its wages in rum. It went about as well as you'd think, and ended in a rebellion. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Tea bricks",
+   "aliases": [
+    "Tea brick",
+    "Brick tea"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Pressed tea, spent like cash from Tibet to Siberia. You could drink your savings. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Cigarettes",
+   "aliases": [
+    "Cigarette",
+    "Cigarette currency",
+    "Cigarette money"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "The money of POW camps and prison yards. An economist who was there wrote a famous paper about it. Counted."
+    }
+   ]
+  },
+  {
    "answer": "Rai stones",
    "aliases": [
     "Rai",
@@ -2395,7 +2452,9 @@
     "Holy dollar",
     "Two dollar coin",
     "Dollar coin",
-    "Fifty cent coin"
+    "Fifty cent coin",
+    "Holey dollar and dump",
+    "Sequin"
    ],
    "reason": "A coin, not a currency of its own."
   },
@@ -2412,7 +2471,10 @@
    "aliases": [
     "Silver",
     "Bullion",
-    "Copper"
+    "Copper",
+    "Gold bullion",
+    "Gold nuggets",
+    "Gold standard"
    ],
    "reason": "A metal, not a currency, though plenty of currencies were made of it."
   },
@@ -2445,7 +2507,12 @@
     "Dosh",
     "Moolah",
     "Moola",
-    "Dough"
+    "Dough",
+    "Plastic",
+    "Barter",
+    "Bartering",
+    "Shrapnel",
+    "Loose change"
    ],
    "reason": "A way to pay, not a currency."
   },
@@ -2557,6 +2624,21 @@
     "Air miles"
    ],
    "reason": "Points, not money, whatever the airline says."
+  },
+  {
+   "answer": "Fiat currency",
+   "aliases": [
+    "Fiat money",
+    "Legal tender",
+    "Hard currency",
+    "Soft currency",
+    "Reserve currency",
+    "Foreign currency",
+    "Local currency",
+    "Paper money",
+    "Commodity money"
+   ],
+   "reason": "A kind of money, not a currency by name. Name one."
   }
  ],
  "section": "World economy"

@@ -6,7 +6,7 @@ Rules: Any wild member of the cat family, big or small, living or extinct. Famou
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (119 answers)
+## Accepted now (120 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -56,8 +56,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Indian Leopard
 - King Cheetah — King cheetahs
 
-### Tier 4: obscure (31)
+### Tier 4: obscure (32)
 
+- Civet — Civet cat | Civets | Palm civet | Asian palm civet | Common palm civet | Toddy cat | Luwak | Musang | African civet | Civit | Civett | Sivet
 - Rusty-spotted Cat — Prionailurus rubiginosus
 - Flat-headed Cat — Prionailurus planiceps
 - Asian Golden Cat — Temminck's Cat | Golden cat | Catopuma temminckii | Fire cat
@@ -154,7 +155,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Liger | Tigon | Tiglon | Litigon | Tiliger — "A lion-tiger hybrid, born only in captivity."
 - Hyena — "Not a cat, though closer to cats than to dogs."
 - Fossa — "A Madagascan predator that looks like a cat but isn't one."
-- Civet | Genet | Binturong | Linsang | Palm civet | African civet | Mongoose | Ringtail | Ringtail cat | Cacomistle | Bearcat | Meerkat | Meercat | Polecat — "Cat-like, but not a cat."
+- Mongoose | Ringtail | Ringtail cat | Cacomistle | Meerkat | Meercat | Polecat — "Cat-like, but not a cat."
 - Sphynx | Siamese | Persian | Maine Coon | Savannah | Tabby | Ragdoll | British Shorthair | Russian Blue | Scottish Fold | Abyssinian | Burmese | Birman | Norwegian Forest Cat | Exotic Shorthair | Devon Rex | Cornish Rex | Himalayan | American Shorthair | Oriental Shorthair | Turkish Van | Turkish Angora | Bombay | Egyptian Mau | Ragamuffin | Somali | Balinese | Tonkinese | Ocicat | Chartreux | Singapura | Korat | Japanese Bobtail | American Curl | Selkirk Rex | LaPerm | Munchkin | Havana Brown | Snowshoe | Burmilla | Nebelung | Toyger | Chausie | Pixie-bob | American Bobtail | Kurilian Bobtail | Peterbald | Donskoy | British Longhair | Cymric | Javanese | Colorpoint Shorthair | Oriental Longhair | Serengeti | Highlander | Minskin | Bambino | Dwelf | Ukrainian Levkoy | Australian Mist | Asian | Tiffanie | European Shorthair | Exotic Longhair | Scottish Straight | Neva Masquerade | American Wirehair | Minuet | German Rex | Chantilly-Tiffany | Thai | Arabian Mau | Aegean | Cyprus | Brazilian Shorthair | Ural Rex | Sokoke | Ojos Azules | Mekong Bobtail | York Chocolate | Bohemian Rex | Tennessee Rex | Kinkalow | Lambkin | Skookum | Safari | Mandalay | Raas | Toybob | Suphalak | Sam Sawet | Foldex | Kanaani | Anatolian | Ussuri | Seychellois | Dragon Li | Karelian Bobtail | Lykoi | Khao Manee | Bengal cat | Bengal kitten — "A domestic breed, not a wild cat."
 - Thylacine | Tasmanian Tiger | Thylacosmilus | Marsupial lion | Thylacoleo | Tiger quoll | Native cat — "A marsupial, not a cat."
 - Wampus cat — "A cat of Appalachian folklore. Unconfirmed."

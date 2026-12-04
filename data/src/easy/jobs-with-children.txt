@@ -1,0 +1,97 @@
+id: jobs-with-children
+text: Name a job where you work with children.
+category: misc
+flavor: Little lanterns bob through the kelp like a school excursion. Someone has to keep an eye on them all.
+rules: Any job where looking after, teaching, treating, coaching or entertaining children is a big part of the work.
+---
+1 Teacher | Teachers | Primary school teacher | Primary teacher | Techer | Teecher | Classroom teacher | School teacher
+1 Childcare worker | Child care worker | Childcare educator | Early childhood educator | Daycare worker | Day care worker | Childcare | Child carer | Childcare teacher
+1 Kindergarten teacher | Kindy teacher | Kinder teacher | Preschool teacher | Pre-school teacher | Kindergarden teacher | Kindergarten
+1 Nanny | Nannies | Au pair | Aupair | Nany | Governess
+1 Babysitter | Baby sitter | Baby-sitter | Babysitting | Sitter | Babysiter
+1 Paediatrician | Pediatrician | Kids doctor | Children's doctor | Child doctor | Paeditrician | Pediatrition
+1 Coach | Sports coach | Swimming coach | Footy coach | Soccer coach | Netball coach | Coache
+1 Swimming teacher | Swim teacher | Swimming instructor | Swim instructor | Learn to swim teacher
+1 Principal | School principal | Headmaster | Headmistress | Head teacher | Principle
+1 Teacher's aide | Teachers aide | Teacher aide | Teaching assistant | Learning support officer | School learning support | SLSO | Education assistant
+2 School nurse | Paediatric nurse | Pediatric nurse | Children's nurse | Kids nurse
+2 Midwife | Midwives | Midwyfe | Mid wife
+2 Children's entertainer | Kids entertainer | Party entertainer | Clown | Party clown | Magician | Kids magician | Face painter
+2 Children's author | Kids author | Picture book author | Children's writer | Children's book illustrator | Illustrator
+2 School counsellor | School counselor | School psychologist | Child psychologist | Child counsellor | Guidance officer
+2 Scout leader | Cub leader | Girl Guide leader | Guide leader | Brownie leader | Scouts leader
+2 Sports teacher | PE teacher | PDHPE teacher | Phys ed teacher | Gym teacher
+2 Music teacher | Piano teacher | Guitar teacher | Violin teacher | Singing teacher
+2 Dance teacher | Ballet teacher | Dance instructor | Dancing teacher
+2 Tutor | Tutors | Private tutor | Homework tutor | Maths tutor | Tuter
+2 Librarian | School librarian | Teacher librarian | Children's librarian | Libarian
+2 Crossing supervisor | Lollipop lady | Lollipop man | Lollipop person | School crossing guard | Crossing guard
+2 School bus driver | Bus driver
+2 Canteen worker | Canteen lady | Tuckshop lady | Tuck shop worker | Canteen manager
+2 Camp leader | Camp counsellor | Camp counselor | Holiday camp leader | OSHC worker | Vacation care worker | After school care worker | Before school care
+2 Speech pathologist | Speech therapist | Speechie | Speech teacher
+2 Occupational therapist | OT | Children's OT | Paediatric OT
+2 Social worker | Child protection worker | Caseworker | Case worker | DOCS worker | Child safety officer
+2 Foster parent | Foster carer | Foster mum | Foster dad | Foster parents
+2 Paediatric dentist | Kids dentist | Children's dentist | Dentist | School dentist
+2 Orthodontist | Orthodontists | Brace doctor
+2 Special education teacher | Special needs teacher | Special ed teacher | Support teacher | Learning support teacher
+2 Lifeguard | Lifeguards | Surf lifesaver | Pool lifeguard
+2 Nipper coach | Nippers coach | Nippers age manager | Age manager
+2 Gymnastics coach | Gym coach | Gymnastics teacher
+2 Karate teacher | Martial arts instructor | Taekwondo instructor | Judo coach | Karate sensei | Sensei
+2 Kids TV presenter | Children's TV presenter | The Wiggles | Wiggles | Play School presenter
+2 Toy shop worker | Toy store worker | Toy shop owner
+2 Children's hospital doctor | Neonatologist | NICU nurse | Neonatal nurse
+2 Child psychiatrist | Adolescent psychiatrist
+2 Music therapist | Play therapist | Art therapist
+2 Year adviser | Year advisor | Year coordinator | Homeroom teacher | Form teacher
+2 School receptionist | School office lady | School administrator | Front office
+2 Deputy principal | Assistant principal | Vice principal | Deputy head
+2 Relief teacher | Supply teacher | Substitute teacher | Casual teacher | Sub
+2 Teaching student | Student teacher | Prac teacher | Practicum teacher
+2 Children's photographer | School photographer | Baby photographer
+2 Baby swim instructor | Baby swim teacher | Water babies teacher
+2 Playgroup leader | Playgroup coordinator | Toy library worker
+2 Zoo educator | Museum educator | Education officer | Excursion guide
+2 Clown doctor | Clown doctors | Hospital clown
+2 Puppeteer | Puppet show performer | Puppeteers
+2 Storyteller | Story time leader | Storytime librarian
+2 Children's choir director | Choir teacher | Choir leader
+2 Pony club instructor | Riding instructor | Horse riding teacher
+2 Coach for little athletics | Little Athletics coach | Auskick coach | Junior coach
+2 Referee | Umpire | Junior referee | Junior umpire
+2 Kids party host | Party host | Party planner | Kids party planner
+2 Children's hairdresser | Kids hairdresser | Kids barber
+2 Child minder | Childminder | Crèche worker | Creche worker | Gym creche worker
+2 Family day care educator | Family day carer | Family daycare
+2 Youth worker | Youth workers | Youth leader | Youth support worker
+3 Juvenile justice officer | Youth justice officer | Youth detention officer
+3 Child actor coach | Acting coach | Drama teacher | Drama coach
+3 Chaperone | Child chaperone | Set tutor
+3 Children's TV producer | Kids TV producer
+3 Toy designer | Toy maker | Toymaker | Toy inventor
+3 Baby nurse | Maternal child health nurse | Child health nurse | Maternal and child health nurse | Plunket nurse
+3 Doula | Doulas
+3 Paediatric surgeon | Pediatric surgeon | Children's surgeon
+3 Paediatric physio | Children's physio | Kids physio
+3 Audiologist | Children's audiologist
+3 Optometrist | Kids optometrist
+3 School chaplain | School wellbeing officer | Wellbeing officer
+3 Science show presenter | Science educator | Incursion presenter
+3 Road safety educator | Bike education instructor | Bike ed teacher
+3 Surf school instructor | Surf coach | Surfing instructor
+3 Ski instructor | Snowboard instructor | Ski school teacher
+3 Tennis coach | Cricket coach | Basketball coach | Rugby coach
+3 Chess coach | Chess teacher
+3 Coding teacher | Robotics teacher | STEM teacher
+3 Language teacher | French teacher | Japanese teacher | EAL teacher | ESL teacher
+3 Art teacher | Pottery teacher | Craft teacher
+3 Cooking teacher | Food tech teacher | Home economics teacher
+3 Circus trainer | Circus school teacher
+3 Santa | Santa Claus | Shopping centre Santa | Easter Bunny :: Somebody has to play Santa for all those children.
+4 Montessori teacher | Steiner teacher | Waldorf teacher
+4 Child life specialist | Child life therapist
+6 Norland nanny | Norland nurse | Norlander :: Norland College in Bath has trained nannies since 1892. Its graduates wear a famous brown uniform and have cared for royal children.
+x Child | Children | Kid | Kids | Baby | School :: That is who or where, not the job.
+2~ Parent | Mum | Dad | Stay-at-home parent | Stay at home mum | Stay at home dad :: Unpaid, but the hardest job with children there is. The deep counts it.

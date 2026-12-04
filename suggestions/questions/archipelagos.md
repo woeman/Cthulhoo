@@ -1,0 +1,282 @@
+# Name an archipelago (a chain or group of islands).
+
+Question id: `archipelagos` · category: geography · source: `data/daily-more.json`
+
+Rules: Any named island group or chain anywhere in the world, including whole island nations that are archipelagos.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (251 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Hawaii — Hawaiian Islands | Hawai | Hawiian Islands
+- Galápagos Islands — Galapagos | Galapogos | Galapagoes
+- Philippines — Philipines | Phillipines | Phillippines | Filipinas
+- Indonesia — Indonesian Archipelago | Indonesia Islands | Indonisia
+- Japan — Japanese Archipelago | Japanese Islands
+- Maldives — Maldive Islands | Maldeves | Maldivs
+- Canary Islands — Canaries | Canary Isles | Canarys | Islas Canarias
+- Bahamas — Bahama Islands | Bahammas
+- Fiji — Fiji Islands | Fijian Islands | Figi
+- Whitsunday Islands — Whitsundays | Whitsunday Isles | Witsundays
+
+### Tier 2: common (144)
+
+- Azores — Açores | Azors
+- Madeira — Madeira Islands | Madiera
+- Balearic Islands — Balearics | Baleares | Balearic Isles | Ballearic Islands
+- Cyclades — Cyclades Islands | Kyklades
+- Dodecanese — Dodecanese Islands | Dodecanese Isles
+- Ionian Islands — Ionian Isles | Eptanisa
+- British Isles
+- Hebrides — Outer Hebrides | Inner Hebrides | Western Isles
+- Orkney Islands — Orkney | Orkneys
+- Shetland Islands — Shetland | Shetlands
+- Channel Islands — Channel Isles
+- Isles of Scilly — Scilly Isles | Scillies | Scilly
+- Faroe Islands — Faroes | Faeroe Islands | Faroe | Føroyar
+- Svalbard — Spitsbergen | Spitzbergen
+- Lofoten — Lofoten Islands | Lofotens
+- Aleutian Islands — Aleutians | Aleutian Isles
+- Florida Keys — The Keys
+- Thousand Islands
+- Andaman Islands — Andamans | Andaman and Nicobar Islands
+- Nicobar Islands
+- Lakshadweep — Laccadive Islands | Laccadives
+- Seychelles — Seychelle Islands | Seychelles Islands | Seychells
+- Comoros — Comoro Islands
+- Mascarene Islands — Mascarenes
+- Cape Verde — Cabo Verde | Cape Verde Islands
+- Solomon Islands — Solomons
+- Vanuatu — New Hebrides
+- Samoa — Samoan Islands | Samoa Islands
+- Tonga — Tongan Islands | Friendly Islands
+- Cook Islands — Cooks
+- Marshall Islands — Marshalls
+- Kiribati — Gilbert Islands
+- Tuvalu — Ellice Islands
+- Society Islands — Tahiti and the Society Islands
+- Marquesas Islands — Marquesas
+- Tuamotus — Tuamotu Archipelago | Tuamotu
+- French Polynesia
+- Mariana Islands — Marianas | Northern Mariana Islands
+- Caroline Islands — Carolines
+- Federated States of Micronesia — Micronesia
+- Palau — Belau
+- Torres Strait Islands — Torres Strait
+- Tiwi Islands — Tiwis
+- Furneaux Group — Furneaux Islands
+- Houtman Abrolhos — Abrolhos Islands | Abrolhos
+- Recherche Archipelago — Recherche
+- Sir Joseph Banks Group
+- Kuril Islands — Kurils | Kuriles | Kurile Islands
+- Ryukyu Islands — Ryukyus | Okinawa Islands | Nansei Islands
+- Spratly Islands — Spratlys
+- Paracel Islands — Paracels
+- Zanzibar Archipelago — Zanzibar
+- Bijagós Islands — Bijagos | Bissagos Islands
+- Falkland Islands — Falklands | Malvinas | Islas Malvinas
+- South Shetland Islands — South Shetlands
+- South Orkney Islands — South Orkneys
+- South Sandwich Islands
+- Tierra del Fuego — Fuego
+- Chiloé Archipelago — Chiloe
+- Juan Fernández Islands — Juan Fernandez
+- Greater Antilles
+- Lesser Antilles
+- Antilles
+- Virgin Islands — British Virgin Islands | US Virgin Islands | BVI | USVI
+- Leeward Islands
+- Windward Islands
+- Grenadines — Saint Vincent and the Grenadines
+- Turks and Caicos — Turks and Caicos Islands
+- Cayman Islands — Caymans
+- San Blas Islands — Guna Yala
+- Bay Islands — Islas de la Bahía
+- Queen Charlotte Islands — Haida Gwaii
+- Canadian Arctic Archipelago — Arctic Archipelago
+- Franz Josef Land
+- Novaya Zemlya
+- Severnaya Zemlya
+- New Siberian Islands
+- Åland Islands — Åland
+- Stockholm Archipelago — Stockholm Skärgård
+- Frisian Islands — Wadden Islands | West Frisian Islands
+- Aeolian Islands — Lipari Islands | Eolie
+- Maltese Islands — Malta
+- Sporades — Northern Sporades
+- Saronic Islands — Saronic Gulf Islands | Argo-Saronic Islands
+- Dalmatian Islands — Kornati | Kornati Islands
+- Kerguelen Islands — Kerguelen | Desolation Islands
+- Crozet Islands — Crozet
+- Chagos Archipelago — Chagos Islands | Chagos
+- Bismarck Archipelago — Bismarck
+- Louisiade Archipelago — Louisiades
+- Trobriand Islands — Trobriands
+- Admiralty Islands
+- Loyalty Islands
+- Banks Islands
+- Santa Cruz Islands
+- Phoenix Islands
+- Line Islands
+- Austral Islands — Tubuai Islands
+- Gambier Islands
+- Pitcairn Islands — Pitcairn
+- Chatham Islands — Chathams | Rēkohu
+- Kermadec Islands — Kermadecs
+- Auckland Islands
+- Bounty Islands
+- Antipodes Islands — Antipodes
+- Hauraki Gulf Islands
+- Bay of Islands
+- Riau Islands
+- Maluku Islands — Moluccas | Spice Islands | Molucca Islands
+- Lesser Sunda Islands — Nusa Tenggara
+- Greater Sunda Islands
+- Mergui Archipelago — Myeik Archipelago
+- Ha Long Bay
+- Phi Phi Islands — Koh Phi Phi
+- Sulu Archipelago
+- Visayas — Visayan Islands
+- Batanes
+- Zhoushan Archipelago — Zhoushan
+- Izu Islands
+- Ogasawara Islands — Bonin Islands
+- Goto Islands
+- Dahlak Archipelago
+- Farasan Islands
+- Bazaruto Archipelago — Bazaruto
+- Quirimbas Islands — Quirimbas
+- São Tomé and Príncipe
+- Los Roques — Los Roques Archipelago
+- Islas Marías
+- Revillagigedo Islands
+- Channel Islands of California — California Channel Islands
+- San Juan Islands
+- Sea Islands
+- Outer Banks
+- Apostle Islands
+- Alexander Archipelago
+- Pribilof Islands — Pribilofs
+- Northwestern Hawaiian Islands
+- Saint Pierre and Miquelon
+- Magdalen Islands — Îles de la Madeleine
+- Westman Islands — Vestmannaeyjar
+- Vesterålen
+- Isles of Shoals
+- Aran Islands — Aran Isles | Oileáin Árann
+- Blasket Islands — Blaskets
+
+### Tier 3: known to fans (96)
+
+- Lucayan Archipelago
+- Malay Archipelago
+- Tristan da Cunha
+- Saint Paul and Amsterdam Islands
+- Prince Edward Islands
+- Selvagens — Savage Islands
+- Berlengas
+- Columbretes
+- Pelagie Islands — Lampedusa
+- Tuscan Archipelago — Elba
+- Pontine Islands
+- Egadi Islands — Aegadian Islands
+- Maddalena Archipelago — La Maddalena
+- Hyères Islands — Iles d'Hyeres
+- Lérins Islands
+- Glénan Islands
+- Chausey
+- Archipelago Sea
+- Solovetsky Islands — Solovki
+- Shantar Islands
+- Commander Islands
+- Senkaku Islands — Diaoyu Islands
+- Penghu — Pescadores
+- Similan Islands — Similans
+- Surin Islands
+- Ang Thong
+- Con Dao
+- Spermonde Archipelago
+- Raja Ampat
+- Banda Islands — Bandas
+- Kei Islands
+- Aru Islands
+- Tanimbar Islands
+- Togian Islands
+- Wakatobi
+- Mentawai Islands
+- Natuna Islands
+- Anambas Islands
+- Thousand Islands Jakarta — Kepulauan Seribu
+- Calamian Islands
+- Babuyan Islands
+- Tokelau
+- Wallis and Futuna
+- Lau Islands
+- Yasawa Islands — Yasawas
+- Mamanuca Islands — Mamanucas
+- Ha'apai
+- Vava'u
+- Shepherd Islands
+- Torres Islands
+- Reef Islands
+- Duff Islands
+- Wellesley Islands
+- Sir Edward Pellew Group
+- Wessel Islands
+- Buccaneer Archipelago
+- Bonaparte Archipelago
+- Dampier Archipelago
+- Montebello Islands
+- Nuyts Archipelago
+- Investigator Group
+- Kent Group
+- Cocos Islands — Cocos Keeling Islands
+- Coral Sea Islands
+- Capricorn Group
+- Bunker Group
+- Keppel Islands — Keppels
+- Cumberland Islands
+- Family Islands
+- Hen and Chicken Islands
+- Poor Knights Islands
+- Mokohinau Islands
+- Three Kings Islands
+- Snares Islands — The Snares
+- Diego Ramírez Islands
+- Wollaston Islands
+- Hermite Islands
+- Ballestas Islands
+- Islas del Rosario — Rosario Islands
+- San Andrés — San Andres and Providencia
+- Jardines de la Reina — Gardens of the Queen
+- Sabana-Camagüey
+- Exumas — Exuma Cays
+- Abacos
+- Bimini
+- Dry Tortugas — Tortugas
+- Thimble Islands
+- Elizabeth Islands
+- Gulf Islands
+- Discovery Islands
+- Broughton Archipelago
+- Belcher Islands
+- Ottawa Islands
+- Parry Islands
+- Sverdrup Islands
+- Queen Elizabeth Islands
+
+### Tier 6: rare jackpots (1)
+
+- Kvarken Archipelago — Kvarken
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Great Barrier Reef — "A reef system with islands on it, not itself an island chain. Name one of its island groups instead."
+- Australia | Greenland | Madagascar — "That is one very large single island (or continent), not a group of islands."
+- Caribbean — "The Caribbean is a sea and region; name one of its island chains instead."

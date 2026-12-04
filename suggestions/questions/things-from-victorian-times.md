@@ -1,0 +1,283 @@
+# Name something or someone from the Victorian era.
+
+Question id: `things-from-victorian-times` · category: history · source: `data/daily-more.json`
+
+Rules: Any real person, object, invention, place, event or custom from Britain and its empire under Queen Victoria, 1837 to 1901.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (252 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Queen Victoria — Victoria | Queen Vic | Queen Victorea
+- Prince Albert — Albert | Albert of Saxe-Coburg | Prince Consort
+- Charles Dickens — Dickens | Charles Dickins | Charles Dikens
+- Steam train — Steam trains | Steam engine | Steam locomotive | Railway | Railways | Trains
+- Top hat — Top hats | Stovepipe hat
+- Corset — Corsets | Corsett
+- Penny-farthing — Penny-farthing bicycle | High wheeler | Penny farthings
+- Workhouse — Workhouses | Poorhouse
+- Chimney sweep — Chimney sweeps | Climbing boys | Sweep
+- Gas lamp — Gas lamps | Gaslight | Gas lights | Gas lighting | Lamplighter
+
+### Tier 2: common (162)
+
+- Crinoline — Crinolines | Hoop skirt | Bustle | Bustles
+- Great Exhibition — Great Exhibition of 1851 | 1851 Exhibition
+- Crystal Palace
+- Florence Nightingale — Nightingale | Lady with the Lamp
+- Mary Seacole — Seacole
+- Crimean War — Crimea
+- Charge of the Light Brigade — Light Brigade
+- Charles Darwin — Darwin
+- On the Origin of Species — Origin of Species
+- Isambard Kingdom Brunel — Brunel | Isambard Brunel
+- SS Great Britain — Great Britain ship
+- Great Western Railway — GWR
+- Penny Black — Penny Black stamp | Stamps | Postage stamp
+- Pillar box — Post box | Red post box
+- Telegraph — Telegram | Telegrams | Morse code
+- Telephone — Alexander Graham Bell | Graham Bell
+- Lightbulb — Electric light
+- Sherlock Holmes — Sherlock | Holmes | Arthur Conan Doyle | Conan Doyle
+- Oliver Twist
+- A Christmas Carol — Scrooge | Ebenezer Scrooge
+- Christmas tree — Christmas trees
+- Christmas cards — Christmas card
+- Christmas crackers — Bon-bons | Crackers
+- Alice in Wonderland — Alice's Adventures in Wonderland | Lewis Carroll
+- Brontë sisters — Charlotte Brontë | Emily Brontë | Anne Brontë | Jane Eyre | Wuthering Heights
+- Thomas Hardy
+- Oscar Wilde — Wilde
+- Robert Louis Stevenson — Treasure Island | Jekyll and Hyde | Dr Jekyll
+- Bram Stoker — Dracula
+- H. G. Wells — The Time Machine | War of the Worlds
+- Rudyard Kipling — Kipling | The Jungle Book
+- Alfred Tennyson — Lord Tennyson | Tennyson
+- Gilbert and Sullivan — The Pirates of Penzance | The Mikado | HMS Pinafore
+- Big Ben — Elizabeth Tower | Houses of Parliament | Palace of Westminster
+- Tower Bridge
+- London Underground — The Tube | Metropolitan Railway | Underground railway
+- Bazalgette sewers — Sewers | Joseph Bazalgette | Bazalgette
+- Great Stink
+- Cholera — John Snow | Broad Street pump
+- Factory — Factories | Mills | Cotton mill | Cotton mills
+- Child labour — Child labor | Children working
+- Industrial Revolution
+- Coal mine — Coal mines | Coal | Pit ponies
+- Canal — Canals | Narrowboat
+- Bobby — Bobbies | Peelers | Police | Metropolitan Police
+- Scotland Yard
+- Penny dreadful — Penny dreadfuls
+- Punch magazine — Punch
+- Music hall — Music halls
+- Magic lantern — Magic lanterns
+- Photography — Photograph | Daguerreotype | Camera | Box camera
+- Postcard — Postcards
+- Seaside holiday — Seaside | Pier | Piers | Bathing machine | Bathing machines | Punch and Judy
+- Mourning — Mourning dress | Black crepe
+- Pocket watch — Fob watch
+- Monocle
+- Walking cane — Cane | Walking stick
+- Bonnet — Bonnets
+- Bowler hat — Bowler
+- Frock coat
+- Waistcoat
+- Pinafore — Pinafores
+- Parasol — Parasols
+- Fan — Hand fan
+- Bloomers
+- Governess
+- Nanny — Nursemaid
+- Butler
+- Maid — Housemaid | Scullery maid | Servants | Servant
+- Upstairs downstairs
+- Ragged school — Ragged schools
+- Slate — Slates | Chalk slate
+- Dunce cap — Dunce's cap
+- School cane — Caning
+- Victoria Cross — VC
+- Balmoral — Balmoral Castle
+- Osborne House
+- Royal Albert Hall — Albert Hall
+- Albert Memorial
+- Victoria and Albert Museum — V&A
+- Natural History Museum
+- Trafalgar Square — Nelson's Column
+- British Empire — The Empire | Empire on which the sun never sets
+- Gold rush — Gold rushes | Victorian gold rush | Ballarat | Eureka Stockade
+- Federation of Australia — Federation
+- Ned Kelly — Kelly Gang
+- Transportation — Convicts | Convict ships
+- Steamship — Steamships | Steamer | Paddle steamer
+- Clipper ship — Clippers | Cutty Sark
+- Bicycle — Safety bicycle | Bicycles
+- Hansom cab — Hansom | Horse and carriage | Carriage | Hackney carriage
+- Horse-drawn omnibus — Omnibus | Horse bus
+- Fountain pen — Dip pen | Quill | Ink well
+- Typewriter — Typewriters
+- Sewing machine — Singer sewing machine
+- Phonograph — Gramophone | Thomas Edison | Edison
+- Pneumatic tyre — Dunlop | John Boyd Dunlop
+- Postal service — Royal Mail | Penny Post | Rowland Hill
+- Anaesthetic — Chloroform | Ether
+- Antiseptic — Joseph Lister | Lister | Carbolic acid
+- Compulsory vaccination — Vaccination | Smallpox vaccine
+- Elementary Education Act — Compulsory school | School for all
+- Reform Acts — Reform Act | Chartists | Chartism
+- Robert Peel — Sir Robert Peel
+- Benjamin Disraeli — Disraeli | Dizzy
+- William Gladstone — Gladstone | Grand Old Man | Gladstone bag
+- Lord Palmerston — Palmerston
+- Lord Melbourne — Melbourne
+- Duke of Wellington — Wellington
+- Edward VII — Prince of Wales | Bertie
+- David Livingstone — Livingstone | Dr Livingstone I presume
+- Henry Morton Stanley — Stanley
+- Ada Lovelace — Lovelace
+- Charles Babbage — Babbage | Difference engine | Analytical engine
+- Michael Faraday — Faraday
+- James Clerk Maxwell — Clerk Maxwell
+- Lord Kelvin — Kelvin | William Thomson
+- Mary Anning — Anning
+- Crystal Palace dinosaurs — Iguanodon | Megalosaurus | Dinosaur fossils
+- Richard Owen
+- Elizabeth Garrett Anderson
+- Elizabeth Fry
+- Thomas Barnardo — Dr Barnardo | Barnardo's
+- Lord Shaftesbury — Shaftesbury
+- Salvation Army — William Booth
+- RSPCA
+- Football Association — FA Cup | The FA
+- Wimbledon — Lawn tennis
+- W. G. Grace
+- The Ashes — Ashes urn
+- Rugby — Rugby football
+- Croquet
+- Afternoon tea — High tea | Tea party
+- Fish and chips
+- Victoria sponge — Victoria sandwich
+- Toffee — Boiled sweets | Humbugs
+- Gin palace — Gin
+- Tin toys — Spinning top | Hoop and stick | Rocking horse | Jack-in-the-box | Toy soldiers | Marbles | Dolls house
+- Zoetrope — Thaumatrope | Praxinoscope
+- Stereoscope
+- Pre-Raphaelites — Pre-Raphaelite Brotherhood | Dante Gabriel Rossetti | Millais | John Everett Millais
+- William Morris — Arts and Crafts | Arts and Crafts movement
+- J. M. W. Turner — Turner
+- Gothic Revival — Neo-Gothic
+- Terraced houses — Terrace houses | Terrace house
+- Back-to-back houses — Slums | Slum
+- Outhouse — Chamber pot | Privy
+- Flushing toilet — Water closet | WC
+- Tin bath — Bath by the fire
+- Coal fire — Fireplace | Range | Kitchen range
+- Oil lamp — Candles | Candle
+- Icebox
+- Mangle — Washboard | Wash day | Copper
+- Flat iron — Smoothing iron
+- Lace — Lace doilies
+- Aspidistra
+- Wardian case — Terrarium | Fernery
+- Taxidermy — Stuffed animals | Bell jar
+- Séance — Seances | Spiritualism | Ouija board
+- Phrenology
+- Freak show — Circus | Barnum
+- Jumbo the elephant — Jumbo
+
+### Tier 3: known to fans (79)
+
+- Great Famine — Irish famine | An Gorta Mór
+- Indian Rebellion of 1857 — Indian Mutiny | Sepoy Mutiny
+- Opium Wars — Opium War
+- Boer War — Second Boer War | Anglo-Boer War
+- Zulu War — Anglo-Zulu War | Rorke's Drift | Isandlwana
+- Diamond Jubilee — Golden Jubilee
+- Abdul Karim — The Munshi
+- John Brown
+- Duleep Singh — Maharaja Duleep Singh
+- Koh-i-Noor — Koh-i-Noor diamond
+- Sarah Forbes Bonetta
+- Prince Leopold
+- Princess Beatrice
+- Victoria, Princess Royal — Vicky
+- Kaiser Wilhelm II — Wilhelm II | Kaiser Bill
+- Tsar Nicholas II — Nicholas II
+- Haemophilia — Royal disease
+- Lillie Langtry — Langtry
+- Ellen Terry
+- Henry Irving
+- George Stephenson — Stephenson | Rocket | Stephenson's Rocket
+- Robert Stephenson
+- Thomas Cook — Cook's tours | Package holiday
+- Bradshaw's Guide — Bradshaw
+- Railway time — Greenwich Mean Time | GMT
+- Forth Bridge
+- Tay Bridge
+- Clifton Suspension Bridge
+- Box Tunnel
+- Paddington Station
+- St Pancras
+- King's Cross
+- Euston Arch
+- Kew Gardens Palm House — Palm House
+- Hyde Park
+- Rotten Row
+- Vauxhall Gardens
+- Madame Tussaud's — Marie Tussaud
+- Harrods
+- Liberty
+- Marks & Spencer — Penny Bazaar
+- Sainsbury's
+- Cadbury — Bournville | Cadbury's
+- Rowntree's
+- Fry's chocolate — Fry's
+- Huntley & Palmers
+- Bovril
+- Lea & Perrins — Worcestershire sauce
+- Pears soap
+- Sunlight soap — Lever Brothers | Port Sunlight
+- Bass brewery — Bass
+- Guinness
+- Twinings
+- Lipton — Lipton tea
+- Penny lick
+- Hokey-pokey
+- Pease pudding
+- Jellied eels
+- Pie and mash
+- Costermonger — Costermongers | Pearly kings and queens
+- Match girls — Matchgirls' strike | Bryant and May
+- Mudlark — Mudlarks
+- Crossing sweeper
+- Pure finder
+- Rag-and-bone man
+- Tosher — Toshers
+- Knocker-up — Knocker upper
+- Muffin man
+- Organ grinder
+- Telegraph boy — Telegram boy
+- Page boy
+- Bootblack — Shoeshine boy
+- Navvies — Navvy
+- Lady's maid
+- Footman
+- Cook
+- Hall boy
+- Boot boy
+- Tweeny
+
+### Tier 6: rare jackpots (1)
+
+- Pteridomania — Fern craze | Fern fever
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Henry VIII | Elizabeth I — "That is Tudor England, three centuries too early."
+- Smartphone | Television — "That came along long after Victoria's day."
+- Shakespeare — "The Bard lived under Elizabeth I, not Victoria."

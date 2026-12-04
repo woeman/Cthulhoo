@@ -1,0 +1,378 @@
+# Name a ski resort or ski town.
+
+Question id: `ski-resorts` · category: geography · source: `data/daily-more.json`
+
+Rules: Any ski resort, ski field or ski town anywhere in the world, by its usual name.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (347 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Thredbo — Thredboe | Thredbow
+- Perisher — Perisher Blue | Perisher Valley | Perrisher
+- Falls Creek — Falls
+- Mount Buller — Mt Buller | Buller
+- Whistler — Whistler Blackcomb | Wistler | Blackcomb
+- Aspen — Aspen Snowmass | Snowmass
+- Niseko — Nisseko | Niseco
+- Queenstown
+- Zermatt — Zermat | Zermatte
+- Chamonix — Chamonix-Mont-Blanc | Chamonie | Shamonix | Chamonex
+
+### Tier 2: common (147)
+
+- Mount Hotham — Mt Hotham | Hotham
+- Charlotte Pass — Charlottes Pass
+- Selwyn Snow Resort — Mount Selwyn | Selwyn
+- Mount Baw Baw — Mt Baw Baw | Baw Baw
+- Lake Mountain
+- Mount Buffalo — Mt Buffalo
+- Dinner Plain
+- Jindabyne — Jindy
+- Ben Lomond
+- Mount Mawson — Mt Mawson
+- Coronet Peak
+- The Remarkables
+- Cardrona — Cardrona Alpine Resort
+- Treble Cone
+- Mount Hutt — Mt Hutt
+- Mount Ruapehu — Ruapehu | Whakapapa | Turoa
+- Wanaka
+- Mount Cheeseman — Craigieburn | Broken River | Porters | Temple Basin
+- Vail
+- Breckenridge — Breck
+- Keystone
+- Telluride
+- Steamboat — Steamboat Springs
+- Beaver Creek
+- Copper Mountain
+- Winter Park
+- Park City — Deer Valley
+- Alta — Snowbird
+- Jackson Hole — Jackson
+- Big Sky
+- Sun Valley
+- Mammoth Mountain — Mammoth | Mammoth Lakes
+- Lake Tahoe — Heavenly | Palisades Tahoe | Squaw Valley | Northstar | Kirkwood
+- Killington
+- Stowe
+- Lake Placid
+- Banff — Lake Louise | Sunshine Village | Mount Norquay
+- Revelstoke
+- Big White
+- Sun Peaks
+- Mont-Tremblant — Tremblant
+- Hakuba — Happo-one
+- Furano
+- Rusutsu
+- Shiga Kogen
+- Nozawa Onsen — Nozawa
+- Myoko — Myoko Kogen
+- Zao — Zao Onsen
+- Yongpyong
+- Alpensia
+- Pyeongchang
+- Gulmarg
+- Verbier
+- St Moritz — Sankt Moritz
+- Davos
+- Klosters
+- Grindelwald
+- Wengen
+- Mürren
+- Saas-Fee
+- Crans-Montana
+- Laax — Flims
+- Andermatt
+- Engelberg
+- Gstaad
+- Arosa
+- Lenzerheide
+- Val d'Isère
+- Tignes
+- Courchevel
+- Méribel
+- Val Thorens
+- Les Trois Vallées — Three Valleys | Les 3 Vallees
+- Les Arcs
+- La Plagne
+- Alpe d'Huez
+- Les Deux Alpes — Les 2 Alpes
+- Morzine — Avoriaz | Portes du Soleil
+- Megève
+- La Clusaz
+- Serre Chevalier
+- Flaine
+- St Anton — Sankt Anton | St. Anton am Arlberg
+- Lech — Zürs | Lech Zurs
+- Ischgl
+- Kitzbühel — Kitzbuehel
+- Sölden
+- Obergurgl
+- Mayrhofen
+- Saalbach — Saalbach Hinterglemm
+- Zell am See — Kaprun
+- Bad Gastein — Gastein
+- Innsbruck
+- Seefeld
+- Schladming
+- Cortina d'Ampezzo — Cortina
+- Courmayeur
+- Cervinia — Breuil-Cervinia
+- Livigno
+- Bormio
+- Madonna di Campiglio
+- Val Gardena — Selva | Ortisei
+- Sella Ronda
+- Alta Badia
+- Kronplatz — Plan de Corones
+- Sestriere
+- Garmisch-Partenkirchen — Garmisch
+- Oberstdorf
+- Berchtesgaden
+- Åre
+- Hemsedal
+- Trysil
+- Lillehammer
+- Geilo
+- Levi
+- Ruka
+- Zakopane
+- Bansko
+- Borovets
+- Jasná
+- Kranjska Gora
+- Poiana Brașov
+- Sochi — Rosa Khutor | Krasnaya Polyana
+- Sierra Nevada
+- Baqueira-Beret — Baqueira
+- Andorra — Grandvalira | Soldeu | Pas de la Casa
+- Glenshee
+- Cairngorm — Cairngorm Mountain | Aviemore
+- Nevis Range
+- Portillo
+- Valle Nevado
+- La Parva
+- Las Leñas
+- Cerro Catedral — Bariloche
+- Chapelco
+- Cerro Castor
+- Tiffindell
+- Oukaïmeden
+- Mount Hermon
+- Mzaar — Faraya
+- Gudauri
+- Bakuriani
+- Shymbulak — Chimbulak
+- Yabuli
+- Wanlong
+- Thaiwoo
+- Genting Secret Garden
+
+### Tier 3: known to fans (189)
+
+- Crested Butte
+- Taos
+- Arapahoe Basin — A-Basin
+- Loveland
+- Snowbasin
+- Brighton
+- Solitude
+- Powder Mountain
+- Grand Targhee
+- Whitefish
+- Bridger Bowl
+- Schweitzer
+- Mount Bachelor — Mt Bachelor
+- Mount Hood — Mt Hood | Timberline
+- Crystal Mountain
+- Mount Baker — Mt Baker
+- Sugarloaf
+- Sunday River
+- Jay Peak
+- Stratton
+- Okemo
+- Sugarbush
+- Mad River Glen
+- Whiteface
+- Mount Snow — Mt Snow
+- Bear Mountain
+- Big Bear
+- June Mountain
+- Alyeska
+- Fernie
+- Kicking Horse
+- Red Mountain
+- Panorama
+- Silver Star
+- Marmot Basin
+- Mont-Sainte-Anne
+- Le Massif
+- Blue Mountain
+- Tomamu
+- Kiroro
+- Madarao
+- Appi
+- Naeba
+- Gala Yuzawa
+- Yuzawa
+- Kusatsu
+- Hachimantai
+- High1
+- Vysoké Tatry — High Tatras
+- Špindlerův Mlýn
+- Pamporovo
+- Jahorina
+- Kopaonik
+- Mavrovo
+- Popova Šapka
+- Vogel
+- Maribor Pohorje — Pohorje
+- Krvavec
+- Sinaia
+- Bukovel
+- Dombay
+- Elbrus
+- Sheregesh
+- Kirovsk
+- Saariselkä
+- Ylläs
+- Pyhä
+- Vemdalen
+- Sälen
+- Riksgränsen
+- Narvik
+- Voss
+- Norefjell
+- Oppdal
+- Hafjell
+- Kvitfjell
+- Beitostølen
+- Hlíðarfjall
+- Bláfjöll
+- Formigal
+- La Molina
+- Masella
+- Font-Romeu
+- Les Angles
+- Cauterets
+- La Mongie
+- Saint-Lary
+- Superbagnères
+- Le Grand-Bornand
+- Les Contamines
+- Les Houches
+- Argentière
+- Les Gets
+- Châtel
+- La Rosière
+- Sainte-Foy
+- Valmorel
+- Val Cenis
+- Valloire
+- Isola 2000
+- Auron
+- Montgenèvre
+- Vars
+- Risoul
+- Orcières
+- Chamrousse
+- Les 7 Laux
+- Villard-de-Lans
+- La Bresse
+- Gérardmer
+- Métabief
+- Les Rousses
+- Champéry
+- Villars
+- Leysin
+- Les Diablerets
+- Adelboden
+- Lenk
+- Meiringen
+- Pontresina
+- Samnaun
+- Scuol
+- Disentis
+- Sedrun
+- Flumserberg
+- Obersaxen
+- Grächen
+- Leukerbad
+- Zinal
+- Grimentz
+- Nendaz
+- Veysonnaz
+- Thyon
+- La Tzoumaz
+- Champoluc
+- Gressoney
+- Alagna
+- Pila
+- La Thuile
+- Ponte di Legno
+- Aprica
+- Passo Tonale
+- Folgaria
+- San Martino di Castrozza
+- Canazei
+- Arabba
+- Corvara
+- Obereggen
+- Sulden
+- Schnalstal — Val Senales
+- Bardonecchia
+- Sauze d'Oulx
+- Limone
+- Roccaraso
+- Campo Imperatore
+- Mount Etna
+- Hintertux
+- Stubai Glacier — Stubaital
+- Kühtai
+- Axamer Lizum
+- Obertauern
+- Flachau
+- Wagrain
+- Söll
+- Ellmau
+- Westendorf
+- Kirchberg
+- Hochgurgl
+- Serfaus
+- Fiss
+- Nauders
+- Galtür
+- Kappl
+- Warth
+- Stuben
+- Damüls
+- Montafon
+- Brand
+- Silvretta
+- Hochkönig
+- Dachstein
+- Bad Kleinkirchheim
+- Nassfeld
+- Semmering
+- Feldberg
+- Winterberg
+- Oberwiesenthal
+- Zugspitze
+- Lenggries
+
+### Tier 6: rare jackpots (1)
+
+- Chacaltaya
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Mount Everest | Kilimanjaro — "A famous peak, but not a ski resort."
+- Kosciuszko | Mount Kosciuszko — "The mountain itself, not a ski field; try Thredbo or Perisher on its slopes."
+- Alps | Rockies — "That is a whole mountain range; name a resort in it."

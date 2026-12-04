@@ -62,7 +62,11 @@
     "Disney's Snow White and the Seven Dwarfs",
     "Disney's Snow White",
     "Disney's Seven Dwarfs",
-    "Walt Disney's Snow White and the Seven Dwarfs"
+    "Walt Disney's Snow White and the Seven Dwarfs",
+    "Snow White and the Seven Dwarves",
+    "Snow White and Seven Dwarfs",
+    "Snow White and Seven Dwarves",
+    "Snow White and the 7 Dwarfs"
    ],
    "tier": 1,
    "lore": "Disney's first feature, in 1937. Doubters called it 'Disney's Folly' until it opened."
@@ -131,7 +135,8 @@
    "answer": "Pinocchio",
    "aliases": [
     "Disney's Pinocchio",
-    "Walt Disney's Pinocchio"
+    "Walt Disney's Pinocchio",
+    "Pinocio"
    ],
    "tier": 2
   },
@@ -682,9 +687,18 @@
    "answer": "Fun and Fancy Free",
    "aliases": [
     "Disney's Fun and Fancy Free",
-    "Walt Disney's Fun and Fancy Free"
+    "Walt Disney's Fun and Fancy Free",
+    "Mickey and the Beanstalk"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Mickey and the Beanstalk"
+     ],
+     "line": "That is one piece of the film. The deep counts the whole package. Counted."
+    }
+   ]
   },
   {
    "answer": "Melody Time",
@@ -704,9 +718,22 @@
     "Disney's Ichabod and Mr. Toad",
     "Disney's Ichabod",
     "Disney's Mr. Toad",
-    "Walt Disney's The Adventures of Ichabod and Mr. Toad"
+    "Walt Disney's The Adventures of Ichabod and Mr. Toad",
+    "The Legend of Sleepy Hollow",
+    "Sleepy Hollow",
+    "The Wind in the Willows"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "The Legend of Sleepy Hollow",
+      "Sleepy Hollow",
+      "The Wind in the Willows"
+     ],
+     "line": "That is one half of the film. The deep counts the whole package. Counted."
+    }
+   ]
   },
   {
    "answer": "DuckTales the Movie: Treasure of the Lost Lamp",
@@ -1312,7 +1339,9 @@
    "answer": "Tinker Bell and the Legend of the NeverBeast",
    "aliases": [
     "Disney's Tinker Bell and the Legend of the NeverBeast",
-    "Walt Disney's Tinker Bell and the Legend of the NeverBeast"
+    "Walt Disney's Tinker Bell and the Legend of the NeverBeast",
+    "Legend of the NeverBeast",
+    "The NeverBeast"
    ],
    "tier": 5
   },
@@ -1604,7 +1633,9 @@
     "Lightyear",
     "Toy Story 5",
     "Elio",
-    "Hoppers"
+    "Hoppers",
+    "Pixar",
+    "Pixar Animation Studios"
    ],
    "reason": "Pixar's. So close."
   },
@@ -1616,7 +1647,9 @@
     "Madagascar",
     "The Prince of Egypt",
     "The Wild Robot",
-    "Antz"
+    "Antz",
+    "DreamWorks",
+    "DreamWorks Animation"
    ],
    "reason": "DreamWorks. Shrek would be offended."
   },
@@ -1686,7 +1719,8 @@
    "answer": "The Swan Princess",
    "aliases": [
     "FernGully",
-    "FernGully: The Last Rainforest"
+    "FernGully: The Last Rainforest",
+    "The Pagemaster"
    ],
    "reason": "Not Disney, despite appearances."
   },
@@ -1801,7 +1835,12 @@
     "Donald Duck",
     "Goofy",
     "Elsa and Anna",
-    "Anna and Elsa"
+    "Anna and Elsa",
+    "Anna",
+    "Kristoff",
+    "Sven",
+    "Hans",
+    "Maui"
    ],
    "reason": "A character, not a film. Name the film."
   },
@@ -1880,6 +1919,10 @@
     "The Magic Pudding"
    ],
    "reason": "Australian animation, and none of Disney's doing."
+  },
+  {
+   "answer": "Bluey",
+   "reason": "A TV show made in Brisbane, not a Disney film."
   }
  ],
  "section": "Brands"

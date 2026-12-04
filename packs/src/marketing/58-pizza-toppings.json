@@ -30,6 +30,9 @@
     "Smoked mozzarella cheese",
     "Mozarella cheese",
     "Low-moisture mozzarella cheese",
+    "Grated mozzarella",
+    "Shredded mozzarella",
+    "Pizza mozzarella",
     "Fior di latte cheese",
     "Bocconcini cheese",
     "Ciliegine",
@@ -591,6 +594,10 @@
     "Marinated fetta",
     "Australian feta",
     "Australian fetta",
+    "Goat's feta",
+    "Goat feta",
+    "Sheep's feta",
+    "Sheep feta",
     "Chèvre cheese",
     "Fromage de chèvre",
     "Goat's milk cheese",
@@ -598,7 +605,9 @@
     "Fromage de chèvre cheese",
     "Chevr",
     "Chever",
-    "Goat"
+    "Goat",
+    "Goat's curd",
+    "Goat curd"
    ],
    "tier": 3
   },
@@ -622,6 +631,10 @@
     "Reggiano cheese",
     "Parmezan cheese",
     "Parmesano cheese",
+    "Grated parmesan",
+    "Shaved parmesan",
+    "Shredded parmesan",
+    "Grated parmigiano",
     "Pecorino Sardo",
     "Pecorino Toscano",
     "Pecorino cheese",
@@ -631,6 +644,7 @@
     "Pecorino di Pienza",
     "Pecorino Siciliano cheese",
     "Pecorino di Pienza cheese",
+    "Grated pecorino",
     "Grana Padano cheese",
     "Grana",
     "Grana cheese"
@@ -1126,7 +1140,18 @@
     "Clothbound cheddar",
     "Cloth cheddar",
     "Cave aged cheddar",
-    "Quicke's"
+    "Quicke's",
+    "Extra sharp cheddar",
+    "Extra sharp cheddar cheese",
+    "Keen's",
+    "Westcombe",
+    "Wookey Hole",
+    "Wookey Hole cave aged cheddar",
+    "Montgomery's",
+    "Grated cheddar",
+    "Shredded cheddar",
+    "Grated tasty",
+    "Shredded tasty"
    ]
   },
   {
@@ -1144,7 +1169,8 @@
     "Cornish Brie cheese",
     "Triple cream brie",
     "Double brie",
-    "Double cream brie"
+    "Double cream brie",
+    "Triple brie"
    ]
   },
   {
@@ -1169,7 +1195,13 @@
     "Hellim cheese",
     "Haloumi cheese",
     "Hallumi",
-    "Hallumi cheese"
+    "Hallumi cheese",
+    "Halloumi fries",
+    "Haloumi fries",
+    "Halloumi chips",
+    "Haloumi chips",
+    "Grilled halloumi",
+    "Fried halloumi"
    ]
   },
   {
@@ -1216,7 +1248,8 @@
    "answer": "Burrata",
    "tier": 4,
    "aliases": [
-    "Burrata cheese"
+    "Burrata cheese",
+    "Buratta"
    ]
   },
   {
@@ -2981,7 +3014,9 @@
     "Burger cheese",
     "Singles",
     "Sliced cheese",
-    "Kraft cheddar"
+    "Kraft cheddar",
+    "Kraft slices",
+    "Kraft cheese slices"
    ]
   },
   {
@@ -3069,7 +3104,8 @@
    "answer": "Pecorino Romano",
    "tier": 4,
    "aliases": [
-    "Pecorino Romano cheese"
+    "Pecorino Romano cheese",
+    "Romano cheese"
    ]
   },
   {
@@ -3218,7 +3254,9 @@
     "Philadelphia cheese",
     "Philly",
     "Philly cream cheese",
-    "Philadelphia cream cheese"
+    "Philadelphia cream cheese",
+    "Kraft Philadelphia",
+    "Kraft Philly"
    ]
   },
   {
@@ -3792,7 +3830,10 @@
    "aliases": [
     "Squirty cheese",
     "Spray cheese",
-    "Cheese in a can"
+    "Cheese in a can",
+    "Squeezy cheese",
+    "Squeeze cheese",
+    "Squirt cheese"
    ]
   },
   {
@@ -4662,7 +4703,9 @@
    "aliases": [
     "Mainland cheese",
     "Epicure",
-    "Mainland Epicure"
+    "Mainland Epicure",
+    "Mainland Tasty",
+    "Mainland Tasty cheese"
    ]
   },
   {
@@ -7385,7 +7428,8 @@
    "tier": 5,
    "aliases": [
     "Tarago River cheese",
-    "Shadows of Blue"
+    "Shadows of Blue",
+    "Tarago River Cheese Company"
    ]
   },
   {
@@ -7544,7 +7588,9 @@
    "tier": 5,
    "aliases": [
     "Heidi Farm raclette",
-    "Heidi tilsit"
+    "Heidi tilsit",
+    "Heidi",
+    "Heidi cheese"
    ]
   },
   {
@@ -7745,6 +7791,23 @@
    "tier": 5,
    "aliases": [
     "Coastal"
+   ]
+  },
+  {
+   "answer": "Coal River Farm",
+   "tier": 5,
+   "aliases": [
+    "Coal River Farm cheese",
+    "Coal River"
+   ]
+  },
+  {
+   "answer": "Grandvewe",
+   "tier": 5,
+   "aliases": [
+    "Grandvewe cheese",
+    "Grandvewe Cheeses",
+    "Grandvewe sheep cheese"
    ]
   },
   {

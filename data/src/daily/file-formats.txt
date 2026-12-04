@@ -1,0 +1,184 @@
+id: file-formats
+text: Name a computer file format or file extension.
+category: science
+flavor: Every file has a name and a little tag on its tail. Some files from the deep will not open at all.
+rules: Any real computer file format or extension, with or without the dot, by its letters or its full name.
+---
+1 PDF | .pdf | Portable Document Format | PDF file
+1 JPEG | JPG | .jpg | .jpeg | Jpeg image | Jaypeg
+1 PNG | .png | Portable Network Graphics | Ping
+1 MP3 | .mp3 | MPEG-3 | MP3 file
+1 MP4 | .mp4 | MPEG-4 | MP4 video
+1 GIF | .gif | Graphics Interchange Format | Jif
+1 DOCX | .docx | DOC | .doc | Word document | Word file | Word doc
+1 TXT | .txt | Text file | Plain text
+1 ZIP | .zip | Zip file | Zipped folder
+1 EXE | .exe | Executable
+2 XLSX | .xlsx | XLS | .xls | Excel file | Excel spreadsheet
+2 PPTX | .pptx | PPT | .ppt | PowerPoint file
+2 CSV | .csv | Comma-separated values | Comma separated values
+2 HTML | .html | HTM | .htm | Web page | Hypertext Markup Language
+2 CSS | .css | Cascading Style Sheets | Stylesheet
+2 JS | .js | JavaScript file
+2 JSON | .json | Jason
+2 XML | .xml
+2 WAV | .wav | Wave file | WAVE
+2 FLAC | .flac
+2 AAC | .aac
+2 M4A | .m4a
+2 OGG | .ogg | Ogg Vorbis
+2 WMA | .wma
+2 AIFF | .aiff | .aif
+2 MIDI | .mid | .midi | MID
+2 MOV | .mov | QuickTime | QuickTime movie
+2 AVI | .avi
+2 MKV | .mkv | Matroska
+2 WMV | .wmv
+2 WebM | .webm
+2 FLV | .flv | Flash video
+2 SWF | .swf | Flash file
+2 BMP | .bmp | Bitmap
+2 TIFF | .tiff | TIF | .tif
+2 SVG | .svg | Scalable Vector Graphics
+2 WebP | .webp
+2 HEIC | .heic | HEIF
+2 RAW | .raw | Camera raw | CR2 | NEF | DNG
+2 PSD | .psd | Photoshop file
+2 AI | .ai | Illustrator file
+2 EPS | .eps
+2 ICO | .ico | Icon file
+2 RTF | .rtf | Rich Text Format
+2 ODT | .odt | OpenDocument
+2 Pages | .pages
+2 Keynote | .key
+2 Numbers | .numbers
+2 EPUB | .epub | ePub
+2 MOBI | .mobi | Kindle file | AZW
+2 RAR | .rar
+2 7z | .7z | 7-Zip
+2 TAR | .tar | Tarball | .tar.gz | TGZ
+2 GZ | .gz | Gzip
+2 ISO | .iso | Disc image | Disk image
+2 DMG | .dmg
+2 APK | .apk | Android package
+2 IPA | .ipa
+2 MSI | .msi
+2 BAT | .bat | Batch file
+2 SH | .sh | Shell script
+2 PY | .py | Python file
+2 Java | .java
+2 JAR | .jar
+2 CPP | .cpp | C++ file
+2 CS | .cs | C# file
+2 PHP | .php
+2 RB | .rb | Ruby file
+2 Swift | .swift
+2 Go | .go
+2 RS | .rs | Rust file
+2 TS | .ts | TypeScript file
+2 SQL | .sql
+2 DB | .db | Database file | SQLite
+2 MD | .md | Markdown
+2 YAML | .yaml | .yml | YML
+2 INI | .ini
+2 CFG | .cfg | Config file
+2 LOG | .log | Log file
+2 DLL | .dll
+2 SYS | .sys
+2 TMP | .tmp | Temp file
+2 BAK | .bak | Backup file
+2 TTF | .ttf | TrueType font
+2 OTF | .otf | OpenType font
+2 WOFF | .woff | WOFF2
+2 STL | .stl
+2 OBJ | .obj
+2 FBX | .fbx
+2 DWG | .dwg | AutoCAD file
+2 Torrent | .torrent
+2 ICS | .ics | Calendar file
+2 VCF | .vcf | vCard
+2 EML | .eml
+2 MSG | .msg
+2 SRT | .srt | Subtitle file
+2 M3U | .m3u | Playlist file
+2 Sb3 | .sb3 | Scratch file | Scratch project
+2 IPYNB | .ipynb | Jupyter notebook
+2 XCF | .xcf | GIMP file
+2 Blend | .blend | Blender file
+3 DOCM | .docm
+3 XLSM | .xlsm
+3 DOTX | .dotx | Word template
+3 ODS | .ods
+3 ODP | .odp
+3 TSV | .tsv
+3 XHTML | .xhtml
+3 ASP | .asp
+3 JSP | .jsp
+3 PL | .pl | Perl file
+3 LUA | .lua
+3 KT | .kt | Kotlin file
+3 MAT | .mat
+3 DAT | .dat
+3 BIN | .bin
+3 IMG | .img
+3 VHD | .vhd
+3 VMDK | .vmdk
+3 PKG | .pkg
+3 DEB | .deb
+3 RPM | .rpm
+3 APPX | .appx
+3 LNK | .lnk | Shortcut file
+3 CAB | .cab
+3 CUR | .cur
+3 ANI | .ani
+3 PCX | .pcx
+3 TGA | .tga
+3 DDS | .dds
+3 EXR | .exr
+3 HDR | .hdr
+3 JP2 | .jp2 | JPEG 2000
+3 AVIF | .avif
+3 JXL | .jxl | JPEG XL
+3 3GP | .3gp
+3 MPG | .mpg | MPEG
+3 VOB | .vob
+3 M4V | .m4v
+3 OPUS | .opus
+3 AMR | .amr
+3 AU | .au
+3 RA | .ra | RealAudio
+3 RM | .rm | RealMedia
+3 MOD | .mod | Tracker module
+3 PDB | .pdb
+3 FASTA | .fasta
+3 NC | .nc | NetCDF
+3 HDF5 | .h5 | HDF
+3 Parquet | .parquet
+3 Avro
+3 Pickle | .pkl
+3 NPY | .npy
+3 TEX | .tex | LaTeX file
+3 BIB | .bib | BibTeX
+3 PS | .ps | PostScript
+3 XPS | .xps
+3 DJVU | .djvu
+3 CBR | .cbr | CBZ | Comic book archive
+3 GPX | .gpx
+3 KML | .kml | KMZ
+3 SHP | .shp | Shapefile
+3 GEOJSON | .geojson
+3 SAV | .sav | Save file
+3 ROM | .rom
+3 NES | .nes
+3 GBA | .gba
+3 PAK | .pak
+3 MCWORLD | .mcworld | Minecraft world
+3 SCHEM | .schematic
+3 URL | .url | Internet shortcut
+3 CRX | .crx | Chrome extension
+3 XPI | .xpi
+3 PEM | .pem | Certificate | CRT | .crt
+3 GPG | .gpg | PGP
+6 WAD | .wad :: Short for "Where's All the Data?", the file format that held the levels and monsters of the 1993 game Doom.
+x Google Docs | Microsoft Word :: That is a program, not a file format. Try DOCX.
+x Windows | Mac :: That is an operating system, not a file format.

@@ -1,0 +1,68 @@
+id: nfl-teams
+text: Name an NFL gridiron team.
+category: sport
+flavor: Helmets crack in the dark water. Fourth down, a long way to go, and the end zone is very deep.
+rules: Any current or former team in the American National Football League, by nickname, with or without its city.
+---
+1 Dallas Cowboys | Cowboys | Cowboy | Dallas
+1 New England Patriots | Patriots | Pats | Patriot | New England | Boston Patriots
+1 Green Bay Packers | Packers | Packer | Green Bay | Greenbay Packers
+1 Kansas City Chiefs | Chiefs | KC Chiefs | Kansas Chiefs | Cheifs
+1 San Francisco 49ers | 49ers | Forty-Niners | Forty Niners | Niners | SF 49ers | Fourty Niners
+1 Pittsburgh Steelers | Steelers | Steeler | Pittsburg Steelers
+1 Chicago Bears | Bears | Da Bears | Chicago Bear
+1 Philadelphia Eagles | Eagles | Philly Eagles | Eagle
+2 New York Giants | Giants | NY Giants | G-Men
+2 New York Jets | Jets | NY Jets | Gang Green
+2 Miami Dolphins | Dolphins | Fins | Dolfins | Miami Dolphin
+2 Buffalo Bills | Bills | Buffalo
+2 Denver Broncos | Broncos | Bronco | Broncs
+2 Seattle Seahawks | Seahawks | Sea Hawks | Seahawk | Hawks
+2 Baltimore Ravens | Ravens | Raven
+2 Las Vegas Raiders | Raiders | Raider | Oakland Raiders | Los Angeles Raiders | LA Raiders | Vegas Raiders
+2 Los Angeles Rams | Rams | LA Rams | St. Louis Rams | St Louis Rams | Cleveland Rams
+2 Minnesota Vikings | Vikings | Viking | Minnesota Vikes | Vikes
+2 Detroit Lions | Lions | Lion | Detriot Lions
+2 Cincinnati Bengals | Bengals | Bengal | Cincy Bengals | Cincinatti Bengals
+2 Cleveland Browns | Browns
+2 Indianapolis Colts | Colts | Colt | Baltimore Colts | Indy Colts
+2 Houston Texans | Texans | Texan
+2 Tennessee Titans | Titans | Titan | Tennesee Titans
+2 Jacksonville Jaguars | Jaguars | Jags | Jaguar | Jacksonville Jags
+2 Los Angeles Chargers | Chargers | Charger | San Diego Chargers | LA Chargers | Bolts
+2 Arizona Cardinals | Cardinals | Cardinal | Cards | Phoenix Cardinals | Chicago Cardinals
+2 Atlanta Falcons | Falcons | Falcon
+2 Carolina Panthers | Panthers | Panther
+2 New Orleans Saints | Saints | Saint
+2 Tampa Bay Buccaneers | Buccaneers | Bucs | Buccs | Tampa Bay | Bucaneers | Buccaneer
+2 Washington Commanders | Commanders | Washington Football Team | Commander
+3 Houston Oilers | Oilers | Tennessee Oilers
+3 Boston Yanks | Yanks
+4 Pottsville Maroons
+4 Canton Bulldogs | Canton
+4 Decatur Staleys | Staleys | Chicago Staleys
+4 Frankford Yellow Jackets | Yellow Jackets | Yellowjackets
+4 New York Yanks
+4 Portsmouth Spartans | Spartans
+4 Brooklyn Dodgers | Brooklyn Tigers
+4 Providence Steam Roller
+4 Cleveland Bulldogs
+5 Rock Island Independents | Independents
+5 Akron Pros
+5 Rochester Jeffersons | Jeffersons
+5 Hammond Pros
+5 Columbus Panhandles | Panhandles
+5 Kenosha Maroons
+5 Tonawanda Kardex | Kardex
+5 Dayton Triangles | Triangles
+5 Racine Legion | Racine Tornadoes
+5 Muncie Flyers | Flyers
+5 Louisville Colonels | Louisville Brecks
+5 Staten Island Stapletons | Stapletons
+5 Cincinnati Reds
+6 Card-Pitt :: A real NFL team of 1944: wartime player shortages merged the Chicago Cardinals and Pittsburgh Steelers into Card-Pitt, which lost all ten games.
+6 Steagles | Phil-Pitt Eagles | Phil-Pitt Steagles :: In 1943 the Philadelphia Eagles and Pittsburgh Steelers merged for one wartime season as the Phil-Pitt "Steagles", and finished with a winning record.
+x Chicago Bulls | Los Angeles Lakers | Boston Celtics :: That is an NBA basketball team, not a gridiron one.
+x New York Yankees | Boston Red Sox :: That is a baseball team.
+x Toronto Argonauts | Winnipeg Blue Bombers | BC Lions :: That is a Canadian CFL team, a different league.
+x Sydney Swans | Brisbane Broncos | Melbourne Storm :: That is an Australian footy team, not American NFL.

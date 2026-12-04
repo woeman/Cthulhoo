@@ -1,0 +1,308 @@
+# Name a borough, district or neighbourhood of London.
+
+Question id: `london-areas` · category: geography · source: `data/daily-more.json`
+
+Rules: Any London borough, district, neighbourhood or historic area within Greater London.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (277 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Westminster — City of Westminster | Westminister | Westminser
+- Camden — Camden Town | Camdon
+- Soho
+- Notting Hill — Noting Hill
+- Chelsea — Chelsey | Chelsee
+- Kensington — Kensinton | Kensingston
+- Brixton — Brixon
+- Greenwich — Greenwhich | Grenwich | Grennich | Greenitch
+- Shoreditch — Shorditch | Shoreditsh
+- City of London — The City | Square Mile
+
+### Tier 2: common (125)
+
+- Hackney — Hackny
+- Islington — Islinton | Islingtom
+- Southwark — Southwork | Suthark | Sothwark
+- Lambeth — Lambith
+- Tower Hamlets
+- Hammersmith — Hammersmyth
+- Fulham — Fullham
+- Wimbledon — Wimbeldon | Wimbleton
+- Richmond — Richmond upon Thames
+- Croydon — Croyden
+- Bromley — Bromly
+- Barnet
+- Ealing — Eeling
+- Harrow
+- Hounslow
+- Hillingdon
+- Brent
+- Enfield
+- Haringey — Haringay
+- Waltham Forest
+- Redbridge
+- Havering
+- Barking — Barking and Dagenham
+- Dagenham
+- Newham
+- Lewisham — Lewissham | Lewisam
+- Bexley
+- Sutton
+- Merton
+- Kingston upon Thames — Kingston
+- Wandsworth — Wandsworh | Wandsorth
+- Battersea — Batersea
+- Clapham — Clapham Common | Clapam
+- Peckham — Peckam
+- Mayfair
+- Covent Garden — Convent Garden
+- Marylebone — Marlybone | Maryleborne | Marylebon
+- Paddington — Paddo
+- Bloomsbury — Bloomsberry
+- Holborn — Holbourne | Holburn
+- Fitzrovia
+- Belgravia
+- Knightsbridge — Nightsbridge
+- Pimlico — Pimlicko
+- Victoria
+- Bayswater
+- Earl's Court
+- South Kensington — South Ken
+- Holland Park
+- Hampstead — Hamstead | Hampstead Heath
+- Highgate
+- Kentish Town
+- Primrose Hill
+- St John's Wood
+- Maida Vale
+- Kilburn
+- Wembley
+- Stratford
+- Whitechapel
+- Spitalfields
+- Bethnal Green
+- Mile End
+- Bow
+- Poplar
+- Canary Wharf — Cannery Wharf
+- Isle of Dogs
+- Docklands
+- Wapping
+- Limehouse
+- Bermondsey — Bermondsy
+- Borough — Borough Market
+- Bankside
+- Waterloo
+- Vauxhall — Voxhall
+- Elephant and Castle — The Elephant
+- Kennington
+- Stockwell
+- Dulwich
+- Camberwell
+- Deptford
+- Woolwich
+- Blackheath
+- Eltham
+- Putney
+- Chiswick
+- Twickenham — Twickers
+- Kew — Kew Gardens
+- Tooting
+- Balham
+- Streatham — Streatam
+- Crystal Palace
+- Angel
+- King's Cross
+- Euston
+- Clerkenwell
+- Finsbury
+- Hoxton
+- Dalston
+- Stoke Newington — Stokey
+- Walthamstow — Walthamstowe | Walthemstow
+- Leyton
+- Leytonstone
+- Tottenham — Tottenam
+- Wood Green
+- Muswell Hill
+- Crouch End
+- Finchley
+- Golders Green
+- Hendon
+- Edgware
+- Harrow on the Hill
+- Southall
+- Acton
+- Shepherd's Bush
+- White City
+- Ladbroke Grove
+- Westbourne Grove
+- Belsize Park
+- Swiss Cottage
+- Chalk Farm
+- Archway
+- Holloway
+- Highbury
+- Barnsbury
+- Canonbury
+
+### Tier 3: known to fans (141)
+
+- Aldgate
+- Barbican
+- Moorgate
+- Blackfriars
+- Temple
+- Strand
+- Charing Cross
+- Piccadilly — Piccadilly Circus
+- St James's — St James
+- Leicester Square
+- Chinatown
+- Seven Dials
+- Marble Arch
+- Lisson Grove
+- Somers Town
+- Pentonville
+- Kensal Green
+- Kensal Rise
+- Queen's Park
+- Harlesden
+- Willesden
+- Neasden
+- Dollis Hill
+- Cricklewood
+- West Hampstead
+- Gospel Oak
+- Tufnell Park
+- Upper Holloway
+- Stroud Green
+- Finsbury Park
+- Manor House
+- Harringay
+- Hornsey
+- Bounds Green
+- Palmers Green
+- Southgate
+- Winchmore Hill
+- Edmonton
+- Ponders End
+- Chingford
+- Highams Park
+- Woodford
+- Ilford
+- Gants Hill
+- Barkingside
+- Seven Kings
+- Romford
+- Hornchurch
+- Upminster
+- Rainham
+- Forest Gate
+- Upton Park
+- East Ham
+- West Ham
+- Plaistow
+- Canning Town
+- Silvertown
+- Beckton
+- North Woolwich
+- Thamesmead
+- Abbey Wood
+- Plumstead
+- Charlton
+- Kidbrooke
+- Lee
+- Hither Green
+- Catford
+- Brockley
+- Forest Hill
+- Sydenham
+- New Cross
+- Nunhead
+- Rotherhithe
+- Surrey Quays
+- Herne Hill
+- Tulse Hill
+- West Norwood
+- Norwood
+- Gipsy Hill
+- Anerley
+- Penge
+- Beckenham
+- Orpington
+- Chislehurst
+- Sidcup
+- Bexleyheath
+- Erith
+- Welling
+- Brixton Hill
+- Clapham Junction
+- Nine Elms
+- Earlsfield
+- Southfields
+- Roehampton
+- Barnes
+- Mortlake
+- East Sheen
+- Teddington
+- Hampton
+- Hampton Court
+- Surbiton
+- New Malden
+- Morden
+- Mitcham
+- Colliers Wood
+- Raynes Park
+- Cheam
+- Carshalton
+- Wallington
+- Purley
+- Coulsdon
+- Thornton Heath
+- Norbury
+- Isleworth
+- Brentford
+- Feltham
+- Uxbridge
+- Ruislip
+- Northolt
+- Greenford
+- Hanwell
+- Perivale
+- Wembley Park
+- Kingsbury
+- Stanmore
+- Pinner
+- Mill Hill
+- Totteridge
+- High Barnet
+- Cockfosters
+- Hackney Wick
+- Homerton
+- Clapton
+- Haggerston
+- De Beauvoir Town
+- Bromley-by-Bow
+- Stepney
+- Shadwell
+- Millwall
+- Cubitt Town
+- Blackwall
+
+### Tier 6: rare jackpots (1)
+
+- Alsatia — Whitefriars
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Watford | St Albans | Slough — "Those towns are just outside Greater London."
+- Thames — "That is the river, not a neighbourhood."
+- Big Ben | Buckingham Palace — "Those are landmarks, not areas."

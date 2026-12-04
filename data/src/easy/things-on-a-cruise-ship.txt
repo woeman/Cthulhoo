@@ -1,0 +1,77 @@
+id: things-on-a-cruise-ship
+text: Name something you might find on a cruise ship.
+category: misc
+flavor: A great white ship glides over the deep, all lights and music. Far below, something follows its wake.
+rules: Anything you might see, do, eat or use on a holiday cruise ship, from the decks to the cabins.
+---
+1 Pool | Swimming pool | Pools | Poolside | Swiming pool
+1 Cabin | Cabins | Room | Stateroom | Bedroom | Bunk
+1 Buffet | Buffets | All you can eat | Bufet | Food | Dinner
+1 Deck | Decks | Top deck | Sun deck | Promenade deck
+1 Waterslide | Water slide | Slides | Slide | Waterslides
+1 Captain | The captain | Capt | Captin
+1 Lifeboats | Lifeboat | Life boat | Life rafts | Life raft
+1 Restaurant | Restaurants | Dining room | Cafe | Café
+1 Life jacket | Life jackets | Lifejacket | Life vest | Life preserver | Life ring
+1 Sea | Ocean | Water | Waves
+2 Crew | Sailors | Staff | Waiters | Stewards | Cabin steward
+2 Theatre | Theater | Show | Shows | Musical | Stage
+2 Spa | Massage | Sauna
+2 Gym | Fitness centre | Running track | Jogging track
+2 Kids club | Kids' club | Kids zone | Kids' club staff
+2 Hot tub | Spa pool | Jacuzzi | Hottub
+2 Deck chairs | Deckchair | Sun lounge | Sun loungers | Banana lounge
+2 Bar | Bars | Drinks | Mocktails | Juice bar
+2 Ice cream | Soft serve | Ice-cream machine | Gelato
+2 Pizza | Burgers | Hot dogs | Chips | Fries
+2 Balcony | Balconies | Verandah
+2 Porthole | Portholes | Window
+2 Anchor | Anchors
+2 Funnel | Funnels | Smokestack | Chimney
+2 Bridge | Ship's wheel | Helm | Wheel
+2 Horn | Ship's horn | Foghorn
+2 Shops | Duty free | Gift shop | Shopping
+2 Lifts | Elevators | Stairs | Grand staircase
+2 Mini golf | Putt putt | Mini-golf
+2 Rock climbing wall | Climbing wall
+2 Cinema | Movies | Movie under the stars | Big screen
+2 Games room | Arcade | Video games | Table tennis | Ping pong
+2 Trivia | Quiz | Bingo | Karaoke
+2 Dancing | Disco | Dance floor | Nightclub | Party
+2 Band | Live music | DJ | Singer
+2 Towels | Towel animals | Towel art | Towel swan
+2 Ports | Port | Island stop | Shore excursion | Excursions | Day trips
+2 Sunscreen | Sunburn | Sunglasses | Hats
+2 Seasickness | Sea sick | Seasick tablets | Feeling sick
+2 Map | Daily planner | Schedule | Program | Cruise card | Key card
+2 Dolphins | Whales | Flying fish | Seagulls
+2 Passengers | People | Families | Tourists
+2 Doctor | Medical centre | Nurse
+3 Muster drill | Safety drill | Muster station | Lifeboat drill
+3 Room service | Breakfast in bed
+3 Formal night | Captain's dinner | Fancy dress | Dress up
+3 Library | Card room | Board games
+3 Chef | Kitchen | Galley
+3 Engine room | Engines | Propellers | Thrusters
+3 Stabilisers | Stabilizers
+3 Tender boats | Tender | Tender boat
+3 Gangway | Gangplank
+3 Atrium | Lobby | Reception | Guest services
+3 Art auction | Gallery | Photo gallery
+3 Photographer | Photos | Ship photographer
+3 Wedding | Weddings | Honeymooners
+3 Surf simulator | FlowRider | Wave machine
+3 Ropes course | Zip line | Zipline
+3 Bumper cars | Go-karts | Skydiving simulator
+3 Ice rink | Ice skating
+3 Jogging | Walking laps
+3 Sunset | Sunrise | Stars | Moon
+3 Port side | Starboard | Bow | Stern | Aft
+3 Laundry | Launderette
+3 Life ring with the ship's name | Ship's bell | Bell
+3 Flag | Flags | Ensign
+3 Radar | Satellite dish | Antenna
+3 Wi-Fi | Internet | Phone signal
+3 Sea day | Sea days | Lazy day
+6 Plimsoll line | Load line :: Painted on a ship's hull, the Plimsoll line shows how low a ship can safely sit in the water. It is named after Samuel Plimsoll, who campaigned for it.
+x Ship | Boat | Cruise :: That's the ship itself. What's on board?

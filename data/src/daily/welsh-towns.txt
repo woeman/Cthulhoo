@@ -1,0 +1,231 @@
+id: welsh-towns
+text: Name a city, town or village in Wales.
+category: geography
+flavor: Green valleys, grey slate, and names that roll like the tide. Some have more letters than the sea has secrets.
+rules: Any city, town or village in Wales, in its English or Welsh name.
+---
+1 Cardiff | Caerdydd | Cardif | Cardyff
+1 Swansea | Abertawe | Swansee | Swanzee
+1 Newport | Casnewydd | New Port
+1 Llanfairpwllgwyngyll | Llanfair PG | Llanfairpwll | Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch | Llanfair | Llanfairpwllgwyngyllgogery
+1 Bangor
+1 Wrexham | Wrecsam | Wrexam | Rexham
+1 St Davids | St David's | Tyddewi | Saint Davids | St. Davids
+1 Aberystwyth | Aber | Aberystwith | Aberistwyth | Aberystwth
+1 Conwy | Conway
+1 Llandudno | Llandudo | Landudno | Clandudno
+2 Caernarfon | Caernarvon | Carnarvon
+2 Merthyr Tydfil | Merthyr | Merthyr Tidfil | Merthyr Tydfill
+2 Pontypridd | Ponty | Pontypri
+2 Caerphilly | Caerffili | Caerphili | Caerfilly
+2 Bridgend | Pen-y-bont ar Ogwr | Penybont
+2 Barry | Y Barri | Barry Island
+2 Llanelli | Llanelly | Lanelli | Clanelli
+2 Neath | Castell-nedd
+2 Port Talbot | Talbot
+2 Carmarthen | Caerfyrddin | Carmarthan
+2 Pembroke | Penfro
+2 Tenby | Dinbych-y-pysgod | Tenbie
+2 Haverfordwest | Hwlffordd | Haverford West
+2 Milford Haven | Aberdaugleddau | Milford
+2 Fishguard | Abergwaun
+2 Cardigan | Aberteifi
+2 Brecon | Aberhonddu | Breckon
+2 Abergavenny | Y Fenni | Abergavenni
+2 Monmouth | Trefynwy | Monmoth
+2 Chepstow | Cas-gwent | Chepsto
+2 Cwmbran | Cwmbrân | Cumbran
+2 Pontypool | Pont-y-pŵl | Pontipool
+2 Ebbw Vale | Glyn Ebwy | Ebbwvale | Ebbw
+2 Blaenavon | Blaenafon
+2 Tredegar | Tredeger
+2 Aberdare | Aberdâr | Aberdair
+2 Rhondda | The Rhondda | Rhonda
+2 Treorchy | Treorci | Treorchi
+2 Llandrindod Wells | Llandrindod | Llandod
+2 Builth Wells | Llanfair-ym-Muallt | Builth
+2 Hay-on-Wye | Hay | Y Gelli | Hay on Wye
+2 Machynlleth | Machynleth | Mach
+2 Dolgellau | Dolgelley | Dolgelly
+2 Barmouth | Abermaw | Bermo
+2 Harlech
+2 Porthmadog | Portmadoc | Port Madoc
+2 Pwllheli | Pwlleli | Pulheli
+2 Beddgelert | Bedgelert
+2 Betws-y-Coed | Betws y Coed | Bettws-y-Coed | Betws
+2 Llanberis | Lanberis
+2 Holyhead | Caergybi | Holy Head
+2 Beaumaris | Biwmares | Bewmaris
+2 Menai Bridge | Porthaethwy
+2 Rhyl | Y Rhyl | Rhyll
+2 Prestatyn | Prestatin
+2 Colwyn Bay | Bae Colwyn | Colwin Bay
+2 Abergele
+2 St Asaph | Llanelwy | Saint Asaph
+2 Denbigh | Dinbych
+2 Ruthin | Rhuthun
+2 Mold | Yr Wyddgrug
+2 Flint | Y Fflint
+2 Holywell | Treffynnon
+2 Llangollen | Llangolen | Langollen
+2 Welshpool | Y Trallwng | Welsh Pool
+2 Newtown | Y Drenewydd
+2 Llanidloes | Llanidlos
+2 Rhayader | Rhaeadr
+2 Lampeter | Llanbedr Pont Steffan
+2 New Quay | Cei Newydd
+2 Aberaeron | Aberayron
+2 Laugharne | Talacharn | Larn
+2 Kidwelly | Cydweli
+2 Llandeilo | Llandilo
+2 Llandovery | Llanymddyfri
+2 Ammanford | Rhydaman
+2 Mumbles | The Mumbles | Mwmbwls
+2 Porthcawl | Porthcal
+2 Cowbridge | Y Bont-faen
+2 Penarth | Penath
+2 Maesteg
+2 Abertillery
+2 Bala | Y Bala
+2 Blaenau Ffestiniog | Ffestiniog | Blaenau
+2 Criccieth | Cricieth
+3 Llantwit Major | Llanilltud Fawr
+3 Dinas Powys
+3 Pontyclun
+3 Llantrisant
+3 Tonypandy
+3 Porth
+3 Ferndale
+3 Mountain Ash | Aberpennar
+3 Hirwaun
+3 Ystrad Mynach
+3 Bargoed
+3 Blackwood | Coed-duon
+3 Risca
+3 Abercarn
+3 Newbridge
+3 Brynmawr
+3 Rhymney | Rhymni
+3 Caldicot | Cil-y-coed
+3 Usk | Brynbuga
+3 Raglan | Rhaglan
+3 Tintern | Tyndyrn
+3 Crickhowell | Crucywel
+3 Talgarth
+3 Llanwrtyd Wells | Llanwrtyd
+3 Knighton | Tref-y-Clawdd
+3 Presteigne | Llanandras
+3 Montgomery | Trefaldwyn
+3 Llanfyllin
+3 Llanfair Caereinion
+3 Tywyn | Towyn
+3 Aberdyfi | Aberdovey
+3 Fairbourne
+3 Abersoch
+3 Nefyn
+3 Aberdaron
+3 Bethesda
+3 Penmaenmawr
+3 Llanfairfechan
+3 Deganwy
+3 Llanrwst
+3 Amlwch
+3 Llangefni
+3 Benllech
+3 Rhosneigr
+3 Cemaes
+3 Moelfre
+3 Connah's Quay | Connahs Quay | Cei Connah
+3 Buckley | Bwcle
+3 Queensferry
+3 Shotton
+3 Saltney
+3 Chirk | Y Waun
+3 Gresford
+3 Rhosllanerchrugog | Rhos
+3 Ruabon | Rhiwabon
+3 Corwen
+3 Cerrigydrudion
+3 Llanrhaeadr-ym-Mochnant
+3 Pembroke Dock | Doc Penfro
+3 Saundersfoot
+3 Narberth | Arberth
+3 Newport Pembrokeshire | Trefdraeth
+3 Newcastle Emlyn | Castellnewydd Emlyn
+3 St Clears | Sanclêr
+3 Burry Port | Porth Tywyn
+3 Pembrey | Pen-bre
+3 Gorseinon
+3 Pontarddulais
+3 Clydach
+3 Morriston | Treforys
+3 Gowerton | Tre-gŵyr
+3 Rhossili | Rhosili
+3 Port Eynon
+3 Briton Ferry | Llansawel
+3 Pontardawe
+3 Glynneath | Glyn-nedd
+3 Ogmore-by-Sea | Ogmore
+3 Pencoed
+3 Aberkenfig
+3 St Fagans | Sain Ffagan
+3 Llandaff | Llandaf
+3 Whitchurch
+3 Splott
+3 Grangetown
+3 Cathays
+3 Canton
+3 Roath
+3 Rhiwbina
+3 Penylan
+3 Llanishen
+3 Ely
+3 Cardiff Bay | Tiger Bay
+3 Sully
+3 Rhoose | Y Rhws
+3 Aberporth
+3 Llangrannog
+3 Borth
+3 Tregaron
+3 Devil's Bridge | Pontarfynach
+3 Solva
+3 Goodwick | Wdig
+3 Little Haven
+3 Broad Haven
+3 Manorbier | Maenorbŷr
+3 Amroth
+4 Portmeirion
+4 Trefriw
+4 Dolwyddelan
+4 Capel Curig
+4 Llanystumdwy
+4 Trawsfynydd
+4 Penrhyndeudraeth
+4 Maentwrog
+4 Llan Ffestiniog
+4 Rhosgadfan
+4 Llanwddyn
+4 Llanuwchllyn
+4 Dinas Mawddwy
+4 Aberangell
+4 Corris
+4 Pennal
+4 Llanbrynmair
+4 Carno
+4 Elan Village
+4 Erwood
+4 Glasbury
+4 Painscastle
+4 New Radnor
+4 Llanddewi Brefi
+4 Pontrhydfendigaid
+4 Cenarth
+4 Llansteffan
+4 Ferryside
+4 Pendine
+4 Myddfai
+4 Llangadog
+4 Trapp
+6 Trellech | Trelleck :: A quiet Monmouthshire village that was one of the largest towns in medieval Wales, its lost streets found by archaeologists in the 2000s.
+x Chester | Shrewsbury | Hereford | Oswestry :: Those are just across the border, in England.
+x Bristol | Gloucester :: Close to the Severn, but on the English side.

@@ -1,0 +1,356 @@
+id: ski-resorts
+text: Name a ski resort or ski town.
+category: geography
+flavor: Snow falls on the high slopes in silence. The deep is the only place colder, and far quieter.
+rules: Any ski resort, ski field or ski town anywhere in the world, by its usual name.
+---
+1 Thredbo | Thredboe | Thredbow
+1 Perisher | Perisher Blue | Perisher Valley | Perrisher
+1 Falls Creek | Falls | Fall's Creek
+1 Mount Buller | Mt Buller | Buller
+1 Whistler | Whistler Blackcomb | Wistler | Blackcomb
+1 Aspen | Aspen Snowmass | Snowmass
+1 Niseko | Nisseko | Niseco
+1 Queenstown | Queens Town
+1 Zermatt | Zermat | Zermatte
+1 Chamonix | Chamonix-Mont-Blanc | Chamonix Mont Blanc | Chamonie | Shamonix | Chamonex
+2 Mount Hotham | Mt Hotham | Hotham
+2 Charlotte Pass | Charlottes Pass
+2 Selwyn Snow Resort | Mount Selwyn | Selwyn
+2 Mount Baw Baw | Mt Baw Baw | Baw Baw
+2 Lake Mountain
+2 Mount Buffalo | Mt Buffalo
+2 Dinner Plain
+2 Jindabyne | Jindy
+2 Ben Lomond
+2 Mount Mawson | Mt Mawson
+2 Coronet Peak
+2 The Remarkables | Remarkables
+2 Cardrona | Cardrona Alpine Resort
+2 Treble Cone
+2 Mount Hutt | Mt Hutt
+2 Mount Ruapehu | Ruapehu | Whakapapa | Turoa | Tūroa
+2 Wanaka
+2 Mount Cheeseman | Craigieburn | Broken River | Porters | Temple Basin
+2 Vail
+2 Breckenridge | Breck
+2 Keystone
+2 Telluride
+2 Steamboat | Steamboat Springs
+2 Beaver Creek
+2 Copper Mountain
+2 Winter Park
+2 Park City | Deer Valley
+2 Alta | Snowbird
+2 Jackson Hole | Jackson
+2 Big Sky
+2 Sun Valley
+2 Mammoth Mountain | Mammoth | Mammoth Lakes
+2 Lake Tahoe | Heavenly | Palisades Tahoe | Squaw Valley | Northstar | Kirkwood
+2 Killington
+2 Stowe
+2 Lake Placid
+2 Banff | Lake Louise | Sunshine Village | Mount Norquay
+2 Revelstoke
+2 Big White
+2 Sun Peaks
+2 Mont-Tremblant | Mont Tremblant | Tremblant
+2 Hakuba | Happo-one
+2 Furano
+2 Rusutsu
+2 Shiga Kogen
+2 Nozawa Onsen | Nozawa
+2 Myoko | Myoko Kogen
+2 Zao | Zao Onsen
+2 Yongpyong | Yong Pyong
+2 Alpensia
+2 Pyeongchang | PyeongChang
+2 Gulmarg
+2 Verbier
+2 St Moritz | Saint Moritz | St. Moritz | Sankt Moritz
+2 Davos
+2 Klosters
+2 Grindelwald
+2 Wengen
+2 Mürren | Murren
+2 Saas-Fee | Saas Fee
+2 Crans-Montana | Crans Montana
+2 Laax | Flims
+2 Andermatt
+2 Engelberg
+2 Gstaad
+2 Arosa
+2 Lenzerheide
+2 Val d'Isère | Val d'Isere | Val Disere
+2 Tignes
+2 Courchevel
+2 Méribel | Meribel
+2 Val Thorens
+2 Les Trois Vallées | Three Valleys | Les 3 Vallees
+2 Les Arcs
+2 La Plagne
+2 Alpe d'Huez | Alpe dHuez
+2 Les Deux Alpes | Les 2 Alpes
+2 Morzine | Avoriaz | Portes du Soleil
+2 Megève | Megeve
+2 La Clusaz
+2 Serre Chevalier
+2 Flaine
+2 St Anton | Sankt Anton | St. Anton am Arlberg
+2 Lech | Zürs | Lech Zurs
+2 Ischgl
+2 Kitzbühel | Kitzbuhel | Kitzbuehel
+2 Sölden | Solden
+2 Obergurgl
+2 Mayrhofen
+2 Saalbach | Saalbach Hinterglemm
+2 Zell am See | Kaprun
+2 Bad Gastein | Gastein
+2 Innsbruck
+2 Seefeld
+2 Schladming
+2 Cortina d'Ampezzo | Cortina
+2 Courmayeur
+2 Cervinia | Breuil-Cervinia
+2 Livigno
+2 Bormio
+2 Madonna di Campiglio
+2 Val Gardena | Selva | Ortisei
+2 Sella Ronda
+2 Alta Badia
+2 Kronplatz | Plan de Corones
+2 Sestriere
+2 Garmisch-Partenkirchen | Garmisch
+2 Oberstdorf
+2 Berchtesgaden
+2 Åre | Are
+2 Hemsedal
+2 Trysil
+2 Lillehammer
+2 Geilo
+2 Levi
+2 Ruka
+2 Zakopane
+2 Bansko
+2 Borovets
+2 Jasná | Jasna
+2 Kranjska Gora
+2 Poiana Brașov | Poiana Brasov
+2 Sochi | Rosa Khutor | Krasnaya Polyana
+2 Sierra Nevada
+2 Baqueira-Beret | Baqueira
+2 Andorra | Grandvalira | Soldeu | Pas de la Casa
+2 Glenshee
+2 Cairngorm | Cairngorm Mountain | Aviemore
+2 Nevis Range
+2 Portillo
+2 Valle Nevado
+2 La Parva
+2 Las Leñas | Las Lenas
+2 Cerro Catedral | Bariloche
+2 Chapelco
+2 Cerro Castor
+2 Tiffindell
+2 Oukaïmeden | Oukaimeden
+2 Mount Hermon
+2 Mzaar | Faraya
+2 Gudauri
+2 Bakuriani
+2 Shymbulak | Chimbulak
+2 Yabuli
+2 Wanlong
+2 Thaiwoo
+2 Genting Secret Garden
+3 Crested Butte
+3 Taos
+3 Arapahoe Basin | A-Basin
+3 Loveland
+3 Snowbasin
+3 Brighton
+3 Solitude
+3 Powder Mountain
+3 Grand Targhee
+3 Whitefish
+3 Bridger Bowl
+3 Schweitzer
+3 Mount Bachelor | Mt Bachelor
+3 Mount Hood | Mt Hood | Timberline
+3 Crystal Mountain
+3 Mount Baker | Mt Baker
+3 Sugarloaf
+3 Sunday River
+3 Jay Peak
+3 Stratton
+3 Okemo
+3 Sugarbush
+3 Mad River Glen
+3 Whiteface
+3 Mount Snow | Mt Snow
+3 Bear Mountain
+3 Big Bear
+3 June Mountain
+3 Alyeska
+3 Fernie
+3 Kicking Horse
+3 Red Mountain
+3 Panorama
+3 Silver Star
+3 Marmot Basin
+3 Mont-Sainte-Anne
+3 Le Massif
+3 Blue Mountain
+3 Tomamu
+3 Kiroro
+3 Madarao
+3 Appi
+3 Naeba
+3 Gala Yuzawa
+3 Yuzawa
+3 Kusatsu
+3 Hachimantai
+3 High1
+3 Vysoké Tatry | High Tatras
+3 Špindlerův Mlýn | Spindleruv Mlyn
+3 Pamporovo
+3 Jahorina
+3 Kopaonik
+3 Mavrovo
+3 Popova Šapka | Popova Sapka
+3 Vogel
+3 Maribor Pohorje | Pohorje
+3 Krvavec
+3 Sinaia
+3 Bukovel
+3 Dombay
+3 Elbrus
+3 Sheregesh
+3 Kirovsk
+3 Saariselkä | Saariselka
+3 Ylläs | Yllas
+3 Pyhä | Pyha
+3 Vemdalen
+3 Sälen | Salen
+3 Riksgränsen | Riksgransen
+3 Narvik
+3 Voss
+3 Norefjell
+3 Oppdal
+3 Hafjell
+3 Kvitfjell
+3 Beitostølen | Beitostolen
+3 Hlíðarfjall | Hlidarfjall
+3 Bláfjöll | Blafjoll
+3 Formigal
+3 La Molina
+3 Masella
+3 Font-Romeu
+3 Les Angles
+3 Cauterets
+3 La Mongie
+3 Saint-Lary
+3 Superbagnères
+3 Le Grand-Bornand
+3 Les Contamines
+3 Les Houches
+3 Argentière
+3 Les Gets
+3 Châtel | Chatel
+3 La Rosière | La Rosiere
+3 Sainte-Foy
+3 Valmorel
+3 Val Cenis
+3 Valloire
+3 Isola 2000
+3 Auron
+3 Montgenèvre | Montgenevre
+3 Vars
+3 Risoul
+3 Orcières
+3 Chamrousse
+3 Les 7 Laux
+3 Villard-de-Lans
+3 La Bresse
+3 Gérardmer
+3 Métabief
+3 Les Rousses
+3 Champéry | Champery
+3 Villars
+3 Leysin
+3 Les Diablerets
+3 Adelboden
+3 Lenk
+3 Meiringen
+3 Pontresina
+3 Samnaun
+3 Scuol
+3 Disentis
+3 Sedrun
+3 Flumserberg
+3 Obersaxen
+3 Grächen
+3 Leukerbad
+3 Zinal
+3 Grimentz
+3 Nendaz
+3 Veysonnaz
+3 Thyon
+3 La Tzoumaz
+3 Champoluc
+3 Gressoney
+3 Alagna
+3 Pila
+3 La Thuile
+3 Ponte di Legno
+3 Aprica
+3 Passo Tonale
+3 Folgaria
+3 San Martino di Castrozza
+3 Canazei
+3 Arabba
+3 Corvara
+3 Obereggen
+3 Sulden
+3 Schnalstal | Val Senales
+3 Bardonecchia
+3 Sauze d'Oulx
+3 Limone
+3 Roccaraso
+3 Campo Imperatore
+3 Mount Etna
+3 Hintertux
+3 Stubai Glacier | Stubaital
+3 Kühtai
+3 Axamer Lizum
+3 Obertauern
+3 Flachau
+3 Wagrain
+3 Söll
+3 Ellmau
+3 Westendorf
+3 Kirchberg
+3 Hochgurgl
+3 Serfaus
+3 Fiss
+3 Nauders
+3 Galtür
+3 Kappl
+3 Warth
+3 Stuben
+3 Damüls
+3 Montafon
+3 Brand
+3 Silvretta
+3 Hochkönig
+3 Dachstein
+3 Bad Kleinkirchheim
+3 Nassfeld
+3 Semmering
+3 Feldberg
+3 Winterberg
+3 Oberwiesenthal
+3 Zugspitze
+3 Lenggries
+6 Chacaltaya :: Once the world's highest ski area, on a Bolivian glacier above 5,000 m. The glacier melted away by 2009 and the lift has stopped.
+x Mount Everest | Kilimanjaro :: A famous peak, but not a ski resort.
+x Kosciuszko | Mount Kosciuszko :: The mountain itself, not a ski field; try Thredbo or Perisher on its slopes.
+x Alps | Rockies :: That is a whole mountain range; name a resort in it.

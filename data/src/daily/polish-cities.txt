@@ -1,0 +1,241 @@
+id: polish-cities
+text: Name a city or town in Poland.
+category: geography
+flavor: Old market squares, amber on the Baltic shore, and salt mines that run far below the streets.
+rules: Any city or town in Poland, in Polish spelling, without the accents, or by a well-known English or German name.
+---
+1 Warsaw | Warszawa | Warshaw | Warzaw | Warsawa
+1 Kraków | Krakow | Cracow | Krakov | Crakow | Krakau
+1 Gdańsk | Gdansk | Danzig | Gdansck
+1 Wrocław | Wroclaw | Breslau | Wroklaw | Vroclav
+1 Poznań | Poznan | Posen | Poznam
+1 Łódź | Lodz | Lódz | Wooj | Lodzh
+1 Szczecin | Stettin | Szczeczin | Shchecin
+1 Katowice | Katowitz | Katovice | Katowicze
+2 Lublin
+2 Białystok | Bialystok | Byalystok
+2 Gdynia | Gdinia | Gdyna
+2 Sopot | Zoppot
+2 Bydgoszcz | Bromberg | Bydgosh | Bydgosz
+2 Toruń | Torun | Thorn
+2 Częstochowa | Czestochowa | Chestochowa | Czenstochowa
+2 Radom
+2 Kielce
+2 Rzeszów | Rzeszow | Reshov
+2 Olsztyn | Allenstein | Olstyn
+2 Opole | Oppeln
+2 Gliwice | Gleiwitz
+2 Zabrze
+2 Bytom | Beuthen
+2 Sosnowiec | Sosnowiek
+2 Chorzów | Chorzow
+2 Tychy
+2 Bielsko-Biała | Bielsko-Biala | Bielsko
+2 Zakopane | Zakopani
+2 Wieliczka | Velichka
+2 Oświęcim | Oswiecim
+2 Malbork | Marienburg
+2 Elbląg | Elblag | Elbing
+2 Zielona Góra | Zielona Gora
+2 Gorzów Wielkopolski | Gorzow | Gorzów
+2 Legnica | Liegnitz
+2 Wałbrzych | Walbrzych | Waldenburg
+2 Jelenia Góra | Jelenia Gora | Hirschberg
+2 Kalisz
+2 Konin
+2 Piła | Pila
+2 Leszno
+2 Gniezno | Gnesen
+2 Płock | Plock
+2 Włocławek | Wloclawek
+2 Grudziądz | Grudziadz
+2 Inowrocław | Inowroclaw
+2 Koszalin
+2 Słupsk | Slupsk
+2 Kołobrzeg | Kolobrzeg | Kolberg
+2 Świnoujście | Swinoujscie | Swinemünde
+2 Międzyzdroje | Miedzyzdroje
+2 Ustka
+2 Łeba | Leba
+2 Hel
+2 Władysławowo | Wladyslawowo
+2 Puck
+2 Tarnów | Tarnow
+2 Nowy Sącz | Nowy Sacz
+2 Przemyśl | Przemysl
+2 Krosno
+2 Zamość | Zamosc
+2 Chełm | Chelm
+2 Biała Podlaska | Biala Podlaska
+2 Siedlce
+2 Łomża | Lomza
+2 Suwałki | Suwalki
+2 Ełk | Elk
+2 Giżycko | Gizycko
+2 Mikołajki | Mikolajki
+2 Mrągowo | Mragowo
+2 Ostróda | Ostroda
+2 Iława | Ilawa
+2 Pułtusk | Pultusk
+2 Ciechanów | Ciechanow
+2 Ostrołęka | Ostroleka
+2 Piotrków Trybunalski | Piotrkow
+2 Skierniewice
+2 Łowicz | Lowicz
+2 Kutno
+2 Sieradz
+2 Pabianice
+2 Zgierz
+2 Tomaszów Mazowiecki | Tomaszow
+2 Pruszków | Pruszkow
+2 Legionowo
+2 Otwock
+2 Żyrardów | Zyrardow
+2 Sandomierz
+2 Kazimierz Dolny | Kazimierz
+2 Puławy | Pulawy
+2 Ostrowiec Świętokrzyski | Ostrowiec
+2 Starachowice
+2 Stalowa Wola
+2 Mielec
+2 Dębica | Debica
+2 Jasło | Jaslo
+2 Sanok
+2 Ustrzyki Dolne | Ustrzyki
+2 Gorlice
+2 Nowy Targ
+2 Rabka-Zdrój | Rabka
+2 Wadowice
+2 Żywiec | Zywiec
+2 Cieszyn | Teschen
+2 Wisła | Wisla
+2 Ustroń | Ustron
+2 Szczyrk
+2 Rybnik
+2 Jastrzębie-Zdrój | Jastrzebie
+2 Racibórz | Raciborz | Ratibor
+2 Nysa | Neisse
+2 Kłodzko | Klodzko | Glatz
+2 Świdnica | Swidnica | Schweidnitz
+2 Bolesławiec | Boleslawiec | Bunzlau
+2 Karpacz
+2 Szklarska Poręba | Szklarska Poreba
+2 Głogów | Glogow
+2 Lubin
+2 Świebodzin | Swiebodzin
+2 Zgorzelec
+3 Krynica-Zdrój | Krynica
+3 Szczawnica
+3 Bochnia
+3 Myślenice | Myslenice
+3 Niepołomice | Niepolomice
+3 Olkusz
+3 Chrzanów | Chrzanow
+3 Jaworzno
+3 Mysłowice | Myslowice
+3 Będzin | Bedzin
+3 Dąbrowa Górnicza | Dabrowa Gornicza
+3 Zawiercie
+3 Siemianowice Śląskie | Siemianowice
+3 Ruda Śląska | Ruda Slaska
+3 Mikołów | Mikolow
+3 Pszczyna
+3 Żory | Zory
+3 Tarnowskie Góry | Tarnowskie Gory
+3 Lubliniec
+3 Kędzierzyn-Koźle | Kedzierzyn-Kozle
+3 Brzeg
+3 Oława | Olawa
+3 Oleśnica | Olesnica
+3 Trzebnica
+3 Milicz
+3 Środa Śląska | Sroda Slaska
+3 Jawor
+3 Złotoryja | Zlotoryja
+3 Lwówek Śląski | Lwowek Slaski
+3 Kudowa-Zdrój | Kudowa
+3 Polanica-Zdrój | Polanica
+3 Duszniki-Zdrój | Duszniki
+3 Bystrzyca Kłodzka
+3 Ząbkowice Śląskie | Zabkowice
+3 Bielawa
+3 Dzierżoniów | Dzierzoniow
+3 Żagań | Zagan
+3 Żary | Zary
+3 Nowa Sól | Nowa Sol
+3 Sulechów | Sulechow
+3 Międzyrzecz | Miedzyrzecz
+3 Kostrzyn nad Odrą | Kostrzyn
+3 Słubice | Slubice
+3 Gubin
+3 Wolin
+3 Kamień Pomorski | Kamien Pomorski
+3 Police
+3 Stargard
+3 Pyrzyce
+3 Gryfino
+3 Goleniów | Goleniow
+3 Darłowo | Darlowo
+3 Szczecinek
+3 Wałcz | Walcz
+3 Chojnice
+3 Bytów | Bytow
+3 Kościerzyna | Koscierzyna
+3 Kartuzy
+3 Wejherowo
+3 Lębork | Lebork
+3 Rumia
+3 Reda
+3 Pruszcz Gdański | Pruszcz
+3 Tczew
+3 Kwidzyn
+3 Sztum
+3 Braniewo
+3 Lidzbark Warmiński | Lidzbark
+3 Bartoszyce
+3 Kętrzyn | Ketrzyn
+3 Węgorzewo | Wegorzewo
+3 Augustów | Augustow
+3 Sejny
+3 Hajnówka | Hajnowka
+3 Białowieża | Bialowieza
+3 Bielsk Podlaski
+3 Tykocin
+3 Wyszków | Wyszkow
+3 Płońsk | Plonsk
+3 Sierpc
+3 Mława | Mlawa
+3 Brodnica
+3 Chełmno | Chelmno
+3 Golub-Dobrzyń
+3 Ciechocinek
+3 Gniew
+3 Pelplin
+3 Biskupin
+3 Kórnik | Kornik
+3 Śrem | Srem
+3 Września | Wrzesnia
+3 Swarzędz | Swarzedz
+3 Luboń | Lubon
+3 Rogalin
+3 Ostrów Wielkopolski | Ostrow Wielkopolski
+3 Krotoszyn
+3 Jarocin
+3 Rawicz
+3 Kościan | Koscian
+3 Chodzież | Chodziez
+3 Wągrowiec | Wagrowiec
+3 Łęczyca | Leczyca
+3 Łańcut | Lancut
+3 Jarosław | Jaroslaw
+3 Leżajsk | Lezajsk
+3 Tarnobrzeg
+3 Biłgoraj | Bilgoraj
+3 Hrubieszów | Hrubieszow
+3 Kraśnik | Krasnik
+3 Świdnik | Swidnik
+3 Łęczna | Leczna
+6 Frombork :: The small Baltic town where the astronomer Nicolaus Copernicus lived and worked as a cathedral canon, watching the sky from its hilltop walls.
+x Prague | Brno :: Those are in Czechia, south of Poland.
+x Vilnius | Lviv | Minsk :: Those are in Lithuania, Ukraine and Belarus. Lviv and Vilnius were once in Poland, but are not today.
+x Berlin | Dresden :: Those are in Germany, just across the Oder.
