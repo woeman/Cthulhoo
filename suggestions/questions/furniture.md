@@ -6,7 +6,7 @@ Rules: Any piece of furniture, indoors or out, from any room, country or century
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (289 answers)
+## Accepted now (331 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -31,7 +31,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coffee table — Cocktail table | Low table
 - Bedside table — Nightstand | Night table | Bedside cabinet | Bedside | Bedside drawers
 - Side table — End table | Lamp table | Lack table
-- Dressing table — Vanity | Vanity table | Duchess
+- Dressing table — Vanity | Vanity table | Duchess | Duchess dresser | Duchess dressing table
 - Dresser
 - Sideboard — Buffet | Sideboard buffet | Buffet sideboard | Server
 - Cabinet
@@ -41,12 +41,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Single bed — Twin bed | King single | King single bed | Long single
 - Four-poster bed — Four poster | Tester bed
 - Sofa bed — Pull-out sofa | Sleeper sofa | Put-you-up | Sofa cum bed | Fold-out couch | Pull-out couch | Fold-out sofa | Sofa sleeper | Fold-out bed | Pull-out bed | Click-clack
-- Futon
+- Futon — Futon bed | Futon mattress
 - Rocking chair — Rocker
 - Recliner — Reclining chair | La-Z-Boy
 - Footstool — Footrest
-- Ottoman
-- Bean bag
+- Ottoman — Storage ottoman
+- Bean bag — Bean bag chair
 - Deckchair — Beach chair
 - Sun lounger — Lounger | Sunbed | Banana lounge | Banana chair | Pool lounge | Pool lounger | Sun lounge
 - Office chair — Desk chair | Computer chair
@@ -85,10 +85,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Camping chair — Camp chair
 - Garden chair — Lawn chair | Patio chair | Outdoor chair | Pool chair
 - Dining chair — Kitchen chair
-- Windsor chair
+- Windsor chair — Firehouse Windsor
 - Wicker chair — Rattan chair | Cane chair
 - Love seat — Two-seater | 2-seater | Two-seater sofa | Two-seater couch | Two-seater lounge | Klippan
-- Chesterfield
+- Chesterfield — Chesterfield sofa
 - Sectional — Sectional sofa | Corner sofa | L-shaped sofa | Modular lounge | Modular sofa | Modular | Corner lounge | L-shaped lounge | L-shaped couch
 - Pouffe — Pouf | Hassock | Humpty
 - Step stool — Kick stool
@@ -109,14 +109,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - School desk
 - Lectern — Podium
 - Workbench — Work table | Craft table
-- Credenza
+- Credenza — Credenza desk
 - Hutch — Buffet and hutch | Buffet hutch
 - China cabinet — Display cabinet | Vitrine | Glass cabinet | Curio cabinet | Display case | Showcase | Crystal cabinet
 - Welsh dresser — Kitchen dresser
 - Armoire
-- Commode — Close stool | Night stool
+- Commode — Close stool | Night stool | Chaise percée | Commode chair
 - Trunk — Steamer trunk
-- Blanket box — Hope chest | Blanket chest | Ottoman box | Cedar chest | Glory box | Camphor chest | Camphorwood chest | Linen chest | Bedding box
+- Blanket box — Hope chest | Blanket chest | Ottoman box | Cedar chest | Glory box | Camphor chest | Camphorwood chest | Linen chest | Bedding box | Ottoman chest
 - Toy box — Toy chest
 - Kitchen cabinet — Kitchen cupboard
 - Drinks cabinet — Cocktail cabinet | Liquor cabinet | Bar cabinet | Wine cabinet | Home bar | Bar
@@ -131,7 +131,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Round table
 - Almirah — Almari | Almira
 
-### Tier 4: obscure (69)
+### Tier 4: obscure (72)
 
 - Trundle bed — Truckle bed | Trundle
 - Sleigh bed
@@ -165,11 +165,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sewing table — Sewing cabinet | Sewing machine table | Sewing machine cabinet | Sewing desk
 - Drafting table — Drawing board | Drawing table
 - Pedestal desk
-- Secretaire — Secretary desk | Secretary
-- Davenport
+- Secretaire — Secretary desk | Secretary | Fall-front desk | Drop-front desk | Slant-front desk | Slant-top desk
+- Davenport — Davenport sofa | Davenport desk
 - Lowboy
 - Coffer
-- Linen press — Linen cupboard
+- Linen press — Linen cupboard | Clothes press
 - Chiffonier — Chiffonnier
 - Corner cupboard
 - Medicine cabinet — Bathroom cabinet
@@ -202,8 +202,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Conference table — Boardroom table | Meeting table
 - Music stand
 - Bar table — Bistro table | Pub table | Poseur table | High-top table | Bar leaner | Cafe table
+- Accent chair
+- Side chair
+- Chippendale chair
 
-### Tier 5: expert (106)
+### Tier 5: expert (145)
 
 - Captain's bed
 - Box bed — Cupboard bed
@@ -218,7 +221,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Womb chair
 - Tulip chair
 - Morris chair
-- Ghost chair
+- Ghost chair — Louis Ghost chair | Louis Ghost
 - Wishbone chair
 - Peacock chair
 - Lloyd Loom — Lloyd Loom chair
@@ -237,9 +240,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fauteuil
 - Misericord
 - Pedestal table
-- Tilt-top table
+- Tilt-top table — Pie crust table | Tip-top table
 - Pembroke table
-- Sofa table
+- Sofa table — Sofa console
 - Refectory table
 - Table tennis table — Ping-pong table
 - Butler's tray — Butler stand | Butler's stand
@@ -248,7 +251,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kneehole desk
 - Carrel — Study carrel
 - Wellington chest
-- Campaign chest
+- Campaign chest — Military chest
 - Chest-on-chest
 - Cassone
 - Whatnot
@@ -282,7 +285,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Opium bed
 - Bonheur du jour
 - Guéridon
-- Kas
+- Kas — Schrank
 - Vargueño — Bargueño
 - Cathedra — Bishop's throne
 - Squatter's chair — Squatter chair | Planter's chair | Plantation chair
@@ -311,6 +314,45 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jelly cupboard — Jelly cabinet
 - Overbed table — Bed table | Hospital table | Bed tray table | Bed tray
 - Writing slope — Lap desk | Portable desk
+- Conversation chair — Tête-à-tête | Courting chair | Courting seat | Vis-à-vis
+- Sedan chair
+- Livery cupboard — Dole cupboard
+- Corner chair — Roundabout chair
+- Camelback sofa — Camelback
+- Court cupboard
+- Press cupboard
+- Aumbry
+- Bible box
+- Dry sink
+- Carlton House desk
+- Cylinder desk — Cylinder bureau
+- Wooton desk — Wooton patent desk
+- Tambour desk
+- Cartonnier
+- Torchère
+- Tripod table
+- Deacon's bench
+- Slipper chair
+- Occasional chair
+- Spindle-back chair — Spindle chair
+- Balloon-back chair
+- Smoker's bow — Smoker's bow chair
+- Hitchcock chair
+- Lyre-back chair
+- Shield-back chair
+- Ribband-back chair — Ribbon-back chair
+- Hepplewhite chair
+- Sheraton chair
+- Queen Anne chair
+- Wainscot chair
+- Shaker chair
+- Mission chair — Mission style chair
+- Bubble chair
+- Series 7 chair — Series 7
+- Togo sofa
+- LC4 chaise longue — LC4 | LC4 chaise | Le Corbusier chaise | Le Corbusier chaise longue
+- Marquise — Marquise chair
+- Duchesse brisée
 
 ### Tier 6: rare jackpots (2)
 
@@ -326,11 +368,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Lamp | Floor lamp | Standard lamp | Table lamp | Chandelier | Light | Lights | Lampshade | Bedside lamp | Desk lamp | Ceiling light | Downlight | Night light | Light fitting | Candlestick | Candelabra — "A light, not furniture."
 - Rug | Carpet | Mat | Doormat | Tatami | Tatami mat | Floor mat — "A floor covering, not furniture."
 - Cushion | Pillow | Duvet | Blanket | Curtains | Bedding | Upholstery | Quilt | Manchester | Sheets | Bed linen | Linen | Throw rug | Throw pillow | Pillowcase | Tablecloth | Zabuton — "A soft furnishing, not furniture."
-- Headboard | Mattress | Bed base | Ensemble | Ensemble base | Bed slats | Bed end | Footboard — "Part of a bed rather than a piece of furniture on its own."
+- Headboard | Mattress | Bed base | Ensemble | Ensemble base | Bed slats | Bed end | Footboard | Box spring — "Part of a bed rather than a piece of furniture on its own."
 - Fireplace | Sink | Bath | Bathtub | Toilet | Shower | Radiator | Mantelpiece | Staircase | Stairs | Door | Window | Worktop | Countertop | Fitted kitchen | Blinds | Shutters | Built-in robe | Built-in wardrobe | Built-ins | Built-in | Walk-in robe | Walk-in wardrobe | Pantry | Walk-in pantry | Kitchen bench | Benchtop | Splashback | Bathroom vanity | Kitchen counter | Window seat | Doors | Windows | Wall | Floor | Ceiling | Vanity unit | Toilet seat | Bannister | Banister | Mantel | Mantle | Hearth | Chimney | Basin | Bidet | Hot tub | Sauna | Swimming pool | Spa bath — "Built in: a fitting, not furniture."
 - Fridge | Television | TV | Oven | Cooker | Microwave | Washing machine | Dishwasher | Freezer | Barbecue | Patio heater | BBQ | Barbie | Heater | Fan | Air conditioner | Aircon | Tumble dryer | Stovetop | Cooktop | Rangehood | Toaster | Computer | Vacuum | Vacuum cleaner | Outdoor heater | Ceiling fan | Laptop | Stereo | Speakers | Radio | Telephone — "An appliance, not furniture."
-- Piano | Grand piano | Organ | Harpsichord — "An instrument, though it takes up as much room as furniture."
-- Mirror | Wall mirror | Painting | Vase | Clock | Pot plant | Indoor plant | Plant | Picture frame | Photo frame | Ornament | Ornaments | Picture | Poster | Artwork | Statue | Wall clock | Sculpture | Planter | Flowers | Flower pot — "Décor rather than furniture, unless it stands on its own legs."
+- Piano | Grand piano | Organ | Harpsichord | Pianola | Player piano — "An instrument, though it takes up as much room as furniture."
+- Mirror | Wall mirror | Painting | Vase | Clock | Pot plant | Indoor plant | Plant | Picture frame | Photo frame | Ornament | Ornaments | Picture | Poster | Artwork | Statue | Wall clock | Sculpture | Planter | Flowers | Flower pot | Pier glass | Overmantel | Overmantel mirror — "Décor rather than furniture, unless it stands on its own legs."
 - Wheelchair | Mobility scooter | Walking frame | Zimmer frame — "A mobility aid, not furniture."
 - Pram | Pushchair | Buggy | Stroller | Car seat — "Transport for a baby, not furniture."
 - IKEA | Habitat | DFS | Argos | Wayfair | Heal's | John Lewis | Freedom | Freedom Furniture | Fantastic Furniture | Harvey Norman | Amart Furniture | Nick Scali | Domayne | Bunnings | Temple and Webster | Snooze | Forty Winks | Officeworks | Oz Design | King Living | Early Settler | Pottery Barn | West Elm | Target | Big W — "A shop, not furniture."

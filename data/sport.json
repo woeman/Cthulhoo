@@ -1177,7 +1177,7 @@
         {"answer": "Mats Wilander", "aliases": ["Wilander"], "tier": 2},
         {"answer": "Rod Laver", "aliases": ["Rocket Rod", "The Rocket", "Laver"], "tier": 2},
         {"answer": "Arthur Ashe", "aliases": ["Ashe"], "tier": 2, "lore": "In 1975 he became the first Black man to win Wimbledon."},
-        {"answer": "Margaret Court", "aliases": ["Margaret Smith Court", "Margaret Smith", "Court"], "tier": 2},
+        {"answer": "Margaret Court", "aliases": ["Margaret Smith Court", "Margaret Smith", "Court", "Smith Court"], "tier": 2},
         {"answer": "Evonne Goolagong", "aliases": ["Evonne Goolagong Cawley", "Evonne Cawley", "Goolagong", "Cawley", "Goolagong Cawley"], "tier": 2},
         {"answer": "Maria Sharapova", "aliases": ["Masha Sharapova", "Sharapova"], "tier": 2},
         {"answer": "Monica Seles", "aliases": ["Seles"], "tier": 2},
@@ -1501,7 +1501,7 @@
         {"answer": "Taylor Fritz", "aliases": ["Fritz"], "reason": "Runner-up at the 2024 US Open, but no title."},
         {"answer": "Ben Shelton", "aliases": ["Shelton"], "reason": "Runner-up at the 2026 US Open, but no title yet."},
         {"answer": "Flavio Cobolli", "aliases": ["Cobolli"], "reason": "Runner-up at the 2026 French Open, but no title yet."},
-        {"answer": "Jack Draper", "aliases": ["Draper", "Holger Rune", "Andrey Rublev", "Grigor Dimitrov", "Hubert Hurkacz", "Alex de Minaur", "Felix Auger-Aliassime", "Gael Monfils", "Richard Gasquet", "Cameron Norrie", "Lorenzo Musetti", "Norrie", "Rublev", "de Minaur", "Dimitrov", "Hurkacz", "Rune", "Musetti", "Monfils", "Gasquet", "Auger-Aliassime", "FAA", "Demon"], "reason": "No Grand Slam singles title, at least not yet."},
+        {"answer": "Jack Draper", "aliases": ["Draper", "Holger Rune", "Andrey Rublev", "Grigor Dimitrov", "Hubert Hurkacz", "Alex de Minaur", "Felix Auger-Aliassime", "Gael Monfils", "Richard Gasquet", "Cameron Norrie", "Lorenzo Musetti", "Norrie", "Rublev", "de Minaur", "Dimitrov", "Hurkacz", "Rune", "Musetti", "Monfils", "Gasquet", "Auger-Aliassime", "FAA", "Demon", "Alexei Popyrin", "Popyrin", "Daria Gavrilova", "Gavrilova"], "reason": "No Grand Slam singles title, at least not yet."},
         {"answer": "Matteo Berrettini", "aliases": ["Berrettini"], "reason": "Runner-up at Wimbledon in 2021, but never a champion."},
         {"answer": "Nick Kyrgios", "aliases": ["Kyrgios"], "reason": "Runner-up at Wimbledon in 2022, but never a champion."},
         {"answer": "David Ferrer", "aliases": ["Ferrer"], "reason": "Runner-up at the 2013 French Open, but never a champion."},
@@ -1540,7 +1540,7 @@
         {"answer": "Johanna Konta", "aliases": ["Konta"], "reason": "Three Grand Slam semi-finals, but never a final."},
         {"answer": "Helena Suková", "aliases": ["Sukova"], "reason": "Four times a Grand Slam runner-up, never a champion."},
         {"answer": "Elizabeth Ryan", "aliases": ["Ryan"], "reason": "Won 19 Wimbledon titles, every one of them in doubles."},
-        {"answer": "Jamie Murray", "aliases": ["Bob Bryan", "Mike Bryan", "Bryan brothers", "Todd Woodbridge", "Mark Woodforde", "Leander Paes", "Mahesh Bhupathi", "Sania Mirza", "Pam Shriver", "Joe Salisbury", "Neal Skupski", "Rohan Bopanna", "Katerina Siniakova", "Hsieh Su-wei", "Rennae Stubbs", "Gigi Fernandez", "Thanasi Kokkinakis", "Kokkinakis", "Max Purcell", "Matt Ebden", "Matthew Ebden", "John Peers", "Rinky Hijikata", "Jordan Thompson", "Storm Hunter", "Storm Sanders", "Paul McNamee", "Peter McNamara", "John Fitzgerald", "Sandon Stolle", "Liz Smylie", "John Alexander", "Scott Draper", "Nicole Bradtke", "Nicole Provis", "Alicia Molik", "Molik", "Casey Dellacqua", "The Woodies"], "reason": "A doubles champion. Only singles titles count here."},
+        {"answer": "Jamie Murray", "aliases": ["Bob Bryan", "Mike Bryan", "Bryan brothers", "Todd Woodbridge", "Mark Woodforde", "Leander Paes", "Mahesh Bhupathi", "Sania Mirza", "Pam Shriver", "Joe Salisbury", "Neal Skupski", "Rohan Bopanna", "Katerina Siniakova", "Hsieh Su-wei", "Rennae Stubbs", "Gigi Fernandez", "Thanasi Kokkinakis", "Kokkinakis", "Max Purcell", "Matt Ebden", "Matthew Ebden", "John Peers", "Rinky Hijikata", "Jordan Thompson", "Storm Hunter", "Storm Sanders", "Paul McNamee", "Peter McNamara", "John Fitzgerald", "Sandon Stolle", "Liz Smylie", "John Alexander", "Scott Draper", "Nicole Bradtke", "Nicole Provis", "Alicia Molik", "Molik", "Casey Dellacqua", "The Woodies", "Woodbridge", "Woodforde"], "reason": "A doubles champion. Only singles titles count here."},
         {"answer": "Bernard Destremau", "aliases": ["Destremau"], "reason": "Won the French title in 1941, under the occupation. Those wartime years don't count."},
         {"answer": "Jelena Dokic", "aliases": ["Dokic"], "reason": "A Wimbledon semi-finalist at 17, but never a Grand Slam finalist."},
         {"answer": "Ajla Tomljanović", "aliases": ["Tomljanovic", "Ajla"], "reason": "Beat Serena Williams in Serena's last match, at the 2022 US Open, but has no Grand Slam title."},
@@ -1955,7 +1955,8 @@
         {"answer": "Sophie Gustafson", "aliases": ["Penny Grice-Whittaker", "Debbie Massey", "Jenny Lee Smith", "Emilee Klein", "Karen Lunn"], "reason": "Won the Women's British Open before 2001, when it became a major."},
         {"answer": "Happy Gilmore", "aliases": ["Roy McAvoy", "Tin Cup", "Bagger Vance", "Carl Spackler", "Shooter McGavin", "Rannulph Junuh"], "reason": "A film golfer. Not real, sadly."},
         {"answer": "Jack Newton", "reason": "Lost a play-off for the 1975 Open to Tom Watson and was runner-up at the 1980 Masters, but never won a major."},
-        {"answer": "Bruce Crampton", "reason": "Runner-up in four majors, every time to Jack Nicklaus."}
+        {"answer": "Bruce Crampton", "reason": "Runner-up in four majors, every time to Jack Nicklaus."},
+        {"answer": "Stuart Appleby", "aliases": ["Appleby", "Robert Allenby", "Allenby", "Aaron Baddeley", "Baddeley"], "reason": "Tournament wins around the world, but never a major."}
       ]
     },
     {

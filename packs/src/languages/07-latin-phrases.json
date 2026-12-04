@@ -315,7 +315,8 @@
    "answer": "Vox populi",
    "aliases": [
     "Vox pop",
-    "Vox populi, vox Dei"
+    "Vox populi, vox Dei",
+    "Vox Dei"
    ],
    "tier": 2
   },
@@ -654,7 +655,8 @@
   {
    "answer": "Dulce et decorum est",
    "aliases": [
-    "Dulce et decorum est pro patria mori"
+    "Dulce et decorum est pro patria mori",
+    "Pro patria mori"
    ],
    "tier": 3,
    "lore": "From Horace. Wilfred Owen called it 'the old Lie' in a poem written in 1917."
@@ -1008,6 +1010,9 @@
   },
   {
    "answer": "Errare humanum est",
+   "aliases": [
+    "Humanum est errare"
+   ],
    "tier": 4
   },
   {
@@ -1060,7 +1065,9 @@
   {
    "answer": "Ars longa, vita brevis",
    "aliases": [
-    "Ars longa"
+    "Ars longa",
+    "Vita brevis",
+    "Vita brevis, ars longa"
    ],
    "tier": 4
   },
@@ -1521,6 +1528,20 @@
     "Divide ut regnes"
    ],
    "tier": 4
+  },
+  {
+   "answer": "Primum non nocere",
+   "tier": 4,
+   "lore": "First, do no harm: the doctor's rule, though not in the Hippocratic Oath itself."
+  },
+  {
+   "answer": "Scientia potentia est",
+   "aliases": [
+    "Scientia est potentia",
+    "Ipsa scientia potestas est"
+   ],
+   "tier": 4,
+   "lore": "Knowledge is power, after Francis Bacon."
   },
   {
    "answer": "Loco citato",
@@ -2127,6 +2148,9 @@
   },
   {
    "answer": "Ora et labora",
+   "aliases": [
+    "Laborare est orare"
+   ],
    "tier": 5
   },
   {
@@ -3102,6 +3126,166 @@
    "tier": 5
   },
   {
+   "answer": "Memento vivere",
+   "tier": 5,
+   "lore": "Remember to live: the cheerful twin of memento mori."
+  },
+  {
+   "answer": "Inter arma enim silent leges",
+   "aliases": [
+    "Silent enim leges inter arma",
+    "Inter arma silent leges",
+    "Silent leges inter arma"
+   ],
+   "tier": 5,
+   "lore": "In time of war the laws fall silent. Cicero."
+  },
+  {
+   "answer": "Oderint dum metuant",
+   "tier": 5,
+   "lore": "Let them hate, so long as they fear. Caligula's favourite line."
+  },
+  {
+   "answer": "Omnia mea mecum porto",
+   "tier": 5,
+   "lore": "All that is mine I carry with me."
+  },
+  {
+   "answer": "Suum cuique",
+   "aliases": [
+    "Suum cuique tribuere"
+   ],
+   "tier": 5,
+   "lore": "To each his own."
+  },
+  {
+   "answer": "Respice finem",
+   "tier": 5,
+   "lore": "Look to the end."
+  },
+  {
+   "answer": "Salus populi suprema lex esto",
+   "aliases": [
+    "Salus populi suprema lex",
+    "Salus populi"
+   ],
+   "tier": 5,
+   "lore": "Let the good of the people be the highest law. Missouri's motto."
+  },
+  {
+   "answer": "Ultima ratio regum",
+   "tier": 5,
+   "lore": "The last argument of kings. Louis XIV had it cast on his cannon."
+  },
+  {
+   "answer": "Vincit qui patitur",
+   "tier": 5,
+   "lore": "He conquers who endures."
+  },
+  {
+   "answer": "Non omnis moriar",
+   "tier": 5,
+   "lore": "I shall not wholly die. Horace, on his poems."
+  },
+  {
+   "answer": "Novus homo",
+   "tier": 5,
+   "lore": "A new man: a Roman with no consul in the family."
+  },
+  {
+   "answer": "Stupor mundi",
+   "tier": 5,
+   "lore": "The wonder of the world: Frederick II's nickname."
+  },
+  {
+   "answer": "Quid nunc",
+   "tier": 5,
+   "lore": "What now? A gossip, always after the latest news."
+  },
+  {
+   "answer": "Quot homines, tot sententiae",
+   "tier": 5,
+   "lore": "As many men, so many opinions."
+  },
+  {
+   "answer": "Tempus edax rerum",
+   "tier": 5,
+   "lore": "Time, devourer of all things. Ovid."
+  },
+  {
+   "answer": "Lapsus calami",
+   "tier": 5,
+   "lore": "A slip of the pen."
+  },
+  {
+   "answer": "Natura non facit saltus",
+   "tier": 5,
+   "lore": "Nature does not make leaps."
+  },
+  {
+   "answer": "Obscurum per obscurius",
+   "tier": 5,
+   "lore": "Explaining the obscure by the more obscure."
+  },
+  {
+   "answer": "Opera omnia",
+   "tier": 5,
+   "lore": "Complete works."
+  },
+  {
+   "answer": "Pro et contra",
+   "tier": 5,
+   "lore": "For and against."
+  },
+  {
+   "answer": "Semper idem",
+   "tier": 5,
+   "lore": "Always the same."
+  },
+  {
+   "answer": "Similia similibus curantur",
+   "tier": 5,
+   "lore": "Like cures like: homeopathy's motto."
+  },
+  {
+   "answer": "Quantum satis",
+   "aliases": [
+    "QS"
+   ],
+   "tier": 5,
+   "lore": "As much as is enough: the chemist's and cook's direction."
+  },
+  {
+   "answer": "Habeas data",
+   "tier": 5,
+   "lore": "A writ to see the data held about you."
+  },
+  {
+   "answer": "Spiritus mundi",
+   "tier": 5,
+   "lore": "The spirit of the world, from Yeats's The Second Coming."
+  },
+  {
+   "answer": "Toties quoties",
+   "tier": 5,
+   "lore": "As often as it happens."
+  },
+  {
+   "answer": "Ubi bene, ibi patria",
+   "tier": 5,
+   "lore": "Where it is well, there is my country."
+  },
+  {
+   "answer": "Una salus victis nullam sperare salutem",
+   "tier": 5,
+   "lore": "The one safety of the defeated is to hope for none. Virgil."
+  },
+  {
+   "answer": "Vulnerant omnes, ultima necat",
+   "tier": 5,
+   "lore": "They all wound; the last one kills. Said of the hours on old sundials."
+  },
+  {
    "answer": "Ad usum Delphini",
    "aliases": [
     "In usum Delphini"
@@ -3201,7 +3385,28 @@
     "Requiescat",
     "Australia",
     "Victoria",
-    "Amicus"
+    "Amicus",
+    "Consensus",
+    "Datum",
+    "Corrigendum",
+    "Stimulus",
+    "Vacuum",
+    "Nostrum",
+    "Opus",
+    "Magnum",
+    "Maximum",
+    "Minimum",
+    "Optimum",
+    "Quantum",
+    "Recto",
+    "Rebus",
+    "Sinecure",
+    "Solus",
+    "Peccavi",
+    "Pax",
+    "Vanitas",
+    "Ultra",
+    "Requiem"
    ],
    "reason": "A single word, not a phrase."
   },
@@ -3349,7 +3554,24 @@
     "And so forth",
     "Southern land",
     "Unknown southern land",
-    "In perpetuity"
+    "In perpetuity",
+    "Let there be light",
+    "Ignorance of the law is no excuse",
+    "Who will guard the guards",
+    "To err is human",
+    "Make haste slowly",
+    "A word to the wise",
+    "First among equals",
+    "Beware of Greeks bearing gifts",
+    "Hail and farewell",
+    "Those about to die salute you",
+    "Here lies",
+    "Money doesn't stink",
+    "Money does not stink",
+    "First do no harm",
+    "Knowledge is power",
+    "Woe to the vanquished",
+    "Pray and work"
    ],
    "reason": "That's the English. Try the Latin."
   },

@@ -272,7 +272,8 @@
     "Palinurus",
     "Panulirus",
     "Langosta",
-    "Langouste"
+    "Langouste",
+    "Southern cray"
    ],
    "tier": 2
   },
@@ -691,7 +692,8 @@
     "Fish with a light on its head",
     "Fish with the light",
     "Fish with a lantern",
-    "Finding Nemo anglerfish"
+    "Finding Nemo anglerfish",
+    "Lophiiformes"
    ],
    "tier": 3
   },
@@ -949,7 +951,8 @@
     "Black dragonfish",
     "Barbeled dragonfish",
     "Deep-sea dragonfish",
-    "Stomiid"
+    "Stomiid",
+    "Scaleless black dragonfish"
    ],
    "tier": 4
   },
@@ -11694,7 +11697,8 @@
     "Spanish lobster",
     "Scyllarid",
     "Scyllarides",
-    "Bug"
+    "Bug",
+    "Bulldozer lobster"
    ]
   },
   {
@@ -12519,7 +12523,8 @@
    "tier": 5,
    "aliases": [
     "Pram bug",
-    "Phronima sedentaria"
+    "Phronima sedentaria",
+    "Barrel shrimp"
    ]
   },
   {
@@ -13220,7 +13225,8 @@
    "aliases": [
     "Lamington spiny crayfish",
     "Euastacus sulcatus",
-    "Blue spiny crayfish"
+    "Blue spiny crayfish",
+    "Lamington crayfish"
    ]
   },
   {
@@ -13284,7 +13290,10 @@
    "answer": "Tasmanian Mountain Shrimp",
    "tier": 5,
    "aliases": [
-    "Anaspides"
+    "Anaspides",
+    "Mountain shrimp",
+    "Syncarid",
+    "Syncarida"
    ]
   },
   {
@@ -13350,6 +13359,32 @@
    ]
   },
   {
+   "answer": "Teddy bear crab",
+   "tier": 5
+  },
+  {
+   "answer": "Cape lobster",
+   "tier": 5,
+   "aliases": [
+    "Homarinus capensis"
+   ]
+  },
+  {
+   "answer": "Burrowing crayfish",
+   "tier": 5,
+   "aliases": [
+    "Engaeus",
+    "Land crayfish"
+   ]
+  },
+  {
+   "answer": "Arctic krill",
+   "tier": 5,
+   "aliases": [
+    "Thysanoessa"
+   ]
+  },
+  {
    "answer": "Kiwa tyleri",
    "tier": 5
   },
@@ -13385,7 +13420,8 @@
    "tier": 4,
    "aliases": [
     "See-through head fish",
-    "Transparent head fish"
+    "Transparent head fish",
+    "Opisthoproctus"
    ]
   },
   {
@@ -13423,7 +13459,10 @@
   },
   {
    "answer": "Abyssal spiderfish",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Benthosaurus"
+   ]
   },
   {
    "answer": "Abyssal grenadier",
@@ -13431,11 +13470,16 @@
    "aliases": [
     "Giant grenadier",
     "Whiptail",
-    "Pacific grenadier"
+    "Pacific grenadier",
+    "Coryphaenoides"
    ]
   },
   {
    "answer": "Roughie",
+   "tier": 4
+  },
+  {
+   "answer": "Slender snipe eel",
    "tier": 4
   },
   {
@@ -13494,7 +13538,8 @@
     "Scaly-foot gastropod",
     "Volcano snail",
     "Sea pangolin",
-    "Chrysomallon"
+    "Chrysomallon",
+    "Iron snail"
    ]
   },
   {
@@ -13538,7 +13583,10 @@
    "answer": "Fanfin",
    "tier": 5,
    "aliases": [
-    "Hairy seadevil"
+    "Hairy seadevil",
+    "Hairy anglerfish",
+    "Fanfin anglerfish",
+    "Fanfin anglerfishes"
    ]
   },
   {
@@ -13665,6 +13713,10 @@
    ]
   },
   {
+   "answer": "Deep-sea king crab",
+   "tier": 5
+  },
+  {
    "answer": "Chaceon",
    "tier": 5
   },
@@ -13743,6 +13795,10 @@
     "Spiky oreo",
     "Warty oreo"
    ]
+  },
+  {
+   "answer": "Swallower eel",
+   "tier": 5
   },
   {
    "answer": "Casper",
@@ -13824,6 +13880,14 @@
    "tier": 5,
    "aliases": [
     "Hadal amphipod"
+   ]
+  },
+  {
+   "answer": "Deep-sea lobster",
+   "tier": 5,
+   "aliases": [
+    "Dinochelus",
+    "Ausubel's mighty claws lobster"
    ]
   },
   {
@@ -14265,6 +14329,24 @@
    "aliases": [
     "Armored searobin",
     "Armoured gurnard"
+   ]
+  },
+  {
+   "answer": "Black-belly dragonfish",
+   "tier": 5
+  },
+  {
+   "answer": "Spinyfin",
+   "tier": 5,
+   "aliases": [
+    "Spinyfins"
+   ]
+  },
+  {
+   "answer": "Narcomedusa",
+   "tier": 5,
+   "aliases": [
+    "Narcomedusae"
    ]
   },
   {

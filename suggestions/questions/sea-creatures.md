@@ -6,7 +6,7 @@ Rules: Any animal that lives in the sea or the ocean, by its everyday name or it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2089 answers)
+## Accepted now (2100 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -27,7 +27,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sea lion — Sea lions
 - Turtle — Sea turtle | Turtles | Green turtle | Leatherback | Loggerhead | Hawksbill
 - Squid — Squids | Giant squid | Calamari | Calamar | Ika | Teuthid | Teuthida | Calamaris | Kalamari | Calamary | Calamari squid | Sotong | Pusit | Chipirones | Puntillitas | Ojingeo | Ngū | Architeuthis | Architeuthis dux
-- Lobster — Lobsters | Crayfish | Rock lobster | Crays | Clawed lobster | True lobster | Homarus | Nephropidae | Nephropid | Crawfish | Crawdad | Crawdaddy | Mudbug | Freshwater crayfish | Freshwater lobster | Écrevisse | Cambarus | Procambarus | Cherax | Orconectes | Faxonius | Spiny Lobster | Sea crayfish | Palinurid | Palinurus | Panulirus | Langosta | Langouste
+- Lobster — Lobsters | Crayfish | Rock lobster | Crays | Clawed lobster | True lobster | Homarus | Nephropidae | Nephropid | Crawfish | Crawdad | Crawdaddy | Mudbug | Freshwater crayfish | Freshwater lobster | Écrevisse | Cambarus | Procambarus | Cherax | Orconectes | Faxonius | Spiny Lobster | Sea crayfish | Palinurid | Palinurus | Panulirus | Langosta | Langouste | Southern cray
 - Prawn — Prawns | Shrimp | Shrimps | Ebi | Camarones | Camaron | Caridean | Jumbo shrimp | Jhinga | Jheenga | Chingri | Udang | Gamba | Gambas | Penaeid | Penaeus | Penaeidae
 - Orca — Killer whale | Orcas | Willy | Free Willy | Shamu | Keiko | Tilikum | Orca whale | Orcinus orca | Killer | Old Tom | Lolita | Tokitae | Tahlequah | Luna | Springer | Corky | Killers of Eden | Eden killer whales | Southern resident | Southern resident killer whale | Transient orca | Bigg's killer whale | Type D orca | Ross Sea killer whale | Killa whale | Old Tom the killer whale
 - Clownfish — Nemo | Anemonefish | Clowfish | Clown anemonefish | Ocellaris | Ocellaris clownfish | False percula | Percula | Percula clownfish | Orange clownfish
@@ -63,7 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sea snake — Sea snakes | Sea krait
 - Sponge — Sponges | Sea sponge
 - Barnacle — Barnacles | Cirripede | Cirripedia
-- Anglerfish — Angler | Anglefish | Deep-sea anglerfish | Deep sea angler | Sea devil | Ceratioid | Fish with a light | Fish with a light on its head | Fish with the light | Fish with a lantern | Finding Nemo anglerfish
+- Anglerfish — Angler | Anglefish | Deep-sea anglerfish | Deep sea angler | Sea devil | Ceratioid | Fish with a light | Fish with a light on its head | Fish with the light | Fish with a lantern | Finding Nemo anglerfish | Lophiiformes
 - Sunfish — Ocean sunfish | Mola | Mola mola | Sunny
 - Flounder — Flatfish | Sole | Plaice | Halibut | Turbot | European plaice | Pleuronectes platessa | Common sole | Sole fish | Atlantic halibut | Pacific halibut | Halibut fish | European flounder | Platichthys flesus | Hirame | Karei
 - Mackerel — Herring | Atlantic mackerel | Saba | Mackerel fish | Kipper | Bloater | Atlantic herring | Silver darling | Herring fish | Sild | Red herring | Rollmop | Matjes | Buckling | Pacific herring | Nishin
@@ -81,11 +81,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flying fish
 - Moon jelly — Lion's mane jellyfish | Irukandji
 
-### Tier 4: obscure (372)
+### Tier 4: obscure (373)
 
 - Giant isopod — Giant deep-sea isopod | Bathynomus | Bathynomus giganteus | Bathynomus jamesi | Isopod | Giant slater | Giant woodlouse | Giant pill bug | Giant roly poly | Giant sea louse
 - Vampire squid — Vampyroteuthis | Vampire Squid from Hell | Vampyroteuthis infernalis | Vampyromorph
-- Viperfish — Gulper eel | Dragonfish | Fangtooth | Sloane's viperfish | Pacific viperfish | Chauliodus | Fangtooth fish | Common fangtooth | Ogrefish | Anoplogaster | Pelican eel | Pelican gulper | Umbrella-mouth gulper | Gulper | Eurypharynx | Whiptail gulper | Saccopharynx | Scaly dragonfish | Black dragonfish | Barbeled dragonfish | Deep-sea dragonfish | Stomiid
+- Viperfish — Gulper eel | Dragonfish | Fangtooth | Sloane's viperfish | Pacific viperfish | Chauliodus | Fangtooth fish | Common fangtooth | Ogrefish | Anoplogaster | Pelican eel | Pelican gulper | Umbrella-mouth gulper | Gulper | Eurypharynx | Whiptail gulper | Saccopharynx | Scaly dragonfish | Black dragonfish | Barbeled dragonfish | Deep-sea dragonfish | Stomiid | Scaleless black dragonfish
 - Coelacanth — Latimeria | West Indian Ocean coelacanth | Latimeria chalumnae | Gombessa | Living fossil | Old fourlegs | Dinofish
 - Hagfish — Slime eel
 - Oarfish — King of herrings | Giant oarfish | Regalecus | Doomsday fish | Earthquake fish | Messenger from the Sea God's Palace
@@ -398,7 +398,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Land Hermit Crab — Caribbean hermit crab | Purple pincher | Coenobita
 - Soldier Crab — Blue soldier crab | Mictyris
 - Squat Lobster — Galatheid | Galathea | Munida | Lobster krill | Langostino | Langostino lobster
-- Slipper Lobster — Shovel-nosed lobster | Flathead lobster | Spanish lobster | Scyllarid | Scyllarides | Bug
+- Slipper Lobster — Shovel-nosed lobster | Flathead lobster | Spanish lobster | Scyllarid | Scyllarides | Bug | Bulldozer lobster
 - Moreton Bay Bug — Bay bug | Bay lobster | Thenus | Thenus orientalis | Moreton bug
 - Balmain Bug — Ibacus | Ibacus peronii
 - Blue Lobster
@@ -434,29 +434,30 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Decapod — Decapoda
 - Mr Blobby — Mister Blobby | Blob sculpin | Western blobfish | Mr Blobby the blobfish
 - Silver hatchetfish
-- Fish with a see-through head — See-through head fish | Transparent head fish
+- Fish with a see-through head — See-through head fish | Transparent head fish | Opisthoproctus
 - Sea Pig — Scotoplanes
 - Zombie Worm — Osedax | Bone-eating worm | Bone-eating snot-flower | Boneworm | Bone-eating snot-flower worm
 - Swallower
 - Stoplight fish — Rat-trap fish
 - Deepest fish
-- Abyssal spiderfish
-- Abyssal grenadier — Giant grenadier | Whiptail | Pacific grenadier
+- Abyssal spiderfish — Benthosaurus
+- Abyssal grenadier — Giant grenadier | Whiptail | Pacific grenadier | Coryphaenoides
 - Roughie
+- Slender snipe eel
 - Lampris
 - Pompeii Worm — Alvinella
 - Atolla Jellyfish — Atolla | Coronate jellyfish | Alarm jellyfish | Crown jellyfish | Crown jelly
 - Deep-sea Coral — Cold-water coral | Deep-water coral | Lophelia | Gorgonian | Gorgonians | Sea fan
 - Venus's Flower Basket — Venus flower basket | Euplectella
 - Glass Sponge — Hexactinellid
-- Scaly-foot Snail — Scaly-foot gastropod | Volcano snail | Sea pangolin | Chrysomallon
+- Scaly-foot Snail — Scaly-foot gastropod | Volcano snail | Sea pangolin | Chrysomallon | Iron snail
 - Blind shrimp — Hydrothermal vent shrimp
 - Munidopsis
 - Sea Spider — Pycnogonid
 - Headless Chicken Monster — Headless chicken fish | Swimming sea cucumber | Enypniastes | Headless chicken | Pink see-through fantasia
 - Giant Phantom Jelly — Stygiomedusa | Phantom jellyfish
 
-### Tier 5: expert (1654)
+### Tier 5: expert (1664)
 
 - Immortal jellyfish — Turritopsis
 - Brill
@@ -1879,7 +1880,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Anchor Worm — Lernaea
 - Fish Louse — Fish lice | Carp louse | Branchiuran | Argulus | Carp lice
 - Whale Louse — Whale lice | Cyamid | Cyamus | Cyamidae
-- Phronima — Pram bug | Phronima sedentaria
+- Phronima — Pram bug | Phronima sedentaria | Barrel shrimp
 - Whale Barnacle — Coronula
 - Giant Barnacle — Picoroco | Austromegabalanus psittacus
 - Sacculina — Parasitic barnacle | Rhizocephalan | Rhizocephala | Sacculina carcini
@@ -1969,7 +1970,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Endeavour Prawn — Metapenaeus endeavouri
 - Greasyback Prawn — Metapenaeus bennettae
 - Paddle Crab — Ovalipes catharus
-- Lamington Blue Crayfish — Lamington spiny crayfish | Euastacus sulcatus | Blue spiny crayfish
+- Lamington Blue Crayfish — Lamington spiny crayfish | Euastacus sulcatus | Blue spiny crayfish | Lamington crayfish
 - Strawberry Hermit Crab — Coenobita perlatus
 - Ecuadorian Hermit Crab — Coenobita compressus
 - Three-spot Swimming Crab — Three-spotted crab | Portunus sanguinolentus
@@ -1978,7 +1979,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Golden Crab — Chaceon fenneri
 - Marsh Crab — Sesarma
 - Spiny Water Flea — Bythotrephes longimanus
-- Tasmanian Mountain Shrimp — Anaspides
+- Tasmanian Mountain Shrimp — Anaspides | Mountain shrimp | Syncarid | Syncarida
 - Pacific Krill — Euphausia pacifica
 - Ice Krill — Crystal krill | Euphausia crystallorophias
 - Gill Louse — Salmincola
@@ -1988,10 +1989,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Star Barnacle — Chthamalus | Chthamalus stellatus | Chthamalus montagui
 - Dulcibella camanchaca
 - Royal red prawn — Royal red | Haliporoides sibogae
+- Teddy bear crab
+- Cape lobster — Homarinus capensis
+- Burrowing crayfish — Engaeus | Land crayfish
+- Arctic krill — Thysanoessa
 - Kiwa tyleri
 - Eurythenes plasticus
 - Ommatokoita — Ommatokoita elongata | Greenland shark copepod | Shark eye copepod
-- Fanfin — Hairy seadevil
+- Fanfin — Hairy seadevil | Hairy anglerfish | Fanfin anglerfish | Fanfin anglerfishes
 - Sabretooth
 - Tapetail — Bignose fish
 - Abyssobrotula galatheae — Brotula
@@ -2010,6 +2015,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Giant Larvacean — Larvacean | Bathochordaeus
 - Predatory Tunicate — Megalodicopia
 - Hydrothermal Vent Crab — Vent crab | Bythograea
+- Deep-sea king crab
 - Chaceon
 - Giant amphipod
 - Giant Sea Spider
@@ -2024,6 +2030,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Red whalefish
 - Imperador
 - Oreo dories — Spiky oreo | Warty oreo
+- Swallower eel
 - Casper
 - Apolemia
 - Giant Siphonophore — Praya | Praya dubia
@@ -2038,6 +2045,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brisingid Starfish — Brisingid | Brisingida
 - Acanthephyra
 - Hirondellea — Hadal amphipod
+- Deep-sea lobster — Dinochelus | Ausubel's mighty claws lobster
 - Vent Mussel — Bathymodiolus
 - Giant White Clam — Calyptogena | Vent clam
 - Methane Ice Worm — Ice worm | Hesiocaeca
@@ -2110,6 +2118,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ethereal snailfish
 - Deep-sea sole
 - Armoured searobin — Armored searobin | Armoured gurnard
+- Black-belly dragonfish
+- Spinyfin — Spinyfins
+- Narcomedusa — Narcomedusae
 - Xenophyophore — Syringammina
 - Sea Daisy — Xyloplax
 

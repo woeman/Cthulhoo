@@ -18,7 +18,8 @@
     "Fish with a light on its head",
     "Fish with the light",
     "Fish with a lantern",
-    "Finding Nemo anglerfish"
+    "Finding Nemo anglerfish",
+    "Lophiiformes"
    ],
    "tier": 1,
    "lore": "In some kinds the tiny male bites onto the female and fuses with her for life, until he is little more than part of her."
@@ -187,7 +188,8 @@
     "Pacific barreleye",
     "Fish with a see-through head",
     "See-through head fish",
-    "Transparent head fish"
+    "Transparent head fish",
+    "Opisthoproctus"
    ],
    "tier": 2,
    "lore": "Has a see-through head, and inside it two bright green eyes that swivel to look straight up."
@@ -198,7 +200,8 @@
     "Black dragonfish",
     "Barbeled dragonfish",
     "Deep-sea dragonfish",
-    "Stomiid"
+    "Stomiid",
+    "Scaleless black dragonfish"
    ],
    "tier": 2
   },
@@ -350,7 +353,8 @@
     "Tripod spiderfish",
     "Bathypterois",
     "Spiderfish",
-    "Abyssal spiderfish"
+    "Abyssal spiderfish",
+    "Benthosaurus"
    ],
    "tier": 3,
    "lore": "Stands on the seabed on three stilt-like fins, facing into the current, waiting for food to drift by."
@@ -363,7 +367,8 @@
     "Abyssal grenadier",
     "Giant grenadier",
     "Whiptail",
-    "Pacific grenadier"
+    "Pacific grenadier",
+    "Coryphaenoides"
    ],
    "tier": 3
   },
@@ -413,7 +418,8 @@
     "Rabbitfish",
     "Elephant fish",
     "Elephant shark",
-    "Australian ghostshark"
+    "Australian ghostshark",
+    "Spotted ratfish"
    ],
    "tier": 3
   },
@@ -474,7 +480,8 @@
   {
    "answer": "Snipe Eel",
    "aliases": [
-    "Nemichthys"
+    "Nemichthys",
+    "Slender snipe eel"
    ],
    "tier": 3
   },
@@ -609,7 +616,8 @@
     "Scaly-foot gastropod",
     "Volcano snail",
     "Sea pangolin",
-    "Chrysomallon"
+    "Chrysomallon",
+    "Iron snail"
    ],
    "tier": 3,
    "lore": "Armours its foot with scales of iron sulphide, minerals it builds from the vent water around it."
@@ -723,7 +731,10 @@
     "Fanfin seadevil",
     "Fanfin angler",
     "Fanfin",
-    "Hairy seadevil"
+    "Hairy seadevil",
+    "Hairy anglerfish",
+    "Fanfin anglerfish",
+    "Fanfin anglerfishes"
    ],
    "tier": 4
   },
@@ -794,7 +805,8 @@
     "Ophidiid",
     "Abyssobrotula galatheae",
     "Brotula",
-    "Cusk"
+    "Cusk",
+    "Abyssal cusk eel"
    ],
    "tier": 4
   },
@@ -1095,7 +1107,8 @@
   {
    "answer": "Golden King Crab",
    "aliases": [
-    "Brown king crab"
+    "Brown king crab",
+    "Deep-sea king crab"
    ],
    "tier": 4
   },
@@ -1440,7 +1453,8 @@
   {
    "answer": "Whiptail Gulper",
    "aliases": [
-    "Saccopharynx"
+    "Saccopharynx",
+    "Swallower eel"
    ],
    "tier": 5
   },
@@ -1598,7 +1612,10 @@
    "answer": "Blind Lobster",
    "aliases": [
     "Polychelid",
-    "Deep-sea blind lobster"
+    "Deep-sea blind lobster",
+    "Deep-sea lobster",
+    "Dinochelus",
+    "Ausubel's mighty claws lobster"
    ],
    "tier": 5
   },
@@ -2514,6 +2531,24 @@
    "aliases": [
     "Armored searobin",
     "Armoured gurnard"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black-belly dragonfish",
+   "tier": 5
+  },
+  {
+   "answer": "Spinyfin",
+   "aliases": [
+    "Spinyfins"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Narcomedusa",
+   "aliases": [
+    "Narcomedusae"
    ],
    "tier": 5
   },

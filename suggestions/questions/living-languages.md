@@ -6,7 +6,7 @@ Rules: Any language with native speakers today, sign languages included, or one 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (845 answers)
+## Accepted now (846 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -247,7 +247,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kriol
 - Singlish
 
-### Tier 5: expert (617)
+### Tier 5: expert (618)
 
 - Lombard — Lumbaart
 - Piedmontese — Piemontèis
@@ -744,7 +744,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kari'na — Kalina | Carib
 - Onondaga
 - Tuscarora
-- Mikasuki
+- Mikasuki — Seminole | Seminole language
 - Shawnee
 - Oji-Cree
 - Atikamekw
@@ -866,6 +866,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wangkumara — Wangkumarra
 - Dhudhuroa
 - Dhauwurd Wurrung — Dhauwurd Wurrong | Gunditjmara
+- Wayampi — Wayampu | Wayãpi | Wajãpi | Oyampi
 
 ### Tier 6: rare jackpots (3)
 
@@ -923,7 +924,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Silbo Gomero | Silbo | Whistled Spanish — "A way of whistling Spanish across the valleys of La Gomera. Not a language of its own."
 - Pirate | Pirate speak — "Arr. An accent, not a language."
 - Gibberish | Double Dutch | Gobbledygook | Mumbo jumbo — "Nonsense, however fluent."
-- Body language — "Says a lot, but it isn't a language."
+- Body language | Love language | Love languages — "Says a lot, but it isn't a language."
 - Klingon | Elvish | Quenya | Sindarin | Dothraki | High Valyrian | Valyrian | Na'vi | Parseltongue | Newspeak | Nadsat | Simlish | Huttese | Minionese | Dovahzul | Black Speech | Gallifreyan | Kryptonian | Atlantean | Lapine | Mando'a | Tolkien's Elvish — "Invented for fiction. The deep wants a language people grow up speaking."
 - R'lyehian — "From H. P. Lovecraft's stories. Nobody speaks it, as far as anyone knows."
 - Ido | Volapük | Interlingua | Interlingue | Occidental | Lojban | Loglan | Toki Pona | Novial | Solresol | Láadan | Blissymbols | Lingua Franca Nova | Kotava | Ithkuil — "An invented language with no community of native speakers."

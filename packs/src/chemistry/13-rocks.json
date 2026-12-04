@@ -332,7 +332,8 @@
    "aliases": [
     "Quartz porphyry",
     "Rhomb porphyry",
-    "Granite porphyry"
+    "Granite porphyry",
+    "Rhyolite porphyry"
    ],
    "tier": 3
   },
@@ -1847,6 +1848,106 @@
    "tier": 5
   },
   {
+   "answer": "Orbicular granite",
+   "tier": 5
+  },
+  {
+   "answer": "Alkali feldspar granite",
+   "aliases": [
+    "Alkali granite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Granite gneiss",
+   "aliases": [
+    "Gneissic granite"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kyanite schist",
+   "tier": 5
+  },
+  {
+   "answer": "Intermediate rock",
+   "aliases": [
+    "Intermediate igneous rock"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Vitrophyre",
+   "tier": 5
+  },
+  {
+   "answer": "Keratophyre",
+   "tier": 5
+  },
+  {
+   "answer": "Semipelite",
+   "tier": 5
+  },
+  {
+   "answer": "Foidite",
+   "tier": 5
+  },
+  {
+   "answer": "Melilitite",
+   "tier": 5
+  },
+  {
+   "answer": "Urtite",
+   "tier": 5
+  },
+  {
+   "answer": "Kersantite",
+   "tier": 5
+  },
+  {
+   "answer": "Minette",
+   "tier": 5
+  },
+  {
+   "answer": "Spessartite",
+   "tier": 5
+  },
+  {
+   "answer": "Vogesite",
+   "tier": 5
+  },
+  {
+   "answer": "Camptonite",
+   "tier": 5
+  },
+  {
+   "answer": "Monchiquite",
+   "tier": 5
+  },
+  {
+   "answer": "Orangeite",
+   "tier": 5
+  },
+  {
+   "answer": "Ultramylonite",
+   "tier": 5
+  },
+  {
+   "answer": "Rodingite",
+   "tier": 5
+  },
+  {
+   "answer": "Alnöite",
+   "tier": 5
+  },
+  {
+   "answer": "Listvenite",
+   "aliases": [
+    "Listwanite"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Itacolumite",
    "aliases": [
     "Flexible sandstone"
@@ -1924,7 +2025,9 @@
     "Vein quartz",
     "Reef quartz",
     "White quartz",
-    "Matrix opal"
+    "Matrix opal",
+    "Carnelian",
+    "Cordierite"
    ],
    "reason": "A mineral, not a rock. Rocks are made of minerals."
   },
@@ -1998,7 +2101,8 @@
     "Silt",
     "Ooze",
     "Kaolin",
-    "China clay"
+    "China clay",
+    "Fuller's earth"
    ],
    "reason": "Loose sediment, not yet a rock. Pressed into stone, it becomes mudstone."
   },
@@ -2455,6 +2559,17 @@
     "Desert pavement"
    ],
    "reason": "The stones of the gibber plains: a desert pavement, not a kind of rock."
+  },
+  {
+   "answer": "Batholith",
+   "aliases": [
+    "Laccolith",
+    "Lopolith",
+    "Dyke",
+    "Igneous intrusion",
+    "Volcanic plug"
+   ],
+   "reason": "A body of rock that cooled underground, not a kind of rock."
   }
  ],
  "section": "Minerals"

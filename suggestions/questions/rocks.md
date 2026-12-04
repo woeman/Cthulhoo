@@ -6,7 +6,7 @@ Rules: Any kind of rock, igneous, sedimentary or metamorphic, including the big 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (312 answers)
+## Accepted now (334 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -55,7 +55,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peridotite
 - Dacite
 - Dolerite — Diabase | Whinstone | Microgabbro | Tasmanian dolerite | Jurassic dolerite
-- Porphyry — Quartz porphyry | Rhomb porphyry | Granite porphyry
+- Porphyry — Quartz porphyry | Rhomb porphyry | Granite porphyry | Rhyolite porphyry
 - Pegmatite
 - Syenite
 - Trachyte
@@ -140,7 +140,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tiger's eye — Tiger eye
 - Ore — Gold ore | Copper ore | Uranium ore | Silver ore | Tin ore | Nickel ore | Lead ore | Zinc ore | Ore body | Metal ore
 
-### Tier 5: expert (193)
+### Tier 5: expert (215)
 
 - Lamproite
 - Pyroxenite
@@ -335,16 +335,38 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Palagonite — Palagonite tuff
 - Bentonite
 - Oil sand — Oil sands | Tar sand | Tar sands | Bituminous sand | Bituminous sands
+- Orbicular granite
+- Alkali feldspar granite — Alkali granite
+- Granite gneiss — Gneissic granite
+- Kyanite schist
+- Intermediate rock — Intermediate igneous rock
+- Vitrophyre
+- Keratophyre
+- Semipelite
+- Foidite
+- Melilitite
+- Urtite
+- Kersantite
+- Minette
+- Spessartite
+- Vogesite
+- Camptonite
+- Monchiquite
+- Orangeite
+- Ultramylonite
+- Rodingite
+- Alnöite
+- Listvenite — Listwanite
 
 ### Tier 6: rare jackpots (1)
 
 - Itacolumite — Flexible sandstone
 
-## Refused on purpose (54)
+## Refused on purpose (55)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Quartz | Feldspar | Mica | Calcite | Pyrite | Haematite | Magnetite | Lodestone | Olivine | Garnet | Diamond | Ruby | Sapphire | Emerald | Topaz | Turquoise | Opal | Amethyst | Fluorite | Talc | Graphite | Asbestos | Galena | Malachite | Azurite | Moonstone | Rose quartz | Zircon | Beryl | Corundum | Hornblende | Pyroxene | Muscovite | Biotite | Orthoclase | Plagioclase | Kaolinite | Chalcedony | Cinnabar | Sulphur | Sulfur | Mineral | Brimstone | Rock crystal | Selenite | Chrysoprase | Onyx | Citrine | Tourmaline | Peridot | Aquamarine | Spodumene | Cassiterite | Rutile | Ilmenite | Fool's gold | Labradorite | Quartz reef | Milky quartz | Smoky quartz | Boulder opal | Potch | Quartz vein | Vein quartz | Reef quartz | White quartz | Matrix opal — "A mineral, not a rock. Rocks are made of minerals."
+- Quartz | Feldspar | Mica | Calcite | Pyrite | Haematite | Magnetite | Lodestone | Olivine | Garnet | Diamond | Ruby | Sapphire | Emerald | Topaz | Turquoise | Opal | Amethyst | Fluorite | Talc | Graphite | Asbestos | Galena | Malachite | Azurite | Moonstone | Rose quartz | Zircon | Beryl | Corundum | Hornblende | Pyroxene | Muscovite | Biotite | Orthoclase | Plagioclase | Kaolinite | Chalcedony | Cinnabar | Sulphur | Sulfur | Mineral | Brimstone | Rock crystal | Selenite | Chrysoprase | Onyx | Citrine | Tourmaline | Peridot | Aquamarine | Spodumene | Cassiterite | Rutile | Ilmenite | Fool's gold | Labradorite | Quartz reef | Milky quartz | Smoky quartz | Boulder opal | Potch | Quartz vein | Vein quartz | Reef quartz | White quartz | Matrix opal | Carnelian | Cordierite — "A mineral, not a rock. Rocks are made of minerals."
 - Gold | Silver | Iron | Copper | Lead | Tin | Platinum | Aluminium | Metal | Nickel | Zinc | Lithium | Uranium | Gold nugget | Nugget — "A metal, not a rock."
 - Amber | Copal — "Fossilised tree resin, not a rock."
 - Coral — "An animal. Its skeletons build reefs that can turn into limestone."
@@ -352,7 +374,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Magma | Molten rock — "Molten rock. Once it cools and sets, it becomes a rock such as basalt."
 - Volcanic ash | Ash — "Loose ash. Settled and hardened, it becomes tuff."
 - Sand | Sediment | Mineral sands | Black sand | Beach sand — "Loose sediment, not yet a rock. Cemented together, it becomes sandstone."
-- Mud | Clay | Silt | Ooze | Kaolin | China clay — "Loose sediment, not yet a rock. Pressed into stone, it becomes mudstone."
+- Mud | Clay | Silt | Ooze | Kaolin | China clay | Fuller's earth — "Loose sediment, not yet a rock. Pressed into stone, it becomes mudstone."
 - Soil | Dirt | Earth | Loam | Topsoil — "A mix of rock grains, rotting plants and life. Not a rock."
 - Peat — "Not yet a rock. Given time and pressure, it becomes coal."
 - Boulder | Pebble | Cobble | Cobblestone | Gravel | River rock | River stone | River pebbles — "A size of rock, not a kind of rock."
@@ -398,3 +420,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Mountain | Cliff | Canyon | Gorge | Island | Outcrop | Rock pool | Inselberg | Monadnock — "A landform, not a kind of rock. Name what it is made of."
 - Karst — "A landscape of caves and sinkholes dissolved out of rock, not a kind of rock."
 - Gibber | Gibbers | Gibber plain | Gibber plains | Gibber stone | Gibber stones | Desert pavement — "The stones of the gibber plains: a desert pavement, not a kind of rock."
+- Batholith | Laccolith | Lopolith | Dyke | Igneous intrusion | Volcanic plug — "A body of rock that cooled underground, not a kind of rock."

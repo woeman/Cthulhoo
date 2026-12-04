@@ -187,7 +187,8 @@
     "Palinurus",
     "Panulirus",
     "Langosta",
-    "Langouste"
+    "Langouste",
+    "Southern cray"
    ],
    "tier": 2,
    "lore": "Migrates in long single-file lines along the seabed, each one touching the one in front."
@@ -642,7 +643,8 @@
     "Spanish lobster",
     "Scyllarid",
     "Scyllarides",
-    "Bug"
+    "Bug",
+    "Bulldozer lobster"
    ],
    "tier": 3,
    "lenient": [
@@ -1485,7 +1487,8 @@
    "answer": "Phronima",
    "aliases": [
     "Pram bug",
-    "Phronima sedentaria"
+    "Phronima sedentaria",
+    "Barrel shrimp"
    ],
    "tier": 4,
    "lore": "Hollows out a jelly-like salp and lives inside it like a barrel. It is said to have inspired the creature in Alien."
@@ -2196,7 +2199,8 @@
    "aliases": [
     "Lamington spiny crayfish",
     "Euastacus sulcatus",
-    "Blue spiny crayfish"
+    "Blue spiny crayfish",
+    "Lamington crayfish"
    ],
    "tier": 5
   },
@@ -2260,7 +2264,10 @@
   {
    "answer": "Tasmanian Mountain Shrimp",
    "aliases": [
-    "Anaspides"
+    "Anaspides",
+    "Mountain shrimp",
+    "Syncarid",
+    "Syncarida"
    ],
    "tier": 5
   },
@@ -2324,6 +2331,35 @@
    "aliases": [
     "Royal red",
     "Haliporoides sibogae"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Teddy bear crab",
+   "tier": 5,
+   "lore": "A small reef crab covered in fine brown hairs."
+  },
+  {
+   "answer": "Cape lobster",
+   "aliases": [
+    "Homarinus capensis"
+   ],
+   "tier": 5,
+   "lore": "A small clawed lobster of South Africa, rarely seen alive."
+  },
+  {
+   "answer": "Burrowing crayfish",
+   "aliases": [
+    "Engaeus",
+    "Land crayfish"
+   ],
+   "tier": 5,
+   "lore": "Australian crayfish that dig chimneys in damp ground, far from any stream."
+  },
+  {
+   "answer": "Arctic krill",
+   "aliases": [
+    "Thysanoessa"
    ],
    "tier": 5
   },
@@ -2429,7 +2465,8 @@
     "Limpets",
     "Nautilus",
     "Pipis",
-    "Pippies"
+    "Pippies",
+    "Pippi"
    ],
    "reason": "A mollusc, not a crustacean."
   },

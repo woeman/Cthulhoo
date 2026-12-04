@@ -78,7 +78,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Montpelier — Montpellier | Montpelier, Vermont | Montpelier, VT | Montpeelier | City of Montpelier
 
-## Refused on purpose (90)
+## Refused on purpose (91)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -172,3 +172,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - San Juan | Hagatna | Agana | Charlotte Amalie | Pago Pago | Saipan — "The capital of a territory, not of a state."
 - Puerto Rico | Guam | American Samoa | US Virgin Islands | Virgin Islands | Northern Mariana Islands — "A territory, not a state, so its capital doesn't count either."
 - Capitol | Capitol Hill | Capitol building | State Capitol | Statehouse | White House — "That's the building, spelled with an O. The question wants the city."
+- Edmonton | Quebec City | Winnipeg | Halifax | Fredericton | Charlottetown | Whitehorse | Yellowknife | Iqaluit — "A Canadian provincial capital, not an American one."

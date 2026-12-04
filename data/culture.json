@@ -6690,7 +6690,7 @@
         {"answer": "North by Northwest", "aliases": ["North by Northwest 1959"], "tier": 1},
         {"answer": "Rebecca", "aliases": ["Rebecca 1940", "Rebbeca", "Rebekah", "Rebeccah"], "tier": 1},
         {"answer": "The 39 Steps", "aliases": ["The Thirty-Nine Steps", "The 39 Steps 1935", "The Thirty-Nine Steps 1935"], "tier": 1},
-        {"answer": "Dial M for Murder", "aliases": ["Dial M", "Dial M for Murder 1954", "Dial M 1954", "Dial M Murder"], "tier": 1},
+        {"answer": "Dial M for Murder", "aliases": ["Dial M", "Dial M for Murder 1954", "Dial M 1954", "Dial M Murder", "Dial M for Murder 3D"], "tier": 1},
         {"answer": "Strangers on a Train", "aliases": ["Strangers on a Train 1951", "Strangers on the Train", "Stranger on a Train", "Stranger on the Train"], "tier": 1},
         {"answer": "Rope", "aliases": ["Rope 1948"], "tier": 2, "lore": "Shot to look like a few long, unbroken takes, with cuts hidden whenever a reel of film ran out."},
         {"answer": "Notorious", "aliases": ["Notorious 1946"], "tier": 2},
@@ -6764,7 +6764,7 @@
         {"answer": "Hitchcock", "reason": "A 2012 film about him, starring Anthony Hopkins."},
         {"answer": "The Girl", "reason": "A 2012 TV film about him and Tippi Hedren, not one of his."},
         {"answer": "Alfred Hitchcock Presents", "aliases": ["The Alfred Hitchcock Hour"], "reason": "His TV series, not a film."},
-        {"answer": "Lamb to the Slaughter", "aliases": ["Revenge", "Breakdown", "Back for Christmas", "Wet Saturday", "Bang! You're Dead", "Four O'Clock", "Incident at a Corner", "I Saw the Whole Thing", "The Case of Mr. Pelham", "Mr. Blanchard's Secret", "One More Mile to Go", "The Perfect Crime", "Poison", "Banquo's Chair", "Arthur", "The Crystal Trench", "Mrs. Bixby and the Colonel's Coat", "The Horseplayer", "Dip in the Pool"], "reason": "A TV episode he directed, not a film."},
+        {"answer": "Lamb to the Slaughter", "aliases": ["Revenge", "Breakdown", "Back for Christmas", "Wet Saturday", "Bang! You're Dead", "Four O'Clock", "Incident at a Corner", "I Saw the Whole Thing", "The Case of Mr. Pelham", "Mr. Blanchard's Secret", "One More Mile to Go", "The Perfect Crime", "Poison", "Banquo's Chair", "Arthur", "The Crystal Trench", "Mrs. Bixby and the Colonel's Coat", "The Horseplayer", "Dip in the Pool", "Man from the South"], "reason": "A TV episode he directed, not a film."},
         {"answer": "The White Shadow", "aliases": ["Woman to Woman", "The Passionate Adventure", "The Blackguard", "The Prude's Fall"], "reason": "Graham Cutts directed it. Hitchcock wrote and designed it."},
         {"answer": "Lord Camber's Ladies", "reason": "He produced it; Benn Levy directed."},
         {"answer": "Jaws", "reason": "Steven Spielberg's, not Hitchcock's."},
@@ -6773,7 +6773,15 @@
         {"answer": "Don't Look Now", "reason": "Nicolas Roeg's, not Hitchcock's."},
         {"answer": "German Concentration Camps Factual Survey", "aliases": ["Memory of the Camps"], "reason": "He only advised on this 1945 documentary. Sidney Bernstein produced it, and it wasn't finished until 2014."},
         {"answer": "The Short Night", "aliases": ["Kaleidoscope"], "reason": "A film he planned but never made."},
-        {"answer": "The Man Who Knew Too Little", "reason": "A 1997 Bill Murray spoof, not Hitchcock's."}
+        {"answer": "The Man Who Knew Too Little", "reason": "A 1997 Bill Murray spoof, not Hitchcock's."},
+        {"answer": "Hitchcock/Truffaut", "reason": "A 2015 documentary about him, built on Truffaut's long interviews. Not one of his films."},
+        {"answer": "Double Indemnity", "aliases": ["Sunset Boulevard", "Sunset Blvd"], "reason": "Billy Wilder's, not Hitchcock's."},
+        {"answer": "Midnight Lace", "aliases": ["Arabesque", "Mirage", "Experiment in Terror"], "reason": "A 1960s thriller made in the Hitchcock manner by another director."},
+        {"answer": "Disturbia", "reason": "A 2007 teen thriller by D. J. Caruso that borrows a Hitchcock idea."},
+        {"answer": "A Perfect Murder", "reason": "Andrew Davis's 1998 remake of one of his thrillers, not his own."},
+        {"answer": "The Vanishing", "reason": "George Sluizer's chiller, made twice: in Dutch, then in English."},
+        {"answer": "Basic Instinct", "aliases": ["Fatal Attraction", "Gone Girl", "Silence of the Lambs"], "reason": "A modern thriller by another director, not Hitchcock's."},
+        {"answer": "Citizen Kane", "aliases": ["Casablanca", "King Kong", "Gone with the Wind", "The Wizard of Oz", "The Stranger"], "reason": "A classic of the same Hollywood years, but not one of Hitchcock's."}
       ]
     },
     {

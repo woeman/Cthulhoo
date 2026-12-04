@@ -6,7 +6,7 @@ Rules: Any named treaty, pact, accord, convention or peace agreed between states
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (532 answers)
+## Accepted now (564 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Treaty of Versailles — Versailles | Treaty of Versailles 1919 | Versailles Treaty | Peace of Versailles | Versailles 1919 | Versailles Treaty 1919 | Peace of Versailles 1919 | Versai | Treaty of Versai
 - Treaty of Paris — Paris Peace Treaties | Treaty of Paris 1763 | Treaty of Paris 1783 | Treaty of Paris 1814 | Treaty of Paris 1815 | Treaty of Paris 1856 | Treaty of Paris 1898 | Treaty of Paris 1947 | Treaty of Paris 1951 | Paris Treaty | Peace of Paris | Peace of Paris 1763 | Peace of Paris 1783 | Peace of Paris 1856 | Paris
-- Peace of Westphalia — Westphalia | Treaty of Munster | Treaty of Osnabruck | Westphalian peace | Peace of Westphalia 1648 | Treaty of Westphalia | Treaty of Westphalia 1648 | Westphalia 1648
+- Peace of Westphalia — Westphalia | Treaty of Munster | Treaty of Osnabruck | Westphalian peace | Peace of Westphalia 1648 | Treaty of Westphalia | Treaty of Westphalia 1648 | Westphalia 1648 | Peace of Münster
 - Warsaw Pact — Warsaw Treaty | Warsaw Treaty Organization | Treaty of Warsaw | Treaty of Warsaw 1955 | Warsaw Treaty of 1955 | Warsaw Pact 1955 | Treaty of Friendship, Cooperation and Mutual Assistance | Warsaw
 - Geneva Conventions — Geneva Convention | Fourth Geneva Convention | First Geneva Convention | Geneva Convention 1949 | Geneva Conventions of 1949 | Geneva Convention 1864 | Geneva | Treaty of Geneva | Convention of Geneva
 - Good Friday Agreement — Belfast Agreement | Good Friday | Good Friday Accord | Good Friday Accords | Good Friday Agreement 1998 | Belfast Agreement 1998 | Good Friday Peace Agreement
@@ -188,7 +188,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treaty of Dunkirk — Dunkirk Treaty | Peace of Dunkirk
 - Austrian State Treaty
 - Treaty of Warsaw (1970) — Warsaw Treaty 1970
-- Two Plus Four Agreement — Two Plus Four Treaty | Treaty on the Final Settlement with Respect to Germany | Two Plus Four Accord | Two Plus Four Accords
+- Two Plus Four Agreement — Two Plus Four Treaty | Treaty on the Final Settlement with Respect to Germany | Two Plus Four Accord | Two Plus Four Accords | Treaty on the Final Settlement
 - ANZUS — ANZUS Treaty | ANZUS Pact
 - Manila Pact — Southeast Asia Collective Defense Treaty | SEATO Treaty
 - Baghdad Pact
@@ -242,7 +242,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gandhi–Irwin Pact — Gandhi–Irwin
 - Treaty of London (1604)
 
-### Tier 5: expert (309)
+### Tier 5: expert (341)
 
 - Treaty of Windsor (1175) — 1175 Treaty of Windsor | Treaty of Windsor | Windsor Treaty
 - Treaty of Windsor (1899) — 1899 Treaty of Windsor
@@ -524,7 +524,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lomé Peace Accord — Lomé Peace Agreement
 - Sand River Convention
 - Bloemfontein Convention
-- Pretoria Convention
+- Pretoria Convention — Treaty of Pretoria | Convention of Pretoria
 - Pact of Bogotá — American Treaty on Pacific Settlement
 - Cartagena Agreement — Andean Pact | Cartagena Accord | Cartagena Accords
 - Treaty of Ciudad Juárez — Ciudad Juárez Treaty | Peace of Ciudad Juárez
@@ -553,6 +553,38 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nauru–Australia Treaty — Nauru Treaty | Australia–Nauru Treaty
 - Japan–Australia Economic Partnership Agreement — JAEPA | Australia–Japan Economic Partnership Agreement | Japan–Australia Free Trade Agreement | Australia–Japan Free Trade Agreement | Japan–Australia FTA | Australia–Japan FTA
 - Five Power Defence Arrangements — FPDA | Five Power Defence Arrangement | Five Powers Defence Arrangements | Five Power Defense Arrangements
+- Treaty of Villafranca — Armistice of Villafranca | Peace of Villafranca
+- Treaty of Shanyuan — Chanyuan Treaty | Treaty of Chanyuan
+- Treaty of Shaoxing
+- Uqair Protocol — Treaty of Uqair | Uqair Conference
+- Treaty of Moultrie Creek
+- Treaty of Payne's Landing
+- Treaty of Basseterre
+- Four-Power Treaty
+- Treaty of Alexandropol
+- Reichskonkordat — Reich Concordat
+- Treaty of Zgorzelec — Treaty of Görlitz
+- Wye River Memorandum — Wye River Accord | Wye Memorandum
+- Minamata Convention — Minamata Convention on Mercury
+- Paris Convention for the Protection of Industrial Property — Paris Convention
+- Madrid Protocol — Madrid Agreement
+- Treaty of Detroit
+- Treaty of Point No Point
+- Treaty of Holston
+- Treaty of Fort Pitt
+- Treaty of Logstown
+- Treaty of Lancaster
+- Penn's Treaty — Treaty of Shackamaxon | Penn's Treaty with the Indians
+- Treaty of Sistova — Treaty of Svishtov
+- Treaty of Frederiksborg — Treaty of Fredriksborg
+- Treaty of Stockholm
+- Treaty of Altranstädt
+- Treaty of Traventhal — Treaty of Travendal | Peace of Traventhal
+- Truce of Plussa — Treaty of Plyussa | Truce of Plyussa
+- Truce of Deulino — Treaty of Deulino
+- Treaty of Polyanovka — Peace of Polyanovka | Treaty of Polianovka
+- Treaty of Nöteborg — Treaty of Oreshek
+- Treaty of Novgorod
 
 ### Tier 6: rare jackpots (3)
 
