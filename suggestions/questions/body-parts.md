@@ -6,7 +6,7 @@ Rules: Any part of the human body, outside or inside, by its everyday or medical
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (910 answers)
+## Accepted now (911 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -473,7 +473,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Retinal pigment epithelium — RPE
 - Ganglion cells — Retinal ganglion cells | Bipolar cells
 
-### Tier 5: expert (456)
+### Tier 5: expert (457)
 
 - Scaphoid bone — Os scaphoideum | Navicular of the hand | Scafoid
 - Occipital — Occiput | Os occipitale | Occipital bones
@@ -773,6 +773,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cerebellar cortex
 - Pyramidal decussation — Decussation of the pyramids | Motor decussation
 - Area MT — V5 | MT | Middle temporal area
+- Tubarial glands — Tubarial gland | Tubarial salivary glands
 - Organ of Corti — Spiral organ
 - Vomeronasal organ — Jacobson's organ | Organ of Jacobson | VNO
 - Inferior olive

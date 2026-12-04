@@ -2870,6 +2870,15 @@
    "tier": 5
   },
   {
+   "answer": "Tubarial glands",
+   "aliases": [
+    "Tubarial gland",
+    "Tubarial salivary glands"
+   ],
+   "tier": 5,
+   "lore": "Salivary glands at the back of the nose, first described by Dutch scientists in 2020."
+  },
+  {
    "answer": "Organ of Corti",
    "aliases": [
     "Spiral organ"
@@ -3152,6 +3161,54 @@
   {
    "answer": "Fascia",
    "reason": "A sheet of tough connective tissue, not an organ."
+  },
+  {
+   "answer": "Offal",
+   "aliases": [
+    "Organ meat",
+    "Sweetbreads",
+    "Liver and onions",
+    "Foie gras",
+    "Black pudding",
+    "Haggis"
+   ],
+   "reason": "Organ meat for the pan. Name the organ."
+  },
+  {
+   "answer": "Kidney stone",
+   "aliases": [
+    "Kidney stones",
+    "Gallstone",
+    "Gallstones",
+    "Bladder stone"
+   ],
+   "reason": "A stone the body makes, not an organ."
+  },
+  {
+   "answer": "Kidney bean",
+   "aliases": [
+    "Kidney beans"
+   ],
+   "reason": "A bean shaped like a kidney, not one."
+  },
+  {
+   "answer": "Appendicitis",
+   "aliases": [
+    "Heartburn",
+    "Stomach bug",
+    "Hepatitis",
+    "Tonsillitis",
+    "Gastro"
+   ],
+   "reason": "An illness of an organ, not the organ itself. Name the organ."
+  },
+  {
+   "answer": "Liverwort",
+   "aliases": [
+    "Lungwort",
+    "Spleenwort"
+   ],
+   "reason": "A plant named after an organ, not an organ."
   }
  ],
  "section": "Organs",

@@ -6,7 +6,7 @@ Rules: Any organ or gland of the human body, from the skin inwards, vestigial on
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (410 answers)
+## Accepted now (411 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -165,7 +165,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hymen
 - Amniotic sac — Amnion | Amniotic membrane | Bag of waters
 
-### Tier 5: expert (265)
+### Tier 5: expert (266)
 
 - Interstitium
 - Plica semilunaris — Semilunar fold | Third eyelid
@@ -432,13 +432,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cerebellar cortex
 - Pyramidal decussation — Decussation of the pyramids | Motor decussation
 - Area MT — V5 | MT | Middle temporal area
+- Tubarial glands — Tubarial gland | Tubarial salivary glands
 
 ### Tier 6: rare jackpots (2)
 
 - Organ of Corti — Spiral organ
 - Vomeronasal organ — Jacobson's organ | Organ of Jacobson | VNO
 
-## Refused on purpose (27)
+## Refused on purpose (32)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -469,3 +470,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Perineum — "A region between the legs, not an organ."
 - Rods and cones | Rods | Cones | Rod cells | Cone cells | Photoreceptors — "Single light-sensing cells, far too small to be organs."
 - Fascia — "A sheet of tough connective tissue, not an organ."
+- Offal | Organ meat | Sweetbreads | Liver and onions | Foie gras | Black pudding | Haggis — "Organ meat for the pan. Name the organ."
+- Kidney stone | Kidney stones | Gallstone | Gallstones | Bladder stone — "A stone the body makes, not an organ."
+- Kidney bean | Kidney beans — "A bean shaped like a kidney, not one."
+- Appendicitis | Heartburn | Stomach bug | Hepatitis | Tonsillitis | Gastro — "An illness of an organ, not the organ itself. Name the organ."
+- Liverwort | Lungwort | Spleenwort — "A plant named after an organ, not an organ."

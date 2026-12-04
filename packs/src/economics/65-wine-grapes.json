@@ -121,10 +121,19 @@
     "Sirah",
     "Syrah grape",
     "Shiraz grape",
-    "Sirah grape"
+    "Sirah grape",
+    "Sparkling Shiraz"
    ],
    "tier": 1,
-   "lore": "Not from Shiraz in Persia, whatever the legend says. DNA shows its parents are two obscure grapes from south-east France."
+   "lore": "Not from Shiraz in Persia, whatever the legend says. DNA shows its parents are two obscure grapes from south-east France.",
+   "lenient": [
+    {
+     "said": [
+      "Sparkling Shiraz"
+     ],
+     "line": "Shiraz with bubbles, an Australian Christmas staple. The deep pops the cork."
+    }
+   ]
   },
   {
    "answer": "Malbec",
@@ -369,7 +378,8 @@
     "Lexia",
     "Muscat Gordo Blanco",
     "Gordo Blanco",
-    "Gordo"
+    "Gordo",
+    "Red Frontignac"
    ],
    "tier": 2,
    "lore": "One of the oldest grape families, and one of the few whose wines taste of fresh grapes."
@@ -380,9 +390,19 @@
     "Sémillon grape",
     "Hunter Semillon",
     "Hunter Valley Semillon",
-    "Hunter River Riesling"
+    "Hunter River Riesling",
+    "Hunter Riesling"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Hunter Riesling",
+      "Hunter River Riesling"
+     ],
+     "line": "The Hunter's old name for its Semillon, from before labels told the truth."
+    }
+   ]
   },
   {
    "answer": "Grüner Veltliner",
@@ -3141,6 +3161,29 @@
    "lore": "A French grape long sold in Australia and South Africa under Riesling's name."
   },
   {
+   "answer": "Taminga",
+   "tier": 5,
+   "lore": "A white grape bred in Australia by the CSIRO for hot inland vineyards."
+  },
+  {
+   "answer": "Rubienne",
+   "tier": 5,
+   "lore": "A red grape bred in Australia by the CSIRO."
+  },
+  {
+   "answer": "Nascetta",
+   "tier": 5,
+   "lore": "A rare white grape of Piedmont, brought back from near extinction in the 1990s."
+  },
+  {
+   "answer": "St Macaire",
+   "aliases": [
+    "Saint Macaire"
+   ],
+   "tier": 5,
+   "lore": "An old Bordeaux red grape, all but gone from France but still grown in Australia's Riverina."
+  },
+  {
    "answer": "Žametovka",
    "aliases": [
     "Žametna črnina",
@@ -3298,7 +3341,12 @@
     "Mudgee",
     "Rutherglen",
     "King Valley",
-    "Tamar Valley"
+    "Tamar Valley",
+    "Tuscany",
+    "Piedmont",
+    "Moselle",
+    "Toscana",
+    "Piemonte"
    ],
    "reason": "A region, not a grape."
   },
@@ -3343,7 +3391,10 @@
     "Goon bag",
     "Cask wine",
     "Bag of goon",
-    "Box wine"
+    "Box wine",
+    "Sparkling red",
+    "Pét-nat",
+    "Chateau Cardboard"
    ],
    "reason": "A style, not a grape."
   },

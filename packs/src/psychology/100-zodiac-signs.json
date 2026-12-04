@@ -37,7 +37,8 @@
     "Vrischika",
     "Vrishchik",
     "Scorpio the Scorpion",
-    "Scorpian"
+    "Scorpian",
+    "Skorpion"
    ],
    "tier": 1,
    "lore": "The scorpion that killed Orion. The two were set on opposite sides of the sky, so one sets as the other rises.",
@@ -58,7 +59,8 @@
     "Aires",
     "Golden Ram",
     "Mesha",
-    "Aries the Ram"
+    "Aries the Ram",
+    "Bélier"
    ],
    "tier": 1
   },
@@ -74,7 +76,9 @@
     "Mithuna",
     "Mithun",
     "Gemini the Twins",
-    "Geminian"
+    "Geminian",
+    "Gémeaux",
+    "Zwillinge"
    ],
    "tier": 1
   },
@@ -100,7 +104,9 @@
     "Kanya",
     "Virgo the Virgin",
     "Virgo the Maiden",
-    "Virgoan"
+    "Virgoan",
+    "Vierge",
+    "Jungfrau"
    ],
    "tier": 1
   },
@@ -112,7 +118,10 @@
     "Karka",
     "Kark",
     "Cancer the Crab",
-    "Cancerian"
+    "Cancerian",
+    "Karkata",
+    "Karkataka",
+    "Krebs"
    ],
    "tier": 2,
    "lore": "The crab Hera sent to nip Heracles while he fought the Hydra. He trod on it, and she put it in the sky."
@@ -146,7 +155,9 @@
     "Pisces the Fish",
     "Pisces the Fishes",
     "Piscean",
-    "Piscian"
+    "Piscian",
+    "Poissons",
+    "Fische"
    ],
    "tier": 2
   },
@@ -161,7 +172,9 @@
     "Kumbh",
     "Aquarius the Water Bearer",
     "Aquarius the Water Carrier",
-    "Aquarian"
+    "Aquarian",
+    "Verseau",
+    "Wassermann"
    ],
    "tier": 2
   },
@@ -178,7 +191,8 @@
     "Makar",
     "Capricorn the Goat",
     "Capricorn the Sea-Goat",
-    "Capricornian"
+    "Capricornian",
+    "Steinbock"
    ],
    "tier": 2,
    "lore": "A goat with a fish's tail, and one of the oldest constellations: the Babylonians knew it.",
@@ -206,7 +220,9 @@
     "Dhanu",
     "Dhanus",
     "Sagittarius the Archer",
-    "Sagittarian"
+    "Sagittarian",
+    "Sagittaire",
+    "Schütze"
    ],
    "tier": 2,
    "lenient": [
@@ -255,7 +271,8 @@
     "Year of the Fire Rat",
     "Year of the Earth Rat",
     "Year of the Metal Rat",
-    "Year of the Water Rat"
+    "Year of the Water Rat",
+    "Nezumi"
    ],
    "tier": 3,
    "lore": "First of the twelve. Legend says it won the Great Race by riding on the Ox's back and leaping off at the line."
@@ -315,7 +332,8 @@
     "Year of the Fire Monkey",
     "Year of the Earth Monkey",
     "Year of the Metal Monkey",
-    "Year of the Water Monkey"
+    "Year of the Water Monkey",
+    "Ape"
    ],
    "tier": 3
   },
@@ -334,7 +352,8 @@
     "Year of the Fire Horse",
     "Year of the Earth Horse",
     "Year of the Metal Horse",
-    "Year of the Water Horse"
+    "Year of the Water Horse",
+    "Uma"
    ],
    "tier": 3,
    "lore": "2026 is a year of the Fire Horse, which comes round every 60 years. In 1966, the last one, births in Japan fell by about a quarter."
@@ -356,7 +375,9 @@
     "Year of the Fire Rabbit",
     "Year of the Earth Rabbit",
     "Year of the Metal Rabbit",
-    "Year of the Water Rabbit"
+    "Year of the Water Rabbit",
+    "Bunny",
+    "Usagi"
    ],
    "tier": 3
   },
@@ -388,7 +409,8 @@
     "Fire Sheep",
     "Earth Sheep",
     "Metal Sheep",
-    "Water Sheep"
+    "Water Sheep",
+    "Hitsuji"
    ],
    "tier": 3,
    "lore": "Sheep, goat or ram: the Chinese word yang covers all three."
@@ -453,7 +475,8 @@
     "Year of the Fire Pig",
     "Year of the Earth Pig",
     "Year of the Metal Pig",
-    "Year of the Water Pig"
+    "Year of the Water Pig",
+    "Inoshishi"
    ],
    "tier": 4,
    "lore": "Last of the twelve. Legend says it stopped for a meal and a nap during the Great Race."
@@ -473,7 +496,8 @@
     "Year of the Fire Dog",
     "Year of the Earth Dog",
     "Year of the Metal Dog",
-    "Year of the Water Dog"
+    "Year of the Water Dog",
+    "Inu"
    ],
    "tier": 4
   },
@@ -520,7 +544,8 @@
    "answer": "Cat",
    "aliases": [
     "Year of the Cat",
-    "Cat year"
+    "Cat year",
+    "Kitten"
    ],
    "tier": 4,
    "lenient": [
@@ -538,7 +563,9 @@
     "Ophiucus",
     "Ophiuchius",
     "Asclepius",
-    "Aesculapius"
+    "Aesculapius",
+    "Snake bearer",
+    "Snake holder"
    ],
    "tier": 6,
    "lore": "The Serpent Bearer. The Sun crosses his constellation from late November to mid-December, but astrologers left him out of the twelve."
@@ -574,7 +601,9 @@
     "Zodiac Sign",
     "Birth Sign",
     "Chinese New Year",
-    "Lunar New Year"
+    "Lunar New Year",
+    "Cusp",
+    "Constellation"
    ],
    "reason": "Which sign?"
   },
@@ -652,7 +681,10 @@
     "Year of the Frog",
     "Year of the Camel",
     "Year of the Elephant",
-    "Year of the Panda"
+    "Year of the Panda",
+    "Garuda",
+    "Naga",
+    "Guinea pig"
    ],
    "reason": "Not one of the twelve, Western or Chinese."
   },
@@ -671,6 +703,13 @@
   {
    "answer": "Cetus",
    "reason": "One astrologer added it as a fourteenth sign in 1970, but the game stops at thirteen."
+  },
+  {
+   "answer": "Jade Emperor",
+   "aliases": [
+    "Great Race"
+   ],
+   "reason": "He judged the Great Race that set the order of the twelve. Name one of the racers."
   }
  ],
  "section": "Everyday mind"

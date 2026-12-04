@@ -6,7 +6,7 @@ Rules: Any real pirate, privateer, buccaneer or corsair, from any age and any se
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (161 answers)
+## Accepted now (165 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -30,7 +30,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stede Bonnet — Bonnet | Gentleman Pirate | Captain Stede Bonnet | Captain Bonnet
 - Samuel Bellamy — Black Sam Bellamy | Black Sam | Bellamy | Sam Bellamy | Captain Samuel Bellamy | Captain Bellamy | Captain Black Sam Bellamy | Captain Black Sam | Captain Sam Bellamy
 - Jean Lafitte — Lafitte | Jean Laffite | Laffite | Captain Jean Lafitte | Captain Lafitte | Captain Jean Laffite | Captain Laffite
-- Hayreddin Barbarossa — Hayreddin | Khair ad-Din | Hızır Reis | Kheireddin | Hayreddin Pasha | Khizr Reis | Captain Hayreddin Barbarossa | Captain Barbarossa | Captain Hayreddin | Captain Khair ad-Din | Captain Hızır Reis | Barbaros Hayreddin Pasha | Barbaros Hayreddin | Captain Kheireddin | Captain Hayreddin Pasha | Captain Khizr Reis | Captain Barbaros Hayreddin Pasha | Captain Barbaros Hayreddin | Barbarossa | Barbarossa brothers | Redbeard | Barbrossa | Barbaossa | Captain Barbrossa | Captain Barbaossa
+- Hayreddin Barbarossa — Hayreddin | Khair ad-Din | Hızır Reis | Kheireddin | Hayreddin Pasha | Khizr Reis | Captain Hayreddin Barbarossa | Captain Barbarossa | Captain Hayreddin | Captain Khair ad-Din | Captain Hızır Reis | Barbaros Hayreddin Pasha | Barbaros Hayreddin | Captain Kheireddin | Captain Hayreddin Pasha | Captain Khizr Reis | Captain Barbaros Hayreddin Pasha | Captain Barbaros Hayreddin | Barbarossa | Barbarossa brothers | Redbeard | Barbrossa | Barbaossa | Captain Barbrossa | Captain Barbaossa | Khizr
 - John Hawkins — Sir John Hawkins | John Hawkyns | Captain John Hawkins | Captain John Hawkyns | Hawkins | Captain Hawkins
 
 ### Tier 3: known to fans (23)
@@ -71,7 +71,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Michel de Grammont — Grammont | Chevalier de Grammont | Captain Michel de Grammont | Captain Grammont | Captain Chevalier de Grammont
 - Christopher Myngs — Myngs | Christopher Mings | Captain Christopher Myngs | Captain Myngs | Captain Christopher Mings
 - Daniel Montbars — Montbars | Montbars the Exterminator | Captain Daniel Montbars | Captain Montbars
-- Roche Braziliano — Rock the Brazilian | Rock Brasiliano | Roc Brasiliano | Captain Roche Braziliano | Captain Braziliano | Captain Rock Brasiliano | Captain Roc Brasiliano
+- Roche Braziliano — Rock the Brazilian | Rock Brasiliano | Roc Brasiliano | Captain Roche Braziliano | Captain Braziliano | Captain Rock Brasiliano | Captain Roc Brasiliano | Braziliano
 - Bartholomew Sharp — Bartholomew Sharpe | Captain Bartholomew Sharp | Captain Sharp | Captain Bartholomew Sharpe
 - Howell Davis — Hywel Davis | Captain Howell Davis | Captain Hywel Davis | Davis | Captain Davis
 - Paulsgrave Williams — Captain Paulsgrave Williams | Captain Williams
@@ -81,13 +81,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - John Paul Jones — Captain John Paul Jones | Captain Jones
 - Kemal Reis — Captain Kemal Reis
 - Murat Reis the Elder — Murad Reis the Elder | Captain Murat Reis the Elder
-- Jan Janszoon — Murat Reis the Younger | Murad Reis the Younger | Jan Janszoon van Haarlem | Captain Jan Janszoon | Captain Janszoon | Murat Reis | Murad Reis
+- Jan Janszoon — Murat Reis the Younger | Murad Reis the Younger | Jan Janszoon van Haarlem | Captain Jan Janszoon | Captain Janszoon | Murat Reis | Murad Reis | Janszoon
 - Uluç Ali — Occhiali | Ochiali | Uluj Ali | Uluch Ali | Kılıç Ali Pasha | Captain Uluç Ali | Captain Occhiali | Captain Ochiali | Captain Uluj Ali | Captain Uluch Ali | Captain Kılıç Ali Pasha
 - Hamidou Reis — Raïs Hamidou | Hamidou | Captain Hamidou Reis | Captain Raïs Hamidou | Captain Hamidou
 - Simon Danziker — Simon de Danser | Zymen Danseker | Danziker | Dansker | Simon Reis | Captain Simon Danziker | Captain Danziker | Captain Simon de Danser | Captain Zymen Danseker | Captain Dansker | Captain Simon Reis
 - Peter Easton — Easton | Captain Peter Easton | Captain Easton
 - Gödeke Michels — Goedeke Michels | Captain Gödeke Michels | Captain Michels | Captain Goedeke Michels
-- Jean Fleury — Juan Florín | Jean Florin | Captain Jean Fleury | Captain Fleury | Captain Juan Florín | Captain Jean Florin
+- Jean Fleury — Juan Florín | Jean Florin | Captain Jean Fleury | Captain Fleury | Captain Juan Florín | Captain Jean Florin | Fleury
 - François Le Clerc — Jambe de Bois | Le Clerc | Captain François Le Clerc | Captain Clerc | Captain Jambe de Bois | Captain Le Clerc | Peg Leg | Wooden Leg
 - Jacques de Sores — Captain Jacques de Sores | Captain Sores
 - René Duguay-Trouin — Duguay-Trouin | Captain René Duguay-Trouin | Captain Duguay-Trouin
@@ -98,11 +98,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - John Oxenham — Captain John Oxenham | Captain Oxenham
 - George Clifford — Earl of Cumberland | Captain George Clifford | Captain Clifford
 - Rachel Wall — Captain Rachel Wall | Captain Wall
-- Henry Mainwaring — Sir Henry Mainwaring | Captain Henry Mainwaring | Captain Mainwaring
+- Henry Mainwaring — Sir Henry Mainwaring | Captain Henry Mainwaring | Captain Mainwaring | Mainwaring
 - Teuta — Queen Teuta | Captain Teuta
 - Alexander Selkirk — Selkirk | Alexander Selcraig | Captain Alexander Selkirk | Captain Selkirk | Captain Alexander Selcraig
 
-### Tier 5: expert (78)
+### Tier 5: expert (82)
 
 - Black Caesar — Captain Black Caesar
 - Lady Killigrew — Mary Killigrew | Elizabeth Killigrew | Captain Mary Killigrew | Captain Elizabeth Killigrew
@@ -133,7 +133,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bartholomew Portugues — Bartolomeu Português | Captain Bartholomew Portugues | Captain Portugues | Captain Bartolomeu Português
 - Pierre Le Grand — Captain Pierre Le Grand | Captain Grand
 - Jacques Cassard — Captain Jacques Cassard | Captain Cassard
-- Charles Gibbs — Captain Charles Gibbs | Captain Gibbs
+- Charles Gibbs — Captain Charles Gibbs | Captain Gibbs | Gibbs
 - Pedro Gilbert — Captain Pedro Gilbert | Captain Gilbert
 - Bully Hayes — William Henry Hayes | Captain Bully Hayes | Captain Hayes | Captain William Henry Hayes
 - Eli Boggs — Captain Eli Boggs | Captain Boggs
@@ -182,19 +182,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Elise Eskilsdotter — Captain Elise Eskilsdotter | Captain Eskilsdotter
 - Michel le Basque — Captain Michel le Basque
 - Cai Qian — Captain Cai Qian
+- Thomas White
+- Diego Grillo
+- Diego el Mulato — Diego de los Reyes
+- Albert Hicks — Albert W. Hicks
 
 ### Tier 6: rare jackpots (3)
 
-- Eustace the Monk — Eustache the Monk | Eustache le Moine | Eustace Busket | Captain Eustace the Monk | Captain Eustache le Moine | Captain Eustace Busket
+- Eustace the Monk — Eustache the Monk | Eustache le Moine | Eustace Busket | Captain Eustace the Monk | Captain Eustache le Moine | Captain Eustace Busket | Eustace
 - Pier Gerlofs Donia — Grutte Pier | Greate Pier | Big Pier | Pier Gerlofs | Captain Pier Gerlofs Donia | Captain Donia | Captain Grutte Pier | Captain Greate Pier | Captain Big Pier | Captain Pier Gerlofs
 - Hippolyte Bouchard — Hipólito Bouchard | Bouchard | Captain Hippolyte Bouchard | Captain Bouchard | Captain Hipólito Bouchard
 
-## Refused on purpose (32)
+## Refused on purpose (33)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Pirate — "Every answer here is a pirate. Name one of them."
-- Jack Sparrow | Captain Jack Sparrow | Hector Barbossa | Barbossa | Will Turner | Elizabeth Swann | Long John Silver | Captain Flint | Billy Bones | Ben Gunn | Jim Hawkins | Captain Hook | James Hook | Hook | Smee | Mr Smee | Captain Pugwash | Pugwash | Dread Pirate Roberts | Captain Blood | Peter Blood | Monkey D. Luffy | Luffy | Gol D. Roger | Captain Feathersword | Guybrush Threepwood | LeChuck | Sandokan | Pirate King | Edward Kenway | Captain Crook | Pirate Jenny | One-Eyed Willy | Captain Barbossa | Captain Hector Barbossa | Captain Teague | Teague | Captain Silver | Captain Long John Silver | Silver | Long John | Flint | Captain Kenway | Captain Edward Kenway | Kenway | Captain Swann | Captain Sparrow | Sparrow | Captain Salazar | Armando Salazar | Salazar | Captain James Hook | Captain Billy Bones | Captain Luffy | Captain Will Turner | Pirate Pete | Pegleg Pete — "A pirate of books, films or cartoons, not of history."
+- Jack Sparrow | Captain Jack Sparrow | Hector Barbossa | Barbossa | Will Turner | Elizabeth Swann | Long John Silver | Captain Flint | Billy Bones | Ben Gunn | Jim Hawkins | Captain Hook | James Hook | Hook | Smee | Mr Smee | Captain Pugwash | Pugwash | Dread Pirate Roberts | Captain Blood | Peter Blood | Monkey D. Luffy | Luffy | Gol D. Roger | Captain Feathersword | Guybrush Threepwood | LeChuck | Sandokan | Pirate King | Edward Kenway | Captain Crook | Pirate Jenny | One-Eyed Willy | Captain Barbossa | Captain Hector Barbossa | Captain Teague | Teague | Captain Silver | Captain Long John Silver | Silver | Long John | Flint | Captain Kenway | Captain Edward Kenway | Kenway | Captain Swann | Captain Sparrow | Sparrow | Captain Salazar | Armando Salazar | Salazar | Captain James Hook | Captain Billy Bones | Captain Luffy | Captain Will Turner | Pirate Pete | Pegleg Pete | Blind Pew | Roronoa Zoro | Whitebeard | Frederic — "A pirate of books, films or cartoons, not of history."
 - Red Rackham — "A pirate from Tintin. The real Rackham was known as Calico Jack."
 - Davy Jones | Davy Jones' Locker | Captain Davy Jones — "The sailors' devil of the deep, not a real pirate."
 - Johnny Depp | Orlando Bloom | Keira Knightley | Geoffrey Rush | Errol Flynn — "An actor who played a pirate, not a real one."
@@ -206,14 +210,14 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Julius Caesar | Caesar — "Taken by pirates as a young man, not one himself. He did come back for them."
 - Hernando de Soto | Hernán Cortés | Cortés | Francisco Pizarro | Pizarro — "A conquistador, not a pirate."
 - Billy the Kid | Robin Hood | Dick Turpin | Ned Kelly | Jesse James | Bonnie and Clyde | Captain Thunderbolt | Ben Hall | Captain Moonlite | Frank Gardiner — "An outlaw, but on land, not at sea."
-- José Gaspar | Gasparilla — "A Florida legend, toasted at Tampa's Gasparilla festival, with no proof he ever lived."
+- José Gaspar | Gasparilla | Gaspar — "A Florida legend, toasted at Tampa's Gasparilla festival, with no proof he ever lived."
 - Jacquotte Delahaye | Jacquotte — "A Caribbean legend. No record shows she was real."
 - Alfhild | Awilda | Alwilda — "A princess of Norse legend."
 - Charlotte de Berry — "A heroine of Victorian penny fiction, not of history."
 - Captain Misson | Misson | Libertalia — "Probably invented, pirate utopia and all, by the author of A General History of the Pyrates."
 - Ragnar Lothbrok | Ragnar Lodbrok | Ragnar — "A Viking of saga, more legend than record."
 - Vikings | Norsemen — "A whole seafaring people, not one pirate."
-- Barbary pirates | Barbary corsairs | Somali pirates | Buccaneers | Corsairs | Privateers | Wokou | Cilician pirates | Sea Peoples | Brethren of the Coast | Victual Brothers | Sea Dogs — "A whole crowd of pirates. Name just one."
+- Barbary pirates | Barbary corsairs | Somali pirates | Buccaneers | Corsairs | Privateers | Wokou | Cilician pirates | Sea Peoples | Brethren of the Coast | Victual Brothers | Sea Dogs | Freebooter | Freebooters — "A whole crowd of pirates. Name just one."
 - Reis | Rais — "A rank, meaning captain, that many corsairs held. Add the name."
 - Jolly Roger — "A pirate flag, not a pirate."
 - Pittsburgh Pirates | Orlando Pirates | Tampa Bay Buccaneers — "A sports team, not a crew."
@@ -224,4 +228,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Robinson Crusoe | Crusoe — "A castaway of fiction, not a pirate."
 - Queen Anne's Revenge | Whydah | Whydah Gally | Adventure Galley | Royal Fortune | Golden Hind | Golden Hinde | Flying Dutchman — "A ship, not a pirate."
 - Fletcher Christian — "Led the mutiny on the Bounty, then hid on Pitcairn. A mutineer, not a pirate."
-- Captain Haddock | Captain Birdseye | Captain Barnacles | Captain Ahab | Popeye — "A sea captain of fiction, and no pirate even there."
+- Captain Haddock | Captain Birdseye | Captain Barnacles | Captain Ahab | Popeye | Captain Crunch | Cap'n Crunch — "A sea captain of fiction, and no pirate even there."
+- Benito Bonito | Benito of the Bloody Sword — "Said to have buried the Treasure of Lima on Cocos Island, but no record shows he lived."

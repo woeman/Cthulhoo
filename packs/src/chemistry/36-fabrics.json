@@ -8,7 +8,9 @@
   {
    "answer": "Cotton",
    "aliases": [
-    "Cotton cloth"
+    "Cotton cloth",
+    "Organic cotton",
+    "Quilting cotton"
    ],
    "tier": 1
   },
@@ -36,7 +38,9 @@
    "aliases": [
     "Flax",
     "Irish linen",
-    "Linen cloth"
+    "Linen cloth",
+    "Belgian linen",
+    "French linen"
    ],
    "tier": 1
   },
@@ -56,7 +60,10 @@
    "aliases": [
     "Poly",
     "Terylene",
-    "Dacron"
+    "Dacron",
+    "Recycled polyester",
+    "Trevira",
+    "Coolmax"
    ],
    "tier": 1
   },
@@ -64,7 +71,9 @@
    "answer": "Nylon",
    "aliases": [
     "Polyamide",
-    "Bri-Nylon"
+    "Bri-Nylon",
+    "Supplex",
+    "Tactel"
    ],
    "tier": 1,
    "lore": "When nylon stockings came back to American shops after the war, the queues turned into the nylon riots of 1945 and 1946."
@@ -74,7 +83,8 @@
    "aliases": [
     "Crushed velvet",
     "Panne velvet",
-    "Silk velvet"
+    "Silk velvet",
+    "Chiffon velvet"
    ],
    "tier": 1
   },
@@ -100,7 +110,8 @@
   {
    "answer": "Tweed",
    "aliases": [
-    "Tweeds"
+    "Tweeds",
+    "Wool tweed"
    ],
    "tier": 1
   },
@@ -117,7 +128,9 @@
    "aliases": [
     "Polar fleece",
     "Microfleece",
-    "Polartec"
+    "Polartec",
+    "Sweatshirt fleece",
+    "Polyester fleece"
    ],
    "tier": 2
   },
@@ -129,7 +142,8 @@
    "answer": "Felt",
    "aliases": [
     "Wool felt",
-    "Felted wool"
+    "Felted wool",
+    "Felting"
    ],
    "tier": 2
   },
@@ -137,12 +151,16 @@
    "answer": "Cashmere",
    "aliases": [
     "Kashmir",
-    "Cachemire"
+    "Cachemire",
+    "Cashmere wool"
    ],
    "tier": 2
   },
   {
    "answer": "Chiffon",
+   "aliases": [
+    "Silk chiffon"
+   ],
    "tier": 2
   },
   {
@@ -154,12 +172,16 @@
   },
   {
    "answer": "Flannel",
+   "aliases": [
+    "Wool flannel"
+   ],
    "tier": 2
   },
   {
    "answer": "Jersey",
    "aliases": [
-    "Jersey knit"
+    "Jersey knit",
+    "Cotton jersey"
    ],
    "tier": 2,
    "lore": "A knit named after the Channel Island, where fishermen's woollens were made long before T-shirts."
@@ -205,6 +227,9 @@
   },
   {
    "answer": "Gingham",
+   "aliases": [
+    "Gingham check"
+   ],
    "tier": 2
   },
   {
@@ -216,11 +241,18 @@
   },
   {
    "answer": "Calico",
+   "aliases": [
+    "Unbleached calico"
+   ],
    "tier": 2,
    "lore": "Named after Calicut, now Kozhikode, the Indian port it was shipped from."
   },
   {
    "answer": "Twill",
+   "aliases": [
+    "Silk twill",
+    "Cotton twill"
+   ],
    "tier": 2
   },
   {
@@ -236,11 +268,18 @@
   },
   {
    "answer": "Tulle",
+   "aliases": [
+    "Tulle net",
+    "Bridal tulle"
+   ],
    "tier": 2,
    "lore": "Named after Tulle, a town in central France once famous for its lace and silk."
   },
   {
    "answer": "Mohair",
+   "aliases": [
+    "Mohair wool"
+   ],
    "tier": 2
   },
   {
@@ -275,7 +314,9 @@
   {
    "answer": "Crêpe",
    "aliases": [
-    "Crape"
+    "Crape",
+    "Silk crepe",
+    "Wool crepe"
    ],
    "tier": 3
   },
@@ -308,6 +349,9 @@
   },
   {
    "answer": "Organza",
+   "aliases": [
+    "Silk organza"
+   ],
    "tier": 3
   },
   {
@@ -361,6 +405,9 @@
   },
   {
    "answer": "Alpaca",
+   "aliases": [
+    "Alpaca wool"
+   ],
    "tier": 3
   },
   {
@@ -383,7 +430,8 @@
   {
    "answer": "Gabardine",
    "aliases": [
-    "Gaberdine"
+    "Gaberdine",
+    "Wool gabardine"
    ],
    "tier": 3
   },
@@ -424,6 +472,10 @@
   },
   {
    "answer": "Voile",
+   "aliases": [
+    "Swiss voile",
+    "Cotton voile"
+   ],
    "tier": 3
   },
   {
@@ -440,6 +492,9 @@
   },
   {
    "answer": "Madras",
+   "aliases": [
+    "Madras check"
+   ],
    "tier": 3
   },
   {
@@ -484,6 +539,9 @@
   },
   {
    "answer": "Sateen",
+   "aliases": [
+    "Cotton sateen"
+   ],
    "tier": 3
   },
   {
@@ -506,7 +564,8 @@
    "answer": "Mesh",
    "aliases": [
     "Power mesh",
-    "Airtex"
+    "Airtex",
+    "Spacer mesh"
    ],
    "tier": 3
   },
@@ -567,7 +626,8 @@
    "answer": "Lamé",
    "aliases": [
     "Gold lamé",
-    "Silver lamé"
+    "Silver lamé",
+    "Tissue lamé"
    ],
    "tier": 4
   },
@@ -656,10 +716,17 @@
   },
   {
    "answer": "Melton",
+   "aliases": [
+    "Melton wool",
+    "Melton cloth"
+   ],
    "tier": 4
   },
   {
    "answer": "Loden",
+   "aliases": [
+    "Loden cloth"
+   ],
    "tier": 4
   },
   {
@@ -729,6 +796,9 @@
   },
   {
    "answer": "Lawn",
+   "aliases": [
+    "Cotton lawn"
+   ],
    "tier": 4
   },
   {
@@ -749,7 +819,8 @@
   {
    "answer": "Eyelet",
    "aliases": [
-    "Broderie anglaise"
+    "Broderie anglaise",
+    "Eyelet lace"
    ],
    "tier": 4
   },
@@ -777,6 +848,9 @@
   },
   {
    "answer": "Sailcloth",
+   "aliases": [
+    "Spinnaker cloth"
+   ],
    "tier": 4
   },
   {
@@ -864,12 +938,17 @@
    "aliases": [
     "African wax print",
     "Dutch wax print",
-    "Wax print"
+    "Wax print",
+    "Dutch wax"
    ],
    "tier": 4
   },
   {
    "answer": "Tapestry",
+   "aliases": [
+    "Gobelins",
+    "Aubusson"
+   ],
    "tier": 4
   },
   {
@@ -930,7 +1009,8 @@
    "aliases": [
     "Sherpa fleece",
     "Teddy fleece",
-    "Teddy"
+    "Teddy",
+    "Faux shearling"
    ],
    "tier": 4
   },
@@ -1049,6 +1129,10 @@
   },
   {
    "answer": "Qiviut",
+   "aliases": [
+    "Musk ox",
+    "Musk ox wool"
+   ],
    "tier": 5
   },
   {
@@ -1219,6 +1303,9 @@
   },
   {
    "answer": "Sea Island cotton",
+   "aliases": [
+    "Sea Island"
+   ],
    "tier": 5
   },
   {
@@ -1280,6 +1367,9 @@
   },
   {
    "answer": "Guipure",
+   "aliases": [
+    "Guipure lace"
+   ],
    "tier": 5
   },
   {
@@ -1321,7 +1411,8 @@
   {
    "answer": "Piña",
    "aliases": [
-    "Pineapple cloth"
+    "Pineapple cloth",
+    "Piña cloth"
    ],
    "tier": 5
   },
@@ -1606,12 +1697,175 @@
     "Wadding",
     "Quilt batting",
     "Cotton batting",
-    "Quilt wadding"
+    "Quilt wadding",
+    "Thinsulate",
+    "PrimaLoft"
    ],
    "tier": 5,
    "lenient": [
     {
      "line": "Quilt stuffing more than cloth, but it comes off a roll like one. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Moss crepe",
+   "tier": 5
+  },
+  {
+   "answer": "Soy fabric",
+   "aliases": [
+    "Soy silk",
+    "Soybean fabric",
+    "Soya fabric"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Piñatex",
+   "aliases": [
+    "Pineapple leather"
+   ],
+   "tier": 5,
+   "lore": "A felt-like cloth of pineapple-leaf fibres, made to stand in for leather."
+  },
+  {
+   "answer": "Shot silk",
+   "aliases": [
+    "Shot taffeta",
+    "Changeable silk"
+   ],
+   "tier": 5,
+   "lore": "Silk woven with one colour one way and another the other, so it shimmers between them."
+  },
+  {
+   "answer": "Tana Lawn",
+   "aliases": [
+    "Liberty lawn",
+    "Liberty Tana Lawn",
+    "Liberty print",
+    "Liberty fabric"
+   ],
+   "tier": 5,
+   "lore": "Liberty of London's fine cotton lawn, printed with its famous florals."
+  },
+  {
+   "answer": "Ballistic nylon",
+   "aliases": [
+    "Ballistic cloth"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Silnylon",
+   "aliases": [
+    "Silicone nylon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Banana fibre",
+   "aliases": [
+    "Banana fiber",
+    "Banana cloth",
+    "Bashofu"
+   ],
+   "tier": 5,
+   "lore": "Cloth woven from banana-plant fibres, an old craft of Okinawa."
+  },
+  {
+   "answer": "Covert cloth",
+   "tier": 5
+  },
+  {
+   "answer": "Tattersall",
+   "aliases": [
+    "Tattersall check"
+   ],
+   "tier": 5,
+   "lore": "A check of thin lines on a pale ground, named after the London horse market."
+  },
+  {
+   "answer": "Glen check",
+   "aliases": [
+    "Glen plaid",
+    "Glen Urquhart check",
+    "Prince of Wales check"
+   ],
+   "tier": 5,
+   "lore": "A woven check of small and large squares, made famous by a Prince of Wales in the 1920s."
+  },
+  {
+   "answer": "Crochet lace",
+   "aliases": [
+    "Irish crochet lace",
+    "Irish lace",
+    "Crochet",
+    "Crocheted"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Crochet",
+      "Crocheted"
+     ],
+     "line": "Crochet is the hook work, not the cloth, but the lace it makes is cloth enough for the deep."
+    }
+   ]
+  },
+  {
+   "answer": "Leavers lace",
+   "aliases": [
+    "Calais lace"
+   ],
+   "tier": 5,
+   "lore": "Machine lace made on the Leavers loom, perfected in Nottingham and Calais."
+  },
+  {
+   "answer": "Cloth of silver",
+   "tier": 5
+  },
+  {
+   "answer": "Mikado",
+   "aliases": [
+    "Silk mikado"
+   ],
+   "tier": 5,
+   "lore": "A heavy, lustrous silk loved by wedding-dress makers."
+  },
+  {
+   "answer": "Zibeline",
+   "tier": 5
+  },
+  {
+   "answer": "Crepe-back satin",
+   "aliases": [
+    "Satin-back crepe"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Foulard",
+   "tier": 5
+  },
+  {
+   "answer": "Guanaco",
+   "aliases": [
+    "Guanaco wool"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Cork fabric",
+   "aliases": [
+    "Cork leather",
+    "Cork cloth"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Shaved cork on a cloth backing. The deep counts it, bark and all."
     }
    ]
   },
@@ -1646,7 +1900,14 @@
     "Shearling",
     "Chamois",
     "Snakeskin",
-    "Crocodile skin"
+    "Crocodile skin",
+    "Kangaroo leather",
+    "Kangaroo skin",
+    "Roo leather",
+    "Goatskin",
+    "Calfskin",
+    "Cowhide",
+    "Ostrich leather"
    ],
    "reason": "A hide, not a woven fabric. The faux kind counts."
   },
@@ -1657,7 +1918,10 @@
     "Sable",
     "Ermine",
     "Rabbit fur",
-    "Possum fur"
+    "Possum fur",
+    "Chinchilla",
+    "Karakul",
+    "Persian lamb"
    ],
    "reason": "A pelt, not a fabric. The faux kind counts."
   },
@@ -1685,7 +1949,8 @@
     "Animal print",
     "Check",
     "Checks",
-    "Chevron"
+    "Chevron",
+    "Buffalo check"
    ],
    "reason": "A pattern, not a fabric. It turns up on all sorts of cloth."
   },
@@ -1708,7 +1973,10 @@
     "Blanket",
     "Curtains",
     "Tablecloth",
-    "Duvet"
+    "Duvet",
+    "Lavalava",
+    "Akubra",
+    "Swanndri"
    ],
    "reason": "Made from cloth, not a cloth itself. Name what it's made of."
   },
@@ -1722,7 +1990,8 @@
   {
    "answer": "Sisal",
    "aliases": [
-    "Kapok"
+    "Kapok",
+    "Coconut fibre"
    ],
    "reason": "A fibre for ropes and mats, not a cloth."
   },
@@ -1752,6 +2021,53 @@
     "Linos"
    ],
    "reason": "A floor covering of linseed oil and cork, not a cloth."
+  },
+  {
+   "answer": "Duck down",
+   "aliases": [
+    "Goose down",
+    "Eiderdown",
+    "Down feathers"
+   ],
+   "reason": "Feathers for stuffing a quilt, not a cloth."
+  },
+  {
+   "answer": "Sequins",
+   "aliases": [
+    "Sequin",
+    "Glitter",
+    "Rhinestones",
+    "Diamanté",
+    "Spangles"
+   ],
+   "reason": "A sparkle sewn onto cloth, not a cloth."
+  },
+  {
+   "answer": "String",
+   "reason": "Twisted strands, not a cloth."
+  },
+  {
+   "answer": "Paper",
+   "reason": "Pulp pressed flat, not cloth, though paper dresses were a 1960s fad."
+  },
+  {
+   "answer": "Weaving",
+   "aliases": [
+    "Knitted",
+    "Weave",
+    "Non-woven"
+   ],
+   "reason": "A way of making cloth, not a cloth."
+  },
+  {
+   "answer": "Embroidery",
+   "aliases": [
+    "Patchwork",
+    "Appliqué",
+    "Cross-stitch",
+    "Quilting"
+   ],
+   "reason": "Needlework on cloth, not a cloth."
   }
  ],
  "decoys": [

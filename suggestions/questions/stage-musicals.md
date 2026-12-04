@@ -6,7 +6,7 @@ Rules: Any musical staged in a theatre, on Broadway, in the West End or anywhere
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (648 answers)
+## Accepted now (651 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,7 +16,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Phantom of the Opera — Phantom | The Phantom of the Opera the Musical | The Phantom of the Opera musical | Phantom the Musical | Phantom musical
 - Hamilton — Hamilton: An American Musical | Hamilton the Musical | Hamilton musical
 - Cats — Cats: The Jellicle Ball | The Jellicle Ball | Cats the Musical | Cats musical | Cats: The Jellicle Ball the Musical | Cats: The Jellicle Ball musical | The Jellicle Ball the Musical | The Jellicle Ball musical
-- The Lion King — The Lion King the Musical | The Lion King musical
+- The Lion King — The Lion King the Musical | The Lion King musical | Lion King on Broadway
 - Wicked — Wicked: For Good | Wicked the Musical | Wicked musical | Wicked: For Good the Musical | Wicked: For Good musical
 - Mamma Mia! — Mamma Mia the Musical | Mamma Mia! musical
 - Grease — Grease the Musical | Grease musical
@@ -110,7 +110,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fame — Fame the Musical | Fame musical
 - Footloose — Footloose the Musical | Footloose musical
 - Saturday Night Fever — Saturday Night Fever the Musical | Saturday Night Fever musical
-- Mrs. Doubtfire — Mrs. Doubtfire the Musical | Mrs. Doubtfire musical
+- Mrs. Doubtfire — Mrs. Doubtfire the Musical | Mrs. Doubtfire musical | Doubtfire
 - & Juliet — & Juliet the Musical | & Juliet musical
 - Tina — Tina: The Tina Turner Musical | Tina the Musical | The Tina Turner Musical | Tina musical
 - MJ — MJ the Musical | MJ musical
@@ -150,7 +150,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Anastasia — Anastasia the Musical | Anastasia musical
 - Something Rotten! — Something Rotten! the Musical | Something Rotten! musical
 - Once — Once the Musical | Once musical
-- Aida — Aida the Musical | Aida musical
+- Aida — Aida the Musical | Aida musical | Elton John's Aida
 - Roméo et Juliette — Romeo and Juliet | Roméo et Juliette the Musical | Roméo et Juliette musical | Romeo and Juliet the Musical | Romeo and Juliet musical
 - Beetlejuice — Beetlejuice the Musical | Beetlejuice musical
 - The Threepenny Opera — Die Dreigroschenoper | The Threepenny Opera the Musical | The Threepenny Opera musical | Die Dreigroschenoper the Musical | Die Dreigroschenoper musical
@@ -305,7 +305,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oh, What a Lovely War! — Oh, What a Lovely War! the Musical | Oh, What a Lovely War! musical
 - Violet — Violet the Musical | Violet musical
 
-### Tier 5: expert (362)
+### Tier 5: expert (365)
 
 - Applause — Applause the Musical | Applause musical
 - Shenandoah — Shenandoah the Musical | Shenandoah musical
@@ -530,7 +530,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Monsoon Wedding — Monsoon Wedding the Musical | Monsoon Wedding musical
 - Umoja — Umoja the Musical | Umoja musical
 - Kat and the Kings — Kat and the Kings the Musical | Kat and the Kings musical
-- Muriel's Wedding — Muriel's Wedding the Musical | Muriel's Wedding musical
+- Muriel's Wedding — Muriel's Wedding the Musical | Muriel's Wedding musical | Muriel
 - Ladies in Black — Ladies in Black the Musical | Ladies in Black musical
 - A Very Potter Musical
 - The Red Shoes — The Red Shoes the Musical | The Red Shoes musical
@@ -542,7 +542,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Moana — Moana JR. | Moana the Musical | Moana musical | Moana JR. the Musical | Moana JR. musical
 - Mulan — Mulan JR. | Mulan the Musical | Mulan musical | Mulan JR. the Musical | Mulan JR. musical
 - Finding Nemo – The Musical
-- Tangled: The Musical
+- Tangled: The Musical — Tangled
 - Toy Story: The Musical
 - Descendants — Descendants: The Musical | Descendants musical
 - Camp Rock — Camp Rock the Musical | Camp Rock musical
@@ -669,6 +669,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eurobeat — Eurobeat: Almost Eurovision
 - Lola Montez
 - Sweet Smell of Success
+- The Hatpin
+- Bare: A Pop Opera — Bare the Musical
+- Lizzie — Lizzie the Musical
 
 ### Tier 6: rare jackpots (3)
 
@@ -676,11 +679,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dance a Little Closer — Dance a Little Closer the Musical | Dance a Little Closer musical
 - Chu Chin Chow — Chu Chin Chow the Musical | Chu Chin Chow musical
 
-## Refused on purpose (24)
+## Refused on purpose (26)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Carmen | Tosca | La Traviata | The Magic Flute | The Marriage of Figaro | Don Giovanni | Così fan tutte | Rigoletto | Turandot | Nabucco | Otello | Fidelio | Der Rosenkavalier | Pagliacci | Cavalleria rusticana | The Barber of Seville | Eugene Onegin | Dido and Aeneas | Peter Grimes | Nixon in China | Einstein on the Beach | The Ring Cycle | Der Ring des Nibelungen | Tristan und Isolde | Lohengrin | Parsifal | Die Walküre | Norma | Lucia di Lammermoor | Akhnaten — "An opera, not a musical."
+- Carmen | Tosca | La Traviata | The Magic Flute | The Marriage of Figaro | Don Giovanni | Così fan tutte | Rigoletto | Turandot | Nabucco | Otello | Fidelio | Der Rosenkavalier | Pagliacci | Cavalleria rusticana | The Barber of Seville | Eugene Onegin | Dido and Aeneas | Peter Grimes | Nixon in China | Einstein on the Beach | The Ring Cycle | Der Ring des Nibelungen | Tristan und Isolde | Lohengrin | Parsifal | Die Walküre | Norma | Lucia di Lammermoor | Akhnaten | Opera | Operas — "An opera, not a musical."
 - La Bohème — "An opera. Its musical retelling is Rent."
 - Madama Butterfly | Madame Butterfly — "An opera. Its musical retelling is Miss Saigon."
 - Swan Lake | The Nutcracker | Giselle | Coppélia | Spartacus — "A ballet, not a musical."
@@ -688,7 +691,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Harry Potter and the Cursed Child | Cursed Child | Harry Potter — "A play, not a musical, for all its magic."
 - War Horse — "A play with songs and puppets, not a musical."
 - Pygmalion — "A play. Its musical version is My Fair Lady."
-- Rocketman | Mamma Mia! Here We Go Again | Grease 2 | Pitch Perfect | Mary Poppins Returns — "A film musical, never staged."
+- Rocketman | Mamma Mia! Here We Go Again | Grease 2 | Pitch Perfect | Mary Poppins Returns | Wish | Enchanted — "A film musical, never staged."
 - La La Land — "A film musical. Its stage version is still in the works."
 - Encanto — "A film musical. Its first full stage musical is still to come."
 - KPop Demon Hunters — "An animated film, not a stage musical (yet)."
@@ -696,7 +699,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Dick Whittington | Mother Goose | Jack and the Beanstalk | Babes in the Wood | Pantomime — "A pantomime, not a musical."
 - Andrew Lloyd Webber | Lloyd Webber | Stephen Sondheim | Sondheim | Rodgers and Hammerstein | Lin-Manuel Miranda | Tim Rice | Cameron Mackintosh — "The name behind the musicals, not a musical."
 - Broadway | West End | Off-Broadway | Theatreland | Shaftesbury Avenue — "A theatre district, not a musical."
-- Glee | Bluey | The Wiggles | Hi-5 — "A TV series, not a stage musical."
+- Glee | Bluey | The Wiggles | Hi-5 | Peppa Pig | Bunheads | Galavant | Crazy Ex-Girlfriend | Hazbin Hotel — "A TV series, not a stage musical."
 - Stranger Things — "A play, not a musical."
 - Stereophonic — "A play with music, not a musical."
 - Spirited Away | My Neighbour Totoro | My Neighbor Totoro — "A stage play with music, not a musical."
@@ -704,3 +707,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Bluey's Big Play | Bluey's Big Play the Stage Show — "A puppet play with a score by Joff Bush, not a musical."
 - Riverdance | Lord of the Dance | Stomp | Tap Dogs | Burn the Floor | Blue Man Group — "A dance show, not a musical."
 - Cirque du Soleil | Circus Oz — "A circus, however theatrical, not a musical."
+- Musical theatre | Musical theater — "Which one? Name a musical."
+- Disney on Ice | Holiday on Ice — "An ice show, not a musical."

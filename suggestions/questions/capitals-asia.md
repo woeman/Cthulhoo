@@ -35,11 +35,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Moscow — Moskva
 - Ankara — Angora
 - Jerusalem — Yerushalayim
-- Riyadh — Riyad | Ar-Riyad
+- Riyadh — Riyad | Ar-Riyad | Al-Riyadh | Ar Riyadh
 - Abu Dhabi
 - Doha
 - Damascus — Dimashq
-- Beirut — Beyrouth
+- Beirut — Beyrouth | Bayrut
 - Dhaka — Dacca
 
 ### Tier 3: known to fans (16)
@@ -67,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dushanbe — Stalinabad
 - Ashgabat — Ashkhabad | Asgabat | Poltoratsk
 - Thimphu — Thimpu
-- Bandar Seri Begawan — Brunei Town | BSB
+- Bandar Seri Begawan — Brunei Town | BSB | Seri Begawan | Begawan
 - Dili
 - Naypyidaw — Nay Pyi Taw | Pyinmana
 - Putrajaya
@@ -85,7 +85,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Sri Jayawardenepura Kotte — Kotte | Sri Jayewardenepura Kotte | Sri Jayawardenepura | Sri Jayewardenepura
 
-## Refused on purpose (64)
+## Refused on purpose (80)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -93,7 +93,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Saint Petersburg | St Petersburg | Leningrad | Petrograd — "Russia's capital for two centuries, until 1918."
 - Kyoto — "Japan's imperial capital for more than a thousand years, but not since 1868."
 - Osaka | Yokohama | Nagoya | Hiroshima | Sapporo | Nagasaki | Fukuoka — "A great Japanese city, but not the capital."
-- Shanghai | Guangzhou | Canton | Shenzhen | Chongqing | Wuhan | Chengdu | Tianjin | Harbin — "A huge Chinese city, but not the capital."
+- Shanghai | Guangzhou | Canton | Shenzhen | Chongqing | Wuhan | Chengdu | Tianjin | Harbin | Kunming | Xiamen | Hangzhou | Suzhou | Dalian | Qingdao | Shenyang — "A huge Chinese city, but not the capital."
 - Nanjing | Nanking — "China's capital under the Ming, and again under the Republic, but not now."
 - Xi'an | Chang'an — "Capital of many ancient dynasties, but not of modern China."
 - Hong Kong | Macau | Macao | Kowloon | Hong Kong Island — "A special administrative region of China, not a country."
@@ -151,4 +151,20 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Sharjah | Ras Al Khaimah — "An emirate and its city, but not the UAE's capital."
 - Giza | Sharm el-Sheikh | Port Said | Suez — "An Egyptian city, pyramids and all, but not the capital."
 - Luxor | Thebes — "Ancient Thebes, Egypt's capital long ago, but not now."
+- Sukhumi | Tskhinvali | North Nicosia | Stepanakert — "Seat of a breakaway region that few countries recognise, not of a country."
+- Grozny — "Capital of Chechnya, a republic within Russia, not of a country."
+- Urumqi — "Capital of Xinjiang, a region of China, not of a country."
+- Kaesong | Gaeseong — "Korea's capital under the Goryeo kings, until 1392, but not now."
+- Da Nang | Hai Phong | Nha Trang | Hoi An — "A Vietnamese city, but not the capital."
+- Pokhara | Biratnagar — "A Nepali city, but not the capital."
+- Chittagong | Chattogram | Sylhet | Khulna — "A Bangladeshi city, but not the capital."
+- Tabriz — "Persia's capital under the first Safavid shahs, but not Iran's now."
+- Mashhad | Meshed — "Persia's capital under Nader Shah in the 1700s, but not Iran's now."
+- Homs — "A Syrian city, but not the capital."
+- Haifa | Eilat — "An Israeli port city, but not the capital."
+- Bethlehem | Jericho | Hebron | Nablus — "A Palestinian city, but not the capital."
+- Aqaba | Irbid — "Jordan's port on the Red Sea, but not its capital."
+- Dhahran | Khobar | Al Khobar — "A Saudi city, but not the capital."
+- Salalah — "An Omani city, but not the capital."
+- Victoria — "Capital of the Seychelles, an African island country, not an Asian one."
 - Refused without a reason (near misses of real answers): Panama | Angola

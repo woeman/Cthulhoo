@@ -620,9 +620,20 @@
     "AFL trophy",
     "AFL Cup",
     "AFL premiership trophy",
-    "AFL Grand Final trophy"
+    "AFL Grand Final trophy",
+    "Premiership flag",
+    "Premiership pennant"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Premiership flag",
+      "Premiership pennant"
+     ],
+     "line": "The flag, as footy fans call a premiership. The cup comes with it, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Little Brown Jug",
@@ -1296,6 +1307,21 @@
      "line": "A race more than a trophy, though the name sounds like one. The deep is being lenient."
     }
    ]
+  },
+  {
+   "answer": "AFL Rising Star",
+   "aliases": [
+    "Rising Star",
+    "NAB Rising Star",
+    "Ron Evans Medal"
+   ],
+   "tier": 4,
+   "lore": "The AFL's award for its best young player, given since 1993."
+  },
+  {
+   "answer": "Johnny Warren Medal",
+   "tier": 4,
+   "lore": "The A-League's award for its best player of the season."
   },
   {
    "answer": "Anglo-Italian Cup",
@@ -2571,6 +2597,39 @@
    ]
   },
   {
+   "answer": "Joe Marston Medal",
+   "tier": 5,
+   "lore": "Given to the best player of the A-League grand final."
+  },
+  {
+   "answer": "Golden Eagle",
+   "tier": 5,
+   "lore": "A Rosehill race for four-year-olds, first run in 2019.",
+   "lenient": [
+    {
+     "line": "A race more than a trophy, though the name sounds like one. The deep is being lenient."
+    }
+   ]
+  },
+  {
+   "answer": "Sydney Cup",
+   "tier": 5,
+   "lore": "The cup for Randwick's two-mile race each autumn."
+  },
+  {
+   "answer": "Doomben Cup",
+   "tier": 5,
+   "lore": "The cup for a Brisbane race run each May."
+  },
+  {
+   "answer": "Garland of Roses",
+   "aliases": [
+    "Blanket of roses"
+   ],
+   "tier": 5,
+   "lore": "The blanket of more than 400 red roses laid over the Kentucky Derby winner."
+  },
+  {
    "answer": "Doggett's Coat and Badge",
    "tier": 6,
    "lore": "First rowed on the Thames in 1715. The winner still gets a waterman's red coat with a silver badge."
@@ -2637,7 +2696,8 @@
     "Super Netball",
     "Suncorp Super Netball",
     "AFLW",
-    "NRLW"
+    "NRLW",
+    "KFC Big Bash"
    ],
    "reason": "That's the league. Name its trophy."
   },
@@ -2723,7 +2783,8 @@
    "aliases": [
     "Super Bowl ring",
     "World Series ring",
-    "NBA ring"
+    "NBA ring",
+    "Ring"
    ],
    "reason": "Every champion gets one. Name a trophy."
   },
@@ -2744,7 +2805,10 @@
     "Emmy",
     "Grammy",
     "Golden Globe",
-    "Palme d'Or"
+    "Palme d'Or",
+    "Logie",
+    "Gold Logie",
+    "Logies"
    ],
    "reason": "That's for films. The deep doesn't do acting."
   },
@@ -2755,7 +2819,11 @@
     "Plate",
     "Shield",
     "Belt",
-    "Trophy cabinet"
+    "Trophy cabinet",
+    "MVP",
+    "Loving cup",
+    "World title belt",
+    "Title belt"
    ],
    "reason": "Name one in particular."
   },
@@ -2798,13 +2866,60 @@
     "Grand National",
     "Indianapolis 500",
     "Indy 500",
-    "Daytona 500"
+    "Daytona 500",
+    "Stawell Gift",
+    "Doncaster Mile",
+    "Doncaster Handicap",
+    "Stradbroke Handicap",
+    "Magic Millions",
+    "Inglis Millennium",
+    "Kosciuszko",
+    "Thousand Guineas",
+    "Crown Oaks",
+    "VRC Oaks",
+    "Australian Derby",
+    "Victoria Derby",
+    "AJC Derby"
    ],
    "reason": "That's the race. Name the trophy its winner takes home."
   },
   {
    "answer": "Grand Final trophy",
    "reason": "Which grand final? The AFL and the NRL each lift a trophy of their own."
+  },
+  {
+   "answer": "Olympic torch",
+   "aliases": [
+    "Olympic flame",
+    "Olympic cauldron"
+   ],
+   "reason": "Carried to light the flame, not won."
+  },
+  {
+   "answer": "Phar Lap",
+   "aliases": [
+    "Winx",
+    "Makybe Diva",
+    "Black Caviar",
+    "Secretariat",
+    "Frankel",
+    "Seabiscuit",
+    "Red Rum"
+   ],
+   "reason": "A racehorse, not a trophy, though it won plenty."
+  },
+  {
+   "answer": "Archibald Prize",
+   "aliases": [
+    "Archibald",
+    "Walkley Award",
+    "Walkley",
+    "Nobel Prize",
+    "Booker Prize",
+    "Miles Franklin Award",
+    "Pulitzer Prize"
+   ],
+   "reason": "A prize, but not for sport."
   }
  ],
  "section": "Stats in life"
