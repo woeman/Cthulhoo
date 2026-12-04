@@ -1,0 +1,108 @@
+id: animals-with-whiskers
+text: Name an animal with whiskers.
+category: nature
+flavor: Something in the black water is feeling its way toward you, one twitching bristle at a time.
+rules: Any animal with obvious whiskers on its face, wild or tame, by its everyday name.
+---
+1 Cat | Cats | Kitten | Kitty | Kittens | Pussycat | Moggy | Kat
+1 Dog | Dogs | Puppy | Pup | Doggo | Pooch | Dogg
+1 Mouse | Mice | Mous | Mouses
+1 Rat | Rats | Ratt
+1 Rabbit | Rabbits | Bunny | Bunnies | Rabit | Rabbet
+1 Seal | Seals | Sea lion | Sea lions | Fur seal
+1 Lion | Lions | Lioness | Lyon
+1 Tiger | Tigers | Tyger | Tigre
+1 Walrus | Walruses | Walrass | Wallrus
+1 Otter | Otters | Sea otter | River otter | Ottar
+2 Leopard | Leopards | Lepard | Leapord
+2 Cheetah | Cheetahs | Cheeta | Cheetha
+2 Jaguar | Jaguars | Jagwar
+2 Lynx | Bobcat | Lynxes
+2 Cougar | Puma | Mountain lion | Panther
+2 Snow leopard
+2 Hamster | Hamsters | Hampster | Hamstar
+2 Guinea pig | Guinea pigs | Cavy | Guinnea pig | Ginny pig
+2 Gerbil | Gerbils | Jerbil
+2 Squirrel | Squirrels | Squirel | Squrrel
+2 Chipmunk | Chipmunks
+2 Beaver | Beavers
+2 Hare | Hares | Jackrabbit
+2 Fox | Foxes | Red fox | Arctic fox | Fennec fox | Fennec
+2 Wolf | Wolves | Grey wolf | Woolf
+2 Raccoon | Racoon | Raccoons | Racoons
+2 Possum | Opossum | Possums | Ringtail possum | Brushtail possum
+2 Koala | Koalas | Koala bear
+2 Kangaroo | Wallaby | Roo
+2 Wombat | Wombats
+2 Quoll | Quolls
+2 Bandicoot | Bilby
+2 Tasmanian devil | Tassie devil | Devil
+2 Catfish | Cat fish
+2 Carp | Koi | Goldfish | Barbel
+2 Sturgeon
+2 Manatee | Sea cow | Dugong | Manatees
+2 Hedgehog | Hedgehogs
+2 Ferret | Ferrets | Stoat | Weasel | Mink | Polecat
+2 Badger | Badgers | Honey badger
+2 Meerkat | Meerkats | Mongoose
+2 Chinchilla | Chinchillas | Chinchila
+2 Degu | Degus
+2 Porcupine | Porcupines
+2 Bear | Bears | Polar bear | Grizzly bear | Brown bear | Black bear
+2 Panda | Red panda | Giant panda
+2 Elephant | Elephants
+2 Pig | Pigs | Hog | Piglet
+2 Horse | Horses | Pony
+2 Goat | Goats | Billy goat
+2 Shrew | Shrews
+2 Mole | Moles | Star-nosed mole
+2 Vole | Voles
+2 Lemming | Lemmings
+2 Dormouse | Dormice
+2 Capybara | Capybaras | Capybarra
+2 Monkey | Monkeys | Marmoset | Tamarin | Emperor tamarin
+2 Hyena | Hyaena | Hyenas
+2 Jackal | Coyote | Dingo
+2 Ocelot | Serval | Caracal
+2 Leopard seal | Elephant seal | Harbour seal | Harp seal
+3 Aardvark
+3 Marten | Pine marten
+3 Wolverine
+3 Wild boar
+3 Tapir
+3 Muskrat
+3 Nutria | Coypu
+3 Water rat | Rakali
+3 Agouti
+3 Paca
+3 Mara | Patagonian mara
+3 Pika
+3 Marmot | Groundhog | Woodchuck
+3 Prairie dog
+3 Gopher
+3 Kinkajou
+3 Coati
+3 Binturong | Bearcat
+3 Civet
+3 Genet
+3 Fossa
+3 Clouded leopard
+3 Margay
+3 Sand cat
+3 Pallas's cat | Manul
+3 Fishing cat
+3 Jaguarundi
+3 Loach | Weather loach
+3 Goatfish | Red mullet
+3 Bat | Bats
+3 Sugar glider
+3 Antechinus
+3 Numbat
+3 Dunnart
+3 Lemur
+3 Aye-aye
+3 Tarsier
+6 Bearded seal :: A big Arctic seal with a famously thick, curly bushy moustache of whiskers, which it sweeps along the seabed to find clams and crabs.
+x Snake | Lizard | Frog :: No whiskers on those smooth or scaly faces.
+x Bird | Chicken | Parrot :: Feathers, not whiskers.
+x Spider | Ant | Butterfly :: Bugs have feelers and hairs, but not true whiskers.

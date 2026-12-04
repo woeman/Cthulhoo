@@ -1,0 +1,126 @@
+id: fast-food-menu-items
+text: Name a famous menu item from a fast-food chain.
+category: food
+flavor: Order at the counter, collect at window two. The kitchen below was frying before the first franchise.
+rules: Any named item off the menu of a big fast-food chain, such as a burger, wrap, side, dessert or meal deal.
+---
+1 Big Mac | Bigmac | Big Mack | Big Macs
+1 Happy Meal | Happy Meals | Happymeal
+1 Whopper | Whoppers | Woppa | Whoppa | Wopper
+1 Chicken McNuggets | McNuggets | Nuggets | Chicken nuggets | Mcnuggets | Mc Nuggets
+1 McFlurry | Mcflurry | Mc Flurry | McFlurries
+1 Quarter Pounder | Quarter Pounder with Cheese | QP | Quarterpounder | Royale with cheese
+1 Zinger burger | Zinger | Zinger Burger | Zingers
+1 Fries | French fries | Chips | Large fries | Maccas fries | Hot chips
+1 Filet-O-Fish | Filet o Fish | Fillet o fish | Fish burger | Filet-o-fish
+1 Footlong | Foot long | Subway footlong | Sub | Subway sub
+2 Cheeseburger | Cheese burger | Double cheeseburger | Double cheese burger
+2 McChicken | Mc Chicken | McChicken burger
+2 Hash brown | Hash browns | Hashbrown | Hashbrowns
+2 Egg McMuffin | McMuffin | Bacon and egg McMuffin | Sausage McMuffin | Mcmuffin
+2 Hotcakes | McGriddle | McGriddles | Hot cakes
+2 Apple pie | Hot apple pie | Baked apple pie | Maccas apple pie
+2 Sundae | Hot fudge sundae | Caramel sundae | Strawberry sundae
+2 Soft serve | Soft-serve cone | Cone | Ice cream cone | Kids cone
+2 Thickshake | Thick shake | Milkshake | Shake
+2 McCafé | McCafe | Mccafe
+2 Big Breakfast | Big Brekkie | Big breakfast
+2 Original Recipe | Original Recipe chicken | Bucket of chicken | KFC bucket | Bucket | Family bucket | Variety bucket
+2 Popcorn chicken | Popcorn Chicken
+2 Hot and Spicy | Hot & Spicy chicken | Hot n spicy
+2 Wicked Wings | Wicked wings | Hot wings
+2 Tenders | Chicken tenders | Crispy strips | Strips | Chicken strips
+2 KFC Twister | Twister | Twisters
+2 Zinger Box | Tower Burger | Tower | Tower Box
+2 Gravy | KFC gravy | Potato and gravy | Mashed potato and gravy | Potato & gravy | Mash and gravy
+2 Coleslaw | Slaw | Cole slaw | Coleslaw salad
+2 Corn cob | Corn | Corn on the cob | Cob of corn
+2 Krushers | Krusher | KFC Krusher
+2 Double Down | Double down
+2 Whopper Junior | Whopper Jr | Whopper Jnr
+2 Rodeo Burger | Rodeo
+2 Bacon King | Bacon Deluxe | Bacon King burger
+2 Onion rings | Onion ring
+2 Chicken Royale | Chicken Royal
+2 Cheesy fries | Loaded fries | Cheese fries | Bacon cheese fries
+2 Frosty | Wendy's Frosty
+2 Baconator | Baconater
+2 Crunchwrap Supreme | Crunchwrap | Crunch wrap
+2 Doritos Locos Tacos | Doritos Locos | Dorito taco | Doritos taco
+2 Chalupa | Chalupas
+2 Quesadilla | Quesadillas | Cheese quesadilla
+2 Burrito | Bean burrito | Burritos | Burrito bowl | Bowl
+2 Nachos | Nachos BellGrande | Nachos Bell Grande | Nachos Supreme
+2 Taco | Tacos | Crunchy taco | Soft taco
+2 Meatball Marinara | Meatball sub | Meatball Marinara sub
+2 Italian BMT | BMT
+2 Sweet Onion Chicken Teriyaki | Chicken teriyaki sub | Teriyaki sub
+2 Subway cookie | Cookies | Cookie | Chocolate chip cookie
+2 Pepperoni pizza | Supreme pizza | Meat Lovers | Meat lovers pizza | Hawaiian pizza | Margherita | Cheese pizza
+2 Garlic bread | Cheesy garlic bread | Garlic knots
+2 Stuffed crust | Stuffed crust pizza
+2 Peri-peri chicken | Peri peri chicken | Nando's chicken | Flame-grilled chicken | Butterfly chicken | Quarter chicken | Half chicken
+2 Peri chips | Peri-peri chips | Peri Chips
+2 Rooster roll | Rooster Roll | Red Rooster roll
+2 Hot dog | Hotdog | Corn dog | Chilli dog
+2 Chicken sandwich | Chick-fil-A sandwich | Spicy chicken sandwich | Chicken burger
+2 Waffle fries | Waffle Fries
+2+ Double-Double / Double Double | Animal Style / Animal fries / Animal style fries
+2 ShackBurger | Shack Burger | Shake Shack burger
+2 Jumbo Jack | Jumbo jack
+2 Curly fries | Curly Fries
+2 Pumpkin spice latte | PSL | Pumpkin Spice Latte
+2 Frappuccino | Frappucino | Frap | Frappe
+2 Timbits | Tim Bits
+2 Iced Capp | Ice cap | Iced cap
+2 Glazed doughnut | Original Glazed | Krispy Kreme glazed | Glazed donut
+2 Munchkins | Donut holes | Doughnut holes
+2 Blizzard | Dairy Queen Blizzard | DQ Blizzard
+2 Dilly Bar | Dilly bar
+2 McSpicy | Mc Spicy
+2 McFeast | Mc Feast
+2 McRib | Mc Rib | McRibs
+2 McPlant | Mc Plant
+2 McCrispy | Mc Crispy | McCrispy burger
+2 Chicken McWrap | McWrap | Wrap
+2 Fish and chips | Fish n chips
+2 Combo | Combo meal | Value meal | Meal deal | Extra value meal | Large meal | Upsized meal
+2 Kids meal | Kids' meal | King Jr meal | Kids Meal
+2 Dipping sauce | Sweet and sour sauce | Big Mac sauce | Special sauce | Barbecue sauce | BBQ sauce | Ranch | Chick-fil-A sauce
+3 Mighty Angus | Angus Burger | Angus
+3 Mega Feast | Mega feast
+3 Brekkie Wrap | Brekky wrap | Breakfast wrap
+3 Fruit bag | Apple slices | Apple bag | Carrot sticks
+3 Chicken Big Mac
+3 Big Tasty
+3 Double Quarter Pounder | Double QP
+3 Big N' Tasty | Big N Tasty
+3 Arch Deluxe
+3 McDLT
+3 Mac Snack Wrap | Snack Wrap | Snack wraps
+3 Original Fillet Burger | Fillet Burger
+3 Famous Bowl | KFC Famous Bowl
+3 Cinnamon Twists | Cinnamon twists
+3 Mexican Pizza | Mexican pizza
+3 Baja Blast | Mountain Dew Baja Blast
+3 Gordita Crunch | Cheesy Gordita Crunch | Gordita
+3 Cinnabon Delights | Cinnabon | Cinnabon roll | Cinnamon roll
+3 Pretzel | Auntie Anne's pretzel | Soft pretzel
+3 Orange Chicken | Panda Express orange chicken
+3 Chicken Mayo | Chicken mayo burger
+3 Ultimate Double Whopper | Double Whopper | Triple Whopper
+3 Impossible Whopper | Plant-based Whopper | Rebel Whopper | Veggie Whopper
+3 Chicken Fries | Chicken fries
+3 Hershey's Sundae Pie | Sundae pie
+3 Chocolate Dipped Cone | Dipped cone | Choc dip cone | Chocolate dip cone
+3 Biscuits and gravy | Biscuit | Sausage biscuit | Chicken biscuit
+3 Croissan'wich | Croissanwich
+3 Spicy Italian | Subway Club | Steak and cheese | Tuna sub | Veggie Delite | Cold cut combo
+3 Pizza Hut Big New Yorker | Big New Yorker
+3 P'Zone | Pzone
+3 Cinnamon sticks | Cinna sticks | Cinnastix
+3 Lava cake | Choc lava cake | Chocolate lava cake | Molten lava cake
+2 Frozen Coke | Frozen Fanta | Slushie | Slurpee | Frozen drink | Frozen Coke slushie
+3 Shamrock Shake | Shamrock shake
+6 Hula Burger | Hula burger :: McDonald's 1963 meat-free burger for Lent: a slice of grilled pineapple and cheese on a bun. It lost a sales contest to the Filet-O-Fish.
+2~ Burger | Hamburger | Chicken | Pizza :: Every chain sells one, so the deep wanted a name off the board. It takes it anyway.

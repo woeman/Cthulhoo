@@ -1,0 +1,92 @@
+id: historical-nicknames
+text: Name a famous nickname of a person from history.
+category: history
+flavor: Sailors and soldiers always gave their leaders new names. The deep has one for every captain it has kept.
+rules: Any well-known nickname or title-name of a real historical figure, such as "the Great" or "the Iron Lady", with or without the person's name.
+---
+1 The Iron Lady | Iron Lady | Margaret Thatcher
+1 Richard the Lionheart | Lionheart | Richard Lionheart | Coeur de Lion | Richard the Lion Heart | Richard the Lion-Heart
+1 Alexander the Great | Alexander | Alexandar the Great
+1 William the Conqueror | The Conqueror
+1 Bloody Mary | Mary I | Mary Tudor
+1 The Virgin Queen | Virgin Queen | Gloriana | Good Queen Bess | Elizabeth I
+1 Peter the Great | Peter the First
+1 Catherine the Great | Katherine the Great | Catherine II
+1 Honest Abe | Abe Lincoln | The Great Emancipator | Abraham Lincoln
+1 Ivan the Terrible | Ivan IV | Ivan Grozny
+2 Alfred the Great | King Alfred
+2 Frederick the Great | Old Fritz | Der Alte Fritz
+2 The Sun King | Sun King | Louis XIV | Le Roi Soleil
+2 The Iron Duke | Iron Duke | Duke of Wellington
+2 The Maid of Orleans | Maid of Orleans | Joan of Arc | La Pucelle
+2 Vlad the Impaler | Dracula | Vlad Dracula | Vlad III
+2 Attila the Hun | Scourge of God | Attila
+2 Erik the Red | Eric the Red
+2 Leif the Lucky | Leif Erikson | Leif Ericson
+3 Ethelred the Unready | Æthelred the Unready | Aethelred the Unready
+2 Edward the Confessor
+3+ Charles the Bald | Pepin the Short | Charles the Fat
+2 Harald Bluetooth | Bluetooth
+2 Charlemagne | Charles the Great | Carolus Magnus
+3 Suleiman the Magnificent | Suleiman | Lawgiver
+2 Lady with the Lamp | The Lady with the Lamp | Florence Nightingale
+2 The King | The King of Rock and Roll | King of Rock 'n' Roll | Elvis | Elvis Presley
+2 The Greatest | Muhammad Ali | The Louisville Lip
+2 The Little Corporal | Little Corporal | Napoleon | Boney
+2 Old Hickory | Andrew Jackson
+2 Tricky Dicky | Tricky Dick | Richard Nixon
+2 The Bard | Bard of Avon | The Bard of Avon | Shakespeare
+2 The Iron Chancellor | Iron Chancellor | Bismarck | Otto von Bismarck
+2 The Desert Fox | Desert Fox | Rommel | Erwin Rommel
+2 The Red Baron | Red Baron | Manfred von Richthofen
+2 Bonnie Prince Charlie | The Young Pretender | Young Pretender | Charles Edward Stuart
+2 The Old Pretender | James Francis Edward Stuart
+2 Mad King George | Farmer George | George III
+2 Lawrence of Arabia | T. E. Lawrence
+2 Calamity Jane | Martha Jane Canary
+2 Buffalo Bill | William Cody | Buffalo Bill Cody
+2 Billy the Kid | William Bonney | Henry McCarty
+2 Wild Bill Hickok | Wild Bill
+2 Typhoid Mary | Mary Mallon
+2 Babe Ruth | The Bambino | The Sultan of Swat
+2 The Don | Don Bradman | Bradman | The Boy from Bowral
+2 Bapu | Mahatma | Mahatma Gandhi | Father of the Nation
+2 Madiba | Nelson Mandela | Tata
+2 Ike | Dwight Eisenhower
+2 JFK | Jack Kennedy | John F. Kennedy
+2 FDR | Franklin Roosevelt
+2 Teddy | Teddy Roosevelt | The Rough Rider | Theodore Roosevelt
+2 Winnie | The British Bulldog | British Bulldog | Winston Churchill
+2 Iron Mike | Mike Tyson
+2 The Kingmaker | Warwick the Kingmaker | Richard Neville
+2 Hammer of the Scots | Edward I | Longshanks
+2 Braveheart | William Wallace
+2 The Black Prince | Black Prince | Edward of Woodstock
+2 Good King Wenceslas | Wenceslas
+3 Henry the Navigator | Prince Henry the Navigator
+3+ Louis the Pious | Philip the Fair | Philip the Good | John the Fearless | Charles the Bold
+3 Basil the Bulgar Slayer | Bulgar Slayer
+3+ Pedro the Cruel | Alfonso the Wise | Ferdinand the Catholic
+3 Robert the Bruce | The Bruce
+3 Ivan the Great
+3 Constantine the Great
+3 Cnut the Great | Canute | Knut the Great | King Canute
+3+ Herod the Great | Pompey the Great | Ramesses the Great | Cyrus the Great | Akbar the Great
+3+ Sitting Bull | Crazy Horse
+3+ Butch Cassidy | The Sundance Kid / Sundance Kid
+3+ Captain Thunderbolt | Captain Moonlite | Mad Dog Morgan
+3 Stonewall Jackson | Stonewall
+3 Black Jack Pershing | Black Jack
+3 Old Blood and Guts | George Patton
+3 The Swedish Nightingale | Jenny Lind
+3 The Divine Sarah | Sarah Bernhardt
+3 The Little Sparrow | Edith Piaf | La Môme
+3 The Maid of Norway | Margaret, Maid of Norway
+3 John Lackland | Lackland | Softsword
+3 The Hanging Judge | Judge Jeffreys
+3 Uncle Joe | Joseph Stalin
+4+ Charles the Mad | Louis the Fat | Pepin the Hunchback | Ivar the Boneless | Sweyn Forkbeard / Forkbeard
+6 Harold Harefoot :: Harold I of England, son of King Cnut, was so nicknamed for his speed and skill at hunting.
+x Captain America | Iron Man | Superman | Batman :: A comic book hero, not a figure from history.
+x King | Queen | Emperor | President | General :: That is a title, not a nickname.
+x Nickname :: The deep wants an actual nickname.

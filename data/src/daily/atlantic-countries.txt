@@ -1,0 +1,74 @@
+id: atlantic-countries
+text: Name a country with a coastline on the Atlantic Ocean.
+category: geography
+flavor: The Atlantic is wide, grey and cold, and full of old wrecks. It keeps secrets from four continents.
+rules: Any country with a coast on the Atlantic Ocean, counting its Caribbean Sea and Gulf of Mexico parts.
+---
+1 United States | USA | US | America | United States of America
+1 Canada | Kanada
+1 United Kingdom | UK | Britain | Great Britain | England | Scotland | Wales | Northern Ireland
+1 Ireland | Eire | Republic of Ireland | Irland
+1 France | Frace
+1 Spain | Espana | España
+1 Portugal | Portugul
+1 Brazil | Brasil
+1 Argentina | Argentinia | Argintina
+1 Iceland | Ísland
+2 Norway | Norge
+2 Morocco | Morroco | Marocco
+2 South Africa | RSA
+2 Mexico | México
+2 Uruguay | Uraguay
+2 Venezuela | Venezuala
+2 Colombia | Columbia
+2 Cuba
+2 Jamaica | Jamacia
+2 Bahamas | The Bahamas
+2 Nigeria | Nigera
+2 Ghana | Gana
+2 Senegal | Senagal
+2 Angola
+2 Namibia | Nambia
+2 Haiti | Hayti
+2 Dominican Republic | DR | Dominican Rep
+2 Barbados | Barbadoes
+2 Trinidad and Tobago | Trinidad | Tobago
+2 Cameroon | Cameroun
+2 Ivory Coast | Côte d'Ivoire | Cote d'Ivoire | Cote dIvoire
+2 Liberia
+2 Sierra Leone | Sierra Leon
+2 Mauritania | Mauretania
+2 Guyana | Guyanna
+2 Suriname | Surinam
+2 Panama
+2 Costa Rica
+2 Nicaragua
+2 Honduras
+2 Belize
+2 Guatemala | Guatamala
+3 The Gambia | Gambia
+3 Guinea | Guinea-Conakry
+3 Guinea-Bissau | Guinea Bissau
+3 Togo
+3 Benin | Dahomey
+3 Equatorial Guinea
+3 Gabon
+3 Republic of the Congo | Congo | Congo-Brazzaville
+3 DR Congo | Democratic Republic of the Congo | DRC | Congo-Kinshasa | Zaire
+3 Cape Verde | Cabo Verde
+4 Chile :: Mostly a Pacific country, but its far southern tip reaches the Atlantic at the eastern mouth of the Strait of Magellan.
+6 São Tomé and Príncipe | Sao Tome and Principe | Sao Tome | São Tomé :: Two volcanic islands in the Gulf of Guinea, the second-smallest country in Africa, and once the biggest cocoa grower in the world.
+3 Grenada
+3 Saint Lucia | St Lucia
+3 Saint Vincent and the Grenadines | St Vincent
+3 Dominica
+3 Antigua and Barbuda | Antigua
+3 Saint Kitts and Nevis | St Kitts and Nevis | St Kitts
+4~ Greenland | Faroe Islands | Faroes :: Part of the Danish realm rather than a country of its own, but the Atlantic beats on it.
+4~ Western Sahara :: A disputed territory rather than a recognised country, but it has a long Atlantic shore.
+4~ French Guiana | Bermuda | Puerto Rico | Falkland Islands | Falklands | Saint Helena :: A territory rather than a full country, but on the Atlantic. The deep allows it.
+4~ Netherlands | Holland | Belgium | Germany | Denmark | Sweden :: Its coast is on the North Sea or the Baltic, an arm of the Atlantic. Close enough for the deep.
+x Italy | Greece | Egypt | Turkey | Croatia | Libya :: Its coasts face the Mediterranean, not the open Atlantic.
+x Peru | Ecuador | Australia | Japan | New Zealand :: That country faces the Pacific.
+x Paraguay | Bolivia | Switzerland | Austria | Mali | Niger :: Landlocked, with no coast at all.
+x Country | Atlantic | Ocean | Coast :: The deep wants a country by name.

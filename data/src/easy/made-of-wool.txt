@@ -1,0 +1,63 @@
+id: made-of-wool
+text: Name something that can be made of wool.
+category: science
+flavor: Sheep grow it, people knit it, and sailors once swore by wool jumpers that stayed warm even when soaked.
+rules: Any clothing, item or material often made from wool, from sheep or from goats, alpacas and other woolly animals.
+---
+1 Jumper | Jumpers | Sweater | Sweaters | Pullover | Woolly jumper | Jumpa
+1 Scarf | Scarves | Scarfs | Scarve
+1 Beanie | Beanies | Woolly hat | Bobble hat | Toque | Tuque
+1 Socks | Sock | Woolly socks | Bed socks
+1 Gloves | Glove | Mittens | Mitten | Mitts
+1 Blanket | Blankets | Throw | Wool blanket
+1 Cardigan | Cardigans | Cardi | Cardy | Cardie
+1 Rug | Rugs | Carpet | Carpets | Mat
+1 Coat | Coats | Overcoat | Duffel coat | Duffle coat | Peacoat | Pea coat | Trench coat
+1 Suit | Suits | Wool suit | Blazer
+2 Ugg boots | Uggs | Ugg | Ug boots | Sheepskin boots :: Made of sheepskin with the wool still on.
+2 Doona | Quilt | Duvet | Wool quilt | Underlay | Mattress topper
+2 Felt | Felt hat | Fedora | Akubra :: Many hats like these are made from pressed felt.
+2 Yarn | Knitting yarn | Wool ball | Ball of wool | Knitting | Crochet
+2 Tartan | Kilt | Kilts | Plaid
+2 Tweed | Tweed jacket | Harris Tweed
+2 Cashmere | Cashmere jumper
+2 Merino | Merino wool | Merino top | Thermal | Thermals | Base layer
+2 Poncho | Shawl | Cape | Wrap | Pashmina
+2 Balaclava | Ski mask
+2 Leg warmers | Legwarmers | Arm warmers
+2 Earmuffs | Ear muffs
+2 Dressing gown | Bathrobe | Robe
+2 Slippers | Slipper
+2 Skirt | Pleated skirt | Trousers | Pants | Wool trousers
+2 Dress | Wool dress
+2 School jumper | School uniform
+2 Toy | Teddy | Teddy bear | Knitted toy | Soft toy
+2 Tea cosy | Tea cozy | Egg cosy
+2 Tapestry | Wall hanging | Embroidery | Cross-stitch
+2 Pompom | Pom-pom | Pompoms | Pom pom
+2 Insulation | Wool insulation | Roof insulation
+2 Tennis ball felt | Tennis ball | Pool table felt | Billiard cloth :: The felt covering is traditionally wool.
+2 Saddle blanket | Saddle cloth | Horse rug
+2 Footy jumper | Guernsey | Football jumper | Footy guernsey
+2 Cricket jumper | Cable-knit jumper | Cable knit
+2 Fisherman's jumper | Aran jumper | Aran sweater
+2 Bed spread | Bedspread | Throw rug
+2 Cushion | Cushions | Pillow stuffing
+2 Mohair | Angora | Alpaca | Alpaca wool | Llama wool
+2 Wool pellets | Dryer balls | Wool dryer balls
+3 Persian rug | Persian carpet | Kilim | Oriental rug
+3 Fez | Beret
+3 Headscarf | Head scarf
+3 Fair Isle jumper | Fair Isle
+3 Shetland jumper | Shetland wool
+3 Sheepskin | Lambswool | Lambskin | Fleece :: The real fleece, straight off the sheep.
+3 Darning | Darned socks
+3 Stockings | Tights | Hose
+3 Wool wash | Mop | Wool mop
+3 Piano hammers :: The hammers inside a piano are covered with tightly packed wool felt.
+3 Bagpipe cover | Sporran
+3 Bushman's swag | Swag | Bluey
+6 Bayeux Tapestry :: The famous 70-metre story of the Norman conquest is really embroidery: coloured wool stitched onto linen.
+x Cotton | Silk | Polyester | Nylon | Leather | Denim :: That is a different material.
+x Sheep | Lamb | Ram | Alpaca farm :: That is where wool comes from. What is made of it?
+x Wool | Material | Fabric :: The deep wants a particular thing.

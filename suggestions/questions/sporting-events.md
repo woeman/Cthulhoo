@@ -1,0 +1,338 @@
+# Name a famous sporting event.
+
+Question id: `sporting-events` · category: sport · source: `data/daily-more.json`
+
+Rules: Any regular, named sporting competition, tournament, race or match that is famous, past or present.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (305 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Olympics — Olympic Games | Summer Olympics | Olimpics | Olympic | Olympiad
+- World Cup — FIFA World Cup | Football World Cup | Soccer World Cup | Wold Cup
+- Super Bowl — Super Bowl Sunday
+- Melbourne Cup — Melb Cup | The race that stops a nation | Melborne Cup
+- Wimbledon — Wimbeldon | Wimbledon Championships | The Championships
+- AFL Grand Final — Grand Final | VFL Grand Final | Footy Grand Final | The Granny
+- Tour de France — Le Tour | Tour de Franse
+- State of Origin — Origin | Rugby League State of Origin
+- The Ashes — Ashes Series | Ashes Test
+- Australian Open — Aus Open | AO | Australian Open Tennis
+
+### Tier 2: common (55)
+
+- Commonwealth Games — Comm Games | Empire Games
+- Winter Olympics — Winter Olympic Games | Winter Games
+- Paralympics — Paralympic Games | Paralympic | Paraolympics
+- Boxing Day Test — Boxing Day | Boxing Day Cricket
+- Cricket World Cup — ICC World Cup | ODI World Cup
+- T20 World Cup — Twenty20 World Cup | T20 World Cup Cricket
+- Rugby World Cup — Rugby Union World Cup | Webb Ellis Cup
+- Rugby League World Cup
+- NRL Grand Final — Rugby League Grand Final
+- Bathurst 1000 — Bathurst | Bathurst 500 | The Great Race | Mount Panorama
+- Australian Grand Prix — Melbourne Grand Prix | Aussie Grand Prix | Albert Park Grand Prix
+- Monaco Grand Prix — Monaco | Monte Carlo Grand Prix
+- Indy 500 — Indianapolis 500
+- Daytona 500
+- 24 Hours of Le Mans — Le Mans | Le Mans 24 Hour | Le Mans 24 Hours
+- Formula One — F1 | F1 World Championship | Grand Prix
+- US Open — US Open Tennis | US Open Golf
+- French Open — Roland Garros
+- The Masters — US Masters | Augusta Masters | Masters Tournament
+- The Open — British Open | Open Championship
+- Ryder Cup
+- Kentucky Derby
+- Grand National — Aintree Grand National
+- Royal Ascot — Ascot
+- Epsom Derby — The Derby
+- Cox Plate
+- Golden Slipper
+- Sydney to Hobart — Sydney to Hobart Yacht Race | Sydney-Hobart
+- America's Cup
+- Stanley Cup — Stanley Cup Final
+- World Series — Baseball World Series
+- NBA Finals — NBA Final
+- March Madness — NCAA Tournament
+- Champions League — UEFA Champions League | Champions League Final | European Cup
+- FA Cup — FA Cup Final
+- Euros — European Championship | UEFA Euro | Euro Championships | Euro 2024
+- Copa America
+- Women's World Cup — FIFA Women's World Cup
+- Six Nations — Six Nations Championship | Five Nations
+- Bledisloe Cup — Bledisloe
+- Boston Marathon
+- London Marathon
+- New York Marathon — New York City Marathon | NYC Marathon
+- City2Surf — City to Surf
+- Wrestlemania
+- Stawell Gift — Stawell
+- Davis Cup
+- Big Bash — Big Bash League | BBL
+- IPL — Indian Premier League
+- Super Rugby
+- Netball World Cup
+- World Athletics Championships — World Championships | Athletics World Championships
+- X Games — Winter X Games
+- Pipeline Masters — Pipe Masters
+- Bells Beach — Rip Curl Pro | Bells Beach Classic
+
+### Tier 3: known to fans (188)
+
+- Brownlow — Brownlow Medal | Brownlow Medal Count
+- Dally M — Dally M Medal
+- Anzac Day match — Anzac Day Clash | Anzac Day Test
+- Magic Round
+- Gather Round
+- Dreamtime at the G — Dreamtime Match
+- Showdown — SANFL Grand Final
+- Western Derby
+- Caulfield Cup
+- Victoria Derby — VRC Derby
+- Spring Racing Carnival — Spring Carnival
+- The Everest
+- Doncaster Mile — Doncaster
+- Queensland Derby
+- Perth Cup
+- Wellington Cup
+- Japan Cup
+- Dubai World Cup
+- Prix de l'Arc de Triomphe — Arc de Triomphe | The Arc
+- Cheltenham Festival — Cheltenham | Cheltenham Gold Cup
+- Breeders' Cup
+- Belmont Stakes
+- Preakness Stakes — Preakness
+- Hopman Cup
+- United Cup
+- Billie Jean King Cup — Fed Cup
+- Laver Cup
+- ATP Finals
+- Brisbane International
+- Adelaide International
+- Queen's Club Championships — Queens Club
+- Indian Wells
+- Miami Open
+- Italian Open — Rome Masters
+- Madrid Open
+- US PGA Championship — PGA Championship | USPGA
+- Players Championship — The Players
+- Australian Open Golf
+- Presidents Cup
+- Solheim Cup
+- Australian Masters
+- Tour Down Under — Santos Tour Down Under
+- Giro d'Italia — Giro
+- Vuelta a España — Vuelta
+- Paris-Roubaix
+- Milan-San Remo
+- Tour of Flanders
+- World Rally Championship — WRC
+- Dakar Rally — Paris-Dakar | Paris Dakar Rally
+- Isle of Man TT — TT Races | Isle of Man Tourist Trophy
+- MotoGP — Australian Motorcycle Grand Prix | Phillip Island MotoGP
+- Adelaide 500 — Clipsal 500
+- Gold Coast 600 — Gold Coast Indy | Indy 300
+- Supercars — Supercars Championship | V8 Supercars
+- NASCAR — NASCAR Cup Series
+- British Grand Prix — Silverstone
+- Italian Grand Prix — Monza
+- Singapore Grand Prix
+- Las Vegas Grand Prix
+- Japanese Grand Prix — Suzuka
+- Belgian Grand Prix — Spa
+- Brazilian Grand Prix — Interlagos
+- Abu Dhabi Grand Prix
+- Le Tour Femmes — Tour de France Femmes
+- Pro Bowl
+- Rose Bowl
+- Army-Navy Game
+- Iditarod
+- Tour de Ski
+- Hahnenkamm — Kitzbühel
+- Four Hills Tournament — Vierschanzentournee
+- Vasaloppet
+- Holmenkollen
+- Ironman — Ironman World Championship | Kona Ironman | Hawaii Ironman
+- Coolangatta Gold
+- Nutri-Grain Ironman
+- World Surf League — WSL
+- Tokyo Marathon
+- Berlin Marathon
+- Chicago Marathon
+- Gold Coast Marathon
+- Melbourne Marathon
+- Sydney Marathon
+- Comrades Marathon
+- Marathon des Sables
+- Western States 100
+- Great North Run
+- Parkrun
+- Diamond League
+- Penn Relays
+- Millrose Games
+- Oxford and Cambridge Boat Race — Boat Race | University Boat Race
+- Henley Royal Regatta — Henley Regatta | Henley
+- Head of the Charles
+- King's Cup
+- Volvo Ocean Race — Ocean Race
+- Vendée Globe
+- Fastnet Race — Fastnet
+- Cowes Week
+- Sail GP
+- World Snooker Championship — The Crucible
+- World Darts Championship — PDC World Darts | Ally Pally
+- Masters Snooker
+- World Chess Championship
+- Chess Olympiad
+- Little League World Series
+- All-Star Game — NBA All-Star Game | MLB All-Star Game
+- Home Run Derby
+- Slam Dunk Contest — Dunk Contest
+- NBA Draft — NFL Draft | AFL Draft | The Draft
+- Thanksgiving football — Thanksgiving Day game
+- Monday Night Football
+- Club World Cup — FIFA Club World Cup
+- Europa League — UEFA Cup
+- Community Shield — Charity Shield
+- League Cup — Carabao Cup | EFL Cup
+- El Clásico — Clasico
+- Manchester Derby
+- North London Derby
+- Merseyside Derby
+- Old Firm — Old Firm Derby
+- Superclásico
+- Africa Cup of Nations — AFCON
+- Asian Cup — AFC Asian Cup
+- Gold Cup — CONCACAF Gold Cup
+- A-League Grand Final — A-League
+- Australia Cup — FFA Cup
+- Rugby Championship — Tri Nations
+- Heineken Cup — European Champions Cup | Champions Cup
+- Super League Grand Final
+- Challenge Cup
+- World Club Challenge
+- Hong Kong Sevens
+- World Sevens Series — SVNS | Sevens World Series
+- British and Irish Lions Tour — Lions Tour
+- Calcutta Cup
+- Sheffield Shield
+- County Championship
+- The Hundred
+- Frank Worrell Trophy
+- Border-Gavaskar Trophy
+- Chappell-Hadlee Trophy — Chappell Hadlee
+- Champions Trophy — ICC Champions Trophy
+- World Test Championship — WTC Final
+- Women's Ashes
+- WBBL — Women's Big Bash
+- AFLW Grand Final — AFLW
+- Super Netball — Suncorp Super Netball
+- Constellation Cup
+- NBL Grand Final — NBL
+- WNBA Finals
+- EuroBasket
+- FIBA World Cup — Basketball World Cup
+- Ice Hockey World Championships
+- Thomas Cup
+- Uber Cup
+- Sudirman Cup
+- All England Open — All England Badminton
+- World Table Tennis Championships
+- Volleyball Nations League
+- Arafura Games
+- Pacific Games
+- Asian Games
+- Pan American Games — Pan Am Games
+- Youth Olympics — Youth Olympic Games
+- Invictus Games
+- Special Olympics
+- Deaflympics
+- World Masters Games
+- Highland Games
+- Gaelic Football All-Ireland Final — All-Ireland Final | All Ireland
+- Calgary Stampede
+- Pamplona Bull Run — Running of the Bulls
+- Palio di Siena — Palio
+- Kokoda Challenge
+- Murray Marathon
+- Tough Mudder
+- Spartan Race
+- Bay to Breakers
+- Mr Olympia
+- World's Strongest Man
+- Royal Rumble
+- SummerSlam
+- Rumble in the Jungle
+- Thrilla in Manila
+- Fight of the Century
+- Miracle on Ice
+- Battle of the Sexes
+
+### Tier 4: obscure (50)
+
+- Golden Eagle
+- Hong Kong Cup
+- Stradbroke Handicap — Stradbroke
+- Sydney Cup
+- Adelaide Cup
+- Hobart Cup
+- Darwin Cup
+- Alice Springs Cup
+- Oakbank Easter Racing Carnival — Oakbank
+- Warrnambool May Racing Carnival — Warrnambool Grand Annual
+- Inter Dominion
+- Miracle Mile
+- Hunter Cup
+- Bay Sheffield
+- Burnie Gift
+- Armstrong 500
+- Sandown 500
+- Phillip Island 500
+- Bathurst 12 Hour
+- Targa Tasmania
+- Australian Safari
+- Finke Desert Race — Finke
+- Redex Trial
+- Australian Swimming Championships
+- Pan Pacific Championships — Pan Pacs
+- Duel in the Pool
+- World Aquatics Championships — World Swimming Championships
+- Rottnest Channel Swim
+- Pier to Pub — Lorne Pier to Pub
+- Surf Life Saving Championships — Aussies
+- Margaret River Pro
+- Snapper Rocks Pro — Quiksilver Pro
+- Mavericks — Mavericks Challenge
+- The Eddie — Eddie Aikau Invitational
+- Fiji Pro
+- Tahiti Pro — Teahupoo
+- J-Bay Open
+- Triple Crown of Surfing
+- Burton US Open
+- Dew Tour
+- Red Bull Rampage
+- Red Bull Cliff Diving
+- Red Bull Air Race
+- Crankworx
+- Melbourne to Warrnambool — Melbourne to Warrnambool Classic
+- Herald Sun Tour
+- Cadel Evans Great Ocean Road Race
+- Grafton to Inverell
+- Around the Bay
+- Hunger Games — Quidditch World Cup | Triwizard Tournament | Podrace | Boonta Eve Classic
+
+### Tier 6: rare jackpots (2)
+
+- Henley-on-Todd Regatta — Henley on Todd
+- Birdsville Cup — Birdsville Races
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Sport | Match | Game | Race | Final | Tournament | Trophy | Cup — "Which event? The deep wants its name."
+- Christmas | New Year's Eve | Easter — "A holiday, not a sporting event."

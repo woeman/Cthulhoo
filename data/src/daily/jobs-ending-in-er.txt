@@ -1,0 +1,232 @@
+id: jobs-ending-in-er
+text: Name a job whose title ends in "-er".
+category: misc
+flavor: Every trade down here ends the same way, in a long low murmur that trails off into the dark.
+rules: Any real job or trade whose usual name ends in the letters "er", past or present.
+---
+1 Teacher | Teecher | Teacha | Techer
+1 Baker | Bakr | Bayker
+1 Farmer | Farma | Famer
+1 Plumber | Plumer | Plummer | Plumba
+1 Lawyer | Lawer | Loyer | Lawya
+1 Builder | Bilder | Buildr
+1 Firefighter | Fire fighter | Firefigher | Fire-fighter
+1 Banker | Bankr
+1 Painter | Painta | Paintr | House painter
+1 Cleaner | Cleanr | Cleaning lady
+2 Carpenter | Carpinter | Carpentor | Carpender
+2 Butcher | Butchar | Bucher
+2 Gardener | Gardner | Gardiner | Gardenner
+2 Driver | Truck driver | Bus driver | Taxi driver | Delivery driver | Lorry driver | Train driver
+2 Writer | Writter
+2 Singer | Singa
+2 Dancer | Dancr | Danser
+2 Photographer | Fotographer | Photographor | Photgrapher
+2 Engineer | Enginer | Engineeer | Engeneer
+2 Officer | Police officer | Offcer | Ofiser
+2 Manager | Manger | Managr
+2 Bricklayer | Brickie | Brick layer | Bricklayr
+2 Labourer | Laborer | Labrer | Laborour
+2 Welder | Weldr
+2 Roofer | Roofa
+2 Programmer | Programer | Computer programmer
+2 Designer | Desginer | Graphic designer | Fashion designer
+2 Waiter | Waitr | Waita
+2 Footballer | Footy player | Football player | Soccer player
+2 Cricketer | Criketer | Crickter
+2 Shopkeeper | Shop keeper | Storekeeper | Store keeper
+2 Zookeeper | Zoo keeper | Zookeper
+2 Bookkeeper | Book keeper | Bookeeper
+2 Lifesaver | Life saver
+2 Hairdresser | Hair dresser | Hairdreser
+2 Dressmaker | Dress maker
+2 Shoemaker | Shoe maker | Cobbler
+2 Lecturer | Lectura | Lecterer
+2 Reporter | Reportr | Reportor
+2 Gamer | Pro gamer | Streamer
+2 Miner | Coal miner | Gold miner | Minor
+2 Fisher | Fisherwoman | Fisher woman
+2 Jeweller | Jeweler | Jewler
+2 Plasterer | Plastera | Plasterr
+2 Tiler | Tyler | Tile layer
+2 Brewer | Brewr
+2 Rapper | Rappa
+2 Drummer | Drumer
+2 Researcher | Reseacher | Reasearcher
+3 Grocer | Grosser | Greengrocer | Green grocer
+3 Interpreter | Interpretor
+3 Logger | Timber feller
+3 Courier driver | Courier | Couriar
+3 Gunner | Machine gunner
+3 Trucker | Truckie
+3 Barber | Barbar | Barbor
+3 Cooper | Barrel maker
+3 Tanner | Tannr
+3 Thatcher | Thacher
+3 Fletcher | Arrow maker
+3 Glazier | Glazer | Glass fitter
+3 Upholsterer | Upholster | Upholsterar
+3 Caterer | Catera
+3 Auctioneer | Auctioner | Auctionear
+3 Mountaineer | Mountain guide
+3 Volunteer | Volunter
+3 Customs officer
+3 Lighthouse keeper | Lighthousekeeper | Lightkeeper
+3 Goalkeeper | Goal keeper
+3 Wicketkeeper | Wicket keeper
+3 Beekeeper | Bee keeper
+3 Housekeeper | House keeper
+3 Gamekeeper | Game keeper
+3 Innkeeper | Inn keeper
+3 Timekeeper | Time keeper
+3 Copywriter | Copy writer
+3 Songwriter | Song writer
+3 Screenwriter | Screen writer | Scriptwriter | Script writer
+3 Speechwriter | Speech writer
+3 Ghostwriter | Ghost writer
+3 Underwriter | Under writer
+3 Choreographer | Choreografer | Coreographer
+3 Cinematographer | Cinematografer
+3 Videographer | Video grapher
+3 Stenographer | Stenografer
+3 Cartographer | Map maker | Mapmaker
+3 Lexicographer | Dictionary writer
+3 Oceanographer | Ocean grapher
+3 Geographer
+3 Biographer
+3 Astronomer | Astronamer
+3 Philosopher | Philosipher
+3 Astrologer
+3 Commissioner | Police commissioner
+3 Jailer | Jailor | Gaoler
+3 Prison officer
+3 Practitioner | General practitioner
+3 Carer | Aged carer | Aged care worker
+3 Social worker | Socail worker
+3 Youth worker
+3 Factory worker
+3 Office worker
+3 Dock worker | Wharfie | Docker | Stevedore worker
+3 Steelworker | Steel worker
+3 Ironworker | Iron worker
+3 Metalworker | Metal worker
+3 Woodworker | Wood worker
+3 Shearer | Sheep shearer | Sherer
+3 Drover | Cattle drover
+3 Rancher
+3 Trapper
+3 Hunter | Huntr
+3 Explorer | Explora
+3 Soldier | Soljer | Solider
+3 Archer
+3 Lancer
+3 Gondolier | Gondolear
+3 Skipper
+3 Diver | Deep sea diver | Scuba diver | Commercial diver
+3 Air traffic controller | Air traffic control
+3 Controller
+3 Comptroller
+3 Treasurer | Treasura
+3 Financial planner | Planner | Wedding planner | Event planner | Town planner | Urban planner
+3 Adviser | Advisor | Financial adviser | Financial advisor
+3 Broker | Stockbroker | Stock broker | Mortgage broker | Real estate broker | Pawnbroker
+3 Trader | Day trader | Stock trader
+3 Dealer | Car dealer | Card dealer | Art dealer
+3 Retailer
+3 Wholesaler
+3 Developer | Software developer | Property developer | Web developer
+3 Tester | Software tester
+3 Barrister | Barister | Barrester
+3 Conveyancer | Conveyencer
+3 Coroner | Coronor
+3 Minister | Prime Minister | Cabinet minister | Church minister | Ministor
+3 Preacher | Preecher
+3 Park ranger | Ranger
+3 Forester | Forest ranger
+3 Tour leader | Leader | Team leader | Scout leader
+3 Trainer | Personal trainer | Horse trainer | Dog trainer | Sports trainer
+3 Examiner | Driving examiner | Exam marker | Marker
+3 Presenter | TV presenter | Television presenter | Radio presenter
+3 Newsreader | News reader
+3 Producer | Music producer | Film producer | TV producer
+3 Film maker | Filmmaker
+3 Printer | Printr
+3 Publisher
+3 Bookseller | Book seller
+3 Fishmonger | Fish monger
+3 Ironmonger | Iron monger
+3 Costermonger
+3 Haberdasher | Haberdasha
+3 Milliner | Hat maker | Hatmaker
+3 Watchmaker | Watch maker | Clockmaker | Clock maker
+3 Toolmaker | Tool maker
+3 Cabinetmaker | Cabinet maker
+3 Saddler | Saddle maker
+3 Potter | Pottr
+3 Weaver | Weavr
+3 Spinner
+3 Knitter
+3 Quilter
+3 Embroiderer
+3 Joiner | Joinr
+3 Turner | Wood turner
+3 Fitter | Fitter and turner | Pipe fitter | Shop fitter
+3 Boilermaker | Boiler maker
+3 Rigger | Riger
+3 Scaffolder | Scaffolda
+3 Crane driver
+3 Concreter | Concretor | Concrete layer
+3 Floorer | Floor layer | Carpet layer | Carpet fitter
+3 Glass blower | Glassblower
+3 Signwriter | Sign writer
+3 Exterminator | Pest controller
+3 Window cleaner
+3 Chimney sweeper
+3 Street sweeper | Road sweeper
+3 Bin collector | Garbage collector | Rubbish collector | Refuse collector | Garbo collector
+3 Tax collector | Debt collector
+3 Meter reader
+3 Engine driver
+3 Stoker
+3 Signaller | Signaler
+3 Bouncer | Bounca
+3 Shopper | Personal shopper | Mystery shopper
+3 Stacker | Shelf stacker | Shelf filler
+3 Packer | Fruit packer | Meat packer
+3 Picker | Fruit picker | Grape picker | Cherry picker
+3 Grower | Fruit grower | Grain grower
+3 Breeder | Dog breeder | Horse breeder
+3 Dog walker | Dogwalker
+3 Babysitter | Baby sitter | Babysiter
+3 Pet sitter | House sitter
+3 Childcare worker | Child care worker
+3 Dishwasher | Dish washer
+3 Butler | Butlr
+3 Courtier
+3 Juggler | Jugler
+3 Entertainer | Entertaina
+3 Performer | Performa
+3 Busker | Buska
+3 Rock climber | Climber
+3 Swimmer | Swimer
+3 Runner | Runnr
+3 Boxer | Boxr
+3 Wrestler | Wresler
+3 Golfer | Golfa
+3 Rider | Horse rider | Jockey rider
+3 Skater | Skateboarder | Ice skater
+3 Surfer | Pro surfer
+3 Bowler
+3 Manufacturer
+3 Supplier
+3 Importer | Exporter
+3 Carrier | Mail carrier | Letter carrier
+3 Deliverer | Paper deliverer
+3 Messenger | Messanger
+3 Sorter | Mail sorter
+3 Valuer | Property valuer
+3 Adjuster | Loss adjuster | Insurance adjuster
+3 Campaigner
+3 Organiser | Organizer | Event organiser
+6 Chandler :: A chandler made and sold candles, and later ship's supplies; the job gave us the surname and the phrase ship's chandler.
+x Doctor | Actor | Sailor | Tailor | Pilot | Nurse | Chef :: Close, but this title ends in a different pair of letters.

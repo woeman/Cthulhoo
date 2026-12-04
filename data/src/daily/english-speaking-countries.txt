@@ -1,0 +1,79 @@
+id: english-speaking-countries
+text: Name a country where English is an official or main language.
+category: geography
+flavor: Every port on earth has a sailor who knows the words for help. Few get an answer from below.
+rules: Any country where English is an official language or the language most people speak; the four nations of the UK count.
+---
+1 United Kingdom | UK | Britain | Great Britain | GB | United Kingdom of Great Britain and Northern Ireland | U.K.
+1 United States | USA | US | America | United States of America | U.S.A. | U.S.
+1 Australia | Aussie | Straya | Austrailia | Australa | Oz
+1 Canada | Canadia | Kanada
+1 New Zealand | NZ | Aotearoa | New Zeland | Newzealand
+1 Ireland | Republic of Ireland | Eire | Éire | Irland | Ireland Republic
+1 England | Englund
+1 South Africa | RSA | Sth Africa | Sout Africa
+2 Scotland | Scottland
+2 Wales | Cymru | Whales
+2 Northern Ireland | NI | Norn Iron
+2 India | Bharat | Indea
+2 Singapore | Singapor | Singapure
+2 Jamaica | Jamacia | Jamiaca
+2 Philippines | Phillipines | Philipines | Phillippines | Filipinas
+2 Nigeria | Nigera | Nijeria
+2 Kenya | Kenia
+2 Ghana | Gana
+2 Malta | Malta GC
+2 Fiji | Fijji
+2 Bahamas | The Bahamas | Bahammas
+2 Barbados | Barbadoes | Bajan
+2 Trinidad and Tobago | Trinidad | Tobago | Trinidad & Tobago | T&T
+2 Papua New Guinea | PNG | Papua New Ginea
+2 Zimbabwe | Zimbabway | Zim
+2 Zambia | Zambiya
+2 Uganda | Ugander
+2 Tanzania | Tanzaniya
+2 Botswana | Botswanna
+2 Pakistan | Pakistaan
+2 Belize | British Honduras | Belise
+2 Guyana | Guiana | British Guiana | Guyanna
+3 Namibia | Nambia
+3 Malawi | Malawy | Malawee
+3 Rwanda | Ruanda
+3 Cameroon | Cameroun | Camaroon
+3 Sierra Leone | Sierra Leon | Seirra Leone
+3 Liberia | Liberea
+3 The Gambia | Gambia
+3 Lesotho | Lesoto
+3 Eswatini | Swaziland
+3 Sudan | Soudan
+3 South Sudan
+3 Samoa | Western Samoa
+3 Tonga | Kingdom of Tonga
+3 Solomon Islands | Solomons
+3 Vanuatu | Vanatu
+3 Seychelles | Seychels
+3 Mauritius | Mauritious
+3 Antigua and Barbuda | Antigua | Barbuda
+3 Grenada | Grenadda
+3 Saint Lucia | St Lucia | St. Lucia
+3 Dominica | Dominika
+3 Saint Kitts and Nevis | St Kitts and Nevis | St Kitts | Nevis
+3 Saint Vincent and the Grenadines | St Vincent | Saint Vincent | The Grenadines
+4 Kiribati | Kirribati
+4 Tuvalu | Tuvallu
+4 Nauru | Naoru
+4 Marshall Islands | Marshalls
+4 Micronesia | Federated States of Micronesia | FSM
+4 Palau | Belau
+4 Cook Islands
+4 Niue | Nieu
+4~ Hong Kong | HK :: Part of China now, not a country of its own, but English is still one of its official languages.
+4~ Puerto Rico :: A US territory rather than a country, but English is an official language there. The deep allows it.
+4~ Bermuda | Cayman Islands | Gibraltar | Falkland Islands | Falklands | British Virgin Islands | Turks and Caicos :: A British territory, not a country, but English is the language. The deep allows it.
+4~ Guam | US Virgin Islands | Northern Mariana Islands :: A US territory, not quite a country, but English is official there.
+5~ Isle of Man | Jersey | Guernsey :: A Crown dependency rather than a full country, but they speak English. The deep allows it.
+4~ Sri Lanka :: English is not quite official there, but the constitution calls it the link language between communities.
+6 Sint Maarten | Sint-Maarten :: A country within the Kingdom of the Netherlands on half a Caribbean island, where English, not Dutch, is what most people speak.
+x France | Germany | Spain | Italy | Japan | China | Brazil | Mexico | Argentina :: English is not an official or main language there.
+x Netherlands | Holland | Sweden | Denmark | Norway :: Most people there speak brilliant English, but it is not an official language.
+x Country | English | Commonwealth :: The deep wants a country by name.

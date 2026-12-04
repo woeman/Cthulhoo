@@ -1,0 +1,65 @@
+id: southern-hemisphere-countries
+text: Name a country that lies wholly or partly south of the equator.
+category: geography
+flavor: Below the belt of the world the water swirls the other way, or so the sailors swear.
+rules: Any country with at least some of its land south of the equator; self-governing island nations count too.
+---
+1 Australia | Aussie | Straya | Austrailia | Australa | Oz
+1 New Zealand | NZ | Aotearoa | New Zeland | Newzealand | Kiwi land
+1 South Africa | RSA | Sth Africa | Sout Africa
+1 Argentina | Argentine | Argentinia | Argintina
+1 Brazil | Brasil | Brazill
+1 Chile | Chilli | Chilie
+1 Peru | Perú | Peroo
+1 Fiji | Fijji | Feegee
+2 Uruguay | Uraguay | Urugay | Uruguai
+2 Paraguay | Paraguai | Paragay | Paragauy
+2 Bolivia | Bollivia | Bolivea
+2 Ecuador | Equador | Ecuadore
+2 Madagascar | Madagasgar | Madagaskar
+2 Papua New Guinea | PNG | Papua | Papua New Ginea
+2 Indonesia | Indonisia | Indonesa | Indo
+2 Kenya | Kenia
+2 Tanzania | Tanzaniya | Tanzanya | Zanzibar
+2 Zimbabwe | Zimbabway | Zimbabwi | Zim
+2 Mozambique | Mozambik | Mozambeek | Mosambique
+2 Namibia | Nambia | Namibea
+2 Botswana | Botswanna | Botsuana
+2 Zambia | Zambiya | Zambea
+2 Angola | Angolla
+2 Samoa | Western Samoa | Samoah
+2 Tonga | Tonnga | Kingdom of Tonga
+2 Mauritius | Mauritious | Moritius | Mauritus
+2 Malawi | Malawy | Malawee | Malavi
+2 East Timor | Timor-Leste | Timor Leste | Timor
+3 Lesotho | Lesoto | Lesothoe
+3 Eswatini | Swaziland | Eswatinee | Swazi
+3 Rwanda | Ruanda | Rwandah
+3 Burundi | Burrundi | Burundy
+3 DR Congo | Democratic Republic of the Congo | DRC | Congo-Kinshasa | Zaire | Democratic Republic of Congo
+3 Republic of the Congo | Congo | Congo-Brazzaville | Congo Republic | Republic of Congo
+3 Gabon | Gabonne
+3 Seychelles | Seychelle | Seychels
+3 Comoros | Comoro Islands | Comores | Comorros
+3 Vanuatu | Vanatu | Vanuattu | New Hebrides
+3 Solomon Islands | Solomons | Soloman Islands
+4 Tuvalu | Tuvallu | Tuvalo
+4 Nauru | Naoru | Nauroo
+4 Kiribati | Kiribas | Kirribati
+4 Colombia | Columbia | Colombiya
+4 Somalia | Somallia | Somalea
+4 Uganda | Ugander | Ugandah
+4 Maldives | Maldive Islands | Maldivs | Maldeves
+5 Cook Islands | Cooks | Cook Island
+5 Niue | Nieu | Niuey
+5~ French Polynesia | Tahiti | Bora Bora :: A French overseas collectivity rather than a country of its own, but it sits well south of the line.
+5~ New Caledonia | Nouvelle-Calédonie | Noumea :: A French territory rather than a full country, but its people vote on independence. The deep allows it.
+5~ Falkland Islands | Falklands | Malvinas :: A British overseas territory, not quite a country, but a long way south. The deep allows it.
+5~ American Samoa | Pago Pago :: A US territory, not a country of its own, but it is south of the line and we will not argue.
+5~ Saint Helena | St Helena | Tristan da Cunha | Ascension Island :: A British territory in the South Atlantic, not a country, but famously remote. The deep allows it.
+6 São Tomé and Príncipe | Sao Tome and Principe | Sao Tome | São Tomé :: Mostly just north of the line, but its tiny islet Ilhéu das Rolas sits right on the equator and dips into the south.
+2~ Antarctica | Antarctic | South Pole :: A continent with no country of its own, but nothing is further south. The deep lets it slide.
+x Singapore | Malaysia | Sri Lanka | Philippines :: So close, but entirely north of the equator.
+x Nigeria | Ghana | Ethiopia | Egypt | Cameroon | Sudan :: That one is north of the equator.
+x India | Mexico | Venezuela | Thailand | Vietnam :: Entirely in the north. Which southern country?
+x Country | Equator | Southern | Down Under :: The deep wants a country by name.

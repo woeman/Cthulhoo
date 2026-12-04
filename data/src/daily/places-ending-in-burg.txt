@@ -1,0 +1,84 @@
+id: places-ending-in-burg
+text: Name a place whose name ends in "-burg" or "-burgh".
+category: geography
+flavor: A burg was a fort on a hill, walled against what came from the water. The walls did not always hold.
+rules: Any real city, town or region whose name ends in BURG, BURGH, BOURG or BORG, in English or its local spelling.
+---
+1 Edinburgh | Edinborough | Edinburg | Edinbourgh | Edinbrugh
+1 Pittsburgh | Pittsburg | Pitsburgh
+1 Hamburg | Hamberg | Hamburgh
+1 Johannesburg | Joburg | Jo'burg | Johannesberg | Jozi
+1 Luxembourg | Luxemburg | Luxenbourg | Luxembourg City
+1 Saint Petersburg | St Petersburg | St. Petersburg | Petersburg | Sankt-Peterburg
+1 Salzburg | Salzberg | Saltzburg
+1 Strasbourg | Strasburg | Strassburg | Strasborg
+2 Gothenburg | Göteborg | Goteborg | Gothenberg
+2 Freiburg | Freiburg im Breisgau
+2 Magdeburg | Magdeberg
+2 Wolfsburg | Wolfsbourg
+2 Brandenburg | Brandenberg
+2 Würzburg | Wurzburg | Wuerzburg
+2 Augsburg | Augsberg
+2 Regensburg | Regensberg
+2 Gettysburg | Gettysberg
+2 Harrisburg | Harrisberg
+2 Williamsburg | Williamsberg
+2 Vicksburg
+2 Lynchburg
+2 Fredericksburg | Fredricksburg
+2 Duisburg | Duisberg
+2 Oldenburg
+2 Marburg
+2 Coburg
+2 Limburg
+2 Middelburg | Middleburg
+2 Cherbourg | Cherburg
+2 Yekaterinburg | Ekaterinburg | Sverdlovsk
+2 Orenburg
+2 Pietermaritzburg | PMB | Maritzburg
+2 Helensburgh | Helensburg
+2 Aalborg | Ålborg
+2 Helsingborg
+2+ Vyborg | Viborg
+2 Mecklenburg
+3 Lüneburg | Luneburg
+3 Flensburg
+3 Rendsburg
+3 Ratzeburg
+3 Naumburg
+3 Merseburg
+3 Quedlinburg
+3 Hattiesburg
+3 Plattsburgh
+3 Newburgh
+3 Blacksburg
+3 Spartanburg
+3 Gaithersburg
+3 Leesburg
+3 Clarksburg
+3 Parkersburg
+3 Martinsburg
+3 Ellensburg
+3 Greensburg
+3 Roxburgh
+3 Jedburgh
+3 Musselburgh
+3 Fraserburgh
+3 Aldeburgh
+3 Bamburgh
+3 Lunenburg
+3 Philipsburg
+3 Vryburg
+3 Sasolburg
+3 Svendborg
+3 Sønderborg | Sonderborg
+3 Habsburg | Hapsburg
+3 Fribourg
+4 Lauenburg
+4 Siegburg
+4 Hachenburg
+6 Ludwigsburg :: A German city built around one of Europe's biggest baroque palaces, and host of a giant pumpkin festival each autumn.
+3~ Middlesbrough | Scarborough | Loughborough | Peterborough | Marlborough :: Spelt -brough or -borough, but it is the same old word for a fort. The deep allows it.
+x Nuremberg | Heidelberg | Königsberg | Wittenberg | Bamberg | Nürnberg :: Close, but that ends in BERG, a hill, not BURG.
+x Innsbruck | Bruges | Brussels :: A real place, but not a burg.
+x Burger | Hamburger | Iceberg :: The deep wants a real place.

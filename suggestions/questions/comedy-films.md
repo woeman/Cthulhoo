@@ -1,0 +1,444 @@
+# Name a comedy film.
+
+Question id: `comedy-films` · category: culture · source: `data/daily-more.json`
+
+Rules: Any feature film made mainly to be funny, live action or animated, from any country or era.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (411 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- Home Alone — Home Alone 2 | Home Alone 2: Lost in New York | Home Along
+- Mrs Doubtfire — Mrs Doubtfir | Mrs Doubtefire
+- Dumb and Dumber — Dumb and Dumber To
+- Ghostbusters — Ghostbusters 2
+- Anchorman — Anchorman: The Legend of Ron Burgundy | Anchorman 2
+- Elf — Elf the movie
+- Shrek — Shrek 2 | Shrek the Third | Shreck
+- Ace Ventura — Ace Ventura: Pet Detective | Ace Ventura: When Nature Calls
+- The Castle
+- Napoleon Dynamite — Napolean Dynamite
+- Mean Girls
+- School of Rock — Shool of Rock
+
+### Tier 2: common (60)
+
+- The Hangover — The Hangover Part II | Hangover 2
+- Superbad
+- Bridesmaids
+- Zoolander — Zoolander 2
+- Step Brothers
+- Wedding Crashers
+- Meet the Parents — Meet the Fockers | Meet the Little Fockers
+- Liar Liar
+- Bruce Almighty — Evan Almighty
+- The Mask
+- Groundhog Day
+- Back to the Future
+- Ferris Bueller's Day Off — Ferris Bueller
+- Monty Python and the Holy Grail — Holy Grail | Monty Python Holy Grail
+- Life of Brian — Monty Python's Life of Brian
+- Airplane! — Flying High | Airplane 2
+- The Naked Gun — Naked Gun 2½ | Naked Gun 33⅓
+- Austin Powers — Austin Powers: International Man of Mystery | Goldmember
+- Wayne's World
+- Big
+- Hot Fuzz
+- Shaun of the Dead — Sean of the Dead
+- The World's End
+- Mr Bean's Holiday — Bean | Bean: The Ultimate Disaster Movie | Mr Bean
+- Johnny English — Johnny English Reborn | Johnny English Strikes Again
+- Paddington — Paddington 2
+- Muriel's Wedding
+- Crocodile Dundee — Crocodile Dundee II | Croc Dundee
+- Kath & Kim: Da Kath & Kim Code — Da Kath and Kim Code | Kath and Kim movie
+- The Dish
+- Strictly Ballroom
+- Priscilla, Queen of the Desert — The Adventures of Priscilla
+- Babe — Babe: Pig in the City
+- Young Einstein
+- Kenny
+- Crackerjack
+- Fat Pizza
+- Animal House — National Lampoon's Animal House
+- National Lampoon's Vacation — Vacation | European Vacation | Christmas Vacation | National Lampoons Christmas Vacation
+- Caddyshack
+- Blazing Saddles
+- Young Frankenstein
+- The Producers
+- Some Like It Hot
+- Tootsie
+- Beverly Hills Cop
+- Coming to America
+- Trading Places
+- The Nutty Professor
+- Dr Dolittle
+- Daddy Day Care
+- Nacho Libre
+- Kung Fu Panda
+- Night at the Museum
+- Jumanji: Welcome to the Jungle — Jumanji
+- Tropic Thunder
+- Ted
+- Borat
+- Bad Moms
+- Pitch Perfect
+
+### Tier 3: known to fans (261)
+
+- Clueless
+- Legally Blonde
+- Freaky Friday
+- The Princess Bride
+- Big Daddy
+- Happy Gilmore
+- Billy Madison
+- The Waterboy
+- 50 First Dates — Fifty First Dates
+- Grown Ups
+- Click
+- The Wedding Singer
+- Yes Man
+- Dodgeball — DodgeBall: A True Underdog Story
+- Talladega Nights
+- Old School
+- Blades of Glory
+- Night at the Roxbury
+- The 40-Year-Old Virgin
+- Knocked Up
+- Pineapple Express
+- 21 Jump Street — 22 Jump Street
+- Spy
+- The Heat
+- Game Night
+- Hot Rod
+- The Other Guys
+- Despicable Me
+- Toy Story
+- Madagascar
+- Ice Age
+- Bill & Ted's Excellent Adventure — Bill and Ted | Bogus Journey
+- Honey, I Shrunk the Kids
+- Mrs Brown's Boys D'Movie
+- Mamma Mia! — Mama Mia
+- Notting Hill
+- Four Weddings and a Funeral
+- Love Actually
+- Bridget Jones's Diary — Bridget Jones | Bridget Jones Diary
+- The Full Monty
+- Hunt for the Wilderpeople
+- What We Do in the Shadows
+- Jojo Rabbit
+- Boy
+- Barbie
+- Free Guy
+- Deadpool — Deadpool 2
+- The Grand Budapest Hotel
+- Little Miss Sunshine
+- Juno
+- Duck Soup
+- A Night at the Opera
+- Horse Feathers
+- The Gold Rush
+- Modern Times
+- The Great Dictator
+- City Lights
+- The General
+- Safety Last!
+- Bringing Up Baby
+- His Girl Friday
+- It Happened One Night
+- The Philadelphia Story
+- Arsenic and Old Lace
+- The Lady Killers
+- Kind Hearts and Coronets
+- Passport to Pimlico
+- Whisky Galore!
+- The Lavender Hill Mob
+- Carry On Camping — Carry On films | Carry On Cleo | Carry On Doctor | Carry On Nurse | Carry On Up the Khyber
+- The Pink Panther — A Shot in the Dark | The Return of the Pink Panther
+- Dr. Strangelove
+- The Odd Couple
+- The Apartment
+- It's a Mad, Mad, Mad, Mad World
+- What's Up, Doc?
+- The Graduate
+- Annie Hall
+- Manhattan
+- Sleeper
+- Bananas
+- Take the Money and Run
+- Being There
+- The Jerk
+- Planes, Trains and Automobiles
+- Uncle Buck
+- The Blues Brothers
+- Stripes
+- Spaceballs
+- History of the World, Part I
+- Robin Hood: Men in Tights — Men in Tights
+- Top Secret!
+- Police Academy
+- Revenge of the Nerds
+- Fast Times at Ridgemont High
+- Sixteen Candles
+- Weird Science
+- Splash
+- Turner & Hooch
+- The Money Pit
+- Beetlejuice
+- Who Framed Roger Rabbit
+- Twins
+- Kindergarten Cop
+- Junior
+- Three Men and a Baby
+- Coming to America 2 — Coming 2 America
+- Hook
+- Mannequin
+- Big Business
+- Throw Momma from the Train
+- Ruthless People
+- Overboard
+- Outrageous Fortune
+- A Fish Called Wanda
+- Withnail and I
+- Local Hero
+- Gregory's Girl
+- The Commitments
+- Brassed Off
+- Calendar Girls
+- Kinky Boots
+- Lock, Stock and Two Smoking Barrels — Lock Stock
+- Snatch
+- Love, Simon
+- Sister Act
+- Mrs Henderson Presents
+- Death at a Funeral
+- In the Loop
+- Four Lions
+- Attack the Block
+- Paul
+- The Inbetweeners Movie — Inbetweeners
+- Kevin & Perry Go Large
+- Bend It Like Beckham
+- Wallace & Gromit: The Curse of the Were-Rabbit — Curse of the Were-Rabbit
+- Chicken Run
+- Flushed Away
+- Arthur Christmas
+- St Trinian's
+- Hot Shots!
+- Scary Movie
+- Not Another Teen Movie
+- Mallrats
+- Clerks
+- Dazed and Confused
+- Office Space
+- The Big Lebowski
+- Raising Arizona
+- O Brother, Where Art Thou?
+- Fargo
+- Rushmore
+- The Royal Tenenbaums
+- Fantastic Mr Fox
+- Moonrise Kingdom
+- The Life Aquatic with Steve Zissou — The Life Aquatic
+- Galaxy Quest
+- Mars Attacks!
+- Men in Black — MIB
+- Mystery Men
+- Hitch
+- Get Out
+- Rat Race
+- Scooby-Doo
+- Cheaper by the Dozen
+- The Parent Trap
+- Matilda
+- The Santa Clause
+- Jingle All the Way
+- Problem Child
+- Dennis the Menace
+- Richie Rich
+- Blank Check
+- Little Rascals
+- The Sandlot
+- Cool Runnings
+- The Mighty Ducks
+- Major League
+- Kingpin
+- There's Something About Mary
+- Shallow Hal
+- Me, Myself & Irene
+- Stuck on You
+- American Pie
+- Road Trip
+- EuroTrip
+- Harold & Kumar Go to White Castle — Harold and Kumar
+- Accepted
+- Superstar
+- Easy A
+- She's the Man
+- John Tucker Must Die
+- Bring It On
+- Hairspray
+- Sister Act 2
+- Miss Congeniality
+- The Devil Wears Prada
+- Crazy, Stupid, Love
+- Forgetting Sarah Marshall
+- I Love You, Man
+- Horrible Bosses
+- We're the Millers
+- This Is the End
+- Neighbors — Bad Neighbours
+- Popstar: Never Stop Never Stopping — Popstar
+- MacGruber
+- Hot Tub Time Machine
+- Due Date
+- Tag
+- Blockers
+- Booksmart
+- Lady Bird
+- Palm Springs
+- The Nice Guys
+- Thor: Ragnarok
+- Guardians of the Galaxy
+- Glass Onion
+- Knives Out
+- Everything Everywhere All at Once
+- The Lego Movie
+- The Mitchells vs. the Machines
+- Hotel Transylvania
+- Cloudy with a Chance of Meatballs
+- Zootopia — Zootropolis
+- Sing
+- Minions
+- Megamind
+- Monsters, Inc.
+- The Emperor's New Groove
+- Aladdin
+- Chicken Little
+- The Bad Guys
+- Puss in Boots
+- Shark Tale
+- Rango
+- Happy Feet
+- The Sapphires
+- Red Dog
+- Malcolm
+- The Wog Boy
+- Death in Brunswick
+- Danny Deckchair
+- The Craic
+- Razzle Dazzle
+- Takeaway
+- Thunderstruck
+- Spotswood
+- Footrot Flats: The Dog's Tale — Footrot Flats
+- Goodbye Pork Pie
+- Second-Hand Wedding
+- Sione's Wedding
+- Eagle vs Shark
+- The Dressmaker
+- Ali's Wedding
+- Top End Wedding
+- Swinging Safari
+- Oddball
+- Mental
+- Hey Hey It's Esther Blueburger
+- Barry McKenzie — The Adventures of Barry McKenzie | Barry McKenzie Holds His Own
+- Bran Nue Dae
+
+### Tier 4: obscure (76)
+
+- Amélie
+- Intouchables
+- Les Visiteurs
+- The Dinner Game — Le Dîner de Cons
+- Welcome to the Sticks
+- Monsieur Hulot's Holiday — Mr Hulot's Holiday
+- Playtime
+- Mon Oncle
+- La Cage aux Folles
+- Life Is Beautiful
+- Toni Erdmann
+- Kung Fu Hustle
+- Shaolin Soccer
+- 3 Idiots
+- PK
+- Munna Bhai MBBS
+- Hera Pheri
+- Andaz Apna Apna
+- Tampopo
+- The Gods Must Be Crazy
+- My Big Fat Greek Wedding
+- Ghost Town
+- The Truman Show
+- City Slickers
+- What About Bob?
+- The Birdcage
+- Clue
+- The Princess Diaries
+- Bedtime Stories
+- Night Shift
+- Nine to Five
+- Private Benjamin
+- Death Becomes Her
+- The First Wives Club
+- The Addams Family — Addams Family Values
+- Coneheads
+- Wayne's World 2
+- So I Married an Axe Murderer
+- Tommy Boy
+- Black Sheep
+- Dirty Rotten Scoundrels
+- Three Amigos
+- Roxanne
+- The Man with Two Brains
+- Dead Men Don't Wear Plaid
+- Parenthood
+- Father of the Bride
+- Cheaper by the Dozen 2
+- Bowfinger
+- Heavyweights
+- Encino Man
+- Airheads
+- Wet Hot American Summer
+- Role Models
+- Zombieland
+- Tucker & Dale vs Evil
+- Little Shop of Horrors
+- Gremlins 2
+- Weekend at Bernie's
+- Hot Shots! Part Deux
+- Spies Like Us
+- Brewster's Millions
+- Fletch
+- The Great Outdoors
+- Christmas with the Kranks
+- Daddy's Home
+- Instant Family
+- Central Intelligence
+- Ride Along
+- Grandma's Boy
+- Paul Blart: Mall Cop — Paul Blart
+- The Dictator
+- Hamlet 2
+- Idiocracy
+- Dude, Where's My Car?
+- Titanic — The Room | Sharknado
+
+### Tier 6: rare jackpots (2)
+
+- Bad Eggs
+- Sherlock Jr
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Comedy | Funny film | Rom-com | Sitcom | Cartoon — "Which film? The deep wants a title."
+- Friends | Seinfeld | The Office | Kath & Kim | Mr Bean show — "A TV show, not a film."

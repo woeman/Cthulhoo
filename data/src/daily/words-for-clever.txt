@@ -1,0 +1,71 @@
+id: words-for-clever
+text: Name a word that means clever.
+category: language
+flavor: The old things below are patient, and very, very bright. They have had a long time to think.
+rules: Any English adjective or set phrase, including slang, that means clever, smart or quick to learn.
+---
+1 Smart | Smartie | Smarty | Smarts
+1 Intelligent | Inteligent | Intellegent | Intelligant
+1 Bright | Brite
+1 Brainy | Brainey | Brains | Brainiac | Brainbox
+1 Wise | Wize
+1 Brilliant | Brillient | Briliant | Brillant
+1 Gifted | Giftid
+1 Genius | Geneus | Genious | Genuis
+1 Quick | Quick-witted | Quick witted | Quick on the uptake | Quick thinking | Quick-thinking
+1 Sharp | Sharp as a tack | Sharp-witted | Sharp witted
+2 Talented | Talanted | Talentd
+2 Knowledgeable | Knowledgable | Knowlegeable | Knowledgeble
+2 Sensible | Sensable
+2 Shrewd | Shrude
+2 Astute | Astuite
+2 Cunning | Cunnning
+2 Crafty | Craftey
+2 Sly | Sly as a fox
+2 Wily | Wiley
+2 Canny | Cannie
+2 Savvy | Savy | Tech-savvy | Street smart | Street-smart | Streetwise
+2 Clued up | Clued-up | Clued in | Switched on | Switched-on | On the ball | All there
+2~ Able | Capable | Competent | Skilled | Skilful | Skillful :: Good at things rather than clever exactly, but we will give it to you.
+2+ Bookish | Book smart / Book-smart | Studious | Well-read / Well read
+2+ Academic | Scholarly | Learned | Erudite | Educated
+2+ Nerdy / Nerd | Geeky / Geek | Swot / Swotty | Boffin | Egghead | Know-it-all | Smarty-pants / Smarty pants | Smart alec / Smart aleck | Clever clogs
+2 Witty | Wittie
+2 Ingenious | Ingenius | Ingeneous
+2+ Inventive | Creative | Resourceful | Imaginative
+2+ Insightful | Perceptive | Observant | Discerning
+2+ Logical | Rational | Analytical / Analytic
+2 Bright spark | Whiz | Whizz | Whiz kid | Wiz | Whizz-kid
+2 Prodigy | Child prodigy | Wunderkind
+2 Mastermind
+2 Einstein | A real Einstein
+2 Gifted and talented | High IQ | Highly intelligent
+2 Brilliant mind | Big brain | Galaxy brain | Big-brained
+2 Wise owl | Wise old owl
+2+ Alert | Keen-minded / Keen
+2+ Deep thinker / Deep | Profound | Thoughtful
+2+ Expert | Masterly | Adroit | Adept | Deft
+2 Precocious
+2+ Intellectual | Cerebral
+3 Sagacious
+3 Sapient
+3 Judicious
+3 Percipient
+3 Perspicacious | Perspicacity
+3 Acute
+3 Incisive
+3 Polymath | Renaissance person
+3 Sage
+3 Smart as a whip | Sharp as a whip
+3 Smart cookie
+3 Bright as a button
+3 Not just a pretty face
+3 Has a good head on their shoulders | Good head on your shoulders
+3 Quick study
+3 Apt
+3 Nous | Has nous
+3 Well-informed | Informed
+6 Cluey :: Aussie and Kiwi slang for well-informed and sharp; you might hear a teacher say she's a cluey kid. It is a homegrown word from having a clue.
+x Stupid | Dumb | Silly | Foolish | Dim :: The opposite, sorry.
+x Clever :: That is the word itself. Find another.
+x Brain | Teacher | Book :: That might make you clever, but it is not a word for clever.

@@ -1,0 +1,109 @@
+id: shop-signs
+text: Name a sign or notice you often see in or on a shop.
+category: misc
+flavor: A bell above the door, a card in the window. Some notices down here have hung so long the ink has drowned.
+rules: Any short sign, notice or label commonly shown in or outside a shop, by its usual words.
+---
+1 Open | Open sign | We're open | We are open | Come in we're open
+1 Closed | Closed sign | Sorry we're closed | Sorry we are closed
+1 Sale | On sale | Sale sign | Clearance sale | Clearance
+1 Push | Pull | Push and pull
+1 Exit | Exit sign | Emergency exit | Fire exit | No exit
+1 Wet floor | Caution wet floor | Slippery floor | Slippery when wet | Caution
+1 Staff only | Staff only beyond this point | Employees only | Private | Authorised personnel only | Staff Only
+1 No refunds | No returns | No refunds or exchanges | No exchanges
+1 Back in 5 minutes | Back in five minutes | Back soon | Back in 10 minutes | Be right back | Back in 5 | Back in 5 mins | Back in five mins | Back in 10 mins | Back in a minute | Back in 15 minutes | Back shortly | Will be back soon | Back in 2 minutes
+1 Opening hours | Trading hours | Hours | Open hours | Store hours | Business hours
+2 Toilets | Restrooms | Customer toilets | Toilet | No public toilets | Washrooms
+2 Checkout | Checkouts | Self checkout | Self-serve | Pay here | Please pay here | Tills | Express lane
+2 Please queue here | Queue here | Queue this way | Wait here | Please wait to be served | Please wait here
+2 Take a number | Take a ticket | Please take a number
+2 50% off | Half price | 50 percent off | Half-price | 20% off | 30% off | 70% off | Up to 50% off
+2 Buy one get one free | BOGOF | Buy 1 get 1 free | 2 for 1 | Two for one | BOGO | 3 for 2
+2 Everything must go | Closing down | Closing down sale | Closing-down sale | Final days
+2 New arrivals | Just arrived | New in | New stock | New
+2 Special | Specials | Today's specials | On special | Specials board | Weekly specials
+2 Price tag | Was now | Was and now | Reduced | Reduced to clear | Price drop | Markdown | Marked down
+2 Sold out | Out of stock | Sold | Back soon in stock
+2 Cash only | Card only | Cashless | No cash
+2 EFTPOS available | Eftpos | EFTPOS | Card accepted | Cards accepted | We accept cards | Tap and go | Contactless | Pay wave
+2 Minimum card spend | Minimum spend on cards | Min spend $10 | Surcharge applies | Card surcharge
+2 ATM | ATM inside | Cash out available
+2 No dogs | No dogs allowed | Assistance dogs welcome | Guide dogs only | No pets | Dogs welcome
+2 No smoking | No vaping | Smoke free | Smoke-free
+2 No food or drink | No food | No drinks | No eating or drinking
+2 No bare feet | No shoes no service | No shoes, no shirt, no service | Shoes must be worn
+2 No school bags | Bags must be left at the counter | Please leave bags at the counter | No bags
+2 Shoplifters will be prosecuted | Shoplifters will be prosecuted sign | Anti-theft | Security tags | Shoplifting
+2 CCTV in operation | Smile you're on camera | You are on camera | Security cameras in use | Surveillance in operation
+2 Do not touch | Please do not touch | Look but don't touch | Fragile | Handle with care | You break it you buy it | Breakages must be paid for
+2 Only 2 students at a time | Two students at a time | No more than 2 school children | Limit 2 students
+2 Limit per customer | Limit 2 per customer | Maximum 2 per customer | Limit 4 per customer
+2 Help wanted | Staff wanted | Now hiring | We're hiring | Job vacancy | Vacancy | Apply within
+2 Under new management | New management | Grand opening | Now open | Opening soon | Coming soon
+2 Gift vouchers available | Gift cards | Gift cards available | Gift vouchers
+2 Lay-by available | Laybuy | Lay-by | Layby | Afterpay available | Afterpay | Zip | Buy now pay later
+2 Free delivery | Free shipping | Click and collect | Click & collect | Home delivery
+2 Free Wi-Fi | Free WiFi | Wifi available | WiFi password
+2 Price match | Price beat | Price match guarantee | Lowest price guaranteed | Price promise
+2 Fitting rooms | Change rooms | Changing rooms | Fitting room | Dressing rooms
+2 Customer service | Information | Help desk | Service desk | Enquiries | Ask me | Ask us
+2 Returns | Returns desk | Refunds | Exchanges
+2 Lost property | Lost and found
+2 Trolleys | Trolley bay | Return trolleys here | Baskets | Please take a basket
+2 Mind the step | Watch your step | Mind your step | Step down
+2 Lift | Elevator | Escalator | Stairs | Ramp
+2 Ring bell for service | Ring for service | Please ring the bell | Ring bell
+2 Masks required | Please wear a mask | Masks must be worn | Hand sanitiser | Please sanitise | Sanitise your hands | Social distancing | Keep 1.5 m apart
+2 No parking | Customer parking only | Customer parking | Loading zone | Parking at rear
+2 Deliveries at rear | Deliveries | Goods inward | Deliveries round the back
+2 Welcome | Welcome in | Please come in | Come on in
+2 Thank you for shopping with us | Thank you | Thanks for visiting | Please come again | Have a nice day | Come again soon
+2 Made in Australia | Australian made | Locally made | Handmade | Proudly Australian | Australian owned
+2 Fresh | Fresh today | Baked fresh daily | Freshly baked | Hot | Hot food
+2 Gluten free | Vegan | Vegetarian | Halal | Kosher | Organic | Allergy warning | May contain nuts
+2 Locally owned | Family owned | Family business | Small business
+2 Bags 15c | Bags 15 cents | Bring your own bag | BYO bag | No plastic bags | Bags for sale
+2 Recycling | Recycle here | Battery recycling | Soft plastics recycling | Container deposit
+2 No change given | Correct change only | Exact change
+2 No cheques | Cheques not accepted | No checks
+2 Ten items or less | 10 items or fewer | 12 items or less | Express | Express checkout
+2 Over 18 only | Proof of age required | ID required | We ID under 25 | No ID no sale | Strictly 18+
+2 Member price | Members only | Members price | Loyalty card | Flybuys | Rewards
+2 Toilets for customers only | Customers only | Toilets for paying customers
+2 Unattended children | Children must be supervised | Please supervise children
+2 Do not block | Keep clear | Do not block entrance | Keep doorway clear | Keep exit clear
+2 Fire extinguisher | Fire blanket | First aid | Emergency
+2 Mind your head | Low ceiling | Watch your head
+2 Self service | Help yourself | Please serve yourself
+2 Order here | Collect here | Pick up here | Order and pay here
+2 Tip jar | Tips | Tips appreciated | Tipping
+2 Out of order | Not working | Broken | Machine out of order
+2 Sample | Free samples | Free sample | Try me | Taste me | Tester
+2 Seconds | Ex-display | Damaged goods | Imperfect | As is | Floor stock
+2 All prices include GST | Prices include GST | Tax included | GST included | Plus GST
+3 Bargain bin | Bargain | Bargains | Bargain basement | Bargain table
+3 Nothing over $10 | Everything $2 | $2 shop | Two dollar shop | Everything under $5 | Dollar store
+3 Today only | One day only | This week only | Limited time | Limited time only | While stocks last
+3 Black Friday | Boxing Day sale | Stocktake sale | EOFY sale | End of financial year sale | Christmas sale
+3 Engraving while you wait | Keys cut | Keys cut here | Shoe repairs | Watch batteries | Repairs while you wait
+3 Photocopying | Photocopies | Printing | Faxes | Photos printed
+3 Post office | Parcel pick-up | Parcel collection | Parcel locker
+3 Ice | Ice for sale | Bags of ice
+3 Gas swap | Gas bottle swap | LPG
+3 Firewood | Firewood for sale
+3 Eggs for sale | Honesty box | Honesty stall
+3 Please close the door | Keep door closed | Close the door | Please shut the gate
+3 Air conditioned | Come in and cool down | Heated
+3 Wheelchair access | Accessible | Disabled access | Accessible entrance
+3 Baby change | Baby change room | Parents room | Parent room
+3 Speak to a team member | Ask a team member | Please ask for assistance | Please ask for help
+3 Buy local | Shop local | Support local
+3 By appointment only | Appointments only | Walk-ins welcome | No appointment necessary | Walk ins welcome
+3 Gone fishing | Gone to lunch | Out to lunch | Closed for lunch
+3 Closed for renovations | Closed for stocktake | Closed for holidays | Closed public holiday | Closed Sunday
+3 Late night shopping | Late night trading | Open late | Open 24 hours | 24/7 | Open 7 days
+3 Moving sale | Relocating | We've moved | We have moved
+3 Pre-order | Preorder | Pre-orders | Available to order | Special orders
+6 Shop soiled | Shopsoiled | Shop-soiled :: An old shop label for goods that got slightly worn or faded from being handled or displayed, so they were marked down.
+x Shop | Store | Sign :: Too broad. What do the words on it say?

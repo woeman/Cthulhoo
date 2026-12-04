@@ -1,0 +1,88 @@
+id: words-for-beautiful
+text: Name a word that means beautiful.
+category: language
+flavor: Glowing jellies drift past like lanterns in the black. Lovely, from a distance. Keep it that way.
+rules: Any English adjective or set phrase, including slang, that means beautiful, lovely or good-looking.
+---
+1 Pretty | Prety | Prettie
+1 Gorgeous | Gorgous | Gorjus | Gorgeus | Georgeous
+1 Lovely | Lovley | Luvly | Lovly
+1 Stunning | Stuning | Stunnin
+1 Attractive | Atractive | Attractiv
+1 Handsome | Handsom | Hansome | Hansom
+1 Cute | Cuute | Kute
+1 Good-looking | Good looking | Goodlooking
+1 Elegant | Elagant | Eligant
+1 Fair | Fair of face
+1 Breathtaking | Breath-taking | Breathtakeing
+1 Exquisite | Exquisit | Exquiset
+2 Radiant | Radient
+2 Dazzling | Dazling
+2 Glamorous | Glamourous | Glamerous | Glam
+2 Graceful | Gracefull
+2 Charming | Charmin
+2 Adorable | Adorible
+2 Fetching
+2 Comely | Comley
+2 Bonny | Bonnie | Bonney
+2 Beauteous
+2 Divine | Devine
+2 Ravishing | Ravishin
+2 Striking
+2 Alluring | Aluring
+2 Fine | Fine-looking | Fine looking
+2 Picturesque | Picturesk | Picture-perfect | Picture perfect | Pretty as a picture
+2 Scenic
+2 Majestic
+2 Magnificent | Magnificant
+2 Splendid | Splendiferous
+2 Glorious
+2~ Wonderful | Marvellous | Marvelous :: That means great rather than beautiful, but we will not argue.
+2 Heavenly
+2 Angelic
+2 Dainty
+2 Delicate
+2 Bewitching
+2+ Enchanting | Entrancing | Captivating | Spellbinding | Mesmerising / Mesmerizing
+2 Eye-catching | Eye catching
+2 Easy on the eye | Easy on the eyes
+2 Hot
+2 Foxy
+2 Drop-dead gorgeous | Drop dead gorgeous
+2 Knockout | A knockout
+2+ A beauty | Looker / A looker | Stunner / A stunner
+2+ Dapper | Spiffy | Snazzy | Dashing | Suave
+2+ Chic | Stylish | Classy | Sophisticated
+2 Statuesque
+2 Shapely
+2+ Appealing | Aesthetic / Aesthetically pleasing
+2 Photogenic
+2 Pretty as a peach | Peachy
+2 Lush
+2+ Sublime | Resplendent
+2 Gorge | Gorj
+2 Schmick
+2 Bonzer
+3 Winsome
+3 Ethereal
+3 Luminous
+3 Lustrous
+3 Celestial
+3 Seraphic
+3 Well-favoured | Well favoured | Well-favored
+3 Prepossessing
+3 Becoming
+3 Sleek
+3 Svelte
+3 Willowy
+3 Lissom | Lissome
+3 Dishy
+3+ Bellissima / Bella / Bello | Belle
+3 Jolie
+3+ Hermosa / Hermoso | Bonita / Bonito | Guapa / Guapo | Linda
+3+ Schön / Schon | Hübsch / Hubsch
+3 Kawaii
+6 Pulchritudinous :: A long, rather clumsy-sounding word that means beautiful, from the Latin pulcher; it is famous for sounding nothing like what it means.
+x Ugly | Hideous | Plain | Gross :: The opposite, sorry.
+x Beautiful | Beautify :: That is the word itself. Find another.
+x Makeup | Flower | Model :: That might be beautiful, but it is not a word for beautiful.
