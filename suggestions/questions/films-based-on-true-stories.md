@@ -1,0 +1,311 @@
+# Name a film based on a true story.
+
+Question id: `films-based-on-true-stories` · category: culture · source: `data/daily-more.json`
+
+Rules: Any feature film that tells (or closely dramatises) real events or the life of a real person. Biopics count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (279 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Apollo 13 — Apollo Thirteen
+- Hidden Figures
+- Catch Me If You Can
+- The Blind Side
+- Cool Runnings
+- Bohemian Rhapsody
+- Lion
+- Rabbit-Proof Fence
+- Elvis
+- Oppenheimer — Openheimer
+- Red Dog
+
+### Tier 2: common (45)
+
+- Titanic — Titanik
+- Schindler's List
+- Remember the Titans
+- The Social Network
+- Rocketman
+- Hacksaw Ridge
+- Gallipoli
+- The Dish
+- Erin Brockovich — Erin Brokovich
+- A Beautiful Mind
+- The Theory of Everything
+- The Imitation Game
+- Sully
+- Captain Phillips
+- Argo
+- 127 Hours
+- The King's Speech
+- Braveheart
+- Moneyball
+- The Pursuit of Happyness — Pursuit of Happiness
+- Seabiscuit
+- Invictus
+- Rush
+- Ford v Ferrari — Le Mans '66
+- Eddie the Eagle
+- I, Tonya
+- Into the Wild
+- Lincoln
+- Selma
+- 12 Years a Slave — Twelve Years a Slave
+- Hotel Rwanda
+- Spotlight
+- The Big Short
+- The Wolf of Wall Street
+- Dunkirk
+- Saving Mr. Banks
+- Walk the Line
+- Ray
+- Chariots of Fire
+- Miracle
+- Rudy
+- The Sound of Music
+- Bridge of Spies
+- The Founder
+- Steve Jobs — Jobs
+
+### Tier 3: known to fans (130)
+
+- The Post
+- All the President's Men
+- First Man
+- Everest
+- Unbroken
+- Patch Adams
+- Awakenings
+- The Greatest Showman
+- Mao's Last Dancer
+- Ned Kelly
+- Breaker Morant
+- Penguin Bloom
+- Ride Like a Girl
+- Molly's Game
+- Darkest Hour
+- Gandhi
+- Lawrence of Arabia
+- Amadeus
+- Raging Bull
+- Goodfellas
+- Cinderella Man
+- Ali
+- King Richard
+- Battle of the Sexes
+- Free Solo
+- Green Book
+- Hachi: A Dog's Tale — Hachi | Hachiko
+- Marley & Me
+- A Street Cat Named Bob
+- Eight Below
+- Dolphin Tale
+- We Bought a Zoo
+- Born Free
+- Balto
+- Togo
+- Secretariat
+- Soul Surfer
+- McFarland, USA
+- The Rookie
+- Million Dollar Arm
+- Glory Road
+- Coach Carter
+- The Express
+- 42
+- The Fighter
+- The Iron Claw
+- Concussion
+- Ip Man
+- Mary Queen of Scots
+- Elizabeth
+- The Favourite
+- The Young Victoria
+- Victoria & Abdul
+- Marie Antoinette
+- The Last Emperor
+- Spencer
+- The Queen
+- Judy
+- Tolkien
+- Goodbye Christopher Robin
+- Miss Potter
+- Finding Neverland
+- Mank
+- Ed Wood
+- Capote
+- Frida
+- Pollock
+- Big Eyes
+- Lust for Life
+- Loving Vincent
+- Gorillas in the Mist
+- Out of Africa
+- Lorenzo's Oil
+- Dallas Buyers Club
+- Philadelphia
+- Milk
+- The Elephant Man
+- My Left Foot
+- Shine
+- Ruby Bridges
+- Harriet
+- Malcolm X
+- Mandela: Long Walk to Freedom — Long Walk to Freedom
+- The Lady
+- Alive
+- Society of the Snow
+- The Impossible
+- Deepwater Horizon
+- Thirteen Lives
+- Adrift
+- In the Heart of the Sea
+- Kon-Tiki
+- The Lost City of Z
+- Shackleton
+- Tracks
+- Oddball
+- Phar Lap
+- Swimming Upstream
+- Romulus, My Father
+- The Sapphires
+- Balibo
+- Ali's Wedding
+- Beneath Hill 60
+- The Lighthorsemen
+- Danger Close — Danger Close: The Battle of Long Tan
+- Kokoda
+- The Railway Man
+- Black Hawk Down
+- Pearl Harbor — Pearl Harbour
+- Tora! Tora! Tora!
+- The Great Escape
+- The Pianist
+- The Diary of Anne Frank
+- Valkyrie
+- Downfall
+- Defiance
+- Midway
+- Flags of Our Fathers
+- Letters from Iwo Jima
+- 13 Hours
+- American Sniper
+- Lone Survivor
+- Zero Dark Thirty
+- The Killing Fields
+- Rescue Dawn
+- Born on the Fourth of July
+- Good Morning, Vietnam
+- We Were Soldiers
+- Glory
+- 12 Strong
+
+### Tier 4: obscure (92)
+
+- Munich
+- The Insider
+- Dark Waters
+- Silkwood
+- Norma Rae
+- The Aviator
+- Amelia
+- The Right Stuff
+- October Sky
+- The Man Who Knew Infinity
+- Radioactive
+- The Current War
+- Tesla
+- Temple Grandin
+- Freedom Writers
+- Stand and Deliver
+- Lean on Me
+- Music of the Heart
+- A Quiet Passion
+- Becoming Jane
+- Mary Shelley
+- Bright Star
+- Chaplin
+- Stan & Ollie
+- The Disaster Artist
+- La Bamba
+- Straight Outta Compton
+- Respect
+- Bob Marley: One Love — One Love
+- Back to Black
+- Better Man
+- A Complete Unknown
+- Maestro
+- Air
+- BlackBerry
+- Tetris
+- Flamin' Hot
+- The Boys in the Boat
+- Nyad
+- Rustin
+- Ferrari
+- Priscilla
+- Napoleon
+- Killers of the Flower Moon
+- Gran Turismo
+- Chevalier
+- The Woman King
+- Till
+- Emancipation
+- She Said
+- The Lost King
+- The Duke
+- The Dig
+- The Alamo
+- Tombstone
+- Wyatt Earp
+- Butch Cassidy and the Sundance Kid — Butch Cassidy
+- Bonnie and Clyde
+- Public Enemies
+- American Gangster
+- The Irishman
+- Casino
+- Donnie Brasco
+- Escape from Alcatraz
+- Papillon
+- Dog Day Afternoon
+- American Hustle
+- The Bling Ring
+- Hustlers
+- War Dogs
+- Frost/Nixon
+- Vice
+- JFK
+- Thirteen Days
+- Jackie
+- Nixon
+- LBJ
+- The Iron Lady
+- Churchill
+- The Two Popes
+- Evita
+- Che
+- The Motorcycle Diaries
+- Dangal
+- Super 30
+- Pad Man
+- Bhaag Milkha Bhaag
+- The Intouchables
+- The Untouchables
+- The Diving Bell and the Butterfly
+- La Vie en Rose
+- Joyeux Noël
+
+### Tier 6: rare jackpots (1)
+
+- Dawn!
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Jaws | Rocky | Forrest Gump | Gladiator | Rain Man | Life of Pi | Jurassic Park | Star Wars | Harry Potter | The Martian | Fargo — "Made up, even if it feels real. Which film told a true story?"

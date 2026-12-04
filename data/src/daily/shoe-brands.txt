@@ -1,0 +1,169 @@
+id: shoe-brands
+text: Name a brand of shoes, boots or sneakers.
+category: misc
+flavor: Wet footprints lead up from the waterline and stop at your door. Nobody stocks that size.
+rules: Any real brand known for making footwear, from sneakers and school shoes to boots, thongs and high heels.
+---
+1 Nike | Nikey | Nikee | Air Jordan | Jordans | Jordan | Air Max | Air Force 1
+1 Adidas | Addidas | Adiddas | Adidass
+1 Converse | Chuck Taylor | Chucks | All Stars | Converce
+1 Vans | Van's | Vanz
+1 Puma | Pumas | Pooma
+1 Reebok | Rebok | Reebock | Rebook
+1 New Balance | Newbalance | NB
+1 Skechers | Sketchers | Skecher | Sketcher
+1 Asics | ASICS | Asix | Asicks
+1 Crocs | Croc | Krocs
+2 Dr. Martens | Doc Martens | Docs | Doc Marten | Dr Martens | DMs | Doctor Martens | Dr Marten
+2 Ugg | UGG | Uggs | Ugg boots | Ug
+2 Birkenstock | Birkenstocks | Birks | Birkenstok
+2 Havaianas | Havianas | Havaiana | Havainas
+2 Timberland | Timberlands | Timbs
+2 Blundstone | Blundstones | Blunnies | Blundies | Blundstone boots
+2 R.M. Williams | RM Williams | RM's | R M Williams
+2 Clarks | Clark's | Clarkes
+2 Steve Madden | Steve Maddens
+2 Jimmy Choo | Jimmy Choos
+2 Christian Louboutin | Louboutin | Louboutins | Red bottoms | Laboutin
+2 Manolo Blahnik | Manolos | Manolo
+2 Hush Puppies | Hushpuppies | Hush Puppy
+2 Fila | Filla
+2 Under Armour | Under Armor
+2 Brooks | Brooks Running
+2 Saucony | Sauconey
+2 Mizuno
+2 Hoka | Hoka One One | Hokas
+2 On | On Running | On Cloud | On Clouds
+2 Salomon | Salomons
+2 Merrell | Merrells | Merrel
+2 Keen | Keens
+2 Teva | Tevas
+2 Dunlop Volley | Volley | Volleys | Dunlop Volleys | Dunlop
+2 Bata | Bata Scout
+2 Toms | TOMS
+2 Allbirds | All birds
+2 Veja | Vejas
+2 Ecco
+2 Geox
+2 Camper
+2 Kickers
+2 K-Swiss | K Swiss
+2 Le Coq Sportif
+2 Diadora
+2 Lotto
+2 Hi-Tec | Hi Tec | HiTec
+2 Etnies
+2 DC Shoes | DC
+2 Heelys | Heelies | Heely
+2 Rockport
+2 Florsheim
+2 Julius Marlow
+2 Grosby | Grosby slippers
+2 Ascent | Ascent school shoes
+2 Harrison | Harrison school shoes
+2 Bobux
+2 Yeezy | Yeezys | Adidas Yeezy
+2 Gucci
+2 Prada
+2 Balenciaga
+2 Golden Goose | Golden Goose sneakers
+2 Wittner
+2 Novo
+2 Betts
+2 Williams | Williams shoes
+2 Mollini
+2 Sperry | Sperry Top-Sider | Top-Siders
+3 Steel Blue
+3 Redback | Redback boots
+3 Rossi | Rossi boots
+3 Mongrel boots | Mongrel
+3 Oliver | Oliver boots
+3 KingGee
+3 Caterpillar | Cat boots | CAT
+3 Wolverine
+3 Red Wing | Red Wing Shoes
+3 Frye
+3 Sorel
+3 Hunter | Hunter boots | Hunter wellies
+3 Aigle
+3 Superga
+3 Onitsuka Tiger | Onitsuka
+3 Supra
+3 Osiris
+3 Globe | Globe shoes
+3 Emerica
+3 Lakai
+3 Palladium
+3 Moon Boot | Moon Boots
+3 British Knights | BK
+3 Pony
+3 Ellesse
+3 Kappa
+3 Umbro
+3 Joma
+3 Diesel
+3 Ted Baker
+3 Kate Spade
+3 Michael Kors
+3 Tory Burch
+3 Coach
+3 Salvatore Ferragamo | Ferragamo
+3 Tod's | Tods
+3 Church's | Churchs
+3 Loake
+3 Grenson
+3 Cole Haan
+3 Ralph Lauren | Polo
+3 Tommy Hilfiger
+3 Calvin Klein
+3 Guess
+3 Nine West
+3 Aldo
+3 Charles & Keith | Charles and Keith
+3 Zara
+3 Mephisto
+3 Rieker
+3 Josef Seibel
+3 Naturalizer
+3 Bared | Bared footwear
+3 Ziera
+3 Frankie4
+3 Vionic
+3 Fitflop | FitFlop | Fit Flop
+3 Ipanema
+3 Rider
+3 Emu Australia | Emu | Emu boots
+3 Bearpaw
+3 Minnetonka
+3 Native | Native Shoes
+3 Melissa
+3 Muck Boot | Muck Boots
+4 Gola
+4 Patrick
+4 Karhu
+4 Inov-8 | Inov8
+4 Altra
+4 La Sportiva
+4 Scarpa
+4 Lowa
+4 Zamberlan
+4 Vivobarefoot
+4 Xero Shoes
+4 Spenco
+4 Pedro | Pedro shoes
+4 Bally
+4 Berluti
+4 John Lobb
+4 Crockett & Jones
+4 Hogan
+4 Valentino
+4 Roger Vivier
+4 Stuart Weitzman
+4 Giuseppe Zanotti
+4 Sergio Rossi
+4 Rene Caovilla
+5 Spring Court
+6 Novesta :: A canvas sneaker brand made since 1939 in Partizánske, Slovakia, a town first built around a Bata shoe factory.
+6 KangaROOS | Kangaroos :: An American sneaker brand from 1979 whose shoes had a small zip pocket on the side for keys or coins.
+x Shoes | Sneakers | Boots | Runners :: That is the kind of shoe. Which brand?
+x Foot Locker | Athlete's Foot | Platypus | Hype DC | Payless :: A shoe shop that sells other brands, not a shoe brand.

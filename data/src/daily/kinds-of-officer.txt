@@ -1,0 +1,96 @@
+id: kinds-of-officer
+text: Name a kind of officer, like a police officer.
+category: misc
+flavor: The ship's log is signed by an officer whose rank no living sailor can explain.
+rules: Any real job or rank called a ___ officer, by its full name or the first part alone, including CEO-style chief officers.
+---
+1 Police officer | Police | Policeman | Policewoman | Cop | Polise officer | Constable
+1 Customs officer | Customs | Border Force officer | Border officer | Border guard
+1 Parking officer | Parking inspector | Parking ranger | Parking warden | Traffic warden | Parking
+1 Chief executive officer | CEO | Chief executive | Chief exec
+1 Fire officer | Firefighter | Fireman | Fire
+1 Prison officer | Corrections officer | Correctional officer | Prison guard | Jail guard | Prison
+1 Army officer | Army | Military officer | Commissioned officer
+1 Navy officer | Naval officer | Navy | Naval
+2 Immigration officer | Immigration
+2 Probation officer | Probation
+2 Parole officer | Parole
+2 Chief financial officer | CFO | Finance officer | Financial officer
+2 Chief operating officer | COO
+2 Chief technology officer | CTO | Chief information officer | CIO
+2 Chief marketing officer | CMO
+2 Medical officer | Doctor | Medical
+2 Health officer | Environmental health officer | Health inspector
+2 Safety officer | WHS officer | OHS officer | Work health and safety officer | Fire warden | Safety
+2 Press officer | Media officer | Public relations officer | PR officer
+2 Liaison officer | Liaison
+2 Welfare officer | Welfare
+2 Truancy officer | Truant officer | Attendance officer
+2 Returning officer | Electoral officer | Election officer
+2 Transit officer | Transport officer | Ticket inspector | Revenue protection officer
+2 Warrant officer | Warrant
+2 Petty officer | Petty
+2 Flying officer | Flying
+2 Pilot officer
+2 First officer | Co-pilot | Copilot | First mate
+2 Executive officer | XO
+2 Commanding officer | CO | Commander
+2 Duty officer | Officer on duty | Duty
+2 Peace officer
+2 Loan officer | Lending officer | Loans officer
+2 Admissions officer | Admissions
+2 Fisheries officer | Fisheries inspector | Fisheries | Fishing inspector
+2 Wildlife officer | Wildlife ranger | Park ranger | Ranger
+2 Animal control officer | Dog catcher | Animal control
+2 Biosecurity officer | Quarantine officer | Quarantine | Biosecurity
+3 Compliance officer | Compliance
+3 Information officer | Communications officer | Comms officer
+3 Project officer | Project
+3 Policy officer | Policy
+3 Youth officer | Youth worker
+3 Community liaison officer | Community officer
+3 Training officer | Training
+3 Recruitment officer | Recruiting officer | Recruiter
+3 Human resources officer | HR officer
+3 Data protection officer | Privacy officer | DPO
+3 Intelligence officer | Intelligence
+3 Signals officer | Signals
+3 Engineering officer | Engineer officer
+3 Watch officer | Officer of the watch | Officer of the deck
+3 Second officer | Second mate
+3 Third officer | Third mate
+3 Chief officer | Chief mate
+3 Non-commissioned officer | NCO | Sergeant | Corporal
+3 Staff officer
+3 Field officer
+3 Flag officer | Admiral
+3 General officer | General
+3 Customs and excise officer | Excise officer | Excise
+3 Tax officer | Tax inspector | Taxman | Tax
+3 Revenue officer | Revenue
+3 Building officer | Building inspector | Building certifier
+3 Planning officer | Town planner | Planning
+3 Housing officer | Housing
+3 Child protection officer | Caseworker
+3 School resource officer
+3 Diversity officer | Inclusion officer
+3 Accounts officer | Accounts | Accountant
+3 Records officer | Records
+3 Sustainability officer | Environmental officer | Environment officer
+3 Investigating officer | Detective | Investigator
+3 Arresting officer
+3 Presiding officer | Speaker | President of the Senate
+3 Marine officer | Marine
+3 Ship's officer | Deck officer
+3 Embassy officer | Consular officer | Consul | Diplomat
+3 Court officer | Bailiff | Sheriff's officer | Sheriff
+3 Lifeguard officer | Beach inspector
+4 Equality officer
+4 Chief happiness officer
+4 Officer cadet | Cadet
+4 Petty officer first class
+4 Range officer | Range
+5 Chief medical officer | Chief health officer
+6 Officer of arms | Herald :: Heralds and pursuivants of the College of Arms, officers of arms, still record coats of arms and bloodlines in London, as they have since 1484.
+x Officer | Officers | Official :: Just "officer". What kind?
+x Office worker | Office :: Someone who works in an office, not an officer.

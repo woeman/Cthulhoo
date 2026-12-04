@@ -1,0 +1,97 @@
+id: kinds-of-holiday
+text: Name a kind of holiday or trip (a ___ holiday).
+category: misc
+flavor: Bags packed, out-of-office on. The deep offers a very long cruise, one way only.
+rules: Any kind of holiday, getaway or trip people go on, like a beach holiday, a cruise or a road trip.
+---
+1 Beach holiday | Beach | Beach trip | Seaside holiday | Beach holliday
+1 Camping | Camping trip | Camp | Camping holiday | Campin
+1 Cruise | Cruise holiday | Cruising | Cruise ship | Crooze
+1 Road trip | Roadtrip | Road-trip | Driving holiday | Drive holiday
+1 Ski trip | Ski holiday | Skiing | Ski | Snow trip | Snow holiday | Snowboarding
+1 Overseas trip | Overseas holiday | Trip overseas | International trip | Going overseas | Abroad
+1 Theme park trip | Theme park holiday | Disneyland | Disney World | Theme park
+1 Staycation | Stay-cation | Staycay
+1 Honeymoon | Honey moon | Honeymoon trip
+1 School holidays | School holiday | Holidays
+2 Caravan holiday | Caravanning | Caravan trip | Caravan
+2 Glamping
+2 Resort holiday | Resort | All-inclusive | All inclusive | All-inclusive resort
+2 Island holiday | Tropical holiday | Island getaway
+2 City break | City trip | City holiday | Weekend away | Weekend getaway | Mini break | Minibreak
+2 Backpacking | Backpacker | Gap year | Backpacking trip
+2 Bushwalking | Hiking | Hiking trip | Trekking | Walking holiday | Hike | Trek
+2 Safari | African safari | Wildlife safari
+2 Adventure holiday | Adventure trip | Adventure travel
+2 Package holiday | Package tour | Tour | Bus tour | Coach tour | Guided tour | Tour group
+2 Family holiday | Family trip | Family vacation
+2 Girls' trip | Girls trip | Boys' trip | Boys trip | Lads' holiday | Buck's trip | Hens trip | Hen's party trip
+2 Solo trip | Solo travel | Solo holiday
+2 Work trip | Business trip | Conference trip
+2 School camp | School trip | School excursion | Excursion | Field trip
+2 Farm stay | Farmstay | Farm holiday
+2 Fishing trip | Fishing holiday | Fishing
+2 Surf trip | Surfing holiday | Surf camp | Surfing
+2 Dive trip | Diving holiday | Scuba diving trip | Snorkelling trip
+2 Sailing holiday | Sailing trip | Yacht holiday | Boating holiday | Houseboat | Houseboat holiday
+2 Train trip | Rail holiday | Train holiday | Train journey
+2 Cycling holiday | Bike tour | Cycling trip
+2 Spa holiday | Spa retreat | Wellness retreat | Retreat | Yoga retreat
+2 Day trip | Day out
+2 Weekend trip | Long weekend | Long weekend away
+2 Christmas holiday | Christmas holidays | Summer holiday | Summer holidays | Winter holiday | Easter holiday | Easter holidays
+2 Shopping trip | Shopping holiday
+2 Food tour | Wine tour | Wine tasting trip | Food and wine holiday | Foodie trip
+2 Cultural trip | History tour | Sightseeing | Sightseeing tour
+2 Pilgrimage
+2 Volunteering trip | Voluntourism | Volunteer holiday
+2 Working holiday | Working holiday visa
+2 Study trip | Study abroad | Exchange | Student exchange | Language holiday
+2 Visiting family | Visiting relatives | Visiting friends | Visiting grandparents | Going to Grandma's
+2 Holiday house | Beach house | Holiday home | Cabin holiday | Cottage | Shack | Bach | Airbnb
+2 Hotel stay | Hotel | Motel
+2 Bed and breakfast | B&B | B and B
+2 Hostel | Youth hostel
+2 Outback trip | Outback holiday | Grey nomad trip | Big lap | Lap of Australia
+2 Rainforest holiday | Jungle trip
+2 Lake holiday | Lake trip | River holiday
+2 Mountain holiday | Mountain trip | Mountains
+2 Sports trip | Sports tour | Footy trip | Grand Final trip
+2 Concert trip | Festival trip | Music festival
+2 Babymoon
+2 Anniversary trip | Anniversary getaway | Romantic getaway | Romantic holiday | Couples' retreat
+2 Wedding trip | Destination wedding
+2 Birthday trip | Birthday getaway
+2 Holiday at home | Home holiday
+2 Space holiday | Space tourism | Trip to space
+2 Eco holiday | Eco tour | Ecotourism
+2 Island hopping
+2 Interrail | Eurail | Inter-rail
+2 Bus trip | Greyhound trip
+2 Fly-drive | Fly drive
+2 House swap | Home swap | Home exchange
+2 House sitting | Pet sitting
+2 Couch surfing | Couchsurfing
+2 Last-minute holiday | Last minute holiday | Last-minute trip
+2 Budget holiday | Cheap holiday | Luxury holiday | Luxury trip
+2 Sun holiday | Sunshine holiday | Winter sun
+2 Northern lights trip | Aurora trip | Aurora holiday
+2 Walking tour
+2 Canoe trip | Kayaking trip | Rafting trip | White water rafting
+2 Horse riding holiday | Trail ride | Pony trek
+2 Golf holiday | Golf trip
+2 Cooking holiday | Cooking school holiday
+2 Art holiday | Painting holiday
+3 Medical tourism
+3 Agritourism | Agri-tourism
+3 Bleisure | Bleisure trip
+3 Workcation | Workation
+3 Expedition | Antarctic cruise | Antarctica trip
+3 River cruise
+3 Barge holiday | Canal boat holiday | Narrowboat holiday
+3 Ghost tour
+3 Stargazing trip | Astro tourism | Astrotourism
+3 Mystery trip | Mystery holiday
+6 Grand Tour | The Grand Tour :: The long trip around Europe's art and ruins that young British aristocrats took in the 1600s and 1700s to finish their education.
+2~ Public holiday | Public holidays :: That is a day off, not a trip, but it is a holiday. The deep counts it.
+x Monday | Homework | Work | Sick day :: Not a trip at all. Where are you going?

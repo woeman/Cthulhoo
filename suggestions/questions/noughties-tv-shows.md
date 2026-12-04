@@ -1,0 +1,368 @@
+# Name a TV show that first aired in the 2000s (2000 to 2009).
+
+Question id: `noughties-tv-shows` · category: culture · source: `data/daily-more.json`
+
+Rules: Any TV series (any country) whose first episode went to air between 2000 and 2009. Remakes count if that version began then.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (335 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- The Office
+- Glee
+- Lost
+- Hannah Montana — Hanna Montana
+- Breaking Bad
+- Doctor Who — Dr Who | Docter Who
+- Grey's Anatomy — Grey's | Grays Anatomy
+- How I Met Your Mother — HIMYM
+- The Big Bang Theory
+- Gilmore Girls — Gilmour Girls
+
+### Tier 2: common (45)
+
+- Desperate Housewives
+- Gossip Girl
+- The O.C.
+- One Tree Hill
+- Smallville
+- Top Gear
+- The Bachelor
+- Heroes
+- House — House M.D.
+- 24 — Twenty Four
+- CSI: Crime Scene Investigation — CSI | CSI Miami | CSI: NY
+- NCIS
+- Bones
+- Criminal Minds
+- Prison Break
+- Dexter
+- Mad Men
+- 30 Rock — Thirty Rock
+- Arrested Development
+- Scrubs
+- Modern Family
+- Parks and Recreation — Parks and Rec
+- Community
+- Malcolm in the Middle
+- Everybody Hates Chris
+- Two and a Half Men
+- Curb Your Enthusiasm
+- Supernatural
+- Battlestar Galactica
+- Firefly
+- Veronica Mars
+- The Vampire Diaries
+- True Blood
+- Ugly Betty
+- Monk
+- Psych
+- Burn Notice
+- Chuck
+- Friday Night Lights
+- Pushing Daisies
+- The Wire
+- Survivor
+- Big Brother
+- American Idol
+- Australian Idol
+
+### Tier 3: known to fans (150)
+
+- The X Factor
+- Dancing with the Stars
+- Strictly Come Dancing — Strictly
+- The Amazing Race
+- The Biggest Loser
+- MasterChef Australia — MasterChef
+- Deal or No Deal
+- Kath & Kim
+- Summer Heights High
+- Packed to the Rafters
+- McLeod's Daughters
+- Underbelly
+- Rove — Rove Live
+- The Chaser's War on Everything — The Chaser
+- Spicks and Specks
+- Little Britain
+- The Mighty Boosh
+- Gavin & Stacey
+- The Inbetweeners
+- Skins
+- Peep Show
+- Spooks
+- Merlin
+- Life on Mars
+- Ashes to Ashes
+- Torchwood
+- Avatar: The Last Airbender — Avatar | The Last Airbender
+- Phineas and Ferb
+- Ben 10 — Ben Ten
+- The Fairly OddParents
+- Kim Possible
+- Lizzie McGuire — Lizzie Maguire
+- That's So Raven
+- The Suite Life of Zack & Cody — Suite Life
+- Wizards of Waverly Place
+- iCarly
+- Drake & Josh
+- Zoey 101
+- Naruto
+- Dora the Explorer — Dora
+- Go, Diego, Go!
+- Peppa Pig — Pepa Pig
+- In the Night Garden
+- Charlie and Lola
+- Shaun the Sheep
+- Kitchen Nightmares — Ramsay's Kitchen Nightmares
+- Hell's Kitchen
+- Project Runway
+- America's Next Top Model — Top Model
+- Australia's Got Talent — America's Got Talent | Britain's Got Talent | Got Talent
+- The Apprentice
+- Dragons' Den
+- Keeping Up with the Kardashians — Kardashians
+- The Hills
+- Jersey Shore
+- Entourage
+- Weeds
+- Rome
+- Deadwood
+- The Tudors
+- Band of Brothers
+- Fringe
+- Castle
+- The Mentalist
+- Numb3rs — Numbers
+- Medium
+- Ghost Whisperer
+- Without a Trace
+- Cold Case
+- Las Vegas
+- Joey
+- My Name Is Earl
+- Reno 911!
+- According to Jim
+- Still Standing
+- Yes, Dear
+- Rules of Engagement
+- Corner Gas
+- Flight of the Conchords
+- The Colbert Report
+- The Graham Norton Show
+- QI
+- Would I Lie to You?
+- 8 Out of 10 Cats — Eight Out of Ten Cats
+- Mock the Week
+- Thank God You're Here
+- Gruen Transfer — Gruen
+- Bondi Rescue
+- Border Security
+- The Block
+- Dancing on Ice
+- I'm a Celebrity... Get Me Out of Here! — I'm a Celebrity
+- So You Think You Can Dance — SYTYCD
+- Blue Water High
+- Millionaire Hot Seat — Hot Seat
+- Ben and Holly's Little Kingdom — Ben and Holly
+- Californication
+- Sons of Anarchy
+- Til Death
+- Australian Survivor
+- Queer Eye — Queer Eye for the Straight Guy
+- Pimp My Ride
+- The Blue Planet
+- Robot Chicken
+- H2O: Just Add Water — H2O
+- Mortified
+- The Saddle Club
+- Lockie Leonard
+- The Sleepover Club
+- Holly's Heroes
+- Sea Patrol
+- East West 101
+- The Secret Life of Us
+- Love My Way
+- MDA
+- Rush
+- City Homicide
+- Satisfaction
+- Out of the Blue
+- We Can Be Heroes
+- The Librarians
+- Review with Myles Barlow
+- Stupid, Stupid Man
+- Very Small Business
+- Wilfred
+- The Strip
+- Bed of Roses
+- Dirt Game
+- Talkin' 'Bout Your Generation
+- Hole in the Wall
+- Ladette to Lady
+- Supernanny
+- Wife Swap
+- Extreme Makeover: Home Edition — Extreme Makeover
+- Cribs — MTV Cribs
+- Punk'd
+- Laguna Beach
+- The Simple Life
+- The Osbournes
+- Newlyweds
+- Top Chef
+- Cake Boss
+- Ace of Cakes
+- Man vs. Wild
+- MythBusters
+- Deadliest Catch
+- Dirty Jobs
+- Ice Road Truckers
+- Planet Earth
+- Extras
+
+### Tier 4: obscure (129)
+
+- Green Wing
+- The Thick of It
+- Black Books
+- Coupling
+- Outnumbered
+- The IT Crowd
+- Miranda
+- Not Going Out
+- My Family
+- Hustle
+- Waking the Dead
+- New Tricks
+- Foyle's War
+- Lewis
+- Doc Martin
+- Cranford
+- Lark Rise to Candleford
+- Robin Hood
+- Primeval
+- Being Human
+- Misfits
+- Shameless
+- Waterloo Road
+- Teachers
+- The Shield
+- Nip/Tuck
+- Rescue Me
+- Six Feet Under
+- Boston Legal
+- Private Practice
+- Brothers & Sisters
+- Six Degrees
+- Commander in Chief
+- Alias
+- Jericho
+- Kyle XY
+- Eureka
+- Warehouse 13
+- Dollhouse
+- Stargate Atlantis
+- Stargate Universe
+- Star Trek: Enterprise — Enterprise
+- Terminator: The Sarah Connor Chronicles — Sarah Connor Chronicles
+- Flashforward
+- The 4400
+- Invasion
+- Surface
+- Ghost Hunters
+- Everwood
+- Joan of Arcadia
+- Reba
+- George Lopez
+- The Bernie Mac Show
+- Even Stevens
+- Phil of the Future
+- Jonas — Jonas LA
+- Sonny with a Chance
+- Unfabulous
+- Ned's Declassified School Survival Guide — Ned's Declassified
+- True Jackson, VP — True Jackson
+- Big Time Rush
+- The Naked Brothers Band
+- Life with Derek
+- Instant Star
+- Degrassi: The Next Generation
+- Danny Phantom
+- Jimmy Neutron — The Adventures of Jimmy Neutron
+- Teen Titans
+- Justice League
+- Codename: Kids Next Door — Kids Next Door
+- Foster's Home for Imaginary Friends
+- Camp Lazlo
+- The Grim Adventures of Billy & Mandy — Billy and Mandy
+- Chowder
+- Flapjack
+- Johnny Test
+- Totally Spies!
+- Code Lyoko
+- W.I.T.C.H.
+- Winx Club — Winx
+- Atomic Betty
+- Martin Mystery
+- American Dragon: Jake Long — American Dragon
+- The Replacements
+- The Emperor's New School
+- Lilo & Stitch: The Series
+- Brandy & Mr. Whiskers
+- Dave the Barbarian
+- The Penguins of Madagascar
+- The Mighty B!
+- El Tigre
+- My Life as a Teenage Robot — Teenage Robot
+- Invader Zim
+- Yu-Gi-Oh!
+- Bakugan
+- Beyblade
+- Bleach
+- Fullmetal Alchemist
+- American Dad!
+- The Cleveland Show
+- Aqua Teen Hunger Force
+- The Boondocks
+- Little Einsteins
+- Handy Manny
+- Mickey Mouse Clubhouse
+- Wow! Wow! Wubbzy!
+- The Backyardigans
+- Higglytown Heroes
+- LazyTown
+- Yo Gabba Gabba!
+- Super Why!
+- Wonder Pets
+- Max & Ruby
+- The Upside Down Show
+- Timmy Time
+- Fifi and the Flowertots — Fifi
+- Roary the Racing Car
+- Waybuloo
+- Me Too!
+- Big Cook, Little Cook
+- Balamory
+- Tikkabilla
+- Engie Benjy
+- Boohbah
+- Mama Mirabelle's Home Movies
+- Guess with Jess
+- Pocoyo
+- Olivia
+- Jakers! The Adventures of Piggley Winks — Jakers
+
+### Tier 6: rare jackpots (1)
+
+- Pizza
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Friends | Seinfeld | The Simpsons | Frasier | Buffy the Vampire Slayer | Buffy | Charmed | Dawson's Creek | That '70s Show | Family Guy | SpongeBob SquarePants | SpongeBob | Sabrina the Teenage Witch | Futurama | King of the Hill | Everybody Loves Raymond | The Sopranos | Ed, Edd n Eddy | Pokémon | Bob the Builder | Tweenies | Hi-5 | Pingu | Blue Heelers | All Saints | Midsomer Murders | Grand Designs | Better Homes and Gardens | RPA | Good News Week | Hollyoaks | Teletubbies | Who Wants to Be a Millionaire? | The King of Queens | Stingers — "That one first aired before 2000. A little too old."
+- Stranger Things | Game of Thrones | The Crown | Bluey | Downton Abbey | Sherlock | The Walking Dead | Victorious | Dance Academy | Angry Boys | Bob's Burgers | Bubble Guppies | Crownies | Adventure Time | Regular Show | Gravity Falls | Brooklyn Nine-Nine — "That one first aired in 2010 or later. A little too new."

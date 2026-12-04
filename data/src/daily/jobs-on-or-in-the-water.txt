@@ -1,0 +1,108 @@
+id: jobs-on-or-in-the-water
+text: Name a job done on or in the water, like a lifeguard or a sailor.
+category: misc
+flavor: Every crew that works these waters signs on for one season. The sea decides when the season ends.
+rules: Any real job where you spend much of your working time on a boat, in the sea, a river, a lake or a pool.
+---
+1 Lifeguard | Life guard | Lifesaver | Life saver | Surf lifesaver | Pool lifeguard
+1 Sailor | Seaman | Seafarer | Deckhand | Deck hand | Mariner | Saylor
+1 Fisherman | Fisher | Fisherwoman | Commercial fisher | Trawlerman | Fishermen
+1 Diver | Scuba diver | Commercial diver | Deep sea diver | Dive instructor | Scuba instructor
+1 Captain | Ship's captain | Sea captain | Skipper | Boat captain | Master mariner
+1 Marine biologist | Marine scientist | Marine biologyst | Oceanographer
+1 Swimming teacher | Swim teacher | Swimming instructor | Swim coach | Swimming coach
+1 Surfer | Pro surfer | Professional surfer | Surf instructor | Surfing instructor
+2 Ferry driver | Ferry master | Ferry captain | Ferry deckhand
+2 Navy sailor | Navy | Naval officer | Submariner
+2 Coast guard | Coastguard
+2 Water police | Marine police | Harbour police | Water police officer
+2 Pearl diver | Pearler
+2 Oyster farmer | Fish farmer | Aquaculture worker | Mussel farmer
+2 Lobster fisherman | Cray fisherman | Crayfisherman
+2 Kayak guide | Canoe guide | Kayak instructor
+2 Rafting guide | Raft guide | White-water rafting guide
+2 Sailing instructor | Sailing coach
+2 Rowing coach | Rower
+2 Swimmer | Pro swimmer | Olympic swimmer
+2 Water polo player
+2 Synchronised swimmer | Artistic swimmer
+2 Diving coach | Platform diver
+2 Cruise ship worker | Cruise ship staff | Cruise director | Cruise ship crew
+2 Gondolier
+2 Boatbuilder | Boat builder | Shipwright
+2 Harbour master | Harbourmaster | Harbor master
+2 Tugboat captain | Tug master | Tug driver
+2 Marine pilot | Harbour pilot | River pilot
+2 Lighthouse keeper | Lightkeeper
+2 Whale watching guide | Tour boat operator | Boat tour guide
+2 Snorkel guide | Reef guide | Dive guide
+2 Underwater photographer | Underwater cameraman | Underwater filmmaker
+2 Aquarium diver | Aquarist
+2 Hydrographer | Hydrographic surveyor
+2 Underwater welder
+2 Search and rescue | Rescue swimmer | Air sea rescue | Rescue diver
+2 Jet ski instructor | Jetski hire
+2 Water ski instructor | Waterskier
+2 Wakeboard instructor
+2 Kitesurfing instructor | Kitesurfer
+2 Yacht crew | Yachtie | Superyacht crew | Stewardess | Steward
+2 Ship's cook | Galley cook
+2 Ship's engineer | Marine engineer
+2 Navigator | Ship's navigator | Officer of the watch
+2 Purser
+2 Bosun | Boatswain | Bo'sun
+2 Pool attendant | Pool cleaner | Pool maintenance
+2 Ocean rower
+2 Sea kayaker
+2 Dredge operator | Dredger
+2 Oil rig worker | Offshore worker | Roughneck | Rigger
+2 Wharfie | Dock worker | Docker | Stevedore | Longshoreman
+3 Sponge diver
+3 Abalone diver
+3 Sea urchin diver
+3 Pearl farmer
+3 Ama | Ama diver | Haenyeo
+3 Boat mechanic | Marine mechanic
+3 Boat cleaner | Hull cleaner
+3 Water taxi driver | Water taxi
+3 Houseboat operator
+3 Barge operator | Bargeman | Lighterman | Narrowboat operator
+3 River boat captain | Paddle steamer captain | Riverboat pilot
+3 Punt operator | Punter
+3 Canal boat operator
+3 Salvage diver | Salvor | Shipwreck salvager
+3 Treasure hunter
+3 Marine archaeologist | Underwater archaeologist | Maritime archaeologist
+3 Clearance diver | Navy diver
+3 Shark researcher
+3 Dolphin trainer | Marine mammal trainer | Sea lion trainer
+3 Fishing charter skipper | Charter skipper | Fishing guide
+3 Fisheries officer | Fisheries inspector
+3 Marine park ranger
+3 Water quality scientist | Water sampler
+3 Buoy tender
+3 Cable layer
+3 Ice breaker crew | Icebreaker crew
+3 Antarctic expeditioner
+3 Beach patrol | Beach inspector
+3 Nipper coach
+3 Ocean swimmer | Marathon swimmer
+3 Coxswain | Cox
+3 Pilot boat crew
+3 Fish spotter
+3 Seaplane pilot | Float plane pilot
+3 Surf photographer
+3 Paddleboard instructor | SUP instructor
+3 Hydrologist
+3 Limnologist
+3 ROV pilot | Submersible pilot
+4 Mudlark
+4 Ferryman
+4 Waterman
+4 Lockkeeper | Lock keeper
+4 Wherryman
+5 Dory fisherman
+6 Saturation diver | Sat diver :: Sat divers live for weeks in pressurised chambers so they can work hundreds of metres deep on oil rigs without surfacing between shifts.
+6 Aquanaut :: An aquanaut lives underwater for days. The Aquarius reef base off Florida, 19 metres down, has hosted aquanauts since 1993.
+x Water | Ocean | Sea | Boat :: That is where the job is done, not the job.
+2~ Plumber :: Plenty of water, not much of it to swim in. We'll let it flow.

@@ -1,0 +1,72 @@
+id: things-you-do-at-home
+text: Name something you do at home.
+category: misc
+flavor: Home is warm and dry and full of light. The deep has never had one. Tell it what happens inside.
+rules: Any everyday activity people do at home, from chores and meals to hobbies, rest and play.
+---
+1 Sleep | Sleeping | Nap | Napping | Go to bed | Snooze | Rest
+1 Eat | Eating | Eat dinner | Have dinner | Have breakfast | Have lunch | Meals | Eat meals
+1 Watch TV | Watching TV | TV | Watch television | Watch a movie | Watch movies | Netflix | Watching telly
+1 Cook | Cooking | Make dinner | Cook dinner | Bake | Baking | Make lunch
+1 Clean | Cleaning | Tidy | Tidying | Tidy up | Clean up | Clean my room | Tidy my room
+1 Homework | Do homework | Doing homework | Study | Studying
+1 Read | Reading | Read a book | Read books
+1 Play | Playing | Play games | Play with toys | Play with my brother | Play with my sister
+1 Shower | Have a shower | Take a shower | Bath | Have a bath | Wash | Brush teeth | Brush my teeth
+1 Video games | Play video games | Gaming | Play Xbox | Play PlayStation | Play Switch | Minecraft | Fortnite
+2 Wash the dishes | Washing up | Do the dishes | Dishes | Dry the dishes | Wash up | Load the dishwasher | Empty the dishwasher
+2 Laundry | Do the washing | Washing | Hang out the washing | Fold clothes | Fold the washing | Ironing | Iron
+2 Vacuum | Vacuuming | Hoover | Sweep | Sweeping | Mop | Mopping | Dust | Dusting
+2 Make my bed | Make the bed | Making the bed | Make your bed
+2 Take out the bins | Take out the rubbish | Put the bins out | Empty the bin | Bins | Recycling
+2 Feed the dog | Feed the cat | Feed the pets | Feed the fish | Walk the dog | Play with the dog | Pat the cat
+2 Garden | Gardening | Water the plants | Water the garden | Mow the lawn | Weeding | Pull weeds | Rake leaves
+2 Set the table | Clear the table | Lay the table
+2 Get dressed | Change clothes | Put on pyjamas | Get changed
+2 Brush hair | Do my hair | Wash hair | Dry my hair
+2 Talk | Chat | Talk to family | Family time | Hang out | Spend time with family
+2 Phone | Use my phone | Text | Texting | Call friends | FaceTime | Video call | Scroll | Social media | TikTok | YouTube
+2 Music | Listen to music | Play music | Sing | Singing | Dance | Dancing
+2 Draw | Drawing | Paint | Painting | Colouring in | Colouring | Art | Craft | Crafts
+2 Play board games | Board games | Cards | Play cards | Puzzles | Jigsaw | Lego | Build Lego
+2 Practise an instrument | Practise piano | Play piano | Play guitar | Music practice | Practise
+2 Exercise | Workout | Work out | Yoga | Stretch | Push-ups | Skipping | Trampoline
+2 Relax | Relaxing | Chill | Chilling | Lie on the couch | Lie down | Put my feet up
+2 Work from home | Work | Working | WFH | Zoom meetings | Emails
+2 Computer | Use the computer | Laptop | Online | Internet | Browse the internet
+2 Make a snack | Snack | Snacking | Make a sandwich | Make toast | Make a cuppa | Make tea | Make coffee
+2 Have friends over | Sleepover | Sleepovers | Visitors | Have guests | Party | Parties | Birthday party
+2 Wash the car | Clean the car
+2 Shopping online | Online shopping | Order food | Order takeaway | Uber Eats | Get takeaway
+2 Pay bills | Bills | Budget | Paperwork
+2 Fix things | Repairs | DIY | Fix the tap | Change a light bulb | Odd jobs
+2 Write | Writing | Diary | Journal | Write a story
+2 Bake a cake | Bake cookies | Make biscuits | Make muffins
+2 Celebrate | Christmas | Birthdays | Easter | Christmas dinner
+2 Hug | Hugs | Cuddle | Cuddles | Cuddle the dog
+2 Pray | Prayers | Meditate | Meditation
+2 Daydream | Think | Thinking | Bored | Be bored | Do nothing
+2 Stay up late | Sleep in | Have a lie-in
+2 Pillow fight | Build a fort | Blanket fort | Cubby house | Play hide and seek | Hide and seek
+2 Sew | Sewing | Knit | Knitting | Crochet
+2 Charge my phone | Charge devices | Charging
+2 Put away groceries | Unpack the shopping | Unpack shopping | Groceries
+2 Wrap presents | Wrapping presents
+2 Look after siblings | Babysit | Babysitting | Look after the baby | Change nappies
+3 Clean the bathroom | Clean the toilet | Scrub the shower
+3 Clean the windows | Wipe the benches | Wipe the table
+3 Change the sheets | Change the bed
+3 Defrost the freezer | Clean the fridge | Clean out the fridge
+3 Declutter | Organise | Sort cupboards
+3 Paint a wall | Paint the house | Renovate | Renovating
+3 Hang pictures | Decorate | Decorating | Put up the Christmas tree
+3 Collect the mail | Check the letterbox | Get the mail
+3 Answer the door | Open the door | Lock the door
+3 Feed the chooks | Collect eggs | Feed the chickens
+3 Home school | Homeschool | Online school | Remote learning
+3 Play with slime | Make slime
+3 Watch the footy | Watch sport | Watch the cricket
+3 Grow vegies | Grow vegetables | Veggie patch | Compost
+6 Ikebana :: The Japanese art of arranging flowers; it began in Buddhist temples more than 500 years ago, and a quiet arrangement at home is still a calm daily habit for many.
+x Home | House :: That is the place. What do you do there?
+x Go to school | Go to work | Go shopping | Swim at the beach | Go to the park :: That happens away from home.

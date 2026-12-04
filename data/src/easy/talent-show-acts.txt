@@ -1,0 +1,105 @@
+id: talent-show-acts
+text: Name an act someone might do at a talent show.
+category: culture
+flavor: Hands shaking, spotlight on. The judges down here have no faces, but they always vote.
+rules: Any act or performance you might see at a school, local or TV talent show.
+---
+1 Singing | Sing | Singer | Song | Singging
+1 Dancing | Dance | Dancer | Dance routine
+1 Magic tricks | Magic | Magic trick | Magician | Card tricks | Card trick | Magik
+1 Comedy | Stand-up comedy | Stand up comedy | Stand-up | Jokes | Telling jokes | Comedian
+1 Playing the piano | Piano | Pianist | Keyboard
+1 Playing guitar | Guitar | Guitarist | Gitar
+1 Juggling | Juggle | Juggler | Jugling
+1 Gymnastics | Gymnast | Tumbling | Cartwheels | Backflips | Flips
+1 Hip hop | Hip-hop | Breakdancing | Break dancing | Breaking
+1 Ballet | Ballerina
+2 Drums | Drumming | Drummer | Drum solo
+2 Violin | Fiddle | Violinist
+2 Playing an instrument | Instrument | Music
+2 Rapping | Rap | Rapper
+2 Beatboxing | Beatbox | Beat boxing
+2 Band | Rock band | Group | Duet | Trio | Choir
+2 Lip sync | Lip-sync | Lip syncing | Miming
+2 Ventriloquism | Ventriloquist | Puppet | Puppetry | Puppet show
+2 Impressions | Impersonations | Impersonator | Doing voices
+2 Acrobatics | Acrobat | Acrobats | Contortion | Contortionist
+2 Skipping | Jump rope | Double Dutch | Skipping rope tricks
+2 Hula hoop | Hula hooping | Hoops
+2 Yo-yo tricks | Yo-yo | Yoyo | Yoyo tricks
+2 Diabolo
+2 Unicycle | Unicycling
+2 Skateboarding | Skateboard tricks | Skateboard | BMX tricks | BMX | Scooter tricks
+2 Tap dancing | Tap dance | Tap
+2 Jazz dance | Jazz
+2 Contemporary dance | Contemporary | Lyrical
+2 Irish dancing | Irish dance | Riverdance
+2 Ballroom | Salsa | Tango | Latin dance | Cha cha
+2 Cheerleading | Cheer | Pom pom routine
+2 Dog act | Dog tricks | Performing dog | Trained dog | Pet tricks | Dog dancing
+2 Poetry | Poem | Slam poetry | Spoken word
+2 Acting | Monologue | Drama | Scene | Skit | Sketch
+2 Hypnotist | Hypnotism
+2 Mind reading | Mentalism | Mentalist
+2 Escape act | Escapology | Escape artist
+2 Fire twirling | Fire twirler | Fire breathing | Fire poi | Poi
+2 Plate spinning | Spinning plates
+2 Balancing | Balancing act | Tightrope | Tightrope walking
+2 Stilts | Stilt walking
+2 Martial arts | Karate | Taekwondo | Kung fu | Breaking boards | Board breaking
+2 Speed painting | Painting | Live painting | Art | Drawing
+2 Sand art | Sand painting
+2 Rubik's cube | Rubiks cube | Speedcubing | Speed cubing
+2 Basketball tricks | Ball tricks | Freestyle football | Keepy-uppies | Keepy uppies | Soccer tricks
+2 Whistling
+2 Yodelling | Yodeling
+2 Opera singing | Opera
+2 Recorder | Flute | Clarinet | Saxophone | Sax | Trumpet | Trombone
+2 Cello | Double bass | Harp | Ukulele | Banjo
+2 Bagpipes
+2 Spoons | Playing the spoons
+2 Didgeridoo | Didjeridu
+2 Musical saw
+2 Harmonica
+2 Kazoo
+2 Body percussion | Hand clapping | Cup song | Cups | Stomp
+2 DJing | DJ
+2 Air guitar
+2 Mime | Mime artist
+2 Clowning | Clown | Clown act
+2 Shadow puppets | Hand shadows
+2 Card throwing
+2 Trick shots | Trick shot
+2 Cup stacking | Sport stacking
+2 Dominoes | Domino toppling
+2 Memory feats | Memory act | Reciting pi
+2 Fast talking | Tongue twisters
+2 Bird calls | Animal noises | Animal impressions
+2 Fashion | Modelling | Catwalk
+2 Baton twirling | Baton
+2 Rhythmic gymnastics | Ribbon dancing | Ribbon
+2 Aerial silks | Silks | Trapeze | Aerial hoop | Lyra
+2 Trampoline | Trampolining
+2 Parkour | Freerunning | Free running
+2 Kendama
+2 Origami
+2 Spelling | Spelling bee
+3 Throat singing
+3 Theremin
+3 Glass harp | Wine glasses | Singing glasses
+3 Hand bells | Handbells
+3 Steel drum | Steel pan | Steel drums
+3 Bucket drumming | Bucket drums
+3 Clogging | Clog dancing
+3 Krumping | Krump
+3 Bollywood dance | Bollywood
+3 Haka
+3 Highland dancing | Highland dance
+3 Flamenco
+3 Mexican hat dance | Folk dance
+3 Lasso tricks | Rope tricks | Trick roping
+3 Bubble show | Giant bubbles | Bubble art
+3 Quick change act | Quick change
+3 Paper tearing | Paper cutting
+6 Hambone | Hamboning :: A body-percussion act of slapping and patting your legs, chest and cheeks, kept alive by African American performers since the 1800s.
+x Judge | Judges | Buzzer | Golden buzzer | Audience | Stage | Microphone | Spotlight :: Part of the show, not an act. What would you perform?

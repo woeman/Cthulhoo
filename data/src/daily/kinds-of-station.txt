@@ -1,0 +1,90 @@
+id: kinds-of-station
+text: Name a kind of station, like a train station or a fire station.
+category: misc
+flavor: The last stop on this line is a platform under the sea. Mind the gap, and what waits in it.
+rules: Any real kind of ___ station, by its full name or the first part alone, including farms and games named that way.
+---
+1 Train station | Train | Railway station | Rail station | Trainstation | Train staion
+1 Bus station | Bus | Bus terminal | Bus interchange | Bus depot
+1 Fire station | Fire | Firehouse | Fire hall | Fire brigade station
+1 Police station | Police | Cop shop | Police stations | Police staton
+1 Petrol station | Petrol | Gas station | Servo | Service station | Filling station | Petrol staion
+1 Space station | Space | ISS | International Space Station | Spacestation
+1 Radio station | Radio | Radio stations
+1 PlayStation | Play Station | Playstaion | PS5 | PS4 | PS2
+2 TV station | Television station | TV channel | Television | TV
+2 Weather station | Weather
+2 Power station | Power plant | Power | Powerstation
+2 Ambulance station | Ambulance
+2 Charging station | EV charger | Charger | Charging point
+2 Cattle station | Cattle | Cattle farm | Cattle ranch
+2 Sheep station | Sheep | Sheep farm
+2 Polling station | Polling place | Polling booth | Voting station
+2 Tube station | Tube | Underground station
+2 Metro station | Metro | Subway station | Subway
+2 Research station | Antarctic station | Antarctic base | Research base
+2 Lifeboat station | Lifeboat | Lifesaving station
+2 Nurses' station | Nurses station | Nurse station | Nurse's station
+2 Workstation | Work station
+2 Docking station | Dock | Docking
+2 Tram station | Tram stop | Tram
+2 Ferry station | Ferry terminal | Ferry wharf | Ferry
+2 Ski station | Ski resort
+2 Baby change station | Changing station | Baby changing station | Change table
+2 Pumping station | Pump station | Pumping
+2 Coastguard station | Coast guard station | Coastguard
+2 Grand Central Station | Grand Central | Grand Central Terminal
+3 Base station | Phone tower | Mobile tower
+3 Tracking station | Ground station
+3 Relay station | Relay
+3 Way station | Waystation
+3 Comfort station | Rest stop
+3 Fuel station | Fuel
+3 Hydrogen station | Hydrogen
+3 Ranger station | Ranger
+3 Lookout station | Lookout
+3 Pilot station | Pilot
+3 Quarantine station | Q Station | Quarantine
+3 Water station | Drinks station
+3 Hydro station | Hydroelectric station | Hydro
+3 Nuclear power station | Nuclear station | Nuclear plant | Nuclear
+3 Gauging station | Stream gauge
+3 Battle station | Battle stations
+3 Duty station
+3 Mission station | Mission
+3 Pay station | Pay
+3 Toll station | Toll booth | Toll plaza
+3 Recycling station | Recycling depot | Return and Earn
+3 Transfer station | Rubbish tip | Waste transfer station | Tip
+3 Hand-washing station | Handwashing station | Hand washing
+3 Hydration station
+3 Listening station | Listening post
+3 Trig station | Trig point | Trig
+3 Substation | Sub station | Electrical substation
+3 Interchange station | Interchange
+3 Flag station | Request stop
+3 Inspection station | Weigh station | Weighbridge
+3 Border station | Border post | Checkpoint
+3 Pit station | Pit stop | Pit lane
+3 Bike station | Bike share station | Bike dock
+3 Taxi station | Taxi rank | Cab rank
+4 Stations of the Cross
+4 Mir | Mir space station
+4 Skylab
+4 Tiangong | Tiangong space station
+4 Mawson Station | Mawson
+4 Casey Station | Casey
+4 Davis Station | Davis
+4 McMurdo Station | McMurdo
+4 Amundsen-Scott South Pole Station | South Pole Station
+4 King's Cross station | Kings Cross station | King's Cross
+4 Central Station | Sydney Central | Central
+4 Flinders Street Station | Flinders Street | Flinders St Station
+4 Paddington Station | Paddington
+4 Waterloo Station | Waterloo
+4 Shibuya Station | Shibuya
+4 Union Station
+6 Anna Creek Station :: In outback South Australia, it is the world's largest working cattle station, bigger than the country of Israel.
+6 Vostok Station | Vostok :: A Russian base in Antarctica where the coldest natural temperature on record, minus 89.2 degrees, was measured in 1983.
+x Station | Stations :: Just "station". Which kind?
+x Stationery | Stationary :: Pens and paper, or standing still. Neither one is a station.

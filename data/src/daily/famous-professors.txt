@@ -1,0 +1,89 @@
+id: famous-professors
+text: Name a famous professor, real or fictional.
+category: culture
+flavor: Chalk dust, tweed and a lecture that never ends. The deep's oldest professor still marks in red ink.
+rules: Anyone well known as Professor: fictional professors from books, films, TV and games, and famous real professors.
+---
+1 Professor X | Charles Xavier | Professor Xavier | Prof X
+1 Professor Snape | Snape | Severus Snape
+1 Professor McGonagall | McGonagall | Minerva McGonagall | Professor McGonnagal
+1 Professor Dumbledore | Dumbledore | Albus Dumbledore
+1 Professor Oak | Prof Oak
+1 Professor Moriarty | Moriarty | James Moriarty
+1 Professor Plum | Plum
+1 Professor Lupin | Lupin | Remus Lupin
+1 Indiana Jones | Professor Jones | Dr Jones | Henry Jones
+2 Professor Quirrell | Quirrell
+2 Professor Sprout | Sprout | Pomona Sprout
+2 Professor Flitwick | Flitwick
+2 Professor Trelawney | Trelawney
+2 Professor Umbridge | Umbridge | Dolores Umbridge
+2 Professor Lockhart | Gilderoy Lockhart | Lockhart
+2 Professor Slughorn | Slughorn | Horace Slughorn
+2 Professor Moody | Mad-Eye Moody | Mad Eye Moody | Alastor Moody
+2 Professor Binns | Binns
+2 Professor Grubbly-Plank | Grubbly-Plank
+2 Professor Hagrid | Hagrid
+2 Professor Utonium
+2 Professor Farnsworth | Hubert Farnsworth
+2 Professor Frink | John Frink
+2 Professor Calculus | Cuthbert Calculus
+2 Professor Branestawm | Branestawm
+2 Professor Yaffle | Yaffle
+2 Professor Layton | Hershel Layton
+2+ Professor Elm | Professor Birch | Professor Rowan | Professor Juniper | Professor Sycamore | Professor Kukui | Professor Magnolia | Professor Sada | Professor Turo
+2 Professor Henry Higgins | Henry Higgins | Professor Higgins
+2 Professor Challenger | George Edward Challenger
+2 Professor Van Helsing | Van Helsing | Abraham Van Helsing
+2 Professor Aronnax | Pierre Aronnax
+2 Professor Kirke | Digory Kirke | Digory
+2 Professor Robert Langdon | Robert Langdon | Langdon
+2 Professor Kingsfield
+2 Professor Ross Geller | Ross Geller
+2 Professor Chidi Anagonye | Chidi
+2 Professor Bhaer | Friedrich Bhaer
+2 Professor Marvel | The Wizard of Oz
+2 Professor Hinkle
+2 Professor Ratigan | Ratigan
+2 Professor Zoom | Eobard Thawne
+2 Professor Hulk | Bruce Banner
+2 Professor Pyg
+2 Professor Chaos
+2 Professor Membrane
+2 Professor Pat Pending | Pat Pending
+2 Professor Fate
+2 Professor Proton
+3 Professor Quatermass | Bernard Quatermass | Quatermass
+3 Professor Yana
+3 Professor River Song | River Song
+3+ Professor Julius Kelp / Julius Kelp | Sherman Klump / Professor Klump / The Nutty Professor / Nutty Professor
+3 Professor Philip Brainard | Philip Brainard | Ned Brainard
+3 Professor Albert Einstein | Albert Einstein | Einstein
+3 Professor Stephen Hawking | Stephen Hawking | Hawking
+3 Professor Brian Cox | Brian Cox
+3 Professor Richard Dawkins | Richard Dawkins
+3 Professor Robert Winston | Robert Winston | Lord Winston
+3 Professor Alice Roberts | Alice Roberts
+3 Professor Mary Beard | Mary Beard
+3 Professor Tolkien | J. R. R. Tolkien | JRR Tolkien | Tolkien
+3 Professor C. S. Lewis | C. S. Lewis | CS Lewis
+3 Professor Noam Chomsky | Noam Chomsky | Chomsky
+3 Professor Carl Sagan | Carl Sagan | Sagan
+3 Professor Julius Sumner Miller | Julius Sumner Miller
+3 Professor Fred Hollows | Fred Hollows
+3 Professor Fiona Stanley | Fiona Stanley
+3 Professor Ian Frazer | Ian Frazer
+3 Professor Michelle Simmons | Michelle Simmons
+3 Professor Tim Flannery | Tim Flannery
+3 Professor Emma Johnston | Emma Johnston
+3 Professor Brian Schmidt | Brian Schmidt
+3 Professor Peter Doherty | Peter Doherty
+3 Professor Elizabeth Blackburn | Elizabeth Blackburn
+3 Professor Barry Marshall | Barry Marshall
+3 Professor Graeme Clark | Graeme Clark
+3 Professor Marie Curie | Marie Curie
+3 Professor Sigmund Freud | Sigmund Freud | Freud
+3 Professor John Nash | John Nash
+3 Professor Richard Feynman | Richard Feynman | Feynman
+6 Professor Lidenbrock | Otto Lidenbrock :: The hot-tempered geology professor who leads the expedition in Jules Verne's Journey to the Centre of the Earth (1864).
+x Doctor Who | Dr Who | Doctor Strange | Dr Seuss | Doctor Octopus | Dr Evil | Teacher | Principal | Headmaster :: A doctor or a teacher, but never called Professor. Who holds the chair?

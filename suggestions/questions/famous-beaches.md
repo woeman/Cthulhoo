@@ -1,0 +1,466 @@
+# Name a famous beach anywhere in the world.
+
+Question id: `famous-beaches` · category: geography · source: `data/daily-more.json`
+
+Rules: Any well-known named beach anywhere in the world, from Australia to Hawaii, Brazil, Europe or Asia.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (437 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Bondi Beach — Bondi | Bondai | Bondie
+- Copacabana — Copacabana Beach | Copacobana | Copa
+- Waikiki — Waikiki Beach | Wakiki
+- Whitehaven Beach — Whitehaven
+- Manly Beach — Manly
+- Malibu — Malibu Beach | Zuma Beach
+- Surfers Paradise — Surfers
+- Bells Beach — Bells
+- Ipanema — Ipanema Beach | Ipanima
+- Venice Beach
+
+### Tier 2: common (53)
+
+- Miami Beach — South Beach | Miami
+- Santa Monica — Santa Monica Beach | Santa Monica Pier
+- Cable Beach — Broome | Camels on Cable Beach
+- Coogee Beach — Coogee
+- Bronte Beach — Bronte
+- Byron Bay — Main Beach Byron | Wategos | Wategos Beach | The Pass
+- Noosa — Noosa Main Beach | Noosa Heads
+- Burleigh Heads — Burleigh | Burleigh Beach
+- Hyams Beach — Hyams | Whitest sand
+- Wineglass Bay
+- Lucky Bay — Kangaroos on the beach
+- Cottesloe — Cottesloe Beach | Cott
+- Scarborough — Scarborough Beach
+- Glenelg — Glenelg Beach
+- St Kilda Beach — St Kilda
+- Ninety Mile Beach
+- Seventy Five Mile Beach — K'gari beach | Fraser Island beach
+- Four Mile Beach — Port Douglas beach
+- Mission Beach
+- Piha — Piha Beach
+- Cathedral Cove — Hot Water Beach
+- Pipeline — Banzai Pipeline | Pipe | Ehukai Beach
+- Waimea Bay — Waimea
+- Hanauma Bay — Hanauma
+- Lanikai — Lanikai Beach
+- Maya Bay — The Beach | Maya Bay Phi Phi
+- Phi Phi — Ko Phi Phi | Phi Phi Islands
+- Patong Beach — Patong | Phuket
+- Kuta Beach — Kuta | Bali
+- Seminyak — Uluwatu | Nusa Dua
+- Boracay — White Beach | Boracay White Beach
+- Navagio — Shipwreck Beach | Navagio Beach
+- Anse Source d'Argent — Seychelles beach
+- Grace Bay — Turks and Caicos
+- Seven Mile Beach — Negril | Cayman Seven Mile Beach
+- Pink Sands Beach — Harbour Island | Pink sand beach
+- Brighton Beach — Brighton | Brighton Pier
+- Blackpool — Blackpool Beach | Blackpool Pleasure Beach
+- Bournemouth — Bournemouth Beach
+- Omaha Beach — Juno Beach | Gold Beach | Sword Beach | Utah Beach | Normandy beaches | D-Day beaches
+- Cannes — La Croisette | Promenade des Anglais | Nice
+- Pampelonne — Saint-Tropez | St Tropez
+- Tulum — Tulum beach
+- Cancún — Playa del Carmen
+- Daytona Beach — Daytona
+- Myrtle Beach
+- Coney Island — Coney Island Beach
+- Huntington Beach — Surf City
+- Laguna Beach — Laguna
+- Clearwater Beach — Clearwater
+- Reynisfjara — Black sand beach | Black Sand Beach Iceland
+- Camps Bay — Clifton | Clifton Beach
+- Boulders Beach — Penguin beach | Boulders
+
+### Tier 3: known to fans (373)
+
+- Bondi Icebergs — Icebergs
+- Tamarama
+- Clovelly
+- Maroubra
+- Balmoral
+- Shelly Beach
+- Palm Beach
+- Whale Beach
+- Avalon
+- Narrabeen
+- Dee Why
+- Freshwater
+- Cronulla
+- Wanda Beach
+- Bate Bay
+- Wattamolla
+- Garie
+- Kiama
+- Jervis Bay
+- Merimbula
+- Terrigal
+- Nobbys Beach — Nobbys
+- Bar Beach
+- Merewether| Crescent Head
+- Angourie
+- Lennox Head
+- Yamba
+- Coffs Harbour — Coffs
+- Port Macquarie — Flynns Beach
+- Coolangatta
+- Kirra
+- Snapper Rocks
+- Greenmount
+- Rainbow Bay
+- Currumbin
+- Main Beach
+- Broadbeach
+- Mooloolaba
+- Alexandra Headland
+- Coolum
+- Sunshine Beach
+- Rainbow Beach
+- Agnes Water
+- Airlie Beach
+- Palm Cove
+- Trinity Beach
+- Magnetic Island — Maggie
+- Horseshoe Bay
+- Torquay
+- Lorne
+- Apollo Bay
+- Squeaky Beach
+- Norman Beach — Tidal River
+- Gunnamatta
+- Sorrento back beach
+- Portsea
+- Point Leo
+- Phillip Island — Cape Woolamai
+- Brighton Beach Melbourne
+- Elwood
+- Mordialloc
+- Bay of Fires
+- Friendly Beaches
+- Ocean Beach Strahan
+- Seven Mile Beach Hobart
+- Kingston Beach
+- Bridport
+- Monkey Mia
+- Turquoise Bay
+- Coral Bay
+- Greens Pool
+- Elephant Rocks
+- Hamelin Bay
+- Yallingup
+- Margaret River — Surfers Point
+- Rottnest beaches — The Basin
+- City Beach
+- Trigg — Trigg Beach
+- Mullaloo
+- Esperance — Twilight Beach
+- Gantheaume Point
+- Eighty Mile Beach
+- Henley Beach
+- Brighton SA
+- Semaphore
+- Victor Harbor
+- Port Elliot — Horseshoe Bay SA
+- Middleton
+- Moana
+- Aldinga
+- Port Noarlunga
+- Normanville
+- Robe
+- Mindil Beach
+- Casuarina Beach
+- Cape Leveque
+- Cape Tribulation
+- Cow Bay
+- Ellis Beach
+- Cape Hillsborough
+- Fraser Island — K'gari
+- Moreton Island — Tangalooma
+- Straddie — North Stradbroke | Main Beach Straddie | Cylinder Beach
+- Bribie Island
+- Redcliffe
+- Raglan
+- Mount Maunganui — The Mount
+- Gisborne
+- Ninety Mile Beach NZ
+- Muriwai
+- Bethells Beach
+- Karekare
+- Takapuna
+- Mission Bay
+- Oriental Bay
+- Wharariki
+- Kaiteriteri
+- Abel Tasman beaches — Anchorage
+- New Brighton
+- Sumner
+- Kaikoura
+- Big Sur — Pfeiffer Beach
+- Glass Beach
+- La Jolla
+- Pacific Beach
+- Coronado — Coronado Beach
+- Hermosa Beach
+- Manhattan Beach
+- Redondo Beach
+- Zuma
+- Point Dume
+- Pismo Beach
+- Carmel Beach
+- Ocean Beach SF — Baker Beach
+- Cannon Beach
+- Long Beach
+- Cape Cod
+- Martha's Vineyard
+- Nantucket
+- Hamptons
+- Jones Beach
+- Rockaway Beach
+- Virginia Beach
+- Outer Banks — Kitty Hawk
+- Hilton Head
+- Fort Lauderdale
+- Key West
+- Siesta Key — Siesta Beach
+- Panama City Beach
+- Destin
+- Galveston
+- Padre Island
+- Punaluu — Black sand beach Hawaii
+- Papakolea — Green sand beach
+- Kaanapali
+- Wailea
+- Poipu
+- Hanalei Bay
+- Sunset Beach
+- North Shore
+- Makena — Big Beach
+- Kailua
+- Ala Moana
+- Jericoacoara
+- Praia do Sancho
+- Baía do Sancho
+- Leblon
+- Arpoador
+- Florianópolis
+- Búzios
+- Ilha Grande
+- Morro de São Paulo
+- Punta del Este
+- Máncora
+- Mar del Plata
+- Viña del Mar
+- Montañita
+- Galápagos beaches — Tortuga Bay
+- Varadero
+- Flamenco Beach
+- Eagle Beach — Aruba
+- Palm Beach Aruba
+- Trunk Bay
+- Magens Bay
+- Shoal Bay
+- Crane Beach
+- Bathsheba
+- Pigeon Point
+- Dickenson Bay
+- Negril Seven Mile
+- Doctor's Cave
+- Punta Cana — Bavaro
+- Isla Mujeres — Playa Norte
+- Holbox
+- Puerto Escondido — Zicatela
+- Cabo San Lucas — Lovers Beach | Playa del Amor
+- Puerto Vallarta
+- Acapulco
+- Mazatlán
+- Tamarindo
+- Manuel Antonio
+- Bocas del Toro
+- San Blas Islands
+- Matira Beach — Bora Bora
+- Tahiti — Teahupoo
+- Aitutaki
+- Cook Islands
+- Fiji beaches — Natadola
+- Champagne Beach — Vanuatu
+- Lord Howe Island — Ned's Beach
+- Norfolk Island — Emily Bay
+- Ofu Beach
+- Lalomanu — Samoa
+- El Nido
+- Nacpan
+- Siargao — Cloud 9
+- Palawan
+- Railay — Railay Beach
+- Ao Nang
+- Koh Samui — Chaweng
+- Koh Tao
+- Koh Lipe
+- Hua Hin
+- Pattaya
+- Langkawi — Pantai Cenang
+- Perhentian Islands
+- Tioman
+- Sentosa — Siloso
+- Nha Trang
+- Da Nang — My Khe
+- Phu Quoc
+- Mui Ne
+- Halong Bay beaches
+- Sihanoukville
+- Ngapali
+- Gili Islands — Gili Trawangan
+- Nusa Penida — Kelingking
+- Balangan
+- Jimbaran
+- Canggu
+- Sanur
+- Padang Padang
+- Lombok — Kuta Lombok
+- Bintan
+- Okinawa beaches — Emerald Beach
+- Shirahama
+- Haeundae
+- Gwangalli
+- Jeju beaches — Hyeopjae
+- Sanya — Yalong Bay
+- Repulse Bay
+- Shek O
+- Kenting
+- Goa — Baga | Calangute | Anjuna | Palolem
+- Varkala
+- Kovalam
+- Radhanagar Beach — Havelock
+- Marina Beach
+- Juhu
+- Mirissa
+- Unawatuna
+- Arugam Bay
+- Hikkaduwa
+- Maldives — Maafushi
+- Juara Beach
+- Zanzibar — Nungwi | Kendwa
+- Diani
+- Watamu
+- Mauritius — Le Morne | Flic en Flac
+- Anse Lazio
+- Anse Intendance
+- Durban — Golden Mile
+- Jeffreys Bay — J-Bay
+- Muizenberg
+- Llandudno
+- Plettenberg Bay
+- Essaouira
+- Agadir
+- Taghazout
+- Sharm el-Sheikh
+- Dahab
+- Hurghada
+- Ras Mohammed
+- Praia da Marinha
+- Praia da Falésia
+- Benagil — Benagil Cave
+- Algarve
+- Nazaré — Praia do Norte
+- Cascais
+- Ericeira
+- Comporta
+- Playa de la Concha — La Concha | San Sebastián
+- Zarautz
+- Playa de las Catedrales — Cathedrals Beach
+- Barceloneta
+- Ibiza — Ses Salines
+- Formentera — Ses Illetes
+- Mallorca — Es Trenc | Cala Mondragó
+- Menorca — Cala Macarella
+- Tenerife — Playa de las Teresitas
+- Lanzarote — Papagayo
+- Maspalomas
+- Marbella
+- Tarifa
+- Biarritz
+- Étretat
+- Deauville
+- Arcachon — Dune du Pilat
+- Palombaggia| Positano — Spiaggia Grande
+- Amalfi
+- Capri — Marina Piccola
+- Spiaggia dei Conigli — Rabbit Beach | Lampedusa
+- La Pelosa
+- Cala Goloritzé
+- Cala Luna
+- Tropea
+- Scala dei Turchi
+- Mondello
+- San Vito Lo Capo
+- Rimini
+- Lido di Venezia — Lido
+- Elafonisi
+- Balos
+- Myrtos
+- Sarakiniko
+- Red Beach — Santorini
+- Paradise Beach — Mykonos
+- Porto Katsiki
+- Voutoumi
+- Zlatni Rat
+- Stiniva
+- Sveti Stefan
+- Ölüdeniz
+- Patara
+- Kaputaş| Ksamil
+- Ayia Napa — Nissi Beach
+- Golden Sands
+- Sunny Beach
+- Malta — Golden Bay | Blue Lagoon Comino
+- Porthcurno
+- Fistral
+- Perranporth
+- St Ives
+- Woolacombe
+- Rhossili
+- Barafundle Bay
+- Three Cliffs Bay
+- Durdle Door
+- Luskentyre
+- West Wittering
+- Holkham
+- Whitby
+- Scarborough UK
+- Skegness
+- Margate
+- Camber Sands
+- Tenby
+- Bude
+- Newquay
+- Polzeath
+- Kynance Cove
+- Portstewart
+- Inch Beach
+- Keem Bay
+- Lahinch
+- Bundoran
+- Skagen
+- Sylt
+- Scheveningen
+- Zandvoort
+- Knokke
+- Sopot
+- Jūrmala
+
+### Tier 6: rare jackpots (1)
+
+- Shell Beach — Shell Beach WA
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Summer Bay | Ramsay Street — "That's from a TV show. Real sand only, please!"

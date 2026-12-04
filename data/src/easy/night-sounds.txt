@@ -1,0 +1,84 @@
+id: night-sounds
+text: Name something you might hear at night when you're lying in bed.
+category: misc
+flavor: Lie still and listen. Creak, drip, hoot. Down here the sounds at night come from very far below.
+rules: Any sound, or thing making a sound, that people often hear at night from bed, inside or outside the house.
+---
+1 Owl | Owls | Hooting | Owl hooting | Hoot | Boobook | Mopoke
+1 Crickets | Cricket | Chirping | Crickets chirping
+1 Dog barking | Dogs barking | Barking | Bark | Dog | Dogs | Howling dog
+1 Frogs | Frog | Frogs croaking | Croaking | Croak
+1 Wind | Wind blowing | Wind howling | Windy | Breeze
+1 Rain | Rain on the roof | Raindrops | Rain on the window | Storm | Thunder | Thunderstorm
+1 Snoring | Snore | Someone snoring | Dad snoring | Mum snoring | Snores
+1 Cars | Car | Traffic | Cars driving past | Car horn | Motorbike | Motorbikes | Trucks
+1 Clock ticking | Ticking | Clock | Tick tock | Tick-tock
+1 Possums | Possum | Possum on the roof | Possums fighting | Possums screeching
+2 Cat | Cats | Cats fighting | Meowing | Meow | Cat yowling | Purring
+2 Mosquito | Mosquitoes | Mozzie | Mozzies | Buzzing | Buzzing mosquito
+2 Creaking | Creaky floorboards | Creak | Floorboards | Creaking house | House settling | Creaky door
+2 Dripping tap | Drip | Dripping | Tap dripping | Leaky tap
+2 Fridge humming | Fridge | Humming | Hum
+2 Fan | Ceiling fan | Air conditioner | Air con | Aircon | Heater
+2 Siren | Sirens | Ambulance | Police siren | Fire engine
+2 Plane | Planes | Aeroplane | Airplane | Helicopter
+2 Train | Trains | Train horn | Train whistle
+2 Neighbours | Neighbours talking | Party next door | Neighbours' party | Music next door | Loud music
+2 TV | Television | TV downstairs | Someone watching TV
+2 Talking | Voices | Whispering | Parents talking | People talking | Laughing
+2 Baby crying | Baby | Crying | Little brother | Little sister
+2 Footsteps | Feet | Someone walking | Walking
+2 Toilet flushing | Toilet | Flush | Flushing
+2 Door | Door closing | Door slamming | Door creaking | Front door
+2 Phone | Phone buzzing | Phone ringing | Notification | Text message
+2 Alarm | Car alarm | House alarm | Smoke alarm beeping | Beeping
+2 Waves | Ocean | Sea | Surf | The beach
+2 Bats | Fruit bats | Flying foxes
+2 Birds | Bird | Night bird | Curlew | Bush stone-curlew
+2 Koala | Koalas | Koala grunting | Koala bellowing
+2 Mice | Mouse | Scratching | Rats | Scurrying | Scratching in the walls
+2 Cockroach | Cockroaches | Bugs | Moths | Insects
+2 Cicadas | Cicada
+2 Gecko | Geckos | Gecko chirping
+2 Sprinkler | Sprinklers | Water pipes | Pipes | Hot water system
+2 Garbage truck | Bin truck | Rubbish truck | Bins
+2 Bells | Church bells | Wind chimes | Windchimes | Chimes
+2 Branches | Tree branches | Branch scraping | Leaves rustling | Rustling | Trees
+2 Hail | Hailstones
+2 Heartbeat | My heartbeat | Breathing | Tummy rumbling | Stomach rumbling
+3~ Ghost | Ghosts | Monster | Monsters :: The deep hears them too. It allows it.
+2 Silence | Nothing | Quiet
+2 Music | Radio | Lullaby | White noise | Rain sounds
+2 Dishwasher | Washing machine | Dryer | Fridge ice maker
+2 Pet dog | Dog scratching | Dog snoring | Dog drinking | Cat on the bed
+2 Fireworks | Firecrackers
+2 Party | Party music | Loud party
+2 Gate | Gate banging | Flyscreen banging | Shutter rattling | Window rattling
+2 Roof | Roof creaking | Tin roof | Roof cracking
+3 Kookaburra | Kookaburras
+3 Willy wagtail | Wagtail
+3 Magpie | Magpies
+3 Plover | Masked lapwing
+3 Fox | Foxes | Fox screaming
+3 Dingo | Dingoes | Howling
+3 Cows | Cow mooing | Sheep | Rooster | Roosters
+3 Horse | Horses | Neighing
+3 Wombat | Wombats
+3 Bandicoot | Bandicoots
+3 Cane toads | Toads
+3 Moth | Moth on the light
+3 Cockatoos | Galahs | Screeching birds
+3 Owlet-nightjar | Nightjar | Tawny frogmouth | Frogmouth
+3 Ice cubes | Ice cracking
+3 Dripping gutter | Gutters | Downpipe
+3 Electricity humming | Buzzing light | Light buzzing
+3 Old house | House cracking | Contracting roof
+3 Sleep talking | Talking in sleep
+3 Sleepwalking | Sleepwalker
+3 Kettle | Kettle boiling | Microwave beeping
+3 Ship horn | Foghorn | Boat horn
+3 Distant highway | Highway | Freeway
+3~ Lawn mower | Leaf blower :: Not usually at night. The deep allows it.
+6 Southern boobook :: Australia's most common small owl, named after its two-note boo-book call, which is also why many people call it the mopoke.
+x Sun | Sunshine | Rainbow | Stars | Moon :: You can see that, but you can't hear it.
+x Night | Bedtime | Bed :: What do you hear? The deep wants a sound.

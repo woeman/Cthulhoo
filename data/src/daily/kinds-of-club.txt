@@ -1,0 +1,121 @@
+id: kinds-of-club
+text: Name a kind of club that people join, like a book club.
+category: misc
+flavor: Membership is free. Meetings are held at midnight, at the bottom of the harbour. Attendance is compulsory.
+rules: Any real kind of club or society people join, by its usual name, like a chess club, a surf club or the Scouts.
+---
+1 Book club | Book | Reading club | Book group | Bookclub
+1 Chess club | Chess | Chess clubb
+1 Football club | Footy club | Soccer club | Football | Footy | Soccer
+1 Golf club | Golf | Country club
+1 Surf club | Surf life saving club | Surf lifesaving club | Nippers | SLSC | Surf
+1 Fan club | Fan | Fanclub | Fan clubb
+1 Youth club | Youth group | Youth
+1 Drama club | Drama | Theatre club | Theater club | Drama society
+1 Tennis club | Tennis
+1 Swimming club | Swim club | Swimming | Swim team
+2 Cricket club | Cricket
+2 Netball club | Netball
+2 Rugby club | Rugby | Rugby league club | Rugby union club | Leagues club
+2 Basketball club | Basketball
+2 Sailing club | Yacht club | Sailing | Yachting
+2 Rowing club | Rowing
+2 Cycling club | Bike club | Cycling | Cyclists club
+2 Running club | Running | Parkrun | Athletics club | Little Athletics | Harriers
+2 Bowling club | Bowls club | Lawn bowls club | Bowlo | Bowls
+2 Ten-pin bowling league | Bowling league
+2 Science club | Science
+2 Coding club | Code club | Computer club | Robotics club | Robotics
+2 Art club | Art
+2 Music club | Choir | Band | School band | Orchestra
+2 Debating club | Debating | Debating society | Debate team
+2 Homework club | Homework
+2 Gardening club | Garden club | Community garden
+2 Photography club | Camera club | Photography
+2 Film club | Film society | Movie club | Cinema club
+2 Lego club | Lego
+2 Gaming club | Video game club | Esports club | Board game club | Games club
+2 Anime club | Anime
+2 Language club | French club | Spanish club | Japanese club
+2 Maths club | Math club | Maths
+2 Walking club | Walking group | Bushwalking club | Hiking club | Bushwalking
+2 Scouts | Scout | Boy Scouts | Cub Scouts | Cubs | Joeys | Scouting | Venturers
+2 Girl Guides | Guides | Girl Scouts | Brownies
+2 Rotary | Rotary Club | Rotary International
+2 Lions Club | Lions | Lions International
+2 RSL | RSL club | Returned and Services League
+2 Health club | Gym | Fitness club
+2 Nightclub | Night club
+2 Social club | Social
+2 Supporters club | Supporters' club
+2 Car club | Motoring club | Car enthusiasts club | NRMA | RACV | RACQ
+2 Breakfast club | Breakfast
+2 Knitting club | Knitting circle | Craft club | Sewing circle
+2 Model railway club | Train club | Model train club
+2 Stamp club | Stamp collecting club | Philatelic society
+2 Birdwatching club | Bird club | Birding club | Birdwatchers
+2 Dance club | Dance
+3 Fishing club | Angling club | Angling
+3 Diving club | Dive club | Scuba club
+3 Ski club | Snow club
+3 Skate club | Skating club | Ice skating club
+3 Gymnastics club | Gymnastics | Gym club
+3 Martial arts club | Karate club | Judo club | Taekwondo club | Karate | Judo
+3 Hockey club | Hockey
+3 Baseball club | Baseball | Softball club
+3 Archery club | Archery
+3 Fencing club | Fencing
+3 Equestrian club | Pony club | Riding club | Horse club
+3 Kennel club | Dog club | Dog training club
+3 Cat club | Cat fancy
+3 Astronomy club | Astronomy society | Stargazing club
+3 Environment club | Eco club | Green club | Enviro club
+3 Poetry club | Poetry society | Writers' group | Writing club
+3 Comedy club | Comedy
+3 Jazz club | Jazz
+3 Folk club | Folk
+3 Supper club
+3 Cooking club | Cookery club | Food club
+3 Investment club | Investing club
+3 Toastmasters | Public speaking club
+3 Probus | Probus club
+3 Country Women's Association | CWA
+3 Apex | Apex club
+3 Kiwanis
+3 Freemasons | Masonic lodge | Masons | Lodge
+3 Jaycees | Junior Chamber
+3 Men's Shed | Mens Shed | Men's shed
+3 Neighbourhood Watch | Neighborhood Watch
+3 Parents and Citizens | P&C | P and C | PTA | Parents and Friends | P&F
+3 Student council | SRC | Student union
+3 Alumni association | Alumni | Old boys' club | Old girls' association
+3 Bridge club | Bridge
+3 Mahjong club | Mahjong
+3 Trivia club | Quiz club | Trivia night
+3 Frequent flyer club | Frequent flyer
+3 Loyalty club | Rewards club | Members club
+3 Polo club | Polo
+3 Squash club | Squash
+3 Table tennis club | Ping pong club | Table tennis
+3 Volleyball club | Volleyball
+3 Ultimate frisbee club | Frisbee club | Ultimate
+3 Climbing club | Rock climbing club | Bouldering club
+3 Canoe club | Kayak club | Paddling club
+3 Triathlon club | Triathlon
+3 Pistol club | Gun club | Shooting club | Rifle club
+3 Aero club | Flying club | Gliding club
+3 Radio club | Ham radio club | Amateur radio club
+3 Sci-fi club | Science fiction club
+3 Dungeons and Dragons club | D&D club | Role-playing club
+3 Pokémon club | Pokemon league
+3 Rubik's cube club | Cubing club
+3 Origami club | Origami
+3 Magic club | Magic circle | Magicians club
+4 Sea Scouts
+4 Polar bear club | Ice swimming club | Winter swimming club
+4 Royal Society
+5 Rotaract
+5 Interact | Interact club
+6 Bondi Icebergs | Icebergs club :: The Bondi Icebergs Swimming Club, founded 1929, asks members to swim three Sundays a month through winter for five years.
+x Club | Clubs | Society :: Just "club". Which kind?
+x Golf club (stick) | Club sandwich | Clubs (cards) :: Not a club you can join.

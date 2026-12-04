@@ -1,0 +1,294 @@
+id: animals-with-a-colour-in-the-name
+text: Name an animal with a colour in its name.
+category: nature
+flavor: Down here every colour fades to grey. Tell the deep the colours the animals wore up in the light.
+rules: Any real animal whose everyday name contains a colour word, such as red, blue, black, white, green, golden or silver.
+---
+1 Blue whale | Blue whales | Blu whale
+1 Red panda | Red pandas | Red pander
+1 Black panther | Black panthers
+1 Black swan | Black swans
+1 Red kangaroo | Red kangaroos | Red roo
+1 Grey kangaroo | Gray kangaroo | Eastern grey kangaroo | Western grey kangaroo | Grey roo
+1 Great white shark | White pointer | White pointer shark | White shark | Great white | Great white sharks | Grate white shark
+1 Goldfish | Gold fish | Goldfishes
+1 Black widow | Black widow spider | Black widows
+1 Redback | Redback spider | Red back spider | Redbacks | Red-back spider
+1 Brown bear | Brown bears
+2 Black bear | Black bears | American black bear | Asiatic black bear
+3~ Grizzly bear | Grizzly | Grizzly bears :: Grizzly means flecked with grey, so we'll let the colour slide.
+2 Blue-tongue lizard | Blue tongue lizard | Blue-tongued lizard | Blue tongue | Bluetongue | Blue-tongue skink
+2 Blue-ringed octopus | Blue ringed octopus | Blue-ring octopus
+2 Green turtle | Green sea turtle | Green turtles
+2 White rhino | White rhinoceros | White rhinos
+2 Black rhino | Black rhinoceros | Black rhinos
+2 Red fox | Red foxes
+2 Grey wolf | Gray wolf | Grey wolves | Gray wolves
+2 Golden retriever | Golden retrievers | Goldie
+2 Black Labrador | Black lab | Chocolate Labrador | Chocolate lab | Yellow Labrador | Yellow lab
+2 Blue heeler | Blue heelers | Red heeler
+2 Brown snake | Eastern brown snake | King brown | Brown snakes
+2 Red-bellied black snake | Red bellied black snake | Redbelly black snake | Black snake
+2 Green tree frog | Green tree frogs | Green frog
+2 Red-eyed tree frog | Red eyed tree frog
+2 Blackbird | Blackbirds
+2 Bluebird | Bluebirds
+2 Blue jay | Blue jays | Bluejay
+2 Redbird
+2 Robin redbreast | Red robin | Robin red breast
+2 Golden eagle | Golden eagles
+2 White-bellied sea eagle | White bellied sea eagle
+2 Black cockatoo | Black cockatoos | Red-tailed black cockatoo | Yellow-tailed black cockatoo | Glossy black cockatoo
+2 Pink cockatoo | Major Mitchell's cockatoo | Major Mitchell cockatoo
+2 Bluebottle | Bluebottles | Bluebottle jellyfish
+2 Blue tang | Blue tangs | Regal tang
+2 Silverfish | Silver fish
+2 Silverback | Silverback gorilla | Silverbacks
+2 Black mamba | Black mambas
+2 Green mamba
+2 Green anaconda
+2 Pink flamingo | Pink flamingos
+2 White tiger | White tigers
+2 Whitetip reef shark | Whitetip shark | Oceanic whitetip
+2 Blacktip reef shark | Blacktip shark | Black-tip shark
+2 Blue shark
+2 Grey nurse shark | Gray nurse shark | Grey nurse
+3 Lemon shark | Lemon sharks
+2 Grey squirrel | Gray squirrel | Grey squirrels
+3 Red squirrel | Red squirrels
+3 Red deer
+3 White-tailed deer | Whitetail deer | Whitetail
+3 Golden lion tamarin | Golden lion tamarins
+3 Silver gull | Silver gulls
+3 Blue wren | Superb blue wren | Blue wrens
+3 Redfin | Redfin perch
+3 Golden perch | Yellowbelly
+3 Silver perch
+3 Red snapper
+3 Yellowfin tuna | Yellow fin tuna
+3 Bluefin tuna | Southern bluefin tuna | Blue fin tuna
+3 Blue marlin
+3 Black marlin
+3 Blue crab | Blue swimmer crab | Blue swimmer
+3 Green ant | Green ants | Green tree ant
+3 Red ant | Red ants | Red fire ant | Fire ant
+3 Black ant | Black ants
+3 White ant | White ants
+3 Blue morpho | Blue morpho butterfly | Morpho
+3 Cabbage white | Cabbage white butterfly
+3 Red admiral | Red admiral butterfly
+3 Black cat | Black cats
+3 Russian blue | Russian blue cat
+3 British blue | British shorthair blue
+3 Ginger cat | Ginger tabby | Orange tabby | Orange cat | Ginger kitten
+3 Red setter | Irish red setter
+3 Grey parrot | African grey | African grey parrot | Gray parrot
+3 Orange-bellied parrot | Orange bellied parrot
+3 Red-tailed hawk | Red tailed hawk
+3 Redback salamander
+3 Yellow-bellied glider | Yellow bellied glider
+3 Yellow tang
+3 Green tree python | Green python
+3 Black-headed python | Black headed python
+3 White-lipped python
+3 Brown tree snake
+3 Purple swamphen | Purple swamp hen
+3 Red-necked wallaby | Red necked wallaby
+3 Black wallaby
+3 Black-footed ferret
+3 Black-tailed deer
+3 Blue-footed booby | Blue footed booby
+3 Red-winged blackbird | Red winged blackbird
+3 Blue penguin | Little blue penguin
+3 Green iguana
+3 Red-billed oxpecker
+3 Grey whale | Gray whale | Grey whales
+3 White whale
+3 Grey seal | Gray seal
+3 Silver fox
+3 Golden jackal
+3 Golden pheasant
+3 Golden mole
+3 Golden snub-nosed monkey | Golden monkey
+3 Golden poison frog | Golden dart frog
+3 Golden orb weaver | Golden orb spider | Golden orb-weaver
+3 Golden whistler
+3 Golden bandicoot
+3 Golden tree snake
+3 Golden-crowned kinglet
+3 Golden-headed cisticola
+3 Silver-backed jackal | Black-backed jackal
+3 Silvereye | Silver eye
+3 Silver pheasant
+3 Silver arowana
+3 Silver dollar | Silver dollar fish
+3 Silver carp
+3 Silver bream
+3 Silver dory
+3 Silver-washed fritillary
+3 Blue tit | Blue tits
+3 Blue-faced honeyeater | Blue faced honeyeater
+3 Blue groper | Eastern blue groper
+3 Blue-throated macaw
+3 Blue-and-yellow macaw | Blue and gold macaw | Blue-and-gold macaw
+3 Blue duck | Whio
+3 Blue sheep | Bharal
+3 Blue wildebeest | Brindled gnu
+3 Blue monkey
+3 Blue grouse
+3 Blue heron | Great blue heron
+3 Blue crane
+3 Blue bottle fly | Bluebottle fly
+3 Blue dasher
+3 Blue mountains tree frog
+3 Black-necked stork
+3 Black-necked swan
+3 Black kite
+3 Black stork
+3 Black grouse
+3 Black-capped chickadee
+3 Black-browed albatross
+3 Black-faced cuckooshrike | Black-faced cuckoo-shrike
+3 Black howler monkey | Black howler
+3 Black-and-white colobus | Black and white colobus
+3 Black-and-white ruffed lemur | Black and white ruffed lemur
+3 Black caiman
+3 Black tiger snake
+3 Black-headed gull
+3 Blackcap
+3 Black bream
+3 Black drongo
+3 Black dragonfish
+3 Black-footed cat
+3 White stork
+3 White ibis | Australian white ibis | Bin chicken | Tip turkey
+3 White-faced heron
+3 White cockatoo
+3 Sulphur-crested cockatoo | Sulphur crested cockatoo | Sulfur-crested cockatoo
+3 White-throated needletail
+3 White-winged chough
+3 White-tailed eagle
+3 White-handed gibbon | Lar gibbon
+3 White-lipped peccary
+3 White-cheeked gibbon
+3 White-spotted jellyfish
+3 White-faced capuchin
+3 White-tailed spider | White tail spider | Whitetail spider
+3 White-browed scrubwren
+3 White-crowned sparrow
+3 White-fronted chat
+3 Red kite
+3 Red wattlebird
+3 Red-capped robin
+3 Red-tailed tropicbird
+3 Red-crowned crane
+3 Red-legged pademelon
+3 Red-necked pademelon
+3 Red river hog
+3 Red-shanked douc | Douc langur
+3 Red howler monkey
+3 Red uakari
+3 Red colobus
+3 Red-billed quelea
+3 Red-headed woodpecker
+3 Red grouse
+3 Red emperor
+3 Red mullet
+3 Red gurnard
+3 Red rock crab
+3 Red king crab
+3 Red-kneed tarantula
+3 Red-legged frog
+3 Red-eared slider | Red eared slider turtle
+3 Red-spotted newt
+3 Redstart
+3 Redpoll
+3 Redshank
+3 Green woodpecker
+3 Green catbird
+3 Green rosella
+3 Green heron
+3 Green moray | Green moray eel
+3 Green bee-eater
+3 Green-winged macaw
+3 Greenfinch
+3 Greenshank
+3 Green mantis | Green praying mantis
+3 Green lacewing
+3 Green vine snake
+3 Yellow-tailed spinytail
+3 Yellow-footed rock-wallaby | Yellow footed rock wallaby
+3 Yellow-bellied sea snake | Yellow bellied sea snake
+3 Yellow-billed spoonbill
+3 Yellowhammer
+3 Yellow robin | Eastern yellow robin
+3 Yellow-throated miner
+3 Yellow-eyed penguin | Hoiho
+3 Yellow-spotted monitor
+3 Yellow mongoose
+3 Yellow-crazy ant | Yellow crazy ant
+3 Yellowjacket | Yellow jacket
+3 Orange roughy
+3 Orange chat
+3 Orange-footed scrubfowl
+3 Orange-spotted grouper
+3 Pink salmon
+3 Pink fairy armadillo
+3 Pink river dolphin | Amazon river dolphin
+3 Pink-eared duck
+3 Purple heron
+3 Purple martin
+3 Purple sea urchin
+3 Purple-crowned lorikeet
+3 Purple emperor
+3 Brown hyena | Brown hyaena
+3 Brown pelican
+3 Brown trout
+3 Brown rat
+3 Brown falcon
+3 Brown goshawk
+3 Brown honeyeater
+3 Brown thornbill
+3 Brown booby
+3 Brown kiwi | North Island brown kiwi
+3 Grey heron | Gray heron
+3 Grey butcherbird
+3 Grey fantail
+3 Grey-headed flying fox | Grey headed flying fox
+3 Grey reef shark
+3 Grey goshawk
+3 Grey shrike-thrush
+3 Grey currawong
+3 Scarlet macaw | Scarlet macaws
+3 Scarlet ibis
+3 Scarlet robin
+3 Scarlet honeyeater
+3 Crimson rosella | Crimson rosellas
+3 Crimson chat
+3 Azure kingfisher
+3 Indigo bunting
+3 Turquoise parrot
+3 Emerald tree boa
+3 Emerald dove
+3 Ruby-throated hummingbird
+3 Ruby seadragon
+3 Amber snail
+3 Violet-backed starling
+3+ Rufous whistler | Rufous fantail | Rufous hare-wallaby | Rufous bettong
+3 Cinnamon teal
+3 Chestnut teal
+3 Olive ridley turtle | Olive ridley
+3 Olive baboon
+3 Olive python
+3 Ivory gull
+3 Ivory-billed woodpecker
+3 Lavender waxbill
+3 Coral snake
+3 Magenta petrel
+3+ Tawny frogmouth | Tawny owl
+3+ Sooty owl | Sooty tern | Sooty shearwater
+6 Ruddy turnstone :: A small shorebird that flips stones and shells to find food; some fly from the Arctic to Australia and back every year.
+6 Vermilion flycatcher :: A tiny bird of the Americas; the male is a blaze of red and flutters up into the air while singing to win a mate.
+x Bear | Shark | Frog | Snake | Bird :: Which one? Give an animal with a colour actually in its name.
+x Pink Panther | Big Red | Clifford the Big Red Dog | Red Riding Hood :: A cartoon or story character, not an animal kind.
+x Zebra | Flamingo | Panda | Polar bear | Arctic fox | Bald eagle | Galah | Ladybird | Ladybug :: Colourful, perhaps, but no colour word in the name.

@@ -1,0 +1,258 @@
+id: animals-with-a-place-in-the-name
+text: Name an animal with a place in its name.
+category: nature
+flavor: Every creature down here came from somewhere. Most of them have forgotten where. Remind them.
+rules: Any real animal or breed whose everyday name includes a country, region, island, city or continent, like a Tasmanian devil.
+---
+1 Tasmanian devil | Tassie devil | Tasmanian devils | Tazmanian devil
+1 African elephant | African elephants | African bush elephant | African forest elephant
+1 Asian elephant | Indian elephant | Asian elephants
+1 Bengal tiger | Bengal tigers | Royal Bengal tiger
+1 Siberian tiger | Siberian tigers
+1 Siberian husky | Siberian huskies | Siberian huskey
+1 German shepherd | German shepherds | German shepard | Alsatian
+1 Komodo dragon | Komodo dragons | Komodo
+1 Galápagos tortoise | Galapagos tortoise | Galapagos turtle | Giant Galapagos tortoise
+1 Labrador | Labrador retriever | Labradors | Labradoodle
+1 Arctic fox | Arctic foxes | Artic fox
+2 Australian cattle dog | Blue heeler
+2 Australian shepherd | Aussie shepherd
+2 Australian kelpie
+2 Australian magpie
+2 Australian pelican
+2 Australian sea lion
+2 Australian king parrot
+2 Tasmanian tiger | Tassie tiger
+2 Tasmanian pademelon
+2 Tasmanian native hen
+2+ New Zealand fur seal | New Zealand sea lion
+2+ Queensland fruit fly | Queensland grouper
+2 Sydney funnel-web spider | Sydney funnel web | Sydney funnelweb
+2 Japanese macaque
+2 Japanese spider crab
+2 Japanese beetle
+2 Japanese quail
+2 Japanese Akita | Akita
+2 Chinese alligator
+2 Chinese giant salamander
+2 Chinese crested dog | Chinese crested
+2 Chinese water deer
+2 Chinese pangolin
+2 Indian rhinoceros | Indian rhino
+2 Indian peafowl | Indian peacock
+2 Indian cobra
+2 Indian python
+2 Indian ringneck | Indian ringneck parakeet
+2 Indian star tortoise
+2 Indian flying fox
+2 African grey | African grey parrot | African gray parrot
+2 African wild dog | African painted dog
+2 African lion
+2 African penguin
+2 African buffalo | Cape buffalo
+2 African fish eagle
+2 African clawed frog
+2 African bullfrog
+3 African dwarf frog
+3 African pygmy hedgehog | African hedgehog
+3+ Cape fur seal | Cape cobra | Cape gannet
+3 American alligator
+3 American bison
+3 American black bear
+3 American crocodile
+3 American robin
+3 American bulldog
+3 American Staffordshire terrier | Amstaff
+3 American bald eagle
+3 Arctic hare
+3 Arctic wolf
+3 Arctic tern
+3 Arctic char
+3+ Antarctic krill | Antarctic fur seal | Antarctic toothfish
+3+ Amazon river dolphin / Amazon dolphin | Amazon parrot
+3 Nile crocodile | Nile crocodiles
+3 Nile perch
+3 Nile monitor
+3 Egyptian cobra
+3 Egyptian goose
+3 Egyptian Mau
+3 Egyptian vulture
+3 Sumatran tiger
+3 Sumatran orangutan
+3 Sumatran rhino
+3 Sumatran elephant
+3 Bornean orangutan
+3 Javan rhino | Javan rhinoceros
+3 Malayan tapir
+3 Malayan sun bear
+3 Malayan tiger
+3 Philippine eagle
+3 Philippine tarsier
+3 Madagascar hissing cockroach | Hissing cockroach
+3 Madagascan day gecko
+3 Siamese cat | Siamese
+3 Siamese fighting fish
+3 Persian cat | Persian
+3 Burmese cat | Burmese
+3 Burmese python
+3 Russian blue
+3 Russian tortoise
+3+ Turkish Van | Turkish Angora
+3 Abyssinian | Abyssinian cat | Abyssinian guinea pig
+3 Himalayan cat | Himalayan
+3 Balinese cat | Balinese
+3 Bengal cat
+3 Maine coon | Maine coon cat
+3 Manx cat | Manx
+3 Scottish fold
+3 Scottish terrier | Scottie
+3 Scottish wildcat
+3 Highland cow | Highland cattle | Scottish highland cow
+3+ Shetland pony | Shetland sheepdog / Sheltie
+3 Welsh corgi | Pembroke Welsh corgi
+3 Welsh pony
+3 Welsh terrier
+3 Irish setter
+3 Irish wolfhound
+3 Irish terrier
+3 English bulldog | British bulldog
+3 English springer spaniel | Springer spaniel
+3 English setter
+3 English cocker spaniel
+3 English sparrow
+3 British shorthair | British blue
+3 French bulldog | Frenchie | French bulldogs
+3 French poodle
+3 French angelfish
+3 Great Dane | Great Danes
+3 Dalmatian | Dalmatians | Dalmation
+3 Pomeranian | Pomeranians
+3 Maltese | Maltese terrier
+3 Chihuahua | Chihuahuas
+3 Pekingese | Pekinese
+3 Tibetan mastiff
+3 Tibetan terrier
+3 Tibetan fox
+3 Afghan hound | Afghan
+3 Rhodesian ridgeback
+3 Newfoundland | Newfie
+3 Labrador duck
+3 Boston terrier
+3 Yorkshire terrier | Yorkie
+3 Border collie
+3 Bernese mountain dog | Bernese
+3 Saint Bernard | St Bernard
+3 Portuguese water dog
+3 Portuguese man o' war | Portuguese man-of-war
+3 Spanish mackerel
+3 Spanish ibex
+3 Andalusian horse | Andalusian
+3 Arabian horse | Arabian | Arab horse
+3 Arabian camel
+3 Arabian oryx
+3 Bactrian camel | Bactrian
+3 Mongolian gerbil
+3 Mongolian wild horse
+3 Clydesdale | Clydesdales
+3+ Suffolk sheep | Suffolk Punch
+3 Jersey cow | Jersey cattle | Jersey
+3 Guernsey cow | Guernsey
+3 Hereford | Hereford cattle
+3 Aberdeen Angus | Angus | Black Angus
+3 Holstein | Holstein Friesian | Friesian
+3 Texas longhorn
+3 Rhode Island Red | Rhode Island red chicken
+3 Plymouth Rock
+3+ Orpington | Australorp
+3 Leghorn
+3 Peking duck | Pekin duck
+3 Muscovy duck
+3 Indian runner duck | Runner duck
+3 Canada goose | Canadian goose | Canada geese
+3 Canadian lynx | Canada lynx
+3 Alaskan malamute | Malamute
+3 Alaskan king crab
+3 Alaskan brown bear | Kodiak bear
+3 California condor
+3 California sea lion
+3 Californian quail
+3 Florida panther
+3 Mexican axolotl
+3 Mexican hairless dog
+3 Mexican red-knee tarantula | Mexican redknee
+3 Brazilian wandering spider
+3 Bolivian squirrel monkey
+3 Peruvian guinea pig | Peruvian
+3 Chilean flamingo
+3 Patagonian mara
+3 Andean condor
+3 Andean bear
+3 Caribbean reef shark
+3 Caribbean flamingo | American flamingo
+3 Cuban crocodile
+3 Jamaican fruit bat
+3 Hawaiian monk seal
+3 Hawaiian goose
+3 Galápagos penguin | Galapagos penguin
+3 Galápagos finch | Galapagos finch
+3 Galápagos marine iguana | Galapagos marine iguana
+3 Christmas Island red crab | Christmas Island crab
+3 Kangaroo Island kangaroo
+3 Fraser Island dingo | K'gari dingo
+3 Norfolk Island green parrot
+3+ Murray cod | Murray crayfish
+3 Gippsland earthworm | Giant Gippsland earthworm
+3 Barrier Reef anemonefish
+3+ Torresian crow | Torresian imperial pigeon
+3 Kimberley rock monitor
+3+ Sri Lankan leopard | Sri Lankan elephant
+3+ Amur leopard | Amur tiger
+3 Ethiopian wolf
+3+ Barbary macaque | Barbary lion | Barbary sheep
+3 Iberian lynx
+3+ Eurasian lynx | Eurasian eagle-owl | Eurasian otter
+3+ European badger | European hedgehog | European rabbit | European robin | European bison
+3+ Norway rat | Norwegian elkhound | Norwegian Forest cat
+3+ Siberian chipmunk | Siberian crane | Siberian jay
+3+ Chinese hamster | Syrian hamster | Russian dwarf hamster
+3+ Dutch rabbit | Netherland dwarf | Holland lop
+3 Flemish giant | Flemish giant rabbit
+3+ Belgian blue | Belgian Malinois | Belgian draught horse
+3+ Hanoverian | Holsteiner | Trakehner
+3 Lipizzaner | Lipizzan
+3 Friesian horse
+3 Connemara pony
+3+ Exmoor pony | Dartmoor pony | New Forest pony
+3+ Hungarian vizsla | Hungarian puli
+3 Weimaraner
+3 Pyrenean mountain dog | Great Pyrenees
+3 Anatolian shepherd
+3 Caucasian shepherd
+3 Neapolitan mastiff
+3 Bolognese dog
+3 Havanese
+3 Lhasa apso
+3 Japanese chin
+3 Japanese spitz
+3 Korean jindo | Jindo
+3 Thai ridgeback
+3+ Taiwan blue magpie | Formosan black bear
+3 Bali starling | Bali myna
+3 Java sparrow
+3 Sulawesi crested macaque | Celebes crested macaque
+3 Tasmanian giant crab
+3 Tasmanian wedge-tailed eagle
+3 Tasmanian bettong
+3 Western Australian dhufish
+3 Murray River turtle | Murray turtle
+3 Macquarie perch
+3 Kakadu dunnart
+3 Atherton antechinus
+3 Daintree river ringtail possum
+3 Proserpine rock-wallaby
+3 Nullarbor dwarf bearded dragon
+3 Kuranda tree frog
+3 Cape York rock-wallaby
+6 Lord Howe Island stick insect | Lord Howe stick insect :: Thought extinct for 80 years until a few were found in 2001 living under one bush on Ball's Pyramid, a sea stack near Lord Howe.
+x Emperor penguin | Polar bear | Sea lion | Mountain goat | Desert tortoise :: A habitat, not a place you could find on a map.
+x Australian animal | Animal :: Which one? The deep wants a creature with a place in its name.

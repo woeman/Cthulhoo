@@ -1,0 +1,65 @@
+id: things-that-are-mined
+text: Name something that is mined or dug out of the ground.
+category: science
+flavor: Miners tunnel down for treasure. We are already down here, and we can tell you it isn't all gold.
+rules: Anything people take out of the earth by mining or quarrying, such as metals, gems and fuels.
+---
+1 Gold | Gold nuggets | Gould
+1 Coal | Black coal | Brown coal
+1 Iron ore | Iron | Hematite | Haematite
+1 Diamonds | Diamond | Dimonds
+1 Silver | Silver ore
+1 Copper | Copper ore
+1 Opals | Opal | Black opal | Opels
+1 Uranium | Uranium ore | Yellowcake
+2 Bauxite | Aluminium | Aluminum | Bauxite ore | Boxite
+2 Lithium | Spodumene | Lithium ore
+2 Nickel
+2 Zinc
+2 Lead | Galena
+2 Tin | Cassiterite
+2 Salt | Rock salt | Halite
+2 Sand | Mineral sands | Silica sand
+2 Gravel | Crushed rock | Road base
+2 Limestone | Lime
+2 Marble
+2 Granite
+2 Sandstone
+2 Slate
+2 Rubies | Ruby
+2 Sapphires | Sapphire
+2 Emeralds | Emerald
+2 Platinum
+2 Cobalt
+2 Rare earths | Rare earth elements | Rare earth metals | Rare earth minerals
+2 Clay | Kaolin | China clay
+2 Gemstones | Gems | Precious stones
+2 Oil shale | Oil sands | Tar sands
+2 Phosphate | Phosphate rock
+2 Potash | Potassium
+2 Gypsum | Plaster
+2 Quartz | Crystals | Crystal
+2 Jade | Jadeite | Nephrite
+2 Manganese
+2 Titanium | Rutile | Ilmenite | Zircon
+2 Tungsten | Wolfram
+2 Mercury | Cinnabar
+2 Sulphur | Sulfur
+2 Chalk
+2 Turquoise
+2 Amethyst
+2 Garnet | Garnets
+3+ Chromium / Chromite | Molybdenum | Vanadium | Antimony | Bismuth | Cadmium | Beryllium / Beryl | Magnesium / Magnesite | Gallium | Germanium | Indium | Tantalum / Coltan | Niobium | Palladium | Rhodium | Iridium | Osmium | Thorium | Arsenic | Boron / Borax | Strontium | Caesium / Cesium | Rubidium | Selenium | Tellurium
+3+ Graphite | Mica | Talc | Asbestos | Fluorite / Fluorspar | Feldspar | Barite / Baryte | Bentonite | Diatomite | Vermiculite | Perlite | Pumice | Basalt / Bluestone | Dolomite | Travertine | Soapstone | Flagstone | Shale | Bitumen / Asphalt
+3+ Topaz | Aquamarine | Tourmaline | Peridot | Spinel | Tanzanite | Lapis lazuli / Lapis | Malachite | Agate | Onyx | Chrysoprase | Tiger's eye | Moonstone | Jet | Amber
+3+ Pyrite / Fool's gold | Magnetite | Bornite | Chalcopyrite | Sphalerite | Pentlandite
+3+ Peat | Lignite | Anthracite
+3 Precious metals | Base metals | Ore | Ores | Minerals
+3 Building stone | Dimension stone | Quarry stone | Rocks | Stone
+3 Water | Groundwater | Bore water
+3 Fossils | Dinosaur bones | Fossil
+3~ Oil | Crude oil | Petroleum | Natural gas | Gas :: Usually drilled for, not mined, but it still comes out of the ground. We'll take it.
+3~ Bitcoin | Crypto | Cryptocurrency :: Mined by computers, not shovels, but people do call it mining.
+3~ Potatoes | Truffles | Peanuts :: Dug up, not mined, but they do come out of the ground!
+6 Argyle pink diamonds | Pink diamonds | Argyle diamonds :: The Argyle mine in WA's Kimberley produced most of the world's pink diamonds until it closed in 2020.
+x Steel | Bronze | Brass | Plastic | Glass | Concrete :: That's made in a factory from mined things, not dug up itself.

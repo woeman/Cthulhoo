@@ -1,0 +1,412 @@
+# Name a TV or streaming show that first aired in the 2010s (2010 to 2019).
+
+Question id: `twenty-tens-tv-shows` · category: culture · source: `data/daily-more.json`
+
+Rules: Any TV or streaming series (any country) whose first episode came out between 2010 and 2019. A new version that began then counts.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (379 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Stranger Things — Stranger Thing
+- Game of Thrones — Games of Thrones | GOT
+- Bluey — Bluie
+- The Crown
+- Brooklyn Nine-Nine — B99
+- Downton Abbey — Downtown Abbey
+- Sherlock
+- The Walking Dead
+- Adventure Time
+- Gravity Falls
+
+### Tier 2: common (45)
+
+- Paw Patrol — Paw Petrol
+- The Mandalorian
+- Black Mirror
+- The Good Place
+- Schitt's Creek
+- Fleabag
+- Killing Eve
+- Peaky Blinders
+- Line of Duty
+- Bodyguard
+- Broadchurch
+- Luther
+- Call the Midwife
+- Poldark
+- Victoria
+- The Great British Bake Off — Bake Off | GBBO
+- Gogglebox
+- The Voice
+- Married at First Sight — MAFS | Married at First Site
+- The Bachelorette
+- Love Island
+- My Kitchen Rules — MKR
+- House Rules
+- Australian Ninja Warrior — Ninja Warrior
+- Hard Quiz
+- The Masked Singer
+- DuckTales
+- The Chase — The Chase Australia
+- Have You Been Paying Attention? — HYBPA
+- Mrs Brown's Boys
+- Derry Girls
+- Veep
+- Silicon Valley
+- New Girl
+- Young Sheldon
+- Fresh Off the Boat
+- Black-ish
+- Superstore
+- Mom
+- 2 Broke Girls — Two Broke Girls
+- Mike & Molly
+- Last Man Standing
+- The Goldbergs
+- Unbreakable Kimmy Schmidt — Kimmy Schmidt
+- Jane the Virgin
+
+### Tier 3: known to fans (150)
+
+- Amphibia
+- Dino Dana
+- Crazy Ex-Girlfriend
+- Master of None
+- Atlanta
+- Insecure
+- Girls
+- Orange Is the New Black — OITNB
+- House of Cards
+- Narcos
+- Ozark
+- Better Call Saul
+- Westworld
+- The Handmaid's Tale
+- Big Little Lies
+- This Is Us
+- Suits
+- Homeland
+- Billions
+- Succession
+- Chernobyl
+- True Detective
+- Fargo
+- The Boys
+- The Umbrella Academy
+- The Witcher
+- Lucifer
+- The Flash
+- Arrow
+- Supergirl
+- Legends of Tomorrow
+- Agents of S.H.I.E.L.D.
+- Daredevil
+- Jessica Jones
+- Luke Cage
+- Riverdale
+- Pretty Little Liars
+- Teen Wolf
+- The 100 — The Hundred
+- Shadowhunters
+- Once Upon a Time
+- Grimm
+- Sleepy Hollow
+- Outlander
+- The Expanse
+- Dark
+- Money Heist — La Casa de Papel
+- Elite
+- Sex Education
+- Atypical
+- Anne with an E
+- Tidying Up with Marie Kondo — Marie Kondo
+- Queer Eye
+- Nailed It!
+- Shark Tank
+- MasterChef Junior
+- Below Deck
+- Vanderpump Rules
+- Selling Sunset
+- Planet Earth II
+- Blue Planet II
+- Our Planet
+- Seven Worlds, One Planet
+- Bob's Burgers
+- Rick and Morty
+- BoJack Horseman
+- Big Mouth
+- Disenchantment
+- F Is for Family
+- Regular Show
+- Steven Universe
+- We Bare Bears
+- The Amazing World of Gumball — Gumball
+- Teen Titans Go!
+- Star vs. the Forces of Evil
+- Miraculous: Tales of Ladybug & Cat Noir — Miraculous | Miraculous Ladybug | Ladybug
+- She-Ra and the Princesses of Power — She-Ra
+- Voltron: Legendary Defender — Voltron
+- The Legend of Korra — Korra
+- Hilda
+- Tangled: The Series — Rapunzel's Tangled Adventure
+- Elena of Avalor
+- Sofia the First — Sofia
+- Doc McStuffins
+- PJ Masks
+- Puppy Dog Pals
+- Vampirina
+- Fancy Nancy
+- Daniel Tiger's Neighborhood — Daniel Tiger
+- Peg + Cat — Peg and Cat
+- Octonauts
+- Hey Duggee
+- Sarah & Duck
+- Twirlywoos
+- Bing
+- Blaze and the Monster Machines — Blaze
+- Shimmer and Shine
+- Bubble Guppies
+- Team Umizoomi
+- Ninjago — Ninjago: Masters of Spinjitzu
+- My Little Pony: Friendship Is Magic — Friendship Is Magic
+- Littlest Pet Shop
+- The Loud House
+- Henry Danger
+- Victorious
+- Sam & Cat
+- The Thundermans
+- Bunk'd
+- Liv and Maddie
+- Jessie
+- Austin & Ally
+- Good Luck Charlie
+- Girl Meets World
+- K.C. Undercover
+- Andi Mack
+- Raven's Home
+- Shake It Up
+- Lab Rats
+- Mighty Med
+- Kickin' It
+- Game Shakers
+- Nicky, Ricky, Dicky & Dawn
+- School of Rock
+- The Haunted Hathaways
+- Dance Academy
+- Mako: Island of Secrets — Mako Mermaids
+- Nowhere Boys
+- Little Lunch
+- The Inbestigators
+- Hardball
+- Mustangs FC
+- Ready for This
+- Upper Middle Bogan
+- Utopia
+- Rake
+- Offspring
+- Wentworth
+- Jack Irish
+- Miss Fisher's Murder Mysteries — Miss Fisher
+- The Dr Blake Mysteries — Dr Blake
+- Glitch
+- Cleverman
+- Mystery Road
+- Redfern Now
+- A Place to Call Home
+- Doctor Doctor — The Heart Guy
+- Love Child
+- Wanted
+- Secret City
+- Janet King
+
+### Tier 4: obscure (173)
+
+- The Code
+- Rosehaven
+- Please Like Me
+- Angry Boys
+- Ja'mie: Private School Girl
+- Jonah from Tonga
+- Housos
+- The Moodys
+- Rostered On
+- Get Krack!n — Get Krackin
+- Tonightly with Tom Ballard — Tonightly
+- Shaun Micallef's Mad as Hell — Mad as Hell
+- You Can't Ask That
+- Old People's Home for 4 Year Olds
+- War on Waste
+- The Living Room
+- The Great Australian Bake Off
+- Lego Masters
+- Instant Hotel
+- Happy Endings
+- Raising Hope
+- Parenthood
+- Speechless
+- Kevin Can Wait
+- The Neighbors
+- Trophy Wife
+- Selfie
+- Galavant
+- The Mick
+- Dr. Ken
+- The Real O'Neals
+- American Housewife
+- Single Parents
+- Splitting Up Together
+- The Kominsky Method
+- Grace and Frankie
+- Dead to Me
+- Russian Doll
+- The Marvelous Mrs. Maisel — Mrs Maisel
+- Good Omens
+- His Dark Materials
+- Carnival Row
+- The Man in the High Castle
+- Altered Carbon
+- Lost in Space
+- Travelers
+- Orphan Black
+- 12 Monkeys
+- Person of Interest
+- Continuum
+- Defiance
+- Falling Skies
+- Under the Dome
+- Colony
+- Revolution
+- The Tick
+- Legion
+- Gotham
+- Titans
+- Doom Patrol
+- Krypton
+- Runaways
+- Cloak & Dagger
+- Iron Fist
+- The Defenders
+- The Punisher
+- Inhumans
+- Agent Carter
+- The Gifted
+- Wynonna Earp
+- Killjoys
+- Dark Matter
+- The Magicians
+- Siren
+- The OA
+- Sense8
+- Hemlock Grove
+- Mindhunter
+- Hannibal
+- Bates Motel
+- Penny Dreadful
+- American Horror Story
+- Scream Queens
+- Castle Rock
+- The Haunting of Hill House
+- Chilling Adventures of Sabrina — Sabrina
+- Euphoria
+- The Society
+- Daybreak
+- Everything Sucks!
+- On My Block
+- Skam
+- Chewing Gum
+- Catastrophe
+- Episodes
+- Toast of London
+- W1A
+- Detectorists
+- Car Share — Peter Kay's Car Share
+- Inside No. 9
+- Ghosts
+- Upstart Crow
+- Stath Lets Flats
+- Friday Night Dinner
+- Fresh Meat
+- Him & Her
+- Bad Education
+- Motherland
+- Cuckoo
+- Plebs
+- Uncle
+- Man Down
+- Taskmaster
+- The Last Leg
+- 24 Hours in A&E
+- Educating Essex — Educating Yorkshire
+- The Great Pottery Throw Down — Pottery Throw Down
+- The Repair Shop
+- Sewing Bee — The Great British Sewing Bee
+- Grand Tour
+- Happy Valley
+- Vera
+- Shetland
+- The Night Manager
+- Doctor Foster
+- Liar
+- Unforgotten
+- Grantchester
+- Endeavour
+- Father Brown
+- Death in Paradise
+- The Fall
+- Top of the Lake
+- The Durrells
+- Indian Summers
+- Mr Selfridge
+- The Paradise
+- Wolf Hall
+- The Last Kingdom
+- Vikings
+- Marco Polo
+- Medici
+- Borgia — The Borgias
+- Versailles
+- Babylon Berlin
+- Borgen
+- The Bridge
+- Lilyhammer
+- Occupied
+- Call My Agent!
+- Gomorrah
+- My Brilliant Friend
+- Fauda
+- Shtisel
+- Kingdom
+- Sacred Games
+- Crash Landing on You
+- Goblin
+- Descendants of the Sun
+- Attack on Titan — Shingeki no Kyojin
+- My Hero Academia — Boku no Hero Academia
+- Demon Slayer — Kimetsu no Yaiba
+- One-Punch Man
+- Haikyu!! — Haikyuu
+- Mob Psycho 100 — Mob Psycho
+- Sword Art Online
+- Tokyo Ghoul
+- The Promised Neverland
+- Dr. Stone
+- Dragon Ball Super
+- Boruto — Boruto: Naruto Next Generations
+- Yo-kai Watch
+- Beyblade Burst
+
+### Tier 6: rare jackpots (1)
+
+- Woodley
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Friends | Seinfeld | The Simpsons | The Office | Glee | Lost | Breaking Bad | Grey's Anatomy | How I Met Your Mother | The Big Bang Theory | Gilmore Girls | Doctor Who | Dr Who | Modern Family | Community | Parks and Recreation | Parks and Rec | Peppa Pig | Kath & Kim | Gruen | Miranda | The Middle | Cougar Town | RuPaul's Drag Race | Silent Witness | Australian Story | Bob the Builder | SpongeBob | Pokémon — "That one first aired before 2010. A little too old."
+- Ted Lasso | Wednesday | Squid Game | WandaVision | Loki | The Last of Us | Heartstopper | Abbott Elementary | Normal People | Tiger King | Love Is Blind | Never Have I Ever | Bridgerton | The Queen's Gambit | Lupin | Locke & Key | Too Hot to Handle | Itch — "That one first aired in 2020 or later. A little too new."

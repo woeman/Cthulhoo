@@ -1,0 +1,96 @@
+id: foods-with-an-animal-in-the-name
+text: Name a food or sweet with an animal in its name that is not made from that animal.
+category: food
+flavor: Nothing on this menu is quite what it says. The deep orders the frog, and gets something else entirely.
+rules: Any food, dish, snack or lolly whose name includes an animal it is not made from, like a hot dog or a chocolate frog.
+---
+1 Hot dog | Hot dogs | Hotdog | Hotdogs
+1 Chocolate frog | Chocolate frogs | Freddo | Freddo Frog | Freddo frogs | Choc frog
+1 Gummy bears | Gummy bear | Gummi bears | Jelly bears
+1 Jelly snakes | Snakes | Snake lollies | Jelly snake | Red snakes | Allen's Snakes
+1 Toad in the hole | Toad-in-the-hole
+1 Pigs in blankets | Pigs in a blanket | Pig in a blanket
+1 Bear claw | Bear claws
+1 Hedgehog slice | Hedgehog | Hedgehog slices
+1 Frog cake | Frog cakes | Balfours frog cake
+1 Caramello Koala | Caramello Koalas | Koala | Koalas
+1 Chickpeas | Chickpea | Chick peas | Chick pea
+1 Animal crackers | Arnott's Animals | Animal biscuits | Animals biscuits
+2 Teddy bear biscuits | Tiny Teddies | Tiny Teddy | Teddy biscuits
+2 Red frogs | Red frog | Jelly frogs | Jelly frog
+2 Gummy worms | Gummy worm | Sour worms | Jelly worms
+2 Swedish fish
+2 Goldfish crackers | Goldfish
+2 Monkey bread
+2 Elephant ears | Elephant ear | Palmiers
+2 Butterfly cakes | Butterfly cake | Fairy cakes with wings
+2 Butterfly prawns | Butterflied prawns
+2 Crab apple | Crab apples | Crabapple
+2 Crab sticks | Crab stick | Seafood extender
+2 Horseradish | Horse radish
+2 Cowpeas | Cowpea
+2 Pigeon peas | Pigeon pea
+2 Bird's eye chilli | Birds eye chilli | Bird's eye chili | Birdseye chilli
+2 Buffalo wings | Buffalo chicken
+2 Welsh rarebit | Welsh rabbit
+2 Bombay duck
+2 Mock chicken | Mock chicken spread
+2 Moose tracks | Moose tracks ice cream
+2 Puppy chow | Muddy buddies
+2 Hush puppies | Hush puppy
+2 Bunny chow
+2 Turtles | Turtle chocolates | Chocolate turtles
+2 Sugar mice | Sugar mouse
+2 Penguin biscuits | Penguin bar | Penguin
+2 Lion bar | Lion
+2 Bear paw | Bear paws | Bear paw bread
+2 Cat's tongue | Cat's tongues | Langue de chat | Cats tongues
+2 Elephant garlic
+2 Oxheart tomato | Ox heart tomato | Bull's heart tomato
+2 Hen of the woods | Maitake
+2 Chicken of the woods
+2 Lion's mane | Lion's mane mushroom | Lions mane mushroom
+2 Mouse melon | Cucamelon
+2 Bullseye lollies | Bulls eye lollies
+2 Snake beans | Snake bean | Yard-long beans
+2 Duck sauce
+3 Chicken salt
+3 Chicken Crimpy | Chicken Crimpies | Chicken Twisties | Chicken chips
+3 Shark bites | Shark Bites gummies
+3 Crocodile lollies | Jelly crocodiles | Crocodiles
+3 Jelly octopus | Gummy octopus
+3 Sour snakes
+3 Jelly sharks | Gummy sharks
+3 Spider | Spiders | Ice cream spider | Coke spider | Lemonade spider | Soft drink spider
+3 Monkey nuts | Monkey nut
+3 Squirrel nuts | Squirrel Nut Zippers
+3 Bunny cake | Bunny cakes | Easter bunny cake
+3 Chocolate bunny | Easter bunny | Chocolate rabbit | Lindt bunny | Easter bunnies
+3 Chocolate fish | Chocolate fishes | Choc fish
+3 Chocolate mice | Chocolate mouse
+3 Dinosaur nuggets | Dino nuggets
+3 Snail pastry | Pain aux raisins | Snails
+3 Bee sting cake | Bienenstich
+3 Bear's garlic | Wild garlic | Ramsons
+3 Goat's beard | Salsify
+3 Hare's ear | Hare's ear mushroom
+3 Snake fruit | Salak
+3 Monkey bread fruit | Baobab fruit | Monkey fruit
+3~ Dragon fruit | Dragonfruit | Pitaya :: Dragons are not real animals, but the deep has a soft spot for them.
+3 Kiwifruit | Kiwi fruit | Kiwi
+3 Bull's blood | Bulls blood beetroot
+3 Turkey tail mushroom | Turkey tail
+3 Ants on a log | Ants on a log snack
+3 Ants climbing a tree | Ma yi shang shu
+3 Bird nest cookies | Thumbprint biscuits
+3 Mock turtle soup | Mock turtle
+3 Mock duck | Mock goose
+3 Swan profiteroles | Cream puff swans | Choux swans
+3 Mouse traps | Mousetrap | Mousetraps
+3 Marzipan pig | Marzipan pigs
+3 Tiger bread | Giraffe bread | Dutch crunch
+3 Tiger nuts | Tiger nut | Chufa
+3 Zebra cake | Zebra cakes
+6 Scotch woodcock :: A Victorian savoury of scrambled eggs on toast spread with anchovy paste, with no woodcock bird anywhere in it.
+x Chicken | Beef | Fish | Bacon | Lamb chops | Fish fingers :: Made from that very animal, so it is not a trick name.
+x Animal | Food :: Which one? The deep wants a food with a sneaky animal in its name.

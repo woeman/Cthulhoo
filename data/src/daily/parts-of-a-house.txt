@@ -1,0 +1,160 @@
+id: parts-of-a-house
+text: Name a part of a house's building, inside or out, like the roof or the gutter.
+category: misc
+flavor: The house on the sea floor still stands. Its door is open. Name the parts as you swim through.
+rules: Any part of the structure or outside of a house, such as its roof, walls, fittings and frame. Whole rooms count too.
+---
+1 Roof | Rooftop | Roofs | Rooves | Ruf
+1 Wall | Walls | Brick wall | Outside wall | Inside wall
+1 Door | Doors | Front door | Back door | Screen door | Flyscreen door
+1 Window | Windows | Windo | Windoe
+1 Floor | Floors | Flooring | Floorboards | Floor boards
+1 Ceiling | Ceilings | Celing | Cieling
+1 Chimney | Chimneys | Chimmney | Chimny
+1 Gutter | Gutters | Guttering | Roof gutter
+1 Stairs | Staircase | Steps | Stairway | Stairwell
+1 Garage | Carport | Garages
+2 Verandah | Veranda | Verandahs | Porch | Front porch
+2 Deck | Decking | Back deck
+2 Balcony | Balconies
+2 Patio | Courtyard
+2 Driveway | Drive | Drive way
+2 Fence | Fences | Fencing | Picket fence | Colorbond fence | Paling fence
+2 Gate | Gates | Front gate | Side gate
+2 Letterbox | Mailbox | Letter box
+2 Doorbell | Door bell
+2 Doorknob | Door knob | Door handle | Handle
+2 Hinge | Hinges | Door hinge
+2 Lock | Locks | Deadlock | Door lock
+2 Doormat | Door mat
+2 Doorstep | Door step | Front step
+2 Door frame | Doorframe | Doorway
+2 Window sill | Windowsill | Window ledge | Sill
+2 Flyscreen | Fly screen | Flyscreens | Insect screen | Screen
+2 Shutters | Shutter | Window shutters
+2 Skylight | Skylights | Roof window
+2 Attic | Loft | Roof space | Ceiling space
+2 Basement | Cellar | Underfloor | Crawl space | Under the house
+2 Foundation | Foundations | Footings | Slab | Concrete slab
+2 Frame | Timber frame | Framework | Wall frame
+2 Beam | Beams | Joist | Joists
+2 Rafters | Rafter | Trusses | Roof trusses
+2 Bricks | Brick | Brickwork
+2 Tiles | Roof tiles | Floor tiles | Wall tiles | Tile
+2 Plasterboard | Gyprock | Drywall | Plaster | Walls inside
+2 Insulation | Pink batts | Batts | Ceiling insulation
+2 Downpipe | Downpipes | Drainpipe | Down pipe
+2 Eaves | Eave
+2 Fascia | Fascia board | Barge board | Bargeboard
+2 Skirting board | Skirting boards | Skirting | Skirtings
+2 Cornice | Cornices | Coving
+2 Architrave | Architraves
+2 Banister | Bannister | Handrail | Railing | Balustrade
+2 Landing | Stair landing
+2 Hallway | Hall | Corridor | Entrance hall | Entry | Foyer
+3 Bedroom | Bedrooms
+3 Bathroom | Bathrooms | Ensuite | En suite
+3 Kitchen | Kitchens
+3 Living room | Lounge room | Lounge | Family room
+3 Dining room
+3 Laundry | Laundry room
+3 Toilet | Loo | Dunny | WC
+3 Study | Office | Home office
+3 Pantry
+3 Cupboard | Cupboards | Built-in wardrobe | Wardrobe | Linen cupboard | Linen press
+3 Fireplace | Mantelpiece | Mantel | Hearth
+3 Pipes | Plumbing | Water pipes
+3 Wiring | Electrics | Electrical wiring | Powerpoint | Power point | Power points | Light switch | Switch
+3 Meter box | Fuse box | Switchboard | Electricity meter
+3 Hot water system | Hot water tank | Hot water heater
+3 Water tank | Rainwater tank
+3 Solar panels | Solar | Solar panel
+3 TV antenna | Antenna | Aerial | Satellite dish
+3 Air conditioner | Air con | Aircon | Split system | Ducted air
+3 Smoke alarm | Smoke detector
+3 Downlight | Downlights | Light fitting | Light fittings | Lights
+3 Garden | Front yard | Backyard | Yard | Lawn
+3 Clothesline | Hills hoist | Washing line | Clothes line
+3 Shed | Garden shed
+3 Pergola | Gazebo
+3 Pool | Swimming pool
+3 Path | Footpath | Garden path | Pathway
+3 Gable | Gables
+3 Ridge | Roof ridge | Ridge cap | Ridge capping
+3 Flashing | Roof flashing
+3 Weatherboard | Weatherboards | Cladding
+3 Render | Rendered walls | Stucco
+3 Lintel | Lintels
+3 Studs | Stud | Wall studs
+3 Bearers | Stumps | Piers | House stumps
+3 Damp course | Damp-proof course
+3 Vent | Vents | Wall vents | Exhaust fan | Rangehood
+3 Window frame | Window frames
+3 Pane | Window pane | Glass
+3 Awning | Awnings | Pergola roof
+3 Splashback
+3 Benchtop | Bench | Kitchen bench | Countertop
+3 Sink | Kitchen sink
+3 Tap | Taps | Faucet
+3 Shower | Bathtub | Bath
+3 Drain | Drains | Floor drain | Stormwater drain
+3 Septic tank | Sewer | Sewerage
+3 Dormer | Dormer window
+3 Bay window | Bay windows
+3 French doors | French door
+3 Sliding door | Sliding doors | Glass sliding door
+3 Bifold doors | Bi-fold doors
+3 Transom | Fanlight
+3 Leadlight | Stained glass
+3 Portico
+3 Turret
+3 Mezzanine
+3 Sunroom | Conservatory
+3 Mudroom
+3 Granny flat
+3 Spare room
+3 Rumpus room
+3 Butler's pantry
+3 Walk-in robe | Walk in wardrobe | WIR
+3 Soffit | Soffits
+3 Purlin | Purlins
+3 Valley | Roof valley | Valley gutter
+3 Hip | Hip roof
+3 Parapet
+3 Finial
+3 Corbel
+3 Quoins
+3 Weep holes | Weep hole
+3 Wall ties
+3 Sarking
+3 Vapour barrier
+3 Noggin | Noggins | Nogging
+3 Top plate | Bottom plate
+3 Header
+3 Newel post | Newel
+3 Baluster | Balusters | Spindles
+3 Tread | Treads | Riser | Risers
+3 Stringer
+3 Door jamb | Jamb
+3 Threshold
+3 Peephole | Spyhole
+3 Knocker | Door knocker
+3 Letter slot | Mail slot
+3 Cat flap | Dog door | Pet door
+3 Rain head | Rainhead
+3 Gutter guard
+3 Whirlybird | Roof vent | Roof ventilator
+3 Ceiling fan
+3 Ceiling rose
+3 Picture rail
+3 Dado rail | Chair rail
+3 Wainscoting | Wainscot
+3 Hearthstone
+3 Flue
+3 Chimney pot
+3 Grate
+3 Retaining wall
+3 Garden bed | Garden beds
+6 Oriel window | Oriel :: A bay window that juts out from an upper floor, held up by brackets underneath, and does not reach down to the ground.
+x House | Home :: Which part? The deep wants a bit of the building.
+x Furniture | Couch | Bed | Table | Fridge | TV :: That is something inside, not part of the house itself.
