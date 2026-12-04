@@ -1,0 +1,116 @@
+id: dangerous-animals
+text: Name an animal that can be dangerous to people.
+category: nature
+flavor: Teeth, venom, horns and claws. Up there they keep their distance. Down here, nothing does.
+rules: Any animal known to seriously hurt people, by bite, sting, venom, horns or size, by its everyday name or kind.
+---
+1 Shark | Sharks | Great white | Great white shark | White pointer | Tiger shark | Bull shark | Shark attack | Sharck
+1 Crocodile | Crocodiles | Croc | Crocs | Saltie | Salt water crocodile | Saltwater crocodile | Estuarine crocodile | Nile crocodile | Crocodyle | Crocadile
+1 Snake | Snakes | Venomous snake | Snak
+1 Lion | Lions | Lioness
+1 Tiger | Tigers | Bengal tiger
+1 Bear | Bears | Grizzly | Grizzly bear | Polar bear | Brown bear | Black bear | Bare
+1 Spider | Spiders | Venomous spider | Spyder
+1 Box jellyfish | Jellyfish | Box jelly | Irukandji | Sea wasp | Jelly fish
+1 Hippopotamus | Hippo | Hippos | Hippopotamous | Hipopotamus
+1 Mosquito | Mosquitoes | Mozzie | Mozzies | Mosquitos | Mosquitto | Mosqito
+2 Elephant | Elephants | Elefant
+2 Alligator | Alligators | Gator
+2 Wolf | Wolves | Woolf
+2 Leopard | Leopards | Lepard
+2 Jaguar | Cougar | Puma | Mountain lion
+2 Cape buffalo | Buffalo | African buffalo | Water buffalo
+2 Rhinoceros | Rhino | Rhinos | Rhinocerous
+2 Scorpion | Scorpions | Scorpian
+2 Stonefish | Stone fish
+2 Blue-ringed octopus | Blue ringed octopus | Blue-ring octopus | Octopus
+2 Cone snail | Cone shell | Cone snails
+2 Stingray | Stingrays | Sting ray
+2 Cassowary | Cassowaries | Cassowarry | Casowary
+2 Brown snake | Eastern brown snake | Eastern brown | King brown | Mulga snake
+2 Taipan | Inland taipan | Coastal taipan | Fierce snake | Tie pan
+2 Tiger snake | Tiger snakes
+2 Death adder | Common death adder
+2 Red-bellied black snake | Red belly black snake | Red-belly black | Black snake
+2 Cobra | King cobra | Spitting cobra | Indian cobra | Kobra
+2 Black mamba | Mamba | Green mamba
+2 Rattlesnake | Rattler | Rattlesnakes | Rattle snake | Diamondback
+2 Viper | Russell's viper | Saw-scaled viper | Puff adder | Adder | Gaboon viper
+2 Krait | Common krait | Banded krait
+2 Sea snake | Sea snakes | Beaked sea snake
+2 Python | Anaconda | Boa constrictor | Reticulated python | Boa
+2 Funnel-web spider | Funnel web | Funnelweb | Sydney funnel-web | Funnel-web | Funnel web spider
+2 Redback spider | Redback | Red back | Red-back | Black widow | Widow spider
+2 Brazilian wandering spider | Wandering spider | Banana spider
+2 Recluse spider | Brown recluse | Fiddleback
+2 Hornet | Giant hornet | Asian giant hornet | Murder hornet
+2 Bee | Bees | Killer bee | Africanised bee | Africanized bee | Wasp | Wasps
+2 Fire ant | Fire ants | Bull ant | Jack jumper
+2 Tick | Ticks | Paralysis tick
+2 Moose | Elk
+2 Bison | American buffalo
+2 Bull | Bulls | Cow | Cattle
+2 Horse | Horses
+2 Gorilla | Chimpanzee | Chimp | Baboon
+2 Hyena | Hyenas | Hyaena
+2 Komodo dragon | Komodo | Komodo dragons
+2 Piranha | Piranhas | Pirahna
+2 Barracuda | Barracudas
+2 Moray eel | Moray | Eel | Electric eel
+2 Lionfish | Lion fish
+2 Pufferfish | Puffer fish | Puffer | Blowfish | Toadfish | Fugu
+2 Orca | Killer whale
+2 Leopard seal
+2 Walrus
+2 Kangaroo | Roo | Red kangaroo | Eastern grey kangaroo
+2 Dingo | Dingoes | Wild dog | Wild dogs
+2 Wild boar | Feral pig | Boar | Wild pig
+2 Poison dart frog | Poison arrow frog | Dart frog
+2 Platypus
+2 Magpie | Swooping magpie | Magpies
+2 Emu | Ostrich | Rhea
+2 Rat | Rats
+2 Dog | Dogs | Stray dog
+2 Bat | Bats | Flying fox | Vampire bat
+2 Tsetse fly | Tsetse | Tsetsi fly
+2 Kissing bug | Assassin bug
+2 Sloth bear
+2 Honey badger
+2 Wolverine
+3 Gila monster | Beaded lizard | Mexican beaded lizard
+3 Fer-de-lance
+3 Bushmaster
+3 Boomslang
+3 Bull shark (river)
+3 Oceanic whitetip | Oceanic whitetip shark
+3 Mako shark | Shortfin mako
+3 Portuguese man o' war | Bluebottle | Man o' war | Man of war
+3 Sea urchin | Flower urchin
+3 Crown-of-thorns starfish | Crown of thorns
+3 Textile cone
+3 Geographer cone | Geography cone
+3 Freshwater crocodile | Freshie | Freshwater croc
+3 Gharial | Mugger crocodile | Mugger | Caiman | Black caiman
+3 Sun bear
+3 Water monitor | Lace monitor | Goanna | Perentie
+3 Snapping turtle | Alligator snapping turtle
+3 Electric ray | Torpedo ray
+3 Candiru
+3 Tiger fish | Goliath tigerfish
+3 Giant centipede | Centipede | Centipedes
+3 Deathstalker scorpion | Deathstalker
+3 Fat-tailed scorpion
+3 Bark scorpion | Arizona bark scorpion
+3 Six-eyed sand spider | Sand spider
+3 Mouse spider
+3 Wolf spider
+3 Sandfly | Sand fly | Blackfly | Black fly
+3 Bot fly | Botfly
+3 Kodiak bear
+3 Andean bear | Spectacled bear
+3 Mandrill
+3 Swan | Goose | Geese | Mute swan
+3 Vervet monkey | Macaque | Rhesus macaque
+6 Golden poison frog :: A tiny bright yellow Colombian frog, only about five centimetres long, thought to carry enough skin toxin to harm ten adult people.
+x Unicorn | Kraken | Yeti :: Scary in stories, but no real animal by that name has ever hurt anyone.
+x Butterfly | Ladybird | Goldfish :: Not one to fear, no matter how close you get.

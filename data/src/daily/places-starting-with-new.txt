@@ -1,0 +1,83 @@
+id: places-starting-with-new
+text: Name a place whose name starts with "New".
+category: geography
+flavor: Every new town was named by homesick sailors after an old one. The deep keeps the old names too.
+rules: Any real country, state, city, town, region or island whose English name begins with the word New, or with Newcastle, Newport and the like.
+---
+1 New York | New York City | NYC | New Yorke
+1 New Zealand | NZ | New Zeland | Newzealand
+1 New South Wales | NSW | New Sth Wales
+1 New Delhi | New Dehli | Newdelhi
+1 New Orleans | Nola | New Orleens | New Orlins
+1 Newcastle | Newcastle upon Tyne | Newcastle NSW | Newcastel
+1 New Jersey | NJ | New Jersy
+1 New Guinea | New Ginea
+2 New Mexico | NM
+2 New Hampshire | NH | New Hampshir
+2 New England | New Englund
+2 New Caledonia | Nouvelle-Calédonie | New Calidonia
+2 New Brunswick | New Brunswik
+2 Newfoundland | Newfoundland and Labrador | Newfoundlund
+2 Newport | Newport Rhode Island | Newport Wales | Newport Beach
+2 Newquay | New Quay
+2 Newtown | Newtown Sydney
+2 New Haven | New Haven Connecticut
+2 New Forest | The New Forest
+2 New Plymouth
+2 New Britain
+2 New Ireland
+2 New Norfolk
+2 Newry
+2 New Amsterdam :: The Dutch name for what became New York.
+2 New Hebrides :: The old name of Vanuatu.
+3 Newark | Newark New Jersey | Newark-on-Trent
+3 Newmarket | New Market
+3 Newington
+3 New Farm
+3 New Lambton
+3 Newstead
+3 Newbury
+3 Newhaven | Newhaven Sussex | Newhaven Edinburgh
+3 Newton | Newton Abbot | Newton Aycliffe
+3 New Brighton
+3 New Rochelle
+3 New Bedford
+3 New Albany
+3 New Westminster
+3 New Glasgow
+3 New Taipei | New Taipei City
+3 New Cairo
+3 New Siberian Islands | New Siberia
+3 New Spain :: The old Spanish empire in the Americas.
+3 New France :: The old French colony in North America.
+3 New Holland :: The old Dutch name for Australia.
+3 New Georgia
+3 New London
+3 New Braunfels
+3 New Bern
+3 New Mills
+3 New Milton
+3 Newtownabbey | Newtownards
+3 Newcastle-under-Lyme
+3 New Romney
+3 New Iberia
+3 New Smyrna Beach
+3 New Providence
+3 New Territories
+3 New Valley
+4 New Ross
+4 New Galloway
+4 New Lanark
+4 New Pitsligo
+4 New Alresford
+4 New Ulm
+4 New Paltz
+4 New Hope
+4 New Canaan
+4 New Castle Delaware
+4 Newnan
+4 New Kensington
+6 New Swabia :: A slice of Antarctica claimed by Nazi Germany in 1939 after a brief expedition, though no country recognises the claim.
+x York | Delhi | Jersey | Zealand | Orleans | Hampshire | Mexico :: Without the "New", that is a different place.
+x Nova Scotia :: That means "New Scotland", but its name starts with Nova. The deep wants "New".
+x New | Place | Town | City :: The deep wants a real place by name.

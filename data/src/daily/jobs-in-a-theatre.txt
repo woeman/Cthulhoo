@@ -1,0 +1,91 @@
+id: jobs-in-a-theatre
+text: Name a job someone does in a theatre.
+category: culture
+flavor: The house lights dim and the crew vanish into black. Some of them have not come up since opening night.
+rules: Any job done on stage, backstage, front of house or in the office of a live theatre, opera house or concert hall.
+---
+1 Actor | Actress | Acter | Actors | Performer | Thespian | Cast member
+1 Director | Theatre director | Stage director | Directer
+1 Usher | Ushers | Usherette | Ushar
+1 Stage manager | Stage management | Stage manger | SM
+1 Lighting technician | Lighting designer | Lighting operator | Lights | Lighting | Lighting tech | LX
+1 Sound technician | Sound engineer | Sound designer | Sound operator | Sound | Sound tech
+1 Costume designer | Costumer | Costumes | Wardrobe | Wardrobe assistant | Costume maker | Seamstress
+1 Makeup artist | Make-up artist | Makeup | Make up artist | Hair and makeup
+1 Singer | Singers | Chorus | Chorister | Opera singer
+1 Dancer | Dancers | Ballet dancer | Ballerina | Chorus line
+2 Playwright | Playwrite | Play writer | Dramatist | Writer | Scriptwriter
+2 Producer | Theatre producer | Producers
+2 Set designer | Scenic designer | Set design | Stage designer | Designer
+2 Choreographer | Choreografer | Coreographer
+2 Conductor | Musical director | Music director | MD
+2 Musician | Musicians | Pit orchestra | Orchestra | Pianist | Rehearsal pianist | Violinist
+2 Stagehand | Stage hand | Stagehands | Crew | Stage crew | Backstage crew
+2 Prompter | Prompt | Prompt corner
+2 Understudy | Understudies | Standby | Swing | Cover
+2 Ticket seller | Box office | Box office staff | Box office manager | Ticketing
+2 Front of house manager | Front of house | FOH | House manager | Theatre manager
+2 Bar staff | Bartender | Barman | Bar worker | Barista | Kiosk staff | Candy bar | Concessions
+2 Cleaner | Cleaners | Theatre cleaner
+2 Security guard | Security | Doorman | Stage door keeper | Stage doorman | Stage door
+2 Programme seller | Program seller | Merchandise seller | Merch seller
+2 Fly operator | Flyman | Fly man | Flies | Fly crew | Flyperson
+2 Rigger | Riggers | Fly rigger
+2 Carpenter | Set builder | Set construction | Scenic carpenter | Builder
+2 Scenic artist | Scene painter | Set painter | Painter
+2 Props master | Props | Property master | Propmaker | Prop maker | Props manager | Props assistant
+2 Dresser | Dressers
+2 Wig master | Wig maker | Wigs | Wig mistress | Wigmaker
+2 Hairdresser | Hair stylist | Hairstylist
+2 Follow spot operator | Spot operator | Spotlight operator | Followspot
+2 Assistant stage manager | ASM | Deputy stage manager | DSM
+2 Technical director | Production manager | Technical manager
+2 Dramaturg | Dramaturge | Literary manager
+2 Casting director | Casting | Casting agent
+2 Voice coach | Dialect coach | Vocal coach | Singing teacher
+2 Fight director | Fight choreographer | Stunt coordinator | Intimacy coordinator
+2 Marketing manager | Marketing | Publicist | Press officer | PR
+2 Photographer | Production photographer
+2 Critic | Theatre critic | Reviewer
+2 Magician | Illusionist | Comedian | Stand-up comedian | Juggler | Clown | Acrobat
+2 Puppeteer | Puppet maker | Puppeteers
+2 Narrator | Storyteller
+2 Artistic director | Creative director
+2 General manager | Executive director | CEO
+2 Accountant | Finance manager | Bookkeeper
+2 Receptionist | Administrator | Admin | Office manager
+2 Fundraiser | Development manager | Philanthropy manager
+2 Education officer | Education manager | Outreach officer
+2 Projectionist | Video designer | Projection designer | Video operator
+2 Automation operator | Automation | Stage automation
+2 Electrician | Sparky | Theatre electrician
+2 Mic technician | Radio mic tech | RF technician | Mic tech
+2 Orchestrator | Arranger | Composer | Lyricist | Songwriter
+2 Rehearsal director | Dance captain | Resident director | Associate director | Assistant director
+2 Company manager | Tour manager
+2 Cloakroom attendant | Cloakroom | Coat check
+2 Access coordinator | Audio describer | Captioner | Sign language interpreter | Auslan interpreter
+2 First aid officer | First aider | St John Ambulance volunteer
+2 Model maker | Scale model maker
+2 Milliner | Hat maker
+2 Mask maker
+2 Cutter | Pattern cutter | Costume cutter
+3 Tour guide | Backstage tour guide
+3 Pyrotechnician | Pyro | Pyrotechnics | Special effects technician | SFX
+3 Head of wardrobe | Wardrobe supervisor | Wardrobe mistress | Wardrobe master
+3 Laundry | Wardrobe maintenance | Costume washer
+3 Ballet master | Ballet mistress | Répétiteur | Repetiteur
+3 Concertmaster | Leader of the orchestra
+3 Chorus master | Chorus director
+3 Surtitle operator | Surtitles | Surtitler
+3 Board operator | Desk operator | Lighting board operator | Sound desk operator
+3 Programmer | Lighting programmer
+3 Production assistant | Runner
+3 Chaperone | Child chaperone | Child wrangler
+3 Animal handler | Animal trainer
+3 Mechanist
+3 Impresario | Theatre impresario
+3 Angel | Theatre investor | Backer
+3 Limelight operator | Limelight man
+6 Call boy | Callboy | Call person :: Before backstage speakers, a young call boy ran to each dressing room to warn actors that they were wanted on stage in five minutes.
+x Audience | Patron | Theatregoer :: They pay for a seat; they do not draw a wage.

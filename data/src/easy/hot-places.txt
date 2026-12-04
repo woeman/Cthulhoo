@@ -1,0 +1,75 @@
+id: hot-places
+text: Name a place that is famous for being hot.
+category: geography
+flavor: Sun-baked sand, shimmering roads and air like an oven. The cold deep is the opposite of all of it.
+rules: Any country, region, city, desert or place well known for hot weather or great heat.
+---
+1 Sahara | Sahara Desert | Sahra | Sahara Dessert
+1 Death Valley | Death Vally | Deathvalley
+1 Dubai | Dubay | Doobai
+1 Egypt | Egipt | Cairo
+1 Darwin | Darwen
+1 The Outback | Outback | Australian Outback | Red Centre | Red Center
+1 Australia | Aussie | Straya | Austrailia
+1 Africa | Afrika
+1 India | Indea | Delhi | New Delhi
+1 Arizona | Phoenix | Phenix
+2 Las Vegas | Vegas | Nevada | Mojave Desert | Mojave
+2 Texas | Houston | Dallas
+2 Florida | Miami | Miamii
+2 Mexico | México | Mexico City
+2 Saudi Arabia | Saudi | Riyadh | Mecca | Arabian Desert
+2 Kuwait | Kuwait City
+2 Qatar | Doha | Katar
+2 Abu Dhabi | United Arab Emirates | UAE | Emirates
+2 Oman | Muscat | Bahrain
+2 Iraq | Baghdad | Basra
+2 Iran | Ahvaz
+2 Pakistan | Jacobabad | Karachi
+2 Sudan | Khartoum
+2 Libya | Al Aziziyah | Tripoli
+2 Morocco | Marrakesh | Marrakech
+2 Algeria | Tunisia
+2 Mali | Timbuktu | Niger | Chad
+2 Ethiopia | Danakil Depression | Danakil
+2 Kenya | Nairobi | Tanzania | Serengeti
+2 Namibia | Namib Desert | Namib | Kalahari | Kalahari Desert
+2 Thailand | Bangkok | Phuket
+2 Singapore | Malaysia | Kuala Lumpur
+2 Indonesia | Bali | Jakarta
+2 Philippines | Manila
+2 Vietnam | Ho Chi Minh City | Saigon
+2 Brazil | Rio de Janeiro | Rio | Amazon
+2 Caribbean | Jamaica | Cuba | Bahamas | Barbados
+2 Hawaii | Honolulu | Fiji
+2 Spain | Seville | Andalusia
+2 Greece | Athens | Cyprus | Sicily
+2 Alice Springs | Alice | Uluru | Ayers Rock
+2 Marble Bar :: Famous for 160 days in a row above 37.8 degrees in 1923 and 1924.
+2 Oodnadatta | Coober Pedy | Birdsville | Simpson Desert | Nullarbor | Nullarbor Plain
+2 Cairns | Townsville | Mount Isa | Katherine | Kununurra
+2 Broome | Pilbara | Port Hedland | Karratha | Kalgoorlie
+2 Bourke | Back o' Bourke | Wilcannia | Broken Hill | Mildura
+2 Western Sydney | Penrith | Richmond :: Penrith often beats the rest of Sydney for heat.
+2 Rockhampton | Longreach | Winton | Cloncurry
+2 Gobi Desert | Gobi | Atacama Desert | Atacama | Thar Desert
+2 Lut Desert | Dasht-e Lut
+2 Furnace Creek
+2 Equator | Tropics | Tropical rainforest | Amazon rainforest
+2~ Sun | The Sun :: Not a place on Earth, but the deep will not argue with 5,500 degrees.
+2 Venus :: The hottest planet in the solar system, hotter even than Mercury.
+2 Mercury :: Scorching on its sunny side, though Venus is hotter overall.
+2 Volcano | Volcanoes | Hawaii volcanoes | Kilauea | Mount Etna | Etna | Vesuvius
+3 Dallol :: Often called the hottest place on Earth to live, with average yearly temperatures over 34 degrees.
+3 Mitribah | Mitribah Kuwait
+3 Wadi Halfa
+3 Kebili
+3 Tirat Zvi | Dead Sea
+3 Onslow | Mardie | Roebourne | Wittenoom
+3 Tibooburra | Moomba | Andamooka | Woomera
+3 Fitzroy Crossing | Halls Creek | Wyndham
+3 Turbat | Mohenjo-daro
+6 Gandom Beryan :: A patch of dark lava in Iran's Lut Desert where satellites measured the ground at about 70.7 degrees, the hottest surface ever recorded.
+x Antarctica | Iceland | Alaska | Siberia | North Pole | Greenland | Tasmania :: Famous for cold, not heat.
+x Oven | Sauna | Fire | Kitchen | Hot tub :: Hot, but not a place on the map.
+x Hot | Summer | Sunny | Desert :: The deep wants a place by name.

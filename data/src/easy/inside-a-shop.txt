@@ -1,0 +1,89 @@
+id: inside-a-shop
+text: Name something you would see inside a shop.
+category: misc
+flavor: The door chimes, but nobody comes to the counter. Down here the shop has been open, and empty, for years.
+rules: Any fixture, piece of equipment, person or everyday thing commonly found inside a shop or store.
+---
+1 Shelves | Shelf | Shelving | Shelfs
+1 Cash register | Till | Register | Cash till | Checkout | Check-out | Counter | Cash registar
+1 Shop assistant | Shopkeeper | Shop keeper | Cashier | Sales assistant | Staff | Worker | Checkout operator | Shop worker
+1 Customers | Customer | Shoppers | Shopper | People
+1 Price tags | Price tag | Prices | Price labels | Price stickers | Barcode | Barcodes
+1 Trolley | Trolleys | Shopping trolley | Shopping cart | Cart | Trolly
+1 Baskets | Basket | Shopping basket | Shopping baskets
+1 Bags | Shopping bags | Plastic bags | Paper bags | Carry bags
+1 Products | Things for sale | Stock | Goods | Items | Merchandise | Stuff to buy
+1 Signs | Sign | Sale sign | Open sign | Posters | Banners
+2 EFTPOS machine | Eftpos | Card machine | Card reader | Payment terminal | Tap machine | Square reader
+2 Scanner | Barcode scanner | Scanners | Scales | Weighing scales
+2 Self-checkout | Self checkout | Self-serve checkout | Self-service checkout
+2 Security camera | Cameras | CCTV | Camera | Security cameras
+2 Security guard | Guard | Security
+2 Security gates | Alarm gates | Anti-theft gates | Security tags | Tags
+2 Mirror | Mirrors | Full-length mirror
+2 Fitting room | Change room | Changing room | Dressing room | Fitting rooms | Change rooms
+2 Mannequin | Mannequins | Dummy | Shop dummy | Manikin
+2 Clothes racks | Racks | Rack | Clothes rail | Rails | Coat hangers | Hangers
+2 Fridges | Fridge | Freezers | Freezer | Drinks fridge | Refrigerator
+2 Display case | Glass cabinet | Glass case | Cabinet | Display cabinet | Showcase
+2 Display | Displays | Window display | Shop window | Stand | Stands | Display stand
+2 Lights | Lighting | Fluorescent lights | Spotlights | Lamps
+2 Floor | Tiles | Carpet | Wet floor sign
+2 Aisles | Aisle | Rows | Lanes
+2 Doors | Door | Automatic doors | Sliding doors | Entrance | Exit
+2 Doorbell | Bell | Shop bell | Door chime
+2 Music | Background music | Speakers | Radio
+2 Air conditioning | Air conditioner | Aircon | Fans | Heater
+2 Receipt | Receipts | Receipt printer | Docket
+2 Money | Cash | Coins | Notes | Change | Cash drawer
+2 Specials | Sale | Discount | Bargain bin | Clearance rack | Sale rack
+2 Lollies | Chocolates | Gum | Lollies at the checkout | Impulse buys
+2 Magazines | Newspapers | Magazine rack
+2 Gift cards | Gift card stand | Vouchers
+2 Ladder | Step ladder | Step stool
+2 Boxes | Box | Cardboard boxes | Stock boxes
+2 Pricing gun | Price gun | Labeller | Label gun
+2 Tape | Sticky tape | Wrapping paper | Gift wrap | Ribbon | Tissue paper
+2 Calculator | Computer | Screen | Tablet | iPad
+2 Phone | Telephone | Landline
+2 Queue | Line | Queue barrier | Rope barrier | Queue rope
+2 Ticket machine | Take a number | Number dispenser | Deli ticket
+2 Name badge | Name tag | Uniform | Apron | Lanyard
+2 Manager | Shop manager | Store manager | Owner | Boss
+2 Children | Kids | Babies | Prams
+2 Stock room | Store room | Storeroom | Back room | Staff room | Office
+2 Toilets | Toilet | Bathroom
+2 Fire extinguisher | Fire exit | Exit sign | Smoke alarm
+2 Clock | Wall clock
+2 Bins | Bin | Rubbish bin
+2 Plants | Pot plants | Flowers
+2 Chairs | Chair | Seats | Bench | Stool
+2 Brochures | Catalogues | Catalogs | Flyers | Leaflets | Pamphlets
+2 Tester | Testers | Samples | Free samples
+2 Mop and bucket | Mop | Bucket | Broom | Vacuum
+2 Pallets | Pallet | Pallet jack | Forklift
+2 Christmas decorations | Decorations | Tinsel | Christmas tree | Balloons
+2 Shop cat | Cat | Shop dog
+2 Tip jar | Donation box | Charity box | Collection tin
+2 Hand sanitiser | Hand sanitizer | Sanitiser
+2 Umbrella stand | Umbrella bin | Coat rack | Hooks
+2 ATM | Cash machine | Hole in the wall
+2 Vending machine | Claw machine | Gumball machine | Lolly machine
+2 Rugs | Mat | Doormat | Welcome mat
+2 Pegboard | Hooks for products | Peg hooks | Slatwall
+2 Gondola | Gondolas | Shelf unit | End display | End cap | Endcap
+2 Shelf talker | Wobbler | Shelf wobbler | Shelf label | Shelf strip
+2 Cardboard cutout | Standee | Cardboard stand
+3 Convex mirror | Security mirror | Round mirror | Fisheye mirror
+3 Counter bell | Service bell | Desk bell | Ring for service bell
+3 Cash drop safe | Safe | Floor safe
+3 Mystery shopper | Mystery shoppers
+3 Stocktake | Stock take | Clipboard | Scanner gun
+3 Packing station | Gift wrapping station
+3 Fridge curtain | Plastic strip curtain | Air curtain
+3 Feather duster | Duster
+3 Bulletin board | Noticeboard | Notice board | Community notices
+3 Spike | Receipt spike | Docket spike
+3 Shopping list | Lists
+6 Cash railway | Cash carrier | Lamson tube | Pneumatic tube | Cash ball :: Old department stores whizzed cash from counters to a central office along overhead wires or air tubes, then sent the change flying back.
+x Shop | Store | Shopping centre | Mall :: That's the building; name something inside it.

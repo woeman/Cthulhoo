@@ -1,0 +1,265 @@
+id: sporting-events
+text: Name a famous sporting event.
+category: sport
+flavor: The stands fill, the anthem plays, and something vast in the dark turns over to watch.
+rules: Any regular, named sporting competition, tournament, race or match that is famous, past or present.
+---
+1 Olympics | Olympic Games | The Olympics | Summer Olympics | Olimpics | Olympic | Olympiad
+1 World Cup | FIFA World Cup | Football World Cup | Soccer World Cup | Wold Cup
+1 Super Bowl | Superbowl | Super Bowl Sunday
+1 Melbourne Cup | The Melbourne Cup | Melb Cup | The race that stops a nation | Melborne Cup
+1 Wimbledon | Wimbeldon | Wimbledon Championships | The Championships
+1 AFL Grand Final | Grand Final | AFL Grandfinal | VFL Grand Final | Footy Grand Final | The Granny
+1 Tour de France | Tour De France | Le Tour | Tour de Franse
+1 State of Origin | Origin | Rugby League State of Origin | State Of Origin
+1 The Ashes | Ashes | Ashes Series | Ashes Test
+1 Australian Open | Aus Open | The Australian Open | AO | Australian Open Tennis
+2 Commonwealth Games | Commonwealth Games | Comm Games | Empire Games
+2 Winter Olympics | Winter Olympic Games | Winter Games
+2 Paralympics | Paralympic Games | Paralympic | Paraolympics
+2 Boxing Day Test | Boxing Day | Boxing Day Cricket
+2 Cricket World Cup | ICC World Cup | ODI World Cup
+2 T20 World Cup | Twenty20 World Cup | T20 World Cup Cricket
+2 Rugby World Cup | Rugby Union World Cup | Webb Ellis Cup
+2 Rugby League World Cup
+2 NRL Grand Final | Rugby League Grand Final | NRL Grandfinal
+2 Bathurst 1000 | Bathurst | Bathurst 500 | The Great Race | Mount Panorama
+2 Australian Grand Prix | Melbourne Grand Prix | Aussie Grand Prix | Albert Park Grand Prix
+2 Monaco Grand Prix | Monaco | Monte Carlo Grand Prix
+2 Indy 500 | Indianapolis 500 | Indy500
+2 Daytona 500
+2 24 Hours of Le Mans | Le Mans | Le Mans 24 Hour | Le Mans 24 Hours
+2 Formula One | Formula 1 | F1 | F1 World Championship | Grand Prix
+2 US Open | U.S. Open | US Open Tennis | US Open Golf
+2 French Open | Roland Garros | Roland-Garros
+2 The Masters | Masters | US Masters | Augusta Masters | Masters Tournament
+2 The Open | British Open | Open Championship | The Open Championship
+2 Ryder Cup
+2 Kentucky Derby
+2 Grand National | Aintree Grand National | The Grand National
+2 Royal Ascot | Ascot
+2 Epsom Derby | The Derby | Derby
+2 Cox Plate
+2 Golden Slipper
+2 Sydney to Hobart | Sydney to Hobart Yacht Race | Sydney-Hobart | Sydney Hobart
+2 America's Cup | Americas Cup
+2 Stanley Cup | Stanley Cup Final
+2 World Series | Baseball World Series
+2 NBA Finals | NBA Final
+2 March Madness | NCAA Tournament
+2 Champions League | UEFA Champions League | Champions League Final | European Cup
+2 FA Cup | FA Cup Final
+2 Euros | European Championship | UEFA Euro | Euro Championships | Euro 2024
+2 Copa America | Copa América
+2 Women's World Cup | FIFA Women's World Cup | Womens World Cup
+2 Six Nations | Six Nations Championship | Five Nations
+2 Bledisloe Cup | Bledisloe
+2 Boston Marathon
+2 London Marathon
+2 New York Marathon | New York City Marathon | NYC Marathon
+2 City2Surf | City to Surf | City 2 Surf
+2 Wrestlemania | WrestleMania
+2 Stawell Gift | Stawell
+2 Davis Cup
+2 Big Bash | Big Bash League | BBL
+2 IPL | Indian Premier League
+2 Super Rugby
+2 Netball World Cup
+2 World Athletics Championships | World Championships | Athletics World Championships
+2 X Games | Winter X Games
+2 Pipeline Masters | Pipe Masters
+2 Bells Beach | Rip Curl Pro | Bells Beach Classic
+3 Brownlow | Brownlow Medal | Brownlow Medal Count
+3 Dally M | Dally M Medal
+3 Anzac Day match | Anzac Day Clash | Anzac Day Test
+3 Magic Round
+3 Gather Round
+3 Dreamtime at the G | Dreamtime Match
+3 Showdown | SANFL Grand Final
+3 Western Derby
+3 Caulfield Cup
+3 Victoria Derby | VRC Derby
+3 Spring Racing Carnival | Spring Carnival
+3 The Everest
+3 Doncaster Mile | Doncaster
+3 Queensland Derby
+3 Perth Cup
+3 Wellington Cup
+3 Japan Cup
+3 Dubai World Cup
+3 Prix de l'Arc de Triomphe | Arc de Triomphe | The Arc | Prix de lArc de Triomphe
+3 Cheltenham Festival | Cheltenham | Cheltenham Gold Cup
+3 Breeders' Cup | Breeders Cup
+3 Belmont Stakes
+3 Preakness Stakes | Preakness
+3 Hopman Cup
+3 United Cup
+3 Billie Jean King Cup | Fed Cup
+3 Laver Cup
+3 ATP Finals
+3 Brisbane International
+3 Adelaide International
+3 Queen's Club Championships | Queens Club
+3 Indian Wells
+3 Miami Open
+3 Italian Open | Rome Masters
+3 Madrid Open
+3 US PGA Championship | PGA Championship | USPGA
+3 Players Championship | The Players
+3 Australian Open Golf
+3 Presidents Cup
+3 Solheim Cup
+3 Australian Masters
+3 Tour Down Under | Santos Tour Down Under
+3 Giro d'Italia | Giro | Giro dItalia
+3 Vuelta a España | Vuelta | Vuelta a Espana
+3 Paris-Roubaix | Paris Roubaix
+3 Milan-San Remo | Milan San Remo
+3 Tour of Flanders
+3 World Rally Championship | WRC
+3 Dakar Rally | Paris-Dakar | Paris Dakar Rally
+3 Isle of Man TT | TT Races | Isle of Man Tourist Trophy
+3 MotoGP | Australian Motorcycle Grand Prix | Phillip Island MotoGP
+3 Adelaide 500 | Clipsal 500
+3 Gold Coast 600 | Gold Coast Indy | Indy 300
+3 Supercars | Supercars Championship | V8 Supercars
+3 NASCAR | NASCAR Cup Series
+3 British Grand Prix | Silverstone
+3 Italian Grand Prix | Monza
+3 Singapore Grand Prix
+3 Las Vegas Grand Prix
+3 Japanese Grand Prix | Suzuka
+3 Belgian Grand Prix | Spa
+3 Brazilian Grand Prix | Interlagos
+3 Abu Dhabi Grand Prix
+3 Le Tour Femmes | Tour de France Femmes
+3 Pro Bowl
+3 Rose Bowl
+3 Army-Navy Game | Army Navy Game
+3 Iditarod
+3 Tour de Ski
+3 Hahnenkamm | Kitzbühel | Kitzbuhel
+3 Four Hills Tournament | Vierschanzentournee
+3 Vasaloppet
+3 Holmenkollen
+3 Ironman | Ironman World Championship | Kona Ironman | Hawaii Ironman
+3 Coolangatta Gold
+3 Nutri-Grain Ironman
+3 World Surf League | WSL
+3 Tokyo Marathon
+3 Berlin Marathon
+3 Chicago Marathon
+3 Gold Coast Marathon
+3 Melbourne Marathon
+3 Sydney Marathon
+3 Comrades Marathon
+3 Marathon des Sables
+3 Western States 100
+3 Great North Run
+3 Parkrun
+3 Diamond League
+3 Penn Relays
+3 Millrose Games
+3 Oxford and Cambridge Boat Race | Boat Race | The Boat Race | University Boat Race
+3 Henley Royal Regatta | Henley Regatta | Henley
+3 Head of the Charles
+3 King's Cup | Kings Cup
+3 Volvo Ocean Race | Ocean Race
+3 Vendée Globe | Vendee Globe
+3 Fastnet Race | Fastnet
+3 Cowes Week
+3 Sail GP | SailGP
+3 World Snooker Championship | The Crucible | Crucible
+3 World Darts Championship | PDC World Darts | Ally Pally
+3 Masters Snooker
+3 World Chess Championship
+3 Chess Olympiad
+3 Little League World Series
+3 All-Star Game | NBA All-Star Game | MLB All-Star Game
+3 Home Run Derby
+3 Slam Dunk Contest | Dunk Contest
+3 NBA Draft | NFL Draft | AFL Draft | The Draft
+3 Thanksgiving football | Thanksgiving Day game
+3 Monday Night Football
+3 Club World Cup | FIFA Club World Cup
+3 Europa League | UEFA Cup
+3 Community Shield | Charity Shield
+3 League Cup | Carabao Cup | EFL Cup
+3 El Clásico | El Clasico | Clasico
+3 Manchester Derby
+3 North London Derby
+3 Merseyside Derby
+3 Old Firm | Old Firm Derby
+3 Superclásico | Superclasico
+3 Africa Cup of Nations | AFCON
+3 Asian Cup | AFC Asian Cup
+3 Gold Cup | CONCACAF Gold Cup
+3 A-League Grand Final | A-League
+3 Australia Cup | FFA Cup
+3 Rugby Championship | Tri Nations
+3 Heineken Cup | European Champions Cup | Champions Cup
+3 Super League Grand Final
+3 Challenge Cup
+3 World Club Challenge
+3 Hong Kong Sevens
+3 World Sevens Series | SVNS | Sevens World Series
+3 British and Irish Lions Tour | Lions Tour | Lions tour
+3 Calcutta Cup
+3 Sheffield Shield
+3 County Championship
+3 The Hundred
+3 Frank Worrell Trophy
+3 Border-Gavaskar Trophy | Border Gavaskar Trophy
+3 Chappell-Hadlee Trophy | Chappell Hadlee
+3 Champions Trophy | ICC Champions Trophy
+3 World Test Championship | WTC Final
+3 Women's Ashes
+3 WBBL | Women's Big Bash
+3 AFLW Grand Final | AFLW
+3 Super Netball | Suncorp Super Netball
+3 Constellation Cup
+3 NBL Grand Final | NBL
+3 WNBA Finals
+3 EuroBasket
+3 FIBA World Cup | Basketball World Cup
+3 Ice Hockey World Championships
+3 Thomas Cup
+3 Uber Cup
+3 Sudirman Cup
+3 All England Open | All England Badminton
+3 World Table Tennis Championships
+3 Volleyball Nations League
+3 Arafura Games
+3 Pacific Games
+3 Asian Games
+3 Pan American Games | Pan Am Games
+3 Youth Olympics | Youth Olympic Games
+3 Invictus Games
+3 Special Olympics
+3 Deaflympics
+3 World Masters Games
+3 Highland Games
+3 Gaelic Football All-Ireland Final | All-Ireland Final | All Ireland
+3 Calgary Stampede
+3 Pamplona Bull Run | Running of the Bulls
+3 Palio di Siena | Palio
+3 Kokoda Challenge
+3 Murray Marathon
+3 Tough Mudder
+3 Spartan Race
+3 Bay to Breakers
+3 Mr Olympia
+3 World's Strongest Man | Worlds Strongest Man
+3 Royal Rumble
+3 SummerSlam
+3 Rumble in the Jungle
+3 Thrilla in Manila
+3 Fight of the Century
+3 Miracle on Ice
+3 Battle of the Sexes
+4+ Golden Eagle | Hong Kong Cup | Stradbroke Handicap / Stradbroke | Sydney Cup | Adelaide Cup | Hobart Cup | Darwin Cup | Alice Springs Cup | Oakbank Easter Racing Carnival / Oakbank | Warrnambool May Racing Carnival / Warrnambool Grand Annual | Inter Dominion | Miracle Mile | Hunter Cup | Bay Sheffield | Burnie Gift | Armstrong 500 | Sandown 500 | Phillip Island 500 | Bathurst 12 Hour | Targa Tasmania | Australian Safari | Finke Desert Race / Finke | Redex Trial | Australian Swimming Championships | Pan Pacific Championships / Pan Pacs | Duel in the Pool | World Aquatics Championships / World Swimming Championships | Rottnest Channel Swim | Pier to Pub / Lorne Pier to Pub | Surf Life Saving Championships / Aussies | Margaret River Pro | Snapper Rocks Pro / Quiksilver Pro | Mavericks / Mavericks Challenge | The Eddie / Eddie Aikau Invitational | Fiji Pro | Tahiti Pro / Teahupoo | J-Bay Open | Triple Crown of Surfing | Burton US Open | Dew Tour | Red Bull Rampage | Red Bull Cliff Diving | Red Bull Air Race | Crankworx | Melbourne to Warrnambool / Melbourne to Warrnambool Classic | Herald Sun Tour | Cadel Evans Great Ocean Road Race | Grafton to Inverell | Around the Bay
+4~ Hunger Games | Quidditch World Cup | Triwizard Tournament | Podrace | Boonta Eve Classic :: A competition from fiction, not real sport. The deep awards a medal anyway.
+6 Henley-on-Todd Regatta | Henley on Todd :: A boat race held on the dry, sandy bed of the Todd River in Alice Springs, where crews run with bottomless boats around their waists.
+6 Birdsville Cup | Birdsville Races :: Run since 1882 on a dirt track in remote western Queensland, the Birdsville Races swell a town of about a hundred people to several thousand for one weekend.
+x Sport | Match | Game | Race | Final | Tournament | Trophy | Cup :: Which event? The deep wants its name.
+x Christmas | New Year's Eve | Easter :: A holiday, not a sporting event.

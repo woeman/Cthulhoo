@@ -1,0 +1,103 @@
+id: places-ending-in-land
+text: Name a place whose name ends in "-land".
+category: geography
+flavor: Land, land, land, cry the sailors, and every one of them gives it a name. The sea has never needed one.
+rules: Any real country, state, region, island, city or town whose name ends in LAND (or LANDS).
+---
+1 England | Englund | Ingland
+1 Scotland | Scottland | Scotlund
+1 Ireland | Irland | Eire | Island of Ireland
+1 Finland | Finnland | Suomi
+1 Poland | Polland | Polska
+1 Iceland | Iseland | Ísland | Icland
+1 Greenland | Green land | Kalaallit Nunaat
+1 Switzerland | Swizerland | Switserland | Swiss
+1 Thailand | Tailand | Thialand | Siam
+1 New Zealand | NZ | New Zeland | Newzealand | Aotearoa
+1 Queensland | QLD | Qld | Queenslund | Queensand
+2 Northern Ireland | NI | Norn Iron
+2 Netherlands | The Netherlands | Nederland | Netherland
+2 Holland | Hollund
+2 Swaziland | Eswatini
+2 Maryland | Marylund | Mary Land
+2 Portland | Portlund
+2 Cleveland | Cleaveland | Clevland
+2 Oakland | Okland
+2 Auckland | Aukland | Auckand
+2 Lapland | Lappland
+2 Newfoundland | Newfoundlund | Newfie
+2 Sunderland | Sunderlund
+2 Northumberland | Northumberlund
+2 Cumberland
+2 Shetland | Shetland Islands | Shetlands
+2 Rutland
+2 Jutland | Jylland
+2 Gippsland
+2 Arnhem Land | Arnhemland
+2 Highlands | Scottish Highlands | Highland
+2 Midlands | West Midlands | East Midlands
+2 Falklands | Falkland Islands
+2 Rhineland | Rheinland
+2 Zululand | KwaZulu
+2 Somaliland
+2 Van Diemen's Land | Van Diemens Land :: The old name for Tasmania.
+2 Southland
+2 Northland
+2 Westland
+3 Sutherland
+3 Westmorland | Westmoreland
+3+ Zeeland | Zealand / Sjælland
+3 Friesland | Frisia | Fryslân
+3 Gelderland
+3 Flevoland
+3 Saarland
+3 Burgenland
+3 Sauerland
+3 Emsland
+3 Vogtland
+3 Nagaland
+3 Matabeleland
+3 Mashonaland
+3 Bechuanaland :: The old name for Botswana.
+3 Basutoland :: The old name for Lesotho.
+3 Nyasaland :: The old name for Malawi.
+3 Damaraland
+3 Ovamboland
+3 Gotland
+3 Öland | Oland
+3 Åland | Aland | Åland Islands
+3 Lolland
+3 Halland
+3 Småland | Smaland
+3 Värmland | Varmland
+3 Norrland
+3 Nordland
+3 Rogaland
+3 Hordaland
+3 Helgoland | Heligoland
+3 Courland | Kurzeme
+3 Lakeland
+3 Kirkland
+3 Garland
+3 Ashland
+3 Vineland
+3 Woodland
+3 Copeland
+4 Marie Byrd Land
+4 Victoria Land
+4 Wilkes Land
+4 Enderby Land
+4 Palmer Land
+4 Coats Land
+4 Ellsworth Land
+4 Kemp Land
+4 Oates Land
+4 George V Land
+4 Princess Elizabeth Land
+4 Graham Land
+4 Franz Josef Land
+6 Queen Maud Land | Dronning Maud Land :: A vast wedge of Antarctica claimed by Norway in 1939 and named after Queen Maud, wife of King Haakon VII.
+3~ Disneyland | Legoland :: A theme park rather than a town, but you could get lost in it. The deep allows it.
+x Neverland | Wonderland | Narnia | La La Land | Lalaland :: Only in stories, sadly. The deep wants a real place.
+x Wales | Tasmania | Norway | Denmark | Germany | Canada :: A real place, but it does not end in LAND.
+x Land | Mainland | Island | Farmland :: The deep wants a named place.

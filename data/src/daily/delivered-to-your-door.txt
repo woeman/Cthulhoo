@@ -1,0 +1,104 @@
+id: delivered-to-your-door
+text: Name something that can be delivered to your door.
+category: misc
+flavor: A knock, a parcel on the mat, footsteps already gone. Some deliveries down here arrive soaking wet.
+rules: Anything people commonly have delivered to their home, by post, courier, app or a delivery round.
+---
+1 Pizza | Pizzas | Piza | Takeaway pizza
+1 Mail | Letters | Letter | Post | Bills | Junk mail | Catalogues
+1 Parcels | Parcel | Package | Packages | Online shopping | Amazon order
+1 Groceries | Grocery | Food shopping | Shopping | Supermarket order | Grocerys
+1 Takeaway | Take-away | Take out | Takeout | Food delivery | Uber Eats | Menulog | DoorDash | Deliveroo | Chinese takeaway
+1 Newspaper | Newspapers | The paper | Paper | News paper
+1 Milk | Milk delivery | Milkman | Milko
+1 Flowers | Bouquet | Bunch of flowers | Roses | Flower delivery
+1 Furniture | Couch | Sofa | Bed | Mattress | Fridge | Washing machine | Appliances
+2 Meal kits | Meal kit | HelloFresh | Hello Fresh | Marley Spoon | Dinnerly | Meal boxes | Recipe boxes
+2 Ready meals | Frozen meals | Prepared meals | Youfoodz | Lite n' Easy | Meals on Wheels
+2 Clothes | Clothing | Shoes | Online clothes
+2 Books | Book | Magazines | Magazine | Comics
+2 Medicine | Prescriptions | Medication | Pharmacy order | Chemist order
+2 Water | Bottled water | Water cooler bottles | Spring water
+2 Firewood | Wood | Logs
+2 Gas bottles | Gas bottle | LPG | Gas cylinder
+2 Heating oil | Fuel oil | Kerosene | Heating fuel
+2 Ice | Bags of ice
+2 Bread | Fresh bread | Baked goods | Pastries | Croissants
+2 Eggs | Fresh eggs
+2 Fruit and veg box | Fruit box | Veg box | Vegetable box | Farm box | CSA box | Produce box
+2 Meat box | Meat delivery | Butcher box
+2 Coffee | Coffee beans | Coffee subscription | Coffee pods
+2 Pet food | Dog food | Cat food | Pet supplies
+2 Nappies | Diapers | Baby supplies | Baby formula
+2 Toilet paper | Who Gives a Crap | Loo roll | Toilet rolls
+2 Cleaning products | Laundry powder | Dishwasher tablets
+2 Birthday cake | Cake | Cakes | Cupcakes | Cookies | Biscuits
+2 Gift hamper | Hamper | Hampers | Gift basket | Gift box
+2 Balloons | Balloon bouquet | Party supplies
+2 Electronics | Laptop | Phone | TV | Television | Computer | Tablet
+2 Toys | Toy | Games | Board games | Lego
+2 Wine | Beer | Alcohol | Wine club | Cases of wine
+2 Soft drinks | Drinks | Juice | Soda
+2 Plants | Pot plants | Seedlings | Trees | Garden plants
+2 Soil | Mulch | Garden soil | Landscaping supplies | Sand | Gravel | Pebbles
+2 Bricks | Building materials | Timber | Concrete | Roof tiles | Pavers
+2 Skip bin | Skip | Bin | Wheelie bin | Recycling bin
+2 Shipping container | Container | Portable storage | Storage pod
+2 Car | New car | Bike | Bicycle | E-bike | Scooter
+2 Moving boxes | Boxes | Cardboard boxes | Removal boxes
+2 Gym equipment | Treadmill | Exercise bike | Weights | Peloton
+2 Hot tub | Spa | Swimming pool | Above-ground pool | Trampoline | Play equipment | Cubby house
+2 Birthday card | Cards | Greeting card | Postcard | Christmas cards
+2 Subscription box | Subscription boxes | Beauty box | Snack box | Mystery box | Lootcrate
+2 Vitamins | Supplements | Protein powder
+2 Contact lenses | Glasses | Contacts | Spectacles
+2 Library books | Home library service | Mobile library
+2 Laundry | Dry cleaning | Ironing | Laundry service
+2 Rental equipment | Party hire | Chairs and tables | Marquee | Jumping castle | Bouncy castle
+2 Christmas tree | Real Christmas tree
+2 Ice cream | Gelato | Ice-cream
+2 Fast food | McDonald's | McDelivery | KFC | Hungry Jack's | Burger King | Maccas
+2 Chinese food | Chinese | Indian | Thai | Sushi | Curry | Kebabs | Fish and chips | Noodles
+2 Seeds | Seed packets | Bulbs
+2 Paint | Tins of paint
+2 Hardware | Tools | Bunnings order
+2 Printer ink | Ink | Toner | Office supplies | Stationery
+2 Tickets | Concert tickets | Event tickets
+2 Passport | Driver's licence | Licence | ID card | Bank card | Credit card | New card
+2 Election material | Postal vote | Census form | Ballot papers | Voting papers
+2 Jury summons | Summons | Court papers | Fine | Speeding fine
+3 Telegram | Telegrams | Singing telegram
+3 Coal | Coal delivery
+3 Soda siphons | Soda water siphons | Seltzer bottles
+3 Fresh fish | Seafood | Seafood box | Oysters
+3 Cheese box | Cheese | Cheese of the month
+3 Chocolate | Chocolates | Box of chocolates
+3 Live animals | Puppy | Kitten | Chickens | Chicks | Day-old chicks | Fish
+3 Insects | Live crickets | Mealworms | Feeder insects | Worms | Compost worms
+3 Ladybirds | Ladybugs | Live ladybirds
+3 Fertiliser | Manure | Horse manure | Cow manure | Compost
+3 Hay | Hay bales | Straw | Feed | Chook feed
+3 Furniture flatpack | Flatpack | Flat-pack | IKEA order | Ikea furniture
+3 Piano | Pianos
+3 Artwork | Paintings | Prints | Posters
+3 Doctor | Home doctor | House call | Home visit | Nurse | Vet | Mobile vet
+3 Hairdresser | Mobile hairdresser | Mobile dog groomer | Dog groomer | Massage | Mobile mechanic
+3 Water tank | Rainwater tank | Tank water
+3 Swimming pool water | Pool water | Water carting | Water truck
+3 Grass | Turf | Instant lawn | Roll-on turf
+3 Solar panels | Solar | Batteries | Home battery
+3 Kit home | Tiny house | Granny flat | Prefab house | Transportable home | Shed
+3 Boat | Kayak | Canoe | Jet ski
+3 Vinyl records | Records | Record club
+3 DVDs | DVD rental | Netflix DVDs | Video tapes
+3 Film | Developed photos | Photo prints | Photo books | Photos
+3 Jigsaw puzzles | Puzzles
+3 Wool | Yarn | Craft supplies | Fabric
+3 Sim card | SIM | Modem | Router | NBN modem
+3 Smart meter | Electricity meter
+3 Birth certificate | Certificate | Certificates | Degree | Diploma
+3 Trophy | Medal | Trophies
+3 Uniform | School uniform | Work uniform
+3 Wedding dress | Suit | Tuxedo | Costume | Formal dress
+6 Queen bee | Queen bees | Bees by post | Live bees :: Beekeepers order queen bees by post: each travels in a tiny cage with a few worker bees to tend her and a plug of candy to eat.
+x Nothing | Bad news :: Sometimes it feels that way, but name something that actually turns up.

@@ -1,0 +1,83 @@
+id: words-for-tired
+text: Name a word that means tired.
+category: language
+flavor: Your eyelids grow heavy as the pressure builds. Rest here a while, says the voice below. Just a while.
+rules: Any English adjective or set phrase, including Aussie and British slang, that means tired or worn out.
+---
+1 Exhausted | Exausted | Exhaused | Exhuasted
+1 Sleepy | Sleapy | Sleepey
+1 Drowsy | Drowzy | Drowsey
+1 Weary | Weery | Wearie
+1 Fatigued | Fategued | Fatiged | Fatiegued
+1 Worn out | Worn-out | Wornout
+1 Knackered | Knakered | Nackered | Knackerd
+1 Shattered | Shatered
+1 Wiped out | Wiped | Wiped-out
+1 Drained | Draind
+1 Pooped | Pooped out | Poopt
+2 Beat | Dead beat | Deadbeat | Beat up
+2 Spent
+2 Zonked | Zonked out | Zonkt
+2 Bushed
+2 Done in | Done | Done-in
+2 Run down | Run-down
+2 Burnt out | Burned out | Burnt-out | Burned-out
+2 Dog-tired | Dog tired
+2 Bone-tired | Bone tired | Bone-weary | Bone weary
+2 Dead on my feet | Dead on your feet | Asleep on my feet | Dead on one's feet
+2 Ready to drop | Fit to drop | About to drop
+2 Dozy | Dozey
+2 Groggy | Groggey
+2 Lethargic | Lethagic | Letharjic
+2 Sluggish | Slugish
+2 Listless | Listles
+2 Languid | Langwid
+2 Jaded
+2 Flagging
+2 Tuckered out | Tuckered | Tuckerd out
+2 Frazzled | Frazled
+2 Stuffed
+2 Cactus
+2 Running on empty | Running on fumes
+2 Out of puff | Puffed | Puffed out | Puffed-out
+2 Out of steam | Run out of steam | Running out of steam
+2 Half asleep | Half-asleep
+2~ Yawning :: That is what tired people do rather than what they are, but we know exactly how you feel.
+2 Heavy-eyed | Heavy eyed | Heavy-lidded | Bleary | Bleary-eyed | Bleary eyed
+2 Washed out | Washed-out
+2 Played out | Played-out
+2 Tired out | Tired-out | Over-tired | Overtired
+2 Kaput
+2 Fried | Brain-fried | Brain fried
+2 Jet-lagged | Jetlagged | Jet lagged
+2 Wrecked
+2 Destroyed
+2 Dead | Dead tired | Dead-tired
+2 Whacked | Wacked | Whacked out
+2 All in
+2 Somnolent | Somnolant
+3 Enervated
+3 Prostrate | Prostrated
+3 Debilitated
+3 Torpid
+3 Sapped
+3 Depleted
+3 Overworked | Overtaxed | Overextended
+3 Haggard
+3 Peaky | Peaked
+3 Wilted | Wilting
+3 Sagging
+3 Jiggered
+3 Cream crackered
+3 On my last legs | On your last legs | On one's last legs
+3 Can't keep my eyes open
+3 Zombie | Like a zombie | Zombified
+3 Nodding off | Dozing | Dozing off
+3 Ragged | Run ragged
+3 Dragging | Dragging myself
+3 Dopey
+3 Toast
+6 Forswunk :: A very old English word meaning worn out from too much work, built from swink, an old word for hard toil.
+x Awake | Alert | Energetic | Lively | Refreshed :: The opposite, sadly.
+x Tired | Sleep | Nap | Bed :: That is the word itself, or what you need.
+x Bored :: Close, but bored means fed up with nothing to do, not worn out.

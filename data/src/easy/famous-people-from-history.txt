@@ -1,0 +1,131 @@
+id: famous-people-from-history
+text: Name a famous person from history.
+category: history
+flavor: Kings, queens, explorers and inventors, all long gone. The sea remembers the ones who sailed it.
+rules: Any famous real person from the past who is no longer living, known for anything at all.
+---
+1 Julius Caesar | Caesar | Julius Ceasar | Julius Cesar
+1 Cleopatra | Cleopatra VII | Cleopatrah
+1 Napoleon | Napoleon Bonaparte | Napolean | Napoleon Bonapart | Boney
+1 Queen Victoria | Victoria
+1 Henry VIII | Henry the Eighth | King Henry VIII | Henry 8th | Henry the 8th
+1 Abraham Lincoln | Lincoln | Abe Lincoln | Honest Abe | Abraham Lincon
+1 George Washington | Washington | George Washinton
+1 Albert Einstein | Einstein | Albert Einstien | Einstien
+1 Isaac Newton | Newton | Sir Isaac Newton | Issac Newton
+1 Leonardo da Vinci | Da Vinci | Leonardo | Leonardo Da Vinchi
+1 William Shakespeare | Shakespeare | Shakespear | Shakspeare
+1 Christopher Columbus | Columbus | Christopher Colombus
+1 Captain Cook | James Cook | Captain James Cook
+1 Tutankhamun | King Tut | Tutankhamen | Tutankamun | Tut
+1 Queen Elizabeth I | Elizabeth I | Elizabeth the First | Good Queen Bess
+2 Winston Churchill | Churchill | Winston Churchil
+2 Mahatma Gandhi | Gandhi | Ghandi | Mohandas Gandhi
+2 Florence Nightingale | Nightingale | Florance Nightingale
+2 Joan of Arc | Jeanne d'Arc | Saint Joan
+2 Alexander the Great | Alexander
+2 Genghis Khan | Ghengis Khan | Chinggis Khan | Gengis Khan
+2 Marie Curie | Madame Curie | Curie
+2 Charles Darwin | Darwin | Charles Darwen
+2 Galileo | Galileo Galilei | Gallileo
+2 Thomas Edison | Edison | Thomas Edision
+2 Alexander Graham Bell | Graham Bell
+2 Wright brothers | Orville Wright | Wilbur Wright | The Wright Brothers
+2 Amelia Earhart | Earhart | Amelia Earheart
+2 Mozart | Wolfgang Amadeus Mozart | Mozzart
+2 Beethoven | Ludwig van Beethoven | Bethoven
+2 Bach | Johann Sebastian Bach
+2 Vincent van Gogh | Van Gogh | Van Go
+2 Michelangelo | Michaelangelo | Michael Angelo
+2 Picasso | Pablo Picasso
+2 Charles Dickens | Dickens
+2 Jane Austen | Austen | Jane Austin
+2 Marco Polo | Polo
+2 Ned Kelly | Kelly | Ned Kelley
+2 Captain Arthur Phillip | Arthur Phillip | Governor Phillip
+2 Lachlan Macquarie | Governor Macquarie | Macquarie
+2 Mary MacKillop | Saint Mary MacKillop | Mary McKillop
+2 Don Bradman | Bradman | The Don | Sir Donald Bradman
+2 Edmund Barton | Barton
+2 Henry Parkes | Sir Henry Parkes
+2 John Monash | Monash
+2 Simpson and his donkey | John Simpson Kirkpatrick
+2 Burke and Wills | Robert O'Hara Burke | William John Wills
+2 Matthew Flinders | Flinders
+2 Abel Tasman | Tasman
+2 Ferdinand Magellan | Magellan
+2 Vasco da Gama | Da Gama
+2 Martin Luther King | MLK | Martin Luther King Jr
+2 Nelson Mandela | Mandela | Madiba
+2 John F. Kennedy | JFK | Kennedy
+2 Franklin D. Roosevelt | FDR | Roosevelt | Theodore Roosevelt | Teddy Roosevelt
+2 Thomas Jefferson | Jefferson | Benjamin Franklin | Ben Franklin
+2 Lenin | Karl Marx | Marx
+2 Queen Elizabeth II | Elizabeth II | The Queen | Queen Elizabeth
+2 Mary Queen of Scots | Mary, Queen of Scots
+2 Anne Boleyn | Boleyn
+2 Richard the Lionheart | Lionheart
+2 William the Conqueror | The Conqueror
+2 Robert the Bruce | William Wallace | Braveheart
+2 King Alfred | Alfred the Great
+2 Charlemagne
+2 Attila the Hun | Attila
+2 Hannibal
+2 Spartacus
+2 Nero | Augustus | Caligula | Constantine
+2 Socrates | Plato | Aristotle | Pythagoras | Archimedes
+2 Confucius | Buddha
+2 Ramesses II | Rameses | Ramses
+2 Nefertiti
+2 Boudicca | Boadicea
+2 Pocahontas
+2 Sitting Bull | Crazy Horse | Geronimo
+2 Harriet Tubman | Rosa Parks | Frederick Douglass
+2 Emmeline Pankhurst | Pankhurst | Suffragettes
+2 Anne Frank
+2 Helen Keller
+2 Louis Pasteur | Pasteur
+2 Nikola Tesla | Tesla
+2 Alexander Fleming | Fleming
+2 Sigmund Freud | Freud
+2 Charles Lindbergh | Lindbergh
+2 Edmund Hillary | Hillary | Tenzing Norgay
+2 Roald Amundsen | Amundsen | Robert Falcon Scott | Captain Scott | Ernest Shackleton | Shackleton | Douglas Mawson | Mawson
+2 Charlie Chaplin | Chaplin
+2 Houdini | Harry Houdini
+2 Elvis Presley | Elvis
+2 Neil Armstrong | Armstrong
+2 Princess Diana | Diana | Lady Di | Princess Di
+2 Marilyn Monroe | Marilyn
+2 Walt Disney | Disney
+2 Agatha Christie | Christie
+2 Mother Teresa
+2 Stephen Hawking | Hawking
+2 Steve Jobs | Jobs
+2 Muhammad Ali | Ali | Cassius Clay
+2 John Lennon | Lennon
+2 Freddie Mercury
+2 Michael Jackson | MJ
+2 Bob Marley | Marley
+3 Mary Seacole | Edith Cavell | Grace Darling
+3 Mary Anning
+3 Ada Lovelace | Charles Babbage
+3 Hypatia
+3 Copernicus | Kepler | Johannes Kepler
+3 Rembrandt | Monet | Claude Monet | Frida Kahlo
+3 Tchaikovsky | Chopin | Vivaldi
+3 Leif Erikson | Erik the Red
+3 Saladin | Suleiman the Magnificent
+3 Catherine the Great | Peter the Great | Ivan the Terrible
+3 Marie Antoinette | Louis XIV | Sun King
+3 Captain Bligh | William Bligh | Fletcher Christian
+3 Blackbeard | Edward Teach | Captain Kidd | Anne Bonny | Mary Read | Grace O'Malley
+3 Sacagawea | Lewis and Clark
+3 Truganini | Bennelong | Pemulwuy
+3 Caroline Chisholm | Henry Lawson | Banjo Paterson | Dame Nellie Melba | Nellie Melba
+3~ Phar Lap :: A horse rather than a person, but no Australian history is complete without him. The deep allows it.
+6 Ching Shih | Zheng Yi Sao | Cheng I Sao :: A Chinese pirate queen who commanded tens of thousands of sailors in the early 1800s, then retired with her fortune.
+2~ King Arthur | Robin Hood :: Possibly a legend rather than a real person, but history has a soft spot for him. The deep allows it.
+x Sherlock Holmes | Harry Potter | Superman | Hercules | Zeus | Peter Pan :: Only in stories, sadly. The deep wants a real person.
+x Taylor Swift | King Charles | Lionel Messi | Elon Musk | Kylie Minogue :: Still with us, so not history yet.
+x King | Queen | Pharaoh | Explorer | Scientist :: The deep wants a particular person.

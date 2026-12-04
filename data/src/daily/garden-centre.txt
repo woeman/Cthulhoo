@@ -1,0 +1,125 @@
+id: garden-centre
+text: Name something you can buy at a garden centre or plant nursery.
+category: nature
+flavor: Seedlings in neat rows, watered at dawn. In the deep's nursery, the things that grow have teeth.
+rules: Any plant, seed, tool, garden supply or outdoor decoration commonly sold at a garden centre or nursery.
+---
+1 Plants | Plant | Pot plants | Potted plants | Seedlings | Seedling | Punnets
+1 Seeds | Seed | Seed packets | Packet of seeds | Seeds packet
+1 Flowers | Flower | Flowering plants | Annuals | Perennials
+1 Pots | Pot | Plant pots | Flower pots | Flowerpot | Planters | Planter | Terracotta pots
+1 Soil | Potting mix | Potting soil | Compost | Dirt | Garden soil | Topsoil | Potting mixture
+1 Trees | Tree | Fruit trees | Saplings | Sapling | Fruit tree | Native trees
+1 Fertiliser | Fertilizer | Plant food | Seasol | Powerfeed | Osmocote | Blood and bone | Fertilser
+1 Mulch | Bark | Bark chips | Sugar cane mulch | Pea straw | Woodchips
+1 Watering can | Watering cans | Water can
+1 Hose | Garden hose | Hosepipe | Sprinkler | Sprinklers | Hose fittings | Hose reel | Hoses
+2 Shovel | Spade | Shovels | Garden spade
+2 Trowel | Hand trowel | Garden trowel
+2 Rake | Rakes | Leaf rake
+2 Secateurs | Pruners | Pruning shears | Clippers | Garden shears | Shears | Loppers | Hedge trimmers
+2 Gardening gloves | Gloves | Garden gloves
+2 Wheelbarrow | Wheel barrow | Barrow
+2 Hoe | Garden fork | Pitchfork | Fork | Weeder | Cultivator
+2 Roses | Rose bush | Rose | Rosebush
+2 Herbs | Herb plants | Basil | Mint | Parsley | Rosemary | Coriander | Thyme | Chives
+2 Vegetable seedlings | Veggie seedlings | Tomato plants | Tomato seedlings | Lettuce seedlings
+2 Succulents | Succulent | Cacti | Cactus | Aloe vera | Jade plant
+2 Indoor plants | House plants | Houseplants | Monstera | Fiddle leaf fig | Peace lily | Pothos | Devil's ivy | Snake plant | Mother-in-law's tongue
+2 Orchids | Orchid | Phalaenopsis
+2 Bulbs | Tulip bulbs | Daffodil bulbs | Garlic bulbs
+2 Lawn seed | Grass seed | Turf | Instant lawn | Lawn | Roll-on turf
+2 Lawn mower | Lawnmower | Mower | Whipper snipper | Line trimmer | Strimmer | Edger | Leaf blower
+2 Weed killer | Roundup | Herbicide | Weedkiller | Weed spray
+2 Pest spray | Pesticide | Insecticide | Snail bait | Slug pellets | Bug spray | Eco-oil | Neem oil
+2 Hanging baskets | Hanging basket | Baskets
+2 Raised garden bed | Garden bed | Raised bed | Veggie patch kit | Planter box
+2 Garden gnome | Gnome | Gnomes | Garden gnomes
+2 Garden statues | Statues | Statue | Ornaments | Garden ornaments | Garden sculpture
+2 Bird bath | Birdbath | Bird feeder | Birdfeeder | Bird seed | Birdseed | Bird house | Nest box
+2 Fountain | Water feature | Pond | Pond pump | Fish pond | Water fountain
+2 Wind chimes | Wind chime | Windchimes
+2 Solar lights | Garden lights | Fairy lights | Lanterns | Path lights
+2 Pavers | Paving stones | Stepping stones | Pebbles | Gravel | River stones | Decorative stones | Rocks
+2 Edging | Garden edging | Lawn edging | Border edging
+2 Stakes | Garden stakes | Tomato stakes | Bamboo stakes | Trellis | Plant supports | Obelisk
+2 Garden furniture | Outdoor furniture | Outdoor setting | Garden bench | Bench | Chairs
+2 Umbrellas | Outdoor umbrella | Market umbrella | Shade sail | Shade cloth
+2 Worm farm | Worms | Compost worms | Worm castings | Worm wee
+2 Compost bin | Compost bins | Tumbler | Compost tumbler
+2 Hedge plants | Hedges | Hedging | Box hedge | Buxus | Lilly pilly | Murraya
+2 Native plants | Natives | Grevillea | Bottlebrush | Kangaroo paw | Waratah | Banksia | Wattle | Callistemon
+2 Lavender | Lavendar
+2 Citrus trees | Lemon tree | Lime tree | Orange tree | Citrus | Kaffir lime | Makrut lime
+2 Hydrangeas | Hydrangea | Azaleas | Azalea | Camellias | Camellia | Gardenias | Gardenia
+2 Daisies | Daisy | Marigolds | Marigold | Petunias | Petunia | Pansies | Pansy | Geraniums | Geranium | Lobelia
+2 Sunflowers | Sunflower | Sunflower seeds
+2 Bonsai | Bonsai tree | Bonsai trees
+2 Christmas trees | Christmas tree | Real Christmas tree
+2 Gift cards | Gift vouchers | Garden voucher
+2 Watering system | Drip irrigation | Irrigation | Dripper | Timer | Tap timer
+2 Kneeler | Knee pads | Kneeling pad | Garden kneeler
+2 Garden hat | Sun hat | Wide-brim hat
+2 Insect hotel | Bug hotel | Bee hotel
+2 Seed raising mix | Seed tray | Seed trays | Propagator | Mini greenhouse | Greenhouse | Hothouse | Cloche
+2 Coir | Coco peat | Coir peat | Peat moss | Peat | Sphagnum moss | Perlite | Vermiculite
+2 Lime | Garden lime | Dolomite | Gypsum | Clay breaker | Sulphur
+2 Wetting agent | Saturaid | Soil wetter
+2 Manure | Cow manure | Sheep manure | Chicken manure | Horse manure | Pelletised chicken manure | Dynamic Lifter
+2 Plant labels | Labels | Plant markers | Plant tags
+2 Saucers | Pot saucers | Drip trays
+2 Pot stand | Plant stand | Plant trolley | Pot feet
+2 Fake plants | Artificial plants | Silk flowers | Artificial flowers | Plastic plants
+2 Climbing plants | Climbers | Jasmine | Star jasmine | Bougainvillea | Wisteria | Clematis | Ivy
+2 Ferns | Fern | Tree fern | Boston fern | Maidenhair fern | Bird's nest fern
+2 Palms | Palm | Palm tree | Golden cane palm | Kentia palm
+2 Grasses | Ornamental grass | Lomandra | Tussock grass | Mondo grass
+2 Ground cover | Groundcover | Creeping thyme | Dichondra | Native violet
+2 Aquatic plants | Water plants | Water lilies | Waterlily | Lotus
+2 Carnivorous plants | Venus flytrap | Venus fly trap | Pitcher plant | Sundew
+2 Air plants | Tillandsia | Air plant
+2 Terrarium | Terrariums | Kokedama
+2 Strawberry plants | Strawberries | Blueberry bush | Blueberries | Raspberry canes | Berries
+2 Seed potatoes | Seed garlic | Onion sets | Asparagus crowns
+2 Chicken feed | Chook food | Layer pellets | Chicken coop | Chook pen
+3 Espalier | Espaliered tree | Espalier fruit tree
+3 Topiary | Topiary ball | Standard rose | Lollipop tree
+3 Bare-root trees | Bare root roses | Bare-rooted trees | Bare root
+3 Advanced trees | Advanced plants | Super advanced tree
+3 Dwarf fruit trees | Dwarf trees | Dwarf citrus
+3 Grafting tape | Grafting knife | Pruning saw
+3 Soil test kit | pH test kit | Soil tester | Moisture meter
+3 Frost cloth | Frost guard | Frost blanket
+3 Bird netting | Fruit netting | Netting | Exclusion bags | Fruit fly traps
+3 Possum guard | Possum repellent | Tree guard | Tree guards
+3 Snail traps | Beer trap | Copper tape
+3 Ladybirds | Beneficial insects | Lacewings | Predatory mites
+3 Mycorrhizal fungi | Mycorrhizae | Root booster | Rooting hormone | Clonex
+3 Seaweed extract | Seaweed solution | Fish emulsion | Liquid fertiliser | Worm tea
+3 Bokashi bin | Bokashi
+3 Hellebores | Hellebore | Winter rose
+3 Agapanthus | Agapanthus lily | Aggies
+3 Clivia | Clivias
+3 Bromeliads | Bromeliad
+3 Hostas | Hosta
+3 Salvias | Salvia
+3 Gerberas | Gerbera
+3 Dahlias | Dahlia
+3 Chrysanthemums | Chrysanthemum | Mums
+3 Poinsettias | Poinsettia
+3 Fuchsias | Fuchsia
+3 Begonias | Begonia
+3 Impatiens | Busy Lizzie | Busy lizzies
+3 Snapdragons | Snapdragon | Antirrhinum
+3 Sweet peas | Sweet pea
+3 Japanese maple | Maple | Acer
+3 Magnolia | Magnolias
+3 Frangipani | Frangipanis | Plumeria
+3 Olive tree | Olive trees
+3 Avocado tree | Mango tree | Apple tree | Peach tree | Plum tree | Cherry tree | Pear tree | Nectarine tree
+3 Passionfruit vine | Passion fruit vine | Grapevine | Grape vine | Kiwi fruit vine
+3 Bamboo | Clumping bamboo
+3 Yucca | Cordyline | Dracaena | Agave | Bird of paradise | Strelitzia
+3 Hippeastrum | Amaryllis
+6 Wardian case | Wardian cases :: A sealed glass case invented by Nathaniel Ward in the 1830s; it let living plants survive long sea voyages and started the craze for terrariums.
+x Weeds | Weed :: Nobody pays for those; they turn up free.

@@ -1,0 +1,82 @@
+id: cold-places
+text: Name a place that is famous for being cold.
+category: geography
+flavor: Ice at the top of the world, ice at the bottom, and the deep sea is cold all the way down.
+rules: Any country, region, city, mountain or wild place well known for cold weather, snow or ice.
+---
+1 Antarctica | Antartica | Antarctic | Antartic | South Pole | The South Pole
+1 North Pole | The North Pole | Arctic | The Arctic | Artic | Arctic Circle
+1 Iceland | Iseland | Icland
+1 Greenland | Green land | Greenlund
+1 Alaska | Alaskah | Allaska
+1 Siberia | Siberea | Syberia
+1 Canada | Canadia | Kanada
+1 Russia | Rusia | Russsia
+1 Norway | Norwey | Norge
+1 Mount Everest | Everest | Mt Everest | Himalayas | The Himalayas | Himalaya
+2 Finland | Finnland | Lapland | Lappland
+2 Sweden | Sweeden
+2 Switzerland | Swizerland | Swiss Alps | The Alps | Alps
+2 Mongolia | Mongolea | Ulaanbaatar | Ulan Bator
+2 Scotland | Scottish Highlands | Highlands
+2 Tasmania | Tassie | Tasmainia
+2 Mount Kosciuszko | Kosciuszko | Kosciusko | Snowy Mountains | Snowies | Thredbo | Perisher
+2 Canberra | Canbera | Canberrra
+2 Ballarat | Ballaratt
+2 Hobart | Hobbart
+2 Falls Creek | Mount Buller | Mt Buller | Mount Hotham | Victorian Alps
+2 Oberon | Cooma | Orange | Blue Mountains | Katoomba | Lithgow
+2 New Zealand | NZ | South Island | Queenstown
+2 Mount Cook | Aoraki | Southern Alps
+2 Chicago | Windy City | Chicargo
+2 Minnesota | Minneapolis | Duluth
+2 Moscow | Moskva
+2 Yakutsk | Oymyakon | Verkhoyansk
+2 Norilsk
+2 Yellowknife | Northwest Territories | Yukon | Nunavut | Iqaluit
+2 Winnipeg | Manitoba | Churchill | Edmonton | Calgary
+2 Montreal | Quebec | Québec | Ottawa
+2 Fairbanks | Anchorage | Utqiagvik | Barrow
+2 Svalbard | Spitsbergen | Longyearbyen
+2 Reykjavik | Reykjavík | Reykyavik
+2 Tromsø | Tromso
+2 Harbin | Harbin Ice Festival
+2 Hokkaido | Sapporo | Sapporo Snow Festival
+2 Mount Fuji | Fuji
+2 Kilimanjaro | Mount Kilimanjaro | Killimanjaro
+2 Denali | Mount McKinley
+2 K2 | Karakoram
+2 Andes | Patagonia | Tierra del Fuego | Ushuaia
+2 Mount Erebus | Ross Ice Shelf | Ross Sea
+2 McMurdo Station | Mawson Station | Casey Station | Davis Station | Macquarie Island
+2 Kazakhstan | Astana | Nur-Sultan
+2 Tibet | Lhasa
+2 Estonia | Latvia | Lithuania
+2 Denmark | Faroe Islands | Faroes
+2 Poland | Ukraine | Belarus
+2 Austria | Innsbruck | Austrian Alps
+2 Aspen | Colorado | Rocky Mountains | Rockies | Denver
+2 North Dakota | Fargo | Montana | Wyoming | Maine | Vermont
+2 Antarctic Ocean | Southern Ocean | Arctic Ocean | Bering Sea
+2 Hudson Bay | Baffin Island | Labrador | Newfoundland
+2 Mount Washington | New Hampshire
+2 Kamchatka | Vladivostok | Murmansk | Saint Petersburg | St Petersburg
+2 Lake Baikal | Baikal
+2 Chamonix | Mont Blanc | Zermatt | Matterhorn
+2 Ben Nevis | Cairngorms
+2 Edinburgh | Aberdeen | Shetland | Orkney
+3 Vostok Station | Lake Vostok :: Home of the coldest air temperature ever measured on Earth, about minus 89 degrees.
+3 Dome Argus | Dome A | Dome Fuji
+3 Mount Wellington | kunanyi | Cradle Mountain | Central Plateau | Liawenee
+3 Ross Island | Scott Base | Amundsen-Scott Station
+3 International Falls | Icebox of the Nation
+3 Rogers Pass
+3 Ice Hotel | Jukkasjärvi | Icehotel
+3 Rovaniemi | Santa Claus Village
+3 Ulan-Ude | Irkutsk | Novosibirsk | Omsk
+3 Ladakh | Leh | Siachen Glacier
+3 Guthega | Charlotte Pass
+6 Snag :: A tiny Yukon village that hit minus 63 degrees in February 1947, the coldest temperature ever recorded in North America.
+x Sahara | Sahara Desert | Dubai | Death Valley | Darwin | Bali | Hawaii | Fiji | Egypt :: Famous for heat, not cold.
+x Fridge | Freezer | Esky | Icebox :: Cold, but not a place on the map.
+x Cold | Snow | Ice | Winter :: The deep wants a place by name.

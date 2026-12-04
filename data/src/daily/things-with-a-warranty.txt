@@ -1,0 +1,77 @@
+id: things-with-a-warranty
+text: Name something you buy that usually comes with a warranty.
+category: misc
+flavor: Keep the receipt, they said. The deep keeps every receipt ever lost at sea, and none of them are claimable.
+rules: Any product commonly sold with a manufacturer's warranty or guarantee against faults.
+---
+1 Fridge | Refrigerator | Freezer | Frige | Fridge freezer
+1 Washing machine | Washer | Dryer | Clothes dryer | Tumble dryer | Washing machien
+1 Car | New car | Cars | Used car | Vehicle
+1 Phone | Mobile phone | Smartphone | iPhone | Mobile | Cell phone
+1 Laptop | Computer | PC | Desktop | MacBook | Notebook
+1 TV | Television | Telly | Smart TV
+1 Dishwasher | Dish washer
+1 Oven | Stove | Cooktop | Microwave | Range | Rangehood
+1 Watch | Wristwatch | Smartwatch | Apple Watch | Rolex
+1 Tablet | iPad
+2 Headphones | Earphones | Earbuds | AirPods | Headset
+2 Camera | Digital camera | DSLR | GoPro
+2 Games console | Console | PlayStation | Xbox | Nintendo Switch
+2 Vacuum cleaner | Vacuum | Robot vacuum | Dyson | Hoover
+2 Air conditioner | Aircon | Air con | Heater | Heat pump | Split system | Fan
+2 Hot water system | Hot water heater | Water heater | Boiler
+2 Kettle | Toaster | Coffee machine | Blender | Food processor | Air fryer | Mixer | Small appliances
+2 Mattress | Bed | Bed frame
+2 Furniture | Couch | Sofa | Lounge | Dining table | Recliner | Office chair
+2 Power tools | Drill | Saw | Angle grinder | Tools | Cordless drill
+2 Lawn mower | Mower | Ride-on mower | Whipper snipper | Leaf blower | Chainsaw
+2 Bike | Bicycle | E-bike | Electric bike | Scooter | E-scooter
+2 Tyres | Tires | Car tyres | Car battery | Battery | Batteries
+2 Shoes | Boots | Hiking boots | Work boots | Dr Martens
+2 Backpack | Suitcase | Luggage | Bags | School bag
+2 Jewellery | Jewelry | Ring | Engagement ring | Necklace | Earrings
+2 Glasses | Sunglasses | Spectacles | Prescription glasses
+2 Hearing aid | Hearing aids
+2 Pram | Stroller | Car seat | Baby car seat | Cot | Baby capsule
+2 Printer | Scanner | Monitor | Keyboard | Mouse | Router | Modem
+2 Speaker | Bluetooth speaker | Soundbar | Stereo | Sound system | Home theatre
+2 Fitness tracker | Fitbit | Garmin | Treadmill | Exercise bike | Rowing machine | Gym equipment
+2 Hair dryer | Hairdryer | Straightener | Hair straightener | Curling iron | Shaver | Electric toothbrush | Razor
+2 Solar panels | Solar | Solar system | Home battery | Inverter | Tesla Powerwall
+2 Roof | New roof | Roofing | Gutters | Guttering
+2 House | New home | New house | Home | Building work | Renovation | Extension | Kitchen
+2 Windows | Doors | Garage door | Roller door | Security door | Flyscreens | Blinds | Shutters | Curtains
+2 Carpet | Flooring | Floorboards | Timber floors | Tiles
+2 Paint | House paint
+2 Swimming pool | Pool | Spa | Hot tub | Pool pump | Pool filter
+2 Water tank | Rainwater tank | Water filter | Water purifier
+2 Shed | Garden shed | Carport | Pergola | Fence | Gates
+2 Trampoline | Play equipment | Swing set | Cubby house
+2 BBQ | Barbecue | Grill | Pizza oven | Smoker | Weber
+2 Boat | Outboard motor | Jet ski | Kayak
+2 Motorbike | Motorcycle | Caravan | Camper | Motorhome | Trailer
+2 Tent | Camping gear | Sleeping bag | Esky | Cooler | Camp fridge
+2 Golf clubs | Tennis racquet | Cricket bat | Skateboard | Surfboard | Wetsuit | Snowboard | Skis
+2 Musical instruments | Guitar | Piano | Keyboard piano | Drum kit | Amp | Amplifier | Violin
+2 Pots and pans | Cookware | Frying pan | Saucepans | Knives | Kitchen knives | Cutlery
+2 Pens | Fountain pen | Pocket knife | Multitool | Torch | Flashlight | Thermos | Drink bottle | Keep cup
+2 Toys | Electronic toys | Ride-on toys | Lego
+2 Smart home devices | Smart speaker | Alexa | Google Home | Security camera | Doorbell camera | Smart lock | Alarm system
+2 Software | Hard drive | SSD | USB stick | Memory card | Graphics card
+2 Light fittings | Lights | Ceiling fan | Downlights | LED lights
+2 Massage chair | Massage gun
+2 Wheelchair | Mobility scooter | Walking frame
+3 Plumbing work | Electrical work | Plumber's work | Repairs | Car repairs | Car service | Panel beating
+3 Dental work | Dental implant | Crown | Braces | Invisalign
+3 Artificial grass | Turf | Synthetic turf
+3 Pavers | Concrete | Driveway | Retaining wall | Decking | Deck
+3 Waterproofing | Shower screen | Shower | Toilet | Bathroom | Taps | Vanity
+3 Air purifier | Dehumidifier | Humidifier
+3 Sewing machine | Overlocker
+3 3D printer | Drone | VR headset
+3 Electric car | EV | Tesla | Car charger | EV charger
+3 Car paint protection | Paint protection | Window tinting | Tint | Rust proofing | Undercoating
+3 Second-hand goods | Refurbished phone | Refurbished laptop | Refurbished | Ex-demo
+3+ Le Creuset | Tupperware | Darn Tough socks / Darn Tough | Victorinox / Swiss Army knife | Osprey backpack / Osprey
+6 Zippo | Zippo lighter :: Since 1932 Zippo has promised "It works or we fix it free", and its Pennsylvania factory still mends lighters posted in from around the world.
+x Food | Groceries | Milk | Bread :: You might get a refund, but nobody issues a warranty on lunch.

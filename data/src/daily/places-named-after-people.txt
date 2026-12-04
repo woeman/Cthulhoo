@@ -1,0 +1,133 @@
+id: places-named-after-people
+text: Name a place that is named after a real person.
+category: geography
+flavor: Explorers named the coast after their kings and patrons, then sailed on. The sea kept no names at all.
+rules: Any real country, state, city, town, mountain, river, lake, sea or strait whose name honours a real person, past or present.
+---
+1 Washington | Washington DC | Washington State | Washinton
+1 Sydney | Sidney :: Named after Lord Sydney, the British Home Secretary.
+1 Melbourne | Melbourn | Melborne
+1 America | Americas | The Americas :: Named after the explorer Amerigo Vespucci.
+1 Mount Everest | Everest | Mt Everest
+1 Brisbane | Brisbain | Brizzy
+1 Adelaide | Adelade | Adelaid
+1 Darwin | Darwen
+1 Hobart | Hobbart
+1 Tasmania | Tassie | Tasmaina
+2 Queensland | QLD
+2 Victoria | Lake Victoria | Victoria Falls | Victoria BC
+2 Bolivia | Bollivia
+2 Colombia | Columbia | British Columbia | District of Columbia
+2 Philippines | Phillipines | Philipines
+2 Saudi Arabia | Saudi
+2 Cook Islands | Cook Strait | Mount Cook | Cooktown
+2 Georgia | Georgia USA
+2 Virginia | West Virginia
+2 Maryland
+2 Carolina | North Carolina | South Carolina
+2 Louisiana | Louisianna
+2 Pennsylvania | Pensylvania | Pennsylvannia
+3 Delaware
+2 New York :: Named after the Duke of York, later King James II.
+2 Houston
+3 Austin
+2 Saint Petersburg | St Petersburg | Leningrad | Petrograd
+2 Ho Chi Minh City | Saigon
+2 Alexandria
+2 Constantinople | Konstantinopolis
+2 Vancouver | Vancouver Island
+3 Pretoria
+3 Durban
+2 Wellington
+3 Nelson
+3 Hamilton
+2 Auckland
+3 Napier
+2 Mount Kosciuszko | Kosciuszko | Kosciusko | Mt Kosciuszko | Kozzie
+2 Hudson River | Hudson Bay | Hudson | Hudson Strait
+2 Tasman Sea | Abel Tasman National Park
+3 Bass Strait
+2 Strait of Magellan | Magellan Strait | Straits of Magellan
+3 Drake Passage
+3 Bering Strait | Bering Sea
+2 Flinders Ranges | Flinders Island | Flinders Street | Flinders
+2 Macquarie | Port Macquarie | Lake Macquarie | Macquarie Island | Macquarie Street
+3 Lake Eyre | Kati Thanda-Lake Eyre
+2 Alice Springs | Alice
+2 Lincoln | Lincoln Nebraska
+2 Columbus | Columbus Ohio
+3 Seattle
+3 Denver
+3 Pittsburgh
+3 Baltimore
+3 Charlotte
+3 Charleston
+3 Jamestown
+2 Rhodesia :: Named after Cecil Rhodes, now Zimbabwe and Zambia.
+2 Byron Bay | Cape Byron | Byron
+2 Lake Burley Griffin | Burley Griffin
+3 Port Arthur
+2 Cairns
+2 Townsville
+3 Mackay
+3 Gladstone
+3 Bathurst
+3 Goulburn
+2 Darling River | Darling | Darling Harbour | Darling Downs
+2 Murray River | Murray | River Murray
+3 Kimberley
+3 Livingstone
+3 Port Elizabeth | Gqeberha
+3 Brazzaville
+3 Prince Edward Island | PEI
+3 Alberta
+3 Lake Louise
+3 Regina
+3 Hervey Bay
+3 Fraser Island | K'gari
+3 Mount Gambier
+3 Port Augusta
+3 Mount Isa
+3 Palmerston North | Palmerston
+3 Hastings
+3 Gisborne
+3 Hawke's Bay | Hawkes Bay
+3 Invercargill
+3 Mount Wellington | kunanyi
+3 Cape York | Cape York Peninsula
+3 Lake Albert | Lake Edward
+3 Lake Rudolf | Lake Turkana
+3 Mount McKinley | Denali | McKinley
+3 Ayers Rock | Uluru
+3 Bismarck
+3 Jefferson City
+3 Madison
+3 Jackson
+3 Raleigh
+3 Cleveland
+3 Carson City
+3 Reno
+3 Cody
+3 Pietermaritzburg
+3 Mauritius
+3 Marshall Islands
+3 Stalingrad | Volgograd
+3 Kaliningrad
+3 Faisalabad
+3 Ahmedabad
+3 Aurangabad
+3 Jaipur
+3 Port Blair
+3 St Louis | Saint Louis
+3 San Francisco
+3 São Paulo | Sao Paulo
+3 Augusta
+3 Zaragoza | Saragossa | Caesaraugusta
+3 Thessaloniki | Salonica | Thessalonica
+3 Jamshedpur
+4 Pierre
+6 Seychelles :: Named after Jean Moreau de Séchelles, finance minister to King Louis XV of France, who never went there.
+3~ Rome | Roma :: Legend says it is named after Romulus, who may never have lived. The deep allows it.
+x Paris | London | Perth | Canberra | Tokyo | Berlin :: A great city, but its name does not honour a person.
+x Athens | Europe :: Named after a figure from myth, not a real person.
+x Person | Explorer | King | Queen :: The deep wants the place, not the person.

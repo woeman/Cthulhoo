@@ -1,0 +1,61 @@
+id: megacities
+text: Name a city with more than 10 million people.
+category: geography
+flavor: Millions of lights, millions of footsteps. From the deep they glow like a reef of drowned stars.
+rules: Any city whose population, or the population of its wider metropolitan area, is commonly given as over 10 million.
+---
+1 Tokyo | Tokio | Tokyo-Yokohama | Edo
+1 New York | New York City | NYC | NY | Big Apple | New Yorke
+1 Shanghai | Shangai | Shanghi
+1 Beijing | Peking | Bejing | Beijin
+1 Delhi | New Delhi | Dehli | Deli
+1 Mumbai | Bombay | Mumbay
+1 Mexico City | Ciudad de México | CDMX | Mexico DF
+1 São Paulo | Sao Paulo | Sampa | San Paulo | Sao Paolo
+1 Cairo | Kairo | Al-Qahira
+2 Los Angeles | LA | L.A. | Los Angelos | Los Angles
+2 London | Londen | Greater London
+2 Paris | Paree | Île-de-France
+2 Moscow | Moskva | Moscou
+2 Istanbul | Constantinople | Istambul | Instanbul
+2 Seoul | Soul | Seol | Seoul Capital Area
+2 Jakarta | Djakarta | Jakatra | Jabodetabek
+2 Manila | Metro Manila | Manilla
+2 Bangkok | Krung Thep | Bankok | Bangcock
+2 Dhaka | Dacca | Daka
+2 Karachi | Karachee | Karachy
+2 Lagos | Laygos
+2 Buenos Aires | Buenos Airies | Buenos Ares | BA
+2 Rio de Janeiro | Rio | Rio de Janero | Rio de Janiero
+2 Osaka | Ozaka | Osaka-Kobe | Keihanshin
+2 Kolkata | Calcutta | Kolkatta | Calcuta
+2 Guangzhou | Canton | Guangzou | Guangzho
+2 Shenzhen | Shenzen | Shenzhenn
+2 Chongqing | Chungking | Chongquing | Chonqing
+2 Tehran | Teheran | Tehraan
+2 Lima | Leema
+2 Bogotá | Bogota | Bogata
+3 Kinshasa | Kinshassa | Leopoldville
+3 Lahore | Lahor | Lahorr
+3 Bangalore | Bengaluru | Bangalor | Bengalooru
+3 Chennai | Madras | Chenai
+3 Hyderabad | Hydrabad | Hyderbad
+3 Tianjin | Tientsin | Tianjing
+3 Chengdu | Chengtu | Chengdoo
+3 Wuhan | Wuhann | Hankou
+4 Xi'an | Xian | Sian | Chang'an
+4 Hangzhou | Hangchow | Hangzou
+4 Suzhou | Soochow | Suzou
+4 Zhengzhou | Chengchow | Zhengzou
+4 Harbin | Harbinn
+4 Shijiazhuang | Shijiazhang | Shihchiachuang
+4 Dongguan | Tungkuan | Dongguang
+4 Qingdao | Tsingtao | Chingdao
+4 Ho Chi Minh City | Saigon | HCMC | Ho Chi Min City
+5 Baoding | Paoting
+6 Linyi :: A city in Shandong, China, home to about 11 million people, yet almost nobody outside China has heard of it.
+x Sydney | Melbourne | Brisbane | Perth | Adelaide :: Sadly no Australian city is close; Sydney and Melbourne have about 5.5 million each.
+x Chicago | Houston | Toronto | Madrid | Berlin | Rome :: A big city, but well under 10 million even counting its suburbs.
+x Hong Kong | Singapore | Taipei :: Huge and crowded, but under 10 million people.
+x China | India | Japan | Indonesia | Brazil :: That is a country. Which city?
+x City | Megacity | Capital | Metropolis :: The deep wants a city by name.

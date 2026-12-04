@@ -1,0 +1,127 @@
+id: job-characters
+text: Name a fictional character known for their job.
+category: culture
+flavor: Every story needs a postman, a builder, a doctor. The deep employs some characters nobody else would hire.
+rules: Any character from a book, TV show, film or game who is famous for doing a particular job.
+---
+1 Bob the Builder | Bob | Bob The Builder | Bob da Builder
+1 Postman Pat | Pat | Postman Pat Clifton
+1 Fireman Sam | Fireman Sam Jones
+1 SpongeBob SquarePants | SpongeBob | Sponge Bob | Spongebob
+1 Mario | Super Mario | Mario the plumber
+1 Doc McStuffins | Doc Mcstuffins
+1 Mary Poppins | Marry Poppins
+1 Willy Wonka | Wonka | Willie Wonka
+1 Sherlock Holmes | Sherlock | Holmes
+1 Homer Simpson | Homer | Homer J Simpson
+2 Luigi
+2 Officer Judy Hopps | Judy Hopps | Judy
+2+ Chase | Marshall | Skye | Rubble | Rocky | Zuma | Ryder
+2 Peppa Pig's Miss Rabbit | Miss Rabbit
+2 Mr Plod | PC Plod | Mr. Plod
+2 Mr Krabs | Mr. Krabs | Eugene Krabs
+2 Squidward | Squidward Tentacles
+2+ Remy / Ratatouille | Linguini / Alfredo Linguini
+2 Mater | Tow Mater
+2+ Thomas the Tank Engine / Thomas | Fat Controller / The Fat Controller / Sir Topham Hatt
+2 Ms Frizzle | Miss Frizzle | Ms. Frizzle | Valerie Frizzle
+2 Miss Honey | Jennifer Honey
+2 Miss Trunchbull | Trunchbull | Agatha Trunchbull
+2 Professor McGonagall | McGonagall | Minerva McGonagall
+2 Professor Dumbledore | Dumbledore | Albus Dumbledore
+2 Hagrid | Rubeus Hagrid
+2 Snape | Severus Snape | Professor Snape
+2 Mr Filch | Argus Filch | Filch
+2 Dr Who | Doctor Who | The Doctor
+2 Dr House | Gregory House | House
+2 Meredith Grey | Dr Grey
+2+ JD / J.D. / John Dorian | Dr Cox | Turk
+2+ Michael Scott | Dwight Schrute / Dwight | Jim Halpert | Pam Beesly
+2+ Leslie Knope | Ron Swanson | April Ludgate
+2+ Jake Peralta | Captain Holt / Raymond Holt | Rosa Diaz | Amy Santiago
+2+ Basil Fawlty | Manuel | Sybil Fawlty
+2 Mrs Doubtfire | Mrs. Doubtfire | Euphegenia Doubtfire
+2 Nanny McPhee | Nanny Mcphee
+2+ Fred Flintstone / Fred | Barney Rubble
+2 George Jetson
+2 Wall-E | WALL-E | Walle
+2 Woody | Sheriff Woody
+2 Buzz Lightyear | Space Ranger
+2+ Mike Wazowski | Sulley / James P. Sullivan
+2+ Wreck-It Ralph / Ralph | Fix-It Felix
+2 Kristoff
+2 Tiana | Princess Tiana
+2+ Fry / Philip J Fry | Leela | Bender
+2 Apu | Apu Nahasapeemapetilon
+2 Moe | Moe Szyslak
+2 Krusty the Clown | Krusty
+2 Chief Wiggum | Clancy Wiggum
+2 Mr Burns | Monty Burns | C. Montgomery Burns
+2 Edna Krabappel | Mrs Krabappel
+2 Groundskeeper Willie | Willie
+2 Otto | Otto Mann
+2 Lunchlady Doris | Lunch Lady Doris
+2+ Dr Hibbert | Dr Nick
+2+ Captain Hook | Captain Jack Sparrow / Jack Sparrow | Captain Haddock
+2+ Captain Kirk / Kirk | Captain Picard / Picard | Spock | Scotty | Dr McCoy / Bones
+2 Indiana Jones | Indy
+2 Lara Croft | Tomb Raider
+2 James Bond | 007 | Bond
+2+ Clark Kent | Lois Lane | Jimmy Olsen
+2 Tintin | Tin Tin
+2 Ace Ventura | Pet detective
+2 Inspector Gadget | Gadget
+2 Inspector Clouseau | Clouseau
+2 Hercule Poirot | Poirot
+2 Miss Marple | Marple
+2 Columbo | Lieutenant Columbo
+2+ Ghostbusters | Peter Venkman / Venkman | Egon Spengler / Egon | Ray Stantz | Winston Zeddemore
+2+ Agent J | Agent K
+2 Atticus Finch | Atticus
+2 Elle Woods
+2 Erin Brockovich
+2 Jerry Maguire
+2 Ted Lasso | Coach Lasso
+2 Carmy | Carmen Berzatto | Carmy Berzatto
+2+ Chef Gusteau / Gusteau | Colette
+2+ Mrs Patmore | Mr Carson / Carson | Mrs Hughes
+2 Jeeves
+2 Alfred | Alfred Pennyworth
+2+ Joey Tribbiani / Joey | Rachel Green | Ross Geller | Monica Geller | Chandler Bing
+2+ Frasier Crane / Frasier | Niles Crane
+2 Sam Malone | Sam
+2+ Hawkeye Pierce / Hawkeye | Radar
+2 Dr Quinn | Dr. Quinn, Medicine Woman
+2 Doc Martin | Martin Ellingham
+2 James Herriot | Herriot
+2 Dr Dolittle | Doctor Dolittle | Dolittle
+2 Noddy | Noddy taxi driver
+3 Swedish Chef | The Swedish Chef
+3 Kermit | Kermit the Frog
+3 Grover | Super Grover | Waiter Grover
+3 Fireman Sam's Elvis | Elvis Cridlington
+3 Station Officer Steele | Steele
+3 Officer Dibble | Dibble
+3 Officer Krupke | Krupke
+3 Chief Bogo | Bogo
+3 Flash | Flash the sloth | Flash Slothmore
+3 Agent P | Perry the Platypus | Perry
+3 Lightning McQueen | McQueen
+3 Doc Hudson | Hudson Hornet
+3 Edna Mode
+3 Bob Parr
+3 Al McWhiggin | Al
+3 Bert | Bert the chimney sweep
+3 Mr Banks | George Banks
+3+ Captain Barnacles | Kwazii | Peso
+3 Bandit | Bandit Heeler
+3 Chilli | Chilli Heeler
+3 Calypso
+3 Fireman Sam's Penny | Penny Morris
+3 Mrs Goggins
+3 Miss Hoolie
+3 PC McGarry | McGarry
+3 Trumpton firemen | Trumpton
+3 Windy Miller | Windy
+6 Mr Benn :: Each episode of the 1971 British cartoon, a bowler-hatted man tries on a costume in a magic shop and steps into that job's world: diver, spaceman, chef.
+x Batman | Superman | Spider-Man | Harry Potter :: A hero, but not famous for a paid job. Their day jobs might count though.

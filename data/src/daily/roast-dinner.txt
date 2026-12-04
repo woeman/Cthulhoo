@@ -1,0 +1,87 @@
+id: roast-dinner
+text: Name something you might eat as part of a roast dinner.
+category: food
+flavor: The oven door creaks open and the whole house fills with warmth. Even the drowned remember Sunday nights.
+rules: Any meat, vegetable, side, sauce or pudding commonly served at a roast dinner, Sunday roast or big family roast.
+---
+1 Roast chicken | Chicken | Roast chook | Chook | Roasted chicken | Chiken
+1 Roast beef | Beef | Roasted beef | Rib roast | Sirloin | Topside | Beef roast
+1 Roast lamb | Lamb | Leg of lamb | Lamb roast | Roast mutton | Mutton | Lamb shoulder
+1 Roast pork | Pork | Pork roast | Pork belly | Pork loin | Pork shoulder
+1 Roast potatoes | Potatoes | Roast potato | Roasties | Roast spuds | Spuds | Potato | Potatos | Patatoes | Baked potatoes
+1 Gravy | Gravey | Gravvy | Gravy boat | Brown gravy | Onion gravy
+1 Yorkshire pudding | Yorkshire puddings | Yorkies | Yorkshire | Yorkshire pud | Yorkshire puds | Yorkshire puddin
+1 Carrots | Carrot | Roast carrots | Honey carrots | Glazed carrots | Carots
+1 Peas | Pea | Green peas | Garden peas | Mushy peas | Minted peas
+1 Pumpkin | Roast pumpkin | Butternut | Butternut squash | Squash | Pumkin | Punkin
+2 Crackling | Pork crackling | Cracklin | Cracking | Crackle
+2 Turkey | Roast turkey | Turky
+2 Ham | Glazed ham | Gammon | Roast ham | Leg ham
+2 Duck | Roast duck
+2 Stuffing | Sage and onion stuffing | Bread stuffing | Seasoning | Stuffin | Stuffings
+2 Mint sauce | Mint jelly | Mint sauce for lamb
+2 Apple sauce | Applesauce | Apple sauce for pork
+2 Horseradish | Horseradish sauce | Horseradish cream | Horse radish
+2 Cranberry sauce | Cranberry | Cranberry jelly
+2 Bread sauce
+2 Mashed potato | Mash | Mashed potatoes | Mashed spuds | Potato mash | Mashed potatoe
+2 Sweet potato | Roast sweet potato | Kumara | Kūmara | Yam
+2 Parsnips | Parsnip | Roast parsnips | Honey roast parsnips | Parsnipps
+2 Brussels sprouts | Brussel sprouts | Sprouts | Brussels | Brussel sprout | Brussles sprouts
+2 Green beans | Beans | String beans | French beans | Runner beans
+2 Broccoli | Brocolli | Brocoli | Broccolini | Brockley
+2 Cauliflower | Cauli | Cauliflower cheese | Cauli cheese | Couliflower
+2 Cabbage | Red cabbage | Braised red cabbage | Savoy cabbage | Cabage
+2 Corn | Corn on the cob | Sweetcorn | Sweet corn | Corn cob
+2 Onions | Roast onions | Onion | Red onion
+2 Garlic | Roast garlic | Roasted garlic
+2 Beetroot | Roast beetroot | Beets
+2 Swede | Rutabaga | Turnip | Turnips | Neeps
+2 Leeks | Leek | Creamed leeks
+2 Spinach | Creamed spinach | Greens | Spring greens | Kale | Silverbeet
+2 Zucchini | Courgette | Zuchini
+2 Mushrooms | Mushroom | Roast mushrooms
+2 Pigs in blankets | Pigs in a blanket | Chipolatas | Sausages | Sausage
+2 Bread rolls | Bread | Dinner rolls | Bread roll | Crusty bread
+2 Butter | Garlic butter
+2 Roast vegetables | Roast veg | Roasted vegetables | Roast veggies | Veggies | Vegies | Veg | Three veg | Meat and three veg
+2 Salt and pepper | Salt | Pepper
+2 Mustard | English mustard | Hot English mustard | Dijon
+2 Apple crumble | Crumble | Rhubarb crumble | Apple and rhubarb crumble | Crumbel
+2 Sticky toffee pudding | Sticky date pudding | Sticky date | Toffee pudding
+2 Bread and butter pudding | Bread pudding
+2 Trifle | Triffle
+2 Pavlova | Pav | Pavalova
+2 Custard | Custerd | Bird's custard | Ice cream and custard
+2 Ice cream | Ice-cream | Vanilla ice cream
+2 Rice pudding | Rice puddin
+2 Jelly | Jelly and ice cream
+2 Apple pie | Apple tart | Pie
+2 Cheesecake | Cheese cake
+2 Christmas pudding | Plum pudding | Figgy pudding
+2 Spotted dick | Jam roly-poly | Roly poly | Steamed pudding | Treacle sponge | Syrup sponge
+3 Pot roast | Beef pot roast
+3 Nut roast | Vegetarian roast | Mushroom wellington | Vegan roast
+3 Beef wellington | Wellington
+3 Prime rib | Standing rib roast
+3 Rack of lamb | Lamb rack | Crown roast
+3 Venison | Roast venison
+3 Goose | Roast goose
+3 Pheasant | Roast pheasant
+3 Quail
+3 Rolled pork | Porchetta
+3 Beef dripping | Dripping | Goose fat | Duck fat
+3 Hasselback potatoes | Hasselback
+3 Duchess potatoes
+3 Potato gratin | Dauphinoise | Gratin dauphinois | Scalloped potatoes
+3 Fondant potatoes
+3 Bubble and squeak
+3 Celeriac | Celeriac mash
+3 Jerusalem artichokes | Artichoke
+3 Chestnuts | Roast chestnuts
+3 Redcurrant jelly | Red currant jelly
+3 Gremolata
+3 Jus | Au jus
+6 Clapshot :: A dish from Orkney in Scotland of potatoes and swede mashed together with butter and chives, often served with haggis or a roast.
+x Spaghetti | Pizza | Sushi :: Delicious, but not something you would find on a roast table.
+x Breakfast cereal | Toast :: That is morning food, not a roast dinner.

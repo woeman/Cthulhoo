@@ -1,0 +1,138 @@
+id: branches-of-science
+text: Name a branch of science.
+category: science
+flavor: Some study the stars, some the stones, some the slime. Down here, every -ology eventually meets the deep.
+rules: Any recognised field or branch of the natural, physical, earth, life, medical or formal sciences, including the many -ologies.
+---
+1 Biology | Biolgy | Bilogy | Life science | Life sciences
+1 Chemistry | Chemestry | Chemisty | Chem
+1 Physics | Phisics | Physic | Fysics
+1 Geology | Geolgy | Geolagy
+1 Astronomy | Astronemy | Astronamy | Astronomie
+1 Zoology | Zoolgy | Zoologie
+1 Botany | Botony | Plant science
+1 Ecology | Ecolgy | Ecologie
+1 Psychology | Psycology | Pyschology | Psychlogy
+1 Genetics | Genetic science | Genetix
+2 Anatomy | Anatomie | Anatamy
+2 Meteorology | Meterology | Metereology | Weather science
+2 Oceanography | Oceanology | Oceanograpy
+2 Marine biology | Marine science
+2 Microbiology | Micro biology | Microbilogy
+2 Biochemistry | Bio-chemistry | Biochem
+2 Astrophysics | Astro physics | Astrophysic
+2 Neuroscience | Neurology | Brain science | Neurobiology
+2 Palaeontology | Paleontology | Paleantology | Palaeontolgy
+2 Archaeology | Archeology | Archaelogy | Arkeology
+2 Anthropology | Anthropolgy | Antropology
+2 Medicine | Medical science | Medical sciences
+2 Pharmacology | Pharmacy | Pharmacolgy
+2 Immunology | Immunolgy
+2 Virology | Virolgy
+2 Bacteriology
+2 Entomology | Entomolgy | Insect science
+2 Ornithology | Ornithalogy | Ornitology | Ornothology
+2 Ichthyology | Icthyology | Ichthiology
+2 Herpetology | Herpetolgy
+2 Mycology | Mycolgy
+2 Seismology | Siesmology | Seismolgy
+2 Volcanology | Vulcanology
+2 Hydrology
+2 Glaciology
+2 Climatology | Climate science
+2 Mineralogy | Minerology
+2 Cosmology | Cosmolgy
+2 Quantum physics | Quantum mechanics | Quantum theory
+2 Nuclear physics | Atomic physics
+2 Particle physics | High-energy physics
+2 Thermodynamics
+2 Optics
+2 Acoustics
+2 Mechanics | Classical mechanics
+2 Electronics | Electromagnetism
+2 Computer science | Computing | Informatics
+2 Forensic science | Forensics
+2 Environmental science | Earth science | Earth sciences | Geoscience
+2 Materials science
+2 Robotics
+2 Nanotechnology | Nanoscience
+2 Biotechnology | Biotech
+2 Physiology
+2 Mathematics | Maths | Math
+2 Statistics
+2 Sociology
+3 Petrology
+3 Toxicology
+3 Epidemiology
+3 Pathology
+3 Histology
+3 Cytology | Cell biology
+3 Embryology | Developmental biology
+3 Endocrinology
+3 Cardiology
+3 Dermatology
+3 Haematology | Hematology
+3 Oncology
+3 Radiology
+3 Nutrition science | Nutrition | Dietetics | Food science
+3 Veterinary science | Veterinary medicine
+3 Agronomy | Agricultural science | Agriculture
+3 Horticulture
+3 Forestry | Silviculture
+3 Taxonomy | Systematics
+3 Evolutionary biology | Evolution
+3 Molecular biology
+3 Organic chemistry
+3 Inorganic chemistry
+3 Physical chemistry
+3 Analytical chemistry
+3 Electrochemistry
+3 Geophysics
+3 Geochemistry
+3 Planetary science
+3 Atmospheric science
+3 Limnology
+3 Speleology
+3 Primatology
+3 Mammalogy
+3 Malacology
+3 Arachnology
+3 Ethology | Animal behaviour
+3 Linguistics
+3 Economics
+3 Genomics
+3 Bioinformatics
+3 Crystallography
+3 Metallurgy
+3 Aerodynamics | Aeronautics | Aerospace engineering
+3 Fluid dynamics | Hydraulics
+3 Biophysics
+3 Neuropsychology
+3 Psychiatry
+3 Ophthalmology
+3 Audiology
+3 Gerontology
+3 Paediatrics | Pediatrics
+3 Engineering
+3 Cartography | Geography | Physical geography
+3 Astrobiology | Exobiology
+3 Nephrology
+4 Myrmecology
+4 Lepidopterology
+4 Dendrology
+4 Phycology
+4 Bryology
+4 Palynology
+4 Pedology | Soil science
+4 Nematology
+4 Cetology
+4 Conchology
+4 Hippology
+4 Helioseismology
+4 Rheology
+4 Tribology
+4 Dendrochronology | Tree-ring dating
+6 Selenology :: The scientific study of the Moon, named after Selene, the Greek goddess of the Moon.
+x Astrology | Horoscopes | Star signs :: That reads fortunes in the stars; astronomy is the science.
+x Numerology | Phrenology | Graphology | Palmistry | Alchemy :: Not a science, though some once thought it was.
+x Science | Ology | Experiment | Laboratory | Lab :: The deep wants a particular branch.

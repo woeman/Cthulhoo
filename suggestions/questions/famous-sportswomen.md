@@ -1,0 +1,541 @@
+# Name a famous sportswoman.
+
+Question id: `famous-sportswomen` · category: sport · source: `data/daily-more.json`
+
+Rules: Any female athlete, past or present, in any sport, by name or well-known nickname.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (509 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Serena Williams — Serena | Serina Williams | Serena Willaims
+- Cathy Freeman — Kathy Freeman | Cathy Freemen | Catherine Freeman
+- Ash Barty — Ashleigh Barty | Ashley Barty | Ash Bartie | Barty
+- Simone Biles — Simone Byles | Biles
+- Sam Kerr — Samantha Kerr | Sam Ker
+- Venus Williams — Venus
+- Ellyse Perry — Elyse Perry | Ellyse Perri | Ellise Perry
+- Dawn Fraser — Dawn Frazer
+- Ariarne Titmus — Ariane Titmus | Arianne Titmus | Arnie Titmus | Titmus
+- Emma McKeon — Emma McKeown
+
+### Tier 2: common (61)
+
+- Steffi Graf — Stephanie Graf | Steffi Graff
+- Martina Navratilova — Navratilova | Martina Navratalova
+- Billie Jean King — Billy Jean King
+- Chris Evert — Chrissie Evert | Chris Evert Lloyd
+- Margaret Court — Margaret Smith Court
+- Evonne Goolagong — Evonne Goolagong Cawley | Yvonne Goolagong
+- Maria Sharapova — Sharapova
+- Naomi Osaka — Osaka
+- Coco Gauff — Cori Gauff | Coco Gauf
+- Iga Swiatek — Swiatek
+- Aryna Sabalenka — Sabalenka
+- Emma Raducanu — Raducanu
+- Sally Pearson — Sally McLellan
+- Betty Cuthbert
+- Anna Meares — Anna Mears
+- Kaylee McKeown
+- Mollie O'Callaghan — Molly O'Callaghan
+- Leisel Jones — Liesel Jones
+- Shane Gould
+- Jessica Fox — Jess Fox
+- Lauren Jackson
+- Liz Ellis
+- Meg Lanning — Meghan Lanning
+- Alyssa Healy — Alyssa Healey
+- Mary Fowler
+- Caitlin Foord — Caitlin Ford
+- Ellie Carpenter
+- Mackenzie Arnold — Mackenzie Arnolds
+- Megan Rapinoe — Rapinoe
+- Mia Hamm
+- Alex Morgan
+- Marta — Marta Vieira da Silva
+- Alexia Putellas — Putellas
+- Aitana Bonmatí — Aitana
+- Florence Griffith Joyner — Flo-Jo
+- Jackie Joyner-Kersee
+- Allyson Felix
+- Shelly-Ann Fraser-Pryce
+- Jessica Ennis-Hill — Jessica Ennis
+- Kelly Holmes
+- Paula Radcliffe
+- Nadia Comaneci — Comaneci
+- Olga Korbut
+- Katie Ledecky — Ledecky
+- Mikaela Shiffrin — Shiffrin
+- Lindsey Vonn — Lindsay Vonn
+- Chloe Kim
+- Eileen Gu
+- Michelle Kwan
+- Danica Patrick
+- Ronda Rousey — Rhonda Rousey
+- Layne Beachley — Lane Beachley
+- Stephanie Gilmore — Steph Gilmore
+- Bethany Hamilton
+- Lydia Ko
+- Annika Sörenstam
+- Karrie Webb — Carrie Webb
+- Nelly Korda
+- Michelle Payne
+- Torah Bright
+- Dylan Alcott
+
+### Tier 3: known to fans (272)
+
+- Jayne Torvill
+- Katarina Witt
+- Sonja Henie
+- Kristi Yamaguchi
+- Tonya Harding
+- Nancy Kerrigan
+- Mary Lou Retton
+- Gabby Douglas
+- Suni Lee — Sunisa Lee
+- Rebeca Andrade
+- Larisa Latynina — Larissa Latynina
+- Wilma Rudolph
+- Babe Didrikson — Babe Zaharias
+- Fanny Blankers-Koen
+- Marjorie Jackson
+- Shirley Strickland
+- Raelene Boyle
+- Jana Pittman
+- Kelsey-Lee Barber
+- Nina Kennedy
+- Nicola Olyslagers — Nicola McDermott
+- Jessica Hull
+- Torrie Lewis
+- Arisa Trew
+- Saya Sakakibara
+- Susie O'Neill
+- Libby Trickett — Libby Lenton
+- Cate Campbell
+- Bronte Campbell
+- Stephanie Rice — Steph Rice
+- Petria Thomas
+- Lisa Curry — Lisa Curry-Kenny
+- Tracey Wickham
+- Jakara Anthony
+- Lydia Lassila
+- Alisa Camplin
+- Louise Sauvage
+- Ellie Cole
+- Madison de Rozario
+- Kristina Vogel
+- Laura Kenny — Laura Trott
+- Marianne Vos
+- Grace Brown
+- Sarah Storey
+- Ellie Simmonds
+- Tanni Grey-Thompson
+- Dina Asher-Smith
+- Katarina Johnson-Thompson
+- Keely Hodgkinson
+- Denise Lewis
+- Christine Ohuruogu
+- Sydney McLaughlin — Sydney McLaughlin-Levrone
+- Elaine Thompson-Herah — Elaine Thompson
+- Faith Kipyegon
+- Sifan Hassan
+- Yulimar Rojas
+- Caster Semenya
+- Yelena Isinbayeva — Elena Isinbaeva
+- Valerie Adams
+- Lisa Carrington
+- Sophie Pascoe
+- Zoi Sadowski-Synnott
+- Monica Seles
+- Martina Hingis
+- Justine Henin
+- Kim Clijsters
+- Lindsay Davenport
+- Jennifer Capriati
+- Arantxa Sánchez Vicario
+- Gabriela Sabatini
+- Petra Kvitová
+- Caroline Wozniacki
+- Victoria Azarenka
+- Simona Halep
+- Elena Rybakina
+- Jessica Pegula
+- Sam Stosur — Samantha Stosur
+- Jelena Dokic
+- Daria Kasatkina
+- Wendy Turnbull
+- Dianne Fromholtz
+- Lucy Bronze
+- Leah Williamson
+- Beth Mead
+- Chloe Kelly
+- Mary Earps
+- Ada Hegerberg
+- Hope Solo
+- Abby Wambach
+- Christine Sinclair
+- Birgit Prinz
+- Lydia Williams
+- Clare Polkinghorne
+- Lisa De Vanna
+- Cheryl Salisbury
+- Hayley Raso
+- Kyah Simon
+- Steph Catley
+- Katrina Gorry
+- Kyra Cooney-Cross
+- Belinda Clark
+- Beth Mooney
+- Ash Gardner — Ashleigh Gardner
+- Annabel Sutherland
+- Phoebe Litchfield
+- Cathryn Fitzpatrick
+- Rachael Haynes
+- Megan Schutt
+- Smriti Mandhana
+- Mithali Raj
+- Heather Knight
+- Charlotte Edwards
+- Nat Sciver-Brunt — Natalie Sciver
+- Sophie Devine
+- Stafanie Taylor
+- Daisy Pearce
+- Erin Phillips
+- Tayla Harris
+- Ebony Marinoff
+- Jasmine Garner
+- Monique Conti
+- Ellie Blackburn
+- Sharni Norder — Sharni Layton
+- Caitlin Bassett
+- Laura Geitz
+- Vicki Wilson
+- Gretel Bueta — Gretel Tippett
+- Jo Weston
+- Irene van Dyk
+- Liz Cambage
+- Ezi Magbegor
+- Penny Taylor
+- Michele Timms
+- Sue Bird
+- Diana Taurasi
+- Lisa Leslie
+- Candace Parker
+- Caitlin Clark
+- A'ja Wilson
+- Sheryl Swoopes
+- Maya Moore
+- Brittney Griner
+- Charlotte Caslick
+- Ellia Green
+- Portia Woodman
+- Sarah Hirini
+- Ruby Tui
+- Ilona Maher
+- Tyla Nathan-Wong
+- Kirsty Coventry
+- Missy Franklin
+- Summer McIntosh
+- Rebecca Adlington
+- Dara Torres
+- Janet Evans
+- Sarah Sjöström
+- Federica Pellegrini
+- Katinka Hosszú
+- Ye Shiwen
+- Guo Jingjing
+- Wu Minxia
+- Melissa Wu
+- Lang Ping
+- Kerri Walsh Jennings
+- Misty May-Treanor
+- Kerri Pottharst
+- Natalie Cook
+- Laila Ali
+- Nicola Adams
+- Claressa Shields
+- Katie Taylor
+- Amanda Nunes
+- Valentina Shevchenko
+- Holly Holm
+- Gina Carano
+- Paige VanZant
+- Trish Stratus
+- Becky Lynch
+- Charlotte Flair
+- Rhea Ripley
+- Tessa Virtue
+- Marit Bjørgen
+- Bonnie Blair
+- Ireen Wüst
+- Claudia Pechstein
+- Arianna Fontana
+- Janica Kostelić
+- Anja Pärson
+- Federica Brignone
+- Petra Vlhová
+- Hilary Knight
+- Manon Rhéaume
+- Carissa Moore
+- Tyler Wright
+- Sally Fitzgibbons
+- Molly Picklum
+- Pam Burridge
+- Lisa Andersen
+- Tatiana Weston-Webb
+- Caroline Marks
+- Pauline Ado
+- Marie-Philippe Poulin
+- Nancy Lopez
+- Lorena Ochoa
+- Inbee Park
+- Se Ri Pak — Pak Se-ri
+- Minjee Lee
+- Hannah Green
+- Jan Stephenson
+- Laura Davies
+- Georgia Hall
+- Michelle Wie
+- Lexi Thompson
+- Gee Chun — In Gee Chun
+- Rachael Blackmore
+- Hayley Turner
+- Julie Krone
+- Gai Waterhouse
+- Jamie Kah
+- Charlotte Dujardin
+- Zara Tindall — Zara Phillips
+- Isabell Werth
+- Mary Hanna
+- Tegla Loroupe
+- Joan Benoit
+- Grete Waitz
+- Bobbi Gibb
+- Mary Decker
+- Zola Budd
+- Brigid Kosgei
+- Tigst Assefa
+- Florence Kiplagat
+- Lornah Kiplagat
+- Brigitte McMahon
+- Emma Snowsill
+- Erin Densham
+- Lauren Parker
+- Jemima Montag
+- Eleanor Patterson
+- Nova Peris
+- Debbie Flintoff-King
+- Glynis Nunn
+- Kim Brennan — Kim Crow
+- Rechelle Hawkes
+- Alyson Annan
+- Nikki Hudson
+- Danielle Scott
+- Britt Cox — Brittany Cox
+- Lauren Mitchell
+- Georgia Godwin
+- Kathy Watt
+- Rebecca Wiasak
+- Kaarle McCulloch
+- Sara Carrigan
+- Oenone Wood
+- Amanda Spratt
+- Chloe Hosking
+- Brooke Hanson
+- Hayley Lewis
+- Samantha Riley
+- Michelle Ford
+- Lorraine Crapp
+- Mina Wylie
+- Decima Norman
+- Marlene Mathews
+- Pam Kilborn
+- Maureen Caird
+- Heather Garriock
+- Joanne Peters
+- Tal Karp
+- Julie Murray
+- Moya Dodd
+
+### Tier 4: obscure (164)
+
+- Althea Gibson
+- Suzanne Lenglen
+- Helen Wills Moody — Helen Wills
+- Maureen Connolly — Little Mo
+- Margaret Osborne duPont
+- Pauline Betz
+- Virginia Wade
+- Sue Barker
+- Ann Jones
+- Tracy Austin
+- Hana Mandlíková
+- Pam Shriver
+- Mary Pierce
+- Conchita Martínez
+- Jana Novotná
+- Amélie Mauresmo
+- Svetlana Kuznetsova
+- Ana Ivanovic
+- Jelena Janković
+- Li Na
+- Angelique Kerber
+- Garbiñe Muguruza
+- Sloane Stephens
+- Bianca Andreescu
+- Ons Jabeur
+- Barbora Krejčíková
+- Markéta Vondroušová
+- Jasmine Paolini
+- Zheng Qinwen
+- Daria Saville — Daria Gavrilova
+- Ajla Tomljanović
+- Casey Dellacqua
+- Kerry Melville Reid
+- Lesley Turner Bowrey
+- Nancye Wynne Bolton
+- Daphne Akhurst
+- Thelma Coyne Long
+- Judy Tegart Dalton
+- Rennae Stubbs
+- Alicia Molik
+- Brandi Chastain
+- Julie Foudy
+- Kristine Lilly
+- Carli Lloyd
+- Tobin Heath
+- Lindsey Horan
+- Sophia Smith
+- Trinity Rodman
+- Sun Wen
+- Homare Sawa
+- Sam Mewis
+- Nadine Angerer
+- Dzsenifer Marozsán
+- Pernille Harder
+- Vivianne Miedema
+- Lieke Martens
+- Wendie Renard
+- Eugénie Le Sommer
+- Kadidiatou Diani
+- Fridolina Rolfö
+- Caroline Graham Hansen
+- Ellen White
+- Kelly Smith
+- Fara Williams
+- Jill Scott
+- Alessia Russo
+- Lauren James
+- Lauren Hemp
+- Millie Bright
+- Rachel Daly
+- Kristie Mewis
+- Emily van Egmond
+- Alanna Kennedy
+- Tameka Yallop
+- Clare Hunt
+- Cortnee Vine
+- Amy Sayer
+- Sarina Bolden
+- Ali Riley
+- Barbra Banda
+- Asisat Oshoala
+- Linda Caicedo
+- Salma Paralluelo
+- Olga Carmona
+- Jenni Hermoso
+- Karen Rolton
+- Lisa Sthalekar
+- Jess Jonassen
+- Tahlia McGrath
+- Georgia Wareham
+- Darcie Brown
+- Alana King
+- Grace Harris
+- Jess Duffin
+- Elyse Villani
+- Shelley Nitschke
+- Sarah Taylor
+- Katherine Brunt
+- Anya Shrubsole
+- Sophie Ecclestone
+- Tammy Beaumont
+- Danni Wyatt
+- Amy Jones
+- Suzie Bates
+- Amelia Kerr
+- Harmanpreet Kaur
+- Jhulan Goswami
+- Shafali Verma
+- Deepti Sharma
+- Marizanne Kapp
+- Dane van Niekerk
+- Laura Wolvaardt
+- Shabnim Ismail
+- Hayley Matthews
+- Deandra Dottin
+- Chamari Athapaththu
+- Bismah Maroof
+- Nida Dar
+- Rachael Heyhoe Flint
+- Enid Bakewell
+- Betty Wilson
+- Belinda Haggett
+- Jenny Borlase
+- Shelley O'Donnell
+- Sharelle McMahon
+- Natalie Medhurst
+- Kim Green
+- Catherine Cox
+- Bianca Chatfield
+- Paige Hadley
+- Liz Watson
+- Courtney Bruce
+- Steph Wood
+- Kiera Austin
+- Sarah Klau
+- Cara Koenen
+- Maria Folau
+- Laura Langman
+- Casey Kopua
+- Jhaniele Fowler
+- Geva Mentor
+- Jade Clarke
+- Serena Guthrie
+- Helen Housby
+- Romelda Aiken
+- Joanne Harten
+- Moana Hope — Mo Hope
+- Darcy Vescio
+- Chelsea Randall
+- Kerryn Harrington
+- Madison Prespakis — Maddy Prespakis
+- Tyla Hanks
+- Kate Hore
+- Emma Kearney
+- Karen Paxman
+- Brianna Davey — Bri Davey
+- Libby Birch
+- Lauren Arnell
+- Sabrina Frederick
+- Katie Brennan
+- Brooke Lochland
+- Kaitlyn Ashmore
+- Alyce Parker
+- Maggie Fitzgerald — Jess Bhamra
+
+### Tier 6: rare jackpots (2)
+
+- Fanny Durack
+- Kathrine Switzer
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Sportswoman | Athlete | Champion | Netballer | Cricketer | Tennis player | Footballer — "Which sportswoman? The deep wants her name."

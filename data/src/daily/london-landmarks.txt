@@ -1,0 +1,111 @@
+id: london-landmarks
+text: Name a famous landmark or sight in London.
+category: geography
+flavor: The Thames runs brown and patient past a thousand years of stone. It has swallowed crowns before.
+rules: Any famous building, statue, museum, park, street, bridge, market, stadium or sight in Greater London.
+---
+1 Big Ben | Elizabeth Tower | Clock Tower | Big Benn
+1 Tower of London | The Tower | Tower of Londen | Crown Jewels | Beefeaters | Ravens
+1 Tower Bridge | Towerbridge
+1 London Eye | Millennium Wheel | Millenium Wheel | The Eye
+1 Buckingham Palace | Buckingham | Buck Palace | Buckingam Palace | Changing of the Guard
+1 Westminster Abbey | Westminister Abbey
+1 Houses of Parliament | Palace of Westminster | Parliament | Westminster
+1 St Paul's Cathedral | St Pauls | Saint Paul's Cathedral | St Paul's | St Pauls Cathedral
+1 Trafalgar Square | Trafalger Square | Nelson's Column | Nelsons Column
+1 Piccadilly Circus | Picadilly Circus | Piccadily Circus | Eros statue
+2 The Shard | Shard | Shard of Glass
+2 The Gherkin | Gherkin | 30 St Mary Axe | Gerkin
+2 British Museum | Rosetta Stone
+2 Natural History Museum | Dippy | Hope the whale
+2 Science Museum
+2 Victoria and Albert Museum | V&A | V and A | Victoria & Albert Museum
+2 Tate Modern | Tate Britain | Tate | Tate Gallery
+2 National Gallery | National Portrait Gallery
+2 Hyde Park | Speakers' Corner | Speakers Corner | Serpentine | Diana Memorial Fountain
+2 Kensington Palace | Kensington Gardens | Peter Pan statue | Albert Memorial
+2 Westminster Bridge | Westminster Bridge Road
+2 London Bridge
+2 Millennium Bridge | Wobbly Bridge | Millenium Bridge
+2 River Thames | Thames | The Thames | Tems | Thames River
+2 Covent Garden | Covent Gardens | Royal Opera House
+2 Camden Market | Camden | Camden Town | Camden Lock
+2 Borough Market | Borough
+2 Shakespeare's Globe | Globe Theatre | The Globe | Shakespeares Globe
+2 Royal Albert Hall | Albert Hall
+2 The O2 | O2 Arena | Millennium Dome | Millenium Dome | The Dome
+2 Wembley Stadium | Wembley | Wembley Arch
+2 Lord's | Lords | Lord's Cricket Ground | Home of Cricket
+2 Wimbledon | All England Club | Centre Court
+2 Kew Gardens | Kew | Royal Botanic Gardens Kew
+2 Greenwich | Royal Observatory | Prime Meridian | Greenwich Meridian | Greenwich Mean Time | Cutty Sark
+2 Harrods | Harrod's
+2 Oxford Street | Oxford St | Regent Street | Regent St | Bond Street
+2 Abbey Road | Abbey Road crossing | Abbey Road Studios
+2 Madame Tussauds | Madame Tussaud's | Madam Tussauds | Wax museum | Madame Toussauds
+2 Baker Street | 221B Baker Street | Sherlock Holmes Museum
+2 Downing Street | 10 Downing Street | Number 10 | No. 10
+2 Whitehall | Horse Guards Parade | Horse Guards | Cenotaph
+2 Marble Arch | Wellington Arch
+2 Leicester Square | Lester Square | Leicester Sq
+2 Soho | Chinatown | China Town
+2 Notting Hill | Portobello Road | Portobello Market | Notting Hill Carnival
+2 Carnaby Street | Carnaby St
+2 Regent's Park | Regents Park | London Zoo | ZSL London Zoo | Primrose Hill
+2 St James's Park | St James Park | Green Park | The Mall
+2 Battersea Power Station | Battersea | Battersea Park
+2 King's Cross | Kings Cross | Platform 9¾ | Platform 9 3/4 | Platform Nine and Three Quarters | St Pancras | St Pancras station
+2 HMS Belfast
+2 London Underground | The Tube | Tube | Underground
+2 Red phone box | Phone box | Red bus | Double-decker bus | Black cab | Routemaster
+3 Walkie-Talkie | 20 Fenchurch Street | Sky Garden | Walkie Talkie
+3 Cheesegrater | Leadenhall Building | The Cheesegrater
+3 BT Tower | Post Office Tower | Telecom Tower
+3 Churchill War Rooms | Cabinet War Rooms | Imperial War Museum | IWM
+3 The Monument | Monument to the Great Fire of London | Monument
+3 Somerset House | Courtauld Gallery | Courtauld
+3 Southbank Centre | South Bank | Southbank | Royal Festival Hall | National Theatre
+3 Emirates Stadium | Highbury
+3 Stamford Bridge | Craven Cottage | Tottenham Hotspur Stadium | White Hart Lane | London Stadium | Selhurst Park
+3 Twickenham | Twickenham Stadium | The Oval | Kia Oval | Oval
+3 Hampton Court Palace | Hampton Court | Hampton Court maze
+3 Hampstead Heath | Hampstead | Parliament Hill | Kenwood House
+3 Highgate Cemetery | Highgate
+3 Liberty | Liberty London | Fortnum & Mason | Fortnum and Mason | Selfridges | Hamleys
+3 Burlington Arcade | Savile Row | Jermyn Street
+3 Royal Exchange | Bank of England | Mansion House | The City | City of London
+3 Guildhall | Leadenhall Market | Smithfield Market
+3 Canary Wharf | One Canada Square | Docklands
+3 Southwark Cathedral | Westminster Cathedral | Temple Church
+3 Clarence House | St James's Palace | Lancaster House
+3 Royal Albert Dock | ExCeL | ExCeL London | Emirates Air Line | IFS Cloud Cable Car | Cable car
+3 Olympic Park | Queen Elizabeth Olympic Park | ArcelorMittal Orbit | Orbit | Stratford
+3 Shoreditch | Brick Lane | Columbia Road | Spitalfields | Spitalfields Market
+3 Little Venice | Regent's Canal | Regents Canal
+3 Tower Hill | St Katharine Docks
+3 Sherlock Holmes pub | Ye Olde Cheshire Cheese | The George Inn
+3 Old Bailey | Royal Courts of Justice
+3 Sir John Soane's Museum | Soane Museum | Wallace Collection | Dennis Severs' House
+3 Museum of London | London Transport Museum | Design Museum
+3 Horniman Museum | Dulwich Picture Gallery
+3 Richmond Park | Richmond | Bushy Park | Greenwich Park
+3 Crystal Palace | Crystal Palace dinosaurs | Crystal Palace Park
+3 Eltham Palace | Apsley House | Banqueting House
+3 Seven Dials | Neal's Yard | Neals Yard
+4 Thames Barrier
+4 Postman's Park
+4 Leake Street | Graffiti Tunnel | Leake Street Tunnel
+4 Cleopatra's Needle | Cleopatras Needle
+4 Battle of Britain Monument | Animals in War Memorial
+4 Fourth Plinth | 4th Plinth
+4 Kyoto Garden | Holland Park
+4 Brompton Cemetery | Kensal Green Cemetery
+4 Wellcome Collection
+3 Admiralty Arch
+5 Seven Noses of Soho | Admiralty Arch nose | Noses of Soho
+6 London Stone :: A battered lump of limestone on Cannon Street, of unknown age; legend says London will stand only as long as it survives.
+2~ Windsor Castle | Windsor :: Out in Berkshire, not London, but the royals commute. The deep lets it pass.
+x Eiffel Tower | Arc de Triomphe | Louvre :: That one is in Paris.
+x Edinburgh Castle | Stonehenge | Bath | Oxford :: A famous English or Scottish sight, but not in London.
+x Statue of Liberty | Empire State Building :: That one is in New York.
+x London | England | UK | Britain | Landmark | Queen | King :: The deep wants a sight in London by name.

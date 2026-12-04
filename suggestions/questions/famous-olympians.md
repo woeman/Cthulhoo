@@ -1,0 +1,474 @@
+# Name a famous Olympian.
+
+Question id: `famous-olympians` · category: sport · source: `data/daily-more.json`
+
+Rules: Any athlete who has competed at a Summer or Winter Olympic or Paralympic Games, by name or famous nickname.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (441 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Usain Bolt — Bolt | Usian Bolt | Usain Bolte | Lightning Bolt
+- Michael Phelps — Phelps | Micheal Phelps | Michael Phelphs
+- Cathy Freeman — Freeman | Kathy Freeman | Cathy Freemen | Catherine Freeman
+- Ian Thorpe — Thorpe | Thorpie | Thorpedo | Ian Thorp
+- Simone Biles — Biles | Simone Byles
+- Carl Lewis — Carl Louis
+- Jesse Owens — Owens | Jessie Owens | Jesse Owen
+- Nadia Comaneci — Comaneci | Nadia Comanechi | Nadia
+- Dawn Fraser — Dawn Frazer
+- Ariarne Titmus — Titmus | Ariane Titmus | Arianne Titmus | Arnie Titmus
+
+### Tier 2: common (39)
+
+- Emma McKeon — Emma McKeown
+- Kaylee McKeown — Kayley McKeown
+- Mollie O'Callaghan — Molly O'Callaghan
+- Grant Hackett — Hackett
+- Kieren Perkins — Kieran Perkins | Perkins
+- Leisel Jones — Liesel Jones | Leisel Jone
+- Stephanie Rice — Steph Rice
+- Sally Pearson — Sally McLellan
+- Betty Cuthbert — Cuthbert | The Golden Girl
+- Shane Gould — Shane Goold
+- Herb Elliott — Herb Elliot
+- Steve Hooker
+- Anna Meares — Anna Mears | Meares
+- Kurt Fearnley — Fearnley
+- Louise Sauvage — Sauvage
+- Jessica Fox — Jess Fox | Jessica Foxx
+- Steven Bradbury — Steve Bradbury | Bradbury
+- Mark Spitz — Mark Spits
+- Katie Ledecky — Ledecky | Katy Ledecky
+- Florence Griffith Joyner — Flo-Jo
+- Mo Farah — Farah | Mohamed Farah | Sir Mo Farah
+- Jessica Ennis — Jessica Ennis-Hill | Jess Ennis
+- Steve Redgrave — Sir Steve Redgrave | Steven Redgrave
+- Chris Hoy — Sir Chris Hoy
+- Tom Daley — Tom Daly
+- Sebastian Coe — Seb Coe | Lord Coe
+- Eric Liddell — Eric Liddel
+- Michael Johnson
+- Bob Beamon — Beamon
+- Shelly-Ann Fraser-Pryce — Fraser-Pryce
+- Armand Duplantis — Mondo Duplantis | Mondo
+- Eliud Kipchoge — Kipchoge
+- Muhammad Ali — Cassius Clay | Mohammed Ali
+- Olga Korbut — Korbut
+- Shaun White — The Flying Tomato
+- Lindsey Vonn — Vonn | Lindsay Vonn
+- Torvill and Dean — Jayne Torvill | Christopher Dean
+- Eddie the Eagle — Eddie Edwards | Michael Edwards | Eddie The Eagle Edwards
+- Michael Jordan
+
+### Tier 3: known to fans (187)
+
+- Ellie Cole
+- Keegan Palmer
+- Arisa Trew
+- Nina Kennedy
+- Saya Sakakibara
+- Torrie Lewis
+- Matthew Mitcham — Matt Mitcham
+- Torah Bright — Tora Bright
+- Lydia Lassila
+- Jakara Anthony
+- Britt Cox
+- Jackie Joyner-Kersee
+- Kelly Holmes — Dame Kelly Holmes
+- Bradley Wiggins — Wiggo | Brad Wiggins
+- Laura Kenny — Laura Trott
+- Jason Kenny
+- Daley Thompson — Daley Thomson
+- Steve Ovett
+- Paula Radcliffe
+- Mary Peters
+- Harold Abrahams
+- Edwin Moses
+- Dick Fosbury — Fosbury
+- Greg Louganis — Louganis
+- Allyson Felix
+- Elaine Thompson-Herah — Elaine Thompson
+- Yohan Blake
+- Asafa Powell
+- Justin Gatlin
+- Noah Lyles
+- Sydney McLaughlin — Sydney McLaughlin-Levrone
+- Sergey Bubka — Sergei Bubka | Bubka
+- Haile Gebrselassie — Gebrselassie
+- Abebe Bikila — Bikila
+- David Rudisha — Rudisha
+- Faith Kipyegon — Kipyegon
+- Emil Zatopek — Zatopek
+- Paavo Nurmi — Nurmi
+- Jim Thorpe
+- Larisa Latynina — Larissa Latynina | Latynina
+- Mary Lou Retton — Retton
+- Gabby Douglas
+- Suni Lee — Sunisa Lee
+- Rebeca Andrade
+- Kohei Uchimura — Uchimura
+- Ryan Lochte — Lochte
+- Caeleb Dressel — Caleb Dressel | Dressel
+- Leon Marchand — Marchand
+- Adam Peaty — Peaty
+- Summer McIntosh
+- Missy Franklin
+- Rebecca Adlington
+- Dara Torres
+- Chloe Kim
+- Eileen Gu — Gu Ailing
+- Mikaela Shiffrin — Shiffrin | Mikayla Shiffrin
+- Marit Bjørgen
+- Ole Einar Bjørndalen
+- Eric Heiden
+- Apolo Ohno — Apolo Anton Ohno
+- Michelle Kwan
+- Katarina Witt
+- Yuzuru Hanyu — Hanyu
+- Kim Yuna — Yuna Kim
+- Serena Williams
+- Venus Williams
+- Andy Murray
+- Rafael Nadal — Rafa Nadal
+- Novak Djokovic — Djokovic
+- LeBron James
+- Kobe Bryant
+- Magic Johnson
+- Larry Bird
+- Patty Mills
+- Lauren Jackson
+- Sam Kerr
+- Lionel Messi — Messi
+- Neymar
+- Ash Barty — Ashleigh Barty
+- Duke Kahanamoku — Duke Kahanamuku
+- Johnny Weissmuller — Johnny Weismuller
+- Fanny Blankers-Koen
+- Babe Didrikson — Babe Zaharias | Mildred Didrikson
+- Wilma Rudolph
+- Bob Mathias
+- Rafer Johnson
+- Bruce Jenner — Caitlyn Jenner
+- Lasse Virén
+- Alberto Juantorena
+- Kip Keino — Kipchoge Keino
+- Hicham El Guerrouj — El Guerrouj
+- Kenenisa Bekele — Bekele
+- Tirunesh Dibaba
+- Derartu Tulu
+- Marie-José Pérec
+- Cathy Rigby
+- Shirley Strickland — Shirley Strickland de la Hunty
+- Marjorie Jackson — The Lithgow Flash
+- Raelene Boyle
+- Ron Clarke
+- John Landy
+- Debbie Flintoff-King
+- Jana Pittman — Jana Rawlinson
+- Jared Tallent
+- Kelsey-Lee Barber — Kelsey-Lee Roberts
+- Eleanor Patterson
+- Peter Bol
+- Nicola Olyslagers — Nicola McDermott
+- Murray Rose
+- Matt Biondi
+- John Konrads
+- Ilsa Konrads
+- Michael Klim
+- Susie O'Neill — Madame Butterfly
+- Libby Trickett — Libby Lenton
+- Cate Campbell
+- Bronte Campbell
+- Kyle Chalmers — Chalmers
+- Mack Horton
+- Elijah Winnington
+- Petria Thomas
+- Jodie Henry
+- Brooke Hanson
+- Lauren Burns
+- Russell Mark
+- Michael Diamond
+- Suzy Balogh
+- Catherine Skinner
+- Malcolm Page
+- Tom Slingsby
+- Mathew Belcher — Matthew Belcher | Mat Belcher
+- Kim Brennan — Kim Crow
+- James Tomkins
+- Drew Ginn
+- Noemie Fox
+- Ky Hurst
+- Ken Wallace
+- Matt Wearn
+- Sam Stosur
+- Todd Woodbridge
+- Mark Woodforde
+- Kristina Vogel
+- Logan Martin
+- Kai Sakakibara
+- Jade Edmistone
+- Alisa Camplin
+- Dale Begg-Smith
+- Scotty James — Scott James
+- Danielle Scott
+- Chumpy Pullin — Alex Pullin
+- Madison de Rozario
+- Dylan Alcott
+- Matt Cowdrey — Matthew Cowdrey
+- Jacqueline Freney
+- Siobhan Paton
+- Tim Sullivan
+- Curtis McGrath
+- Daniel Fitzgibbon
+- Ben Ainslie — Sir Ben Ainslie
+- Matthew Pinsent — Matt Pinsent
+- Tanni Grey-Thompson
+- Ellie Simmonds
+- Sarah Storey — Dame Sarah Storey
+- David Weir
+- Jonnie Peacock
+- Oscar Pistorius
+- Denise Lewis
+- Linford Christie
+- Sally Gunnell
+- Christine Ohuruogu
+- Greg Rutherford
+- Max Whitlock
+- Nicola Adams
+- Charlotte Dujardin
+- Lizzy Yarnold
+- Amy Williams
+- Jonathan Edwards
+- Mark Todd
+- Valerie Adams
+- Hamish Bond — Eric Murray
+- Peter Snell
+- Jack Lovelock
+- Ian Ferguson
+- Danyon Loader
+- Zoi Sadowski-Synnott
+- Sophie Pascoe
+- Lisa Carrington
+
+### Tier 4: obscure (203)
+
+- Birgit Fischer
+- Reiner Klimke
+- Isabell Werth
+- Hubert Raudaschl
+- Aladár Gerevich
+- Edoardo Mangiarotti
+- Valentina Vezzali
+- Ray Ewry
+- Alfred Oerter — Al Oerter
+- Carl Schuhmann
+- Dorando Pietri
+- Alain Mimoun
+- Vera Čáslavská
+- Nikolai Andrianov
+- Boris Shakhlin
+- Takashi Ono
+- Sawao Kato
+- Li Ning
+- Lang Ping
+- Guo Jingjing
+- Wu Minxia
+- Liu Xiang
+- Sun Yang
+- Zhang Yining
+- Ma Long
+- Fan Zhendong
+- Lin Dan
+- Lee Chong Wei
+- Viktor Ahn — Ahn Hyun-soo
+- Wang Meng
+- Arianna Fontana
+- Claudia Pechstein
+- Bonnie Blair
+- Dan Jansen
+- Ireen Wüst
+- Sven Kramer
+- Kjetil André Aamodt
+- Jean-Claude Killy
+- Toni Sailer
+- Alberto Tomba
+- Hermann Maier
+- Janica Kostelić
+- Bjørn Dæhlie
+- Sonja Henie
+- Dick Button
+- Peggy Fleming
+- Dorothy Hamill
+- Scott Hamilton
+- Brian Boitano
+- Kristi Yamaguchi
+- Tara Lipinski
+- Nancy Kerrigan
+- Tonya Harding
+- Evgeni Plushenko — Yevgeny Plushenko
+- Alina Zagitova
+- Nathan Chen
+- Matti Nykänen
+- Simon Ammann
+- Teddy Riner
+- Aleksandr Karelin — Alexander Karelin
+- Mijaín López
+- Naim Süleymanoğlu
+- Lasha Talakhadze
+- Kerri Walsh Jennings
+- Misty May-Treanor
+- Karch Kiraly
+- Kosuke Kitajima
+- Pieter van den Hoogenband
+- Alexander Popov
+- Krisztina Egerszegi
+- Janet Evans
+- Inge de Bruijn
+- Sarah Sjöström
+- Kristin Otto
+- Aaron Peirsol
+- Natalie Coughlin
+- Federica Pellegrini
+- Ariana Kukors
+- Paul Biedermann
+- Florent Manaudou
+- Ye Shiwen
+- Zhang Yufei
+- Pan Zhanle
+- Ruta Meilutyte
+- Katinka Hosszú
+- Daniel Gyurta
+- Kristóf Milák
+- Wayde van Niekerk
+- Kirani James
+- Jakob Ingebrigtsen
+- Joshua Cheptegei
+- Sifan Hassan
+- Almaz Ayana
+- Genzebe Dibaba
+- Caster Semenya
+- Christian Taylor
+- Yulimar Rojas
+- Mariya Lasitskene
+- Javier Sotomayor
+- Gianmarco Tamberi
+- Mutaz Barshim
+- Jan Železný
+- Ashton Eaton
+- Kevin Mayer
+- Karsten Warholm
+- Femke Bol
+- Ryan Crouser
+- Renaud Lavillenie
+- Yelena Isinbayeva — Elena Isinbaeva
+- Stacy Dragila
+- Tim Henman
+- Steffi Graf
+- Andre Agassi
+- Elena Dementieva
+- Belinda Bencic
+- Zheng Qinwen
+- Manon Brunet
+- Tamás Darnyi
+- Kim Rhode
+- Cristiano Ronaldo
+- Tom Kiely
+- Oscar Swahn
+- Tadahiro Nomura
+- Fanny Durack
+- Mina Wylie
+- Frank Beaurepaire
+- Andrew Boy Charlton — Boy Charlton
+- Bobby Pearce
+- Dunc Gray
+- John Devitt
+- David Theile
+- Kevin Berry
+- Lorraine Crapp
+- Bill Roycroft
+- Ralph Doubell
+- Michael Wenden
+- Beverley Whitfield
+- Gail Neall
+- Brad Cooper
+- Stephen Holland
+- Mark Tonelli
+- Michelle Ford
+- Dean Lukin
+- Jon Sieben
+- Duncan Armstrong
+- Hayley Lewis
+- Samantha Riley
+- Kathy Watt
+- Shane Kelly
+- Lisa Forrest
+- Tracey Wickham
+- Mark Stockwell
+- Glynis Nunn
+- Kerri Pottharst
+- Natalie Cook
+- Mariah Williams
+- Tatyana Grigorieva
+- Nathan Deakes
+- Craig Mottram
+- Bridie Kean
+- Rechelle Hawkes
+- Alyson Annan
+- Ric Charlesworth
+- Jamie Dwyer
+- Nova Peris
+- Patrick Johnson
+- John Steffensen
+- Mitchell Watt
+- Fabrice Lapierre
+- Dani Samuels
+- Alana Boyd
+- Brooke Stratton
+- Rohan Browning
+- Jemima Montag
+- Ash Moloney
+- Matthew Denny
+- Jessica Hull
+- Genevieve Gregson
+- Stewart McSweyn
+- Lauren Parker
+- Maddison Keeney
+- Melissa Wu
+- Leith Brodie
+- Duncan Free
+- Cameron Meyer
+- Rohan Dennis
+- Matthew Richardson
+- Grace Brown
+- Kaarle McCulloch
+- Sara Carrigan
+- Lauren Mitchell
+- Georgia Godwin
+- Mary Hanna
+- Andrew Hoy
+- Shane Rose
+- Chris Burton
+- Emma Booth
+- Ellie Pashley
+- Sam Fricker
+- Ellia Green
+- Charlotte Caslick
+- Emma Tonegato
+- Rocky Balboa — Ricky Bobby | Cool Runnings
+
+### Tier 6: rare jackpots (2)
+
+- Spiridon Louis
+- Edwin Flack
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Olympics | Olympian | Athlete | Gold medal | Torch | Mascot | Zeus — "Which Olympian? The deep wants a name."
+- Hercules | Achilles — "A hero of Greek legend, not an Olympian athlete."

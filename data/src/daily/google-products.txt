@@ -1,0 +1,126 @@
+id: google-products
+text: Name a product, app or service made by Google.
+category: misc
+flavor: Ask the search bar anything. Down here it answers questions no one typed.
+rules: Any app, device, website or service made or owned by Google, past or present, including YouTube and Android.
+---
+1 Google Search | Search | Google search engine | Googling
+1 YouTube | You Tube | Youtube | Utube
+1 Gmail | G mail | Google Mail | Gmale
+1 Google Maps | Maps | Google map | Googlemaps
+1 Chrome | Google Chrome | Chrome browser | Crome
+1 Android | Andriod | Android phone
+1 Google Drive | Drive | GDrive
+1 Google Docs | Docs | Google Doc
+1 Pixel | Google Pixel | Pixel phone | Pixels
+1 Google Translate | Translate | Google Translator
+2 Google Sheets | Sheets
+2 Google Slides | Slides
+2 Google Forms | Forms
+2 Google Classroom | Classroom
+2 Google Meet | Meet | Hangouts Meet
+2 Google Calendar | Calendar | GCal
+2 Google Photos | Photos
+2 Google Earth | Earth
+2 Street View | Google Street View | Streetview
+2 Google Play | Play Store | Google Play Store
+2 Google Home | Home | Google Nest | Nest | Nest Hub | Nest thermostat | Nest doorbell | Nest Mini
+2 Google Assistant | Hey Google | OK Google | Assistant
+2 Gemini | Google Gemini | Bard
+2 Chromebook | Chrome book | Chromebooks
+2 Chromecast | Chrome cast
+2 Fitbit | Fit bit
+2 Pixel Watch | Google Watch
+2 Pixel Buds | Google earbuds
+2 Google Keep | Keep
+2 Google Lens | Lens
+2 Google News | News
+3 Google Scholar | Scholar
+2 Google Books | Books
+2 Google Flights | Flights
+2 Google Pay | GPay | Google Wallet | Wallet | Android Pay
+3 Google Fit | Fit
+2 Google Chat | Chat | Hangouts | Google Hangouts | Google Talk | GTalk
+3 Google Voice | Voice
+3 Google Sites | Sites
+3 Google Analytics | Analytics
+3 Google Ads | AdWords | Google AdWords | AdSense | Google AdSense
+3 Google Trends | Trends
+3 Google Alerts | Alerts
+3 Google Workspace | G Suite | GSuite
+3 Google Cloud | Cloud | Google Cloud Platform | GCP
+3 Google Fonts | Fonts
+2 Google Images | Image search
+2 Google Shopping | Shopping
+3 Google Finance | Finance
+3 Google Arts & Culture | Arts and Culture
+2 Google Doodle | Doodles | Doodle
+3 Google Sky | Google Moon | Google Mars
+3 Google Authenticator | Authenticator
+3 Google Family Link | Family Link
+2 YouTube Music | YT Music | Google Play Music
+2 YouTube Kids
+2 YouTube Premium | YouTube Red
+2 YouTube TV
+2 YouTube Shorts | Shorts
+2 Waze
+3 Google Glass | Glass
+3 Google Stadia | Stadia
+3 Google+ | Google Plus | G+
+3 Google Reader | Reader
+3 Google Wave | Wave
+3 Picasa
+3 Orkut
+3 Google Buzz | Buzz
+3 Google Allo | Allo
+3 Google Inbox | Inbox
+3 Nexus | Nexus 7 | Nexus phone | Nexus One
+3 Daydream | Google Daydream | Cardboard | Google Cardboard
+2 Google Play Movies | Google TV | Google TV Streamer
+3 Blogger | Blogspot
+3 Google Groups | Groups
+3 Google Contacts | Contacts
+3 Google Tasks | Tasks
+3 Google Jamboard | Jamboard
+3 Google Safe Search | SafeSearch
+3 Google Password Manager | Password Manager
+3 Google One
+3 Google Fiber | Fiber | Google Fibre
+3 Google Fi | Project Fi
+3 Google Takeout | Takeout
+3 Google Public DNS
+3 Google Colab | Colab
+3 Google AI Studio | AI Studio
+3 NotebookLM | Notebook LM
+3 Gboard | G board | Google Keyboard
+3 Google Messages | Messages | Android Messages
+3 Google Phone | Phone app
+3 Google Recorder | Recorder
+3 Google Camera | Pixel Camera
+3 Snapseed
+3 Google Sketchup | SketchUp | Sketchup
+3 Google Desktop
+3 Google Toolbar | Toolbar
+3 Google Video
+3 Google Health
+3 Google Code | Google Code Jam | Code Jam
+3 Google Summer of Code
+3 Go programming language | Golang
+3 Dart | Dart language
+3 Flutter
+3 TensorFlow | Tensor Flow
+3 Angular | AngularJS
+3 Firebase
+3 Chromium | Chrome OS | ChromeOS | Chromium OS
+3 Wear OS | Android Wear
+3 Android Auto
+3 Android TV
+3 Waymo
+3 DeepMind | Google DeepMind
+3 AlphaGo | Alpha Go
+3 AlphaFold | Alpha Fold
+3 Google Flu Trends
+3 Google Books Ngram Viewer | Ngram Viewer | Ngram
+2 Google Dinosaur Game | Chrome Dino | Dinosaur game | T-Rex game | Dino game | No internet game
+6 Google Answers :: From 2002 to 2006 Google ran a paid question service: you set a price from $2 to $200 and a vetted researcher dug up the answer.
+x Facebook | Instagram | Bing | iPhone | Windows :: Big tech, but made by one of Google's rivals.
