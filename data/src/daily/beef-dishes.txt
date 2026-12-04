@@ -1,0 +1,181 @@
+id: beef-dishes
+text: Name a dish made with beef.
+category: food
+flavor: Something large is simmering in a pot down here. It has been on the stove for a hundred years.
+rules: Any dish from any cuisine where beef is a main ingredient, including steak, mince, roasts and stews.
+---
+1 Steak | Steaks | Beef steak | Steak and chips | Steak and veg | Stake
+1 Roast beef | Beef roast | Roast beef dinner | Rost beef
+1 Hamburger | Burger | Beef burger | Cheeseburger | Hamburgers | Burgers | Cheese burger
+1 Spaghetti bolognese | Spag bol | Spaghetti bolognaise | Bolognese | Bolognaise | Spag bog
+1 Lasagne | Lasagna | Lasange | Beef lasagne
+1 Beef stroganoff | Stroganoff | Beef stroganov | Stroganof
+1 Beef Wellington | Wellington | Beef wellington | Beef welington
+1 Corned beef | Corned silverside | Silverside | Corn beef
+1 Beef stew | Stew | Irish beef stew | Beef casserole | Casserole
+1 Meat pie | Beef pie | Pie | Steak pie | Mince pie | Pie floater
+2 Meatballs | Meatball | Beef meatballs | Spaghetti and meatballs | Swedish meatballs
+2 Chilli con carne | Chili con carne | Chilli | Chili | Beef chilli
+2 Tacos | Taco | Beef tacos
+2 Burritos | Burrito | Beef burrito
+2 Nachos | Beef nachos
+2 Cottage pie | Shepherd's pie | Shepherds pie
+2 Beef curry | Beef massaman | Massaman curry | Massaman | Beef madras | Beef vindaloo
+2 Beef rendang | Rendang
+2 Pho | Pho bo | Beef pho | Phở | Vietnamese beef noodle soup
+2 Bulgogi | Korean beef | Korean barbecue beef
+2 Beef and black bean | Black bean beef | Beef in black bean sauce
+2 Mongolian beef
+2 Beef and broccoli | Beef with broccoli
+2 Sweet and sour beef
+2 Beef stir-fry | Beef stir fry | Stir-fried beef
+2 Beef satay | Satay beef
+2 Teriyaki beef | Beef teriyaki
+2 Beef bourguignon | Boeuf bourguignon | Beef burgundy | Bourguignon
+2 Goulash | Hungarian goulash | Gulyás
+2 Pot roast | Pot-roast
+2 Brisket | Smoked brisket | Beef brisket | Texas brisket
+2 Beef ribs | Short ribs | Braised short ribs | Beef short ribs
+2 Oxtail stew | Oxtail | Oxtail soup
+2 Steak and kidney pie | Steak and kidney pudding | Steak and kidney
+2 Steak sandwich | Steak sanga | Steak sandwiches
+2 Philly cheesesteak | Cheesesteak | Philly cheese steak | Philly steak
+2 Fajitas | Beef fajitas | Steak fajitas | Fajita
+2 Beef jerky | Jerky
+2 Biltong
+2 Carpaccio | Beef carpaccio
+2 Steak tartare | Beef tartare | Tartare
+2 Rissoles | Rissole
+2 Meatloaf | Meat loaf
+2 Beef kebab | Beef skewers | Beef kebabs
+2 Kofta | Koftas | Beef kofta | Kofte
+2 Steak Diane | Diane steak
+2 Pepper steak | Steak au poivre | Peppered steak
+2 T-bone steak | T-bone | Rump steak | Sirloin steak | Scotch fillet | Eye fillet | Rib eye
+3 Filet mignon | Fillet mignon
+3 Chateaubriand
+3 Beef schnitzel | Beef schnitty | Beef parmigiana | Beef parmi
+3 Roast dinner | Sunday roast | Yorkshire pudding and roast beef
+3 Pastrami | Pastrami sandwich | Reuben | Reuben sandwich
+3 Salt beef | Salt beef bagel
+3 Beef noodle soup | Taiwanese beef noodle soup | Beef noodles
+3 Sukiyaki
+3 Shabu-shabu | Shabu shabu
+3 Gyudon | Beef bowl | Beef rice bowl
+3 Yakiniku
+3 Beef tataki | Tataki
+3 Wagyu steak | Wagyu | Wagyu beef
+3 Korean short ribs | Galbi | Kalbi | LA galbi
+3 Bibimbap | Beef bibimbap
+3 Japchae
+3 Thai beef salad | Yum nua | Beef salad
+3 Weeping tiger | Crying tiger | Suea rong hai
+3 Beef larb | Larb nua
+3 Lok lak | Beef lok lak
+3 Bo kho | Vietnamese beef stew
+3 Bo luc lac | Shaking beef
+3 Bun bo Hue | Bún bò Huế
+3 Nihari | Beef nihari
+3 Keema | Keema curry | Beef keema
+3 Bobotie
+3 Bunny chow | Beef bunny chow
+3 Beef empanadas | Empanadas | Empanada
+3 Asado | Argentine asado
+3 Picanha | Brazilian picanha
+3 Churrasco
+3 Ropa vieja
+3 Carne asada | Carne asada tacos
+3 Barbacoa | Beef barbacoa
+3 Birria | Birria tacos | Quesabirria
+3 Picadillo
+3 Lomo saltado
+3 Beef carbonnade | Carbonnade flamande | Flemish beef stew
+3 Sauerbraten
+3 Rouladen | Beef rouladen
+3 Daube | Daube de boeuf | Daube provençale
+3 Steak frites
+3 Bistecca alla fiorentina | Bistecca | Florentine steak
+3 Osso buco | Ossobuco | Osso bucco
+3 Braciole | Bracciole
+3 Ragu | Ragù | Beef ragu | Beef cheek ragu
+3 Beef cheeks | Braised beef cheeks
+3~ Moussaka :: Usually lamb, but beef versions are common, so the deep allows it.
+3 Stifado | Beef stifado
+3 Pastitsio
+3 Cornish pasty | Pasty | Pasties | Pastie
+3 Bully beef | Corned beef hash | Hash
+3 Beef and Guinness pie | Steak and Guinness pie | Beef and ale pie | Steak and ale pie
+3 Mince and potatoes | Mince and tatties | Savoury mince | Mince on toast
+3 Beef consommé | Consommé | Beef broth | Beef stock
+3 Beef tea
+3 Roast beef sandwich | Roast beef roll
+3 Hot roast beef roll
+3~ Hot dog | Hot dogs | Beef frank :: Often pork or mixed meat, but plenty are all beef. The deep allows it.
+3 Sloppy joe | Sloppy joes
+3 Salisbury steak | Hamburger steak | Hambagu
+3 Swiss steak
+3 Chicken-fried steak | Country-fried steak | Chicken fried steak
+3 Prime rib | Standing rib roast
+3 Tri-tip
+3 Beef pot pie
+3 Suya | Beef suya
+3 Nyama choma
+3 Tibs | Beef tibs
+3 Bitterballen
+3 Kibbeh | Kibbe
+3 Beef shawarma | Shawarma
+3 Beef tagine | Tagine
+3 Khoresh | Khoresht gheymeh
+3 Ghormeh sabzi
+3 Tafelspitz
+3 Wiener Rostbraten | Zwiebelrostbraten
+3 Pörkölt | Porkolt
+3 Pljeskavica
+3 Beef Olives | Beef olive
+3 Scouse
+3 Steak and oyster pie | Beef and oyster pie
+3 Tournedos Rossini | Tournedos
+3 Pot-au-feu | Pot au feu
+3 Hachis parmentier
+3 Nikujaga
+3 Gyutan | Beef tongue
+3 Wagyu katsu | Gyukatsu | Beef katsu
+3 Beef tapa | Tapsilog
+3 Bistek | Bistek Tagalog
+3 Kare-kare | Kare kare
+3 Bulalo
+3 Mechado
+3 Caldereta | Kaldereta
+3 Seolleongtang
+3 Galbijjim | Galbi-jjim
+3 Beef chow fun | Gon chow ngau ho | Beef ho fun
+3 Ginger beef
+3 Orange beef
+3 Crispy chilli beef | Crispy beef
+3 Szechuan beef | Sichuan beef
+3 Shredded beef
+3 Mapo tofu
+3 Nam tok
+3 Pho tai | Rare beef pho
+3 Kaeng nuea | Beef panang | Panang beef | Panang curry
+3 Bakso | Beef balls | Beef ball soup
+3 Sop buntut | Oxtail soup Indonesian
+3 Feijoada
+3 Matambre
+3 Milanesa | Beef milanesa
+3 Carne en su jugo
+3 Pabellón criollo | Pabellon criollo
+3 Locro
+3 Anticuchos
+3 Chili colorado
+3 Carne guisada
+3 Cocido | Puchero
+3 Biryani | Beef biryani
+3 Beef fry | Kerala beef fry | Beef ularthiyathu
+3 Haleem | Beef haleem
+3 Seekh kebab
+3 Chapli kebab
+6 Carpetbag steak :: A thick steak stuffed with fresh oysters and grilled; it was a favourite in Australian restaurants in the 1950s and 60s.
+6 Kitfo :: An Ethiopian dish of raw minced beef warmed in spiced clarified butter, often served with injera bread and fresh cheese.
+x Chicken | Pork | Lamb | Fish | Ham | Bacon :: Tasty, but that is not beef.
+x Beef | Meat | Cow :: Which dish? The deep wants something cooked with it.

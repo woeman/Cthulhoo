@@ -1,0 +1,76 @@
+id: melbourne-landmarks
+text: Name a famous landmark or attraction in Melbourne.
+category: geography
+flavor: Four seasons in one day up there, trams rattling through the rain. Down here there is only one season.
+rules: Any well-known landmark, street, laneway, park, museum, stadium, beach or attraction in Greater Melbourne.
+---
+1 Melbourne Cricket Ground | MCG | The G | The MCG | Melbourne cricket ground
+1 Flinders Street Station | Flinders St Station | Flinders Street | Under the clocks | Flinders station
+1 Federation Square | Fed Square | Federation square
+1 Yarra River | Yarra | The Yarra | Yarra river
+1 Queen Victoria Market | Vic Market | Queen Vic Market | Queen Vic | Victoria Market
+1 Eureka Tower | Eureka Skydeck | Skydeck | Eureka Skydeck 88 | The Edge
+1 St Kilda | St Kilda Beach | Saint Kilda | St Kilda Pier
+1 Luna Park Melbourne | Luna Park | Luna Park St Kilda | Mr Moon
+1 Trams | Tram | City Circle tram | Free tram zone | Melbourne trams
+1 Laneways | Hosier Lane | Graffiti lanes | Lanes | Degraves Street | Centre Place
+2 Royal Botanic Gardens | Botanic Gardens | Botanical Gardens | Royal Botanic Gardens Victoria
+2 Shrine of Remembrance | The Shrine | Shrine
+2 Melbourne Museum | Museum | Phar Lap | Melbourne museum
+2 National Gallery of Victoria | NGV | NGV International | Ian Potter Centre
+2 State Library Victoria | State Library | State Library of Victoria | La Trobe Reading Room
+2 Melbourne Zoo | Royal Melbourne Zoo | Melbourne zoo
+2 Sea Life Melbourne Aquarium | Melbourne Aquarium | Sea Life Melbourne
+2 Crown Casino | Crown | Crown Melbourne | Crown fire show
+2 Southbank | Southbank Promenade | South Bank
+2 Docklands | Docklands Stadium | Marvel Stadium | Etihad Stadium | Telstra Dome
+2 Melbourne Star | Melbourne Star Observation Wheel | Ferris wheel
+2 Rod Laver Arena | Melbourne Park | Australian Open | Margaret Court Arena
+2 AAMI Park | Melbourne Rectangular Stadium
+2 Albert Park | Grand Prix | Albert Park Lake | Australian Grand Prix | F1
+2 Flemington | Flemington Racecourse | Melbourne Cup | The Cup
+2 Brighton Beach | Brighton bathing boxes | Bathing boxes | Brighton beach boxes
+2 Phillip Island | Penguin Parade | Phillip Island penguins | Penguins
+2 Great Ocean Road | Twelve Apostles | 12 Apostles
+2 Puffing Billy | Puffing Billy Railway | Dandenong Ranges | Dandenongs
+2 Healesville Sanctuary | Healesville
+2 Werribee Open Range Zoo | Werribee Zoo
+2 Mornington Peninsula | Peninsula Hot Springs | Sorrento | Portsea
+2 Chinatown | Little Bourke Street | Chinatown Melbourne
+2 Bourke Street Mall | Bourke Street | Bourke St Mall | Myer windows | Myer Christmas windows
+2 Collins Street | Paris End | Collins St
+2 Swanston Street | Swanston St
+2 Lygon Street | Little Italy | Lygon St | Carlton
+2 Brunswick Street | Fitzroy | Brunswick St
+2 Chapel Street | Chapel St | South Yarra | Prahran | Prahran Market
+2 Block Arcade | Royal Arcade | Gog and Magog
+2 Melbourne Central | Shot Tower | Coop's Shot Tower
+2 Parliament House Victoria | Parliament House | Parliament of Victoria | Spring Street
+2 Old Melbourne Gaol | Melbourne Gaol | Ned Kelly
+2 Fitzroy Gardens | Captain Cook's Cottage | Cooks' Cottage | Cook's Cottage
+2 Arts Centre Melbourne | Arts Centre | Arts Centre spire | Hamer Hall | Spire
+3 ACMI | Australian Centre for the Moving Image
+3 Scienceworks | Science Works | Melbourne Planetarium
+3 Princes Bridge | Sandridge Bridge | Webb Bridge
+3 Westgate Bridge | West Gate Bridge | Bolte Bridge
+3 Polly Woodside | Polly Woodside ship
+3 Abbotsford Convent | Collingwood Children's Farm
+3 Royal Exhibition Building | Exhibition Building | Carlton Gardens
+3 South Melbourne Market | Dim sims | South Melbourne dim sims
+3 Acland Street | Acland Street cake shops | Acland St
+3 Williamstown | Williamstown beach
+3+ Treasury Gardens | Flagstaff Gardens | Kings Domain | Alexandra Gardens | Birrarung Marr | Queen Victoria Gardens | Sidney Myer Music Bowl / Music Bowl | Princes Park | Yarra Bend Park | Studley Park | Dights Falls | Royal Park
+3+ ArtPlay | Immigration Museum | Chinese Museum | Koorie Heritage Trust | Melbourne Recital Centre | Forum Theatre / The Forum | Regent Theatre | Princess Theatre | Her Majesty's Theatre | Palais Theatre / The Palais | Comedy Theatre | Athenaeum Theatre
+3+ St Paul's Cathedral | St Patrick's Cathedral | Manchester Unity Building | Nicholas Building | GPO / Melbourne GPO | Rialto Towers / Rialto | Australia 108 | 101 Collins | Melbourne Town Hall / Town Hall | Hotel Windsor | Young and Jackson / Chloe painting
+3+ Elwood | Port Melbourne | Middle Park | Sandringham | Black Rock | Half Moon Bay | Mordialloc | Frankston | Altona | Hampton | Beaumaris | Elwood Beach
+3+ Mount Dandenong / SkyHigh / SkyHigh Mount Dandenong | Olinda | Sassafras | William Ricketts Sanctuary | 1000 Steps / Kokoda Track Memorial Walk | Ferntree Gully | Yarra Valley | Healesville wineries | Hanging Rock | Macedon Ranges | Mount Macedon
+3+ Richmond / Swan Street | Collingwood | Footscray / Footscray Market | Brunswick / Sydney Road | Northcote | Hawthorn | Kew | Toorak | Camberwell / Camberwell Market | Box Hill | Dandenong / Dandenong Market | Preston Market | Sunshine | Glen Waverley | Chadstone / Chadstone Shopping Centre / Chaddy
+3+ Melbourne University / University of Melbourne | RMIT / RMIT University | Monash / Monash University | Deakin University | La Trobe University
+3+ Moomba / Moomba Festival | White Night | Melbourne Comedy Festival / International Comedy Festival | Melbourne Food and Wine Festival | Royal Melbourne Show / Melbourne Show | AFL Grand Final / Grand Final | Boxing Day Test | Spring Racing Carnival | Melbourne Marathon
+3+ Tullamarine / Melbourne Airport | Southern Cross Station / Spencer Street Station | Parliament Station | Melbourne Central Station | Spencer Street | Elizabeth Street | Flinders Lane | AC/DC Lane / ACDC Lane | Meyers Place | Duckboard Place | Rutledge Lane | Union Lane
+3+ Coburg Drive-In | Sun Theatre / Sun Theatre Yarraville | Astor Theatre
+3+ Rippon Lea / Rippon Lea Estate | Como House | Labassa | Heide / Heide Museum of Modern Art | Montsalvat | McClelland Sculpture Park
+3+ Mount Martha | Arthurs Seat / Arthurs Seat Eagle | Point Nepean | Cape Schanck | Flinders | Red Hill | Dromana | Rosebud | Queenscliff | Torquay / Bells Beach | Lorne | Apollo Bay | Geelong / Geelong waterfront
+3+ Werribee Park / Werribee Mansion | Point Cook / RAAF Museum | Jells Park | Lysterfield Lake | Wilsons Promontory / Wilsons Prom | Ballarat / Sovereign Hill
+6 Birrarung | Birrarung River :: The Wurundjeri name for the Yarra River, often translated as river of mists. The park beside it is Birrarung Marr.
+x Sydney Opera House | Harbour Bridge | Bondi Beach | Opera House :: That's Sydney. Don't let a Melburnian hear you say that!

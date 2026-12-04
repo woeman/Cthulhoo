@@ -1,0 +1,101 @@
+id: kinds-of-engineer
+text: Name a kind of engineer, like a civil engineer.
+category: misc
+flavor: Someone built the pipes that run down into the dark. Nobody remembers who, or what they were for.
+rules: Any real branch or job title of engineering, by its full name or the first word alone, like "software" or "train driver".
+---
+1 Civil engineer | Civil | Civil engineering | Civel engineer | Sivil engineer
+1 Mechanical engineer | Mechanical | Mechanical engineering | Mecanical engineer | Mechanicle engineer
+1 Electrical engineer | Electrical | Electrical engineering | Electrial engineer
+1 Software engineer | Software | Software engineering | Softwear engineer | Programmer | Coder | Software developer
+1 Chemical engineer | Chemical | Chemical engineering | Chemicle engineer
+1 Aerospace engineer | Aerospace | Aeronautical engineer | Aeronautical | Aircraft engineer | Rocket scientist | Areospace engineer
+1 Structural engineer | Structural | Structural engineering
+1 Computer engineer | Computer | Computer engineering | Computer systems engineer
+2 Biomedical engineer | Biomedical | Bioengineer | Bioengineering | Medical engineer
+2 Environmental engineer | Environmental | Enviromental engineer
+2 Mining engineer | Mining | Mine engineer
+2 Petroleum engineer | Petroleum | Oil engineer | Oil and gas engineer
+2 Nuclear engineer | Nuclear | Nucular engineer
+2 Marine engineer | Marine | Ship engineer | Naval engineer | Naval architect | Ship's engineer
+2 Agricultural engineer | Agricultural | Farm engineer
+2 Industrial engineer | Industrial
+2 Sound engineer | Sound | Audio engineer | Audio | Sound tech | Recording engineer
+2 Network engineer | Network | Networking engineer
+2 Train driver | Locomotive engineer | Train engineer | Engine driver
+2 Robotics engineer | Robotics | Robot engineer | Mechatronics engineer | Mechatronics
+2 Electronics engineer | Electronics | Electronic engineer
+2 Automotive engineer | Automotive | Car engineer | Motor engineer
+2 Geotechnical engineer | Geotechnical | Geotech
+2 Transport engineer | Traffic engineer | Transport | Traffic | Road engineer
+2 Water engineer | Hydraulic engineer | Hydraulic | Water resources engineer
+2 Materials engineer | Materials | Material engineer | Metallurgical engineer | Metallurgist
+2 Systems engineer | Systems | System engineer
+2 Flight engineer | Flight
+2 Combat engineer | Army engineer | Military engineer | Sapper | Royal Engineers
+2 Data engineer | Data
+2 Game engineer | Games engineer | Video game engineer
+2 Telecommunications engineer | Telecoms engineer | Telecommunications | Telecoms
+3 Genetic engineer | Genetic | Genetic engineering
+3 Coastal engineer | Coastal
+3 Fire engineer | Fire safety engineer | Fire protection engineer
+3 Safety engineer | Safety
+3 Quality engineer | Quality assurance engineer | QA engineer | Quality
+3 Process engineer | Process
+3 Manufacturing engineer | Manufacturing | Production engineer
+3 Renewable energy engineer | Energy engineer | Solar engineer | Wind engineer | Renewable
+3 Power engineer | Power systems engineer
+3 Building services engineer | Building engineer | Services engineer
+3 Lighting engineer | Lighting
+3 Broadcast engineer | Broadcast
+3 Mastering engineer | Mixing engineer | Mix engineer
+3 Field engineer | Field service engineer
+3 Maintenance engineer | Maintenance
+3 Rail engineer | Railway engineer | Railroad engineer
+3 Tunnel engineer | Tunnelling engineer
+3 Bridge engineer
+3 Dam engineer
+3 Highway engineer | Highways engineer
+3 Surveying engineer | Surveyor | Survey engineer
+3 Acoustic engineer | Acoustical engineer | Acoustics
+3 Optical engineer | Optics engineer | Photonics engineer
+3 Cloud engineer | DevOps engineer | DevOps | Site reliability engineer
+3 Security engineer | Cyber security engineer | Cybersecurity engineer
+3 Machine learning engineer | AI engineer | Machine learning
+3 Prompt engineer | Prompt engineering
+3 Hardware engineer | Hardware
+3 Test engineer | Testing engineer
+3 Sales engineer | Sales
+3 Design engineer | Design
+3 Project engineer | Project
+3 Space engineer | Spacecraft engineer | Satellite engineer
+3 Motorsport engineer | Race engineer | F1 engineer | Formula One engineer
+3 Ocean engineer | Offshore engineer | Subsea engineer
+3 Textile engineer | Textile
+3 Food engineer | Food
+3 Paper engineer | Pop-up book engineer
+3 Chief engineer
+3 Stationary engineer | Boiler engineer
+3 Petrochemical engineer
+3 Biochemical engineer | Biochemical
+3 Biomechanical engineer | Biomechanics
+3 Nanotechnology engineer | Nano engineer | Nanoengineer
+3 Ceramic engineer | Ceramics engineer
+3 Plastics engineer | Polymer engineer
+3 Imagineer | Disney Imagineer
+4 Explosives engineer | Blasting engineer | Demolition engineer
+4 Corrosion engineer
+4 Wind tunnel engineer
+4 Avionics engineer | Avionics
+4 Seismic engineer | Earthquake engineer | Earthquake engineering
+4 Sanitation engineer | Sanitary engineer | Public health engineer
+4 Irrigation engineer | Irrigation
+4 Packaging engineer | Packaging
+4 Clinical engineer
+5 Cost engineer | Quantity surveyor
+5 Pipeline engineer | Pipeline
+6 Dredging engineer | Dredging :: Dredging engineers plan the digging-out of harbour and river beds so that big ships can reach port without running aground.
+6 Ice engineer | Ice road engineer :: Builds and checks frozen roads across lakes in Canada and Alaska, measuring the ice thickness so heavy trucks can cross safely in winter.
+x Engineer | Engineering | Engineers :: Just "engineer". What kind?
+x Mechanic | Electrician | Plumber :: A skilled trade, not an engineer by title.
+x Architect :: Architects plan buildings, but they are not engineers by title.

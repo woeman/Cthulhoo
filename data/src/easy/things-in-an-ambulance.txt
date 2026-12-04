@@ -1,0 +1,94 @@
+id: things-in-an-ambulance
+text: Name something you might find in or on an ambulance.
+category: misc
+flavor: Lights flashing, siren wailing, racing down the coast road. Help is always on the way, up here.
+rules: Any piece of gear, part, supply or person you would expect in or on an ambulance.
+---
+1 Stretcher | Gurney | Trolley | Stretcha | Strecher
+1 Siren | Sirens | Sireen
+1 Lights | Flashing lights | Red and blue lights | Emergency lights | Beacons
+1 Paramedic | Paramedics | Ambo | Ambos | Ambulance officer | Ambulance driver
+1 Bandages | Bandage | Bandaids | Band-Aids | Plasters | Dressings | Gauze
+1 Oxygen | Oxygen tank | Oxygen mask | Oxygen bottle | Oxygen cylinder
+1 Defibrillator | Defib | AED | Paddles | Defribillator
+1 First aid kit | First-aid kit | Medical kit | Medical bag
+1 Patient | Sick person | Injured person
+1 Bed | Hospital bed
+2 Blanket | Blankets | Space blanket | Emergency blanket
+2 Medicine | Medicines | Drugs | Drug box | Pain relief | Painkillers | Pills
+2 Green whistle | Penthrox | Green whistles
+2 Neck brace | Cervical collar | C-collar | Neck collar
+2 Spinal board | Backboard | Spine board | Scoop stretcher
+2 Splint | Splints | Leg splint | Arm splint
+2 Sling | Arm sling | Triangular bandage
+2 Gloves | Rubber gloves | Medical gloves | Disposable gloves
+2 Face masks | Mask | Masks
+2 Syringe | Syringes | Needles | Needle
+2 Drip | IV drip | IV | Saline | Cannula
+2 Blood pressure cuff | Blood pressure monitor | Sphygmomanometer
+2 Stethoscope | Stethescope
+2 Thermometer
+2 Heart monitor | ECG | ECG machine | Monitor
+2 Pulse oximeter | Oximeter | Finger clip
+2 Scissors | Trauma shears | Shears
+2 Tweezers
+2 Ice pack | Ice packs | Cold pack
+2 Sick bag | Vomit bag | Bucket | Bowl
+2 Tissues | Wipes | Paper towel
+2 Sharps bin | Sharps container
+2 Hand sanitiser | Hand sanitizer
+2 Suction | Suction unit | Suction machine
+2 Ventilator | Bag valve mask | Resuscitator | Ambu bag
+2 Burns kit | Burns dressing | Burn gel
+2 Tourniquet
+2 Radio | Two-way radio | Phone
+2 Driver
+2 Steering wheel | Dashboard | Front seats
+2 Seatbelts | Seatbelt | Straps
+2 Doors | Back doors | Rear doors
+2 Ramp | Tail lift | Lift
+2 Wheelchair | Carry chair | Stair chair
+2 Pillow | Pillows | Sheets
+2 Cupboards | Shelves | Drawers | Lockers
+2 Light bar | Torch | Headlights
+2 Horn
+2 GPS | Sat nav | Navigation | Map
+2 Computer | Tablet | Laptop
+2 Paperwork | Forms | Clipboard
+2 Wheels | Tyres
+2 Fire extinguisher
+2 Hi-vis vest | Hi vis | High vis
+2 Helmet
+2 Uniform
+2 Teddy bear | Trauma teddy | Teddy
+3 Glucose | Glucometer | Blood sugar monitor | Glucose gel
+3 EpiPen | Adrenaline | Epipen
+3 Asthma puffer | Ventolin | Puffer | Nebuliser | Spacer
+3 Aspirin
+3 Airway | OPA | Oropharyngeal airway
+3 Intubation kit | Laryngoscope
+3 Maternity kit | Birth kit | Baby kit
+3 Incubator | Baby capsule
+3 Vacuum splint | Traction splint
+3 Pressure bandage | Snake bite bandage | Compression bandage
+3 Eye wash | Eyewash
+3 Bariatric stretcher
+3+ Doctor | Nurse | Intensive care paramedic / MICA paramedic
+3 Student paramedic | Trainee
+3 Ambulance logo | Red cross | Checkered pattern | Battenburg markings
+3 Number plate
+3 Aerial | Antenna
+3 Reversing camera
+3 Clock
+3 Water bottle | Water
+3 Rubbish bin | Clinical waste bin | Bin
+3 Disinfectant | Cleaning spray
+3 Mop
+3 Body cam | Bodycam
+4 Mechanical CPR machine | LUCAS | CPR device
+4 Ultrasound | Portable ultrasound
+4 Pelvic binder
+4 KED | Extrication device
+5 Intraosseous drill | EZ-IO
+6 Star of Life :: The blue six-armed cross on ambulances worldwide. Its six arms stand for the six main jobs of an emergency medical service.
+x Hospital | Emergency department | ER :: That's where the ambulance goes, not what's in it.

@@ -1,0 +1,316 @@
+# Name a food or drink with a colour in its name.
+
+Question id: `foods-with-a-colour-in-the-name` · category: food · source: `data/daily-more.json`
+
+Rules: Any food, dish or drink whose everyday name contains a colour word, such as red, green, black, white, brown, golden or blue.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (287 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Blueberry — Blueberries | Bluberry | Blueberrys
+- Blackberry — Blackberries | Blackberrys
+- Red velvet cake — Red velvet | Red velvet cupcake | Red velvet cupcakes
+- White bread — White sandwich bread
+- Brown bread
+- Green beans — Green bean
+- Orange — Oranges | Orange juice
+- Black pepper — Pepper black
+- White chocolate — White choc
+- Black forest cake — Black forest gateau | Black forest | Black forest cherry cake
+- Green apple — Green apples
+
+### Tier 2: common (48)
+
+- Red wine
+- White wine
+- Red apple — Red apples | Red delicious
+- Golden syrup — Goldern syrup
+- Golden Gaytime — Gaytime
+- Brown rice
+- Brown sugar — Light brown sugar | Dark brown sugar
+- White rice — Steamed white rice
+- White sugar
+- Black coffee
+- Long black
+- Short black
+- Flat white
+- White coffee
+- Green tea — Green teas | Matcha green tea
+- Black tea — Black teas
+- White tea
+- Red onion — Red onions
+- White onion
+- Brown onion — Brown onions
+- Yellow onion
+- Green onion — Green onions
+- Red capsicum — Red pepper | Red bell pepper
+- Green capsicum — Green pepper
+- Yellow capsicum — Yellow pepper
+- Red cabbage
+- Green curry — Thai green curry | Green chicken curry
+- Red curry — Thai red curry
+- Yellow curry
+- Black beans — Black bean | Black bean sauce
+- Red kidney beans — Red beans | Red bean paste
+- Black olives — Black olive
+- Green olives — Green olive
+- Black pudding
+- White pudding
+- Blue cheese — Blue vein cheese | Danish blue
+- Red Leicester
+- Redcurrant — Redcurrants
+- Blackcurrant — Blackcurrants | Blackcurrant juice
+- Whitecurrant
+- White bait
+- White fish
+- Black rice — Forbidden rice
+- Red rice
+- Blue swimmer crab — Blue swimmer
+- Red snapper
+- Green salad — Garden green salad
+- Green smoothie
+
+### Tier 3: known to fans (227)
+
+- Green peas — Green pea
+- Greens — Leafy greens | Salad greens | Spring greens | Collard greens | Mustard greens
+- Silverbeet
+- Silverside — Corned silverside
+- Goldfish crackers — Goldfish
+- Golden delicious — Golden delicious apple
+- Golden kiwifruit — Gold kiwi | Golden kiwi | SunGold kiwi
+- Golden Rough
+- Pink Lady — Pink Lady apple | Pink lady apples
+- Pink lemonade
+- Pink grapefruit — Ruby grapefruit | Ruby red grapefruit
+- Pink salmon
+- Pink peppercorns
+- Rainbow trout
+- Rainbow cake
+- Red Rooster
+- Red Bull
+- Red lentils — Red lentil | Red lentil soup | Red lentil dahl
+- Green lentils
+- Brown lentils
+- Black-eyed peas — Black-eyed beans
+- Black sesame — Black sesame seeds | White sesame
+- Black garlic
+- Blackened chicken — Blackened fish | Cajun blackened
+- Black bean noodles — Jajangmyeon
+- Black truffle — White truffle
+- White sauce — Bechamel
+- Brown sauce — HP Sauce
+- Brown gravy
+- Green goddess dressing — Green goddess
+- Green tomato — Green tomatoes | Fried green tomatoes
+- Greengage — Greengages
+- Red grapes
+- Green grapes
+- Black grapes
+- White grapes
+- Red chilli — Red chili | Red chillies
+- Green chilli — Green chili
+- Red meat
+- White meat
+- Red bean ice — Red bean bun | Red bean mochi
+- Blue corn chips — Blue corn | Blue corn tortillas
+- Blue lagoon
+- Blue heaven — Blue heaven milkshake | Blue heaven flavour
+- Blue cod
+- Blue eye cod — Blue-eye trevalla | Blue eye
+- Yellowfin tuna
+- Yellow squash — Yellow zucchini
+- Yellow split peas
+- Yellowtail kingfish — Yellowtail
+- Purple carrots — Purple carrot
+- Purple sweet potato — Purple yam | Ube
+- Purple cabbage
+- Orange roughy
+- Orange cake — Orange and almond cake
+- Orange chicken
+- Chocolate orange — Terry's Chocolate Orange
+- Brownie — Brownies | Chocolate brownie | Choc brownie
+- Blondie — Blondies
+- Brown bread ice cream
+- Hash browns — Hash brown
+- White Christmas — White christmas slice
+- Redfish
+- Black Jack lollies — Black Jacks | Black Jack
+- Black liquorice — Black licorice
+- Red liquorice — Red licorice
+- Red frogs
+- Red snakes
+- White Knight — White Knights
+- White chocolate mud cake — White mud cake
+- Green jelly
+- Red jelly
+- Blue Powerade — Blue Gatorade
+- Green cordial
+- Black sapote — Chocolate pudding fruit
+- White asparagus
+- Green asparagus
+- Purple asparagus
+- Red mullet
+- Red emperor
+- Red cod
+- Red claw — Redclaw crayfish | Red claw yabby
+- Black bream
+- Black mussels
+- Blue mussels
+- Green-lipped mussel
+- Blue manna crab
+- Blue grenadier — Hoki
+- Blue mackerel
+- Silver dory
+- Silver bream
+- Silver perch
+- Golden perch
+- Golden trout
+- Black and white cookie — Black and white cookies
+- Black forest ham
+- Black bun
+- Black cake — Caribbean black cake
+- Black kale — Cavolo nero | Tuscan kale
+- Black radish
+- Black cherry — Black cherries
+- Black salsify
+- Black tahini
+- Black turtle beans
+- Black vinegar — Chinkiang vinegar
+- Black bean soup
+- Black sesame ice cream
+- Black cod — Sablefish
+- Black tiger prawns — Black tiger prawn
+- Blackfish — Luderick
+- Blackstrap molasses — Blackstrap
+- White beans
+- White bean soup
+- White pepper
+- White vinegar
+- White wine vinegar
+- Red wine vinegar
+- White miso
+- Red miso
+- White cheddar
+- White peach — White peaches | White nectarine
+- White sapote
+- White mulberry
+- Black mulberry
+- Red mulberry
+- White soup
+- Whitebait fritters
+- Red sauce
+- Red pesto
+- Green pesto
+- Red rice cake — Red rice cakes
+- Red-cooked pork — Red braised pork | Hong shao rou
+- Red braised beef
+- Red flannel hash
+- Red beans and rice
+- Red lentil curry
+- Red velvet latte
+- Red bean soup
+- Red radish
+- Red oak lettuce
+- Green oak lettuce
+- Red coral lettuce
+- Green coral lettuce
+- Red dragon fruit
+- White dragon fruit
+- Red banana — Red bananas
+- Red quinoa
+- Black quinoa
+- White quinoa
+- Red sorrel
+- Green papaya salad — Green papaya
+- Green mango — Green mango salad
+- Green beans almondine
+- Green bean casserole
+- Green chutney
+- Green sauce
+- Green split peas
+- Green tea ice cream
+- Green banana — Green bananas
+- Green walnut
+- Green shakshuka
+- Green eggs and ham
+- Green gram
+- Brown butter — Beurre noisette
+- Brown Betty — Apple Brown Betty
+- Brown windsor soup
+- Brown stew chicken
+- Brown crab
+- Brown trout
+- Brown mushrooms — Swiss brown mushrooms | Swiss browns
+- Golden beetroot — Golden beets | Yellow beetroot
+- Golden raisins — Golden sultanas
+- Golden oreos — Golden Oreo
+- Golden milk
+- Golden shallots — Golden shallot
+- Golden nugget pumpkin — Golden nugget
+- Yellow rice
+- Yellow cake
+- Yellow peaches — Yellow peach | Yellow nectarine
+- Yellow tomatoes — Yellow tomato
+- Yellow mustard
+- Yellow dal — Yellow dhal | Yellow lentils
+- Yellow belly flounder
+- Yellow watermelon
+- Yellow dragon fruit
+- Yellow bean paste
+- Orange marmalade
+- Orange sherbet
+- Orange sweet potato
+- Orange creamsicle — Creamsicle
+- Purple corn — Chicha morada
+- Purple potatoes — Purple potato
+- Purple cauliflower
+- Orange cauliflower
+- Green cauliflower
+- Purple basil
+- Pink ginger — Pickled pink ginger | Gari
+- Pink salt — Himalayan pink salt | Pink Himalayan salt
+- Pink milk
+- Pink Panther biscuits — Pink wafers
+- Pink iced bun — Pink iced buns | Pink finger bun
+- Blue cheese dressing
+- Blue Stilton
+- Blue Castello
+- Blue Hawaiian — Blue Hawaii
+- Blue raspberry — Blue raspberry slushie | Blue slushie
+- Blue curaçao
+- Blue pea flower tea — Blue pea tea
+- Silver cachous — Silver balls
+- Silver needle tea — Silver Needle
+- Black Angus — Black Angus beef
+- Black Doris plum
+- Black Magic chocolates — Black Magic
+- Ruby chocolate
+- Scarlet runner beans
+- Crimson grapes — Crimson seedless
+- Olive oil — Olives
+- Lemon
+- Lime
+- Peach
+- Plum
+- Cherry
+- Cream
+- Chocolate
+- Coffee
+- Caramel
+- Mustard
+
+### Tier 6: rare jackpots (1)
+
+- Verjuice — Verjus
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Food | Fruit | Drink | Colour — "Which food? Give one with a colour word right in its name."

@@ -1,0 +1,92 @@
+id: kinds-of-book
+text: Name a kind of book.
+category: culture
+flavor: Pages swell in the damp, ink drifts like smoke. The deep's library lends everything and gets nothing back.
+rules: Any type of book, by what it's for or what's in it: picture books, cookbooks, novels, dictionaries, diaries and more.
+---
+1 Picture book | Picture books | Pitcure book
+1 Cookbook | Cook book | Recipe book | Cookery book | Cookbok
+1 Novel | Novels | Navel
+1 Dictionary | Dictionery | Dictonary | Thesaurus
+1 Comic book | Comic | Comics | Comic books | Graphic novel | Manga
+1 Diary | Journal | Dairy | Daily journal
+1 Textbook | Text book | School book | Workbook | Exercise book
+1 Colouring book | Coloring book | Colouring-in book | Colouring in book
+1 Atlas | Map book | Street directory | Gregory's | Melway | UBD
+1 Encyclopedia | Encyclopaedia | Encylopedia | Encyclopedias
+2 Storybook | Story book | Fairy tale book | Fairy tales | Bedtime stories
+2 Board book | Baby book | Cloth book | Touch and feel book
+2 Pop-up book | Pop up book | Popup book | Lift-the-flap book | Lift the flap
+2 Activity book | Puzzle book | Sticker book | Dot-to-dot book | Wordsearch book | Crossword book | Sudoku book
+2 Chapter book | Early reader | Reader | Readers | Home reader
+2 Biography | Biographies | Autobiography | Memoir | Life story
+2 Non-fiction | Nonfiction | Information book | Fact book | Facts book
+2 Fiction | Story
+2 Fantasy | Fantasy book
+2 Science fiction | Sci-fi | Sci fi
+2 Mystery | Detective book | Whodunnit | Crime novel | Crime fiction | Thriller
+2 Horror | Scary book | Ghost stories
+2 Romance | Love story | Romance novel
+2 Adventure book | Adventure story | Adventure
+2 Historical fiction | History book | History
+2 Poetry book | Poetry | Poems | Book of poems | Anthology
+2 Joke book | Jokes | Riddle book
+2 Science book | Science
+2 Maths book | Math book | Maths textbook
+2 Art book | Coffee table book | Photo book | Photography book
+2 Photo album | Album | Scrapbook | Scrap book
+2 Yearbook | Year book | School yearbook
+2 Address book | Phone book | Telephone directory | White pages | Yellow pages
+2 Guidebook | Guide book | Travel guide | Lonely Planet | Travel book
+2 Manual | Instruction manual | Instruction book | Handbook | User guide | How-to book
+2 Self-help book | Self help | Self-help
+2 Audiobook | Audio book
+2 E-book | Ebook | eBook | Kindle book
+2 Hardback | Hardcover | Paperback | Softcover
+2 Prayer book | Hymn book | Holy book
+2 Notebook | Note book | Sketchbook | Sketch book | Drawing book
+2 Logbook | Log book
+2 Guest book | Visitors' book | Visitors book
+2 Library book | Library books
+2 Annual | Christmas annual
+2 Choose your own adventure | Choose Your Own Adventure | Gamebook
+2 Series | Book series | Box set
+2 Short stories | Short story collection | Collection
+2 Fable book | Fables | Fable
+2 Nursery rhymes | Nursery rhyme book | Rhyme book
+2 Alphabet book | ABC book | Counting book | First words book
+2 Bath book
+2 Sound book | Noisy book | Musical book
+2 Craft book | Knitting book | Sewing book | Pattern book
+2 Gardening book
+2 Field guide | Bird book | Nature guide
+2 Sports book | Sports biography
+2 Quiz book | Trivia book | Fact file
+2 Record book | Guinness World Records | Book of records
+2 Almanac
+2 Catalogue | Catalog | Toy catalogue
+2 Magazine | Magazines
+2 Play | Script | Playscript
+2 Classic | Classics | Classic novel
+2 Young adult | YA | Teen fiction
+2 Western | Cowboy book
+2 Dystopian | Dystopian novel
+2 Novella
+2 Epic | Saga
+2 Prequel | Sequel
+2 Big book | Giant book
+2 Directory
+3 Grimoire | Spell book | Spellbook
+3 Ledger | Account book
+3 Herbarium | Pressed flower book
+3 Flip book | Flipbook | Flick book
+3 Accordion book | Concertina book
+3 Phrasebook | Phrase book
+3 Bestiary
+3 Chapbook
+3 Zine | Fanzine
+3 Braille book | Braille
+3 Large print | Large-print book
+3 Wordless book | Silent book
+6 Incunabula | Incunable | Incunabulum :: Books printed in Europe before 1501, in the first fifty years of the printing press. The word comes from the Latin for cradle.
+x Bookshelf | Bookmark | Library | Bookshop | Author | Page | Cover :: Part of the book world, but not a kind of book.

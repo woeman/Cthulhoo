@@ -1,0 +1,130 @@
+id: jobs-that-need-a-licence
+text: Name a job that needs a special licence or registration to do it.
+category: misc
+flavor: No licence, no dive. The harbourmaster checks your papers twice, then checks what is under your skin.
+rules: Any job that in Australia or similar countries legally needs its own licence, ticket or registration, beyond a normal car licence.
+---
+1 Pilot | Airline pilot | Helicopter pilot | Pilote
+1 Electrician | Sparky | Electricain | Electrition
+1 Plumber | Plummer | Plumer
+1 Truck driver | Truckie | Lorry driver | Trucker | Semi driver
+1 Bus driver | Bus driva
+1 Taxi driver | Cab driver | Cabbie | Uber driver | Rideshare driver
+1 Doctor | GP | Surgeon | Physician | Docter
+1 Builder | Licensed builder
+1 Lawyer | Solicitor | Barrister | Lawer
+2 Nurse | Registered nurse | Midwife
+2 Pharmacist | Chemist
+2 Dentist
+2 Vet | Veterinarian | Vetinarian
+2 Teacher | Registered teacher
+2 Real estate agent | Estate agent | Realtor | Property agent
+2 Security guard | Crowd controller | Bouncer
+2 Forklift driver | Forklift operator | Forkie
+2 Crane operator | Crane driver
+2 Train driver | Locomotive driver | Engine driver
+2 Ship's captain | Sea captain | Boat captain | Skipper | Ferry master | Master mariner
+2 Gas fitter | Gasfitter | Gas plumber
+2 Air conditioning technician | Refrigeration mechanic | Fridgie | Aircon tech
+2 Private investigator | Private detective | PI
+2 Pest controller | Exterminator | Pest control
+2 Bartender | Barman | Barmaid | Bar staff | Publican
+2 Tattoo artist | Tattooist
+2 Psychologist | Psych
+2 Physiotherapist | Physio
+2 Paramedic | Ambo
+2 Air traffic controller
+2 Driving instructor
+2 Tow truck driver
+2 Fishing boat operator | Commercial fisher | Fisherman | Professional fisher
+2 Pharmacy technician
+2 Optometrist
+2 Chiropractor | Chiro
+2 Childcare worker | Child care worker | Early childhood educator
+2 Hairdresser
+2 Locksmith
+2 Accountant | CPA | Tax agent
+2 Financial adviser | Financial advisor | Financial planner
+2 Mortgage broker | Loan broker
+2 Insurance broker
+2 Stockbroker | Broker
+2 Auctioneer
+2 Conveyancer
+2 Migration agent | Immigration agent
+2 Customs broker
+2 Travel agent
+2 Pawnbroker
+2 Second-hand dealer | Second hand dealer
+2 Car dealer | Motor dealer | Used car salesman
+2 Motor mechanic | Mechanic
+2 Roofer | Roof plumber
+2 Asbestos remover | Asbestos removalist
+2 Demolition worker | Demolisher
+2 Scaffolder
+2 Rigger | Dogman | Dogger
+2 Blaster | Shotfirer | Explosives handler
+2 Surveyor | Licensed surveyor
+2 Architect
+2 Engineer | Registered engineer
+2 Building inspector | Building certifier | Certifier
+3 Plumbing inspector
+3 Arborist | Tree surgeon
+3 Firearms dealer | Gunsmith
+3 Sports agent | Player agent
+3 Jockey
+3 Horse trainer | Racehorse trainer
+3 Bookmaker | Bookie
+3 Boxing referee | Boxer
+3 Racing driver
+3 Harbour pilot | Marine pilot | Maritime pilot
+3 Drone pilot | Drone operator | Remote pilot
+3 Commercial diver | Professional diver | Dive instructor
+3 Lifeguard | Pool lifeguard
+3 Swimming teacher | Swim teacher
+3 Fitness instructor | Personal trainer | PT
+3 Massage therapist | Masseuse | Remedial massage therapist
+3 Beauty therapist
+3 Cosmetic injector
+3 Optical dispenser
+3 Dental hygienist | Dental therapist
+3 Radiographer | Radiation therapist
+3 Medical radiation scientist
+3 Occupational therapist | OT
+3 Podiatrist
+3 Osteopath | Osteo
+3 Chinese medicine practitioner | Acupuncturist
+3 Funeral director | Undertaker | Embalmer
+3 Celebrant | Marriage celebrant
+3 Justice of the Peace | JP
+3 Notary | Notary public
+3 Patent attorney
+3 Debt collector | Mercantile agent
+3 Repossession agent | Repo man
+3 Bailiff | Sheriff's officer
+3 Process server
+3 Strata manager | Body corporate manager
+3 Property manager
+3 Valuer | Property valuer
+3 Electrical inspector
+3 Lift technician | Lift mechanic | Elevator mechanic
+3 Boilermaker | Boiler operator
+3 Welder | Pressure welder
+3 Excavator operator | Digger driver | Plant operator | Bulldozer driver
+3 Ship's engineer | Marine engineer
+3 Train guard | Railway signaller | Signaller
+3 Food truck owner | Food vendor | Street vendor
+3 Busker | Street performer
+3 Pyrotechnician | Fireworks operator
+3 Mine manager | Mine deputy
+3 Radiation safety officer
+3 Pilot instructor | Flight instructor
+4 Snake catcher | Snake handler | Reptile handler
+4 Wildlife carer
+4 Abalone diver
+4 Crocodile farmer
+4 Fishing guide
+4 Hunting guide
+4 Hot air balloon pilot | Balloon pilot
+6 Harbour master | Harbourmaster :: The officer in charge of a port's waters, who decides where and when every ship may berth, anchor or sail.
+x Car licence | Driver :: An ordinary car licence lets you drive, but it is not a job licence on its own.
+x Cashier | Shop assistant | Cleaner :: Good jobs, but no special licence needed to start.

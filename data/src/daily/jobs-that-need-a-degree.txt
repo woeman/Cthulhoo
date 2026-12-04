@@ -1,0 +1,133 @@
+id: jobs-that-need-a-degree
+text: Name a job that usually needs a university degree.
+category: misc
+flavor: Years of study, a cap thrown in the air, and then the long climb down into a career with no bottom.
+rules: Any job that in Australia or similar countries normally needs a bachelor's degree or higher to start.
+---
+1 Doctor | GP | General practitioner | Physician | Docter | Doctor of medicine | Medical doctor
+1 Lawyer | Solicitor | Barrister | Attorney | Lawer | Layer
+1 Teacher | School teacher | Primary teacher | High school teacher | Teecher | Secondary teacher
+1 Engineer | Civil engineer | Mechanical engineer | Electrical engineer | Enginear
+1 Nurse | Registered nurse | RN | Nurce
+1 Dentist | Dentest | Dental surgeon
+1 Vet | Veterinarian | Veterinary surgeon | Vetinarian | Veternarian
+1 Architect | Architech | Arcitect
+1 Accountant | CPA | Chartered accountant | Accountent
+1 Pharmacist | Chemist | Pharmasist
+2 Surgeon | Surgen
+2 Psychologist | Psych | Pyschologist | Psycologist
+2 Psychiatrist | Pyschiatrist | Psychiatrest
+2 Scientist | Research scientist | Researcher
+2 Physiotherapist | Physio | Physical therapist | Fisiotherapist
+2 Optometrist | Optometrest
+2 Pilot | Airline pilot
+2 Lecturer | Professor | University lecturer | Academic | Proffesor
+2 Social worker
+2 Economist | Economest
+2 Software engineer | Software developer | Programmer
+2 Paramedic | Ambo
+2 Midwife | Midwive
+2 Occupational therapist | OT
+2 Speech pathologist | Speech therapist | Speechie
+2 Dietitian | Dietician | Nutritionist
+2 Radiographer | Radiologist | Sonographer
+2 Chiropractor | Chiro | Osteopath | Osteo
+2 Podiatrist | Foot doctor | Chiropodist
+2 Anaesthetist | Anesthesiologist | Anesthetist
+2 Paediatrician | Pediatrician | Pediatrition
+2 Judge | Magistrate
+2 Geologist
+2 Chemist (scientist) | Research chemist
+2 Physicist
+2 Biologist | Marine biologist | Microbiologist
+2 Astronomer | Astrophysicist
+2 Mathematician | Statistician | Actuary
+2 Librarian
+2 School counsellor | Counsellor | Counselor | School psychologist
+2 Principal | School principal | Headmaster | Headmistress
+2 Diplomat | Ambassador
+3 Data scientist | Data analyst
+3 Urban planner | Town planner | City planner
+3 Landscape architect
+3 Interior architect
+3 Quantity surveyor | Surveyor
+3 Archaeologist | Archeologist
+3 Historian
+3 Anthropologist
+3 Sociologist
+3 Epidemiologist
+3 Pathologist
+3 Cardiologist | Heart surgeon | Heart doctor
+3 Neurologist | Neurosurgeon | Brain surgeon
+3 Dermatologist | Skin doctor
+3 Oncologist | Cancer specialist
+3 Obstetrician | Gynaecologist | Gynecologist | OB-GYN
+3 Ophthalmologist | Eye surgeon | Eye doctor
+3 Orthodontist
+3 Audiologist
+3 Exercise physiologist
+3 Orthoptist
+3 Prosthetist | Orthotist
+3 Medical scientist | Lab scientist
+3 Forensic scientist
+3 Pharmacologist
+3 Zoologist
+3 Botanist
+3 Ecologist | Environmental scientist
+3 Meteorologist | Weather forecaster
+3 Oceanographer
+3 Volcanologist
+3 Seismologist
+3 Hydrologist
+3 Agronomist | Agricultural scientist
+3 Food scientist | Food technologist
+3 Materials scientist
+3 Patent attorney
+3 Public prosecutor | Prosecutor | Crown prosecutor
+3 Public defender
+3 Conveyancer
+3 Financial planner | Financial adviser | Financial advisor
+3 Auditor
+3 Investment banker | Banker
+3 Management consultant | Consultant
+3 Policy analyst | Policy adviser
+3 Speechwriter
+3 Journalist | Reporter
+3 Translator | Interpreter
+3 Clinical psychologist
+3 Neuroscientist
+3 Geneticist | Genetic counsellor
+3 Biomedical engineer
+3 Aerospace engineer | Rocket scientist
+3 Nuclear physicist
+3 Astronaut
+3 Museum curator | Curator
+3 Archivist
+3 Conservator
+3 University dean | Dean | Vice-chancellor
+3 Early childhood teacher | Kindergarten teacher | Preschool teacher
+3 Special education teacher | Special needs teacher
+3 Music therapist | Art therapist
+4 Cartographer | Mapmaker
+4 Entomologist
+4 Ornithologist
+4 Herpetologist
+4 Palaeontologist | Paleontologist
+4 Egyptologist
+4 Mycologist
+4 Toxicologist
+4 Endocrinologist
+4 Haematologist | Hematologist
+4 Rheumatologist
+4 Nephrologist
+4 Gastroenterologist
+4 Immunologist
+4 Virologist
+4 Glaciologist
+4 Crystallographer
+4 Cryptographer
+4 Linguist
+4 Lexicographer
+6 Hyperbaric physician | Diving doctor | Dive doctor :: A doctor trained to treat divers with the bends, sealing them into a pressure chamber to squeeze the gas bubbles back into their blood.
+x Plumber | Electrician | Carpenter | Hairdresser | Chef :: A skilled job, but you learn it through an apprenticeship or TAFE, not a degree.
+2~ Police officer | Police | Detective :: Most police train at an academy, not a uni, but many now earn a policing degree. We'll allow it.

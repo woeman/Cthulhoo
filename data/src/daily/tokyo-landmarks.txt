@@ -1,0 +1,56 @@
+id: tokyo-landmarks
+text: Name a famous landmark, district or attraction in Tokyo.
+category: geography
+flavor: Neon glows above the busiest crossing on Earth. Down here, nobody crosses anything, and nobody hurries.
+rules: Any well-known landmark, district, temple, shrine, park, museum, market or attraction in Tokyo.
+---
+1 Tokyo Tower | Tokio Tower | Tokyo tower
+1 Tokyo Skytree | Skytree | Sky Tree | Sky tree
+1 Shibuya Crossing | Shibuya | Scramble crossing | Shibuya scramble
+1 Hachiko statue | Hachiko | Hachikō | Statue of Hachiko | Hachiko dog
+1 Senso-ji | Sensoji | Sensō-ji | Asakusa temple | Asakusa Kannon
+1 Imperial Palace | Tokyo Imperial Palace | Emperor's palace | Kokyo
+1 Tokyo Disneyland | Disneyland | Tokyo Disney | Disney Tokyo
+2~ Mount Fuji | Mount Fuji views | Fuji :: Not in Tokyo, but you can see it from the city on a clear day. We'll allow it.
+1 Akihabara | Akiba | Electric Town
+1 Harajuku | Takeshita Street | Takeshita Dori
+2 Shinjuku | Shinjuku Station | Kabukicho
+2 Ginza | Ginza shopping
+2 Meiji Shrine | Meiji Jingu | Meiji-jingu
+2 Asakusa | Kaminarimon | Thunder Gate | Nakamise | Nakamise Street
+2 Tsukiji Market | Tsukiji | Tsukiji fish market | Toyosu Market | Toyosu
+2 Ueno Park | Ueno | Ueno Zoo | Pandas at Ueno
+2 Tokyo DisneySea | DisneySea | Disney Sea
+2 Ghibli Museum | Studio Ghibli Museum | Ghibli
+2 teamLab | teamLab Planets | teamLab Borderless | Team Lab
+2 Odaiba | Gundam statue | Giant Gundam | Unicorn Gundam
+2 Rainbow Bridge | Rainbow bridge Tokyo
+2 Shinjuku Gyoen | Shinjuku Gyoen National Garden
+2 Yoyogi Park | Yoyogi
+2 Tokyo Dome | Tokyo Dome City | Big Egg
+2 Golden Gai | Shinjuku Golden Gai
+2 Roppongi | Roppongi Hills | Mori Tower | Tokyo City View
+2 Tokyo Station | Marunouchi | Tokyo station building
+2 Sumida River | Sumida | Sumida River cruise
+2 Pokémon Center | Pokemon Center | Pokemon Centre
+2 Sanrio Puroland | Puroland | Hello Kitty Land
+2 Ryogoku | Ryogoku Kokugikan | Sumo stadium | Sumo
+2 Tokyo National Museum | National Museum
+2 Shibuya Sky | Shibuya Scramble Square
+2 Shimokitazawa | Shimokita
+2 Nakano Broadway | Nakano
+2 Yanaka | Yanaka Ginza
+2 Ikebukuro | Sunshine City | Sunshine 60
+2 Kappabashi | Kitchen Town
+2 Godzilla Head | Godzilla statue | Hotel Gracery Godzilla
+2 Bullet train | Shinkansen
+2 Yamanote Line | Yamanote | JR Yamanote
+2 Cherry blossoms | Sakura | Hanami | Chidorigafuchi | Meguro River
+3+ Zojo-ji / Zojoji / Zōjō-ji | Gotokuji / Gotoku-ji / Lucky cat temple | Hie Shrine | Nezu Shrine | Kanda Myojin | Yushima Tenjin | Tokyo Daijingu | Hamarikyu / Hama-rikyu Gardens | Rikugien | Koishikawa Korakuen | Kiyosumi Garden | Imperial Palace East Gardens / East Gardens | Inokashira Park / Kichijoji | Mount Takao / Takao | Showa Kinen Park
+3+ Edo-Tokyo Museum | National Museum of Nature and Science | Miraikan / National Museum of Emerging Science | Mori Art Museum | National Art Center | Tokyo Metropolitan Government Building / Tocho / Government Building | Nippon Budokan / Budokan | National Stadium / Olympic Stadium | Tokyo Big Sight / Big Sight | Kabuki-za / Kabukiza | Imperial Hotel | Tokyo International Forum
+3+ Omotesando / Omotesando Hills | Aoyama | Daikanyama | Nakameguro / Naka-meguro | Ebisu / Ebisu Garden Place | Ameyoko / Ameya-Yokocho | Jimbocho / Book town | Koenji | Kagurazaka | Tsukishima / Monja Street | Asakusabashi | Kuramae | Kiyosumi-Shirakawa | Gotanda | Shinagawa | Shimbashi | Yurakucho | Shiodome | Akasaka | Toranomon / Toranomon Hills | Azabudai Hills | Shibuya 109 | Center Gai | Cat Street
+3+ Haneda Airport / Haneda | Narita Airport / Narita | Tokyo Metro / Subway | Hato Bus | Yurikamome | Tokyo Monorail
+3+ Kidzania Tokyo / KidZania | Joypolis / Tokyo Joypolis | Legoland Discovery Center | Sunshine Aquarium | Sumida Aquarium | Shinagawa Aquarium | Tama Zoo | Kasai Rinkai Park / Diamond and Flower Ferris Wheel | Hanayashiki / Asakusa Hanayashiki | Yomiuriland | Shibuya Hikarie | Tokyu Plaza
+3+ Mario Kart street karting / Street go-karts | Owl cafe / Cat cafe | Maid cafes / Maid cafe | Capsule hotels | Purikura / Photo booths | Arcades / Game centres | Pachinko parlours | Don Quijote / Donki | Tokyu Hands / Hands | Uniqlo Ginza | Itoya / Itoya Ginza | Mandarake | Yodobashi Camera | Bic Camera
+6 Nihonbashi | Nihonbashi bridge :: The bridge that marks kilometre zero for Japan's national roads. Distances to Tokyo are measured from a marker on it.
+x Fushimi Inari | Kinkaku-ji | Golden Pavilion | Nara | Osaka Castle | Dotonbori | Hiroshima :: A famous Japanese sight, but not in Tokyo.

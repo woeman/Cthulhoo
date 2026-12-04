@@ -1,0 +1,83 @@
+id: noisy-animals
+text: Name a really noisy animal.
+category: nature
+flavor: Down here every creature is silent. Up there, some of them never stop. Name the loudmouths.
+rules: Any animal well known for being loud, from screeching birds and barking dogs to roaring big cats and buzzing insects.
+---
+1 Dog | Dogs | Barking dog | Puppy | Puppies | Dogg
+1 Rooster | Roosters | Cockerel | Cock-a-doodle-doo | Roosta
+1 Cockatoo | Cockatoos | Sulphur-crested cockatoo | Cocky | Cockatoo bird | Cocatoo
+1 Kookaburra | Kookaburras | Kookaburra laughing | Kookaburrah | Kookabura
+1 Lion | Lions | Roaring lion | Lyon
+1 Parrot | Parrots | Parot | Macaw | Macaws | Galah | Galahs | Lorikeet | Lorikeets | Rainbow lorikeet
+1 Cicada | Cicadas | Sicada | Cicarda | Green grocer | Black prince
+1 Frog | Frogs | Croaking frog | Bullfrog | Toad
+1 Donkey | Donkeys | Donkie | Hee-haw
+1 Elephant | Elephants | Elephent | Trumpeting elephant
+2 Howler monkey | Howler monkeys | Monkey | Monkeys
+2 Cricket | Crickets | Crickit
+2 Seagull | Seagulls | Gull | Gulls | Seagul
+2 Magpie | Magpies | Maggie | Swooping magpie
+2 Crow | Crows | Raven | Ravens
+2 Goose | Geese | Gooses
+2 Duck | Ducks | Quacking duck
+2 Peacock | Peacocks | Peafowl | Peahen
+2 Cat | Cats | Kitten | Tomcat | Cats fighting
+2 Cow | Cows | Bull | Cattle
+2 Pig | Pigs | Piglet | Squealing pig
+2 Goat | Goats | Screaming goat
+2 Sheep | Lamb | Lambs
+2 Horse | Horses | Pony | Neighing horse
+2 Wolf | Wolves | Howling wolf
+2 Coyote | Coyotes
+2 Hyena | Hyenas | Laughing hyena
+2 Tiger | Tigers
+2 Gorilla | Gorillas
+2 Chimpanzee | Chimpanzees | Chimp | Chimps
+2 Whale | Whales | Blue whale | Humpback whale | Sperm whale
+2 Sea lion | Sea lions | Seal | Seals
+2 Walrus | Walruses
+2 Koala | Koalas | Grunting koala | Bellowing koala
+2 Possum | Possums | Brushtail possum
+2 Tasmanian devil | Tasmanian devils | Tassie devil
+2 Fox | Foxes | Screaming fox
+2 Owl | Owls | Barking owl | Barn owl
+2 Bee | Bees | Bumblebee | Buzzing bee
+2 Mosquito | Mosquitoes | Mozzie | Mozzies
+2 Fly | Flies | Blowfly | Blowflies
+2 Chicken | Chickens | Hen | Hens | Chook | Chooks
+2 Turkey | Turkeys | Gobbling turkey
+3~ Baby | Babies | Crying baby :: The deep knows they're noisy. It allows it.
+2 Dolphin | Dolphins | Clicking dolphin
+2 Bat | Bats | Fruit bat | Fruit bats | Flying fox | Flying foxes
+2 Lyrebird | Lyrebirds | Superb lyrebird
+2 Bellbird | Bellbirds | Bell miner
+2 Plover | Plovers | Masked lapwing | Spur-winged plover
+2 Curlew | Curlews | Bush stone-curlew | Bush curlew
+2 Currawong | Currawongs
+2 Noisy miner | Noisy miners | Miner bird | Myna | Indian myna | Mynah
+2 Emu | Emus | Drumming emu
+2 Cassowary | Cassowaries
+2 Crocodile | Crocodiles | Alligator | Alligators
+2 Bear | Bears | Grizzly bear | Grizzly
+2 Moose | Elk | Deer | Stag | Red deer
+2 Camel | Camels
+3 Koel | Koels | Eastern koel | Rainbird
+3 Channel-billed cuckoo | Stormbird
+3 Whipbird | Eastern whipbird
+3 Pistol shrimp | Snapping shrimp
+3 Kakapo | Kākāpō
+3 Kea | Keas
+3 Siamang | Gibbon | Gibbons
+3 Jackal | Jackals
+3 Barking gecko | Gecko | Geckos | Tokay gecko
+3 Hissing cockroach | Madagascar hissing cockroach
+3 Guinea fowl | Guineafowl
+3 Cuckoo | Cuckoos
+3 Coqui frog | Coquí
+3 Corncrake
+3 Screaming hairy armadillo
+3 Bittern | Australasian bittern
+6 Water boatman | Lesser water boatman :: A tiny water bug that sings by rubbing its body parts together; for its size it may be the loudest animal on Earth.
+x Fish | Goldfish | Snail | Worm | Butterfly | Jellyfish | Giraffe | Sloth | Rabbit :: That one is very quiet.
+x Animal | Noise | Loud :: Which animal? The deep wants a name.

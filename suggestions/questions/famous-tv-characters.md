@@ -1,0 +1,345 @@
+# Name a famous character from a live-action TV show.
+
+Question id: `famous-tv-characters` · category: culture · source: `data/daily-more.json`
+
+Rules: Any well-known character from a live-action TV series (any country), by name. Cartoons don't count here.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (316 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- Sheldon Cooper — Sheldon | Sheldon Copper
+- Ross Geller — Ross
+- Rachel Green — Rachel
+- Joey Tribbiani — Joey | Joey Tribiani
+- Chandler Bing — Chandler
+- Monica Geller — Monica
+- Phoebe Buffay — Phoebe | Pheobe
+- Eleven
+- Walter White — Heisenberg
+- Michael Scott
+- Doctor Who — The Doctor
+- Mr. Bean
+
+### Tier 2: common (79)
+
+- Dwight Schrute — Dwight
+- Jim Halpert — Jim
+- Pam Beesly — Pam
+- David Brent
+- Jon Snow
+- Daenerys Targaryen — Daenerys | Khaleesi | Dany
+- Tyrion Lannister — Tyrion
+- Arya Stark — Arya
+- Cersei Lannister — Cersei
+- Sherlock Holmes — Sherlock
+- Jessica Fletcher
+- Hannah Montana — Miley Stewart
+- Carrie Bradshaw
+- Will Smith — The Fresh Prince
+- Carlton Banks — Carlton
+- Steve Urkel — Urkel
+- Fonzie — The Fonz | Arthur Fonzarelli
+- Kramer — Cosmo Kramer
+- Jerry Seinfeld — Jerry
+- George Costanza — George
+- Elaine Benes — Elaine
+- Frasier Crane — Frasier
+- Niles Crane — Niles
+- Ted Mosby — Ted
+- Barney Stinson — Barney
+- Leonard Hofstadter — Leonard
+- Penny
+- Howard Wolowitz — Howard
+- Raj Koothrappali — Raj
+- Jesse Pinkman — Jesse
+- Saul Goodman — Jimmy McGill
+- Tony Soprano
+- Don Draper
+- Dr. House — Gregory House | House
+- Meredith Grey
+- Dr. McDreamy — McDreamy | Derek Shepherd
+- J.D. — John Dorian
+- Jake Peralta
+- Captain Holt — Raymond Holt
+- Leslie Knope
+- Ron Swanson
+- April Ludgate
+- Phil Dunphy
+- Gloria Pritchett — Gloria
+- Cam Tucker — Cameron Tucker
+- Mitchell Pritchett
+- Jay Pritchett
+- Wednesday Addams — Wednesday
+- Mike Wheeler
+- Dustin Henderson — Dustin
+- Lucas Sinclair
+- Will Byers
+- Steve Harrington
+- Jim Hopper — Hopper
+- Captain Kirk — James T. Kirk | Kirk
+- Spock — Mr Spock
+- Fox Mulder — Mulder
+- Dana Scully — Scully
+- Buffy Summers — Buffy
+- MacGyver
+- Basil Fawlty
+- Del Boy — Derek Trotter | Del Boy Trotter
+- Rodney Trotter — Rodney
+- Blackadder — Edmund Blackadder
+- Baldrick
+- Kath Day-Knight
+- Kim Craig
+- Sharon Strzelecki
+- Ja'mie King — Ja'mie
+- Harold Bishop
+- Alf Stewart — Alf
+- Dexter Morgan — Dexter
+- Zack Morris
+- Uncle Jesse — Jesse Katsopolis
+- Lorelai Gilmore
+- Rory Gilmore
+- Luke Danes
+- Skippy — Skippy the Bush Kangaroo
+- Daleks — Dalek
+
+### Tier 3: known to fans (224)
+
+- Joyce Byers
+- Vecna
+- Ted Lasso
+- Roy Kent
+- Fleabag
+- Villanelle
+- Eve Polastri
+- Tommy Shelby
+- Lady Mary — Lady Mary Crawley
+- Violet Crawley — Dowager Countess
+- Mr. Carson
+- Captain Picard — Jean-Luc Picard | Picard
+- Data
+- Worf
+- Uhura
+- Scotty
+- Dr. McCoy — Bones
+- Angel
+- Spike
+- Xena
+- Hercules
+- Magnum — Thomas Magnum
+- B.A. Baracus — Mr T
+- Hannibal Smith
+- Howling Mad Murdock — Murdock
+- Templeton Peck — Faceman
+- Michael Knight
+- KITT
+- Bo Duke
+- Luke Duke
+- Daisy Duke
+- J.R. Ewing
+- Hawkeye Pierce — Hawkeye
+- Radar O'Reilly — Radar
+- Manuel
+- Sybil Fawlty
+- Victor Meldrew
+- Hyacinth Bucket — Mrs Bucket
+- Arnold Rimmer — Rimmer
+- Dave Lister — Lister
+- Kryten
+- Ali G
+- Alan Partridge
+- Mrs Brown — Agnes Brown
+- Mr G
+- Jonah Takalua — Jonah
+- Daryl Kerrigan
+- Lou Carpenter
+- Karl Kennedy — Dr Karl Kennedy
+- Susan Kennedy
+- Toadie — Toadfish Rebecchi | Jarrod Rebecchi
+- Paul Robinson
+- Scott Robinson
+- Charlene Robinson — Charlene Mitchell | Charlene
+- Madge Bishop
+- Irene Roberts
+- Sally Fletcher
+- Pippa Ross
+- Leah Patterson
+- Ailsa Stewart
+- Marilyn Chambers
+- P.J. Hasham
+- Tom Croydon
+- Maggie Doyle
+- Jack Irish
+- Miss Fisher — Phryne Fisher
+- Cleaver Greene
+- Jack Bauer
+- Lizzie McGuire
+- A.C. Slater — Slater
+- Kelly Kapowski
+- Screech — Samuel Powers
+- Lisa Turtle
+- Jessie Spano
+- Dan Conner
+- Roseanne Conner
+- Darlene Conner
+- Becky Conner
+- Al Bundy
+- Peg Bundy
+- Kelly Bundy
+- Bud Bundy
+- Danny Tanner
+- Joey Gladstone
+- D.J. Tanner
+- Stephanie Tanner
+- Michelle Tanner
+- Kimmy Gibbler
+- Cory Matthews
+- Topanga — Topanga Lawrence
+- Mr. Feeny
+- Malcolm — Malcolm in the Middle
+- Raymond Barone
+- Doug Heffernan
+- Charlie Harper
+- Alan Harper
+- Jake Harper
+- Serena van der Woodsen
+- Blair Waldorf
+- Chuck Bass
+- Ryan Atwood
+- Seth Cohen
+- Marissa Cooper
+- Summer Roberts
+- Rachel Berry
+- Kurt Hummel
+- Finn Hudson
+- Sue Sylvester
+- Nick Miller
+- Jess Day
+- Schmidt
+- Winston Bishop
+- Eleanor Shellstrop
+- Chidi Anagonye — Chidi
+- Janet
+- Tahani Al-Jamil — Tahani
+- Jason Mendoza
+- David Rose
+- Moira Rose
+- Johnny Rose
+- Alexis Rose
+- Rick Grimes
+- Daryl Dixon
+- Negan
+- Michonne
+- The Mandalorian — Mando | Din Djarin
+- Grogu — Baby Yoda
+- Ahsoka Tano — Ahsoka
+- Geralt of Rivia — Geralt
+- The Professor
+- Tokyo
+- Berlin
+- Seong Gi-hun — Player 456 | Gi-hun
+- Wanda Maximoff — Scarlet Witch
+- Vision
+- Homelander
+- Billy Butcher — Butcher
+- Five — Number Five
+- Joel Miller
+- Ellie Williams
+- Carmy — Carmen Berzatto
+- Kendall Roy
+- Logan Roy
+- Shiv Roy
+- Roman Roy
+- Tom Wambsgans
+- Cousin Greg
+- Beth Harmon
+- Daphne Bridgerton
+- Simon Basset
+- Lady Whistledown
+- Emily Cooper — Emily in Paris
+- Mike Ehrmantraut
+- Gus Fring
+- Hank Schrader
+- Skyler White
+- Lucifer Morningstar — Lucifer
+- Dean Winchester
+- Sam Winchester
+- Elena Gilbert
+- Damon Salvatore
+- Stefan Salvatore
+- Olivia Pope
+- Annalise Keating
+- Harvey Specter
+- Mike Ross
+- Donna Paulsen
+- Louis Litt
+- Barry Allen — The Flash
+- Oliver Queen — Green Arrow
+- Captain Mainwaring
+- Private Pike
+- Corporal Jones
+- Patsy Stone — Patsy
+- Edina Monsoon — Edina | Eddy
+- Father Ted
+- Father Dougal — Dougal
+- Mrs Doyle
+- Bernard Black
+- Maurice Moss — Moss
+- Roy Trenneman
+- Jen Barber
+- Mark Corrigan
+- Jeremy Usborne — Jez
+- Super Hans
+- Gavin Shipman
+- Stacey West
+- Smithy
+- Nessa Jenkins — Nessa
+- Will McKenzie
+- Simon Cooper
+- Jay Cartwright
+- Neil Sutherland
+- Erin Quinn
+- Michelle Mallon
+- Orla McCool
+- Clare Devlin
+- James Maguire
+- Sister Michael
+- Dr Martin Ellingham — Doc Martin
+- DCI Barnaby — Tom Barnaby
+- Inspector Morse — Morse
+- Hercule Poirot — Poirot
+- Miss Marple
+- Luther — John Luther
+- Ted Hastings
+- Gilbert Blythe
+- Anne Shirley — Anne of Green Gables
+- Laura Ingalls
+- Pa Ingalls — Charles Ingalls
+- Lucy Ricardo
+- Ricky Ricardo
+- Gilligan
+- The Skipper
+- Mister Ed — Mr. Ed
+- Flipper
+- Mork
+- Captain Jack Harkness — Jack Harkness
+- Rose Tyler
+- Clara Oswald
+- Amy Pond
+- Davros
+- Dr Watson — John Watson
+- Jim Moriarty — Moriarty
+
+### Tier 6: rare jackpots (1)
+
+- Mr Squiggle
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Homer Simpson | Bart Simpson | SpongeBob | Peter Griffin | Bluey | Peppa Pig | Scooby-Doo | Bugs Bunny — "A cartoon character. The deep wants live action."

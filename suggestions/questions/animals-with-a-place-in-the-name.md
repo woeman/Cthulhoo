@@ -1,0 +1,319 @@
+# Name an animal with a place in its name.
+
+Question id: `animals-with-a-place-in-the-name` · category: nature · source: `data/daily-more.json`
+
+Rules: Any real animal or breed whose everyday name includes a country, region, island, city or continent, like a Tasmanian devil.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (289 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Tasmanian devil — Tassie devil | Tasmanian devils | Tazmanian devil
+- African elephant — African elephants | African bush elephant | African forest elephant
+- Asian elephant — Indian elephant | Asian elephants
+- Bengal tiger — Bengal tigers | Royal Bengal tiger
+- Siberian tiger — Siberian tigers
+- Siberian husky — Siberian huskies | Siberian huskey
+- German shepherd — German shepherds | German shepard | Alsatian
+- Komodo dragon — Komodo dragons | Komodo
+- Galápagos tortoise — Galapagos turtle | Giant Galapagos tortoise
+- Labrador — Labrador retriever | Labradors | Labradoodle
+- Arctic fox — Arctic foxes | Artic fox
+
+### Tier 2: common (40)
+
+- Australian cattle dog — Blue heeler
+- Australian shepherd — Aussie shepherd
+- Australian kelpie
+- Australian magpie
+- Australian pelican
+- Australian sea lion
+- Australian king parrot
+- Tasmanian tiger — Tassie tiger
+- Tasmanian pademelon
+- Tasmanian native hen
+- New Zealand fur seal
+- New Zealand sea lion
+- Queensland fruit fly
+- Queensland grouper
+- Sydney funnel-web spider — Sydney funnel web
+- Japanese macaque
+- Japanese spider crab
+- Japanese beetle
+- Japanese quail
+- Japanese Akita — Akita
+- Chinese alligator
+- Chinese giant salamander
+- Chinese crested dog — Chinese crested
+- Chinese water deer
+- Chinese pangolin
+- Indian rhinoceros — Indian rhino
+- Indian peafowl — Indian peacock
+- Indian cobra
+- Indian python
+- Indian ringneck — Indian ringneck parakeet
+- Indian star tortoise
+- Indian flying fox
+- African grey — African grey parrot | African gray parrot
+- African wild dog — African painted dog
+- African lion
+- African penguin
+- African buffalo — Cape buffalo
+- African fish eagle
+- African clawed frog
+- African bullfrog
+
+### Tier 3: known to fans (237)
+
+- African dwarf frog
+- African pygmy hedgehog — African hedgehog
+- Cape fur seal
+- Cape cobra
+- Cape gannet
+- American alligator
+- American bison
+- American black bear
+- American crocodile
+- American robin
+- American bulldog
+- American Staffordshire terrier — Amstaff
+- American bald eagle
+- Arctic hare
+- Arctic wolf
+- Arctic tern
+- Arctic char
+- Antarctic krill
+- Antarctic fur seal
+- Antarctic toothfish
+- Amazon river dolphin — Amazon dolphin
+- Amazon parrot
+- Nile crocodile — Nile crocodiles
+- Nile perch
+- Nile monitor
+- Egyptian cobra
+- Egyptian goose
+- Egyptian Mau
+- Egyptian vulture
+- Sumatran tiger
+- Sumatran orangutan
+- Sumatran rhino
+- Sumatran elephant
+- Bornean orangutan
+- Javan rhino — Javan rhinoceros
+- Malayan tapir
+- Malayan sun bear
+- Malayan tiger
+- Philippine eagle
+- Philippine tarsier
+- Madagascar hissing cockroach — Hissing cockroach
+- Madagascan day gecko
+- Siamese cat — Siamese
+- Siamese fighting fish
+- Persian cat — Persian
+- Burmese cat — Burmese
+- Burmese python
+- Russian blue
+- Russian tortoise
+- Turkish Van
+- Turkish Angora
+- Abyssinian — Abyssinian cat | Abyssinian guinea pig
+- Himalayan cat — Himalayan
+- Balinese cat — Balinese
+- Bengal cat
+- Maine coon — Maine coon cat
+- Manx cat — Manx
+- Scottish fold
+- Scottish terrier — Scottie
+- Scottish wildcat
+- Highland cow — Highland cattle | Scottish highland cow
+- Shetland pony
+- Shetland sheepdog — Sheltie
+- Welsh corgi — Pembroke Welsh corgi
+- Welsh pony
+- Welsh terrier
+- Irish setter
+- Irish wolfhound
+- Irish terrier
+- English bulldog — British bulldog
+- English springer spaniel — Springer spaniel
+- English setter
+- English cocker spaniel
+- English sparrow
+- British shorthair — British blue
+- French bulldog — Frenchie | French bulldogs
+- French poodle
+- French angelfish
+- Great Dane — Great Danes
+- Dalmatian — Dalmatians | Dalmation
+- Pomeranian — Pomeranians
+- Maltese — Maltese terrier
+- Chihuahua — Chihuahuas
+- Pekingese — Pekinese
+- Tibetan mastiff
+- Tibetan terrier
+- Tibetan fox
+- Afghan hound — Afghan
+- Rhodesian ridgeback
+- Newfoundland — Newfie
+- Labrador duck
+- Boston terrier
+- Yorkshire terrier — Yorkie
+- Border collie
+- Bernese mountain dog — Bernese
+- Saint Bernard — St Bernard
+- Portuguese water dog
+- Portuguese man o' war — Portuguese man-of-war
+- Spanish mackerel
+- Spanish ibex
+- Andalusian horse — Andalusian
+- Arabian horse — Arabian | Arab horse
+- Arabian camel
+- Arabian oryx
+- Bactrian camel — Bactrian
+- Mongolian gerbil
+- Mongolian wild horse
+- Clydesdale — Clydesdales
+- Suffolk sheep
+- Suffolk Punch
+- Jersey cow — Jersey cattle | Jersey
+- Guernsey cow — Guernsey
+- Hereford — Hereford cattle
+- Aberdeen Angus — Angus | Black Angus
+- Holstein — Holstein Friesian | Friesian
+- Texas longhorn
+- Rhode Island Red — Rhode Island red chicken
+- Plymouth Rock
+- Orpington
+- Australorp
+- Leghorn
+- Peking duck — Pekin duck
+- Muscovy duck
+- Indian runner duck — Runner duck
+- Canada goose — Canadian goose | Canada geese
+- Canadian lynx — Canada lynx
+- Alaskan malamute — Malamute
+- Alaskan king crab
+- Alaskan brown bear — Kodiak bear
+- California condor
+- California sea lion
+- Californian quail
+- Florida panther
+- Mexican axolotl
+- Mexican hairless dog
+- Mexican red-knee tarantula — Mexican redknee
+- Brazilian wandering spider
+- Bolivian squirrel monkey
+- Peruvian guinea pig — Peruvian
+- Chilean flamingo
+- Patagonian mara
+- Andean condor
+- Andean bear
+- Caribbean reef shark
+- Caribbean flamingo — American flamingo
+- Cuban crocodile
+- Jamaican fruit bat
+- Hawaiian monk seal
+- Hawaiian goose
+- Galápagos penguin
+- Galápagos finch
+- Galápagos marine iguana
+- Christmas Island red crab — Christmas Island crab
+- Kangaroo Island kangaroo
+- Fraser Island dingo — K'gari dingo
+- Norfolk Island green parrot
+- Murray cod
+- Murray crayfish
+- Gippsland earthworm — Giant Gippsland earthworm
+- Barrier Reef anemonefish
+- Torresian crow
+- Torresian imperial pigeon
+- Kimberley rock monitor
+- Sri Lankan leopard
+- Sri Lankan elephant
+- Amur leopard
+- Amur tiger
+- Ethiopian wolf
+- Barbary macaque
+- Barbary lion
+- Barbary sheep
+- Iberian lynx
+- Eurasian lynx
+- Eurasian eagle-owl
+- Eurasian otter
+- European badger
+- European hedgehog
+- European rabbit
+- European robin
+- European bison
+- Norway rat
+- Norwegian elkhound
+- Norwegian Forest cat
+- Siberian chipmunk
+- Siberian crane
+- Siberian jay
+- Chinese hamster
+- Syrian hamster
+- Russian dwarf hamster
+- Dutch rabbit
+- Netherland dwarf
+- Holland lop
+- Flemish giant — Flemish giant rabbit
+- Belgian blue
+- Belgian Malinois
+- Belgian draught horse
+- Hanoverian
+- Holsteiner
+- Trakehner
+- Lipizzaner — Lipizzan
+- Friesian horse
+- Connemara pony
+- Exmoor pony
+- Dartmoor pony
+- New Forest pony
+- Hungarian vizsla
+- Hungarian puli
+- Weimaraner
+- Pyrenean mountain dog — Great Pyrenees
+- Anatolian shepherd
+- Caucasian shepherd
+- Neapolitan mastiff
+- Bolognese dog
+- Havanese
+- Lhasa apso
+- Japanese chin
+- Japanese spitz
+- Korean jindo — Jindo
+- Thai ridgeback
+- Taiwan blue magpie
+- Formosan black bear
+- Bali starling — Bali myna
+- Java sparrow
+- Sulawesi crested macaque — Celebes crested macaque
+- Tasmanian giant crab
+- Tasmanian wedge-tailed eagle
+- Tasmanian bettong
+- Western Australian dhufish
+- Murray River turtle — Murray turtle
+- Macquarie perch
+- Kakadu dunnart
+- Atherton antechinus
+- Daintree river ringtail possum
+- Proserpine rock-wallaby
+- Nullarbor dwarf bearded dragon
+- Kuranda tree frog
+- Cape York rock-wallaby
+
+### Tier 6: rare jackpots (1)
+
+- Lord Howe Island stick insect — Lord Howe stick insect
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Emperor penguin | Polar bear | Sea lion | Mountain goat | Desert tortoise — "A habitat, not a place you could find on a map."
+- Australian animal | Animal — "Which one? The deep wants a creature with a place in its name."

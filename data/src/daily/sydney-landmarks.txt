@@ -1,0 +1,81 @@
+id: sydney-landmarks
+text: Name a famous landmark or attraction in Sydney.
+category: geography
+flavor: Boats and bright lights crowd the water above. Down here, the same water is very, very quiet.
+rules: Any well-known landmark, beach, park, museum, building, bridge or attraction in Greater Sydney.
+---
+1 Sydney Opera House | Opera House | The Opera House | Opra House | Sydney Opera house
+1 Sydney Harbour Bridge | Harbour Bridge | The Coathanger | Coathanger | Harbor Bridge | Bridge climb | BridgeClimb
+1 Bondi Beach | Bondi | Bondai | Bondie
+1 Manly | Manly Beach | Manly ferry | The Corso
+1 Taronga Zoo | Taronga | Tarongo Zoo | Taronga zoo
+1 Darling Harbour | Darling Harbor | Darling harbour
+1 Circular Quay | Circular Key | The Quay | Circular quay
+1 The Rocks | Rocks | The Rocks markets
+1 Luna Park | Luna park | Lunar Park
+1 Sydney Tower | Centrepoint | Centrepoint Tower | Sydney Tower Eye | AMP Tower | Centerpoint tower
+2 Royal Botanic Garden | Botanic Gardens | Botanical Gardens | Royal Botanic Gardens | Botanic Garden
+2 Mrs Macquarie's Chair | Mrs Macquaries Chair | Mrs Macquarie's Point
+2 Hyde Park | Archibald Fountain | Hyde Park fountain
+2 Queen Victoria Building | QVB | Q.V.B.
+2 Sydney Cricket Ground | SCG | The SCG
+2 Sydney Olympic Park | Olympic Park | Homebush | Homebush Bay
+2 Accor Stadium | Stadium Australia | ANZ Stadium | Olympic Stadium
+2 Allianz Stadium | Sydney Football Stadium | SFS
+2 Paddy's Markets | Paddys Markets | Paddy's Market | Haymarket
+2 Chinatown | China town | Dixon Street
+2 Barangaroo | Barangaroo Reserve | Crown Sydney
+2 Fort Denison | Pinchgut | Pinchgut Island
+2 Cockatoo Island | Cockatoo island
+2 Watsons Bay | Watson's Bay | The Gap
+2 Coogee Beach | Coogee | Coogie
+2 Bronte Beach | Bronte | Tamarama
+2 Bondi to Coogee Walk | Coastal walk | Bondi to Bronte walk | Bondi Icebergs | Icebergs pool
+2 Royal National Park | The Royal | Wedding Cake Rock | Figure Eight Pools
+2 Blue Mountains | Three Sisters | Katoomba | Scenic World | Blue mountains
+2 Powerhouse Museum | Powerhouse | Museum of Applied Arts and Sciences
+2 Australian Museum | Australian museum
+2 Art Gallery of New South Wales | Art Gallery of NSW | AGNSW
+2 Museum of Contemporary Art | MCA | MCA Australia
+2 Australian National Maritime Museum | Maritime Museum | National Maritime Museum
+2 SEA LIFE Sydney Aquarium | Sydney Aquarium | Sea Life Aquarium | Sea Life
+2 WILD LIFE Sydney Zoo | Wild Life Sydney | Wildlife Sydney Zoo
+2 Madame Tussauds | Madame Tussauds Sydney | Madam Tussauds
+2 St Mary's Cathedral | St Marys Cathedral | St Mary's
+2 Sydney Town Hall | Town Hall
+2 Martin Place | Martin place
+2 Pitt Street Mall | Pitt Street | Pitt St Mall
+2 George Street | George St
+2 Kings Cross | King's Cross | Coca-Cola sign | Coke sign | The Cross
+2 Central Station | Central | Sydney Central | Sydney Terminal
+2 Sydney Airport | Mascot | Kingsford Smith Airport | Mascot Airport
+3 Anzac Bridge | ANZAC Bridge
+3 Centennial Park | Centennial parklands
+3 Sydney Fish Market | Fish Market | Fish markets
+3 Palm Beach | Summer Bay | Barrenjoey Lighthouse | Barrenjoey
+3 Cronulla | Cronulla Beach
+3 Parramatta | Parramatta Park | Parramatta River
+3 Featherdale | Featherdale Wildlife Park | Featherdale Sydney Wildlife Park
+3 Wet'n'Wild Sydney | Wet n Wild | Wet 'n' Wild | Raging Waters | Raging Waters Sydney
+3 Sydney Harbour | Port Jackson | The Harbour | Sydney harbor
+3 Vivid Sydney | Vivid | Vivid festival
+3 New Year's Eve fireworks | NYE fireworks | Harbour fireworks | Fireworks
+3+ Hyde Park Barracks | Museum of Sydney | Customs House | Observatory Hill / Sydney Observatory | Pylon Lookout | State Library / State Library of NSW / Mitchell Library | Parliament House NSW / NSW Parliament | Government House | The Mint / Sydney Mint | Sydney Hospital / Il Porcellino | Strand Arcade | Westfield Sydney | The Star / Star casino | Capitol Theatre | State Theatre | Sydney Conservatorium / Conservatorium of Music | ICC Sydney / International Convention Centre
+3+ Anzac Memorial / Anzac War Memorial | Cenotaph / Martin Place Cenotaph
+3+ Paddington / Paddington Markets | Glebe / Glebe Markets | Newtown / King Street Newtown | Surry Hills | Darlinghurst | Woolloomooloo / Woolloomooloo Wharf / Finger Wharf | Balmain | Double Bay | Rose Bay | Mosman | Kirribilli / Kirribilli House | Neutral Bay | North Sydney | Chatswood | Bankstown | Cabramatta | Penrith | Liverpool | Blacktown
+3+ Balmoral Beach / Balmoral | Shelly Beach | Clovelly / Clovelly Beach | Maroubra / Maroubra Beach | Gordon's Bay | Camp Cove | Nielsen Park / Shark Beach | Lady Bay | Freshwater / Freshwater Beach | Curl Curl | Dee Why | Collaroy | Narrabeen / Narrabeen Lakes | Mona Vale | Avalon / Avalon Beach | Whale Beach | Little Manly | Brighton-le-Sands | Bundeena | Wattamolla | Garie Beach
+3+ North Head / North Head Quarantine Station / Q Station | South Head / Hornby Lighthouse | Macquarie Lighthouse | Spit Bridge / The Spit | Manly Scenic Walkway / Spit to Manly walk | Middle Head | Bradleys Head | Shark Island | Goat Island | Clark Island | Rodd Island | Spectacle Island
+3+ Taronga Sky Safari / Sky Safari | Manly Sea Life Sanctuary | Australian Reptile Park | Symbio Wildlife Park | Sydney Zoo | Koala Park Sanctuary
+3+ Moore Park / Moore Park Golf | Entertainment Quarter / Fox Studios | Hordern Pavilion | Qudos Bank Arena / Sydney Super Dome | CommBank Stadium / Parramatta Stadium | Sydney Showground / Royal Easter Show / Easter Show | Rosehill Racecourse / Rosehill | Randwick Racecourse / Royal Randwick | Sydney Motorsport Park / Eastern Creek
+3+ Opera Bar / Opera House forecourt | Overseas Passenger Terminal | International Passenger Terminal / White Bay | Darling Quarter | Tumbalong Park | Chinese Garden of Friendship / Chinese Garden | Cockle Bay | King Street Wharf | Pyrmont Bridge | Walsh Bay | Pier One | Dawes Point | Campbell's Cove
+3+ Lane Cove National Park | Ku-ring-gai Chase / Ku-ring-gai Chase National Park | Garigal National Park | Sydney Harbour National Park | Hawkesbury River / Hawkesbury | Georges River | Lane Cove River | Wisemans Ferry | Brooklyn | Berowra Waters | Botany Bay / Kamay Botany Bay National Park | La Perouse / Bare Island | Kurnell / Captain Cook's Landing Place | Prospect Reservoir | Nepean River | Warragamba Dam
+3+ Royal Prince Alfred Hospital / RPA | University of Sydney / Sydney Uni / Quadrangle | UNSW | Macquarie University
+3+ Bicentennial Park | Sydney Park / Sydney Park chimneys | Wendy Whiteley's Secret Garden / Secret Garden | Bradfield Park | Wentworth Park | Victoria Park | Prince Alfred Park | Camperdown Memorial Rest Park | Callan Park | Ballast Point Park | Barangaroo Point
+3+ Elizabeth Bay House | Vaucluse House | Elizabeth Farm | Old Government House / Parramatta Old Government House | Experiment Farm Cottage | Susannah Place | Cadman's Cottage | Juniper Hall
+3+ Sydney Light Rail / Light rail | Sydney Metro | Monorail | Manly Fast Ferry | Ferries / Sydney Ferries | Water taxis
+4+ Harry Seidler's Australia Square / Australia Square | Deutsche Bank Place | One Central Park / Central Park | Chau Chak Wing Building / Paper bag building | Sydney Tower Skywalk / Skywalk
+4+ Mrs Macquarie's Road | Macquarie Street | Oxford Street | Crown Street | Military Road | Parramatta Road | Pacific Highway | Harbour Tunnel / Sydney Harbour Tunnel | Eastern Distributor | WestConnex | M5 | Lane Cove Tunnel
+6 Bennelong Point :: The Opera House stands on Bennelong Point, named after Woollarawarre Bennelong, a Wangal man who lived in early colonial Sydney.
+6 Tank Stream :: Sydney's first fresh water supply, a stream that now runs in pipes and tunnels deep under the CBD.
+x Melbourne Cricket Ground | MCG | Federation Square | Flinders Street Station :: That's in Melbourne, the other big city down south.
+x Big Banana | Big Pineapple | Uluru | Great Barrier Reef :: A great Australian landmark, but not in Sydney.

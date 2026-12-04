@@ -1,0 +1,321 @@
+# Name an animal with another animal's name inside its name.
+
+Question id: `animals-named-after-other-animals` · category: nature · source: `data/daily-more.json`
+
+Rules: Any real animal whose everyday name contains the name of a different animal, like a fish named after a cat.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (292 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (16)
+
+- Catfish — Catfsh
+- Sea lion — Sea lions
+- Seahorse — Seahorses
+- Dogfish — Dogfsh
+- Tiger shark — Tiger sharks
+- Zebra finch — Zebra finches
+- Leopard seal — Leopard seals | Lepard seal
+- Elephant seal — Elephant seals
+- Killer whale — Killer whales
+- Ant-eater — Anteaters | Giant anteater
+- Bullfrog — Bullfrogs
+- Lionfish — Lionfsh
+- Guinea pig — Guinea pigs | Guinnea pig | Guinea pigg
+- Prairie dog — Prairie dogs | Prarie dog
+- Hedgehog — Hedgehogs | Hedgehogg
+- Mountain lion — Mountain lions
+
+### Tier 2: common (38)
+
+- Tiger snake — Tiger snakes
+- Wolf spider — Wolf spiders
+- Horsefly — Horseflies
+- Mouse deer
+- Rat snake — Rat snakes
+- Cat shark
+- Bull shark — Bull sharks
+- Bull ant — Bull ants | Bulldog ant
+- Bulldog — Bulldogs
+- Bull terrier — Bull terriers
+- Bullfinch — Bullfinches
+- Tiger moth — Tiger moths
+- Tiger beetle — Tiger beetles
+- Tiger prawn — Tiger prawns
+- Tiger quoll
+- Tiger salamander
+- Tiger fish
+- Leopard gecko — Leopard geckos
+- Leopard shark
+- Leopard tortoise
+- Leopard frog
+- Leopard cat
+- Zebra shark
+- Zebra fish
+- Zebra mussel — Zebra mussels
+- Zebra spider
+- Horse mackerel
+- Horseshoe crab — Horseshoe crabs
+- Elephant shrew
+- Elephant fish
+- Elephant beetle
+- Elephant bird
+- Spider monkey — Spider monkeys
+- Spider crab — Spider crabs | Japanese spider crab
+- Squirrel monkey — Squirrel monkeys
+- Squirrel glider
+- Fox terrier — Fox terriers
+- Flying fox — Flying foxes
+
+### Tier 3: known to fans (236)
+
+- Fox squirrel
+- Wolf eel
+- Wolf fish
+- Bear cat
+- Mouse lemur — Mouse lemurs
+- Kangaroo rat — Kangaroo rats
+- Kangaroo mouse
+- Rabbit fish
+- Bat ray — Bat rays
+- Batfish
+- Bee hummingbird
+- Bee-eater — Rainbow bee-eater
+- Ant lion
+- Snakehead — Snakehead fish
+- Snake-necked turtle
+- Snakefly
+- Eagle ray — Spotted eagle ray
+- Eagle owl — Eurasian eagle-owl
+- Hawk moth
+- Hawksbill turtle — Hawksbill
+- Owl monkey — Night monkey
+- Owl butterfly
+- Parrotfish
+- Pigeon guillemot
+- Goatfish
+- Toadfish
+- Frogfish
+- Frogmouth — Tawny frogmouth
+- Lizardfish
+- Crocodile fish
+- Alligator gar
+- Alligator snapping turtle — Alligator snapper
+- Cowfish
+- Cowbird
+- Camel spider — Camel spiders
+- Camel cricket
+- Duck-billed platypus — Duckbill platypus
+- Pig-nosed turtle — Fly River turtle
+- Pigfish
+- Hogfish
+- Oxeye herring
+- Seal salamander
+- Mole cricket — Mole crickets
+- Mole rat — Naked mole rat
+- Mole crab
+- Rat kangaroo — Musky rat-kangaroo
+- Butterflyfish
+- Butterfly ray
+- Mosquitofish
+- Wasp spider
+- Moth butterfly
+- Ant-mimicking spider — Ant spider
+- Crab spider — Crab spiders
+- Crab-eating macaque
+- Crab-eating fox
+- Crabeater seal
+- Lobster moth
+- Scorpionfish
+- Swan goose
+- Goose barnacle — Goose barnacles | Gooseneck barnacle
+- Turkey vulture — Turkey vultures
+- Hummingbird hawk-moth — Hummingbird moth
+- Bird-eating spider — Birdeater | Goliath birdeater
+- Fish owl
+- Fish eagle — African fish eagle
+- Fisher cat
+- Jackal buzzard
+- Lion tamarin — Golden lion tamarin
+- Lion's mane jellyfish
+- Sea mouse
+- Sea snail — Sea snails
+- Sea slug — Sea slugs
+- Sea spider — Sea spiders
+- Sea pig — Sea pigs
+- Sea butterfly
+- Sea robin
+- Sea hare
+- Sea snake — Sea snakes
+- Sea otter — Sea otters
+- Sea eagle — White-bellied sea eagle
+- Sea turtle — Sea turtles
+- Sea dragon — Leafy sea dragon | Weedy sea dragon
+- Sea wasp — Box jellyfish
+- Sea cow — Sea cows
+- Sea bass
+- Sea trout
+- Sea krait
+- Groundhog
+- Aardwolf
+- Mongoose — Mongooses | Mongeese
+- Polecat — Polecats
+- Sheepdog — Old English sheepdog
+- Cattle dog — Australian cattle dog
+- Bat-eared fox
+- Musk ox
+- Muskrat
+- Silverfish
+- Cuttlefish
+- Crayfish
+- Shellfish
+- Ringtail cat
+- Catbird — Green catbird
+- Horseshoe bat
+- Pig-tailed macaque
+- Pack rat
+- Ant bear
+- Dog whelk
+- Cat bear
+- Wolf herring
+- Cat-eyed snake
+- Rhinoceros beetle — Rhino beetle
+- Rhinoceros iguana
+- Rhinoceros hornbill
+- Giraffe weevil
+- Giraffe beetle
+- Gazelle hound
+- Zebra dove
+- Zebra duiker
+- Zebra pleco
+- Zebra moray
+- Zebra longwing
+- Tiger heron
+- Tiger mosquito — Asian tiger mosquito
+- Tiger barb
+- Tiger centipede
+- Tiger keelback
+- Tiger swallowtail
+- Leopard moth
+- Leopard slug
+- Leopard coral grouper
+- Panther chameleon
+- Lion-tailed macaque
+- Wolf snake
+- Badger dog
+- Snake eagle
+- Snake mackerel
+- Snake-eyed skink
+- Monkey frog
+- Monkey-tailed skink
+- Baboon spider
+- Squirrel cuckoo
+- Mouse opossum
+- Mouse-eared bat
+- Mousebird
+- Rat fish
+- Rat-tail — Rattail fish
+- Rabbit-eared bandicoot
+- Hare wallaby — Rufous hare-wallaby
+- Deer mouse — Deer mice
+- Elk hound — Norwegian elkhound
+- Wolfhound — Irish wolfhound
+- Deerhound — Scottish deerhound
+- Foxhound — Foxhounds | English foxhound
+- Otterhound
+- Ratting terrier — Rat terrier
+- Wolf dog
+- Pigeon hawk
+- Sparrowhawk — Collared sparrowhawk
+- Hawk-owl — Northern hawk-owl
+- Swallow-tailed kite
+- Swallowtail butterfly — Swallowtail
+- Kingfisher — Kingfishers
+- Cuckoo bee
+- Cuckoo wasp
+- Cuckoo-shrike
+- Shrike-thrush — Grey shrike-thrush
+- Pelican eel
+- Peacock spider — Peacock spiders
+- Peacock mantis shrimp
+- Peacock flounder
+- Peacock butterfly
+- Mantis shrimp
+- Mantisfly
+- Goat moth
+- Ox beetle
+- Oxpecker — Red-billed oxpecker
+- Cow shark
+- Cow killer — Velvet ant
+- Horse conch
+- Horse leech
+- Sheep tick
+- Sheepshead — Sheepshead fish
+- Mule deer
+- Dragonfly — Dragonflies
+- Butterfly — Butterflies
+- Damselfly — Damselflies
+- Firefly — Fireflies
+- Mayfly
+- Stonefly
+- Caddisfly
+- Ladybird — Ladybirds
+- Ladybug — Ladybugs
+- Frog crab
+- Toad bug
+- Shrimpfish
+- Snail kite
+- Snail-eating snake
+- Slug-eating snake
+- Worm lizard — Worm snake | Wormfish
+- Flycatcher — Flycatchers
+- Gnatcatcher
+- Antbird — Antbirds
+- Antshrike
+- Antwren
+- Antpitta
+- Ant-thrush
+- Bee fly — Bee flies
+- Bee hawk-moth
+- Wasp moth
+- Spider wasp — Tarantula hawk
+- Spider beetle
+- Scorpion fly
+- Moth fly — Drain fly
+- Fox moth
+- Owlfly
+- Owl moth
+- Parrot crossbill
+- Whale shark — Whale sharks
+- Whale-headed stork
+- Dolphinfish
+- Shark ray
+- Eel catfish
+- Eelpout
+- Salmon shark
+- Trout perch
+- Pike perch
+- Herring gull
+- Mackerel shark
+- Tuna crab
+- Jellyfish — Jellyfishes
+- Starfish
+- Crab plover
+- Oyster catcher — Oystercatchers
+- Mussel shrimp
+- Clam worm
+- Snail fish
+
+### Tier 6: rare jackpots (2)
+
+- Sloth moth
+- Elephant hawk-moth
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Fish | Bird | Animal — "Which one? The deep wants a creature whose name hides another."

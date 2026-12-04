@@ -1,0 +1,90 @@
+id: kinds-of-machine
+text: Name a kind of machine with "machine" in its name, like a washing machine.
+category: misc
+flavor: Gears turn in the drowned factory, though no hand has touched a lever in a hundred years.
+rules: Any real kind of ___ machine, by its full name or the first part alone, like "sewing" for sewing machine.
+---
+1 Washing machine | Washing | Washer | Washing mashine | Wasching machine
+1 Sewing machine | Sewing | Sowing machine | Sewing mashine
+1 Vending machine | Vending | Vendor machine | Vending mashine
+1 Coffee machine | Coffee | Espresso machine | Espresso | Coffee maker | Expresso machine
+1 Time machine | Time | Time mashine
+1 Slot machine | Slot | Poker machine | Pokies | Pokie | Fruit machine | One-armed bandit | Gaming machine
+1 Cash machine | ATM | Automatic teller machine | Cashpoint | Money machine
+1 Pinball machine | Pinball | Pin ball machine
+2 Fax machine | Fax | Facsimile machine
+2 Answering machine | Answering | Answerphone | Answer machine
+2 X-ray machine | X-ray | Xray machine | X ray machine
+2 MRI machine | MRI | MRI scanner
+2 Claw machine | Claw | Claw crane | Crane game | Grabber machine
+2 Popcorn machine | Popcorn | Popcorn maker
+2 Bread machine | Bread maker | Breadmaker | Bread-making machine
+2 Ice machine | Ice maker | Icemaker
+2 Fog machine | Smoke machine | Fog | Haze machine
+2 Bubble machine | Bubble | Bubble maker
+2 Snow machine | Snow cannon | Snowmaker | Snow gun
+2 Rowing machine | Rower | Erg | Ergometer
+2 Exercise machine | Gym machine | Weights machine
+2 Ticket machine | Ticket
+2 Parking machine | Parking meter | Pay and display machine
+2 EFTPOS machine | Eftpos | Card machine | Card reader | Tap machine
+2 Karaoke machine | Karaoke | Karioke machine
+2 Ice cream machine | Ice-cream machine | Soft serve machine | Ice cream maker
+2 Slushie machine | Slushy machine | Slurpee machine | Slush machine
+2 Gumball machine | Gumball | Lolly machine
+2 Fairy floss machine | Fairy floss | Cotton candy machine | Candy floss machine
+2 Pasta machine | Pasta maker
+2 Drum machine | Drum
+2 Lie detector machine | Lie detector | Polygraph
+2 Wave machine | Wave pool machine
+2 Dishwashing machine | Dishwasher
+2 Change machine | Coin machine | Coin counting machine | Coin counter
+2 Photocopy machine | Photocopier | Copy machine | Copier | Xerox machine
+2 Bowling machine | Pitching machine | Ball machine | Tennis ball machine
+3 Enigma machine | Enigma
+3 Turing machine | Turing
+3 Stamp machine | Stamp
+3 Ultrasound machine | Ultrasound
+3 Dialysis machine | Dialysis
+3 ECG machine | ECG | EKG | Heart monitor
+3 Heart-lung machine | Heart lung machine | Bypass machine
+3 CT machine | CT scanner | CAT scan machine | CT
+3 Milking machine | Milking
+3 Knitting machine | Knitting
+3 Embroidery machine | Embroidery
+3 Label machine | Label maker | Labeller
+3 Laminating machine | Laminator | Laminating
+3 Shredding machine | Shredder | Paper shredder
+3 Franking machine | Franking
+3 Money counting machine | Note counter
+3 Welding machine | Welder | Welding
+3 CNC machine | CNC
+3 Printing machine | Printing press
+3 Pachinko machine | Pachinko
+3 Soda machine | Soft drink machine | Drink machine | SodaStream
+3 Juice machine | Juicer
+3 Sandwich machine | Sandwich press | Jaffle maker | Jaffle iron
+3 Waffle machine | Waffle maker | Waffle iron
+3 Candy machine | Lolly dispenser
+3 Photo booth machine | Photo booth | Photobooth
+3 Cement machine | Cement mixer | Concrete mixer
+3 Bottle return machine | Reverse vending machine | Can return machine
+3 Self-checkout machine | Self-serve checkout | Self checkout
+3 Lottery machine | Ball drawing machine
+3 Flying machine | Flying machines
+3 Rube Goldberg machine | Rube Goldberg | Heath Robinson machine | Chain reaction machine
+3 Spinning machine | Spinning jenny | Spinning mule
+3 Sausage machine | Sausage maker | Mincer
+3 Tattoo machine | Tattoo gun
+3 Massage machine | Massage chair
+3 Deposit machine | Coin deposit machine | Cash deposit machine
+4 Wayback Machine | Wayback | Internet Archive
+4 Slicing machine | Meat slicer | Deli slicer
+4 Steam Machine | Valve Steam Machine
+4 Voting machine | Electronic voting machine
+4 Pinsetter machine | Pinsetter | Pinspotter
+4 Arcade machine | Arcade cabinet
+6 Tabulating machine | Hollerith machine :: Herman Hollerith's punch-card machine counted the 1890 US census. His company later became part of IBM.
+6 Jacquard machine | Jacquard loom | Jacquard :: A loom attachment from 1804 that wove patterns read from punched cards, an early ancestor of computer programs.
+x Machine | Machines :: Just "machine". Which one?
+x Robot | Computer | Engine :: A machine, sure, but the question wants one with "machine" in its name.

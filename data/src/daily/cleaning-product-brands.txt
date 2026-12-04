@@ -1,0 +1,129 @@
+id: cleaning-product-brands
+text: Name a brand of cleaning product, like a spray, a detergent or a dishwashing liquid.
+category: misc
+flavor: Scrub all you like. The stain on the cabin floor comes back every high tide.
+rules: Any real brand of household cleaning, laundry, dishwashing, air freshener or polish product, as sold in shops.
+---
+1 Spray n' Wipe | Spray and Wipe | Spray n Wipe | Spray 'n' Wipe | Spraynwipe
+1 Ajax | Ajax Spray n' Wipe
+1 Jif | Cif | Jiff | Cif Cream | Jif cream
+1 Mr Muscle | Mr. Muscle | Mister Muscle
+1 Windex | Windx
+1 Dettol | Detol | Dettoll
+1 Domestos | Domestos bleach | Domestous
+1 Finish | Finish Powerball | Finish tablets
+1 Morning Fresh | Morning fresh
+1 OMO | Omo
+2 Pine O Cleen | Pine O Clean | Pine-O-Cleen | Pine o cleen
+2 Glen 20 | Glen20 | Glen Twenty
+2 Harpic
+2 Toilet Duck | Duck
+2 White King
+2 Exit Mould | Exit Mold
+2 Mr Sheen | Mr. Sheen
+2 Pledge
+2 Fairy | Fairy Liquid
+2 Palmolive | Palmolive dishwashing liquid
+2 Sunlight
+2 Cold Power
+2 Dynamo
+2 Biozet
+2 Surf
+2 Persil
+2 Tide
+2 Napisan
+2 Vanish | Vanish Napisan
+2 Preen
+2 Sard | Sard Wonder Soap
+2 Febreze | Febreeze | Febreese
+2 Glade
+2 Air Wick | Airwick
+2 Ambi Pur
+2 Lysol
+2 Clorox
+2 Comet
+2 Gumption
+2 Bar Keepers Friend | Bar Keeper's Friend
+2 CLR
+2 Brasso
+2 Earth Choice
+2 Ecostore
+2 Method
+2 Seventh Generation
+2 Gain
+2 Downy
+2 Lenor
+2 Comfort
+2 Cuddly
+2 Fluffy
+2 Shout
+2 Spray and Wash | Spray 'n' Wash
+2 Scrubbing Bubbles
+2 Easy-Off | Easy Off | Easy-Off Bam | Bam
+2 Chux | Chux cloths
+2 Wettex
+2 Scotch-Brite | Scotch Brite | Scotchbrite
+2 Vileda
+2 Oates
+2 Sabco
+2 Bref
+2 Cascade
+2 Quantum | Finish Quantum
+2 Dawn
+2 Mr Clean | Mr. Clean | Mr Proper | Meister Proper | Don Limpio | Maestro Limpio | Monsieur Propre
+2 Pine-Sol | Pine Sol
+2 Zoflora
+2 Flash
+2 Cillit Bang
+2 Bold
+2 Ariel
+2 Fab
+3 Selleys
+3 WD-40 | WD40
+3 Bon Ami
+3 Kiwi | Kiwi shoe polish
+3 Silvo
+3 Goddard's
+3 Wright's
+3 Simple Green
+3 Mrs. Meyer's | Mrs Meyers
+3 The Pink Stuff | Pink Stuff
+3 Astonish
+3 Dri-Pak
+3 Koala Eco
+3 Abode
+3 Zero | Zero Co
+3 Bosisto's | Bosistos
+3 Ecover
+3 Murphy's Oil Soap | Murphy Oil Soap
+3 Spic and Span | Spic & Span
+3 Soft Scrub
+3 Kaboom
+3 OxiClean | Oxi Clean
+3 Purex
+3 Arm & Hammer | Arm and Hammer
+3 Snuggle
+3 Bounce | Bounce dryer sheets
+3 Swiffer
+3 Surf Excel
+3 Rin
+3 Wisk
+3 All | All detergent
+3 Era
+3 Pril
+3 Somat
+3 Calgon
+3 Duraglit
+3 Jeyes Fluid | Jeyes
+3 Viakal
+4 Carpet Fresh
+4 Resolve
+4 Woolite
+4 Softly
+4 Lux Flakes | Lux
+4 Velvet soap | Velvet
+5 Sapolio
+6 Rinso :: One of the first boxed soap powders, sold from 1908. Its radio jingles were famous, and it is still sold in parts of Asia.
+x Bleach | Detergent | Soap | Disinfectant :: That is the kind of product. Which brand?
+3+~ Coles | Woolworths / Woolies | Aldi :: A supermarket, but its own-brand cleaners sit on every shelf. We'll count it.
+x Bunnings | Officeworks :: A shop that sells cleaning products, not a brand.

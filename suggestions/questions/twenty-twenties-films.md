@@ -1,0 +1,342 @@
+# Name a film released in the 2020s (2020 onwards).
+
+Question id: `twenty-twenties-films` · category: culture · source: `data/daily-more.json`
+
+Rules: Any feature film first released in cinemas or on streaming from 2020 onwards.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (313 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Barbie — Barbi | Barbie movie
+- Oppenheimer — Openheimer | Oppenhiemer
+- Top Gun: Maverick — Maverick
+- Encanto — Encantro
+- Wicked — Wicked Part One | Wicked: For Good
+- Inside Out 2 — Inside Out Two
+- Spider-Man: No Way Home — No Way Home
+- Avatar: The Way of Water — Avatar 2 | The Way of Water | Avatar Way of Water
+- Dune — Dune: Part Two | Dune 2 | Dune Part One
+- Moana 2 — Moana Two
+- Turning Red
+
+### Tier 2: common (50)
+
+- Elvis
+- Birds of Prey
+- Trolls World Tour
+- How to Train Your Dragon
+- Everything Everywhere All at Once — Everything Everywhere
+- The Super Mario Bros. Movie — Mario Movie | The Super Mario Movie
+- Deadpool & Wolverine
+- Elemental
+- Wish
+- Luca
+- Soul
+- Lightyear
+- Raya and the Last Dragon — Raya
+- Strange World
+- Onward
+- Zootopia 2 — Zootopia Two | Zootropolis 2
+- Elio
+- Lilo & Stitch
+- A Minecraft Movie
+- The Batman
+- Black Panther: Wakanda Forever — Wakanda Forever
+- Shang-Chi and the Legend of the Ten Rings — Shang-Chi
+- Eternals
+- Black Widow
+- Doctor Strange in the Multiverse of Madness — Multiverse of Madness | Doctor Strange 2
+- Thor: Love and Thunder — Love and Thunder | Thor 4
+- Ant-Man and the Wasp: Quantumania — Quantumania
+- Guardians of the Galaxy Vol. 3 — Guardians of the Galaxy 3
+- The Marvels
+- Captain America: Brave New World — Brave New World
+- Thunderbolts
+- The Fantastic Four: First Steps — Fantastic Four
+- Superman
+- The Flash
+- Aquaman and the Lost Kingdom — Aquaman 2
+- Shazam! Fury of the Gods — Shazam 2
+- Black Adam
+- Blue Beetle
+- Wonder Woman 1984 — WW84
+- Joker: Folie à Deux — Joker 2
+- Spider-Man: Across the Spider-Verse — Across the Spider-Verse
+- Puss in Boots: The Last Wish — The Last Wish | Puss in Boots 2
+- Kung Fu Panda 4
+- The Bad Guys
+- The Wild Robot
+- Despicable Me 4
+- Minions: The Rise of Gru — Rise of Gru | Minions 2
+- Sing 2
+- Migration
+- The Croods: A New Age — Croods 2
+
+### Tier 3: known to fans (251)
+
+- Boss Baby: Family Business — Boss Baby 2
+- Teenage Mutant Ninja Turtles: Mutant Mayhem — Mutant Mayhem
+- Paw Patrol: The Movie — PAW Patrol: The Mighty Movie
+- Sonic the Hedgehog 2 — Sonic 2 | Sonic the Hedgehog 3 | Sonic 3
+- The Garfield Movie
+- Wonka
+- Mufasa: The Lion King — Mufasa
+- Snow White
+- The Little Mermaid
+- Pinocchio — Guillermo del Toro's Pinocchio
+- Cruella
+- Jungle Cruise
+- Disenchanted
+- Haunted Mansion
+- Peter Pan & Wendy
+- Hocus Pocus 2
+- Matilda the Musical — Roald Dahl's Matilda the Musical
+- Paddington in Peru — Paddington 3
+- Wallace & Gromit: Vengeance Most Fowl — Vengeance Most Fowl
+- Chicken Run: Dawn of the Nugget — Dawn of the Nugget
+- Nimona
+- Leo
+- The Sea Beast
+- The Mitchells vs. the Machines
+- Vivo
+- KPop Demon Hunters
+- The Boy and the Heron
+- Suzume
+- Jujutsu Kaisen 0
+- Demon Slayer: Mugen Train — Mugen Train
+- Flow
+- Godzilla Minus One
+- Godzilla vs. Kong — Godzilla x Kong: The New Empire | Godzilla x Kong
+- Jurassic World Dominion — Jurassic World Rebirth
+- Fast X — F9 | Fast & Furious 9
+- No Time to Die
+- Mission: Impossible – Dead Reckoning — Dead Reckoning | Mission Impossible 7 | Mission: Impossible – The Final Reckoning | The Final Reckoning
+- Indiana Jones and the Dial of Destiny — Dial of Destiny | Indiana Jones 5
+- Tenet
+- Ghostbusters: Afterlife — Ghostbusters: Frozen Empire
+- John Wick: Chapter 4 — John Wick 4
+- Bullet Train
+- The Fall Guy
+- Twisters
+- Gladiator II
+- Napoleon
+- Killers of the Flower Moon
+- Poor Things
+- The Fabelmans
+- Babylon
+- Tár
+- The Banshees of Inisherin
+- Belfast
+- West Side Story
+- Licorice Pizza
+- The Power of the Dog
+- CODA
+- Nomadland
+- Minari
+- The Father
+- Promising Young Woman
+- Sound of Metal
+- King Richard
+- Don't Look Up
+- Glass Onion: A Knives Out Mystery — Glass Onion
+- The Holdovers
+- Past Lives
+- Anatomy of a Fall
+- The Zone of Interest
+- American Fiction
+- Maestro
+- Saltburn
+- The Iron Claw
+- Challengers
+- Anora
+- Conclave
+- The Brutalist
+- Emilia Pérez
+- The Substance
+- Sing Sing
+- Nickel Boys
+- A Real Pain
+- Civil War
+- Furiosa — Furiosa: A Mad Max Saga
+- Alien: Romulus
+- Kingdom of the Planet of the Apes
+- Beetlejuice Beetlejuice — Beetlejuice 2
+- Free Guy
+- Red Notice
+- The Adam Project
+- Enola Holmes
+- The Gray Man
+- Hustle
+- Uncharted
+- Dungeons & Dragons: Honor Among Thieves — Honor Among Thieves
+- The Lost City
+- Ticket to Paradise
+- Anyone but You
+- Five Nights at Freddy's — FNAF
+- M3GAN — Megan
+- Nope
+- A Quiet Place Part II — A Quiet Place 2
+- Sinners
+- Weapons
+- F1 — F1: The Movie
+- Ballerina
+- Freakier Friday
+- Happy Gilmore 2
+- Bob Marley: One Love — One Love
+- Better Man
+- Talk to Me
+- The Dry
+- Blueback
+- Kangaroo
+- Runt
+- Penguin Bloom
+- Bosch & Rockit
+- Force of Nature: The Dry 2 — Force of Nature
+- Palm Springs
+- Spirited
+- Wake Up Dead Man — Wake Up Dead Man: A Knives Out Mystery
+- A Complete Unknown
+- Mean Girls
+- Scream
+- Smile
+- The Naked Gun
+- Back to Black
+- Hamilton
+- The Old Guard
+- Greyhound
+- The Trial of the Chicago 7
+- Mank
+- Ma Rainey's Black Bottom
+- News of the World
+- Wolfwalkers
+- Over the Moon
+- Bill & Ted Face the Music
+- Bad Boys for Life — Bad Boys: Ride or Die
+- Dolittle
+- The Call of the Wild
+- Scoob!
+- Artemis Fowl
+- The One and Only Ivan
+- Mulan
+- The Witches
+- Clifford the Big Red Dog — Clifford
+- Tom & Jerry
+- Space Jam: A New Legacy — Space Jam 2
+- Peter Rabbit 2: The Runaway — Peter Rabbit 2
+- Spirit Untamed
+- Ron's Gone Wrong
+- The Addams Family 2
+- Hotel Transylvania: Transformania — Transformania
+- The Bob's Burgers Movie
+- DC League of Super-Pets — Super-Pets | League of Super-Pets
+- Lyle, Lyle, Crocodile
+- Strays
+- Ruby Gillman, Teenage Kraken — Ruby Gillman
+- Trolls Band Together
+- Orion and the Dark
+- IF
+- Harold and the Purple Crayon
+- Transformers One
+- The Lord of the Rings: The War of the Rohirrim — War of the Rohirrim
+- Dog Man
+- The Bad Guys 2
+- Smurfs
+- Ne Zha 2
+- The First Slam Dunk
+- Belle
+- RRR
+- Pathaan
+- Jawan
+- Decision to Leave
+- Drive My Car
+- The Worst Person in the World
+- Aftersun
+- All Quiet on the Western Front
+- Women Talking
+- Living
+- The Whale
+- Triangle of Sadness
+- Close
+- Perfect Days
+- The Taste of Things
+- Society of the Snow
+- Spencer
+- The Lost Daughter
+- Being the Ricardos
+- Nightmare Alley
+- The French Dispatch
+- Asteroid City
+- The Wonderful Story of Henry Sugar — Henry Sugar
+- Last Night in Soho
+- The Green Knight
+- The Northman
+- Air
+- BlackBerry
+- Tetris
+- Flamin' Hot
+- Unfrosted
+- Rustin
+- Nyad
+- The Boys in the Boat
+- Ferrari
+- Priscilla
+- May December
+- Fair Play
+- Leave the World Behind
+- The Killer
+- Rebel Moon
+- Damsel
+- Atlas
+- Lift
+- Argylle
+- Madame Web
+- Kraven the Hunter
+- Morbius
+- Venom: Let There Be Carnage — Let There Be Carnage | Venom: The Last Dance | The Last Dance
+- The Equalizer 3
+- Expend4bles
+- The Beekeeper
+- Road House
+- Monkey Man
+- Here
+- Juror #2 — Juror No. 2 | Juror 2
+- Saturday Night
+- September 5
+- Heretic
+- Nosferatu
+- Companion
+- Mickey 17
+- Black Bag
+- Novocaine
+- The Accountant 2
+- A Working Man
+- Materialists
+- Eddington
+- The Life of Chuck
+- One Battle After Another
+- Frankenstein
+- Hamnet
+- Marty Supreme
+- Sentimental Value
+- Bugonia
+- Avatar: Fire and Ash — Fire and Ash | Avatar 3
+- Tron: Ares
+- Predator: Badlands — Badlands
+- The Running Man
+- Now You See Me: Now You Don't — Now You See Me 3
+- Five Nights at Freddy's 2 — FNAF 2
+
+### Tier 6: rare jackpots (1)
+
+- Seriously Red
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Frozen 2 | Frozen II | Klaus | Spies in Disguise | Joker | Parasite | 1917 | Once Upon a Time in Hollywood | Knives Out | Jojo Rabbit | Little Women | Toy Story 4 | Avengers: Endgame | Endgame | The Lion King | Aladdin | Bohemian Rhapsody | Rocketman | Ride Like a Girl | Spider-Man: Far From Home | Far From Home | Ford v Ferrari | Frozen — "That one came out in 2019 or earlier. A little too early."

@@ -1,0 +1,64 @@
+id: canberra-landmarks
+text: Name a famous landmark or attraction in Canberra.
+category: geography
+flavor: Every school group up top seems bound for the capital. Down here, the excursion never comes back.
+rules: Any well-known building, museum, gallery, lake, hill, park or attraction in Canberra or the wider ACT.
+---
+1 Parliament House | Parliament | New Parliament House | Australian Parliament House | Parliment House
+1 Australian War Memorial | War Memorial | AWM | The War Memorial
+1 Lake Burley Griffin | Burley Griffin | Lake Burly Griffin | Lake Burley Griffen
+1 Questacon | Questacon science centre | National Science and Technology Centre | Questercon
+1 Telstra Tower | Black Mountain Tower | Black Mountain | Telecom Tower
+1 Old Parliament House | Museum of Australian Democracy | MoAD | Old Parliament
+1 National Gallery of Australia | National Gallery | NGA | Blue Poles
+1 National Museum of Australia | National Museum | NMA
+2 National Library of Australia | National Library | NLA
+2 National Portrait Gallery | Portrait Gallery
+2 High Court of Australia | High Court
+2 Royal Australian Mint | The Mint | Mint
+2 National Zoo and Aquarium | Canberra Zoo | National Zoo | Zoo and Aquarium
+2 Captain Cook Memorial Jet | Captain Cook jet | The Jet | Water jet | Fountain
+2 National Carillon | Carillon | Bells
+2 Anzac Parade | ANZAC Parade
+2 Mount Ainslie | Mt Ainslie | Mount Ainslie lookout
+2 National Arboretum | Arboretum | National Arboretum Canberra
+2 Floriade | Floriade festival | Tulips
+2 Cockington Green | Cockington Green Gardens | Miniature village
+2 Embassies | Embassy | Embassy tours | Yarralumla embassies
+2 Australian Institute of Sport | AIS
+2 Canberra Deep Space Communication Complex | Deep Space Complex | Tidbinbilla tracking station | Canberra Deep Space
+2 Tidbinbilla | Tidbinbilla Nature Reserve
+2 Namadgi National Park | Namadgi
+2 Commonwealth Park | Commonwealth park
+2 Australian National Botanic Gardens | Botanic Gardens | Botanical Gardens
+2 Lodge | The Lodge | Prime Minister's residence
+2 Government House | Yarralumla | Governor-General's house
+2 Mount Stromlo | Mt Stromlo | Mount Stromlo Observatory
+2 National Film and Sound Archive | NFSA | Film and Sound Archive
+2 Canberra Centre | City Walk | Civic
+2 Glebe Park | Garema Place | Petrie Plaza | Civic carousel | Merry-go-round
+2 Australian National University | ANU
+2 Canberra Stadium | GIO Stadium | Bruce Stadium
+2 Manuka Oval | Manuka | Kingston foreshore | Kingston
+2 Lake Ginninderra | Belconnen | Gungahlin | Tuggeranong | Lake Tuggeranong
+2 Corin Forest | Corin Dam
+2 Gold Creek Village | Gold Creek
+2 Australian Reptile Centre | Reptile Centre
+2 Enlighten | Enlighten festival | Balloon festival | Canberra Balloon Spectacular | Hot air balloons
+2 Summernats | Summernats car festival
+2 Canberra Times Fountain
+3+ Reconciliation Place | Commonwealth Place | Aboriginal Tent Embassy / Tent Embassy | National Rose Gardens / Rose Gardens | Old Parliament House rose gardens
+3+ Blundells Cottage | Lanyon Homestead | Calthorpes' House | Duntroon House / Royal Military College Duntroon / Duntroon | Mugga-Mugga
+3+ Mount Pleasant | Red Hill / Red Hill lookout | Mount Majura | Mount Taylor | Mount Painter | Isaacs Ridge
+3+ Molonglo River | Murrumbidgee River | Cotter / Cotter Dam / Cotter Reserve | Googong Dam | Uriarra | Casuarina Sands | Pine Island
+3+ Canberra Glassworks / Glassworks | Gorman Arts Centre | Canberra Theatre / Canberra Theatre Centre | Canberra Museum and Gallery / CMAG
+3 National Dinosaur Museum | Dinosaur Museum
+3+ Hall Village | Tharwa | Bungendore | Queanbeyan
+3+ Kings Avenue Bridge | Commonwealth Avenue Bridge
+3+ Weston Park | Black Mountain Peninsula | Yarralumla Bay | Lennox Gardens | Nara Peace Park / Nara Park | Canberra–Nara Candle Festival
+3+ Jerrabomberra Wetlands | Mulligans Flat | Gibraltar Falls | Booroomba Rocks | Mount Franklin | Bimberi Peak
+3+ Fyshwick Markets / Fyshwick | Old Bus Depot Markets / Bus Depot Markets | Hall Markets | EPIC / Exhibition Park | Royal Canberra Show / Canberra Show
+3 Bridge to bridge walk | Lake walk | Bike path around the lake
+3+ Canberra Airport | Jolimont Centre | Light rail / Canberra light rail
+6 Scrivener Dam :: Built across the Molonglo River in 1963 to create Lake Burley Griffin, and named after surveyor Charles Scrivener.
+x Sydney Opera House | Harbour Bridge | MCG | Big Banana | Sydney :: Not in Canberra. The capital is between the two big cities.

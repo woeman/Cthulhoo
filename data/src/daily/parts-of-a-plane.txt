@@ -1,0 +1,132 @@
+id: parts-of-a-plane
+text: Name a part of an aeroplane, inside or out.
+category: science
+flavor: The wreck rests on the sea floor, upright, every light still on. The seatbelt sign has never gone off.
+rules: Any real part, section or fitted feature of a plane, from the wings and engines to the cabin, cockpit and cargo hold.
+---
+1 Wing | Wings | Wng
+1 Engine | Engines | Jet engine | Jet engines | Enjine
+1 Tail | Tail fin | Tailfin | Fin | Tail plane | Tailplane
+1 Cockpit | Flight deck | Cokpit | Cock pit
+1 Propeller | Propellor | Prop | Props | Propellers | Airscrew
+1 Wheels | Wheel | Landing gear | Undercarriage | Landing wheels | Tyres | Tires
+1 Cabin | Passenger cabin | Main cabin
+1 Seats | Seat | Passenger seat | Window seat | Aisle seat
+1 Windows | Window | Porthole | Cabin window
+1 Fuselage | Body | Fusalage | Fuselodge | Fusilage
+2 Nose | Nose cone | Radome
+2 Door | Doors | Cabin door | Plane door
+2 Emergency exit | Exit | Exit row | Over-wing exit | Emergency door
+2 Overhead locker | Overhead bin | Overhead compartment | Overhead storage | Luggage rack
+2 Toilet | Lavatory | Loo | Bathroom | Restroom | Lav
+2 Galley | Kitchen | Plane kitchen
+2 Cargo hold | Hold | Baggage hold | Luggage hold | Cargo bay
+2 Aisle | Isle | Gangway
+2 Tray table | Tray | Fold-down table
+2 Seatbelt | Seat belt | Lap belt | Seatbelt sign | Fasten seatbelt sign
+2 Oxygen mask | Oxygen masks | Air mask
+2 Life jacket | Life vest | Lifejacket
+2 Escape slide | Emergency slide | Evacuation slide | Slide
+2 Black box | Flight recorder | Flight data recorder | Cockpit voice recorder
+2 Flaps | Flap | Wing flaps
+2 Ailerons | Aileron | Alleron
+2 Rudder | Ruder
+2 Elevator | Elevators
+2 Slats | Slat | Leading edge slats
+2 Spoilers | Spoiler | Speed brake | Air brake | Airbrakes
+2 Winglets | Winglet | Sharklets | Wingtip | Wing tip
+2 Fuel tank | Fuel tanks | Wing tank
+2 Windscreen | Windshield | Cockpit window
+2 Joystick | Control stick | Yoke | Control column | Stick | Sidestick
+2 Throttle | Thrust lever | Throttles
+2 Instrument panel | Dashboard | Instruments | Control panel | Dials
+2 Autopilot | Auto pilot
+2 Turbine | Turbines | Fan | Fan blades
+2 Jet intake | Air intake | Intake
+2 Exhaust | Jet exhaust | Nozzle
+2 Armrest | Arm rest
+2 Seat pocket | Seatback pocket | Seat-back pocket
+2 Reading light | Overhead light | Call button | Attendant call button
+2 Screen | Seatback screen | Entertainment screen | TV screen | Inflight entertainment
+2 Air vent | Air nozzle | Gasper
+2 Window blind | Window shade | Blind | Shade
+2 Business class | First class | Economy class | Economy | Premium economy
+2 Lights | Landing lights | Navigation lights | Strobe lights | Beacon
+3 Vertical stabiliser | Vertical stabilizer
+3 Horizontal stabiliser | Horizontal stabilizer
+3 Trim tab | Trim tabs | Trim
+3 Nacelle | Engine nacelle | Engine cowling | Cowling
+3 Pylon | Engine pylon
+3 APU | Auxiliary power unit
+3 Pitot tube | Pitot | Pitot tubes
+3 Static port
+3 Antenna | Aerial | Antennas
+3 Radar | Weather radar
+3 Transponder
+3 Altimeter
+3 Airspeed indicator | Speedometer
+3 Artificial horizon | Attitude indicator
+3 Compass
+3 Fuel gauge
+3 Rudder pedals | Pedals
+3 Bulkhead | Bulkheads
+3 Cargo door
+3 Thrust reverser | Thrust reversers | Reverse thrust
+3 Spinner | Prop spinner
+3 Nose wheel | Nosewheel | Front wheel
+3 Main gear | Main landing gear
+3 Struts | Strut | Oleo strut
+3 Brakes | Wheel brakes
+3 Bogie
+3 Hatch | Escape hatch
+3 Jump seat | Jumpseat | Crew seat
+3 Crew rest | Bunk | Crew bunk
+3 Cockpit door
+3 Bar | Onboard lounge | Lounge
+3 Wing root
+3 Leading edge
+3 Trailing edge
+3 Spar | Wing spar | Main spar
+3 Rivets | Rivet
+3 Skin | Aluminium skin
+3 Ribs | Wing ribs
+3 Floats | Pontoons
+3 Skis
+3 Tail cone
+3 Tail skid
+3 Tail hook | Arrestor hook | Arrester hook
+3 Ejection seat | Ejector seat
+3 Canopy
+3 Head-up display | HUD
+3 Cabin pressure | Pressure hull | Outflow valve
+3 Pressure bulkhead | Rear pressure bulkhead
+3 Wheel well | Wheel bay
+3 De-icing boots | De-icer
+3 Vortex generators
+3 Fairing | Flap track fairing
+3 Ram air turbine | RAT
+3 Gear doors
+3 Avionics bay | Electronics bay
+3 Galley cart | Trolley | Drinks trolley | Service cart
+3 Baby bassinet | Bassinet
+3 Life raft
+3 Fire extinguisher
+3 Smoke detector
+3 No smoking sign
+3 Lavatory sign | Occupied sign
+4 Yaw damper
+4 Stall warning | Stick shaker
+4 Gurney flap
+4 Krueger flap | Krueger flaps
+4 Fowler flap | Fowler flaps
+4 Elevon | Elevons
+4 Ruddervator
+4 Canard | Canards
+4 Flaperon
+4 Wing fence
+5 Dorsal fin
+5 Ventral fin
+6 Static wicks | Static dischargers :: Thin rods on the back edges of the wings and tail that leak static electricity into the air, so it doesn't crackle across the radio.
+6 Empennage :: The whole tail section of a plane. The word comes from French for the feathers on an arrow.
+x Pilot | Flight attendant | Captain :: Part of the crew, not part of the plane.
+x Runway | Terminal | Gate :: Part of the airport, not the plane.

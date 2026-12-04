@@ -1,0 +1,87 @@
+id: things-at-a-harbour
+text: Name something you might see at a harbour.
+category: geography
+flavor: Ropes creak, gulls squabble and the boats bob up and down. Beneath the wharf, something bobs too.
+rules: Anything you might see, hear or find at a harbour, port, marina or wharf, on the water or beside it.
+---
+1 Boats | Boat | Little boats
+1 Ships | Ship | Big ships | Container ship | Cargo ship | Cruise ship | Cruise ships
+1 Ferry | Ferries | Ferry boat | Ferrys | Fairy
+1 Seagulls | Seagull | Gulls | Gull | Sea gulls
+1 Yachts | Yacht | Sailboats | Sailing boats | Yots
+1 Jetty | Wharf | Pier | Dock | Jetties | Wharves | Docks | Piers | Quay
+1 Fishing boats | Trawler | Trawlers | Fishing boat
+1 Water | Sea | Ocean | Waves
+1 Lighthouse | Light house | Lighthouses
+2 Pelicans | Pelican | Pelecans
+2 Fish | Fishes | Fishing
+2 People fishing | Fishermen | Fisherman | Fishing rods | Fishing rod | Anglers
+2 Anchor | Anchors | Ankor
+2 Ropes | Rope | Mooring lines | Lines
+2 Buoys | Buoy | Bouys | Floats
+2 Tugboat | Tugboats | Tug | Tugs | Tug boat
+2 Cranes | Crane | Container cranes | Gantry cranes
+2 Shipping containers | Containers | Container
+2 Marina | Marinas | Boat ramp | Boat ramps
+2 Speedboat | Speedboats | Motorboat | Motor boat | Jet ski | Jet skis
+2 Kayaks | Kayak | Canoes | Canoe | Paddleboards | Paddle board
+2 Rowing boats | Row boat | Dinghy | Dinghies | Tinnie | Tinny
+2 Sailors | Sailor | Captain | Skipper | Crew
+2 Life jackets | Life jacket | Lifebuoy | Life ring | Life preserver
+2 Bridge | Harbour Bridge | Bridges
+2 Seals | Seal | Sea lions | Sea lion
+2 Dolphins | Dolphin
+2 Jellyfish | Jelly fish | Bluebottles
+2 Crabs | Crab
+2 Seaweed | Kelp
+2 Oil slick | Rubbish | Litter | Plastic
+2 Cormorants | Cormorant | Shags
+2 Terns | Tern | Herons | Egrets
+2 Ducks | Duck | Swans
+2 Fish and chips | Fish & chips | Chips | Hot chips
+2 Ice cream | Gelato | Ice-cream
+2 Restaurants | Cafe | Cafes | Seafood restaurant
+2 Fish market | Fish markets | Seafood | Prawns | Oysters
+2 Water taxi | Water taxis
+2 Navy ship | Warship | Navy ships | Submarine
+2 Tall ship | Sailing ship | Pirate ship | Old ship | Tall ships
+2 Sails | Sail | Mast | Masts
+2 Flags | Flag | Bunting
+2 Bollards | Bollard | Cleats | Cleat
+2 Port | Shipping port | Docks area
+2 Breakwater | Sea wall | Seawall | Rock wall | Groyne
+2 Customs | Customs house | Customs officers | Harbour master
+2 Fireworks | New Year's fireworks
+2 Tourists | People walking | Joggers | Families | Crowds
+2 Benches | Bench | Seats
+2 Street performers | Buskers | Busker
+2 Lifeboat | Lifeboats | Rescue boat | Coast guard | Water police | Police boat
+2 Ferry terminal | Ferry wharf | Terminal | Cruise terminal
+2 Stingrays | Stingray | Rays
+2 Sharks | Shark
+2 Octopus | Squid | Cuttlefish
+2 Mussels | Barnacles | Oysters on the rocks
+2 Rock pools | Rocks | Rocky shore
+2 Beach | Sand | Small beach
+2 Sunset | Sunrise | Reflections | Sparkling water
+2 Wind | Breeze | Fog | Mist
+2 Horn | Foghorn | Ship's horn | Ship horn | Bell
+2 Fuel dock | Petrol pump | Fuel bowser
+2 Nets | Fishing nets | Net | Crab pots | Lobster pots
+2 Bait | Bait shop | Tackle shop
+2 Hats | Captain's hat | Sailor hat
+2 Boat shed | Boatshed | Boathouse | Boat house
+2 Lighthouse keeper | Light keeper
+2 Pontoon | Pontoons | Floating dock
+2 Ferris wheel | Carousel
+2 Statue | Statues | Monument
+2 Island | Islands
+2 Hydrofoil | Catamaran | Catamarans | Hovercraft
+2 Seaplane | Sea plane | Helicopter
+2 Opera House | Sydney Opera House
+3+ Whale | Whales | Turtle / Turtles | Penguins / Little penguins | Sea horse / Seahorse | Starfish | Sea urchin | Eel / Eels | Mullet | Bream | Leatherjacket | Toadfish / Blowfish
+3+ Rust | Paint | Graffiti | Shipyard / Dry dock / Slipway | Warehouses | Wool stores | Silos | Railway tracks | Forklifts | Trucks
+3+ Sun lounges | Kiosk | Souvenir shop / Souvenirs | Tickets | Timetables | Maps | Telescope / Coin telescope | Binoculars
+3+ Oars / Oar | Paddles / Paddle | Rudder | Propeller | Hull | Deck | Cabin | Porthole | Steering wheel / Ship's wheel | Bow | Stern
+6 Plimsoll line :: The mark painted on a ship's hull showing how low it can safely sit in the water. It is named after British politician Samuel Plimsoll.
+x Camel | Kangaroo | Tractor | Cactus :: Probably not at the harbour. Try something by the water!

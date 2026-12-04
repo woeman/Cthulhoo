@@ -1,0 +1,78 @@
+id: under-the-bed
+text: Name something you might find under a bed.
+category: misc
+flavor: Everyone checks under the bed. Down here, something checks back from underneath it.
+rules: Anything people commonly keep, lose or find under a bed, from storage boxes to lost socks and dust.
+---
+1 Socks | Sock | Lost sock | Odd socks | Odd sock | Sox | Smelly socks
+1 Shoes | Shoe | Slippers | Thongs | Sneakers | Runners | Boots
+1 Dust | Dust bunnies | Dust bunny | Dust balls | Fluff | Dirt
+1 Toys | Toy | Lego | Lego pieces | Teddy | Teddy bear | Soft toy | Dolls
+1 Monster | Monsters | Bogeyman | Boogeyman | Boogie man | Ghost
+1 Storage box | Storage boxes | Boxes | Box | Plastic tubs | Storage tub | Container
+1 Books | Book | Comic | Comics | Library book | Overdue library book
+1 Clothes | Dirty clothes | Undies | Underwear | Pyjamas | PJs | Jumper | T-shirt
+1 Suitcase | Suitcases | Luggage | Bag | Bags | Backpack | School bag
+1 Rubbish | Lolly wrappers | Wrappers | Chip packet | Tissues | Tissue
+2 Cat | Cats | Kitten | Dog | Puppy | Pet
+2 Spider | Spiders | Cobwebs | Cobweb | Spider web
+2 Cockroach | Cockroaches | Bugs | Insects | Mouse | Mice
+2 Shoebox | Shoe box | Shoeboxes
+2 Blanket | Blankets | Spare blanket | Doona | Quilt | Sleeping bag
+2 Pillow | Pillows | Spare pillow | Cushion
+2 Sheets | Spare sheets | Bedding | Linen
+2 Phone | Phone charger | Charger | Cable | Earphones | Headphones | Earbuds
+2 Remote | TV remote | Remote control
+2 Game controller | Controller | Nintendo Switch | Gameboy | iPad | Tablet
+2 Pen | Pens | Pencil | Pencils | Crayons | Textas
+2 Homework | Lost homework | Worksheet | Permission note | School note
+2 Hair tie | Hair ties | Scrunchie | Bobby pins | Hair clip | Hairbrush
+2 Coins | Coin | Money | Loose change | Dollar coin
+2 Keys | Key | Lost keys
+2 Lollies | Chocolate | Snacks | Hidden lollies | Lolly stash | Secret snacks
+2 Food | Old food | Mouldy sandwich | Apple core | Crumbs | Pizza crust
+2 Cup | Cups | Mug | Glass | Water glass | Plate | Bowl | Dirty dishes
+2 Drink bottle | Water bottle | Bottle
+2 Presents | Hidden presents | Christmas presents | Birthday presents | Gifts
+2 Diary | Journal | Secret diary | Notebook
+2 Photo album | Photos | Old photos | Scrapbook
+2 Board game | Board games | Puzzle | Jigsaw | Cards | Playing cards
+2 Ball | Balls | Tennis ball | Footy | Soccer ball
+2 Sports gear | Cricket bat | Racquet | Tennis racquet | Skateboard
+2 Guitar | Guitar case | Keyboard | Recorder
+2 Hat | Cap | Beanie
+2 Towel | Wet towel | Towels
+2 Rug | Mat | Carpet | Floor
+2 Underbed drawer | Drawer | Drawers | Trundle | Trundle bed
+2 Bed slats | Slats | Bed frame | Bed legs | Bed base
+2 Vacuum cleaner | Vacuum | Robot vacuum
+2 Lost earring | Earrings | Jewellery | Ring | Necklace
+2 Batteries | Battery
+2 Glasses | Sunglasses | Reading glasses
+2 Watch | Wristwatch | Smartwatch
+2 Letter | Letters | Old letters | Birthday cards
+2 Torch | Flashlight | Nightlight
+2 Sports trophy | Trophies | Medals | Ribbons
+2 Wrapping paper | Gift wrap
+2 Art | Drawings | School art | Paintings
+2 Hairball | Fur | Cat hair | Dog hair | Pet hair
+2 Shadows | Darkness | The dark
+3 Chamber pot | Potty | Bedpan
+3 Hockey stick | Baseball bat | Golf clubs
+3 Sewing box | Sewing machine | Knitting | Wool
+3 Christmas decorations | Decorations | Tinsel
+3 Camping gear | Tent | Air mattress | Lilo
+3 Winter clothes | Summer clothes | Out of season clothes
+3 Shoe rack | Shoe organiser
+3 Old toys | Baby clothes | Baby toys
+3 Exercise mat | Yoga mat | Dumbbells | Weights
+3 Fan | Heater | Portable heater
+3 Paper | Papers | Documents | Files
+3 Folded clothes | Ironing
+3 Magazines | Magazine
+3 Puppy toys | Dog toy | Chew toy | Dog bone | Bone
+3 Gecko | Lizard | Snake
+3~ Pea | A pea :: That one was under the mattresses in the fairy tale, but the deep will allow it.
+6 Truckle bed | Truckle :: An old name for a low bed on small wheels kept under a big bed and rolled out at night for a servant or child.
+x Bed | Mattress | Ceiling | Lamp | Fridge :: That is the bed itself or nowhere near the floor under it.
+x Under the bed | Bedroom :: What is down there? The deep wants a thing.

@@ -1,0 +1,103 @@
+id: rome-landmarks
+text: Name a famous landmark or sight in Rome.
+category: geography
+flavor: All roads lead to Rome, they say. All currents lead somewhere much darker.
+rules: Any well-known monument, ruin, church, square, fountain, museum, hill or district in the city of Rome, including Vatican City.
+---
+1 Colosseum | Coliseum | Colloseum | Colosseo | Colliseum | Flavian Amphitheatre
+1 Trevi Fountain | Trevi | Fontana di Trevi | Trevi fountain | Trevvi Fountain
+1 Pantheon | The Pantheon | Pantheon Rome | Panthion
+1 Vatican | Vatican City | The Vatican | Vatican Museums | Vatican Museum
+1 St Peter's Basilica | St Peter's | Saint Peter's Basilica | St Peters | St Peter's Square | Saint Peter's Square
+1 Sistine Chapel | Sistine | Sistene Chapel | Sistine chapel ceiling
+1 Spanish Steps | Spanish steps | Piazza di Spagna
+1 Roman Forum | Forum | Forum Romanum | The Forum
+2 Palatine Hill | Palatine | Palatino
+2 Circus Maximus | Circo Massimo
+2 Piazza Navona | Navona | Fountain of the Four Rivers
+2 Castel Sant'Angelo | Castel Sant Angelo | Castle of the Holy Angel | Hadrian's Mausoleum
+2 Trastevere | Trastavere
+2 Villa Borghese | Borghese Gardens | Borghese Gallery | Galleria Borghese
+2 Baths of Caracalla | Caracalla
+2 Appian Way | Via Appia | Via Appia Antica
+2 Mouth of Truth | Bocca della Verità | Bocca della Verita
+2 Capitoline Hill | Capitoline Museums | Campidoglio | Capitoline
+2 Victor Emmanuel II Monument | Vittoriano | Altare della Patria | Typewriter | Wedding cake
+2 Campo de' Fiori | Campo dei Fiori | Campo de Fiori
+2 Piazza del Popolo | Popolo
+2 Tiber | Tiber River | River Tiber | Tevere
+2 Catacombs | Catacombs of Rome | Catacombs of San Callisto
+2 Arch of Constantine | Constantine's Arch
+2 Trajan's Column | Trajan's Market | Trajan's Forum
+3 Aventine Hill | Aventine | Aventine keyhole | Knights of Malta keyhole | Keyhole
+3 Janiculum Hill | Gianicolo | Janiculum
+3 Quirinal Palace | Quirinale | Quirinal Hill
+3 Ara Pacis | Altar of Peace
+3 Mausoleum of Augustus
+3 Pyramid of Cestius | Pyramid | Piramide
+3 Via del Corso | The Corso
+3 Termini | Roma Termini | Termini Station
+3 St Peter's dome | Dome of St Peter's | Climb the dome
+3 Swiss Guards | Swiss Guard
+3 Seven hills | Seven hills of Rome
+3 Capuchin Crypt | Bone church | Capuchin bones
+4 Colosseum hypogeum | Hypogeum
+4 Arch of Titus | Arch of Septimius Severus
+4 Temple of Saturn | Temple of Vesta | House of the Vestals
+4 Curia | Senate House | Curia Julia
+3 Largo di Torre Argentina | Torre Argentina | Cat sanctuary | Where Caesar was killed
+3 Basilica of Santa Maria Maggiore | Santa Maria Maggiore
+3 St John Lateran | Lateran | San Giovanni in Laterano | Archbasilica of St John Lateran
+3 St Paul Outside the Walls | San Paolo fuori le Mura
+3 Santa Maria in Trastevere
+4 Santa Maria in Cosmedin
+4 Santa Maria sopra Minerva | Elephant obelisk | Pulcino della Minerva
+3 Piazza Venezia | Venezia
+4 Via Veneto | Via Vittorio Veneto
+4 Via Condotti | Via dei Condotti
+3 Via dei Fori Imperiali | Imperial Forums | Imperial Fora
+3 Baths of Diocletian | Diocletian's Baths
+3 Domus Aurea | Golden House | Nero's Golden House
+4 Theatre of Marcellus | Teatro di Marcello
+3 Ostia Antica | Ostia
+4 Aurelian Walls | City walls | Porta San Sebastiano
+4 Porta Portese | Porta Portese market
+3 Testaccio | Testaccio Market | Monte Testaccio
+3 Jewish Ghetto | Ghetto | Roman Ghetto
+4 Monti | Rione Monti
+3 Barberini | Palazzo Barberini | Triton Fountain | Fontana del Tritone
+3 Bernini fountains | Bernini | Barcaccia | Fontana della Barcaccia
+3 Pincian Hill | Pincio | Pincio Terrace
+4 Villa Doria Pamphili | Doria Pamphilj | Galleria Doria Pamphilj
+4 Palazzo Farnese | Farnese
+4 Palazzo Venezia
+4 Palazzo Massimo | National Roman Museum | Museo Nazionale Romano
+3 Raphael Rooms | Raphael's School of Athens | School of Athens
+3 Vatican Gardens
+4 Vatican Library | Vatican Apostolic Library
+4 Vatican Pinacoteca | Pinacoteca
+3 Pietà | Pieta | Michelangelo's Pietà
+3 Moses statue | Michelangelo's Moses | San Pietro in Vincoli
+4 Ecstasy of Saint Teresa | Santa Maria della Vittoria
+4 Bramante Staircase | Spiral staircase | Vatican staircase
+3 Cinecittà | Cinecitta | Cinecittà studios
+4 Stadio Olimpico | Olympic Stadium Rome | Foro Italico
+4 EUR | Square Colosseum | Palazzo della Civiltà Italiana
+3 Rome Zoo | Bioparco
+3 Gelato shops | Giolitti | Gelateria
+3 Pizzerias | Trattorias | Roman restaurants
+3 Vespa rides | Scooters
+3 Coins in the fountain | Throwing coins | Three coins
+4 Seven Hills view | Orange Garden | Giardino degli Aranci
+4 Botanical Garden Rome | Orto Botanico
+4 Circus of Maxentius | Villa of Maxentius
+4 Tomb of Cecilia Metella | Cecilia Metella
+3 Aqueducts | Park of the Aqueducts | Parco degli Acquedotti | Claudian Aqueduct
+4 Fontana dell'Acqua Paola | Il Fontanone | Fontanone
+3 Ponte Sisto | Ponte Sant'Angelo | Bridge of Angels | Ponte Milvio | Milvian Bridge | Ponte Fabricio
+3 Tiber Island | Isola Tiberina
+3 Fiumicino Airport | Leonardo da Vinci Airport | Fiumicino
+6 Cloaca Maxima :: One of the world's oldest sewers, begun about 2,500 years ago, and parts of it still drain water under Rome today.
+6 Basilica of San Clemente | San Clemente | Basilica di San Clemente :: A 12th-century church built over a 4th-century church, built over Roman buildings. You can walk down through all three levels.
+x Leaning Tower of Pisa | Pisa | Gondolas | Venice | Duomo | Florence :: A great Italian sight, but not in Rome.
+x Acropolis | Parthenon :: That's in Athens, Greece. Rome copied a lot, but not that.
