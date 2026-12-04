@@ -1,0 +1,331 @@
+# Name a magazine.
+
+Question id: `magazines` · category: culture · source: `data/daily-more.json`
+
+Rules: Any real magazine, past or present, printed or online, for any audience; newspapers and comics do not count.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (298 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (11)
+
+- Time — Time Magazine | Tyme
+- Vogue — Vogue magazine | Vouge | Voge | Teen Vogue
+- National Geographic — Nat Geo | National Geographic Magazine | National Geographics | Nat Geographic
+- Rolling Stone — Rolling Stone magazine | Rolling Stones magazine
+- The Economist
+- Cosmopolitan — Cosmo | Cosmopoliton
+- Woman's Day — Women's Day | Woman's Day magazine
+- New Idea
+- Reader's Digest — Reader's Digest magazine
+- The New Yorker
+- Australian Women's Weekly — Women's Weekly | AWW
+
+### Tier 2: common (92)
+
+- Forbes — Forbes magazine
+- Fortune — Fortune magazine
+- Wired — Wired magazine
+- Elle — Elle magazine
+- Harper's Bazaar — Harper's Bazar | Bazaar
+- Vanity Fair — Vanity Fare
+- GQ — Gentlemen's Quarterly
+- Esquire — Esquire magazine
+- Marie Claire — Marie Clare | Mary Claire
+- Glamour — Glamour magazine | Glamor
+- People — People magazine
+- Newsweek
+- Life — Life magazine
+- Sports Illustrated — SI | Sports Ilustrated
+- Scientific American — Sci Am
+- New Scientist
+- Popular Mechanics — Pop Mechanics
+- Popular Science — PopSci
+- Smithsonian — Smithsonian magazine
+- The Atlantic — The Atlantic Monthly
+- Billboard — Billboard magazine
+- Variety — Variety magazine
+- Entertainment Weekly — EW
+- TV Week
+- TV Guide
+- TV Soap
+- Who — Who magazine | Who Weekly
+- Hello! — Hello magazine
+- OK! — OK magazine
+- Dolly — Dolly magazine
+- Girlfriend — Girlfriend magazine
+- Smash Hits — Smash Hits magazine
+- NME — New Musical Express
+- Kerrang!
+- Empire — Empire magazine
+- Total Film — Total Film magazine
+- Top Gear — Top Gear magazine
+- Better Homes and Gardens — BHG
+- Good Housekeeping — Good Housekeeping magazine
+- Men's Health
+- Women's Health
+- Runner's World
+- Private Eye — Private Eye magazine
+- The Spectator
+- Mad — Mad magazine
+- The Beano
+- K-Zone
+- Total Girl — Total Girl magazine
+- Mania — Mania magazine
+- Nintendo Power — Nintendo Magazine
+- Game Informer — Game Informer magazine
+- PC Gamer — PC Gamer magazine
+- Hyper — Hyper magazine
+- Choice — Choice magazine
+- The Monthly
+- Gourmet Traveller — Australian Gourmet Traveller | Gourmet Traveler
+- Delicious — Delicious magazine
+- Donna Hay — Donna Hay magazine
+- Bon Appétit — Bon Apetit
+- Highlights — Highlights for Children
+- National Geographic Kids — Nat Geo Kids
+- Ranger Rick — Ranger Rick magazine
+- Cosmos — Cosmos magazine
+- Frankie — Frankie magazine
+- The Big Issue
+- Inside Sport — Inside Sport magazine
+- Wheels — Wheels magazine
+- Motor — Motor magazine
+- Car and Driver
+- Road & Track
+- Autocar — Autocar magazine
+- Psychologies — Psychologies magazine
+- Prevention — Prevention magazine
+- Seventeen — Seventeen magazine
+- Tatler — Tatler magazine
+- i-D — i-D magazine
+- Dazed — Dazed & Confused
+- The Face — Face magazine
+- Monocle — Monocle magazine
+- Wallpaper* — Wallpaper magazine
+- Vice — Vice magazine
+- Jacobin — Jacobin magazine
+- Mother Jones — Mother Jones magazine
+- The Nation
+- National Review — Nat Review
+- The New Republic — TNR
+- Harper's Magazine — Harper's
+- The Week — The Week magazine
+- New Statesman
+- Prospect — Prospect magazine
+- The Bulletin — The Sydney Bulletin
+- Time Out
+
+### Tier 3: known to fans (140)
+
+- Interview — Interview magazine
+- W — W magazine
+- InStyle
+- Allure — Allure magazine
+- Elle Decor
+- Architectural Digest — AD
+- House & Garden
+- Country Life — Country Life magazine
+- Country Living — Country Living magazine
+- Real Living — Real Living magazine
+- Home Beautiful
+- Inside Out
+- Belle
+- Gardening Australia — Gardening Australia magazine
+- Burke's Backyard — Burkes Backyard magazine
+- ScienceNews
+- Discover — Discover magazine
+- Astronomy — Astronomy magazine
+- Sky & Telescope
+- BBC Wildlife — BBC Wildlife magazine
+- BBC Science Focus — Focus | BBC Focus
+- BBC Music Magazine
+- BBC Good Food
+- Radio Times
+- Q — Q magazine
+- Mojo — Mojo magazine
+- Uncut — Uncut magazine
+- Spin — Spin magazine
+- Pitchfork — Pitchfork Media
+- Juice — Juice magazine
+- Countdown magazine — Countdown
+- Cleo — Cleo magazine
+- Shop Til You Drop — Shop Till You Drop
+- Famous — Famous magazine
+- NW
+- That's Life
+- Take 5 — Take Five
+- Bella — Bella magazine
+- Grazia — Grazia magazine
+- Us Weekly
+- In Touch — In Touch Weekly
+- Star — Star magazine
+- National Enquirer — The Enquirer
+- TIME for Kids
+- Dot — Dot magazine
+- The School Magazine
+- Dog World
+- Cat World
+- Your Dog
+- Your Cat
+- Dogs Life
+- Horse & Hound
+- Field & Stream
+- Outside — Outside magazine
+- Surfer — Surfer magazine
+- Tracks
+- Surfing Life
+- Thrasher — Thrasher magazine
+- Transworld Skateboarding
+- Bicycling
+- Cycling Weekly
+- Procycling
+- Golf Digest
+- Golf magazine
+- Golf Australia
+- Ring — Ring magazine
+- Four Four Two
+- Shoot — Shoot magazine
+- Match — Match magazine
+- Auto Express
+- Evo
+- What Car?
+- Street Machine — Street Machine magazine
+- Two Wheels
+- Australian Motorcycle News — AMN
+- Fishing World
+- Modern Fishing
+- Australian Geographic — Aus Geo | Oz Geographic
+- Wanderlust
+- Condé Nast Traveller
+- Travel + Leisure — Travel and Leisure
+- Saveur
+- Food & Wine
+- Gourmet
+- Cook's Illustrated
+- Taste of Home
+- Super Food Ideas — Super Food Ideas magazine
+- Edge — Edge magazine
+- Retro Gamer — Retro Gamer magazine
+- Computer Gaming World
+- GamePro
+- Electronic Gaming Monthly — EGM
+- PC Magazine
+- PC World
+- Macworld
+- MacUser
+- APC — Australian Personal Computer
+- PC PowerPlay
+- Byte — Byte magazine
+- Fast Company
+- Inc. — Inc magazine
+- Bloomberg Businessweek — BusinessWeek
+- Harvard Business Review — HBR
+- BRW — Business Review Weekly
+- Money — Money magazine
+- Kiplinger's
+- New York — New York magazine
+- Texas Monthly — Texas Monthly magazine
+- The Paris Review
+- Granta — Granta magazine
+- Poetry — Poetry magazine
+- Meanjin — Meanjin Quarterly
+- Overland — Overland magazine
+- Quadrant — Quadrant magazine
+- Griffith Review
+- Island — Island magazine
+- Punch — Punch magazine
+- The Strand — The Strand Magazine
+- Saturday Evening Post
+- Collier's
+- Look — Look magazine
+- Picture Post — Picture Post magazine
+- Paris Match
+- Der Spiegel — Spiegel
+- Stern
+- Le Point
+- L'Express
+- L'Obs — Le Nouvel Observateur
+- Hola!
+- Weird Tales
+- Amazing Stories
+- Astounding
+- Analog
+- Fangoria
+- Famous Monsters of Filmland
+- Starburst
+- SFX — SFX magazine
+- Sight & Sound
+- Cahiers du Cinéma
+- Premiere — Premiere magazine
+
+### Tier 4: obscure (54)
+
+- Artforum
+- Frieze
+- ARTnews
+- Art Monthly
+- Aperture — Aperture magazine
+- Domus — Domus magazine
+- Dwell — Dwell magazine
+- Kinfolk — Kinfolk magazine
+- Cereal — Cereal magazine
+- The Believer
+- McSweeney's Quarterly Concern
+- n+1
+- The Baffler
+- Lapham's Quarterly
+- Lucky Peach
+- Gastronomica
+- Wax Poetics
+- The Wire
+- Crack
+- Tape Op
+- Sound on Sound
+- Future Music
+- Guitar World
+- Guitar Player
+- Total Guitar
+- Modern Drummer
+- Rhythm
+- Rock Hard
+- Metal Hammer
+- Revolver
+- Decibel
+- Rugby World
+- Rugby League Week
+- Big League
+- Footy Record — AFL Record
+- The Australian Women's Mirror — Woman's Mirror
+- Pix — People with Pix
+- Walkabout — Walkabout magazine
+- The Lone Hand
+- The Home — The Home magazine
+- Smith's Weekly
+- Pol — Pol magazine
+- Oz — Oz magazine
+- Ms. — Ms magazine
+- Ebony
+- Jet
+- Essence — Essence magazine
+- Boys' Life — Scout Life
+- Look and Learn
+- Owl — Owl magazine
+- Chickadee
+- Kids Discover
+- Muse
+- Ask magazine
+
+### Tier 6: rare jackpots (1)
+
+- The Gentleman's Magazine
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- The Age | Sydney Morning Herald | Herald Sun | The Australian | Daily Telegraph | New York Times | Washington Post | The Guardian | The Times — "That is a newspaper, not a magazine."
+- Marvel | DC Comics | Phantom — "A comic publisher or comic, not a magazine."

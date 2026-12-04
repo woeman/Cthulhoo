@@ -1,0 +1,191 @@
+id: famous-hotels
+text: Name a famous hotel, real or from fiction.
+category: geography
+flavor: A grand lobby lies on the seabed, chandeliers swaying. The bell on the front desk still rings for guests.
+rules: Any individual famous hotel, real or fictional, by name; a hotel chain on its own does not count.
+---
+1 The Ritz | Ritz London | Ritz Paris | Hôtel Ritz | Hotel Ritz | Ritz Hotel | The Ritz London | The Ritz Paris
+1 The Savoy | Savoy | Savoy Hotel | Savoy London
+1 Waldorf Astoria | Waldorf-Astoria | The Waldorf | Waldorf Hotel | Waldorf Astoria New York
+1 The Plaza | Plaza Hotel | Plaza | The Plaza New York
+1 Burj Al Arab | Burj al-Arab | Burj Al Arab Jumeirah | Burj Arab
+1 Marina Bay Sands | Marina Bay Sands Singapore
+1 Raffles | Raffles Hotel | Raffles Singapore
+1 The Overlook Hotel | Overlook Hotel | Overlook | The Overlook
+1 Fawlty Towers | Fawlty Towers hotel | Faulty Towers
+1 Grand Budapest Hotel | The Grand Budapest Hotel | Grand Budapest
+1 Hotel Transylvania | Hotel Transilvania
+1 Bellagio | Bellagio Las Vegas | Belagio
+1 Caesars Palace | Caesar's Palace | Caesars | Ceasars Palace
+2 The Venetian | Venetian Las Vegas | Venetian Macao | The Venetian Macao
+2 MGM Grand | MGM Grand Las Vegas
+2 Luxor | Luxor Las Vegas | Luxor pyramid
+2 The Mirage | Mirage Las Vegas
+2+ Wynn Las Vegas / Wynn | Encore / Encore Las Vegas
+2 Excalibur | Excalibur Hotel
+2 Paris Las Vegas | Paris hotel Las Vegas
+2 The Cosmopolitan | Cosmopolitan of Las Vegas
+2+ Atlantis The Palm / Atlantis Dubai / Atlantis | Atlantis Paradise Island / Atlantis Bahamas
+2 Emirates Palace | Emirates Palace Abu Dhabi
+2 Hotel del Coronado | Del Coronado | The Del | Hotel Del
+2 Beverly Hills Hotel | The Beverly Hills Hotel | Pink Palace
+2 Chateau Marmont | Château Marmont
+2 Chelsea Hotel | Hotel Chelsea | The Chelsea
+2 The Algonquin | Algonquin Hotel | Algonquin
+2 The St. Regis | St Regis New York | St. Regis
+2 The Peninsula | Peninsula Hong Kong | The Peninsula Hong Kong | Peninsula Hotel
+2+ Mandarin Oriental / Mandarin Oriental Hong Kong | Oriental Bangkok / Mandarin Oriental Bangkok / The Oriental
+2 Taj Mahal Palace | Taj Mahal Palace Hotel | The Taj Mumbai | Taj Hotel | Taj Mahal Hotel
+2 Lake Palace | Taj Lake Palace | Lake Palace Udaipur
+2 Claridge's | Claridges | Claridge's London
+2 The Dorchester | Dorchester | Dorchester Hotel
+2 The Langham | Langham London | Langham Hotel
+2 The Connaught | Connaught Hotel
+2 Hotel Adlon | Adlon | Adlon Kempinski
+2 Hotel Sacher | Sacher | Sacher Vienna
+2 Hotel Negresco | Negresco | Le Negresco
+2 Hôtel de Crillon | Hotel de Crillon | Crillon
+2 Four Seasons George V | George V | Four Seasons Hotel George V | George Cinq
+2 Le Bristol | Le Bristol Paris
+2 Hotel Danieli | Danieli | Danieli Venice
+2 Gritti Palace | The Gritti Palace
+2 Hotel Cipriani | Cipriani | Belmond Hotel Cipriani
+2 Copacabana Palace | Belmond Copacabana Palace
+2 Château Frontenac | Chateau Frontenac | Fairmont Le Château Frontenac
+2 Fairmont Banff Springs | Banff Springs Hotel | Banff Springs
+2 Fairmont Empress | The Empress | Empress Hotel
+2 Imperial Hotel Tokyo | Imperial Hotel | Teikoku Hotel
+2 Park Hyatt Tokyo | Park Hyatt | Lost in Translation hotel
+2 Icehotel | Ice Hotel | ICEHOTEL Jukkasjärvi | Jukkasjarvi Ice Hotel
+2 Hotel Windsor | The Windsor | Windsor Melbourne | Hotel Windsor Melbourne
+2 Hydro Majestic | Hydro Majestic Hotel | Hydro Majestic Blue Mountains
+2+ Crown Towers / Crown Melbourne | Crown Sydney | Crown Perth
+2 Park Hyatt Sydney | Park Hyatt Sydney Harbour
+2 Hayman Island Resort | InterContinental Hayman | Hayman
+2 Palazzo Versace | Imperial Hotel Gold Coast | Versace hotel
+2 Hotel Kurrajong | Kurrajong Hotel | Hotel Kurrajong Canberra
+2 Hotel Canberra | Hyatt Hotel Canberra
+2 The Esplanade | Esplanade Hotel | The Espy
+2 Young and Jackson | Young & Jackson
+2 Mount Buffalo Chalet | Buffalo Chalet
+2 Jenolan Caves House | Caves House
+2 The Strand Yangon | Strand Hotel | The Strand
+2 Eastern & Oriental | Eastern and Oriental Hotel | E&O | E & O Penang
+2 Galle Face Hotel | Galle Face
+2 Mena House | Marriott Mena House | Mena House Hotel
+2 Old Cataract | Sofitel Legend Old Cataract | Old Cataract Aswan | Cataract Hotel
+2 King David Hotel | King David | King David Jerusalem
+2 American Colony Hotel | American Colony
+2 Pera Palace | Pera Palace Hotel | Pera Palas
+2 Hotel Metropole | Metropole Hanoi | Sofitel Legend Metropole
+2+ Majestic Saigon / Hotel Majestic Saigon | Hotel Continental Saigon / Continental Saigon
+2 Gleneagles | Gleneagles Hotel
+2 The Balmoral | Balmoral Hotel | Balmoral Edinburgh
+2 The Midland | Midland Hotel Manchester
+2 The Adelphi | Adelphi Liverpool | Adelphi Hotel
+2 Grand Hotel Brighton | The Grand Brighton | The Grand
+2 Burgh Island Hotel | Burgh Island
+2 The Breakers | Breakers Palm Beach
+2 The Greenbrier | Greenbrier
+2 The Broadmoor | Broadmoor
+2 Grand Hotel Mackinac | Grand Hotel Mackinac Island
+2 The Stanley Hotel | Stanley Hotel | The Stanley :: The Colorado hotel that inspired Stephen King to write The Shining.
+2 Ahwahnee | Ahwahnee Hotel | Majestic Yosemite Hotel
+2 Watergate | Watergate Hotel | The Watergate
+2 The Roosevelt | Roosevelt Hotel | Hollywood Roosevelt
+2 The Peabody | Peabody Hotel | Peabody Memphis :: Famous for the ducks that march to its lobby fountain every morning.
+2 Fontainebleau | Fontainebleau Miami | Fontainebleau Miami Beach
+2 Gellért | Gellert | Hotel Gellért | Gellert Baths hotel
+2 Hotel Astoria | Astoria Saint Petersburg | Hotel Astoria St Petersburg
+2 Hotel Metropol | Metropol Moscow | Hotel Metropol Moscow
+2 Hotel Ukraina | Radisson Royal Moscow | Ukraina
+2 Ryugyong Hotel | Ryugyong | Hotel of Doom
+2 Hotel Okura | The Okura | Okura Tokyo
+2 Grand Hotel Taipei | The Grand Hotel Taipei
+2 Burj Khalifa Armani | Armani Hotel Dubai | Armani Hotel
+2 Jumeirah Beach Hotel | Jumeirah
+2 Huka Lodge | Huka
+2 Hermitage Hotel | The Hermitage Mount Cook
+2 Chateau Tongariro | Chateau Tongariro Hotel
+2 Hotel de Paris | Hôtel de Paris Monte-Carlo | Hotel de Paris Monaco
+2 Hotel Carlton | InterContinental Carlton Cannes | Carlton Cannes
+2 Hotel du Cap | Hôtel du Cap-Eden-Roc | Eden-Roc
+2 Reid's Palace | Reid's | Reids Palace Madeira
+2 Hotel Ritz Madrid | Mandarin Oriental Ritz Madrid
+2 Mount Nelson | Mount Nelson Hotel | The Nellie
+2 The Oyster Box | Oyster Box
+2 Victoria Falls Hotel | The Victoria Falls Hotel
+2 La Mamounia | Mamounia
+2+ Sun City | The Palace of the Lost City / Lost City
+3 Bates Motel | The Bates Motel
+3 Hilbert's Hotel | Hilbert's Grand Hotel | Hilbert's paradox hotel :: A thought experiment hotel with infinitely many rooms, always able to fit one more guest.
+3 The Continental | Continental Hotel | John Wick hotel
+3 The Grand Hotel | Grand Hotel Berlin | Grand Hotel film
+3 Leaky Cauldron | The Leaky Cauldron
+3 Prancing Pony | The Prancing Pony | Inn of the Prancing Pony
+3 Hotel Splendide | Hotel Splendid
+3 Hotel Lux | Lux Hotel Moscow
+3 Hotel du Lac | Hôtel du Lac
+3 Hotel Bertram | Bertram's Hotel | At Bertram's Hotel
+3+ Imperial Hotel Torquay | Grand Hotel Torquay
+3 Hotel Dolder | Dolder Grand | The Dolder Grand
+3 Badrutt's Palace | Badrutts Palace | Badrutt's Palace St Moritz
+3 Kulm Hotel | Kulm St Moritz
+3 Hotel Bayerischer Hof | Bayerischer Hof
+3 Vier Jahreszeiten | Hotel Vier Jahreszeiten | Fairmont Vier Jahreszeiten
+3 Brenners Park-Hotel | Brenners
+3 Hotel Imperial Vienna | Imperial Vienna
+3 Hotel d'Angleterre | Angleterre Copenhagen | d'Angleterre
+3 Grand Hotel Stockholm | Grand Hôtel Stockholm
+3 Hotel Kämp | Hotel Kamp | Kämp Helsinki
+3+ Hotel Continental Oslo | Grand Hotel Oslo
+3 Hotel Borg | Hótel Borg
+3+ Hotel Europejski | Hotel Bristol Warsaw
+6 Grandhotel Pupp | Hotel Pupp | Grand Hotel Pupp :: This grand spa hotel in Karlovy Vary, Czechia, played the Hotel Splendide in the 2006 Bond film Casino Royale.
+3 Hotel Moskva | Moskva Belgrade
+3 Hotel Esplanade Zagreb | Esplanade Zagreb
+3 Grande Bretagne | Hotel Grande Bretagne | Grande Bretagne Athens
+3 Çırağan Palace | Ciragan Palace | Ciragan Palace Kempinski
+3 Shepheard's Hotel | Shepheards Hotel | Shepheard's Cairo
+3 Baron Hotel | Baron Hotel Aleppo
+3 St George Hotel | St Georges Beirut
+3 Raffles Le Royal | Le Royal Phnom Penh
+3 Cathay Hotel | Peace Hotel | Fairmont Peace Hotel | Peace Hotel Shanghai
+3 Raffles Grand Hotel d'Angkor | Grand Hotel d'Angkor
+3 Hotel New Grand | Hotel New Grand Yokohama
+3 Fujiya Hotel | Fujiya Hakone
+3 Manila Hotel | The Manila Hotel
+3 Hotel Indonesia | Hotel Indonesia Kempinski
+3 Hotel Majapahit | Hotel Oranje | Hotel Yamato
+3 Fairmont Royal York | Royal York
+3 Château Laurier | Chateau Laurier | Fairmont Château Laurier
+3 Château Lake Louise | Chateau Lake Louise | Fairmont Chateau Lake Louise
+3 Hotel Macdonald | Fairmont Hotel Macdonald
+3 La Fonda | La Fonda Santa Fe
+3 Hotel Monteleone | Monteleone
+3+ Palace Hotel San Francisco / The Palace Hotel | Fairmont San Francisco
+3+ Millennium Biltmore / Biltmore Los Angeles | Biltmore Miami / Biltmore Hotel Coral Gables
+3 Hotel Pennsylvania | Hotel Pennsylvania New York
+3 The Drake | Drake Hotel | Drake Chicago
+3 Palmer House | Palmer House Hilton
+3 Willard InterContinental | Willard Hotel | The Willard
+3 Mayflower Hotel | The Mayflower
+3 The Cloister | Cloister Sea Island
+3 The Jefferson | Jefferson Hotel Richmond
+3 Hotel Nacional | Hotel Nacional de Cuba
+3 Hotel Ambos Mundos | Ambos Mundos
+3 Alvear Palace | Alvear Palace Hotel
+3 Hotel Bolivar | Gran Hotel Bolivar
+3 Hotel Ritz Lisbon | Four Seasons Ritz Lisbon
+4 Grand Pacific Hotel | Grand Pacific Suva
+4 Windamere Hotel | Windamere Darjeeling
+4+ Oberoi Cecil / Cecil Hotel Shimla | Wildflower Hall
+4+ Rambagh Palace | Umaid Bhawan Palace | Taj Falaknuma
+4+ Oberoi Grand / Grand Hotel Kolkata | Great Eastern Hotel
+4 Savoy Mussoorie | Savoy Hotel Mussoorie
+4 Australia Hotel Sydney | The Australia Hotel
+4 Lennons Hotel | Lennons Brisbane
+4 Palace Hotel Perth | The Palace Hotel Perth
+4 Hotel Wentworth | Wentworth Sydney | Sofitel Wentworth
+4 Carrington Hotel | Carrington Katoomba
+x Hilton | Marriott | Hyatt | Sheraton | Holiday Inn | Accor | Best Western | Novotel | Ibis | Travelodge :: That is a hotel chain. Name one famous hotel.

@@ -331,3 +331,52 @@ describe('place words', () => {
     expect(accepted(sea, 'Lion')).toBe('reject');
   });
 });
+
+describe('trials, battles and spoken short forms', () => {
+  const trials: PromptDef = {
+    id: 'test-trials',
+    category: 'history',
+    text: 'Name a famous trial.',
+    answers: [
+      { answer: 'Salem Witch Trials', tier: 1 },
+      { answer: 'Nuremberg Trials', tier: 1 },
+      { answer: 'Scopes Trial', aliases: ['Scopes Monkey Trial'], tier: 2 },
+    ],
+  } as unknown as PromptDef;
+  const battles: PromptDef = {
+    id: 'test-battles',
+    category: 'history',
+    text: 'Name a historic battle.',
+    answers: [
+      { answer: 'Battle of Hastings', tier: 1 },
+      { answer: 'Battle of Waterloo', tier: 1 },
+      { answer: 'Siege of Troy', tier: 2 },
+    ],
+  } as unknown as PromptDef;
+  const songs: PromptDef = {
+    id: 'test-songs',
+    category: 'culture',
+    text: 'Name a pop song.',
+    answers: [
+      { answer: 'I Wanna Dance with Somebody', tier: 2 },
+      { answer: "Gonna Make You Sweat", tier: 3 },
+    ],
+  } as unknown as PromptDef;
+  const said = (p: PromptDef, input: string) => {
+    const r = matchAnswer(p, input);
+    return r.kind === 'accept' ? r.answer.answer : r.kind;
+  };
+
+  it('accepts a trial or battle without the word', () => {
+    expect(said(trials, 'Salem witch')).toBe('Salem Witch Trials');
+    expect(said(trials, 'Nuremberg')).toBe('Nuremberg Trials');
+    expect(said(trials, 'Scopes monkey')).toBe('Scopes Trial');
+    expect(said(battles, 'Hastings')).toBe('Battle of Hastings');
+    expect(said(battles, 'Troy')).toBe('Siege of Troy');
+  });
+
+  it('treats want to and wanna as one', () => {
+    expect(said(songs, 'I want to dance with somebody')).toBe('I Wanna Dance with Somebody');
+    expect(said(songs, 'Going to make you sweat')).toBe('Gonna Make You Sweat');
+  });
+});

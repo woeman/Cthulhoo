@@ -16,6 +16,44 @@
    "tier": 1
   },
   {
+   "answer": "Civet",
+   "aliases": [
+    "Civet cat",
+    "Civets",
+    "Palm civet",
+    "Asian palm civet",
+    "Common palm civet",
+    "Toddy cat",
+    "Luwak",
+    "Musang",
+    "African civet",
+    "Civit",
+    "Civett",
+    "Sivet"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Civet",
+      "Civet cat",
+      "Civets",
+      "Palm civet",
+      "Asian palm civet",
+      "Common palm civet",
+      "Toddy cat",
+      "Luwak",
+      "Musang",
+      "African civet",
+      "Civit",
+      "Civett",
+      "Sivet"
+     ],
+     "line": "Strictly a cousin of the cats, not a cat. But it makes the famous kopi luwak coffee, so the deep lets it slink in. Counted."
+    }
+   ]
+  },
+  {
    "answer": "Tiger",
    "aliases": [
     "White Tiger",
@@ -937,18 +975,11 @@
    "reason": "A Madagascan predator that looks like a cat but isn't one."
   },
   {
-   "answer": "Civet",
+   "answer": "Mongoose",
    "aliases": [
-    "Genet",
-    "Binturong",
-    "Linsang",
-    "Palm civet",
-    "African civet",
-    "Mongoose",
     "Ringtail",
     "Ringtail cat",
     "Cacomistle",
-    "Bearcat",
     "Meerkat",
     "Meercat",
     "Polecat"

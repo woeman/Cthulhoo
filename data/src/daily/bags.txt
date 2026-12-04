@@ -1,0 +1,103 @@
+id: bags
+text: Name a type of bag.
+category: misc
+flavor: Everything the diver needs goes in a bag. Everything the deep takes goes in a much bigger one.
+rules: Any kind of bag, sack, case or pouch you carry or pack things in, by its everyday name.
+---
+1 Backpack | Back pack | Bakpack | Backpacks | Rucksack | Ruck sack | Rucksak | Daypack | Day pack
+1 Handbag | Hand bag | Purse | Handbags | Pocketbook
+1 Schoolbag | School bag | Bookbag | Book bag | Satchel | Satchle | Sachel
+1 Shopping bag | Grocery bag | Plastic bag | Carrier bag | Paper bag | Reusable bag | Green bag | Shopping bags
+1 Suitcase | Suit case | Suitcases | Luggage | Suticase
+1 Lunch bag | Lunchbox | Lunch box | Cooler bag | Esky bag | Lunchbag
+1 Sleeping bag | Sleeping bags | Sleepingbag
+1 Tote bag | Tote | Totes | Tote bags
+1 Bum bag | Bumbag | Fanny pack | Waist bag | Belt bag | Bumbags
+1 Pencil case | Pencil bag | Pencilcase
+1 Duffel bag | Duffle bag | Duffel | Duffle | Duffelbag | Gym bag | Sports bag | Holdall | Hold-all
+2 Clutch | Clutch bag | Clutch purse
+2 Shoulder bag | Shoulderbag
+2 Messenger bag | Courier bag | Messanger bag
+2 Briefcase | Brief case | Attaché case | Attache case | Laptop bag | Computer bag
+2 Make-up bag | Makeup bag | Toiletry bag | Toilet bag | Wash bag | Washbag | Sponge bag | Dopp kit | Cosmetic bag
+2 Beach bag | Beach bags
+2 Nappy bag | Diaper bag | Baby bag
+2 Bin bag | Rubbish bag | Garbage bag | Trash bag | Bin liner | Bin liners | Garbage bags
+2 Sandwich bag | Zip-lock bag | Ziplock bag | Ziploc | Snap-lock bag | Freezer bag | Glad bag | Sandwich bags
+2 Tea bag | Teabag | Tea bags
+2 Bean bag | Beanbag | Bean bags | Beanbags
+2 Sandbag | Sand bag | Sandbags
+2 Punching bag | Punch bag | Boxing bag | Heavy bag
+2 Airbag | Air bag | Airbags
+2 Gift bag | Party bag | Lolly bag | Loot bag | Goody bag | Showbag | Show bag :: Showbags from the Royal Easter Show count too.
+2 Carry-on | Carry on bag | Cabin bag | Hand luggage | Overnight bag | Weekender | Weekend bag
+2 Trolley bag | Wheelie bag | Wheeled suitcase | Roller bag
+2 Garment bag | Suit bag | Suit carrier
+2 Hessian bag | Hessian sack | Burlap sack | Potato sack | Sack | Sacks | Gunny sack | Chaff bag | Sugar bag
+2 Drawstring bag | Drawstring | Sports sack | Swim bag | Library bag | Drawstring backpack
+2 String bag | Net bag | Mesh bag | Onion bag
+2 Camera bag | Camera case
+2 Golf bag | Golf bags | Cricket bag | Cricket kit bag | Kit bag | Kitbag
+2 Saddlebag | Saddle bag | Saddlebags | Pannier | Panniers | Bike bag
+2 Dry bag | Drybag | Waterproof bag
+2 Hydration pack | CamelBak | Camelbak | Water bladder
+2 Tool bag | Toolbag | Tool belt
+2 Doctor's bag | Medical bag | First aid bag | Gladstone bag
+2 Mail bag | Mailbag | Postbag | Post bag | Postie's bag
+2 Money bag | Moneybag | Coin bag | Cash bag
+2 Ice bag | Ice pack | Ice pack bag
+2 Grab bag | Lucky dip bag | Mystery bag
+2 Doggy bag | Dog poo bag | Poo bag | Dog bag
+2 Shoe bag | Boot bag
+2 Hobo bag | Slouch bag
+2 Bucket bag
+2 Crossbody bag | Cross-body bag | Crossbody | Sling bag | Sling
+2 Baguette bag | Baguette
+2 Wristlet
+2 Evening bag | Minaudière | Minaudiere
+2 Carpet bag | Carpetbag :: Mary Poppins carried one.
+2 Knapsack | Knap sack | Haversack
+2 Bergen | Bergen rucksack
+2 Bindle :: The stick-and-cloth bundle of storybook travellers.
+2 Trunk | Steamer trunk | Footlocker
+2 Pouch | Pouches | Belt pouch
+2 Billum | Bilum :: A Papua New Guinean string bag.
+2 Dilly bag | Dillybag | Dilly :: A traditional Aboriginal woven bag, now Aussie slang for a small bag.
+2 Port | School port | Port bag :: Queensland and NSW slang for a schoolbag or suitcase.
+2 Bowling bag
+2 Gear bag | Dive bag | Mesh dive bag :: For fins, mask and snorkel.
+2 Tucker bag | Tuckerbag :: Old Aussie bag for food on the track.
+2 Wheat bag | Heat pack | Wheat pack
+2 Piping bag | Icing bag | Pastry bag :: For icing cakes.
+2 Muslin bag | Spice bag | Bouquet garni bag
+2 Vacuum bag | Vacuum cleaner bag | Dust bag
+2 IV bag | Drip bag | Saline bag :: Hospital bags of fluid.
+2 Bag for life
+3 Reticule | Ridicule :: A Regency-era ladies' drawstring purse.
+3 Sporran | Sporan :: The pouch worn at the front of a kilt.
+3 Dorothy bag
+3 Furoshiki :: Japanese cloth for wrapping and carrying things.
+3 Kinchaku :: A Japanese drawstring pouch.
+3 Musette | Musette bag :: A small cycling feed bag handed out in races.
+3 Feed bag | Nosebag | Nose bag | Feedbag
+3 Game bag
+3 Creel :: An angler's basket bag for fish.
+3 Tackle bag
+3 Ditty bag | Ditty box :: A sailor's bag of odds and ends.
+3 Sea bag | Seabag
+3 Diplomatic bag | Diplomatic pouch
+3 Sabretache
+3 Portmanteau :: An old travelling bag that opened into two halves, and the word that gave us "portmanteau word".
+3 Valise
+3 Grip | Gripsack
+3 Hatbox | Hat box
+3 Vanity case | Train case
+3 Toy bag | Santa sack | Santa's sack | Christmas sack | Stocking
+3 Wool pack | Woolpack :: The big bag shearers pack fleece into.
+3 Waterskin | Water skin
+3 Clear bag | Stadium bag
+6 Pochette :: A small flat purse, from the French for little pocket. Once also the name of a tiny pocket violin played by dance masters.
+2 Laundry bag | Washing bag | Laundry bags
+2 Coin purse | Change purse | Wallet
+x Box | Basket | Bucket | Bottle | Jar :: A container, but not a bag.
+x Paper | Plastic :: That is what a bag is made of. Name the bag.

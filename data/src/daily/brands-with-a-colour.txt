@@ -1,0 +1,132 @@
+id: brands-with-a-colour
+text: Name a brand or company with a colour in its name.
+category: misc
+flavor: In the dark of the trench every colour fades to grey, but the old shop signs still remember theirs.
+rules: Any real brand, shop, company or product line whose name includes a colour word, like Red Bull or BlackBerry.
+---
+1 Red Bull | Redbull | Red Bul
+1 BlackBerry | Blackberry phone | Black Berry
+1 Red Rooster | Redrooster
+1 Orange | Orange telecom | Orange mobile
+1 Blackmores | Black Mores | Blackmore's
+1 Goldman Sachs | Goldman Sacks | Goldman
+1 BlackRock | Black Rock | Blackrock
+1 Green Giant | Jolly Green Giant
+1 Golden Circle | Golden Circle juice
+1 Golden Gaytime | Gaytime
+1 White Castle | Whitecastle
+1 Red Lobster | Redlobster
+1 Black & Decker | Black and Decker | Black+Decker
+1 Yellow Tail | Yellowtail | [yellow tail]
+2 Red Robin | Red Robin restaurants
+2 Red Hat | Redhat
+2 Blue Origin | BlueOrigin
+2 Blue Apron | Blue Apron meals
+2 BlueScope | Blue Scope | BlueScope Steel
+2 Bluetooth :: The wireless technology is named after Harald Bluetooth, a Viking-age king of Denmark.
+2 Blue Ribbon | Pabst Blue Ribbon | Blue Ribbon ice cream
+2 Blue Diamond | Blue Diamond almonds
+2 Blue Bottle Coffee | Blue Bottle
+2 Blue Cross | Blue Shield | Blue Cross Blue Shield
+2 Blue Nile | Blue Nile jewellery
+2~ Big Blue | IBM :: Big Blue is IBM's famous nickname, so the deep counts it.
+2 Redbubble | Red Bubble
+2 Redhead | Redheads matches | Redheads
+2~ Red Cross | Australian Red Cross | Red Cross Lifeblood :: A charity rather than a brand, but the deep will not argue with it.
+2 Redken | Redken hair
+2 Red Wing | Red Wing Shoes | Red Wing boots
+2 Red Stripe | Red Stripe beer
+2 Red Rock Deli | Red Rock
+2 Red Tulip | Red Tulip chocolates
+2 Red Energy | Red Energy Australia
+2 Red Dot | Red Dot stores
+2 Redfin | Redfin real estate
+2 RedBalloon | Red Balloon
+2 Green & Black's | Green and Black's
+2~ Greenpeace :: A campaign group rather than a brand, but green is in its name, so it counts.
+2 Green Mountain | Green Mountain Coffee
+2 Greenseas | Green Seas | Greenseas tuna
+2 Green Flag | Green Flag breakdown
+2 White Claw | Whiteclaw
+2 White King | White King bleach
+2 White Wings | White Wings flour
+2 White House Black Market | WHBM
+2 White Stuff | White Stuff clothing
+2 White Company | The White Company
+2 Black Star Pastry | Black Star
+2 Black Milk | Black Milk Clothing
+2 Blackwoods | Blackwoods tools
+2 Blackstone | Blackstone Group
+2 Black Diamond | Black Diamond Equipment
+2 Black Flag | Black Flag insect spray
+2 Black Magic | Black Magic chocolates
+2 Blackmagic Design | Blackmagic
+2 Goldfish | Goldfish crackers
+2 Golden Syrup | Lyle's Golden Syrup
+2 Gold Blend | Nescafé Gold Blend | Nescafe Gold
+2 Golden Fleece | Golden Fleece petrol
+2 Goldstar | LG Goldstar | GoldStar
+2 Gold's Gym | Golds Gym
+2 Golden Nugget | Golden Nugget casino
+2 Golden Corral | Golden Corral restaurant
+2 Silver Chef | Silverchef
+2 Silver Cross | Silver Cross prams
+2 Silver Fern Farms | Silver Fern
+2 Silver Top Taxis | Silver Top
+2 SilverSea | Silversea | Silversea Cruises
+2 Pink | Victoria's Secret Pink | PINK
+2 Pinkberry | Pink Berry
+2 Pink Lady | Pink Lady apples
+2 Purple | Purple mattress
+2 Purple Bricks | Purplebricks
+2 Brown Brothers | Brown Brothers wines
+2 Orange Julius | Orange Julius drinks
+2 Orange Theory | Orangetheory | Orangetheory Fitness
+2 Grey Goose | Gray Goose
+2 Greyhound | Greyhound bus | Greyhound Australia
+2 Grey Poupon | Gray Poupon
+2 Yellow Pages | Yellow pages | Yellow Book
+2 Yellow Cab | Yellow Cabs | Yellow Cab Company
+2 Yellow Brick Road | Yellow Brick Road loans
+2 Indigo | Indigo Books
+2 Violet Crumble | Violet crumble
+2 Old Navy | Oldnavy
+2 Ruby Tuesday | Ruby Tuesday restaurants
+2 Ivory | Ivory soap
+2 Olive Garden | Olive Garden restaurant
+3 Bluebird | Bluebird chips | Bluebird Foods | Bluebird cereal
+3 Blue Dragon | Blue Dragon sauces
+3 Blue Band | Blue Band margarine
+3 Blue Bunny | Blue Bunny ice cream
+3 Blue Buffalo | Blue Buffalo pet food
+3 Blue Microphones | Blue Yeti
+3 Bluehost | Blue Host
+3 Red Mill | Bob's Red Mill
+3 Red Baron | Red Baron pizza
+3 Red Vines | Redvines
+3 Red Star | Red Star yeast | Red Star Line
+3 Redbox | Red Box
+3 Red Roof Inn | Red Roof
+3 Red Lion Hotels | Red Lion Inn
+3 White Rabbit | White Rabbit candy | White Rabbit sweets
+3 White Star Line | White Star
+3 Black Cat | Black Cat fireworks | Black Cat chocolate
+3 Golden Casket | Golden Casket lottery
+3 Golden Rough | Golden Rough chocolate
+3 Golden Wonder | Golden Wonder crisps
+3 Golden Grahams | Golden Grahams cereal
+3 Gold Bond | Gold Bond powder
+3 Gold Toe | Gold Toe socks
+3 Gold Medal | Gold Medal flour
+3 Gold Peak | Gold Peak tea
+3 Silver Spoon | Silver Spoon sugar
+3 Silverline | Silverline tools
+3 Pinkerton | Pinkertons | Pinkerton Agency
+3 Azure | Microsoft Azure
+3 Navy Federal | Navy Federal Credit Union
+3 Lime | Lime scooters | Lime bikes
+3 Mint | Mint Mobile
+4 Chartreuse :: Chartreuse liqueur gave its name to the yellow-green colour.
+6 Reckitt's Blue | Reckitts Blue | Reckitt's Crown Blue :: Little bags of this laundry blue made white washing look whiter, and generations of Australians also dabbed it on bee stings.
+x Apple | Amazon | Google | Nike | Qantas | Woolworths | Coles :: Famous, but there is no colour in that name.
+x Red | Blue | Green | Colour | Color :: That is just a colour. Which brand has it in its name?

@@ -1,0 +1,148 @@
+id: parliaments
+text: Name a parliament, congress or house where laws are made.
+category: geography
+flavor: Even the deep keeps a chamber where the old ones argue, though their debates last a thousand years.
+rules: Any national, state or historic law-making body or one of its houses, by its English or local name.
+---
+1 Parliament | Parliaments | Parlament | Parliment | Parlement | Parlaiment | Parliament House
+1 Congress | US Congress | United States Congress | Congres | Congress of the United States
+1 Senate | Senates | Senat | Sennate | US Senate | Australian Senate | United States Senate
+1 House of Representatives | House of Reps | The House | Lower house | House of Representitives | House of Repesentatives
+1 House of Commons | The Commons | Commons | House of Comons
+1 House of Lords | The Lords | Lords | Upper house
+1 Westminster | Palace of Westminster | Houses of Parliament | Westminister
+1 Parliament of Australia | Australian Parliament | Federal Parliament | Federal Parliment | Commonwealth Parliament | Parliament House Canberra
+2 State Duma | Duma | Russian Duma | Douma
+2 Bundestag | German Bundestag | Bundestagg
+2 Knesset | Israeli Knesset | Kneset | Knesseth
+2 Diet | National Diet | Japanese Diet | Kokkai
+2 Lok Sabha | Loksabha | Lok Sabah
+2 Rajya Sabha | Rajyasabha | Rajya Sabah
+2 Parliament of India | Indian Parliament | Sansad | Sansad Bhavan
+2 Dáil | Dail | Dáil Éireann | Dail Eireann | Dial
+2 Oireachtas | Irish Parliament | Oireachtas Éireann
+2 National Assembly | Assemblée nationale | Assemblee nationale | French National Assembly
+2 National People's Congress | NPC | Chinese National People's Congress
+2 Scottish Parliament | Holyrood | Scottish Parliment
+2 Senedd | Welsh Parliament | Welsh Assembly | Senedd Cymru | Seneddd
+2 Northern Ireland Assembly | Stormont | NI Assembly
+2 Parliament of Canada | Canadian Parliament | Canadian House of Commons | Parliament Hill
+2 New Zealand Parliament | NZ Parliament | Beehive | The Beehive
+2 Legislative Assembly | Legislative Assemblies | Legislative Assemby
+2 Legislative Council | LegCo | Legislative Councils
+2 Reichstag | Reichstag building | Reichstagg
+2 Roman Senate | Senate of Rome | Senatus | SPQR
+2 Supreme Soviet | Supreme Soviet of the USSR | Soviet parliament
+2 Bundesrat | German Bundesrat | Austrian Bundesrat
+2 Federal Assembly | Federal Assembly of Russia | Swiss Federal Assembly | Bundesversammlung
+2 Federation Council | Russian Federation Council
+2 Chamber of Deputies | Camera dei Deputati | Chambre des députés | Cámara de Diputados | Camara de Diputados
+2 Congress of Deputies | Congreso de los Diputados | Spanish Congress
+2 Cortes | Cortes Generales | Spanish Cortes
+2 Riksdag | Swedish Riksdag | Riksdagen | Riksdagg
+2 Storting | Stortinget | Norwegian Parliament
+2 Folketing | Folketinget | Danish Parliament
+2 Althing | Alþingi | Althingi | Icelandic Parliament
+2 Sejm | Polish Sejm | Seym | Seim
+2 Verkhovna Rada | Rada | Ukrainian Parliament | Verkhovna Rada of Ukraine
+2 Majlis | Iranian Majlis | Islamic Consultative Assembly | Majles | Majlis-e Shura
+2 National Congress of Brazil | Brazilian Congress | Congresso Nacional
+2 Chamber of Representatives | Belgian Chamber
+2 States General | Staten-Generaal | Dutch Parliament | Tweede Kamer | House of Representatives of the Netherlands | Eerste Kamer
+2 Parliament of South Africa | National Council of Provinces | South African Parliament
+2 European Parliament | EU Parliament | European Parliment | MEPs
+2 Witenagemot | Witan | Witangemot | Witenagemote
+2 Estates General | Estates-General | États généraux | Etats generaux
+2 Thing | Ting | Norse thing | Viking thing | Allthing
+3 Eduskunta | Finnish Parliament
+3 Saeima | Latvian Parliament | Saiema
+3 Seimas | Lithuanian Parliament
+3 Riigikogu | Estonian Parliament
+3 Sabor | Croatian Parliament | Hrvatski sabor
+3 National Assembly of Serbia | Narodna skupština | Narodna skupstina | Skupština | Skupstina
+3 Sobranie | Assembly of North Macedonia | Sobranje
+3 National Assembly of Bulgaria | Narodno sabranie | Narodno Sabranie
+3 Országgyűlés | Orszaggyules | Hungarian National Assembly | Hungarian Parliament
+3 Hellenic Parliament | Vouli | Vouli ton Ellinon | Greek Parliament
+3 Grand National Assembly | Grand National Assembly of Turkey | TBMM | Turkish Parliament
+3 Nationalrat | National Council | Austrian National Council | Swiss National Council
+3 Council of States | Ständerat | Standerat
+3 Landtag | Landtage | State parliament of Germany | Landtag of Liechtenstein
+3 Assembleia da República | Assembleia da Republica | Assembly of the Republic | Portuguese Parliament
+3 Chamber of Deputies of Luxembourg | Luxembourg Chamber
+3 Legislative Yuan | Taiwanese Legislative Yuan
+3 Supreme People's Assembly | North Korean Supreme People's Assembly
+3 National Assembly of Korea | Gukhoe | Kukhoe | South Korean National Assembly
+3 State Great Khural | Great Khural | Khural | Mongolian Great Khural
+3 Quốc hội | Quoc hoi | National Assembly of Vietnam | Vietnamese National Assembly
+3 Dewan Rakyat | Dewan Negara | Malaysian Parliament
+3 People's Consultative Assembly | MPR | People's Representative Council | DPR | Indonesian Parliament
+3 Jatiya Sangsad | Bangladesh Parliament | Jatiyo Sangshad
+3 Majlis-e-Shoora | Parliament of Pakistan | Pakistani National Assembly
+3 Congress of the Philippines | Philippine Congress | Philippine Senate
+3 Congress of the Union | Mexican Congress | Congreso de la Unión | Congreso de la Union
+3 Argentine National Congress | Congreso de la Nación Argentina | Argentine Congress
+3 National Congress of Chile | Chilean Congress
+3 National Assembly of People's Power | Cuban National Assembly
+3 House of Councillors | Sangiin | Japanese House of Councillors
+3 Seanad | Seanad Éireann | Seanad Eireann | Irish Senate
+3 Fono | Samoan Fono | Legislative Assembly of Samoa
+3 Fale Alea | Legislative Assembly of Tonga | Tongan Parliament
+3 National Parliament of Papua New Guinea | PNG Parliament | Papua New Guinea Parliament
+3 Parliament of Fiji | Fijian Parliament
+3 Parliament of Singapore | Singapore Parliament
+3 Federal National Council | UAE Federal National Council
+3 Consultative Assembly of Saudi Arabia | Majlis ash-Shura | Shura Council | Saudi Shura Council
+3 National Assembly of Kuwait | Kuwaiti National Assembly
+3 House of Representatives of Egypt | Egyptian Parliament | People's Assembly of Egypt
+3 Council of Representatives | Council of Representatives of Iraq | Iraqi Parliament
+3 Jogorku Kenesh | Kyrgyz Parliament | Zhogorku Kenesh
+3 Mazhilis | Majilis | Kazakh Mazhilis | Parliament of Kazakhstan
+3 Oliy Majlis | Uzbek Oliy Majlis | Oliy Majlisi
+3 Milli Majlis | Azerbaijani Milli Majlis | Milli Mejlis
+3 Mejlis | Assembly of Turkmenistan | Turkmen Mejlis
+3 Majlisi Oli | Tajik Majlisi Oli | Majlisi Olii
+3 Parliament of Georgia | Georgian Parliament
+3 National Assembly of Armenia | Armenian National Assembly
+3 National Council of Slovakia | Slovak National Council | Národná rada
+3 Parliament of the Czech Republic | Czech Chamber of Deputies | Czech Senate
+3 Parliament of Romania | Romanian Parliament | Romanian Senate
+3 House of Representatives of Cyprus | Cypriot Parliament
+3 House of Representatives of Malta | Maltese Parliament
+3 National Assembly of Quebec | Assemblée nationale du Québec | Quebec National Assembly
+3 Parliament of New South Wales | NSW Parliament | Macquarie Street
+3 Parliament of Victoria | Victorian Parliament | Spring Street
+3 Parliament of Queensland | Queensland Parliament
+3+ Parliament of Western Australia / WA Parliament | Parliament of South Australia / SA Parliament | Parliament of Tasmania / Tasmanian Parliament
+3+ ACT Legislative Assembly | Northern Territory Legislative Assembly | NT Legislative Assembly
+3 Capitol | Capitol Hill | US Capitol | The Hill
+3+ State legislature | State senate | State assembly | General Assembly | General Court
+3 Imperial Diet | Diet of Worms | Reichstag of the Holy Roman Empire
+3+ Long Parliament | Rump Parliament | Model Parliament | Barebones Parliament | Parliament of Simon de Montfort
+3 National Convention | French National Convention | Constituent Assembly
+3 Continental Congress | First Continental Congress | Second Continental Congress
+3+ Plebeian Council | Comitia / Comitia Centuriata | Ecclesia / Athenian Assembly | Boule
+4+ States Assembly / States of Jersey | States of Deliberation / States of Guernsey | Chief Pleas of Sark
+4 Løgting | Logting | Faroese Parliament
+4 Inatsisartut | Greenland Parliament | Landsting of Greenland
+4 Grand and General Council | Consiglio Grande e Generale | San Marino Council
+4 General Council of Andorra | Consell General
+4 National Council of Monaco | Conseil national
+4 National Assembly of Bhutan | National Council of Bhutan | Bhutanese Parliament
+4 Pyidaungsu Hluttaw | Assembly of the Union | Pyithu Hluttaw | Amyotha Hluttaw
+4 Federal Parliament of Nepal | Pratinidhi Sabha | Rastriya Sabha | Nepalese Parliament
+4 House of Peoples' Representatives | House of Federation | Ethiopian Parliament
+4 National Assembly of Nigeria | Nigerian Senate | Nigerian National Assembly
+4 Parliament of Kenya | Kenyan National Assembly | Kenyan Senate
+4 Parliament of Ghana | Ghanaian Parliament
+4 Legislative Assembly of Macau | Macau Legislative Assembly
+4 Sámi Parliament | Sami Parliament | Sámediggi | Samediggi
+4 Parliament of Catalonia | Parlament de Catalunya | Basque Parliament | Eusko Legebiltzarra
+4 Provincial legislature | Provincial parliament | Ontario Legislature | Queen's Park
+4+ Parliament of the Cook Islands | Parliament of Vanuatu | National Parliament of Solomon Islands | Parliament of Kiribati / Maneaba ni Maungatabu
+4+ Congress of Micronesia | Nitijeļā / Nitijela | Olbiil Era Kelulau
+5 Cortes of León | Cortes of Leon
+5 Sejm Walny | Polish General Sejm
+6 Tynwald | Tynwald Court | Isle of Man Parliament :: The Isle of Man's Tynwald claims to be the oldest parliament in continuous existence. Each July it meets outdoors on Tynwald Hill to proclaim new laws.
+x Government | Cabinet | Ministry | Council | Court | Supreme Court | High Court | White House | Kremlin | Downing Street :: That governs or judges, but it is not where laws are passed.
+x United Nations | UN | General Assembly of the United Nations | Security Council :: The UN debates and votes, but it does not make laws for a nation.

@@ -221,6 +221,13 @@ game's own matcher must give the same result for every input.
 - Any other punctuation becomes a space.
 - A leading "the", "a" or "an" is dropped.
 
+**Spoken short forms.** Every spelling also counts said the other way:
+"want to" and "wanna", "going to" and "gonna", "got to" and "gotta", and
+likewise "outta", "lemme", "gimme", "gotcha" and "dunno". So "I want to dance
+with somebody" is the Whitney Houston song however the bank spells it. These
+extra spellings are exact only, and only where the question has nothing else
+with that key; a typo is forgiven against the spelling as written.
+
 The **key** is the tidied text with the spaces removed. So "New Zealand",
 "new-zealand" and "NewZealand" all have the key `newzealand`.
 
@@ -337,7 +344,9 @@ list the short form as an alias.
   (street, road, avenue, boulevard, lane), square, glacier, peninsula, cape,
   canyon (canyon, gorge), valley, forest, reef, harbour, volcano, range, canal,
   lighthouse, park ("national park" too), beach, plateau, dam, cave, airport,
-  lagoon, peak and crater. They are dropped from the start of a name (with an
+  lagoon, peak and crater. Three kinds that are not places work the same way:
+  trial ("Salem Witch Trials" is "Salem witch"), battle (battle, siege:
+  "Battle of Hastings" is "Hastings") and treaty. They are dropped from the start of a name (with an
   "of" or "the" after them: "Isle of Skye" is Skye) or from the end (with any
   small word left hanging before them)). A name is never cut down to place
   words alone: "Volcano Island" does not become "Island", though "Tower

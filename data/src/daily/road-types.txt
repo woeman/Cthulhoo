@@ -1,0 +1,135 @@
+id: road-types
+text: Name a word for a type of road or street.
+category: language
+flavor: A drowned town still keeps its street signs. Some are lanes, some are avenues, all lead down.
+rules: Any word for a kind of road, street, path or way, including the endings used in street names, like Crescent.
+---
+1 Street | Streets | St | Streat | Stret
+1 Road | Roads | Rd | Rode
+1 Avenue | Ave | Av | Avenues | Avenu | Avanue
+1 Lane | Lanes | Ln | Laneway | Laneways
+1 Highway | Highways | Hwy | Hiway | High way
+1 Freeway | Freeways | Fwy | Free way
+1 Motorway | Motorways | M road
+1 Crescent | Cres | Cresent | Crecent | Cresant
+1 Drive | Dr | Drv
+1 Court | Ct | Crt
+1 Boulevard | Blvd | Boulevarde | Bvd | Boulavard | Bulevard
+1 Cul-de-sac | Cul de sac | Culdesac | Cul-de-sacs | Cul de sack | Dead end | Dead-end | No through road
+1 Place | Pl
+1 Path | Paths | Pathway | Footpath | Foot path
+2 Close | Cl
+2 Parade | Pde
+2 Terrace | Tce | Terr
+2 Way | Wy
+2 Grove | Gr | Gve
+2 Circuit | Cct
+2 Esplanade | Esp | Esplenade | Espanade
+2 Promenade | Prom
+2 Square | Sq
+2 Circle | Cir
+2 Track | Tracks | Dirt track | Bush track | Fire trail | Fire track
+2 Trail | Trails | Walking trail | Bike trail
+2 Alley | Alleyway | Alleys | Ally | Back alley | Back lane
+2 Expressway | Expressways | Express way
+2 Tollway | Toll road | Turnpike | Toll way
+2 Bypass | By-pass | Ring road | Beltway | Orbital
+2 Main road | Main street | High street | Arterial road | Arterial
+2 Back road | Back street | Side street | Side road | Backstreet
+2 Dirt road | Gravel road | Unsealed road | Unpaved road | Corrugated road
+2 Country road | Country lane | Rural road
+2 Mall | Pedestrian mall | Shopping strip
+2~ Bridge | Overpass | Flyover | Underpass | Viaduct :: Part of a road rather than a kind of road, but close enough to wave through.
+2~ Tunnel | Tunnels | Road tunnel :: Part of a road rather than a kind of road, but close enough to wave through.
+2~ Roundabout | Roundabouts | Traffic circle | Rotary :: Part of a road rather than a kind of road, but close enough to wave through.
+2~ Intersection | Crossroads | Junction | Corner | T-junction | Cross roads :: Part of a road rather than a kind of road, but close enough to wave through.
+2~ Ramp | On-ramp | Off-ramp | Slip road | Exit :: Part of a road rather than a kind of road, but close enough to wave through.
+2 Service road | Frontage road | Access road
+2 Driveway | Drive way | Drive-way
+2 Rise
+2 Gardens | Gdns
+2 Glen | Gln
+2 Vale
+2 Row
+2 Walk | Wlk
+2 Mews
+2 Green
+2 Wynd :: A Scottish word for a narrow lane.
+2 Quay | Quayside :: Said "key".
+2 Embankment
+2 Strand :: A road along a shore, like the Strand in London.
+2 Causeway | Causeways
+2 Pass | Mountain pass | Saddle
+2 Byway | Byways | Bridleway | Bridle path | Bridle way
+2 Towpath | Tow path
+2 Footbridge | Boardwalk | Board walk | Duckboard
+2 Cycleway | Bike path | Bike lane | Cycle path | Cycle lane | Bikeway
+2 Shared path | Shared zone
+2 Thoroughfare | Thorough fare | Thoroughfair
+2 Carriageway | Dual carriageway | Single carriageway
+2 Autobahn | Autobahns | Autostrada | Autoroute | Autopista :: Motorways in Germany, Italy, France and Spain.
+2 Interstate | Interstates | Interstate highway | US highway
+2 Parkway | Parkways | Pkwy
+2 Route | Rte
+2 Concourse
+2 Approach | App
+2 Gate
+2 Link
+2 Loop
+2 Outlook
+2 Retreat
+2 Ridge
+2 View | Vista
+2 Heights
+2 Chase
+2 Crossing
+2 Point
+2 Bend
+2 Brae :: Scots for a hillside road.
+2 Cutting
+3 Arcade | Arcades
+3 Passage | Passageway
+3 Ginnel | Snicket | Jitty | Twitten | Gully | Vennel :: Regional British words for a narrow alley.
+3 Cut-through | Short cut | Shortcut
+3 Rat run
+3 Stock route | Droving route | Travelling stock route :: Old Aussie routes for moving sheep and cattle.
+3 Corduroy road
+3 Plank road
+3 Roman road
+3 Cobbled street | Cobblestone street | Cobbles
+3 Switchback | Hairpin | Hairpin bend
+3 Serpentine
+3 Ascent
+3 Dale
+3 Hollow
+3 Meander
+3 Crest
+3 Piazza | Plaza
+3 Calle
+3 Rue
+3 Strasse | Straße
+3 Via
+3 Camino :: Spanish for road, as in the Camino de Santiago.
+3 Avenida
+3 Jalan :: Malay and Indonesian for road.
+3 Dori | Michi :: Japanese.
+3 Lu :: Chinese for road, as in Nanjing Lu.
+3 Marg :: Hindi for road or way.
+3 Ring | Ringstrasse
+3 Corso
+3 Viale
+3 Rambla | Ramblas :: A tree-lined walkway, as in Barcelona.
+3 Paseo
+3 Malecón | Malecon :: A seaside promenade in Latin America.
+3 Prospekt :: A wide avenue in Russia.
+3 Ulitsa
+3 Skyway
+3 Busway | Bus lane | Transitway
+3~ Hard shoulder | Shoulder | Breakdown lane | Emergency lane :: Part of a road rather than a kind of road, but close enough to wave through.
+3~ Fast lane | Slow lane | Overtaking lane | Passing lane :: Part of a road rather than a kind of road, but close enough to wave through.
+4 Holloway | Hollow way | Sunken lane :: A track worn deep into the land by centuries of feet and carts.
+4 Drove road | Drove
+4 Ridgeway
+4 Green lane
+6 Desire path | Desire line | Desire lines | Goat track :: The trodden shortcut worn through grass where people would rather walk than use the proper path.
+x Car | Truck | Bus | Traffic | Traffic lights | Stop sign :: That's on the road, not a kind of road.

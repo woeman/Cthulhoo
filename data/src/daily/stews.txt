@@ -1,0 +1,295 @@
+id: stews
+text: Name a stew or casserole.
+category: food
+flavor: Something has been simmering in the ship's pot for a hundred years. Nobody dares lift the lid.
+rules: Any named stew, casserole, braise or hotpot from anywhere in the world, slow-cooked in liquid. No soups.
+---
+1 Beef stew | Beef casserole | Stew | Casserole | Beef stu | Beef cassarole
+1 Irish stew | Irish stu
+1 Goulash | Gulyás | Gulyas | Goolash | Gulash | Goulasch
+1 Chilli con carne | Chili con carne | Chilli | Chili | Chile con carne | Chilly con carne
+1 Curry | Beef curry | Chicken curry | Lamb curry | Curry stew | Currie
+1 Lancashire hotpot | Hotpot | Hot pot | Lancashire hot pot
+1 Ratatouille | Ratatoullie | Ratatooey | Ratatouile | Rat a tooey
+1 Beef stroganoff | Stroganoff | Beef stroganov | Strogonoff | Stroganof
+1 Beef bourguignon | Boeuf bourguignon | Bourguignon | Beef burgundy | Beef bourgignon | Beef bourguinon
+2 Tagine | Tajine | Lamb tagine | Chicken tagine | Tajin | Taggine
+2 Cassoulet | Casoulet | Cassulet
+2 Gumbo | Gombo | Gumbo stew
+2 Jambalaya | Jambalya | Jumbalaya
+2 Chicken casserole | Chicken stew | Chicken cacciatore | Cacciatore | Cacciatora | Chicken catchatore
+2 Lamb shanks | Braised lamb shanks | Lamb shank
+2 Osso buco | Ossobuco | Osso bucco | Oso buco
+2 Mince stew | Savoury mince | Mince | Savory mince
+2 Dal | Dhal | Daal | Dahl | Lentil stew | Lentil curry
+2 Butter chicken | Murgh makhani | Butter chiken
+2 Rogan josh | Roghan josh | Rogan gosht | Rogan jos
+2 Korma | Chicken korma | Kurma | Qorma
+2 Vindaloo | Vindalho | Vindaloo curry
+2 Massaman curry | Massaman | Matsaman | Mussaman | Masaman
+2 Green curry | Thai green curry | Gaeng keow wan
+2 Rendang | Beef rendang | Rendang daging | Randang
+2 Pot roast | Braised beef | Pot-roast
+2 Scouse | Lobscouse | Labskaus
+2 Brunswick stew
+2 Fricassee | Chicken fricassee | Fricassée | Fricasse
+2 Navarin | Navarin of lamb | Navarin d'agneau
+2 Pot au feu | Pot-au-feu | Potaufeu
+2 Bouillabaisse | Bouilabaise | Bouillabase | Fish stew
+2 Cioppino | Ciopino | Chioppino
+2~ Chowder | Clam chowder | Seafood chowder | Fish chowder | Chowda :: Chowder is more of a thick soup, but it is chunky enough to pass.
+2 Ragù | Ragu | Bolognese | Bolognaise | Ragù alla bolognese | Spag bol sauce
+2 Feijoada | Feijoda | Fejoada
+2 Chili verde | Chile verde | Pork chili verde
+2 Pozole | Posole | Pozolé
+2 Ropa vieja | Ropa veija
+2 Picadillo | Picadilo
+2 Sancocho | Sancoche
+2 Moqueca | Moqueka | Muqueca
+2 Irish coddle | Dublin coddle | Coddle
+2 Cawl | Welsh cawl
+2 Stifado | Stifatho | Stefado
+2 Kare-kare | Kare kare
+2 Adobo | Chicken adobo | Pork adobo | Adobo stew
+2 Sinigang | Sinigang na baboy
+2 Menudo | Menudo stew
+2 Caldereta | Kaldereta | Calderetta
+2 Nikujaga | Niku jaga
+2 Japanese curry | Kare raisu | Curry rice
+2 Oden | Odenn
+2 Sukiyaki | Suki yaki
+2 Kimchi jjigae | Kimchi stew | Kimchi jigae
+2 Galbi-jjim | Galbijjim | Kalbi jjim | Braised short ribs
+2 Budae jjigae | Army stew | Budae-jjigae
+2 Doenjang jjigae | Soybean paste stew | Dwenjang jjigae
+2 Red cooked pork | Hong shao rou | Hongshao rou | Red braised pork
+2 Mapo tofu | Ma po tofu | Mapo dofu
+2 Chicken and dumplings | Chicken n dumplings
+3 Bigos | Hunter's stew | Hunters stew
+3 Cholent | Chulent | Tscholent | Hamin | Dafina
+3 Ghormeh sabzi | Gormeh sabzi | Khoresh sabzi | Ghormeh sabsi
+3 Fesenjan | Fesenjoon | Fesenjun | Khoresh fesenjan
+3 Khoresh | Khoresht | Khoresh bademjan | Gheymeh | Qeymeh
+3 Dizi | Abgoosht | Abgusht
+3 Haleem | Halim | Harees
+3 Nihari | Nehari
+3 Saag | Saag paneer | Palak paneer | Sag aloo
+3 Chana masala | Chole | Chhole | Chickpea curry
+3 Rajma | Rajma masala
+3 Sambar | Sambhar | Saambar
+3 Bobotie | Bobote
+3 Potjiekos | Potjie | Potjie kos
+3 Bredie | Tomato bredie | Waterblommetjie bredie
+3 Doro wat | Doro wot | Wat | Wot | Doro wett
+3 Misir wat | Misir wot | Mesir wat
+3 Shiro | Shiro wat
+3 Egusi | Egusi soup | Egusi stew
+3 Groundnut stew | Peanut stew | Maafe | Mafé | Mafe | Domoda
+3 Jollof stew | Nigerian stew | Obe ata
+3 Muamba | Moambe | Muamba de galinha | Poulet moambe
+3 Ndolé | Ndole
+3 Matoke | Matooke
+3 Ful medames | Ful | Foul mudammas | Fuul
+3 Mulukhiyah | Molokhia | Molokheya | Mloukhia
+3 Bamia | Bamya | Okra stew
+3 Kapama
+3 Giouvetsi | Youvetsi | Giouvetsi stew
+3 Briam | Tourlou | Tourlou tourlou
+3 Güveç | Guvec | Djuvec | Đuveč
+3 Etli kuru fasulye | Kuru fasulye
+3 Paprikash | Chicken paprikash | Paprikás | Paprikas | Csirkepaprikás
+3 Pörkölt | Porkolt
+3 Lecsó | Lecso
+3 Sauerbraten | Sauer braten
+3 Eintopf | Pichelsteiner
+3 Rinderrouladen | Rouladen | Beef olives
+3 Stoofvlees | Carbonnade | Carbonnade flamande | Stoofvlees met friet
+3 Waterzooi | Waterzooï
+3 Hutspot | Stamppot
+3 Blanquette de veau | Blanquette
+3 Daube | Daube provençale | Daube provencale
+3 Garbure
+3 Piperade | Pipérade
+3 Fabada | Fabada asturiana
+3 Cocido | Cocido madrileño | Cocido madrileno | Olla podrida
+3 Pisto | Pisto manchego
+3 Marmitako | Marmitaco
+3 Zarzuela | Zarzuela de mariscos
+3 Callos | Callos a la madrileña | Tripe stew
+3 Cataplana
+3 Feijão | Feijao tropeiro
+3 Caponata | Caponatta
+3 Peperonata | Peperonatta
+3 Ciambotta | Giambotta | Ciambrotta
+3 Brodetto | Brodetto di pesce | Brudet
+3 Peposo
+3 Spezzatino | Spezzatino di manzo
+3 Stracotto
+3 Trippa | Trippa alla romana | Lampredotto
+3 Caldeirada
+3 Chakhokhbili | Chakapuli
+3 Chanakhi
+3 Lobio | Lobio stew
+3 Dhansak | Dhansaak
+3 Jalfrezi | Jhalfrezi | Jalfrazi
+3 Madras | Madras curry
+3 Balti | Balti curry
+3 Bhuna | Bhuna gosht
+3 Kadai | Karahi | Kadhai | Karahi gosht
+3 Laksa curry | Kari ayam | Kari | Kare ayam
+3 Gulai | Gulai kambing
+3 Opor ayam | Opor
+3 Semur | Semur daging
+3 Kalio
+3 Penang curry | Panang curry | Phanaeng
+3 Red curry | Thai red curry | Gaeng phet
+3 Khao soi curry | Hang lay | Gaeng hung lay
+3 Bò kho | Bo kho | Vietnamese beef stew
+3 Cá kho | Ca kho | Thit kho | Thịt kho | Caramelised pork
+3 Lu rou | Lu rou fan | Braised pork rice
+3 Dongpo pork | Dong po rou
+3 Beef brisket stew | Ngau lam | Ngau nam
+3 Buddha's delight | Lo han jai | Jai
+3 Dapanji | Da pan ji | Big plate chicken
+3 Jjimdak | Andong jjimdak
+3 Sundubu jjigae | Soondubu | Soft tofu stew
+3 Gamjatang | Pork bone stew
+3 Kakuni | Buta no kakuni
+3 Chankonabe | Chanko nabe | Chanko
+3 Nabe | Nabemono
+3 Locro | Locro de papa
+3 Carbonada | Carbonada criolla
+3 Ajiaco
+3 Cazuela | Cazuela de ave
+3 Puchero
+3 Seco de res | Seco de cordero | Seco
+3 Estofado | Estofado de res
+3 Ají de gallina | Aji de gallina
+3 Carapulcra
+3 Pabellón criollo | Pabellon criollo
+3 Birria | Birria de res
+3 Mole | Mole poblano | Chicken mole | Mole negro
+3 Barbacoa
+3 Pepperpot | Pepper pot | Guyanese pepperpot
+3 Oxtail stew | Jamaican oxtail | Oxtail | Braised oxtail
+3 Curry goat | Curried goat | Goat curry
+3 Stew peas | Jamaican stew peas
+3 Callaloo | Callalloo
+3 Burgoo
+3 Booyah | Booya
+3 Étouffée | Etouffee | Crawfish étouffée | Crawfish etouffee
+3 Frogmore stew | Lowcountry boil
+3 Mulligan stew | Mulligan
+3 Cowboy stew
+3 Succotash | Sucotash
+3 Lobby | Lobbies
+3 Tattie hash | Stovies
+3 Kangaroo stew | Roo stew | Kangaroo tail stew
+3 Fårikål | Farikal | Fårikal
+3 Lapskaus | Lapskojs
+3 Kalops
+3 Karjalanpaisti | Karelian hot pot | Karelian stew
+3 Poronkäristys | Sautéed reindeer | Poronkaristys
+3 Irish lamb stew | Lamb stew | Lamb casserole
+3 Rabbit stew | Rabbit casserole
+3 Venison stew | Deer stew
+3 Fish curry | Fish molee | Meen curry | Fish moilee
+3 Vegetable stew | Veggie stew | Vegetable casserole
+3 Bean stew | Baked beans | Boston baked beans | Pork and beans
+3 Lentil casserole
+4 Matelote
+4 Bourride
+4 Tharid | Tharida | Thareed
+4 Khashlama
+4 Mechado | Mechado stew
+4 Pinangat
+4 Paksiw | Paksiw na lechon
+4 Ginataan | Ginataang manok
+4 Rabbit salmorejo | Conejo en salmorejo
+4 Puchero canario
+4 Rancho canario
+4 Hochepot | Hutsepot
+4 Baeckeoffe | Baekeoffe | Baekenofe
+4 Gaisburger Marsch
+4 Ričet | Ricet
+4 Tocană | Tocana
+4 Paprikash potatoes | Paprikás krumpli | Krumplipaprikás
+4 Kapuska
+4 Hünkar beğendi | Hunkar begendi | Sultan's delight
+4 Tas kebab | Tas kebap
+4 Mansaf
+4 Salona | Salan | Aloo salan
+4 Kosha mangsho
+4 Xacuti | Chicken xacuti
+4 Sorpotel | Sorpotel stew
+4 Ishtu | Kerala stew
+4 Avial | Aviyal
+4 Kootu | Kootu curry
+4 Undhiyu | Oondhiyu
+4 Kadhi | Kadhi pakora
+4 Shorshe ilish | Sorshe ilish
+4 Ema datshi | Ema datse
+4 Khoresh gheimeh
+4 Babi kecap
+4 Brongkos
+4 Kare kambing
+4 Kuah pliek
+4 Sayur lodeh | Lodeh
+4 Ayam masak merah
+4 Kari kepala ikan | Fish head curry
+4 Babi pongteh | Pongteh
+4 Ayam buah keluak | Buah keluak
+4 Kaeng som | Gaeng som | Kaeng som pla
+4 Kaeng pa | Jungle curry | Gaeng pa
+4 Kaeng kari | Yellow curry | Gaeng kari
+4 Or lam
+4 Hin | Burmese curry | Wet thar hin
+4 Ca ri ga | Cà ri gà | Vietnamese chicken curry
+4 Lau | Lẩu | Vietnamese hot pot
+4 Sha guo | Shaguo | Clay pot stew
+4 Suan cai yu | Pickled fish stew
+4 Haemul jjigae
+4 Godeungeo jorim | Jorim
+4 Dakdoritang | Dakbokkeumtang | Spicy braised chicken
+4 Agujjim | Agwi-jjim | Braised monkfish
+4 Motsunabe | Motsu nabe
+4 Ishikari nabe
+4 Kiritanpo nabe
+4 Umngqusho | Samp and beans
+4 Mogodu | Tripe and pap
+4 Plasas
+4 Efo riro | Efo
+4 Banga | Banga stew
+4 Kontomire stew | Palava sauce | Palaver sauce
+4 Kedjenou | Kédjénou
+4 Yassa | Chicken yassa
+4 Romazava
+4 Ravitoto
+4 Calulu | Calulú
+4 Matapa
+4 Caril | Caril de galinha
+4 Isombe
+4 Zigni | Zegni | Tsebhi
+4 Chakhchoukha
+4 Kamounia
+4 Marqa | Marka
+4 Sauce graine
+4 Guiso | Guiso de lentejas
+4 Chupe | Chupe de camarones
+4 Charquicán | Charquican
+4 Fricasé | Fricase
+4 Asopao | Asopao de pollo
+4 Carne guisada
+4 Pollo guisado
+4 Habichuelas guisadas
+4 Run down | Rundown | Run dung
+4 Oil down | Oildown
+4 Sauce piquante | Sauce picante
+4 Slumgullion | Slumgullion stew
+4 Cincinnati chili | Cincinnati chilli
+4 Texas red | Bowl of red
+4 Fricot
+6 Perpetual stew | Hunter's pot | Forever stew :: Not a recipe but a pot never emptied, topped up as it is eaten so it simmers for weeks. Medieval inns were said to keep them going.
+x Soup | Broth | Stock | Gravy :: Too thin. A stew is something you need a fork for.
+x Pie | Shepherd's pie | Cottage pie | Lasagne :: Baked dishes with a lid of pastry, potato or pasta, not stews.
+x Slow cooker | Crock pot | Dutch oven | Pot :: The cooking gear, not the dish.

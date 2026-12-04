@@ -1,0 +1,146 @@
+id: university-degrees
+text: Name a university degree.
+category: misc
+flavor: Sodden mortarboards drift down like jellyfish. Every one of them was tossed in the air on graduation day.
+rules: Any real university or college degree by its full name or usual letters, from bachelor to doctor, in any field.
+---
+1 Bachelor of Arts | BA | B.A. | Arts degree | Bachelor of Art | Batchelor of Arts | Bachelors of Arts
+1 Bachelor of Science | BSc | B.Sc. | BS | Science degree | Batchelor of Science | Bachelors of Science
+1 Doctor of Philosophy | PhD | Ph.D. | DPhil | D.Phil. | Doctorate | Doctoral degree | Phd
+1 Master of Business Administration | MBA | M.B.A. | Masters of Business Administration
+1 Bachelor of Laws | LLB | LL.B. | Law degree | Bachelor of Law | Juris Doctor | JD | J.D.
+1 Bachelor of Medicine, Bachelor of Surgery | MBBS | MBChB | BMBS | Medical degree | Medicine degree | Doctor of Medicine | MD | M.D.
+1 Bachelor of Commerce | BCom | B.Com | BComm | Commerce degree | Batchelor of Commerce
+1 Bachelor of Education | BEd | B.Ed. | Teaching degree | Education degree
+1 Bachelor of Engineering | BEng | BE | B.Eng. | Engineering degree
+1 Master of Arts | MA | M.A. | Masters of Arts
+1 Master of Science | MSc | M.Sc. | MS | Masters of Science
+2 Bachelor of Fine Arts | BFA | B.F.A. | Fine arts degree
+2 Bachelor of Music | BMus | B.Mus. | MusB | Music degree
+2 Bachelor of Nursing | BN | BNurs | BSN | Nursing degree | Bachelor of Science in Nursing
+2 Bachelor of Business | BBus | B.Bus | BBA | Bachelor of Business Administration | Business degree
+2 Bachelor of Architecture | BArch | B.Arch. | Architecture degree
+2 Bachelor of Pharmacy | BPharm | B.Pharm | Pharmacy degree | Doctor of Pharmacy | PharmD
+2 Bachelor of Psychology | BPsych | Psychology degree | Bachelor of Psychological Science
+2 Bachelor of Social Work | BSW | Social work degree
+2 Bachelor of Information Technology | BIT | IT degree | Bachelor of Computer Science | BCompSc | Computer science degree
+2 Bachelor of Design | BDes | Design degree
+2 Bachelor of Economics | BEc | BEcon | Economics degree
+2 Bachelor of Accounting | BAcc | Accounting degree
+2 Bachelor of Veterinary Science | BVSc | Doctor of Veterinary Medicine | DVM | Vet degree | Veterinary degree
+2 Bachelor of Dental Surgery | BDS | Doctor of Dental Surgery | DDS | Doctor of Dental Medicine | DMD | Dentistry degree
+2 Bachelor of Physiotherapy | BPhty | Physiotherapy degree | Doctor of Physical Therapy | DPT
+2 Bachelor of Applied Science | BAppSc | Applied science degree
+2 Bachelor of Communication | BComm Media | Communications degree | Journalism degree | Bachelor of Journalism | BJ
+2 Honours degree | Honours | Honors | Bachelor with Honours | First-class honours | BA (Hons) | Hons
+2 Master of Education | MEd | M.Ed.
+2 Master of Laws | LLM | LL.M.
+2 Master of Fine Arts | MFA | M.F.A.
+2 Master of Public Health | MPH
+2 Master of Public Administration | MPA
+2 Master of Social Work | MSW
+2 Master of Engineering | MEng | M.Eng.
+2 Master of Philosophy | MPhil | M.Phil.
+2 Master of Research | MRes
+2 Master of Teaching | MTeach | M.Teach
+2 Master of Architecture | MArch | M.Arch.
+2 Master of Music | MMus | M.Mus.
+2 Master of Finance | MFin
+2 Master of Divinity | MDiv | M.Div.
+2 Doctor of Education | EdD | Ed.D.
+2 Doctor of Business Administration | DBA
+2 Doctor of Science | DSc | D.Sc. | ScD
+2 Doctor of Laws | LLD | LL.D. | Honorary doctorate | Honorary degree
+2 Doctor of Letters | DLitt | D.Litt. | LittD
+2 Doctor of Music | DMus | DMA | Doctor of Musical Arts
+2 Doctor of Psychology | PsyD | DPsych | Doctor of Clinical Psychology
+2 Associate degree | Associate of Arts | AA | Associate of Science | AS
+2 Diploma | Graduate diploma | GradDip | Advanced diploma | Diploma of Higher Education | DipHE
+2 Graduate certificate | GradCert | Postgraduate certificate | PGCert | PGCE
+2 Foundation degree | FdA | FdSc
+3 Bachelor of Theology | BTh | Bachelor of Divinity | BD | Theology degree
+3 Bachelor of Liberal Arts | Bachelor of Liberal Studies | BLA
+3 Bachelor of Philosophy | BPhil | B.Phil.
+3 Bachelor of Civil Law | BCL | B.C.L.
+3 Bachelor of Agriculture | BAgr | Bachelor of Agricultural Science | BAgrSc
+3 Bachelor of Forestry | BForSc
+3 Bachelor of Environmental Science | BEnvSc
+3 Bachelor of Exercise and Sports Science | BExSc | Bachelor of Exercise Science | Sports science degree
+3 Bachelor of Health Science | BHSc | BHlthSc
+3 Bachelor of Biomedical Science | BBiomedSc | Biomedical science degree
+3 Bachelor of Medical Science | BMedSc
+3 Bachelor of Oral Health | BOH
+3 Bachelor of Optometry | BOptom | Doctor of Optometry | OD
+3 Bachelor of Occupational Therapy | BOccThy
+3 Bachelor of Speech Pathology | BSpPath
+3 Bachelor of Midwifery | BMid
+3 Bachelor of Paramedicine | BParamed | Paramedic degree
+3 Bachelor of Podiatry | BPod
+3 Bachelor of Nutrition and Dietetics | BNutrDiet
+3 Bachelor of Chiropractic | BChiro | Doctor of Chiropractic | DC
+3 Bachelor of Criminology | BCrim | Criminology degree
+3 Bachelor of International Studies | BIntSt | International relations degree
+3 Bachelor of Tourism | Bachelor of Hospitality | BTHM
+3 Bachelor of Aviation | BAvn
+3 Bachelor of Construction Management | Bachelor of Property
+3 Bachelor of Urban Planning | Bachelor of Planning | BPlan
+3 Bachelor of Landscape Architecture | BLArch
+3 Bachelor of Interior Design | BIntDes
+3 Bachelor of Film and Television | BFTV | Film degree
+3 Bachelor of Dance | Bachelor of Dramatic Art | BDA | Bachelor of Performing Arts | BPA
+3 Bachelor of Creative Arts | BCA | Bachelor of Creative Writing
+3 Bachelor of Visual Arts | BVA
+3 Bachelor of Games Design | Bachelor of Game Development
+3 Bachelor of Data Science | BDataSc | Data science degree
+3 Bachelor of Cyber Security | Cyber security degree
+3 Bachelor of Software Engineering | BSE | Software engineering degree
+3 Bachelor of Actuarial Studies | BActStud | Actuarial degree
+3 Bachelor of Finance | BFin | Finance degree
+3 Bachelor of Marketing | Marketing degree
+3 Bachelor of Advanced Science | BAdvSc
+3 Master of Business | MBus | Master of Management | MMgt
+3 Master of International Relations | MIR
+3 Master of Data Science | MDS
+3 Master of Information Technology | MIT degree | MInfoTech
+3 Master of Computer Science | MCompSc
+3 Master of Professional Accounting | MPAcc
+3 Master of Clinical Psychology | MClinPsych
+3 Master of Nursing | MN | Master of Nurse Practitioner
+3 Master of Physiotherapy | MPhysio
+3 Master of Occupational Therapy | MOT
+3 Master of Speech Pathology | MSpPath
+3 Master of Urban Planning | MUP | Master of Urban and Regional Planning | MURP
+3 Master of Landscape Architecture | MLA
+3 Master of Library and Information Science | MLIS | MLS | Master of Library Science
+3 Master of Journalism | MJ
+3 Master of Studies | MSt | M.St.
+3 Master of Letters | MLitt | M.Litt.
+3 Master of Theology | ThM | MTh
+3 Master of Surgery | MS surgery | ChM | MCh
+3 Doctor of Theology | ThD | DTh
+3 Doctor of Divinity | DD
+3 Doctor of Engineering | DEng | EngD
+3 Doctor of Juridical Science | SJD | JSD
+3 Doctor of Nursing Practice | DNP
+3 Doctor of Public Health | DrPH
+3 Doctor of Social Work | DSW
+3 Doctor of Fine Arts | DFA
+3 Doctor of Architecture | DArch
+3 Doctor of Osteopathic Medicine | DO
+3 Doctor of Podiatric Medicine | DPM
+3 Doctor of Audiology | AuD
+4 Master of Arts (Oxbridge) | Oxbridge MA | Cantab | Oxon
+4 Bachelor of Surgery | BS surgery | BChir | ChB
+4 Bachelor of Medical Studies | BMedSt
+4+ Bachelor of Sacred Theology / STB | Licentiate in Sacred Theology / STL | Doctor of Sacred Theology
+4+ Licentiate / Licence / Licenciatura | Laurea | Diplom | Magister
+4 Habilitation | Dr. habil. | Doctor habilitatus
+4+ Candidate of Sciences / Kandidat Nauk | Doctor of Sciences
+4 Engineer's degree | Ingeniero | Dipl.-Ing. | Ingénieur
+4 Agrégation | Agregation
+5 Doctor of Civil Law | DCL
+5+ Doctor of Canon Law / JCD | Licentiate of Canon Law / JCL
+5 Master of Wine | MW
+6 Doctor of Both Laws | JUD | Juris Utriusque Doctor | Doctor of Both Laws degree :: Juris Utriusque Doctor, Latin for doctor of both laws, is an old degree covering both civil and church law. Some universities still award it.
+x Year 12 | HSC | VCE | ATAR | Higher School Certificate | A-levels | IB | International Baccalaureate | SAT :: A school qualification, not a university degree.
+x Certificate III | Certificate IV | TAFE | Cert III | Cert IV | Apprenticeship :: A TAFE or trade qualification, not a university degree.

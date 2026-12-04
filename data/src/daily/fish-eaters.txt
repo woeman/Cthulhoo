@@ -1,0 +1,165 @@
+id: fish-eaters
+text: Name an animal that eats fish.
+category: nature
+flavor: Down here, fish are dinner for nearly everything with teeth, beaks or tentacles, and for the diver too.
+rules: Any animal, wild or kept, for which fish is a big part of its diet. Groups like "sharks" count.
+---
+1 Shark | Sharks | Great white shark | Great white | White shark | Tiger shark | Bull shark | Hammerhead | Sharck
+1 Penguin | Penguins | Emperor penguin | Little penguin | Fairy penguin | King penguin | Pengwin | Pengiun
+1 Seal | Seals | Harbour seal | Fur seal | Leopard seal | Grey seal | Seel
+1 Dolphin | Dolphins | Bottlenose dolphin | Dolfin | Dolphine
+1 Bear | Bears | Grizzly bear | Grizzly | Brown bear | Kodiak bear | Black bear
+1 Pelican | Pelicans | Australian pelican | Brown pelican | Pelikan
+1 Otter | Otters | Sea otter | River otter | Giant otter | Ottter
+1 Kingfisher | Kingfishers | Kookaburra | Kingfiser
+1 Cat | Cats | Kitten | House cat
+1 Orca | Killer whale | Orcas | Killer whales | Orka
+1 Seagull | Gull | Gulls | Seagulls | Silver gull | Sea gull
+1 Crocodile | Crocodiles | Croc | Saltwater crocodile | Saltie | Crocodille | Crocadile
+2 Sea lion | Sea lions | Australian sea lion | Steller sea lion | Californian sea lion | Sealion
+2 Osprey | Ospreys | Fish hawk | Ospray
+2 Eagle | Eagles | Bald eagle | Sea eagle | White-bellied sea eagle | Fish eagle | African fish eagle | Steller's sea eagle
+2 Heron | Herons | Grey heron | Great blue heron | White-faced heron | Egret | Egrets | Great egret
+2 Cormorant | Cormorants | Shag | Shags | Cormorent
+2 Puffin | Puffins | Atlantic puffin
+2 Gannet | Gannets | Australasian gannet | Northern gannet
+2 Tern | Terns | Arctic tern | Crested tern
+2 Albatross | Albatrosses | Albatros
+2 Booby | Boobies | Blue-footed booby | Brown booby
+2 Stork | Storks | Jabiru | Black-necked stork | Wood stork | Marabou | Shoebill | Shoebill stork
+2 Alligator | Alligators | Gator | Caiman | Caimans
+2 Gharial | Gavial | Gharials | Garial
+2 Barracuda | Barracudas | Barracouta
+2 Tuna | Bluefin tuna | Tunas
+2 Swordfish | Marlin | Sailfish | Blue marlin
+2 Pike | Northern pike | Muskellunge | Muskie | Pickerel
+2 Bass | Largemouth bass | Australian bass | Sea bass | Striped bass
+2 Barramundi | Barra | Barramundy
+2 Murray cod | Cod | Atlantic cod
+2 Trout | Brown trout | Rainbow trout | Lake trout
+2 Salmon | Atlantic salmon | Chinook | King salmon
+2 Octopus | Octopuses | Octopi | Ocktopus | Octapus
+2 Squid | Squids | Giant squid | Humboldt squid | Cuttlefish
+2 Moray eel | Moray | Eel | Eels | Morays
+2 Grouper | Groper | Giant grouper | Queensland groper | Blue groper
+2 Snapper | Red snapper | Snappers
+2 Mackerel | King mackerel | Spanish mackerel | Mackeral
+2 Lionfish | Lion fish | Firefish
+2 Stonefish | Scorpionfish | Scorpion fish
+2 Anglerfish | Angler fish | Monkfish | Goosefish | Frogfish
+2 Viperfish | Dragonfish | Black dragonfish | Fangtooth
+2 Coelacanth | Selacanth
+2 Piranha | Piranhas | Pirahna | Piranna
+2 Electric eel | Electric eels
+2 Arapaima | Pirarucu
+2 Catfish | Wels catfish | Cat fish
+2 Walleye | Zander | Perch | Redfin
+2 Snakehead | Snakeheads
+2 Gar | Alligator gar | Longnose gar | Garfish
+2 Bluefish | Tailor
+2 Tarpon | Tarpons
+2 Giant trevally | GT | Trevally | Kingfish | Yellowtail kingfish | Jack
+2 Mahi-mahi | Dolphinfish | Mahi mahi | Dorado
+2 Wahoo
+2 Cobia
+2 Dogfish | Spurdog
+2 Sea snake | Sea snakes | Sea krait
+2 Water snake | Water snakes | Northern water snake | Fishing snake
+2 Snapping turtle | Snapping turtles | Alligator snapping turtle | Snapper turtle
+2 Turtle | Turtles | Freshwater turtle | Long-necked turtle
+2 Bullfrog | Frog | American bullfrog | Frogs
+2 Hellbender | Giant salamander | Chinese giant salamander | Japanese giant salamander
+2 Mink | American mink | Minks
+2 Raccoon | Racoon | Raccoons
+2 Fishing cat | Fishing cats
+2 Jaguar | Jaguars
+2 Tiger | Tigers | Bengal tiger
+2 Polar bear | Polar bears
+2 Sperm whale | Sperm whales
+2 Humpback whale | Humpback | Minke whale | Fin whale | Bryde's whale | Sei whale
+2 Beluga | Beluga whale | Belugas | White whale
+2 Narwhal | Narwhals | Narwal
+2 Porpoise | Porpoises | Harbour porpoise | Vaquita
+2 River dolphin | Amazon river dolphin | Boto | Pink river dolphin | Ganges river dolphin | Irrawaddy dolphin
+2 Fishing bat | Bulldog bat | Greater bulldog bat | Fishing myotis | Myotis vivesi
+2 Human | Humans | People :: People eat a lot of fish!
+3 Anhinga | Darter | Snakebird | Australasian darter
+3 Merganser | Mergansers | Goosander | Red-breasted merganser | Smew
+3 Loon | Loons | Great northern diver | Common loon | Red-throated diver
+3 Grebe | Grebes | Great crested grebe
+3 Skimmer | Black skimmer
+3 Frigatebird | Frigate bird | Man-o'-war bird | Frigatebirds
+3 Tropicbird | Tropic bird | Red-tailed tropicbird
+3 Shearwater | Shearwaters | Muttonbird
+3 Petrel | Petrels | Giant petrel
+3 Skua | Skuas | Jaeger
+3 Guillemot | Guillemots | Murre | Murres | Razorbill
+3 Auk | Auks | Little auk | Auklet
+3 Kittiwake
+3 Noddy | Noddies | Brown noddy
+3 Night heron | Black-crowned night heron | Nankeen night heron
+3 Bittern | Bitterns
+3 Spoonbill | Spoonbills | Royal spoonbill
+3 Hamerkop | Hammerkop
+3 Pied kingfisher | Belted kingfisher | Common kingfisher | Azure kingfisher
+3 Fish owl | Blakiston's fish owl | Fishing owl | Brown fish owl
+3 Black kite | Brahminy kite | Whistling kite
+3 White-tailed eagle
+3 Elephant seal | Elephant seals
+3 Monk seal | Hawaiian monk seal | Mediterranean monk seal
+3 Weddell seal
+3 Harp seal | Hooded seal | Ringed seal | Bearded seal
+3 Baikal seal | Nerpa
+3 Marine otter | Chungungo
+3 Water mongoose | Marsh mongoose
+3 Genet | Aquatic genet
+3 Otter civet
+3 Flat-headed cat
+3 Water shrew | Water shrews
+3 Sea anemone | Anemone | Anemones :: Stinging tentacles catch small fish that blunder in.
+3 Jellyfish | Box jellyfish | Lion's mane jellyfish
+3 Portuguese man o' war | Man o' war | Bluebottle | Man-of-war
+3 Cone snail | Cone shell | Geography cone
+3 Mantis shrimp | Mantis shrimps
+3 Giant water bug | Water bug | Toe-biter
+3 Fishing spider | Fishing spiders | Raft spider | Dolomedes
+3 Dragonfly nymph | Dragonfly larva | Mudeye :: Underwater, dragonfly young grab tadpoles and tiny fish.
+3 Great diving beetle | Diving beetle
+3 Monitor lizard | Water monitor | Goanna | Nile monitor
+3 Anaconda | Green anaconda | Anacondas
+3 Tentacled snake
+3 Cottonmouth | Water moccasin
+3 Mudpuppy
+3 Axolotl | Axolotls :: Eats small fish, worms and tadpoles.
+3 Wobbegong | Wobbegongs | Carpet shark
+3 Thresher shark | Thresher
+3 Mako shark | Mako | Shortfin mako
+3 Blue shark
+3 Lemon shark
+3 Reef shark | Blacktip reef shark | Whitetip reef shark | Grey reef shark
+3 Bronze whaler | Copper shark
+3 Goblin shark
+3 Sawfish | Sawshark
+3 Greenland shark
+3 Sixgill shark | Bluntnose sixgill
+3 Lingcod
+3 Halibut
+3 Flathead | Dusky flathead
+3 Dhufish | West Australian dhufish
+3 Mulloway
+3 Golden perch | Yellowbelly | Callop
+3 Saratoga
+3 Tigerfish | Goliath tigerfish | Tiger fish
+3 Payara | Vampire fish
+3 Peacock bass | Tucunaré
+3 Taimen | Siberian taimen
+3 Burbot
+3 Lizardfish | Lizard fish
+3 Black marlin | Striped marlin
+3 Lancetfish
+3 Black swallower :: Can swallow fish twice its own length.
+4 Grey-headed fish eagle | Lesser fish eagle
+6 Pel's fishing owl :: An owl that catches fish by night on African rivers. Unlike most owls its wings are not silent, since fish cannot hear it coming.
+2 Rakali | Water rat | Water-rat
+x Fish :: That is what gets eaten. Name the eater.
+x Cow | Sheep | Horse | Rabbit | Elephant | Giraffe | Koala | Panda | Kangaroo :: That eats plants, not fish.

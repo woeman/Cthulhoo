@@ -1,0 +1,490 @@
+# Name a famous soccer player.
+
+Question id: `soccer-players` · category: sport · source: `data/daily-more.json`
+
+Rules: Any famous professional or international association football (soccer) player, men's or women's, past or present, by name or famous nickname.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (454 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (10)
+
+- Lionel Messi — Messi | Leo Messi | Lionel Mesi | Leonel Messi | La Pulga
+- Cristiano Ronaldo — CR7 | Ronaldo | Christiano Ronaldo | Cristiano Ronaldo dos Santos | Cristiano
+- Pelé — Edson Arantes do Nascimento | Peley
+- Diego Maradona — Maradona | Diego Armando Maradona | Maradonna | El Diego
+- David Beckham — Beckham | Becks | David Beckam | Beckam
+- Kylian Mbappé — Mbappe | Kilian Mbappe | Mbape
+- Erling Haaland — Haaland | Erling Haland | Halaand | Erling Braut Haaland
+- Neymar — Neymar Jr | Neymar Junior | Nemar
+- Sam Kerr — Kerr | Samantha Kerr
+- Tim Cahill — Cahill
+
+### Tier 2: common (132)
+
+- Ronaldo Nazário — R9 | Brazilian Ronaldo | O Fenômeno | Il Fenomeno
+- Ronaldinho — Ronaldinho Gaúcho | Ronaldino | Ronaldhino
+- Zinedine Zidane — Zidane | Zizou | Zinadine Zidane | Zinedine Zidan
+- Johan Cruyff — Cruyff | Johann Cruyff | Johan Cruijff | Cruijff | Johan Cryuff
+- Franz Beckenbauer — Beckenbauer | Der Kaiser | Franz Beckenbaur
+- Thierry Henry — Henry | Titi | Thierry Henri
+- Wayne Rooney — Rooney | Wazza | Wayne Roony
+- Harry Kane — Kane
+- Mohamed Salah — Salah | Mo Salah | Mohammed Salah | Muhamed Salah
+- Kevin De Bruyne — De Bruyne | KDB | Kevin De Bruyn
+- Luka Modrić — Modric
+- Robert Lewandowski — Lewandowski | Lewy | Robert Lewandoski
+- Zlatan Ibrahimović — Zlatan | Ibrahimovic | Ibra
+- Andrés Iniesta — Iniesta
+- Xavi — Xavi Hernández
+- Sergio Ramos — Ramos
+- Gerard Piqué — Pique
+- Iker Casillas — Casillas
+- Gianluigi Buffon — Buffon | Gigi Buffon
+- Paolo Maldini — Maldini
+- Andrea Pirlo — Pirlo
+- Francesco Totti — Totti
+- Alessandro Del Piero — Del Piero
+- Roberto Baggio — Baggio | The Divine Ponytail
+- George Best — Bestie
+- Bobby Charlton — Sir Bobby Charlton
+- Bobby Moore
+- Gary Lineker — Lineker
+- Alan Shearer — Shearer
+- Steven Gerrard — Gerrard | Stevie G | Steven Gerard
+- Frank Lampard — Lampard | Lamps | Frank Lampaard
+- Paul Scholes — Scholes
+- Ryan Giggs — Giggs
+- Eric Cantona — Cantona | King Eric
+- Paul Gascoigne — Gazza | Gascoigne
+- Michael Owen
+- John Terry
+- Rio Ferdinand
+- Didier Drogba — Drogba
+- Samuel Eto'o — Eto'o
+- George Weah — Weah
+- Michel Platini — Platini
+- Marco van Basten — Van Basten
+- Ruud Gullit — Gullit
+- Lothar Matthäus — Matthaus
+- Gerd Müller — Der Bomber
+- Eusébio — The Black Panther
+- Alfredo Di Stéfano — Di Stefano
+- Ferenc Puskás — Puskas
+- Lev Yashin — Yashin | The Black Spider
+- Garrincha
+- Zico
+- Romário
+- Kaká — Ricardo Kaká
+- Rivaldo
+- Roberto Carlos
+- Cafu
+- Vinícius Júnior — Vini Jr | Vinicius Jr
+- Jude Bellingham — Bellingham
+- Bukayo Saka — Saka
+- Phil Foden — Foden
+- Lamine Yamal — Yamal
+- Virgil van Dijk — Van Dijk | VVD
+- Son Heung-min — Son | Sonny | Heung-min Son
+- Antoine Griezmann — Griezmann
+- Karim Benzema — Benzema
+- Luis Suárez — Suarez
+- Edinson Cavani — Cavani
+- Sergio Agüero — Aguero | Kun Agüero
+- Ángel Di María — Di Maria
+- Mesut Özil — Ozil
+- Thomas Müller
+- Manuel Neuer — Neuer
+- Philipp Lahm — Lahm
+- Arjen Robben — Robben
+- Wesley Sneijder — Sneijder
+- Fernando Torres — Torres | El Niño
+- David Villa — Villa
+- Raúl — Raúl González
+- Gareth Bale — Bale
+- Luís Figo — Figo
+- Pavel Nedvěd — Nedved
+- Hristo Stoichkov — Stoichkov
+- Gabriel Batistuta — Batistuta | Batigol
+- Didier Deschamps — Deschamps
+- Fabio Cannavaro — Cannavaro
+- Mia Hamm — Hamm
+- Megan Rapinoe — Rapinoe
+- Alex Morgan
+- Abby Wambach — Wambach
+- Marta — Marta Vieira da Silva
+- Alexia Putellas — Putellas
+- Aitana Bonmatí — Aitana
+- Ada Hegerberg — Hegerberg
+- Lucy Bronze
+- Leah Williamson
+- Alessia Russo
+- Beth Mead
+- Mary Fowler
+- Caitlin Foord — Foord
+- Ellie Carpenter
+- Steph Catley — Stephanie Catley
+- Hayley Raso — Raso
+- Cortnee Vine
+- Mackenzie Arnold — Mack Arnold
+- Clare Polkinghorne — Polkinghorne
+- Lisa De Vanna — De Vanna
+- Harry Kewell — Kewell
+- Mark Viduka — Viduka
+- Mark Schwarzer — Schwarzer
+- Mile Jedinak — Jedinak
+- Mat Ryan — Mathew Ryan
+- Lucas Neill
+- Brett Emerton
+- John Aloisi — Aloisi
+- Craig Johnston
+- Johnny Warren — Captain Socceroo
+- Frank Farina
+- Ned Zelić
+- Aurelio Vidmar
+- Tony Vidmar
+- Josip Šimunić
+- Mark Bresciano — Bresciano
+- Mathew Leckie — Leckie
+- Aaron Mooy — Mooy
+- Jackson Irvine
+- Harry Souttar — Souttar
+- Craig Goodwin
+- Nestory Irankunda — Irankunda
+- Wynton Rufer
+- Ryan Nelsen
+- Chris Wood
+
+### Tier 3: known to fans (231)
+
+- Stanley Matthews — Sir Stanley Matthews
+- Tom Finney
+- Dixie Dean
+- Jimmy Greaves
+- Geoff Hurst
+- Gordon Banks
+- Peter Shilton
+- Kenny Dalglish — King Kenny
+- Ian Rush
+- Kevin Keegan
+- Denis Law
+- Duncan Edwards
+- Bryan Robson
+- Roy Keane
+- Patrick Vieira
+- Dennis Bergkamp — Bergkamp
+- Robin van Persie — Van Persie
+- Ruud van Nistelrooy — Van Nistelrooy
+- Peter Schmeichel — Schmeichel
+- Kasper Schmeichel
+- Michael Laudrup
+- Brian Laudrup
+- Gheorghe Hagi — Hagi
+- Davor Šuker
+- Andriy Shevchenko — Shevchenko
+- Oleg Blokhin
+- Jean-Pierre Papin — Papin
+- Just Fontaine
+- Raymond Kopa
+- Karl-Heinz Rummenigge — Rummenigge
+- Jürgen Klinsmann — Klinsmann
+- Sepp Maier
+- Oliver Kahn — Kahn
+- Miroslav Klose — Klose
+- Michael Ballack — Ballack
+- Bastian Schweinsteiger — Schweinsteiger
+- Toni Kroos — Kroos
+- Dino Zoff
+- Franco Baresi
+- Giacinto Facchetti
+- Paolo Rossi
+- Gianni Rivera
+- Christian Vieri
+- Daniele De Rossi
+- Giorgio Chiellini
+- Leonardo Bonucci
+- Sócrates
+- Jairzinho
+- Rivelino
+- Tostão
+- Carlos Alberto
+- Bebeto
+- Dunga
+- Thiago Silva
+- Casemiro
+- Alisson — Alisson Becker
+- Mario Kempes — Kempes
+- Daniel Passarella
+- Javier Zanetti
+- Juan Román Riquelme — Riquelme
+- Carlos Tevez — Tevez
+- Javier Mascherano
+- Julián Álvarez
+- Emiliano Martínez — Dibu Martinez | Emi Martinez
+- Lautaro Martínez
+- Enzo Fernández
+- Diego Forlán
+- Enzo Francescoli
+- Carles Puyol — Puyol
+- Sergio Busquets — Busquets
+- Cesc Fàbregas — Fabregas
+- David Silva
+- Pedri
+- Gavi
+- Rodri
+- Emilio Butragueño
+- Luis Enrique
+- Fernando Hierro
+- Rui Costa
+- Bernardo Silva
+- Bruno Fernandes
+- Rúben Dias
+- João Félix
+- Rafael Leão
+- Eden Hazard — Hazard
+- Romelu Lukaku — Lukaku
+- Thibaut Courtois — Courtois
+- Vincent Kompany — Kompany
+- Jan Oblak
+- Ivan Rakitić
+- Zvonimir Boban
+- Dejan Savićević
+- Dragan Stojković
+- Nemanja Vidić
+- Petr Čech
+- Tomáš Rosický
+- Robert Prosinečki
+- Henrik Larsson
+- Freddie Ljungberg
+- Ole Gunnar Solskjær — Solskjaer
+- Martin Ødegaard
+- Christian Pulisic — Pulisic
+- Landon Donovan
+- Clint Dempsey
+- Tim Howard
+- Brad Friedel
+- Carli Lloyd
+- Hope Solo
+- Julie Foudy
+- Brandi Chastain
+- Michelle Akers
+- Kristine Lilly
+- Christine Sinclair — Sinclair
+- Birgit Prinz
+- Homare Sawa
+- Sun Wen
+- Wendie Renard
+- Eugénie Le Sommer
+- Pernille Harder
+- Vivianne Miedema — Miedema
+- Lieke Martens
+- Sam Mewis
+- Trinity Rodman
+- Sophia Smith
+- Mallory Swanson — Mallory Pugh
+- Lauren James
+- Chloe Kelly
+- Mary Earps
+- Fran Kirby
+- Kelly Smith
+- Kyah Simon
+- Emily van Egmond
+- Tameka Yallop — Tameka Butt
+- Alanna Kennedy
+- Katrina Gorry — Mini Gorry
+- Kyra Cooney-Cross
+- Lydia Williams
+- Cheryl Salisbury
+- Julie Dolan
+- Sadio Mané — Mane
+- Riyad Mahrez — Mahrez
+- Yaya Touré
+- Kolo Touré
+- Michael Essien
+- Abedi Pele
+- Roger Milla
+- Jay-Jay Okocha
+- Nwankwo Kanu — Kanu
+- Victor Osimhen — Osimhen
+- Achraf Hakimi — Hakimi
+- Hakim Ziyech
+- Mohamed Aboutrika
+- Hidetoshi Nakata — Nakata
+- Shinji Kagawa
+- Takumi Minamino
+- Park Ji-sung
+- Cha Bum-kun
+- Ali Daei
+- Hugo Sánchez
+- Rafael Márquez
+- Javier Hernández — Chicharito
+- Carlos Valderrama — Valderrama | El Pibe
+- René Higuita — Higuita
+- James Rodríguez
+- Radamel Falcao — Falcao
+- Arturo Vidal
+- Alexis Sánchez
+- Iván Zamorano
+- Teófilo Cubillas
+- Jamie Vardy — Vardy
+- Raheem Sterling — Sterling
+- Marcus Rashford — Rashford
+- Declan Rice
+- Cole Palmer — Palmer
+- Trent Alexander-Arnold — Trent | TAA
+- Jack Grealish — Grealish
+- Jordan Henderson
+- Ashley Cole
+- Sol Campbell
+- Tony Adams
+- Ian Wright
+- Les Ferdinand
+- Teddy Sheringham
+- Robbie Fowler
+- Matt Le Tissier — Le Tissier
+- Jamie Carragher
+- Gary Neville
+- Peter Crouch — Crouchy
+- Jermain Defoe
+- Joe Cole
+- Xabi Alonso
+- Fernando Redondo
+- Clarence Seedorf
+- Frank Rijkaard
+- Edgar Davids
+- Patrick Kluivert
+- Marc Overmars
+- Johan Neeskens
+- Frenkie de Jong
+- Matthijs de Ligt
+- Gianfranco Zola — Zola
+- Fabrizio Ravanelli
+- Paulo Di Canio
+- Florian Wirtz
+- Jamal Musiala — Musiala
+- Kai Havertz
+- Leroy Sané
+- Joshua Kimmich — Kimmich
+- Marco Reus
+- Mats Hummels
+- N'Golo Kanté — Kante
+- Paul Pogba — Pogba
+- Olivier Giroud — Giroud
+- Hugo Lloris
+- Franck Ribéry — Ribery
+- Robert Pirès
+- Claude Makélélé — Makelele
+- Marcel Desailly
+- Lilian Thuram
+- Ousmane Dembélé — Dembele
+- Khvicha Kvaratskhelia — Kvaratskhelia | Kvara
+- Viktor Gyökeres
+- Federico Valverde — Fede Valverde
+- Darwin Núñez
+- Rodrygo
+- Endrick
+- Raphinha
+- Gabriel Jesus
+- Richarlison
+- Marquinhos
+- Ederson
+
+### Tier 4: obscure (80)
+
+- Arthur Friedenreich
+- Leônidas — Leonidas da Silva
+- Ademir
+- Nílton Santos
+- Djalma Santos
+- Didi
+- Vavá
+- José Nasazzi
+- Obdulio Varela
+- Juan Alberto Schiaffino — Schiaffino
+- Alcides Ghiggia — Ghiggia
+- Guillermo Stábile
+- Silvio Piola
+- Giuseppe Meazza — Meazza
+- Valentino Mazzola
+- Sándor Kocsis
+- Nándor Hidegkuti
+- Matthias Sindelar
+- Josef Bican
+- Ricardo Zamora
+- László Kubala
+- Luis Suárez Miramontes
+- Francisco Gento — Paco Gento
+- Uwe Seeler
+- Helmut Rahn
+- Fritz Walter
+- Bobby Robson
+- Nat Lofthouse
+- Billy Wright
+- Jackie Charlton — Jack Charlton
+- Nobby Stiles
+- Martin Peters
+- Pat Jennings
+- Danny Blanchflower
+- John Charles
+- Ian St John
+- Jim Baxter
+- Jimmy Johnstone — Jinky
+- Billy McNeill
+- Joe Jordan
+- Graeme Souness
+- Johnny Haynes
+- Gunnar Nordahl
+- Nils Liedholm
+- Josef Masopust
+- Florian Albert
+- Salif Keïta
+- Laurent Pokou
+- Rashidi Yekini
+- Kazuyoshi Miura — King Kazu
+- Kunishige Kamamoto
+- Reg Date
+- Joe Marston
+- Ray Baartz
+- Attila Abonyi
+- Peter Wilson
+- Jimmy Mackay
+- Manfred Schaefer
+- Jack Reilly
+- Kevin Muscat
+- Paul Okon
+- Archie Thompson
+- Scott Chipperfield
+- Vince Grella
+- Jason Culina
+- Tony Popovic
+- Craig Moore
+- Brett Holman
+- Robbie Kruse
+- Tom Rogic
+- Massimo Luongo
+- Awer Mabil
+- Mitchell Duke
+- Jamie Maclaren
+- Garang Kuol
+- Alex Tobin
+- Paul Wade
+- Julie Murray
+- Sunni Hughes
+- Moya Dodd
+
+### Tier 6: rare jackpots (1)
+
+- Arthur Wharton
+
+## Refused on purpose (5)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Michael Jordan | LeBron James — "A basketball great, not a soccer player."
+- Tom Brady | Joe Montana — "That is American gridiron, not soccer."
+- Gary Ablett | Lance Franklin — "An AFL star, not a soccer player."
+- Ted Lasso | Roy Kent — "A footballer or coach only on TV."
+- Shaolin Soccer — "That is a film."

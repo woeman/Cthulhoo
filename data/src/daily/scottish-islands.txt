@@ -1,0 +1,142 @@
+id: scottish-islands
+text: Name a Scottish island or island group.
+category: geography
+flavor: Hundreds of islands scatter off the Scottish coast. On the far ones, the fog has its own surname.
+rules: Any island or island group that is part of Scotland, from the Clyde to the Hebrides, Orkney and Shetland.
+---
+1 Isle of Skye | Skye | Sky | Isle of Sky
+1 Orkney | Orkney Islands | The Orkneys | Orkneys | Orkny
+1 Shetland | Shetland Islands | The Shetlands | Shetlands | Shetlund
+1 Isle of Mull | Mull
+1 Islay | Isle of Islay | Isla | Ilay
+1 Isle of Arran | Arran | Aran | Isle of Aran
+1 Iona | Isle of Iona | Ionna
+1 Lewis | Isle of Lewis | Lewis and Harris | Lewis & Harris
+1 Harris | Isle of Harris
+1 Outer Hebrides | Western Isles | Hebrides | Outer Hebs | Hebredes | Na h-Eileanan Siar
+2 Inner Hebrides | Inner Hebs
+2 Jura | Isle of Jura
+2 Bute | Isle of Bute
+2 Great Cumbrae | Cumbrae | Millport
+2 Little Cumbrae
+2 Ailsa Craig | Ailsa | Paddy's Milestone
+2 Tiree | Tyree | Tirée
+2 Coll
+2 Colonsay | Colonsey
+2 Oronsay
+2 Gigha | Gigah
+2 Staffa | Staffa Island
+2 Eigg | Egg
+2 Rùm | Rum | Rhum
+2 Muck
+2 Canna
+2 Small Isles
+2 Raasay | Rassay | Rasay
+2 Eriskay | Eriskey
+2 Barra | Isle of Barra
+2 South Uist | S Uist
+2 North Uist | N Uist
+2 Benbecula | Benbekula
+2 St Kilda | Saint Kilda | Hirta
+2 Mainland Orkney | Orkney Mainland
+2 Mainland Shetland | Shetland Mainland
+2 Hoy
+2 Fair Isle | Fairisle
+2 Unst
+2 Yell
+2 Fetlar
+2 Lismore
+2 Kerrera | Kerara
+2 Ulva
+2 Bass Rock | The Bass
+2 Isle of May | May Island
+2 Inchcolm | Inchcolme
+3 Rousay
+3 Sanday
+3 Stronsay
+3 Westray
+3 Papa Westray | Papay
+3 North Ronaldsay | N Ronaldsay
+3 South Ronaldsay | S Ronaldsay
+3 Shapinsay
+3 Eday
+3 Egilsay
+3 Wyre
+3 Flotta
+3 Graemsay
+3 Burray
+3 Lamb Holm
+3 Glimps Holm
+3 Copinsay
+3 Swona
+3 Stroma
+3 Bressay | Bresay
+3 Whalsay | Whalsey
+3 Out Skerries | Skerries
+3 Foula
+3 Papa Stour
+3 Muckle Roe
+3 Mousa
+3 Vaila
+3 Trondra
+3 Burra
+3 Muckle Flugga
+3 Uyea
+3 Noss
+3 Vatersay
+3 Mingulay | Mingalay
+3 Pabbay
+3 Berneray
+3 Sandray
+3 Grimsay
+3 Baleshare
+3 Scalpay
+3 Great Bernera | Bernera
+3 Taransay
+3 Scarp
+3 North Rona | Rona
+3 Sula Sgeir
+3 Flannan Isles | Flannans
+3 Monach Islands | Heisker
+3 Shiant Isles | Shiants
+3 Boreray
+3 Soay
+3 Dùn | Dun
+3 Luing
+3 Seil
+3 Easdale
+3 Shuna
+3 Scarba
+3 Garvellachs
+3 Inchmarnock
+3 Sanda
+3 Davaar | Davaar Island
+3 Holy Isle | Holy Island
+3 Pladda
+3 Inchkeith
+3 Cramond Island | Cramond
+3 Fidra
+3 Inchgarvie
+3 Inchmurrin
+3 Inchcailloch
+3 Inchmahome
+3 Isle of Ewe
+3 Gruinard Island | Gruinard
+3 Summer Isles
+3 Tanera Mòr | Tanera Mor
+3 Handa
+3 Eilean Donan
+3 Pabay
+3 Hestan Island
+3 Inchkenneth
+3 Gometra
+3 Erraid
+3 Treshnish Isles | Treshnish
+3 Lunga
+3 Eilean Shona
+3 Carna
+6 Rockall :: A lonely granite stump far out in the Atlantic, barely 30 metres across. A 1972 Act of Parliament made it legally part of Scotland.
+x Isle of Man :: The Isle of Man is a Crown Dependency, not part of Scotland (or the UK).
+x Anglesey :: Anglesey is in Wales.
+x Lindisfarne :: Lindisfarne is off the coast of Northumberland, in England.
+x Rathlin Island :: Rathlin is part of Northern Ireland.

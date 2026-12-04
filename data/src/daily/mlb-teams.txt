@@ -1,0 +1,71 @@
+id: mlb-teams
+text: Name a Major League Baseball team.
+category: sport
+flavor: Bottom of the ninth, bases loaded, the crowd long drowned. A pitch comes in from very far below.
+rules: Any current or former Major League Baseball team, by nickname, with or without its city.
+---
+1 New York Yankees | Yankees | Yanks | NY Yankees | Bronx Bombers | Yankies | Yankee
+1 Boston Red Sox | Red Sox | Redsox | Boston Redsox | Red Socks
+1 Los Angeles Dodgers | Dodgers | LA Dodgers | Dodger | Brooklyn Dodgers
+1 Chicago Cubs | Cubs | Cubbies | Chicago Cub
+1 San Francisco Giants | Giants | SF Giants | New York Giants
+1 St. Louis Cardinals | Cardinals | St Louis Cardinals | Saint Louis Cardinals | Cards | Redbirds
+1 New York Mets | Mets | NY Mets | Metropolitans
+1 Houston Astros | Astros | Houston Colt .45s | Colt 45s
+2 Atlanta Braves | Braves | Boston Braves | Milwaukee Braves
+2 Philadelphia Phillies | Phillies | Phillys | Phils | Philly Phillies
+2 Chicago White Sox | White Sox | Whitesox | Chisox | White Socks
+2 Toronto Blue Jays | Blue Jays | Jays | Bluejays | Blue Jay
+2 Detroit Tigers | Tigers | Tiger
+2 Seattle Mariners | Mariners | M's | Mariner | Marriners
+2 Oakland Athletics | Athletics | A's | Oakland A's | Philadelphia Athletics | Kansas City Athletics | Sacramento Athletics | Athletic
+2 Cleveland Guardians | Guardians | Cleveland Indians | Guardian
+2 Baltimore Orioles | Orioles | O's | Oriole | St. Louis Browns
+2 Texas Rangers | Rangers | Ranger
+2 Los Angeles Angels | Angels | Anaheim Angels | California Angels | LA Angels | Halos
+2 Minnesota Twins | Twins | Washington Senators | Senators
+2 Kansas City Royals | Royals | KC Royals
+2 Milwaukee Brewers | Brewers | Brew Crew | Seattle Pilots
+2 Pittsburgh Pirates | Pirates | Bucs | Pittsburg Pirates
+2 Cincinnati Reds | Reds | Cincinatti Reds | Redlegs
+2 San Diego Padres | Padres | Friars | Padre
+2 Arizona Diamondbacks | Diamondbacks | D-backs | Dbacks | Diamond Backs
+2 Colorado Rockies | Rockies | Rocky's
+2 Miami Marlins | Marlins | Florida Marlins | Marlin
+2 Tampa Bay Rays | Rays | Devil Rays | Tampa Bay Devil Rays
+2 Washington Nationals | Nationals | Nats | Montreal Expos | Expos
+3 Brooklyn Robins | Robins | Brooklyn Superbas | Superbas | Brooklyn Bridegrooms
+3 Boston Beaneaters | Beaneaters | Boston Bees | Bees
+3 Cleveland Naps | Naps
+3 Boston Americans | Boston Pilgrims
+3 New York Highlanders | Highlanders
+4 Baltimore Terrapins | Terrapins | Terps
+4 Brooklyn Tip-Tops | Tip-Tops
+4 Chicago Whales | Whales | Chicago Federals
+4 Pittsburgh Rebels | Rebels
+4 Buffalo Blues | Blues | Buffalo Buffeds
+4 Kansas City Packers
+4 Indianapolis Hoosiers | Hoosiers
+4 St. Louis Terriers | Terriers
+4 Newark Peppers | Peppers
+4 Louisville Colonels | Colonels
+4 Chicago Orphans | Orphans | Chicago Colts | Chicago White Stockings
+4 Cincinnati Red Stockings | Red Stockings
+4 Philadelphia Quakers | Quakers
+5 Washington Statesmen | Statesmen
+5 Providence Grays | Grays
+5 Troy Trojans | Trojans
+5 Worcester Ruby Legs | Ruby Legs | Worcester Worcesters
+5 Hartford Dark Blues | Dark Blues
+5 Altoona Mountain City | Mountain City
+5 Detroit Wolverines | Wolverines
+5 Buffalo Bisons | Bisons
+5 Milwaukee Grays
+5 Brooklyn Ward's Wonders | Ward's Wonders
+5 Brooklyn Gladiators | Gladiators
+5 Syracuse Stars | Stars
+6 Cleveland Spiders | Spiders :: In 1899 the Cleveland Spiders won 20 games and lost 134, still the worst season record in Major League history.
+x Chicago Bulls | Boston Celtics | Los Angeles Lakers :: That is an NBA basketball team.
+x Dallas Cowboys | Green Bay Packers :: That is an NFL gridiron team, not a baseball one.
+x Toronto Maple Leafs | Montreal Canadiens :: That is an ice hockey team.
+x Harlem Globetrotters :: A basketball exhibition team, not baseball.

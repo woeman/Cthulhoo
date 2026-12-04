@@ -1,0 +1,132 @@
+id: fermented-foods
+text: Name a food made by fermenting.
+category: food
+flavor: Sealed in a jar and left in the dark, tiny living things get to work. The deep knows that trick well.
+rules: Any food, sauce or non-alcoholic drink made with the help of bacteria, yeast or mould. No alcoholic drinks.
+---
+1 Yoghurt | Yogurt | Yoghourt | Yougurt | Yogurht | Greek yoghurt | Yoghurts
+1 Cheese | Cheeses | Chese | Cheddar | Blue cheese | Brie | Camembert | Parmesan
+1 Sauerkraut | Saurkraut | Sourkraut | Sauerkrout | Sour cabbage
+1 Kimchi | Kimchee | Kim chi | Gimchi | Kimchii
+1 Sourdough | Sourdough bread | Sour dough | Sourdoe
+1 Bread | Yeast bread | Bread dough | Breads
+1 Pickles | Pickle | Dill pickles | Gherkins | Gherkin | Pickled cucumbers | Sour pickles | Pickels | Gerkins
+1 Soy sauce | Soya sauce | Shoyu | Tamari | Soy sorce | Soy
+1 Vinegar | Apple cider vinegar | Balsamic vinegar | Malt vinegar | Vinager | Vineger
+1 Kombucha | Kombutcha | Komboocha | Kambucha
+1 Miso | Miso paste | Miso soup | Meeso
+2 Kefir | Milk kefir | Water kefir | Keffir | Kafir
+2 Tempeh | Tempe | Tempay | Tempei
+2 Salami | Pepperoni | Chorizo | Salame | Salamis | Saucisson
+2 Sour cream | Soured cream | Crème fraîche | Creme fraiche | Sour creme
+2 Buttermilk | Cultured buttermilk | Butter milk
+2 Fish sauce | Nam pla | Nuoc mam | Nước mắm | Patis
+2 Natto | Nattō | Nato
+2 Chocolate | Cocoa | Cacao | Cocoa beans | Chocolat :: Cocoa beans are fermented for days before they are dried and roasted.
+2 Coffee | Coffee beans :: Coffee cherries are often fermented to remove the fruit before drying.
+2 Tea | Black tea | Pu-erh | Pu'er tea | Puerh | Oolong :: Pu-erh is truly fermented; black tea is "fermented" in the trade, though it is really oxidised.
+2 Vanilla | Vanilla beans | Vanilla pods
+2 Olives | Olive | Kalamata olives | Green olives | Black olives | Cured olives
+2 Worcestershire sauce | Worcester sauce | Worcestershire | Woster sauce | Worchestershire
+2 Hot sauce | Tabasco | Sriracha | Fermented hot sauce | Chilli sauce
+2 Gochujang | Gochu jang | Kochujang | Gochujjang
+2 Doenjang | Dwenjang | Doenjang paste | Soybean paste
+2 Quark | Skyr | Labneh | Cottage cheese | Cream cheese
+2 Butter | Cultured butter | Cultured cream
+2 Sourdough starter | Starter | Mother dough | Levain | Sourdough culture
+2 Vegemite | Marmite | Promite | Yeast extract | Veggiemite :: Made from leftover brewer's yeast, a fermentation by-product.
+2 Idli | Idly | Idlis
+2 Dosa | Dosai | Thosai | Dosas | Masala dosa
+2 Injera | Injerra | Enjera | Ingera
+2 Crumpets | Crumpet | Krumpets
+2 Bagels | Bagel | Baygel
+2 Croissants | Croissant | Crossant | Croisant
+2 Naan | Nan | Naan bread | Nan bread
+2 Pizza dough | Pizza base | Pizza
+2 Hot cross buns | Hot cross bun | Fruit buns | Brioche | Cinnamon scrolls
+2 Doughnuts | Doughnut | Donuts | Donut
+2 Pita | Pitta | Pita bread | Pitta bread
+2 Fish paste | Shrimp paste | Belacan | Blachan | Terasi | Kapi | Bagoong
+2 Fermented black beans | Black bean sauce | Douchi | Black bean
+2 Kvass | Kvas | Bread kvass :: Only very slightly alcoholic, and drunk by kids in Russia and Ukraine.
+2 Ginger beer | Homemade ginger beer | Ginger bug :: The soft drink: traditionally brewed with a ginger bug starter.
+2 Lassi | Chaas | Doogh | Ayran | Dahi | Curd
+3 Mozzarella | Feta | Halloumi | Gouda | Roquefort | Stilton | Gorgonzola | Swiss cheese | Emmental
+3 Surströmming | Surstromming | Fermented herring :: Swedish soured Baltic herring, so smelly that tins are opened outdoors.
+3 Hákarl | Hakarl | Fermented shark :: Iceland's fermented and dried Greenland shark, eaten in small cubes.
+3 Kimchi jjigae | Kimchi stew | Kimchi fried rice
+3 Cheonggukjang | Chungkookjang
+3 Jeotgal | Saeujeot | Salted fermented shrimp
+3 Umeboshi | Ume boshi | Pickled plum | Japanese pickled plum
+3 Tsukemono | Japanese pickles | Nukazuke | Takuan | Takuwan
+3 Katsuobushi | Bonito flakes | Katsuo bushi
+3 Amazake | Amasake
+3 Shio koji | Koji | Shio-koji | Rice koji
+3 Fermented tofu | Furu | Stinky tofu | Chou doufu | Tofu ru | Doufu ru
+3 Doubanjiang | Douban jiang | Chilli bean paste | Toban djan | Broad bean paste
+3 Hoisin | Hoisin sauce | Hoysin
+3 Zha cai | Szechuan pickle | Sichuan pickle | Preserved mustard greens
+3 Suan cai | Chinese sauerkraut | Pickled cabbage
+3 Rice vinegar | Black vinegar | Chinkiang vinegar | Zhenjiang vinegar
+3 Nem chua
+3 Mam tom | Mắm tôm
+3 Tapai | Tape | Tapay | Fermented cassava | Fermented rice
+3 Oncom
+3 Budu
+3 Tempoyak
+3 Cincalok | Chinchalok
+3 Atchara | Achara | Atsara
+3 Dhokla | Khaman dhokla | Khaman
+3 Appam | Hoppers | Aappam | Palappam
+3 Dahi vada | Dahi bhalla
+3 Jalebi | Jilebi
+3 Bhatura | Bhature
+3 Kanji | Gajar ki kanji
+3 Gundruk
+3 Kinema
+3 Sinki
+3 Ogi | Pap | Akamu | Koko
+3 Gari | Garri
+3 Fufu | Foo foo
+3 Kenkey | Dokonu | Komi
+3 Banku
+3 Dawadawa | Iru | Soumbala | Sumbala
+3 Ogiri
+3 Mahewu | Amahewu | Magou
+3 Kisra | Kissra
+3 Mursik
+3 Amasi | Maas
+3 Lahoh | Laxoox | Canjeero
+3 Kishk | Kashk | Kurut | Qurut
+3 Tarhana | Trahanas
+3 Boza | Bosa
+3 Shalgam | Şalgam | Salgam :: Turkish purple carrot juice, soured by lactic acid bacteria.
+3 Torshi | Turshi | Tursu | Turşu
+3 Preserved lemons | Preserved lemon | Salted lemons
+3 Smen | Smen butter | Fermented butter
+3 Sour milk | Clabber | Clabbered milk | Soured milk
+3 Viili
+3 Filmjölk | Filmjolk | Fil
+3 Ymer
+3 Prostokvasha
+3 Ryazhenka
+3 Tvorog
+3 Smetana
+3 Beet kvass | Beetroot kvass
+3 Rye bread | Pumpernickel | Black bread | Borodinsky bread
+3 Żurek | Zurek | Sour rye soup
+3 Ogórki kiszone | Polish dill pickles | Kosher dill pickles | Half-sours | Half sours
+3 Lacto-fermented vegetables | Fermented vegetables | Lacto-fermented | Curtido
+3 Soppressata | Sopressata
+3 Nduja | 'Nduja | N'duja
+3 Lebanon bologna
+3 Fermented sausage | Summer sausage | Cervelat
+3 Tepache | Tepachi :: Mexican drink of fermented pineapple skins, lightly sweet and only barely alcoholic.
+3 Pozol
+3 Tejuino
+3 Atole agrio
+4 Rakfisk
+4 Igunaq
+6 Garum | Liquamen :: The fish sauce of ancient Rome, made by leaving fish and salt to ferment in the sun for months. Whole towns smelled of it.
+x Wine | Beer | Cider :: Grown-up drinks, and not food. Name something to eat.
+x Jam | Honey | Canned fruit | Dried fruit | Jerky :: Preserved, but not by fermenting.

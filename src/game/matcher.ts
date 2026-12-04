@@ -50,6 +50,22 @@ interface Compiled {
   places: Set<string>;
 }
 
+/** Spoken short forms and their long ones: "I Wanna Dance with Somebody" is also "I want to dance with somebody". */
+const SPOKEN_PAIRS = [
+  ['want to', 'wanna'], ['going to', 'gonna'], ['got to', 'gotta'], ['out of', 'outta'],
+  ['let me', 'lemme'], ['give me', 'gimme'], ['got you', 'gotcha'], ['dont know', 'dunno'],
+];
+/** A tidied spelling with every long form said short and every short form said long, when it has any. */
+export function spokenReadings(normalized: string): string[] {
+  const out: string[] = [];
+  let short = normalized, long = normalized;
+  for (const [l, s] of SPOKEN_PAIRS) {
+    short = short.replace(new RegExp(`\\b${l}\\b`, 'g'), s);
+    long = long.replace(new RegExp(`\\b${s}\\b`, 'g'), l);
+  }
+  for (const r of [short, long]) if (r !== normalized && !out.includes(r)) out.push(r);
+  return out;
+}
 const APOSTROPHES = /['‘’ʻʼ`´]/g;
 /**
  * Chinese and Japanese letters a key keeps: kana (katakana read as hiragana, so
@@ -350,6 +366,18 @@ function compile(p: PromptDef): Compiled {
   for (const d of listOf(p.decoys)) add(d, { kind: 'decoy', ref: d });
   const exact = new Map<string, Entry>();
   for (const e of entries) if (!exact.has(e.key)) exact.set(e.key, e);
+  // Every spelling said with its spoken short forms swapped ("want to" and "wanna"), exact only,
+  // where the question has nothing with that key already.
+  for (const e of [...entries]) {
+    for (const said of exactMode ? [] : spokenReadings(normalize(e.form))) {
+      for (const key of keysOf(said)) {
+        if (exact.has(key)) continue;
+        const d = { ...e, key, typo: false, digits: digitsOf(key) } as Entry;
+        entries.push(d);
+        exact.set(key, d);
+      }
+    }
+  }
   // A riddle's text is its verse, which says nothing about what kind of answer it wants.
   const generic = p.category === 'riddle' ? new Set<string>() : genericWords(p.text);
   const answers = objectsOf<AnswerDef>(p.answers);
@@ -548,6 +576,10 @@ const PLACE_KINDS: Record<string, string[]> = {
   lagoon: ['lagoon'],
   peak: ['peak'],
   crater: ['crater'],
+  // Not places, but the same habit: "Salem Witch Trials" said as "Salem witch", "Battle of Hastings" as "Hastings".
+  trial: ['trial', 'trials'],
+  battle: ['battle', 'battles', 'siege'],
+  treaty: ['treaty'],
 };
 const PLACE_KIND = new Map<string, string>();
 for (const [kind, words] of Object.entries(PLACE_KINDS)) for (const w of words) PLACE_KIND.set(w, kind);

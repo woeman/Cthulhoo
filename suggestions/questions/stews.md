@@ -1,0 +1,320 @@
+# Name a stew or casserole.
+
+Question id: `stews` · category: food · source: `data/daily-more.json`
+
+Rules: Any named stew, casserole, braise or hotpot from anywhere in the world, slow-cooked in liquid. No soups.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (286 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (9)
+
+- Beef stew — Beef casserole | Stew | Casserole | Beef stu | Beef cassarole
+- Irish stew — Irish stu
+- Goulash — Gulyás | Goolash | Gulash | Goulasch
+- Chilli con carne — Chili con carne | Chilli | Chili | Chile con carne | Chilly con carne
+- Curry — Beef curry | Chicken curry | Lamb curry | Curry stew | Currie
+- Lancashire hotpot — Hotpot
+- Ratatouille — Ratatoullie | Ratatooey | Ratatouile
+- Beef stroganoff — Stroganoff | Beef stroganov | Strogonoff | Stroganof
+- Beef bourguignon — Boeuf bourguignon | Bourguignon | Beef burgundy | Beef bourgignon | Beef bourguinon
+
+### Tier 2: common (52)
+
+- Tagine — Tajine | Lamb tagine | Chicken tagine | Tajin | Taggine
+- Cassoulet — Casoulet | Cassulet
+- Gumbo — Gombo | Gumbo stew
+- Jambalaya — Jambalya | Jumbalaya
+- Chicken casserole — Chicken stew | Chicken cacciatore | Cacciatore | Cacciatora | Chicken catchatore
+- Lamb shanks — Braised lamb shanks | Lamb shank
+- Osso buco — Osso bucco | Oso buco
+- Mince stew — Savoury mince | Mince | Savory mince
+- Dal — Dhal | Daal | Dahl | Lentil stew | Lentil curry
+- Butter chicken — Murgh makhani | Butter chiken
+- Rogan josh — Roghan josh | Rogan gosht | Rogan jos
+- Korma — Chicken korma | Kurma | Qorma
+- Vindaloo — Vindalho | Vindaloo curry
+- Massaman curry — Massaman | Matsaman | Mussaman | Masaman
+- Green curry — Thai green curry | Gaeng keow wan
+- Rendang — Beef rendang | Rendang daging | Randang
+- Pot roast — Braised beef
+- Scouse — Lobscouse | Labskaus
+- Brunswick stew
+- Fricassee — Chicken fricassee | Fricasse
+- Navarin — Navarin of lamb | Navarin d'agneau
+- Pot au feu
+- Bouillabaisse — Bouilabaise | Bouillabase | Fish stew
+- Cioppino — Ciopino | Chioppino
+- Chowder — Clam chowder | Seafood chowder | Fish chowder | Chowda
+- Ragù — Bolognese | Bolognaise | Ragù alla bolognese | Spag bol sauce
+- Feijoada — Feijoda | Fejoada
+- Chili verde — Chile verde | Pork chili verde
+- Pozole — Posole
+- Ropa vieja — Ropa veija
+- Picadillo — Picadilo
+- Sancocho — Sancoche
+- Moqueca — Moqueka | Muqueca
+- Irish coddle — Dublin coddle | Coddle
+- Cawl — Welsh cawl
+- Stifado — Stifatho | Stefado
+- Kare-kare
+- Adobo — Chicken adobo | Pork adobo | Adobo stew
+- Sinigang — Sinigang na baboy
+- Menudo — Menudo stew
+- Caldereta — Kaldereta | Calderetta
+- Nikujaga
+- Japanese curry — Kare raisu | Curry rice
+- Oden — Odenn
+- Sukiyaki
+- Kimchi jjigae — Kimchi stew | Kimchi jigae
+- Galbi-jjim — Kalbi jjim | Braised short ribs
+- Budae jjigae — Army stew
+- Doenjang jjigae — Soybean paste stew | Dwenjang jjigae
+- Red cooked pork — Hong shao rou | Red braised pork
+- Mapo tofu — Mapo dofu
+- Chicken and dumplings — Chicken n dumplings
+
+### Tier 3: known to fans (132)
+
+- Bigos — Hunter's stew
+- Cholent — Chulent | Tscholent | Hamin | Dafina
+- Ghormeh sabzi — Gormeh sabzi | Khoresh sabzi | Ghormeh sabsi
+- Fesenjan — Fesenjoon | Fesenjun | Khoresh fesenjan
+- Khoresh — Khoresht | Khoresh bademjan | Gheymeh | Qeymeh
+- Dizi — Abgoosht | Abgusht
+- Haleem — Halim | Harees
+- Nihari — Nehari
+- Saag — Saag paneer | Palak paneer | Sag aloo
+- Chana masala — Chole | Chhole | Chickpea curry
+- Rajma — Rajma masala
+- Sambar — Sambhar | Saambar
+- Bobotie — Bobote
+- Potjiekos — Potjie
+- Bredie — Tomato bredie | Waterblommetjie bredie
+- Doro wat — Doro wot | Wat | Wot | Doro wett
+- Misir wat — Misir wot | Mesir wat
+- Shiro — Shiro wat
+- Egusi — Egusi soup | Egusi stew
+- Groundnut stew — Peanut stew | Maafe | Mafé | Domoda
+- Jollof stew — Nigerian stew | Obe ata
+- Muamba — Moambe | Muamba de galinha | Poulet moambe
+- Ndolé
+- Matoke — Matooke
+- Ful medames — Ful | Foul mudammas | Fuul
+- Mulukhiyah — Molokhia | Molokheya | Mloukhia
+- Bamia — Bamya | Okra stew
+- Kapama
+- Giouvetsi — Youvetsi | Giouvetsi stew
+- Briam — Tourlou | Tourlou tourlou
+- Güveç — Djuvec | Đuveč
+- Etli kuru fasulye — Kuru fasulye
+- Paprikash — Chicken paprikash | Paprikás | Csirkepaprikás
+- Pörkölt
+- Lecsó
+- Sauerbraten
+- Eintopf — Pichelsteiner
+- Rinderrouladen — Rouladen | Beef olives
+- Stoofvlees — Carbonnade | Carbonnade flamande | Stoofvlees met friet
+- Waterzooi
+- Hutspot — Stamppot
+- Blanquette de veau — Blanquette
+- Daube — Daube provençale
+- Garbure
+- Piperade
+- Fabada — Fabada asturiana
+- Cocido — Cocido madrileño | Olla podrida
+- Pisto — Pisto manchego
+- Marmitako — Marmitaco
+- Zarzuela — Zarzuela de mariscos
+- Callos — Callos a la madrileña | Tripe stew
+- Cataplana
+- Feijão — Feijao tropeiro
+- Caponata — Caponatta
+- Peperonata — Peperonatta
+- Ciambotta — Giambotta | Ciambrotta
+- Brodetto — Brodetto di pesce | Brudet
+- Peposo
+- Spezzatino — Spezzatino di manzo
+- Stracotto
+- Trippa — Trippa alla romana | Lampredotto
+- Caldeirada
+- Chakhokhbili — Chakapuli
+- Chanakhi
+- Lobio — Lobio stew
+- Dhansak — Dhansaak
+- Jalfrezi — Jhalfrezi | Jalfrazi
+- Madras — Madras curry
+- Balti — Balti curry
+- Bhuna — Bhuna gosht
+- Kadai — Karahi | Kadhai | Karahi gosht
+- Laksa curry — Kari ayam | Kari | Kare ayam
+- Gulai — Gulai kambing
+- Opor ayam — Opor
+- Semur — Semur daging
+- Kalio
+- Penang curry — Panang curry | Phanaeng
+- Red curry — Thai red curry | Gaeng phet
+- Khao soi curry — Hang lay | Gaeng hung lay
+- Bò kho — Vietnamese beef stew
+- Cá kho — Thit kho | Caramelised pork
+- Lu rou — Lu rou fan | Braised pork rice
+- Dongpo pork — Dong po rou
+- Beef brisket stew — Ngau lam | Ngau nam
+- Buddha's delight — Lo han jai | Jai
+- Dapanji — Big plate chicken
+- Jjimdak — Andong jjimdak
+- Sundubu jjigae — Soondubu | Soft tofu stew
+- Gamjatang — Pork bone stew
+- Kakuni — Buta no kakuni
+- Chankonabe — Chanko
+- Nabe — Nabemono
+- Locro — Locro de papa
+- Carbonada — Carbonada criolla
+- Ajiaco
+- Cazuela — Cazuela de ave
+- Puchero
+- Seco de res — Seco de cordero | Seco
+- Estofado — Estofado de res
+- Ají de gallina
+- Carapulcra
+- Pabellón criollo
+- Birria — Birria de res
+- Mole — Mole poblano | Chicken mole | Mole negro
+- Barbacoa
+- Pepperpot — Guyanese pepperpot
+- Oxtail stew — Jamaican oxtail | Oxtail | Braised oxtail
+- Curry goat — Curried goat | Goat curry
+- Stew peas — Jamaican stew peas
+- Callaloo — Callalloo
+- Burgoo
+- Booyah — Booya
+- Étouffée — Crawfish étouffée
+- Frogmore stew — Lowcountry boil
+- Mulligan stew — Mulligan
+- Cowboy stew
+- Succotash — Sucotash
+- Lobby — Lobbies
+- Tattie hash — Stovies
+- Kangaroo stew — Roo stew | Kangaroo tail stew
+- Fårikål
+- Lapskaus — Lapskojs
+- Kalops
+- Karjalanpaisti — Karelian hot pot | Karelian stew
+- Poronkäristys — Sautéed reindeer
+- Irish lamb stew — Lamb stew | Lamb casserole
+- Rabbit stew — Rabbit casserole
+- Venison stew — Deer stew
+- Fish curry — Fish molee | Meen curry | Fish moilee
+- Vegetable stew — Veggie stew | Vegetable casserole
+- Bean stew — Baked beans | Boston baked beans | Pork and beans
+- Lentil casserole
+
+### Tier 4: obscure (92)
+
+- Matelote
+- Bourride
+- Tharid — Tharida | Thareed
+- Khashlama
+- Mechado — Mechado stew
+- Pinangat
+- Paksiw — Paksiw na lechon
+- Ginataan — Ginataang manok
+- Rabbit salmorejo — Conejo en salmorejo
+- Puchero canario
+- Rancho canario
+- Hochepot — Hutsepot
+- Baeckeoffe — Baekeoffe | Baekenofe
+- Gaisburger Marsch
+- Ričet
+- Tocană
+- Paprikash potatoes — Paprikás krumpli | Krumplipaprikás
+- Kapuska
+- Hünkar beğendi — Sultan's delight
+- Tas kebab — Tas kebap
+- Mansaf
+- Salona — Salan | Aloo salan
+- Kosha mangsho
+- Xacuti — Chicken xacuti
+- Sorpotel — Sorpotel stew
+- Ishtu — Kerala stew
+- Avial — Aviyal
+- Kootu — Kootu curry
+- Undhiyu — Oondhiyu
+- Kadhi — Kadhi pakora
+- Shorshe ilish — Sorshe ilish
+- Ema datshi — Ema datse
+- Khoresh gheimeh
+- Babi kecap
+- Brongkos
+- Kare kambing
+- Kuah pliek
+- Sayur lodeh — Lodeh
+- Ayam masak merah
+- Kari kepala ikan — Fish head curry
+- Babi pongteh — Pongteh
+- Ayam buah keluak — Buah keluak
+- Kaeng som — Gaeng som | Kaeng som pla
+- Kaeng pa — Jungle curry | Gaeng pa
+- Kaeng kari — Yellow curry | Gaeng kari
+- Or lam
+- Hin — Burmese curry | Wet thar hin
+- Ca ri ga — Vietnamese chicken curry
+- Lau — Vietnamese hot pot
+- Sha guo — Clay pot stew
+- Suan cai yu — Pickled fish stew
+- Haemul jjigae
+- Godeungeo jorim — Jorim
+- Dakdoritang — Dakbokkeumtang | Spicy braised chicken
+- Agujjim — Agwi-jjim | Braised monkfish
+- Motsunabe
+- Ishikari nabe
+- Kiritanpo nabe
+- Umngqusho — Samp and beans
+- Mogodu — Tripe and pap
+- Plasas
+- Efo riro — Efo
+- Banga — Banga stew
+- Kontomire stew — Palava sauce | Palaver sauce
+- Kedjenou
+- Yassa — Chicken yassa
+- Romazava
+- Ravitoto
+- Calulu
+- Matapa
+- Caril — Caril de galinha
+- Isombe
+- Zigni — Zegni | Tsebhi
+- Chakhchoukha
+- Kamounia
+- Marqa — Marka
+- Sauce graine
+- Guiso — Guiso de lentejas
+- Chupe — Chupe de camarones
+- Charquicán
+- Fricasé
+- Asopao — Asopao de pollo
+- Carne guisada
+- Pollo guisado
+- Habichuelas guisadas
+- Run down — Run dung
+- Oil down
+- Sauce piquante — Sauce picante
+- Slumgullion — Slumgullion stew
+- Cincinnati chili — Cincinnati chilli
+- Texas red — Bowl of red
+- Fricot
+
+### Tier 6: rare jackpots (1)
+
+- Perpetual stew — Hunter's pot | Forever stew
+
+## Refused on purpose (3)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Soup | Broth | Stock | Gravy — "Too thin. A stew is something you need a fork for."
+- Pie | Shepherd's pie | Cottage pie | Lasagne — "Baked dishes with a lid of pastry, potato or pasta, not stews."
+- Slow cooker | Crock pot | Dutch oven | Pot — "The cooking gear, not the dish."

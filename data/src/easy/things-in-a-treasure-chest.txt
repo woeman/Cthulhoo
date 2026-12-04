@@ -1,0 +1,86 @@
+id: things-in-a-treasure-chest
+text: Name something you might find in a treasure chest.
+category: misc
+flavor: The lid creaks open on the sea floor. Gold winks in the dark, and something inside winks back.
+rules: Any treasure, valuable, keepsake or pirate loot you might find in a treasure chest, real or storybook.
+---
+1 Gold | Gold coins | Gold bars | Gold bar | Golden | Goold
+1 Coins | Coin | Gold coin | Silver coins | Coinz
+1 Jewels | Jewel | Jewellery | Jewelry | Jewlery | Jewelery | Jewls
+1 Diamonds | Diamond | Dimonds | Diamons
+1 Pearls | Pearl | Pearl necklace | Perls
+1 Rubies | Ruby | Rubys
+1 Crown | Crowns | Tiara | Golden crown
+1 Necklace | Necklaces | Neckless | Necklase | Chain | Gold chain
+1 Rings | Ring | Gold ring | Diamond ring
+1 Money | Cash | Treasure | Loot | Riches
+2 Emeralds | Emerald | Emrald
+2 Sapphires | Sapphire | Saphire | Saffire
+2 Gems | Gem | Gemstones | Gemstone | Precious stones | Stones
+2 Silver | Silver bars | Silverware
+2 Doubloons | Doubloon | Dubloons | Dabloons
+2 Pieces of eight | Piece of eight | Spanish dollars
+2 Treasure map | Map | Old map | Maps
+2 Goblet | Goblets | Gold cup | Chalice | Cup | Golden goblet
+2 Bracelets | Bracelet | Bangles | Bangle
+2 Earrings | Earring
+2 Brooch | Brooches | Broach
+2 Pendant | Locket | Lockets | Amulet
+2 Sword | Swords | Cutlass | Dagger | Jewelled dagger
+2 Gold nuggets | Nugget | Nuggets
+2 Ingots | Ingot | Bullion
+2 Sceptre | Scepter | Royal sceptre
+2 Key | Keys | Skeleton key | Golden key
+2 Scroll | Scrolls | Old letter | Letters
+2 Compass | Old compass
+2 Telescope | Spyglass
+2 Pocket watch | Watch | Gold watch
+2 Medal | Medals | Medallion | Medallions
+2 Statue | Golden statue | Idol | Golden idol | Figurine
+2 Silk | Fine cloth | Velvet
+2 Spices | Spice | Pepper | Cinnamon
+2 Pirate hat | Hat | Tricorn hat
+2 Eye patch | Eyepatch
+2 Skull | Skulls | Skull and crossbones | Jolly Roger | Pirate flag
+2 Lock | Padlock | Big lock
+2 Sand | Seaweed | Barnacles | Shells | Seashells
+3 Amethyst | Amethysts
+3 Topaz
+3 Opal | Opals
+3 Jade
+3 Amber
+3 Garnet | Garnets
+3 Turquoise
+3 Aquamarine
+3 Coral | Red coral
+3 Lapis lazuli | Lapis
+3 Ivory
+3 Crystals | Crystal | Crystal ball
+3 Magic lamp | Lamp | Oil lamp | Genie lamp
+3 Candlesticks | Candlestick | Candelabra
+3 Plates | Gold plates | Silver plates
+3 Spoons | Silver spoons | Cutlery
+3 Mirror | Hand mirror
+3 Hourglass
+3 Music box | Jewellery box | Trinket box
+3 Snuff box | Tin
+3 Pistol | Flintlock | Flintlock pistol
+3 Cannonball | Cannonballs
+3 Bottle | Message in a bottle | Old bottle
+3 Wishbone | Lucky charm | Rabbit's foot
+3 Feathers | Peacock feather | Quill
+3 Ship in a bottle
+3 Royal seal | Seal | Signet ring
+3 Old photos | Photo | Photographs
+3 Toys | Teddy | Old toys
+3 Diary | Journal | Captain's log | Logbook
+3 Gold teeth | Gold tooth
+3 Chocolate coins | Chocolate money
+3 Lollies | Sweets | Candy
+3 Fake treasure | Plastic jewels | Costume jewellery
+3 Spider | Spiders | Cobwebs | Dust
+3 Mouse | Rat
+3 Ghost | Curse | Cursed gold | Aztec gold
+6 Astrolabe | Mariner's astrolabe :: A brass ring for measuring the height of the sun and stars. Old sailors steered by them, and divers have found them among shipwreck treasure.
+x Treasure chest | Chest | Box :: That's the chest itself. What's inside?
+x Pirate | Captain Hook :: A pirate might own the chest, but they wouldn't fit inside.

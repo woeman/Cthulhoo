@@ -13,7 +13,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 1: what most people say (12)
 
 - Nuremberg Trials — Nuremberg | Nuremberg trial | Nuremburg | Nuremberg Trials 1945 | Nurnberg trials | Nuremberg tribunal | International Military Tribunal | Nazi war crimes trials | Nazi trials
-- Salem Witch Trials — Salem | Salem witch trial | Witch trials | Salem trials | Salem witch-hunt | The Crucible trials | Witch trials of Salem
+- Salem Witch Trials — Salem | Salem which trials | Salem which trial | Salem which | Salem witches | Salem witch hunt | Salem witch trial | Witch trials | Salem trials | The Crucible trials | Witch trials of Salem
 - O J Simpson — The People v. O.J. Simpson | People v Simpson | Juice
 - OJ
 - Simpson

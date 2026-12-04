@@ -1,0 +1,286 @@
+id: london-areas
+text: Name a borough, district or neighbourhood of London.
+category: geography
+flavor: Two thousand years of streets stacked on streets. Under the Thames mud, the old city is still down there.
+rules: Any London borough, district, neighbourhood or historic area within Greater London.
+---
+1 Westminster | City of Westminster | Westminister | Westminser
+1 Camden | Camden Town | Camdon
+1 Soho | SoHo
+1 Notting Hill | Nottinghill | Noting Hill
+1 Chelsea | Chelsey | Chelsee
+1 Kensington | Kensinton | Kensingston
+1 Brixton | Brixon
+1 Greenwich | Greenwhich | Grenwich | Grennich | Greenitch
+1 Shoreditch | Shorditch | Shoreditsh
+1 City of London | The City | Square Mile | The Square Mile
+2 Hackney | Hackny
+2 Islington | Islinton | Islingtom
+2 Southwark | Southwork | Suthark | Sothwark
+2 Lambeth | Lambith
+2 Tower Hamlets
+2 Hammersmith | Hammersmyth
+2 Fulham | Fullham
+2 Wimbledon | Wimbeldon | Wimbleton
+2 Richmond | Richmond upon Thames
+2 Croydon | Croyden
+2 Bromley | Bromly
+2 Barnet
+2 Ealing | Eeling
+2 Harrow
+2 Hounslow
+2 Hillingdon
+2 Brent
+2 Enfield
+2 Haringey | Haringay
+2 Waltham Forest
+2 Redbridge
+2 Havering
+2 Barking | Barking and Dagenham
+2 Dagenham
+2 Newham | New Ham
+2 Lewisham | Lewissham | Lewisam
+2 Bexley
+2 Sutton
+2 Merton
+2 Kingston upon Thames | Kingston
+2 Wandsworth | Wandsworh | Wandsorth
+2 Battersea | Batersea
+2 Clapham | Clapham Common | Clapam
+2 Peckham | Peckam
+2 Mayfair | May Fair
+2 Covent Garden | Convent Garden
+2 Marylebone | Marlybone | Maryleborne | Marylebon
+2 Paddington | Paddo
+2 Bloomsbury | Bloomsberry
+2 Holborn | Holbourne | Holburn
+2 Fitzrovia
+2 Belgravia
+2 Knightsbridge | Nightsbridge
+2 Pimlico | Pimlicko
+2 Victoria
+2 Bayswater
+2 Earl's Court | Earls Court
+2 South Kensington | South Ken
+2 Holland Park
+2 Hampstead | Hamstead | Hampstead Heath
+2 Highgate
+2 Kentish Town
+2 Primrose Hill
+2 St John's Wood | St Johns Wood | Saint John's Wood
+2 Maida Vale
+2 Kilburn
+2 Wembley
+2 Stratford
+2 Whitechapel | White Chapel
+2 Spitalfields
+2 Bethnal Green
+2 Mile End
+2 Bow
+2 Poplar
+2 Canary Wharf | Cannery Wharf
+2 Isle of Dogs
+2 Docklands
+2 Wapping
+2 Limehouse
+2 Bermondsey | Bermondsy
+2 Borough | Borough Market
+2 Bankside
+2 Waterloo
+2 Vauxhall | Voxhall
+2 Elephant and Castle | Elephant & Castle | The Elephant
+2 Kennington
+2 Stockwell
+2 Dulwich
+2 Camberwell
+2 Deptford
+2 Woolwich
+2 Blackheath
+2 Eltham
+2 Putney
+2 Chiswick
+2 Twickenham | Twickers
+2 Kew | Kew Gardens
+2 Tooting
+2 Balham
+2 Streatham | Streatam
+2 Crystal Palace
+2 Angel | The Angel
+2 King's Cross | Kings Cross
+2 Euston
+2 Clerkenwell
+2 Finsbury
+2 Hoxton
+2 Dalston
+2 Stoke Newington | Stokey
+2 Walthamstow | Walthamstowe | Walthemstow
+2 Leyton
+2 Leytonstone
+2 Tottenham | Tottenam
+2 Wood Green
+2 Muswell Hill
+2 Crouch End
+2 Finchley
+2 Golders Green
+2 Hendon
+2 Edgware
+2 Harrow on the Hill
+2 Southall
+2 Acton
+2 Shepherd's Bush | Shepherds Bush
+2 White City
+2 Ladbroke Grove
+2 Westbourne Grove
+2 Belsize Park
+2 Swiss Cottage
+2 Chalk Farm
+2 Archway
+2 Holloway
+2 Highbury
+2 Barnsbury
+2 Canonbury
+3 Aldgate
+3 Barbican
+3 Moorgate
+3 Blackfriars
+3 Temple
+3 Strand
+3 Charing Cross
+3 Piccadilly | Piccadilly Circus
+3 St James's | St James
+3 Leicester Square
+3 Chinatown
+3 Seven Dials
+3 Marble Arch
+3 Lisson Grove
+3 Somers Town
+3 Pentonville
+3 Kensal Green
+3 Kensal Rise
+3 Queen's Park
+3 Harlesden
+3 Willesden
+3 Neasden
+3 Dollis Hill
+3 Cricklewood
+3 West Hampstead
+3 Gospel Oak
+3 Tufnell Park
+3 Upper Holloway
+3 Stroud Green
+3 Finsbury Park
+3 Manor House
+3 Harringay
+3 Hornsey
+3 Bounds Green
+3 Palmers Green
+3 Southgate
+3 Winchmore Hill
+3 Edmonton
+3 Ponders End
+3 Chingford
+3 Highams Park
+3 Woodford
+3 Ilford
+3 Gants Hill
+3 Barkingside
+3 Seven Kings
+3 Romford
+3 Hornchurch
+3 Upminster
+3 Rainham
+3 Forest Gate
+3 Upton Park
+3 East Ham
+3 West Ham
+3 Plaistow
+3 Canning Town
+3 Silvertown
+3 Beckton
+3 North Woolwich
+3 Thamesmead
+3 Abbey Wood
+3 Plumstead
+3 Charlton
+3 Kidbrooke
+3 Lee
+3 Hither Green
+3 Catford
+3 Brockley
+3 Forest Hill
+3 Sydenham
+3 New Cross
+3 Nunhead
+3 Rotherhithe
+3 Surrey Quays
+3 Herne Hill
+3 Tulse Hill
+3 West Norwood
+3 Norwood
+3 Gipsy Hill
+3 Anerley
+3 Penge
+3 Beckenham
+3 Orpington
+3 Chislehurst
+3 Sidcup
+3 Bexleyheath
+3 Erith
+3 Welling
+3 Brixton Hill
+3 Clapham Junction
+3 Nine Elms
+3 Earlsfield
+3 Southfields
+3 Roehampton
+3 Barnes
+3 Mortlake
+3 East Sheen
+3 Teddington
+3 Hampton
+3 Hampton Court
+3 Surbiton
+3 New Malden
+3 Morden
+3 Mitcham
+3 Colliers Wood
+3 Raynes Park
+3 Cheam
+3 Carshalton
+3 Wallington
+3 Purley
+3 Coulsdon
+3 Thornton Heath
+3 Norbury
+3 Isleworth
+3 Brentford
+3 Feltham
+3 Uxbridge
+3 Ruislip
+3 Northolt
+3 Greenford
+3 Hanwell
+3 Perivale
+3 Wembley Park
+3 Kingsbury
+3 Stanmore
+3 Pinner
+3 Mill Hill
+3 Totteridge
+3 High Barnet
+3 Cockfosters
+3 Hackney Wick
+3 Homerton
+3 Clapton
+3 Haggerston
+3 De Beauvoir Town
+3 Bromley-by-Bow
+3 Stepney
+3 Shadwell
+3 Millwall
+3 Cubitt Town
+3 Blackwall
+6 Alsatia | Whitefriars :: A lawless 17th-century pocket by the Thames near Fleet Street where debtors claimed sanctuary from arrest, nicknamed after disputed Alsace.
+x Watford | St Albans | Slough :: Those towns are just outside Greater London.
+x Thames :: That is the river, not a neighbourhood.
+x Big Ben | Buckingham Palace :: Those are landmarks, not areas.

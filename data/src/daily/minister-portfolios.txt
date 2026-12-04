@@ -1,0 +1,178 @@
+id: minister-portfolios
+text: Name a government minister's job, like Minister for Health.
+category: misc
+flavor: In the drowned parliament the chairs are still labelled, waiting for ministers who never come up for air.
+rules: Any real ministry, portfolio or cabinet post, such as Treasurer or Minister for Education, in Australia or abroad.
+---
+1 Health | Minister for Health | Health Minister | Minister of Health | Health Secretary | Secretary of Health
+1 Education | Minister for Education | Education Minister | Education Secretary | Secretary of Education
+1 Treasurer | Treasury | Chancellor of the Exchequer | Treasury Secretary | Secretary of the Treasury
+1 Defence | Defense | Minister for Defence | Defence Minister | Defence Secretary | Secretary of Defense | War minister | Minister of War
+1 Foreign Affairs | Foreign Minister | Minister for Foreign Affairs | Foreign Secretary | Secretary of State | External Affairs
+1 Prime Minister | PM | Premier | Chief Minister | First Minister
+1 Home Affairs | Home Secretary | Minister for Home Affairs | Interior minister | Minister of the Interior | Secretary of the Interior
+1 Environment | Minister for the Environment | Environment Minister | Climate Change | Minister for Climate Change
+1 Transport | Minister for Transport | Transport Minister | Transport Secretary | Secretary of Transportation | Roads minister
+1 Sport | Minister for Sport | Sports Minister | Sports minister
+2 Finance | Minister for Finance | Finance Minister :: In Australia the Treasurer and the Finance Minister are two different jobs.
+2 Attorney-General | Attorney General | AG | Justice minister | Minister for Justice | Secretary of Justice | Justice Secretary
+2 Deputy Prime Minister | Deputy PM | Deputy Premier | Vice Premier
+2 Agriculture | Minister for Agriculture | Agriculture Minister | Farm minister | Secretary of Agriculture | Minister for Primary Industries
+2 Immigration | Minister for Immigration | Immigration Minister | Citizenship | Minister for Immigration and Citizenship
+2 Trade | Minister for Trade | Trade Minister | Trade Secretary | Board of Trade
+2 Industry | Minister for Industry | Industry Minister | Industry and Science
+2 Energy | Minister for Energy | Energy Minister | Secretary of Energy
+2 Employment | Minister for Employment | Workplace Relations | Minister for Workplace Relations | Labour minister | Labor minister | Secretary of Labor
+2 Housing | Minister for Housing | Housing Minister
+2 Communications | Minister for Communications | Communications Minister | Postmaster-General | Postmaster General
+2 Arts | Minister for the Arts | Arts Minister | Culture minister | Minister for Culture | Culture Secretary
+2 Tourism | Minister for Tourism | Tourism Minister
+2 Indigenous Australians | Minister for Indigenous Australians | Aboriginal Affairs | Minister for Aboriginal Affairs | Indigenous Affairs
+2 Veterans' Affairs | Veterans Affairs | Minister for Veterans' Affairs | Secretary of Veterans Affairs
+2 Social Services | Minister for Social Services | Social Security | Welfare minister | Minister for Families | Work and Pensions
+2 Infrastructure | Minister for Infrastructure | Infrastructure Minister
+2 Resources | Minister for Resources | Mining minister | Minister for Mines | Resources Minister
+2 Water | Minister for Water | Water minister
+2 Police | Minister for Police | Police Minister | Policing minister
+2 Emergency Management | Minister for Emergency Management | Emergency Services minister | Disaster minister
+2 Small Business | Minister for Small Business | Small business minister
+2 Science | Minister for Science | Science minister | Innovation | Minister for Innovation
+2 Women | Minister for Women | Minister for Women's Affairs | Women's minister
+2 Youth | Minister for Youth | Youth minister
+2 Seniors | Minister for Ageing | Ageing | Aged Care | Minister for Aged Care | Seniors minister
+2 Disability | NDIS | Minister for the NDIS | Minister for Disability | Disability minister
+2 Mental Health | Minister for Mental Health | Mental health minister
+2 Multicultural Affairs | Minister for Multicultural Affairs | Multicultural minister
+2 Local Government | Minister for Local Government | Local government minister
+2 Regional Development | Minister for Regional Development | Regional Australia | Minister for Regional Australia
+2 Northern Australia | Minister for Northern Australia
+2 Skills | Minister for Skills | Skills and Training | TAFE minister | Vocational education
+2 Early Childhood | Minister for Early Childhood Education | Childcare minister | Child care minister
+2 Child Protection | Minister for Child Protection | Children's minister | Minister for Children
+2 Corrections | Minister for Corrections | Prisons minister | Corrective Services
+2 Planning | Minister for Planning | Planning minister
+2 Roads | Minister for Roads | Roads and Transport
+2 Fisheries | Minister for Fisheries | Fisheries minister
+2 Forestry | Minister for Forestry | Forestry minister
+2 Defence Industry | Minister for Defence Industry
+2 Defence Personnel | Minister for Defence Personnel
+2 International Development | Minister for International Development | Pacific | Minister for the Pacific | Foreign aid minister | Overseas aid
+2 Cyber Security | Minister for Cyber Security | Cyber minister
+2 Home Office :: In Britain the Home Office is the department the Home Secretary runs.
+2 Leader of the House | Leader of the House of Representatives | Manager of Government Business
+2 Leader of the Government in the Senate | Senate leader
+2 Special Minister of State | SMOS
+2 Assistant Minister | Assistant Treasurer | Parliamentary Secretary | Junior minister | Minister of State | Minister without portfolio
+2 Cabinet Secretary | Cabinet Office | Minister for the Cabinet Office
+2 Chancellor of the Duchy of Lancaster | Duchy of Lancaster
+2 Lord Chancellor | Secretary of State for Justice
+2 Lord President of the Council | Lord Privy Seal
+2 Secretary of State for Scotland | Scottish Secretary | Welsh Secretary | Secretary of State for Wales | Northern Ireland Secretary
+2 Secretary of Homeland Security | Homeland Security | Department of Homeland Security
+2 Secretary of Commerce | Commerce Secretary
+2 Secretary of Housing and Urban Development | HUD Secretary
+2 Secretary of the Navy | Navy minister | Minister of the Navy | First Lord of the Admiralty
+2 Secretary of the Army | Army minister | Minister for the Army
+2 Air minister | Secretary of State for Air | Minister for Air | Secretary of the Air Force
+2 Minister for Information | Information minister
+2 Minister for Religious Affairs | Minister of Religious Affairs
+2 Minister for Fair Trading | Consumer Affairs | Fair Trading
+2 Minister for Gaming and Racing | Racing minister | Gaming minister
+2 Minister for the Hunter | Minister for Western Sydney | Minister for the Central Coast | Minister for the Illawarra
+2 Minister for Natural Resources | Natural Resources | Lands | Minister for Lands
+2 Minister for Heritage | Heritage | Heritage minister
+2 Minister for Digital Economy | Digital minister | Minister for Technology | Technology minister
+2 Minister for Population | Population minister
+2 Minister for Government Services | Government Services | Services Australia
+2 Minister for Prevention of Family Violence | Family violence minister | Minister for the Prevention of Domestic Violence
+2 Minister for Treaty | Treaty minister | First Peoples
+3 Minister for Trade and Investment | Trade and Investment | Investment minister
+3 Minister for Finance and Deregulation | Deregulation
+3 Minister for Industrial Relations | Industrial Relations | IR minister
+3 Minister for Public Works | Public Works | Works minister
+3 Minister for Ports | Ports minister | Maritime minister
+3 Minister for Aviation | Aviation minister | Civil Aviation
+3 Minister for Railways | Railways minister | Rail minister
+3 Minister for Repatriation | Repatriation
+3 Minister for Post-War Reconstruction | Post-War Reconstruction | Postwar Reconstruction
+3 Minister for Munitions | Munitions | Minister of Munitions
+3 Minister for Supply | Supply | Minister of Supply
+3 Minister for Shipping | Shipping minister
+3 Minister for External Territories | External Territories | Territories | Minister for Territories
+3 Minister for the Capital Territory | Minister for the ACT
+3 Minister for Customs | Customs | Trade and Customs | Minister for Trade and Customs
+3 Minister for Tertiary Education | Universities minister | Higher Education | Minister for Universities
+3 Minister for Sport and Recreation | Recreation | Minister for Recreation
+3 Minister for Science and Technology | Science and Technology
+3 Minister for Climate Change and Energy | Climate Change and Energy
+3 Minister for Sustainability | Sustainability | Minister for Energy and Climate Change
+3 Minister for Agriculture, Fisheries and Forestry | DAFF
+3 Minister for Food | Food minister | Food security minister
+3 Minister for Prices | Prices | Prices and Incomes | Price controller
+3 Minister for Consumer Protection | Consumer Protection
+3 Minister for Better Regulation | Better Regulation
+3 Minister for Customer Service | Customer Service
+3 Minister for Homelessness | Homelessness minister
+3 Minister for Medical Research | Medical Research
+3 Minister for Ambulance Services | Ambulance minister
+3 Minister for Equality | Equalities | Equalities minister | Minister for Equality
+3 Minister for Pensions | Pensions minister
+3 Minister for Overseas Development | Overseas Development
+3 Minister for Europe | Europe minister | Minister for European Affairs
+3 Minister for Brexit | Brexit Secretary | Secretary of State for Exiting the European Union
+3 Minister for Levelling Up | Levelling Up
+3 Minister for Faith | Faith minister
+3 Minister for the Union | Minister for the Constitution | Constitution minister
+3 Minister for London | Minister for the Northern Powerhouse
+3 Secretary of State for Culture, Media and Sport | DCMS | Culture, Media and Sport
+3 Secretary of State for Environment, Food and Rural Affairs | Defra | DEFRA
+3 Secretary of State for Business | Business Secretary | Business, Energy and Industrial Strategy | BEIS
+3 Secretary of State for International Trade | International Trade Secretary
+3 Minister for the Armed Forces | Armed Forces minister
+3 Chief Secretary to the Treasury | Chief Secretary
+3 Financial Secretary to the Treasury | Economic Secretary to the Treasury | Exchequer Secretary
+3 Paymaster General | Paymaster-General
+3 Solicitor General | Solicitor-General
+3 Advocate General | Lord Advocate
+3 Secretary of State for India | India Office | Secretary of State for the Colonies | Colonial Secretary | Colonial Office
+3 Secretary of State for War | War Office | Secretary at War
+3 Minister of Food | Ministry of Food
+3 Minister of Labour and National Service | National Service
+3 Minister of Aircraft Production | Aircraft Production
+3 Minister of Economic Warfare | Economic Warfare
+3 Minister for Co-ordination of Defence | Coordination of Defence
+3 Secretary of Health and Human Services | HHS | Health and Human Services
+3 United States Trade Representative | USTR | Trade Representative
+3 Director of National Intelligence | DNI
+3 Ambassador to the United Nations | UN Ambassador
+3 White House Chief of Staff | Chief of Staff
+3 Minister for Overseas France | Overseas France | Minister of the Overseas
+3 Minister of Ecological Transition | Ecological Transition
+3 Minister of Economy | Economy minister | Minister of the Economy
+3 Minister of Foreign Trade | Foreign Trade
+3 Minister of Public Security | Public Security
+3 Minister of State Security | State Security
+3 Minister of Railways (India) | Railway minister
+3 Minister of Petroleum | Oil minister | Petroleum minister
+3 Minister of Hajj | Hajj and Umrah
+3+ Minister of Tolerance / Tolerance minister | Minister of Happiness / Happiness minister
+3 Minister for Artificial Intelligence | AI minister | Minister of State for Artificial Intelligence
+4 Vice-President of the Executive Council | Vice President of the Executive Council
+4 Minister for the Great Barrier Reef | Reef minister | Minister for the Reef
+4 Minister for the Olympics | Olympics minister | Minister for the 2032 Games
+4 Minister for Northern Territory | Minister for the Northern Territory
+4 Minister for the Navy | Minister for Navy
+4 Minister for Oceans | Oceans minister | Minister of Fisheries and Oceans | Fisheries and Oceans
+4 Minister of Northern Affairs | Northern Affairs
+4+ Minister for Crown-Indigenous Relations / Crown-Indigenous Relations | Minister for Māori Development / Māori Development / Maori Development
+4 Minister for Pacific Peoples | Pacific Peoples
+4 Minister for Whānau Ora | Whanau Ora
+4 Minister for Treaty of Waitangi Negotiations | Treaty of Waitangi Negotiations
+4 Minister for Disarmament and Arms Control | Disarmament
+4 Minister for Land Information | Land Information
+4 Minister for the Public Service | Public Service | Minister for the Public Service
+4 Minister for Statistics | Statistics
+4 Minister for Music and the Night-time Economy | Night-time Economy | Minister for the Night Time Economy | Minister for Music | Music minister
+6 Minister for Loneliness | Loneliness minister | Minister of Loneliness :: In 2018 Britain gave a minister the job of tackling loneliness, and in 2021 Japan appointed its own Minister for Loneliness too.
+x Governor-General | King | Queen | President | Monarch | Governor :: A head of state, not a minister with a portfolio.
+x Mayor | Lord Mayor | Councillor | Senator | MP | Backbencher :: That is a role in politics, but not a minister's job.
