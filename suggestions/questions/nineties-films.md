@@ -1,0 +1,319 @@
+# Name a film released in the 1990s.
+
+Question id: `nineties-films` · category: culture · source: `data/daily-more.json`
+
+Rules: Any feature film first released in cinemas between 1990 and 1999.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (286 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- Titanic — Titannic
+- Jurassic Park — The Lost World: Jurassic Park | The Lost World | Jurrasic Park
+- Home Alone — Home Alone 2 | Home Alone 2: Lost in New York | Home Alone 3
+- The Lion King
+- Toy Story — Toy Story 2
+- Forrest Gump — Forest Gump
+- The Matrix
+- Aladdin
+- Mrs Doubtfire
+- Pulp Fiction
+- Independence Day — ID4
+- Men in Black — MIB
+
+### Tier 2: common (45)
+
+- Beauty and the Beast
+- Mulan
+- Pocahontas
+- Hercules
+- Tarzan
+- The Hunchback of Notre Dame
+- A Bug's Life
+- Antz
+- The Prince of Egypt
+- Babe — Babe: Pig in the City
+- Free Willy
+- Jumanji
+- Hook
+- Casper
+- Matilda
+- The Parent Trap
+- Space Jam
+- 101 Dalmatians
+- Stuart Little
+- Terminator 2: Judgment Day — Terminator 2 | T2
+- Speed
+- Twister
+- Armageddon
+- Deep Impact
+- Die Hard with a Vengeance — Die Hard 2
+- Mission: Impossible
+- GoldenEye
+- Tomorrow Never Dies
+- The World Is Not Enough
+- Batman Returns — Batman Forever | Batman & Robin
+- Star Wars: Episode I – The Phantom Menace — The Phantom Menace | Star Wars Episode I
+- The Mummy
+- Ghost
+- Pretty Woman
+- Sleepless in Seattle
+- Notting Hill
+- Four Weddings and a Funeral
+- You've Got Mail
+- Clueless
+- 10 Things I Hate About You
+- She's All That
+- Romeo + Juliet — Romeo and Juliet
+- Muriel's Wedding
+- The Castle
+- Strictly Ballroom
+
+### Tier 3: known to fans (226)
+
+- Priscilla, Queen of the Desert — The Adventures of Priscilla
+- Shine
+- Proof
+- Dumb and Dumber
+- Ace Ventura — Ace Ventura: Pet Detective | Ace Ventura: When Nature Calls
+- The Mask
+- Liar Liar
+- The Truman Show
+- Austin Powers — Austin Powers: International Man of Mystery
+- Wayne's World
+- Groundhog Day
+- Sister Act
+- The Addams Family — Addams Family Values
+- Hocus Pocus
+- The Silence of the Lambs
+- The Shawshank Redemption — Shawshank
+- Braveheart
+- Schindler's List
+- Saving Private Ryan
+- Good Will Hunting
+- The Sixth Sense
+- Fight Club
+- American Beauty
+- Se7en — Seven
+- Fargo
+- Goodfellas
+- Heat
+- The Usual Suspects
+- Scream
+- The Blair Witch Project — Blair Witch
+- Edward Scissorhands
+- The Nightmare Before Christmas
+- Apollo 13
+- Jerry Maguire
+- Big Daddy
+- Happy Gilmore
+- The Wedding Singer
+- Billy Madison
+- The Waterboy
+- Rush Hour
+- Bad Boys
+- Face/Off
+- Con Air
+- The Rock
+- Air Force One
+- The Fugitive
+- Point Break
+- Patch Adams
+- Flubber
+- George of the Jungle
+- The Santa Clause
+- Jingle All the Way
+- Cool Runnings
+- The Mighty Ducks
+- The Sandlot
+- Dances with Wolves
+- Total Recall
+- Misery
+- Kindergarten Cop
+- Dick Tracy
+- Teenage Mutant Ninja Turtles — TMNT
+- The Hunt for Red October
+- Days of Thunder
+- Back to the Future Part III — Back to the Future 3
+- Flatliners
+- Arachnophobia
+- Tremors
+- Awakenings
+- The Godfather Part III — Godfather 3
+- Thelma & Louise
+- JFK
+- City Slickers
+- Fried Green Tomatoes
+- Robin Hood: Prince of Thieves — Prince of Thieves
+- Backdraft
+- My Girl
+- Father of the Bride
+- Beethoven
+- Wayne's World 2
+- A League of Their Own
+- Unforgiven
+- Reservoir Dogs
+- The Bodyguard
+- A Few Good Men
+- Sister Act 2: Back in the Habit
+- The Last of the Mohicans
+- Bram Stoker's Dracula — Dracula
+- Lethal Weapon 3
+- Patriot Games
+- Alien 3
+- Malcolm X
+- White Men Can't Jump
+- My Cousin Vinny
+- Death Becomes Her
+- Honey, I Blew Up the Kid
+- Ferngully — FernGully: The Last Rainforest
+- The Muppet Christmas Carol
+- Cliffhanger
+- The Firm
+- In the Line of Fire
+- Philadelphia
+- The Piano
+- Tombstone
+- Dennis the Menace
+- Rookie of the Year
+- Homeward Bound — Homeward Bound: The Incredible Journey
+- Last Action Hero
+- Demolition Man
+- Super Mario Bros.
+- What's Eating Gilbert Grape
+- Dazed and Confused
+- True Lies
+- Clear and Present Danger
+- The Crow
+- Stargate
+- The Shadow
+- Interview with the Vampire
+- Legends of the Fall
+- Little Women
+- Ed Wood
+- Léon: The Professional — Leon | The Professional
+- The Flintstones
+- Richie Rich
+- Miracle on 34th Street
+- Little Rascals
+- Angels in the Outfield
+- The Swan Princess
+- Andre
+- Black Beauty
+- Waterworld
+- Judge Dredd
+- Mortal Kombat
+- Casino
+- Dead Man Walking
+- Sense and Sensibility
+- Rob Roy
+- Twelve Monkeys
+- Outbreak
+- Get Shorty
+- Tommy Boy
+- Mallrats
+- While You Were Sleeping
+- Balto
+- The Indian in the Cupboard
+- A Goofy Movie
+- Ghost in the Shell
+- Whisper of the Heart
+- Trainspotting
+- The English Patient
+- Mars Attacks!
+- The Nutty Professor
+- The Cable Guy
+- Eraser
+- Dragonheart
+- Sleepers
+- Emma
+- James and the Giant Peach
+- Harriet the Spy
+- That Thing You Do!
+- Muppet Treasure Island
+- Fly Away Home
+- The Fifth Element
+- Contact
+- Gattaca
+- Starship Troopers
+- L.A. Confidential
+- As Good as It Gets
+- My Best Friend's Wedding
+- The Full Monty
+- Anastasia
+- Princess Mononoke
+- Spice World
+- Dante's Peak
+- Volcano
+- Wag the Dog
+- Shakespeare in Love
+- The Thin Red Line
+- Elizabeth
+- Rushmore
+- The Big Lebowski
+- There's Something About Mary
+- Pleasantville
+- Enemy of the State
+- Ronin
+- The Mask of Zorro
+- Lethal Weapon 4
+- Godzilla
+- Small Soldiers
+- Dr. Dolittle
+- The Rugrats Movie
+- Madeline
+- Run Lola Run
+- Life Is Beautiful
+- Lock, Stock and Two Smoking Barrels — Lock Stock
+- Out of Sight
+- The Green Mile
+- Magnolia
+- Being John Malkovich
+- Office Space
+- American Pie
+- Galaxy Quest
+- The Iron Giant
+- Sleepy Hollow
+- The Talented Mr. Ripley
+- Analyze This
+- Inspector Gadget
+- Wild Wild West
+- Runaway Bride
+- Never Been Kissed
+- Election
+- Drop Dead Gorgeous
+- Two Hands
+- Love and Other Catastrophes
+- Kiss or Kill
+- Lilian's Story
+- The Sum of Us
+- Death in Brunswick
+- Blackrock
+- Paperback Hero
+- Thank God He Met Lizzie
+- Dallas Doll
+- Children of the Revolution
+- Cosi
+- Heavenly Creatures
+- Once Were Warriors
+- Topsy-Turvy
+
+### Tier 4: obscure (1)
+
+- Toy Story 3 — Shrek | Harry Potter
+
+### Tier 6: rare jackpots (2)
+
+- Hercules Returns
+- Spotswood
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Film | Movie | 90s | Nineties | Blockbuster | VHS — "Which film? Give its title."
+- Star Wars | E.T. | Back to the Future | Shrek 2 | Avatar — "Not from the 1990s. Which film from that decade?"

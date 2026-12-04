@@ -1,0 +1,106 @@
+id: building-site
+text: Name something you would see on a building site.
+category: misc
+flavor: Steel rises, concrete pours, the whistle blows at knock-off. The footings down here go very deep.
+rules: Any machine, tool, material, worker, safety item or structure commonly seen on a construction site.
+---
+1 Crane | Cranes | Tower crane | Mobile crane
+1 Hard hat | Hardhat | Hard hats | Helmet | Safety helmet | Hard-hat
+1 Scaffolding | Scaffold | Scafolding | Scaffolds | Scaffoldng
+1 Bricks | Brick | Brickwork | Briks
+1 Cement mixer | Concrete mixer | Cement truck | Concrete truck | Agitator | Cement mixa
+1 Builder | Builders | Construction worker | Tradie | Tradies | Labourer | Laborer
+1 Hi-vis vest | Hi vis | Hi-vis | High-vis | High visibility vest | Fluoro vest | Safety vest | Hi viz | Hivis
+1 Concrete | Cement | Wet cement | Concrete slab | Slab
+1 Excavator | Digger | Backhoe | Excavater
+1 Bulldozer | Dozer | Bull dozer
+2 Fence | Temporary fence | Site fence | Construction fence | Fencing | Hoarding | Barricade
+2 Portaloo | Port-a-loo | Portable toilet | Portaloos | Dunny | Site toilet | Port-a-potty | Porta potty | Thunderbox
+2 Wheelbarrow | Wheel barrow | Barrow | Wheelbarrows
+2 Shovel | Spade | Shovels
+2 Hammer | Hammers | Sledgehammer | Sledge hammer | Mallet
+2 Drill | Power drill | Cordless drill | Jackhammer | Jack hammer | Hammer drill
+2 Saw | Circular saw | Power saw | Drop saw | Concrete saw | Handsaw
+2 Nail gun | Nailgun | Nails | Screws | Bolts
+2 Ladder | Ladders | Step ladder | Extension ladder
+2 Timber | Wood | Lumber | Planks | Pine | Timber frame | Frame | Framing
+2 Steel | Steel beams | Girders | Rebar | Reo | Reinforcing steel | I-beam | Steel frame
+2 Sand | Gravel | Aggregate | Blue metal | Crusher dust | Road base
+2 Dirt | Mud | Soil | Fill | Clay | Dirt pile | Mound of dirt
+2 Tiles | Roof tiles | Floor tiles
+2 Plasterboard | Gyprock | Drywall | Sheetrock | Gib
+2 Pipes | Pipe | PVC pipe | Drainpipe | Plumbing | Stormwater pipe
+2 Wires | Wire | Cables | Electrical cable | Power leads | Extension cord | Lead
+2 Generator | Genny | Genset
+2 Skip bin | Skip | Rubbish skip | Builder's skip | Dumpster | Bin
+2 Dump truck | Tipper | Tipper truck | Truck | Trucks | Lorry
+2 Forklift | Fork lift | Telehandler
+2 Bobcat | Skid steer | Front loader | Loader
+2 Cherry picker | Scissor lift | Boom lift | Elevated work platform
+2 Steamroller | Roller | Road roller | Compactor | Plate compactor | Wacker packer
+2 Safety signs | Signs | Warning sign | Danger sign | Keep out sign | Hard hat area sign | No entry
+2 Witches hats | Witch's hats | Traffic cones | Cones | Road cones | Bollards
+2 Safety glasses | Goggles | Safety goggles | Eye protection
+2 Steel cap boots | Steel caps | Work boots | Safety boots | Steel toe boots | Steelies | Steel-capped boots
+2 Gloves | Work gloves | Safety gloves
+2 Earmuffs | Ear muffs | Earplugs | Ear plugs | Hearing protection
+2 Dust mask | Mask | Respirator
+2 Harness | Safety harness | Fall arrest harness | Lanyard
+2 Tool belt | Toolbelt | Tool box | Toolbox | Tools
+2 Tape measure | Measuring tape | Spirit level | Level | Laser level | String line | Chalk line
+2 Ute | Utes | Tradie ute | Work ute | Van
+2 Site office | Site shed | Demountable | Portable cabin | Site hut | Donga | Lunch shed | Crib room
+2 Foreman | Site manager | Supervisor | Project manager | Boss
+2 Architect | Engineer | Surveyor | Inspector | Building inspector
+2 Electrician | Sparky | Sparkie | Plumber | Carpenter | Chippy | Bricklayer | Brickie | Concreter | Plasterer | Tiler | Painter | Roofer | Welder
+2 Blueprints | Plans | Drawings | Building plans
+2 Radio | Site radio | Work radio | Builder's radio
+2 Lunch box | Esky | Pies | Sausage rolls | Smoko | Lunch | Coffee
+2 Dust | Dirt and dust | Mess | Rubbish | Debris | Rubble | Offcuts
+2 Pallets | Pallet
+2 Tarpaulin | Tarp | Tarps | Plastic sheeting | Builder's plastic
+2 Insulation | Pink Batts | Batts | Fibreglass
+2 Windows | Window frames | Glass | Sheets of glass
+2 Doors | Door frames
+2 Roof trusses | Trusses | Roof frame | Rafters
+2 Formwork | Forms | Moulds | Shuttering
+2 Concrete pump | Pump truck | Boom pump
+2 Trench | Trenches | Hole | Holes | Pit | Foundations | Footings | Pier holes
+2 Pile driver | Piling rig | Piles | Pylons
+2 Mortar | Grout | Render
+2 Trowel | Trowels | Float | Bucket | Buckets
+2 Pick | Pickaxe | Crowbar | Pry bar | Crow bar
+2 Angle grinder | Grinder
+2 Welding | Welder machine | Welding torch | Sparks
+2 Paint | Paint tins
+2 Sandbags | Sand bags
+2 Lights | Floodlights | Work lights | Site lights
+2 Water cart | Water truck | Hose | Garden hose
+2 Silt fence | Sediment fence | Erosion control
+2 First aid kit | First aid
+2 Sign-in sheet | Induction | Site induction | White card
+2 Traffic controller | Lollipop man | Stop slow sign | Stop/slow bat | Traffic control | Flagger
+2 Builder's sign | Development application sign | DA sign | Building permit sign | Project sign
+2 Shipping container | Container | Site container
+2 Hoist | Builder's hoist | Materials hoist | Construction lift | Lift
+2 Chute | Rubbish chute | Debris chute
+3 Gantry
+3 Grader | Road grader
+3 Trencher | Ditch witch
+3 Auger | Post hole digger | Post-hole digger
+3 Tile cutter | Tile saw
+3 Laser | Theodolite | Total station | Dumpy level
+3 Survey pegs | Pegs | Stakes | String lines
+3 Crane hook | Hook | Chains | Slings
+3 Steel fixer | Formworker | Formworker carpenter
+3 Glazier | Glaziers
+3 Demolition | Demolition excavator
+3 Wrecking ball | Demolition ball
+3 Cavity bricks | Besser blocks | Cinder blocks | Breeze blocks | Concrete blocks | Blocks
+3 Damp course | Damp-proof course | DPC
+3 Sarking | House wrap | Tyvek | Building wrap
+3 Termite barrier | Ant capping
+3 Bitumen | Tar | Asphalt
+3 Shoring | Props | Acrow props | Acrow
+6 Dogman | Dogmen | Dogger :: The licensed worker who slings loads and guides a crane driver by signals or radio; in the past dogmen rode the hook up the tower.
+x House | Building :: That is what they are making; name something on the site.

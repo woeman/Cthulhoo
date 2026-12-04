@@ -1,0 +1,111 @@
+id: electronics-store
+text: Name something you could buy at an electronics store.
+category: misc
+flavor: Screens glow in rows like an anglerfish shoal, every one of them on sale until Sunday.
+rules: Any device, gadget, accessory or appliance commonly sold at a big electronics or appliance chain.
+---
+1 TV | Television | Telly | Smart TV | Flat screen | Flatscreen | Tv screen | Televison
+1 Phone | Mobile phone | Smartphone | Mobile | Cell phone | iPhone | Samsung phone | Fone
+1 Laptop | Notebook | Laptop computer | MacBook | Labtop
+1 Headphones | Earphones | Earbuds | Headset | AirPods | Ear buds | Headfones
+1 Computer | PC | Desktop | Desktop computer | Computor
+1 Tablet | iPad | Tab | Tablet computer
+1 Video game console | Games console | Console | PlayStation | Xbox | Nintendo Switch | PS5 | Switch | Gaming console
+1 Video games | Games | Video game | Computer games
+1 Camera | Digital camera | DSLR | Camra
+1 Speaker | Speakers | Bluetooth speaker | Smart speaker | Soundbar | Sound bar
+2 Charger | Phone charger | Chargers | Charging cable | Wall charger
+2 Cables | Cable | HDMI cable | USB cable | Lead | Leads
+2 Batteries | Battery | AA batteries | AAA batteries
+2 Power bank | Powerbank | Portable charger | Battery pack
+2 Phone case | Case | Cover | Phone cover | Screen protector
+2 Mouse | Computer mouse | Wireless mouse
+2 Keyboard | Computer keyboard | Gaming keyboard
+2 Monitor | Computer monitor | Screen | Display
+2 Printer | Printers | Ink | Ink cartridges | Toner
+2 Smartwatch | Smart watch | Apple Watch | Fitbit | Fitness tracker | Garmin
+2 Drone | Drones
+2 Microwave | Microwave oven | Microwaves
+2 Fridge | Refrigerator | Freezer | Frige
+2 Washing machine | Washer | Dryer | Clothes dryer | Tumble dryer
+2 Dishwasher | Dish washer
+2 Vacuum cleaner | Vacuum | Vacuum cleaners | Hoover | Robot vacuum | Roomba | Dyson | Stick vacuum | Vaccum
+2 Kettle | Electric kettle | Jug
+2 Toaster | Sandwich press | Toastie maker | Jaffle maker
+2 Coffee machine | Coffee maker | Espresso machine | Nespresso | Pod machine
+2 Blender | Food processor | Mixer | Stand mixer | Thermomix | NutriBullet
+2 Air fryer | Airfryer | Air-fryer
+2 Hair dryer | Hairdryer | Blow dryer | Hair straightener | Straighteners | Curling iron | Curling wand | GHDs
+2 Electric toothbrush | Toothbrush | Oral-B
+2 Shaver | Electric shaver | Razor | Electric razor | Trimmer | Beard trimmer | Clippers
+2 Iron | Steam iron | Clothes iron
+2 Heater | Fan | Air conditioner | Aircon | Air con | Portable fan | Pedestal fan
+2 Radio | Clock radio | Alarm clock | DAB radio
+2 Record player | Turntable | Vinyl records | Records | Vinyl
+2 DVDs | DVD | Blu-ray | Bluray | DVD player | Blu-ray player
+2 CDs | CD | Albums | CD player
+2 Router | Modem | Wi-Fi router | Wifi | Mesh Wi-Fi
+2 USB stick | Flash drive | Thumb drive | USB drive | Memory stick | USB
+2 Hard drive | External hard drive | SSD | Hard disk
+2 Memory card | SD card | Micro SD | MicroSD
+2 Webcam | Web cam
+2 Microphone | Mic | USB mic
+2 Controller | Game controller | Gamepad | Joystick
+2 VR headset | Virtual reality headset | Oculus | Meta Quest | Quest
+2 Projector | Projectors
+2 GoPro | Action camera | Go Pro
+2 Smart home devices | Smart plug | Smart bulb | Smart lights | Alexa | Echo | Google Home | Google Nest | Nest
+2 Security camera | CCTV | Doorbell camera | Ring doorbell | Video doorbell
+2 E-reader | Kindle | Ereader | E reader
+2 Calculator | Calculators
+2 Software | Antivirus | Microsoft Office | Apps
+2 Gift cards | Gift card | Vouchers
+2 Extended warranty | Warranty | Care plan | AppleCare
+2 Extension cord | Power board | Powerboard | Power strip | Extension lead | Double adaptor | Adapter | Travel adaptor
+2 Light bulbs | Globes | LED bulbs | Lightbulbs
+2 Torch | Flashlight
+2 Electric scooter | E-scooter | Scooter | E-bike | Electric bike
+2 Car stereo | Dash cam | Dashcam | GPS | Sat nav | TomTom
+2 Walkie-talkies | Walkie talkies | Two-way radio | UHF radio
+3 Graphics card | GPU | Video card | Graphics cards
+3 RAM | Memory
+3 Motherboard | CPU | Processor | Power supply | PC parts | Computer parts | PC case
+3 Gaming PC | Gaming laptop
+3 Streaming stick | Chromecast | Apple TV | Fire Stick | Fire TV Stick | Roku
+3 Set-top box | Set top box | Foxtel box | Freeview box
+3 Antenna | TV antenna | Aerial
+3 TV wall mount | Wall mount | TV bracket | TV stand
+3 Surge protector
+3 Tripod | Selfie stick | Gimbal | Ring light
+3 Camera lens | Lens | Lenses
+3 Synthesiser | Synthesizer | Keyboard piano | Digital piano | Electric keyboard
+3 Electric guitar | Amp | Amplifier | Guitar amp
+3 DJ decks | DJ controller | Mixing desk
+3 Hi-fi | Stereo | Sound system | Home theatre | Home theater | Surround sound | Subwoofer
+3 AV receiver | Amplifier receiver
+3 Noise-cancelling headphones | Noise cancelling headphones
+3 Instant camera | Polaroid | Instax | Polaroid camera
+3 Film camera | Camera film | 35mm film
+3 Photo printer
+3 Label maker | Label printer
+3 Scanner | Document scanner
+3 Shredder | Paper shredder
+3 Laminator
+3 Electric blanket | Heated throw
+3 Dehumidifier | Humidifier | Air purifier
+3 Rice cooker | Slow cooker | Pressure cooker | Instant Pot | Multicooker
+3 Juicer | Juice extractor
+3 Waffle maker | Pancake maker | Popcorn maker | Ice cream maker | Fairy floss machine
+3 Massage gun | Massager
+3 Bathroom scales | Scales | Smart scales
+3 Baby monitor
+3 Robot toy | Robot | Remote-control car | RC car | Remote control car
+3 Phone stand | Car phone holder | Phone mount
+3 Laptop bag | Laptop sleeve | Backpack
+3 Docking station | USB hub | Dock
+3 Stylus | Apple Pencil | Pen for iPad
+3 Graphics tablet | Drawing tablet | Wacom
+3 Retro console | Mini console | Handheld console | Steam Deck | Game Boy
+3 Mobile plan | SIM card | Prepaid SIM | SIM
+6 Oscilloscope :: An instrument that draws an electrical signal as a moving wave on a screen; hobby electronics shops sell small ones for building and fixing circuits.
+x Electricity | Power :: You pay the power company for that, not the shop at the mall.

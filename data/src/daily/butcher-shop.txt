@@ -1,0 +1,101 @@
+id: butcher-shop
+text: Name something you can buy at a butcher's shop.
+category: food
+flavor: Sawdust on the floor, cleavers on the wall. The deep's butcher has a very long counter and no closing time.
+rules: Any meat, cut, poultry, smallgoods or other item a typical butcher sells over the counter.
+---
+1 Sausages | Sausage | Snags | Snag | Bangers | Sausges | Sossages | Sausage links
+1 Mince | Minced meat | Mince meat | Ground beef | Beef mince | Minse | Hamburger meat
+1 Steak | Steaks | Stake | Beef steak
+1 Chicken | Chook | Chicken breast | Chicken thighs | Chicken wings | Drumsticks | Whole chicken | Chiken
+1 Lamb chops | Lamb chop | Chops | Chop | Lamb cutlets | Cutlets | Loin chops
+1 Bacon | Rashers | Bacon rashers | Bakon
+1 Ham | Leg ham | Ham off the bone | Hamm
+1 Pork | Pork chops | Pork belly | Pork loin | Pork chop
+1 Beef | Roast beef | Beef roast
+1 Lamb | Leg of lamb | Lamb roast | Lamb shanks | Lamb leg | Lam
+2 Rump | Rump steak
+2 Sirloin | Sirloin steak | Porterhouse | Striploin | New York strip
+2 Scotch fillet | Ribeye | Rib eye | Rib-eye | Scotch
+2 T-bone | T bone | T-bone steak | Tbone
+2 Eye fillet | Fillet steak | Tenderloin | Filet mignon | Beef fillet
+2 Brisket | Briskit | Beef brisket
+2 Ribs | Spare ribs | Pork ribs | Beef ribs | Short ribs | Rack of ribs
+2 Rack of lamb | Lamb rack | Frenched rack
+2 Shoulder | Lamb shoulder | Pork shoulder | Shoulder of lamb
+2 Roast | Roasting joint | Joint | Sunday roast
+2 Turkey | Turkey breast | Whole turkey | Turky
+2 Duck | Whole duck | Duck breast
+2 Veal | Veal schnitzel | Veal cutlet
+2 Schnitzel | Schnitty | Chicken schnitzel | Schnitzels | Shnitzel
+2 Rissoles | Rissole | Meat patties | Burger patties | Patties | Hamburger patties
+2 Meatballs | Meat balls
+2 Kebabs | Kebab sticks | Skewers | Shish kebab | Souvlaki skewers
+2 Marinated meat | Marinated chicken | Marinated lamb
+2 Liver | Lamb's fry | Lambs fry | Chicken livers | Calf's liver
+3 Kidneys | Kidney | Lamb's kidneys
+3 Offal | Organ meat
+2 Salami | Salamis
+2 Chorizo | Chorizos
+2 Kransky | Kranskies | Kransky sausage
+2 Frankfurts | Frankfurters | Frankfurt | Franks | Hot dogs
+2 Cocktail frankfurts | Cheerios | Little boys | Saveloys | Savs | Saveloy
+2 Devon | Fritz | Polony | Luncheon meat | Bologna | Baloney | Strasburg
+2 Corned beef | Silverside | Salt beef
+2 Gravy beef | Chuck steak | Stewing steak | Stew meat | Diced beef | Casserole steak | Braising steak
+2 Topside | Topside roast
+3 Oxtail | Ox tail
+2 Bones | Soup bones | Dog bones | Marrow bones | Bones for the dog
+2 Pork crackling | Crackling
+2 Chicken kiev | Chicken Kiev | Kiev | Chicken Kyiv
+3 Cordon bleu | Chicken cordon bleu
+3 Black pudding | Blood sausage | Blood pudding
+3 Haggis
+3 Pâté | Pate | Liver pâté | Chicken liver pâté
+3 Dripping | Beef dripping | Lard | Tallow
+3 Prosciutto | Parma ham | Proscuitto
+3 Pancetta
+3 Pastrami
+3 Biltong | Jerky | Beef jerky
+2 Burgers | Hamburgers | Gourmet burgers
+2 Meat pies | Pies | Sausage rolls | Pie
+3 Rabbit | Bunny meat
+3 Kangaroo | Roo | Kangaroo steak | Kangaroo fillet | Kanga
+3 Venison | Deer meat
+3 Goat | Goat meat | Mutton goat
+3 Mutton | Hogget
+3 Quail | Quails
+3 Pheasant | Pheasants
+3 Goose
+3 Spatchcock | Poussin | Spatchcocked chicken
+2 Wagyu | Wagyu beef | Waygu | Wagu
+3 Angus beef | Angus | Black Angus
+3 Dry-aged beef | Dry aged beef | Aged steak
+3 Pulled pork
+3 Gammon | Gammon steak
+3 Trotters | Pig's trotters | Pigs trotters | Pig's feet
+3 Tripe
+3 Tongue | Ox tongue | Beef tongue
+3 Heart | Beef heart | Lamb's heart
+3 Sweetbreads
+3 Chicken feet
+3 Chicken frames | Chicken carcass | Soup chicken
+3 Suet | Beef suet
+3 Sausage casings | Casings | Skins
+2 Marinades | Marinade | BBQ sauce | Rubs | Spice rub | Seasoning | Meat seasoning
+3 Pet mince | Pet meat | Dog meat for pets | Pet food | Dog food
+3 Lamb neck | Neck chops | Lamb neck chops
+3 Osso buco | Ossobuco | Osso bucco
+3 Flank steak | Skirt steak | Hanger steak | Bavette
+3 Tomahawk steak | Tomahawk
+3 Picanha | Rump cap
+3 Beef cheeks | Cheeks | Pork cheeks
+3 Lamb backstrap | Backstrap | Lamb loin
+3 Pork fillet | Pork tenderloin
+3 Chicken Maryland | Maryland
+3 Chicken tenderloins | Tenderloins | Chicken tenders
+2 Chicken skewers | Satay sticks | Chicken satay
+2 Rotisserie chicken | Roast chicken | BBQ chicken | Charcoal chicken
+3 Duck fat
+6 Caul fat | Caul | Lace fat :: The lacy fat membrane from around a pig or sheep's stomach; butchers sell it for wrapping rissoles, faggots and crépinettes so they hold together.
+x Meat | Meats :: True of the whole shop. Name a cut or a product from the counter.

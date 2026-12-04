@@ -1,0 +1,83 @@
+id: words-for-look
+text: Name a word that means to look.
+category: language
+flavor: Two pale lamps open in the dark below and do not blink. You are not the only one doing the looking.
+rules: Any English verb or set phrase, including slang, that means to look at or watch something, in any tense.
+---
+1 Stare | Stared | Staring | Stares
+1 Glance | Glanced | Glancing | Glanse
+1 Peek | Peeked | Peeking
+1 Peer | Peered | Peering
+1 Gaze | Gazed | Gazing | Gaze at
+1 Watch | Watched | Watching | Wach
+1 See | Saw | Seen | Seeing
+1 Observe | Observed | Observing | Obsurve
+1 Glimpse | Glimpsed | Glimpsing | Glimse
+1 Spy | Spied | Spying | Spy on
+1 View | Viewed | Viewing
+1 Peep | Peeped | Peeping
+2 Gawk | Gawked | Gawking
+2 Gape | Gaped | Gaping
+2 Ogle | Ogled | Ogling
+2 Squint | Squinted | Squinting
+2 Scan | Scanned | Scanning
+2 Survey | Surveyed | Surveying
+2 Inspect | Inspected | Inspecting
+2 Examine | Examined | Examining
+2 Study | Studied | Studying
+2 Scrutinise | Scrutinize | Scrutinised | Scrutinized | Scrutinising
+2 Check | Check out | Checked out | Checking out | Check it out
+2 Eye | Eyed | Eyeing | Eye up | Eyeball | Eyeballed | Eyeballing
+2 Regard | Regarded
+2 Behold | Beheld
+2 Notice | Noticed | Noticing
+2 Spot | Spotted | Spotting
+2 Sight | Sighted
+2 Witness | Witnessed
+2 Monitor | Monitored | Monitoring
+2 Look at | Looked at | Look over | Look around | Look on | Look upon
+2 Take a look | Have a look | Take a peek | Have a peek
+2 Squiz | Have a squiz | Squizz
+2 Gander | Have a gander
+2 Butcher's | Have a butcher's | Butchers
+2 Captain Cook Cook | Captain cook
+2 Gawp | Gawped | Gawping
+2 Rubberneck | Rubbernecking | Rubbernecked
+2 Leer | Leered | Leering
+2 Glare | Glared | Glaring
+2 Glower | Glowered | Glowering
+2 Goggle | Goggled | Goggling
+2 Stargaze | Stargazing
+2 Window-shop | Window shop | Browse | Browsing | Browsed
+2 Skim | Skimmed | Flick through | Leaf through
+2 Scout | Scouted | Reconnoitre | Recce | Reccy
+2~ Search | Seek | Hunt | Look for :: Searching is looking with a purpose, so close enough.
+2 Keep an eye on | Keep watch | Keep tabs on | Keep a lookout | Keep an eye out
+2 Clock | Clocked
+2 Spectate | Spectating
+2 Lay eyes on | Set eyes on | Clap eyes on
+3 Contemplate | Contemplated
+3 Discern
+3 Perceive | Perceived
+3 Descry
+3 Espy | Espied
+3 Size up | Sized up
+3 Once-over | Give it the once-over | Once over | Give the once over
+3 Eagle-eye | Eagle eye
+3 Peruse | Perused
+3 Pore over | Pored over
+3 Snoop | Snooping | Nose around | Nosy | Sticky beak | Stickybeak | Have a stickybeak | Sticky-beak
+3 Bird-watch | Birdwatch
+3 People-watch | People watch | People watching
+3 Take in | Drink in | Feast your eyes on | Feast one's eyes
+3 Make out
+3 Pick out
+3 Rivet | Fix your eyes on | Fix one's gaze
+3 Zero in on | Focus on
+3 Dekko | Have a dekko | Dekho | Decko
+3 Shufti | Have a shufti | Shufty
+3 Geek | Have a geek | Gig | Have a gig
+6 Keek | Keeked | Keeking :: A Scots and northern English word for a quick peep, still used in Scotland today; a keeking glass is an old Scots name for a mirror.
+x Listen | Hear | Smell | Touch :: That uses a different sense, not your eyes.
+x Look | Looking | Looked :: That is the word itself. Find another.
+x Eyes | Binoculars | Telescope :: That is what you look with, not a word for looking.

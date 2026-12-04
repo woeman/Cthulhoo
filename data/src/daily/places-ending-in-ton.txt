@@ -1,0 +1,99 @@
+id: places-ending-in-ton
+text: Name a place whose name ends in "-ton".
+category: geography
+flavor: Every old English farm was a tun, a fenced yard. The deep has its own fences, older still.
+rules: Any real city, town, suburb, district or state whose name ends in the letters TON.
+---
+1 Washington | Washington DC | Washington D.C. | Washinton | Washingtun
+1 Boston | Bostun
+1 Houston | Huston | Hueston
+1 Wellington | Welington | Wellingtun
+1 Brighton | Brighten | Brightun
+1 Southampton | Southhampton | South Hampton
+1 Hamilton | Hamiltun | Hamelton
+1 Kingston | Kingstun | Kingstone
+1 Edmonton | Edmontun
+2 Northampton | North Hampton
+2 Wolverhampton | Wolves | Wolverhamton
+2 Princeton | Princetun
+2 Charleston | Charlestun
+2 Arlington | Arlingtun
+2 Lexington | Lexingtun
+2 Burlington | Burlingtun
+2 Dayton
+2 Trenton
+2 Wilmington | Willmington
+2 Bolton | Boulton
+2 Luton
+2 Preston
+2 Brixton
+2 Paddington | Padington
+2 Islington | Islingtun
+2 Kensington | Kensingtun | Kensinton
+2 Darlington
+2 Warrington
+2 Taunton
+2 Launceston | Launy | Lonceston
+2 Carlton
+2 Eton
+2 Everton
+2 Galveston
+2 Scranton
+2 Stockton | Stockton-on-Tees
+2 Brampton
+3 Bloomington
+3 Huntington | Huntington Beach
+3 Hampton | Hampton Roads
+3 Easton
+3 Canton
+3 Evanston
+3 Fredericton
+3 Moncton
+3 Clifton
+3 Sutton
+3 Acton
+3 Merton
+3 Hoxton
+3 Charlton
+3 Leyton
+3 Brompton
+3 Ashton
+3 Middleton
+3 Bridlington
+3 Skipton
+3 Workington
+3 Accrington
+3 Clacton | Clacton-on-Sea
+3 Tiverton
+3 Honiton
+3 Littlehampton
+3 Brockton
+3 Lawton
+3 Clinton
+3 Fulton
+3 Allston
+3 Kenton
+3 Moreton | Moreton-in-Marsh
+3 Torrington
+3 Alton
+3 Bampton
+3 Grafton
+3 Singleton
+3 Melton
+3 Barton
+3 Somerton
+3 Paignton
+3 Royston
+3 Thornton
+3 Weston
+3 Wigton
+3 Newton
+3 Ashburton
+3 Knighton
+3 Bishopton
+4 Wollaston
+4 Ditton
+6 Clipperton :: Clipperton Island, a lonely uninhabited coral ring in the Pacific owned by France, is named after an English pirate.
+x Georgetown | Cape Town | Freetown | Bridgetown | Bankstown | Allentown | Charlestown | Kingstown :: So close: that ends in TOWN, not TON.
+x Wimbledon | London | Croydon | Swindon | Lisbon | Canberra :: A real place, but it does not end in TON.
+x Ton | Town | Place :: The deep wants a real place by name.

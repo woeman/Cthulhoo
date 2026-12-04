@@ -1,0 +1,90 @@
+id: places-in-europe
+text: Name a place in Europe.
+category: geography
+flavor: Old harbours, old castles, old ships asleep at the bottom of old seas. Europe has been sailing a long time.
+rules: Any country, city, town, island, region, river, mountain or famous landmark in Europe.
+---
+1 France | Frace | Frannce
+1 Paris | Pariss | Parris
+1 London | Londen | Lundon
+1 England | Englund | Ingland
+1 Italy | Itly | Itally | Italia
+1 Rome | Roma
+1 Spain | Spane | Espana | España
+1 Germany | Germeny | Deutschland
+1 Greece | Grece | Greese
+1 Ireland | Irland | Eire
+2 United Kingdom | UK | Britain | Great Britain
+2 Scotland | Scottland
+2 Wales | Cymru
+2 Northern Ireland | Belfast
+2 Portugal | Portugul | Lisbon | Lisboa | Porto
+2 Netherlands | Holland | The Netherlands | Amsterdam | Amsterdamn
+2 Belgium | Belguim | Brussels | Bruges
+2 Luxembourg | Luxemburg
+2 Switzerland | Swizerland | Zurich | Geneva | Bern | Swiss Alps
+2 Austria | Austrea | Vienna | Salzburg
+2 Denmark | Copenhagen | Kopenhagen
+2 Norway | Oslo | Bergen
+2 Sweden | Sweeden | Stockholm
+2 Finland | Helsinki | Lapland
+2 Iceland | Reykjavik | Reykjavík
+2 Poland | Warsaw | Krakow | Kraków
+2 Czech Republic | Czechia | Prague | Praha
+2 Slovakia | Bratislava
+2 Hungary | Budapest | Hungry
+2 Romania | Bucharest | Transylvania
+2 Bulgaria | Sofia
+2 Croatia | Zagreb | Dubrovnik | Split
+2 Slovenia | Ljubljana | Lake Bled | Bled
+2 Serbia | Belgrade
+2 Bosnia and Herzegovina | Bosnia | Sarajevo
+2 Montenegro | Kotor
+2 Albania | Tirana
+2 North Macedonia | Macedonia | Skopje
+2 Ukraine | Kyiv | Kiev | Odesa | Odessa
+2 Belarus | Minsk
+2 Russia | Moscow | Saint Petersburg | St Petersburg
+2 Lithuania | Vilnius | Latvia | Riga | Estonia | Tallinn
+2 Moldova
+2 Malta | Valletta | Gozo
+2 Cyprus | Nicosia
+2 Monaco | Monte Carlo
+2 San Marino | Vatican City | Vatican | Andorra | Liechtenstein
+2 Turkey | Türkiye | Istanbul
+2 Madrid | Barcelona | Seville | Valencia | Ibiza | Majorca | Mallorca | Canary Islands | Tenerife
+2 Berlin | Munich | Hamburg | Frankfurt | Cologne | Bavaria | Black Forest
+2 Milan | Venice | Florence | Naples | Pisa | Turin | Verona | Sicily | Sardinia | Tuscany | Amalfi Coast | Lake Como
+2 Athens | Santorini | Mykonos | Crete | Corfu | Rhodes
+2 Nice | Marseille | Lyon | Bordeaux | Normandy | Provence | Riviera | French Riviera | Corsica | Cannes
+2 Manchester | Liverpool | Birmingham | Leeds | Bristol | Oxford | Cambridge | Bath | York | Brighton | Cornwall
+2 Edinburgh | Glasgow | Loch Ness | Isle of Skye | Highlands
+2 Dublin | Cork | Galway
+2 Cardiff | Snowdonia
+2 Eiffel Tower | Big Ben | Colosseum | Leaning Tower of Pisa | Acropolis | Stonehenge | Sagrada Família | Sagrada Familia | Brandenburg Gate | Neuschwanstein Castle | Louvre
+2 Alps | The Alps | Mont Blanc | Matterhorn | Pyrenees | Dolomites
+2 Danube | River Danube | Rhine | Thames | Seine | Volga
+2 Mediterranean | Mediterranean Sea | Adriatic | Baltic Sea | North Sea
+2 Scandinavia | Balkans | Iberia | Iberian Peninsula
+3 Gibraltar | Rock of Gibraltar
+3 Faroe Islands | Faroes | Svalbard | Åland
+3 Isle of Man | Jersey | Guernsey | Channel Islands
+3 Azores | Madeira | Balearic Islands | Menorca
+3 Mount Etna | Vesuvius | Pompeii
+3 Fjords | Norwegian fjords | Geirangerfjord
+3 Hallstatt | Innsbruck | Tyrol
+3 Kosovo | Pristina
+3 Ghent | Antwerp | Rotterdam | The Hague | Utrecht
+3 Gothenburg | Malmö | Malmo | Tromsø | Tromso
+3 Cinque Terre | Capri | Lake Garda
+3 Lake Geneva | Lake Constance | Lake Lucerne | Interlaken | Zermatt
+3 Chamonix | Mont Saint-Michel | Loire Valley | Versailles | Disneyland Paris
+3 Cliffs of Moher | Giant's Causeway | Ring of Kerry
+3 Lake District | Peak District | Cotswolds | Lake Windermere
+3 Algarve | Costa del Sol | Costa Brava
+3 Saint Tropez | St Tropez | Biarritz
+3~ Georgia | Armenia | Azerbaijan | Kazakhstan :: On the line between Europe and Asia; plenty of maps count it. The deep allows it.
+6 Hum :: A walled hilltop town in Croatia's Istria, often called the smallest town in the world, with only a few dozen people living there.
+x New York | Sydney | Tokyo | Beijing | Cairo | Dubai | Bali :: A great place, but not in Europe.
+x America | USA | Australia | Canada | Egypt | China | Japan | India | Brazil :: That country is not in Europe.
+x Europe | European Union | EU | Continent :: The deep wants a place in Europe.

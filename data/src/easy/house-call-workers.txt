@@ -1,0 +1,96 @@
+id: house-call-workers
+text: Name a worker who might come to your house to do a job.
+category: misc
+flavor: A knock at the door: someone's here about the leak. Down here, every house has a leak.
+rules: Any tradesperson, delivery worker, carer or service worker who commonly visits people's homes for work.
+---
+1 Plumber | Plumer | Plummer | Plumba
+1 Electrician | Sparky | Sparkie | Electrition | Electricain | Electrican
+1 Postie | Postman | Postwoman | Mail carrier | Mailman | Postal worker | Post man
+1 Delivery driver | Courier | Delivery person | Delivery man | Parcel delivery | Uber Eats driver | Pizza delivery | Pizza delivery driver
+1 Cleaner | House cleaner | Cleaning lady | Maid | Housekeeper | Cleaners
+1 Gardener | Gardner | Lawn mower man | Lawn mowing | Mowing man | Landscaper | Yard worker | Gardenner
+1 Painter | House painter | Painters | Paintr
+1 Carpenter | Chippy | Builder | Handyman | Handy man | Carpinter
+1 Babysitter | Baby sitter | Nanny | Au pair | Babysiter
+1 Doctor | GP | Home doctor | Nurse | Home nurse | Visiting nurse | Midwife
+2 Garbage collector | Garbo | Garbage man | Rubbish collector | Bin man | Binman | Dustman
+2 Removalist | Removalists | Movers | Removal man | Furniture removalist
+2 Pest controller | Exterminator | Pest control | Bug man | Pest man
+2 Roofer | Roof repairer | Roof plumber | Gutter cleaner | Roofers
+2 Tiler | Tilers | Tyler
+2 Plasterer | Plasterers
+2 Bricklayer | Brickie | Bricky
+2 Locksmith | Lock smith | Locksmiths
+2 Glazier | Window fitter | Glass repairer
+2 Window cleaner | Window washer
+2 Carpet cleaner | Carpet layer | Carpet fitter
+2 Pool cleaner | Pool man | Pool guy | Pool technician
+2 Air con technician | Aircon man | Air conditioning technician | HVAC technician | Heating engineer
+2 Appliance repairer | Washing machine repairer | Fridge repairer | Repairman | Repair man | Technician
+2 Internet technician | NBN technician | Telstra technician | Cable guy | Phone technician | TV installer | Antenna installer
+2 Gas fitter | Gasfitter | Gas man | Gas plumber
+2 Meter reader | Meter man
+2 Chimney sweep | Chimney sweeper
+2 Tree lopper | Arborist | Tree surgeon | Tree feller | Tree removalist
+2 Fencer | Fence builder
+2 Concreter | Concretor
+2 Solar installer | Solar panel installer | Solar technician
+2 Security installer | Alarm installer | Security system installer
+2 Dog walker | Dogwalker | Pet sitter | House sitter | Pet minder
+2 Dog groomer | Mobile dog groomer | Pet groomer | Mobile dog wash
+2 Vet | Mobile vet | Veterinarian
+2 Tutor | Home tutor | Music teacher | Piano teacher | Private tutor
+2 Carer | Aged carer | Home carer | Disability support worker | Support worker | Personal carer
+2 Physio | Physiotherapist | Occupational therapist | OT | Speech therapist
+2 Hairdresser | Mobile hairdresser | Barber | Mobile barber
+2 Massage therapist | Masseuse | Massage
+2 Beautician | Makeup artist | Nail technician
+2 Personal trainer | PT | Fitness trainer
+2 Chef | Private chef | Personal chef | Caterer | Cook
+2 Real estate agent | Estate agent | Realtor | Property manager | Agent
+2 Valuer | Property valuer | Building inspector | Pest inspector | Inspector
+2 Surveyor | Land surveyor
+2 Architect | Interior designer | Designer
+2 Insurance assessor | Loss adjuster | Assessor
+2 Census collector | Census worker | Pollster | Door knocker
+2 Salesperson | Door-to-door salesman | Door to door salesperson | Salesman | Sales rep
+2 Charity collector | Charity worker | Fundraiser | Collector
+2 Police officer | Police | Cop | Policeman | Policewoman
+2 Firefighter | Fireman | Firefighters
+2 Paramedic | Ambulance officer | Ambo | Ambulance
+2 Social worker | Case worker | Child protection worker
+2 Council worker | Council inspector | Council officer
+2 Milkman | Milko | Milk man
+2 Newspaper delivery | Paperboy | Paper boy | Paper girl | Newspaper boy
+2 Grocery delivery driver | Grocery driver | Shopper | Personal shopper
+2 Furniture assembler | Flat-pack assembler | IKEA assembler
+2 Cabinet maker | Kitchen installer | Joiner
+2 Floor sander | Flooring installer | Floorer
+2 Curtain installer | Blind installer | Blinds fitter
+2 Water delivery driver | Water man
+2 Gas bottle delivery | Gas delivery | LPG delivery
+2 Mechanic | Mobile mechanic | Roadside assistance | NRMA | RACV | Auto electrician
+2 Tow truck driver | Tow driver
+2+ Piano mover | Piano tuner
+2 Photographer | Family photographer | Newborn photographer
+2 Entertainer | Clown | Magician | Party entertainer | Face painter | Santa
+2 Priest | Minister | Pastor | Rabbi | Imam | Chaplain | Celebrant
+3 Sharpener | Knife sharpener | Scissor sharpener
+3 Upholsterer | Upholstery cleaner
+3 Septic tank cleaner | Septic pump-out | Drain cleaner
+3 Asbestos removalist | Asbestos inspector
+3 Mould remover | Mould inspector
+3 Insulation installer | Insulation man
+3 Stonemason | Mason
+3 Welder | Mobile welder
+3 Bee keeper | Beekeeper | Swarm collector | Bee removalist
+3 Snake catcher | Snake handler | Wildlife removalist | Possum catcher
+3 Farrier | Horse vet | Horse dentist
+3 Shearer | Sheep shearer
+3 Home organiser | Professional organiser | Declutterer
+3 Stylist | Home stylist | Property stylist
+3 Lactation consultant | Maternal child health nurse | Child health nurse
+3 Night nanny | Sleep consultant
+6 Knocker-upper | Knocker-up | Knocker upper :: Before alarm clocks were cheap, a knocker-up walked the streets at dawn tapping on bedroom windows with a long pole to wake workers for a small fee.
+x Neighbour | Friend | Visitor | Guest :: They might drop in, but nobody is paying them to.

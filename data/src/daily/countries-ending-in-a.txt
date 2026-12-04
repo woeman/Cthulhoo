@@ -1,0 +1,88 @@
+id: countries-ending-in-a
+text: Name a country whose name ends in the letter A.
+category: geography
+flavor: Half the world's maps end on an open mouth: ah. The deep answers in the same long vowel.
+rules: Any country whose usual English name ends in A; common short forms count if they end in A.
+---
+1 Australia | Austrailia | Australa | Australlia
+1 China | Chyna | Chinna
+1 India | Indea | Indiah
+1 Canada | Canadia | Kanada
+1 Russia | Rusia | Russsia
+1 Argentina | Argintina | Argentinia
+1 Austria | Austrea | Osterreich
+1 Jamaica | Jamacia | Jamiaca
+1 Kenya | Kenia
+2 South Africa | Sout Africa
+2 United States of America | America | United States of Amerika
+2 Indonesia | Indonisia | Indonesa
+2 Malaysia | Malasia | Malaysa
+2 Croatia | Croatea | Hrvatska
+2 Bulgaria | Bulgeria | Bulgarea
+2 Romania | Rumania | Roumania
+2 Serbia | Serbea
+3 Slovakia | Slovakea | Slovaka
+3 Slovenia | Slovinia | Slovenea
+3 Estonia | Estonea
+3 Latvia | Latvea
+3 Lithuania | Lithuanea | Lithuana
+3 Albania | Albanea
+3 Armenia | Armenea
+2 Georgia | Georgea
+2 Mongolia | Mongolea
+2 Cambodia | Cambodea | Kambodia
+2 Colombia | Columbia | Colombiya
+2 Bolivia | Bollivia | Bolivea
+2 Venezuela | Venezuala | Venezula
+2 Nicaragua | Nicuragua | Nicaraqua
+2 Guatemala | Guatamala | Guatemela
+2 Costa Rica | Costarica | Costa Rika
+2 Panama | Panamá
+2 Cuba | Kuba
+2 Nigeria | Nigera | Nijeria
+2 Ethiopia | Ethiopea | Ethopia
+3 Somalia | Somallia
+2 Tanzania | Tanzaniya | Tanzanya
+3 Zambia | Zambiya
+3 Namibia | Nambia
+3 Uganda | Ugander
+3 Rwanda | Ruanda
+2 Ghana | Gana
+3 Libya | Lybia | Libia
+3 Tunisia | Tunisea | Tunesia
+2 Algeria | Algerya | Algerea
+2 Syria | Siria | Syrea
+2 Saudi Arabia | Saudi | Saudi Arabea | KSA
+2 North Korea | DPRK | Nth Korea
+2 South Korea | Korea | ROK | Sth Korea
+2 Malta | Malta GC
+3 Angola | Angolla
+3 Botswana | Botswanna
+3 Liberia | Liberea
+3 Samoa | Western Samoa
+3 Tonga | Tonnga
+3 Papua New Guinea | PNG | Papua New Ginea
+2 Sri Lanka | Shri Lanka | Srilanka
+3 Moldova | Moldava | Moldovia
+3 North Macedonia | Macedonia | Makedonija
+3 Bosnia and Herzegovina | Bosnia | Bosnia-Herzegovina | Bosnia Herzegovina
+3 Czechia | Chechia | Czechya
+3 Andorra | Andora
+3 Eritrea | Eritria | Eritraea
+3 Gambia | The Gambia
+3 Guinea | Guinee | Guinea-Conakry
+3 Equatorial Guinea | Eq Guinea
+3 Mauritania | Mauritanea
+3 Micronesia | Federated States of Micronesia
+3 Saint Lucia | St Lucia | St. Lucia
+3 Dominica | Dominika
+3 Grenada | Grenadda
+3 Antigua and Barbuda | Antigua | Barbuda
+3 Guyana | Guyanna
+4~ Western Sahara :: A disputed territory rather than a recognised country, but its name fits. The deep allows it.
+4~ Bermuda | Anguilla | Aruba | New Caledonia | French Polynesia | American Samoa :: A territory rather than a full country, but the name ends in A. The deep allows it.
+4~ Yugoslavia | Czechoslovakia | Rhodesia | Prussia | Persia | Abyssinia | Bohemia :: A country of the past rather than today, but it ends in A. The deep remembers it.
+6 Transnistria | Pridnestrovie :: A breakaway strip of Moldova with its own army, money and flag, though almost no nation recognises it. Its name still ends in A.
+x France | Japan | Germany | Italy | Peru | Mexico | Egypt | Brazil | Spain | Chile | Mali | Haiti | Fiji :: A country, but its name does not end in A.
+x Africa | Asia | Antarctica | Europe | South America | North America :: That is a continent, not a country.
+x Country | Letter A | A :: The deep wants a country by name.

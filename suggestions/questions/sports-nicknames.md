@@ -1,0 +1,475 @@
+# Name a famous sportsperson's nickname.
+
+Question id: `sports-nicknames` · category: sport · source: `data/daily-more.json`
+
+Rules: Any well-known nickname of a real sportsperson or racehorse; typing their real name also counts.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (443 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (12)
+
+- The Don — Don Bradman | Bradman | Sir Donald Bradman | The Boy from Bowral
+- The Greatest — Muhammad Ali | Mohammed Ali | Cassius Clay
+- Air Jordan — His Airness | Michael Jordan | MJ
+- King James — LeBron James | Lebron
+- Iron Mike — Mike Tyson | Kid Dynamite
+- Lightning Bolt — Usain Bolt | Usian Bolt
+- The Great One — Wayne Gretzky | Gretzky
+- Tiger — Tiger Woods | Eldrick Woods
+- Flo-Jo — Florence Griffith Joyner
+- Thorpedo — Ian Thorpe | Thorpie | Torpedo
+- Warnie — Shane Warne | Hollywood
+- CR7 — Cristiano Ronaldo
+
+### Tier 2: common (50)
+
+- The Black Mamba — Mamba | Kobe Bryant | Kobe
+- Magic — Magic Johnson | Earvin Johnson
+- Shaq — Shaquille O'Neal | Diesel | Shaq Daddy
+- The Mailman — Karl Malone
+- Dr J — Julius Erving
+- The Answer — Allen Iverson
+- Chef Curry — Steph Curry | Stephen Curry | Baby-Faced Assassin
+- The Greek Freak — Giannis Antetokounmpo | Giannis
+- Sir Charles — Charles Barkley | Round Mound of Rebound
+- The Golden Bear — Jack Nicklaus | Nicklaus
+- The Great White Shark — Greg Norman | The Shark
+- Rafa — Rafael Nadal | Nadal | The King of Clay
+- Djoker — Novak Djokovic | Nole | Djokovic
+- FedEx — Roger Federer | Federer | The Maestro | Fed | Swiss Maestro | Sir Roger
+- Rusty — Lleyton Hewitt
+- The Rocket — Rod Laver | Rocket Rod
+- Superbrat — John McEnroe | Johnny Mac
+- Ice Borg — Bjorn Borg
+- The Gypsy King — Tyson Fury
+- Money — Floyd Mayweather | Pretty Boy Floyd | Money Mayweather
+- Pacman — Manny Pacquiao
+- Smokin Joe — Joe Frazier | Smoking Joe
+- The Brown Bomber — Joe Louis
+- Sugar Ray — Sugar Ray Leonard | Sugar Ray Robinson
+- Hands of Stone — Roberto Duran
+- Prince Naseem — Naseem Hamed | Prince Naz
+- Choc — Anthony Mundine | The Man
+- Thunder from Down Under — Kostya Tszyu | Neil Robertson
+- Pistol Pete — Pete Sampras | Pete Maravich
+- Pele — Edson Arantes do Nascimento | O Rei
+- Der Kaiser — Franz Beckenbauer | The Kaiser
+- Becks — David Beckham | Goldenballs
+- La Pulga — Lionel Messi | Leo Messi | The Flea
+- Il Fenomeno — Ronaldo Nazario | R9 | O Fenomeno
+- The Special One — Jose Mourinho
+- Wazza — Wayne Rooney
+- Gazza — Paul Gascoigne
+- King Kenny — Kenny Dalglish
+- Rocket Ronnie — Ronnie O'Sullivan
+- The Power — Phil Taylor
+- The Babe — Babe Ruth | The Bambino | The Great Bambino | The Sultan of Swat
+- Joltin Joe — Joe DiMaggio | The Yankee Clipper
+- Hammerin Hank — Hank Aaron
+- The Fridge — William Perry | Refrigerator Perry
+- TB12 — Tom Brady
+- Prime Time — Deion Sanders | Neon Deion | Coach Prime
+- Mr Cricket — Michael Hussey | Mike Hussey | Huss
+- Punter — Ricky Ponting
+- Pigeon — Glenn McGrath | Glen McGrath
+- Gilly — Adam Gilchrist | Churchy
+
+### Tier 3: known to fans (342)
+
+- Tugga — Steve Waugh
+- Smudge — Steve Smith | Smithy
+- Bull — David Warner | Lloyd
+- FOT — Dennis Lillee
+- Thommo — Jeff Thomson
+- Captain Grumpy — Allan Border | AB
+- Beefy — Ian Botham
+- Freddie — Andrew Flintoff | Fred Flintoff
+- Little Master — Sachin Tendulkar | Master Blaster
+- Captain Cool — MS Dhoni | Mahendra Singh Dhoni | Thala | Mahi
+- King Kohli — Virat Kohli
+- Universe Boss — Chris Gayle
+- Plugger — Tony Lockett | Plugga
+- Buddy — Lance Franklin | Buddy Franklin
+- Dusty — Dustin Martin
+- Joey — Andrew Johns | Joey Johns
+- The King — Wally Lewis | The Emperor of Lang Park
+- Alfie — Allan Langer
+- Big Mal — Mal Meninga
+- Freddy — Brad Fittler
+- JT — Johnathan Thurston | Jonathan Thurston
+- Billy the Kid — Billy Slater
+- Peter Perfect — Peter Brock | Brocky | King of the Mountain
+- Mad Max — Max Verstappen
+- Schumi — Michael Schumacher | The Red Baron
+- The Iceman — Kimi Raikkonen
+- Honey Badger — Daniel Ricciardo | Danny Ric
+- The Doctor — Valentino Rossi | Il Dottore
+- Big Red — Phar Lap | The Red Terror
+- Nelly — Black Caviar
+- The Baltimore Bullet — Michael Phelps
+- Madame Butterfly — Susie O'Neill
+- The Terminator — Ariarne Titmus | Arnie Titmus
+- The Golden Girl — Betty Cuthbert
+- Eddie the Eagle — Eddie Edwards
+- Mondo — Armand Duplantis
+- The Flying Tomato — Shaun White
+- The Undertaker — Taker | The Deadman
+- Stone Cold — Steve Austin | Stone Cold Steve Austin
+- The Rock — Dwayne Johnson | The People's Champion
+- Hulk Hogan — Hulkster
+- Macho Man — Randy Savage
+- Nature Boy — Ric Flair
+- Notorious — Conor McGregor | Mystic Mac
+- Rowdy Ronda — Ronda Rousey | Rowdy
+- Haydos — Matt Hayden | Matthew Hayden
+- Tubby — Mark Taylor | Tubby Taylor
+- Heals — Ian Healy
+- Dizzy — Jason Gillespie
+- Binga — Brett Lee
+- Starcy — Mitchell Starc
+- Garry — Nathan Lyon | Lyono
+- Uzzy — Usman Khawaja
+- The Big Show — Glenn Maxwell | Maxi
+- Junior — Mark Waugh | Afghan
+- Boof — Darren Lehmann
+- Pup — Michael Clarke
+- Bacchus — Rod Marsh | Iron Gloves
+- The Wall — Rahul Dravid
+- Rawalpindi Express — Shoaib Akhtar
+- Sir Geoffrey — Geoffrey Boycott | Boycs
+- Dickie Bird — Harold Bird
+- Sultan of Swing — Wasim Akram
+- Big Bird — Joel Garner
+- Whispering Death — Michael Holding
+- Sir Viv — Viv Richards | King Viv
+- The Prince of Trinidad — Brian Lara
+- Typhoon Tyson — Frank Tyson
+- The Big Ship — Warwick Armstrong
+- Nugget — Keith Miller
+- Slasher — Ken Mackay
+- Paddles — Richard Hadlee | Sir Richard Hadlee
+- Haryana Hurricane — Kapil Dev
+- Sunny — Sunil Gavaskar
+- Dada — Sourav Ganguly | Prince of Kolkata
+- Boom Boom Afridi — Shahid Afridi | Lala
+- Mr 360 — AB de Villiers
+- White Lightning — Allan Donald
+- Slinga Malinga — Lasith Malinga
+- Murali — Muttiah Muralitharan
+- Sir Gary — Garfield Sobers | Gary Sobers
+- Big Cat — Clive Lloyd | Supercat
+- The Master — Jack Hobbs
+- Big Merv — Merv Hughes | Hughesy
+- KP — Kevin Pietersen
+- Swanny — Graeme Swann
+- Cooky — Alastair Cook | Chef
+- Broady — Stuart Broad
+- Jimmy — James Anderson
+- Rooty — Joe Root
+- Big Ben — Ben Stokes | Stokesy
+- Bumble — David Lloyd
+- Aggers — Jonathan Agnew
+- Blowers — Henry Blofeld
+- Deadly — Derek Underwood
+- Arkle — Derek Randall
+- Gus — Angus Fraser
+- Lord Ted — Ted Dexter
+- Fiery Fred — Fred Trueman
+- Ranji — Prince Ranjitsinhji
+- God — Gary Ablett Senior | Gary Ablett Sr
+- Gaz Jr — Gary Ablett Junior | Gary Ablett Jr
+- Captain Blood — Jack Dyer
+- Fev — Brendan Fevola
+- Lethal — Leigh Matthews | Lethal Leigh
+- The Duck — Wayne Carey
+- Mr Football — Ron Barassi
+- Hungry — Kevin Bartlett
+- The Macedonian Marvel — Peter Daicos | Polly
+- Jezza — Alex Jesaulenko
+- Longy — Michael Long
+- Jacko — Mark Jackson
+- Dermie — Dermott Brereton
+- Tex — Taylor Walker
+- Tomahawk — Tom Hawkins
+- Fyfey — Nat Fyfe
+- The Bont — Marcus Bontempelli
+- Trac — Christian Petracca
+- Pendles — Scott Pendlebury
+- Bucks — Nathan Buckley
+- Danger — Patrick Dangerfield
+- Juddy — Chris Judd
+- Brownie — Jonathan Brown
+- Fatty — Paul Vautin
+- Sterlo — Peter Sterling
+- Locky — Darren Lockyer
+- The Chief — Paul Harragon
+- Turbo — Tom Trbojevic | Tommy Turbo
+- The Hayne Plane — Jarryd Hayne
+- Cronky — Cooper Cronk
+- Benji — Benji Marshall
+- SBW — Sonny Bill Williams | Sonny Bill
+- Campo — David Campese
+- Nobody — John Eales
+- DC — Dan Carter
+- Johnno — Martin Johnson
+- Wilko — Jonny Wilkinson
+- Glide — Clyde Drexler | Clyde the Glide
+- The Worm — Dennis Rodman
+- Zo — Alonzo Mourning
+- The Truth — Paul Pierce
+- Splash Brothers — Klay Thompson
+- The Process — Joel Embiid
+- The Claw — Kawhi Leonard
+- The Beard — James Harden
+- Dame Time — Damian Lillard
+- Wilt the Stilt — Wilt Chamberlain | The Big Dipper
+- Cap — Kareem Abdul-Jabbar
+- The Joker — Nikola Jokic
+- The Admiral — David Robinson
+- The Dream — Hakeem Olajuwon
+- Jingles — Joe Ingles
+- Patty — Patty Mills
+- Wemby — Victor Wembanyama | The Alien
+- Iceman Gervin — George Gervin
+- The Human Highlight Film — Dominique Wilkins
+- Penny — Anfernee Hardaway
+- Muggsy — Muggsy Bogues
+- The Logo — Jerry West | Mr Clutch
+- Big O — Oscar Robertson
+- Agent Zero — Gilbert Arenas
+- Big Papi — David Ortiz
+- A-Rod — Alex Rodriguez
+- The Iron Horse — Lou Gehrig
+- The Georgia Peach — Ty Cobb
+- Shoeless Joe — Joe Jackson
+- The Captain — Derek Jeter
+- Godzilla — Hideki Matsui
+- Shotime — Shohei Ohtani
+- Mr October — Reggie Jackson
+- Charlie Hustle — Pete Rose
+- The Say Hey Kid — Willie Mays
+- The Big Unit — Randy Johnson
+- Iron Man — Cal Ripken | Cal Ripken Jr
+- Broadway Joe — Joe Namath
+- Sweetness — Walter Payton
+- Megatron — Calvin Johnson
+- Beast Mode — Marshawn Lynch
+- The Bus — Jerome Bettis
+- The Sheriff — Peyton Manning
+- Gronk — Rob Gronkowski
+- Minister of Defense — Reggie White
+- Super Mario — Mario Lemieux | Mario Balotelli
+- Mr Hockey — Gordie Howe
+- The Rocket Richard — Maurice Richard
+- Sid the Kid — Sidney Crosby
+- The Great Eight — Alexander Ovechkin | Ovi
+- The Dominator — Dominik Hasek
+- The Pocket Rocket — Henri Richard
+- Boom Boom — Boris Becker | Ray Mancini | Bernie Geoffrion
+- Der Bomber — Gerd Muller
+- The Divine Ponytail — Roberto Baggio | Il Divin Codino
+- The Black Panther — Eusebio
+- The Galloping Major — Ferenc Puskas
+- The Black Spider — Lev Yashin
+- Zizou — Zinedine Zidane
+- King Eric — Eric Cantona
+- Titi — Thierry Henry
+- Stevie G — Steven Gerrard
+- Super Frank — Frank Lampard | Lamps
+- Psycho — Stuart Pearce
+- El Pibe de Oro — Diego Maradona | Maradona
+- El Matador — Edinson Cavani
+- El Pistolero — Luis Suarez
+- Il Capitano — Francesco Totti
+- The Egyptian King — Mohamed Salah | Mo Salah
+- Ibra — Zlatan Ibrahimovic | Zlatan
+- El Niño — Fernando Torres
+- Kun — Sergio Aguero
+- Ronaldinho — Ronaldinho Gaucho
+- Fergie — Alex Ferguson | Sir Alex
+- The Cat — Peter Bonetti
+- The Flying Dutchman — Johan Cruyff | Johan Cruijff | Dennis Bergkamp
+- The Gentle Giant — John Charles
+- Belfast Boy — George Best | The Fifth Beatle
+- Timmy — Tim Cahill
+- The Wizard of Oz — Harry Kewell
+- Dukes — Mark Viduka
+- Ange — Ange Postecoglou
+- Sammy — Sam Kerr
+- LJ — Lauren Jackson
+- Cuddles — Cadel Evans
+- The Cannibal — Eddy Merckx
+- The Badger — Bernard Hinault
+- The Pirate — Marco Pantani | Il Pirata
+- The Manx Missile — Mark Cavendish | Cav
+- Wiggo — Bradley Wiggins
+- The Real McHoy — Chris Hoy | Sir Chris
+- Mobot — Mo Farah
+- The Flying Finn — Paavo Nurmi | Lasse Viren | Mika Hakkinen
+- The Flying Housewife — Fanny Blankers-Koen
+- The Black Gazelle — Wilma Rudolph
+- The Human Locomotive — Emil Zatopek
+- The Lithgow Flash — Marjorie Jackson
+- Slammin Sammy — Sam Snead
+- The Hawk — Ben Hogan | Wee Ice Mon
+- Supermex — Lee Trevino | The Merry Mex
+- Seve — Severiano Ballesteros
+- Monty — Colin Montgomerie
+- Lefty — Phil Mickelson
+- Big Easy — Ernie Els
+- Wild Thing — John Daly | Long John
+- The King of Golf — Arnold Palmer | Arnie
+- Muscles — Ken Rosewall
+- The Scud — Mark Philippoussis
+- Muzza — Andy Murray
+- Stan the Man — Stan Wawrinka | Stanimal
+- The Bad Boy — Nick Kyrgios
+- Carlitos — Carlos Alcaraz
+- Thanasi — Thanasi Kokkinakis | Kokk
+- Demon — Alex de Minaur
+- Delpo — Juan Martin del Potro | Tower of Tandil
+- Ivan the Terrible — Ivan Lendl
+- The Punisher — Andre Agassi
+- Le Crocodile — Rene Lacoste | The Croc
+- The Bounding Basque — Jean Borotra
+- Big Bill — Bill Tilden
+- Nasty — Ilie Nastase
+- The Ice Maiden — Chris Evert | Chrissie
+- Little Mo — Maureen Connolly
+- Fraulein Forehand — Steffi Graf
+- Barty Party — Ash Barty
+- Sunshine Supergirl — Evonne Goolagong
+- Golden Boy — Oscar De La Hoya
+- Canelo — Canelo Alvarez | Saúl Álvarez
+- GGG — Gennady Golovkin | Triple G
+- The Real Deal — Evander Holyfield
+- Marvelous Marvin — Marvin Hagler | Marvellous Marvin Hagler
+- The Hitman — Thomas Hearns | Hitman Hearns
+- The Manassa Mauler — Jack Dempsey
+- The Brockton Blockbuster — Rocky Marciano
+- Raging Bull — Jake LaMotta
+- Gentleman Jim — Jim Corbett | James J. Corbett
+- Cinderella Man — James J. Braddock | Jim Braddock
+- The Hayemaker — David Haye
+- Our Enery — Henry Cooper
+- Big George — George Foreman
+- The Bronze Bomber — Deontay Wilder
+- AJ — Anthony Joshua
+- The Marrickville Mauler — Jeff Fenech
+- The Hornet — Jeff Horn | The Fighting Schoolteacher
+- The Monster — Naoya Inoue
+- Chocolatito — Roman Gonzalez
+- Loma — Vasiliy Lomachenko
+- Sweet Pea — Pernell Whitaker
+- The Executioner — Bernard Hopkins
+- Tank — Gervonta Davis
+- The Eagle — Khabib Nurmagomedov | Khabib
+- Bones — Jon Jones
+- Stylebender — Israel Adesanya | Izzy
+- GSP — Georges St-Pierre
+- The Great — Alexander Volkanovski | Volk | Alex Volkanovski
+- The Reaper — Robert Whittaker | Bobby Knuckles
+- The Super Samoan — Mark Hunt
+- The Spider — Anderson Silva
+- Rampage — Quinton Jackson
+- Cowboy — Donald Cerrone
+- Thug Rose — Rose Namajunas
+- The Lioness — Amanda Nunes
+- Bullet — Valentina Shevchenko
+- Steve Davis — Interesting
+- The Whirlwind — Jimmy White
+- Hurricane — Alex Higgins | Hurricane Higgins | Rubin Carter
+- The Jester from Leicester — Mark Selby
+- The Wizard of Wishaw — John Higgins
+- The Magician — Shaun Murphy
+- Snakebite — Peter Wright
+- Mighty Mike — Michael van Gerwen | MVG | Green Machine
+- Bully Boy — Michael Smith
+- The Intimidator — Dale Earnhardt | Ironhead
+- King Richard — Richard Petty
+- Lowndesy — Craig Lowndes
+- Aussie Grit — Mark Webber
+- Black Jack — Jack Brabham
+- The Kurri Kurri Kid — Casey Stoner
+- The Professor — Alain Prost
+- Il Leone — Nigel Mansell | Our Nige
+- Hammer Time — Lewis Hamilton
+- The Animal — Dave Bautista | Batista
+- The Game — Triple H | HHH
+- The Heartbreak Kid — Shawn Michaels | HBK
+- The Hitman Hart — Bret Hart
+- Andre the Giant — The Eighth Wonder of the World
+- The Ultimate Warrior
+- Rowdy Roddy Piper — Roddy Piper
+- Jake the Snake — Jake Roberts
+- Winx — The Wonder Mare
+- Makybe Diva — The Diva
+- Old Jack — Carbine
+- The Cups King — Bart Cummings
+- The First Lady of Racing — Gai Waterhouse
+- The Shoe — Bill Shoemaker | Willie Shoemaker
+- The Long Fellow — Lester Piggott
+- The Biscuit — Seabiscuit
+- Big Red Secretariat — Secretariat
+- Queen Z — Zenyatta
+- Dessie — Desert Orchid
+- Rummy — Red Rum
+- J-Mac — James McDonald
+- Mighty Mick — Mick Dittman
+- Scobie — Scobie Breasley
+- The Bash Brothers — Jose Canseco | Mark McGwire
+
+### Tier 4: obscure (37)
+
+- Tiger Pataudi
+- Kaptaan — Imran Khan
+- Sanga — Kumar Sangakkara
+- The Matara Marauder — Sanath Jayasuriya
+- Belly — Ian Bell
+- Stork — Hunter Hendry
+- Tuffers — Phil Tufnell
+- Goose — Bob Willis
+- Yogi — Yogi Berra
+- Catfish — Catfish Hunter
+- Dizzy Dean
+- Big Hurt — Frank Thomas
+- Mean Joe Greene — Mean Joe
+- The Gipper — George Gipp
+- Papa Bear — George Halas
+- Night Train — Dick Lane
+- Too Tall Jones
+- Pudge — Ivan Rodriguez
+- Doc Gooden — Dwight Gooden
+- Goose Gossage
+- Chairman of the Boards — Moses Malone
+- The Golden Jet — Bobby Hull
+- The Russian Rocket — Pavel Bure
+- The Finnish Flash — Teemu Selanne
+- Le Professeur — Arsene Wenger
+- Sparky — Mark Hughes
+- Big Sam — Sam Allardyce
+- Dixie — Dixie Dean
+- Nobby — Nobby Stiles
+- The Wizard of the Dribble — Stanley Matthews
+- The Preston Plumber — Tom Finney
+- Jinky — Jimmy Johnstone
+- Mighty Mouse — Kevin Keegan
+- Captain Marvel — Bryan Robson
+- The Guvnor — Paul Ince
+- Le God — Matt Le Tissier
+- Rocky — Rocky Balboa | The Italian Stallion
+
+### Tier 6: rare jackpots (2)
+
+- The Galloping Gasometer — Bob Pratt
+- The Croucher — Gilbert Jessop
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Champ | Champion | Legend | Goat | Coach | Star | Hero — "A word, not a nickname. Which star and which name?"

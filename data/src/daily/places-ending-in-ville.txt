@@ -1,0 +1,73 @@
+id: places-ending-in-ville
+text: Name a place whose name ends in "-ville".
+category: geography
+flavor: Ville means town, and the settlers sprinkled it everywhere. Some of those towns are underwater now.
+rules: Any real city, town or suburb whose name ends in VILLE, past or present.
+---
+1 Nashville | Nashvile | Nashvill
+1 Louisville | Louieville | Louisvile | Looeyville
+1 Jacksonville | Jacksonvile | Jaxonville
+1 Townsville | Townsvile | Townesville
+1 Knoxville | Knoxvile
+1 Brazzaville | Brazaville
+1 Libreville | Librevile
+1 Huntsville | Huntsvile
+1 Marrickville | Marickville | Marrickvile
+2 Seville | Sevilla | Sevile
+2 Gainesville | Gainsville
+2 Greenville | Greeneville
+2 Asheville | Ashville
+2 Charlottesville | Charlotteville
+2 Evansville
+2 Fayetteville | Fayettville
+2 Naperville
+2 Brownsville
+2 Clarksville
+2 Danville
+2 Somerville
+2 Abbeville
+2 Granville
+2 Yarraville
+2 Kingsville
+2 Belleville
+2 Oakville
+2 Bentonville
+2 Deauville
+2 Charleville | Charleville-Mézières
+2 Pleasantville
+2 Hicksville
+2 Bellville
+2 Durbanville
+2 Thionville
+2 Joinville
+2 Trouville | Trouville-sur-Mer
+3 Brockville
+3 Bowmanville
+3 Victoriaville
+3 Drummondville
+3 Louiseville
+3 Batesville
+3 Bartlesville
+3 Russellville
+3 Statesville
+3 Hendersonville
+3 Hopkinsville
+3 Zanesville
+3 Steubenville
+3 Painesville
+3 Titusville
+3 Melville
+3 Lakeville
+3 Collierville
+3 Simpsonville
+3 Longueville
+3 Woodville
+3 Bonneville
+3 Hauteville
+4 Stanleyville :: The old name of Kisangani in Congo.
+4 Elisabethville :: The old name of Lubumbashi in Congo.
+4 Philippeville :: The old name of Skikda in Algeria.
+6 Léopoldville | Leopoldville :: The name of Kinshasa, capital of the Congo, until 1966, honouring King Leopold II of Belgium.
+x Smallville | Whoville | Hooterville :: Only in films and TV, sadly. The deep wants a real place.
+x Nashua | Vienna | Villa | Village :: Not quite: the name must end in VILLE.
+x Ville | Town | City :: The deep wants a real place by name.

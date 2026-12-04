@@ -1,0 +1,118 @@
+id: hoofed-animals
+text: Name an animal with hooves.
+category: nature
+flavor: Clip, clop, clip, clop on the ocean floor. Something down here is walking that should not be.
+rules: Any animal, wild or farm, that walks on hooves, by its everyday or species name.
+---
+1 Horse | Horses | Hors | Pony | Ponies | Foal | Mare | Stallion | Colt | Filly
+1 Cow | Cows | Cattle | Bull | Bulls | Calf | Ox | Oxen | Steer | Heifer | Bullock
+1 Pig | Pigs | Hog | Swine | Piglet | Sow | Boar | Pigg
+1 Sheep | Ewe | Ram | Lamb | Lambs | Sheeps
+1 Goat | Goats | Billy goat | Nanny goat | Kid | Goate
+1 Deer | Deers | Stag | Doe | Fawn | Buck | Dear
+1 Donkey | Donkeys | Ass | Burro | Jackass | Jenny | Donkie | Donky
+1 Zebra | Zebras | Zeebra | Zebrah
+1 Giraffe | Giraffes | Girafe | Giraff | Jiraffe
+1 Camel | Camels | Dromedary | Bactrian camel | Camal | Cammel
+2 Mule | Mules
+2 Moose | Mooses
+2 Elk | Wapiti
+2 Reindeer | Caribou | Rain deer | Raindeer
+2 Rhinoceros | Rhino | Rhinos | Rhinocerous | Rhinocerus | Rinoceros | Rhinosaurus
+2 Hippopotamus | Hippo | Hippos | Hippopotamous | Hipopotamus
+2 Bison | Buffalo | American buffalo | Bisons
+2 Water buffalo | Carabao | Asian buffalo
+2 Cape buffalo | African buffalo
+2 Yak | Yaks | Yack
+2 Llama | Llamas | Lama | Lamma
+2 Alpaca | Alpacas | Alpacca | Alpacka
+2 Antelope | Antelopes | Antilope | Anteloap
+2 Gazelle | Gazelles | Gazell | Thomson's gazelle
+2 Wildebeest | Gnu | Gnus | Wildebeast | Wilderbeest | Wildabeest
+2 Impala | Impalas
+2 Springbok | Springbuck
+2 Tapir | Tapirs | Taper
+2 Warthog | Warthogs | Wart hog
+2 Wild boar | Boars
+2 Ibex
+2 Gemsbok | Oryx
+2 Kudu | Greater kudu
+2 Okapi | Okapis
+2 Pronghorn | Pronghorn antelope
+2 Peccary | Javelina
+2 Bighorn sheep | Bighorn
+2 Musk ox | Muskox | Musk oxen
+2 Zebu | Brahman | Brahman cattle
+2 Wild horse | Mustang | Brumby | Brumbies | Przewalski's horse
+2 Vicuña | Vicuna
+2 Guanaco | Guanacos
+2 Chamois | Shammy
+2 Moufflon | Mouflon
+2 Eland | Elands
+2 Hartebeest | Hartebeast
+2 Reedbuck | Waterbuck
+2 Red deer
+2 Fallow deer
+2 Roe deer
+2 White-tailed deer | Whitetail
+2 Mule deer
+2 Sambar deer | Sambar | Sambur
+2 Chital | Axis deer | Spotted deer
+2 Muntjac | Barking deer
+2 Wild ass | Onager | Kiang
+3 Sitatunga
+3 Bongo | Bongos
+3 Nyala
+3 Dik-dik | Dik dik | Dikdik
+3 Duiker | Duikers
+3 Klipspringer
+3 Steenbok
+3 Sable antelope
+3 Roan antelope
+3 Addax
+3 Topi | Tsessebe
+3 Bontebok | Blesbok
+3 Saiga | Saiga antelope
+3 Chiru | Tibetan antelope
+3 Markhor
+3 Tahr | Himalayan tahr
+3 Takin
+3 Serow
+3 Goral
+3 Gaur | Indian bison
+3 Banteng
+3 Anoa
+3 Bharal | Blue sheep
+3 Argali
+3 Urial
+3 Barbary sheep | Aoudad
+3 Dall sheep | Dall's sheep
+2 Mountain goat | Rocky Mountain goat
+3 Babirusa
+3 Pygmy hippo | Pygmy hippopotamus
+3 Forest hog | Giant forest hog
+3 Bushpig | Red river hog
+3 Mouse deer | Chevrotain
+3 Water deer
+3 Pudu
+3 Brocket deer
+3 Marsh deer
+3 Pere David's deer | Père David's deer | Milu
+3 Sika deer | Sika
+3 Rusa deer | Rusa
+3 Hog deer
+3 Barasingha | Swamp deer
+3 Gerenuk
+3 Blackbuck
+3 Nilgai
+3 Chinkara | Indian gazelle
+3 Grevy's zebra
+3 Quagga
+3 White rhino | White rhinoceros
+3 Black rhino | Black rhinoceros
+3 Javan rhino | Sumatran rhino | Indian rhino
+6 Saola | Asian unicorn :: A shy forest cousin of cattle from Vietnam and Laos, unknown to science until 1992 and still almost never seen alive.
+x Kangaroo | Wallaby :: Kangaroos hop on long clawed feet, no hooves there.
+x Elephant :: Elephants walk on padded feet with toenails, not true hooves.
+x Dog | Cat | Bear :: Paws and claws, not hooves.
+x Unicorn :: A magical horse, but we only count animals that really walk the earth.
