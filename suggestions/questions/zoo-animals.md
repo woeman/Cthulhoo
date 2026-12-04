@@ -6,7 +6,7 @@ Rules: Any animal kept in zoos, wildlife parks or aquariums somewhere, by its ev
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2414 answers)
+## Accepted now (2457 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -70,7 +70,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bat — Bats | Flying fox | Fruit bat
 - Peacock — Peafowl
 - Owl — Owls | Eagle | Vulture | Condor | Eagles | Aquila | Ullu | Strigiformes | Strigidae | Strigid | Gidh | Giddh | Vulcher | Vultcher | Condors
-- Frog — Poison dart frog | Tree frog | Axolotl | Anuran | Anura | Salientia | Batrachian | Mendhak | Mendak | Froggy | Puddock | Froggie | Mexican walking fish | Mexican axolotl | Ajolote | Ambystoma mexicanum | Axolotl salamander | Tree toad | Hylid | Hyla | Poison arrow frog | Dart frog | Poison frog | Dendrobatid | Dendrobates | Ranitomeya
+- Frog — Poison dart frog | Tree frog | Axolotl | Anuran | Anura | Salientia | Batrachian | Mendhak | Mendak | Froggy | Puddock | Froggie | Mexican walking fish | Mexican axolotl | Ajolote | Ambystoma mexicanum | Axolotl salamander | Leucistic axolotl | Pink axolotl | Golden axolotl | Wild-type axolotl | Wild axolotl | Tree toad | Hylid | Hyla | Hylidae | Poison arrow frog | Dart frog | Poison frog | Dendrobatid | Dendrobates | Ranitomeya
 - Tarantula — Spider
 - Capybara — Capybaras
 - Quokka — Quokkas | Kwokka | Setonix | Setonix brachyurus | Quoker | Quokker | Quaka
@@ -382,7 +382,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blacksnake
 - Yellow-bellied Sea Snake — Pelagic sea snake | Hydrophis platurus | Pelamis platura | Pelamis
 - Habu — Habu snake | Okinawa habu | Protobothrops flavoviridis
-- Toad — True toad | Bufonid | Bufo | Hoptoad
+- Toad — True toad | Bufonid | Bufo | Hoptoad | Bufonidae
 - Newt — Eft
 - Salamander — Salamandra | Caudate | Caudata | Urodele | Urodela | Salamandrid | Spring lizard | Spring lizards
 - Bullfrog — American bullfrog | North American bullfrog | Lithobates catesbeianus | Rana catesbeiana
@@ -432,7 +432,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Edible Frog — Pelophylax esculentus | Rana esculenta
 - Pool Frog — Pelophylax lessonae | Rana lessonae
 - Marsh Frog — Laughing frog | Pelophylax ridibundus | Rana ridibunda
-- Midwife Toad — Common midwife toad | Alytes | Alytes obstetricans
+- Midwife Toad — Common midwife toad | Alytes | Alytes obstetricans | Midwife
 - Yellow-bellied Toad — Bombina variegata
 - European Green Toad — Green toad | Bufotes viridis | Bufo viridis
 - Western Toad — Boreal toad | Anaxyrus boreas
@@ -461,7 +461,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Corroboree Frog — Southern corroboree frog | Northern corroboree frog | Pseudophryne corroboree | Corroboree
 - Panamanian Golden Frog — Golden frog | Atelopus zeteki
 - Harlequin Toad — Harlequin frog | Stubfoot toad | Atelopus
-- Lake Titicaca Water Frog — Titicaca water frog | Scrotum frog | Telmatobius culeus | Telmatobius
+- Lake Titicaca Water Frog — Titicaca water frog | Scrotum frog | Telmatobius culeus | Telmatobius | Lake Titicaca frog
 - African Dwarf Frog — Dwarf clawed frog | Hymenochirus | Dwarf frog
 - True Frog — Ranid | Ranidae | Rana
 - Froglet — Toadlet | Crinia
@@ -606,7 +606,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boobook — Southern Boobook | Mopoke | Ninox | Boobook owl | Southern boobook owl | Mopoke owl | Mopoak
 - Owlet — Owlets
 
-### Tier 5: expert (1829)
+### Tier 5: expert (1872)
 
 - Antilopine Kangaroo — Antilopine wallaroo | Antelope kangaroo | Osphranter antilopinus
 - Spotted-tailed Quoll — Tiger Quoll | Spot-tailed Quoll | Tiger cat | Dasyurus maculatus
@@ -1726,7 +1726,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Crocodile Newt — Himalayan newt | Tylototriton | Indian newt
 - Emperor Newt — Mandarin newt | Mandarin salamander | Tylototriton shanjing
 - Paddle-tail Newt — Paddle-tailed newt | Paramesotriton
-- Kaiser's Spotted Newt — Emperor spotted newt | Neurergus kaiseri
+- Kaiser's Spotted Newt — Emperor spotted newt | Neurergus kaiseri | Luristan newt
 - South China Giant Salamander — Andrias sligoi
 - Alpine Salamander — Salamandra atra
 - Siberian Salamander — Salamandrella | Salamandrella keyserlingii
@@ -1742,7 +1742,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ensatina — Ensatina eschscholtzii | Ensatina salamander
 - Pacific Giant Salamander — Coastal giant salamander | California giant salamander | Dicamptodon
 - Ringed Caecilian — Siphonops annulatus | Siphonops
-- Mexican Burrowing Caecilian — Dermophis mexicanus | Dermophis
+- Mexican Burrowing Caecilian — Dermophis mexicanus | Dermophis | Mexican caecilian
 - Rubber Eel — Typhlonectes | Typhlonectes natans
 - Moor Frog — Rana arvalis
 - Agile Frog — Rana dalmatina
@@ -1754,24 +1754,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cricket Frog — Northern cricket frog | Acris
 - Fowler's Toad — Anaxyrus fowleri
 - Asian Common Toad — Asian toad | Black-spined toad | Common Indian toad | Duttaphrynus melanostictus | Indian toad
-- Kihansi Spray Toad — Nectophrynoides asperginis
+- Kihansi Spray Toad — Nectophrynoides asperginis | Spray toad
 - Budgett's Frog — Hippo frog | Lepidobatrachus | Lepidobatrachus laevis
 - Asian Horned Frog — Malayan horned frog | Asian horned toad | Long-nosed horned frog | Malayan leaf frog | Megophrys | Megophrys nasuta
 - Rain Frog — Black rain frog | Cape rain frog | Breviceps
 - Malabar Gliding Frog — Malabar flying frog | Rhacophorus malabaricus
 - Turtle Frog — Myobatrachus gouldii
 - Water-holding Frog — Cyclorana | Cyclorana platycephala
-- Banjo Frog — Pobblebonk | Eastern banjo frog | Limnodynastes dumerilii | Northern banjo frog
+- Banjo Frog — Pobblebonk | Eastern banjo frog | Limnodynastes dumerilii | Northern banjo frog | Pobblebonk frog | Pobblebonks
 - Mossy Frog — Vietnamese mossy frog | Theloderma corticale
 - Bornean Flat-headed Frog — Lungless frog | Barbourula kalimantanensis
 - Reed Frog — Painted reed frog | Hyperolius
 - Narrow-mouthed Frog — Narrowmouth toad | Microhylid | Microhylidae
 - Asian Painted Frog — Banded bullfrog | Chubby frog | Kaloula | Kaloula pulchra
-- Leaf Frog — Monkey frog | Phyllomedusa
+- Leaf Frog — Monkey frog | Phyllomedusa | Tiger-legged monkey frog | Tiger leg monkey frog
 - Waxy Monkey Frog — Phyllomedusa sauvagii
 - Giant Monkey Frog — Giant leaf frog | Kambo | Phyllomedusa bicolor | Kambo frog
 - Amazon Milk Frog — Milk frog | Mission golden-eyed tree frog | Trachycephalus resinifictrix
-- Foam-nest Frog — Grey foam-nest tree frog | Foam-nest tree frog | Chiromantis | Chiromantis xerampelina | Gray foam-nest tree frog
+- Foam-nest Frog — Grey foam-nest tree frog | Foam-nest tree frog | Chiromantis | Chiromantis xerampelina | Gray foam-nest tree frog | Bubble-nest frog
 - Tailed Frog — Coastal tailed frog | Ascaphus
 - Crab-eating Frog — Mangrove frog | Fejervarya cancrivora
 - Paradoxical Frog — Shrinking frog | Pseudis paradoxa
@@ -1790,6 +1790,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eryops
 - Diplocaulus
 - Ichthyostega
+- Burrowing frog — Burrowing frogs
 - Italian Crested Newt — Triturus carnifex
 - Danube Crested Newt — Triturus dobrogicus
 - Banded Newt — Ommatotriton
@@ -1804,7 +1805,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spectacled Salamander — Salamandrina
 - Lycian Salamander — Luschan's salamander | Lyciasalamandra
 - Hynobius — Asian salamander | Hynobiid | Korean salamander
-- Clouded Salamander — Aneides ferreus
+- Clouded Salamander — Aneides ferreus | Japanese clouded salamander | Hynobius nebulosus
 - Arboreal Salamander — Aneides lugubris
 - Wandering Salamander — Aneides vagrans
 - Jefferson Salamander — Ambystoma jeffersonianum
@@ -1855,7 +1856,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Helmeted Water Toad — Calyptocephalella | Calyptocephalella gayi
 - Black-legged Poison Frog — Phyllobates bicolor
 - Mimic Poison Frog — Ranitomeya imitator
-- Lemur Leaf Frog — Agalychnis lemur
+- Lemur Leaf Frog — Agalychnis lemur | Lemur frog
 - Crucifix Frog — Holy Cross toad | Notaden bennettii | Holy cross frog | Catholic frog | Crucifix toad
 - Sunset Frog — Spicospina flammocaerulea
 - Magnificent Tree Frog — Litoria splendida
@@ -1876,7 +1877,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Archey's Frog — Leiopelma archeyi
 - Hochstetter's Frog — Leiopelma hochstetteri
 - Hamilton's Frog — Maud Island frog | Leiopelma hamiltoni
-- Seychelles Frog — Gardiner's Seychelles frog | Sechellophryne gardineri | Sooglossus
+- Seychelles Frog — Gardiner's Seychelles frog | Sechellophryne gardineri | Sooglossus | Gardiner's frog
 - Ghost Frog — Table Mountain ghost frog | Heleophryne
 - Shovel-nosed Frog — Hemisus
 - Concave-eared Torrent Frog — Odorrana tormota | Amolops tormotus
@@ -1913,14 +1914,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arroyo Toad — Anaxyrus californicus
 - Guttural Toad — Sclerophrys gutturalis
 - Smoky Jungle Frog — Leptodactylus pentadactylus
-- Rococo Toad — Rhinella diptycha | Rhinella schneideri
+- Rococo Toad — Rhinella diptycha | Rhinella schneideri | Cururu toad
 - Gladiator Frog — Rosenberg's tree frog | Boana rosenbergi
 - Túngara Frog — Engystomops pustulosus
 - Polka-dot Tree Frog — Boana punctata | Hypsiboas punctatus
 - Dainty Green Tree Frog — Litoria gracilenta
 - Striped Marsh Frog — Limnodynastes peronii | Brown striped frog | Brown-striped marsh frog
 - Brown Tree Frog — Southern brown tree frog | Ewing's tree frog | Litoria ewingii | Whistling tree frog
-- Peron's Tree Frog — Emerald-spotted tree frog | Litoria peronii
+- Peron's Tree Frog — Emerald-spotted tree frog | Litoria peronii | Laughing tree frog
 - White-lipped Tree Frog — Giant tree frog | Litoria infrafrenata | Nyctimystes infrafrenatus
 - Seymouria
 - Andrias scheuchzeri — Homo diluvii testis
@@ -2008,8 +2009,50 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tasmanian Tree Frog — Burrows's tree frog | Litoria burrowsae
 - Alpine Tree Frog — Litoria verreauxii alpina
 - Trilling Frog — Neobatrachus centralis
-- Southern Day Frog — Mount Glorious day frog | Taudactylus diurnus
-- Kroombit Tinkerfrog — Taudactylus pleione
+- Southern Day Frog — Mount Glorious day frog | Taudactylus diurnus | Mount Glorious torrent frog
+- Kroombit Tinkerfrog — Taudactylus pleione | Tinker frog
+- Roth's tree frog — Litoria rothii
+- Great barred frog — Mixophyes fasciolatus
+- Fleay's barred frog — Mixophyes fleayi
+- Marbled frog — Limnodynastes convexiusculus
+- Bibron's toadlet — Pseudophryne bibronii
+- Waterfall frog — Litoria nannotis
+- Lesueur's frog — Lesueur's tree frog | Litoria lesueurii
+- Nursery frog — Cophixalus
+- Green-eyed tree frog — Litoria serrata
+- Shoemaker frog — Neobatrachus sutor
+- Australian red-eyed tree frog — Orange-eyed tree frog | Litoria chloris
+- Northern dwarf tree frog — Litoria bicolor
+- Wallum sedge frog — Litoria olongburensis
+- Cascade tree frog — Litoria pearsoniana
+- Verreaux's tree frog — Verreaux's frog | Litoria verreauxii
+- Jervis Bay tree frog — Litoria jervisiensis
+- Haswell's froglet — Paracrinia haswelli
+- Sloane's froglet — Crinia sloanei
+- Kuranda tree frog — Litoria myola
+- Lace-lid — Australian lace-lid | Litoria dayi
+- Mountain frog — Sphagnum frog | Philoria
+- Red-backed toadlet — Pseudophryne coriacea
+- Painted burrowing frog — Neobatrachus sudellae
+- Humming frog — Neobatrachus pelobatoides
+- Western spotted frog — Heleioporus albopunctatus
+- Quacking frog — Crinia georgiana
+- Hip pocket frog — Pouched frog | Assa darlingtoni
+- Eungella torrent frog — Eungella day frog | Taudactylus eungellensis
+- Mountain mist frog — Litoria nyakalensis
+- Dusky toadlet — Uperoleia fusca
+- Magnificent brood frog — Pseudophryne covacevichae
+- Bird-poop frog — Bird-dropping frog | Theloderma asperum
+- Bush frog — Bush frogs | Shrub frog | Shrub frogs
+- Italian cave salamander — Speleomantes italicus
+- Black-bellied salamander — Desmognathus quadramaculatus
+- Sagalla caecilian — Boulengerula niedeni
+- Koh Tao caecilian — Ichthyophis kohtaoensis
+- Anderson's salamander — Ambystoma andersoni
+- Bumblebee toad — Melanophryniscus
+- Hourglass tree frog — Hourglass frog | Dendropsophus ebraccatus
+- Mexican leaf frog — Pachymedusa dacnicolor
+- Splendid leaf frog — Cruziohyla calcarifer
 - Mini — Mini mum | Mini scule | Mini ature
 - Paedophryne amauensis — Paedophryne
 - Beelzebufo — Beelzebufo ampinga | Devil frog | Devil toad

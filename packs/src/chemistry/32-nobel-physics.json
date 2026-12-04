@@ -432,9 +432,18 @@
    "answer": "John Cockcroft",
    "aliases": [
     "Cockcroft",
-    "Sir John Cockcroft"
+    "Sir John Cockcroft",
+    "Cockcroft and Walton"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Cockcroft and Walton"
+     ],
+     "line": "Two laureates for the price of one. The deep files it under Cockcroft and lets Walton wait for another dive."
+    }
+   ]
   },
   {
    "answer": "Ernest Walton",
@@ -2030,7 +2039,9 @@
   {
    "answer": "Otto Hahn",
    "aliases": [
-    "Hahn"
+    "Hahn",
+    "Glenn Seaborg",
+    "Seaborg"
    ],
    "reason": "Won the chemistry prize, not physics."
   },
@@ -2090,7 +2101,8 @@
    "answer": "Jocelyn Bell Burnell",
    "aliases": [
     "Bell Burnell",
-    "Jocelyn Bell"
+    "Jocelyn Bell",
+    "Jocelyn"
    ],
    "reason": "Discovered pulsars as a student, but the 1974 prize went to two senior colleagues."
   },

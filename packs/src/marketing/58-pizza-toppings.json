@@ -268,6 +268,9 @@
     "Pork snag",
     "Snorker",
     "Mystery bag",
+    "Snagger",
+    "Pork and sage",
+    "Pork and sage sausage",
     "Frank",
     "Hot dog sausage",
     "Wiener",
@@ -292,6 +295,7 @@
     "White hot",
     "Saitenwürstchen",
     "Red frankfurt",
+    "Salchicha de Frankfurt",
     "Chouriço",
     "Mexican chorizo",
     "Spanish chorizo",
@@ -9016,7 +9020,8 @@
    "aliases": [
     "Brat",
     "Rostbratwurst",
-    "Brat sausage"
+    "Brat sausage",
+    "Braadworst"
    ]
   },
   {
@@ -9134,7 +9139,9 @@
     "Blodpølse",
     "Blodkorv",
     "Jelito",
-    "Bloedworst"
+    "Bloedworst",
+    "Prieta",
+    "Chilean blood sausage"
    ]
   },
   {
@@ -9237,7 +9244,10 @@
     "Meat-free sausage",
     "Plant-based sausage",
     "Meatless sausage",
-    "Quorn sausage"
+    "Quorn sausage",
+    "Tofu sausage",
+    "Tofu snag",
+    "Veggie snag"
    ]
   },
   {
@@ -9248,7 +9258,8 @@
     "Square slice",
     "Sliced sausage",
     "Lorne",
-    "Square slice sausage"
+    "Square slice sausage",
+    "Slicing sausage"
    ]
   },
   {
@@ -9268,7 +9279,9 @@
     "Lop cheung sausage",
     "Lạp xưởng sausage",
     "Xiang chang",
-    "Taiwanese sausage"
+    "Taiwanese sausage",
+    "Lup cheong",
+    "Lap cheong liver sausage"
    ]
   },
   {
@@ -9358,7 +9371,12 @@
   },
   {
    "answer": "Salchichón",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Salchichón de Vic",
+    "Longaniza de Vic",
+    "Llonganissa de Vic"
+   ]
   },
   {
    "answer": "Čevapi",
@@ -9442,7 +9460,9 @@
     "Red hots",
     "Louisiana hot link",
     "Red hot sausage",
-    "Red hots sausage"
+    "Red hots sausage",
+    "Texas hot link",
+    "Texas hot links"
    ]
   },
   {
@@ -9725,7 +9745,9 @@
    "aliases": [
     "Meat stick",
     "Twiggy stick",
-    "Twiggies"
+    "Twiggies",
+    "Snack stick",
+    "Jerky stick"
    ]
   },
   {
@@ -10088,7 +10110,8 @@
     "Naqaniq",
     "Makanek sausage",
     "Maqaniq sausage",
-    "Naqaniq sausage"
+    "Naqaniq sausage",
+    "Lebanese sausage"
    ]
   },
   {
@@ -10414,6 +10437,87 @@
    "tier": 5,
    "aliases": [
     "Bunnings sausage"
+   ]
+  },
+  {
+   "answer": "Yun chang",
+   "tier": 5,
+   "aliases": [
+    "Yun cheung",
+    "Liver lap cheong",
+    "Duck liver sausage",
+    "Chinese liver sausage"
+   ]
+  },
+  {
+   "answer": "Gloucester sausage",
+   "tier": 5,
+   "aliases": [
+    "Gloucester Old Spot sausage",
+    "Gloucestershire sausage"
+   ]
+  },
+  {
+   "answer": "Cambridge sausage",
+   "tier": 5,
+   "aliases": [
+    "Cambridge banger"
+   ]
+  },
+  {
+   "answer": "Jésus de Lyon",
+   "tier": 5
+  },
+  {
+   "answer": "Biroldo",
+   "tier": 5,
+   "aliases": [
+    "Biroldo di Garfagnana"
+   ]
+  },
+  {
+   "answer": "Lenkkimakkara",
+   "tier": 5,
+   "aliases": [
+    "Finnish ring sausage"
+   ]
+  },
+  {
+   "answer": "Knipp",
+   "tier": 5,
+   "aliases": [
+    "Bremer Knipp"
+   ]
+  },
+  {
+   "answer": "Bierschinken",
+   "tier": 5
+  },
+  {
+   "answer": "Extrawurst",
+   "tier": 5
+  },
+  {
+   "answer": "Chorizo de Pamplona",
+   "tier": 5,
+   "aliases": [
+    "Pamplona chorizo"
+   ]
+  },
+  {
+   "answer": "Chorizo verde",
+   "tier": 5,
+   "aliases": [
+    "Green chorizo",
+    "Chorizo de Toluca"
+   ]
+  },
+  {
+   "answer": "Mumbar",
+   "tier": 5,
+   "aliases": [
+    "Mombar",
+    "Mumbar dolması"
    ]
   },
   {

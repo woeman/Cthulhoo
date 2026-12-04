@@ -6,7 +6,7 @@ Rules: Any garment worn on the body, including underwear, outerwear, footwear an
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (506 answers)
+## Accepted now (513 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -29,8 +29,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blouse
 - Singlet — Tank top | Muscle top | Wifebeater
 - Leggings — Tights | Jeggings | Yoga pants
-- Boots — Boot | Ugg boots | Uggs | Gumboots | Wellies | Blundstones | Blunnies | Work boots | Steel caps | RM Williams | Wellington boots | Welly | Wellingtons | Rain boots | Rubber boots | Welly boots | Wellie boots | Galosh boots | Muck boots | Safety boots | Steel-toe boots | Rigger boots | Steel-toecap boots | Toetectors | Steelies | Work shoes | Steel-capped boots | Ugg | Ugh boots | Sheepskin boots | Ugg slippers
-- Thongs — Flip flops | Sandals | Sandal | Slides | Pluggers | Jandals | Double pluggers | Chappals | Chappal | Sandles | Hawaii chappals | Chanclas | Thong sandals | Rubber slippers | Hawaii slippers | Bathroom slippers | Rubber chappals | Slippahs | Tsinelas | Japanese slippers | Slops | Sliders | Pool slides | Slide sandals | Sliders sandals
+- Boots — Boot | Ugg boots | Uggs | Gumboots | Wellies | Blundstones | Blunnies | Work boots | Steel caps | RM Williams | Wellington boots | Welly | Wellingtons | Rain boots | Rubber boots | Welly boots | Wellie boots | Galosh boots | Muck boots | Gummies | Gummy boots | Safety boots | Steel-toe boots | Rigger boots | Steel-toecap boots | Toetectors | Steelies | Work shoes | Steel-capped boots | Ugg | Ugh boots | Sheepskin boots | Ugg slippers
+- Thongs — Flip flops | Sandals | Sandal | Slides | Pluggers | Jandals | Double pluggers | Chappals | Chappal | Sandles | Birkenstock sandals | Teva sandals | Hawaii chappals | Chanclas | Thong sandals | Rubber slippers | Hawaii slippers | Bathroom slippers | Rubber chappals | Slippahs | Tsinelas | Japanese slippers | Slops | Sliders | Pool slides | Slide sandals | Sliders sandals
 - Cardigan — Cardy | Cardie
 - Beanie — Beany | Woolly hat | Wooly hat | Knit cap | Watch cap | Toboggan | Stocking cap | Ski hat | Knit hat | Winter hat | Beanie hat | Tuque hat | Toboggan hat | Wool hat | Woollen hat | Ski cap | Sock hat | Slouchy beanie | Knitted hat | Bobble beanie | Bini | Beeny | Touque | Fisherman beanie | Docker hat | Docker beanie
 - Cap — Baseball cap | Snapback | Trucker cap | Ball cap | Fitted cap | Baseball | Dad hat | Dad cap | Strapback | Five-panel cap | Six-panel cap | Fitted hat | Baseball hat | Trucker hat | Trucker | Snapback cap | Snapback hat
@@ -143,7 +143,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Piupiu
 - Amauti
 - Mukluks — Mukluk | Mukluk boots
-- Kamik — Kamiks
+- Kamik — Kamiks | Kamiit
 - Gákti
 - Bunad
 - Folk costume
@@ -227,12 +227,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mary Janes — Mary Jane shoes | Bar shoes
 - Kitten heels
 - Ankle boots — Booties | Ankle booties
-- Chelsea boots — Chelseas | Chelsea | Elastic-sided boots | Elastic sides | Dealer boots
+- Chelsea boots — Chelseas | Chelsea | Elastic-sided boots | Elastic sides | Dealer boots | Stockman boots | Stockmans | Stockman's boots
 - Knee-high boots — Knee boots | Knee highs | Long boots | Tall boots
 - Combat boots — Army boots | Military boots | Jump boots | Assault boots | Tactical boots
 - Hiking boots — Walking boots | Hikers | Trekking boots | Hill boots | Hiking shoes | Hike shoes
 - Riding boots — Equestrian boots | Top boots | Field boots
-- Snow boots — Winter boots
+- Snow boots — Winter boots | Pac boots | Pac boot
 - Football boots — Soccer cleats | Cleats | Soccer boots | Footy boots | Studs | Football cleats | Baseball cleats
 - Running shoes — Running trainers | Running spikes
 - Ballet shoes — Ballet slippers
@@ -275,7 +275,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wingtips — Wingtip shoes
 - Steel toe caps — Steel-toe shoes | Safety shoes
 
-### Tier 5: expert (250)
+### Tier 5: expert (257)
 
 - Kepi — Kepi hat
 - Shako — Shako hat
@@ -448,7 +448,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Engineer boots
 - Platform boots
 - Duck boots — Bean boots
-- Bootees — Baby booties | Bootie | Bootee
+- Bootees — Baby booties | Bootie | Bootee | Baby shoes | Pram shoes
 - Clown shoes
 - Babouches — Moroccan slippers | Balgha | Babouche
 - Bunny slippers — Animal slippers
@@ -461,7 +461,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toe-post sandals — Toe-posts | Toe-loop sandals
 - Sport sandals — Hiking sandals | Walking sandals | Trekking sandals | Floaters
 - Light-up shoes — Light-up trainers | Light-up sneakers | Flashing trainers
-- Orthopaedic shoes — Orthopedic shoes | Surgical shoes | Surgical boots
+- Orthopaedic shoes — Orthopedic shoes | Surgical shoes | Surgical boots | Diabetic shoes
 - Barefoot shoes — Minimalist shoes | Five-finger shoes
 - Ghillies — Ghillie brogues | Gillies | Ghillie shoes
 - Clodhoppers — Clodhopper
@@ -477,7 +477,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Velcro shoes — Velcro trainers
 - Slouch boots
 - Dad shoes — Dad trainers | Dad sneakers | Chunky trainers | Chunky sneakers
-- Horsebit loafers — Bit loafers
+- Horsebit loafers — Bit loafers | Gucci loafers
 - Wholecut shoes — Wholecut | Wholecuts
 - Opera pumps — Opera slippers
 - D'Orsay pumps — D'Orsay shoes
@@ -524,6 +524,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tsarouhi — Tsarouchi
 - Soccus
 - Calcei — Calceus
+- Jungle boots — Jungle boot
+- Venetian loafers — Venetian loafer
+- Belgian loafers — Belgian shoes | Belgian loafer
+- Nalin — Nalins
+- Avarca — Abarca | Menorquinas | Menorquina | Avarcas
+- Haferlschuh — Haferl shoe | Haferlschuhe
+- Bundschuh
 - Caligae — Caliga | Caligula boots
 - Paduka — Padukas | Paadukas | Toe-knob sandals | Khadau | Khadaun
 - Poulaines — Poulaine | Crakows | Crakow | Cracowes | Krakows | Pike shoes

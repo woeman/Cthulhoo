@@ -539,6 +539,8 @@
     "Wellie boots",
     "Galosh boots",
     "Muck boots",
+    "Gummies",
+    "Gummy boots",
     "Safety boots",
     "Steel-toe boots",
     "Rigger boots",
@@ -567,6 +569,8 @@
     "Chappals",
     "Chappal",
     "Sandles",
+    "Birkenstock sandals",
+    "Teva sandals",
     "Hawaii chappals",
     "Chanclas",
     "Thong sandals",
@@ -1368,7 +1372,8 @@
    "answer": "Kamik",
    "tier": 4,
    "aliases": [
-    "Kamiks"
+    "Kamiks",
+    "Kamiit"
    ]
   },
   {
@@ -3119,7 +3124,10 @@
     "Chelsea",
     "Elastic-sided boots",
     "Elastic sides",
-    "Dealer boots"
+    "Dealer boots",
+    "Stockman boots",
+    "Stockmans",
+    "Stockman's boots"
    ]
   },
   {
@@ -3168,7 +3176,9 @@
    "answer": "Snow boots",
    "tier": 4,
    "aliases": [
-    "Winter boots"
+    "Winter boots",
+    "Pac boots",
+    "Pac boot"
    ]
   },
   {
@@ -3660,7 +3670,9 @@
    "aliases": [
     "Baby booties",
     "Bootie",
-    "Bootee"
+    "Bootee",
+    "Baby shoes",
+    "Pram shoes"
    ]
   },
   {
@@ -3764,7 +3776,8 @@
    "aliases": [
     "Orthopedic shoes",
     "Surgical shoes",
-    "Surgical boots"
+    "Surgical boots",
+    "Diabetic shoes"
    ]
   },
   {
@@ -3883,7 +3896,8 @@
    "answer": "Horsebit loafers",
    "tier": 5,
    "aliases": [
-    "Bit loafers"
+    "Bit loafers",
+    "Gucci loafers"
    ]
   },
   {
@@ -4190,6 +4204,57 @@
    "aliases": [
     "Calceus"
    ]
+  },
+  {
+   "answer": "Jungle boots",
+   "tier": 5,
+   "aliases": [
+    "Jungle boot"
+   ]
+  },
+  {
+   "answer": "Venetian loafers",
+   "tier": 5,
+   "aliases": [
+    "Venetian loafer"
+   ]
+  },
+  {
+   "answer": "Belgian loafers",
+   "tier": 5,
+   "aliases": [
+    "Belgian shoes",
+    "Belgian loafer"
+   ]
+  },
+  {
+   "answer": "Nalin",
+   "tier": 5,
+   "aliases": [
+    "Nalins"
+   ]
+  },
+  {
+   "answer": "Avarca",
+   "tier": 5,
+   "aliases": [
+    "Abarca",
+    "Menorquinas",
+    "Menorquina",
+    "Avarcas"
+   ]
+  },
+  {
+   "answer": "Haferlschuh",
+   "tier": 5,
+   "aliases": [
+    "Haferl shoe",
+    "Haferlschuhe"
+   ]
+  },
+  {
+   "answer": "Bundschuh",
+   "tier": 5
   },
   {
    "answer": "Caligae",

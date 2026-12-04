@@ -12,43 +12,91 @@
     "PRC",
     "Zhongguo",
     "Mainland China",
-    "Cathay"
+    "Cathay",
+    "Chinese"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Chinese"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Japan",
    "aliases": [
     "Nippon",
-    "Nihon"
+    "Nihon",
+    "Japanese",
+    "Empire of Japan",
+    "Imperial Japan"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Japanese"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "India",
    "aliases": [
     "Bharat",
     "Republic of India",
-    "Hindustan"
+    "Hindustan",
+    "Indian"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Indian"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Thailand",
    "aliases": [
     "Siam",
     "Kingdom of Thailand",
-    "Prathet Thai"
+    "Prathet Thai",
+    "Thai"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Thai"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Vietnam",
    "aliases": [
     "South Vietnam",
-    "North Vietnam"
+    "North Vietnam",
+    "Vietnamese",
+    "Socialist Republic of Vietnam"
    ],
-   "tier": 1
+   "tier": 1,
+   "lenient": [
+    {
+     "said": [
+      "Vietnamese"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "South Korea",
@@ -85,14 +133,16 @@
    "answer": "Philippines",
    "aliases": [
     "Pilipinas",
-    "Filipinas"
+    "Filipinas",
+    "Republic of the Philippines"
    ],
    "tier": 1
   },
   {
    "answer": "Pakistan",
    "aliases": [
-    "Islamic Republic of Pakistan"
+    "Islamic Republic of Pakistan",
+    "West Pakistan"
    ],
    "tier": 1
   },
@@ -137,9 +187,18 @@
    "answer": "Iran",
    "aliases": [
     "Persia",
-    "Islamic Republic of Iran"
+    "Islamic Republic of Iran",
+    "Iranian"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Iranian"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Iraq",
@@ -152,9 +211,18 @@
   {
    "answer": "Afghanistan",
    "aliases": [
-    "Islamic Emirate of Afghanistan"
+    "Islamic Emirate of Afghanistan",
+    "Afghan"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Afghan"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Saudi Arabia",
@@ -167,12 +235,16 @@
   },
   {
    "answer": "Nepal",
+   "aliases": [
+    "Federal Democratic Republic of Nepal"
+   ],
    "tier": 2
   },
   {
    "answer": "Sri Lanka",
    "aliases": [
-    "Ceylon"
+    "Ceylon",
+    "Democratic Socialist Republic of Sri Lanka"
    ],
    "tier": 2
   },
@@ -180,7 +252,8 @@
    "answer": "Bangladesh",
    "aliases": [
     "East Pakistan",
-    "East Bengal"
+    "East Bengal",
+    "People's Republic of Bangladesh"
    ],
    "tier": 2
   },
@@ -208,9 +281,18 @@
     "Republic of China",
     "ROC",
     "Formosa",
-    "Chinese Taipei"
+    "Chinese Taipei",
+    "Taiwanese"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Taiwanese"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Israel",
@@ -223,17 +305,36 @@
    "answer": "Turkey",
    "aliases": [
     "Türkiye",
-    "Republic of Türkiye"
+    "Republic of Türkiye",
+    "Turkish"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Turkish"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Myanmar",
    "aliases": [
     "Burma",
-    "Republic of the Union of Myanmar"
+    "Republic of the Union of Myanmar",
+    "Burmese",
+    "Union of Myanmar"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Burmese"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Laos",
@@ -250,9 +351,18 @@
     "UAE",
     "Emirates",
     "Trucial States",
-    "Arab Emirates"
+    "Arab Emirates",
+    "Emirati"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Emirati"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Qatar",
@@ -276,45 +386,93 @@
     "Palestinian Territories",
     "West Bank",
     "Gaza",
-    "Gaza Strip"
+    "Gaza Strip",
+    "Palestinian"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Palestinian"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Kazakhstan",
    "aliases": [
     "Kazakstan",
-    "Qazaqstan"
+    "Qazaqstan",
+    "Kazakh",
+    "Republic of Kazakhstan"
    ],
    "tier": 3,
-   "lore": "A sliver of it, west of the Ural River, is usually counted as Europe."
+   "lore": "A sliver of it, west of the Ural River, is usually counted as Europe.",
+   "lenient": [
+    {
+     "said": [
+      "Kazakh"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Uzbekistan",
    "aliases": [
-    "O'zbekiston"
+    "O'zbekiston",
+    "Uzbek",
+    "Republic of Uzbekistan"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Uzbek"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Jordan",
    "aliases": [
     "Hashemite Kingdom of Jordan",
-    "Transjordan"
+    "Transjordan",
+    "Jordanian"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Jordanian"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Lebanon",
    "aliases": [
-    "Lebanese Republic"
+    "Lebanese Republic",
+    "Lebanese"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Lebanese"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Kuwait",
    "aliases": [
-    "State of Kuwait"
+    "State of Kuwait",
+    "Koweit"
    ],
    "tier": 3
   },
@@ -339,18 +497,37 @@
    "answer": "Bhutan",
    "aliases": [
     "Druk Yul",
-    "Kingdom of Bhutan"
+    "Kingdom of Bhutan",
+    "Bhutanese"
    ],
    "tier": 3,
-   "lore": "Measures its progress by Gross National Happiness as well as money."
+   "lore": "Measures its progress by Gross National Happiness as well as money.",
+   "lenient": [
+    {
+     "said": [
+      "Bhutanese"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Maldives",
    "aliases": [
-    "Maldive Islands"
+    "Maldive Islands",
+    "Maldivian",
+    "Republic of Maldives"
    ],
    "tier": 3,
-   "lore": "The lowest-lying country in the world: its average ground level is about 1.5 m above the sea."
+   "lore": "The lowest-lying country in the world: its average ground level is about 1.5 m above the sea.",
+   "lenient": [
+    {
+     "said": [
+      "Maldivian"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Georgia",
@@ -363,9 +540,19 @@
    "answer": "Tajikistan",
    "aliases": [
     "Tadjikistan",
-    "Tadzhikistan"
+    "Tadzhikistan",
+    "Tajik",
+    "Republic of Tajikistan"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Tajik"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Kyrgyzstan",
@@ -373,24 +560,51 @@
     "Kirghizia",
     "Kyrgyz Republic",
     "Kirgizstan",
-    "Kyrgyzia"
+    "Kyrgyzia",
+    "Kyrgyz"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Kyrgyz"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Turkmenistan",
    "aliases": [
-    "Turkmenia"
+    "Turkmenia",
+    "Turkmen"
    ],
-   "tier": 4
+   "tier": 4,
+   "lenient": [
+    {
+     "said": [
+      "Turkmen"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Brunei",
    "aliases": [
-    "Brunei Darussalam"
+    "Brunei Darussalam",
+    "Bruneian"
    ],
    "tier": 4,
-   "lore": "Ruled by the same sultan since 1967."
+   "lore": "Ruled by the same sultan since 1967.",
+   "lenient": [
+    {
+     "said": [
+      "Bruneian"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   },
   {
    "answer": "Bahrain",
@@ -403,14 +617,16 @@
   {
    "answer": "Armenia",
    "aliases": [
-    "Hayastan"
+    "Hayastan",
+    "Republic of Armenia"
    ],
    "tier": 4
   },
   {
    "answer": "Azerbaijan",
    "aliases": [
-    "Azerbaidzhan"
+    "Azerbaidzhan",
+    "Republic of Azerbaijan"
    ],
    "tier": 4
   },
@@ -444,10 +660,19 @@
    "answer": "Cyprus",
    "aliases": [
     "Kypros",
-    "Republic of Cyprus"
+    "Republic of Cyprus",
+    "Cypriot"
    ],
    "tier": 6,
-   "lore": "A member of the European Union, but the island lies in Asian waters, south of Turkey."
+   "lore": "A member of the European Union, but the island lies in Asian waters, south of Turkey.",
+   "lenient": [
+    {
+     "said": [
+      "Cypriot"
+     ],
+     "line": "That's the people, not the place. The deep knows which country you mean."
+    }
+   ]
   }
  ],
  "traps": [
@@ -464,6 +689,9 @@
   },
   {
    "answer": "Tibet",
+   "aliases": [
+    "Xinjiang"
+   ],
    "reason": "A region of China, not a sovereign state."
   },
   {
@@ -503,6 +731,10 @@
   },
   {
    "answer": "Siberia",
+   "aliases": [
+    "Sakhalin",
+    "Kamchatka"
+   ],
    "reason": "The Asian part of Russia, not a country of its own."
   },
   {
@@ -605,6 +837,9 @@
   },
   {
    "answer": "South Ossetia",
+   "aliases": [
+    "Ossetia"
+   ],
    "reason": "A breakaway region, recognised by only a handful of countries."
   },
   {
@@ -619,7 +854,8 @@
   {
    "answer": "Soviet Union",
    "aliases": [
-    "USSR"
+    "USSR",
+    "Soviet Russia"
    ],
    "reason": "Gone since 1991. Its Asian republics are countries now, though."
   },
@@ -779,7 +1015,8 @@
     "Shenzhen",
     "Guangzhou",
     "Canton",
-    "Hiroshima"
+    "Hiroshima",
+    "Hyderabad"
    ],
    "reason": "A city, not a country. Name the country it's in."
   },
@@ -804,9 +1041,98 @@
     "Cook Islands",
     "French Polynesia",
     "Tahiti",
-    "Hawaii"
+    "Hawaii",
+    "Kingdom of Hawaii"
    ],
    "reason": "In the Pacific, which counts as Oceania rather than Asia."
+  },
+  {
+   "answer": "Mughal Empire",
+   "aliases": [
+    "Champa",
+    "Babylonia",
+    "Sumer",
+    "Phoenicia",
+    "Mongol Empire",
+    "Qing dynasty",
+    "Ming dynasty"
+   ],
+   "reason": "An ancient kingdom or empire, long gone. Name the country there today."
+  },
+  {
+   "answer": "Tannu Tuva",
+   "reason": "A small state that Moscow swallowed in 1944. Today it is Tuva, a republic of Russia."
+  },
+  {
+   "answer": "Manchukuo",
+   "reason": "Japan's puppet state in Manchuria from 1932 to 1945, gone with the war."
+  },
+  {
+   "answer": "Ryukyu Kingdom",
+   "aliases": [
+    "Ryukyu",
+    "Ryukyu Islands",
+    "Ryukyus"
+   ],
+   "reason": "An island kingdom that Japan took in 1879. It is Okinawa now."
+  },
+  {
+   "answer": "Chechnya",
+   "aliases": [
+    "Dagestan",
+    "Yakutia",
+    "Buryatia",
+    "Tatarstan"
+   ],
+   "reason": "A republic within Russia, not a country of its own."
+  },
+  {
+   "answer": "Balochistan",
+   "aliases": [
+    "Baluchistan"
+   ],
+   "reason": "A region split between Pakistan, Iran and Afghanistan."
+  },
+  {
+   "answer": "Nagaland",
+   "aliases": [
+    "Kerala",
+    "Rajasthan",
+    "Uttar Pradesh",
+    "Tamil Nadu",
+    "Gujarat",
+    "Manipur",
+    "Mizoram",
+    "Ladakh"
+   ],
+   "reason": "A state of India, not a country of its own."
+  },
+  {
+   "answer": "Nakhchivan",
+   "aliases": [
+    "Nakhichevan"
+   ],
+   "reason": "A self-governing exclave in the Caucasus, cut off from the bigger country it belongs to."
+  },
+  {
+   "answer": "Adjara",
+   "aliases": [
+    "Ajaria"
+   ],
+   "reason": "A self-governing region on the Black Sea coast, part of a bigger country."
+  },
+  {
+   "answer": "England",
+   "aliases": [
+    "Great Britain",
+    "Britain",
+    "United Kingdom"
+   ],
+   "reason": "Europe, not Asia. The deep wants the other end of the world."
+  },
+  {
+   "answer": "Antarctica",
+   "reason": "A continent of ice at the bottom of the world, not in Asia."
   }
  ],
  "decoys": [

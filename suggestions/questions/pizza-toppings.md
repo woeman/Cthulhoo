@@ -6,7 +6,7 @@ Rules: Anything commonly put on a pizza as a topping, sauce or cheese, anywhere 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1501 answers)
+## Accepted now (1513 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bacon — Rasher | Bacon bits | Streaky bacon | Pancetta | Speck | Guanciale
 - Onion — Onions | Red onion | Spanish onion | Caramelised onion | Caramelized onion | Spring onion | Shallots | Shallot | Scallion | White onion | Yellow onion | Brown onion | Sweet onion | Vidalia onion | Pearl onion | Pickling onion | Silverskin onion | Bermuda onion | Cipollini | Pyaz | Pyaaz | Green onion | Welsh onion | Salad onion | Escallion | Bunching onion | Echalion | Banana shallot | Eschalot | French shallot | Thai shallot
 - Capsicum — Peppers | Pepper | Bell pepper | Bell peppers | Green pepper | Red pepper | Green capsicum | Red capsicum | Roasted capsicum | Roasted peppers | Peperoni peppers | Paprika pepper | Black pepper | Peppercorn | White pepper | Green peppercorn | Ground Pepper | Peppercorns | Kali mirch | Tellicherry pepper | Kampot pepper | Pimienta | Sweet pepper | Pimiento | Pimento | Padrón pepper | Padron peppers | Shishito | Shishito pepper | Romano pepper | Ramiro pepper | Banana pepper | Yellow pepper | Orange pepper | Yellow capsicum
-- Sausage — Italian sausage | Sausages | Pork sausage | Salsiccia | Cabanossi | Kabana | Chorizo | Nduja | Hot dog | Frankfurter | Frankfurt | Sausage meat | Banger | British banger | Pork banger | Snag | Pork | Pork snag | Snorker | Mystery bag | Frank | Hot dog sausage | Wiener | Weiner | Wienerwurst | Wiener Würstchen | Frankfurter Würstchen | Weenie | Frankfurter sausage | Frank sausage | Wiener sausage | Weiner sausage | Wiener Würstchen sausage | Frankfurter Würstchen sausage | Weenie sausage | Saucisse de Francfort | Parówki | Sosiski | Párky | Párek | Nakki | White hot | Saitenwürstchen | Red frankfurt | Chouriço | Mexican chorizo | Spanish chorizo | Chorizo sausage | Chouriço sausage | Mexican chorizo sausage | Spanish chorizo sausage | Chorizo de Bilbao | Chorizo criollo | Sweet Italian sausage | Hot Italian sausage | Italian | Hot sausage | Sweet Italian | Hot Italian | Mild Italian sausage | Kabanos | Kabanosy | Kabanossi | Cabanos | Kabanos sausage | Kabanosy sausage | Cabanossi sausage | Kabanossi sausage | Cabanos sausage | Cabana | Kabana sausage | Cabana sausage | Ndugghia | 'Nduja sausage | Ndugghia sausage
+- Sausage — Italian sausage | Sausages | Pork sausage | Salsiccia | Cabanossi | Kabana | Chorizo | Nduja | Hot dog | Frankfurter | Frankfurt | Sausage meat | Banger | British banger | Pork banger | Snag | Pork | Pork snag | Snorker | Mystery bag | Snagger | Pork and sage | Pork and sage sausage | Frank | Hot dog sausage | Wiener | Weiner | Wienerwurst | Wiener Würstchen | Frankfurter Würstchen | Weenie | Frankfurter sausage | Frank sausage | Wiener sausage | Weiner sausage | Wiener Würstchen sausage | Frankfurter Würstchen sausage | Weenie sausage | Saucisse de Francfort | Parówki | Sosiski | Párky | Párek | Nakki | White hot | Saitenwürstchen | Red frankfurt | Salchicha de Frankfurt | Chouriço | Mexican chorizo | Spanish chorizo | Chorizo sausage | Chouriço sausage | Mexican chorizo sausage | Spanish chorizo sausage | Chorizo de Bilbao | Chorizo criollo | Sweet Italian sausage | Hot Italian sausage | Italian | Hot sausage | Sweet Italian | Hot Italian | Mild Italian sausage | Kabanos | Kabanosy | Kabanossi | Cabanos | Kabanos sausage | Kabanosy sausage | Cabanossi sausage | Kabanossi sausage | Cabanos sausage | Cabana | Kabana sausage | Cabana sausage | Ndugghia | 'Nduja sausage | Ndugghia sausage
 - Chicken — BBQ chicken | Barbecue chicken | Grilled chicken | Roast chicken | Tandoori chicken | Peri peri chicken | Chook | Satay chicken | Chicken breast | Butter chicken | Chicken sausage | Chicken banger | Chicken apple sausage | Chicken snag
 - Salami — Salame | Hot salami | Mild salami | Sopressa | Soppressata | Sopressata | Calabrese | Spicy salami | Genoa salami | Milano salami | Salame Milano | Napoli salami | Hungarian salami | Danish salami | Salame Felino | Salami sausage | Salame sausage | Genoa salami sausage | Milano salami sausage | Salame Milano sausage | Napoli salami sausage | Hungarian salami sausage | Danish salami sausage | Salame Felino sausage | Hard salami | Genoa | Cotto salami | Soppressa | Soppressata sausage | Sopressata sausage | Soppressa sausage | Sopressa sausage
 - Anchovies — Anchovy | Anchovie | Anchovys | Acciughe | Alici
@@ -422,7 +422,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Onion powder — Onion flakes | Dried onion | Onion granules
 - Italian seasoning
 - Chamomile — Camomile
-- Bratwurst — Brat | Rostbratwurst | Brat sausage
+- Bratwurst — Brat | Rostbratwurst | Brat sausage | Braadworst
 - Cumberland sausage — Cumberland | Cumberland ring | Cumberland coil | Cumberland ring sausage | Cumberland coil sausage
 - Lincolnshire sausage — Lincolnshire
 - Chipolata — Cipollata | Chipolata sausage | Cipollata sausage
@@ -433,7 +433,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toulouse sausage — Saucisse de Toulouse | Toulouse
 - Merguez — Merguez sausage
 - Andouille — Andouille de Guémené | Andouille de Vire | Andouille sausage | Andouille de Guémené sausage | Andouille de Vire sausage
-- Blood sausage — Blutwurst | Blodpølse | Blodkorv | Jelito | Bloedworst
+- Blood sausage — Blutwurst | Blodpølse | Blodkorv | Jelito | Bloedworst | Prieta | Chilean blood sausage
 - Breakfast sausage — Breakfast links | Link sausage | Sausage links | Sausage patty | Country sausage | Breakfast
 - Saucisson — Saucisson sec | Saucisson de Lyon | Dry sausage
 - Liverwurst — Leberwurst | Liver sausage
@@ -444,9 +444,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Morcilla — Morcela | Morcilla de Burgos | Morcilla sausage | Morcela sausage | Morcilla de Burgos sausage
 - Vienna sausage — Vienna | Viennas | Viennas sausage
 - Smoked sausage — Smokie | Smoked links | Smoky | Smokey
-- Vegetarian sausage — Veggie sausage | Vegan sausage | Meat-free sausage | Plant-based sausage | Meatless sausage | Quorn sausage
-- Lorne sausage — Square sausage | Square slice | Sliced sausage | Lorne | Square slice sausage
-- Lap cheong — Lap chong | Lap chang | Lap cheung | Lop cheung | Chinese sausage | Lạp xưởng | Lap cheong sausage | Lap chong sausage | Lap chang sausage | Lap cheung sausage | Lop cheung sausage | Lạp xưởng sausage | Xiang chang | Taiwanese sausage
+- Vegetarian sausage — Veggie sausage | Vegan sausage | Meat-free sausage | Plant-based sausage | Meatless sausage | Quorn sausage | Tofu sausage | Tofu snag | Veggie snag
+- Lorne sausage — Square sausage | Square slice | Sliced sausage | Lorne | Square slice sausage | Slicing sausage
+- Lap cheong — Lap chong | Lap chang | Lap cheung | Lop cheung | Chinese sausage | Lạp xưởng | Lap cheong sausage | Lap chong sausage | Lap chang sausage | Lap cheung sausage | Lop cheung sausage | Lạp xưởng sausage | Xiang chang | Taiwanese sausage | Lup cheong | Lap cheong liver sausage
 - Linguiça — Linguiça sausage | Linguiça toscana
 - Boudin — Cajun boudin | Boudin sausage | Cajun boudin sausage
 - Boudin noir — Boudin noir sausage
@@ -456,7 +456,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fuet — Fuet sausage
 - Sobrasada — Sobrassada | Sobrasada sausage | Sobrassada sausage
 - Longaniza — Longanisa | Longganisa | Filipino longganisa | Longaniza sausage | Longanisa sausage | Longganisa sausage | Filipino longganisa sausage | Vigan longganisa | Lucban longganisa | Skinless longganisa
-- Salchichón
+- Salchichón — Salchichón de Vic | Longaniza de Vic | Llonganissa de Vic
 - Čevapi — Ćevapčići | Chevapi | Čevapi sausage | Ćevapčići sausage | Chevapi sausage
 - Thüringer — Thüringer Rostbratwurst | Thüringer bratwurst | Thuringian sausage | Thüringer sausage
 - Nürnberger — Nürnberger Rostbratwurst | Nürnberger bratwurst | Nuremberg sausage | Nuremberger | Nürnberger sausage | Nuremberger sausage
@@ -465,7 +465,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Andouillette — Andouillette sausage | Tripe sausage
 - Cervelat — Cervelas | Servelat | Zervelat | Cervelat sausage | Cervelas sausage | Servelat sausage | Zervelat sausage
 - Braunschweiger — Braunschweiger sausage
-- Hot links — Hot link | Red hot | Red hots | Louisiana hot link | Red hot sausage | Red hots sausage
+- Hot links — Hot link | Red hot | Red hots | Louisiana hot link | Red hot sausage | Red hots sausage | Texas hot link | Texas hot links
 - Glamorgan sausage — Selsig Morgannwg | Glamorgan | Selsig Morgannwg sausage
 - Kransky — Kranjska klobasa | Krainer | Carniolan sausage | Kransky sausage | Kranjska klobasa sausage | Krainer sausage | Kransky dog
 - Chistorra — Txistorra | Chistorra sausage | Txistorra sausage
@@ -508,7 +508,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cress — Garden cress | Land cress | Upland cress | Mustard and cress | Peppercress
 - Horseradish root
 
-### Tier 5: expert (1012)
+### Tier 5: expert (1024)
 
 - Caviar
 - Gold leaf
@@ -1285,7 +1285,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fleischwurst — Lyoner | Lyoner sausage
 - Käsekrainer — Cheese sausage | Cheese-filled sausage | Käsekrainer sausage | Cheese kransky | Cheesy kransky | Cheese kranski | Cheese snag
 - Krakowska — Krakauer | Kiełbasa krakowska | Krakowska sausage | Krakauer sausage
-- Beef stick — Meat stick | Twiggy stick | Twiggies
+- Beef stick — Meat stick | Twiggy stick | Twiggies | Snack stick | Jerky stick
 - Goan sausage — Goan chorizo | Chouriço de Goa | Goan | Goan chorizo sausage | Chouriço de Goa sausage
 - Moronga — Rellena | Moronga sausage | Rellena sausage
 - Kishka — Kishke | Stuffed derma | Kishka sausage | Kishke sausage
@@ -1333,7 +1333,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jitrnice — Jaternice | Jitrnice sausage | Jaternice sausage
 - Doktorskaya — Doctor's sausage | Doktorskaya kolbasa | Doktorskaya sausage
 - Skilandis — Kindziukas | Skilandis sausage | Kindziukas sausage
-- Makanek — Maqaniq | Naqaniq | Makanek sausage | Maqaniq sausage | Naqaniq sausage
+- Makanek — Maqaniq | Naqaniq | Makanek sausage | Maqaniq sausage | Naqaniq sausage | Lebanese sausage
 - Falukorv — Falu sausage
 - Prinskorv
 - Isterband — Isterband sausage
@@ -1378,6 +1378,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sremska — Sremska kobasica
 - Democracy sausage — Democracy snag | Election sausage | Election day sausage | Polling booth sausage
 - Bunnings snag — Bunnings sausage
+- Yun chang — Yun cheung | Liver lap cheong | Duck liver sausage | Chinese liver sausage
+- Gloucester sausage — Gloucester Old Spot sausage | Gloucestershire sausage
+- Cambridge sausage — Cambridge banger
+- Jésus de Lyon
+- Biroldo — Biroldo di Garfagnana
+- Lenkkimakkara — Finnish ring sausage
+- Knipp — Bremer Knipp
+- Bierschinken
+- Extrawurst
+- Chorizo de Pamplona — Pamplona chorizo
+- Chorizo verde — Green chorizo | Chorizo de Toluca
+- Mumbar — Mombar | Mumbar dolması
 - Lucanica — Lucanica di Picerno | Lucanica sausage | Lucanica di Picerno sausage
 - Sundae — Soondae | Korean blood sausage | Sundae sausage | Soondae sausage
 - Taro — Dasheen | Eddoe | Kalo | Arbi | Colocasia | Cocoyam

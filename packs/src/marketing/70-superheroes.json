@@ -797,6 +797,9 @@
   },
   {
    "answer": "Booster Gold",
+   "aliases": [
+    "Booster"
+   ],
    "tier": 3
   },
   {
@@ -1247,7 +1250,8 @@
   {
    "answer": "Steel",
    "aliases": [
-    "John Henry Irons"
+    "John Henry Irons",
+    "Steel John Henry Irons"
    ],
    "tier": 3
   },
@@ -2175,6 +2179,16 @@
   {
    "answer": "Shaktimaan",
    "tier": 4
+  },
+  {
+   "answer": "Gatchaman",
+   "aliases": [
+    "Ken the Eagle",
+    "Ken Washio",
+    "Mark (Battle of the Planets)"
+   ],
+   "tier": 4,
+   "lore": "Ken the Eagle, leader of Japan's Science Ninja Team Gatchaman, called Mark in Battle of the Planets."
   },
   {
    "answer": "Mirage",
@@ -4355,6 +4369,108 @@
    "tier": 5
   },
   {
+   "answer": "Anti-Venom",
+   "tier": 5,
+   "lore": "Eddie Brock reborn with a white symbiote that heals and burns away poisons, Spider-Man's ally for a while."
+  },
+  {
+   "answer": "Darkhawk",
+   "tier": 5,
+   "lore": "Marvel's teenage hero of 1991, who swaps bodies with a hawk-winged android by touching an amulet."
+  },
+  {
+   "answer": "Sleepwalker",
+   "tier": 5,
+   "lore": "A Marvel hero from the Mindscape, trapped in a sleeping student's mind and freed whenever he dozes."
+  },
+  {
+   "answer": "Hardware",
+   "aliases": [
+    "Curtis Metcalf"
+   ],
+   "tier": 5,
+   "lore": "Milestone Comics' young inventor in a suit of armour of his own making."
+  },
+  {
+   "answer": "Lightray",
+   "tier": 5,
+   "lore": "The brightest and fastest of Jack Kirby's New Gods of New Genesis."
+  },
+  {
+   "answer": "Black Orchid",
+   "tier": 5,
+   "lore": "DC's mysterious purple-clad heroine who can fly and take any shape."
+  },
+  {
+   "answer": "Rima the Jungle Girl",
+   "tier": 5,
+   "lore": "A jungle heroine of DC's comics and the Super Friends cartoon, who speaks with animals."
+  },
+  {
+   "answer": "Wonder Dog",
+   "tier": 5,
+   "lore": "The Super Friends' first dog, who helped Wendy and Marvin in the 1970s cartoon."
+  },
+  {
+   "answer": "Tempest",
+   "aliases": [
+    "Aqualad II"
+   ],
+   "tier": 5,
+   "lore": "Garth of Atlantis, the first Aqualad, who grew up into the sorcerer-hero Tempest."
+  },
+  {
+   "answer": "Aquagirl",
+   "tier": 5,
+   "lore": "One of Aquaman's young partners from the seas."
+  },
+  {
+   "answer": "Captain Universe",
+   "aliases": [
+    "Uni-Power"
+   ],
+   "tier": 5,
+   "lore": "A cosmic power that turns whoever it chooses into a hero for as long as Earth needs one."
+  },
+  {
+   "answer": "Shanna the She-Devil",
+   "aliases": [
+    "Shanna",
+    "Shanna O'Hara"
+   ],
+   "tier": 5,
+   "lore": "Marvel's jungle heroine of the Savage Land, a vet with a knife and two leopards."
+  },
+  {
+   "answer": "Cutie Honey",
+   "aliases": [
+    "Honey Kisaragi"
+   ],
+   "tier": 5,
+   "lore": "Go Nagai's android heroine of 1973, who changes into a new form at the cry of 'Honey Flash!'"
+  },
+  {
+   "answer": "Kikaider",
+   "aliases": [
+    "Android Kikaider"
+   ],
+   "tier": 5,
+   "lore": "Shotaro Ishinomori's red-and-blue android hero of Japanese television in 1972."
+  },
+  {
+   "answer": "Atomic Betty",
+   "tier": 5,
+   "lore": "A Canadian cartoon schoolgirl who saves the galaxy in her spare time."
+  },
+  {
+   "answer": "Hughie Campbell",
+   "aliases": [
+    "Hughie"
+   ],
+   "tier": 5,
+   "lore": "The Boys' everyman, who took Temp V and got powers of his own for a while."
+  },
+  {
    "answer": "Matter-Eater Lad",
    "aliases": [
     "Tenzil Kem"
@@ -4569,7 +4685,9 @@
     "Lara Croft",
     "Tarzan",
     "Conan the Barbarian",
-    "Conan"
+    "Conan",
+    "Speed Racer",
+    "Racer X"
    ],
    "reason": "An adventurer, not a superhero."
   },
@@ -4714,7 +4832,9 @@
     "West Coast Avengers",
     "Secret Avengers",
     "Paw Patrol",
-    "Mighty Pups"
+    "Mighty Pups",
+    "Battle of the Planets",
+    "Science Ninja Team Gatchaman"
    ],
    "reason": "A whole team. Name one of its members."
   },
@@ -4833,6 +4953,10 @@
     "Zelda"
    ],
    "reason": "A video game hero, but no superhero, whatever the mushrooms do."
+  },
+  {
+   "answer": "Amanda Waller",
+   "reason": "The Suicide Squad's ruthless boss, with no powers and no cape. Not a hero."
   }
  ],
  "section": "Brands"

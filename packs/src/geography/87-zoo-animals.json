@@ -630,9 +630,15 @@
     "Ajolote",
     "Ambystoma mexicanum",
     "Axolotl salamander",
+    "Leucistic axolotl",
+    "Pink axolotl",
+    "Golden axolotl",
+    "Wild-type axolotl",
+    "Wild axolotl",
     "Tree toad",
     "Hylid",
     "Hyla",
+    "Hylidae",
     "Poison arrow frog",
     "Dart frog",
     "Poison frog",
@@ -10061,7 +10067,8 @@
     "True toad",
     "Bufonid",
     "Bufo",
-    "Hoptoad"
+    "Hoptoad",
+    "Bufonidae"
    ]
   },
   {
@@ -10552,7 +10559,8 @@
    "aliases": [
     "Common midwife toad",
     "Alytes",
-    "Alytes obstetricans"
+    "Alytes obstetricans",
+    "Midwife"
    ]
   },
   {
@@ -10824,7 +10832,8 @@
     "Titicaca water frog",
     "Scrotum frog",
     "Telmatobius culeus",
-    "Telmatobius"
+    "Telmatobius",
+    "Lake Titicaca frog"
    ]
   },
   {
@@ -10907,7 +10916,8 @@
    "tier": 5,
    "aliases": [
     "Emperor spotted newt",
-    "Neurergus kaiseri"
+    "Neurergus kaiseri",
+    "Luristan newt"
    ]
   },
   {
@@ -11028,7 +11038,8 @@
    "tier": 5,
    "aliases": [
     "Dermophis mexicanus",
-    "Dermophis"
+    "Dermophis",
+    "Mexican caecilian"
    ]
   },
   {
@@ -11122,7 +11133,8 @@
    "answer": "Kihansi Spray Toad",
    "tier": 5,
    "aliases": [
-    "Nectophrynoides asperginis"
+    "Nectophrynoides asperginis",
+    "Spray toad"
    ]
   },
   {
@@ -11185,7 +11197,9 @@
     "Pobblebonk",
     "Eastern banjo frog",
     "Limnodynastes dumerilii",
-    "Northern banjo frog"
+    "Northern banjo frog",
+    "Pobblebonk frog",
+    "Pobblebonks"
    ]
   },
   {
@@ -11236,7 +11250,9 @@
    "tier": 5,
    "aliases": [
     "Monkey frog",
-    "Phyllomedusa"
+    "Phyllomedusa",
+    "Tiger-legged monkey frog",
+    "Tiger leg monkey frog"
    ]
   },
   {
@@ -11273,7 +11289,8 @@
     "Foam-nest tree frog",
     "Chiromantis",
     "Chiromantis xerampelina",
-    "Gray foam-nest tree frog"
+    "Gray foam-nest tree frog",
+    "Bubble-nest frog"
    ]
   },
   {
@@ -11412,6 +11429,13 @@
    "tier": 5
   },
   {
+   "answer": "Burrowing frog",
+   "tier": 5,
+   "aliases": [
+    "Burrowing frogs"
+   ]
+  },
+  {
    "answer": "Italian Crested Newt",
    "tier": 5,
    "aliases": [
@@ -11518,7 +11542,9 @@
    "answer": "Clouded Salamander",
    "tier": 5,
    "aliases": [
-    "Aneides ferreus"
+    "Aneides ferreus",
+    "Japanese clouded salamander",
+    "Hynobius nebulosus"
    ]
   },
   {
@@ -11879,7 +11905,8 @@
    "answer": "Lemur Leaf Frog",
    "tier": 5,
    "aliases": [
-    "Agalychnis lemur"
+    "Agalychnis lemur",
+    "Lemur frog"
    ]
   },
   {
@@ -12039,7 +12066,8 @@
    "aliases": [
     "Gardiner's Seychelles frog",
     "Sechellophryne gardineri",
-    "Sooglossus"
+    "Sooglossus",
+    "Gardiner's frog"
    ]
   },
   {
@@ -12293,7 +12321,8 @@
    "tier": 5,
    "aliases": [
     "Rhinella diptycha",
-    "Rhinella schneideri"
+    "Rhinella schneideri",
+    "Cururu toad"
    ]
   },
   {
@@ -12350,7 +12379,8 @@
    "tier": 5,
    "aliases": [
     "Emerald-spotted tree frog",
-    "Litoria peronii"
+    "Litoria peronii",
+    "Laughing tree frog"
    ]
   },
   {
@@ -12939,14 +12969,321 @@
    "tier": 5,
    "aliases": [
     "Mount Glorious day frog",
-    "Taudactylus diurnus"
+    "Taudactylus diurnus",
+    "Mount Glorious torrent frog"
    ]
   },
   {
    "answer": "Kroombit Tinkerfrog",
    "tier": 5,
    "aliases": [
-    "Taudactylus pleione"
+    "Taudactylus pleione",
+    "Tinker frog"
+   ]
+  },
+  {
+   "answer": "Roth's tree frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria rothii"
+   ]
+  },
+  {
+   "answer": "Great barred frog",
+   "tier": 5,
+   "aliases": [
+    "Mixophyes fasciolatus"
+   ]
+  },
+  {
+   "answer": "Fleay's barred frog",
+   "tier": 5,
+   "aliases": [
+    "Mixophyes fleayi"
+   ]
+  },
+  {
+   "answer": "Marbled frog",
+   "tier": 5,
+   "aliases": [
+    "Limnodynastes convexiusculus"
+   ]
+  },
+  {
+   "answer": "Bibron's toadlet",
+   "tier": 5,
+   "aliases": [
+    "Pseudophryne bibronii"
+   ]
+  },
+  {
+   "answer": "Waterfall frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria nannotis"
+   ]
+  },
+  {
+   "answer": "Lesueur's frog",
+   "tier": 5,
+   "aliases": [
+    "Lesueur's tree frog",
+    "Litoria lesueurii"
+   ]
+  },
+  {
+   "answer": "Nursery frog",
+   "tier": 5,
+   "aliases": [
+    "Cophixalus"
+   ]
+  },
+  {
+   "answer": "Green-eyed tree frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria serrata"
+   ]
+  },
+  {
+   "answer": "Shoemaker frog",
+   "tier": 5,
+   "aliases": [
+    "Neobatrachus sutor"
+   ]
+  },
+  {
+   "answer": "Australian red-eyed tree frog",
+   "tier": 5,
+   "aliases": [
+    "Orange-eyed tree frog",
+    "Litoria chloris"
+   ]
+  },
+  {
+   "answer": "Northern dwarf tree frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria bicolor"
+   ]
+  },
+  {
+   "answer": "Wallum sedge frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria olongburensis"
+   ]
+  },
+  {
+   "answer": "Cascade tree frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria pearsoniana"
+   ]
+  },
+  {
+   "answer": "Verreaux's tree frog",
+   "tier": 5,
+   "aliases": [
+    "Verreaux's frog",
+    "Litoria verreauxii"
+   ]
+  },
+  {
+   "answer": "Jervis Bay tree frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria jervisiensis"
+   ]
+  },
+  {
+   "answer": "Haswell's froglet",
+   "tier": 5,
+   "aliases": [
+    "Paracrinia haswelli"
+   ]
+  },
+  {
+   "answer": "Sloane's froglet",
+   "tier": 5,
+   "aliases": [
+    "Crinia sloanei"
+   ]
+  },
+  {
+   "answer": "Kuranda tree frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria myola"
+   ]
+  },
+  {
+   "answer": "Lace-lid",
+   "tier": 5,
+   "aliases": [
+    "Australian lace-lid",
+    "Litoria dayi"
+   ]
+  },
+  {
+   "answer": "Mountain frog",
+   "tier": 5,
+   "aliases": [
+    "Sphagnum frog",
+    "Philoria"
+   ]
+  },
+  {
+   "answer": "Red-backed toadlet",
+   "tier": 5,
+   "aliases": [
+    "Pseudophryne coriacea"
+   ]
+  },
+  {
+   "answer": "Painted burrowing frog",
+   "tier": 5,
+   "aliases": [
+    "Neobatrachus sudellae"
+   ]
+  },
+  {
+   "answer": "Humming frog",
+   "tier": 5,
+   "aliases": [
+    "Neobatrachus pelobatoides"
+   ]
+  },
+  {
+   "answer": "Western spotted frog",
+   "tier": 5,
+   "aliases": [
+    "Heleioporus albopunctatus"
+   ]
+  },
+  {
+   "answer": "Quacking frog",
+   "tier": 5,
+   "aliases": [
+    "Crinia georgiana"
+   ]
+  },
+  {
+   "answer": "Hip pocket frog",
+   "tier": 5,
+   "aliases": [
+    "Pouched frog",
+    "Assa darlingtoni"
+   ]
+  },
+  {
+   "answer": "Eungella torrent frog",
+   "tier": 5,
+   "aliases": [
+    "Eungella day frog",
+    "Taudactylus eungellensis"
+   ]
+  },
+  {
+   "answer": "Mountain mist frog",
+   "tier": 5,
+   "aliases": [
+    "Litoria nyakalensis"
+   ]
+  },
+  {
+   "answer": "Dusky toadlet",
+   "tier": 5,
+   "aliases": [
+    "Uperoleia fusca"
+   ]
+  },
+  {
+   "answer": "Magnificent brood frog",
+   "tier": 5,
+   "aliases": [
+    "Pseudophryne covacevichae"
+   ]
+  },
+  {
+   "answer": "Bird-poop frog",
+   "tier": 5,
+   "aliases": [
+    "Bird-dropping frog",
+    "Theloderma asperum"
+   ]
+  },
+  {
+   "answer": "Bush frog",
+   "tier": 5,
+   "aliases": [
+    "Bush frogs",
+    "Shrub frog",
+    "Shrub frogs"
+   ]
+  },
+  {
+   "answer": "Italian cave salamander",
+   "tier": 5,
+   "aliases": [
+    "Speleomantes italicus"
+   ]
+  },
+  {
+   "answer": "Black-bellied salamander",
+   "tier": 5,
+   "aliases": [
+    "Desmognathus quadramaculatus"
+   ]
+  },
+  {
+   "answer": "Sagalla caecilian",
+   "tier": 5,
+   "aliases": [
+    "Boulengerula niedeni"
+   ]
+  },
+  {
+   "answer": "Koh Tao caecilian",
+   "tier": 5,
+   "aliases": [
+    "Ichthyophis kohtaoensis"
+   ]
+  },
+  {
+   "answer": "Anderson's salamander",
+   "tier": 5,
+   "aliases": [
+    "Ambystoma andersoni"
+   ]
+  },
+  {
+   "answer": "Bumblebee toad",
+   "tier": 5,
+   "aliases": [
+    "Melanophryniscus"
+   ]
+  },
+  {
+   "answer": "Hourglass tree frog",
+   "tier": 5,
+   "aliases": [
+    "Hourglass frog",
+    "Dendropsophus ebraccatus"
+   ]
+  },
+  {
+   "answer": "Mexican leaf frog",
+   "tier": 5,
+   "aliases": [
+    "Pachymedusa dacnicolor"
+   ]
+  },
+  {
+   "answer": "Splendid leaf frog",
+   "tier": 5,
+   "aliases": [
+    "Cruziohyla calcarifer"
    ]
   },
   {

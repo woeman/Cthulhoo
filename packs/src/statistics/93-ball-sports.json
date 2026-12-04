@@ -29,7 +29,9 @@
    "answer": "Netball",
    "aliases": [
     "Ntball",
-    "Etball"
+    "Etball",
+    "Netballer",
+    "Netballers"
    ],
    "tier": 1
   },
@@ -58,7 +60,8 @@
    "answer": "Dodgeball",
    "aliases": [
     "Völkerball",
-    "Prisonball"
+    "Prisonball",
+    "Jail ball"
    ],
    "tier": 1
   },
@@ -335,7 +338,8 @@
    "answer": "Bubble football",
    "aliases": [
     "Bubble ball",
-    "Zorb football"
+    "Zorb football",
+    "Bumper ball"
    ],
    "tier": 4
   },
@@ -522,7 +526,8 @@
     "Medieval football",
     "Folk football",
     "Shrovetide football",
-    "Royal Shrovetide Football"
+    "Royal Shrovetide Football",
+    "Royal Shrovetide"
    ],
    "tier": 5,
    "lore": "In Ashbourne, Derbyshire, a two-day Shrovetide game is still played, with the goals three miles apart."
@@ -558,7 +563,8 @@
     "Aztec ball game",
     "Maya ball game",
     "Mayan ball game",
-    "Pok-ta-pok"
+    "Pok-ta-pok",
+    "Ōllamaliztli"
    ],
    "tier": 5
   },
@@ -828,6 +834,41 @@
    "tier": 5
   },
   {
+   "answer": "Jeu de balle",
+   "aliases": [
+    "Balle pelote",
+    "Jeu de balle pelote"
+   ],
+   "tier": 5,
+   "lore": "A Belgian handball game played across the town square, kin to the Basque pelota.",
+   "lenient": [
+    {
+     "line": "'Balle' has a 'ball' hiding inside it, so the deep lets the Belgians through."
+    }
+   ]
+  },
+  {
+   "answer": "Welsh handball",
+   "aliases": [
+    "Chwarae pêl"
+   ],
+   "tier": 5,
+   "lore": "A wall game played with the bare hand in Welsh villages since the Middle Ages, still alive in Nelson."
+  },
+  {
+   "answer": "Crab football",
+   "aliases": [
+    "Crab ball"
+   ],
+   "tier": 5,
+   "lore": "A PE-class game of football played on hands and feet, belly up, like crabs."
+  },
+  {
+   "answer": "Chairball",
+   "tier": 5,
+   "lore": "A team game in which you score by throwing the ball to a teammate standing on a chair, played in Taiwan and Spain."
+  },
+  {
    "answer": "Hooverball",
    "tier": 6,
    "lore": "Invented by Herbert Hoover's doctor to keep the President fit. A six-pound medicine ball is thrown over an eight-foot net."
@@ -864,7 +905,8 @@
     "Power soccer",
     "Street soccer",
     "Swamp soccer",
-    "Soccer tennis"
+    "Soccer tennis",
+    "Crab soccer"
    ],
    "reason": "Call it football and it counts."
   },
@@ -987,7 +1029,44 @@
     "Four square",
     "Mini golf",
     "Putt-putt",
-    "Crazy golf"
+    "Crazy golf",
+    "Marngrook",
+    "Woggabaliri",
+    "Kemari",
+    "Cuju",
+    "Chinlone",
+    "Harpastum",
+    "Episkyros",
+    "La soule",
+    "Lelo burti",
+    "Buzkashi",
+    "Bar billiards",
+    "Straight pool",
+    "Cue sports",
+    "Lawn bowling",
+    "Frontón",
+    "Eton fives",
+    "Rugby fives",
+    "Frontenis",
+    "Canoe polo",
+    "Kayak polo",
+    "Camel polo",
+    "Yak polo",
+    "Segway polo",
+    "Bicycle polo",
+    "Octopush",
+    "Totem tennis",
+    "Backyard cricket",
+    "French cricket",
+    "Beach cricket",
+    "Indoor cricket",
+    "Tip and run",
+    "Kick-to-kick",
+    "Kickabout",
+    "Marking contest",
+    "Keepy-uppy",
+    "Keepie uppie",
+    "British bulldog"
    ],
    "reason": "A ball game, but there's no 'ball' in its name."
   },
@@ -1052,7 +1131,21 @@
     "Gumball",
     "Cannonball",
     "Masked ball",
-    "Ballpark"
+    "Ballpark",
+    "Butterball",
+    "Pinball wizard",
+    "Screwball comedy",
+    "Ballpoint",
+    "Ballpoint pen",
+    "Ballerina",
+    "Ballistics",
+    "Ball boy",
+    "Ball girl",
+    "Baseball cap",
+    "Basketball court",
+    "Netball court",
+    "Football boots",
+    "Ball gown"
    ],
    "reason": "A word with 'ball' in it, but not a sport."
   },
@@ -1092,6 +1185,35 @@
     "Rocket League"
    ],
    "reason": "A video game, not a sport."
+  },
+  {
+   "answer": "Pallone",
+   "aliases": [
+    "Pallone col bracciale",
+    "Pallapugno"
+   ],
+   "reason": "Pallone means ball, but only in Italian."
+  },
+  {
+   "answer": "Ultimate frisbee",
+   "aliases": [
+    "Ultimate",
+    "Frisbee",
+    "Disc golf",
+    "Frisbee golf"
+   ],
+   "reason": "Played with a disc, and there's no 'ball' in its name."
+  },
+  {
+   "answer": "Laser tag",
+   "aliases": [
+    "Lazer tag",
+    "Airsoft",
+    "Nerf",
+    "Nerf war",
+    "Nerf wars"
+   ],
+   "reason": "No ball, and no 'ball' in its name. Paintball would count."
   }
  ],
  "section": "Stats in life"

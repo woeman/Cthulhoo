@@ -69,6 +69,9 @@
   },
   {
    "answer": "Indigo",
+   "aliases": [
+    "Indigo dye"
+   ],
    "tier": 2
   },
   {
@@ -82,7 +85,9 @@
   {
    "answer": "Silver",
    "aliases": [
-    "Silvery"
+    "Silvery",
+    "Silver grey",
+    "Silver gray"
    ],
    "tier": 2
   },
@@ -101,6 +106,9 @@
   },
   {
    "answer": "Cyan",
+   "aliases": [
+    "Cyan blue"
+   ],
    "tier": 2
   },
   {
@@ -1164,7 +1172,8 @@
   {
    "answer": "Pillar box red",
    "aliases": [
-    "Post box red"
+    "Post box red",
+    "Post office red"
    ],
    "tier": 4
   },
@@ -1833,6 +1842,9 @@
   },
   {
    "answer": "Gamboge",
+   "aliases": [
+    "Gamboge yellow"
+   ],
    "tier": 5
   },
   {
@@ -2098,6 +2110,10 @@
   },
   {
    "answer": "Ivory black",
+   "aliases": [
+    "Bone black",
+    "Bone char"
+   ],
    "tier": 5
   },
   {
@@ -2641,6 +2657,220 @@
    ]
   },
   {
+   "answer": "Misty rose",
+   "tier": 5,
+   "lore": "A pale pink-white, one of the named colours of the web."
+  },
+  {
+   "answer": "Papaya whip",
+   "tier": 5,
+   "lore": "A pale peach-cream, one of the named colours of the web."
+  },
+  {
+   "answer": "Blanched almond",
+   "tier": 5,
+   "lore": "A pale cream, one of the named colours of the web."
+  },
+  {
+   "answer": "Burlywood",
+   "tier": 5,
+   "lore": "A sandy tan, one of the named colours of the web."
+  },
+  {
+   "answer": "Cornsilk",
+   "tier": 5,
+   "lore": "A pale yellow-cream, one of the named colours of the web."
+  },
+  {
+   "answer": "Honeydew",
+   "tier": 5,
+   "lore": "A very pale green, one of the named colours of the web."
+  },
+  {
+   "answer": "Lawn green",
+   "tier": 5,
+   "lore": "A bright yellow-green, one of the named colours of the web."
+  },
+  {
+   "answer": "Deep sky blue",
+   "tier": 5,
+   "lore": "A bright, clear blue, one of the named colours of the web."
+  },
+  {
+   "answer": "Medium aquamarine",
+   "tier": 5
+  },
+  {
+   "answer": "Dark slate grey",
+   "aliases": [
+    "Dark slate gray"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Moccasin",
+   "tier": 5,
+   "lore": "A soft yellow-tan, one of the named colours of the web."
+  },
+  {
+   "answer": "Bisque",
+   "tier": 5,
+   "lore": "A pale orange-cream, one of the named colours of the web."
+  },
+  {
+   "answer": "Old lace",
+   "tier": 5,
+   "lore": "An off-white with a hint of yellow, one of the named colours of the web."
+  },
+  {
+   "answer": "Floral white",
+   "tier": 5
+  },
+  {
+   "answer": "Ghost white",
+   "tier": 5,
+   "lore": "A white with a ghost of blue, one of the named colours of the web."
+  },
+  {
+   "answer": "Mint cream",
+   "tier": 5
+  },
+  {
+   "answer": "Lemon chiffon",
+   "tier": 5,
+   "lore": "A pale lemon cream, one of the named colours of the web."
+  },
+  {
+   "answer": "Lavender blush",
+   "tier": 5
+  },
+  {
+   "answer": "Dark goldenrod",
+   "tier": 5
+  },
+  {
+   "answer": "Rosy brown",
+   "tier": 5
+  },
+  {
+   "answer": "Light coral",
+   "tier": 5
+  },
+  {
+   "answer": "Pale violet red",
+   "tier": 5
+  },
+  {
+   "answer": "Medium violet red",
+   "tier": 5
+  },
+  {
+   "answer": "Light sea green",
+   "tier": 5
+  },
+  {
+   "answer": "Dark khaki",
+   "tier": 5
+  },
+  {
+   "answer": "Sandy brown",
+   "tier": 5
+  },
+  {
+   "answer": "Saddle brown",
+   "tier": 5,
+   "lore": "A deep leather brown, one of the named colours of the web."
+  },
+  {
+   "answer": "Pale turquoise",
+   "tier": 5
+  },
+  {
+   "answer": "Light goldenrod yellow",
+   "aliases": [
+    "Light goldenrod"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Rosewood",
+   "aliases": [
+    "Rosewood brown"
+   ],
+   "tier": 5,
+   "lore": "The deep red-brown of the timber."
+  },
+  {
+   "answer": "Woad blue",
+   "aliases": [
+    "Woad dye"
+   ],
+   "tier": 5,
+   "lore": "The blue dye of the woad plant, Europe's indigo before the real thing arrived."
+  },
+  {
+   "answer": "Kermes red",
+   "aliases": [
+    "Kermes crimson"
+   ],
+   "tier": 5,
+   "lore": "A crimson dye made from scale insects of the oak, the red of medieval Europe."
+  },
+  {
+   "answer": "Realgar",
+   "aliases": [
+    "Realgar orange"
+   ],
+   "tier": 5,
+   "lore": "An orange-red pigment ground from an arsenic mineral, deadly to paint with."
+  },
+  {
+   "answer": "Glaucous",
+   "tier": 5,
+   "lore": "The dull blue-grey green of a cabbage leaf or a bloom on a plum."
+  },
+  {
+   "answer": "Xanadu",
+   "tier": 5,
+   "lore": "A grey-green, named after the Olivia Newton-John film."
+  },
+  {
+   "answer": "Fulvous",
+   "tier": 5,
+   "lore": "A dull tawny orange-brown, the colour of a fulvous whistling duck."
+  },
+  {
+   "answer": "Falu red",
+   "aliases": [
+    "Falun red"
+   ],
+   "tier": 5,
+   "lore": "The deep red paint of Swedish barns and cottages, from the copper mine at Falun."
+  },
+  {
+   "answer": "Olo",
+   "tier": 5,
+   "lore": "A blue-green no eye can see unaided, shown to five people in 2025 by lasers aimed at single cells of the retina."
+  },
+  {
+   "answer": "Impossible colour",
+   "aliases": [
+    "Impossible color",
+    "Imaginary colour",
+    "Imaginary color",
+    "Chimerical colour",
+    "Chimerical color",
+    "Forbidden colour",
+    "Forbidden color",
+    "Stygian blue",
+    "Hyperbolic orange",
+    "Reddish green",
+    "Yellowish blue"
+   ],
+   "tier": 5,
+   "lore": "A colour the eye can be tricked into seeing, like a reddish green, though no light on Earth is that colour."
+  },
+  {
    "answer": "Eigengrau",
    "aliases": [
     "Eigenlicht",
@@ -2680,7 +2910,14 @@
     "Shade",
     "Tint",
     "Primary colour",
-    "Primary color"
+    "Primary color",
+    "Secondary colours",
+    "Secondary colors",
+    "Tertiary colours",
+    "Tertiary colors",
+    "Earth tones",
+    "RGB",
+    "CMYK"
    ],
    "reason": "Which colour? The deep wants a name."
   },
@@ -2759,7 +2996,8 @@
     "Colourless",
     "Colorless",
     "Invisible",
-    "See-through"
+    "See-through",
+    "Translucent"
    ],
    "reason": "No colour at all."
   },
@@ -2824,6 +3062,13 @@
   {
    "answer": "Hooloovoo",
    "reason": "A superintelligent shade of blue from The Hitchhiker's Guide, so a someone, not a colour."
+  },
+  {
+   "answer": "The Colour Out of Space",
+   "aliases": [
+    "Color out of space"
+   ],
+   "reason": "Lovecraft's colour has no name and no place on any chart. The deep shudders and asks for one that does."
   }
  ],
  "section": "Starters"

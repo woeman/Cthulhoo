@@ -6,7 +6,7 @@ Rules: Any named revolution, revolt, rising or rebellion against those in power,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (310 answers)
+## Accepted now (318 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -28,7 +28,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Iranian Revolution — Islamic Revolution | Iranian Islamic Revolution | Islamic Revolution of Iran | Iranian Revolution of 1979 | Iranian
 - Chinese Revolution — Chinese
 - Mexican Revolution — Mexican Revolution of 1910 | Mexican
-- Haitian Revolution — Haitian War of Independence | Saint-Domingue Revolution | Haitian
+- Haitian Revolution — Haitian War of Independence | Saint-Domingue Revolution | Haitian | Haiti
 - Velvet Revolution — Gentle Revolution | Czechoslovak Revolution | Czech Revolution | Velvet
 - Orange Revolution — Ukrainian Orange Revolution | Orange | Ukrainian Revolution
 - Scientific Revolution — Scientific | Newtonian Revolution
@@ -54,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Russian Revolution of 1905 — Revolution of 1905 | 1905 Revolution | First Russian Revolution | 1905 Russian Revolution
 - Xinhai Revolution — 1911 Revolution | Revolution of 1911 | Chinese Revolution of 1911 | Hsinhai Revolution | Xinhai
 - Chinese Communist Revolution — Communist Revolution in China | Chinese Revolution of 1949 | 1949 Revolution | Maoist Revolution | Mao's revolution
-- July Revolution — Revolution of 1830 | French Revolution of 1830 | Second French Revolution | Three Glorious Days | July Uprising | Monsoon Revolution | Student–People's Uprising | Bangladesh Revolution | Bangladeshi Revolution | July Revolution of 1830 | July Revolution of 2024
+- July Revolution — Revolution of 1830 | French Revolution of 1830 | Second French Revolution | Three Glorious Days | July Uprising | Monsoon Revolution | Student–People's Uprising | Bangladesh Revolution | Bangladeshi Revolution | July Revolution of 1830 | July Revolution of 2024 | July Revolution Bangladesh | Bangladesh July Revolution | 2024 Bangladesh revolution | Bangladesh quota reform movement | Quota reform movement
 - Paris Commune — Commune of Paris | Commune of 1871 | Communards
 - May 68 — May 1968 | Mai 68 | Events of May 1968 | May 1968 events | Paris 1968
 - Belgian Revolution — Belgian Revolution of 1830 | Belgian
@@ -63,16 +63,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Algerian Revolution — Algerian War | Algerian War of Independence | Algerian
 - Irish Rebellion of 1798 — 1798 Rebellion | United Irishmen Rebellion | Rebellion of 1798 | 1798 Rising | Irish Revolt of 1798 | Irish Uprising of 1798 | Irish Rising of 1798 | Battle of Vinegar Hill
 - Irish Revolution — Irish War of Independence | Anglo-Irish War | Irish revolutionary period
-- Carnation Revolution — 25 April Revolution | Portuguese Revolution of 1974 | Revolution of the Carnations | Carnation | Portuguese Revolution
+- Carnation Revolution — 25 April Revolution | Portuguese Revolution of 1974 | Revolution of the Carnations | Carnation | Portuguese Revolution | Revolução dos Cravos
 - Rose Revolution — Georgian Revolution | Rose
 - Euromaidan — Revolution of Dignity | Maidan Revolution | Maidan | Ukrainian Revolution of 2014 | Euromaidan Revolution | Madian Revolution | Maian Revolution
 - Tunisian Revolution — Jasmine Revolution | Sidi Bouzid Revolt | Tunisian Revolution of 2011 | Tunisian
-- Egyptian Revolution — Egyptian Revolution of 2011 | Egyptian Revolution of 1952 | Egyptian Revolution of 1919 | 25 January Revolution | Revolution of 1952 | 23 July Revolution | Free Officers' Revolution | Egyptian | Lotus Revolution
+- Egyptian Revolution — Egyptian Revolution of 2011 | Egyptian Revolution of 1952 | Egyptian Revolution of 1919 | 25 January Revolution | Revolution of 1952 | 23 July Revolution | Free Officers' Revolution | Egyptian | Lotus Revolution | 2011 Egyptian revolution | 1952 Revolution | 1919 Revolution
 - Young Turk Revolution — Young Turks' Revolution | Young Turk Revolt | Young Turks
 - Arab Revolt — Great Arab Revolt | Arab Revolt of 1916
-- Taiping Rebellion — Taiping Revolution | Taiping Civil War | Taiping Revolt | Taiping Uprising | Taiping Rising
+- Taiping Rebellion — Taiping Revolution | Taiping Civil War | Taiping Revolt | Taiping Uprising | Taiping Rising | Taiping
 - Meiji Restoration — Meiji Revolution | Meiji Ishin
-- People Power Revolution — EDSA Revolution | EDSA People Power Revolution | Yellow Revolution | People Power | Philippine Revolution of 1986
+- People Power Revolution — EDSA Revolution | EDSA People Power Revolution | Yellow Revolution | People Power | Philippine Revolution of 1986 | EDSA
 - Philippine Revolution — Philippine Revolution of 1896 | Tagalog War | Philippine
 - Texas Revolution — Texas War of Independence | Texan Revolution | Texian Revolution | Texas
 - Nicaraguan Revolution — Sandinista Revolution | Sandinista | Nicaraguan
@@ -86,7 +86,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Warsaw Ghetto Uprising — Warsaw Ghetto Rebellion | Warsaw Ghetto Revolt | Warsaw Ghetto Rising
 - Mau Mau uprising — Mau Mau | Kenya Emergency | Mau Mau Rebellion | Mau Mau Revolt | Mau Mau Rising
 - Soweto uprising — Soweto riots | Soweto uprising of 1976 | Soweto Rebellion | Soweto Revolt | Soweto Rising | Soweto
-- Third Servile War — Spartacus revolt | Spartacus uprising | Spartacan revolt | Revolt of Spartacus | Spartacus rebellion | Gladiator War | War of Spartacus | Spartacus's revolt
+- Third Servile War — Spartacus revolt | Spartacus uprising | Spartacan revolt | Revolt of Spartacus | Spartacus rebellion | Gladiator War | War of Spartacus | Spartacus's revolt | Servile Wars | Servile War
 - Boudican revolt — Boudica's revolt | Boudicca's revolt | Boudica's rebellion | Boudicca's rebellion | Boudiccan revolt | Iceni revolt | Revolt of Boudica | Revolt of Boudicca | Boudica's uprising | Boudicca's uprising | Boudican Rebellion | Boudican Uprising | Boudican Rising
 - Maccabean Revolt — Revolt of the Maccabees | Maccabees' revolt | Maccabean Rebellion | Maccabean Uprising | Maccabean Rising
 - Pilgrimage of Grace
@@ -95,7 +95,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eureka Rebellion — Eureka Stockade | Eureka uprising | Battle of the Eureka Stockade | Eureka | Eureka Revolt | Eureka Rising | Eureka flag
 - Rum Rebellion — Rum Rebellion of 1808 | 1808 Rum Rebellion | Overthrow of Bligh | Deposition of Bligh | Bligh's overthrow | Rum Corps rebellion | Rum Revolt | Rum Corps
 
-### Tier 4: obscure (82)
+### Tier 4: obscure (83)
 
 - Indonesian National Revolution — Indonesian Revolution | Indonesian War of Independence
 - Serbian Revolution — First Serbian Uprising | Second Serbian Uprising | Serbian Uprising
@@ -157,11 +157,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bacon's Rebellion — Bacon's Revolt | Bacon's Uprising | Bacon's Rising
 - Pueblo Revolt — Popé's Rebellion | Pueblo Rebellion | Pueblo Uprising | Pueblo Rising
 - Rebellion of Túpac Amaru II — Tupac Amaru rebellion | Túpac Amaru II rebellion | Tupac Amaru revolt | Tupac Amaru II's rebellion | Revolt of Túpac Amaru II | Uprising of Túpac Amaru II | Rising of Túpac Amaru II
-- Zapatista uprising — EZLN uprising | Chiapas uprising | Zapatista Revolution | Zapatistas | Zapatista Rebellion | Zapatista Revolt | Zapatista Rising
+- Zapatista uprising — EZLN uprising | Chiapas uprising | Zapatista Revolution | Zapatistas | Zapatista Rebellion | Zapatista Revolt | Zapatista Rising | EZLN
 - Red River Rebellion — Red River Resistance | Riel Rebellion | Red River Revolt | Red River Uprising | Red River Rising
 - Rebellions of 1837 — Rebellions of 1837–38 | Lower Canada Rebellion | Upper Canada Rebellion | Patriotes Rebellion | Patriote Rebellion
 - Stonewall uprising — Stonewall riots | Stonewall | Stonewall Rebellion | Stonewall Revolt | Stonewall Rising
-- Maji Maji Rebellion — Maji Maji War | Maji Maji Revolt | Maji Maji Uprising | Maji Maji Rising
+- Maji Maji Rebellion — Maji Maji War | Maji Maji Revolt | Maji Maji Uprising | Maji Maji Rising | Maji Maji
 - May Revolution — Revolución de Mayo | Argentine May Revolution | May Revolution of 1810 | Argentine Revolution | Argentinian Revolution
 - Quit India Movement — Quit India | August Kranti | Bharat Chhodo Andolan | August Movement
 - Mahdist uprising — Mahdist War | Mahdist Rebellion | Mahdist Revolt | Mahdist Rising
@@ -179,8 +179,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bohemian Revolt — Bohemian Rebellion | Bohemian Uprising | Revolt of the Bohemian Estates | Bohemian Rising
 - Slovak National Uprising — Slovak Uprising | Slovak National Uprising of 1944 | Slovak National Rebellion | Slovak National Revolt | Slovak National Rising
 - Castle Hill convict rebellion — Castle Hill rebellion | Castle Hill Rebellion of 1804 | Castle Hill rising | Castle Hill uprising | Second Battle of Vinegar Hill | Vinegar Hill
+- Frontier Wars — Australian Frontier Wars | Frontier War | Hawkesbury and Nepean Wars | Hawkesbury and Nepean War | Aboriginal resistance
 
-### Tier 5: expert (149)
+### Tier 5: expert (156)
 
 - Revolt of Masaniello — Masaniello's revolt | Masaniello revolt | Neapolitan revolt of 1647 | Rebellion of Masaniello | Uprising of Masaniello | Rising of Masaniello
 - Five Days of Milan — Cinque Giornate
@@ -260,7 +261,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - White Lotus Rebellion — White Lotus Revolt | White Lotus Uprising | White Lotus Rising
 - Mongolian Revolution — Mongolian Revolution of 1911 | Mongolian Revolution of 1921 | Mongolian Revolution of 1990 | Mongolian Democratic Revolution
 - Nepalese Revolution — Nepalese Revolution of 1951 | Loktantra Andolan | Jana Andolan | Nepalese Revolution of 2006
-- Aragalaya — Sri Lankan protests of 2022 | Sri Lankan uprising
+- Aragalaya — Sri Lankan protests of 2022 | Sri Lankan uprising | Sri Lankan protests
 - Gen Z protests — Gen Z revolution | Gen Z uprising | Gen Z protests in Nepal | Nepalese Gen Z protests | Gen Z protests in Madagascar | Kenyan Gen Z protests | Gen Z protests in Kenya | 2024 Kenyan protests
 - Vellore Mutiny — Vellore mutiny of 1806
 - Santhal rebellion — Santhal Hul | Santal rebellion | Hul rebellion | Santal Hul | Santhal Revolt | Santhal Uprising | Santhal Rising
@@ -298,7 +299,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ramadan Revolution — Ramadan Revolution of 1963
 - Peruvian Revolution — Peruvian Revolution of 1968 | Revolutionary Government of the Armed Forces
 - Revolución Argentina — Argentine Revolution of 1966
-- Turkish Revolution — Kemalist Revolution | Atatürk's Revolution
+- Turkish Revolution — Kemalist Revolution | Atatürk's Revolution | Turkish War of Independence | Turkish National Movement
 - Silver Revolution — Indian Silver Revolution
 - Golden Revolution — Indian Golden Revolution
 - Quantum revolution — First quantum revolution | Quantum Revolution in physics
@@ -331,6 +332,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Corsican Revolution — Corsican revolt
 - Neapolitan Revolution — Neapolitan Revolution of 1820
 - Jeans Revolution — Denim Revolution
+- Black War — Black War of Van Diemen's Land | Tasmanian Black War
+- Kanak revolt — Kanak revolt of 1878 | Kanak uprising | Kanak rebellion | Ataï's revolt
+- Revolución Libertadora — Liberating Revolution | Argentine Revolution of 1955
+- Helot revolt — Helot revolt of 464 BC | Third Messenian War | Helot rising
+- Shale revolution — Shale gas revolution | Fracking revolution | Shale oil revolution
+- Makhnovshchina — Makhnovist movement | Free Territory | Ukrainian anarchist revolution
+- Grape Revolution — Moldovan Twitter Revolution | Twitter Revolution | 2009 Moldovan protests
 
 ### Tier 6: rare jackpots (3)
 
@@ -344,10 +352,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 
 - Revolution — "Every answer here is a revolution. Give yours its full name."
 - Communist revolution | Socialist revolution | Proletarian revolution | Workers' revolution | Bourgeois revolution — "A kind of revolution that several countries had. Add the country."
-- Storming of the Bastille | Bastille Day | Fall of the Bastille | Reign of Terror | The Terror | Tennis Court Oath | Women's March on Versailles | Storming of the Winter Palace | Fall of the Berlin Wall | Berlin Wall | Baltic Way | Boston Tea Party | Boston Massacre | Long March | Execution of Louis XVI | Thermidor | Thermidorian Reaction | Shot heard round the world | Declaration of Independence | Lexington and Concord | Declaration of the Rights of Man | Salt March | Dandi March — "One episode in a revolution, not the revolution itself."
+- Storming of the Bastille | Bastille Day | Fall of the Bastille | Reign of Terror | The Terror | Tennis Court Oath | Women's March on Versailles | Storming of the Winter Palace | Fall of the Berlin Wall | Berlin Wall | Baltic Way | Boston Tea Party | Boston Massacre | Long March | Execution of Louis XVI | Thermidor | Thermidorian Reaction | Shot heard round the world | Declaration of Independence | Lexington and Concord | Declaration of the Rights of Man | Salt March | Dandi March | Bastille — "One episode in a revolution, not the revolution itself."
 - Peterloo | Peterloo Massacre | Bloody Sunday | Amritsar massacre | Jallianwala Bagh | Jallianwala Bagh massacre | Sharpeville | Sharpeville massacre | Kent State | Kent State shootings — "A massacre of peaceful crowds, not a revolution."
 - Tiananmen Square protests | Tiananmen | Tiananmen Square | Tiananmen Square massacre | June Fourth Incident | Tiananmen protests — "Protests for reform, crushed in 1989. Not a revolution."
-- Chartism | Chartists | Chartist movement | Civil Rights Movement | Suffragettes | Suffragists | Women's suffrage | Anti-apartheid movement | Black Lives Matter | Occupy Wall Street | Extinction Rebellion | Me Too | Abolitionism | Solidarity | Solidarność | Tolpuddle Martyrs | May Fourth Movement | Green Movement | Yellow vests | Gilets jaunes | Wave Hill walk-off | Gurindji strike | Sunflower Movement | Sunflower Student Movement — "A movement for reform, not a revolution."
+- Chartism | Chartists | Chartist movement | Civil Rights Movement | Suffragettes | Suffragists | Women's suffrage | Anti-apartheid movement | Black Lives Matter | Occupy Wall Street | Extinction Rebellion | Me Too | Abolitionism | Solidarity | Solidarność | Tolpuddle Martyrs | May Fourth Movement | Green Movement | Yellow vests | Gilets jaunes | Wave Hill walk-off | Gurindji strike | Sunflower Movement | Sunflower Student Movement | Wave Hill | Aboriginal Tent Embassy | Tent Embassy | Freedom Ride | Freedom Rides — "A movement for reform, not a revolution."
 - Prague Spring | Perestroika | Glasnost | Hundred Days' Reform | Khrushchev Thaw | Great Reform Act | Reform Act — "Reform from above, not a revolution."
 - Beer Hall Putsch | Munich Putsch | Kapp Putsch | March on Rome | Gunpowder Plot | Guy Fawkes | Bonfire Night | Cato Street Conspiracy | Babington Plot | Rye House Plot | Jameson Raid | John Brown's raid | Raid on Harpers Ferry | Harpers Ferry | Bay of Pigs | Bay of Pigs Invasion | Coup of 18 Brumaire | 18 Brumaire | Pride's Purge — "A plot, a raid or a coup, not a revolution."
 - Mutiny on the Bounty | Bounty mutiny | Potemkin mutiny | Battleship Potemkin — "A mutiny aboard one ship, not a revolution."
@@ -361,8 +369,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Enlightenment | Age of Enlightenment | Age of Reason | Scottish Enlightenment — "An age of ideas that inspired revolutions, not one itself."
 - Velvet Divorce | Dissolution of Czechoslovakia — "A peaceful parting of two nations, not a revolution."
 - Risorgimento | Italian unification | Unification of Italy — "A long movement for unification, won by wars as much as risings."
-- Communism | Marxism | Socialism | Leninism | Maoism | Anarchism | Bolshevism | Bolsheviks | Jacobins | Sans-culottes | Republicanism — "An ideology or a party, not a revolution."
-- Spartacus | Boudica | Boudicca | Wat Tyler | Robespierre | Lenin | Trotsky | Che Guevara | Che | Fidel Castro | Castro | Mao | Mao Zedong | George Washington | Garibaldi | Toussaint Louverture | Nat Turner | Emiliano Zapata | Zapata | Pancho Villa | Simón Bolívar | Bolívar | Khomeini | Danton | Marat | Oliver Cromwell | Owain Glyndŵr | Jack Cade | Pugachev | Michael Collins | Patrick Pearse | Sun Yat-sen | Ho Chi Minh | Karl Marx | Marx | Bonnie Prince Charlie | Ned Kelly | Kelly Gang | Peter Lalor — "A revolutionary, not a revolution. Name the rising itself."
+- Communism | Marxism | Socialism | Leninism | Maoism | Anarchism | Bolshevism | Bolsheviks | Jacobins | Sans-culottes | Republicanism | Diggers | Levellers | True Levellers — "An ideology or a party, not a revolution."
+- Spartacus | Boudica | Boudicca | Wat Tyler | Robespierre | Lenin | Trotsky | Che Guevara | Che | Fidel Castro | Castro | Mao | Mao Zedong | George Washington | Garibaldi | Toussaint Louverture | Nat Turner | Emiliano Zapata | Zapata | Pancho Villa | Simón Bolívar | Bolívar | Khomeini | Danton | Marat | Oliver Cromwell | Owain Glyndŵr | Jack Cade | Pugachev | Michael Collins | Patrick Pearse | Sun Yat-sen | Ho Chi Minh | Karl Marx | Marx | Bonnie Prince Charlie | Ned Kelly | Kelly Gang | Peter Lalor | Sankara | Thomas Sankara | Pemulwuy — "A revolutionary, not a revolution. Name the rising itself."
 - Animal Farm | Rebellion of the animals | Manor Farm — "A novel. Its revolution only mirrors a real one."
 - Les Misérables | Les Mis — "A novel. Its barricades were real, though."
 - V for Vendetta | Hunger Games | Mockingjay | Star Wars | Rebel Alliance | Galactic Civil War | Matrix Revolutions | Revolutionary Road | Hamilton | Braveheart | Revolution 9 | Beatles Revolution | Revolution by the Beatles | The Beatles | Fight Club | Project Mayhem | The Matrix — "From a story or a song, not from history."
@@ -371,7 +379,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - The Dismissal | Whitlam Dismissal | Dismissal of Whitlam | Dismissal of Gough Whitlam | 1975 constitutional crisis — "A prime minister sacked by the governor-general in 1975: a constitutional crisis, not a revolution."
 - Federation | Federation of Australia | Australian Federation — "Six colonies joining by vote in 1901: a federation, not a revolution."
 - 1967 referendum — "A vote that changed the Constitution, carried by more than 90 per cent, not a revolution."
-- Great Shearers' Strike | Shearers' strike | 1891 shearers' strike | Great Strike of 1917 | General strike | Maritime strike — "A strike, however hard fought, not a revolution."
-- Cronulla riots | Cronulla riot | Lambing Flat riots | Lambing Flat riot | Gordon Riots | London riots — "Riots, not a rising against those in power."
+- Great Shearers' Strike | Shearers' strike | 1891 shearers' strike | Great Strike of 1917 | General strike | Maritime strike | Pilbara strike | 1946 Pilbara strike — "A strike, however hard fought, not a revolution."
+- Cronulla riots | Cronulla riot | Lambing Flat riots | Lambing Flat riot | Gordon Riots | London riots | Lambing Flat — "Riots, not a rising against those in power."
 - Revolution of the Earth | Earth's revolution | Earth's orbit | Earth around the Sun | Earth going around the Sun | Orbit | One orbit | One full turn | Full turn | 360 degrees | Revolutions per minute | RPM | 33 rpm | 45 rpm — "The other kind: one lap of the Sun. The deep wants the kind that topples kings."
 - Refused without a reason (near misses of real answers): Italian Revolution | Chilean Revolution | Dominican Revolution | Ugandan Revolution | Angolan Revolution | Nigerian Revolution | Senegalese Revolution | Malian Revolution | British Revolution | Swiss Revolution | Danish Revolution | Swedish Revolution | Latvian Revolution | Cypriot Revolution | Israeli Revolution | Saudi Revolution | Laotian Revolution | Bulgarian Revolution | Welsh Revolution | Croatian Revolution | Albanian Revolution | Korean Revolution | Japanese Revolution | Canadian Revolution | Jamaican Revolution | Ghanaian Revolution | Lao Revolution

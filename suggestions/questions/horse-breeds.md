@@ -6,7 +6,7 @@ Rules: Any horse or pony breed, past or present, and recognised types such as th
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (359 answers)
+## Accepted now (364 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Thoroughbred — English Thoroughbred | TB | Thoroughbred horse | OTTB | Off-track Thoroughbred | English Thoroughbred horse | Off-track Thoroughbred horse
 - Arabian — Arab | Arab horse | Purebred Arabian | Arabian horse | Egyptian Arabian | Polish Arabian | Russian Arabian | Crabbet Arabian | Purebred Arabian horse | Egyptian Arabian horse | Polish Arabian horse | Russian Arabian horse | Crabbet Arabian horse
-- Shetland Pony — Sheltie | Shelty | Miniature Shetland | Shetland | Shetland horse | Mini Shetland | Sheltie horse | Shelty horse | Miniature Shetland horse | Mini Shetland horse
+- Shetland Pony — Sheltie | Shelty | Miniature Shetland | Shetland | Shetland horse | Mini Shetland | Sheltie horse | Shelty horse | Miniature Shetland horse | Mini Shetland horse | Shetties | Shetlands
 - Clydesdale — Clydie | Clyde | Clydesdale horse | Clydie horse | Clyde horse
 - Shire — Shire horse | English cart horse
 - Mustang — American Mustang | Bronco | Bucking bronco | Mustang horse | Wild Mustang | Wild horse | Feral horse | American Mustang horse | Bronco horse | Bucking bronco horse | Wild Mustang horse
@@ -78,7 +78,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Selle Français — French Saddle Horse | Selle Français horse
 - Swedish Warmblood — SWB | Swedish Warmblood horse
 - Anglo-Arab — Anglo-Arabian | Anglo-Arab horse | Anglo-Arabian horse
-- Barb — Barbary horse | Berber horse | North African Barb | Barb horse | Moroccan Barb | Algerian Barb | West African Barb | North African Barb horse | Moroccan Barb horse | Algerian Barb horse | West African Barb horse
+- Barb — Barbary horse | Berber horse | North African Barb | Barb horse | Moroccan Barb | Algerian Barb | West African Barb | North African Barb horse | Moroccan Barb horse | Algerian Barb horse | West African Barb horse | Barbary
 - Marwari — Malani | Marwari horse | Malani horse
 - Mongolian Horse — Mongol horse | Mongolian pony | Mongolian
 - Fjord Horse — Norwegian Fjord | Norwegian Fjord Horse | Fjord pony | Fjording | Fjord | Fjording horse
@@ -114,7 +114,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Westphalian — Westfalen | Westphalian horse | Westfalen horse
 - Belgian Warmblood — BWP | Belgian Warmblood horse
 - Danish Warmblood — Danish Warmblood horse
-- Black Forest Horse — Schwarzwälder Kaltblut | Black Forest Coldblood | Black Forest | Schwarzwälder Fuchs | Black Forest Fox | Schwarzwälder Kaltblut horse | Black Forest Coldblood horse | Schwarzwälder Fuchs horse | Black Forest Fox horse
+- Black Forest Horse — Schwarzwälder Kaltblut | Black Forest Coldblood | Black Forest | Schwarzwälder Fuchs | Black Forest Fox | Schwarzwälder Kaltblut horse | Black Forest Coldblood horse | Schwarzwälder Fuchs horse | Black Forest Fox horse | Schwarzwälder
 - Franches-Montagnes — Freiberger | Freiberg | Franches-Montagnes horse | Freiberger horse | Freiberg horse
 - Kladruber — Old Kladruber | Kladrubák | Kladruby horse | Kladruber horse | Old Kladruber horse | Kladrubák horse
 - Shagya Arabian — Shagya | Shagya Arab | Shagya Arabian horse | Shagya horse | Shagya Arab horse
@@ -135,16 +135,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Budyonny — Budenny | Budyonovsky | Budyonny horse | Budenny horse | Budyonovsky horse
 - Karabakh — Karabakh horse
 - Kabardin — Kabarda | Kabardin horse | Kabarda horse
-- Yakut Horse — Yakutian horse | Yakut
+- Yakut Horse — Yakutian horse | Yakut | Yakutian
 - Kathiawari — Kathi | Kathiawari horse | Kathi horse
 - Manipuri Pony — Meitei pony | Manipuri | Manipuri horse
 - Basotho Pony — Basuto pony | Basotho | Basotho horse
-- Namib Desert Horse — Namib Desert
+- Namib Desert Horse — Namib Desert | Namib | Namib horse
 - Rocky Mountain Horse — Rocky Mountain
 - American Cream Draft — American Cream Draft horse
 - Mangalarga Marchador — Mangalarga | Mangalarga Marchador horse | Marchador | Mangalarga horse | Marchador horse
 - Curly Horse — American Bashkir Curly | Bashkir Curly | Curly | American Bashkir Curly horse | Bashkir Curly horse
-- Kaimanawa Horse — Kaimanawa
+- Kaimanawa Horse — Kaimanawa | Kaimanawa wild horse | Kaimanawa wild horses
 - Sable Island Horse — Sable Island pony | Sable Island
 - Destrier — Destrier horse
 - Cold-blood — Cold-blooded horse | Cold-blood horse
@@ -202,7 +202,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - American Shetland Pony — American Shetland | American Shetland horse
 - Pacer — Pacing horse | Harness pacer
 
-### Tier 5: expert (176)
+### Tier 5: expert (181)
 
 - Dutch Draught — Dutch Draft | Dutch Draught horse | Dutch Draft horse
 - Rhinelander — Rhinelander horse
@@ -380,6 +380,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marajoara — Marajoara horse
 - Mangalarga Paulista — Mangalarga Paulista horse
 - Australian Saddle Pony
+- Australian Spotted Pony — Australian Spotted Horse
+- Nangchen horse — Nangchen
+- Riwoche horse — Riwoche
+- Guizhou pony — Guizhou horse
+- Conestoga horse — Conestoga
 
 ### Tier 6: rare jackpots (3)
 

@@ -6,7 +6,7 @@ Rules: Any superhero, sidekick or antihero, from comics, film, TV, games or anim
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (748 answers)
+## Accepted now (765 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -99,7 +99,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hawkman — Carter Hall | Katar Hol
 - Hawkgirl — Shayera Hol | Kendra Saunders | Hawkwoman
 - Blue Beetle — Jaime Reyes | Ted Kord | Dan Garrett
-- Booster Gold
+- Booster Gold — Booster
 - Plastic Man — Eel O'Brian
 - The Atom — Ray Palmer | Ryan Choi | Al Pratt
 - Firestorm — Ronnie Raymond | Jason Rusch | Martin Stein
@@ -158,7 +158,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Superboy — Conner Kent | Kon-El | Jon Kent
 - Krypto — Krypto the Superdog
 - Wonder Girl — Donna Troy | Cassie Sandsmark | Troia | Yara Flor
-- Steel — John Henry Irons
+- Steel — John Henry Irons | Steel John Henry Irons
 - Mister Terrific — Mr. Terrific | Michael Holt
 - Peacemaker — Christopher Smith
 - Captain Planet
@@ -178,7 +178,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Raphael — Raph
 - Michelangelo — Mikey
 
-### Tier 4: obscure (133)
+### Tier 4: obscure (134)
 
 - Havok — Havoc | Alex Summers
 - Polaris — Lorna Dane
@@ -313,8 +313,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sylvie
 - Krrish
 - Shaktimaan
+- Gatchaman — Ken the Eagle | Ken Washio | Mark (Battle of the Planets)
 
-### Tier 5: expert (453)
+### Tier 5: expert (469)
 
 - Mirage — Dani Moonstar
 - Wolfsbane — Rahne Sinclair
@@ -769,6 +770,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Billy Butcher — Butcher | William Butcher
 - Tonto
 - Super Why
+- Anti-Venom
+- Darkhawk
+- Sleepwalker
+- Hardware — Curtis Metcalf
+- Lightray
+- Black Orchid
+- Rima the Jungle Girl
+- Wonder Dog
+- Tempest — Aqualad II
+- Aquagirl
+- Captain Universe — Uni-Power
+- Shanna the She-Devil — Shanna | Shanna O'Hara
+- Cutie Honey — Honey Kisaragi
+- Kikaider — Android Kikaider
+- Atomic Betty
+- Hughie Campbell — Hughie
 
 ### Tier 6: rare jackpots (3)
 
@@ -776,7 +793,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Detective Chimp
 - Captain Carrot — Rodney Rabbit
 
-## Refused on purpose (46)
+## Refused on purpose (47)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -801,7 +818,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - James Bond | 007 | Jason Bourne | Ethan Hunt — "A spy, not a superhero."
 - Sherlock Holmes | Sherlock | Hercule Poirot — "A detective, not a superhero."
 - Robin Hood | William Tell — "A folk hero, not a superhero."
-- Indiana Jones | Lara Croft | Tarzan | Conan the Barbarian | Conan — "An adventurer, not a superhero."
+- Indiana Jones | Lara Croft | Tarzan | Conan the Barbarian | Conan | Speed Racer | Racer X — "An adventurer, not a superhero."
 - Flash Gordon | Buck Rogers | Dan Dare — "A space-opera hero, not a superhero."
 - Luke Skywalker | Obi-Wan Kenobi — "A Jedi, not a superhero."
 - Harry Potter | Gandalf — "A wizard, not a superhero."
@@ -815,7 +832,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Cloak and Dagger — "Pick one of the pair."
 - Hawk and Dove — "Pick one of the pair."
 - Marvel | DC | DC Comics | Marvel Comics — "A publisher, not a hero. Name one of its heroes."
-- Avengers | X-Men | Justice League | Fantastic Four | Guardians of the Galaxy | Teen Titans | Titans | Thunderbolts | New Avengers | Defenders | Watchmen | The Incredibles | The Boys | Justice Society | Suicide Squad | Doom Patrol | Birds of Prey | Young Justice | Inhumans | Eternals | New Mutants | X-Force | Young Avengers | Great Lakes Avengers | Runaways | Alpha Flight | Power Rangers | Teenage Mutant Ninja Turtles | Ninja Turtles | TMNT | Turtles | Powerpuff Girls | Big Hero 6 | Umbrella Academy | PJ Masks | Sailor Scouts | Sailor Guardians | Legion of Super-Heroes | Super Friends | Planeteers | Shadowpact | Mighty Morphin Power Rangers | Justice League of America | JLA | Justice Society of America | JSA | The Seven | Mystery Men | Excalibur | X-Factor | Champions | Justice League Dark | Outsiders | Morlocks | The Authority | WildC.A.T.s | Minutemen | Guardians of the Globe | Legion of Super-Pets | Guardians | West Coast Avengers | Secret Avengers | Paw Patrol | Mighty Pups — "A whole team. Name one of its members."
+- Avengers | X-Men | Justice League | Fantastic Four | Guardians of the Galaxy | Teen Titans | Titans | Thunderbolts | New Avengers | Defenders | Watchmen | The Incredibles | The Boys | Justice Society | Suicide Squad | Doom Patrol | Birds of Prey | Young Justice | Inhumans | Eternals | New Mutants | X-Force | Young Avengers | Great Lakes Avengers | Runaways | Alpha Flight | Power Rangers | Teenage Mutant Ninja Turtles | Ninja Turtles | TMNT | Turtles | Powerpuff Girls | Big Hero 6 | Umbrella Academy | PJ Masks | Sailor Scouts | Sailor Guardians | Legion of Super-Heroes | Super Friends | Planeteers | Shadowpact | Mighty Morphin Power Rangers | Justice League of America | JLA | Justice Society of America | JSA | The Seven | Mystery Men | Excalibur | X-Factor | Champions | Justice League Dark | Outsiders | Morlocks | The Authority | WildC.A.T.s | Minutemen | Guardians of the Globe | Legion of Super-Pets | Guardians | West Coast Avengers | Secret Avengers | Paw Patrol | Mighty Pups | Battle of the Planets | Science Ninja Team Gatchaman — "A whole team. Name one of its members."
 - Stan Lee — "He made the heroes, and made cameos, but he wasn't one."
 - Jack Kirby | Steve Ditko | Bob Kane | Bill Finger | Jerry Siegel | Joe Shuster | Kevin Feige | James Gunn — "A real creator of superheroes, not one himself."
 - Robert Downey Jr. | Chris Evans | Chris Hemsworth | Henry Cavill | Christopher Reeve | Hugh Jackman | Ryan Reynolds | Tom Holland | Gal Gadot | Lynda Carter | Christian Bale | Michael Keaton | Adam West | Robert Pattinson | Ben Affleck | Scarlett Johansson | Mark Ruffalo | Chadwick Boseman | Benedict Cumberbatch | Brie Larson | Tobey Maguire | Andrew Garfield | Tom Hiddleston | Jason Momoa | David Corenswet | Florence Pugh | Pedro Pascal — "A real actor, not a superhero. Try the part instead."
@@ -826,3 +843,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Crocodile Dundee | Mick Dundee | Skippy | Skippy the Bush Kangaroo | Mr Squiggle | Blinky Bill | Paddle Pop Lion — "An Aussie legend of the screen, but no superhero."
 - Steve Irwin | Crocodile Hunter — "A real-life hero to wildlife, but no cape."
 - Super Mario | Super Mario Bros | Mario Bros | Luigi | Sonic the Hedgehog | Master Chief | Samus | Samus Aran | Pikachu | Ash Ketchum | Crash Bandicoot | Donkey Kong | Princess Zelda | Zelda — "A video game hero, but no superhero, whatever the mushrooms do."
+- Amanda Waller — "The Suicide Squad's ruthless boss, with no powers and no cape. Not a hero."

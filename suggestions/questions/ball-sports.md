@@ -6,7 +6,7 @@ Rules: Any sport with 'ball' in its usual name, on its own or inside a longer wo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (145 answers)
+## Accepted now (149 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,11 +15,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Football — Association football | Fooball | Women's football
 - Basketball
 - Baseball — Hardball
-- Netball — Ntball | Etball
+- Netball — Ntball | Etball | Netballer | Netballers
 - Volleyball
 - Handball — Team handball | Olympic handball | European handball
 - Softball — Fastpitch softball | Slow-pitch softball
-- Dodgeball — Völkerball | Prisonball
+- Dodgeball — Völkerball | Prisonball | Jail ball
 - American football — Gridiron football | US football | College football | Pro football | NFL football | High school football
 - Beach volleyball
 - Pickleball
@@ -72,7 +72,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Street football
 - Freestyle football
 - Blind football
-- Bubble football — Bubble ball | Zorb football
+- Bubble football — Bubble ball | Zorb football | Bumper ball
 - Pinball — Competitive pinball
 - Gaga ball — Gaga ball pit
 - Punchball — Puchball | Punhball
@@ -98,7 +98,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tunnel ball
 - Indoor netball
 
-### Tier 5: expert (66)
+### Tier 5: expert (70)
 
 - Sprint football
 - Six-man football — 6-man football
@@ -106,12 +106,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Amputee football
 - Powerchair football — Wheelchair football
 - CP football — Cerebral palsy football
-- Mob football — Medieval football | Folk football | Shrovetide football | Royal Shrovetide Football
+- Mob football — Medieval football | Folk football | Shrovetide football | Royal Shrovetide Football | Royal Shrovetide
 - Florentine football — Calcio storico | Calcio fiorentino | Historic football
 - Harrow football
 - Winchester College football — Winchester football
 - Football tennis
-- Mesoamerican ball game — Ulama | Aztec ball game | Maya ball game | Mayan ball game | Pok-ta-pok
+- Mesoamerican ball game — Ulama | Aztec ball game | Maya ball game | Mayan ball game | Pok-ta-pok | Ōllamaliztli
 - Snowball fighting — Snowball fight | Snowball fights | Yukigassen
 - Skee-Ball
 - Blackball — Blackball pool
@@ -166,6 +166,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Captain ball
 - Corner ball
 - Leader ball
+- Jeu de balle — Balle pelote | Jeu de balle pelote
+- Welsh handball — Chwarae pêl
+- Crab football — Crab ball
+- Chairball
 
 ### Tier 6: rare jackpots (3)
 
@@ -173,11 +177,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ballooning — Hot air ballooning | Hot-air balloon racing | Gas ballooning | Balloon racing | Hot air balloon
 - Ball badminton
 
-## Refused on purpose (24)
+## Refused on purpose (27)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Soccer | Beach soccer | Indoor soccer | Bubble soccer | Blind soccer | Walking soccer | Arena soccer | Table soccer | Power soccer | Street soccer | Swamp soccer | Soccer tennis — "Call it football and it counts."
+- Soccer | Beach soccer | Indoor soccer | Bubble soccer | Blind soccer | Walking soccer | Arena soccer | Table soccer | Power soccer | Street soccer | Swamp soccer | Soccer tennis | Crab soccer — "Call it football and it counts."
 - Gridiron — "Call it American football and it counts."
 - Aussie rules | Australian rules | International rules | Five-a-side | Six-a-side | Seven-a-side — "Add 'football' and it counts."
 - Footy | Footie | Touch footy | Touch footie — "Give its full name, football and all."
@@ -187,7 +191,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Bocce | Bocci | Boccia — "Plain bocce has no 'ball' in its name."
 - Pelota | Basque pelota | Jai alai | Pelota vasca — "Pelota means ball, but only in Spanish."
 - Roundnet — "Its official name has no 'ball', though its everyday one does."
-- Tennis | Cricket | Golf | Hockey | Field hockey | Squash | Polo | Water polo | Lacrosse | Rounders | Hurling | Camogie | Shinty | Croquet | Snooker | Pool | Billiards | Bowls | Lawn bowls | Bowling | Ten-pin bowling | Pétanque | Boules | Table tennis | Ping pong | Padel | Sepak takraw | Futsal | Bandy | Fives | Real tennis | Footvolley | Street hockey | Subbuteo | Elephant polo | Footgolf | Futnet | Hacky sack | Underwater rugby | Oztag | Vigoro | Polocrosse | Four square | Mini golf | Putt-putt | Crazy golf — "A ball game, but there's no 'ball' in its name."
+- Tennis | Cricket | Golf | Hockey | Field hockey | Squash | Polo | Water polo | Lacrosse | Rounders | Hurling | Camogie | Shinty | Croquet | Snooker | Pool | Billiards | Bowls | Lawn bowls | Bowling | Ten-pin bowling | Pétanque | Boules | Table tennis | Ping pong | Padel | Sepak takraw | Futsal | Bandy | Fives | Real tennis | Footvolley | Street hockey | Subbuteo | Elephant polo | Footgolf | Futnet | Hacky sack | Underwater rugby | Oztag | Vigoro | Polocrosse | Four square | Mini golf | Putt-putt | Crazy golf | Marngrook | Woggabaliri | Kemari | Cuju | Chinlone | Harpastum | Episkyros | La soule | Lelo burti | Buzkashi | Bar billiards | Straight pool | Cue sports | Lawn bowling | Frontón | Eton fives | Rugby fives | Frontenis | Canoe polo | Kayak polo | Camel polo | Yak polo | Segway polo | Bicycle polo | Octopush | Totem tennis | Backyard cricket | French cricket | Beach cricket | Indoor cricket | Tip and run | Kick-to-kick | Kickabout | Marking contest | Keepy-uppy | Keepie uppie | British bulldog — "A ball game, but there's no 'ball' in its name."
 - Badminton — "Played with a shuttlecock, and there's no 'ball' in its name."
 - Ice hockey | Sledge hockey — "Played with a puck, and there's no 'ball' in its name."
 - Cricket ball | Tennis ball | Golf ball | Beach ball | Medicine ball | Bowling ball | Rugby ball | Snooker ball | Cue ball | Exercise ball | Swiss ball | Stress ball | Wrecking ball | Bludger | Snitch | Golden Snitch | Quaffle — "That's the ball, not the sport."
@@ -195,9 +199,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Ball | Ball games | Ball game — "Just the ball? Name the whole sport."
 - Snowball — "That's the ammunition. Name the sport."
 - Ballet — "Graceful and gruelling, but an art, not a sport."
-- Oddball | Screwball | Curveball | Gumball | Cannonball | Masked ball | Ballpark — "A word with 'ball' in it, but not a sport."
+- Oddball | Screwball | Curveball | Gumball | Cannonball | Masked ball | Ballpark | Butterball | Pinball wizard | Screwball comedy | Ballpoint | Ballpoint pen | Ballerina | Ballistics | Ball boy | Ball girl | Baseball cap | Basketball court | Netball court | Football boots | Ball gown — "A word with 'ball' in it, but not a sport."
 - Fantasy football | Fantasy Premier League — "Played on paper, and in hope. Not a sport."
 - NFL | AFL | NBA | MLB | CFL | WNBA | Premier League — "That's a league, not a sport."
 - Rollerball — "A sport from science fiction, not real life."
 - Dragon Ball | Dragon Ball Z — "A cartoon, not a sport."
 - Super Monkey Ball | Rocket League — "A video game, not a sport."
+- Pallone | Pallone col bracciale | Pallapugno — "Pallone means ball, but only in Italian."
+- Ultimate frisbee | Ultimate | Frisbee | Disc golf | Frisbee golf — "Played with a disc, and there's no 'ball' in its name."
+- Laser tag | Lazer tag | Airsoft | Nerf | Nerf war | Nerf wars — "No ball, and no 'ball' in its name. Paintball would count."
