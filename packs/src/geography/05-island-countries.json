@@ -1121,7 +1121,10 @@
     "Ascension Island",
     "Diego Garcia",
     "British Indian Ocean Territory",
-    "South Georgia"
+    "South Georgia",
+    "Malvinas",
+    "Islas Malvinas",
+    "Gibraltar"
    ],
    "reason": "A British Overseas Territory, not a sovereign state."
   },
@@ -1157,7 +1160,11 @@
     "St Barts",
     "St Barths",
     "Saint Pierre and Miquelon",
-    "Kerguelen Islands"
+    "Kerguelen Islands",
+    "Bora Bora",
+    "Moorea",
+    "Marquesas Islands",
+    "Society Islands"
    ],
    "reason": "Part of France overseas, not a sovereign state."
   },
@@ -1185,6 +1192,10 @@
   },
   {
    "answer": "Zanzibar",
+   "aliases": [
+    "Pemba",
+    "Unguja"
+   ],
    "reason": "Part of Tanzania since 1964."
   },
   {
@@ -1208,6 +1219,10 @@
   },
   {
    "answer": "Atlantis",
+   "aliases": [
+    "Lemuria",
+    "Mu"
+   ],
    "reason": "Legend says it sank. The deep is not saying."
   },
   {
@@ -1259,7 +1274,17 @@
     "Newfoundland",
     "Prince Edward Island",
     "Cape Breton Island",
-    "Sakhalin"
+    "Sakhalin",
+    "Phuket",
+    "Ko Samui",
+    "Koh Samui",
+    "Langkawi",
+    "Penang",
+    "Santorini",
+    "Mykonos",
+    "Bioko",
+    "Fernando Po",
+    "Sylt"
    ],
    "reason": "An island, but part of a country with a mainland."
   },
@@ -1405,7 +1430,9 @@
     "Finland",
     "Spain",
     "France",
-    "Scotland mainland"
+    "Scotland mainland",
+    "Portugal",
+    "Netherlands"
    ],
    "reason": "Plenty of islands, but a mainland too."
   },
@@ -1445,7 +1472,8 @@
     "Boracay",
     "Bohol",
     "Mindoro",
-    "Leyte"
+    "Leyte",
+    "Siargao"
    ],
    "reason": "An island of the Philippines, not a country of its own."
   },
@@ -1470,13 +1498,99 @@
     "Mahé",
     "Grande Comore",
     "New Britain",
-    "New Ireland"
+    "New Ireland",
+    "Kadavu",
+    "Malekula",
+    "Praslin",
+    "La Digue",
+    "Anjouan",
+    "Mohéli",
+    "Carriacou",
+    "Bequia",
+    "Mustique",
+    "Andros",
+    "Grand Bahama",
+    "Abaco",
+    "Eleuthera",
+    "Exuma",
+    "Sentosa",
+    "Kiritimati",
+    "Yap",
+    "Pohnpei",
+    "Chuuk",
+    "Kosrae",
+    "Koror"
    ],
    "reason": "One island of an island country. Name the country."
   },
   {
    "answer": "British Isles",
    "reason": "Home to two island countries, the United Kingdom and Ireland. Name one."
+  },
+  {
+   "answer": "Canberra",
+   "aliases": [
+    "Wellington",
+    "Tokyo",
+    "Jakarta",
+    "Manila",
+    "Port Moresby",
+    "Port Vila",
+    "Honiara",
+    "Nuku'alofa",
+    "Avarua",
+    "Alofi",
+    "Colombo",
+    "Port Louis",
+    "Antananarivo",
+    "Moroni",
+    "Praia",
+    "Valletta",
+    "Nicosia",
+    "Reykjavik",
+    "Dublin",
+    "London",
+    "Kingston",
+    "Havana",
+    "Nassau",
+    "Bridgetown",
+    "Port of Spain",
+    "Castries",
+    "Roseau",
+    "Basseterre",
+    "Kingstown",
+    "Port-au-Prince",
+    "Santo Domingo",
+    "Ngerulmud",
+    "Palikir",
+    "Yaren"
+   ],
+   "reason": "A capital city, not a country. Name the country instead."
+  },
+  {
+   "answer": "Treasure Island",
+   "aliases": [
+    "Lilliput",
+    "Blefuscu",
+    "Skull Island",
+    "Isla Nublar",
+    "Isla Sorna",
+    "Themyscira",
+    "Neverland",
+    "Never Never Land",
+    "Sodor",
+    "Island of Sodor",
+    "Amity Island",
+    "Krakoa",
+    "Utopia",
+    "Gilligan's Island",
+    "Fantasy Island",
+    "Craggy Island",
+    "Summerisle",
+    "Monster Island",
+    "Bali Ha'i"
+   ],
+   "reason": "An island of fiction, not a country."
   }
  ],
  "decoys": [

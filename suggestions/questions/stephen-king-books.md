@@ -172,7 +172,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - My Pretty Pony
 - People, Places and Things
 
-## Refused on purpose (48)
+## Refused on purpose (51)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -183,7 +183,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Maximum Overdrive | Overdrive — "The one film King directed, made from a short story."
 - Cat's Eye — "A 1985 anthology film he wrote, not a book."
 - Sleepwalkers — "A 1992 film from his own original screenplay, never a book."
-- Rose Red | Kingdom Hospital | Golden Years — "A TV miniseries he wrote, not a book."
+- Rose Red | Kingdom Hospital | Golden Years | Haven | The Stand miniseries — "A TV miniseries he wrote, not a book."
 - Welcome to Derry | It: Welcome to Derry | Castle Rock | Chapelwaite — "A TV series built on his stories, not a book."
 - Gwendy — "King co-wrote two of the three Gwendy books. Give the full title."
 - Stranger Things — "The Duffer brothers' Netflix series. It owes King a great deal, but he didn't write it."
@@ -223,4 +223,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - The Woman in Black — "Susan Hill's, not King's."
 - The Troop — "Nick Cutter's, not King's, though King said it scared the hell out of him."
 - The Ritual — "Adam Nevill's, not King's."
+- American Psycho — "Bret Easton Ellis's, 1991."
+- The Omen — "David Seltzer's, written from his own film script of 1976."
+- The Shining Girls — "Lauren Beukes's, 2013: a time-travelling killer in Chicago."
 - Refused without a reason (near misses of real answers): The Cannibals

@@ -364,7 +364,8 @@
   {
    "answer": "Sunda Strait",
    "aliases": [
-    "Strait of Sunda"
+    "Strait of Sunda",
+    "Selat Sunda"
    ],
    "tier": 3
   },
@@ -579,7 +580,9 @@
   {
    "answer": "Johor Strait",
    "aliases": [
-    "Strait of Johor"
+    "Strait of Johor",
+    "Tebrau Strait",
+    "Straits of Tebrau"
    ],
    "tier": 4
   },
@@ -1344,6 +1347,59 @@
    "tier": 5
   },
   {
+   "answer": "Badung Strait",
+   "aliases": [
+    "Selat Badung"
+   ],
+   "tier": 5,
+   "lore": "The channel between Bali and Nusa Penida, where Allied and Japanese warships fought in 1942."
+  },
+  {
+   "answer": "Sydney Heads",
+   "tier": 5,
+   "lore": "The mile-wide gap between North Head and South Head through which every ship enters Sydney Harbour.",
+   "lenient": [
+    {
+     "line": "A harbour mouth more than a strait, but every ship into Sydney squeezes through it. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Chatham Strait",
+   "tier": 5,
+   "lore": "A long channel through Alaska's Alexander Archipelago, between Admiralty Island and the Baranof and Chichagof Islands."
+  },
+  {
+   "answer": "Robeson Channel",
+   "tier": 5,
+   "lore": "The northernmost reach of the Nares Strait, between Greenland and Ellesmere Island."
+  },
+  {
+   "answer": "Strait of Salamis",
+   "aliases": [
+    "Salamis Strait",
+    "Straits of Salamis"
+   ],
+   "tier": 5,
+   "lore": "The narrows off Athens where the Greek fleet beat the Persians in 480 BC."
+  },
+  {
+   "answer": "Riau Strait",
+   "aliases": [
+    "Selat Riau"
+   ],
+   "tier": 5,
+   "lore": "A channel among Indonesia's Riau Islands, just south of Singapore."
+  },
+  {
+   "answer": "Gaspar Strait",
+   "aliases": [
+    "Selat Gelasa"
+   ],
+   "tier": 5,
+   "lore": "The channel between Bangka and Belitung, off Sumatra."
+  },
+  {
    "answer": "Corryvreckan",
    "aliases": [
     "Gulf of Corryvreckan",
@@ -1585,7 +1641,11 @@
     "Caribbean",
     "Salish Sea",
     "Solomon Sea",
-    "Bismarck Sea"
+    "Bismarck Sea",
+    "Molucca Sea",
+    "Banda Sea",
+    "Java Sea",
+    "South China Sea"
    ],
    "reason": "A sea, not a strait."
   },
@@ -1675,6 +1735,15 @@
   {
    "answer": "Straits Settlements",
    "reason": "A British colony named for the Strait of Malacca. The strait would count."
+  },
+  {
+   "answer": "Straitjacket",
+   "aliases": [
+    "Straightjacket",
+    "Strait-laced",
+    "Straight-laced"
+   ],
+   "reason": "A jacket, not a strait, though strait once meant tight."
   }
  ],
  "decoys": [

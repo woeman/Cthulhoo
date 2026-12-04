@@ -6,7 +6,7 @@ Rules: Any part of the human body, outside or inside, by its everyday or medical
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (909 answers)
+## Accepted now (910 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -473,7 +473,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Retinal pigment epithelium — RPE
 - Ganglion cells — Retinal ganglion cells | Bipolar cells
 
-### Tier 5: expert (455)
+### Tier 5: expert (456)
 
 - Scaphoid bone — Os scaphoideum | Navicular of the hand | Scafoid
 - Occipital — Occiput | Os occipitale | Occipital bones
@@ -614,7 +614,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nucleus accumbens — Accumbens | Pleasure centre | Pleasure center | Reward centre | Reward center
 - Diencephalon — Interbrain
 - Mammillary bodies — Mammillary body | Mamillary bodies | Mamillary body
-- Cingulate gyrus — Cingulate cortex | Anterior cingulate cortex | Anterior cingulate | Posterior cingulate cortex | Cingulum | Cingulate
+- Cingulate gyrus — Cingulate cortex | Anterior cingulate cortex | Anterior cingulate | Posterior cingulate cortex | Cingulum | Cingulate | ACC
 - Gyri — Gyrus | Convolutions
 - Sulci — Sulcus | Fissures | Fissure
 - Central sulcus — Fissure of Rolando | Rolandic fissure | Central fissure
@@ -626,7 +626,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Reticular formation — Reticular activating system
 - Vermis — Cerebellar vermis
 - Longitudinal fissure — Great longitudinal fissure | Interhemispheric fissure
-- Suprachiasmatic nucleus — SCN | Suprachiasmatic nuclei
+- Suprachiasmatic nucleus — SCN | Suprachiasmatic nuclei | Body clock | Master clock
 - Orbitofrontal cortex — OFC
 - Entorhinal cortex
 - Dentate gyrus
@@ -644,7 +644,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cerebellar peduncles — Cerebellar peduncle
 - Red nucleus
 - Ventral tegmental area — VTA
-- Periaqueductal grey — Periaqueductal gray | Central grey | Central gray
+- Periaqueductal grey — Periaqueductal gray | Central grey | Central gray | PAG
 - Raphe nuclei — Raphe nucleus
 - Olive — Olivary body | Olivary nucleus | Olives
 - Medullary pyramids — Pyramids | Pyramids of the medulla
@@ -776,6 +776,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Organ of Corti — Spiral organ
 - Vomeronasal organ — Jacobson's organ | Organ of Jacobson | VNO
 - Inferior olive
+- Medial temporal lobe — MTL | Medial temporal lobes
 - Olfactory cortex
 - Optic radiation — Optic radiations | Geniculocalcarine tract
 - Interpeduncular nucleus

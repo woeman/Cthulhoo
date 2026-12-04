@@ -498,7 +498,8 @@
     "Anterior cingulate",
     "Posterior cingulate cortex",
     "Cingulum",
-    "Cingulate"
+    "Cingulate",
+    "ACC"
    ],
    "tier": 3
   },
@@ -616,10 +617,21 @@
    "answer": "Suprachiasmatic nucleus",
    "aliases": [
     "SCN",
-    "Suprachiasmatic nuclei"
+    "Suprachiasmatic nuclei",
+    "Body clock",
+    "Master clock"
    ],
    "tier": 3,
-   "lore": "The body's master clock, perched just above where the optic nerves cross, so daylight can set it."
+   "lore": "The body's master clock, perched just above where the optic nerves cross, so daylight can set it.",
+   "lenient": [
+    {
+     "said": [
+      "Body clock",
+      "Master clock"
+     ],
+     "line": "Your body clock is the suprachiasmatic nucleus, a speck above the crossed optic nerves. The deep accepts the nickname."
+    }
+   ]
   },
   {
    "answer": "Orbitofrontal cortex",
@@ -725,7 +737,8 @@
    "aliases": [
     "Periaqueductal gray",
     "Central grey",
-    "Central gray"
+    "Central gray",
+    "PAG"
    ],
    "tier": 4
   },
@@ -1019,6 +1032,15 @@
   {
    "answer": "Cerebellar cortex",
    "tier": 4
+  },
+  {
+   "answer": "Medial temporal lobe",
+   "aliases": [
+    "MTL",
+    "Medial temporal lobes"
+   ],
+   "tier": 4,
+   "lore": "The inner face of the temporal lobe, holding the hippocampus and amygdala; damage here stops new memories forming."
   },
   {
    "answer": "Area postrema",
@@ -1491,7 +1513,8 @@
     "Consciousness",
     "Subconscious",
     "Psyche",
-    "Memory"
+    "Memory",
+    "Mind's eye"
    ],
    "reason": "What the brain does, not a part of it."
   },
@@ -1585,6 +1608,57 @@
   {
    "answer": "Encephalon",
    "reason": "That's the whole brain. Which part?"
+  },
+  {
+   "answer": "Default mode network",
+   "aliases": [
+    "DMN"
+   ],
+   "reason": "A network of regions that hum together at rest, not one part."
+  },
+  {
+   "answer": "Wrinkles",
+   "aliases": [
+    "Brain wrinkles",
+    "Wrinkle",
+    "Grooves",
+    "Ridges",
+    "Folds"
+   ],
+   "reason": "The folds have names of their own. Name one."
+  },
+  {
+   "answer": "Brain freeze",
+   "aliases": [
+    "Ice cream headache"
+   ],
+   "reason": "A headache from cold food, not a part of the brain."
+  },
+  {
+   "answer": "Head",
+   "aliases": [
+    "Noggin",
+    "Melon",
+    "Scalp"
+   ],
+   "reason": "The whole head. The deep wants a part of the brain inside it."
+  },
+  {
+   "answer": "Stroke",
+   "aliases": [
+    "Concussion",
+    "Cerebral palsy",
+    "Brain tumour",
+    "Brain tumor",
+    "Epilepsy",
+    "Migraine",
+    "Dementia",
+    "Alzheimer's",
+    "Aneurysm",
+    "Brain bleed",
+    "Seizure"
+   ],
+   "reason": "An illness or injury, not a part of the brain."
   }
  ],
  "section": "Nervous system",

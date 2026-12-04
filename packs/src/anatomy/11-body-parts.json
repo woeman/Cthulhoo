@@ -3432,7 +3432,8 @@
     "Anterior cingulate",
     "Posterior cingulate cortex",
     "Cingulum",
-    "Cingulate"
+    "Cingulate",
+    "ACC"
    ]
   },
   {
@@ -3525,7 +3526,9 @@
    "tier": 5,
    "aliases": [
     "SCN",
-    "Suprachiasmatic nuclei"
+    "Suprachiasmatic nuclei",
+    "Body clock",
+    "Master clock"
    ]
   },
   {
@@ -3633,7 +3636,8 @@
    "aliases": [
     "Periaqueductal gray",
     "Central grey",
-    "Central gray"
+    "Central gray",
+    "PAG"
    ]
   },
   {
@@ -4333,6 +4337,14 @@
   {
    "answer": "Inferior olive",
    "tier": 5
+  },
+  {
+   "answer": "Medial temporal lobe",
+   "tier": 5,
+   "aliases": [
+    "MTL",
+    "Medial temporal lobes"
+   ]
   },
   {
    "answer": "Olfactory cortex",

@@ -260,6 +260,8 @@
     "Indian chai tea",
     "Cutting chai tea",
     "Dirty chai tea",
+    "Chai tea latte",
+    "Masala",
     "Herbal",
     "Herbal infusion",
     "Tisane",
@@ -276,7 +278,8 @@
     "Arizona tea",
     "Lipton Ice Tea",
     "Lipton Iced Tea",
-    "Nestea Iced Tea"
+    "Nestea Iced Tea",
+    "Iced green tea"
    ],
    "tier": 1
   },
@@ -3041,7 +3044,8 @@
    "tier": 5,
    "aliases": [
     "Hei cha",
-    "Post-fermented tea"
+    "Post-fermented tea",
+    "Fermented tea"
    ]
   },
   {
@@ -3841,6 +3845,35 @@
    "tier": 5,
    "aliases": [
     "Pandan leaf tea"
+   ]
+  },
+  {
+   "answer": "Gum leaf tea",
+   "tier": 5,
+   "aliases": [
+    "Eucalyptus tea",
+    "Gum tea"
+   ]
+  },
+  {
+   "answer": "Teh-O",
+   "tier": 5,
+   "aliases": [
+    "Teh-O kosong"
+   ]
+  },
+  {
+   "answer": "Teh C",
+   "tier": 5,
+   "aliases": [
+    "Teh si"
+   ]
+  },
+  {
+   "answer": "Teh peng",
+   "tier": 5,
+   "aliases": [
+    "Teh ais"
    ]
   },
   {

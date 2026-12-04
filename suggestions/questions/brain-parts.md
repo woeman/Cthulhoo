@@ -6,7 +6,7 @@ Rules: Any named part of the human brain: lobes, folds, nuclei, chambers and the
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (215 answers)
+## Accepted now (216 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Optic chiasm — Optic chiasma
 - Diencephalon — Interbrain | Dencephalon | Iencephalon
 - Mammillary bodies — Mammillary body | Mamillary bodies | Mamillary body
-- Cingulate gyrus — Cingulate cortex | Anterior cingulate cortex | Anterior cingulate | Posterior cingulate cortex | Cingulum | Cingulate
+- Cingulate gyrus — Cingulate cortex | Anterior cingulate cortex | Anterior cingulate | Posterior cingulate cortex | Cingulum | Cingulate | ACC
 - Gyri — Gyrus | Convolutions
 - Sulci — Sulcus | Fissures | Fissure
 - Central sulcus — Fissure of Rolando | Rolandic fissure | Central fissure
@@ -81,7 +81,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Reticular formation — Reticular activating system
 - Vermis — Cerebellar vermis
 - Longitudinal fissure — Great longitudinal fissure | Interhemispheric fissure
-- Suprachiasmatic nucleus — SCN | Suprachiasmatic nuclei
+- Suprachiasmatic nucleus — SCN | Suprachiasmatic nuclei | Body clock | Master clock
 - Orbitofrontal cortex — OFC
 - Entorhinal cortex
 - Dentate gyrus
@@ -89,7 +89,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Postcentral gyrus
 - Brodmann areas — Brodmann area
 
-### Tier 4: obscure (64)
+### Tier 4: obscure (65)
 
 - Epithalamus
 - Subthalamus
@@ -102,7 +102,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cerebellar peduncles — Cerebellar peduncle
 - Red nucleus
 - Ventral tegmental area — VTA
-- Periaqueductal grey — Periaqueductal gray | Central grey | Central gray
+- Periaqueductal grey — Periaqueductal gray | Central grey | Central gray | PAG
 - Raphe nuclei — Raphe nucleus
 - Olive — Olivary body | Olivary nucleus | Olives | Inferior olive
 - Medullary pyramids — Pyramids | Pyramids of the medulla
@@ -155,6 +155,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arcuate fasciculus
 - Basal forebrain
 - Cerebellar cortex
+- Medial temporal lobe — MTL | Medial temporal lobes
 
 ### Tier 5: expert (78)
 
@@ -243,7 +244,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Locus coeruleus — Locus ceruleus | Locus caeruleus | Blue spot
 - Zona incerta
 
-## Refused on purpose (21)
+## Refused on purpose (26)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -257,7 +258,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Optic nerve — "Strictly an outgrowth of the brain, but it counts as a nerve, and nerves are left out."
 - Cranial nerves | Cranial nerve | Olfactory nerve | Vagus nerve | Trigeminal nerve | Facial nerve | Auditory nerve | Oculomotor nerve | Nerve | Nerves — "A nerve leaving the brain, not part of it."
 - Cerebrospinal fluid | CSF | Spinal fluid — "The fluid the brain floats in, not a part of it."
-- Mind | Consciousness | Subconscious | Psyche | Memory — "What the brain does, not a part of it."
+- Mind | Consciousness | Subconscious | Psyche | Memory | Mind's eye — "What the brain does, not a part of it."
 - Ego | Id | Superego — "Freud's parts of the mind, not of the brain."
 - Soul — "Not a part of the brain, whatever Descartes thought."
 - Reptilian brain | Lizard brain | Triune brain | Paleomammalian brain — "A discredited 1960s theory, not a real part of the brain."
@@ -268,3 +269,8 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Glia | Glial cell | Glial cells | Astrocyte | Astrocytes | Oligodendrocyte | Microglia | Purkinje cell | Purkinje cells | Pyramidal cell | Mirror neuron | Mirror neurons — "A single kind of cell, far too small to count as a part."
 - Retina | Eye | Eyes | Eyeball — "Grown out of the brain before birth, but it belongs to the eye now."
 - Encephalon — "That's the whole brain. Which part?"
+- Default mode network | DMN — "A network of regions that hum together at rest, not one part."
+- Wrinkles | Brain wrinkles | Wrinkle | Grooves | Ridges | Folds — "The folds have names of their own. Name one."
+- Brain freeze | Ice cream headache — "A headache from cold food, not a part of the brain."
+- Head | Noggin | Melon | Scalp — "The whole head. The deep wants a part of the brain inside it."
+- Stroke | Concussion | Cerebral palsy | Brain tumour | Brain tumor | Epilepsy | Migraine | Dementia | Alzheimer's | Aneurysm | Brain bleed | Seizure — "An illness or injury, not a part of the brain."

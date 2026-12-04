@@ -6,7 +6,7 @@ Rules: Any word or name, from qwerty to Qatar, with a Q that has no U straight a
 
 Spelling counts on this question: answers must match exactly.
 
-## Accepted now (276 answers)
+## Accepted now (303 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -18,7 +18,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Qatari — Qataris
 - Qi — Qis
 - Qwerty — Qwertys | Qwerties | Qwerty keyboard
-- Qantas — Qantas Airways
+- Qantas — Qantas Airways | QantasLink
 - Burqa — Burqas
 
 ### Tier 2: common (14)
@@ -154,7 +154,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Zulfiqar — Dhu al-Fiqar | Dhul Fiqar
 - Q*bert
 
-### Tier 5: expert (142)
+### Tier 5: expert (169)
 
 - Buqsha — Buqshas
 - Inqilab — Inqilabs | Inqilab Zindabad
@@ -298,6 +298,33 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Qiang
 - Qinzhou
 - Qianjiang
+- Qwertz
+- QWOP
+- Qwikster
+- Qorvo
+- IQOS
+- Qabili palaw — Qabuli palaw | Qabuli pulao | Qabili pulao | Qabuli
+- Koyaanisqatsi
+- Qormi
+- Qrendi
+- Ħaġar Qim — Hagar Qim
+- Qawra
+- Qala
+- Qufu
+- Jiuquan
+- Qamdo
+- Qarqar — Battle of Qarqar
+- Qadesh — Battle of Qadesh
+- Qatna
+- Qohelet — Qoheleth
+- Qorban
+- Qaraqalpaqstan
+- Qashqadaryo
+- Qax
+- Qazax
+- Aqiqah — Aqeeqah
+- Aqidah — Aqeedah
+- Iqta
 
 ### Tier 6: rare jackpots (2)
 
@@ -308,7 +335,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Queen | Quiz | Quick | Quiet | Quite | Question | Queue | Mosque | Unique | Antique | Technique | Cheque | Plaque | Opaque | Equal | Square | Quran | Iroquois | Mozambique | Quebec | Quito | Albuquerque | Burqua | Inquilab | Siddiqui | Qureshi | Quinoa | Quorn | Quokka | Tranquil | Liquor | Quetta | Qumran | Qum | Umm al-Quwain | Quanzhou | Shaquille | Shaquille O'Neal | Quasar | Quark | Quay | Quill | Quilt | Quota | Quote | Squid | Squirrel | Banquet | Conquer | Racquet | Lacquer | Mosquito | Picturesque | Grotesque | Etiquette | Bouquet | Croquet | Turquoise | Masquerade | Quasimodo | Qualcomm | Quidditch | Quatar | Iraqui | Qutb | Qusay | Qutub Minar | Baqubah | Quantas | Al-Queda | Al-Quaeda | Al-Quaida | Quatari | Iraquis | Niquab | Quantum | Quraysh | Queensland | Brusque | Physique | Squash | Sequin | Request | Aqua | Qunu | Qusayr — "There's a U right after the Q."
+- Queen | Quiz | Quick | Quiet | Quite | Question | Queue | Mosque | Unique | Antique | Technique | Cheque | Plaque | Opaque | Equal | Square | Quran | Iroquois | Mozambique | Quebec | Quito | Albuquerque | Burqua | Inquilab | Siddiqui | Qureshi | Quinoa | Quorn | Quokka | Tranquil | Liquor | Quetta | Qumran | Qum | Umm al-Quwain | Quanzhou | Shaquille | Shaquille O'Neal | Quasar | Quark | Quay | Quill | Quilt | Quota | Quote | Squid | Squirrel | Banquet | Conquer | Racquet | Lacquer | Mosquito | Picturesque | Grotesque | Etiquette | Bouquet | Croquet | Turquoise | Masquerade | Quasimodo | Qualcomm | Quidditch | Quatar | Iraqui | Qutb | Qusay | Qutub Minar | Baqubah | Quantas | Al-Queda | Al-Quaeda | Al-Quaida | Quatari | Iraquis | Niquab | Quantum | Quraysh | Queensland | Brusque | Physique | Squash | Sequin | Request | Aqua | Qunu | Qusayr | Quoll | Quolls | Quandong | Queanbeyan | Quirindi | Quilpie | Qudos | Qudos Bank Arena | Quakers Hill | Liqueur | Clique | Quokkas | Quarantine | Quarry | Quarter | Quartz | Quest | Quiche | Quince | Quit | Quotient | Quack | Quail | Quaint | Quake | Qualify | Quality | Quantity | Quarrel | Quaver | Queasy | Quibble | Quicksand | Quirk | Quiver | Quorum | Squeeze | Squad | Squat | Squeak | Squirt | Squish | Acquire | Aquarium | Aquatic | Boutique | Croquette | Equator | Equation | Equip | Equity | Frequent | Inquiry | Jacquard | Liquid | Marquee | Mystique | Quixotic | Require | Sequel | Sequence | Tequila | Toque | Ubiquitous | Basque | Burlesque | Critique | Torque — "There's a U right after the Q."
 - Korma | Kebab | Kabbalah | Khat | Shekel | Souk | Fakir | Umiak | Kayak | Chi | Kaddish | Kadi | Burka | Burkha | Gaddafi | Chungking | Peking | Koran | Tarik | Kandahar | Burkini | Kaph | Xhosa | Nunavut | Inuktitut | Inuksuk | Inukshuk — "No Q in that spelling."
 - Q | Qs — "Just the letter. The deep wants a word."
-- QED | QC | QR | QR code | QPR | QVC | Esq | Seq | Qid | QT | BBQ | HQ | IQ | FAQ | Q&A | SQL | QLD — "An abbreviation, so the deep won't take it."
+- QED | QC | QR | QR code | QPR | QVC | Esq | Seq | Qid | QT | BBQ | HQ | IQ | FAQ | Q&A | SQL | QLD | QVB | QBE | QSuper | QPAC | QAGOMA | KC | FAQs — "An abbreviation, so the deep won't take it."

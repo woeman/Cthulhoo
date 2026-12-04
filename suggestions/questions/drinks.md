@@ -6,7 +6,7 @@ Rules: Any drink, hot or cold, with or without alcohol, by its everyday name, it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1296 answers)
+## Accepted now (1300 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water — Tap water | Mineral water | Sparkling water | Soda water | Bottled water | H2O | Aqua
 - Milk — Chocolate milk | Flavoured milk | Strawberry milk | Iced chocolate | Hot chocolate | Milo | Cocoa
 - Coffee — Latte | Cappuccino | Flat white | Espresso | Long black | Iced coffee | Mocha | Expresso | Café solo | Caffè espresso | Shot of espresso | Single espresso | Single shot | Espresso shot | Shot of coffee | Coffee shot | Single shot espresso | Shot | Italian coffee | Un caffè | Caffè normale | Caffè latte | Café latte | Oat latte | Oat milk latte | Soy latte | Skinny latte | Soy milk latte | Almond latte | Almond milk latte | Skim latte | Skim milk latte | Coconut latte | Coconut milk latte | Macadamia latte | Macadamia milk latte | Lactose free latte | Full cream latte | Decaf latte | Large latte | Small latte | Regular latte | Medium latte | Strong latte | Weak latte | Double shot latte | Extra hot latte | Hot latte | Takeaway latte | Half strength latte | Latty | Lattay | Latay | Lahtay | Three quarter latte | 3/4 latte | Long latte | Bowl latte | Bowl of latte | Latte bowl | Cappucino | Capuccino | Cappa | Wet cappuccino | Dry cappuccino | Caramel cappuccino | Soy cappuccino | Soy milk cappuccino | Oat cappuccino | Oat milk cappuccino | Almond cappuccino | Almond milk cappuccino | Skim cappuccino | Skim milk cappuccino | Skinny cappuccino | Coconut cappuccino | Coconut milk cappuccino | Macadamia cappuccino | Macadamia milk cappuccino | Lactose free cappuccino | Full cream cappuccino | Decaf cappuccino | Large cappuccino | Small cappuccino | Regular cappuccino | Medium cappuccino | Strong cappuccino | Weak cappuccino | Double shot cappuccino | Extra hot cappuccino | Hot cappuccino | Takeaway cappuccino | Half strength cappuccino | Cap | Soy cap | Skinny cap | Almond cap | Oat cap | Skim cap | Cuppachino | Cuppaccino | Capaccino | Mugaccino | Mugachino | Muggachino | Flattie | Soy flat white | Soy milk flat white | Oat flat white | Oat milk flat white | Almond flat white | Almond milk flat white | Skim flat white | Skim milk flat white | Skinny flat white | Coconut flat white | Coconut milk flat white | Macadamia flat white | Macadamia milk flat white | Lactose free flat white | Full cream flat white | Decaf flat white | Large flat white | Small flat white | Regular flat white | Medium flat white | Strong flat white | Weak flat white | Double shot flat white | Extra hot flat white | Hot flat white | Takeaway flat white | Half strength flat white | Flat | Flatty | Soy flattie | Oat flattie | Short white | Café mocha | Caffè mocha | Mochaccino | Mocha latte | Hot mocha | Mocha coffee | Mocha cappuccino | Soy mocha | Oat mocha | Almond mocha | Skim mocha | Skinny mocha | Decaf mocha | Large mocha | Small mocha | Strong mocha | Moka | Choc coffee | Chocolate coffee | Cocoa coffee | Hot chocolate with coffee | Hot chocolate with a shot | Coffee hot chocolate | Mocachino | Mochachino | Mocaccino | Moccachino | Milo coffee | Coffee Milo | Milo with a shot | Ice coffee | Iced | Café glacé | Cold coffee | Farmers Union Iced Coffee | Farmers Union | FUIC | Dare Iced Coffee | Dare | Ice Break | Oak Iced Coffee | Big M Iced Coffee | Barista Bros | Pauls Iced Coffee | Masters Iced Coffee | Norco Iced Coffee | Iced coffee milk | Carton iced coffee | Japanese iced coffee | Breaka iced coffee | Moove iced coffee | Moove coffee | Big M | Breaka | Tall black
-- Tea — Cup of tea | Cuppa | Green tea | Black tea | Iced tea | Chai | Herbal tea | Green | Chinese green tea | Japanese green tea | Lu cha | Black | Hong cha | Hong cha tea | Kocha | Masala chai | Chai tea | Chai latte | Masala tea | Indian chai | Cutting chai | Dirty chai | Masala chai tea | Chai latte tea | Indian chai tea | Cutting chai tea | Dirty chai tea | Herbal | Herbal infusion | Tisane | Infusion | Herb tea | Herbal infusion tea | Tisane tea | Infusion tea | Ice tea | Lemon iced tea | Peach iced tea | Arizona Iced Tea | Arizona Ice Tea | Arizona tea | Lipton Ice Tea | Lipton Iced Tea | Nestea Iced Tea
+- Tea — Cup of tea | Cuppa | Green tea | Black tea | Iced tea | Chai | Herbal tea | Green | Chinese green tea | Japanese green tea | Lu cha | Black | Hong cha | Hong cha tea | Kocha | Masala chai | Chai tea | Chai latte | Masala tea | Indian chai | Cutting chai | Dirty chai | Masala chai tea | Chai latte tea | Indian chai tea | Cutting chai tea | Dirty chai tea | Chai tea latte | Masala | Herbal | Herbal infusion | Tisane | Infusion | Herb tea | Herbal infusion tea | Tisane tea | Infusion tea | Ice tea | Lemon iced tea | Peach iced tea | Arizona Iced Tea | Arizona Ice Tea | Arizona tea | Lipton Ice Tea | Lipton Iced Tea | Nestea Iced Tea | Iced green tea
 - Juice — Orange juice | OJ | Apple juice | Fruit juice | Pineapple juice | Grape juice | Cranberry juice | Tomato juice | Juice box
 - Coke — Coca-Cola | Cola | Pepsi | Diet Coke | Coke Zero
 - Lemonade — Sprite | 7 Up | Fanta | Solo | Lift | Soft drink | Soda | Pop | Fizzy drink | Ginger beer | Ginger ale | Root beer | Dr Pepper | Creaming soda | Pasito | Lemon squash | Lemon Lime and Bitters | LLB | Passiona | Kirks | Sarsaparilla soft drink | Lemon lime bitters | Soda lime and bitters | Lime and bitters | Lemon lime and bitters with soda
@@ -416,7 +416,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ordinary bitter — Ordinary | Session bitter | Session bitter beer
 - Spiced beer — Spice beer | Spiced ale | Herb beer | Herb and spice beer
 
-### Tier 5: expert (901)
+### Tier 5: expert (905)
 
 - Cortadito
 - Café de olla — Spiced coffee
@@ -554,7 +554,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - London Fog — Earl Grey latte | London Fog tea | Earl Grey latte tea
 - Kashmiri chai — Noon chai | Pink tea | Sheer chai | Kashmiri chai tea | Noon chai tea | Sheer chai tea
 - Kahwa — Kashmiri kahwa | Kahwa tea | Kashmiri kahwa tea
-- Dark tea — Hei cha | Post-fermented tea
+- Dark tea — Hei cha | Post-fermented tea | Fermented tea
 - Brick tea — Tea brick | Compressed tea
 - Golden Monkey — Golden Monkey tea
 - Bi Luo Chun — Pi Lo Chun | Green Snail Spring | Bi Luo Chun tea | Pi Lo Chun tea | Green Snail Spring tea
@@ -658,6 +658,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mulberry leaf tea — Mulberry tea
 - Guava leaf tea — Guava tea
 - Pandan tea — Pandan leaf tea
+- Gum leaf tea — Eucalyptus tea | Gum tea
+- Teh-O — Teh-O kosong
+- Teh C — Teh si
+- Teh peng — Teh ais
 - Monkey-picked oolong — Monkey-picked tea | Monkey picked | Monkey-picked tieguanyin | Monkey-picked oolong tea | Monkey-picked tieguanyin tea
 - Oriental Beauty — Bai Hao | Bai Hao oolong | Dongfang Meiren | Eastern Beauty | Oriental Beauty tea | Bai Hao tea | Bai Hao oolong tea | Dongfang Meiren tea | Eastern Beauty tea
 - John Collins

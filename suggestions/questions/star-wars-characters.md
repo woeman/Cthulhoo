@@ -6,7 +6,7 @@ Rules: Any character from the films, TV series, games, books and comics, includi
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (848 answers)
+## Accepted now (866 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grogu — Baby Yoda | The Child | Din Grogu | Grogu Djarin | Grogoo
 - Kylo Ren — Kylo | Ben Solo | Supreme Leader Kylo Ren | Ren
 - R2-D2 — Artoo | Artoo-Detoo | R2
-- C-3PO — C-3P0 | Threepio | See-Threepio | 3PO
+- C-3PO — C-3P0 | Threepio | See-Threepio | 3PO | Goldenrod
 
 ### Tier 2: common (30)
 
@@ -291,7 +291,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Red Leader — Garven Dreis
 - Gold Leader — Dutch Vander | Jon Vander
 - Dak Ralter — Ralter
-- Figrin D'an
+- Figrin D'an — Modal Nodes | Figrin D'an and the Modal Nodes
 - Momaw Nadon — Hammerhead
 - Malakili
 - Droopy McCool — McCool
@@ -422,7 +422,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trace Martez — Trace | Martez
 - Rafa Martez — Rafa
 
-### Tier 5: expert (445)
+### Tier 5: expert (463)
 
 - Commander Bacara — Bacara
 - Commander Neyo — Neyo
@@ -440,7 +440,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Steela Gerrera
 - Rush Clovis — Clovis
 - Onaconda Farr
-- Korkie Kryze
+- Korkie Kryze — Korkie
 - Almec — Prime Minister Almec
 - Rook Kast — Kast
 - Latts Razzi — Razzi
@@ -582,8 +582,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Borsk Fey'lya — Fey'lya
 - Winter
 - Abeloth
-- Tahiri Veila — Veila
-- Tsavong Lah — Lah
+- Tahiri Veila — Veila | Tahiri
+- Tsavong Lah — Lah | Warmaster Tsavong Lah
 - Lowbacca — Lowie
 - Zekk
 - Wes Janson — Janson
@@ -598,7 +598,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rae Sloane — Sloane
 - Norra Wexley
 - Jas Emari — Emari
-- Sinjir Rath Velus — Velus
+- Sinjir Rath Velus — Velus | Sinjir
 - Gallius Rax — Rax
 - Avar Kriss — Kriss
 - Elzar Mann
@@ -861,7 +861,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sun Fac
 - Tivik
 - Edrio Two Tubes
-- Benthic Two Tubes — Two Tubes
+- Benthic Two Tubes — Two Tubes | Benthic
 - Weeteef Cyu-Bee
 - Nubs
 - Cin Drallig
@@ -869,6 +869,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beilert Valance — Valance
 - Jessika Pava
 - Vober Dand
+- Moroff
+- Sarco Plank
+- Rako Hardeen
+- Wullffwarro
+- Captain Pyre
+- Vi Moradi
+- Shimrra — Shimrra Jamaane | Supreme Overlord Shimrra
+- Cilghal
+- Tionne — Tionne Solusar
+- Kam Solusar
+- Dorsk 81
+- Ganner Rhysode — Ganner
+- Valin Horn
+- Jysella Horn
+- Kento Marek
+- BoShek
+- Lak Sivrak
+- Chalmun
 
 ### Tier 6: rare jackpots (3)
 
@@ -876,7 +894,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Willrow Hood — Ice Cream Maker Guy
 - Snaggletooth — Zutton
 
-## Refused on purpose (33)
+## Refused on purpose (34)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -912,4 +930,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Mandalore — "A planet, and a title many Mandalorians have held. Name one of them."
 - Star Wars — "The whole saga, not one character."
 - Gandalf | Frodo Baggins | Gollum | Aragorn | Bilbo Baggins | Legolas — "Wrong saga: that's Middle-earth."
-- Rocket Raccoon | Baby Groot | Star-Lord — "Marvel, not Star Wars."
+- Rocket Raccoon | Baby Groot | Star-Lord | Iron Man | Spider-Man | Captain America | Black Widow — "Marvel, not Star Wars."
+- Paul Atreides | Muad'Dib | Duncan Idaho | Stilgar | Baron Harkonnen | Shai-Hulud | Lady Jessica — "From Frank Herbert's desert saga, not Star Wars."
