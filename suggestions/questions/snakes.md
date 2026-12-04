@@ -6,7 +6,7 @@ Rules: Any snake, living or extinct, as a group or a single species: cobras, pyt
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (421 answers)
+## Accepted now (445 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -46,7 +46,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Death Adder — Common death adder | Death Adder snake | Northern death adder | Desert death adder | Acanthophis | Acanthophis antarcticus
 - Taipan — Taipan snake | Oxyuranus
 - Inland Taipan — Fierce snake | Small-scaled snake | Western taipan | Inland Taipan snake | Oxyuranus microlepidotus
-- Tiger Snake — Mainland tiger snake | Eastern tiger snake | Black tiger snake | Notechis | Notechis scutatus | Tasmanian tiger snake | Chappell Island tiger snake | Western tiger snake
+- Tiger Snake — Mainland tiger snake | Eastern tiger snake | Black tiger snake | Notechis | Notechis scutatus | Tasmanian tiger snake | Chappell Island tiger snake | Western tiger snake | Krefft's tiger snake
 - Brown Snake — DeKay's brown snake | Pseudonaja
 - Krait — Krait snake | Bungarus
 - Boomslang — Boomslang snake | Dispholidus typus
@@ -69,7 +69,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Common Krait — Indian krait | Common Krait snake | Bungarus caeruleus
 - Banded Krait — Banded Krait snake
 - Sea Krait — Banded sea krait | Yellow-lipped sea krait | Sea Krait snake | Laticauda
-- Russell's Viper — Chain viper | Daboia | Russell's Viper snake | Daboia russelii
+- Russell's Viper — Chain viper | Daboia | Russell's Viper snake | Daboia russelii | Tic polonga
 - Saw-scaled Viper — Carpet viper | Echis | Saw-scaled Viper snake | Phoorsa | Echis carinatus
 - Horned Viper — Horned Viper snake | Cerastes
 - Rhinoceros Viper — Rhino viper | River jack | Rhinoceros Viper snake | Bitis nasicornis
@@ -91,14 +91,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Racer — Eastern racer | North American racer | Blue racer | Racer snake
 - Black Racer — Southern black racer | Black Racer snake
 - Coachwhip — Coachwhip snake | Masticophis
-- Indigo Snake — Eastern indigo snake | Indigo | Drymarchon
+- Indigo Snake — Eastern indigo snake | Indigo | Drymarchon | Eastern indigo
 - Gopher Snake — Pituophis
 - Bullsnake
 - Pine Snake
 - Ringneck Snake — Ring-necked snake | Ringneck | Diadophis
 - Ribbon Snake
 - Green Snake — Opheodrys
-- Brown Tree Snake — Night tiger | Boiga irregularis
+- Brown Tree Snake — Night tiger | Boiga irregularis | Brown tree
 - Flying Snake — Flying tree snake | Gliding snake | Chrysopelea
 - Vine Snake — Asian vine snake | Green vine snake | Oriental whip snake | Ahaetulla
 - Tentacled Snake — Erpeton | Erpeton tentaculatum
@@ -121,7 +121,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Black Rat Snake — Pilot snake
 - Eastern Coral Snake — Harlequin coral snake | Micrurus fulvius
 - Blacksnake
-- Yellow-bellied Sea Snake — Pelagic sea snake | Hydrophis platurus | Pelamis platura
+- Yellow-bellied Sea Snake — Pelagic sea snake | Hydrophis platurus | Pelamis platura | Pelamis
 - Habu — Habu snake | Okinawa habu | Protobothrops flavoviridis
 
 ### Tier 4: obscure (101)
@@ -215,7 +215,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Belcher's Sea Snake — Faint-banded sea snake
 - Texas Coral Snake
 - Arizona Coral Snake — Sonoran coral snake | Western coral snake | Micruroides euryxanthus
-- Blue Coral Snake — Blue Malaysian coral snake
+- Blue Coral Snake — Blue Malaysian coral snake | Malaysian blue coral snake | Long-glanded coral snake | Blue long-glanded coral snake
 - Elapid — Elapidae | Elapid snake
 - Colubrid — Colubridae | Colubrid snake
 - Western Rattlesnake — Northern Pacific rattlesnake | Western Rattler
@@ -228,7 +228,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Central American Boa — Boa imperator | Central American Boa snake
 - Honduran Milk Snake — Lampropeltis hondurensis
 
-### Tier 5: expert (212)
+### Tier 5: expert (236)
 
 - Caspian Cobra — Oxus cobra | Caspian Cobra snake
 - Snouted Cobra — Snouted Cobra snake
@@ -241,7 +241,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sunda King Cobra — Sunda King Cobra snake | Ophiophagus bungarus
 - Western Ghats King Cobra — Kaalinga | Western Ghats King Cobra snake | Ophiophagus kaalinga
 - Luzon King Cobra — Luzon King Cobra snake | Ophiophagus salvatoris
-- Central Ranges Taipan — Central Ranges Taipan snake
+- Central Ranges Taipan — Central Ranges Taipan snake | Western desert taipan
 - Meadow Viper — Orsini's viper | Meadow Viper snake
 - Lataste's Viper — Lataste's Viper snake
 - Seoane's Viper — Seoane's Viper snake
@@ -270,15 +270,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jumping Viper — Jumping pit viper | Jumping Viper snake
 - Mangrove Pit Viper — Mangrove Pit Viper snake
 - Malabar Pit Viper — Malabar Pit Viper snake
-- Hundred-pace Viper — Hundred pacer | Sharp-nosed viper | Hundred-pace Viper snake | Chinese moccasin | Deinagkistrodon acutus
+- Hundred-pace Viper — Hundred pacer | Sharp-nosed viper | Hundred-pace Viper snake | Chinese moccasin | Deinagkistrodon acutus | Five-pacer | Five-pace viper
 - Himalayan Pit Viper — Himalayan Pit Viper snake
 - Rough-scaled Snake — Clarence River snake | Tropidechis carinatus
 - Small-eyed Snake — Eastern small-eyed snake | Cryptophis nigrescens
 - Yellow-faced Whip Snake
 - Broad-headed Snake
 - Stephens's Banded Snake
-- Collett's Snake
-- Curl Snake
+- Collett's Snake — Collett's black snake
+- Curl Snake — Myall snake
 - Blue-bellied Black Snake — Spotted black snake
 - Spotted Python — Spotted Python snake
 - Stimson's Python — Stimson's Python snake
@@ -438,10 +438,34 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tachymenoides harrisonfordi
 - Golden-crowned Snake — Cacophis squamulosus
 - Dwyer's Snake — Dwyer's black-headed snake | Parasuta dwyeri
-- Centralian Python — Bredl's python | Centralian carpet python | Morelia bredli
+- Centralian Python — Bredl's python | Centralian carpet python | Morelia bredli | Bredli
 - Arafura File Snake — Acrochordus arafurae
 - Little File Snake — Acrochordus granulatus
 - White-bellied Mangrove Snake — Fordonia leucobalia
+- De Vis' banded snake — De Vis's banded snake
+- Cape file snake
+- Goldie's tree cobra — Tree cobra
+- Desert black snake — Black desert cobra | Walterinnesia
+- Namaqua dwarf adder
+- Horned sea snake — Spiny-headed sea snake
+- Northern tree snake
+- Ornamental snake
+- Robust burrowing snake
+- Desert banded snake
+- Narrow-banded snake — Narrow-banded shovel-nosed snake
+- Jan's banded snake
+- Black-naped snake
+- Moon snake — Orange-naped snake
+- Australian coral snake
+- Mallee black-backed snake
+- Peninsula brown snake
+- Ingram's brown snake
+- Speckled brown snake
+- Ringed brown snake
+- Ord curl snake
+- Butler's snake — Spotted mulga snake | Spotted mulga
+- Papuan black snake
+- Pygmy mulga snake
 
 ### Tier 6: rare jackpots (3)
 
@@ -449,7 +473,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barbados Threadsnake — Leptotyphlops carlae | Tetracheilostoma carlae
 - Salazar's Pit Viper — Salazar pit viper | Trimeresurus salazar | Salazar's Pit Viper snake
 
-## Refused on purpose (34)
+## Refused on purpose (36)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -470,7 +494,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Hydra | Lernaean Hydra — "A many-headed monster of Greek myth."
 - Medusa | Gorgon — "A Gorgon of Greek myth, with snakes for hair."
 - Sea serpent | Sea monster | Loch Ness Monster | Nessie — "A sailors' tale, never caught."
-- Nagas | Shesha | Ananta | Apep | Apophis | Nagaraja — "Serpent beings of myth, not of any field guide."
+- Nagas | Shesha | Ananta | Apep | Apophis | Nagaraja | Wadjet | Ladon | Ningishzida | Ningizzida — "Serpent beings of myth, not of any field guide."
 - Dragon | Wyrm | Wyvern — "A creature of legend."
 - Kaa — "The python in The Jungle Book: a character, not a species."
 - Naginis — "Voldemort's snake in Harry Potter: a character, not a species."
@@ -487,3 +511,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Rainbow Serpent | Wagyl | Waugal | Ngalyod — "An ancestral creator being in Aboriginal belief, not a species in any field guide."
 - Snake bean | Snake beans | Yardlong bean | Snake gourd — "A long green bean, not a snake."
 - Snakes and ladders | Chutes and Ladders — "A board game. The snakes are only drawn on."
+- Snake Plissken — "A soldier called Snake, not a snake."
+- Kobe Bryant — "A basketballer nicknamed the Black Mamba, not the snake."

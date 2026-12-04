@@ -926,7 +926,8 @@
    "aliases": [
     "Long-nose pliers",
     "Snipe-nose pliers",
-    "Nose pliers"
+    "Nose pliers",
+    "Pointy-nose pliers"
    ]
   },
   {
@@ -1926,7 +1927,8 @@
    "aliases": [
     "Torx",
     "Torx key",
-    "Star key"
+    "Star key",
+    "Torx driver"
    ]
   },
   {
@@ -2252,7 +2254,8 @@
     "Tester",
     "Line tester",
     "Neon screwdriver",
-    "Test pen"
+    "Test pen",
+    "Test light"
    ]
   },
   {
@@ -2748,7 +2751,9 @@
    "answer": "Froe",
    "tier": 5,
    "aliases": [
-    "Frow"
+    "Frow",
+    "Froe and mallet",
+    "Shingle froe"
    ]
   },
   {
@@ -3361,6 +3366,104 @@
   },
   {
    "answer": "Boomerang",
+   "tier": 5
+  },
+  {
+   "answer": "Honing guide",
+   "tier": 5
+  },
+  {
+   "answer": "Log tongs",
+   "tier": 5,
+   "aliases": [
+    "Timber tongs",
+    "Skidding tongs"
+   ]
+  },
+  {
+   "answer": "Log jack",
+   "tier": 5,
+   "aliases": [
+    "Timber jack",
+    "Log lifter"
+   ]
+  },
+  {
+   "answer": "Bark spud",
+   "tier": 5,
+   "aliases": [
+    "Peeling spud",
+    "Barking spud"
+   ]
+  },
+  {
+   "answer": "Ulu knife",
+   "tier": 5
+  },
+  {
+   "answer": "Dapping block",
+   "tier": 5,
+   "aliases": [
+    "Doming block",
+    "Dapping punch",
+    "Doming punch",
+    "Dapping set"
+   ]
+  },
+  {
+   "answer": "Flatter hammer",
+   "tier": 5
+  },
+  {
+   "answer": "Set hammer",
+   "tier": 5
+  },
+  {
+   "answer": "Hot cut",
+   "tier": 5,
+   "aliases": [
+    "Hot chisel",
+    "Hot cut chisel",
+    "Hot set"
+   ]
+  },
+  {
+   "answer": "Bucking bar",
+   "tier": 5
+  },
+  {
+   "answer": "Body hammer",
+   "tier": 5,
+   "aliases": [
+    "Panel beating hammer",
+    "Panel beater's hammer",
+    "Bumping hammer"
+   ]
+  },
+  {
+   "answer": "Sail needle",
+   "tier": 5,
+   "aliases": [
+    "Sailmaker's needle"
+   ]
+  },
+  {
+   "answer": "Sailmaker's palm",
+   "tier": 5,
+   "aliases": [
+    "Sewing palm",
+    "Sail palm"
+   ]
+  },
+  {
+   "answer": "Caulking mallet",
+   "tier": 5,
+   "aliases": [
+    "Caulker's mallet"
+   ]
+  },
+  {
+   "answer": "Raising hammer",
    "tier": 5
   },
   {

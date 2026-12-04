@@ -6,7 +6,7 @@ Rules: Any appliance, utensil, piece of cookware, fitting or food you would find
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2582 answers)
+## Accepted now (2597 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -139,7 +139,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Monkey wrench
 - Socket wrench — Socket set | Ratchet | Ratchet spanner | Ratchet wrench | Socket spanner | Sockets
 - Allen key — Hex key | Allen wrench | Hex wrench | Allen keys | Hex keys | Allan key | Allen
-- Needle-nose pliers — Long-nose pliers | Snipe-nose pliers | Nose pliers
+- Needle-nose pliers — Long-nose pliers | Snipe-nose pliers | Nose pliers | Pointy-nose pliers
 - Wire cutters — Side cutters | Snips | Diagonal cutters | Diagonal pliers | Dykes | Wire cutter | Cutters
 - Spirit level — Level | Bubble level | Torpedo level | Carpenter's level | Laser level | Line level | Water level
 - Crowbar — Wrecking bar | Pry bar | Jemmy | Jimmy | Gooseneck bar | Flat bar | Wonder Bar | Lever | Pinch bar | Nail bar | Claw bar | Prise bar
@@ -752,7 +752,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pili nut — Pili
 - Soy nut — Soya nut | Roasted soybean | Roasted soybean nut
 
-### Tier 5: expert (1851)
+### Tier 5: expert (1866)
 
 - Cross-peen hammer — Cross pein hammer | Warrington hammer
 - Pin hammer
@@ -787,7 +787,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stubby screwdriver — Stubby
 - Jeweller's screwdriver — Jeweler's screwdriver | Precision screwdriver | Watchmaker's screwdriver
 - Pozidriv screwdriver — Pozidriv | Pozi screwdriver | Pozidrive screwdriver | Pozi
-- Torx screwdriver — Torx | Torx key | Star key
+- Torx screwdriver — Torx | Torx key | Star key | Torx driver
 - Nut driver — Nut spinner
 - Ring spanner — Box-end wrench | Ring wrench
 - Open-ended spanner — Open-end wrench | Open-end spanner
@@ -829,7 +829,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car jack — Jack | Scissor jack | Bottle jack | Trolley jack | Floor jack
 - Grease gun
 - Glue gun — Hot glue gun
-- Voltage tester — Test screwdriver | Neon tester | Mains tester | Electrical tester | Circuit tester | Voltage pen | Tester screwdriver | Tester | Line tester | Neon screwdriver | Test pen
+- Voltage tester — Test screwdriver | Neon tester | Mains tester | Electrical tester | Circuit tester | Voltage pen | Tester screwdriver | Tester | Line tester | Neon screwdriver | Test pen | Test light
 - Drain snake — Plumber's snake | Drain auger | Toilet auger | Plumbing snake | Drain rods | Drain rod
 - Ice axe — Piolet
 - Ice pick
@@ -903,7 +903,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hook knife — Spoon knife | Crooked knife
 - Inshave — Scorp
 - Travisher
-- Froe — Frow
+- Froe — Frow | Froe and mallet | Shingle froe
 - Cant hook — Peavey | Cant dog
 - Pulaski — Pulaski axe
 - Halligan bar — Halligan | Hooligan tool
@@ -1002,6 +1002,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Woomera — Spear-thrower | Woomerah
 - Grinding stone
 - Boomerang
+- Honing guide
+- Log tongs — Timber tongs | Skidding tongs
+- Log jack — Timber jack | Log lifter
+- Bark spud — Peeling spud | Barking spud
+- Ulu knife
+- Dapping block — Doming block | Dapping punch | Doming punch | Dapping set
+- Flatter hammer
+- Set hammer
+- Hot cut — Hot chisel | Hot cut chisel | Hot set
+- Bucking bar
+- Body hammer — Panel beating hammer | Panel beater's hammer | Bumping hammer
+- Sail needle — Sailmaker's needle
+- Sailmaker's palm — Sewing palm | Sail palm
+- Caulking mallet — Caulker's mallet
+- Raising hammer
 - Marlinspike — Marline spike
 - Caulking iron — Caulking chisel | Making iron | Reaming iron
 - Croze — Crozer | Croze iron

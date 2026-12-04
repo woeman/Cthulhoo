@@ -14,7 +14,9 @@
     "America",
     "The States",
     "Estados Unidos",
-    "Murica"
+    "Murica",
+    "EE.UU.",
+    "Uncle Sam"
    ],
    "tier": 1,
    "lenient": [
@@ -23,11 +25,20 @@
       "America"
      ],
      "line": "America is two whole continents and you named all of it. The deep has narrowed it down to one country. Counted."
+    },
+    {
+     "said": [
+      "Uncle Sam"
+     ],
+     "line": "The bearded fellow in the top hat stands for the whole country. The deep counts him."
     }
    ]
   },
   {
    "answer": "Canada",
+   "aliases": [
+    "Dominion of Canada"
+   ],
    "tier": 1,
    "lore": "Has the longest coastline of any country on Earth."
   },
@@ -60,7 +71,8 @@
   {
    "answer": "Chile",
    "aliases": [
-    "Chilli"
+    "Chilli",
+    "Republic of Chile"
    ],
    "tier": 2
   },
@@ -78,6 +90,9 @@
   },
   {
    "answer": "Cuba",
+   "aliases": [
+    "Republic of Cuba"
+   ],
    "tier": 2
   },
   {
@@ -267,6 +282,11 @@
   },
   {
    "answer": "Puerto Rico",
+   "aliases": [
+    "Panama Canal Zone",
+    "Canal Zone",
+    "Navassa Island"
+   ],
    "reason": "A territory of the United States, not a sovereign state."
   },
   {
@@ -526,7 +546,8 @@
   {
    "answer": "Gran Colombia",
    "aliases": [
-    "Great Colombia"
+    "Great Colombia",
+    "New Granada"
    ],
    "reason": "Gone since 1831. Its pieces are countries now, though."
   },
@@ -604,7 +625,19 @@
     "Vancouver",
     "Montreal",
     "Los Angeles",
-    "New York City"
+    "New York City",
+    "Santo Domingo",
+    "Tegucigalpa",
+    "Managua",
+    "Port-au-Prince",
+    "Bridgetown",
+    "Port of Spain",
+    "Paramaribo",
+    "Belmopan",
+    "Nassau",
+    "Castries",
+    "Basseterre",
+    "Roseau"
    ],
    "reason": "A city. Name the country it's in."
   },
@@ -633,6 +666,41 @@
     "Olmecs"
    ],
    "reason": "An empire long gone, not a country today."
+  },
+  {
+   "answer": "Cuba Libre",
+   "reason": "Rum, cola and lime. Order a country instead."
+  },
+  {
+   "answer": "Andes",
+   "aliases": [
+    "Andes Mountains",
+    "Rocky Mountains",
+    "Rockies"
+   ],
+   "reason": "A mountain range, not a country."
+  },
+  {
+   "answer": "Yucatán",
+   "aliases": [
+    "Yucatán Peninsula"
+   ],
+   "reason": "A region of Mexico, not a country."
+  },
+  {
+   "answer": "Mosquito Coast",
+   "aliases": [
+    "Miskito Coast"
+   ],
+   "reason": "A stretch of Central America's Caribbean shore, not a country."
+  },
+  {
+   "answer": "Australia",
+   "aliases": [
+    "New Zealand",
+    "Aotearoa"
+   ],
+   "reason": "Wrong side of the Pacific. The deep wants the Americas."
   }
  ],
  "decoys": [

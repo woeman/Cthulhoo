@@ -86,7 +86,8 @@
     "Archbishop Tutu",
     "Archbishop Desmond Tutu",
     "Bishop Tutu",
-    "Bishop Desmond Tutu"
+    "Bishop Desmond Tutu",
+    "Desmond"
    ],
    "tier": 2
   },
@@ -156,7 +157,8 @@
    "aliases": [
     "Wilson",
     "President Wilson",
-    "Thomas Woodrow Wilson"
+    "Thomas Woodrow Wilson",
+    "Woodrow"
    ],
    "tier": 2,
    "lore": "Honoured for founding the League of Nations, which his own country never joined."
@@ -296,7 +298,8 @@
   {
    "answer": "Wangari Maathai",
    "aliases": [
-    "Maathai"
+    "Maathai",
+    "Wangari"
    ],
    "tier": 3
   },
@@ -381,14 +384,16 @@
   {
    "answer": "Rigoberta Menchú",
    "aliases": [
-    "Menchú"
+    "Menchú",
+    "Rigoberta"
    ],
    "tier": 3
   },
   {
    "answer": "Shirin Ebadi",
    "aliases": [
-    "Ebadi"
+    "Ebadi",
+    "Shirin"
    ],
    "tier": 3
   },
@@ -550,7 +555,8 @@
   {
    "answer": "Narges Mohammadi",
    "aliases": [
-    "Mohammadi"
+    "Mohammadi",
+    "Narges"
    ],
    "tier": 4,
    "lore": "In prison in Iran when she won in 2023. Her teenage twins accepted it for her in Oslo."
@@ -1313,7 +1319,26 @@
     "Bob Hawke",
     "Gough Whitlam",
     "Malcolm Fraser",
-    "Elon Musk"
+    "Elon Musk",
+    "Xanana Gusmão",
+    "Xanana",
+    "Anthony Fauci",
+    "Fauci",
+    "Adolf Hitler",
+    "Joseph Stalin",
+    "Stalin",
+    "Benito Mussolini",
+    "Mussolini",
+    "Vladimir Putin",
+    "Putin",
+    "Kim Jong Un",
+    "Fidel Castro",
+    "Che Guevara",
+    "Joe Biden",
+    "Biden",
+    "Hillary Clinton",
+    "Bob Brown",
+    "Julia Gillard"
    ],
    "reason": "Never a winner of the Peace Prize."
   },
@@ -1331,7 +1356,12 @@
     "UNESCO",
     "WWF",
     "League of Nations",
-    "World Bank"
+    "World Bank",
+    "Salvation Army",
+    "Rotary",
+    "Rotary International",
+    "Wikipedia",
+    "Médecins du Monde"
    ],
    "reason": "Never a winner of the Peace Prize."
   },
@@ -1349,6 +1379,71 @@
     "Alexander Solzhenitsyn"
    ],
    "reason": "His Nobel was for Literature, in 1970."
+  },
+  {
+   "answer": "Bob Dylan",
+   "aliases": [
+    "Ernest Hemingway",
+    "Hemingway",
+    "Boris Pasternak",
+    "Pasternak",
+    "Patrick White",
+    "Kazuo Ishiguro",
+    "Toni Morrison",
+    "Gabriel García Márquez",
+    "Albert Camus",
+    "Camus",
+    "Jean-Paul Sartre",
+    "Samuel Beckett",
+    "W. B. Yeats",
+    "Seamus Heaney",
+    "Doris Lessing",
+    "Alice Munro",
+    "Rudyard Kipling",
+    "Kipling",
+    "George Bernard Shaw",
+    "Mikhail Sholokhov",
+    "Han Kang",
+    "Orhan Pamuk",
+    "Hermann Hesse",
+    "Thomas Mann",
+    "Bertrand Russell",
+    "Pablo Neruda",
+    "Neruda",
+    "John Steinbeck",
+    "Steinbeck",
+    "William Faulkner",
+    "Faulkner"
+   ],
+   "reason": "A Nobel winner, but for Literature, not peace."
+  },
+  {
+   "answer": "Howard Florey",
+   "aliases": [
+    "Florey",
+    "Niels Bohr",
+    "Richard Feynman",
+    "Feynman",
+    "Alexander Fleming",
+    "Elizabeth Blackburn",
+    "Barry Marshall",
+    "Peter Doherty",
+    "Brian Schmidt",
+    "Macfarlane Burnet",
+    "John Eccles",
+    "Lawrence Bragg",
+    "Max Planck",
+    "Erwin Schrödinger",
+    "Enrico Fermi",
+    "Paul Dirac",
+    "Watson and Crick",
+    "Francis Crick",
+    "James Watson",
+    "Ivan Pavlov",
+    "Pavlov",
+    "Dorothy Hodgkin"
+   ],
+   "reason": "A Nobel winner, but for science, not peace."
   }
  ],
  "section": "World"

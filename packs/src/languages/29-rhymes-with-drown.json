@@ -557,6 +557,41 @@
    "tier": 5
   },
   {
+   "answer": "Goosedown",
+   "tier": 5,
+   "lore": "The softest under-feathers of a goose, the filling of the best doonas."
+  },
+  {
+   "answer": "Burndown",
+   "tier": 5,
+   "lore": "A chart of the work left to do, burning down towards the deadline."
+  },
+  {
+   "answer": "Hicktown",
+   "tier": 5,
+   "lore": "A small country town, as city folk unkindly call it."
+  },
+  {
+   "answer": "Eco-town",
+   "tier": 5,
+   "lore": "A new town planned to go easy on the planet."
+  },
+  {
+   "answer": "Toned-down",
+   "tier": 5,
+   "lore": "Made quieter, plainer or less shocking."
+  },
+  {
+   "answer": "Slimmed-down",
+   "tier": 5,
+   "lore": "Made smaller or leaner."
+  },
+  {
+   "answer": "Worn-down",
+   "tier": 5,
+   "lore": "Rubbed away by use, or tired out by trouble."
+  },
+  {
    "answer": "Adnoun",
    "tier": 6,
    "lore": "An adjective doing a noun's job, like 'meek' in 'Blessed are the meek'. It rhymes with noun, naturally."
@@ -598,7 +633,14 @@
     "Uptowns",
     "Sundowns",
     "Lockdowns",
-    "Meltdowns"
+    "Meltdowns",
+    "Downtowns",
+    "Chinatowns",
+    "Hometowns",
+    "Touchdowns",
+    "Shutdowns",
+    "Showdowns",
+    "Hoedowns"
    ],
    "reason": "The S spoils the rhyme."
   },
@@ -691,7 +733,10 @@
     "Browny",
     "Clowny",
     "Frowny",
-    "Towny"
+    "Towny",
+    "Brownies",
+    "Clownish",
+    "Townies"
    ],
    "reason": "An extra syllable spoils it."
   },
@@ -735,7 +780,13 @@
     "Fall down",
     "Hunker down",
     "Lay down",
-    "Get down"
+    "Get down",
+    "Knuckle down",
+    "Simmer down",
+    "Wolf down",
+    "Gulp down",
+    "Kneel down",
+    "Bow down"
    ],
    "reason": "A phrase, and the deep wants a word. Down on its own would do."
   },
@@ -750,7 +801,10 @@
     "Charlie Brown",
     "Gordon Brown",
     "Dan Brown",
-    "James Brown"
+    "James Brown",
+    "Funkytown",
+    "Allentown",
+    "Youngstown"
    ],
    "reason": "A name, not an everyday word."
   },
@@ -778,7 +832,12 @@
     "Downwind",
     "Townhouse",
     "Townsfolk",
-    "Township"
+    "Township",
+    "Downtime",
+    "Downright",
+    "Downbeat",
+    "Downtrodden",
+    "Gownsman"
    ],
    "reason": "It starts with the rhyme, but it ends somewhere else."
   },

@@ -19,7 +19,8 @@
     "Marathon",
     "Snickers bar",
     "Marathon bar",
-    "Mars Snickers"
+    "Mars Snickers",
+    "Snickers Duo"
    ],
    "tier": 1,
    "lore": "Sold in Britain as Marathon until 1990. Its name came from the Mars family's favourite horse.",
@@ -86,7 +87,9 @@
     "Cadbury Dairy Milk bar chocolate",
     "Cadbury bar chocolate",
     "Cadbury's bar chocolate",
-    "Cadbury's Dairy Milk bar chocolate"
+    "Cadbury's Dairy Milk bar chocolate",
+    "Dairy Milk Hazelnut",
+    "Cadbury Hazelnut"
    ],
    "tier": 1,
    "lenient": [
@@ -404,7 +407,8 @@
     "Fry's Turkish Delight",
     "Turkish Delight bar",
     "Fry's Turkish Delight bar",
-    "Cadbury Turkish Delight"
+    "Cadbury Turkish Delight",
+    "Cadbury Turkish"
    ],
    "tier": 2
   },
@@ -645,7 +649,8 @@
     "Kit Kat Chunky bar",
     "Big Kat bar",
     "Nestlé Kit Kat Chunky",
-    "Rowntree's Kit Kat Chunky"
+    "Rowntree's Kit Kat Chunky",
+    "Chunky KitKat"
    ],
    "tier": 3
   },
@@ -825,7 +830,11 @@
     "Willy Wonka bar",
     "Wonka chocolate",
     "Wonka chocolate bar",
-    "Nestlé Wonka Bar"
+    "Nestlé Wonka Bar",
+    "Scrumdiddlyumptious",
+    "Wonka Scrumdiddlyumptious",
+    "Whipple-Scrumptious Fudgemallow Delight",
+    "Wonka Whipple-Scrumptious"
    ],
    "tier": 3,
    "lore": "Roald Dahl tested new Cadbury bars as a schoolboy at Repton. Wonka bars were later sold for real."
@@ -1422,6 +1431,16 @@
      "line": "Marshmallow and chocolate in a slab, sold as a bar by more than one maker. The deep is being lenient."
     }
    ]
+  },
+  {
+   "answer": "Rum & Raisin",
+   "aliases": [
+    "Rum n Raisin",
+    "Dairy Milk Rum and Raisin",
+    "Cadbury Rum and Raisin"
+   ],
+   "tier": 4,
+   "lore": "Cadbury's Dairy Milk with rum-soaked raisins, a long Australian favourite."
   },
   {
    "answer": "Idaho Spud",
@@ -2292,6 +2311,11 @@
    "tier": 5
   },
   {
+   "answer": "Kinder Délice",
+   "tier": 5,
+   "lore": "Kinder's cocoa sponge bar, filled with milk cream and coated in chocolate."
+  },
+  {
    "answer": "Reggie! Bar",
    "aliases": [
     "Reggie"
@@ -2372,7 +2396,9 @@
     "Galaxy Minstrels",
     "Pineapple Lumps",
     "Clinkers",
-    "Crunchie Rocks"
+    "Crunchie Rocks",
+    "Cherry Ripe Bites",
+    "Columbines"
    ],
    "reason": "A bag of chocolates, not a bar."
   },
@@ -2488,7 +2514,10 @@
     "Clif bar",
     "Rice Krispies Squares",
     "Tracker",
-    "Kudos"
+    "Kudos",
+    "Corny",
+    "Muesli bar",
+    "Uncle Tobys bar"
    ],
    "reason": "A cereal bar, not a chocolate bar."
   },
@@ -2506,7 +2535,10 @@
     "Choc Wedge",
     "Paddle Pop",
     "Bubble O'Bill",
-    "Monaco Bar"
+    "Monaco Bar",
+    "Trumpet",
+    "Gaytime",
+    "Splice"
    ],
    "reason": "An ice cream, however much chocolate is on it."
   },
@@ -2523,7 +2555,8 @@
     "Cocoa",
     "Drinking chocolate",
     "Ovaltine",
-    "Horlicks"
+    "Horlicks",
+    "Nesquik"
    ],
    "reason": "A drink, not a bar."
   },

@@ -6,7 +6,7 @@ Rules: Any mortal or demigod of Greek myth and epic, heroines and Trojans includ
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (329 answers)
+## Accepted now (331 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jason — Iason | Jason and the Argonauts
 - Hector — Hektor | Hector of Troy | Prince Hector
 - Helen of Troy — Helen | Helen of Sparta | Helene
-- Orpheus — Orfeus
+- Orpheus — Orfeus | Orpheus and Eurydice
 - Icarus — Ikaros
 - Paris — Alexandros | Alexander | Paris of Troy | Prince Paris
 
@@ -29,8 +29,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Agamemnon
 - Menelaus — Menelaos
 - Patroclus — Patroklos
-- Aeneas — Aineias | Aeneus
-- Atalanta — Atalante
+- Aeneas — Aineias | Aeneus | Aeneas of Troy
+- Atalanta — Atalante | Atalanta of Arcadia
 - Penelope
 - Oedipus — Oidipous | Oedipus Rex | Oedipus the King | King Oedipus
 - Antigone
@@ -204,7 +204,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Agave — Agaue
 - Meriones
 
-### Tier 5: expert (145)
+### Tier 5: expert (147)
 
 - Machaon
 - Podalirius
@@ -351,19 +351,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lycus — Lykos
 - Lycurgus — Lykourgos
 - Evander — Evandros | Euandros
+- Myrina
+- Telegonus
 
 ### Tier 6: rare jackpots (2)
 
 - Thamyris — Thamyras
 - Euphorbus — Euphorbos
 
-## Refused on purpose (39)
+## Refused on purpose (43)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Zeus | Hera | Poseidon | Hades | Athena | Apollo | Artemis | Ares | Aphrodite | Hermes | Hephaestus | Dionysus | Demeter | Hestia | Persephone | Eros | Hecate | Pan | Jupiter | Juno | Neptune | Pluto | Mercury | Minerva | Vulcan | Bacchus | Cupid | Vesta | Proserpina | Hygieia — "A god. Heroes had the inconvenience of being mortal."
 - Prometheus — "A Titan, not a mortal, though he did more for mortals than most."
-- Medusa | Gorgon | Minotaur | Hydra | Cerberus | Chimera | Sphinx | Cyclops | Scylla | Charybdis | Typhon | Harpy | Siren | Sirens | Nemean Lion | Python | Ladon | Geryon | Talos | Antaeus | Echidna | Asterion | Asterius — "A monster to be slain, not one of the slayers."
+- Medusa | Gorgon | Minotaur | Hydra | Cerberus | Chimera | Sphinx | Cyclops | Scylla | Charybdis | Typhon | Harpy | Siren | Sirens | Nemean Lion | Python | Ladon | Geryon | Talos | Antaeus | Echidna | Asterion | Asterius | Calydonian Boar | Erymanthian Boar | Cretan Bull | Stymphalian Birds | Ceryneian Hind | Mares of Diomedes | Teumessian fox — "A monster to be slain, not one of the slayers."
 - Polyphemus — "The Cyclops Odysseus blinded. Monstrous, and on the wrong side of the story."
 - Pegasus — "A winged horse, and a fine one, but a horse."
 - Chiron | Cheiron — "A centaur who taught the heroes, but was never one of them."
@@ -396,7 +398,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Aesop — "A teller of fables, remembered as a real man, not a hero of myth."
 - Tartarus — "The pit beneath the underworld, not a person."
 - Bucephalus — "Alexander the Great's horse: real, and a horse."
-- Troy | Athens | Sparta | Ithaca | Mycenae | Ilium — "A city, not a hero."
+- Troy | Athens | Sparta | Ithaca | Mycenae | Ilium | Corinth — "A city, not a hero."
 - Cressida | Criseyde | Criseida — "Added to the tale of Troy in the Middle Ages, so not Greek myth."
 - Nymph | Nymphs | Dryad | Nereid | Oceanid | Syrinx | Arethusa — "A nature spirit, and no mortal. Name a hero."
 - Brad Pitt | Eric Bana | Orlando Bloom | Kevin Sorbo | Dwayne Johnson | The Rock | Sean Bean | Gerard Butler | Matt Damon | Tom Holland | Anne Hathaway | Steve Reeves | Harry Hamlin | Sam Worthington | Liam Neeson — "An actor who played a hero, not the hero himself."
+- Trojans | Greeks | Achaeans | Heracleidae | Heraclidae — "A whole people. Name one of them."
+- Seven Against Thebes — "Which of the seven?"
+- Iliad | Argonautica — "The poem, not one of its heroes."
+- Gilgamesh | Enkidu | Sinbad | Beowulf | Cú Chulainn | Robin Hood | King Arthur | Lancelot | Sigurd | Siegfried | Arjuna | Momotaro | Hua Mulan | Mulan | Sun Wukong | Ilya Muromets | William Tell — "A hero, but not of Greek myth."
