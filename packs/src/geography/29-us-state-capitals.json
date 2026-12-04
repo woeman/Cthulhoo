@@ -1265,6 +1265,20 @@
     "White House"
    ],
    "reason": "That's the building, spelled with an O. The question wants the city."
+  },
+  {
+   "answer": "Edmonton",
+   "aliases": [
+    "Quebec City",
+    "Winnipeg",
+    "Halifax",
+    "Fredericton",
+    "Charlottetown",
+    "Whitehorse",
+    "Yellowknife",
+    "Iqaluit"
+   ],
+   "reason": "A Canadian provincial capital, not an American one."
   }
  ],
  "section": "World"

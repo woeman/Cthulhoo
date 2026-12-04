@@ -19,7 +19,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - North by Northwest — North by Northwest 1959
 - Rebecca — Rebecca 1940 | Rebbeca | Rebekah | Rebeccah
 - The 39 Steps — The Thirty-Nine Steps | The 39 Steps 1935 | The Thirty-Nine Steps 1935
-- Dial M for Murder — Dial M | Dial M for Murder 1954 | Dial M 1954 | Dial M Murder
+- Dial M for Murder — Dial M | Dial M for Murder 1954 | Dial M 1954 | Dial M Murder | Dial M for Murder 3D
 - Strangers on a Train — Strangers on a Train 1951 | Strangers on the Train | Stranger on a Train | Stranger on the Train
 
 ### Tier 2: common (21)
@@ -88,7 +88,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Number 13 — Number Thirteen | Mrs. Peabody | Number 13 1922 | Number Thirteen 1922 | Mrs. Peabody 1922 | No. 13
 - Aventure Malgache — The Malgache Adventure | Madagascar Landing | Malagasy Adventure | Aventure Malgache 1944 | The Malgache Adventure 1944 | Madagascar Landing 1944 | Malagasy Adventure 1944
 
-## Refused on purpose (29)
+## Refused on purpose (37)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -111,7 +111,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Hitchcock — "A 2012 film about him, starring Anthony Hopkins."
 - The Girl — "A 2012 TV film about him and Tippi Hedren, not one of his."
 - Alfred Hitchcock Presents | The Alfred Hitchcock Hour — "His TV series, not a film."
-- Lamb to the Slaughter | Revenge | Breakdown | Back for Christmas | Wet Saturday | Bang! You're Dead | Four O'Clock | Incident at a Corner | I Saw the Whole Thing | The Case of Mr. Pelham | Mr. Blanchard's Secret | One More Mile to Go | The Perfect Crime | Poison | Banquo's Chair | Arthur | The Crystal Trench | Mrs. Bixby and the Colonel's Coat | The Horseplayer | Dip in the Pool — "A TV episode he directed, not a film."
+- Lamb to the Slaughter | Revenge | Breakdown | Back for Christmas | Wet Saturday | Bang! You're Dead | Four O'Clock | Incident at a Corner | I Saw the Whole Thing | The Case of Mr. Pelham | Mr. Blanchard's Secret | One More Mile to Go | The Perfect Crime | Poison | Banquo's Chair | Arthur | The Crystal Trench | Mrs. Bixby and the Colonel's Coat | The Horseplayer | Dip in the Pool | Man from the South — "A TV episode he directed, not a film."
 - The White Shadow | Woman to Woman | The Passionate Adventure | The Blackguard | The Prude's Fall — "Graham Cutts directed it. Hitchcock wrote and designed it."
 - Lord Camber's Ladies — "He produced it; Benn Levy directed."
 - Jaws — "Steven Spielberg's, not Hitchcock's."
@@ -121,3 +121,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - German Concentration Camps Factual Survey | Memory of the Camps — "He only advised on this 1945 documentary. Sidney Bernstein produced it, and it wasn't finished until 2014."
 - The Short Night | Kaleidoscope — "A film he planned but never made."
 - The Man Who Knew Too Little — "A 1997 Bill Murray spoof, not Hitchcock's."
+- Hitchcock/Truffaut — "A 2015 documentary about him, built on Truffaut's long interviews. Not one of his films."
+- Double Indemnity | Sunset Boulevard | Sunset Blvd — "Billy Wilder's, not Hitchcock's."
+- Midnight Lace | Arabesque | Mirage | Experiment in Terror — "A 1960s thriller made in the Hitchcock manner by another director."
+- Disturbia — "A 2007 teen thriller by D. J. Caruso that borrows a Hitchcock idea."
+- A Perfect Murder — "Andrew Davis's 1998 remake of one of his thrillers, not his own."
+- The Vanishing — "George Sluizer's chiller, made twice: in Dutch, then in English."
+- Basic Instinct | Fatal Attraction | Gone Girl | Silence of the Lambs — "A modern thriller by another director, not Hitchcock's."
+- Citizen Kane | Casablanca | King Kong | Gone with the Wind | The Wizard of Oz | The Stranger — "A classic of the same Hollywood years, but not one of Hitchcock's."

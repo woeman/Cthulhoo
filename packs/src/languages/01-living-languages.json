@@ -4442,6 +4442,10 @@
   },
   {
    "answer": "Mikasuki",
+   "aliases": [
+    "Seminole",
+    "Seminole language"
+   ],
    "tier": 5
   },
   {
@@ -5127,6 +5131,17 @@
    ]
   },
   {
+   "answer": "Wayampi",
+   "aliases": [
+    "Wayampu",
+    "Wayãpi",
+    "Wajãpi",
+    "Oyampi"
+   ],
+   "tier": 5,
+   "lore": "A Tupi-Guarani language of the Amapá and French Guiana forests."
+  },
+  {
    "answer": "Tsakonian",
    "tier": 6,
    "lore": "Descended from Doric, the Greek of ancient Sparta, not from the Greek of Athens. A few hundred to a few thousand people, mostly elderly, still speak it."
@@ -5552,6 +5567,10 @@
   },
   {
    "answer": "Body language",
+   "aliases": [
+    "Love language",
+    "Love languages"
+   ],
    "reason": "Says a lot, but it isn't a language."
   },
   {

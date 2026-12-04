@@ -410,7 +410,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jack Fleck — Fleck
 - Catherine Lacoste — Lacoste
 
-## Refused on purpose (13)
+## Refused on purpose (14)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -427,3 +427,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Happy Gilmore | Roy McAvoy | Tin Cup | Bagger Vance | Carl Spackler | Shooter McGavin | Rannulph Junuh — "A film golfer. Not real, sadly."
 - Jack Newton — "Lost a play-off for the 1975 Open to Tom Watson and was runner-up at the 1980 Masters, but never won a major."
 - Bruce Crampton — "Runner-up in four majors, every time to Jack Nicklaus."
+- Stuart Appleby | Appleby | Robert Allenby | Allenby | Aaron Baddeley | Baddeley — "Tournament wins around the world, but never a major."

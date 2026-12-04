@@ -6,13 +6,13 @@ Rules: Any creature that lives or hunts mainly below about 200 metres, from the 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (343 answers)
+## Accepted now (346 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
-- Anglerfish — Anglefish | Angler | Deep-sea anglerfish | Deep sea angler | Sea devil | Ceratioid | Fish with a light | Fish with a light on its head | Fish with the light | Fish with a lantern | Finding Nemo anglerfish
+- Anglerfish — Anglefish | Angler | Deep-sea anglerfish | Deep sea angler | Sea devil | Ceratioid | Fish with a light | Fish with a light on its head | Fish with the light | Fish with a lantern | Finding Nemo anglerfish | Lophiiformes
 - Giant Squid — Architeuthis
 - Colossal Squid — Mesonychoteuthis
 - Blobfish — Psychrolutes | Smooth-head blobfish | Mr Blobby | Mister Blobby | Blob sculpin | Western blobfish | Mr Blobby the blobfish
@@ -29,8 +29,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fangtooth — Fangtooth fish | Common fangtooth | Ogrefish | Anoplogaster
 - Lanternfish — Myctophid
 - Hatchetfish — Marine hatchetfish | Deep-sea hatchetfish | Argyropelecus | Silver hatchetfish
-- Barreleye — Barreleye fish | Spookfish | Macropinna | Pacific barreleye | Fish with a see-through head | See-through head fish | Transparent head fish
-- Dragonfish — Black dragonfish | Barbeled dragonfish | Deep-sea dragonfish | Stomiid
+- Barreleye — Barreleye fish | Spookfish | Macropinna | Pacific barreleye | Fish with a see-through head | See-through head fish | Transparent head fish | Opisthoproctus
+- Dragonfish — Black dragonfish | Barbeled dragonfish | Deep-sea dragonfish | Stomiid | Scaleless black dragonfish
 - Oarfish — Giant oarfish | King of herrings | Regalecus | Doomsday fish | Earthquake fish | Messenger from the Sea God's Palace
 - Coelacanth — Latimeria | Living fossil | Old fourlegs | Dinofish
 - Frilled Shark — Frill shark | Chlamydoselachus
@@ -48,19 +48,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stoplight Loosejaw — Loosejaw | Malacosteus | Stoplight fish | Rat-trap fish
 - Bristlemouth — Cyclothone
 - Snailfish — Liparid | Deepest fish
-- Tripod Fish — Tripod spiderfish | Bathypterois | Spiderfish | Abyssal spiderfish
-- Rattail — Grenadier | Macrourid | Abyssal grenadier | Giant grenadier | Whiptail | Pacific grenadier
+- Tripod Fish — Tripod spiderfish | Bathypterois | Spiderfish | Abyssal spiderfish | Benthosaurus
+- Rattail — Grenadier | Macrourid | Abyssal grenadier | Giant grenadier | Whiptail | Pacific grenadier | Coryphaenoides
 - Orange Roughy — Roughy | Slimehead | Deep sea perch | Red roughy | Roughie
 - Patagonian Toothfish — Chilean sea bass | Toothfish | Mero
 - Hagfish — Slime eel
-- Chimaera — Chimera | Ghost shark | Ratfish | Rabbitfish | Elephant fish | Elephant shark | Australian ghostshark
+- Chimaera — Chimera | Ghost shark | Ratfish | Rabbitfish | Elephant fish | Elephant shark | Australian ghostshark | Spotted ratfish
 - Megamouth Shark — Megamouth | Megachasma
 - Cookiecutter Shark — Cookiecutter | Cigar shark | Isistius
 - Sixgill Shark — Bluntnose sixgill | Sixgill | Cow shark | Hexanchus | Bluntnose sixgill shark | Hexanchus griseus
 - Lantern Shark — Etmopterus
 - Sleeper Shark — Somniosus
 - Humpback Anglerfish — Black seadevil | Humpback angler | Melanocetus
-- Snipe Eel — Nemichthys
+- Snipe Eel — Nemichthys | Slender snipe eel
 - Opah — Moonfish | Lampris
 - Monkfish — Goosefish | Lophius
 - Pompeii Worm — Alvinella
@@ -75,7 +75,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sea Lily — Crinoid | Stalked crinoid
 - Venus's Flower Basket — Venus flower basket | Euplectella
 - Glass Sponge — Hexactinellid
-- Scaly-foot Snail — Scaly-foot gastropod | Volcano snail | Sea pangolin | Chrysomallon
+- Scaly-foot Snail — Scaly-foot gastropod | Volcano snail | Sea pangolin | Chrysomallon | Iron snail
 - Vent Shrimp — Rimicaris | Eyeless shrimp | Blind shrimp | Hydrothermal vent shrimp
 - Squat Lobster — Munidopsis
 - Sea Spider — Pycnogonid
@@ -91,7 +91,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Football Fish — Himantolophus
 - Triplewart Seadevil — Cryptopsaras
-- Hairy Angler — Caulophryne | Fanfin seadevil | Fanfin angler | Fanfin | Hairy seadevil
+- Hairy Angler — Caulophryne | Fanfin seadevil | Fanfin angler | Fanfin | Hairy seadevil | Hairy anglerfish | Fanfin anglerfish | Fanfin anglerfishes
 - Sabretooth Fish — Sabretooth | Evermannella | Sabertooth Fish
 - Daggertooth — Anotopterus
 - Lancetfish — Longnose lancetfish | Alepisaurus
@@ -100,7 +100,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barracudina
 - Whalefish — Cetomimid | Tapetail | Bignose fish
 - Deep-sea Lizardfish — Bathysaurus | Lizardfish
-- Cusk Eel — Abyssobrotula | Ophidiid | Abyssobrotula galatheae | Brotula | Cusk
+- Cusk Eel — Abyssobrotula | Ophidiid | Abyssobrotula galatheae | Brotula | Cusk | Abyssal cusk eel
 - Eelpout — Zoarcid | Vent eelpout
 - Greenland Halibut — Greenland turbot | Black halibut
 - Sablefish — Black cod
@@ -141,7 +141,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Giant Larvacean — Larvacean | Bathochordaeus
 - Predatory Tunicate — Megalodicopia
 - Hydrothermal Vent Crab — Vent crab | Bythograea
-- Golden King Crab — Brown king crab
+- Golden King Crab — Brown king crab | Deep-sea king crab
 - Deep-sea Red Crab — Chaceon
 - Supergiant Amphipod — Giant amphipod | Alicella
 - Giant Sea Spider
@@ -162,7 +162,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tasmanian giant crab — Giant crab | Giant Tasmanian crab | Tasmanian king crab | Giant deepwater crab
 - Scampi — Langoustine | Langoustines | Norway lobster | Dublin Bay prawn | Deep-sea scampi
 
-### Tier 5: expert (200)
+### Tier 5: expert (203)
 
 - Wolftrap Angler — Lasiognathus | Wolftrap seadevil
 - Whipnose Angler — Whipnose | Gigantactis
@@ -192,7 +192,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pacific Viperfish
 - Fathead Sculpin
 - Snake Mackerel
-- Whiptail Gulper — Saccopharynx
+- Whiptail Gulper — Saccopharynx | Swallower eel
 - Ninja Lanternshark — Etmopterus benchleyi
 - Pocket Shark — Mollisquama
 - Prickly Shark
@@ -220,7 +220,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brisingid Starfish — Brisingid | Brisingida
 - Acanthephyra
 - Hirondellea — Hadal amphipod
-- Blind Lobster — Polychelid | Deep-sea blind lobster
+- Blind Lobster — Polychelid | Deep-sea blind lobster | Deep-sea lobster | Dinochelus | Ausubel's mighty claws lobster
 - Vent Mussel — Bathymodiolus
 - Giant White Clam — Calyptogena | Vent clam
 - Methane Ice Worm — Ice worm | Hesiocaeca
@@ -364,6 +364,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Deep-sea sole
 - Tonguefish
 - Armoured searobin — Armored searobin | Armoured gurnard
+- Black-belly dragonfish
+- Spinyfin — Spinyfins
+- Narcomedusa — Narcomedusae
 
 ### Tier 6: rare jackpots (3)
 

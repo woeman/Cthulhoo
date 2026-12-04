@@ -58,7 +58,7 @@
    "asOf": "2026-11-28",
    "file": "chemistry.json",
    "prompts": 100,
-   "answers": 17711
+   "answers": 17733
   },
   {
    "id": "geography",
@@ -70,7 +70,7 @@
    "asOf": "2026-11-28",
    "file": "geography.json",
    "prompts": 100,
-   "answers": 21609
+   "answers": 21620
   },
   {
    "id": "languages",
@@ -82,7 +82,7 @@
    "asOf": "2026-11-28",
    "file": "languages.json",
    "prompts": 100,
-   "answers": 19219
+   "answers": 19251
   },
   {
    "id": "history",
@@ -94,7 +94,7 @@
    "asOf": "2026-11-28",
    "file": "history.json",
    "prompts": 100,
-   "answers": 21774
+   "answers": 21806
   },
   {
    "id": "accounting",
@@ -166,7 +166,7 @@
    "asOf": "2026-11-30",
    "file": "biology.json",
    "prompts": 100,
-   "answers": 18324
+   "answers": 18331
   },
   {
    "id": "esl",

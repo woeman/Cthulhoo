@@ -53,7 +53,8 @@
     "Peace of Westphalia 1648",
     "Treaty of Westphalia",
     "Treaty of Westphalia 1648",
-    "Westphalia 1648"
+    "Westphalia 1648",
+    "Peace of Münster"
    ],
    "tier": 1,
    "lore": "Agreed in two towns, Münster and Osnabrück, it ended the Thirty Years' War in 1648."
@@ -1644,7 +1645,8 @@
     "Two Plus Four Treaty",
     "Treaty on the Final Settlement with Respect to Germany",
     "Two Plus Four Accord",
-    "Two Plus Four Accords"
+    "Two Plus Four Accords",
+    "Treaty on the Final Settlement"
    ],
    "tier": 4
   },
@@ -4252,6 +4254,10 @@
   },
   {
    "answer": "Pretoria Convention",
+   "aliases": [
+    "Treaty of Pretoria",
+    "Convention of Pretoria"
+   ],
    "tier": 5
   },
   {
@@ -4495,6 +4501,193 @@
      "line": "Arrangements, not a treaty, if you ask a lawyer. The deep did not ask one. Counted."
     }
    ]
+  },
+  {
+   "answer": "Treaty of Villafranca",
+   "aliases": [
+    "Armistice of Villafranca",
+    "Peace of Villafranca"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Shanyuan",
+   "aliases": [
+    "Chanyuan Treaty",
+    "Treaty of Chanyuan"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Shaoxing",
+   "tier": 5
+  },
+  {
+   "answer": "Uqair Protocol",
+   "aliases": [
+    "Treaty of Uqair",
+    "Uqair Conference"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Moultrie Creek",
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Payne's Landing",
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Basseterre",
+   "tier": 5
+  },
+  {
+   "answer": "Four-Power Treaty",
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Alexandropol",
+   "tier": 5
+  },
+  {
+   "answer": "Reichskonkordat",
+   "aliases": [
+    "Reich Concordat"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Zgorzelec",
+   "aliases": [
+    "Treaty of Görlitz"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Wye River Memorandum",
+   "aliases": [
+    "Wye River Accord",
+    "Wye Memorandum"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Minamata Convention",
+   "aliases": [
+    "Minamata Convention on Mercury"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Paris Convention for the Protection of Industrial Property",
+   "aliases": [
+    "Paris Convention"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Madrid Protocol",
+   "aliases": [
+    "Madrid Agreement"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Detroit",
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Point No Point",
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Holston",
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Fort Pitt",
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Logstown",
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Lancaster",
+   "tier": 5
+  },
+  {
+   "answer": "Penn's Treaty",
+   "aliases": [
+    "Treaty of Shackamaxon",
+    "Penn's Treaty with the Indians"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Sistova",
+   "aliases": [
+    "Treaty of Svishtov"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Frederiksborg",
+   "aliases": [
+    "Treaty of Fredriksborg"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Stockholm",
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Altranstädt",
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Traventhal",
+   "aliases": [
+    "Treaty of Travendal",
+    "Peace of Traventhal"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Truce of Plussa",
+   "aliases": [
+    "Treaty of Plyussa",
+    "Truce of Plyussa"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Truce of Deulino",
+   "aliases": [
+    "Treaty of Deulino"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Polyanovka",
+   "aliases": [
+    "Peace of Polyanovka",
+    "Treaty of Polianovka"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Nöteborg",
+   "aliases": [
+    "Treaty of Oreshek"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Treaty of Novgorod",
+   "tier": 5
   },
   {
    "answer": "Treaty of Kadesh",

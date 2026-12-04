@@ -192,7 +192,8 @@
    "aliases": [
     "Rainier",
     "Mount Rainier National Park",
-    "Mount Rainier NP"
+    "Mount Rainier NP",
+    "Mount Rainier volcano"
    ],
    "tier": 2
   },
@@ -331,7 +332,8 @@
    "answer": "Mammoth Cave",
    "aliases": [
     "Mammoth Cave National Park",
-    "Mammoth Cave NP"
+    "Mammoth Cave NP",
+    "Mammoth"
    ],
    "tier": 3,
    "lore": "The longest known cave system in the world, with more than 680 km mapped so far."
@@ -426,7 +428,8 @@
     "Teddy Roosevelt",
     "Roosevelt",
     "Theodore Roosevelt National Park",
-    "Theodore Roosevelt NP"
+    "Theodore Roosevelt NP",
+    "TR National Park"
    ],
    "tier": 4,
    "lore": "Named for the president who ranched in these badlands in the 1880s."
@@ -788,7 +791,10 @@
     "Grand Staircase",
     "Organ Pipe",
     "Devils Postpile",
-    "Cabrillo"
+    "Cabrillo",
+    "Muir Woods National Monument",
+    "Dinosaur National Monument",
+    "Timpanogos"
    ],
    "reason": "A national monument, not a national park."
   },
@@ -1093,7 +1099,9 @@
     "Zabriskie Point",
     "Mesa Arch",
     "Landscape Arch",
-    "Bright Angel Trail"
+    "Bright Angel Trail",
+    "Mauna Loa",
+    "Mount Olympus"
    ],
    "reason": "A famous sight inside a national park. Name the park."
   },
@@ -1136,6 +1144,14 @@
   {
    "answer": "Royal National Park",
    "reason": "Sydney's own, founded in 1879 and one of the oldest national parks in the world. Not an American one."
+  },
+  {
+   "answer": "Big Sur",
+   "aliases": [
+    "Sedona",
+    "Red Rock Canyon"
+   ],
+   "reason": "A famous stretch of scenery, but no national park."
   }
  ],
  "decoys": [

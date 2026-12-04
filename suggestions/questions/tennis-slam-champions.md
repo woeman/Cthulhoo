@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mats Wilander — Wilander
 - Rod Laver — Rocket Rod | The Rocket | Laver
 - Arthur Ashe — Ashe
-- Margaret Court — Margaret Smith Court | Margaret Smith | Court
+- Margaret Court — Margaret Smith Court | Margaret Smith | Court | Smith Court
 - Evonne Goolagong — Evonne Goolagong Cawley | Evonne Cawley | Goolagong | Cawley | Goolagong Cawley
 - Maria Sharapova — Masha Sharapova | Sharapova
 - Monica Seles — Seles
@@ -380,7 +380,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Taylor Fritz | Fritz — "Runner-up at the 2024 US Open, but no title."
 - Ben Shelton | Shelton — "Runner-up at the 2026 US Open, but no title yet."
 - Flavio Cobolli | Cobolli — "Runner-up at the 2026 French Open, but no title yet."
-- Jack Draper | Draper | Holger Rune | Andrey Rublev | Grigor Dimitrov | Hubert Hurkacz | Alex de Minaur | Felix Auger-Aliassime | Gael Monfils | Richard Gasquet | Cameron Norrie | Lorenzo Musetti | Norrie | Rublev | de Minaur | Dimitrov | Hurkacz | Rune | Musetti | Monfils | Gasquet | Auger-Aliassime | FAA | Demon — "No Grand Slam singles title, at least not yet."
+- Jack Draper | Draper | Holger Rune | Andrey Rublev | Grigor Dimitrov | Hubert Hurkacz | Alex de Minaur | Felix Auger-Aliassime | Gael Monfils | Richard Gasquet | Cameron Norrie | Lorenzo Musetti | Norrie | Rublev | de Minaur | Dimitrov | Hurkacz | Rune | Musetti | Monfils | Gasquet | Auger-Aliassime | FAA | Demon | Alexei Popyrin | Popyrin | Daria Gavrilova | Gavrilova — "No Grand Slam singles title, at least not yet."
 - Matteo Berrettini | Berrettini — "Runner-up at Wimbledon in 2021, but never a champion."
 - Nick Kyrgios | Kyrgios — "Runner-up at Wimbledon in 2022, but never a champion."
 - David Ferrer | Ferrer — "Runner-up at the 2013 French Open, but never a champion."
@@ -419,7 +419,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Johanna Konta | Konta — "Three Grand Slam semi-finals, but never a final."
 - Helena Suková | Sukova — "Four times a Grand Slam runner-up, never a champion."
 - Elizabeth Ryan | Ryan — "Won 19 Wimbledon titles, every one of them in doubles."
-- Jamie Murray | Bob Bryan | Mike Bryan | Bryan brothers | Todd Woodbridge | Mark Woodforde | Leander Paes | Mahesh Bhupathi | Sania Mirza | Pam Shriver | Joe Salisbury | Neal Skupski | Rohan Bopanna | Katerina Siniakova | Hsieh Su-wei | Rennae Stubbs | Gigi Fernandez | Thanasi Kokkinakis | Kokkinakis | Max Purcell | Matt Ebden | Matthew Ebden | John Peers | Rinky Hijikata | Jordan Thompson | Storm Hunter | Storm Sanders | Paul McNamee | Peter McNamara | John Fitzgerald | Sandon Stolle | Liz Smylie | John Alexander | Scott Draper | Nicole Bradtke | Nicole Provis | Alicia Molik | Molik | Casey Dellacqua | The Woodies — "A doubles champion. Only singles titles count here."
+- Jamie Murray | Bob Bryan | Mike Bryan | Bryan brothers | Todd Woodbridge | Mark Woodforde | Leander Paes | Mahesh Bhupathi | Sania Mirza | Pam Shriver | Joe Salisbury | Neal Skupski | Rohan Bopanna | Katerina Siniakova | Hsieh Su-wei | Rennae Stubbs | Gigi Fernandez | Thanasi Kokkinakis | Kokkinakis | Max Purcell | Matt Ebden | Matthew Ebden | John Peers | Rinky Hijikata | Jordan Thompson | Storm Hunter | Storm Sanders | Paul McNamee | Peter McNamara | John Fitzgerald | Sandon Stolle | Liz Smylie | John Alexander | Scott Draper | Nicole Bradtke | Nicole Provis | Alicia Molik | Molik | Casey Dellacqua | The Woodies | Woodbridge | Woodforde — "A doubles champion. Only singles titles count here."
 - Bernard Destremau | Destremau — "Won the French title in 1941, under the occupation. Those wartime years don't count."
 - Jelena Dokic | Dokic — "A Wimbledon semi-finalist at 17, but never a Grand Slam finalist."
 - Ajla Tomljanović | Tomljanovic | Ajla — "Beat Serena Williams in Serena's last match, at the 2022 US Open, but has no Grand Slam title."
