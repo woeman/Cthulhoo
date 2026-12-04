@@ -12,11 +12,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (5)
 
-- Murder on the Orient Express — Orient Express | Murder in the Calais Coach | Orient Express murder
+- Murder on the Orient Express — Orient Express | Murder in the Calais Coach | Orient Express murder | Murder on the Orient
 - Death on the Nile — Nile | Death on Nile
 - And Then There Were None — Ten Little Indians | Ten Little Soldiers
 - The Mousetrap
-- The Murder of Roger Ackroyd — Roger Ackroyd | Ackroyd | Who Killed Roger Ackroyd | Roger Ackroyd murder | Alibi
+- The Murder of Roger Ackroyd — Roger Ackroyd | Ackroyd | Who Killed Roger Ackroyd | Roger Ackroyd murder | Alibi | The Ackroyd Murder
 
 ### Tier 2: common (25)
 
@@ -54,11 +54,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Three Act Tragedy — Murder in Three Acts
 - The Secret Adversary
 - The Murder on the Links
-- The Big Four
+- The Big Four — Poirot and the Big Four
 - The Mystery of the Blue Train — The Blue Train
 - The Hollow — Murder After Hours
 - Taken at the Flood — There Is a Tide
-- Mrs McGinty's Dead — Blood Will Tell | Murder Most Foul
+- Mrs McGinty's Dead — Blood Will Tell | Murder Most Foul | Mrs McGinty
 - After the Funeral — Funerals Are Fatal | Murder at the Gallop
 - A Pocket Full of Rye
 - Dead Man's Folly
@@ -106,7 +106,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Poirot's Early Cases — Hercule Poirot's Early Cases | The Affair at the Victory Ball | The Adventure of the Clapham Cook | The Cornish Mystery | The Adventure of Johnnie Waverly | The Double Clue | The King of Clubs | The Lemesurier Inheritance | The Lost Mine | The Plymouth Express | The Chocolate Box | The Submarine Plans | The Third Floor Flat | The Market Basing Mystery | The Veiled Lady | Problem at Sea | How Does Your Garden Grow?
 - Miss Marple's Final Cases — Miss Marple's Final Cases and Two Other Stories | Sanctuary | Strange Jest | Tape-Measure Murder | The Case of the Caretaker | The Case of the Perfect Maid | Miss Marple Tells a Story | The Dressmaker's Doll | In a Glass Darkly
 - Three Blind Mice — Three Blind Mice and Other Stories
-- The Regatta Mystery
+- The Regatta Mystery — The Regatta Mystery and Other Stories
 - Verdict
 - Murder on the Nile — Hidden Horizon | Little Horizon
 
@@ -123,7 +123,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Star over Bethlehem
 - The Under Dog — The Underdog and Other Stories
 - Double Sin
-- The Golden Ball
+- The Golden Ball — The Golden Ball and Other Stories
 - Problem at Pollensa Bay — The Second Gong | The Love Detectives | Next to a Dog | Magnolia Blossom
 - While the Light Lasts — The House of Dreams | The Actress | The Edge | Christmas Adventure | The Lonely God | Manx Gold | Within a Wall | The Mystery of the Baghdad Chest
 - The Grand Tour
@@ -144,7 +144,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yellow Iris
 - Poems — Poems by Agatha Christie
 - Snow Upon the Desert
-- Hercule Poirot's Casebook
+- Hercule Poirot's Casebook — Poirot's Casebook
 - Miss Marple: The Complete Short Stories — Miss Marple Complete Short Stories
 - Thirteen Clues for Miss Marple — 13 Clues for Miss Marple
 - Surprise! Surprise!
@@ -164,13 +164,13 @@ These are refused with the reason shown. If one of them is in fact a right answe
 
 - The Hound of the Baskervilles | A Study in Scarlet | The Sign of Four | Sherlock Holmes | Sherlock | The Adventures of Sherlock Holmes | The Valley of Fear — "Arthur Conan Doyle's Sherlock Holmes, not Christie."
 - Murder, She Wrote — "Jessica Fletcher, not Agatha Christie."
-- Poirot | Hercule Poirot | Miss Marple | Marple | Tommy and Tuppence | Ariadne Oliver | Hastings | Captain Hastings | Inspector Japp | Japp | Miss Lemon | Jane Marple | Superintendent Battle | Colonel Race | Agatha Christie's Poirot | Agatha Christie's Marple — "Her detective, not a title. Name a book."
+- Poirot | Hercule Poirot | Miss Marple | Marple | Tommy and Tuppence | Ariadne Oliver | Hastings | Captain Hastings | Inspector Japp | Japp | Miss Lemon | Jane Marple | Superintendent Battle | Colonel Race | Agatha Christie's Poirot | Agatha Christie's Marple | Tuppence | Tommy and Tuppence Beresford | Ariadne | Mrs Oliver | Tommy Beresford — "Her detective, not a title. Name a book."
 - Knives Out | Glass Onion | Wake Up Dead Man — "Rian Johnson's homage. Not Christie."
 - Gaudy Night | Whose Body? | Strong Poison | Murder Must Advertise | The Nine Tailors | Lord Peter Wimsey — "Dorothy L. Sayers, a fellow Detection Club member."
 - The Moonstone | The Woman in White — "Wilkie Collins, 1868. One of the first detective novels."
 - Rebecca | Jamaica Inn | My Cousin Rachel — "Daphne du Maurier's."
 - Gone Girl — "Gillian Flynn's."
-- The Monogram Murders | Closed Casket | The Mystery of Three Quarters | The Killings at Kingfisher Hill | Hercule Poirot's Silent Night — "Sophie Hannah's continuation novels, not Christie's own."
+- The Monogram Murders | Closed Casket | The Mystery of Three Quarters | The Killings at Kingfisher Hill | Hercule Poirot's Silent Night | Marple: Twelve New Mysteries — "Sophie Hannah's continuation novels, not Christie's own."
 - Agatha Christie | Christie | Agatha | Dame Agatha — "The author herself. Name something she wrote."
 - Mary Westmacott — "The other name she wrote under, not a title. She published six novels as her."
 - David Suchet | Kenneth Branagh | Peter Ustinov | Joan Hickson | Albert Finney | Margaret Rutherford | Geraldine McEwan | Julia McKenzie — "They played the part. She wrote it."
@@ -178,5 +178,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Cluedo | Clue — "A game of country-house murder, not a book of hers."
 - Gosford Park | Murder by Death | See How They Run | Only Murders in the Building — "A country-house murder in her manner, but not her work."
 - Midsomer Murders | Death in Paradise | Agatha Raisin | Father Brown | Vera | Inspector Morse | Miss Fisher's Murder Mysteries | Miss Fisher | Jonathan Creek | Columbo | Broadchurch — "Somebody else's detective. The deep wants one of hers."
-- The Thursday Murder Club | Magpie Murders | The Maltese Falcon | The Big Sleep | Murders in the Rue Morgue | The Daughter of Time | The Da Vinci Code | The Girl on the Train | The Girl with the Dragon Tattoo — "Another writer's mystery, not hers."
+- The Thursday Murder Club | Magpie Murders | The Maltese Falcon | The Big Sleep | Murders in the Rue Morgue | The Daughter of Time | The Da Vinci Code | The Girl on the Train | The Girl with the Dragon Tattoo | The Name of the Rose | The Seven Deaths of Evelyn Hardcastle | The 7½ Deaths of Evelyn Hardcastle — "Another writer's mystery, not hers."
 - An Inspector Calls | Dial M for Murder | Rope | Gaslight | Sleuth | Deathtrap | The Woman in Black | Arsenic and Old Lace — "A famous thriller for the stage, but another playwright's."

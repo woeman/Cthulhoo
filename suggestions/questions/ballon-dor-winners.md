@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Lionel Messi — Leo Messi | Lionel Andrés Messi | La Pulga | The Flea | Messi
 - Cristiano Ronaldo — CR7 | Cristiano | Cristiano Ronaldo dos Santos Aveiro | Ronaldo (Portugal) | Portuguese Ronaldo | C Ronaldo | Ronaldo | Portugal Ronaldo | Ronaldo CR7 | CR7 Ronaldo | Ronaldo 7 | Ronaldo the Portuguese
-- Ronaldo Nazário — Ronaldo (Brazil) | Brazilian Ronaldo | Ronaldo Luís Nazário de Lima | Ronaldo de Lima | R9 | O Fenômeno | Il Fenomeno | El Fenómeno | The Phenomenon | Original Ronaldo | Fat Ronaldo | Real Ronaldo | OG Ronaldo | Old Ronaldo | Ronaldo 9 | Ronaldo R9 | R9 Ronaldo | Ronaldo Luis Nazario | Ronaldo Nazario de Lima | Ronaldo the Brazilian | Ronaldo Fenomeno | First Ronaldo | Brazil Ronaldo
+- Ronaldo Nazário — Ronaldo (Brazil) | Brazilian Ronaldo | Ronaldo Luís Nazário de Lima | Ronaldo de Lima | R9 | O Fenômeno | Il Fenomeno | El Fenómeno | The Phenomenon | Original Ronaldo | Fat Ronaldo | Real Ronaldo | OG Ronaldo | Old Ronaldo | Ronaldo 9 | Ronaldo R9 | R9 Ronaldo | Ronaldo Luis Nazario | Ronaldo Nazario de Lima | Ronaldo the Brazilian | Ronaldo Fenomeno | First Ronaldo | Brazil Ronaldo | Luís Nazário de Lima
 - Zinedine Zidane — Zizou | Zidane | Zinedine Yazid Zidane | Zizu
 - Ronaldinho — Ronaldinho Gaúcho | Ronaldo de Assis Moreira | R10
 - Kaká — Ricardo Kaká | Ricardo Izecson dos Santos Leite
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Karim Benzema — KB9 | Benzema
 - Harry Kane — Kane
 - Michael Owen — Owen
-- Johan Cruyff — Johan Cruijff | Cruijff | Hendrik Johannes Cruijff | Cruyff
+- Johan Cruyff — Johan Cruijff | Cruijff | Hendrik Johannes Cruijff | Cruyff | The Flying Dutchman
 
 ### Tier 2: common (18)
 
@@ -42,7 +42,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kevin Keegan — Mighty Mouse | King Kev | Keegan
 - Ruud Gullit — Gullit
 - Alexia Putellas — Alexia | Putellas
-- Aitana Bonmatí — Aitana | Bonmatí
+- Aitana Bonmatí — Aitana | Bonmatí | Aitana Bonmatí Conca
 - Megan Rapinoe — Pinoe | Rapinoe
 
 ### Tier 3: known to fans (14)
@@ -86,7 +86,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 
 - Lionel | Leo | Zinedine | Luka | Karim | Harry | Michael | Johan | George | Bobby | Franz | Michel | Marco | Luis | Andriy | Fabio | Ousmane | Roberto | Kevin | Ruud | Ada | Alfredo | Stanley | Stan | Lothar | Gerd | Lev | Denis | Paolo | Pavel | Hristo | Karl-Heinz | Raymond | Jean-Pierre | Gianni | Omar | Oleg | Allan | Igor | Josef | Flórián — "First names won't do here. The deep wants a surname."
 - Pelé — "Only Europeans could win it in his day. He was given an honorary one in 2014."
-- Diego Maradona | Maradona | Diego Armando Maradona — "Only Europeans could win it in his day, so he never did."
+- Diego Maradona | Maradona | Diego Armando Maradona | El Pibe de Oro — "Only Europeans could win it in his day, so he never did."
 - Sócrates — "An award on the night bears his name, but only Europeans could win in his day."
 - Romário — "FIFA's World Player of the Year in 1994, but never the Ballon d'Or."
 - Robert Lewandowski | Lewandowski | Lewy — "Second in 2021, and the 2020 award was cancelled. He has never won it."
@@ -130,9 +130,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Lucy Bronze | Bronze — "Second in 2019, but never the winner."
 - Ewa Pajor | Pajor — "Second in 2026, but never the winner."
 - Khadija Shaw | Bunny Shaw | Shaw — "Third in 2026, but never the winner."
-- Sam Kerr | Kerr | Alex Morgan | Mary Earps | Earps | Leah Williamson | Vivianne Miedema | Miedema | Pernille Harder | Jenni Hermoso | Caroline Graham Hansen | Alessia Russo | Chloe Kelly | Lauren James | Ellen White | Mary Fowler | Ellie Carpenter | Caitlin Foord | Steph Catley | Hayley Raso | Mackenzie Arnold | Katrina Gorry | Kyra Cooney-Cross | Lauren Hemp | Keira Walsh | Mapi León | Salma Paralluelo | Trinity Rodman | Sophia Smith | Wendie Renard | Christine Sinclair | Fran Kirby — "She has never won it."
+- Sam Kerr | Kerr | Alex Morgan | Mary Earps | Earps | Leah Williamson | Vivianne Miedema | Miedema | Pernille Harder | Jenni Hermoso | Caroline Graham Hansen | Alessia Russo | Chloe Kelly | Lauren James | Ellen White | Mary Fowler | Ellie Carpenter | Caitlin Foord | Steph Catley | Hayley Raso | Mackenzie Arnold | Katrina Gorry | Kyra Cooney-Cross | Lauren Hemp | Keira Walsh | Mapi León | Salma Paralluelo | Trinity Rodman | Sophia Smith | Wendie Renard | Christine Sinclair | Fran Kirby | Harder | Carli Lloyd | Lieke Martens | Martens | Sam Mewis — "She has never won it."
 - Mia Hamm | Abby Wambach | Wambach | Birgit Prinz | Kelly Smith | Hamm | Prinz — "The women's award only began in 2018, after her day."
 - GOAT | Greatest of all time — "Opinions differ on who that is. Name the player."
 - Pep Guardiola | Guardiola | Alex Ferguson | Sir Alex Ferguson | Ferguson | José Mourinho | Mourinho | Jürgen Klopp | Carlo Ancelotti | Ancelotti | Arsène Wenger | Wenger | Ange Postecoglou | Postecoglou | Mikel Arteta | Arteta | Graham Arnold | Tony Popovic — "A manager. The Ballon d'Or goes to players."
 - Real Madrid | Barcelona | Barça | Manchester United | Man United | Manchester City | Man City | Liverpool | Arsenal | Chelsea | Tottenham | Spurs | Bayern Munich | Juventus | AC Milan | Inter Milan | PSG | Paris Saint-Germain | Argentina | Brazil | France | Portugal | England | Germany | Italy | Netherlands | Socceroos | Matildas | Australia — "A team. The Ballon d'Or goes to one player."
-- Golden Boot | Golden Ball | Golden Glove | World Cup | FIFA World Cup | Champions League | FIFA World Player of the Year | Kopa Trophy | Yashin Trophy | Puskás Award | Golden Shoe | European Golden Shoe | Golden Boy — "A different prize. Name a player who has won the Ballon d'Or."
+- Golden Boot | Golden Ball | Golden Glove | World Cup | FIFA World Cup | Champions League | FIFA World Player of the Year | Kopa Trophy | Yashin Trophy | Puskás Award | Golden Shoe | European Golden Shoe | Golden Boy | Gerd Müller Trophy — "A different prize. Name a player who has won the Ballon d'Or."

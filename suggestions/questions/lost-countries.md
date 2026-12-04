@@ -6,7 +6,7 @@ Rules: Any country, empire or kingdom that no longer exists, including old colon
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (787 answers)
+## Accepted now (814 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -135,7 +135,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - French colonial empire — French overseas empire
 - Thirteen Colonies — 13 Colonies | Thirteen American Colonies | British America | American colonies | Colonial America
 
-### Tier 4: obscure (199)
+### Tier 4: obscure (202)
 
 - Kingdom of Saxony — Saxony | Electorate of Saxony | Duchy of Saxony
 - Kingdom of Hanover — Hanover | Electorate of Hanover
@@ -144,7 +144,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Moldavia — Principality of Moldavia
 - Transylvania — Principality of Transylvania
 - Free City of Danzig — Danzig | Free City of Gdańsk
-- Republic of Ragusa — Ragusa | Dubrovnik Republic
+- Republic of Ragusa — Ragusa | Dubrovnik Republic | Republic of Dubrovnik
 - Orange Free State — Oranje-Vrijstaat
 - Transvaal — South African Republic | Zuid-Afrikaansche Republiek | ZAR | Transvaal Republic | Boer Republics | Boer Republic
 - Duchy of Warsaw
@@ -221,7 +221,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yuan dynasty — Yuan | Yuan Empire | Great Yuan
 - Korean Empire — Daehan Empire | Empire of Korea | Great Korean Empire | Korea | Unified Korea | Old Korea | Imperial Korea | Corea
 - Joseon — Chosŏn | Chosun | Joseon dynasty | Joseon Korea | Kingdom of Joseon | Yi dynasty
-- Ryukyu Kingdom — Ryukyu
+- Ryukyu Kingdom — Ryukyu | Kingdom of Ryukyu | Ryukyu Islands Kingdom
 - Sultanate of Malacca — Malacca Sultanate | Melaka Sultanate | Malacca | Melaka
 - Crimean Khanate
 - Trucial States — Trucial Oman | Trucial Coast
@@ -275,7 +275,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - French Third Republic — Third French Republic
 - German Confederation — Deutscher Bund
 - United Kingdom of Great Britain and Ireland — UK of Great Britain and Ireland
-- Protectorate of Bohemia and Moravia — Protectorate of Bohemia | Reich Protectorate
+- Protectorate of Bohemia and Moravia — Protectorate of Bohemia | Reich Protectorate | Bohemia and Moravia
 - Polish People's Republic — People's Republic of Poland | Communist Poland | PRL
 - Independent State of Croatia — NDH
 - Italian Social Republic — Republic of Salò | Salò Republic | RSI
@@ -336,8 +336,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toltec Empire — Toltecs
 - Teotihuacan
 - Chimú — Kingdom of Chimor | Chimor | Chimu Empire
+- Acadia — Acadie | French Acadia
+- Ukrainian SSR — Ukrainian Soviet Socialist Republic | Soviet Ukraine
+- Byelorussian SSR — Byelorussia | Belorussia | Belorussian SSR | Byelorussian Soviet Socialist Republic | Soviet Belarus
 
-### Tier 5: expert (470)
+### Tier 5: expert (494)
 
 - Kingdom of Westphalia — Westphalia
 - Confederation of the Rhine
@@ -345,7 +348,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cisalpine Republic
 - Helvetic Republic
 - Free State of Fiume — Fiume
-- Memel Territory — Memelland
+- Memel Territory — Memelland | Memel | Klaipeda Region
 - Duchy of Courland — Courland
 - Livonian Confederation — Livonia | Terra Mariana
 - Teutonic Order State — State of the Teutonic Order | Teutonic Knights | Monastic State of the Teutonic Knights | Teutonic Order
@@ -392,7 +395,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Silla
 - Mengjiang
 - Gallic Empire
-- Khanate of Sibir — Sibir
+- Khanate of Sibir — Sibir | Siberian Khanate | Sibir Khanate
 - County of Flanders — Flanders
 - Spanish Netherlands
 - Republic of Ezo — Ezo Republic | Ezo
@@ -413,7 +416,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Far Eastern Republic
 - Transkei
 - Bophuthatswana
-- Saar Protectorate — Saar
+- Saar Protectorate — Saar | Saarland
 - Free Territory of Trieste — Trieste
 - Federation of Rhodesia and Nyasaland — Central African Federation | Rhodesia and Nyasaland
 - West Indies Federation — Federation of the West Indies
@@ -735,7 +738,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chera dynasty — Cheras
 - Bahmani Sultanate
 - Bengal Sultanate
-- Ahom Kingdom
+- Ahom Kingdom — Kingdom of Ahom
 - Kingdom of Manipur
 - Kamarupa
 - Junagadh State — Junagadh
@@ -750,7 +753,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rupert's Land
 - Spanish Florida
 - Republic of West Florida — West Florida
-- State of Franklin
+- State of Franklin — Franklin
 - Republic of Indian Stream — Indian Stream
 - Kingdom of Araucanía and Patagonia — Araucanía
 - Riograndense Republic — Piratini Republic
@@ -777,17 +780,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kingdom of Tahiti — Tahiti
 - Gilbert and Ellice Islands — Ellice Islands | Gilbert Islands | Gilbert and Ellice
 - Trust Territory of the Pacific Islands
-- German New Guinea
+- German New Guinea — Kaiser-Wilhelmsland
 - Dutch New Guinea — Netherlands New Guinea
 - German Samoa
 - Tuʻi Tonga Empire — Tongan Empire | Tonga Empire
 - West Pakistan
 - Couto Misto — Couto Mixto | Coto Mixto
 - Dutch Brazil — New Holland | Nieuw Holland
-- Hutt River — Principality of Hutt River | Hutt River Province | Hutt River Principality
+- Hutt River — Principality of Hutt River | Hutt River Province | Hutt River Principality | Province of Hutt River
 - Colony of New South Wales — New South Wales | NSW
-- Colony of Victoria — Victoria
-- Colony of Queensland — Queensland
+- Colony of Victoria — Victoria | Port Phillip | Port Phillip District
+- Colony of Queensland — Queensland | Moreton Bay | Moreton Bay District
 - Colony of South Australia — South Australia | Province of South Australia
 - Colony of Western Australia — Western Australia | Swan River Colony | Swan River
 - Van Diemen's Land — Colony of Tasmania | Tasmania | Colony of Van Diemen's Land | Van Diemen
@@ -809,13 +812,37 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lanfang Republic — Lanfang
 - Republic of Minerva — Minerva
 - Republic of Rose Island — Rose Island | Isola delle Rose
+- Emirate of Afghanistan
+- Weihaiwei — British Weihaiwei | Weihaiwei Leased Territory
+- Kwantung Leased Territory — Kwantung | Kwantung Territory | Kwantung Leased Area
+- Kiautschou Bay — Kiautschou | Kiautschou Bay concession | Kiaochow | Jiaozhou Bay concession
+- Shanghai International Settlement — International Settlement of Shanghai
+- Awadh — Kingdom of Awadh | Oudh State | Awadh State | Nawabs of Awadh
+- Gandhara — Kingdom of Gandhara
+- Zhangzhung — Shang Shung
+- Shan States — Federated Shan States
+- British Solomon Islands — British Solomon Islands Protectorate
+- Russian SFSR — RSFSR | Russian Soviet Federative Socialist Republic
+- Georgian SSR — Soviet Georgia
+- Armenian SSR — Soviet Armenia
+- Azerbaijan SSR — Azerbaijani SSR
+- Kazakh SSR — Soviet Kazakhstan
+- Uzbek SSR
+- Turkmen SSR
+- Tajik SSR
+- Kirghiz SSR — Kyrgyz SSR
+- Moldavian SSR — Soviet Moldavia
+- Estonian SSR — Soviet Estonia
+- Latvian SSR — Soviet Latvia
+- Lithuanian SSR — Soviet Lithuania
+- Karelo-Finnish SSR — Karelo-Finnish Soviet Socialist Republic
 
 ### Tier 6: rare jackpots (2)
 
 - Neutral Moresnet — Moresnet
 - Republic of Cospaia — Cospaia
 
-## Refused on purpose (112)
+## Refused on purpose (118)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -845,15 +872,21 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Sealand | Principality of Sealand — "A self-declared micronation on an old sea fort, still there, more or less."
 - Mexico — "Still here. The Aztec capital, Tenochtitlan, lies beneath Mexico City."
 - Russia — "Still here. The Russian Empire and the Soviet Union, however, are not."
-- El Dorado | Lemuria | Mu | Hyperborea | Avalon | Lyonesse | Camelot | Shambhala | Agartha | Kitezh | Ys | Thule | Kumari Kandam | Cibola — "A land of legend. If it ever existed, nobody has found it."
+- El Dorado | Lemuria | Mu | Hyperborea | Avalon | Lyonesse | Camelot | Shambhala | Agartha | Kitezh | Ys | Thule | Kumari Kandam | Cibola | Terra Australis | Terra Australis Incognita — "A land of legend. If it ever existed, nobody has found it."
 - Ancient Greece | Ancient Greeks — "Never one country: a web of rival city-states."
 - Grenada — "Still here, in the Caribbean."
 - Palau — "Still here, in the Pacific."
 - Vikings | Viking Empire | Viking kingdom — "Raiders and traders from several kingdoms, never one country of their own."
 - Tartary | Tartaria | Great Tartary | Grand Tartary — "A vague old European name for the lands of Central and North Asia, never one country."
 - Pangaea | Pangea | Gondwana | Gondwanaland | Laurasia — "A supercontinent, millions of years before there were countries."
-- Germany | Spain | Italy | Portugal | Egypt | Greece | Turkey | Hungary | Montenegro | Vietnam | Ethiopia | Somalia | Tanzania | Zambia | Zimbabwe | Sri Lanka | Thailand | Myanmar | United Kingdom | UK | Britain | USA | United States | Australia | New Zealand | Ireland | Northern Ireland | Papua New Guinea | PNG | Fiji | Netherlands | Belgium | Sweden | Norway | Denmark | Brazil | Argentina | Indonesia | Pakistan | Bangladesh | Ukraine | Croatia | Slovakia | Bosnia | Cambodia | Malaysia | Singapore | North Korea | South Korea | Afghanistan | Switzerland | South Africa | Nigeria | Saudi Arabia — "Still on the map. An older kingdom, an empire or a split half of it may not be."
+- Germany | Spain | Italy | Portugal | Egypt | Greece | Turkey | Hungary | Montenegro | Vietnam | Ethiopia | Somalia | Tanzania | Zambia | Zimbabwe | Sri Lanka | Thailand | Myanmar | United Kingdom | UK | Britain | USA | United States | Australia | New Zealand | Ireland | Northern Ireland | Papua New Guinea | PNG | Fiji | Netherlands | Belgium | Sweden | Norway | Denmark | Brazil | Argentina | Indonesia | Pakistan | Bangladesh | Ukraine | Croatia | Slovakia | Bosnia | Cambodia | Malaysia | Singapore | North Korea | South Korea | Afghanistan | Switzerland | South Africa | Nigeria | Saudi Arabia | Lithuania | Eritrea | Morocco | Finland | Luxembourg | Bulgaria | Brunei | East Timor | Timor-Leste | Nauru | Aotearoa | Armenia — "Still on the map. An older kingdom, an empire or a split half of it may not be."
 - Molossia | Republic of Molossia | Conch Republic | Liberland | Atlantium | Empire of Atlantium | Kingdom of Redonda | Redonda | Seborga | Principality of Seborga | Christiania | Freetown Christiania — "A micronation, and still going, more or less. The deep wants the ones that are gone."
-- Doggerland | Zealandia | Sundaland | Sahul — "Land the sea took back, long before anyone drew a border on it."
+- Doggerland | Zealandia | Sundaland | Sahul | Bering land bridge — "Land the sea took back, long before anyone drew a border on it."
 - Heptarchy — "Seven kingdoms at once. Name one of them."
+- Muscat and Oman | Sultanate of Muscat and Oman — "Renamed Oman in 1970. Same sultanate."
+- Western Samoa — "Renamed Samoa in 1997. Same country."
+- Dominion of Canada — "Still here, as Canada. Its island neighbour, a dominion of its own until 1949, would have counted."
+- Hong Kong — "Still there, as a region of China. The British colony before 1997 would have counted."
+- Macau | Macao — "Still there, as a region of China. The Portuguese colony before 1999 would have counted."
+- Warsaw Pact | Warsaw Treaty Organization | Eastern Bloc | Comecon | Commonwealth of Independent States | CIS — "An alliance of countries, not a country of its own."
 - Refused without a reason (near misses of real answers): Kingdom of Algeria | Kingdom of Argentina | Kingdom of Austria | Kingdom of Bahrain | Kingdom of Belize | Republic of Belize | Republic of Benin | Kingdom of Bolivia | Kingdom of Brunei | Kingdom of Canada | Kingdom of Chad | Kingdom of Chile | Kingdom of China | Republic of Costa Rica | Kingdom of Cuba | Kingdom of Dominica | Republic of France | Kingdom of Gabon | Republic of Gabon | Kingdom of Gambia | Republic of Germany | Republic of Ghana | Kingdom of Grenada | Republic of Grenada | Kingdom of Guinea | Republic of Guinea | Kingdom of Guyana | Republic of Haiti | Kingdom of India | Kingdom of Iran | Kingdom of Japan | Kingdom of Jordan | Kingdom of Kenya | Republic of Kenya | Kingdom of Kuwait | Republic of Kuwait | Republic of Laos | Kingdom of Latvia | Kingdom of Lebanon | Kingdom of Liberia | Kingdom of Malawi | Republic of Malawi | Kingdom of Malta | Kingdom of Mexico | Republic of Mexico | Kingdom of Monaco | Kingdom of Namibia | Republic of Nepal | Kingdom of Niger | Kingdom of Oman | Kingdom of Palau | Kingdom of Peru | Republic of Peru | Kingdom of Russia | Republic of Samoa | Kingdom of Senegal | Kingdom of Somalia | Kingdom of Spain | Kingdom of Sudan | Kingdom of Sweden | Kingdom of Tanzania | Kingdom of Thailand | Kingdom of Togo | Republic of Togo | Kingdom of Tonga | Republic of Tonga | Kingdom of Uganda | Republic of Uganda | Kingdom of Zambia | Kingdom of Kosovo | Republic of Sudan | Bali | Haiti | Peru | Philippines

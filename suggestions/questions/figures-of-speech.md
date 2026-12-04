@@ -6,7 +6,7 @@ Rules: Any named rhetorical device or trope, like a metaphor or simile. Name the
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (132 answers)
+## Accepted now (140 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,11 +26,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (26)
 
 - Euphemism — Euphmism | Eupheism | Euphumism
-- Rhetorical question — Erotema | Erotesis | Rhetorical | Rhetorical Q | Rhetorical questioning
+- Rhetorical question — Erotema | Erotesis | Rhetorical | Rhetorical Q | Rhetorical questioning | Interrogation | Interrogatio
 - Assonance
 - Understatement — Understating
 - Metonymy — Metonym
-- Synecdoche — Synecdoky
+- Synecdoche — Synecdoky | Synecdote | Synecdoch
 - Paradox — Paradoxical
 - Sarcasm — Sarcastic
 - Analogy
@@ -48,8 +48,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rule of three — Triad | Power of three | List of three | Triplets | Group of three | Triple | Tripling | Three part list | Rule of threes
 - Sibilance
 - Spoonerism
-- Malapropism — Dogberryism | Malaprop
-- Double entendre — Double meaning | Double entente
+- Malapropism — Dogberryism | Malaprop | Bushism | Yogiism | Yogi Berra-ism | Goldwynism | Colemanballs
+- Double entendre — Double meaning | Double entente | Entendre | Equivoque
 - Anthropomorphism — Anthropomorphisation | Anthropomorphization
 
 ### Tier 3: known to fans (27)
@@ -58,7 +58,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Anaphora
 - Chiasmus
 - Zeugma
-- Apostrophe
+- Apostrophe — Invocation | Invocation of the Muse
 - Tautology — Redundancy
 - Innuendo
 - Parallelism — Parallel structure | Parallel construction | Parallel syntax | Syntactic parallelism | Parallel phrasing
@@ -85,7 +85,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 4: obscure (33)
 
 - Antonomasia
-- Meiosis
+- Meiosis — Diminution | Diminutio
 - Prosopopoeia
 - Catachresis
 - Paralipsis — Paraleipsis | Apophasis | Praeteritio | Preterition | Occupatio
@@ -107,7 +107,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Anastrophe — Inversion | Syntactic inversion | Inverted syntax | Inverted word order | Yoda speak
 - Hyperbaton
 - Zoomorphism
-- Anthimeria — Antimeria
+- Anthimeria — Antimeria | Verbing | Verbification
 - Dead metaphor
 - Pleonasm
 - Amplification — Amplificatio
@@ -118,7 +118,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Antiphrasis
 - Parenthesis
 
-### Tier 5: expert (33)
+### Tier 5: expert (41)
 
 - Antanaclasis
 - Procatalepsis
@@ -153,6 +153,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Accumulatio — Accumulation | Listing | Cumulative listing | Cumulative list | Enumeration | List
 - Antanagoge
 - Chremamorphism
+- Amphiboly — Amphibology | Amphibolia
+- Parataxis
+- Hypotaxis
+- Mesodiplosis
+- Epanodos
+- Commoratio
+- Solecism — Solecismus
+- Barbarism — Barbarismus
 
 ### Tier 6: rare jackpots (3)
 
@@ -160,23 +168,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hysteron proteron
 - Bdelygmia
 
-## Refused on purpose (16)
+## Refused on purpose (17)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Raining cats and dogs | It's raining cats and dogs | Piece of cake | Break a leg | Kick the bucket | Under the weather | Bite the bullet | Spill the beans | Cost an arm and a leg | Let the cat out of the bag | Over the moon | Once in a blue moon | When pigs fly | Busy as a bee | Time flies | Hit the nail on the head | Cold feet | Butterflies in my stomach | As brave as a lion | Brave as a lion | Life is a journey | Time is money | All the world's a stage | Buzz | Bang | Boom | Peter Piper | She sells sea shells | Jumbo shrimp | Deafening silence | Bittersweet | Passed away | I could eat a horse — "An example of one. Name the figure itself."
+- Raining cats and dogs | It's raining cats and dogs | Piece of cake | Break a leg | Kick the bucket | Under the weather | Bite the bullet | Spill the beans | Cost an arm and a leg | Let the cat out of the bag | Over the moon | Once in a blue moon | When pigs fly | Busy as a bee | Time flies | Hit the nail on the head | Cold feet | Butterflies in my stomach | As brave as a lion | Brave as a lion | Life is a journey | Time is money | All the world's a stage | Buzz | Bang | Boom | Peter Piper | She sells sea shells | Jumbo shrimp | Deafening silence | Bittersweet | Passed away | I could eat a horse | Pretty ugly | Act naturally | As cold as ice | Life is a highway | The pen is mightier than the sword | All hands on deck | Hands on deck | Crash | Tick-tock | Woof | Moo | Sally sells seashells | I've told you a million times | Starving | Cool as a cucumber | Strong as an ox | Not bad | Not unlike | The Crown | Wheels | Suits | White House | Hollywood | Canberra | Downing Street | Wall Street — "An example of one. Name the figure itself."
 - Figure of speech | Rhetorical device | Literary device | Figurative language | Trope | Rhetoric | Scheme | Language technique | Turn of phrase | Expression | Phrase — "Which one? Name a particular device."
 - Comparison — "Which one? Several figures work by comparing."
 - Contrast | Contradiction — "Which one? Several figures work by contrast."
 - Proverb | Saying | Maxim | Aphorism | Adage | Epigram | Motto | Slogan | Catchphrase | Quotation — "A saying in its own right, not a figure of speech."
-- Foreshadowing | Flashback | Cliffhanger | Plot twist | Red herring | Chekhov's gun | Deus ex machina | Motif | Theme | Narrative | Characterisation | Characterization | Point of view | Stream of consciousness | Suspense | Tone | Mood | Setting | Dialogue | Monologue | Soliloquy | Foil | Character foil | Hamartia | Catharsis | Hubris | In medias res | Unreliable narrator | Dramatic monologue | Aside | Anagnorisis | Peripeteia | Denouement | Exposition | Conflict | Protagonist | Antagonist | Narrator | Narration | Frame narrative | Backstory — "A storytelling device, not a figure of speech."
-- Satire | Parody | Fable | Parable | Lampoon | Pastiche | Farce | Tragedy | Comedy | Limerick | Haiku | Sonnet | Poem | Riddle | Joke | Tongue twister | Dad joke | Nursery rhyme | Ode | Elegy | Ballad | Novel | Essay | Speech | Myth | Legend | Fairy tale — "A kind of work, not a figure of speech."
-- Iambic pentameter | Metre | Meter | Enjambment | Enjambement | Caesura | Stanza | Couplet | Verse | Refrain | Rhyme scheme | Rhyming couplet | Rhythm | Free verse | Blank verse | Quatrain | Syllable | Line break — "A matter of metre and form, not a figure of speech."
-- Noun | Verb | Adjective | Adverb | Pronoun | Preposition | Conjunction | Interjection | Clause | Gerund | Infinitive | Imperative | Superlative | Passive voice | Split infinitive | Truncated sentence | Short sentence | Simple sentence | Complex sentence | Compound sentence | Minor sentence | Sentence fragment | First person | Second person | Third person | Personal pronoun | Modal verb | Tense | Past tense | Present tense | Exclamatory sentence | Declarative sentence — "A part of grammar, not a figure of speech."
-- Portmanteau | Neologism | Acronym | Palindrome | Anagram | Homophone | Homonym | Synonym | Antonym | Eponym | Contraction | Abbreviation | Jargon | Slang | Colloquialism — "A kind of word, not a figure of speech."
+- Foreshadowing | Flashback | Cliffhanger | Plot twist | Red herring | Chekhov's gun | Deus ex machina | Motif | Theme | Narrative | Characterisation | Characterization | Point of view | Stream of consciousness | Suspense | Tone | Mood | Setting | Dialogue | Monologue | Soliloquy | Foil | Character foil | Hamartia | Catharsis | Hubris | In medias res | Unreliable narrator | Dramatic monologue | Aside | Anagnorisis | Peripeteia | Denouement | Exposition | Conflict | Protagonist | Antagonist | Narrator | Narration | Frame narrative | Backstory | Anachronism — "A storytelling device, not a figure of speech."
+- Satire | Parody | Fable | Parable | Lampoon | Pastiche | Farce | Tragedy | Comedy | Limerick | Haiku | Sonnet | Poem | Riddle | Joke | Tongue twister | Dad joke | Nursery rhyme | Ode | Elegy | Ballad | Novel | Essay | Speech | Myth | Legend | Fairy tale | Caricature | Burlesque | Travesty | Mock-heroic | Knock-knock joke — "A kind of work, not a figure of speech."
+- Iambic pentameter | Metre | Meter | Enjambment | Enjambement | Caesura | Stanza | Couplet | Verse | Refrain | Rhyme scheme | Rhyming couplet | Rhythm | Free verse | Blank verse | Quatrain | Syllable | Line break | Poetry — "A matter of metre and form, not a figure of speech."
+- Noun | Verb | Adjective | Adverb | Pronoun | Preposition | Conjunction | Interjection | Clause | Gerund | Infinitive | Imperative | Superlative | Passive voice | Split infinitive | Truncated sentence | Short sentence | Simple sentence | Complex sentence | Compound sentence | Minor sentence | Sentence fragment | First person | Second person | Third person | Personal pronoun | Modal verb | Tense | Past tense | Present tense | Exclamatory sentence | Declarative sentence | Grammar | Sentence | Paragraph — "A part of grammar, not a figure of speech."
+- Portmanteau | Neologism | Acronym | Palindrome | Anagram | Homophone | Homonym | Synonym | Antonym | Eponym | Contraction | Abbreviation | Jargon | Slang | Colloquialism | Rhyming slang | Cockney rhyming slang | Acrostic | Buzzword — "A kind of word, not a figure of speech."
 - Mondegreen | Eggcorn — "A slip of the ear, not a figure of speech."
 - Euphuism — "An ornate prose style named after John Lyly's Euphues, not a figure of speech."
-- Emotive language | Direct address | Semantic field | Statistics | Anecdote | Facts | Opinion | Imperatives | Inclusive language | High modality | Modality | Low modality | Colloquial language | Formal language | Informal language | Expert opinion | Appeal to emotion | Call to action | Persuasive language | Loaded language — "A persuasive technique, but not a figure of speech."
+- Emotive language | Direct address | Semantic field | Statistics | Anecdote | Facts | Opinion | Imperatives | Inclusive language | High modality | Modality | Low modality | Colloquial language | Formal language | Informal language | Expert opinion | Appeal to emotion | Call to action | Persuasive language | Loaded language | Doublespeak | Weasel words — "A persuasive technique, but not a figure of speech."
 - Ethos | Pathos | Logos | Kairos — "A mode of persuasion, not a figure of speech."
 - Straw man | Ad hominem | Slippery slope | Fallacy | Begging the question | False dichotomy — "A fallacy in argument, not a figure of speech."
 - Emphasis — "What many figures are for, not a figure itself. Name one that does the emphasising."
+- Purple prose | Bombast | Grandiloquence — "A style, and an overwrought one, not a figure of speech."

@@ -115,7 +115,8 @@
    "answer": "Anthropology",
    "aliases": [
     "Anthro",
-    "Anthropologist"
+    "Anthropologist",
+    "Anthrology"
    ],
    "tier": 1
   },
@@ -267,9 +268,20 @@
    "aliases": [
     "Entymology",
     "Entomologist",
-    "Entymologist"
+    "Entymologist",
+    "Bugology",
+    "Insectology"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Bugology",
+      "Insectology"
+     ],
+     "line": "Not a real word, though the study of insects is: entomology. The deep counts it. Counted."
+    }
+   ]
   },
   {
    "answer": "Ornithology",
@@ -501,9 +513,18 @@
   {
    "answer": "Ichthyology",
    "aliases": [
-    "Ichthyologist"
+    "Ichthyologist",
+    "Fishology"
    ],
-   "tier": 3
+   "tier": 3,
+   "lenient": [
+    {
+     "said": [
+      "Fishology"
+     ],
+     "line": "Not a real word, though the study of fish is: ichthyology. The deep counts it. Counted."
+    }
+   ]
   },
   {
    "answer": "Mycology",
@@ -1690,6 +1711,23 @@
    "lore": "The study of symbols. Robert Langdon holds the only famous chair in it."
   },
   {
+   "answer": "Somnology",
+   "aliases": [
+    "Somnologist"
+   ],
+   "tier": 4,
+   "lore": "The study of sleep, and of what goes wrong with it."
+  },
+  {
+   "answer": "Ideology",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Coined in 1796 as the science of ideas, before it came to mean the ideas themselves. The deep honours the original. Counted."
+    }
+   ]
+  },
+  {
    "answer": "Palynology",
    "aliases": [
     "Palynologist"
@@ -2052,9 +2090,18 @@
   {
    "answer": "Cynology",
    "aliases": [
-    "Cynologist"
+    "Cynologist",
+    "Dogology"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Dogology"
+     ],
+     "line": "Not a real word, though the study of dogs is: cynology. The deep counts it. Counted."
+    }
+   ]
   },
   {
    "answer": "Felinology",
@@ -2066,9 +2113,18 @@
   {
    "answer": "Ophiology",
    "aliases": [
-    "Ophiologist"
+    "Ophiologist",
+    "Snakeology"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Snakeology"
+     ],
+     "line": "Not a real word, though the study of snakes is: ophiology. The deep counts it. Counted."
+    }
+   ]
   },
   {
    "answer": "Iconology",
@@ -4154,6 +4210,20 @@
    "tier": 5
   },
   {
+   "answer": "Immunobiology",
+   "aliases": [
+    "Immunobiologist"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pharmacoepidemiology",
+   "aliases": [
+    "Pharmacoepidemiologist"
+   ],
+   "tier": 5
+  },
+  {
    "answer": "Teuthology",
    "aliases": [
     "Teuthologist"
@@ -4168,6 +4238,11 @@
    ],
    "tier": 6,
    "lore": "The study of brambles, from the Greek for bramble."
+  },
+  {
+   "answer": "Thremmatology",
+   "tier": 6,
+   "lore": "The science of breeding animals and plants under domestication."
   }
  ],
  "traps": [
@@ -4211,10 +4286,6 @@
   {
    "answer": "Pedagogy",
    "reason": "-agogy, not -ology."
-  },
-  {
-   "answer": "Ideology",
-   "reason": "A system of beliefs, not a field of study."
   },
   {
    "answer": "Agronomy",
@@ -4284,7 +4355,11 @@
     "Music",
     "Art",
     "Drama",
-    "PE"
+    "PE",
+    "Philately",
+    "Pharmacogenomics",
+    "Genomics",
+    "Proteomics"
    ],
    "reason": "A field of study, but with no -ology in its name."
   },
@@ -4292,9 +4367,29 @@
    "answer": "Cthulhuology",
    "aliases": [
     "Cthulhology",
-    "Dinosaurology"
+    "Dinosaurology",
+    "Cheeseology",
+    "Pizzaology",
+    "Coffeeology",
+    "Kangarology",
+    "Kangarooology",
+    "Koalaology",
+    "Bogan studies"
    ],
    "reason": "Not a recognised field. Not yet."
+  },
+  {
+   "answer": "ENT",
+   "reason": "Ear, nose and throat: the doctors, not the -ology. The deep wants the long word for their field."
+  },
+  {
+   "answer": "Study of life",
+   "aliases": [
+    "Study of rocks",
+    "Study of the mind",
+    "Study of animals"
+   ],
+   "reason": "That is what it studies. Name the -ology."
   }
  ],
  "section": "Word play"

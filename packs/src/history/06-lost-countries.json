@@ -1364,7 +1364,8 @@
    "answer": "Republic of Ragusa",
    "aliases": [
     "Ragusa",
-    "Dubrovnik Republic"
+    "Dubrovnik Republic",
+    "Republic of Dubrovnik"
    ],
    "tier": 4
   },
@@ -1989,7 +1990,9 @@
   {
    "answer": "Ryukyu Kingdom",
    "aliases": [
-    "Ryukyu"
+    "Ryukyu",
+    "Kingdom of Ryukyu",
+    "Ryukyu Islands Kingdom"
    ],
    "tier": 4
   },
@@ -2354,7 +2357,8 @@
    "answer": "Protectorate of Bohemia and Moravia",
    "aliases": [
     "Protectorate of Bohemia",
-    "Reich Protectorate"
+    "Reich Protectorate",
+    "Bohemia and Moravia"
    ],
    "tier": 4
   },
@@ -2810,6 +2814,44 @@
    "tier": 4
   },
   {
+   "answer": "Acadia",
+   "aliases": [
+    "Acadie",
+    "French Acadia"
+   ],
+   "tier": 4,
+   "lore": "New France's Atlantic colony, lost to Britain in 1713."
+  },
+  {
+   "answer": "Ukrainian SSR",
+   "aliases": [
+    "Ukrainian Soviet Socialist Republic",
+    "Soviet Ukraine"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Soviet republic with its own seat at the United Nations. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Byelorussian SSR",
+   "aliases": [
+    "Byelorussia",
+    "Belorussia",
+    "Belorussian SSR",
+    "Byelorussian Soviet Socialist Republic",
+    "Soviet Belarus"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Soviet republic with its own seat at the United Nations. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
    "answer": "Kingdom of Westphalia",
    "aliases": [
     "Westphalia"
@@ -2842,7 +2884,9 @@
   {
    "answer": "Memel Territory",
    "aliases": [
-    "Memelland"
+    "Memelland",
+    "Memel",
+    "Klaipeda Region"
    ],
    "tier": 5
   },
@@ -3133,7 +3177,9 @@
   {
    "answer": "Khanate of Sibir",
    "aliases": [
-    "Sibir"
+    "Sibir",
+    "Siberian Khanate",
+    "Sibir Khanate"
    ],
    "tier": 5
   },
@@ -3269,9 +3315,18 @@
   {
    "answer": "Saar Protectorate",
    "aliases": [
-    "Saar"
+    "Saar",
+    "Saarland"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Saarland"
+     ],
+     "line": "Saarland is a German state now. From 1947 to 1956 it was a French protectorate of its own. Counted."
+    }
+   ]
   },
   {
    "answer": "Free Territory of Trieste",
@@ -5266,6 +5321,9 @@
   },
   {
    "answer": "Ahom Kingdom",
+   "aliases": [
+    "Kingdom of Ahom"
+   ],
    "tier": 5
   },
   {
@@ -5336,6 +5394,9 @@
   },
   {
    "answer": "State of Franklin",
+   "aliases": [
+    "Franklin"
+   ],
    "tier": 5
   },
   {
@@ -5499,6 +5560,9 @@
   },
   {
    "answer": "German New Guinea",
+   "aliases": [
+    "Kaiser-Wilhelmsland"
+   ],
    "tier": 5
   },
   {
@@ -5548,7 +5612,8 @@
    "aliases": [
     "Principality of Hutt River",
     "Hutt River Province",
-    "Hutt River Principality"
+    "Hutt River Principality",
+    "Province of Hutt River"
    ],
    "tier": 5,
    "lore": "A wheat farm in Western Australia that seceded in 1970 and gave up in 2020, owing tax.",
@@ -5579,7 +5644,9 @@
   {
    "answer": "Colony of Victoria",
    "aliases": [
-    "Victoria"
+    "Victoria",
+    "Port Phillip",
+    "Port Phillip District"
    ],
    "tier": 5,
    "lore": "One of the six colonies that federated into Australia on 1 January 1901.",
@@ -5589,13 +5656,22 @@
       "Victoria"
      ],
      "line": "{said} is still on the map, as a state. The colony before 1901 is what ended. Counted. Just."
+    },
+    {
+     "said": [
+      "Port Phillip",
+      "Port Phillip District"
+     ],
+     "line": "The Port Phillip District broke away from New South Wales in 1851 as the Colony of Victoria. The deep counts the colony. Counted."
     }
    ]
   },
   {
    "answer": "Colony of Queensland",
    "aliases": [
-    "Queensland"
+    "Queensland",
+    "Moreton Bay",
+    "Moreton Bay District"
    ],
    "tier": 5,
    "lore": "One of the six colonies that federated into Australia on 1 January 1901.",
@@ -5605,6 +5681,13 @@
       "Queensland"
      ],
      "line": "{said} is still on the map, as a state. The colony before 1901 is what ended. Counted. Just."
+    },
+    {
+     "said": [
+      "Moreton Bay",
+      "Moreton Bay District"
+     ],
+     "line": "The Moreton Bay district left New South Wales in 1859 as the Colony of Queensland. The deep counts the colony. Counted."
     }
    ]
   },
@@ -5821,6 +5904,251 @@
    "lore": "A platform in the Adriatic that declared independence in 1968. The Italian navy blew it up."
   },
   {
+   "answer": "Emirate of Afghanistan",
+   "tier": 5,
+   "lore": "Afghanistan's emirate from 1823 to 1926, before its kingdom."
+  },
+  {
+   "answer": "Weihaiwei",
+   "aliases": [
+    "British Weihaiwei",
+    "Weihaiwei Leased Territory"
+   ],
+   "tier": 5,
+   "lore": "A British leased port in China from 1898 to 1930."
+  },
+  {
+   "answer": "Kwantung Leased Territory",
+   "aliases": [
+    "Kwantung",
+    "Kwantung Territory",
+    "Kwantung Leased Area"
+   ],
+   "tier": 5,
+   "lore": "Japan's leased corner of Manchuria from 1905 to 1945."
+  },
+  {
+   "answer": "Kiautschou Bay",
+   "aliases": [
+    "Kiautschou",
+    "Kiautschou Bay concession",
+    "Kiaochow",
+    "Jiaozhou Bay concession"
+   ],
+   "tier": 5,
+   "lore": "Germany's leased territory in China, with Tsingtao as its port, from 1898 to 1914."
+  },
+  {
+   "answer": "Shanghai International Settlement",
+   "aliases": [
+    "International Settlement of Shanghai"
+   ],
+   "tier": 5,
+   "lore": "A city within a city, run by foreign powers from 1863 to 1943."
+  },
+  {
+   "answer": "Awadh",
+   "aliases": [
+    "Kingdom of Awadh",
+    "Oudh State",
+    "Awadh State",
+    "Nawabs of Awadh"
+   ],
+   "tier": 5,
+   "lore": "A kingdom on the Ganges, taken by the British in 1856."
+  },
+  {
+   "answer": "Gandhara",
+   "aliases": [
+    "Kingdom of Gandhara"
+   ],
+   "tier": 5,
+   "lore": "An ancient kingdom of the Peshawar valley."
+  },
+  {
+   "answer": "Zhangzhung",
+   "aliases": [
+    "Shang Shung"
+   ],
+   "tier": 5,
+   "lore": "A kingdom of western Tibet, absorbed in the 7th century."
+  },
+  {
+   "answer": "Shan States",
+   "aliases": [
+    "Federated Shan States"
+   ],
+   "tier": 5,
+   "lore": "Princely states of the Burmese hills, merged in 1959."
+  },
+  {
+   "answer": "British Solomon Islands",
+   "aliases": [
+    "British Solomon Islands Protectorate"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Russian SFSR",
+   "aliases": [
+    "RSFSR",
+    "Russian Soviet Federative Socialist Republic"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Georgian SSR",
+   "aliases": [
+    "Soviet Georgia"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Armenian SSR",
+   "aliases": [
+    "Soviet Armenia"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Azerbaijan SSR",
+   "aliases": [
+    "Azerbaijani SSR"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Kazakh SSR",
+   "aliases": [
+    "Soviet Kazakhstan"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Uzbek SSR",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Turkmen SSR",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Tajik SSR",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Kirghiz SSR",
+   "aliases": [
+    "Kyrgyz SSR"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Moldavian SSR",
+   "aliases": [
+    "Soviet Moldavia"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Estonian SSR",
+   "aliases": [
+    "Soviet Estonia"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Latvian SSR",
+   "aliases": [
+    "Soviet Latvia"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Lithuanian SSR",
+   "aliases": [
+    "Soviet Lithuania"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Karelo-Finnish SSR",
+   "aliases": [
+    "Karelo-Finnish Soviet Socialist Republic"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A Soviet republic, and in name a sovereign one. It ended with the Union in 1991. Counted."
+    }
+   ]
+  },
+  {
    "answer": "Neutral Moresnet",
    "aliases": [
     "Moresnet"
@@ -6004,7 +6332,9 @@
     "Ys",
     "Thule",
     "Kumari Kandam",
-    "Cibola"
+    "Cibola",
+    "Terra Australis",
+    "Terra Australis Incognita"
    ],
    "reason": "A land of legend. If it ever existed, nobody has found it."
   },
@@ -6105,7 +6435,19 @@
     "Switzerland",
     "South Africa",
     "Nigeria",
-    "Saudi Arabia"
+    "Saudi Arabia",
+    "Lithuania",
+    "Eritrea",
+    "Morocco",
+    "Finland",
+    "Luxembourg",
+    "Bulgaria",
+    "Brunei",
+    "East Timor",
+    "Timor-Leste",
+    "Nauru",
+    "Aotearoa",
+    "Armenia"
    ],
    "reason": "Still on the map. An older kingdom, an empire or a split half of it may not be."
   },
@@ -6131,13 +6473,51 @@
    "aliases": [
     "Zealandia",
     "Sundaland",
-    "Sahul"
+    "Sahul",
+    "Bering land bridge"
    ],
    "reason": "Land the sea took back, long before anyone drew a border on it."
   },
   {
    "answer": "Heptarchy",
    "reason": "Seven kingdoms at once. Name one of them."
+  },
+  {
+   "answer": "Muscat and Oman",
+   "aliases": [
+    "Sultanate of Muscat and Oman"
+   ],
+   "reason": "Renamed Oman in 1970. Same sultanate."
+  },
+  {
+   "answer": "Western Samoa",
+   "reason": "Renamed Samoa in 1997. Same country."
+  },
+  {
+   "answer": "Dominion of Canada",
+   "reason": "Still here, as Canada. Its island neighbour, a dominion of its own until 1949, would have counted."
+  },
+  {
+   "answer": "Hong Kong",
+   "reason": "Still there, as a region of China. The British colony before 1997 would have counted."
+  },
+  {
+   "answer": "Macau",
+   "aliases": [
+    "Macao"
+   ],
+   "reason": "Still there, as a region of China. The Portuguese colony before 1999 would have counted."
+  },
+  {
+   "answer": "Warsaw Pact",
+   "aliases": [
+    "Warsaw Treaty Organization",
+    "Eastern Bloc",
+    "Comecon",
+    "Commonwealth of Independent States",
+    "CIS"
+   ],
+   "reason": "An alliance of countries, not a country of its own."
   }
  ],
  "decoys": [

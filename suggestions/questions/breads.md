@@ -6,7 +6,7 @@ Rules: Any named bread from anywhere in the world, leavened or flat. Cakes, past
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (322 answers)
+## Accepted now (351 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,45 +19,45 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Naan — Nan | Naan bread | Garlic naan | Peshwari naan | Peshawari naan | Keema naan | Cheese naan | Butter naan
 - Pitta — Pita | Pitta bread | Pita bread | Kmaj | Lebanese bread | Lebanese | Lebanese flatbread | Lebanese pita | Pocket bread | Pita pocket
 - Focaccia — Focaccia bread | Fugazza | Focaccia di Recco | Focaccia barese | Focaccia genovese | Focaccia pugliese
-- White bread — Sliced white | Sliced bread | Wonder Bread | White | White loaf | White sliced | White sandwich | Toast bread | Tip Top | Wonder White | Mighty Soft | Sunblest | Kingsmill | Warburtons | Mother's Pride
+- White bread — Sliced white | Sliced bread | Wonder Bread | White | White loaf | White sliced | White sandwich | Toast bread | Tip Top | Wonder White | Mighty Soft | Sunblest | Kingsmill | Warburtons | Mother's Pride | Toasting bread | Weissbrot | Toastbrot | Franskbrød
 - Brown bread — Wheat bread | Hovis | Brown
 - Wholemeal — Whole wheat | Wholegrain | Wholemeal bread | Pain complet | Whole-wheat bread
-- Rye bread — Rye | Dark rye | Light rye | Jewish rye | Marble rye | Deli rye | Caraway rye | Roggenbrot | Pain de seigle
-- Bread roll — Roll | Bap | Batch | Barm | Barm cake | Bun | Breadcake | Cob | Dinner roll | Burger bun | Hamburger bun | Hot dog bun | Hoagie roll | Sub roll | Submarine roll | Finger roll | Bridge roll | Crusty roll | Cloverleaf roll | Hot dog roll | Long roll | Round roll | Knot roll | Knotted roll | Torpedo roll | Horseshoe roll | Lunch roll | White roll | Wholemeal roll | Soft roll | Slider bun | Milk bun | Panini | Panino | Bread bowl
+- Rye bread — Rye | Dark rye | Light rye | Jewish rye | Marble rye | Deli rye | Caraway rye | Roggenbrot | Pain de seigle | Sourdough rye
+- Bread roll — Roll | Bap | Batch | Barm | Barm cake | Bun | Breadcake | Cob | Dinner roll | Burger bun | Hamburger bun | Hot dog bun | Hoagie roll | Sub roll | Submarine roll | Finger roll | Bridge roll | Crusty roll | Cloverleaf roll | Hot dog roll | Long roll | Round roll | Knot roll | Knotted roll | Torpedo roll | Horseshoe roll | Lunch roll | White roll | Wholemeal roll | Soft roll | Slider bun | Milk bun | Panini | Panino | Bread bowl | Rundstykke | Scuffler | Bap roll | Hero roll | Grinder roll
 
 ### Tier 2: common (25)
 
 - Brioche — Brioche bread | Brioche bun
 - Tortilla — Flour tortilla | Corn tortilla | Wrap | Tortilla bread
 - Pumpernickel — Pumpernickel bread | Black bread
-- Soda bread — Irish soda bread | Wheaten bread | Wheaten | Soda | Irish bread | Irish brown bread | Brown soda bread
-- Cornbread — Corn pone | Pone
+- Soda bread — Irish soda bread | Wheaten bread | Wheaten | Soda | Irish bread | Irish brown bread | Brown soda bread | Wheaten loaf
+- Cornbread — Corn pone | Pone | Mchadi
 - Garlic bread — Garlic loaf | Garlic knots | Garlic knot
 - Challah — Challah bread | Hallah | Chollah | Challa | Barches | Berches
 - Chapati — Chapatti | Phulka | Chapati bread | Rotli | Pulka | Fulka
 - Roti — Roti bread | Sada roti
-- Paratha — Paratha bread | Parotta | Porotta | Kerala parotta | Lachha paratha | Aloo paratha | Buss up shut | Parata | Pratha
-- Pretzel — Brezel | Bretzel | Pretzel bread | Soft pretzel | Laugenbrezel | Pretzel roll | Pretzel bun | Laugenbrötchen
-- Bloomer — Bloomer bread
+- Paratha — Paratha bread | Parotta | Porotta | Kerala parotta | Lachha paratha | Aloo paratha | Buss up shut | Parata | Pratha | Paratha roti
+- Pretzel — Brezel | Bretzel | Pretzel bread | Soft pretzel | Laugenbrezel | Pretzel roll | Pretzel bun | Laugenbrötchen | Laugenstange
+- Bloomer — Bloomer bread | Bloomer loaf
 - Tiger bread — Dutch crunch | Giraffe bread | Tiger loaf | Tiger roll
 - Granary — Granary bread
-- Multigrain — Seeded bread | Seeded | Multigrain bread | Seeded loaf | Seed loaf | Grain bread | Grainy bread | Mixed grain | Helga's | Abbott's | Abbott's Village Bakery | Seven grain | Nine grain
+- Multigrain — Seeded bread | Seeded | Multigrain bread | Seeded loaf | Seed loaf | Grain bread | Grainy bread | Mixed grain | Helga's | Abbott's | Abbott's Village Bakery | Seven grain | Nine grain | Cape seed loaf | Chia bread | Chia seed bread | Quinoa bread
 - Crumpet — Crumpet bread
 - English muffin — English muffin bread | Muffin | Muffins
 - Hot cross bun — Hot cross buns
 - Panettone — Panettone bread
 - Stollen — Stollen bread | Christstollen
-- Bao — Bao bun | Baozi | Steamed bun | Gua bao | Bao buns | Char siu bao | Pork bun
+- Bao — Bao bun | Baozi | Steamed bun | Gua bao | Bao buns | Char siu bao | Pork bun | Bánh bao
 - Teacake
-- Fruit loaf — Fruit bread | Tea loaf | Fruit toast | Tea bread
-- Raisin bread — Raisin toast | Raisin loaf
+- Fruit loaf — Fruit bread | Tea loaf | Fruit toast | Tea bread | Früchtebrot | Hutzelbrot | Krentenbrood
+- Raisin bread — Raisin toast | Raisin loaf | Rosinenbrot
 - Flatbread — Flatbreads
 
 ### Tier 3: known to fans (41)
 
 - Farmhouse loaf — Farmhouse
-- Malt loaf — Soreen
-- Barmbrack — Barmbrack bread | Brack | Báirín breac
+- Malt loaf — Soreen | Veda bread | Veda loaf
+- Barmbrack — Barmbrack bread | Brack | Báirín breac | Barmbrack loaf | Tea brack
 - Bara brith — Bara brith loaf | Bara brith bread
 - Lavash — Lavash bread
 - Injera — Injera bread | Ethiopian bread
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pão de queijo — Cheese bread | Pão de queijo bread
 - Puri — Poori | Puri bread
 - Bhatura — Bhature | Bhatura bread | Chole bhature
-- Pide — Pide bread | Turkish bread | Turkish | Turkish pide | Turkish roll | Turkish loaf | Turkish flatbread
+- Pide — Pide bread | Turkish bread | Turkish | Turkish pide | Turkish roll | Turkish loaf | Turkish flatbread | Fladenbrot
 - Simit — Simit bread
 - Fougasse — Fougasse bread
 - Pain de campagne — Country bread | Pain de campagne bread | Country loaf | Rustic loaf | Rustic bread
@@ -73,37 +73,37 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Piadina — Piadina bread
 - Grissini — Breadsticks | Breadstick | Grissini bread
 - Pandoro — Pandoro bread
-- Brötchen — Semmel | Brötchen bread | Schrippe
+- Brötchen — Semmel | Brötchen bread | Schrippe | Weckerl
 - Kaiser roll — Kaisersemmel | Kaiser | Bulkie roll
 - Babka — Babka bread
 - Bannock — Bannock bread
-- Damper — Damper bread | Bush bread | Wattleseed damper | Damper roll | Bush damper | Beer damper
+- Damper — Damper bread | Bush bread | Wattleseed damper | Damper roll | Bush damper | Beer damper | Billy damper
 - Cottage loaf
 - Matzo — Matzah | Matza | Matzo bread | Unleavened bread | Matzoh
 - Crispbread — Knäckebröd | Ryvita
-- Mantou — Mantou bread | Steamed bread | Chinese steamed bread | Chinese steamed bun
+- Mantou — Mantou bread | Steamed bread | Chinese steamed bread | Chinese steamed bun | Mantou bun
 - Melonpan — Melonpan bread
-- Shokupan — Hokkaido milk bread | Milk bread | Shokupan bread | Milk loaf | Japanese milk bread
-- Pan de muerto — Bread of the dead | Pan de muerto bread
+- Shokupan — Hokkaido milk bread | Milk bread | Shokupan bread | Milk loaf | Japanese milk bread | Hong Kong milk bread | Tangzhong bread | Shokupan loaf
+- Pan de muerto — Bread of the dead | Pan de muerto bread | Day of the Dead bread
 - Khachapuri — Khachapuri bread
 - Chelsea bun
 - Bánh mì — Bánh mì bread | Vietnamese roll | Banh mi roll | Pork roll | Vietnamese pork roll | Vietnamese bread | Vietnamese baguette
 - Pav — Pav bun | Ladi pav | Pao
-- Tin loaf — Pan loaf | Sandwich loaf | Sandwich bread | High top | High top loaf | High tin | High tin loaf | Hi-top | Hi-top loaf | Toast loaf | Square loaf
+- Tin loaf — Pan loaf | Sandwich loaf | Sandwich bread | High top | High top loaf | High tin | High tin loaf | Hi-top | Hi-top loaf | Toast loaf | Square loaf | Pão de forma | Pan de molde
 - Buttermilk biscuit — Southern biscuit | American biscuit | Buttermilk biscuits
 - Olive bread — Olive loaf
-- Cinnamon bread — Cinnamon swirl bread | Cinnamon raisin bread
+- Cinnamon bread — Cinnamon swirl bread | Cinnamon raisin bread | Cinnamon raisin | Cinnamon and raisin | Cinnamon raisin loaf
 - Quick bread
 - Morning roll — Scottish morning roll | Glasgow roll | Softie
 - Cob loaf — Cobb loaf | Cobb | Crusty cob
 
-### Tier 4: obscure (86)
+### Tier 4: obscure (90)
 
 - Kulcha — Kulcha bread
 - Appam — Appam bread | Hopper | Hoppers
 - Dosa — Dosa bread
-- Khubz — Khubz bread | Khobz | Arabic bread | Arab bread
-- Barbari — Barbari bread | Persian bread
+- Khubz — Khubz bread | Khobz | Arabic bread | Arab bread | Tannour bread | Tannour | Khubz tannour
+- Barbari — Barbari bread | Persian bread | Naan-e barbari | Nan-e barbari
 - Sangak — Sangak bread
 - Manakish — Manoushe | Manakeesh | Manakish bread | Za'atar bread | Manoush | Manousheh | Za'atar manoushe
 - Pain de mie — Pain de mie bread | Pullman loaf | Pullman bread
@@ -111,7 +111,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bâtard — Bâtard bread
 - Pane carasau — Pane carasau bread | Carta da musica | Music paper bread
 - Kugelhopf — Gugelhupf | Kouglof | Kugelhopf bread
-- Zopf — Zopf bread | Hefezopf | Butterzopf
+- Zopf — Zopf bread | Hefezopf | Butterzopf | Striezel
 - Vollkornbrot — Vollkornbrot bread
 - Rugbrød — Rugbrød bread | Danish rye | Danish rye bread
 - Lefse — Lefse bread
@@ -120,38 +120,38 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pogača — Pogača bread | Pogacha
 - Lepinja — Lepinja bread | Lepina
 - Bialy — Bialy bread
-- Johnnycake — Journey cake | Hoecake
+- Johnnycake — Journey cake | Hoecake | Johnny bread
 - Hushpuppy — Hushpuppy bread
 - Frybread — Indian fry bread | Fried bread
 - Soda farl — Soda farl bread | Farl
-- Potato farl — Tattie scone | Fadge | Potato bread | Potato farl bread | Potato cake bread | Potato scone
+- Potato farl — Tattie scone | Fadge | Potato bread | Potato farl bread | Potato cake bread | Potato scone | Kartoffelbrot
 - Boxty — Boxty bread
 - Stottie — Stotty | Stottie cake | Stottie bread
-- Split tin — Split tin bread
+- Split tin — Split tin bread | Split tin loaf
 - Shaobing — Shaobing bread
-- Pandesal — Pandesal bread
+- Pandesal — Pandesal bread | Ube pandesal
 - Concha — Concha bread
-- Bolillo — Bolillo bread
+- Bolillo — Bolillo bread | Bolillo roll
 - Roti canai — Roti prata | Roti canai bread | Prata
-- Bing — Bing bread
+- Bing — Bing bread | Guokui
 - Lángos — Lángos bread
 - Kifli — Kifli bread | Kipferl | Kiflice
 - Oatcake — Staffordshire oatcake
 - Pikelet — Pikelet bread
 - Monkey bread
 - Ezekiel bread
-- Spelt bread — Spelt | Spelt loaf
+- Spelt bread — Spelt | Spelt loaf | Spelt sourdough | Dinkelbrot
 - Coco bread
 - Anpan — Anpan bread
 - Pineapple bun — Bolo bao
 - Kulich — Kulich bread
 - Pan dulce — Pan dulce bread
-- Lardy cake — Lardy bread | Lady cake
-- Hard dough bread — Hardo bread
+- Lardy cake — Lardy bread | Lady cake | Wiltshire lardy cake
+- Hard dough bread — Hardo bread | Hardough
 - Texas toast
 - Hardtack — Ship's biscuit | Pilot bread | Sea biscuit
 - Zwieback
-- Rusk — Rusks | Beschuit | Beskuit
+- Rusk — Rusks | Beschuit | Beskuit | Skorpor
 - Melba toast
 - Beer bread
 - Oat bread
@@ -162,18 +162,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boston brown bread
 - Hawaiian sweet bread — Hawaiian bread | Portuguese sweet bread | Pão doce | Massa sovada | Hawaiian rolls | Hawaiian roll | King's Hawaiian
 - Batch loaf — Plain loaf | Scottish plain loaf | Plain bread | Batch bread
-- Buttery — Rowie | Aberdeen roll | Butteries
+- Buttery — Rowie | Aberdeen roll | Butteries | Aberdeen buttery
 - Bath bun
 - Belgian bun
-- Iced bun — Finger bun
-- Saffron bun — Cornish saffron bun
-- Rosca de reyes — Roscón de Reyes | Rosca
-- Ensaïmada — Ensaymada
+- Iced bun — Finger bun | Iced finger bun
+- Saffron bun — Cornish saffron bun | Lussekatt | Lussekatter | Lussebulle | Lucia bun | St Lucia bun | Saint Lucia bun | Saffron cake | Cornish saffron cake | Saffron loaf | Revel bun
+- Rosca de reyes — Roscón de Reyes | Rosca | Bolo rei | Roscón
+- Ensaïmada — Ensaymada | Pan de Mallorca | Mallorca bread
 - Pupusa
 - Casabe — Cassava bread | Cazabe
 - Schiacciata
 - Pulla
-- Paska
+- Paska — Pascha | Pascha bread
 - Palyanytsya — Palianytsia | Palyanitsa
 - Cozonac — Kozunak
 - Bazlama
@@ -185,8 +185,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scallion pancake — Cong you bing | Spring onion pancake | Green onion pancake
 - Curry bread — Kare pan | Curry pan
 - Fairy bread
+- Communion bread — Communion wafer | Sacramental bread | Eucharistic bread | Prosphora
+- Cuban bread — Pan cubano | Cuban loaf
+- Easter bread
+- Christmas bread
 
-### Tier 5: expert (156)
+### Tier 5: expert (181)
 
 - Taftoon — Taftoon bread | Taftan
 - Markook — Markook bread | Saj bread | Shrak | Mountain bread | Saj
@@ -205,28 +209,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Somun — Somun bread
 - Borodinsky — Borodinsky bread | Russian black bread | Russian rye
 - Karavai — Karavai bread | Korovai
-- Kalach — Kalach bread | Kalács
-- Bublik — Bublik bread
+- Kalach — Kalach bread | Kalács | Kolach
+- Bublik — Bublik bread | Baranka | Baranki
 - Pampushky — Pampushky bread
 - Anadama — Anadama bread
-- Sally Lunn — Sally Lunn bread
+- Sally Lunn — Sally Lunn bread | Sally Lunn bun | Sally Lunn loaf
 - Parker House roll
-- Blaa — Blaa bread
-- Oven bottom muffin — Oven bottom muffin bread
+- Blaa — Blaa bread | Waterford blaa
+- Oven bottom muffin — Oven bottom muffin bread | Oven bottom | Oven bottom cake
 - Marraqueta — Marraqueta bread | Pan batido
 - Hallulla — Hallulla bread
 - Chipa — Chipa bread
 - Tingmo — Tingmo bread
 - Pogácsa — Pogácsa bread
 - Bammy — Bammy bread
-- Telera — Telera bread
+- Telera — Telera bread | Telera roll | Torta bread | Torta roll
 - Pan de cristal — Pan de cristal bread
 - Miche — Pain Poilâne | Poilâne
 - Pain viennois — Viennese bread | Vienna bread | Vienna loaf | Vienna
 - Pain au lait
 - Pain brié
 - Schwarzbrot
-- Mischbrot
+- Mischbrot — Graubrot
 - Pane pugliese — Pugliese
 - Pagnotta
 - Ciriola
@@ -235,7 +239,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pinsa
 - Puccia
 - Tigella — Crescentina
-- Mafalda
+- Mafalda — Pane siciliano | Sicilian bread
 - Pane di Matera
 - Huffkin
 - Manchet
@@ -261,7 +265,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eliopsomo
 - Açma
 - Gözleme
-- Obi non — Uzbek bread | Lepyoshka | Non
+- Obi non — Uzbek bread | Lepyoshka | Non | Tandyr nan | Tandir non | Tandir nan
 - Samoon — Samun
 - Malawach
 - Jachnun
@@ -293,12 +297,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dhalpuri — Dal puri
 - Huajuan — Flower roll
 - Balep — Balep korkun
-- Pan de coco
+- Pan de coco — Coconut bread
 - Spanish bread
 - Monay
 - Pan de bono
 - Pão francês
-- Pan de agua
+- Pan de agua — Pan de agua roll
 - Pan sobao
 - Cemita
 - Birote
@@ -313,7 +317,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boston bun
 - London bun
 - Cream bun
-- Currant bun — Fruit bun | Spiced fruit bun
+- Currant bun — Fruit bun | Spiced fruit bun | Krentenbol
 - Pane di casa — Pane casareccio | Casareccio | Pane casereccio | Italian bread | Italian loaf
 - Pasta dura — Pane di pasta dura
 - Pizza bianca
@@ -344,27 +348,53 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tomato bread — Tomato loaf | Sun-dried tomato bread
 - Herb bread — Herb loaf | Rosemary bread
 - Cheese loaf — Cheese top loaf | Cheese-topped loaf
+- Bolani
+- Pan gallego — Galician bread
+- Mollete — Mollete de Antequera
+- Maslin bread — Maslin
+- Trencher — Trencher bread
+- Vánočka
+- Treacle bread — Irish treacle bread
+- Pizza scroll
+- Matnakash
+- Pain fendu
+- Pão alentejano — Alentejo bread
+- Regueifa
+- Pan amasado
+- Almojábana
+- Shotis puri — Shoti bread | Tonis puri | Georgian bread
+- Schüttelbrot
+- Vinschgauer
+- Suikerbrood — Frisian sugar bread | Sugar bread
+- Pistolet
+- Cramique
+- Craquelin
+- Shio pan — Salt butter roll
+- Uyghur naan — Uyghur nang | Naan bing | Nan bing
+- Trinidad bake — Fry bake | Fried bake | Coconut bake | Roast bake
+- Jamaican bun — Easter bun | Jamaican Easter bun | Spice bun | Spiced bun
 
 ### Tier 6: rare jackpots (2)
 
 - Coppia Ferrarese — Coppia | Coppia Ferrarese bread
 - Bolo do caco — Bolo do caco bread
 
-## Refused on purpose (14)
+## Refused on purpose (15)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Bread | Loaf | Toast | Croutons | Breadcrumbs | Sandwich | Pan | Ekmek | Stale bread | Day-old bread | Crusty bread | Crusty loaf | Homemade bread | Artisan bread | Bakery bread | Supermarket bread | Breadmaker bread | Greek bread | German bread | Indian bread — "Which bread?"
+- Bread | Loaf | Toast | Croutons | Breadcrumbs | Sandwich | Pan | Ekmek | Stale bread | Day-old bread | Crusty bread | Crusty loaf | Homemade bread | Artisan bread | Bakery bread | Supermarket bread | Breadmaker bread | Greek bread | German bread | Indian bread | Loaves — "Which bread?"
 - Sweetbread | Sweetbreads — "Offal. Not bread at all."
-- Banana bread | Gingerbread | Zucchini bread | Courgette bread | Pumpkin bread | Pain d'épices | Banana loaf | Date loaf — "A cake in disguise."
+- Banana bread | Gingerbread | Zucchini bread | Courgette bread | Pumpkin bread | Pain d'épices | Banana loaf | Date loaf | Amish friendship bread — "A cake in disguise."
 - Shortbread — "A biscuit, whatever its name says."
-- Croissant | Pain au chocolat | Danish | Danish pastry | Doughnut | Donut | Cinnamon roll | Eclair | Burek | Börek | Sausage roll | Meat pie | Pastie | Cornish pasty | Spanakopita | Vanilla slice | Coffee scroll | Cinnamon scroll | Cinnamon bun | Cinnamon swirl | Apple turnover | Strudel | Churro | Churros | Pain aux raisins — "A pastry, not a bread."
+- Croissant | Pain au chocolat | Danish | Danish pastry | Doughnut | Donut | Cinnamon roll | Eclair | Burek | Börek | Sausage roll | Meat pie | Pastie | Cornish pasty | Spanakopita | Vanilla slice | Coffee scroll | Cinnamon scroll | Cinnamon bun | Cinnamon swirl | Apple turnover | Strudel | Churro | Churros | Pain aux raisins | Cronut | Pastry | Puff pastry | Youtiao | Kanelbulle | Kanelbullar | Cardamom bun — "A pastry, not a bread."
 - Scone | Scones | Pumpkin scone | Date scone | Cheese scone | Lemonade scone — "Closer to a cake, though nobody agrees how to say it."
-- Pancake | Waffle | Crêpe | Yorkshire pudding — "A batter, not a bread."
-- Pizza | Calzone | French toast | Pain perdu | Bruschetta | Crostini | Bread pudding | Bread and butter pudding | Welsh rarebit | Cheese on toast | Lahmacun | Bunny chow | Jaffle | Toastie | Toasted sandwich | Vegemite toast | Vegemite on toast | Avocado toast | Avo toast | Burger | Hamburger | Hot dog | Kebab | Sausage sandwich | Sausage sizzle | Sarnie | Pizza base | Pizza dough | Roujiamo | Salad roll — "A dish, built on bread."
+- Pancake | Waffle | Crêpe | Yorkshire pudding | Cachapa | Crempog — "A batter, not a bread."
+- Pizza | Calzone | French toast | Pain perdu | Bruschetta | Crostini | Bread pudding | Bread and butter pudding | Welsh rarebit | Cheese on toast | Lahmacun | Bunny chow | Jaffle | Toastie | Toasted sandwich | Vegemite toast | Vegemite on toast | Avocado toast | Avo toast | Burger | Hamburger | Hot dog | Kebab | Sausage sandwich | Sausage sizzle | Sarnie | Pizza base | Pizza dough | Roujiamo | Salad roll | Kaya toast | Cinnamon toast | Roti john | Bake and shark | Tostada | Tlayuda | Baleada | Burrito | Quesadilla | Hoagie | Submarine | Grinder — "A dish, built on bread."
 - Cracker | Crackers | Rice cake | Sao | Water cracker | Saltine | Salada — "A biscuit for cheese, not a bread."
 - Laverbread | Bara lawr — "Seaweed, cooked to a purée. Not a bread at all."
-- Cake | Cakes | Sponge cake | Lamington | Cupcake | Cookie | Anzac biscuit | Tim Tam — "A cake or a biscuit, and the deep only asked for bread."
+- Cake | Cakes | Sponge cake | Lamington | Cupcake | Cookie | Anzac biscuit | Tim Tam | Welsh cake — "A cake or a biscuit, and the deep only asked for bread."
 - Flour | Yeast | Dough | Bread dough | Sourdough starter | Starter — "What bread is made of, not a bread. Bake it first."
 - Breadfruit | Bread knife | Breadwinner | Breadboard | Bread bin | Bread box | Bread basket | Bread and butter | Toaster — "It only has bread in the name."
 - Bakers Delight | Brumby's | Brumby's Bakery | Coles bread | Woolies bread | Woolworths bread — "A shop, not a bread. Name something off its shelves."
+- Panko breadcrumbs | Pangrattato | Panko crumbs — "Breadcrumbs, not a bread. The deep would have counted the loaf they came from."

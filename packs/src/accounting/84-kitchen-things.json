@@ -13056,7 +13056,11 @@
     "Sunblest",
     "Kingsmill",
     "Warburtons",
-    "Mother's Pride"
+    "Mother's Pride",
+    "Toasting bread",
+    "Weissbrot",
+    "Toastbrot",
+    "Franskbrød"
    ]
   },
   {
@@ -13091,7 +13095,8 @@
     "Deli rye",
     "Caraway rye",
     "Roggenbrot",
-    "Pain de seigle"
+    "Pain de seigle",
+    "Sourdough rye"
    ]
   },
   {
@@ -13132,7 +13137,12 @@
     "Milk bun",
     "Panini",
     "Panino",
-    "Bread bowl"
+    "Bread bowl",
+    "Rundstykke",
+    "Scuffler",
+    "Bap roll",
+    "Hero roll",
+    "Grinder roll"
    ]
   },
   {
@@ -13171,7 +13181,8 @@
     "Soda",
     "Irish bread",
     "Irish brown bread",
-    "Brown soda bread"
+    "Brown soda bread",
+    "Wheaten loaf"
    ]
   },
   {
@@ -13179,7 +13190,8 @@
    "tier": 4,
    "aliases": [
     "Corn pone",
-    "Pone"
+    "Pone",
+    "Mchadi"
    ]
   },
   {
@@ -13235,7 +13247,8 @@
     "Aloo paratha",
     "Buss up shut",
     "Parata",
-    "Pratha"
+    "Pratha",
+    "Paratha roti"
    ]
   },
   {
@@ -13249,14 +13262,16 @@
     "Laugenbrezel",
     "Pretzel roll",
     "Pretzel bun",
-    "Laugenbrötchen"
+    "Laugenbrötchen",
+    "Laugenstange"
    ]
   },
   {
    "answer": "Bloomer",
    "tier": 4,
    "aliases": [
-    "Bloomer bread"
+    "Bloomer bread",
+    "Bloomer loaf"
    ]
   },
   {
@@ -13292,7 +13307,11 @@
     "Abbott's",
     "Abbott's Village Bakery",
     "Seven grain",
-    "Nine grain"
+    "Nine grain",
+    "Cape seed loaf",
+    "Chia bread",
+    "Chia seed bread",
+    "Quinoa bread"
    ]
   },
   {
@@ -13343,7 +13362,8 @@
     "Gua bao",
     "Bao buns",
     "Char siu bao",
-    "Pork bun"
+    "Pork bun",
+    "Bánh bao"
    ]
   },
   {
@@ -13357,7 +13377,10 @@
     "Fruit bread",
     "Tea loaf",
     "Fruit toast",
-    "Tea bread"
+    "Tea bread",
+    "Früchtebrot",
+    "Hutzelbrot",
+    "Krentenbrood"
    ]
   },
   {
@@ -13365,7 +13388,8 @@
    "tier": 4,
    "aliases": [
     "Raisin toast",
-    "Raisin loaf"
+    "Raisin loaf",
+    "Rosinenbrot"
    ]
   },
   {
@@ -13386,7 +13410,9 @@
    "answer": "Malt loaf",
    "tier": 4,
    "aliases": [
-    "Soreen"
+    "Soreen",
+    "Veda bread",
+    "Veda loaf"
    ]
   },
   {
@@ -13395,7 +13421,9 @@
    "aliases": [
     "Barmbrack bread",
     "Brack",
-    "Báirín breac"
+    "Báirín breac",
+    "Barmbrack loaf",
+    "Tea brack"
    ]
   },
   {
@@ -13463,7 +13491,8 @@
     "Turkish pide",
     "Turkish roll",
     "Turkish loaf",
-    "Turkish flatbread"
+    "Turkish flatbread",
+    "Fladenbrot"
    ]
   },
   {
@@ -13527,7 +13556,8 @@
    "aliases": [
     "Semmel",
     "Brötchen bread",
-    "Schrippe"
+    "Schrippe",
+    "Weckerl"
    ]
   },
   {
@@ -13562,7 +13592,8 @@
     "Wattleseed damper",
     "Damper roll",
     "Bush damper",
-    "Beer damper"
+    "Beer damper",
+    "Billy damper"
    ]
   },
   {
@@ -13595,7 +13626,8 @@
     "Mantou bread",
     "Steamed bread",
     "Chinese steamed bread",
-    "Chinese steamed bun"
+    "Chinese steamed bun",
+    "Mantou bun"
    ]
   },
   {
@@ -13613,7 +13645,10 @@
     "Milk bread",
     "Shokupan bread",
     "Milk loaf",
-    "Japanese milk bread"
+    "Japanese milk bread",
+    "Hong Kong milk bread",
+    "Tangzhong bread",
+    "Shokupan loaf"
    ]
   },
   {
@@ -13621,7 +13656,8 @@
    "tier": 4,
    "aliases": [
     "Bread of the dead",
-    "Pan de muerto bread"
+    "Pan de muerto bread",
+    "Day of the Dead bread"
    ]
   },
   {
@@ -13671,7 +13707,9 @@
     "Hi-top",
     "Hi-top loaf",
     "Toast loaf",
-    "Square loaf"
+    "Square loaf",
+    "Pão de forma",
+    "Pan de molde"
    ]
   },
   {
@@ -13695,7 +13733,10 @@
    "tier": 4,
    "aliases": [
     "Cinnamon swirl bread",
-    "Cinnamon raisin bread"
+    "Cinnamon raisin bread",
+    "Cinnamon raisin",
+    "Cinnamon and raisin",
+    "Cinnamon raisin loaf"
    ]
   },
   {
@@ -13750,7 +13791,10 @@
     "Khubz bread",
     "Khobz",
     "Arabic bread",
-    "Arab bread"
+    "Arab bread",
+    "Tannour bread",
+    "Tannour",
+    "Khubz tannour"
    ]
   },
   {
@@ -13758,7 +13802,9 @@
    "tier": 5,
    "aliases": [
     "Barbari bread",
-    "Persian bread"
+    "Persian bread",
+    "Naan-e barbari",
+    "Nan-e barbari"
    ]
   },
   {
@@ -13828,7 +13874,8 @@
    "aliases": [
     "Zopf bread",
     "Hefezopf",
-    "Butterzopf"
+    "Butterzopf",
+    "Striezel"
    ]
   },
   {
@@ -13898,7 +13945,8 @@
    "tier": 5,
    "aliases": [
     "Journey cake",
-    "Hoecake"
+    "Hoecake",
+    "Johnny bread"
    ]
   },
   {
@@ -13933,7 +13981,8 @@
     "Potato bread",
     "Potato farl bread",
     "Potato cake bread",
-    "Potato scone"
+    "Potato scone",
+    "Kartoffelbrot"
    ]
   },
   {
@@ -13956,7 +14005,8 @@
    "answer": "Split tin",
    "tier": 5,
    "aliases": [
-    "Split tin bread"
+    "Split tin bread",
+    "Split tin loaf"
    ]
   },
   {
@@ -13970,7 +14020,8 @@
    "answer": "Pandesal",
    "tier": 5,
    "aliases": [
-    "Pandesal bread"
+    "Pandesal bread",
+    "Ube pandesal"
    ]
   },
   {
@@ -13984,7 +14035,8 @@
    "answer": "Bolillo",
    "tier": 5,
    "aliases": [
-    "Bolillo bread"
+    "Bolillo bread",
+    "Bolillo roll"
    ]
   },
   {
@@ -14000,7 +14052,8 @@
    "answer": "Bing",
    "tier": 5,
    "aliases": [
-    "Bing bread"
+    "Bing bread",
+    "Guokui"
    ]
   },
   {
@@ -14046,7 +14099,9 @@
    "tier": 5,
    "aliases": [
     "Spelt",
-    "Spelt loaf"
+    "Spelt loaf",
+    "Spelt sourdough",
+    "Dinkelbrot"
    ]
   },
   {
@@ -14086,14 +14141,16 @@
    "tier": 5,
    "aliases": [
     "Lardy bread",
-    "Lady cake"
+    "Lady cake",
+    "Wiltshire lardy cake"
    ]
   },
   {
    "answer": "Hard dough bread",
    "tier": 5,
    "aliases": [
-    "Hardo bread"
+    "Hardo bread",
+    "Hardough"
    ]
   },
   {
@@ -14119,7 +14176,8 @@
    "aliases": [
     "Rusks",
     "Beschuit",
-    "Beskuit"
+    "Beskuit",
+    "Skorpor"
    ]
   },
   {
@@ -14193,7 +14251,8 @@
    "aliases": [
     "Rowie",
     "Aberdeen roll",
-    "Butteries"
+    "Butteries",
+    "Aberdeen buttery"
    ]
   },
   {
@@ -14208,14 +14267,24 @@
    "answer": "Iced bun",
    "tier": 5,
    "aliases": [
-    "Finger bun"
+    "Finger bun",
+    "Iced finger bun"
    ]
   },
   {
    "answer": "Saffron bun",
    "tier": 5,
    "aliases": [
-    "Cornish saffron bun"
+    "Cornish saffron bun",
+    "Lussekatt",
+    "Lussekatter",
+    "Lussebulle",
+    "Lucia bun",
+    "St Lucia bun",
+    "Saffron cake",
+    "Cornish saffron cake",
+    "Saffron loaf",
+    "Revel bun"
    ]
   },
   {
@@ -14223,14 +14292,18 @@
    "tier": 5,
    "aliases": [
     "Roscón de Reyes",
-    "Rosca"
+    "Rosca",
+    "Bolo rei",
+    "Roscón"
    ]
   },
   {
    "answer": "Ensaïmada",
    "tier": 5,
    "aliases": [
-    "Ensaymada"
+    "Ensaymada",
+    "Pan de Mallorca",
+    "Mallorca bread"
    ]
   },
   {
@@ -14255,7 +14328,11 @@
   },
   {
    "answer": "Paska",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Pascha",
+    "Pascha bread"
+   ]
   },
   {
    "answer": "Palyanytsya",
@@ -14324,6 +14401,32 @@
   },
   {
    "answer": "Fairy bread",
+   "tier": 5
+  },
+  {
+   "answer": "Communion bread",
+   "tier": 5,
+   "aliases": [
+    "Communion wafer",
+    "Sacramental bread",
+    "Eucharistic bread",
+    "Prosphora"
+   ]
+  },
+  {
+   "answer": "Cuban bread",
+   "tier": 5,
+   "aliases": [
+    "Pan cubano",
+    "Cuban loaf"
+   ]
+  },
+  {
+   "answer": "Easter bread",
+   "tier": 5
+  },
+  {
+   "answer": "Christmas bread",
    "tier": 5
   },
   {
@@ -14465,14 +14568,17 @@
    "tier": 5,
    "aliases": [
     "Kalach bread",
-    "Kalács"
+    "Kalács",
+    "Kolach"
    ]
   },
   {
    "answer": "Bublik",
    "tier": 5,
    "aliases": [
-    "Bublik bread"
+    "Bublik bread",
+    "Baranka",
+    "Baranki"
    ]
   },
   {
@@ -14493,7 +14599,9 @@
    "answer": "Sally Lunn",
    "tier": 5,
    "aliases": [
-    "Sally Lunn bread"
+    "Sally Lunn bread",
+    "Sally Lunn bun",
+    "Sally Lunn loaf"
    ]
   },
   {
@@ -14504,14 +14612,17 @@
    "answer": "Blaa",
    "tier": 5,
    "aliases": [
-    "Blaa bread"
+    "Blaa bread",
+    "Waterford blaa"
    ]
   },
   {
    "answer": "Oven bottom muffin",
    "tier": 5,
    "aliases": [
-    "Oven bottom muffin bread"
+    "Oven bottom muffin bread",
+    "Oven bottom",
+    "Oven bottom cake"
    ]
   },
   {
@@ -14561,7 +14672,10 @@
    "answer": "Telera",
    "tier": 5,
    "aliases": [
-    "Telera bread"
+    "Telera bread",
+    "Telera roll",
+    "Torta bread",
+    "Torta roll"
    ]
   },
   {
@@ -14603,7 +14717,10 @@
   },
   {
    "answer": "Mischbrot",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Graubrot"
+   ]
   },
   {
    "answer": "Pane pugliese",
@@ -14648,7 +14765,11 @@
   },
   {
    "answer": "Mafalda",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Pane siciliano",
+    "Sicilian bread"
+   ]
   },
   {
    "answer": "Pane di Matera",
@@ -14780,7 +14901,10 @@
    "aliases": [
     "Uzbek bread",
     "Lepyoshka",
-    "Non"
+    "Non",
+    "Tandyr nan",
+    "Tandir non",
+    "Tandir nan"
    ]
   },
   {
@@ -14935,7 +15059,10 @@
   },
   {
    "answer": "Pan de coco",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Coconut bread"
+   ]
   },
   {
    "answer": "Spanish bread",
@@ -14955,7 +15082,10 @@
   },
   {
    "answer": "Pan de agua",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Pan de agua roll"
+   ]
   },
   {
    "answer": "Pan sobao",
@@ -15050,7 +15180,8 @@
    "tier": 5,
    "aliases": [
     "Fruit bun",
-    "Spiced fruit bun"
+    "Spiced fruit bun",
+    "Krentenbol"
    ]
   },
   {
@@ -15259,6 +15390,153 @@
    "aliases": [
     "Cheese top loaf",
     "Cheese-topped loaf"
+   ]
+  },
+  {
+   "answer": "Bolani",
+   "tier": 5
+  },
+  {
+   "answer": "Pan gallego",
+   "tier": 5,
+   "aliases": [
+    "Galician bread"
+   ]
+  },
+  {
+   "answer": "Mollete",
+   "tier": 5,
+   "aliases": [
+    "Mollete de Antequera"
+   ]
+  },
+  {
+   "answer": "Maslin bread",
+   "tier": 5,
+   "aliases": [
+    "Maslin"
+   ]
+  },
+  {
+   "answer": "Trencher",
+   "tier": 5,
+   "aliases": [
+    "Trencher bread"
+   ]
+  },
+  {
+   "answer": "Vánočka",
+   "tier": 5
+  },
+  {
+   "answer": "Treacle bread",
+   "tier": 5,
+   "aliases": [
+    "Irish treacle bread"
+   ]
+  },
+  {
+   "answer": "Pizza scroll",
+   "tier": 5
+  },
+  {
+   "answer": "Matnakash",
+   "tier": 5
+  },
+  {
+   "answer": "Pain fendu",
+   "tier": 5
+  },
+  {
+   "answer": "Pão alentejano",
+   "tier": 5,
+   "aliases": [
+    "Alentejo bread"
+   ]
+  },
+  {
+   "answer": "Regueifa",
+   "tier": 5
+  },
+  {
+   "answer": "Pan amasado",
+   "tier": 5
+  },
+  {
+   "answer": "Almojábana",
+   "tier": 5
+  },
+  {
+   "answer": "Shotis puri",
+   "tier": 5,
+   "aliases": [
+    "Shoti bread",
+    "Tonis puri",
+    "Georgian bread"
+   ]
+  },
+  {
+   "answer": "Schüttelbrot",
+   "tier": 5
+  },
+  {
+   "answer": "Vinschgauer",
+   "tier": 5
+  },
+  {
+   "answer": "Suikerbrood",
+   "tier": 5,
+   "aliases": [
+    "Frisian sugar bread",
+    "Sugar bread"
+   ]
+  },
+  {
+   "answer": "Pistolet",
+   "tier": 5
+  },
+  {
+   "answer": "Cramique",
+   "tier": 5
+  },
+  {
+   "answer": "Craquelin",
+   "tier": 5
+  },
+  {
+   "answer": "Shio pan",
+   "tier": 5,
+   "aliases": [
+    "Salt butter roll"
+   ]
+  },
+  {
+   "answer": "Uyghur naan",
+   "tier": 5,
+   "aliases": [
+    "Uyghur nang",
+    "Naan bing",
+    "Nan bing"
+   ]
+  },
+  {
+   "answer": "Trinidad bake",
+   "tier": 5,
+   "aliases": [
+    "Fry bake",
+    "Fried bake",
+    "Coconut bake",
+    "Roast bake"
+   ]
+  },
+  {
+   "answer": "Jamaican bun",
+   "tier": 5,
+   "aliases": [
+    "Easter bun",
+    "Jamaican Easter bun",
+    "Spice bun",
+    "Spiced bun"
    ]
   },
   {
