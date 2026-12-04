@@ -6,7 +6,7 @@ Rules: Any city or town in Germany, by its English or German name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (411 answers)
+## Accepted now (530 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Berlin — East Berlin | West Berlin
 - Munich — München | Muenchen | Minga
-- Hamburg — Hamburgh | Free and Hanseatic City of Hamburg
+- Hamburg — Hamburgh | Free and Hanseatic City of Hamburg | Hamberg
 - Frankfurt — Frankfurt am Main | Frankfort | Mainhattan
 - Cologne — Köln | Koeln | Koln am Rhein | Colonia
 
@@ -32,7 +32,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bremen
 - Essen
 
-### Tier 3: known to fans (394)
+### Tier 3: known to fans (509)
 
 - Aachen — Aix-la-Chapelle
 - Bamberg
@@ -428,6 +428,128 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Garching
 - Unterhaching
 - Wolfratshausen
+- Sassnitz
+- Heringsdorf
+- Ahlbeck
+- Bad Oldesloe
+- Ratzeburg
+- Mölln
+- Geesthacht
+- Lauenburg
+- Buxtehude
+- Prenzlau
+- Templin
+- Strausberg
+- Bernau — Bernau bei Berlin
+- Königs Wusterhausen
+- Lübben
+- Lübbenau
+- Spremberg
+- Forst
+- Guben
+- Finsterwalde
+- Elsterwerda
+- Jüterbog
+- Bad Belzig
+- Rathenow
+- Nauen
+- Falkensee
+- Hennigsdorf
+- Velten
+- Werder
+- Teltow
+- Kleinmachnow
+- Ludwigsfelde
+- Zossen
+- Peenemünde
+- Heiligendamm
+- Kühlungsborn
+- Bad Doberan
+- Prerow
+- Zingst
+- Barth
+- Ribnitz-Damgarten
+- Grevesmühlen
+- Boizenburg
+- Hagenow
+- Parchim
+- Lübz
+- Malchow
+- Teterow
+- Demmin
+- Anklam
+- Pasewalk
+- Ueckermünde
+- Wolgast
+- Löbau
+- Greiz
+- Sondershausen
+- Hettstedt
+- Aschersleben
+- Zerbst
+- Genthin
+- Gardelegen
+- Oschersleben
+- Wittenberge
+- Perleberg
+- Westerburg
+- Hachenburg
+- Altenkirchen
+- Betzdorf
+- Bendorf
+- Lahnstein
+- Kaub
+- Birkenfeld
+- Kusel
+- Germersheim
+- Kandel
+- Bad Bergzabern
+- St. Wendel — Sankt Wendel
+- Sulzbach
+- Bexbach
+- Mettlach
+- Perl
+- Wadern
+- Prüm
+- Daun
+- Gerolstein
+- Traben-Trarbach
+- Zell
+- Saarburg
+- Hermeskeil
+- Konz
+- Bornheim
+- Kreuzberg
+- Charlottenburg
+- Spandau
+- Köpenick
+- Pankow
+- Neukölln
+- Schöneberg
+- Steglitz
+- Zehlendorf
+- Wannsee
+- Prenzlauer Berg
+- Altona
+- Bergedorf
+- Eppendorf
+- Blankenese
+- St. Pauli — Sankt Pauli
+- Wandsbek
+- Schwabing
+- Bogenhausen
+- Pasing
+- Sendling
+- Ehrenfeld
+- Deutz
+- Höchst
+
+### Tier 4: obscure (4)
+
+- Breslau
+- Danzig
+- Königsberg
+- Stettin
 
 ### Tier 6: rare jackpots (1)
 
@@ -438,4 +560,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Germany | Deutschland | Bavaria | Bayern | Saxony | Black Forest | Rhine | Ruhr | Prussia — "A state or region, not a city."
-- Vienna | Salzburg | Zurich | Prague | Strasbourg | Amsterdam — "A fine city near Germany, but not in it."
+- Vienna | Salzburg | Zurich | Prague | Strasbourg | Amsterdam | Innsbruck | Geneva | Copenhagen | Warsaw | Brussels | Antwerp | Maastricht | Luxembourg — "A fine city near Germany, but not in it."

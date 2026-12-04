@@ -26,7 +26,8 @@
    "answer": "Hamburg",
    "aliases": [
     "Hamburgh",
-    "Free and Hanseatic City of Hamburg"
+    "Free and Hanseatic City of Hamburg",
+    "Hamberg"
    ],
    "tier": 1
   },
@@ -1817,6 +1818,631 @@
   {
    "answer": "Wolfratshausen",
    "tier": 3
+  },
+  {
+   "answer": "Sassnitz",
+   "tier": 3
+  },
+  {
+   "answer": "Heringsdorf",
+   "tier": 3
+  },
+  {
+   "answer": "Ahlbeck",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Oldesloe",
+   "tier": 3
+  },
+  {
+   "answer": "Ratzeburg",
+   "tier": 3
+  },
+  {
+   "answer": "Mölln",
+   "tier": 3
+  },
+  {
+   "answer": "Geesthacht",
+   "tier": 3
+  },
+  {
+   "answer": "Lauenburg",
+   "tier": 3
+  },
+  {
+   "answer": "Buxtehude",
+   "tier": 3
+  },
+  {
+   "answer": "Prenzlau",
+   "tier": 3
+  },
+  {
+   "answer": "Templin",
+   "tier": 3
+  },
+  {
+   "answer": "Strausberg",
+   "tier": 3
+  },
+  {
+   "answer": "Bernau",
+   "tier": 3,
+   "aliases": [
+    "Bernau bei Berlin"
+   ]
+  },
+  {
+   "answer": "Königs Wusterhausen",
+   "tier": 3
+  },
+  {
+   "answer": "Lübben",
+   "tier": 3
+  },
+  {
+   "answer": "Lübbenau",
+   "tier": 3
+  },
+  {
+   "answer": "Spremberg",
+   "tier": 3
+  },
+  {
+   "answer": "Forst",
+   "tier": 3
+  },
+  {
+   "answer": "Guben",
+   "tier": 3
+  },
+  {
+   "answer": "Finsterwalde",
+   "tier": 3
+  },
+  {
+   "answer": "Elsterwerda",
+   "tier": 3
+  },
+  {
+   "answer": "Jüterbog",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Belzig",
+   "tier": 3
+  },
+  {
+   "answer": "Rathenow",
+   "tier": 3
+  },
+  {
+   "answer": "Nauen",
+   "tier": 3
+  },
+  {
+   "answer": "Falkensee",
+   "tier": 3
+  },
+  {
+   "answer": "Hennigsdorf",
+   "tier": 3
+  },
+  {
+   "answer": "Velten",
+   "tier": 3
+  },
+  {
+   "answer": "Werder",
+   "tier": 3
+  },
+  {
+   "answer": "Teltow",
+   "tier": 3
+  },
+  {
+   "answer": "Kleinmachnow",
+   "tier": 3
+  },
+  {
+   "answer": "Ludwigsfelde",
+   "tier": 3
+  },
+  {
+   "answer": "Zossen",
+   "tier": 3
+  },
+  {
+   "answer": "Peenemünde",
+   "tier": 3
+  },
+  {
+   "answer": "Heiligendamm",
+   "tier": 3
+  },
+  {
+   "answer": "Kühlungsborn",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Doberan",
+   "tier": 3
+  },
+  {
+   "answer": "Prerow",
+   "tier": 3
+  },
+  {
+   "answer": "Zingst",
+   "tier": 3
+  },
+  {
+   "answer": "Barth",
+   "tier": 3
+  },
+  {
+   "answer": "Ribnitz-Damgarten",
+   "tier": 3
+  },
+  {
+   "answer": "Grevesmühlen",
+   "tier": 3
+  },
+  {
+   "answer": "Boizenburg",
+   "tier": 3
+  },
+  {
+   "answer": "Hagenow",
+   "tier": 3
+  },
+  {
+   "answer": "Parchim",
+   "tier": 3
+  },
+  {
+   "answer": "Lübz",
+   "tier": 3
+  },
+  {
+   "answer": "Malchow",
+   "tier": 3
+  },
+  {
+   "answer": "Teterow",
+   "tier": 3
+  },
+  {
+   "answer": "Demmin",
+   "tier": 3
+  },
+  {
+   "answer": "Anklam",
+   "tier": 3
+  },
+  {
+   "answer": "Pasewalk",
+   "tier": 3
+  },
+  {
+   "answer": "Ueckermünde",
+   "tier": 3
+  },
+  {
+   "answer": "Wolgast",
+   "tier": 3
+  },
+  {
+   "answer": "Löbau",
+   "tier": 3
+  },
+  {
+   "answer": "Greiz",
+   "tier": 3
+  },
+  {
+   "answer": "Sondershausen",
+   "tier": 3
+  },
+  {
+   "answer": "Hettstedt",
+   "tier": 3
+  },
+  {
+   "answer": "Aschersleben",
+   "tier": 3
+  },
+  {
+   "answer": "Zerbst",
+   "tier": 3
+  },
+  {
+   "answer": "Genthin",
+   "tier": 3
+  },
+  {
+   "answer": "Gardelegen",
+   "tier": 3
+  },
+  {
+   "answer": "Oschersleben",
+   "tier": 3
+  },
+  {
+   "answer": "Wittenberge",
+   "tier": 3
+  },
+  {
+   "answer": "Perleberg",
+   "tier": 3
+  },
+  {
+   "answer": "Westerburg",
+   "tier": 3
+  },
+  {
+   "answer": "Hachenburg",
+   "tier": 3
+  },
+  {
+   "answer": "Altenkirchen",
+   "tier": 3
+  },
+  {
+   "answer": "Betzdorf",
+   "tier": 3
+  },
+  {
+   "answer": "Bendorf",
+   "tier": 3
+  },
+  {
+   "answer": "Lahnstein",
+   "tier": 3
+  },
+  {
+   "answer": "Kaub",
+   "tier": 3
+  },
+  {
+   "answer": "Birkenfeld",
+   "tier": 3
+  },
+  {
+   "answer": "Kusel",
+   "tier": 3
+  },
+  {
+   "answer": "Germersheim",
+   "tier": 3
+  },
+  {
+   "answer": "Kandel",
+   "tier": 3
+  },
+  {
+   "answer": "Bad Bergzabern",
+   "tier": 3
+  },
+  {
+   "answer": "St. Wendel",
+   "tier": 3,
+   "aliases": [
+    "Sankt Wendel"
+   ]
+  },
+  {
+   "answer": "Sulzbach",
+   "tier": 3
+  },
+  {
+   "answer": "Bexbach",
+   "tier": 3
+  },
+  {
+   "answer": "Mettlach",
+   "tier": 3
+  },
+  {
+   "answer": "Perl",
+   "tier": 3
+  },
+  {
+   "answer": "Wadern",
+   "tier": 3
+  },
+  {
+   "answer": "Prüm",
+   "tier": 3
+  },
+  {
+   "answer": "Daun",
+   "tier": 3
+  },
+  {
+   "answer": "Gerolstein",
+   "tier": 3
+  },
+  {
+   "answer": "Traben-Trarbach",
+   "tier": 3
+  },
+  {
+   "answer": "Zell",
+   "tier": 3
+  },
+  {
+   "answer": "Saarburg",
+   "tier": 3
+  },
+  {
+   "answer": "Hermeskeil",
+   "tier": 3
+  },
+  {
+   "answer": "Konz",
+   "tier": 3
+  },
+  {
+   "answer": "Bornheim",
+   "tier": 3
+  },
+  {
+   "answer": "Kreuzberg",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Berlin rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Charlottenburg",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Berlin rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Spandau",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Berlin rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Köpenick",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Berlin rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Pankow",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Berlin rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Neukölln",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Berlin rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Schöneberg",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Berlin rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Steglitz",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Berlin rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Zehlendorf",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Berlin rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Wannsee",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Berlin rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Prenzlauer Berg",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of Berlin rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Altona",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bergedorf",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Eppendorf",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Blankenese",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "St. Pauli",
+   "tier": 3,
+   "aliases": [
+    "Sankt Pauli"
+   ],
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Wandsbek",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Schwabing",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bogenhausen",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Pasing",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Sendling",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ehrenfeld",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Deutz",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Höchst",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A district of a big city rather than a town of its own. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Breslau",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A German city until 1945, now across the border. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Danzig",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A German city until 1945, now across the border. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Königsberg",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A German city until 1945, now across the border. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Stettin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A German city until 1945, now across the border. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1841,7 +2467,15 @@
     "Zurich",
     "Prague",
     "Strasbourg",
-    "Amsterdam"
+    "Amsterdam",
+    "Innsbruck",
+    "Geneva",
+    "Copenhagen",
+    "Warsaw",
+    "Brussels",
+    "Antwerp",
+    "Maastricht",
+    "Luxembourg"
    ],
    "reason": "A fine city near Germany, but not in it."
   }

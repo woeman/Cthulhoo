@@ -17,7 +17,9 @@
    "answer": "Mongolia",
    "aliases": [
     "Outer Mongolia",
-    "Mongol Uls"
+    "Mongol Uls",
+    "Mongolian People's Republic",
+    "Mongol"
    ],
    "tier": 1
   },
@@ -44,7 +46,8 @@
   {
    "answer": "Vietnam",
    "aliases": [
-    "Socialist Republic of Vietnam"
+    "Socialist Republic of Vietnam",
+    "Vietman"
    ],
    "tier": 2
   },
@@ -75,7 +78,8 @@
    "aliases": [
     "Lao PDR",
     "Lao",
-    "Lao People's Democratic Republic"
+    "Lao People's Democratic Republic",
+    "Lao People's Republic"
    ],
    "tier": 2
   },
@@ -102,7 +106,9 @@
     "Kyrgyz Republic",
     "Kyrgystan",
     "Kirgizstan",
-    "Kirghizstan"
+    "Kirghizstan",
+    "Kirgizia",
+    "Kyrgyz"
    ],
    "tier": 4
   },
@@ -110,7 +116,9 @@
    "answer": "Tajikistan",
    "aliases": [
     "Tadjikistan",
-    "Tajikstan"
+    "Tajikstan",
+    "Tadzhikistan",
+    "Tajik"
    ],
    "tier": 4
   },
@@ -131,10 +139,58 @@
    "answer": "Afghanistan",
    "aliases": [
     "Afganistan",
-    "Islamic Emirate of Afghanistan"
+    "Islamic Emirate of Afghanistan",
+    "Wakhan Corridor",
+    "Wakhan"
    ],
    "tier": 6,
    "lore": "Its border with China is only about 76 km long, at the far end of the thin Wakhan Corridor, high in the Pamirs, with no open road crossing."
+  },
+  {
+   "answer": "Korea",
+   "tier": 1,
+   "lenient": [
+    {
+     "line": "Only the North touches China, so the deep assumes you meant the North."
+    }
+   ]
+  },
+  {
+   "answer": "Soviet Union",
+   "aliases": [
+    "USSR",
+    "Soviet Russia"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It did, until 1991. Russia holds most of that border now. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Siberia",
+   "aliases": [
+    "Russian Far East"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A part of Russia, and Russia shares the border. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Sikkim",
+   "aliases": [
+    "Kingdom of Sikkim"
+   ],
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A kingdom on China's border until it joined India in 1975. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -163,6 +219,38 @@
     "Great Wall"
    ],
    "reason": "Which neighbour? The deep wants a country."
+  },
+  {
+   "answer": "Xinjiang",
+   "aliases": [
+    "Yunnan",
+    "Manchuria",
+    "Guangxi"
+   ],
+   "reason": "A part of China itself. Which neighbour?"
+  },
+  {
+   "answer": "Singapore",
+   "aliases": [
+    "Brunei",
+    "Sri Lanka",
+    "Maldives",
+    "Timor-Leste",
+    "East Timor",
+    "Papua New Guinea",
+    "Turkey",
+    "Azerbaijan",
+    "Ukraine",
+    "Belarus",
+    "Finland",
+    "Norway",
+    "Estonia",
+    "Australia",
+    "United States",
+    "USA",
+    "America"
+   ],
+   "reason": "Not one of China's fourteen land neighbours."
   }
  ],
  "section": "World"

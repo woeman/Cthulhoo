@@ -6,7 +6,7 @@ Rules: Any kind of insurance cover, by what it protects against or what it is ca
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (231 answers)
+## Accepted now (237 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -17,7 +17,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Motor insurance — Motor
 - Auto insurance — Auto
 - Vehicle insurance
-- Comprehensive — Comprehensive car insurance | Comprehensive insurance
+- Comprehensive — Comprehensive car insurance | Comprehensive insurance | Agreed value | Market value | Agreed value insurance | Electric vehicle insurance | EV insurance
 - Fully comp
 - Third party — Third party property | Third party fire and theft | Third party insurance
 - Home insurance — Home
@@ -33,21 +33,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Whole life — Whole of life
 - Death cover
 - Travel insurance — Travel | Holiday insurance | Travel cover | Overseas travel insurance | Trip insurance | Trip cancellation insurance | Holiday cover
-- Contents insurance — Contents | Home contents | Contents cover | Personal effects insurance
+- Contents insurance — Contents | Home contents | Contents cover | Personal effects insurance | New for old | New for old cover
 
 ### Tier 2: common (36)
 
 - Pet insurance — Pet | Pets | Dog insurance | Cat insurance | Pet cover | Animal insurance | Horse insurance | Equine insurance | Vet insurance
-- Income protection — Income protection insurance | Salary continuance | Disability income | Income insurance | Salary protection | Wage protection
+- Income protection — Income protection insurance | Salary continuance | Disability income | Income insurance | Salary protection | Wage protection | Sick pay insurance
 - CTP — Compulsory third party | Green slip | Pink slip | Compulsory Third Party insurance | CTP insurance
-- Funeral insurance — Funeral | Funeral cover | Funeral plan | Burial insurance | Final expense insurance | Funeral expenses cover
+- Funeral insurance — Funeral | Funeral cover | Funeral plan | Burial insurance | Final expense insurance | Funeral expenses cover | Burial club
 - Dental insurance — Dental | Dental cover | Dental plan
 - Business insurance — Business | Commercial insurance | Small business insurance | Business interruption | Business interruption insurance
 - Public liability — Public liability insurance | Liability | Liability insurance | General liability | Third party liability
 - Workers compensation — Workers comp | Workcover | Workers compensation insurance | Employers liability | Workman's compensation | Workmans comp
-- Flood insurance — Flood | Flood cover | Flood damage insurance
+- Flood insurance — Flood | Flood cover | Flood damage insurance | Flood Re
 - Fire insurance — Fire | Fire cover | Fire and theft
-- Earthquake insurance — Earthquake | Earthquake cover
+- Earthquake insurance — Earthquake | Earthquake cover | EQC | Earthquake Commission | Natural Hazards Commission
 - Theft insurance — Theft | Burglary insurance | Burglary | Burglary cover | Robbery insurance
 - Total and permanent disability — TPD | Total permanent disability | Disability insurance | Disability
 - Trauma insurance — Trauma | Critical illness | Critical illness insurance | Recovery insurance
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gap insurance — Gap cover | Gap
 - Cyber insurance — Cyber | Cyber liability | Cybersecurity insurance | Data breach insurance
 - Wedding insurance — Wedding | Event insurance | Event cancellation | Cancellation insurance | Wedding cover | Event liability
-- Key person insurance — Keyman insurance | Key person | Key employee insurance
+- Key person insurance — Keyman insurance | Key person | Key employee insurance | Buy-sell insurance
 - Directors and officers — D&O | Directors and officers insurance
 - Product liability — Product liability insurance | Product recall insurance | Product recall
 - Strata insurance — Strata | Body corporate insurance | Condo insurance | Strata cover | Owners corporation insurance | HOA insurance | Condominium insurance
@@ -74,7 +74,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Parametric insurance — Catastrophe bond | Cat bond | Weather insurance | Rain insurance | Index insurance | Drought insurance | Weather derivative
 - Medicare — NHS | Social insurance | National insurance | Social security
 
-### Tier 3: known to fans (171)
+### Tier 3: known to fans (177)
 
 - Landlord insurance — Landlord | Landlords insurance
 - Rental property insurance — Renters insurance
@@ -84,7 +84,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Indemnity
 - Malpractice — Malpractice insurance
 - Errors and omissions — E&O
-- Storm insurance — Storm
+- Storm insurance — Storm | Volcano insurance | Tsunami insurance
 - Cyclone insurance
 - Hurricane insurance
 - Natural disaster — Natural disaster insurance
@@ -93,8 +93,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marine insurance — Marine
 - Hull insurance
 - Cargo insurance — Cargo
-- Crop insurance — Crop
-- Farm insurance — Farm
+- Crop insurance — Crop | Vineyard insurance
+- Farm insurance — Farm | Beehive insurance
 - Livestock insurance — Livestock
 - Hail insurance — Hail
 - Phone insurance — Mobile phone insurance
@@ -120,17 +120,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Builders warranty — Home warranty | Home building compensation
 - Construction insurance
 - Contract works — Contractors all risk | Builders risk
-- Terrorism insurance — Terrorism
+- Terrorism insurance — Terrorism | Pool Re
 - Political risk — Political risk insurance | War risk | War risk insurance
-- Kidnap and ransom — K&R | Kidnap insurance | Ransom insurance
+- Kidnap and ransom — K&R | Kidnap insurance | Ransom insurance | Hostage insurance
 - Self insurance
 - Captive insurance — Captive
-- Mutual insurance
+- Mutual insurance — Fraternal insurance | Friendly society
 - Takaful
 - Lloyd's — Lloyd's of London
 - Body part insurance — Leg insurance | Voice insurance | Hand insurance | Celebrity body part insurance
-- Alien abduction insurance — Abduction insurance | Ghost insurance | Zombie insurance
-- Pluvius insurance — Pluvius | Hole in one | Hole in one insurance | Prize indemnity
+- Alien abduction insurance — Abduction insurance | Ghost insurance | Zombie insurance | Vampire insurance | Werewolf insurance | Asteroid insurance | UFO insurance
+- Pluvius insurance — Pluvius | Hole in one | Hole in one insurance | Prize indemnity | Competition insurance
 - Respondentia — General average | Jettison
 - Umbrella insurance — Umbrella | Umbrella policy | Excess liability
 - Fleet insurance — Fleet
@@ -146,10 +146,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Accidental damage — Accidental damage cover
 - Portable contents — Valuables insurance
 - Jewellery insurance — Jewelry insurance
-- Engagement ring insurance
+- Engagement ring insurance — Wedding ring insurance
 - Art insurance — Fine art insurance
-- Collectibles insurance
-- Musical instrument insurance
+- Collectibles insurance — Stamp collection insurance | Coin collection insurance | Wine collection insurance
+- Musical instrument insurance — Guitar insurance
 - Camera insurance
 - Laptop insurance
 - Bike theft insurance
@@ -230,7 +230,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Export credit insurance — Export insurance
 - Bond insurance — Financial guarantee insurance
 - Political violence insurance
-- Riot insurance — Civil commotion
+- Riot insurance — Civil commotion | Strike insurance | SRCC | Strikes riots and civil commotion
 - Pandemic insurance — Epidemic insurance
 - Piracy insurance
 - Identity theft insurance — ID theft insurance
@@ -247,14 +247,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nose insurance
 - Smile insurance
 - Protection and indemnity — P&I club | Protection and indemnity insurance
+- ACC — Accident Compensation | Accident Compensation Corporation | No-fault accident insurance
+- Microinsurance
+- Peer-to-peer insurance — P2P insurance
+- Industrial life insurance — Penny policy
+- Mobility scooter insurance — Wheelchair insurance
+- Multiple birth insurance
 
 ### Tier 6: rare jackpots (2)
 
 - Tontine
 - Bottomry — Bottomry bond | Sea loan
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Insurance | Cover | A policy | Premium | Excess | Claim | Insurer | Underwriter | Broker | Allianz | AAMI | NRMA | Budget Direct | Suncorp | QBE | Medibank | Bupa | HCF | NIB | Youi | RACV | RACQ | GIO — "That is the insurer or the paperwork. Which kind of cover?"
+- Insurance | Cover | A policy | Premium | Excess | Claim | Insurer | Underwriter | Broker | Allianz | AAMI | NRMA | Budget Direct | Suncorp | QBE | Medibank | Bupa | HCF | NIB | Youi | RACV | RACQ | GIO | Deductible | Escrow | Geico | Progressive | State Farm | Allstate | Aviva | Direct Line | Admiral | AXA | Zurich | AIA | MLC | TAL | Compare the Market | iSelect — "That is the insurer or the paperwork. Which kind of cover?"
+- Insurance fraud — "That is a crime, not a cover."

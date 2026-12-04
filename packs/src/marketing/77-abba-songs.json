@@ -18,7 +18,9 @@
    "answer": "Mamma Mia",
    "aliases": [
     "Mama Mia",
-    "Mamma Mia Here I Go Again"
+    "Mamma Mia Here I Go Again",
+    "Here We Go Again",
+    "Mamma Mia Here We Go Again"
    ],
    "tier": 1
   },
@@ -65,7 +67,8 @@
     "Gimmie Gimmie Gimmie",
     "Gimmie Gimmie",
     "Gimme",
-    "A Man After Midnight Gimme"
+    "A Man After Midnight Gimme",
+    "¡Dame! ¡Dame! ¡Dame!"
    ],
    "tier": 1
   },
@@ -73,7 +76,8 @@
    "answer": "Money, Money, Money",
    "aliases": [
     "Money Money",
-    "Money Money Money Must Be Funny"
+    "Money Money Money Must Be Funny",
+    "Money"
    ],
    "tier": 1
   },
@@ -81,7 +85,8 @@
    "answer": "Knowing Me, Knowing You",
    "aliases": [
     "Knowing Me",
-    "Knowing Me Knowing You Aha"
+    "Knowing Me Knowing You Aha",
+    "Conociéndome, conociéndote"
    ],
    "tier": 2
   },
@@ -105,7 +110,8 @@
    "answer": "Thank You for the Music",
    "aliases": [
     "Thank You for Music",
-    "Thanks for the Music"
+    "Thanks for the Music",
+    "Gracias por la música"
    ],
    "tier": 2
   },
@@ -132,7 +138,8 @@
   {
    "answer": "I Have a Dream",
    "aliases": [
-    "I Have a Dream a Song to Sing"
+    "I Have a Dream a Song to Sing",
+    "Estoy soñando"
    ],
    "tier": 2
   },
@@ -201,6 +208,9 @@
   },
   {
    "answer": "Happy New Year",
+   "aliases": [
+    "Felicidad"
+   ],
    "tier": 2
   },
   {
@@ -272,6 +282,9 @@
   },
   {
    "answer": "Move On",
+   "aliases": [
+    "Al andar"
+   ],
    "tier": 3
   },
   {
@@ -544,6 +557,39 @@
   {
    "answer": "Happy Hawaii",
    "tier": 4
+  },
+  {
+   "answer": "One Man, One Woman",
+   "tier": 4
+  },
+  {
+   "answer": "I Let the Music Speak",
+   "tier": 4
+  },
+  {
+   "answer": "My Mama Said",
+   "tier": 4
+  },
+  {
+   "answer": "Me and Bobby and Bobby's Brother",
+   "tier": 4
+  },
+  {
+   "answer": "The Girl with the Golden Hair",
+   "tier": 4
+  },
+  {
+   "answer": "I'm a Marionette",
+   "tier": 4
+  },
+  {
+   "answer": "Hung Up",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Madonna's song, but built on ABBA's Gimme! Gimme! Gimme! The deep lets it dance."
+    }
+   ]
   }
  ],
  "traps": [
@@ -569,9 +615,44 @@
     "Le Freak",
     "Waterloo Sunset",
     "Hey Jude",
-    "Bohemian Rhapsody"
+    "Bohemian Rhapsody",
+    "Dancing on My Own",
+    "Euphoria",
+    "The Final Countdown",
+    "It Must Have Been Love",
+    "Listen to Your Heart",
+    "Barbie Girl",
+    "Macarena",
+    "Rasputin",
+    "Daddy Cool",
+    "Ma Baker",
+    "September",
+    "Celebration",
+    "Don't Stop Me Now",
+    "Material Girl"
    ],
    "reason": "A good song, but not ABBA's."
+  },
+  {
+   "answer": "One Night in Bangkok",
+   "aliases": [
+    "I Know Him So Well",
+    "The Heat Is On",
+    "I Know There's Something Going On",
+    "Chess"
+   ],
+   "reason": "Made by an ABBA member, but not an ABBA record."
+  },
+  {
+   "answer": "ABBA Gold",
+   "aliases": [
+    "Gold",
+    "Voyage",
+    "The Album",
+    "ABBA Voyage",
+    "ABBAtars"
+   ],
+   "reason": "An album or a show, not a song."
   }
  ],
  "section": "Brands"

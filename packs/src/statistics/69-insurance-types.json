@@ -36,7 +36,12 @@
    "tier": 1,
    "aliases": [
     "Comprehensive car insurance",
-    "Comprehensive insurance"
+    "Comprehensive insurance",
+    "Agreed value",
+    "Market value",
+    "Agreed value insurance",
+    "Electric vehicle insurance",
+    "EV insurance"
    ]
   },
   {
@@ -157,7 +162,9 @@
     "Contents",
     "Home contents",
     "Contents cover",
-    "Personal effects insurance"
+    "Personal effects insurance",
+    "New for old",
+    "New for old cover"
    ],
    "tier": 1
   },
@@ -184,7 +191,8 @@
     "Disability income",
     "Income insurance",
     "Salary protection",
-    "Wage protection"
+    "Wage protection",
+    "Sick pay insurance"
    ],
    "tier": 2
   },
@@ -229,7 +237,8 @@
     "Funeral plan",
     "Burial insurance",
     "Final expense insurance",
-    "Funeral expenses cover"
+    "Funeral expenses cover",
+    "Burial club"
    ],
    "tier": 2
   },
@@ -311,7 +320,8 @@
    "aliases": [
     "Flood",
     "Flood cover",
-    "Flood damage insurance"
+    "Flood damage insurance",
+    "Flood Re"
    ],
    "tier": 2
   },
@@ -328,7 +338,10 @@
    "answer": "Earthquake insurance",
    "aliases": [
     "Earthquake",
-    "Earthquake cover"
+    "Earthquake cover",
+    "EQC",
+    "Earthquake Commission",
+    "Natural Hazards Commission"
    ],
    "tier": 2
   },
@@ -336,7 +349,9 @@
    "answer": "Storm insurance",
    "tier": 3,
    "aliases": [
-    "Storm"
+    "Storm",
+    "Volcano insurance",
+    "Tsunami insurance"
    ]
   },
   {
@@ -506,14 +521,16 @@
    "answer": "Crop insurance",
    "tier": 3,
    "aliases": [
-    "Crop"
+    "Crop",
+    "Vineyard insurance"
    ]
   },
   {
    "answer": "Farm insurance",
    "tier": 3,
    "aliases": [
-    "Farm"
+    "Farm",
+    "Beehive insurance"
    ]
   },
   {
@@ -573,7 +590,8 @@
    "aliases": [
     "Keyman insurance",
     "Key person",
-    "Key employee insurance"
+    "Key employee insurance",
+    "Buy-sell insurance"
    ],
    "tier": 2
   },
@@ -765,7 +783,8 @@
    "answer": "Terrorism insurance",
    "tier": 3,
    "aliases": [
-    "Terrorism"
+    "Terrorism",
+    "Pool Re"
    ]
   },
   {
@@ -783,7 +802,8 @@
    "aliases": [
     "K&R",
     "Kidnap insurance",
-    "Ransom insurance"
+    "Ransom insurance",
+    "Hostage insurance"
    ]
   },
   {
@@ -836,7 +856,11 @@
   },
   {
    "answer": "Mutual insurance",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Fraternal insurance",
+    "Friendly society"
+   ]
   },
   {
    "answer": "Takaful",
@@ -864,7 +888,11 @@
    "aliases": [
     "Abduction insurance",
     "Ghost insurance",
-    "Zombie insurance"
+    "Zombie insurance",
+    "Vampire insurance",
+    "Werewolf insurance",
+    "Asteroid insurance",
+    "UFO insurance"
    ],
    "tier": 3
   },
@@ -874,7 +902,8 @@
     "Pluvius",
     "Hole in one",
     "Hole in one insurance",
-    "Prize indemnity"
+    "Prize indemnity",
+    "Competition insurance"
    ],
    "tier": 3
   },
@@ -1003,7 +1032,10 @@
   },
   {
    "answer": "Engagement ring insurance",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Wedding ring insurance"
+   ]
   },
   {
    "answer": "Art insurance",
@@ -1014,11 +1046,19 @@
   },
   {
    "answer": "Collectibles insurance",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Stamp collection insurance",
+    "Coin collection insurance",
+    "Wine collection insurance"
+   ]
   },
   {
    "answer": "Musical instrument insurance",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Guitar insurance"
+   ]
   },
   {
    "answer": "Camera insurance",
@@ -1474,7 +1514,10 @@
    "answer": "Riot insurance",
    "tier": 3,
    "aliases": [
-    "Civil commotion"
+    "Civil commotion",
+    "Strike insurance",
+    "SRCC",
+    "Strikes riots and civil commotion"
    ]
   },
   {
@@ -1589,6 +1632,44 @@
     "Protection and indemnity insurance"
    ],
    "tier": 3
+  },
+  {
+   "answer": "ACC",
+   "aliases": [
+    "Accident Compensation",
+    "Accident Compensation Corporation",
+    "No-fault accident insurance"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Microinsurance",
+   "tier": 3
+  },
+  {
+   "answer": "Peer-to-peer insurance",
+   "tier": 3,
+   "aliases": [
+    "P2P insurance"
+   ]
+  },
+  {
+   "answer": "Industrial life insurance",
+   "tier": 3,
+   "aliases": [
+    "Penny policy"
+   ]
+  },
+  {
+   "answer": "Mobility scooter insurance",
+   "tier": 3,
+   "aliases": [
+    "Wheelchair insurance"
+   ]
+  },
+  {
+   "answer": "Multiple birth insurance",
+   "tier": 3
   }
  ],
  "traps": [
@@ -1616,9 +1697,29 @@
     "Youi",
     "RACV",
     "RACQ",
-    "GIO"
+    "GIO",
+    "Deductible",
+    "Escrow",
+    "Geico",
+    "Progressive",
+    "State Farm",
+    "Allstate",
+    "Aviva",
+    "Direct Line",
+    "Admiral",
+    "AXA",
+    "Zurich",
+    "AIA",
+    "MLC",
+    "TAL",
+    "Compare the Market",
+    "iSelect"
    ],
    "reason": "That is the insurer or the paperwork. Which kind of cover?"
+  },
+  {
+   "answer": "Insurance fraud",
+   "reason": "That is a crime, not a cover."
   }
  ],
  "section": "Probability"

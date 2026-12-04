@@ -6,32 +6,32 @@ Rules: Any breed of domestic cattle, beef or dairy, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (253 answers)
+## Accepted now (273 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
 - Angus — Aberdeen Angus | Black Angus | Red Angus | Angus beef | Certified Angus
-- Hereford — Herefords | Polled Hereford | Black Hereford | Herford
+- Hereford — Herefords | Polled Hereford | Black Hereford | Herford | Poll Hereford
 - Holstein — Friesian | Holstein Friesian | Holstein cow | Friesian cow | British Friesian
 - Jersey — Jerseys | Jersey cow
-- Wagyu — Kobe | Kobe beef | Wagyu beef | Japanese Black | Kuroge Washu | Waygu | Wagu | Matsusaka | Japanese Brown | Akaushi
+- Wagyu — Kobe | Kobe beef | Wagyu beef | Japanese Black | Kuroge Washu | Waygu | Wagu | Matsusaka | Japanese Brown | Akaushi | Tajima | Hida beef | Omi beef | Japanese Shorthorn | Japanese Polled | Australian Wagyu | Red Wagyu
 
 ### Tier 2: common (21)
 
 - Brahman — Brahmin | American Brahman | Brahma
-- Highland — Highland cattle | Scottish Highland | Hairy coo | Highland cow | Highland coo | Hieland coo | Kyloe | Heelan coo
+- Highland — Highland cattle | Scottish Highland | Hairy coo | Highland cow | Highland coo | Hieland coo | Kyloe | Heelan coo | Hairy cow
 - Charolais — Charolaise | Charlois
 - Limousin — Limousine
-- Shorthorn — Durham | Beef Shorthorn | Dairy Shorthorn | Milking Shorthorn
+- Shorthorn — Durham | Beef Shorthorn | Dairy Shorthorn | Milking Shorthorn | Polled Shorthorn
 - Simmental — Fleckvieh | Simmenthal
 - Guernsey — Guernsey cow
 - Texas Longhorn — Longhorn | Longhorns
 - Murray Grey — Murray Gray
 - Droughtmaster
 - Santa Gertrudis
-- Brangus — Black Brangus
+- Brangus — Black Brangus | Australian Brangus
 - Belted Galloway — Galloway | Beltie
 - Dexter — Irish Dexter
 - Ayrshire
@@ -127,11 +127,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kholmogory
 - Bestuzhev
 - Ukrainian Grey
-- Grauvieh — Tyrolean Grey
+- Grauvieh — Tyrolean Grey | Tiroler Grauvieh | Tyrol Grey
 - Pustertaler
 - Murnau-Werdenfels
-- Hinterwald
-- Vorderwald
+- Hinterwald — Hinterwälder
+- Vorderwald — Vorderwälder
 - Angler
 - German Black Pied
 - Rotes Höhenvieh
@@ -186,7 +186,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Busha
 - Boškarin — Istrian cattle
 - Slavonian Syrmian Podolian
-- Rhodopean Shorthorn
+- Rhodopean Shorthorn — Rodopi
 - Greek Shorthorn
 - Anatolian Black
 - East Anatolian Red
@@ -228,7 +228,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Milking Devon
 - Dutch Belted — Lakenvelder
 - Groningen White-headed — Groninger Blaarkop
-- Meuse-Rhine-Issel — MRI
+- Meuse-Rhine-Issel — MRI | MRIJ
 - Kempen
 - Blanc-Bleu Mixte
 - Dutch Friesian
@@ -236,7 +236,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jutland cattle
 - Red Danish
 - Finncattle — Finnish cattle
-- Swedish Mountain — Fjällko
+- Swedish Mountain — Fjällko | Fjall cattle
 - Telemark
 - Vestland Fjord
 - Icelandic cattle
@@ -266,19 +266,43 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tasmanian Grey
 - Wokalup
 - Belmont Adaptaur — Adaptaur
-- Miniature Hereford
+- Miniature Hereford — Miniature Jersey | Mini Jersey | Miniature Highland | Mini Highland | Panda cow
 - Miniature Zebu
 - Mini cow — Miniature cow
 - Gayal — Mithun
+
+### Tier 4: obscure (20)
+
+- Belted Welsh
+- Pajuna
+- Camargue — Raço di Biòu
+- Limpurger
+- Tux-Zillertaler — Tux
+- Estonian Native — Estonian Red
+- Lithuanian Red — Lithuanian Light Grey
+- Polish Red
+- Witrik
+- Bordelaise
+- Siboney — Siboney de Cuba
+- Mafriwal
+- Pedi
+- Barotse
+- Angoni
+- Nanyang
+- Tibetan cattle
+- Kuchinoshima
+- Heck cattle
+- Tauros
 
 ### Tier 6: rare jackpots (1)
 
 - Chillingham — Chillingham cattle
 
-## Refused on purpose (3)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Cow | Cows | Cattle | Bull | Steer | Heifer | Calf | Ox | Dairy | Beef — "Which breed? The deep wants a name."
+- Cow | Cows | Cattle | Bull | Steer | Heifer | Calf | Ox | Dairy | Beef | Bos taurus | Moo cow | Bullock | Beef cattle | Dairy cattle — "Which breed? The deep wants a name."
 - Bison | American bison | Wisent — "A wild cousin, not a breed of domestic cattle."
 - Gaur | Banteng | Aurochs | Musk ox | Kouprey — "A wild cousin, not a breed of domestic cattle."
+- Ferdinand | Ferdinand the Bull | Minotaur | Babe the Blue Ox | Clarabelle Cow | Ermintrude — "A famous cow or bull, but not a breed."

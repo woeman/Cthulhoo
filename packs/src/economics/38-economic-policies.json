@@ -54,7 +54,9 @@
     "Trickle down economics",
     "Supply-side economics",
     "Supply side",
-    "Reaganonmics"
+    "Reaganonmics",
+    "Voodoo economics",
+    "Laffer curve"
    ],
    "tier": 1
   },
@@ -292,7 +294,9 @@
    "tier": 2,
    "aliases": [
     "Keynesian economics",
-    "Keynesian"
+    "Keynesian",
+    "Keynes",
+    "John Maynard Keynes"
    ],
    "lenient": [
     {
@@ -304,7 +308,9 @@
    "answer": "Monetarism",
    "tier": 2,
    "aliases": [
-    "Monetarist"
+    "Monetarist",
+    "Milton Friedman",
+    "Friedman"
    ],
    "lenient": [
     {
@@ -1125,7 +1131,8 @@
    "answer": "Paycheck Protection Program",
    "tier": 3,
    "aliases": [
-    "PPP loans"
+    "PPP loans",
+    "PPP"
    ]
   },
   {
@@ -1406,7 +1413,10 @@
   },
   {
    "answer": "Bank nationalisation",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Bank nationalization"
+   ]
   },
   {
    "answer": "Post-war reconstruction",
@@ -1785,6 +1795,403 @@
    "lenient": [
     {
      "line": "More doctrine or tool than one named plan, but policymakers have staked nations on it. The deep accepts it."
+    }
+   ]
+  },
+  {
+   "answer": "One Big Beautiful Bill",
+   "tier": 3,
+   "aliases": [
+    "One Big Beautiful Bill Act",
+    "Big Beautiful Bill"
+   ]
+  },
+  {
+   "answer": "Build Back Better",
+   "tier": 3
+  },
+  {
+   "answer": "Department of Government Efficiency",
+   "tier": 3,
+   "aliases": [
+    "DOGE"
+   ]
+  },
+  {
+   "answer": "Obamanomics",
+   "tier": 3
+  },
+  {
+   "answer": "Atmanirbhar Bharat",
+   "tier": 3
+  },
+  {
+   "answer": "Digital India",
+   "tier": 3
+  },
+  {
+   "answer": "Western Development",
+   "tier": 3,
+   "aliases": [
+    "Go West campaign"
+   ]
+  },
+  {
+   "answer": "Positive non-interventionism",
+   "tier": 3
+  },
+  {
+   "answer": "Ten Major Construction Projects",
+   "tier": 3
+  },
+  {
+   "answer": "Fujishock",
+   "tier": 3
+  },
+  {
+   "answer": "Byungjin",
+   "tier": 3
+  },
+  {
+   "answer": "Balcerowicz Plan",
+   "tier": 3
+  },
+  {
+   "answer": "Loans for shares",
+   "tier": 3
+  },
+  {
+   "answer": "Voucher privatisation",
+   "tier": 3,
+   "aliases": [
+    "Voucher privatization"
+   ]
+  },
+  {
+   "answer": "Erdoganomics",
+   "tier": 3
+  },
+  {
+   "answer": "Structural adjustment",
+   "tier": 3,
+   "aliases": [
+    "Structural Adjustment Programme",
+    "Structural Adjustment Program"
+   ]
+  },
+  {
+   "answer": "Israeli stabilization plan",
+   "tier": 3,
+   "aliases": [
+    "1985 Economic Stabilization Plan"
+   ]
+  },
+  {
+   "answer": "Arusha Declaration",
+   "tier": 3
+  },
+  {
+   "answer": "Mahalanobis model",
+   "tier": 3,
+   "aliases": [
+    "Nehru-Mahalanobis model"
+   ]
+  },
+  {
+   "answer": "Garibi Hatao",
+   "tier": 3
+  },
+  {
+   "answer": "MGNREGA",
+   "tier": 3,
+   "aliases": [
+    "NREGA",
+    "Rural employment guarantee"
+   ]
+  },
+  {
+   "answer": "Jan Dhan Yojana",
+   "tier": 3,
+   "aliases": [
+    "Jan Dhan"
+   ]
+  },
+  {
+   "answer": "Bank War",
+   "tier": 3
+  },
+  {
+   "answer": "Report on Manufactures",
+   "tier": 3
+  },
+  {
+   "answer": "Sherman Antitrust Act",
+   "tier": 3,
+   "aliases": [
+    "Sherman Act"
+   ]
+  },
+  {
+   "answer": "Colombo Plan",
+   "tier": 3
+  },
+  {
+   "answer": "Point Four Program",
+   "tier": 3,
+   "aliases": [
+    "Point Four"
+   ]
+  },
+  {
+   "answer": "Alliance for Progress",
+   "tier": 3
+  },
+  {
+   "answer": "Molotov Plan",
+   "tier": 3
+  },
+  {
+   "answer": "Comecon",
+   "tier": 3
+  },
+  {
+   "answer": "Virgin Lands Campaign",
+   "tier": 3,
+   "aliases": [
+    "Virgin Lands"
+   ]
+  },
+  {
+   "answer": "Mississippi Scheme",
+   "tier": 3,
+   "aliases": [
+    "Mississippi Bubble",
+    "John Law's System"
+   ]
+  },
+  {
+   "answer": "South Sea Scheme",
+   "tier": 3,
+   "aliases": [
+    "South Sea Bubble"
+   ]
+  },
+  {
+   "answer": "Great Debasement",
+   "tier": 3
+  },
+  {
+   "answer": "Coinage Act of 1873",
+   "tier": 3,
+   "aliases": [
+    "Crime of '73"
+   ]
+  },
+  {
+   "answer": "Assignats",
+   "tier": 3
+  },
+  {
+   "answer": "Law of the Maximum",
+   "tier": 3,
+   "aliases": [
+    "General Maximum"
+   ]
+  },
+  {
+   "answer": "Turgot reforms",
+   "tier": 3
+  },
+  {
+   "answer": "Stein-Hardenberg reforms",
+   "tier": 3,
+   "aliases": [
+    "Prussian reforms"
+   ]
+  },
+  {
+   "answer": "Zollverein",
+   "tier": 3
+  },
+  {
+   "answer": "Self-Strengthening Movement",
+   "tier": 3
+  },
+  {
+   "answer": "GATT",
+   "tier": 3,
+   "aliases": [
+    "General Agreement on Tariffs and Trade"
+   ]
+  },
+  {
+   "answer": "Trans-Pacific Partnership",
+   "tier": 3,
+   "aliases": [
+    "TPP",
+    "CPTPP"
+   ]
+  },
+  {
+   "answer": "European Free Trade Association",
+   "tier": 3,
+   "aliases": [
+    "EFTA"
+   ]
+  },
+  {
+   "answer": "Swedish model",
+   "tier": 3,
+   "aliases": [
+    "Nordic model",
+    "Rehn-Meidner model"
+   ]
+  },
+  {
+   "answer": "Folkhemmet",
+   "tier": 3,
+   "aliases": [
+    "People's Home"
+   ]
+  },
+  {
+   "answer": "Oil fund",
+   "tier": 3,
+   "aliases": [
+    "Government Pension Fund Global",
+    "Norwegian oil fund"
+   ]
+  },
+  {
+   "answer": "Flexicurity",
+   "tier": 3
+  },
+  {
+   "answer": "Polder model",
+   "tier": 3,
+   "aliases": [
+    "Wassenaar Agreement"
+   ]
+  },
+  {
+   "answer": "Debt brake",
+   "tier": 3,
+   "aliases": [
+    "Schuldenbremse"
+   ]
+  },
+  {
+   "answer": "Kurzarbeit",
+   "tier": 3,
+   "aliases": [
+    "Short-time work"
+   ]
+  },
+  {
+   "answer": "Energiewende",
+   "tier": 3
+  },
+  {
+   "answer": "Black Wednesday",
+   "tier": 3
+  },
+  {
+   "answer": "Campbell Report",
+   "tier": 3
+  },
+  {
+   "answer": "Wallis Inquiry",
+   "tier": 3
+  },
+  {
+   "answer": "Future Fund",
+   "tier": 3
+  },
+  {
+   "answer": "Fair Work Act",
+   "tier": 3,
+   "aliases": [
+    "Fair Work"
+   ]
+  },
+  {
+   "answer": "Robodebt",
+   "tier": 3
+  },
+  {
+   "answer": "Free TAFE",
+   "tier": 3
+  },
+  {
+   "answer": "Paid Parental Leave",
+   "tier": 3
+  },
+  {
+   "answer": "Negative gearing",
+   "tier": 3
+  },
+  {
+   "answer": "Capital gains tax discount",
+   "tier": 3,
+   "aliases": [
+    "CGT discount"
+   ]
+  },
+  {
+   "answer": "Franking credits",
+   "tier": 3,
+   "aliases": [
+    "Dividend imputation"
+   ]
+  },
+  {
+   "answer": "Snowy 2.0",
+   "tier": 3,
+   "aliases": [
+    "Snowy Hydro 2.0"
+   ]
+  },
+  {
+   "answer": "National Broadband Network",
+   "tier": 3,
+   "aliases": [
+    "NBN"
+   ]
+  },
+  {
+   "answer": "Murray-Darling Basin Plan",
+   "tier": 3
+  },
+  {
+   "answer": "Sale of Telstra",
+   "tier": 3,
+   "aliases": [
+    "Telstra privatisation"
+   ]
+  },
+  {
+   "answer": "KiwiSaver",
+   "tier": 3
+  },
+  {
+   "answer": "Working for Families",
+   "tier": 3
+  },
+  {
+   "answer": "Celtic Tiger",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An economic boom more than a plan, though low taxes helped build it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Domesday Book",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A survey for taxes rather than a plan, but it counted every pig in England. The deep counts it."
     }
    ]
   }

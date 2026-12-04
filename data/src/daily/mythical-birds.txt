@@ -5,7 +5,7 @@ flavor: Wings beat somewhere above the surface, too big for any sky. Down here w
 rules: Any mythical, legendary or fictional bird or bird creature, or a famous named bird character from books, films, TV or games.
 ---
 1 Phoenix | Pheonix | Fenix | Fawkes | Phenix
-1 Thunderbird | Thunder bird | Thunderbirds
+1 Thunderbird | Thunder bird | Thunderbirds | Frank the Thunderbird
 1 Griffin | Gryphon | Griffon | Gryffin
 1 Big Bird | Bigbird
 1 Tweety | Tweety Bird | Tweety Pie
@@ -15,18 +15,18 @@ rules: Any mythical, legendary or fictional bird or bird creature, or a famous n
 1 Iago | Iago the parrot
 1 Zazu
 2 Roc | Rukh | Rok | Rukh bird
-2 Simurgh | Simorgh | Simurg
-2 Garuda | Garula
+2 Simurgh | Simorgh | Simurg | Saena | Senmurv | Senmurw
+2 Garuda | Garula | Karura | Garuda Pancasila
 2 Fenghuang | Chinese phoenix | Feng huang | Fung wong
 2 Harpy | Harpies | Harpie
-2~ Siren | Sirens :: In the oldest Greek art they are bird-women, not mermaids. Counted.
+2~ Siren | Sirens | Syren :: In the oldest Greek art they are bird-women, not mermaids. Counted.
 2 Stymphalian birds | Stymphalian Birds | Birds of Stymphalia
 2+ Huginn / Hugin / Odin's ravens | Muninn / Munin
 2 Hræsvelgr | Hraesvelgr
 2 Ziz
 2 Bennu | Benu
 2 Anzû | Anzu | Imdugud
-2 Yatagarasu | Three-legged crow | Sanzuwu | Three legged crow
+2 Yatagarasu | Three-legged crow | Sanzuwu | Three legged crow | Samjok-o | Samjogo | Jinwu | Golden crow | Sun crow
 2 Firebird | Zhar-ptitsa | Fire bird
 2 Alkonost
 2 Sirin
@@ -43,10 +43,10 @@ rules: Any mythical, legendary or fictional bird or bird creature, or a famous n
 2 Hamsa
 2 Ganda Bherunda | Gandaberunda | Gandabherunda
 2 Raven | Raven the trickster
-2 Owl of Athena | Athena's owl | Glaukopis
+2 Owl of Athena | Athena's owl | Glaukopis | Owl of Minerva | Minerva's owl
 2 Ibis of Thoth | Thoth's ibis
 2~ Horus :: A falcon-headed god rather than a bird. Close enough. Counted.
-2 Chamrosh
+2 Chamrosh | Chamrosh bird | Kamros
 2 Huma | Huma bird
 2 Anqa | Anka
 2 Lightning bird | Impundulu
@@ -114,11 +114,29 @@ rules: Any mythical, legendary or fictional bird or bird creature, or a famous n
 2 Becky from Finding Dory | Becky
 2 Nigel the pelican | Nigel from Finding Nemo
 2 Mine seagulls | Mine mine seagulls | Finding Nemo seagulls
-3+ Aethon | Ethon | Alerion | Allerion | Veðrfölnir / Vedrfolnir | Gullinkambi | Fjalar | Víðópnir | Aves de Rhiannon / Birds of Rhiannon | Adar Llwch Gwin | Blodeuwedd | Kerkes | Shahrokh
+3+ Aethon | Ethon | Alerion | Allerion | Veðrfölnir / Vedrfolnir | Gullinkambi / Goldcomb / Salgofnir | Fjalar | Víðópnir | Aves de Rhiannon / Birds of Rhiannon | Adar Llwch Gwin | Blodeuwedd | Kerkes | Shahrokh
 3+ Nachtkrapp | Halcyon / Halkyon | Turul
 3+ Hoopoe of Solomon / Solomon's hoopoe | Ababil / Ababeel | Manaia
 3+ Gagana | Stratim
 4+ Feng | Luan | Bi Fang / Bifang | Jingwei | Zhenniao | Peng / Kunpeng | Qingniao / Green bird of Xiwangmu | Jiufeng / Nine-headed bird | Shang-Yang / Shangyang rainbird | Hō-ō / Hoo
 6 Cinnamologus | Cinnamon bird :: Herodotus wrote that the cinnamon bird built nests of cinnamon sticks on cliffs, and Arabians baited it with meat to make the nests fall.
-x Bird | Eagle | Crow | Parrot | Magpie :: That is a real bird, not a creature of legend. Name one with a story.
+x Bird | Eagle | Crow | Parrot | Magpie | Robin | Sparrow | Seagull | Kookaburra | Emu | Cockatoo | Galah | Ostrich | Chicken | Turkey | Vulture | Hummingbird | Woodpecker | Toucan | Blackbird | Kingfisher | Heron | Budgie | Hawk :: That is a real bird, not a creature of legend. Name one with a story.
 x Pterodactyl | Pteranodon | Archaeopteryx :: A real prehistoric animal, not a myth, diver.
+# Widened 4 Dec 2026 (N38)
+4+ Eagle of Zeus / Aetos Dios / Zeus's eagle | Caucasian Eagle / Prometheus's eagle / Eagle of Prometheus | Peacock of Hera / Hera's peacock / Argus peacock | Swan maiden / Swan maidens | Children of Lir / Swans of Lir | Caer Ibormeith | Wild Swans | Pelican in her piety / Pelican in its piety | Ba bird
+4+ Chakora | Chataka | Kalavinka / Karyobinga | Karshipta | Rarog / Rarohg | Finist / Finist the Bright Falcon / Finist the Falcon | Itsumade | Onmoraki | Basan | Aosagibi | Chongming bird / Chongmingniao | Bar Juchne / Bar Yokhani | Milcham | Sankofa | Ngani-vatu | Halulu | Tlanuwa | Vucub Caquix / Seven Macaw | Muan bird | Chonchon / Tue tue | Oozlum bird / Ouzelum bird | Gillygaloo
+4 Bunjil | Bunjil the eagle
+4~ Quetzalcoatl | Kukulkan | Feathered Serpent :: A feathered serpent god, more snake than bird. The deep counts the feathers.
+4~ Huitzilopochtli | Hummingbird of the South :: An Aztec god whose name means hummingbird of the south. The deep counts the bird in him.
+4+~ Morrigan | Badb :: An Irish goddess who flies over battle as a crow. The deep counts the bird.
+4+~ Basilisk | Double-headed eagle / Two-headed eagle | Barnacle goose / Tree goose :: Half a bird in the old bestiaries and heraldry. The deep counts it.
+4+~ Shantak / Shantak-bird / Shantaks | Byakhee / Byakhees :: Scaled, horse-headed or worse, barely a bird at all, but the deep knows them well.
+4+ Occamy | Augurey / Irish phoenix | Fwooper | Diricawl | Jobberknoll | Snidget / Golden Snidget | Hermes the owl | Gwaihir / Great Eagles / Eagles of Manwe / Eagles of Middle-earth | Thorondor | Landroval | Meneldor | Crebain | Roac / Carc | Glimfeather | Mockingjay / Mockingjays | Jabberjay / Jabberjays | Jubjub bird / Jubjub | Chanticleer / Chauntecleer / Chantecler | Pertelote | Cock Robin / Who Killed Cock Robin | Mayzie / Mayzie the lazy bird | Gertrude McFuzz | Owl and the Pussycat | Kes | Edward the Emu
+4~ Albatross | Ancient Mariner's albatross | Albatross of the Ancient Mariner :: The one the Ancient Mariner shot, and a curse besides. The deep counts it.
+4~ Maltese Falcon :: A statue of a bird, not a bird, but the stuff dreams are made of. The deep counts it.
+4+ Flit | Diablo / Diaval | Wilbur the albatross | Gabble sisters / Abigail Gabble / Amelia Gabble | Ludwig Von Drake | Jose Carioca | Panchito Pistoles / Panchito | Gladstone Gander | Launchpad McQuack / Launchpad | Webby Vanderquack / Webby | Gyro Gearloose | Della Duck | Fethry Duck | Clara Cluck | Lady Kluck | Jungle Book vultures / Buzzie / Flaps / Ziggy | Mr Stork | Piper | Fowler | Bunty | Nigel the cockatoo | Rafael the toucan | Lord Shen / Shen | Master Crane | Mr Ping | Cody Maverick | Valiant | Soren | Ezylryb | Nyra | Kludd | Guardians of Ga'Hoole | Junior the stork | Paulie | Count Duckula / Duckula
+4+ Henery Hawk | Plucky Duck | Beaky Buzzard | Yakky Doodle | Heckle and Jeckle / Heckle / Jeckle | Baby Huey | Super Chicken | Yankee Doodle Pigeon | Sam Eagle | Camilla the Chicken | Mordecai | Birdperson | Rod Hull's Emu | Sonny the Cuckoo Bird / Sonny the Cuckoo | Aflac Duck | Cornelius Rooster / Cornelius | Pigeon from Mo Willems / Don't Let the Pigeon Drive the Bus
+4+ Flappy Bird | Untitled Goose / Untitled Goose Game / Horrible goose | Blathers | Celeste the owl | Revali | Teba | Kass | Medli | Tulin | Cucco / Cuccos | Dyna Blade | King Dedede | Clockwerk | Duck Hunt duck | Aarakocra | Kenku
+4~ Owlbear :: Half owl, half bear, all trouble. The deep counts the owl half.
+3+ Spearow | Fearow | Doduo | Dodrio | Natu | Xatu | Murkrow | Honchkrow | Delibird | Skarmory | Taillow | Starly | Staravia | Pidove | Unfezant | Rufflet | Braviary | Vullaby | Mandibuzz | Fletchinder | Trumbeak | Rookidee | Corvisquire | Squawkabilly | Wattrel | Quaxly | Quaquaval | Archen | Archeops | Swablu | Altaria | Pidgeotto | Dartrix | Prinplup | Combusken | Yveltal | Hawlucha | Sigilyph
+x Sylvester | Sylvester the cat :: The cat who chases the bird, not the bird.

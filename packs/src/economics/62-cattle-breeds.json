@@ -22,7 +22,8 @@
     "Herefords",
     "Polled Hereford",
     "Black Hereford",
-    "Herford"
+    "Herford",
+    "Poll Hereford"
    ],
    "tier": 1
   },
@@ -57,7 +58,14 @@
     "Wagu",
     "Matsusaka",
     "Japanese Brown",
-    "Akaushi"
+    "Akaushi",
+    "Tajima",
+    "Hida beef",
+    "Omi beef",
+    "Japanese Shorthorn",
+    "Japanese Polled",
+    "Australian Wagyu",
+    "Red Wagyu"
    ],
    "tier": 1
   },
@@ -80,7 +88,8 @@
     "Highland coo",
     "Hieland coo",
     "Kyloe",
-    "Heelan coo"
+    "Heelan coo",
+    "Hairy cow"
    ],
    "tier": 2
   },
@@ -105,7 +114,8 @@
     "Durham",
     "Beef Shorthorn",
     "Dairy Shorthorn",
-    "Milking Shorthorn"
+    "Milking Shorthorn",
+    "Polled Shorthorn"
    ],
    "tier": 2
   },
@@ -150,7 +160,8 @@
   {
    "answer": "Brangus",
    "aliases": [
-    "Black Brangus"
+    "Black Brangus",
+    "Australian Brangus"
    ],
    "tier": 2
   },
@@ -618,7 +629,9 @@
    "answer": "Grauvieh",
    "tier": 3,
    "aliases": [
-    "Tyrolean Grey"
+    "Tyrolean Grey",
+    "Tiroler Grauvieh",
+    "Tyrol Grey"
    ]
   },
   {
@@ -631,11 +644,17 @@
   },
   {
    "answer": "Hinterwald",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Hinterwälder"
+   ]
   },
   {
    "answer": "Vorderwald",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Vorderwälder"
+   ]
   },
   {
    "answer": "Angler",
@@ -865,7 +884,10 @@
   },
   {
    "answer": "Rhodopean Shorthorn",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Rodopi"
+   ]
   },
   {
    "answer": "Greek Shorthorn",
@@ -1053,7 +1075,8 @@
    "answer": "Meuse-Rhine-Issel",
    "tier": 3,
    "aliases": [
-    "MRI"
+    "MRI",
+    "MRIJ"
    ]
   },
   {
@@ -1091,7 +1114,8 @@
    "answer": "Swedish Mountain",
    "tier": 3,
    "aliases": [
-    "Fjällko"
+    "Fjällko",
+    "Fjall cattle"
    ]
   },
   {
@@ -1219,6 +1243,13 @@
   {
    "answer": "Miniature Hereford",
    "tier": 3,
+   "aliases": [
+    "Miniature Jersey",
+    "Mini Jersey",
+    "Miniature Highland",
+    "Mini Highland",
+    "Panda cow"
+   ],
    "lenient": [
     {
      "line": "A tiny version of a real breed. The deep lets the little cow graze."
@@ -1257,6 +1288,101 @@
      "line": "A tamed gaur, kept by hill farmers in India and Myanmar. Not quite a cattle breed, but the deep lets it graze."
     }
    ]
+  },
+  {
+   "answer": "Belted Welsh",
+   "tier": 4
+  },
+  {
+   "answer": "Pajuna",
+   "tier": 4
+  },
+  {
+   "answer": "Camargue",
+   "tier": 4,
+   "aliases": [
+    "Raço di Biòu"
+   ]
+  },
+  {
+   "answer": "Limpurger",
+   "tier": 4
+  },
+  {
+   "answer": "Tux-Zillertaler",
+   "tier": 4,
+   "aliases": [
+    "Tux"
+   ]
+  },
+  {
+   "answer": "Estonian Native",
+   "tier": 4,
+   "aliases": [
+    "Estonian Red"
+   ]
+  },
+  {
+   "answer": "Lithuanian Red",
+   "tier": 4,
+   "aliases": [
+    "Lithuanian Light Grey"
+   ]
+  },
+  {
+   "answer": "Polish Red",
+   "tier": 4
+  },
+  {
+   "answer": "Witrik",
+   "tier": 4
+  },
+  {
+   "answer": "Bordelaise",
+   "tier": 4
+  },
+  {
+   "answer": "Siboney",
+   "tier": 4,
+   "aliases": [
+    "Siboney de Cuba"
+   ]
+  },
+  {
+   "answer": "Mafriwal",
+   "tier": 4
+  },
+  {
+   "answer": "Pedi",
+   "tier": 4
+  },
+  {
+   "answer": "Barotse",
+   "tier": 4
+  },
+  {
+   "answer": "Angoni",
+   "tier": 4
+  },
+  {
+   "answer": "Nanyang",
+   "tier": 4
+  },
+  {
+   "answer": "Tibetan cattle",
+   "tier": 4
+  },
+  {
+   "answer": "Kuchinoshima",
+   "tier": 4
+  },
+  {
+   "answer": "Heck cattle",
+   "tier": 4
+  },
+  {
+   "answer": "Tauros",
+   "tier": 4
   }
  ],
  "traps": [
@@ -1271,7 +1397,12 @@
     "Calf",
     "Ox",
     "Dairy",
-    "Beef"
+    "Beef",
+    "Bos taurus",
+    "Moo cow",
+    "Bullock",
+    "Beef cattle",
+    "Dairy cattle"
    ],
    "reason": "Which breed? The deep wants a name."
   },
@@ -1292,6 +1423,17 @@
     "Kouprey"
    ],
    "reason": "A wild cousin, not a breed of domestic cattle."
+  },
+  {
+   "answer": "Ferdinand",
+   "aliases": [
+    "Ferdinand the Bull",
+    "Minotaur",
+    "Babe the Blue Ox",
+    "Clarabelle Cow",
+    "Ermintrude"
+   ],
+   "reason": "A famous cow or bull, but not a breed."
   }
  ],
  "section": "Australia"

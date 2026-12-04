@@ -139,7 +139,8 @@
    "tier": 2,
    "aliases": [
     "Niklaus",
-    "Niklaus Mikaelson"
+    "Niklaus Mikaelson",
+    "Klaus"
    ]
   },
   {
@@ -160,6 +161,9 @@
   },
   {
    "answer": "Selene",
+   "aliases": [
+    "Selena"
+   ],
    "tier": 2
   },
   {
@@ -385,14 +389,19 @@
     "Hopping vampire",
     "Chinese hopping vampire",
     "Kyonshi",
-    "Goeng si"
+    "Goeng si",
+    "Kuang-shi",
+    "Gyonshi",
+    "Chiang-shih"
    ],
    "tier": 3
   },
   {
    "answer": "Aswang",
    "aliases": [
-    "Asuang"
+    "Asuang",
+    "Wak-wak",
+    "Tik-tik"
    ],
    "tier": 3
   },
@@ -828,7 +837,10 @@
   },
   {
    "answer": "Marko",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Marlo"
+   ]
   },
   {
    "answer": "Paul",
@@ -928,7 +940,8 @@
    "answer": "Soucouyant",
    "tier": 3,
    "aliases": [
-    "Soucriant"
+    "Soucriant",
+    "Sukuyan"
    ]
   },
   {
@@ -985,7 +998,10 @@
   },
   {
    "answer": "Civateteo",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Cihuateteo"
+   ]
   },
   {
    "answer": "Vlad Dracul",
@@ -1067,6 +1083,397 @@
      "line": "Real people tied to vampire panic or vampire nicknames, not true vampires. The deep allows it."
     }
    ]
+  },
+  {
+   "answer": "Lucy Westenra",
+   "tier": 4,
+   "aliases": [
+    "Lucy",
+    "Bloofer Lady"
+   ]
+  },
+  {
+   "answer": "Brides of Dracula",
+   "tier": 4,
+   "aliases": [
+    "Dracula's brides"
+   ]
+  },
+  {
+   "answer": "Dracula's Daughter",
+   "tier": 4,
+   "aliases": [
+    "Countess Marya Zaleska"
+   ]
+  },
+  {
+   "answer": "Gabrielle",
+   "tier": 4,
+   "aliases": [
+    "Gabrielle de Lioncourt"
+   ]
+  },
+  {
+   "answer": "Pandora",
+   "tier": 4
+  },
+  {
+   "answer": "Daniel Molloy",
+   "tier": 4
+  },
+  {
+   "answer": "Santiago",
+   "tier": 4
+  },
+  {
+   "answer": "Madeleine",
+   "tier": 4
+  },
+  {
+   "answer": "Mekare",
+   "tier": 4
+  },
+  {
+   "answer": "Maharet",
+   "tier": 4
+  },
+  {
+   "answer": "Khayman",
+   "tier": 4
+  },
+  {
+   "answer": "Count Yorga",
+   "tier": 4
+  },
+  {
+   "answer": "Blacula",
+   "tier": 4,
+   "aliases": [
+    "Mamuwalde"
+   ]
+  },
+  {
+   "answer": "Remmick",
+   "tier": 4
+  },
+  {
+   "answer": "Abigail",
+   "tier": 4
+  },
+  {
+   "answer": "Marlow",
+   "tier": 4
+  },
+  {
+   "answer": "Tanya Denali",
+   "tier": 4,
+   "aliases": [
+    "Tanya"
+   ]
+  },
+  {
+   "answer": "Kate Denali",
+   "tier": 4
+  },
+  {
+   "answer": "Eleazar",
+   "tier": 4
+  },
+  {
+   "answer": "Demetri",
+   "tier": 4
+  },
+  {
+   "answer": "Felix",
+   "tier": 4
+  },
+  {
+   "answer": "Heidi",
+   "tier": 4
+  },
+  {
+   "answer": "Garrett",
+   "tier": 4
+  },
+  {
+   "answer": "Zafrina",
+   "tier": 4
+  },
+  {
+   "answer": "Siobhan",
+   "tier": 4
+  },
+  {
+   "answer": "Elena Gilbert",
+   "tier": 4,
+   "aliases": [
+    "Elena"
+   ]
+  },
+  {
+   "answer": "Vicki Donovan",
+   "tier": 4,
+   "aliases": [
+    "Vicki"
+   ]
+  },
+  {
+   "answer": "Finn Mikaelson",
+   "tier": 4,
+   "aliases": [
+    "Finn"
+   ]
+  },
+  {
+   "answer": "Lily Salvatore",
+   "tier": 4
+  },
+  {
+   "answer": "Sophie-Anne Leclerq",
+   "tier": 4,
+   "aliases": [
+    "Sophie-Anne",
+    "Queen Sophie-Anne"
+   ]
+  },
+  {
+   "answer": "Lorena",
+   "tier": 4,
+   "aliases": [
+    "Lorena Krasiki"
+   ]
+  },
+  {
+   "answer": "Tara Thornton",
+   "tier": 4,
+   "aliases": [
+    "Tara"
+   ]
+  },
+  {
+   "answer": "Steve Newlin",
+   "tier": 4
+  },
+  {
+   "answer": "Nora Gainsborough",
+   "tier": 4
+  },
+  {
+   "answer": "Talbot",
+   "tier": 4
+  },
+  {
+   "answer": "Vampire Willow",
+   "tier": 4,
+   "aliases": [
+    "Vamp Willow"
+   ]
+  },
+  {
+   "answer": "Baron Afanas",
+   "tier": 4,
+   "aliases": [
+    "The Baron"
+   ]
+  },
+  {
+   "answer": "Simon the Devious",
+   "tier": 4
+  },
+  {
+   "answer": "The Guide",
+   "tier": 4
+  },
+  {
+   "answer": "Lenore",
+   "tier": 4
+  },
+  {
+   "answer": "Morana",
+   "tier": 4
+  },
+  {
+   "answer": "Demitri Maximoff",
+   "tier": 4
+  },
+  {
+   "answer": "Hsien-Ko",
+   "tier": 4,
+   "aliases": [
+    "Lei-Lei"
+   ]
+  },
+  {
+   "answer": "Serana",
+   "tier": 4
+  },
+  {
+   "answer": "Lord Harkon",
+   "tier": 4,
+   "aliases": [
+    "Harkon"
+   ]
+  },
+  {
+   "answer": "Sorin Markov",
+   "tier": 4
+  },
+  {
+   "answer": "Edgar Markov",
+   "tier": 4
+  },
+  {
+   "answer": "Olivia Voldaren",
+   "tier": 4
+  },
+  {
+   "answer": "Arcueid Brunestud",
+   "tier": 4,
+   "aliases": [
+    "Arcueid"
+   ]
+  },
+  {
+   "answer": "Ferid Bathory",
+   "tier": 4
+  },
+  {
+   "answer": "Hannibal King",
+   "tier": 4
+  },
+  {
+   "answer": "Skinner Sweet",
+   "tier": 4
+  },
+  {
+   "answer": "Andrew Bennett",
+   "tier": 4
+  },
+  {
+   "answer": "The Little Vampire",
+   "tier": 4,
+   "aliases": [
+    "Rudolph Sackville-Bagg"
+   ]
+  },
+  {
+   "answer": "Tiyanak",
+   "tier": 4
+  },
+  {
+   "answer": "Danag",
+   "tier": 4
+  },
+  {
+   "answer": "Chonchon",
+   "tier": 4
+  },
+  {
+   "answer": "Old Higue",
+   "tier": 4,
+   "aliases": [
+    "Ol' Higue"
+   ]
+  },
+  {
+   "answer": "Asema",
+   "tier": 4
+  },
+  {
+   "answer": "Pricolici",
+   "tier": 4
+  },
+  {
+   "answer": "Varacolaci",
+   "tier": 4,
+   "aliases": [
+    "Vârcolac"
+   ]
+  },
+  {
+   "answer": "Lampir",
+   "tier": 4
+  },
+  {
+   "answer": "Abchanchu",
+   "tier": 4
+  },
+  {
+   "answer": "Alp",
+   "tier": 4
+  },
+  {
+   "answer": "Blutsauger",
+   "tier": 4
+  },
+  {
+   "answer": "Bela Lugosi",
+   "tier": 4,
+   "aliases": [
+    "Lugosi"
+   ],
+   "lenient": [
+    {
+     "line": "An actor who wore the fangs, not a vampire. The deep counts the role."
+    }
+   ]
+  },
+  {
+   "answer": "Christopher Lee",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An actor who wore the fangs, not a vampire. The deep counts the role."
+    }
+   ]
+  },
+  {
+   "answer": "Gary Oldman",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An actor who wore the fangs, not a vampire. The deep counts the role."
+    }
+   ]
+  },
+  {
+   "answer": "Max Schreck",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An actor who wore the fangs, not a vampire. The deep counts the role."
+    }
+   ]
+  },
+  {
+   "answer": "Robert Pattinson",
+   "tier": 4,
+   "aliases": [
+    "Pattinson"
+   ],
+   "lenient": [
+    {
+     "line": "An actor who wore the fangs, not a vampire. The deep counts the role."
+    }
+   ]
+  },
+  {
+   "answer": "Bill Skarsgård",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An actor who wore the fangs, not a vampire. The deep counts the role."
+    }
+   ]
+  },
+  {
+   "answer": "Alexander Skarsgård",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An actor who wore the fangs, not a vampire. The deep counts the role."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1093,9 +1500,43 @@
     "Buffy Summers",
     "Jonathan Harker",
     "Mina Harker",
-    "Renfield"
+    "Renfield",
+    "Whistler",
+    "Trevor Belmont",
+    "Simon Belmont",
+    "Richter Belmont",
+    "Belmont",
+    "Abraham Lincoln",
+    "Integra Hellsing",
+    "Kresnik"
    ],
    "reason": "A hunter or victim of vampires, not a vampire."
+  },
+  {
+   "answer": "Batman",
+   "aliases": [
+    "Bruce Wayne"
+   ],
+   "reason": "Dresses like a bat, but drinks no blood."
+  },
+  {
+   "answer": "Frankenstein",
+   "aliases": [
+    "Frankenstein's monster",
+    "Mummy",
+    "Wolf Man",
+    "Creature from the Black Lagoon",
+    "Igor"
+   ],
+   "reason": "A classic monster, but not a vampire."
+  },
+  {
+   "answer": "Jacob Black",
+   "aliases": [
+    "Jacob",
+    "Taylor Lautner"
+   ],
+   "reason": "A werewolf, the vampires' old enemy, not a vampire."
   }
  ],
  "section": "World"

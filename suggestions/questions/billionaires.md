@@ -6,7 +6,7 @@ Rules: Anyone whose wealth reached a billion US dollars in today's money, by ful
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (347 answers)
+## Accepted now (380 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -67,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - William Randolph Hearst — Hearst
 - Mansa Musa — Musa | Musa I | Mansa Moussa
 - Walton — Sam Walton | Alice Walton | Jim Walton | Rob Walton | Waltons
-- Koch — Charles Koch | David Koch | Koch brothers | Koch Industries | Bill Koch | Fred Koch
+- Koch — Charles Koch | David Koch | Koch brothers | Koch Industries | Bill Koch | Fred Koch | Julia Koch
 - Steve Jobs — Jobs | Laurene Powell Jobs | Steven Jobs
 - Tim Cook — Cook
 - Peter Thiel — Thiel
@@ -99,7 +99,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Graeme Hart — Hart | Christopher Chandler | Chandler | Richard Chandler
 - Larry Fink — Fink | Jamie Dimon | Dimon
 
-### Tier 3: known to fans (263)
+### Tier 3: known to fans (295)
 
 - Alisher Usmanov — Usmanov
 - Oleg Deripaska — Deripaska
@@ -297,7 +297,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wang Chuanfu
 - William Ding — Ding Lei
 - Yang Huiyan
-- Xu Jiayin
+- Xu Jiayin — Hui Ka Yan
 - Richard Liu — Liu Qiangdong
 - Joseph Tsai
 - Terry Gou
@@ -364,6 +364,42 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - John Kinghorn
 - Bruce Gordon
 - Robin Khuda
+- He Xiangjian
+- Takemitsu Takizaki — Takizaki
+- Kim Beom-su — Brian Kim
+- Reinhold Würth — Würth
+- Gianluigi Aponte — Rafaela Aponte | Aponte
+- Andrea Pignataro
+- Emmanuel Besnier
+- Dietmar Hopp
+- Daniel Křetínský
+- Petr Kellner
+- Victor Pinchuk
+- Ernesto Bertarelli
+- Hans Rausing — Kirsten Rausing | Rausing
+- Alex Karp
+- Bobby Murphy
+- Joe Gebbia
+- Nathan Blecharczyk
+- Tim Sweeney
+- Gabe Newell — Gaben
+- Bobby Kotick
+- Ivan Glasenberg
+- Mark Creasy
+- Nicola Forrest
+- Hui Wing Mau
+- Judith Neilson
+- Brett Blundy
+- Clive Berghofer
+- Kerr Neilson
+- Paul Little
+- Stan Perron
+- Terry Snow
+- Hassanal Bolkiah — Sultan of Brunei | Bolkiah
+
+### Tier 4: obscure (1)
+
+- Croesus — King Croesus
 
 ### Tier 6: rare jackpots (1)
 
@@ -373,5 +409,5 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Billionaire | Rich person | Millionaire | Rich | Me | My boss | Scrooge McDuck | Scrooge | Richie Rich | Mr Burns | Montgomery Burns | Bruce Wayne | Tony Stark | Lex Luthor | Smaug — "Rich beyond dreams, but not real. The deep counts only true fortunes."
+- Billionaire | Rich person | Millionaire | Rich | Me | My boss | Scrooge McDuck | Scrooge | Richie Rich | Mr Burns | Montgomery Burns | Bruce Wayne | Tony Stark | Lex Luthor | Smaug | King Midas | Midas | Jay Gatsby | Gatsby | Daddy Warbucks | Mr Monopoly | Rich Uncle Pennybags | Christian Grey | Logan Roy | Charles Foster Kane | Willy Wonka | Mr Moneybags | Thurston Howell — "Rich beyond dreams, but not real. The deep counts only true fortunes."
 - The Queen | King Charles | Queen Elizabeth | Prince William | Prince Harry — "The royal fortune is mostly the Crown's, not theirs, so the deep cannot tally it."

@@ -5,20 +5,27 @@ flavor: Fourteen neighbours along mountains, deserts and jungle. The deep has on
 rules: Any of the fourteen countries with a land border with the People's Republic of China.
 ---
 1 Russia | Russian Federation | Rossiya
-1 Mongolia | Outer Mongolia | Mongol Uls
+1 Mongolia | Outer Mongolia | Mongol Uls | Mongolian People's Republic | Mongol
 1 India | Bharat | Republic of India | Hindustan
 1 North Korea | DPRK | Democratic People's Republic of Korea | N Korea | Nth Korea | DPR Korea
-2 Vietnam | Viet Nam | Socialist Republic of Vietnam
+2 Vietnam | Viet Nam | Socialist Republic of Vietnam | Vietman
 2 Nepal | Federal Democratic Republic of Nepal
 2 Pakistan | Islamic Republic of Pakistan
 2 Kazakhstan | Kazakstan | Qazaqstan
-2 Laos | Lao PDR | Lao | Lao People's Democratic Republic
+2 Laos | Lao PDR | Lao | Lao People's Democratic Republic | Lao People's Republic
 2 Myanmar | Burma | Republic of the Union of Myanmar
 3 Bhutan | Druk Yul | Kingdom of Bhutan
-4 Kyrgyzstan | Kirghizia | Kyrgyz Republic | Kyrgystan | Kirgizstan | Kirghizstan
-4 Tajikistan | Tadjikistan | Tajikstan
+4 Kyrgyzstan | Kirghizia | Kyrgyz Republic | Kyrgystan | Kirgizstan | Kirghizstan | Kirgizia | Kyrgyz
+4 Tajikistan | Tadjikistan | Tajikstan | Tadzhikistan | Tajik
 3~ Hong Kong | Macau | Macao :: Part of China itself, so the border is an inside one. The deep counts it.
-6 Afghanistan | Afganistan | Islamic Emirate of Afghanistan :: Its border with China is only about 76 km long, at the far end of the thin Wakhan Corridor, high in the Pamirs, with no open road crossing.
+6 Afghanistan | Afganistan | Islamic Emirate of Afghanistan | Wakhan Corridor | Wakhan :: Its border with China is only about 76 km long, at the far end of the thin Wakhan Corridor, high in the Pamirs, with no open road crossing.
 x South Korea | Japan | Taiwan | Thailand | Bangladesh | Cambodia | Uzbekistan | Iran | Philippines | Malaysia | Indonesia | Turkmenistan :: Close to China, but no shared land border.
 x China | Tibet | Himalayas | Great Wall :: Which neighbour? The deep wants a country.
 # Widened 29 Nov 2026
+# Widened 4 Dec 2026 (N38)
+1~ Korea :: Only the North touches China, so the deep assumes you meant the North.
+4~ Soviet Union | USSR | Soviet Russia :: It did, until 1991. Russia holds most of that border now. The deep counts it.
+3~ Siberia | Russian Far East :: A part of Russia, and Russia shares the border. The deep counts it.
+5~ Sikkim | Kingdom of Sikkim :: A kingdom on China's border until it joined India in 1975. The deep counts it.
+x Xinjiang | Yunnan | Manchuria | Guangxi :: A part of China itself. Which neighbour?
+x Singapore | Brunei | Sri Lanka | Maldives | Timor-Leste | East Timor | Papua New Guinea | Turkey | Azerbaijan | Ukraine | Belarus | Finland | Norway | Estonia | Australia | United States | USA | America :: Not one of China's fourteen land neighbours.

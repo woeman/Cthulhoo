@@ -175,7 +175,8 @@
     "Western rosella",
     "Adelaide rosella",
     "Northern rosella",
-    "Mountain lowry"
+    "Mountain lowry",
+    "Yellow rosella"
    ],
    "tier": 2
   },
@@ -192,7 +193,8 @@
    "aliases": [
     "Miner",
     "Noisy myna",
-    "Yellow-throated miner"
+    "Yellow-throated miner",
+    "Soldier bird"
    ],
    "tier": 2
   },
@@ -214,7 +216,12 @@
     "Splendid fairywren",
     "Variegated fairywren",
     "Red-backed fairywren",
-    "Blue-breasted fairywren"
+    "Blue-breasted fairywren",
+    "Lovely fairywren",
+    "Purple-crowned fairywren",
+    "Red-winged fairywren",
+    "White-winged fairywren",
+    "Purple-backed fairywren"
    ],
    "tier": 2
   },
@@ -227,7 +234,12 @@
     "Spotted bowerbird",
     "Golden bowerbird",
     "Tooth-billed bowerbird",
-    "Green catbird"
+    "Green catbird",
+    "Spotted catbird",
+    "Black-eared catbird",
+    "Catbird",
+    "Fawn-breasted bowerbird",
+    "Western bowerbird"
    ],
    "tier": 2
   },
@@ -253,7 +265,17 @@
     "Red-capped plover",
     "Hooded plover",
     "Black-fronted dotterel",
-    "Dotterel"
+    "Dotterel",
+    "Red-kneed dotterel",
+    "Inland dotterel",
+    "Double-banded plover",
+    "Pacific golden plover",
+    "Golden plover",
+    "Grey plover",
+    "Greater sand plover",
+    "Lesser sand plover",
+    "Oriental plover",
+    "Sand plover"
    ],
    "tier": 2
   },
@@ -262,7 +284,8 @@
    "aliases": [
     "Currawong",
     "Grey currawong",
-    "Black currawong"
+    "Black currawong",
+    "Lord Howe currawong"
    ],
    "tier": 2
   },
@@ -313,7 +336,13 @@
     "Little penguin",
     "Fairy penguin",
     "Little blue penguin",
-    "Blue penguin"
+    "Blue penguin",
+    "Royal penguin",
+    "King penguin",
+    "Rockhopper penguin",
+    "Southern rockhopper penguin",
+    "Gentoo penguin",
+    "Macaroni penguin"
    ],
    "tier": 2
   },
@@ -376,7 +405,8 @@
    "aliases": [
     "Spotted pardalote",
     "Striated pardalote",
-    "Forty-spotted pardalote"
+    "Forty-spotted pardalote",
+    "Red-browed pardalote"
    ],
    "tier": 2
   },
@@ -411,7 +441,13 @@
     "Paradise parrot",
     "Red-cheeked parrot",
     "Double-eyed fig parrot",
-    "Fig parrot"
+    "Fig parrot",
+    "Naretha bluebonnet",
+    "Red-capped parrot",
+    "Alexandra's parrot",
+    "Rose-throated parrot",
+    "Red-browed fig-parrot",
+    "Macleay's fig-parrot"
    ],
    "tier": 2
   },
@@ -495,7 +531,12 @@
     "White-necked heron",
     "Great-billed heron",
     "Bittern",
-    "Australasian bittern"
+    "Australasian bittern",
+    "Pied heron",
+    "Black bittern",
+    "Little bittern",
+    "Australian little bittern",
+    "Rufous night heron"
    ],
    "tier": 3
   },
@@ -518,7 +559,9 @@
     "Pied cormorant",
     "Little black cormorant",
     "Great cormorant",
-    "Black shag"
+    "Black shag",
+    "Black-faced cormorant",
+    "Black-faced shag"
    ],
    "tier": 3
   },
@@ -598,7 +641,16 @@
     "Native hen",
     "Crake",
     "Rail",
-    "Buff-banded rail"
+    "Buff-banded rail",
+    "Lewin's rail",
+    "Spotless crake",
+    "Baillon's crake",
+    "Australian crake",
+    "Red-necked crake",
+    "Chestnut rail",
+    "Bush-hen",
+    "Pale-vented bush-hen",
+    "Swamp crake"
    ],
    "tier": 3
   },
@@ -617,7 +669,9 @@
   {
    "answer": "Eastern whipbird",
    "aliases": [
-    "Whipbird"
+    "Whipbird",
+    "Western whipbird",
+    "Black-throated whipbird"
    ],
    "tier": 3
   },
@@ -653,7 +707,9 @@
     "Masked finch",
     "Chestnut-breasted mannikin",
     "Mannikin",
-    "Zebra finches"
+    "Zebra finches",
+    "Blue-faced parrot-finch",
+    "Parrot-finch"
    ],
    "tier": 3
   },
@@ -673,6 +729,9 @@
   },
   {
    "answer": "Apostlebird",
+   "aliases": [
+    "Lousy Jack"
+   ],
    "tier": 3
   },
   {
@@ -694,6 +753,9 @@
   },
   {
    "answer": "Dollarbird",
+   "aliases": [
+    "Oriental dollarbird"
+   ],
    "tier": 3
   },
   {
@@ -707,7 +769,10 @@
   {
    "answer": "Pitta",
    "aliases": [
-    "Noisy pitta"
+    "Noisy pitta",
+    "Rainbow pitta",
+    "Red-bellied pitta",
+    "Papuan pitta"
    ],
    "tier": 3
   },
@@ -725,7 +790,14 @@
     "Shining bronze cuckoo",
     "Horsfield's bronze cuckoo",
     "Pheasant coucal",
-    "Coucal"
+    "Coucal",
+    "Brush cuckoo",
+    "Oriental cuckoo",
+    "Black-eared cuckoo",
+    "Chestnut-breasted cuckoo",
+    "Little bronze cuckoo",
+    "Bronze-cuckoo",
+    "Rainbird"
    ],
    "tier": 3
   },
@@ -749,7 +821,19 @@
     "Pink robin",
     "Pale-yellow robin",
     "Jacky winter",
-    "Western yellow robin"
+    "Western yellow robin",
+    "Dusky robin",
+    "White-faced robin",
+    "Grey-headed robin",
+    "Mangrove robin",
+    "Lemon-bellied flyrobin",
+    "Lemon-bellied flycatcher",
+    "Southern scrub-robin",
+    "Northern scrub-robin",
+    "Scrub-robin",
+    "Buff-sided robin",
+    "White-browed robin",
+    "Yellow robin"
    ],
    "tier": 3
   },
@@ -759,7 +843,15 @@
     "Brown thornbill",
     "Yellow-rumped thornbill",
     "Striated thornbill",
-    "Weebill"
+    "Weebill",
+    "Yellow thornbill",
+    "Buff-rumped thornbill",
+    "Inland thornbill",
+    "Slender-billed thornbill",
+    "Chestnut-rumped thornbill",
+    "Mountain thornbill",
+    "Tasmanian thornbill",
+    "Western thornbill"
    ],
    "tier": 3
   },
@@ -767,7 +859,11 @@
    "answer": "Treecreeper",
    "aliases": [
     "White-throated treecreeper",
-    "Brown treecreeper"
+    "Brown treecreeper",
+    "Black-tailed treecreeper",
+    "Red-browed treecreeper",
+    "Rufous treecreeper",
+    "White-browed treecreeper"
    ],
    "tier": 3
   },
@@ -781,7 +877,11 @@
   {
    "answer": "Shrike-thrush",
    "aliases": [
-    "Grey shrike-thrush"
+    "Grey shrike-thrush",
+    "Bower's shrike-thrush",
+    "Sandstone shrike-thrush",
+    "Little shrike-thrush",
+    "Rufous shrike-thrush"
    ],
    "tier": 3
   },
@@ -791,7 +891,12 @@
     "Whistler",
     "Rufous whistler",
     "Gilbert's whistler",
-    "Crested bellbird"
+    "Crested bellbird",
+    "Olive whistler",
+    "Grey whistler",
+    "Red-lored whistler",
+    "Mangrove golden whistler",
+    "White-breasted whistler"
    ],
    "tier": 3
   },
@@ -806,7 +911,9 @@
   {
    "answer": "Emu-wren",
    "aliases": [
-    "Southern emu-wren"
+    "Southern emu-wren",
+    "Rufous-crowned emu-wren",
+    "Mallee emu-wren"
    ],
    "tier": 3
   },
@@ -815,7 +922,15 @@
    "aliases": [
     "Striated grasswren",
     "Black grasswren",
-    "Carpentarian grasswren"
+    "Carpentarian grasswren",
+    "Thick-billed grasswren",
+    "Eyrean grasswren",
+    "Kalkadoon grasswren",
+    "Short-tailed grasswren",
+    "White-throated grasswren",
+    "Dusky grasswren",
+    "Grey grasswren",
+    "Western grasswren"
    ],
    "tier": 3
   },
@@ -833,7 +948,10 @@
    "aliases": [
     "White-browed scrubwren",
     "Large-billed scrubwren",
-    "Yellow-throated scrubwren"
+    "Yellow-throated scrubwren",
+    "Atherton scrubwren",
+    "Tasmanian scrubwren",
+    "Tropical scrubwren"
    ],
    "tier": 3
   },
@@ -877,7 +995,19 @@
     "Albatrosses",
     "Shy albatross",
     "Black-browed albatross",
-    "Yellow-nosed albatross"
+    "Yellow-nosed albatross",
+    "Buller's albatross",
+    "Sooty albatross",
+    "Light-mantled albatross",
+    "Light-mantled sooty albatross",
+    "Royal albatross",
+    "Southern royal albatross",
+    "Antipodean albatross",
+    "Gibson's albatross",
+    "Indian yellow-nosed albatross",
+    "Campbell albatross",
+    "Grey-headed albatross",
+    "Salvin's albatross"
    ],
    "tier": 3
   },
@@ -888,7 +1018,11 @@
     "Short-tailed shearwater",
     "Wedge-tailed shearwater",
     "Flesh-footed shearwater",
-    "Fluttering shearwater"
+    "Fluttering shearwater",
+    "Hutton's shearwater",
+    "Little shearwater",
+    "Sooty shearwater",
+    "Streaked shearwater"
    ],
    "tier": 3
   },
@@ -899,7 +1033,8 @@
     "Australasian gannet",
     "Brown booby",
     "Masked booby",
-    "Red-footed booby"
+    "Red-footed booby",
+    "Abbott's booby"
    ],
    "tier": 3
   },
@@ -915,7 +1050,18 @@
     "Common noddy",
     "Bridled tern",
     "Gull-billed tern",
-    "Whiskered tern"
+    "Whiskered tern",
+    "White-winged black tern",
+    "Common tern",
+    "Roseate tern",
+    "Black-naped tern",
+    "Lesser crested tern",
+    "Black noddy",
+    "Lesser noddy",
+    "White tern",
+    "Antarctic tern",
+    "Arctic tern",
+    "Australian tern"
    ],
    "tier": 3
   },
@@ -923,7 +1069,8 @@
    "answer": "Frigatebird",
    "aliases": [
     "Great frigatebird",
-    "Lesser frigatebird"
+    "Lesser frigatebird",
+    "Christmas Island frigatebird"
    ],
    "tier": 4
   },
@@ -935,7 +1082,8 @@
     "Ringneck",
     "Australian ringneck",
     "Ring-necked parrot",
-    "Port Lincoln ringneck"
+    "Port Lincoln ringneck",
+    "Cloncurry parrot"
    ],
    "tier": 4
   },
@@ -959,6 +1107,10 @@
   },
   {
    "answer": "Ground parrot",
+   "aliases": [
+    "Western ground parrot",
+    "Eastern ground parrot"
+   ],
    "tier": 4
   },
   {
@@ -1013,7 +1165,9 @@
     "Brown cuckoo-dove",
     "White-headed pigeon",
     "Flock bronzewing",
-    "Brush bronzewing"
+    "Brush bronzewing",
+    "Christmas Island imperial pigeon",
+    "Spotted turtle-dove"
    ],
    "tier": 4
   },
@@ -1078,12 +1232,20 @@
    "answer": "Quail-thrush",
    "tier": 2,
    "aliases": [
-    "Spotted quail-thrush"
+    "Spotted quail-thrush",
+    "Chestnut quail-thrush",
+    "Cinnamon quail-thrush",
+    "Copperback quail-thrush",
+    "Nullarbor quail-thrush",
+    "Chestnut-breasted quail-thrush"
    ]
   },
   {
    "answer": "Wedgebill",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Chirruping wedgebill"
+   ]
   },
   {
    "answer": "Chiming wedgebill",
@@ -1101,14 +1263,18 @@
    "tier": 2,
    "aliases": [
     "Black-faced cuckooshrike",
-    "Blue jay"
+    "Blue jay",
+    "White-bellied cuckooshrike",
+    "Ground cuckooshrike",
+    "Barred cuckooshrike"
    ]
   },
   {
    "answer": "Triller",
    "tier": 2,
    "aliases": [
-    "White-winged triller"
+    "White-winged triller",
+    "Varied triller"
    ]
   },
   {
@@ -1122,7 +1288,10 @@
     "Woodswallows",
     "Dusky woodswallow",
     "White-breasted woodswallow",
-    "Masked woodswallow"
+    "Masked woodswallow",
+    "White-browed woodswallow",
+    "Black-faced woodswallow",
+    "Little woodswallow"
    ]
   },
   {
@@ -1147,7 +1316,12 @@
    "aliases": [
     "Spectacled monarch",
     "Black-faced monarch",
-    "Pied monarch"
+    "Pied monarch",
+    "Frill-necked monarch",
+    "White-eared monarch",
+    "Black-winged monarch",
+    "Boatbill",
+    "Yellow-breasted boatbill"
    ]
   },
   {
@@ -1173,7 +1347,10 @@
   },
   {
    "answer": "Yellow oriole",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Green oriole"
+   ]
   },
   {
    "answer": "Welcome swallow",
@@ -1240,7 +1417,11 @@
    "aliases": [
     "White-throated gerygone",
     "Brown gerygone",
-    "Mangrove gerygone"
+    "Mangrove gerygone",
+    "Western gerygone",
+    "Fairy gerygone",
+    "Large-billed gerygone",
+    "Green-backed gerygone"
    ]
   },
   {
@@ -1250,14 +1431,17 @@
     "Crimson chat",
     "Orange chat",
     "White-fronted chat",
-    "Gibberbird"
+    "Gibberbird",
+    "Yellow chat"
    ]
   },
   {
    "answer": "Whiteface",
    "tier": 2,
    "aliases": [
-    "Southern whiteface"
+    "Southern whiteface",
+    "Banded whiteface",
+    "Chestnut-breasted whiteface"
    ]
   },
   {
@@ -1280,7 +1464,9 @@
    "answer": "Field wren",
    "tier": 2,
    "aliases": [
-    "Striated fieldwren"
+    "Striated fieldwren",
+    "Rufous fieldwren",
+    "Western fieldwren"
    ]
   },
   {
@@ -1394,7 +1580,12 @@
     "Stubble quail",
     "King quail",
     "Button-quail",
-    "Painted button-quail"
+    "Painted button-quail",
+    "Red-chested button-quail",
+    "Little button-quail",
+    "Red-backed button-quail",
+    "Chestnut-backed button-quail",
+    "Black-breasted button-quail"
    ]
   },
   {
@@ -1405,7 +1596,8 @@
    "answer": "Pratincole",
    "tier": 2,
    "aliases": [
-    "Australian pratincole"
+    "Australian pratincole",
+    "Oriental pratincole"
    ]
   },
   {
@@ -1413,7 +1605,17 @@
    "tier": 2,
    "aliases": [
     "Sharp-tailed sandpiper",
-    "Curlew sandpiper"
+    "Curlew sandpiper",
+    "Marsh sandpiper",
+    "Terek sandpiper",
+    "Wood sandpiper",
+    "Common sandpiper",
+    "Pectoral sandpiper",
+    "Broad-billed sandpiper",
+    "Sanderling",
+    "Grey-tailed tattler",
+    "Tattler",
+    "Wandering tattler"
    ]
   },
   {
@@ -1436,7 +1638,10 @@
   },
   {
    "answer": "Greenshank",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Common greenshank"
+   ]
   },
   {
    "answer": "Ruddy turnstone",
@@ -1486,13 +1691,19 @@
   },
   {
    "answer": "Painted-snipe",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Australian painted-snipe"
+   ]
   },
   {
    "answer": "Storm petrel",
    "tier": 2,
    "aliases": [
-    "Storm-petrels"
+    "Storm-petrels",
+    "White-faced storm petrel",
+    "Wilson's storm petrel",
+    "White-bellied storm petrel"
    ]
   },
   {
@@ -1513,7 +1724,8 @@
    "answer": "Giant petrel",
    "tier": 2,
    "aliases": [
-    "Southern giant petrel"
+    "Southern giant petrel",
+    "Northern giant petrel"
    ]
   },
   {
@@ -1525,7 +1737,9 @@
    "tier": 2,
    "aliases": [
     "Red-tailed tropicbird",
-    "White-tailed tropicbird"
+    "White-tailed tropicbird",
+    "Golden bosunbird",
+    "Bosunbird"
    ]
   },
   {
@@ -1775,6 +1989,166 @@
    "aliases": [
     "Feral ostrich"
    ]
+  },
+  {
+   "answer": "Petrel",
+   "tier": 3,
+   "aliases": [
+    "Petrels",
+    "Providence petrel",
+    "Gould's petrel",
+    "Black-winged petrel",
+    "Kermadec petrel",
+    "Herald petrel",
+    "Great-winged petrel",
+    "Grey-faced petrel",
+    "White-headed petrel",
+    "Soft-plumaged petrel",
+    "Mottled petrel",
+    "Tahiti petrel"
+   ]
+  },
+  {
+   "answer": "Fulmar",
+   "tier": 3,
+   "aliases": [
+    "Southern fulmar",
+    "Antarctic fulmar"
+   ]
+  },
+  {
+   "answer": "Emperor penguin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It lives in the Australian Antarctic Territory, which counts on a map if not on a beach. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Adelie penguin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "It lives in the Australian Antarctic Territory, which counts on a map if not on a beach. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Skua",
+   "tier": 3,
+   "aliases": [
+    "Brown skua",
+    "Subantarctic skua",
+    "South polar skua"
+   ]
+  },
+  {
+   "answer": "Jaeger",
+   "tier": 3,
+   "aliases": [
+    "Arctic jaeger",
+    "Pomarine jaeger",
+    "Long-tailed jaeger"
+   ]
+  },
+  {
+   "answer": "Lord Howe woodhen",
+   "aliases": [
+    "Woodhen",
+    "Lord Howe Island woodhen"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Norfolk Island green parrot",
+   "aliases": [
+    "Norfolk parakeet",
+    "Tasman parakeet",
+    "Norfolk Island parakeet"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "King Island emu",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Gone since the 1800s, soon after settlers arrived, so it lives here no longer. The deep keeps its bones."
+    }
+   ]
+  },
+  {
+   "answer": "Kangaroo Island emu",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Gone since the 1800s, soon after settlers arrived, so it lives here no longer. The deep keeps its bones."
+    }
+   ]
+  },
+  {
+   "answer": "Tasmanian emu",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Gone since the 1800s, soon after settlers arrived, so it lives here no longer. The deep keeps its bones."
+    }
+   ]
+  },
+  {
+   "answer": "Dwarf emu",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Gone since the 1800s, soon after settlers arrived, so it lives here no longer. The deep keeps its bones."
+    }
+   ]
+  },
+  {
+   "answer": "Dromornis",
+   "tier": 5,
+   "aliases": [
+    "Stirton's thunder bird"
+   ],
+   "lenient": [
+    {
+     "line": "A giant flightless bird of ancient Australia, gone for tens of thousands of years at least. The deep remembers it."
+    }
+   ]
+  },
+  {
+   "answer": "Genyornis",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "A giant flightless bird of ancient Australia, gone for tens of thousands of years at least. The deep remembers it."
+    }
+   ]
+  },
+  {
+   "answer": "Mihirung",
+   "tier": 5,
+   "aliases": [
+    "Mihirungs"
+   ],
+   "lenient": [
+    {
+     "line": "A giant flightless bird of ancient Australia, gone for tens of thousands of years at least. The deep remembers it."
+    }
+   ]
+  },
+  {
+   "answer": "Bullockornis",
+   "tier": 5,
+   "aliases": [
+    "Demon duck of doom"
+   ],
+   "lenient": [
+    {
+     "line": "A giant flightless bird of ancient Australia, gone for tens of thousands of years at least. The deep remembers it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1800,7 +2174,26 @@
     "Toucan",
     "Flamingo",
     "Puffin",
-    "Robin redbreast"
+    "Robin redbreast",
+    "Hummingbird",
+    "Cardinal",
+    "Roadrunner",
+    "Condor",
+    "Vulture",
+    "Woodpecker",
+    "Macaw",
+    "Nightingale",
+    "Golden eagle",
+    "Bluebird",
+    "Blue tit",
+    "Great tit",
+    "Chickadee",
+    "Mockingbird",
+    "Harpy eagle",
+    "Secretary bird",
+    "Shoebill",
+    "Weka",
+    "Moa"
    ],
    "reason": "A real bird, but not one that lives in Australia."
   }

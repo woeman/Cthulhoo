@@ -4,20 +4,20 @@ category: culture
 flavor: For real life? A blue heeler pup from Brisbane, bobbing in the shallows. Even the deep watches it.
 rules: Any character from the Australian cartoon Bluey, by name or as the family calls them.
 ---
-1 Bluey | Bluey Heeler | Bluey Christine Heeler
-1 Bingo | Bingo Heeler
-1 Bandit | Bandit Heeler | Dad | Bluey's dad | Bluey's dad Bandit | Dad Heeler
-1 Chilli | Chilli Heeler | Chili | Mum | Bluey's mum | Chilly | Bluey's mum Chilli | Mum Heeler
-1 Muffin | Muffin Heeler
-1 Socks | Socks Heeler
+1 Bluey | Bluey Heeler | Bluey Christine Heeler | Bingo's sister | Bingo's big sister
+1 Bingo | Bingo Heeler | Bluey's sister | Bluey's little sister
+1 Bandit | Bandit Heeler | Dad | Bluey's dad | Bluey's dad Bandit | Dad Heeler | Daddy | Bluey and Bingo's dad
+1 Chilli | Chilli Heeler | Chili | Mum | Bluey's mum | Chilly | Bluey's mum Chilli | Mum Heeler | Mummy | Chilli Cradock | Bluey and Bingo's mum
+1 Muffin | Muffin Heeler | Cousin Muffin
+1 Socks | Socks Heeler | Cousin Socks
 1 Stripe | Stripe Heeler | Uncle Stripe
 1 Trixie | Trixie Heeler | Aunt Trixie | Auntie Trixie
-2 Nana | Chris | Chris Heeler | Nana Heeler | Bluey's nana | Nana Chris
+2 Nana | Chris | Chris Heeler | Nana Heeler | Bluey's nana | Nana Chris | Nan | Nanna
 2 Bob | Grandad Bob | Bob Heeler
-2 Mort | Grandad Mort | Grandad | Grandpa
-2 Rad | Uncle Rad | Rad Heeler
+2 Mort | Grandad Mort | Grandad | Grandpa | Mort Cradock | Grandad Mort Cradock
+2 Rad | Uncle Rad | Rad Heeler | Radley | Uncle Radley | Radley Heeler
 2 Frisky | Aunt Frisky | Auntie Frisky
-2 Brandy | Aunt Brandy | Auntie Brandy
+2 Brandy | Aunt Brandy | Auntie Brandy | Brandy Cradock
 2 Chloe
 2 Mackenzie
 2 Rusty
@@ -49,3 +49,7 @@ rules: Any character from the Australian cartoon Bluey, by name or as the family
 x Dog | Dogs | Heeler | Heelers | Blue heeler | Cattle dog | Puppy | Pup | Kid | Kids | Cartoon | Bluey's friend :: Which character? The deep wants a name.
 x Keepy Uppy | Sleepytime | The Sign | Cricket | Hammerbarn | Magic Xylophone | Shadowlands | Duck Cake | Baby Race | Grannies episode :: An episode or a place, not a character. Who's in it?
 # Widened 29 Nov 2026
+# Widened 4 Dec 2026 (N38)
+x Bin Night | Camping | Pass the Parcel | Rain | Bike | Takeaway | Hospital | Sticky Gecko | Dance Mode | The Creek | Flat Pack | Onesies | Born Yesterday | Ghostbasket | Fairytale | Housework | Stickbird | Daddy Putdown :: An episode, not a character. Who's in it?
+x Joe Brumm | Ludo Studio | Melanie Zanetti | Dave McCormack :: Someone who makes Bluey, not a character in it.
+x Peppa Pig | Peppa | George Pig | Daniel Tiger | Paw Patrol | Ryder | Marshall | Skye | Spot the Dog :: From another cartoon, not Bluey.

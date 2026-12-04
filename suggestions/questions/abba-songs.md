@@ -6,32 +6,32 @@ Rules: Any song recorded by ABBA, by its title.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (109 answers)
+## Accepted now (116 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (9)
 
 - Dancing Queen — Dancin Queen | Dansing Queen | You Are the Dancing Queen
-- Mamma Mia — Mama Mia | Mamma Mia Here I Go Again
+- Mamma Mia — Mama Mia | Mamma Mia Here I Go Again | Here We Go Again | Mamma Mia Here We Go Again
 - Waterloo — Waterlooo
 - Fernando
 - Take a Chance on Me — Take a Chance | Take a Chance on Me Baby
 - Super Trouper — Super Trooper
 - The Winner Takes It All — Winner Takes All | Winner Takes It
-- Gimme! Gimme! Gimme! — Gimme Gimme Gimme (A Man After Midnight) | A Man After Midnight | Gimme Gimme | Gimmie Gimmie Gimmie | Gimmie Gimmie | Gimme | A Man After Midnight Gimme
-- Money, Money, Money — Money Money | Money Money Money Must Be Funny
+- Gimme! Gimme! Gimme! — Gimme Gimme Gimme (A Man After Midnight) | A Man After Midnight | Gimme Gimme | Gimmie Gimmie Gimmie | Gimmie Gimmie | Gimme | A Man After Midnight Gimme | ¡Dame! ¡Dame! ¡Dame!
+- Money, Money, Money — Money Money | Money Money Money Must Be Funny | Money
 
 ### Tier 2: common (21)
 
-- Knowing Me, Knowing You — Knowing Me | Knowing Me Knowing You Aha
+- Knowing Me, Knowing You — Knowing Me | Knowing Me Knowing You Aha | Conociéndome, conociéndote
 - SOS
 - Chiquitita — Chiquitta | Chicquitita | Chiquitia | Chiqitita | Chiquititta | Chiquitata
-- Thank You for the Music — Thank You for Music | Thanks for the Music
+- Thank You for the Music — Thank You for Music | Thanks for the Music | Gracias por la música
 - Voulez-Vous — Voulez Vouz | Voulez-vous Aha
 - Does Your Mother Know
 - Lay All Your Love on Me — Lay Your Love on Me | Lay All Your Love
-- I Have a Dream — I Have a Dream a Song to Sing
+- I Have a Dream — I Have a Dream a Song to Sing | Estoy soñando
 - Honey, Honey — Honey Honey How He Thrills Me
 - Ring Ring
 - One of Us
@@ -44,7 +44,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hasta Mañana — Hasta Manyana
 - Head over Heels
 - The Day Before You Came — Day Before You Come
-- Happy New Year
+- Happy New Year — Felicidad
 
 ### Tier 3: known to fans (31)
 
@@ -63,7 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lovelight
 - Cassandra
 - The Piper
-- Move On
+- Move On — Al andar
 - People Need Love
 - Lovers (Live a Little Longer) — Lovers
 - I Still Have Faith in You
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Way Old Friends Do
 - Hole in Your Soul
 
-### Tier 4: obscure (31)
+### Tier 4: obscure (37)
 
 - Tropical Loveland
 - Intermezzo No. 1 — Intermezzo
@@ -113,8 +113,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Get on the Carousel
 - You Owe Me One
 - Happy Hawaii
+- One Man, One Woman
+- I Let the Music Speak
+- My Mama Said
+- Me and Bobby and Bobby's Brother
+- The Girl with the Golden Hair
+- I'm a Marionette
 
-### Tier 5: expert (16)
+### Tier 5: expert (17)
 
 - Merry-Go-Round
 - Rock 'n Roll Band
@@ -132,14 +138,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dream World
 - I Am the City
 - Just Like That
+- Hung Up
 
 ### Tier 6: rare jackpots (1)
 
 - Hej gamle man — Hello Old Man
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - ABBA | Agnetha | Björn | Benny | Anni-Frid | Frida | Eurovision | Disco — "The band or a member, not a song. Which song?"
-- Stayin' Alive | Staying Alive | I Will Survive | Y.M.C.A. | Le Freak | Waterloo Sunset | Hey Jude | Bohemian Rhapsody — "A good song, but not ABBA's."
+- Stayin' Alive | Staying Alive | I Will Survive | Y.M.C.A. | Le Freak | Waterloo Sunset | Hey Jude | Bohemian Rhapsody | Dancing on My Own | Euphoria | The Final Countdown | It Must Have Been Love | Listen to Your Heart | Barbie Girl | Macarena | Rasputin | Daddy Cool | Ma Baker | September | Celebration | Don't Stop Me Now | Material Girl — "A good song, but not ABBA's."
+- One Night in Bangkok | I Know Him So Well | The Heat Is On | I Know There's Something Going On | Chess — "Made by an ABBA member, but not an ABBA record."
+- ABBA Gold | Gold | Voyage | The Album | ABBA Voyage | ABBAtars — "An album or a show, not a song."

@@ -18,7 +18,10 @@
     "I Have a Dream",
     "March on Washington for Jobs and Freedom",
     "1963 March on Washington",
-    "Great March on Washington"
+    "Great March on Washington",
+    "Martin Luther King",
+    "Martin Luther King Jr",
+    "MLK"
    ],
    "tier": 1
   },
@@ -30,7 +33,9 @@
     "Dandi",
     "Gandhi's Salt March",
     "Gandhi salt march",
-    "Dandi Salt March"
+    "Dandi Salt March",
+    "Gandhi",
+    "Mahatma Gandhi"
    ],
    "tier": 1
   },
@@ -96,7 +101,8 @@
    "aliases": [
     "Wave Hill",
     "Gurindji strike",
-    "Gurindji walk-off"
+    "Gurindji walk-off",
+    "Vincent Lingiari"
    ],
    "tier": 2
   },
@@ -136,7 +142,8 @@
     "No Dams",
     "Franklin Dam protest",
     "Save the Franklin",
-    "Franklin Dam blockade"
+    "Franklin Dam blockade",
+    "Bob Brown"
    ],
    "tier": 2
   },
@@ -156,7 +163,9 @@
     "Suffragettes",
     "Suffrage movement",
     "Women's March 1913",
-    "Woman Suffrage Procession"
+    "Woman Suffrage Procession",
+    "Emmeline Pankhurst",
+    "Pankhurst"
    ],
    "tier": 2,
    "lenient": [
@@ -226,7 +235,10 @@
     "School strike",
     "Global Climate Strike",
     "School Strike 4 Climate",
-    "People's Climate March"
+    "People's Climate March",
+    "Greta Thunberg",
+    "Greta's school strike",
+    "Greta"
    ],
    "tier": 2
   },
@@ -336,7 +348,8 @@
    "aliases": [
     "Solidarność",
     "Gdansk shipyard strike",
-    "Lenin Shipyard strike"
+    "Lenin Shipyard strike",
+    "Lech Walesa"
    ],
    "tier": 2
   },
@@ -551,7 +564,8 @@
    "aliases": [
     "Grape strike",
     "Grape boycott",
-    "United Farm Workers boycott"
+    "United Farm Workers boycott",
+    "Cesar Chavez"
    ],
    "tier": 2
   },
@@ -779,7 +793,8 @@
     "Builders Labourers Federation",
     "BLF green bans",
     "The Rocks green ban",
-    "Kelly's Bush"
+    "Kelly's Bush",
+    "Jack Mundey"
    ],
    "tier": 2
   },
@@ -1148,7 +1163,9 @@
    "tier": 2,
    "aliases": [
     "1968 Democratic Convention protests",
-    "Chicago Seven"
+    "Chicago Seven",
+    "1968 Democratic National Convention protests",
+    "DNC protests 1968"
    ]
   },
   {
@@ -1268,7 +1285,9 @@
    "answer": "Freedom Convoy",
    "tier": 2,
    "aliases": [
-    "Convoy protest"
+    "Convoy protest",
+    "Trucker convoy",
+    "Truckers convoy"
    ]
   },
   {
@@ -1584,7 +1603,8 @@
    "tier": 2,
    "aliases": [
     "Indian farmers' protest",
-    "Farmers protest"
+    "Farmers protest",
+    "Kisan andolan"
    ]
   },
   {
@@ -1730,6 +1750,327 @@
    "aliases": [
     "February Revolution"
    ]
+  },
+  {
+   "answer": "Black Power salute",
+   "aliases": [
+    "1968 Olympics salute",
+    "Olympic Black Power salute",
+    "Tommie Smith and John Carlos",
+    "Tommie Smith",
+    "John Carlos",
+    "Peter Norman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Take a knee",
+   "aliases": [
+    "Taking the knee",
+    "Kneeling protest",
+    "Colin Kaepernick",
+    "Kaepernick",
+    "Anthem protests"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bed-in",
+   "aliases": [
+    "Bed-in for Peace",
+    "Bed-ins",
+    "John and Yoko bed-in"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cedar Revolution",
+   "tier": 3
+  },
+  {
+   "answer": "Bulldozer Revolution",
+   "tier": 3,
+   "aliases": [
+    "Otpor"
+   ]
+  },
+  {
+   "answer": "White Paper protests",
+   "tier": 3,
+   "aliases": [
+    "A4 protests",
+    "A4 movement",
+    "Blank paper protests"
+   ]
+  },
+  {
+   "answer": "Anpo protests",
+   "tier": 3,
+   "aliases": [
+    "Anpo"
+   ]
+  },
+  {
+   "answer": "Sanrizuka struggle",
+   "tier": 3,
+   "aliases": [
+    "Narita Airport protests"
+   ]
+  },
+  {
+   "answer": "Shahbag protests",
+   "tier": 3,
+   "aliases": [
+    "Shahbag"
+   ]
+  },
+  {
+   "answer": "July Revolution",
+   "tier": 3,
+   "aliases": [
+    "Bangladesh quota protests"
+   ]
+  },
+  {
+   "answer": "Rosenstrasse protest",
+   "tier": 3,
+   "aliases": [
+    "Rosenstrasse"
+   ]
+  },
+  {
+   "answer": "February strike",
+   "tier": 3,
+   "aliases": [
+    "February strike 1941"
+   ]
+  },
+  {
+   "answer": "White Rose",
+   "tier": 3,
+   "aliases": [
+    "White Rose resistance"
+   ]
+  },
+  {
+   "answer": "Battle of the Beanfield",
+   "tier": 3
+  },
+  {
+   "answer": "Twyford Down",
+   "tier": 3
+  },
+  {
+   "answer": "Newbury bypass protest",
+   "tier": 3,
+   "aliases": [
+    "Newbury bypass"
+   ]
+  },
+  {
+   "answer": "Countryside Alliance march",
+   "tier": 3,
+   "aliases": [
+    "Liberty and Livelihood march"
+   ]
+  },
+  {
+   "answer": "Paris Commune",
+   "tier": 3
+  },
+  {
+   "answer": "June Rebellion",
+   "tier": 3,
+   "aliases": [
+    "Paris Uprising of 1832"
+   ]
+  },
+  {
+   "answer": "Coxey's Army",
+   "tier": 3
+  },
+  {
+   "answer": "Seattle General Strike",
+   "tier": 3
+  },
+  {
+   "answer": "PATCO strike",
+   "tier": 3,
+   "aliases": [
+    "Air traffic controllers strike"
+   ]
+  },
+  {
+   "answer": "Writers' strike",
+   "tier": 3,
+   "aliases": [
+    "WGA strike",
+    "2023 writers' strike",
+    "Hollywood strikes",
+    "SAG-AFTRA strike"
+   ]
+  },
+  {
+   "answer": "UAW strike",
+   "tier": 3,
+   "aliases": [
+    "Stand Up Strike"
+   ]
+  },
+  {
+   "answer": "Red for Ed",
+   "tier": 3,
+   "aliases": [
+    "Teachers' strike"
+   ]
+  },
+  {
+   "answer": "Days of Rage",
+   "tier": 3
+  },
+  {
+   "answer": "Compton's Cafeteria riot",
+   "tier": 3
+  },
+  {
+   "answer": "White Night riots",
+   "tier": 3
+  },
+  {
+   "answer": "ACT UP",
+   "tier": 3,
+   "aliases": [
+    "Die-in"
+   ]
+  },
+  {
+   "answer": "March for Science",
+   "tier": 3
+  },
+  {
+   "answer": "March for Life",
+   "tier": 3
+  },
+  {
+   "answer": "Day Without Immigrants",
+   "tier": 3,
+   "aliases": [
+    "A Day Without a Woman"
+   ]
+  },
+  {
+   "answer": "Tesla Takedown",
+   "tier": 3
+  },
+  {
+   "answer": "Mau Mau uprising",
+   "tier": 3,
+   "aliases": [
+    "Mau Mau"
+   ]
+  },
+  {
+   "answer": "Aba Women's War",
+   "tier": 3,
+   "aliases": [
+    "Women's War 1929"
+   ]
+  },
+  {
+   "answer": "Women's March 1956",
+   "tier": 3,
+   "aliases": [
+    "Pretoria women's march"
+   ]
+  },
+  {
+   "answer": "Fees Must Fall",
+   "tier": 3,
+   "aliases": [
+    "Rhodes Must Fall"
+   ]
+  },
+  {
+   "answer": "End SARS",
+   "tier": 3
+  },
+  {
+   "answer": "Bring Back Our Girls",
+   "tier": 3
+  },
+  {
+   "answer": "1988 Bicentennial protest",
+   "tier": 3,
+   "aliases": [
+    "Bicentennial protest",
+    "Invasion Day 1988"
+   ]
+  },
+  {
+   "answer": "The Long Walk",
+   "tier": 3
+  },
+  {
+   "answer": "Your Rights at Work",
+   "tier": 3,
+   "aliases": [
+    "WorkChoices protests"
+   ]
+  },
+  {
+   "answer": "Dalfram dispute",
+   "tier": 3,
+   "aliases": [
+    "Pig Iron Bob"
+   ]
+  },
+  {
+   "answer": "Anti-conscription campaign",
+   "tier": 3,
+   "aliases": [
+    "Conscription referendums"
+   ]
+  },
+  {
+   "answer": "Greenpeace",
+   "aliases": [
+    "Rainbow Warrior",
+    "Sea Shepherd"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A group more than one protest, but it has never stopped protesting. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Lady Godiva",
+   "aliases": [
+    "Godiva"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Legend says she rode naked through Coventry against her husband's taxes. The deep counts the ride."
+    }
+   ]
+  },
+  {
+   "answer": "Lysistrata",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A play, not a real strike, but the most famous refusal in Greek comedy. The deep lets it pass."
+    }
+   ]
+  },
+  {
+   "answer": "Pussy Riot",
+   "aliases": [
+    "Punk prayer"
+   ],
+   "tier": 3
   }
  ],
  "traps": [

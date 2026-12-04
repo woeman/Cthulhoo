@@ -9,14 +9,18 @@
    "answer": "Bluey",
    "aliases": [
     "Bluey Heeler",
-    "Bluey Christine Heeler"
+    "Bluey Christine Heeler",
+    "Bingo's sister",
+    "Bingo's big sister"
    ],
    "tier": 1
   },
   {
    "answer": "Bingo",
    "aliases": [
-    "Bingo Heeler"
+    "Bingo Heeler",
+    "Bluey's sister",
+    "Bluey's little sister"
    ],
    "tier": 1
   },
@@ -27,7 +31,9 @@
     "Dad",
     "Bluey's dad",
     "Bluey's dad Bandit",
-    "Dad Heeler"
+    "Dad Heeler",
+    "Daddy",
+    "Bluey and Bingo's dad"
    ],
    "tier": 1
   },
@@ -40,21 +46,26 @@
     "Bluey's mum",
     "Chilly",
     "Bluey's mum Chilli",
-    "Mum Heeler"
+    "Mum Heeler",
+    "Mummy",
+    "Chilli Cradock",
+    "Bluey and Bingo's mum"
    ],
    "tier": 1
   },
   {
    "answer": "Muffin",
    "aliases": [
-    "Muffin Heeler"
+    "Muffin Heeler",
+    "Cousin Muffin"
    ],
    "tier": 1
   },
   {
    "answer": "Socks",
    "aliases": [
-    "Socks Heeler"
+    "Socks Heeler",
+    "Cousin Socks"
    ],
    "tier": 1
   },
@@ -82,7 +93,9 @@
     "Chris Heeler",
     "Nana Heeler",
     "Bluey's nana",
-    "Nana Chris"
+    "Nana Chris",
+    "Nan",
+    "Nanna"
    ],
    "tier": 2
   },
@@ -99,7 +112,9 @@
    "aliases": [
     "Grandad Mort",
     "Grandad",
-    "Grandpa"
+    "Grandpa",
+    "Mort Cradock",
+    "Grandad Mort Cradock"
    ],
    "tier": 2
   },
@@ -107,7 +122,10 @@
    "answer": "Rad",
    "aliases": [
     "Uncle Rad",
-    "Rad Heeler"
+    "Rad Heeler",
+    "Radley",
+    "Uncle Radley",
+    "Radley Heeler"
    ],
    "tier": 2
   },
@@ -123,7 +141,8 @@
    "answer": "Brandy",
    "aliases": [
     "Aunt Brandy",
-    "Auntie Brandy"
+    "Auntie Brandy",
+    "Brandy Cradock"
    ],
    "tier": 2
   },
@@ -333,6 +352,52 @@
     "Grannies episode"
    ],
    "reason": "An episode or a place, not a character. Who's in it?"
+  },
+  {
+   "answer": "Bin Night",
+   "aliases": [
+    "Camping",
+    "Pass the Parcel",
+    "Rain",
+    "Bike",
+    "Takeaway",
+    "Hospital",
+    "Sticky Gecko",
+    "Dance Mode",
+    "The Creek",
+    "Flat Pack",
+    "Onesies",
+    "Born Yesterday",
+    "Ghostbasket",
+    "Fairytale",
+    "Housework",
+    "Stickbird",
+    "Daddy Putdown"
+   ],
+   "reason": "An episode, not a character. Who's in it?"
+  },
+  {
+   "answer": "Joe Brumm",
+   "aliases": [
+    "Ludo Studio",
+    "Melanie Zanetti",
+    "Dave McCormack"
+   ],
+   "reason": "Someone who makes Bluey, not a character in it."
+  },
+  {
+   "answer": "Peppa Pig",
+   "aliases": [
+    "Peppa",
+    "George Pig",
+    "Daniel Tiger",
+    "Paw Patrol",
+    "Ryder",
+    "Marshall",
+    "Skye",
+    "Spot the Dog"
+   ],
+   "reason": "From another cartoon, not Bluey."
   }
  ],
  "section": "Brands"
