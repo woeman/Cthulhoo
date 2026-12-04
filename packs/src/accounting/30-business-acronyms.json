@@ -122,7 +122,8 @@
    "aliases": [
     "Initial public offering",
     "Float",
-    "Initial public offer"
+    "Initial public offer",
+    "IPO'd"
    ],
    "tier": 2
   },
@@ -278,7 +279,8 @@
   {
    "answer": "R&D",
    "aliases": [
-    "Research and development"
+    "Research and development",
+    "RnD"
    ],
    "tier": 3
   },
@@ -318,7 +320,9 @@
    "answer": "P/E",
    "aliases": [
     "PE ratio",
-    "Price to earnings"
+    "Price to earnings",
+    "PE fund",
+    "PE firm"
    ],
    "tier": 3
   },
@@ -687,7 +691,10 @@
   },
   {
    "answer": "OHS",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "OH&S"
+   ]
   },
   {
    "answer": "WHS",
@@ -2615,6 +2622,932 @@
      "line": "Not strictly business, but it lives in every office inbox. The deep allows it."
     }
    ]
+  },
+  {
+   "answer": "SCM",
+   "tier": 3,
+   "aliases": [
+    "Supply chain management"
+   ]
+  },
+  {
+   "answer": "MBO",
+   "tier": 3,
+   "aliases": [
+    "Management by objectives",
+    "Management buyout"
+   ]
+  },
+  {
+   "answer": "GNP",
+   "tier": 3,
+   "aliases": [
+    "Gross national product"
+   ]
+  },
+  {
+   "answer": "PPI",
+   "tier": 3,
+   "aliases": [
+    "Producer price index"
+   ]
+  },
+  {
+   "answer": "EGM",
+   "tier": 3,
+   "aliases": [
+    "Extraordinary general meeting"
+   ]
+  },
+  {
+   "answer": "BOD",
+   "tier": 3,
+   "aliases": [
+    "Board of directors"
+   ]
+  },
+  {
+   "answer": "CLV",
+   "tier": 3,
+   "aliases": [
+    "CLTV",
+    "Customer lifetime value"
+   ]
+  },
+  {
+   "answer": "CSAT",
+   "tier": 3,
+   "aliases": [
+    "Customer satisfaction score"
+   ]
+  },
+  {
+   "answer": "CES",
+   "tier": 3,
+   "aliases": [
+    "Customer effort score"
+   ]
+  },
+  {
+   "answer": "MAU",
+   "tier": 3,
+   "aliases": [
+    "Monthly active users"
+   ]
+  },
+  {
+   "answer": "DAU",
+   "tier": 3,
+   "aliases": [
+    "Daily active users"
+   ]
+  },
+  {
+   "answer": "ARPU",
+   "tier": 3,
+   "aliases": [
+    "Average revenue per user"
+   ]
+  },
+  {
+   "answer": "AOV",
+   "tier": 3,
+   "aliases": [
+    "Average order value"
+   ]
+  },
+  {
+   "answer": "CTR",
+   "tier": 3,
+   "aliases": [
+    "Click-through rate"
+   ]
+  },
+  {
+   "answer": "CPC",
+   "tier": 3,
+   "aliases": [
+    "Cost per click"
+   ]
+  },
+  {
+   "answer": "CPM",
+   "tier": 3,
+   "aliases": [
+    "Cost per mille",
+    "Critical path method"
+   ]
+  },
+  {
+   "answer": "CPL",
+   "tier": 3,
+   "aliases": [
+    "Cost per lead"
+   ]
+  },
+  {
+   "answer": "SEM",
+   "tier": 3,
+   "aliases": [
+    "Search engine marketing"
+   ]
+  },
+  {
+   "answer": "SMM",
+   "tier": 3,
+   "aliases": [
+    "Social media marketing"
+   ]
+  },
+  {
+   "answer": "UGC",
+   "tier": 3,
+   "aliases": [
+    "User-generated content"
+   ]
+  },
+  {
+   "answer": "UVP",
+   "tier": 3,
+   "aliases": [
+    "Unique value proposition"
+   ]
+  },
+  {
+   "answer": "PEST",
+   "tier": 3,
+   "aliases": [
+    "PEST analysis"
+   ]
+  },
+  {
+   "answer": "PESTLE",
+   "tier": 3,
+   "aliases": [
+    "PESTEL",
+    "PESTLE analysis"
+   ]
+  },
+  {
+   "answer": "BPO",
+   "tier": 3,
+   "aliases": [
+    "Business process outsourcing"
+   ]
+  },
+  {
+   "answer": "KPO",
+   "tier": 3,
+   "aliases": [
+    "Knowledge process outsourcing"
+   ]
+  },
+  {
+   "answer": "TQM",
+   "tier": 3,
+   "aliases": [
+    "Total quality management"
+   ]
+  },
+  {
+   "answer": "ISO",
+   "tier": 3,
+   "aliases": [
+    "ISO 9001"
+   ]
+  },
+  {
+   "answer": "BBA",
+   "tier": 3,
+   "aliases": [
+    "Bachelor of Business Administration"
+   ]
+  },
+  {
+   "answer": "FTC",
+   "tier": 3,
+   "aliases": [
+    "Federal Trade Commission"
+   ]
+  },
+  {
+   "answer": "IRS",
+   "tier": 3,
+   "aliases": [
+    "Internal Revenue Service"
+   ]
+  },
+  {
+   "answer": "HMRC",
+   "tier": 3
+  },
+  {
+   "answer": "ECB",
+   "tier": 3,
+   "aliases": [
+    "European Central Bank"
+   ]
+  },
+  {
+   "answer": "Fed",
+   "tier": 3,
+   "aliases": [
+    "Federal Reserve"
+   ]
+  },
+  {
+   "answer": "IMF",
+   "tier": 3,
+   "aliases": [
+    "International Monetary Fund"
+   ]
+  },
+  {
+   "answer": "WTO",
+   "tier": 3,
+   "aliases": [
+    "World Trade Organization"
+   ]
+  },
+  {
+   "answer": "OECD",
+   "tier": 3
+  },
+  {
+   "answer": "OPEC",
+   "tier": 3
+  },
+  {
+   "answer": "DBA",
+   "tier": 3,
+   "aliases": [
+    "Doing business as"
+   ]
+  },
+  {
+   "answer": "APR",
+   "tier": 3,
+   "aliases": [
+    "Annual percentage rate"
+   ]
+  },
+  {
+   "answer": "APY",
+   "tier": 3,
+   "aliases": [
+    "Annual percentage yield"
+   ]
+  },
+  {
+   "answer": "LVR",
+   "tier": 3,
+   "aliases": [
+    "Loan to value ratio"
+   ]
+  },
+  {
+   "answer": "LMI",
+   "tier": 3,
+   "aliases": [
+    "Lenders mortgage insurance"
+   ]
+  },
+  {
+   "answer": "HELOC",
+   "tier": 3
+  },
+  {
+   "answer": "CTF",
+   "tier": 3,
+   "aliases": [
+    "Counter-terrorism financing"
+   ]
+  },
+  {
+   "answer": "PCI",
+   "tier": 3,
+   "aliases": [
+    "PCI DSS"
+   ]
+  },
+  {
+   "answer": "HIPAA",
+   "tier": 3
+  },
+  {
+   "answer": "FATCA",
+   "tier": 3
+  },
+  {
+   "answer": "BI",
+   "tier": 3,
+   "aliases": [
+    "Business intelligence"
+   ]
+  },
+  {
+   "answer": "FIFO",
+   "tier": 3,
+   "aliases": [
+    "First in first out"
+   ]
+  },
+  {
+   "answer": "LIFO",
+   "tier": 3,
+   "aliases": [
+    "Last in first out"
+   ]
+  },
+  {
+   "answer": "BOM",
+   "tier": 3,
+   "aliases": [
+    "Bill of materials"
+   ]
+  },
+  {
+   "answer": "GRN",
+   "tier": 3,
+   "aliases": [
+    "Goods received note"
+   ]
+  },
+  {
+   "answer": "UAT",
+   "tier": 3,
+   "aliases": [
+    "User acceptance testing"
+   ]
+  },
+  {
+   "answer": "SDLC",
+   "tier": 3
+  },
+  {
+   "answer": "PMP",
+   "tier": 3
+  },
+  {
+   "answer": "PRINCE2",
+   "tier": 3
+  },
+  {
+   "answer": "WBS",
+   "tier": 3,
+   "aliases": [
+    "Work breakdown structure"
+   ]
+  },
+  {
+   "answer": "RACI",
+   "tier": 3,
+   "aliases": [
+    "RACI matrix"
+   ]
+  },
+  {
+   "answer": "PERT",
+   "tier": 3
+  },
+  {
+   "answer": "RAG",
+   "tier": 3,
+   "aliases": [
+    "RAG status"
+   ]
+  },
+  {
+   "answer": "GTM",
+   "tier": 3,
+   "aliases": [
+    "Go to market"
+   ]
+  },
+  {
+   "answer": "TAM",
+   "tier": 3,
+   "aliases": [
+    "Total addressable market"
+   ]
+  },
+  {
+   "answer": "SAM",
+   "tier": 3,
+   "aliases": [
+    "Serviceable addressable market"
+   ]
+  },
+  {
+   "answer": "SOM",
+   "tier": 3,
+   "aliases": [
+    "Serviceable obtainable market"
+   ]
+  },
+  {
+   "answer": "ICP",
+   "tier": 3,
+   "aliases": [
+    "Ideal customer profile"
+   ]
+  },
+  {
+   "answer": "ABM",
+   "tier": 3,
+   "aliases": [
+    "Account-based marketing"
+   ]
+  },
+  {
+   "answer": "SDR",
+   "tier": 3,
+   "aliases": [
+    "Sales development representative"
+   ]
+  },
+  {
+   "answer": "BDR",
+   "tier": 3,
+   "aliases": [
+    "Business development representative"
+   ]
+  },
+  {
+   "answer": "AE",
+   "tier": 3,
+   "aliases": [
+    "Account executive"
+   ]
+  },
+  {
+   "answer": "CSM",
+   "tier": 3,
+   "aliases": [
+    "Customer success manager"
+   ]
+  },
+  {
+   "answer": "AM",
+   "tier": 3,
+   "aliases": [
+    "Account manager"
+   ]
+  },
+  {
+   "answer": "BRD",
+   "tier": 4,
+   "aliases": [
+    "Business requirements document"
+   ]
+  },
+  {
+   "answer": "PRD",
+   "tier": 4,
+   "aliases": [
+    "Product requirements document"
+   ]
+  },
+  {
+   "answer": "MRD",
+   "tier": 4,
+   "aliases": [
+    "Market requirements document"
+   ]
+  },
+  {
+   "answer": "RevOps",
+   "tier": 4,
+   "aliases": [
+    "Revenue operations"
+   ]
+  },
+  {
+   "answer": "DevOps",
+   "tier": 4
+  },
+  {
+   "answer": "SRE",
+   "tier": 4,
+   "aliases": [
+    "Site reliability engineering"
+   ]
+  },
+  {
+   "answer": "MBR",
+   "tier": 4,
+   "aliases": [
+    "Monthly business review"
+   ]
+  },
+  {
+   "answer": "EBR",
+   "tier": 4,
+   "aliases": [
+    "Executive business review"
+   ]
+  },
+  {
+   "answer": "NRR",
+   "tier": 4,
+   "aliases": [
+    "Net revenue retention"
+   ]
+  },
+  {
+   "answer": "GRR",
+   "tier": 4,
+   "aliases": [
+    "Gross revenue retention"
+   ]
+  },
+  {
+   "answer": "NDR",
+   "tier": 4,
+   "aliases": [
+    "Net dollar retention"
+   ]
+  },
+  {
+   "answer": "DPO",
+   "tier": 4,
+   "aliases": [
+    "Days payable outstanding"
+   ]
+  },
+  {
+   "answer": "DSO",
+   "tier": 4,
+   "aliases": [
+    "Days sales outstanding"
+   ]
+  },
+  {
+   "answer": "DIO",
+   "tier": 4,
+   "aliases": [
+    "Days inventory outstanding"
+   ]
+  },
+  {
+   "answer": "CCC",
+   "tier": 4,
+   "aliases": [
+    "Cash conversion cycle"
+   ]
+  },
+  {
+   "answer": "GMV",
+   "tier": 4,
+   "aliases": [
+    "Gross merchandise value"
+   ]
+  },
+  {
+   "answer": "NOPAT",
+   "tier": 4
+  },
+  {
+   "answer": "WC",
+   "tier": 4,
+   "aliases": [
+    "NWC",
+    "Working capital",
+    "Net working capital"
+   ]
+  },
+  {
+   "answer": "PPE",
+   "tier": 4,
+   "aliases": [
+    "PP&E",
+    "Property, plant and equipment",
+    "Personal protective equipment"
+   ]
+  },
+  {
+   "answer": "MRO",
+   "tier": 4,
+   "aliases": [
+    "Maintenance, repair and operations"
+   ]
+  },
+  {
+   "answer": "LOB",
+   "tier": 4,
+   "aliases": [
+    "Line of business"
+   ]
+  },
+  {
+   "answer": "BU",
+   "tier": 4,
+   "aliases": [
+    "Business unit"
+   ]
+  },
+  {
+   "answer": "SBU",
+   "tier": 4,
+   "aliases": [
+    "Strategic business unit"
+   ]
+  },
+  {
+   "answer": "HQ",
+   "tier": 4,
+   "aliases": [
+    "Headquarters"
+   ]
+  },
+  {
+   "answer": "Exec",
+   "tier": 4,
+   "aliases": [
+    "Executive"
+   ]
+  },
+  {
+   "answer": "ExCo",
+   "tier": 4,
+   "aliases": [
+    "Executive committee"
+   ]
+  },
+  {
+   "answer": "NED",
+   "tier": 4,
+   "aliases": [
+    "Non-executive director"
+   ]
+  },
+  {
+   "answer": "T&D",
+   "tier": 4,
+   "aliases": [
+    "Training and development"
+   ]
+  },
+  {
+   "answer": "R&M",
+   "tier": 4,
+   "aliases": [
+    "Repairs and maintenance"
+   ]
+  },
+  {
+   "answer": "PaaS",
+   "tier": 4,
+   "aliases": [
+    "Platform as a service"
+   ]
+  },
+  {
+   "answer": "IaaS",
+   "tier": 4,
+   "aliases": [
+    "Infrastructure as a service"
+   ]
+  },
+  {
+   "answer": "EBITDAR",
+   "tier": 4
+  },
+  {
+   "answer": "FYA",
+   "tier": 4,
+   "aliases": [
+    "For your action"
+   ]
+  },
+  {
+   "answer": "SpA",
+   "tier": 4
+  },
+  {
+   "answer": "NATO",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An acronym of world politics more than the office, but markets watch it closely. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "UN",
+   "tier": 3,
+   "aliases": [
+    "United Nations"
+   ],
+   "lenient": [
+    {
+     "line": "An acronym of world politics more than the office, but markets watch it closely. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "EU",
+   "tier": 3,
+   "aliases": [
+    "European Union"
+   ],
+   "lenient": [
+    {
+     "line": "An acronym of world politics more than the office, but markets watch it closely. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "NAFTA",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An acronym of world politics more than the office, but markets watch it closely. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "USMCA",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An acronym of world politics more than the office, but markets watch it closely. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "G20",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An acronym of world politics more than the office, but markets watch it closely. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "G7",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An acronym of world politics more than the office, but markets watch it closely. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "BRICS",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An acronym of world politics more than the office, but markets watch it closely. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "ML",
+   "tier": 3,
+   "aliases": [
+    "Machine learning"
+   ],
+   "lenient": [
+    {
+     "line": "A tech acronym more than a business one, but the office runs on it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "VR",
+   "tier": 3,
+   "aliases": [
+    "Virtual reality"
+   ],
+   "lenient": [
+    {
+     "line": "A tech acronym more than a business one, but the office runs on it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "CMS",
+   "tier": 3,
+   "aliases": [
+    "Content management system"
+   ],
+   "lenient": [
+    {
+     "line": "A tech acronym more than a business one, but the office runs on it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "CDN",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A tech acronym more than a business one, but the office runs on it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "DNS",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A tech acronym more than a business one, but the office runs on it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "HTML",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A tech acronym more than a business one, but the office runs on it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "SQL",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A tech acronym more than a business one, but the office runs on it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "PDF",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A tech acronym more than a business one, but the office runs on it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "JPEG",
+   "tier": 3,
+   "aliases": [
+    "JPG"
+   ],
+   "lenient": [
+    {
+     "line": "A tech acronym more than a business one, but the office runs on it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "GIF",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A tech acronym more than a business one, but the office runs on it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "DIY",
+   "tier": 4,
+   "aliases": [
+    "Do it yourself"
+   ],
+   "lenient": [
+    {
+     "line": "Everyday shorthand more than business, though every office has muttered it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "TLC",
+   "tier": 4,
+   "aliases": [
+    "Tender loving care"
+   ],
+   "lenient": [
+    {
+     "line": "Everyday shorthand more than business, though every office has muttered it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "BTW",
+   "tier": 4,
+   "aliases": [
+    "By the way"
+   ],
+   "lenient": [
+    {
+     "line": "Everyday shorthand more than business, though every office has muttered it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "WTF",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Everyday shorthand more than business, though every office has muttered it. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -2625,9 +3558,43 @@
     "Business",
     "Office",
     "Meeting",
-    "Email"
+    "Email",
+    "Initialism",
+    "Minutes",
+    "Sole trader"
    ],
    "reason": "Which one? The deep wants the letters."
+  },
+  {
+   "answer": "Synergy",
+   "aliases": [
+    "Leverage",
+    "Paradigm",
+    "Circle back",
+    "Deep dive",
+    "Low-hanging fruit",
+    "Blue sky thinking",
+    "Think outside the box",
+    "Move the needle",
+    "Bandwidth",
+    "Touch base",
+    "Win-win",
+    "Value add",
+    "Pivot",
+    "Disrupt",
+    "Six Sigma",
+    "Agile",
+    "Scrum",
+    "Gantt chart",
+    "Gantt",
+    "Burn rate",
+    "Runway",
+    "Unicorn",
+    "Decacorn",
+    "Jargon",
+    "Buzzword"
+   ],
+   "reason": "Business jargon, but no letters to shorten it. The deep wants an acronym."
   }
  ],
  "section": "The profession"

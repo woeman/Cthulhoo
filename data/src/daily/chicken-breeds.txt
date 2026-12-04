@@ -4,39 +4,39 @@ category: nature
 flavor: Feathered descendants of dinosaurs, scratching in the yard. The deep remembers when they were much bigger.
 rules: Any breed of domestic chicken, by its name.
 ---
-1 Rhode Island Red | Rhode Island | RIR | Rhodie | Rhode Island red hen
+1 Rhode Island Red | Rhode Island | RIR | Rhodie | Rhode Island red hen | Rocky Rhodes | Rocky
 1 Leghorn | White Leghorn | Brown Leghorn | Livorno | Foghorn Leghorn
 1 Silkie | Silkies | Silky | Silkie bantam
 1 Australorp | Black Australorp | Australian Orpington
-2 Plymouth Rock | Barred Rock | Barred Plymouth Rock | White Rock | White Plymouth Rock | Rock
-2 Orpington | Buff Orpington | Black Orpington | Blue Orpington | Lavender Orpington | Jubilee Orpington
+2 Plymouth Rock | Barred Rock | Barred Plymouth Rock | White Rock | White Plymouth Rock | Rock | Plymouth
+2 Orpington | Buff Orpington | Black Orpington | Blue Orpington | Lavender Orpington | Jubilee Orpington | Chocolate Orpington
 2 Sussex | Light Sussex | Speckled Sussex | Red Sussex | Coronation Sussex | Buff Sussex
-2 Wyandotte | Silver-laced Wyandotte | Gold-laced Wyandotte | Blue-laced red Wyandotte | Columbian Wyandotte | Partridge Wyandotte
+2 Wyandotte | Silver-laced Wyandotte | Gold-laced Wyandotte | Blue-laced red Wyandotte | Columbian Wyandotte | Partridge Wyandotte | Wyandotte bantam
 2 Isa Brown | ISA Brown | Isa Browns | ISA | Isa Brown hen
 2 Bantam | Bantams
 2 Pekin | Pekin bantam
 2 Brahma | Light Brahma | Dark Brahma | Buff Brahma
 2 Cochin | Cochin bantam | Pekin Cochin
-2 Polish | Poland | Polish chicken | Polish crested | Polish frizzle | Tophat
-2 Faverolles | Salmon Faverolles
-2 Araucana | Rumpless Araucana
-2 Ameraucana | Easter Egger
-2 Marans | Cuckoo Marans | Black Copper Marans | French Marans | Copper Marans
-2 Hamburg
+2 Polish | Poland | Polish chicken | Polish crested | Polish frizzle | Tophat | Tolbunt
+2 Faverolles | Salmon Faverolles | Faverolle
+2 Araucana | Rumpless Araucana | Lavender Araucana
+2 Ameraucana | Easter Egger | Blue Egger
+2 Marans | Cuckoo Marans | Black Copper Marans | French Marans | Copper Marans | Maran
+2 Hamburg | Silver Spangled Hamburg
 2 Ancona
 2 Minorca
 2 Andalusian | Blue Andalusian
-2 Sebright
+2 Sebright | Silver Sebright | Golden Sebright
 2 Frizzle | Frizzled
 2 Barnevelder
 2 Welsummer
 2 Dorking
-2 Cornish | Indian Game | Cornish Game | Cornish Cross | Cornish Rock | Cornish hen
+2 Cornish | Indian Game | Cornish Game | Cornish Cross | Cornish Rock | Cornish hen | Cornish Game hen | Rock Cornish | Rock Cornish hen
 2 Old English Game | Game | Gamefowl | OEG | English Game
 2 Malay
 3 Aseel | Asil | Asseel
 3 Shamo
-3 Belgian d'Uccle | d'Uccle | Booted bantam | Mille Fleur | Millefleur d'Uccle | Barbu d'Uccle
+3 Belgian d'Uccle | d'Uccle | Booted bantam | Mille Fleur | Millefleur d'Uccle | Barbu d'Uccle | Booted
 3 Appenzeller
 3 Houdan
 3 La Flèche | La Fleche
@@ -50,13 +50,13 @@ rules: Any breed of domestic chicken, by its name.
 3 Chantecler
 3 Naked Neck | Turken
 3 Onagadori | Yokohama
-3 Phoenix
+3 Phoenix | Phoenix chicken
 3 Serama | Malaysian Serama
-3 Japanese bantam | Chabo
+3 Japanese bantam | Chabo | Japanese
 3 Lakenvelder | Lakenfelder
 3 Campine
 3 Scots Dumpy | Scots Grey
-3 Derbyshire Redcap
+3 Derbyshire Redcap | Redcap
 3 Ixworth
 3 Modern Game
 3 Transylvanian Naked Neck
@@ -67,10 +67,15 @@ rules: Any breed of domestic chicken, by its name.
 3 Rhode Island White
 3 Sicilian Buttercup | Buttercup
 3 Vorwerk
-6 Ayam Cemani :: An Indonesian breed black all through: feathers, skin, beak, tongue, bones and organs. Only its blood is red. The deep approves of the look.
-x Chicken | Chickens | Hen | Hens | Rooster | Cockerel | Chook | Chooks | Pullet | Chick :: Which breed? The deep wants a name.
+6 Ayam Cemani | Cemani :: An Indonesian breed black all through: feathers, skin, beak, tongue, bones and organs. Only its blood is red. The deep approves of the look.
+x Chicken | Chickens | Hen | Hens | Rooster | Cockerel | Chook | Chooks | Pullet | Chick | Hybrid | Layer | Capon | Battery hen | Free range | Spring chicken | Fowl | Poultry :: Which breed? The deep wants a name.
 x Turkey | Duck | Goose | Quail | Pheasant | Emu | Ostrich | Peacock | Guinea fowl :: A bird of the farmyard, but not a chicken.
 # Widened 29 Nov 2026
-3+ Olive Egger | Cream Legbar / Legbar | Crested Cream Legbar | Bielefelder | Swedish Flower Hen / Skånsk blommehöna | Swedish Black / Svart Hona | Icelandic chicken / Icelandic | Norwegian Jærhøns / Jaerhon / Jærhøns | Hedemora | Ölandsk dvärghöna | Dutch bantam / Dutch | Friesian | Drenthe Fowl | Brabanter | Breda / Breda fowl | Kraienköppe / Twentse | Groninger Meeuwen | Assendelfter | Uilebaard / Owlbeard | Barbu d'Anvers / Antwerp Belgian | Barbu de Watermael | Barbu de Grubbe | Ardennaise | Bresse / Bresse Gauloise / Poulet de Bresse | Gauloise | Gâtinaise | Mantes | Caumont | Bourbonnais | Coucou de Rennes | Pavlovskaya / Pavlov chicken | Orloff / Russian Orloff | Yurlov Crower | Ukrainian Ushanka / Ushanka | Zagorsk Salmon / Zagorsky | Leningrad Calico | Pushkin chicken | Kulangi | Brown Nera | Sumatra | Ayam Pelung / Pelung | Ayam Ketawa / Laughing chicken | Ayam Kampung / Kampung chicken | Ayam Bekisar | Malines / Mechelen / Coucou de Malines | Bergische Kräher / Bergische Crower | Augsburger | Sundheimer | Westfälische Totleger / Westphalian Totleger | Ostfriesische Möwen / East Frisian Gull | Thüringer Barthühner | Altsteirer | Sulmtaler | Styrian | Appenzeller Spitzhauben / Spitzhauben | Appenzeller Barthühner | Padovana / Padovana chicken / Paduan | Siciliana | Valdarnese | Livornese | Mugellese | Polverara | Castellana Negra | Penedesenca / Penedesenca chicken | Empordanesa | Prat / Prat chicken | Euskal Oiloa | Andaluza Azul | Utrerana | Murciana | Asturian Painted Hen / Pita Pinta | Ga Dong Tao / Dong Tao / Dragon chicken | Ga Ho | Long Yun | Tibetan chicken | Cochinchina | Wenchang / Wenchang chicken | Beijing You / Beijing-You | Lushi chicken | Xianju | Black-boned chicken / Black chicken / Wu gu ji | Ohiki | Minohiki | Totenko | Tomaru | Koeyoshi | Satsumadori | Shokoku | Kurokashiwa | Uzurao | Ukokkei | Yakido | Hinaidori | Nagoya / Nagoya Cochin / Nagoya Kochin | Tosa Jidori | Hinai Jidori | Ehime Jidori | Kosovo Longcrower | Denizli / Denizli longcrower | Gerze | Sultan / Sultans | Egyptian Fayoumi / Fayoumi | Dandarawi | Kadaknath | Kalahasthi | Ghagus | Busra | Nicobari | Tellicherry | Punjab Brown | Black Java / Java | Lamona | Holland / Hollands | Iowa Blue | Nankin / Nankin bantam | Rosecomb / Rosecomb bantam | Showgirl / Showgirl chicken | Bearded Silkie | Australian Langshan | Australian Lowline
+3+ Olive Egger / Green Egger | Cream Legbar / Legbar | Crested Cream Legbar | Bielefelder | Swedish Flower Hen / Skånsk blommehöna | Swedish Black / Svart Hona | Icelandic chicken / Icelandic | Norwegian Jærhøns / Jaerhon / Jærhøns | Hedemora | Ölandsk dvärghöna / Olandsk / Öland dwarf hen | Dutch bantam / Dutch | Friesian | Drenthe Fowl | Brabanter | Breda / Breda fowl | Kraienköppe / Twentse | Groninger Meeuwen | Assendelfter | Uilebaard / Owlbeard | Barbu d'Anvers / Antwerp Belgian | Barbu de Watermael | Barbu de Grubbe | Ardennaise | Bresse / Bresse Gauloise / Poulet de Bresse | Gauloise | Gâtinaise | Mantes | Caumont | Bourbonnais | Coucou de Rennes | Pavlovskaya / Pavlov chicken | Orloff / Russian Orloff | Yurlov Crower | Ukrainian Ushanka / Ushanka | Zagorsk Salmon / Zagorsky | Leningrad Calico | Pushkin chicken | Kulangi | Brown Nera | Sumatra | Ayam Pelung / Pelung | Ayam Ketawa / Laughing chicken | Ayam Kampung / Kampung chicken | Ayam Bekisar / Bekisar | Malines / Mechelen / Coucou de Malines | Bergische Kräher / Bergische Crower | Augsburger | Sundheimer | Westfälische Totleger / Westphalian Totleger | Ostfriesische Möwen / East Frisian Gull / Ostfriesische Möwe | Thüringer Barthühner | Altsteirer | Sulmtaler | Styrian | Appenzeller Spitzhauben / Spitzhauben | Appenzeller Barthühner | Padovana / Padovana chicken / Paduan | Siciliana | Valdarnese | Livornese | Mugellese | Polverara | Castellana Negra | Penedesenca / Penedesenca chicken | Empordanesa | Prat / Prat chicken | Euskal Oiloa | Andaluza Azul | Utrerana | Murciana | Asturian Painted Hen / Pita Pinta | Ga Dong Tao / Dong Tao / Dragon chicken | Ga Ho | Long Yun | Tibetan chicken | Cochinchina | Wenchang / Wenchang chicken | Beijing You / Beijing-You | Lushi chicken | Xianju | Black-boned chicken / Black chicken / Wu gu ji | Ohiki | Minohiki | Totenko | Tomaru | Koeyoshi | Satsumadori | Shokoku | Kurokashiwa | Uzurao | Ukokkei | Yakido | Hinaidori | Nagoya / Nagoya Cochin / Nagoya Kochin | Tosa Jidori | Hinai Jidori | Ehime Jidori | Kosovo Longcrower / Kosova Longcrower | Denizli / Denizli longcrower | Gerze | Sultan / Sultans | Egyptian Fayoumi / Fayoumi | Dandarawi | Kadaknath / Kadaknath chicken / Kali Masi | Kalahasthi | Ghagus | Busra | Nicobari | Tellicherry | Punjab Brown | Black Java / Java | Lamona | Holland / Hollands | Iowa Blue | Nankin / Nankin bantam | Rosecomb / Rosecomb bantam | Showgirl / Showgirl chicken | Bearded Silkie | Australian Langshan | Australian Lowline
 3+ Lohmann / Lohmann LSL / Lohmann White | Bovans / Bovans Brown / Bovans Goldline | Hisex / Hisex Brown | Shaver / Shaver Brown / Shaver White | Babcock | Dekalb / Dekalb White | Novogen | Tetra / Tetra brown | Golden Comet / Gold Comet | Red Star / Red Sex Link / Sex Link / Sex-link | Black Star / Black Sex Link | Cinnamon Queen | Calico Princess | Production Red | Freedom Ranger / Freedom Rangers / Red Ranger | Label Rouge | Sasso | Kabir | Kuroiler | Rainbow Rooster
 3+~ Cobb 500 / Cobb500 | Ross 308 / Ross308 | Hubbard / Hubbard broiler | Arbor Acres | Vencobb :: A meat hybrid, not a true breed, but it is what most chicken is. The deep allows it.
+# Widened 4 Dec 2026 (N32)
+3+ Marsh Daisy | Norfolk Grey | Yorkshire Pheasant / Pheasant fowl / Old English Pheasant Fowl | Brakel | Ko Shamo | Cubalaya | Potchefstroom Koekoek / Koekoek | Boschveld
+4+ Rheinländer | Burmese bantam | Ga Noi | Thai Game / Gai Chon | Venda chicken / Venda | Ovambo chicken / Ovambo
+3+~ Red junglefowl / Junglefowl | Grey junglefowl | Green junglefowl | Ceylon junglefowl / Sri Lanka junglefowl :: A wild cousin or ancestor of the chicken, not a breed. The deep counts the old blood.
+x Chicken Little | Ginger | Babs | Mrs Tweedy | Hei Hei | Camilla | Big Bird | KFC | Kentucky Fried Chicken | Chicken Run :: A famous name from screen or menu, but not a breed.

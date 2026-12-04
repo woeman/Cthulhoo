@@ -11,7 +11,9 @@
     "Rhode Island",
     "RIR",
     "Rhodie",
-    "Rhode Island red hen"
+    "Rhode Island red hen",
+    "Rocky Rhodes",
+    "Rocky"
    ],
    "tier": 1
   },
@@ -49,7 +51,8 @@
     "Barred Plymouth Rock",
     "White Rock",
     "White Plymouth Rock",
-    "Rock"
+    "Rock",
+    "Plymouth"
    ],
    "tier": 2
   },
@@ -60,7 +63,8 @@
     "Black Orpington",
     "Blue Orpington",
     "Lavender Orpington",
-    "Jubilee Orpington"
+    "Jubilee Orpington",
+    "Chocolate Orpington"
    ],
    "tier": 2
   },
@@ -82,7 +86,8 @@
     "Gold-laced Wyandotte",
     "Blue-laced red Wyandotte",
     "Columbian Wyandotte",
-    "Partridge Wyandotte"
+    "Partridge Wyandotte",
+    "Wyandotte bantam"
    ],
    "tier": 2
   },
@@ -133,28 +138,32 @@
     "Polish chicken",
     "Polish crested",
     "Polish frizzle",
-    "Tophat"
+    "Tophat",
+    "Tolbunt"
    ],
    "tier": 2
   },
   {
    "answer": "Faverolles",
    "aliases": [
-    "Salmon Faverolles"
+    "Salmon Faverolles",
+    "Faverolle"
    ],
    "tier": 2
   },
   {
    "answer": "Araucana",
    "aliases": [
-    "Rumpless Araucana"
+    "Rumpless Araucana",
+    "Lavender Araucana"
    ],
    "tier": 2
   },
   {
    "answer": "Ameraucana",
    "aliases": [
-    "Easter Egger"
+    "Easter Egger",
+    "Blue Egger"
    ],
    "tier": 2
   },
@@ -164,12 +173,16 @@
     "Cuckoo Marans",
     "Black Copper Marans",
     "French Marans",
-    "Copper Marans"
+    "Copper Marans",
+    "Maran"
    ],
    "tier": 2
   },
   {
    "answer": "Hamburg",
+   "aliases": [
+    "Silver Spangled Hamburg"
+   ],
    "tier": 2
   },
   {
@@ -189,6 +202,10 @@
   },
   {
    "answer": "Sebright",
+   "aliases": [
+    "Silver Sebright",
+    "Golden Sebright"
+   ],
    "tier": 2
   },
   {
@@ -217,7 +234,10 @@
     "Cornish Game",
     "Cornish Cross",
     "Cornish Rock",
-    "Cornish hen"
+    "Cornish hen",
+    "Cornish Game hen",
+    "Rock Cornish",
+    "Rock Cornish hen"
    ],
    "tier": 2
   },
@@ -254,7 +274,8 @@
     "Booted bantam",
     "Mille Fleur",
     "Millefleur d'Uccle",
-    "Barbu d'Uccle"
+    "Barbu d'Uccle",
+    "Booted"
    ],
    "tier": 3
   },
@@ -324,6 +345,9 @@
   },
   {
    "answer": "Phoenix",
+   "aliases": [
+    "Phoenix chicken"
+   ],
    "tier": 3
   },
   {
@@ -336,7 +360,8 @@
   {
    "answer": "Japanese bantam",
    "aliases": [
-    "Chabo"
+    "Chabo",
+    "Japanese"
    ],
    "tier": 3
   },
@@ -360,6 +385,9 @@
   },
   {
    "answer": "Derbyshire Redcap",
+   "aliases": [
+    "Redcap"
+   ],
    "tier": 3
   },
   {
@@ -435,12 +463,18 @@
   },
   {
    "answer": "Ayam Cemani",
+   "aliases": [
+    "Cemani"
+   ],
    "tier": 6,
    "lore": "An Indonesian breed black all through: feathers, skin, beak, tongue, bones and organs. Only its blood is red. The deep approves of the look."
   },
   {
    "answer": "Olive Egger",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Green Egger"
+   ]
   },
   {
    "answer": "Cream Legbar",
@@ -492,7 +526,11 @@
   },
   {
    "answer": "Ölandsk dvärghöna",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Olandsk",
+    "Öland dwarf hen"
+   ]
   },
   {
    "answer": "Dutch bantam",
@@ -668,7 +706,10 @@
   },
   {
    "answer": "Ayam Bekisar",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Bekisar"
+   ]
   },
   {
    "answer": "Malines",
@@ -704,7 +745,8 @@
    "answer": "Ostfriesische Möwen",
    "tier": 3,
    "aliases": [
-    "East Frisian Gull"
+    "East Frisian Gull",
+    "Ostfriesische Möwe"
    ]
   },
   {
@@ -928,7 +970,10 @@
   },
   {
    "answer": "Kosovo Longcrower",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Kosova Longcrower"
+   ]
   },
   {
    "answer": "Denizli",
@@ -961,7 +1006,11 @@
   },
   {
    "answer": "Kadaknath",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Kadaknath chicken",
+    "Kali Masi"
+   ]
   },
   {
    "answer": "Kalahasthi",
@@ -1204,6 +1253,120 @@
      "line": "A meat hybrid, not a true breed, but it is what most chicken is. The deep allows it."
     }
    ]
+  },
+  {
+   "answer": "Marsh Daisy",
+   "tier": 3
+  },
+  {
+   "answer": "Norfolk Grey",
+   "tier": 3
+  },
+  {
+   "answer": "Yorkshire Pheasant",
+   "tier": 3,
+   "aliases": [
+    "Pheasant fowl",
+    "Old English Pheasant Fowl"
+   ]
+  },
+  {
+   "answer": "Brakel",
+   "tier": 3
+  },
+  {
+   "answer": "Ko Shamo",
+   "tier": 3
+  },
+  {
+   "answer": "Cubalaya",
+   "tier": 3
+  },
+  {
+   "answer": "Potchefstroom Koekoek",
+   "tier": 3,
+   "aliases": [
+    "Koekoek"
+   ]
+  },
+  {
+   "answer": "Boschveld",
+   "tier": 3
+  },
+  {
+   "answer": "Rheinländer",
+   "tier": 4
+  },
+  {
+   "answer": "Burmese bantam",
+   "tier": 4
+  },
+  {
+   "answer": "Ga Noi",
+   "tier": 4
+  },
+  {
+   "answer": "Thai Game",
+   "tier": 4,
+   "aliases": [
+    "Gai Chon"
+   ]
+  },
+  {
+   "answer": "Venda chicken",
+   "tier": 4,
+   "aliases": [
+    "Venda"
+   ]
+  },
+  {
+   "answer": "Ovambo chicken",
+   "tier": 4,
+   "aliases": [
+    "Ovambo"
+   ]
+  },
+  {
+   "answer": "Red junglefowl",
+   "tier": 3,
+   "aliases": [
+    "Junglefowl"
+   ],
+   "lenient": [
+    {
+     "line": "A wild cousin or ancestor of the chicken, not a breed. The deep counts the old blood."
+    }
+   ]
+  },
+  {
+   "answer": "Grey junglefowl",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A wild cousin or ancestor of the chicken, not a breed. The deep counts the old blood."
+    }
+   ]
+  },
+  {
+   "answer": "Green junglefowl",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A wild cousin or ancestor of the chicken, not a breed. The deep counts the old blood."
+    }
+   ]
+  },
+  {
+   "answer": "Ceylon junglefowl",
+   "tier": 3,
+   "aliases": [
+    "Sri Lanka junglefowl"
+   ],
+   "lenient": [
+    {
+     "line": "A wild cousin or ancestor of the chicken, not a breed. The deep counts the old blood."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1218,7 +1381,15 @@
     "Chook",
     "Chooks",
     "Pullet",
-    "Chick"
+    "Chick",
+    "Hybrid",
+    "Layer",
+    "Capon",
+    "Battery hen",
+    "Free range",
+    "Spring chicken",
+    "Fowl",
+    "Poultry"
    ],
    "reason": "Which breed? The deep wants a name."
   },
@@ -1235,6 +1406,21 @@
     "Guinea fowl"
    ],
    "reason": "A bird of the farmyard, but not a chicken."
+  },
+  {
+   "answer": "Chicken Little",
+   "aliases": [
+    "Ginger",
+    "Babs",
+    "Mrs Tweedy",
+    "Hei Hei",
+    "Camilla",
+    "Big Bird",
+    "KFC",
+    "Kentucky Fried Chicken",
+    "Chicken Run"
+   ],
+   "reason": "A famous name from screen or menu, but not a breed."
   }
  ],
  "section": "Business"

@@ -16,7 +16,14 @@
     "Cameron Bancroft",
     "Bancroft sandpaper",
     "Smith Warner Bancroft",
-    "Newlands ball tampering"
+    "Newlands ball tampering",
+    "Steve Smith",
+    "David Warner",
+    "Bancroft",
+    "Sandpaper",
+    "Smith and Warner",
+    "Australian ball tampering",
+    "2018 ball tampering"
    ],
    "tier": 1
   },
@@ -29,7 +36,12 @@
     "Trevor Chappell underarm",
     "Trevor Chappell",
     "Greg Chappell underarm",
-    "Underarm 1981"
+    "Underarm 1981",
+    "Underarm ball",
+    "Greg Chappell",
+    "Underarm delivery",
+    "Chappell underarm",
+    "Underarm incident 1981"
    ],
    "tier": 1
   },
@@ -40,7 +52,10 @@
     "Armstrong",
     "Lance Armstrong doping",
     "US Postal doping",
-    "US Postal team"
+    "US Postal team",
+    "Lance",
+    "Lance Armstrong Oprah",
+    "USADA Armstrong"
    ],
    "tier": 1
   },
@@ -51,7 +66,9 @@
     "Hand of God goal",
     "Maradona handball",
     "Maradona 1986",
-    "Maradona"
+    "Maradona",
+    "Diego Maradona",
+    "Maradona goal"
    ],
    "tier": 1
   },
@@ -65,7 +82,16 @@
     "Essendon supplements scandal",
     "Essendon peptide scandal",
     "James Hird",
-    "Stephen Dank"
+    "Stephen Dank",
+    "Essendon drugs",
+    "Essendon supplements",
+    "Essendon peptides",
+    "Peptides scandal",
+    "Peptides",
+    "Essendon 34",
+    "Bombers supplements",
+    "Bombers drugs",
+    "Essendon saga"
    ],
    "tier": 2
   },
@@ -76,7 +102,8 @@
     "Ben Johnson doping",
     "Ben Johnson 1988",
     "Ben Johnson steroids",
-    "Seoul 1988 100m"
+    "Seoul 1988 100m",
+    "Seoul"
    ],
    "tier": 2
   },
@@ -116,7 +143,9 @@
     "Kerrigan attack",
     "Nancy Kerrigan attack",
     "Tonya Harding Nancy Kerrigan",
-    "I Tonya"
+    "I Tonya",
+    "Kerrigan",
+    "Harding"
    ],
    "tier": 2
   },
@@ -125,7 +154,8 @@
    "aliases": [
     "Tom Brady deflated balls",
     "Tom Brady",
-    "Patriots deflated footballs"
+    "Patriots deflated footballs",
+    "Brady"
    ],
    "tier": 2
   },
@@ -134,7 +164,10 @@
    "aliases": [
     "New England Patriots Spygate",
     "McLaren Spygate",
-    "F1 Spygate"
+    "F1 Spygate",
+    "Spygate F1",
+    "Belichick",
+    "Bill Belichick"
    ],
    "tier": 2
   },
@@ -144,21 +177,35 @@
     "Singapore Grand Prix crash",
     "Nelson Piquet Jr",
     "Renault crashgate",
-    "Flavio Briatore"
+    "Flavio Briatore",
+    "Singapore crashgate",
+    "Piquet",
+    "Briatore",
+    "Singapore 2008"
    ],
    "tier": 2
   },
   {
    "answer": "Bloodgate",
    "aliases": [
-    "Harlequins Bloodgate"
+    "Harlequins Bloodgate",
+    "Bloodgate Harlequins",
+    "Harlequins",
+    "Dean Richards",
+    "Tom Williams",
+    "Fake blood"
    ],
    "tier": 2
   },
   {
    "answer": "Bountygate",
    "aliases": [
-    "Saints bounty scandal"
+    "Saints bounty scandal",
+    "Saints bountygate",
+    "New Orleans Saints bounty",
+    "Saints bounty",
+    "Sean Payton",
+    "Gregg Williams"
    ],
    "tier": 2
   },
@@ -170,7 +217,12 @@
     "Trash can banging",
     "Astros sign stealing",
     "Houston Astros",
-    "Banging scheme"
+    "Banging scheme",
+    "Astros",
+    "Astros cheating",
+    "Sign stealing",
+    "Astros scandal",
+    "Astros 2017"
    ],
    "tier": 2
   },
@@ -179,7 +231,8 @@
    "aliases": [
     "Cronje match fixing",
     "Hansie Cronje match fixing",
-    "Cronje"
+    "Cronje",
+    "Hansie"
    ],
    "tier": 2
   },
@@ -208,7 +261,13 @@
    "aliases": [
     "Juventus match fixing",
     "Juventus relegation",
-    "Moggi"
+    "Moggi",
+    "Calciopoli Juventus",
+    "Juventus",
+    "Juve",
+    "Italian football scandal",
+    "Serie A scandal",
+    "Luciano Moggi"
    ],
    "tier": 2
   },
@@ -224,7 +283,12 @@
     "Qatar World Cup bribery",
     "Qatar 2022 bid",
     "Chuck Blazer",
-    "Jack Warner"
+    "Jack Warner",
+    "Blatter",
+    "Michel Platini",
+    "Platini",
+    "FIFA arrests",
+    "Zurich arrests"
    ],
    "tier": 2
   },
@@ -234,7 +298,11 @@
     "Salt Lake City Olympics bribery",
     "Salt Lake City scandal",
     "Salt Lake 2002 bribery",
-    "Olympic bribery scandal"
+    "Olympic bribery scandal",
+    "Salt Lake City",
+    "Salt Lake bribery scandal",
+    "Salt Lake 2002",
+    "Salt Lake City Olympics"
    ],
    "tier": 2
   },
@@ -288,7 +356,8 @@
    "aliases": [
     "Meldonium",
     "Sharapova doping",
-    "Sharapova meldonium"
+    "Sharapova meldonium",
+    "Sharapova"
    ],
    "tier": 2
   },
@@ -296,7 +365,9 @@
    "answer": "Mo Farah Nike Oregon Project",
    "aliases": [
     "Alberto Salazar",
-    "Nike Oregon Project"
+    "Nike Oregon Project",
+    "Mo Farah",
+    "Salazar"
    ],
    "tier": 2
   },
@@ -321,7 +392,9 @@
   {
    "answer": "Floyd Landis",
    "aliases": [
-    "Landis doping"
+    "Landis doping",
+    "Floyd Landis doping",
+    "Landis"
    ],
    "tier": 3
   },
@@ -331,7 +404,10 @@
     "Warne diuretic",
     "Warne drug ban",
     "Shane Warne diuretic",
-    "Warne's mum's pill"
+    "Warne's mum's pill",
+    "Shane Warne",
+    "Warnie",
+    "Warne"
    ],
    "tier": 3
   },
@@ -340,7 +416,9 @@
    "aliases": [
     "Storm salary cap",
     "Salary cap breach",
-    "Melbourne Storm scandal"
+    "Melbourne Storm scandal",
+    "Melbourne Storm",
+    "Storm"
    ],
    "tier": 3
   },
@@ -348,7 +426,11 @@
    "answer": "Canterbury Bulldogs salary cap",
    "aliases": [
     "Bulldogs salary cap",
-    "Bulldogs scandal"
+    "Bulldogs scandal",
+    "Bulldogs",
+    "Canterbury Bulldogs",
+    "Canterbury salary cap",
+    "Bulldogs 2002"
    ],
    "tier": 3
   },
@@ -359,7 +441,9 @@
     "Bodyline tour",
     "Douglas Jardine",
     "Harold Larwood",
-    "Leg theory"
+    "Leg theory",
+    "Jardine",
+    "Larwood"
    ],
    "tier": 3
   },
@@ -368,7 +452,11 @@
    "aliases": [
     "Harbhajan Singh",
     "Andrew Symonds",
-    "Sydney 2008 Test"
+    "Sydney 2008 Test",
+    "Monkeygate Sydney",
+    "Harbhajan",
+    "Symonds",
+    "Harbhajan Symonds"
    ],
    "tier": 3
   },
@@ -381,7 +469,12 @@
     "Tyson ear bite",
     "Tyson Holyfield",
     "Bite of the Century",
-    "Mike Tyson"
+    "Mike Tyson",
+    "Tyson bite",
+    "Holyfield",
+    "Holyfield ear",
+    "Tyson",
+    "Tyson Holyfield ear"
    ],
    "tier": 3
   },
@@ -391,7 +484,11 @@
     "Zinedine Zidane",
     "Materazzi",
     "Zidane World Cup final",
-    "Headbutt"
+    "Headbutt",
+    "Zidane",
+    "Zinedine Zidane headbutt",
+    "Zizou",
+    "Zizou headbutt"
    ],
    "tier": 3
   },
@@ -412,7 +509,10 @@
    "aliases": [
     "Henry handball",
     "Hand of Gaul",
-    "Henry handball Ireland"
+    "Henry handball Ireland",
+    "Thierry Henry",
+    "Ireland handball",
+    "Henry Ireland"
    ],
    "tier": 3
   },
@@ -423,7 +523,9 @@
   {
    "answer": "Rosie Ruiz",
    "aliases": [
-    "Boston Marathon cheat"
+    "Boston Marathon cheat",
+    "Rosie Ruiz marathon",
+    "Ruiz"
    ],
    "tier": 3
   },
@@ -432,14 +534,18 @@
    "aliases": [
     "Lochtegate",
     "Lochte",
-    "Rio robbery"
+    "Rio robbery",
+    "Ryan Lochte Rio",
+    "Lochte Rio"
    ],
    "tier": 3
   },
   {
    "answer": "Ben Stokes Bristol",
    "aliases": [
-    "Stokes brawl"
+    "Stokes brawl",
+    "Ben Stokes",
+    "Stokes"
    ],
    "tier": 3
   },
@@ -449,17 +555,28 @@
     "KP textgate",
     "Textgate",
     "KP texts",
-    "Pietersen texts"
+    "Pietersen texts",
+    "Pietersen",
+    "Kevin Pietersen",
+    "KP"
    ],
    "tier": 3
   },
   {
    "answer": "Mohammad Amir",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Amir",
+    "Mohammad Amir no ball",
+    "Amir no ball"
+   ]
   },
   {
    "answer": "Mohammad Asif",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Asif"
+   ]
   },
   {
    "answer": "Salman Butt",
@@ -471,14 +588,18 @@
     "IPL betting",
     "Sreesanth",
     "Chennai Super Kings ban",
-    "Rajasthan Royals spot fixing"
+    "Rajasthan Royals spot fixing",
+    "IPL",
+    "IPL fixing",
+    "IPL scandal"
    ],
    "tier": 3
   },
   {
    "answer": "Tour de France 1904",
    "aliases": [
-    "Maurice Garin"
+    "Maurice Garin",
+    "Garin"
    ],
    "tier": 3
   },
@@ -486,21 +607,30 @@
    "answer": "1904 Olympic marathon",
    "aliases": [
     "Fred Lorz",
-    "Thomas Hicks"
+    "Thomas Hicks",
+    "1904 marathon",
+    "St Louis marathon"
    ],
    "tier": 3
   },
   {
    "answer": "Spanish Paralympic basketball",
    "aliases": [
-    "Sydney 2000 Paralympics basketball"
+    "Sydney 2000 Paralympics basketball",
+    "Spanish basketball team",
+    "Spain Paralympic basketball",
+    "Spanish intellectual disability basketball"
    ],
    "tier": 3
   },
   {
    "answer": "Boris Onishchenko",
    "aliases": [
-    "Rigged épée"
+    "Rigged épée",
+    "Onishchenko",
+    "Disonischenko",
+    "Boris Onishchenko epee",
+    "Onishchenko epee"
    ],
    "tier": 6,
    "lore": "A Soviet fencer at the 1976 Olympics whose épée had a hidden switch to score points at will. He was caught, sent home and nicknamed Disonischenko."
@@ -510,21 +640,25 @@
    "tier": 2,
    "aliases": [
     "Tiger Woods affair",
-    "Tiger Woods"
+    "Tiger Woods",
+    "Tiger"
    ]
   },
   {
    "answer": "Oscar Pistorius",
    "tier": 2,
    "aliases": [
-    "Pistorius"
+    "Pistorius",
+    "Oscar Pistorius trial"
    ]
   },
   {
    "answer": "O J Simpson",
    "tier": 2,
    "aliases": [
-    "O.J. Simpson trial"
+    "O.J. Simpson trial",
+    "OJ",
+    "OJ trial"
    ]
   },
   {
@@ -551,7 +685,8 @@
    "tier": 2,
    "aliases": [
     "Penn State scandal",
-    "Sandusky"
+    "Sandusky",
+    "Penn State"
    ]
   },
   {
@@ -559,7 +694,8 @@
    "tier": 2,
    "aliases": [
     "Nassar",
-    "USA Gymnastics abuse"
+    "USA Gymnastics abuse",
+    "USA Gymnastics"
    ]
   },
   {
@@ -568,7 +704,9 @@
    "aliases": [
     "Rubiales kiss",
     "Rubiales",
-    "Hermoso kiss"
+    "Hermoso kiss",
+    "Jenni Hermoso",
+    "Hermoso"
    ]
   },
   {
@@ -576,14 +714,20 @@
    "tier": 2,
    "aliases": [
     "Djokovic visa",
-    "Djokovic deportation"
+    "Djokovic deportation",
+    "Djokovic",
+    "Novak Djokovic visa",
+    "Djokovic 2022",
+    "Novak Djokovic"
    ]
   },
   {
    "answer": "Serena Williams US Open 2018",
    "tier": 2,
    "aliases": [
-    "Serena umpire"
+    "Serena umpire",
+    "Serena Williams",
+    "Serena"
    ]
   },
   {
@@ -609,13 +753,17 @@
   },
   {
    "answer": "Mark Bosnich",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Bosnich"
+   ]
   },
   {
    "answer": "Wayne Carey",
    "tier": 2,
    "aliases": [
-    "Carey affair"
+    "Carey affair",
+    "Wayne Carey affair"
    ]
   },
   {
@@ -636,7 +784,8 @@
    "answer": "Todd Carney",
    "tier": 2,
    "aliases": [
-    "Carney bubbler"
+    "Carney bubbler",
+    "Todd Carney bubbler"
    ]
   },
   {
@@ -662,14 +811,17 @@
    "answer": "Manly salary cap",
    "tier": 2,
    "aliases": [
-    "Manly 2009"
+    "Manly 2009",
+    "Manly"
    ]
   },
   {
    "answer": "Parramatta salary cap",
    "tier": 2,
    "aliases": [
-    "Parramatta Eels salary cap"
+    "Parramatta Eels salary cap",
+    "Parramatta",
+    "Parramatta Eels"
    ]
   },
   {
@@ -677,21 +829,27 @@
    "tier": 2,
    "aliases": [
     "Sharks supplements",
-    "Cronulla Sharks doping"
+    "Cronulla Sharks doping",
+    "Cronulla Sharks",
+    "Cronulla",
+    "Cronulla drugs",
+    "Sharks peptides"
    ]
   },
   {
    "answer": "Adelaide Crows camp",
    "tier": 2,
    "aliases": [
-    "Crows pre-season camp"
+    "Crows pre-season camp",
+    "Adelaide Crows"
    ]
   },
   {
    "answer": "Collingwood racism",
    "tier": 2,
    "aliases": [
-    "Do Better report"
+    "Do Better report",
+    "Collingwood racism report"
    ]
   },
   {
@@ -705,28 +863,33 @@
    "answer": "Eddie McGuire King Kong",
    "tier": 2,
    "aliases": [
-    "Eddie McGuire Goodes comments"
+    "Eddie McGuire Goodes comments",
+    "Eddie McGuire"
    ]
   },
   {
    "answer": "Adam Goodes booing",
    "tier": 2,
    "aliases": [
-    "Goodes booing"
+    "Goodes booing",
+    "Adam Goodes",
+    "Goodes"
    ]
   },
   {
    "answer": "Jobe Watson Brownlow",
    "tier": 2,
    "aliases": [
-    "Jobe Watson"
+    "Jobe Watson",
+    "Brownlow stripped"
    ]
   },
   {
    "answer": "Carlton salary cap",
    "tier": 2,
    "aliases": [
-    "Carlton draft tampering"
+    "Carlton draft tampering",
+    "Carlton"
    ]
   },
   {
@@ -742,7 +905,8 @@
    "tier": 2,
    "aliases": [
     "Melbourne Demons tanking",
-    "Tankgate"
+    "Tankgate",
+    "Demons tanking"
    ]
   },
   {
@@ -762,7 +926,8 @@
    "answer": "Australian swim team London 2012",
    "tier": 2,
    "aliases": [
-    "Toxic swim team"
+    "Toxic swim team",
+    "Australian swim team"
    ]
   },
   {
@@ -921,7 +1086,10 @@
    "aliases": [
     "Muralitharan chucking",
     "Darrell Hair Murali",
-    "Ross Emerson"
+    "Ross Emerson",
+    "Murali chucking",
+    "Muralitharan",
+    "Murali"
    ]
   },
   {
@@ -970,18 +1138,26 @@
   },
   {
    "answer": "Jan Ullrich",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Ullrich"
+   ]
   },
   {
    "answer": "Alberto Contador",
    "tier": 3,
    "aliases": [
-    "Contador clenbuterol"
+    "Contador clenbuterol",
+    "Contador"
    ]
   },
   {
    "answer": "Alexander Vinokourov",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Vinokourov",
+    "Vino"
+   ]
   },
   {
    "answer": "Tyler Hamilton",
@@ -989,19 +1165,31 @@
   },
   {
    "answer": "Riccardo Riccò",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Ricco"
+   ]
   },
   {
    "answer": "Michael Rasmussen",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Rasmussen"
+   ]
   },
   {
    "answer": "Bjarne Riis",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Riis"
+   ]
   },
   {
    "answer": "Richard Virenque",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Virenque"
+   ]
   },
   {
    "answer": "Team Sky jiffy bag",
@@ -1009,14 +1197,16 @@
    "aliases": [
     "Jiffy bag",
     "Bradley Wiggins TUE",
-    "Wiggins"
+    "Wiggins",
+    "Team Sky"
    ]
   },
   {
    "answer": "Chris Froome salbutamol",
    "tier": 3,
    "aliases": [
-    "Froome"
+    "Froome",
+    "Chris Froome"
    ]
   },
   {
@@ -1024,12 +1214,16 @@
    "tier": 3,
    "aliases": [
     "Femke Van den Driessche",
-    "Hidden motor"
+    "Hidden motor",
+    "Motor doping"
    ]
   },
   {
    "answer": "Justin Gatlin",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Gatlin"
+   ]
   },
   {
    "answer": "Tyson Gay",
@@ -1056,22 +1250,32 @@
   },
   {
    "answer": "Kostas Kenteris",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Kenteris"
+   ]
   },
   {
    "answer": "Katerina Thanou",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Thanou"
+   ]
   },
   {
    "answer": "Lamine Diack",
    "tier": 3,
    "aliases": [
-    "IAAF corruption"
+    "IAAF corruption",
+    "Diack"
    ]
   },
   {
    "answer": "Paul Pogba",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Pogba"
+   ]
   },
   {
    "answer": "Kolo Touré",
@@ -1086,7 +1290,10 @@
   },
   {
    "answer": "Rio Ferdinand missed test",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Rio Ferdinand"
+   ]
   },
   {
    "answer": "Diego Maradona doping",
@@ -1114,7 +1321,9 @@
    "tier": 3,
    "aliases": [
     "Cantona kick",
-    "Kung fu kick"
+    "Kung fu kick",
+    "Cantona",
+    "Eric Cantona"
    ]
   },
   {
@@ -1125,7 +1334,8 @@
    "answer": "Roy Keane Haaland",
    "tier": 3,
    "aliases": [
-    "Keane Haaland"
+    "Keane Haaland",
+    "Roy Keane"
    ]
   },
   {
@@ -1225,7 +1435,11 @@
   },
   {
    "answer": "Mitchell Report",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Steroid era",
+    "Baseball steroids"
+   ]
   },
   {
    "answer": "Jose Canseco",
@@ -1307,7 +1521,10 @@
    "tier": 3,
    "aliases": [
     "Black Power salute",
-    "Mexico City 1968 salute"
+    "Mexico City 1968 salute",
+    "Smith and Carlos",
+    "Tommie Smith",
+    "John Carlos"
    ]
   },
   {
@@ -1379,7 +1596,158 @@
   },
   {
    "answer": "Jarryd Hayne",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Hayne"
+   ]
+  },
+  {
+   "answer": "Luis Suárez handball",
+   "tier": 3,
+   "aliases": [
+    "Suarez handball",
+    "Suarez handball Ghana"
+   ]
+  },
+  {
+   "answer": "Chinese swimmers doping",
+   "tier": 3,
+   "aliases": [
+    "Chinese swimmers",
+    "Chinese swimming doping",
+    "Trimetazidine"
+   ]
+  },
+  {
+   "answer": "Abu Dhabi 2021",
+   "tier": 3,
+   "aliases": [
+    "Abu Dhabi Grand Prix 2021",
+    "Lewis Hamilton Abu Dhabi",
+    "Michael Masi",
+    "Masi"
+   ]
+  },
+  {
+   "answer": "Schumacher Jerez 1997",
+   "tier": 3,
+   "aliases": [
+    "Jerez 1997",
+    "Michael Schumacher 1997",
+    "Schumacher Villeneuve"
+   ]
+  },
+  {
+   "answer": "Senna Prost Suzuka",
+   "tier": 3,
+   "aliases": [
+    "Senna Prost",
+    "Suzuka 1989",
+    "Suzuka 1990"
+   ]
+  },
+  {
+   "answer": "Mike Gatting Shakoor Rana",
+   "tier": 3,
+   "aliases": [
+    "Gatting row",
+    "Shakoor Rana",
+    "Mike Gatting"
+   ]
+  },
+  {
+   "answer": "Manchester City 115 charges",
+   "tier": 3,
+   "aliases": [
+    "115 charges",
+    "Man City charges"
+   ]
+  },
+  {
+   "answer": "European Super League",
+   "tier": 3,
+   "aliases": [
+    "Super League 2021"
+   ]
+  },
+  {
+   "answer": "Andre Agassi",
+   "tier": 4,
+   "aliases": [
+    "Agassi meth",
+    "Andre Agassi crystal meth"
+   ]
+  },
+  {
+   "answer": "Ian Botham",
+   "tier": 4,
+   "aliases": [
+    "Botham",
+    "Botham cannabis"
+   ]
+  },
+  {
+   "answer": "Shoaib Akhtar",
+   "tier": 4,
+   "aliases": [
+    "Shoaib Akhtar doping"
+   ]
+  },
+  {
+   "answer": "Lalit Modi",
+   "tier": 4
+  },
+  {
+   "answer": "Max Mosley",
+   "tier": 4
+  },
+  {
+   "answer": "Bernie Ecclestone",
+   "tier": 4,
+   "aliases": [
+    "Ecclestone bribery"
+   ]
+  },
+  {
+   "answer": "Michael Phelps bong",
+   "tier": 4,
+   "aliases": [
+    "Phelps bong"
+   ]
+  },
+  {
+   "answer": "Disgrace of Gijón",
+   "tier": 4,
+   "aliases": [
+    "Gijon 1982"
+   ]
+  },
+  {
+   "answer": "Michelle Smith",
+   "tier": 4,
+   "aliases": [
+    "Michelle Smith de Bruin"
+   ]
+  },
+  {
+   "answer": "Schumacher Monaco 2006",
+   "tier": 4,
+   "aliases": [
+    "Rascasse"
+   ]
+  },
+  {
+   "answer": "Juventus plusvalenze",
+   "tier": 4
+  },
+  {
+   "answer": "Tanking",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A kind of scandal rather than one case. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1392,7 +1760,12 @@
     "Drugs",
     "Steroids",
     "Bribery",
-    "Corruption"
+    "Corruption",
+    "Controversy",
+    "Bribe",
+    "Bribes",
+    "Gambling",
+    "Betting"
    ],
    "reason": "Which scandal? The deep wants a name."
   }

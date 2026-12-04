@@ -14,7 +14,8 @@
     "Nanook",
     "Sea bear",
     "Ursus maritimus",
-    "We Bare Bears"
+    "We Bare Bears",
+    "Polar"
    ],
    "tier": 1
   },
@@ -25,7 +26,8 @@
     "Grizzlies",
     "Grizzley",
     "Silvertip",
-    "North American brown bear"
+    "North American brown bear",
+    "Ursus arctos horribilis"
    ],
    "tier": 1
   },
@@ -37,7 +39,9 @@
     "Kodiak",
     "Alaskan brown bear",
     "European brown bear",
-    "Ursus arctos"
+    "Ursus arctos",
+    "Brown Bear, Brown Bear, What Do You See?",
+    "Brown Bear Brown Bear"
    ],
    "tier": 1
   },
@@ -45,7 +49,9 @@
    "answer": "Panda",
    "aliases": [
     "Giant panda",
-    "Panda bear"
+    "Panda bear",
+    "Bamboo bear",
+    "Black and white bear"
    ],
    "tier": 1
   },
@@ -68,7 +74,10 @@
     "Pooh",
     "Pooh Bear",
     "Winnie",
-    "Edward Bear"
+    "Edward Bear",
+    "Winnie Pooh",
+    "Winnie ille Pu",
+    "Pooh bear honey"
    ],
    "tier": 1
   },
@@ -76,7 +85,9 @@
    "answer": "Paddington",
    "aliases": [
     "Paddington Bear",
-    "Paddington Brown"
+    "Paddington Brown",
+    "Paddington 2",
+    "Paddington in Peru"
    ],
    "tier": 1
   },
@@ -86,7 +97,9 @@
     "Teddy",
     "Teddy bears",
     "Teddies",
-    "Teddy Ruxpin"
+    "Teddy Ruxpin",
+    "Ruxpin",
+    "Teddy Mr Bean"
    ],
    "tier": 1
   },
@@ -94,7 +107,9 @@
    "answer": "Sun bear",
    "aliases": [
     "Malayan sun bear",
-    "Dog bear"
+    "Dog bear",
+    "Honey bear",
+    "Honey bears"
    ],
    "tier": 2
   },
@@ -105,7 +120,8 @@
   {
    "answer": "Spectacled bear",
    "aliases": [
-    "Andean bear"
+    "Andean bear",
+    "Spectacled"
    ],
    "tier": 2
   },
@@ -116,12 +132,18 @@
     "Himalayan black bear",
     "Tibetan black bear",
     "Formosan black bear",
-    "Japanese black bear"
+    "Japanese black bear",
+    "Asiatic black bear",
+    "Asiatic"
    ],
    "tier": 2
   },
   {
    "answer": "Red panda",
+   "aliases": [
+    "Firefox",
+    "Lesser panda"
+   ],
    "tier": 2,
    "lenient": [
     {
@@ -149,6 +171,9 @@
   },
   {
    "answer": "Baloo",
+   "aliases": [
+    "Baloo Jungle Book"
+   ],
    "tier": 2
   },
   {
@@ -167,7 +192,8 @@
    "answer": "Fozzie Bear",
    "aliases": [
     "Fozzie",
-    "Fozzy"
+    "Fozzy",
+    "Fozzie Muppets"
    ],
    "tier": 2
   },
@@ -193,7 +219,10 @@
   },
   {
    "answer": "Tenderheart Bear",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Tenderheart"
+   ]
   },
   {
    "answer": "Grumpy Bear",
@@ -201,42 +230,66 @@
   },
   {
    "answer": "Funshine Bear",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Funshine"
+   ]
   },
   {
    "answer": "Bungle",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Rainbow Bungle",
+    "Bungle Rainbow"
+   ]
   },
   {
    "answer": "Big Ted",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Big Ted Play School"
+   ]
   },
   {
    "answer": "Little Ted",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Little Ted Play School"
+   ]
   },
   {
    "answer": "Humphrey B. Bear",
    "tier": 2,
    "aliases": [
-    "Humphrey"
+    "Humphrey",
+    "Humphrey B Bear Australia"
    ]
   },
   {
    "answer": "Lotso",
    "aliases": [
-    "Lots-o'-Huggin' Bear"
+    "Lots-o'-Huggin' Bear",
+    "Lots-o-Huggin",
+    "Lotso Toy Story"
    ],
    "tier": 2
   },
   {
    "answer": "Ted",
+   "aliases": [
+    "Ted movie",
+    "Tedward",
+    "Ted Wiggins"
+   ],
    "tier": 2
   },
   {
    "answer": "Kung Fu Panda",
    "aliases": [
-    "Po"
+    "Po",
+    "Po the panda",
+    "Po Kung Fu Panda",
+    "Po Ping"
    ],
    "tier": 2
   },
@@ -320,6 +373,9 @@
   },
   {
    "answer": "Sooty",
+   "aliases": [
+    "Sooty and Sweep"
+   ],
    "tier": 3
   },
   {
@@ -328,6 +384,10 @@
   },
   {
    "answer": "Ewok",
+   "aliases": [
+    "Wicket",
+    "Wicket W. Warrick"
+   ],
    "tier": 3,
    "lenient": [
     {
@@ -337,6 +397,10 @@
   },
   {
    "answer": "Freddy Fazbear",
+   "aliases": [
+    "Freddy",
+    "Five Nights at Freddy's"
+   ],
    "tier": 3,
    "lenient": [
     {
@@ -348,7 +412,8 @@
    "answer": "Pudsey",
    "aliases": [
     "Pudsey Bear",
-    "Children in Need bear"
+    "Children in Need bear",
+    "Pudsey Children in Need"
    ],
    "tier": 3
   },
@@ -377,6 +442,10 @@
   {
    "answer": "Ursa Major",
    "tier": 3,
+   "aliases": [
+    "Big Dipper",
+    "The Plough"
+   ],
    "lenient": [
     {
      "line": "The bear in the stars. The deep looks up at it too."
@@ -395,6 +464,9 @@
   {
    "answer": "Ursa Minor",
    "tier": 3,
+   "aliases": [
+    "Little Dipper"
+   ],
    "lenient": [
     {
      "line": "The bear in the stars. The deep looks up at it too."
@@ -424,7 +496,11 @@
   },
   {
    "answer": "Grizzly 399",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "399",
+    "Grizzly bear 399"
+   ]
   },
   {
    "answer": "Knut",
@@ -433,7 +509,10 @@
   {
    "answer": "Wojtek",
    "aliases": [
-    "Wojtek the bear"
+    "Wojtek the bear",
+    "Voytek",
+    "Soldier bear",
+    "Private Wojtek"
    ],
    "tier": 6,
    "lore": "A Syrian brown bear adopted by Polish soldiers in World War II. Enlisted as a private, he carried shells at the Battle of Monte Cassino."
@@ -505,7 +584,12 @@
   },
   {
    "answer": "Barnaby Bear",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Barnaby",
+    "Barnaby the bear",
+    "Rasmus Klump"
+   ]
   },
   {
    "answer": "Tai Lung",
@@ -593,7 +677,10 @@
   },
   {
    "answer": "Fuzzy Wuzzy",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Fuzzy"
+   ]
   },
   {
    "answer": "Aloysius",
@@ -620,7 +707,10 @@
   },
   {
    "answer": "Old Bear",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Old Bear Jane Hissey"
+   ]
   },
   {
    "answer": "Jeremy Bear",
@@ -662,7 +752,10 @@
    "tier": 3,
    "aliases": [
     "JJ1",
-    "Problem bear Bruno"
+    "Problem bear Bruno",
+    "Bruno",
+    "Bruno JJ1",
+    "Problem bear"
    ]
   },
   {
@@ -673,7 +766,9 @@
    "answer": "Otis the bear",
    "tier": 3,
    "aliases": [
-    "Fat Bear Week"
+    "Fat Bear Week",
+    "Otis",
+    "Fat bear"
    ]
   },
   {
@@ -685,18 +780,25 @@
    "tier": 3,
    "aliases": [
     "Coca-Cola polar bears",
-    "Coke polar bear"
+    "Coke polar bear",
+    "Coca-Cola bears",
+    "Coke bears"
    ]
   },
   {
    "answer": "Snuggle bear",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Snuggle"
+   ]
   },
   {
    "answer": "Haribo Goldbear",
    "tier": 3,
    "aliases": [
-    "Goldbears"
+    "Goldbears",
+    "Haribo",
+    "Haribo bears"
    ]
   },
   {
@@ -754,7 +856,9 @@
    "answer": "California grizzly",
    "tier": 3,
    "aliases": [
-    "California golden bear"
+    "California golden bear",
+    "Golden bear",
+    "Monarch the bear"
    ]
   },
   {
@@ -808,7 +912,8 @@
    "answer": "Chicago Bears",
    "tier": 3,
    "aliases": [
-    "Da Bears"
+    "Da Bears",
+    "Bears NFL"
    ],
    "lenient": [
     {
@@ -828,6 +933,11 @@
   {
    "answer": "Boston Bruins",
    "tier": 3,
+   "aliases": [
+    "Bruins",
+    "Bruin",
+    "UCLA Bruins"
+   ],
    "lenient": [
     {
      "line": "A team named after the bear. The deep counts the mascot."
@@ -838,7 +948,8 @@
    "answer": "North Sydney Bears",
    "tier": 3,
    "aliases": [
-    "Norths Bears"
+    "Norths Bears",
+    "Norths"
    ],
    "lenient": [
     {
@@ -858,9 +969,127 @@
   {
    "answer": "Cal Golden Bears",
    "tier": 3,
+   "aliases": [
+    "Golden Bears"
+   ],
    "lenient": [
     {
      "line": "A team named after the bear. The deep counts the mascot."
+    }
+   ]
+  },
+  {
+   "answer": "Aunt Lucy",
+   "tier": 3
+  },
+  {
+   "answer": "Uncle Pastuzo",
+   "tier": 3
+  },
+  {
+   "answer": "Little John",
+   "tier": 3
+  },
+  {
+   "answer": "Br'er Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Country Bears",
+   "tier": 3,
+   "aliases": [
+    "Country Bear Jamboree"
+   ]
+  },
+  {
+   "answer": "Bamse",
+   "tier": 3
+  },
+  {
+   "answer": "Armoured bears",
+   "tier": 3,
+   "aliases": [
+    "Armored bears",
+    "Panserbjørne"
+   ]
+  },
+  {
+   "answer": "Bear 747",
+   "tier": 3,
+   "aliases": [
+    "747"
+   ]
+  },
+  {
+   "answer": "Marsican brown bear",
+   "tier": 3
+  },
+  {
+   "answer": "True Heart Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Grams Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Hugs Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Baby Tugs Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Oopsy Bear",
+   "tier": 3
+  },
+  {
+   "answer": "Brisbane Bears",
+   "tier": 3,
+   "aliases": [
+    "Brisbane Bears AFL",
+    "Bears AFL"
+   ]
+  },
+  {
+   "answer": "Gummibär",
+   "tier": 3,
+   "aliases": [
+    "The Gummy Bear Song",
+    "Ich bin dein Gummibär"
+   ]
+  },
+  {
+   "answer": "Drop bear",
+   "tier": 3,
+   "aliases": [
+    "Drop bears"
+   ],
+   "lenient": [
+    {
+     "line": "A koala gone feral, by Aussie legend. Not real, but the deep has seen them drop."
+    }
+   ]
+  },
+  {
+   "answer": "Goldilocks",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a bear herself, but she ate one family of them out of porridge. The deep lets her in."
+    }
+   ]
+  },
+  {
+   "answer": "We're Going on a Bear Hunt",
+   "tier": 3,
+   "aliases": [
+    "Bear Hunt"
+   ],
+   "lenient": [
+    {
+     "line": "A book about a bear hunt more than a bear, but one waits in its cave. The deep counts it."
     }
    ]
   }
@@ -883,9 +1112,33 @@
     "Racoon",
     "Raccoon",
     "Wombat",
-    "Badger"
+    "Badger",
+    "Bearcat",
+    "Binturong",
+    "Kinkajou"
    ],
    "reason": "Bear-ish, but not a bear."
+  },
+  {
+   "answer": "Piglet",
+   "aliases": [
+    "Tigger",
+    "Eeyore",
+    "Christopher Robin",
+    "Bagheera",
+    "Mowgli",
+    "Shere Khan",
+    "King Louie",
+    "Kermit",
+    "Miss Piggy",
+    "Bill Badger",
+    "Mr Curry",
+    "Water bear",
+    "Tardigrade",
+    "Woolly bear",
+    "Bearded dragon"
+   ],
+   "reason": "A friend or namesake of a bear, but not a bear."
   }
  ],
  "section": "Starters"

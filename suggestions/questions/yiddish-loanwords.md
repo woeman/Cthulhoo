@@ -6,7 +6,7 @@ Rules: Any English word that came from Yiddish, with any common spelling.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (167 answers)
+## Accepted now (211 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,12 +14,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Chutzpah — Chutzpa | Hutzpah | Chutspah | Chuzpah | Hutzpa
 - Glitch
-- Schmooze — Shmooze | Schmoozing | Schmoozer | Shmoozing | Schmoose
-- Klutz — Klutzy | Klots
+- Schmooze — Shmooze | Schmoozing | Schmoozer | Shmoozing | Schmoose | Shmoozer
+- Klutz — Klutzy | Klots | Klutziness
 - Kosher — Not kosher | Kasher
-- Bagel — Bagels | Beigel | Beygl
+- Bagel — Bagels | Beigel | Beygl | Bagel and lox
 
-### Tier 2: common (125)
+### Tier 2: common (126)
 
 - Oy vey — Oy | Oy vey iz mir | Oi vey | Oy veh | Oy gevalt | Oy vay | Oi vay
 - Kvetch — Kvetching | Kvetcher | Kvetchy
@@ -43,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kibitz — Kibbitz | Kibitzer | Kibitzing | Kibbitzer
 - Meshuga — Meshugga | Meshuggener | Meshuggah | Meshugah | Meshugana | Meshuggeneh
 - Nebbish — Nebish | Nebekh | Nebech
-- Nudnik
+- Nudnik — Noodnik | Nudnick
 - Putz — Putzing around
 - Schlemiel — Shlemiel
 - Schlimazel — Shlimazel
@@ -54,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shmendrick
 - Shnorrer — Schnorrer
 - Shikse — Shiksa | Shiksah
-- Goy — Goyim
+- Goy — Goyim | Goyish
 - Landsman — Landsmen
 - Haimish — Heimish | Haimisch
 - Yiddishkeit
@@ -102,15 +102,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Avade
 - Schmutzig
 - Pupik — Pupick
-- Punim — Ponem
+- Punim — Ponem | Shayna punim | Shaina punim
 - Keppie — Keppe
-- Bubbeleh — Bubeleh | Bubele
+- Bubbeleh — Bubeleh | Bubele | Bubala | Bubbala
 - Tateleh — Tatele
 - Mamaleh — Mameleh
 - Zaydie — Zaidy | Zeide
 - Tante
 - Mishpocha — Mishpacha | Mishpokhe
-- Machatunim — Machetunim
+- Machatunim — Machetunim | Mechutanim
 - Yichus
 - Naches — Nachas
 - Tsuris — Tsoris | Tzuris
@@ -128,11 +128,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Babka
 - Hamantaschen — Hamantash
 - Kreplach
-- Kasha — Kasha varnishkes
+- Kasha — Kasha varnishkes | Varnishkes
 - Cholent — Tsholnt
 - Tzimmes — Tsimmes | Tsimes
 - Mandelbrot — Mandel bread
-- Matzo ball — Matzah ball | Knaidel | Kneidlach
+- Matzo ball — Matzah ball | Knaidel | Kneidlach | Matzah ball soup | Matzo ball soup
 - Matzo — Matzah | Matza
 - Schav
 - Lokshen — Lokshen kugel
@@ -146,22 +146,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pletzel
 - Shmura matzo
 - Shpilkes — Shpilkis
+- Dreidel — Dreidl | Dreydl
 
-### Tier 3: known to fans (34)
+### Tier 3: known to fans (66)
 
 - Yenta — Yente
 - Bubbe — Bubbie | Bubby
 - Zayde
-- Gelt
-- Ganef — Gonif
+- Gelt — Chanukah gelt | Hanukkah gelt
+- Ganef — Gonif | Ganiff | Gonof
 - Gesundheit
 - Glitzy — Glitz
 - Bupkis — Bubkes | Bupkus | Bubkis | Bubkus | Bobkes
 - Dreck
-- Fress
+- Fress — Fresser | Fressing
 - Kvell — Kvelling
 - Kishkes
-- Megillah — Whole megillah
+- Megillah — Whole megillah | Gantse megillah
 - Mishmash
 - Mitzvah
 - Nu — Nu so
@@ -175,7 +176,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shtetl
 - Shul
 - Shmendrik
-- Tush — Tushie | Tuchus | Tuches | Tukhes | Tochis | Tuchis
+- Tush — Tushie | Tuchus | Tuches | Tukhes | Tochis | Tuchis | Tokhes | Tuchas
 - Verklempt — Farklempt | Ferklempt | Verclempt
 - Yarmulke — Yarmulka | Yamaka | Yarmelke
 - Bialy
@@ -183,10 +184,53 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gefilte fish — Gefilte | Gefilta fish
 - Kugel
 - Rugelach — Rugalach | Rugelah
+- Daven — Davening | Davenen | Doven
+- Rebbe
+- Tallis — Tallit
+- Sheitel — Shaytl
+- Peyos — Payos | Payot
+- Golem — Goylem
+- Dybbuk — Dibbuk
+- Chazerai — Chazzerai | Hazerai
+- Chazzer — Chazer
+- Alter kocker — Alte kaker | Alter kaker
+- Potch
+- Zaftig — Zoftig | Zaftik
+- Boychik — Boychick
+- Shemozzle — Schemozzle | Schlemozzle | Shlemozzle
+- Mishegas — Mishegoss | Mishigas
+- Yutz
+- Torah
+- Talmud
+- Rabbi
+- Shabbat
+- Menorah
+- Hanukkah — Chanukah | Hanukah
+- Seder
+- Yom Kippur
+- Rosh Hashanah — Rosh Hashana
+- Kippah — Kippa
+- Shofar
+- Tefillin
+- Kibbutz
+- Purim
+- Mezuzah — Mezuza
+- Bimah
 
-### Tier 4: obscure (1)
+### Tier 4: obscure (12)
 
 - Klezmer
+- Ongepotchket — Ungapatchka
+- Shtarker
+- Glatt — Glatt kosher
+- Shayna maidel — Maideleh
+- Hoo-ha — Hoohah
+- Yontif — Yontiff
+- Mechaye — Mekhaye
+- Yold
+- Shidduch — Shiddukh
+- Shadchen — Shadkhn | Shadchan
+- Hondel — Handel
 
 ### Tier 6: rare jackpots (1)
 
@@ -196,4 +240,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Yiddish word | Hebrew | Jewish | German — "Which word? The deep wants an example."
+- Yiddish word | Hebrew | Jewish | German | Yiddishism — "Which word? The deep wants an example."

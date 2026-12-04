@@ -44,7 +44,9 @@
     "Old Nick",
     "Prince of Darkness",
     "Shaitan",
-    "Shaytan"
+    "Shaytan",
+    "Lucifer Morningstar",
+    "Samael Morningstar"
    ],
    "tier": 1
   },
@@ -62,7 +64,9 @@
    "aliases": [
     "Auriel",
     "Oriel",
-    "Uryan"
+    "Uryan",
+    "St Uriel",
+    "Archangel Uriel"
    ],
    "tier": 2
   },
@@ -70,7 +74,8 @@
    "answer": "Metatron",
    "aliases": [
     "Metraton",
-    "Mitatron"
+    "Mitatron",
+    "Enoch"
    ],
    "tier": 2
   },
@@ -90,7 +95,8 @@
    "aliases": [
     "Seraph",
     "Saraph",
-    "Serafim"
+    "Serafim",
+    "Seraphims"
    ],
    "tier": 2
   },
@@ -100,7 +106,8 @@
     "Cherub",
     "Cherubs",
     "Kerubim",
-    "Keruv"
+    "Keruv",
+    "Cherubims"
    ],
    "tier": 2
   },
@@ -117,7 +124,8 @@
    "aliases": [
     "Ophanim",
     "Ofanim",
-    "Erelim"
+    "Erelim",
+    "Throne"
    ],
    "tier": 2
   },
@@ -130,7 +138,9 @@
     "Dominations",
     "Lordships",
     "Principality",
-    "Rulers"
+    "Rulers",
+    "Dominion",
+    "Virtue"
    ],
    "tier": 2
   },
@@ -181,7 +191,8 @@
    "answer": "Chamuel",
    "aliases": [
     "Camael",
-    "Kamael"
+    "Kamael",
+    "Khamael"
    ],
    "tier": 2
   },
@@ -319,7 +330,9 @@
   {
    "answer": "Clarence",
    "aliases": [
-    "Clarence Odbody"
+    "Clarence Odbody",
+    "It's a Wonderful Life angel",
+    "Clarence the angel"
    ],
    "tier": 3,
    "lenient": [
@@ -331,6 +344,10 @@
   {
    "answer": "Castiel",
    "tier": 3,
+   "aliases": [
+    "Cas",
+    "Cass"
+   ],
    "lenient": [
     {
      "line": "An angel of TV or fiction. The deep allows it."
@@ -514,7 +531,11 @@
   },
   {
    "answer": "Zaphkiel",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Tzaphkiel",
+    "Tsaphkiel"
+   ]
   },
   {
    "answer": "Zagzagel",
@@ -666,7 +687,8 @@
    "aliases": [
     "Living creatures",
     "Hayyot",
-    "Chayot"
+    "Chayot",
+    "Chayot HaKodesh"
    ]
   },
   {
@@ -802,11 +824,175 @@
    "answer": "Hafaza",
    "tier": 3,
    "aliases": [
-    "Hafazah"
+    "Hafazah",
+    "Mu'aqqibat"
    ],
    "lenient": [
     {
      "line": "An angel of film, telly or books, or a lesser-known order. The deep allows it, halo slightly askew."
+    }
+   ]
+  },
+  {
+   "answer": "Zuriel",
+   "tier": 4
+  },
+  {
+   "answer": "Uzziel",
+   "tier": 4
+  },
+  {
+   "answer": "Raqib and Atid",
+   "tier": 4,
+   "aliases": [
+    "Raqib",
+    "Atid"
+   ]
+  },
+  {
+   "answer": "Amenadiel",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of TV or fiction. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tyrael",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of TV or fiction. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Islington",
+   "tier": 3,
+   "aliases": [
+    "Angel Islington"
+   ],
+   "lenient": [
+    {
+     "line": "An angel of TV or fiction. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Balthazar",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of TV or fiction. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Anna Milton",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of TV or fiction. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Zachariah",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of TV or fiction. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Imperius",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of TV or fiction. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Inarius",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of TV or fiction. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Malthael",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An angel of TV or fiction. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Weeping Angels",
+   "aliases": [
+    "Weeping angel"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Doctor Who's stone killers, angels in name only. Do not blink; the deep lets them in."
+    }
+   ]
+  },
+  {
+   "answer": "Grim Reaper",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Death in a cloak more than an angel, though the Angel of Death does the same job. The deep lets him in."
+    }
+   ]
+  },
+  {
+   "answer": "Putto",
+   "tier": 3,
+   "aliases": [
+    "Putti"
+   ],
+   "lenient": [
+    {
+     "line": "The chubby winged babies of Renaissance art. Cherubs, near enough; the deep counts them."
+    }
+   ]
+  },
+  {
+   "answer": "Angel of the North",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A statue with an angel's wings more than a being of scripture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Angel of Independence",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A statue with an angel's wings more than a being of scripture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Bethesda angel",
+   "tier": 4,
+   "aliases": [
+    "Angel of the Waters"
+   ],
+   "lenient": [
+    {
+     "line": "A statue with an angel's wings more than a being of scripture. The deep lets it in."
     }
    ]
   }
@@ -820,7 +1006,12 @@
     "Halo",
     "Wings",
     "God",
-    "Saint"
+    "Saint",
+    "Demon",
+    "Demons",
+    "Fallen angel",
+    "Fallen angels",
+    "Angel of Light"
    ],
    "reason": "Which angel? The deep wants a name."
   },
@@ -830,9 +1021,44 @@
     "Eros",
     "Valkyrie",
     "Fairy",
-    "Pegasus"
+    "Pegasus",
+    "Hermes",
+    "Nike",
+    "Psyche",
+    "Griffin",
+    "Gryphon",
+    "Sphinx",
+    "Garuda",
+    "Phoenix",
+    "Tooth fairy",
+    "Ghost",
+    "Spirit"
    ],
    "reason": "A winged being, but not an angel."
+  },
+  {
+   "answer": "Jinn",
+   "aliases": [
+    "Djinn",
+    "Genie"
+   ],
+   "reason": "A spirit of smokeless fire, a different being from an angel."
+  },
+  {
+   "answer": "Angel food cake",
+   "aliases": [
+    "Angel hair pasta",
+    "Angel Delight",
+    "Hells Angels",
+    "Los Angeles",
+    "LA Angels",
+    "Angel Falls",
+    "Angelina Jolie",
+    "Charlie's Angels",
+    "Victoria's Secret Angels",
+    "Angels in America"
+   ],
+   "reason": "An angel in name only. The deep wants one with wings."
   }
  ],
  "section": "Foundations"

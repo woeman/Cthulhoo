@@ -10,7 +10,10 @@
    "aliases": [
     "Pav",
     "Pavalova",
-    "Pavola"
+    "Pavola",
+    "Anna Pavlova",
+    "Pavlova cake",
+    "Pavlova Anna"
    ],
    "tier": 1
   },
@@ -29,7 +32,9 @@
     "Melba toast",
     "Melba",
     "Pêche Melba",
-    "Melba sauce"
+    "Melba sauce",
+    "Nellie Melba",
+    "Peach Melba ice cream"
    ],
    "tier": 1
   },
@@ -39,7 +44,9 @@
     "Caesar",
     "Ceasar salad",
     "Cesar salad",
-    "Caesar dressing"
+    "Caesar dressing",
+    "Caesar Cardini",
+    "Cardini salad"
    ],
    "tier": 1
   },
@@ -48,7 +55,9 @@
    "aliases": [
     "Wellington",
     "Wellington beef",
-    "Beef Welly"
+    "Beef Welly",
+    "Duke of Wellington",
+    "Wellington steak"
    ],
    "tier": 1
   },
@@ -58,7 +67,9 @@
     "Pizza Margherita",
     "Margherita",
     "Pizza margarita",
-    "Margarita pizza"
+    "Margarita pizza",
+    "Margherita of Savoy",
+    "Pizza Margherita Savoy"
    ],
    "tier": 1
   },
@@ -67,14 +78,19 @@
    "aliases": [
     "Eggs Benny",
     "Egg Benedict",
-    "Eggs Bene"
+    "Eggs Bene",
+    "Benedict",
+    "Lemuel Benedict",
+    "Eggs Benny Benedict",
+    "Oeufs Bénédictine"
    ],
    "tier": 2
   },
   {
    "answer": "Nachos",
    "aliases": [
-    "Nachos Anaya"
+    "Nachos Anaya",
+    "Ignacio Anaya"
    ],
    "tier": 2
   },
@@ -90,7 +106,9 @@
   {
    "answer": "Granny Smith",
    "aliases": [
-    "Granny Smith apple"
+    "Granny Smith apple",
+    "Maria Ann Smith",
+    "Granny Smith apples"
    ],
    "tier": 2
   },
@@ -114,12 +132,17 @@
   {
    "answer": "Carpaccio",
    "aliases": [
-    "Beef carpaccio"
+    "Beef carpaccio",
+    "Vittore Carpaccio"
    ],
    "tier": 2
   },
   {
    "answer": "Bellini",
+   "aliases": [
+    "Giovanni Bellini",
+    "Bellini cocktail"
+   ],
    "tier": 2
   },
   {
@@ -152,6 +175,10 @@
   },
   {
    "answer": "Oysters Rockefeller",
+   "aliases": [
+    "Rockefeller",
+    "John D Rockefeller"
+   ],
    "tier": 2
   },
   {
@@ -188,6 +215,9 @@
   },
   {
    "answer": "Waldorf salad",
+   "aliases": [
+    "Waldorf"
+   ],
    "tier": 2,
    "lenient": [
     {
@@ -222,7 +252,10 @@
    "answer": "Béchamel",
    "aliases": [
     "Bechamel sauce",
-    "White sauce"
+    "White sauce",
+    "Sauce Bechamel",
+    "Marquis de Béchamel",
+    "Louis de Béchamel"
    ],
    "tier": 2
   },
@@ -233,14 +266,17 @@
   {
    "answer": "Tournedos Rossini",
    "aliases": [
-    "Rossini"
+    "Rossini",
+    "Gioachino Rossini",
+    "Tournedos"
    ],
    "tier": 2
   },
   {
    "answer": "Sachertorte",
    "aliases": [
-    "Sacher cake"
+    "Sacher cake",
+    "Franz Sacher"
    ],
    "tier": 2
   },
@@ -257,7 +293,9 @@
    "answer": "Victoria sponge",
    "aliases": [
     "Victoria sandwich",
-    "Victoria sponge cake"
+    "Victoria sponge cake",
+    "Victoria cake",
+    "Queen Victoria cake"
    ],
    "tier": 2
   },
@@ -265,7 +303,8 @@
    "answer": "Charlotte",
    "aliases": [
     "Apple charlotte",
-    "Charlotte russe"
+    "Charlotte russe",
+    "Charlotte royale"
    ],
    "tier": 2
   },
@@ -294,6 +333,11 @@
   },
   {
    "answer": "Macadamia",
+   "aliases": [
+    "Macadamia nut",
+    "Macadamia nuts",
+    "John Macadam"
+   ],
    "tier": 3
   },
   {
@@ -301,7 +345,9 @@
    "aliases": [
     "Kaiserschmarrn",
     "Kaiser bun",
-    "Kaiser"
+    "Kaiser",
+    "Emperor's mess",
+    "Kaiser Franz Joseph"
    ],
    "tier": 3
   },
@@ -309,12 +355,17 @@
    "answer": "Mozart balls",
    "aliases": [
     "Mozartkugel",
-    "Mozartkugeln"
+    "Mozartkugeln",
+    "Mozart chocolate",
+    "Mozart"
    ],
    "tier": 3
   },
   {
    "answer": "Bananas Foster",
+   "aliases": [
+    "Richard Foster"
+   ],
    "tier": 3
   },
   {
@@ -340,14 +391,25 @@
   },
   {
    "answer": "Tom Collins",
+   "aliases": [
+    "John Collins"
+   ],
    "tier": 3
   },
   {
    "answer": "Shirley Temple",
+   "aliases": [
+    "Shirley Temple drink",
+    "Shirley Temple cocktail"
+   ],
    "tier": 3
   },
   {
    "answer": "Arnold Palmer",
+   "aliases": [
+    "Arnold Palmer drink",
+    "Half and half Arnold Palmer"
+   ],
    "tier": 3
   },
   {
@@ -369,7 +431,10 @@
     "Gong bao chicken",
     "Kung Po chicken",
     "Kung Pow chicken",
-    "Gong Bao"
+    "Gong Bao",
+    "Kung pao",
+    "Kung pao prawns",
+    "Ding Baozhen"
    ],
    "tier": 3
   },
@@ -385,17 +450,27 @@
   },
   {
    "answer": "Dongpo pork",
+   "aliases": [
+    "Dongpo",
+    "Su Dongpo"
+   ],
    "tier": 3
   },
   {
    "answer": "Mornay",
    "aliases": [
-    "Mornay sauce"
+    "Mornay sauce",
+    "Sauce Mornay"
    ],
    "tier": 3
   },
   {
    "answer": "Anzac biscuit",
+   "aliases": [
+    "Anzac",
+    "Anzac slice",
+    "Anzac cookies"
+   ],
    "tier": 3,
    "lenient": [
     {
@@ -431,12 +506,17 @@
    "aliases": [
     "Williams pear",
     "Bartlett",
-    "Williams"
+    "Williams",
+    "Enoch Bartlett"
    ],
    "tier": 3
   },
   {
    "answer": "Nesselrode pudding",
+   "aliases": [
+    "Nesselrode",
+    "Nesselrode pie"
+   ],
    "tier": 6,
    "lore": "A frozen chestnut pudding named after Count Karl Nesselrode, a Russian foreign minister of the 1800s, by his chef. It was once the dessert of New York."
   },
@@ -467,7 +547,8 @@
    "answer": "Lobster Thermidor",
    "tier": 2,
    "aliases": [
-    "Thermidor"
+    "Thermidor",
+    "Lobster Thermidor Napoleon"
    ]
   },
   {
@@ -519,7 +600,9 @@
    "answer": "Colbert sauce",
    "tier": 2,
    "aliases": [
-    "Sole Colbert"
+    "Sole Colbert",
+    "Colbert",
+    "Sauce Colbert"
    ]
   },
   {
@@ -550,11 +633,19 @@
   },
   {
    "answer": "Eggs Sardou",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Victorien Sardou"
+   ]
   },
   {
    "answer": "Oysters Kirkpatrick",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Kilpatrick",
+    "Kirkpatrick",
+    "Oysters Kilpatrick Australia"
+   ]
   },
   {
    "answer": "Oysters Bienville",
@@ -637,6 +728,832 @@
    "aliases": [
     "Youngberries"
    ]
+  },
+  {
+   "answer": "Tarte Tatin",
+   "aliases": [
+    "Tatin",
+    "Tarte tatin sisters",
+    "Tatin sisters",
+    "Apple tarte Tatin"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Princess cake",
+   "aliases": [
+    "Prinsesstårta",
+    "Princess torte"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bismarck herring",
+   "tier": 3,
+   "aliases": [
+    "Bismarck",
+    "Bismarck doughnut"
+   ]
+  },
+  {
+   "answer": "Esterházy torte",
+   "tier": 3,
+   "aliases": [
+    "Esterházy"
+   ]
+  },
+  {
+   "answer": "Dobos torte",
+   "tier": 3,
+   "aliases": [
+    "Dobostorta",
+    "Dobos"
+   ]
+  },
+  {
+   "answer": "Saint-Honoré cake",
+   "tier": 3,
+   "aliases": [
+    "St Honoré cake",
+    "Gâteau St-Honoré",
+    "St Honore"
+   ]
+  },
+  {
+   "answer": "Mapo tofu",
+   "tier": 3,
+   "aliases": [
+    "Mapo doufu",
+    "Pockmarked grandma tofu"
+   ]
+  },
+  {
+   "answer": "Salade Olivier",
+   "tier": 3,
+   "aliases": [
+    "Olivier salad",
+    "Olivier"
+   ]
+  },
+  {
+   "answer": "Omelette Arnold Bennett",
+   "tier": 3,
+   "aliases": [
+    "Arnold Bennett omelette"
+   ]
+  },
+  {
+   "answer": "Greengage",
+   "tier": 3,
+   "aliases": [
+    "Reine Claude",
+    "Gage plum"
+   ]
+  },
+  {
+   "answer": "Bing cherry",
+   "tier": 3,
+   "aliases": [
+    "Bing cherries"
+   ]
+  },
+  {
+   "answer": "Lady Grey",
+   "tier": 3,
+   "aliases": [
+    "Lady Grey tea"
+   ]
+  },
+  {
+   "answer": "Prince Albert pudding",
+   "tier": 3,
+   "aliases": [
+    "Albert pudding"
+   ]
+  },
+  {
+   "answer": "Rigó Jancsi",
+   "tier": 4
+  },
+  {
+   "answer": "Gundel pancake",
+   "tier": 4,
+   "aliases": [
+    "Gundel palacsinta",
+    "Pancake Gundel"
+   ]
+  },
+  {
+   "answer": "Prinzregententorte",
+   "tier": 4
+  },
+  {
+   "answer": "Fürst-Pückler ice cream",
+   "tier": 4,
+   "aliases": [
+    "Fürst Pückler"
+   ]
+  },
+  {
+   "answer": "Gerbeaud cake",
+   "tier": 4,
+   "aliases": [
+    "Zserbó"
+   ]
+  },
+  {
+   "answer": "Pischinger torte",
+   "tier": 4,
+   "aliases": [
+    "Pischinger"
+   ]
+  },
+  {
+   "answer": "Pozharsky cutlet",
+   "tier": 4,
+   "aliases": [
+    "Pozharsky"
+   ]
+  },
+  {
+   "answer": "Guriev porridge",
+   "tier": 4,
+   "aliases": [
+    "Guryev porridge"
+   ]
+  },
+  {
+   "answer": "Ledikeni",
+   "tier": 4,
+   "aliases": [
+    "Lady Kenny"
+   ]
+  },
+  {
+   "answer": "Abernethy biscuit",
+   "tier": 4,
+   "aliases": [
+    "Abernethy"
+   ]
+  },
+  {
+   "answer": "Johnson-tang",
+   "tier": 4,
+   "aliases": [
+    "Johnson stew"
+   ]
+  },
+  {
+   "answer": "King cake",
+   "tier": 4,
+   "aliases": [
+    "Galette des rois",
+    "Rosca de reyes"
+   ]
+  },
+  {
+   "answer": "Sloppy Joe",
+   "aliases": [
+    "Sloppy joes"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Said to be named after a cook called Joe. His name stuck to the bun. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Dagwood sandwich",
+   "tier": 3,
+   "aliases": [
+    "Dagwood",
+    "Dagwood dog"
+   ],
+   "lenient": [
+    {
+     "line": "Named after a character of fiction. A person of ink, but the deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Monte Cristo sandwich",
+   "tier": 3,
+   "aliases": [
+    "Monte Cristo"
+   ],
+   "lenient": [
+    {
+     "line": "Named after a character of fiction. A person of ink, but the deep counts him."
+    }
+   ]
+  },
+  {
+   "answer": "Napoleon",
+   "tier": 3,
+   "aliases": [
+    "Napoleon cake",
+    "Napoleon pastry"
+   ],
+   "lenient": [
+    {
+     "line": "Tied to Napoleon by name or by legend. The deep lets the little emperor in."
+    }
+   ]
+  },
+  {
+   "answer": "Chicken Marengo",
+   "tier": 3,
+   "aliases": [
+    "Marengo"
+   ],
+   "lenient": [
+    {
+     "line": "Tied to Napoleon by name or by legend. The deep lets the little emperor in."
+    }
+   ]
+  },
+  {
+   "answer": "Coronation chicken",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Made for the coronation of Queen Elizabeth II. Close enough to the lady herself; the deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Béarnaise",
+   "tier": 4,
+   "aliases": [
+    "Béarnaise sauce"
+   ],
+   "lenient": [
+    {
+     "line": "Named for a royal house or its homeland rather than one person. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bourbon biscuit",
+   "tier": 4,
+   "aliases": [
+    "Bourbon biscuits"
+   ],
+   "lenient": [
+    {
+     "line": "Named for a royal house or its homeland rather than one person. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mars bar",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Hershey bar",
+   "tier": 3,
+   "aliases": [
+    "Hershey's",
+    "Hershey"
+   ],
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Cadbury Dairy Milk",
+   "tier": 3,
+   "aliases": [
+    "Cadbury"
+   ],
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Baby Ruth",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Oh Henry!",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Clark bar",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Kellogg's Corn Flakes",
+   "tier": 3,
+   "aliases": [
+    "Kellogg's",
+    "Corn Flakes"
+   ],
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Heinz baked beans",
+   "tier": 3,
+   "aliases": [
+    "Heinz"
+   ],
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Campbell's soup",
+   "tier": 3,
+   "aliases": [
+    "Campbell's"
+   ],
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Chef Boyardee",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Orville Redenbacher",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Famous Amos",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Newman's Own",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Arnott's",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Darrell Lea",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Peters ice cream",
+   "tier": 3,
+   "aliases": [
+    "Peters"
+   ],
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Streets ice cream",
+   "tier": 3,
+   "aliases": [
+    "Streets"
+   ],
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Sara Lee",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ben & Jerry's",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Kraft",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Nestlé",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Lindt",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ferrero Rocher",
+   "tier": 3,
+   "aliases": [
+    "Ferrero"
+   ],
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Wrigley's",
+   "tier": 3,
+   "aliases": [
+    "Wrigley's gum"
+   ],
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Dr. Oetker",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "McCain",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Birds Eye",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ritz crackers",
+   "tier": 3,
+   "aliases": [
+    "Ritz"
+   ],
+   "lenient": [
+    {
+     "line": "A brand named after the person behind it. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Negroni",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A drink, named after a person. The deep raises a glass and allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Kir",
+   "tier": 3,
+   "aliases": [
+    "Kir royale"
+   ],
+   "lenient": [
+    {
+     "line": "A drink, named after a person. The deep raises a glass and allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Gimlet",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A drink, named after a person. The deep raises a glass and allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Gibson",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A drink, named after a person. The deep raises a glass and allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Gin rickey",
+   "tier": 3,
+   "aliases": [
+    "Rickey",
+    "Joe Rickey"
+   ],
+   "lenient": [
+    {
+     "line": "A drink, named after a person. The deep raises a glass and allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Harvey Wallbanger",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A drink, named after a person. The deep raises a glass and allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bobby Burns",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A drink, named after a person. The deep raises a glass and allows it."
+    }
+   ]
+  },
+  {
+   "answer": "John Daly",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A drink, named after a person. The deep raises a glass and allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Roy Rogers",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A drink, named after a person. The deep raises a glass and allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mary Pickford",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A drink, named after a person. The deep raises a glass and allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Pimm's",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A drink, named after a person. The deep raises a glass and allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Jack Daniel's",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Johnnie Walker",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Jim Beam",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Captain Morgan",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Smirnoff",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Gordon's gin",
+   "tier": 4,
+   "aliases": [
+    "Gordon's"
+   ],
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Tanqueray",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Dom Pérignon",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Veuve Clicquot",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Moët",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Penfolds",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Tooheys",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Coopers",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "James Boag's",
+   "tier": 4,
+   "aliases": [
+    "Boag's"
+   ],
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Foster's",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "Speight's",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
+  },
+  {
+   "answer": "McWilliam's",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A drink named after the person who first made it. The deep raises a glass."
+    }
+   ]
   }
  ],
  "traps": [
@@ -650,6 +1567,35 @@
     "Sauce"
    ],
    "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Hamburger",
+   "aliases": [
+    "Frankfurter",
+    "Wiener schnitzel",
+    "Berliner",
+    "Chicken Kiev",
+    "Chicken Kyiv",
+    "Bolognese",
+    "Eggs Florentine",
+    "Linzer torte",
+    "Bakewell tart",
+    "Eccles cake",
+    "Chelsea bun",
+    "Banbury cake",
+    "Dundee cake",
+    "Yorkshire pudding",
+    "Eton mess",
+    "Jaffa cake",
+    "Quiche Lorraine",
+    "Peking duck",
+    "Buffalo wings",
+    "Neapolitan ice cream",
+    "Black Forest cake",
+    "Cheddar",
+    "Champagne"
+   ],
+   "reason": "Named after a place, not a person."
   }
  ],
  "section": "Word play"

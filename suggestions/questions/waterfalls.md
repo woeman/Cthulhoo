@@ -6,7 +6,7 @@ Rules: Any named waterfall or falls in the world.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (625 answers)
+## Accepted now (652 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -18,7 +18,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (28)
 
-- Iguazu Falls — Iguaçu Falls | Iguazu | Iguassu Falls | Iguassu | Cataratas del Iguazú | Foz do Iguaçu
+- Iguazu Falls — Iguaçu Falls | Iguazu | Iguassu Falls | Iguassu | Cataratas del Iguazú | Foz do Iguaçu | Devil's Throat | Garganta del Diablo | Cataratas
 - Yosemite Falls
 - Jim Jim Falls — Jim Jim
 - Wallaman Falls
@@ -31,13 +31,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Skógafoss
 - Seljalandsfoss
 - Dettifoss
-- Rhine Falls
+- Rhine Falls — Rheinfall | Rheinfall Schaffhausen
 - Plitvice Falls — Plitvice Lakes | Plitvice | Veliki Slap | Plitvička jezera
-- Kaieteur Falls
+- Kaieteur Falls — Kaiteur | Kaieteur Falls Guyana
 - Tugela Falls
 - Sutherland Falls — Sutherland
 - Huka Falls — Huka
-- Bridal Veil Falls — Bridalveil Fall | Bridal Veil | Bridal Falls
+- Bridal Veil Falls — Bridalveil Fall | Bridal Veil | Bridal Falls | Bridal Veil Falls Blue Mountains
 - Havasu Falls
 - Multnomah Falls
 - Dunn's River Falls — Dunn's River
@@ -47,9 +47,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barron Falls
 - Horizontal Falls
 
-### Tier 3: known to fans (593)
+### Tier 3: known to fans (599)
 
-- Twin Falls
+- Twin Falls — Twin Falls Springbrook
 - Ellenborough Falls
 - MacKenzie Falls
 - Steavenson Falls
@@ -65,9 +65,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dudhsagar Falls
 - Khone Falls — Khone Phapheng
 - Erawan Falls
-- Murchison Falls
+- Murchison Falls — Kabalega Falls | Kabalega
 - Blue Nile Falls — Tis Issat | Tis Abay
-- Ouzoud Falls
+- Ouzoud Falls — Cascades d'Ouzoud
 - Reichenbach Falls
 - Trümmelbach Falls — Trummelbach
 - Staubbach Falls
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Steall Falls
 - Torc Waterfall
 - Powerscourt Waterfall
-- Montmorency Falls
+- Montmorency Falls — Chute Montmorency
 - Takakkaw Falls
 - Della Falls
 - Ruby Falls
@@ -256,7 +256,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - El Limón — Salto El Limón
 - 27 Waterfalls of Damajagua — Damajagua
 - Orinduik Falls
-- Yellowstone Falls — Lower Yellowstone Falls
+- Yellowstone Falls — Lower Yellowstone Falls | Lower Falls | Lower Falls of the Yellowstone | Upper Falls of the Yellowstone
 - Tower Fall
 - Gibbon Falls
 - Kepler Cascades
@@ -272,7 +272,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Christine Falls
 - Narada Falls
 - Latourell Falls
-- Horsetail Falls — Horsetail Fall
+- Horsetail Falls — Horsetail Fall | Firefall | Yosemite Firefall
 - Wahkeena Falls
 - Punch Bowl Falls
 - Silver Falls — South Falls
@@ -642,6 +642,36 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mossman Gorge
 - Bhedaghat — Dhuandhar Falls | Dhuandhar
 - Na Mueang Waterfall — Hin Lat
+- Helmcken Falls
+- Virginia Falls
+- Kakabeka Falls
+- Vettisfossen
+- Mardalsfossen
+- Kjelsfossen
+
+### Tier 4: obscure (21)
+
+- Dog Falls
+- Silver Strand Falls
+- Feather Falls
+- Karuma Falls
+- Rere Falls
+- Rjukanfossen
+- Ramnefossen
+- The Suitor — Friaren
+- Gaping Gill
+- Horseshoe Falls Tasmania — Horseshoe Falls Mount Field
+- Sylvia Falls
+- Hunlen Falls
+- Ithaca Falls
+- Spokane Falls
+- Sentinel Falls
+- Bash Bish Falls
+- Catarata del Toro
+- Chutes de Boali
+- Cachoeira da Fumaça — Fumaça Falls
+- Moconá Falls — Saltos del Moconá
+- Saltos del Monday — Monday Falls
 
 ### Tier 6: rare jackpots (1)
 
@@ -652,4 +682,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Waterfall | Falls | Cascade | Rapids | River | Cataract — "Which falls? The deep wants a name."
-- Amazon | Nile | Zambezi | Lake Victoria | Grand Canyon — "A river, lake or landmark, not a waterfall."
+- Amazon | Nile | Zambezi | Lake Victoria | Grand Canyon | Ningaloo | Uluru | Great Barrier Reef | Hoover Dam | Trevi Fountain | Fountain — "A river, lake or landmark, not a waterfall."

@@ -6,31 +6,31 @@ Rules: Any named law, principle, theory or effect from physics, chemistry, biolo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (302 answers)
+## Accepted now (332 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (4)
 
-- Newton's laws of motion — Newton's laws | Laws of motion | Newton's first law | Newton's second law | Newton's third law | F=ma | Newton's laws of physics | Law of inertia | Inertia | Action and reaction | Newton's 3rd law | Newton's 1st law | Newton's 2nd law | Every action has an equal and opposite reaction
-- Gravity — Law of gravity | Law of universal gravitation | Gravitation | Newton's law of gravity | Theory of gravity | Gravitational theory | Universal gravitation | Newton's law of universal gravitation | Newtonian gravity
-- Theory of relativity — Relativity | General relativity | Special relativity | E=mc2 | Einstein's theory of relativity | Theory of general relativity | Theory of special relativity | Mass-energy equivalence | Galilean relativity | Galilean invariance
-- Evolution — Theory of evolution | Natural selection | Survival of the fittest | Darwinism | Theory of natural selection | Darwin's theory | Darwin's theory of evolution | Evolutionary theory | Evolution by natural selection
+- Newton's laws of motion — Newton's laws | Laws of motion | Newton's first law | Newton's second law | Newton's third law | F=ma | Newton's laws of physics | Law of inertia | Inertia | Action and reaction | Newton's 3rd law | Newton's 1st law | Newton's 2nd law | Every action has an equal and opposite reaction | Newton | Isaac Newton | Newtonian mechanics | Classical mechanics
+- Gravity — Law of gravity | Law of universal gravitation | Gravitation | Newton's law of gravity | Theory of gravity | Gravitational theory | Universal gravitation | Newton's law of universal gravitation | Newtonian gravity | Newton's law of gravitation | Law of gravitation | Theory of gravitation
+- Theory of relativity — Relativity | General relativity | Special relativity | E=mc2 | Einstein's theory of relativity | Theory of general relativity | Theory of special relativity | Mass-energy equivalence | Galilean relativity | Galilean invariance | Einstein's theory | Einstein | Albert Einstein | Einstein's relativity
+- Evolution — Theory of evolution | Natural selection | Survival of the fittest | Darwinism | Theory of natural selection | Darwin's theory | Darwin's theory of evolution | Evolutionary theory | Evolution by natural selection | Darwin | Charles Darwin | Evolution theory
 
 ### Tier 2: common (249)
 
 - Big Bang — Big Bang theory | Big Bang model
-- Archimedes' principle — Eureka
-- Ohm's law
-- Boyle's law
-- Charles's law — Charles' law
-- Hooke's law
-- Laws of thermodynamics — Thermodynamics | First law of thermodynamics | Second law of thermodynamics | Entropy | Conservation of energy | Zeroth law of thermodynamics | Third law of thermodynamics | Law of conservation of energy | Law of entropy
-- Kepler's laws — Kepler's laws of planetary motion | Kepler's law
-- Bernoulli's principle — Bernoulli principle | Bernoulli's law
-- Pascal's law — Pascal's principle
-- Heisenberg's uncertainty principle — Uncertainty principle | Heisenberg | Heisenberg uncertainty principle
-- Quantum theory — Quantum mechanics | Quantum physics | Quantum field theory | Quantum electrodynamics | QED | Quantum chromodynamics | QCD | Quantum entanglement | Entanglement
+- Archimedes' principle — Eureka | Archimedes | Archimedes' law | Law of buoyancy | Buoyancy
+- Ohm's law — Ohm
+- Boyle's law — Boyle | Robert Boyle | Boyle–Mariotte law | Mariotte's law
+- Charles's law — Charles' law | Charles | Law of volumes
+- Hooke's law — Hooke | Robert Hooke | Law of elasticity
+- Laws of thermodynamics — Thermodynamics | First law of thermodynamics | Second law of thermodynamics | Entropy | Conservation of energy | Zeroth law of thermodynamics | Third law of thermodynamics | Law of conservation of energy | Law of entropy | Zeroth law | Energy conservation | Law of thermodynamics | Thermodynamic laws
+- Kepler's laws — Kepler's laws of planetary motion | Kepler's law | Kepler | Johannes Kepler | Laws of planetary motion
+- Bernoulli's principle — Bernoulli principle | Bernoulli's law | Bernoulli | Bernoulli's equation | Bernoulli equation
+- Pascal's law — Pascal's principle | Pascal
+- Heisenberg's uncertainty principle — Uncertainty principle | Heisenberg | Heisenberg uncertainty principle | Uncertainty | Heisenberg principle | Heisenberg's principle | Principle of uncertainty
+- Quantum theory — Quantum mechanics | Quantum physics | Quantum field theory | Quantum electrodynamics | QED | Quantum chromodynamics | QCD | Quantum entanglement | Entanglement | Quantum | Quantum physics theory
 - Plate tectonics — Continental drift | Theory of plate tectonics | Seafloor spreading
 - Germ theory — Germ theory of disease | Pasteur's germ theory
 - Cell theory
@@ -38,20 +38,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Conservation of mass — Law of conservation of mass | Lavoisier's law | Law of conservation of matter | Conservation of matter
 - Conservation of momentum — Law of conservation of momentum | Conservation of angular momentum
 - Doppler effect — Doppler | Doppler shift | Redshift | Blueshift
-- Murphy's law
-- Snell's law — Law of refraction
-- Coulomb's law
+- Murphy's law — Murphy
+- Snell's law — Law of refraction | Snell | Snell–Descartes law
+- Coulomb's law — Coulomb | Law of electrostatic attraction
 - Avogadro's law — Avogadro's number | Avogadro | Avogadro's hypothesis | Avogadro constant
-- Mendel's laws — Mendelian inheritance | Law of segregation | Law of independent assortment | Laws of inheritance | Mendel's laws of inheritance | Law of dominance | Mendelian genetics
-- Hubble's law — Hubble–Lemaître law
-- Pauli exclusion principle — Exclusion principle | Pauli principle | Pauli's exclusion principle
+- Mendel's laws — Mendelian inheritance | Law of segregation | Law of independent assortment | Laws of inheritance | Mendel's laws of inheritance | Law of dominance | Mendelian genetics | Mendel | Gregor Mendel | Mendelism
+- Hubble's law — Hubble–Lemaître law | Hubble | Edwin Hubble | Hubble constant | Hubble's constant | Hubble law
+- Pauli exclusion principle — Exclusion principle | Pauli principle | Pauli's exclusion principle | Pauli | Wolfgang Pauli
 - Le Chatelier's principle — Le Chatelier
-- Faraday's law — Faraday's law of induction
+- Faraday's law — Faraday's law of induction | Faraday | Michael Faraday | Electromagnetic induction | Law of induction | Faraday's law of electromagnetic induction
 - Law of conservation of charge — Conservation of charge
 - Law of definite proportions — Proust's law | Law of constant composition
 - Law of multiple proportions
 - Law of reciprocal proportions
-- Periodic law — Mendeleev's periodic law | Periodic table
+- Periodic law — Mendeleev's periodic law | Periodic table | Mendeleev | Dmitri Mendeleev
 - Octet rule
 - Markovnikov's rule — Markovnikov rule
 - Zaitsev's rule
@@ -67,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Valence bond theory
 - Molecular orbital theory
 - Crystal field theory
-- Ideal gas law — PV=nRT | Ideal gas equation
+- Ideal gas law — PV=nRT | Ideal gas equation | Gas laws | Gas law | General gas equation
 - Combined gas law
 - Amontons' law
 - Dalton's law of partial pressures
@@ -118,7 +118,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Noether's theorem
 - Principle of least action — Least action
 - Hamilton's principle
-- Law of falling bodies — Galileo's law of falling bodies
+- Law of falling bodies — Galileo's law of falling bodies | Galileo | Galileo's law | Galileo Galilei | Law of free fall
 - Pendulum law — Law of the pendulum
 - Torricelli's law
 - Stokes' law — Stokes's law
@@ -132,7 +132,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Steady state theory — Steady State
 - Inflation — Cosmic inflation | Inflationary theory
 - Hawking radiation
-- Black hole theory
+- Black hole theory — Black hole | Black holes
 - Chandrasekhar limit
 - Roche limit
 - Kepler's first law — Kepler's second law | Kepler's third law | Law of equal areas
@@ -163,7 +163,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Selfish gene
 - Neutral theory — Neutral theory of molecular evolution
 - Common descent — Universal common ancestry
-- Cope's rule
+- Cope's rule — Cope's law
 - Dollo's law
 - Gloger's rule
 - Foster's rule — Island rule
@@ -263,72 +263,103 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wagner's law
 - Malthusian theory — Malthusianism
 - Law of the jungle
-- Asimov's laws — Three Laws of Robotics | Laws of robotics
+- Asimov's laws — Three Laws of Robotics | Laws of robotics | Asimov's three laws | Asimov
 - Clarke's laws — Clarke's third law
 - Rule of thumb
 - Golden rule
 - Five-second rule — 5 second rule
 
-### Tier 3: known to fans (42)
+### Tier 3: known to fans (65)
 
-- Lenz's law
-- Gay-Lussac's law
+- Lenz's law — Lenz
+- Gay-Lussac's law — Gay-Lussac
 - Dalton's law — Dalton's atomic theory
-- Henry's law
-- Moore's law
+- Henry's law — Henry
+- Moore's law — Moore | Gordon Moore
 - String theory
 - Chaos theory — Butterfly effect
-- Occam's razor
+- Occam's razor — Occam | William of Ockham
 - Hardy–Weinberg principle — Hardy-Weinberg
 - Stefan–Boltzmann law — Stefan-Boltzmann
-- Wien's law
-- Planck's law — Planck constant | Planck's constant | Planck's quantum theory | Quantum hypothesis
-- Hund's rule — Aufbau principle | Pauli and Hund
-- Bragg's law
-- Kirchhoff's laws — Kirchhoff's current law | Kirchhoff's voltage law | Kirchoff's laws
-- Ampère's law
-- Gauss's law
-- Maxwell's equations
-- Fick's law — Fick's law of diffusion
-- Graham's law
-- Raoult's law
-- Beer–Lambert law — Beer's law
-- Steno's laws — Law of superposition | Superposition | Principle of superposition
+- Wien's law — Wien | Wien's displacement law | Wien displacement law
+- Planck's law — Planck constant | Planck's constant | Planck's quantum theory | Quantum hypothesis | Planck | Max Planck
+- Hund's rule — Aufbau principle | Pauli and Hund | Hund | Hund's rules
+- Bragg's law — Bragg
+- Kirchhoff's laws — Kirchhoff's current law | Kirchhoff's voltage law | Kirchoff's laws | Kirchhoff | Kirchhoff's law of thermal radiation
+- Ampère's law — Ampère
+- Gauss's law — Gauss law | Gauss | Gauss's law of electricity
+- Maxwell's equations — Maxwell | James Clerk Maxwell
+- Fick's law — Fick's law of diffusion | Fick | Fick's laws
+- Graham's law — Graham | Graham's law of effusion | Graham's law of diffusion
+- Raoult's law — Raoult
+- Beer–Lambert law — Beer's law | Beer-Lambert | Beer–Lambert–Bouguer law
+- Steno's laws — Law of superposition | Superposition | Principle of superposition | Steno | Nicolas Steno
 - Uniformitarianism
 - Gaia hypothesis — Gaia theory
-- Endosymbiotic theory
+- Endosymbiotic theory — Endosymbiosis | Endosymbiont theory
 - Inverse-square law
 - Superconductivity
 - Photoelectric effect
 - Greenhouse effect
-- Coriolis effect
+- Coriolis effect — Coriolis force | Coriolis
 - Tyndall effect
-- Placebo effect
-- Dunning–Kruger effect
-- Copernican principle — Heliocentrism | Heliocentric theory | Copernican model
+- Placebo effect — Placebo
+- Dunning–Kruger effect — Dunning-Kruger
+- Copernican principle — Heliocentrism | Heliocentric theory | Copernican model | Copernicus | Nicolaus Copernicus
 - Anthropic principle
 - Equivalence principle
-- Mach's principle
-- Huygens' principle
-- Fermat's principle — Principle of least time
-- Bode's law — Titius–Bode law
-- Benford's law
+- Mach's principle — Mach
+- Huygens' principle — Huygens | Huygens–Fresnel principle
+- Fermat's principle — Principle of least time | Fermat | Fermat's principle of least time
+- Bode's law — Titius–Bode law | Bode
+- Benford's law — Benford
+- Brownian motion
+- Observer effect
+- Quantum tunnelling — Quantum tunneling | Tunnelling
+- Superposition principle — Quantum superposition | Wave superposition
+- Law of reflection — Laws of reflection
+- Big Crunch
+- Big Rip
+- Heat death — Heat death of the universe
+- Multiverse — Multiverse theory | Multiverse hypothesis
+- Time dilation
+- Length contraction — Lorentz contraction
+- Twin paradox
+- Relativity of simultaneity
+- Geocentric model — Geocentrism | Geocentric theory | Ptolemaic system | Ptolemaic model
+- Law of attraction
+- Streisand effect
+- Law of the instrument — Maslow's hammer
+- Pythagorean theorem — Pythagoras' theorem | Pythagoras
+- Fermat's Last Theorem
+- Event horizon
+- Centrifugal force
+- Centripetal force
+- Tidal force — Tides
 
-### Tier 4: obscure (6)
+### Tier 4: obscure (13)
 
-- Zipf's law
+- Zipf's law — Zipf
 - Allen's rule — Bergmann's rule
-- Haeckel's law — Recapitulation theory
-- Lamarckism — Lamarck
+- Haeckel's law — Recapitulation theory | Haeckel | Ontogeny recapitulates phylogeny
+- Lamarckism — Lamarck | Lamarckian inheritance | Inheritance of acquired characteristics | Inheritance of acquired traits | Lamarckian evolution
 - Spontaneous generation
 - Phlogiston — Phlogiston theory
+- Nocebo effect — Nocebo
+- Newlands' law of octaves — Law of octaves
+- Great Filter
+- Grandfather paradox
+- Simulation hypothesis — Simulation theory
+- Luminiferous aether — Aether | Aether theory | Ether theory
+- Caloric theory — Caloric
 
 ### Tier 6: rare jackpots (1)
 
-- Stigler's law — Stigler's law of eponymy
+- Stigler's law — Stigler's law of eponymy | Stigler
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Law | Theory | Principle | Science | Physics | Chemistry | Biology | Hypothesis | Experiment | Fact — "Which one? The deep wants a name."
+- Law | Theory | Principle | Science | Physics | Chemistry | Biology | Hypothesis | Experiment | Fact | Theorem | Equation | Formula | Rule — "Which one? The deep wants a name."
+- Flat earth | Flat Earth theory — "Not a theory science holds. The deep has seen the curve from below."

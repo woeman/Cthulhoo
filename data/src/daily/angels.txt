@@ -6,23 +6,23 @@ rules: Any named angel, archangel or fallen angel from Jewish, Christian or Isla
 ---
 1 Gabriel | Archangel Gabriel | Jibril | Jibreel | St Gabriel | Saint Gabriel | Jibrail | Gavriel | Gabrielle
 1 Michael | Archangel Michael | Saint Michael | Mikail | St Michael | Michael the Archangel | Mikha'il | Mikhael | Mikael
-1 Lucifer | Satan | The Devil | Morning Star | Light-bearer | Lightbringer | Son of the morning | Old Nick | Prince of Darkness | Shaitan | Shaytan
+1 Lucifer | Satan | The Devil | Morning Star | Light-bearer | Lightbringer | Son of the morning | Old Nick | Prince of Darkness | Shaitan | Shaytan | Lucifer Morningstar | Samael Morningstar
 2 Raphael | Archangel Raphael | St Raphael | Saint Raphael | Rafael
-2 Uriel | Auriel | Oriel | Uryan
-2 Metatron | Metraton | Mitatron
+2 Uriel | Auriel | Oriel | Uryan | St Uriel | Saint Uriel | Archangel Uriel
+2 Metatron | Metraton | Mitatron | Enoch
 2 Azrael | Angel of Death | Malak al-Mawt | Izrail | Azra'il | Death angel
-2 Seraphim | Seraph | Saraph | Serafim
-2 Cherubim | Cherub | Cherubs | Kerubim | Keruv
+2 Seraphim | Seraph | Saraph | Serafim | Seraphims
+2 Cherubim | Cherub | Cherubs | Kerubim | Keruv | Cherubims
 2 Guardian angel | Guardian angels | Custodian angel
-2 Thrones | Ophanim | Ofanim | Erelim
-2 Dominions | Virtues | Powers | Principalities | Dominations | Lordships | Principality | Rulers
+2 Thrones | Ophanim | Ofanim | Erelim | Throne
+2 Dominions | Virtues | Powers | Principalities | Dominations | Lordships | Principality | Rulers | Dominion | Virtue
 2 Archangels | Archangel
 2 Samael | Sammael | Samiel
 2 Raziel
 2 Israfil | Israfel | Israfeel
 2 Sandalphon | Sandalfon
 2 Jophiel | Iophiel | Zophiel | Jofiel
-2 Chamuel | Camael | Kamael
+2 Chamuel | Camael | Kamael | Khamael
 2 Zadkiel | Tzadkiel | Zedekiel
 2 Ariel
 2 Haniel | Hanael | Anael
@@ -41,8 +41,8 @@ rules: Any named angel, archangel or fallen angel from Jewish, Christian or Isla
 3 Harut and Marut | Harut | Marut
 3 Munkar and Nakir | Munkar | Nakir
 3~ Iblis :: Seen in Islam as a jinn who refused to bow, not quite an angel. The deep allows it.
-3~ Clarence | Clarence Odbody :: The angel from It's a Wonderful Life. The deep hears a bell ring.
-3+~ Castiel | Aziraphale | Crowley :: An angel of TV or fiction. The deep allows it.
+3~ Clarence | Clarence Odbody | It's a Wonderful Life angel | Clarence the angel :: The angel from It's a Wonderful Life. The deep hears a bell ring.
+3+~ Castiel / Cas / Cass | Aziraphale | Crowley :: An angel of TV or fiction. The deep allows it.
 3~ Angel of Mons :: A legend of the First World War. The deep allows it.
 3 Angel Moroni | Moroni
 3 Watchers | Grigori | Irin
@@ -55,9 +55,18 @@ rules: Any named angel, archangel or fallen angel from Jewish, Christian or Isla
 3 Kokabiel | Kokabel
 3 Penemue
 6 Kiraman Katibin | Kiraman Katibeen :: In Islam, two noble scribes who sit on each person's shoulders, one writing down good deeds, the other bad, until the Day of Judgement.
-x Angel | Angels | Heaven | Halo | Wings | God | Saint :: Which angel? The deep wants a name.
-x Cupid | Eros | Valkyrie | Fairy | Pegasus :: A winged being, but not an angel.
+x Angel | Angels | Heaven | Halo | Wings | God | Saint | Demon | Demons | Fallen angel | Fallen angels | Angel of Light :: Which angel? The deep wants a name.
+x Cupid | Eros | Valkyrie | Fairy | Pegasus | Hermes | Nike | Psyche | Griffin | Gryphon | Sphinx | Garuda | Phoenix | Tooth fairy | Ghost | Spirit :: A winged being, but not an angel.
 # Widened 29 Nov 2026
-3+ Pravuil / Vretil / Radueriel | Sachiel | Cassiel | Cerviel | Hadraniel | Jehoel | Lailah / Laylah | Muriel | Nathanael / Nathaniel | Pahaliah | Puriel | Rikbiel | Sachael | Shamsiel | Tabris | Temeluchus | Vehuel | Zaphkiel | Zagzagel | Yehoel | Zachariel | Rampel | Gadreel | Arakiel / Araqiel | Armaros | Kasdeya | Yomiel | Batarel | Ananel | Ezeqeel | Satarel | Shamshiel | Duma / Dumah | Ithuriel | Abdiel | Zephon | Mulciber | Moloch | Belphegor | Astaroth | Baal | Mephistopheles / Mephisto | Satanael
-3+ Angel of the Lord / Angel of the LORD / Malakh YHWH | Destroying angel | Angel of the Bottomless Pit | Angel of Mercy | Angel of Peace | Recording angel | Angel of the Annunciation | Seven archangels | Four Living Creatures / Living creatures / Hayyot / Chayot | Hashmallim / Chashmallim | Malakhim / Malakim | Bene Elohim / Sons of God | Elohim | Arelim / Aralim | Ishim | Powers and principalities | Hamalat al-Arsh / Throne-bearers | Zabaniyah / Zabaniya | Amesha Spentas / Amesha Spenta | Vohu Manah | Fravashi / Fravashis | Sraosha | Spenta Mainyu | Devas | Apsaras | Gandharvas | Kinnara | Malak Taus / Melek Taus / Peacock Angel | Tawûsî Melek / Tawsi Melek
-3+~ Andrew the angel | Seth | Hafaza / Hafazah :: An angel of film, telly or books, or a lesser-known order. The deep allows it, halo slightly askew.
+3+ Pravuil / Vretil / Radueriel | Sachiel | Cassiel | Cerviel | Hadraniel | Jehoel | Lailah / Laylah | Muriel | Nathanael / Nathaniel | Pahaliah | Puriel | Rikbiel | Sachael | Shamsiel | Tabris | Temeluchus | Vehuel | Zaphkiel / Tzaphkiel / Tsaphkiel | Zagzagel | Yehoel | Zachariel | Rampel | Gadreel | Arakiel / Araqiel | Armaros | Kasdeya | Yomiel | Batarel | Ananel | Ezeqeel | Satarel | Shamshiel | Duma / Dumah | Ithuriel | Abdiel | Zephon | Mulciber | Moloch | Belphegor | Astaroth | Baal | Mephistopheles / Mephisto | Satanael
+3+ Angel of the Lord / Angel of the LORD / Malakh YHWH | Destroying angel | Angel of the Bottomless Pit | Angel of Mercy | Angel of Peace | Recording angel | Angel of the Annunciation | Seven archangels | Four Living Creatures / Living creatures / Hayyot / Chayot / Chayot HaKodesh | Hashmallim / Chashmallim | Malakhim / Malakim | Bene Elohim / Sons of God | Elohim | Arelim / Aralim | Ishim | Powers and principalities | Hamalat al-Arsh / Throne-bearers | Zabaniyah / Zabaniya | Amesha Spentas / Amesha Spenta | Vohu Manah | Fravashi / Fravashis | Sraosha | Spenta Mainyu | Devas | Apsaras | Gandharvas | Kinnara | Malak Taus / Melek Taus / Peacock Angel | Tawûsî Melek / Tawsi Melek
+3+~ Andrew the angel | Seth | Hafaza / Hafazah / Mu'aqqibat :: An angel of film, telly or books, or a lesser-known order. The deep allows it, halo slightly askew.
+# Widened 4 Dec 2026 (N32)
+4+ Zuriel | Uzziel | Raqib and Atid / Raqib / Atid
+3+~ Amenadiel | Tyrael | Islington / Angel Islington | Balthazar | Anna Milton | Zachariah | Imperius | Inarius | Malthael :: An angel of TV or fiction. The deep allows it.
+3~ Weeping Angels | Weeping angel :: Doctor Who's stone killers, angels in name only. Do not blink; the deep lets them in.
+3~ Grim Reaper :: Death in a cloak more than an angel, though the Angel of Death does the same job. The deep lets him in.
+3+~ Putto / Putti :: The chubby winged babies of Renaissance art. Cherubs, near enough; the deep counts them.
+4+~ Angel of the North | Angel of Independence | Bethesda angel / Angel of the Waters :: A statue with an angel's wings more than a being of scripture. The deep lets it in.
+x Jinn | Djinn | Genie :: A spirit of smokeless fire, a different being from an angel.
+x Angel food cake | Angel hair pasta | Angel Delight | Hells Angels | Los Angeles | LA Angels | Angel Falls | Angelina Jolie | Charlie's Angels | Victoria's Secret Angels | Angels in America :: An angel in name only. The deep wants one with wings.

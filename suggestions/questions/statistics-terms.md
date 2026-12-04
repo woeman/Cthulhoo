@@ -6,7 +6,7 @@ Rules: Any word or phrase used in statistics or probability, by its usual name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (367 answers)
+## Accepted now (403 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -27,13 +27,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Outlier — Anomaly
 - Sample — Sampling | Sample size | Sampled
 - Population
-- Normal distribution — Bell curve | Gaussian distribution | Gaussian | Normal curve | Bell-shaped curve | Gauss curve
+- Normal distribution — Bell curve | Gaussian distribution | Gaussian | Normal curve | Bell-shaped curve | Gauss curve | Normal
 - Percentile — Quartile | Interquartile range | IQR | Decile | Upper quartile | Lower quartile | Quintile | Quantile
 - Regression — Linear regression | Line of best fit | Regression analysis | Least squares | Ordinary least squares | OLS | Multiple regression | Logistic regression | Trend line | Regression line
 - Hypothesis — Null hypothesis | Hypothesis test | Alternative hypothesis | Null | H0 | Hypothesis testing | Significance test
-- P-value — p < 0.05
-- Confidence interval — 95% confidence interval | Confidence level
-- Margin of error
+- P-value — p < 0.05 | p | Probability value
+- Confidence interval — 95% confidence interval | Confidence level | CI | Interval estimate
+- Margin of error — Margin
 - Bias — Sampling bias | Selection bias | Response bias | Non-response bias | Confirmation bias | Statistical bias
 - Histogram
 - Bar chart — Bar graph | Column graph | Column chart
@@ -42,14 +42,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Box plot — Box and whisker plot | Box-and-whisker | Whiskers
 - Frequency — Frequency table | Relative frequency | Frequency distribution | Tally | Tally chart
 - Data — Dataset | Raw data | Big data | Datum
-- Variable — Independent variable | Dependent variable | Categorical variable | Continuous variable | Discrete variable | Qualitative | Quantitative
+- Variable — Independent variable | Dependent variable | Categorical variable | Continuous variable | Discrete variable | Qualitative | Quantitative | Control variable
 - Causation — Correlation is not causation
 - Statistical significance — Significance | Significant | Statistically significant | Significance level | Alpha
 - Random sample — Randomisation | Randomization | Random sampling | Simple random sample
-- Control group
+- Control group — Control
 - Skew — Skewness | Skewed | Positive skew | Negative skew | Left-skewed | Right-skewed
 - Distribution
-- Standard error
+- Standard error — SE | Std error
 - Z-score — Standard score | Z value
 - Population parameter — Parameter
 - Estimator — Estimate | Point estimate
@@ -57,7 +57,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Descriptive statistics
 - Inferential statistics
 - Summary statistics
-- Measures of central tendency — Central tendency
+- Measures of central tendency — Central tendency | Centre | Center
 - Measures of spread — Dispersion | Spread
 - Mean absolute deviation — MAD
 - Coefficient of variation — CV
@@ -85,20 +85,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - One-tailed test — One-tailed
 - Two-tailed test — Two-tailed
 - F-test — F statistic | F-distribution
-- Mann–Whitney U test — Mann-Whitney | Wilcoxon | Wilcoxon signed-rank
+- Mann–Whitney U test — Mann-Whitney | Wilcoxon | Wilcoxon signed-rank | Wilcoxon signed-rank test | Signed-rank test
 - Kruskal–Wallis
 - Fisher's exact test
 - Kolmogorov–Smirnov — KS test
 - Shapiro–Wilk
 - Levene's test
-- Tukey's test — Tukey HSD
+- Tukey's test — Tukey HSD | Tukey
 - Bonferroni — Bonferroni correction
 - Multiple comparisons — Multiple testing
 - False discovery rate — FDR
 - P-hacking — Data dredging
 - Publication bias
 - Replication crisis
-- Sampling error
+- Sampling error — Statistical error | Error
 - Non-sampling error
 - Standard error of the mean — SEM
 - Unbiased estimator
@@ -156,18 +156,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Machine learning
 - Data mining
 - Neural network
-- Bernoulli distribution — Bernoulli trial
+- Bernoulli distribution — Bernoulli trial | Bernoulli
 - Geometric distribution
 - Negative binomial
-- Hypergeometric distribution
+- Hypergeometric distribution — Hypergeometric
 - Multinomial
 - Gamma distribution
 - Beta distribution
 - Chi-squared distribution
 - Cauchy distribution
-- Weibull distribution
+- Weibull distribution — Weibull
 - Pareto distribution — Power law
-- Zipf distribution
+- Zipf distribution — Zipf's law | Zipf
 - Standard normal — Standard normal distribution
 - Probability density function — PDF
 - Cumulative distribution function — CDF
@@ -188,7 +188,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Intersection
 - Venn diagram
 - Tree diagram — Probability tree
-- Two-way table — Contingency table | Cross-tab
+- Two-way table — Contingency table | Cross-tab | Cross tabulation
 - Permutation — Permutations
 - Combination — Combinations
 - Factorial
@@ -208,7 +208,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ecological fallacy
 - Texas sharpshooter fallacy
 - Cherry picking
-- Lies, damned lies and statistics
+- Lies, damned lies and statistics — Damn lies | Damned lies
 - Spurious correlation
 - Correlation does not imply causation
 - Causal inference
@@ -280,11 +280,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Influential point — Cook's distance
 - Mahalanobis distance
 - Chebyshev's inequality
-- Empirical rule — 68-95-99.7 rule | 68–95–99.7
+- Empirical rule — 68-95-99.7 rule | 68–95–99.7 | Three sigma rule
 - Three sigma
 - Five sigma
 - Benford's law
-- Pareto principle — 80/20 rule
+- Pareto principle — 80/20 rule | Pareto
 - Long tail — Fat tail | Heavy tail
 - Black swan
 - Regression fallacy
@@ -327,7 +327,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pollster
 - Statistic — Sample statistic
 
-### Tier 3: known to fans (55)
+### Tier 3: known to fans (79)
 
 - T-test — Student's t-test | Paired t-test | Two-sample t-test | t statistic
 - Chi-squared — Chi-square | Chi squared test | Chi square test
@@ -338,13 +338,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Expected value — Expectation
 - Odds — Odds ratio | Log odds
 - Survey — Census | Poll | Questionnaire | Opinion poll
-- Bayes' theorem — Bayesian | Bayesian inference | Bayes' rule
-- Central limit theorem
+- Bayes' theorem — Bayesian | Bayesian inference | Bayes' rule | Bayes
+- Central limit theorem — CLT
 - Law of large numbers
 - Kurtosis
 - Binomial distribution — Binomial
 - Poisson distribution — Poisson
-- Degrees of freedom
+- Degrees of freedom — df | DoF
 - Type I error — False positive | Type one error | Alpha error
 - Type II error — False negative | Type two error | Beta error
 - Covariance
@@ -358,9 +358,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Simpson's paradox
 - Regression to the mean
 - Survivorship bias
-- Confounding variable — Confounder | Lurking variable
+- Confounding variable — Confounder | Lurking variable | Confounding | Confounding factor
 - Placebo
-- Double-blind — Blind trial | Randomised controlled trial | RCT | Single-blind | Blinding | Randomised control trial | Randomized controlled trial | Clinical trial
+- Double-blind — Blind trial | Randomised controlled trial | RCT | Single-blind | Blinding | Randomised control trial | Randomized controlled trial | Clinical trial | Blind | Blinded
 - Monte Carlo — Monte Carlo simulation
 - Bootstrapping — Bootstrap
 - Markov chain
@@ -370,7 +370,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Uniform distribution
 - Exponential distribution
 - Log-normal distribution — Lognormal
-- Student's t-distribution — T-distribution
+- Student's t-distribution — T-distribution | Student's t | Student t
 - Overfitting
 - Multicollinearity
 - Heteroskedasticity — Heteroscedasticity
@@ -384,6 +384,45 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Prior — Posterior | Prior probability | Posterior probability
 - Statistician
 - Stats
+- Deviation — Deviations
+- T-score
+- Kendall's tau — Kendall tau | Kendall rank correlation
+- Ordinal data — Ordinal
+- Nominal data — Nominal
+- Interval data — Interval | Interval scale
+- Ratio data — Ratio scale
+- Level of measurement — Levels of measurement
+- Frequentist — Frequentist statistics | Frequentism
+- Non-parametric — Non-parametric test
+- Parametric — Parametric test
+- McNemar's test — McNemar
+- Sign test
+- Error term — Disturbance term
+- Homoscedasticity — Homoskedasticity
+- Dimensionality reduction
+- Classification
+- Lorenz curve
+- Likert scale — Likert
+- Root mean square — RMS
+- Probability distribution
+- Marginal distribution
+- Experimental group — Treatment group
+- Average Joe
+
+### Tier 4: obscure (12)
+
+- MCMC — Markov chain Monte Carlo
+- Friedman test
+- Post hoc test — Post hoc
+- Structural equation modelling — Structural equation modeling
+- Reliability
+- Validity
+- Cronbach's alpha
+- Inter-rater reliability
+- Cohen's kappa — Kappa
+- Pilot study
+- Data point — Observation
+- Data science
 
 ### Tier 6: rare jackpots (1)
 

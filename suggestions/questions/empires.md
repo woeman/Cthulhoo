@@ -6,14 +6,14 @@ Rules: Any historical empire, by its usual name or the people or dynasty that ru
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (353 answers)
+## Accepted now (367 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
 - Roman Empire — Rome | Roman | Romans | Roman Republic | Ancient Rome | Western Roman Empire | Imperium Romanum | SPQR
-- British Empire — Britain | British | Empire on which the sun never sets | Great Britain | England | English Empire | United Kingdom | UK | Britannia | British Raj | The Raj
+- British Empire — Britain | British | Empire on which the sun never sets | Great Britain | England | English Empire | United Kingdom | UK | Britannia | British Raj | The Raj | Indian Empire | Empire of India
 - Ottoman Empire — Ottoman | Ottomans | Turkish Empire | Ottoman Turks | Sublime Porte | Ottomon Empire | Otoman Empire | Turkey | Osmanli
 - Mongol Empire — Mongol | Mongols | Genghis Khan | Mongolian Empire | Mongolia | Great Mongol Empire | Khanate
 - Persian Empire — Persia | Persian | Persians | Achaemenid Empire | Achaemenid | Achaemenids | Achaemenid Persian Empire | Achaemenian Empire | Iran | Cyrus the Great
@@ -23,19 +23,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (94)
 
 - Byzantine Empire — Byzantium | Byzantine | Byzantines | Eastern Roman Empire | East Roman Empire | Constantinople
-- Holy Roman Empire — HRE | Sacrum Imperium Romanum
+- Holy Roman Empire — HRE | Sacrum Imperium Romanum | Holy Roman | First Reich
 - Russian Empire — Russia | Tsarist Russia | Imperial Russia | Russian Tsardom | Tsardom of Russia | Romanov Empire
 - Spanish Empire — Spain | Spanish | Spanish colonial empire | Castile | Crown of Castile
-- French Empire — Napoleonic Empire | First French Empire | Second French Empire | Napoleon's empire | French colonial empire | Napoleon Bonaparte | Second Empire
+- French Empire — Napoleonic Empire | First French Empire | Second French Empire | Napoleon's empire | French colonial empire | Napoleon Bonaparte | Second Empire | Napoleon
 - Egyptian Empire — Ancient Egypt | Egypt | New Kingdom | Pharaohs | Pharaonic Egypt | New Kingdom of Egypt
 - Chinese Empire — China | Imperial China
 - Han Empire — Han | Han dynasty
-- Qing Empire — Qing | Qing dynasty | Manchu Empire
+- Qing Empire — Qing | Qing dynasty | Manchu Empire | Manchu | Manchu dynasty
 - Ming — Ming dynasty
 - Tang — Tang dynasty
 - Yuan — Yuan dynasty
 - Qin — Qin dynasty
-- Japanese Empire — Empire of Japan | Imperial Japan | Japan | Greater Japan
+- Japanese Empire — Empire of Japan | Imperial Japan | Japan | Greater Japan | Empire of the Rising Sun | Empire of the Sun
 - German Empire
 - Kaiserreich
 - Second Reich — Third Reich
@@ -45,21 +45,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Portuguese Empire — Portugal | Portuguese
 - Dutch Empire — Netherlands | Dutch | Dutch colonial empire
 - Mughal Empire — Mughal | Mughals | Moghul | Mogul Empire | Moghul Empire | Moghal Empire | Mughal India | Akbar
-- Macedonian Empire — Alexander the Great | Alexander's empire | Macedonia | Macedon | Hellenistic empire
+- Macedonian Empire — Alexander the Great | Alexander's empire | Macedonia | Macedon | Hellenistic empire | Greek Empire | Ancient Greek Empire | Hellenistic
 - Babylonian Empire — Babylon | Babylonian | Neo-Babylonian Empire
 - Assyrian Empire — Assyria | Assyrian | Neo-Assyrian Empire
 - Carthaginian Empire — Carthage | Carthaginian | Punic Empire
 - Maurya Empire — Mauryan Empire | Maurya | Mauryan | Ashoka
 - Gupta Empire — Gupta
-- Mali Empire — Mali | Mansa Musa | Malian Empire
-- Songhai Empire — Songhai | Songhay
+- Mali Empire — Mali | Mansa Musa | Malian Empire | Empire of Mali | Sundiata | Sundiata Keita
+- Songhai Empire — Songhai | Songhay | Askia | Askia Muhammad
 - Ghana Empire — Wagadou | Ghana
 - Khmer Empire — Khmer | Angkor | Angkor Empire | Angkor Wat
 - Ethiopian Empire — Abyssinia | Ethiopia | Abyssinian Empire
 - Zulu Empire — Zulu Kingdom | Zulu | Shaka
 - Soviet Union — USSR | Soviet Empire
 - American Empire — USA | United States | America
-- Galactic Empire — The Empire
+- Galactic Empire — The Empire | Star Wars Empire | Imperial Empire Star Wars
 - Klingon Empire
 - Romulan Empire
 - Seleucid Empire — Seleucid | Seleucids | Ptolemaic | Ptolemaic Kingdom | Ptolemies
@@ -67,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hittite Empire — Hittite | Hittites
 - Akkadian Empire — Akkad | Akkadian | Sargon
 - Umayyad Caliphate — Umayyad | Umayyads | Abbasid Caliphate | Abbasid | Abbasids | Caliphate | Islamic Caliphate
-- Rashidun
+- Rashidun — Rashidun Caliphate
 - Fatimid — Fatimids | Fatimid Caliphate
 - Arab Empire
 - Seljuk Empire — Seljuk | Seljuks | Timurid Empire | Timurid | Tamerlane | Timur
@@ -87,11 +87,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Champa
 - Dai Viet
 - Benin Empire — Kingdom of Benin
-- Asante — Ashanti Empire | Asante Empire | Ashanti
+- Asante — Ashanti Empire | Asante Empire | Ashanti | Empire of the Ashanti | Ashanti Kingdom
 - Kanem-Bornu — Kanem | Bornu
 - Oyo Empire
 - Kongo — Kingdom of Kongo
-- Aksum — Aksumite Empire
+- Aksum — Aksumite Empire | Kingdom of Aksum | Kingdom of Axum | Axumite Empire
 - Axum
 - Kush — Kushite | Kingdom of Kush | Meroë | Nubia
 - Great Zimbabwe
@@ -113,11 +113,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Golden Horde
 - Khazar Khaganate — Khazars
 - Xiongnu
-- Göktürks
+- Göktürks — Göktürk Khaganate | Turkic Khaganate | First Turkic Khaganate
 - Uyghur Khaganate
 - Italian Empire — Italy | Belgian Empire | Belgium | Congo Free State
 
-### Tier 3: known to fans (250)
+### Tier 3: known to fans (264)
 
 - Elamite Empire — Elam
 - Median Empire — Medes
@@ -125,7 +125,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mitanni
 - Urartu
 - Kushan Empire — Kushan
-- Pala Empire
+- Pala Empire — Pala
 - Rashtrakuta
 - Chalukya
 - Pallava
@@ -142,13 +142,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ilkhanate
 - Chagatai Khanate
 - Mamluk Sultanate — Mamluks
-- Ayyubid — Ayyubids
+- Ayyubid — Ayyubids | Saladin
 - Almohad — Almohads
 - Almoravid — Almoravids
 - Ghaznavid
 - Khwarazmian Empire
 - Latin Empire
-- Nicaean Empire
+- Nicaean Empire — Empire of Nicaea | Nicaea
 - Bulgarian Empire
 - Serbian Empire
 - Great Moravia
@@ -158,7 +158,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mataram
 - Brunei Empire
 - Sulu
-- Toungoo Empire
+- Toungoo Empire — Taungoo Empire
 - Konbaung
 - Lan Xang
 - Funan
@@ -222,7 +222,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Baekje
 - Balhae — Bohai
 - Yamato — Yamato Japan
-- Tokugawa shogunate — Tokugawa | Edo Japan
+- Tokugawa shogunate — Tokugawa | Edo Japan | Shogunate | Tokugawa Japan | Edo shogunate
 - Ashikaga shogunate
 - Kamakura shogunate
 - Ryukyu Kingdom — Ryukyu
@@ -264,11 +264,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sokoto Caliphate — Sokoto
 - Wadai
 - Darfur Sultanate
-- Funj Sultanate
+- Funj Sultanate — Sennar
 - Zagwe
 - Solomonic dynasty
 - Adal Sultanate
-- Ajuran Sultanate
+- Ajuran Sultanate — Ajuran
 - Kilwa Sultanate
 - Rozvi Empire — Rozvi
 - Mapungubwe
@@ -354,7 +354,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - German colonial empire
 - Song dynasty — Song Empire
 - Ndebele Kingdom — Mthwakazi | Matabele Kingdom
-- Omani Empire — Zanzibar Sultanate | Sultanate of Zanzibar
+- Omani Empire — Zanzibar Sultanate | Sultanate of Zanzibar | Oman | Sultanate of Oman | Muscat and Oman | Omani Sultanate
 - Kingdom of Israel — United Monarchy | Davidic kingdom
 - Hasmonean Kingdom — Hasmoneans
 - Sumer — Sumerians | Sumerian Empire
@@ -369,15 +369,31 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Iroquois Confederacy — Haudenosaunee
 - Powhatan Confederacy
 - Vikings — Viking Empire
+- Central African Empire — Bokassa
+- Nanda Empire — Nanda dynasty
+- Magadha — Magadha Empire
+- Kingdom of Georgia — Georgian Empire
+- Wassoulou Empire — Wassoulou
+- Toucouleur Empire — Tukulor Empire
+- Jolof Empire — Wolof Empire
+- Kaabu — Kaabu Empire
+- Kong Empire
+- Sultanate of Darfur
+- Hanseatic League — The Hanse
+- East India Company — British East India Company | EIC
+- Dutch East India Company — VOC
+- Hudson's Bay Company — Hudson Bay Company
 
 ### Tier 6: rare jackpots (2)
 
 - Tuʻi Tonga Empire — Tu'i Tonga | Tongan Empire
 - Empire of Trebizond — Trebizond
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Kingdom | Country | Nation | Colony | Colonies | Dynasty | Republic | Emperor — "Which empire? The deep wants it by name."
-- Empire State Building | Empire Strikes Back | Boardwalk Empire | Empire magazine — "That is only a namesake. Which real empire?"
+- Kingdom | Country | Nation | Colony | Colonies | Dynasty | Republic | Emperor | Commonwealth | Monarchy | Colonialism | Imperialism | Superpower — "Which empire? The deep wants it by name."
+- Empire State Building | Empire Strikes Back | Boardwalk Empire | Empire magazine | Empire Records | Empire biscuit | Empire Theatre | Empire State | Empire Earth | Age of Empires | Total War | Rome Total War | Civilization | Lego Empire — "That is only a namesake. Which real empire?"
+- Google | Apple | Microsoft | McDonald's | Disney | Facebook — "A business empire is still a business. The deep wants one with a throne."
+- Timbuktu | Gao | Mesopotamia — "A great city or land of empires, but not one by name."

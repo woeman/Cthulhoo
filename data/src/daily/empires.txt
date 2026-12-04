@@ -5,46 +5,46 @@ flavor: Every empire believes it will last forever. The deep has their crowns in
 rules: Any historical empire, by its usual name or the people or dynasty that ruled it.
 ---
 1 Roman Empire | Rome | Roman | Romans | Roman Republic | Ancient Rome | Western Roman Empire | Imperium Romanum | SPQR
-1 British Empire | Britain | British | Empire on which the sun never sets | Great Britain | England | English Empire | United Kingdom | UK | Britannia | British Raj | The Raj
+1 British Empire | Britain | British | Empire on which the sun never sets | Great Britain | England | English Empire | United Kingdom | UK | Britannia | British Raj | The Raj | Indian Empire | Empire of India
 1 Ottoman Empire | Ottoman | Ottomans | Turkish Empire | Ottoman Turks | Sublime Porte | Ottomon Empire | Otoman Empire | Turkey | Osmanli
 1 Mongol Empire | Mongol | Mongols | Genghis Khan | Mongolian Empire | Mongolia | Great Mongol Empire | Khanate
 1 Persian Empire | Persia | Persian | Persians | Achaemenid Empire | Achaemenid | Achaemenids | Achaemenid Persian Empire | Achaemenian Empire | Iran | Cyrus the Great
 1 Aztec Empire | Aztec | Aztecs | Mexica | Triple Alliance | Tenochtitlan
 1 Inca Empire | Inca | Incas | Tawantinsuyu | Inka | Incan Empire | Inca civilisation
 2 Byzantine Empire | Byzantium | Byzantine | Byzantines | Eastern Roman Empire | East Roman Empire | Constantinople
-2 Holy Roman Empire | HRE | Sacrum Imperium Romanum
+2 Holy Roman Empire | HRE | Sacrum Imperium Romanum | Holy Roman | First Reich
 2 Russian Empire | Russia | Tsarist Russia | Imperial Russia | Russian Tsardom | Tsardom of Russia | Romanov Empire
 2 Spanish Empire | Spain | Spanish | Spanish colonial empire | Castile | Crown of Castile
-2 French Empire | Napoleonic Empire | First French Empire | Second French Empire | Napoleon's empire | French colonial empire | Napoleon Bonaparte | Second Empire
+2 French Empire | Napoleonic Empire | First French Empire | Second French Empire | Napoleon's empire | French colonial empire | Napoleon Bonaparte | Second Empire | Napoleon
 2 Egyptian Empire | Ancient Egypt | Egypt | New Kingdom | Pharaohs | Pharaonic Egypt | New Kingdom of Egypt
 2 Chinese Empire | China | Imperial China
-2+ Han Empire / Han / Han dynasty | Qing Empire / Qing / Qing dynasty / Manchu Empire | Ming / Ming dynasty | Tang / Tang dynasty | Yuan / Yuan dynasty | Qin / Qin dynasty
-2 Japanese Empire | Empire of Japan | Imperial Japan | Japan | Greater Japan
+2+ Han Empire / Han / Han dynasty | Qing Empire / Qing / Qing dynasty / Manchu Empire / Manchu / Manchu dynasty | Ming / Ming dynasty | Tang / Tang dynasty | Yuan / Yuan dynasty | Qin / Qin dynasty
+2 Japanese Empire | Empire of Japan | Imperial Japan | Japan | Greater Japan | Empire of the Rising Sun | Empire of the Sun
 2+ German Empire | Kaiserreich | Second Reich / Third Reich | Nazi Germany | Reich
 2 Austro-Hungarian Empire | Austria-Hungary | Austro Hungarian | Habsburg Empire | Habsburgs | Austrian Empire | Austro-Hungary | Dual Monarchy
 2 Portuguese Empire | Portugal | Portuguese
 2 Dutch Empire | Netherlands | Dutch | Dutch colonial empire
 2 Mughal Empire | Mughal | Mughals | Moghul | Mogul Empire | Moghul Empire | Moghal Empire | Mughal India | Akbar
-2 Macedonian Empire | Alexander the Great | Alexander's empire | Macedonia | Macedon | Hellenistic empire
+2 Macedonian Empire | Alexander the Great | Alexander's empire | Macedonia | Macedon | Hellenistic empire | Greek Empire | Ancient Greek Empire | Hellenistic
 2 Babylonian Empire | Babylon | Babylonian | Neo-Babylonian Empire
 2 Assyrian Empire | Assyria | Assyrian | Neo-Assyrian Empire
 2 Carthaginian Empire | Carthage | Carthaginian | Punic Empire
 2 Maurya Empire | Mauryan Empire | Maurya | Mauryan | Ashoka
 2 Gupta Empire | Gupta
-2 Mali Empire | Mali | Mansa Musa | Malian Empire
-2 Songhai Empire | Songhai | Songhay
+2 Mali Empire | Mali | Mansa Musa | Malian Empire | Empire of Mali | Sundiata | Sundiata Keita
+2 Songhai Empire | Songhai | Songhay | Askia | Askia Muhammad
 2 Ghana Empire | Wagadou | Ghana
 2 Khmer Empire | Khmer | Angkor | Angkor Empire | Angkor Wat
 2 Ethiopian Empire | Abyssinia | Ethiopia | Abyssinian Empire
 2 Zulu Empire | Zulu Kingdom | Zulu | Shaka
 2~ Soviet Union | USSR | Soviet Empire :: An empire in all but name, some say. The deep lets it march in.
 2~ American Empire | USA | United States | America :: Some call it one. The deep stays out of the argument and lets it pass.
-2+~ Galactic Empire / The Empire | Klingon Empire | Romulan Empire :: An empire from fiction. The deep lets it in, but keeps the Death Star out.
+2+~ Galactic Empire / The Empire / Star Wars Empire / Imperial Empire Star Wars | Klingon Empire | Romulan Empire :: An empire from fiction. The deep lets it in, but keeps the Death Star out.
 2 Seleucid Empire | Seleucid | Seleucids | Ptolemaic | Ptolemaic Kingdom | Ptolemies
 2 Parthian Empire | Parthia | Parthian | Sasanian Empire | Sassanid Empire | Sasanian | Sassanid | Sassanids
 2 Hittite Empire | Hittite | Hittites
 2 Akkadian Empire | Akkad | Akkadian | Sargon
-2+ Umayyad Caliphate / Umayyad / Umayyads / Abbasid Caliphate / Abbasid / Abbasids / Caliphate / Islamic Caliphate | Rashidun | Fatimid / Fatimids / Fatimid Caliphate | Arab Empire
+2+ Umayyad Caliphate / Umayyad / Umayyads / Abbasid Caliphate / Abbasid / Abbasids / Caliphate / Islamic Caliphate | Rashidun / Rashidun Caliphate | Fatimid / Fatimids / Fatimid Caliphate | Arab Empire
 2 Seljuk Empire | Seljuk | Seljuks | Timurid Empire | Timurid | Tamerlane | Timur
 2 Carolingian Empire | Carolingian | Charlemagne | Frankish Empire | Franks | Frankish Empire of Charlemagne
 2 Angevin Empire | Angevin | Plantagenet
@@ -55,28 +55,34 @@ rules: Any historical empire, by its usual name or the people or dynasty that ru
 2 Korean Empire | Joseon | Goryeo | Silla
 2 Vijayanagara Empire | Vijayanagara | Chola Empire | Chola | Cholas | Maratha Empire | Maratha | Marathas | Sikh Empire | Delhi Sultanate
 2+ Srivijaya | Majapahit | Ayutthaya | Pagan Empire | Bagan | Champa | Dai Viet
-2+ Benin Empire / Kingdom of Benin | Asante / Ashanti Empire / Asante Empire / Ashanti | Kanem-Bornu / Kanem / Bornu | Oyo Empire | Kongo / Kingdom of Kongo | Aksum / Aksumite Empire | Axum | Kush / Kushite / Kingdom of Kush / Meroë / Nubia | Great Zimbabwe | Mutapa / Kingdom of Mutapa | Monomotapa
+2+ Benin Empire / Kingdom of Benin | Asante / Ashanti Empire / Asante Empire / Ashanti / Empire of the Ashanti / Ashanti Kingdom | Kanem-Bornu / Kanem / Bornu | Oyo Empire | Kongo / Kingdom of Kongo | Aksum / Aksumite Empire / Kingdom of Aksum / Kingdom of Axum / Axumite Empire | Axum | Kush / Kushite / Kingdom of Kush / Meroë / Nubia | Great Zimbabwe | Mutapa / Kingdom of Mutapa | Monomotapa
 2+~ Olmec | Maya | Mayan Empire | Mayans | Toltec | Toltec Empire | Tiwanaku | Wari | Chimú / Chimor | Chimu :: More a civilisation than an empire, but the deep is in no mood to quibble.
-2+ Hunnic Empire | Huns | Attila / Attila the Hun | Avar Khaganate / Avars | Golden Horde | Khazar Khaganate / Khazars | Xiongnu | Göktürks | Gokturks | Uyghur Khaganate
+2+ Hunnic Empire | Huns | Attila / Attila the Hun | Avar Khaganate / Avars | Golden Horde | Khazar Khaganate / Khazars | Xiongnu | Göktürks / Göktürk Khaganate / Turkic Khaganate / First Turkic Khaganate | Gokturks | Uyghur Khaganate
 2 Italian Empire | Italy | Belgian Empire | Belgium | Congo Free State
-3+ Elamite Empire / Elam | Median Empire / Medes | Neo-Sumerian Empire / Ur III | Mitanni | Urartu | Kushan Empire / Kushan | Pala Empire | Rashtrakuta | Chalukya | Pallava | Satavahana | Hoysala | Kanva | Shunga | Gurjara-Pratihara | Ahom | Durrani Empire | Afsharid | Safavid Empire / Safavid | Qajar | Ilkhanate | Chagatai Khanate | Mamluk Sultanate / Mamluks | Ayyubid / Ayyubids | Almohad / Almohads | Almoravid / Almoravids | Ghaznavid | Khwarazmian Empire | Latin Empire | Nicaean Empire | Bulgarian Empire | Serbian Empire | Great Moravia | Kievan Rus / Kyivan Rus
-3+ Tondo | Sultanate of Malacca / Malacca | Mataram | Brunei Empire | Sulu | Toungoo Empire | Konbaung | Lan Xang | Funan | Kingdom of Hawaii / Hawaiian Kingdom | Kalinga | Rouran Khaganate | Tibetan Empire | Liao | Jin / Jin dynasty | Western Xia | Nanzhao | Dali
+3+ Elamite Empire / Elam | Median Empire / Medes | Neo-Sumerian Empire / Ur III | Mitanni | Urartu | Kushan Empire / Kushan | Pala Empire / Pala | Rashtrakuta | Chalukya | Pallava | Satavahana | Hoysala | Kanva | Shunga | Gurjara-Pratihara | Ahom | Durrani Empire | Afsharid | Safavid Empire / Safavid | Qajar | Ilkhanate | Chagatai Khanate | Mamluk Sultanate / Mamluks | Ayyubid / Ayyubids / Saladin | Almohad / Almohads | Almoravid / Almoravids | Ghaznavid | Khwarazmian Empire | Latin Empire | Nicaean Empire / Empire of Nicaea / Nicaea | Bulgarian Empire | Serbian Empire | Great Moravia | Kievan Rus / Kyivan Rus
+3+ Tondo | Sultanate of Malacca / Malacca | Mataram | Brunei Empire | Sulu | Toungoo Empire / Taungoo Empire | Konbaung | Lan Xang | Funan | Kingdom of Hawaii / Hawaiian Kingdom | Kalinga | Rouran Khaganate | Tibetan Empire | Liao | Jin / Jin dynasty | Western Xia | Nanzhao | Dali
 6 Tuʻi Tonga Empire | Tu'i Tonga | Tui Tonga | Tongan Empire :: From around 950 AD Tonga's sacred kings ruled or took tribute across much of western Polynesia, from Samoa to Niue, by great double-hulled canoe.
 6 Empire of Trebizond | Trebizond :: A Byzantine breakaway on the Black Sea that outlived Constantinople, falling to the Ottomans only in 1461.
-x Empire | Kingdom | Country | Nation | Colony | Colonies | Dynasty | Republic | Emperor :: Which empire? The deep wants it by name.
-x Empire State Building | Empire Strikes Back | The Empire Strikes Back | Boardwalk Empire | Empire magazine :: That is only a namesake. Which real empire?
+x Empire | Kingdom | Country | Nation | Colony | Colonies | Dynasty | Republic | Emperor | Commonwealth | Monarchy | Colonialism | Imperialism | Superpower :: Which empire? The deep wants it by name.
+x Empire State Building | Empire Strikes Back | The Empire Strikes Back | Boardwalk Empire | Empire magazine | Empire Records | Empire biscuit | Empire Theatre | Empire State | Empire Earth | Age of Empires | Total War | Rome Total War | Civilization | Lego Empire :: That is only a namesake. Which real empire?
 # Widened 29 Nov 2026
 3+ Old Babylonian | Kassite / Kassites | Phoenicia / Phoenicians | Minoans / Minoan | Mycenae / Mycenaeans | Athenian Empire / Delian League / Athens | Spartan hegemony / Sparta | Etruscans | Dacia | Numidia | Pontus | Armenian Empire / Kingdom of Armenia / Tigranes | Nabataean Kingdom / Nabataeans | Palmyrene Empire / Palmyra / Zenobia | Gallic Empire | Hephthalite Empire / Hephthalites | Kidarites | Sogdia | Bactria / Greco-Bactrian Kingdom | Indo-Greek Kingdom | Indo-Scythians | Western Satraps | Pandya / Pandyan | Chera | Kakatiya | Kadamba | Vakataka | Harsha / Harsha's empire | Bengal Sultanate | Bahmani Sultanate | Deccan Sultanates | Mysore / Kingdom of Mysore / Tipu Sultan | Sur Empire / Sher Shah Suri | Lodi | Tughlaq | Khalji | Mamluk dynasty | Ghurid | Gorkha / Kingdom of Nepal
-3+ Zhou / Zhou dynasty | Shang / Shang dynasty | Sui | Northern Wei | Xia | Empire of China | Taiping Heavenly Kingdom | Manchukuo | Goguryeo / Koguryo | Baekje | Balhae / Bohai | Yamato / Yamato Japan | Tokugawa shogunate / Tokugawa / Edo Japan | Ashikaga shogunate | Kamakura shogunate | Ryukyu Kingdom / Ryukyu | Sailendra | Mataram Sultanate | Aceh Sultanate | Johor Sultanate | Pagan Kingdom | Taungoo | Hanthawaddy | Mrauk U | Lanna | Sukhothai | Rattanakosin / Siam | Nguyen dynasty / Nguyễn | Le dynasty | Tran dynasty | Vietnamese Empire / Đại Nam / Dai Nam | Shaybanids | Kazakh Khanate | Khiva / Khanate of Khiva | Bukhara / Emirate of Bukhara | Kokand | Kara-Khanid | Tangut / Tangut Empire | Jurchen / Jurchens | Kara Khitai / Qara Khitai | Yuezhi | Sakas / Scythians / Scythia | Sarmatians | Cumans | Pechenegs | Bulgars / Volga Bulgaria
+3+ Zhou / Zhou dynasty | Shang / Shang dynasty | Sui | Northern Wei | Xia | Empire of China | Taiping Heavenly Kingdom | Manchukuo | Goguryeo / Koguryo | Baekje | Balhae / Bohai | Yamato / Yamato Japan | Tokugawa shogunate / Tokugawa / Edo Japan / Shogunate / Tokugawa Japan / Edo shogunate | Ashikaga shogunate | Kamakura shogunate | Ryukyu Kingdom / Ryukyu | Sailendra | Mataram Sultanate | Aceh Sultanate | Johor Sultanate | Pagan Kingdom | Taungoo | Hanthawaddy | Mrauk U | Lanna | Sukhothai | Rattanakosin / Siam | Nguyen dynasty / Nguyễn | Le dynasty | Tran dynasty | Vietnamese Empire / Đại Nam / Dai Nam | Shaybanids | Kazakh Khanate | Khiva / Khanate of Khiva | Bukhara / Emirate of Bukhara | Kokand | Kara-Khanid | Tangut / Tangut Empire | Jurchen / Jurchens | Kara Khitai / Qara Khitai | Yuezhi | Sakas / Scythians / Scythia | Sarmatians | Cumans | Pechenegs | Bulgars / Volga Bulgaria
 3+ Purépecha / Tarascan Empire / Tarascans | Comanche Empire / Comancheria / Comanche | Haitian Empire / Empire of Haiti | Second Mexican Empire / Maximilian
-3+ Dahomey / Kingdom of Dahomey | Sokoto Caliphate / Sokoto | Wadai | Darfur Sultanate | Funj Sultanate | Zagwe | Solomonic dynasty | Adal Sultanate | Ajuran Sultanate | Kilwa Sultanate | Rozvi Empire / Rozvi | Mapungubwe | Lunda Empire / Lunda | Luba Empire / Luba | Kuba Kingdom | Buganda / Kingdom of Buganda | Bunyoro / Bunyoro-Kitara | Merina / Merina Kingdom / Madagascar | Ayyubid Sultanate | Almohad Caliphate | Marinid / Marinids | Saadi / Saadian | Alaouite | Hafsid | Ziyanid | Idrisid | Aghlabid | Tulunid | Ikhshidid | Muhammad Ali dynasty / Khedivate of Egypt | Mahdist State / Mahdist Sudan
+3+ Dahomey / Kingdom of Dahomey | Sokoto Caliphate / Sokoto | Wadai | Darfur Sultanate | Funj Sultanate / Sennar | Zagwe | Solomonic dynasty | Adal Sultanate | Ajuran Sultanate / Ajuran | Kilwa Sultanate | Rozvi Empire / Rozvi | Mapungubwe | Lunda Empire / Lunda | Luba Empire / Luba | Kuba Kingdom | Buganda / Kingdom of Buganda | Bunyoro / Bunyoro-Kitara | Merina / Merina Kingdom / Madagascar | Ayyubid Sultanate | Almohad Caliphate | Marinid / Marinids | Saadi / Saadian | Alaouite | Hafsid | Ziyanid | Idrisid | Aghlabid | Tulunid | Ikhshidid | Muhammad Ali dynasty / Khedivate of Egypt | Mahdist State / Mahdist Sudan
 3+ Umayyad Caliphate of Córdoba / Caliphate of Córdoba / Cordoba Caliphate / Al-Andalus | Nasrid / Emirate of Granada / Granada | Ottoman Caliphate | Islamic empire / Muslim empire | Buyid / Buyids | Samanid / Samanids | Tahirid | Saffarid | Hamdanid | Zengid | Seljuk Sultanate of Rum / Sultanate of Rum | Great Seljuk Empire | Ak Koyunlu / Aq Qoyunlu | Kara Koyunlu / Qara Qoyunlu | Afsharid dynasty / Nader Shah | Zand / Zand dynasty | Pahlavi | Parthian Arsacid / Arsacid Empire | Antigonid / Antigonid Macedonia | Attalid / Pergamon | Kingdom of Pontus | Bosporan Kingdom | Neo-Hittite | Phrygia | Urartian
 3+ Merovingian / Merovingians | Ostrogothic Kingdom / Ostrogoths | Visigothic Kingdom / Visigoths | Vandal Kingdom / Vandals | Lombards / Lombard Kingdom | Burgundians / Burgundy / Duchy of Burgundy / Burgundian State | Gothic Empire / Goths | Norman Empire / Normans | Prussia / Kingdom of Prussia / Prussian Empire | Brandenburg-Prussia | Habsburg Monarchy | Grand Duchy of Lithuania | Teutonic Order / Teutonic Knights | Muscovy / Grand Duchy of Moscow | Crimean Khanate | Kazan Khanate | Astrakhan Khanate | Sibir Khanate | First Bulgarian Empire / Second Bulgarian Empire | Despotate of Epirus | Venice Republic / Venetian Republic / Serenissima | Genoese Empire / Republic of Genoa | Papal States / Papacy | Kingdom of Naples / Kingdom of the Two Sicilies / Two Sicilies | Kingdom of Sicily | Aragon / Crown of Aragon / Aragonese Empire | Iberian Union | Napoleonic France | Italian colonial empire | Spanish Habsburgs | Austrian Habsburgs | Norwegian Empire / Norway | Courland / Duchy of Courland | Brandenburg | Belgian colonial empire | German colonial empire
 3 Song dynasty | Song Empire
 3 Ndebele Kingdom | Mthwakazi | Matabele Kingdom
-3 Omani Empire | Zanzibar Sultanate | Sultanate of Zanzibar
+3 Omani Empire | Zanzibar Sultanate | Sultanate of Zanzibar | Oman | Sultanate of Oman | Muscat and Oman | Omani Sultanate
 3 Kingdom of Israel | United Monarchy | Davidic kingdom
 3 Hasmonean Kingdom | Hasmoneans
 3 Sumer | Sumerians | Sumerian Empire
 3 Lydia | Lydian Empire | Croesus
 3+~ Teotihuacan | Zapotec / Zapotecs | Mixtec / Mixtecs | Moche | Nazca | Muisca | Cahokia / Mississippian culture | Iroquois Confederacy / Haudenosaunee | Powhatan Confederacy | Vikings / Viking Empire :: More a civilisation or confederacy than an empire. The deep allows it.
+# Widened 4 Dec 2026 (N32)
+3+ Central African Empire / Bokassa | Nanda Empire / Nanda dynasty | Magadha / Magadha Empire | Kingdom of Georgia / Georgian Empire | Wassoulou Empire / Wassoulou | Toucouleur Empire / Tukulor Empire | Jolof Empire / Wolof Empire | Kaabu / Kaabu Empire | Kong Empire | Sultanate of Darfur
+3+~ Hanseatic League / The Hanse :: A league of trading towns more than an empire, but it ruled the Baltic. The deep allows it.
+3+~ East India Company / British East India Company / EIC | Dutch East India Company / VOC | Hudson's Bay Company / Hudson Bay Company :: A company that ruled lands like an empire. The deep allows the merchants their crown.
+x Google | Apple | Microsoft | McDonald's | Disney | Facebook :: A business empire is still a business. The deep wants one with a throne.
+x Timbuktu | Gao | Mesopotamia :: A great city or land of empires, but not one by name.

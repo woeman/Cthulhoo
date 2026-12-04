@@ -6,10 +6,10 @@ rules: Any English word that came from Yiddish, with any common spelling.
 ---
 1 Chutzpah | Chutzpa | Hutzpah | Chutspah | Chuzpah | Hutzpa
 1 Glitch
-1 Schmooze | Shmooze | Schmoozing | Schmoozer | Shmoozing | Schmoose
-1 Klutz | Klutzy | Klots
+1 Schmooze | Shmooze | Schmoozing | Schmoozer | Shmoozing | Schmoose | Shmoozer
+1 Klutz | Klutzy | Klots | Klutziness
 1 Kosher | Not kosher | Kasher
-1 Bagel | Bagels | Beigel | Beygl
+1 Bagel | Bagels | Beigel | Beygl | Bagel and lox
 2 Oy vey | Oy | Oy vey iz mir | Oi vey | Oy veh | Oy gevalt | Oy vay | Oi vay
 2 Kvetch | Kvetching | Kvetcher | Kvetchy
 2 Schmuck | Shmuck | Schmuk | Shmok
@@ -32,7 +32,7 @@ rules: Any English word that came from Yiddish, with any common spelling.
 2 Kibitz | Kibbitz | Kibitzer | Kibitzing | Kibbitzer
 2 Meshuga | Meshugga | Meshuggener | Meshuggah | Meshugah | Meshugana | Meshuggeneh
 2 Nebbish | Nebish | Nebekh | Nebech
-2 Nudnik
+2 Nudnik | Noodnik | Nudnick
 2 Putz | Putzing around
 2 Schlemiel | Shlemiel
 2 Schlimazel | Shlimazel
@@ -42,16 +42,16 @@ rules: Any English word that came from Yiddish, with any common spelling.
 2 Mazel tov | Mazal tov | Mazel | Mazal
 3 Yenta | Yente
 3+ Bubbe / Bubbie / Bubby | Zayde
-3 Gelt
-3 Ganef | Gonif
+3 Gelt | Chanukah gelt | Hanukkah gelt
+3 Ganef | Gonif | Ganiff | Gonof
 3~ Gesundheit :: German really, but American Jews spread it. The deep says bless you.
 3 Glitzy | Glitz
 3 Bupkis | Bubkes | Bupkus | Bubkis | Bubkus | Bobkes
 3 Dreck
-3 Fress
+3 Fress | Fresser | Fressing
 3 Kvell | Kvelling
 3 Kishkes
-3 Megillah | Whole megillah
+3 Megillah | Whole megillah | Gantse megillah
 3~ Mishmash :: Older than Yiddish, but Yiddish gave it a boost. The deep allows it.
 3 Mitzvah
 3 Nu | Nu so
@@ -65,7 +65,7 @@ rules: Any English word that came from Yiddish, with any common spelling.
 3 Shtetl
 3 Shul
 3 Shmendrik
-3 Tush | Tushie | Tuchus | Tuches | Tukhes | Tochis | Tuchis
+3 Tush | Tushie | Tuchus | Tuches | Tukhes | Tochis | Tuchis | Tokhes | Tuchas
 3 Verklempt | Farklempt | Ferklempt | Verclempt
 3 Yarmulke | Yarmulka | Yamaka | Yarmelke
 3 Bialy
@@ -76,7 +76,12 @@ rules: Any English word that came from Yiddish, with any common spelling.
 3 Maven
 4 Klezmer
 6 Fartootst | Farblondzhet :: Yiddish for muddled and befuddled, or utterly lost. A few New Yorkers still use them, usually about the subway.
-x Yiddish word | Hebrew | Jewish | German :: Which word? The deep wants an example.
+x Yiddish word | Hebrew | Jewish | German | Yiddishism :: Which word? The deep wants an example.
 # Widened 29 Nov 2026
-2+ Shmendrick | Shnorrer / Schnorrer | Shikse / Shiksa / Shiksah | Goy / Goyim | Landsman / Landsmen | Haimish / Heimish / Haimisch | Yiddishkeit | Shmegegge / Schmegegge / Shmegeggy | Shlemazl | Shmatta | Shtup | Schlong | Schmutter | Futz / Futzing / Futz around | Fakakta / Farkakte / Fercockt | Farshtunken | Farmisht / Fermisht | Fatootsed | Ferschlugginer / Farshlugginer | Kibosh / Put the kibosh on | Nudge / Noodge / Nudzh | Pisher / Pisherke | Momzer / Mamzer / Momser | Shnook / Schnook | Shtunk | Trayf / Treyf / Treif / Traif | Milchig | Fleishig / Fleishik | Pareve / Parve | Shabbos / Shabbes | Shiva / Sitting shiva | Kaddish | Yahrzeit / Yortsayt | Bris | Bar mitzvah / Bat mitzvah / Bas mitzvah | Chuppah / Huppah | Mazel und brocha | L'chaim / Lechaim / L'chayim | Kaynahora / Kineahora / Keyn eyn hore | Gey gezunterheyt | Gezunterheit | Zei gezunt | Feh | Ech | Gevalt / Gevald | Halevai | Takeh | Nisht | Avade | Schmutzig | Pupik / Pupick | Punim / Ponem | Keppie / Keppe | Bubbeleh / Bubeleh / Bubele | Tateleh / Tatele | Mamaleh / Mameleh | Zaydie / Zaidy / Zeide | Tante | Mishpocha / Mishpacha / Mishpokhe | Machatunim / Machetunim | Yichus | Naches / Nachas | Tsuris / Tsoris / Tzuris | Shanda / Shonda | Bobbe meise / Bubbe meise / Bubbe mayseh | Gornisht / Gornicht | Bisl / Bissel / A bissel | Macher / Makher | Gantseh macher / Big macher | Tummler / Tumler | Kochleffel | Balabusta / Baleboste | Kaffeeklatsch / Kaffee klatsch | Shpritz / Spritz | Babka | Hamantaschen / Hamantash | Kreplach | Kasha / Kasha varnishkes | Cholent / Tsholnt | Tzimmes / Tsimmes / Tsimes | Mandelbrot / Mandel bread | Matzo ball / Matzah ball / Knaidel / Kneidlach | Matzo / Matzah / Matza | Schav | Lokshen / Lokshen kugel | Kichel / Kichlach | Teiglach | Flanken | Kishka / Stuffed derma | Gribenes / Grieven | Shmaltz herring | Chopped liver | Pletzel | Shmura matzo
+2+ Shmendrick | Shnorrer / Schnorrer | Shikse / Shiksa / Shiksah | Goy / Goyim / Goyish | Landsman / Landsmen | Haimish / Heimish / Haimisch | Yiddishkeit | Shmegegge / Schmegegge / Shmegeggy | Shlemazl | Shmatta | Shtup | Schlong | Schmutter | Futz / Futzing / Futz around | Fakakta / Farkakte / Fercockt | Farshtunken | Farmisht / Fermisht | Fatootsed | Ferschlugginer / Farshlugginer | Kibosh / Put the kibosh on | Nudge / Noodge / Nudzh | Pisher / Pisherke | Momzer / Mamzer / Momser | Shnook / Schnook | Shtunk | Trayf / Treyf / Treif / Traif | Milchig | Fleishig / Fleishik | Pareve / Parve | Shabbos / Shabbes | Shiva / Sitting shiva | Kaddish | Yahrzeit / Yortsayt | Bris | Bar mitzvah / Bat mitzvah / Bas mitzvah | Chuppah / Huppah | Mazel und brocha | L'chaim / Lechaim / L'chayim | Kaynahora / Kineahora / Keyn eyn hore | Gey gezunterheyt | Gezunterheit | Zei gezunt | Feh | Ech | Gevalt / Gevald | Halevai | Takeh | Nisht | Avade | Schmutzig | Pupik / Pupick | Punim / Ponem / Shayna punim / Shaina punim | Keppie / Keppe | Bubbeleh / Bubeleh / Bubele / Bubala / Bubbala | Tateleh / Tatele | Mamaleh / Mameleh | Zaydie / Zaidy / Zeide | Tante | Mishpocha / Mishpacha / Mishpokhe | Machatunim / Machetunim / Mechutanim | Yichus | Naches / Nachas | Tsuris / Tsoris / Tzuris | Shanda / Shonda | Bobbe meise / Bubbe meise / Bubbe mayseh | Gornisht / Gornicht | Bisl / Bissel / A bissel | Macher / Makher | Gantseh macher / Big macher | Tummler / Tumler | Kochleffel | Balabusta / Baleboste | Kaffeeklatsch / Kaffee klatsch | Shpritz / Spritz | Babka | Hamantaschen / Hamantash | Kreplach | Kasha / Kasha varnishkes / Varnishkes | Cholent / Tsholnt | Tzimmes / Tsimmes / Tsimes | Mandelbrot / Mandel bread | Matzo ball / Matzah ball / Knaidel / Kneidlach / Matzah ball soup / Matzo ball soup | Matzo / Matzah / Matza | Schav | Lokshen / Lokshen kugel | Kichel / Kichlach | Teiglach | Flanken | Kishka / Stuffed derma | Gribenes / Grieven | Shmaltz herring | Chopped liver | Pletzel | Shmura matzo
 2 Shpilkes | Shpilkis
+# Widened 4 Dec 2026 (N32)
+2 Dreidel | Dreidl | Dreydl
+3+ Daven / Davening / Davenen / Doven | Rebbe | Tallis / Tallit | Sheitel / Shaytl | Peyos / Payos / Payot | Golem / Goylem | Dybbuk / Dibbuk | Chazerai / Chazzerai / Hazerai | Chazzer / Chazer | Alter kocker / Alte kaker / Alter kaker | Potch | Zaftig / Zoftig / Zaftik | Boychik / Boychick | Shemozzle / Schemozzle / Schlemozzle / Shlemozzle | Mishegas / Mishegoss / Mishigas | Yutz
+4+ Ongepotchket / Ungapatchka | Shtarker | Glatt / Glatt kosher | Shayna maidel / Maideleh | Hoo-ha / Hoohah | Yontif / Yontiff | Mechaye / Mekhaye | Yold | Shidduch / Shiddukh | Shadchen / Shadkhn / Shadchan | Hondel / Handel
+3+~ Torah | Talmud | Rabbi | Shabbat | Menorah | Hanukkah / Chanukah / Hanukah | Seder | Yom Kippur | Rosh Hashanah / Rosh Hashana | Kippah / Kippa | Shofar | Tefillin | Kibbutz | Purim | Mezuzah / Mezuza | Bimah :: A Hebrew word more than a Yiddish one, though Yiddish speakers use it too. The deep counts it.
