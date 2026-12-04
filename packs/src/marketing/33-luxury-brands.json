@@ -28,7 +28,10 @@
     "Louis Vuiton",
     "Lewis Vuitton",
     "Louie V",
-    "LVMH"
+    "LVMH",
+    "Bernard Arnault",
+    "Speedy",
+    "Neverfull"
    ],
    "tier": 1
   },
@@ -49,7 +52,9 @@
    "aliases": [
     "Miu Miu",
     "Pradda",
-    "Prada Milano"
+    "Prada Milano",
+    "Miuccia Prada",
+    "Mario Prada"
    ],
    "tier": 1
   },
@@ -96,7 +101,8 @@
     "Hermes Birkin",
     "Birkin",
     "Birkin bag",
-    "Kelly bag"
+    "Kelly bag",
+    "Thierry Hermès"
    ],
    "tier": 2
   },
@@ -107,7 +113,9 @@
     "Burbury",
     "Burberry London",
     "Burberry check",
-    "Burberry trench"
+    "Burberry trench",
+    "Thomas Burberry",
+    "Burberry Prorsum"
    ],
    "tier": 2
   },
@@ -170,7 +178,9 @@
    "answer": "Cartier",
    "aliases": [
     "Cartier Paris",
-    "Love bracelet"
+    "Love bracelet",
+    "Louis Cartier",
+    "Cartier Tank"
    ],
    "tier": 2
   },
@@ -179,7 +189,9 @@
    "aliases": [
     "Tiffany & Co",
     "Tiffanys",
-    "Tiffanys and Co"
+    "Tiffanys and Co",
+    "Charles Lewis Tiffany",
+    "Tiffany Blue"
    ],
    "tier": 2
   },
@@ -187,7 +199,9 @@
    "answer": "Rolex",
    "aliases": [
     "Rolex watches",
-    "Rollex"
+    "Rollex",
+    "Hans Wilsdorf",
+    "Rolex Submariner"
    ],
    "tier": 2
   },
@@ -206,7 +220,9 @@
     "Polo Ralph Lauren",
     "Polo",
     "Ralph Loren",
-    "Polo by Ralph Lauren"
+    "Polo by Ralph Lauren",
+    "Ralph Lauren Purple Label",
+    "Purple Label"
    ],
    "tier": 2
   },
@@ -224,7 +240,8 @@
    "aliases": [
     "Kors",
     "Micheal Kors",
-    "MK"
+    "MK",
+    "Michael Kors Collection"
    ],
    "tier": 2
   },
@@ -1347,6 +1364,9 @@
   {
    "answer": "TAG Heuer",
    "tier": 3,
+   "aliases": [
+    "TAG"
+   ],
    "lenient": [
     {
      "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
@@ -1644,7 +1664,10 @@
   },
   {
    "answer": "Bally",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Bally Shoes"
+   ]
   },
   {
    "answer": "Church's",
@@ -2808,6 +2831,389 @@
    "lenient": [
     {
      "line": "High street, not high fashion. But the deep is generous with the cheap stuff."
+    }
+   ]
+  },
+  {
+   "answer": "Helmut Lang",
+   "tier": 3
+  },
+  {
+   "answer": "John Galliano",
+   "tier": 3,
+   "aliases": [
+    "Galliano"
+   ]
+  },
+  {
+   "answer": "Strathberry",
+   "tier": 3
+  },
+  {
+   "answer": "Aspinal of London",
+   "tier": 3,
+   "aliases": [
+    "Aspinal"
+   ]
+  },
+  {
+   "answer": "WORLD",
+   "tier": 3
+  },
+  {
+   "answer": "Zambesi",
+   "tier": 3
+  },
+  {
+   "answer": "Common Projects",
+   "tier": 3
+  },
+  {
+   "answer": "Self-Portrait",
+   "tier": 3
+  },
+  {
+   "answer": "Nicolas Ghesquière",
+   "tier": 3,
+   "aliases": [
+    "Ghesquière"
+   ],
+   "lenient": [
+    {
+     "line": "A designer who ran a great house. The deep counts the name on the door."
+    }
+   ]
+  },
+  {
+   "answer": "Alessandro Michele",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A designer who ran a great house. The deep counts the name on the door."
+    }
+   ]
+  },
+  {
+   "answer": "Pharrell Williams",
+   "tier": 3,
+   "aliases": [
+    "Pharrell"
+   ],
+   "lenient": [
+    {
+     "line": "A designer who ran a great house. The deep counts the name on the door."
+    }
+   ]
+  },
+  {
+   "answer": "Kim Jones",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A designer who ran a great house. The deep counts the name on the door."
+    }
+   ]
+  },
+  {
+   "answer": "Hedi Slimane",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A designer who ran a great house. The deep counts the name on the door."
+    }
+   ]
+  },
+  {
+   "answer": "Maria Grazia Chiuri",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A designer who ran a great house. The deep counts the name on the door."
+    }
+   ]
+  },
+  {
+   "answer": "Matthieu Blazy",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A designer who ran a great house. The deep counts the name on the door."
+    }
+   ]
+  },
+  {
+   "answer": "Sarah Burton",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A designer who ran a great house. The deep counts the name on the door."
+    }
+   ]
+  },
+  {
+   "answer": "Kering",
+   "tier": 3,
+   "aliases": [
+    "François Pinault"
+   ],
+   "lenient": [
+    {
+     "line": "A group that owns the houses, not a house. The deep counts the whole stable."
+    }
+   ]
+  },
+  {
+   "answer": "Richemont",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A group that owns the houses, not a house. The deep counts the whole stable."
+    }
+   ]
+  },
+  {
+   "answer": "David Jones",
+   "tier": 3,
+   "aliases": [
+    "DJs"
+   ],
+   "lenient": [
+    {
+     "line": "A grand store that sells the houses, not a house. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Myer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A grand store that sells the houses, not a house. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Harrods",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A grand store that sells the houses, not a house. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Selfridges",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A grand store that sells the houses, not a house. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Saks Fifth Avenue",
+   "tier": 3,
+   "aliases": [
+    "Saks"
+   ],
+   "lenient": [
+    {
+     "line": "A grand store that sells the houses, not a house. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Neiman Marcus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A grand store that sells the houses, not a house. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Bergdorf Goodman",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A grand store that sells the houses, not a house. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Galeries Lafayette",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A grand store that sells the houses, not a house. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Le Bon Marché",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A grand store that sells the houses, not a house. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Lamborghini",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Porsche",
+   "tier": 3,
+   "aliases": [
+    "Porsche Design"
+   ],
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Aston Martin",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Maserati",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Bugatti",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "McLaren",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A luxury name, though not in fashion. The deep wore it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Grand Seiko",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bucherer",
+   "tier": 3,
+   "aliases": [
+    "Carl F. Bucherer"
+   ],
+   "lenient": [
+    {
+     "line": "A watchmaker for the wealthy. The deep keeps its own time, but allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Stüssy",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Seiko",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Swatch",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Fossil",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Casio",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Daniel Wellington",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Not a luxury house. The deep counts it, but checks the label twice."
+    }
+   ]
+  },
+  {
+   "answer": "Michael Hill",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Smart, and Australian, if not quite haute couture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Prouds",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Smart, and Australian, if not quite haute couture. The deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "Angus & Coote",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Smart, and Australian, if not quite haute couture. The deep lets it in."
     }
    ]
   }

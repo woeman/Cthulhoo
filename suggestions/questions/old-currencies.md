@@ -6,7 +6,7 @@ Rules: Any money that has stopped being legal tender, from ancient coins to curr
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (288 answers)
+## Accepted now (322 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lira — Italian lira | Lire | Lira Italiana | Italian lire
 - Drachma — Greek drachma | Drachmae | Drachmas | Drachmes | Drahma
 - Peseta — Spanish peseta | Pesetas | Peseta española
-- Shilling — Shillings | Bob | Australian shilling | British shilling | Two-shilling | Florin two shillings
+- Shilling — Shillings | Bob | Australian shilling | British shilling | Two-shilling | Florin two shillings | Shilling coin
 - Australian pound — Aussie pound | Pound Scots | Pound Australian | Commonwealth pound | Scottish pound | Scots pound
 - Guilder — Dutch guilder | Gulden | Florin | Guilders | Netherlands guilder | Gilder | Guilder Dutch | Two-bob bit | Two bob
 
@@ -41,18 +41,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Halfpenny
 - Farthing — Farthings | Quarter penny
 - Groat — Fourpence | Fourpenny
-- Threepence — Threepenny bit | Trey | Trey bit
+- Threepence — Threepenny bit | Trey | Trey bit | Silver threepence
 - Thruppence — Thruppenny bit
 - Sixpence — Sixpenny bit | Sixpenny
-- Zack
+- Zack — Zac
 - Florin coin
-- Crown — Half crown | Half a crown | Double florin
+- Crown — Half crown | Half a crown | Double florin | Crown coin
 - Sovereign
 - Guinea — Guineas | Golden guinea | Gold guinea
 - Tanner
 - Quid
 - LSD
-- Pounds shillings and pence
+- Pounds shillings and pence — Pre-decimal currency | Pre-decimal
 - £sd
 - Denarius — Denarii | Roman denarius
 - Sestertius — Sesterces | Sestertii
@@ -131,13 +131,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ryo
 - Koban
 - Oban
-- Mon — Wadō kaichin
+- Mon — Wadō kaichin | Mon coin
 - Bu — Ichibu
 - Shu
 - Japanese ryo
 - Kan'ei Tsūhō
 - Mohur — Gold mohur
-- Pagoda — Star pagoda | Varaha
+- Pagoda — Star pagoda | Varaha | Hun
 - Pice — Dam | Paisa old
 - Pie
 - Anna — Annas
@@ -192,7 +192,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ghanaian pound — Gold Coast pound
 - Kenyan pound — East African shilling | East African pound
 - Malayan dollar — Straits dollar | Straits Settlements dollar | Malaya and British Borneo dollar
-- Palestine pound — Palestinian pound
+- Palestine pound — Palestinian pound | Palestine mil
 - Israeli lira — Israeli pound | Old shekel | Israeli old shekel
 - Iranian toman
 - Ottoman lira — Turkish lira old | Old Turkish lira
@@ -207,7 +207,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Livre tournois — Livre parisis | French livre
 - Napoléon — Napoléon d'or | 20 francs
 
-### Tier 3: known to fans (95)
+### Tier 3: known to fans (98)
 
 - Cuban convertible peso — CUC
 - Sudanese dinar
@@ -262,7 +262,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Da Ming Baochao — Ming banknote
 - Sen
 - Rin
-- Mun — Sangpyeong Tongbo
+- Mun — Sangpyeong Tongbo | Korean mun
 - Phân — Văn
 - Tical — Baht tical | Bullet money
 - Pod duang
@@ -297,13 +297,53 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kangaroo Office
 - Australian penny — Australian halfpenny | Australian threepence | Australian sixpence | Australian crown
 - Australian ten shilling note — Ten bob note | Ten shilling note | Ten bob
-- Australian one pound note — Quid note
+- Australian one pound note — Quid note | One pound note | Pound note
 - Australian five pound note
 - Royal note — Dollar 1966
-- Australian paper $1 note — $1 note | Dollar note | Paper dollar | $2 note | Two-dollar note
+- Australian paper $1 note — $1 note | Dollar note | Paper dollar | $2 note | Two-dollar note | Paper dollar note
 - NZ one-cent — NZ two-cent | NZ five-cent
 - Libra — Diem | Beanie Babies | Tulip bulbs
 - Gold Pressed Latinum — Latinum | Galactic Credit | Imperial credit | Galleon | Galleons | Sickle | Sickles | Knut | Knuts | Septim | Zenny | Pokédollar | Simoleon | Bottle caps | Gold dragons | Golden dragon | Silver stags | Ducats Venice
+- Bulgarian lev — Lev | Leva
+- Austro-Hungarian krone — Korona | Austrian krone | Hungarian korona
+- Brass razoo
+
+### Tier 4: obscure (13)
+
+- West African pound — British West African pound
+- Fapi — Chinese fapi
+- Gold yuan — Gold yuan certificate
+- Akçe — Asper
+- Qiran
+- Gold dinar — Islamic dinar
+- Polish marka
+- Gulf rupee — Persian Gulf rupee | Trucial States rupee
+- Samoan pound
+- Tongan pound
+- Maravedí
+- Dobla
+- British trade dollar
+
+### Tier 5: expert (18)
+
+- Ostrubel
+- Mark banco — Hamburg mark
+- Conventionsthaler — Konventionstaler
+- Excelente
+- Vintém
+- Tostão
+- Miliarense
+- Mithqal
+- Tanka — Tankah
+- Jital
+- Karshapana — Kahapana
+- Sultani
+- Mecidiye
+- Qatar and Dubai riyal
+- South Arabian dinar
+- South Yemeni dinar — Yemeni dinar
+- Ethiopian dollar
+- Italian East African lira
 
 ### Tier 6: rare jackpots (2)
 
@@ -315,4 +355,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Money | Currency | Coin | Coins | Cash money | Notes | Gold | Silver | Bitcoin | Barter — "Which currency? The deep wants a name stamped on the coin."
-- Dollar | Euro | Yen | Rupee | Peso | Yuan | Pound | Pound sterling | Dinar | Rand | Krona | Krone | Won | Rouble Russian — "That one is still in pockets today."
+- Dollar | Euro | Yen | Rupee | Peso | Yuan | Pound | Pound sterling | Dinar | Rand | Krona | Krone | Won | Rouble Russian | US dollar | Australian dollar | NZ dollar | Renminbi | Baht | Ringgit | Swiss franc | Złoty | Mexican peso | Egyptian pound | Saudi riyal — "That one is still in pockets today."

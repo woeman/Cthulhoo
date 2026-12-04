@@ -5,27 +5,27 @@ flavor: Silk, leather and a price tag that could raise a sunken city. The deep i
 rules: Any high-end fashion, leather goods, jewellery or watch house, by its brand name or its founder's.
 ---
 1 Gucci | Guccio Gucci | Guci | Gucchi | House of Gucci
-1 Louis Vuitton | LV | Vuitton | Louis Vitton | Luis Vuitton | Louis Viton | Louis Vutton | Louie Vuitton | Louis Vuiton | Lewis Vuitton | Louie V | LVMH
+1 Louis Vuitton | LV | Vuitton | Louis Vitton | Luis Vuitton | Louis Viton | Louis Vutton | Louie Vuitton | Louis Vuiton | Lewis Vuitton | Louie V | LVMH | Bernard Arnault | Speedy | Neverfull
 1 Chanel | Coco Chanel | Channel | Gabrielle Chanel | Chanell | House of Chanel | Chanel No 5
-1 Prada | Miu Miu | Pradda | Prada Milano
+1 Prada | Miu Miu | Pradda | Prada Milano | Miuccia Prada | Mario Prada
 1 Versace | Gianni Versace | Donatella Versace | Versachi | Versarche | Versace Jeans
 1 Dior | Christian Dior | Dior Homme | Christian Diore | House of Dior | Miss Dior
 1 Armani | Giorgio Armani | Emporio Armani | Armani Exchange | Georgio Armani | Giorgio Armani Privé | Armani Privé
-2 Hermes | Hermès | Hermes Paris | Hermès Paris | Ermes | Air-mez | Airmez | Hermes Birkin | Birkin | Birkin bag | Kelly bag
-2 Burberry | Burberrys | Burbury | Burberry London | Burberry check | Burberry trench
+2 Hermes | Hermès | Hermes Paris | Hermès Paris | Ermes | Air-mez | Airmez | Hermes Birkin | Birkin | Birkin bag | Kelly bag | Thierry Hermès
+2 Burberry | Burberrys | Burbury | Burberry London | Burberry check | Burberry trench | Thomas Burberry | Burberry Prorsum
 2 Yves Saint Laurent | YSL | Saint Laurent | Saint Laurent Paris | Yves St Laurent | Ysl | YSL Beauty
 2 Givenchy | Hubert de Givenchy | Givenchey
 2 Balenciaga | Cristobal Balenciaga | Balenciagga | Balenciaga Paris
 2 Fendi | Fendi Baguette | Fendy
 2 Dolce & Gabbana | Dolce and Gabbana | D&G | Dolce Gabbana | Dolce | Dolce n Gabbana | Dolce and Gabana
 2 Valentino | Valentino Garavani | Valentino Rockstud
-2 Cartier | Cartier Paris | Love bracelet
-2 Tiffany | Tiffany & Co | Tiffany and Co | Tiffanys | Tiffany's | Tiffanys and Co
-2 Rolex | Rolex watches | Rollex
+2 Cartier | Cartier Paris | Love bracelet | Louis Cartier | Cartier Tank
+2 Tiffany | Tiffany & Co | Tiffany and Co | Tiffanys | Tiffany's | Tiffanys and Co | Charles Lewis Tiffany | Tiffany Blue
+2 Rolex | Rolex watches | Rollex | Hans Wilsdorf | Rolex Submariner
 2 Calvin Klein | CK | Calvin Kline | Calvin Klein Jeans
-2 Ralph Lauren | Polo Ralph Lauren | Polo | Ralph Loren | Polo by Ralph Lauren
+2 Ralph Lauren | Polo Ralph Lauren | Polo | Ralph Loren | Polo by Ralph Lauren | Ralph Lauren Purple Label | Purple Label
 2 Tommy Hilfiger | Hilfiger | Tommy | Tommy H
-2 Michael Kors | Kors | Micheal Kors | MK
+2 Michael Kors | Kors | Micheal Kors | MK | Michael Kors Collection
 2 Coach | Coach New York
 2 Kate Spade | Kate Spade New York
 2 Marc Jacobs | Marc by Marc Jacobs
@@ -53,9 +53,9 @@ rules: Any high-end fashion, leather goods, jewellery or watch house, by its bra
 4+ Oscar de la Renta / De la Renta | Carolina Herrera / Herrera | Vera Wang / Alexander Wang / Wang | Diane von Furstenberg / DVF | Donna Karan | DKNY | Halston / Roy Halston | Bill Blass / Blass | Anna Sui / Sui | Proenza Schouler | Rodarte | Thom Browne / Browne | Rick Owens / Owens | Derek Lam | Jason Wu | Prabal Gurung | Zac Posen / Posen | Badgley Mischka | Naeem Khan | Marchesa | Tory Burch / Burch | Brandon Maxwell | Christian Siriano / Siriano | Telfar | Pyer Moss | Fear of God / Essentials | Rag & Bone | Ralph Rucci | Isaac Mizrahi / Mizrahi | Norma Kamali / Kamali | Claire McCardell | Mainbocher | Charles James
 4+ Issey Miyake / Miyake / Pleats Please | Yohji Yamamoto / Yamamoto / Yohji / Y-3 | Comme des Garcons / Comme des Garçons / Play CDG | CDG | Rei Kawakubo | Kenzo Takada | Junya Watanabe | Sacai | Undercover | Hanae Mori / Mori | Kansai Yamamoto | Onitsuka Tiger
 4+ Jil Sander / Sander | Escada | Wolford | Bogner | MCM | Goldpfeil | Philipp Plein / Plein | Karl Lagerfeld / Lagerfeld | Acne / Acne Studios | Filippa K | Ganni | Malene Birger | Marimekko | Dries Van Noten / Van Noten | Ann Demeulemeester / Demeulemeester | Raf Simons / Simons | Walter Van Beirendonck | Viktor & Rolf / Viktor and Rolf | Iris van Herpen | Delvaux
-3+~ Patek Philippe / Patek | Audemars Piguet / AP | Omega | TAG Heuer / Tag Heuer | Breitling | IWC | Jaeger-LeCoultre / Jaeger LeCoultre / JLC | Vacheron Constantin / Vacheron | Panerai | Hublot | Richard Mille | Chopard | Piaget | Breguet | Blancpain | Longines | Tudor | A Lange & Sohne / Lange | Zenith | Ulysse Nardin :: A watchmaker for the wealthy. The deep keeps its own time, but allows it.
+3+~ Patek Philippe / Patek | Audemars Piguet / AP | Omega | TAG Heuer / Tag Heuer / TAG | Breitling | IWC | Jaeger-LeCoultre / Jaeger LeCoultre / JLC | Vacheron Constantin / Vacheron | Panerai | Hublot | Richard Mille | Chopard | Piaget | Breguet | Blancpain | Longines | Tudor | A Lange & Sohne / Lange | Zenith | Ulysse Nardin :: A watchmaker for the wealthy. The deep keeps its own time, but allows it.
 4+ Van Cleef & Arpels / Van Cleef / Van Cleef and Arpels / VCA | Harry Winston / Winston | Boucheron | Chaumet | Mikimoto | Buccellati | Pomellato | De Beers | Fabergé / Faberge | David Yurman / Yurman | Pandora | Swarovski | Georg Jensen / Jensen | Paspaley | Hardy Brothers / Hardys | Calleija | Musson
-4+ Goyard / Maison Goyard | Moynat | Berluti | Pierre Hardy | Roger Vivier / Vivier | Giuseppe Zanotti / Zanotti | Aquazzura | Sergio Rossi / Rossi / Gianvito Rossi | Stuart Weitzman / Weitzman | Bally | Church's / Churchs | John Lobb / Lobb | Edward Green | Crockett & Jones
+4+ Goyard / Maison Goyard | Moynat | Berluti | Pierre Hardy | Roger Vivier / Vivier | Giuseppe Zanotti / Zanotti | Aquazzura | Sergio Rossi / Rossi / Gianvito Rossi | Stuart Weitzman / Weitzman | Bally / Bally Shoes | Church's / Churchs | John Lobb / Lobb | Edward Green | Crockett & Jones
 3+~ Rimowa | Globe-Trotter | Montblanc / Mont Blanc | Dupont / S.T. Dupont | Davidoff | Dunhill / Alfred Dunhill | Swaine Adeney | Bentley | Rolls-Royce | Ferrari :: A luxury name, though not in fashion. The deep wore it anyway.
 3+~ Gap | Zara | H&M / HM | Uniqlo | Cotton On | Sportsgirl | Primark | Shein | Temu | Forever 21 :: High street, not high fashion. But the deep is generous with the cheap stuff.
 3+ Jacques Doucet / Doucet | Callot Soeurs | Jeanne Paquin / Paquin | Lucile | Lady Duff Gordon | Redfern | Mariano Fortuny / Fortuny | Cristobal | Jacques Fath / Fath | Jean Patou / Patou | Molyneux / Edward Molyneux
@@ -71,3 +71,12 @@ x Designer | Fashion | Luxury brand | Clothes | Handbag | Couture | Haute coutur
 3+~ Gucci Gang / Lil Pump | Devil Wears Prada / The Devil Wears Prada / Miranda Priestly / Runway magazine | Phantom Thread / House of Woodcock | Zoolander / Derek Zoolander / Mugatu / Jacobim Mugatu / Derelicte | Edna Mode | Cruella / Cruella de Vil / House of Baroness :: A fashion house of the screen. The deep counts it.
 4 Savile Row
 3+~ Kmart | Target :: High street, not high fashion. But the deep is generous with the cheap stuff.
+# Widened 4 Dec 2026 (N31)
+3+ Helmut Lang | John Galliano / Galliano | Strathberry | Aspinal of London / Aspinal | WORLD | Zambesi | Common Projects | Self-Portrait
+3+~ Nicolas Ghesquière / Ghesquière | Alessandro Michele | Pharrell Williams / Pharrell | Kim Jones | Hedi Slimane | Maria Grazia Chiuri | Matthieu Blazy | Sarah Burton :: A designer who ran a great house. The deep counts the name on the door.
+3+~ Kering / François Pinault | Richemont :: A group that owns the houses, not a house. The deep counts the whole stable.
+3+~ David Jones / DJs | Myer | Harrods | Selfridges | Saks Fifth Avenue / Saks | Neiman Marcus | Bergdorf Goodman | Galeries Lafayette | Le Bon Marché :: A grand store that sells the houses, not a house. The deep lets it in.
+3+~ Lamborghini | Porsche / Porsche Design | Aston Martin | Maserati | Bugatti | McLaren :: A luxury name, though not in fashion. The deep wore it anyway.
+3+~ Grand Seiko | Bucherer / Carl F. Bucherer :: A watchmaker for the wealthy. The deep keeps its own time, but allows it.
+3+~ Stüssy | Seiko | Swatch | Fossil | Casio | Daniel Wellington :: Not a luxury house. The deep counts it, but checks the label twice.
+3+~ Michael Hill | Prouds | Angus & Coote :: Smart, and Australian, if not quite haute couture. The deep lets it in.

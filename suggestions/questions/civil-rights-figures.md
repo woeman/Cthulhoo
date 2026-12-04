@@ -6,7 +6,7 @@ Rules: Anyone famous for campaigning for equal rights, freedom or justice, by fu
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (696 answers)
+## Accepted now (751 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -17,7 +17,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nelson Mandela — Mandela | Madiba | Nelson Rolihlahla Mandela | Rolihlahla Mandela | Mandella | Nelson Mandella
 - Mahatma Gandhi — Gandhi | Mohandas Gandhi | Mohandas Karamchand Gandhi | Ghandi | Bapu | Mahatma | Gandi | Mahatma Ghandi | Mohandas K Gandhi | M K Gandhi
 - Malala Yousafzai — Malala | Yousafzai | Malala Yousefzai | Malala Yousafzi
-- Malcolm X — El-Hajj Malik El-Shabazz
+- Malcolm X — El-Hajj Malik El-Shabazz | Malcolm Little
 - Eddie Mabo — Mabo | Koiki Mabo | Eddie Koiki Mabo | Eddie Mabbo
 
 ### Tier 2: common (515)
@@ -30,7 +30,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Desmond Tutu — Tutu | Archbishop Tutu | Bishop Tutu | Bishop Desmond Tutu
 - Steve Biko — Biko
 - Aung San Suu Kyi — Suu Kyi | Aung San Su Kyi | Suu Kyi Aung San | Daw Aung San Suu Kyi
-- Harvey Milk — Milk
+- Harvey Milk — Milk | Harvey
 - Charles Perkins — Perkins | Charlie Perkins
 - Vincent Lingiari — Lingiari
 - Faith Bandler — Bandler
@@ -43,19 +43,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marcia Langton — Langton
 - Lowitja O'Donoghue — O'Donoghue | Lowitja
 - John Lewis
-- Medgar Evers — Evers
-- Jesse Jackson
+- Medgar Evers — Evers | Medgar
+- Jesse Jackson — Jesse Jackson Sr | Reverend Jesse Jackson | Rev Jesse Jackson
 - Coretta Scott King — Coretta King
 - W E B Du Bois — Du Bois | William Edward Burghardt Du Bois
-- Booker T Washington — Booker Washington
-- Ida B Wells — Ida Wells
-- Thurgood Marshall
+- Booker T Washington — Booker Washington | Booker T
+- Ida B Wells — Ida Wells | Ida B
+- Thurgood Marshall — Thurgood
 - Angela Davis
 - James Baldwin — Baldwin
 - Maya Angelou — Angelou
 - Ruby Bridges
 - Claudette Colvin — Colvin
-- Muhammad Ali — Ali
+- Muhammad Ali — Ali | Cassius Clay
 - Colin Kaepernick — Kaepernick
 - Cesar Chavez — Chavez
 - Gloria Steinem — Steinem
@@ -68,8 +68,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kate Sheppard — Sheppard
 - Marsha P Johnson — Marsha Johnson | Marsha
 - William Wilberforce — Wilberforce
-- Olaudah Equiano — Equiano
-- Abraham Lincoln — Lincoln
+- Olaudah Equiano — Equiano | Gustavus Vassa
+- Abraham Lincoln — Lincoln | Abe Lincoln | Honest Abe
 - Dalai Lama — Tenzin Gyatso
 - Andrei Sakharov — Sakharov
 - Alexei Navalny — Navalny | Alexey Navalny | Aleksei Navalny
@@ -77,10 +77,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vaclav Havel — Havel
 - Wangari Maathai — Maathai
 - Greta Thunberg — Greta | Thunberg | Greta Thunburg
-- Eleanor Roosevelt
+- Eleanor Roosevelt — Eleanor
 - Helen Keller — Keller
-- Mother Teresa
-- Oscar Romero — Romero
+- Mother Teresa — Mother Teresa of Calcutta | Saint Teresa of Calcutta
+- Oscar Romero — Romero | Saint Oscar Romero | St Oscar Romero
 - B R Ambedkar — Ambedkar | Babasaheb Ambedkar | Bhimrao Ambedkar | Dr Ambedkar
 - Ai Weiwei — Weiwei
 - Liu Xiaobo — Xiaobo
@@ -193,7 +193,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bobbi Sykes — Roberta Sykes
 - Dexter Daniels
 - Billy Craigie
-- Michael Anderson
+- Michael Anderson — Ghillar Michael Anderson | Ghillar
 - Tony Coorey
 - Gordon Briscoe
 - Ruby Langford Ginibi
@@ -538,32 +538,32 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marian Anderson
 - Mahalia Jackson
 
-### Tier 3: known to fans (172)
+### Tier 3: known to fans (227)
 
 - Christabel Pankhurst
 - Sylvia Pankhurst
 - Ralph Abernathy — Abernathy
 - Fannie Lou Hamer — Hamer
 - Ella Baker
-- Bayard Rustin — Rustin
+- Bayard Rustin — Rustin | Bayard
 - Huey Newton — Huey P Newton
 - Bobby Seale — Seale
 - Fred Hampton
-- Stokely Carmichael — Carmichael | Kwame Ture
+- Stokely Carmichael — Carmichael | Kwame Ture | Stokely
 - Dolores Huerta — Huerta
 - Sylvia Rivera
 - Peter Tatchell — Tatchell
 - Larry Kramer
 - Thomas Clarkson
 - John Brown
-- Toussaint Louverture — Louverture
+- Toussaint Louverture — Louverture | Toussaint
 - Shirin Ebadi — Ebadi
-- Narges Mohammadi
+- Narges Mohammadi — Mohammadi
 - Jane Addams — Addams
 - Bartolomé de las Casas — Las Casas
 - Benazir Bhutto — Bhutto
 - Kailash Satyarthi — Satyarthi
-- Rigoberta Menchu
+- Rigoberta Menchu — Menchu
 - Leymah Gbowee — Gbowee
 - Denis Mukwege — Mukwege
 - Nadia Murad
@@ -577,7 +577,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pat Anderson
 - Thomas Mayo — Thomas Mayor
 - Mick Dodson
-- Pat Dodson
+- Pat Dodson — Patrick Dodson
 - Galarrwuy Yunupingu — Yunupingu
 - Jack Patten
 - Pearl Gibbs
@@ -627,7 +627,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rosie Batty
 - Grace Tame
 - Brittany Higgins
-- Michael Kirby
+- Michael Kirby — Kirby | Justice Kirby
 - Julian Burnside
 - Gillian Triggs
 - Rodney Croome
@@ -636,7 +636,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oliver Tambo — Tambo
 - Walter Sisulu — Sisulu
 - Albertina Sisulu
-- Winnie Mandela — Winnie Madikizela-Mandela
+- Winnie Mandela — Winnie Madikizela-Mandela | Winnie
 - Helen Suzman — Suzman
 - Ruth First
 - Joe Slovo
@@ -712,6 +712,61 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bob Dylan — Dylan
 - Pete Seeger
 - Woody Guthrie
+- Kofi Annan — Annan
+- Jimmy Carter
+- Rosalie Kunoth-Monks — Kunoth-Monks
+- Elizabeth Evatt — Evatt
+- Pat Eatock
+- Evelyn Scott
+- Jackie Huggins
+- Truganini — Truganinni
+- William Barak
+- Simon Wonga
+- Larry Itliong
+- Frantz Fanon — Fanon
+- Jomo Kenyatta
+- Dadabhai Naoroji
+- Edith Windsor
+- Jim Obergefell
+- Whina Cooper — Dame Whina Cooper | Whina
+- Te Puea Hērangi — Te Puea
+- Te Whiti o Rongomai — Te Whiti
+- Tohu Kākahi
+- Titewhai Harawira
+- Syd Jackson
+- Eva Rickard — Rickard
+- Louisa Wall
+- Georgina Beyer — Beyer
+- Matiu Rata
+- Moana Jackson
+- Tame Iti
+- Ngā Tamatoa
+- Māori land march
+- Freedom Ride of 1965 — 1965 Freedom Ride
+- Dundalli
+- Multuggerah
+- Tunnerminnerwait
+- Mannalargenna
+- Peter Greste
+- Mike King
+- Hone Harawira
+- David Unaipon
+- Jack Charles — Uncle Jack Charles
+- Mahsa Amini
+- Hone Heke
+- Paul Kelly
+- Yothu Yindi
+- Peter Garrett — Midnight Oil
+- Albert Namatjira — Namatjira
+- Fred Hollows
+- Briggs
+- Tim Winton
+- Jimmy Little
+- Gough Whitlam — Whitlam
+- Kevin Rudd — Rudd
+- Paul Keating — Keating
+- Harold Holt
+- Barack Obama — Obama
 
 ### Tier 6: rare jackpots (2)
 
@@ -722,4 +777,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Activist | Campaigner | Protester | Suffragette | Suffragettes | Abolitionist | Human rights | Civil rights | Feminist | Freedom fighter | Black Lives Matter | BLM — "A cause or a kind of campaigner. Who?"
+- Activist | Campaigner | Protester | Suffragette | Suffragettes | Abolitionist | Human rights | Civil rights | Feminist | Freedom fighter | Black Lives Matter | BLM | Suffragists | Suffragist — "A cause or a kind of campaigner. Who?"

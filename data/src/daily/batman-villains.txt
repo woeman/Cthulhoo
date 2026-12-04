@@ -4,17 +4,17 @@ category: culture
 flavor: Gotham's rogues, all grins and gimmicks. The deep would like a word with the one who keeps the penguins.
 rules: Any recurring enemy of Batman from the comics, films, TV or games, by name or alias.
 ---
-1 The Joker | Joker | Mr J | Clown Prince of Crime | Jack Napier | Arthur Fleck
-1 The Penguin | Penguin | Oswald Cobblepot | Oz Cobb | Pengiun | Oswald Copplepot | Cobblepot | Ozzie
-1 Catwoman | Selina Kyle | Selena Kyle
+1 The Joker | Joker | Mr J | Clown Prince of Crime | Jack Napier | Arthur Fleck | Mister J | Puddin | Lego Joker | Joker Batman | Batman's Joker | Jokerr
+1 The Penguin | Penguin | Oswald Cobblepot | Oz Cobb | Pengiun | Oswald Copplepot | Cobblepot | Ozzie | Oswald | Oz | Oswald Chesterfield Cobblepot | Mr Penguin
+1 Catwoman | Selina Kyle | Selena Kyle | Selina | Selina Kyle Catwoman
 1 The Riddler | Riddler | Edward Nygma | Edward Nashton | Riddle man | E. Nigma | Eddie Nygma | Edward Nigma | Nygma
-1 Two-Face | Two Face | Harvey Dent | Two Faced
-1 Harley Quinn | Harleen Quinzel | Harley | Harlequin | Harley Quin | Harly Quinn | Dr Harleen Quinzel
-1 Bane
+1 Two-Face | Two Face | Harvey Dent | Two Faced | Harvey | Harvey Two-Face | Two-Face Harvey Dent
+1 Harley Quinn | Harleen Quinzel | Harley | Harlequin | Harley Quin | Harly Quinn | Dr Harleen Quinzel | Harleen | Dr Quinzel | Harley Q
+1 Bane | Bain | Baine
 1 Poison Ivy | Pamela Isley | Ivy | Pamela Isely | Dr Pamela Isley
-1 Mr. Freeze | Mr Freeze | Victor Fries | Mister Freeze | Dr Freeze | Freeze | Dr Victor Fries
+1 Mr. Freeze | Mr Freeze | Victor Fries | Mister Freeze | Dr Freeze | Freeze | Dr Victor Fries | Mr Zero | Mister Zero
 2 The Scarecrow | Scarecrow | Jonathan Crane | Dr Jonathan Crane | Dr Crane
-2 Ra's al Ghul | Ras al Ghul | Rhas al Ghul | Ras Al Gul | Raz al Ghul | Ras al Ghoul | Demon's Head | Henri Ducard
+2 Ra's al Ghul | Ras al Ghul | Rhas al Ghul | Ras Al Gul | Raz al Ghul | Ras al Ghoul | Demon's Head | Henri Ducard | Ras
 2 Talia al Ghul | Talia | Miranda Tate
 2 Killer Croc | Croc | Waylon Jones
 2 Clayface | Basil Karlo | Matt Hagen | Preston Payne | Sondra Fuller | Lady Clay
@@ -24,18 +24,18 @@ rules: Any recurring enemy of Batman from the comics, films, TV or games, by nam
 3 Hush | Thomas Elliot | Tommy Elliot | Dr Thomas Elliot
 3 The Ventriloquist | Ventriloquist | Scarface | Arnold Wesker | Peyton Riley
 3 Deadshot | Floyd Lawton
-3 Hugo Strange | Professor Hugo Strange | Dr Hugo Strange
+3 Hugo Strange | Professor Hugo Strange | Dr Hugo Strange | Professor Strange | Hugo | Prof Strange | Strange | Doctor Hugo Strange
 3 Black Mask | Roman Sionis
 3 Man-Bat | Man Bat | Kirk Langstrom | Dr Kirk Langstrom
 3 Firefly | Garfield Lynns
 3 Victor Zsasz | Mr Zsasz | Zsasz | Szasz | Mister Zsasz
-3 Deathstroke | Slade Wilson | Deathstroke the Terminator
+3 Deathstroke | Slade Wilson | Deathstroke the Terminator | Slade
 3 Red Hood | Jason Todd | Arkham Knight
 3 Court of Owls | Talon | Talons
 3 Calendar Man | Julian Day
 3 Killer Moth
 3 Solomon Grundy
-3 Professor Pyg | Lazlo Valentin
+3 Professor Pyg | Lazlo Valentin | Pyg
 3 Joe Chill
 3 Rupert Thorne
 3 The Batman Who Laughs | Batman Who Laughs
@@ -61,7 +61,17 @@ rules: Any recurring enemy of Batman from the comics, films, TV or games, by nam
 x Villain | Supervillain | Gotham | Arkham | Arkham Asylum | Batman | Bruce Wayne | Batmobile | Rogues :: Which villain? The deep wants a name.
 x Thanos | Loki | Magneto | Green Goblin | Venom | Doctor Doom | Lord Voldemort | Darth Vader :: A villain, but not one of Batman's.
 # Widened 29 Nov 2026
-3+ Mr Toad | Jason Blood | Spellbinder | Inque | Shriek | Phantasm / The Phantasm / Andrea Beaumont | Baby Doll / Babydoll | Roxy Rocket | Red Claw | The Terrible Trio / Terrible Trio | Mad Bomber | The Mime | Ragdoll / Rag Doll | Catman / Cat-Man | Cavalier / The Cavalier | Tally Man / Tallyman | Kobra | League of Shadows / League of Assassins | Ubu | Nyssa al Ghul / Nyssa Raatko | Owlman / Owl Man | Bat-Mite / Batmite | Prometheus | Jane Doe | Planet Master | The Wrath / Wrath | Lord Death Man / Death-Man | Doctor No-Face | Zebra-Man / Zebra Man | Sportsmaster | Abattoir | Captain Boomerang | Mr Camera
-3+ Jerome Valeska / Jeremiah Valeska | Fish Mooney | Theo Galavan / Galavan | Tabitha Galavan / Tigress | Barbara Kean | Ivy Pepper | Sofia Falcone / Sofia Gigante | Mario Falcone | The Executioner | Gillian Loeb / Commissioner Loeb | Flashpoint Batman / Thomas Wayne Batman | Zur-En-Arrh / Batman of Zur-En-Arrh | Barbatos | The Dark Knights / Dark Knights / The Red Death / Red Death / The Devastator / The Merciless / The Drowned / The Dawnbreaker / The Murder Machine | Duela Dent / Joker's Daughter / The Joker's Daughter | Jokerz | Brother Eye
+3+ Mr Toad | Jason Blood | Spellbinder | Inque | Shriek | Phantasm / The Phantasm / Andrea Beaumont | Baby Doll / Babydoll | Roxy Rocket | Red Claw | The Terrible Trio / Terrible Trio | Mad Bomber | The Mime | Ragdoll / Rag Doll | Catman / Cat-Man | Cavalier / The Cavalier | Tally Man / Tallyman | Kobra | League of Shadows / League of Assassins | Ubu | Nyssa al Ghul / Nyssa Raatko / Nyssa | Owlman / Owl Man | Bat-Mite / Batmite | Prometheus | Jane Doe | Planet Master | The Wrath / Wrath | Lord Death Man / Death-Man | Doctor No-Face | Zebra-Man / Zebra Man | Sportsmaster | Abattoir | Captain Boomerang | Mr Camera
+3+ Jerome Valeska / Jeremiah Valeska / Jerome / Jeremiah | Fish Mooney | Theo Galavan / Galavan | Tabitha Galavan / Tigress / Tabitha | Barbara Kean | Ivy Pepper | Sofia Falcone / Sofia Gigante | Mario Falcone | The Executioner | Gillian Loeb / Commissioner Loeb | Flashpoint Batman / Thomas Wayne Batman | Zur-En-Arrh / Batman of Zur-En-Arrh | Barbatos | The Dark Knights / Dark Knights / The Red Death / Red Death / The Devastator / The Merciless / The Drowned / The Dawnbreaker / The Murder Machine | Duela Dent / Joker's Daughter / The Joker's Daughter | Jokerz | Brother Eye
 2+~ Brainiac | General Zod / Zod | Sinestro | Black Adam | Gorilla Grodd / Grodd | Cheetah | Reverse-Flash / Reverse Flash | Captain Cold :: A DC villain, not Batman's own. The deep counts the multiverse.
 2+~ Heath Ledger | Jack Nicholson | Joaquin Phoenix | Jared Leto | Mark Hamill | Cesar Romero | Barry Keoghan | Danny DeVito | Michelle Pfeiffer | Jim Carrey | Tom Hardy | Colin Farrell | Paul Dano | Cillian Murphy | Liam Neeson | Uma Thurman | Arnold Schwarzenegger | Tommy Lee Jones | Aaron Eckhart | Zoë Kravitz / Zoe Kravitz | Anne Hathaway | Eartha Kitt | Julie Newmar | Burgess Meredith | Frank Gorshin :: An actor who played one. The deep counts the face under the paint.
+# Widened 4 Dec 2026 (N31)
+4+ Black Widow / Black Widow 1966 | The Puzzler | Minerva | Lord Ffogg / Lord Marmaduke Ffogg | Lady Penelope Peasoup | Olga, Queen of the Cossacks / Olga | Colonel Gumm / Col Gumm | Dr Cassandra / Doctor Cassandra | Nora Clavicle | The Mad Monk
+4+ Dollmaker | Blight / Derek Powers | Curaré | HARDAC | Mutant Leader / Mutants | Carl Grissom / Grissom | Bob the Goon | Lau | Gambol | John Daggett / Daggett | Butch Gilzean / Butch | Black Spider | Deacon Blackfire | Nocturna | Ten-Eyed Man | Orca | Cornelius Stirk | Onomatopoeia | Gearhead | Lew Moxon | Professor Milo | The Black Glove
+2+~ King Shark | Count Vertigo | Monsieur Mallah | Killer Frost | Metallo :: A DC villain, not Batman's own. The deep counts the multiverse.
+2+~ Margot Robbie | Lady Gaga | Lee Meriwether | Vincent Price | Victor Buono | Otto Preminger | Eli Wallach | George Sanders | Marion Cotillard | Zach Galifianakis | Jack Palance | John Glover | Cameron Monaghan | Robin Lord Taylor | Jada Pinkett Smith | Cory Michael Smith | Camren Bicondova :: An actor who played one. The deep counts the face under the paint.
+x Robert Pattinson | Christian Bale | Michael Keaton | Adam West | George Clooney | Ben Affleck | Val Kilmer | Kevin Conroy | Lewis Wilson | Robert Lowery :: An actor who played Batman himself. The deep wants the other side.
+x Alfred | Alfred Pennyworth | Pennyworth | Commissioner Gordon | Jim Gordon | James Gordon | Nightwing | Dick Grayson | Tim Drake | Lucius Fox | Oracle | Barbara Gordon | Damian Wayne | Batgirl | Spoiler | Stephanie Brown :: One of Batman's friends, not his foes.
+x Gotham City | Blackgate | Blackgate Prison | Iceberg Lounge | Wayne Manor | Batcave | Wayne Enterprises :: A place in Gotham, not a villain.
+2+~ Amanda Waller :: A DC villain, not Batman's own. The deep counts the multiverse.
+2+~ Ben Mendelsohn :: An actor who played one. The deep counts the face under the paint.

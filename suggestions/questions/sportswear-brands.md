@@ -6,42 +6,42 @@ Rules: Any brand of sportswear, sports shoes or sporting equipment, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (487 answers)
+## Accepted now (519 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Nike — Nikey | Nike Air | Nike Inc | Swoosh | Nike Golf | Nike Vapor | Nike Flight
-- Adidas — Addidas | Adiddas | Addias | Adidas Originals | Three Stripes | Adi | Adidas Hockey | Adidas Cricket | Adidas Freak | Adidas Boxing | Adidas Yeezy | Adidas Al Rihla | Al Rihla | Adidas Jabulani | Jabulani | Adidas Telstar | Telstar | Adidas Tango | Tango
-- Puma — Puma Suede | Puma Cricket | Puma Orbita
+- Nike — Nikey | Nike Air | Nike Inc | Swoosh | Nike Golf | Nike Vapor | Nike Flight | Air Max | Mercurial | Nike Mercurial | Tiempo | Air Force 1 | AF1 | Dunks | Nike Dunk | Cortez | Phantom | Nike Phantom
+- Adidas — Addidas | Adiddas | Addias | Adidas Originals | Three Stripes | Adi | Adidas Hockey | Adidas Cricket | Adidas Freak | Adidas Boxing | Adidas Yeezy | Adidas Al Rihla | Al Rihla | Adidas Jabulani | Jabulani | Adidas Telstar | Telstar | Adidas Tango | Tango | Ultraboost | Adidas Predator | Predator | Copa Mundial | Sambas | Samba | Gazelle | Stan Smith | Superstar
+- Puma — Puma Suede | Puma Cricket | Puma Orbita | Puma King | Clyde
 - Under Armour — Under Armor | UA | Under Armour Curry | Under Armour Football | Under Armour Project Rock | Project Rock
-- Reebok — Rebok | Reebock | Reebok Hockey | Reebok Fitness
-- Asics — Ascis | Asics Gel | Gel-Kayano | Asics Tiger
+- Reebok — Rebok | Reebock | Reebok Hockey | Reebok Fitness | Reebok CrossFit | Club C | Classic Leather
+- Asics — Ascis | Asics Gel | Gel-Kayano | Asics Tiger | Gel Nimbus
 - New Balance — NB | New Balance Cricket
 
 ### Tier 2: common (30)
 
 - Lululemon — Lulu | Lululemon Athletica
 - Converse — Chuck Taylor | Chucks | Converse All Star | All Stars
-- Vans — Vans Off the Wall
-- Fila
-- Umbro — Umbro England
-- Kappa — Kappa Kombat | Kappa Italy
-- Le Coq Sportif — Le Coq Sportiff | Le Coq Sportif France
-- Lotto — Lotto Tennis
-- Diadora
-- Mizuno — Mizuno Wave | Mizuno Golf | Mizuno Baseball
-- Brooks — Brooks Running
+- Vans — Vans Off the Wall | Old Skool
+- Fila — Fila Disruptor
+- Umbro — Umbro England | Umbro Speciali
+- Kappa — Kappa Kombat | Kappa Italy | Kappa track pants
+- Le Coq Sportif — Le Coq Sportiff | Le Coq Sportif France | Le Coq
+- Lotto — Lotto Tennis | Lotto Zhero
+- Diadora — Diadora Heritage
+- Mizuno — Mizuno Wave | Mizuno Golf | Mizuno Baseball | Mizuno Morelia
+- Brooks — Brooks Running | Brooks Ghost
 - Saucony — Saucony Kinvara | Saucony Originals
-- Hoka — Hoka One One | Hoka One
+- Hoka — Hoka One One | Hoka One | Hoka Clifton
 - On — On Running | On Cloud
 - Skechers — Sketchers | Skechers USA
 - Champion — Champion Athleticwear | Champion Reverse Weave
 - Ellesse
 - Lonsdale — Lonsdale London
 - Everlast — Everlast Boxing
-- Slazenger — Slazenger Wimbledon | Slazenger Cricket
+- Slazenger — Slazenger Wimbledon | Slazenger Cricket | Slazenger tennis
 - Wilson — Wilson Sporting Goods | Wilson Pro Staff | Wilson Staff | Wilson A2000 | Wilson NBA
 - Spalding — Spaulding | Spalding NBA | Spalding Netball
 - Head — Head Skis | Head Radical
@@ -53,31 +53,31 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - TaylorMade
 - Titleist
 
-### Tier 3: known to fans (424)
+### Tier 3: known to fans (453)
 
 - Ping
 - Gray-Nicolls — Grey Nicolls | Gray-Nichols | Grey-Nicholls
-- Kookaburra — Kookaburra Hockey | Kookaburra Kahuna | Kookaburra AFL
+- Kookaburra — Kookaburra Hockey | Kookaburra Kahuna | Kookaburra AFL | Kookaburra cricket
 - Gunn & Moore — GM
-- Canterbury — Canterbury of New Zealand | Canterbury CCC
+- Canterbury — Canterbury of New Zealand | Canterbury CCC | CCC
 - Gilbert — Gilbert Rugby | Gilbert Netball
 - Sherrin — Sherrin Kangaroo
 - Steeden — Steeden Rugby
 - Rip Curl
-- Billabong
-- Quiksilver — Quicksilver | Quiksilver Roxy | Roxy
+- Billabong — Billabong surf
+- Quiksilver — Quicksilver | Quiksilver Roxy | Roxy | Quiksilver snow
 - Speedo — Speedo LZR | LZR Racer
 - Arena
 - Zoggs
 - Oakley
 - Garmin — Garmin Golf
 - Fitbit
-- Patagonia — Patagonia Worn Wear
+- Patagonia — Patagonia Worn Wear | Patagucci
 - The North Face
 - Columbia
-- Kathmandu
+- Kathmandu — Kathmandu Summit
 - Salomon — Salomon Skis
-- Merrell — Merrell Trail Glove
+- Merrell — Merrell Trail Glove | Merel
 - Arc'teryx — Arcterix
 - Mountain Hardwear
 - Rossignol — Rossignol Skis
@@ -95,7 +95,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - ISC
 - KooGa
 - Macron
-- Joma
+- Joma — Joma Top Flex
 - Hummel — Hummel Denmark
 - Kelme — Kelme Spain
 - Penalty
@@ -103,7 +103,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Select — Select Brillant
 - Molten — Molten Basketball
 - Mikasa — Mikasa Volleyball
-- Decathlon — Domyos | Btwin | Kalenji | Tribord | Artengo | Kiprun
+- Decathlon — Domyos | Btwin | Kalenji | Tribord | Artengo | Kiprun | Decathlon Kiprun | Van Rysel | Nabaiji | Rockrider | Domyos yoga
 - Kipsta
 - Quechua
 - Rebel — Rebel Sport
@@ -330,7 +330,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sun Mountain
 - Vessel
 - SG — Sanspareils Greenlands
-- SS — Sareen Sports
+- SS — Sareen Sports | Sunridges
 - MRF
 - Spartan
 - Masuri
@@ -422,7 +422,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stax
 - Ryderwear
 - Rockwear
-- Lorna Jane
+- Lorna Jane — Lorna Jane Active
 - Running Bare
 - Nimble
 - Elle Sport — Elle Sport Basic
@@ -479,11 +479,40 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Athleta Brazil
 - Charly
 - Pirma
+- New Era
+- Mitchell & Ness
+- Budgy Smuggler — Budgy smugglers
+- Karrimor
+- Zhik
+- Rhone
+- Topo Athletic
+- Lightning Bolt
+- Craghoppers
+- Regatta
+- Mountain Warehouse
+- Fanatics
+- Majestic
+- '47 — 47 Brand
+- Nivia
+- DSC
+- F45
+- CrossFit
+- Les Mills
+- Anytime Fitness
+- Fitness First
+- Jetts
+- Goodlife
+- Uniqlo
+- Cotton On Body
+- Canada Goose
+- KT Tape
+- Powell Peralta
+- Cotton On
 
-### Tier 4: obscure (25)
+### Tier 4: obscure (28)
 
 - Jordan — Air Jordan | Jumpman
-- Starter
+- Starter — Starter jacket
 - Russell Athletic
 - Kswiss
 - Dunlop Volley — Volley
@@ -507,6 +536,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hype DC
 - Athlete's Foot
 - Amart — Amart Sports
+- Jockey
+- Berlei
+- BCF — Boating Camping Fishing
 
 ### Tier 6: rare jackpots (1)
 

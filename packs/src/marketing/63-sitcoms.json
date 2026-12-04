@@ -80,19 +80,24 @@
   {
    "answer": "Parks and Recreation",
    "aliases": [
-    "Parks and Rec"
+    "Parks and Rec",
+    "Parks"
    ],
    "tier": 2
   },
   {
    "answer": "Brooklyn Nine-Nine",
    "aliases": [
-    "B99"
+    "B99",
+    "Brooklyn"
    ],
    "tier": 2
   },
   {
    "answer": "Arrested Development",
+   "aliases": [
+    "Arrested"
+   ],
    "tier": 2
   },
   {
@@ -123,6 +128,9 @@
   },
   {
    "answer": "Only Fools and Horses",
+   "aliases": [
+    "Only fools"
+   ],
    "tier": 2
   },
   {
@@ -155,6 +163,9 @@
   },
   {
    "answer": "Utopia",
+   "aliases": [
+    "Utopia ABC"
+   ],
    "tier": 2
   },
   {
@@ -193,6 +204,9 @@
   },
   {
    "answer": "Malcolm in the Middle",
+   "aliases": [
+    "Malcolm"
+   ],
    "tier": 2
   },
   {
@@ -401,6 +415,11 @@
   },
   {
    "answer": "Ghosts",
+   "aliases": [
+    "Ghosts BBC",
+    "Ghosts US",
+    "Ghosts CBS"
+   ],
    "tier": 3
   },
   {
@@ -461,6 +480,9 @@
   },
   {
    "answer": "Fat Pizza",
+   "aliases": [
+    "Pizza"
+   ],
    "tier": 3
   },
   {
@@ -516,6 +538,9 @@
   },
   {
    "answer": "The Larry Sanders Show",
+   "aliases": [
+    "Larry Sanders"
+   ],
    "tier": 4
   },
   {
@@ -633,6 +658,9 @@
   },
   {
    "answer": "Sabrina the Teenage Witch",
+   "aliases": [
+    "Sabrina"
+   ],
    "tier": 4
   },
   {
@@ -756,6 +784,10 @@
   },
   {
    "answer": "Two Pints of Lager and a Packet of Crisps",
+   "aliases": [
+    "Two Pints of Lager",
+    "Two Pints"
+   ],
    "tier": 4
   },
   {
@@ -2693,6 +2725,117 @@
      "line": "A cartoon for children rather than a sitcom. The deep allows it, and hums the theme."
     }
    ]
+  },
+  {
+   "answer": "Leave It to Beaver",
+   "tier": 3
+  },
+  {
+   "answer": "My Name Is Earl",
+   "tier": 3
+  },
+  {
+   "answer": "Jonah from Tonga",
+   "tier": 3
+  },
+  {
+   "answer": "The Hollowmen",
+   "tier": 3
+  },
+  {
+   "answer": "The Brittas Empire",
+   "tier": 3
+  },
+  {
+   "answer": "The Parkers",
+   "tier": 3
+  },
+  {
+   "answer": "Life's Too Short",
+   "tier": 3
+  },
+  {
+   "answer": "Derek",
+   "tier": 3
+  },
+  {
+   "answer": "Seven Periods with Mr Gormsby",
+   "tier": 3
+  },
+  {
+   "answer": "Review with Myles Barlow",
+   "tier": 4
+  },
+  {
+   "answer": "The Office Australia",
+   "tier": 4
+  },
+  {
+   "answer": "Chandon Pictures",
+   "tier": 4
+  },
+  {
+   "answer": "Sando",
+   "tier": 4
+  },
+  {
+   "answer": "Garth Marenghi's Darkplace",
+   "tier": 4
+  },
+  {
+   "answer": "The Unicorn",
+   "tier": 4
+  },
+  {
+   "answer": "The McCarthys",
+   "tier": 4
+  },
+  {
+   "answer": "Superior Donuts",
+   "tier": 4
+  },
+  {
+   "answer": "Call Me Kat",
+   "tier": 4
+  },
+  {
+   "answer": "The Hughleys",
+   "tier": 4
+  },
+  {
+   "answer": "Duckman",
+   "tier": 4
+  },
+  {
+   "answer": "Hullraisers",
+   "tier": 4
+  },
+  {
+   "answer": "Glee",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Desperate Housewives",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Round the Twist",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More comedy-drama than sitcom, but it made people laugh in half-hour doses. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -2721,7 +2864,26 @@
     "Saturday Night Live",
     "SNL",
     "Monty Python's Flying Circus",
-    "Monty Python"
+    "Monty Python",
+    "Hey Hey It's Saturday",
+    "The Kids in the Hall",
+    "SCTV",
+    "Little Britain",
+    "Catherine Tate Show",
+    "The Fast Show",
+    "Smack the Pony",
+    "Goodness Gracious Me",
+    "Brass Eye",
+    "Dexter",
+    "Mad Men",
+    "Grey's Anatomy",
+    "Sherlock",
+    "Stranger Things",
+    "Squid Game",
+    "The Crown",
+    "Downton Abbey",
+    "Mr Squiggle",
+    "Flying Circus"
    ],
    "reason": "A TV show, but not a sitcom."
   }

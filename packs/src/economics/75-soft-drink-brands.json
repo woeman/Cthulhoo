@@ -29,7 +29,9 @@
     "Pepsi Cola",
     "Pepsi Max Zero",
     "Pepsi Zero Sugar",
-    "Pepsi Max No Sugar"
+    "Pepsi Max No Sugar",
+    "Pepsi Max Mango",
+    "Pepsi Light"
    ],
    "tier": 1
   },
@@ -49,7 +51,8 @@
     "Fanta Lemon",
     "Fanta Pineapple",
     "Fanta Zero",
-    "Fanta Raspberry"
+    "Fanta Raspberry",
+    "Fanta Klare Zitrone"
    ],
    "tier": 1
   },
@@ -59,7 +62,9 @@
     "Lemon Solo",
     "Solo Original",
     "Solo Zero",
-    "Solo Lemon"
+    "Solo Lemon",
+    "Solo Thirst Crusher",
+    "Schweppes Solo"
    ],
    "tier": 1
   },
@@ -90,7 +95,10 @@
     "Kirks Pasito",
     "Kirks Lemonade",
     "Kirks Lemon Squash",
-    "Kirks Ginger Beer"
+    "Kirks Ginger Beer",
+    "Pasito",
+    "Pasito Passionfruit",
+    "Kirks Sarsaparilla"
    ],
    "tier": 2
   },
@@ -106,7 +114,8 @@
     "Bundaberg Blood Orange",
     "Bundaberg Guava",
     "Bundaberg Passionfruit",
-    "Bundaberg Sarsaparilla"
+    "Bundaberg Sarsaparilla",
+    "Bundy Ginger Beer"
    ],
    "tier": 2
   },
@@ -195,7 +204,8 @@
    "answer": "Passiona",
    "aliases": [
     "Passiona Passionfruit",
-    "Schweppes Passiona"
+    "Schweppes Passiona",
+    "Passiona Schweppes"
    ],
    "tier": 2
   },
@@ -562,7 +572,10 @@
   },
   {
    "answer": "Cherry Coke",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Coke Cherry"
+   ]
   },
   {
    "answer": "Coca-Cola Blak",
@@ -873,7 +886,10 @@
   },
   {
    "answer": "Bickford's",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Bickfords Lime Cordial"
+   ]
   },
   {
    "answer": "Coles Cola",
@@ -1314,7 +1330,15 @@
     "Smartwater",
     "Dasani",
     "Aquafina",
-    "Pump water"
+    "Pump water",
+    "Perrier",
+    "Mount Franklin",
+    "Mt Franklin",
+    "Mount Franklin Lightly Sparkling",
+    "Cool Ridge",
+    "Deep Spring",
+    "Kiwi Blue",
+    "Bisleri"
    ],
    "lenient": [
     {
@@ -1335,7 +1359,9 @@
     "Farmers Union Iced Coffee",
     "Dare",
     "Dare Iced Coffee",
-    "Masters"
+    "Masters",
+    "Farmers Union",
+    "Ice Break"
    ],
    "lenient": [
     {
@@ -1385,6 +1411,239 @@
    "answer": "Crystal Pepsi",
    "tier": 2,
    "lore": "A clear cola, sold from 1992 to 1994 and briefly brought back since."
+  },
+  {
+   "answer": "Arizona",
+   "tier": 3,
+   "aliases": [
+    "Arizona Iced Tea"
+   ],
+   "lenient": [
+    {
+     "line": "An iced tea, not a soda. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Snapple",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An iced tea, not a soda. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lilt",
+   "tier": 3
+  },
+  {
+   "answer": "Ting",
+   "tier": 3,
+   "aliases": [
+    "Ting Grapefruit"
+   ]
+  },
+  {
+   "answer": "Kuat",
+   "tier": 3
+  },
+  {
+   "answer": "Kola Champagne",
+   "tier": 3,
+   "aliases": [
+    "Champagne Cola",
+    "Cola Champagne"
+   ]
+  },
+  {
+   "answer": "Kola Real",
+   "tier": 3
+  },
+  {
+   "answer": "Big Cola",
+   "tier": 3
+  },
+  {
+   "answer": "Cockta",
+   "tier": 3
+  },
+  {
+   "answer": "Kofola",
+   "tier": 3
+  },
+  {
+   "answer": "Bionade",
+   "tier": 3
+  },
+  {
+   "answer": "Pschitt",
+   "tier": 3
+  },
+  {
+   "answer": "Buderim Ginger Beer",
+   "tier": 3,
+   "aliases": [
+    "Buderim",
+    "Buderim Ginger"
+   ]
+  },
+  {
+   "answer": "Dr Brown's",
+   "tier": 3
+  },
+  {
+   "answer": "Golden West",
+   "tier": 3
+  },
+  {
+   "answer": "Bubble Up",
+   "tier": 3
+  },
+  {
+   "answer": "Spezi",
+   "tier": 3
+  },
+  {
+   "answer": "Mezzo Mix",
+   "tier": 3
+  },
+  {
+   "answer": "Schwip Schwap",
+   "tier": 3
+  },
+  {
+   "answer": "Sinalco",
+   "tier": 3
+  },
+  {
+   "answer": "Tarkhun",
+   "tier": 3
+  },
+  {
+   "answer": "Baikal",
+   "tier": 3
+  },
+  {
+   "answer": "Buratino",
+   "tier": 3
+  },
+  {
+   "answer": "Duchess",
+   "tier": 3,
+   "aliases": [
+    "Duchesse"
+   ]
+  },
+  {
+   "answer": "Cola Inglesa",
+   "tier": 3
+  },
+  {
+   "answer": "Pony Malta",
+   "tier": 3
+  },
+  {
+   "answer": "Malta Goya",
+   "tier": 3
+  },
+  {
+   "answer": "Busta",
+   "tier": 3
+  },
+  {
+   "answer": "D&G Soda",
+   "tier": 3
+  },
+  {
+   "answer": "Berri",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Juice or cordial, not fizzy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Nudie",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Juice or cordial, not fizzy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Daily Juice",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Juice or cordial, not fizzy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Just Juice",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Juice or cordial, not fizzy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Golden Circle",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Juice or cordial, not fizzy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Cottee's",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Juice or cordial, not fizzy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Oasis",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Juice or cordial, not fizzy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "SodaStream",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The machine that makes the fizz. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Tri Top",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Juice or cordial, not fizzy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Nantucket Nectars",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Juice or cordial, not fizzy. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1400,9 +1659,33 @@
     "Water",
     "Juice",
     "Milk",
-    "Beer"
+    "Beer",
+    "VB",
+    "XXXX",
+    "Carlton",
+    "Carlton Draught",
+    "Tooheys",
+    "Heineken",
+    "Budweiser",
+    "Soda water",
+    "Tonic water",
+    "Ginger ale",
+    "Ginger beer",
+    "Lemon lime and bitters",
+    "LLB",
+    "Raspberry cordial",
+    "Lime cordial"
    ],
    "reason": "Which brand? The deep wants a name."
+  },
+  {
+   "answer": "Bundaberg Rum",
+   "aliases": [
+    "Bundy Rum",
+    "Bundy and Coke",
+    "Rum and Coke"
+   ],
+   "reason": "That one is rum, not soft drink."
   }
  ],
  "section": "Business"

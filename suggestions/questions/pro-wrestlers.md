@@ -6,7 +6,7 @@ Rules: Any professional wrestler, past or present, by ring name or real name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (381 answers)
+## Accepted now (466 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -54,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Charlotte Flair — Charlotte | The Queen
 - Donald Trump — Trump
 
-### Tier 3: known to fans (282)
+### Tier 3: known to fans (359)
 
 - Ronda Rousey — Rousey | Rowdy Ronda
 - Trish Stratus — Trish
@@ -62,7 +62,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chyna — Joanie Laurer | Ninth Wonder of the World
 - Sasha Banks — Mercedes Moné | The Boss
 - Bianca Belair — The EST
-- Rhea Ripley — Mami | Rhea
+- Rhea Ripley — Mami | Rhea | Demi Bennett
 - Asuka
 - Bayley
 - Alexa Bliss
@@ -165,7 +165,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Penta — Penta El Zero Miedo | Pentagon Jr | Penta Zero M
 - Rey Fenix — Fénix
 - Bandido
-- Kenta
+- Kenta — Hideo Itami
 - Shingo Takagi
 - Tetsuya Naito — Naito
 - Minoru Suzuki
@@ -191,8 +191,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Verne Gagne
 - Nick Bockwinkel
 - Peter Maivia — High Chief Peter Maivia
-- Afa and Sika — Wild Samoans
-- Jimmy Snuka — Superfly Jimmy Snuka | Superfly
+- Afa and Sika — Wild Samoans | Afa | Sika
+- Jimmy Snuka — Superfly Jimmy Snuka | Superfly | Superfly Snuka
 - Mr. Fuji
 - Bobby Heenan — The Brain | Weasel
 - Jimmy Hart — Mouth of the South
@@ -205,7 +205,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sable
 - Torrie Wilson
 - Stacy Keibler
-- Mickie James
+- Mickie James — Mickie
 - Beth Phoenix
 - Melina
 - Kelly Kelly
@@ -338,8 +338,85 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shane O'Mac
 - Bruiser Brody — Brody
 - Rocky Johnson — Soulman Rocky Johnson
+- Bronson Reed — Jonah
+- The IInspiration — The Inspiration
+- Bad Luck Fale
+- Shazza McKenzie
+- Mick Moretti
+- Honky Tonk Man
+- Ed Strangler Lewis — Strangler Lewis
+- George Hackenschmidt — Hackenschmidt
+- Abdullah the Butcher
+- Andrade — Andrade El Idolo
+- Jack Perry — Jungle Boy
+- Ricochet
+- Mustafa Ali
+- Cesaro — Claudio Castagnoli | Claudio
+- Omos
+- Jinder Mahal
+- Ahmed Johnson
+- D'Lo Brown
+- Nasty Boys — Brian Knobbs | Jerry Sags
+- Stevie Ray
+- Dean Malenko
+- Chris Benoit
+- Perry Saturn
+- Gable Steveson
+- Kendo Nagasaki
+- Mick McManus
+- Jackie Pallo
+- Les Kellett
+- Rollerball Rocco
+- Marty Jones
+- Fit Finlay — Finlay
+- Pete Dunne — Butch
+- Tyler Bate
+- Trent Seven
+- Marty Scurll
+- Danny Havoc
+- Eva Marie
+- Tamina
+- Lacey Evans
+- Kairi Sane
+- Raquel Rodriguez
+- Lyra Valkyria
+- Chelsea Green
+- Piper Niven — Doudrop
+- Giulia
+- Stephanie Vaquer
+- Cora Jade
+- Roxanne Perez
+- Sol Ruca
+- Jordynne Grace
+- Ruby Riott — Ruby Soho
+- Taya Valkyrie
+- Jacqueline
+- Kendo Kashin
+- Jun Akiyama
+- Masahiro Chono
+- Shinya Hashimoto
+- Aja Kong
+- Akira Hokuto
+- Dump Matsumoto
+- Jaguar Yokota
+- Mayu Iwatani
+- Akira Tozawa
+- R-Truth — Ron Killings
+- Titus O'Neil
+- Heath Slater
+- Jeff Jarrett — Double J
+- Ethan Carter III — EC3
+- Moose
+- Josh Alexander
+- Eddie Edwards
+- Christopher Daniels
+- Austin Aries
+- Je'Von Evans
+- Mad Dog Vachon
+- Bullet Club
+- Harlem Heat
 
-### Tier 4: obscure (59)
+### Tier 4: obscure (67)
 
 - Rikishi
 - Umaga
@@ -359,15 +436,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rikidōzan
 - Antonio Inoki
 - Giant Baba
-- Tiger Mask
+- Tiger Mask — Satoru Sayama
 - Jushin Thunder Liger — Jushin Liger
 - Grado
 - Rhyno
-- Bobby Roode
+- Bobby Roode — Robert Roode
 - Christian Cage — Christian
 - The Miz
-- Dolph Ziggler
-- Zack Ryder
+- Dolph Ziggler — Nic Nemeth
+- Zack Ryder — Matt Cardona
 - MVP
 - Wade Barrett — Bad News Barrett
 - William Regal
@@ -398,8 +475,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Takanohana
 - Asashoryu
 - Olympic wrestler — Greco-Roman | Freestyle wrestler | Dan Gable | Aleksandr Karelin | Karelin | Jordan Burroughs | Buvaisar Saitiev
-- Nacho Libre — Ignacio | Randy the Ram | The Ram | Mickey Rourke | Macho Man Spider-Man | Bonesaw | Bone Saw McGraw | GLOW | Ruth Wilder | Debbie Eagan | Liberty Belle | Zoya the Destroya
+- Nacho Libre — Ignacio | Randy the Ram | The Ram | Mickey Rourke | Macho Man Spider-Man | Bonesaw | Bone Saw McGraw | GLOW | Ruth Wilder | Debbie Eagan | Liberty Belle | Zoya the Destroya | Randy Robinson | Randy The Ram Robinson
 - Sheamus
+- Fabulous Kangaroos
+- Roy Heffernan
+- Al Costello
+- Steve Rickard
+- John da Silva
+- Lofty Blomfield
+- Thunderlips
+- Zangief
 
 ### Tier 6: rare jackpots (2)
 
@@ -410,4 +495,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Wrestler | Wrestling | WWE | WWF | WCW | AEW | Smackdown | Raw | WrestleMania | Royal Rumble | Sumo — "Which wrestler? The deep wants a name."
+- Wrestler | Wrestling | WWE | WWF | WCW | AEW | Smackdown | Raw | WrestleMania | Royal Rumble | Sumo | ECW | NJPW | TNA | Impact Wrestling | Luchador | Lucha libre | World of Sport | Stardom — "Which wrestler? The deep wants a name."

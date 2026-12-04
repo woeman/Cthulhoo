@@ -8,7 +8,7 @@ rules: Any rodent, wild or kept as a pet, by its common name.
 1 Rat | Rats | Brown rat | Black rat
 1 Squirrel | Squirrels | Red squirrel | Grey squirrel
 1 Hamster | Hamsters | Syrian hamster | Dwarf hamster
-1 Guinea pig | Guinea pigs | Cavy
+1 Guinea pig | Guinea pigs | Cavy | Cuy
 1 Beaver | Beavers
 2 Gerbil | Gerbils
 2 Chipmunk | Chipmunks | Alvin | Alvin and the Chipmunks
@@ -22,8 +22,8 @@ rules: Any rodent, wild or kept as a pet, by its common name.
 2 Groundhog | Woodchuck
 2 Prairie dog | Prairie dogs
 2 Gopher | Pocket gopher
-2 Muskrat
-2 Naked mole-rat | Naked mole rat | Mole rat | Mole-rat
+2 Muskrat | Musquash
+2 Naked mole-rat | Naked mole rat | Mole rat | Mole-rat | Naked mole
 2 Jerboa
 2 Degu
 2 Coypu | Nutria
@@ -32,7 +32,7 @@ rules: Any rodent, wild or kept as a pet, by its common name.
 2 Mara | Patagonian mara
 2 Flying squirrel
 2 Water rat | Rakali
-2 Hopping mouse | Spinifex hopping mouse
+2 Hopping mouse | Spinifex hopping mouse | Hopping mice
 2 Kangaroo rat
 2 Pack rat | Woodrat
 2 Hutia
@@ -42,7 +42,7 @@ rules: Any rodent, wild or kept as a pet, by its common name.
 3 Springhare
 3 Cane rat | Grasscutter
 3 Bandicoot rat
-3 Giant pouched rat | Gambian pouched rat | Hero rat
+3 Giant pouched rat | Gambian pouched rat | Hero rat | Gambian rat | African giant pouched rat
 3~ Pika :: A cousin of rabbits, not a rodent, though it looks like one. The deep allows it.
 3+~ Rabbit | Hare :: A lagomorph, not a rodent, but often mistaken. The deep is generous.
 3~ Shrew :: An insect-eater, not a rodent, but the deep will not argue with something so small.
@@ -65,13 +65,23 @@ rules: Any rodent, wild or kept as a pet, by its common name.
 3 Fat-tailed gerbil | Duprasi
 3~ Sugar glider :: A marsupial, not a rodent, though it glides like a flying squirrel. The deep allows it.
 6 Bramble Cay melomys :: A small rat of one Torres Strait islet, declared extinct in 2019, the first mammal lost to rising seas. The deep took it.
-x Rodent | Rodents | Vermin | Pest | Pet | Critter :: Which rodent? The deep wants a name.
-x Possum | Ferret | Weasel | Stoat | Bat | Mongoose | Meerkat | Wombat :: Small and furry, but not a rodent.
+x Rodent | Rodents | Vermin | Pest | Pet | Critter | Rodentia :: Which rodent? The deep wants a name.
+x Possum | Ferret | Weasel | Stoat | Bat | Mongoose | Meerkat | Wombat | Antechinus | Dunnart | Bandicoot | Flying fox | Fruit bat | Otter | Platypus | Echidna | Bilby | Quokka | Koala | Kangaroo | Wallaby | Tasmanian devil | Numbat | Quoll | Raccoon | Skunk | Sloth :: Small and furry, but not a rodent.
 # Widened 29 Nov 2026
-2+ Fancy rat / Pet rat / Norway rat / Sewer rat / Roof rat / Ship rat | Fancy mouse / Pet mouse / White mouse / Lab mouse / Laboratory mouse | Roborovski hamster / Robo hamster / Roborovski | Campbell's hamster / Russian dwarf hamster / Winter white hamster / Djungarian hamster | Chinese hamster | Teddy bear hamster / Golden hamster
+2+ Fancy rat / Pet rat / Norway rat / Sewer rat / Roof rat / Ship rat / Dumbo rat | Fancy mouse / Pet mouse / White mouse / Lab mouse / Laboratory mouse | Roborovski hamster / Robo hamster / Roborovski | Campbell's hamster / Russian dwarf hamster / Winter white hamster / Djungarian hamster | Chinese hamster | Teddy bear hamster / Golden hamster
 3+ European hamster / Common hamster | Mongolian gerbil / Pet gerbil | Fat-tailed jird / Jird | Sand rat / Fat sand rat | Gerbil mouse | Pygmy jerboa / Long-eared jerboa | Garden dormouse | Edible dormouse / Fat dormouse / Glis glis | African dormouse | Bank vole | Field vole / Short-tailed vole | Meadow vole | Prairie vole | Red-backed vole | Norway lemming | Collared lemming | Brown lemming | Alpine marmot | Hoary marmot | Yellow-bellied marmot | Olympic marmot | Black-tailed prairie dog | Thirteen-lined ground squirrel | Arctic ground squirrel | California ground squirrel | Rock squirrel | Fox squirrel | Eastern grey squirrel | Black squirrel | Albino squirrel | Abert's squirrel / Tassel-eared squirrel | Douglas squirrel / Chickaree | Pine squirrel / American red squirrel | Indian giant squirrel / Malabar giant squirrel / Giant squirrel | Prevost's squirrel | Pygmy squirrel / African pygmy squirrel | Palm squirrel / Indian palm squirrel | Sugar squirrel | Southern flying squirrel | Northern flying squirrel | Giant flying squirrel | Siberian flying squirrel | Scaly-tailed squirrel / Anomalure | Cape ground squirrel | Siberian chipmunk | Eastern chipmunk | Least chipmunk
 3+ North American beaver / American beaver | Eurasian beaver / European beaver | Mountain beaver / Aplodontia / Sewellel | North American porcupine / Tree porcupine | Crested porcupine / African porcupine | Indian crested porcupine | Brush-tailed porcupine | Prehensile-tailed porcupine | Long-tailed chinchilla | Short-tailed chinchilla | Plains viscacha | Mountain viscacha | Rock cavy / Moco | Yellow-toothed cavy | Patagonian cavy | Acouchi / Acouchy | Pacarana | Dassie rat | Blesmol | Damaraland mole-rat | Zokor | Bamboo rat | Blind mole-rat | Spalax | Pocket mouse | Kangaroo mouse | Grasshopper mouse | Cotton rat | Rice rat | Marsh rice rat | Water mouse | Round-tailed muskrat
 3+ Polynesian rat / Pacific rat / Kiore | Rattus rattus | Rattus norvegicus | Mus musculus | Lesser bandicoot rat | Greater bandicoot rat | Multimammate mouse / Natal multimammate mouse / Mastomys | Striped grass mouse / Zebra mouse | Four-striped grass mouse | Pygmy mouse / African pygmy mouse | Yellow-necked mouse | Striped field mouse | Climbing mouse | Fat mouse | Pouched mouse | Crested rat / Maned rat | Giant rat | Cloud rat / Giant cloud rat | Vlei rat | Sundevall's jird | Lesser cane rat
-3+ Australian swamp rat | Long-haired rat / Plague rat | Mitchell's hopping mouse | Central rock rat / Rock rat | Ash-grey mouse | Western pebble-mound mouse | Delicate mouse | Sandy inland mouse | New Holland mouse | Heath mouse | Silky mouse | False water rat | Prehensile-tailed rat | Tree mouse | Golden-backed tree-rat | Rabbit-rat | Lord Howe Island rat | Christmas Island rat / Maclear's rat | Bulldog rat
+3+ Australian swamp rat | Long-haired rat / Plague rat | Mitchell's hopping mouse | Central rock rat / Rock rat | Ash-grey mouse | Western pebble-mound mouse | Delicate mouse | Sandy inland mouse | New Holland mouse / Pookila | Heath mouse | Silky mouse | False water rat | Prehensile-tailed rat | Tree mouse | Golden-backed tree-rat | Rabbit-rat | Lord Howe Island rat | Christmas Island rat / Maclear's rat | Bulldog rat
 4+ Hispaniolan hutia | Desmarest's hutia / Cuban hutia | Bahamian hutia | Woolly flying squirrel | Kashmir flying squirrel | Laotian rock rat / Kha-nyou | Philippine forest rat | Ryukyu spiny rat | Spiny rat | Spiny pocket mouse | Tree squirrel | Whistle pig | Rockchuck | Potgut / Uinta ground squirrel | Hairy-footed gerbil | Merriam's kangaroo rat | Giant kangaroo rat | Banner-tailed kangaroo rat | Desert pocket mouse | Plains pocket gopher | Botta's pocket gopher | Northern pocket gopher | Silky pocket mouse | Harvest rat | White-footed mouse | Cactus mouse | Canyon mouse | Golden mouse | Brush mouse | Florida mouse | Oldfield mouse / Beach mouse
-2+~ Mickey Mouse / Minnie Mouse | Jerry / Jerry Mouse | Stuart Little | Remy / Ratatouille | Splinter / Master Splinter | Pikachu | Scabbers | Chip / Dale / Chip and Dale / Chip 'n' Dale | Rocky / Rocky the Flying Squirrel | Scrat | Speedy Gonzales | Fievel / Fievel Mousekewitz | Roquefort | Reepicheep | Despereaux | Templeton | Mrs Frisby / Mrs Brisby | Hamtaro | Rizzo / Rizzo the Rat | Ratty | Gus / Jaq | Basil of Baker Street | Danger Mouse | Pinky / The Brain / Pinky and the Brain | Rhino the hamster | Squirrel Girl | Sandy Cheeks | Punxsutawney Phil :: A rodent of cartoons and fiction. The deep counts it and wipes its feet.
+2+~ Mickey Mouse / Minnie Mouse | Jerry / Jerry Mouse | Stuart Little | Remy / Ratatouille | Splinter / Master Splinter | Pikachu | Scabbers / Peter Pettigrew / Wormtail | Chip / Dale / Chip and Dale / Chip 'n' Dale | Rocky / Rocky the Flying Squirrel | Scrat | Speedy Gonzales | Fievel / Fievel Mousekewitz | Roquefort | Reepicheep | Despereaux | Templeton | Mrs Frisby / Mrs Brisby | Hamtaro | Rizzo / Rizzo the Rat | Ratty | Gus / Jaq | Basil of Baker Street | Danger Mouse | Pinky / The Brain / Pinky and the Brain | Rhino the hamster | Squirrel Girl | Sandy Cheeks | Punxsutawney Phil :: A rodent of cartoons and fiction. The deep counts it and wipes its feet.
+# Widened 4 Dec 2026 (N31)
+3+ Jumping mouse / Meadow jumping mouse
+4+ Birch mouse
+4+ Hastings River mouse | Shark Bay mouse / Djoongari | Lesser stick-nest rat | Northern hopping mouse | Long-tailed hopping mouse | Short-tailed hopping mouse | Big-eared hopping mouse | Darling Downs hopping mouse | Gould's mouse | Blue-grey mouse | Pilliga mouse | Western chestnut mouse | Brush-tailed tree-rat | Kakadu pebble-mound mouse | Central pebble-mound mouse | Grassland melomys | Cape York melomys | Canefield rat | Pale field rat | Dusky rat | Cape York rat | Masked white-tailed rat | Lakeland Downs mouse | Bolam's mouse | Desert mouse | Kimberley rock rat
+3+~ Bugs Bunny | Peter Rabbit | Roger Rabbit | Easter Bunny :: A cartoon rabbit, so a lagomorph and not a rodent. The deep is generous.
+3+~ Itchy | Mighty Mouse | Topo Gigio | Angelina Ballerina | Maisy / Maisy Mouse | Geronimo Stilton | Squirrel Nutkin / Nutkin | Hammy | Chuck E. Cheese | Bernard and Bianca / Bernard / Bianca | Mr Jingles | Nicodemus | Hunca Munca | Gadget Hackwrench | Monterey Jack | Penfold | Algernon | Tucker Mouse | Roland Rat | Mr Ratburn / Ratburn | Raichu | Rattata | Bidoof :: A rodent of cartoons and fiction. The deep counts it and wipes its feet.
+4~ Magawa | Magawa the hero rat :: The giant pouched rat who found 71 landmines and 38 other bombs in Cambodia and won a gold medal for bravery in 2020. The deep salutes him.
+3+~ Raticate | Dedenne | Pachirisu | Professor Ratigan / Ratigan | Rufus | Nibbles / Tuffy | Rodents of Unusual Size :: A rodent of cartoons and fiction. The deep counts it and wipes its feet.
+3+~ Thumper | Brer Rabbit :: A cartoon rabbit, so a lagomorph and not a rodent. The deep is generous.
+4+ Tunney's rat | Japanese dwarf flying squirrel | Chinchilla rat | Desert dormouse | Hispid cotton rat | Steppe lemming | Octodont | Coruro
