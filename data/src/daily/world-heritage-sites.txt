@@ -1,0 +1,286 @@
+id: world-heritage-sites
+text: Name a UNESCO World Heritage Site.
+category: geography
+flavor: The world keeps a list of places too precious to lose. The deep keeps its own list, and nothing leaves it.
+rules: Any place, building, city centre or natural area on UNESCO's World Heritage List, by its common name.
+---
+1 Great Barrier Reef | Barrier Reef | The Great Barrier Reef | Great Barier Reef | Great Barrier Reaf
+1 Sydney Opera House | Opera House | The Opera House | Sydney Opra House
+1 Great Wall of China | Great Wall | The Great Wall | Great Wall of Chiner
+1 Uluru | Uluru-Kata Tjuta | Uluru-Kata Tjuta National Park | Ayers Rock | Uluru Kata Tjuta | Ularu
+1 Taj Mahal | The Taj Mahal | Taj Mahel | Taj Mahaal
+1 Pyramids of Giza | Pyramids | Giza | Giza Pyramids | Great Pyramid | Great Pyramid of Giza | Memphis and its Necropolis | Egyptian pyramids | Pyramids of Egypt
+1 Machu Picchu | Machu Pichu | Machu Picchu Peru | Macchu Picchu | Machu Piccu
+1 Grand Canyon | The Grand Canyon | Grand Canyon National Park | Grand Canyan
+1 Stonehenge | Stone Henge | Stonehenge and Avebury | Stonhenge
+1 Galápagos Islands | Galapagos Islands | Galapagos | Galápagos | Gallapagos
+1 Colosseum | Rome | Historic Centre of Rome | Colloseum | Coliseum | Roman Colosseum
+2 Kakadu | Kakadu National Park | Kakadoo
+2 Acropolis | Acropolis of Athens | Parthenon | The Parthenon | Akropolis
+2 Angkor Wat | Angkor | Ankor Wat | Angkor Watt
+2 Petra | Petra Jordan
+2 Statue of Liberty | Lady Liberty | Statue of Libety
+2 Yellowstone | Yellowstone National Park | Yellowstone Park | Yelowstone
+2 Venice | Venice and its Lagoon | Venezia | Venis
+2 Chichen Itza | Chichén Itzá | Chichen Itsa
+2 Easter Island | Rapa Nui | Rapa Nui National Park
+2 Serengeti | Serengeti National Park | Serengetti
+2 Mount Kilimanjaro | Kilimanjaro | Kilimanjaro National Park | Kilimanjero | Killimanjaro
+2 Victoria Falls | Mosi-oa-Tunya | Vic Falls
+2 Tower of London | The Tower of London
+2 Palace of Versailles | Versailles | Chateau de Versailles
+2 Banks of the Seine | Paris | Paris riverbanks | Notre-Dame | Notre Dame | Eiffel Tower | The Eiffel Tower
+2 Vatican City | The Vatican | Vatican | Saint Peter's Basilica | St Peter's Basilica | Sistine Chapel
+2 Alhambra | The Alhambra | Alhambra Granada | Alhambra Palace
+2 Sagrada Família | Sagrada Familia | Works of Antoni Gaudí | Gaudi buildings | Park Güell | Park Guell
+2 Westminster | Palace of Westminster | Westminster Abbey | Big Ben | Houses of Parliament
+2 Forbidden City | The Forbidden City | Imperial Palace Beijing
+2 Terracotta Army | Terracotta Warriors | Mausoleum of the First Qin Emperor | Terra Cotta Army
+2 Mount Fuji | Fuji | Fujisan | Mt Fuji | Fuji-san
+3 Kyoto | Historic Kyoto | Ancient Kyoto
+3 Hiroshima Peace Memorial | Genbaku Dome | Atomic Bomb Dome | Hiroshima Dome
+2 Ha Long Bay | Halong Bay | Ha Long
+3 Komodo National Park | Komodo | Komodo Island
+3 Borobudur | Borobudur Temple
+2 Blue Mountains | Greater Blue Mountains | Greater Blue Mountains Area | Blue Mountians
+2 K'gari | Fraser Island | Kgari
+3 Shark Bay | Shark Bay WA
+2 Tasmanian Wilderness | Tasmanian Wilderness World Heritage Area | Cradle Mountain | Franklin-Gordon Wild Rivers
+3 Royal Exhibition Building | Carlton Gardens | Royal Exhibition Building and Carlton Gardens
+3 Wet Tropics of Queensland | Daintree | Daintree Rainforest | Wet Tropics
+3 Ningaloo Coast | Ningaloo | Ningaloo Reef
+3 Australian Convict Sites | Port Arthur | Hyde Park Barracks | Fremantle Prison | Cockatoo Island
+3 Lord Howe Island | Lord Howe
+3 Te Wahipounamu | Fiordland | Milford Sound | Fiordland National Park | Mount Cook | Aoraki
+3 Tongariro National Park | Tongariro | Mount Ruapehu | Ruapehu
+3 Independence Hall | Independence Hall Philadelphia
+2 Yosemite | Yosemite National Park | Yosemitie
+3 Everglades | Everglades National Park | The Everglades
+2 Iguazu Falls | Iguaçu Falls | Iguazu | Iguacu
+3 Teotihuacan | Teotihuacán
+3 Ephesus | Efes
+2 Pompeii | Pompei | Herculaneum
+2 Florence | Historic Centre of Florence | Firenze
+2 Leaning Tower of Pisa | Pisa | Piazza del Duomo Pisa | Tower of Pisa
+3 Amalfi Coast | Amalfi
+3 Cinque Terre | Portovenere
+3 Dolomites | The Dolomites
+3 Mont-Saint-Michel | Mont Saint Michel | Mont St Michel
+3 Edinburgh | Edinburgh Old Town | Old and New Towns of Edinburgh
+3 Giant's Causeway | Giants Causeway
+3 Bath | City of Bath
+3 Canterbury Cathedral | Canterbury
+3 Kew Gardens | Royal Botanic Gardens Kew | Kew
+3 Dubrovnik | Old City of Dubrovnik
+3 Prague | Historic Centre of Prague | Praha
+2 Kremlin | Red Square | Kremlin and Red Square | Saint Basil's Cathedral | St Basil's
+3 Hagia Sophia | Istanbul | Historic Areas of Istanbul | Blue Mosque
+3 Cappadocia | Göreme | Goreme
+3 Mesa Verde | Mesa Verde National Park
+3 Valley of the Kings | Thebes | Luxor | Karnak | Ancient Thebes | Luxor Temple
+3 Abu Simbel | Abu Simbel temples
+3 Persepolis
+3 Kathmandu Valley | Kathmandu
+3 Sagarmatha National Park | Sagarmatha | Mount Everest National Park
+3 Bagan
+3 Ayutthaya | Historic City of Ayutthaya
+3 Sukhothai
+3 Luang Prabang | Town of Luang Prabang
+3 Hoi An | Hoi An Ancient Town
+3 Hue | Huế | Complex of Hué Monuments
+3 Ellora Caves | Ellora | Ajanta Caves | Ajanta
+3 Red Fort | Red Fort Delhi
+3 Qutb Minar | Qutub Minar
+3 Mogao Caves | Mogao
+3 Potala Palace | Potala
+3 Summer Palace | Summer Palace Beijing
+3 Temple of Heaven
+3 Jiuzhaigou | Jiuzhaigou Valley
+3 Zhangjiajie | Wulingyuan
+3 Himeji Castle | Himeji
+3 Nara | Ancient Nara
+3 Nikko | Shrines and Temples of Nikko
+3 Itsukushima Shrine | Itsukushima | Miyajima
+3 Shirakawa-go | Shirakawago
+3 Yakushima
+3 Gyeongju | Bulguksa
+3 Rice Terraces of the Philippine Cordilleras | Banaue Rice Terraces | Banaue
+3 Tubbataha Reef | Tubbataha
+3 Puerto Princesa Underground River
+3 Bali Subak | Subak | Jatiluwih | Bali rice terraces
+3 Prambanan
+3 Kinabalu Park | Mount Kinabalu | Kinabalu
+3 Melaka | Malacca | George Town | Penang George Town
+3 Rock Islands of Palau | Rock Islands Southern Lagoon
+3 Levuka | Levuka Historical Port Town
+3 Willandra Lakes | Lake Mungo | Mungo
+3 Purnululu | Bungle Bungles | Bungle Bungle Range | Purnululu National Park
+3 Gondwana Rainforests | Gondwana Rainforests of Australia | Border Ranges | Lamington National Park
+3 Riversleigh | Naracoorte Caves | Australian Fossil Mammal Sites
+3 Heard and McDonald Islands | Heard Island
+3 Macquarie Island
+3 Budj Bim | Budj Bim Cultural Landscape
+3 Murujuga | Burrup Peninsula
+3 New Zealand Sub-Antarctic Islands | Auckland Islands | Campbell Island
+3 Banff | Banff National Park | Canadian Rocky Mountain Parks | Lake Louise | Jasper
+3 Quebec City | Old Quebec | Historic District of Old Québec
+3 Dinosaur Provincial Park
+3 L'Anse aux Meadows
+3 Hawaii Volcanoes National Park | Kilauea | Hawaii Volcanoes
+3 Great Smoky Mountains | Great Smoky Mountains National Park | Smoky Mountains
+3 Mammoth Cave | Mammoth Cave National Park
+3 Redwood National Park | Redwoods | Redwood National and State Parks
+3 Olympic National Park
+3 Carlsbad Caverns
+3 Chaco Canyon | Chaco Culture
+3 Taos Pueblo
+3 Monticello
+3 Cahokia | Cahokia Mounds
+3 Papahānaumokuākea | Papahanaumokuakea
+3 Tikal | Tikal National Park
+3 Palenque
+3 Historic Centre of Mexico City | Mexico City | Xochimilco
+3 Old Havana | Havana
+3 Cartagena | Cartagena de Indias
+3 Cusco | Cuzco | City of Cuzco
+3 Nazca Lines | Nasca Lines | Nazca
+3 Quito | City of Quito
+3 Rio de Janeiro | Sugarloaf Mountain | Christ the Redeemer area | Rio landscapes
+3 Brasília | Brasilia
+3 Los Glaciares | Perito Moreno Glacier | Perito Moreno
+3 Valparaíso | Valparaiso
+3 Ngorongoro | Ngorongoro Crater | Ngorongoro Conservation Area
+3 Robben Island
+3 Table Mountain | Cape Floral Region | Cape Floral Kingdom
+3 Okavango Delta | Okavango
+3 Timbuktu
+3 Great Zimbabwe
+3 Lalibela | Rock-Hewn Churches of Lalibela
+3 Medina of Marrakesh | Marrakesh | Marrakech
+3 Fes | Medina of Fez | Fez
+3 Carthage
+3 Leptis Magna
+3 Tsingy de Bemaraha | Tsingy
+3 Rainforests of the Atsinanana
+3 Aldabra Atoll | Aldabra | Vallée de Mai
+3 Mount Kenya | Lake Turkana
+3 Kilwa Kisiwani | Stone Town | Zanzibar Stone Town
+3 Baalbek
+3 Byblos
+3 Old City of Jerusalem | Jerusalem
+3 Wadi Rum
+3 Pamukkale | Hierapolis
+3 Troy | Archaeological Site of Troy
+3 Göbekli Tepe | Gobekli Tepe
+3 Delphi
+3 Olympia | Ancient Olympia
+3 Meteora
+3 Mycenae
+3 Knossos
+3 Rhodes | Medieval City of Rhodes
+3 Valletta
+3 Old Town of Kraków | Krakow | Kraków
+3 Wieliczka Salt Mine | Wieliczka
+3 Auschwitz-Birkenau | Auschwitz
+3 Plitvice Lakes | Plitvice
+3 Kotor | Bay of Kotor
+3 Lake Ohrid | Ohrid
+3 Budapest | Banks of the Danube
+3 Vienna | Historic Centre of Vienna | Schönbrunn Palace | Schonbrunn
+3 Salzburg | Historic Centre of Salzburg
+3 Hallstatt | Hallstatt-Dachstein
+3 Cologne Cathedral | Cologne Dom | Kölner Dom
+3 Wadden Sea
+3 Aachen Cathedral
+3 Bamberg
+3 Museum Island | Museumsinsel
+3 Sanssouci | Palaces and Parks of Potsdam
+3 Wartburg Castle | Wartburg
+3 Bruges | Historic Centre of Brugge | Brugge
+3 Grand-Place | Grand Place Brussels
+3 Amsterdam Canal Ring | Amsterdam canals
+3 Kinderdijk | Kinderdijk windmills
+3 Rietveld Schröder House
+3 Swiss Alps Jungfrau-Aletsch | Jungfrau | Aletsch Glacier
+3 Old City of Bern | Bern
+3 Lavaux | Lavaux vineyards
+3 Chartres Cathedral | Chartres
+3 Loire Valley | Chateau de Chambord | Chambord
+3 Carcassonne
+3 Pont du Gard
+3 Avignon | Palais des Papes
+3 Lascaux | Lascaux Cave | Vézère Valley
+3 Amiens Cathedral
+3 Fontainebleau
+3 Strasbourg | Grande Île
+3 Lyon | Historic Site of Lyon
+3 Bordeaux | Port of the Moon
+3 Santiago de Compostela | Camino de Santiago | Way of St James
+3 Toledo | Historic City of Toledo
+3 Segovia | Aqueduct of Segovia
+3 Mezquita | Mosque-Cathedral of Córdoba | Cordoba | Córdoba
+3 Seville Cathedral | Alcázar of Seville | Seville
+3 Ibiza
+3 Sintra
+3 Belém Tower | Belem Tower | Jerónimos Monastery | Jeronimos Monastery
+3 Porto | Historic Centre of Porto
+3 Douro Valley | Alto Douro
+3 Siena | Historic Centre of Siena
+3 San Gimignano
+3 Verona
+3 Milan Last Supper | The Last Supper | Santa Maria delle Grazie
+3 Naples | Historic Centre of Naples
+3 Matera | Sassi di Matera
+3 Mount Etna | Etna
+3 Aeolian Islands | Stromboli
+3 Trulli of Alberobello | Alberobello
+3 Ravenna
+3 Hadrian's Wall | Frontiers of the Roman Empire | Hadrians Wall
+3 Blenheim Palace | Blenheim
+3 Durham Cathedral | Durham Castle
+3 Ironbridge Gorge | Ironbridge
+3 Jurassic Coast | Dorset and East Devon Coast
+3 Lake District | English Lake District
+3 Cornwall mines | Cornish Mining
+3 St Kilda | St Kilda Scotland
+3 Orkney | Heart of Neolithic Orkney | Skara Brae
+3 Forth Bridge
+3 Brú na Bóinne | Newgrange | Bru na Boinne
+3 Skellig Michael | Skellig
+3 Bryggen | Bergen Bryggen
+3 West Norwegian Fjords | Geirangerfjord | Nærøyfjord | Norwegian fjords
+3 Þingvellir | Thingvellir | Vatnajökull | Vatnajokull | Surtsey
+3 Kronborg Castle | Kronborg | Hamlet's castle
+3 Drottningholm Palace | Drottningholm
+3 Old Rauma | Suomenlinna
+3 Tallinn | Historic Centre of Tallinn
+3 Riga | Historic Centre of Riga
+3 Vilnius | Vilnius Old Town
+3 Lake Baikal | Baikal
+3 Kizhi Pogost | Kizhi
+3 Saint Petersburg | St Petersburg | Hermitage
+3 Samarkand
+3 Bukhara
+3 Khiva | Itchan Kala
+3 Sigiriya | Sigiriya Rock
+3 Galle | Old Town of Galle
+3 Kandy | Sacred City of Kandy
+3 Sundarbans
+3 Kaziranga | Kaziranga National Park
+3 Hampi
+3 Khajuraho
+3 Fatehpur Sikri
+3 Agra Fort | Red Fort Agra
+3 Jaipur | Jantar Mantar
+3 Golden Temple of Dambulla | Dambulla
+3 Lumbini
+3 Mohenjo-daro | Mohenjo Daro
+3 Taxila
+3 Bamiyan | Bamiyan Valley
+3 Old City of Sana'a | Sanaa | Shibam
+3 Hegra | Al-Hijr | Madain Saleh
+6 Sewell Mining Town :: In Chile's Andes, Sewell is a copper-mining town built on a mountainside with no roads at all: its streets are staircases, and it is on the World Heritage List.
+x Bondi Beach | Bondi :: Famous and lovely, but it is on Australia's National Heritage List, not UNESCO's world list.
+x Disneyland | Disney World :: A theme park, not a World Heritage Site.
+x Times Square :: Famous, but not on the World Heritage List.
+x Golden Gate Bridge :: Famous, but not on the World Heritage List.

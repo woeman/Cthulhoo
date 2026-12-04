@@ -1,0 +1,47 @@
+id: words-for-hungry
+text: Name a word that means "hungry".
+category: language
+flavor: The crew have not eaten since the storm. The thing beneath the boat has been waiting much longer.
+rules: Any word or phrase for being hungry, from mildly peckish to absolutely starving, including slang.
+---
+1 Starving | Starvin | Starveing | Starved
+1 Famished | Famish | Fammished
+1 Peckish | Pekish | Peckesh
+1 Ravenous | Ravenus | Ravnous
+1 Empty | Empty stomach | Running on empty
+1 Hangry | Hangery
+1 Craving | Cravings
+2 Voracious | Voracous
+2 Greedy
+2 Insatiable | Insatiate
+2 Rumbling | Rumbling tummy | Rumbling stomach | Tummy rumbling | Stomach rumbling
+2 Growling | Growling stomach | Stomach growling
+2 Could eat a horse | I could eat a horse | Eat a horse
+2 Hollow | Hollow legs
+2 Underfed | Undernourished | Malnourished
+2 Snackish | Snacky
+2 Munchies | The munchies | Got the munchies
+2 Wolfish
+2 Gluttonous
+2 Ready to eat
+2 Keen | Keen for a feed
+2 Dying for food
+2 Hunger | Hungering
+2 Appetite | Big appetite | Good appetite
+2 Ravening
+2 Esurient
+3 Half-starved
+3 Unfed
+3 Hungry as a hunter | Hungry as a wolf | Hungry as a bear
+3 Feel like a bite | In need of a bite
+3 Sharp-set
+3 Starving hungry | Starving like Marvin | Starvin Marvin | Starvin' Marvin
+3 Avid
+3 Grumbling | Grumbling tummy
+3~ Fasting :: Fasting is choosing to skip meals, but you will be hungry. Allowed.
+3~ Piggish :: A bit rude, but greedy pigs are always hungry. Allowed.
+3 Weak with hunger | Faint with hunger
+6 Edacious :: A rare word for greedy or devouring, from the Latin edax, "gluttonous". Its cousin "edible" comes from the same root, edere, "to eat".
+x Full | Stuffed | Satisfied :: The opposite: you have already eaten.
+x Thirsty :: That is wanting a drink, not food.
+x Hungry :: That is the word itself. Name another word for it.

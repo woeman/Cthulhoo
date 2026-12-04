@@ -1,0 +1,83 @@
+id: sun-words
+text: Name a word or phrase with "sun" in it, like sunflower.
+category: language
+flavor: Sunshine, sunscreen, sunsets on the beach. The sun has never once reached the bottom of the sea.
+rules: Any real word, name or common phrase that contains "sun", from sunburn to Sunday.
+---
+1 Sun | The sun
+1 Sunshine | Sun shine | Sunshyne
+1 Sunscreen | Sun screen | Sunscream | Sun cream | Suncream
+1 Sunglasses | Sun glasses | Sunnies
+1 Sunset | Sun set | Sunsets
+1 Sunrise | Sun rise | Sunrises
+1 Sunburn | Sun burn | Sunburnt | Sunburned
+1 Sunday | Sundays | Sun day
+1 Sunflower | Sun flower | Sunflowers
+1 Sunhat | Sun hat | Sunhats
+1 Sunlight | Sun light
+1 Sunny | Sunny day
+1 Sunbake | Sunbaking | Sunbathe | Sunbathing | Sun bake | Sunbather
+2 Sundial | Sun dial
+2 Sunbeam | Sun beam | Sunbeams
+2 Sunroof | Sun roof
+2 Sunstroke | Sun stroke
+2 Sunspot | Sun spot | Sunspots
+2 Sunfish | Sun fish
+2 Sundown | Sun down
+2 Sunblock | Sun block
+2 Sunlamp | Sun lamp
+2 Sunshade | Sun shade
+2 Sunlit
+2 Sunless
+2 Sunup | Sun up
+2 Sunflower seeds | Sunflower oil
+2 Sun-dried tomatoes | Sundried tomato | Sun-dried
+2 Sunshower | Sun shower
+2 Sunsmart | SunSmart | Sun Smart
+2 Sun safety | Sun safe
+2 Suntan | Sun tan | Tan lotion
+2 Sun lounge | Sun lounger | Sunlounge
+2 Sun room | Sunroom
+2 Sun visor | Visor
+2 Sun bear
+2 Sun god | Sun goddess
+2 Sunburst
+2 Sunstone
+2 Sunbird
+2 Suntrap | Sun trap
+2 Sunkissed | Sun-kissed
+2 Sundress | Sun dress
+2 Sunshine Coast | Sunny Coast
+2 Sunbury
+2 Sunderland
+2 Midnight sun | The midnight sun
+2 Sun protection | Sun protection factor | SPF
+2 Sunny side up | Sunny-side up
+2 Under the sun | Everything under the sun
+2 Place in the sun
+2 Sun salutation
+2 Make hay while the sun shines
+2 Sun Herald | Sun newspaper | Herald Sun
+2 Sunkist
+2 Sunrice | SunRice
+2 Sunsilk
+3 Sunfast | Sun-fast
+3 Sunward | Sunwards
+3 Sunset clause
+3 Sun-baked | Sunbaked
+3 Sunstruck
+3 Sunglow
+3 Sunscald
+3 Sunporch | Sun porch
+3 Sun deck | Sundeck
+3 Sun conure | Sun parakeet
+3 Sun spider | Camel spider | Solifugid
+3 Suncatcher | Sun catcher
+3 Sun-damaged | Sun damage
+3 Sunnyside
+3 Sunshiny
+3 Sunbow
+3 Sun dog | Sundog | Sun dogs
+6 Sundew :: A small sticky plant that catches insects on glistening droplets that sparkle like dew in the sun; some kinds grow wild in Australian swamps.
+2 Sundae | Sundaes | Sunday sundae
+x Moon | Moonlight | Star | Sky :: That is a sky word, but there is no "sun" in it.

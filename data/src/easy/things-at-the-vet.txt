@@ -1,0 +1,64 @@
+id: things-at-the-vet
+text: Name something you might see or have done at the vet.
+category: misc
+flavor: A cat yowls in its carrier and a puppy shakes on the scales. In the back room something with fins awaits.
+rules: Any person, animal, object, check-up or treatment you might find at a vet clinic, by its everyday name.
+---
+1 Vet | Veterinarian | Veterinary surgeon | Animal doctor | Vets | Vetrinarian | Veterinarien
+1 Dogs | Dog | Puppy | Puppies | Pup
+1 Cats | Cat | Kitten | Kittens | Kitty
+1 Injection | Injections | Needle | Shot | Jab | Vaccination | Vaccine | Vaccinations | Booster | Immunisation
+1 Scales | Scale | Weighing scales | Weigh-in | Weight check
+1 Stethoscope | Stethescope | Stethoscop
+1 Cone | Cone of shame | Lampshade | Elizabethan collar | Buster collar | E-collar | Head cone
+1 Pet carrier | Carrier | Cat carrier | Cat cage | Pet crate | Crate | Cage | Cat box
+1 Lead | Leash | Dog lead | Collar | Leads
+1 Waiting room | Reception | Receptionist | Front desk | Counter
+2 Vet nurse | Veterinary nurse | Nurse | Vet assistant | Vet tech | Veterinary technician
+2 Check-up | Checkup | Annual check-up | Health check | Examination | Exam | Consult | Consultation
+2 Thermometer | Temperature | Taking temperature
+2 Bandage | Bandages | Dressing | Plaster | Sling | Splint
+2 Microchip | Microchipping | Chip | Microchip scanner | Scanner
+2 Desexing | Desexed | Spaying | Spay | Neutering | Neuter | Castration | Snipped | Fixed
+2 Flea treatment | Flea medicine | Flea drops | Flea collar | Fleas | Tick treatment | Ticks | Tick
+2 Worming tablets | Worming | Wormer | Worm tablets | Dewormer | Worms | Heartworm | Heartworm injection
+2 Medicine | Tablets | Pills | Antibiotics | Medication | Ointment | Eye drops | Ear drops | Painkillers | Syringe
+2 X-ray | Xray | X-rays | Radiograph | Scan | Ultrasound
+2 Operating table | Exam table | Examination table | Table | Operating theatre | Surgery | Operation | Stitches
+2 Pet food | Dog food | Cat food | Prescription food | Special diet food | Kibble | Biscuits | Treats
+2 Rabbits | Rabbit | Bunny | Guinea pig | Guinea pigs | Ferret | Mice | Rats | Hamster
+2 Birds | Bird | Budgie | Parrot | Cockatoo | Chickens | Chicken
+2 Gloves | Mask | Scrubs | Gown | Lab coat
+2 Bill | Invoice | Payment | Pet insurance | EFTPOS
+2 Muzzle | Muzzles
+2 Teeth cleaning | Dental | Dental check | Scale and polish | Toothbrush | Pet toothpaste
+2 Nail clipping | Nail clippers | Claw clipping | Clippers | Nail trim
+2 Blood test | Blood tests | Blood sample | Blood | Urine test | Poo sample | Faecal test
+2 Drip | IV | IV drip | Fluids | Cannula
+2 Anaesthetic | Anesthetic | Sedation | Sedative | Gas mask | Anaesthetic machine
+2 Microscope | Lab | Pathology
+2 Hospital kennels | Kennels | Recovery cages | Recovery room | Hospital ward | Overnight stay
+2 Posters | Poster | Anatomy chart | Pet health poster | Brochures | Pamphlets
+2 Owner | Owners | Pet owner | Family | Kids
+2 Toys | Dog toys | Chew toys | Squeaky toy
+2 Shampoo | Medicated shampoo | Bath | Grooming | Wash | Brush
+2 Ear check | Otoscope | Ear cleaning | Ear cleaner
+3 Torch | Pen light | Penlight
+3 Clipboard | Form | Forms | Patient file | Record | Medical record | Records
+3 Calculator | Computer | Phone
+3 Horse | Horses | Pony | Cow | Cows | Sheep | Goat | Goats | Farm animals
+3 Snakes | Snake | Lizard | Lizards | Turtle | Tortoise | Bearded dragon | Blue tongue lizard | Axolotl
+3 Fish | Goldfish
+3 Wildlife | Possum | Kangaroo | Joey | Wombat | Koala | Echidna | Bat | Flying fox
+3 Towel | Towels | Blanket | Blankets | Heat pad | Heat mat
+3 Pill pockets | Pill treats | Pill popper
+3 Suture kit | Sutures | Scalpel | Forceps | Tweezers | Scissors
+3 Cast | Casts | Plaster cast
+3 Pregnancy scan | Pregnant | Puppy scan
+3 Smell of disinfectant | Disinfectant | Cleaning spray | Mop
+3 Dog wash | Hydrobath | Hydro bath
+3 Water bowl | Bowl | Bowls | Food bowl
+3 Defibrillator | Oxygen | Oxygen mask | Oxygen tank
+3 Fridge | Vaccine fridge | Freezer
+3 Reminder card | Reminder | Vaccination card | Vaccination certificate | Vaccination record
+6 Rumen magnet | Cow magnet :: A finger-sized magnet a cow swallows so it stays in her stomach and catches bits of wire she eats with her feed. Farm vets give them out.

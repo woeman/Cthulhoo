@@ -1,0 +1,71 @@
+id: jobs-that-sell-things
+text: Name a job whose main work is selling things.
+category: misc
+flavor: Everything has a price, and somebody behind the counter knows it. The deep is not buying today.
+rules: Any job whose main task is selling goods or services to customers, by its everyday name.
+---
+1 Salesperson | Salesman | Saleswoman | Sales rep | Sales representative | Sales assistant | Seller | Sales person
+1 Shop assistant | Shopkeeper | Shop keeper | Store clerk | Retail assistant | Retail worker | Shop owner | Storekeeper
+1 Real estate agent | Estate agent | Realtor | Real estate | Property agent | Realestate agent
+1 Car salesman | Car salesperson | Car dealer | Car sales | Used car salesman | Car yard salesman
+1 Cashier | Checkout operator | Checkout worker | Checkout chick | Till operator
+1 Market stallholder | Stallholder | Market trader | Market seller | Stall holder | Hawker | Street vendor | Vendor
+1+ Butcher / Butchers | Baker / Bakers | Greengrocer / Grocer / Fruiterer
+1 Florist | Florists | Flower seller | Flourist
+1 Auctioneer | Auctioneers | Auctionier
+1 Telemarketer | Telesales | Telemarketing | Cold caller | Call centre sales
+2 Travel agent | Travel consultant | Travel agents
+2 Insurance agent | Insurance broker | Insurance salesman | Insurance seller
+2 Stockbroker | Stock broker | Broker | Share trader | Trader
+2 Pharmacist | Chemist | Pharmacy assistant
+2 Newsagent | Newsagents | Paper seller | Newspaper seller | Newsboy | Newsie
+2 Bookseller | Book seller | Bookshop owner
+2 Jeweller | Jeweler | Jewellery seller
+2 Fishmonger | Fish seller | Fish and chip shop owner
+2 Ice cream man | Ice cream van driver | Mr Whippy | Ice cream seller
+2 Door-to-door salesman | Door to door salesman | Doorknocker | Travelling salesman | Traveling salesman | Peddler | Pedlar
+2 Shop manager | Store manager | Retail manager | Department manager
+2 Wholesaler | Distributor | Supplier
+2 Retailer | Retailers
+2 Waiter | Waitress | Server | Bartender | Barista
+2 Ticket seller | Box office attendant | Ticket agent | Ticket clerk
+2 Personal shopper | Stylist | Fashion consultant
+2 Beauty consultant | Makeup artist | Cosmetics consultant | Perfume seller
+2 Pet shop owner | Pet shop assistant
+2 Art dealer | Gallery owner | Antiques dealer | Antique dealer
+2 Coin dealer | Stamp dealer | Collectables dealer
+2 Account manager | Business development manager | BDM | Sales manager | Sales executive
+2 Marketing manager | Marketer | Advertising executive | Copywriter
+2 Mortgage broker | Loan officer | Bank manager | Financial adviser
+2 Pharmaceutical rep | Pharma rep | Drug rep | Medical rep
+2 Brand ambassador | Promoter | Spruiker
+2 Shopping channel presenter | Home shopping host | Infomercial host | Shopping TV host
+2 Influencer | Influencers | Social media influencer | Content creator
+2 eBay seller | Online seller | Etsy seller | Reseller | Dropshipper
+2 Hot dog seller | Food truck owner | Food van operator | Pie cart owner
+2 Hardware store worker | Hardware assistant | Bunnings worker
+2 Furniture salesman | Furniture salesperson | Bed salesman | Mattress salesman
+2 Phone salesman | Mobile phone seller | Electronics salesman | Computer salesman
+2 Shoe salesman | Shoe shop assistant | Shoe seller
+2 Boutique owner | Clothes shop assistant | Fashion retailer
+2 Café owner | Cafe owner | Restaurant owner | Restaurateur
+2 Agent | Sports agent | Literary agent | Talent agent
+2 Sales clerk | Shop clerk | Counter clerk | Counter staff
+2 Cosmetics rep | Avon lady | Tupperware lady | Tupperware party host | Party plan seller
+2 Encyclopedia salesman | Vacuum cleaner salesman | Brush salesman
+2 Horse trader | Horse dealer | Livestock agent | Stock agent | Cattle dealer
+2 Grain trader | Commodities trader | Commodity trader
+3 Costermonger | Coster | Barrow boy
+3 Chandler | Ship chandler | Candle seller
+3 Haberdasher | Haberdashery
+3 Ironmonger | Ironmongers
+3 Draper | Drapers | Mercer
+3 Pawnbroker | Pawn broker | Pawnshop owner
+3 Confectioner | Lolly shop owner | Sweet shop owner | Candy store owner
+3 Cheesemonger | Cheese seller
+3 Rag and bone man | Rag-and-bone man | Totter
+3 Muffin man | Muffin seller
+3 Milkman | Milko
+3 Kiosk owner | Kiosk attendant | Canteen manager | Tuckshop convener | Tuckshop lady
+6 Colporteur | Colporteurs :: A travelling seller of books and pamphlets who carried them on foot from town to town. The French word comes from carrying goods around the neck.
+x Buyer | Customer | Shopper | Consumer :: That person buys things. The deep wants the one who sells.

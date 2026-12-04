@@ -1,0 +1,65 @@
+id: car-park-things
+text: Name something you would see in a shopping centre car park.
+category: misc
+flavor: Level 4, row G, or was it level 5? The concrete goes down further than the lift buttons.
+rules: Anything you would find in or around a car park, from the parking spaces to the signs and machines, by its everyday name.
+---
+1 Cars | Car | Parked cars | Vehicles | Utes | Ute | Vans | SUV
+1 Parking spaces | Parking space | Car space | Parking bay | Bays | Spots | Parking spot | Car spaces | Parking lot
+1 Trolleys | Trolley | Shopping trolley | Shopping trolleys | Shopping cart | Carts | Trolly
+1 Trolley bay | Trolley return | Trolley bays | Cart corral | Trolley shelter
+1 Ticket machine | Pay station | Parking machine | Pay machine | Payment machine | Pay and display | Parking meter
+1 Boom gate | Boom gates | Barrier arm | Barrier | Gate | Exit gate | Entry gate
+1 Lift | Lifts | Elevator | Elevators
+1 Signs | Sign | Exit sign | Parking sign | Level sign | Arrows | Directional signs | Speed limit sign
+2 Disabled parking | Accessible parking | Disabled spot | Wheelchair parking | Disabled bay | Accessible bay | Disabled sign
+2 Parents with prams parking | Parents parking | Family parking | Pram parking | Parent and child parking
+2 Ticket | Parking ticket | Parking ticket stub | Ticket stub
+2 Stairs | Stairwell | Staircase | Steps | Fire stairs
+2 Ramp | Ramps | Spiral ramp | Driveway | Up ramp | Down ramp
+2 Pillars | Pillar | Columns | Column | Concrete pillars | Posts
+2 Speed bumps | Speed bump | Speed humps | Speed hump | Judder bars
+2 Line markings | Lines | White lines | Painted lines | Yellow lines | Arrows on the ground
+2 Bollards | Bollard | Wheel stops | Wheel stop | Kerb | Car stops
+2 Parking sensor lights | Bay lights | Green lights | Red lights | Space indicator | Vacancy lights | Available spaces sign
+2 Level numbers | Level | Levels | Floor numbers | Colour zones | Zone letters | Row letters
+2 Security guard | Security | Parking inspector | Parking officer | Ranger | Attendant | Car park attendant
+2 Security cameras | CCTV | Camera | Cameras | Number plate camera | Licence plate camera
+2 Convex mirror | Mirror | Corner mirror | Safety mirror
+2 Electric car chargers | EV charger | EV chargers | Charging station | Car charger | Tesla charger
+2 Car wash | Hand car wash | Car detailing | Car wash bay
+2 Pedestrian crossing | Zebra crossing | Crossing | Walkway | Footpath | Pedestrian path
+2 Bins | Bin | Rubbish bin | Recycling bin | Litter
+2 Motorbike parking | Motorcycle parking | Scooter parking | Bike rack | Bicycle parking
+2 Loading dock | Loading zone | Delivery bay | Delivery trucks | Truck
+2 Taxi rank | Taxi | Pick-up zone | Pick up and drop off | Rideshare pick-up | Uber pick-up | Kiss and drop
+2 Height bar | Height limit bar | Clearance bar | Height limit sign | Headroom sign
+2 Fire extinguisher | Fire hose | Fire hose reel | Sprinklers | Sprinkler
+2 Exit | Exit signs | Emergency exit | Way out
+2 Shopping bags | Shopping | Groceries | Bags
+2 Help button | Intercom | Help point | Emergency phone | Call button
+2 Oil stains | Oil stain | Oil patch | Puddle | Puddles
+2 Lights | Fluorescent lights | Ceiling lights | Lighting
+2 Roof | Rooftop parking | Ceiling | Concrete | Car park roof
+2 Tyre marks | Skid marks | Squealing tyres
+2 Car alarm | Car alarms | Beeping | Horn | Car horn
+2 Parking app | Pay by phone | QR code | Licence plate recognition | Ticketless parking
+3 Shade sails | Shade sail | Shade cloth | Carport | Covered parking | Undercover parking
+3 Valet parking | Valet | Premium parking | Reserved parking | Staff parking | Reserved sign
+3 Time limit sign | 2P sign | 3 hour parking sign | Free parking | Free 3 hours | Time limit
+3 Lost car | Lost ticket | Lost ticket fee
+3 Pram | Prams | Stroller | Baby capsule
+3 Charity bin | Clothing bin | Donation bin | Clothes bin | Charity clothing bin
+3 Trailer | Trailers | Caravan | Camper
+3 Dog in car | Dog | Dogs
+3 Coin | Coins | Change | Cash
+3 Pigeons | Pigeon | Seagulls | Seagull | Ibis | Bin chicken
+3 Leaves | Trees | Garden bed | Planter box | Hedges
+3 Drains | Drain | Grate | Stormwater drain | Gutter
+3 Hazard lines | Yellow hatching | Hatched area | No standing zone | No stopping sign
+3 Wheel clamp | Clamp | Tow truck | Tow sign | Towing sign
+3 Mobile phone tower | Antenna | Phone tower
+3 Click and collect | Drive-up pickup | Pickup bay | Click and collect bay
+3 Car park map | Map | Directory board
+6 Car stacker | Car lift | Car elevator | Automated parking | Robotic parking | Parking stacker :: Lifts that store cars in racks with no driver. Paris had a car park with a car lift as early as 1905, the Garage Ponthieu by Auguste Perret.
+x House | Garden | Swimming pool :: Lovely, but not something you would find parked between the trolleys.

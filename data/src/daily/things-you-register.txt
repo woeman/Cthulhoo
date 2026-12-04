@@ -1,0 +1,62 @@
+id: things-you-register
+text: Name something you might have to register with the government or another official body.
+category: misc
+flavor: Every name, every dog, every boat goes in the ledger. The deep keeps a register too, written in salt.
+rules: Anything people or businesses commonly have to register, enrol or licence with an official body, by its everyday name.
+---
+1 Car | Cars | Vehicle | Vehicles | Car registration | Rego | Car rego | Registration | Motorbike | Motorcycle | Trailer | Caravan
+1 Dog | Dogs | Pet | Pets | Pet registration | Dog registration | Cat | Cats | Puppy | Kitten
+1 Birth | Baby | Newborn | Birth registration | Births
+1 Marriage | Wedding | Marriages | Civil union | Civil partnership | Registered relationship
+1 Business | Business name | Company | ABN | Business number | Australian Business Number | Small business | Sole trader
+1 Vote | Voting | To vote | Electoral roll | Enrolment to vote | Voter | Voter registration | Enrol to vote
+1 Boat | Boats | Jet ski | Jet skis | Vessel | Yacht | Dinghy
+1 Domain name | Website | Website name | Domain | Web address | URL
+1 School enrolment | School | Enrolling at school | Childcare enrolment | Uni enrolment | Enrol at school
+1 Trademark | Trade mark | Trademarks | Logo | Brand name | Brand
+2 Patent | Patents | Invention | Inventions
+2 Gun | Guns | Firearm | Firearms | Rifle | Shotgun
+2 Change of name | Name change | New name | Deed poll
+2 Charity | Charities | Not-for-profit | Non-profit | Incorporated association | Club | Sports club
+2 Tax file number | TFN | Tax | GST | GST registration | Taxpayer
+2 Medicare | Medicare enrolment | Health card | Private health insurance
+2 Drone | Drones | Remote-piloted aircraft | Aircraft | Plane | Planes | Helicopter | Glider
+2 Land | Land title | Property | House | Home | Real estate | Title deed
+2 Organ donor | Organ donation | Donor register | Blood donor | Bone marrow donor
+2 Phone number | SIM card | Prepaid SIM | Mobile number | Phone
+2 Building work | Building plans | Development application | DA | Pool | Swimming pool | Pool fence
+2 Professionals | Doctors | Nurses | Teachers | Teacher registration | Nurse registration | Lawyers | Builders | Electricians | Tradespeople
+2 Food business | Restaurant | Cafe | Food van | Food truck | Market stall
+2 Beehive | Beehives | Bees | Beekeeping | Hive
+2 Chickens | Poultry | Livestock | Cattle | Sheep | Horses | Pigs | Farm animals | Property identification code | PIC
+2 Event | Events | Fun run | Race entry | Marathon | Sports team registration | Junior sport | Footy registration
+2 Unemployment | Centrelink | Job seeker | JobSeeker | Welfare | Pension | Payments
+2 NDIS | Disability support | Carer | Carer registration
+2 Gift registry | Wedding registry | Baby registry | Bridal registry
+2 Election candidate | Political party | Candidate | Party
+2 Volunteer | Volunteers | Working with children check | WWCC | Blue card
+2 Citizenship | Citizen | Residency | Permanent residency | Visa
+2 Plant | Plants | Plant variety | New plant variety | Plant breeder's rights
+2 Design | Designs | Registered design | Industrial design
+2 Car dealer | Second-hand dealer | Pawnbroker | Motor dealer
+2 Hotel guests | Guests | Hotel check-in | Guest register | Visitor | Visitors | Visitor book | Sign-in sheet
+2 Shares | Shareholding | Shareholders | Company shares
+2 Superannuation | Super | Super fund
+2 Apprenticeship | Apprentice | Trainee | Traineeship
+3 Tractor | Farm machinery | Quad bike | Forklift | Excavator
+3 Ship | Ships | Shipping | Fishing boat | Ferry
+3 Reptile | Snake | Python | Lizard | Bird | Parrot | Native animal | Exotic pet | Wildlife licence
+3 Horse | Thoroughbred | Racehorse | Racehorse name | Horse name
+3 Pedigree | Pedigree dog | Kennel club | Breed registration | Studbook
+3 Historic building | Heritage listing | Heritage building | Heritage house
+3 Water bore | Bore | Rainwater tank | Septic tank
+3 Solar panels | Solar system | Battery | Home battery
+3 Radio | Radio licence | Amateur radio | Ham radio | Call sign | CB radio
+3 Fishing | Fishing licence | Recreational fishing
+3 Satellite | Satellites | Space object | Rocket launch
+3 Lobbyist | Lobbyists | Foreign agent
+3 Breeder | Dog breeder | Cat breeder | Breeding licence
+3 Microchip | Microchipping | Pet microchip
+3 Tattoo parlour | Tattoo studio | Tattooist | Hairdresser | Beauty salon
+6 Lloyd's Register | Lloyds Register :: A London ship register first published in 1764, grown from Edward Lloyd's coffee house where merchants and insurers met to swap shipping news.
+x Library book | Movie ticket | Groceries :: You buy or borrow that, but you do not register it.

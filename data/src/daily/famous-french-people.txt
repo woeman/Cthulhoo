@@ -1,0 +1,222 @@
+id: famous-french-people
+text: Name a famous French person.
+category: culture
+flavor: A café table by the Seine, a coffee going cold. Below the bridges, the river remembers every face.
+rules: Any well-known person born in France or famous as French, from any field and any era.
+---
+1 Napoleon | Napoleon Bonaparte | Napoléon | Napolean | Bonaparte
+1 Joan of Arc | Jeanne d'Arc | Saint Joan | Joan of Ark
+1 Marie Antoinette | Marie-Antoinette | Marie Antoniette
+1 Coco Chanel | Chanel | Gabrielle Chanel
+1 Claude Monet | Monet
+1 Louis Pasteur | Pasteur
+1 Kylian Mbappé | Mbappe | Kylian Mbappe | Mbappé
+1 Zinedine Zidane | Zidane | Zizou
+1 Louis XIV | Louis the Fourteenth | Louis 14 | The Sun King | Sun King
+1 Emmanuel Macron | Macron
+2 Marie Curie | Madame Curie | Marie Currie
+2 Jacques Cousteau | Cousteau | Jacques-Yves Cousteau
+2 Gustave Eiffel | Eiffel
+2 Louis Braille | Braille
+2 Jules Verne | Verne
+2 Victor Hugo | Hugo
+2 Alexandre Dumas | Dumas
+2 Molière | Moliere
+2 Voltaire
+2 Jean-Jacques Rousseau | Rousseau
+2 René Descartes | Rene Descartes | Descartes
+2 Blaise Pascal | Pascal
+2 Antoine de Saint-Exupéry | Saint-Exupery | Saint Exupery | Antoine de Saint Exupery
+2 Auguste Rodin | Rodin
+2 Pierre-Auguste Renoir | Renoir
+2 Edgar Degas | Degas
+2 Paul Cézanne | Cezanne | Paul Cezanne
+2 Henri Matisse | Matisse
+2 Paul Gauguin | Gauguin
+2 Édouard Manet | Manet | Edouard Manet
+2 Henri de Toulouse-Lautrec | Toulouse-Lautrec | Toulouse Lautrec
+2 Christian Dior | Dior
+2 Yves Saint Laurent | YSL
+2 Louis Vuitton | Vuitton
+2 Hubert de Givenchy | Givenchy
+2 Jean Paul Gaultier | Gaultier
+2 Édith Piaf | Edith Piaf | Piaf
+2 Claude Debussy | Debussy
+2 Maurice Ravel | Ravel
+2 Georges Bizet | Bizet
+2 Camille Saint-Saëns | Saint-Saens | Saint Saens
+2 Charles de Gaulle | De Gaulle
+2 Charlemagne
+2 Louis XVI | Louis the Sixteenth | Louis 16
+2 Cardinal Richelieu | Richelieu
+2 Marquis de Lafayette | Lafayette
+2 Robespierre | Maximilien Robespierre
+2 Gérard Depardieu | Gerard Depardieu | Depardieu
+2 Brigitte Bardot | Bardot
+2 Catherine Deneuve
+3 Audrey Tautou
+3 Marion Cotillard
+3 Jean Reno
+3 Omar Sy
+3 Vincent Cassel
+3 Juliette Binoche
+3 Léa Seydoux | Lea Seydoux
+3 Eva Green
+3 Timothée Chalamet | Timothee Chalamet
+3 Thierry Henry | Titi
+3 Michel Platini | Platini
+3 Antoine Griezmann | Griezmann
+3 Karim Benzema | Benzema
+3 Paul Pogba | Pogba
+3 Hugo Lloris
+3 Didier Deschamps
+3 Eric Cantona | Cantona | King Eric
+3 Patrick Vieira
+3 Arsène Wenger | Arsene Wenger | Wenger
+3 Alain Prost | Prost
+3 Yannick Noah
+3 Amélie Mauresmo | Amelie Mauresmo
+3 Teddy Riner
+3 Léon Marchand | Leon Marchand
+3 Tony Parker
+3 Victor Wembanyama | Wemby
+3 Sébastien Loeb | Sebastien Loeb
+3 Raymond Blanc
+3 Auguste Escoffier | Escoffier
+3 Paul Bocuse | Bocuse
+3 The Lumière brothers | Lumiere brothers | Auguste Lumière | Louis Lumière
+3 The Montgolfier brothers | Montgolfier brothers | Joseph Montgolfier | Étienne Montgolfier
+3 Louis Daguerre | Daguerre
+3 Nicéphore Niépce | Niepce
+3 Antoine Lavoisier | Lavoisier
+3 Pierre Curie
+3 Irène Joliot-Curie | Irene Joliot-Curie
+3 Henri Becquerel | Becquerel
+3 André-Marie Ampère | Ampere | Andre-Marie Ampere
+3 Charles-Augustin de Coulomb | Coulomb
+3 Joseph Fourier | Fourier
+3 Pierre de Fermat | Fermat
+3 Évariste Galois | Galois
+3 Pierre-Simon Laplace | Laplace
+3 Jean-Baptiste Lamarck | Lamarck
+3 Georges Cuvier | Cuvier
+3 Léon Foucault | Foucault
+3 Rudolf Diesel
+3 Thomas Pesquet
+3 Jean-Loup Chrétien
+3 Gustave Flaubert | Flaubert
+3 Marcel Proust | Proust
+3 Émile Zola | Emile Zola | Zola
+3 Honoré de Balzac | Balzac
+3 Albert Camus | Camus
+3 Jean-Paul Sartre | Sartre
+3 Simone de Beauvoir | De Beauvoir
+3 Charles Baudelaire | Baudelaire
+3 Arthur Rimbaud | Rimbaud
+3 Guy de Maupassant | Maupassant
+3 Charles Perrault | Perrault
+3 Jean de La Fontaine | La Fontaine
+3 Gaston Leroux
+3 René Goscinny | Goscinny
+3 Albert Uderzo | Uderzo
+3 Eugène Delacroix | Delacroix
+3 Georges Seurat | Seurat
+3 Camille Pissarro | Pissarro
+3 Marcel Duchamp | Duchamp
+3 Georges Braque | Braque
+3 Le Corbusier
+3~ Frédéric Chopin | Frederic Chopin | Chopin :: Born in Poland to a French father, and lived in Paris. We'll allow it.
+3 Hector Berlioz | Berlioz
+3 Erik Satie | Satie
+3 Charles Aznavour | Aznavour
+3 Serge Gainsbourg | Gainsbourg
+3 Johnny Hallyday
+3 David Guetta
+3 Christine and the Queens | Héloïse Letissier
+3 Jean-Michel Jarre
+3 Marcel Marceau | Marceau
+3 Jacques Tati | Tati
+3 Jean-Luc Godard | Godard
+3 François Truffaut | Truffaut
+3 Luc Besson | Besson
+3 Jean-Pierre Jeunet
+3 Michel Hazanavicius
+3 Sylvain Chomet
+3 Jean Dujardin
+3 Isabelle Huppert
+3 Sophie Marceau
+3 Alain Delon
+3 Jean-Paul Belmondo
+3 Louis de Funès
+3 Fernandel
+3 Mathieu Kassovitz
+3 Jean Moulin
+3 Charles Martel
+3 Clovis
+3 Henry IV of France | Henri IV
+3 Francis I of France | François I
+3 Eleanor of Aquitaine
+3~ Catherine de' Medici | Catherine de Medici :: Born in Florence, but Queen of France for years. Close enough.
+3 Josephine | Joséphine de Beauharnais | Empress Josephine
+3 Danton | Georges Danton
+3 Jean-Paul Marat | Marat
+3 Charlotte Corday
+3 Georges Pompidou | Pompidou
+3 François Mitterrand | Mitterrand
+3 Jacques Chirac | Chirac
+3 Nicolas Sarkozy | Sarkozy
+3 François Hollande | Hollande
+3 Christine Lagarde
+3 Simone Veil
+3 Louis Blériot | Bleriot
+3 Roland Garros
+3 Pierre de Coubertin | De Coubertin
+3 Jean Alesi
+3 Pierre Gasly | Gasly
+3 Esteban Ocon | Ocon
+3 Romain Grosjean
+3 Bernard Hinault | Hinault
+3 Jacques Anquetil
+3 Laurent Fignon
+3 Jean-Claude Killy
+3 Marie-José Pérec | Marie-Jose Perec
+3 Renaud Lavillenie
+3 Florent Manaudou
+3 Laure Manaudou
+3 Tony Estanguet
+3 Antoine Dupont | Dupont
+3 Serge Blanco
+3 Fabien Galthié
+3 Franck Ribéry | Franck Ribery | Ribery
+3 Just Fontaine
+3 Raymond Kopa
+3 Ousmane Dembélé | Ousmane Dembele | Dembele
+3 N'Golo Kanté | N'Golo Kante | Kante
+3 Olivier Giroud | Giroud
+3 Marcel Desailly
+3 Lilian Thuram
+3 Fabien Barthez
+3 Laurent Blanc
+3 Robert Pires
+3 Gaël Monfils | Gael Monfils | Monfils
+3 Jo-Wilfried Tsonga | Tsonga
+3 Henri Leconte
+3 Mary Pierce
+3 Marion Bartoli
+3 Suzanne Lenglen | Lenglen
+3 Teddy Tamgho
+3 Philippe Petit
+3 Jacques Pépin | Jacques Pepin
+3 Pierre Hermé
+3 Alain Ducasse
+3 Joël Robuchon
+3 Louis Renault | Renault
+3 André Citroën | Andre Citroen | Citroen
+3 Armand Peugeot | Peugeot
+3 Michelin brothers | André Michelin | Édouard Michelin
+3 Bernard Arnault
+6 Sophie Germain :: Taught herself maths and wrote to the great Gauss pretending to be a man, Monsieur LeBlanc. Her work on elastic surfaces won a top prize in 1816.
+x Julia Child :: An American cook who loved French food.
+x Hergé | Herge :: The creator of Tintin was Belgian.
+x Jacques Brel :: A Belgian singer, though he lived in France.
+x Agatha Christie :: An English author; her detective Poirot is Belgian, too.

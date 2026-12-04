@@ -1,0 +1,64 @@
+id: street-furniture
+text: Name something the council puts on a footpath or street.
+category: misc
+flavor: Lamps hum along the empty road at three in the morning. Something waits at the bus stop, not for a bus.
+rules: Any fixed object found on a public street or footpath, such as signs, bins, seats or lights, by its everyday name.
+---
+1 Bin | Bins | Rubbish bin | Garbage bin | Trash can | Litter bin | Wheelie bin | Recycling bin | Public bin | Dustbin
+1 Bench | Seat | Park bench | Seats | Benches | Public seat
+1 Street light | Streetlight | Lamp post | Lamppost | Street lamp | Streetlamp | Light pole | Lights
+1 Traffic lights | Traffic light | Traffic signals | Stop lights | Robots
+1 Stop sign | Street sign | Road sign | Signs | Sign | Give way sign | Speed sign | Street name sign | No parking sign
+1 Bus stop | Bus shelter | Bus seat | Bus stop sign | Shelter
+1 Letterbox | Pillar box | Post box | Postbox | Mailbox | Red post box | Mail box
+1 Trees | Tree | Street tree | Street trees | Tree guard | Planter box | Planter | Garden bed
+1 Pedestrian crossing | Zebra crossing | Crossing | Crosswalk | Lollipop sign | Wombat crossing
+2 Fire hydrant | Hydrant | Fire plug | Hydrant marker | Fire hydrant sign
+2 Parking meter | Parking machine | Ticket machine | Pay and display | Meter
+2 Bike rack | Bicycle rack | Bike hoop | Bike stand | Bike parking | Bike share dock | Bike dock
+2 Bubbler | Drinking fountain | Water fountain | Bottle refill station | Water tap | Drinking tap
+2 Phone box | Phone booth | Payphone | Telephone box | Telephone booth | Pay phone | Public phone
+2 Power pole | Telegraph pole | Electricity pole | Power lines | Wires
+2 Kerb | Curb | Gutter | Drain | Stormwater drain | Storm drain | Grate | Gutters
+2 Bollard | Bollards | Posts | Post
+2 Pedestrian button | Crossing button | Beg button | Walk button | Push button | Ped button
+2 Fence | Railing | Railings | Barrier | Guard rail | Handrail | Pedestrian fence
+2 Speed hump | Speed bump | Speed humps | Roundabout | Traffic island | Median strip | Chicane
+2 Manhole | Manhole cover | Drain cover | Access cover | Pit lid
+2 Map | Street map | Town map | Information board | Notice board | Noticeboard | Directory | Wayfinding sign
+2 Public toilet | Toilets | Toilet block | Public toilets | Dunny | Loo
+2 Camera | CCTV | Security camera | Speed camera | Red light camera | Traffic camera
+2 Picnic table | Table | Tables | Picnic tables
+2 Clock | Street clock | Clock tower
+2 Statue | Monument | Memorial | Sculpture | Public art | Fountain | War memorial
+2 Flag | Flagpole | Flag pole | Banner | Banners | Bunting
+2 Ramp | Kerb ramp | Wheelchair ramp | Tactile tiles | Tactile paving | Bumpy tiles
+2 Billboard | Poster | Advertising board | Ad sign | Bus stop ad | Digital sign
+2 Shopping trolley bay | Trolley bay
+2 Footpath | Pavement | Sidewalk | Paving | Pavers | Path
+2 Line markings | Road lines | Painted lines | Parking bays | Parking spaces | Lane markings
+2 Phone charging station | Charging station | EV charger | Electric car charger | Car charger
+2 Dog poo bag dispenser | Doggy bag dispenser | Poo bags | Dog bag station | Dog bin
+2 Bike lane | Cycle lane | Bike path | Shared path
+2 Hanging basket | Flower box | Flower pots | Pots
+2 Taxi rank | Taxi stand | Taxi sign
+2 Mirror | Traffic mirror | Convex mirror
+3 Street number | House number | Kerb number
+3 Bus timetable | Timetable | Bus sign
+3 Wi-Fi hotspot | Free wifi | WiFi | Wifi pole
+3 Sandbags | Sandbag
+3 Grit bin | Salt bin
+3 Traffic cone | Witches hat | Witch's hat | Cones | Road works sign | Roadworks
+3 Pole | Sign post | Signpost | Fingerpost
+3 Water meter | Gas meter | Telstra pit | Pit | Junction box | Traffic light box | Electrical box | Green box
+3 Bin enclosure | Cigarette bin | Butt bin | Ashtray
+3 Tram stop | Light rail stop
+3 Defibrillator | Defib | AED
+3 Hitching post | Horse trough | Water trough
+3 Sun shade | Shade sail | Awning | Verandah | Veranda
+3 Kiosk | Newsstand | News stand | Stall
+3 Bike pump | Bike repair station | Bike tools
+3 Parklet | Seating deck
+3 Exercise equipment | Outdoor gym | Chin-up bar
+6 Stobie pole | Stobie :: A power pole of two steel beams filled with concrete, designed by engineer James Cyril Stobie in Adelaide in 1924 and still all over South Australia.
+x Car | Cars | Truck | Bus | Bicycle | Dog | People | Pedestrians :: That moves along the street. The deep wants something bolted down.

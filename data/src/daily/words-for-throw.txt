@@ -1,0 +1,60 @@
+id: words-for-throw
+text: Name a word that means "throw".
+category: language
+flavor: Whatever the crew tossed over the side last night, the sea has been politely tossing back.
+rules: Any verb for throwing, pitching or flinging something, including sports words and slang.
+---
+1 Toss | Tossed | Tos
+1 Chuck | Chucked | Chuk
+1 Hurl | Hurled
+1 Fling | Flung
+1 Lob | Lobbed
+1 Pitch | Pitched
+1 Launch | Launched | Lanch
+1 Pass | Passed
+1 Bowl | Bowled
+1 Cast | Casting
+2 Heave | Heaved
+2 Sling | Slung
+2 Pelt | Pelted
+2 Fire | Fired
+2 Flick | Flicked
+2 Flip | Flipped
+2 Peg | Pegged
+2 Propel | Propelled | Propell
+2 Catapult | Catapulted | Catapault
+2 Bung | Bunged
+2 Hoick | Hoik | Hoicked
+2 Shoot | Shot
+2 Skim | Skimmed | Skip | Skipped
+2 Volley | Volleyed
+2 Hurtle
+2 Throw away | Throw out
+2 Let fly | Let rip
+2 Send | Sent
+3 Toss up | Toss over
+3 Loft | Lofted
+3 Shy
+3 Dart
+3 Sky | Skied
+3 Wing | Winged
+3 Hoy | Hoyed
+3 Biff | Biffed
+3 Jettison | Jettisoned
+3 Project | Projected
+3 Heave-ho
+3 Deliver | Delivery
+3 Dash | Dashed
+3 Pitch in
+3 Underarm | Overarm
+3 Slingshot
+3 Chuck in
+3 Cast off
+3 Precipitate
+3~ Bin | Binned :: Binning is throwing it away. Close enough for a sailor.
+3~ Dump | Dumped :: Dumping is throwing it out. We will allow it.
+3~ Ditch | Ditched :: Ditching it means throwing it away. Allowed, just.
+6 Defenestrate :: To throw something out of a window. Prague's famous 1618 defenestration saw two officials tossed from a castle window. Both survived.
+x Catch | Caught :: That happens at the other end.
+x Drop | Dropped :: Dropping just lets go; nothing is thrown.
+x Throw :: That is the word itself. Name another word for it.

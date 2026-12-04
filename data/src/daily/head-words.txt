@@ -1,0 +1,71 @@
+id: head-words
+text: Name a word that starts with "head".
+category: language
+flavor: Something with a very large skull lies on the seabed, and the crabs will not go near it.
+rules: Any real English word or common compound beginning with "head", such as "headache", written as one word or as two.
+---
+1 Headache | Headaches | Head ache | Hedache
+1 Headphones | Head phones | Headphone
+1 Headband | Head band | Headbands
+1 Headlight | Headlights | Head light
+1 Headline | Headlines | Head line
+1 Headmaster | Headmistress | Head master | Head teacher | Headteacher
+1 Headquarters | HQ | Head quarters
+1 Headstand | Head stand
+1 Headboard | Head board
+1 Head lice | Headlice | Head louse
+2 Headset | Head set
+2 Headdress | Head dress
+2 Headscarf | Head scarf
+2 Headrest | Head rest
+2 Headlock | Head lock
+2 Headbutt | Head-butt | Head butt
+2 Headfirst | Head first | Headlong
+2 Headway
+2 Headwind | Head wind
+2 Headstrong
+2 Headland | Headlands
+2 Headlamp | Head lamp | Head torch
+2 Headgear | Head gear
+2 Header
+2 Heading | Headings
+2 Headed
+2 Headless
+2 Heady
+2 Headwaters
+2 Headhunter | Headhunting
+2 Headroom
+2 Headspace | Head space
+2 Headcount | Head count
+2 Headliner
+2 Headshot
+2 Headwear
+2 Head start | Headstart
+2 Head office
+2 Head chef
+2 Head of state
+2 Head boy | Head girl
+2 Headcase
+2 Headpiece
+2 Head-on | Head on
+2 Head cold
+2 Head over heels
+2 Headship
+2 Headwork
+3 Headsail
+3 Headstall
+3 Headstock
+3 Headrope
+3 Headspring
+3 Headmost
+3 Headnote
+3 Heads up | Heads-up
+3 Heads or tails
+3 Head-scratcher | Head scratcher
+3 Head-turner | Head turner
+3 Head honcho
+3 Headiness
+3 Headcheese
+3 Head-to-head
+6 Headframe :: The tall steel or timber tower over a mine shaft that carries the winding wheel. In Australia it is often called a poppet head.
+x Hat | Hair | Face | Neck | Brain :: Close, but that does not start with "head".

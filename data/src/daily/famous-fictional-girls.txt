@@ -1,0 +1,111 @@
+id: famous-fictional-girls
+text: Name a famous girl from a book, film or TV show.
+category: culture
+flavor: A girl in a yellow raincoat waves from the end of the pier. The waves have stories about her too.
+rules: Any well-known fictional girl, a character who is a child or young teen in her story, human or not.
+---
+1 Alice | Alice in Wonderland | Alice Liddell | Alise
+1 Dorothy | Dorothy Gale | Dorothy from The Wizard of Oz | Dorthy
+1 Matilda | Matilda Wormwood | Mathilda Wormwood
+1 Hermione Granger | Hermione | Hermoine | Hermionie | Hermione Grainger
+1 Pippi Longstocking | Pippi | Pippi Longstockings | Pippy Longstocking
+1 Goldilocks | Goldylocks
+1 Little Red Riding Hood | Red Riding Hood | Little Red | Little Red Ridinghood
+1 Bluey | Bluey Heeler
+1 Peppa Pig | Peppa | Pepper Pig
+1 Lisa Simpson | Lisa
+2 Maggie Simpson | Maggie
+2 Bingo | Bingo Heeler
+2 Wednesday Addams | Wednesday | Wensday Addams
+2 Anne of Green Gables | Anne Shirley | Anne with an E
+2 Heidi
+2 Wendy Darling | Wendy | Wendy from Peter Pan
+2 Annie | Little Orphan Annie
+2 Madeline
+2 Eloise
+2 Ramona Quimby | Ramona
+2 Junie B. Jones | Junie B Jones
+2 Nancy Drew
+2+ Jo March / Josephine March | Beth March | Amy March | Meg March
+2 Scout Finch | Scout | Jean Louise Finch
+2 Katniss Everdeen | Katniss
+2 Primrose Everdeen | Prim
+2 Ginny Weasley | Ginny
+2 Luna Lovegood | Luna
+2 Eleven | El | Jane Hopper
+2 Max Mayfield
+2 Lilo | Lilo Pelekai
+2 Boo | Boo from Monsters Inc
+2 Moana
+2~ Elsa :: A young queen rather than a girl, though the film starts with her as one. We'll allow it.
+2~ Anna | Princess Anna :: A young princess, a bit past girlhood in Frozen, but she starts the film as one. We'll allow it.
+2 Merida
+2 Riley Andersen | Riley
+2+ Agnes | Edith | Margo
+2 Coraline | Coraline Jones
+2 Mavis | Mavis Dracula
+2 Chihiro | Sen
+2+ Mei | Satsuki
+2 Kiki
+2 Ponyo
+2+ Lucy Pevensie / Lucy | Susan Pevensie
+2 Lyra Belacqua | Lyra | Lyra Silvertongue
+2+ Violet Baudelaire | Sunny Baudelaire
+2+ Violet Beauregarde | Veruca Salt
+2 Sophie | Sophie from The BFG
+2 Mary Lennox | Mary from The Secret Garden
+3 Sara Crewe | A Little Princess
+3 Pollyanna
+3 Rebecca of Sunnybrook Farm
+3 Dora the Explorer | Dora
+3 Angelina Ballerina | Angelina
+3 Olivia the pig | Olivia
+3 Lola | Charlie and Lola
+3 Ruby | Max and Ruby
+3+ Angelica Pickles / Angelica | Susie Carmichael
+3 Kim Possible
+3 Lizzie McGuire
+3 Hannah Montana | Miley Stewart
+3 Penny | Penny from Inspector Gadget
+3 Daria | Daria Morgendorffer
+3+ Sally Brown | Lucy van Pelt | Peppermint Patty | Marcie
+3 Little Miss Sunshine | Olive Hoover
+3 Tracy Beaker
+3 Fern Arable | Fern
+3+ Laura Ingalls / Half-Pint | Mary Ingalls
+3 Clementine
+3 Amelia Bedelia
+3 Judy Moody
+3 Fancy Nancy | Nancy Clancy
+3 Pinkalicious
+3~ Rapunzel :: She turns 18 in Tangled, so a young woman, but fairy tales start her as a girl. We'll allow it.
+3~ Cinderella :: A young woman by the ball, but a girl for much of the story. We'll allow it.
+3 Snow White
+3 Gretel
+3 Ariel | The Little Mermaid | Little Mermaid
+3 Marnie
+3 Hilda
+3 Sabrina Spellman | Sabrina
+3 Darla
+3 Cindy Lou Who
+3 Dot Warner | Dot
+3+ Blossom / Powerpuff Girls | Bubbles | Buttercup
+3 Dee Dee
+3 Suzy Sheep
+3+ Stephanie Tanner | Michelle Tanner | DJ Tanner
+3+ Kristy Thomas / Baby-Sitters Club | Claudia Kishi
+3 Holly Hobbie
+3 Strawberry Shortcake
+3 Sarah Williams | Sarah from Labyrinth
+3 Enola Holmes | Enola
+3 Pearl Krabs | Pearl
+3 Ellie | Ellie from Up | Ellie Fredricksen
+3 Penny Proud
+3+ Tina Belcher | Louise Belcher
+3 Mabel Pines | Mabel
+3 Star Butterfly
+3 Gwen Tennyson | Gwen
+3+ Velma / Velma Dinkley | Daphne / Daphne Blake
+6 Ozma | Princess Ozma :: The true ruler of Oz in L. Frank Baum's books, who spent her childhood magically disguised as a boy named Tip.
+x Mary Poppins :: A grown-up nanny, not a girl.
+x Paddington | Paddington Bear :: A bear, and a boy bear at that.
