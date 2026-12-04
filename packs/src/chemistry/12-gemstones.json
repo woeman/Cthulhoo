@@ -53,7 +53,8 @@
     "Lab-created emerald",
     "Colombian emerald",
     "Smaragd",
-    "Zamurrad"
+    "Zamurrad",
+    "Zambian emerald"
    ],
    "tier": 1
   },
@@ -70,7 +71,9 @@
     "Burmese sapphire",
     "Teal sapphire",
     "Saffire",
-    "Australian sapphire"
+    "Australian sapphire",
+    "Inverell sapphire",
+    "Anakie sapphire"
    ],
    "tier": 1
   },
@@ -79,7 +82,8 @@
    "aliases": [
     "Moti",
     "Cultured pearl",
-    "Natural pearl"
+    "Natural pearl",
+    "Abalone pearl"
    ],
    "tier": 1,
    "openSecret": true
@@ -101,7 +105,15 @@
     "Australian opal",
     "Coober Pedy opal",
     "Opal doublet",
-    "Opal triplet"
+    "Opal triplet",
+    "Mintabie opal",
+    "Seam opal",
+    "Contra luz opal",
+    "Harlequin opal",
+    "Pinfire opal",
+    "Light opal",
+    "Milk opal",
+    "Cat's eye opal"
    ],
    "tier": 1,
    "lore": "Australia mines most of the world's precious opal, and made it the national gemstone in 1993.",
@@ -141,7 +153,9 @@
    "answer": "Garnet",
    "aliases": [
     "Carbuncle",
-    "Red garnet"
+    "Red garnet",
+    "Color-change garnet",
+    "Colour-change garnet"
    ],
    "tier": 1
   },
@@ -155,7 +169,9 @@
     "Persian turquoise",
     "Firoza",
     "Feroza",
-    "Firuza"
+    "Firuza",
+    "Sleeping Beauty turquoise",
+    "Spiderweb turquoise"
    ],
    "tier": 2
   },
@@ -206,12 +222,16 @@
   {
    "answer": "Moonstone",
    "aliases": [
-    "Adularia"
+    "Adularia",
+    "Peristerite"
    ],
    "tier": 2
   },
   {
    "answer": "Tourmaline",
+   "aliases": [
+    "Chrome tourmaline"
+   ],
    "tier": 2
   },
   {
@@ -481,7 +501,11 @@
   {
    "answer": "Black opal",
    "aliases": [
-    "Lightning Ridge opal"
+    "Lightning Ridge opal",
+    "Lightning Ridge black opal",
+    "Black crystal opal",
+    "Semi-black opal",
+    "Dark opal"
    ],
    "tier": 3
   },
@@ -660,6 +684,9 @@
   },
   {
    "answer": "Apatite",
+   "aliases": [
+    "Fluorapatite"
+   ],
    "tier": 3
   },
   {
@@ -691,6 +718,9 @@
   },
   {
    "answer": "Padparadscha",
+   "aliases": [
+    "Padparadscha sapphire"
+   ],
    "tier": 3
   },
   {
@@ -884,6 +914,9 @@
   },
   {
    "answer": "Ivory",
+   "aliases": [
+    "Mammoth ivory"
+   ],
    "tier": 4
   },
   {
@@ -935,7 +968,8 @@
    "aliases": [
     "Yowah nut",
     "Yowah opal",
-    "Pipe opal"
+    "Pipe opal",
+    "Koroit opal"
    ],
    "tier": 4
   },
@@ -1947,6 +1981,71 @@
    "tier": 5
   },
   {
+   "answer": "Black Star of Queensland",
+   "tier": 5,
+   "lore": "A huge black star sapphire, found in the Anakie fields of Queensland in 1938."
+  },
+  {
+   "answer": "Gaspeite",
+   "tier": 5,
+   "lore": "An apple-green nickel mineral, cut as a gem from the Kambalda mines of Western Australia."
+  },
+  {
+   "answer": "Hypersthene",
+   "tier": 5
+  },
+  {
+   "answer": "Bronzite",
+   "tier": 5
+  },
+  {
+   "answer": "Pollucite",
+   "tier": 5
+  },
+  {
+   "answer": "Scorodite",
+   "tier": 5
+  },
+  {
+   "answer": "Cuprite",
+   "tier": 5
+  },
+  {
+   "answer": "Shattuckite",
+   "tier": 5
+  },
+  {
+   "answer": "Larvikite",
+   "tier": 5
+  },
+  {
+   "answer": "Covellite",
+   "tier": 5
+  },
+  {
+   "answer": "Bornite",
+   "aliases": [
+    "Peacock ore"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Pineapple opal",
+   "tier": 5,
+   "lore": "Opal that filled the shape of long-gone ikaite crystals at White Cliffs, New South Wales."
+  },
+  {
+   "answer": "Opalised fossil",
+   "aliases": [
+    "Opalized fossil",
+    "Opalised wood",
+    "Opalised shell",
+    "Opalised bone"
+   ],
+   "tier": 5,
+   "lore": "Shells and bones of the old inland sea, turned to opal at Lightning Ridge and Coober Pedy."
+  },
+  {
    "answer": "Painite",
    "tier": 6,
    "lore": "For decades after it was found in Myanmar in the 1950s, only a few crystals were known, and it was called the rarest gem on Earth."
@@ -2080,7 +2179,8 @@
     "Chalk",
     "Pumice",
     "Rock",
-    "Pebble"
+    "Pebble",
+    "Soapstone"
    ],
    "reason": "A rock, not a gemstone."
   },

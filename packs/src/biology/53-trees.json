@@ -3240,7 +3240,9 @@
   {
    "answer": "Coolibah",
    "aliases": [
-    "Coolibah tree"
+    "Coolibah tree",
+    "Coolabah",
+    "Coolabah tree"
    ],
    "tier": 4,
    "lore": "The tree the swagman camped beneath in 'Waltzing Matilda'."
@@ -3339,7 +3341,9 @@
     "Ironwood pine",
     "Australian pine tree",
     "Ironwood pine tree",
-    "Casuarina tree"
+    "Casuarina tree",
+    "Swamp oak",
+    "Swamp she-oak"
    ],
    "tier": 4
   },
@@ -5201,7 +5205,8 @@
   {
    "answer": "Gidgee",
    "aliases": [
-    "Gidgee tree"
+    "Gidgee tree",
+    "Gidyea"
    ],
    "tier": 5
   },
@@ -7946,6 +7951,23 @@
     "Lemonade"
    ],
    "tier": 5
+  },
+  {
+   "answer": "Blueberry ash",
+   "aliases": [
+    "Elaeocarpus reticulatus"
+   ],
+   "tier": 5,
+   "lore": "A small tree of Sydney's gullies, with fringed pink bells and bright blue berries."
+  },
+  {
+   "answer": "Leopard tree",
+   "aliases": [
+    "Libidibia ferrea",
+    "Caesalpinia ferrea"
+   ],
+   "tier": 5,
+   "lore": "A Brazilian street tree with bark spotted like a big cat, common in Brisbane."
   },
   {
    "answer": "Sandbox Tree",

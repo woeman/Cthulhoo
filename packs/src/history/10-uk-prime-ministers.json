@@ -146,7 +146,8 @@
    "aliases": [
     "Attlee",
     "Clem Attlee",
-    "Earl Attlee"
+    "Earl Attlee",
+    "Atley"
    ],
    "tier": 2
   },
@@ -437,7 +438,8 @@
    "answer": "Bonar Law",
    "aliases": [
     "Andrew Bonar Law",
-    "Law"
+    "Law",
+    "Bonar"
    ],
    "tier": 3,
    "lore": "Born in New Brunswick, now part of Canada. At his burial in Westminster Abbey, Asquith is said to have called him the Unknown Prime Minister."
@@ -806,7 +808,8 @@
     "Ed Davey",
     "Jo Swinson",
     "Keir Hardie",
-    "Hardie"
+    "Hardie",
+    "Foot"
    ],
    "reason": "Led a party, but never became prime minister."
   },
@@ -822,7 +825,14 @@
     "Mark Drakeford",
     "Carwyn Jones",
     "Arlene Foster",
-    "Michelle O'Neill"
+    "Michelle O'Neill",
+    "Rhodri Morgan",
+    "Drakeford",
+    "Swinney",
+    "Yousaf",
+    "Dewar",
+    "Vaughan Gething",
+    "Eluned Morgan"
    ],
    "reason": "A First Minister in Scotland, Wales or Northern Ireland, not prime minister of the UK."
   },
@@ -855,7 +865,21 @@
     "Malcolm Turnbull",
     "Tony Abbott",
     "Gough Whitlam",
-    "Christopher Luxon"
+    "Christopher Luxon",
+    "Menzies",
+    "Hawke",
+    "Keating",
+    "Rudd",
+    "Gillard",
+    "Abbott",
+    "Turnbull",
+    "Morrison",
+    "Whitlam",
+    "Fraser",
+    "Modi",
+    "Nehru",
+    "Carney",
+    "Luxon"
    ],
    "reason": "A prime minister, but not of the United Kingdom."
   },
@@ -863,7 +887,9 @@
    "answer": "Jim Hacker",
    "aliases": [
     "Francis Urquhart",
-    "Harry Perkins"
+    "Harry Perkins",
+    "Hacker",
+    "Urquhart"
    ],
    "reason": "A prime minister of television, not of history."
   },
@@ -965,7 +991,14 @@
     "Kenneth Clarke",
     "Nigel Lawson",
     "Vince Cable",
-    "Peter Mandelson"
+    "Peter Mandelson",
+    "Reeves",
+    "Mandelson",
+    "Hunt",
+    "Healey",
+    "Benn",
+    "Javid",
+    "Braverman"
    ],
    "reason": "A senior minister who never made it to Number Ten."
   },
@@ -1003,6 +1036,17 @@
     "Sir Humphrey Appleby"
    ],
    "reason": "The civil servant of Yes, Prime Minister. He ran the country, he'd tell you, but never as prime minister."
+  },
+  {
+   "answer": "Prince William",
+   "aliases": [
+    "Prince Charles",
+    "Prince Harry",
+    "Prince Philip",
+    "Prince Andrew",
+    "Prince Albert"
+   ],
+   "reason": "A royal, never a prime minister."
   }
  ],
  "section": "World history",

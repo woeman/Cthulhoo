@@ -90,6 +90,9 @@
   },
   {
    "answer": "Hearts",
+   "aliases": [
+    "Omnibus hearts"
+   ],
    "tier": 2
   },
   {
@@ -101,7 +104,8 @@
    "aliases": [
     "Gin",
     "Gin rum",
-    "Oklahoma gin"
+    "Oklahoma gin",
+    "Hollywood gin"
    ],
    "tier": 2
   },
@@ -174,7 +178,8 @@
     "I Doubt It",
     "Bullshit",
     "BS",
-    "Bluff"
+    "Bluff",
+    "Liar"
    ],
    "tier": 2,
    "lenient": [
@@ -200,7 +205,8 @@
     "Crazy 8s",
     "Crazy 8",
     "Crazy eight",
-    "Eights"
+    "Eights",
+    "Swedish rummy"
    ],
    "tier": 2
   },
@@ -336,7 +342,8 @@
    "aliases": [
     "Pinocle",
     "Penuchle",
-    "Binocle"
+    "Binocle",
+    "Pinnacle"
    ],
    "tier": 3
   },
@@ -638,14 +645,18 @@
    "aliases": [
     "Klaverjassen",
     "Klabberjass",
-    "Clobyosh"
+    "Clobyosh",
+    "Klaberjass",
+    "Klob",
+    "Clabber"
    ],
    "tier": 4
   },
   {
    "answer": "Belote",
    "aliases": [
-    "Belot"
+    "Belot",
+    "Bela"
    ],
    "tier": 4
   },
@@ -691,7 +702,9 @@
   {
    "answer": "Durak",
    "aliases": [
-    "Fool"
+    "Fool",
+    "Podkidnoy",
+    "Podkidnoy durak"
    ],
    "tier": 4
   },
@@ -720,7 +733,8 @@
    "answer": "Golf",
    "aliases": [
     "Golf solitaire",
-    "Six-card golf"
+    "Six-card golf",
+    "Nine card golf"
    ],
    "tier": 4
   },
@@ -779,7 +793,8 @@
    "answer": "Indian rummy",
    "aliases": [
     "Paplu",
-    "13 card rummy"
+    "13 card rummy",
+    "Rummy 13"
    ],
    "tier": 4
   },
@@ -850,7 +865,8 @@
     "Pusoy Dos",
     "Choi Dai Di",
     "Cho Dai Di",
-    "Deuces"
+    "Deuces",
+    "Dai Di"
    ],
    "tier": 4
   },
@@ -1075,6 +1091,9 @@
   },
   {
    "answer": "Boston",
+   "aliases": [
+    "Boston whist"
+   ],
    "tier": 5
   },
   {
@@ -1484,12 +1503,18 @@
   {
    "answer": "Chinese poker",
    "aliases": [
-    "Open-face Chinese poker"
+    "Open-face Chinese poker",
+    "Open-face Chinese"
    ],
    "tier": 5
   },
   {
    "answer": "Pineapple",
+   "aliases": [
+    "Crazy Pineapple",
+    "Pineapple poker",
+    "Pineapple hold'em"
+   ],
    "tier": 5
   },
   {
@@ -1598,7 +1623,8 @@
    "answer": "Digimon Card Game",
    "aliases": [
     "Digimon TCG",
-    "Digimon cards"
+    "Digimon cards",
+    "Digimon"
    ],
    "tier": 5
   },
@@ -1803,6 +1829,9 @@
   },
   {
    "answer": "Schnapsen",
+   "aliases": [
+    "Bauernschnapsen"
+   ],
    "tier": 5
   },
   {
@@ -1938,6 +1967,147 @@
     "The Resistance: Avalon",
     "Avalon"
    ],
+   "tier": 5
+  },
+  {
+   "answer": "Pepper",
+   "tier": 5,
+   "lore": "A bidding game of the euchre family, much played in Iowa."
+  },
+  {
+   "answer": "Vint",
+   "tier": 5,
+   "lore": "A Russian bidding game of the 1800s, a cousin of whist and bridge."
+  },
+  {
+   "answer": "Happy Salmon",
+   "tier": 5
+  },
+  {
+   "answer": "Cuttle",
+   "tier": 5,
+   "lore": "A two-player combat game: every card is either points or a weapon."
+  },
+  {
+   "answer": "Irish Snap",
+   "tier": 5
+  },
+  {
+   "answer": "Short Deck Hold'em",
+   "aliases": [
+    "Short deck",
+    "Short deck poker",
+    "Six-plus hold'em",
+    "6+ hold'em"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Call Break",
+   "aliases": [
+    "Call bridge"
+   ],
+   "tier": 5,
+   "lore": "A Nepali and Indian trick game: call your tricks, then make them."
+  },
+  {
+   "answer": "Twenty-eight",
+   "aliases": [
+    "28"
+   ],
+   "tier": 5,
+   "lore": "A South Indian trick game in which the jack and nine are the top cards."
+  },
+  {
+   "answer": "Kali Teeri",
+   "aliases": [
+    "Kaali Teeri"
+   ],
+   "tier": 5,
+   "lore": "An Indian partnership game named for the three of spades."
+  },
+  {
+   "answer": "Konchinah",
+   "tier": 5
+  },
+  {
+   "answer": "Hand rummy",
+   "tier": 5
+  },
+  {
+   "answer": "Seven and a Half",
+   "aliases": [
+    "Siete y medio",
+    "Sette e mezzo"
+   ],
+   "tier": 5,
+   "lore": "A Spanish and Italian banking game, like blackjack aiming at 7½."
+  },
+  {
+   "answer": "Rentz",
+   "tier": 5
+  },
+  {
+   "answer": "Coinche",
+   "aliases": [
+    "Contrée"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Königrufen",
+   "tier": 5
+  },
+  {
+   "answer": "Tapp",
+   "aliases": [
+    "Tapp tarock"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Svoyi Kozyri",
+   "aliases": [
+    "Svoi kozyri"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Kozel",
+   "tier": 5
+  },
+  {
+   "answer": "Cucù",
+   "aliases": [
+    "Cuccù"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ciapanò",
+   "tier": 5
+  },
+  {
+   "answer": "Rubamazzetto",
+   "tier": 5
+  },
+  {
+   "answer": "Sakura",
+   "tier": 5
+  },
+  {
+   "answer": "Ascension",
+   "tier": 5
+  },
+  {
+   "answer": "Russian Bank",
+   "aliases": [
+    "Crapette"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "The Great Dalmuti",
    "tier": 5
   },
   {

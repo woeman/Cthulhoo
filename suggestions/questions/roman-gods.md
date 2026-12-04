@@ -6,14 +6,14 @@ Rules: Any god, goddess or spirit of Roman myth or worship, by a name the Romans
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (265 answers)
+## Accepted now (284 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (12)
 
-- Jupiter — Jove | Iuppiter | Juppiter | Jupiter Optimus Maximus | Diespiter | Jupiter Capitolinus | Jovis | Iovis | Diovis | Jupiter Stator | Jupiter Tonans | Jupiter Feretrius | Jupiter Latiaris | Jupiter Pluvius | Jupiter Ammon
-- Mars — Mars Ultor | Mars Gradivus | Mavors | Marspiter | Gradivus | Marmar
+- Jupiter — Jove | Iuppiter | Juppiter | Jupiter Optimus Maximus | Diespiter | Jupiter Capitolinus | Jovis | Iovis | Diovis | Jupiter Stator | Jupiter Tonans | Jupiter Feretrius | Jupiter Latiaris | Jupiter Pluvius | Jupiter Ammon | Jupiter Heliopolitanus
+- Mars — Mars Ultor | Mars Gradivus | Mavors | Marspiter | Gradivus | Marmar | Mars Lenus
 - Venus — Venus Genetrix | Venus Victrix | Venus Erycina | Venus Verticordia | Venus Felix | Venus Obsequens | Veus
 - Neptune — Neptunus
 - Mercury — Mercurius
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Minerva — Menerva | Pallas Minerva | Minerva Medica | Minerver
 - Cupid — Cupido | Amor | Love
 - Saturn — Saturnus
-- Apollo — Phoebus | Phoebus Apollo | Appolo
+- Apollo — Phoebus | Phoebus Apollo | Appolo | Apollo Grannus
 - Diana — Diana Nemorensis
 
 ### Tier 2: common (13)
@@ -33,9 +33,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vesta
 - Janus — Ianus | Janus Bifrons
 - Aurora — Aroura
-- Fortuna — Fors Fortuna | Fortuna Primigenia | Fortuna Redux | Lady Fortune | Fortune | Lady Luck
-- Hercules — Hercles | Hercle | Hercules Victor | Hercules Invictus | Herucles | Hercales
-- Sol — Sol Invictus | Sol Indiges
+- Fortuna — Fors Fortuna | Fortuna Primigenia | Fortuna Redux | Lady Fortune | Fortune | Lady Luck | Fortuna Virilis
+- Hercules — Hercles | Hercle | Hercules Victor | Hercules Invictus | Herucles | Hercales | Hercules Magusanus
+- Sol — Sol Invictus | Sol Indiges | Deus Sol Invictus
 - Luna
 - Terra — Tellus | Terra Mater | Tellus Mater | Tera | Mother Earth | Earth
 - Victoria — Victory
@@ -150,7 +150,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nymphs — Nymph | Nymphae | Naiads | Naiad | Dryads | Dryad | Lymphae | Lympha
 - Luperca — Lupa | She-wolf
 
-### Tier 5: expert (134)
+### Tier 5: expert (152)
 
 - Mania
 - Lemures — Larvae
@@ -286,12 +286,31 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Harpocrates — Horus
 - Gratiae — Graces | Three Graces
 - Mutunus Tutunus — Mutinus Titinus | Mutunus
+- Sabazius — Sabazios
+- Hostilina
+- Jugatinus
+- Messor
+- Nemestrinus
+- Nodutus
+- Nundina
+- Obarator
+- Occator
+- Patelana
+- Quies
+- Sentia
+- Statanus
+- Tranquillitas
+- Volumna
+- Atargatis — Dea Syria
+- Rosmerta
+- Nehalennia
 
-### Tier 6: rare jackpots (3)
+### Tier 6: rare jackpots (4)
 
 - Robigus — Robigo | Rubigus
 - Cloacina — Venus Cloacina | Cluacina
 - Summanus
+- Subigus
 
 ## Refused on purpose (72)
 

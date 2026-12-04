@@ -6,7 +6,7 @@ Rules: Any game played mainly with cards: traditional and gambling games, patien
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (311 answers)
+## Accepted now (336 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,9 +24,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (22)
 
 - Whist — Partnership whist | Short whist | Long whist
-- Hearts
+- Hearts — Omnibus hearts
 - Spades
-- Gin rummy — Gin | Gin rum | Oklahoma gin
+- Gin rummy — Gin | Gin rum | Oklahoma gin | Hollywood gin
 - Canasta — Kanasta
 - Cribbage — Crib | Cribbage board
 - Pontoon — Vingt-et-un | Vingt-un | Van John
@@ -34,9 +34,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Texas hold 'em — Hold 'em | Ultimate Texas hold 'em | Hold em poker
 - Old Maid — Babanuki
 - Happy Families
-- Cheat — I Doubt It | Bullshit | BS | Bluff
+- Cheat — I Doubt It | Bullshit | BS | Bluff | Liar
 - War — Battle
-- Crazy Eights — Crazy 8s | Crazy 8 | Crazy eight | Eights
+- Crazy Eights — Crazy 8s | Crazy 8 | Crazy eight | Eights | Swedish rummy
 - Concentration — Pairs | Memory | Pelmanism | Matching pairs | Match | Pexeso
 - Top Trumps — Trumps
 - Exploding Kittens
@@ -54,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Solo whist — Solo
 - Knockout whist — Knockout
 - Oh Hell — Oh Well | Oh Heck | Nomination whist | Blackout | Up and down the river | Contract whist | Estimation whist | Judgement | Kachuful | Kachufool | Blob
-- Pinochle — Pinocle | Penuchle | Binocle
+- Pinochle — Pinocle | Penuchle | Binocle | Pinnacle
 - Bezique — Bésigue
 - Skat
 - Napoleon — Nap
@@ -95,20 +95,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Schafkopf — Sheepshead
 - Doppelkopf — Doko
 - Jass — Jassen | Schieber
-- Klaverjas — Klaverjassen | Klabberjass | Clobyosh
-- Belote — Belot
+- Klaverjas — Klaverjassen | Klabberjass | Clobyosh | Klaberjass | Klob | Clabber
+- Belote — Belot | Bela
 - Briscola — Brisca | Briskula
 - Scopa — Scopone
 - Rook
 - Pitch — Setback | High-low-jack | Auction pitch
 - Bid whist
 - Black Maria — Black Lady
-- Durak — Fool
+- Durak — Fool | Podkidnoy | Podkidnoy durak
 - Mau-Mau
 - Mao
 - Chase the Ace — Ranter-go-round | Screw your neighbour | Cuckoo
 - Kemps
-- Golf — Golf solitaire | Six-card golf
+- Golf — Golf solitaire | Six-card golf | Nine card golf
 - Demon — Canfield | Demon patience
 - Pyramid — Pyramid solitaire | Pyramid patience
 - Clock patience — Clock | Clock solitaire
@@ -116,7 +116,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rummy 500 — 500 rum | Five hundred rummy
 - Contract rummy — Liverpool rummy | Shanghai rummy
 - Hand and Foot
-- Indian rummy — Paplu | 13 card rummy
+- Indian rummy — Paplu | 13 card rummy | Rummy 13
 - Punto banco
 - Five-card stud — 5 card stud
 - Three card poker — 3 card poker
@@ -126,7 +126,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Three-card monte — Find the lady | Three-card trick | Monte
 - Truco — Truc | Truque
 - Tichu
-- Big Two — Big Deuce | Pusoy Dos | Choi Dai Di | Cho Dai Di | Deuces
+- Big Two — Big Deuce | Pusoy Dos | Choi Dai Di | Cho Dai Di | Deuces | Dai Di
 - Dou dizhu — Fight the Landlord | Landlord
 - Tiến lên — Thirteen | Viet 13
 - Teen Patti — Flush | Flash | Teen patti gold
@@ -156,7 +156,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Screw the Dealer — Fuck the dealer | F the dealer | Frick the dealer
 - AFL Teamcoach — Teamcoach | Teamcoach cards | AFL Teamcoach cards
 
-### Tier 5: expert (174)
+### Tier 5: expert (199)
 
 - German whist
 - Minnesota whist
@@ -165,7 +165,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - All Fours — Seven Up | Old Sledge
 - Ombre — Hombre | L'Hombre
 - Quadrille
-- Boston
+- Boston — Boston whist
 - Loo — Lanterloo
 - Primero — Primera
 - Gleek
@@ -239,8 +239,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Red dog — In-between | Acey-deucey | Yablon
 - Trente et quarante — Rouge et noir
 - Spanish 21
-- Chinese poker — Open-face Chinese poker
-- Pineapple
+- Chinese poker — Open-face Chinese poker | Open-face Chinese
+- Pineapple — Crazy Pineapple | Pineapple poker | Pineapple hold'em
 - Mississippi stud
 - Bang!
 - The Mind
@@ -263,7 +263,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Legends of Runeterra — Runeterra
 - Flesh and Blood
 - One Piece Card Game — One Piece TCG
-- Digimon Card Game — Digimon TCG | Digimon cards
+- Digimon Card Game — Digimon TCG | Digimon cards | Digimon
 - Star Wars: Unlimited
 - Netrunner — Android: Netrunner
 - Vampire: The Eternal Struggle — VTES | Jyhad
@@ -303,7 +303,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tarabish
 - Watten
 - Sixty-six — Sechsundsechzig
-- Schnapsen
+- Schnapsen — Bauernschnapsen
 - Thousand — Tysiacha
 - Tongits
 - Pusoy
@@ -332,6 +332,31 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sergeant Major — 3-5-8 | Three five eight
 - Zheng Shangyou
 - The Resistance — The Resistance: Avalon | Avalon
+- Pepper
+- Vint
+- Happy Salmon
+- Cuttle
+- Irish Snap
+- Short Deck Hold'em — Short deck | Short deck poker | Six-plus hold'em | 6+ hold'em
+- Call Break — Call bridge
+- Twenty-eight — 28
+- Kali Teeri — Kaali Teeri
+- Konchinah
+- Hand rummy
+- Seven and a Half — Siete y medio | Sette e mezzo
+- Rentz
+- Coinche — Contrée
+- Königrufen
+- Tapp — Tapp tarock
+- Svoyi Kozyri — Svoi kozyri
+- Kozel
+- Cucù — Cuccù
+- Ciapanò
+- Rubamazzetto
+- Sakura
+- Ascension
+- Russian Bank — Crapette
+- The Great Dalmuti
 
 ### Tier 6: rare jackpots (3)
 

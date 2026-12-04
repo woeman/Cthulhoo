@@ -55,7 +55,10 @@
     "Longboard surfing",
     "Wave surfing",
     "Boardriding",
-    "Wave riding"
+    "Wave riding",
+    "Longboarding",
+    "Shortboarding",
+    "Shortboard surfing"
    ],
    "tier": 1
   },
@@ -131,7 +134,10 @@
    "aliases": [
     "Kayak",
     "Whitewater kayaking",
-    "River kayaking"
+    "River kayaking",
+    "Duckying",
+    "Funyaking",
+    "Inflatable kayaking"
    ],
    "tier": 1
   },
@@ -463,6 +469,9 @@
   },
   {
    "answer": "Skimboarding",
+   "aliases": [
+    "Skimboard"
+   ],
    "tier": 3
   },
   {
@@ -492,7 +501,9 @@
     "Water tubing",
     "River tubing",
     "Towable tubing",
-    "Inner tubing"
+    "Inner tubing",
+    "Biscuit",
+    "Biscuiting"
    ],
    "tier": 3,
    "lenient": [
@@ -532,7 +543,9 @@
    "aliases": [
     "Tombstoning",
     "Bridge jumping",
-    "Pier jumping"
+    "Pier jumping",
+    "Jetty jumping",
+    "Wharf jumping"
    ],
    "tier": 3
   },
@@ -714,7 +727,8 @@
     "Surfski",
     "Surfski paddling",
     "Canoe ocean racing",
-    "Ocean ski racing"
+    "Ocean ski racing",
+    "Ski paddling"
    ],
    "tier": 4
   },
@@ -1177,7 +1191,8 @@
    "answer": "Water zorbing",
    "aliases": [
     "Aqua zorbing",
-    "Water walking ball"
+    "Water walking ball",
+    "Hydro zorbing"
    ],
    "tier": 5
   },
@@ -1336,7 +1351,8 @@
     "Cannonball",
     "Cannonballing",
     "Belly flop",
-    "Belly flopping"
+    "Belly flopping",
+    "Dive bombing"
    ],
    "tier": 5,
    "lenient": [
@@ -1391,12 +1407,32 @@
   },
   {
    "answer": "Pearl diving",
+   "aliases": [
+    "Pearling"
+   ],
    "tier": 5,
    "lenient": [
     {
      "line": "A trade more than a sport, but it's all done under the water. Counted."
     }
    ]
+  },
+  {
+   "answer": "Muck diving",
+   "tier": 5,
+   "lore": "Scuba diving over silt and sand, hunting the odd creatures that live there."
+  },
+  {
+   "answer": "Mat surfing",
+   "aliases": [
+    "Surf matting",
+    "Surfoplane",
+    "Surfoplaning",
+    "Surf mat",
+    "Matting"
+   ],
+   "tier": 5,
+   "lore": "Riding waves on an inflatable mat. Sydney's Surf-o-plane craze began in the 1930s."
   },
   {
    "answer": "Fierljeppen",

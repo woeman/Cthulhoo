@@ -6,7 +6,7 @@ Rules: Any word English took from German and still uses, from kindergarten to wa
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (304 answers)
+## Accepted now (312 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hamster
 - Noodle
 - Muesli — Müsli | Bircher muesli
-- Schnitzel — Wiener schnitzel
+- Schnitzel — Wiener schnitzel | Schnitty | Snitty | Schnitties
 - Wiener — Weiner | Wienerwurst
 - Pilsner — Pilsener | Pils
 - Schnapps — Schnaps
@@ -91,7 +91,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stollen
 - Glühwein — Gluehwein
 - Kirsch — Kirschwasser
-- Seltzer
+- Seltzer — Seltzer water
 - Spritzer — Spritz
 - Quark
 - Kohlrabi
@@ -186,7 +186,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Deutschmark — Deutsche Mark | D-Mark
 - Pfennig
 
-### Tier 5: expert (137)
+### Tier 5: expert (145)
 
 - Festschrift
 - Gesamtkunstwerk
@@ -325,6 +325,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blende — Zinc blende
 - Aspirin
 - Gummi — Gummi bear | Gummibär | Gummy bear
+- Landtag
+- Vorlage
+- Seidel
+- Jaeger
+- Heiligenschein
+- Bierstube
+- Kegler
+- Ostalgie
 
 ### Tier 6: rare jackpots (3)
 
@@ -351,7 +359,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Hand | House | Water | Mother | Father | Brother | Finger | Wind | Arm | Elf | Dwarf — "Native English. German just has a cousin of it."
 - Volkswagen | Audi | Porsche | Mercedes | BMW | Adidas | Haribo | Aldi | Bosch | Siemens | Lufthansa | Jägermeister | Berlin | Munich | Bavaria | Einstein | Beethoven | Bach | Goethe | Geiger counter | Bunsen burner | Mozart | Kafka | Nietzsche | Hegel | Immanuel Kant | Karl Marx | Grimm | Brothers Grimm | Martin Luther | Kinder egg | Kinder Surprise — "A name, not a borrowed word."
 - Hertz | Ohm | Fahrenheit | Gauss | Mach | Roentgen — "A unit named after a scientist, not a word taken from German."
-- Achtung | Danke | Danke schön | Jawohl | Wunderbar — "German, but English only says it in jest. It never moved in."
+- Achtung | Danke | Danke schön | Jawohl | Wunderbar | Ach so — "German, but English only says it in jest. It never moved in."
 - Schmetterling | Hund | Haus | Wasser | Kartoffel | Handschuh | Krankenwagen | Kummerspeck | Torschlusspanik | Backpfeifengesicht | Sprechen Sie Deutsch | Guten Tag | Guten Morgen | Bitte | Ja | Brötchen | Schwarzwälder Kirschtorte — "Just German. English never took it in."
 - Ich bin ein Berliner — "A famous line from a 1963 speech, not a word English borrowed."
 - German word | German | Deutsch — "Which one? Name a particular word."

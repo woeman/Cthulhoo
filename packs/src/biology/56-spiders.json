@@ -94,7 +94,8 @@
     "Giant crab spider",
     "Sparassid",
     "Brown huntsman",
-    "Golden huntsman"
+    "Golden huntsman",
+    "Heteropoda"
    ],
    "tier": 1
   },
@@ -317,7 +318,8 @@
     "Australian golden orb-weaver",
     "Golden orb",
     "Golden orb spider",
-    "Giant golden orb-weaver"
+    "Giant golden orb-weaver",
+    "Nephila plumipes"
    ],
    "tier": 2
   },
@@ -402,7 +404,8 @@
   {
    "answer": "Yellow Sac Spider",
    "aliases": [
-    "Cheiracanthium"
+    "Cheiracanthium",
+    "Long-legged sac spider"
    ],
    "tier": 3
   },
@@ -939,7 +942,8 @@
   {
    "answer": "Happy-face Spider",
    "aliases": [
-    "Theridion grallator"
+    "Theridion grallator",
+    "Hawaiian happy-face spider"
    ],
    "tier": 4,
    "lore": "A tiny Hawaiian spider whose markings often look like a smiling face."
@@ -1309,7 +1313,8 @@
   {
    "answer": "Leaf-curling Spider",
    "aliases": [
-    "Phonognatha"
+    "Phonognatha",
+    "Leaf-rolling spider"
    ],
    "tier": 5
   },
@@ -1503,7 +1508,8 @@
     "Hadronyche formidabilis",
     "Northern Tree Funnel-web spider",
     "Tree funnel-web",
-    "Tree-dwelling funnel-web"
+    "Tree-dwelling funnel-web",
+    "Northern tree-dwelling funnel-web"
    ],
    "tier": 5
   },
@@ -1638,7 +1644,8 @@
   {
    "answer": "Brown Trapdoor Spider",
    "aliases": [
-    "Brown trapdoor"
+    "Brown trapdoor",
+    "Sydney brown trapdoor spider"
    ],
    "tier": 5
   },
@@ -1949,7 +1956,8 @@
    "answer": "Southern Tree Funnel-web",
    "aliases": [
     "Hadronyche cerberea",
-    "Southern Tree Funnel-web spider"
+    "Southern Tree Funnel-web spider",
+    "Southern tree-dwelling funnel-web"
    ],
    "tier": 5
   },
@@ -2104,6 +2112,83 @@
     "Swift spider",
     "Nyssus",
     "Nyssus coloripes"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Red house spider",
+   "aliases": [
+    "Nesticodes rufipes"
+   ],
+   "tier": 5,
+   "lore": "A small red comb-footed spider of Australian homes, a cousin of the redback."
+  },
+  {
+   "answer": "Triangular spider",
+   "aliases": [
+    "Arkys"
+   ],
+   "tier": 5,
+   "lore": "A little Australian spider with a triangular body, that waits on a leaf with its legs open."
+  },
+  {
+   "answer": "Green jumping spider",
+   "aliases": [
+    "Northern green jumping spider",
+    "Mopsus mormon"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Ladybird mimic spider",
+   "aliases": [
+    "Paraplectana"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "White crab spider",
+   "aliases": [
+    "Thomisus spectabilis"
+   ],
+   "tier": 5,
+   "lore": "A white Australian crab spider that waits in flowers for bees."
+  },
+  {
+   "answer": "Arrow-shaped micrathena",
+   "aliases": [
+    "Micrathena sagittata"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Black tunnelweb",
+   "aliases": [
+    "Black tunnelweb spider",
+    "Porrhothele antipodiana"
+   ],
+   "tier": 5,
+   "lore": "New Zealand's big black burrowing spider."
+  },
+  {
+   "answer": "Tasmanian cave spider",
+   "aliases": [
+    "Hickmania troglodytes"
+   ],
+   "tier": 5,
+   "lore": "A long-legged cave spider of Tasmania, from a family otherwise found in Chile."
+  },
+  {
+   "answer": "Folding-door spider",
+   "aliases": [
+    "Antrodiaetus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Bird-dung crab spider",
+   "aliases": [
+    "Phrynarachne"
    ],
    "tier": 5
   },

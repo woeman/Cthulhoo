@@ -6,7 +6,7 @@ Rules: Any gemstone: precious or semi-precious, organic gems such as pearl and a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (320 answers)
+## Accepted now (333 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,26 +14,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Diamond — Heera | Hira | Lab-grown diamond | Synthetic diamond | White diamond | Adamant | Lab diamond | Lab-created diamond | Lab-made diamond | Man-made diamond | CVD diamond | HPHT diamond | Rough diamond | Raw diamond
 - Ruby — Manik | Manikya | Pigeon's blood ruby | Synthetic ruby | Lab-grown ruby | Lab-created ruby | Burmese ruby | Burma ruby | Yaqoot | Yakut | Rubie | Rubi
-- Emerald — Panna | Synthetic emerald | Lab-grown emerald | Lab-created emerald | Colombian emerald | Smaragd | Zamurrad
-- Sapphire — Neelam | Blue sapphire | Synthetic sapphire | Lab-grown sapphire | Lab-created sapphire | Ceylon sapphire | Kashmir sapphire | Burmese sapphire | Teal sapphire | Saffire | Australian sapphire
-- Pearl — Moti | Cultured pearl | Natural pearl
+- Emerald — Panna | Synthetic emerald | Lab-grown emerald | Lab-created emerald | Colombian emerald | Smaragd | Zamurrad | Zambian emerald
+- Sapphire — Neelam | Blue sapphire | Synthetic sapphire | Lab-grown sapphire | Lab-created sapphire | Ceylon sapphire | Kashmir sapphire | Burmese sapphire | Teal sapphire | Saffire | Australian sapphire | Inverell sapphire | Anakie sapphire
+- Pearl — Moti | Cultured pearl | Natural pearl | Abalone pearl
 - Amethyst — Purple quartz
-- Opal — Precious opal | White opal | Synthetic opal | Lab-grown opal | Australian opal | Coober Pedy opal | Opal doublet | Opal triplet
+- Opal — Precious opal | White opal | Synthetic opal | Lab-grown opal | Australian opal | Coober Pedy opal | Opal doublet | Opal triplet | Mintabie opal | Seam opal | Contra luz opal | Harlequin opal | Pinfire opal | Light opal | Milk opal | Cat's eye opal
 - Topaz — Blue topaz | White topaz | London blue topaz | Swiss blue topaz | Sky blue topaz | Mystic topaz | Pink topaz | Golden topaz | Sherry topaz
 - Jade — Jade stone
-- Garnet — Carbuncle | Red garnet
+- Garnet — Carbuncle | Red garnet | Color-change garnet | Colour-change garnet
 
 ### Tier 2: common (25)
 
 - Aquamarine
-- Turquoise — Persian turquoise | Firoza | Feroza | Firuza
+- Turquoise — Persian turquoise | Firoza | Feroza | Firuza | Sleeping Beauty turquoise | Spiderweb turquoise
 - Amber — Baltic amber | Succinite | Dominican amber | Burmite | Burmese amber
 - Onyx — Black onyx
 - Peridot — Chrysolite | Evening emerald
 - Quartz — Aura quartz | Angel aura quartz | Aqua aura quartz
 - Lapis lazuli — Lapis | Lazuli
-- Moonstone — Adularia
-- Tourmaline
+- Moonstone — Adularia | Peristerite
+- Tourmaline — Chrome tourmaline
 - Citrine — Madeira citrine | Madeira topaz
 - Tanzanite
 - Agate — Banded agate | Aqeeq | Aqiq | Hakik
@@ -72,7 +72,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rock crystal — Clear quartz | Crystal quartz
 - Ametrine
 - Moissanite — Carborundum
-- Black opal — Lightning Ridge opal
+- Black opal — Lightning Ridge opal | Lightning Ridge black opal | Black crystal opal | Semi-black opal | Dark opal
 - Fire opal — Mexican fire opal
 - Star sapphire
 - Pink diamond — Argyle pink | Argyle pink diamond | Argyle diamond
@@ -96,13 +96,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Moldavite
 - Larimar — Pectolite | Atlantis stone
 - Charoite
-- Apatite
+- Apatite — Fluorapatite
 - Kyanite
 - Prehnite
 - Rubellite — Red tourmaline | Pink tourmaline
 - Paraíba tourmaline — Paraiba
 - Watermelon tourmaline
-- Padparadscha
+- Padparadscha — Padparadscha sapphire
 - Black diamond — Carbonado
 
 ### Tier 4: obscure (52)
@@ -138,7 +138,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hawk's eye — Falcon's eye
 - Copal
 - Abalone — Paua | Paua shell | Ormer | Abalone shell
-- Ivory
+- Ivory — Mammoth ivory
 - Akoya pearl — Akoya
 - South Sea pearl — Broome pearl | Paspaley pearl
 - Blue John — Derbyshire Spar
@@ -146,7 +146,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Howlite
 - Petrified wood — Fossilised wood | Fossilized wood | Fossil wood
 - Herkimer diamond
-- Boulder opal — Yowah nut | Yowah opal | Pipe opal
+- Boulder opal — Yowah nut | Yowah opal | Pipe opal | Koroit opal
 - Indicolite — Blue tourmaline
 - Imperial topaz
 - Star ruby
@@ -160,7 +160,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ethiopian opal — Welo opal | Wollo opal
 - Matrix opal — Opal matrix
 
-### Tier 5: expert (180)
+### Tier 5: expert (193)
 
 - Benitoite
 - Euclase
@@ -342,6 +342,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aurora Australis — Aurora Australis opal
 - Halley's Comet — Halley's Comet opal
 - Virgin Rainbow — Virgin Rainbow opal
+- Black Star of Queensland
+- Gaspeite
+- Hypersthene
+- Bronzite
+- Pollucite
+- Scorodite
+- Cuprite
+- Shattuckite
+- Larvikite
+- Covellite
+- Bornite — Peacock ore
+- Pineapple opal
+- Opalised fossil — Opalized fossil | Opalised wood | Opalised shell | Opalised bone
 
 ### Tier 6: rare jackpots (2)
 
@@ -365,7 +378,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Chaos Emerald | Master Emerald — "From the Sonic games. Real emeralds are calmer."
 - Dilithium | Dilithium crystals — "Fictional crystals that power the starships of Star Trek."
 - Kidney stone | Gallstone | Bladder stone — "Hard-won, but not a gemstone."
-- Granite | Marble | Limestone | Basalt | Sandstone | Slate | Chalk | Pumice | Rock | Pebble — "A rock, not a gemstone."
+- Granite | Marble | Limestone | Basalt | Sandstone | Slate | Chalk | Pumice | Rock | Pebble | Soapstone — "A rock, not a gemstone."
 - Graphite | Charcoal — "Carbon, like diamond, but no gemstone."
 - Salt | Halite | Rock salt | Talc | Mica — "A mineral, but not a gemstone."
 - Ambergris — "A waxy substance from sperm whales, prized in perfume. Not a gem."

@@ -6,7 +6,7 @@ Rules: Any named cake from anywhere, cheesecakes, cupcakes and gâteaux included
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (284 answers)
+## Accepted now (336 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,16 +14,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Victoria sponge — Victoria sandwich | Victoria sponge sandwich | Victoria cake | Sponge sandwich | Victoria | Victoria sponge cake | Victoria sandwich cake | Victoria sponge sandwich cake | Sponge sandwich cake | Vicky sponge | Vic sponge | Jam sponge
 - Chocolate cake — Chocolate | Chocolate sponge | Chocolate gateau | Gâteau au chocolat | Chocolate layer cake | Double chocolate cake | Chocolate sponge cake | Chocolate gateau cake | Gâteau au chocolat cake | Choc cake
-- Carrot cake — Carrot
-- Cheesecake — Baked cheesecake | Lemon cheesecake | Strawberry cheesecake | Chocolate cheesecake | Tarta de queso | Tarta de queso cake
+- Carrot cake — Carrot | Bolo de cenoura
+- Cheesecake — Baked cheesecake | Lemon cheesecake | Strawberry cheesecake | Chocolate cheesecake | Tarta de queso | Tarta de queso cake | Ricotta cheesecake | Mango cheesecake | Oreo cheesecake
 - Black Forest gateau — Black Forest cake | Black Forest | Black Forest torte | Schwarzwälder Kirschtorte | Black Forest gateaux | Black Forest gateau cake | Black Forest gateaux cake | Black Forest pastry
 - Red velvet — Red velvet cake
 - Lemon drizzle — Lemon drizzle cake | Lemon | Lemon cake | Lemon sponge | Lemon loaf | Lemon sponge cake | Drizzle cake
 - Fruitcake — Fruit | Rich fruit cake | Light fruit cake | Rich cake | Boiled fruit cake
 - Cupcake
 - Battenberg — Battenburg | Church window cake | Battenberg cake | Battenburg cake
-- Swiss roll — Jam roll | Chocolate roll | Roll cake | Jelly roll | Roulade | Brazo de gitano | Roulade cake | Brazo de gitano cake | Sponge roll
-- Sponge cake — Sponge | Plain sponge | Bizcocho | Pan di Spagna | Pão de ló | Plain sponge cake | Bizcocho cake | Pan di Spagna cake | Pão de ló cake | Passionfruit sponge
+- Swiss roll — Jam roll | Chocolate roll | Roll cake | Jelly roll | Roulade | Brazo de gitano | Roulade cake | Brazo de gitano cake | Sponge roll | Gypsy's arm
+- Sponge cake — Sponge | Plain sponge | Bizcocho | Pan di Spagna | Pão de ló | Plain sponge cake | Bizcocho cake | Pan di Spagna cake | Pão de ló cake | Passionfruit sponge | Cream sponge | Bizcocho de yogur | Pão-de-ló de Ovar
 - Birthday cake
 - Coffee cake — Coffee | Crumb cake | Sour cream coffee cake
 
@@ -52,29 +52,29 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Muffin — Blueberry muffin | Chocolate muffin | Double chocolate muffin | Chocolate chip muffin | American muffin | Banana muffin | Choc chip muffin
 - Yule log — Bûche de Noël | Chocolate log | Christmas log | Bûche de Noël cake
 - Chocolate fudge cake — Fudge cake | Chocolate fudge
-- Strawberry shortcake — Shortcake
-- Vanilla cake — Vanilla sponge | Vanilla sponge cake | Vanilla layer cake
+- Strawberry shortcake — Shortcake | Japanese strawberry shortcake
+- Vanilla cake — Vanilla sponge | Vanilla sponge cake | Vanilla layer cake | Vanilla
 
 ### Tier 3: known to fans (49)
 
 - Butterfly cake — Butterfly bun
 - Parkin — Yorkshire parkin | Lancashire parkin | Parkin cake | Yorkshire parkin cake | Lancashire parkin cake
 - Welsh cake — Picau ar y maen | Pice ar y maen | Bakestone cake | Picau ar y maen cake | Pice ar y maen cake
-- Teacake — Tunnock's teacake
+- Teacake — Tunnock's teacake | Cinnamon teacake | Apple teacake
 - Jamaica ginger cake — Jamaica ginger | Jamaican ginger cake
 - Cherry cake — Cherry | Cherry Madeira | Cherry and almond cake | Glacé cherry cake | Cherry Madeira cake
-- Apple cake — Apple | Dorset apple cake | Somerset apple cake | Devon apple cake | Irish apple cake | Apfelkuchen | Apple sponge | Apple sponge cake
+- Apple cake — Apple | Dorset apple cake | Somerset apple cake | Devon apple cake | Irish apple cake | Apfelkuchen | Apple sponge | Apple sponge cake | Dutch apple cake | Szarlotka
 - Chocolate biscuit cake — Tiffin | Fridge cake | Chocolate fridge cake | Chocolate refrigerator cake | Tiffin cake | Hedgehog slice
-- Mud cake — Mississippi mud cake | Chocolate mud cake | Choc mud cake | White chocolate mud cake | White choc mud cake | Caramel mud cake
+- Mud cake — Mississippi mud cake | Chocolate mud cake | Choc mud cake | White chocolate mud cake | White choc mud cake | Caramel mud cake | Mud
 - Chocolate fondant — Fondant | Lava cake | Molten chocolate cake | Molten lava cake | Chocolate lava cake | Moelleux au chocolat | Fondant au chocolat | Chocolate fondant cake | Fondant cake | Moelleux au chocolat cake | Fondant au chocolat cake
 - Angel cake — Angel slices | Angel slice | Angel layer cake | Angel slices cake | Angel slice cake
 - French Fancy — French Fancies | Fondant fancy | Fondant fancies
-- Scone — Fruit scone | Cream scone
+- Scone — Fruit scone | Cream scone | Pumpkin scones | Pumpkin scone
 - Sticky toffee pudding — Sticky toffee | STP | Sticky toffee cake | Toffee cake | Sticky date pudding | Sticky date
 - Mini roll — Cadbury mini roll
 - Caterpillar cake — Colin the Caterpillar | Colin | Cuthbert the Caterpillar | Cuthbert | Colin the Caterpillar cake | Colin cake | Cuthbert the Caterpillar cake | Cuthbert cake
 - Tiramisu — Tiramisu cake
-- Pavlova — Pav | Pavlova cake
+- Pavlova — Pav | Pavlova cake | Pavlova roll
 - Lamington — Lamington cake
 - Tres leches — Tres leches cake | Pastel de tres leches | Torta de tres leches | Three milk cake | Pastel de tres leches cake | Torta de tres leches cake
 - German chocolate cake — German chocolate
@@ -84,16 +84,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Twinkie — Twinkies
 - Ice cream cake
 - Rainbow cake
-- Rum cake
+- Rum cake — Bajan rum cake
 - Rum baba — Baba au rhum | Baba
-- Chiffon cake — Chiffon
+- Chiffon cake — Chiffon | Hokkaido chiffon
 - Génoise — Genoise sponge | Genoese sponge | Genoese cake | Génoise cake | Genoise sponge cake | Genoese sponge cake
 - Opera cake — Opéra | Gâteau opéra | Opera gateau | Gâteau opéra cake | Opera gateau cake
 - Madeleine — Madeleine cake
 - Linzer torte — Linzer | Linzer cake
-- Gugelhupf — Kugelhopf | Kouglof | Guglhupf | Gugelhopf | Kugelhupf | Gugelhupf cake | Kugelhopf cake | Kouglof cake | Guglhupf cake | Gugelhopf cake | Kugelhupf cake
+- Gugelhupf — Kugelhopf | Kouglof | Guglhupf | Gugelhopf | Kugelhupf | Gugelhupf cake | Kugelhopf cake | Kouglof cake | Guglhupf cake | Gugelhopf cake | Kugelhupf cake | Bábovka
 - Panettone — Panetone | Panettone cake | Panetone cake
-- Mooncake — Yuebing | Yuebing cake
+- Mooncake — Yuebing | Yuebing cake | Snow skin mooncake
 - Honey cake — Honey | Lekach | Honey sponge | Lekach cake | Honey sponge cake
 - New York cheesecake — New York-style cheesecake | NY cheesecake
 - Yellow cake
@@ -103,11 +103,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Strawberry cake — Strawberry sponge | Strawberry gateau | Strawberry cream cake | Strawberry sponge cake | Strawberry gateau cake
 - Butterscotch cake
 - Funfetti cake — Funfetti | Confetti cake | Sprinkle cake
-- Cornflake cake — Chocolate cornflake cake
+- Cornflake cake — Chocolate cornflake cake | Honey joys | Honey joy
 - Rice Krispie cake — Chocolate crispy cake | Crispy cake | Krispie cake | Chocolate crackle | Crackles | Rice Bubble cake | Rice Krispie treat
 - Mug cake — Microwave mug cake
 
-### Tier 4: obscure (80)
+### Tier 4: obscure (89)
 
 - Banbury cake — Banbury
 - Chorley cake — Chorley
@@ -118,7 +118,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Genoa cake — Genoa
 - Seed cake — Caraway cake | Caraway seed cake
 - Coconut cake — Coconut | Coconut sponge | Coconut sponge cake
-- Orange cake — Orange | Orange and almond cake | Orange polenta cake | Orange drizzle | Orange sponge | Orange drizzle cake | Orange sponge cake
+- Orange cake — Orange | Orange and almond cake | Orange polenta cake | Orange drizzle | Orange sponge | Orange drizzle cake | Orange sponge cake | Flourless orange cake
 - Date and walnut loaf — Date loaf | Date and walnut cake | Date cake
 - Flourless chocolate cake — Flourless cake
 - Blondie
@@ -137,20 +137,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Butter cake
 - White cake
 - Poppy seed cake — Makowiec | Mohnkuchen | Lemon poppy seed cake | Makowiec cake | Orange and poppy seed cake | Orange poppy seed cake
-- Hummingbird cake
+- Hummingbird cake — Hummingbird
 - Texas sheet cake — Sheet cake
 - Icebox cake — Refrigerator cake
 - Whoopie pie
-- Black cake — Caribbean black cake | Great cake
-- Basque cheesecake — Burnt Basque cheesecake | Burnt cheesecake | La Viña cheesecake
+- Black cake — Caribbean black cake | Great cake | Torta negra | Jamaican black cake
+- Basque cheesecake — Burnt Basque cheesecake | Burnt cheesecake | La Viña cheesecake | Basque burnt cheesecake
 - Japanese cheesecake — Cotton cheesecake | Jiggly cheesecake | Soufflé cheesecake
 - Castella — Kasutera | Castella cake | Kasutera cake
-- Pandan cake — Pandan chiffon | Pandan chiffon cake
+- Pandan cake — Pandan chiffon | Pandan chiffon cake | Pandan layer cake
 - Plum cake — Kerala plum cake
-- Basbousa — Namoura | Semolina cake | Basbousa cake | Namoura cake
+- Basbousa — Namoura | Semolina cake | Basbousa cake | Namoura cake | Harissa cake
 - Medovik — Medovnik | Russian honey cake | Medovik cake | Medovnik cake
 - Napoleon — Napoleonka | Napoleon cake | Napoleonka cake
-- Babka — Chocolate babka | Babka cake | Chocolate babka cake
+- Babka — Chocolate babka | Babka cake | Chocolate babka cake | Krantz cake | Babka wielkanocna
 - Stollen — Christstollen | Dresdner Stollen | Stollen cake | Christstollen cake | Dresdner Stollen cake
 - Pandoro — Pandoro cake
 - Panforte — Panforte cake
@@ -161,7 +161,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Croquembouche — Pièce montée | Croquembouche cake | Pièce montée cake | Croquembush
 - Fraisier — Fraisier cake
 - Charlotte — Charlotte russe | Charlotte royale | Charlotte cake | Charlotte russe cake | Charlotte royale cake
-- Dacquoise — Dacquoise cake
+- Dacquoise — Dacquoise cake | Succès | Progrès
 - Financier — Friand | Financier cake | Friand cake
 - Gâteau Saint-Honoré — Saint-Honoré | St Honoré cake | Gâteau Saint-Honoré cake | Saint-Honoré cake
 - Savarin — Savarin cake
@@ -187,17 +187,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nian gao — Nian gao cake
 - Kuchen
 - Self-saucing pudding — Chocolate self-saucing pudding
-- Pumpkin bread — Pumpkin cake | Pumpkin loaf
+- Pumpkin bread — Pumpkin cake | Pumpkin loaf | Pumpkin roll
 - Syrup sponge — Treacle sponge | Golden syrup sponge | Syrup sponge pudding | Treacle sponge pudding | Steamed syrup sponge
+- Mousse cake — Chocolate mousse cake
+- Blueberry cake
+- Dolly Varden cake — Dolly Varden | Barbie cake | Princess doll cake
+- Meringue cake — Meringue torte
+- Pistachio cake
+- Hazelnut cake
+- Matcha cake
+- Mango cake
+- Passionfruit cake
 
-### Tier 5: expert (114)
+### Tier 5: expert (157)
 
 - Fat rascal
 - Twelfth cake — Twelfth Night cake
 - Groom's cake
 - Courgette cake — Zucchini cake | Zucchini bread
 - Beetroot cake — Chocolate beetroot cake | Beet cake
-- Naked cake
+- Naked cake — Semi-naked cake
 - Lambeth cake — Lambeth method cake
 - Mirror glaze cake — Mirror cake
 - Coca-Cola cake — Coke cake
@@ -235,7 +244,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sbrisolona — Torta sbrisolona | Sbrisolina | Sbrisolona cake | Torta sbrisolona cake | Sbrisolina cake
 - Torta paradiso — Torta paradiso cake
 - Pastiera — Pastiera napoletana | Pastiera cake | Pastiera napoletana cake
-- Käsekuchen — Quarkkuchen | German cheesecake
+- Käsekuchen — Quarkkuchen | German cheesecake | Topfentorte
 - Donauwelle — Danube wave cake | Danube wave | Donauwelle cake
 - Zwetschgenkuchen — Pflaumenkuchen | Zwetschgendatschi | Plum kuchen | Zwetschgendatschi cake
 - Kalter Hund — Cold dog cake | Kalter Hund cake
@@ -256,7 +265,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Love cake — Sri Lankan love cake
 - Bebinca — Bebinka | Bibik | Bebinca cake | Bebinka cake | Bibik cake
 - Mawa cake
-- Lapis legit — Spekkoek | Kek lapis | Thousand layer cake | Lapis cake | Lapis legit cake | Spekkoek cake | Kek lapis cake
+- Lapis legit — Spekkoek | Kek lapis | Thousand layer cake | Lapis cake | Lapis legit cake | Spekkoek cake | Kek lapis cake | Kek lapis Sarawak | Sarawak layer cake
 - Ube cake — Ube chiffon | Ube chiffon cake
 - Mamon — Mamon cake
 - Sans rival — Sans rival cake
@@ -306,6 +315,49 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Unicorn cake
 - Gender reveal cake
 - Piñata cake
+- Entremet — Entremets
+- Sponge kisses — Sponge kiss
+- Women's Weekly birthday cake — Women's Weekly cake | Duck cake | Swimming pool cake | Train cake | Choo choo train cake | Piano cake
+- Kruidcake
+- Kuih lapis — Kue lapis
+- Bánh da lợn
+- Brigadeiro cake
+- Boterkoek — Dutch butter cake
+- Ontbijtkoek
+- Sockerkaka
+- Othellolagkage
+- Mazurek
+- Karpatka
+- Zserbó — Gerbeaud cake
+- Flódni
+- Butterkuchen
+- Sandkuchen
+- Herrentorte
+- Malakofftorte
+- Punschkrapfen
+- Framboisier
+- Visitandine
+- Delizia al limone
+- Torta Barozzi
+- Toucinho do céu
+- Bolo de bolacha
+- Meskouta
+- Porter cake
+- Tipsy cake
+- Tunnel of fudge cake
+- Pig pickin' cake — Pig picking cake
+- Mayonnaise cake
+- Tomato soup cake
+- Applesauce cake
+- Parsnip cake
+- Sweet potato cake
+- Lime cake
+- Lychee cake
+- Yuzu cake
+- Earl Grey cake
+- Lavender cake
+- Espresso cake
+- Grapefruit cake
 
 ### Tier 6: rare jackpots (2)
 
@@ -322,12 +374,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Rice cake | Mochi | Tteok — "Puffed or pounded rice. A cake in name only."
 - Oatcake — "A biscuit for cheese, or in Staffordshire a kind of pancake. A cake in name only."
 - Urinal cake — "Please don't."
-- Croissant | Pain au chocolat | Danish pastry | Danish | Éclair | Profiterole | Mille-feuille | Vanilla slice | Cream horn | Paris-Brest | Pastel de nata | Baklava | Strudel | Apple strudel | Cannoli | Turnover | Cream slice | Choux bun | Religieuse | Pastry | Chocolate eclair | Cream puff — "A pastry, not a cake."
+- Croissant | Pain au chocolat | Danish pastry | Danish | Éclair | Profiterole | Mille-feuille | Vanilla slice | Cream horn | Paris-Brest | Pastel de nata | Baklava | Strudel | Apple strudel | Cannoli | Turnover | Cream slice | Choux bun | Religieuse | Pastry | Chocolate eclair | Cream puff | Snot block | Custard slice — "A pastry, not a cake."
 - Doughnut | Donut | Krispy Kreme | Beignet | Jam doughnut | Churros | Churro | Berliner — "Fried dough. Delicious, but not a cake."
 - Biscuit | Cookie | Shortbread | Digestive | Hobnob | Custard cream | Bourbon | Jammie Dodger | Viennese whirl | Macaron | Macaroon | Biscotti | Gingerbread man | Florentine | Brandy snap | Millionaire's shortbread | Wagon Wheel | Penguin | Tim Tam | Oreo | Garibaldi | Rich tea | Wafer | Caramel wafer | Anzac biscuit | Iced VoVo | Monte Carlo | Jam drop | Melting moment | Ladyfinger | Sponge finger | Savoiardi — "A biscuit, not a cake."
 - Tart | Bakewell tart | Cherry Bakewell | Bakewell | Treacle tart | Custard tart | Egg tart | Lemon tart | Tarte Tatin | Pie | Apple pie | Mince pie | Key lime pie | Pumpkin pie | Pecan pie | Banoffee pie | Lemon meringue pie | Mississippi mud pie | Quiche | Bakewell pudding | Neenish tart — "A tart or a pie, not a cake."
-- Trifle | Eton mess | Meringue | Crème brûlée | Panna cotta | Mousse | Chocolate mousse | Christmas pudding | Bread and butter pudding | Spotted dick | Jam roly-poly | Rice pudding | Crumble | Apple crumble | Jelly | Ice cream | Yorkshire pudding | Crème caramel | Custard | Plum pudding | Steamed pudding | Bread pudding | Pudding — "A pudding, not a cake."
-- Hot cross bun | Chelsea bun | Iced bun | Belgian bun | Bath bun | Brioche | Cinnamon bun | Cinnamon roll | Kanelbulle | Semla | Sally Lunn | Coffee scroll | Finger bun | Boston bun — "A sweet bun, which is bread, not cake."
+- Trifle | Eton mess | Meringue | Crème brûlée | Panna cotta | Mousse | Chocolate mousse | Christmas pudding | Bread and butter pudding | Spotted dick | Jam roly-poly | Rice pudding | Crumble | Apple crumble | Jelly | Ice cream | Yorkshire pudding | Crème caramel | Custard | Plum pudding | Steamed pudding | Bread pudding | Pudding | Soufflé | Chocolate soufflé — "A pudding, not a cake."
+- Hot cross bun | Chelsea bun | Iced bun | Belgian bun | Bath bun | Brioche | Cinnamon bun | Cinnamon roll | Kanelbulle | Semla | Sally Lunn | Coffee scroll | Finger bun | Boston bun | Kitchener bun | Cream bun — "A sweet bun, which is bread, not cake."
 - English muffin — "Bread, made for toasting."
 - Flapjack — "Oats and syrup, or in America a pancake. Neither is a cake."
 - Mr Kipling | Little Debbie | Hostess | Entenmann's | Sara Lee | Tastykake | Drake's | Vachon — "A maker of exceedingly good cakes. Which one?"

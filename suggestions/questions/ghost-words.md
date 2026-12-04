@@ -6,19 +6,19 @@ Rules: Any word for a ghost or a spirit of the dead, English or borrowed from an
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (130 answers)
+## Accepted now (135 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
 - Ghost — Ghostie | Ghosty | Goast | Ghaist
-- Spirit — Evil spirit | Restless spirit | Departed spirit | Sprit | Wandering spirit
+- Spirit — Evil spirit | Restless spirit | Departed spirit | Sprit | Wandering spirit | Spirit of the dead | Spirits of the dead
 - Phantom — Fantom
 - Spectre — Specter
 - Spook — Spookie
 - Poltergeist
-- Apparition
+- Apparition — Ghostly figure | Spectral figure
 - Wraith — Wreath | Ringwraith | Nazgûl
 
 ### Tier 2: common (10)
@@ -29,7 +29,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Soul — Departed soul
 - Phantasm — Phantasma | Fantasm
 - Entity
-- Lost soul — Restless soul | Tormented soul | Wandering soul
+- Lost soul — Restless soul | Tormented soul | Wandering soul | Tortured soul
 - Doppelgänger — Doppleganger | Double
 - Will-o'-the-wisp — Jack-o'-lantern | Ignis fatuus | Wisp | Hinkypunk | Friar's lantern | Will-o'-wisp | Spunkie | Feu follet
 - Headless horseman — Headless rider | Headless Horseman of Sleepy Hollow
@@ -61,7 +61,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Obake — Bakemono
 - Gui — Kuei | Gwai
 - Gwisin
-- Phi
+- Phi — Phii
 - Multo
 - Pontianak — Kuntilanak | Matianak
 - Pocong — Pochong
@@ -86,9 +86,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sprite
 - Kēhua
 - Spirit guide
-- Ancestral spirit — Ancestor spirit
+- Ancestral spirit — Ancestor spirit | Spirit of the ancestors | Spirits of the ancestors
 
-### Tier 5: expert (61)
+### Tier 5: expert (66)
 
 - Funayūrei
 - Ubume
@@ -97,7 +97,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shiryō
 - Zashiki-warashi
 - Hitodama
-- Krasue
+- Krasue — Phi Krasue
 - Nang Tani — Nang Thani
 - Toyol — Tuyul
 - Langsuir — Langsuyar
@@ -150,7 +150,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Privideniye — Prividenie
 - Cyhyraeth
 - Wairua
-- Mokuy
+- Mokuy — Mokoi
+- Green lady
+- Kuman Thong
+- Mavka — Navka | Nyavka
+- Espíritu
+- Espectro
 
 ### Tier 6: rare jackpots (3)
 
@@ -168,14 +173,14 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Holy Ghost | Holy Spirit — "A person of the Christian Trinity, not a ghost."
 - Fairy | Faerie | Elf | Pixie | Brownie | Leprechaun | Goblin | Hobgoblin | Imp | Gnome | Puck | Nymph | Dryad | Kelpie | Bwbach | Púca — "One of the fair folk, not a ghost."
 - God | Deity | Goddess — "A deity, not a ghost."
-- Zombie | Zombi | Vampire | Mummy | Draugr | Draugar | Lich | Jiangshi | Strigoi | Undead | Werewolf — "Undead, but with a body. Ghosts travel light."
+- Zombie | Zombi | Vampire | Mummy | Draugr | Draugar | Lich | Jiangshi | Strigoi | Undead | Werewolf | Haugbui | Upyr | Vrykolakas — "Undead, but with a body. Ghosts travel light."
 - Ghoul | Ghouls — "A corpse-eating fiend from Arabian folklore, not a ghost."
 - Skeleton | Skull | Corpse — "Bones, not a ghost."
 - Grim Reaper | Death | Reaper | Angel of Death | Shinigami — "Death himself, not the ghost of anyone."
 - Witch | Warlock | Wizard | Necromancer | Skinwalker — "Very much alive, usually."
 - Ectoplasm | Slime — "The goo a ghost is said to leave behind, not the ghost itself."
 - Medium | Seance | Ouija | Ouija board | Psychic | Spiritualist | Exorcist — "How the living try to reach ghosts, not a ghost."
-- Casper | Slimer | Moaning Myrtle | Nearly Headless Nick | Bloody Mary | Jacob Marley | Marley | Canterville Ghost | La Llorona | Blinky | Hamlet's father | Banquo | Sadako | Samara | Kayako | Beetlejuice | Bell Witch | Ghost of Christmas Past | Weeping Woman | Pinky | Inky | Clyde — "A ghost with a name of its own. Name a word for the kind."
+- Casper | Slimer | Moaning Myrtle | Nearly Headless Nick | Bloody Mary | Jacob Marley | Marley | Canterville Ghost | La Llorona | Blinky | Hamlet's father | Banquo | Sadako | Samara | Kayako | Beetlejuice | Bell Witch | Ghost of Christmas Past | Weeping Woman | Pinky | Inky | Clyde | Mae Nak | Nang Nak | Mae Nak Phra Khanong | Bloody Baron | Fat Friar | Peeves — "A ghost with a name of its own. Name a word for the kind."
 - Yōkai — "Japan's monsters and spirits in general. Most were never alive."
 - Bogeyman | Boogeyman | Boogieman | Bogyman — "A monster to frighten children, not a ghost."
 - Familiar — "A witch's helper, often an animal, not a ghost."
