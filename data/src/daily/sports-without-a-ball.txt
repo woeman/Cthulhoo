@@ -1,0 +1,146 @@
+id: sports-without-a-ball
+text: Name a sport that is played without a ball.
+category: sport
+flavor: No ball to chase, no bounce to follow. Just you, the course and the cold water below.
+rules: Any sport that uses no ball: racing, combat, target, gymnastic, water, winter, wheel and puck or disc sports.
+---
+1 Swimming | Swiming | Swim | Swimmming
+1 Athletics | Track and field | Track | Athletic
+1 Running | Sprinting | Jogging | Sprint | Runing
+1 Cycling | Bike riding | Biking | Bicycle racing | Road cycling | Cyclying | Track cycling
+1 Boxing | Boxin
+1 Gymnastics | Gymnastic | Artistic gymnastics | Rhythmic gymnastics
+1 Surfing | Surf
+1 Skiing | Ski | Downhill skiing | Alpine skiing | Sking
+1 Ice skating | Skating | Iceskating
+1 Archery | Archary | Archey
+1 Karate | Karatay
+1 Rowing | Rowwing
+2 Snowboarding | Snow boarding | Snowboard
+2 Skateboarding | Skateboard | Skate boarding
+2 Diving | Platform diving | Springboard diving | High diving
+2 Fencing | Fensing
+2 Judo
+2 Taekwondo | Tae kwon do | Taekwon-do
+2 Wrestling | Wrestle | Wresting
+2 Horse riding | Equestrian | Horseriding | Horse-riding | Eventing
+2 Horse racing | Horseracing
+2 Show jumping | Showjumping
+2 Dressage
+2 Sailing | Yachting | Sail racing
+2 Canoeing | Canoe | Canoe sprint
+2 Kayaking | Kayak | Kyaking
+2 Triathlon | Triathalon | Ironman
+2 Marathon | Marathon running | Maraton
+2 Darts | Dart
+2 Shooting | Target shooting | Rifle shooting
+2 Weightlifting | Weight lifting | Lifting weights
+2 Powerlifting | Power lifting
+2 Ice hockey | Ice-hockey
+2 Curling | Curlling
+2 Badminton | Badmington | Badmitton
+2 Ultimate frisbee | Ultimate | Frisbee | Ultimate Frisbee
+2 Bobsleigh | Bobsled | Bobsledding | Bob sleigh
+2 Luge
+2 Skeleton
+2 Ski jumping | Ski jump
+2 Speed skating | Speedskating | Short track
+2 Figure skating | Figure-skating
+2 Motor racing | Formula One | F1 | Motorsport | Car racing | Formula 1 | Motor sport
+2 Motocross | Dirt biking | Motorbike racing | MotoGP | Motorcycle racing
+2 BMX | BMX racing | BMX freestyle
+2 Mountain biking | Mountain bike | MTB
+2 Rock climbing | Climbing | Bouldering | Sport climbing | Indoor climbing
+2 Hurdles | Hurdling
+2 Long jump | Longjump
+2 High jump | Highjump
+2 Pole vault | Pole vaulting
+2 Javelin | Javelin throw
+2 Discus | Discus throw
+2 Triple jump
+2 Race walking | Racewalking | Speed walking
+2 Artistic swimming | Synchronised swimming | Synchronized swimming | Synchro
+2 Water skiing | Waterskiing
+2 Wakeboarding
+2 Windsurfing | Sailboarding
+2 Kitesurfing | Kiteboarding
+2 Paddleboarding | Stand-up paddleboarding | SUP | Paddle boarding
+2 Bodyboarding | Boogie boarding
+2 Open water swimming
+2 Surf lifesaving | Nippers | Iron man racing
+2 Dragon boat racing | Dragon boating
+2 Kickboxing | Kick boxing
+2 Muay Thai | Thai boxing
+2 Kung fu | Kung-fu | Wushu
+2 Mixed martial arts | MMA
+2 Sumo | Sumo wrestling
+2 Jiu-jitsu | Jujitsu | Ju-jitsu | BJJ | Brazilian jiu-jitsu
+2 Trampolining | Trampoline
+2 Cheerleading | Cheer
+2 Ballroom dancing | Dancesport | Dance sport | Competitive dance
+2 Parkour | Free running
+2 Orienteering
+2 Biathlon
+2 Cross-country skiing | Cross country skiing | Nordic skiing
+2 Freestyle skiing | Moguls | Aerials
+2 Ice dancing | Ice dance
+2 Roller skating | Rollerblading | Inline skating | Roller blading
+2 Roller derby
+2 Go-karting | Karting | Go karts | Go karting
+2 Rally driving | Rallying | Rally
+2 Drag racing
+2 NASCAR | Stock car racing
+2 Skydiving | Sky diving | Parachuting
+2 Martial arts
+2 Rodeo | Bull riding | Bronc riding
+3 Aikido
+3 Capoeira
+3 Kendo
+3 Sambo
+3 Hapkido
+3 Modern pentathlon | Pentathlon
+3 Canoe slalom | Slalom canoeing
+3 White-water rafting | Rafting | Whitewater rafting
+3 Jet skiing | Jet ski
+3 Cliff diving
+3 Freediving | Free diving
+3 Paragliding
+3 Hang gliding | Hang-gliding
+3 Gliding | Soaring
+3 Mountaineering
+3 Ice climbing
+3 Tug of war | Tug-of-war
+3 Arm wrestling
+3 Strongman
+3 Bodybuilding | Body building
+3 CrossFit | Crossfit
+3 Clay pigeon shooting | Clay target shooting | Trap shooting | Skeet
+3 Fishing | Angling | Sport fishing
+3 Esports | E-sports | Competitive gaming
+3 Chess
+3 Speedway
+3 Harness racing | Trotting | Pacing
+3 Greyhound racing | Dog racing
+3 Disc golf | Frisbee golf
+3 Scooter | Scootering | Freestyle scooter
+3 Snowboard cross | Ski cross
+3 Duathlon
+3 Sled dog racing | Dog sledding | Mushing
+4 Kabaddi
+4 Air racing
+4 Powerboat racing | Powerboating
+4 Spearfishing
+4 Sport stacking | Cup stacking
+4 Shuffleboard
+4 Quoits
+4 Horseshoes | Horseshoe pitching
+4 Laser tag
+4 Underwater hockey | Octopush
+4 Camel racing
+4 Kho kho
+4 Skipping | Jump rope | Rope skipping
+4 Woodchopping | Wood chopping
+2~ Hockey :: Field hockey uses a ball, but ice hockey uses a puck, so we'll give you this one.
+6 Ringette :: A Canadian ice sport invented in 1963, played with a rubber ring and straight sticks instead of a puck.
+6 Skijoring :: Skiers are towed over snow by a horse or dogs; it was a demonstration sport at the 1928 Winter Olympics in St. Moritz.
+x Soccer | Football | Basketball | Tennis | Cricket | Golf | Netball | Rugby | Volleyball | Baseball | Water polo | Bowling | Ten pin bowling | Lawn bowls | Croquet | Billiards | Snooker | Pool | Squash | Table tennis | Handball | Lacrosse | Softball | AFL | Polo :: That one needs a ball.

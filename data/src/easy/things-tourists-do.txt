@@ -1,0 +1,36 @@
+id: things-tourists-do
+text: Name something tourists do on holiday.
+category: misc
+flavor: Maps upside down, cameras out, sunburnt by lunch. The deep gets visitors too, but they never leave.
+rules: Any activity tourists commonly do when visiting a new place, in your own words.
+---
+1 Take photos | Take pictures | Photos | Photography | Selfies | Take selfies | Take a selfie | Fotos
+1 Sightseeing | Sight seeing | See the sights | Sightsee | Visit landmarks | See landmarks | Look around
+1 Buy souvenirs | Souvenirs | Souvenir shopping | Souveniers | Suvenirs | Buy gifts | Gift shop | Fridge magnets | Postcards
+1 Shopping | Shop | Go shopping | Markets | Visit markets | Duty free
+1 Eat out | Try the food | Eat local food | Restaurants | Go to restaurants | Eat | Street food | Food tour
+1 Go to the beach | Beach | Swim | Swimming | Sunbake | Sunbathe | Sunbathing | Sunbaking
+1 Tours | Go on a tour | Guided tour | Bus tour | Walking tour | Tour bus | Hop-on hop-off bus | Day trip
+1 Visit museums | Museum | Museums | Art gallery | Galleries | Go to a museum
+1 Stay in a hotel | Hotel | Hotels | Resort | Motel | Airbnb | Hostel | Check in
+1 Fly | Flying | Catch a plane | Plane | Airport | Go on a plane | Travel
+2+ Read a map / Use a map / Look at a map / Get lost / Ask for directions | Use Google Maps / GPS | Learn the language / Speak the language / Try to speak the language / Phrasebook | Exchange money / Change money / Currency exchange
+2+ Theme park / Disneyland / Disney World / Universal Studios / Dreamworld / Movie World / Wet'n'Wild | Zoo / Aquarium / Wildlife park / Safari / Whale watching / Dolphin watching | National park / Hiking / Bushwalking / Trekking / Climb a mountain
+2+ Cruise / Go on a cruise / Boat trip / Boat tour / Ferry / Gondola ride / River cruise | Snorkelling / Snorkeling / Scuba diving / Diving / Surfing / Surf lessons | Skiing / Snowboarding / Go to the snow
+2+ Send postcards / Postcard | Keep a travel diary / Travel journal / Blog / Vlog / Post on Instagram / Social media | Collect stamps in a passport / Passport stamps | Pack / Packing / Unpack
+2+ Visit castles / Castle / Palaces / Palace | Visit churches / Cathedrals / Temples / Visit temples | Ruins / Visit ruins / Historic sites / Old town / Explore the old town | Monuments / Statues / Famous buildings / Towers
+2+ Ride a train / Train trip / Catch the train / Subway / Metro / Tube | Hire a car / Rental car / Road trip | Ride a bike / Bike tour / Hire bikes / Segway tour | Taxi / Uber / Tuk-tuk / Rickshaw
+2+ Go to shows / Theatre / Musicals / Concerts / Watch a show / Broadway / West End | Nightlife / Go dancing / Festivals / Go to a festival | Sporting events / Watch a game / Watch the cricket
+2+ Relax / Relaxing / Rest / Chill / Read by the pool / Pool / Lie by the pool | Spa / Spa day / Massage | Sleep in / Late breakfast / Breakfast buffet / Buffet | Room service
+2+ Haggle / Bargain / Bargaining | Tip / Tipping | Try new things / Try new food / Taste-testing | Cooking class / Cheese tasting / Chocolate tasting
+2+ Get sunburnt / Sunburn | Get jet lag / Jet lag | Miss the bus / Miss the train | Lose luggage / Lost luggage | Get a tan / Tan
+2+ Hot air balloon ride / Hot air balloon / Helicopter ride / Scenic flight / Skydiving / Bungee jumping / Paragliding / Zip-lining / Zipline | Horse riding / Camel ride
+2+ Wear a bum bag / Bum bag / Fanny pack | Wear socks with sandals | Wear a big hat / Sun hat | Carry a backpack / Backpacking / Backpack
+2+ Visit famous places / Eiffel Tower / Opera House / Sydney Opera House / Harbour Bridge / Bridge climb / Uluru / Statue of Liberty / Colosseum / Great Wall / Pyramids / Big Ben / Leaning Tower of Pisa
+2+ Stand in queues / Queue / Line up / Wait in line | Buy tickets / Tickets / Book tickets | Check out the view / Lookout / Observation deck / Rooftop view / Sunset / Watch the sunset / Sunrise
+3+ Throw coins in a fountain / Trevi Fountain / Make a wish | Love locks / Padlock on a bridge | Rub a statue for luck / Rub the boar's nose
+3+ People-watching / People watching | Sit in a cafe / Cafe / Coffee | Picnic / Picnic in the park | Visit gardens / Botanic gardens
+3+ Volunteer / Voluntourism | Learn to surf | Learn to dive / Dive course | Yoga retreat / Retreat
+6 Hold up the Leaning Tower photo | Forced perspective photo :: Forced perspective photos, like pretending to hold up the Leaning Tower of Pisa, trick the camera by lining up near and far things.
+6 Blarney Stone :: To kiss the Blarney Stone at Blarney Castle in Ireland, visitors lean backwards over a high drop, said to give them the gift of the gab.
+x Go to work | Work | Go to school | Do homework | Pay bills :: That's everyday life, not a holiday.

@@ -1,0 +1,28 @@
+id: places-with-a-colour
+text: Name a real place with a colour in its name.
+category: geography
+flavor: The Black Sea, the Red Sea, the Yellow Sea. The sea down here has no colour at all, only dark.
+rules: Any real country, city, town, suburb, sea, river, mountain range or landmark whose name contains a colour word (red, blue, green, black, white, gold, orange and so on).
+---
+1 Red Sea | The Red Sea
+1 Black Sea | The Black Sea
+1 Blue Mountains | The Blue Mountains | Blue Mountain | Blue Mtns
+1 Gold Coast | The Gold Coast | Goldcoast
+1 Greenland | Green Land | Greenland island
+1 White House | The White House
+1 Yellow Sea | The Yellow Sea
+1 Red Centre | The Red Centre | Red Center
+1 Orange | Orange NSW
+1 Blacktown | Black Town
+2+ Yellow River / Huang He | White Sea | Black Forest / Schwarzwald | Red Square | Blue Nile | White Nile | Yellowstone / Yellowstone National Park | Blackpool | Greenwich | Golden Gate / Golden Gate Bridge | Green Bay | Red River | Orange River | White Cliffs of Dover / White Cliffs | Blue Ridge Mountains / Blue Ridge
+2+ Redfern | Greenacre | Blackheath | Redcliffe | Whitehaven Beach / Whitehaven | Green Island | Blackwood | Black Mountain | Red Hill | Greensborough | Blacksmiths | Silverwater | Golden Grove | Redland Bay / Redlands | Silver City | Golden Plains
+2+ Ivory Coast / Cote d'Ivoire | Montenegro | Red Rock | Green Mountains | Yellowknife | Whitehorse | Red Deer | Baton Rouge | Colorado | Rio Negro | Rio Grande do Sul | Casablanca | Mont Blanc | Sierra Blanca
+2+ Grey Lynn | Greymouth | White Island / Whakaari | Black Rock | Red Rocks | White Plains | Bluefield | Greenville | Greenpoint | Blackburn | Whitechapel | Redcar | Bluewater
+2+ Goldfields | Golden Bay | Gold Beach | Silver Lake | Rose Bay | Pink Lake | Purple Mountain | Violet Town | Lavender Bay
+2+ Emerald | Emerald Isle | Amber Valley | Indigo Valley | Sapphire Coast
+3+ Black Hills | Red Cliffs | Green Lake | Blue Lagoon | Yellow Water | Red Bank | Black River | White River | Brownsville | Brown's Bay | Redwood City | Orange County | Orangeville | Whiteman Park | Blackall | Greenvale | Redbank Plains
+3+ Black Mountain Tower / Telstra Tower | Blue Grotto | Red Fort | Golden Temple | White Desert | Yellow Mountain / Huangshan | Black Rock Desert | Pink Beach
+6 Blue Lake Mount Gambier | Blue Lake :: Mount Gambier's Blue Lake, in an old volcanic crater, switches from winter grey to bright blue each November and stays blue all summer.
+6 Greenough :: Near Greenough in Western Australia the salty winds blow so steadily that river gums grow almost sideways along the ground.
+x Blue Planet | The Blue Planet :: That's a nickname for Earth, not a place name.
+x Black hole | Black holes :: That's a thing in space, not a named place.

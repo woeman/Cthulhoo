@@ -1,0 +1,48 @@
+id: things-with-a-sensor
+text: Name something that has a sensor in it.
+category: science
+flavor: It knows when you walk past, when you're hot, when you're close. Something down here senses you too.
+rules: Any device, machine, vehicle or system that uses a built-in sensor to detect movement, light, heat, touch, sound, smoke or anything else.
+---
+1 Automatic doors | Automatic door | Sliding doors | Sensor door | Supermarket doors
+1 Smoke alarm | Smoke detector | Smoke alarms | Fire alarm
+1 Phone | Smartphone | Mobile phone | iPhone | Touchscreen | Touch screen
+1 Sensor light | Motion sensor light | Security light | Sensor lights | Motion light
+1 Automatic tap | Sensor tap | Touchless tap | Automatic taps
+1 Hand dryer | Hand dryers | Automatic hand dryer | Dyson Airblade
+1 Car | Cars | Reversing sensors | Parking sensors | Car alarm
+1 Thermostat | Air conditioner | Aircon | Heater
+1 Smartwatch | Apple Watch | Fitness tracker | Fitbit | Heart rate monitor
+1 Burglar alarm | Alarm system | Security system | Home alarm | Motion detector
+2+ Soap dispenser / Automatic soap dispenser | Automatic toilet flush / Sensor toilet / Automatic flush | Paper towel dispenser | Hand sanitiser dispenser
+2+ Street lights / Streetlights | Garden lights / Solar lights | Night light | Automatic headlights / Headlights | Light switch / Smart switch
+2+ Thermometer / Digital thermometer / Forehead thermometer / Ear thermometer | Oven / Oven thermometer | Fridge / Smart fridge | Kettle / Electric kettle | Iron / Steam iron | Toaster
+2+ Camera / Digital camera / Webcam | Security camera / CCTV | Doorbell camera / Video doorbell / Ring doorbell | Baby monitor | Dashcam / Dash cam
+2+ Drone / Drones | Robot / Robots | Robot vacuum / Roomba | Robot lawnmower | Self-driving car / Driverless car / Tesla
+2+ Game controller / Wii remote / Wiimote / Kinect | VR headset / Virtual reality headset | Laptop / Computer | Tablet / iPad | Computer mouse / Mouse | Trackpad / Touchpad
+2+ Speed camera / Red light camera | Traffic lights / Traffic light | Boom gate / Car park boom gate | Toll gantry / E-tag reader | Tram / Train
+2+ Lift / Elevator / Lift doors | Escalator | Ticket gates / Opal reader / Myki reader | Turnstiles
+2+ Plane / Aeroplane / Autopilot | Helicopter | Rocket | Satellite / Satellites | Mars rover / Rover | Space station / ISS
+2+ Weather station / Rain gauge / Anemometer | Tide gauge | Seismometer / Seismograph | Tsunami buoy / Weather buoy | Weather balloon
+2+ Hospital monitor / Heart monitor / ECG machine | Pulse oximeter / Finger clip | Blood glucose meter / Glucose monitor / Insulin pump | Blood pressure monitor | Hearing aid / Cochlear implant | Pacemaker
+2+ Carbon monoxide alarm / CO detector | Gas leak detector / Gas detector | Breathalyser / Breath tester | Air quality monitor / Air purifier
+2+ Metal detector | Airport scanner / Body scanner / X-ray machine | Fingerprint scanner / Face ID / Face recognition | Barcode scanner / Checkout scanner / Self-checkout
+2+ Washing machine / Clothes dryer / Dryer | Dishwasher | Microwave | Rice cooker | Coffee machine | Air fryer
+2+ Smart speaker / Alexa / Google Home / Echo | TV remote / Remote control | Smart TV / TV | Projector
+2+ Garage door / Roller door | Gate / Electric gate | Pool cover / Pool alarm | Sprinkler system / Irrigation controller / Soil moisture sensor | Rain sensor wipers / Rain-sensing wipers
+2+ Bathroom scales / Smart scales | Kitchen scales | Pedometer / Step counter | Bike computer / Speed sensor | Running watch
+2+ Tyre pressure sensor / TPMS | Seat belt warning / Seatbelt alarm | Airbag / Airbags | Fuel gauge | Speedometer / Odometer | Cruise control / Lane assist
+2+ Submarine / Sonar | Fish finder / Depth sounder | Ship / Ships | Radar | Lighthouse / Automatic lighthouse
+2+ Vending machine | ATM / Cash machine | Parking meter | Petrol pump | Card reader / EFTPOS / Tap-and-go
+2+ Toy dog / Robot pet / Furby | Talking toy / Interactive toy | Tamagotchi | Light-up shoes / Light up shoes
+2+ Fridge door alarm | Water leak sensor / Flood sensor | Fire sprinkler / Sprinklers | Heat detector
+2+ Stud finder | Spirit level app / Digital level | Laser measure / Distance meter | Infrared thermometer / Thermal camera
+2+ Pet door / Microchip pet door / Cat flap | Pet feeder / Automatic pet feeder | Bird feeder camera
+3+ Seismic sensor / Earthquake sensor | Tsunami warning system | Volcano monitor | Bushfire camera / Fire tower camera
+3+ Telescope / Space telescope / James Webb / Hubble | Radio telescope / Parkes / Square Kilometre Array | Particle detector / Large Hadron Collider
+3+ Accelerometer / Gyroscope / Compass sensor / Magnetometer | GPS receiver / GPS | Barometer / Altimeter
+3+ Greenhouse controller / Hydroponic system | Milking robot / Robot milker | Tractor / Smart tractor | Grain silo sensor
+3+ Shark tag / Animal tracking collar / Wildlife camera / Trail camera | Bee hive monitor / Smart beehive
+6 Electronic nose | E-nose :: An electronic nose uses an array of chemical sensors to sniff out smells, and is tested for spotting spoiled food and even some illnesses.
+6 Electronic tongue | E-tongue :: An electronic tongue uses a set of chemical sensors to measure tastes like bitterness, and has been used to check how bitter medicines taste.
+x Door handle | Doorknob :: A plain door handle just turns. No sensor in it.

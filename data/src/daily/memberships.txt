@@ -1,0 +1,83 @@
+id: memberships
+text: Name something people often pay to be a member of.
+category: misc
+flavor: Members only, says the brass plate on the sunken door. The fee is small. Leaving is another matter.
+rules: Any kind of club, organisation, program or service that people commonly join as paying members.
+---
+1 Gym | Gym membership | Gyms | Fitness centre | Fitness club | Jim
+1 Sports club | Sporting club | Football club | Footy club | Soccer club | Netball club | Cricket club | Tennis club | Rugby club | Swimming club | Swim club
+1 Golf club | Golf | Golf course | Country club
+1 Streaming service | Netflix | Stan | Disney+ | Spotify | Streaming | Streaming services | Binge | Kayo | Foxtel
+1 Costco | Warehouse club | Costco membership | Bulk store
+1 Library | Library card | Libary | Library membership
+1 Union | Trade union | Unions | Teachers union | Teachers' union | Nurses union
+2 Roadside assistance | NRMA | RACV | RAA | RACQ | RAC | RACT | AANT | Motoring club | Car club
+2 Zoo | Zoo membership | Zoo pass | Aquarium | Taronga
+2 Museum | Museum membership | Art gallery | Gallery | Gallery membership
+2 Surf club | Surf lifesaving club | Surf life saving club | Nippers | Lifesaving club
+2 Scouts | Girl Guides | Guides | Cubs | Brownies | Joeys | Scouting
+2 Frequent flyer | Frequent flyer program | Qantas Frequent Flyer | Velocity | Airline lounge | Qantas Club | Airport lounge
+2 Book club | Book clubs | Reading group
+2 Political party | Party member | Party membership
+2 Health insurance | Health fund | Private health insurance | Medibank | Bupa | HCF | NIB
+2 Professional association | Professional body | Institute | Society | Engineers Australia | Law society | Medical association
+2 Theme park pass | Season pass | Annual pass | Dreamworld | Movie World | Wet'n'Wild
+2 Footy club membership | AFL membership | NRL membership | Season ticket | Season tickets | Club member | Supporter membership
+2 Bowls club | Lawn bowls | Bowling club | Bowlo
+2 RSL | RSL club | Returned services club | Leagues club | Leagues | Club | Clubs
+2 Amazon Prime | Prime | Prime membership
+2 Choir | Band | Orchestra | Community choir | Community band | Brass band
+2 Yoga studio | Pilates | Pilates studio | Dance studio | Dance school | Martial arts | Karate | Taekwondo | Boxing gym | CrossFit | Crossfit
+2 Swimming pool | Pool | Aquatic centre | Swim centre | Pool pass
+2 Wine club | Cheese club | Coffee club | Subscription box
+2 Rotary | Rotary Club | Lions | Lions Club | Apex | Probus | Kiwanis
+2 Fan club | Fan clubs | Fanclub | Official fan club
+2 Video game subscription | Xbox Game Pass | Game Pass | PlayStation Plus | PS Plus | Nintendo Switch Online
+2 Rewards program | Loyalty program | Flybuys | Everyday Rewards | Rewards club | Loyalty club
+2 Car share | Car sharing | GoGet | Bike share
+2 Cinema club | Movie club | Cinema membership | Film society | Film club
+2 Chess club | Chess
+2 Gardening club | Garden club | Community garden | Orchid society
+2 Hiking club | Bushwalking club | Walking group | Running club | Parkrun | Cycling club | Bike club
+2 Yacht club | Sailing club | Rowing club | Boat club | Rowing
+2 National Trust | Heritage society | Historical society
+2 Conservation group | Greenpeace | WWF | World Wildlife Fund | Wilderness Society | Bush Heritage
+2 Alumni association | Alumni | Old boys | Old girls | Old scholars
+3 Toastmasters
+3 Men's Shed | Mens Shed | Men's Sheds
+3 Country Women's Association | CWA | Country Womens Association
+3 Car enthusiasts club | Car owners club | Car club for a brand | Motorcycle club | Classic car club
+3 Model railway club | Model train club | Model club
+3 Camera club | Photography club
+3 Birdwatching club | Birding club | BirdLife Australia | BirdLife
+3 Astronomy club | Astronomical society
+3 Craft guild | Quilting guild | Knitting group | Embroiderers guild | Woodworkers club | Pottery studio
+3 Drama club | Theatre company | Amateur theatre | Musical society | Theatre group | Little theatre
+3 Debating society | Debating club
+3 Ski club | Ski lodge | Snow club
+3 Mensa
+3 Co-op | Cooperative | Food co-op | Credit union | Mutual bank
+3 Neighbourhood association | Residents association | Progress association | Owners corporation | Strata
+3 Parents and citizens | P&C | P and C | PTA | Parents association | Parent association
+3 Coworking space | Co-working space | Shared office
+3 Makerspace | Hackerspace
+3 Trivia team | Quiz team | Social club | Staff social club
+3 Pony club | Riding club | Equestrian club | Pony Club
+3 Fishing club | Angling club
+3 Darts club | Pool league | Billiards club | Bridge club | Bridge | Croquet club
+3 Toy library | Tool library
+3 Patreon | Patreon supporter
+3 Netball association | Little Athletics | Junior league | Junior footy
+3 Rural fire brigade | RFS | SES | Volunteer fire brigade
+3 Zoo friends | Friends of the zoo | Friends of the library | Friends group
+3 Sports stadium membership | MCG membership | MCC | Melbourne Cricket Club | SCG membership | SCG Trust
+4 Tennis Australia | Football Federation | Sporting body
+4 Jazz club | Folk club | Blues society
+4 Esperanto society | Language club | Alliance Francaise | Alliance Française
+4 Philatelic society | Stamp club | Coin club | Numismatic society
+4 Gentlemen's club | Private members' club | Members club
+4 Dog club | Kennel club | Dogs Australia | Cat fancy club | Breed club
+4 Aero club | Flying club | Gliding club
+4 Lifeboat society | Coast guard | Volunteer marine rescue | Coastguard
+6 Magic Circle :: A London club for magicians founded in 1905; members must pass an exam to get in and promise never to reveal how a trick is done.
+x Family | Class | School | Team | Friends :: You belong, but you don't usually pay a membership fee for it.

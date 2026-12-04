@@ -1,0 +1,61 @@
+id: words-for-lazy
+text: Name a word that means "lazy".
+category: language
+flavor: Some creatures down here have not moved in a century. They are not dead. They just cannot be bothered.
+rules: Any English adjective, noun or set phrase, including Aussie and British slang, that means lazy or a lazy person.
+---
+1 Idle | Idel | Idol
+1 Slack | Slak
+1 Sluggish | Slugish | Sluggard | Slug
+1 Couch potato | Couch-potato | Couchpotato
+1 Bludger | Bludging | Bludge | Blodger
+1 Lethargic | Lethagic | Lethargik
+1 Inactive | Inactiv
+1 Unmotivated | Un-motivated | Unmotivaited
+1 Slacker | Slaker
+2 Indolent | Indolant
+2 Slothful | Slothfull | Sloth | Sloth-like
+2 Layabout | Lay-about
+2 Loafer | Loafing | Loaf
+2 Good-for-nothing | Good for nothing
+2 Bone idle | Bone-idle
+2 Shiftless | Shiftles
+2 Lackadaisical | Lackadaisycal | Lacadaisical
+2 Listless | Listles
+2 Languid | Langwid
+2 Apathetic | Apathetik
+2 Workshy | Work-shy | Work shy
+2 Lazybones | Lazy-bones | Lazy bones
+2 Torpid
+2 Sedentary | Sedentry
+2 Do-nothing | Do nothing
+2 Half-hearted | Half hearted | Halfhearted
+2 Lax | Laxx
+2 Remiss
+2 Negligent | Negligant | Neglectful
+2 Couldn't be bothered | Can't be bothered | Cant be bothered
+2 Lounging | Lounge lizard | Lounger
+2 Bum | Beach bum | Bumming around
+2 Dawdling | Dawdler | Dawdle
+2 Dilly-dallying | Dillydallying | Dilly dally
+2 Procrastinating | Procrastinator | Procrastinate
+2 Unenergetic | Low-energy | Low energy
+2 Inert
+2 Lollygagging | Lollygag | Lolly-gagging
+2 Freeloader | Freeloading | Free-loader
+2 Malingerer | Malingering | Swinging the lead | Swing the lead
+2 Skiver | Skiving | Skive | Skiving off
+3 Otiose
+3 Laggard | Lagging
+3 Drone
+3 Dosser | Dossing
+3 Shirker | Shirking
+3 Goldbricker | Goldbricking | Goldbrick
+3 Bed potato | Mouse potato
+3 Lotus-eater | Lotus eater
+3 Supine
+3~ Laid-back | Laid back | Easy-going | Easygoing | Chilled :: That is relaxed rather than lazy, but we will not make you get up over it.
+3 Vegging | Vegging out | Veg out
+6 Fainéant | Faineant :: French for "does nothing". The "rois fainéants" were the last Merovingian kings of the Franks, who left the real ruling to others.
+x Tired | Exhausted | Sleeping :: Being worn out is not the same as being lazy, even down here.
+x Busy | Hardworking | Diligent :: That is the opposite. Down here the busy ones are the hungry ones.

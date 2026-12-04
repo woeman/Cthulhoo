@@ -1,0 +1,299 @@
+# Name a city that sits on the coast of a sea or ocean.
+
+Question id: `coastal-cities` · category: geography · source: `data/daily-more.json`
+
+Rules: Any city or large town built right on an ocean or sea coast, including harbours and bays that open to the sea.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (269 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (18)
+
+- Sydney — Sidney | Syndey
+- Melbourne — Melborne | Melbourn
+- Brisbane — Brisbain | Brissy
+- Perth — Perth WA
+- Adelaide — Adelaid
+- Gold Coast
+- Rio de Janeiro — Rio | Rio de Janiero
+- Barcelona — Barcellona
+- Cape Town
+- Miami — Miami Beach
+- San Francisco — San Fran | San Fransisco
+- Los Angeles — LA | Los Angelas
+- New York — New York City | NYC
+- Hong Kong
+- Singapore — Singapore City
+- Auckland — Aukland
+- Darwin — Darwin NT
+- Hobart
+
+### Tier 2: common (203)
+
+- Wollongong — Gong
+- Newcastle
+- Cairns
+- Townsville
+- Mackay
+- Sunshine Coast — Maroochydore
+- Geelong
+- Fremantle
+- Bunbury
+- Albany
+- Geraldton
+- Broome
+- Port Macquarie
+- Coffs Harbour
+- Byron Bay
+- Gladstone
+- Bundaberg
+- Hervey Bay
+- Devonport
+- Burnie
+- Port Lincoln
+- Port Hedland
+- Esperance
+- Karratha
+- Warrnambool
+- Portland
+- Wellington
+- Christchurch
+- Dunedin
+- Napier
+- Tauranga
+- Nelson
+- Gisborne
+- New Plymouth
+- Suva
+- Nadi
+- Port Moresby
+- Port Vila
+- Honolulu
+- Apia
+- Nuku'alofa
+- Noumea
+- Tokyo
+- Osaka
+- Yokohama
+- Kobe
+- Busan
+- Incheon
+- Shanghai
+- Qingdao
+- Shenzhen
+- Xiamen
+- Dalian
+- Tianjin
+- Macau
+- Kaohsiung
+- Manila
+- Cebu
+- Jakarta
+- Surabaya
+- Denpasar
+- Da Nang
+- Nha Trang
+- Bangkok
+- Pattaya
+- Phuket
+- Penang — George Town
+- Colombo
+- Mumbai — Bombay
+- Chennai — Madras
+- Goa — Panaji
+- Karachi
+- Dubai
+- Abu Dhabi
+- Doha
+- Muscat
+- Jeddah
+- Kuwait City
+- Manama
+- Venice
+- Naples
+- Genoa
+- Nice
+- Marseille
+- Cannes
+- Monaco — Monte Carlo
+- Lisbon
+- Porto
+- Valencia
+- Malaga
+- Cadiz
+- San Sebastian
+- Bilbao
+- Palma
+- Ibiza
+- Athens — Piraeus
+- Thessaloniki
+- Istanbul
+- Izmir
+- Antalya
+- Dubrovnik
+- Split
+- Valletta
+- Palermo
+- Trieste
+- Bari
+- Cagliari
+- Ajaccio
+- Tel Aviv
+- Haifa
+- Beirut
+- Alexandria
+- Tunis
+- Algiers
+- Casablanca
+- Tangier
+- Rotterdam
+- The Hague
+- Copenhagen
+- Oslo
+- Stockholm
+- Helsinki
+- Tallinn
+- Riga
+- Gdansk
+- Reykjavik
+- Bergen
+- Aberdeen
+- Edinburgh
+- Dublin
+- Cork
+- Belfast
+- Liverpool
+- Brighton
+- Plymouth
+- Portsmouth
+- Southampton
+- Bristol
+- Cardiff
+- Swansea
+- Blackpool
+- Hull
+- Sunderland
+- Dover
+- Bournemouth
+- Boston
+- Seattle
+- San Diego
+- Vancouver
+- Victoria
+- Halifax
+- Charleston
+- Savannah
+- Virginia Beach
+- Baltimore
+- Tampa
+- Galveston
+- Corpus Christi
+- Anchorage
+- Portland Maine
+- Santa Monica
+- Long Beach
+- Havana
+- Kingston
+- San Juan
+- Nassau
+- Cancun
+- Acapulco
+- Tijuana
+- Panama City
+- Cartagena
+- Caracas
+- Lima — Callao
+- Valparaiso
+- Montevideo
+- Buenos Aires
+- Salvador
+- Recife
+- Fortaleza
+- Florianopolis
+- Santos
+- Durban
+- Port Elizabeth — Gqeberha
+- Mombasa
+- Dar es Salaam
+- Zanzibar — Stone Town
+- Lagos
+- Accra
+- Dakar
+- Abidjan
+- Luanda
+- Maputo
+- Mogadishu
+- Djibouti
+- Port Louis
+- Victoria Seychelles
+- Vladivostok
+- Saint Petersburg — St Petersburg
+- Odesa — Odessa
+- Sochi
+- Murmansk
+- Kaliningrad
+- Amsterdam
+
+### Tier 3: known to fans (46)
+
+- Mandurah
+- Rockingham
+- Ulladulla
+- Batemans Bay
+- Eden
+- Merimbula
+- Kiama
+- Gosford
+- Terrigal
+- Forster
+- Ballina
+- Yamba
+- Tweed Heads
+- Caloundra
+- Noosa
+- Airlie Beach
+- Port Douglas
+- Mission Beach
+- Bowen
+- Cooktown
+- Weipa
+- Nhulunbuy
+- Exmouth
+- Carnarvon
+- Kalbarri
+- Dampier
+- Augusta
+- Busselton
+- Dunsborough
+- Victor Harbor
+- Whyalla
+- Port Augusta
+- Port Pirie
+- Kingscote
+- Lorne
+- Apollo Bay
+- Torquay
+- Lakes Entrance
+- Phillip Island — Cowes
+- Sorrento
+- St Helens
+- Strahan
+- Stanley
+- Nuuk
+- Tromso
+- Punta Arenas
+
+### Tier 6: rare jackpots (2)
+
+- Longyearbyen
+- Ushuaia
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Canberra | Alice Springs | Toowoomba | Ballarat | Bendigo | Dubbo | Orange — "That's an inland town, a long way from the sea."
+- Paris | Madrid | Berlin | Moscow | Vienna | Prague | Budapest | London — "Close, but it's inland, not on the coast."

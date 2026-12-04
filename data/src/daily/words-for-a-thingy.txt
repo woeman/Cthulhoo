@@ -1,0 +1,37 @@
+id: words-for-a-thingy
+text: Give a word for a thing whose name you have forgotten, like "thingamajig".
+category: language
+flavor: Something glints on the seabed. It has a handle, and a lid, and you have no idea what it is called.
+rules: Any English placeholder word for an object (or person) whose name you cannot remember, including Aussie and British ones.
+---
+1 Thingamajig | Thingamajiggy | Thingumajig | Thingamajigger | Thingamagig | Thingamijig | Thingymajig | Thingimajig | Thingummyjig
+1 Thingamabob | Thingumabob | Thingamabobber | Thingumbob | Thingymabob | Thingimabob | Thingummybob | Thingamybob | Thingamy-bob
+1 Thingy | Thingie | Thingo | Thingummy | Thingamy
+1 Whatchamacallit | Whatchamacalit | Whatchacallit | Whatcha-ma-call-it | What-do-you-call-it | What do you call it | Whatyamacallit | Whadyamacallit | Whaddyamacallit | Whatchamacallem
+1 Doohickey | Doohicky | Doo-hickey | Dohickey | Doohinkey
+1 Gizmo | Gismo | Gizmoe
+1 Whatsit | Whats-it | Whatsitsname | What's-its-name | Whatsits | Whatsitsface | What's-its-face | Watsit | Whatsis
+1 Doodad | Doo-dad | Do-dad | Dodad
+1 Gadget | Gaget | Gadjet
+1 Widget | Widgit | Wigit
+2 Thing | Thingummy thing | The thing
+2 Whatnot | What-not
+2 Dingus | Dingis
+2 Doofer | Doofah | Doofa
+2 Oojamaflip | Oojah | Oojamaflicker | Oojah-ma-flip
+2 Whosit | Who's-it | Whosis | Hoozit
+2 Whatsisname | What's-his-name | Whatshisname | Whatserface | What's-her-face | Whatshername | What's-her-name | Whatsherface
+2 So-and-so | So and so
+2 Doodah | Doo-dah
+2 Gubbins
+2 Stuff | Bits and bobs | Bits and pieces
+2 Dealie | Dealybob
+2 Whatever-it's-called | Whatever it's called | Whatever you call it | Whatever it is
+2 Dooberry | Doobrey | Doobry | Doobery
+2 Doings
+2 Dojigger | Doojigger
+2~ Contraption | Contrapshun :: That is a real word for an odd machine, but we know it gets used when the name has gone.
+3 Hootenanny
+3 Jigger
+6 Gilguy :: Old sailors' slang for any thing whose name escapes you. It was in use beside gadget, which sailors also used for the same job.
+x Object :: That is a proper word for an item, not a stand-in for a word you cannot remember.

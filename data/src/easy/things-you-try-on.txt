@@ -1,0 +1,79 @@
+id: things-you-try-on
+text: Name something people try on before they buy it.
+category: misc
+flavor: The changing room curtain twitches. In the mirror, your reflection is trying on something different.
+rules: Any clothing, shoes, accessory or other wearable item that shoppers commonly try on first.
+---
+1 Shoes | Shoe | Pair of shoes | Shoos | Sneakers | Runners | Trainers | Joggers
+1 Jeans | Jean | Denim | Pair of jeans | Jeens
+1 Dress | Dresses | Frock | Gown | Ball gown | Formal dress | Party dress | Dres
+1 Pants | Trousers | Slacks | Chinos | Track pants | Trackies | Leggings | Tights
+1 Shirt | Shirts | T-shirt | T-shirts | Tshirt | Tee | Top | Tops | Blouse | Polo shirt
+1 Hat | Hats | Cap | Caps | Beanie | Sun hat | Bucket hat | Akubra | Fedora
+1 Glasses | Sunglasses | Sunnies | Spectacles | Specs | Eyeglasses | Frames | Shades
+1 Jacket | Jackets | Coat | Coats | Blazer | Raincoat | Puffer jacket | Puffer | Jaket
+1 Wedding dress | Wedding gown | Bridal gown | Bridal dress | Weding dress
+1 Suit | Suits | Tuxedo | Tux | Dinner suit
+2 Ring | Rings | Engagement ring | Wedding ring | Wedding band
+2 Jumper | Jumpers | Sweater | Hoodie | Hoody | Cardigan | Cardi | Pullover | Sweatshirt | Windcheater
+2 Skirt | Skirts | Mini skirt | Miniskirt | Maxi skirt
+2 Shorts | Short | Board shorts | Boardies
+2 Swimsuit | Swimmers | Bathers | Togs | Cossie | Cozzie | Bikini | Swimming costume | Budgie smugglers | Speedos | Rashie
+2 Boots | Boot | Ugg boots | Uggs | Gumboots | Riding boots | Ankle boots | Hiking boots | Football boots | Footy boots
+2 Heels | High heels | Stilettos | Pumps | Wedges
+2 Sandals | Thongs | Flip flops | Slides | Slippers
+2 Bra | Bras | Sports bra | Bra fitting
+2 Helmet | Helmets | Bike helmet | Motorbike helmet | Ski helmet
+2 Wetsuit | Wet suit | Wetsuits | Steamer | Springsuit
+2 Uniform | School uniform | Uniforms | Work uniform
+2 Costume | Costumes | Fancy dress | Dress-up costume | Halloween costume | Cosplay
+2 Watch | Watches | Smartwatch | Wristwatch
+2 Necklace | Necklaces | Bracelet | Bracelets | Earrings | Jewellery | Jewelry | Bangle | Anklet
+2 Wig | Wigs | Hair extensions | Hairpiece
+2 Makeup | Make-up | Lipstick | Foundation | Perfume | Testers | Tester | Lip gloss
+2 Gloves | Glove | Mittens | Gardening gloves | Ski gloves
+2 Scarf | Scarves | Scarfs | Pashmina | Shawl
+2 Belt | Belts
+2 Tie | Ties | Bow tie | Bowtie
+2 Socks | Stockings
+2 Ski gear | Ski boots | Skis | Ski pants | Ski jacket | Snowboard boots
+2 Contact lenses | Contacts | Coloured contacts
+2 Hearing aids | Hearing aid
+2 Backpack | Backpacks | School bag | Handbag | Bag | Bags | Purse
+2 Mouthguard | Mouth guard | Shin pads | Shin guards | Cricket pads | Batting gloves
+2 Pyjamas | PJs | Pajamas | Nightie | Nightgown | Onesie | Dressing gown | Robe
+2 Overalls | Dungarees | Jumpsuit | Playsuit | Romper
+2 Leotard | Leotards | Dance shoes | Ballet shoes | Tap shoes | Tutu
+2 Hi-vis | Hi vis | High-vis | Steel caps | Steel-capped boots | Work boots | Work clothes
+2 Cap and gown | Graduation gown | Mortarboard | Academic gown
+2 Veil | Tiara | Crown | Headband | Fascinator | Hair clip
+2 Knee brace | Brace | Orthotics | Insoles
+2 Earmuffs | Headphones | Earphones | Earbuds
+2 Goggles | Swimming goggles | Ski goggles | Snorkel mask | Mask
+3 Lederhosen | Kilt | Sari | Saree | Kimono | Hanbok | Cheongsam | Qipao | Kaftan
+3 Waistcoat | Vest | Gilet | Puffer vest
+3 Corset | Bodysuit | Shapewear | Spanx
+3 Cufflinks | Brooch | Lapel pin | Pocket square
+3 Riding helmet | Jodhpurs | Riding jodhpurs | Equestrian gear
+3 Life jacket | Lifejacket | Buoyancy vest | PFD
+3 Climbing harness | Harness | Climbing shoes
+3 Boxing gloves | Martial arts uniform | Gi | Karate uniform
+3 Bike shoes | Cycling shoes | Cleats | Cycling knicks | Knicks | Lycra
+3 Hiking pack | Rucksack | Day pack
+3 Sombrero | Beret | Top hat | Bowler hat | Panama hat | Cowboy hat | Trilby | Boater
+3 Cape | Cloak | Poncho | Kimono jacket
+3 Maternity clothes | Maternity dress | Maternity jeans
+3 Wedding shoes | Bridesmaid dress | Bridesmaid dresses | Flower girl dress
+3 Formal suit | Prom dress | Formal | School formal outfit | Year 12 formal dress
+3 Reading glasses | Readers | Magnifying glasses
+3 Nail polish | Press-on nails | Fake nails | False eyelashes | Fake eyelashes
+3 Snorkel | Flippers | Fins | Diving mask
+3 VR headset | Virtual reality headset | Smart glasses
+3~ Mattress | Pillow | Bed | Couch :: You lie on it rather than wear it, but a fair try in the shop. Counted.
+3~ Car | Test drive :: That's a test drive, not trying it on, but we'll let it through.
+4 Hearing protection | Earplugs | Ear plugs
+4 Orthopaedic boot | Moon boot | Walking boot
+4 Chainmail | Armour | Suit of armour
+4 Spacesuit | Space suit
+6 Chopines | Chopine :: Towering platform shoes worn in Renaissance Venice, some about half a metre high; wearers often needed a helping arm to walk.
+x Groceries | Food | Milk | Bread :: You don't try those on!

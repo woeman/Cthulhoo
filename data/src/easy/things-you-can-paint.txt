@@ -1,0 +1,76 @@
+id: things-you-can-paint
+text: Name something you can paint.
+category: misc
+flavor: Someone has painted the walls of the sunken cabin, over and over, in a colour that has no name up top.
+rules: Anything people commonly paint, colour or decorate with paint, by its everyday name.
+---
+1 Wall | Walls | Bedroom wall | Feature wall | Wal
+1 Picture | Pictures | Painting | Paintings | Portrait | Landscape | Artwork | Art
+1 Fence | Fences | Picket fence | Fense
+1 House | Houses | Outside of the house | Home
+1 Nails | Fingernails | Finger nails | Toenails | Toe nails | Nail polish | Nailpolish
+1 Face | Faces | Face painting | Face paint | Facepaint
+1 Canvas | Canvases | Canvass | Canvus
+1 Door | Doors | Front door | Door frame
+1 Room | Rooms | Bedroom | Kitchen | Lounge room | Bathroom
+1 Car | Cars | Car paint | Paint job
+1 Rock | Rocks | Stone | Stones | Pebble | Pebbles | Painted rocks | Kindness rocks
+2 Ceiling | Ceilings | Celing | Cieling
+2 Furniture | Chair | Chairs | Table | Tables | Desk | Cupboard | Dresser | Chest of drawers | Bookshelf
+2 Window frame | Windowsill | Window sill | Window | Windows | Shutters | Trim | Skirting boards | Skirting board
+2 Paper | Poster | Posters | Card | Cardboard | Sheet of paper
+2 Easter eggs | Eggs | Egg | Painted eggs
+2 Pot | Pots | Plant pot | Flower pot | Terracotta pot | Vase
+2 Mug | Mugs | Cup | Plate | Plates | Pottery | Ceramics | Bowl
+2 Model | Models | Model car | Model plane | Figurine | Figurines | Warhammer | Miniatures | Toy soldiers | Lego
+2 Shell | Shells | Seashells
+2 Mural | Murals | Street art | Graffiti
+2 Bike | Bicycle | Scooter | Skateboard | Surfboard
+2 Boat | Boats | Hull | Ship
+2 Bird house | Birdhouse | Letterbox | Mailbox | Kennel | Dog kennel | Cubby house | Cubby | Treehouse | Shed | Garage
+2 Roof | Roofs | Gutters | Downpipes
+2 Deck | Decking | Verandah | Veranda | Porch | Pergola
+2 Wood | Timber | Plank | Wooden spoon | Wooden box
+2 T-shirt | Shirt | Clothes | Fabric | Sneakers | Shoes | Tote bag | Jacket | Jeans
+2 Body | Arm | Arms | Hands | Handprint | Handprints | Footprints | Feet | Cheeks | Body paint
+2 Sign | Signs | Banner | Placard
+2 Road | Road lines | Lines | Car park lines | Zebra crossing | Pedestrian crossing
+2 Bridge | Sydney Harbour Bridge | Harbour Bridge
+2 Plane | Aeroplane | Train | Bus | Tram | Truck | Ute
+2 Toy | Toys | Doll's house | Dollhouse | Rocking horse | Puppet
+2 Statue | Statues | Sculpture | Plaster cast | Garden gnome | Gnome
+2 Christmas decorations | Baubles | Ornaments | Pine cones | Pinecones
+2 Leaves | Leaf | Sticks | Twigs | Branches
+2 Pumpkin | Pumpkins | Jack-o'-lantern
+2 Box | Boxes | Cardboard box | Shoebox | Jewellery box | Toy box | Treasure chest
+2 Window glass | Glass | Glass jar | Jar | Bottle | Bottles | Wine glass | Stained glass
+2 Tiles | Tile | Bathroom tiles | Floor tiles
+2 Floor | Floors | Floorboards | Concrete floor
+2 Stairs | Staircase | Steps | Banister | Railing | Handrail
+2 Gate | Gates | Garden gate
+2 Bench | Park bench | Garden bench | Picnic table
+2 Wheelbarrow | Watering can | Garden tools | Garden furniture
+2 Fridge | Appliances | Radiator | Heater
+2 Guitar | Drum | Drums | Ukulele | Instrument
+2 Helmet | Helmets | Bike helmet | Football helmet
+2 Cake | Cookies | Biscuits | Gingerbread | Icing | Edible paint
+2 Paper plate | Paper plates | Paper bag | Paper mache | Papier-mâché | Papier mache
+2 Mask | Masks | Carnival mask
+2 Lamp | Lampshade | Lamp shade | Light fitting
+2 Picture frame | Frame | Frames | Mirror frame | Mirror
+2 Fingernail art | Nail art | Toenail polish
+2 Lips | Lipstick | Makeup | Eyelids | Eyes
+2 Silk | Silk scarf | Scarf
+2 Phone case | Laptop | Laptop cover
+2 Clouds | Sky | Sunset | Scenery | Sea | Ocean | Flowers | Fruit bowl | Still life | Animals | Dog | Cat | Pet
+2 Self-portrait | Self portrait | Selfie
+2~ Town | The town red | Paint the town red :: That is a big night out, not a paint job, but we will allow it.
+3 Watercolour | Watercolor | Oil painting | Acrylic painting
+3 Fresco | Frescoes
+3 Totem pole
+3+ Didgeridoo / Didgeridoos / Didjeridu | Boomerang / Boomerangs | Clapsticks
+3 Bark | Bark painting
+3 Caravan | Wagon
+3 Water tower | Silo | Silos | Grain silo
+6 Silo art | Silo murals :: Victoria's Silo Art Trail turns giant old wheat silos in country towns into towering murals of local people and wildlife.
+x Air | Water | Smoke | Wind | Light :: You can paint a picture of it, but you cannot get a brush on it.

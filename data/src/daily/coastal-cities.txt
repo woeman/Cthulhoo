@@ -1,0 +1,39 @@
+id: coastal-cities
+text: Name a city that sits on the coast of a sea or ocean.
+category: geography
+flavor: Salt on the windows and gulls on the roofs. Every coastal city looks out to sea. Something looks back.
+rules: Any city or large town built right on an ocean or sea coast, including harbours and bays that open to the sea.
+---
+1 Sydney | Sidney | Syndey
+1 Melbourne | Melborne | Melbourn
+1 Brisbane | Brisbain | Brissy
+1 Perth | Perth WA
+1 Adelaide | Adelaid
+1 Gold Coast | Goldcoast | The Gold Coast
+1 Rio de Janeiro | Rio | Rio de Janiero
+1 Barcelona | Barcellona
+1 Cape Town | Capetown
+1 Miami | Miami Beach
+1 San Francisco | San Fran | San Fransisco
+1 Los Angeles | LA | Los Angelas
+1 New York | New York City | NYC
+1 Hong Kong | Hongkong
+1 Singapore | Singapore City
+1 Auckland | Aukland
+1 Darwin | Darwin NT
+1 Hobart
+2+ Wollongong / Gong / The Gong | Newcastle | Cairns | Townsville | Mackay | Sunshine Coast / Maroochydore | Geelong | Fremantle | Bunbury | Albany | Geraldton | Broome | Port Macquarie | Coffs Harbour | Byron Bay | Gladstone | Bundaberg | Hervey Bay | Devonport | Burnie | Port Lincoln | Port Hedland | Esperance | Karratha | Warrnambool | Portland
+2+ Wellington | Christchurch | Dunedin | Napier | Tauranga | Nelson | Gisborne | New Plymouth | Suva | Nadi | Port Moresby | Port Vila | Honolulu | Apia | Nuku'alofa | Noumea
+2+ Tokyo | Osaka | Yokohama | Kobe | Busan | Incheon | Shanghai | Qingdao | Shenzhen | Xiamen | Dalian | Tianjin | Macau | Kaohsiung | Manila | Cebu | Jakarta | Surabaya | Denpasar | Da Nang | Nha Trang | Bangkok | Pattaya | Phuket | Penang / George Town | Colombo | Mumbai / Bombay | Chennai / Madras | Goa / Panaji | Karachi | Dubai | Abu Dhabi | Doha | Muscat | Jeddah | Kuwait City | Manama
+2+ Venice | Naples | Genoa | Nice | Marseille | Cannes | Monaco / Monte Carlo | Lisbon | Porto | Valencia | Malaga | Cadiz | San Sebastian | Bilbao | Palma | Ibiza | Athens / Piraeus | Thessaloniki | Istanbul | Izmir | Antalya | Dubrovnik | Split | Valletta | Palermo | Trieste | Bari | Cagliari | Ajaccio | Tel Aviv | Haifa | Beirut | Alexandria | Tunis | Algiers | Casablanca | Tangier
+2+ Rotterdam | The Hague | Copenhagen | Oslo | Stockholm | Helsinki | Tallinn | Riga | Gdansk | Reykjavik | Bergen | Aberdeen | Edinburgh | Dublin | Cork | Belfast | Liverpool | Brighton | Plymouth | Portsmouth | Southampton | Bristol | Cardiff | Swansea | Blackpool | Hull | Sunderland | Dover | Bournemouth
+2+ Boston | Seattle | San Diego | Vancouver | Victoria | Halifax | Charleston | Savannah | Virginia Beach | Baltimore | Tampa | Galveston | Corpus Christi | Anchorage | Portland Maine | Santa Monica | Long Beach | Havana | Kingston | San Juan | Nassau | Cancun | Acapulco | Tijuana | Panama City | Cartagena | Caracas | Lima / Callao | Valparaiso | Montevideo | Buenos Aires | Salvador | Recife | Fortaleza | Florianopolis | Santos
+2+ Durban | Port Elizabeth / Gqeberha | Mombasa | Dar es Salaam | Zanzibar / Stone Town | Lagos | Accra | Dakar | Abidjan | Luanda | Maputo | Mogadishu | Djibouti | Port Louis | Victoria Seychelles
+2+ Vladivostok | Saint Petersburg / St Petersburg | Odesa / Odessa | Sochi | Murmansk | Kaliningrad
+3+ Mandurah | Rockingham | Ulladulla | Batemans Bay | Eden | Merimbula | Kiama | Gosford | Terrigal | Forster | Ballina | Yamba | Tweed Heads | Caloundra | Noosa | Airlie Beach | Port Douglas | Mission Beach | Bowen | Cooktown | Weipa | Nhulunbuy | Exmouth | Carnarvon | Kalbarri | Dampier | Augusta | Busselton | Dunsborough | Victor Harbor | Whyalla | Port Augusta | Port Pirie | Kingscote | Lorne | Apollo Bay | Torquay | Lakes Entrance | Phillip Island / Cowes | Sorrento | St Helens | Strahan | Stanley
+3+ Nuuk | Tromso / Tromsø | Punta Arenas
+2~ Amsterdam :: It meets the sea through canals and the IJ rather than open beach, but we'll count it.
+6 Longyearbyen :: On Norway's Svalbard islands, Longyearbyen is one of the world's northernmost towns, where the sun stays below the horizon for months in winter.
+6 Ushuaia :: Ushuaia, on Argentina's Beagle Channel, calls itself the southernmost city in the world and is the main port for ships heading to Antarctica.
+x Canberra | Alice Springs | Toowoomba | Ballarat | Bendigo | Dubbo | Orange :: That's an inland town, a long way from the sea.
+x Paris | Madrid | Berlin | Moscow | Vienna | Prague | Budapest | London :: Close, but it's inland, not on the coast.

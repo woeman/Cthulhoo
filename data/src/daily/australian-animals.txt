@@ -1,0 +1,115 @@
+id: australian-animals
+text: Name an animal native to Australia.
+category: nature
+flavor: Even the Australian shallows bite, sting and stare. You should see what lives further down.
+rules: Any animal species or well-known group that is native to Australia (land, sea, air or fresh water). Introduced animals like rabbits and foxes do not count.
+---
+1 Kangaroo | Kangeroo | Kangaroos | Kangaro | Roo | Red kangaroo | Grey kangaroo | Eastern grey kangaroo | Western grey kangaroo
+1 Koala | Koala bear | Kaola | Koalla | Kowala
+1 Wombat | Wombatt | Wombats | Wambat
+1 Emu | Emus | Emue
+1 Platypus | Platipus | Platypuss | Duck-billed platypus | Platapus
+1 Echidna | Ekidna | Echidner | Spiny anteater | Echnida
+1 Kookaburra | Kookaburrah | Kookabura | Cookaburra | Laughing kookaburra
+1 Wallaby | Wallabies | Walaby | Wallabee
+1 Dingo | Dingos | Dingoes | Dingoe
+1 Tasmanian devil | Tassie devil | Tasmanian Devil | Taz | Tazzie devil
+1 Possum | Brushtail possum | Ringtail possum | Common brushtail possum
+1 Cockatoo | Sulphur-crested cockatoo | Cocky | Cockatoos | Cockertoo
+1 Saltwater crocodile | Saltie | Salty | Croc | Crocodile | Estuarine crocodile
+2 Freshwater crocodile | Freshie
+2 Quokka | Quoka | Quokker
+2 Numbat | Numbatt | Banded anteater
+2 Bilby | Bilbie | Greater bilby | Rabbit-eared bandicoot
+2 Quoll | Spotted-tailed quoll | Eastern quoll | Native cat
+2 Bandicoot | Bandycoot
+2 Sugar glider | Sugarglider | Glider
+2 Wallaroo | Euro
+2 Pademelon | Paddymelon
+2 Tree kangaroo
+2 Cassowary | Cassowarry | Casowary
+2 Galah | Gallah
+2 Magpie | Australian magpie | Maggie | Magpies
+2 Lyrebird | Lyre bird | Superb lyrebird
+2 Brolga
+2 Black swan
+2 Rainbow lorikeet | Lorikeet | Lorikeets
+2 Budgerigar | Budgie | Budgies
+2 Ibis | Bin chicken | Australian white ibis | Tip turkey
+2 Tawny frogmouth | Frogmouth
+2 Fairy penguin | Little penguin | Little blue penguin
+2 Rosella | Crimson rosella | Eastern rosella
+2 Wedge-tailed eagle | Wedgie | Wedge-tail eagle | Wedgetail
+2 Willie wagtail | Willy wagtail
+2 Frill-necked lizard | Frilled lizard | Frillneck | Frilled-neck lizard
+2 Thorny devil | Thorny dragon
+2 Blue-tongue lizard | Blue tongue | Bluey | Blue-tongued skink
+2 Goanna | Lace monitor | Perentie
+2 Bearded dragon | Beardie
+2 Eastern brown snake | Brown snake
+2 Inland taipan | Fierce snake | Taipan | Coastal taipan
+2 Tiger snake
+2 Red-bellied black snake
+2 Carpet python | Diamond python | Python
+2 Redback spider | Redback | Red-back
+2 Funnel-web spider | Funnel web | Sydney funnel-web | Funnelweb
+2 Huntsman spider | Huntsman
+2 Box jellyfish | Sea wasp
+2 Blue-ringed octopus | Blue ringed octopus
+2 Green tree frog | White's tree frog | Dumpy frog
+2 Corroboree frog
+2 Dugong | Sea cow
+2 Murray cod
+2 Barramundi | Barra
+2 Flying fox | Fruit bat | Grey-headed flying fox
+2 Weedy seadragon | Leafy seadragon | Sea dragon | Seadragon
+2 Great white shark | White pointer
+2 Australian sea lion
+2 Stonefish
+2 Christmas beetle
+2 Bogong moth
+2 Witchetty grub
+2 Ulysses butterfly
+2 Bull ant | Bull ants | Bulldog ant | Jumper ant | Jack jumper
+3 Hairy-nosed wombat | Northern hairy-nosed wombat
+3 Bettong | Woylie | Burrowing bettong | Brush-tailed bettong
+3 Potoroo
+3+ Kowari | Mulgara | Dunnart | Antechinus | Phascogale | Ningaui | Planigale
+3 Cuscus
+3+ Greater glider | Yellow-bellied glider | Feathertail glider | Squirrel glider | Mahogany glider
+3 Honey possum | Noolbenger
+3 Mountain pygmy possum | Pygmy possum
+3 Leadbeater's possum
+3 Rock wallaby | Yellow-footed rock wallaby | Brush-tailed rock wallaby
+3 Nail-tail wallaby | Bridled nail-tail wallaby
+3 Hare-wallaby | Rufous hare-wallaby | Mala
+3 Musky rat-kangaroo
+3 Spinifex hopping mouse | Hopping mouse
+3 Water rat | Rakali
+3 Ghost bat
+3 Gang-gang cockatoo | Gang-gang
+3 Major Mitchell's cockatoo | Pink cockatoo
+3+ Red-tailed black cockatoo / Black cockatoo | Yellow-tailed black cockatoo | Glossy black cockatoo
+3 Corella | Little corella | Long-billed corella
+3 Bowerbird | Satin bowerbird
+3 Superb fairywren | Blue wren | Fairy wren | Superb fairy-wren
+3 Noisy miner | Miner bird
+3 Butcherbird | Pied butcherbird
+3 Currawong | Pied currawong
+3 Bush stone-curlew | Curlew | Bush thick-knee
+3+ Malleefowl | Brush turkey / Australian brush-turkey / Scrub turkey / Bush turkey
+3+ Night parrot | Orange-bellied parrot | Swift parrot | Ground parrot
+3 Regent honeyeater | Honeyeater
+3 Australian pelican | Pelican
+3 Jabiru | Black-necked stork
+3 Shingleback | Sleepy lizard | Stumpy-tail
+3 Water dragon | Eastern water dragon
+3+ Pig-nosed turtle | Long-necked turtle / Snake-necked turtle | Mary River turtle
+3 Death adder
+3 Lungfish | Queensland lungfish
+3+ Gouldian finch | Zebra finch
+3 Emu-wren
+3 Crimson chat
+6 Kultarr :: A mouse-sized marsupial of inland Australia that bounds along on its long back legs, a little like a tiny kangaroo. It hunts insects at night.
+x Rabbit | Fox | Camel | Cane toad | Cat | Feral cat | Deer | Carp | Brumby | Starling | Indian myna :: Introduced by people, not native. They are here, but they did not start here.
+x Kiwi :: Wrong side of the Tasman. That is New Zealand's bird.

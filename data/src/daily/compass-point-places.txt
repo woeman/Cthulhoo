@@ -1,0 +1,74 @@
+id: compass-point-places
+text: Name a real place with North, South, East or West in its name.
+category: geography
+flavor: Every compass down here spins. Still, the old names point the way: up, down, sunrise, sunset.
+rules: Any real country, state, region, city, suburb, sea or landmark whose name includes North, South, East or West (or Northern, Southern, Eastern, Western).
+---
+1 South Africa | Sth Africa | South Afrika
+1 North Korea | Nth Korea
+1 South Korea | Sth Korea
+1 Western Australia | WA | West Australia | Western Austraila
+1 South Australia | SA | Sth Australia
+1 Northern Territory | NT | Northern Territories | Nothern Territory
+1 North Pole | The North Pole | Nth Pole
+1 South Pole | The South Pole | Sth Pole
+1 North America | Nth America
+1 South America | Sth America
+2 North Island | North Island NZ
+2 South Island | South Island NZ
+2 Northern Ireland | N Ireland | Norn Iron
+2 South Sudan
+2 East Timor | Timor-Leste | Timor Leste
+2 North Macedonia
+2 West Virginia
+2 North Carolina
+2 South Carolina
+2 North Dakota
+2 South Dakota
+2 West Indies | The West Indies
+2+ East Africa | West Africa | North Africa | Southern Africa
+2+ Eastern Europe | Western Europe | Northern Europe | Southern Europe
+2+ Middle East | Far East
+2+ South China Sea | East China Sea
+2 North Sea
+2+ South Pacific | North Pacific | South Atlantic | North Atlantic | Southern Ocean
+2+ North Sydney | West Ryde | North Ryde | East Ryde
+3+ South Hurstville | West Pennant Hills | North Parramatta | North Bondi | North Strathfield | North Epping | North Rocks | Westleigh | Westmead
+2+ North Melbourne | South Melbourne | East Melbourne | West Melbourne | South Yarra | Southbank / South Bank
+3+ North Adelaide | West Lakes
+2+ South Brisbane | West End / Brisbane West End | East Brisbane
+2+ West Perth | East Perth | North Perth | South Perth
+3+ North Hobart | West Hobart | South Hobart
+2+ Southern Highlands | Southern Tablelands | North Coast | South Coast | Mid North Coast | Far North Queensland / FNQ | Northern Rivers | Western Sydney | West Coast
+2+ North Shore | Northern Beaches | Eastern Suburbs | Inner West
+2+ East London | West London | North London | South London | East End | West End of London
+3+ West Midlands | East Midlands | North Yorkshire | South Yorkshire | West Yorkshire | East Sussex | West Sussex | North East England | South West England | East Anglia
+3+ West Bengal | Western Cape | Eastern Cape | Northern Cape | North West Province
+3+ North Shields | South Shields | West Bromwich | Westminster | Southampton | Southend / Southend-on-Sea | Northampton
+3+ South Georgia | South Sandwich Islands | South Orkney | South Shetland Islands
+2+ East Coast | West Coast USA / West Coast of America | Eastern Seaboard | Pacific Northwest | Midwest | Southwest | Deep South
+3+ West Point | Key West | West Palm Beach | South Beach | North Miami | East Village | West Village | South Bronx | Upper East Side | Upper West Side
+3+ West Wyalong | North Haven | Southport
+2+ Westminster Abbey | Westminster Bridge
+3+ Western Ghats | Eastern Ghats
+2 Western Sahara
+3+ Southern Alps | Northern Alps | South Downs | North Downs | North York Moors
+2+ Eastern Hemisphere | Western Hemisphere | Northern Hemisphere | Southern Hemisphere
+2+ East Germany | West Germany | North Vietnam | South Vietnam | North Yemen | South Yemen
+3+ South Ossetia | North Ossetia | South Tyrol | North Rhine-Westphalia | Westphalia
+3+ South Kensington | North Finchley | West Ham | East Ham | West Hampstead
+3+ East Kimberley | West Kimberley | North West Cape | North West Shelf | Northwest Territories / NWT
+3+ Southern Tasmania | Northern Rivers NSW | South West Rocks | West Gosford | East Gosford | North Gosford
+3+ West Papua | West Java | East Java | West Kalimantan | East Kalimantan | West Sumatra | North Sumatra | South Sulawesi | North Sulawesi
+3+ Westport | Westland | Northland | Southland | South Canterbury
+3+ North Uist | South Uist | South Ronaldsay | North Berwick | East Kilbride | West Lothian | East Lothian
+3+ Westernport / Western Port | West Gippsland | East Gippsland | South Gippsland | North East Victoria
+3+ West Wollongong | North Wollongong | North Wyong | South Coogee | North Curl Curl | North Narrabeen | South Penrith | North Nowra | West Kempsey | South West Sydney
+3+ East River | West Bay | South Platte River | North Platte | South Bend | West Lafayette | East Lansing
+3+ Southwark | Southall | Northolt | Westcliff | Eastbourne | Weston-super-Mare
+3+ North Cape / Nordkapp | South Cape | West Cape | East Cape
+3+ South Stradbroke Island / South Straddie | North Stradbroke Island / Straddie / North Straddie | West Island | East Point
+6 South West Cape | Southwest Cape :: South West Cape on Stewart Island is the southernmost point of New Zealand's three main islands.
+6 Northwest Angle :: The Northwest Angle is a scrap of Minnesota you can reach by land only by crossing Canada, the only US spot north of the 49th parallel outside Alaska.
+x North | South | East | West :: Just the direction on its own doesn't make a place. Name a real place.
+x Narnia | Westeros :: That's a made-up land. We need a real place.

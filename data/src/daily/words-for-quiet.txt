@@ -1,0 +1,66 @@
+id: words-for-quiet
+text: Name a word that means "quiet".
+category: language
+flavor: No engines, no gulls, no wind. Only your own breathing, and something else breathing back.
+rules: Any English adjective or set phrase that means quiet, about sound, places or people.
+---
+1 Silent | Silant | Silient | Silen
+1 Hushed | Husht | Hush
+1 Peaceful | Peacefull | Peacful
+1 Calm | Calmm | Carm
+1 Still | Stil
+1 Soft | Softly
+1 Muted | Mute | Mewted
+1 Noiseless | Noisless | Noisesless
+1 Soundless | Soundles
+1 Tranquil | Tranquill | Trankwil | Tranquille
+2 Low | Low-pitched
+2 Faint | Feint
+2 Whispered | Whispery | Whispering | Whisper-quiet
+2 Muffled | Mufled
+2 Gentle | Gentel
+2 Serene | Sereen | Serine
+2 Restful | Restfull
+2 Placid | Plasid
+2 Shy | Timid | Bashful
+2 Reserved | Reserv'd
+2 Introverted | Introvert | Introverted type
+2 Withdrawn
+2 Quiet as a mouse | Quiet as a church mouse | Mousy | Mousey
+2 Tight-lipped | Tight lipped | Close-lipped
+2 Speechless
+2 Wordless
+2 Dumbstruck | Lost for words
+2 Taciturn | Tacitern | Tacaturn
+2 Reticent | Reticient
+2 Uncommunicative
+2 Mum | Keep mum | Schtum | Shtum | Stumm
+2 Zipped | Lips zipped | Zip it
+2 Quiet as the grave | Deathly quiet | Deathly silent | Dead quiet
+2 Pin-drop | Pin drop | You could hear a pin drop
+2 Undisturbed | Unbothered
+2 Sleepy | Sleepy town
+2 Secluded | Isolated | Remote
+2 Lonely | Deserted | Empty
+2 Inaudible | Inaudable | Unheard
+2 Subdued | Subdude
+2 Sedate
+2 Low-key | Low key
+2 Hush-hush | Hush hush
+3 Quiescent
+3 Becalmed
+3 Unspoken | Unvoiced | Tacit
+3 Sotto voce
+3 Pianissimo | Piano
+3 Muzzled | Gagged | Silenced
+3 Dormant | Inactive
+3 Unobtrusive
+3 Unruffled | Halcyon
+3 Laconic
+3 Untroubled
+3 Retiring
+3 Close | Closemouthed | Close-mouthed
+4 Susurrous | Susurrant
+6 Aphonic :: A real medical word for having no voice at all, from Greek "a-" (without) and "phone" (sound or voice).
+x Loud | Noisy | Rowdy | Booming :: Opposites. The deep prefers the other end of the dial.
+x Library | Night | Shh | Shhh :: A quiet place, a quiet time or a sound for asking for it, not a word that means it.

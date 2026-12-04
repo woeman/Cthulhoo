@@ -1,0 +1,83 @@
+id: things-at-a-bookshop
+text: Name something you can find or buy at a bookshop.
+category: misc
+flavor: Quiet aisles, a bell on the door, and a shelf at the back that nobody remembers stocking. Browse slowly.
+rules: Anything sold in a typical bookshop, any section or kind of book, or anything you would see or find there.
+---
+1 Books | Book | Bookes
+1 Novels | Novel | Fiction | Paperbacks | Paperback | Hardcover | Hardcovers | Hardback | Hardbacks
+1 Magazines | Magazine | Mags | Magazeens
+1 Cookbooks | Cookbook | Cook books | Recipe books | Recipe book | Cooking books
+1 Bookmarks | Bookmark | Book mark | Book marks
+1 Comics | Comic | Comic books | Graphic novels | Graphic novel | Manga
+1 Children's books | Childrens books | Kids books | Kids' books | Picture books | Picture book | Board books
+1 Cards | Greeting cards | Birthday cards | Greeting card | Gift cards | Gift card | Book voucher | Gift voucher
+2 Shelves | Shelf | Bookshelves | Bookcases | Displays | Display tables
+2 Maps | Map | Atlas | Atlases | Street directory | Road atlas
+2 Dictionaries | Dictionary | Thesaurus | Thesauruses
+2 Diaries | Diary | Planners | Planner | Journals | Journal | Notebooks | Notebook
+2 Calendars | Calendar
+2 Puzzles | Jigsaw puzzles | Jigsaws | Jigsaw | Puzzle books | Crosswords | Crossword books | Sudoku books
+2 Wrapping paper | Gift wrapping | Gift wrap | Wrapping
+2 Pens | Pen | Pencils | Stationery | Stationary
+2 Cashier | Counter | Checkout | Till | Register | Bookseller | Booksellers | Shop assistant | Staff
+2 Biographies | Biography | Autobiographies | Autobiography | Memoirs | Memoir
+2 Textbooks | Textbook | Study guides | School books | Study notes
+2 Travel guides | Travel guide | Guidebooks | Guidebook | Lonely Planet | Travel books
+2 Bestsellers | Bestseller | Best sellers | Top 10 | Bestseller list | New releases | New release
+2 Audiobooks | Audiobook | Audio books | E-readers | Ereader | Kindle
+2 Posters | Poster | Art prints | Prints
+2 Games | Board games | Board game | Card games | Toys | Educational toys
+2 Colouring books | Colouring-in books | Coloring books | Adult colouring books | Activity books | Sticker books
+2 Poetry | Poems | Poetry books
+2 History books | History section | History
+2 Science fiction | Sci-fi | Scifi | Fantasy | Crime | Thrillers | Mysteries | Romance | Horror | Young adult | YA
+2 Self-help books | Self help | Self-help | Self improvement
+2 Gift section | Gifts | Gift shop | Gift items
+2 Book club | Book clubs | Book club picks | Staff picks | Staff recommendations | Recommendations
+2 Author signing | Book signing | Signed copies | Signed books | Authors | Author talk | Book launch
+2 Reading glasses | Glasses
+2 Book bags | Tote bags | Tote bag | Bags | Paper bags
+2 Sale table | Bargain bin | Remainders | Sale books | Discount books
+2 Mugs | Mug | Coffee mug
+3 Reading nook | Armchair | Comfy chair | Couch | Bean bag | Beanbag
+3 Cafe | Coffee | Coffee shop
+3 Story time | Storytime | Reading corner | Kids corner
+3 Cat | Bookshop cat | Shop cat
+3 Second-hand books | Secondhand books | Used books | Rare books | First editions | First edition | Antique books
+3 Classics | Classic novels | Penguin Classics
+3 Art books | Coffee table books | Coffee-table books | Photography books
+3 Encyclopaedias | Encyclopedias | Encyclopedia | Encyclopaedia | Almanac
+3 Language books | Phrasebooks | Phrasebook
+3 Gardening books | Craft books | DIY books | Hobby books
+3 Sports books | Sport section
+3 Nature books | Animal books | Field guides | Bird guide
+3 Joke books | Humour | Humor | Funny books
+3 Plays | Scripts | Play scripts | Drama
+3 Book covers | Book jackets | Dust jackets | Dust jacket
+3 Book lights | Booklight | Reading light | Book light
+3 Book ends | Bookends | Book end
+3 Literary magazines | Newspapers | Newspaper
+3 Chapter books | Early readers | Readers
+3 Order desk | Special orders | Customer orders | Book orders | Ordering service
+3 Pre-orders | Preorders | Pre-order
+3 Loyalty card | Rewards card | Members card
+3 Sections | Genres | Categories | Signs | Section signs
+3 Ladder | Step ladder | Library ladder
+3 Stickers | Sticker
+3 Tarot cards | Astrology books
+3 Plush toys | Soft toys | Stuffed toys
+3 Candles | Candle | Book candles
+3 Socks | Book socks | Book sleeve | Book sleeves
+3 Gift boxes | Gift box | Gift sets
+4 Quiz books | Trivia books | Fact books | Record books | Guinness World Records
+4 Cookery section | Business books | Finance books | Philosophy | Psychology books | Religion section
+4 Music books | Sheet music | Song books | Songbooks
+4 Pop-up books | Pop up books | Lift-the-flap books
+4 Advance copies | Proofs | Advance reader copies | ARCs
+4 Shelf talkers | Shelf-talkers | Handwritten reviews
+4 Book tokens
+4 Reading challenge | Reading log
+4 Book tote | Literary merchandise | Bookish merch
+6 Endcap :: A bookseller's name for the display at the end of an aisle, the most valuable spot in the shop, where publishers often pay for their books to appear.
+x Library | Librarian | Borrowing | Library card | Overdue :: That's the library, where you borrow. At a bookshop you buy.

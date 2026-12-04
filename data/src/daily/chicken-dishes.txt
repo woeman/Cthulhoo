@@ -1,0 +1,102 @@
+id: chicken-dishes
+text: Name a dish made with chicken.
+category: food
+flavor: Even down here the menu has chicken on it. Nobody asks where the kitchen gets it.
+rules: Any dish from any cuisine where chicken is a main ingredient, by its usual name.
+---
+1 Roast chicken | Roast chook | Roast | Rotisserie chicken | Barbecue chicken | BBQ chicken | Charcoal chicken | Chook
+1 Chicken nuggets | Nuggets | Nuggs | Chicken nuggies | McNuggets | Chicken tenders | Tenders | Chicken strips | Chicken fingers
+1 Chicken schnitzel | Schnitzel | Schnitty | Chicken schnitty | Snitzel | Chicken shnitzel
+1 Chicken parmigiana | Parmi | Parma | Chicken parma | Chicken parmi | Chicken parm | Parmy | Chicken parmesan
+1 Butter chicken | Murgh makhani | Butter chiken
+1 Fried chicken | KFC | Southern fried chicken | Popcorn chicken | Korean fried chicken
+1 Chicken wings | Wings | Buffalo wings | Hot wings | Chicken wingettes
+1 Chicken soup | Chicken noodle soup | Chicken and corn soup | Chicken and sweetcorn soup
+1 Chicken curry | Curry chicken | Chicken korma | Korma
+1 Chicken burger | McChicken | Zinger | Zinger burger | Chicken burgers
+2 Chicken tikka masala | Tikka masala | Chicken tikka | Tikka
+2 Tandoori chicken | Tandoori
+2 Chicken satay | Satay chicken | Satay | Sate
+2 Teriyaki chicken | Chicken teriyaki | Teriyaki
+2 Chicken katsu | Katsu | Katsu curry | Chicken katsu curry
+2 Karaage | Chicken karaage | Japanese fried chicken
+2 Yakitori
+2 Chicken Kiev | Chicken Kyiv | Kiev | Kyiv
+2 Chicken cordon bleu | Cordon bleu
+2 Chicken pot pie | Chicken pie | Chicken and leek pie | Chicken and mushroom pie
+2 Chicken caesar salad | Caesar salad | Chicken salad
+2 Chicken wrap | Chicken wraps | Chicken tortilla
+2 Chicken fajitas | Fajitas | Chicken tacos | Chicken burrito | Chicken quesadilla | Chicken enchiladas
+2 Chicken stir-fry | Chicken stir fry | Stir-fry chicken
+2 Sweet and sour chicken | Lemon chicken | Honey chicken | Orange chicken | General Tso's chicken | General Tsos chicken
+2 Kung pao chicken | Kung pow chicken | Gong bao chicken
+2 Chicken chow mein | Chow mein | Chicken lo mein
+2 Chicken fried rice | Fried rice
+2 Chicken laksa | Laksa
+2 Pho ga | Chicken pho | Phở gà
+2 Green curry | Thai green curry | Green chicken curry | Red curry | Massaman chicken | Panang chicken
+2 Pad Thai | Chicken pad Thai | Phad Thai
+2 Chicken cashew | Cashew chicken
+2 Hainanese chicken rice | Chicken rice | Hainan chicken
+2 Chicken biryani | Biryani | Biriyani
+2 Chicken tagine | Tagine
+2 Chicken cacciatore | Cacciatore | Cacciatora
+2 Chicken alfredo | Fettuccine alfredo
+2 Chicken carbonara | Chicken pasta | Creamy chicken pasta | Chicken and mushroom pasta
+2 Chicken risotto | Risotto
+2 Coq au vin
+2 Chicken casserole | Chicken stew | Chicken hotpot
+2 Chicken and dumplings | Chicken dumplings
+2 Chicken kebab | Chicken skewers | Chicken souvlaki | Chicken gyros | Chicken shawarma | Shish taouk
+2 Chicken pizza | BBQ chicken pizza
+2 Chicken sandwich | Chicken roll | Chicken and mayo | Chicken mayo | Coronation chicken
+2 Chicken and chips | Chicken with chips
+2 Chicken sausage rolls | Chicken sausages
+2 Chicken drumsticks | Drumsticks | Drummies
+2 Chicken thighs | Chicken breast | Grilled chicken | Lemon pepper chicken | Peri-peri chicken | Peri peri | Piri piri | Nando's | Nandos
+2 Jerk chicken | Jamaican jerk chicken
+2 Chicken adobo | Adobo
+2 Chicken tinola | Tinola
+2 Chicken rendang | Rendang
+2 Ayam goreng | Ayam penyet
+2 Nasi goreng ayam | Nasi goreng
+2 Soto ayam
+2 Chicken congee | Congee | Jook
+2 Chicken and waffles | Chicken waffles
+2 Chicken à la king | Chicken a la king
+2 Chicken marsala | Marsala chicken
+2 Chicken piccata | Piccata
+3 Chicken Marbella
+3 Chicken Divan
+3 Chicken tetrazzini
+3 Chicken francese
+3 Chicken Maryland
+3 Jollof rice with chicken | Jollof chicken
+3 Doro wat | Doro wot
+3 Chicken yassa | Yassa
+3 Chicken mole | Mole poblano
+3 Pollo a la brasa | Peruvian chicken
+3 Arroz con pollo
+3 Chicken paprikash | Paprikash
+3 Cock-a-leekie | Cockaleekie
+3 Samgyetang | Ginseng chicken soup
+3 Dakgalbi | Dak galbi
+3 Yangnyeom chicken
+3 Oyakodon
+3 Tsukune
+3 Chicken 65
+3 Chicken Manchurian | Chilli chicken
+3 Chicken chasseur | Chasseur
+3 Chicken fricassee | Fricassee | Fricassée
+3 Chicken liver pâté | Chicken liver pate | Pâté | Pate
+3 Chicken mandi | Mandi
+3 Chicken machboos | Machboos | Kabsa | Chicken kabsa
+3 Musakhan
+3 Maqluba | Maqlooba
+3 Chicken bastilla | Pastilla | B'stilla
+3 Chicken gumbo | Gumbo
+3 Jambalaya
+3 Sopa de pollo | Caldo de pollo
+6 Turducken :: A boned chicken stuffed inside a boned duck stuffed inside a boned turkey, then roasted. It is a famous party dish from Louisiana.
+x Turkey | Duck | Quail | Egg | Eggs | Omelette :: A different bird or no meat at all. We asked for chicken.
+x Chicken-fried steak | Chicken fried steak :: Despite the name, that is beef, crumbed and fried the way you would fry a chook.

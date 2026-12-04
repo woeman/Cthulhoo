@@ -1,0 +1,80 @@
+id: food-court
+text: Name a food you can buy at a shopping centre food court.
+category: food
+flavor: Every table is taken and every tray is sticky. Something below the floor is waiting for its number.
+rules: Any meal, snack or drink commonly sold at a shopping centre food court, by its everyday name.
+---
+1 Burgers | Burger | Hamburger | Hamburgers | Cheeseburger | Beef burger | Chicken burger | Bergers
+1 Sushi | Sushi rolls | Sushi roll | Hand rolls | Sushie | Susi
+1 Hot chips | Chips | Fries | French fries | Frys | Wedges | Potato wedges
+1 Pizza | Pizzas | Pizza slice | Piza | Pitza | Slice of pizza
+1 Kebab | Kebabs | Kebap | Doner kebab | Doner | Yiros | Gyros | Souvlaki | Shawarma | HSP | Halal snack pack | Kebob
+1 Fried rice | Rice | Noodles | Chinese food | Chinese | Combination fried rice | Fried noodles | Chow mein
+1 Fried chicken | Chicken | Chicken nuggets | Nuggets | Chicken tenders | Chicken wings | Wings | Popcorn chicken | KFC
+1 Sandwiches | Sandwich | Subs | Sub | Subway | Wraps | Wrap | Toastie | Toasted sandwich | Sandwhich
+1 Coffee | Coffees | Latte | Cappuccino | Flat white | Iced coffee | Long black | Mocha
+1 Bubble tea | Boba | Boba tea | Pearl milk tea | Bubbletea | Milk tea
+2 Dumplings | Dumpling | Dim sum | Dim sims | Dim sim | Gyoza | Bao | Bao buns | Steamed buns | Pork buns | Xiao long bao
+2 Laksa | Laksa soup | Curry laksa
+2 Pho | Pho soup | Vietnamese noodle soup | Banh mi | Bánh mì | Vietnamese roll | Pork roll
+2 Ramen | Ramen noodles | Udon | Soba | Noodle soup | Noodle bowl
+2 Pad Thai | Pad thai | Thai food | Thai | Green curry | Red curry | Massaman curry
+2 Curry | Curries | Butter chicken | Indian food | Indian | Naan | Naan bread | Biryani | Tikka masala | Samosas | Samosa
+2 Teriyaki chicken | Teriyaki | Chicken teriyaki | Teriyaki bowl | Japanese food | Bento | Bento box | Katsu | Chicken katsu | Katsu curry
+2 Salad | Salads | Salad bowl | Poke bowl | Poke | Poké | Burrito bowl | Grain bowl | Buddha bowl
+2 Burritos | Burrito | Tacos | Taco | Nachos | Quesadilla | Quesadillas | Mexican food | Mexican | Guzman y Gomez | Zambrero
+2 Smoothie | Smoothies | Juice | Juices | Fresh juice | Orange juice | Boost Juice | Acai bowl | Açaí bowl
+2 Ice cream | Ice-cream | Gelato | Frozen yoghurt | Frozen yogurt | Froyo | Sundae | Soft serve | McFlurry
+2 Donuts | Doughnuts | Donut | Doughnut | Cinnamon donuts | Hot jam donuts
+2 Pretzels | Pretzel | Cinnamon scroll | Cinnamon scrolls | Cinnamon roll | Cinnamon rolls | Hot pretzel
+2 Fish and chips | Fish & chips | Fish | Battered fish | Calamari | Fish burger | Prawns | Fish n chips
+2 Pies | Pie | Meat pie | Sausage roll | Sausage rolls | Pasties | Pastie | Pasty
+2 Hot dog | Hot dogs | Corn dog | Corn dogs | Dagwood dog | Pluto pup
+2 Soft drink | Soft drinks | Fizzy drink | Coke | Soda | Lemonade | Can of drink | Slushie | Frozen Coke
+2 Milkshake | Milkshakes | Milk shake | Thickshake | Thick shake | Shake | Frappe | Frappé
+2 Chicken schnitzel | Schnitzel | Schnitty | Chicken parma | Parma | Parmy | Chicken parmigiana
+2 Roast | Roast dinner | Roast meat | Carvery | Roast pork | Roast beef | Roast chicken | Charcoal chicken | Chicken and chips | Rotisserie chicken
+2 Pasta | Spaghetti | Lasagne | Lasagna | Carbonara | Bolognese | Spag bol | Gnocchi
+2 Muffins | Muffin | Cakes | Cake | Slice | Slices | Brownies | Brownie | Cookies | Cookie | Croissant | Croissants
+2 Crepes | Crêpes | Crepe | Pancakes | Pancake | Waffles | Waffle
+2 Hot chocolate | Hot choc | Chai latte | Chai | Tea | Matcha latte | Matcha
+2 Korean fried chicken | Korean chicken | Korean food | Bibimbap | Bulgogi | Tteokbokki | Korean BBQ
+2 Turkish food | Gozleme | Gözleme | Turkish pide | Pide | Falafel | Falafel wrap | Hummus | Lebanese food
+2 Rice paper rolls | Rice paper roll | Spring rolls | Spring roll | Fresh rolls
+2 Satay | Satay chicken | Chicken satay | Nasi goreng | Mee goreng | Malaysian food | Indonesian food | Roti | Roti canai
+2 Hainanese chicken rice | Chicken rice | Hainan chicken | Roast duck | Roast duck rice | BBQ pork | Char siu
+2 Chicken wrap | Wrap meal | Caesar wrap | Chicken Caesar | Caesar salad
+2 Meal deal | Combo | Combo meal | Value meal | Happy Meal | Kids meal
+2 Sausage | Sausages | Bratwurst | Sausage in bread
+2 Vegan food | Vegan burger | Vegetarian | Veggie burger | Plant-based burger
+2 Sweet potato fries | Loaded fries | Cheesy fries | Gravy chips | Chips and gravy | Potato cakes | Potato scallops
+2 Pork belly | Crispy pork | Pork ribs | Ribs | BBQ ribs | Pulled pork
+2 Steak | Steak sandwich | Steak and chips | Steak roll
+2 Soup | Soups | Pumpkin soup | Chicken soup | Wonton soup | Wontons | Wonton
+2 Toasted cheese | Cheese toastie | Ham and cheese toastie | Jaffle | Jaffles
+3 Mongolian beef | Beef and black bean | Sweet and sour pork | Lemon chicken | Honey chicken | Sweet and sour chicken | Combination short soup
+3 Takoyaki | Okonomiyaki | Onigiri | Rice ball | Rice balls | Inari | Karaage | Chicken karaage
+3 Hokkien noodles | Singapore noodles | Char kway teow | Char kuey teow | Hokkien mee | Mee goreng noodles
+3 Butter chicken pie | Party pies | Chunky pie | Pepper steak pie | Chicken and mushroom pie
+3 Japanese crepes | Taiyaki | Mochi | Mochi ice cream | Bingsu | Shaved ice | Snow ice
+3 Churros | Churro | Churros con chocolate | Spanish doughnuts
+3 Croffle | Croffles | Cronut | Cronuts | Macarons | Macaron | Macaroons
+3 Fairy floss | Cotton candy | Popcorn | Caramel popcorn | Candy apple | Toffee apple
+3 Lollies | Pick and mix | Pick 'n' mix | Chocolate | Chocolates | Fudge
+3 Corn on the cob | Corn cup | Corn | Mexican street corn | Elote
+3 Gelato cone | Ice cream cone | Cone | Waffle cone
+3 Kombucha | Iced tea | Cold brew | Iced latte | Affogato
+3 Sushi train | Sashimi | Salmon sashimi | Nigiri | Maki
+3 Paella | Risotto | Arancini | Arancini balls
+3 Baked potato | Jacket potato | Loaded potato | Potato bake
+3 Greek salad | Tabouli | Tabbouleh | Fattoush | Coleslaw
+3 Chicken burrito | Fish tacos | Fish taco | Enchiladas | Enchilada
+3 Cheesecake | Tiramisu | Banana bread | Carrot cake
+3 Bagels | Bagel | Bagel with cream cheese
+3 Pork and chive dumplings | Pan-fried dumplings | Potstickers | Siu mai | Shumai | Har gow
+3 Teppanyaki | Hibachi | Yakitori | Chicken skewers | Skewers
+4 Kaya toast | Kopi | Teh tarik
+4 Arepas | Empanadas | Empanada
+4 Pierogi | Pelmeni
+6 Lor bak | Loh bak | Ngoh hiang :: A Penang and Singapore hawker favourite: five-spice pork rolled in thin beancurd skin and deep-fried until crisp.
+x Tray | Table | Fork | Napkin | Serviette :: You find them at a food court, but you can't eat them!

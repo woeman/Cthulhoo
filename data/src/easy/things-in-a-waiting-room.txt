@@ -1,0 +1,81 @@
+id: things-in-a-waiting-room
+text: Name something you might find in a waiting room.
+category: misc
+flavor: The magazines are from 1987 and the fish tank is very quiet. Your name will be called. Eventually.
+rules: Anything you commonly see in the waiting room of a doctor, dentist, vet, hospital or office.
+---
+1 Chairs | Chair | Seats | Seat | Seating | Chares | Couch | Sofa | Bench
+1 Magazines | Magazine | Old magazines | Mags | Magazeens | Magasines
+1 Fish tank | Aquarium | Fish | Goldfish | Fish tank with fish | Fishtank
+1 Reception | Receptionist | Front desk | Reception desk | Counter | Recepshunist | Receptonist
+1 Toys | Toy | Kids toys | Toy box | Play area | Kids corner | Blocks
+1 TV | Television | Telly | Screen | TV screen | Tele
+1 Clock | Clocks | Wall clock | Klock
+1 Posters | Poster | Health posters | Signs | Notices | Pictures | Paintings | Artwork
+1 Water cooler | Water | Water dispenser | Water fountain | Bubbler | Water jug | Cups
+1 Patients | Patient | People | Other patients | Sick people | People waiting | Kids | Babies
+2 Books | Book | Picture books | Kids books | Children's books
+2 Brochures | Brochure | Pamphlets | Pamphlet | Leaflets | Leaflet | Flyers | Information sheets
+2 Plants | Plant | Pot plant | Pot plants | Fake plant | Fake plants | Fake flowers | Flowers
+2 Hand sanitiser | Hand sanitizer | Sanitiser | Sanitizer | Hand gel
+2 Tissues | Tissue | Box of tissues | Kleenex
+2 Coffee table | Table | Tables | Side table
+2 Forms | Form | Clipboard | Clipboards | Paperwork | Patient forms | Pen | Pens | Pen on a chain
+2 Bin | Bins | Rubbish bin
+2 Masks | Face masks | Mask | Mask box
+2 Coffee machine | Coffee | Tea | Tea and coffee | Hot drinks | Vending machine | Snack machine
+2 Radio | Music | Background music | Soft music | Speakers
+2 Number system | Ticket machine | Take a number | Number display | Queue number | Queue screen
+2 Door | Doors | Automatic doors | Sliding doors
+2 Window | Windows | Blinds
+2 Rug | Carpet | Mat | Lino | Tiles | Floor
+2 Lights | Light | Lamp | Lamps
+2 Fan | Fans | Air conditioner | Aircon | Heater
+2 Phone | Phones | Mobile phones | Telephone | Ringing phone
+2 Doctor | Doctors | Nurse | Nurses | Dentist | Vet | Staff
+2 Pets | Dogs | Dog | Cats | Cat | Cat carrier | Pet carrier | Leash | Lead
+2 Toilet | Toilets | Bathroom | Restroom | Baby change | Baby change room
+2 Wheelchair | Wheelchairs | Walking frame | Walker | Crutches | Walking stick
+2 Pram | Prams | Stroller | Strollers | Pram parking
+2 Payment machine | EFTPOS machine | Eftpos machine | Card machine | Payment terminal | Card reader
+2 Computer | Computers | Check-in kiosk | Self check-in | Kiosk | Tablet | iPad
+2 Newspaper | Newspapers | Paper
+2 Puzzles | Puzzle | Jigsaw | Crossword | Colouring in | Colouring sheets | Crayons
+2 Wifi sign | WiFi password | Wi-Fi | Wifi | Charging station | Phone charger | Power point
+2 Fire extinguisher | Fire exit sign | Exit sign | Emergency exit
+2 Coat rack | Coat hooks | Hat stand | Umbrella stand
+2 Notice board | Noticeboard | Corkboard | Bulletin board
+2 Mints | Lollies | Lolly jar | Lollipops | Stickers | Sticker jar
+2 Scales | Weighing scales | Blood pressure machine
+2 Bell | Desk bell | Service bell | Buzzer
+2 Disinfectant wipes | Wipes | Cleaning wipes
+2 Suggestion box | Feedback form | Complaints form | Comment cards
+2 Business cards | Appointment cards | Reminder cards
+3 Pet food | Pet shop items | Leads for sale | Dog treats | Flea treatment | Worming tablets
+3 Toothbrushes | Free toothbrush | Tooth model | Teeth model | Giant toothbrush
+3 Hearing loop sign | Interpreter sign | Translation services sign
+3 Skeleton | Model skeleton | Anatomy chart | Body chart | Eye chart | Eye test chart
+3 Pharmacy | Chemist | Medicine | Medicines | First aid kit | First aid
+3 Security guard | Guard | Security camera | CCTV
+3 Patient list | Sign-in sheet | Sign in sheet | Visitor book
+3 Price list | Fee schedule | Fees sign | Price board
+3 Air freshener | Diffuser | Reed diffuser | Candles
+3 Mirror | Mirrors
+3 Photo of staff | Staff photos | Doctor certificates | Certificates | Diplomas | Degrees on the wall
+3 Bunting | Christmas tree | Decorations | Seasonal decorations | Balloons
+3 Thermometer | Temperature check | Temperature scanner
+3 Glasses display | Frames | Spectacle frames | Sunglasses | Contact lens solution
+3 Hair products | Shampoo for sale | Products for sale | Retail shelf | Display cabinet | Display shelf
+3 Waiting list | Wait time sign | Wait time | Estimated wait | Queue
+3 Fridge | Water bottles | Juice | Snacks
+3 Free samples | Samples | Toothpaste samples
+3 Stairs | Ramp | Lift | Elevator
+3 Window seat | Booth | Couches
+3 Baby scales | Change table | Change mat
+3 Box of gloves | Gloves | Gowns
+4 Bead maze | Roller coaster toy | Wire maze toy | Bead frame
+4 Ticket roll | Deli ticket dispenser
+4 Sharps container | Specimen jars | Urine sample jars
+4 Defibrillator | AED
+6 Triage desk | Triage | Triage nurse :: In a hospital emergency waiting room, the triage nurse decides who is seen first by how unwell they are, not by who arrived first.
+x Operating table | Operating theatre | X-ray machine | Dentist's chair | Dentist chair :: That's through the door, in the room you're waiting to go into.

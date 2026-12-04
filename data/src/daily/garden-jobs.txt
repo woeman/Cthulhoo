@@ -1,0 +1,81 @@
+id: garden-jobs
+text: Name a job you might do in the garden.
+category: misc
+flavor: Something keeps digging up the seabed garden at night. You keep planting. It keeps digging.
+rules: Any gardening task or yard job, by its everyday name.
+---
+1 Mowing | Mow the lawn | Mowing the lawn | Mow | Lawn mowing | Cut the grass | Cutting the grass | Mowin
+1 Weeding | Pull weeds | Pulling weeds | Weed | Weed the garden | Weeding the garden | Weedin
+1 Watering | Water the plants | Watering the plants | Water the garden | Watering the garden | Hosing | Hose the garden
+1 Planting | Plant | Plant seeds | Planting seeds | Sowing | Sow seeds | Sowing seeds | Plant trees | Planting trees
+1 Pruning | Prune | Prune the roses | Pruning roses | Cutting back | Cut back
+1 Raking | Rake leaves | Raking leaves | Rake | Rake the leaves
+1 Digging | Dig | Dig a hole | Digging holes | Dig the garden
+1 Trimming | Trim the hedge | Hedge trimming | Trimming the hedge | Hedging | Clip the hedge | Clipping
+1 Mulching | Mulch | Spread mulch | Spreading mulch | Mulch the garden
+1 Fertilising | Fertilizing | Fertilise | Fertilize | Feeding | Feed the plants | Feed the lawn | Fertilizer | Fertiliser | Manure | Spreading manure
+2 Composting | Compost | Turn the compost | Turning the compost | Make compost
+2 Edging | Edge the lawn | Whipper snipping | Whipper-snipping | Whipper snipper | Line trimming | Strimming | Weed eating | Weed whacking | Brush cutting
+2 Sweeping | Sweep the path | Sweep the leaves | Sweeping the path
+2 Leaf blowing | Blowing leaves | Blow the leaves | Leaf blower | Blower vac
+2 Repotting | Re-potting | Repot | Potting | Pot up | Potting up
+2 Harvesting | Harvest | Picking | Pick fruit | Picking vegetables | Pick vegetables | Pick veggies | Picking tomatoes | Pick herbs
+2 Deadheading | Dead-heading | Deadhead | Snip off dead flowers
+2 Spraying | Spray | Spray weeds | Weed killer | Weedkiller | Pest control | Spray for bugs | Spray the roses
+2 Staking | Stake | Stake the tomatoes | Tying up | Tie up plants | Training
+2 Transplanting | Transplant | Move plants | Moving plants | Dividing | Divide plants | Splitting
+2 Aerating | Aerate | Aerate the lawn | Aeration | Coring
+2 Top dressing | Topdressing | Top-dressing | Lawn top dressing
+2 Re-turfing | Turfing | Laying turf | Lay turf | Lay lawn | Instant lawn | Returfing
+2 Seeding the lawn | Lawn seeding | Overseeding | Over-seeding | Grass seed
+2 Dethatching | Scarifying | Scarify | Thatch | Dethatch
+2 Cleaning gutters | Clean the gutters | Gutter cleaning | Clear the gutters
+2 Picking up leaves | Collecting leaves | Bagging leaves | Leaf collecting
+2 Picking up sticks | Pick up sticks | Collecting sticks | Clearing sticks
+2 Picking up dog poo | Pick up dog poo | Pooper scooping | Poo patrol | Scoop the poop
+2 Clearing | Clear the garden | Clearing out | Clean up the garden | Tidy the garden | Tidying up | Yard work | Garden clean-up
+2 Chopping wood | Chop wood | Splitting wood | Split wood | Stacking wood | Firewood
+2 Cutting down a tree | Felling | Fell a tree | Tree lopping | Lopping | Chainsawing
+2 Pulling out stumps | Stump removal | Grind a stump | Stump grinding
+2 Building a veggie patch | Veggie patch | Vegie patch | Building a garden bed | Raised bed | Raised garden bed | Garden bed
+2 Turning soil | Turn the soil | Tilling | Till | Rotary hoeing | Rotavating | Forking | Hoeing | Hoe
+2 Soil testing | Testing the soil | pH test | Adding lime | Liming
+2 Thinning | Thinning out | Thin seedlings
+2 Weeding paths | Weeding between pavers | Pulling weeds from cracks
+2 Pressure washing | Gerni | Gernie | High-pressure cleaning | Pressure-washing | Blasting the path | Hosing the path
+2 Painting the fence | Fence painting | Fixing the fence | Building a fence | Mending the fence | Fencing
+2 Oiling the deck | Staining the deck | Deck oiling | Sanding the deck
+2 Cleaning the pool | Pool cleaning | Skimming the pool | Clean the pool
+2 Checking for pests | Picking off snails | Snail bait | Slug pellets | Snail hunting | Catching snails
+2 Netting | Net the fruit trees | Bird netting | Netting fruit trees | Put up nets
+2 Feeding the chooks | Feed the chickens | Collecting eggs | Clean the chook pen | Chook pen
+2 Setting up a sprinkler | Sprinkler | Irrigation | Drip system | Install drippers | Fix the hose
+2 Planting bulbs | Bulbs | Plant bulbs
+2 Taking cuttings | Cuttings | Propagating | Propagation | Striking cuttings
+2 Grafting | Graft
+2 Topiary | Shaping | Shape the hedge
+2 Training a vine | Espalier | Espaliering
+2 Building a trellis | Trellis | Put up a trellis
+2 Laying pavers | Paving | Pavers | Laying a path | Making a path
+2 Making a pond | Pond | Clean the pond
+2 Bagging rubbish | Green waste | Filling the green bin | Green bin | Take out the green bin
+2 Collecting seeds | Saving seeds | Seed saving
+2 Hanging out washing | Hanging out the washing | Hang the washing | Bring in the washing
+3 Pinching out | Pinch out | Pinching
+3 Hardening off | Harden off
+3 Pricking out | Prick out
+3 Side dressing | Side-dressing
+3 Crop rotation | Rotating crops
+3 Companion planting
+3 Worm farming | Worm farm | Feeding the worms
+3 Rolling the lawn | Lawn rolling | Roll the lawn
+3 Wetting agent | Soil wetter
+3 Pollinating | Hand pollinating | Hand-pollinating
+3 Leaf mould | Leaf mold | Making leaf mould
+3 Coppicing | Pollarding
+3 Double digging | Double-digging
+3 Earthing up | Hilling | Hilling up | Hill up potatoes
+3 Mowing the verge | Mow the nature strip | Nature strip
+6 Hugelkultur :: A German way of building garden beds on top of buried rotting logs and branches. As the wood breaks down it feeds the soil and holds water like a sponge.
+x Garden | Lawn | Shovel | Wheelbarrow | Gloves | Hose :: Things in the garden, or tools for it, not a job you do.
+x Sunbaking | Relaxing | Barbecue | BBQ :: That is enjoying the garden, not working in it.

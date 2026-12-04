@@ -1,0 +1,46 @@
+id: things-with-a-clock
+text: Name something that has a clock or shows the time on it.
+category: misc
+flavor: Tick, tock, blink of green numbers on the oven. Down here, time stopped long ago, and nobody reset it.
+rules: Any device, building, vehicle or object that has a built-in clock or displays the time.
+---
+1 Microwave | Microwaves | Microwave oven | Microwav
+1 Oven | Stove | Cooktop | Oven clock
+1 Phone | Mobile phone | Smartphone | iPhone | Mobile
+1 Watch | Wristwatch | Smartwatch | Smart watch | Apple Watch | Wach
+1 Computer | Laptop | PC | Desktop | Computer screen | Taskbar
+1 Car | Car dashboard | Dashboard | Car radio | Car stereo
+1 Alarm clock | Clock radio | Bedside clock
+1 Clock tower | Big Ben | Town hall clock | Church clock | Elizabeth Tower
+1 TV | Television | Smart TV | TV guide
+1 Tablet | iPad | Kindle | E-reader
+2+ Scoreboard / Sports scoreboard | Shot clock | Game clock | Stopwatch | Chess clock / Chess timer
+2+ Train station / Station clock / Departure board | Airport / Airport departure board | Bus stop sign / Bus timetable display
+2+ Grandfather clock / Longcase clock | Cuckoo clock | Wall clock | Mantel clock / Mantelpiece clock | Kitchen clock | Pendulum clock
+2+ Fitness tracker / Fitbit | Pedometer | Heart rate monitor | Bike computer / Cycling computer
+2+ Video recorder / VCR / DVD recorder | Set-top box / Foxtel box | Radio / Digital radio | Stereo / Hi-fi
+2+ Coffee machine / Coffee maker | Bread maker / Breadmaker | Rice cooker | Slow cooker | Air fryer | Dishwasher | Washing machine | Clothes dryer
+2+ Parking meter / Parking machine | Ticket machine | ATM | Self-checkout | Cash register | Petrol pump
+2+ Classroom / School classroom / Classroom wall | Office / Office wall | Hospital ward / Hospital
+2+ Thermostat / Air conditioner / Heater | Weather station | Baby monitor | Security camera / CCTV | Smart speaker / Echo Show / Google Home | Smart display
+2+ Game console / PlayStation / Xbox / Nintendo Switch | Video games | Game Boy / Nintendo DS
+2+ Taxi meter / Taximeter | Bus | Train dashboard / Train cab | Plane cockpit / Cockpit | Boat dashboard / Chartplotter
+2+ Sundial / Sun dial | Hourglass / Sand timer / Egg timer | Water clock | Candle clock
+2+ Kitchen timer / Oven timer | Timer / Digital timer | Countdown timer / New Year's countdown
+2+ Pocket watch / Fob watch | Nurse's watch | Diving watch / Dive watch | Digital watch | Calculator watch
+2+ Bank sign / Bank clock / Time and temperature sign | Billboard / Electronic billboard | Shop sign | Pharmacy sign
+2+ Car GPS / Sat nav / Satnav | Speed camera | Dash cam / Dashcam
+2+ Fridge / Smart fridge | Smart oven | Smart light switch | Smart plug | Robot vacuum
+2+ Projector / Interactive whiteboard / Smartboard | Calculator / Graphics calculator | Printer | Photocopier
+2+ Stock exchange board / Ticker board | Newsroom / TV news / News ticker | World clocks / World time clock / Time zones wall
+2+ Astronomical clock | Prague astronomical clock / Prague Orloj | Floral clock / Flower clock | Glockenspiel
+2+ Flinders Street Station / Under the clocks | GPO clock / GPO Sydney | Central Station clock tower | Town Hall Sydney
+2+ Grand Central Terminal / Grand Central clock | Musée d'Orsay clock / Musee d'Orsay | Shepherd Gate Clock / Greenwich | Rolex / Rolex clock at Wimbledon
+2+ Olympic countdown clock
+3+ Atomic clock / Caesium clock | GPS satellite | Radio-controlled clock
+3+ Sports watch / Garmin watch | Altimeter watch
+3+ Medical monitor / Hospital monitor | Ventilator | Infusion pump / IV pump
+3+ Jens Olsen's World Clock
+6 Clock of the Long Now | Long Now clock :: Being built inside a mountain in Texas, the Clock of the Long Now is designed to keep time for 10,000 years.
+6 Corpus Clock | Chronophage :: Cambridge's Corpus Clock has a giant metal insect eating the seconds on top. It is deliberately inaccurate, running fast and slow.
+x Calendar | Diary :: A calendar shows the date, not the time of day.

@@ -1,0 +1,99 @@
+id: appointments
+text: Name something people usually make an appointment or booking for.
+category: misc
+flavor: Your appointment is at midnight, the receptionist says, though the clock in this waiting room has no hands.
+rules: Any service, check-up or visit that people normally book a time for in advance.
+---
+1 Doctor | Doctors | Doctor's appointment | Doctors appointment | GP | Docter | Check-up | Checkup
+1 Dentist | Dentists | Dental check-up | Dental appointment | Dentist appointment | Dentis | Teeth cleaning
+1 Haircut | Hairdresser | Hair cut | Barber | Hair appointment | Hairdressers | Barbers | Hair
+1 Vet | Vets | Veterinarian | Vet appointment | Vet check
+1 Mechanic | Car service | Car repair | Service | Mechanics | Car mechanic | Car servicing
+1 Driving test | Driving lesson | Driving lessons | Driver's test | Drivers test | Licence test | Road test
+1 Massage | Massages | Masage | Remedial massage
+1 Job interview | Interview | Interviews
+1 Restaurant | Restaurant booking | Dinner reservation | Reservation | Table booking | Table
+2 Physio | Physiotherapist | Physiotherapy | Chiropractor | Chiro | Osteopath | Osteo | Podiatrist
+2 Optometrist | Eye test | Eye check | Optician | Eye doctor | Glasses fitting
+2 Specialist | Specialist appointment | Surgeon | Dermatologist | Cardiologist
+2 Nails | Manicure | Pedicure | Nail salon | Nail appointment | Mani-pedi
+2 Beauty salon | Facial | Facials | Waxing | Eyebrows | Brow wax | Lash extensions | Beautician
+2 Tattoo | Tattoos | Tattoo appointment | Piercing | Ear piercing
+2 Parent-teacher interview | Parent teacher interview | Parent-teacher meeting | Parent teacher conference | Parent-teacher night
+2 Counsellor | Counselling | Therapist | Therapy | Psychologist | Psych
+2 Accountant | Tax agent | Tax appointment | Tax return
+2 Lawyer | Solicitor | Lawyer appointment | Legal advice | Conveyancer
+2 Bank appointment | Bank | Mortgage broker | Financial adviser | Financial advisor | Home loan appointment
+2 Flu shot | Vaccination | Vaccine | Immunisation | Booster | Jab | Covid vaccine
+2 Blood test | Pathology | Blood tests | X-ray | X ray | Ultrasound | Scan | MRI | CT scan
+2 Personal trainer | PT session | Training session | PT
+2 Tutor | Tutoring | Music lesson | Piano lesson | Swimming lesson | Lessons | Guitar lesson
+2 Dog grooming | Dog groomer | Groomer | Pet grooming | Grooming
+2 Hotel | Hotel room | Accommodation | Holiday house | Airbnb | Motel
+2 Flight | Flights | Plane tickets | Plane ticket
+2 Holiday | Holidays | Trip | Getaway | Holiday package
+2 Spa | Day spa | Spa day | Spa treatment
+2 Passport photo | Passport interview | Passport | Passport appointment
+2 Real estate inspection | Inspection | House inspection | Open home | Property inspection | Rental inspection
+2 Plumber | Electrician | Tradie | Tradesperson | Handyman | Builder | Quote
+2 Tyre change | Tyres | Wheel alignment | Tyre fitting | Windscreen repair | Car wash | Car detailing
+2 Photographer | Photo shoot | Photoshoot | School photos | Family photos
+2 Escape room | Bowling | Laser tag | Go-karts | Mini golf | Activities
+2 Tour | Tours | Guided tour | Museum tour | Wine tour
+2 Golf | Tee time | Tee times | Tennis court | Court booking | Squash court
+2 Fitness class | Yoga | Yoga class | Pilates | Spin class | Gym class | Class
+2 Birthday party | Party venue | Function | Venue | Party
+2 Phone repair | Computer repair | Laptop repair | Apple store | Genius Bar
+2 Hearing test | Audiologist | Ear test
+2 Speech therapist | Speech pathologist | Occupational therapist | OT | Dietitian | Dietician | Nutritionist
+2 Midwife | Antenatal appointment | Pregnancy scan | Obstetrician
+2 Orthodontist | Braces | Braces adjustment
+3 Cinema | Movie tickets | Movie seats | Gold Class
+3 Theatre tickets | Show tickets | Concert tickets | Concert
+3 Campsite | Camping spot | Campground | Caravan park | Caravan site
+3 Car hire | Rental car | Hire car | Van hire | Trailer hire
+3 Removalist | Removalists | Moving truck | Movers
+3 Pest control | Exterminator | Termite inspection | Pest inspection
+3 Carpet cleaning | Cleaner | Cleaners | House cleaning | Window cleaning
+3 Gardener | Lawn mowing | Tree lopper | Arborist
+3 Pool cleaning | Pool service | Pool inspection
+3 Shoe repairs | Tailor | Alterations | Dressmaker | Suit fitting | Dress fitting
+3 Wedding dress fitting | Bridal fitting | Cake tasting | Menu tasting | Wedding venue tour
+3 Bra fitting
+3 Key cutting | Locksmith
+3 School tour | School enrolment | School interview | Uni open day | Childcare tour
+3 Centrelink | Government office | Service NSW | Service centre | Customs | Immigration interview | Visa interview | Citizenship test | Citizenship ceremony
+3 Court date | Court hearing | Mediation | Hearing
+3 Blood donation | Donating blood | Plasma donation | Red Cross | Lifeblood
+3 Pet boarding | Kennel | Kennels | Cattery | Doggy day care | Dog daycare
+3 Puppy school | Dog training | Dog trainer
+3 Surgery | Operation | Hospital admission | Day surgery | Procedure
+3 Skin check | Mole check | Mole mapping
+3 Sleep study
+3 Mammogram | Breast screen | Pap smear | Cervical screening | Colonoscopy
+3 Allergy test | Allergist
+3 Acupuncture | Acupuncturist | Naturopath | Kinesiologist
+3 Driving instructor | Driving school
+3 Wedding celebrant | Celebrant | Marriage celebrant
+3 Mortgage valuation | Valuation | Property valuation | Building inspection | Pest and building inspection
+3 Rubbish collection | Bulky waste pickup | Council clean-up | Kerbside collection | Hard rubbish
+3 Car inspection | Roadworthy | Pink slip | Safety inspection | Rego inspection
+3 Piano tuning | Piano tuner
+3 Hair colour | Hair colouring | Highlights | Foils | Perm | Blow dry | Blowdry
+3 Makeup artist | Makeup | Make-up
+3 Spray tan | Tanning | Teeth whitening
+3 Cooking class | Art class | Pottery class | Painting class
+3 Ski lessons | Surf lessons | Diving course | Scuba diving | Skydiving | Skydive
+3 Horse riding | Trail ride | Pony ride
+3 Hot air balloon | Helicopter ride | Scenic flight | Whale watching
+3 Ferry | Train ticket | Bus ticket | Overnight train | Sleeper train | Cruise
+4 Notary | Justice of the peace | JP | Notary public
+4 Farrier | Horse vet | Equine dentist
+4 Chimney sweep | Chimney cleaning
+4 Bike service | Bike repair | Bicycle service
+4 Engraving | Watch repair | Watch battery | Jewellery repair | Ring resizing
+4 Hearing aid fitting | Glasses collection | Contact lens fitting
+4 Library room | Study room | Meeting room | Room booking | Conference room
+4 Tip run | Tip booking | Recycling centre booking
+6 Phlebotomist :: The proper name for a person trained to take blood samples, the one you see at a pathology collection centre.
+x Birthday | Christmas | Weekend :: You don't book an appointment for that. Which service?

@@ -1,0 +1,71 @@
+id: animals-with-scales
+text: Name an animal that has scales.
+category: nature
+flavor: Something brushes past your leg in the dark. Smooth one way, rough the other. Definitely scales.
+rules: Any animal whose body is covered (wholly or partly) in scales: fish, reptiles, scaly mammals, and also birds' legs and feet.
+---
+1 Fish | Fishes
+1 Snake | Snakes | Snak | Serpent
+1 Lizard | Lizards | Lizzard | Lizerd
+1 Crocodile | Croc | Crocodiles | Crocodyle | Crocadile
+1 Alligator | Gator | Aligator | Allygator
+1 Turtle | Turtles | Turtel
+1 Tortoise | Tortise | Tortoys | Tortoose
+1 Pangolin | Pangoline | Pangalin | Scaly anteater
+1 Komodo dragon | Komodo
+1 Iguana | Iguanna | Igwana | Iguanas
+2 Gecko | Gekko | Geckos
+2 Chameleon | Chamelion | Chameleon lizard | Camelion
+2 Goanna | Goana | Monitor lizard | Monitor
+2 Bearded dragon | Beardie
+2 Blue-tongue lizard | Blue tongue | Bluetongue | Skink | Skinks
+2 Python | Pythons | Pithon
+2 Cobra | King cobra | Kobra
+2 Rattlesnake | Rattler | Rattle snake
+2 Anaconda | Anaconder
+2 Boa constrictor | Boa
+2 Viper | Adder
+2 Sea snake
+2 Gharial | Gavial | Garial
+2 Caiman | Cayman | Kaiman
+2 Sea turtle | Green turtle | Leatherback | Loggerhead
+2 Thorny devil
+2 Frill-necked lizard | Frilled lizard
+2 Gila monster
+2+ Salmon | Trout | Cod | Tuna | Carp | Goldfish | Perch | Snapper | Barramundi / Barra | Bream | Herring | Mackerel | Sardine | Bass | Pike | Koi | Mullet
+2 Shark | Sharks
+2 Ray | Stingray
+2 Armadillo | Armadilo | Armadillos
+2+ Bird / Birds / Bird legs / Bird feet | Chicken / Chickens / Chicken feet
+2 Dinosaur | Dinosaurs | Dino
+3+ Butterfly / Butterflies | Moth / Moths
+2 Tuatara | Tuatarra
+2 Horned lizard | Horned toad
+2 Basilisk lizard | Jesus lizard
+2 Anole | Green anole
+2 Slow worm | Slowworm
+2 Legless lizard
+2 Water dragon
+2 Black mamba | Mamba
+2 Taipan
+2 Garter snake
+2 Tiger snake
+2 Brown snake
+2 Death adder
+3~ Eel | Eels :: Many eels have tiny scales hidden in their skin and some have none at all, so we will let it slide.
+3 Arapaima | Pirarucu
+3 Coelacanth | Selacanth
+3 Sturgeon
+3 Gar | Longnose gar | Alligator gar
+3 Bichir
+3 Tarpon
+4 Scaly-tailed squirrel | Anomalure
+3 Beaver
+3 Rat | Rats | Mouse | Mice | Muskrat
+3 Opossum | Possum tail
+3 Amphisbaena | Worm lizard
+3 Mosasaur
+3~ Dragon | Dragons :: Not a real animal, but every picture ever drawn of one is covered in them.
+6 Scaly-foot snail | Scaly-foot gastropod :: A deep-sea snail from hot vents on the Indian Ocean floor. Its foot is covered in scales made with iron sulphide: living armour.
+x Frog | Toad | Salamander | Newt | Axolotl :: Amphibians have smooth, damp skin, not scales.
+x Whale | Dolphin | Seal :: Sea mammals have smooth skin, not scales.
