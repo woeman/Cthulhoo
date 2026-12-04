@@ -17,7 +17,9 @@
     "Blacks",
     "Maori All Blacks",
     "NZ Maori",
-    "All Blacks Sevens"
+    "All Blacks Sevens",
+    "All Black",
+    "Baby Blacks"
    ],
    "tier": 1
   },
@@ -31,7 +33,8 @@
     "Oz",
     "Straya",
     "Wallabies Sevens",
-    "Aussie Sevens"
+    "Aussie Sevens",
+    "Wallaby"
    ],
    "tier": 1
   },
@@ -44,7 +47,10 @@
     "Springbokke",
     "RSA",
     "SA",
-    "Bok"
+    "Bok",
+    "Springbok",
+    "Blitzboks",
+    "Blitzbokke"
    ],
    "tier": 1
   },
@@ -61,7 +67,8 @@
    "aliases": [
     "Cymru",
     "Welsh",
-    "Dragons"
+    "Dragons",
+    "Welsh Dragons"
    ],
    "tier": 1
   },
@@ -99,7 +106,10 @@
     "Pumas",
     "Las Pumas",
     "Jaguares",
-    "Los Jaguares"
+    "Los Jaguares",
+    "Puma",
+    "Pumitas",
+    "Los Pumitas"
    ],
    "tier": 2
   },
@@ -119,7 +129,9 @@
     "Flying Fijians",
     "Fijians",
     "Fijiana",
-    "Fiji Drua"
+    "Fiji Drua",
+    "Flying Fijian",
+    "Fiji Sevens"
    ],
    "tier": 2
   },
@@ -128,7 +140,8 @@
    "aliases": [
     "Manu Samoa",
     "Western Samoa",
-    "Manu"
+    "Manu",
+    "Samoa Sevens"
    ],
    "tier": 2
   },
@@ -163,7 +176,8 @@
   {
    "answer": "Uruguay",
    "aliases": [
-    "Los Teros"
+    "Los Teros",
+    "Teros"
    ],
    "tier": 2
   },
@@ -215,7 +229,8 @@
   {
    "answer": "Chile",
    "aliases": [
-    "Los Cóndores"
+    "Los Cóndores",
+    "Condores"
    ],
    "tier": 2
   },
@@ -340,7 +355,11 @@
   },
   {
    "answer": "Philippines",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Volcanoes",
+    "Philippine Volcanoes"
+   ]
   },
   {
    "answer": "Kazakhstan",
@@ -376,7 +395,8 @@
    "answer": "Brazil",
    "tier": 3,
    "aliases": [
-    "Tupis"
+    "Tupis",
+    "Os Tupis"
    ]
   },
   {
@@ -401,7 +421,10 @@
   },
   {
    "answer": "Cayman Islands",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Cayman"
+   ]
   },
   {
    "answer": "Bermuda",
@@ -552,7 +575,8 @@
    "answer": "British and Irish Lions",
    "tier": 3,
    "aliases": [
-    "Lions"
+    "Lions",
+    "British Lions"
    ],
    "lenient": [
     {
@@ -574,6 +598,12 @@
   },
   {
    "answer": "Great Britain",
+   "aliases": [
+    "Britain",
+    "UK",
+    "United Kingdom",
+    "GB"
+   ],
    "tier": 3,
    "lenient": [
     {
@@ -1014,6 +1044,15 @@
      "line": "A side made of nations, a second string or an invitation team rather than one country. The deep counts it."
     }
    ]
+  },
+  {
+   "answer": "Northern Ireland",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Plays its rugby as part of Ireland, one team for the whole island. The deep counts it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1030,6 +1069,30 @@
     "Super Rugby"
    ],
    "reason": "A competition, not a country. Who plays in it?"
+  },
+  {
+   "answer": "Kangaroos",
+   "reason": "That's Australia's rugby league side. In union they're the Wallabies."
+  },
+  {
+   "answer": "Brumbies",
+   "aliases": [
+    "Crusaders",
+    "Chiefs",
+    "Hurricanes",
+    "Highlanders",
+    "Waratahs",
+    "Stormers",
+    "Leinster",
+    "Munster",
+    "Connacht",
+    "Ulster",
+    "Toulouse",
+    "Saracens",
+    "Leicester Tigers",
+    "Harlequins"
+   ],
+   "reason": "A club or provincial side, not a country. Which nation does it play in?"
   }
  ],
  "section": "World"

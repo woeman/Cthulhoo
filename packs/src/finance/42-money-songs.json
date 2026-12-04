@@ -21,7 +21,9 @@
    "aliases": [
     "Money Money Money ABBA",
     "Money Money Money by ABBA",
-    "Money money money money"
+    "Money money money money",
+    "Abba Money Money Money",
+    "ABBA Money"
    ],
    "tier": 1
   },
@@ -29,14 +31,18 @@
    "answer": "Price Tag",
    "aliases": [
     "Price Tag Jessie J",
-    "It's not about the money"
+    "It's not about the money",
+    "Jessie J Price Tag"
    ],
    "tier": 1
   },
   {
    "answer": "Can't Buy Me Love",
    "aliases": [
-    "Can't Buy Me Love Beatles"
+    "Can't Buy Me Love Beatles",
+    "Money Can't Buy Me Love",
+    "Money Can't Buy Love",
+    "Beatles Can't Buy Me Love"
    ],
    "tier": 1
   },
@@ -44,7 +50,8 @@
    "answer": "Material Girl",
    "aliases": [
     "Material World",
-    "Living in a material world"
+    "Living in a material world",
+    "Madonna Material Girl"
    ],
    "tier": 1
   },
@@ -52,7 +59,9 @@
    "answer": "Gold Digger",
    "aliases": [
     "Gold Digga",
-    "Gold Digger Kanye"
+    "Gold Digger Kanye",
+    "Kanye Gold Digger",
+    "Kanye West Gold Digger"
    ],
    "tier": 1
   },
@@ -61,7 +70,10 @@
    "aliases": [
     "Billionare",
     "I wanna be a billionaire",
-    "Billionaire Travie McCoy"
+    "Billionaire Travie McCoy",
+    "Billionaire Bruno Mars",
+    "Bruno Mars Billionaire",
+    "Billionaire Travis McCoy"
    ],
    "tier": 1
   },
@@ -153,6 +165,9 @@
   },
   {
    "answer": "Money Talks",
+   "aliases": [
+    "AC/DC Moneytalks"
+   ],
    "tier": 2
   },
   {
@@ -175,6 +190,11 @@
   },
   {
    "answer": "Brother, Can You Spare a Dime",
+   "aliases": [
+    "Buddy, Can You Spare a Dime",
+    "Spare a Dime",
+    "Can You Spare a Dime"
+   ],
    "tier": 2
   },
   {
@@ -452,6 +472,11 @@
   },
   {
    "answer": "Ka-Ching!",
+   "aliases": [
+    "Shania Twain Ka-Ching",
+    "Ka-Ching Shania Twain",
+    "Ka-Ching Shania"
+   ],
    "tier": 3
   },
   {
@@ -511,7 +536,12 @@
   },
   {
    "answer": "Money on My Mind",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Sam Smith Money on My Mind",
+    "Money on My Mind Sam Smith",
+    "Money on Your Mind"
+   ]
   },
   {
    "answer": "Money in the Bank",
@@ -547,7 +577,11 @@
   },
   {
    "answer": "Money's Too Tight to Mention",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Too Tight to Mention",
+    "Money's Too Tight"
+   ]
   },
   {
    "answer": "Money Go Round",
@@ -776,6 +810,179 @@
      "line": "About work more than money, but the pay packet is the point. The deep allows it."
     }
    ]
+  },
+  {
+   "answer": "Money Makes the World Go Round",
+   "tier": 2,
+   "aliases": [
+    "Money Makes the World Go Around",
+    "Money Money Money Money Makes the World Go Round"
+   ]
+  },
+  {
+   "answer": "Take the Money and Run",
+   "tier": 2
+  },
+  {
+   "answer": "Rags to Riches",
+   "tier": 2
+  },
+  {
+   "answer": "Dinero",
+   "tier": 2
+  },
+  {
+   "answer": "Dollar",
+   "tier": 2
+  },
+  {
+   "answer": "Money Power Respect",
+   "tier": 2
+  },
+  {
+   "answer": "Money Machine",
+   "tier": 2
+  },
+  {
+   "answer": "Show Me the Money",
+   "tier": 2
+  },
+  {
+   "answer": "Money in My Pocket",
+   "tier": 2
+  },
+  {
+   "answer": "Easy Street",
+   "tier": 2
+  },
+  {
+   "answer": "Money Is the Root of All Evil",
+   "tier": 2
+  },
+  {
+   "answer": "Nobody Knows You When You're Down and Out",
+   "tier": 2,
+   "aliases": [
+    "Down and Out"
+   ]
+  },
+  {
+   "answer": "Rich Man's Frug",
+   "tier": 2
+  },
+  {
+   "answer": "Bills",
+   "tier": 2
+  },
+  {
+   "answer": "Lifestyles of the Rich and Famous",
+   "tier": 2
+  },
+  {
+   "answer": "Ten Cents a Dance",
+   "tier": 2
+  },
+  {
+   "answer": "Fortunate Son",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "About the rich man's son who never has to go. Money is the whole point. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Puttin' on the Ritz",
+   "aliases": [
+    "Putting on the Ritz"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "About dressing up to look rich. The deep lets it in, top hat and all."
+    }
+   ]
+  },
+  {
+   "answer": "Budapest",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "He'd give up the house, the gold and the treasure chest for you. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Working Man",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "About work more than money, but the pay packet is the point. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Workin' for a Livin'",
+   "tier": 2,
+   "aliases": [
+    "Working for a Living"
+   ],
+   "lenient": [
+    {
+     "line": "About work more than money, but the pay packet is the point. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Blue Collar Man",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "About work more than money, but the pay packet is the point. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Working Class Hero",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "About class more than cash, but it all comes down to money in the end."
+    }
+   ]
+  },
+  {
+   "answer": "Livin' on a Prayer",
+   "aliases": [
+    "Living on a Prayer"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "More about hard times than money. The deep lets it pass, half way there."
+    }
+   ]
+  },
+  {
+   "answer": "Goldfinger",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A villain who loves only gold. Close enough for the deep."
+    }
+   ]
+  },
+  {
+   "answer": "Gold",
+   "aliases": [
+    "Spandau Ballet Gold"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "More about winning than wealth, but gold is gold. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -792,6 +999,21 @@
     "Anthem"
    ],
    "reason": "Which song? The deep wants a title."
+  },
+  {
+   "answer": "Taylor Swift",
+   "aliases": [
+    "ABBA",
+    "Dire Straits",
+    "Beatles",
+    "Madonna",
+    "Kanye West",
+    "Cardi B",
+    "Johnny Cash",
+    "Destiny's Child",
+    "Jessie J"
+   ],
+   "reason": "That's who sings it. Which song?"
   }
  ],
  "section": "Money in culture"

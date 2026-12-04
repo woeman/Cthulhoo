@@ -4,21 +4,21 @@ category: food
 flavor: Flakes, puffs and a free toy at the bottom. The deep prefers its cereal soggy.
 rules: Any brand or kind of breakfast cereal, by its name.
 ---
-1 Weet-Bix | Weetbix | Weet Bix | Weetabix
-1 Corn Flakes | Cornflakes | Kellogg's Corn Flakes
+1 Weet-Bix | Weetbix | Weet Bix | Weetabix | Weet-Bix Kids | Kids Weet-Bix
+1 Corn Flakes | Cornflakes | Kellogg's Corn Flakes | Honey Nut Corn Flakes
 1 Coco Pops | Cocoa Pops | Coco Puffs | Cocoa Puffs | Choco Krispies | Coco Rice
 1 Nutri-Grain | Nutrigrain | Nutri Grain
-1 Rice Bubbles | Rice Krispies | Rice Crispies
+1 Rice Bubbles | Rice Krispies | Rice Crispies | Rice Krispies Multi-Grain | Rice Krispie
 1 Froot Loops | Fruit Loops
-1 Cheerios
-2 Special K
-2 Sultana Bran | Raisin Bran
+1 Cheerios | Frosted Cheerios | Multigrain Cheerios | Fruity Cheerios | Cheerios Oat Crisp
+2 Special K | Kellogg's Special K
+2 Sultana Bran | Raisin Bran | Raisin Bran Crunch | Sultana Bran Crunch
 2 Just Right
 2 Frosties | Frosted Flakes
-2 Crunchy Nut | Crunchy Nut Corn Flakes
+2 Crunchy Nut | Crunchy Nut Corn Flakes | Crunchy Nut Clusters
 2 All-Bran | All Bran
 2 Muesli | Bircher muesli | Toasted muesli | Bircher | Swiss muesli
-2 Porridge | Oats | Oatmeal | Rolled oats | Uncle Tobys Oats | Quick Oats | Instant oats | Overnight oats | Steel-cut oats | Quaker Oats
+2 Porridge | Oats | Oatmeal | Rolled oats | Uncle Tobys Oats | Quick Oats | Instant oats | Overnight oats | Steel-cut oats | Quaker Oats | Quaker
 2 Granola
 2+ Mini-Wheats / Mini Wheats / Frosted Mini-Wheats | Shredded Wheat / Uncle Tobys Shredded Wheat
 2+ Honey Smacks / Honey Puffs / Sugar Smacks / Smacks | Sugar Puffs / Honey Monster Puffs | Golden Nuggets
@@ -29,7 +29,7 @@ rules: Any brand or kind of breakfast cereal, by its name.
 2 Golden Grahams
 2 Shreddies
 2 Cookie Crisp
-2 Milo cereal | Milo Cereal
+2 Milo cereal | Milo Cereal | Milo Duo
 2 Uncle Tobys Plus | Plus
 2 Vita Brits | Vitabrits
 2 Sanitarium Light 'n' Tasty | Light n Tasty
@@ -38,7 +38,7 @@ rules: Any brand or kind of breakfast cereal, by its name.
 2+ Count Chocula | Franken Berry | Boo Berry
 2 Apple Jacks
 3 Corn Pops
-3 Bran Flakes
+3 Bran Flakes | Bran
 3+ Chex / Rice Chex / Corn Chex / Wheat Chex
 3 Kix
 3 Grape-Nuts | Grape Nuts
@@ -50,7 +50,16 @@ rules: Any brand or kind of breakfast cereal, by its name.
 3 Uncle Tobys Fruity Bites | Fruity Bites
 3 Honey Nut Cheerios
 6 Granula :: The first cold breakfast cereal, made in 1863 in New York from baked graham flour. The nuggets had to be soaked overnight before anyone could chew them.
-x Cereal | Breakfast | Milk | Bowl | Toast | Eggs | Bacon :: Which cereal? The deep wants a name.
-x Kellogg's | Kelloggs | Sanitarium | Uncle Tobys | Nestlé | General Mills :: The company, not the cereal. Which one?
+x Cereal | Breakfast | Milk | Bowl | Toast | Eggs | Bacon | Pancakes :: Which cereal? The deep wants a name.
+x Kellogg's | Kelloggs | Sanitarium | Uncle Tobys | Nestlé | General Mills | Post | Post cereals :: The company, not the cereal. Which one?
 # Widened 29 Nov 2026
-4+ Wheaties | Total | Life cereal / Life | Quaker Life | Honey Bunches of Oats | Cocoa Krispies | Fruit 'n Fibre / Fruit and Fibre | Weetos | Coco Shreddies / Frosted Shreddies | Lion cereal | Nesquik cereal | Optivita | Oat Bran | Kellogg's Special K Red Berries / Special K Red Berries | Uncle Tobys Oat Brits / Oat Brits | Weet-Bix Bites / Weet-Bix Blends | Bran Buds | Kellogg's Guardian / Guardian | Reese's Puffs / Reese's Cereal | Oreo O's | Quisp | Kaboom | Peanut Butter Crunch | Crunch Berries | Cap'n Crunch's Crunch Berries | Honeycomb | Cracklin' Oat Bran | Fiber One | Kashi | Post Toasties | Alpha-Bits / Alphabets | Waffle Crisp | Product 19 | Smart Start | Mueslix | Basic 4 | Barbara's Puffins / Puffins | Nature's Path | Malt-O-Meal | Weet-Bix Hi-Bran | Carman's Granola Clusters | Freedom Foods | Ready Brek Chocolate | Weeties | Puffed Corn | Puffed quinoa | Cream of Rice | Grits | Wheat germ
+4+ Wheaties | Total | Life cereal / Life | Quaker Life | Honey Bunches of Oats | Cocoa Krispies | Fruit 'n Fibre / Fruit and Fibre | Weetos | Coco Shreddies / Frosted Shreddies | Lion cereal | Nesquik cereal / Nesquik / Nesquik Duo | Optivita | Oat Bran | Kellogg's Special K Red Berries / Special K Red Berries | Uncle Tobys Oat Brits / Oat Brits | Weet-Bix Bites / Weet-Bix Blends | Bran Buds | Kellogg's Guardian / Guardian | Reese's Puffs / Reese's Cereal | Oreo O's | Quisp | Kaboom | Peanut Butter Crunch | Crunch Berries | Cap'n Crunch's Crunch Berries | Honeycomb | Cracklin' Oat Bran | Fiber One | Kashi | Post Toasties | Alpha-Bits / Alphabets | Waffle Crisp | Product 19 | Smart Start | Mueslix | Basic 4 | Barbara's Puffins / Puffins | Nature's Path | Malt-O-Meal | Weet-Bix Hi-Bran | Carman's Granola Clusters | Freedom Foods | Ready Brek Chocolate | Weeties | Puffed Corn | Puffed quinoa | Cream of Rice | Grits | Wheat germ
+# Widened 4 Dec 2026 (N33)
+3+ Komplete | Be Natural | Semolina | Alpen | Jordans | Dorset Cereals | Country Store | Start | Ricicles | Honey Loops | Golden Crisp / Sugar Crisp / Super Sugar Crisp | Smorz | French Toast Crunch | Crispix | Chocos | Chocapic | Coco Pops Chex | Fruity Bix | Oat Crunch
+3~ Up&Go :: A breakfast drink, cereal in a carton. The deep allows it.
+3~ Congee :: Rice porridge rather than a box of cereal, but breakfast for half the world. The deep allows it.
+3+~ Rice Krispies Treats | Nutri-Grain bar :: A bar made from the cereal. The deep allows it.
+3~ Monster cereals :: Count Chocula, Franken Berry and Boo Berry, all at once. The deep counts them.
+3+~ Krusty-O's | Frosted Krusty Flakes | Chocolate Frosted Sugar Bombs / Sugar Bombs :: Only sold in cartoons. The deep allows it.
+3+~ Tony the Tiger | Toucan Sam | Snap, Crackle and Pop / Snap Crackle Pop :: The mascot, not the cereal, but the deep knows which box.
+x Corn | Wheat | Barley | Rye :: A cereal crop, but which breakfast cereal?

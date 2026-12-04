@@ -10,33 +10,33 @@ rules: Any named robot, android, cyborg or AI with a body, from film, TV, books,
 1 Terminator | The Terminator | T-800 | T800 | T-1000 | T1000 | Arnie | Model 101 | T-X | Arnie Terminator
 1 Optimus Prime | Optimus | Optimus Prime Transformer | Orion Pax
 1 Bender | Bender Rodriguez | Bender Bending Rodriguez
-1 Robocop | RoboCop | Alex Murphy | Robo Cop
+1 Robocop | RoboCop | Alex Murphy | Robo Cop | Murphy
 2 Data | Lieutenant Commander Data | Commander Data
 2 Bumblebee | Bumble Bee
 2 Megatron
 2 BB-8 | BB8 | BB 8
 2 K-2SO | K2SO | K2 | Kay-Tuesso
 2 HAL 9000 | HAL | Hal 9000 | Hal
-2 Baymax
-2 Johnny 5 | Johnny Five | Number 5 | No 5 | Short Circuit robot | Number Five
+2 Baymax | Big Hero 6
+2 Johnny 5 | Johnny Five | Number 5 | No 5 | Short Circuit robot | Number Five | Short Circuit
 2 Robby the Robot | Robby | Robbie the Robot
 2 Marvin | Marvin the Paranoid Android | Paranoid Android
 2 Dalek | Daleks
 2~ Davros :: Not a robot, technically. But he lives in a tank of metal and hate, so the deep lets it slide.
 2 K9 | K-9 | K 9
 2 Cybermen | Cyberman
-2 Rosie | Rosie the Robot | Rosey | Rosie the Robot Maid
+2 Rosie | Rosie the Robot | Rosey | Rosie the Robot Maid | The Jetsons | Jetsons robot
 2 Iron Giant | The Iron Giant
-2 Sonny
+2 Sonny | I, Robot
 2 Ava | Ex Machina
-2 Maria | False Maria | Maschinenmensch | Machine Man | Metropolis robot
+2 Maria | False Maria | Maschinenmensch | Machine Man | Metropolis robot | Metropolis
 2 Gort | Klaatu barada nikto
-2 David | David 8 | Walter
-2 Ash
-2 Bishop
-2 Roy Batty | Batty | Replicant | Replicants
+2 David | David 8 | Walter | AI Artificial Intelligence | A.I. Artificial Intelligence
+2 Ash | Ash from Alien | Ash Alien
+2 Bishop | Bishop from Aliens | Bishop Aliens
+2 Roy Batty | Batty | Replicant | Replicants | Blade Runner
 3+ Rachael / Rachel | Pris | Leon
-2 Ultron
+2 Ultron | Ultron Avengers
 2 Vision | The Vision
 2 Mechagodzilla | Mecha Godzilla
 2 Astro Boy | Astroboy | Mighty Atom | Tetsuwan Atom | Atom Boy
@@ -47,12 +47,12 @@ rules: Any named robot, android, cyborg or AI with a body, from film, TV, books,
 2 EVE | Eve
 2 Asimo | ASIMO
 2 Sophia | Sophia the robot
-2+ Atlas | Spot / Spot the robot dog / Boston Dynamics Spot | BigDog / Big Dog
+2+ Atlas / Atlas and P-Body | Spot / Spot the robot dog / Boston Dynamics Spot | BigDog / Big Dog
 2 Roomba | Robot vacuum
 2 Mars rover | Curiosity | Perseverance | Opportunity | Spirit | Sojourner | Lunokhod | Rover | Curiosity rover | Perseverance rover | Spirit rover | Opportunity rover
 2 Aibo | AIBO | Sony Aibo
-2 Twiki | Dr Theopolis | Tweaky
-2 Robot | Robot B-9 | B-9 | Danger Will Robinson | Lost in Space robot :: The robot from Lost in Space, who was only ever called Robot.
+2 Twiki | Dr Theopolis | Tweaky | Twiki Buck Rogers
+2 Robot | Robot B-9 | B-9 | Danger Will Robinson | Lost in Space robot | Robot from Lost in Space :: The robot from Lost in Space, who was only ever called Robot.
 2 Kryten | Kryten 2X4B-523P
 2 Metal Mickey
 2 Tik-Tok | Tiktok | Tik Tok
@@ -61,23 +61,23 @@ rules: Any named robot, android, cyborg or AI with a body, from film, TV, books,
 2 Borg | Borg Queen | Locutus
 3 Seven of Nine
 3 Vicki | Small Wonder | VICI
-2 Cyborg | Victor Stone | Cyborg Teen Titans
+2 Cyborg | Victor Stone | Cyborg Teen Titans | Cyborg Justice League
 2 Brainiac
-2 Sentinel | Sentinels
+2 Sentinel | Sentinels | Squiddy | Squiddies
 2 Mazinger Z | Mazinger
 2 Gundam | RX-78-2 | Mobile Suit Gundam
 2 Voltron
-3+ Grimlock | Soundwave | Starscream | Jazz | Ironhide | Ratchet | Shockwave | Arcee | Jetfire / Skyfire | Wheeljack | Hot Rod / Rodimus | Rodimus Prime | Unicron
+3+ Grimlock | Soundwave | Starscream | Jazz | Ironhide | Ratchet / Ratchet Transformers | Shockwave | Arcee | Jetfire / Skyfire | Wheeljack | Hot Rod / Rodimus | Rodimus Prime | Unicron
 2 Mr Roboto | Mister Roboto | Domo arigato | Domo arigato Mr Roboto
 3+ Robotboy / Robot Boy | Robot Jones
 3+ Gigolo Joe | Teddy
-3+ Dolores | Maeve | Bernard
+3+ Dolores / Hosts / Westworld / Westworld hosts | Maeve | Bernard
 2 M3GAN | Megan
 2 Chappie
 3 Kyoko
 3+ TARS | CASE
 2 Mother | MU-TH-UR 6000 | Muthur
-3 Huey | Dewey | Louie | Huey Dewey and Louie :: The little gardening drones of Silent Running (1972), not the ducks.
+3 Huey | Dewey | Louie | Huey Dewey and Louie | Silent Running :: The little gardening drones of Silent Running (1972), not the ducks.
 3+ Robot Devil | Calculon | Hedonismbot | Roberto | Kwanzaabot | URL | Robot Santa
 3+ L3-37 | IG-88 | IG-11 | 4-LOM | Chopper / C1-10P | AP-5 | D-O | Huyang | BD-1 | Droideka | Battle droid / Super battle droid / B1 battle droid | General Grievous / Grievous
 2~ Darth Vader | Vader :: More machine now than man, said Obi-Wan. The deep is being generous.
@@ -97,4 +97,12 @@ rules: Any named robot, android, cyborg or AI with a body, from film, TV, books,
 6 Rossum's Universal Robots | R.U.R. | RUR | Rossum | Rossum's robots | Radius | Helena :: The word "robot" first appeared in Karel Čapek's 1920 play R.U.R., from Czech "robota", forced labour. His robots rise up and wipe out humanity.
 x Robot | Robots | Android | Droid | Droids | Cyborg robot | AI | Machine | Computer | Bot | Chatbot | Siri | Alexa | ChatGPT | Clippy :: Which one? The deep wants a robot with a name.
 # Widened 29 Nov 2026
-4+ Bulkhead | Ultra Magnus | Galvatron | Devastator | Sideswipe | Sunstreaker | Prowl | Blaster | Cliffjumper | Mirage | Hound | Perceptor | Omega Supreme | Metroplex | Dinobots | Swoop | Slag | Sludge | Snarl | Optimus Primal | Rhinox | Decepticon / Decepticons | Autobot / Autobots | Zords / Megazord | Alpha 5 | Voltes V | Gurren Lagann | Metal Sonic | E-123 Omega | Mettaton | P-Body | Wheatley | HK-47 | 2-1B | Gonk droid / GNK droid / Gonk | Mouse droid | Probe droid | R5-D4 | Cylon Centurion | Lore | B-4 | Talkie Toaster | Hymie | XJ-9 / Jenny Wakeman / My Life as a Teenage Robot | Clank | Mr Handy / Codsworth | Liberty Prime | Protectron | Assaultron | Nick Valentine | 2B / YoRHa 2B | 9S | Rodney Copperbottom | Fender | Bigweld | Dum-E / Dum E | JARVIS / Jarvis | FRIDAY / Friday | Iron Legion | Jaeger / Gipsy Danger | Striker Eureka | Cherno Alpha | Sergeant Bash | Refbot | Paro | Furby | Robosapien | Big Trak | Omnibot | Da Vinci surgical robot / Da Vinci | Grey Walter's tortoise / Elsie | Karakuri | Maillardet's automaton | Coppelia / Coppélia | Olimpia | The Steam Man of the Prairies | Adam Link | R. Daneel Olivaw / Daneel Olivaw | R. Giskard | Andrew Martin / Bicentennial Man | Speedy | Cutie / QT-1 | Klara | Murderbot
+4+ Bulkhead | Ultra Magnus | Galvatron | Devastator | Sideswipe | Sunstreaker | Prowl | Blaster | Cliffjumper | Mirage | Hound | Perceptor | Omega Supreme | Metroplex | Dinobots | Swoop | Slag | Sludge | Snarl | Optimus Primal | Rhinox | Decepticon / Decepticons | Autobot / Autobots | Zords / Megazord | Alpha 5 | Voltes V | Gurren Lagann | Metal Sonic | E-123 Omega | Mettaton | P-Body | Wheatley | HK-47 | 2-1B | Gonk droid / GNK droid / Gonk | Mouse droid | Probe droid | R5-D4 | Cylon Centurion | Lore | B-4 | Talkie Toaster | Hymie / Get Smart | XJ-9 / Jenny Wakeman / My Life as a Teenage Robot | Clank / Ratchet and Clank | Mr Handy / Codsworth | Liberty Prime | Protectron | Assaultron | Nick Valentine | 2B / YoRHa 2B / NieR / Nier Automata | 9S | Rodney Copperbottom / Robots film | Fender | Bigweld | Dum-E / Dum E | JARVIS / Jarvis | FRIDAY / Friday | Iron Legion | Jaeger / Gipsy Danger / Pacific Rim | Striker Eureka | Cherno Alpha | Sergeant Bash | Refbot | Paro | Furby | Robosapien | Big Trak | Omnibot | Da Vinci surgical robot / Da Vinci | Grey Walter's tortoise / Elsie | Karakuri | Maillardet's automaton | Coppelia / Coppélia | Olimpia | The Steam Man of the Prairies | Adam Link | R. Daneel Olivaw / Daneel Olivaw | R. Giskard | Andrew Martin / Bicentennial Man | Speedy | Cutie / QT-1 | Klara | Murderbot
+# Widened 4 Dec 2026 (N33)
+3+ Dot Matrix / Spaceballs | Red Tornado | Metallo | Gunslinger | KIPP | Cyborg 009 | Kamen Rider | Proto Man | Zero | Aigis | Eyebot | 343 Guilty Spark / Guilty Spark | Tombstone | Giant Robo / Johnny Sokko | Clamps | Crushinator | Frenzy | Ravage | Laserbeak | Inspector Gadget / Gadget | Steve Austin / Six Million Dollar Man | Jaime Sommers / Bionic Woman | Call | Sentry bot
+3~ Transformers :: A whole race of robots. The deep counts them all.
+3+~ Robot Wars | BattleBots :: A whole arena of robots. The deep counts them all.
+3+~ Arnold Schwarzenegger / Schwarzenegger | Peter Weller | Anthony Daniels | Kenny Baker | Brent Spiner | Alicia Vikander | Michael Fassbender | Haley Joel Osment | Robin Williams | Yul Brynner :: An actor who played a robot, not the robot. The deep allows it.
+3+~ Winter Soldier / Bucky / Bucky Barnes | Doctor Octopus / Doc Ock :: A man with metal limbs. Cyborg enough for the deep.
+3+~ Iron Man | War Machine :: A man in a metal suit, though some of the suits fly themselves. The deep allows it.
+3~ Holly :: The ship's computer in Red Dwarf, a face on a screen with no body. The deep lets it in.

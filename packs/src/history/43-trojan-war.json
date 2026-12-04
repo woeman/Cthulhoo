@@ -35,7 +35,8 @@
     "The horse",
     "Wooden Horse of Troy",
     "Horse of Troy",
-    "Gift horse"
+    "Gift horse",
+    "Hollow horse"
    ],
    "tier": 1
   },
@@ -54,7 +55,8 @@
    "aliases": [
     "Hektor",
     "Prince Hector",
-    "Hector of Troy"
+    "Hector of Troy",
+    "Hector's body"
    ],
    "tier": 1
   },
@@ -64,7 +66,9 @@
     "Ulysses",
     "Odyseus",
     "Odysseas",
-    "Ulisses"
+    "Ulisses",
+    "Bow of Odysseus",
+    "Odysseus' bow"
    ],
    "tier": 1
   },
@@ -183,6 +187,9 @@
   },
   {
    "answer": "Achilles' heel",
+   "aliases": [
+    "Achilles tendon"
+   ],
    "tier": 2,
    "lenient": [
     {
@@ -407,7 +414,12 @@
     "Troja",
     "Walls of Troy",
     "Ilios",
-    "City of Troy"
+    "City of Troy",
+    "Hisarlik",
+    "Hissarlik",
+    "Wilusa",
+    "Troy movie",
+    "Troy film"
    ],
    "tier": 3
   },
@@ -417,6 +429,10 @@
   },
   {
    "answer": "Mycenae",
+   "aliases": [
+    "Mycenaean",
+    "Mycenaeans"
+   ],
    "tier": 3
   },
   {
@@ -508,7 +524,11 @@
   },
   {
    "answer": "Dolon",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Doloneia",
+    "Night raid"
+   ]
   },
   {
    "answer": "Euphorbus",
@@ -716,7 +736,10 @@
   },
   {
    "answer": "Eos",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Aurora"
+   ]
   },
   {
    "answer": "Ganymede",
@@ -755,7 +778,10 @@
   },
   {
    "answer": "Hellespont",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Dardanelles"
+   ]
   },
   {
    "answer": "Achaeans",
@@ -969,7 +995,8 @@
    "answer": "Funeral games",
    "tier": 3,
    "aliases": [
-    "Funeral games of Patroclus"
+    "Funeral games of Patroclus",
+    "Funeral of Patroclus"
    ]
   },
   {
@@ -992,7 +1019,11 @@
    "tier": 3,
    "aliases": [
     "Sack of Troy",
-    "Ilioupersis"
+    "Ilioupersis",
+    "Siege of Troy",
+    "Ten-year siege",
+    "Iliupersis",
+    "Sack of Ilium"
    ]
   },
   {
@@ -1204,6 +1235,339 @@
     "Catalog of Ships"
    ],
    "tier": 3
+  },
+  {
+   "answer": "Epeius",
+   "aliases": [
+    "Epeios"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Telamon",
+   "tier": 3
+  },
+  {
+   "answer": "Deimos",
+   "tier": 3
+  },
+  {
+   "answer": "Orlando Bloom",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Played a part in the 2004 film Troy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Eric Bana",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Played a part in the 2004 film Troy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Diane Kruger",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Played a part in the 2004 film Troy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Sean Bean",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Played a part in the 2004 film Troy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Peter O'Toole",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Played a part in the 2004 film Troy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Rose Byrne",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Played a part in the 2004 film Troy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Brendan Gleeson",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Played a part in the 2004 film Troy. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Virgil",
+   "aliases": [
+    "Vergil"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "The poet of the Aeneid, who told how Troy fell. The deep lets the poet in."
+    }
+   ]
+  },
+  {
+   "answer": "Euripides",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "He told the tale of Troy rather than fought in it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Sophocles",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "He told the tale of Troy rather than fought in it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Aeschylus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "He told the tale of Troy rather than fought in it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ovid",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "He told the tale of Troy rather than fought in it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Quintus Smyrnaeus",
+   "tier": 3,
+   "aliases": [
+    "Quintus of Smyrna"
+   ],
+   "lenient": [
+    {
+     "line": "He told the tale of Troy rather than fought in it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Stesichorus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "He told the tale of Troy rather than fought in it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Chaucer",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "He told the tale of Troy rather than fought in it. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Heinrich Schliemann",
+   "aliases": [
+    "Schliemann"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "He dug up Troy in the 1870s rather than fought there. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Polyphemus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Circe",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Calypso",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Sirens",
+   "tier": 3,
+   "aliases": [
+    "Siren"
+   ],
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Scylla",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Charybdis",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lotus-eaters",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Aeolus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Nausicaa",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tiresias",
+   "tier": 3,
+   "aliases": [
+    "Teiresias"
+   ],
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Eumaeus",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Suitors",
+   "tier": 3,
+   "aliases": [
+    "Penelope's suitors"
+   ],
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Antinous",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Laestrygonians",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Cicones",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "From the long voyage home after the war. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Dido",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Queen of Carthage in the Aeneid, who loved a Trojan. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Iphigenia in Aulis",
+   "aliases": [
+    "Iphigeneia at Aulis"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A play rather than a person. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1235,6 +1599,14 @@
     "Shield"
    ],
    "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Trojan virus",
+   "aliases": [
+    "Trojan condoms",
+    "Troy Bolton"
+   ],
+   "reason": "A namesake, not part of the war."
   }
  ],
  "section": "World"

@@ -72,7 +72,9 @@
    "aliases": [
     "Antwerpen",
     "Antwerp-Bruges",
-    "Port of Antwerp"
+    "Port of Antwerp",
+    "Antwerpen-Brugge",
+    "Port of Antwerp-Bruges"
    ],
    "tier": 2
   },
@@ -108,7 +110,9 @@
     "Port Botany",
     "Botany Bay",
     "Port Jackson",
-    "Sydney Harbour"
+    "Sydney Harbour",
+    "Port of Sydney",
+    "Botany"
    ],
    "tier": 2
   },
@@ -117,7 +121,8 @@
    "aliases": [
     "Port of Melbourne",
     "Webb Dock",
-    "Swanson Dock"
+    "Swanson Dock",
+    "Port Phillip"
    ],
    "tier": 2
   },
@@ -130,7 +135,8 @@
     "Port of New York",
     "Port of New York and New Jersey",
     "Bayonne",
-    "Staten Island"
+    "Staten Island",
+    "New York and New Jersey"
    ],
    "tier": 2
   },
@@ -259,6 +265,9 @@
   },
   {
    "answer": "Port Hedland",
+   "aliases": [
+    "Hedland"
+   ],
    "tier": 3
   },
   {
@@ -414,7 +423,8 @@
    "answer": "London",
    "aliases": [
     "Tilbury",
-    "London Gateway"
+    "London Gateway",
+    "Port of London"
    ],
    "tier": 3
   },
@@ -582,7 +592,10 @@
   },
   {
    "answer": "Port Kembla",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Wollongong"
+   ]
   },
   {
    "answer": "Geelong",
@@ -684,11 +697,19 @@
   },
   {
    "answer": "Ngqura",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Gqeberha",
+    "Coega",
+    "Nelson Mandela Bay"
+   ]
   },
   {
    "answer": "Gothenburg",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Göteborg"
+   ]
   },
   {
    "answer": "Aarhus",
@@ -748,7 +769,10 @@
   },
   {
    "answer": "Norfolk",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Virginia"
+   ]
   },
   {
    "answer": "Charleston",
@@ -1740,7 +1764,9 @@
    "answer": "Port Chalmers",
    "tier": 4,
    "aliases": [
-    "Dunedin"
+    "Dunedin",
+    "Otago",
+    "Port Otago"
    ]
   },
   {
@@ -2246,6 +2272,134 @@
   {
    "answer": "Manaus",
    "tier": 4
+  },
+  {
+   "answer": "King Abdullah Port",
+   "tier": 4
+  },
+  {
+   "answer": "Taipei",
+   "tier": 4,
+   "aliases": [
+    "Port of Taipei",
+    "Taipei Port"
+   ]
+  },
+  {
+   "answer": "Glasgow",
+   "tier": 4
+  },
+  {
+   "answer": "Ashdod",
+   "tier": 4
+  },
+  {
+   "answer": "Chabahar",
+   "tier": 4
+  },
+  {
+   "answer": "Toronto",
+   "tier": 4
+  },
+  {
+   "answer": "Churchill",
+   "tier": 4
+  },
+  {
+   "answer": "Basel",
+   "tier": 4
+  },
+  {
+   "answer": "Sabetta",
+   "tier": 4
+  },
+  {
+   "answer": "Richards Bay",
+   "tier": 4
+  },
+  {
+   "answer": "Saldanha",
+   "tier": 4,
+   "aliases": [
+    "Saldanha Bay"
+   ]
+  },
+  {
+   "answer": "Banjul",
+   "tier": 4
+  },
+  {
+   "answer": "Matadi",
+   "tier": 4
+  },
+  {
+   "answer": "Takoradi",
+   "tier": 4
+  },
+  {
+   "answer": "Tanga",
+   "tier": 4
+  },
+  {
+   "answer": "Mtwara",
+   "tier": 4
+  },
+  {
+   "answer": "Nacala",
+   "tier": 4
+  },
+  {
+   "answer": "Massawa",
+   "tier": 4
+  },
+  {
+   "answer": "Assab",
+   "tier": 4
+  },
+  {
+   "answer": "Hodeidah",
+   "tier": 4
+  },
+  {
+   "answer": "Aden",
+   "tier": 4
+  },
+  {
+   "answer": "Mukalla",
+   "tier": 4
+  },
+  {
+   "answer": "Duqm",
+   "tier": 4
+  },
+  {
+   "answer": "Khalifa Bin Salman",
+   "tier": 4,
+   "aliases": [
+    "Bahrain"
+   ]
+  },
+  {
+   "answer": "Bushehr",
+   "tier": 4
+  },
+  {
+   "answer": "Tuticorin",
+   "tier": 4,
+   "aliases": [
+    "Thoothukudi"
+   ]
+  },
+  {
+   "answer": "Batangas",
+   "tier": 4
+  },
+  {
+   "answer": "Muara",
+   "tier": 4,
+   "aliases": [
+    "Brunei"
+   ]
   }
  ],
  "traps": [

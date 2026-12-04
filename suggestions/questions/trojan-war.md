@@ -6,7 +6,7 @@ Rules: Any hero, god, figure, place or object from the story of the Trojan War, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (221 answers)
+## Accepted now (257 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -14,10 +14,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Achilles — Achillies | Achilleus | Akhilleus | Achiles | Pelides | Son of Peleus
 - Helen of Troy — Helen | Helen of Sparta | Helena | Helen of Argos | The face that launched a thousand ships
-- Trojan Horse — Wooden horse | The horse | Wooden Horse of Troy | Horse of Troy | Gift horse
+- Trojan Horse — Wooden horse | The horse | Wooden Horse of Troy | Horse of Troy | Gift horse | Hollow horse
 - Paris — Alexander | Alexandros | Prince Paris | Paris of Troy
-- Hector — Hektor | Prince Hector | Hector of Troy
-- Odysseus — Ulysses | Odyseus | Odysseas | Ulisses
+- Hector — Hektor | Prince Hector | Hector of Troy | Hector's body
+- Odysseus — Ulysses | Odyseus | Odysseas | Ulisses | Bow of Odysseus | Odysseus' bow
 
 ### Tier 2: common (28)
 
@@ -36,7 +36,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clytemnestra — Clytaemnestra | Klytaimnestra
 - Briseis
 - Chryseis
-- Achilles' heel
+- Achilles' heel — Achilles tendon
 - Thetis
 - Peleus
 - Neoptolemus — Pyrrhus | Neoptolemos
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Memnon
 - Sarpedon
 
-### Tier 3: known to fans (186)
+### Tier 3: known to fans (222)
 
 - Glaucus
 - Pandarus
@@ -76,9 +76,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Artemis — Diana
 - Hephaestus — Shield of Achilles | Hephaistos | Vulcan | Armour of Achilles | Armor of Achilles
 - Iris
-- Troy — Ilium | Ilion | Troia | Troja | Walls of Troy | Ilios | City of Troy
+- Troy — Ilium | Ilion | Troia | Troja | Walls of Troy | Ilios | City of Troy | Hisarlik | Hissarlik | Wilusa | Troy movie | Troy film
 - Sparta
-- Mycenae
+- Mycenae — Mycenaean | Mycenaeans
 - Aulis
 - Scamander — Xanthus | Skamandros | River Scamander
 - Myrmidons
@@ -91,7 +91,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brad Pitt
 - Cycnus — Kyknos
 - Rhesus — Rhesos
-- Dolon
+- Dolon — Doloneia | Night raid
 - Euphorbus
 - Hippolochus
 - Pandarus' bow
@@ -140,7 +140,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hesione
 - Laomedon
 - Tithonus
-- Eos
+- Eos — Aurora
 - Ganymede
 - Tros
 - Ilus
@@ -148,7 +148,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Teucrians
 - Mount Ida — Ida
 - Simois
-- Hellespont
+- Hellespont — Dardanelles
 - Achaeans — Achaians
 - Danaans — Danaoi
 - Argives
@@ -189,11 +189,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Temple of Athena
 - Altar of Zeus
 - Funeral of Hector — Hector's funeral
-- Funeral games — Funeral games of Patroclus
+- Funeral games — Funeral games of Patroclus | Funeral of Patroclus
 - Embassy to Achilles
 - Wrath of Achilles — Rage of Achilles
 - Ransom of Hector
-- Fall of Troy — Sack of Troy | Ilioupersis
+- Fall of Troy — Sack of Troy | Ilioupersis | Siege of Troy | Ten-year siege | Iliupersis | Sack of Ilium
 - Rape of Cassandra
 - Death of Achilles
 - Death of Hector
@@ -238,14 +238,51 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boeotia
 - Arcadia
 - Catalogue of Ships — Catalog of Ships
+- Epeius — Epeios
+- Telamon
+- Deimos
+- Orlando Bloom
+- Eric Bana
+- Diane Kruger
+- Sean Bean
+- Peter O'Toole
+- Rose Byrne
+- Brendan Gleeson
+- Virgil — Vergil
+- Euripides
+- Sophocles
+- Aeschylus
+- Ovid
+- Quintus Smyrnaeus — Quintus of Smyrna
+- Stesichorus
+- Chaucer
+- Heinrich Schliemann — Schliemann
+- Polyphemus
+- Circe
+- Calypso
+- Sirens — Siren
+- Scylla
+- Charybdis
+- Lotus-eaters
+- Aeolus
+- Nausicaa
+- Tiresias — Teiresias
+- Eumaeus
+- Suitors — Penelope's suitors
+- Antinous
+- Laestrygonians
+- Cicones
+- Dido
+- Iphigenia in Aulis — Iphigeneia at Aulis
 
 ### Tier 6: rare jackpots (1)
 
 - Thersites
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Hercules | Heracles | Perseus | Theseus | Jason | Medusa | Minotaur | Cyclops | Spartacus | Leonidas — "Greek, but not part of the Trojan War story."
 - War | Greek | Greeks | Trojan | Trojans | Ship | Ships | Sword | Shield — "Which one? The deep wants a name."
+- Trojan virus | Trojan condoms | Troy Bolton — "A namesake, not part of the war."

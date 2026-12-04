@@ -24,6 +24,9 @@
   },
   {
    "answer": "Wild-goose chase",
+   "aliases": [
+    "Wild goose"
+   ],
    "tier": 1
   },
   {
@@ -380,7 +383,10 @@
    "answer": "The world's your oyster",
    "aliases": [
     "The world is your oyster",
-    "The world is mine oyster"
+    "The world is mine oyster",
+    "The world's mine oyster",
+    "The world's my oyster",
+    "Why, then the world's mine oyster"
    ],
    "tier": 3
   },
@@ -1347,7 +1353,8 @@
    "answer": "Slings and arrows",
    "tier": 2,
    "aliases": [
-    "The slings and arrows of outrageous fortune"
+    "The slings and arrows of outrageous fortune",
+    "Outrageous fortune"
    ]
   },
   {
@@ -1370,7 +1377,8 @@
    "tier": 2,
    "aliases": [
     "Cry havoc and let slip the dogs of war",
-    "Dogs of war"
+    "Dogs of war",
+    "Let slip the dogs of war"
    ]
   },
   {
@@ -1461,7 +1469,9 @@
    "answer": "The better part of valour is discretion",
    "tier": 2,
    "aliases": [
-    "Discretion is the better part of valour"
+    "Discretion is the better part of valour",
+    "The better part of valour",
+    "Better part of valor"
    ]
   },
   {
@@ -1477,7 +1487,10 @@
   },
   {
    "answer": "Hell is empty and all the devils are here",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Hell is empty"
+   ]
   },
   {
    "answer": "Apparel oft proclaims the man",
@@ -1485,6 +1498,418 @@
     "Clothes make the man"
    ],
    "tier": 3
+  },
+  {
+   "answer": "Puppy-dog",
+   "tier": 3
+  },
+  {
+   "answer": "Hurried",
+   "tier": 3
+  },
+  {
+   "answer": "Kissing",
+   "tier": 3
+  },
+  {
+   "answer": "Arouse",
+   "tier": 3
+  },
+  {
+   "answer": "Besmirch",
+   "tier": 3
+  },
+  {
+   "answer": "Bet",
+   "tier": 3
+  },
+  {
+   "answer": "Blushing",
+   "tier": 3
+  },
+  {
+   "answer": "Discontent",
+   "tier": 3
+  },
+  {
+   "answer": "Night owl",
+   "tier": 3
+  },
+  {
+   "answer": "Spotless reputation",
+   "tier": 3
+  },
+  {
+   "answer": "What's done is done",
+   "tier": 3,
+   "aliases": [
+    "What's done cannot be undone"
+   ]
+  },
+  {
+   "answer": "Faint-hearted",
+   "tier": 3
+  },
+  {
+   "answer": "For goodness' sake",
+   "tier": 3
+  },
+  {
+   "answer": "Lily-livered",
+   "tier": 3
+  },
+  {
+   "answer": "Love letter",
+   "tier": 3
+  },
+  {
+   "answer": "Cold comfort",
+   "tier": 3
+  },
+  {
+   "answer": "Murder most foul",
+   "tier": 3
+  },
+  {
+   "answer": "Fretful",
+   "tier": 3
+  },
+  {
+   "answer": "Fortune-teller",
+   "tier": 3
+  },
+  {
+   "answer": "Ladybird",
+   "tier": 3
+  },
+  {
+   "answer": "Misquote",
+   "tier": 3
+  },
+  {
+   "answer": "Retirement",
+   "tier": 3
+  },
+  {
+   "answer": "Unlock",
+   "tier": 3
+  },
+  {
+   "answer": "Upstairs",
+   "tier": 3
+  },
+  {
+   "answer": "Dislocate",
+   "tier": 3
+  },
+  {
+   "answer": "Stealthy",
+   "tier": 3
+  },
+  {
+   "answer": "Sportive",
+   "tier": 3
+  },
+  {
+   "answer": "Fool's paradise",
+   "tier": 3
+  },
+  {
+   "answer": "Devil incarnate",
+   "tier": 3
+  },
+  {
+   "answer": "Catch cold",
+   "tier": 3
+  },
+  {
+   "answer": "Send packing",
+   "tier": 3,
+   "aliases": [
+    "Sent packing"
+   ]
+  },
+  {
+   "answer": "Yeoman's service",
+   "tier": 3
+  },
+  {
+   "answer": "Without rhyme or reason",
+   "tier": 3,
+   "aliases": [
+    "Rhyme or reason"
+   ]
+  },
+  {
+   "answer": "Tongue-tied",
+   "tier": 3
+  },
+  {
+   "answer": "Lean and hungry look",
+   "tier": 3
+  },
+  {
+   "answer": "More sinned against than sinning",
+   "tier": 4,
+   "aliases": [
+    "I am a man more sinned against than sinning"
+   ]
+  },
+  {
+   "answer": "Nothing will come of nothing",
+   "tier": 4
+  },
+  {
+   "answer": "Sharper than a serpent's tooth",
+   "tier": 4,
+   "aliases": [
+    "How sharper than a serpent's tooth"
+   ]
+  },
+  {
+   "answer": "Kill all the lawyers",
+   "tier": 4,
+   "aliases": [
+    "Let's kill all the lawyers",
+    "The first thing we do, let's kill all the lawyers"
+   ]
+  },
+  {
+   "answer": "Sweets to the sweet",
+   "tier": 4
+  },
+  {
+   "answer": "Screw your courage to the sticking place",
+   "tier": 4,
+   "aliases": [
+    "Sticking place",
+    "Screw your courage"
+   ]
+  },
+  {
+   "answer": "The play's the thing",
+   "tier": 4,
+   "aliases": [
+    "The play's the thing wherein I'll catch the conscience of the king"
+   ]
+  },
+  {
+   "answer": "Sea of troubles",
+   "tier": 4
+  },
+  {
+   "answer": "Too too solid flesh",
+   "tier": 4,
+   "aliases": [
+    "O that this too too solid flesh would melt"
+   ]
+  },
+  {
+   "answer": "Witching hour",
+   "tier": 4,
+   "aliases": [
+    "The witching time of night",
+    "Witching time"
+   ]
+  },
+  {
+   "answer": "Mind's eye",
+   "tier": 4,
+   "aliases": [
+    "In my mind's eye"
+   ]
+  },
+  {
+   "answer": "Heart of hearts",
+   "tier": 4,
+   "aliases": [
+    "In my heart of hearts"
+   ]
+  },
+  {
+   "answer": "Unsex me here",
+   "tier": 4
+  },
+  {
+   "answer": "Tide in the affairs of men",
+   "tier": 4,
+   "aliases": [
+    "There is a tide in the affairs of men"
+   ]
+  },
+  {
+   "answer": "Not a mouse stirring",
+   "tier": 4
+  },
+  {
+   "answer": "Every inch a king",
+   "tier": 4
+  },
+  {
+   "answer": "There's daggers in men's smiles",
+   "tier": 4
+  },
+  {
+   "answer": "Love is a smoke",
+   "tier": 4
+  },
+  {
+   "answer": "Fortune's fool",
+   "tier": 4,
+   "aliases": [
+    "I am fortune's fool"
+   ]
+  },
+  {
+   "answer": "What's past is prologue",
+   "tier": 4,
+   "aliases": [
+    "Past is prologue"
+   ]
+  },
+  {
+   "answer": "The evil that men do",
+   "tier": 4,
+   "aliases": [
+    "The evil that men do lives after them"
+   ]
+  },
+  {
+   "answer": "Be not afraid of greatness",
+   "tier": 4
+  },
+  {
+   "answer": "Love all, trust a few",
+   "tier": 4
+  },
+  {
+   "answer": "Much Ado About Nothing",
+   "aliases": [
+    "Much ado"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A play's title, but a phrase all of its own now. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Thee",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Thou",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Forsooth",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Wherefore",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Alas",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Fie",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Methinks",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Hark",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Anon",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Prithee",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Zounds",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Swounds",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "'Sblood",
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Common speech in his day, not his coinage, but no one says it like the Bard. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1497,9 +1922,19 @@
     "Juliet",
     "Play",
     "Sonnet",
-    "Bard"
+    "Bard",
+    "Lady Macbeth",
+    "Othello",
+    "King Lear",
+    "Twelfth Night",
+    "The Tempest",
+    "Shakespeare's plays"
    ],
    "reason": "A play, a person or the bard himself. Which word or phrase?"
+  },
+  {
+   "answer": "Gadzooks",
+   "reason": "First recorded in the 1690s, long after the Bard was gone."
   }
  ],
  "section": "Borrowed words"

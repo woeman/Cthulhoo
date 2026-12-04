@@ -121,7 +121,9 @@
    "aliases": [
     "Mr Bennet",
     "The Bennets",
-    "Bennet"
+    "Bennet",
+    "Bennet sisters",
+    "Bennet girls"
    ],
    "tier": 2
   },
@@ -218,7 +220,9 @@
     "John Dashwood",
     "Margaret Dashwood",
     "Mrs Jennings",
-    "Sir John Middleton"
+    "Sir John Middleton",
+    "The Dashwoods",
+    "Dashwood sisters"
    ]
   },
   {
@@ -1149,6 +1153,176 @@
   {
    "answer": "Hugh Grant",
    "tier": 4
+  },
+  {
+   "answer": "Rupert Penry-Jones",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Ciarán Hinds",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Amanda Root",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Cosmo Jarvis",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Henry Golding",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Laurence Olivier",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Greer Garson",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Jonny Lee Miller",
+   "tier": 3,
+   "aliases": [
+    "Johnny Lee Miller"
+   ],
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Rosamund Pike",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Carey Mulligan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Felicity Jones",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Hattie Morahan",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Dan Stevens",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Jeremy Northam",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Toni Collette",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Alicia Silverstone",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An actor, not a character. The deep has seen the lake scene too."
+    }
+   ]
+  },
+  {
+   "answer": "Lovers' Vows",
+   "tier": 3
+  },
+  {
+   "answer": "The Beautiful Cassandra",
+   "aliases": [
+    "Cassandra"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "The Mysteries of Udolpho",
+   "aliases": [
+    "Udolpho"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Catherine Morland's favourite novel, by Ann Radcliffe. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1181,6 +1355,29 @@
     "Daphne Bridgerton"
    ],
    "reason": "A fine heroine, but not one of Austen's."
+  },
+  {
+   "answer": "Cassandra Austen",
+   "aliases": [
+    "Henry Austen",
+    "Tom Lefroy"
+   ],
+   "reason": "Family and friends of Jane Austen, not her characters."
+  },
+  {
+   "answer": "North and South",
+   "aliases": [
+    "Mr Thornton",
+    "Tess of the d'Urbervilles",
+    "Vanity Fair",
+    "Becky Sharp",
+    "Great Expectations",
+    "Miss Havisham",
+    "Frankenstein",
+    "Dorothea Brooke",
+    "Mrs Dalloway"
+   ],
+   "reason": "Another writer's book or character, not Austen's."
   }
  ],
  "section": "Word play"

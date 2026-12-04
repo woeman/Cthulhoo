@@ -4,49 +4,49 @@ category: myth
 flavor: Martyrs, healers and patrons of lost things. Sailors have prayed to a few of them on the way down.
 rules: Any saint recognised by a Christian church, by name with or without Saint or St.
 ---
-1 Saint Patrick | St Patrick | Patrick
-1 Saint Nicholas | St Nicholas | Nicholas
+1 Saint Patrick | St Patrick | Patrick | Patrick of Ireland | St Patrick of Ireland | St Paddy | Saint Paddy | Paddy
+1 Saint Nicholas | St Nicholas | Nicholas | Sinterklaas | Nicholas of Myra | St Nicholas of Myra | Nicholas of Bari | Saint Nick | St Nick
 1 Saint Peter | St Peter | Peter | Simon Peter
-1 Saint Paul | St Paul | Paul
-1 Saint George | St George | George
-1 Saint Francis of Assisi | St Francis | Francis of Assisi | Saint Francis
-1 Saint Valentine | St Valentine | Valentine
+1 Saint Paul | St Paul | Paul | Paul the Apostle | Apostle Paul | São Paulo
+1 Saint George | St George | George | Sant Jordi
+1 Saint Francis of Assisi | St Francis | Francis of Assisi | Saint Francis | Francis | San Francisco
+1 Saint Valentine | St Valentine | Valentine | Valentine of Rome | St Valentine of Rome | Valentine of Terni | St Valentine of Terni
 2 Saint Andrew | St Andrew | Andrew
 2 Saint David | St David | David | Dewi Sant
-2 Saint John | St John | John the Apostle | John the Evangelist
-2 Saint John the Baptist | John the Baptist
-2 Saint Joseph | St Joseph | Joseph
-2 Mary | Virgin Mary | Saint Mary | Our Lady | Mary, mother of Jesus | Blessed Virgin
-2 Saint Mary MacKillop | Mary MacKillop | MacKillop | St Mary of the Cross
+2 Saint John | St John | John the Apostle | John the Evangelist | John
+2 Saint John the Baptist | John the Baptist | San Juan | São João | San Giovanni
+2 Saint Joseph | St Joseph | Joseph | San José | São José
+2 Mary | Virgin Mary | Saint Mary | Our Lady | Mary, mother of Jesus | Blessed Virgin | Madonna | Our Lady of Guadalupe | Our Lady of Lourdes | Our Lady of Fatima | Mother of God | Theotokos
+2 Saint Mary MacKillop | Mary MacKillop | MacKillop | St Mary of the Cross | Mother Mary MacKillop | Mother Mary of the Cross
 2 Mother Teresa | Saint Teresa of Calcutta | Teresa of Calcutta | Saint Teresa of Calcutta | St Teresa of Calcutta | Teresa of Calcutta
-2 Joan of Arc | Saint Joan | Jeanne d'Arc
-2 Saint Christopher | St Christopher | Christopher
-2 Saint Anthony | St Anthony | Anthony of Padua | Anthony the Great | St Anthony of Padua | St Anthony the Great | Anthony of Egypt | Antony the Great
+2 Joan of Arc | Saint Joan | Jeanne d'Arc | Joan | St Joan of Arc | Saint Joan of Arc
+2 Saint Christopher | St Christopher | Christopher | St Kitts | Saint Kitts
+2 Saint Anthony | St Anthony | Anthony of Padua | Anthony the Great | St Anthony of Padua | St Anthony the Great | Anthony of Egypt | Antony the Great | Anthony | Antony | St Anthony of Egypt
 2 Saint Augustine | Augustine of Hippo | Augustine
 2 Saint Thomas Aquinas | Thomas Aquinas | Aquinas
-2 Saint Thomas | Doubting Thomas | Thomas the Apostle | Saint Thomas the Apostle | St Thomas the Apostle | Thomas the Apostle | Doubting Thomas
+2 Saint Thomas | Doubting Thomas | Thomas the Apostle | Saint Thomas the Apostle | St Thomas the Apostle | Thomas the Apostle | Doubting Thomas | Thomas
 2 Saint Matthew | Matthew
-2 Saint Mark | Mark
+2 Saint Mark | Mark | San Marco
 2 Saint Luke | Luke
 2 Saint Stephen | Stephen
 2 Saint James | James
-2 Saint Jude | Jude
+2 Saint Jude | Jude | Jude Thaddeus | Judas Thaddaeus | Thaddeus
 2 Saint Bartholomew | Bartholomew
 2 Saint Philip | Philip
 2 Saint Simon | Simon
 2 Saint Matthias | Matthias
-2 Mary Magdalene | Saint Mary Magdalene
+2 Mary Magdalene | Saint Mary Magdalene | Magdalene | Magdalen | St Mary Magdalen
 2 Saint Benedict | Benedict
-2 Saint Bernadette | Bernadette
-2 Saint Teresa of Ávila | Teresa of Avila
-2 Saint Thérèse of Lisieux | Therese of Lisieux | The Little Flower
-2 Saint Catherine | Catherine of Siena | Catherine of Alexandria | St Catherine of Siena | St Catherine of Alexandria
-3 Saint Bridget | Saint Brigid | Brigid of Kildare | St Brigid of Kildare | St Brigid | Saint Bride | St Bride
+2 Saint Bernadette | Bernadette | Bernadette of Lourdes | Bernadette Soubirous
+2 Saint Teresa of Ávila | Teresa of Avila | St Teresa | Saint Teresa | Teresa of Jesus | St Teresa of Jesus
+2 Saint Thérèse of Lisieux | Therese of Lisieux | The Little Flower | St Therese | Saint Therese | Therese
+2 Saint Catherine | Catherine of Siena | Catherine of Alexandria | St Catherine of Siena | St Catherine of Alexandria | Catherine
+3 Saint Bridget | Saint Brigid | Brigid of Kildare | St Brigid of Kildare | St Brigid | Saint Bride | St Bride | Bridget | Brigid
 3 Saint Columba | Columba
 3 Saint Swithin | St Swithun | Swithin
-3 Saint Cecilia | Cecilia
-3 Saint Agnes | Agnes
-3 Saint Lucy | Santa Lucia | Lucia
+3 Saint Cecilia | Cecilia | Cecilia of Rome | St Cecilia of Rome
+3 Saint Agnes | Agnes | Agnes of Rome | St Agnes of Rome
+3 Saint Lucy | Santa Lucia | Lucia | Lucy of Syracuse | St Lucy of Syracuse
 3 Saint Barbara | Barbara
 3 Saint Sebastian | Sebastian
 3 Saint Lawrence | Lawrence
@@ -54,62 +54,80 @@ rules: Any saint recognised by a Christian church, by name with or without Saint
 3 Saint Ambrose | Ambrose
 3 Saint Gregory | Gregory the Great | St Gregory the Great | Pope Gregory the Great | Gregory I
 3 Saint Basil | Basil
-3 Saint Cyril | Saint Methodius | Cyril and Methodius | St Methodius | St Cyril and Methodius
+3 Saint Cyril | Saint Methodius | Cyril and Methodius | St Methodius | St Cyril and Methodius | Cyril
 3 Saint Boniface | Boniface
 3 Saint Bede | Venerable Bede | Bede
 3 Saint Cuthbert | Cuthbert
 3 Saint Aidan | Aidan
 3 Saint Alban | Alban
-3 Saint Thomas Becket | Thomas Becket | Becket
+3 Saint Thomas Becket | Thomas Becket | Becket | Thomas of Canterbury | St Thomas of Canterbury
 3 Saint Thomas More | Thomas More
 3 Saint Edward the Confessor | Edward the Confessor
 3 Saint Dunstan | Dunstan
 3 Saint Hilda | Hilda
 3 Saint Ignatius of Loyola | Ignatius Loyola | Ignatius
 3 Saint Francis Xavier | Francis Xavier
-3 Saint Dominic | Dominic
-3 Saint Clare | Clare of Assisi
+3 Saint Dominic | Dominic | Santo Domingo
+3 Saint Clare | Clare of Assisi | Clare
 3 Saint Vincent de Paul | Vincent de Paul
-3 Saint Padre Pio | Padre Pio | Pio
-3 Saint John Paul II | Pope John Paul II | John Paul II
+3 Saint Padre Pio | Padre Pio | Pio | Pio of Pietrelcina | Padre Pio of Pietrelcina
+3 Saint John Paul II | Pope John Paul II | John Paul II | John Paul the Great | Pope John Paul
 3 Saint Maximilian Kolbe | Maximilian Kolbe | Kolbe
-3 Saint Josephine Bakhita | Bakhita
+3 Saint Josephine Bakhita | Bakhita | Josephine Bakhita
 3 Saint Kateri Tekakwitha | Kateri Tekakwitha
 3 Saint Juan Diego | Juan Diego
-3 Saint Rose of Lima | Rose of Lima
-3 Saint Martin of Tours | Martin of Tours
+3 Saint Rose of Lima | Rose of Lima | St Rose | Saint Rose
+3 Saint Martin of Tours | Martin of Tours | Saint Martin | St Martin | Martin
 3 Saint Martin de Porres | Martin de Porres
 3 Saint Wenceslas | Good King Wenceslas | Wenceslaus | Saint Wenceslaus | St Wenceslaus
 3 Saint Olaf | Olaf
 3 Saint Stanislaus | Stanislaus
 3 Saint Casimir | Casimir
-3 Saint Elizabeth of Hungary
-3 Saint Hildegard | Hildegard of Bingen
-3 Saint Gertrude
-3 Saint Ursula
-3 Saint Denis | Saint Dionysius
-3 Saint Genevieve
-3 Saint Bernard | Bernard of Clairvaux
-3 Saint Blaise
-4 Saint Erasmus | Saint Elmo | St Elmo
-4 Saint Brendan | Brendan the Navigator
-4 Saint Kevin | Kevin of Glendalough
+3 Saint Elizabeth of Hungary | Elizabeth of Hungary | St Elizabeth of Hungary
+3 Saint Hildegard | Hildegard of Bingen | Hildegard
+3 Saint Gertrude | Gertrude
+3 Saint Ursula | Ursula
+3 Saint Denis | Saint Dionysius | Denis | Dionysius
+3 Saint Genevieve | Genevieve
+3 Saint Bernard | Bernard of Clairvaux | Bernard
+3 Saint Blaise | Blaise
+4 Saint Erasmus | Saint Elmo | St Elmo | Erasmus | Elmo
+4 Saint Brendan | Brendan the Navigator | Brendan | Brendan of Clonfert | St Brendan of Clonfert
+4 Saint Kevin | Kevin of Glendalough | Kevin
 4 Saint Columbanus | Columbanus
-4 Saint Kilian
-4 Saint Ninian
-4 Saint Mungo | Kentigern | Saint Kentigern | St Kentigern | Kentigern
-4 Saint Margaret of Scotland
-4 Saint Piran
-4 Saint Petroc
-4 Saint Monica
-4 Saint Anne | Saint Ann | Anne
+4 Saint Kilian | Kilian
+4 Saint Ninian | Ninian
+4 Saint Mungo | Kentigern | Saint Kentigern | St Kentigern | Kentigern | Mungo
+4 Saint Margaret of Scotland | Margaret of Scotland | St Margaret of Scotland | St Margaret | Saint Margaret | Margaret
+4 Saint Piran | Piran
+4 Saint Petroc | Petroc
+4 Saint Monica | Monica | Monica of Hippo
+4 Saint Anne | Saint Ann | Anne | Ann
 4 Saint Joachim | Joachim
 4 Saint Elizabeth | Elizabeth
-4 Saint Mary of Egypt
+4 Saint Mary of Egypt | Mary of Egypt
 4 Saint Simeon Stylites | Simeon Stylites
 4 Saint Expedite | Expeditus
 6 Saint Drogo | Drogo :: The patron saint of ugly people, and of coffee. Struck by a disfiguring illness, he lived for decades as a hermit.
-x Saint | Saints | Holy | Pope | Bishop | Priest | Nun | Monk | Martyr | Angel :: Which saint? The deep wants a name.
+x Saint | Saints | Holy | Pope | Bishop | Priest | Nun | Monk | Martyr | Angel | All Saints | All Saints Day | Patron saint :: Which saint? The deep wants a name.
 x Jesus | Christ | God | Buddha | Muhammad :: Holy, but not usually called a saint.
 # Widened 29 Nov 2026
-4+ Saint Michael / St Michael / Michael the Archangel / Archangel Michael | Saint Gabriel / St Gabriel / Archangel Gabriel / Gabriel the Archangel | Saint Raphael / St Raphael / Archangel Raphael / Raphael the Archangel | Saint Athanasius / St Athanasius / Athanasius | Saint John Chrysostom / St John Chrysostom / John Chrysostom / Saint Chrysostom / St Chrysostom | Saint Leo the Great / St Leo the Great / Leo the Great / Pope Leo the Great / Leo I | Saint Irenaeus / St Irenaeus / Irenaeus | Saint Polycarp / St Polycarp / Polycarp | Saint Ignatius of Antioch / St Ignatius of Antioch / Ignatius of Antioch | Saint Justin Martyr / St Justin Martyr / Justin Martyr | Saint Perpetua / St Perpetua / Perpetua | Saint Felicity / St Felicity / Saint Felicitas / St Felicitas | Saint Agatha / St Agatha | Saint Margaret of Antioch / St Margaret of Antioch / Margaret of Antioch | Saint Bridget of Sweden / St Bridget of Sweden / Bridget of Sweden / Saint Birgitta / St Birgitta | Saint Dymphna / St Dymphna / Dymphna | Saint Rita of Cascia / St Rita of Cascia / Rita of Cascia / Saint Rita / St Rita | Saint Bonaventure / St Bonaventure / Bonaventure | Saint Albert the Great / St Albert the Great / Albert the Great / Albertus Magnus | Saint Francis de Sales / St Francis de Sales / Francis de Sales | Saint Charles Borromeo / St Charles Borromeo / Charles Borromeo | Saint Philip Neri / St Philip Neri / Philip Neri | Saint Aloysius Gonzaga / St Aloysius Gonzaga / Aloysius Gonzaga / Saint Aloysius / St Aloysius | Saint John of the Cross / St John of the Cross / John of the Cross | Saint John Bosco / St John Bosco / John Bosco / Don Bosco | Saint John Vianney / St John Vianney / John Vianney / Curé of Ars | Saint Pius X / St Pius X / Pius X / Pope Pius X | Saint Peter Claver / St Peter Claver / Peter Claver | Saint Isidore of Seville / St Isidore of Seville / Isidore of Seville | Saint Isidore the Farmer / St Isidore the Farmer / Isidore the Farmer | Saint Gerard Majella / St Gerard Majella / Gerard Majella | Saint Faustina / St Faustina / Faustina / Faustina Kowalska | Saint Edith Stein / St Edith Stein / Edith Stein / Teresa Benedicta of the Cross | Saint Oscar Romero / St Oscar Romero / Oscar Romero / Óscar Romero / Archbishop Romero | Saint John XXIII / St John XXIII / John XXIII / Pope John XXIII | Saint Paul VI / St Paul VI / Paul VI / Pope Paul VI | Saint Frances Xavier Cabrini / St Frances Xavier Cabrini / Frances Xavier Cabrini / Mother Cabrini / Frances Cabrini | Saint Elizabeth Ann Seton / St Elizabeth Ann Seton / Elizabeth Ann Seton / Mother Seton | Saint Katharine Drexel / St Katharine Drexel / Katharine Drexel | Saint Damien of Molokai / St Damien of Molokai / Damien of Molokai / Father Damien / Saint Damien / St Damien | Saint Marianne Cope / St Marianne Cope / Marianne Cope / Mother Marianne | Saint Junípero Serra / St Junípero Serra / Junípero Serra / Junipero Serra | Saint André Bessette / St André Bessette / André Bessette / Brother André / Andre Bessette | Saint Peter Chanel / St Peter Chanel / Peter Chanel | Saint Lorenzo Ruiz / St Lorenzo Ruiz / Lorenzo Ruiz | Saint Andrew Kim Taegon / St Andrew Kim Taegon / Andrew Kim Taegon | Saint Paul Miki / St Paul Miki / Paul Miki | Saint Charles Lwanga / St Charles Lwanga / Charles Lwanga | Saint Josemaría Escrivá / St Josemaría Escrivá / Josemaría Escrivá / Josemaria Escriva | Saint Gianna Beretta Molla / St Gianna Beretta Molla / Gianna Beretta Molla | Saint Carlo Acutis / St Carlo Acutis / Carlo Acutis | Saint Pier Giorgio Frassati / St Pier Giorgio Frassati / Pier Giorgio Frassati | Saint Louis IX / St Louis IX / Louis IX / Saint Louis / King Louis IX | Saint Helena / St Helena / Helena of Constantinople | Saint Vladimir the Great / St Vladimir the Great / Vladimir the Great / Vladimir of Kiev | Saint Olga of Kiev / St Olga of Kiev / Olga of Kiev | Saint Sergius of Radonezh / St Sergius of Radonezh / Sergius of Radonezh | Saint Seraphim of Sarov / St Seraphim of Sarov / Seraphim of Sarov | Saint Nino / St Nino / Nino of Georgia | Saint Gregory the Illuminator / St Gregory the Illuminator / Gregory the Illuminator | Saint Moses the Black / St Moses the Black / Moses the Black | Saint Pachomius / St Pachomius / Pachomius | Saint Ephrem / St Ephrem / Ephrem / Ephrem the Syrian | Saint Barnabas / St Barnabas / Barnabas | Saint Timothy / St Timothy | Saint Titus / St Titus | Saint Martha / St Martha | Saint Lazarus / St Lazarus | Saint Joseph of Arimathea / St Joseph of Arimathea / Joseph of Arimathea | Saint Nicodemus / St Nicodemus / Nicodemus | Saint Longinus / St Longinus / Longinus | Saint Veronica / St Veronica | Saint Dismas / St Dismas / Dismas / The Good Thief | Saint Zechariah / St Zechariah | Saint Apollonia / St Apollonia / Apollonia | Saint Vitus / St Vitus | Saint Florian / St Florian | Saint Hubert / St Hubert | Saint Giles / St Giles | Saint Roch / St Roch / Saint Rocco / St Rocco | Saint Leonard / St Leonard | Saint Eligius / St Eligius / Eligius / Saint Eloi / St Eloi | Saint Crispin / St Crispin / Crispin | Saint Crispian / St Crispian / Crispian | Saint Fiacre / St Fiacre / Fiacre | Saint Chad / St Chad | Saint Wilfrid / St Wilfrid / Wilfrid | Saint Oswald / St Oswald | Saint Edmund the Martyr / St Edmund the Martyr / Edmund the Martyr / Saint Edmund / St Edmund | Saint Etheldreda / St Etheldreda / Etheldreda / Saint Audrey / St Audrey | Saint Frideswide / St Frideswide / Frideswide | Saint Anselm / St Anselm / Anselm / Anselm of Canterbury | Saint Hugh of Lincoln / St Hugh of Lincoln / Hugh of Lincoln | Saint Augustine of Canterbury / St Augustine of Canterbury / Augustine of Canterbury | Saint Winefride / St Winefride / Winefride / Saint Winifred / St Winifred | Saint Teilo / St Teilo / Teilo | Saint Illtud / St Illtud / Illtud | Saint Asaph / St Asaph / Asaph | Saint Beuno / St Beuno / Beuno | Saint Malachy / St Malachy / Malachy | Saint Oliver Plunkett / St Oliver Plunkett / Oliver Plunkett | Saint Finbarr / St Finbarr / Finbarr / Fin Barre | Saint Ciarán / St Ciarán / Ciarán / Saint Ciaran / St Ciaran / Saint Kieran / St Kieran | Saint Canice / St Canice / Canice | Saint Fursey / St Fursey / Fursey | Saint Gall / St Gall | Saint Willibrord / St Willibrord / Willibrord | Saint Ansgar / St Ansgar / Ansgar | Saint Eric of Sweden / St Eric of Sweden / Eric of Sweden | Saint Canute / St Canute / Saint Knut / St Knut | Saint Henry II / St Henry II / Henry II | Saint Stephen of Hungary / St Stephen of Hungary / Stephen of Hungary | Saint Ladislaus / St Ladislaus / Ladislaus | Saint Adalbert / St Adalbert / Adalbert | Saint Hedwig / St Hedwig / Hedwig | Saint Jadwiga / St Jadwiga / Jadwiga | Saint John of Nepomuk / St John of Nepomuk / John of Nepomuk / John Nepomucene | Saint Ludmila / St Ludmila / Ludmila | Saint Nicholas of Flüe / St Nicholas of Flüe / Nicholas of Flüe / Nicholas of Flue / Brother Klaus | Saint Bruno / St Bruno | Saint Norbert / St Norbert / Norbert | Saint Romuald / St Romuald / Romuald | Saint Scholastica / St Scholastica / Scholastica | Saint Peter Canisius / St Peter Canisius / Peter Canisius | Saint Robert Bellarmine / St Robert Bellarmine / Robert Bellarmine | Saint Edmund Campion / St Edmund Campion / Edmund Campion | Saint John Fisher / St John Fisher / John Fisher | Saint Margaret Clitherow / St Margaret Clitherow / Margaret Clitherow | Saint Nicholas Owen / St Nicholas Owen / Nicholas Owen | Saint Bernardine of Siena / St Bernardine of Siena / Bernardine of Siena | Saint Anthony Mary Claret / St Anthony Mary Claret / Anthony Mary Claret | Saint Alphonsus Liguori / St Alphonsus Liguori / Alphonsus Liguori | Saint Louis de Montfort / St Louis de Montfort / Louis de Montfort | Saint Catherine Labouré / St Catherine Labouré / Catherine Labouré / Catherine Laboure | Saint John Baptist de La Salle / St John Baptist de La Salle / John Baptist de La Salle / Jean-Baptiste de La Salle | Saint Vincent Ferrer / St Vincent Ferrer / Vincent Ferrer | Saint John of God / St John of God / John of God | Saint Peter of Alcántara / St Peter of Alcántara / Peter of Alcántara | Saint James the Greater / St James the Greater / James the Greater / Saint Santiago / St Santiago / James son of Zebedee | Saint James the Less / St James the Less / James the Less | Saint Toribio / St Toribio / Toribio | Saint Mariana de Jesús / St Mariana de Jesús / Mariana de Jesús | Saint Zélie Martin / St Zélie Martin / Zélie Martin / Louis Martin | Saint Margaret Mary Alacoque / St Margaret Mary Alacoque / Margaret Mary Alacoque | Saint Maria Goretti / St Maria Goretti / Maria Goretti | Saint Gemma Galgani / St Gemma Galgani / Gemma Galgani | Saint Elizabeth of Portugal / St Elizabeth of Portugal / Elizabeth of Portugal | Saint Clotilde / St Clotilde / Clotilde | Saint Radegund / St Radegund / Radegund | Saint Odile / St Odile / Odile | Saint Walburga / St Walburga / Walburga | Saint Lioba / St Lioba / Lioba | Saint Ita / St Ita | Saint Thecla / St Thecla / Thecla | Saint Frumentius / St Frumentius / Frumentius | Saint Mesrop / St Mesrop / Mesrop | Saint Macarius / St Macarius / Macarius | Saint Cosmas and Damian / St Cosmas and Damian / Cosmas and Damian / Saint Cosmas / St Cosmas / Saint Damian / St Damian | Saint Benedict Joseph Labre / St Benedict Joseph Labre / Benedict Joseph Labre | Saint Joseph of Cupertino / St Joseph of Cupertino / Joseph of Cupertino | Saint John Henry Newman / St John Henry Newman / John Henry Newman / Cardinal Newman
+4+ Saint Michael / St Michael / Michael the Archangel / Archangel Michael / Michael | Saint Gabriel / St Gabriel / Archangel Gabriel / Gabriel the Archangel / Gabriel | Saint Raphael / St Raphael / Archangel Raphael / Raphael the Archangel / Raphael | Saint Athanasius / St Athanasius / Athanasius | Saint John Chrysostom / St John Chrysostom / John Chrysostom / Saint Chrysostom / St Chrysostom | Saint Leo the Great / St Leo the Great / Leo the Great / Pope Leo the Great / Leo I | Saint Irenaeus / St Irenaeus / Irenaeus | Saint Polycarp / St Polycarp / Polycarp | Saint Ignatius of Antioch / St Ignatius of Antioch / Ignatius of Antioch | Saint Justin Martyr / St Justin Martyr / Justin Martyr | Saint Perpetua / St Perpetua / Perpetua / Perpetua and Felicity | Saint Felicity / St Felicity / Saint Felicitas / St Felicitas | Saint Agatha / St Agatha / Agatha | Saint Margaret of Antioch / St Margaret of Antioch / Margaret of Antioch | Saint Bridget of Sweden / St Bridget of Sweden / Bridget of Sweden / Saint Birgitta / St Birgitta | Saint Dymphna / St Dymphna / Dymphna | Saint Rita of Cascia / St Rita of Cascia / Rita of Cascia / Saint Rita / St Rita / Rita | Saint Bonaventure / St Bonaventure / Bonaventure | Saint Albert the Great / St Albert the Great / Albert the Great / Albertus Magnus | Saint Francis de Sales / St Francis de Sales / Francis de Sales | Saint Charles Borromeo / St Charles Borromeo / Charles Borromeo | Saint Philip Neri / St Philip Neri / Philip Neri | Saint Aloysius Gonzaga / St Aloysius Gonzaga / Aloysius Gonzaga / Saint Aloysius / St Aloysius | Saint John of the Cross / St John of the Cross / John of the Cross | Saint John Bosco / St John Bosco / John Bosco / Don Bosco | Saint John Vianney / St John Vianney / John Vianney / Curé of Ars | Saint Pius X / St Pius X / Pius X / Pope Pius X | Saint Peter Claver / St Peter Claver / Peter Claver | Saint Isidore of Seville / St Isidore of Seville / Isidore of Seville / St Isidore / Saint Isidore / Isidore | Saint Isidore the Farmer / St Isidore the Farmer / Isidore the Farmer | Saint Gerard Majella / St Gerard Majella / Gerard Majella / St Gerard / Saint Gerard / Gerard | Saint Faustina / St Faustina / Faustina / Faustina Kowalska | Saint Edith Stein / St Edith Stein / Edith Stein / Teresa Benedicta of the Cross | Saint Oscar Romero / St Oscar Romero / Oscar Romero / Óscar Romero / Archbishop Romero / Romero | Saint John XXIII / St John XXIII / John XXIII / Pope John XXIII | Saint Paul VI / St Paul VI / Paul VI / Pope Paul VI | Saint Frances Xavier Cabrini / St Frances Xavier Cabrini / Frances Xavier Cabrini / Mother Cabrini / Frances Cabrini | Saint Elizabeth Ann Seton / St Elizabeth Ann Seton / Elizabeth Ann Seton / Mother Seton | Saint Katharine Drexel / St Katharine Drexel / Katharine Drexel | Saint Damien of Molokai / St Damien of Molokai / Damien of Molokai / Father Damien / Saint Damien / St Damien / Damien | Saint Marianne Cope / St Marianne Cope / Marianne Cope / Mother Marianne | Saint Junípero Serra / St Junípero Serra / Junípero Serra / Junipero Serra | Saint André Bessette / St André Bessette / André Bessette / Brother André / Andre Bessette | Saint Peter Chanel / St Peter Chanel / Peter Chanel | Saint Lorenzo Ruiz / St Lorenzo Ruiz / Lorenzo Ruiz | Saint Andrew Kim Taegon / St Andrew Kim Taegon / Andrew Kim Taegon / St Andrew Kim / Saint Andrew Kim / Andrew Kim | Saint Paul Miki / St Paul Miki / Paul Miki | Saint Charles Lwanga / St Charles Lwanga / Charles Lwanga | Saint Josemaría Escrivá / St Josemaría Escrivá / Josemaría Escrivá / Josemaria Escriva | Saint Gianna Beretta Molla / St Gianna Beretta Molla / Gianna Beretta Molla | Saint Carlo Acutis / St Carlo Acutis / Carlo Acutis | Saint Pier Giorgio Frassati / St Pier Giorgio Frassati / Pier Giorgio Frassati | Saint Louis IX / St Louis IX / Louis IX / Saint Louis / King Louis IX / Louis | Saint Helena / St Helena / Helena of Constantinople / Helena | Saint Vladimir the Great / St Vladimir the Great / Vladimir the Great / Vladimir of Kiev / St Vladimir / Saint Vladimir / Vladimir | Saint Olga of Kiev / St Olga of Kiev / Olga of Kiev / St Olga / Saint Olga / Olga | Saint Sergius of Radonezh / St Sergius of Radonezh / Sergius of Radonezh / St Sergius / Saint Sergius / Sergius | Saint Seraphim of Sarov / St Seraphim of Sarov / Seraphim of Sarov / St Seraphim / Saint Seraphim / Seraphim | Saint Nino / St Nino / Nino of Georgia / Nino | Saint Gregory the Illuminator / St Gregory the Illuminator / Gregory the Illuminator | Saint Moses the Black / St Moses the Black / Moses the Black | Saint Pachomius / St Pachomius / Pachomius | Saint Ephrem / St Ephrem / Ephrem / Ephrem the Syrian | Saint Barnabas / St Barnabas / Barnabas | Saint Timothy / St Timothy / Timothy | Saint Titus / St Titus / Titus | Saint Martha / St Martha / Martha | Saint Lazarus / St Lazarus / Lazarus | Saint Joseph of Arimathea / St Joseph of Arimathea / Joseph of Arimathea | Saint Nicodemus / St Nicodemus / Nicodemus | Saint Longinus / St Longinus / Longinus | Saint Veronica / St Veronica | Saint Dismas / St Dismas / Dismas / The Good Thief | Saint Zechariah / St Zechariah | Saint Apollonia / St Apollonia / Apollonia | Saint Vitus / St Vitus / Vitus | Saint Florian / St Florian / Florian | Saint Hubert / St Hubert / Hubert | Saint Giles / St Giles / Giles | Saint Roch / St Roch / Saint Rocco / St Rocco / Roch / Rocco | Saint Leonard / St Leonard / Leonard | Saint Eligius / St Eligius / Eligius / Saint Eloi / St Eloi / Eloi | Saint Crispin / St Crispin / Crispin | Saint Crispian / St Crispian / Crispian | Saint Fiacre / St Fiacre / Fiacre | Saint Chad / St Chad / Chad | Saint Wilfrid / St Wilfrid / Wilfrid | Saint Oswald / St Oswald / Oswald | Saint Edmund the Martyr / St Edmund the Martyr / Edmund the Martyr / Saint Edmund / St Edmund / Edmund | Saint Etheldreda / St Etheldreda / Etheldreda / Saint Audrey / St Audrey / Audrey | Saint Frideswide / St Frideswide / Frideswide | Saint Anselm / St Anselm / Anselm / Anselm of Canterbury | Saint Hugh of Lincoln / St Hugh of Lincoln / Hugh of Lincoln / St Hugh / Saint Hugh / Hugh | Saint Augustine of Canterbury / St Augustine of Canterbury / Augustine of Canterbury | Saint Winefride / St Winefride / Winefride / Saint Winifred / St Winifred | Saint Teilo / St Teilo / Teilo | Saint Illtud / St Illtud / Illtud | Saint Asaph / St Asaph / Asaph | Saint Beuno / St Beuno / Beuno | Saint Malachy / St Malachy / Malachy | Saint Oliver Plunkett / St Oliver Plunkett / Oliver Plunkett | Saint Finbarr / St Finbarr / Finbarr / Fin Barre | Saint Ciarán / St Ciarán / Ciarán / Saint Ciaran / St Ciaran / Saint Kieran / St Kieran / Kieran | Saint Canice / St Canice / Canice | Saint Fursey / St Fursey / Fursey | Saint Gall / St Gall / Gall | Saint Willibrord / St Willibrord / Willibrord | Saint Ansgar / St Ansgar / Ansgar | Saint Eric of Sweden / St Eric of Sweden / Eric of Sweden / St Eric / Saint Eric / Eric | Saint Canute / St Canute / Saint Knut / St Knut / Canute / Knut | Saint Henry II / St Henry II / Henry II | Saint Stephen of Hungary / St Stephen of Hungary / Stephen of Hungary | Saint Ladislaus / St Ladislaus / Ladislaus | Saint Adalbert / St Adalbert / Adalbert | Saint Hedwig / St Hedwig / Hedwig | Saint Jadwiga / St Jadwiga / Jadwiga | Saint John of Nepomuk / St John of Nepomuk / John of Nepomuk / John Nepomucene | Saint Ludmila / St Ludmila / Ludmila | Saint Nicholas of Flüe / St Nicholas of Flüe / Nicholas of Flüe / Nicholas of Flue / Brother Klaus | Saint Bruno / St Bruno / Bruno | Saint Norbert / St Norbert / Norbert | Saint Romuald / St Romuald / Romuald | Saint Scholastica / St Scholastica / Scholastica | Saint Peter Canisius / St Peter Canisius / Peter Canisius | Saint Robert Bellarmine / St Robert Bellarmine / Robert Bellarmine | Saint Edmund Campion / St Edmund Campion / Edmund Campion | Saint John Fisher / St John Fisher / John Fisher | Saint Margaret Clitherow / St Margaret Clitherow / Margaret Clitherow | Saint Nicholas Owen / St Nicholas Owen / Nicholas Owen | Saint Bernardine of Siena / St Bernardine of Siena / Bernardine of Siena / St Bernardino / Saint Bernardino / Bernardino / Bernardino of Siena | Saint Anthony Mary Claret / St Anthony Mary Claret / Anthony Mary Claret | Saint Alphonsus Liguori / St Alphonsus Liguori / Alphonsus Liguori | Saint Louis de Montfort / St Louis de Montfort / Louis de Montfort | Saint Catherine Labouré / St Catherine Labouré / Catherine Labouré / Catherine Laboure | Saint John Baptist de La Salle / St John Baptist de La Salle / John Baptist de La Salle / Jean-Baptiste de La Salle | Saint Vincent Ferrer / St Vincent Ferrer / Vincent Ferrer | Saint John of God / St John of God / John of God | Saint Peter of Alcántara / St Peter of Alcántara / Peter of Alcántara | Saint James the Greater / St James the Greater / James the Greater / Saint Santiago / St Santiago / James son of Zebedee / James the Great / Santiago / St Jacques / Saint-Jacques | Saint James the Less / St James the Less / James the Less | Saint Toribio / St Toribio / Toribio | Saint Mariana de Jesús / St Mariana de Jesús / Mariana de Jesús | Saint Zélie Martin / St Zélie Martin / Zélie Martin / Louis Martin | Saint Margaret Mary Alacoque / St Margaret Mary Alacoque / Margaret Mary Alacoque | Saint Maria Goretti / St Maria Goretti / Maria Goretti | Saint Gemma Galgani / St Gemma Galgani / Gemma Galgani / St Gemma / Saint Gemma / Gemma | Saint Elizabeth of Portugal / St Elizabeth of Portugal / Elizabeth of Portugal | Saint Clotilde / St Clotilde / Clotilde | Saint Radegund / St Radegund / Radegund | Saint Odile / St Odile / Odile | Saint Walburga / St Walburga / Walburga | Saint Lioba / St Lioba / Lioba | Saint Ita / St Ita / Ita | Saint Thecla / St Thecla / Thecla | Saint Frumentius / St Frumentius / Frumentius | Saint Mesrop / St Mesrop / Mesrop | Saint Macarius / St Macarius / Macarius | Saint Cosmas and Damian / St Cosmas and Damian / Cosmas and Damian / Saint Cosmas / St Cosmas / Saint Damian / St Damian / Cosmas / Damian | Saint Benedict Joseph Labre / St Benedict Joseph Labre / Benedict Joseph Labre | Saint Joseph of Cupertino / St Joseph of Cupertino / Joseph of Cupertino | Saint John Henry Newman / St John Henry Newman / John Henry Newman / Cardinal Newman
+# Widened 4 Dec 2026 (N33)
+4 Saint Didacus | St Didacus | Didacus | Diego de Alcalá | Diego of Alcalá
+4 Saint Januarius | St Januarius | Januarius | San Gennaro | Gennaro
+4 Saint Maurice | St Maurice | Maurice | St Moritz | Sankt Moritz
+4 Saint Torpes | St Torpes | Torpes of Pisa | Saint Tropez | St Tropez
+4 Saint Remigius | St Remigius | Remigius | Saint Rémy | St Rémy | Saint Remi
+4 Saint Malo | St Malo | Machutus | Saint Maclou
+4 Saint Brioc | St Brioc | Brioc | Saint Brieuc | St Brieuc
+4 Saint Austell | St Austell | Austol
+4 Saint Neot | St Neot | Neot
+4 Saint Ivo | St Ivo | Ivo of Kermartin | Saint Yves | St Yves | Saint Ives | St Ives
+4+ Saint Simeon / St Simeon / Simeon / Simeon the God-Receiver | Saint Samson / St Samson / Samson of Dol | Saint Magnus / St Magnus / Magnus of Orkney / Magnus Erlendsson | Saint Osmund / St Osmund / Osmund | Saint Wulfstan / St Wulfstan / Wulfstan | Saint Richard / St Richard / Richard of Chichester | Saint Paul of the Cross / St Paul of the Cross / Paul of the Cross | Saint Edwin / St Edwin / Edwin of Northumbria | Saint Werburgh / St Werburgh / Werburgh | Saint Cyprian / St Cyprian / Cyprian / Cyprian of Carthage | Saint Cedd / St Cedd / Cedd | Saint Linus / St Linus / Pope Linus | Saint Sixtus / St Sixtus / Pope Sixtus / Sixtus II | Saint Constantine / St Constantine / Constantine the Great / Constantine | Saint John Neumann / St John Neumann / John Neumann | Saint Jane Frances de Chantal / St Jane Frances de Chantal / Jane Frances de Chantal | Saint Joan of Valois / St Joan of Valois / Joan of France | Saint Erkenwald / St Erkenwald / Erkenwald | Saint Paulinus / St Paulinus / Paulinus of York | Saint Birinus / St Birinus / Birinus | Saint Felix / St Felix / Felix of Dunwich | Saint Botolph / St Botolph / Botolph | Saint Guthlac / St Guthlac / Guthlac | Saint Germanus / St Germanus / Germanus of Auxerre | Saint Angela Merici / St Angela Merici / Angela Merici | Saint Louise de Marillac / St Louise de Marillac / Louise de Marillac | Saint Augustine Zhao Rong / St Augustine Zhao Rong / Augustine Zhao Rong | Saint Pedro Calungsod / St Pedro Calungsod / Pedro Calungsod | Saint Francis Borgia / St Francis Borgia / Francis Borgia | Saint Gabriel Possenti / St Gabriel Possenti / Gabriel Possenti | Saint Clement / St Clement / Pope Clement / Clement of Rome / Clement I | Saint Cletus / St Cletus / Anacletus / Pope Cletus | Saint Cornelius / St Cornelius / Pope Cornelius | Saint Blandina / St Blandina / Blandina | Saint Stanislaus Kostka / St Stanislaus Kostka / Stanislaus Kostka | Saint Peregrine / St Peregrine / Peregrine Laziosi | Saint Pancras / St Pancras / Pancras
+2+~ Santa Claus / Santa | Father Christmas | Kris Kringle :: The legend grew from Saint Nicholas. The deep counts the saint.
+4+~ Moses | Abraham | Noah | Elijah / Elias / Saint Elijah / St Elijah / Prophet Elijah | Isaiah | Daniel | Job | Eve | Adam and Eve | Jeremiah | Ezekiel | Jonah | Samuel :: Honoured on the saints' calendars of the Orthodox and Catholic churches. The deep counts it.
+4~ Pontius Pilate | Pilate :: Honoured as a saint by the Ethiopian Orthodox Church. The deep counts it.
+4~ Julian of Norwich | St Julian of Norwich | Mother Julian :: Honoured on the Anglican and Lutheran calendars, though Rome calls her Blessed. The deep counts it.
+3+~ St Peter's Basilica / Saint Peter's Basilica | St Paul's Cathedral / Saint Paul's Cathedral | St Basil's Cathedral / Saint Basil's Cathedral | St Mark's Basilica / Saint Mark's Basilica | St Petersburg / Saint Petersburg | St Elmo's fire / Saint Elmo's fire | St Vitus dance / Saint Vitus dance | St Bernard dog / Saint Bernard dog :: Named for the saint, so the deep counts the saint.
+3+~ St Patrick's Day / Saint Patrick's Day / Paddy's Day | St Valentine's Day / Valentine's Day | St Stephen's Day | St Andrew's Day | St George's Day | St David's Day | St Lucy's Day / Lucia Day | St Crispin's Day | St Swithin's Day / St Swithun's Day | St Nicholas Day :: A saint's feast day. The deep counts the saint it's named for.

@@ -6,21 +6,21 @@ Rules: Any song whose main subject is money, wealth, being rich or being broke, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (140 answers)
+## Accepted now (166 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
 - Money — Money Pink Floyd | Pink Floyd Money | Money by Pink Floyd | Money Cardi B | LISA Money
-- Money, Money, Money — Money Money Money ABBA | Money Money Money by ABBA | Money money money money
-- Price Tag — Price Tag Jessie J | It's not about the money
-- Can't Buy Me Love — Can't Buy Me Love Beatles
-- Material Girl — Material World | Living in a material world
-- Gold Digger — Gold Digga | Gold Digger Kanye
-- Billionaire — Billionare | I wanna be a billionaire | Billionaire Travie McCoy
+- Money, Money, Money — Money Money Money ABBA | Money Money Money by ABBA | Money money money money | Abba Money Money Money | ABBA Money
+- Price Tag — Price Tag Jessie J | It's not about the money | Jessie J Price Tag
+- Can't Buy Me Love — Can't Buy Me Love Beatles | Money Can't Buy Me Love | Money Can't Buy Love | Beatles Can't Buy Me Love
+- Material Girl — Material World | Living in a material world | Madonna Material Girl
+- Gold Digger — Gold Digga | Gold Digger Kanye | Kanye Gold Digger | Kanye West Gold Digger
+- Billionaire — Billionare | I wanna be a billionaire | Billionaire Travie McCoy | Billionaire Bruno Mars | Bruno Mars Billionaire | Billionaire Travis McCoy
 
-### Tier 2: common (105)
+### Tier 2: common (128)
 
 - Money for Nothing — Money for Nothing Dire Straits | Money for nothing and chicks for free | Money for nothin
 - Bills, Bills, Bills — Bills Bills Bills Destiny's Child
@@ -34,10 +34,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rich Man's World — Money Money Money Rich Man's World
 - If I Were a Rich Man — If I was a rich man | Ya ba dibba dibba dum
 - Diamonds Are a Girl's Best Friend
-- Money Talks
+- Money Talks — AC/DC Moneytalks
 - Pay Me My Money Down
 - Sixteen Tons — Another day older and deeper in debt
-- Brother, Can You Spare a Dime
+- Brother, Can You Spare a Dime — Buddy, Can You Spare a Dime | Spare a Dime | Can You Spare a Dime
 - Shut Up and Take My Money
 - Rent — Seasons of Love
 - Cheap Thrills
@@ -66,7 +66,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - My Hometown
 - Mercedes Benz — Oh Lord Won't You Buy Me a Mercedes Benz
 - Penny Lane
-- Money on My Mind
+- Money on My Mind — Sam Smith Money on My Mind | Money on My Mind Sam Smith | Money on Your Mind
 - Money in the Bank
 - Money Longer
 - Money Power Glory
@@ -75,7 +75,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Money to Blow
 - Money in the Grave
 - Money Don't Matter 2 Night
-- Money's Too Tight to Mention
+- Money's Too Tight to Mention — Too Tight to Mention | Money's Too Tight
 - Money Go Round
 - Money Jungle
 - Moneygrabber
@@ -127,8 +127,31 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Workin' Man Blues
 - Five O'Clock World
 - Car Wash
+- Money Makes the World Go Round — Money Makes the World Go Around | Money Money Money Money Makes the World Go Round
+- Take the Money and Run
+- Rags to Riches
+- Dinero
+- Dollar
+- Money Power Respect
+- Money Machine
+- Show Me the Money
+- Money in My Pocket
+- Easy Street
+- Money Is the Root of All Evil
+- Nobody Knows You When You're Down and Out — Down and Out
+- Rich Man's Frug
+- Bills
+- Lifestyles of the Rich and Famous
+- Ten Cents a Dance
+- Fortunate Son
+- Puttin' on the Ritz — Putting on the Ritz
+- Working Man
+- Workin' for a Livin' — Working for a Living
+- Blue Collar Man
+- Working Class Hero
+- Livin' on a Prayer — Living on a Prayer
 
-### Tier 3: known to fans (27)
+### Tier 3: known to fans (30)
 
 - Dirty Cash — Dirty Cash Money Talks
 - Bad and Boujee
@@ -148,7 +171,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cash Machine
 - Mo Money
 - All About the Benjamins — It's All About the Benjamins | Benjamins
-- Ka-Ching!
+- Ka-Ching! — Shania Twain Ka-Ching | Ka-Ching Shania Twain | Ka-Ching Shania
 - Bling Bling — Bling Bling Lil Wayne
 - Get Money
 - Paid in Full
@@ -157,13 +180,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lottery Ticket
 - Free Money
 - Coin-Operated Boy
+- Budapest
+- Goldfinger
+- Gold — Spandau Ballet Gold
 
 ### Tier 6: rare jackpots (1)
 
 - Hard Times Come Again No More — Hard Times Come Again
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Song | Music | Money song | Rap | Hip hop | Pop | Jingle | Theme song | Anthem — "Which song? The deep wants a title."
+- Taylor Swift | ABBA | Dire Straits | Beatles | Madonna | Kanye West | Cardi B | Johnny Cash | Destiny's Child | Jessie J — "That's who sings it. Which song?"

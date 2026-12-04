@@ -5,12 +5,12 @@ flavor: The jukebox in the drowned bar still plays, if you feed it a coin. It on
 rules: Any song whose main subject is money, wealth, being rich or being broke, by its title.
 ---
 1 Money | Money Pink Floyd | Pink Floyd Money | Money by Pink Floyd | Money Cardi B | LISA Money
-1 Money, Money, Money | Money Money Money | Money Money Money ABBA | Money Money Money by ABBA | Money money money money
-1 Price Tag | Price Tag Jessie J | It's not about the money
-1 Can't Buy Me Love | Cant Buy Me Love | Can't Buy Me Love Beatles
-1 Material Girl | Material World | Living in a material world
-1 Gold Digger | Gold Digga | Gold Digger Kanye
-1 Billionaire | Billionare | I wanna be a billionaire | Billionaire Travie McCoy
+1 Money, Money, Money | Money Money Money | Money Money Money ABBA | Money Money Money by ABBA | Money money money money | Abba Money Money Money | ABBA Money
+1 Price Tag | Price Tag Jessie J | It's not about the money | Jessie J Price Tag
+1 Can't Buy Me Love | Cant Buy Me Love | Can't Buy Me Love Beatles | Money Can't Buy Me Love | Money Can't Buy Love | Beatles Can't Buy Me Love
+1 Material Girl | Material World | Living in a material world | Madonna Material Girl
+1 Gold Digger | Gold Digga | Gold Digger Kanye | Kanye Gold Digger | Kanye West Gold Digger
+1 Billionaire | Billionare | I wanna be a billionaire | Billionaire Travie McCoy | Billionaire Bruno Mars | Bruno Mars Billionaire | Billionaire Travis McCoy
 2 Money for Nothing | Money for Nothing Dire Straits | Money for nothing and chicks for free | Money for nothin
 2 Bills, Bills, Bills | Bills Bills Bills | Bills Bills Bills Destiny's Child
 2 Rich Girl | Rich Girl Hall and Oates | Rich Girl Gwen Stefani
@@ -23,11 +23,11 @@ rules: Any song whose main subject is money, wealth, being rich or being broke, 
 2 Rich Man's World | Money Money Money Rich Man's World
 2 If I Were a Rich Man | If I Were A Rich Man | If I was a rich man | Ya ba dibba dibba dum
 2 Diamonds Are a Girl's Best Friend | Diamonds Are A Girls Best Friend
-2 Money Talks
+2 Money Talks | AC/DC Moneytalks
 3 Dirty Cash | Dirty Cash Money Talks
 2 Pay Me My Money Down
 2 Sixteen Tons | 16 Tons | Another day older and deeper in debt
-2 Brother, Can You Spare a Dime | Brother Can You Spare a Dime
+2 Brother, Can You Spare a Dime | Brother Can You Spare a Dime | Buddy, Can You Spare a Dime | Spare a Dime | Can You Spare a Dime
 2 Shut Up and Take My Money
 2~ Rent | Seasons of Love :: Rent is the musical and the song. The deep pays it either way.
 2 Cheap Thrills
@@ -70,7 +70,7 @@ rules: Any song whose main subject is money, wealth, being rich or being broke, 
 3 Cash Machine
 3 Mo Money
 3 All About the Benjamins | It's All About the Benjamins | Benjamins
-3 Ka-Ching! | Ka-Ching | Ka Ching
+3 Ka-Ching! | Ka-Ching | Ka Ching | Shania Twain Ka-Ching | Ka-Ching Shania Twain | Ka-Ching Shania
 3 Bling Bling | Bling Bling Lil Wayne
 3 Get Money
 3 Paid in Full
@@ -83,6 +83,17 @@ rules: Any song whose main subject is money, wealth, being rich or being broke, 
 6 Hard Times Come Again No More | Hard Times Come Again :: Stephen Foster's 1854 plea for the poor. Its writer died in a New York charity ward ten years later with 38 cents in his pocket.
 x Song | Music | Money song | Rap | Hip hop | Pop | Jingle | Theme song | Anthem :: Which song? The deep wants a title.
 # Widened 29 Nov 2026
-2+ Money on My Mind | Money in the Bank | Money Longer | Money Power Glory | Money Ain't a Thang | Money Over Everything | Money to Blow | Money in the Grave | Money Don't Matter 2 Night | Money's Too Tight to Mention / Money's Too Tight (to Mention) | Money Go Round | Money Jungle | Moneygrabber / Money Grabber | Make It Rain | Cash Money | Cash Flow | Paper Planes | Paid the Cost to Be the Boss | Pay Up | Broke Boi | Broke | Flat Broke | Rich and Famous | Rich Spirit | Richest Man in Babylon | Billion Dollar Baby | Millionaire | Who Wants to Be a Millionaire? / Who Wants to Be a Millionaire | Million Dollar Bill | Five Dollar Bill | Dollar Bill | Dollars and Cents | Two Cents | Pennies | Silver Dollar | Gold Rush | Gold Teeth | Diamonds from Sierra Leone | Diamonds and Pearls
+2+ Money on My Mind / Sam Smith Money on My Mind / Money on My Mind Sam Smith / Money on Your Mind | Money in the Bank | Money Longer | Money Power Glory | Money Ain't a Thang | Money Over Everything | Money to Blow | Money in the Grave | Money Don't Matter 2 Night | Money's Too Tight to Mention / Money's Too Tight (to Mention) / Too Tight to Mention / Money's Too Tight | Money Go Round | Money Jungle | Moneygrabber / Money Grabber | Make It Rain | Cash Money | Cash Flow | Paper Planes | Paid the Cost to Be the Boss | Pay Up | Broke Boi | Broke | Flat Broke | Rich and Famous | Rich Spirit | Richest Man in Babylon | Billion Dollar Baby | Millionaire | Who Wants to Be a Millionaire? / Who Wants to Be a Millionaire | Million Dollar Bill | Five Dollar Bill | Dollar Bill | Dollars and Cents | Two Cents | Pennies | Silver Dollar | Gold Rush | Gold Teeth | Diamonds from Sierra Leone | Diamonds and Pearls
 2+ Poor Little Rich Girl | Cha-Ching / Cha Ching | Ching Ching | Hustlin' | Get Rich Quick | Mula | Moolah | Bankroll / Bankroll Fresh | Racks / Racks on Racks | Bandz a Make Her Dance | Stacks | Rich Forever | Super Rich Kids | Pay Me What You Owe Me | Takin' Care of Business / Taking Care of Business | Big Money | I Need a Dollar | Spend My Money | Loan Shark
 2+~ Workin' Man Blues | Five O'Clock World | Car Wash :: About work more than money, but the pay packet is the point. The deep allows it.
+# Widened 4 Dec 2026 (N33)
+2+ Money Makes the World Go Round / Money Makes the World Go Around / Money Money Money Money Makes the World Go Round | Take the Money and Run | Rags to Riches | Dinero | Dollar | Money Power Respect | Money Machine | Show Me the Money | Money in My Pocket | Easy Street | Money Is the Root of All Evil | Nobody Knows You When You're Down and Out / Down and Out | Rich Man's Frug | Bills | Lifestyles of the Rich and Famous | Ten Cents a Dance
+2~ Fortunate Son :: About the rich man's son who never has to go. Money is the whole point. The deep allows it.
+2~ Puttin' on the Ritz | Putting on the Ritz :: About dressing up to look rich. The deep lets it in, top hat and all.
+3~ Budapest :: He'd give up the house, the gold and the treasure chest for you. The deep allows it.
+2+~ Working Man | Workin' for a Livin' / Working for a Living | Blue Collar Man :: About work more than money, but the pay packet is the point. The deep allows it.
+2~ Working Class Hero :: About class more than cash, but it all comes down to money in the end.
+2~ Livin' on a Prayer | Living on a Prayer :: More about hard times than money. The deep lets it pass, half way there.
+3~ Goldfinger :: A villain who loves only gold. Close enough for the deep.
+3~ Gold | Spandau Ballet Gold :: More about winning than wealth, but gold is gold. The deep allows it.
+x Taylor Swift | ABBA | Dire Straits | Beatles | Madonna | Kanye West | Cardi B | Johnny Cash | Destiny's Child | Jessie J :: That's who sings it. Which song?

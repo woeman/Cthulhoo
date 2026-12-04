@@ -10,7 +10,8 @@
    "aliases": [
     "Rump steak",
     "Rump roast",
-    "Top sirloin"
+    "Top sirloin",
+    "Cuadril"
    ],
    "tier": 1
   },
@@ -23,7 +24,9 @@
     "Rib fillet",
     "Entrecôte",
     "Spencer steak",
-    "Beauty steak"
+    "Beauty steak",
+    "Ojo de bife",
+    "Bife ancho"
    ],
    "tier": 1
   },
@@ -38,12 +41,20 @@
     "Kansas City strip",
     "Contre-filet",
     "Faux-filet",
-    "Top loin"
+    "Top loin",
+    "Bife de chorizo",
+    "Bife angosto",
+    "Sirloin steak"
    ],
    "tier": 1
   },
   {
    "answer": "T-bone",
+   "aliases": [
+    "Bistecca",
+    "Bistecca alla fiorentina",
+    "Florentine steak"
+   ],
    "tier": 1
   },
   {
@@ -58,7 +69,10 @@
     "Tournedos",
     "Medallions",
     "Fillet mignon",
-    "Filet mignonette"
+    "Filet mignonette",
+    "Lomo",
+    "Bife de lomo",
+    "Mignon"
    ],
    "tier": 1
   },
@@ -83,7 +97,9 @@
     "Flat brisket",
     "Brisket point",
     "Brisket flat",
-    "Deckle"
+    "Deckle",
+    "Burnt ends",
+    "Brisket burnt ends"
    ],
    "tier": 2
   },
@@ -100,7 +116,8 @@
     "Blade roast",
     "Top blade",
     "Chuck flap",
-    "Mock tender"
+    "Mock tender",
+    "Zabuton"
    ],
    "tier": 2
   },
@@ -148,7 +165,9 @@
     "Outside skirt",
     "Thin skirt",
     "Arrachera",
-    "Fajita steak"
+    "Fajita steak",
+    "Entraña",
+    "Fajitas"
    ],
    "tier": 2
   },
@@ -156,7 +175,8 @@
    "answer": "Flank",
    "aliases": [
     "Flank steak",
-    "Bavette d'aloyau"
+    "Bavette d'aloyau",
+    "Vacio"
    ],
    "tier": 2
   },
@@ -177,7 +197,8 @@
     "Triangle steak",
     "Santa Maria steak",
     "Bottom sirloin",
-    "Tri-tip roast"
+    "Tri-tip roast",
+    "Colita de cuadril"
    ],
    "tier": 2
   },
@@ -196,7 +217,10 @@
     "Dino ribs",
     "Back ribs",
     "Chuck ribs",
-    "Spare ribs"
+    "Spare ribs",
+    "Asado",
+    "Asado de tira",
+    "Tira de asado"
    ],
    "tier": 2
   },
@@ -264,7 +288,8 @@
     "Top sirloin cap",
     "Sirloin cap",
     "Culotte",
-    "Picana"
+    "Picana",
+    "Tapa de cuadril"
    ],
    "tier": 2
   },
@@ -504,7 +529,8 @@
    "answer": "Shoulder clod",
    "tier": 3,
    "aliases": [
-    "Clod"
+    "Clod",
+    "Shoulder"
    ]
   },
   {
@@ -1006,6 +1032,116 @@
     "Tartare"
    ],
    "tier": 3
+  },
+  {
+   "answer": "Cube steak",
+   "tier": 3,
+   "aliases": [
+    "Cubed steak"
+   ]
+  },
+  {
+   "answer": "Matambre",
+   "tier": 3
+  },
+  {
+   "answer": "Beef Wellington",
+   "tier": 3,
+   "aliases": [
+    "Wellington"
+   ],
+   "lenient": [
+    {
+     "line": "A dish rather than a cut, but a fine way to eat one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bulgogi",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A dish rather than a cut, but a fine way to eat one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Beef stroganoff",
+   "tier": 3,
+   "aliases": [
+    "Stroganoff"
+   ],
+   "lenient": [
+    {
+     "line": "A dish rather than a cut, but a fine way to eat one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Salisbury steak",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A dish rather than a cut, but a fine way to eat one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Steak Diane",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A dish rather than a cut, but a fine way to eat one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Steak au poivre",
+   "tier": 3,
+   "aliases": [
+    "Pepper steak"
+   ],
+   "lenient": [
+    {
+     "line": "A dish rather than a cut, but a fine way to eat one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Carpaccio",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A dish rather than a cut, but a fine way to eat one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Sukiyaki",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A dish rather than a cut, but a fine way to eat one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Yakiniku",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A dish rather than a cut, but a fine way to eat one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bresaola",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Cured beef rather than a cut. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1019,9 +1155,30 @@
     "Sausage",
     "Pork",
     "Lamb",
-    "Chicken"
+    "Chicken",
+    "Steak",
+    "Mutton"
    ],
    "reason": "Which cut? The deep wants a name."
+  },
+  {
+   "answer": "Rissole",
+   "aliases": [
+    "Rissoles",
+    "Meatballs",
+    "Meatloaf"
+   ],
+   "reason": "A dish made from mince, not a cut. Mince itself counts."
+  },
+  {
+   "answer": "Rare",
+   "aliases": [
+    "Medium rare",
+    "Medium",
+    "Well done",
+    "Medium well"
+   ],
+   "reason": "That's how it's cooked, not which cut."
   }
  ],
  "section": "Business"

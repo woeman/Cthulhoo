@@ -43,7 +43,8 @@
     "Upper deck",
     "Lower deck",
     "Top deck",
-    "Below deck"
+    "Below deck",
+    "Below decks"
    ],
    "tier": 1
   },
@@ -80,7 +81,8 @@
    "answer": "Helm",
    "aliases": [
     "Wheel",
-    "Tiller"
+    "Tiller",
+    "Ship's wheel"
    ],
    "tier": 2
   },
@@ -114,7 +116,8 @@
    "answer": "Cabin",
    "aliases": [
     "Berth",
-    "Bunk"
+    "Bunk",
+    "Berthing"
    ],
    "tier": 2
   },
@@ -148,7 +151,8 @@
   {
    "answer": "Bilge",
    "aliases": [
-    "Bilges"
+    "Bilges",
+    "Bilge pump"
    ],
    "tier": 2
   },
@@ -157,7 +161,8 @@
    "aliases": [
     "Ahoy there",
     "Land ahoy",
-    "Land ho"
+    "Land ho",
+    "Ahoy matey"
    ],
    "tier": 2
   },
@@ -242,6 +247,9 @@
   },
   {
    "answer": "Bulkhead",
+   "aliases": [
+    "Bulkhead door"
+   ],
    "tier": 2
   },
   {
@@ -278,7 +286,9 @@
   {
    "answer": "Yardarm",
    "aliases": [
-    "Yard"
+    "Yard",
+    "Sun over the yardarm",
+    "Sun's over the yardarm"
    ],
    "tier": 2
   },
@@ -386,6 +396,9 @@
   },
   {
    "answer": "Walk the plank",
+   "aliases": [
+    "Plank"
+   ],
    "tier": 3
   },
   {
@@ -449,10 +462,17 @@
   },
   {
    "answer": "Ballast",
+   "aliases": [
+    "Ballast tank",
+    "Ballast tanks"
+   ],
    "tier": 3
   },
   {
    "answer": "Brig",
+   "aliases": [
+    "Brig cell"
+   ],
    "tier": 3
   },
   {
@@ -464,6 +484,9 @@
   },
   {
    "answer": "Head",
+   "aliases": [
+    "Heads"
+   ],
    "tier": 3
   },
   {
@@ -505,7 +528,9 @@
    "answer": "Tack",
    "tier": 3,
    "aliases": [
-    "Tacking"
+    "Tacking",
+    "Port tack",
+    "Starboard tack"
    ]
   },
   {
@@ -537,6 +562,10 @@
   },
   {
    "answer": "Hardtack",
+   "aliases": [
+    "Ship's biscuit",
+    "Sea biscuit"
+   ],
    "tier": 3
   },
   {
@@ -554,7 +583,8 @@
     "Middle watch",
     "Morning watch",
     "Forenoon watch",
-    "Afternoon watch"
+    "Afternoon watch",
+    "Graveyard watch"
    ],
    "tier": 3
   },
@@ -1099,7 +1129,8 @@
    "answer": "Furl",
    "tier": 2,
    "aliases": [
-    "Furled"
+    "Furled",
+    "Furling"
    ]
   },
   {
@@ -1340,7 +1371,9 @@
     "Coming about",
     "Ready about",
     "Lee-oh",
-    "Lee ho"
+    "Lee ho",
+    "Hard alee",
+    "Helms a-lee"
    ]
   },
   {
@@ -1757,7 +1790,8 @@
    "answer": "Press gang",
    "tier": 2,
    "aliases": [
-    "Pressganged"
+    "Pressganged",
+    "Impressment"
    ]
   },
   {
@@ -1824,7 +1858,8 @@
    "answer": "Swab the deck",
    "tier": 2,
    "aliases": [
-    "Swab the decks"
+    "Swab the decks",
+    "Scrub the deck"
    ]
   },
   {
@@ -1839,7 +1874,9 @@
    "tier": 2,
    "aliases": [
     "Shanty",
-    "Shanties"
+    "Shanties",
+    "Chantey",
+    "Sea chantey"
    ]
   },
   {
@@ -2003,6 +2040,317 @@
   {
    "answer": "Take the wind out of his sails",
    "tier": 2
+  },
+  {
+   "answer": "League",
+   "tier": 3
+  },
+  {
+   "answer": "Abandon ship",
+   "tier": 3
+  },
+  {
+   "answer": "All hands on deck",
+   "tier": 3,
+   "aliases": [
+    "All hands"
+   ]
+  },
+  {
+   "answer": "Freeboard",
+   "tier": 3
+  },
+  {
+   "answer": "Lifebuoy",
+   "tier": 3,
+   "aliases": [
+    "Life ring",
+    "Lifebelt"
+   ]
+  },
+  {
+   "answer": "Admiral",
+   "tier": 3
+  },
+  {
+   "answer": "Commodore",
+   "tier": 3
+  },
+  {
+   "answer": "Stem to stern",
+   "tier": 3,
+   "aliases": [
+    "From stem to stern",
+    "Bow to stern"
+   ]
+  },
+  {
+   "answer": "Anchorage",
+   "tier": 3
+  },
+  {
+   "answer": "Sheepshank",
+   "tier": 3
+  },
+  {
+   "answer": "Spyglass",
+   "tier": 3
+  },
+  {
+   "answer": "Hull down",
+   "tier": 3
+  },
+  {
+   "answer": "Bow wave",
+   "tier": 3
+  },
+  {
+   "answer": "Propeller",
+   "tier": 3,
+   "aliases": [
+    "Screw"
+   ]
+  },
+  {
+   "answer": "Funnel",
+   "tier": 3,
+   "aliases": [
+    "Smokestack"
+   ]
+  },
+  {
+   "answer": "Steerage",
+   "tier": 3
+  },
+  {
+   "answer": "Lazarette",
+   "tier": 3
+  },
+  {
+   "answer": "Cockpit",
+   "tier": 3
+  },
+  {
+   "answer": "Companionway",
+   "tier": 3
+  },
+  {
+   "answer": "Deadlight",
+   "tier": 3
+  },
+  {
+   "answer": "Paddle",
+   "tier": 3
+  },
+  {
+   "answer": "Submarine",
+   "tier": 3
+  },
+  {
+   "answer": "Periscope",
+   "tier": 3
+  },
+  {
+   "answer": "Radar",
+   "tier": 3
+  },
+  {
+   "answer": "Torpedo",
+   "tier": 3
+  },
+  {
+   "answer": "Under way",
+   "tier": 3
+  },
+  {
+   "answer": "Salvage",
+   "tier": 3
+  },
+  {
+   "answer": "Trade winds",
+   "tier": 3
+  },
+  {
+   "answer": "Roaring forties",
+   "tier": 3
+  },
+  {
+   "answer": "Tide",
+   "tier": 3,
+   "aliases": [
+    "Tides"
+   ]
+  },
+  {
+   "answer": "High tide",
+   "tier": 3
+  },
+  {
+   "answer": "Low tide",
+   "tier": 3
+  },
+  {
+   "answer": "Ebb",
+   "tier": 3,
+   "aliases": [
+    "Ebb tide"
+   ]
+  },
+  {
+   "answer": "Flood tide",
+   "tier": 3
+  },
+  {
+   "answer": "Slack water",
+   "tier": 3
+  },
+  {
+   "answer": "Dead in the water",
+   "tier": 3
+  },
+  {
+   "answer": "Steady as she goes",
+   "tier": 3
+  },
+  {
+   "answer": "Hard a-port",
+   "tier": 3,
+   "aliases": [
+    "Hard to port"
+   ]
+  },
+  {
+   "answer": "Hard a-starboard",
+   "tier": 3,
+   "aliases": [
+    "Hard to starboard"
+   ]
+  },
+  {
+   "answer": "Topside",
+   "tier": 3
+  },
+  {
+   "answer": "Pooped",
+   "tier": 3
+  },
+  {
+   "answer": "Waterline",
+   "tier": 3
+  },
+  {
+   "answer": "Bilge keel",
+   "tier": 3
+  },
+  {
+   "answer": "Cutwater",
+   "tier": 3
+  },
+  {
+   "answer": "Forefoot",
+   "tier": 3
+  },
+  {
+   "answer": "Ribs",
+   "tier": 3,
+   "aliases": [
+    "Frames"
+   ]
+  },
+  {
+   "answer": "Planking",
+   "tier": 3
+  },
+  {
+   "answer": "Strake",
+   "tier": 3
+  },
+  {
+   "answer": "Caulk",
+   "tier": 3,
+   "aliases": [
+    "Caulking"
+   ]
+  },
+  {
+   "answer": "Oakum",
+   "tier": 3
+  },
+  {
+   "answer": "Holystone",
+   "tier": 3
+  },
+  {
+   "answer": "Rum ration",
+   "tier": 3,
+   "aliases": [
+    "Tot of rum"
+   ]
+  },
+  {
+   "answer": "Deep six",
+   "tier": 3
+  },
+  {
+   "answer": "Run before the wind",
+   "tier": 3
+  },
+  {
+   "answer": "Fend off",
+   "tier": 3
+  },
+  {
+   "answer": "Thole pin",
+   "tier": 3
+  },
+  {
+   "answer": "Telltale",
+   "tier": 3
+  },
+  {
+   "answer": "First rate",
+   "tier": 3
+  },
+  {
+   "answer": "Overhaul",
+   "tier": 3
+  },
+  {
+   "answer": "Over a barrel",
+   "tier": 3
+  },
+  {
+   "answer": "Clean slate",
+   "tier": 3
+  },
+  {
+   "answer": "Feeling blue",
+   "tier": 3
+  },
+  {
+   "answer": "Son of a gun",
+   "tier": 3
+  },
+  {
+   "answer": "Slush fund",
+   "tier": 3
+  },
+  {
+   "answer": "Fly-by-night",
+   "tier": 3
+  },
+  {
+   "answer": "Arr",
+   "aliases": [
+    "Arrr",
+    "Arrgh"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Pirate film more than real sailor, but the deep cannot resist."
+    }
+   ]
   }
  ],
  "traps": [
