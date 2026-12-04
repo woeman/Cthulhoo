@@ -6,7 +6,7 @@ Rules: Any star except the Sun, alive or dead: its traditional or official IAU n
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (698 answers)
+## Accepted now (723 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -338,7 +338,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gamma Cassiopeiae — Tiansi | Navi | Gamma Cas
 - Epsilon Lyrae — Double Double | Double Double star | Epsilon Lyr
 
-### Tier 5: expert (379)
+### Tier 5: expert (404)
 
 - Ross 154 — V1216 Sagittarii | Gliese 729
 - Ross 248 — HH Andromedae | Gliese 905
@@ -378,7 +378,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - NML Cygni
 - HR 5171
 - RW Cephei
-- LBV 1806-20
+- LBV 1806-20 — LBV 1806
 - Chi Cygni
 - W Ursae Majoris
 - FU Orionis
@@ -387,14 +387,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - WR 140
 - HDE 226868
 - SS 433
-- Sakurai's Object — V4334 Sagittarii
+- Sakurai's Object — V4334 Sagittarii | Sakurai
 - Babcock's Star — HD 215441
 - PSR B1919+21 — CP 1919 | LGM-1
 - Hulse-Taylor Pulsar — PSR B1913+16 | Hulse-Taylor Binary
 - SGR 1806-20
 - RX J1856.5-3754
 - Double Pulsar — PSR J0737-3039
-- Tycho's Star — Tycho's Supernova | Tycho's Nova | SN 1572 | B Cassiopeiae
+- Tycho's Star — Tycho's Supernova | Tycho's Nova | SN 1572 | B Cassiopeiae | Tycho star | Tycho supernova
 - Kepler's Star — Kepler's Supernova | Kepler's Nova | SN 1604 | Kepler
 - Sanduleak -69 202 — SN 1987A | Sanduleak | Supernova 1987A
 - Earendel — WHL0137-LS
@@ -467,7 +467,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gudja — Kappa Serpentis
 - Gumala
 - Guniibuu — 36 Ophiuchi
-- Hatysa — Iota Orionis
+- Hatysa — Iota Orionis | Nair al Saif
 - Hoggar
 - Horna
 - Hunahpu
@@ -658,7 +658,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kappa Scorpii — Girtab | Kappa Sco
 - Tyl — Epsilon Draconis
 - Zeta Herculis
-- Algenubi — Epsilon Leonis | Ras Elased Australis
+- Algenubi — Epsilon Leonis | Ras Elased Australis | Ras Elased
 - Nova Persei 1901 — GK Persei | Nova Persei
 - U Geminorum — U Gem
 - Eta Aquilae — Eta Aql
@@ -719,6 +719,31 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yuyu
 - Naga — Gamma Hydrae A | Gamma Hydrae
 - Tonglingxing — HIP 33694
+- Godzilla — Godzilla star
+- Mothra — Mothra star
+- Theta Carinae
+- Gamma Centauri — Muhlifain
+- Beta Lupi
+- Alpha Muscae
+- Alpha Pictoris
+- Alpha Indi
+- Alpha Doradus
+- Alpha Hydri
+- Alpha Arae
+- Beta Arae
+- Epsilon Centauri
+- Zeta Scorpii
+- Eta Scorpii
+- Iota Scorpii
+- Tau Bootis
+- KELT-9
+- WASP-76
+- HAT-P-7
+- CoRoT-7
+- TOI-270
+- Melnick 34
+- WR 25
+- HD 93129 — HD 93129 A
 
 ### Tier 6: rare jackpots (3)
 
@@ -726,7 +751,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Methuselah Star — Methuselah | HD 140283
 - Siwarha — Betelgeuse's Companion | Companion of Betelgeuse
 
-## Refused on purpose (43)
+## Refused on purpose (45)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -735,13 +760,13 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Jupiter — "A planet, though it often outshines every star in the night sky."
 - Mars | Red Planet — "A planet. Its red glow is reflected sunlight."
 - Saturn | Mercury | Uranus | Neptune | Earth | Planet — "A planet, not a star."
-- Pluto | Ceres | Eris — "A dwarf planet, not a star."
+- Pluto | Ceres | Eris | Haumea | Makemake — "A dwarf planet, not a star."
 - Planet Nine | Planet X | Nibiru — "A planet that may or may not exist, and no star either way."
 - Nemesis — "A companion star for the Sun was once proposed, but it has never been found."
 - Moon | Luna — "The Moon shines only by borrowed sunlight."
 - Halley's Comet | Halley | Comet | Hale-Bopp | Comet Hale-Bopp — "A comet, not a star."
 - Shooting star | Falling star | Meteor | Meteorite | Fireball — "A meteor: a speck of space dust burning up in the air."
-- International Space Station | ISS | Space station — "A space station, shining by reflected sunlight. It is often mistaken for a star."
+- International Space Station | ISS | Space station | Satellite | Starlink — "A space station, shining by reflected sunlight. It is often mistaken for a star."
 - Orion | The Hunter — "A constellation, the Hunter. Name one of its stars."
 - Orion's Belt | Belt of Orion — "Three stars in a row. Name one of them."
 - Ursa Major | Great Bear | Big Dipper | Plough | Plow | Saptarishi | Charles's Wain | Ursa Minor | Little Bear | Little Dipper — "A constellation, and its famous pattern of stars. Name one of the stars."
@@ -751,25 +776,27 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Andromeda | Andromeda Galaxy | M31 — "A constellation, and a galaxy, but not a star. Name one of its stars."
 - Summer Triangle | Winter Triangle | Spring Triangle | Winter Hexagon | Great Square of Pegasus | Asterism — "Three bright stars, not one. Name one of them."
 - Pleiades | Seven Sisters | Subaru | Matariki | Krittika | M45 | Messier 45 — "A cluster, the Seven Sisters. Name one of the sisters."
-- Hyades | Beehive Cluster | Praesepe | Jewel Box | Star cluster | Globular cluster | Open cluster | Trapezium | Trapezium Cluster | Theta Orionis | Theta1 Orionis — "A cluster of stars, not a single one."
+- Hyades | Beehive Cluster | Praesepe | Jewel Box | Star cluster | Globular cluster | Open cluster | Trapezium | Trapezium Cluster | Theta Orionis | Theta1 Orionis | Kappa Crucis — "A cluster of stars, not a single one."
 - Omega Centauri | Omega Cen — "A globular cluster of millions of stars. Ptolemy listed it as one star."
 - 47 Tucanae | 47 Tuc — "A globular cluster of about a million stars, not one star."
-- Milky Way | Galaxy | Magellanic Clouds | Large Magellanic Cloud | Small Magellanic Cloud | Triangulum Galaxy | Whirlpool Galaxy | Sombrero Galaxy — "Our galaxy, not a star. It holds a few hundred billion of them."
+- Milky Way | Galaxy | Magellanic Clouds | Large Magellanic Cloud | Small Magellanic Cloud | Triangulum Galaxy | Whirlpool Galaxy | Sombrero Galaxy | LMC | SMC — "Our galaxy, not a star. It holds a few hundred billion of them."
 - Black hole | Sagittarius A* | Sgr A* | Cygnus X-1 | M87* | Powehi | Gargantua | Gaia BH1 | Gaia BH2 | Gaia BH3 — "Not a star, though many began as one."
 - Quasar | Blazar | 3C 273 — "The blazing heart of a distant galaxy, not a star."
 - Crab Nebula | Nebula | Orion Nebula | Horsehead Nebula | Ring Nebula | Eagle Nebula | Pillars of Creation | Helix Nebula | Cat's Eye Nebula | Planetary nebula | Coalsack | Coalsack Nebula — "A nebula: a cloud of gas and dust, not a star."
 - Red giant | Red dwarf | Red supergiant | Blue giant | Blue supergiant | Yellow dwarf | White dwarf | Black dwarf | Neutron star | Pulsar | Magnetar | Supergiant | Hypergiant | Variable star | Binary star | Double star | Protostar | Nova | Supernova | Hypernova | Kilonova | Cepheid | Cepheid variable | Wolf-Rayet star | Main sequence star | Dwarf star | Giant star — "A kind of star, not a star's name. Name one."
 - Brown dwarf | Luhman 16 | WISE 0855-0714 | Gliese 229 B | Teide 1 | Epsilon Indi B | Epsilon Indi Ba | Epsilon Indi Bb | WISE 0855 | WISE J0855-0714 — "A failed star, too small to shine by fusion."
-- Star of Bethlehem | Christmas Star | Bethlehem Star — "Nobody knows what it was: a comet, a conjunction or a miracle. It's no named star."
-- Death Star — "A fictional space station. That's no moon, and no star either."
-- Tatooine — "A fictional planet with two suns of its own."
+- Star of Bethlehem | Christmas Star | Bethlehem Star | Star of Wonder — "Nobody knows what it was: a comet, a conjunction or a miracle. It's no named star."
+- Death Star | Star Wars | Star Trek — "A fictional space station. That's no moon, and no star either."
+- Tatooine | Twin suns — "A fictional planet with two suns of its own."
 - Gallifrey | Krypton | Vulcan | Coruscant — "A planet from fiction, not a star."
 - Gliese | GJ — "Gliese's catalogue holds thousands of stars. Give the number."
 - Wolf — "Max Wolf's catalogue holds over a thousand stars. Give the number."
 - Ross — "Frank Ross's catalogue holds over a thousand stars. Give the number."
 - Sirius Black — "A wizard named after the star. The star alone will do."
-- Proxima b | Proxima Centauri b | 51 Pegasi b | Kepler-22b | Kepler-452b | TRAPPIST-1e | Gliese 581g | Tau Ceti e | K2-18b | Exoplanet | Kepler-186f | Kepler-442b | Kepler-62e | Kepler-62f | Kepler-16b | Kepler-90i | Kepler-10b | Gliese 667 Cc | Gliese 12 b | Teegarden's Star b | Teegarden b | Ross 128 b | LHS 1140 b | TOI-700 d | Wolf 1061c | HD 209458 b | 55 Cancri e | HR 8799 b | Epsilon Eridani b | Barnard's Star b | Barnard b | Gliese 1214 b | WASP-12b | HD 189733 b | Fomalhaut b | Beta Pictoris b | Gliese 876 d | LTT 9779 b | Alpha Centauri Bb — "A planet circling a star, not the star itself."
+- Proxima b | Proxima Centauri b | 51 Pegasi b | Kepler-22b | Kepler-452b | TRAPPIST-1e | Gliese 581g | Tau Ceti e | K2-18b | Exoplanet | Kepler-186f | Kepler-442b | Kepler-62e | Kepler-62f | Kepler-16b | Kepler-90i | Kepler-10b | Gliese 667 Cc | Gliese 12 b | Teegarden's Star b | Teegarden b | Ross 128 b | LHS 1140 b | TOI-700 d | Wolf 1061c | HD 209458 b | 55 Cancri e | HR 8799 b | Epsilon Eridani b | Barnard's Star b | Barnard b | Gliese 1214 b | WASP-12b | HD 189733 b | Fomalhaut b | Beta Pictoris b | Gliese 876 d | LTT 9779 b | Alpha Centauri Bb | Dimidium — "A planet circling a star, not the star itself."
 - Cassiopeia A — "The wreck of a star that exploded: a cloud of debris, not the star itself."
 - Emu in the Sky | Emu | Celestial emu — "Not a star but a dark shape: dust lanes of the Milky Way that Aboriginal astronomers see as an emu."
 - The Saucepan — "Australia's name for Orion's belt and sword, a handful of stars. Name one of them."
-- Rock star | Superstar | Movie star | Film star | Ninja star | Throwing star | Starfish | Star anise | Starfruit | Star sign | Wishing star — "A star of a different kind. The deep wants one that burns in the sky."
+- Rock star | Superstar | Movie star | Film star | Ninja star | Throwing star | Starfish | Star anise | Starfruit | Star sign | Wishing star | Patrick Star — "A star of a different kind. The deep wants one that burns in the sky."
+- Star of David | Pentagram | Five-pointed star — "A six-pointed shape, not a star in the sky."
+- Tycho Brahe | Hipparcos | Johann Bayer | John Flamsteed | Flamsteed | Lacaille — "An astronomer, not a star, though one exploding star bears his name."

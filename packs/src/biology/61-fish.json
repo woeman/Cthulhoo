@@ -246,7 +246,9 @@
     "Northern anchovy",
     "Boquerones",
     "Nethili",
-    "Kozhuva"
+    "Kozhuva",
+    "Australian anchovy",
+    "Engraulis australis"
    ],
    "tier": 2
   },
@@ -304,7 +306,10 @@
     "European flounder",
     "Platichthys flesus",
     "Hirame",
-    "Karei"
+    "Karei",
+    "Greenback flounder",
+    "Small-toothed flounder",
+    "Smalltooth flounder"
    ],
    "tier": 2
   },
@@ -326,7 +331,8 @@
     "European perch",
     "Perch fish",
     "Redfin",
-    "Redfin perch"
+    "Redfin perch",
+    "English perch"
    ],
    "tier": 2
   },
@@ -361,7 +367,12 @@
     "Glass eel",
     "Eel fish",
     "Short-finned eel",
-    "Long-finned eel"
+    "Long-finned eel",
+    "Longfin eel",
+    "Shortfin eel",
+    "Speckled longfin eel",
+    "Anguilla reinhardtii",
+    "Anguilla australis"
    ],
    "tier": 2,
    "lenient": [
@@ -403,12 +414,20 @@
    "aliases": [
     "Barracuda fish",
     "Cuda",
-    "Great barracuda"
+    "Great barracuda",
+    "Sea pike",
+    "Snook pike",
+    "Pickhandle barracuda",
+    "Striped seapike"
    ],
    "tier": 2
   },
   {
    "answer": "Stingray",
+   "aliases": [
+    "Blue-spotted stingray",
+    "Blue-spotted maskray"
+   ],
    "tier": 2
   },
   {
@@ -425,7 +444,9 @@
     "White shark",
     "White pointer",
     "Carcharodon",
-    "Carcharodon carcharias"
+    "Carcharodon carcharias",
+    "White pointer shark",
+    "White pointers"
    ],
    "tier": 2
   },
@@ -493,7 +514,8 @@
     "Snapper fish",
     "Pink snapper",
     "Tamure",
-    "Pagrus auratus"
+    "Pagrus auratus",
+    "Squire snapper"
    ],
    "tier": 2
   },
@@ -771,7 +793,8 @@
    "aliases": [
     "Skipjack",
     "Katsuo",
-    "Aku"
+    "Aku",
+    "Striped tuna"
    ],
    "tier": 3
   },
@@ -785,6 +808,11 @@
   },
   {
    "answer": "Bonito",
+   "aliases": [
+    "Australian bonito",
+    "Oriental bonito",
+    "Atlantic bonito"
+   ],
    "tier": 3
   },
   {
@@ -796,6 +824,9 @@
   },
   {
    "answer": "Pilchard",
+   "aliases": [
+    "Australian pilchard"
+   ],
    "tier": 3
   },
   {
@@ -917,7 +948,8 @@
   {
    "answer": "Grouper",
    "aliases": [
-    "Grouper fish"
+    "Grouper fish",
+    "Rock cod"
    ],
    "tier": 3
   },
@@ -943,7 +975,12 @@
     "Thin-lipped grey mullet",
     "Golden grey mullet",
     "Flathead grey mullet",
-    "Sea mullet"
+    "Sea mullet",
+    "Poddy mullet",
+    "Poddies",
+    "Poddy",
+    "Bluespot mullet",
+    "Bluetail mullet"
    ],
    "tier": 3
   },
@@ -967,12 +1004,18 @@
   },
   {
    "answer": "Wrasse",
+   "aliases": [
+    "Bluethroat wrasse",
+    "Crimson-banded wrasse",
+    "Senator wrasse"
+   ],
    "tier": 3
   },
   {
    "answer": "Blenny",
    "aliases": [
-    "Montagu's blenny"
+    "Montagu's blenny",
+    "Tasmanian blenny"
    ],
    "tier": 3
   },
@@ -983,7 +1026,10 @@
     "Rock goby",
     "Black goby",
     "Common goby",
-    "Painted goby"
+    "Painted goby",
+    "Mangrove goby",
+    "Bridled goby",
+    "Desert goby"
    ],
    "tier": 3
   },
@@ -1077,13 +1123,23 @@
   },
   {
    "answer": "Stonefish",
+   "aliases": [
+    "Estuarine stonefish",
+    "Reef stonefish",
+    "Synanceia"
+   ],
    "tier": 3,
    "lore": "The most venomous fish known, and almost invisible against the rocks."
   },
   {
    "answer": "Lionfish",
    "aliases": [
-    "Turkeyfish"
+    "Turkeyfish",
+    "Butterfly cod",
+    "Red lionfish",
+    "Zebra lionfish",
+    "Devil firefish",
+    "Pterois"
    ],
    "tier": 3
   },
@@ -1110,6 +1166,10 @@
   },
   {
    "answer": "Parrotfish",
+   "aliases": [
+    "Blue parrotfish",
+    "Steephead parrotfish"
+   ],
    "tier": 3
   },
   {
@@ -1266,7 +1326,10 @@
    "answer": "Bluefish",
    "aliases": [
     "Tailor",
-    "Elf"
+    "Elf",
+    "Chopper",
+    "Choppers",
+    "Chopper tailor"
    ],
    "tier": 3
   },
@@ -1280,7 +1343,10 @@
   {
    "answer": "Tarpon",
    "aliases": [
-    "Tarpon fish"
+    "Tarpon fish",
+    "Ox-eye herring",
+    "Indo-Pacific tarpon",
+    "Megalops cyprinoides"
    ],
    "tier": 3
   },
@@ -1405,7 +1471,8 @@
     "Atlantic torpedo",
     "Pacific electric ray",
     "Marbled electric ray",
-    "Lesser electric ray"
+    "Lesser electric ray",
+    "Tasmanian numbfish"
    ],
    "tier": 3
   },
@@ -1696,6 +1763,17 @@
    "tier": 3
   },
   {
+   "answer": "Whaler Shark",
+   "aliases": [
+    "Whaler sharks",
+    "Whaler",
+    "Whalers",
+    "Carcharhinidae"
+   ],
+   "tier": 3,
+   "lore": "Any of the big requiem sharks of Australian waters, the bronze, dusky and river whalers among them."
+  },
+  {
    "answer": "Brill",
    "tier": 4
   },
@@ -1714,7 +1792,11 @@
   {
    "answer": "Gudgeon",
    "aliases": [
-    "Purple-spotted gudgeon"
+    "Purple-spotted gudgeon",
+    "Carp gudgeon",
+    "Flathead gudgeon",
+    "Blind cave gudgeon",
+    "Firetail gudgeon"
    ],
    "tier": 4
   },
@@ -2196,7 +2278,10 @@
     "Kob",
     "Kabeljou",
     "Dusky kob",
-    "Argyrosomus japonicus"
+    "Argyrosomus japonicus",
+    "Soapie",
+    "Soapies",
+    "Soapy"
    ],
    "tier": 4
   },
@@ -2280,7 +2365,12 @@
    "answer": "Coral Trout",
    "aliases": [
     "Coral grouper",
-    "Plectropomus"
+    "Plectropomus",
+    "Bar cheek coral trout",
+    "Leopard coral trout",
+    "Passionfruit coral trout",
+    "Common coral trout",
+    "Blue-spot coral trout"
    ],
    "tier": 4
   },
@@ -2303,16 +2393,37 @@
   {
    "answer": "Australian Salmon",
    "aliases": [
-    "Kahawai"
+    "Kahawai",
+    "Western Australian salmon",
+    "Eastern Australian salmon",
+    "Arripis trutta",
+    "Arripis truttaceus"
    ],
    "tier": 4
   },
   {
    "answer": "Leatherjacket",
+   "aliases": [
+    "Leatherjackets",
+    "Jacket",
+    "Six-spined leatherjacket",
+    "Fanbellied leatherjacket",
+    "Yellowtail leatherjacket",
+    "Mosaic leatherjacket",
+    "Horseshoe leatherjacket"
+   ],
    "tier": 4
   },
   {
    "answer": "King George Whiting",
+   "aliases": [
+    "KG whiting",
+    "KG",
+    "KGW",
+    "Spotted whiting",
+    "King George",
+    "Sillaginodes punctatus"
+   ],
    "tier": 4
   },
   {
@@ -2361,6 +2472,13 @@
   },
   {
    "answer": "Halfbeak",
+   "aliases": [
+    "River garfish",
+    "Sea garfish",
+    "Southern garfish",
+    "Eastern sea garfish",
+    "Snub-nosed garfish"
+   ],
    "tier": 4
   },
   {
@@ -2397,7 +2515,10 @@
   {
    "answer": "Rabbitfish",
    "aliases": [
-    "Spinefoot"
+    "Spinefoot",
+    "Black spinefoot",
+    "Happy moments",
+    "Siganus"
    ],
    "tier": 4
   },
@@ -2419,7 +2540,10 @@
   {
    "answer": "Cowfish",
    "aliases": [
-    "Longhorn cowfish"
+    "Longhorn cowfish",
+    "Ornate cowfish",
+    "Shaw's cowfish",
+    "Thornback cowfish"
    ],
    "tier": 4
   },
@@ -2490,7 +2614,9 @@
    "aliases": [
     "Queensland grouper",
     "Queensland groper",
-    "Giant groper"
+    "Giant groper",
+    "Giant Queensland groper",
+    "Queensland giant groper"
    ],
    "tier": 4
   },
@@ -2527,7 +2653,12 @@
    "aliases": [
     "Oyster toadfish",
     "Toado",
-    "Toadie"
+    "Toadie",
+    "Blowie",
+    "Blowies",
+    "Common blowfish",
+    "Common toadfish",
+    "Smooth toadfish"
    ],
    "tier": 4
   },
@@ -2835,7 +2966,11 @@
   {
    "answer": "Rainbowfish",
    "aliases": [
-    "Murray River rainbowfish"
+    "Murray River rainbowfish",
+    "Murray-Darling rainbowfish",
+    "Crimson-spotted rainbowfish",
+    "Eastern rainbowfish",
+    "Splendid rainbowfish"
    ],
    "tier": 4
   },
@@ -3195,7 +3330,9 @@
   {
    "answer": "Black Bream",
    "aliases": [
-    "Spondyliosoma cantharus"
+    "Spondyliosoma cantharus",
+    "Southern black bream",
+    "Acanthopagrus butcheri"
    ],
    "tier": 4
   },
@@ -3680,6 +3817,11 @@
   },
   {
    "answer": "Glassfish",
+   "aliases": [
+    "Olive perchlet",
+    "Perchlet",
+    "Ambassis"
+   ],
    "tier": 5
   },
   {
@@ -3948,6 +4090,11 @@
   },
   {
    "answer": "Shovelnose Ray",
+   "aliases": [
+    "Shovelnose shark",
+    "Shovel-nosed ray",
+    "Giant shovelnose ray"
+   ],
    "tier": 5
   },
   {
@@ -4033,6 +4180,12 @@
   },
   {
    "answer": "Queenfish",
+   "aliases": [
+    "Talang queenfish",
+    "Giant queenfish",
+    "Leatherskin",
+    "Scomberoides"
+   ],
    "tier": 5
   },
   {
@@ -4042,7 +4195,10 @@
   {
    "answer": "Ladyfish",
    "aliases": [
-    "Ten-pounder"
+    "Ten-pounder",
+    "Giant herring",
+    "Hawaiian ladyfish",
+    "Elops"
    ],
    "tier": 5
   },
@@ -4057,7 +4213,10 @@
   {
    "answer": "Pinecone Fish",
    "aliases": [
-    "Pineapple fish"
+    "Pineapple fish",
+    "Knightfish",
+    "Australian pineapplefish",
+    "Cleidopus gloriamaris"
    ],
    "tier": 5
   },
@@ -4123,7 +4282,8 @@
    "aliases": [
     "Callop",
     "Yellowbelly",
-    "Macquaria ambigua"
+    "Macquaria ambigua",
+    "Murray perch"
    ],
    "tier": 5
   },
@@ -4146,20 +4306,32 @@
    "answer": "Dhufish",
    "aliases": [
     "West Australian dhufish",
-    "Westralian dhufish"
+    "Westralian dhufish",
+    "WA dhufish",
+    "Dhuie",
+    "Glaucosoma hebraicum"
    ],
    "tier": 5
   },
   {
    "answer": "Luderick",
+   "aliases": [
+    "Girella tricuspidata"
+   ],
    "tier": 5
   },
   {
    "answer": "Morwong",
+   "aliases": [
+    "Morwongs"
+   ],
    "tier": 5
   },
   {
    "answer": "Tarakihi",
+   "aliases": [
+    "Terakihi"
+   ],
    "tier": 5
   },
   {
@@ -4809,6 +4981,9 @@
   },
   {
    "answer": "Australian Blacktip Shark",
+   "aliases": [
+    "Australian blacktip"
+   ],
    "tier": 5
   },
   {
@@ -5914,14 +6089,19 @@
   {
    "answer": "Sweetlips",
    "aliases": [
-    "Plectorhinchus"
+    "Plectorhinchus",
+    "Painted sweetlips",
+    "Slatey bream",
+    "Diagramma"
    ],
    "tier": 5
   },
   {
    "answer": "Nannygai",
    "aliases": [
-    "Centroberyx affinis"
+    "Centroberyx affinis",
+    "Eastern nannygai",
+    "Red nannygai"
    ],
    "tier": 5
   },
@@ -5950,7 +6130,9 @@
    "answer": "Eel-tailed Catfish",
    "aliases": [
     "Tandan",
-    "Tandanus tandanus"
+    "Tandanus tandanus",
+    "Freshwater catfish",
+    "Freshwater cobbler"
    ],
    "tier": 5
   },
@@ -5993,7 +6175,9 @@
    "answer": "Dart",
    "aliases": [
     "Swallowtail dart",
-    "Trachinotus botla"
+    "Trachinotus botla",
+    "Snub-nosed dart",
+    "Snubnose dart"
    ],
    "tier": 5
   },
@@ -6002,7 +6186,11 @@
    "aliases": [
     "Australian herring",
     "Arripis georgianus",
-    "Ruff"
+    "Ruff",
+    "Ruffie",
+    "Ruffies",
+    "Tommy rough",
+    "Tommy ruffs"
    ],
    "tier": 5
   },
@@ -6033,7 +6221,10 @@
    "answer": "Warehou",
    "aliases": [
     "Blue warehou",
-    "Seriolella brama"
+    "Seriolella brama",
+    "Silver warehou",
+    "Spotted warehou",
+    "Seriolella"
    ],
    "tier": 5
   },
@@ -6070,7 +6261,10 @@
   {
    "answer": "Inanga",
    "aliases": [
-    "Galaxias maculatus"
+    "Galaxias maculatus",
+    "Jollytail",
+    "Common jollytail",
+    "Common galaxias"
    ],
    "tier": 5
   },
@@ -6086,7 +6280,12 @@
    "answer": "Galaxias",
    "aliases": [
     "Galaxiid",
-    "Mountain galaxias"
+    "Mountain galaxias",
+    "Climbing galaxias",
+    "Koaro",
+    "Spotted galaxias",
+    "Golden galaxias",
+    "Barred galaxias"
    ],
    "tier": 5
   },
@@ -6258,7 +6457,8 @@
     "Pink perch",
     "Rani",
     "Rani fish",
-    "Nemipterus"
+    "Nemipterus",
+    "Butterfly bream"
    ],
    "tier": 5
   },
@@ -6780,7 +6980,11 @@
    "answer": "Sweeper",
    "aliases": [
     "Glassy sweeper",
-    "Pempheris"
+    "Pempheris",
+    "Bullseye",
+    "Bullseyes",
+    "Common bullseye",
+    "Rough bullseye"
    ],
    "tier": 5
   },
@@ -7169,6 +7373,857 @@
    "tier": 5
   },
   {
+   "answer": "Grey Mackerel",
+   "aliases": [
+    "Broad-barred mackerel",
+    "Broadbarred Spanish mackerel",
+    "Scomberomorus semifasciatus"
+   ],
+   "tier": 5,
+   "lore": "A mackerel of northern Australia's coastal waters, with faint grey bars down its sides."
+  },
+  {
+   "answer": "Stripey Snapper",
+   "aliases": [
+    "Stripey sea perch",
+    "Spanish flag snapper",
+    "Lutjanus carponotatus"
+   ],
+   "tier": 5,
+   "lore": "A small snapper of the Great Barrier Reef with gold stripes along a silver body."
+  },
+  {
+   "answer": "Mado sweep",
+   "aliases": [
+    "Atypichthys strigatus"
+   ],
+   "tier": 5,
+   "lore": "A small striped fish of Sydney's rocky reefs, often seen in schools under jetties."
+  },
+  {
+   "answer": "Weedfish",
+   "aliases": [
+    "Weedfishes",
+    "Common weedfish",
+    "Heteroclinus"
+   ],
+   "tier": 5,
+   "lore": "A small fish of southern Australia's kelp, coloured to match the weed it hides in."
+  },
+  {
+   "answer": "Sharpnose Puffer",
+   "aliases": [
+    "Sharp-nosed puffer",
+    "Canthigaster"
+   ],
+   "tier": 5,
+   "lore": "A small reef puffer, also called a toby. It is brightly spotted and poisonous to eat."
+  },
+  {
+   "answer": "Goldband Snapper",
+   "aliases": [
+    "Goldband jobfish",
+    "Pristipomoides multidens"
+   ],
+   "tier": 5,
+   "lore": "A deep-water snapper of northern Australia with gold lines across its head."
+  },
+  {
+   "answer": "Blue-eye trevalla",
+   "aliases": [
+    "Blue-eye",
+    "Blue-eye cod",
+    "Blueye trevalla",
+    "Deep sea trevalla",
+    "Blue-eye trevally"
+   ],
+   "tier": 5,
+   "lore": "A big-eyed fish of the deep slopes off southern Australia, a favourite at the fish shop."
+  },
+  {
+   "answer": "Mackerel Scad",
+   "aliases": [
+    "Decapterus macarellus"
+   ],
+   "tier": 5,
+   "lore": "A slim, fast scad of the open ocean, caught in huge numbers as bait."
+  },
+  {
+   "answer": "Spotted Scat",
+   "aliases": [
+    "Scatophagus argus"
+   ],
+   "tier": 5,
+   "lore": "A round, spotted fish of mangroves and harbours, kept in brackish aquariums."
+  },
+  {
+   "answer": "Frostfish",
+   "aliases": [
+    "Silver scabbardfish",
+    "Southern frostfish",
+    "Lepidopus caudatus"
+   ],
+   "tier": 5,
+   "lore": "A long, silver, ribbon-like fish of deep water, sometimes found stranded on beaches on frosty nights."
+  },
+  {
+   "answer": "Shark Mackerel",
+   "aliases": [
+    "Scaly mackerel",
+    "Grammatorcynus bicarinatus"
+   ],
+   "tier": 5,
+   "lore": "A mackerel of northern Australian reefs, with two lateral lines down each side."
+  },
+  {
+   "answer": "Sharpnose Shark",
+   "aliases": [
+    "Rhizoprionodon"
+   ],
+   "tier": 5,
+   "lore": "A small, slender whaler shark of warm coastal waters."
+  },
+  {
+   "answer": "Australian Sharpnose Shark",
+   "aliases": [
+    "Rhizoprionodon taylori"
+   ],
+   "tier": 5,
+   "lore": "A small sharpnose shark of northern Australia that grows up fast and dies young."
+  },
+  {
+   "answer": "Scabbardfish",
+   "tier": 5,
+   "lore": "A long, silver, eel-like fish of deep water with a mouth full of fangs."
+  },
+  {
+   "answer": "Long-finned Pike",
+   "aliases": [
+    "Longfin pike",
+    "Long-finned sea pike",
+    "Dinolestes lewini"
+   ],
+   "tier": 5,
+   "lore": "Not a true pike but a long, toothy reef fish of southern Australia."
+  },
+  {
+   "answer": "Mirror dory",
+   "aliases": [
+    "Zenopsis nebulosa"
+   ],
+   "tier": 5,
+   "lore": "A deep-water dory with a silver body that shines like a mirror."
+  },
+  {
+   "answer": "Silver Dory",
+   "aliases": [
+    "Cyttus australis"
+   ],
+   "tier": 5,
+   "lore": "A small dory of southern Australia's deeper water, sold as a cheaper John Dory."
+  },
+  {
+   "answer": "Ocean Jacket",
+   "aliases": [
+    "Ocean leatherjacket",
+    "Nelusetta ayraud"
+   ],
+   "tier": 5,
+   "lore": "Australia's biggest leatherjacket, a deep-water fish sold skinned as 'jacket'."
+  },
+  {
+   "answer": "Rock Flathead",
+   "aliases": [
+    "Grass flathead",
+    "Platycephalus laevigatus"
+   ],
+   "tier": 5,
+   "lore": "A flathead of southern seagrass beds, green-brown to match them."
+  },
+  {
+   "answer": "Bartail Flathead",
+   "aliases": [
+    "Bartailed flathead",
+    "Indian flathead",
+    "Platycephalus indicus"
+   ],
+   "tier": 5,
+   "lore": "A flathead of warm estuaries with dark bars across its tail."
+  },
+  {
+   "answer": "Yellowtail Flathead",
+   "tier": 5,
+   "lore": "A flathead of Western Australia's estuaries with a yellow tail."
+  },
+  {
+   "answer": "Silver Trevally",
+   "aliases": [
+    "White trevally",
+    "Skipjack trevally",
+    "Pseudocaranx georgianus"
+   ],
+   "tier": 5,
+   "lore": "A schooling trevally of southern Australian bays, a favourite of pier fishers."
+  },
+  {
+   "answer": "Golden Trevally",
+   "aliases": [
+    "Golden kingfish",
+    "Gnathanodon speciosus"
+   ],
+   "tier": 5,
+   "lore": "A trevally that is striped gold and black when young and shepherds sharks and whales."
+  },
+  {
+   "answer": "Bludger Trevally",
+   "aliases": [
+    "Bludger",
+    "Carangoides gymnostethus"
+   ],
+   "tier": 5,
+   "lore": "A big trevally of northern Australian reefs, with a name Aussies also give a layabout."
+  },
+  {
+   "answer": "Diamond Trevally",
+   "aliases": [
+    "Alectis indica",
+    "Indian threadfish"
+   ],
+   "tier": 5,
+   "lore": "A tall, flat, shining trevally of the Indo-Pacific."
+  },
+  {
+   "answer": "Bigeye Trevally",
+   "aliases": [
+    "Caranx sexfasciatus"
+   ],
+   "tier": 5,
+   "lore": "A trevally that gathers in great slow schools on coral reefs by day."
+  },
+  {
+   "answer": "Turrum",
+   "aliases": [
+    "Gold-spotted trevally",
+    "Carangoides fulvoguttatus"
+   ],
+   "tier": 5,
+   "lore": "A big gold-spotted trevally of northern Australia."
+  },
+  {
+   "answer": "Brassy Trevally",
+   "aliases": [
+    "Caranx papuensis"
+   ],
+   "tier": 5,
+   "lore": "A trevally of northern reefs and estuaries with a brassy sheen."
+  },
+  {
+   "answer": "Spotted Mackerel",
+   "aliases": [
+    "Australian spotted mackerel",
+    "Scomberomorus munroi"
+   ],
+   "tier": 5,
+   "lore": "A spotted mackerel that runs down Queensland's coast in winter."
+  },
+  {
+   "answer": "School Mackerel",
+   "aliases": [
+    "Queensland school mackerel",
+    "Doggie mackerel",
+    "Scomberomorus queenslandicus"
+   ],
+   "tier": 5,
+   "lore": "A mackerel of Queensland's bays that swims in schools."
+  },
+  {
+   "answer": "Grass Emperor",
+   "aliases": [
+    "Grassy sweetlip",
+    "Grass sweetlip",
+    "Lethrinus laticaudis"
+   ],
+   "tier": 5,
+   "lore": "An emperor of northern seagrass beds, known in Queensland as grassy sweetlip."
+  },
+  {
+   "answer": "Redthroat Emperor",
+   "aliases": [
+    "Redthroat",
+    "Sweetlip emperor",
+    "Lethrinus miniatus"
+   ],
+   "tier": 5,
+   "lore": "An emperor of the southern Great Barrier Reef with a red flush under its chin."
+  },
+  {
+   "answer": "Threadfin Emperor",
+   "aliases": [
+    "Lethrinus genivittatus"
+   ],
+   "tier": 5,
+   "lore": "A small emperor of northern seagrass beds with a long spine on its back fin."
+  },
+  {
+   "answer": "Longnose Emperor",
+   "aliases": [
+    "Long-nosed emperor",
+    "Lethrinus olivaceus"
+   ],
+   "tier": 5,
+   "lore": "The biggest emperor, with a long snout for prising prey out of reefs."
+  },
+  {
+   "answer": "Moses Perch",
+   "aliases": [
+    "Moses snapper",
+    "Russell's snapper",
+    "Lutjanus russellii"
+   ],
+   "tier": 5,
+   "lore": "A snapper of the Great Barrier Reef with one black spot on each side."
+  },
+  {
+   "answer": "Wirrah",
+   "aliases": [
+    "Wirrah cod",
+    "Acanthistius ocellatus"
+   ],
+   "tier": 5,
+   "lore": "A spotted, big-mouthed cod of New South Wales reefs."
+  },
+  {
+   "answer": "Banded Morwong",
+   "aliases": [
+    "Cheilodactylus spectabilis"
+   ],
+   "tier": 5,
+   "lore": "A slow, striped reef fish of southern Australia that can live for more than 90 years."
+  },
+  {
+   "answer": "Red Morwong",
+   "aliases": [
+    "Cheilodactylus fuscus"
+   ],
+   "tier": 5,
+   "lore": "A morwong of Sydney's reefs with a sad face and thick lips."
+  },
+  {
+   "answer": "Blue Morwong",
+   "aliases": [
+    "Queen snapper",
+    "Nemadactylus valenciennesi"
+   ],
+   "tier": 5,
+   "lore": "A big blue-grey morwong of southern Australia, also sold as queen snapper."
+  },
+  {
+   "answer": "Jackass Morwong",
+   "aliases": [
+    "Jackass fish",
+    "Nemadactylus macropterus"
+   ],
+   "tier": 5,
+   "lore": "A silver morwong of the southern shelf, fished for over a century."
+  },
+  {
+   "answer": "Bastard Trumpeter",
+   "aliases": [
+    "Copper moki",
+    "Latridopsis forsteri"
+   ],
+   "tier": 5,
+   "lore": "A trumpeter of southern Australia and New Zealand, prized eating despite its name."
+  },
+  {
+   "answer": "Latchet",
+   "aliases": [
+    "Sharpbeak gurnard",
+    "Pterygotrigla polyommata"
+   ],
+   "tier": 5,
+   "lore": "A red gurnard of the southern shelf with a long, pointed snout."
+  },
+  {
+   "answer": "Gurnard Perch",
+   "aliases": [
+    "Common gurnard perch",
+    "Neosebastes scorpaenoides"
+   ],
+   "tier": 5,
+   "lore": "A venomous scorpionfish of southern reefs."
+  },
+  {
+   "answer": "Sweep",
+   "aliases": [
+    "Silver sweep",
+    "Sea sweep",
+    "Banded sweep",
+    "Scorpis"
+   ],
+   "tier": 5,
+   "lore": "A silver reef fish of southern Australia that schools above the rocks."
+  },
+  {
+   "answer": "Yellowtail Scad",
+   "aliases": [
+    "Yakka",
+    "Yakkas",
+    "Yellowtail horse mackerel",
+    "Trachurus novaezelandiae"
+   ],
+   "tier": 5,
+   "lore": "A small scad of southern Australia, the yakka of every bait bucket."
+  },
+  {
+   "answer": "Eastern Freshwater Cod",
+   "aliases": [
+    "Clarence River cod",
+    "Maccullochella ikei"
+   ],
+   "tier": 5,
+   "lore": "A rare cousin of the Murray cod, found only in the rivers of northern New South Wales."
+  },
+  {
+   "answer": "Mary River Cod",
+   "aliases": [
+    "Maccullochella mariensis"
+   ],
+   "tier": 5,
+   "lore": "A rare cousin of the Murray cod, found only in Queensland's Mary River."
+  },
+  {
+   "answer": "Pygmy Perch",
+   "aliases": [
+    "Pigmy perch",
+    "Southern pygmy perch",
+    "Yarra pygmy perch",
+    "Nannoperca"
+   ],
+   "tier": 5,
+   "lore": "A tiny perch of southern Australia's creeks and swamps."
+  },
+  {
+   "answer": "Australian Grayling",
+   "aliases": [
+    "Cucumber herring",
+    "Prototroctes maraena"
+   ],
+   "tier": 5,
+   "lore": "A rare fish of south-east Australia's rivers that smells of cucumber when caught."
+  },
+  {
+   "answer": "Blackspot Tuskfish",
+   "aliases": [
+    "Blue parrot",
+    "Choerodon schoenleinii"
+   ],
+   "tier": 5,
+   "lore": "A big tuskfish of northern reefs that cracks shellfish open on rocks."
+  },
+  {
+   "answer": "Bight Redfish",
+   "aliases": [
+    "Centroberyx gerrardi"
+   ],
+   "tier": 5,
+   "lore": "A red, big-eyed fish of the Great Australian Bight."
+  },
+  {
+   "answer": "Swallowtail",
+   "aliases": [
+    "Swallowtail nannygai",
+    "Centroberyx lineatus"
+   ],
+   "tier": 5,
+   "lore": "A red nannygai of southern Australia with a deeply forked tail."
+  },
+  {
+   "answer": "Harlequin Fish",
+   "aliases": [
+    "Othos dentex"
+   ],
+   "tier": 5,
+   "lore": "A gaudy, spotted rock cod of southern Australian reefs."
+  },
+  {
+   "answer": "Coronation Trout",
+   "aliases": [
+    "Lyretail grouper",
+    "Yellow-edged lyretail",
+    "Variola louti"
+   ],
+   "tier": 5,
+   "lore": "A red grouper of coral reefs with a yellow-edged, crescent tail."
+  },
+  {
+   "answer": "Red Bass",
+   "aliases": [
+    "Two-spot red snapper",
+    "Lutjanus bohar"
+   ],
+   "tier": 5,
+   "lore": "A big reef snapper whose flesh can carry ciguatera poison."
+  },
+  {
+   "answer": "Pikey Bream",
+   "aliases": [
+    "Acanthopagrus pacificus"
+   ],
+   "tier": 5,
+   "lore": "A dark bream of northern Australia's mangrove creeks."
+  },
+  {
+   "answer": "School Whiting",
+   "aliases": [
+    "Eastern school whiting",
+    "Red spot whiting",
+    "Sillago flindersi"
+   ],
+   "tier": 5,
+   "lore": "A small whiting caught by the tonne off south-east Australia."
+  },
+  {
+   "answer": "Trumpeter Whiting",
+   "aliases": [
+    "Winter whiting",
+    "Sillago maculata"
+   ],
+   "tier": 5,
+   "lore": "A whiting of Queensland's bays, caught there in winter."
+  },
+  {
+   "answer": "Yellowfin Whiting",
+   "aliases": [
+    "Western sand whiting",
+    "Sillago schomburgkii"
+   ],
+   "tier": 5,
+   "lore": "A whiting of Western and South Australia's shallows."
+  },
+  {
+   "answer": "Mackerel Tuna",
+   "aliases": [
+    "Kawakawa",
+    "Euthynnus affinis"
+   ],
+   "tier": 5,
+   "lore": "A small tuna of the Indo-Pacific, with wavy stripes on its back."
+  },
+  {
+   "answer": "Longtail Tuna",
+   "aliases": [
+    "Longtail",
+    "Thunnus tonggol"
+   ],
+   "tier": 5,
+   "lore": "A slim tuna of tropical coasts, also called northern bluefin."
+  },
+  {
+   "answer": "Leaping Bonito",
+   "aliases": [
+    "Watson's leaping bonito",
+    "Cybiosarda elegans"
+   ],
+   "tier": 5,
+   "lore": "A small, gaudy tuna of northern Australia that leaps from the water."
+  },
+  {
+   "answer": "Frigate Mackerel",
+   "aliases": [
+    "Frigate tuna",
+    "Bullet tuna",
+    "Auxis thazard"
+   ],
+   "tier": 5,
+   "lore": "A small tuna of the open ocean, food for marlin and sailfish."
+  },
+  {
+   "answer": "Hardyhead",
+   "aliases": [
+    "Hardyheads",
+    "Silverside",
+    "Silversides",
+    "Atherinid"
+   ],
+   "tier": 5,
+   "lore": "A tiny, silvery schooling fish of bays and rivers."
+  },
+  {
+   "answer": "Fortescue",
+   "aliases": [
+    "Eastern fortescue",
+    "Centropogon australis"
+   ],
+   "tier": 5,
+   "lore": "A small venomous waspfish of eastern Australia that stings careless hands."
+  },
+  {
+   "answer": "Red Rock Cod",
+   "aliases": [
+    "Eastern red scorpionfish",
+    "Scorpaena cardinalis"
+   ],
+   "tier": 5,
+   "lore": "A red, venomous scorpionfish of New South Wales reefs."
+  },
+  {
+   "answer": "Coral Hind",
+   "aliases": [
+    "Coral cod",
+    "Coral rockcod",
+    "Cephalopholis miniata"
+   ],
+   "tier": 5,
+   "lore": "A small red grouper of coral reefs, dotted with blue."
+  },
+  {
+   "answer": "Bearded Cod",
+   "aliases": [
+    "Bearded rock cod",
+    "Southern rock cod",
+    "Pseudophycis barbata"
+   ],
+   "tier": 5,
+   "lore": "A cod of southern Australia's rocky reefs, with a barbel on its chin."
+  },
+  {
+   "answer": "Big-belly Seahorse",
+   "aliases": [
+    "Pot-bellied seahorse",
+    "Big-bellied seahorse",
+    "Potbelly seahorse",
+    "Hippocampus abdominalis"
+   ],
+   "tier": 5,
+   "lore": "Australia's biggest seahorse. As in every seahorse, the male carries the eggs."
+  },
+  {
+   "answer": "White's Seahorse",
+   "aliases": [
+    "Sydney seahorse",
+    "Hippocampus whitei"
+   ],
+   "tier": 5,
+   "lore": "An endangered seahorse of Sydney Harbour, now bred to restock the wild."
+  },
+  {
+   "answer": "Pygmy Pipehorse",
+   "aliases": [
+    "Idiotropiscis"
+   ],
+   "tier": 5,
+   "lore": "A tiny, weed-like relative of the seahorse, found in southern Australia."
+  },
+  {
+   "answer": "Drummer",
+   "aliases": [
+    "Silver drummer",
+    "Rock blackfish",
+    "Black drummer",
+    "Kyphosus"
+   ],
+   "tier": 5,
+   "lore": "A big, tough reef fish of the wave zone that feeds on weed."
+  },
+  {
+   "answer": "Sleepy Cod",
+   "aliases": [
+    "Oxyeleotris lineolata"
+   ],
+   "tier": 5,
+   "lore": "A big, lazy gudgeon of northern Australian rivers."
+  },
+  {
+   "answer": "River Blackfish",
+   "aliases": [
+    "Gadopsis"
+   ],
+   "tier": 5,
+   "lore": "A slimy, dark fish of south-east Australia's cool streams."
+  },
+  {
+   "answer": "Crimson Snapper",
+   "aliases": [
+    "Crimson seaperch",
+    "Small-mouth nannygai",
+    "Lutjanus erythropterus"
+   ],
+   "tier": 5,
+   "lore": "A red snapper of northern Australia."
+  },
+  {
+   "answer": "Saddletail Snapper",
+   "aliases": [
+    "Saddle-tailed snapper",
+    "Large-mouth nannygai",
+    "Malabar snapper",
+    "Lutjanus malabaricus"
+   ],
+   "tier": 5,
+   "lore": "A red snapper of northern Australia with a dark saddle before its tail."
+  },
+  {
+   "answer": "Rosy Jobfish",
+   "tier": 5,
+   "lore": "A deep-water snapper of tropical reefs."
+  },
+  {
+   "answer": "Hussar",
+   "aliases": [
+    "Lutjanus adetii"
+   ],
+   "tier": 5,
+   "lore": "A small pink snapper of the Great Barrier Reef with a yellow stripe along each side."
+  },
+  {
+   "answer": "Breaksea Cod",
+   "aliases": [
+    "Epinephelides armatus"
+   ],
+   "tier": 5,
+   "lore": "A small grouper of Western Australia's reefs."
+  },
+  {
+   "answer": "Sandy Sprat",
+   "aliases": [
+    "Hyperlophus vittatus"
+   ],
+   "tier": 5,
+   "lore": "A tiny herring of southern Australian beaches, often sold as whitebait."
+  },
+  {
+   "answer": "Eastern Blue Devil",
+   "aliases": [
+    "Southern blue devil",
+    "Paraplesiops bleekeri"
+   ],
+   "tier": 5,
+   "lore": "A shy, spotted blue fish of New South Wales reefs that hides in caves by day."
+  },
+  {
+   "answer": "Estuary Catfish",
+   "aliases": [
+    "Cobbler",
+    "Estuary cobbler",
+    "Cnidoglanis macrocephalus"
+   ],
+   "tier": 5,
+   "lore": "A catfish of southern Australian estuaries, known as cobbler. Its spines sting."
+  },
+  {
+   "answer": "Striped Eel Catfish",
+   "aliases": [
+    "Striped catfish",
+    "Plotosus lineatus"
+   ],
+   "tier": 5,
+   "lore": "A striped catfish of reefs whose young swim in tight balls."
+  },
+  {
+   "answer": "Fork-tailed Catfish",
+   "aliases": [
+    "Forktail catfish",
+    "Salmon catfish",
+    "Ariid"
+   ],
+   "tier": 5,
+   "lore": "A catfish of northern rivers and coasts. The males carry the eggs in their mouths."
+  },
+  {
+   "answer": "Pike Eel",
+   "aliases": [
+    "Pike conger",
+    "Daggertooth pike conger",
+    "Muraenesox"
+   ],
+   "tier": 5,
+   "lore": "A big, toothy eel of northern estuaries."
+  },
+  {
+   "answer": "Pouched Lamprey",
+   "aliases": [
+    "Geotria australis"
+   ],
+   "tier": 5,
+   "lore": "A lamprey of southern rivers. The male grows a big pouch under his throat."
+  },
+  {
+   "answer": "Stars and Stripes Puffer",
+   "aliases": [
+    "White-spotted puffer",
+    "Arothron hispidus"
+   ],
+   "tier": 5,
+   "lore": "A puffer with white spots on its back and stripes on its belly."
+  },
+  {
+   "answer": "Goblinfish",
+   "aliases": [
+    "Glyptauchen panduratus"
+   ],
+   "tier": 5,
+   "lore": "A small venomous scorpionfish of southern Australia."
+  },
+  {
+   "answer": "Red Bigeye",
+   "aliases": [
+    "Catalufa",
+    "Priacanthus"
+   ],
+   "tier": 5,
+   "lore": "A red, huge-eyed fish of reefs at night."
+  },
+  {
+   "answer": "Javelin Fish",
+   "aliases": [
+    "Javelin grunter",
+    "Silver grunter",
+    "Spotted javelin fish",
+    "Grunter",
+    "Pomadasys"
+   ],
+   "tier": 5,
+   "lore": "A grunter of northern estuaries that croaks when caught."
+  },
+  {
+   "answer": "Barred Grunter",
+   "aliases": [
+    "Amniataba percoides"
+   ],
+   "tier": 5,
+   "lore": "A striped freshwater grunter of northern Australia."
+  },
+  {
+   "answer": "Rock Cale",
+   "tier": 5,
+   "lore": "A weed-eating reef fish of south-east Australia."
+  },
+  {
+   "answer": "Moonlighter",
+   "aliases": [
+    "Tilodon sexfasciatus"
+   ],
+   "tier": 5,
+   "lore": "A striped fish of Western Australia's reefs."
+  },
+  {
+   "answer": "Australian Angelshark",
+   "aliases": [
+    "Squatina australis"
+   ],
+   "tier": 5,
+   "lore": "A flat shark of southern Australia that lies buried in sand to ambush fish."
+  },
+  {
+   "answer": "Spotted Wobbegong",
+   "aliases": [
+    "Orectolobus maculatus"
+   ],
+   "tier": 5,
+   "lore": "A carpet shark of southern Australian reefs, fringed with weedy flaps."
+  },
+  {
    "answer": "Humuhumunukunukuapuaa",
    "tier": 6,
    "lore": "Hawaii's state fish, a triggerfish whose name is said to mean 'triggerfish with a snout like a pig'."
@@ -7220,7 +8275,10 @@
    "aliases": [
     "Portuguese man o' war",
     "Man o' war",
-    "Box jellyfish"
+    "Box jellyfish",
+    "Bluebottle",
+    "Irukandji",
+    "Box jelly"
    ],
    "reason": "A cnidarian, not a fish. It has no bones and no brain."
   },
@@ -7246,7 +8304,8 @@
     "Nautilus",
     "Calamari",
     "Tako",
-    "Ika"
+    "Ika",
+    "Blue-ringed octopus"
    ],
    "reason": "A mollusc, all arms and no bones."
   },
@@ -7264,7 +8323,12 @@
     "Limpet",
     "Abalone",
     "Conch",
-    "Razor clam"
+    "Razor clam",
+    "Pippies",
+    "Sydney rock oyster",
+    "Rock oyster",
+    "Pacific oyster",
+    "Green-lipped mussel"
    ],
    "reason": "Molluscs and crustaceans, not fish, whatever the menu says."
   },
@@ -7274,7 +8338,12 @@
     "Crawfish",
     "Crawdad",
     "Yabby",
-    "Murray crayfish"
+    "Murray crayfish",
+    "Redclaw",
+    "Koonac",
+    "Spiny crayfish",
+    "Murray cray",
+    "Giant freshwater crayfish"
    ],
    "reason": "A freshwater crustacean, a small cousin of the lobster."
   },
@@ -7294,7 +8363,23 @@
     "Copepod",
     "Sea slater",
     "Ebi",
-    "Amaebi"
+    "Amaebi",
+    "Moreton Bay bug",
+    "Balmain bug",
+    "Slipper lobster",
+    "Bay bug",
+    "Bug",
+    "Rock lobster",
+    "Southern rock lobster",
+    "Spiny lobster",
+    "Painted crayfish",
+    "Blue swimmer",
+    "Blue swimmer crab",
+    "Spanner crab",
+    "Banana prawn",
+    "Tiger prawn",
+    "King prawn",
+    "School prawn"
    ],
    "reason": "A crustacean, not a fish."
   },
@@ -7348,7 +8433,10 @@
     "Marine iguana",
     "Cobra",
     "Crush",
-    "Squirts"
+    "Squirts",
+    "Saltwater crocodile",
+    "Saltwater croc",
+    "Freshie"
    ],
    "reason": "A reptile, not a fish."
   },
@@ -7611,6 +8699,13 @@
   {
    "answer": "Bruce",
    "reason": "A character from Finding Nemo, who swore off eating fish. Name his species."
+  },
+  {
+   "answer": "Platypus",
+   "aliases": [
+    "Duck-billed platypus"
+   ],
+   "reason": "A mammal that lays eggs. It hunts underwater but breathes air."
   }
  ],
  "section": "Animals"
