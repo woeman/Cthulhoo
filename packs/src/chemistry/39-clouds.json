@@ -19,7 +19,9 @@
     "Heap cloud",
     "Puffy cloud",
     "Woolpack",
-    "Woolpack cloud"
+    "Woolpack cloud",
+    "Fluffy white cloud",
+    "Fluffy white clouds"
    ],
    "tier": 1,
    "lore": "From the Latin for 'heap'. A big fair-weather cumulus holds water weighing as much as a hundred elephants.",
@@ -147,7 +149,9 @@
     "Altocumulus standing lenticular",
     "ACSL",
     "Standing wave cloud",
-    "Lee wave cloud"
+    "Lee wave cloud",
+    "Flying saucer cloud",
+    "Mountain wave cloud"
    ],
    "tier": 2,
    "lore": "Smooth, lens-shaped and strangely still, they hover over mountains and are often reported as UFOs."
@@ -202,7 +206,11 @@
     "Homogenitus",
     "Cirrus homogenitus",
     "Aviaticus",
-    "Contrail cloud"
+    "Contrail cloud",
+    "Jet trail",
+    "Aircraft contrail",
+    "Plane trail",
+    "Aeroplane trail"
    ],
    "tier": 2,
    "lore": "Made when the water vapour in an aircraft's exhaust freezes into ice crystals."
@@ -487,7 +495,8 @@
     "Sea fog",
     "Haar cloud",
     "Sea mist",
-    "Fret"
+    "Fret",
+    "Haar fog"
    ],
    "tier": 4,
    "lore": "The cold sea fog that rolls in off the North Sea onto the east coasts of Scotland and England."
@@ -606,14 +615,18 @@
    "aliases": [
     "Rainbow cloud",
     "Iridescent",
-    "Cloud iridescence"
+    "Cloud iridescence",
+    "Irisation"
    ],
    "tier": 4
   },
   {
    "answer": "Chinook arch",
    "aliases": [
-    "Chinook arch cloud"
+    "Chinook arch cloud",
+    "Foehn arch",
+    "Föhn arch",
+    "Nor'west arch"
    ],
    "tier": 4,
    "lore": "A band of cloud over the Rockies that heralds a warm Chinook wind."
@@ -665,7 +678,9 @@
    "answer": "Vertebratus",
    "aliases": [
     "Cirrus vertebratus",
-    "Vertebratus cloud"
+    "Vertebratus cloud",
+    "Fish bone cloud",
+    "Herringbone cloud"
    ],
    "tier": 5
   },
@@ -814,9 +829,18 @@
    "answer": "Advection fog",
    "aliases": [
     "Advection fog cloud",
-    "Coastal fog"
+    "Coastal fog",
+    "Karl the Fog"
    ],
-   "tier": 5
+   "tier": 5,
+   "lenient": [
+    {
+     "said": [
+      "Karl the Fog"
+     ],
+     "line": "San Francisco's fog has its own name and its own fans. Sea air over cold water, so the deep counts it."
+    }
+   ]
   },
   {
    "answer": "Steam fog",
@@ -860,7 +884,8 @@
   {
    "answer": "Horseshoe cloud",
    "aliases": [
-    "Horseshoe"
+    "Horseshoe",
+    "Horseshoe vortex"
    ],
    "tier": 5
   },
@@ -925,6 +950,31 @@
     "Diamond dust cloud"
    ],
    "tier": 5
+  },
+  {
+   "answer": "Flanking line",
+   "aliases": [
+    "Flanking line cloud"
+   ],
+   "tier": 5,
+   "lore": "A staircase of growing cumulus towers trailing from the side of a supercell."
+  },
+  {
+   "answer": "Hector the Convector",
+   "aliases": [
+    "Hector",
+    "Hector cloud"
+   ],
+   "tier": 5,
+   "lore": "The great thunderhead that builds over the Tiwi Islands north of Darwin almost every afternoon from November to March."
+  },
+  {
+   "answer": "Garúa",
+   "aliases": [
+    "Garúa fog"
+   ],
+   "tier": 5,
+   "lore": "The grey winter sea fog of the Peruvian coast, which wets Lima for months without quite raining."
   },
   {
    "answer": "Cataractagenitus",
@@ -996,7 +1046,10 @@
     "Light pillar",
     "Glory",
     "Brocken spectre",
-    "Brocken specter"
+    "Brocken specter",
+    "Crepuscular rays",
+    "God rays",
+    "Sunbeams"
    ],
    "reason": "A trick of light in a cloud's ice or droplets, not the cloud itself."
   },
@@ -1019,7 +1072,9 @@
     "Whirlwind",
     "Dust devil",
     "Fire whirl",
-    "Firenado"
+    "Firenado",
+    "Mesocyclone",
+    "Steam devil"
    ],
    "reason": "A whirlwind, not a cloud, though cloud often marks its shape."
   },
@@ -1053,7 +1108,9 @@
     "Volcanic ash",
     "Volcanic cloud",
     "Ash plume",
-    "Eruption column"
+    "Eruption column",
+    "Vog",
+    "Volcanic smog"
    ],
    "reason": "A plume of volcanic ash, not a cloud of water or ice."
   },
@@ -1064,7 +1121,9 @@
     "Magellanic Cloud",
     "Molecular cloud",
     "Interstellar cloud",
-    "Gas cloud"
+    "Gas cloud",
+    "Large Magellanic Cloud",
+    "Small Magellanic Cloud"
    ],
    "reason": "A cloud in space, not in the sky."
   },
@@ -1124,7 +1183,11 @@
     "Front",
     "Cold front",
     "Warm front",
-    "Occluded front"
+    "Occluded front",
+    "Gust front",
+    "Southerly buster",
+    "Southerly change",
+    "Cool change"
    ],
    "reason": "Where two masses of air meet. Clouds gather there, but it isn't a cloud."
   },
@@ -1150,6 +1213,26 @@
     "Water vapor"
    ],
    "reason": "An invisible gas. It only becomes cloud when it condenses."
+  },
+  {
+   "answer": "Brain fog",
+   "reason": "A tired mind, not weather."
+  },
+  {
+   "answer": "Cloud Strife",
+   "reason": "A video game hero with very large hair, not weather."
+  },
+  {
+   "answer": "Chinook",
+   "aliases": [
+    "Chinook wind",
+    "Foehn",
+    "Föhn",
+    "Foehn wind",
+    "Helm wind",
+    "Nor'wester"
+   ],
+   "reason": "A warm wind down the Rockies. The arch of cloud it brings would count."
   }
  ],
  "section": "States of matter"

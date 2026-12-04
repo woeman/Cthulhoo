@@ -6,7 +6,7 @@ Rules: Any tool worked by hand, from the toolbox, workshop, garden shed or farmy
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (361 answers)
+## Accepted now (376 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Monkey wrench
 - Socket wrench — Socket set | Ratchet | Ratchet spanner | Ratchet wrench | Socket spanner | Sockets
 - Allen key — Hex key | Allen wrench | Hex wrench | Allen keys | Hex keys | Allan key | Allen
-- Needle-nose pliers — Long-nose pliers | Snipe-nose pliers | Nose pliers
+- Needle-nose pliers — Long-nose pliers | Snipe-nose pliers | Nose pliers | Pointy-nose pliers
 - Wire cutters — Side cutters | Snips | Diagonal cutters | Diagonal pliers | Dykes | Wire cutter | Cutters
 - Spirit level — Level | Bubble level | Torpedo level | Carpenter's level | Laser level | Line level | Water level
 - Crowbar — Wrecking bar | Pry bar | Jemmy | Jimmy | Gooseneck bar | Flat bar | Wonder Bar | Lever | Pinch bar | Nail bar | Claw bar | Prise bar
@@ -163,7 +163,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stubby screwdriver — Stubby
 - Jeweller's screwdriver — Jeweler's screwdriver | Precision screwdriver | Watchmaker's screwdriver
 - Pozidriv screwdriver — Pozidriv | Pozi screwdriver | Pozidrive screwdriver | Pozi
-- Torx screwdriver — Torx | Torx key | Star key
+- Torx screwdriver — Torx | Torx key | Star key | Torx driver
 - Nut driver — Nut spinner
 - Ring spanner — Box-end wrench | Ring wrench
 - Open-ended spanner — Open-end wrench | Open-end spanner
@@ -205,7 +205,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car jack — Jack | Scissor jack | Bottle jack | Trolley jack | Floor jack
 - Grease gun
 - Glue gun — Hot glue gun
-- Voltage tester — Test screwdriver | Neon tester | Mains tester | Electrical tester | Circuit tester | Voltage pen | Tester screwdriver | Tester | Line tester | Neon screwdriver | Test pen
+- Voltage tester — Test screwdriver | Neon tester | Mains tester | Electrical tester | Circuit tester | Voltage pen | Tester screwdriver | Tester | Line tester | Neon screwdriver | Test pen | Test light
 - Drain snake — Plumber's snake | Drain auger | Toilet auger | Plumbing snake | Drain rods | Drain rod
 - Carving knife — Whittling knife | Woodcarving knife | Sloyd knife
 - Ice axe — Piolet
@@ -227,7 +227,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tamper — Hand tamper | Hand rammer | Earth tamper | Soil tamper
 - Digging stick — Yam stick
 
-### Tier 5: expert (153)
+### Tier 5: expert (168)
 
 - Upholstery hammer
 - Drywall hammer
@@ -283,7 +283,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hook knife — Spoon knife | Crooked knife
 - Inshave — Scorp
 - Travisher
-- Froe — Frow
+- Froe — Frow | Froe and mallet | Shingle froe
 - Cant hook — Peavey | Cant dog
 - Pulaski — Pulaski axe
 - Halligan bar — Halligan | Hooligan tool
@@ -382,6 +382,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Woomera — Spear-thrower | Woomerah
 - Grinding stone
 - Boomerang
+- Honing guide
+- Log tongs — Timber tongs | Skidding tongs
+- Log jack — Timber jack | Log lifter
+- Bark spud — Peeling spud | Barking spud
+- Ulu knife
+- Dapping block — Doming block | Dapping punch | Doming punch | Dapping set
+- Flatter hammer
+- Set hammer
+- Hot cut — Hot chisel | Hot cut chisel | Hot set
+- Bucking bar
+- Body hammer — Panel beating hammer | Panel beater's hammer | Bumping hammer
+- Sail needle — Sailmaker's needle
+- Sailmaker's palm — Sewing palm | Sail palm
+- Caulking mallet — Caulker's mallet
+- Raising hammer
 
 ### Tier 6: rare jackpots (3)
 
@@ -389,23 +404,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Caulking iron — Caulking chisel | Making iron | Reaming iron
 - Croze — Crozer | Croze iron
 
-## Refused on purpose (21)
+## Refused on purpose (24)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Power drill | Electric drill | Cordless drill | Hammer drill | Drill driver | Impact driver | Impact wrench | Impact gun | Rattle gun | Pneumatic drill | Jackhammer | Road drill | Kango | Dremel | Rotary tool | Router | Angle grinder | Grinder | Bench grinder | Nail gun | Heat gun | Sander | Belt sander | Orbital sander | Electric screwdriver | Power tool | Power tools | Paint sprayer | Spray gun — "A power tool. The deep wants one worked by hand."
+- Power drill | Electric drill | Cordless drill | Hammer drill | Drill driver | Impact driver | Impact wrench | Impact gun | Rattle gun | Pneumatic drill | Jackhammer | Road drill | Kango | Dremel | Rotary tool | Router | Angle grinder | Grinder | Bench grinder | Nail gun | Heat gun | Sander | Belt sander | Orbital sander | Electric screwdriver | Power tool | Power tools | Paint sprayer | Spray gun | Cement mixer | Concrete mixer — "A power tool. The deep wants one worked by hand."
 - Chainsaw | Circular saw | Table saw | Band saw | Reciprocating saw | Sabre saw | Scroll saw | Chop saw | Radial arm saw — "A power saw, motor and all."
 - Jigsaw — "A power saw, unless you mean the puzzle. Either way, no."
 - Strimmer | Weed whacker | Weed eater | Weedwacker | Line trimmer | String trimmer | Brush cutter | Leaf blower | Rotavator | Rototiller | Pressure washer | Jet washer | Power washer | Whipper snipper — "It runs on a motor, so it's a power tool."
 - Hedge trimmer — "A power tool. Its hand-worked cousin is a pair of shears."
 - Lawnmower | Ride-on mower | Victa mower — "Most run on a motor. Name the kind you push by hand."
 - Lathe | Milling machine | Pillar drill | Drill press | Arc welder | Welding machine | Planer thicknesser | Thicknesser — "A machine tool, bolted to the floor, not a hand tool."
-- Anvil | Workbench | Sawhorse — "A tool, but far too heavy to count as a hand tool."
-- Whisk | Ladle | Rolling pin | Potato masher | Peeler | Potato peeler | Grater | Cheese grater | Tin opener | Can opener | Corkscrew | Garlic press | Colander | Fish slice | Wooden spoon | Pestle and mortar | Mortar and pestle | Nutcracker | Meat tenderiser | Bottle opener | Egg whisk | Pizza cutter | Zester | Cleaver | Chopsticks | Cutlery | Spoon — "A kitchen utensil. The deep wants the toolbox or the shed."
-- Mop | Dustpan | Dustpan and brush | Feather duster | Duster | Vacuum cleaner | Hoover | Sponge | Scrubbing brush | Toilet brush — "Housework kit. The deep wants the toolbox or the shed."
+- Anvil | Workbench | Sawhorse | Workmate — "A tool, but far too heavy to count as a hand tool."
+- Whisk | Ladle | Rolling pin | Potato masher | Peeler | Potato peeler | Grater | Cheese grater | Tin opener | Can opener | Corkscrew | Garlic press | Colander | Fish slice | Wooden spoon | Pestle and mortar | Mortar and pestle | Nutcracker | Meat tenderiser | Bottle opener | Egg whisk | Pizza cutter | Zester | Cleaver | Chopsticks | Cutlery | Spoon | Chef's knife | Butter knife | Bread knife — "A kitchen utensil. The deep wants the toolbox or the shed."
+- Mop | Dustpan | Dustpan and brush | Feather duster | Duster | Vacuum cleaner | Hoover | Sponge | Scrubbing brush | Toilet brush | Squeegee | Fly swatter | Bucket — "Housework kit. The deep wants the toolbox or the shed."
 - Toolbox | Toolkit | Tool belt — "Where the tools sleep, not a tool."
 - Ladder | Stepladder | Scaffolding — "Something to stand on, not a tool."
-- Screw | Screws | Bolt | Washer | Rawlplug | Wall plug | Drill bit | Saw blade | Blade | Nails — "Something a tool drives in, not a tool itself."
+- Screw | Screws | Bolt | Washer | Rawlplug | Wall plug | Drill bit | Saw blade | Blade | Nails | Spade bit | Hammer drill bit | Nut — "Something a tool drives in, not a tool itself."
 - Duct tape | Gaffer tape | Gaffa tape | Masking tape | Sellotape | Superglue | WD-40 | Glues | Cable ties | Cable tie | Zip ties | Zip tie | Paint tray | Drop sheet | Drop cloth — "Handy, but not a tool."
 - Sonic screwdriver — "Only the Doctor has one."
 - Tool | Tools | Hand tool | Hand tools — "Which tool? The deep wants a name."
@@ -414,3 +429,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Plough | Plow | Harrows | Tractor | Combine harvester | Seed drill — "Farm machinery, pulled by animals or a tractor or with an engine of its own: not a hand tool."
 - Spatula — "Which kind? A kitchen spatula doesn't count, but a plasterer's would."
 - Mjölnir | Thor's hammer | Stormbreaker — "Thor's hammer, which no shed could hold and only the worthy can lift."
+- Lightsaber — "A Jedi's weapon. No shed has one."
+- Toothbrush | Hairbrush | Comb | Toothpick | Shoehorn | Back scratcher — "Bathroom kit, not the toolbox or the shed."
+- Fishing rod | Fishing line | Fishing net | Speargun | Harpoon — "Fishing gear, not a tool from the shed."

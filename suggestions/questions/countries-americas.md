@@ -12,18 +12,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (5)
 
-- United States — USA | US | United States of America | America | The States | Estados Unidos | Murica
-- Canada
+- United States — USA | US | United States of America | America | The States | Estados Unidos | Murica | EE.UU. | Uncle Sam
+- Canada — Dominion of Canada
 - Mexico — Méjico | United Mexican States | Estados Unidos Mexicanos
 - Brazil — Brasil | Federative Republic of Brazil
 - Argentina — Argentine Republic | The Argentine | República Argentina
 
 ### Tier 2: common (12)
 
-- Chile — Chilli
+- Chile — Chilli | Republic of Chile
 - Peru
 - Colombia — Columbia | Republic of Colombia
-- Cuba
+- Cuba — Republic of Cuba
 - Jamaica
 - Venezuela — Bolivarian Republic of Venezuela
 - Bolivia — Plurinational State of Bolivia
@@ -63,12 +63,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Saint Kitts and Nevis — St Kitts and Nevis | Saint Kitts | St Kitts | Saint Christopher and Nevis | St Christopher and Nevis | Nevis
 - Saint Vincent and the Grenadines — St Vincent and the Grenadines | Saint Vincent | St Vincent | SVG
 
-## Refused on purpose (53)
+## Refused on purpose (58)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Greenland — "Geographically North American, but part of the Kingdom of Denmark."
-- Puerto Rico — "A territory of the United States, not a sovereign state."
+- Puerto Rico | Panama Canal Zone | Canal Zone | Navassa Island — "A territory of the United States, not a sovereign state."
 - US Virgin Islands | USVI — "A territory of the United States, not a sovereign state."
 - British Virgin Islands | BVI — "A British Overseas Territory, not a sovereign state."
 - Virgin Islands — "Both sets of Virgin Islands belong to someone else: Britain or the United States."
@@ -107,14 +107,19 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Caribbean | West Indies | Antilles | Lesser Antilles | Greater Antilles — "A sea and a region, not a country."
 - Latin America | Central America | Mesoamerica — "A region, not a country."
 - South America | North America | The Americas — "That's a whole continent. Name one country in it."
-- Gran Colombia | Great Colombia — "Gone since 1831. Its pieces are countries now, though."
+- Gran Colombia | Great Colombia | New Granada — "Gone since 1831. Its pieces are countries now, though."
 - Confederate States | Confederacy | Confederate States of America | CSA — "Gone since 1865."
 - Amazon | Amazonia | Amazon Rainforest — "A river and a rainforest, shared by several countries."
 - District of Columbia | Washington DC | DC — "The US capital district, not a country."
 - California | Florida | New York | New York State | Louisiana | Arizona | Nevada | Colorado | Oregon | Washington State | North Carolina | South Carolina | Virginia | Kentucky | Tennessee | Michigan | Illinois | Montana — "A US state, not a country of its own."
 - New Mexico — "A US state. Without the New, it's the country next door."
-- Mexico City | Buenos Aires | Lima | Bogota | Havana | Santiago | Caracas | Quito | Montevideo | Asunción | La Paz | Kingston | Ottawa | Rio | Rio de Janeiro | São Paulo | Toronto | Vancouver | Montreal | Los Angeles | New York City — "A city. Name the country it's in."
+- Mexico City | Buenos Aires | Lima | Bogota | Havana | Santiago | Caracas | Quito | Montevideo | Asunción | La Paz | Kingston | Ottawa | Rio | Rio de Janeiro | São Paulo | Toronto | Vancouver | Montreal | Los Angeles | New York City | Santo Domingo | Tegucigalpa | Managua | Port-au-Prince | Bridgetown | Port of Spain | Paramaribo | Belmopan | Nassau | Castries | Basseterre | Roseau — "A city. Name the country it's in."
 - Spain | Portugal — "It once ruled much of the Americas, but it's in Europe."
 - Iceland — "It straddles the American and Eurasian plates, but it counts as Europe."
 - Inca Empire | Inca | Incas | Aztec Empire | Aztecs | Aztec | Maya | Mayans | Maya civilisation | Olmecs — "An empire long gone, not a country today."
+- Cuba Libre — "Rum, cola and lime. Order a country instead."
+- Andes | Andes Mountains | Rocky Mountains | Rockies — "A mountain range, not a country."
+- Yucatán | Yucatán Peninsula — "A region of Mexico, not a country."
+- Mosquito Coast | Miskito Coast — "A stretch of Central America's Caribbean shore, not a country."
+- Australia | New Zealand | Aotearoa — "Wrong side of the Pacific. The deep wants the Americas."
 - Refused without a reason (near misses of real answers): Guinea | Manama | Juba

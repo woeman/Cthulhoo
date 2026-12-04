@@ -7109,7 +7109,8 @@
     "Notechis scutatus",
     "Tasmanian tiger snake",
     "Chappell Island tiger snake",
-    "Western tiger snake"
+    "Western tiger snake",
+    "Krefft's tiger snake"
    ]
   },
   {
@@ -7280,7 +7281,8 @@
     "Chain viper",
     "Daboia",
     "Russell's Viper snake",
-    "Daboia russelii"
+    "Daboia russelii",
+    "Tic polonga"
    ]
   },
   {
@@ -7470,7 +7472,8 @@
    "aliases": [
     "Eastern indigo snake",
     "Indigo",
-    "Drymarchon"
+    "Drymarchon",
+    "Eastern indigo"
    ]
   },
   {
@@ -7513,7 +7516,8 @@
    "tier": 4,
    "aliases": [
     "Night tiger",
-    "Boiga irregularis"
+    "Boiga irregularis",
+    "Brown tree"
    ]
   },
   {
@@ -7701,7 +7705,8 @@
    "aliases": [
     "Pelagic sea snake",
     "Hydrophis platurus",
-    "Pelamis platura"
+    "Pelamis platura",
+    "Pelamis"
    ]
   },
   {
@@ -8366,7 +8371,10 @@
    "answer": "Blue Coral Snake",
    "tier": 5,
    "aliases": [
-    "Blue Malaysian coral snake"
+    "Blue Malaysian coral snake",
+    "Malaysian blue coral snake",
+    "Long-glanded coral snake",
+    "Blue long-glanded coral snake"
    ]
   },
   {
@@ -8547,7 +8555,8 @@
    "answer": "Central Ranges Taipan",
    "tier": 5,
    "aliases": [
-    "Central Ranges Taipan snake"
+    "Central Ranges Taipan snake",
+    "Western desert taipan"
    ]
   },
   {
@@ -8766,7 +8775,9 @@
     "Sharp-nosed viper",
     "Hundred-pace Viper snake",
     "Chinese moccasin",
-    "Deinagkistrodon acutus"
+    "Deinagkistrodon acutus",
+    "Five-pacer",
+    "Five-pace viper"
    ]
   },
   {
@@ -8806,11 +8817,17 @@
   },
   {
    "answer": "Collett's Snake",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Collett's black snake"
+   ]
   },
   {
    "answer": "Curl Snake",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Myall snake"
+   ]
   },
   {
    "answer": "Blue-bellied Black Snake",
@@ -9867,7 +9884,8 @@
    "aliases": [
     "Bredl's python",
     "Centralian carpet python",
-    "Morelia bredli"
+    "Morelia bredli",
+    "Bredli"
    ]
   },
   {
@@ -9890,6 +9908,125 @@
    "aliases": [
     "Fordonia leucobalia"
    ]
+  },
+  {
+   "answer": "De Vis' banded snake",
+   "tier": 5,
+   "aliases": [
+    "De Vis's banded snake"
+   ]
+  },
+  {
+   "answer": "Cape file snake",
+   "tier": 5
+  },
+  {
+   "answer": "Goldie's tree cobra",
+   "tier": 5,
+   "aliases": [
+    "Tree cobra"
+   ]
+  },
+  {
+   "answer": "Desert black snake",
+   "tier": 5,
+   "aliases": [
+    "Black desert cobra",
+    "Walterinnesia"
+   ]
+  },
+  {
+   "answer": "Namaqua dwarf adder",
+   "tier": 5
+  },
+  {
+   "answer": "Horned sea snake",
+   "tier": 5,
+   "aliases": [
+    "Spiny-headed sea snake"
+   ]
+  },
+  {
+   "answer": "Northern tree snake",
+   "tier": 5
+  },
+  {
+   "answer": "Ornamental snake",
+   "tier": 5
+  },
+  {
+   "answer": "Robust burrowing snake",
+   "tier": 5
+  },
+  {
+   "answer": "Desert banded snake",
+   "tier": 5
+  },
+  {
+   "answer": "Narrow-banded snake",
+   "tier": 5,
+   "aliases": [
+    "Narrow-banded shovel-nosed snake"
+   ]
+  },
+  {
+   "answer": "Jan's banded snake",
+   "tier": 5
+  },
+  {
+   "answer": "Black-naped snake",
+   "tier": 5
+  },
+  {
+   "answer": "Moon snake",
+   "tier": 5,
+   "aliases": [
+    "Orange-naped snake"
+   ]
+  },
+  {
+   "answer": "Australian coral snake",
+   "tier": 5
+  },
+  {
+   "answer": "Mallee black-backed snake",
+   "tier": 5
+  },
+  {
+   "answer": "Peninsula brown snake",
+   "tier": 5
+  },
+  {
+   "answer": "Ingram's brown snake",
+   "tier": 5
+  },
+  {
+   "answer": "Speckled brown snake",
+   "tier": 5
+  },
+  {
+   "answer": "Ringed brown snake",
+   "tier": 5
+  },
+  {
+   "answer": "Ord curl snake",
+   "tier": 5
+  },
+  {
+   "answer": "Butler's snake",
+   "tier": 5,
+   "aliases": [
+    "Spotted mulga snake",
+    "Spotted mulga"
+   ]
+  },
+  {
+   "answer": "Papuan black snake",
+   "tier": 5
+  },
+  {
+   "answer": "Pygmy mulga snake",
+   "tier": 5
   },
   {
    "answer": "Spider-tailed Horned Viper",

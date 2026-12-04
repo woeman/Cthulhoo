@@ -314,7 +314,8 @@
     "Notechis scutatus",
     "Tasmanian tiger snake",
     "Chappell Island tiger snake",
-    "Western tiger snake"
+    "Western tiger snake",
+    "Krefft's tiger snake"
    ],
    "tier": 2
   },
@@ -492,7 +493,8 @@
     "Chain viper",
     "Daboia",
     "Russell's Viper snake",
-    "Daboia russelii"
+    "Daboia russelii",
+    "Tic polonga"
    ],
    "tier": 3
   },
@@ -684,7 +686,8 @@
    "aliases": [
     "Eastern indigo snake",
     "Indigo",
-    "Drymarchon"
+    "Drymarchon",
+    "Eastern indigo"
    ],
    "tier": 3
   },
@@ -727,7 +730,8 @@
    "answer": "Brown Tree Snake",
    "aliases": [
     "Night tiger",
-    "Boiga irregularis"
+    "Boiga irregularis",
+    "Brown tree"
    ],
    "tier": 3,
    "lore": "Reached Guam by accident after the Second World War and wiped out most of the island's native forest birds."
@@ -919,7 +923,8 @@
    "aliases": [
     "Pelagic sea snake",
     "Hydrophis platurus",
-    "Pelamis platura"
+    "Pelamis platura",
+    "Pelamis"
    ],
    "tier": 3,
    "lore": "The most widespread snake on Earth, drifting across the Indian and Pacific Oceans."
@@ -1590,7 +1595,10 @@
   {
    "answer": "Blue Coral Snake",
    "aliases": [
-    "Blue Malaysian coral snake"
+    "Blue Malaysian coral snake",
+    "Malaysian blue coral snake",
+    "Long-glanded coral snake",
+    "Blue long-glanded coral snake"
    ],
    "tier": 4
   },
@@ -1771,7 +1779,8 @@
   {
    "answer": "Central Ranges Taipan",
    "aliases": [
-    "Central Ranges Taipan snake"
+    "Central Ranges Taipan snake",
+    "Western desert taipan"
    ],
    "tier": 5
   },
@@ -1991,7 +2000,9 @@
     "Sharp-nosed viper",
     "Hundred-pace Viper snake",
     "Chinese moccasin",
-    "Deinagkistrodon acutus"
+    "Deinagkistrodon acutus",
+    "Five-pacer",
+    "Five-pace viper"
    ],
    "tier": 5,
    "lore": "Legend says anyone it bites will die before they can walk a hundred paces."
@@ -2033,10 +2044,16 @@
   },
   {
    "answer": "Collett's Snake",
+   "aliases": [
+    "Collett's black snake"
+   ],
    "tier": 5
   },
   {
    "answer": "Curl Snake",
+   "aliases": [
+    "Myall snake"
+   ],
    "tier": 5
   },
   {
@@ -3100,7 +3117,8 @@
    "aliases": [
     "Bredl's python",
     "Centralian carpet python",
-    "Morelia bredli"
+    "Morelia bredli",
+    "Bredli"
    ],
    "tier": 5
   },
@@ -3124,6 +3142,149 @@
     "Fordonia leucobalia"
    ],
    "tier": 5
+  },
+  {
+   "answer": "De Vis' banded snake",
+   "aliases": [
+    "De Vis's banded snake"
+   ],
+   "tier": 5,
+   "lore": "A small, venomous banded snake of inland Queensland and New South Wales."
+  },
+  {
+   "answer": "Cape file snake",
+   "tier": 5,
+   "lore": "A big, harmless African snake with a triangular body, which eats other snakes."
+  },
+  {
+   "answer": "Goldie's tree cobra",
+   "aliases": [
+    "Tree cobra"
+   ],
+   "tier": 5,
+   "lore": "A slender, tree-climbing cobra of the central African forests."
+  },
+  {
+   "answer": "Desert black snake",
+   "aliases": [
+    "Black desert cobra",
+    "Walterinnesia"
+   ],
+   "tier": 5,
+   "lore": "A glossy black cobra relative of the Middle Eastern deserts."
+  },
+  {
+   "answer": "Namaqua dwarf adder",
+   "tier": 5,
+   "lore": "The world's smallest viper, from the sand dunes of Namibia and South Africa."
+  },
+  {
+   "answer": "Horned sea snake",
+   "aliases": [
+    "Spiny-headed sea snake"
+   ],
+   "tier": 5,
+   "lore": "A sea snake of northern Australia with spiny scales over its eyes."
+  },
+  {
+   "answer": "Northern tree snake",
+   "tier": 5,
+   "lore": "A slim, harmless tree snake of northern Australia and New Guinea."
+  },
+  {
+   "answer": "Ornamental snake",
+   "tier": 5,
+   "lore": "A small venomous snake of central Queensland, threatened by habitat loss."
+  },
+  {
+   "answer": "Robust burrowing snake",
+   "tier": 5,
+   "lore": "A small, rarely seen burrowing snake of north Queensland."
+  },
+  {
+   "answer": "Desert banded snake",
+   "tier": 5,
+   "lore": "A tiny red-and-black banded burrower of central Australia's sands."
+  },
+  {
+   "answer": "Narrow-banded snake",
+   "aliases": [
+    "Narrow-banded shovel-nosed snake"
+   ],
+   "tier": 5,
+   "lore": "A small banded burrowing snake of northern Australia."
+  },
+  {
+   "answer": "Jan's banded snake",
+   "tier": 5,
+   "lore": "A small red-and-black banded burrower of Western Australia, named after Giorgio Jan."
+  },
+  {
+   "answer": "Black-naped snake",
+   "tier": 5,
+   "lore": "A small orange snake with a black head and nape, from Western Australia."
+  },
+  {
+   "answer": "Moon snake",
+   "aliases": [
+    "Orange-naped snake"
+   ],
+   "tier": 5,
+   "lore": "A night snake of the northern Australian woodlands with a bright orange band."
+  },
+  {
+   "answer": "Australian coral snake",
+   "tier": 5,
+   "lore": "A small coral-red burrower of Australia's arid south, banded in cream and black."
+  },
+  {
+   "answer": "Mallee black-backed snake",
+   "tier": 5,
+   "lore": "A small venomous snake of southern Australia's mallee, with a black stripe down its back."
+  },
+  {
+   "answer": "Peninsula brown snake",
+   "tier": 5,
+   "lore": "A brown snake of South Australia's Eyre and Yorke peninsulas."
+  },
+  {
+   "answer": "Ingram's brown snake",
+   "tier": 5,
+   "lore": "A big, rarely seen brown snake of northern Australia's black-soil plains."
+  },
+  {
+   "answer": "Speckled brown snake",
+   "tier": 5,
+   "lore": "A brown snake of the Queensland grasslands, flecked with dark scales."
+  },
+  {
+   "answer": "Ringed brown snake",
+   "tier": 5,
+   "lore": "A small brown snake of inland Australia, ringed with dark bands when young."
+  },
+  {
+   "answer": "Ord curl snake",
+   "tier": 5,
+   "lore": "A small venomous snake of the Kimberley and the Ord River country."
+  },
+  {
+   "answer": "Butler's snake",
+   "aliases": [
+    "Spotted mulga snake",
+    "Spotted mulga"
+   ],
+   "tier": 5,
+   "lore": "A black snake of Western Australia's goldfields, freckled with yellow."
+  },
+  {
+   "answer": "Papuan black snake",
+   "tier": 5,
+   "lore": "A big, highly venomous black snake of southern New Guinea and Saibai Island."
+  },
+  {
+   "answer": "Pygmy mulga snake",
+   "tier": 5,
+   "lore": "A smaller cousin of the mulga snake, from the Kimberley and the Top End."
   },
   {
    "answer": "Spider-tailed Horned Viper",
@@ -3313,7 +3474,11 @@
     "Ananta",
     "Apep",
     "Apophis",
-    "Nagaraja"
+    "Nagaraja",
+    "Wadjet",
+    "Ladon",
+    "Ningishzida",
+    "Ningizzida"
    ],
    "reason": "Serpent beings of myth, not of any field guide."
   },
@@ -3412,6 +3577,14 @@
     "Chutes and Ladders"
    ],
    "reason": "A board game. The snakes are only drawn on."
+  },
+  {
+   "answer": "Snake Plissken",
+   "reason": "A soldier called Snake, not a snake."
+  },
+  {
+   "answer": "Kobe Bryant",
+   "reason": "A basketballer nicknamed the Black Mamba, not the snake."
   }
  ],
  "section": "Animals"

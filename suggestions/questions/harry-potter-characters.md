@@ -12,11 +12,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (15)
 
-- Harry Potter — Potter | Harry | Poter | Hary | Harry James Potter | The Boy Who Lived | The Chosen One | Undesirable Number One
+- Harry Potter — Potter | Harry | Poter | Hary | Harry James Potter | The Boy Who Lived | The Chosen One | Undesirable Number One | Undesirable No. 1
 - Hermione Granger — Granger | Hermione | Hermione Jean Granger | Hermoine | Hermoine Granger
-- Ron Weasley — Ron | Ronald Weasley | Ronald | Ronald Bilius Weasley | Ronniekins | Won-Won | Weasley
+- Ron Weasley — Ron | Ronald Weasley | Ronald | Ronald Bilius Weasley | Ronniekins | Won-Won | Weasley | Ickle Ronniekins
 - Albus Dumbledore — Dumbledore | Albus | Professor Dumbledore | Albus Percival Wulfric Brian Dumbledore
-- Lord Voldemort — Voldemort | Tom Riddle | Tom Marvolo Riddle | Riddle | Tom | You-Know-Who | He Who Must Not Be Named | The Dark Lord | Heir of Slytherin | Voldy
+- Lord Voldemort — Voldemort | Tom Riddle | Tom Marvolo Riddle | Riddle | Tom | You-Know-Who | He Who Must Not Be Named | The Dark Lord | Heir of Slytherin | Voldy | Moldy Voldy | Mouldy Voldy
 - Severus Snape — Snape | Severus | Professor Snape | The Half-Blood Prince | Snivellus
 - Rubeus Hagrid — Hagrid | Rubeus | Professor Hagrid
 - Draco Malfoy — Malfoy | Draco | Draco Lucius Malfoy
@@ -49,7 +49,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fawkes — Fawkes the phoenix
 - Buckbeak — Witherwings | Buckbeak the hippogriff
 - Nagini — Nagini the snake
-- Kreacher — Kreature
+- Kreacher — Kreature | Kreacher the house-elf
 - Moaning Myrtle — Myrtle | Myrtle Warren
 - Nearly Headless Nick — Sir Nicholas de Mimsy-Porpington | Sir Nicholas | Headless Nick | Nick
 - Peeves — Peeves the Poltergeist
@@ -67,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cornelius Fudge — Cornelius | Fudge
 - Vernon Dursley — Uncle Vernon | Mr Dursley | Vernon | Dursley
 - Petunia Dursley — Aunt Petunia | Mrs Dursley | Petunia Evans | Petunia
-- Dudley Dursley — Dudders | Big D | Duddy | Dudley
+- Dudley Dursley — Dudders | Big D | Duddy | Dudley | Diddykins | Cousin Dudley
 - James Potter — James | Prongs
 - Lily Potter — Lily | Lily Evans
 - Gellert Grindelwald — Grindelwald | Gellert
@@ -96,7 +96,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Seamus Finnigan — Seamus | Finnigan
 - Dean Thomas — Thomas | Dean
 - Oliver Wood — Oliver | Wood
-- Lavender Brown — Lavender | Brown
+- Lavender Brown — Lavender | Brown | Lav Lav
 - Vincent Crabbe — Vincent | Crabbe | Crab
 - Gregory Goyle — Gregory | Goyle
 - Fang — Fang the dog
@@ -110,7 +110,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Padma Patil — Padma
 - Pansy Parkinson — Pansy | Parkinson
 - Igor Karkaroff — Igor | Karkaroff
-- Madame Maxime — Olympe Maxime | Maxime
+- Madame Maxime — Olympe Maxime | Maxime | Olympe
 - Barty Crouch Sr — Barty Crouch Senior | Bartemius Crouch | Bartemius Crouch Sr | Mr Crouch | Barty Crouch | Bartemius Crouch Senior
 - Regulus Black — R.A.B. | Regulus Arcturus Black | Regulus
 - Teddy Lupin — Edward Lupin | Teddy
@@ -204,8 +204,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tom the Barman — Tom the Innkeeper
 - Piers Polkiss — Piers | Polkiss
 - Dennis Creevey — Dennis
-- James Sirius Potter
-- Lily Luna Potter
+- James Sirius Potter — James Sirius
+- Lily Luna Potter — Lily Luna
 - Rose Granger-Weasley — Rose Weasley | Rose | Granger-Weasley
 - Hugo Granger-Weasley — Hugo Weasley | Hugo
 - Delphi — Delphini | Delphi Diggory | The Augurey
@@ -222,9 +222,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 4: obscure (104)
 
-- Antioch Peverell
-- Cadmus Peverell
-- Rabastan Lestrange
+- Antioch Peverell — Antioch
+- Cadmus Peverell — Cadmus
+- Rabastan Lestrange — Rabastan
 - Thorfinn Rowle — Rowle
 - Travers — Torquil Travers
 - Mulciber
@@ -247,17 +247,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barnabas Cuffe — Cuffe
 - Aurora Sinistra — Professor Sinistra | Sinistra
 - Septima Vector — Professor Vector | Vector
-- Hestia Jones — Jones
-- Emmeline Vance — Vance
-- Sturgis Podmore — Podmore
+- Hestia Jones — Jones | Hestia
+- Emmeline Vance — Vance | Emmeline
+- Sturgis Podmore — Podmore | Sturgis
 - Marlene McKinnon — McKinnon
 - Gideon Prewett — Gideon
 - Fabian Prewett — Fabian
 - Auntie Muriel — Muriel | Aunt Muriel | Great-Aunt Muriel | Great-Auntie Muriel
-- Victoire Weasley
-- Kendra Dumbledore
+- Victoire Weasley — Victoire
+- Kendra Dumbledore — Kendra
 - Percival Dumbledore
-- Perenelle Flamel
+- Perenelle Flamel — Perenelle
 - Ragnok
 - Bogrod
 - Mosag
@@ -298,7 +298,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bunty — Bunty Broadacre
 - Lally Hicks — Eulalie Hicks | Lally | Hicks
 - Abernathy
-- Pickett
+- Pickett — Pickett the Bowtruckle
 - Dougal — Dougal the Demiguise
 - Frank the Thunderbird
 - Gwenog Jones
@@ -431,10 +431,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Poliakoff
 - Apolline Delacour
 - Fred Weasley II
-- Roxanne Weasley
+- Roxanne Weasley — Roxanne
 - Molly Weasley II
 - Lucy Weasley
-- Dominique Weasley
+- Dominique Weasley — Dominique
 - Louis Weasley
 - Audrey Weasley
 - Septimus Weasley
@@ -570,7 +570,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Golden Snitch | Snitch | Bludger | Quaffle — "A ball, not a character."
 - Whomping Willow — "A violent tree, not a character."
 - Mirror of Erised | Marauder's Map | Elder Wand | Invisibility Cloak | Philosopher's Stone | Sorcerer's Stone | Horcrux | Deathly Hallows | Resurrection Stone | Tom Riddle's Diary | Goblet of Fire | Remembrall | Howler | The Monster Book of Monsters — "A magical object, not a character."
-- Dumbledore's Army | Order of the Phoenix | Death Eaters | The Marauders | The Golden Trio | Weird Sisters | Snatchers — "A group, not one character."
+- Dumbledore's Army | Order of the Phoenix | Death Eaters | The Marauders | The Golden Trio | Weird Sisters | Snatchers | The Three Brothers | Peverell brothers — "A group, not one character."
 - Fred and George | The Weasley Twins | Gred and Forge — "One twin at a time."
 - Sebastian Sallow | Ominis Gaunt | Poppy Sweeting | Natsai Onai | Eleazar Fig | Professor Fig | Victor Rookwood — "From the Hogwarts Legacy video game, not the books or films."
 - Nigel | Nigel Wolpert — "Only in the Harry Potter films, not the books."

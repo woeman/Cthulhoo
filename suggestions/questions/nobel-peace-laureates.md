@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (16)
 
-- Desmond Tutu — Tutu | Archbishop Tutu | Archbishop Desmond Tutu | Bishop Tutu | Bishop Desmond Tutu
+- Desmond Tutu — Tutu | Archbishop Tutu | Archbishop Desmond Tutu | Bishop Tutu | Bishop Desmond Tutu | Desmond
 - Jimmy Carter — Carter | James Carter | President Carter
 - Al Gore — Gore | Albert Gore
 - Mikhail Gorbachev — Gorbachev | Gorby
@@ -29,7 +29,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aung San Suu Kyi — Suu Kyi | Daw Aung San Suu Kyi
 - Henry Kissinger — Kissinger
 - Theodore Roosevelt — Teddy Roosevelt | T. Roosevelt | Theodore 'Teddy' Roosevelt | Roosevelt
-- Woodrow Wilson — Wilson | President Wilson | Thomas Woodrow Wilson
+- Woodrow Wilson — Wilson | President Wilson | Thomas Woodrow Wilson | Woodrow
 - Yasser Arafat — Arafat
 - Lech Wałęsa — Wałęsa
 - Elie Wiesel — Wiesel
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Albert Schweitzer — Schweitzer
 - Linus Pauling — Pauling
 - Dag Hammarskjöld — Hammarskjöld
-- Wangari Maathai — Maathai
+- Wangari Maathai — Maathai | Wangari
 - John Hume — Hume
 - David Trimble — Trimble
 - Austen Chamberlain — Sir Austen Chamberlain | Chamberlain
@@ -61,8 +61,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Juan Manuel Santos — Santos
 - Abiy Ahmed — Abiy | Abiy Ahmed Ali
 - Liu Xiaobo — Liu
-- Rigoberta Menchú — Menchú
-- Shirin Ebadi — Ebadi
+- Rigoberta Menchú — Menchú | Rigoberta
+- Shirin Ebadi — Ebadi | Shirin
 - Ellen Johnson Sirleaf — Sirleaf | Johnson Sirleaf | Ellen Sirleaf
 - Nadia Murad — Murad
 - Henry Dunant — Dunant | Jean-Henri Dunant | Henri Dunant
@@ -83,7 +83,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Denis Mukwege — Mukwege
 - Maria Ressa — Ressa
 - Dmitry Muratov — Muratov | Dmitri Muratov
-- Narges Mohammadi — Mohammadi
+- Narges Mohammadi — Mohammadi | Narges
 - Jody Williams
 - Betty Williams — Williams
 - Mairead Corrigan — Mairead Maguire | Mairead Corrigan Maguire | Corrigan | Maguire
@@ -168,7 +168,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Carlos Saavedra Lamas — Saavedra Lamas
 - Nansen International Office for Refugees — Nansen Office | Nansen International Office | Nansen Office for Refugees | Nansen Refugee Office | Nansen International Refugee Office
 
-## Refused on purpose (15)
+## Refused on purpose (17)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -183,7 +183,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Marie Curie | Curie — "She won two Nobel Prizes, for Physics and Chemistry, but not for peace."
 - Albert Einstein | Einstein — "His Nobel was for Physics."
 - Alfred Nobel | Nobel — "He founded the prizes, but never won one."
-- Bono | Bob Geldof | Geldof | John Lennon | Princess Diana | Diana | Pope Francis | Pope John Paul II | Václav Havel | Havel | Oskar Schindler | Raoul Wallenberg | Ronald Reagan | Tony Blair | Bill Clinton | George Mitchell | Gerry Adams | Steve Biko | Clinton | Blair | Reagan | Biko | Schindler | Wallenberg | Lennon | John Paul II | Pope John Paul | Pope Benedict XVI | Pope Leo XIV | Angela Merkel | Merkel | Alexei Navalny | Navalny | Ban Ki-moon | Rosa Parks | Florence Nightingale | Fred Hollows | Jacinda Ardern | Ardern | Steve Irwin | Kevin Rudd | Bob Hawke | Gough Whitlam | Malcolm Fraser | Elon Musk — "Never a winner of the Peace Prize."
-- World Health Organization | WHO | World Health Organisation | Greenpeace | Oxfam | NATO | Save the Children | UNRWA | International Criminal Court | UNESCO | WWF | League of Nations | World Bank — "Never a winner of the Peace Prize."
+- Bono | Bob Geldof | Geldof | John Lennon | Princess Diana | Diana | Pope Francis | Pope John Paul II | Václav Havel | Havel | Oskar Schindler | Raoul Wallenberg | Ronald Reagan | Tony Blair | Bill Clinton | George Mitchell | Gerry Adams | Steve Biko | Clinton | Blair | Reagan | Biko | Schindler | Wallenberg | Lennon | John Paul II | Pope John Paul | Pope Benedict XVI | Pope Leo XIV | Angela Merkel | Merkel | Alexei Navalny | Navalny | Ban Ki-moon | Rosa Parks | Florence Nightingale | Fred Hollows | Jacinda Ardern | Ardern | Steve Irwin | Kevin Rudd | Bob Hawke | Gough Whitlam | Malcolm Fraser | Elon Musk | Xanana Gusmão | Xanana | Anthony Fauci | Fauci | Adolf Hitler | Joseph Stalin | Stalin | Benito Mussolini | Mussolini | Vladimir Putin | Putin | Kim Jong Un | Fidel Castro | Che Guevara | Joe Biden | Biden | Hillary Clinton | Bob Brown | Julia Gillard — "Never a winner of the Peace Prize."
+- World Health Organization | WHO | World Health Organisation | Greenpeace | Oxfam | NATO | Save the Children | UNRWA | International Criminal Court | UNESCO | WWF | League of Nations | World Bank | Salvation Army | Rotary | Rotary International | Wikipedia | Médecins du Monde — "Never a winner of the Peace Prize."
 - Rabindranath Tagore | Tagore — "His Nobel was for Literature, in 1913."
 - Aleksandr Solzhenitsyn | Solzhenitsyn | Alexander Solzhenitsyn — "His Nobel was for Literature, in 1970."
+- Bob Dylan | Ernest Hemingway | Hemingway | Boris Pasternak | Pasternak | Patrick White | Kazuo Ishiguro | Toni Morrison | Gabriel García Márquez | Albert Camus | Camus | Jean-Paul Sartre | Samuel Beckett | W. B. Yeats | Seamus Heaney | Doris Lessing | Alice Munro | Rudyard Kipling | Kipling | George Bernard Shaw | Mikhail Sholokhov | Han Kang | Orhan Pamuk | Hermann Hesse | Thomas Mann | Bertrand Russell | Pablo Neruda | Neruda | John Steinbeck | Steinbeck | William Faulkner | Faulkner — "A Nobel winner, but for Literature, not peace."
+- Howard Florey | Florey | Niels Bohr | Richard Feynman | Feynman | Alexander Fleming | Elizabeth Blackburn | Barry Marshall | Peter Doherty | Brian Schmidt | Macfarlane Burnet | John Eccles | Lawrence Bragg | Max Planck | Erwin Schrödinger | Enrico Fermi | Paul Dirac | Watson and Crick | Francis Crick | James Watson | Ivan Pavlov | Pavlov | Dorothy Hodgkin — "A Nobel winner, but for science, not peace."

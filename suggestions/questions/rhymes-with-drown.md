@@ -6,7 +6,7 @@ Rules: Any real English word that rhymes with drown, including compounds like do
 
 Spelling counts on this question: answers must match exactly.
 
-## Accepted now (137 answers)
+## Accepted now (144 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -95,7 +95,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trickle-down
 - Mixdown
 
-### Tier 5: expert (62)
+### Tier 5: expert (69)
 
 - Toytown
 - Out-of-town
@@ -159,6 +159,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pared-down
 - Dress-down
 - Dressed-down
+- Goosedown
+- Burndown
+- Hicktown
+- Eco-town
+- Toned-down
+- Slimmed-down
+- Worn-down
 
 ### Tier 6: rare jackpots (2)
 
@@ -170,17 +177,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Drown | Drowned | Drowning | Drowns | Drownded — "That's the word itself. Nice try."
-- Crowns | Towns | Gowns | Clowns | Frowns | Browns | Downs | Nouns | Pronouns | Nightgowns | Countdowns | Breakdowns | Uptowns | Sundowns | Lockdowns | Meltdowns — "The S spoils the rhyme."
+- Crowns | Towns | Gowns | Clowns | Frowns | Browns | Downs | Nouns | Pronouns | Nightgowns | Countdowns | Breakdowns | Uptowns | Sundowns | Lockdowns | Meltdowns | Downtowns | Chinatowns | Hometowns | Touchdowns | Shutdowns | Showdowns | Hoedowns — "The S spoils the rhyme."
 - Ground | Round | Sound | Found | Hound | Pound | Mound | Wound | Bound | Around | Crowned | Frowned | Browned | Gowned | Downed | Clowned | Crowd | Loud | Cloud | Proud | Shroud | Allowed | Aloud | Renowned — "Close, but the D on the end spoils it."
 - Own | Known | Shown | Blown | Grown | Flown | Thrown | Mown | Sown | Sewn | Stone | Phone | Tone | Bone | Alone | Throne | Zone | Cone | Loan | Moan | Groan | Lone | Unknown | Overgrown | Overthrown — "It sounds like bone, not down."
 - Drawn | Dawn | Lawn | Yawn | Brawn | Pawn | Spawn | Fawn | Prawn | Gone | Done — "A different vowel."
-- Brownie | Townie | Clowning | Frowning | Crowning | Downy | Browning | Downer | Sundowner | Browny | Clowny | Frowny | Towny — "An extra syllable spoils it."
+- Brownie | Townie | Clowning | Frowning | Crowning | Downy | Browning | Downer | Sundowner | Browny | Clowny | Frowny | Towny | Brownies | Clownish | Townies — "An extra syllable spoils it."
 - Ghost town | Market town | Old town | New town | County town — "Two words, and the deep wants one. Town on its own would do."
 - Wedding gown | Evening gown | Hospital gown | Tea gown — "Two words, and the deep wants one. Gown on its own would do."
 - Hash brown | Hash browns | Golden brown | Light brown | Dark brown — "Two words, and the deep wants one. Brown on its own would do."
 - Triple crown — "Two words, and the deep wants one. Crown on its own would do."
-- Calm down | Settle down | Fall down | Hunker down | Lay down | Get down — "A phrase, and the deep wants a word. Down on its own would do."
-- Motown | Tinseltown | Cape Town | Georgetown | Jamestown | Freetown | Charlie Brown | Gordon Brown | Dan Brown | James Brown — "A name, not an everyday word."
+- Calm down | Settle down | Fall down | Hunker down | Lay down | Get down | Knuckle down | Simmer down | Wolf down | Gulp down | Kneel down | Bow down — "A phrase, and the deep wants a word. Down on its own would do."
+- Motown | Tinseltown | Cape Town | Georgetown | Jamestown | Freetown | Charlie Brown | Gordon Brown | Dan Brown | James Brown | Funkytown | Allentown | Youngstown — "A name, not an everyday word."
 - Down under — "Ends in under, so it rhymes with thunder. Down on its own would do."
-- Brownout | Brown-nose | Brownstone | Downturn | Downpour | Downhill | Downstairs | Downward | Downwards | Downfall | Downside | Download | Downgrade | Downsize | Downstream | Downwind | Townhouse | Townsfolk | Township — "It starts with the rhyme, but it ends somewhere else."
+- Brownout | Brown-nose | Brownstone | Downturn | Downpour | Downhill | Downstairs | Downward | Downwards | Downfall | Downside | Download | Downgrade | Downsize | Downstream | Downwind | Townhouse | Townsfolk | Township | Downtime | Downright | Downbeat | Downtrodden | Gownsman — "It starts with the rhyme, but it ends somewhere else."
 - Now | How | Cow | Wow | Plow | Plough | Brow | Prow | Vow | Chow | Scow | Dhow | Thou | Pow | Ow | Allow | Endow | Somehow | Eyebrow | Highbrow | Lowbrow | Anyhow | Meow | Miaow | Bough | Kowtow — "Close, but it stops short: no N, no rhyme."
