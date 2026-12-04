@@ -6,15 +6,15 @@ Rules: Any script, alphabet or other way of writing words, ancient, modern or in
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (315 answers)
+## Accepted now (322 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (8)
 
-- Latin alphabet — Latin | Latin script | Roman alphabet | Roman | Roman script | English alphabet | ABC | French alphabet | German alphabet | Spanish alphabet | Italian alphabet | Portuguese alphabet | Dutch alphabet | Polish alphabet | Turkish alphabet | Swedish alphabet | Welsh alphabet | Esperanto alphabet
-- Greek alphabet — Greek | Greek script | Ancient Greek
-- Cyrillic — Cyrillic alphabet | Cyrillic script | Russian alphabet | Russian | Russian script | Ukrainian alphabet | Bulgarian alphabet | Serbian Cyrillic | Early Cyrillic
+- Latin alphabet — Latin | Latin script | Roman alphabet | Roman | Roman script | English alphabet | ABC | French alphabet | German alphabet | Spanish alphabet | Italian alphabet | Portuguese alphabet | Dutch alphabet | Polish alphabet | Turkish alphabet | Swedish alphabet | Welsh alphabet | Esperanto alphabet | Azerbaijani alphabet | Albanian alphabet
+- Greek alphabet — Greek | Greek script | Ancient Greek | Greek letters
+- Cyrillic — Cyrillic alphabet | Cyrillic script | Russian alphabet | Russian | Russian script | Ukrainian alphabet | Bulgarian alphabet | Serbian Cyrillic | Early Cyrillic | Mongolian Cyrillic
 - Arabic script — Arabic | Arabic alphabet
 - Hebrew alphabet — Hebrew | Hebrew script | Square script | Aleph-bet | Alefbet | Ashuri
 - Chinese characters — Chinese | Hanzi | Chinese script | Han characters | Chinese writing | Chinese symbols | Chinese alphabet
@@ -25,14 +25,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Runes — Runic | Runic alphabet | Runic script
 - Ogham — Ogam | Ogham alphabet | Ogham script | Celtic tree alphabet
-- Cuneiform — Sumerian cuneiform | Akkadian cuneiform | Cuneiform script | Sumerian | Akkadian | Babylonian | Assyrian cuneiform
-- Hangul — Hangeul | Korean alphabet | Korean script | Korean | Chosongul
+- Cuneiform — Sumerian cuneiform | Akkadian cuneiform | Cuneiform script | Sumerian | Akkadian | Babylonian | Assyrian cuneiform | Hittite cuneiform
+- Hangul — Hangeul | Korean alphabet | Korean script | Korean | Chosongul | Jamo | Hangul jamo
 - Devanagari — Nagari | Devnagari | Hindi | Hindi script | Hindi alphabet | Marathi | Nepali | Marathi script | Nepali script | Balbodh
 - Kanji
 - Hiragana
 - Katakana
 - Japanese script — Japanese | Japanese writing | Japanese writing system | Japanese characters
-- Shorthand — Stenography | Tachygraphy
+- Shorthand — Stenography | Tachygraphy | Steno
 - Phoenician alphabet — Phoenician | Phoenician script | Punic
 - Linear B
 - Thai script — Thai | Thai alphabet
@@ -42,7 +42,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Linear A
 - Elder Futhark — Futhark
-- Futhorc — Anglo-Saxon runes | Futhork
+- Futhorc — Anglo-Saxon runes | Futhork | Futhorc runes
 - Glagolitic — Glagolitic alphabet | Glagolitsa
 - Coptic alphabet — Coptic | Coptic script
 - Gothic alphabet — Gothic
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Telugu script — Telugu
 - Kannada script — Kannada
 - Malayalam script — Malayalam
-- Bengali script — Bengali | Bangla script | Bengali-Assamese script | Assamese | Assamese script
+- Bengali script — Bengali | Bangla script | Bengali-Assamese script | Assamese | Assamese script | Bangla
 - Gujarati script — Gujarati
 - Gurmukhi — Gurmukhi script
 - Sinhala script — Sinhala | Sinhalese script
@@ -94,7 +94,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 4: obscure (82)
 
 - Younger Futhark — Viking runes | Norse runes
-- Old Italic — Old Italic script
+- Old Italic — Old Italic script | Oscan alphabet | Umbrian alphabet
 - Old Persian cuneiform — Old Persian
 - Ugaritic — Ugaritic alphabet
 - Proto-Sinaitic — Proto-Sinaitic script
@@ -107,7 +107,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Old Hungarian — Rovas | Hungarian runes
 - Old Uyghur — Old Uighur
 - Sogdian
-- Pahlavi
+- Pahlavi — Psalter Pahlavi
 - Avestan
 - Manichaean
 - Mandaic
@@ -176,7 +176,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Victorian Modern Cursive — Vic Modern Cursive | Victorian Cursive
 - Queensland Modern Cursive — Queensland Cursive | QLD Modern Cursive | Qld Cursive
 
-### Tier 5: expert (158)
+### Tier 5: expert (165)
 
 - Medieval runes
 - Dalecarlian runes
@@ -198,7 +198,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Byblos syllabary
 - Phaistos Disc — Phaistos Disc script
 - Cypro-Minoan
-- Celtiberian script
+- Celtiberian script — Celtiberian
 - Tartessian script — Tartessian | Southwest script
 - Isthmian script — Epi-Olmec | Epi-Olmec script
 - Mixtec writing
@@ -226,7 +226,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Buhid
 - Tagbanwa
 - Kulitan
-- Pollard script — Pollard Miao
+- Pollard script — Pollard Miao | Pollard | Miao script
 - Pahawh Hmong — Pahawh | Hmong script
 - Fraser alphabet — Lisu script | Old Lisu | Lisu | Old Lisu script
 - New Tai Lue
@@ -248,7 +248,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Masaram Gondi
 - Dogra
 - Sora Sompeng
-- Tulu-Tigalari
+- Tulu-Tigalari — Tigalari | Tulu script
 - Mende Kikakui — Kikakui | Mende | Mende script
 - Bassa Vah
 - Kpelle
@@ -336,6 +336,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jyutping
 - Marion Richardson — Marion Richardson script | Marion Richardson handwriting
 - Revised Romanization — Revised Romanisation | Revised Romanization of Korean
+- Palantype — Palantype shorthand
+- Ithkuil — Ithkuil script
+- Newa script — Prachalit | Prachalit Nepal | Nepal Lipi
+- Messapic alphabet — Messapic
+- Zanabazar square script — Zanabazar | Horizontal square script
+- Elymaic — Elymaic script
+- Loma syllabary
 
 ### Tier 6: rare jackpots (3)
 
@@ -343,7 +350,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Enochian — Enochian alphabet | Angelic alphabet | Angelic script
 - Tironian notes — Tironian | Notae Tironianae | Tironian shorthand
 
-## Refused on purpose (21)
+## Refused on purpose (24)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -358,9 +365,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Sanskrit | Prakrit — "A language, written in many scripts over the centuries. Name one."
 - Punjabi | Panjabi | Hindustani | Serbian | Serbo-Croat — "A language written in two scripts. Name one."
 - Times New Roman | Arial | Helvetica | Comic Sans | Calibri | Wingdings | Garamond | Courier | Verdana | Futura | Gill Sans | Baskerville | Font | Typeface — "A typeface, not a writing system."
-- Emoji | Emojis | Emoticons — "Pictures, not a writing system. Not yet, anyway."
+- Emoji | Emojis | Emoticons | Kaomoji | ASCII art — "Pictures, not a writing system. Not yet, anyway."
 - Roman numerals | Arabic numerals | Hindu-Arabic numerals | Numerals | Tally marks | Tally sticks | Tallies — "Numbers, not a way of writing words."
-- Calligraphy | Lettering | Penmanship — "The art of beautiful writing, not a system of it."
+- Calligraphy | Lettering | Penmanship | Bubble writing | Bubble letters — "The art of beautiful writing, not a system of it."
 - Handwriting | Print | Printing | Block capitals | Block letters — "Which one? Name a particular script or style."
 - Capital letters | Capitals | Upper case | Lower case | Small letters | Minuscule | Majuscule — "Letters of one case, not a writing system."
 - Musical notation | Sheet music | Staff notation | Tablature — "Writes down music, not words."
@@ -368,3 +375,6 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Graffiti — "Writing on walls, not a system of writing."
 - Makaton — "Signs and picture symbols that go with speech, not a way of writing words."
 - Leetspeak | Leet | 1337 — "A playful disguise for the Latin alphabet, not a system of its own."
+- Alphabet soup — "Letters you can eat, not a way of writing."
+- Phonics | Jolly Phonics | Synthetic phonics — "A way of teaching reading, not a way of writing."
+- Texting | Typing | Typewriting | SMS | Txt spk | Hashtag — "A way of sending writing, not a system of it."

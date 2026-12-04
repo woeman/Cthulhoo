@@ -6,7 +6,7 @@ Rules: Any place from myth, legend, folklore or scripture, from lost lands and p
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (375 answers)
+## Accepted now (381 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,8 +24,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (30)
 
-- Lemuria
-- Mu — Lost continent of Mu | Land of Mu
+- Lemuria — Lemuria continent | Lost continent of Lemuria
+- Mu — Lost continent of Mu | Land of Mu | Mu continent | Continent of Mu
 - Lyonesse — Lyonnesse | Lionesse | Leonais | Lethowsow | Lyoness
 - Shambhala — Shambala | Shamballa | Kalapa
 - Hyperborea — Land of the Hyperboreans | Hyperboreans | Hyborea
@@ -57,7 +57,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 3: known to fans (67)
 
-- Ys — Is | Ker-Is | Ker Ys | City of Ys
+- Ys — Is | Ker-Is | Ker Ys | City of Ys | Lost island of Ys | Lost city of Ys | Sunken city of Ys
 - Kitezh — Kitezh-grad | Kitej | Great Kitezh | Lake Svetloyar | Svetloyar
 - Iram of the Pillars — Iram | Irem | Iram dhat al-Imad | Ubar | Wabar | Atlantis of the Sands | City of Pillars | Irem of the Pillars
 - Cantre'r Gwaelod — Lowland Hundred | Cantref Gwaelod | Maes Gwyddno | Welsh Atlantis
@@ -125,7 +125,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sanzu River — Sanzu | River Sanzu | Sanzu no Kawa | River of Three Crossings
 - Delphi — Oracle of Delphi | Delphic Oracle | Delphoi
 
-### Tier 4: obscure (114)
+### Tier 4: obscure (116)
 
 - Quivira — Gran Quivira
 - Paititi — Paytiti
@@ -135,7 +135,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chicomoztoc — Place of Seven Caves | Seven Caves
 - Tollan — Tollan-Xicocotitlan
 - Tlalocan
-- Kumari Kandam — Kumari Nadu
+- Kumari Kandam — Kumari Nadu | Kumari Kandam continent | Lost continent of Kumari Kandam
 - Saint Brendan's Island — Isle of St Brendan | Brendan's Isle | Promised Land of the Saints | San Borondón
 - Antillia — Antilia | Isle of Seven Cities | Island of the Seven Cities | Sete Cidades
 - Terra Australis — Terra Australis Incognita | Great Southern Continent | Unknown Southern Land | Great South Land | Great Southern Land | Southern continent | Terra Australis Nondum Cognita
@@ -239,10 +239,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kurukshetra — Dharmakshetra | Kurukshetra battlefield
 - Turtle Island
 - Sannikov Land — Zemlya Sannikova
-- Lasseter's Reef — Lasseter's lost reef | Lasseter's gold | Lasseter's reef of gold | Lost reef of gold
+- Lasseter's Reef — Lasseter's lost reef | Lasseter's gold | Lasseter's reef of gold | Lost reef of gold | Lost gold reef | Lasseter's lost gold
 - Biringan — Biringan City
+- Baralku — Bralgu | Burralku | Baralku island | Bralgu island
+- Sheba — Land of Sheba | Kingdom of Sheba | Kingdom of Saba
 
-### Tier 5: expert (153)
+### Tier 5: expert (157)
 
 - Aratta
 - Erytheia — Erythia | Island of Geryon
@@ -397,13 +399,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Telos
 - Hall of Records
 - Lost City of the Kalahari — Lost city of Kalahari | Kalahari lost city
+- Tartessos — Tartessus | Tartessians
+- Bjarmaland — Bjarmia | Biarmia
+- Kvenland — Cwenland | Kainuu of the sagas
+- Hvítramannaland — White Men's Land | Great Ireland | Írland hið mikla
 
 ### Tier 6: rare jackpots (2)
 
 - Sambation — Sambatyon | Sabbatyon | River Sambation
 - Mountains of Kong — Kong Mountains
 
-## Refused on purpose (48)
+## Refused on purpose (49)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -431,16 +437,16 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Area 51 | Roswell — "A real air base, whatever the rumours."
 - Albion | Britannia | Hibernia | Caledonia — "An old name for Britain itself."
 - King Arthur | Arthur | Zeus | Odin | Thor | Merlin | Robin Hood | Hercules | Achilles | Poseidon | Gilgamesh — "Someone, not somewhere. Name a place in their story."
-- Kraken | Dragon | Loch Ness Monster | Nessie | Minotaur | Unicorn | Cyclops | Sphinx | Charybdis | Scylla | Scylla and Charybdis | Bunyip | Drop bear — "A creature, not a place."
-- Excalibur | Holy Grail | Golden Fleece | Pandora's box | Mjolnir | Trojan Horse | Noah's Ark | Round Table | Flying Dutchman | Mahogany Ship | Ark of the Covenant — "An object, not a place."
+- Kraken | Dragon | Loch Ness Monster | Nessie | Minotaur | Unicorn | Cyclops | Sphinx | Charybdis | Scylla | Scylla and Charybdis | Bunyip | Drop bear | Rainbow Serpent | Nargun — "A creature, not a place."
+- Excalibur | Holy Grail | Golden Fleece | Pandora's box | Mjolnir | Trojan Horse | Noah's Ark | Round Table | Flying Dutchman | Mahogany Ship | Ark of the Covenant | Sampo | Sangreal — "An object, not a place."
 - Lost city | Lost continent | Lost island | Underworld | Mythical island | Enchanted forest | Fairy tale castle | Sunken city | Phantom island | Heaven on earth | Otherworld | Celtic Otherworld | Spirit world | Land of the dead | Realm of the dead | Afterlife | Spirit land — "Which one? Name a particular place."
 - Avebury — "A real stone circle, famous but not a place of legend."
-- Ithaca | Mycenae | Thebes | Athens | Corinth | Argos | Delos | Lemnos | Crete | Island of Crete | Nottingham — "A real place, still on the map. Many myths were set in real places."
+- Ithaca | Mycenae | Thebes | Athens | Corinth | Argos | Delos | Lemnos | Crete | Island of Crete | Nottingham | Dodona | Isle of Man — "A real place, still on the map. Many myths were set in real places."
 - Pandemonium — "Made up by John Milton for his poem Paradise Lost, in 1667."
 - Nine Worlds | Nine Realms — "All nine at once. Name one of them."
 - Doggerland — "A real land under the North Sea, drowned about 8,000 years ago and known from science, not legend."
 - Nirvana | Nibbana — "In Buddhism a state of release, rather than a place."
-- Discworld | Ankh-Morpork | Earthsea | Gormenghast | Ruritania | Erewhon | Macondo | Treasure Island | Lost World | Pellucidar | Bensalem | New Atlantis — "Invented for a novel, not handed down in legend."
+- Discworld | Ankh-Morpork | Earthsea | Gormenghast | Ruritania | Erewhon | Macondo | Treasure Island | Lost World | Pellucidar | Bensalem | New Atlantis | Fantastica | Fantasia — "Invented for a novel, not handed down in legend."
 - Skull Island | Jurassic Park | Twin Peaks | Hill Valley | Summer Bay | Erinsborough | Ramsay Street | Gallifrey | Tatooine | Bali Ha'i | Lake Wobegon — "Invented for modern films and television, or the books behind them."
 - Sleepy Hollow — "A real village in New York. Its headless horseman comes from Washington Irving's story of 1820."
 - Transylvania | Castle Dracula | Dracula's Castle | Bran Castle — "Count Dracula and his castle come from Bram Stoker's novel of 1897, set in Transylvania, a real part of Romania."
@@ -449,9 +455,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Jerusalem | Bethlehem | Nazareth | Jericho | Mecca | Medina | Ayodhya | Varanasi | Ile-Ife | Ife — "A real city, holy to many, and still lived in rather than lost to legend."
 - Bermuda — "Real islands. It's the stretch of sea named after them that has the legend."
 - Roanoke — "A real colony whose fate is a mystery of history rather than legend."
-- Dreamtime | The Dreaming — "In Aboriginal Australian belief the Dreaming is the time of creation and a living law, rather than a place."
+- Dreamtime | The Dreaming | Alcheringa | Altjeringa | Altyerre — "In Aboriginal Australian belief the Dreaming is the time of creation and a living law, rather than a place."
 - Hanging Rock | Picnic at Hanging Rock — "A real rock in Victoria. The schoolgirls who vanished there came from Joan Lindsay's novel of 1967."
 - The Never Never | We of the Never Never — "Australia's remote outback, made famous by Jeannie Gunn's book of 1908: real, and on the map."
 - Uluru | Ayers Rock | Kata Tjuta | The Olgas — "Real, and sacred to the Anangu people, who look after it. It's on the map, not lost to legend."
 - Carcosa | Lost Carcosa | Lake of Hali — "Invented by Ambrose Bierce in 1886 and haunted by Robert W. Chambers's King in Yellow, not handed down in legend."
 - Zothique | Averoigne | Commoriom — "Invented by Clark Ashton Smith, Lovecraft's friend, for his weird tales."
+- Den of Nargun | Nargun's den | Den of the Nargun — "A real cave behind a waterfall in Victoria's Mitchell River National Park. It's the Nargun who lives there that's the legend."

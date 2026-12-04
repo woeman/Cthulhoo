@@ -135,7 +135,8 @@
     "Sir Galahad",
     "Sir Galaad",
     "Lancelot's son",
-    "Son of Lancelot"
+    "Son of Lancelot",
+    "Galahad the High Prince"
    ],
    "tier": 1,
    "lore": "So pure he could sit safely in the Siege Perilous, the seat at the Round Table that destroyed anyone else.",
@@ -318,7 +319,8 @@
     "Gareth of Orkney",
     "Sir Gareth",
     "Sir Beaumains",
-    "Sir Gareth of Orkney"
+    "Sir Gareth of Orkney",
+    "Gareth Beaumains"
    ],
    "tier": 2,
    "lore": "Came to court in disguise and worked a year in the kitchens. Kay mocked him as Beaumains, 'fair hands'."
@@ -658,13 +660,17 @@
   },
   {
    "answer": "Archimedes",
+   "aliases": [
+    "Archimedes the owl"
+   ],
    "tier": 3
   },
   {
    "answer": "Madam Mim",
    "aliases": [
     "Mad Madam Mim",
-    "Madame Mim"
+    "Madame Mim",
+    "Mim"
    ],
    "tier": 3
   },
@@ -673,7 +679,8 @@
    "aliases": [
     "Valiant",
     "Prince Valiant of Thule",
-    "Sir Valiant"
+    "Sir Valiant",
+    "Val"
    ],
    "tier": 3
   },
@@ -2086,6 +2093,84 @@
    "lore": "Lancelot's mother, the queen of Benwick."
   },
   {
+   "answer": "Gwenhwyfach",
+   "tier": 5,
+   "lore": "Gwenhwyfar's sister in the Welsh tales, whose quarrel with her was one of the causes of Camlann."
+  },
+  {
+   "answer": "Melehan",
+   "tier": 5,
+   "lore": "One of Mordred's two sons, who fought on against Lancelot's kin after Camlann."
+  },
+  {
+   "answer": "Melou",
+   "tier": 5,
+   "lore": "Mordred's other son, killed after his father's last battle."
+  },
+  {
+   "answer": "Caradoc",
+   "aliases": [
+    "Caradoc Briefbras",
+    "Caradoc Freichfras",
+    "Karadoc",
+    "Caradoc Strong-Arm"
+   ],
+   "tier": 5,
+   "lore": "Caradoc Briefbras, a knight of the Round Table whose arm was shrunk by a magic serpent."
+  },
+  {
+   "answer": "Cath Palug",
+   "aliases": [
+    "Palug's Cat",
+    "Capalu",
+    "Cath Paluc"
+   ],
+   "tier": 5,
+   "lore": "A monstrous cat of Anglesey in the Welsh tales, fought by Kay or by Arthur himself."
+  },
+  {
+   "answer": "Hengroen",
+   "tier": 5,
+   "lore": "Arthur's horse at Camlann, in the Welsh triads."
+  },
+  {
+   "answer": "Gwyar",
+   "tier": 5,
+   "lore": "Gawain's mother in the Welsh tales, Arthur's sister."
+  },
+  {
+   "answer": "Brandiles",
+   "aliases": [
+    "Sir Brandiles"
+   ],
+   "tier": 5,
+   "lore": "A knight of the Round Table, made one at Arthur's wedding."
+  },
+  {
+   "answer": "Brandegoris",
+   "aliases": [
+    "King Brandegoris"
+   ],
+   "tier": 5,
+   "lore": "One of the kings who rose against the young Arthur."
+  },
+  {
+   "answer": "Gwythyr",
+   "aliases": [
+    "Gwythyr ap Greidawl"
+   ],
+   "tier": 5,
+   "lore": "In Culhwch and Olwen, one of the two rivals who fight for Creiddylad every May Day until doomsday."
+  },
+  {
+   "answer": "Creiddylad",
+   "aliases": [
+    "Creirddylad"
+   ],
+   "tier": 5,
+   "lore": "In Culhwch and Olwen, the fairest maiden of Britain, fought over every May Day by Gwythyr and Gwyn ap Nudd."
+  },
+  {
    "answer": "Cabal",
    "aliases": [
     "Cafall",
@@ -2220,7 +2305,9 @@
     "Steinbeck",
     "Mary Stewart",
     "Bernard Cornwell",
-    "Monty Python"
+    "Monty Python",
+    "Marion Zimmer Bradley",
+    "Rosemary Sutcliff"
    ],
    "reason": "A writer who told the tales, not a character in them."
   },
@@ -2259,6 +2346,19 @@
     "Spamalot"
    ],
    "reason": "A telling of the legends, not a character in them."
+  },
+  {
+   "answer": "Rhiannon",
+   "aliases": [
+    "Pwyll",
+    "Bran the Blessed",
+    "Bendigeidfran",
+    "Pryderi",
+    "Lleu Llaw Gyffes",
+    "Blodeuwedd",
+    "Hafgan"
+   ],
+   "reason": "From the Four Branches of the Mabinogi, a different set of Welsh tales from Arthur's."
   }
  ],
  "section": "World"

@@ -27,7 +27,8 @@
     "True toad",
     "Bufonid",
     "Bufo",
-    "Hoptoad"
+    "Hoptoad",
+    "Bufonidae"
    ],
    "tier": 1,
    "lore": "Touching one won't give you warts, but many can ooze poison from glands behind their eyes."
@@ -70,7 +71,12 @@
     "Mexican axolotl",
     "Ajolote",
     "Ambystoma mexicanum",
-    "Axolotl salamander"
+    "Axolotl salamander",
+    "Leucistic axolotl",
+    "Pink axolotl",
+    "Golden axolotl",
+    "Wild-type axolotl",
+    "Wild axolotl"
    ],
    "tier": 1,
    "openSecret": true,
@@ -100,7 +106,8 @@
    "aliases": [
     "Tree toad",
     "Hylid",
-    "Hyla"
+    "Hyla",
+    "Hylidae"
    ],
    "tier": 1
   },
@@ -607,7 +614,8 @@
    "aliases": [
     "Common midwife toad",
     "Alytes",
-    "Alytes obstetricans"
+    "Alytes obstetricans",
+    "Midwife"
    ],
    "tier": 3,
    "lore": "The male carries the eggs wrapped around his back legs until they are ready to hatch."
@@ -894,7 +902,8 @@
     "Titicaca water frog",
     "Scrotum frog",
     "Telmatobius culeus",
-    "Telmatobius"
+    "Telmatobius",
+    "Lake Titicaca frog"
    ],
    "tier": 3,
    "lore": "Rarely needs to surface: its loose, baggy skin soaks up oxygen from the cold lake water."
@@ -978,7 +987,8 @@
    "answer": "Kaiser's Spotted Newt",
    "aliases": [
     "Emperor spotted newt",
-    "Neurergus kaiseri"
+    "Neurergus kaiseri",
+    "Luristan newt"
    ],
    "tier": 4
   },
@@ -1103,7 +1113,8 @@
    "answer": "Mexican Burrowing Caecilian",
    "aliases": [
     "Dermophis mexicanus",
-    "Dermophis"
+    "Dermophis",
+    "Mexican caecilian"
    ],
    "tier": 4
   },
@@ -1200,7 +1211,8 @@
   {
    "answer": "Kihansi Spray Toad",
    "aliases": [
-    "Nectophrynoides asperginis"
+    "Nectophrynoides asperginis",
+    "Spray toad"
    ],
    "tier": 4,
    "lore": "Lived only in the spray of waterfalls in one Tanzanian gorge. When a dam cut the spray, it survived only in zoos."
@@ -1265,7 +1277,9 @@
     "Pobblebonk",
     "Eastern banjo frog",
     "Limnodynastes dumerilii",
-    "Northern banjo frog"
+    "Northern banjo frog",
+    "Pobblebonk frog",
+    "Pobblebonks"
    ],
    "tier": 4
   },
@@ -1317,7 +1331,9 @@
    "answer": "Leaf Frog",
    "aliases": [
     "Monkey frog",
-    "Phyllomedusa"
+    "Phyllomedusa",
+    "Tiger-legged monkey frog",
+    "Tiger leg monkey frog"
    ],
    "tier": 4
   },
@@ -1355,7 +1371,8 @@
     "Foam-nest tree frog",
     "Chiromantis",
     "Chiromantis xerampelina",
-    "Gray foam-nest tree frog"
+    "Gray foam-nest tree frog",
+    "Bubble-nest frog"
    ],
    "tier": 4,
    "lore": "Groups whip up a nest of foam on a branch over water, and the tadpoles drop out into the pool below."
@@ -1506,6 +1523,14 @@
    "lore": "Once hailed as the first four-legged animal. It had seven toes on each back foot."
   },
   {
+   "answer": "Burrowing frog",
+   "aliases": [
+    "Burrowing frogs"
+   ],
+   "tier": 4,
+   "lore": "Frogs that dig backwards into the soil and wait out the dry, as many in inland Australia do."
+  },
+  {
    "answer": "Italian Crested Newt",
    "aliases": [
     "Triturus carnifex"
@@ -1611,7 +1636,9 @@
   {
    "answer": "Clouded Salamander",
    "aliases": [
-    "Aneides ferreus"
+    "Aneides ferreus",
+    "Japanese clouded salamander",
+    "Hynobius nebulosus"
    ],
    "tier": 5
   },
@@ -1975,7 +2002,8 @@
   {
    "answer": "Lemur Leaf Frog",
    "aliases": [
-    "Agalychnis lemur"
+    "Agalychnis lemur",
+    "Lemur frog"
    ],
    "tier": 5
   },
@@ -2138,7 +2166,8 @@
    "aliases": [
     "Gardiner's Seychelles frog",
     "Sechellophryne gardineri",
-    "Sooglossus"
+    "Sooglossus",
+    "Gardiner's frog"
    ],
    "tier": 5
   },
@@ -2399,7 +2428,8 @@
    "answer": "Rococo Toad",
    "aliases": [
     "Rhinella diptycha",
-    "Rhinella schneideri"
+    "Rhinella schneideri",
+    "Cururu toad"
    ],
    "tier": 5
   },
@@ -2457,7 +2487,8 @@
    "answer": "Peron's Tree Frog",
    "aliases": [
     "Emerald-spotted tree frog",
-    "Litoria peronii"
+    "Litoria peronii",
+    "Laughing tree frog"
    ],
    "tier": 5
   },
@@ -3051,16 +3082,362 @@
    "answer": "Southern Day Frog",
    "aliases": [
     "Mount Glorious day frog",
-    "Taudactylus diurnus"
+    "Taudactylus diurnus",
+    "Mount Glorious torrent frog"
    ],
    "tier": 5
   },
   {
    "answer": "Kroombit Tinkerfrog",
    "aliases": [
-    "Taudactylus pleione"
+    "Taudactylus pleione",
+    "Tinker frog"
    ],
    "tier": 5
+  },
+  {
+   "answer": "Roth's tree frog",
+   "aliases": [
+    "Litoria rothii"
+   ],
+   "tier": 5,
+   "lore": "A grey-brown tree frog of northern Australia with flashes of red-black under its thighs."
+  },
+  {
+   "answer": "Great barred frog",
+   "aliases": [
+    "Mixophyes fasciolatus"
+   ],
+   "tier": 5,
+   "lore": "A big, striped-legged frog of the east coast's rainforest creeks."
+  },
+  {
+   "answer": "Fleay's barred frog",
+   "aliases": [
+    "Mixophyes fleayi"
+   ],
+   "tier": 5,
+   "lore": "A rare barred frog of the border ranges' rainforest streams, named for the naturalist David Fleay."
+  },
+  {
+   "answer": "Marbled frog",
+   "aliases": [
+    "Limnodynastes convexiusculus"
+   ],
+   "tier": 5,
+   "lore": "A marbled ground frog of northern Australia's wet season."
+  },
+  {
+   "answer": "Bibron's toadlet",
+   "aliases": [
+    "Pseudophryne bibronii"
+   ],
+   "tier": 5,
+   "lore": "A small dark toadlet of south-eastern Australia that lays its eggs on land."
+  },
+  {
+   "answer": "Waterfall frog",
+   "aliases": [
+    "Litoria nannotis"
+   ],
+   "tier": 5,
+   "lore": "A frog of the north Queensland rainforest that clings to rocks in the spray of falls."
+  },
+  {
+   "answer": "Lesueur's frog",
+   "aliases": [
+    "Lesueur's tree frog",
+    "Litoria lesueurii"
+   ],
+   "tier": 5,
+   "lore": "A creek-side frog of south-eastern Australia whose males turn yellow when breeding."
+  },
+  {
+   "answer": "Nursery frog",
+   "aliases": [
+    "Cophixalus"
+   ],
+   "tier": 5,
+   "lore": "Tiny frogs of the north Queensland rainforest whose eggs hatch straight into froglets."
+  },
+  {
+   "answer": "Green-eyed tree frog",
+   "aliases": [
+    "Litoria serrata"
+   ],
+   "tier": 5,
+   "lore": "A mossy-green tree frog of north Queensland's rainforest streams."
+  },
+  {
+   "answer": "Shoemaker frog",
+   "aliases": [
+    "Neobatrachus sutor"
+   ],
+   "tier": 5,
+   "lore": "A burrowing frog of inland Western Australia whose call sounds like a cobbler tapping."
+  },
+  {
+   "answer": "Australian red-eyed tree frog",
+   "aliases": [
+    "Orange-eyed tree frog",
+    "Litoria chloris"
+   ],
+   "tier": 5,
+   "lore": "A green tree frog of the east coast with red-orange eyes."
+  },
+  {
+   "answer": "Northern dwarf tree frog",
+   "aliases": [
+    "Litoria bicolor"
+   ],
+   "tier": 5,
+   "lore": "A tiny green tree frog of northern Australia's grassy swamps."
+  },
+  {
+   "answer": "Wallum sedge frog",
+   "aliases": [
+    "Litoria olongburensis"
+   ],
+   "tier": 5,
+   "lore": "A slim frog of the coastal heath swamps of south-east Queensland."
+  },
+  {
+   "answer": "Cascade tree frog",
+   "aliases": [
+    "Litoria pearsoniana"
+   ],
+   "tier": 5,
+   "lore": "A small frog of the rainforest streams of the Queensland and New South Wales border."
+  },
+  {
+   "answer": "Verreaux's tree frog",
+   "aliases": [
+    "Verreaux's frog",
+    "Litoria verreauxii"
+   ],
+   "tier": 5,
+   "lore": "A small, whistling tree frog of south-eastern Australia."
+  },
+  {
+   "answer": "Jervis Bay tree frog",
+   "aliases": [
+    "Litoria jervisiensis"
+   ],
+   "tier": 5,
+   "lore": "A tree frog of the coastal swamps of New South Wales."
+  },
+  {
+   "answer": "Haswell's froglet",
+   "aliases": [
+    "Paracrinia haswelli"
+   ],
+   "tier": 5,
+   "lore": "A small froglet of the coastal swamps of south-eastern Australia."
+  },
+  {
+   "answer": "Sloane's froglet",
+   "aliases": [
+    "Crinia sloanei"
+   ],
+   "tier": 5,
+   "lore": "A tiny endangered froglet of the Murray and Murrumbidgee floodplains."
+  },
+  {
+   "answer": "Kuranda tree frog",
+   "aliases": [
+    "Litoria myola"
+   ],
+   "tier": 5,
+   "lore": "One of Australia's rarest frogs, found only along a few creeks near Kuranda."
+  },
+  {
+   "answer": "Lace-lid",
+   "aliases": [
+    "Australian lace-lid",
+    "Litoria dayi"
+   ],
+   "tier": 5,
+   "lore": "A north Queensland frog with a lace-patterned see-through lower eyelid."
+  },
+  {
+   "answer": "Mountain frog",
+   "aliases": [
+    "Sphagnum frog",
+    "Philoria"
+   ],
+   "tier": 5,
+   "lore": "Frogs of the moss bogs of Australia's eastern ranges, whose tadpoles never swim free."
+  },
+  {
+   "answer": "Red-backed toadlet",
+   "aliases": [
+    "Pseudophryne coriacea"
+   ],
+   "tier": 5,
+   "lore": "A small toadlet with a red-brown back, from the forests of the east coast."
+  },
+  {
+   "answer": "Painted burrowing frog",
+   "aliases": [
+    "Neobatrachus sudellae"
+   ],
+   "tier": 5,
+   "lore": "A spotted burrowing frog of inland south-eastern Australia."
+  },
+  {
+   "answer": "Humming frog",
+   "aliases": [
+    "Neobatrachus pelobatoides"
+   ],
+   "tier": 5,
+   "lore": "A burrowing frog of Western Australia with a soft humming call."
+  },
+  {
+   "answer": "Western spotted frog",
+   "aliases": [
+    "Heleioporus albopunctatus"
+   ],
+   "tier": 5,
+   "lore": "A big burrowing frog of south-west Australia with white spots."
+  },
+  {
+   "answer": "Quacking frog",
+   "aliases": [
+    "Crinia georgiana"
+   ],
+   "tier": 5,
+   "lore": "A frog of south-west Australia whose call sounds like a duck."
+  },
+  {
+   "answer": "Hip pocket frog",
+   "aliases": [
+    "Pouched frog",
+    "Assa darlingtoni"
+   ],
+   "tier": 5,
+   "lore": "A tiny frog whose father carries the tadpoles in pouches on his hips."
+  },
+  {
+   "answer": "Eungella torrent frog",
+   "aliases": [
+    "Eungella day frog",
+    "Taudactylus eungellensis"
+   ],
+   "tier": 5,
+   "lore": "A small frog of the rocky creeks of the Eungella rainforest."
+  },
+  {
+   "answer": "Mountain mist frog",
+   "aliases": [
+    "Litoria nyakalensis"
+   ],
+   "tier": 5,
+   "lore": "A north Queensland stream frog, not seen for decades and feared lost."
+  },
+  {
+   "answer": "Dusky toadlet",
+   "aliases": [
+    "Uperoleia fusca"
+   ],
+   "tier": 5,
+   "lore": "A small dark toadlet of the east coast."
+  },
+  {
+   "answer": "Magnificent brood frog",
+   "aliases": [
+    "Pseudophryne covacevichae"
+   ],
+   "tier": 5,
+   "lore": "A rare orange-backed toadlet of the north Queensland highlands."
+  },
+  {
+   "answer": "Bird-poop frog",
+   "aliases": [
+    "Bird-dropping frog",
+    "Theloderma asperum"
+   ],
+   "tier": 5,
+   "lore": "A small Asian tree frog that hides by looking exactly like a bird dropping."
+  },
+  {
+   "answer": "Bush frog",
+   "aliases": [
+    "Bush frogs",
+    "Shrub frog",
+    "Shrub frogs"
+   ],
+   "tier": 5,
+   "lore": "Small tree frogs of South and South-East Asia whose eggs hatch straight into froglets."
+  },
+  {
+   "answer": "Italian cave salamander",
+   "aliases": [
+    "Speleomantes italicus"
+   ],
+   "tier": 5,
+   "lore": "A lungless salamander of Italy's caves that catches insects with a shooting tongue."
+  },
+  {
+   "answer": "Black-bellied salamander",
+   "aliases": [
+    "Desmognathus quadramaculatus"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Sagalla caecilian",
+   "aliases": [
+    "Boulengerula niedeni"
+   ],
+   "tier": 5,
+   "lore": "A legless amphibian found only on one small hill in Kenya."
+  },
+  {
+   "answer": "Koh Tao caecilian",
+   "aliases": [
+    "Ichthyophis kohtaoensis"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Anderson's salamander",
+   "aliases": [
+    "Ambystoma andersoni"
+   ],
+   "tier": 5,
+   "lore": "A Mexican salamander, kin to the axolotl, that never grows out of its gills."
+  },
+  {
+   "answer": "Bumblebee toad",
+   "aliases": [
+    "Melanophryniscus"
+   ],
+   "tier": 5,
+   "lore": "Small black-and-yellow toads of South America that walk rather than hop."
+  },
+  {
+   "answer": "Hourglass tree frog",
+   "aliases": [
+    "Hourglass frog",
+    "Dendropsophus ebraccatus"
+   ],
+   "tier": 5,
+   "lore": "A small Central American tree frog with an hourglass mark on its back."
+  },
+  {
+   "answer": "Mexican leaf frog",
+   "aliases": [
+    "Pachymedusa dacnicolor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Splendid leaf frog",
+   "aliases": [
+    "Cruziohyla calcarifer"
+   ],
+   "tier": 5,
+   "lore": "A big green leaf frog of Central America with orange-and-black striped flanks."
   },
   {
    "answer": "Mini",
@@ -3138,7 +3515,9 @@
     "Perentie",
     "Sea snake",
     "Long-necked turtle",
-    "Snake-necked turtle"
+    "Snake-necked turtle",
+    "Pterodactyl",
+    "Pterosaur"
    ],
    "reason": "A reptile, not an amphibian."
   },
@@ -3185,7 +3564,8 @@
     "Frogfish",
     "Conger eels",
     "Eel",
-    "Coelacanth"
+    "Coelacanth",
+    "Fish"
    ],
    "reason": "A fish, not an amphibian."
   },
@@ -3329,7 +3709,8 @@
     "Toxicroak",
     "Tympoles",
     "Palpitoad",
-    "Seismitoad"
+    "Seismitoad",
+    "Bulbasaur"
    ],
    "reason": "A Pokémon, not an amphibian of this world."
   },

@@ -6,7 +6,7 @@ Rules: Any named colour or shade, including paints, pigments, dyes and heraldic 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (486 answers)
+## Accepted now (525 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -27,12 +27,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 2: common (51)
 
 - Violet
-- Indigo
+- Indigo — Indigo dye
 - Gold — Golden | Golden yellow
-- Silver — Silvery
+- Silver — Silvery | Silver grey | Silver gray
 - Turquoise — Turquoise blue | Firozi | Ferozi
 - Magenta
-- Cyan
+- Cyan — Cyan blue
 - Maroon
 - Navy — Navy blue
 - Beige
@@ -221,7 +221,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Carmine
 - Cinnabar
 - Oxblood — Oxblood red
-- Pillar box red — Post box red
+- Pillar box red — Post box red | Post office red
 - Fire engine red
 - Candy apple red — Candy red
 - Tomato
@@ -319,7 +319,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jacaranda — Jacaranda purple | Jacaranda blue
 - Opal — Opal white
 
-### Tier 5: expert (186)
+### Tier 5: expert (225)
 
 - Eton blue
 - Kingfisher blue
@@ -351,7 +351,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Goldenrod
 - Naples yellow
 - Indian yellow
-- Gamboge
+- Gamboge — Gamboge yellow
 - Orpiment
 - Citrine
 - Flaxen
@@ -405,7 +405,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Davy's grey — Davy's gray
 - Lead white — Flake white
 - Zinc white — Chinese white
-- Ivory black
+- Ivory black — Bone black | Bone char
 - Lamp black
 - Vantablack
 - Elephant's Breath
@@ -507,6 +507,45 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Snot green — Booger green
 - Puke green — Vomit green | Baby puke green
 - Baby poo brown — Baby poop brown | Poo brown | Poop brown | Baby poo | Baby poop | Baby poo green | Baby poop green
+- Misty rose
+- Papaya whip
+- Blanched almond
+- Burlywood
+- Cornsilk
+- Honeydew
+- Lawn green
+- Deep sky blue
+- Medium aquamarine
+- Dark slate grey — Dark slate gray
+- Moccasin
+- Bisque
+- Old lace
+- Floral white
+- Ghost white
+- Mint cream
+- Lemon chiffon
+- Lavender blush
+- Dark goldenrod
+- Rosy brown
+- Light coral
+- Pale violet red
+- Medium violet red
+- Light sea green
+- Dark khaki
+- Sandy brown
+- Saddle brown
+- Pale turquoise
+- Light goldenrod yellow — Light goldenrod
+- Rosewood — Rosewood brown
+- Woad blue — Woad dye
+- Kermes red — Kermes crimson
+- Realgar — Realgar orange
+- Glaucous
+- Xanadu
+- Fulvous
+- Falu red — Falun red
+- Olo
+- Impossible colour — Impossible color | Imaginary colour | Imaginary color | Chimerical colour | Chimerical color | Forbidden colour | Forbidden color | Stygian blue | Hyperbolic orange | Reddish green | Yellowish blue
 
 ### Tier 6: rare jackpots (3)
 
@@ -514,20 +553,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mummy brown — Mummy | Egyptian brown
 - YInMn blue — YInMn | Oregon blue
 
-## Refused on purpose (13)
+## Refused on purpose (14)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Colour | Color | Colours | Colors | Hue | Shade | Tint | Primary colour | Primary color — "Which colour? The deep wants a name."
+- Colour | Color | Colours | Colors | Hue | Shade | Tint | Primary colour | Primary color | Secondary colours | Secondary colors | Tertiary colours | Tertiary colors | Earth tones | RGB | CMYK — "Which colour? The deep wants a name."
 - Rainbow | Multicoloured | Multicolored | Rainbow colours | Tie-dye | Roy G Biv — "Every colour at once. The deep wants just one."
 - Tartan | Paisley | Polka dot | Stripes | Striped | Camouflage | Leopard print | Plaid | Check | Tortoiseshell | Tabby | Dappled | Pinstripe — "A pattern, not a colour."
 - Gloss | Matt | Matte | Glossy | Satin finish | Metallic | Glitter | Sparkly | Iridescent | Opalescent | Pearlescent | Shiny | Holographic — "A finish, not a colour."
 - Neon | Fluorescent | Fluoro | Day-Glo — "Bright, but which colour? Neon what?"
 - Pastel | Pastels | Light | Dark | Bright | Pale | Deep — "Light, dark, pale or pastel what? Name the colour."
-- Transparent | Clear | Colourless | Colorless | Invisible | See-through — "No colour at all."
+- Transparent | Clear | Colourless | Colorless | Invisible | See-through | Translucent — "No colour at all."
 - Infrared | X-ray — "Rays beyond either end of the rainbow, invisible to our eyes."
 - Octarine — "The colour of magic, but only on the Discworld."
 - Flesh | Flesh colour | Flesh color | Flesh-coloured | Skin colour | Skin color | Skin tone | Skin — "Skin comes in every shade. Crayola renamed its flesh crayon peach in 1962."
 - Dulux | Taubmans | Haymes | Wattyl | Resene | British Paints | Colorbond | Colourbond | Pantone | Crayola | Benjamin Moore | Sherwin-Williams | Farrow & Ball | Valspar — "A maker of colours, not a colour. Name one off its chart."
 - Green and gold | Green and yellow | Black and white | Red and white | Blue and white | Red, white and blue | Black and gold | Red and black | Blue and gold | Maroon and gold — "A pair. Even Australia's own colours count as two. The deep wants just one."
 - Hooloovoo — "A superintelligent shade of blue from The Hitchhiker's Guide, so a someone, not a colour."
+- The Colour Out of Space | Color out of space — "Lovecraft's colour has no name and no place on any chart. The deep shudders and asks for one that does."

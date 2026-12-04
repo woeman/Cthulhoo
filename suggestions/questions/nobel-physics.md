@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Otto Stern — Stern
 - Isidor Isaac Rabi — Rabi | I. I. Rabi | Isidor Rabi
 - Hideki Yukawa — Yukawa
-- John Cockcroft — Cockcroft | Sir John Cockcroft
+- John Cockcroft — Cockcroft | Sir John Cockcroft | Cockcroft and Walton
 - Ernest Walton — Walton | Ernest Thomas Sinton Walton
 - Felix Bloch — Bloch
 - Walter Brattain — Brattain | Walter Houser Brattain
@@ -276,7 +276,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Christian Doppler | Doppler — "Died in 1853, long before the prizes began."
 - Robert Boyle — "Died in 1691, two centuries too early. A namesake did win, in 2009."
 - Lise Meitner | Meitner — "Famously overlooked. Otto Hahn won the chemistry prize for the fission she helped explain."
-- Otto Hahn | Hahn — "Won the chemistry prize, not physics."
+- Otto Hahn | Hahn | Glenn Seaborg | Seaborg — "Won the chemistry prize, not physics."
 - Ernest Rutherford | Rutherford | Lord Rutherford — "Won the chemistry prize, in 1908, much to his amusement."
 - Peter Debye | Debye — "A physicist, but his prize was for chemistry, in 1936."
 - Irène Joliot-Curie | Joliot-Curie | Frédéric Joliot-Curie | Frédéric Joliot — "The Joliot-Curies won the chemistry prize, in 1935."
@@ -284,7 +284,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Alfred Nobel | Nobel — "He founded the prizes. He never won one."
 - Arnold Sommerfeld | Sommerfeld — "Nominated a record 84 times, and never awarded."
 - Edwin Hubble | Hubble — "Never won, though he lobbied for astronomers to be eligible."
-- Jocelyn Bell Burnell | Bell Burnell | Jocelyn Bell — "Discovered pulsars as a student, but the 1974 prize went to two senior colleagues."
+- Jocelyn Bell Burnell | Bell Burnell | Jocelyn Bell | Jocelyn — "Discovered pulsars as a student, but the 1974 prize went to two senior colleagues."
 - Chien-Shiung Wu | Madame Wu | C. S. Wu | Wu — "Her experiment proved the idea that won the 1957 prize, but she was left out."
 - Vera Rubin — "Found the first strong evidence for dark matter, but was never awarded."
 - Satyendra Nath Bose | S. N. Bose | Satyendra Bose — "Never won, though every boson is named after him."

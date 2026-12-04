@@ -156,7 +156,8 @@
    "aliases": [
     "Haitian War of Independence",
     "Saint-Domingue Revolution",
-    "Haitian"
+    "Haitian",
+    "Haiti"
    ],
    "tier": 2,
    "lore": "Often called the only slave uprising that founded a nation: Haiti, in 1804."
@@ -438,7 +439,12 @@
     "Bangladesh Revolution",
     "Bangladeshi Revolution",
     "July Revolution of 1830",
-    "July Revolution of 2024"
+    "July Revolution of 2024",
+    "July Revolution Bangladesh",
+    "Bangladesh July Revolution",
+    "2024 Bangladesh revolution",
+    "Bangladesh quota reform movement",
+    "Quota reform movement"
    ],
    "tier": 3
   },
@@ -533,7 +539,8 @@
     "Portuguese Revolution of 1974",
     "Revolution of the Carnations",
     "Carnation",
-    "Portuguese Revolution"
+    "Portuguese Revolution",
+    "Revolução dos Cravos"
    ],
    "tier": 3,
    "lore": "Portugal's revolution of 1974 is named after the carnations people put in the soldiers' rifles."
@@ -581,7 +588,10 @@
     "23 July Revolution",
     "Free Officers' Revolution",
     "Egyptian",
-    "Lotus Revolution"
+    "Lotus Revolution",
+    "2011 Egyptian revolution",
+    "1952 Revolution",
+    "1919 Revolution"
    ],
    "tier": 3
   },
@@ -609,7 +619,8 @@
     "Taiping Civil War",
     "Taiping Revolt",
     "Taiping Uprising",
-    "Taiping Rising"
+    "Taiping Rising",
+    "Taiping"
    ],
    "tier": 3,
    "lore": "Its leader, Hong Xiuquan, believed he was the younger brother of Jesus."
@@ -629,7 +640,8 @@
     "EDSA People Power Revolution",
     "Yellow Revolution",
     "People Power",
-    "Philippine Revolution of 1986"
+    "Philippine Revolution of 1986",
+    "EDSA"
    ],
    "tier": 3
   },
@@ -771,7 +783,9 @@
     "Spartacus rebellion",
     "Gladiator War",
     "War of Spartacus",
-    "Spartacus's revolt"
+    "Spartacus's revolt",
+    "Servile Wars",
+    "Servile War"
    ],
    "tier": 3
   },
@@ -1470,7 +1484,8 @@
     "Zapatistas",
     "Zapatista Rebellion",
     "Zapatista Revolt",
-    "Zapatista Rising"
+    "Zapatista Rising",
+    "EZLN"
    ],
    "tier": 4
   },
@@ -1513,7 +1528,8 @@
     "Maji Maji War",
     "Maji Maji Revolt",
     "Maji Maji Uprising",
-    "Maji Maji Rising"
+    "Maji Maji Rising",
+    "Maji Maji"
    ],
    "tier": 4
   },
@@ -1672,6 +1688,18 @@
    ],
    "tier": 4,
    "lore": "Irish convicts rose at Castle Hill, west of Sydney, in 1804. The troops broke them at a spot later called Vinegar Hill, after the Irish battle of 1798."
+  },
+  {
+   "answer": "Frontier Wars",
+   "aliases": [
+    "Australian Frontier Wars",
+    "Frontier War",
+    "Hawkesbury and Nepean Wars",
+    "Hawkesbury and Nepean War",
+    "Aboriginal resistance"
+   ],
+   "tier": 4,
+   "lore": "The long resistance of Aboriginal and Torres Strait Islander peoples to the taking of their lands, from 1788 into the twentieth century."
   },
   {
    "answer": "Revolt of Masaniello",
@@ -2396,7 +2424,8 @@
    "answer": "Aragalaya",
    "aliases": [
     "Sri Lankan protests of 2022",
-    "Sri Lankan uprising"
+    "Sri Lankan uprising",
+    "Sri Lankan protests"
    ],
    "tier": 5
   },
@@ -2697,7 +2726,9 @@
    "answer": "Turkish Revolution",
    "aliases": [
     "Kemalist Revolution",
-    "Atatürk's Revolution"
+    "Atatürk's Revolution",
+    "Turkish War of Independence",
+    "Turkish National Movement"
    ],
    "tier": 5
   },
@@ -2995,6 +3026,75 @@
    "lore": "Belarus, 2006: protesters waved denim after police seized a flag at a rally."
   },
   {
+   "answer": "Black War",
+   "aliases": [
+    "Black War of Van Diemen's Land",
+    "Tasmanian Black War"
+   ],
+   "tier": 5,
+   "lore": "The war in Van Diemen's Land from the mid-1820s to 1832 between Aboriginal Tasmanians and the colonists."
+  },
+  {
+   "answer": "Kanak revolt",
+   "aliases": [
+    "Kanak revolt of 1878",
+    "Kanak uprising",
+    "Kanak rebellion",
+    "Ataï's revolt"
+   ],
+   "tier": 5,
+   "lore": "The rising of the Kanak people of New Caledonia against French settlers in 1878, led by the chief Ataï."
+  },
+  {
+   "answer": "Revolución Libertadora",
+   "aliases": [
+    "Liberating Revolution",
+    "Argentine Revolution of 1955"
+   ],
+   "tier": 5,
+   "lore": "The coup that overthrew Juan Perón in Argentina in 1955, which its makers named a revolution."
+  },
+  {
+   "answer": "Helot revolt",
+   "aliases": [
+    "Helot revolt of 464 BC",
+    "Third Messenian War",
+    "Helot rising"
+   ],
+   "tier": 5,
+   "lore": "The rising of Sparta's serfs after the great earthquake of 464 BC, which took Sparta years to put down."
+  },
+  {
+   "answer": "Shale revolution",
+   "aliases": [
+    "Shale gas revolution",
+    "Fracking revolution",
+    "Shale oil revolution"
+   ],
+   "tier": 5,
+   "lore": "The boom in oil and gas from shale rock that fracking set off in the United States in the 2000s."
+  },
+  {
+   "answer": "Makhnovshchina",
+   "aliases": [
+    "Makhnovist movement",
+    "Free Territory",
+    "Ukrainian anarchist revolution"
+   ],
+   "tier": 5,
+   "lore": "The anarchist rising in southern Ukraine from 1918 to 1921, led by Nestor Makhno."
+  },
+  {
+   "answer": "Grape Revolution",
+   "aliases": [
+    "Moldovan Twitter Revolution",
+    "Twitter Revolution",
+    "2009 Moldovan protests"
+   ],
+   "tier": 5,
+   "lore": "The protests in Moldova's capital after the election of April 2009, organised over Twitter."
+  },
+  {
    "answer": "Revolt of the Ciompi",
    "aliases": [
     "Ciompi revolt",
@@ -3070,7 +3170,8 @@
     "Lexington and Concord",
     "Declaration of the Rights of Man",
     "Salt March",
-    "Dandi March"
+    "Dandi March",
+    "Bastille"
    ],
    "reason": "One episode in a revolution, not the revolution itself."
   },
@@ -3125,7 +3226,12 @@
     "Wave Hill walk-off",
     "Gurindji strike",
     "Sunflower Movement",
-    "Sunflower Student Movement"
+    "Sunflower Student Movement",
+    "Wave Hill",
+    "Aboriginal Tent Embassy",
+    "Tent Embassy",
+    "Freedom Ride",
+    "Freedom Rides"
    ],
    "reason": "A movement for reform, not a revolution."
   },
@@ -3265,7 +3371,10 @@
     "Bolsheviks",
     "Jacobins",
     "Sans-culottes",
-    "Republicanism"
+    "Republicanism",
+    "Diggers",
+    "Levellers",
+    "True Levellers"
    ],
    "reason": "An ideology or a party, not a revolution."
   },
@@ -3309,7 +3418,10 @@
     "Bonnie Prince Charlie",
     "Ned Kelly",
     "Kelly Gang",
-    "Peter Lalor"
+    "Peter Lalor",
+    "Sankara",
+    "Thomas Sankara",
+    "Pemulwuy"
    ],
    "reason": "A revolutionary, not a revolution. Name the rising itself."
   },
@@ -3397,7 +3509,9 @@
     "1891 shearers' strike",
     "Great Strike of 1917",
     "General strike",
-    "Maritime strike"
+    "Maritime strike",
+    "Pilbara strike",
+    "1946 Pilbara strike"
    ],
    "reason": "A strike, however hard fought, not a revolution."
   },
@@ -3408,7 +3522,8 @@
     "Lambing Flat riots",
     "Lambing Flat riot",
     "Gordon Riots",
-    "London riots"
+    "London riots",
+    "Lambing Flat"
    ],
    "reason": "Riots, not a rising against those in power."
   },

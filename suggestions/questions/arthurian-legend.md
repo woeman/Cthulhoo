@@ -6,7 +6,7 @@ Rules: Anyone from the legends of King Arthur, from the Welsh tales and Geoffrey
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (261 answers)
+## Accepted now (272 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -17,7 +17,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lancelot — Launcelot | Lancelot du Lac | Lancelot of the Lake | Lancelot du Lake | Sir Lancelot the Brave | Sir Lancelot | Launcelot du Lake | Sir Launcelot | Sir Lancelot du Lac | Sir Lancelot of the Lake | Sir Lancelot du Lake | Sir Launcelot du Lake
 - Guinevere — Gwenhwyfar | Guenevere | Guinever | Guanhumara | Ginevra | Gwen | Guenievre | Wenneuereia | Queen Guinevere
 - Morgan le Fay — Morgana | Morgan | Morgaine | Morgain | Morgen | Morgan la Fée | Morgana le Fay | Queen Morgan le Fay | Fata Morgana | Morgana Pendragon | Lady Morgana
-- Galahad — Galaad | Sir Galahad the Pure | Sir Galahad | Sir Galaad | Lancelot's son | Son of Lancelot
+- Galahad — Galaad | Sir Galahad the Pure | Sir Galahad | Sir Galaad | Lancelot's son | Son of Lancelot | Galahad the High Prince
 - Gawain — Gawaine | Gwalchmai | Gauvain | Walwen | Gawan | Walwanus | Sir Gawain | Gwaine | Sir Gawaine | Sir Gwalchmai | Sir Gauvain | Sir Walwen | Sir Gawan | Sir Walwanus | Sir Gwaine
 - Mordred — Modred | Medrawd | Medraut | Modredus | Sir Mordred | Mordred Pendragon | Sir Modred | Sir Medrawd | Sir Medraut | Sir Modredus | Sir Mordred Pendragon
 - Percival — Perceval | Parsifal | Parzival | Peredur | Percivale | Perlesvaus | Sir Percival | Percivale de Galis | Perceval le Gallois | Perceval of Wales | Percival of Wales | Sir Perceval | Sir Parsifal | Sir Parzival | Sir Peredur | Sir Percivale | Sir Perlesvaus | Sir Percivale de Galis | Sir Perceval le Gallois | Sir Perceval of Wales | Sir Percival of Wales
@@ -30,7 +30,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Isolde — Iseult | Isolt | Isoud | Yseult | Essyllt | Isolde the Fair | La Beale Isoud | Isolde of Ireland | Queen Isolde
 - Kay — Cai | Cei | Keu | Kei | Sir Kay | Kay the Seneschal | Kay le Seneschal | Sir Cai | Sir Cei | Sir Keu | Sir Kei | Sir Kay the Seneschal | Sir Kay le Seneschal
 - Bedivere — Bedwyr | Bedevere | Bedwere | Sir Bedivere | Bedwyr Bedrydant | Bedevere the Wise | Sir Bedwyr | Sir Bedevere | Sir Bedwere | Sir Bedwyr Bedrydant | Sir Bedevere the Wise
-- Gareth — Beaumains | Gareth of Orkney | Sir Gareth | Sir Beaumains | Sir Gareth of Orkney
+- Gareth — Beaumains | Gareth of Orkney | Sir Gareth | Sir Beaumains | Sir Gareth of Orkney | Gareth Beaumains
 - Green Knight — Bertilak | Bertilak de Hautdesert | Bercilak | Bercilak de Hautdesert | Lord Bertilak | Sir Bertilak | Sir Bercilak
 - Elaine of Astolat — Lady of Shalott | Elaine the Fair | Fair Maid of Astolat | Elaine of Shalott | Lady Elaine of Astolat | Dame Elaine of Astolat | Elaine | Elaine le Blank
 - Nimue — Nimueh | Niniane | Nineve | Nyneve | Viviane | Vivien | Vivienne | Niviene
@@ -65,9 +65,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Knights Who Say Ni — Knights of Ni | Knight Who Says Ni | Head Knight of Ni
 - Dagonet — Sir Dagonet
 - Galehaut — Galahalt | Galehault | Galeotto | Sir Galehaut | Sir Galahalt | Sir Galehault | Sir Galeotto
-- Archimedes
-- Madam Mim — Mad Madam Mim | Madame Mim
-- Prince Valiant — Valiant | Prince Valiant of Thule | Sir Valiant
+- Archimedes — Archimedes the owl
+- Madam Mim — Mad Madam Mim | Madame Mim | Mim
+- Prince Valiant — Valiant | Prince Valiant of Thule | Sir Valiant | Val
 
 ### Tier 4: obscure (56)
 
@@ -128,7 +128,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brother Maynard — Maynard
 - Lanval — Launfal | Sir Lanval | Sir Launfal
 
-### Tier 5: expert (152)
+### Tier 5: expert (163)
 
 - Cador — King Cador
 - Hoel — King Hoel
@@ -282,6 +282,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Not Dead Fred
 - Clarissant
 - Elaine of Benwick — Elaine of Benoic | Queen Elaine
+- Gwenhwyfach
+- Melehan
+- Melou
+- Caradoc — Caradoc Briefbras | Caradoc Freichfras | Karadoc | Caradoc Strong-Arm
+- Cath Palug — Palug's Cat | Capalu | Cath Paluc
+- Hengroen
+- Gwyar
+- Brandiles — Sir Brandiles
+- Brandegoris — King Brandegoris
+- Gwythyr — Gwythyr ap Greidawl
+- Creiddylad — Creirddylad
 
 ### Tier 6: rare jackpots (3)
 
@@ -289,7 +300,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Amr — Anir | Amhar
 - Feirefiz — Feirefis | Sir Feirefiz | Sir Feirefis
 
-## Refused on purpose (14)
+## Refused on purpose (15)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -302,8 +313,9 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Gandalf — "Tolkien's wizard, though he owes Merlin a debt."
 - Cthulhu — "A monster from H. P. Lovecraft's stories. It never sat at the Round Table."
 - Holy Grail | The Grail | Round Table | Carnwennan | Rhongomyniad | Prydwen | Holy Hand Grenade | Siege Perilous — "An object, not a character."
-- Geoffrey of Monmouth | Geoffrey | Chrétien de Troyes | Chretien | Tennyson | Alfred Tennyson | Lord Tennyson | T. H. White | Wace | Layamon | Wolfram von Eschenbach | Wolfram | Mark Twain | Nennius | Richard Wagner | Wagner | Marie de France | Robert de Boron | Gottfried von Strassburg | Hartmann von Aue | Edmund Spenser | Spenser | John Steinbeck | Steinbeck | Mary Stewart | Bernard Cornwell | Monty Python — "A writer who told the tales, not a character in them."
+- Geoffrey of Monmouth | Geoffrey | Chrétien de Troyes | Chretien | Tennyson | Alfred Tennyson | Lord Tennyson | T. H. White | Wace | Layamon | Wolfram von Eschenbach | Wolfram | Mark Twain | Nennius | Richard Wagner | Wagner | Marie de France | Robert de Boron | Gottfried von Strassburg | Hartmann von Aue | Edmund Spenser | Spenser | John Steinbeck | Steinbeck | Mary Stewart | Bernard Cornwell | Monty Python | Marion Zimmer Bradley | Rosemary Sutcliff — "A writer who told the tales, not a character in them."
 - Dumbledore — "Harry Potter's headmaster, though he owes Merlin a debt."
 - King Lear | Lear | Leir | Brutus of Troy | Cymbeline | Cordelia | Bladud | Locrinus | Sabrina | Gorboduc — "From Geoffrey of Monmouth's history, but long before Arthur."
 - Knights of the Round Table | Round Table Knights — "Which knight? Name one."
 - Le Morte d'Arthur | Morte d'Arthur | The Mists of Avalon | Idylls of the King | Spamalot — "A telling of the legends, not a character in them."
+- Rhiannon | Pwyll | Bran the Blessed | Bendigeidfran | Pryderi | Lleu Llaw Gyffes | Blodeuwedd | Hafgan — "From the Four Branches of the Mabinogi, a different set of Welsh tales from Arthur's."

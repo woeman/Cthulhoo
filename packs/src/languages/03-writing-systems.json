@@ -25,7 +25,9 @@
     "Turkish alphabet",
     "Swedish alphabet",
     "Welsh alphabet",
-    "Esperanto alphabet"
+    "Esperanto alphabet",
+    "Azerbaijani alphabet",
+    "Albanian alphabet"
    ],
    "tier": 1
   },
@@ -34,7 +36,8 @@
    "aliases": [
     "Greek",
     "Greek script",
-    "Ancient Greek"
+    "Ancient Greek",
+    "Greek letters"
    ],
    "tier": 1
   },
@@ -49,7 +52,8 @@
     "Ukrainian alphabet",
     "Bulgarian alphabet",
     "Serbian Cyrillic",
-    "Early Cyrillic"
+    "Early Cyrillic",
+    "Mongolian Cyrillic"
    ],
    "tier": 1,
    "lore": "Named after Saint Cyril, though the alphabet he devised was the older Glagolitic.",
@@ -155,7 +159,8 @@
     "Sumerian",
     "Akkadian",
     "Babylonian",
-    "Assyrian cuneiform"
+    "Assyrian cuneiform",
+    "Hittite cuneiform"
    ],
    "tier": 2,
    "lore": "Pressed into wet clay with a cut reed, and used for more than 3,000 years.",
@@ -177,7 +182,9 @@
     "Korean alphabet",
     "Korean script",
     "Korean",
-    "Chosongul"
+    "Chosongul",
+    "Jamo",
+    "Hangul jamo"
    ],
    "tier": 2,
    "lore": "Created in the 1440s under King Sejong so that ordinary Koreans could learn to read. South Korea gives it a holiday every October.",
@@ -243,7 +250,8 @@
    "answer": "Shorthand",
    "aliases": [
     "Stenography",
-    "Tachygraphy"
+    "Tachygraphy",
+    "Steno"
    ],
    "tier": 2,
    "lenient": [
@@ -303,7 +311,8 @@
    "answer": "Futhorc",
    "aliases": [
     "Anglo-Saxon runes",
-    "Futhork"
+    "Futhork",
+    "Futhorc runes"
    ],
    "tier": 3
   },
@@ -466,7 +475,8 @@
     "Bangla script",
     "Bengali-Assamese script",
     "Assamese",
-    "Assamese script"
+    "Assamese script",
+    "Bangla"
    ],
    "tier": 3
   },
@@ -748,7 +758,9 @@
   {
    "answer": "Old Italic",
    "aliases": [
-    "Old Italic script"
+    "Old Italic script",
+    "Oscan alphabet",
+    "Umbrian alphabet"
    ],
    "tier": 4
   },
@@ -837,6 +849,9 @@
   },
   {
    "answer": "Pahlavi",
+   "aliases": [
+    "Psalter Pahlavi"
+   ],
    "tier": 4
   },
   {
@@ -1446,7 +1461,11 @@
   },
   {
    "answer": "Celtiberian script",
-   "tier": 5
+   "aliases": [
+    "Celtiberian"
+   ],
+   "tier": 5,
+   "lore": "One of the Paleohispanic scripts, used to write the Celtic language of ancient central Spain."
   },
   {
    "answer": "Tartessian script",
@@ -1597,7 +1616,9 @@
   {
    "answer": "Pollard script",
    "aliases": [
-    "Pollard Miao"
+    "Pollard Miao",
+    "Pollard",
+    "Miao script"
    ],
    "tier": 5
   },
@@ -1714,6 +1735,10 @@
   },
   {
    "answer": "Tulu-Tigalari",
+   "aliases": [
+    "Tigalari",
+    "Tulu script"
+   ],
    "tier": 5
   },
   {
@@ -2224,6 +2249,62 @@
    "tier": 5
   },
   {
+   "answer": "Palantype",
+   "aliases": [
+    "Palantype shorthand"
+   ],
+   "tier": 5,
+   "lore": "A British machine shorthand for typing speech as fast as it's spoken, used for live subtitles."
+  },
+  {
+   "answer": "Ithkuil",
+   "aliases": [
+    "Ithkuil script"
+   ],
+   "tier": 5,
+   "lore": "John Quijada's constructed language, built to say a great deal in few words, with a script of its own."
+  },
+  {
+   "answer": "Newa script",
+   "aliases": [
+    "Prachalit",
+    "Prachalit Nepal",
+    "Nepal Lipi"
+   ],
+   "tier": 5,
+   "lore": "The script of the Newar people of the Kathmandu valley."
+  },
+  {
+   "answer": "Messapic alphabet",
+   "aliases": [
+    "Messapic"
+   ],
+   "tier": 5,
+   "lore": "A Greek-born alphabet used to write the Messapic language of ancient Apulia."
+  },
+  {
+   "answer": "Zanabazar square script",
+   "aliases": [
+    "Zanabazar",
+    "Horizontal square script"
+   ],
+   "tier": 5,
+   "lore": "A script made for Mongolian by the monk and artist Zanabazar in the 1600s."
+  },
+  {
+   "answer": "Elymaic",
+   "aliases": [
+    "Elymaic script"
+   ],
+   "tier": 5,
+   "lore": "An Aramaic-born script of the ancient kingdom of Elymais in Iran."
+  },
+  {
+   "answer": "Loma syllabary",
+   "tier": 5,
+   "lore": "A syllabary made in the 1930s for the Loma language of Liberia."
+  },
+  {
    "answer": "Nüshu",
    "aliases": [
     "Women's script"
@@ -2412,7 +2493,9 @@
    "answer": "Emoji",
    "aliases": [
     "Emojis",
-    "Emoticons"
+    "Emoticons",
+    "Kaomoji",
+    "ASCII art"
    ],
    "reason": "Pictures, not a writing system. Not yet, anyway."
   },
@@ -2432,7 +2515,9 @@
    "answer": "Calligraphy",
    "aliases": [
     "Lettering",
-    "Penmanship"
+    "Penmanship",
+    "Bubble writing",
+    "Bubble letters"
    ],
    "reason": "The art of beautiful writing, not a system of it."
   },
@@ -2486,6 +2571,29 @@
     "1337"
    ],
    "reason": "A playful disguise for the Latin alphabet, not a system of its own."
+  },
+  {
+   "answer": "Alphabet soup",
+   "reason": "Letters you can eat, not a way of writing."
+  },
+  {
+   "answer": "Phonics",
+   "aliases": [
+    "Jolly Phonics",
+    "Synthetic phonics"
+   ],
+   "reason": "A way of teaching reading, not a way of writing."
+  },
+  {
+   "answer": "Texting",
+   "aliases": [
+    "Typing",
+    "Typewriting",
+    "SMS",
+    "Txt spk",
+    "Hashtag"
+   ],
+   "reason": "A way of sending writing, not a system of it."
   }
  ],
  "section": "Languages",

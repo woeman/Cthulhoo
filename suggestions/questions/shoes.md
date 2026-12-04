@@ -6,19 +6,19 @@ Rules: Any style of shoe, boot, sandal or slipper, from any age or land, by its 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (182 answers)
+## Accepted now (189 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
 - Trainers — Trainer | Sneakers | Runners | Kicks | Sports shoes | Athletic shoes | Training shoes | Joggers | Sneaks | Cross trainers
-- Sandals — Sandal | Chappals | Chappal | Sandles
+- Sandals — Sandal | Chappals | Chappal | Sandles | Birkenstock sandals | Teva sandals
 - Flip-flops — Thongs | Jandals | Hawaii chappals | Chanclas | Thong sandals | Rubber slippers | Hawaii slippers | Bathroom slippers | Rubber chappals | Slippahs | Tsinelas | Japanese slippers | Pluggers | Slops | Double pluggers
 - Slippers — House shoes | Carpet slippers | Slipper | Slipers
 - High heels — Heels | High-heeled shoes
 - Stilettos — Stiletto heels | Stilletos | Stiletto shoes
-- Wellington boots — Wellies | Welly | Wellingtons | Gumboots | Rain boots | Rubber boots | Welly boots | Wellie boots | Galosh boots | Muck boots
+- Wellington boots — Wellies | Welly | Wellingtons | Gumboots | Rain boots | Rubber boots | Welly boots | Wellie boots | Galosh boots | Muck boots | Gummies | Gummy boots
 - Loafers — Loafer shoes | Slip-on loafers
 - Cowboy boots — Western boots | Cowboy | Cowgirl boots
 - Brogues — Brogue shoes | Full brogues | Semi-brogues | Longwings
@@ -38,13 +38,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mary Janes — Mary Jane shoes | Bar shoes
 - Kitten heels
 - Ankle boots — Booties | Ankle booties
-- Chelsea boots — Chelseas | Chelsea | Elastic-sided boots | Elastic sides | Dealer boots
+- Chelsea boots — Chelseas | Chelsea | Elastic-sided boots | Elastic sides | Dealer boots | Stockman boots | Stockmans | Stockman's boots
 - Knee-high boots — Knee boots | Knee highs | Long boots | Tall boots
 - Combat boots — Army boots | Military boots | Jump boots | Assault boots | Tactical boots
 - Work boots — Safety boots | Steel-toe boots | Rigger boots | Steel-toecap boots | Toetectors | Steelies | Work shoes | Steel caps | Steel-capped boots
 - Hiking boots — Walking boots | Hikers | Trekking boots | Hill boots | Hiking shoes | Hike shoes
 - Riding boots — Equestrian boots | Top boots | Field boots
-- Snow boots — Winter boots
+- Snow boots — Winter boots | Pac boots | Pac boot
 - Ugg boots — Uggs | Ugg | Ugh boots | Sheepskin boots | Ugg slippers
 - Football boots — Soccer cleats | Cleats | Soccer boots | Footy boots | Studs | Football cleats | Baseball cleats
 - Running shoes — Running trainers | Running spikes
@@ -119,7 +119,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Platform boots
 - Duck boots — Bean boots
 - Mukluks — Mukluk | Mukluk boots
-- Bootees — Baby booties | Bootie | Bootee
+- Bootees — Baby booties | Bootie | Bootee | Baby shoes | Pram shoes
 - Clown shoes
 - Babouches — Moroccan slippers | Balgha | Babouche
 - Bunny slippers — Animal slippers
@@ -135,7 +135,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toe-post sandals — Toe-posts | Toe-loop sandals
 - Sport sandals — Hiking sandals | Walking sandals | Trekking sandals | Floaters
 - Light-up shoes — Light-up trainers | Light-up sneakers | Flashing trainers
-- Orthopaedic shoes — Orthopedic shoes | Surgical shoes | Surgical boots
+- Orthopaedic shoes — Orthopedic shoes | Surgical shoes | Surgical boots | Diabetic shoes
 - Barefoot shoes — Minimalist shoes | Five-finger shoes
 - Ghillies — Ghillie brogues | Gillies | Ghillie shoes
 - Clodhoppers — Clodhopper
@@ -152,9 +152,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Slouch boots
 - Dad shoes — Dad trainers | Dad sneakers | Chunky trainers | Chunky sneakers
 
-### Tier 5: expert (49)
+### Tier 5: expert (56)
 
-- Horsebit loafers — Bit loafers
+- Horsebit loafers — Bit loafers | Gucci loafers
 - Wholecut shoes — Wholecut | Wholecuts
 - Opera pumps — Opera slippers
 - D'Orsay pumps — D'Orsay shoes
@@ -174,7 +174,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Waraji — Straw sandals
 - Okobo — Pokkuri
 - Valenki — Felt boots | Valenky
-- Kamik — Kamiks
+- Kamik — Kamiks | Kamiit
 - Opanci — Opanak | Opanke
 - Brogans — Brogan
 - Pampooties — Pampootie
@@ -203,6 +203,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tsarouhi — Tsarouchi
 - Soccus
 - Calcei — Calceus
+- Jungle boots — Jungle boot
+- Venetian loafers — Venetian loafer
+- Belgian loafers — Belgian shoes | Belgian loafer
+- Nalin — Nalins
+- Avarca — Abarca | Menorquinas | Menorquina | Avarcas
+- Haferlschuh — Haferl shoe | Haferlschuhe
+- Bundschuh
 
 ### Tier 6: rare jackpots (3)
 
@@ -210,7 +217,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paduka — Padukas | Paadukas | Toe-knob sandals | Khadau | Khadaun
 - Poulaines — Poulaine | Crakows | Crakow | Cracowes | Krakows | Pike shoes
 
-## Refused on purpose (12)
+## Refused on purpose (13)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -226,3 +233,4 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Glass slipper | Ruby slippers | Seven-league boots | Puss in Boots — "A very particular slipper, and only one foot fits it."
 - Crampons | Ice cleats | Skis | Ski — "Strapped to a boot for walking on ice, not a boot themselves."
 - Blundstones | Blundstone | Blunnies | R. M. Williams | RMs | RM Williams boots — "A brand. Its boots are a style of Chelsea boot."
+- Lederhosen | Dirndl — "Leather shorts. The shoes worn with them would count."
