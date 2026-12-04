@@ -1,0 +1,61 @@
+id: hide-and-seek-spots
+text: Name a good place to hide in hide-and-seek.
+category: misc
+flavor: Ready or not, here I come. Down here the seeker is very patient, and it can count much higher than ten.
+rules: Any spot inside or outside a house, school or park where you might hide in a game of hide-and-seek.
+---
+1 Under the bed | Under bed | Under a bed | Bed | Beneath the bed | Undr the bed
+1 In the wardrobe | Wardrobe | Closet | In the closet | Cupboard | In the cupboard | Warddrobe | Cubbard
+1 Behind the curtains | Curtains | Behind a curtain | Curtain | Behind the curtin | Drapes
+1 Behind the door | Door | Behind a door | Behind the dor
+1 Behind the couch | Couch | Behind the sofa | Sofa | Behind the lounge | Lounge | Under the couch | Behind the cuch
+1 Under the table | Table | Under a table | Under the dining table | Under the kitchen table
+1 In the shower | Shower | In the bath | Bath | Bathtub | Behind the shower curtain | Bath tub
+1 Behind a tree | Tree | Behind the tree | Behind a big tree
+1 In the bushes | Bushes | Bush | Behind a bush | Behind the bushes | Shrubs | Hedge | Behind the hedge
+2 In the laundry basket | Laundry basket | Washing basket | Clothes basket | Laundry hamper | Hamper
+2 Under the blankets | Under the covers | Under the doona | Under the duvet | Under the quilt | Doona | Blankets | Under a blanket
+2 In the garage | Garage | Behind the car | Behind a car
+2 In the shed | Shed | Garden shed | Behind the shed
+2 In a box | Box | Cardboard box | Big box | In a cardboard box
+2 In the pantry | Pantry
+2 Under the stairs | Stairs | Under the staircase | Behind the stairs
+2 In the toy box | Toy box | Toybox | Toy chest
+2 Under a pile of clothes | Pile of clothes | In the washing pile | Under the washing
+2 Behind the bin | Bin | Behind a bin | Wheelie bin | Behind the wheelie bin | Behind the rubbish bin
+2 Up a tree | In a tree | In the tree | Climb a tree
+2 In the cubby house | Cubby house | Cubby | Cubbyhouse | Playhouse | Wendy house
+2 Under the trampoline | Trampoline | Behind the trampoline
+2 In the treehouse | Treehouse | Tree house
+2 In the attic | Attic | Loft | In the roof | Roof space
+2 In the basement | Basement | Cellar
+2 Under the desk | Desk | Under a desk
+2 In the bathroom | Bathroom | Toilet | Loo | Dunny | In the toilet
+2 In the laundry | Laundry | Laundry room
+2 In the linen cupboard | Linen cupboard | Linen closet | Linen press
+2 In a tent | Tent | Fort | Blanket fort | Pillow fort | Cushion fort
+2 Behind the cushions | Cushions | Pillows | Under the cushions | Behind the pillows
+2 In the long grass | Long grass | Tall grass | In the grass
+2 Under the house | Under the deck | Under the verandah | Under the veranda | Under the porch
+2 Behind a wall | Wall | Behind the wall | Behind a fence | Fence
+2 In the playground | Playground | Under the slide | Slide | In the tunnel | Tunnel
+2 Behind the bookshelf | Bookshelf | Behind the bookcase | Bookcase
+2 In the dog kennel | Kennel | Doghouse | Dog house
+2 Behind a rock | Rock | Behind the rocks | Boulder
+2 In a sleeping bag | Sleeping bag
+2 In the car | Car | In the back seat | Back seat
+2 Behind the Christmas tree | Christmas tree
+2 Under a sheet | Sheet | Under a towel | Towel
+2 Behind the TV | Behind the television | TV cabinet
+2 Under the sink | Sink | Kitchen cupboard | In the kitchen cupboard
+2 In the barn | Barn | Haystack | In the hay | Hay bale
+3 In plain sight | Plain sight | Out in the open | Standing still
+3 Behind mum | Behind dad | Behind a grown-up | Behind the teacher | Behind someone
+3 Inside a big pot | Behind a pot plant | Pot plant | Plant | Behind a plant
+3 Behind the clothes rack | Clothes rack | Clothes horse | Clothesline | Hills Hoist | Under the clothesline
+3 In the sandpit | Sandpit | Under a beach umbrella | Beach umbrella
+3 Behind a statue | Statue
+3 In the dark | In a dark corner | Corner | Dark corner
+6 Priest hole | Priest's hole :: A secret hiding space built into some English houses in the 1500s and 1600s, so priests could hide when searchers came.
+2~ Car boot | Boot | Trunk | Fridge | Freezer | Chest freezer | Suitcase :: Never hide anywhere that can shut and lock you in! We'll count it, but please don't.
+x Hide and seek | Seeker | Hiding | Counting | Ready or not :: That's the game, not a place to hide.

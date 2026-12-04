@@ -1,0 +1,58 @@
+id: words-for-shine
+text: Name a word that means "to shine".
+category: language
+flavor: Far below the sunlight, small lights flicker on and off. Something down here wants to be seen.
+rules: Any verb for giving off or reflecting light, softly or brightly, steadily or in flashes. Its -ing or -s forms count as the same word.
+---
+1 Sparkle | Sparkles | Sparkling | Sparkel
+1 Glitter | Glitters | Glittering | Gliter
+1 Glow | Glows | Glowing
+1 Gleam | Gleams | Gleaming | Gleem
+1 Twinkle | Twinkles | Twinkling | Twinkel
+1 Shimmer | Shimmers | Shimmering | Shimer
+1 Glisten | Glistens | Glistening | Glissen
+1 Flash | Flashes | Flashing
+1 Beam | Beams | Beaming
+1 Dazzle | Dazzles | Dazzling | Dazle
+2 Glint | Glints | Glinting
+2 Flicker | Flickers | Flickering | Flicka
+2 Radiate | Radiates | Radiating
+2 Blaze | Blazes | Blazing
+2 Glare | Glares | Glaring
+2 Illuminate | Illuminates | Illuminating | Iluminate
+2 Light up | Lights up | Lighting up | Light
+2 Burn | Burns | Burning | Burn bright
+2 Gloss | Glossy
+2 Glimmer | Glimmers | Glimmering | Glimer
+2 Flare | Flares | Flaring
+2 Blink | Blinks | Blinking
+2 Wink | Winks | Winking
+2 Reflect | Reflects | Reflecting
+2 Polish | Polished | Buff | Buffed
+2 Luminesce | Luminescent | Luminous
+2 Brighten | Brightens | Brightening
+3 Scintillate | Scintillates | Scintillating
+3 Coruscate | Coruscates | Coruscating
+3 Incandesce | Incandescent
+3 Fluoresce | Fluorescent | Fluorescing
+3 Phosphoresce | Phosphorescent
+3 Bioluminesce | Bioluminescent
+3 Spangle | Spangled | Spangles
+3 Glance | Glances
+3 Flame | Flames | Flaming
+3 Lustre | Luster | Lustrous
+3 Strobe | Strobes | Strobing
+3 Sheen
+3 Irradiate
+3 Fulgurate
+3 Glister | Glistering
+3 Lighten | Lightens
+3 Burnish | Burnished
+3 Gild | Gilded
+3 Spark | Sparks | Sparking
+3 Pulse | Pulsing
+3 Smoulder | Smolder | Smouldering
+3 Bedazzle | Bedazzled
+x Shine | Shines | Shining | Shone :: That is the word itself. Give another word that means the same.
+x Lamp | Torch | Sun | Lightbulb :: Those give light, but we want a word for the act of shining.
+6 Effulge | Effulgent | Effulgence :: A rare verb meaning to shine out brilliantly, from the Latin effulgere. Its cousin effulgent, meaning radiant, lives on in poetry.

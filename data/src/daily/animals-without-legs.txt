@@ -1,0 +1,72 @@
+id: animals-without-legs
+text: Name an animal that has no legs.
+category: nature
+flavor: Nothing down here walks. It glides, it drifts, it slithers along the bottom, and it never needs a single step.
+rules: Any real animal with no legs at all, such as snakes, fish, worms, slugs and jellyfish, by its common name.
+---
+1 Snake | Snakes | Snek | Snak
+1 Fish | Fishes | Goldfish | Fishy
+1 Worm | Worms | Earthworm | Earth worm | Earthworms | Wurm
+1 Slug | Slugs | Sea slug
+1 Snail | Snails | Snale
+1 Jellyfish | Jelly fish | Jellyfishes | Jellyfsh | Box jellyfish | Bluebottle | Blue bottle | Portuguese man o' war | Man o' war
+1 Whale | Whales | Blue whale | Humpback whale | Killer whale | Orca | Wale
+1 Dolphin | Dolphins | Dolphine | Bottlenose dolphin | Porpoise
+1 Shark | Sharks | Great white shark | Great white | Hammerhead | Shork
+1 Eel | Eels | Moray eel | Electric eel | Moray | Conger eel
+2 Python | Pythons | Carpet python | Pithon
+2 Cobra | Cobras | King cobra | Kobra
+2 Rattlesnake | Rattlesnakes | Rattler | Rattle snake
+2 Boa | Boa constrictor | Anaconda | Green anaconda
+2 Taipan | Inland taipan | Coastal taipan | Brown snake | Eastern brown snake | Tiger snake | Red-bellied black snake | Black snake | Death adder
+2 Sea snake | Sea snakes
+2 Leech | Leeches | Leach
+2 Tapeworm | Tape worm | Roundworm | Flatworm | Hookworm | Ringworm
+2 Octopus | Octopuses | Octopi | Octapus
+2 Squid | Squids | Calamari
+2 Cuttlefish | Cuttle fish
+2 Nautilus
+2 Starfish | Sea star | Star fish | Seastar
+2 Sea urchin | Sea urchins | Urchin
+2 Sea cucumber | Sea cucumbers  | Trepang | Beche-de-mer
+2 Sea anemone | Anemone | Anenome | Sea anemonie
+2 Coral | Corals | Coral polyp
+2 Sponge | Sea sponge | Sponges
+2 Oyster | Oysters | Mussel | Mussels | Clam | Clams | Scallop | Scallops | Pipi | Cockle
+2~ Seal | Seals | Sea lion | Sea lions | Fur seal | Leopard seal | Elephant seal | Walrus :: Seal flippers are really little legs in disguise, but they flop along so we'll let it slide.
+2 Dugong | Dugongs | Manatee | Manatees | Sea cow
+2 Stingray | Sting ray | Ray | Manta ray | Manta | Eagle ray
+2 Seahorse | Sea horse | Seahorses | Sea dragon | Leafy sea dragon | Weedy sea dragon
+2 Salmon | Tuna | Cod | Trout | Barramundi | Carp | Clownfish | Nemo | Pufferfish | Swordfish | Catfish | Snapper | Flathead
+2 Lamprey | Lampreys | Hagfish | Hag fish
+2 Legless lizard | Legless lizards | Glass lizard | Glass snake | Slow worm | Slowworm | Slow-worm | Burton's legless lizard | Scaly-foot
+2 Caecilian | Caecilians | Sesilian
+2 Maggot | Maggots | Grub | Grubs
+2 Comb jelly | Ctenophore | Sea gooseberry
+2 Blind snake | Worm snake | Thread snake
+2 Krait | Mamba | Black mamba | Green mamba | Viper | Adder | Asp | Copperhead | Cottonmouth | Garter snake | Grass snake | Corn snake | Milk snake
+3 Lancelet | Amphioxus
+3 Sea squirt | Tunicate | Cunjevoi
+3 Salp | Salps
+3 Hydra | Hydras
+3 Planarian | Planaria
+3 Nematode | Nematodes
+3 Bristle worm | Fireworm | Polychaete | Ragworm | Lugworm | Beachworm | Beach worm
+3 Feather duster worm | Fan worm | Christmas tree worm
+3 Ribbon worm | Nemertean
+3 Bootlace worm
+3 Arrow worm
+3 Peanut worm | Sipunculid
+3 Sea pen | Sea pens
+3 Sea whip | Sea fan | Gorgonian
+3 Siphonophore | Siphonophores
+3 Irukandji | Irukandji jellyfish
+3 Pyrosome | Pyrosomes | Sea pickle
+3 Giant oarfish | Oarfish
+3 Brittle star | Brittle stars | Basket star
+3 Amphisbaenian | Worm lizard | Amphisbaena
+6 Rotifer | Rotifers | Wheel animal :: Microscopic water animals with no legs that sweep food in using a ring of beating hairs that looks like a spinning wheel.
+x Centipede | Millipede | Caterpillar :: Lots of legs, actually; the caterpillar has six true legs plus stumpy prolegs.
+x Kangaroo | Emu | Bird | Spider | Insect | Crab :: These all have legs.
+x Tadpole :: A tadpole grows legs as it turns into a frog, so it is only legless for a while.
+x Penguin | Turtle | Tortoise :: They waddle and plod on real legs.

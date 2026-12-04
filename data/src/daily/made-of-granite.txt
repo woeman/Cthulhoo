@@ -1,0 +1,53 @@
+id: made-of-granite
+text: Name a building, landmark or thing made of granite.
+category: geography
+flavor: Speckled grey stone sits unmoved on the seabed. The tide has been trying to wear it down for ages.
+rules: Any object, building, monument or natural rock formation made mostly of granite.
+---
+1 Kitchen benchtop | Benchtop | Bench top | Countertop | Counter top | Kitchen bench | Worktop | Kitchen counter
+1 Headstone | Headstones | Gravestone | Gravestones | Tombstone | Tombstones | Grave marker
+1 Mount Rushmore | Mt Rushmore | Rushmore | Mount Rushmoore | Mount Rushmor
+1 Wave Rock | Wave rock | Hyden Wave Rock
+1 Curling stone | Curling stones | Curling rock | Curling
+1 Kerb | Kerbs | Curb | Curbs | Kerbstone | Kerbstones | Gutter
+1 Paving | Pavers | Cobblestones | Cobbles | Setts | Footpath | Paving stones
+1 Monument | Monuments | Memorial | Memorials | War memorial | Statue | Statues | Obelisk
+2 Sydney Harbour Bridge pylons | Harbour Bridge pylons | Pylons | Harbour Bridge
+2 Half Dome | El Capitan | Yosemite | Yosemite Valley
+2 Sugarloaf Mountain | Sugarloaf | Pão de Açúcar | Sugar Loaf
+2 Wilsons Promontory | Wilson's Prom | The Prom | Squeaky Beach
+2 Wineglass Bay | Freycinet | The Hazards | Bay of Fires
+2 Remarkable Rocks | Kangaroo Island rocks
+2 Devils Marbles | Karlu Karlu | Devil's Marbles
+2 Granite Island | Victor Harbor
+2 Girraween | Granite Belt | Stanthorpe | Bald Rock
+2 Aberdeen | Granite City
+2 Dartmoor | Dartmoor tors | Tor | Tors | Haytor
+2 Brooklyn Bridge towers | Brooklyn Bridge
+2 London Bridge | Lake Havasu London Bridge | Rennie's London Bridge
+2 Obelisk of Aswan | Egyptian obelisk | Egyptian obelisks | Cleopatra's Needle | Cleopatras Needle | Unfinished obelisk
+2 Sarcophagus | Sarcophagi | Stone coffin
+2 Rosetta Stone | Rosetta stone
+2 Shrine of Remembrance | Melbourne Shrine
+2 Anzac Memorial | Anzac Memorial Hyde Park | Martin Place cenotaph | Cenotaph
+2 Vietnam Veterans Memorial | Vietnam Wall
+2 Mortar and pestle | Mortar | Pestle | Mortar & pestle
+2 Chopping board | Cheese board | Serving board | Cutting board
+2 Floor tiles | Tiles | Flooring | Tile
+2 Steps | Stairs | Staircase | Front steps
+2 Sink | Kitchen sink | Granite sink | Basin
+2 Fountain | Fountains | Water feature | Birdbath
+2 Bollards | Bollard | Sea wall | Seawall | Breakwater | Rock wall | Groyne
+2 Bank | Banks | Bank building | Courthouse | Office tower | Office building
+2 Sculpture | Sculptures | Garden sculpture | Stone lantern | Japanese lantern
+2~ Great Pyramid | Pyramids | King's Chamber | Kings Chamber :: Mostly limestone, but its King's Chamber is lined with huge red granite blocks.
+3 Statue of Liberty pedestal | Liberty pedestal
+3 Crazy Horse Memorial | Crazy Horse
+3 Torres del Paine | Paine towers
+3 Mount Kinabalu | Kinabalu
+3 Enchanted Rock
+3 Land's End | Lands End | Cornish cliffs | Cornwall
+6 Ailsa Craig :: Nearly all the world's top curling stones are cut from granite quarried on Ailsa Craig, a tiny uninhabited island off the coast of Scotland.
+x Uluru | Ayers Rock :: Uluru is arkose, a kind of sandstone.
+x Kata Tjuta | The Olgas :: Kata Tjuta is conglomerate, pebbles and boulders cemented together.
+x Twelve Apostles :: Those are limestone stacks.

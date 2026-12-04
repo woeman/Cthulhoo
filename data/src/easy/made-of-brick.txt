@@ -1,0 +1,56 @@
+id: made-of-brick
+text: Name something that is often made of bricks.
+category: misc
+flavor: Red bricks lie in neat rows on the seabed, still mortared together. A whole street went down with them.
+rules: Any building, structure, part of a building or thing that is commonly built from bricks.
+---
+1 House | Houses | Home | Homes | Brick house | Brick veneer | Hous | Huose
+1 Wall | Walls | Brick wall | Garden wall | Fence | Brick fence | Wal
+1 Chimney | Chimneys | Chimney stack | Chimeny | Chimny
+1 Fireplace | Fireplaces | Hearth | Fire place | Fireplace surround
+1 Pizza oven | Wood-fired oven | Woodfired oven | Brick oven | Bread oven | Pizza ovens | Oven
+1 BBQ | Barbecue | Brick BBQ | Barbie | Barbeque
+1 School | Schools | School building | Classroom | Classrooms | Skool
+1 Church | Churches | Cathedral | Chapel | Chruch
+1 Path | Paths | Pathway | Driveway | Paving | Pavers | Footpath | Patio | Courtyard
+1 Factory | Factories | Warehouse | Warehouses | Mill | Mills | Brickworks
+2 Garage | Garages | Shed | Sheds
+2 Apartment | Apartments | Flats | Block of flats | Apartment block | Unit | Units
+2 Terrace house | Terrace | Terraces | Terraced house | Row house | Townhouse
+2 Tower | Towers | Clock tower | Bell tower | Water tower
+2 Bridge | Bridges | Railway bridge | Viaduct | Arch | Arches
+2 Tunnel | Tunnels | Railway tunnel | Sewer | Sewers | Drain | Drains | Stormwater drain
+2 Steps | Stairs | Front steps | Staircase | Stoop
+2 Pillar | Pillars | Column | Columns | Gate pillar | Letterbox pillar | Letterbox
+2 Planter box | Garden bed | Raised garden bed | Flower bed | Retaining wall
+2 Castle | Castles | Fort | Fortress | Fortifications
+2 Lighthouse | Lighthouses
+2 Kiln | Kilns | Furnace | Smelter
+2 Train station | Railway station | Station | Station building
+2 Post office | Town hall | Courthouse | Library | Bank | Police station | Fire station | Council chambers
+2 Pub | Pubs | Hotel | Hotels | Old pub
+2 Hospital | Hospitals | Old hospital
+2 Prison | Gaol | Jail | Old gaol
+2 Power station | Power stations | Pumping station
+2 Barn | Barns | Stable | Stables | Farmhouse
+2~ Igloo | Igloos :: Snow blocks really, but people do call them snow bricks, so in it goes.
+2 Kerb | Edging | Garden edging | Lawn edging | Kerbing
+2 Well | Wells | Wishing well
+2 Dome | Domes | Vault | Vaults | Arch roof
+2 Great Wall of China | Great Wall
+2~ Pyramids | Pyramid | Mud brick pyramid :: The Giza pyramids are stone, but some Egyptian pyramids really were mud brick.
+2 Mud brick house | Adobe | Adobe house | Mud bricks | Cob house
+2 Lego | Lego house | Lego bricks | Lego tower | Duplo
+2 Toy blocks | Building blocks | Toy bricks
+2 Three Little Pigs' house | Third little pig's house | Third pig's house | Little pig's house
+3 Hagia Sophia | Hagia Sofia
+3 Babylon | Ishtar Gate | Ziggurat | Ziggurats | Ziggurat of Ur
+3 Kremlin walls | Moscow Kremlin | Red Square buildings
+3 Hampton Court | Hampton Court Palace
+3 Malbork Castle | Teutonic castle
+3 Battersea Power Station
+3 Hyde Park Barracks | Hyde Park Barracks Sydney
+3 Bagan | Bagan temples | Pagan temples
+3 Great Mosque of Djenné | Great Mosque of Djenne | Djenne Mosque
+6 Jetavanaramaya | Jetavana stupa | Jetavana :: This Sri Lankan stupa, built about 1,700 years ago from an estimated 93 million bricks, was once among the tallest buildings on Earth.
+x Glass | Window | Windows :: Glass and windows are not made of brick.

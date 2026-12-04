@@ -1,0 +1,52 @@
+id: words-ending-in-yard
+text: Name a word or phrase that ends in "yard".
+category: language
+flavor: Behind every building there's a patch of ground. Ours is fenced with coral and very, very quiet.
+rules: Any English word, place or common phrase whose last part is "yard", written as one word or two.
+---
+1 Backyard | Back yard | Backyards | Bakyard
+1 Schoolyard | School yard
+1 Junkyard | Junk yard
+1 Vineyard | Vinyard | Vineyards | Vinyards
+1 Courtyard | Court yard | Courtyards
+1 Farmyard | Farm yard
+1 Shipyard | Ship yard
+1 Front yard | Frontyard
+1 Lanyard | Lanyards | Lanyerd
+2 Graveyard | Grave yard
+2 Barnyard | Barn yard
+2 Churchyard | Church yard
+2 Dockyard | Dock yard
+2 Scrapyard | Scrap yard
+2 Stockyard | Stockyards | Stock yard
+2 Lumberyard | Lumber yard
+2 Timber yard | Timberyard
+2 Boatyard | Boat yard
+2 Brickyard | Brick yard
+2 Railyard | Rail yard | Railway yard
+2 Scotland Yard
+2 Car yard | Used car yard | Caryard
+2 Halyard | Halliard
+3 Prison yard | Exercise yard
+3 Builder's yard | Builders yard
+3 Salvage yard
+3 Wrecking yard | Wreckers yard | Wrecker's yard
+3 Stable yard | Stableyard
+3 Saleyards | Sale yards | Saleyard
+3 Cattle yard | Sheep yard | Holding yard | Cattle yards
+3 Chook yard | Chicken yard | Poultry yard | Hen yard
+3 Boneyard | Bone yard
+4 Steelyard
+4 Coal yard | Coalyard
+4 Goods yard | Marshalling yard
+4 Navy yard | Naval yard
+4 Container yard
+4 Woodyard | Wood yard
+4 Play yard | Playyard
+5 Stackyard | Rickyard
+5 Tanyard
+5 Kailyard | Kaleyard
+5 Dooryard
+6 Tiltyard | Tilt yard :: An enclosed yard for jousting; London's Horse Guards Parade stands on the site of Henry VIII's old tiltyard.
+x Yard | Yards :: That is just the ending on its own. Put something in front!
+x Yardstick | Yardarm | Yard sale :: Those start with "yard"; we want words that end with it.

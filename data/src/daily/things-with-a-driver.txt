@@ -1,0 +1,62 @@
+id: things-with-a-driver
+text: Name something that has a driver.
+category: misc
+flavor: Hands on the wheel and eyes on the road. Down here, something else is doing the steering.
+rules: Any vehicle, machine or tool that has (or is called) a driver, from buses to golf clubs.
+---
+1 Car | Cars | Motor car | Automobile | Family car
+1 Bus | Buses | Coach | School bus | Bus driver | Double-decker bus | Double decker | Bendy bus
+1 Taxi | Cab | Taxicab | Taxi driver | Cabbie | Taxy | Taxi cab
+1 Truck | Lorry | Semi | Semitrailer | Semi-trailer | Truck driver | Trucker | Truckie | Road train | Big rig | Trucks
+1 Train | Trains | Train driver | Engine driver | Locomotive | Steam train | Freight train
+1 Racing car | Race car | Racecar | F1 car | Formula One car | Formula 1 car | Racing driver | Supercar | Stock car | Indy car | Formula One | Formula 1 | F1
+1 Ambulance | Ambulence | Ambulanse
+1 Screwdriver | Screw driver | Screwdiver | Phillips head screwdriver | Flathead screwdriver | Screwdrivers
+2 Tram | Trams | Tram driver | Streetcar | Light rail
+2 Fire engine | Fire truck | Firetruck | Fire engines
+2 Police car | Cop car | Patrol car | Paddy wagon | Police van
+2 Van | Delivery van | Minivan | Campervan | Courier van | Vans
+2 Ute | Pickup | Pickup truck | Pick-up truck | Utes
+2 SUV | 4WD | Four-wheel drive | Four wheel drive | Jeep | Off-roader | Land Cruiser
+2 Tractor | Tractors | Tracter
+2 Golf driver | Golf club | Golf clubs | Driver golf club
+2 Go-kart | Go kart | Gokart | Kart | Go-karts | Karting
+2 Dodgem | Dodgems | Bumper car | Bumper cars | Dodgem car
+2 Bulldozer | Dozer | Buldozer | Bull dozer
+2 Forklift | Fork lift | Forklift truck | Fork-lift
+2 Garbage truck | Rubbish truck | Bin truck | Bin lorry | Dustbin lorry | Garbage truck driver | Dustcart
+2 Ice cream van | Ice cream truck | Mr Whippy | Mr Whippy van | Ice-cream van
+2 Limousine | Limo | Stretch limo | Limosine | Stretch limousine
+2 Uber | Rideshare | Ride share | Rideshare car | Uber driver | Didi | Ola | Lyft
+2 Tow truck | Towtruck | Tow truck driver | Wrecker | Breakdown truck
+2 Golf cart | Golf buggy
+2 Dump truck | Tipper truck | Tipper | Dumper truck
+2 Monster truck | Monster trucks
+2 Rally car | Rally driver
+3 Concrete truck | Cement mixer | Cement truck | Concrete mixer truck
+3 Excavator | Digger | Backhoe | Digger driver
+3 Steamroller | Road roller | Steam roller
+3 Crane | Mobile crane | Crane driver
+3 Tank | Army tank | Tank driver
+3 Ride-on mower | Ride on mower | Ride-on lawnmower | Lawn tractor | Sit-on mower
+3 Combine harvester | Harvester | Header | Combine
+3 Snowplough | Snow plow | Snowplow | Snow plough
+3 Street sweeper | Road sweeper | Sweeper truck
+3 Shuttle bus | Airport shuttle | Minibus | Shuttle
+3 Food truck | Food van
+3 Mail van | Post van | Mail truck | Australia Post van
+3 Tuk-tuk | Tuk tuk | Auto rickshaw | Rickshaw
+3 Horse and cart | Carriage | Horse-drawn carriage | Stagecoach | Cart | Wagon | Buggy | Coach and horses
+3 Sleigh | Santa's sleigh | Reindeer sleigh
+3 Device driver | Printer driver | Graphics driver | Computer driver | Driver software | Sound driver
+4 Harness racing | Trotting | Sulky | Trotter | Pacer | Harness racer
+4 Bobsled | Bobsleigh | Bob sled | Four-man bob | Two-man bob
+4 Dragster | Drag car | Drag racer | Hot rod
+4 Armoured car | Armored car | Armoured truck | Security van | Cash van
+4 Chariot | Chariots | Chariot race
+4 Pile driver | Piledriver | Pile-driver
+6 Hansom cab | Hansom :: A two-wheeled horse cab patented in London in 1834, with the driver perched up high behind the passengers.
+2~ Motorbike | Motorcycle | Scooter | Moped | Motorbikes :: Strictly that has a rider, not a driver, but we'll wave it through.
+x Bicycle | Bike | Pushbike | Push bike | Cycle :: A bike has a rider, not a driver.
+x Plane | Aeroplane | Airplane | Jet | Helicopter | Rocket :: Those are flown by a pilot.
+x Boat | Ship | Yacht | Ferry | Submarine :: A boat has a captain or skipper at the helm.

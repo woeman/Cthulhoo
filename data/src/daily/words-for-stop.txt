@@ -1,0 +1,96 @@
+id: words-for-stop
+text: Name a word that means "to stop".
+category: language
+flavor: The engine coughs once and goes quiet. Down here, the current decides when you move again.
+rules: Any verb or phrase for stopping, ending or bringing something to a halt. Its -ing or -s forms count as the same word.
+---
+1 Halt | Halts | Halting | Hault
+1 Cease | Ceases | Ceasing | Sease
+1 Quit | Quits | Quitting
+1 End | Ends | Ending
+1 Finish | Finishes | Finishing | Finnish
+1 Pause | Pauses | Pausing | Paws
+1 Freeze | Freezes | Freezing
+1 Stall | Stalls | Stalling
+1 Brake | Brakes | Braking
+1 Conclude | Concludes | Concluding
+2 Discontinue | Discontinues | Discontinued
+2 Terminate | Terminates | Terminating
+2 Suspend | Suspends | Suspending
+2 Cancel | Cancels | Cancelling | Canceling
+2 Abandon | Abandons
+2 Give up | Gives up | Giving up
+2 Call off | Calls off
+2 Call it a day | Call it quits
+2 Knock off | Knock it off
+2 Pack up | Pack in | Pack it in
+2 Wrap up | Wrap it up
+2 Pull up | Pull over
+2 Come to a halt | Grind to a halt
+2 Stand still | Standstill
+2 Break off
+2 Shut down | Shutdown
+2 Switch off | Turn off
+2 Cut off | Cut out
+2 Drop | Drop it
+2 Rest | Take a break | Break
+2 Block | Blocks | Blocked
+2 Prevent | Prevents
+2 Hinder | Hinders
+2 Obstruct | Obstructs
+2 Arrest | Arrests
+2 Check | Checks
+2 Curb | Curbs
+2 Stem | Stems
+2 Desist | Cease and desist
+2 Leave off
+2 Hold | Hold it | Hold up | Hold on
+2 Wait | Wait up
+2 Whoa | Woah
+2 Pull the plug
+2 Put an end to | Put a stop to
+2 Interrupt | Interrupts
+2 Abort | Aborts
+2 Scrap | Scrapped
+2 Close | Close down
+3 Refrain | Refrains
+3 Forbear
+3 Belay
+3 Avast
+3 Adjourn | Adjourns
+3 Dissolve
+3 Disband
+3 Shelve | Shelved
+3 Axe | Ax | Axed
+3 Nip in the bud
+3 Stymie | Stymied
+3 Thwart | Thwarted
+3 Quash
+3 Quell
+3 Stanch | Staunch
+3 Dam | Dam up
+3 Plug | Plug up
+3 Stonewall
+3 Down tools
+3 Stand down
+3 Lay off
+3 Leave it
+3 Hit the brakes | Slam on the brakes
+3 Come to rest
+3 Draw up
+3 Rein in | Rein back
+3 Put the brakes on
+3 Wind up | Wind down
+3 Cut short
+3 Ground | Grounded
+3 Peter out
+3 Die down | Die away
+3 Expire
+3 Lapse
+3 Embargo
+3 Veto
+3 Ban
+3 Bar
+6 Surcease :: An old, mostly literary word meaning to stop or an end to something. Shakespeare's Macbeth uses it while worrying about consequences.
+x Stop | Stops | Stopping | Stopped :: That is the word itself. Give another word that means the same.
+x Start | Begin | Go | Continue | Keep going :: The opposite of stopping.

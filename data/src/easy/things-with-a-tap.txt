@@ -1,0 +1,51 @@
+id: things-with-a-tap
+text: Name something that has a tap.
+category: misc
+flavor: Somewhere in the wreck a tap was left running. Not that anyone down here will notice the water bill.
+rules: Anything with a tap (a faucet or spigot) for letting water or another liquid flow out.
+---
+1 Sink | Sinks | Kitchen sink | Kitchen | Sinc | Snik
+1 Bath | Bathtub | Bath tub | Baths | Tub | Barth
+1 Basin | Bathroom basin | Hand basin | Wash basin | Bathroom sink | Vanity | Bathroom | Basen
+1 Shower | Showers | Shower taps | Shwer | Shawer
+1 Laundry tub | Laundry | Laundry sink | Trough | Laundry trough | Wash tub
+1 Garden tap | Outside tap | Garden | Backyard | Garden hose | Hose | Hose tap
+1 Water tank | Rainwater tank | Rain water tank | Tank | Water tanks | Poly tank
+1 Bubbler | Drinking fountain | Water fountain | Bubblers | Drink fountain | Bubbla
+1 Water cooler | Water dispenser | Office water cooler | Water bottle dispenser | Cooler
+1 Urn | Hot water urn | Tea urn | Water urn | Zip | Zip tap | Boiling water tap
+2 Keg | Kegs | Beer keg | Keg tap
+2 Barrel | Barrels | Wine barrel | Cask | Water barrel
+2 Pub | Pubs | Bar | Bars | Beer tap | Taps at a bar | Beer garden
+2 Drinks dispenser | Juice dispenser | Cordial dispenser | Drink dispenser | Slushie machine | Slurpee machine | Soft drink machine | Soda fountain
+2 Esky | Cooler box | Eskies | Drink cooler with tap | Water jug with tap | Water jug
+2 Fridge | Refrigerator | Fridge water | Fridge water dispenser | Water dispenser on fridge
+2 Coffee machine | Coffee urn | Espresso machine
+2 Fire hydrant | Hydrant | Fire hydrants | Standpipe
+2 Toilet | Toilets | Toilet cistern | Cistern | Stopcock | Toilet stop tap
+2 Water meter | Mains water | Water main | Main tap | Water main tap
+2 Hot water system | Hot water tank | Hot water service | Water heater
+2 Washing machine | Washing machines | Dishwasher | Dish washer
+2 Caravan | Caravans | Campervan | Motorhome | RV | Camper
+2 Camping water container | Water container | Jerry can | Water jerry can | Camping tank | Water cube
+2 Wine cask | Cask wine | Goon bag | Wine box | Box wine
+2 Pool | Swimming pool | Spa | Hot tub
+2 School | Schools | Classroom | Science lab | Lab | Laboratory
+2 Hospital | Doctor's surgery | Dentist | Hairdresser | Hair salon | Basin at the hairdresser
+2 Gym | Gyms | Change rooms | Changing room | Locker room
+2 Farm | Farm trough | Stock trough | Water trough | Dam pump | Windmill tank
+2 Boiler | Boilers
+2 Maple tree | Maple trees | Rubber tree | Rubber trees | Maple syrup
+2 Shop | Supermarket | Cafe | Café | Restaurant
+2 Bunsen burner | Gas tap | Gas taps | Gas bottle
+2 Radiator | Radiators | Central heating
+3 Fish tank | Aquarium | Drain tap | Water butt
+3 Car radiator | Radiator drain | Drain cock
+3 Fermenter | Home brew | Home brew kit | Kombucha jar
+3 Milk dispenser | Milk vat | Dairy vat
+3 Petrol tank | Fuel tank | Fuel tap | Motorbike fuel tap
+3 Ship | Boat | Boat tank | Bilge
+3 Train carriage | Plane toilet | Airplane bathroom
+6 Samovar | Samovars :: A Russian samovar is a tall metal urn that keeps water hot for tea and pours it from a little tap near the bottom.
+2~ Tap shoes | Tap dancing shoes | Tap dance shoes :: A very different kind of tap, but those shoes really do have taps on them, so fair enough.
+x Light switch | Doorbell :: You press or flick that, but no water comes out.

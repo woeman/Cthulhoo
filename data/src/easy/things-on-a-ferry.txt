@@ -1,0 +1,66 @@
+id: things-on-a-ferry
+text: Name something you might see on a ferry.
+category: misc
+flavor: All aboard for the harbour crossing. Keep your hands inside the rails; things below like to reach up.
+rules: Anything you would commonly see on or aboard a passenger or car ferry, including its parts, crew and passengers.
+---
+1 Seats | Seat | Benches | Bench | Seating
+1 Life jacket | Life jackets | Life vest | Lifejacket | PFD | Life jaket
+1 Captain | Skipper | Master | Ferry master | Captin
+1 Deck | Decks | Top deck | Open deck
+1 Passengers | People | Commuters | Pasengers | Passenger
+1 Windows | Window | Windos
+1 Railings | Rail | Handrail | Railing | Rails
+1 Ropes | Rope | Mooring lines | Lines
+1 Lifebuoy | Life ring | Life buoy | Lifesaver ring | Life preserver | Lifebouy
+1 Engine | Engines | Motor
+2 Deckhand | Crew | Sailor | Ferry crew | Deck hand
+2 Cars | Vehicles | Car deck | Trucks
+2 Bridge | Wheelhouse | Helm | Steering wheel
+2 Gangway | Ramp | Gangplank | Boarding ramp
+2 Cafe | Kiosk | Snack bar | Canteen | Coffee
+2 Toilet | Toilets | Bathroom | Heads
+2 Bikes | Bicycles | Bike rack
+2 Seagulls | Gulls | Birds | Pelicans | Seagull
+2 Waves | Water | Spray | Sea spray | Sea
+2 Wake
+2 Views | View | Scenery | City skyline
+2 Opera House | Sydney Opera House
+2 Harbour Bridge | Sydney Harbour Bridge
+2 Horn | Foghorn | Ship's horn
+2 Anchor | Anchors
+2 Flag | Flags
+2 Lifeboat | Life raft | Liferaft | Lifeboats
+2 Timetable | Map | Route map
+2 Ticket | Opal card | Card reader | Myki | Fare | Tickets
+2 Safety signs | Signs | Exit signs | Safety instructions | Safety card
+2 Emergency exit | Exits | Exit
+2 Luggage | Bags | Suitcases
+2 Fire extinguisher
+2 Propeller | Propellers | Prop
+2 Hull
+2 Bow | Front | Stern | Back
+2 Cabin | Cabins | Saloon
+2 Tourists | Tourist
+2 Wharf | Jetty | Pier | Dock | Ferry wharf
+3 Radar | Radio | GPS
+3 Wind | Fresh air | Breeze
+3 Dolphins | Whales | Fish | Dolphin
+3 Kids | Families | Children
+3 Bins | Rubbish bins | Bin
+3 Stairs | Steps | Ladder
+3 Fenders | Bumpers | Tyres
+3 Funnel | Smokestack | Chimney
+3 Mast | Antenna | Aerial
+3 Portholes | Porthole
+3 Lights | Navigation lights | Spotlight
+3 Loudspeaker | PA system | Announcements | Speakers
+3 Seasickness | Seasick | Sick bag | Motion sickness
+4 Dogs | Pets
+4 Prams | Pram space | Wheelchair space | Wheelchair
+4 Bollard | Cleat | Mooring bollard
+4 Vending machine
+4 Manly ferry | Freshwater | Rivercat | Jetcat | First Fleet ferry
+4 Sunglasses | Hats | Sunscreen
+6 Davit | Davits :: A small crane on a ship's side used to swing the lifeboats out and lower them into the water.
+x Train | Bus | Plane | Tram :: That's the wrong kind of transport for the harbour!

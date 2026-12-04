@@ -1,0 +1,97 @@
+id: famous-germans
+text: Name a famous German person.
+category: culture
+flavor: A cuckoo clock ticks on in a sunken cabin, and a pretzel floats past. Someone from Germany left these behind.
+rules: Any famous real person who was born in Germany or held German nationality, from any time and any field.
+---
+1 Albert Einstein | Einstein | Albert Einstien | Einstien
+1 Ludwig van Beethoven | Beethoven | Bethoven | Beethovan | Ludwig Beethoven
+1 Johann Sebastian Bach | Bach | JS Bach | J.S. Bach
+1 Angela Merkel | Merkel | Angela Merkle
+1 Michael Schumacher | Schumacher | Michael Schumaker | Schumi
+1 Brothers Grimm | The Brothers Grimm | Grimm Brothers | Jacob Grimm | Wilhelm Grimm | Grimm
+1 Heidi Klum | Heidi Klum model | Heidi Klumm
+1 Martin Luther | Luther
+1 Karl Marx | Marx
+1 Steffi Graf | Steffi Graff | Stephanie Graf
+2 Boris Becker | Becker
+2 Sebastian Vettel | Vettel | Seb Vettel
+2 Johannes Gutenberg | Gutenberg | Guttenberg
+2 Johann Wolfgang von Goethe | Goethe | Gothe
+2 Friedrich Nietzsche | Nietzsche | Nietzche | Neitzsche
+2 Immanuel Kant | Kant
+2 Karl Benz | Carl Benz | Benz
+2 Gottlieb Daimler | Daimler
+2 Rudolf Diesel | Diesel
+2 Ferdinand Porsche | Porsche
+2 Wilhelm Röntgen | Wilhelm Roentgen | Röntgen | Roentgen
+2 Max Planck | Planck
+2 Carl Friedrich Gauss | Gauss | Gauß
+2 Johannes Kepler | Kepler
+2 Johannes Brahms | Brahms
+2 Richard Wagner | Wagner
+2 George Frideric Handel | Handel | Georg Friedrich Händel | Händel
+2 Otto von Bismarck | Bismarck
+2 Kaiser Wilhelm II | Kaiser Wilhelm | Wilhelm II
+2 Frederick the Great | Friedrich der Grosse | Frederick II of Prussia
+2 Anne Frank | Anne Frank diary
+2 Franz Beckenbauer | Beckenbauer | Der Kaiser
+2 Jürgen Klopp | Jurgen Klopp | Klopp
+2 Karl Lagerfeld | Lagerfeld
+2 Adi Dassler | Adolf Dassler | Dassler
+2 Hans Zimmer | Zimmer
+2 Claudia Schiffer | Schiffer
+2 Albrecht Dürer | Albrecht Durer | Dürer | Durer
+2 Levi Strauss | Levi Strauss jeans
+3 Rudolf Dassler | Rudi Dassler
+3 Robert Bosch | Bosch
+3 Hugo Boss
+3 Wernher von Braun | Von Braun
+3 Alexander von Humboldt | Humboldt
+3 Heinrich Hertz | Hertz
+3 Daniel Gabriel Fahrenheit | Fahrenheit
+3 Werner Heisenberg | Heisenberg
+3 Robert Koch | Koch
+3 Emmy Noether | Noether
+3+ William Herschel | Caroline Herschel
+3 Ludwig Leichhardt | Leichhardt
+3 Ferdinand von Mueller | Baron von Mueller
+3+ Robert Schumann / Schumann | Clara Schumann | Felix Mendelssohn / Mendelssohn
+3 Georg Ohm | Ohm
+3 Gottfried Leibniz | Leibniz
+3+ Georg Hegel / Hegel | Friedrich Engels / Engels
+3 Konrad Adenauer | Adenauer
+3 Willy Brandt | Brandt
+3+ Helmut Kohl / Kohl | Helmut Schmidt
+3 Olaf Scholz | Scholz
+3 Friedrich Merz | Merz
+3 Pope Benedict XVI | Joseph Ratzinger | Ratzinger | Pope Benedict
+3+ Gerd Müller / Gerd Muller | Thomas Müller / Thomas Muller
+3 Lothar Matthäus | Lothar Matthaus | Matthäus
+3 Jürgen Klinsmann | Jurgen Klinsmann | Klinsmann
+3 Miroslav Klose | Klose
+3+ Manuel Neuer / Neuer | Oliver Kahn / Kahn
+3+ Toni Kroos / Kroos | Mesut Özil / Mesut Ozil / Özil
+3+ Bastian Schweinsteiger / Schweinsteiger | Philipp Lahm / Lahm
+3+ Michael Ballack / Ballack | Joachim Löw / Jogi Löw / Joachim Low
+3 Dirk Nowitzki | Nowitzki
+3+ Alexander Zverev / Zverev | Angelique Kerber / Kerber
+3 Katarina Witt | Witt
+3+ Nico Rosberg / Rosberg | Ralf Schumacher | Mick Schumacher
+3 Bernhard Langer | Langer
+3 Marlene Dietrich | Dietrich
+3+ Diane Kruger | Daniel Brühl / Daniel Bruhl
+3+ Werner Herzog | Wim Wenders | Fritz Lang
+3+ Roland Emmerich | Wolfgang Petersen
+3+ Michael Ende | Erich Kästner / Erich Kastner | Cornelia Funke
+3+ Hermann Hesse | Thomas Mann | Günter Grass / Gunter Grass | Bertolt Brecht / Brecht
+3 Heinrich Hoffmann | Struwwelpeter
+3+ Hans Holbein / Holbein | Gerhard Richter
+3+ Dietrich Bonhoeffer / Bonhoeffer | Sophie Scholl
+3 Henry Kissinger | Kissinger
+3 Adolf Hitler | Hitler
+3 Nena
+3+ Heino | Udo Lindenberg
+6 Melitta Bentz :: The Dresden housewife who invented the paper coffee filter in 1908, using blotting paper from her son's school exercise book.
+x Mozart | Wolfgang Amadeus Mozart | Sigmund Freud | Freud | Arnold Schwarzenegger | Johann Strauss | Gustav Klimt :: Austrian, not German.
+x Vincent van Gogh | Van Gogh | Rembrandt :: Dutch, not German.

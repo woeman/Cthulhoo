@@ -1,0 +1,64 @@
+id: sports-with-animals
+text: Name a sport or competition that involves animals.
+category: sport
+flavor: Hoofbeats echo through the dark water, and something with a saddle gallops just out of sight.
+rules: Any sport, race or competition in which people ride, drive, handle or compete alongside animals.
+---
+1 Horse racing | Horseracing | Horse races | The races | Racing | Thoroughbred racing | Horse racin
+1 Show jumping | Showjumping | Show-jumping | Jumping
+1 Dressage | Dressag | Dressarge
+1 Polo | Horse polo | Pollo
+1 Rodeo | Rodeos | Rodio
+1 Greyhound racing | Greyhounds | Dog racing | The dogs | Grayhound racing
+1 Harness racing | Trotting | The trots | Pacing | Sulky racing | Harness
+1 Dog sled racing | Sled dog racing | Dog sledding | Mushing | Husky racing | Sled racing | Iditarod
+1 Equestrian | Horse riding | Horseriding | Riding | Equestrianism
+2 Eventing | Three-day eventing | Three day event | Horse trials | Cross-country riding
+2 Camel racing | Camel races | Camel race
+2 Pigeon racing | Pigeon races | Racing pigeons
+2 Falconry | Hawking
+2 Sheepdog trials | Sheep dog trials | Sheepdog trial | Working dog trials
+2 Bull riding | Bullriding | Bull-riding
+2 Barrel racing | Barrel race
+2 Bronc riding | Bronco riding | Saddle bronc | Bareback riding | Bucking bronco
+2 Calf roping | Roping | Tie-down roping | Team roping | Lassoing
+2 Steer wrestling | Bulldogging
+2 Campdrafting | Camp drafting | Cattle drafting
+2 Polocrosse | Polo crosse
+2 Pony Club | Pony club games | Mounted games | Gymkhana | Gymkhanas
+2 Steeplechase | Jumps racing | Hurdles racing | Point-to-point | Hurdle racing
+2 Endurance riding | Endurance racing | Tom Quilty
+2 Dog agility | Agility | Dog agility trials
+2 Flyball | Fly ball
+2 Dog shows | Dog show | Crufts | Best in Show
+2 Fishing | Sport fishing | Angling | Game fishing | Fishing competition
+2 Sheep shearing | Shearing | Golden Shears | Shearing competition
+2 Jousting | Joust | Tilting
+2 Bullfighting | Bull fighting | Bullfights
+2 Chariot racing | Chariot races
+2 Cutting | Cutting horse | Reining | Team penning
+2 Vaulting | Equestrian vaulting | Horse vaulting
+2 Horseball | Horse ball
+3 Cockroach racing | Cockroach races
+3 Frog jumping | Frog-jumping contest | Jumping frog contest
+3 Snail racing | Snail races
+3 Crab racing | Hermit crab racing | Crab races
+3 Pig racing | Pig races
+3 Ostrich racing | Ostrich races
+3 Elephant polo
+3 Camel polo
+3 Yak racing | Yak polo
+3 Mule racing | Donkey racing | Donkey derby
+3 Chuckwagon racing | Chuckwagon races
+3 Dock diving | Dock jumping | Dog diving
+3+ Canicross | Bikejoring | Scootering with dogs
+3 Horse archery | Mounted archery
+3 Fox hunting | Hunting with hounds
+3 Buzkashi | Kokpar
+3 Pato
+3 Cattle show | Livestock judging | Royal Show judging | Ag show
+3 Pony racing | Picnic races
+3 Duck herding | Herding trials
+6 Skijoring :: A winter sport in which a skier is pulled across the snow by a horse, a dog or even a team of dogs.
+x Horse | Dog | Camel :: That's the animal, not the sport.
+x Pommel horse :: A gymnastics apparatus, not a real animal.

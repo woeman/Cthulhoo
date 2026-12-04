@@ -1,0 +1,64 @@
+id: things-at-a-bus-stop
+text: Name something you might see at a bus stop.
+category: misc
+flavor: The timetable says it's due any minute now. Down here, it's been due any minute for a hundred years.
+rules: Anything you would commonly see at or around a bus stop, including the people and the bus itself.
+---
+1 Bus | Buses | Busses | The bus | School bus
+1 Bench | Seat | Seats | Benches | Bus seat
+1 Shelter | Bus shelter | Roof | Shelters | Shellter
+1 Sign | Bus stop sign | Bus sign | Signpost | Pole | Bus stop pole
+1 Timetable | Bus timetable | Schedule | Time table | Timetables
+1 People | Passengers | Commuters | People waiting | Person | Pasengers
+1 Bin | Rubbish bin | Garbage bin | Trash can | Bins
+1 Ads | Advertisement | Advertising | Billboard | Poster | Posters | Advert | Adverts
+1 Map | Route map | Bus map | Network map | Maps
+1 Kids | School kids | Students | Schoolchildren | Children
+2 Queue | Line | Lining up
+2 Bus number | Route number | Number
+2 Screen | Real-time display | Arrival board | Electronic sign | Next bus display | Digital display | Display
+2 Footpath | Sidewalk | Pavement | Foot path
+2 Kerb | Curb | Gutter
+2 Road | Street | Roads
+2 Traffic | Cars | Car
+2 Graffiti | Tags | Grafitti
+2 Birds | Pigeons | Seagulls | Ibis | Bin chicken | Bird | Pigeon
+2 Rubbish | Litter | Cigarette butts | Wrappers
+2 Streetlight | Street light | Lamp post | Light | Lights | Lamppost
+2 Bus driver | Driver
+2 Ticket | Opal card | Myki | Go card | Travel card | Transport card | Bus ticket | Card
+2 Bus stop number | Stop number | Stop ID | Stop code
+2 Bags | Shopping bags | Backpack | Schoolbag | School bag | Handbag
+2 Phones | Phone | Mobile phone | People on phones
+2 Tree | Trees | Shade
+2 Elderly people | Old people | Seniors | Grandma | Grandpa
+2 Bus lane
+2 Bus zone | Bus zone sign | Yellow line | No stopping sign | No stopping
+3 Rain | Puddle | Puddles | Water
+3 Chewing gum | Gum
+3 Glass | Glass panels | Perspex | Window | Windows
+3 Tactile tiles | Tactile paving | Bumpy tiles | Yellow tiles | Yellow bumps
+3 Umbrella | Umbrellas
+3 Pram | Stroller | Pusher | Baby
+3 Wheelchair | Ramp | Wheelchair ramp
+3 Dog | Dogs
+3 Bike | Bike rack | Bicycle | Bikes
+3 Scooter | Scooters
+3 CCTV | Security camera | Camera
+3 Pedestrian crossing | Crossing | Traffic lights | Zebra crossing
+3 Shopping trolley | Trolley
+3 Workers | Office workers | Tradies
+3 Tourists
+4 Spider webs | Spiders | Cobwebs | Spider
+4 Help point | Emergency button | Intercom
+4 Newspaper | Free newspaper | Paper
+4 Coins | Change
+4 Phone charger | USB charger | Charging port
+4 Water bubbler | Drinking fountain | Bubbler
+4 Lost property | Lost umbrella | Lost glove | Lost hat
+4 Postbox | Letterbox | Mailbox
+4 Phone box | Phone booth | Payphone
+4 Headphones | Earphones | Music
+4 Coffee cup | Takeaway cup | Snacks
+6 Bus bulb | Bus boarder :: A section of kerb pushed out into the road so buses can stop without pulling over to the side.
+x Train | Plane | Ferry | Aeroplane :: Wrong stop! You'll need a station, airport or wharf for that.

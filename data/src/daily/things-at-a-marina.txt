@@ -1,0 +1,76 @@
+id: things-at-a-marina
+text: Name something you would see at a marina.
+category: geography
+flavor: Masts tick against each other in the night breeze. One berth at the end is always empty, and always wet.
+rules: Any boat, structure, piece of gear, job, animal or business you might find at a marina or boat harbour.
+---
+1 Boats | Boat | Boats moored | Bote
+1 Yacht | Yachts | Sailing yacht | Superyacht | Super yacht | Motor yacht | Yot
+1 Jetty | Jetties | Wharf | Wharves | Pier | Piers | Pontoon | Pontoons | Dock | Docks | Jety
+1 Seagulls | Seagull | Gulls | Gull | Silver gull | Seagul
+1 Masts | Mast | Sails | Sail | Rigging
+1 Water | Sea | Harbour | Harbor | Waves
+1 Rope | Ropes | Mooring line | Mooring lines | Lines | Dock line
+1 Anchor | Anchors | Ankor
+1 Fishing boat | Fishing boats | Trawler | Trawlers | Fishing charter | Charter boat
+1 Speedboat | Speed boat | Powerboat | Motorboat | Motor boat | Runabout | Tinnie | Tinny | Dinghy | Tender
+2 Catamaran | Catamarans | Cat | Trimaran
+2 Jet ski | Jetski | Jet skis | Personal watercraft | PWC | Wave runner | Waverunner
+2 Kayak | Kayaks | Canoe | Canoes | Paddleboard | Paddle board | SUP | Stand up paddleboard
+2 Ferry | Ferries | Water taxi | Water taxis | Ferry terminal
+2 Cruiser | Cabin cruiser | Houseboat | Houseboats | Launch
+2 Berth | Berths | Marina berth | Slip | Slips | Mooring | Moorings | Mooring buoy | Swing mooring
+2 Bollard | Bollards | Cleat | Cleats | Bitt | Bitts
+2 Buoy | Buoys | Marker buoy | Channel marker | Channel markers | Navigation marker
+2 Fender | Fenders | Boat fender | Bumper | Bumpers
+2 Lifebuoy | Life buoy | Life ring | Lifering | Life preserver | Lifesaver ring
+2 Life jacket | Life jackets | Lifejacket | Life vest | PFD
+2 Boat ramp | Ramp | Slipway | Launching ramp | Boat trailer | Trailer
+2 Fuel dock | Fuel pump | Fuel bowser | Petrol pump
+2 Boat shed | Boatshed | Boat sheds | Dry stack | Boat storage | Boathouse
+2 Crane | Travel lift | Boat lift | Hoist | Forklift
+2 Dry dock | Hardstand | Boatyard | Boat yard | Shipyard
+2 Pelicans | Pelican | Cormorant | Cormorants | Shag | Shags
+2 Fish | Mullet | Bream | Fishes | Baitfish | Stingray | Stingrays
+2 Fishermen | Fisherman | Fishers | People fishing | Fishing rods | Fishing rod | Fishing line
+2 Bait shop | Bait | Tackle shop | Bait and tackle
+2 Sailors | Sailor | Skipper | Captain | Deckhand | Crew | Boaties | Boatie
+2 Marina office | Harbour master | Harbourmaster | Dockmaster | Marina manager
+2 Yacht club | Sailing club | Boat club | Clubhouse
+2 Restaurant | Restaurants | Cafe | Café | Cafes | Seafood restaurant | Fish and chip shop | Fish and chips
+2 Chandlery | Ship chandler | Chandler | Marine shop | Boat shop | Marine store
+2 Mechanic | Marine mechanic | Shipwright | Boat builder | Rigger | Sailmaker
+2 Outboard motor | Outboard | Outboards | Engine | Inboard
+2 Propeller | Propellers | Prop
+2 Flags | Flag | Burgee | Pennant | Ensign
+2 Seaweed | Barnacles | Barnacle | Algae | Oysters | Mussels
+2 Lights | Lighthouse | Navigation lights | Beacon | Leading lights
+2 Breakwater | Breakwaters | Sea wall | Seawall | Rock wall | Groyne
+2 Boardwalk | Promenade | Walkway | Gangway | Gangplank | Brow
+2 Wind | Breeze | Wind vane | Windsock | Weather station
+2 Showers | Toilets | Amenities | Laundry
+2 Parking | Car park | Carpark | Trailer parking
+2 Sunset | Tourists | Families | Dog walkers | Joggers
+2 Hose | Hoses | Wash down | Fresh water tap | Water tap
+2 Power pedestal | Shore power | Power outlet | Electricity box
+2 Ice | Ice machine | Ice box | Esky | Cooler
+3 Dolphins | Dolphin | Seals | Seal | Sea lion | Sea lions
+3 Jellyfish | Bluebottle | Bluebottles
+3 Kingfisher | Heron | Egret | Terns | Tern
+3 Wakeboard | Water skis | Water skiing | Ski boat | Wakeboarding
+3 Sailing school | Learn to sail | Sailing lessons | Optimists | Opti dinghies
+3 Regatta | Race | Sailing race | Twilight race
+3 Dinghy rack | Kayak rack | Boat racks
+3 Pump-out station | Pump out | Sewage pump-out | Bilge pump
+3 Wave attenuator | Floating breakwater
+3 Boat name | Boat names | Hull | Hulls | Keel | Rudder | Tiller | Bow | Stern | Deck | Cabin
+3 Antifouling | Antifouling paint | Hull cleaning | Boat cleaning
+3 Tarpaulin | Boat cover | Covers | Canopy | Bimini
+3 Radar | GPS | Radio | VHF radio | Antenna | Satellite dome
+3 Gas bottles | LPG
+3 Security gate | Gate | Locked gate | Security
+3 Customs | Border Force | Water police | Coast guard | Coastguard | Marine rescue
+3 Fish cleaning table | Fish cleaning station | Filleting table
+2 Pilings | Piling | Piles | Pylons
+6 Fairlead | Fairleads :: A smooth ring or hook on a boat's edge that guides a mooring rope cleanly off the deck so it does not rub through.
+3 Seaplane | Sea plane | Floatplane

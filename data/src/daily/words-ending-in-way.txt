@@ -1,0 +1,91 @@
+id: words-ending-in-way
+text: Name a word or phrase that ends in "way".
+category: language
+flavor: Every road leads somewhere. The one down here only leads further down.
+rules: Any English word, place or common phrase whose last part is "way", written as one word or two.
+---
+1 Highway | High way | Hiway | Higway
+1 Freeway | Free way
+1 Motorway | Motor way
+1 Railway | Rail way | Railways
+1 Subway | Sub way
+1 Driveway | Drive way | Drivway
+1 Doorway | Door way
+1 Hallway | Hall way
+1 Runway | Run way
+1 Anyway | Any way | Anyways
+1 Away
+1 Walkway | Walk way
+2 Gateway | Gate way
+2 Pathway | Path way
+2 Waterway | Water way | Waterways
+2 Airway | Airways | Air way
+2 Expressway | Express way
+2 Causeway | Cause way
+2 Stairway | Stair way | Stairway to heaven
+2 Archway | Arch way
+2 Alleyway | Alley way
+2 Fairway | Fair way
+2 Halfway | Half way
+2 Underway | Under way
+2 Midway | Mid way
+2 Breakaway | Break away
+2 Getaway | Get away
+2 Giveaway | Give away
+2 Takeaway | Take away
+2 Throwaway | Throw away
+2 Hideaway | Hide away
+2 Runaway
+2 Castaway | Cast away
+2 Stowaway | Stow away
+2 Faraway | Far away
+2 Straightaway | Straight away | Straight-away
+2 Milky Way | Milkyway
+2 Norway
+2 Broadway
+2 Speedway
+2 No way
+2 One way | One-way
+2 Give way
+2 By the way | BTW
+2 Clearway
+3 Right away
+3 Tollway | Toll way
+3 Busway | Bus way
+3 Cycleway | Cycle way
+3 Parkway | Park way
+3 Tramway | Tram way
+3 Skyway | Sky way
+3 Gangway | Gang way
+3 Passageway | Passage way
+3 Entryway | Entry way
+3 Roadway | Road way
+3 Headway | Head way
+3 Leeway | Lee way
+3 Two-way | Two way
+3 Either way
+3 Make way
+3 This way | That way
+3 Hemingway
+3 Superhighway | Information superhighway
+4 Carriageway | Dual carriageway
+4 Seaway | Sea way
+4 Spillway | Spill way
+4 Slipway | Slip way
+4 Footway | Foot way
+4 Byway | Byways | Highways and byways
+4 Thruway | Throughway
+4 Cutaway | Cut away
+4 Layaway | Lay away
+4 Tearaway | Tear away
+4 Flyaway | Fly away
+4 Steinway
+4 Galway
+4 Hathaway
+4 Safeway
+5 Fenway | Fenway Park
+5 Callaway
+5 Fadeaway
+6 Galloway :: A region of south-west Scotland that gave its name to a hardy breed of belted black-and-white cattle.
+x Way | Ways :: That is just the ending on its own. Put something in front!
+x Wayward | Waylay | Wayside | Wayfarer | Waypoint :: Those start with "way"; we want words that end with it.

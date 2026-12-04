@@ -1,0 +1,76 @@
+id: words-for-thin
+text: Name a word that means "thin".
+category: language
+flavor: Some deep fish are barely there: a ribbon of silver, a sliver of glass. Blink and you miss them.
+rules: Any adjective for thin, whether a thin person or animal, or a thin thing like a slice, a line, a wire or a sheet of paper.
+---
+1 Skinny | Skinney | Skiny
+1 Slim | Slimm
+1 Slender | Slendor
+1 Lean | Leen
+1 Narrow | Narow
+1 Lanky | Lankey
+1 Scrawny | Scrawney | Scrawnie
+1 Bony | Boney
+1 Slight
+2 Fine
+2 Skeletal
+2 Gaunt
+2 Svelte | Svelt
+2 Willowy
+2 Wiry
+2 Spindly
+2 Twiggy
+2 Gangly | Gangling
+2 Rangy
+2 Petite
+2 Trim
+2 Sleek
+2 Underweight
+2 Emaciated
+2 Wafer-thin | Wafer thin
+2 Paper-thin | Paper thin
+2 Pencil-thin | Pencil thin
+2 Razor-thin | Razor thin
+2 Wispy
+2 Flimsy
+2 Sheer
+2 Delicate
+2 Threadlike | Thready
+2 Stringy
+2 Weedy
+2 Puny
+2 Watery
+2 Runny
+2 Sparse
+2 Meagre | Meager
+2 Stick-thin | Stick thin | Thin as a rake | Like a stick
+3 Lissom | Lissome
+3 Sylphlike | Sylph-like
+3 Attenuated
+3 Etiolated
+3 Spare
+3 Reedy
+3 Rawboned
+3 Hollow-cheeked
+3 Pinched
+3 Haggard
+3 Lank
+3 Peaky
+3 Undernourished
+3 Waiflike | Waif-like
+3 Wasp-waisted
+3 Slinky
+3 Streamlined
+3 Diaphanous
+3 Gossamer
+3 Filmy
+3 Gauzy
+3 Translucent
+3 Dilute | Diluted
+3 Tenuous
+3 Insubstantial
+3 Shrunken
+6 Gracile :: A scientists' word for slender and lightly built, used for early human ancestors with fine bones, the opposite of robust.
+x Thin | Thinner | Thinnest :: That is the word itself. Give another word that means the same.
+x Fat | Thick | Wide | Chubby | Plump :: The opposite of thin.

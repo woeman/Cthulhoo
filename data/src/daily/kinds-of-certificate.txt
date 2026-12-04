@@ -1,0 +1,74 @@
+id: kinds-of-certificate
+text: Name a kind of certificate.
+category: misc
+flavor: Signed, sealed and stamped in squid ink. The deep keeps careful records of everyone who arrives.
+rules: Any kind of certificate, official or otherwise, from school awards to legal papers and course completions.
+---
+1 Birth certificate | Birth cert | Birth certificat
+1 Marriage certificate | Wedding certificate | Marriage cert
+1 Gift certificate | Gift voucher | Gift card | Voucher
+1 Medical certificate | Doctor's certificate | Sick note | Doctor's note | Med cert | Doctors certificate
+1 Merit certificate | Merit award | Merit | Award certificate | Class award | Merit cert
+1 Participation certificate | Certificate of participation | Participation award
+1 Graduation certificate | Degree | Degree certificate | Testamur
+1 Diploma | Diplomas
+1 Swimming certificate | Swim certificate | Learn to swim certificate | Swimming award
+1 First aid certificate | First aid cert | CPR certificate | First aid
+2 Death certificate
+2 Citizenship certificate | Certificate of citizenship
+2 Principal's award | Principal's certificate | Principals award
+2 Certificate of achievement | Achievement certificate | Achievement award
+2 Certificate of excellence | Excellence award
+2 Certificate of appreciation | Thank you certificate | Appreciation certificate
+2 Attendance certificate | Perfect attendance | Certificate of attendance | Attendance award
+2 Higher School Certificate | HSC
+2 Trade certificate | TAFE certificate | Certificate III | Certificate IV | Cert III | Cert IV | Cert 3 | Cert 4 | Certificate II
+2 Certificate of authenticity | COA
+2 Pink slip | Roadworthy | Roadworthy certificate | Safety certificate | Safety check | RWC
+2 Certificate of completion | Completion certificate | Course certificate | Online course certificate
+3 VCE | Victorian Certificate of Education
+3 Leaving Certificate | Leaving cert
+3 School Certificate | Year 10 certificate | RoSA | Record of School Achievement
+3 GCSE | GCSEs | A levels | A-levels
+3 Working with children check | WWCC | Police check | Police certificate | Police clearance
+3 Warranty certificate | Guarantee | Guarantee certificate
+3 Share certificate | Stock certificate
+3 Vaccination certificate | Vaccine certificate | Immunisation certificate | Immunisation history statement | Yellow fever certificate
+3 Adoption certificate
+3 Registration certificate | Certificate of registration | Rego papers | Rego certificate
+3 Pedigree certificate | Pedigree papers | Pedigree
+3 SSL certificate | Security certificate | Digital certificate | TLS certificate
+3 Teaching certificate | Teaching qualification | Teacher registration
+3 Bronze Medallion | Surf lifesaving certificate | Lifeguard certificate
+3 Dive certificate | PADI | Scuba certificate | Open water certificate
+3 Music exam certificate | AMEB | AMEB certificate | Music grade certificate
+3 High distinction | Distinction | Credit | Maths competition certificate
+3 Reading challenge certificate | Premier's Reading Challenge | Reading certificate
+3 Sports certificate | Sport award | Carnival certificate | Age champion
+3 Title deed | Certificate of title | Deed
+3 Baptism certificate | Christening certificate | Baptismal certificate
+3 Training certificate | Induction certificate
+3 Bronze award | Silver award | Gold award
+3 Duke of Edinburgh Award | Duke of Ed
+3 Food safety certificate | Food handling certificate | Food handler certificate
+4 QCE | WACE | SACE | TCE
+4 Certificate of deposit | Term deposit certificate
+4 Occupation certificate | Certificate of occupancy | Occupancy certificate
+4 Compliance certificate | Electrical certificate | Gas certificate | Electrical safety certificate
+4 Divorce certificate | Divorce papers
+4 Change of name certificate | Name change certificate
+4 Organic certificate | Organic certification
+4 Halal certificate | Kosher certificate
+4 Coaching certificate | Coaching accreditation | Referee certificate
+4 Responsible service of alcohol | RSA | RSA certificate
+4 White card | Construction induction card
+4 Black belt certificate | Belt certificate | Karate grading certificate | Grading certificate
+4 Certificate of incorporation | Business registration certificate
+4 Fit-to-fly certificate | Medical clearance | Fitness certificate
+4 Pen licence | Pen license
+5 Statement of attainment
+5 Certificate of currency
+5 Certificate of origin
+5 Long service certificate
+6 Blue slip | Blue-slip :: In NSW, the inspection certificate a vehicle needs before it is registered for the first time; pink slips cover the yearly renewals.
+x Certificate | Cert | Certified :: That's the word itself. What kind of certificate?

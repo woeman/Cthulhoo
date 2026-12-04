@@ -1,0 +1,70 @@
+id: words-ending-in-ware
+text: Name a word that ends in "ware".
+category: language
+flavor: Plates, pots and programs, all for sale. The deep keeps its own crockery, and it's all chipped.
+rules: Any English word or common name whose last part is spelt "ware", written as one word or two.
+---
+1 Software | Soft ware | Softwear | Sofware
+1 Hardware | Hard ware | Hardwear | Hardware store
+1 Silverware | Silver ware | Silverwear
+1 Kitchenware | Kitchen ware | Kitchenwear
+1 Glassware | Glass ware | Glasswear
+1 Tableware | Table ware | Tablewear
+1 Cookware | Cook ware | Cookwear
+1 Tupperware | Tupper ware | Tupperwear | Tuperware
+1 Aware | Awear
+1 Beware | Bewear
+2 Unaware
+2 Earthenware | Earthen ware | Earthernware
+2 Stoneware | Stone ware
+2 Malware | Mal ware
+2 Spyware | Spy ware
+2 Firmware | Firm ware
+2 Freeware | Free ware
+2 Shareware | Share ware
+2 Ransomware | Ransom ware
+2 Dinnerware | Dinner ware
+2 Bakeware | Bake ware
+2 Ovenware | Oven ware
+2 Homewares | Homeware | Home wares
+2 Housewares | Houseware
+2 Chinaware | China ware
+2 Flatware | Flat ware
+2 Adware | Ad ware
+2 Delaware
+2 Plasticware | Plastic ware
+2 Drinkware | Drink ware
+2 Dishware | Dish ware
+3 Middleware
+3 Bloatware
+3 Vaporware | Vapourware
+3 Courseware
+3 Groupware
+3 Ironware | Iron ware
+3 Tinware | Tin ware
+3 Enamelware | Enamel ware
+3 Copperware | Copper ware
+3 Metalware | Metal ware
+3 Woodenware | Wooden ware | Woodware
+4 Pewterware | Pewter ware
+4 Brassware | Brass ware
+4 Giftware | Gift ware
+4 Partyware | Party ware
+4 Barware | Bar ware
+4 Serveware | Serving ware
+4 Stemware | Stem ware
+4 Delftware | Delft ware
+4 Lacquerware | Lacquer ware
+4 Scareware
+5 Lustreware | Lusterware
+5 Creamware
+5 Agateware
+5 Basketware
+5 Hollowware | Holloware
+5 Wetware
+5 Nagware
+5 Abandonware
+6 Jasperware | Jasper ware :: Wedgwood's famous unglazed pottery, usually pale blue with raised white figures, first made in the 1770s.
+x Ware | Wares :: That is just the ending on its own. Put something in front!
+x Sportswear | Swimwear | Footwear | Underwear | Knitwear | Menswear | Outerwear | Eyewear | Activewear :: Those end in "wear", not "ware".
+x Warehouse | Wareroom :: Those start with "ware"; we want words that end with it.

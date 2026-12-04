@@ -1,0 +1,69 @@
+id: kinds-of-worker
+text: Name a kind of worker, by how they are employed (like casual or full-time).
+category: misc
+flavor: Clock in, clock out. The deep's graveyard shift never ends, and it pays in pearls.
+rules: Any word for a kind of worker or employment arrangement: hours, contracts, pay, where or how they work.
+---
+1 Casual | Casual worker | Casual employee | Casuals | Casual staff
+1 Part-time | Part-timer | Part time worker | Part-time worker | Part timer | Part time
+1 Full-time | Full-timer | Full time worker | Full-time worker | Full timer | Full time
+1 Volunteer | Volunteers | Unpaid worker | Volunteering
+1 Intern | Interns | Internship
+1 Apprentice | Apprentices | Apprenticeship | Apprentiship
+1 Freelancer | Freelance | Freelancers | Freelancing
+1 Temp | Temporary worker | Temp worker | Temporary staff | Temps | Temporary
+1 Contractor | Contractors | Independent contractor | Contract worker
+1 Trainee | Trainees | Traineeship
+2 Self-employed | Self employed | Business owner | Own boss | Your own boss
+2 Sole trader | Sole traders
+2 Subcontractor | Subbie | Subby | Sub-contractor
+2 Shift worker | Shift workers | Night shift worker | Night worker | Shiftworker
+2 Remote worker | Work from home | WFH | Home worker | Telecommuter | Teleworker | Working from home
+2 Seasonal worker | Seasonal workers | Seasonal
+2 Permanent | Permanent staff | Permanent employee | Perm | Permanent worker
+2 Fixed-term | Fixed term contract | Fixed-term contract | Fixed term
+2 Graduate | Grad | Graduate employee | Grad program | Graduate program
+2 Gig worker | Gig economy | Gig economy worker
+2 Blue-collar worker | Blue collar | Blue-collar
+2 White-collar worker | White collar | White-collar
+2 Office worker | Office workers | Desk worker
+2 Tradie | Tradesperson | Tradesman | Tradeswoman | Tradies
+2 Labourer | Manual worker | Manual labourer | Laborer
+2 Essential worker | Key worker | Frontline worker | Essential workers
+2 Employee | Staff member | Staff | Employees
+2 Workaholic | Workaholics
+3 Skilled worker | Unskilled worker | Semi-skilled worker | Skilled | Unskilled
+3 Migrant worker | Guest worker | Foreign worker
+3 Working holiday maker | Backpacker | Working holiday
+3 Manager | Supervisor | Team leader | Line manager
+3 Executive | Exec | Senior executive
+3 Agency worker | Labour hire worker | Agency temp | Labour hire
+3 On call | On-call worker | On-call
+3 Salaried | Salaried worker | Salaried employee | On a salary
+3 Hourly worker | Hourly paid | Paid by the hour
+3 Wage earner | Wage worker
+3 Nine-to-five | 9 to 5 worker | Nine to fiver | 9-to-5
+3 FIFO worker | Fly-in fly-out | FIFO | DIDO | Fly in fly out
+3 Hard worker | Hardworking | Hard-working
+3 Side hustler | Side hustle | Second job | Moonlighter | Moonlighting
+3 Digital nomad | Digital nomads
+3 Junior | Senior | Junior staff | Senior staff
+3 Work experience student | Work experience | Work placement | Work experience kid
+3 Consultant | Consultants
+3 Worker bee | Worker ant | Worker bees | Worker ants
+4 Pink-collar worker | Pink collar
+4 Day labourer | Day worker | Day labor
+4 Piece worker | Pieceworker | Piecework
+4 Job sharer | Job share | Job sharing
+4 Union member | Unionist | Trade unionist
+4 Probationary | On probation | Probation
+4 Cadet | Cadetship
+4 Locum | Locum doctor
+4 Relief worker | Relief staff | Fill-in
+5 Green-collar worker | Green collar
+5 Sessional | Sessional staff
+5 Zero-hours | Zero-hours contract | Zero hours worker
+5 Outworker | Outworkers
+6 Journeyman | Journeyman tradesman :: A trained tradesperson who has finished an apprenticeship but isn't yet a master; from the French "journée", a day's work.
+3~ Social worker | Youth worker | Aid worker | Factory worker | Construction worker | Farm worker | Council worker | Health worker | Care worker | Steel worker :: That's more a job than a way of being employed, but it's a worker all right.
+x Employer | Customer | Client | Shareholder :: They pay for the work rather than doing it.

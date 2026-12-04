@@ -1,0 +1,67 @@
+id: words-starting-with-sea
+text: Name a word that starts with "sea".
+category: language
+flavor: The deep has a word for everything, and most of its favourite words begin the same three letters.
+rules: Any real English word or common compound that begins with the letters s-e-a, such as seashell or season.
+---
+1 Seahorse | Sea horse | Seahorses | Sea-horse | Seahorce
+1 Seaweed | Sea weed | Seaweeds | Seawead
+1 Seashell | Sea shell | Seashells | Sea shells | Seashel
+1 Seagull | Sea gull | Seagulls | Seagul
+1 Seal | Seals | Sealant | Sealed | Sealing | Seal ring
+1 Season | Seasons | Seasonal | Seasoned | Seasoning | Seson | Seasen
+1 Seat | Seats | Seatbelt | Seat belt | Seatbelts | Seated
+1 Search | Searches | Searching | Searched | Searcher | Serch
+1 Seaside | Sea side | Seasides
+1 Seafood | Sea food | Seafoods
+2 Seasick | Sea sick | Seasickness | Sea sickness
+2 Seashore | Sea shore | Seashores
+2 Seabed | Sea bed | Seabeds | Seafloor | Sea floor
+2 Seaplane | Sea plane | Seaplanes
+2 Seaport | Sea port | Seaports
+2 Seawater | Sea water
+2 Seawall | Sea wall | Seawalls
+2 Seaman | Seamen | Seamanship
+2 Seam | Seams | Seamless | Seamstress | Seamy
+2 Seaworthy | Sea worthy | Seaworthiness
+2 Seaboard | Sea board
+2 Seabird | Sea bird | Seabirds
+2 Seafarer | Seafaring | Seafarers
+2 Seafront | Sea front
+2 Sea lion | Sealion | Sea lions
+2 Sea urchin | Sea urchins
+2 Sea star | Seastar
+2 Sea cucumber | Sea cucumbers
+2 Sea anemone | Sea anemones
+2 Sea turtle | Sea turtles
+2 Sea snake | Sea snakes
+2 Sea level | Sea-level
+2 Sea salt | Seasalt
+2 Sea breeze | Seabreeze
+2 Sea dragon | Seadragon | Leafy sea dragon | Weedy sea dragon
+2 Sea monster | Sea monsters | Sea serpent
+2 Sea cow | Sea cows
+2 Sea eagle | White-bellied sea eagle | Sea eagles
+2 Sea slug | Sea slugs
+2 Sea captain | Sea dog | Sea dogs | Sea shanty | Sea shanties | Sea legs
+2 Seascape | Seascapes
+2 Seagrass | Sea grass
+1 Sea | Seas
+2 Sear | Seared | Searing | Sears
+2 Searchlight | Search engine | Search party | Search light
+2 Sea otter | Sea otters
+2 Sea spray | Sea foam | Seafoam | Sea fog | Sea mist
+2 Sea bass | Sea bream | Sea trout
+3 Seance | Séance | Seances
+3 Seaward | Seawards | Seaway | Seaways
+3 Seamount | Seamounts | Seaquake | Seaquakes
+3 Seaborne | Seacoast | Seagoing | Seamark
+3 Sea kale | Seakale | Sea lettuce | Sea grape | Sea grapes | Sea holly | Sea lavender | Sea buckthorn
+3 Sea pen | Sea squirt | Sea sponge | Sea pickle | Sea wasp | Sea louse | Sea lice
+3 Sea anchor | Sea chest | Sea mile | Sea power | Seapower | Sea change
+3 Sea Scouts | Sea Scout | Sea rescue | Sea wolf
+3 Seasonable | Seasonably
+3~ Sean | Seamus | Seattle | SeaWorld | Sea World :: Names aren't quite ordinary words, but they really do start with s-e-a.
+6 Seaborgium :: Element 106 is named after the chemist Glenn Seaborg, who was still alive when it got his name.
+x Ocean | Beach | Sand | Wave | Shell :: Very seaside, but that word does not start with s-e-a.
+x See | Seen | Seed | Seek | Seem :: So close: that one starts with s-e-e.

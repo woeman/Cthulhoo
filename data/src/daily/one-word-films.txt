@@ -1,0 +1,98 @@
+id: one-word-films
+text: Name a film with a one-word title.
+category: culture
+flavor: The projector flickers in a sunken cinema. Each title on the drowned posters is just a single word long.
+rules: Any feature film whose title is one word, ignoring a leading "The"; a hyphenated word counts as one.
+---
+1 Frozen | Frozen 2 | Frozen II | Frozzen
+1 Up | Up the Pixar film
+1 Cars | Cars 2 | Cars 3 | Carz
+1 Jaws | Jaws 2 | Jawz
+1 Titanic | Titannic | Titanik | Titantic
+1 Shrek | Shrek 2 | Shreck | Shrekk
+1 Coco | Coco the Pixar film | Cocoa
+1 Moana | Moana 2 | Moanna | Mowana
+1 Matilda | Matilda the Musical | Matilder | Matillda
+1 Elf | Elf the film | Elf movie
+1 Encanto | Encanto Disney | Encantoe
+1 Barbie | Barbie the movie | Barbi
+1 Avatar | Avatar 2 | Avatar: The Way of Water | Avatar Fire and Ash | Avatarr
+1 Gladiator | Gladiator 2 | Gladiator II | Gladiater
+2 Aladdin | Aladin | Alladin
+2 Mulan | Moolan | Mulaan
+2 Tangled | Tangeled
+2 Brave | Brave the Pixar film
+2 Bambi | Bambie
+2 Dumbo | Dumbbo
+2 Zootopia | Zootropolis | Zootopia 2 | Zootropolis 2 | Zootopiah
+2 Madagascar | Madagasgar | Madagascar 2
+2 Rocky | Rocky II | Rocky Balboa
+2 Grease | Grease 2 | Greese
+2 Ratatouille | Ratatoullie | Ratatooie | Ratatouile | Rattatouille
+2 WALL-E | Wall-E | Walle | Wall E
+2 Bolt | Bolt the dog film
+2 Luca | Luka
+2 Soul | Soul the Pixar film
+2 Elemental | Elementle
+2 Wish | Wish the Disney film
+2 Onward | Onwards
+2 Hercules | Herculese | Hercules Disney
+2 Pocahontas | Pocohontas | Pocahontus
+2 Tarzan | Tarzen
+2 Cinderella | Cinderela | Cindarella
+2 Pinocchio | Pinnochio | Pinochio
+2 Fantasia | Fantasia 2000
+2 Enchanted | Enchanted the film
+2 Maleficent | Malificent | Maleficient
+2 Wicked | Wicked For Good | Wicked the movie
+2 Annie | Annie the musical
+2 Babe | Babe the pig
+2 Minions | Minions 2 | Minions: The Rise of Gru
+2 Trolls | Trolls World Tour
+2 Sing | Sing 2
+2 Rio | Rio 2
+2 Hop | Hop the Easter film
+2 Coraline | Caroline | Coroline
+2 Paddington | Paddington 2 | Padington
+2 Wonka | Wonka 2023
+2 Holes | Holes the film
+2 Wonder | Wonder the film
+2 Jumanji | Jumangi | Jumanji 2
+2 Ghostbusters | Ghost Busters | Ghostbusters 2
+2 Gremlins | Gremlins 2
+2 Hook | Hook the film
+2 Twister | Twisters
+2 Splash | Splash the film
+2 Big | Big the film
+2 Inception | Incepton
+2 Interstellar | Interstella
+2 Oppenheimer | Openheimer | Oppenhiemer
+2 Superman | Super man
+2 Batman | The Batman | Batman Returns
+2 Thor | Thor 2 | Thor Ragnarok
+2 Aquaman | Aqua man
+2 Venom | Venom 2
+2 Shazam | Shazam!
+2 Ant-Man | Antman | Ant Man
+2 Elvis | Elvis the film
+2 Australia | Australia the film
+2 Lion | Lion the film
+2 Megamind | Mega Mind
+2 Hairspray | Hair spray
+2 Speed | Speed the film
+2 Clueless | Clueles
+2 Alien | Aliens | Alien 3
+2 Psycho | Psyco
+2 Casablanca | Casa Blanca
+2 Gravity | Gravity the film
+2 Dune | Dune Part Two | Dune 2
+2 Tron | Tron Legacy
+2 Labyrinth | Labrynth
+3+ Willow | Legend | Stardust | Eragon | Beetlejuice / Beetle Juice | Hugo | Zathura | Heidi | Pollyanna | Madeline | Oliver / Oliver! | Casper | Beethoven | Balto | Ferdinand | Klaus | Scrooged | Mousehunt | Garfield | Clifford
+3+ Antz | Robots | Rango | Planes | Hoodwinked | Valiant | Storks | Abominable | Smallfoot | Turbo | Epic | Smurfs / The Smurfs | Vivo | Migration | Leo | Lightyear | Elio | Spirit | Ponyo | Akira | Paranorman / ParaNorman | Frankenweenie | Arthur
+3+ Footloose | Flashdance | Fame | Rambo | Rocketman | Ray | Amadeus | Gandhi | Lincoln | Braveheart | Troy | Spartacus | Cleopatra | Napoleon | Ben-Hur / Ben Hur | Glory | Dunkirk | Selma | Parasite | Whiplash | Juno | Argo | Spotlight | Moneyball | Seabiscuit | Creed | Invictus | Rush | Ali
+3+ Predator | Vertigo | Rebecca | Scream | Halloween | Arrival | Contact | Sunshine | Moon | Signs | Looper | Prometheus | Elysium | Unbreakable | Split | Glass | Hellboy | Watchmen | Blade | Daredevil | Elektra | Catwoman | Hulk | Joker | Logan | Deadpool | Eternals | Morbius
+3+ Armageddon | Fargo | Chinatown | Casino | Heat | Twins | Taken | Jumper | Gattaca | Memento | Tenet | Birdman | Moonlight | Nomadland | Babel | Crash | Milk | Fury | Greyhound | Midway | Platoon | Philadelphia | Cocoon | Poltergeist | Tootsie | Airplane / Airplane! | Rudy | Hoosiers | Senna
+5 Metropolis | Metropolis 1927
+6 Wings :: A 1927 silent film about First World War pilots. It was the very first winner of the Academy Award for Best Picture.
+x Toy Story | The Lion King | Finding Nemo | Star Wars | Inside Out | Home Alone :: A great film, but the title has more than one word.

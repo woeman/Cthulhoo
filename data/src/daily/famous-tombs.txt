@@ -1,0 +1,73 @@
+id: famous-tombs
+text: Name a famous tomb, mausoleum or burial monument.
+category: history
+flavor: Sealed doors, painted walls, and treasure that was meant to stay hidden. The deep keeps secrets too.
+rules: Any famous named tomb, mausoleum, burial mound or royal burial place from history, anywhere in the world.
+---
+1 Taj Mahal | The Taj Mahal | Taj | Taj Mahel | Tajmahal
+1 Tutankhamun's tomb | Tutankhamun | Tutankhamen | King Tut | King Tut's tomb | Tutankamun | Tutankhamun's Tomb | KV62
+1 Great Pyramid of Giza | Great Pyramid | Pyramids of Giza | Pyramids | Pyramid | Giza pyramids | Pyramid of Khufu | Pyramid of Cheops | Giza
+1 Valley of the Kings | Valley of Kings | Valley of the Queens
+1 Terracotta Army | Terracotta Warriors | Mausoleum of Qin Shi Huang | Qin Shi Huang's tomb | Terra cotta army | Teracotta Army
+1 Westminster Abbey | Westminster abby | Westminster
+1 Mausoleum at Halicarnassus | Mausoleum of Halicarnassus | Tomb of Mausolus | Halicarnassus
+1 Tomb of the Unknown Soldier | Tomb of the Unknown Warrior | Unknown Soldier | Tomb of the Unknown Australian Soldier | Australian War Memorial | Hall of Memory
+2 Lenin's Mausoleum | Lenin Mausoleum | Lenin's tomb | Lenins tomb
+2 Les Invalides | Napoleon's tomb | Napoleons tomb | Tomb of Napoleon
+2 Humayun's Tomb | Humayuns Tomb | Humayun Tomb
+2 Castel Sant'Angelo | Mausoleum of Hadrian | Hadrian's Mausoleum | Hadrians tomb
+2 Mausoleum of Augustus | Augustus mausoleum
+2 Petra | Al-Khazneh | The Treasury | Petra Treasury | Royal Tombs
+2 Newgrange | New Grange | Brú na Bóinne
+2 Sutton Hoo | Sutton Hoo ship burial
+2 Step Pyramid of Djoser | Djoser | Step Pyramid | Saqqara | Pyramid of Djoser
+2 Pyramid of Khafre | Khafre | Pyramid of Menkaure | Menkaure
+2 Tomb of Nefertari | Nefertari's tomb | Nefertari
+2 Grant's Tomb | Grants Tomb | General Grant National Memorial
+2 Lincoln's Tomb | Lincoln Tomb | Abraham Lincoln's tomb
+2 Mount Vernon | Washington's tomb | George Washington's tomb
+2 Arlington National Cemetery | Arlington Cemetery | Arlington
+2 Mao's Mausoleum | Mao Mausoleum | Mausoleum of Mao Zedong | Chairman Mao Memorial Hall
+2 Ho Chi Minh Mausoleum | Ho Chi Minh's mausoleum
+2 Sun Yat-sen Mausoleum | Sun Yat Sen Mausoleum
+2 Ming Tombs | Ming tombs | Thirteen Tombs
+2 Anıtkabir | Anitkabir | Atatürk's Mausoleum | Ataturk Mausoleum
+2 Gur-e-Amir | Gur-i Amir | Tomb of Timur | Tamerlane's tomb
+2 Mausoleum of Mohammed V | Mohammed V Mausoleum
+2 Itimad-ud-Daulah | Baby Taj | Itmad-ud-Daula
+2 Bibi Ka Maqbara | Bibi ka Maqbara | Mini Taj
+3 Gol Gumbaz
+2 Tomb of Cyrus | Cyrus the Great's tomb | Pasargadae
+2 Church of the Holy Sepulchre | Holy Sepulchre | Tomb of Jesus | Garden Tomb
+2 Panthéon | Pantheon Paris | Paris Panthéon | Pantheon
+2 Père Lachaise | Pere Lachaise | Père Lachaise Cemetery | Pere Lachaise Cemetery
+2 Highgate Cemetery | Highgate
+2 Recoleta Cemetery | La Recoleta | Recoleta | Evita's tomb
+2 Catacombs of Paris | Paris Catacombs | Catacombs | Roman catacombs | Catacombs of Rome
+2 Graceland | Elvis's grave | Elvis Presley's grave
+2 Shakespeare's grave | Holy Trinity Church | Shakespeares grave
+2 Treasury of Atreus | Tomb of Agamemnon | Agamemnon's tomb
+2 Pyramids of Meroë | Meroe pyramids | Nubian pyramids | Meroe
+3 Royal Tombs at Vergina | Vergina | Tomb of Philip II | Aigai
+3 Maeshowe | Maes Howe | Tomb of the Eagles | Isbister
+3 West Kennet Long Barrow | Long barrow | Wayland's Smithy
+3 Daisen Kofun | Kofun | Emperor Nintoku's tomb | Nintoku tomb
+3 Mausoleum of Theodoric | Theodoric's tomb
+3 Mausoleum of Galla Placidia | Galla Placidia
+3 Medici Chapels | Medici Chapel | Medici tombs
+3 Tomb of Seti I | Seti I's tomb | Belzoni's tomb
+3 Temple of the Inscriptions | Pakal's tomb | Tomb of Pakal | Pakal the Great
+3 Lord of Sipán | Sipan | Tomb of the Lord of Sipan
+3 Mawangdui | Lady Dai | Marquis Yi of Zeng | Tomb of Marquis Yi
+3 Hypogeum | Hal Saflieni Hypogeum | Ħal Saflieni
+3 Tomb of Askia | Askia tomb
+3 Columbus's tomb | Tomb of Christopher Columbus | Seville Cathedral
+3 Tomb of Jahangir | Jahangir's tomb
+3 Tomb of Safdarjung | Safdarjung's Tomb
+3 Mausoleum of Khoja Ahmed Yasawi | Yasawi
+3 Shah-i-Zinda | Shah i Zinda
+6 Tomb of the Diver | Tomba del Tuffatore :: A Greek tomb near Paestum, Italy, about 2,500 years old, whose painted lid shows a young man diving into water.
+x Abu Simbel | Karnak | Luxor Temple :: That is an Egyptian temple, not a tomb.
+x Sphinx | Great Sphinx :: The Sphinx is a giant statue guarding the pyramids, not a tomb itself.
+x Shrine of Remembrance :: A memorial, with nobody buried there.
+x Colosseum | Parthenon :: Ancient and famous, but not built as a tomb.

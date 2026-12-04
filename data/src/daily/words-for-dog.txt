@@ -1,0 +1,63 @@
+id: words-for-dog
+text: Name a word or nickname for a dog.
+category: language
+flavor: Something barks from the wreck of a sunken ferry. It has been a very good boy for a very long time.
+rules: Any English word, slang or pet name for a dog in general, including words for puppies, mixed breeds or working dogs. Breed names do not count.
+---
+1 Puppy | Puppies | Puppie | Pupy
+1 Pup | Pups
+1 Pooch | Pooches
+1 Doggy | Doggie | Doggies
+1 Doggo | Doggos
+1 Mutt | Mutts | Mut
+1 Hound | Hounds | Hound dog
+1 Canine | Canines | K9 | K-9
+1 Mongrel | Mongrels | Mongral
+1 Bitzer | Bitsa | Bitzers | Bitser
+2 Pupper | Puppers | Pupperino
+2 Woofer | Woof woof | Woofy
+2 Bow-wow | Bow wow | Bowwow
+2 Fido
+2 Rover
+2 Cur | Curs
+2 Tyke | Tike
+2 Mixed breed | Crossbreed | Cross breed | Cross
+2 Furbaby | Fur baby | Fur-baby | Furkid | Fur kid
+2 Floof | Floofer | Fluffball
+2 Good boy | Good girl | Goodest boy
+2 Man's best friend | Best friend
+2 Pet | Family pet
+2 Companion | Companion animal
+2 Guard dog | Watchdog | Watch dog
+2 Guide dog | Seeing-eye dog | Assistance dog | Service dog
+2 Sheepdog | Sheep dog | Working dog | Cattle dog | Farm dog
+2 Lapdog | Lap dog
+2 Stray | Strays
+2 Doge
+2 Whelp | Whelps
+3 Yapper | Yappy dog
+3 Barker
+3 Tail-wagger | Tail wagger
+3 Canis
+3 Canis familiaris | Canis lupus familiaris
+3 Bowser
+3 Pariah dog | Pye-dog | Pi-dog
+3 Gun dog | Gundog | Bird dog
+3 Lurcher
+3 Hunting dog | Hunter
+3 Sniffer dog | Detection dog
+3 Police dog | Police K9
+3 Show dog
+3 Rescue dog | Rescue
+3 Therapy dog
+3 Village dog | Street dog
+3 Dingo | Wild dog
+3 Feral dog
+3 Fleabag | Flea bag
+3 Furry friend | Four-legged friend | Four legged friend
+3 Puppy dog | Doggy-woggy | Puppy-wuppy
+3 Mangy mutt | Mangy dog
+6 Messan | Messin :: An old Scots word for a small dog or lapdog. Robert Burns rhymed it with caressin in his poem The Twa Dogs.
+x Cat | Kitten | Puppy dog eyes :: That is not a word for a dog.
+x Dog | Dogs :: That is the word itself. Give another word for it.
+x Labrador | Poodle | Kelpie | Beagle | Pug | Staffy :: That is a breed. We want a general word for any dog.

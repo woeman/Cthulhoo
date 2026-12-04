@@ -1,0 +1,83 @@
+id: things-on-a-dashboard
+text: Name something you find on or in a car's dashboard.
+category: misc
+flavor: Little lights glow amber in the dark. Something below the hull is running hot.
+rules: Any dial, gauge, light, button or screen on a car's dashboard, or something people often keep up there.
+---
+1 Speedometer | Speedo | Speed dial | Spedometer | Speedometre | Speed gauge
+1 Fuel gauge | Petrol gauge | Gas gauge | Fuel light | Petrol light | Low fuel light | Fuel warning light | Fuel guage
+1 Radio | Car radio | Stereo | Car stereo | Head unit | Radio dial
+1 Air conditioning | Air con | Aircon | AC | A/C | Climate control | Air conditioner
+1 Air vents | Vents | Air vent | Vent
+1 Clock | Dashboard clock | Car clock
+1 Glovebox | Glove box | Glove compartment | Glove-box
+1 Odometer | Odo | Mileage | Kilometres travelled | Odometre
+1 Check engine light | Engine light | Engine warning light | Check engine | Engine management light
+1 Steering wheel | Steering | Wheel
+2 Tachometer | Rev counter | Revs | Tacho | Rev meter | Rev gauge
+2 Hazard lights | Hazards | Hazard button | Hazard switch | Hazard light button
+2 Indicator lights | Indicators | Blinker | Turn signal | Indicator arrows | Blinkers | Indicator
+2 Temperature gauge | Temp gauge | Engine temperature | Heat gauge | Temperature light
+2 Seatbelt warning light | Seatbelt light | Seat belt light | Seatbelt reminder | Seatbelt warning
+2 Oil light | Oil pressure light | Oil warning light | Oil gauge
+2 Battery light | Battery warning light | Charge light | Battery gauge
+2 Handbrake light | Brake light | Parking brake light | Brake warning light
+2 Airbag | Airbags | Passenger airbag | Airbag light | SRS light
+2 High beam light | High beam | High beam indicator | Headlight switch | Light switch | Headlights
+2 GPS | Sat nav | Satnav | Navigation | Navigation screen | Maps | Nav | Sat-nav
+2 Touchscreen | Screen | Display | Infotainment | Infotainment screen | Dashboard screen | Touch screen
+2 Phone holder | Phone mount | Phone cradle | Phone
+2 Cup holder | Cupholder | Cup holders | Drink holder
+2 USB port | USB | Charging port | Phone charger | Charger | USB socket
+2 Cigarette lighter | 12V socket | Power socket | Lighter socket | Accessory socket
+2 Heater | Heating | Heater controls | Heat
+2 Demister | Defroster | Demist button | Defogger | Demister button | Defrost
+2 Fan | Fan speed | Fan dial | Fan button
+2 Bobblehead | Bobble head | Hula girl | Nodding dog | Dashboard ornament | Dashboard toy | Bobble-head
+2 Dashcam | Dash cam | Dashboard camera | Dash camera
+2 Reversing camera | Reverse camera | Rear camera | Parking camera | Backup camera | Parking sensors
+2 Cruise control | Cruise control light | Cruise | Cruise control button
+2 Volume knob | Volume | Volume dial | Volume button
+2 CD player | CD slot | CD | Disc player
+2 Ignition | Key slot | Start button | Push start button | Ignition switch | Keyhole | Start stop button
+2 Warning lights | Warning light | Dashboard lights | Dash lights | Dashboard warning lights
+2 Tyre pressure light | Low tyre pressure light | TPMS | Tyre pressure warning | Tire pressure light
+2 Dials | Gauges | Instrument cluster | Instrument panel | Cluster | Dashboard dials
+3 ABS light | ABS | Anti-lock brake light
+3 Traction control light | Stability control light | ESP light | ESC light | Traction control
+3 Gear indicator | Gear display | Gear shift | Gearstick | Gear lever | Gears | Gear stick
+3 Trip meter | Trip computer | Trip odometer | Trip A | Trip B | Trip counter
+3 Range | Kilometres to empty | Distance to empty | Fuel range | Km to empty
+3 Fuel economy | Fuel consumption | Litres per 100 km | Average speed
+3 Horn | Car horn
+3 Cassette player | Tape deck | Tape player | Cassette deck
+3 Sunglasses | Sunnies | Sunglasses holder
+3 Tissues | Tissue box | Box of tissues
+3 Receipts | Parking receipt | Parking ticket | Parking permit | Parking disc
+3 Toll tag | E-tag | E-Tag | Etag | Linkt tag | Toll transponder
+3 Air freshener | Car air freshener | Little tree | Vent clip air freshener
+3 Fog lights | Fog light switch | Fog light indicator | Fog lamp
+3 Wipers | Wiper switch | Windscreen wipers | Wiper stalk | Windscreen wiper switch
+3 Bluetooth | Apple CarPlay | Android Auto | CarPlay | Bluetooth button
+3 Door open light | Door ajar light | Door warning light | Door open warning
+3 Service light | Service due light | Spanner light | Maintenance light | Service reminder
+3 Heated seat button | Seat heater | Heated seats | Seat warmer
+3 Outside temperature | Outside temp | Thermometer | Outside temperature display
+3 Ashtray | Ash tray
+3 Coins | Loose change | Parking coins
+4 Coolant light | Coolant warning light | Overheating light | Low coolant light
+4 Washer fluid light | Low washer fluid light | Washer fluid warning
+4 Lane departure warning | Lane assist light | Lane keep assist | Lane assist
+4 Speed limit display | Speed sign display | Speed limit sign display
+4 Eco mode button | Eco light | Eco button | Sport mode button | Drive mode button
+4 Boot release button | Boot button | Bonnet release
+4 Choke | Choke knob
+4 Dash mat | Dashboard mat | Dash cover | Dashboard cover
+4 Compass | Digital compass
+5 Glow plug light | Glow plug indicator | Glow plug warning
+5 Boost gauge | Turbo boost gauge | Turbo gauge
+5 Voltmeter | Volt gauge | Battery voltage gauge
+5 Dimmer | Dashboard dimmer | Dash light dimmer
+5 Fuel door button | Fuel cap release | Petrol cap button
+6 Tell-tale | Telltale | Tell tale | Tell-tales :: The official name for a dashboard warning light: the little glowing symbol that "tells tales" about what is wrong with the car.
+x Boot | Bonnet | Exhaust | Tailpipe | Spare tyre | Bumper | Number plate | Muffler :: That's on the outside of the car, nowhere near the dashboard.
