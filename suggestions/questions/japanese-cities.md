@@ -6,31 +6,31 @@ Rules: Any city in Japan, by its English or Japanese name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (251 answers)
+## Accepted now (657 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (4)
 
-- Tokyo — Edo | Tokio | Tokoyo
-- Kyoto — Kioto | Kyouto
-- Osaka — Oosaka
+- Tokyo — Edo | Tokio | Tokoyo | Tokyo-to | Tokyo City
+- Kyoto — Kioto | Kyouto | Heian-kyo | Kyoto-shi
+- Osaka — Oosaka | Naniwa | Osaka-shi
 - Hiroshima
 
 ### Tier 2: common (7)
 
 - Nagasaki
-- Yokohama
+- Yokohama — Yokohama City | Yokohama-shi
 - Sapporo — Saporo
 - Kobe
-- Nagoya
-- Nara
+- Nagoya — Nagoya-shi | Nagoya City
+- Nara — Heijo-kyo | Nara City
 - Fukuoka — Hakata
 
 ### Tier 3: known to fans (37)
 
 - Sendai
-- Kawasaki
+- Kawasaki — Kawasaki-shi | Kawasaki City
 - Okinawa — Naha
 - Kanazawa
 - Fukushima
@@ -67,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Roppongi
 - Ikebukuro
 
-### Tier 4: obscure (202)
+### Tier 4: obscure (608)
 
 - Aomori
 - Akita
@@ -137,7 +137,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Odawara
 - Numazu
 - Fujinomiya
-- Gotemba
+- Gotemba — Gotenba
 - Takaoka
 - Ogaki
 - Toyohashi
@@ -264,21 +264,430 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fukuchiyama
 - Toyooka
 - Sumoto
-- Minoh
+- Minoh — Mino-o
 - Yao
 - Tondabayashi
 - Kashihara
 - Ikoma
 - Tenri
 - Sakurai
+- Ebetsu
+- Iwamizawa
+- Fukagawa
+- Nayoro
+- Shibetsu
+- Monbetsu — Mombetsu
+- Rumoi
+- Nemuro
+- Furano
+- Noboribetsu
+- Takikawa
+- Esashi
+- Matsumae
+- Niseko
+- Biei
+- Hokuto
+- Rausu
+- Eniwa
+- Ishikari
+- Kitahiroshima
+- Bibai
+- Sunagawa
+- Yubari
+- Shiraoi
+- Goshogawara
+- Mutsu
+- Towada
+- Misawa
+- Kuroishi
+- Noshiro
+- Odate
+- Yokote
+- Yuzawa
+- Semboku — Kakunodate
+- Kitakami
+- Oshu
+- Ofunato
+- Kamaishi
+- Rikuzentakata
+- Natori
+- Shiogama
+- Matsushima
+- Kurihara
+- Iwanuma
+- Shiroishi
+- Yonezawa
+- Tendo
+- Sagae
+- Higashine
+- Kaminoyama
+- Shinjo
+- Sukagawa
+- Minamisoma
+- Nihonmatsu
+- Kitakata
+- Shirakawa
+- Namie
+- Futaba
+- Okuma
+- Tomioka
+- Hitachinaka
+- Tsuchiura
+- Ryugasaki
+- Toride
+- Moriya
+- Nasushiobara
+- Kanuma
+- Isesaki
+- Ota
+- Numata
+- Kusatsu
+- Fukaya
+- Honjo
+- Kasukabe
+- Warabi
+- Toda
+- Niiza
+- Iruma
+- Hanno
+- Narashino
+- Yachiyo
+- Nagareyama
+- Abiko
+- Kamagaya
+- Ichihara
+- Mobara
+- Katsuura
+- Futtsu
+- Kimitsu
+- Sodegaura
+- Kamogawa
+- Hino
+- Kodaira
+- Higashimurayama
+- Ome
+- Akishima
+- Kunitachi
+- Inagi
+- Komae
+- Isehara
+- Ayase
+- Otsuki
+- Minobu
+- Kai
+- Yamanashi
+- Fuefuki
+- Mishima
+- Fuji City — Fuji-shi
+- Shimizu
+- Fujieda
+- Shimada
+- Fukuroi
+- Kosai
+- Izu
+- Izunokuni
+- Susono
+- Makinohara
+- Omaezaki
+- Kikugawa
+- Nishio
+- Hekinan
+- Chiryu
+- Kiyosu
+- Aisai
+- Konan
+- Owariasahi
+- Nagakute
+- Nisshin
+- Toyokawa
+- Tsushima
+- Gero
+- Mizunami
+- Kani
+- Minokamo
+- Kakamigahara
+- Mino
+- Kumano
+- Owase
+- Iga
+- Nabari
+- Kameyama
+- Kuwana
+- Inabe
+- Nagahama
+- Omihachiman
+- Ritto
+- Moriyama
+- Takashima
+- Higashiomi
+- Maibara
+- Kurobe
+- Nanto
+- Oyabe
+- Namerikawa
+- Hakui
+- Nonoichi
+- Hakusan
+- Echizen
+- Awara
+- Kashiwazaki
+- Ojiya
+- Tokamachi
+- Uonuma
+- Itoigawa
+- Myoko
+- Sado
+- Gosen
+- Mitsuke
+- Hakuba
+- Nozawa Onsen
+- Komoro
+- Ina
+- Komagane
+- Omachi
+- Shiojiri
+- Chikuma
+- Suzaka
+- Iiyama
+- Miyazu
+- Ayabe
+- Kyotango
+- Nantan
+- Muko
+- Nagaokakyo
+- Yawata
+- Kyotanabe
+- Kizugawa
+- Ikeda
+- Ibaraki
+- Neyagawa
+- Moriguchi
+- Kadoma
+- Daito
+- Fujiidera
+- Habikino
+- Izumi
+- Kaizuka
+- Sennan
+- Hannan
+- Takaishi
+- Settsu
+- Kashiwara
+- Kawachinagano
+- Kakogawa
+- Tatsuno
+- Ako
+- Aioi
+- Kinosaki — Kinosaki Onsen
+- Tamba
+- Tamba-Sasayama
+- Kawanishi
+- Itami
+- Awaji
+- Minamiawaji
+- Miki
+- Kasai
+- Nishiwaki
+- Asago
+- Yamatokoriyama
+- Gojo
+- Gose
+- Yoshino
+- Yamatotakada
+- Katsuragi
+- Hashimoto
+- Kainan
+- Gobo
+- Kushimoto
+- Shingu
+- Iwade
+- Kinokawa
+- Yonago
+- Kurayoshi
+- Sakaiminato
+- Oda
+- Masuda
+- Yasugi
+- Unnan
+- Gotsu
+- Takahashi
+- Niimi
+- Bizen
+- Setouchi
+- Kasaoka
+- Soja
+- Tamano
+- Maniwa
+- Mihara
+- Higashihiroshima
+- Takehara
+- Miyoshi
+- Shobara
+- Etajima
+- Yanai
+- Hikari
+- Kudamatsu
+- Shunan
+- Hofu
+- Sanyo-Onoda
+- Komatsushima
+- Yoshinogawa
+- Sakaide
+- Marugame
+- Zentsuji
+- Kanonji
+- Mitoyo
+- Sanuki
+- Shodoshima
+- Niihama
+- Saijo
+- Shikokuchuo
+- Ozu
+- Yawatahama
+- Iyo
+- Toon
+- Seiyo
+- Muroto
+- Aki
+- Nankoku
+- Tosa
+- Susaki
+- Shimanto
+- Sukumo
+- Tosashimizu
+- Wakamatsu
+- Iizuka
+- Tagawa
+- Omuta
+- Chikugo
+- Dazaifu
+- Chikushino
+- Kasuga
+- Onojo
+- Munakata
+- Fukutsu
+- Ureshino
+- Tosu
+- Ogi
+- Isahaya
+- Omura
+- Unzen
+- Minamishimabara
+- Hirado
+- Matsuura
+- Iki
+- Yatsushiro
+- Hitoyoshi
+- Minamata
+- Uto
+- Kikuchi
+- Aso
+- Tamana
+- Yamaga
+- Nakatsu
+- Usa
+- Bungotakada
+- Kitsuki
+- Yufu — Yufuin
+- Usuki
+- Tsukumi
+- Saiki
+- Bungo-ono
+- Hyuga
+- Nichinan
+- Kobayashi
+- Ebino
+- Miyakonojo
+- Saito
+- Takachiho
+- Satsumasendai
+- Makurazaki
+- Minamikyushu
+- Kanoya
+- Shibushi
+- Amami
+- Nishinoomote
+- Urasoe
+- Ginowan
+- Tomigusuku
+- Itoman
+- Nanjo
+- Uruma
+- Chatan
+- Onna
+- Motobu
+- Kunigami
+- Yonaguni
+- Taketomi
+- Chiyoda
+- Minato
+- Bunkyo
+- Taito
+- Sumida
+- Shinagawa
+- Meguro
+- Setagaya
+- Suginami
+- Toshima
+- Arakawa
+- Itabashi
+- Nerima
+- Adachi
+- Katsushika
+- Edogawa
+- Ueno
+- Odaiba
+- Nihonbashi
+- Ebisu
+- Shimokitazawa
+- Kichijoji
+- Ryogoku
+- Tsukiji
+- Shimbashi
+- Marunouchi
+- Akasaka
+- Aoyama
+- Omotesando
+- Daikanyama
+- Nakameguro
+- Koenji
+- Kagurazaka
+- Yanaka
+- Sugamo
+- Kanda
+- Toyosu
+- Kabukicho
+- Gion
+- Arashiyama
+- Fushimi
+- Higashiyama
+- Pontocho
+- Namba
+- Umeda
+- Dotonbori
+- Shinsekai
+- Tennoji
+- Shinsaibashi
+- Minato Mirai
+- Kannai
+- Motomachi
+- Sannomiya
+- Kitano
+- Susukino
+- Tenjin
+- Nakasu
+- Miyajima — Itsukushima
 
 ### Tier 6: rare jackpots (1)
 
 - Hashima — Gunkanjima | Battleship Island
 
-## Refused on purpose (2)
+## Refused on purpose (5)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Japan | Honshu | Hokkaido | Kyushu | Shikoku | Mount Fuji | Fuji — "An island or mountain, not a city."
 - Seoul | Busan | Beijing | Shanghai | Taipei | Bangkok — "A fine city, but not in Japan."
+- Shimane — "A prefecture, not a city. The deep wants its capital."
+- Hong Kong | Singapore | Manila | Pyongyang | Vladivostok | Incheon | Kaohsiung — "A fine city, but not in Japan."
+- Neo-Tokyo | Konoha | Konohagakure | Hidden Leaf Village — "A city from anime. The deep wants one on a map."

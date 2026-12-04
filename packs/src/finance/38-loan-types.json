@@ -63,7 +63,10 @@
     "Credit cards",
     "Credit card debt",
     "Store card",
-    "Charge card"
+    "Charge card",
+    "Balance transfer",
+    "Balance transfer card",
+    "Low-rate credit card"
    ],
    "tier": 1
   },
@@ -118,7 +121,12 @@
    "aliases": [
     "Payday",
     "Payday lender",
-    "SACC"
+    "SACC",
+    "Cash loan",
+    "Quick loan",
+    "Instant loan",
+    "Fast cash loan",
+    "Payday advance"
    ]
   },
   {
@@ -148,7 +156,10 @@
   },
   {
    "answer": "Afterpay",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Clearpay"
+   ]
   },
   {
    "answer": "Zip",
@@ -462,7 +473,10 @@
    "tier": 3,
    "aliases": [
     "Treasury bill",
-    "T-bill"
+    "T-bill",
+    "Treasury note",
+    "T-note",
+    "TIPS"
    ],
    "lenient": [
     {
@@ -550,7 +564,10 @@
   },
   {
    "answer": "Letter of credit",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Standby letter of credit"
+   ]
   },
   {
    "answer": "Supply chain finance",
@@ -633,7 +650,8 @@
    "answer": "Musharakah",
    "tier": 3,
    "aliases": [
-    "Musharaka"
+    "Musharaka",
+    "Diminishing musharakah"
    ]
   },
   {
@@ -646,7 +664,11 @@
   },
   {
    "answer": "Islamic mortgage",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Sharia mortgage",
+    "Shariah mortgage"
+   ]
   },
   {
    "answer": "Halal mortgage",
@@ -1272,6 +1294,336 @@
   {
    "answer": "Zero-interest loan",
    "tier": 4
+  },
+  {
+   "answer": "Doorstep loan",
+   "tier": 4,
+   "aliases": [
+    "Home credit",
+    "Provident loan"
+   ]
+  },
+  {
+   "answer": "Credit builder loan",
+   "tier": 4
+  },
+  {
+   "answer": "Openpay",
+   "tier": 4
+  },
+  {
+   "answer": "Latitude Pay",
+   "tier": 4
+  },
+  {
+   "answer": "Sezzle",
+   "tier": 4
+  },
+  {
+   "answer": "Affirm",
+   "tier": 4
+  },
+  {
+   "answer": "Pay in 4",
+   "tier": 4,
+   "aliases": [
+    "PayPal Pay in 4"
+   ]
+  },
+  {
+   "answer": "Apple Pay Later",
+   "tier": 4
+  },
+  {
+   "answer": "Splitit",
+   "tier": 4
+  },
+  {
+   "answer": "Payright",
+   "tier": 4
+  },
+  {
+   "answer": "Tawarruq",
+   "tier": 4
+  },
+  {
+   "answer": "Istisna",
+   "tier": 4
+  },
+  {
+   "answer": "Conventional loan",
+   "tier": 4
+  },
+  {
+   "answer": "Graduated payment mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Endowment mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Repayment mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Tracker mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Offset mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Buy-to-let mortgage",
+   "tier": 4,
+   "aliases": [
+    "Buy to let"
+   ]
+  },
+  {
+   "answer": "Self-build mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Assumable mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Wraparound mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Blanket mortgage",
+   "tier": 4
+  },
+  {
+   "answer": "Shared ownership",
+   "tier": 4
+  },
+  {
+   "answer": "Federal student loan",
+   "tier": 4,
+   "aliases": [
+    "Direct loan"
+   ]
+  },
+  {
+   "answer": "Subsidized loan",
+   "tier": 4,
+   "aliases": [
+    "Subsidised loan"
+   ]
+  },
+  {
+   "answer": "Unsubsidized loan",
+   "tier": 4,
+   "aliases": [
+    "Unsubsidised loan"
+   ]
+  },
+  {
+   "answer": "Grad PLUS loan",
+   "tier": 4
+  },
+  {
+   "answer": "Working capital loan",
+   "tier": 4
+  },
+  {
+   "answer": "Merchant cash advance",
+   "tier": 4
+  },
+  {
+   "answer": "Startup loan",
+   "tier": 4
+  },
+  {
+   "answer": "Trade credit",
+   "tier": 4
+  },
+  {
+   "answer": "Inventory financing",
+   "tier": 4,
+   "aliases": [
+    "Stock finance",
+    "Floor plan financing"
+   ]
+  },
+  {
+   "answer": "Covenant-lite",
+   "tier": 4,
+   "aliases": [
+    "Cov-lite"
+   ]
+  },
+  {
+   "answer": "Commercial paper",
+   "tier": 4
+  },
+  {
+   "answer": "Convertible note",
+   "tier": 4
+  },
+  {
+   "answer": "Convertible bond",
+   "tier": 4
+  },
+  {
+   "answer": "Eurobond",
+   "tier": 4
+  },
+  {
+   "answer": "Municipal bond",
+   "tier": 4
+  },
+  {
+   "answer": "Savings bond",
+   "tier": 4
+  },
+  {
+   "answer": "Green bond",
+   "tier": 4
+  },
+  {
+   "answer": "Catastrophe bond",
+   "tier": 4,
+   "aliases": [
+    "Cat bond"
+   ]
+  },
+  {
+   "answer": "War bond",
+   "tier": 4,
+   "aliases": [
+    "War bonds",
+    "War loan"
+   ]
+  },
+  {
+   "answer": "Zero-coupon bond",
+   "tier": 4
+  },
+  {
+   "answer": "Perpetual bond",
+   "tier": 4,
+   "aliases": [
+    "Consol"
+   ]
+  },
+  {
+   "answer": "Open-end credit",
+   "tier": 4
+  },
+  {
+   "answer": "Closed-end credit",
+   "tier": 4
+  },
+  {
+   "answer": "Consumer credit",
+   "tier": 4
+  },
+  {
+   "answer": "Consumer loan",
+   "tier": 4
+  },
+  {
+   "answer": "Funeral loan",
+   "tier": 4
+  },
+  {
+   "answer": "Pool loan",
+   "tier": 4
+  },
+  {
+   "answer": "Motorcycle loan",
+   "tier": 4,
+   "aliases": [
+    "Bike loan"
+   ]
+  },
+  {
+   "answer": "Farm loan",
+   "tier": 4,
+   "aliases": [
+    "Agricultural loan"
+   ]
+  },
+  {
+   "answer": "Crop loan",
+   "tier": 4
+  },
+  {
+   "answer": "Joint loan",
+   "tier": 4
+  },
+  {
+   "answer": "Tally man",
+   "tier": 4
+  },
+  {
+   "answer": "Sub",
+   "tier": 4,
+   "aliases": [
+    "Sub me"
+   ]
+  },
+  {
+   "answer": "Visa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card brand rather than a kind of loan, but it is a credit card. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Mastercard",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card brand rather than a kind of loan, but it is a credit card. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "American Express",
+   "tier": 4,
+   "aliases": [
+    "Amex"
+   ],
+   "lenient": [
+    {
+     "line": "A card brand rather than a kind of loan, but it is a credit card. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Diners Club",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card brand rather than a kind of loan, but it is a credit card. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Discover card",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A card brand rather than a kind of loan, but it is a credit card. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lend-Lease",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "America's wartime lending of ships, planes and food to its allies. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1290,6 +1642,26 @@
     "Default"
    ],
    "reason": "Part of borrowing, but which kind of loan?"
+  },
+  {
+   "answer": "Pell Grant",
+   "aliases": [
+    "Grant",
+    "Scholarship",
+    "Bursary"
+   ],
+   "reason": "Free money, not a loan. That is not the deep's business."
+  },
+  {
+   "answer": "Tax credit",
+   "aliases": [
+    "Carbon credit",
+    "Debit card",
+    "Prepaid card",
+    "Savings account",
+    "Term deposit"
+   ],
+   "reason": "No borrowing there. The deep wants money that has to come back."
   }
  ],
  "section": "Banking"

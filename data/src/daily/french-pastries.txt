@@ -4,20 +4,20 @@ category: food
 flavor: Butter, flour and a great deal of patience. The deep has flaky layers of its own.
 rules: Any pastry, cake, bread, biscuit or dessert from French baking, by its name.
 ---
-1 Croissant | Croissants | Crossant | Croisant | Croissant aux amandes | Almond croissant | Butter croissant | Croissant au beurre
+1 Croissant | Croissants | Crossant | Croisant | Croissant aux amandes | Almond croissant | Butter croissant | Croissant au beurre | Croissant au jambon | Ham croissant
 1 Éclair | Eclair | Eclairs | Chocolate éclair | Eclair au chocolat | Éclair au café
 1 Macaron | Macarons | French macaron | Macaroon | Parisian macaron | Macaron parisien
 1 Crème brûlée | Creme brulee | Crème brulee | Creme brule | Burnt cream
-1 Pain au chocolat | Chocolatine | Pain aux chocolat | Chocolate croissant | Pain chocolat
+1 Pain au chocolat | Chocolatine | Pain aux chocolat | Chocolate croissant | Pain chocolat | Pain au chocolat aux amandes
 1 Crêpe | Crepe | Crêpes | Crepes | Crêpe Suzette | Crepes Suzette | Galette bretonne
-2 Mille-feuille | Millefeuille | Napoleon | Vanilla slice | Custard slice
-2 Profiteroles | Profiterole | Choux bun | Cream puff | Choux
+2 Mille-feuille | Millefeuille | Napoleon | Vanilla slice | Custard slice | Millefeuilles
+2 Profiteroles | Profiterole | Choux bun | Cream puff | Choux | Profiteroles au chocolat
 2 Croquembouche
 2 Tarte Tatin | Tatin | Tart Tatin | Upside-down apple tart
-2 Madeleine | Madeleines | Madelaine
+2 Madeleine | Madeleines | Madelaine | Madeleine de Commercy | Madeleines de Commercy
 2 Brioche
 2~ Baguette | French stick | Ficelle | Flûte :: A bread rather than a pastry, but the deep could not refuse it.
-2 Soufflé | Souffle | Chocolate soufflé | Cheese soufflé | Grand Marnier soufflé
+2 Soufflé | Souffle | Chocolate soufflé | Cheese soufflé | Grand Marnier soufflé | Soufflé glacé | Soufflé au Grand Marnier
 2 Mousse au chocolat | Chocolate mousse | Mousse
 2 Crème caramel | Creme caramel | Crème renversée
 2 Paris-Brest | Paris Brest
@@ -26,7 +26,7 @@ rules: Any pastry, cake, bread, biscuit or dessert from French baking, by its na
 2 Financier | Financiers
 2 Canelé | Canele | Cannelé | Canelé de Bordeaux
 2 Clafoutis
-2 Tarte au citron | Lemon tart
+2 Tarte au citron | Lemon tart | Tarte au citron meringuée | Lemon meringue tart
 2 Tarte aux fruits | Fruit tart | Tarte aux fraises | Strawberry tart
 2 Pain aux raisins | Escargot | Escargot aux raisins
 2 Chausson aux pommes | Apple turnover
@@ -48,12 +48,12 @@ rules: Any pastry, cake, bread, biscuit or dessert from French baking, by its na
 3 Dacquoise
 3 Gâteau Basque | Gateau basque
 3 Far breton
-3 Pithivier
+3 Pithivier | Gâteau de Pithiviers
 3 Vol-au-vent | Vol au vent
 3~ Quiche | Quiche Lorraine :: Savoury, but a French pastry all the same. The deep allows it.
 3~ Croque monsieur | Croque madame :: A toastie rather than a pastry. The deep allows it.
 3 Beignet | Beignets
-3 Calisson | Calissons
+3 Calisson | Calissons | Calissons d'Aix | Calisson d'Aix
 3 Nougat de Montélimar | Nougat
 3 Pâte de fruits
 3 Meringue | French meringue
@@ -64,9 +64,14 @@ rules: Any pastry, cake, bread, biscuit or dessert from French baking, by its na
 3 Sablé | Sables | Sablé breton
 3 Pain d'épices
 3~ Viennoiserie :: The family name for croissants and their cousins. The deep allows it.
-3~ Pain perdu | French toast :: The French name for French toast. The deep allows it.
+3~ Pain perdu | French toast | Brioche perdue | Pain perdu brioche :: The French name for French toast. The deep allows it.
 6 Puits d'amour :: Wells of love: puff pastry cups filled with cream, first baked in Louis XV's day and made famous by an 1843 Paris opera of the same name.
 x Pastry | Cake | Dessert | Bread | France | French | Patisserie | Bakery | Butter :: Which one? The deep wants a name.
 x Strudel | Baklava | Cannoli | Churros | Pavlova | Lamington | Danish | Doughnut :: A fine pastry, but not French.
 # Widened 29 Nov 2026
-4+ Pain de mie | Pain de campagne | Pain complet | Fougasse | Brioche à tête | Brioche Nanterre | Brioche tressée | Pain viennois | Pain au lait | Pain suisse | Chausson | Bostock | Crêpes dentelle | Biscuit rose de Reims | Navettes | Croquants | Croquets | Macaron de Nancy | Meringue française | Meringue italienne | Marjolaine | Succès | Progrès | Concorde | Le Royal / Royal chocolat / Trianon | Entremets / Entremet | Bavarois / Bavarian cream | Charlotte aux fraises | Framboisier | Tarte aux pommes / Apple tart | Tarte normande | Tarte Bourdaloue / Bourdaloue | Tarte tropézienne / Tarte Tropezienne | Tarte au sucre | Tarte au flan | Tarte à la crème | Tarte aux mirabelles | Tarte flambée / Flammekueche | Pissaladière / Pissaladiere | Kugelhopf / Kouglof / Gugelhupf | Baba au rhum / Rum baba / Baba | Savarin | Pets de nonne | Bugnes / Merveilles / Oreillettes | Beignet de carnaval | Chichi / Chichis | Gaufre de Liège | Choux à la crème | Religieuse au chocolat | Polonaise | Mendiant / Mendiants | Florentin / Florentines | Tuiles aux amandes | Cigarettes russes | Macarons d'Amiens | Visitandine | Pain aux noix | Brioche feuilletée | Pain de Gênes | Biscuit de Savoie / Gâteau de Savoie | Génoise / Genoise | Biscuit joconde / Joconde | Fondant au chocolat / Chocolate fondant / Moelleux au chocolat / Lava cake | Gâteau marbré / Marble cake | Quatre-quarts / Quatre quarts | Gâteau nantais | Gâteau breton | Far aux pruneaux | Clafoutis aux cerises | Flaugnarde | Croustade | Pastis gascon | Tourteau fromager | Fiadone | Canistrelli | Navette de Marseille | Galette charentaise | Broyé du Poitou | Crème Chantilly / Chantilly | Crème mousseline | Crème diplomate | Crème Saint-Honoré / Crème chiboust / Chiboust | Frangipane | Pâte feuilletée / Puff pastry | Pâte brisée / Shortcrust | Pâte sucrée | Pâte sablée | Jalousie | Allumettes | Sacristain | Saint-Genix / Brioche de Saint-Genix | Pompe à l'huile | Treize desserts / Thirteen desserts | Bugne lyonnaise | Coussin de Lyon | Tarte aux pralines | Pain d'anis | Crème de marrons / Marron glacé | Omelette norvégienne / Baked Alaska | Poire belle Hélène / Pear belle Hélène | Pêche Melba / Peach Melba | Vacherin | Nougat glacé | Petit beurre / Petit-Beurre / LU Petit Beurre | Palet breton | Galette Saint-Michel | Flan parisien / Flan pâtissier / Flan
+4+ Pain de mie | Pain de campagne | Pain complet | Fougasse | Brioche à tête | Brioche Nanterre | Brioche tressée | Pain viennois | Pain au lait | Pain suisse | Chausson | Bostock | Crêpes dentelle | Biscuit rose de Reims | Navettes | Croquants | Croquets | Macaron de Nancy | Meringue française | Meringue italienne | Marjolaine | Succès / Le Succès / Succès praliné | Progrès | Concorde | Le Royal / Royal chocolat / Trianon | Entremets / Entremet | Bavarois / Bavarian cream | Charlotte aux fraises | Framboisier | Tarte aux pommes / Apple tart | Tarte normande | Tarte Bourdaloue / Bourdaloue | Tarte tropézienne / Tarte Tropezienne | Tarte au sucre | Tarte au flan | Tarte à la crème | Tarte aux mirabelles | Tarte flambée / Flammekueche | Pissaladière / Pissaladiere | Kugelhopf / Kouglof / Gugelhupf | Baba au rhum / Rum baba / Baba | Savarin | Pets de nonne | Bugnes / Merveilles / Oreillettes | Beignet de carnaval | Chichi / Chichis | Gaufre de Liège / Gaufre liégeoise / Liège waffle | Choux à la crème / Chou chantilly / Chou à la crème | Religieuse au chocolat | Polonaise | Mendiant / Mendiants | Florentin / Florentines | Tuiles aux amandes | Cigarettes russes | Macarons d'Amiens | Visitandine | Pain aux noix | Brioche feuilletée | Pain de Gênes | Biscuit de Savoie / Gâteau de Savoie | Génoise / Genoise | Biscuit joconde / Joconde | Fondant au chocolat / Chocolate fondant / Moelleux au chocolat / Lava cake / Molten chocolate cake / Fondant / Moelleux / Coulant / Coulant au chocolat / Chocolate lava cake | Gâteau marbré / Marble cake | Quatre-quarts / Quatre quarts / Pound cake | Gâteau nantais | Gâteau breton | Far aux pruneaux | Clafoutis aux cerises | Flaugnarde | Croustade | Pastis gascon | Tourteau fromager | Fiadone | Canistrelli | Navette de Marseille | Galette charentaise | Broyé du Poitou | Crème Chantilly / Chantilly / Chantilly cream | Crème mousseline | Crème diplomate | Crème Saint-Honoré / Crème chiboust / Chiboust / Tarte chiboust | Frangipane / Crème d'amande / Almond cream | Pâte feuilletée / Puff pastry | Pâte brisée / Shortcrust | Pâte sucrée | Pâte sablée | Jalousie | Allumettes | Sacristain | Saint-Genix / Brioche de Saint-Genix | Pompe à l'huile | Treize desserts / Thirteen desserts | Bugne lyonnaise | Coussin de Lyon | Tarte aux pralines | Pain d'anis | Crème de marrons / Marron glacé | Omelette norvégienne / Baked Alaska | Poire belle Hélène / Pear belle Hélène | Pêche Melba / Peach Melba | Vacherin / Vacherin glacé | Nougat glacé | Petit beurre / Petit-Beurre / LU Petit Beurre / Véritable Petit Beurre | Palet breton | Galette Saint-Michel / Madeleine St Michel / St Michel | Flan parisien / Flan pâtissier / Flan
+# Widened 4 Dec 2026 (N35)
+4+ Gâteau au chocolat / French chocolate cake | Marquise au chocolat / Marquise | Reine de Saba / Gâteau Reine de Saba | Diplomate | Crème au chocolat | Pots de crème / Petit pot de crème / Pot de crème | Œufs au lait | Riz au lait | Teurgoule | Blanc-manger / Blancmange | Salambo / Salammbô | Carolines | Polka | Pont-neuf | Conversation | Arlettes | Rochers coco / Rocher coco | Congolais | Macaron de Saint-Émilion | Brioche aux pralines / Praluline | Tarte au fromage blanc | Bredele / Bredala | Berawecka | Springerle | Bergamote de Nancy / Bergamotes de Nancy | Galette comtoise | Tartelette / Tartelettes | Craquelin | Pâte à choux / Choux pastry | Crème au beurre / Buttercream | Berlingot / Berlingots | Bêtises de Cambrai | Dragées / Sugared almonds | Guimauve | Pâte d'amande | Nougatine | Gianduja | Truffes / Truffes au chocolat / Chocolate truffles | Orangettes | Palets d'or | Négus | Cramique | Cougnou | Pain à la grecque | Pogne / Pognes / Pogne de Romans | Suisse de Valence / Suisse | Tarte aux pralines roses | Tourte de blettes / Tarte aux blettes | Fougasse sucrée | Gibassier | Pain aux amandes | Japonais | Gâteau de crêpes / Mille crêpes / Mille crepe cake | Tarte au chocolat / Chocolate tart | Tarte aux poires / Pear tart / Tarte amandine | Tarte aux framboises / Raspberry tart | Tarte aux myrtilles / Blueberry tart | Tarte aux abricots / Apricot tart | Tarte alsacienne | Tarte aux quetsches | Tarte à la rhubarbe / Rhubarb tart | Gâteau au yaourt / Yoghurt cake / Yogurt cake | Gâteau de riz | Gâteau de semoule | Millas / Millassou | Cruchade | Gâteau à la broche | Biscuit cuiller / Biscuits à la cuillère / Ladyfingers / Boudoir | Petit écolier | Gâteau magique | Cake aux fruits / Fruit cake | Merveilleux | Gavottes | Croquant aux amandes | Cerises jubilé / Cherries jubilee | Bananes flambées / Bananas flambé | Coupe Danemark | Dame blanche | Café liégeois | Chocolat liégeois | Sorbet | Granité | Parfait | Gaufre / Gaufres / French waffle
+4~ Cronut | Cruffin | Croffle :: A croissant crossed with something else, born outside France. The deep allows it.
+4~ Spéculoos | Biscoff :: A spiced Belgian biscuit more than a French one, but Lille bakes it too. The deep allows it.
+x Tiramisu | Brownie | Cupcake | Muffin | Scone | Panna cotta | Black Forest cake :: A fine sweet, but not French.

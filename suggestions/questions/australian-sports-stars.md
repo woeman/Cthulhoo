@@ -6,7 +6,7 @@ Rules: Any Australian sportsman or sportswoman, past or present, from any sport,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (447 answers)
+## Accepted now (808 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -131,7 +131,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Michael Voss
 - Nathan Buckley
 - Adam Goodes
-- Lance Franklin — Buddy
+- Lance Franklin — Buddy | Buddy Franklin
 - Patrick Dangerfield
 - Barry Hall
 - Matthew Lloyd
@@ -152,7 +152,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Daisy Pearce
 - Erin Phillips
 
-### Tier 4: obscure (313)
+### Tier 4: obscure (674)
 
 - Wally Lewis — The King
 - Andrew Johns — Joey
@@ -467,13 +467,376 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kelsey-Lee Barber
 - Mackenzie Little
 - Warren Potent
+- Frank Beaurepaire
+- Boy Charlton — Andrew Charlton
+- John Konrads
+- Ilsa Konrads
+- Lorraine Crapp
+- Jon Henricks
+- Kevin Berry
+- David Theile
+- Michael Wenden
+- Brad Cooper
+- Mark Tonelli
+- Neil Brooks
+- Tracey Wickham
+- Michelle Ford
+- Daniel Kowalski
+- Hayley Lewis
+- Samantha Riley
+- Eamon Sullivan
+- Jessicah Schipper
+- James Magnussen
+- Brenton Rickard
+- Christian Sprenger
+- Mitch Larkin
+- Emily Seebohm
+- Zac Stubblety-Cook
+- Shayna Jack
+- Meg Harris
+- Sam Short
+- Ian Baker-Finch
+- Steve Elkington
+- Geoff Ogilvy
+- Stuart Appleby
+- Robert Allenby
+- Aaron Baddeley
+- Marc Leishman
+- Jan Stephenson
+- Rachel Hetherington
+- Hannah Green
+- Kel Nagle
+- David Graham
+- Wayne Grady
+- Min Woo Lee
+- Lucas Herbert
+- Allan Moffat
+- Larry Perkins
+- Glenn Seton
+- Garth Tander
+- Russell Ingall
+- Marcos Ambrose
+- Chaz Mostert
+- Will Power
+- Ryan Briscoe
+- Tim Schenken
+- Vern Schuppan
+- David Brabham
+- Jack Doohan
+- Troy Corser
+- Remy Gardner
+- Jason Crump
+- Leigh Adams
+- Chris Holder
+- Jason Doyle
+- Chad Reed
+- Jett Lawrence
+- Hunter Lawrence
+- Toby Price
+- Molly Taylor
+- Hubert Opperman
+- Russell Mockridge
+- Sid Patterson
+- Mark Renshaw
+- Michael Rogers
+- Baden Cooke
+- Matt Goss
+- Jack Haig
+- Chloe Hosking
+- Sara Carrigan
+- Oenone Wood
+- Kathy Watt
+- Gary Neiwand
+- Gout Gout
+- John Landy
+- Edwin Flack
+- Marlene Mathews
+- Ralph Doubell
+- Melinda Gainsford-Taylor
+- Emma George
+- Dmitri Markov
+- John Steffensen
+- Darren Clark
+- Eleanor Patterson
+- Michelle Jenneke
+- Linden Hall
+- Genevieve Gregson — Genevieve LaCaze
+- Brandon Starc
+- Jemima Montag
+- Dane Bird-Smith
+- Matthew Denny
+- Kurtis Marschall
+- Ash Moloney
+- Olli Hoare
+- Heather McKay
+- Geoff Hunt
+- Michelle Martin
+- Sarah Fitz-Gerald
+- Rodney Eyles
+- Chris Dittmar
+- David Palmer
+- Rachael Grinham
+- Natalie Grinham
+- John Bertrand
+- Tom Slingsby
+- Mathew Belcher — Mat Belcher
+- Malcolm Page
+- Nathan Outteridge
+- Iain Jensen
+- Matt Wearn
+- Jessica Watson
+- Kay Cottee
+- Jesse Martin
+- Mark Richards
+- Tom Carroll
+- Barton Lynch
+- Rabbit Bartholomew — Wayne Bartholomew
+- Pam Burridge
+- Midget Farrelly
+- Nat Young
+- Peter Townend
+- Sally Fitzgibbons
+- Molly Picklum
+- Jack Robinson
+- Ethan Ewing
+- Taj Burrow
+- Owen Wright
+- Julian Wilson
+- Zali Steggall
+- Jacqui Cooper
+- Dale Begg-Smith
+- Alex Pullin — Chumpy Pullin
+- Cooper Woods
+- Matt Graham
+- Britt Cox
+- Belle Brockhoff
+- Tess Coady
+- Laura Peel
+- Danielle Scott
+- Emma Snowsill
+- Emma Carney
+- Brad Beven
+- Greg Welch
+- Craig Alexander
+- Pete Jacobs
+- Loretta Harrop
+- Michellie Jones
+- Chris McCormack
+- James Tomkins
+- Drew Ginn
+- Mike McKay
+- Nick Green
+- Kim Brennan — Kim Crow
+- Bobby Pearce
+- Stuart Mackenzie
+- Clint Robinson
+- Andrew Hoy
+- Bill Roycroft
+- Gillian Rolton
+- Dean Lukin
+- Chantelle Newbery
+- Loudy Wiggins
+- Cassiel Rousseau
+- Georgia Godwin
+- Catherine Skinner
+- Siobhan Paton
+- Daniela di Toro
+- Cameron Green
+- Mitchell Marsh
+- Shaun Marsh
+- Geoff Marsh
+- Alex Carey
+- Tim Paine
+- Brad Haddin
+- Adam Zampa
+- Scott Boland
+- Peter Siddle
+- Ryan Harris
+- Brad Hogg
+- Damien Fleming
+- Craig McDermott
+- Terry Alderman
+- Geoff Lawson
+- Max Walker
+- Ian Redpath
+- Norm O'Neill
+- Lindsay Hassett
+- Bill Ponsford
+- Stan McCabe
+- Warwick Armstrong
+- Bill Woodfull
+- Monty Noble
+- Rachael Haynes
+- Jess Jonassen
+- Darcie Brown
+- Georgia Wareham
+- Mark Edmondson
+- Kerry Reid
+- Dianne Fromholtz
+- Rennae Stubbs
+- Alicia Molik
+- Casey Dellacqua
+- Storm Hunter — Storm Sanders
+- John Peers
+- Matt Ebden
+- Max Purcell
+- John Millman
+- Bernard Tomic
+- Paul McNamee
+- Peter McNamara
+- Harry Hopman
+- Jack Crawford
+- Norman Brookes
+- Adrian Quist
+- John Bromwich
+- Lesley Turner Bowrey
+- Daphne Akhurst
+- Kevin Sheedy
+- Jack Dyer — Captain Blood
+- Bob Skilton
+- Polly Farmer — Graham Farmer
+- Barry Cable
+- Alex Jesaulenko — Jezza
+- Peter Daicos
+- Tim Watson
+- Jim Stynes
+- Greg Williams
+- Michael O'Loughlin
+- Andrew McLeod
+- Mark Ricciuto
+- Ben Cousins
+- Sam Mitchell
+- Trent Cotchin
+- Christian Petracca
+- Clayton Oliver
+- Isaac Heeney
+- Errol Gulden
+- Eddie Betts
+- Shaun Burgoyne
+- Dermott Brereton
+- Bernie Quinlan
+- Tony Liberatore
+- Brent Harvey
+- Dane Swan
+- Jason Akermanis
+- Monique Conti
+- Steve Mortimer
+- Wayne Pearce
+- Ray Price
+- Mick Cronin
+- Brett Kenny
+- Steve Roach
+- Paul Vautin
+- Gene Miles
+- Glenn Lazarus
+- Kevin Walters
+- Hazem El Masri
+- Nathan Hindmarsh
+- Danny Buderus
+- Anthony Minichiello
+- Cameron Munster
+- Reece Walsh
+- Daly Cherry-Evans
+- Josh Addo-Carr
+- Damien Cook
+- Boyd Cordner
+- Jake Trbojevic
+- Valentine Holmes
+- Harry Grant
+- Mitchell Pearce
+- Glen Ella
+- Gary Ella
+- Simon Poidevin
+- Toutai Kefu
+- Chris Latham
+- Stirling Mortlock
+- Phil Waugh
+- Rocky Elsom
+- Drew Mitchell
+- Bernard Foley
+- Samu Kerevi
+- Ken Catchpole
+- Frank Farina
+- Ned Zelic
+- Paul Okon
+- Tony Vidmar
+- Aurelio Vidmar
+- Mark Milligan
+- Tom Rogic
+- Jackson Irvine
+- Ajdin Hrustic
+- Craig Goodwin
+- Harry Souttar
+- Nestory Irankunda
+- Mitchell Duke
+- Garang Kuol
+- Katrina Gorry
+- Tameka Yallop
+- Emily van Egmond
+- Clare Hunt
+- Teagan Micah
+- Clare Wheeler
+- Phil Smyth
+- Shane Heal
+- Mark Bradtke
+- Chris Anstey
+- Aron Baynes
+- Thon Maker
+- Matisse Thybulle
+- Josh Green
+- Sami Whitcomb
+- Leilani Mitchell
+- Jenna O'Hea
+- Kristi Harrower
+- Belinda Snell
+- Suzy Batkovic
+- Rachael Sporn
+- Sandy Brondello
+- Alanna Smith
+- Steph Talbot
+- Kelsey Browne
+- Jo Weston
+- Paige Hadley
+- Courtney Bruce
+- Sharni Layton
+- Catherine Cox
+- Bianca Chatfield
+- Natalie Medhurst
+- Nikki Hudson
+- Mark Knowles
+- Eddie Ockenden
+- Alexander Volkanovski — Volkanovski | Volk
+- Robert Whittaker — Bobby Knuckles
+- Tai Tuivasa
+- Jack Della Maddalena
+- Les Darcy
+- Dave Sands
+- Jimmy Carruthers
+- Rhea Ripley
+- Grayson Waller
+- Bart Cummings
+- Gai Waterhouse
+- Tommy Smith
+- Chris Waller
+- Scobie Breasley
+- George Moore
+- Darby Munro
+- Roy Higgins
+- Glen Boss
+- Darren Beadman
+- Kerrin McEvoy
+- Craig Williams
+- Simon Whitlock
+- Damon Heta
 
 ### Tier 6: rare jackpots (1)
 
 - Shirley Strickland
 
-## Refused on purpose (1)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Australian | Aussie | Athlete | Sportsperson | Wallabies | Kangaroos | Socceroos | Matildas | Boomers — "A team, not a person. Who is the star?"
+- Usain Bolt | Roger Federer | Serena Williams | Michael Jordan | Michael Phelps | Tiger Woods | Lionel Messi | Cristiano Ronaldo | Sachin Tendulkar | Wayne Gretzky | LeBron James | Lewis Hamilton | Novak Djokovic | Rafael Nadal — "A legend, but not an Australian one. The deep checked the passport."
+- Richie McCaw | Jonah Lomu | Dan Carter — "A legend, but a New Zealand one. The deep checked the passport."

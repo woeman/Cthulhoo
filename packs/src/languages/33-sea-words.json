@@ -8,7 +8,8 @@
   {
    "answer": "Ocean",
    "aliases": [
-    "World ocean"
+    "World ocean",
+    "Ocean blue"
    ],
    "tier": 1
   },
@@ -60,7 +61,10 @@
     "Breakers",
     "Rollers",
     "Whitecaps",
-    "White horses"
+    "White horses",
+    "Combers",
+    "Comber",
+    "Ocean waves"
    ],
    "tier": 2
   },
@@ -108,7 +112,8 @@
   {
    "answer": "Inlet",
    "aliases": [
-    "Arm of the sea"
+    "Arm of the sea",
+    "Sea arm"
    ],
    "tier": 2
   },
@@ -148,7 +153,8 @@
   {
    "answer": "Sea loch",
    "aliases": [
-    "Loch"
+    "Loch",
+    "Sea lough"
    ],
    "tier": 2
   },
@@ -212,6 +218,9 @@
   },
   {
    "answer": "Port",
+   "aliases": [
+    "Seaport"
+   ],
    "tier": 3
   },
   {
@@ -256,7 +265,12 @@
     "High tide",
     "Low tide",
     "Ebb tide",
-    "Flood tide"
+    "Flood tide",
+    "Spring tide",
+    "Neap tide",
+    "King tide",
+    "Ebb",
+    "Tidal"
    ],
    "tier": 3
   },
@@ -281,7 +295,8 @@
   {
    "answer": "Davy Jones' locker",
    "aliases": [
-    "Davy Jones's locker"
+    "Davy Jones's locker",
+    "Davy Jones"
    ],
    "tier": 3
   },
@@ -289,7 +304,8 @@
    "answer": "Whale-road",
    "tier": 3,
    "aliases": [
-    "Gannet's bath"
+    "Gannet's bath",
+    "Hronrad"
    ]
   },
   {
@@ -324,7 +340,9 @@
   {
    "answer": "Thalassa",
    "aliases": [
-    "Thalassic"
+    "Thalassic",
+    "Thalatta",
+    "Thalatta thalatta"
    ],
    "tier": 3
   },
@@ -579,6 +597,954 @@
   {
    "answer": "Oggin",
    "tier": 4
+  },
+  {
+   "answer": "Mer",
+   "tier": 4,
+   "aliases": [
+    "La mer"
+   ]
+  },
+  {
+   "answer": "Al-bahr",
+   "tier": 4
+  },
+  {
+   "answer": "Kai",
+   "tier": 4
+  },
+  {
+   "answer": "Laut",
+   "tier": 4
+  },
+  {
+   "answer": "Samudra",
+   "tier": 4
+  },
+  {
+   "answer": "Sagar",
+   "tier": 4,
+   "aliases": [
+    "Sagara"
+   ]
+  },
+  {
+   "answer": "Môr",
+   "tier": 4
+  },
+  {
+   "answer": "Yam",
+   "tier": 4
+  },
+  {
+   "answer": "Pontus",
+   "tier": 4,
+   "aliases": [
+    "Pontos"
+   ]
+  },
+  {
+   "answer": "Okeanos",
+   "tier": 4
+  },
+  {
+   "answer": "Sail-road",
+   "tier": 4
+  },
+  {
+   "answer": "Fish's bath",
+   "tier": 4,
+   "aliases": [
+    "Fishes' bath"
+   ]
+  },
+  {
+   "answer": "Seal's bath",
+   "tier": 4
+  },
+  {
+   "answer": "Anchorage",
+   "tier": 4
+  },
+  {
+   "answer": "Rock pool",
+   "tier": 4
+  },
+  {
+   "answer": "Tide pool",
+   "tier": 4,
+   "aliases": [
+    "Tidal pool"
+   ]
+  },
+  {
+   "answer": "Bodden",
+   "tier": 4
+  },
+  {
+   "answer": "Haff",
+   "tier": 4
+  },
+  {
+   "answer": "Liman",
+   "tier": 4
+  },
+  {
+   "answer": "Neritic",
+   "tier": 4,
+   "aliases": [
+    "Neritic zone"
+   ]
+  },
+  {
+   "answer": "Intertidal",
+   "tier": 4,
+   "aliases": [
+    "Intertidal zone"
+   ]
+  },
+  {
+   "answer": "Bathyal",
+   "tier": 4,
+   "aliases": [
+    "Bathyal zone"
+   ]
+  },
+  {
+   "answer": "Epipelagic",
+   "tier": 4,
+   "aliases": [
+    "Epipelagic zone",
+    "Sunlight zone"
+   ]
+  },
+  {
+   "answer": "Mesopelagic",
+   "tier": 4,
+   "aliases": [
+    "Mesopelagic zone",
+    "Twilight zone"
+   ]
+  },
+  {
+   "answer": "Bathypelagic",
+   "tier": 4,
+   "aliases": [
+    "Bathypelagic zone",
+    "Midnight zone"
+   ]
+  },
+  {
+   "answer": "Abyssopelagic",
+   "tier": 4,
+   "aliases": [
+    "Abyssopelagic zone"
+   ]
+  },
+  {
+   "answer": "Hadopelagic",
+   "tier": 4
+  },
+  {
+   "answer": "Great Belt",
+   "tier": 4
+  },
+  {
+   "answer": "Little Belt",
+   "tier": 4
+  },
+  {
+   "answer": "Dead Sea",
+   "tier": 4,
+   "aliases": [
+    "Salt Sea"
+   ],
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Red Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Black Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Caspian Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Coral Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "North Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Baltic Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Arabian Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "South China Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Caribbean Sea",
+   "tier": 4,
+   "aliases": [
+    "Caribbean"
+   ],
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Aegean Sea",
+   "tier": 4,
+   "aliases": [
+    "Aegean"
+   ],
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Adriatic Sea",
+   "tier": 4,
+   "aliases": [
+    "Adriatic"
+   ],
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Irish Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bering Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Sea of Japan",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Yellow Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Timor Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Arafura Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Weddell Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ross Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Barents Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Norwegian Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ionian Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Tyrrhenian Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ligurian Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Celtic Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Labrador Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Sea of Okhotsk",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Philippine Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Andaman Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Java Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Banda Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Sulu Sea",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Gulf of Mexico",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Persian Gulf",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Gulf of Carpentaria",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Spencer Gulf",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bay of Bengal",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bay of Biscay",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Hudson Bay",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Port Phillip Bay",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Moreton Bay",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Botany Bay",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Great Australian Bight",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bass Strait",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Torres Strait",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "English Channel",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Spanish Main",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Pacific Ocean",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Atlantic Ocean",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Arctic Ocean",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mariana Trench",
+   "tier": 4,
+   "aliases": [
+    "Marianas Trench"
+   ],
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Challenger Deep",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A particular sea. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Doldrums",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A stretch of ocean with a reputation. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Roaring Forties",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A stretch of ocean with a reputation. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Furious Fifties",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A stretch of ocean with a reputation. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Horse latitudes",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A stretch of ocean with a reputation. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Bermuda Triangle",
+   "tier": 4,
+   "aliases": [
+    "Devil's Triangle"
+   ],
+   "lenient": [
+    {
+     "line": "A stretch of ocean with a reputation. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Ocean current",
+   "tier": 4,
+   "aliases": [
+    "Current"
+   ],
+   "lenient": [
+    {
+     "line": "A river running through the sea. The deep lets it flow."
+    }
+   ]
+  },
+  {
+   "answer": "Gulf Stream",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A river running through the sea. The deep lets it flow."
+    }
+   ]
+  },
+  {
+   "answer": "Humboldt Current",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A river running through the sea. The deep lets it flow."
+    }
+   ]
+  },
+  {
+   "answer": "Kuroshio",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A river running through the sea. The deep lets it flow."
+    }
+   ]
+  },
+  {
+   "answer": "East Australian Current",
+   "tier": 4,
+   "aliases": [
+    "EAC"
+   ],
+   "lenient": [
+    {
+     "line": "A river running through the sea. The deep lets it flow."
+    }
+   ]
+  },
+  {
+   "answer": "Agulhas Current",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A river running through the sea. The deep lets it flow."
+    }
+   ]
+  },
+  {
+   "answer": "Labrador Current",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A river running through the sea. The deep lets it flow."
+    }
+   ]
+  },
+  {
+   "answer": "Antarctic Circumpolar Current",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A river running through the sea. The deep lets it flow."
+    }
+   ]
+  },
+  {
+   "answer": "Riptide",
+   "tier": 4,
+   "aliases": [
+    "Rip current"
+   ],
+   "lenient": [
+    {
+     "line": "A river running through the sea. The deep lets it flow."
+    }
+   ]
+  },
+  {
+   "answer": "Undertow",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A river running through the sea. The deep lets it flow."
+    }
+   ]
+  },
+  {
+   "answer": "Gyre",
+   "tier": 4,
+   "aliases": [
+    "Ocean gyre"
+   ],
+   "lenient": [
+    {
+     "line": "A river running through the sea. The deep lets it flow."
+    }
+   ]
+  },
+  {
+   "answer": "Tsunami",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "One wave, and a bad-tempered one. The deep lets it break."
+    }
+   ]
+  },
+  {
+   "answer": "Tidal wave",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "One wave, and a bad-tempered one. The deep lets it break."
+    }
+   ]
+  },
+  {
+   "answer": "Rogue wave",
+   "tier": 4,
+   "aliases": [
+    "Freak wave"
+   ],
+   "lenient": [
+    {
+     "line": "One wave, and a bad-tempered one. The deep lets it break."
+    }
+   ]
+  },
+  {
+   "answer": "Maelstrom",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The sea in a spin rather than the sea itself. The deep lets it pull you under."
+    }
+   ]
+  },
+  {
+   "answer": "Whirlpool",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The sea in a spin rather than the sea itself. The deep lets it pull you under."
+    }
+   ]
+  },
+  {
+   "answer": "Seabed",
+   "tier": 4,
+   "aliases": [
+    "Sea floor",
+    "Ocean floor",
+    "Sea bottom"
+   ],
+   "lenient": [
+    {
+     "line": "The floor rather than the water, but the deep lives down there. Allowed."
+    }
+   ]
+  },
+  {
+   "answer": "Seamount",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The floor rather than the water, but the deep lives down there. Allowed."
+    }
+   ]
+  },
+  {
+   "answer": "Salt lake",
+   "aliases": [
+    "Salt lakes",
+    "Saline lake"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Salt water with no sea attached. The deep counts it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Archipelago",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Islands now, but the word first meant the Aegean Sea itself. The deep remembers."
+    }
+   ]
+  },
+  {
+   "answer": "Foam",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Poets say the foam and mean the sea. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Nautical",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Ships rather than the sea, but the deep lets it sail."
+    }
+   ]
+  },
+  {
+   "answer": "Amphitrite",
+   "tier": 5,
+   "lenient": [
+    {
+     "line": "Homer's poetic name for the sea itself, as well as its queen. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tethys Ocean",
+   "aliases": [
+    "Tethys Sea",
+    "Tethys"
+   ],
+   "tier": 6,
+   "lore": "The ocean that lay between the old continents until they closed it, named for a Titaness of the sea."
+  },
+  {
+   "answer": "Panthalassa",
+   "aliases": [
+    "Panthalassic Ocean"
+   ],
+   "tier": 6,
+   "lore": "The one world ocean that surrounded Pangaea. Greek for all-sea."
+  },
+  {
+   "answer": "Iapetus Ocean",
+   "tier": 6,
+   "lore": "An ocean that closed over 400 million years ago. Its old seabed now lies folded inside the hills of Scotland and Newfoundland."
   }
  ],
  "traps": [
@@ -604,6 +1570,53 @@
     "Island"
    ],
    "reason": "Close, but a word for the sea itself?"
+  },
+  {
+   "answer": "Coast",
+   "aliases": [
+    "Coastline",
+    "Seaside",
+    "Seashore",
+    "Shoreline",
+    "Breakwater",
+    "Lighthouse",
+    "Jetty",
+    "Wharf",
+    "Seafront",
+    "Esplanade"
+   ],
+   "reason": "The edge of it. The deep wants the water itself."
+  },
+  {
+   "answer": "Mermaid",
+   "aliases": [
+    "Kraken",
+    "Leviathan",
+    "Sea serpent",
+    "Seahorse",
+    "Jellyfish",
+    "Starfish",
+    "Dolphin",
+    "Octopus",
+    "Seagull",
+    "Albatross",
+    "Seaweed",
+    "Plankton",
+    "Coral"
+   ],
+   "reason": "Something that lives in it. The deep wants the water itself."
+  },
+  {
+   "answer": "Neptune",
+   "aliases": [
+    "Poseidon",
+    "Triton"
+   ],
+   "reason": "The god, not the water he rules. The deep wants the sea itself."
+  },
+  {
+   "answer": "Thalassophobia",
+   "reason": "The fear of it, not the thing. The deep is flattered."
   }
  ],
  "section": "Word play"

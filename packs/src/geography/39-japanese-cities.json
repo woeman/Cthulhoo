@@ -10,7 +10,9 @@
    "aliases": [
     "Edo",
     "Tokio",
-    "Tokoyo"
+    "Tokoyo",
+    "Tokyo-to",
+    "Tokyo City"
    ],
    "tier": 1
   },
@@ -18,14 +20,18 @@
    "answer": "Kyoto",
    "aliases": [
     "Kioto",
-    "Kyouto"
+    "Kyouto",
+    "Heian-kyo",
+    "Kyoto-shi"
    ],
    "tier": 1
   },
   {
    "answer": "Osaka",
    "aliases": [
-    "Oosaka"
+    "Oosaka",
+    "Naniwa",
+    "Osaka-shi"
    ],
    "tier": 1
   },
@@ -39,6 +45,10 @@
   },
   {
    "answer": "Yokohama",
+   "aliases": [
+    "Yokohama City",
+    "Yokohama-shi"
+   ],
    "tier": 2
   },
   {
@@ -54,10 +64,18 @@
   },
   {
    "answer": "Nagoya",
+   "aliases": [
+    "Nagoya-shi",
+    "Nagoya City"
+   ],
    "tier": 2
   },
   {
    "answer": "Nara",
+   "aliases": [
+    "Heijo-kyo",
+    "Nara City"
+   ],
    "tier": 2
   },
   {
@@ -73,6 +91,10 @@
   },
   {
    "answer": "Kawasaki",
+   "aliases": [
+    "Kawasaki-shi",
+    "Kawasaki City"
+   ],
    "tier": 3
   },
   {
@@ -541,7 +563,10 @@
   },
   {
    "answer": "Gotemba",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Gotenba"
+   ]
   },
   {
    "answer": "Takaoka",
@@ -1055,7 +1080,10 @@
   },
   {
    "answer": "Minoh",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Mino-o"
+   ]
   },
   {
    "answer": "Yao",
@@ -1080,6 +1108,1938 @@
   {
    "answer": "Sakurai",
    "tier": 4
+  },
+  {
+   "answer": "Ebetsu",
+   "tier": 4
+  },
+  {
+   "answer": "Iwamizawa",
+   "tier": 4
+  },
+  {
+   "answer": "Fukagawa",
+   "tier": 4
+  },
+  {
+   "answer": "Nayoro",
+   "tier": 4
+  },
+  {
+   "answer": "Shibetsu",
+   "tier": 4
+  },
+  {
+   "answer": "Monbetsu",
+   "tier": 4,
+   "aliases": [
+    "Mombetsu"
+   ]
+  },
+  {
+   "answer": "Rumoi",
+   "tier": 4
+  },
+  {
+   "answer": "Nemuro",
+   "tier": 4
+  },
+  {
+   "answer": "Furano",
+   "tier": 4
+  },
+  {
+   "answer": "Noboribetsu",
+   "tier": 4
+  },
+  {
+   "answer": "Takikawa",
+   "tier": 4
+  },
+  {
+   "answer": "Esashi",
+   "tier": 4
+  },
+  {
+   "answer": "Matsumae",
+   "tier": 4
+  },
+  {
+   "answer": "Niseko",
+   "tier": 4
+  },
+  {
+   "answer": "Biei",
+   "tier": 4
+  },
+  {
+   "answer": "Hokuto",
+   "tier": 4
+  },
+  {
+   "answer": "Rausu",
+   "tier": 4
+  },
+  {
+   "answer": "Eniwa",
+   "tier": 4
+  },
+  {
+   "answer": "Ishikari",
+   "tier": 4
+  },
+  {
+   "answer": "Kitahiroshima",
+   "tier": 4
+  },
+  {
+   "answer": "Bibai",
+   "tier": 4
+  },
+  {
+   "answer": "Sunagawa",
+   "tier": 4
+  },
+  {
+   "answer": "Yubari",
+   "tier": 4
+  },
+  {
+   "answer": "Shiraoi",
+   "tier": 4
+  },
+  {
+   "answer": "Goshogawara",
+   "tier": 4
+  },
+  {
+   "answer": "Mutsu",
+   "tier": 4
+  },
+  {
+   "answer": "Towada",
+   "tier": 4
+  },
+  {
+   "answer": "Misawa",
+   "tier": 4
+  },
+  {
+   "answer": "Kuroishi",
+   "tier": 4
+  },
+  {
+   "answer": "Noshiro",
+   "tier": 4
+  },
+  {
+   "answer": "Odate",
+   "tier": 4
+  },
+  {
+   "answer": "Yokote",
+   "tier": 4
+  },
+  {
+   "answer": "Yuzawa",
+   "tier": 4
+  },
+  {
+   "answer": "Semboku",
+   "tier": 4,
+   "aliases": [
+    "Kakunodate"
+   ]
+  },
+  {
+   "answer": "Kitakami",
+   "tier": 4
+  },
+  {
+   "answer": "Oshu",
+   "tier": 4
+  },
+  {
+   "answer": "Ofunato",
+   "tier": 4
+  },
+  {
+   "answer": "Kamaishi",
+   "tier": 4
+  },
+  {
+   "answer": "Rikuzentakata",
+   "tier": 4
+  },
+  {
+   "answer": "Natori",
+   "tier": 4
+  },
+  {
+   "answer": "Shiogama",
+   "tier": 4
+  },
+  {
+   "answer": "Matsushima",
+   "tier": 4
+  },
+  {
+   "answer": "Kurihara",
+   "tier": 4
+  },
+  {
+   "answer": "Iwanuma",
+   "tier": 4
+  },
+  {
+   "answer": "Shiroishi",
+   "tier": 4
+  },
+  {
+   "answer": "Yonezawa",
+   "tier": 4
+  },
+  {
+   "answer": "Tendo",
+   "tier": 4
+  },
+  {
+   "answer": "Sagae",
+   "tier": 4
+  },
+  {
+   "answer": "Higashine",
+   "tier": 4
+  },
+  {
+   "answer": "Kaminoyama",
+   "tier": 4
+  },
+  {
+   "answer": "Shinjo",
+   "tier": 4
+  },
+  {
+   "answer": "Sukagawa",
+   "tier": 4
+  },
+  {
+   "answer": "Minamisoma",
+   "tier": 4
+  },
+  {
+   "answer": "Nihonmatsu",
+   "tier": 4
+  },
+  {
+   "answer": "Kitakata",
+   "tier": 4
+  },
+  {
+   "answer": "Shirakawa",
+   "tier": 4
+  },
+  {
+   "answer": "Namie",
+   "tier": 4
+  },
+  {
+   "answer": "Futaba",
+   "tier": 4
+  },
+  {
+   "answer": "Okuma",
+   "tier": 4
+  },
+  {
+   "answer": "Tomioka",
+   "tier": 4
+  },
+  {
+   "answer": "Hitachinaka",
+   "tier": 4
+  },
+  {
+   "answer": "Tsuchiura",
+   "tier": 4
+  },
+  {
+   "answer": "Ryugasaki",
+   "tier": 4
+  },
+  {
+   "answer": "Toride",
+   "tier": 4
+  },
+  {
+   "answer": "Moriya",
+   "tier": 4
+  },
+  {
+   "answer": "Nasushiobara",
+   "tier": 4
+  },
+  {
+   "answer": "Kanuma",
+   "tier": 4
+  },
+  {
+   "answer": "Isesaki",
+   "tier": 4
+  },
+  {
+   "answer": "Ota",
+   "tier": 4
+  },
+  {
+   "answer": "Numata",
+   "tier": 4
+  },
+  {
+   "answer": "Kusatsu",
+   "tier": 4
+  },
+  {
+   "answer": "Fukaya",
+   "tier": 4
+  },
+  {
+   "answer": "Honjo",
+   "tier": 4
+  },
+  {
+   "answer": "Kasukabe",
+   "tier": 4
+  },
+  {
+   "answer": "Warabi",
+   "tier": 4
+  },
+  {
+   "answer": "Toda",
+   "tier": 4
+  },
+  {
+   "answer": "Niiza",
+   "tier": 4
+  },
+  {
+   "answer": "Iruma",
+   "tier": 4
+  },
+  {
+   "answer": "Hanno",
+   "tier": 4
+  },
+  {
+   "answer": "Narashino",
+   "tier": 4
+  },
+  {
+   "answer": "Yachiyo",
+   "tier": 4
+  },
+  {
+   "answer": "Nagareyama",
+   "tier": 4
+  },
+  {
+   "answer": "Abiko",
+   "tier": 4
+  },
+  {
+   "answer": "Kamagaya",
+   "tier": 4
+  },
+  {
+   "answer": "Ichihara",
+   "tier": 4
+  },
+  {
+   "answer": "Mobara",
+   "tier": 4
+  },
+  {
+   "answer": "Katsuura",
+   "tier": 4
+  },
+  {
+   "answer": "Futtsu",
+   "tier": 4
+  },
+  {
+   "answer": "Kimitsu",
+   "tier": 4
+  },
+  {
+   "answer": "Sodegaura",
+   "tier": 4
+  },
+  {
+   "answer": "Kamogawa",
+   "tier": 4
+  },
+  {
+   "answer": "Hino",
+   "tier": 4
+  },
+  {
+   "answer": "Kodaira",
+   "tier": 4
+  },
+  {
+   "answer": "Higashimurayama",
+   "tier": 4
+  },
+  {
+   "answer": "Ome",
+   "tier": 4
+  },
+  {
+   "answer": "Akishima",
+   "tier": 4
+  },
+  {
+   "answer": "Kunitachi",
+   "tier": 4
+  },
+  {
+   "answer": "Inagi",
+   "tier": 4
+  },
+  {
+   "answer": "Komae",
+   "tier": 4
+  },
+  {
+   "answer": "Isehara",
+   "tier": 4
+  },
+  {
+   "answer": "Ayase",
+   "tier": 4
+  },
+  {
+   "answer": "Otsuki",
+   "tier": 4
+  },
+  {
+   "answer": "Minobu",
+   "tier": 4
+  },
+  {
+   "answer": "Kai",
+   "tier": 4
+  },
+  {
+   "answer": "Yamanashi",
+   "tier": 4
+  },
+  {
+   "answer": "Fuefuki",
+   "tier": 4
+  },
+  {
+   "answer": "Mishima",
+   "tier": 4
+  },
+  {
+   "answer": "Fuji City",
+   "tier": 4,
+   "aliases": [
+    "Fuji-shi"
+   ]
+  },
+  {
+   "answer": "Shimizu",
+   "tier": 4
+  },
+  {
+   "answer": "Fujieda",
+   "tier": 4
+  },
+  {
+   "answer": "Shimada",
+   "tier": 4
+  },
+  {
+   "answer": "Fukuroi",
+   "tier": 4
+  },
+  {
+   "answer": "Kosai",
+   "tier": 4
+  },
+  {
+   "answer": "Izu",
+   "tier": 4
+  },
+  {
+   "answer": "Izunokuni",
+   "tier": 4
+  },
+  {
+   "answer": "Susono",
+   "tier": 4
+  },
+  {
+   "answer": "Makinohara",
+   "tier": 4
+  },
+  {
+   "answer": "Omaezaki",
+   "tier": 4
+  },
+  {
+   "answer": "Kikugawa",
+   "tier": 4
+  },
+  {
+   "answer": "Nishio",
+   "tier": 4
+  },
+  {
+   "answer": "Hekinan",
+   "tier": 4
+  },
+  {
+   "answer": "Chiryu",
+   "tier": 4
+  },
+  {
+   "answer": "Kiyosu",
+   "tier": 4
+  },
+  {
+   "answer": "Aisai",
+   "tier": 4
+  },
+  {
+   "answer": "Konan",
+   "tier": 4
+  },
+  {
+   "answer": "Owariasahi",
+   "tier": 4
+  },
+  {
+   "answer": "Nagakute",
+   "tier": 4
+  },
+  {
+   "answer": "Nisshin",
+   "tier": 4
+  },
+  {
+   "answer": "Toyokawa",
+   "tier": 4
+  },
+  {
+   "answer": "Tsushima",
+   "tier": 4
+  },
+  {
+   "answer": "Gero",
+   "tier": 4
+  },
+  {
+   "answer": "Mizunami",
+   "tier": 4
+  },
+  {
+   "answer": "Kani",
+   "tier": 4
+  },
+  {
+   "answer": "Minokamo",
+   "tier": 4
+  },
+  {
+   "answer": "Kakamigahara",
+   "tier": 4
+  },
+  {
+   "answer": "Mino",
+   "tier": 4
+  },
+  {
+   "answer": "Kumano",
+   "tier": 4
+  },
+  {
+   "answer": "Owase",
+   "tier": 4
+  },
+  {
+   "answer": "Iga",
+   "tier": 4
+  },
+  {
+   "answer": "Nabari",
+   "tier": 4
+  },
+  {
+   "answer": "Kameyama",
+   "tier": 4
+  },
+  {
+   "answer": "Kuwana",
+   "tier": 4
+  },
+  {
+   "answer": "Inabe",
+   "tier": 4
+  },
+  {
+   "answer": "Nagahama",
+   "tier": 4
+  },
+  {
+   "answer": "Omihachiman",
+   "tier": 4
+  },
+  {
+   "answer": "Ritto",
+   "tier": 4
+  },
+  {
+   "answer": "Moriyama",
+   "tier": 4
+  },
+  {
+   "answer": "Takashima",
+   "tier": 4
+  },
+  {
+   "answer": "Higashiomi",
+   "tier": 4
+  },
+  {
+   "answer": "Maibara",
+   "tier": 4
+  },
+  {
+   "answer": "Kurobe",
+   "tier": 4
+  },
+  {
+   "answer": "Nanto",
+   "tier": 4
+  },
+  {
+   "answer": "Oyabe",
+   "tier": 4
+  },
+  {
+   "answer": "Namerikawa",
+   "tier": 4
+  },
+  {
+   "answer": "Hakui",
+   "tier": 4
+  },
+  {
+   "answer": "Nonoichi",
+   "tier": 4
+  },
+  {
+   "answer": "Hakusan",
+   "tier": 4
+  },
+  {
+   "answer": "Echizen",
+   "tier": 4
+  },
+  {
+   "answer": "Awara",
+   "tier": 4
+  },
+  {
+   "answer": "Kashiwazaki",
+   "tier": 4
+  },
+  {
+   "answer": "Ojiya",
+   "tier": 4
+  },
+  {
+   "answer": "Tokamachi",
+   "tier": 4
+  },
+  {
+   "answer": "Uonuma",
+   "tier": 4
+  },
+  {
+   "answer": "Itoigawa",
+   "tier": 4
+  },
+  {
+   "answer": "Myoko",
+   "tier": 4
+  },
+  {
+   "answer": "Sado",
+   "tier": 4
+  },
+  {
+   "answer": "Gosen",
+   "tier": 4
+  },
+  {
+   "answer": "Mitsuke",
+   "tier": 4
+  },
+  {
+   "answer": "Hakuba",
+   "tier": 4
+  },
+  {
+   "answer": "Nozawa Onsen",
+   "tier": 4
+  },
+  {
+   "answer": "Komoro",
+   "tier": 4
+  },
+  {
+   "answer": "Ina",
+   "tier": 4
+  },
+  {
+   "answer": "Komagane",
+   "tier": 4
+  },
+  {
+   "answer": "Omachi",
+   "tier": 4
+  },
+  {
+   "answer": "Shiojiri",
+   "tier": 4
+  },
+  {
+   "answer": "Chikuma",
+   "tier": 4
+  },
+  {
+   "answer": "Suzaka",
+   "tier": 4
+  },
+  {
+   "answer": "Iiyama",
+   "tier": 4
+  },
+  {
+   "answer": "Miyazu",
+   "tier": 4
+  },
+  {
+   "answer": "Ayabe",
+   "tier": 4
+  },
+  {
+   "answer": "Kyotango",
+   "tier": 4
+  },
+  {
+   "answer": "Nantan",
+   "tier": 4
+  },
+  {
+   "answer": "Muko",
+   "tier": 4
+  },
+  {
+   "answer": "Nagaokakyo",
+   "tier": 4
+  },
+  {
+   "answer": "Yawata",
+   "tier": 4
+  },
+  {
+   "answer": "Kyotanabe",
+   "tier": 4
+  },
+  {
+   "answer": "Kizugawa",
+   "tier": 4
+  },
+  {
+   "answer": "Ikeda",
+   "tier": 4
+  },
+  {
+   "answer": "Ibaraki",
+   "tier": 4
+  },
+  {
+   "answer": "Neyagawa",
+   "tier": 4
+  },
+  {
+   "answer": "Moriguchi",
+   "tier": 4
+  },
+  {
+   "answer": "Kadoma",
+   "tier": 4
+  },
+  {
+   "answer": "Daito",
+   "tier": 4
+  },
+  {
+   "answer": "Fujiidera",
+   "tier": 4
+  },
+  {
+   "answer": "Habikino",
+   "tier": 4
+  },
+  {
+   "answer": "Izumi",
+   "tier": 4
+  },
+  {
+   "answer": "Kaizuka",
+   "tier": 4
+  },
+  {
+   "answer": "Sennan",
+   "tier": 4
+  },
+  {
+   "answer": "Hannan",
+   "tier": 4
+  },
+  {
+   "answer": "Takaishi",
+   "tier": 4
+  },
+  {
+   "answer": "Settsu",
+   "tier": 4
+  },
+  {
+   "answer": "Kashiwara",
+   "tier": 4
+  },
+  {
+   "answer": "Kawachinagano",
+   "tier": 4
+  },
+  {
+   "answer": "Kakogawa",
+   "tier": 4
+  },
+  {
+   "answer": "Tatsuno",
+   "tier": 4
+  },
+  {
+   "answer": "Ako",
+   "tier": 4
+  },
+  {
+   "answer": "Aioi",
+   "tier": 4
+  },
+  {
+   "answer": "Kinosaki",
+   "tier": 4,
+   "aliases": [
+    "Kinosaki Onsen"
+   ]
+  },
+  {
+   "answer": "Tamba",
+   "tier": 4
+  },
+  {
+   "answer": "Tamba-Sasayama",
+   "tier": 4
+  },
+  {
+   "answer": "Kawanishi",
+   "tier": 4
+  },
+  {
+   "answer": "Itami",
+   "tier": 4
+  },
+  {
+   "answer": "Awaji",
+   "tier": 4
+  },
+  {
+   "answer": "Minamiawaji",
+   "tier": 4
+  },
+  {
+   "answer": "Miki",
+   "tier": 4
+  },
+  {
+   "answer": "Kasai",
+   "tier": 4
+  },
+  {
+   "answer": "Nishiwaki",
+   "tier": 4
+  },
+  {
+   "answer": "Asago",
+   "tier": 4
+  },
+  {
+   "answer": "Yamatokoriyama",
+   "tier": 4
+  },
+  {
+   "answer": "Gojo",
+   "tier": 4
+  },
+  {
+   "answer": "Gose",
+   "tier": 4
+  },
+  {
+   "answer": "Yoshino",
+   "tier": 4
+  },
+  {
+   "answer": "Yamatotakada",
+   "tier": 4
+  },
+  {
+   "answer": "Katsuragi",
+   "tier": 4
+  },
+  {
+   "answer": "Hashimoto",
+   "tier": 4
+  },
+  {
+   "answer": "Kainan",
+   "tier": 4
+  },
+  {
+   "answer": "Gobo",
+   "tier": 4
+  },
+  {
+   "answer": "Kushimoto",
+   "tier": 4
+  },
+  {
+   "answer": "Shingu",
+   "tier": 4
+  },
+  {
+   "answer": "Iwade",
+   "tier": 4
+  },
+  {
+   "answer": "Kinokawa",
+   "tier": 4
+  },
+  {
+   "answer": "Yonago",
+   "tier": 4
+  },
+  {
+   "answer": "Kurayoshi",
+   "tier": 4
+  },
+  {
+   "answer": "Sakaiminato",
+   "tier": 4
+  },
+  {
+   "answer": "Oda",
+   "tier": 4
+  },
+  {
+   "answer": "Masuda",
+   "tier": 4
+  },
+  {
+   "answer": "Yasugi",
+   "tier": 4
+  },
+  {
+   "answer": "Unnan",
+   "tier": 4
+  },
+  {
+   "answer": "Gotsu",
+   "tier": 4
+  },
+  {
+   "answer": "Takahashi",
+   "tier": 4
+  },
+  {
+   "answer": "Niimi",
+   "tier": 4
+  },
+  {
+   "answer": "Bizen",
+   "tier": 4
+  },
+  {
+   "answer": "Setouchi",
+   "tier": 4
+  },
+  {
+   "answer": "Kasaoka",
+   "tier": 4
+  },
+  {
+   "answer": "Soja",
+   "tier": 4
+  },
+  {
+   "answer": "Tamano",
+   "tier": 4
+  },
+  {
+   "answer": "Maniwa",
+   "tier": 4
+  },
+  {
+   "answer": "Mihara",
+   "tier": 4
+  },
+  {
+   "answer": "Higashihiroshima",
+   "tier": 4
+  },
+  {
+   "answer": "Takehara",
+   "tier": 4
+  },
+  {
+   "answer": "Miyoshi",
+   "tier": 4
+  },
+  {
+   "answer": "Shobara",
+   "tier": 4
+  },
+  {
+   "answer": "Etajima",
+   "tier": 4
+  },
+  {
+   "answer": "Yanai",
+   "tier": 4
+  },
+  {
+   "answer": "Hikari",
+   "tier": 4
+  },
+  {
+   "answer": "Kudamatsu",
+   "tier": 4
+  },
+  {
+   "answer": "Shunan",
+   "tier": 4
+  },
+  {
+   "answer": "Hofu",
+   "tier": 4
+  },
+  {
+   "answer": "Sanyo-Onoda",
+   "tier": 4
+  },
+  {
+   "answer": "Komatsushima",
+   "tier": 4
+  },
+  {
+   "answer": "Yoshinogawa",
+   "tier": 4
+  },
+  {
+   "answer": "Sakaide",
+   "tier": 4
+  },
+  {
+   "answer": "Marugame",
+   "tier": 4
+  },
+  {
+   "answer": "Zentsuji",
+   "tier": 4
+  },
+  {
+   "answer": "Kanonji",
+   "tier": 4
+  },
+  {
+   "answer": "Mitoyo",
+   "tier": 4
+  },
+  {
+   "answer": "Sanuki",
+   "tier": 4
+  },
+  {
+   "answer": "Shodoshima",
+   "tier": 4
+  },
+  {
+   "answer": "Niihama",
+   "tier": 4
+  },
+  {
+   "answer": "Saijo",
+   "tier": 4
+  },
+  {
+   "answer": "Shikokuchuo",
+   "tier": 4
+  },
+  {
+   "answer": "Ozu",
+   "tier": 4
+  },
+  {
+   "answer": "Yawatahama",
+   "tier": 4
+  },
+  {
+   "answer": "Iyo",
+   "tier": 4
+  },
+  {
+   "answer": "Toon",
+   "tier": 4
+  },
+  {
+   "answer": "Seiyo",
+   "tier": 4
+  },
+  {
+   "answer": "Muroto",
+   "tier": 4
+  },
+  {
+   "answer": "Aki",
+   "tier": 4
+  },
+  {
+   "answer": "Nankoku",
+   "tier": 4
+  },
+  {
+   "answer": "Tosa",
+   "tier": 4
+  },
+  {
+   "answer": "Susaki",
+   "tier": 4
+  },
+  {
+   "answer": "Shimanto",
+   "tier": 4
+  },
+  {
+   "answer": "Sukumo",
+   "tier": 4
+  },
+  {
+   "answer": "Tosashimizu",
+   "tier": 4
+  },
+  {
+   "answer": "Wakamatsu",
+   "tier": 4
+  },
+  {
+   "answer": "Iizuka",
+   "tier": 4
+  },
+  {
+   "answer": "Tagawa",
+   "tier": 4
+  },
+  {
+   "answer": "Omuta",
+   "tier": 4
+  },
+  {
+   "answer": "Chikugo",
+   "tier": 4
+  },
+  {
+   "answer": "Dazaifu",
+   "tier": 4
+  },
+  {
+   "answer": "Chikushino",
+   "tier": 4
+  },
+  {
+   "answer": "Kasuga",
+   "tier": 4
+  },
+  {
+   "answer": "Onojo",
+   "tier": 4
+  },
+  {
+   "answer": "Munakata",
+   "tier": 4
+  },
+  {
+   "answer": "Fukutsu",
+   "tier": 4
+  },
+  {
+   "answer": "Ureshino",
+   "tier": 4
+  },
+  {
+   "answer": "Tosu",
+   "tier": 4
+  },
+  {
+   "answer": "Ogi",
+   "tier": 4
+  },
+  {
+   "answer": "Isahaya",
+   "tier": 4
+  },
+  {
+   "answer": "Omura",
+   "tier": 4
+  },
+  {
+   "answer": "Unzen",
+   "tier": 4
+  },
+  {
+   "answer": "Minamishimabara",
+   "tier": 4
+  },
+  {
+   "answer": "Hirado",
+   "tier": 4
+  },
+  {
+   "answer": "Matsuura",
+   "tier": 4
+  },
+  {
+   "answer": "Iki",
+   "tier": 4
+  },
+  {
+   "answer": "Yatsushiro",
+   "tier": 4
+  },
+  {
+   "answer": "Hitoyoshi",
+   "tier": 4
+  },
+  {
+   "answer": "Minamata",
+   "tier": 4
+  },
+  {
+   "answer": "Uto",
+   "tier": 4
+  },
+  {
+   "answer": "Kikuchi",
+   "tier": 4
+  },
+  {
+   "answer": "Aso",
+   "tier": 4
+  },
+  {
+   "answer": "Tamana",
+   "tier": 4
+  },
+  {
+   "answer": "Yamaga",
+   "tier": 4
+  },
+  {
+   "answer": "Nakatsu",
+   "tier": 4
+  },
+  {
+   "answer": "Usa",
+   "tier": 4
+  },
+  {
+   "answer": "Bungotakada",
+   "tier": 4
+  },
+  {
+   "answer": "Kitsuki",
+   "tier": 4
+  },
+  {
+   "answer": "Yufu",
+   "tier": 4,
+   "aliases": [
+    "Yufuin"
+   ]
+  },
+  {
+   "answer": "Usuki",
+   "tier": 4
+  },
+  {
+   "answer": "Tsukumi",
+   "tier": 4
+  },
+  {
+   "answer": "Saiki",
+   "tier": 4
+  },
+  {
+   "answer": "Bungo-ono",
+   "tier": 4
+  },
+  {
+   "answer": "Hyuga",
+   "tier": 4
+  },
+  {
+   "answer": "Nichinan",
+   "tier": 4
+  },
+  {
+   "answer": "Kobayashi",
+   "tier": 4
+  },
+  {
+   "answer": "Ebino",
+   "tier": 4
+  },
+  {
+   "answer": "Miyakonojo",
+   "tier": 4
+  },
+  {
+   "answer": "Saito",
+   "tier": 4
+  },
+  {
+   "answer": "Takachiho",
+   "tier": 4
+  },
+  {
+   "answer": "Satsumasendai",
+   "tier": 4
+  },
+  {
+   "answer": "Makurazaki",
+   "tier": 4
+  },
+  {
+   "answer": "Minamikyushu",
+   "tier": 4
+  },
+  {
+   "answer": "Kanoya",
+   "tier": 4
+  },
+  {
+   "answer": "Shibushi",
+   "tier": 4
+  },
+  {
+   "answer": "Amami",
+   "tier": 4
+  },
+  {
+   "answer": "Nishinoomote",
+   "tier": 4
+  },
+  {
+   "answer": "Urasoe",
+   "tier": 4
+  },
+  {
+   "answer": "Ginowan",
+   "tier": 4
+  },
+  {
+   "answer": "Tomigusuku",
+   "tier": 4
+  },
+  {
+   "answer": "Itoman",
+   "tier": 4
+  },
+  {
+   "answer": "Nanjo",
+   "tier": 4
+  },
+  {
+   "answer": "Uruma",
+   "tier": 4
+  },
+  {
+   "answer": "Chatan",
+   "tier": 4
+  },
+  {
+   "answer": "Onna",
+   "tier": 4
+  },
+  {
+   "answer": "Motobu",
+   "tier": 4
+  },
+  {
+   "answer": "Kunigami",
+   "tier": 4
+  },
+  {
+   "answer": "Yonaguni",
+   "tier": 4
+  },
+  {
+   "answer": "Taketomi",
+   "tier": 4
+  },
+  {
+   "answer": "Chiyoda",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Minato",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Bunkyo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Taito",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Sumida",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Shinagawa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Meguro",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Setagaya",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Suginami",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Toshima",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Arakawa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Itabashi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Nerima",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Adachi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Katsushika",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Edogawa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Ueno",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Odaiba",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Nihonbashi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Ebisu",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Shimokitazawa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Kichijoji",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Ryogoku",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Tsukiji",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Shimbashi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Marunouchi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Akasaka",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Aoyama",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Omotesando",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Daikanyama",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Nakameguro",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Koenji",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Kagurazaka",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Yanaka",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Sugamo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Kanda",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Toyosu",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Kabukicho",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of Tokyo rather than a city of its own. The deep has been lost in it too."
+    }
+   ]
+  },
+  {
+   "answer": "Gion",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Arashiyama",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Fushimi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Higashiyama",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Pontocho",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Namba",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Umeda",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Dotonbori",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Shinsekai",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Tennoji",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Shinsaibashi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Minato Mirai",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Kannai",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Motomachi",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Sannomiya",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Kitano",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Susukino",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Tenjin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Nakasu",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A district of a bigger city rather than a city of its own. The deep has wandered it too."
+    }
+   ]
+  },
+  {
+   "answer": "Miyajima",
+   "aliases": [
+    "Itsukushima"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An island shrine town, now part of Hatsukaichi. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1105,6 +3065,31 @@
     "Bangkok"
    ],
    "reason": "A fine city, but not in Japan."
+  },
+  {
+   "answer": "Shimane",
+   "reason": "A prefecture, not a city. The deep wants its capital."
+  },
+  {
+   "answer": "Hong Kong",
+   "aliases": [
+    "Singapore",
+    "Manila",
+    "Pyongyang",
+    "Vladivostok",
+    "Incheon",
+    "Kaohsiung"
+   ],
+   "reason": "A fine city, but not in Japan."
+  },
+  {
+   "answer": "Neo-Tokyo",
+   "aliases": [
+    "Konoha",
+    "Konohagakure",
+    "Hidden Leaf Village"
+   ],
+   "reason": "A city from anime. The deep wants one on a map."
   }
  ],
  "section": "World"

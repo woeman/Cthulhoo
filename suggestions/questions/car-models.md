@@ -6,15 +6,15 @@ Rules: A model, not just the maker: Corolla, Commodore, Model T. The make may be
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (928 answers)
+## Accepted now (1593 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (15)
 
 - Corolla — Toyota Corolla
-- Commodore — Holden Commodore | VB Commodore | VE Commodore | VF Commodore | VL Commodore | VN Commodore | VT Commodore | VZ Commodore | Commo
-- Falcon — Ford Falcon | XY Falcon | GT Falcon | FG Falcon | BA Falcon | AU Falcon | XR6 | XR8 | Falcon GT
+- Commodore — Holden Commodore | VB Commodore | VE Commodore | VF Commodore | VL Commodore | VN Commodore | VT Commodore | VZ Commodore | Commo | VB | VC | VH | VK | VL | VN | VP | VR | VS | VT | VX | VY | VZ | VE | VF | VC Commodore | VH Commodore | VK Commodore | VP Commodore | VR Commodore | VS Commodore | VX Commodore | VY Commodore | Commodore SS | SS Commodore | Commodore Executive | Commodore Vacationer | ZB Commodore | Holden Commodore ZB
+- Falcon — Ford Falcon | XY Falcon | GT Falcon | FG Falcon | BA Falcon | AU Falcon | XR6 | XR8 | Falcon GT | GT-HO | Falcon GTHO | GTHO Phase III | Phase III | XY | XA | XB | XC | XD | XA Falcon | XB Falcon | XC Falcon | XD Falcon | XE Falcon | XF Falcon | XW Falcon | XR Falcon | XT Falcon | XK Falcon | XL Falcon | XM Falcon | XP Falcon | EA Falcon | EB Falcon | ED Falcon | EF Falcon | EL Falcon | BF Falcon | FG X Falcon | FGX | Ford XB | Ford XY | Ford XA | Falcon 500 | Falcon Futura | Futura | Falcon Sprint | XR6 Turbo | Falcon XR6 | Falcon XR8
 - Hilux — Toyota Hilux | Hilux ute
 - Ranger — Ford Ranger | Raptor | Ranger Raptor
 - Model T — Ford Model T | Tin Lizzie
@@ -30,11 +30,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (471)
 
-- Golf — VW Golf | Volkswagen Golf | Golf GTI | GTI | Rabbit
-- Civic — Honda Civic
-- Accord — Honda Accord
+- Golf — VW Golf | Volkswagen Golf | Golf GTI | GTI | Rabbit | Golf R | Golf Cabriolet | Golf GTI Mk1
+- Civic — Honda Civic | Type R | Civic Type R
+- Accord — Honda Accord | Accord Euro
 - RAV4 — Toyota RAV4
-- LandCruiser — Toyota LandCruiser | Cruiser
+- LandCruiser — Toyota LandCruiser | Cruiser | 70 Series | LandCruiser 70 | LC70 | 200 Series | 300 Series
 - Troopy — Troop Carrier
 - Prado — LandCruiser Prado
 - Sahara
@@ -53,7 +53,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - HG Holden
 - Premier — Holden Premier
 - Belmont
-- Monaro — Holden Monaro
+- Monaro — Holden Monaro | Monaro GTS | HK Monaro | HQ Monaro | CV8 Monaro | Monaro CV8 | GTS Monaro | Holden Monaro GTS
 - HSV
 - Barina — Holden Barina
 - Astra — Holden Astra
@@ -71,12 +71,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jackaroo
 - Territory — Ford Territory
 - Fairlane — Ford Fairlane
-- LTD
+- LTD — LTD Ford | Ford LTD Landau | Landau
 - Ford LTD
 - Laser — Ford Laser
 - Festiva
 - Telstar
-- Cortina — Ford Cortina
+- Cortina — Ford Cortina | Cortina TC | Ford Cortina TC | Cortina Mk1
 - Escort — Ford Escort
 - Capri — Ford Capri
 - Fiesta — Ford Fiesta
@@ -111,7 +111,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Probe
 - Fusion
 - Mach-E — Mustang Mach-E
-- Yaris — Toyota Yaris
+- Yaris — Toyota Yaris | GR Yaris | Toyota GR Yaris
 - Echo
 - Prius — Toyota Prius
 - Kluger
@@ -120,7 +120,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - HiAce
 - Coaster
 - Celica
-- Supra
+- Supra — GR Supra | Mk4 Supra | Supra Mk4 | Toyota Supra
 - MR2
 - Corona
 - Crown
@@ -146,16 +146,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lancer — Mitsubishi Lancer
 - Evo
 - Lancer Evolution — Lancer Evo
-- Pajero — Mitsubishi Pajero
+- Pajero — Mitsubishi Pajero | Pajero Sport | Pajero iO | Pajero Pinin
 - Triton — Mitsubishi Triton
 - Outlander
-- Magna
+- Magna — Mitsubishi Magna
 - Verada
 - Sigma
 - Colt
 - Galant
 - Starion
-- 3000GT
+- 3000GT — Mitsubishi GTO | Mitsubishi 3000GT
 - ASX
 - Eclipse
 - Express
@@ -211,7 +211,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tribute
 - Bongo
 - Eunos
-- WRX — Subaru WRX
+- WRX — Subaru WRX | WRX STI | Subaru WRX STI
 - Impreza — Subaru Impreza
 - STI
 - Forester — Subaru Forester
@@ -248,7 +248,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tucson
 - Santa Fe
 - Kona
-- Ioniq — Ioniq 5
+- Ioniq — Ioniq 5 | Ioniq 6
 - Veloster
 - Palisade
 - Venue
@@ -257,7 +257,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - i20
 - i40
 - Grandeur
-- Polo — VW Polo
+- Polo — VW Polo | Polo GTI
 - Passat
 - Jetta
 - Tiguan
@@ -365,9 +365,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bluesmobile
 - Wagon Queen Family Truckster — Truckster
 - DeLorean — DMC-12 | DeLorean DMC-12
-- Range Rover
+- Range Rover — Range Rover Classic
 - Defender — Land Rover Defender
-- Discovery
+- Discovery — Discovery Sport
 - Freelander
 - Evoque — Range Rover Evoque
 - Velar
@@ -405,11 +405,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Super Bee
 - Demon
 - Wrangler — Jeep Wrangler
-- Cherokee — Grand Cherokee
+- Cherokee — Grand Cherokee | Cherokee XJ | Jeep Cherokee XJ
 - Compass
 - Renegade
 - Gladiator
-- Wagoneer
+- Wagoneer — Grand Wagoneer
 - Willys — Willys Jeep
 - CJ
 - CJ-7
@@ -435,7 +435,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - i3
 - i8
 - iX
-- 2002
+- 2002 — BMW 2002
 - E30
 - E36
 - E46
@@ -471,7 +471,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Maybach
 - 190E
 - W123
-- Pagoda
+- Pagoda — W113
 - EQS
 - Smart — Smart ForTwo
 - A4
@@ -486,7 +486,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Q7
 - Q3
 - Q8
-- TT
+- TT — TT RS | Audi TT
 - R8
 - RS6
 - RS4
@@ -504,7 +504,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 3: known to fans (299)
 
-- Torana — Holden Torana | A9X | SLR 5000 | LJ Torana | LH Torana | GTR XU-1
+- Torana — Holden Torana | A9X | SLR 5000 | LJ Torana | LH Torana | GTR XU-1 | Torana A9X | Holden Torana A9X | LC Torana | LX Torana | UC Torana | Torana GTR | Torana SS | Torana Hatchback
 - FJ Holden
 - FJ
 - FX Holden
@@ -516,10 +516,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - EJ Holden
 - FB Holden
 - EK Holden
-- Swift — Suzuki Swift
+- Swift — Suzuki Swift | Swift Sport
 - Jimny — Suzuki Jimny
 - Vitara — Grand Vitara
-- Alto
+- Alto — Suzuki Alto | Maruti Alto
 - Baleno
 - Ignis
 - Carry
@@ -542,7 +542,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - DB9
 - DB11
 - DB12
-- Vantage
+- Vantage — V8 Vantage | Aston Martin Vantage
 - Vanquish
 - DBS
 - Lagonda
@@ -553,7 +553,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - E-Type
 - Jaguar E-Type
 - XKE
-- XJ
+- XJ — Jaguar XJ | XJ12 | XJ8
 - XJ6
 - XJS
 - XK
@@ -562,7 +562,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - XE
 - F-Type
 - F-Pace — E-Pace | I-Pace
-- Mark 2
+- Mark 2 — Jaguar Mark 2 | Jaguar Mk2
 - Mk2
 - D-Type
 - C-Type
@@ -570,7 +570,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - S-Type
 - X-Type
 - Rolls-Royce Phantom — Phantom
-- Silver Ghost — Silver Shadow | Silver Cloud | Silver Spirit
+- Silver Ghost — Silver Shadow | Silver Cloud | Silver Spirit | Silver Wraith | Silver Dawn | Silver Spur | Silver Seraph
 - Corniche
 - Ghost
 - Wraith
@@ -583,10 +583,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arnage
 - Blower
 - Cadillac Escalade — Escalade
-- Eldorado
+- Eldorado — Cadillac Eldorado
 - DeVille
 - Coupe de Ville
-- Fleetwood
+- Fleetwood — Cadillac Fleetwood
 - Seville
 - CTS
 - Lincoln Continental
@@ -655,7 +655,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cinquecento
 - Panda
 - Uno
-- Punto
+- Punto — Grande Punto
 - Multipla
 - Bravo
 - Tipo
@@ -674,7 +674,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - 740
 - 940
 - 850
-- XC90
+- XC90 — Volvo XC90
 - XC60
 - XC40
 - V70
@@ -687,7 +687,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Amazon
 - P1800
 - PV444
-- 144
+- 144 — Volvo 144
 - 164
 - EX30
 - Skoda Octavia — Octavia
@@ -702,7 +702,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Enyaq
 - Scala
 - Kamiq
-- Morris Minor
+- Morris Minor — Morris Minor 1000 | Morris 1000
 - Moggie
 - Morris Oxford
 - Austin Seven — Austin Healey
@@ -713,13 +713,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Montego
 - Metro — Mini Metro | Austin Metro
 - Austin Princess — Princess
-- Marina — Morris Marina
+- Marina — Morris Marina | Leyland Marina
 - Triumph Spitfire — Spitfire | Triumph Herald | Herald
 - TR6 — Triumph TR6
 - TR7
 - Stag
-- Dolomite
-- MGB
+- Dolomite — Dolomite Sprint | Triumph Dolomite
+- MGB — MGB GT
 - MG Midget
 - MG TC
 - MGA
@@ -784,7 +784,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - AMC Gremlin — Gremlin
 - Chevrolet Vega — Vega
 - Pontiac Aztek — Aztek
-- Pontiac Firebird — Firebird | Trans Am
+- Pontiac Firebird — Firebird | Trans Am | Pontiac Trans Am
 - Pontiac GTO — GTO
 - Oldsmobile Cutlass — Cutlass
 - Buick Riviera — Riviera
@@ -800,16 +800,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chrysler PT Cruiser — PT Cruiser
 - Dodge Coronet
 - Mercury Cougar — Cougar
-- Ford Torino — Torino
+- Ford Torino — Torino | Gran Torino | Ford Gran Torino
 - Shelby Cobra — Cobra | AC Cobra
 - Shelby GT500 — GT500
 
-### Tier 4: obscure (142)
+### Tier 4: obscure (807)
 
 - Saab 900 — 900
 - 9-3
 - 9-5
-- 96
+- 96 — Saab 96
 - 99
 - Sonett
 - Saab 9000 — 9000
@@ -820,17 +820,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Zhiguli
 - Samara
 - Volga
-- Moskvitch
+- Moskvitch — Moskvich
 - GAZ
 - ZiL
-- Zaporozhets
+- Zaporozhets — ZAZ | Zaporozhets ZAZ-968
 - Yugo — Zastava Yugo
 - Dacia — Dacia Logan | Dacia Sandero | Sandero | Logan
 - Polski Fiat
 - Syrena
 - Tatra — Tatra 87
 - Leyland P76 — P76
-- Valiant — Chrysler Valiant | VH Valiant
+- Valiant — Chrysler Valiant | VH Valiant | Charger Valiant | Chrysler Charger | Valiant Pacer | Valiant Ranger | Valiant Safari | Valiant Drifter | Hemi Pacer | CL Valiant | VJ Valiant | VG Valiant | VF Valiant | VE Valiant | AP5 Valiant
 - Centura
 - Regal
 - Datsun 1600 — Datsun 120Y | 120Y | Datsun 180B | 180B | Datsun 240Z
@@ -878,18 +878,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - 244
 - Alpine A110
 - Nuova 500
-- Giulia
+- Giulia — Alfa Romeo Giulia | Giulia Quadrifoglio
 - Giulietta
-- Alfa Spider — Duetto
+- Alfa Spider — Duetto | Spider | Alfa Romeo Spider
 - Stelvio
 - 147
 - Brera
 - Alfasud
 - GTV
-- 156
+- 156 — Alfa 156 | Alfa Romeo 156
 - Tonale
 - Eletre
-- Range Rover Sport
+- Range Rover Sport — RR Sport
 - Austin A40
 - Austin 1800 — Landcrab
 - Triumph Stag
@@ -899,26 +899,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vauxhall Corsa
 - Lotus Cortina
 - Sinclair C5
-- Lexus LS400 — LS400
+- Lexus LS400 — LS400 | Lexus LS
 - Lexus RX
 - Lexus IS
 - LFA — Lexus LFA
 - Suzuki Sierra
 - Daihatsu Charade — Charade
 - Daihatsu Feroza
-- Daihatsu Copen
+- Daihatsu Copen — Copen
 - Isuzu D-Max — D-Max
 - Isuzu MU-X
 - Toyota 2000GT — 2000GT
 - Honda Beat
-- Suzuki Cappuccino
+- Suzuki Cappuccino — Cappuccino
 - Autozam AZ-1
 - BYD Atto 3 — Atto 3
-- BYD Seal
+- BYD Seal — Seal
 - BYD Shark
-- BYD Dolphin
+- BYD Dolphin — Dolphin
 - MG4
-- GWM Ute — Cannon
+- GWM Ute — Cannon | GWM Cannon | Great Wall Cannon
 - Haval H6 — Haval
 - Polestar 2
 - Rivian R1T — R1T
@@ -926,7 +926,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bugatti Type 35
 - Maserati Ghibli — Ghibli
 - Maserati Quattroporte — Quattroporte
-- Maserati MC20
+- Maserati MC20 — MC20
 - Lancia Stratos — Stratos
 - Lancia Delta — Delta Integrale
 - Seat Ibiza — Ibiza
@@ -948,14 +948,681 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lincoln Navigator
 - Holden Ute — Commodore Ute
 - Falcon Ute — Ford Falcon Ute
+- Holden Special — Special
+- HD Holden — HD
+- HR Holden — HR
+- Holden Standard
+- Holden One Tonner — One Tonner
+- Holden Brougham
+- Holden Sunbird — Sunbird
+- Holden Nova
+- Holden Shuttle
+- Holden Frontera — Frontera
+- Holden Adventra — Adventra
+- Holden Crewman — Crewman
+- Holden Calibra — Calibra
+- Holden Combo
+- Holden Epica — Epica
+- Holden Viva
+- Holden Trailblazer — Trailblazer
+- Holden Acadia — Acadia
+- Holden Malibu
+- HSV Clubsport — Clubsport
+- HSV GTS
+- HSV Maloo — Maloo
+- HSV Senator
+- HSV Avalanche
+- HSV W1 — W1
+- HSV GTSR — GTSR
+- VL Walkinshaw — Walkinshaw | Plastic Pig
+- Toyota Lexcen — Lexcen
+- Toyota Vienta
+- Nissan Pintara — Pintara
+- Mazda Roadpacer — Roadpacer
+- Austin Freeway — Freeway
+- Austin Lancer
+- Austin Kimberley — Kimberley
+- Austin Tasman
+- Ford Fairmont — Fairmont | Fairmont Ghia
+- Ford Meteor — Meteor
+- Ford Corsair
+- Ford Raider
+- Ford Customline — Customline
+- Ford Mainline — Mainline
+- Ford Pilot — V8 Pilot
+- Ford Consul — Consul
+- Ford Zodiac — Zodiac
+- Ford Prefect — Prefect
+- FPV GT — FPV
+- FPV F6 — F6 Typhoon
+- Ford Econovan — Econovan
+- Datsun 1200 — Datsun 1200 ute | 1200 ute
+- Datsun 260Z — 260Z
+- Datsun 510 — Bluebird 510
+- Fairlady Z
+- 280ZX
+- Datsun Stanza — Stanza
+- Nissan Gloria — Gloria
+- Nissan President
+- Sentra
+- Rogue
+- Kicks
+- Armada
+- Frontier
+- Xterra
+- Elgrand
+- Ariya
+- Figaro — Nissan Figaro
+- Pao
+- Be-1
+- S-Cargo
+- Prairie
+- Primera
+- Almera
+- Exa — Nissan Exa
+- 100NX — Nissan NX
+- Toyota Chaser
+- Toyota Aristo — Aristo
+- Toyota Soarer — Soarer
+- Alphard
+- Vellfire
+- Harrier
+- Matrix
+- Sequoia
+- Corolla Cross
+- Yaris Cross
+- Mirai
+- Avensis
+- GR Corolla
+- Celica GT-Four — GT-Four
+- AE86 — Sprinter Trueno | Trueno | Corolla Levin | Levin
+- LiteAce
+- TownAce
+- Granvia
+- Toyota Stout
+- MX-6
+- MX-30
+- CX-7
+- CX-60
+- CX-90
+- RX-2
+- RX-4
+- R100
+- Millenia
+- MPV
+- Premacy
+- Atenza
+- Axela
+- Mazda Bravo — B2600
+- Mazda 808 — 808
+- Mazda 323
+- Mitsubishi Nimbus — Nimbus
+- Cordia
+- Tredia
+- Mitsubishi Scorpion
+- Mitsubishi 380
+- FTO
+- Shogun
+- i-MiEV
+- Diamante
+- Grandis
+- Space Star
+- Concerto
+- Honda Shuttle
+- Stream
+- Freed
+- Vezel
+- Passport
+- Clarity
+- N-Box
+- S800
+- S600
+- N360
+- CR-Z
+- Inspire
+- Quint
+- Honda Today
+- Subaru 360
+- Leone — Subaru Leone
+- Justy
+- Sambar
+- Alcyone
+- Solterra
+- Subaru R2
+- Suzuki Mighty Boy — Mighty Boy
+- Suzuki Samurai — Samurai
+- Kizashi
+- SX4
+- Splash
+- Celerio
+- Wagon R
+- Hustler
+- Ertiga
+- S-Cross
+- LJ80 — LJ50
+- Fronte
+- Suzuki Every
+- Stellar
+- Hyundai Lantra
+- Tiburon — Hyundai Coupe
+- Hyundai Genesis — Genesis
+- Trajet
+- Terracan
+- Santa Cruz
+- Creta
+- Atos
+- i10
+- Inster
+- Casper
+- Kia Mentor — Mentor
+- Credos
+- Spectra
+- Shuma
+- Ceed
+- Pregio
+- Mohave
+- Telluride
+- K5
+- EV3
+- Kia Forte
+- Sedona
+- Type 3
+- Squareback
+- Eos
+- Santana
+- VW Derby
+- Atlas
+- Teramont
+- T-Cross
+- ID.7
+- Crafter
+- VW Country Buggy — Country Buggy
+- Brasilia
+- 550 Spyder
+- 356 Speedster — Speedster
+- 912
+- 968
+- 993
+- 964
+- 997
+- 991
+- 992
+- 930
+- 917
+- 962
+- F355
+- F430
+- 599
+- 612
+- Mondial
+- 512 BB — Berlinetta Boxer
+- 275 GTB
+- Lusso
+- Dino 246 — 246 GT
+- F12berlinetta
+- 12Cilindri
+- Daytona SP3
+- Ferrari FF
+- GTC4Lusso
+- Islero
+- Jarama
+- Urraco
+- Silhouette
+- Centenario
+- Temerario
+- 350 GT
+- 400 GT
+- DB4
+- DB6
+- DB7
+- One-77
+- Vulcan
+- Cygnet
+- XK8
+- XKR
+- Mark X
+- SS100
+- XK140
+- XK150
+- Mark 1 — Jaguar Mark 1
+- 420G
+- Azure
+- Brooklands
+- Turbo R
+- Speed Six
+- R-Type
+- Camargue
+- W124
+- W140
+- W126
+- 500E
+- CLK
+- ML — M-Class
+- GL
+- B-Class
+- V-Class
+- SSK
+- Simplex
+- Mercedes 600 — Grosser Mercedes | 600 Pullman
+- Ponton
+- Fintail — Heckflosse
+- EQA
+- EQB
+- EQC
+- EQE
+- X-Class
+- SLR — SLR McLaren
+- CLK GTR
+- 190SL
+- E39
+- E34
+- E28
+- E21
+- E9
+- 3.0 CSL — CSL
+- 507
+- Z1
+- X2
+- X4
+- i4
+- i5
+- i7
+- 8 Series
+- 6 Series
+- 4 Series
+- 2 Series
+- M6
+- E92
+- F80
+- 1M
+- S3
+- RS3
+- RS2
+- Q2
+- Q4
+- e-tron GT
+- Sport Quattro
+- Audi V8
+- Audi 200
+- Allroad
+- RS7
+- S8
+- SQ5
+- Ami — Citroen Ami
+- Dyane
+- AX
+- ZX
+- C1
+- C2
+- C5 Aircross
+- C6
+- Xantia
+- XM
+- Rosalie
+- 106
+- 107
+- 108
+- 309
+- 607
+- RCZ
+- 4008
+- Peugeot Expert
+- Rifter
+- R12
+- R16
+- Floride
+- Avantime
+- Vel Satis
+- Renault Wind
+- Arkana
+- Austral
+- R5 Turbo — Renault 5 Turbo
+- Alpine A310 — A310
+- Clio V6
+- Juvaquatre
+- 4CV — Renault 4CV
+- Fiat 600
+- Seicento
+- Stilo
+- Barchetta
+- Fiat Dino
+- Fiat 130
+- Regata
+- Tempra
+- Abarth 595 — Abarth
+- Fiorino
+- Freemont
+- Fiat Idea
+- Fiat 850
+- Fiat 1100
+- Alfa 33
+- Alfa 75
+- Alfa 164
+- Alfa 155
+- Alfa 166
+- Alfa 159
+- Alfa 4C — 4C
+- Alfa 8C — 8C
+- Montreal
+- Alfa Junior
+- Alfa SZ
+- GTV6
+- Alfetta
+- Giulia Sprint
+- PV544
+- Duett
+- 262C
+- Volvo 480
+- Volvo 440
+- Volvo 460
+- C30
+- C70
+- S70
+- V50
+- XC70
+- EX90
+- EX40
+- Saab 92
+- Saab 95
+- 9-7X
+- 9-2X
+- Citigo
+- Roomster
+- Skoda 120
+- Skoda 130
+- Toledo — Seat Toledo
+- Cordoba
+- Ateca
+- Tarraco
+- Marbella
+- Alhambra
+- Cupra Born
+- Formentor — Cupra Formentor
+- Insignia
+- Omega
+- Opel Senator
+- Zafira
+- Mokka
+- Ascona
+- Rekord
+- Kapitän
+- Opel Admiral
+- Ampera
+- Opel Speedster
+- Chevette
+- Vauxhall Victor
+- Cresta
+- Velox
+- Firenza
+- Carlton — Lotus Carlton
+- Fulvia — Lancia Fulvia
+- Aurelia
+- Flaminia
+- Lancia Beta
+- Lancia Gamma
+- Thema
+- Ypsilon
+- Lambda
+- Lancia Aprilia
+- 037 — Rally 037
+- Lancia Kappa
+- Dedra
+- Prisma
+- Lancia Musa
+- Thesis
+- Biscayne
+- Cobalt
+- Chevrolet Cavalier — Cavalier
+- Traverse
+- S-10
+- Chevrolet Avalanche
+- Camaro Z28 — Z28
+- Chevy II
+- Fleetline
+- Styleline
+- Nomad
+- Beretta
+- Lumina
+- Celebrity
+- Chevrolet Citation
+- SSR
+- HHR
+- Chevrolet Astro
+- Aveo
+- Orlando
+- Stealth
+- Dodge Spirit
+- Polara
+- Magnum
+- Caliber
+- Stratus
+- Intrepid
+- Dodge Phoenix — Phoenix
+- Sebring
+- Crossfire
+- Pacifica
+- New Yorker
+- Imperial
+- Town & Country
+- Voyager
+- Comanche
+- Scrambler
+- Jeepster
+- Jeep Liberty
+- Bonneville
+- Grand Prix
+- Le Mans
+- Catalina
+- Solstice
+- Sunfire
+- Tempest
+- Star Chief
+- Pontiac G8 — G8
+- Fiero — Pontiac Fiero
+- Roadmaster
+- Skylark
+- LeSabre
+- Buick Electra
+- Enclave
+- Grand National
+- Wildcat
+- Park Avenue
+- Toronado
+- Delta 88 — Rocket 88
+- Oldsmobile 442 — 4-4-2
+- Starfire
+- Bravada
+- Oldsmobile Alero
+- Oldsmobile Aurora
+- Series 62
+- Allante
+- Cadillac Catera
+- XLR
+- Lyriq
+- CT5
+- Cimarron
+- Cadillac Brougham
+- Lincoln Mark V
+- Lincoln Zephyr
+- Mercury Comet — Comet
+- Mercury Marauder — Marauder
+- Grand Marquis — Mercury Grand Marquis
+- Mercury Sable
+- Mercury Monterey
+- Javelin
+- AMX
+- AMC Eagle
+- Rambler — Nash Rambler
+- Matador
+- AMC Concord
+- Hudson Hornet — Hornet
+- Studebaker Champion
+- Studebaker Hawk — Golden Hawk
+- Studebaker Lark
+- Packard Clipper
+- Checker Marathon — Checker cab
+- Bricklin
+- Fisker Karma
+- Rivian R1S
+- Lucid Gravity
+- Tesla Semi
+- Ford Ranchero — Ranchero
+- Econoline
+- Country Squire
+- Starliner
+- Sunliner
+- Ford Custom
+- Ford Flex
+- Ford Edge
+- EcoSport
+- F-150 Lightning
+- Tourneo
+- Ford Five Hundred
+- Escort RS Cosworth — Escort Cosworth | Sierra Cosworth | Cosworth | Sierra RS500
+- RS200 — Ford RS200
+- Model N
+- Model 48
+- Austin A35 — A35
+- Austin A30
+- Austin Cambridge
+- Austin Westminster
+- Austin 1100
+- Austin Champ
+- FX4 — Austin FX4 | London taxi | Black cab
+- Austin-Healey 3000 — Healey 3000 | Big Healey | Austin-Healey 100
+- Morris Major
+- Morris Cowley
+- Morris Ital — Ital
+- Morris 1100
+- Morris Traveller — Traveller
+- Morris Eight
+- TR2
+- TR3
+- TR4
+- TR5
+- TR8
+- GT6
+- Triumph Toledo
+- Triumph Acclaim
+- Vitesse
+- Triumph 2000 — Triumph 2500
+- Mayflower
+- MG TD
+- MG TF
+- Magnette
+- MGC
+- MG ZR
+- MG HS
+- MG5
+- Cyberster — MG Cyberster
+- MG3
+- Rover P4
+- Rover 200
+- Rover 400
+- Rover 600
+- Rover 800
+- Rover 75
+- Rover 25
+- Rover 45
+- Rover 3500
+- Jensen FF
+- Jensen-Healey
+- Reliant Scimitar — Scimitar
+- Reliant Kitten
+- Reliant Regal
+- Reliant Rialto
+- Sunbeam Rapier — Rapier
+- Sunbeam Stiletto
+- Hillman Avenger
+- Super Minx
+- Hillman Husky
+- Hillman Californian
+- Humber Super Snipe — Super Snipe
+- Humber Hawk
+- Humber Sceptre
+- Bristol Fighter
+- Bristol 401
+- AC Ace
+- Aceca
+- Griffith — TVR Griffith
+- Chimaera
+- Cerbera
+- TVR Tuscan
+- Sagaris
+- Plus 4 — Morgan Plus 4
+- Plus 8 — Morgan Plus 8
+- Morgan 3 Wheeler — 3 Wheeler
+- Aero 8
+- Ariel Atom
+- Noble M600
+- Eclat
+- Lotus Elite
+- Lotus Eleven
+- Daimler SP250 — SP250
+- Daimler Sovereign
+- Double Six
+- DS420
+- Mini Clubman — Clubman
+- Mini Countryman — Countryman
+- Mini Paceman — Paceman
+- Mini Van
+- Mini Pick-up
+- Riley Elf — Elf
+- Wolseley Hornet
+- Mini Moke
+- UAZ — UAZ-469 | Bukhanka
+- Chaika — GAZ Chaika
+- Pobeda — GAZ Pobeda
+- Dacia 1300
+- Zastava 750
+- Polonez — FSO Polonez
+- Velorex
+- Proton Persona
+- Perodua Kancil — Kancil
+- Perodua Axia
+- Perodua Bezza
+- Tata Indica — Indica
+- Tata Safari
+- Maruti Gypsy — Gypsy
+- Mahindra Thar — Thar
+- Mahindra XUV700 — XUV700
+- Premier Padmini — Padmini
+- BYD Han
+- BYD Tang
+- BYD Song
+- BYD Sealion — Sealion
+- Great Wall Steed — GWM Steed
+- Haval Jolion — Jolion
+- Hongqi H9 — Hongqi
+- Wuling Hongguang Mini EV — Hongguang Mini
+- SsangYong Musso — Musso
+- SsangYong Rexton — Rexton
+- SsangYong Korando — Korando
+- Daewoo Matiz — Matiz
+- Daewoo Lanos — Lanos
+- Daewoo Nubira — Nubira
+- Land Rover Series
+- Jaguar SS
+- Land Rover
+- Doc Hudson
+- Tow Mater
+- Sally Carrera
+- Mutt Cutts van — Mutt Cutts
+- Optimus Prime
+- Flintmobile
+- Mr Bean's Mini
+- A-Team van
+- Striped Tomato
 
 ### Tier 6: rare jackpots (1)
 
 - Cugnot's fardier — Cugnot
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Car | Ute | Sedan | Hatchback | Hatch | SUV | 4WD | Four wheel drive | Wagon | Station wagon | Convertible | Coupe | Van | Truck | Sports car | Limo | Limousine | Taxi — "A kind of car, not a model. Which one?"
 - Toyota | Holden | Ford | Mazda | Honda | Nissan | Mitsubishi | Hyundai | Kia | Subaru | Volkswagen | VW | BMW | Mercedes | Audi | Tesla | Ferrari | Porsche | Lamborghini | Jeep | Chevrolet | Chevy | Jaguar | Volvo | Peugeot | Renault | Fiat | Suzuki — "That is the maker. Which model?"
+- Panel van | Kei car | Hot hatch | Muscle car | People mover | Pickup | Pickup truck | Crossover | Supercar | Hypercar | Electric car | Hybrid | Estate car | Shooting brake | Cabriolet | Hearse — "A kind of car, not a model. Which one?"
+- Studebaker | Packard | Oldsmobile | Cadillac | Lincoln | Buick | Daihatsu | Alfa Romeo | Bugatti | Rolls-Royce | Morris | Opel | Infiniti | Geely | BYD | GWM | MG | SsangYong | Daewoo | AMC — "That is the maker. Which model?"

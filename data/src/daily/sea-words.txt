@@ -4,7 +4,7 @@ category: language
 flavor: The briny, the main, the drink. The deep answers to all of them, and to a few older names besides.
 rules: Any word or phrase for the sea or the ocean, or for a kind of salt-water body like a bay or a lagoon.
 ---
-1 Ocean | World ocean
+1 Ocean | World ocean | Ocean blue
 1 Sea | Seas
 1 Bay | Bays | Embayment
 1 Gulf
@@ -12,7 +12,7 @@ rules: Any word or phrase for the sea or the ocean, or for a kind of salt-water 
 2 Main | The main | Briny | The briny
 2 Deep | The deep | Deepwater
 2 Drink | The drink
-2 Waves | Brine | Breakers | Rollers | Whitecaps | White horses
+2 Waves | Brine | Breakers | Rollers | Whitecaps | White horses | Combers | Comber | Ocean waves
 2 Blue | The big blue | Big blue | Bluewater
 2 High seas | Open sea | Open ocean | Offshore | International waters
 2 Seven seas
@@ -20,14 +20,14 @@ rules: Any word or phrase for the sea or the ocean, or for a kind of salt-water 
 2 Strait | Straits
 2 Sound
 2 Channel
-2 Inlet | Arm of the sea
+2 Inlet | Arm of the sea | Sea arm
 2 Cove
 2 Harbour | Harbor
 2 Estuary | Estuaries
 2 Fjord | Fiord
 2 Firth
 2 Bight
-2 Sea loch | Loch
+2 Sea loch | Loch | Sea lough
 2 Lough
 2 Atoll
 2 Reef | Coral reef
@@ -38,7 +38,7 @@ rules: Any word or phrase for the sea or the ocean, or for a kind of salt-water 
 3 Marina
 3 Roadstead | Roads
 3 Haven
-3 Port
+3 Port | Seaport
 3 Oceanic
 3 Marine
 3 Maritime
@@ -46,14 +46,14 @@ rules: Any word or phrase for the sea or the ocean, or for a kind of salt-water 
 3 Billow | Billows
 3 Swell | Ocean swell | Groundswell
 3 Surf
-3 Tide | Tides | High tide | Low tide | Ebb tide | Flood tide
+3 Tide | Tides | High tide | Low tide | Ebb tide | Flood tide | Spring tide | Neap tide | King tide | Ebb | Tidal
 3+~ Neptune's realm | Poseidon's realm :: The gods' own address. The deep allows it.
-3 Davy Jones' locker | Davy Jones's locker
-3+ Whale-road / Whale road / Gannet's bath | Swan-road
+3 Davy Jones' locker | Davy Jones's locker | Davy Jones
+3+ Whale-road / Whale road / Gannet's bath / Hronrad | Swan-road
 3~ Pond | The pond | Across the pond :: The Atlantic, as Brits and Americans joke. The deep allows it.
 3~ Ditch | The ditch :: The Tasman Sea, to Aussies and Kiwis. The deep allows it.
 3 Wine-dark sea | Wine dark sea
-3 Thalassa | Thalassic
+3 Thalassa | Thalassic | Thalatta | Thalatta thalatta
 3 Pelagic
 3 Mare
 3+~ Pacific | Atlantic | Indian Ocean | Arctic | Southern Ocean | Mediterranean | Tasman Sea :: A particular sea. The deep counts it.
@@ -67,3 +67,23 @@ x Lake | River | Stream | Creek | Puddle | Pool :: Fresh water. The deep wants s
 x Water | Wet | Fish | Ship | Beach | Sand | Island :: Close, but a word for the sea itself?
 # Widened 29 Nov 2026
 4+ Deep blue sea / Deep blue | Into the drink | Old briny | Briny deep | Offing / In the offing | Open water / Open waters | Pelagic zone | Narrows | Seaway | Kyle / Kyles | Voe | Ria | Tidal creek | Mar / El mar | Meer / Zee | Umi | Moana | Inland sea | Marginal sea | Epeiric sea / Epicontinental sea | Mare Nostrum | Mare Tenebrosum / Sea of Darkness | Neptune's kingdom / Neptune's domain | Deep sea / Deep ocean | Salt chuck / Saltchuck | Big pond | Herring pond | Oggin / The oggin
+# Widened 4 Dec 2026 (N35)
+4+ Mer / La mer | Al-bahr | Kai | Laut | Samudra | Sagar / Sagara | Môr | Yam | Pontus / Pontos | Okeanos | Sail-road | Fish's bath / Fishes' bath | Seal's bath | Anchorage | Rock pool | Tide pool / Tidal pool | Bodden | Haff | Liman | Neritic / Neritic zone | Intertidal / Intertidal zone | Bathyal / Bathyal zone | Epipelagic / Epipelagic zone / Sunlight zone | Mesopelagic / Mesopelagic zone / Twilight zone | Bathypelagic / Bathypelagic zone / Midnight zone | Abyssopelagic / Abyssopelagic zone | Hadopelagic | Great Belt | Little Belt
+4+~ Dead Sea / Salt Sea | Red Sea | Black Sea | Caspian Sea | Coral Sea | North Sea | Baltic Sea | Arabian Sea | South China Sea | Caribbean Sea / Caribbean | Aegean Sea / Aegean | Adriatic Sea / Adriatic | Irish Sea | Bering Sea | Sea of Japan | Yellow Sea | Timor Sea | Arafura Sea | Weddell Sea | Ross Sea | Barents Sea | Norwegian Sea | Ionian Sea | Tyrrhenian Sea | Ligurian Sea | Celtic Sea | Labrador Sea | Sea of Okhotsk | Philippine Sea | Andaman Sea | Java Sea | Banda Sea | Sulu Sea | Gulf of Mexico | Persian Gulf | Gulf of Carpentaria | Spencer Gulf | Bay of Bengal | Bay of Biscay | Hudson Bay | Port Phillip Bay | Moreton Bay | Botany Bay | Great Australian Bight | Bass Strait | Torres Strait | English Channel | Spanish Main | Pacific Ocean | Atlantic Ocean | Arctic Ocean | Mariana Trench / Marianas Trench | Challenger Deep :: A particular sea. The deep counts it.
+4+~ Doldrums | Roaring Forties | Furious Fifties | Horse latitudes | Bermuda Triangle / Devil's Triangle :: A stretch of ocean with a reputation. The deep counts it.
+4+~ Ocean current / Current | Gulf Stream | Humboldt Current | Kuroshio | East Australian Current / EAC | Agulhas Current | Labrador Current | Antarctic Circumpolar Current | Riptide / Rip current | Undertow | Gyre / Ocean gyre :: A river running through the sea. The deep lets it flow.
+4+~ Tsunami | Tidal wave | Rogue wave / Freak wave :: One wave, and a bad-tempered one. The deep lets it break.
+4+~ Maelstrom | Whirlpool :: The sea in a spin rather than the sea itself. The deep lets it pull you under.
+4+~ Seabed / Sea floor / Ocean floor / Sea bottom | Seamount :: The floor rather than the water, but the deep lives down there. Allowed.
+4~ Salt lake | Salt lakes | Saline lake :: Salt water with no sea attached. The deep counts it anyway.
+4~ Archipelago :: Islands now, but the word first meant the Aegean Sea itself. The deep remembers.
+4~ Foam :: Poets say the foam and mean the sea. The deep allows it.
+4~ Nautical :: Ships rather than the sea, but the deep lets it sail.
+5~ Amphitrite :: Homer's poetic name for the sea itself, as well as its queen. The deep allows it.
+6 Tethys Ocean | Tethys Sea | Tethys :: The ocean that lay between the old continents until they closed it, named for a Titaness of the sea.
+6 Panthalassa | Panthalassic Ocean :: The one world ocean that surrounded Pangaea. Greek for all-sea.
+6 Iapetus Ocean :: An ocean that closed over 400 million years ago. Its old seabed now lies folded inside the hills of Scotland and Newfoundland.
+x Coast | Coastline | Seaside | Seashore | Shoreline | Breakwater | Lighthouse | Jetty | Wharf | Seafront | Esplanade :: The edge of it. The deep wants the water itself.
+x Mermaid | Kraken | Leviathan | Sea serpent | Seahorse | Jellyfish | Starfish | Dolphin | Octopus | Seagull | Albatross | Seaweed | Plankton | Coral :: Something that lives in it. The deep wants the water itself.
+x Neptune | Poseidon | Triton :: The god, not the water he rules. The deep wants the sea itself.
+x Thalassophobia :: The fear of it, not the thing. The deep is flattered.

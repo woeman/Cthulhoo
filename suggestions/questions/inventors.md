@@ -6,7 +6,7 @@ Rules: Anyone best known for inventing something, by full name or surname.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (348 answers)
+## Accepted now (482 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,7 +16,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nikola Tesla — Tesla | Nicola Tesla | Nikolai Tesla
 - Alexander Graham Bell — Graham Bell | Bell | Alexander Bell
 - Leonardo da Vinci — Da Vinci | Leonardo
-- Wright brothers — Wright | Orville Wright | Wilbur Wright | Wrights | Orville and Wilbur Wright
+- Wright brothers — Wright | Orville Wright | Wilbur Wright | Wrights | Orville and Wilbur Wright | Orville | Wilbur | Wright Brothers Orville and Wilbur
 - Benjamin Franklin — Franklin | Ben Franklin
 - James Watt — Watt
 
@@ -47,10 +47,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ada Lovelace — Lovelace
 - Alan Turing — Turing
 - James Dyson — Dyson
-- Elon Musk — Musk
+- Elon Musk — Musk | Elon
 - Bill Gates — Gates
 - Mark Zuckerberg — Zuckerberg
-- Hedy Lamarr — Lamarr | Hedy Lamar
+- Hedy Lamarr — Lamarr | Hedy Lamar | Hedy
 - Grace Hopper — Hopper
 - Wilhelm Röntgen — Wilhelm Roentgen | Roentgen | Röntgen
 - Michael Faraday — Faraday
@@ -64,14 +64,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lewis Latimer
 - Garrett Morgan
 - George Washington Carver — Carver
-- Madam C J Walker
+- Madam C J Walker — Madam Walker | Sarah Breedlove | C. J. Walker
 - Granville Woods
 - Elijah McCoy — McCoy | The real McCoy
 - Philo Farnsworth — Farnsworth
 - Percy Spencer — Spencer
 - Willis Carrier — Carrier
 - King Camp Gillette — Gillette | King C. Gillette | King Gillette
-- Levi Strauss — Strauss
+- Levi Strauss — Strauss | Levi
 - Charles Goodyear — Goodyear
 - John Boyd Dunlop — Dunlop
 - Robert Bosch — Bosch
@@ -119,7 +119,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - John Harington — Harington
 - Martin Cooper — Cooper
 - Steve Sasson
-- Douglas Engelbart — Engelbart
+- Douglas Engelbart — Engelbart | Doug Engelbart
 - Jack Kilby — Kilby
 - Robert Noyce — Noyce
 - Gordon Moore — Moore
@@ -156,7 +156,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - David Warren — Warren | Black box | Flight recorder
 - Lance Hill — Hills Hoist | Hill
 - Edward Hallstrom — Hallstrom
-- Ian Frazer — Frazer | Jian Zhou | Zhou | HPV vaccine
+- Ian Frazer — Frazer | Jian Zhou | Zhou | HPV vaccine | Gardasil | Cervical cancer vaccine
 - Howard Florey — Florey
 - Mervyn Victor Richardson — Victa | Richardson
 - John O'Sullivan — O'Sullivan | WiFi
@@ -180,7 +180,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - William Shockley — Shockley
 - John Bardeen — Bardeen
 - Walter Brattain
-- Charles Kao
+- Charles Kao — Kao | Sir Charles Kao
 - Willard Boyle
 - George Smith
 - Rudolf Hell
@@ -188,7 +188,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Karl Ferdinand Braun — Braun
 - Reginald Fessenden — Fessenden
 - Lee de Forest — De Forest
-- Edwin Armstrong
+- Edwin Armstrong — Armstrong | Edwin Howard Armstrong
 - Ernst Alexanderson
 - Valdemar Poulsen
 - Emile Berliner — Berliner
@@ -199,7 +199,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nicolas-Joseph Cugnot — Cugnot
 - John Fitch
 - Robert Fulton — Fulton
-- William Murdoch
+- William Murdoch — Murdoch | William Murdock
 - Humphry Davy — Davy
 - Joseph Bramah — Bramah
 - Henry Maudslay — Maudslay
@@ -223,16 +223,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fritz Haber — Haber
 - Carl Bosch
 
-### Tier 4: obscure (142)
+### Tier 4: obscure (276)
 
 - Nicolaus Otto — Otto
 - Wilhelm Maybach — Maybach
-- Ferdinand Porsche
+- Ferdinand Porsche — Porsche
 - André Michelin — Michelin brothers
-- Elisha Gray
+- Elisha Gray — Gray
 - Antonio Meucci — Meucci
 - Vladimir Zworykin — Zworykin
-- Heinrich Hertz
+- Heinrich Hertz — Hertz
 - Federico Faggin
 - Ray Tomlinson
 - James Gosling
@@ -248,7 +248,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Frank Sprague
 - Sarah Boone
 - Ruth Wakefield
-- Katharine Blodgett
+- Katharine Blodgett — Katharine Burr Blodgett | Katherine Blodgett
 - Valerie Thomas
 - Shirley Ann Jackson
 - Martha Coston
@@ -263,10 +263,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eadweard Muybridge
 - Linus Yale — Yale
 - Whitcomb Judson
-- Gideon Sundback
+- Gideon Sundback — Sundback
 - George de Mestral — De Mestral
 - Clarence Birdseye — Birdseye
-- Nicolas Appert
+- Nicolas Appert — Appert
 - Peter Durand
 - Frederick McKinley Jones
 - Jacob Perkins
@@ -279,13 +279,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Art Fry
 - Ermal Fraze
 - Jacob Schick
-- Bartolomeo Cristofori
+- Bartolomeo Cristofori — Cristofori
 - Adolphe Sax — Sax
 - Leo Fender — Fender
 - Les Paul
 - Robert Moog — Bob Moog | Moog
 - Masaru Ibuka
-- Shuji Nakamura
+- Shuji Nakamura — Blue LED
 - Nick Holonyak
 - Theodore Maiman
 - Charles Townes
@@ -297,7 +297,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paul Lauterbur
 - Wilson Greatbatch
 - Rune Elmqvist
-- Fiona Wood
+- Fiona Wood — Spray-on skin
 - John Lysaght
 - James Harrison
 - Ted Bullock
@@ -312,10 +312,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Otto Lilienthal — Lilienthal
 - George Cayley — Cayley
 - Alberto Santos-Dumont — Santos-Dumont
-- Ferdinand von Zeppelin — Zeppelin
+- Ferdinand von Zeppelin — Zeppelin | Count Zeppelin | Count von Zeppelin
 - Glenn Curtiss
 - Gustave Whitehead
-- Richard Pearse
+- Richard Pearse — Pearse
 - Hiram Percy Maxim
 - Oliver Evans
 - Charles Parsons
@@ -349,33 +349,170 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Frank Epperson
 - Chester Greenwood
 - Alexander Miles
-- Edwin Budding
+- Edwin Budding — Budding
 - Hubert Cecil Booth
-- Murray Spangler
-- William Hoover
+- Murray Spangler — James Spangler | James Murray Spangler | Spangler
+- William Hoover — Hoover | W. H. Hoover
 - Joseph Gayetty
 - Seth Wheeler
 - Sylvan Goldman
-- John Pemberton
+- John Pemberton — Pemberton | John Stith Pemberton
 - Caleb Bradham
-- Will Keith Kellogg — Kellogg
+- Will Keith Kellogg — Kellogg | Will Kellogg | W. K. Kellogg
 - John Harvey Kellogg
 - Charles Strite
 - Otto Rohwedder
 - George Crum
-- Walter Morrison
+- Walter Morrison — Walter Frederick Morrison | Fred Morrison
 - James Naismith
 - William Painter
 - Ted Hoff
+- Hidetsugu Yagi — Yagi
+- Kokichi Mikimoto — Mikimoto
+- Louis Blériot — Blériot
+- Bill Hamilton — Jet boat | William Hamilton
+- Colin Murdoch — Disposable syringe
+- Archibald Low
+- Alexander Bain
+- Kirkpatrick Macmillan — Macmillan
+- Robert William Thomson — Robert Thomson
+- Charles Macintosh — Macintosh
+- John Loudon McAdam — McAdam
+- Trevor Baylis — Baylis
+- Percy Shaw
+- Clive Sinclair — Sinclair
+- Frank Hornby — Hornby
+- John Walker
+- Marie Van Brittan Brown
+- Sybilla Masters
+- Lonnie Johnson
+- Lewis Waterman — Waterman
+- Karl Elsener
+- Georges Claude
+- Jagadish Chandra Bose — J C Bose | Jagdish Chandra Bose
+- Amar Bose
+- Narinder Singh Kapany — Kapany
+- Ajay Bhatt
+- Ma Jun
+- Huang Daopo
+- Philo of Byzantium
+- Wang Chen
+- Benjamin Banneker — Banneker
+- Norbert Rillieux — Rillieux
+- Jan Matzeliger — Jan Ernst Matzeliger | Matzeliger
+- Mark Dean
+- Gerald Lawson — Jerry Lawson
+- Otis Boykin
+- Thomas Jennings
+- Alice Parker
+- Marjorie Joyner
+- Jeff Bezos — Bezos
+- Jack Dorsey — Dorsey
+- Jony Ive — Jonathan Ive
+- Satoshi Nakamoto
+- Vitalik Buterin
+- Lord Kelvin — Kelvin | William Thomson
+- Robert Bunsen — Bunsen
+- Hans Geiger — Geiger
+- Laurens Hammond — Hammond
+- Leon Theremin — Theremin
+- Earle Dickson — Earl Dickson
+- John Landis Mason
+- Jacques Cousteau — Cousteau | Jacques-Yves Cousteau
+- Émile Gagnan
+- Jacques Brandenberger
+- Harry Coover
+- Barthélemy Thimonnier — Thimonnier
+- Thomas Hancock — Hancock
+- Louis Réard
+- Jacob Davis
+- Philipp Reis — Johann Philipp Reis | Reis
+- Alexander Popov — Popov
+- Karl Drais — Drais
+- Pierre Michaux
+- John Kemp Starley — Starley
+- James Starley
+- Siegfried Marcus
+- Eugene Stoner
+- John Browning — John Moses Browning
+- Uziel Gal
+- Paul Cornu
+- Hermann Oberth — Oberth
+- Leonardo Torres Quevedo — Torres Quevedo
+- Isaac Peral
+- Narcís Monturiol
+- Cornelis Drebbel — Drebbel
+- David Bushnell
+- John Philip Holland
+- Robert Whitehead
+- Simon Lake
+- Charles Steinmetz — Charles Proteus Steinmetz
+- William Stanley
+- Gaston Planté
+- Georges Leclanché
+- John Goodenough
+- Akira Yoshino
+- Stanley Whittingham
+- Isamu Akasaki
+- Hiroshi Amano
+- John Backus
+- Bjarne Stroustrup — Stroustrup
+- Brendan Eich
+- Gary Kildall
+- Alan Kay
+- Ivan Sutherland
+- Ted Nelson
+- Vannevar Bush
+- Wilhelm Schickard
+- Ray Kurzweil — Kurzweil
+- Masahiro Hara
+- Yoshiro Nakamatsu — Dr NakaMats | NakaMats
+- Nobutoshi Kihara
+- Kenjiro Takayanagi
+- Kikunae Ikeda
+- Hideo Shima
+- George Julius — Totalisator | Totalizator
+- Anthony Michell
+- Thomas Mort
+- Eugène Nicolle
+- Alan Walsh
+- Ernest Godward
+- John Britten
+- Victor Chang
+- Joshua Lionel Cowen
+- Richard James
+- Joseph McVicker
+- Lizzie Magie — Elizabeth Magie
+- Charles Darrow
+- Alfred Butts
+- Toru Iwatani
+- Patsy Sherman
+- Tabitha Babbitt
+- Yvonne Brill
+- Albert Einstein — Einstein
+- Ernest Rutherford — Rutherford
+- Lawrence Bragg — William Henry Bragg | Bragg
+- Charles Richter — Richter
+- Enzo Ferrari
+- Ettore Bugatti
+- Ferruccio Lamborghini
+- Burt Munro
+- A J Hackett — AJ Hackett
+- Gustave Eiffel — Eiffel
+- Imhotep
+- Daedalus
 
 ### Tier 6: rare jackpots (2)
 
 - Cai Lun
-- Ismail al-Jazari — Al-Jazari
+- Ismail al-Jazari — Al-Jazari | Jazari
 
-## Refused on purpose (2)
+## Refused on purpose (5)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Inventor | Scientist | Engineer | Genius | Mad scientist | Invention | Patent — "Who? The deep wants a name on the patent."
 - Doc Brown | Emmett Brown | Q | Wallace | Willy Wonka | Wonka | Tony Stark | Professor Frink | Dr Frankenstein | Victor Frankenstein | Caractacus Potts | Inspector Gadget | Gyro Gearloose — "A fictional tinkerer. The deep wants one who really built something."
+- Lightbulb | Telephone | Television | Printing press | Steam engine | Aeroplane | Airplane | World Wide Web | Penicillin | Telegraph | Phonograph | Computer | Electricity | Barbed wire | Polaroid | Velcro | Kevlar | Hovercraft | Vacuum cleaner | Dishwasher | Ballpoint pen | Bakelite | Superglue | Safety pin | Sewing machine | Frisbee | Rubik's Cube | Saxophone | Coca-Cola | Cornflakes | Traffic light | Steam train — "That is the invention. The deep wants the name on the patent."
+- Charles Darwin | Darwin | Stephen Hawking | Hawking | Copernicus | Nicolaus Copernicus | Edwin Hubble — "A great discoverer, but the deep wants someone who built something."
+- Rick Sanchez | Dr Doofenshmirtz | Doofenshmirtz | Flint Lockwood | Reed Richards | Lex Luthor | Bruce Wayne | Iron Man | MacGyver | Professor Calculus | Jimmy Neutron | Wile E. Coyote — "A fictional tinkerer. The deep wants one who really built something."

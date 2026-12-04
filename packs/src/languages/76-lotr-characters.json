@@ -11,7 +11,10 @@
     "Frodo Baggins",
     "Mr Frodo",
     "Frodo Bagins",
-    "Frodo Baggings"
+    "Frodo Baggings",
+    "Mr Underhill",
+    "Underhill",
+    "Ring-bearer"
    ],
    "tier": 1
   },
@@ -24,7 +27,12 @@
     "Gandolf",
     "Grey Pilgrim",
     "Olórin",
-    "Gandalph"
+    "Gandalph",
+    "Tharkûn",
+    "Incánus",
+    "Stormcrow",
+    "Greyhame",
+    "Gandalf Stormcrow"
    ],
    "tier": 1
   },
@@ -46,7 +54,10 @@
     "Aragorn son of Arathorn",
     "Estel",
     "Aragon",
-    "Arragorn"
+    "Arragorn",
+    "Thorongil",
+    "Wingfoot",
+    "Longshanks"
    ],
    "tier": 1
   },
@@ -67,7 +78,10 @@
    "answer": "Gollum",
    "aliases": [
     "Sméagol",
-    "Golum"
+    "Golum",
+    "Stinker",
+    "Slinker",
+    "Trahald"
    ],
    "tier": 1
   },
@@ -110,7 +124,8 @@
    "aliases": [
     "Peregrin Took",
     "Peregrin",
-    "Pippin Took"
+    "Pippin Took",
+    "Ernil i Pheriannath"
    ],
    "tier": 2
   },
@@ -128,7 +143,9 @@
     "Saruman the White",
     "Sharkey",
     "Curunír",
-    "Saruman of Many Colours"
+    "Saruman of Many Colours",
+    "Curumo",
+    "Sharkû"
    ],
    "tier": 2
   },
@@ -137,7 +154,10 @@
    "aliases": [
     "Lady Galadriel",
     "Lady of Lothlórien",
-    "Lady of Lorien"
+    "Lady of Lorien",
+    "Artanis",
+    "Altáriel",
+    "Lady of the Golden Wood"
    ],
    "tier": 2
   },
@@ -145,7 +165,8 @@
    "answer": "Arwen",
    "aliases": [
     "Arwen Undómiel",
-    "Evenstar"
+    "Evenstar",
+    "Undómiel"
    ],
    "tier": 2
   },
@@ -157,7 +178,8 @@
    "answer": "Éowyn",
    "aliases": [
     "Shieldmaiden of Rohan",
-    "Lady Eowyn"
+    "Lady Eowyn",
+    "Dernhelm"
    ],
    "tier": 2
   },
@@ -230,7 +252,8 @@
   {
    "answer": "Radagast",
    "aliases": [
-    "Radagast the Brown"
+    "Radagast the Brown",
+    "Aiwendil"
    ],
    "tier": 2
   },
@@ -259,6 +282,9 @@
   },
   {
    "answer": "Thranduil",
+   "aliases": [
+    "Elvenking"
+   ],
    "tier": 2
   },
   {
@@ -398,7 +424,8 @@
    "aliases": [
     "Windlord",
     "The Eagles",
-    "Great Eagles"
+    "Great Eagles",
+    "Lord of the Eagles"
    ],
    "tier": 3
   },
@@ -948,6 +975,502 @@
   {
    "answer": "Éothain",
    "tier": 4
+  },
+  {
+   "answer": "Celebrían",
+   "tier": 4
+  },
+  {
+   "answer": "Ecthelion",
+   "tier": 4
+  },
+  {
+   "answer": "Mardil",
+   "tier": 4
+  },
+  {
+   "answer": "Húrin of the Keys",
+   "tier": 4
+  },
+  {
+   "answer": "Ingold",
+   "tier": 4
+  },
+  {
+   "answer": "Forlong",
+   "tier": 4
+  },
+  {
+   "answer": "Angbor",
+   "tier": 4
+  },
+  {
+   "answer": "Hirluin",
+   "tier": 4
+  },
+  {
+   "answer": "Gildor Inglorion",
+   "tier": 4,
+   "aliases": [
+    "Gildor"
+   ]
+  },
+  {
+   "answer": "Rúmil",
+   "tier": 4
+  },
+  {
+   "answer": "Orophin",
+   "tier": 4
+  },
+  {
+   "answer": "Amroth",
+   "tier": 4
+  },
+  {
+   "answer": "Nimrodel",
+   "tier": 4
+  },
+  {
+   "answer": "Fingon",
+   "tier": 4
+  },
+  {
+   "answer": "Maedhros",
+   "tier": 4
+  },
+  {
+   "answer": "Curufin",
+   "tier": 4
+  },
+  {
+   "answer": "Caranthir",
+   "tier": 4
+  },
+  {
+   "answer": "Amrod",
+   "tier": 4
+  },
+  {
+   "answer": "Amras",
+   "tier": 4
+  },
+  {
+   "answer": "Húrin",
+   "tier": 4
+  },
+  {
+   "answer": "Morwen",
+   "tier": 4
+  },
+  {
+   "answer": "Niënor",
+   "tier": 4
+  },
+  {
+   "answer": "Beleg",
+   "tier": 4
+  },
+  {
+   "answer": "Gwindor",
+   "tier": 4
+  },
+  {
+   "answer": "Finwë",
+   "tier": 4
+  },
+  {
+   "answer": "Míriel",
+   "tier": 4
+  },
+  {
+   "answer": "Ingwë",
+   "tier": 4
+  },
+  {
+   "answer": "Olwë",
+   "tier": 4
+  },
+  {
+   "answer": "Dior",
+   "tier": 4
+  },
+  {
+   "answer": "Irmo",
+   "tier": 4
+  },
+  {
+   "answer": "Vairë",
+   "tier": 4
+  },
+  {
+   "answer": "Nessa",
+   "tier": 4
+  },
+  {
+   "answer": "Uinen",
+   "tier": 4
+  },
+  {
+   "answer": "Eönwë",
+   "tier": 4
+  },
+  {
+   "answer": "Ilmarë",
+   "tier": 4
+  },
+  {
+   "answer": "Tilion",
+   "tier": 4
+  },
+  {
+   "answer": "Alatar",
+   "tier": 4
+  },
+  {
+   "answer": "Pallando",
+   "tier": 4
+  },
+  {
+   "answer": "Blue Wizards",
+   "tier": 4,
+   "aliases": [
+    "Ithryn Luin"
+   ]
+  },
+  {
+   "answer": "Thuringwethil",
+   "tier": 4
+  },
+  {
+   "answer": "Scatha",
+   "tier": 4
+  },
+  {
+   "answer": "Náin",
+   "tier": 4
+  },
+  {
+   "answer": "Thorin Stonehelm",
+   "tier": 4
+  },
+  {
+   "answer": "Frár",
+   "tier": 4
+  },
+  {
+   "answer": "Farin",
+   "tier": 4
+  },
+  {
+   "answer": "Girion",
+   "tier": 4
+  },
+  {
+   "answer": "Golfimbul",
+   "tier": 4
+  },
+  {
+   "answer": "Snaga",
+   "tier": 4
+  },
+  {
+   "answer": "Radbug",
+   "tier": 4
+  },
+  {
+   "answer": "Muzgash",
+   "tier": 4
+  },
+  {
+   "answer": "Lagduf",
+   "tier": 4
+  },
+  {
+   "answer": "Mauhúr",
+   "tier": 4
+  },
+  {
+   "answer": "Yazneg",
+   "tier": 4
+  },
+  {
+   "answer": "Narzug",
+   "tier": 4
+  },
+  {
+   "answer": "Fimbul",
+   "tier": 4
+  },
+  {
+   "answer": "Sharku the warg rider",
+   "tier": 4
+  },
+  {
+   "answer": "Stybba",
+   "tier": 4
+  },
+  {
+   "answer": "Felaróf",
+   "tier": 4
+  },
+  {
+   "answer": "Déorwine",
+   "tier": 4
+  },
+  {
+   "answer": "Guthláf",
+   "tier": 4
+  },
+  {
+   "answer": "Dúnhere",
+   "tier": 4
+  },
+  {
+   "answer": "Fastred",
+   "tier": 4
+  },
+  {
+   "answer": "Ceorl",
+   "tier": 4
+  },
+  {
+   "answer": "Léod",
+   "tier": 4
+  },
+  {
+   "answer": "Ohtar",
+   "tier": 4
+  },
+  {
+   "answer": "Valandil",
+   "tier": 4
+  },
+  {
+   "answer": "Tar-Míriel",
+   "tier": 4
+  },
+  {
+   "answer": "Amandil",
+   "tier": 4
+  },
+  {
+   "answer": "Daisy Gamgee",
+   "tier": 4
+  },
+  {
+   "answer": "Marigold Gamgee",
+   "tier": 4
+  },
+  {
+   "answer": "Hamfast",
+   "tier": 4
+  },
+  {
+   "answer": "Frodo Gardner",
+   "tier": 4
+  },
+  {
+   "answer": "Saradoc Brandybuck",
+   "tier": 4,
+   "aliases": [
+    "Saradoc"
+   ]
+  },
+  {
+   "answer": "Esmeralda Took",
+   "tier": 4
+  },
+  {
+   "answer": "Paladin Took",
+   "tier": 4
+  },
+  {
+   "answer": "Pearl Took",
+   "tier": 4
+  },
+  {
+   "answer": "Pimpernel Took",
+   "tier": 4
+  },
+  {
+   "answer": "Pervinca Took",
+   "tier": 4
+  },
+  {
+   "answer": "Diamond of Long Cleeve",
+   "tier": 4
+  },
+  {
+   "answer": "Estella Bolger",
+   "tier": 4
+  },
+  {
+   "answer": "Jolly Cotton",
+   "tier": 4
+  },
+  {
+   "answer": "Lily Cotton",
+   "tier": 4
+  },
+  {
+   "answer": "Nob",
+   "tier": 4
+  },
+  {
+   "answer": "Bob",
+   "tier": 4
+  },
+  {
+   "answer": "Dora Baggins",
+   "tier": 4
+  },
+  {
+   "answer": "Angelica Baggins",
+   "tier": 4
+  },
+  {
+   "answer": "Milo Burrows",
+   "tier": 4
+  },
+  {
+   "answer": "Mungo Baggins",
+   "tier": 4
+  },
+  {
+   "answer": "Gorbadoc Brandybuck",
+   "tier": 4
+  },
+  {
+   "answer": "Rory Brandybuck",
+   "tier": 4
+  },
+  {
+   "answer": "Wulf",
+   "tier": 4
+  },
+  {
+   "answer": "Freca",
+   "tier": 4
+  },
+  {
+   "answer": "Halbrand",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From The Rings of Power on TV rather than the books. The deep watched it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Adar",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From The Rings of Power on TV rather than the books. The deep watched it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Arondir",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From The Rings of Power on TV rather than the books. The deep watched it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Bronwyn",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From The Rings of Power on TV rather than the books. The deep watched it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Nori Brandyfoot",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From The Rings of Power on TV rather than the books. The deep watched it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Poppy Proudfellow",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From The Rings of Power on TV rather than the books. The deep watched it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Disa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From The Rings of Power on TV rather than the books. The deep watched it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Kemen",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From The Rings of Power on TV rather than the books. The deep watched it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Eärien",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From The Rings of Power on TV rather than the books. The deep watched it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "The Stranger",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From The Rings of Power on TV rather than the books. The deep watched it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Sadoc Burrows",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From The Rings of Power on TV rather than the books. The deep watched it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Largo Brandyfoot",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "From The Rings of Power on TV rather than the books. The deep watched it anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Elanor",
+   "tier": 4,
+   "aliases": [
+    "Elanor the Fair"
+   ]
+  },
+  {
+   "answer": "Eldarion",
+   "tier": 4
   }
  ],
  "traps": [
@@ -991,6 +1514,45 @@
     "Voldemort"
    ],
    "reason": "A fine wizard or beast, but from another story."
+  },
+  {
+   "answer": "Orlando Bloom",
+   "aliases": [
+    "Sean Astin",
+    "Sean Bean",
+    "Cate Blanchett",
+    "Christopher Lee",
+    "Andy Serkis",
+    "Martin Freeman",
+    "Richard Armitage",
+    "Benedict Cumberbatch",
+    "Hugo Weaving",
+    "Liv Tyler",
+    "Miranda Otto",
+    "Karl Urban",
+    "Bernard Hill",
+    "Billy Boyd",
+    "Dominic Monaghan",
+    "John Rhys-Davies",
+    "Evangeline Lilly",
+    "Lee Pace",
+    "Howard Shore"
+   ],
+   "reason": "A writer, director or actor, not a character. Who did they make?"
+  },
+  {
+   "answer": "Geralt",
+   "aliases": [
+    "Jon Snow",
+    "Daenerys",
+    "Obi-Wan Kenobi",
+    "Luke Skywalker",
+    "Darth Vader",
+    "Rand al'Thor",
+    "Drizzt",
+    "Conan"
+   ],
+   "reason": "A fine hero or villain, but from another story."
   }
  ],
  "section": "Word play"

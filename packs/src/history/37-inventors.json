@@ -49,7 +49,10 @@
     "Orville Wright",
     "Wilbur Wright",
     "Wrights",
-    "Orville and Wilbur Wright"
+    "Orville and Wilbur Wright",
+    "Orville",
+    "Wilbur",
+    "Wright Brothers Orville and Wilbur"
    ],
    "tier": 1
   },
@@ -262,7 +265,8 @@
   {
    "answer": "Elon Musk",
    "aliases": [
-    "Musk"
+    "Musk",
+    "Elon"
    ],
    "tier": 2
   },
@@ -284,7 +288,8 @@
    "answer": "Hedy Lamarr",
    "aliases": [
     "Lamarr",
-    "Hedy Lamar"
+    "Hedy Lamar",
+    "Hedy"
    ],
    "tier": 2
   },
@@ -383,7 +388,12 @@
   },
   {
    "answer": "Madam C J Walker",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Madam Walker",
+    "Sarah Breedlove",
+    "C. J. Walker"
+   ]
   },
   {
    "answer": "Granville Woods",
@@ -430,7 +440,8 @@
   {
    "answer": "Levi Strauss",
    "aliases": [
-    "Strauss"
+    "Strauss",
+    "Levi"
    ],
    "tier": 2
   },
@@ -758,7 +769,8 @@
    "answer": "Douglas Engelbart",
    "tier": 2,
    "aliases": [
-    "Engelbart"
+    "Engelbart",
+    "Doug Engelbart"
    ]
   },
   {
@@ -1002,7 +1014,9 @@
     "Frazer",
     "Jian Zhou",
     "Zhou",
-    "HPV vaccine"
+    "HPV vaccine",
+    "Gardasil",
+    "Cervical cancer vaccine"
    ],
    "tier": 2
   },
@@ -1140,7 +1154,11 @@
   },
   {
    "answer": "Charles Kao",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Kao",
+    "Sir Charles Kao"
+   ]
   },
   {
    "answer": "Willard Boyle",
@@ -1181,7 +1199,11 @@
   },
   {
    "answer": "Edwin Armstrong",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Armstrong",
+    "Edwin Howard Armstrong"
+   ]
   },
   {
    "answer": "Ernst Alexanderson",
@@ -1240,7 +1262,11 @@
   },
   {
    "answer": "William Murdoch",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Murdoch",
+    "William Murdock"
+   ]
   },
   {
    "answer": "Humphry Davy",
@@ -1381,7 +1407,8 @@
   {
    "answer": "Ismail al-Jazari",
    "aliases": [
-    "Al-Jazari"
+    "Al-Jazari",
+    "Jazari"
    ],
    "tier": 6,
    "lore": "A 12th-century engineer from Mesopotamia whose Book of Knowledge of Ingenious Mechanical Devices drew a crankshaft, water clocks and a robot band."
@@ -1402,7 +1429,10 @@
   },
   {
    "answer": "Ferdinand Porsche",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Porsche"
+   ]
   },
   {
    "answer": "André Michelin",
@@ -1413,7 +1443,10 @@
   },
   {
    "answer": "Elisha Gray",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Gray"
+   ]
   },
   {
    "answer": "Antonio Meucci",
@@ -1431,7 +1464,10 @@
   },
   {
    "answer": "Heinrich Hertz",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Hertz"
+   ]
   },
   {
    "answer": "Federico Faggin",
@@ -1507,7 +1543,11 @@
   },
   {
    "answer": "Katharine Blodgett",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Katharine Burr Blodgett",
+    "Katherine Blodgett"
+   ]
   },
   {
    "answer": "Valerie Thomas",
@@ -1573,7 +1613,10 @@
   },
   {
    "answer": "Gideon Sundback",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Sundback"
+   ]
   },
   {
    "answer": "George de Mestral",
@@ -1591,7 +1634,10 @@
   },
   {
    "answer": "Nicolas Appert",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Appert"
+   ]
   },
   {
    "answer": "Peter Durand",
@@ -1646,7 +1692,10 @@
   },
   {
    "answer": "Bartolomeo Cristofori",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Cristofori"
+   ]
   },
   {
    "answer": "Adolphe Sax",
@@ -1680,7 +1729,10 @@
   },
   {
    "answer": "Shuji Nakamura",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Blue LED"
+   ]
   },
   {
    "answer": "Nick Holonyak",
@@ -1728,7 +1780,10 @@
   },
   {
    "answer": "Fiona Wood",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Spray-on skin"
+   ]
   },
   {
    "answer": "John Lysaght",
@@ -1817,7 +1872,9 @@
    "answer": "Ferdinand von Zeppelin",
    "tier": 4,
    "aliases": [
-    "Zeppelin"
+    "Zeppelin",
+    "Count Zeppelin",
+    "Count von Zeppelin"
    ]
   },
   {
@@ -1830,7 +1887,10 @@
   },
   {
    "answer": "Richard Pearse",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Pearse"
+   ]
   },
   {
    "answer": "Hiram Percy Maxim",
@@ -1984,7 +2044,10 @@
   },
   {
    "answer": "Edwin Budding",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Budding"
+   ]
   },
   {
    "answer": "Hubert Cecil Booth",
@@ -1992,11 +2055,20 @@
   },
   {
    "answer": "Murray Spangler",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "James Spangler",
+    "James Murray Spangler",
+    "Spangler"
+   ]
   },
   {
    "answer": "William Hoover",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Hoover",
+    "W. H. Hoover"
+   ]
   },
   {
    "answer": "Joseph Gayetty",
@@ -2012,7 +2084,11 @@
   },
   {
    "answer": "John Pemberton",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Pemberton",
+    "John Stith Pemberton"
+   ]
   },
   {
    "answer": "Caleb Bradham",
@@ -2022,7 +2098,9 @@
    "answer": "Will Keith Kellogg",
    "tier": 4,
    "aliases": [
-    "Kellogg"
+    "Kellogg",
+    "Will Kellogg",
+    "W. K. Kellogg"
    ]
   },
   {
@@ -2043,7 +2121,11 @@
   },
   {
    "answer": "Walter Morrison",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Walter Frederick Morrison",
+    "Fred Morrison"
+   ]
   },
   {
    "answer": "James Naismith",
@@ -2056,6 +2138,764 @@
   {
    "answer": "Ted Hoff",
    "tier": 4
+  },
+  {
+   "answer": "Hidetsugu Yagi",
+   "tier": 4,
+   "aliases": [
+    "Yagi"
+   ]
+  },
+  {
+   "answer": "Kokichi Mikimoto",
+   "tier": 4,
+   "aliases": [
+    "Mikimoto"
+   ]
+  },
+  {
+   "answer": "Louis Blériot",
+   "tier": 4,
+   "aliases": [
+    "Blériot"
+   ]
+  },
+  {
+   "answer": "Bill Hamilton",
+   "tier": 4,
+   "aliases": [
+    "Jet boat",
+    "William Hamilton"
+   ]
+  },
+  {
+   "answer": "Colin Murdoch",
+   "tier": 4,
+   "aliases": [
+    "Disposable syringe"
+   ]
+  },
+  {
+   "answer": "Archibald Low",
+   "tier": 4
+  },
+  {
+   "answer": "Alexander Bain",
+   "tier": 4
+  },
+  {
+   "answer": "Kirkpatrick Macmillan",
+   "tier": 4,
+   "aliases": [
+    "Macmillan"
+   ]
+  },
+  {
+   "answer": "Robert William Thomson",
+   "tier": 4,
+   "aliases": [
+    "Robert Thomson"
+   ]
+  },
+  {
+   "answer": "Charles Macintosh",
+   "tier": 4,
+   "aliases": [
+    "Macintosh"
+   ]
+  },
+  {
+   "answer": "John Loudon McAdam",
+   "tier": 4,
+   "aliases": [
+    "McAdam"
+   ]
+  },
+  {
+   "answer": "Trevor Baylis",
+   "tier": 4,
+   "aliases": [
+    "Baylis"
+   ]
+  },
+  {
+   "answer": "Percy Shaw",
+   "tier": 4
+  },
+  {
+   "answer": "Clive Sinclair",
+   "tier": 4,
+   "aliases": [
+    "Sinclair"
+   ]
+  },
+  {
+   "answer": "Frank Hornby",
+   "tier": 4,
+   "aliases": [
+    "Hornby"
+   ]
+  },
+  {
+   "answer": "John Walker",
+   "tier": 4
+  },
+  {
+   "answer": "Marie Van Brittan Brown",
+   "tier": 4
+  },
+  {
+   "answer": "Sybilla Masters",
+   "tier": 4
+  },
+  {
+   "answer": "Lonnie Johnson",
+   "tier": 4
+  },
+  {
+   "answer": "Lewis Waterman",
+   "tier": 4,
+   "aliases": [
+    "Waterman"
+   ]
+  },
+  {
+   "answer": "Karl Elsener",
+   "tier": 4
+  },
+  {
+   "answer": "Georges Claude",
+   "tier": 4
+  },
+  {
+   "answer": "Jagadish Chandra Bose",
+   "tier": 4,
+   "aliases": [
+    "J C Bose",
+    "Jagdish Chandra Bose"
+   ]
+  },
+  {
+   "answer": "Amar Bose",
+   "tier": 4
+  },
+  {
+   "answer": "Narinder Singh Kapany",
+   "tier": 4,
+   "aliases": [
+    "Kapany"
+   ]
+  },
+  {
+   "answer": "Ajay Bhatt",
+   "tier": 4
+  },
+  {
+   "answer": "Ma Jun",
+   "tier": 4
+  },
+  {
+   "answer": "Huang Daopo",
+   "tier": 4
+  },
+  {
+   "answer": "Philo of Byzantium",
+   "tier": 4
+  },
+  {
+   "answer": "Wang Chen",
+   "tier": 4
+  },
+  {
+   "answer": "Benjamin Banneker",
+   "tier": 4,
+   "aliases": [
+    "Banneker"
+   ]
+  },
+  {
+   "answer": "Norbert Rillieux",
+   "tier": 4,
+   "aliases": [
+    "Rillieux"
+   ]
+  },
+  {
+   "answer": "Jan Matzeliger",
+   "tier": 4,
+   "aliases": [
+    "Jan Ernst Matzeliger",
+    "Matzeliger"
+   ]
+  },
+  {
+   "answer": "Mark Dean",
+   "tier": 4
+  },
+  {
+   "answer": "Gerald Lawson",
+   "tier": 4,
+   "aliases": [
+    "Jerry Lawson"
+   ]
+  },
+  {
+   "answer": "Otis Boykin",
+   "tier": 4
+  },
+  {
+   "answer": "Thomas Jennings",
+   "tier": 4
+  },
+  {
+   "answer": "Alice Parker",
+   "tier": 4
+  },
+  {
+   "answer": "Marjorie Joyner",
+   "tier": 4
+  },
+  {
+   "answer": "Jeff Bezos",
+   "tier": 4,
+   "aliases": [
+    "Bezos"
+   ]
+  },
+  {
+   "answer": "Jack Dorsey",
+   "tier": 4,
+   "aliases": [
+    "Dorsey"
+   ]
+  },
+  {
+   "answer": "Jony Ive",
+   "tier": 4,
+   "aliases": [
+    "Jonathan Ive"
+   ]
+  },
+  {
+   "answer": "Satoshi Nakamoto",
+   "tier": 4
+  },
+  {
+   "answer": "Vitalik Buterin",
+   "tier": 4
+  },
+  {
+   "answer": "Lord Kelvin",
+   "tier": 4,
+   "aliases": [
+    "Kelvin",
+    "William Thomson"
+   ]
+  },
+  {
+   "answer": "Robert Bunsen",
+   "tier": 4,
+   "aliases": [
+    "Bunsen"
+   ]
+  },
+  {
+   "answer": "Hans Geiger",
+   "tier": 4,
+   "aliases": [
+    "Geiger"
+   ]
+  },
+  {
+   "answer": "Laurens Hammond",
+   "tier": 4,
+   "aliases": [
+    "Hammond"
+   ]
+  },
+  {
+   "answer": "Leon Theremin",
+   "tier": 4,
+   "aliases": [
+    "Theremin"
+   ]
+  },
+  {
+   "answer": "Earle Dickson",
+   "tier": 4,
+   "aliases": [
+    "Earl Dickson"
+   ]
+  },
+  {
+   "answer": "John Landis Mason",
+   "tier": 4
+  },
+  {
+   "answer": "Jacques Cousteau",
+   "tier": 4,
+   "aliases": [
+    "Cousteau",
+    "Jacques-Yves Cousteau"
+   ]
+  },
+  {
+   "answer": "Émile Gagnan",
+   "tier": 4
+  },
+  {
+   "answer": "Jacques Brandenberger",
+   "tier": 4
+  },
+  {
+   "answer": "Harry Coover",
+   "tier": 4
+  },
+  {
+   "answer": "Barthélemy Thimonnier",
+   "tier": 4,
+   "aliases": [
+    "Thimonnier"
+   ]
+  },
+  {
+   "answer": "Thomas Hancock",
+   "tier": 4,
+   "aliases": [
+    "Hancock"
+   ]
+  },
+  {
+   "answer": "Louis Réard",
+   "tier": 4
+  },
+  {
+   "answer": "Jacob Davis",
+   "tier": 4
+  },
+  {
+   "answer": "Philipp Reis",
+   "tier": 4,
+   "aliases": [
+    "Johann Philipp Reis",
+    "Reis"
+   ]
+  },
+  {
+   "answer": "Alexander Popov",
+   "tier": 4,
+   "aliases": [
+    "Popov"
+   ]
+  },
+  {
+   "answer": "Karl Drais",
+   "tier": 4,
+   "aliases": [
+    "Drais"
+   ]
+  },
+  {
+   "answer": "Pierre Michaux",
+   "tier": 4
+  },
+  {
+   "answer": "John Kemp Starley",
+   "tier": 4,
+   "aliases": [
+    "Starley"
+   ]
+  },
+  {
+   "answer": "James Starley",
+   "tier": 4
+  },
+  {
+   "answer": "Siegfried Marcus",
+   "tier": 4
+  },
+  {
+   "answer": "Eugene Stoner",
+   "tier": 4
+  },
+  {
+   "answer": "John Browning",
+   "tier": 4,
+   "aliases": [
+    "John Moses Browning"
+   ]
+  },
+  {
+   "answer": "Uziel Gal",
+   "tier": 4
+  },
+  {
+   "answer": "Paul Cornu",
+   "tier": 4
+  },
+  {
+   "answer": "Hermann Oberth",
+   "tier": 4,
+   "aliases": [
+    "Oberth"
+   ]
+  },
+  {
+   "answer": "Leonardo Torres Quevedo",
+   "tier": 4,
+   "aliases": [
+    "Torres Quevedo"
+   ]
+  },
+  {
+   "answer": "Isaac Peral",
+   "tier": 4
+  },
+  {
+   "answer": "Narcís Monturiol",
+   "tier": 4
+  },
+  {
+   "answer": "Cornelis Drebbel",
+   "tier": 4,
+   "aliases": [
+    "Drebbel"
+   ]
+  },
+  {
+   "answer": "David Bushnell",
+   "tier": 4
+  },
+  {
+   "answer": "John Philip Holland",
+   "tier": 4
+  },
+  {
+   "answer": "Robert Whitehead",
+   "tier": 4
+  },
+  {
+   "answer": "Simon Lake",
+   "tier": 4
+  },
+  {
+   "answer": "Charles Steinmetz",
+   "tier": 4,
+   "aliases": [
+    "Charles Proteus Steinmetz"
+   ]
+  },
+  {
+   "answer": "William Stanley",
+   "tier": 4
+  },
+  {
+   "answer": "Gaston Planté",
+   "tier": 4
+  },
+  {
+   "answer": "Georges Leclanché",
+   "tier": 4
+  },
+  {
+   "answer": "John Goodenough",
+   "tier": 4
+  },
+  {
+   "answer": "Akira Yoshino",
+   "tier": 4
+  },
+  {
+   "answer": "Stanley Whittingham",
+   "tier": 4
+  },
+  {
+   "answer": "Isamu Akasaki",
+   "tier": 4
+  },
+  {
+   "answer": "Hiroshi Amano",
+   "tier": 4
+  },
+  {
+   "answer": "John Backus",
+   "tier": 4
+  },
+  {
+   "answer": "Bjarne Stroustrup",
+   "tier": 4,
+   "aliases": [
+    "Stroustrup"
+   ]
+  },
+  {
+   "answer": "Brendan Eich",
+   "tier": 4
+  },
+  {
+   "answer": "Gary Kildall",
+   "tier": 4
+  },
+  {
+   "answer": "Alan Kay",
+   "tier": 4
+  },
+  {
+   "answer": "Ivan Sutherland",
+   "tier": 4
+  },
+  {
+   "answer": "Ted Nelson",
+   "tier": 4
+  },
+  {
+   "answer": "Vannevar Bush",
+   "tier": 4
+  },
+  {
+   "answer": "Wilhelm Schickard",
+   "tier": 4
+  },
+  {
+   "answer": "Ray Kurzweil",
+   "tier": 4,
+   "aliases": [
+    "Kurzweil"
+   ]
+  },
+  {
+   "answer": "Masahiro Hara",
+   "tier": 4
+  },
+  {
+   "answer": "Yoshiro Nakamatsu",
+   "tier": 4,
+   "aliases": [
+    "Dr NakaMats",
+    "NakaMats"
+   ]
+  },
+  {
+   "answer": "Nobutoshi Kihara",
+   "tier": 4
+  },
+  {
+   "answer": "Kenjiro Takayanagi",
+   "tier": 4
+  },
+  {
+   "answer": "Kikunae Ikeda",
+   "tier": 4
+  },
+  {
+   "answer": "Hideo Shima",
+   "tier": 4
+  },
+  {
+   "answer": "George Julius",
+   "tier": 4,
+   "aliases": [
+    "Totalisator",
+    "Totalizator"
+   ]
+  },
+  {
+   "answer": "Anthony Michell",
+   "tier": 4
+  },
+  {
+   "answer": "Thomas Mort",
+   "tier": 4
+  },
+  {
+   "answer": "Eugène Nicolle",
+   "tier": 4
+  },
+  {
+   "answer": "Alan Walsh",
+   "tier": 4
+  },
+  {
+   "answer": "Ernest Godward",
+   "tier": 4
+  },
+  {
+   "answer": "John Britten",
+   "tier": 4
+  },
+  {
+   "answer": "Victor Chang",
+   "tier": 4
+  },
+  {
+   "answer": "Joshua Lionel Cowen",
+   "tier": 4
+  },
+  {
+   "answer": "Richard James",
+   "tier": 4
+  },
+  {
+   "answer": "Joseph McVicker",
+   "tier": 4
+  },
+  {
+   "answer": "Lizzie Magie",
+   "tier": 4,
+   "aliases": [
+    "Elizabeth Magie"
+   ]
+  },
+  {
+   "answer": "Charles Darrow",
+   "tier": 4
+  },
+  {
+   "answer": "Alfred Butts",
+   "tier": 4
+  },
+  {
+   "answer": "Toru Iwatani",
+   "tier": 4
+  },
+  {
+   "answer": "Patsy Sherman",
+   "tier": 4
+  },
+  {
+   "answer": "Tabitha Babbitt",
+   "tier": 4
+  },
+  {
+   "answer": "Yvonne Brill",
+   "tier": 4
+  },
+  {
+   "answer": "Albert Einstein",
+   "aliases": [
+    "Einstein"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Mostly theory, though he did patent a refrigerator with Leo Szilard. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Ernest Rutherford",
+   "aliases": [
+    "Rutherford"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "He split the atom rather than building a gadget. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Lawrence Bragg",
+   "aliases": [
+    "William Henry Bragg",
+    "Bragg"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "More physicist than inventor, though the X-ray spectrometer was theirs. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Charles Richter",
+   "aliases": [
+    "Richter"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "He built a scale rather than a machine, but the deep felt it. Allowed."
+    }
+   ]
+  },
+  {
+   "answer": "Enzo Ferrari",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "He built the cars rather than inventing the car. The deep lets him rev in."
+    }
+   ]
+  },
+  {
+   "answer": "Ettore Bugatti",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "He built the cars rather than inventing the car. The deep lets him rev in."
+    }
+   ]
+  },
+  {
+   "answer": "Ferruccio Lamborghini",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "He built the cars rather than inventing the car. The deep lets him rev in."
+    }
+   ]
+  },
+  {
+   "answer": "Burt Munro",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A speed-record tinkerer rather than an inventor, but that Indian motorcycle was all his own work. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "A J Hackett",
+   "aliases": [
+    "AJ Hackett"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "He made bungee jumping a business rather than inventing it. The deep jumps anyway."
+    }
+   ]
+  },
+  {
+   "answer": "Gustave Eiffel",
+   "aliases": [
+    "Eiffel"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An engineer and builder rather than an inventor. The deep allows him."
+    }
+   ]
+  },
+  {
+   "answer": "Imhotep",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Architect of the first pyramid, often called the first engineer known by name. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Daedalus",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "An inventor from myth, maker of the Labyrinth and a pair of wings. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -2086,6 +2926,72 @@
     "Caractacus Potts",
     "Inspector Gadget",
     "Gyro Gearloose"
+   ],
+   "reason": "A fictional tinkerer. The deep wants one who really built something."
+  },
+  {
+   "answer": "Lightbulb",
+   "aliases": [
+    "Telephone",
+    "Television",
+    "Printing press",
+    "Steam engine",
+    "Aeroplane",
+    "Airplane",
+    "World Wide Web",
+    "Penicillin",
+    "Telegraph",
+    "Phonograph",
+    "Computer",
+    "Electricity",
+    "Barbed wire",
+    "Polaroid",
+    "Velcro",
+    "Kevlar",
+    "Hovercraft",
+    "Vacuum cleaner",
+    "Dishwasher",
+    "Ballpoint pen",
+    "Bakelite",
+    "Superglue",
+    "Safety pin",
+    "Sewing machine",
+    "Frisbee",
+    "Rubik's Cube",
+    "Saxophone",
+    "Coca-Cola",
+    "Cornflakes",
+    "Traffic light",
+    "Steam train"
+   ],
+   "reason": "That is the invention. The deep wants the name on the patent."
+  },
+  {
+   "answer": "Charles Darwin",
+   "aliases": [
+    "Darwin",
+    "Stephen Hawking",
+    "Hawking",
+    "Copernicus",
+    "Nicolaus Copernicus",
+    "Edwin Hubble"
+   ],
+   "reason": "A great discoverer, but the deep wants someone who built something."
+  },
+  {
+   "answer": "Rick Sanchez",
+   "aliases": [
+    "Dr Doofenshmirtz",
+    "Doofenshmirtz",
+    "Flint Lockwood",
+    "Reed Richards",
+    "Lex Luthor",
+    "Bruce Wayne",
+    "Iron Man",
+    "MacGyver",
+    "Professor Calculus",
+    "Jimmy Neutron",
+    "Wile E. Coyote"
    ],
    "reason": "A fictional tinkerer. The deep wants one who really built something."
   }

@@ -4,24 +4,24 @@ category: culture
 flavor: One ring, nine walkers, and a very long walk. The deep has the ring now, at the bottom of the river.
 rules: Any person, creature or named being from Tolkien's The Hobbit, The Lord of the Rings or their films, by name.
 ---
-1 Frodo | Frodo Baggins | Mr Frodo | Frodo Bagins | Frodo Baggings
-1 Gandalf | Gandalf the Grey | Gandalf the White | Mithrandir | Gandolf | Grey Pilgrim | Olórin | Gandalph
+1 Frodo | Frodo Baggins | Mr Frodo | Frodo Bagins | Frodo Baggings | Mr Underhill | Underhill | Ring-bearer
+1 Gandalf | Gandalf the Grey | Gandalf the White | Mithrandir | Gandolf | Grey Pilgrim | Olórin | Gandalph | Tharkûn | Incánus | Stormcrow | Greyhame | Gandalf Stormcrow
 1 Bilbo | Bilbo Baggins | Bilbo Bagins | Mr Baggins
-1 Aragorn | Strider | Elessar | King Elessar | Aragorn son of Arathorn | Estel | Aragon | Arragorn
+1 Aragorn | Strider | Elessar | King Elessar | Aragorn son of Arathorn | Estel | Aragon | Arragorn | Thorongil | Wingfoot | Longshanks
 1 Legolas | Legolas Greenleaf | Leggolas | Legalos
 1 Gimli
-1 Gollum | Sméagol | Smeagol | Golum
+1 Gollum | Sméagol | Smeagol | Golum | Stinker | Slinker | Trahald
 1 Sam | Samwise | Samwise Gamgee | Sam Gamgee | Samwise the Brave | Samwise Gamjee
 1 Sauron | The Dark Lord | Eye of Sauron | The Eye | Dark Lord Sauron | Annatar | The Necromancer | Sauron the Deceiver | Gorthaur
 2 Merry | Meriadoc Brandybuck | Meriadoc | Merry Brandybuck
-2 Pippin | Peregrin Took | Peregrin | Pippin Took
+2 Pippin | Peregrin Took | Peregrin | Pippin Took | Ernil i Pheriannath
 2 Boromir
 2 Faramir
-2 Saruman | Saruman the White | Sharkey | Curunír | Saruman of Many Colours
-2 Galadriel | Lady Galadriel | Lady of Lothlórien | Lady of Lorien
-2 Arwen | Arwen Undómiel | Evenstar
+2 Saruman | Saruman the White | Sharkey | Curunír | Saruman of Many Colours | Curumo | Sharkû
+2 Galadriel | Lady Galadriel | Lady of Lothlórien | Lady of Lorien | Artanis | Altáriel | Lady of the Golden Wood
+2 Arwen | Arwen Undómiel | Evenstar | Undómiel
 2 Elrond
-2 Éowyn | Eowyn | Shieldmaiden of Rohan | Lady Eowyn
+2 Éowyn | Eowyn | Shieldmaiden of Rohan | Lady Eowyn | Dernhelm
 2 Éomer | Eomer
 2 Théoden | Theoden | King Théoden
 2 Smaug
@@ -32,12 +32,12 @@ rules: Any person, creature or named being from Tolkien's The Hobbit, The Lord o
 2 The Witch-king | Witch-king of Angmar | Witch King | Lord of the Nazgûl
 2 Nazgûl | Nazgul | Ringwraiths | Black Riders
 2 Tom Bombadil | Bombadil | Iarwain Ben-adar
-2 Radagast | Radagast the Brown
+2 Radagast | Radagast the Brown | Aiwendil
 2 Bard | Bard the Bowman
 2 Shelob
 2 Balrog | Durin's Bane | Balrog of Moria
 2 Beorn
-2 Thranduil
+2 Thranduil | Elvenking
 2 Kíli | Kili | Fíli | Fili
 2 Balin | Dwalin
 2 Bofur | Bifur | Bombur
@@ -58,7 +58,7 @@ rules: Any person, creature or named being from Tolkien's The Hobbit, The Lord o
 3 Gaffer | Hamfast Gamgee | The Gaffer
 3 Shadowfax
 3 Bill the Pony | Bill
-3 Gwaihir | Windlord | The Eagles | Great Eagles
+3 Gwaihir | Windlord | The Eagles | Great Eagles | Lord of the Eagles
 3 Quickbeam | Bregalad
 3 Goldberry
 3 Old Man Willow
@@ -92,3 +92,9 @@ x Tolkien | J.R.R. Tolkien | Peter Jackson | Elijah Wood | Ian McKellen | Viggo 
 x Dumbledore | Harry Potter | Merlin | Aslan | Voldemort :: A fine wizard or beast, but from another story.
 # Widened 29 Nov 2026
 4+ Durin / Durin the Deathless | Khamûl / Khamul | Damrod | Mablung | Madril | Hirgon | Celebrimbor | Lindir | Figwit | Anárion / Anarion | Arathorn | Gilraen | Thengel | Théodred / Theodred | Eorl / Eorl the Young | Helm Hammerhand | Fréaláf | Brego | Snowmane | Hasufel | Arod | Windfola | Roheryn | Asfaloth | Folco Boffin | Lotho Sackville-Baggins / Lotho | Bell Gamgee | Elanor Gamgee | Mrs Maggot | Old Took / Gerontius Took | Belladonna Took | Bungo Baggins | Drogo Baggins | Primula Brandybuck | Hob Hayward | Will Whitfoot | Gorhendad Oldbuck | Bullroarer Took | Odo Proudfoot / Proudfoot | Everard Proudfoot | Harry Goatleaf | Old Noakes | Daddy Twofoot | Robin Smallburrow | Tom Cotton | Landroval | Meneldor | Carc | Thorondor | William the troll | Tom the troll | Bain | Sigrid | Tilda | Galion | Lúthien / Luthien | Beren | Ungoliant | Glaurung | Ancalagon | Carcharoth | Huan | Túrin / Turin Turambar | Fëanor / Feanor | Fingolfin | Finrod | Elwing | Eärendil / Earendil | Idril | Tuor | Maeglin | Thingol | Melian | Manwë / Manwe | Varda / Elbereth | Ulmo | Aulë / Aule | Yavanna | Oromë / Orome | Mandos | Tulkas | Nienna | Ar-Pharazôn / Ar-Pharazon | Elros | Fimbrethil | Skinbark / Fladrif | Leaflock / Finglas | Watcher in the Water | King of the Dead | Fundin | Éothain / Eothain
+# Widened 4 Dec 2026 (N35)
+4+ Celebrían | Ecthelion | Mardil | Húrin of the Keys | Ingold | Forlong | Angbor | Hirluin | Gildor Inglorion / Gildor | Rúmil | Orophin | Amroth | Nimrodel | Fingon | Maedhros | Curufin | Caranthir | Amrod | Amras | Húrin | Morwen | Niënor | Beleg | Gwindor | Finwë | Míriel | Ingwë | Olwë | Dior | Irmo | Vairë | Nessa | Uinen | Eönwë | Ilmarë | Tilion | Alatar | Pallando | Blue Wizards / Ithryn Luin | Thuringwethil | Scatha | Náin | Thorin Stonehelm | Frár | Farin | Girion | Golfimbul | Snaga | Radbug | Muzgash | Lagduf | Mauhúr | Yazneg | Narzug | Fimbul | Sharku the warg rider | Stybba | Felaróf | Déorwine | Guthláf | Dúnhere | Fastred | Ceorl | Léod | Ohtar | Valandil | Tar-Míriel | Amandil | Daisy Gamgee | Marigold Gamgee | Hamfast | Frodo Gardner | Saradoc Brandybuck / Saradoc | Esmeralda Took | Paladin Took | Pearl Took | Pimpernel Took | Pervinca Took | Diamond of Long Cleeve | Estella Bolger | Jolly Cotton | Lily Cotton | Nob | Bob | Dora Baggins | Angelica Baggins | Milo Burrows | Mungo Baggins | Gorbadoc Brandybuck | Rory Brandybuck | Wulf | Freca
+4+~ Halbrand | Adar | Arondir | Bronwyn | Nori Brandyfoot | Poppy Proudfellow | Disa | Kemen | Eärien | The Stranger | Sadoc Burrows | Largo Brandyfoot :: From The Rings of Power on TV rather than the books. The deep watched it anyway.
+x Orlando Bloom | Sean Astin | Sean Bean | Cate Blanchett | Christopher Lee | Andy Serkis | Martin Freeman | Richard Armitage | Benedict Cumberbatch | Hugo Weaving | Liv Tyler | Miranda Otto | Karl Urban | Bernard Hill | Billy Boyd | Dominic Monaghan | John Rhys-Davies | Evangeline Lilly | Lee Pace | Howard Shore :: A writer, director or actor, not a character. Who did they make?
+x Geralt | Jon Snow | Daenerys | Obi-Wan Kenobi | Luke Skywalker | Darth Vader | Rand al'Thor | Drizzt | Conan :: A fine hero or villain, but from another story.
+4+ Elanor / Elanor the Fair | Eldarion

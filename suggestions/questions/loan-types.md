@@ -6,7 +6,7 @@ Rules: Any kind of borrowing, from mortgages to payday loans, by its usual name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (205 answers)
+## Accepted now (268 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Motor loan
 - Car lease
 - Personal loan — Personal loans | Unsecured personal loan
-- Credit card — Credit cards | Credit card debt | Store card | Charge card
+- Credit card — Credit cards | Credit card debt | Store card | Charge card | Balance transfer | Balance transfer card | Low-rate credit card
 - Student loan — College loan | VET Student Loan
 - HECS
 - HELP — HECS-HELP | HECS debt | HELP debt
@@ -29,7 +29,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - FEE-HELP
 - Student loans
 - Overdraft — Bank overdraft | Overdraft facility
-- Payday loan — Payday | Payday lender | SACC
+- Payday loan — Payday | Payday lender | SACC | Cash loan | Quick loan | Instant loan | Fast cash loan | Payday advance
 - Cash advance
 - Short term loan
 - Small amount credit contract
@@ -58,7 +58,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Buy now pay later — Zip Pay | Klarna | Humm
 - BNPL
-- Afterpay
+- Afterpay — Clearpay
 - Zip
 - Lay-by — Laybuy
 - Instalment plan — Installment plan
@@ -82,7 +82,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vigorish
 - Bond — Bonds | Government bond | Corporate bond
 - Debenture — Debentures
-- Treasury bond — Treasury bill | T-bill
+- Treasury bond — Treasury bill | T-bill | Treasury note | T-note | TIPS
 - Gilt — Gilts
 - Junk bond
 - Syndicated loan
@@ -96,7 +96,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Revenue-based financing
 - Invoice finance — Invoice factoring | Factoring | Debt factoring | Invoice discounting
 - Trade finance
-- Letter of credit
+- Letter of credit — Standby letter of credit
 - Supply chain finance
 - Asset finance
 - Equipment finance — Equipment loan
@@ -105,10 +105,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Islamic finance
 - Murabaha
 - Ijara
-- Musharakah — Musharaka
+- Musharakah — Musharaka | Diminishing musharakah
 - Mudarabah
 - Sukuk
-- Islamic mortgage
+- Islamic mortgage — Sharia mortgage | Shariah mortgage
 - Halal mortgage
 - Government loan
 - Sovereign debt — Sovereign loan
@@ -184,7 +184,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Partner hand
 - Sou-sou
 
-### Tier 4: obscure (38)
+### Tier 4: obscure (101)
 
 - Leveraged buyout loan — LBO
 - Debtor finance
@@ -224,14 +224,79 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Income-contingent loan
 - Gold loan
 - Zero-interest loan
+- Doorstep loan — Home credit | Provident loan
+- Credit builder loan
+- Openpay
+- Latitude Pay
+- Sezzle
+- Affirm
+- Pay in 4 — PayPal Pay in 4
+- Apple Pay Later
+- Splitit
+- Payright
+- Tawarruq
+- Istisna
+- Conventional loan
+- Graduated payment mortgage
+- Endowment mortgage
+- Repayment mortgage
+- Tracker mortgage
+- Offset mortgage
+- Buy-to-let mortgage — Buy to let
+- Self-build mortgage
+- Assumable mortgage
+- Wraparound mortgage
+- Blanket mortgage
+- Shared ownership
+- Federal student loan — Direct loan
+- Subsidized loan — Subsidised loan
+- Unsubsidized loan — Unsubsidised loan
+- Grad PLUS loan
+- Working capital loan
+- Merchant cash advance
+- Startup loan
+- Trade credit
+- Inventory financing — Stock finance | Floor plan financing
+- Covenant-lite — Cov-lite
+- Commercial paper
+- Convertible note
+- Convertible bond
+- Eurobond
+- Municipal bond
+- Savings bond
+- Green bond
+- Catastrophe bond — Cat bond
+- War bond — War bonds | War loan
+- Zero-coupon bond
+- Perpetual bond — Consol
+- Open-end credit
+- Closed-end credit
+- Consumer credit
+- Consumer loan
+- Funeral loan
+- Pool loan
+- Motorcycle loan — Bike loan
+- Farm loan — Agricultural loan
+- Crop loan
+- Joint loan
+- Tally man
+- Sub — Sub me
+- Visa
+- Mastercard
+- American Express — Amex
+- Diners Club
+- Discover card
+- Lend-Lease
 
 ### Tier 6: rare jackpots (2)
 
 - Respondentia — Respondentia loan
 - Vivum vadium — Live pledge | Vif gage
 
-## Refused on purpose (1)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Interest | Debt | Repayment | Deposit | Bank | Lender | Borrower | Interest rate | Credit score | Collateral | Default — "Part of borrowing, but which kind of loan?"
+- Pell Grant | Grant | Scholarship | Bursary — "Free money, not a loan. That is not the deep's business."
+- Tax credit | Carbon credit | Debit card | Prepaid card | Savings account | Term deposit — "No borrowing there. The deep wants money that has to come back."
