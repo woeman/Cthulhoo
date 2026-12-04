@@ -113,8 +113,8 @@ Sprite ids: `tier-1` … `tier-6`, `refused` (tiers-sprite); `ward`, `ward-spent
 ## App icons
 
 `app-icon` is full bleed, for iOS and stores, which cut their own rounded corners.
-`app-icon-maskable` keeps the portholes inside the middle 80 % circle, for Android launchers,
-which cut circles and squircles. `app-icon-monochrome` is the same mark in white on transparent,
+`app-icon-maskable` keeps the Sleeper's head and eyes inside the middle 80 % circle, for Android launchers,
+which cut circles and squircles. `app-icon-monochrome` is the Sleeper as one bold white silhouette with the eyes cut through,
 for Android's themed icons, which keep only its shape and paint it in the person's colours.
 In the page and the web app manifest:
 
@@ -165,7 +165,8 @@ Every asset is drawn by a script, from fixed random seeds, so the output is repe
 | What | Command | Needs |
 |---|---|---|
 | tokens.css, tokens.js | `node art/tools/build-tokens.mjs` | Node 18+ |
-| logo and app icon (SVG) | `python3 art/tools/draw_logo.py` | Python 3, fontTools and brotli (it reads the IM Fell SC letter shapes from `fonts/`) |
+| app icons and favicon (SVG) | `python3 art/tools/draw_app_icon.py` | Python 3 |
+| logo (SVG) | `python3 art/tools/draw_logo.py` | Python 3, fontTools and brotli (it reads the IM Fell SC letter shapes from `fonts/`) |
 | seals, marks and the Drowned Script | `python3 art/tools/draw_glyphs.py` | Python 3 |
 | icons | `python3 art/tools/draw_icons.py` | Python 3 |
 | silhouettes | `python3 art/tools/draw_silhouettes.py` | Python 3 |
