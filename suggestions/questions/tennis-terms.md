@@ -6,7 +6,7 @@ Rules: Any word or phrase used in tennis for scoring, shots, play, rules or the 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (279 answers)
+## Accepted now (405 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -110,7 +110,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Centre line
 - Sideline — Sidelines | Singles sideline | Doubles sideline
 - Net band
-- Net strap
+- Net strap — Centre strap | Center strap
 - No man's land
 - Service court
 - Deuce court — Deuce side
@@ -296,13 +296,144 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Qualifier
 - Dirtballer
 
+### Tier 4: obscure (126)
+
+- Triple bagel
+- Love set
+- Love match
+- Fifteen-thirty
+- Thirty-fifteen
+- Thirty-forty
+- Forty-thirty
+- Forty-fifteen
+- Fifteen-forty
+- Love-thirty
+- Thirty-love
+- Deciding point — Golden point | Sudden-death point
+- Fast4 — Fast4 tennis
+- Next Gen — Next Gen Finals
+- Centre Court — Center Court
+- Show court
+- Outside court
+- Clay-courter — Clay court specialist
+- Grass court specialist
+- Seeded
+- Unseeded
+- Upset
+- Comeback
+- Special exempt
+- Defending points
+- Prize money
+- Appearance fee
+- Ball machine
+- Hitting partner
+- Practice court
+- Knock-up
+- Warm-up
+- Open stance
+- Closed stance
+- Semi-open stance
+- Unit turn
+- Follow-through
+- Backswing
+- Contact point
+- Racquet drop
+- Pronation
+- Trophy pose — Trophy position
+- Platform stance
+- Pinpoint stance
+- Spin serve
+- Serve plus one — One-two punch
+- Dink
+- Paint the lines — Line painter
+- Clean ace
+- Net cord winner
+- Ball person
+- Tournament referee
+- Foot fault judge
+- Line umpire
+- Tennis whites
+- Tennis shoes
+- Visor
+- Ball hopper
+- Ball can
+- Pressureless balls
+- Stringing machine
+- Stringer
+- Lead tape
+- Racquet bag
+- Quiet please
+- Correction
+- SABR — Sneak Attack by Roger
+- C'mon — Come on
+- Vamos
+- Allez
+- Strawberries and cream
+- Henman Hill — Murray Mound | Aorangi Terrace
+- Royal box
+- Video review
+- Ball mark inspection — Mark inspection
+- Umpire's chair — Umpire chair
+- Scoreboard
+- Players' box — Coach's box
+- Juniors — Junior Grand Slam
+- Wheelchair tennis
+- Quad — Quad wheelchair
+- Mini tennis
+- Red ball
+- Orange ball
+- Green ball
+- Cardio tennis
+- I formation — Australian formation | Aussie formation
+- Both back — Two back
+- Both up
+- One up one back
+- Poach — Poaching
+- Dead ball
+- Kill shot
+- Put-away
+- Inside-in — Inside in forehand
+- Run-around forehand — Running around the backhand
+- Down the middle
+- Pace
+- Depth
+- Footwork
+- Crossover step
+- Ready position
+- Swing path
+- Racquet head speed — Racket head speed
+- Low to high
+- Hammer grip
+- Full western
+- Two-handed forehand
+- Southpaw
+- Surface
+- Court speed
+- Fast court
+- Slow court
+- Extreme heat policy — Heat policy | Heat rule
+- Rain delay
+- Court covers — Covers
+- Night session
+- Day session
+- Ground pass
+- Order of play
+- Bracket
+- Withdrawal
+- Trophy ceremony
+- Big Three
+- Big Four
+- Fedal
+
 ### Tier 6: rare jackpots (2)
 
 - Real tennis — Royal tennis | Jeu de paume
 - Chase
 
-## Refused on purpose (1)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Tennis | Wimbledon | US Open | French Open | Roland Garros | Australian Open | Federer | Nadal | Djokovic | Serena Williams — "A tournament or player, not a term. What do they call it?"
+- Pickleball | Badminton | Table tennis | Ping pong | Shuttlecock — "Another sport with a net, not tennis."
+- Hole in one | Home run | Touchdown | Offside | Birdie — "That's another sport's word."

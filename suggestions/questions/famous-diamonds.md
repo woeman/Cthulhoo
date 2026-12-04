@@ -6,7 +6,7 @@ Rules: Any named diamond in history or legend, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (129 answers)
+## Accepted now (149 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -64,7 +64,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sefadu
 - Lesotho Brown — Lesotho Diamond
 - Lady Mary — Lady Mary Diamond
-- Dudley — Dudley Diamond
+- Dudley — Dudley Diamond | Star of South Africa
 
 ### Tier 3: known to fans (20)
 
@@ -89,7 +89,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Great Table — Great Table Diamond
 - Black Orlov — Eye of Brahma | Black Orloff
 
-### Tier 4: obscure (23)
+### Tier 4: obscure (43)
 
 - Graff Pink
 - Graff Venus
@@ -114,6 +114,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aurora Butterfly of Peace
 - Aurora Pyramid of Hope
 - Bulgari Blue
+- Sewelô
+- Niarchos
+- Three Brothers
+- Taj-e-Mah
+- President Vargas — Vargas
+- Cora Sun-Drop — Sun-Drop
+- Williamson Pink Star — Williamson Pink
+- Stewart Diamond
+- Mirror of Great Britain
+- Pink Panther
+- The Moonstone
+- Arkenstone — Heart of the Mountain
+- Silmaril — Silmarils
+- Argyle
+- Light of Peace
+- Pink Promise
+- Spirit of the Rose
+- Golden Eye
+- Okavango Blue
+- De Beers Millennium Jewel
 
 ### Tier 5: expert (35)
 
@@ -131,7 +151,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Great Chrysanthemum
 - Hancock Red
 - Heart of Eternity
-- Incomparable
+- Incomparable — Incomparable Diamond
 - Juliette Pink — Juliet Pink
 - Kimberley
 - Le Grand Mazarin — Grand Mazarin
@@ -157,9 +177,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Spoonmaker's Diamond — Spoonmaker's | Spoonmaker | Kasikci
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Diamond | Diamonds | Engagement ring | Crown Jewels | Ruby | Emerald | Sapphire | Pearl | Opal | Gemstone | Bling | De Beers — "A treasure, but which named diamond?"
 - Lucy in the Sky | Lucy in the Sky with Diamonds | Diamond in the rough | Diamonds are Forever | Shine bright like a diamond | Blood Diamond — "A song or film. The deep wants a stone with a name."
+- Cubic zirconia | Moissanite | Swarovski crystal | Rhinestone | Glass | Swarovski — "A sparkly stand-in, not a diamond."
+- Star of India | Logan Sapphire | Black Prince's Ruby | Timur Ruby | Star of Bombay — "A famous gem, but not a diamond."

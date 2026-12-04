@@ -6,19 +6,19 @@ Rules: Any dish or snack where potato is the main part, from any cuisine, by its
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (193 answers)
+## Accepted now (233 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
-- Chips — Hot chips | Fries | French fries | Shoestring fries | French fry | Frites | Pommes frites | Chunky chips | Steak fries | Shoestrings | Thick-cut chips | Triple-cooked chips | Beer-battered chips | Oven chips | Chippy | Kettle chips
+- Chips — Hot chips | Fries | French fries | Shoestring fries | French fry | Frites | Pommes frites | Chunky chips | Steak fries | Shoestrings | Thick-cut chips | Triple-cooked chips | Beer-battered chips | Oven chips | Chippy | Kettle chips | Chip shop chips
 - Mashed potato — Mash | Mashed potatoes | Potato mash | Mashed spuds | Mashed taters | Creamed potatoes | Whipped potatoes | Pomme purée | Pommes purée | Potato purée | Buttery mash | Garlic mash
 - Roast potatoes — Roast potato | Roasties | Roast spuds | Roasted potatoes | Roasted spuds | Crispy roast potatoes | Duck fat potatoes | Duck fat roast potatoes
 - Baked potato — Jacket potato | Potato in its jacket | Jacket potatoes | Baked potatoes | Jacket spud | Spud in its jacket | Baked spud
 - Potato salad — Potatoe salad | Tater salad
 - Hash browns — Hash brown | Hash brown potatoes
-- Potato chips — Crisps | Chippies
+- Potato chips — Crisps | Chippies | Potato straws | Shoestring chips
 
 ### Tier 2: common (134)
 
@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pommes boulangère
 - Fondant potatoes
 - Patatas bravas — Papas bravas
-- Tortilla española — Spanish omelette | Spanish tortilla | Tortilla de patatas | Spanish potato omelette | Potato omelette
+- Tortilla española — Spanish omelette | Spanish tortilla | Tortilla de patatas | Spanish potato omelette | Potato omelette | Tortilla
 - Aloo gobi
 - Aloo matar
 - Aloo paratha
@@ -67,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Masala potatoes
 - Bombay aloo
 - Aloo posto
-- Chips masala — Chipsi mayai
+- Chips masala — Chipsi mayai | Chips mayai
 - Begedil — Perkedel
 - Kroket kentang
 - Gamja jeon
@@ -81,7 +81,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pommes dauphine — Dauphine potatoes
 - Pommes Macaire
 - Pommes de terre sautées — Sautéed potatoes
-- Pommes allumettes — Matchstick potatoes | Straw potatoes
+- Pommes allumettes — Matchstick potatoes | Straw potatoes | Pommes paille
 - Pommes gaufrettes — Waffle fries | Waffle chips
 - Pommes noisette — Noisette potatoes
 - Pomme purée Robuchon — Robuchon mash
@@ -91,12 +91,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Galette — Potato galette
 - Crique — Criques
 - Bratkartoffeln — German fried potatoes
-- Kartoffelknödel — Potato dumplings | Kartoffelklöße
+- Kartoffelknödel — Potato dumplings | Kartoffelklöße | Klöße
 - Kartoffelkäse
 - Himmel und Erde
 - Raggmunk
 - Kroppkakor
-- Palt — Kumla | Raspeball | Komle
+- Palt — Kumla | Raspeball | Komle | Klubb
 - Janssons frestelse — Jansson's temptation
 - Hasselbackspotatis
 - Stamppot boerenkool
@@ -134,8 +134,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Home fries
 - Cottage fries
 - Lattice fries
-- Crinkle-cut chips — Crinkle cut fries | Crinkle chips
-- Potato smiles — Smiley fries | Smileys
+- Crinkle-cut chips — Crinkle cut fries | Crinkle chips | Crinkle fries
+- Potato smiles — Smiley fries | Smileys | Smiley faces
 - Potato waffles — Birds Eye potato waffles
 - Potato royals
 - Potato cones
@@ -145,7 +145,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jojos
 - Funeral potatoes
 - Scalloped potato casserole
-- Tater tot casserole — Tater tot hotdish
+- Tater tot casserole — Tater tot hotdish | Hotdish
 - Boulangère potatoes
 - Fondant potato
 - Potato terrine — Pressed potatoes | Potato pavé | Pommes pavé
@@ -185,7 +185,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cepelinai — Zeppelins | Didžkukuliai
 - Hutspot
 - Llapingachos
-- Pommes soufflées — Souffle potatoes
+- Pommes soufflées — Souffle potatoes | Pommes souffles
 - Olivier salad — Russian salad | Salade Olivier | Ensaladilla rusa
 - Caldo verde
 - Pav bhaji
@@ -211,12 +211,57 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fish pie
 - Cornish pasty — Pasty
 
+### Tier 4: obscure (40)
+
+- Potatoes O'Brien — O'Brien potatoes
+- Spudnuts — Potato doughnuts
+- Kluski śląskie — Silesian dumplings
+- Bauernfrühstück
+- Lobscouse — Labskaus
+- Sarladaise potatoes — Pommes sarladaises
+- Pommes Parmentier
+- Gaufrette potatoes
+- Patatas alioli
+- Ocopa
+- Jaga butter — Jagabata
+- Shredded potatoes — Hot and sour shredded potatoes
+- Irio
+- Mukimo
+- Skordalia
+- Gattò di patate
+- Crocchè
+- Irish stew
+- Fishcakes
+- Lomo saltado
+- Pringles
+- Potato vodka — Vodka
+- Sweet potato fries
+- Sweet potato mash
+- Hash brown casserole
+- Patat
+- Disco fries — Gravy fries
+- Steak frites
+- Moules frites
+- Fisherman's pie
+- Pratie oaten
+- Bramboráky
+- Patatas a la riojana
+- Japanese potato salad
+- Potato pizza — Pizza patate
+- Clam chowder
+- Lay's
+- Smith's
+- Walkers
+- Red Rock Deli
+
 ### Tier 6: rare jackpots (1)
 
 - Saratoga chips
 
-## Refused on purpose (1)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Potato | Potatoes | Spud | Spuds | Sweet potato | Kumara | Yam | Vegetable — "Which dish? The deep wants a name."
+- Potato | Potatoes | Spud | Spuds | Sweet potato | Kumara | Yam | Vegetable | Cassava — "Which dish? The deep wants a name."
+- Mr Potato Head — "A toy, not a dish. Hands off."
+- Couch potato | Hot potato | Small potatoes — "A saying, not a dish."

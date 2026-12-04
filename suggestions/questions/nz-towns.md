@@ -6,7 +6,7 @@ Rules: Any city, town or village in New Zealand, by its English or Māori name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (328 answers)
+## Accepted now (635 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -87,7 +87,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kumeū
 - Huapai
 - Wellsford
-- Mangawhai
+- Mangawhai — Mangawhai Heads
 - Waipu
 - Ruakākā
 - Kaiwaka
@@ -265,10 +265,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Picton — Waitohi
 - Greymouth — Māwhera
 - Hokitika
-- Westport
+- Westport — Kawatiri
 - Oamaru — Te Oha-a-Maru
 - Ashburton
-- Masterton
+- Masterton — Whakaoriori
 - Levin
 - Lower Hutt — Hutt | Upper Hutt | Te Awakairangi
 - Porirua
@@ -346,13 +346,325 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ōtaki
 - Waikanae
 
+### Tier 4: obscure (307)
+
+- Ponsonby
+- Parnell
+- Devonport
+- Takapuna
+- Albany
+- Henderson
+- Howick
+- Botany Downs
+- Mount Eden — Mt Eden
+- Remuera
+- Newmarket
+- Grey Lynn
+- Glen Eden
+- Titirangi
+- Piha
+- Muriwai
+- Oneroa — Waiheke | Waiheke Island
+- Tryphena — Great Barrier Island
+- Māngere
+- Ōtara
+- Papatoetoe
+- Manukau
+- Pakuranga
+- Glenfield
+- Birkenhead
+- Northcote
+- Browns Bay
+- Torbay
+- Avondale
+- Mount Albert — Mt Albert
+- Mount Roskill — Mt Roskill
+- Epsom
+- Ellerslie
+- Penrose
+- Panmure
+- Glen Innes
+- St Heliers
+- Mission Bay
+- Herne Bay
+- Kingsland
+- Sandringham
+- Blockhouse Bay
+- New Lynn
+- Te Atatū
+- Hobsonville
+- Whenuapai
+- Riverhead
+- Waimauku
+- Drury
+- Karaka
+- Clevedon
+- Maraetai
+- Beachlands
+- Whitford
+- Bombay
+- Patumahoe
+- Waiwera
+- Puhoi
+- Matakana
+- Leigh
+- Snells Beach
+- Omaha
+- Point Wells
+- Thorndon
+- Kelburn
+- Newtown
+- Kilbirnie
+- Brooklyn
+- Khandallah
+- Ngaio
+- Wadestown
+- Hataitai
+- Lyall Bay
+- Seatoun
+- Oriental Bay
+- Te Aro
+- Naenae
+- Taitā
+- Trentham
+- Silverstream
+- Whitby
+- Titahi Bay
+- Paremata
+- Pāuatahanui
+- Riccarton
+- Papanui
+- Hornby
+- Merivale
+- Fendalton
+- Addington
+- Sydenham
+- Cashmere
+- Redcliffs
+- Burnside
+- Bishopdale
+- Aranui
+- Linwood
+- Woolston
+- Shirley
+- St Albans
+- Spreydon
+- Wigram
+- Belfast
+- Burwood
+- Avonhead
+- Ilam
+- St Kilda
+- St Clair
+- Mornington
+- Roslyn
+- Māori Hill
+- Andersons Bay
+- North East Valley
+- Caversham
+- Green Island
+- Abbotsford
+- Fairfield
+- Waldronville
+- Outram
+- Hillcrest
+- Chartwell
+- Rototuna
+- Dinsdale
+- Nawton
+- Mangakino
+- Ātiamuri
+- Kinloch
+- Acacia Bay
+- Motuoapa
+- Te Kopuru
+- Matakohe
+- Waipapa
+- Hikurangi
+- Ngunguru
+- Tūtūkākā
+- Whananaki
+- Ōākura
+- Urenui
+- Tongaporutu
+- Awakino
+- Kaitangata
+- Clinton
+- Tapanui
+- Heriot
+- Mandeville
+- Drummond
+- Nightcaps
+- Ohai
+- Colac Bay
+- Orepuki
+- Ikamatua
+- Ahaura
+- Nelson Creek
+- Bruce Bay
+- Jackson Bay
+- Okuru
+- Rotherham
+- Mount Somers
+- Rakaia
+- Dunsandel
+- Doyleston
+- Tinwald
+- Hinds
+- Mayfield
+- Glentunnel
+- Coalgate
+- Hororata
+- Kirwee
+- Burnham
+- West Melton
+- Templeton
+- Tai Tapu
+- Governors Bay
+- Okains Bay
+- Le Bons Bay
+- Duvauchelle
+- Birdlings Flat
+- Motunau
+- Scargill
+- Hawarden
+- Waipara
+- Leithfield
+- Sefton
+- Cust
+- Ōhoka
+- Swannanoa
+- Waikuku
+- Pines Beach
+- Cave
+- Albury
+- Kimbell
+- Burkes Pass
+- St Andrews
+- Makikihi
+- Morven
+- Glenavy
+- Duntroon
+- Ngapara
+- Enfield
+- Weston
+- Kakanui
+- Hampden
+- Moeraki
+- Herbert
+- Maheno
+- Tikitiki
+- Te Karaka
+- Matawai
+- Frasertown
+- Nūhaka
+- Māhia
+- Bay View
+- Haumoana
+- Te Awanga
+- Avarua — Rarotonga
+- Alofi
+- Fakaofo
+- Nukunonu
+- Scott Base
+- The Shire
+- Rivendell
+- Edoras
+- Minas Tirith
+- Chatham Islands — Chathams
+- Ōhinemutu
+- Whakarewarewa
+- Mount Wellington — Mt Wellington
+- Mount Victoria — Mt Victoria
+- Massey
+- Kelston
+- Swanson
+- Ranui
+- Long Bay
+- Red Beach
+- Stanmore Bay
+- Gulf Harbour
+- Days Bay
+- Hoon Hay
+- Beckenham
+- Opawa
+- St Martins
+- Mount Pleasant
+- Arthurs Point
+- Jacks Point
+- Kelvin Heights
+- Lake Hayes
+- Cardrona
+- Albert Town
+- St Bathans
+- Oturehua
+- Patearoa
+- Waipiata
+- Wallacetown
+- Woodlands
+- Granity
+- Hector
+- Waimangaroa
+- Seddonville
+- Inangahua
+- Dobson
+- Barrytown
+- Spring Creek
+- Rarangi
+- Okiwi Bay
+- French Pass
+- Stoke
+- Tāhunanui
+- Atawhai
+- Upper Moutere — Moutere
+- Riwaka
+- Pāpāmoa
+- Welcome Bay
+- Bethlehem
+- Maketu
+- Pukehina
+- Meremere
+- Mercer
+- Tamahere
+- Matangi
+- Ōhaupō
+- Kihikihi
+- Egmont Village
+- Normanby
+- Pohangina
+- Bunnythorpe
+- Longburn
+- Rongotea
+- Halcombe
+- Tūtira
+- Ongaonga
+- Wainui
+- Makaraka
+- Manutuke
+- Patutahi
+- Matauri Bay
+- Cable Bay
+- Waimamaku
+- Towai
+- Parua Bay
+- Onerahi
+- Kamo
+- Tikipunga
+- Maungakaramea
+- Waipu Cove
+- Langs Beach
+- Baylys Beach
+- Aratapu
+
 ### Tier 6: rare jackpots (1)
 
 - Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu — Taumata
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - New Zealand | Aotearoa | North Island | South Island | Te Ika-a-Māui | Te Waipounamu | Fiordland | Canterbury | Otago | Waikato | Northland — "An island or region, not a town."
 - Sydney | Melbourne | Brisbane | Hobart | Perth | Suva | Nouméa — "A good town, but across the ditch."
+- Hawke's Bay | Taranaki | Marlborough | Southland | Bay of Plenty | Manawatū | Wairarapa | Westland | Central Otago | King Country — "A region, not a town."
+- Adelaide | Darwin | Canberra | Gold Coast | Cairns | Nuku'alofa | Port Vila — "A good town, but not in New Zealand."

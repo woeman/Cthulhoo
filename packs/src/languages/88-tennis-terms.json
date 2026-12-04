@@ -949,7 +949,11 @@
   },
   {
    "answer": "Net strap",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Centre strap",
+    "Center strap"
+   ]
   },
   {
    "answer": "No man's land",
@@ -1552,6 +1556,631 @@
    "aliases": [
     "Left-hander"
    ]
+  },
+  {
+   "answer": "Triple bagel",
+   "tier": 4
+  },
+  {
+   "answer": "Love set",
+   "tier": 4
+  },
+  {
+   "answer": "Love match",
+   "tier": 4
+  },
+  {
+   "answer": "Fifteen-thirty",
+   "tier": 4
+  },
+  {
+   "answer": "Thirty-fifteen",
+   "tier": 4
+  },
+  {
+   "answer": "Thirty-forty",
+   "tier": 4
+  },
+  {
+   "answer": "Forty-thirty",
+   "tier": 4
+  },
+  {
+   "answer": "Forty-fifteen",
+   "tier": 4
+  },
+  {
+   "answer": "Fifteen-forty",
+   "tier": 4
+  },
+  {
+   "answer": "Love-thirty",
+   "tier": 4
+  },
+  {
+   "answer": "Thirty-love",
+   "tier": 4
+  },
+  {
+   "answer": "Deciding point",
+   "tier": 4,
+   "aliases": [
+    "Golden point",
+    "Sudden-death point"
+   ]
+  },
+  {
+   "answer": "Fast4",
+   "tier": 4,
+   "aliases": [
+    "Fast4 tennis"
+   ]
+  },
+  {
+   "answer": "Next Gen",
+   "tier": 4,
+   "aliases": [
+    "Next Gen Finals"
+   ]
+  },
+  {
+   "answer": "Centre Court",
+   "tier": 4,
+   "aliases": [
+    "Center Court"
+   ]
+  },
+  {
+   "answer": "Show court",
+   "tier": 4
+  },
+  {
+   "answer": "Outside court",
+   "tier": 4
+  },
+  {
+   "answer": "Clay-courter",
+   "tier": 4,
+   "aliases": [
+    "Clay court specialist"
+   ]
+  },
+  {
+   "answer": "Grass court specialist",
+   "tier": 4
+  },
+  {
+   "answer": "Seeded",
+   "tier": 4
+  },
+  {
+   "answer": "Unseeded",
+   "tier": 4
+  },
+  {
+   "answer": "Upset",
+   "tier": 4
+  },
+  {
+   "answer": "Comeback",
+   "tier": 4
+  },
+  {
+   "answer": "Special exempt",
+   "tier": 4
+  },
+  {
+   "answer": "Defending points",
+   "tier": 4
+  },
+  {
+   "answer": "Prize money",
+   "tier": 4
+  },
+  {
+   "answer": "Appearance fee",
+   "tier": 4
+  },
+  {
+   "answer": "Ball machine",
+   "tier": 4
+  },
+  {
+   "answer": "Hitting partner",
+   "tier": 4
+  },
+  {
+   "answer": "Practice court",
+   "tier": 4
+  },
+  {
+   "answer": "Knock-up",
+   "tier": 4
+  },
+  {
+   "answer": "Warm-up",
+   "tier": 4
+  },
+  {
+   "answer": "Open stance",
+   "tier": 4
+  },
+  {
+   "answer": "Closed stance",
+   "tier": 4
+  },
+  {
+   "answer": "Semi-open stance",
+   "tier": 4
+  },
+  {
+   "answer": "Unit turn",
+   "tier": 4
+  },
+  {
+   "answer": "Follow-through",
+   "tier": 4
+  },
+  {
+   "answer": "Backswing",
+   "tier": 4
+  },
+  {
+   "answer": "Contact point",
+   "tier": 4
+  },
+  {
+   "answer": "Racquet drop",
+   "tier": 4
+  },
+  {
+   "answer": "Pronation",
+   "tier": 4
+  },
+  {
+   "answer": "Trophy pose",
+   "tier": 4,
+   "aliases": [
+    "Trophy position"
+   ]
+  },
+  {
+   "answer": "Platform stance",
+   "tier": 4
+  },
+  {
+   "answer": "Pinpoint stance",
+   "tier": 4
+  },
+  {
+   "answer": "Spin serve",
+   "tier": 4
+  },
+  {
+   "answer": "Serve plus one",
+   "tier": 4,
+   "aliases": [
+    "One-two punch"
+   ]
+  },
+  {
+   "answer": "Dink",
+   "tier": 4
+  },
+  {
+   "answer": "Paint the lines",
+   "tier": 4,
+   "aliases": [
+    "Line painter"
+   ]
+  },
+  {
+   "answer": "Clean ace",
+   "tier": 4
+  },
+  {
+   "answer": "Net cord winner",
+   "tier": 4
+  },
+  {
+   "answer": "Ball person",
+   "tier": 4
+  },
+  {
+   "answer": "Tournament referee",
+   "tier": 4
+  },
+  {
+   "answer": "Foot fault judge",
+   "tier": 4
+  },
+  {
+   "answer": "Line umpire",
+   "tier": 4
+  },
+  {
+   "answer": "Tennis whites",
+   "tier": 4
+  },
+  {
+   "answer": "Tennis shoes",
+   "tier": 4
+  },
+  {
+   "answer": "Visor",
+   "tier": 4
+  },
+  {
+   "answer": "Ball hopper",
+   "tier": 4
+  },
+  {
+   "answer": "Ball can",
+   "tier": 4
+  },
+  {
+   "answer": "Pressureless balls",
+   "tier": 4
+  },
+  {
+   "answer": "Stringing machine",
+   "tier": 4
+  },
+  {
+   "answer": "Stringer",
+   "tier": 4
+  },
+  {
+   "answer": "Lead tape",
+   "tier": 4
+  },
+  {
+   "answer": "Racquet bag",
+   "tier": 4
+  },
+  {
+   "answer": "Quiet please",
+   "tier": 4
+  },
+  {
+   "answer": "Correction",
+   "tier": 4
+  },
+  {
+   "answer": "SABR",
+   "tier": 4,
+   "aliases": [
+    "Sneak Attack by Roger"
+   ]
+  },
+  {
+   "answer": "C'mon",
+   "tier": 4,
+   "aliases": [
+    "Come on"
+   ],
+   "lenient": [
+    {
+     "line": "The cry, not a rule, but no match is played without one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Vamos",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The cry, not a rule, but no match is played without one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Allez",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The cry, not a rule, but no match is played without one. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Strawberries and cream",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Wimbledon tradition rather than a term. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Henman Hill",
+   "tier": 4,
+   "aliases": [
+    "Murray Mound",
+    "Aorangi Terrace"
+   ],
+   "lenient": [
+    {
+     "line": "A Wimbledon tradition rather than a term. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Royal box",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A Wimbledon tradition rather than a term. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Video review",
+   "tier": 4
+  },
+  {
+   "answer": "Ball mark inspection",
+   "tier": 4,
+   "aliases": [
+    "Mark inspection"
+   ]
+  },
+  {
+   "answer": "Umpire's chair",
+   "tier": 4,
+   "aliases": [
+    "Umpire chair"
+   ]
+  },
+  {
+   "answer": "Scoreboard",
+   "tier": 4
+  },
+  {
+   "answer": "Players' box",
+   "tier": 4,
+   "aliases": [
+    "Coach's box"
+   ]
+  },
+  {
+   "answer": "Juniors",
+   "tier": 4,
+   "aliases": [
+    "Junior Grand Slam"
+   ]
+  },
+  {
+   "answer": "Wheelchair tennis",
+   "tier": 4
+  },
+  {
+   "answer": "Quad",
+   "tier": 4,
+   "aliases": [
+    "Quad wheelchair"
+   ]
+  },
+  {
+   "answer": "Mini tennis",
+   "tier": 4
+  },
+  {
+   "answer": "Red ball",
+   "tier": 4
+  },
+  {
+   "answer": "Orange ball",
+   "tier": 4
+  },
+  {
+   "answer": "Green ball",
+   "tier": 4
+  },
+  {
+   "answer": "Cardio tennis",
+   "tier": 4
+  },
+  {
+   "answer": "I formation",
+   "tier": 4,
+   "aliases": [
+    "Australian formation",
+    "Aussie formation"
+   ]
+  },
+  {
+   "answer": "Both back",
+   "tier": 4,
+   "aliases": [
+    "Two back"
+   ]
+  },
+  {
+   "answer": "Both up",
+   "tier": 4
+  },
+  {
+   "answer": "One up one back",
+   "tier": 4
+  },
+  {
+   "answer": "Poach",
+   "tier": 4,
+   "aliases": [
+    "Poaching"
+   ]
+  },
+  {
+   "answer": "Dead ball",
+   "tier": 4
+  },
+  {
+   "answer": "Kill shot",
+   "tier": 4
+  },
+  {
+   "answer": "Put-away",
+   "tier": 4
+  },
+  {
+   "answer": "Inside-in",
+   "tier": 4,
+   "aliases": [
+    "Inside in forehand"
+   ]
+  },
+  {
+   "answer": "Run-around forehand",
+   "tier": 4,
+   "aliases": [
+    "Running around the backhand"
+   ]
+  },
+  {
+   "answer": "Down the middle",
+   "tier": 4
+  },
+  {
+   "answer": "Pace",
+   "tier": 4
+  },
+  {
+   "answer": "Depth",
+   "tier": 4
+  },
+  {
+   "answer": "Footwork",
+   "tier": 4
+  },
+  {
+   "answer": "Crossover step",
+   "tier": 4
+  },
+  {
+   "answer": "Ready position",
+   "tier": 4
+  },
+  {
+   "answer": "Swing path",
+   "tier": 4
+  },
+  {
+   "answer": "Racquet head speed",
+   "tier": 4,
+   "aliases": [
+    "Racket head speed"
+   ]
+  },
+  {
+   "answer": "Low to high",
+   "tier": 4
+  },
+  {
+   "answer": "Hammer grip",
+   "tier": 4
+  },
+  {
+   "answer": "Full western",
+   "tier": 4
+  },
+  {
+   "answer": "Two-handed forehand",
+   "tier": 4
+  },
+  {
+   "answer": "Southpaw",
+   "tier": 4
+  },
+  {
+   "answer": "Surface",
+   "tier": 4
+  },
+  {
+   "answer": "Court speed",
+   "tier": 4
+  },
+  {
+   "answer": "Fast court",
+   "tier": 4
+  },
+  {
+   "answer": "Slow court",
+   "tier": 4
+  },
+  {
+   "answer": "Extreme heat policy",
+   "tier": 4,
+   "aliases": [
+    "Heat policy",
+    "Heat rule"
+   ]
+  },
+  {
+   "answer": "Rain delay",
+   "tier": 4
+  },
+  {
+   "answer": "Court covers",
+   "tier": 4,
+   "aliases": [
+    "Covers"
+   ]
+  },
+  {
+   "answer": "Night session",
+   "tier": 4
+  },
+  {
+   "answer": "Day session",
+   "tier": 4
+  },
+  {
+   "answer": "Ground pass",
+   "tier": 4
+  },
+  {
+   "answer": "Order of play",
+   "tier": 4
+  },
+  {
+   "answer": "Bracket",
+   "tier": 4
+  },
+  {
+   "answer": "Withdrawal",
+   "tier": 4
+  },
+  {
+   "answer": "Trophy ceremony",
+   "tier": 4
+  },
+  {
+   "answer": "Big Three",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Players rather than a term, but the commentators say it every match. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Big Four",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Players rather than a term, but the commentators say it every match. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Fedal",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Players rather than a term, but the commentators say it every match. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1569,6 +2198,26 @@
     "Serena Williams"
    ],
    "reason": "A tournament or player, not a term. What do they call it?"
+  },
+  {
+   "answer": "Pickleball",
+   "aliases": [
+    "Badminton",
+    "Table tennis",
+    "Ping pong",
+    "Shuttlecock"
+   ],
+   "reason": "Another sport with a net, not tennis."
+  },
+  {
+   "answer": "Hole in one",
+   "aliases": [
+    "Home run",
+    "Touchdown",
+    "Offside",
+    "Birdie"
+   ],
+   "reason": "That's another sport's word."
   }
  ],
  "section": "Word play"
