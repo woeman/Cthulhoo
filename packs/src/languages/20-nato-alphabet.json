@@ -30,14 +30,16 @@
   {
    "answer": "Delta",
    "aliases": [
-    "Delta Force"
+    "Delta Force",
+    "Delter"
    ],
    "tier": 1
   },
   {
    "answer": "Echo",
    "aliases": [
-    "Eko"
+    "Eko",
+    "Eco"
    ],
    "tier": 1
   },
@@ -47,6 +49,9 @@
   },
   {
    "answer": "Tango",
+   "aliases": [
+    "Tango Down"
+   ],
    "tier": 1
   },
   {
@@ -446,7 +451,9 @@
     "Break",
     "Breaker",
     "Come in",
-    "Sécurité"
+    "Sécurité",
+    "Stop",
+    "Breaker breaker"
    ],
    "reason": "Radio talk, not a letter."
   },
@@ -461,7 +468,16 @@
     "Hundred",
     "Thousand",
     "Decimal",
-    "One"
+    "One",
+    "Two",
+    "Too",
+    "Four",
+    "Six",
+    "Seven",
+    "Eight",
+    "Ait",
+    "Ten",
+    "Dayseemal"
    ],
    "reason": "A number as radio operators say it, not a letter."
   },
@@ -573,6 +589,62 @@
     "Ack Emma"
    ],
    "reason": "More than one letter there. The deep takes them one at a time."
+  },
+  {
+   "answer": "Coca",
+   "aliases": [
+    "Metro",
+    "Nectar"
+   ],
+   "reason": "From ICAO's first try in 1951, replaced five years later. The deep takes NATO's words and the wartime ones."
+  },
+  {
+   "answer": "Aitch",
+   "aliases": [
+    "Haitch",
+    "Cee",
+    "Dee",
+    "Gee",
+    "Jay",
+    "Kay",
+    "Ell",
+    "Em",
+    "En",
+    "Pee",
+    "Cue",
+    "Ar",
+    "Tee",
+    "Vee",
+    "Double-u",
+    "Double you",
+    "Ex",
+    "Wye",
+    "Why",
+    "Oh",
+    "You"
+   ],
+   "reason": "That is the letter's own name, not its code word."
+  },
+  {
+   "answer": "Phonetic alphabet",
+   "aliases": [
+    "NATO alphabet",
+    "NATO phonetic alphabet",
+    "Spelling alphabet",
+    "ICAO alphabet",
+    "Alphabet",
+    "ABC"
+   ],
+   "reason": "That is the whole alphabet. The deep wants one word from it."
+  },
+  {
+   "answer": "Morse code",
+   "aliases": [
+    "Morse",
+    "Semaphore",
+    "Flag semaphore"
+   ],
+   "reason": "Another way to send letters, not one of NATO's words."
   }
  ],
  "section": "Word play"

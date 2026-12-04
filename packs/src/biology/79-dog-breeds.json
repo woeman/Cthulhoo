@@ -1308,7 +1308,11 @@
     "Show Kelpie dog",
     "Kelpie cross",
     "Kelpie x",
-    "Kelpie mix"
+    "Kelpie mix",
+    "Red Kelpie",
+    "Red and tan Kelpie",
+    "Black and tan Kelpie",
+    "Blue Kelpie"
    ],
    "tier": 3
   },
@@ -1437,7 +1441,9 @@
     "Staffordshire Terrier",
     "American Staffordshire Terrier dog",
     "AmStaff dog",
-    "Staffordshire Terrier dog"
+    "Staffordshire Terrier dog",
+    "American Staffy",
+    "American Staffie"
    ],
    "tier": 3
   },
@@ -2376,7 +2382,9 @@
   {
    "answer": "Plott Hound",
    "aliases": [
-    "Plott Hound dog"
+    "Plott Hound dog",
+    "Plott",
+    "Plott dog"
    ],
    "tier": 4
   },
@@ -6309,9 +6317,19 @@
     "Fluffy",
     "Tramp",
     "Lady and the Tramp",
-    "K9"
+    "K9",
+    "Perdita",
+    "Slinky Dog",
+    "Scrappy-Doo"
    ],
    "reason": "A famous dog, not a breed. Name the kind of dog it was."
+  },
+  {
+   "answer": "Cat",
+   "aliases": [
+    "Kitten"
+   ],
+   "reason": "Not a dog. The deep has noted where your loyalties lie."
   }
  ],
  "section": "Genetics"

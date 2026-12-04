@@ -6,7 +6,7 @@ Rules: Any named mixed drink with alcohol in it. A spirit, wine or beer on its o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (417 answers)
+## Accepted now (421 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,13 +16,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Margarita — Frozen margarita | Strawberry margarita | Marg | Margs | Spicy margarita | Cadillac margarita | Classic margarita | Margarita on the rocks | Mango margarita | Watermelon margarita | Tequila margarita | Mezcal margarita | Margie | Margy | Margaritas | Chilli margarita | Chili margarita | Coconut margarita | Frozen marg
 - Martini — Dirty martini | Vodka martini | Dry martini | Gin martini | Vodkatini | Gin and French | Wet martini | Perfect martini | Classic martini | Extra dry martini | Shaken not stirred | Bond martini | James Bond martini
 - Piña Colada — Colada | Piña colada cocktail | Pina
-- Cosmopolitan — Cosmo
+- Cosmopolitan — Cosmo | Cosmo Royale | Cosmopolitan martini | Cosmo martini
 - Daiquiri — Daquiri | Daiquiry | Strawberry daiquiri | Frozen daiquiri | Banana daiquiri | Classic daiquiri | Rum daiquiri | Dakiri | Dackery | Dakery | Daquiry | Mango daiquiri
 - Old Fashioned — Bourbon Old Fashioned | Whisky Old Fashioned | Whiskey Old Fashioned | Old Fashion | Rye Old Fashioned
 - Bloody Mary — Bloody Marys | Bloody Marie
 - Long Island Iced Tea — Long Island | Long Island Tea | LIIT | Long Island Ice Tea | Long Island Iced Teas
 - Sex on the Beach — Sex on a Beach | Sex on Beach
-- Gin and tonic — G&T | Gin tonic | Gin tonica | Gin and tonic water | GT
+- Gin and tonic — G&T | Gin tonic | Gin tonica | Gin and tonic water | GT | Pink gin and tonic | Pink G&T | Pink gin tonic
 
 ### Tier 2: common (23)
 
@@ -119,7 +119,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Archers and lemonade — Peach schnapps and lemonade | Archers lemonade
 - Pimm's and lemonade — Pimms lemonade
 
-### Tier 4: obscure (98)
+### Tier 4: obscure (99)
 
 - John Collins
 - Ramos Gin Fizz — Ramos Fizz | New Orleans Fizz | Ramos
@@ -219,8 +219,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chūhai — Chu-hi | Shochu highball
 - Long Beach Iced Tea — Long Beach
 - John Daly — Spiked Arnold Palmer
+- Miami Vice — Miami Vice cocktail
 
-### Tier 5: expert (217)
+### Tier 5: expert (220)
 
 - Navy Grog
 - Fog Cutter
@@ -439,25 +440,30 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mauresque
 - Monaco
 - Lemon Sour
+- Fluffy Duck — Fluffy Duck cocktail
+- Purple Nurple
+- Gin Buck — Gin and ginger ale | Gin ginger ale
 
 ### Tier 6: rare jackpots (2)
 
 - Satan's Whiskers
 - Blue Blazer
 
-## Refused on purpose (12)
+## Refused on purpose (14)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Vodka | Gin | Rum | Tequila | Whisky | Whiskey | Brandy | Cognac | Bourbon | Mezcal | Sambuca | Ouzo | Limoncello | Baileys | Jägermeister | Aperol | Campari | Vermouth | Port | Sherry | Prosecco | Champagne | Wine | Beer | Cider | Sake | Amaretto | Pisco | Cachaça | Grappa | Schnapps | Soju | Baijiu | Shochu | Arak | Raki | Rakia | Slivovitz | Aquavit | Akvavit | Pastis | Pernod | Ricard | Chartreuse | Cointreau | Kahlúa | Midori | Malibu | Southern Comfort | Drambuie | Frangelico | Triple sec | Grand Marnier | Advocaat | Mead | Madeira | Marsala | Calvados | Armagnac | Scotch | Rye whiskey | Moonshine | Lillet | Dubonnet | Sloe gin | Cava | Lager | Ale | Stout | Guinness | Perry | Pálinka | Metaxa | Fernet | Fernet-Branca | Bénédictine | Tia Maria | Irish cream | Fireball | Applejack | Poitín | Genever | Kirsch | Eau de vie | Amaro | Cynar | Galliano | Maraschino | Curaçao | Blue curaçao | Crème de menthe | Crème de cassis | Red wine | White wine | Rosé | Sparkling wine | Liqueur | Tequila shot | Goon sack | Goon bag | Cask wine | Passion Pop | VB | Victoria Bitter | XXXX | Tooheys | Tooheys New | Carlton Draught | Carlton | Coopers | Coopers Pale | Great Northern | Fosters | Bintang | Corona | Corona with lime | Schooner | Chambord | Bundy | Bundaberg | Bundaberg Rum | Canadian Club | Jack Daniels | Jim Beam | Flaming Sambuca — "A drink on its own, not a cocktail."
+- Vodka | Gin | Rum | Tequila | Whisky | Whiskey | Brandy | Cognac | Bourbon | Mezcal | Sambuca | Ouzo | Limoncello | Baileys | Jägermeister | Aperol | Campari | Vermouth | Port | Sherry | Prosecco | Champagne | Wine | Beer | Cider | Sake | Amaretto | Pisco | Cachaça | Grappa | Schnapps | Soju | Baijiu | Shochu | Arak | Raki | Rakia | Slivovitz | Aquavit | Akvavit | Pastis | Pernod | Ricard | Chartreuse | Cointreau | Kahlúa | Midori | Malibu | Southern Comfort | Drambuie | Frangelico | Triple sec | Grand Marnier | Advocaat | Mead | Madeira | Marsala | Calvados | Armagnac | Scotch | Rye whiskey | Moonshine | Lillet | Dubonnet | Sloe gin | Cava | Lager | Ale | Stout | Guinness | Perry | Pálinka | Metaxa | Fernet | Fernet-Branca | Bénédictine | Tia Maria | Irish cream | Fireball | Applejack | Poitín | Genever | Kirsch | Eau de vie | Amaro | Cynar | Galliano | Maraschino | Curaçao | Blue curaçao | Crème de menthe | Crème de cassis | Red wine | White wine | Rosé | Sparkling wine | Liqueur | Tequila shot | Goon sack | Goon bag | Cask wine | Passion Pop | VB | Victoria Bitter | XXXX | Tooheys | Tooheys New | Carlton Draught | Carlton | Coopers | Coopers Pale | Great Northern | Fosters | Bintang | Corona | Corona with lime | Schooner | Chambord | Bundy | Bundaberg | Bundaberg Rum | Canadian Club | Jack Daniels | Jim Beam | Flaming Sambuca | Baileys on ice | Baileys on the rocks | Smirnoff | Absolut — "A drink on its own, not a cocktail."
 - Absinthe — "A spirit, not a cocktail. The green fairy works alone."
 - Kraken — "A rum, not a cocktail. Well named, though."
 - Shirley Temple | Arnold Palmer | Mocktail | Virgin Mojito | Virgin Mary | Roy Rogers | Virgin Piña Colada | Virgin Colada | Virgin Margarita | Virgin Daiquiri | Cinderella | Pussyfoot | Safe Sex on the Beach | Kiddie cocktail — "A mocktail. The deep requires something stronger."
 - Molotov cocktail | Molotov — "Please don't."
 - Prawn cocktail | Shrimp cocktail | Fruit cocktail — "A starter, not a drink."
-- Smoothie | Milkshake | Lemonade | Slushie | Fruit punch | Iced tea | Ginger beer | Tonic | Tonic water | Coca-Cola | Coke | Cola | Lemon squash | Squash | Lassi | Horchata | Espresso | Flat white | Iced coffee | Bubble tea | Kombucha | Water | Fire engine | Raspberry lemonade | Pink lemonade | Soft drink | Coffee | Tea | Juice — "Not a drop of alcohol in it."
+- Smoothie | Milkshake | Lemonade | Slushie | Fruit punch | Iced tea | Ginger beer | Tonic | Tonic water | Coca-Cola | Coke | Cola | Lemon squash | Squash | Lassi | Horchata | Espresso | Flat white | Iced coffee | Bubble tea | Kombucha | Water | Fire engine | Raspberry lemonade | Pink lemonade | Soft drink | Coffee | Tea | Juice | Energy drink — "Not a drop of alcohol in it."
 - Cocktail | Mixed drink | Tiki | Tiki drink | Shooter | Shot | Long drink | Alcopop — "Which one?"
 - Pan Galactic Gargle Blaster | Gargle Blaster | Butterbeer | Romulan Ale — "A drink from fiction, and probably for the best. Order a real one."
 - Vodka Cruiser | Cruiser | Cruisers | Smirnoff Ice | Bacardi Breezer | Breezer | UDL | Pre-mix | RTD | White Claw | Seltzer | Hard seltzer | Alcopops | Lolly water | WKD | Blue WKD | Smirnoff Double Black | Double Black — "A premix from a bottle or a can. The deep wants a drink somebody mixed."
 - Cocktail frankfurts | Cocktail franks | Cocktail sausages | Cocktail onion | Cocktail sauce | Cocktail dress | Cocktail party | Cocktail umbrella | Cocktail shaker — "A cocktail in name only. The deep asked for a drink."
 - Shoey | Goon of Fortune | Beer pong | Keg stand | Boat race | Kings Cup — "A way of drinking, not a drink. The deep has seen worse vessels."
+- Martini glass | Lowball glass | Rocks glass | Highball glass | Coupe glass | Old fashioned glass | Tumbler | Champagne flute | Shot glass — "A glass, not a drink. Name what goes in it."
+- Sex and the City | Sex in the City — "A TV show. Carrie drank Cosmopolitans."

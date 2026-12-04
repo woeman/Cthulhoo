@@ -6,7 +6,7 @@ Rules: Any real word, name or well-known phrase, in any language, that reads the
 
 Spelling counts on this question: answers must match exactly.
 
-## Accepted now (535 answers)
+## Accepted now (540 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -119,7 +119,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Avid diva — Diva avid
 - Wet stew
 - Desserts stressed
-- Amor, Roma
+- Amor, Roma — Amore, Roma
 - Roma amor
 - A Toyota's a Toyota
 - Ten animals I slam in a net
@@ -130,7 +130,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mood doom — Doom mood
 - I prefer pi
 
-### Tier 4: obscure (119)
+### Tier 4: obscure (121)
 
 - Minim
 - Shahs
@@ -251,8 +251,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ni talar bra latin
 - Ésope reste ici et se repose
 - Engage le jeu que je le gagne
+- I
+- A
 
-### Tier 5: expert (303)
+### Tier 5: expert (305)
 
 - Detartrated
 - Rotavator
@@ -557,21 +559,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stab bats — Bats stab
 - Sway yaws — Yaws sway
 - Diaper repaid — Repaid diaper
+- Eevee
+- Name now one man
 
-### Tier 6: rare jackpots (2)
+### Tier 6: rare jackpots (3)
 
 - Saippuakivikauppias
 - Tattarrattat
+- Uwu
 
-## Refused on purpose (8)
+## Refused on purpose (10)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Redrum — "Murder spelled backwards. A reversal, not a palindrome. Ask the boy in The Shining."
-- Palindrome — "The word itself isn't one. Check."
+- Palindrome | Palindromes — "The word itself isn't one. Check."
 - Stressed | Desserts | Live | Evil | Stop | Pots | Drawer | Reward | Star | Rats | Diaper | Repaid | Dog | God | Devil | Lived | Regal | Lager | Wolf | Flow | Nametag | Gateman | Time | Emit | Nap | Pan | Tip | Pit | Ten | Net | Won | Now | Saw | Was | Raw | War | Tab | Bat | Mug | Gum | Stun | Nuts | Pool | Loop | Peek | Keep | Deer | Reed | Trap | Part | Tips | Spit | Pets | Step | Warts | Straw | Paws | Swap | Naive | Evian | Diva | Avid | Tide | Edit | Decaf | Faced | Deliver | Reviled | Parts | Strap | Spoons | Snoops | Pals | Slap | Tuba | Abut | Knits | Stink | Bus | Sub | Mood | Doom | Bad | Dab | Smart | Trams | Sleep | Peels | Snug | Guns — "It reverses into another word. Close, but not a palindrome."
-- Racecars | Kayaks | Levels | Radars | Moms | Dads | Mums | Hannahs | Rotors | Madams | Noons | Eyes | Bobs | Pups | Peeps | Deeds | Toots | Nuns | Refers | Tenets — "The S spoils it."
+- Racecars | Kayaks | Levels | Radars | Moms | Dads | Mums | Hannahs | Rotors | Madams | Noons | Eyes | Bobs | Pups | Peeps | Deeds | Toots | Nuns | Refers | Tenets | Tacocats — "The S spoils it."
 - Mama | Papa | Nana | Dada | Haha | Yoyo | Lulu | Coco | Toto | Kiki | Mimi | Gigi | Bobo | Dodo | Tutu | Hehe | Xoxo | Bonbon | Murmur | Tartar | Cancan | Beriberi | Couscous | Bye-bye | Night night | No-no | Pompom | Tomtom | So-so | Go-go | Boo-boo | Choo-choo | Tsetse | Dumdum | Juju | Mahi-mahi | Wagga Wagga | Woy Woy | Kurri Kurri | Bora Bora | Baden-Baden | Walla Walla | Pago Pago | Sing Sing | Duran Duran | Tintin | Dik-dik | Aye-aye | Gaga | Fifi | Jojo | Pepe | Titi | Vivi | Zaza — "It repeats, but it does not mirror. Read it backwards and see."
 - Banana | Mississippi | Abracadabra | Bookkeeper | Hello | Mother | Dessert | Desert | Taco | Cat | Mirror | Backwards | Anagram | Palindromic | Onomatopoeia — "It has a rhythm to it, but it does not read the same backwards."
 - Semordnilap | Emordnilap — "The name for a word that reverses into a different word. It is 'palindromes' backwards, and not one itself."
-- 101 | 11 | 22 | 33 | 44 | 55 | 66 | 77 | 88 | 99 | 111 | 121 | 131 | 141 | 151 | 161 | 171 | 181 | 191 | 202 | 212 | 222 | 232 | 242 | 252 | 262 | 272 | 282 | 292 | 303 | 313 | 323 | 333 | 343 | 353 | 363 | 373 | 383 | 393 | 404 | 414 | 424 | 434 | 444 | 454 | 464 | 474 | 484 | 494 | 505 | 515 | 525 | 535 | 545 | 555 | 565 | 575 | 585 | 595 | 606 | 616 | 626 | 636 | 646 | 656 | 666 | 676 | 686 | 696 | 707 | 717 | 727 | 737 | 747 | 757 | 767 | 777 | 787 | 797 | 808 | 818 | 828 | 838 | 848 | 858 | 868 | 878 | 888 | 898 | 909 | 919 | 929 | 939 | 949 | 959 | 969 | 979 | 989 | 999 | 1001 | 1111 | 1221 | 1331 | 1441 | 1551 | 1661 | 1771 | 1881 | 1991 | 2002 | 2112 | 2222 | 2332 | 2442 | 2552 | 2662 | 2772 | 2882 | 2992 | 3003 | 3113 | 3223 | 3333 | 3443 | 3553 | 3663 | 3773 | 3883 | 3993 | 4004 | 4114 | 4224 | 4334 | 4444 | 4554 | 4664 | 4774 | 4884 | 4994 | 5005 | 5115 | 5225 | 5335 | 5445 | 5555 | 5665 | 5775 | 5885 | 5995 | 6006 | 6116 | 6226 | 6336 | 6446 | 6556 | 6666 | 6776 | 6886 | 6996 | 7007 | 7117 | 7227 | 7337 | 7447 | 7557 | 7667 | 7777 | 7887 | 7997 | 8008 | 8118 | 8228 | 8338 | 8448 | 8558 | 8668 | 8778 | 8888 | 8998 | 9009 | 9119 | 9229 | 9339 | 9449 | 9559 | 9669 | 9779 | 9889 | 9999 | 12321 | 1234321 | 123321 | 02/02/2020 | 22/02/2022 | 11/11/11 | 12/02/2021 | 20/02/2002 — "A palindromic number, true. The deep wants words."
+- 101 | 11 | 22 | 33 | 44 | 55 | 66 | 77 | 88 | 99 | 111 | 121 | 131 | 141 | 151 | 161 | 171 | 181 | 191 | 202 | 212 | 222 | 232 | 242 | 252 | 262 | 272 | 282 | 292 | 303 | 313 | 323 | 333 | 343 | 353 | 363 | 373 | 383 | 393 | 404 | 414 | 424 | 434 | 444 | 454 | 464 | 474 | 484 | 494 | 505 | 515 | 525 | 535 | 545 | 555 | 565 | 575 | 585 | 595 | 606 | 616 | 626 | 636 | 646 | 656 | 666 | 676 | 686 | 696 | 707 | 717 | 727 | 737 | 747 | 757 | 767 | 777 | 787 | 797 | 808 | 818 | 828 | 838 | 848 | 858 | 868 | 878 | 888 | 898 | 909 | 919 | 929 | 939 | 949 | 959 | 969 | 979 | 989 | 999 | 1001 | 1111 | 1221 | 1331 | 1441 | 1551 | 1661 | 1771 | 1881 | 1991 | 2002 | 2112 | 2222 | 2332 | 2442 | 2552 | 2662 | 2772 | 2882 | 2992 | 3003 | 3113 | 3223 | 3333 | 3443 | 3553 | 3663 | 3773 | 3883 | 3993 | 4004 | 4114 | 4224 | 4334 | 4444 | 4554 | 4664 | 4774 | 4884 | 4994 | 5005 | 5115 | 5225 | 5335 | 5445 | 5555 | 5665 | 5775 | 5885 | 5995 | 6006 | 6116 | 6226 | 6336 | 6446 | 6556 | 6666 | 6776 | 6886 | 6996 | 7007 | 7117 | 7227 | 7337 | 7447 | 7557 | 7667 | 7777 | 7887 | 7997 | 8008 | 8118 | 8228 | 8338 | 8448 | 8558 | 8668 | 8778 | 8888 | 8998 | 9009 | 9119 | 9229 | 9339 | 9449 | 9559 | 9669 | 9779 | 9889 | 9999 | 12321 | 1234321 | 123321 | 02/02/2020 | 22/02/2022 | 11/11/11 | 12/02/2021 | 20/02/2002 | 2020-02-02 | 0 | 1 — "A palindromic number, true. The deep wants words."
+- Madame — "The E spoils it. Madam, on her own, reads both ways."
+- Level up | Racecar driver | Radar gun | Civic duty | Honda Civic | Kayak race | Mom and dad | Mum and dad | Dad and mum | Hannah and Anna | Eve and Adam | Rotator cuff — "Only part of it reads both ways. The deep wants the whole thing to."

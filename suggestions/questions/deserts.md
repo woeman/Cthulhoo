@@ -19,14 +19,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Kalahari — Kalahari Desert | Kgalagadi | Kalahari Basin
 - Atacama — Atacama Desert | Desierto de Atacama
-- Mojave — Mojave Desert | Mohave | Mohave Desert | High Desert | Death Valley | Death Valley Desert
+- Mojave — Mojave Desert | Mohave | Mohave Desert | High Desert | Death Valley | Death Valley Desert | Joshua Tree | Joshua Tree National Park | Mojave National Preserve
 - Sonoran — Sonoran Desert | Sonora | Sonora Desert | Desierto de Sonora | Gila Desert
 - Arabian Desert — Arabian
 - Antarctic Desert — Antarctica | Antarctic | Antarctic Polar Desert | South Pole
 
 ### Tier 3: known to fans (12)
 
-- Namib — Namib Desert | Namib-Naukluft | Namib Sand Sea | Namibian | Namibian Desert | Sossusvlei | Deadvlei | Skeleton Coast
+- Namib — Namib Desert | Namib-Naukluft | Namib Sand Sea | Namibian | Namibian Desert | Sossusvlei | Deadvlei | Skeleton Coast | Moçâmedes Desert | Moçâmedes
 - Great Victoria Desert — Great Victoria | Victoria Desert
 - Thar — Thar Desert | Great Indian Desert | Marusthali | Marusthal | Indian Desert | Tar | India Desert
 - Taklamakan — Taklimakan | Taklamakan Desert | Teklimakan | Taklimakan Desert | Taklamakan Shamo | Tarim Basin | Tarim
@@ -69,7 +69,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Badain Jaran — Badain Jaran Desert
 - Tengger Desert — Tengger
 - Kumtag Desert — Kumtag
-- Gurbantünggüt — Gurbantunggut Desert | Dzungarian Desert | Junggar Desert
+- Gurbantünggüt — Gurbantunggut Desert | Dzungarian Desert | Junggar Desert | Dzungarian
 - Chalbi Desert — Chalbi
 - Eastern Desert — Eastern | Eastern Desert of Egypt
 - Owyhee Desert — Owyhee
@@ -96,7 +96,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Taukum — Taukum Desert
 - Paran — Desert of Paran | Paran Desert
 - Hami Desert — Hami
-- Ryn Desert — Ryn | Ryn Sands
+- Ryn Desert — Ryn | Ryn Sands | Ryn-Peski | Naryn Sands
 - Taru Desert — Taru
 - Guban — Guban Desert
 - Puna — Puna de Atacama | Puna Desert
@@ -181,19 +181,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Dessert — "That is pudding. The deep has no sweet tooth."
+- Dessert | Pavlova | Pav | Tiramisu | Cheesecake | Sticky date pudding | Lamington | Trifle | Ice cream | Cake | Chocolate | Pudding | Sundae | Brownie — "That is pudding. The deep has no sweet tooth."
 - Sahel | Sahel Desert | Sahel region — "The semi-arid belt south of the Sahara. Dry, but not desert."
-- Outback | Red Centre | Red Center | Central Australia | Australian Outback | Great Australian Desert | Australian Desert | Central Desert | The bush | Never Never | Back of Bourke | Channel Country — "A vast region, not one desert, though it holds several."
+- Outback | Red Centre | Red Center | Central Australia | Australian Outback | Great Australian Desert | Australian Desert | Central Desert | The bush | Never Never | Back of Bourke | Channel Country | Sunset Country — "A vast region, not one desert, though it holds several."
 - Arrakis | Dune — "Fictional. The spice, regrettably, does not flow."
-- Tatooine | Jakku | Wasteland | Mad Max | Fury Road — "Fictional. The deep has checked every sky."
+- Tatooine | Jakku | Wasteland | Mad Max | Fury Road | Jedha | Vulcan's Forge — "Fictional. The deep has checked every sky."
 - Serengeti — "A savanna, not a desert."
-- Tundra | Savannah | Savanna | Prairie | Pampas | Great Plains | Badlands | Taiga — "A kind of landscape, not a named desert."
+- Tundra | Savannah | Savanna | Prairie | Pampas | Great Plains | Badlands | Taiga | Steppe | Mallee | Mallee scrub | Scrubland — "A kind of landscape, not a named desert."
 - Grand Canyon — "A canyon, not a desert."
 - Nullarbor | Nullarbor Plain — "A vast flat plain, dry and treeless, but not a desert by name."
 - Desert | Deserts | Sand dunes | Dunes | Sand | Polar desert | Sandy desert | Rocky desert | Dry desert | Biggest desert | Largest desert | Driest desert | Erg | Reg | Hamada | Oasis — "The deep wants one by name."
-- Lake Eyre | Kati Thanda | Kati Thanda-Lake Eyre | Salar de Uyuni | Uyuni | Bonneville Salt Flats | Bonneville | Salt flats | Salt lake | Dead Sea | Makgadikgadi | Etosha | Etosha Pan — "A salt lake or a salt pan, not a desert, though a desert is likely all around it."
-- Uluru | Ayers Rock | Alice Springs | Coober Pedy | Birdsville | Kata Tjuta | The Olgas | Kings Canyon | Monument Valley | Petra | Giza | Valley of the Kings | Las Vegas | Timbuktu | Palm Springs | Area 51 | Burning Man — "Somewhere in a desert, not the desert itself."
-- Egypt | Arizona | Nevada | Texas | Mexico | Africa | Australia | Middle East | Saudi Arabia | Chile | Utah | New Mexico | California | Morocco | China | India | Tibet | Iceland | Greenland — "A country or region with desert in it, not a desert. Name the desert itself."
+- Lake Eyre | Kati Thanda | Kati Thanda-Lake Eyre | Salar de Uyuni | Uyuni | Bonneville Salt Flats | Bonneville | Salt flats | Salt lake | Dead Sea | Makgadikgadi | Etosha | Etosha Pan | Lake Mungo | Mungo | Mungo National Park — "A salt lake or a salt pan, not a desert, though a desert is likely all around it."
+- Uluru | Ayers Rock | Alice Springs | Coober Pedy | Birdsville | Kata Tjuta | The Olgas | Kings Canyon | Monument Valley | Petra | Giza | Valley of the Kings | Las Vegas | Timbuktu | Palm Springs | Area 51 | Burning Man | Tibesti | Tibesti Mountains | Liwa Oasis | Siwa Oasis | Broken Hill | Oodnadatta | Woomera | Tucson — "Somewhere in a desert, not the desert itself."
+- Egypt | Arizona | Nevada | Texas | Mexico | Africa | Australia | Middle East | Saudi Arabia | Chile | Utah | New Mexico | California | Morocco | China | India | Tibet | Iceland | Greenland | Mongolia — "A country or region with desert in it, not a desert. Name the desert itself."
 - The Moon | Planet Mars | The Red Planet — "A desert from pole to pole, but the question keeps its feet on Earth."
 - Desert island | Deserted island — "Deserted, not desert. A different sort of empty."
-- Refused without a reason (near misses of real answers): Steppe | Siberia | Mongolia | Sarah
+- Camel | Camels | Cactus | Cacti | Tumbleweed | Mirage | Scorpion | Thorny devil | Sandstorm — "Found in a desert, not a desert. The deep wants one by name."
+- Desert Storm | Operation Desert Storm | Desert Fox | Desert Rat | Desert Rats | Desert Eagle | Desert Rose | The Desert Song | Desert Island Discs | Priscilla, Queen of the Desert | Desert boots — "Named after a desert, not a desert itself."
+- Refused without a reason (near misses of real answers): Siberia | Sarah
