@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Charlie and the Chocolate Factory — The Chocolate Factory | Charlie
 - Matilda
-- The BFG — The Big Friendly Giant
+- The BFG — The Big Friendly Giant | The BGF
 - The Witches — The Witch
 - James and the Giant Peach — The Giant Peach | James
 - Fantastic Mr Fox — Mr Fox | Fantastic Mister Fox | Mister Fox | Fox
@@ -30,7 +30,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Revolting Rhymes — Roald Dahl's Revolting Rhymes
 - Boy — Boy: Tales of Childhood | More About Boy | More About Boy: Roald Dahl's Tales from Childhood
 - The Magic Finger
-- The Giraffe and the Pelly and Me — The Giraffe and the Pelican and Me | The Giraffe
+- The Giraffe and the Pelly and Me — The Giraffe and the Pelican and Me | The Giraffe | Giraffe Pelly and Me
 - Going Solo
 - Tales of the Unexpected
 - Dirty Beasts
@@ -94,7 +94,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Lamb to the Slaughter | The Landlady | Man from the South | Taste | Royal Jelly | The Way Up to Heaven | William and Mary | Parson's Pleasure | Genesis and Catastrophe | Beware of the Dog | The Hitchhiker | The Swan | The Boy Who Talked with Animals | The Ratcatcher | Galloping Foxley | Dip in the Pool | Poison | The Sound Machine | Neck | Edward the Conqueror | Pig | Georgy Porgy | Mrs Bixby and the Colonel's Coat | Nunc Dimittis | The Bookseller | The Surgeon | The Butler | The Umbrella Man | The Visitor | Skin | Shot Down Over Libya | A Piece of Cake | Mr Botibol | The Wish | An African Story | Katina | The Great Switcheroo | The Last Act | The Princess and the Poacher | Princess Mammalia — "A short story, not a book. It's in one of his collections."
+- Lamb to the Slaughter | The Landlady | Man from the South | Taste | Royal Jelly | The Way Up to Heaven | William and Mary | Parson's Pleasure | Genesis and Catastrophe | Beware of the Dog | The Hitchhiker | The Swan | The Boy Who Talked with Animals | The Ratcatcher | Galloping Foxley | Dip in the Pool | Poison | The Sound Machine | Neck | Edward the Conqueror | Pig | Georgy Porgy | Mrs Bixby and the Colonel's Coat | Nunc Dimittis | The Bookseller | The Surgeon | The Butler | The Umbrella Man | The Visitor | Skin | Shot Down Over Libya | A Piece of Cake | Mr Botibol | The Wish | An African Story | Katina | The Great Switcheroo | The Last Act | The Princess and the Poacher | Princess Mammalia | Madame Rosette | Only This | Death of an Old Old Man — "A short story, not a book. It's in one of his collections."
 - Willy Wonka and the Chocolate Factory — "The 1971 film's title. The book puts Charlie first."
 - Wonka — "A 2023 film prequel, not a Dahl book."
 - Matilda the Musical — "Tim Minchin and Dennis Kelly's stage musical. The book is plain Matilda."

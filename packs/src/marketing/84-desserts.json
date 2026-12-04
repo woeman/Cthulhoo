@@ -21,7 +21,8 @@
    "aliases": [
     "Pav",
     "Pavalova",
-    "Pavlova cake"
+    "Pavlova cake",
+    "Pavlova roll"
    ],
    "tier": 1
   },
@@ -49,7 +50,10 @@
     "Bizcocho cake",
     "Pan di Spagna cake",
     "Pão de ló cake",
-    "Passionfruit sponge"
+    "Passionfruit sponge",
+    "Cream sponge",
+    "Bizcocho de yogur",
+    "Pão-de-ló de Ovar"
    ],
    "tier": 1
   },
@@ -63,6 +67,9 @@
     "Chocolate cheesecake",
     "Tarta de queso",
     "Tarta de queso cake",
+    "Ricotta cheesecake",
+    "Mango cheesecake",
+    "Oreo cheesecake",
     "New York-style cheesecake",
     "NY cheesecake"
    ],
@@ -339,7 +346,8 @@
     "Brazo de gitano",
     "Roulade cake",
     "Brazo de gitano cake",
-    "Sponge roll"
+    "Sponge roll",
+    "Gypsy's arm"
    ],
    "tier": 2
   },
@@ -510,7 +518,8 @@
    "answer": "Shortcake",
    "aliases": [
     "Strawberry shortcake",
-    "Strawberries and cream"
+    "Strawberries and cream",
+    "Japanese strawberry shortcake"
    ],
    "tier": 3
   },
@@ -620,7 +629,9 @@
     "Lapis cake",
     "Lapis legit cake",
     "Spekkoek cake",
-    "Kek lapis cake"
+    "Kek lapis cake",
+    "Kek lapis Sarawak",
+    "Sarawak layer cake"
    ]
   },
   {
@@ -654,7 +665,8 @@
    "answer": "Carrot cake",
    "tier": 4,
    "aliases": [
-    "Carrot"
+    "Carrot",
+    "Bolo de cenoura"
    ]
   },
   {
@@ -858,7 +870,8 @@
    "aliases": [
     "Vanilla sponge",
     "Vanilla sponge cake",
-    "Vanilla layer cake"
+    "Vanilla layer cake",
+    "Vanilla"
    ]
   },
   {
@@ -894,7 +907,9 @@
    "answer": "Teacake",
    "tier": 4,
    "aliases": [
-    "Tunnock's teacake"
+    "Tunnock's teacake",
+    "Cinnamon teacake",
+    "Apple teacake"
    ]
   },
   {
@@ -927,7 +942,9 @@
     "Irish apple cake",
     "Apfelkuchen",
     "Apple sponge",
-    "Apple sponge cake"
+    "Apple sponge cake",
+    "Dutch apple cake",
+    "Szarlotka"
    ]
   },
   {
@@ -951,7 +968,8 @@
     "Choc mud cake",
     "White chocolate mud cake",
     "White choc mud cake",
-    "Caramel mud cake"
+    "Caramel mud cake",
+    "Mud"
    ]
   },
   {
@@ -979,7 +997,9 @@
    "tier": 4,
    "aliases": [
     "Fruit scone",
-    "Cream scone"
+    "Cream scone",
+    "Pumpkin scones",
+    "Pumpkin scone"
    ]
   },
   {
@@ -1046,7 +1066,10 @@
   },
   {
    "answer": "Rum cake",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Bajan rum cake"
+   ]
   },
   {
    "answer": "Rum baba",
@@ -1060,7 +1083,8 @@
    "answer": "Chiffon cake",
    "tier": 4,
    "aliases": [
-    "Chiffon"
+    "Chiffon",
+    "Hokkaido chiffon"
    ]
   },
   {
@@ -1107,7 +1131,8 @@
     "Kouglof cake",
     "Guglhupf cake",
     "Gugelhopf cake",
-    "Kugelhupf cake"
+    "Kugelhupf cake",
+    "Bábovka"
    ]
   },
   {
@@ -1124,7 +1149,8 @@
    "tier": 4,
    "aliases": [
     "Yuebing",
-    "Yuebing cake"
+    "Yuebing cake",
+    "Snow skin mooncake"
    ]
   },
   {
@@ -1185,7 +1211,9 @@
    "answer": "Cornflake cake",
    "tier": 4,
    "aliases": [
-    "Chocolate cornflake cake"
+    "Chocolate cornflake cake",
+    "Honey joys",
+    "Honey joy"
    ]
   },
   {
@@ -1289,7 +1317,8 @@
     "Orange drizzle",
     "Orange sponge",
     "Orange drizzle cake",
-    "Orange sponge cake"
+    "Orange sponge cake",
+    "Flourless orange cake"
    ]
   },
   {
@@ -1396,7 +1425,10 @@
   },
   {
    "answer": "Hummingbird cake",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Hummingbird"
+   ]
   },
   {
    "answer": "Texas sheet cake",
@@ -1421,7 +1453,9 @@
    "tier": 5,
    "aliases": [
     "Caribbean black cake",
-    "Great cake"
+    "Great cake",
+    "Torta negra",
+    "Jamaican black cake"
    ]
   },
   {
@@ -1430,7 +1464,8 @@
    "aliases": [
     "Burnt Basque cheesecake",
     "Burnt cheesecake",
-    "La Viña cheesecake"
+    "La Viña cheesecake",
+    "Basque burnt cheesecake"
    ]
   },
   {
@@ -1456,7 +1491,8 @@
    "tier": 5,
    "aliases": [
     "Pandan chiffon",
-    "Pandan chiffon cake"
+    "Pandan chiffon cake",
+    "Pandan layer cake"
    ]
   },
   {
@@ -1473,7 +1509,8 @@
     "Namoura",
     "Semolina cake",
     "Basbousa cake",
-    "Namoura cake"
+    "Namoura cake",
+    "Harissa cake"
    ]
   },
   {
@@ -1501,7 +1538,9 @@
    "aliases": [
     "Chocolate babka",
     "Babka cake",
-    "Chocolate babka cake"
+    "Chocolate babka cake",
+    "Krantz cake",
+    "Babka wielkanocna"
    ]
   },
   {
@@ -1589,7 +1628,9 @@
    "answer": "Dacquoise",
    "tier": 5,
    "aliases": [
-    "Dacquoise cake"
+    "Dacquoise cake",
+    "Succès",
+    "Progrès"
    ]
   },
   {
@@ -1765,7 +1806,8 @@
    "tier": 5,
    "aliases": [
     "Pumpkin cake",
-    "Pumpkin loaf"
+    "Pumpkin loaf",
+    "Pumpkin roll"
    ]
   },
   {
@@ -1778,6 +1820,53 @@
     "Treacle sponge pudding",
     "Steamed syrup sponge"
    ]
+  },
+  {
+   "answer": "Mousse cake",
+   "tier": 5,
+   "aliases": [
+    "Chocolate mousse cake"
+   ]
+  },
+  {
+   "answer": "Blueberry cake",
+   "tier": 5
+  },
+  {
+   "answer": "Dolly Varden cake",
+   "tier": 5,
+   "aliases": [
+    "Dolly Varden",
+    "Barbie cake",
+    "Princess doll cake"
+   ]
+  },
+  {
+   "answer": "Meringue cake",
+   "tier": 5,
+   "aliases": [
+    "Meringue torte"
+   ]
+  },
+  {
+   "answer": "Pistachio cake",
+   "tier": 5
+  },
+  {
+   "answer": "Hazelnut cake",
+   "tier": 5
+  },
+  {
+   "answer": "Matcha cake",
+   "tier": 5
+  },
+  {
+   "answer": "Mango cake",
+   "tier": 5
+  },
+  {
+   "answer": "Passionfruit cake",
+   "tier": 5
   },
   {
    "answer": "Fat rascal",
@@ -1812,7 +1901,10 @@
   },
   {
    "answer": "Naked cake",
-   "tier": 5
+   "tier": 5,
+   "aliases": [
+    "Semi-naked cake"
+   ]
   },
   {
    "answer": "Lambeth cake",
@@ -2076,7 +2168,8 @@
    "tier": 5,
    "aliases": [
     "Quarkkuchen",
-    "German cheesecake"
+    "German cheesecake",
+    "Topfentorte"
    ]
   },
   {
@@ -2540,6 +2633,204 @@
   },
   {
    "answer": "Piñata cake",
+   "tier": 5
+  },
+  {
+   "answer": "Entremet",
+   "tier": 5,
+   "aliases": [
+    "Entremets"
+   ]
+  },
+  {
+   "answer": "Sponge kisses",
+   "tier": 5,
+   "aliases": [
+    "Sponge kiss"
+   ]
+  },
+  {
+   "answer": "Women's Weekly birthday cake",
+   "tier": 5,
+   "aliases": [
+    "Women's Weekly cake",
+    "Duck cake",
+    "Swimming pool cake",
+    "Train cake",
+    "Choo choo train cake",
+    "Piano cake"
+   ]
+  },
+  {
+   "answer": "Kruidcake",
+   "tier": 5
+  },
+  {
+   "answer": "Kuih lapis",
+   "tier": 5,
+   "aliases": [
+    "Kue lapis"
+   ]
+  },
+  {
+   "answer": "Bánh da lợn",
+   "tier": 5
+  },
+  {
+   "answer": "Brigadeiro cake",
+   "tier": 5
+  },
+  {
+   "answer": "Boterkoek",
+   "tier": 5,
+   "aliases": [
+    "Dutch butter cake"
+   ]
+  },
+  {
+   "answer": "Ontbijtkoek",
+   "tier": 5
+  },
+  {
+   "answer": "Sockerkaka",
+   "tier": 5
+  },
+  {
+   "answer": "Othellolagkage",
+   "tier": 5
+  },
+  {
+   "answer": "Mazurek",
+   "tier": 5
+  },
+  {
+   "answer": "Karpatka",
+   "tier": 5
+  },
+  {
+   "answer": "Zserbó",
+   "tier": 5,
+   "aliases": [
+    "Gerbeaud cake"
+   ]
+  },
+  {
+   "answer": "Flódni",
+   "tier": 5
+  },
+  {
+   "answer": "Butterkuchen",
+   "tier": 5
+  },
+  {
+   "answer": "Sandkuchen",
+   "tier": 5
+  },
+  {
+   "answer": "Herrentorte",
+   "tier": 5
+  },
+  {
+   "answer": "Malakofftorte",
+   "tier": 5
+  },
+  {
+   "answer": "Punschkrapfen",
+   "tier": 5
+  },
+  {
+   "answer": "Framboisier",
+   "tier": 5
+  },
+  {
+   "answer": "Visitandine",
+   "tier": 5
+  },
+  {
+   "answer": "Delizia al limone",
+   "tier": 5
+  },
+  {
+   "answer": "Torta Barozzi",
+   "tier": 5
+  },
+  {
+   "answer": "Toucinho do céu",
+   "tier": 5
+  },
+  {
+   "answer": "Bolo de bolacha",
+   "tier": 5
+  },
+  {
+   "answer": "Meskouta",
+   "tier": 5
+  },
+  {
+   "answer": "Porter cake",
+   "tier": 5
+  },
+  {
+   "answer": "Tipsy cake",
+   "tier": 5
+  },
+  {
+   "answer": "Tunnel of fudge cake",
+   "tier": 5
+  },
+  {
+   "answer": "Pig pickin' cake",
+   "tier": 5,
+   "aliases": [
+    "Pig picking cake"
+   ]
+  },
+  {
+   "answer": "Mayonnaise cake",
+   "tier": 5
+  },
+  {
+   "answer": "Tomato soup cake",
+   "tier": 5
+  },
+  {
+   "answer": "Applesauce cake",
+   "tier": 5
+  },
+  {
+   "answer": "Parsnip cake",
+   "tier": 5
+  },
+  {
+   "answer": "Sweet potato cake",
+   "tier": 5
+  },
+  {
+   "answer": "Lime cake",
+   "tier": 5
+  },
+  {
+   "answer": "Lychee cake",
+   "tier": 5
+  },
+  {
+   "answer": "Yuzu cake",
+   "tier": 5
+  },
+  {
+   "answer": "Earl Grey cake",
+   "tier": 5
+  },
+  {
+   "answer": "Lavender cake",
+   "tier": 5
+  },
+  {
+   "answer": "Espresso cake",
+   "tier": 5
+  },
+  {
+   "answer": "Grapefruit cake",
    "tier": 5
   },
   {

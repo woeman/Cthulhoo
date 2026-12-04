@@ -6,7 +6,7 @@ Rules: Any spider, living or extinct, as a group or a single species: tarantulas
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (242 answers)
+## Accepted now (252 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,7 +19,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Money Spider — Dwarf spider | Erigone
 - Cellar Spider — Daddy long-legs | Daddy long-legs spider | Long-bodied cellar spider | Skull spider | Pholcid | Pholcus | Pholcus phalangioides | Pholcidae
 - Jumping Spider — Jumper | Salticid | Salticidae
-- Huntsman Spider — Huntsman | Giant crab spider | Sparassid | Brown huntsman | Golden huntsman
+- Huntsman Spider — Huntsman | Giant crab spider | Sparassid | Brown huntsman | Golden huntsman | Heteropoda
 - Funnel-web Spider — Funnel-web | Australian funnel-web | Atracid | Atrax | Hadronyche | Atracidae
 - Redback Spider — Redback | Australian black widow | Latrodectus hasselti | Australian redback | Australian redback spider
 - Garden Spider — European garden spider | Cross spider | Cross orb-weaver | Diadem spider | Crowned orb-weaver | Araneus diadematus
@@ -43,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Recluse Spider — Recluse | Loxosceles | Sicariid
 - Mexican Red-knee Tarantula — Mexican red-knee | Red-kneed tarantula | Brachypelma smithi | Brachypelma hamorii | Mexican Red-knee Tarantula spider | Redknee | Brachypelma
 - Chilean Rose Tarantula — Chilean rose | Rose hair tarantula | Rose-haired tarantula | Grammostola rosea | Chilean Rose Tarantula spider | Chilean rose hair | Rosehair | Grammostola
-- Golden Silk Orb-weaver — Golden orb-weaver | Golden silk spider | Giant wood spider | Nephila | Trichonephila | Golden Silk Orb-weaver spider | Australian golden orb-weaver | Golden orb | Golden orb spider | Giant golden orb-weaver
+- Golden Silk Orb-weaver — Golden orb-weaver | Golden silk spider | Giant wood spider | Nephila | Trichonephila | Golden Silk Orb-weaver spider | Australian golden orb-weaver | Golden orb | Golden orb spider | Giant golden orb-weaver | Nephila plumipes
 - Giant House Spider — Giant European house spider | Eratigena atrica
 - Mouse Spider — Missulena | Scotophaeus
 - White-tailed Spider — White-tail spider | White-tail | Lampona
@@ -56,7 +56,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cave Spider — European cave spider | Meta menardi
 - Cobweb Spider — Comb-footed spider | Tangle-web spider | Theridiid | Theridiidae | Cobweb weaver
 - Hobo Spider — Hobo | Eratigena agrestis | Aggressive house spider | Tegenaria agrestis
-- Yellow Sac Spider — Cheiracanthium
+- Yellow Sac Spider — Cheiracanthium | Long-legged sac spider
 - Brown Widow — Brown button spider | Grey widow | Latrodectus geometricus | Gray widow | Brown Widow spider
 - Wasp Spider — Argiope bruennichi
 - Joro Spider — Joro | Jorogumo | Trichonephila clavata
@@ -120,7 +120,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Portia Spider — Portia | Fringed jumping spider
 - Golden Wheel Spider — Wheel spider | Cartwheeling spider | Carparachne
 - Red-headed Mouse Spider — Missulena occatoria
-- Happy-face Spider — Theridion grallator
+- Happy-face Spider — Theridion grallator | Hawaiian happy-face spider
 - Ornamental Tarantula — Indian ornamental | Poecilotheria | Ornamental Tarantula spider | Indian ornamental tarantula
 - Cobalt Blue Tarantula — Cobalt blue | Thai cobalt | Cobalt Blue Tarantula spider | Cyriopagopus lividus | Haplopelma lividum
 - King Baboon Spider — King baboon | Pelinobius | King Baboon tarantula
@@ -142,7 +142,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Green Huntsman Spider — Green huntsman | Micrommata virescens
 - Orchard Orb-weaver — Orchard spider | Leucauge venusta | Orchard Orb-weaver spider
 
-### Tier 5: expert (119)
+### Tier 5: expert (129)
 
 - Araneomorph — Araneomorphae | True spider | Araneomorph spider
 - Segmented Spider — Liphistius | Mesothelae | Liphistiid
@@ -165,7 +165,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trashline Orb-weaver — Cyclosa | Trashline Orb-weaver spider
 - Tent-web Spider — Cyrtophora | Tent spider | Tropical tent spider | Tropical tent-web spider
 - Spined Micrathena — Micrathena | Spined Micrathena spider
-- Leaf-curling Spider — Phonognatha
+- Leaf-curling Spider — Phonognatha | Leaf-rolling spider
 - Silver Argiope — Argiope argentata | Silver Argiope spider | Silver garden spider
 - Four-spot Orb-weaver — Four-spotted orb-weaver | Araneus quadratus | Four-spot Orb-weaver spider
 - Walnut Orb-weaver — Nuctenea umbratica | Walnut Orb-weaver spider
@@ -189,7 +189,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Badge Huntsman — Neosparassus | Badge Huntsman spider | Shield huntsman
 - Dancing White Lady Spider — Leucorchestris arenicola
 - Eastern Mouse Spider — Missulena bradleyi
-- Northern Tree Funnel-web — Hadronyche formidabilis | Northern Tree Funnel-web spider | Tree funnel-web | Tree-dwelling funnel-web
+- Northern Tree Funnel-web — Hadronyche formidabilis | Northern Tree Funnel-web spider | Tree funnel-web | Tree-dwelling funnel-web | Northern tree-dwelling funnel-web
 - Blue Mountains Funnel-web — Hadronyche versuta | Blue Mountains Funnel-web spider
 - Newcastle Funnel-web — Big Boy | Atrax christenseni | Newcastle Funnel-web spider
 - Two-tailed Spider — Hersiliid | Tree trunk spider
@@ -205,7 +205,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Goblin Spider — Oonopid | Oonopidae
 - Prowling Spider — Miturgid
 - Comb-tailed Spider — Hahniid | Hahniidae
-- Brown Trapdoor Spider — Brown trapdoor
+- Brown Trapdoor Spider — Brown trapdoor | Sydney brown trapdoor spider
 - Golden Trapdoor Spider — Euoplos
 - Marbled Cellar Spider — Holocnemus pluchei
 - Bridge Spider — Bridge orb-weaver | Larinioides sclopetarius
@@ -244,7 +244,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Goliath Pinkfoot — Theraphosa apophysis | Goliath Pinkfoot spider | Goliath Pinkfoot tarantula
 - Burgundy Goliath — Theraphosa stirmi | Burgundy Goliath spider | Burgundy Goliath tarantula
 - Colombian Giant Tarantula — Megaphobema robustum | Colombian Giant Tarantula spider
-- Southern Tree Funnel-web — Hadronyche cerberea | Southern Tree Funnel-web spider
+- Southern Tree Funnel-web — Hadronyche cerberea | Southern Tree Funnel-web spider | Southern tree-dwelling funnel-web
 - Banded Huntsman — Holconia | Banded Huntsman spider
 - Grey Wall Jumper — Wall jumping spider | Menemerus | Menemerus bivittatus | Gray Wall Jumper | Grey Wall Jumper spider
 - Stripe-legged Spider — False wolf spider | Zoropsis spinimana | Zoropsis
@@ -263,6 +263,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Port Macquarie Funnel-web — Hadronyche macquariensis
 - Mirror Spider — Sequined spider | Sequinned spider | Thwaitesia | Thwaitesia argentiopunctata
 - Spotted Ground Swift Spider — Ground swift spider | Swift spider | Nyssus | Nyssus coloripes
+- Red house spider — Nesticodes rufipes
+- Triangular spider — Arkys
+- Green jumping spider — Northern green jumping spider | Mopsus mormon
+- Ladybird mimic spider — Paraplectana
+- White crab spider — Thomisus spectabilis
+- Arrow-shaped micrathena — Micrathena sagittata
+- Black tunnelweb — Black tunnelweb spider | Porrhothele antipodiana
+- Tasmanian cave spider — Hickmania troglodytes
+- Folding-door spider — Antrodiaetus
+- Bird-dung crab spider — Phrynarachne
 
 ### Tier 6: rare jackpots (3)
 

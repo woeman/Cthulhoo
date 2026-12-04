@@ -28,7 +28,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Liz Truss — Truss | Elizabeth Truss
 - John Major — Major | Sir John Major
 - Harold Wilson — Wilson | Sir Harold Wilson | Lord Wilson
-- Clement Attlee — Attlee | Clem Attlee | Earl Attlee
+- Clement Attlee — Attlee | Clem Attlee | Earl Attlee | Atley
 - Neville Chamberlain — Chamberlain
 - Edward Heath — Heath | Ted Heath | Sir Edward Heath
 - Benjamin Disraeli — Disraeli | Dizzy | Earl of Beaconsfield | Lord Beaconsfield | Beaconsfield
@@ -55,7 +55,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Earl Grey — Charles Grey | Lord Grey | Grey | Earl Gray | 2nd Earl Grey
 - Lord North — North | Frederick North | Earl of Guilford
 - Pitt the Elder — William Pitt the Elder | Earl of Chatham | Chatham | Lord Chatham | Elder Pitt | Great Commoner | 1st Earl of Chatham
-- Bonar Law — Andrew Bonar Law | Law
+- Bonar Law — Andrew Bonar Law | Law | Bonar
 - Lord John Russell — John Russell | Russell | Earl Russell | Lord Russell | Lord John | 1st Earl Russell
 - George Canning — Canning
 - Spencer Perceval — Perceval | Spencer Percival | Percival
@@ -87,7 +87,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Viscount Goderich — Goderich | Lord Goderich | Frederick Robinson | F. J. Robinson | Robinson | Earl of Ripon | Prosperity Robinson | Goody Goderich | Lord Ripon | 1st Viscount Goderich | 1st Earl of Ripon
 
-## Refused on purpose (27)
+## Refused on purpose (28)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -100,10 +100,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Rab Butler | R. A. Butler | Butler — "Twice passed over for the top job, in 1957 and 1963."
 - Edward Grey | Sir Edward Grey | Viscount Grey — "Foreign Secretary in 1914, never prime minister."
 - Michael Heseltine | Heseltine | John Prescott | Prescott | Nick Clegg | Clegg | Geoffrey Howe | Willie Whitelaw | Dominic Raab | Angela Rayner | Rayner | Oliver Dowden | David Lammy | Howe — "A deputy prime minister, never the prime minister."
-- Jeremy Corbyn | Corbyn | Neil Kinnock | Kinnock | Ed Miliband | Miliband | Michael Foot | Hugh Gaitskell | Gaitskell | William Hague | Hague | Iain Duncan Smith | Michael Howard | Kemi Badenoch | Badenoch | Nigel Farage | Farage | Paddy Ashdown | John Smith | Charles Kennedy | Ed Davey | Jo Swinson | Keir Hardie | Hardie — "Led a party, but never became prime minister."
-- Nicola Sturgeon | Sturgeon | Alex Salmond | Salmond | John Swinney | Humza Yousaf | Donald Dewar | Mark Drakeford | Carwyn Jones | Arlene Foster | Michelle O'Neill — "A First Minister in Scotland, Wales or Northern Ireland, not prime minister of the UK."
-- Justin Trudeau | Jacinda Ardern | Anthony Albanese | Narendra Modi | Pierre Trudeau | John A. Macdonald | Robert Menzies | Bob Hawke | Jawaharlal Nehru | Indira Gandhi | Mark Carney | Benjamin Netanyahu | Trudeau | Albanese | Albo | Ardern | John Howard | Kevin Rudd | Malcolm Fraser | Harold Holt | Paul Keating | Julia Gillard | Scott Morrison | ScoMo | Malcolm Turnbull | Tony Abbott | Gough Whitlam | Christopher Luxon — "A prime minister, but not of the United Kingdom."
-- Jim Hacker | Francis Urquhart | Harry Perkins — "A prime minister of television, not of history."
+- Jeremy Corbyn | Corbyn | Neil Kinnock | Kinnock | Ed Miliband | Miliband | Michael Foot | Hugh Gaitskell | Gaitskell | William Hague | Hague | Iain Duncan Smith | Michael Howard | Kemi Badenoch | Badenoch | Nigel Farage | Farage | Paddy Ashdown | John Smith | Charles Kennedy | Ed Davey | Jo Swinson | Keir Hardie | Hardie | Foot — "Led a party, but never became prime minister."
+- Nicola Sturgeon | Sturgeon | Alex Salmond | Salmond | John Swinney | Humza Yousaf | Donald Dewar | Mark Drakeford | Carwyn Jones | Arlene Foster | Michelle O'Neill | Rhodri Morgan | Drakeford | Swinney | Yousaf | Dewar | Vaughan Gething | Eluned Morgan — "A First Minister in Scotland, Wales or Northern Ireland, not prime minister of the UK."
+- Justin Trudeau | Jacinda Ardern | Anthony Albanese | Narendra Modi | Pierre Trudeau | John A. Macdonald | Robert Menzies | Bob Hawke | Jawaharlal Nehru | Indira Gandhi | Mark Carney | Benjamin Netanyahu | Trudeau | Albanese | Albo | Ardern | John Howard | Kevin Rudd | Malcolm Fraser | Harold Holt | Paul Keating | Julia Gillard | Scott Morrison | ScoMo | Malcolm Turnbull | Tony Abbott | Gough Whitlam | Christopher Luxon | Menzies | Hawke | Keating | Rudd | Gillard | Abbott | Turnbull | Morrison | Whitlam | Fraser | Modi | Nehru | Carney | Luxon — "A prime minister, but not of the United Kingdom."
+- Jim Hacker | Francis Urquhart | Harry Perkins | Hacker | Urquhart — "A prime minister of television, not of history."
 - Earl of Bath | Lord Bath | William Pulteney | Pulteney — "Asked to form a government in 1746, he gave up within days, so he isn't counted as a prime minister."
 - Earl Waldegrave | Waldegrave | James Waldegrave | Lord Waldegrave — "Asked to form a government in 1757, he gave up within days, so he isn't counted as a prime minister."
 - Robert Harley | Harley — "Queen Anne's chief minister. The office is counted from Walpole in 1721."
@@ -112,9 +112,10 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Larry the Cat | Larry | Chief Mouser — "The Chief Mouser at Number Ten. He has outlasted several prime ministers, but never been one."
 - Lettuce — "It outlasted Liz Truss in 2022, but it never moved into Number Ten."
 - Prime Minister | PM | Prime Ministers | Premier — "Which one? Name a particular prime minister."
-- George Osborne | Osborne | Jeremy Hunt | Rachel Reeves | Michael Gove | Priti Patel | Jacob Rees-Mogg | Rees-Mogg | Enoch Powell | Denis Healey | Roy Jenkins | Tony Benn | Barbara Castle | Yvette Cooper | Penny Mordaunt | Suella Braverman | Kwasi Kwarteng | Kwarteng | Sajid Javid | David Miliband | Ken Clarke | Kenneth Clarke | Nigel Lawson | Vince Cable | Peter Mandelson — "A senior minister who never made it to Number Ten."
+- George Osborne | Osborne | Jeremy Hunt | Rachel Reeves | Michael Gove | Priti Patel | Jacob Rees-Mogg | Rees-Mogg | Enoch Powell | Denis Healey | Roy Jenkins | Tony Benn | Barbara Castle | Yvette Cooper | Penny Mordaunt | Suella Braverman | Kwasi Kwarteng | Kwarteng | Sajid Javid | David Miliband | Ken Clarke | Kenneth Clarke | Nigel Lawson | Vince Cable | Peter Mandelson | Reeves | Mandelson | Hunt | Healey | Benn | Javid | Braverman — "A senior minister who never made it to Number Ten."
 - Dominic Cummings | Alastair Campbell — "An adviser at Number Ten, never the one in charge."
 - John Bercow | Bercow | Betty Boothroyd | Lindsay Hoyle — "A Speaker of the House of Commons, who calls prime ministers to order but never was one."
 - Gordon Ramsay — "A chef, not a prime minister. The Gordon at Number Ten was Brown."
 - Hugh Grant | Love Actually — "He played one in Love Actually, but only on screen."
 - Sir Humphrey | Humphrey Appleby | Sir Humphrey Appleby — "The civil servant of Yes, Prime Minister. He ran the country, he'd tell you, but never as prime minister."
+- Prince William | Prince Charles | Prince Harry | Prince Philip | Prince Andrew | Prince Albert — "A royal, never a prime minister."

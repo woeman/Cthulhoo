@@ -180,9 +180,22 @@
   {
    "answer": "Schnitzel",
    "aliases": [
-    "Wiener schnitzel"
+    "Wiener schnitzel",
+    "Schnitty",
+    "Snitty",
+    "Schnitties"
    ],
-   "tier": 2
+   "tier": 2,
+   "lenient": [
+    {
+     "said": [
+      "Schnitty",
+      "Snitty",
+      "Schnitties"
+     ],
+     "line": "Pub slang, but the schnitzel under the crumbs came straight from German. Counted."
+    }
+   ]
   },
   {
    "answer": "Wiener",
@@ -441,6 +454,9 @@
   },
   {
    "answer": "Seltzer",
+   "aliases": [
+    "Seltzer water"
+   ],
    "tier": 3,
    "lore": "From the mineral springs of Niederselters, in Germany."
   },
@@ -1529,6 +1545,45 @@
    ]
   },
   {
+   "answer": "Landtag",
+   "tier": 5,
+   "lore": "A German state parliament."
+  },
+  {
+   "answer": "Vorlage",
+   "tier": 5,
+   "lore": "A skier's forward lean, from the German for a forward position."
+  },
+  {
+   "answer": "Seidel",
+   "tier": 5,
+   "lore": "A big beer mug, sometimes with a lid."
+  },
+  {
+   "answer": "Jaeger",
+   "tier": 5,
+   "lore": "A hunter or rifleman, and a seabird that hunts other birds for their catch."
+  },
+  {
+   "answer": "Heiligenschein",
+   "tier": 5,
+   "lore": "The halo of light round your shadow's head on dewy grass."
+  },
+  {
+   "answer": "Bierstube",
+   "tier": 5
+  },
+  {
+   "answer": "Kegler",
+   "tier": 5,
+   "lore": "A bowler, at tenpins or ninepins."
+  },
+  {
+   "answer": "Ostalgie",
+   "tier": 5,
+   "lore": "Fond nostalgia for life in East Germany."
+  },
+  {
    "answer": "Plunder",
    "tier": 6,
    "lore": "Picked up during the Thirty Years' War, from German plündern: at first, to carry off a household's furniture and goods."
@@ -1765,7 +1820,8 @@
     "Danke",
     "Danke schön",
     "Jawohl",
-    "Wunderbar"
+    "Wunderbar",
+    "Ach so"
    ],
    "reason": "German, but English only says it in jest. It never moved in."
   },

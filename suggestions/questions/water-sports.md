@@ -6,7 +6,7 @@ Rules: Any sport done in, on or under the water, fishing included, from the Olym
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (165 answers)
+## Accepted now (167 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,14 +15,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Swimming — Swim | Competitive swimming | Freestyle swimming | Masters swimming | Pool swimming | Lap swimming | Laps | Swimming laps | Swim meet | Swimming race | Swimming carnival
 - Diving — Springboard diving | Platform diving | Highboard diving | Synchronised diving | Synchronized diving | Competitive diving | High board
 - Water polo
-- Surfing — Surf | Surfboarding | Longboard surfing | Wave surfing | Boardriding | Wave riding
+- Surfing — Surf | Surfboarding | Longboard surfing | Wave surfing | Boardriding | Wave riding | Longboarding | Shortboarding | Shortboard surfing
 - Windsurfing — Boardsailing | Sailboarding | Windfoiling | Wave sailing | Windsurf
 - Kitesurfing — Kiteboarding | Kite foiling | Kiting | Kitesurf | Kiteboard
 - Water skiing — Slalom waterskiing | Trick skiing | Water ski | Water ski jumping | Slalom
 - Sailing — Yachting | Yacht racing | Sailboat racing | Sail racing | Yacht sailing | Saiing | Fleet racing | Sailing regatta
 - Rowing — Crew | Sweep rowing | Competitive rowing | Rowing regatta
 - Canoeing — Canoe | Paddling | Canadian canoeing | Whitewater canoeing
-- Kayaking — Kayak | Whitewater kayaking | River kayaking
+- Kayaking — Kayak | Whitewater kayaking | River kayaking | Duckying | Funyaking | Inflatable kayaking
 - Rafting — White-water rafting | River rafting
 - Scuba diving — Scuba | Sub-aqua | Sub aqua diving | Drift diving | Deep-sea diving | Sport diving | Recreational diving | Reef diving | Night diving
 - Paddleboarding — Stand-up paddleboarding | SUP | Stand-up paddle | Stand-up paddling | Paddleboard racing | Board paddling | SUP yoga | Paddle board
@@ -61,15 +61,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sculling — Single sculls | Double sculls
 - Punting — Punt racing
 - Kneeboarding — Kneeboard
-- Skimboarding
+- Skimboarding — Skimboard
 - Bodysurfing
 - Big wave surfing
 - Wingfoiling — Winging | Wing foil | Wing surfing
 - Wakesurfing
-- Tubing — Water tubing | River tubing | Towable tubing | Inner tubing
+- Tubing — Water tubing | River tubing | Towable tubing | Inner tubing | Biscuit | Biscuiting
 - Fly fishing — Fly angling | Tenkara
 - Sea fishing — Sea angling | Deep-sea fishing | Big-game fishing | Surfcasting | Surf fishing | Rock fishing | Beach fishing | Shore fishing | Boat fishing | Marlin fishing | Tuna fishing | Saltwater fishing
-- Cliff jumping — Tombstoning | Bridge jumping | Pier jumping
+- Cliff jumping — Tombstoning | Bridge jumping | Pier jumping | Jetty jumping | Wharf jumping
 - Gorge walking — Ghyll scrambling | Gorge scrambling | River trekking
 - Cave diving — Cavern diving | Cenote diving
 - Ice swimming — Winter swimming | Cold water swimming | Cold water dipping | Sea dipping | Ice mile | Polar plunge | Polar bear swim | Polar bear plunge
@@ -92,7 +92,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wakeskating
 - Banana boating — Banana boat | Banana boat riding
 - River surfing — Standing wave surfing
-- Surf skiing — Surfski | Surfski paddling | Canoe ocean racing | Ocean ski racing
+- Surf skiing — Surfski | Surfski paddling | Canoe ocean racing | Ocean ski racing | Ski paddling
 - Freestyle kayaking — Playboating | Rodeo kayaking | Canoe freestyle | Freestyle canoeing
 - Canoe marathon — Marathon canoeing | Marathon kayaking
 - Kayak cross — Extreme slalom | Extreme canoe slalom
@@ -117,7 +117,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Snake boat racing — Snake boat race | Vallam kali
 - Marco Polo
 
-### Tier 5: expert (69)
+### Tier 5: expert (71)
 
 - Underwater football
 - Underwater orienteering
@@ -158,7 +158,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aqua jogging — Deep water running | Water running | Aqua running | Water walking
 - Poohsticks
 - Hovercraft racing
-- Water zorbing — Aqua zorbing | Water walking ball
+- Water zorbing — Aqua zorbing | Water walking ball | Hydro zorbing
 - River bugging
 - Swamp soccer — Swamp football
 - Ice canoeing — Ice canoe racing
@@ -180,14 +180,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plunging — Plunge for distance | Plunge
 - Dødsing — Death diving | Døds
 - Manu jumping — Manu | Manu diving
-- Splashdiving — Arschbombe | Bombing | Bomb diving | Bombs | Cannonball | Cannonballing | Belly flop | Belly flopping
+- Splashdiving — Arschbombe | Bombing | Bomb diving | Bombs | Cannonball | Cannonballing | Belly flop | Belly flopping | Dive bombing
 - Currach racing — Curragh racing | Naomhóg racing
 - Zapcat racing — Zapcat
 - Biathle
 - Team racing
 - Aqua cycling — Aqua spinning
 - Cage diving — Shark cage diving | Shark diving | Swimming with sharks
-- Pearl diving
+- Pearl diving — Pearling
+- Muck diving
+- Mat surfing — Surf matting | Surfoplane | Surfoplaning | Surf mat | Matting
 
 ### Tier 6: rare jackpots (1)
 

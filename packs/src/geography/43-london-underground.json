@@ -1889,6 +1889,16 @@
   {
    "answer": "Central",
    "reason": "The Central line has plenty of stations, but none called just Central."
+  },
+  {
+   "answer": "Platform Nine and Three-Quarters",
+   "aliases": [
+    "Platform 9 3/4",
+    "Platform 9 and 3/4",
+    "Hogwarts",
+    "Hogwarts Express"
+   ],
+   "reason": "From Harry Potter, not a Tube station."
   }
  ],
  "decoys": [

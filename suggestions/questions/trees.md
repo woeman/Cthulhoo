@@ -6,7 +6,7 @@ Rules: Any kind of tree, as a group or a single species, fruit trees and palms i
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (846 answers)
+## Accepted now (848 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -351,7 +351,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ironbark — Ironbark tree
 - Stringybark — Stringybark tree
 - Mallee — Mallee tree
-- Coolibah — Coolibah tree
+- Coolibah — Coolibah tree | Coolabah | Coolabah tree
 - Silver Wattle — Silver Wattle tree
 - Blackwood — Tasmanian blackwood | Tasmanian blackwood tree | Blackwood tree
 - Mulga — Mulga tree
@@ -362,7 +362,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rubber Fig — Rubber plant | Ficus elastica | Indian rubber tree | Rubber plant tree | Ficus elastica tree | Rubber Fig tree
 - Lilly Pilly — Lilli pilli | Lillypilly tree | Lilli pilli tree
 - Boab — Australian baobab | Australian baobab tree | Boab tree
-- Casuarina — Australian pine | Ironwood pine | Australian pine tree | Ironwood pine tree | Casuarina tree
+- Casuarina — Australian pine | Ironwood pine | Australian pine tree | Ironwood pine tree | Casuarina tree | Swamp oak | Swamp she-oak
 - Grass Tree — Xanthorrhoea | Xanthorrhoea tree | Balga | Yacca | Yakka | Balga tree | Yacca tree | Yakka tree
 - Rimu — Rimu tree
 - Totara — Tōtara tree
@@ -412,7 +412,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tea Plant — Tea | Tea bush | Camellia sinensis | Assam tea | Tea Plant tree | Tea bush tree | Camellia sinensis tree | Assam tea tree
 - Key Lime — Mexican lime | West Indian lime | Citrus lime | Citrus aurantiifolia | Key Lime tree | Mexican lime tree | West Indian lime tree | Citrus lime tree | Citrus aurantiifolia tree
 
-### Tier 5: expert (453)
+### Tier 5: expert (455)
 
 - Water Oak — Water Oak tree
 - Post Oak — Post Oak tree
@@ -585,7 +585,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grey Box — Gray Box | Grey Box tree | Gray Box tree
 - Angophora — Sydney red gum | Sydney red gum tree | Angophora tree | Smooth-barked apple
 - Brigalow — Brigalow tree
-- Gidgee — Gidgee tree
+- Gidgee — Gidgee tree | Gidyea
 - Myall — Myall tree
 - Black Wattle — Black Wattle tree
 - Cootamundra Wattle — Cootamundra Wattle tree
@@ -867,6 +867,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Crow's Ash — Australian teak
 - Rough Lemon — Bush lemon
 - Lemonade Tree — Lemonade
+- Blueberry ash — Elaeocarpus reticulatus
+- Leopard tree — Libidibia ferrea | Caesalpinia ferrea
 
 ### Tier 6: rare jackpots (3)
 

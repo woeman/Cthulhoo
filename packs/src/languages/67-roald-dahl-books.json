@@ -22,7 +22,8 @@
   {
    "answer": "The BFG",
    "aliases": [
-    "The Big Friendly Giant"
+    "The Big Friendly Giant",
+    "The BGF"
    ],
    "tier": 1,
    "lore": "The giant speaks gobblefunk, a language Dahl invented, full of words like 'snozzcumber' and 'whizzpopper'."
@@ -130,7 +131,8 @@
    "answer": "The Giraffe and the Pelly and Me",
    "aliases": [
     "The Giraffe and the Pelican and Me",
-    "The Giraffe"
+    "The Giraffe",
+    "Giraffe Pelly and Me"
    ],
    "tier": 2
   },
@@ -449,7 +451,10 @@
     "The Great Switcheroo",
     "The Last Act",
     "The Princess and the Poacher",
-    "Princess Mammalia"
+    "Princess Mammalia",
+    "Madame Rosette",
+    "Only This",
+    "Death of an Old Old Man"
    ],
    "reason": "A short story, not a book. It's in one of his collections."
   },

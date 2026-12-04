@@ -22,7 +22,9 @@
     "Restless spirit",
     "Departed spirit",
     "Sprit",
-    "Wandering spirit"
+    "Wandering spirit",
+    "Spirit of the dead",
+    "Spirits of the dead"
    ],
    "tier": 1
   },
@@ -54,6 +56,10 @@
   },
   {
    "answer": "Apparition",
+   "aliases": [
+    "Ghostly figure",
+    "Spectral figure"
+   ],
    "tier": 1
   },
   {
@@ -124,7 +130,8 @@
    "aliases": [
     "Restless soul",
     "Tormented soul",
-    "Wandering soul"
+    "Wandering soul",
+    "Tortured soul"
    ],
    "tier": 2
   },
@@ -337,6 +344,9 @@
   },
   {
    "answer": "Phi",
+   "aliases": [
+    "Phii"
+   ],
    "tier": 4
   },
   {
@@ -499,7 +509,9 @@
   {
    "answer": "Ancestral spirit",
    "aliases": [
-    "Ancestor spirit"
+    "Ancestor spirit",
+    "Spirit of the ancestors",
+    "Spirits of the ancestors"
    ],
    "tier": 4
   },
@@ -533,6 +545,9 @@
   },
   {
    "answer": "Krasue",
+   "aliases": [
+    "Phi Krasue"
+   ],
    "tier": 5
   },
   {
@@ -823,6 +838,36 @@
   },
   {
    "answer": "Mokuy",
+   "aliases": [
+    "Mokoi"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Green lady",
+   "tier": 5,
+   "lore": "A ghost of Scottish and Welsh castles, dressed in green. Crathes Castle has one."
+  },
+  {
+   "answer": "Kuman Thong",
+   "tier": 5,
+   "lore": "A Thai household spirit of a child, kept in a small gilded figure."
+  },
+  {
+   "answer": "Mavka",
+   "aliases": [
+    "Navka",
+    "Nyavka"
+   ],
+   "tier": 5,
+   "lore": "A Ukrainian forest spirit, said to be the soul of a girl who died young."
+  },
+  {
+   "answer": "Espíritu",
+   "tier": 5
+  },
+  {
+   "answer": "Espectro",
    "tier": 5
   },
   {
@@ -934,7 +979,10 @@
     "Jiangshi",
     "Strigoi",
     "Undead",
-    "Werewolf"
+    "Werewolf",
+    "Haugbui",
+    "Upyr",
+    "Vrykolakas"
    ],
    "reason": "Undead, but with a body. Ghosts travel light."
   },
@@ -1015,7 +1063,13 @@
     "Weeping Woman",
     "Pinky",
     "Inky",
-    "Clyde"
+    "Clyde",
+    "Mae Nak",
+    "Nang Nak",
+    "Mae Nak Phra Khanong",
+    "Bloody Baron",
+    "Fat Friar",
+    "Peeves"
    ],
    "reason": "A ghost with a name of its own. Name a word for the kind."
   },

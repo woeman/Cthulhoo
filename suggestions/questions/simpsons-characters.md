@@ -6,7 +6,7 @@ Rules: Any character from the TV series, the 2007 film or the games, including c
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (242 answers)
+## Accepted now (248 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Apu Nahasapeemapetilon — Nahasapeemapetilon | Apu
 - Krusty the Clown — Krusty | Krusty the Klown | Herschel Krustofski | Krustofski | Krusty Clown
 - Milhouse Van Houten — Millhouse | Milhouse | Van Houten
-- Abe Simpson — Grampa | Grandpa | Grampa Simpson | Grandpa Simpson | Abraham Simpson | Abe | Old Man Simpson
+- Abe Simpson — Grampa | Grandpa | Grampa Simpson | Grandpa Simpson | Abraham Simpson | Abe | Old Man Simpson | Grampa Abe | Grandpa Abe
 - Chief Wiggum — Clancy Wiggum | Wiggum | Clancy
 - Ralph Wiggum — Ralph | Ralphie
 
@@ -34,13 +34,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Principal Skinner — Skinner | Seymour Skinner | Seymour | Armin Tamzarian | Principal Seymour Skinner
 - Sideshow Bob — Bob | Robert Terwilliger | Bob Terwilliger | Terwilliger
 - Nelson Muntz — Nelson | Muntz
-- Patty Bouvier — Patty
-- Selma Bouvier — Selma
+- Patty Bouvier — Patty | Aunt Patty
+- Selma Bouvier — Selma | Aunt Selma
 - Comic Book Guy — Jeff Albertson | Comic | Albertson | CBG
-- Groundskeeper Willie — Willie | Groundskeeper Willy | Willy
+- Groundskeeper Willie — Willie | Groundskeeper Willy | Willy | Willie MacDougal
 - Otto Mann — Otto
 - Edna Krabappel — Mrs. Krabappel | Miss Krabappel | Edna | Krabappel
-- Lenny Leonard — Lenny | Leonard
+- Lenny Leonard — Lenny | Leonard | Lenford Leonard
 - Carl Carlson — Carl | Carlson
 - Dr. Hibbert — Hibbert | Julius Hibbert | Doctor Hibbert
 - Dr. Nick — Dr. Nick Riviera | Nick Riviera | Doctor Nick | Riviera | Nick
@@ -86,7 +86,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Frank Grimes — Grimey | Frank Grimes Jr. | Grimes | Frank
 - Hank Scorpio — Hank | Scorpio
 - Rainier Wolfcastle — Wolfcastle | Rainier
-- Sherri
+- Sherri — Sherri Mackleberry
 - Terri
 - Wendell Borton — Wendell | Borton
 - Lewis
@@ -104,10 +104,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cookie Kwan — Cookie | Kwan
 - Artie Ziff — Artie | Ziff
 - Drederick Tatum — Drederick | Tatum
-- Lou — Officer Lou
-- Eddie — Officer Eddie
+- Lou — Officer Lou | Lou the cop
+- Eddie — Officer Eddie | Eddie the cop
 - Arnie Pye — Arnie | Pye
-- Luigi Risotto — Luigi | Risotto
+- Luigi Risotto — Luigi | Risotto | Chef Luigi
 - Akira
 - Lyle Lanley — Lyle | Lanley
 - Legs
@@ -128,7 +128,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bumblebee Man — Bumblebee
 - Duffman
 - Old Jewish Man
-- Squeaky-Voiced Teen
+- Squeaky-Voiced Teen — Pimply-faced teen
 - Sea Captain — Captain McCallister | Horatio McCallister | McCallister
 - Crazy Cat Lady — Cat Lady | Eleanor Abernathy
 - Rich Texan
@@ -181,7 +181,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dr. J. Loren Pryor — Pryor | Dr. Pryor
 - Mindy Simmons
 - Mr. Bergstrom
-- Shauna Chalmers
+- Shauna Chalmers — Shauna
 - Clancy Bouvier
 - Hyman Krustofski — Rabbi Krustofski
 - Frankie the Squealer
@@ -200,7 +200,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Leela — Turanga Leela
 - Professor Farnsworth — Farnsworth | Hubert Farnsworth
 - Zoidberg — Dr. Zoidberg
-- Sophie Krustofski
+- Sophie Krustofski — Sophie
 - Fit Tony
 - Hugh Parkfield — Parkfield
 - Roger Meyers Jr. — Roger Meyers | Meyers
@@ -213,7 +213,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Baby Gerald — Gerald
 - Malibu Stacy
 
-### Tier 5: expert (48)
+### Tier 5: expert (54)
 
 - Ms. Albright
 - Dr. Zweig
@@ -226,7 +226,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aunt Gladys — Gladys Bouvier | Gladys
 - June Bellamy — Bellamy
 - Chazz Busby — Busby
-- Bernice Hibbert
+- Bernice Hibbert — Bernice
 - Medicine Woman
 - Cesar and Ugolin — Ugolin | Cesar | Ugolin and Cesar
 - Adil Hoxha — Hoxha
@@ -263,6 +263,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ndnd
 - Hedonismbot
 - Hypnotoad
+- Gina Vendetti — Gina
+- Gino Terwilliger — Gino
+- Francesca Terwilliger — Francesca
+- She's the Fastest
+- Strangles
+- Amber Simpson — Amber
 
 ### Tier 6: rare jackpots (3)
 
@@ -282,7 +288,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Rod and Todd | Todd and Rod — "Pick one of the brothers."
 - Octuplets | Apu's octuplets — "Eight babies born at once. Name one of them."
 - The Be Sharps — "A barbershop quartet: Homer, Apu, Skinner and Barney."
-- Matt Groening | Dan Castellaneta | Julie Kavner | Nancy Cartwright | Yeardley Smith | Hank Azaria | Harry Shearer | Phil Hartman | Kelsey Grammer | Tress MacNeille | Pamela Hayden | James L. Brooks | Sam Simon | Al Jean | Danny Elfman — "A real person behind the show, not a character."
+- Matt Groening | Dan Castellaneta | Julie Kavner | Nancy Cartwright | Yeardley Smith | Hank Azaria | Harry Shearer | Phil Hartman | Kelsey Grammer | Tress MacNeille | Pamela Hayden | James L. Brooks | Sam Simon | Al Jean | Danny Elfman | Maggie Roswell | Russi Taylor | Marcia Wallace — "A real person behind the show, not a character."
 - Stephen Hawking | Paul McCartney | Ringo Starr | Mick Jagger | Elon Musk | Lady Gaga | Tony Blair | Buzz Aldrin | Stephen King | Thomas Pynchon | Tom Hanks | Mark Hamill | Johnny Carson | Bob Hope | Leonard Nimoy | Elizabeth Taylor | Mr. T | Barry White | Green Day | Ramones | U2 | Aerosmith | Tony Hawk | Conan O'Brien — "A real person playing themselves, not a character."
 - Michael Jackson — "A real singer, not a character, though he secretly voiced one in 1991."
 - Peter Griffin | Stewie Griffin | Stewie | Brian Griffin | Lois Griffin | Meg Griffin | Chris Griffin | Quagmire | Glenn Quagmire | Cleveland Brown | Joe Swanson | Brian | Meg — "Family Guy, not The Simpsons, though the families did meet once, on Family Guy."

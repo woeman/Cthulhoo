@@ -297,7 +297,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Roding Valley
 - Chesham
 
-## Refused on purpose (44)
+## Refused on purpose (45)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -344,4 +344,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Tower of London — "A castle. The nearest Tube is Tower Hill."
 - Grand Central — "New York's terminal, not London's."
 - Central — "The Central line has plenty of stations, but none called just Central."
+- Platform Nine and Three-Quarters | Platform 9 3/4 | Platform 9 and 3/4 | Hogwarts | Hogwarts Express — "From Harry Potter, not a Tube station."
 - Refused without a reason (near misses of real answers): Liverpool

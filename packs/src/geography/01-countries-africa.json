@@ -12,7 +12,8 @@
     "Arab Republic of Egypt",
     "United Arab Republic",
     "Egyptian",
-    "Ancient Egypt"
+    "Ancient Egypt",
+    "Kemet"
    ],
    "tier": 1,
    "lenient": [
@@ -58,7 +59,8 @@
     "S Africa",
     "SA",
     "Mzansi",
-    "South African"
+    "South African",
+    "Sth Africa"
    ],
    "tier": 1,
    "lenient": [
@@ -144,7 +146,8 @@
    "aliases": [
     "Gold Coast",
     "Republic of Ghana",
-    "Ghanaian"
+    "Ghanaian",
+    "Gold Coast Colony"
    ],
    "tier": 2,
    "lenient": [
@@ -290,7 +293,8 @@
    "aliases": [
     "Tanganyika",
     "United Republic of Tanzania",
-    "Tanzanian"
+    "Tanzanian",
+    "Tanganyika and Zanzibar"
    ],
    "tier": 2,
    "lenient": [
@@ -455,7 +459,9 @@
    "aliases": [
     "French Sudan",
     "Malian",
-    "Mali Empire"
+    "Mali Empire",
+    "Mali Republic",
+    "Republic of Mali"
    ],
    "tier": 3,
    "lenient": [
@@ -525,7 +531,8 @@
    "answer": "Niger",
    "aliases": [
     "Republic of Niger",
-    "Nigerien"
+    "Nigerien",
+    "Niger Republic"
    ],
    "tier": 3,
    "lenient": [
@@ -804,7 +811,8 @@
    "answer": "South Sudan",
    "aliases": [
     "S Sudan",
-    "Republic of South Sudan"
+    "Republic of South Sudan",
+    "Southern Sudan"
    ],
    "tier": 4,
    "lore": "The world's newest country, independent since 2011."
@@ -832,7 +840,8 @@
     "CAR",
     "Central African Empire",
     "Ubangi-Shari",
-    "Oubangui-Chari"
+    "Oubangui-Chari",
+    "Central African Rep"
    ],
    "tier": 5
   },
@@ -842,7 +851,8 @@
     "French Somaliland",
     "French Territory of the Afars and the Issas",
     "Jibuti",
-    "Djiboutian"
+    "Djiboutian",
+    "Djibouti City"
    ],
    "tier": 5,
    "lenient": [
@@ -978,6 +988,10 @@
   },
   {
    "answer": "Zanzibar",
+   "aliases": [
+    "Pemba",
+    "Pemba Island"
+   ],
    "reason": "Part of Tanzania since 1964."
   },
   {
@@ -997,6 +1011,9 @@
   },
   {
    "answer": "Sahara",
+   "aliases": [
+    "Sahara Desert"
+   ],
    "reason": "A desert, not a country. It is larger than most countries."
   },
   {
@@ -1005,6 +1022,9 @@
   },
   {
    "answer": "Wakanda",
+   "aliases": [
+    "Zamunda"
+   ],
    "reason": "Fictional. The deep checked."
   },
   {
@@ -1031,6 +1051,9 @@
   },
   {
    "answer": "Madeira",
+   "aliases": [
+    "Azores"
+   ],
    "reason": "Portuguese islands, not a country."
   },
   {
@@ -1069,7 +1092,16 @@
     "Natal",
     "Barbary",
     "Barbary Coast",
-    "Senegambia"
+    "Senegambia",
+    "Axum",
+    "Aksum",
+    "Kingdom of Aksum",
+    "Ghana Empire",
+    "Kingdom of Kongo",
+    "Benin Empire",
+    "Kingdom of Benin",
+    "Boer Republic",
+    "Ifriqiya"
    ],
    "reason": "A state of Africa's past, not one of its 54 countries today."
   },
@@ -1089,7 +1121,54 @@
     "Khartoum",
     "Tripoli",
     "Tangier",
-    "Dubai"
+    "Dubai",
+    "Alexandria",
+    "Dar es Salaam",
+    "Mombasa",
+    "Durban",
+    "Kigali",
+    "Kampala",
+    "Lusaka",
+    "Harare",
+    "Windhoek",
+    "Gaborone",
+    "Maputo",
+    "Antananarivo",
+    "Rabat",
+    "Fez",
+    "Mogadishu",
+    "Asmara",
+    "Yaoundé",
+    "Douala",
+    "Libreville",
+    "Bangui",
+    "N'Djamena",
+    "Niamey",
+    "Bamako",
+    "Ouagadougou",
+    "Conakry",
+    "Freetown",
+    "Monrovia",
+    "Abidjan",
+    "Yamoussoukro",
+    "Lomé",
+    "Porto-Novo",
+    "Cotonou",
+    "Nouakchott",
+    "Praia",
+    "Port Louis",
+    "Juba",
+    "Mbabane",
+    "Maseru",
+    "Lilongwe",
+    "Blantyre",
+    "Bujumbura",
+    "Dodoma",
+    "Bulawayo",
+    "Kano",
+    "Ibadan",
+    "Zanzibar City",
+    "Stone Town"
    ],
    "reason": "A city, not a country. Name the country it's in."
   },
@@ -1101,7 +1180,12 @@
     "Serengeti",
     "Victoria Falls",
     "Lake Victoria",
-    "Sinai"
+    "Sinai",
+    "River Nile",
+    "Kalahari",
+    "Kalahari Desert",
+    "Namib Desert",
+    "Atlas Mountains"
    ],
    "reason": "A landmark, not a country."
   },
@@ -1153,6 +1237,26 @@
   {
    "answer": "Socotra",
    "reason": "An island of Yemen, though it lies off the Horn of Africa."
+  },
+  {
+   "answer": "Horn of Africa",
+   "aliases": [
+    "Maghreb",
+    "Sahel",
+    "East Africa",
+    "West Africa",
+    "Central Africa",
+    "Sub-Saharan Africa"
+   ],
+   "reason": "A region of Africa, not a country."
+  },
+  {
+   "answer": "Bioko",
+   "aliases": [
+    "Bioko Island",
+    "Fernando Po"
+   ],
+   "reason": "An island that belongs to a country on the mainland nearby. Name that country."
   }
  ],
  "decoys": [
