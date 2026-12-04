@@ -1,0 +1,82 @@
+/* Visions: a panel of the comic glimpsed over the game, then gone.
+   One pulse (in fast, out slow), never a strobe; with reduced motion, a slow faint fade. */
+
+.vision {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  pointer-events: none;
+  opacity: 0;
+  overflow: hidden;
+  background: #050607;
+}
+
+.vision__img {
+  position: absolute;
+  inset: -4%;
+  width: 108%;
+  height: 108%;
+  object-fit: cover;
+  filter: grayscale(0.55) sepia(0.35) contrast(1.15) brightness(0.9);
+  transform: translate(var(--vx, 0), var(--vy, 0)) scale(1.04);
+}
+
+.vision.dark .vision__img {
+  filter: grayscale(0.4) sepia(0.3) contrast(1.25) brightness(1.7);
+}
+
+.vision.on {
+  animation: vision-pulse 1s ease-out forwards;
+}
+
+.vision.on .vision__img {
+  animation: vision-drift 1s ease-out forwards;
+}
+
+.vision.soft.on,
+.vision.soft.on .vision__img {
+  animation-duration: 2.5s;
+  animation-timing-function: ease-in-out;
+}
+
+.vision.soft.on {
+  animation-name: vision-fade;
+}
+
+.vision.soft.on .vision__img {
+  animation-name: none;
+}
+
+@keyframes vision-pulse {
+  0% {
+    opacity: 0;
+  }
+  6% {
+    opacity: 0.7;
+  }
+  30% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes vision-drift {
+  from {
+    transform: translate(var(--vx, 0), var(--vy, 0)) scale(1.08);
+  }
+  to {
+    transform: translate(0, 0) scale(1.02);
+  }
+}
+
+@keyframes vision-fade {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  45% {
+    opacity: 0.28;
+  }
+}

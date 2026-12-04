@@ -58,7 +58,24 @@ export function storyBody(story: Story, progress: StoryProgress, opts: StoryOpts
 
   const opened = found.find((p) => p.fragment.id === opts.open) ?? found.find((p) => p.unread) ?? found[found.length - 1];
   const list = h('ol', { class: 'story-pages', 'aria-label': `${cap(story.unit.many)} recovered, in order` });
-  for (const page of found) list.append(h('li', {}, leaf(story, page, page === opened, opts)));
+  const leaves = found.map((page) => leaf(story, page, page === opened, opts));
+  // Two ways through: tap from page to page, or open them all and scroll
+  leaves.forEach((el, i) => {
+    el.append(turn(story, leaves[i - 1], leaves[i + 1], el));
+    list.append(h('li', {}, el));
+  });
+  if (found.length > 1) {
+    const all = h('button', { class: 'btn ghost story-all', type: 'button', 'aria-pressed': 'false' }, 'Open every page to scroll');
+    all.addEventListener('click', () => {
+      const on = all.getAttribute('aria-pressed') !== 'true';
+      all.setAttribute('aria-pressed', String(on));
+      all.textContent = on ? 'Close them, one page at a time' : 'Open every page to scroll';
+      list.classList.toggle('scrolling', on);
+      if (on) for (const el of leaves) el.open = true;
+      else leaves.forEach((el, i) => (el.open = i === leaves.length - 1));
+    });
+    tally.append(all);
+  }
   out.push(list);
 
   const sealed = total - found.length;
@@ -75,7 +92,7 @@ export function storyBody(story: Story, progress: StoryProgress, opts: StoryOpts
   return out;
 }
 
-function leaf(story: Story, page: StoryPage, open: boolean, opts: StoryOpts): HTMLElement {
+function leaf(story: Story, page: StoryPage, open: boolean, opts: StoryOpts): HTMLDetailsElement {
   const f = page.fragment;
   const mark = page.unread ? h('span', { class: 'story-leaf__new' }, 'unread') : null;
   const tab = h(
@@ -98,6 +115,22 @@ function leaf(story: Story, page: StoryPage, open: boolean, opts: StoryOpts): HT
     read();
   }
   return el;
+}
+
+const smooth = (): ScrollBehavior => (document.documentElement.classList.contains('reduced-motion') ? 'auto' : 'smooth');
+
+/** At the foot of a page: the page before and the page after. */
+function turn(story: Story, prev: HTMLDetailsElement | undefined, next: HTMLDetailsElement | undefined, here: HTMLDetailsElement): HTMLElement {
+  const go = (to: HTMLDetailsElement) => () => {
+    // scrolling through every page at once: just move along the column
+    if (!here.closest('.story-pages')?.classList.contains('scrolling')) here.open = false;
+    to.open = true;
+    to.scrollIntoView({ behavior: smooth(), block: 'start' });
+    to.querySelector('summary')?.focus({ preventScroll: true });
+  };
+  const btn = (to: HTMLDetailsElement | undefined, label: string, cls: string) =>
+    to ? h('button', { class: `btn ghost ${cls}`, type: 'button', onclick: go(to) }, label) : h('span');
+  return h('nav', { class: 'page-turn', 'aria-label': `Turn the ${story.unit.one}` }, btn(prev, `‹ Previous ${story.unit.one}`, 'page-turn__prev'), btn(next, `Next ${story.unit.one} ›`, 'page-turn__next'));
 }
 
 /** On the results: what today's dive brought to hand, and a way to read it. */

@@ -41,7 +41,7 @@ import {
   type Ornament,
   type Sighting,
 } from '../game/freedive';
-import { pagesSurfacing } from '../game/comic';
+import { chapterOf, pagesSurfacing } from '../game/comic';
 import { cantor, drawDeepOrnament, ringMaw } from '../render/freedive-deep';
 import { Ink, type InkFrame, type Thing } from '../render/freedive-ink';
 import { invertAt, paletteAt } from '../render/palette';
@@ -827,7 +827,9 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
         kept = { ...kept, pages: [...kept.pages, ...up.map((p) => p.id)] };
         saveFreeDive(kept);
         const n = up.map((p) => String(p.n).padStart(2, '0')).join(', ');
-        window.setTimeout(() => running && showWhisper(null, `A page has surfaced: Chapter I, page ${n}. It is waiting in the Drowned Archive.`, 'deep'), 6500);
+        const chs = [...new Set(up.map(chapterOf))].join(' and ');
+        const one = up.length === 1;
+        window.setTimeout(() => running && showWhisper(null, `${one ? 'A page has' : 'Pages have'} surfaced: Chapter ${chs}, ${one ? 'page' : 'pages'} ${n}. ${one ? 'It is' : 'They are'} waiting in the Drowned Archive.`, 'deep'), 6500);
       }
     }
     if (bannerTimer && t > bannerTimer) {
@@ -900,8 +902,14 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     { at: 8700, src: 'zone-pipes' },
     { at: 9300, src: 'towers' },
     { at: 9900, src: 'zone-colossus' },
+    // Chapter II of Will's comic, met among the pages it lost: the ice coast, the swamp
+    // where day never came, the ring of fire, and the city under the sea
+    { at: 10750, src: 'ch2-ice' },
+    { at: 11300, src: 'ch2-cypress' },
+    { at: 12750, src: 'ch2-ring' },
+    { at: 14250, src: 'ch2-city' },
   ];
-  const DEEP_PLATES = ['causeway-linocut', 'zone-colossus', 'towers-riso', 'abyssal-snow', 'zone-crack', 'causeway-pencil', 'empty-bed', 'zone-pipes', 'towers-linocut', 'kelp-cathedral', 'zone-stairway', 'causeway-riso', 'wall', 'zone-vents', 'towers-oil', 'doorway', 'zone-whalefall'];
+  const DEEP_PLATES = ['ch2-cypress', 'causeway-linocut', 'ch2-ring', 'zone-colossus', 'towers-riso', 'abyssal-snow', 'zone-crack', 'causeway-pencil', 'empty-bed', 'zone-pipes', 'towers-linocut', 'kelp-cathedral', 'zone-stairway', 'causeway-riso', 'wall', 'zone-vents', 'towers-oil', 'ch2-city', 'doorway', 'zone-whalefall', 'ch2-ice'];
   const PLATE_NEAR = 290;
   function plateNear(d: number): { at: number; src: string; flip: boolean } | null {
     for (const p of PLATES) if (Math.abs(d - p.at) <= PLATE_NEAR) return { ...p, flip: false };

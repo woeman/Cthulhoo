@@ -2618,3 +2618,17 @@ a.btn {
     display: none;
   }
 }
+
+/* Page turning: in the Recovered Log and the Drowned Archive a reader can scroll on or tap */
+.page-turn {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 1rem 0 1.6rem;
+}
+
+.page-turn .btn {
+  min-height: 44px;
+  padding-inline: 1rem;
+  font-size: 0.95rem;
+}

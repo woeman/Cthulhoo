@@ -59,7 +59,7 @@ const isNum = (v: unknown): v is number => typeof v === 'number' && Number.isFin
 const isStr = (v: unknown): v is string => typeof v === 'string';
 const strings = (v: unknown): string[] => (Array.isArray(v) ? v.filter(isStr) : []);
 
-export const DEFAULT_SETTINGS: Settings = { muted: false, volume: 0.8, reducedMotion: 'auto', haptics: true, music: true };
+export const DEFAULT_SETTINGS: Settings = { muted: false, volume: 0.8, reducedMotion: 'auto', haptics: true, music: true, visions: true };
 const MOTION: Array<Settings['reducedMotion']> = ['auto', 'on', 'off'];
 
 export function loadSettings(): Settings {
@@ -71,6 +71,7 @@ export function loadSettings(): Settings {
     reducedMotion: motion ?? DEFAULT_SETTINGS.reducedMotion,
     haptics: typeof s.haptics === 'boolean' ? s.haptics : DEFAULT_SETTINGS.haptics,
     music: typeof s.music === 'boolean' ? s.music : DEFAULT_SETTINGS.music,
+    visions: typeof s.visions === 'boolean' ? s.visions : DEFAULT_SETTINGS.visions,
   };
 }
 
