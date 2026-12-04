@@ -6,29 +6,29 @@ Rules: Any pastry, cake, bread, biscuit or dessert from French baking, by its na
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (168 answers)
+## Accepted now (254 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Croissant — Croissants | Crossant | Croisant | Croissant aux amandes | Almond croissant | Butter croissant | Croissant au beurre
+- Croissant — Croissants | Crossant | Croisant | Croissant aux amandes | Almond croissant | Butter croissant | Croissant au beurre | Croissant au jambon | Ham croissant
 - Éclair — Eclairs | Chocolate éclair | Eclair au chocolat | Éclair au café
 - Macaron — Macarons | French macaron | Macaroon | Parisian macaron | Macaron parisien
 - Crème brûlée — Creme brule | Burnt cream
-- Pain au chocolat — Chocolatine | Pain aux chocolat | Chocolate croissant | Pain chocolat
+- Pain au chocolat — Chocolatine | Pain aux chocolat | Chocolate croissant | Pain chocolat | Pain au chocolat aux amandes
 - Crêpe — Crêpes | Crêpe Suzette | Crepes Suzette | Galette bretonne
 
 ### Tier 2: common (28)
 
-- Mille-feuille — Napoleon | Vanilla slice | Custard slice
-- Profiteroles — Profiterole | Choux bun | Cream puff | Choux
+- Mille-feuille — Napoleon | Vanilla slice | Custard slice | Millefeuilles
+- Profiteroles — Profiterole | Choux bun | Cream puff | Choux | Profiteroles au chocolat
 - Croquembouche
 - Tarte Tatin — Tatin | Tart Tatin | Upside-down apple tart
-- Madeleine — Madeleines | Madelaine
+- Madeleine — Madeleines | Madelaine | Madeleine de Commercy | Madeleines de Commercy
 - Brioche
 - Baguette — French stick | Ficelle | Flûte
-- Soufflé — Chocolate soufflé | Cheese soufflé | Grand Marnier soufflé
+- Soufflé — Chocolate soufflé | Cheese soufflé | Grand Marnier soufflé | Soufflé glacé | Soufflé au Grand Marnier
 - Mousse au chocolat — Chocolate mousse | Mousse
 - Crème caramel — Crème renversée
 - Paris-Brest
@@ -37,7 +37,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Financier — Financiers
 - Canelé — Cannelé | Canelé de Bordeaux
 - Clafoutis
-- Tarte au citron — Lemon tart
+- Tarte au citron — Lemon tart | Tarte au citron meringuée | Lemon meringue tart
 - Tarte aux fruits — Fruit tart | Tarte aux fraises | Strawberry tart
 - Pain aux raisins — Escargot | Escargot aux raisins
 - Chausson aux pommes — Apple turnover
@@ -61,12 +61,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dacquoise
 - Gâteau Basque
 - Far breton
-- Pithivier
+- Pithivier — Gâteau de Pithiviers
 - Vol-au-vent
 - Quiche — Quiche Lorraine
 - Croque monsieur — Croque madame
 - Beignet — Beignets
-- Calisson — Calissons
+- Calisson — Calissons | Calissons d'Aix | Calisson d'Aix
 - Nougat de Montélimar — Nougat
 - Pâte de fruits
 - Meringue — French meringue
@@ -77,9 +77,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sablé — Sables | Sablé breton
 - Pain d'épices
 - Viennoiserie
-- Pain perdu — French toast
+- Pain perdu — French toast | Brioche perdue | Pain perdu brioche
 
-### Tier 4: obscure (107)
+### Tier 4: obscure (193)
 
 - Pain de mie
 - Pain de campagne
@@ -102,7 +102,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Meringue française
 - Meringue italienne
 - Marjolaine
-- Succès
+- Succès — Le Succès | Succès praliné
 - Progrès
 - Concorde
 - Le Royal — Royal chocolat | Trianon
@@ -127,8 +127,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bugnes — Merveilles | Oreillettes
 - Beignet de carnaval
 - Chichi — Chichis
-- Gaufre de Liège
-- Choux à la crème
+- Gaufre de Liège — Gaufre liégeoise | Liège waffle
+- Choux à la crème — Chou chantilly | Chou à la crème
 - Religieuse au chocolat
 - Polonaise
 - Mendiant — Mendiants
@@ -143,9 +143,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Biscuit de Savoie — Gâteau de Savoie
 - Génoise
 - Biscuit joconde — Joconde
-- Fondant au chocolat — Chocolate fondant | Moelleux au chocolat | Lava cake
+- Fondant au chocolat — Chocolate fondant | Moelleux au chocolat | Lava cake | Molten chocolate cake | Fondant | Moelleux | Coulant | Coulant au chocolat | Chocolate lava cake
 - Gâteau marbré — Marble cake
-- Quatre-quarts
+- Quatre-quarts — Pound cake
 - Gâteau nantais
 - Gâteau breton
 - Far aux pruneaux
@@ -159,11 +159,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Navette de Marseille
 - Galette charentaise
 - Broyé du Poitou
-- Crème Chantilly — Chantilly
+- Crème Chantilly — Chantilly | Chantilly cream
 - Crème mousseline
 - Crème diplomate
-- Crème Saint-Honoré — Crème chiboust | Chiboust
-- Frangipane
+- Crème Saint-Honoré — Crème chiboust | Chiboust | Tarte chiboust
+- Frangipane — Crème d'amande | Almond cream
 - Pâte feuilletée — Puff pastry
 - Pâte brisée — Shortcrust
 - Pâte sucrée
@@ -182,20 +182,107 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Omelette norvégienne — Baked Alaska
 - Poire belle Hélène — Pear belle Hélène
 - Pêche Melba — Peach Melba
-- Vacherin
+- Vacherin — Vacherin glacé
 - Nougat glacé
-- Petit beurre — LU Petit Beurre
+- Petit beurre — LU Petit Beurre | Véritable Petit Beurre
 - Palet breton
-- Galette Saint-Michel
+- Galette Saint-Michel — Madeleine St Michel | St Michel
 - Flan parisien — Flan pâtissier | Flan
+- Gâteau au chocolat — French chocolate cake
+- Marquise au chocolat — Marquise
+- Reine de Saba — Gâteau Reine de Saba
+- Diplomate
+- Crème au chocolat
+- Pots de crème — Petit pot de crème | Pot de crème
+- Œufs au lait
+- Riz au lait
+- Teurgoule
+- Blanc-manger — Blancmange
+- Salambo — Salammbô
+- Carolines
+- Polka
+- Pont-neuf
+- Conversation
+- Arlettes
+- Rochers coco — Rocher coco
+- Congolais
+- Macaron de Saint-Émilion
+- Brioche aux pralines — Praluline
+- Tarte au fromage blanc
+- Bredele — Bredala
+- Berawecka
+- Springerle
+- Bergamote de Nancy — Bergamotes de Nancy
+- Galette comtoise
+- Tartelette — Tartelettes
+- Craquelin
+- Pâte à choux — Choux pastry
+- Crème au beurre — Buttercream
+- Berlingot — Berlingots
+- Bêtises de Cambrai
+- Dragées — Sugared almonds
+- Guimauve
+- Pâte d'amande
+- Nougatine
+- Gianduja
+- Truffes — Truffes au chocolat | Chocolate truffles
+- Orangettes
+- Palets d'or
+- Négus
+- Cramique
+- Cougnou
+- Pain à la grecque
+- Pogne — Pognes | Pogne de Romans
+- Suisse de Valence — Suisse
+- Tarte aux pralines roses
+- Tourte de blettes — Tarte aux blettes
+- Fougasse sucrée
+- Gibassier
+- Pain aux amandes
+- Japonais
+- Gâteau de crêpes — Mille crêpes | Mille crepe cake
+- Tarte au chocolat — Chocolate tart
+- Tarte aux poires — Pear tart | Tarte amandine
+- Tarte aux framboises — Raspberry tart
+- Tarte aux myrtilles — Blueberry tart
+- Tarte aux abricots — Apricot tart
+- Tarte alsacienne
+- Tarte aux quetsches
+- Tarte à la rhubarbe — Rhubarb tart
+- Gâteau au yaourt — Yoghurt cake | Yogurt cake
+- Gâteau de riz
+- Gâteau de semoule
+- Millas — Millassou
+- Cruchade
+- Gâteau à la broche
+- Biscuit cuiller — Biscuits à la cuillère | Ladyfingers | Boudoir
+- Petit écolier
+- Gâteau magique
+- Cake aux fruits — Fruit cake
+- Merveilleux
+- Gavottes
+- Croquant aux amandes
+- Cerises jubilé — Cherries jubilee
+- Bananes flambées — Bananas flambé
+- Coupe Danemark
+- Dame blanche
+- Café liégeois
+- Chocolat liégeois
+- Sorbet
+- Granité
+- Parfait
+- Gaufre — Gaufres | French waffle
+- Cronut — Cruffin | Croffle
+- Spéculoos — Biscoff
 
 ### Tier 6: rare jackpots (1)
 
 - Puits d'amour
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Pastry | Cake | Dessert | Bread | France | French | Patisserie | Bakery | Butter — "Which one? The deep wants a name."
 - Strudel | Baklava | Cannoli | Churros | Pavlova | Lamington | Danish | Doughnut — "A fine pastry, but not French."
+- Tiramisu | Brownie | Cupcake | Muffin | Scone | Panna cotta | Black Forest cake — "A fine sweet, but not French."

@@ -6,7 +6,7 @@ Rules: Any word or short phrase of Australian slang or Strine, with its usual sp
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (258 answers)
+## Accepted now (348 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Esky — Eski | Eskies
 - Servo — Service station
 
-### Tier 2: common (40)
+### Tier 2: common (41)
 
 - Ute
 - Bogan
@@ -63,6 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tinny — Tinnie
 - Slab
 - Goon — Goon bag | Goon sack | Goon of fortune
+- Strine
 
 ### Tier 3: known to fans (64)
 
@@ -131,7 +132,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pash
 - Pozzy — Possie
 
-### Tier 4: obscure (145)
+### Tier 4: obscure (234)
 
 - Sav — Savs | Saveloy
 - Choccy
@@ -278,13 +279,103 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Reno — Renos
 - Compo
 - Speccy
+- Jaffle — Jaffles
+- Icy pole — Icy poles
+- Lollies — Lolly
+- Choc top — Choc tops
+- Pav
+- Snot block
+- Spag bol — Spag bog
+- Devon
+- Fritz
+- Polony
+- Cheerios
+- Bubbler
+- Durry — Durries
+- Ciggie — Ciggies
+- Pokies
+- Woolies — Woollies
+- Op shop
+- Salvos
+- Vinnies
+- Scratchie — Scratchies
+- Shoey
+- Eshay — Eshays
+- Exy
+- Down Under
+- Doco — Docco
+- Kindy — Kindie
+- Housie
+- Nasho
+- Cabbie
+- Chalkie
+- Reg Grundies — Grundies
+- Jocks
+- Bingle
+- Prang
+- Stoush
+- Biffo
+- Squiz — Have a squiz
+- Give it a burl
+- Captain Cook — Have a Captain Cook
+- Yonks
+- Corker
+- Piker — Pike out
+- Cooee — Within cooee
+- Jumbuck
+- Billy — Billy can
+- Billy tea
+- Damper
+- Tucker bag
+- Rort — Rorting
+- Lurk
+- Spruik — Spruiker | Spruiking
+- Sparrow's fart
+- Technicolour yawn
+- Bogged
+- Bush bash — Bush bashing
+- Doof doof
+- Bush doof
+- Schoolies
+- Muck-up day
+- Unreal
+- Too easy
+- Knock-off — Knock-off time
+- Bullamakanka
+- The Big Smoke
+- Done like a dinner
+- Up the creek
+- Do a Bradbury — Doing a Bradbury | Pull a Bradbury
+- Torpedo punt
+- Screamer
+- Howzat
+- Backyard cricket
+- Tip and run — Tippity-run
+- Carn — Carn the Blues
+- Up there Cazaly
+- Aussie Aussie Aussie Oi Oi Oi — Oi Oi Oi
+- My oath
+- Rapt — Wrapped
+- Earbash — Ear bashing
+- Yarn — Have a yarn
+- The Lucky Country
+- Bot — On the bot
+- Bazza
+- Gazza
+- Shazza
+- Dazza
+- Johnno
+- Skull — Scull | Sculling | Skulling
+- Nup
+- Mate's rates
 
 ### Tier 6: rare jackpots (1)
 
 - Bonzer — Bonza
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Australia | Aussie | Kangaroo | Koala | Vegemite | Slang — "Which word? The deep wants the slang."
+- Lamington | Pavlova | Tim Tam | Meat pie | Anzac biscuit — "Very Australian, but food, not slang. The deep wants a word."

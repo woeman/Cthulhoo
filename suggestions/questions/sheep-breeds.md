@@ -6,13 +6,13 @@ Rules: Any breed of domestic sheep, for wool, meat or milk, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (191 answers)
+## Accepted now (308 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (1)
 
-- Merino — Merinos | Australian Merino | Saxon Merino | Spanish Merino | Superfine Merino | Merrino
+- Merino — Merinos | Australian Merino | Saxon Merino | Spanish Merino | Superfine Merino | Merrino | Fine wool Merino
 
 ### Tier 2: common (24)
 
@@ -30,9 +30,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wiltshire Horn — Wiltshire
 - Blackface — Scottish Blackface
 - Shetland
-- Leicester — Leicester Longwool
+- Leicester — Leicester Longwool | English Leicester
 - Lincoln — Lincoln Longwool
-- Polwarth
+- Polwarth — Ideal
 - Coopworth
 - Perendale
 - Drysdale
@@ -43,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 3: known to fans (38)
 
-- SAMM — South African Meat Merino
+- SAMM — South African Meat Merino | South African Mutton Merino | Mutton Merino
 - White Suffolk
 - Hampshire — Hampshire Down
 - Shropshire
@@ -61,19 +61,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Faroese
 - Finnsheep — Finn | Finnish Landrace
 - Gotland
-- Rambouillet
+- Rambouillet — Rambouillet Merino | French Merino
 - Navajo-Churro — Churro
 - Katahdin
 - Barbados Blackbelly
-- East Friesian — Friesian milk sheep | East Friesland
+- East Friesian — Friesian milk sheep | East Friesland | Friesian | Ostfriesisches Milchschaf | East Friesian milk sheep
 - Lacaune
 - Assaf
-- Valais Blacknose
+- Valais Blacknose — Swiss Valais Blacknose | Blacknose | Valais Blacknose sheep
 - Racka — Hortobágy Racka
 - Zwartbles
 - Bluefaced Leicester
 - Kerry Hill
-- Clun Forest
+- Clun Forest — Clun
 - Badger Face
 - Lleyn
 - Charollais
@@ -82,7 +82,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rouge de l'Ouest
 - Merinolandschaf
 
-### Tier 4: obscure (127)
+### Tier 4: obscure (242)
 
 - Booroola — Booroola Merino
 - Camden Park Merino — Camden Park
@@ -92,12 +92,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Australian White
 - Wairere
 - Arapawa
-- Babydoll — Babydoll Southdown
+- Babydoll — Babydoll Southdown | Olde English Babydoll | Babydoll sheep
 - Dorset Down
 - Fat-tailed sheep — Fat-tailed | Fat tail
 - Bighorn
-- Mouflon
-- Argali
+- Mouflon — European mouflon | Corsican mouflon
+- Argali — Marco Polo sheep
 - Dall sheep
 - Urial
 - Devon Closewool
@@ -142,7 +142,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Heidschnucke
 - Rhön — Rhoen
 - Coburger Fuchsschaf
-- Bentheimer Landschaf
+- Bentheimer Landschaf — Bentheimer
 - Pomeranian Coarsewool
 - Merinofleischschaf
 - Drenthe Heath
@@ -162,7 +162,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pramenka
 - Karakachan
 - Ruda
-- Chios
+- Chios — Sakiz
 - Karagouniko
 - Sfakia
 - Kivircik
@@ -178,7 +178,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Djallonke
 - West African Dwarf
 - Red Maasai
-- Blackhead Persian
+- Blackhead Persian — Persian | Black-headed Persian
 - Van Rooy
 - Meatmaster
 - Afrino
@@ -211,14 +211,132 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - South Suffolk
 - Poll Wiltshire — Polled Wiltshire
 - Badger Face Welsh Mountain — Torddu | Torwen
+- Galway
+- Beltex
+- Comeback
+- Bond
+- Gromark
+- Zackel
+- Castellana
+- Debouillet
+- Sopravissana
+- Altamurana
+- Fat-rumped — Fat-rumped sheep
+- Tibetan — Tibetan sheep
+- Mongolian — Mongolian sheep
+- Kazakh
+- Altay — Altai
+- Marwari
+- Bannur — Mandya
+- Madras Red
+- Muzaffarnagri
+- Gaddi
+- Magra
+- Malpura
+- Mecheri
+- Coimbatore
+- Jaisalmeri
+- Rampur Bushair
+- Nali
+- Finn Dorset — Finnish Dorset
+- South Wales Mountain
+- Tarasconnaise
+- Préalpes du Sud
+- Mérinos d'Arles — Arles Merino
+- Limousine
+- Causse du Lot
+- Solognote
+- Sarda — Sardinian
+- Massese
+- Gentile di Puglia
+- Delle Langhe
+- Valle del Belice
+- Segureña
+- Ojalada
+- Leineschaf
+- Steinschaf
+- Tiroler Bergschaf
+- Juraschaf
+- Brillenschaf — Carinthian spectacled sheep
+- Swiss White Alpine
+- Engadine
+- Flevolander
+- Schoonebeker
+- Veluwe Heath
+- Ardennais roux — Ardennes Red
+- Dala
+- Steigar
+- Roslag
+- Kainuu Grey
+- Wallachian — Valachian
+- Wrzosówka
+- Karachai
+- Soviet Merino
+- Stavropol
+- Kuibyshev
+- Askanian
+- Daglic
+- Karayaka
+- Imroz
+- Harri
+- Naemi — Naeimi
+- Barki
+- Ossimi
+- Rahmani
+- Afshari
+- Baluchi
+- Ghezel
+- Lori
+- Kurdi
+- Moghani
+- Ronderib Afrikaner
+- Letelle
+- Nguni sheep — Zulu sheep
+- Somali
+- Uda
+- Yankasa
+- Balami
+- Menz
+- Tan sheep
+- Garut
+- Javanese thin-tailed
+- Delaine Merino
+- American Blackbelly
+- California Red
+- Tunis — American Tunis
+- Santa Cruz Island
+- Romeldale
+- CVM — California Variegated Mutant
+- Royal White
+- Morada Nova
+- Santa Inês
+- Pelibuey
+- Criollo
+- Hyfer
+- Coolalee
+- Carpetmaster
+- Pitt Island
+- Campbell Island
+- Hokonui
+- Romdale
+- Halfbred — NZ Halfbred
+- Charmoise
+- Mule — North Country Mule | North of England Mule | Welsh Mule | Scotch Mule | Scotch Half-bred | Bluefaced Leicester cross
+- Barbary sheep — Aoudad
+- Snow sheep
+- Stone sheep — Thinhorn sheep
+- Desert bighorn
 
-### Tier 6: rare jackpots (1)
+### Tier 6: rare jackpots (3)
 
 - Shrek — Shrek the sheep
+- Dolly — Dolly the sheep
+- Chris the sheep
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Sheep | Lamb | Ram | Ewe | Wether | Hogget | Mutton | Wool | Fleece — "Which breed? The deep wants a name."
 - Goat | Goats | Alpaca | Llama | Angora | Cashmere | Mohair — "Woolly, but not a sheep."
+- Black sheep | Baa | Shaun the Sheep | Shaun | Lamb chop — "Every flock has one. The deep wants the breed."

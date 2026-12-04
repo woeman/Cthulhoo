@@ -7,21 +7,21 @@ rules: Any god, goddess, spirit, saint or legendary figure linked to wealth, luc
 1 Plutus | Ploutos
 1 Fortuna | Lady Luck | Lady Fortune | Dame Fortune
 1 Mammon
-1 Lakshmi | Laxmi | Lakshmi Devi | Mahalakshmi | Lakshmee
+1 Lakshmi | Laxmi | Lakshmi Devi | Mahalakshmi | Lakshmee | Sri Lakshmi | Shri Lakshmi | Shree Lakshmi
 1~ Midas | King Midas :: A king cursed with the golden touch rather than a god, but fortune's poster boy. The deep counts it.
 2 Tyche
 2 Mercury | Mercurius
 2 Hermes
 2 Ganesha | Ganesh | Ganapati | Ganpati | Vinayaka | Ganesa
 2 Kubera | Kuber | Kuvera | Vaishravana
-2 Caishen | Cai Shen | Tsai Shen | Tsai Shen Yeh | Choy Sun | God of Wealth | Chinese god of wealth | Zhao Gongming
+2 Caishen | Cai Shen | Tsai Shen | Tsai Shen Yeh | Choy Sun | God of Wealth | Chinese god of wealth | Zhao Gongming | Caishen Ye | God of Fortune
 2 Daikokuten | Daikoku
 2 Ebisu
 2 Benzaiten | Benten
 2 Seven Lucky Gods | Shichifukujin
 2 Fukurokuju
 2 Jurojin
-2 Hotei | Budai | Laughing Buddha
+2 Hotei | Budai | Laughing Buddha | Happy Buddha | Fat Buddha | Lucky Buddha
 2 Bishamonten | Bishamon
 2 Inari
 2~ Maneki-neko | Lucky cat | Beckoning cat | Waving cat | Fortune cat :: A charm rather than a god, but it beckons the money in. The deep waves back.
@@ -35,7 +35,7 @@ rules: Any god, goddess, spirit, saint or legendary figure linked to wealth, luc
 2 Xochiquetzal
 3 Yacatecuhtli
 3 Aje
-3 Oshun
+3 Oshun | Oxum | Ochún
 3 Anansi
 3 Abundantia | Abundance
 3 Ops
@@ -65,4 +65,24 @@ rules: Any god, goddess, spirit, saint or legendary figure linked to wealth, luc
 6 Juno Moneta | Moneta :: A title of Juno whose temple in ancient Rome held the mint. Her name gave us both the word money and the word mint.
 x God | Goddess | Money | Gold | Luck | Wealth | Rich | Fortune | Genie :: Which one? The deep wants a name.
 # Widened 29 Nov 2026
-4+ Ōkuninushi / Okuninushi | Kichijōten / Kichijoten | Ashtalakshmi | Dhana Lakshmi | Annapurna | Tirupati Balaji / Venkateswara / Balaji | Wenchang | Lu Xing | Fu Xing | Shou Xing | Huang Daxian / Wong Tai Sin | Fors Fortuna | Manannán mac Lir / Manannan | Rosmerta | Ek Chuah / Ek Chua | El Tío / El Tio / Tio | Exu / Eshu / Elegua / Eleggua / Legba / Papa Legba | Yemaya / Yemoja | Aje Shaluga | Al-Razzaq | Khidr / Al-Khidr | Gajalakshmi | Santoshi Mata | Shankha Nidhi | Padma Nidhi | Manibhadra | Ofuku / Okame | Saint Cajetan / San Cayetano | Saint Homobonus | Santa Muerte | Jesús Malverde / Malverde | Maximón / San Simón
+4+ Ōkuninushi / Okuninushi | Kichijōten / Kichijoten | Ashtalakshmi | Dhana Lakshmi / Dhan Lakshmi | Annapurna | Tirupati Balaji / Venkateswara / Balaji | Wenchang | Lu Xing | Fu Xing | Shou Xing | Huang Daxian / Wong Tai Sin | Fors Fortuna | Manannán mac Lir / Manannan | Rosmerta | Ek Chuah / Ek Chua | El Tío / El Tio / Tio | Exu / Eshu / Elegua / Eleggua / Legba / Papa Legba | Yemaya / Yemoja | Aje Shaluga | Al-Razzaq | Khidr / Al-Khidr | Gajalakshmi | Santoshi Mata | Shankha Nidhi | Padma Nidhi | Manibhadra | Ofuku / Okame | Saint Cajetan / San Cayetano | Saint Homobonus | Santa Muerte | Jesús Malverde / Malverde | Maximón / San Simón
+# Widened 4 Dec 2026 (N35)
+4+ Guan Yu / Guan Gong / Kwan Kung / Guandi | Fan Li / Tao Zhu Gong | Bi Gan | Liu Hai | Five Gods of Wealth / Wu Lu Caishen | Eopsin | Kamadhenu | Nang Kwak | Jatukham Rammathep | Ong Dia | Than Tai | San Martín Caballero / Saint Martin Caballero | Saint Eligius / St Eligius / Saint Eloi | Saint Dunstan | Agathodaemon / Agathos Daimon | Annona | Cernunnos | Fulla | Andvari | Laima | Dalia | Olokun | Mami Wata | Lasirèn | Fortunatus
+4~ Tanuki :: A shape-shifting raccoon dog whose pot-bellied statues stand outside shops for luck. The deep allows it.
+4~ Daruma :: A good-luck doll you give one eye for a wish and the other when it comes true. The deep allows it.
+4~ Billiken :: A pointy-headed good-luck doll, rubbed on the feet for fortune. The deep allows it.
+4~ Saturn :: Rome kept its treasury in his temple. The deep allows him.
+4+~ Demeter :: Goddess of the harvest, and so of plenty. The deep allows it.
+4~ Croesus :: A king so rich his name became a byword, rather than a god. The deep counts it.
+4~ Mansa Musa :: A king of Mali whose gold crashed prices across Cairo, rather than a god. The deep counts it.
+4~ King Solomon | Solomon :: A king of legendary wealth rather than a god. The deep allows it.
+4~ Rumpelstiltskin :: He spins straw into gold, though the price is steep. The deep allows it.
+4~ Tooth Fairy :: She pays cash for teeth, which is more than most gods do. The deep allows it.
+4~ Scrooge McDuck :: A duck, not a god, though he swims in more gold than any temple holds. The deep allows it.
+4~ Rich Uncle Pennybags | Mr Monopoly :: The top hat of Monopoly rather than a god. The deep passes Go.
+4~ Dick Whittington :: Came to London thinking the streets were paved with gold and became Lord Mayor. The deep allows it.
+4~ Fafnir :: A dwarf turned dragon to sleep on his gold. The deep knows the feeling.
+4~ Sampo :: The magic mill of Finnish legend that ground out grain, salt and gold. The deep allows it.
+x Four-leaf clover | Horseshoe | Rabbit's foot | Lucky penny | Wishbone :: A charm, not a figure. Which god or spirit?
+4~ Buddha :: The laughing, pot-bellied figure rubbed for wealth is Budai, often called the Buddha. The deep allows it.
+x Elon Musk | Jeff Bezos | Warren Buffett | Bill Gates | Gina Rinehart :: Rich, but mortal. The deep wants a god or spirit.

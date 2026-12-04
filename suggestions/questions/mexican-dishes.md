@@ -6,18 +6,18 @@ Rules: Any dish, food, drink or snack from Mexican or Tex-Mex cooking, by its na
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (197 answers)
+## Accepted now (268 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Taco — Tacos | Fish taco | Fish tacos | Soft taco | Hard taco | Crispy taco | Street tacos | Tacos de canasta | Tacos dorados
-- Burrito — Burritos | Breakfast burrito | Bean burrito | Mission burrito | Wet burrito
+- Taco — Tacos | Fish taco | Fish tacos | Soft taco | Hard taco | Crispy taco | Street tacos | Tacos de canasta | Tacos dorados | Tacos de pescado | Baja fish tacos | Tacos de papa | Tacos de cabeza | Tacos de buche | Hard shell taco
+- Burrito — Burritos | Breakfast burrito | Bean burrito | Mission burrito | Wet burrito | Burrito bowl
 - Nachos — Nachos supreme | Loaded nachos
 - Quesadilla — Quesadillas | Quesedilla | Quesadila
 - Guacamole — Guac | Guacamoli | Guacomole | Wacamole
-- Enchilada — Enchiladas | Enchiladas verdes | Enchiladas rojas | Enchiladas suizas | Enmoladas | Entomatadas
+- Enchilada — Enchiladas | Enchiladas verdes | Enchiladas rojas | Enchiladas suizas | Enmoladas | Entomatadas | Enchiladas potosinas | Enchiladas mineras | Enchiladas placeras
 
 ### Tier 2: common (28)
 
@@ -27,7 +27,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tortilla — Tortillas | Corn tortilla | Flour tortilla | Tortilla de maíz | Tortillas de harina
 - Tamales — Tamale | Tamal | Tamalli
 - Chilli con carne — Chili con carne | Chilli | Chile con carne | Texas chili
-- Mole — Mole poblano | Mole negro | Mole verde | Mole rojo | Mole amarillo
+- Mole — Mole poblano | Mole negro | Mole verde | Mole rojo | Mole amarillo | Mole coloradito | Coloradito | Manchamanteles | Mole chichilo
 - Tostada — Tostadas
 - Chimichanga
 - Refried beans — Frijoles refritos | Frijoles | Refritos
@@ -53,7 +53,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 3: known to fans (39)
 
 - Cochinita pibil
-- Menudo
+- Menudo — Pancita | Mondongo
 - Sopa de lima
 - Tortilla soup — Sopa de tortilla
 - Pan dulce — Concha | Conchas
@@ -73,7 +73,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Habanero
 - Poblano
 - Taco salad — Taco bowl
-- Mexican rice — Arroz rojo
+- Mexican rice — Arroz rojo | Spanish rice | Arroz a la mexicana
 - Crema — Sour cream
 - Huitlacoche — Corn smut
 - Chapulines — Grasshoppers
@@ -92,7 +92,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mazapán
 - Tajín
 
-### Tier 4: obscure (123)
+### Tier 4: obscure (194)
 
 - Pozole rojo — Pozole verde | Pozole blanco
 - Menudo rojo
@@ -217,13 +217,85 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Breakfast taco
 - Puffy tacos
 - King Ranch chicken
+- Empanada — Empanadas
+- Adobo — Carne adobada | Adobada
+- Achiote — Recado rojo
+- Frijoles negros — Black beans
+- Calabacitas
+- Rajas — Rajas con crema
+- Chorizo
+- Mixiote
+- Huevos ahogados
+- Bolillo — Bolillos
+- Telera
+- Gelatina — Gelatinas | Mosaic gelatin
+- Jericalla
+- Bionico — Bionicos
+- Licuado — Licuados
+- Tejuino
+- Seven-layer dip
+- Romeritos
+- Ponche — Ponche navideño
+- Siete mares — Caldo de siete mares
+- Tacos gobernador
+- Chicatanas
+- Ahuautle
+- Mole de olla
+- Guajolota
+- Chileatole
+- Molcajete
+- Sincronizada — Sincronizadas
+- Papas con chorizo
+- Picaditas
+- Consomé
+- Caldo de queso
+- Coyotas
+- Gorditas de nata
+- Glorias
+- Obleas
+- Jamoncillo
+- Ate con queso — Ate
+- Natillas
+- Chongos zamoranos
+- Crepas de cajeta
+- Chocoflan — Pastel imposible
+- Carlota de limón — Carlota
+- Pay de limón
+- Fresas con crema
+- Pan de elote
+- Sopa de mariscos
+- Caldo de camarón
+- Discada
+- Valentina
+- Cholula
+- Tapatío
+- Sotol
+- Bacanora
+- Raicilla
+- Serrano
+- Guajillo
+- Pasilla
+- Chile de árbol
+- Cascabel
+- Chiltepín
+- Mulato
+- Ancho chile — Chile ancho
+- Masa — Masa harina
+- Tomatillo — Tomatillos
+- Epazote
+- Nixtamal
+- Queso Oaxaca — Quesillo
+- Queso fresco
+- Cotija
+- Queso Chihuahua
 
 ### Tier 6: rare jackpots (1)
 
 - Escamoles
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Mexico | Mexican food | Tex-Mex | Beans | Rice | Corn | Avocado | Cheese | Sombrero — "Which dish? The deep wants a name."
+- Feijoada | Pupusa | Pupusas | Gallo pinto | Chimichurri | Ropa vieja — "A Latin American dish, but not a Mexican one. The deep has checked the map."

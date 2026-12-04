@@ -7,11 +7,11 @@ rules: Any kind of borrowing, from mortgages to payday loans, by its usual name.
 1 Mortgage | Home loan | Housing loan | Mortgages | House loan | Home mortgage | Mortage | Morgage | Fixed-rate mortgage | Variable-rate mortgage | Owner-occupier loan
 1+ Car loan / Auto finance / Motor finance | Auto loan | Car finance | Vehicle loan | Motor loan | Car lease
 1 Personal loan | Personal loans | Unsecured personal loan
-1 Credit card | Credit cards | Credit card debt | Store card | Charge card
+1 Credit card | Credit cards | Credit card debt | Store card | Charge card | Balance transfer | Balance transfer card | Low-rate credit card
 1+ Student loan / College loan / VET Student Loan | HECS | HELP / HECS-HELP / HECS debt / HELP debt | Student debt | Uni loan | FEE-HELP | Student loans
 1 Overdraft | Bank overdraft | Overdraft facility
-1+ Payday loan / Payday / Payday lender / SACC | Cash advance | Short term loan | Small amount credit contract
-3+ Buy now pay later / Zip Pay / Klarna / Humm | BNPL | Afterpay | Zip | Lay-by / Layby / Lay by / Laybuy | Instalment plan / Installment plan | Hire purchase / HP | Rent to own / Rent-to-own
+1+ Payday loan / Payday / Payday lender / SACC / Cash loan / Quick loan / Instant loan / Fast cash loan / Payday advance | Cash advance | Short term loan | Small amount credit contract
+3+ Buy now pay later / Zip Pay / Klarna / Humm | BNPL | Afterpay / Clearpay | Zip | Lay-by / Layby / Lay by / Laybuy | Instalment plan / Installment plan | Hire purchase / HP | Rent to own / Rent-to-own
 2 Business loan | Commercial loan | Small business loan | Business line of credit | SBA loan
 2 Line of credit | Credit line | Revolving credit | Revolver | Credit facility | Revolving line of credit | Revolving credit facility
 2 Home equity loan | Home equity | HELOC | Home equity line of credit | Equity loan | Redraw | Redraw facility | Equity release | Second mortgage
@@ -28,14 +28,14 @@ rules: Any kind of borrowing, from mortgages to payday loans, by its usual name.
 2 Pawn loan | Pawnshop loan | Pawn | Pawnbroker | Pawning | Hock
 2 Title loan | Car title loan | Logbook loan | Title pawn
 3+~ Loan shark / Loan sharking | Shylock | Moneylender | Usury | Juice loan | Vig | Vigorish :: Illegal lending is still lending. The deep has met the collectors.
-3+~ Bond / Bonds / Government bond / Corporate bond | Debenture / Debentures | Treasury bond / Treasury bill / T-bill | Gilt / Gilts | Junk bond :: A loan to a government or company. The deep accepts the IOU.
+3+~ Bond / Bonds / Government bond / Corporate bond | Debenture / Debentures | Treasury bond / Treasury bill / T-bill / Treasury note / T-note / TIPS | Gilt / Gilts | Junk bond :: A loan to a government or company. The deep accepts the IOU.
 3+ Syndicated loan | Leveraged loan | Term loan | Bullet loan | Balloon loan / Balloon payment | Mezzanine / Mezzanine finance / Mezzanine debt | Bridge financing | Venture debt | Revenue-based financing
-3+ Invoice finance / Invoice factoring / Factoring / Debt factoring / Invoice discounting | Trade finance | Letter of credit | Supply chain finance
+3+ Invoice finance / Invoice factoring / Factoring / Debt factoring / Invoice discounting | Trade finance | Letter of credit / Standby letter of credit | Supply chain finance
 3+ Asset finance | Equipment finance / Equipment loan | Chattel mortgage | Lease / Finance lease / Novated lease / Operating lease / Leasing
 2 Peer-to-peer lending | Peer to peer | P2P lending | P2P | Crowdlending | Crowdfunding loan
 2~ Bank loan | Loan | IOU | Promissory note | Credit :: The deep would like the type, but a loan is a loan.
 2 Green loan | Green mortgage | Solar loan | Sustainability-linked loan | Social loan
-3+ Islamic finance | Murabaha | Ijara | Musharakah / Musharaka | Mudarabah | Sukuk | Islamic mortgage | Halal mortgage
+3+ Islamic finance | Murabaha | Ijara | Musharakah / Musharaka / Diminishing musharakah | Mudarabah | Sukuk | Islamic mortgage / Sharia mortgage / Shariah mortgage | Halal mortgage
 3+ Government loan | Sovereign debt / Sovereign loan | IMF loan / IMF bailout | Bailout / Bailout loan | World Bank loan | Concessional loan | Soft loan | Development loan
 3+ Interbank loan | Overnight loan / Interbank lending | Repo | Repurchase agreement | Reverse repo | Discount window | Call money
 3+ Medical loan | Dental loan | Wedding loan | Holiday loan | Travel loan | Boat loan | Caravan loan | Green car loan | Renovation loan | Personal line of credit
@@ -53,3 +53,9 @@ rules: Any kind of borrowing, from mortgages to payday loans, by its usual name.
 x Interest | Debt | Repayment | Deposit | Bank | Lender | Borrower | Interest rate | Credit score | Collateral | Default :: Part of borrowing, but which kind of loan?
 # Widened 29 Nov 2026
 4+ Leveraged buyout loan / LBO | Debtor finance | Amortising loan / Amortizing loan | Low-deposit loan / Low deposit home loan | 100% mortgage | Jumbo loan | FHA loan | VA loan | USDA loan | Alt-A | Shared appreciation mortgage | Vacant land loan | No interest loan / NILS / No Interest Loan Scheme | Centrelink advance / Advance payment | Life insurance loan / Policy loan | 401(k) loan | SMSF loan / Limited recourse borrowing | Hard money loan | Private money loan | Qard hasan | Call loan | Demand loan | Stock loan / Securities lending | Vendor finance | Seller financing | Owner finance | Credit union loan | Building society mortgage | Secured credit card | On the cuff | Put it on the slate / Slate | Layaway | Parent PLUS loan | Perkins loan | Stafford loan | Income-contingent loan | Gold loan | Zero-interest loan
+# Widened 4 Dec 2026 (N35)
+4+ Doorstep loan / Home credit / Provident loan | Credit builder loan | Openpay | Latitude Pay | Sezzle | Affirm | Pay in 4 / PayPal Pay in 4 | Apple Pay Later | Splitit | Payright | Tawarruq | Istisna | Conventional loan | Graduated payment mortgage | Endowment mortgage | Repayment mortgage | Tracker mortgage | Offset mortgage | Buy-to-let mortgage / Buy to let | Self-build mortgage | Assumable mortgage | Wraparound mortgage | Blanket mortgage | Shared ownership | Federal student loan / Direct loan | Subsidized loan / Subsidised loan | Unsubsidized loan / Unsubsidised loan | Grad PLUS loan | Working capital loan | Merchant cash advance | Startup loan | Trade credit | Inventory financing / Stock finance / Floor plan financing | Covenant-lite / Cov-lite | Commercial paper | Convertible note | Convertible bond | Eurobond | Municipal bond | Savings bond | Green bond | Catastrophe bond / Cat bond | War bond / War bonds / War loan | Zero-coupon bond | Perpetual bond / Consol | Open-end credit | Closed-end credit | Consumer credit | Consumer loan | Funeral loan | Pool loan | Motorcycle loan / Bike loan | Farm loan / Agricultural loan | Crop loan | Joint loan | Tally man | Sub / Sub me
+4+~ Visa | Mastercard | American Express / Amex | Diners Club | Discover card :: A card brand rather than a kind of loan, but it is a credit card. The deep allows it.
+4~ Lend-Lease :: America's wartime lending of ships, planes and food to its allies. The deep allows it.
+x Pell Grant | Grant | Scholarship | Bursary :: Free money, not a loan. That is not the deep's business.
+x Tax credit | Carbon credit | Debit card | Prepaid card | Savings account | Term deposit :: No borrowing there. The deep wants money that has to come back.

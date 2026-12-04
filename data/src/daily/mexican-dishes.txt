@@ -4,19 +4,19 @@ category: food
 flavor: Tortillas, salsa and a squeeze of lime. The deep has a weakness for fish tacos.
 rules: Any dish, food, drink or snack from Mexican or Tex-Mex cooking, by its name.
 ---
-1 Taco | Tacos | Fish taco | Fish tacos | Soft taco | Hard taco | Crispy taco | Street tacos | Tacos de canasta | Tacos dorados
-1 Burrito | Burritos | Breakfast burrito | Bean burrito | Mission burrito | Wet burrito
+1 Taco | Tacos | Fish taco | Fish tacos | Soft taco | Hard taco | Crispy taco | Street tacos | Tacos de canasta | Tacos dorados | Tacos de pescado | Baja fish tacos | Tacos de papa | Tacos de cabeza | Tacos de buche | Hard shell taco
+1 Burrito | Burritos | Breakfast burrito | Bean burrito | Mission burrito | Wet burrito | Burrito bowl
 1 Nachos | Nachos supreme | Loaded nachos
 1 Quesadilla | Quesadillas | Quesedilla | Quesadila
 1 Guacamole | Guac | Guacamoli | Guacomole | Wacamole
-1 Enchilada | Enchiladas | Enchiladas verdes | Enchiladas rojas | Enchiladas suizas | Enmoladas | Entomatadas
+1 Enchilada | Enchiladas | Enchiladas verdes | Enchiladas rojas | Enchiladas suizas | Enmoladas | Entomatadas | Enchiladas potosinas | Enchiladas mineras | Enchiladas placeras
 2 Fajitas | Fajita | Chicken fajitas | Beef fajitas | Fahitas
 2 Salsa | Pico de gallo | Salsa verde | Salsa roja | Salsa fresca | Salsa mexicana | Chunky salsa
 2 Churros | Churro | Churros con chocolate
 2 Tortilla | Tortillas | Corn tortilla | Flour tortilla | Tortilla de maíz | Tortillas de harina
 2 Tamales | Tamale | Tamal | Tamalli
 2 Chilli con carne | Chili con carne | Chilli | Chile con carne | Texas chili
-2 Mole | Mole poblano | Mole negro | Mole verde | Mole rojo | Mole amarillo
+2 Mole | Mole poblano | Mole negro | Mole verde | Mole rojo | Mole amarillo | Mole coloradito | Coloradito | Manchamanteles | Mole chichilo
 2 Tostada | Tostadas
 2 Chimichanga
 2 Refried beans | Frijoles refritos | Frijoles | Refritos
@@ -39,7 +39,7 @@ rules: Any dish, food, drink or snack from Mexican or Tex-Mex cooking, by its na
 2 Chiles rellenos | Chile relleno | Chili relleno
 2 Chiles en nogada
 3 Cochinita pibil
-3 Menudo
+3 Menudo | Pancita | Mondongo
 3 Sopa de lima
 3 Tortilla soup | Sopa de tortilla
 3 Pan dulce | Concha | Conchas
@@ -52,7 +52,7 @@ rules: Any dish, food, drink or snack from Mexican or Tex-Mex cooking, by its na
 3+~ Corona / Corona beer / Mexican beer / Dos Equis / Modelo / Pacifico | Michelada :: A drink. The deep allows it.
 3+~ Jalapeño / Jalapeno / Jalapeño poppers | Chipotle / Chipotles en adobo | Habanero | Poblano :: A chilli rather than a dish. The deep allows it.
 3 Taco salad | Taco bowl
-3 Mexican rice | Arroz rojo
+3 Mexican rice | Arroz rojo | Spanish rice | Arroz a la mexicana
 3 Crema | Sour cream
 3 Huitlacoche | Corn smut
 3 Chapulines | Grasshoppers
@@ -74,3 +74,11 @@ rules: Any dish, food, drink or snack from Mexican or Tex-Mex cooking, by its na
 x Mexico | Mexican food | Tex-Mex | Beans | Rice | Corn | Avocado | Cheese | Sombrero :: Which dish? The deep wants a name.
 # Widened 29 Nov 2026
 4+ Pozole rojo / Pozole verde / Pozole blanco | Menudo rojo | Caldo de res | Caldo de pollo | Caldo tlalpeño | Sopa de fideo / Fideo | Sopa azteca | Albóndigas / Albondigas / Sopa de albóndigas | Frijoles charros / Charro beans | Frijoles de la olla | Frijoles borrachos | Chilorio | Carne en su jugo | Puerco en salsa verde / Chile verde | Chile colorado | Tacos de lengua / Lengua | Tacos de tripa / Tripas | Suadero | Barbacoa de borrego | Cecina | Arrachera | Tampiqueña / Carne a la tampiqueña | Milanesa | Pollo asado | Pollo con mole | Pollo pibil | Poc chuc | Panuchos | Salbutes | Papadzules | Relleno negro | Sikil pak | Brazo de reina | Huevos motuleños | Huevos divorciados | Huevos a la mexicana | Migas | Chorizo con huevo | Machacado con huevo | Tacos de guisado | Tacos árabes | Gringas | Volcanes | Alambre | Campechanos | Mulitas | Vampiros | Quesatacos | Tlacoyos | Huaraches | Memelas | Garnachas | Chalupas | Molotes | Enfrijoladas | Chilaquiles verdes / Chilaquiles rojos | Tetelas | Zacahuil | Pescado a la talla | Pescado zarandeado / Zarandeado | Coctel de pulpo | Vuelve a la vida | Callo de hacha | Aguachile verde | Camarones al mojo de ajo / Mojo de ajo | Huachinango a la veracruzana / Pescado a la veracruzana | Tikin xic | Langosta Puerto Nuevo | Pipián / Pipian | Salsa macha | Salsa borracha | Salsa taquera | Mango con chile | Fruta con chile | Pepino con chile | Raspados / Raspado | Paletas / Paleta | Mangonada / Chamoyada | Chamoy | Tostilocos | Dorilocos | Duros / Chicharrones de harina | Chicharrón / Chicharron | Cueritos | Tamales oaxaqueños | Tamales de rajas | Uchepos | Corundas | Atole de chocolate | Café de olla | Tejate | Tepache | Pulque | Agua de jamaica / Jamaica | Agua de tamarindo / Tamarindo | Chocolate caliente / Mexican hot chocolate | Rompope | Sangrita | Cantarito | Polvorones / Mexican wedding cookies | Marranitos / Puerquitos | Empanadas de calabaza | Buñuelos / Bunuelos | Sopapillas / Sopaipillas | Capirotada | Cajeta | Alegrías / Alegria | Cocadas | Dulce de calabaza / Calabaza en tacha | Pay de queso | Nopales / Nopalitos / Ensalada de nopales | Flor de calabaza / Squash blossom | Gusanos de maguey | Chinicuiles | Jumiles | Tortas de camarón | Bacalao a la vizcaína | Pavo en mole | Tamales de Navidad | Frito pie / Walking taco | Breakfast taco | Puffy tacos | King Ranch chicken
+# Widened 4 Dec 2026 (N35)
+4+ Empanada / Empanadas | Adobo / Carne adobada / Adobada | Achiote / Recado rojo | Frijoles negros / Black beans | Calabacitas | Rajas / Rajas con crema | Chorizo | Mixiote | Huevos ahogados | Bolillo / Bolillos | Telera | Gelatina / Gelatinas / Mosaic gelatin | Jericalla | Bionico / Bionicos | Licuado / Licuados | Tejuino | Seven-layer dip / 7-layer dip | Romeritos | Ponche / Ponche navideño | Siete mares / Caldo de siete mares | Tacos gobernador | Chicatanas | Ahuautle | Mole de olla | Guajolota | Chileatole | Molcajete | Sincronizada / Sincronizadas | Papas con chorizo | Picaditas | Consomé | Caldo de queso | Coyotas | Gorditas de nata | Glorias | Obleas | Jamoncillo | Ate con queso / Ate | Natillas | Chongos zamoranos | Crepas de cajeta | Chocoflan / Pastel imposible | Carlota de limón / Carlota | Pay de limón | Fresas con crema | Pan de elote | Sopa de mariscos | Caldo de camarón | Discada
+4+~ Valentina | Cholula | Tapatío :: A bottled hot sauce rather than a dish, but no table in Mexico is without one. The deep allows it.
+4+~ Sotol | Bacanora | Raicilla :: A Mexican spirit rather than a dish. The deep pours one anyway.
+4+~ Serrano | Guajillo | Pasilla | Chile de árbol | Cascabel | Chiltepín | Mulato | Ancho chile / Chile ancho :: A chilli rather than a dish, but no dish here gets far without one. The deep allows it.
+4+~ Masa / Masa harina | Tomatillo / Tomatillos | Epazote | Nixtamal :: An ingredient rather than a dish, but the kitchen starts with it. The deep allows it.
+4+~ Queso Oaxaca / Quesillo | Queso fresco | Cotija | Queso Chihuahua :: A Mexican cheese rather than a dish, but it finishes half the dishes here. The deep allows it.
+x Feijoada | Pupusa | Pupusas | Gallo pinto | Chimichurri | Ropa vieja :: A Latin American dish, but not a Mexican one. The deep has checked the map.

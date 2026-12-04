@@ -1454,6 +1454,488 @@
   {
    "answer": "Speccy",
    "tier": 4
+  },
+  {
+   "answer": "Jaffle",
+   "tier": 4,
+   "aliases": [
+    "Jaffles"
+   ]
+  },
+  {
+   "answer": "Icy pole",
+   "tier": 4,
+   "aliases": [
+    "Icy poles"
+   ]
+  },
+  {
+   "answer": "Lollies",
+   "tier": 4,
+   "aliases": [
+    "Lolly"
+   ]
+  },
+  {
+   "answer": "Choc top",
+   "tier": 4,
+   "aliases": [
+    "Choc tops"
+   ]
+  },
+  {
+   "answer": "Pav",
+   "tier": 4
+  },
+  {
+   "answer": "Snot block",
+   "tier": 4
+  },
+  {
+   "answer": "Spag bol",
+   "tier": 4,
+   "aliases": [
+    "Spag bog"
+   ]
+  },
+  {
+   "answer": "Devon",
+   "tier": 4
+  },
+  {
+   "answer": "Fritz",
+   "tier": 4
+  },
+  {
+   "answer": "Polony",
+   "tier": 4
+  },
+  {
+   "answer": "Cheerios",
+   "tier": 4
+  },
+  {
+   "answer": "Bubbler",
+   "tier": 4
+  },
+  {
+   "answer": "Durry",
+   "tier": 4,
+   "aliases": [
+    "Durries"
+   ]
+  },
+  {
+   "answer": "Ciggie",
+   "tier": 4,
+   "aliases": [
+    "Ciggies"
+   ]
+  },
+  {
+   "answer": "Pokies",
+   "tier": 4
+  },
+  {
+   "answer": "Woolies",
+   "tier": 4,
+   "aliases": [
+    "Woollies"
+   ]
+  },
+  {
+   "answer": "Op shop",
+   "tier": 4
+  },
+  {
+   "answer": "Salvos",
+   "tier": 4
+  },
+  {
+   "answer": "Vinnies",
+   "tier": 4
+  },
+  {
+   "answer": "Scratchie",
+   "tier": 4,
+   "aliases": [
+    "Scratchies"
+   ]
+  },
+  {
+   "answer": "Shoey",
+   "tier": 4
+  },
+  {
+   "answer": "Eshay",
+   "tier": 4,
+   "aliases": [
+    "Eshays"
+   ]
+  },
+  {
+   "answer": "Exy",
+   "tier": 4
+  },
+  {
+   "answer": "Down Under",
+   "tier": 4
+  },
+  {
+   "answer": "Doco",
+   "tier": 4,
+   "aliases": [
+    "Docco"
+   ]
+  },
+  {
+   "answer": "Kindy",
+   "tier": 4,
+   "aliases": [
+    "Kindie"
+   ]
+  },
+  {
+   "answer": "Housie",
+   "tier": 4
+  },
+  {
+   "answer": "Nasho",
+   "tier": 4
+  },
+  {
+   "answer": "Cabbie",
+   "tier": 4
+  },
+  {
+   "answer": "Chalkie",
+   "tier": 4
+  },
+  {
+   "answer": "Reg Grundies",
+   "tier": 4,
+   "aliases": [
+    "Grundies"
+   ]
+  },
+  {
+   "answer": "Jocks",
+   "tier": 4
+  },
+  {
+   "answer": "Bingle",
+   "tier": 4
+  },
+  {
+   "answer": "Prang",
+   "tier": 4
+  },
+  {
+   "answer": "Stoush",
+   "tier": 4
+  },
+  {
+   "answer": "Biffo",
+   "tier": 4
+  },
+  {
+   "answer": "Squiz",
+   "tier": 4,
+   "aliases": [
+    "Have a squiz"
+   ]
+  },
+  {
+   "answer": "Give it a burl",
+   "tier": 4
+  },
+  {
+   "answer": "Captain Cook",
+   "tier": 4,
+   "aliases": [
+    "Have a Captain Cook"
+   ]
+  },
+  {
+   "answer": "Yonks",
+   "tier": 4
+  },
+  {
+   "answer": "Corker",
+   "tier": 4
+  },
+  {
+   "answer": "Piker",
+   "tier": 4,
+   "aliases": [
+    "Pike out"
+   ]
+  },
+  {
+   "answer": "Cooee",
+   "tier": 4,
+   "aliases": [
+    "Within cooee"
+   ]
+  },
+  {
+   "answer": "Jumbuck",
+   "tier": 4
+  },
+  {
+   "answer": "Billy",
+   "tier": 4,
+   "aliases": [
+    "Billy can"
+   ]
+  },
+  {
+   "answer": "Billy tea",
+   "tier": 4
+  },
+  {
+   "answer": "Damper",
+   "tier": 4
+  },
+  {
+   "answer": "Tucker bag",
+   "tier": 4
+  },
+  {
+   "answer": "Rort",
+   "tier": 4,
+   "aliases": [
+    "Rorting"
+   ]
+  },
+  {
+   "answer": "Lurk",
+   "tier": 4
+  },
+  {
+   "answer": "Spruik",
+   "tier": 4,
+   "aliases": [
+    "Spruiker",
+    "Spruiking"
+   ]
+  },
+  {
+   "answer": "Sparrow's fart",
+   "tier": 4
+  },
+  {
+   "answer": "Technicolour yawn",
+   "tier": 4
+  },
+  {
+   "answer": "Bogged",
+   "tier": 4
+  },
+  {
+   "answer": "Bush bash",
+   "tier": 4,
+   "aliases": [
+    "Bush bashing"
+   ]
+  },
+  {
+   "answer": "Doof doof",
+   "tier": 4
+  },
+  {
+   "answer": "Bush doof",
+   "tier": 4
+  },
+  {
+   "answer": "Schoolies",
+   "tier": 4
+  },
+  {
+   "answer": "Muck-up day",
+   "tier": 4
+  },
+  {
+   "answer": "Unreal",
+   "tier": 4
+  },
+  {
+   "answer": "Too easy",
+   "tier": 4
+  },
+  {
+   "answer": "Knock-off",
+   "tier": 4,
+   "aliases": [
+    "Knock-off time"
+   ]
+  },
+  {
+   "answer": "Bullamakanka",
+   "tier": 4
+  },
+  {
+   "answer": "The Big Smoke",
+   "tier": 4
+  },
+  {
+   "answer": "Done like a dinner",
+   "tier": 4
+  },
+  {
+   "answer": "Up the creek",
+   "tier": 4
+  },
+  {
+   "answer": "Do a Bradbury",
+   "tier": 4,
+   "aliases": [
+    "Doing a Bradbury",
+    "Pull a Bradbury"
+   ]
+  },
+  {
+   "answer": "Torpedo punt",
+   "tier": 4
+  },
+  {
+   "answer": "Screamer",
+   "tier": 4
+  },
+  {
+   "answer": "Howzat",
+   "tier": 4
+  },
+  {
+   "answer": "Backyard cricket",
+   "tier": 4
+  },
+  {
+   "answer": "Tip and run",
+   "tier": 4,
+   "aliases": [
+    "Tippity-run"
+   ]
+  },
+  {
+   "answer": "Carn",
+   "tier": 4,
+   "aliases": [
+    "Carn the Blues"
+   ]
+  },
+  {
+   "answer": "Up there Cazaly",
+   "tier": 4
+  },
+  {
+   "answer": "Aussie Aussie Aussie Oi Oi Oi",
+   "tier": 4,
+   "aliases": [
+    "Oi Oi Oi"
+   ]
+  },
+  {
+   "answer": "My oath",
+   "tier": 4
+  },
+  {
+   "answer": "Rapt",
+   "tier": 4,
+   "aliases": [
+    "Wrapped"
+   ]
+  },
+  {
+   "answer": "Earbash",
+   "tier": 4,
+   "aliases": [
+    "Ear bashing"
+   ]
+  },
+  {
+   "answer": "Yarn",
+   "tier": 4,
+   "aliases": [
+    "Have a yarn"
+   ]
+  },
+  {
+   "answer": "The Lucky Country",
+   "tier": 4
+  },
+  {
+   "answer": "Bot",
+   "tier": 4,
+   "aliases": [
+    "On the bot"
+   ]
+  },
+  {
+   "answer": "Strine",
+   "tier": 2
+  },
+  {
+   "answer": "Bazza",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A nickname rather than a word, but nothing sounds more Australian. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Gazza",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A nickname rather than a word, but nothing sounds more Australian. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Shazza",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A nickname rather than a word, but nothing sounds more Australian. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Dazza",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A nickname rather than a word, but nothing sounds more Australian. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Johnno",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A nickname rather than a word, but nothing sounds more Australian. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Skull",
+   "tier": 4,
+   "aliases": [
+    "Scull",
+    "Sculling",
+    "Skulling"
+   ]
+  },
+  {
+   "answer": "Nup",
+   "tier": 4
+  },
+  {
+   "answer": "Mate's rates",
+   "tier": 4
   }
  ],
  "traps": [
@@ -1467,6 +1949,16 @@
     "Slang"
    ],
    "reason": "Which word? The deep wants the slang."
+  },
+  {
+   "answer": "Lamington",
+   "aliases": [
+    "Pavlova",
+    "Tim Tam",
+    "Meat pie",
+    "Anzac biscuit"
+   ],
+   "reason": "Very Australian, but food, not slang. The deep wants a word."
   }
  ],
  "section": "Our region"

@@ -31,7 +31,10 @@
     "Laxmi",
     "Lakshmi Devi",
     "Mahalakshmi",
-    "Lakshmee"
+    "Lakshmee",
+    "Sri Lakshmi",
+    "Shri Lakshmi",
+    "Shree Lakshmi"
    ],
    "tier": 1
   },
@@ -90,7 +93,9 @@
     "Choy Sun",
     "God of Wealth",
     "Chinese god of wealth",
-    "Zhao Gongming"
+    "Zhao Gongming",
+    "Caishen Ye",
+    "God of Fortune"
    ],
    "tier": 2
   },
@@ -131,7 +136,10 @@
    "answer": "Hotei",
    "aliases": [
     "Budai",
-    "Laughing Buddha"
+    "Laughing Buddha",
+    "Happy Buddha",
+    "Fat Buddha",
+    "Lucky Buddha"
    ],
    "tier": 2
   },
@@ -223,6 +231,10 @@
   },
   {
    "answer": "Oshun",
+   "aliases": [
+    "Oxum",
+    "Ochún"
+   ],
    "tier": 3
   },
   {
@@ -434,7 +446,10 @@
   },
   {
    "answer": "Dhana Lakshmi",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Dhan Lakshmi"
+   ]
   },
   {
    "answer": "Annapurna",
@@ -588,6 +603,277 @@
    "aliases": [
     "San Simón"
    ]
+  },
+  {
+   "answer": "Guan Yu",
+   "tier": 4,
+   "aliases": [
+    "Guan Gong",
+    "Kwan Kung",
+    "Guandi"
+   ]
+  },
+  {
+   "answer": "Fan Li",
+   "tier": 4,
+   "aliases": [
+    "Tao Zhu Gong"
+   ]
+  },
+  {
+   "answer": "Bi Gan",
+   "tier": 4
+  },
+  {
+   "answer": "Liu Hai",
+   "tier": 4
+  },
+  {
+   "answer": "Five Gods of Wealth",
+   "tier": 4,
+   "aliases": [
+    "Wu Lu Caishen"
+   ]
+  },
+  {
+   "answer": "Eopsin",
+   "tier": 4
+  },
+  {
+   "answer": "Kamadhenu",
+   "tier": 4
+  },
+  {
+   "answer": "Nang Kwak",
+   "tier": 4
+  },
+  {
+   "answer": "Jatukham Rammathep",
+   "tier": 4
+  },
+  {
+   "answer": "Ong Dia",
+   "tier": 4
+  },
+  {
+   "answer": "Than Tai",
+   "tier": 4
+  },
+  {
+   "answer": "San Martín Caballero",
+   "tier": 4,
+   "aliases": [
+    "Saint Martin Caballero"
+   ]
+  },
+  {
+   "answer": "Saint Eligius",
+   "tier": 4,
+   "aliases": [
+    "St Eligius",
+    "Saint Eloi"
+   ]
+  },
+  {
+   "answer": "Saint Dunstan",
+   "tier": 4
+  },
+  {
+   "answer": "Agathodaemon",
+   "tier": 4,
+   "aliases": [
+    "Agathos Daimon"
+   ]
+  },
+  {
+   "answer": "Annona",
+   "tier": 4
+  },
+  {
+   "answer": "Cernunnos",
+   "tier": 4
+  },
+  {
+   "answer": "Fulla",
+   "tier": 4
+  },
+  {
+   "answer": "Andvari",
+   "tier": 4
+  },
+  {
+   "answer": "Laima",
+   "tier": 4
+  },
+  {
+   "answer": "Dalia",
+   "tier": 4
+  },
+  {
+   "answer": "Olokun",
+   "tier": 4
+  },
+  {
+   "answer": "Mami Wata",
+   "tier": 4
+  },
+  {
+   "answer": "Lasirèn",
+   "tier": 4
+  },
+  {
+   "answer": "Fortunatus",
+   "tier": 4
+  },
+  {
+   "answer": "Tanuki",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A shape-shifting raccoon dog whose pot-bellied statues stand outside shops for luck. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Daruma",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A good-luck doll you give one eye for a wish and the other when it comes true. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Billiken",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A pointy-headed good-luck doll, rubbed on the feet for fortune. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Saturn",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Rome kept its treasury in his temple. The deep allows him."
+    }
+   ]
+  },
+  {
+   "answer": "Demeter",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Goddess of the harvest, and so of plenty. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Croesus",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A king so rich his name became a byword, rather than a god. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Mansa Musa",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A king of Mali whose gold crashed prices across Cairo, rather than a god. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "King Solomon",
+   "aliases": [
+    "Solomon"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A king of legendary wealth rather than a god. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Rumpelstiltskin",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "He spins straw into gold, though the price is steep. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Tooth Fairy",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "She pays cash for teeth, which is more than most gods do. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Scrooge McDuck",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A duck, not a god, though he swims in more gold than any temple holds. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Rich Uncle Pennybags",
+   "aliases": [
+    "Mr Monopoly"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The top hat of Monopoly rather than a god. The deep passes Go."
+    }
+   ]
+  },
+  {
+   "answer": "Dick Whittington",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Came to London thinking the streets were paved with gold and became Lord Mayor. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Fafnir",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A dwarf turned dragon to sleep on his gold. The deep knows the feeling."
+    }
+   ]
+  },
+  {
+   "answer": "Sampo",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The magic mill of Finnish legend that ground out grain, salt and gold. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Buddha",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "The laughing, pot-bellied figure rubbed for wealth is Budai, often called the Buddha. The deep allows it."
+    }
+   ]
   }
  ],
  "traps": [
@@ -604,6 +890,26 @@
     "Genie"
    ],
    "reason": "Which one? The deep wants a name."
+  },
+  {
+   "answer": "Four-leaf clover",
+   "aliases": [
+    "Horseshoe",
+    "Rabbit's foot",
+    "Lucky penny",
+    "Wishbone"
+   ],
+   "reason": "A charm, not a figure. Which god or spirit?"
+  },
+  {
+   "answer": "Elon Musk",
+   "aliases": [
+    "Jeff Bezos",
+    "Warren Buffett",
+    "Bill Gates",
+    "Gina Rinehart"
+   ],
+   "reason": "Rich, but mortal. The deep wants a god or spirit."
   }
  ],
  "section": "Money in culture"

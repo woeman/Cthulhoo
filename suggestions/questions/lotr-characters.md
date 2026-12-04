@@ -6,33 +6,33 @@ Rules: Any person, creature or named being from Tolkien's The Hobbit, The Lord o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (174 answers)
+## Accepted now (280 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (9)
 
-- Frodo — Frodo Baggins | Mr Frodo | Frodo Bagins | Frodo Baggings
-- Gandalf — Gandalf the Grey | Gandalf the White | Mithrandir | Gandolf | Grey Pilgrim | Olórin | Gandalph
+- Frodo — Frodo Baggins | Mr Frodo | Frodo Bagins | Frodo Baggings | Mr Underhill | Underhill | Ring-bearer
+- Gandalf — Gandalf the Grey | Gandalf the White | Mithrandir | Gandolf | Grey Pilgrim | Olórin | Gandalph | Tharkûn | Incánus | Stormcrow | Greyhame | Gandalf Stormcrow
 - Bilbo — Bilbo Baggins | Bilbo Bagins | Mr Baggins
-- Aragorn — Strider | Elessar | King Elessar | Aragorn son of Arathorn | Estel | Aragon | Arragorn
+- Aragorn — Strider | Elessar | King Elessar | Aragorn son of Arathorn | Estel | Aragon | Arragorn | Thorongil | Wingfoot | Longshanks
 - Legolas — Legolas Greenleaf | Leggolas | Legalos
 - Gimli
-- Gollum — Sméagol | Golum
+- Gollum — Sméagol | Golum | Stinker | Slinker | Trahald
 - Sam — Samwise | Samwise Gamgee | Sam Gamgee | Samwise the Brave | Samwise Gamjee
 - Sauron — The Dark Lord | Eye of Sauron | The Eye | Dark Lord Sauron | Annatar | The Necromancer | Sauron the Deceiver | Gorthaur
 
 ### Tier 2: common (38)
 
 - Merry — Meriadoc Brandybuck | Meriadoc | Merry Brandybuck
-- Pippin — Peregrin Took | Peregrin | Pippin Took
+- Pippin — Peregrin Took | Peregrin | Pippin Took | Ernil i Pheriannath
 - Boromir
 - Faramir
-- Saruman — Saruman the White | Sharkey | Curunír | Saruman of Many Colours
-- Galadriel — Lady Galadriel | Lady of Lothlórien | Lady of Lorien
-- Arwen — Arwen Undómiel | Evenstar
+- Saruman — Saruman the White | Sharkey | Curunír | Saruman of Many Colours | Curumo | Sharkû
+- Galadriel — Lady Galadriel | Lady of Lothlórien | Lady of Lorien | Artanis | Altáriel | Lady of the Golden Wood
+- Arwen — Arwen Undómiel | Evenstar | Undómiel
 - Elrond
-- Éowyn — Shieldmaiden of Rohan | Lady Eowyn
+- Éowyn — Shieldmaiden of Rohan | Lady Eowyn | Dernhelm
 - Éomer
 - Théoden — King Théoden
 - Smaug
@@ -43,12 +43,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Witch-king — Witch-king of Angmar | Lord of the Nazgûl
 - Nazgûl — Ringwraiths | Black Riders
 - Tom Bombadil — Bombadil | Iarwain Ben-adar
-- Radagast — Radagast the Brown
+- Radagast — Radagast the Brown | Aiwendil
 - Bard — Bard the Bowman
 - Shelob
 - Balrog — Durin's Bane | Balrog of Moria
 - Beorn
-- Thranduil
+- Thranduil — Elvenking
 - Kíli — Fíli
 - Balin — Dwalin
 - Bofur — Bifur | Bombur
@@ -72,7 +72,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gaffer — Hamfast Gamgee
 - Shadowfax
 - Bill the Pony — Bill
-- Gwaihir — Windlord | The Eagles | Great Eagles
+- Gwaihir — Windlord | The Eagles | Great Eagles | Lord of the Eagles
 - Quickbeam — Bregalad
 - Goldberry
 - Old Man Willow
@@ -101,7 +101,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Morgoth — Melkor
 - Eru — Ilúvatar
 
-### Tier 4: obscure (91)
+### Tier 4: obscure (197)
 
 - Durin — Durin the Deathless
 - Khamûl
@@ -194,15 +194,123 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - King of the Dead
 - Fundin
 - Éothain
+- Celebrían
+- Ecthelion
+- Mardil
+- Húrin of the Keys
+- Ingold
+- Forlong
+- Angbor
+- Hirluin
+- Gildor Inglorion — Gildor
+- Rúmil
+- Orophin
+- Amroth
+- Nimrodel
+- Fingon
+- Maedhros
+- Curufin
+- Caranthir
+- Amrod
+- Amras
+- Húrin
+- Morwen
+- Niënor
+- Beleg
+- Gwindor
+- Finwë
+- Míriel
+- Ingwë
+- Olwë
+- Dior
+- Irmo
+- Vairë
+- Nessa
+- Uinen
+- Eönwë
+- Ilmarë
+- Tilion
+- Alatar
+- Pallando
+- Blue Wizards — Ithryn Luin
+- Thuringwethil
+- Scatha
+- Náin
+- Thorin Stonehelm
+- Frár
+- Farin
+- Girion
+- Golfimbul
+- Snaga
+- Radbug
+- Muzgash
+- Lagduf
+- Mauhúr
+- Yazneg
+- Narzug
+- Fimbul
+- Sharku the warg rider
+- Stybba
+- Felaróf
+- Déorwine
+- Guthláf
+- Dúnhere
+- Fastred
+- Ceorl
+- Léod
+- Ohtar
+- Valandil
+- Tar-Míriel
+- Amandil
+- Daisy Gamgee
+- Marigold Gamgee
+- Hamfast
+- Frodo Gardner
+- Saradoc Brandybuck — Saradoc
+- Esmeralda Took
+- Paladin Took
+- Pearl Took
+- Pimpernel Took
+- Pervinca Took
+- Diamond of Long Cleeve
+- Estella Bolger
+- Jolly Cotton
+- Lily Cotton
+- Nob
+- Bob
+- Dora Baggins
+- Angelica Baggins
+- Milo Burrows
+- Mungo Baggins
+- Gorbadoc Brandybuck
+- Rory Brandybuck
+- Wulf
+- Freca
+- Halbrand
+- Adar
+- Arondir
+- Bronwyn
+- Nori Brandyfoot
+- Poppy Proudfellow
+- Disa
+- Kemen
+- Eärien
+- The Stranger
+- Sadoc Burrows
+- Largo Brandyfoot
+- Elanor — Elanor the Fair
+- Eldarion
 
 ### Tier 6: rare jackpots (1)
 
 - Fatty Lumpkin
 
-## Refused on purpose (3)
+## Refused on purpose (5)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Hobbit | Hobbits | Elf | Elves | Dwarf | Dwarves | Wizard | Orc | Orcs | Uruk-hai | Ent | Ents | Troll | Ring | The One Ring — "A kind of creature or a thing, not a named character."
 - Tolkien | J.R.R. Tolkien | Peter Jackson | Elijah Wood | Ian McKellen | Viggo Mortensen — "A writer, director or actor, not a character. Who did they make?"
 - Dumbledore | Harry Potter | Merlin | Aslan | Voldemort — "A fine wizard or beast, but from another story."
+- Orlando Bloom | Sean Astin | Sean Bean | Cate Blanchett | Christopher Lee | Andy Serkis | Martin Freeman | Richard Armitage | Benedict Cumberbatch | Hugo Weaving | Liv Tyler | Miranda Otto | Karl Urban | Bernard Hill | Billy Boyd | Dominic Monaghan | John Rhys-Davies | Evangeline Lilly | Lee Pace | Howard Shore — "A writer, director or actor, not a character. Who did they make?"
+- Geralt | Jon Snow | Daenerys | Obi-Wan Kenobi | Luke Skywalker | Darth Vader | Rand al'Thor | Drizzt | Conan — "A fine hero or villain, but from another story."

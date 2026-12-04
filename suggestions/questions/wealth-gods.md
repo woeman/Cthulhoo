@@ -6,7 +6,7 @@ Rules: Any god, goddess, spirit, saint or legendary figure linked to wealth, luc
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (92 answers)
+## Accepted now (133 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plutus — Ploutos
 - Fortuna — Lady Luck | Lady Fortune | Dame Fortune
 - Mammon
-- Lakshmi — Laxmi | Lakshmi Devi | Mahalakshmi | Lakshmee
+- Lakshmi — Laxmi | Lakshmi Devi | Mahalakshmi | Lakshmee | Sri Lakshmi | Shri Lakshmi | Shree Lakshmi
 - Midas — King Midas
 
 ### Tier 2: common (24)
@@ -25,14 +25,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hermes
 - Ganesha — Ganesh | Ganapati | Ganpati | Vinayaka | Ganesa
 - Kubera — Kuber | Kuvera | Vaishravana
-- Caishen — Tsai Shen | Tsai Shen Yeh | Choy Sun | God of Wealth | Chinese god of wealth | Zhao Gongming
+- Caishen — Tsai Shen | Tsai Shen Yeh | Choy Sun | God of Wealth | Chinese god of wealth | Zhao Gongming | Caishen Ye | God of Fortune
 - Daikokuten — Daikoku
 - Ebisu
 - Benzaiten — Benten
 - Seven Lucky Gods — Shichifukujin
 - Fukurokuju
 - Jurojin
-- Hotei — Budai | Laughing Buddha
+- Hotei — Budai | Laughing Buddha | Happy Buddha | Fat Buddha | Lucky Buddha
 - Bishamonten — Bishamon
 - Inari
 - Maneki-neko — Lucky cat | Beckoning cat | Waving cat | Fortune cat
@@ -49,7 +49,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Yacatecuhtli
 - Aje
-- Oshun
+- Oshun — Oxum | Ochún
 - Anansi
 - Abundantia — Abundance
 - Ops
@@ -78,12 +78,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Felicitas
 - Bonus Eventus
 
-### Tier 4: obscure (32)
+### Tier 4: obscure (73)
 
 - Ōkuninushi
 - Kichijōten
 - Ashtalakshmi
-- Dhana Lakshmi
+- Dhana Lakshmi — Dhan Lakshmi
 - Annapurna
 - Tirupati Balaji — Venkateswara | Balaji
 - Wenchang
@@ -112,13 +112,56 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Santa Muerte
 - Jesús Malverde — Malverde
 - Maximón — San Simón
+- Guan Yu — Guan Gong | Kwan Kung | Guandi
+- Fan Li — Tao Zhu Gong
+- Bi Gan
+- Liu Hai
+- Five Gods of Wealth — Wu Lu Caishen
+- Eopsin
+- Kamadhenu
+- Nang Kwak
+- Jatukham Rammathep
+- Ong Dia
+- Than Tai
+- San Martín Caballero — Saint Martin Caballero
+- Saint Eligius — St Eligius | Saint Eloi
+- Saint Dunstan
+- Agathodaemon — Agathos Daimon
+- Annona
+- Cernunnos
+- Fulla
+- Andvari
+- Laima
+- Dalia
+- Olokun
+- Mami Wata
+- Lasirèn
+- Fortunatus
+- Tanuki
+- Daruma
+- Billiken
+- Saturn
+- Demeter
+- Croesus
+- Mansa Musa
+- King Solomon — Solomon
+- Rumpelstiltskin
+- Tooth Fairy
+- Scrooge McDuck
+- Rich Uncle Pennybags — Mr Monopoly
+- Dick Whittington
+- Fafnir
+- Sampo
+- Buddha
 
 ### Tier 6: rare jackpots (1)
 
 - Juno Moneta — Moneta
 
-## Refused on purpose (1)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - God | Goddess | Money | Gold | Luck | Wealth | Rich | Fortune | Genie — "Which one? The deep wants a name."
+- Four-leaf clover | Horseshoe | Rabbit's foot | Lucky penny | Wishbone — "A charm, not a figure. Which god or spirit?"
+- Elon Musk | Jeff Bezos | Warren Buffett | Bill Gates | Gina Rinehart — "Rich, but mortal. The deep wants a god or spirit."

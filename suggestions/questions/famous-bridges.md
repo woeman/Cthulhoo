@@ -6,7 +6,7 @@ Rules: Any notable bridge in the world, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (361 answers)
+## Accepted now (544 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -117,7 +117,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hawkesbury River Bridge
 - Batman Bridge
 
-### Tier 4: obscure (262)
+### Tier 4: obscure (443)
 
 - Sunshine Skyway Bridge — Sunshine Skyway
 - Ambassador Bridge
@@ -381,14 +381,198 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Waalbrug
 - Magere Brug — Skinny Bridge
 - Brig of Doon
+- Nine Arches Bridge — Nine Arch Bridge
+- Bridge on the Drina — Mehmed Paša Sokolović Bridge | Visegrad Bridge
+- Latin Bridge
+- Landwasser Viaduct
+- Salginatobel Bridge
+- Bridge Between Continents
+- Triple Bridge — Tromostovje
+- Butchers' Bridge
+- Solkan Bridge
+- Tara Bridge — Đurđevića Tara Bridge
+- Pelješac Bridge
+- Rio–Antirrio Bridge — Charilaos Trikoupis Bridge
+- Ada Bridge
+- Elisabeth Bridge — Erzsébet Bridge
+- Liberty Bridge — Szabadság Bridge
+- Margaret Bridge
+- Nusle Bridge
+- Europabrücke — Europa Bridge
+- Göltzsch Viaduct
+- Müngsten Bridge
+- Rügen Bridge — Rügenbrücke
+- Eiserner Steg
+- Alte Mainbrücke
+- Zeeland Bridge — Zeelandbrug
+- Willemsbrug
+- Hoge Brug
+- Sint-Michielsbrug
+- Västerbron
+- Ponte di Castelvecchio — Castelvecchio Bridge
+- Ponte delle Torri
+- Ponte della Maddalena — Ponte del Diavolo
+- Ponte di Tiberio
+- Ponte Umberto I
+- Puente de Toledo
+- Puente de Segovia
+- Puente de Piedra
+- Pont del Bisbe
+- Besalú Bridge — Pont de Besalú
+- Puente Romano Mérida
+- Pont de Pierre
+- Pont Jacques Chaban-Delmas
+- Pont Marie
+- Pont de l'Archevêché
+- Pont du Carrousel
+- Pont d'Iéna
+- Pont de Sully
+- Pont d'Arcole
+- James Joyce Bridge
+- Peace Bridge Derry
+- Swing Bridge Newcastle — Swing Bridge
+- High Level Bridge
+- Infinity Bridge
+- Royal Border Bridge
+- Union Chain Bridge
+- Ouse Valley Viaduct
+- Barmouth Bridge
+- Conwy Suspension Bridge
+- Marlow Bridge
+- Craigellachie Bridge
+- Trinity Bridge — Troitsky Bridge
+- Bridge of Four Lions
+- Bank Bridge
+- Blagoveshchensky Bridge
+- Bolsheokhtinsky Bridge
+- Krymsky Bridge
+- Zolotoy Bridge — Golden Bridge Vladivostok
+- Paton Bridge
+- Bridge of Peace — Peace Bridge Tbilisi
+- Malabadi Bridge
+- Chords Bridge — Bridge of Strings
+- Tabiat Bridge
+- Pol-e Shahrestan
+- Signature Bridge
+- Dhola–Sadiya Bridge — Bhupen Hazarika Setu
+- Anji Khad Bridge
+- Atal Bridge
+- Ellis Bridge
+- Napier Bridge
+- Punakha Suspension Bridge
+- Thai–Lao Friendship Bridge — Friendship Bridge
+- Memorial Bridge Bangkok — Phra Phuttha Yodfa Bridge
+- Cavenagh Bridge
+- Anderson Bridge
+- Elgin Bridge
+- Jubilee Bridge
+- Seri Wawasan Bridge
+- Putra Bridge
+- Love Bridge Da Nang
+- Temburong Bridge
+- Barelang Bridge
+- Jones Bridge
+- Mactan–Mandaue Bridge — Marcelo Fernan Bridge
+- Tamsui Lover's Bridge — Lover's Bridge
+- Seongsu Bridge
+- Mapo Bridge
+- Hangang Railway Bridge
+- Five-Pavilion Bridge — Wuting Bridge
+- Seventeen-Arch Bridge
+- Jade Belt Bridge
+- Chengyang Wind and Rain Bridge — Chengyang Bridge
+- Pingnan Third Bridge
+- Ohnaruto Bridge — Onaruto Bridge
+- Tsunoshima Bridge
+- Shimanami Kaido
+- Yume no Tsuribashi — Dream Suspension Bridge
+- Kokonoe Yume Otsurihashi
+- Nijubashi
+- Mohammed VI Bridge
+- Sidi M'Cid Bridge
+- Suez Canal Bridge — Mubarak Peace Bridge
+- Tahya Misr Bridge
+- Maputo–Katembe Bridge
+- Nyerere Bridge — Kigamboni Bridge
+- Source of the Nile Bridge
+- Infinity Bridge Dubai
+- Allenby Bridge — King Hussein Bridge
+- Sheikh Jaber Causeway
+- Puente de los Suspiros
+- Puente de Occidente
+- Atlantic Bridge Panama
+- Friendship Bridge Paraguay — Ponte da Amizade
+- Ponte da Integração
+- Puente Mezcala
+- Puente de Ojuela
+- Golden Ears Bridge
+- Burrard Bridge
+- Bloor Street Viaduct — Prince Edward Viaduct
+- Angus L. Macdonald Bridge
+- Hartland Bridge
+- Pont de Québec
+- Zilwaukee Bridge
+- Cooper River Bridge
+- Fort Pitt Bridge
+- Whirlpool Rapids Bridge
+- Lewiston–Queenston Bridge
+- Blue Water Bridge
+- High Bridge
+- Pulaski Bridge
+- Kosciuszko Bridge
+- Pulaski Skyway
+- Edmund Pettus Bridge
+- Harvard Bridge
+- Chesapeake Bay Bridge–Tunnel
+- Rio Grande Gorge Bridge
+- Mid-Hudson Bridge
+- Walkway over the Hudson
+- Roebling Bridge — John A. Roebling Suspension Bridge
+- Gerald Desmond Bridge
+- William Jolly Bridge
+- Walter Taylor Bridge — Indooroopilly Toll Bridge
+- Eleanor Schonell Bridge — Green Bridge
+- Neville Bonner Bridge
+- Kangaroo Point Bridge
+- Merivale Bridge
+- Ted Smout Bridge — Houghton Highway
+- Centenary Bridge
+- Roseville Bridge
+- Fig Tree Bridge
+- Mooney Mooney Bridge
+- Windsor Bridge
+- Victoria Bridge Penrith
+- Yandhai Nepean Crossing
+- Stockton Bridge
+- Harwood Bridge
+- Montague Street Bridge — Montague St Bridge
+- Church Street Bridge
+- Queens Bridge
+- Kings Bridge — Kingsway Bridge
+- Spencer Street Bridge
+- Charles Grimes Bridge
+- San Remo Bridge — Phillip Island Bridge
+- Commonwealth Avenue Bridge
+- Kings Avenue Bridge
+- Adelaide Bridge
+- Riverbank Footbridge — Adelaide Oval footbridge
+- Birkenhead Bridge
+- Bridgewater Bridge
+- Kings Bridge Launceston
+- Causeway Bridge — The Causeway
+- Mandurah Estuary Bridge
+- Fitzroy River Bridge
 
-### Tier 6: rare jackpots (1)
+### Tier 6: rare jackpots (3)
 
 - Bifröst
+- Chinvat Bridge
+- Gjallarbrú
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Suspension bridge | Viaduct | Aqueduct | Overpass | Tunnel | Channel Tunnel | Chunnel — "Which bridge? The deep wants a name."
 - Golden Gate Park | Harbour Tunnel | Sydney Opera House | Opera House | Statue of Liberty | Eiffel Tower — "A landmark, but not a bridge."
+- Bridge to Terabithia | Bridge over Troubled Water | Bridge of Khazad-dûm | Brooklyn Nine-Nine — "A title or a story, not a bridge you can walk across."

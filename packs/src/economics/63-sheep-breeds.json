@@ -13,7 +13,8 @@
     "Saxon Merino",
     "Spanish Merino",
     "Superfine Merino",
-    "Merrino"
+    "Merrino",
+    "Fine wool Merino"
    ],
    "tier": 1
   },
@@ -103,7 +104,8 @@
   {
    "answer": "Leicester",
    "aliases": [
-    "Leicester Longwool"
+    "Leicester Longwool",
+    "English Leicester"
    ],
    "tier": 2
   },
@@ -116,6 +118,9 @@
   },
   {
    "answer": "Polwarth",
+   "aliases": [
+    "Ideal"
+   ],
    "tier": 2
   },
   {
@@ -156,7 +161,9 @@
   {
    "answer": "SAMM",
    "aliases": [
-    "South African Meat Merino"
+    "South African Meat Merino",
+    "South African Mutton Merino",
+    "Mutton Merino"
    ],
    "tier": 3
   },
@@ -246,6 +253,10 @@
   },
   {
    "answer": "Rambouillet",
+   "aliases": [
+    "Rambouillet Merino",
+    "French Merino"
+   ],
    "tier": 3
   },
   {
@@ -267,7 +278,10 @@
    "answer": "East Friesian",
    "aliases": [
     "Friesian milk sheep",
-    "East Friesland"
+    "East Friesland",
+    "Friesian",
+    "Ostfriesisches Milchschaf",
+    "East Friesian milk sheep"
    ],
    "tier": 3
   },
@@ -281,6 +295,11 @@
   },
   {
    "answer": "Valais Blacknose",
+   "aliases": [
+    "Swiss Valais Blacknose",
+    "Blacknose",
+    "Valais Blacknose sheep"
+   ],
    "tier": 3
   },
   {
@@ -304,6 +323,9 @@
   },
   {
    "answer": "Clun Forest",
+   "aliases": [
+    "Clun"
+   ],
    "tier": 3
   },
   {
@@ -378,7 +400,9 @@
   {
    "answer": "Babydoll",
    "aliases": [
-    "Babydoll Southdown"
+    "Babydoll Southdown",
+    "Olde English Babydoll",
+    "Babydoll sheep"
    ],
    "tier": 4
   },
@@ -406,6 +430,10 @@
   {
    "answer": "Mouflon",
    "tier": 4,
+   "aliases": [
+    "European mouflon",
+    "Corsican mouflon"
+   ],
    "lenient": [
     {
      "line": "A wild sheep rather than a breed. The deep lets it climb in."
@@ -415,6 +443,9 @@
   {
    "answer": "Argali",
    "tier": 4,
+   "aliases": [
+    "Marco Polo sheep"
+   ],
    "lenient": [
     {
      "line": "A wild sheep rather than a breed. The deep lets it climb in."
@@ -623,7 +654,10 @@
   },
   {
    "answer": "Bentheimer Landschaf",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Bentheimer"
+   ]
   },
   {
    "answer": "Pomeranian Coarsewool",
@@ -712,7 +746,10 @@
   },
   {
    "answer": "Chios",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Sakiz"
+   ]
   },
   {
    "answer": "Karagouniko",
@@ -776,7 +813,11 @@
   },
   {
    "answer": "Blackhead Persian",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Persian",
+    "Black-headed Persian"
+   ]
   },
   {
    "answer": "Van Rooy",
@@ -915,6 +956,566 @@
     "Torddu",
     "Torwen"
    ]
+  },
+  {
+   "answer": "Galway",
+   "tier": 4
+  },
+  {
+   "answer": "Beltex",
+   "tier": 4
+  },
+  {
+   "answer": "Comeback",
+   "tier": 4
+  },
+  {
+   "answer": "Bond",
+   "tier": 4
+  },
+  {
+   "answer": "Gromark",
+   "tier": 4
+  },
+  {
+   "answer": "Zackel",
+   "tier": 4
+  },
+  {
+   "answer": "Castellana",
+   "tier": 4
+  },
+  {
+   "answer": "Debouillet",
+   "tier": 4
+  },
+  {
+   "answer": "Sopravissana",
+   "tier": 4
+  },
+  {
+   "answer": "Altamurana",
+   "tier": 4
+  },
+  {
+   "answer": "Fat-rumped",
+   "tier": 4,
+   "aliases": [
+    "Fat-rumped sheep"
+   ]
+  },
+  {
+   "answer": "Tibetan",
+   "tier": 4,
+   "aliases": [
+    "Tibetan sheep"
+   ]
+  },
+  {
+   "answer": "Mongolian",
+   "tier": 4,
+   "aliases": [
+    "Mongolian sheep"
+   ]
+  },
+  {
+   "answer": "Kazakh",
+   "tier": 4
+  },
+  {
+   "answer": "Altay",
+   "tier": 4,
+   "aliases": [
+    "Altai"
+   ]
+  },
+  {
+   "answer": "Marwari",
+   "tier": 4
+  },
+  {
+   "answer": "Bannur",
+   "tier": 4,
+   "aliases": [
+    "Mandya"
+   ]
+  },
+  {
+   "answer": "Madras Red",
+   "tier": 4
+  },
+  {
+   "answer": "Muzaffarnagri",
+   "tier": 4
+  },
+  {
+   "answer": "Gaddi",
+   "tier": 4
+  },
+  {
+   "answer": "Magra",
+   "tier": 4
+  },
+  {
+   "answer": "Malpura",
+   "tier": 4
+  },
+  {
+   "answer": "Mecheri",
+   "tier": 4
+  },
+  {
+   "answer": "Coimbatore",
+   "tier": 4
+  },
+  {
+   "answer": "Jaisalmeri",
+   "tier": 4
+  },
+  {
+   "answer": "Rampur Bushair",
+   "tier": 4
+  },
+  {
+   "answer": "Nali",
+   "tier": 4
+  },
+  {
+   "answer": "Finn Dorset",
+   "tier": 4,
+   "aliases": [
+    "Finnish Dorset"
+   ]
+  },
+  {
+   "answer": "South Wales Mountain",
+   "tier": 4
+  },
+  {
+   "answer": "Tarasconnaise",
+   "tier": 4
+  },
+  {
+   "answer": "Préalpes du Sud",
+   "tier": 4
+  },
+  {
+   "answer": "Mérinos d'Arles",
+   "tier": 4,
+   "aliases": [
+    "Arles Merino"
+   ]
+  },
+  {
+   "answer": "Limousine",
+   "tier": 4
+  },
+  {
+   "answer": "Causse du Lot",
+   "tier": 4
+  },
+  {
+   "answer": "Solognote",
+   "tier": 4
+  },
+  {
+   "answer": "Sarda",
+   "tier": 4,
+   "aliases": [
+    "Sardinian"
+   ]
+  },
+  {
+   "answer": "Massese",
+   "tier": 4
+  },
+  {
+   "answer": "Gentile di Puglia",
+   "tier": 4
+  },
+  {
+   "answer": "Delle Langhe",
+   "tier": 4
+  },
+  {
+   "answer": "Valle del Belice",
+   "tier": 4
+  },
+  {
+   "answer": "Segureña",
+   "tier": 4
+  },
+  {
+   "answer": "Ojalada",
+   "tier": 4
+  },
+  {
+   "answer": "Leineschaf",
+   "tier": 4
+  },
+  {
+   "answer": "Steinschaf",
+   "tier": 4
+  },
+  {
+   "answer": "Tiroler Bergschaf",
+   "tier": 4
+  },
+  {
+   "answer": "Juraschaf",
+   "tier": 4
+  },
+  {
+   "answer": "Brillenschaf",
+   "tier": 4,
+   "aliases": [
+    "Carinthian spectacled sheep"
+   ]
+  },
+  {
+   "answer": "Swiss White Alpine",
+   "tier": 4
+  },
+  {
+   "answer": "Engadine",
+   "tier": 4
+  },
+  {
+   "answer": "Flevolander",
+   "tier": 4
+  },
+  {
+   "answer": "Schoonebeker",
+   "tier": 4
+  },
+  {
+   "answer": "Veluwe Heath",
+   "tier": 4
+  },
+  {
+   "answer": "Ardennais roux",
+   "tier": 4,
+   "aliases": [
+    "Ardennes Red"
+   ]
+  },
+  {
+   "answer": "Dala",
+   "tier": 4
+  },
+  {
+   "answer": "Steigar",
+   "tier": 4
+  },
+  {
+   "answer": "Roslag",
+   "tier": 4
+  },
+  {
+   "answer": "Kainuu Grey",
+   "tier": 4
+  },
+  {
+   "answer": "Wallachian",
+   "tier": 4,
+   "aliases": [
+    "Valachian"
+   ]
+  },
+  {
+   "answer": "Wrzosówka",
+   "tier": 4
+  },
+  {
+   "answer": "Karachai",
+   "tier": 4
+  },
+  {
+   "answer": "Soviet Merino",
+   "tier": 4
+  },
+  {
+   "answer": "Stavropol",
+   "tier": 4
+  },
+  {
+   "answer": "Kuibyshev",
+   "tier": 4
+  },
+  {
+   "answer": "Askanian",
+   "tier": 4
+  },
+  {
+   "answer": "Daglic",
+   "tier": 4
+  },
+  {
+   "answer": "Karayaka",
+   "tier": 4
+  },
+  {
+   "answer": "Imroz",
+   "tier": 4
+  },
+  {
+   "answer": "Harri",
+   "tier": 4
+  },
+  {
+   "answer": "Naemi",
+   "tier": 4,
+   "aliases": [
+    "Naeimi"
+   ]
+  },
+  {
+   "answer": "Barki",
+   "tier": 4
+  },
+  {
+   "answer": "Ossimi",
+   "tier": 4
+  },
+  {
+   "answer": "Rahmani",
+   "tier": 4
+  },
+  {
+   "answer": "Afshari",
+   "tier": 4
+  },
+  {
+   "answer": "Baluchi",
+   "tier": 4
+  },
+  {
+   "answer": "Ghezel",
+   "tier": 4
+  },
+  {
+   "answer": "Lori",
+   "tier": 4
+  },
+  {
+   "answer": "Kurdi",
+   "tier": 4
+  },
+  {
+   "answer": "Moghani",
+   "tier": 4
+  },
+  {
+   "answer": "Ronderib Afrikaner",
+   "tier": 4
+  },
+  {
+   "answer": "Letelle",
+   "tier": 4
+  },
+  {
+   "answer": "Nguni sheep",
+   "tier": 4,
+   "aliases": [
+    "Zulu sheep"
+   ]
+  },
+  {
+   "answer": "Somali",
+   "tier": 4
+  },
+  {
+   "answer": "Uda",
+   "tier": 4
+  },
+  {
+   "answer": "Yankasa",
+   "tier": 4
+  },
+  {
+   "answer": "Balami",
+   "tier": 4
+  },
+  {
+   "answer": "Menz",
+   "tier": 4
+  },
+  {
+   "answer": "Tan sheep",
+   "tier": 4
+  },
+  {
+   "answer": "Garut",
+   "tier": 4
+  },
+  {
+   "answer": "Javanese thin-tailed",
+   "tier": 4
+  },
+  {
+   "answer": "Delaine Merino",
+   "tier": 4
+  },
+  {
+   "answer": "American Blackbelly",
+   "tier": 4
+  },
+  {
+   "answer": "California Red",
+   "tier": 4
+  },
+  {
+   "answer": "Tunis",
+   "tier": 4,
+   "aliases": [
+    "American Tunis"
+   ]
+  },
+  {
+   "answer": "Santa Cruz Island",
+   "tier": 4
+  },
+  {
+   "answer": "Romeldale",
+   "tier": 4
+  },
+  {
+   "answer": "CVM",
+   "tier": 4,
+   "aliases": [
+    "California Variegated Mutant"
+   ]
+  },
+  {
+   "answer": "Royal White",
+   "tier": 4
+  },
+  {
+   "answer": "Morada Nova",
+   "tier": 4
+  },
+  {
+   "answer": "Santa Inês",
+   "tier": 4
+  },
+  {
+   "answer": "Pelibuey",
+   "tier": 4
+  },
+  {
+   "answer": "Criollo",
+   "tier": 4
+  },
+  {
+   "answer": "Hyfer",
+   "tier": 4
+  },
+  {
+   "answer": "Coolalee",
+   "tier": 4
+  },
+  {
+   "answer": "Carpetmaster",
+   "tier": 4
+  },
+  {
+   "answer": "Pitt Island",
+   "tier": 4
+  },
+  {
+   "answer": "Campbell Island",
+   "tier": 4
+  },
+  {
+   "answer": "Hokonui",
+   "tier": 4
+  },
+  {
+   "answer": "Romdale",
+   "tier": 4
+  },
+  {
+   "answer": "Halfbred",
+   "tier": 4,
+   "aliases": [
+    "NZ Halfbred"
+   ]
+  },
+  {
+   "answer": "Charmoise",
+   "tier": 4
+  },
+  {
+   "answer": "Mule",
+   "aliases": [
+    "North Country Mule",
+    "North of England Mule",
+    "Welsh Mule",
+    "Scotch Mule",
+    "Scotch Half-bred",
+    "Bluefaced Leicester cross"
+   ],
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A cross rather than a breed, but half the hills of Britain are covered in them. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Barbary sheep",
+   "tier": 4,
+   "aliases": [
+    "Aoudad"
+   ],
+   "lenient": [
+    {
+     "line": "A wild sheep rather than a breed. The deep lets it climb in."
+    }
+   ]
+  },
+  {
+   "answer": "Snow sheep",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A wild sheep rather than a breed. The deep lets it climb in."
+    }
+   ]
+  },
+  {
+   "answer": "Stone sheep",
+   "tier": 4,
+   "aliases": [
+    "Thinhorn sheep"
+   ],
+   "lenient": [
+    {
+     "line": "A wild sheep rather than a breed. The deep lets it climb in."
+    }
+   ]
+  },
+  {
+   "answer": "Desert bighorn",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A wild sheep rather than a breed. The deep lets it climb in."
+    }
+   ]
+  },
+  {
+   "answer": "Dolly",
+   "aliases": [
+    "Dolly the sheep"
+   ],
+   "tier": 6,
+   "lore": "The first mammal cloned from an adult cell, born in Scotland in 1996. She was a Finn Dorset, and was named after Dolly Parton."
+  },
+  {
+   "answer": "Chris the sheep",
+   "tier": 6,
+   "lore": "An Australian merino found near Canberra in 2015 carrying 41 kg of fleece, a world record. Shorn by a champion, he lived until 2019."
   }
  ],
  "traps": [
@@ -943,6 +1544,16 @@
     "Mohair"
    ],
    "reason": "Woolly, but not a sheep."
+  },
+  {
+   "answer": "Black sheep",
+   "aliases": [
+    "Baa",
+    "Shaun the Sheep",
+    "Shaun",
+    "Lamb chop"
+   ],
+   "reason": "Every flock has one. The deep wants the breed."
   }
  ],
  "section": "Australia"

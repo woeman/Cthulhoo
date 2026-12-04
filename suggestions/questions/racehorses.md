@@ -6,14 +6,14 @@ Rules: Any famous racehorse, thoroughbred or harness, from any era, by its racin
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (356 answers)
+## Accepted now (730 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Phar Lap — Far Lap
-- Black Caviar — Black Caviare
+- Phar Lap — Far Lap | Big Red | The Red Terror | Phar Lap's heart
+- Black Caviar — Black Caviare | Nelly
 - Winx — Winks
 - Makybe Diva — Makybie Diva
 - Seabiscuit — Seabisquit
@@ -62,7 +62,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jezabeel
 - Lord Kanaloa
 - Nature Strip
-- Lankan Rupee
+- Lankan Rupee — Lankan
 - Chautauqua
 - Lonhro
 - Choisir
@@ -76,7 +76,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shergar
 - Arkle
 - Kauto Star
-- Desert Orchid
+- Desert Orchid — Dessie
 - Best Mate
 - Golden Miller
 - Tiger Roll
@@ -95,7 +95,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hyperion
 - Ribot
 
-### Tier 4: obscure (279)
+### Tier 4: obscure (653)
 
 - Sea-Bird
 - Dancing Brave
@@ -253,7 +253,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mishriff
 - Contrail
 - Gentildonna
-- Kitasan Black
+- Kitasan Black — Kitasan
 - Gold Ship
 - Oguri Cap
 - Symboli Rudolf
@@ -340,7 +340,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Te Akau Shark
 - Melody Belle
 - Probabeel
-- Sweynesse
+- Sweynesse — Lucky Sweynesse
 - Horlicks
 - Our Waverley Star
 - Grey Way
@@ -376,13 +376,389 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Home Affairs
 - Private Eye
 - Sunlight
+- Zaaki
+- Redzel
+- Miss Andretti
+- Star Kingdom
+- Piping Lane
+- Black Knight
+- Tawrrific
+- Arctic Scent
+- Hall Mark
+- Rising Fast
+- Comic Court
+- Dalray
+- Wodalla
+- The Barb
+- Malua
+- Poseidon
+- Gloaming
+- Heroic
+- Amounis
+- Windbag
+- Manfred
+- Empire Rose
+- At Talaq
+- Kensei
+- Arwon
+- Belldale Ball
+- Silver Knight
+- Baghdad Note
+- Red Handed
+- Polo Prince
+- Gatum Gatum
+- Even Stevens
+- Hi Jinx
+- Lord Fury
+- Macdougal
+- Toparoa
+- Baystone
+- Hiraji
+- Foxzami
+- Rimfire
+- Dark Felt
+- Colonus
+- Old Rowley
+- Catalogue
+- Rivette
+- Wotan
+- Marabou
+- White Nose
+- Nightmarch
+- Trivalve
+- Spearfelt
+- Bitalli
+- Artilleryman
+- Poitrel
+- Night Watch
+- Sasanof
+- Kingsburgh
+- Posinatus
+- Comedy King
+- Prince Foote
+- Lord Nolan
+- Apologue
+- Acrasia
+- Revenue
+- Clean Sweep
+- Merriwee
+- The Grafter
+- Newhaven
+- Tim Whiffler
+- Glenloth
+- Malvolio
+- Martini-Henry
+- Grand Flaneur
+- Darriwell
+- Briseis
+- Calamia
+- Haricot
+- Nimblefoot
+- Glencoe
+- Shogun Lodge
+- Tie The Knot
+- Il Tempo
+- Balmerino
+- Battle Heights
+- Dane Ripper
+- Big Philou
+- Pinker Pinker
+- Desert War
+- Starcraft
+- Grand Armee
+- Roman Emperor
+- El Segundo
+- Weekend Hussler
+- Apache Cat
+- Miss Finland
+- Typhoon Tracy
+- It's A Dundeel
+- Mosheen
+- More Joyous
+- Buffering
+- Terravista
+- Sea Siren
+- Brazen Beau
+- Black Heart Bart
+- Tavistock
+- Humidor
+- Le Romain
+- Kolding
+- Happy Clapper
+- Fangirl
+- Mazu
+- Jamaican Rain
+- Riff Rocket
+- Veight
+- I'll Have Another
+- Always Dreaming
+- Orb
+- Animal Kingdom
+- Super Saver
+- Mine That Bird
+- Street Sense
+- Dr. Fager
+- Damascus
+- Slew o' Gold
+- Alysheba
+- Holy Bull
+- Skip Away
+- Silver Charm
+- Real Quiet
+- Point Given
+- War Emblem
+- Afleet Alex
+- Invasor
+- Tiznow
+- Beholder
+- Songbird
+- Gun Runner
+- Tiz the Law
+- Thunder Gulch
+- Go for Wand
+- Lady's Secret
+- Genuine Risk
+- Winning Colors
+- Regret
+- Twenty Grand
+- Stymie
+- Tom Fool
+- Nashua
+- Round Table
+- Majestic Prince
+- Canonero II — Canonero
+- Riva Ridge
+- Sham
+- Foolish Pleasure
+- Bold Forbes
+- Spend a Buck
+- Ferdinand
+- Sea Hero
+- Grindstone
+- Charismatic
+- Fusaichi Pegasus
+- Monarchos
+- Giacomo
+- Lexington
+- Sysonby
+- Equipoise
+- Twilight Tear
+- Busher
+- Gallant Man
+- Dan Patch
+- Greyhound
+- Adios
+- Bret Hanover
+- Hambletonian
+- Lou Dillon
+- Mack Lobell
+- Ourasi
+- Varenne
+- Moni Maker
+- Somebeachsomewhere
+- Our Sir Vancelot
+- Lombo Pocket Watch
+- Im Themightyquinn
+- King Of Swing
+- Hectorjayjay
+- Shakamaker
+- Pure Steel
+- Bettor's Delight
+- Stradivarius
+- Dubawi
+- Nashwan
+- Generous
+- Godolphin Arabian
+- Darley Arabian
+- Byerley Turk
+- Highflyer
+- St Simon
+- Ormonde
+- Flying Childers
+- Persimmon
+- Pretty Polly
+- Sceptre
+- Brown Jack
+- Harbinger
+- Hurricane Run
+- Rock of Gibraltar
+- Giant's Causeway
+- Minding
+- Alpha Centauri
+- Snow Fairy
+- Oh So Sharp
+- Ouija Board
+- Meld
+- Petite Etoile
+- Mumtaz Mahal
+- Isinglass
+- Bahram
+- Nearco
+- Tudor Minstrel
+- Abernant
+- Pinza
+- Crepello
+- Never Say Die
+- Santa Claus
+- Sir Ivor
+- Vaguely Noble
+- Roberto
+- The Minstrel
+- Alleged
+- Slip Anchor
+- Reference Point
+- Dr Devious
+- Benny the Dip
+- High Chaparral
+- Motivator
+- Sir Percy
+- Authorized
+- New Approach
+- Pour Moi
+- Ruler of the World
+- Australia
+- Anthony Van Dyck
+- Serpentine
+- Black Tarquin
+- Almanzor
+- Peintre Celebre
+- Rail Link
+- Bago
+- Waldgeist
+- Sottsass
+- Torquator Tasso
+- Alpinista
+- Ace Impact
+- Bluestocking
+- Sea Pigeon
+- Night Nurse
+- Monksfield
+- Big Buck's
+- Master Minded
+- Un De Sceaux
+- Douvan
+- Vautour
+- Quevega
+- Limestone Lad
+- Bula
+- Persian War
+- Flyingbolt
+- Burrough Hill Lad
+- Wayward Lad
+- Captain Christy
+- Pendil
+- Manifesto
+- Easter Hero
+- Cottage Rake
+- Prince Regent
+- Foinavon
+- Devon Loch
+- Jay Trump
+- Ben Nevis
+- Grittar
+- West Tip
+- Rhyme 'n' Reason
+- Seagram
+- Lord Gyllene
+- Red Marauder
+- Looks Like Trouble
+- Cool Dawn
+- Mr Mulligan
+- Master Oats
+- The Fellow
+- Jodami
+- Cool Ground
+- Garrison Savannah
+- Norton's Coin
+- Charter Party
+- Bregawn
+- Silver Buck
+- Little Owl
+- Master Smudge
+- Alverton
+- Midnight Court
+- Davy Lad
+- Royal Frolic
+- Ten Up
+- The Dikler
+- Silence Suzuka — Silent Suzuka
+- Nakayama Festa
+- T.M. Opera O
+- Agnes Tachyon
+- Tokai Teio
+- Mejiro McQueen
+- Rice Shower
+- Narita Brian
+- Sakura Bakushin O
+- Daiwa Scarlet
+- Vodka
+- Buena Vista
+- Maruzensky
+- Seiun Sky
+- King Halo
+- Grass Wonder
+- Mihono Bourbon
+- Manhattan Cafe
+- Symboli Kris S
+- Zenno Rob Roy
+- Victoire Pisa
+- Just A Way
+- Duramente
+- Satono Diamond
+- Chrono Genesis
+- Gran Alegria
+- Efforia
+- Liberty Island
+- California Memory
+- Fairy King Prawn
+- Viva Pataca
+- Werther
+- Rapper Dragon
+- Exultant
+- Waikuku
+- Mr Stunning
+- Designs on Rome
+- Ambitious Dragon
+- Good Ba Ba
+- Fine Cotton
+- Tommy Smith — TJ Smith
+- Lee Freedman
+- Ciaron Maher
+- Peter Moody
+- Hugh Bowman
+- James McDonald
+- Glen Boss
+- Kerrin McEvoy
+- Craig Williams
+- Luke Nolen
+- Scobie Breasley
+- George Moore
+- Roy Higgins
+- Harry White
+- Jim Pike
+- Harry Telford
+- Frankie Dettori
+- Lester Piggott
+- Willie Shoemaker — Bill Shoemaker
+- Ron Turcotte
+- Ryan Moore
+- Aidan O'Brien
+- Vincent O'Brien
+- Henry Cecil
+- Bob Baffert
+- AP McCoy — Tony McCoy
+- Ruby Walsh
+- Rachael Blackmore
+- Yutaka Take
 
 ### Tier 6: rare jackpots (1)
 
 - Archer
 
-## Refused on purpose (1)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Horse | Racehorse | Thoroughbred | Pony | Stallion | Mare | Filly | Colt | Melbourne Cup — "Which horse? The deep wants a name."
+- Cox Plate | Golden Slipper | Caulfield Cup | Kentucky Derby | Grand National | Cheltenham Gold Cup | The Everest | Royal Ascot | Flemington | Randwick | Epsom Derby | Belmont Stakes | Preakness | Triple Crown — "That is a race or a course. The deep wants the horse that won it."
+- Jockey | Trainer | Bookie | Punter | Gelding | Yearling | Foal — "Which horse? The deep wants a name."

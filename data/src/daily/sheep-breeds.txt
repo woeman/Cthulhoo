@@ -4,7 +4,7 @@ category: nature
 flavor: The country once rode on the sheep's back. The deep counts them, endlessly, and never sleeps.
 rules: Any breed of domestic sheep, for wool, meat or milk, by its name.
 ---
-1 Merino | Merinos | Australian Merino | Saxon Merino | Spanish Merino | Superfine Merino | Merrino
+1 Merino | Merinos | Australian Merino | Saxon Merino | Spanish Merino | Superfine Merino | Merrino | Fine wool Merino
 2 Suffolk
 2 Dorper | White Dorper
 2 Border Leicester
@@ -19,9 +19,9 @@ rules: Any breed of domestic sheep, for wool, meat or milk, by its name.
 2 Wiltshire Horn | Wiltshire
 2 Blackface | Scottish Blackface
 2 Shetland
-2 Leicester | Leicester Longwool
+2 Leicester | Leicester Longwool | English Leicester
 2 Lincoln | Lincoln Longwool
-2 Polwarth
+2 Polwarth | Ideal
 2 Coopworth
 2 Perendale
 2 Drysdale
@@ -29,7 +29,7 @@ rules: Any breed of domestic sheep, for wool, meat or milk, by its name.
 2 Awassi
 2 Karakul | Astrakhan | Qaraqul
 2 Dohne | Dohne Merino
-3 SAMM | South African Meat Merino
+3 SAMM | South African Meat Merino | South African Mutton Merino | Mutton Merino
 3 White Suffolk
 3 Hampshire | Hampshire Down
 3 Shropshire
@@ -47,19 +47,19 @@ rules: Any breed of domestic sheep, for wool, meat or milk, by its name.
 3 Faroese
 3 Finnsheep | Finn | Finnish Landrace
 3 Gotland
-3 Rambouillet
+3 Rambouillet | Rambouillet Merino | French Merino
 3 Navajo-Churro | Churro
 3 Katahdin
 3 Barbados Blackbelly
-3 East Friesian | Friesian milk sheep | East Friesland
+3 East Friesian | Friesian milk sheep | East Friesland | Friesian | Ostfriesisches Milchschaf | East Friesian milk sheep
 3 Lacaune
 3 Assaf
-3 Valais Blacknose
+3 Valais Blacknose | Swiss Valais Blacknose | Blacknose | Valais Blacknose sheep
 3 Racka | Hortobágy Racka
 3 Zwartbles
 3 Bluefaced Leicester
 3 Kerry Hill
-3 Clun Forest
+3 Clun Forest | Clun
 3 Badger Face
 3 Lleyn
 3 Charollais
@@ -75,12 +75,19 @@ rules: Any breed of domestic sheep, for wool, meat or milk, by its name.
 4 Australian White
 4 Wairere
 4 Arapawa
-4 Babydoll | Babydoll Southdown
+4 Babydoll | Babydoll Southdown | Olde English Babydoll | Babydoll sheep
 4 Dorset Down
 4 Fat-tailed sheep | Fat-tailed | Fat tail
-4+~ Bighorn | Mouflon | Argali | Dall sheep | Urial :: A wild sheep rather than a breed. The deep lets it climb in.
+4+~ Bighorn | Mouflon / European mouflon / Corsican mouflon | Argali / Marco Polo sheep | Dall sheep | Urial :: A wild sheep rather than a breed. The deep lets it climb in.
 6 Shrek | Shrek the sheep :: A New Zealand merino that hid in caves for six years. When found in 2004 he was shorn on live TV, and his fleece weighed 27 kg.
 x Sheep | Lamb | Ram | Ewe | Wether | Hogget | Mutton | Wool | Fleece :: Which breed? The deep wants a name.
 x Goat | Goats | Alpaca | Llama | Angora | Cashmere | Mohair :: Woolly, but not a sheep.
 # Widened 29 Nov 2026
-4+ Devon Closewool | Devon and Cornwall Longwool | Dartmoor | Exmoor Horn | Portland | Cotswold | Norfolk Horn | Whitefaced Woodland | Derbyshire Gritstone | Lonk | Rough Fell | Dalesbred | Masham | Beulah Speckled Face | Llanwenog | Welsh Hill Speckled | Balwen | Black Welsh Mountain | Hill Radnor | Castlemilk Moorit | Boreray | Greyface Dartmoor | White Face Dartmoor | Ouessant / Ushant | Vendéen / Vendeen | Mouton Charollais | Berrichon du Cher | Manech | Basco-béarnaise | Comisana | Bergamasca | Biellese | Churra | Latxa | Manchega | Rasa Aragonesa | Serra da Estrela | Bordaleira | Skudde | Heidschnucke | Rhön / Rhoen | Coburger Fuchsschaf | Bentheimer Landschaf | Pomeranian Coarsewool | Merinofleischschaf | Drenthe Heath | Kempen Heath | Zeeland milk sheep | Spælsau / Spaelsau | Norwegian White | Villsau | Gute / Gutefår | Rya | Swedish Finewool | Åland | Romanov | Edilbaev / Edilbay | Kalmyk | Tsigai / Tsigaya | Pramenka | Karakachan | Ruda | Chios | Karagouniko | Sfakia | Kivircik | Akkaraman | Morkaraman | Najdi | Barbarine | Ouled Djellal | Beni Guil | Sardi | D'man | Timahdite | Djallonke | West African Dwarf | Red Maasai | Blackhead Persian | Van Rooy | Meatmaster | Afrino | Namaqua Afrikaner | Bikaneri | Deccani | Garole | Nellore | Chokla | Changthangi | Small-tailed Han | Hu sheep | Ujumqin | Kazakh fat-rumped | Hissar / Hissardale | Tuj | Tushin | Gissar | Columbia | Targhee | Montadale | Polypay | Gulf Coast Native | Hog Island | St. Croix / St Croix | Poll Merino | Tukidale | Borderdale | Cormo | South Suffolk | Poll Wiltshire / Polled Wiltshire | Badger Face Welsh Mountain / Torddu / Torwen
+4+ Devon Closewool | Devon and Cornwall Longwool | Dartmoor | Exmoor Horn | Portland | Cotswold | Norfolk Horn | Whitefaced Woodland | Derbyshire Gritstone | Lonk | Rough Fell | Dalesbred | Masham | Beulah Speckled Face | Llanwenog | Welsh Hill Speckled | Balwen | Black Welsh Mountain | Hill Radnor | Castlemilk Moorit | Boreray | Greyface Dartmoor | White Face Dartmoor | Ouessant / Ushant | Vendéen / Vendeen | Mouton Charollais | Berrichon du Cher | Manech | Basco-béarnaise | Comisana | Bergamasca | Biellese | Churra | Latxa | Manchega | Rasa Aragonesa | Serra da Estrela | Bordaleira | Skudde | Heidschnucke | Rhön / Rhoen | Coburger Fuchsschaf | Bentheimer Landschaf / Bentheimer | Pomeranian Coarsewool | Merinofleischschaf | Drenthe Heath | Kempen Heath | Zeeland milk sheep | Spælsau / Spaelsau | Norwegian White | Villsau | Gute / Gutefår | Rya | Swedish Finewool | Åland | Romanov | Edilbaev / Edilbay | Kalmyk | Tsigai / Tsigaya | Pramenka | Karakachan | Ruda | Chios / Sakiz | Karagouniko | Sfakia | Kivircik | Akkaraman | Morkaraman | Najdi | Barbarine | Ouled Djellal | Beni Guil | Sardi | D'man | Timahdite | Djallonke | West African Dwarf | Red Maasai | Blackhead Persian / Persian / Black-headed Persian | Van Rooy | Meatmaster | Afrino | Namaqua Afrikaner | Bikaneri | Deccani | Garole | Nellore | Chokla | Changthangi | Small-tailed Han | Hu sheep | Ujumqin | Kazakh fat-rumped | Hissar / Hissardale | Tuj | Tushin | Gissar | Columbia | Targhee | Montadale | Polypay | Gulf Coast Native | Hog Island | St. Croix / St Croix | Poll Merino | Tukidale | Borderdale | Cormo | South Suffolk | Poll Wiltshire / Polled Wiltshire | Badger Face Welsh Mountain / Torddu / Torwen
+# Widened 4 Dec 2026 (N35)
+4+ Galway | Beltex | Comeback | Bond | Gromark | Zackel | Castellana | Debouillet | Sopravissana | Altamurana | Fat-rumped / Fat-rumped sheep | Tibetan / Tibetan sheep | Mongolian / Mongolian sheep | Kazakh | Altay / Altai | Marwari | Bannur / Mandya | Madras Red | Muzaffarnagri | Gaddi | Magra | Malpura | Mecheri | Coimbatore | Jaisalmeri | Rampur Bushair | Nali | Finn Dorset / Finnish Dorset | South Wales Mountain | Tarasconnaise | Préalpes du Sud | Mérinos d'Arles / Arles Merino | Limousine | Causse du Lot | Solognote | Sarda / Sardinian | Massese | Gentile di Puglia | Delle Langhe | Valle del Belice | Segureña | Ojalada | Leineschaf | Steinschaf | Tiroler Bergschaf | Juraschaf | Brillenschaf / Carinthian spectacled sheep | Swiss White Alpine | Engadine | Flevolander | Schoonebeker | Veluwe Heath | Ardennais roux / Ardennes Red | Dala | Steigar | Roslag | Kainuu Grey | Wallachian / Valachian | Wrzosówka | Karachai | Soviet Merino | Stavropol | Kuibyshev | Askanian | Daglic | Karayaka | Imroz | Harri | Naemi / Naeimi | Barki | Ossimi | Rahmani | Afshari | Baluchi | Ghezel | Lori | Kurdi | Moghani | Ronderib Afrikaner | Letelle | Nguni sheep / Zulu sheep | Somali | Uda | Yankasa | Balami | Menz | Tan sheep | Garut | Javanese thin-tailed | Delaine Merino | American Blackbelly | California Red | Tunis / American Tunis | Santa Cruz Island | Romeldale | CVM / California Variegated Mutant | Royal White | Morada Nova | Santa Inês | Pelibuey | Criollo | Hyfer | Coolalee | Carpetmaster | Pitt Island | Campbell Island | Hokonui | Romdale | Halfbred / NZ Halfbred | Charmoise
+4~ Mule | North Country Mule | North of England Mule | Welsh Mule | Scotch Mule | Scotch Half-bred | Bluefaced Leicester cross :: A cross rather than a breed, but half the hills of Britain are covered in them. The deep allows it.
+4+~ Barbary sheep / Aoudad | Snow sheep | Stone sheep / Thinhorn sheep | Desert bighorn :: A wild sheep rather than a breed. The deep lets it climb in.
+6 Dolly | Dolly the sheep :: The first mammal cloned from an adult cell, born in Scotland in 1996. She was a Finn Dorset, and was named after Dolly Parton.
+6 Chris the sheep :: An Australian merino found near Canberra in 2015 carrying 41 kg of fleece, a world record. Shorn by a champion, he lived until 2019.
+x Black sheep | Baa | Shaun the Sheep | Shaun | Lamb chop :: Every flock has one. The deep wants the breed.
