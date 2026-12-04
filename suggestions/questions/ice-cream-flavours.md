@@ -37,7 +37,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Pistachio — Pistacchio | Pistachio nut | Pistacio | Pistaccio | Pistachio almond | Pista | Pista nut
 - Raspberry — Raspberry ripple | Raspberry sorbet | Raspberry swirl | Rasberry | Lampone | White chocolate raspberry | White choc raspberry | Red raspberry | Golden raspberry | Yellow raspberry | Native raspberry | Atherton raspberry | Rasberries
-- Coconut — Coconut rough | Cocco | Toasted coconut | Coconut milk | Bounty | Pina colada | Coco | Nariyal
+- Coconut — Coconut rough | Cocco | Toasted coconut | Coconut milk | Bounty | Pina colada | Coco | Nariyal | Coconut meat | Coconut flesh | Desiccated coconut | Shredded coconut
 - Hazelnut — Nocciola | Nutella | Gianduja | Bacio | Baci | Ferrero Rocher | Hazlenut | Chocolate hazelnut | Choc hazelnut | Filbert | Hazel | Cob | Barcelona nut | Filbert nut | Noisette
 - Boysenberry — Boysenberry swirl | Boysenberry ripple
 - Macadamia — Macadamia nut | Honey macadamia | Maple macadamia | White chocolate macadamia | Queensland nut | Bush nut | Bauple nut | Mac nut | Bopple nut | Gympie nut | Hawaii nut | Hawaiian nut
@@ -724,7 +724,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ice cream bean — Inga
 - Chinquapin — Chinkapin
 - Heartnut — Japanese walnut
-- Bunya nut — Bunya pine nut | Bunya | Bunya bunya | Bunya bunya nut
+- Bunya nut — Bunya pine nut | Bunya | Bunya bunya | Bunya bunya nut | Bunya pine
 - Sacha inchi — Inca peanut | Inca inchi | Sacha peanut | Mountain peanut
 - Fox nut — Makhana | Phool makhana | Gorgon nut
 - Baru nut — Baru almond | Barukas | Baru

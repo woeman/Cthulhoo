@@ -464,6 +464,7 @@
     "Weinbrand",
     "Napoleon brandy",
     "Grape brandy",
+    "Brandewijn",
     "Bourbon whiskey",
     "Kentucky bourbon",
     "Straight bourbon",
@@ -800,6 +801,7 @@
     "Schnaps",
     "Schnap",
     "Snaps",
+    "Ouzo 12",
     "Kahlua coffee liqueur",
     "Lemoncello",
     "Lemon liqueur",
@@ -6136,7 +6138,8 @@
     "White whiskey",
     "Unaged whiskey",
     "New make spirit",
-    "New make"
+    "New make",
+    "Moonshine whiskey"
    ]
   },
   {
@@ -6258,7 +6261,8 @@
    "answer": "Cachaça",
    "tier": 4,
    "aliases": [
-    "Pinga"
+    "Pinga",
+    "Caninha"
    ]
   },
   {
@@ -6586,7 +6590,10 @@
   },
   {
    "answer": "Amarula",
-   "tier": 4
+   "tier": 4,
+   "aliases": [
+    "Amarula Cream"
+   ]
   },
   {
    "answer": "Galliano",
@@ -6608,7 +6615,8 @@
    "tier": 4,
    "aliases": [
     "Amaro Nonino",
-    "Amaro Lucano"
+    "Amaro Lucano",
+    "Lucano"
    ]
   },
   {
@@ -6745,7 +6753,8 @@
     "Williamine",
     "Pear brandy",
     "Williams pear brandy",
-    "Williams"
+    "Williams",
+    "Williamsbirne"
    ]
   },
   {
@@ -6798,7 +6807,8 @@
    "tier": 5,
    "aliases": [
     "Spirytus rektyfikowany",
-    "Rectified spirit"
+    "Rectified spirit",
+    "Polish spirit"
    ]
   },
   {
@@ -6879,7 +6889,8 @@
    "answer": "Krupnik",
    "tier": 5,
    "aliases": [
-    "Honey liqueur"
+    "Honey liqueur",
+    "Krupnikas"
    ]
   },
   {
@@ -8098,6 +8109,29 @@
   },
   {
    "answer": "Comiteco",
+   "tier": 5
+  },
+  {
+   "answer": "Cape Velvet",
+   "tier": 5
+  },
+  {
+   "answer": "Chinchón",
+   "tier": 5,
+   "aliases": [
+    "Anís de Chinchón"
+   ]
+  },
+  {
+   "answer": "Seco Herrerano",
+   "tier": 5
+  },
+  {
+   "answer": "Lochan Ora",
+   "tier": 5
+  },
+  {
+   "answer": "Anesone",
    "tier": 5
   },
   {

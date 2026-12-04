@@ -6,7 +6,7 @@ Rules: Any realm of the dead, heaven, hell or paradise from myth, folklore or re
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (212 answers)
+## Accepted now (213 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,11 +15,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Heaven — Kingdom of Heaven | Heavens | Pearly Gates | Heavenly Kingdom | Kingdom come | Gates of Heaven | Kingdom of God | Heaven's gate | Glory | Gloryland | Shamayim | Caelum | Himmel | Cielo | Tengoku | Tiantang | Cheonguk | Thiên đường
 - Hell — Inferno | Hellfire | Fire and brimstone | Gates of Hell | Nine circles of hell | Circles of Hell | Pit of Hell | The Pit | Perdition | Hellmouth | Mouth of Hell | Infernus | Hölle | Enfer | Peklo | Pekel | Pakao | Dante's Inferno | Dante's Hell | Nine Circles
 - Purgatory — Purgatorio | Mount Purgatory | Purgatorium | Purgatory Mountain | Mountain of Purgatory
-- Hades — House of Hades | Realm of Hades | Aides | Haides | Greek underworld | Hadestown | Hades realm
+- Hades — House of Hades | Realm of Hades | Aides | Haides | Greek underworld | Hadestown | Hades realm | Hades's house | Hades house
 - Valhalla — Valhöll | Walhalla | Hall of the Slain | Valhall | Odin's hall | Hall of Odin | Viking heaven | Norse heaven
 - Elysium — Elysian Fields | Elysian Plain | Elysion | Fields of Elysium | Champs Élysées | Greek heaven
 - Paradise — Paradiso | Earthly Paradise
-- Limbo — Limbo of the Fathers | Limbo of Infants | Limbus | Limbo of the Patriarchs
+- Limbo — Limbo of the Fathers | Limbo of Infants | Limbus | Limbo of the Patriarchs | Limbus patrum
 
 ### Tier 2: common (20)
 
@@ -27,18 +27,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Asphodel Meadows — Asphodel Fields | Fields of Asphodel | Asphodel Plain | Asphodel | Plain of Asphodel
 - Hel — Helheim | Hel's realm | Hela | Helheimr | Éljúðnir | Hel's hall | Norse underworld | Norse hell
 - Duat — Tuat | Dwat | Amduat | Egyptian underworld | Kingdom of Osiris | Realm of Osiris
-- Field of Reeds — Aaru | Sekhet-Aaru | Iaru | Field of Rushes | Fields of Aaru | Yaru
+- Field of Reeds — Aaru | Sekhet-Aaru | Iaru | Field of Rushes | Fields of Aaru | Yaru | Aaru fields
 - Xibalba — Shibalba | Place of Fear | Maya underworld | Mayan underworld
 - Mictlan — Chicunamictlan | Aztec underworld | Mictlan Opochcalocan
 - Sheol — Sheoul
-- Gehenna — Gehinnom | Gehinom | Gehenom | Valley of Hinnom | Gei Hinnom | Jewish hell
+- Gehenna — Gehinnom | Gehinom | Gehenom | Valley of Hinnom | Gei Hinnom | Jewish hell | Hinnom
 - Jannah — Janna | Jannat | Al-Jannah | Behesht | Jennet | Cennet | Islamic paradise | Islamic heaven | Jannat al-Khuld
 - Jahannam — Jahanam | Jehannam | Jahannum | Jahannem | Cehennem | Johannam | An-Nar | Al-Nar | Islamic hell | Dozakh | Duzakh
 - Naraka — Narakam | Niraya | Narakaloka | Narka | Naraku | Hell realm | Naraka realm | Hindu hell | Buddhist hell
 - Svarga — Swarga | Swarg | Svarg | Svargaloka | Swargalok | Swarglok | Indraloka | Amaravati | Devaloka | Indra's heaven | Deva realm | God realm | Surag | Hindu heaven | Heaven realm
-- Yomi — Yomi-no-kuni | Yomotsu-kuni | Land of Yomi | Japanese underworld
+- Yomi — Yomi-no-kuni | Yomotsu-kuni | Land of Yomi | Japanese underworld | Yomotsu Hirasaka | Yomotsu
 - Tír na nÓg — Land of Youth | Tír na hÓige | Land of the Young | Country of the Young
-- Avalon — Isle of Avalon | Ynys Afallon | Insula Avallonis | Isle of Apples | Avallon
+- Avalon — Isle of Avalon | Ynys Afallon | Insula Avallonis | Isle of Apples | Avallon | Avalon isle
 - Happy Hunting Ground — Happy Hunting Grounds
 - Gan Eden — Garden of Eden | Eden | Gan Eiden
 - Asgard
@@ -53,7 +53,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Annwn — Annwfn | Annwyn | Annwvyn | Welsh otherworld
 - Mag Mell — Magh Meall | Plain of Delight | Mag Meld | Moy Mell | Tír na mBeo | Land of the Living | Mag Mor
 - Otherworld — Celtic Otherworld | Irish Otherworld | Fairyland | Elfland | Elfame | Elphame | Faerie | Land of Faerie | Fairy realm | Sídhe
-- Irkalla — Kur | Arallu | Kigal | Kurnugi | Kurnugea | Ersetu | Land of No Return | Mesopotamian underworld | Babylonian underworld | Sumerian underworld | Arali
+- Irkalla — Kur | Arallu | Kigal | Kurnugi | Kurnugea | Ersetu | Land of No Return | Mesopotamian underworld | Babylonian underworld | Sumerian underworld | Arali | House of Dust
 - Abraham's bosom — Bosom of Abraham | Abraham's side
 - Lake of fire — Lake of fire and brimstone | Lake of burning sulphur | Lake of burning sulfur
 - Seventh heaven — Seven heavens | Arabot | Araboth
@@ -70,7 +70,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tlalocan — Paradise of Tlaloc | Tlaloc's paradise
 - Uku Pacha — Ukhu Pacha | Ucu Pacha | Urin Pacha | Inca underworld
 - Hanan Pacha — Hanaq Pacha | Janan Pacha
-- Tuonela — Manala | Realm of Tuoni | Finnish underworld
+- Tuonela — Manala | Realm of Tuoni | Finnish underworld | Tuonela river | River of Tuonela
 - Hawaiki — Havaiki | Hawaiiki | Hawaiki-nui | Hawaki | Hawaik
 - Davy Jones's Locker — Davy Jones' Locker | Davy Jones | Davey Jones's Locker
 - Moksha — Mukti | Kaivalya
@@ -133,7 +133,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Astral plane — Astral realm | Astral world
 - Te Rēinga — Rēinga | Te Rerenga Wairua | Rerenga Wairua | Cape Reinga
 
-### Tier 5: expert (99)
+### Tier 5: expert (100)
 
 - Leuke — White Island | Leuce
 - Field of Offerings — Sekhet-Hetepet | Sekhet Hetep | Field of Hetep
@@ -234,13 +234,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rohutu — Rohutu Noanoa
 - Tlillan-Tlapallan
 - Waieruwar
+- Coaybay — Coaibai | Coaybai
 
 ### Tier 6: rare jackpots (2)
 
 - Tech Duinn — House of Donn | Teach Duinn | Tech nDuinn | Teach Dhoinn | Donn's house | Bull Rock
 - Hamistagan — Hamestagan | Hammistagan | Misvan Gatu | Hamistakan
 
-## Refused on purpose (40)
+## Refused on purpose (41)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -256,7 +257,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Cemetery | Graveyard | Grave | Tomb | Necropolis | Catacombs | Crypt | Mausoleum | Valley of the Kings | Pyramids — "Where the dead are laid, rather than where they go."
 - The Good Place | The Bad Place | Medium Place — "Invented for the TV series of that name."
 - Sovngarde — "Invented for the Skyrim video game."
-- Valinor | Undying Lands | Halls of Mandos | Mandos | Middle-earth | Mordor | Mines of Moria | Paths of the Dead | Barrow-downs — "Invented by Tolkien for his Middle-earth books."
+- Valinor | Undying Lands | Halls of Mandos | Mandos | Middle-earth | Mordor | Mines of Moria | Paths of the Dead | Barrow-downs | Grey Havens — "Invented by Tolkien for his Middle-earth books."
 - Aslan's Country | Narnia | Shadowlands — "Invented by C. S. Lewis for his Narnia books."
 - Nangiyala | Nangilima — "Invented by Astrid Lindgren for The Brothers Lionheart."
 - R'lyeh | Dreamlands | K'n-yan | N'kai | Yuggoth | Kadath — "From H. P. Lovecraft's stories, not from any myth or religion."
@@ -264,7 +265,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Bifröst | Ásbrú — "The bridge up to the gods' home, rather than a land of the dead."
 - Muspelheim | Muspell | Jotunheim | Alfheim | Vanaheim | Svartalfheim — "One of the nine Norse worlds, but not one the dead go to."
 - The Nether — "Invented for the Minecraft video game."
-- Netherrealm — "Invented for the Mortal Kombat video games."
+- Netherrealm | Outworld — "Invented for the Mortal Kombat video games."
 - Soul Society | Hueco Mundo — "Invented for the Bleach manga and anime."
 - Shadow Realm — "Invented for Yu-Gi-Oh!"
 - Sto-vo-kor | Gre'thor — "Invented for Star Trek, as the Klingon afterlife."
@@ -279,6 +280,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Azkaban | Hogsmeade — "Invented for the Harry Potter books."
 - Wonderland — "Invented by Lewis Carroll for Alice."
 - Land of Oz | Oz | Emerald City — "Invented by L. Frank Baum."
-- Land of the Remembered — "Invented for Pixar's Coco, though the Day of the Dead is real."
+- Land of the Remembered | Marigold bridge — "Invented for Pixar's Coco, though the Day of the Dead is real."
 - Undertale — "A video game. Its Underground was invented for it."
+- The Further — "Invented for the Insidious horror films."
 - Refused without a reason (near misses of real answers): Tokyo | Hawaii | Luke

@@ -124,10 +124,21 @@
    "aliases": [
     "Operation Detachment",
     "Iwo Jima",
-    "Battle for Iwo Jima"
+    "Battle for Iwo Jima",
+    "Mount Suribachi",
+    "Suribachi"
    ],
    "tier": 1,
-   "lore": "Remembered for the photograph of six marines raising the flag on Mount Suribachi in February 1945."
+   "lore": "Remembered for the photograph of six marines raising the flag on Mount Suribachi in February 1945.",
+   "lenient": [
+    {
+     "said": [
+      "Mount Suribachi",
+      "Suribachi"
+     ],
+     "line": "Suribachi is the peak on Iwo Jima where the flag was raised. The deep counts the battle."
+    }
+   ]
   },
   {
    "answer": "Operation Barbarossa",
@@ -212,7 +223,8 @@
     "Typhoon of Steel",
     "Okinawa",
     "Battle for Okinawa",
-    "Battle of Okinawa 1945"
+    "Battle of Okinawa 1945",
+    "Okinawa campaign"
    ],
    "tier": 2
   },
@@ -247,7 +259,9 @@
     "Bombing of Coventry",
     "Coventry raid",
     "Operation Moonlight Sonata",
-    "Second Great Fire of London"
+    "Second Great Fire of London",
+    "Coventry",
+    "Coventry bombing"
    ],
    "tier": 2
   },
@@ -815,7 +829,10 @@
    "answer": "Battle of Imphal",
    "aliases": [
     "Imphal",
-    "Battle for Imphal"
+    "Battle for Imphal",
+    "Imphal and Kohima",
+    "Battle of Imphal and Kohima",
+    "Imphal-Kohima"
    ],
    "tier": 3
   },
@@ -1205,7 +1222,10 @@
     "Tunisia",
     "Battle of Tunisia",
     "Tunisian",
-    "Battle of Tunisian"
+    "Battle of Tunisian",
+    "Tunis",
+    "Fall of Tunis",
+    "Bizerte"
    ],
    "tier": 4
   },
@@ -1395,7 +1415,9 @@
     "Operation August Storm",
     "August Storm",
     "Manchurian Strategic Offensive",
-    "Soviet–Japanese War"
+    "Soviet–Japanese War",
+    "Manchuria",
+    "Invasion of Manchuria"
    ],
    "tier": 4
   },
@@ -1828,7 +1850,10 @@
     "HMAS Sydney",
     "HMAS Sydney and Kormoran",
     "Sydney–Kormoran engagement",
-    "Kormoran"
+    "Kormoran",
+    "Sydney-Kormoran",
+    "Sydney and Kormoran",
+    "Sydney–Kormoran action"
    ],
    "tier": 4
   },
@@ -1957,6 +1982,16 @@
     "Liberation of the Philippines"
    ],
    "tier": 4
+  },
+  {
+   "answer": "Battle of Kota Bharu",
+   "aliases": [
+    "Kota Bharu",
+    "Kota Baru",
+    "Landing at Kota Bharu"
+   ],
+   "tier": 4,
+   "lore": "The Japanese landing in Malaya on 8 December 1941, which began about an hour before the attack on Pearl Harbor."
   },
   {
    "answer": "Merville Battery",
@@ -2550,7 +2585,10 @@
    "answer": "Battle of Shumshu",
    "aliases": [
     "Shumshu",
-    "Battle for Shumshu"
+    "Battle for Shumshu",
+    "Kuril Islands",
+    "Invasion of the Kuril Islands",
+    "Kurils"
    ],
    "tier": 5
   },
@@ -3640,6 +3678,114 @@
    "tier": 5
   },
   {
+   "answer": "Battle of El Agheila",
+   "aliases": [
+    "El Agheila",
+    "Battle for El Agheila"
+   ],
+   "tier": 5,
+   "lore": "A desert bottleneck in Libya where Rommel's first offensive began in March 1941, and where the Eighth Army caught up with him in December 1942."
+  },
+  {
+   "answer": "Battle of Hollandia",
+   "aliases": [
+    "Hollandia",
+    "Operation Reckless",
+    "Hollandia landings"
+   ],
+   "tier": 5,
+   "lore": "Allied landings in Dutch New Guinea in April 1944, at today's Jayapura."
+  },
+  {
+   "answer": "Battle of Biak",
+   "aliases": [
+    "Biak",
+    "Battle for Biak"
+   ],
+   "tier": 5,
+   "lore": "A hard fight for the island's airfields off New Guinea, May to August 1944."
+  },
+  {
+   "answer": "Battle of Amba Alagi",
+   "aliases": [
+    "Amba Alagi"
+   ],
+   "tier": 5,
+   "lore": "The Duke of Aosta's last stand in Ethiopia, which ended in his surrender in May 1941."
+  },
+  {
+   "answer": "Naval Battle of Casablanca",
+   "aliases": [
+    "Battle of Casablanca",
+    "Casablanca"
+   ],
+   "tier": 5,
+   "lore": "Fought off Morocco in November 1942, when French ships met the American landings of Operation Torch."
+  },
+  {
+   "answer": "Battle of Cape Bon",
+   "aliases": [
+    "Cape Bon"
+   ],
+   "tier": 5,
+   "lore": "A night action off Tunisia in December 1941, when British and Dutch destroyers sank two Italian cruisers."
+  },
+  {
+   "answer": "Hill 609",
+   "aliases": [
+    "Battle of Hill 609"
+   ],
+   "tier": 5,
+   "lore": "A hill in northern Tunisia taken by the US 34th Infantry Division in April 1943."
+  },
+  {
+   "answer": "Air raids on Townsville",
+   "aliases": [
+    "Townsville",
+    "Bombing of Townsville",
+    "Raid on Townsville"
+   ],
+   "tier": 5,
+   "lore": "Japanese flying boats bombed Townsville three times in July 1942."
+  },
+  {
+   "answer": "Air raids on Horn Island",
+   "aliases": [
+    "Horn Island",
+    "Bombing of Horn Island",
+    "Raids on Horn Island"
+   ],
+   "tier": 5,
+   "lore": "The airfield on Horn Island in the Torres Strait was bombed many times in 1942 and 1943."
+  },
+  {
+   "answer": "Air raid on Exmouth",
+   "aliases": [
+    "Exmouth",
+    "Bombing of Exmouth",
+    "Raid on Exmouth"
+   ],
+   "tier": 5,
+   "lore": "Japanese bombers struck the Exmouth Gulf base in Western Australia in May 1943."
+  },
+  {
+   "answer": "Battle of Bukit Timah",
+   "aliases": [
+    "Bukit Timah"
+   ],
+   "tier": 5,
+   "lore": "Fought for the high ground at the heart of Singapore island in February 1942."
+  },
+  {
+   "answer": "Battle of Pasir Panjang",
+   "aliases": [
+    "Pasir Panjang",
+    "Battle of Opium Hill"
+   ],
+   "tier": 5,
+   "lore": "The Malay Regiment's last stand on Singapore's west coast in February 1942."
+  },
+  {
    "answer": "Battle for Castle Itter",
    "aliases": [
     "Castle Itter",
@@ -3929,7 +4075,8 @@
     "Battle of Isandlwana",
     "Eureka Stockade",
     "Battle of Agincourt",
-    "Agincourt"
+    "Agincourt",
+    "Battle of Hamburger Hill"
    ],
    "reason": "From another war."
   },

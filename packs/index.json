@@ -94,7 +94,7 @@
    "asOf": "2026-11-28",
    "file": "history.json",
    "prompts": 100,
-   "answers": 21806
+   "answers": 21844
   },
   {
    "id": "accounting",
@@ -118,7 +118,7 @@
    "asOf": "2026-11-28",
    "file": "marketing.json",
    "prompts": 100,
-   "answers": 21328
+   "answers": 21333
   },
   {
    "id": "law",

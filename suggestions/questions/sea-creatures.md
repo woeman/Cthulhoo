@@ -1741,7 +1741,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Starry Night Octopus — Callistoctopus luteus
 - Ornate Octopus — Callistoctopus ornatus
 - Gloomy Octopus — Common Sydney octopus | Octopus tetricus | Sydney octopus
-- Atlantic White-spotted Octopus — Callistoctopus macropus
+- Atlantic White-spotted Octopus — Callistoctopus macropus | White-spotted octopus
 - Musky Octopus — Eledone moschata
 - Mototi Octopus
 - Hairy Octopus

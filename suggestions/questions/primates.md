@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (26)
 
-- Human — Humans | Homo sapiens | Human being | Man | Men | Woman | Women | People | Person | Mankind | Humankind | Humanity | Modern human | Anatomically modern human | Homo | Homo sapiens sapiens | Caveman | Me | Myself | You | Us
+- Human — Humans | Homo sapiens | Human being | Man | Men | Woman | Women | People | Person | Mankind | Humankind | Humanity | Modern human | Anatomically modern human | Homo | Homo sapiens sapiens | Caveman | Me | Myself | You | Us | Jane Goodall | Dian Fossey | Biruté Galdikas
 - Bonobo — Pygmy chimpanzee | Pygmy chimp | Gracile chimpanzee | Pan paniscus
 - Macaque — Macaque monkey | Macaca
 - Mandrill — Mandrill monkey | Mandrill baboon | Mandrillus | Mandrillus sphinx
@@ -90,7 +90,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Guinea Baboon
 - Vervet Monkey — Vervet | African green monkey | Chlorocebus
 - Green Monkey — Sabaeus monkey
-- Patas Monkey — Patas | Hussar monkey | Red patas
+- Patas Monkey — Patas | Hussar monkey | Red patas | Erythrocebus
 - De Brazza's Monkey — De Brazza monkey | Brazza's monkey | De Brazza's guenon
 - Diana Monkey — Diana guenon
 - Mona Monkey — Mona guenon
@@ -596,7 +596,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cleese's Woolly Lemur — Cleese's avahi | Cleese's lemur | John Cleese's lemur | Bemaraha woolly lemur | Avahi cleesei
 - Likweli — Likweli monkey | Likweli colobus | Colobus congoensis
 
-## Refused on purpose (19)
+## Refused on purpose (21)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -612,10 +612,12 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Harambe | Koko | Bubbles | Ham the Chimp | Guy the Gorilla | Kanzi | Washoe | Nim Chimpsky | Snowflake | Cheeta | Albert II | Naruto — "A famous individual, not a kind of primate. Name the species."
 - King Kong | Mighty Joe Young | Caesar | Cornelius | Zira | Dr Zaius | Planet of the Apes — "A monster of the cinema, not a species."
 - Donkey Kong | Diddy Kong | Dixie Kong | Cranky Kong | Funky Kong — "A video game ape, not a species."
-- Curious George | Rafiki | King Louie | Abu | King Julien | Mojo Jojo | Marcel the monkey | Grape Ape | Magilla Gorilla | Mr Nilsson — "A character from a book or cartoon, not a species."
+- Curious George | Rafiki | King Louie | Abu | King Julien | Mojo Jojo | Marcel the monkey | Grape Ape | Magilla Gorilla | Mr Nilsson | Mr. Teeny | Marcel — "A character from a book or cartoon, not a species."
 - Tarzan — "Raised by apes in the stories, but a fictional man, not a kind of primate."
 - Monkey King | Sun Wukong | Wukong | Monkey Magic — "Sun Wukong, the trickster hero of the Chinese legend Journey to the West. Not a species."
 - Yeti | Bigfoot | Sasquatch | Abominable Snowman | Yowie | Skunk ape | Orang pendek | Almas | Yeren — "A creature of legend. No one has ever caught one."
 - Missing link — "A phrase, not a species. Evolution never had just one."
 - Piltdown Man | Piltdown — "A famous fake, exposed in 1953: a human skull with an orangutan's jaw."
 - Primeape | Aipom | Ambipom | Infernape | Chimchar | Monferno | Oranguru | Passimians | Grookey | Thwackey | Rillaboom | Annihilape | Pansage | Pansear | Panpour | Simisage | Simisear | Simipour — "A Pokémon, not a primate of this world."
+- Koala | Koalas | Koala bear | Possum | Possums | Sugar glider | Cuscus | Opossum — "A marsupial, not a primate, for all its grip."
+- Raccoon | Raccoons | Meerkat | Meerkats | Red panda | Lemming | Binturong — "Not a primate. The deep checked the family tree."

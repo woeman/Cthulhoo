@@ -12,13 +12,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (11)
 
-- Eddy Merckx — The Cannibal | Eddie Merckx | Merx | Merckx
+- Eddy Merckx — The Cannibal | Eddie Merckx | Merx | Merckx | Merks
 - Bernard Hinault — The Badger | Le Blaireau | Hinault
 - Miguel Induráin — Big Mig | Miguelón | Indurain
 - Chris Froome — Froomey | Froomedog | Christopher Froome | Froome
 - Bradley Wiggins — Wiggo | Sir Bradley Wiggins | Brad Wiggins | Wiggins | Sir Bradley | Sir Brad | Sir Wiggo
 - Geraint Thomas — G | Thomas
-- Tadej Pogačar — Pogi | Pogachar | Pogačar
+- Tadej Pogačar — Pogi | Pogachar | Pogačar | Pog
 - Jonas Vingegaard — Vingegard | Jonas Vingegård | Vingegaard
 - Greg LeMond — Le Mond
 - Alberto Contador — El Pistolero | Pistolero | Contador
@@ -31,7 +31,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cadel Evans — Evans
 - Vincenzo Nibali — The Shark | Shark of Messina | Lo Squalo | Nibali
 - Egan Bernal — Bernal
-- Laurent Fignon — The Professor | Fignon
+- Laurent Fignon — The Professor | Fignon | Le Professeur
 - Jan Ullrich — Ulrich | Jan Ulrich | Ullrich
 - Fausto Coppi — Il Campionissimo | Campionissimo | Coppi
 - Gino Bartali — Gino the Pious | Bartali
@@ -116,7 +116,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Millie Robinson
 
-## Refused on purpose (45)
+## Refused on purpose (50)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -129,7 +129,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Wout van Aert | Van Aert | Wout | Jasper Philipsen | Philipsen | Biniam Girmay | Girmay | Jonathan Milan — "Stage wins and a green jersey, but never the overall title."
 - Fränk Schleck — "Third in 2011, a place behind his brother Andy, whose own win came in 2010."
 - Yates | Adam Yates | Simon Yates — "Neither of the Yates twins has won it."
-- Julian Alaphilippe | Alaphilippe | Thomas Voeckler | Voeckler | Fabian Cancellara | Cancellara | Chris Boardman | Boardman | Tom Simpson | Simpson | Mathieu van der Poel | Van der Poel — "Wore the yellow jersey, but never won the Tour."
+- Julian Alaphilippe | Alaphilippe | Thomas Voeckler | Voeckler | Fabian Cancellara | Cancellara | Chris Boardman | Boardman | Tom Simpson | Simpson | Mathieu van der Poel | Van der Poel | David Millar | Rohan Dennis — "Wore the yellow jersey, but never won the Tour."
 - Romain Bardet | Bardet | Thibaut Pinot | Pinot — "Came close, but no Frenchman has won it since 1985."
 - Primož Roglič | Roglic — "Second in 2020, but never the winner."
 - Remco Evenepoel | Evenepoel | Remco — "Third on his debut in 2024, but he hasn't won it."
@@ -150,7 +150,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Robinson — "Brian Robinson won stages but never the Tour. Give a first name too."
 - Robbie McEwen | McEwen — "Three green jerseys and twelve stage wins, but never the yellow jersey in Paris."
 - Stuart O'Grady | O'Grady — "Wore the yellow jersey in 1998 and 2001, but never won the Tour."
-- Phil Anderson — "The first Australian, and the first rider from outside Europe, in the yellow jersey, in 1981. Never the winner."
+- Phil Anderson | Anderson — "The first Australian, and the first rider from outside Europe, in the yellow jersey, in 1981. Never the winner."
 - Simon Gerrans — "Won a stage and wore yellow in 2013, but never won the Tour."
 - Michael Rogers — "Three world time-trial titles, but never the Tour."
 - Bradley McGee — "Won the 2003 prologue and wore yellow, but never won the Tour."
@@ -162,6 +162,11 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Grace Brown — "Olympic time-trial champion in 2024, but never the winner of the Tour de France Femmes."
 - Amanda Spratt — "Twice a medallist at the world championships, but never the Tour winner."
 - Kathy Watt — "Olympic road race champion in 1992, but never the Tour winner."
-- Julian Dean — "A great lead-out man for others, never the Tour winner himself."
+- Julian Dean | Mark Renshaw — "A great lead-out man for others, never the Tour winner himself."
 - Team Sky | Sky | Ineos | Ineos Grenadiers | US Postal | US Postal Service | Jumbo-Visma | Visma | Visma Lease a Bike | UAE Team Emirates | Astana | Banesto | Festina | Telekom | T-Mobile | Discovery Channel | Saxo Bank | Movistar | Jayco AlUla | Orica | GreenEDGE | Mitchelton-Scott | Lidl-Trek | Quick-Step | Soudal Quick-Step | EF Education — "A team, not a rider. Name who wore yellow into Paris."
 - Yellow jersey | Maillot jaune — "The prize, not a winner. Name who wore it into Paris."
+- Hubert Opperman | Sir Hubert Opperman — "Australia's first great Tour rider, 12th in 1931, but never the winner."
+- Robert Millar — "King of the Mountains in 1984 and fourth overall, but never the winner."
+- Sepp Kuss | Kuss — "Won the 2023 Vuelta a España, but at the Tour he climbs for others."
+- Tom Pidcock | Pidcock — "Won on Alpe d'Huez in 2022, but never the Tour."
+- Joaquim Rodríguez — "Third in 2013, but never the winner."

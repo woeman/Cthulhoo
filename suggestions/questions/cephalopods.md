@@ -136,7 +136,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Starry Night Octopus — Callistoctopus luteus
 - Ornate Octopus — Callistoctopus ornatus
 - Gloomy Octopus — Common Sydney octopus | Octopus tetricus | Sydney octopus
-- Atlantic White-spotted Octopus — Callistoctopus macropus
+- Atlantic White-spotted Octopus — Callistoctopus macropus | White-spotted octopus
 - Musky Octopus — Eledone moschata
 - Mototi Octopus
 - Hairy Octopus
@@ -232,7 +232,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Sea anemone | Anemone | Coral — "A cnidarian, not a cephalopod."
 - Squidward | Squidward Tentacles | Squidward Q. Tentacles — "An octopus, actually, despite the name. But fictional."
 - Ursula — "A sea witch, part octopus, and fictional."
-- Doctor Octopus | Doc Ock — "A comic-book villain with mechanical arms."
+- Doctor Octopus | Doc Ock | Otto Octavius | Octavius — "A comic-book villain with mechanical arms."
 - Sea slug | Nudibranch | Snail | Slug | Conch | Abalone | Limpet | Whelk | Periwinkle | Sea hare | Cowrie | Sea snail | Sea snails | Cone snail — "A mollusc, but a gastropod, not a cephalopod."
 - Sea butterfly | Pteropod | Sea angel — "A tiny swimming sea snail, not a cephalopod."
 - Cephalopod | Cephalopoda — "The whole class. Name one kind."

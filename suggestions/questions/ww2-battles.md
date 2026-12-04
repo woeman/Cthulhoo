@@ -6,7 +6,7 @@ Rules: Any battle, siege, campaign or named military operation of 1939 to 1945, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (391 answers)
+## Accepted now (404 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle of Midway — Midway | Battle for Midway | Battle of Midway 1942
 - Dunkirk evacuation — Dunkirk | Battle of Dunkirk | Operation Dynamo | Evacuation of Dunkirk | Miracle of Dunkirk | Dunkerque | Battle for Dunkirk | Dunkirk 1940
 - Battle of El Alamein — First Battle of El Alamein | 1st Battle of El Alamein | Second Battle of El Alamein | 2nd Battle of El Alamein | Alamein | Battle of Alamein | Operation Lightfoot | El-Alamein | Battle for El Alamein | Second Battle of El Alamein 1942 | Battle of El Alamein 1942
-- Battle of Iwo Jima — Operation Detachment | Iwo Jima | Battle for Iwo Jima
+- Battle of Iwo Jima — Operation Detachment | Iwo Jima | Battle for Iwo Jima | Mount Suribachi | Suribachi
 - Operation Barbarossa — German invasion of the Soviet Union | Invasion of the Soviet Union | Operation Barbarosa | Unternehmen Barbarossa | Barbarossa
 
 ### Tier 2: common (26)
@@ -30,9 +30,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Siege of Leningrad — Blockade of Leningrad | Leningrad blockade | 900-Day Siege | Leningrad | Battle of Leningrad
 - Battle of Berlin — Berlin | Fall of Berlin | Berlin Strategic Offensive | Battle for Berlin
 - Battle of Monte Cassino — Cassino | Battle of Cassino | Battle for Monte Cassino | Monte Cassino
-- Battle of Okinawa — Operation Iceberg | Typhoon of Steel | Okinawa | Battle for Okinawa | Battle of Okinawa 1945
+- Battle of Okinawa — Operation Iceberg | Typhoon of Steel | Okinawa | Battle for Okinawa | Battle of Okinawa 1945 | Okinawa campaign
 - Battle of the Atlantic — U-boat war | U-boat campaign | Atlantic | Battle for the Atlantic
-- The Blitz — London Blitz | Coventry Blitz | Liverpool Blitz | Clydebank Blitz | Belfast Blitz | Hull Blitz | Plymouth Blitz | Manchester Blitz | Birmingham Blitz | Swansea Blitz | Bristol Blitz | Cardiff Blitz | Sheffield Blitz | Southampton Blitz | Portsmouth Blitz | Bombing of Coventry | Coventry raid | Operation Moonlight Sonata | Second Great Fire of London
+- The Blitz — London Blitz | Coventry Blitz | Liverpool Blitz | Clydebank Blitz | Belfast Blitz | Hull Blitz | Plymouth Blitz | Manchester Blitz | Birmingham Blitz | Swansea Blitz | Bristol Blitz | Cardiff Blitz | Sheffield Blitz | Southampton Blitz | Portsmouth Blitz | Bombing of Coventry | Coventry raid | Operation Moonlight Sonata | Second Great Fire of London | Coventry | Coventry bombing
 - Battle of Kursk — Operation Citadel | Unternehmen Zitadelle | Battle of the Kursk Salient | Kursk | Battle for Kursk | Battle of Kursk 1943
 - Battle of Moscow — Operation Typhoon | Defence of Moscow | Defense of Moscow | Moscow | Battle for Moscow
 - Battle of the Coral Sea — Coral Sea | Battle for the Coral Sea
@@ -90,7 +90,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Doolittle Raid — Doolittle | Tokyo Raid | Doolittle's raid | Raid on Doolittle
 - Bombing of Darwin — Battle of Darwin | Darwin raid | Attack on Darwin | Darwin | Raid on Darwin
 - Battle of Kohima — Battle of the Tennis Court | Kohima | Battle for Kohima
-- Battle of Imphal — Imphal | Battle for Imphal
+- Battle of Imphal — Imphal | Battle for Imphal | Imphal and Kohima | Battle of Imphal and Kohima | Imphal-Kohima
 - Burma campaign — Burma | Battle of Burma | Burma Front
 - Battle of Shanghai — Battle of Songhu | Shanghai | Battle for Shanghai
 - Hacksaw Ridge — Maeda Escarpment | Battle of Hacksaw Ridge
@@ -105,7 +105,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bombing of Dresden — Dresden | Firebombing of Dresden | Operation Thunderclap | Raid on Dresden
 - Operation Valkyrie — Valkyrie | 20 July plot | July Plot | Bomb plot
 
-### Tier 4: obscure (111)
+### Tier 4: obscure (112)
 
 - Gold Beach — Gold
 - Sword Beach — Sword
@@ -136,7 +136,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Operation Crusader — Crusader | Battle of Sidi Rezegh | Sidi Rezegh
 - Battle of Gazala — Gazala | Battle for Gazala
 - Battle of Bir Hakeim — Bir Hakeim | Battle for Bir Hakeim
-- Tunisian campaign — Tunisia | Battle of Tunisia | Tunisian | Battle of Tunisian
+- Tunisian campaign — Tunisia | Battle of Tunisia | Tunisian | Battle of Tunisian | Tunis | Fall of Tunis | Bizerte
 - East African campaign — East Africa campaign | East African | Battle of East African
 - Greco-Italian War — Italian invasion of Greece | Greek campaign
 - Invasion of Yugoslavia — April War | Operation 25 | Yugoslavia | Battle of Yugoslavia
@@ -158,7 +158,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vistula–Oder offensive — Vistula-Oder
 - Battle of Königsberg — Konigsberg | Siege of Königsberg | Battle for Königsberg
 - Prague offensive
-- Soviet invasion of Manchuria — Operation August Storm | August Storm | Manchurian Strategic Offensive | Soviet–Japanese War
+- Soviet invasion of Manchuria — Operation August Storm | August Storm | Manchurian Strategic Offensive | Soviet–Japanese War | Manchuria | Invasion of Manchuria
 - Battle of Khalkhin Gol — Battles of Khalkhin Gol | Nomonhan | Battle of Nomonhan | Nomonhan Incident | Khalkhin Gol | Battle for Khalkhin Gol
 - Battle of Savo Island — Savo Island | Battle for Savo Island
 - Naval Battle of Guadalcanal — Battle of Guadalcanal (naval)
@@ -204,7 +204,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Operation Meetinghouse — Bombing of Tokyo | Firebombing of Tokyo | Tokyo firebombing | Great Tokyo air raid | Meetinghouse
 - Operation U-Go — U-Go offensive | U-Go | Japanese invasion of India | Japanese March on Delhi
 - Arakan campaign — Arakan campaign 1942–43 | First Arakan | Second Arakan | Battle of the Arakan | Arakan | Battle of Arakan
-- Sinking of HMAS Sydney — HMAS Sydney | HMAS Sydney and Kormoran | Sydney–Kormoran engagement | Kormoran
+- Sinking of HMAS Sydney — HMAS Sydney | HMAS Sydney and Kormoran | Sydney–Kormoran engagement | Kormoran | Sydney-Kormoran | Sydney and Kormoran | Sydney–Kormoran action
 - Operation Jaywick — Jaywick
 - Borneo campaign (1945) — Borneo campaign | Battle of Balikpapan | Balikpapan | Battle of Labuan | Oboe operations | Labuan | Battle of North Borneo | Borneo | Brunei | Brunei Bay | Battle of Brunei Bay
 - Battle of the St. Lawrence — Battle of the Gulf of St Lawrence | St. Lawrence | Battle for the St. Lawrence
@@ -218,8 +218,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle for Australia — Battle of Australia
 - Solomon Islands campaign — Solomons campaign | Solomon Islands | Solomons
 - Philippines campaign — Liberation of the Philippines
+- Battle of Kota Bharu — Kota Bharu | Kota Baru | Landing at Kota Bharu
 
-### Tier 5: expert (191)
+### Tier 5: expert (203)
 
 - Merville Battery — Battle of Merville Gun Battery | Merville Gun Battery
 - Operation Tonga — British airborne landings in Normandy | Tonga
@@ -292,7 +293,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Slovak National Uprising
 - Battle of the Dukla Pass — Dukla Pass | Battle for the Dukla Pass
 - Prague uprising
-- Battle of Shumshu — Shumshu | Battle for Shumshu
+- Battle of Shumshu — Shumshu | Battle for Shumshu | Kuril Islands | Invasion of the Kuril Islands | Kurils
 - Battle of Tali-Ihantala — Tali-Ihantala | Battle for Tali-Ihantala
 - Battle of Raate Road — Raate Road | Battle for Raate Road
 - Battle of Kollaa — Kollaa | Battle for Kollaa
@@ -412,6 +413,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle of Kranji — Kranji | Battle for Kranji
 - Battle of the Litani River — Litani River | Litani | Battle of Litani River | Battle of the Litani
 - Battle of Damascus (1941) — Damascus | Battle of Damascus | Fall of Damascus | Damascus 1941
+- Battle of El Agheila — El Agheila | Battle for El Agheila
+- Battle of Hollandia — Hollandia | Operation Reckless | Hollandia landings
+- Battle of Biak — Biak | Battle for Biak
+- Battle of Amba Alagi — Amba Alagi
+- Naval Battle of Casablanca — Battle of Casablanca | Casablanca
+- Battle of Cape Bon — Cape Bon
+- Hill 609 — Battle of Hill 609
+- Air raids on Townsville — Townsville | Bombing of Townsville | Raid on Townsville
+- Air raids on Horn Island — Horn Island | Bombing of Horn Island | Raids on Horn Island
+- Air raid on Exmouth — Exmouth | Bombing of Exmouth | Raid on Exmouth
+- Battle of Bukit Timah — Bukit Timah
+- Battle of Pasir Panjang — Pasir Panjang | Battle of Opium Hill
 
 ### Tier 6: rare jackpots (3)
 
@@ -437,7 +450,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - VE Day | VJ Day | Victory in Europe Day | Victory over Japan Day — "A day of victory, not a battle."
 - Phoney War | Phony War | Sitzkrieg — "A long, uneasy lull, with barely any fighting in the West."
 - Blitzkrieg | Lightning war — "A way of fighting, not a battle."
-- Battle of Inchon | Inchon | Battle of Chosin Reservoir | Chosin Reservoir | Pork Chop Hill | Battle of Dien Bien Phu | Dien Bien Phu | Khe Sanh | Battle of Khe Sanh | Tet Offensive | Battle of Hue | Battle of Ia Drang | Hamburger Hill | Battle of Goose Green | Goose Green | Battle of Mount Tumbledown | Guernica | Bombing of Guernica | Battle of the Ebro | Battle of Jarama | Siege of Madrid | Operation Desert Storm | Desert Storm | Battle of Mogadishu | Black Hawk Down | Falklands War | Korean War | Vietnam War | Spanish Civil War | Battle of Waterloo | Waterloo | Battle of Hastings | Battle of Trafalgar | Battle of Gettysburg | Long Tan | Battle of Long Tan | Kapyong | Battle of Kapyong | Coral–Balmoral | Battle of Coral–Balmoral | Maryang San | Battle of Maryang San | Hastings | Trafalgar | Gettysburg | Crimean War | Charge of the Light Brigade | Light Brigade | Battle of Balaclava | Balaclava | Rorke's Drift | Battle of Isandlwana | Eureka Stockade | Battle of Agincourt | Agincourt — "From another war."
+- Battle of Inchon | Inchon | Battle of Chosin Reservoir | Chosin Reservoir | Pork Chop Hill | Battle of Dien Bien Phu | Dien Bien Phu | Khe Sanh | Battle of Khe Sanh | Tet Offensive | Battle of Hue | Battle of Ia Drang | Hamburger Hill | Battle of Goose Green | Goose Green | Battle of Mount Tumbledown | Guernica | Bombing of Guernica | Battle of the Ebro | Battle of Jarama | Siege of Madrid | Operation Desert Storm | Desert Storm | Battle of Mogadishu | Black Hawk Down | Falklands War | Korean War | Vietnam War | Spanish Civil War | Battle of Waterloo | Waterloo | Battle of Hastings | Battle of Trafalgar | Battle of Gettysburg | Long Tan | Battle of Long Tan | Kapyong | Battle of Kapyong | Coral–Balmoral | Battle of Coral–Balmoral | Maryang San | Battle of Maryang San | Hastings | Trafalgar | Gettysburg | Crimean War | Charge of the Light Brigade | Light Brigade | Battle of Balaclava | Balaclava | Rorke's Drift | Battle of Isandlwana | Eureka Stockade | Battle of Agincourt | Agincourt | Battle of Hamburger Hill — "From another war."
 - Guns of Navarone | Navarone | Where Eagles Dare | Kelly's Heroes | Operation Kino | Inglourious Basterds | The Dirty Dozen | Saving Private Ryan — "A battle of fiction. Navarone was invented for the novel."
 - Bridge on the River Kwai | River Kwai | Battle of the River Kwai — "The film's raid is fiction, though the prisoners' railway bridge was real."
 - Battle of Brisbane — "A brawl between Allied servicemen in 1942, not a battle."

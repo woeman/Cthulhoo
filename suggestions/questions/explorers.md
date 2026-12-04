@@ -6,7 +6,7 @@ Rules: Any real explorer of land, sea, ice, sky or space, from any age. Astronau
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (474 answers)
+## Accepted now (499 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -73,7 +73,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Francisco Vázquez de Coronado — Coronado
 - Juan Sebastián Elcano — Elcano | del Cano | Juan Sebastián del Cano
 - Francisco de Orellana — Orellana
-- Henry the Navigator — Prince Henry the Navigator | Infante Henrique
+- Henry the Navigator — Prince Henry the Navigator | Infante Henrique | Prince Henry
 - Samuel de Champlain — Champlain
 - Giovanni da Verrazzano — Verrazzano | Verrazano
 - Martin Frobisher — Frobisher
@@ -124,7 +124,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Steve Irwin — The Crocodile Hunter
 - Kupe
 
-### Tier 4: obscure (133)
+### Tier 4: obscure (137)
 
 - Louis Antoine de Bougainville — Bougainville
 - Jean-François de La Pérouse — La Pérouse | Jean-François de Galaup
@@ -150,7 +150,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Johann Ludwig Burckhardt — Burckhardt | Jean Louis Burckhardt
 - Wilfred Thesiger — Thesiger
 - Freya Stark — Stark
-- Isabella Bird — Bird
+- Isabella Bird — Bird | Isabella Bird Bishop | Isabella Bishop
 - Sven Hedin — Hedin
 - Nikolai Przhevalsky — Przhevalsky | Przewalski | Przhevalski
 - Aurel Stein — Stein
@@ -259,8 +259,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Charles Heaphy — Heaphy
 - Julius von Haast — Julius Haast | Haast
 - Voyager — Voyager 1 | Voyager 2 | Voyager probes | Voyager probe
+- Bungaree
+- Robyn Davidson
+- Ross Smith — Sir Ross Smith | Ross and Keith Smith | Keith and Ross Smith
+- Mau Piailug — Mau | Pius Mau Piailug
 
-### Tier 5: expert (233)
+### Tier 5: expert (254)
 
 - Humphrey Gilbert — Gilbert
 - Jacob Roggeveen — Roggeveen
@@ -268,7 +272,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Philip Carteret — Carteret
 - John Byron — Byron
 - Alessandro Malaspina — Malaspina
-- Antoine Bruni d'Entrecasteaux — d'Entrecasteaux | Entrecasteaux
+- Antoine Bruni d'Entrecasteaux — d'Entrecasteaux | Entrecasteaux | Bruni d'Entrecasteaux
 - Nicolas Baudin — Baudin
 - Adam Johann von Krusenstern — Krusenstern
 - Juan Rodríguez Cabrillo — Cabrillo
@@ -495,6 +499,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Curiosity — Curiosity rover
 - Perseverance — Perseverance rover
 - Opportunity — Opportunity rover | Oppy
+- Louis de Freycinet — Freycinet | Louis Claude de Freycinet
+- Alexander Forrest
+- Yuranigh
+- Wylie
+- Louis Hennepin — Hennepin | Father Hennepin
+- Jan Carstensz — Carstensz | Jan Carstenszoon
+- Pieter Nuyts — Nuyts
+- Mikhail Lazarev — Lazarev
+- Louis Bernacchi — Bernacchi
+- Jesse Martin
+- Jeannette Piccard
+- Thomas Button
+- Richard Spruce — Spruce
+- Harry St John Philby — St John Philby | Jack Philby
+- Charles Doughty — Charles Montagu Doughty | Doughty
+- Fanny Bullock Workman — Fanny Workman
+- Ynés Mexía
+- Osa Johnson
+- Nancy Bird Walton — Nancy Bird
+- Keith Smith — Sir Keith Smith
+- Nainoa Thompson
 
 ### Tier 6: rare jackpots (3)
 
@@ -502,15 +527,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hanno the Navigator — Hanno
 - Ewart Grogan — Grogan
 
-## Refused on purpose (12)
+## Refused on purpose (14)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Dora the Explorer | Dora | Indiana Jones | Indy | Lara Croft | Phileas Fogg | Captain Nemo | Nemo | Robinson Crusoe | Lemuel Gulliver | Gulliver | Sinbad | Sinbad the Sailor | Captain Kirk | James T. Kirk | Jean-Luc Picard | Buzz Lightyear | Tintin | Allan Quatermain | Professor Challenger | Moana | Captain Haddock | Nathan Drake | Carl Fredricksen | Charles Muntz | Christopher Robin — "An explorer of fiction, not of history."
+- Dora the Explorer | Dora | Indiana Jones | Indy | Lara Croft | Phileas Fogg | Captain Nemo | Nemo | Robinson Crusoe | Lemuel Gulliver | Gulliver | Sinbad | Sinbad the Sailor | Captain Kirk | James T. Kirk | Jean-Luc Picard | Buzz Lightyear | Tintin | Allan Quatermain | Professor Challenger | Moana | Captain Haddock | Nathan Drake | Carl Fredricksen | Charles Muntz | Christopher Robin | Diego | Go, Diego, Go! — "An explorer of fiction, not of history."
 - Odysseus | Ulysses | Jason and the Argonauts | Argonauts | Aeneas | Gilgamesh | Maui — "A wanderer of legend, not of history."
 - Nellie Bly — "A journalist who raced around the world in 72 days, rather than an explorer."
 - Davy Crockett — "A frontiersman and congressman, rather than an explorer."
-- Howard Carter | Heinrich Schliemann | Schliemann | Arthur Evans | Leonard Woolley | Mary Leakey | Louis Leakey — "An archaeologist, who dug rather than explored."
+- Howard Carter | Heinrich Schliemann | Schliemann | Arthur Evans | Leonard Woolley | Mary Leakey | Louis Leakey | Lord Carnarvon — "An archaeologist, who dug rather than explored."
 - Pocahontas — "A Powhatan woman remembered for meeting the English settlers, rather than an explorer."
 - Alexander the Great | Genghis Khan | Julius Caesar | Napoleon — "A conqueror rather than an explorer."
 - Jules Verne | H. G. Wells — "A writer who sent his characters on journeys he never made himself."
@@ -518,3 +543,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Elon Musk | Musk — "He builds rockets, but has never flown on one."
 - Jeff Bezos | Bezos | William Shatner | Shatner | Katy Perry — "A passenger on a ten-minute hop to the edge of space, not an explorer."
 - Benjamin Franklin — "A founding father, not an explorer. A Sir John of that name is another matter."
+- Endeavour | HMS Endeavour | HMB Endeavour | Erebus | HMS Erebus | Terror | HMS Terror | HMS Beagle | Santa Maria | Golden Hind | Hōkūleʻa | Fram | Endurance | Nimrod | Kon-Tiki — "A ship, not an explorer. Name who sailed her."
+- Conquistador | Conquistadors | Conquistadores | Explorer | Explorers | Navigator | Navigators | Viking | Vikings — "A kind of adventurer, not one of them. Name one."

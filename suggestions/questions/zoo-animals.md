@@ -169,7 +169,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Indian Leopard
 - King Cheetah — King cheetahs
 - Ape — Apes
-- Human — Humans | Homo sapiens | Human being | Man | Men | Woman | Women | People | Person | Mankind | Humankind | Humanity | Modern human | Anatomically modern human | Homo | Homo sapiens sapiens | Caveman | Me | Myself | You | Us
+- Human — Humans | Homo sapiens | Human being | Man | Men | Woman | Women | People | Person | Mankind | Humankind | Humanity | Modern human | Anatomically modern human | Homo | Homo sapiens sapiens | Caveman | Me | Myself | You | Us | Jane Goodall | Dian Fossey | Biruté Galdikas
 - Marmoset — Marmoset monkey | Callithrix | Callitrichid | Marmost
 - Tamarin — Tamarin monkey | Saguinus
 - Howler Monkey — Howler | Alouatta
@@ -226,7 +226,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Guinea Baboon
 - Vervet Monkey — Vervet | African green monkey | Chlorocebus
 - Green Monkey — Sabaeus monkey
-- Patas Monkey — Patas | Hussar monkey | Red patas
+- Patas Monkey — Patas | Hussar monkey | Red patas | Erythrocebus
 - De Brazza's Monkey — De Brazza monkey | Brazza's monkey | De Brazza's guenon
 - Diana Monkey — Diana guenon
 - Mona Monkey — Mona guenon

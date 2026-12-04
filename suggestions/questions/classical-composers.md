@@ -6,7 +6,7 @@ Rules: Any composer of Western classical music, from medieval chant to living co
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1073 answers)
+## Accepted now (1100 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -271,7 +271,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Joseph Bologne — Chevalier de Saint-Georges | Saint-Georges | Bologne
 - Florence Price — Price
 - William Grant Still
-- Amy Beach
+- Amy Beach — Amy Marcy Cheney Beach
 - Fanny Mendelssohn — Fanny Hensel
 - Turlough O'Carolan — O'Carolan | Carolan
 - Bernard Herrmann — Herrmann
@@ -293,7 +293,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Randy Newman — Newman
 - Ferde Grofé — Grofé
 
-### Tier 5: expert (799)
+### Tier 5: expert (826)
 
 - Léonin — Leoninus
 - Pérotin — Perotinus
@@ -355,7 +355,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jean-Marie Leclair — Leclair
 - Michel Richard Delalande — Lalande | Delalande
 - André Campra — Campra
-- Élisabeth Jacquet de La Guerre
+- Élisabeth Jacquet de La Guerre — Jacquet de La Guerre
 - Joseph Bodin de Boismortier — Boismortier
 - Jean-Féry Rebel — Rebel
 - Matthew Locke — Locke
@@ -918,7 +918,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Margaret Sutherland
 - Alfred Hill
 - Arthur Benjamin
-- George Dreyfus
+- George Dreyfus — Dreyfus
 - Bruce Rowland
 - Deborah Cheetham — Deborah Cheetham Fraillon
 - John Psathas — Psathas
@@ -1026,7 +1026,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Madan Mohan
 - Ephraim Amu
 - Halim El-Dabh
-- Kevin Volans
+- Kevin Volans — Volans
 - Kosaku Yamada
 - Rentarō Taki
 - He Zhanhao
@@ -1094,6 +1094,33 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Iva Davies
 - Richard Tognetti — Tognetti
 - Nannerl Mozart — Maria Anna Mozart | Nannerl | Mozart's sister | Marianne Mozart
+- Takashi Yoshimatsu — Yoshimatsu
+- Dobrinka Tabakova — Tabakova
+- Leó Weiner
+- Cassandra Miller
+- Chaya Czernowin — Czernowin
+- Betty Beath
+- Sally Whitwell
+- Raffaele Marcellino
+- Martin Wesley-Smith — Wesley-Smith
+- Calvin Bowman
+- Gordon Jacob
+- Tigran Mansurian — Mansurian
+- Avet Terterian — Terterian
+- Poul Ruders — Ruders
+- Kurt Atterberg — Atterberg
+- Geirr Tveitt — Tveitt
+- Harald Sæverud — Sæverud
+- Daníel Bjarnason
+- Yasushi Akutagawa — Akutagawa
+- Akin Euba — Euba
+- Joshua Uzoigwe — Uzoigwe
+- Bongani Ndodana-Breen — Ndodana-Breen
+- William Levi Dawson — William Dawson
+- Ulysses Kay
+- Julia Perry
+- Undine Smith Moore
+- Augusta Read Thomas
 
 ### Tier 6: rare jackpots (3)
 

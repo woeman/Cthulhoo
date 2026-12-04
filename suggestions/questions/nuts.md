@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (8)
 
-- Coconut — Coco | Nariyal
+- Coconut — Coco | Nariyal | Coconut meat | Coconut flesh | Desiccated coconut | Shredded coconut
 - Acorn — Oak nut | Acorn nut
 - Black walnut — American black walnut | Eastern black walnut
 - Hickory nut — Shagbark hickory | Shellbark hickory | Shagbark | Shellbark | Mockernut | Hickory | Shagbark hickory nut | Shellbark hickory nut | Shagbark nut | Shellbark nut
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Chinquapin — Chinkapin
 - Heartnut — Japanese walnut
-- Bunya nut — Bunya pine nut | Bunya | Bunya bunya | Bunya bunya nut
+- Bunya nut — Bunya pine nut | Bunya | Bunya bunya | Bunya bunya nut | Bunya pine
 - Sacha inchi — Inca peanut | Inca inchi | Sacha peanut | Mountain peanut
 - Fox nut — Makhana | Phool makhana | Gorgon nut
 - Baru nut — Baru almond | Barukas | Baru
@@ -93,16 +93,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coco de mer — Double coconut | Sea coconut | Seychelles nut
 - Buah keluak — Keluak | Kluwak | Pangium
 
-## Refused on purpose (16)
+## Refused on purpose (18)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Nut | Nuts | Mixed nuts | Tree nut | Nut mix | Trail mix | Salted nuts | Roasted nuts — "Which nut?"
+- Nut | Nuts | Mixed nuts | Tree nut | Nut mix | Trail mix | Salted nuts | Roasted nuts | Scroggin | Gorp — "Which nut?"
 - Nutmeg | Mace — "A spice, not a nut."
 - Doughnut | Donut — "A cake, not a nut."
 - Butternut squash — "A squash, not a nut."
 - Water chestnut | Chinese water chestnut — "The crunchy one is a corm from a water plant, not a nut."
-- Peanut butter | Nutella | Marzipan | Praline | Nougat | Almond milk | Nut milk | Nut butter | Almond butter | Cashew butter | Nut roast | Frangipane | Gianduja | Baklava | Peanut brittle | Satay | Coconut milk | Coconut water | Almond flour | Ground almonds — "Made from nuts, but not a nut."
+- Peanut butter | Nutella | Marzipan | Praline | Nougat | Almond milk | Nut milk | Nut butter | Almond butter | Cashew butter | Nut roast | Frangipane | Gianduja | Baklava | Peanut brittle | Satay | Coconut milk | Coconut water | Almond flour | Ground almonds | Almond meal | Hazelnut meal — "Made from nuts, but not a nut."
 - Ginger nut | Ginger snap — "A biscuit, not a nut."
 - Walnut Whip | Snickers | Topic | Peanut M&M's — "A chocolate sweet, not a nut."
 - Sunflower seed | Pumpkin seed | Pepita | Sesame | Sesame seed | Chia | Chia seed | Flaxseed | Linseed | Poppy seed | Melon seed | Watermelon seed | Egusi | Hemp seed | Hemp heart — "A seed, not a nut."
@@ -113,3 +113,5 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - KP | KP Nuts | Planters | Mr Peanut | Blue Diamond | Beer Nuts — "A brand, not a nut."
 - Corn nuts — "Toasted maize, not a nut."
 - Cocoa bean | Cacao | Cocoa | Cacao nib | Coffee bean — "A bean for chocolate or coffee, not a nut."
+- Avocado | Avocado seed | Avocado stone | Mango seed | Mango stone | Olive | Olives | Dates | Lychee | Longan | Rambutan | Cherry pit | Cherry stone | Peach stone | Plum stone — "A fruit with a stone, not a nut."
+- Raisin | Raisins | Sultana | Sultanas | Prune | Prunes | Currant | Currants | Dried apricot | Dried fig — "Dried fruit, not a nut."
