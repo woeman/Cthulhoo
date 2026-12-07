@@ -1,4 +1,4 @@
-"""Draws the Cthulhoo wordmark and the porthole-eye mark (the app icons and favicon: draw_app_icon.py).
+"""Draws the Cthulhoo wordmark and the porthole-eye mark (the app icons and favicon: make_app_icons.py).
 
     python3 art/tools/draw_logo.py
 
@@ -199,7 +199,7 @@ def main():
     write(os.path.join(OUT, 'mark.svg'), svg(4 * R + 26, 2 * R + 12, body, title='Cthulhoo mark',
           desc='The double O: two porthole eyes. Uses currentColor.'))
 
-    # The app icons and the favicon are drawn by draw_app_icon.py (the Sleeper rising, since Dec 2026).
+    # The app icons and the favicon are made by make_app_icons.py from Will's eye-and-bell painting.
     print('logo assets written to', OUT)
 
 
