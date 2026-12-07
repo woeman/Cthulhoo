@@ -528,7 +528,8 @@
    "aliases": [
     "Allied invasion of southern France",
     "Operation Anvil",
-    "Dragoon"
+    "Dragoon",
+    "Invasion of Southern France"
    ],
    "tier": 3
   },
@@ -738,7 +739,8 @@
    "answer": "Battle of Peleliu",
    "aliases": [
     "Peleliu",
-    "Battle for Peleliu"
+    "Battle for Peleliu",
+    "Operation Stalemate II"
    ],
    "tier": 3
   },
@@ -957,6 +959,42 @@
    ],
    "tier": 3,
    "lore": "An emergency plan for Germany's Replacement Army, set in motion by the plotters of 20 July 1944 after Stauffenberg's bomb. Hitler lived, and it collapsed by nightfall."
+  },
+  {
+   "answer": "Vienna Offensive",
+   "aliases": [
+    "Battle of Vienna",
+    "Siege of Vienna 1945"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fall of the Philippines",
+   "aliases": [
+    "Philippines campaign 1941-42"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Battle of Java",
+   "tier": 3
+  },
+  {
+   "answer": "Battle for Henderson Field",
+   "aliases": [
+    "Battle of Henderson Field",
+    "Henderson Field"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Raid at Cabanatuan",
+   "aliases": [
+    "Great Raid",
+    "Cabanatuan Raid",
+    "Raid on Cabanatuan"
+   ],
+   "tier": 3
   },
   {
    "answer": "Gold Beach",
@@ -1338,7 +1376,8 @@
    "aliases": [
     "Caucasus",
     "Operation Edelweiss",
-    "Battle for the Caucasus"
+    "Battle for the Caucasus",
+    "Caucasus Campaign"
    ],
    "tier": 4
   },
@@ -1487,7 +1526,8 @@
    "answer": "Battle of Kwajalein",
    "aliases": [
     "Kwajalein",
-    "Battle for Kwajalein"
+    "Battle for Kwajalein",
+    "Operation Flintlock"
    ],
    "tier": 4
   },
@@ -1781,7 +1821,8 @@
     "Ploiești raid",
     "Raid on Ploiești",
     "Ploiești",
-    "Tidal Wave"
+    "Tidal Wave",
+    "Bombing of Ploesti"
    ],
    "tier": 4
   },
@@ -1992,6 +2033,141 @@
    ],
    "tier": 4,
    "lore": "The Japanese landing in Malaya on 8 December 1941, which began about an hour before the attack on Pearl Harbor."
+  },
+  {
+   "answer": "Operation Lumberjack",
+   "tier": 4
+  },
+  {
+   "answer": "Battle of Gembloux",
+   "aliases": [
+    "Gembloux"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Operation Lüttich",
+   "aliases": [
+    "Mortain Counterattack"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Battle of St. Vith",
+   "aliases": [
+    "Saint-Vith",
+    "St Vith",
+    "Battle of Saint Vith"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Battle of Elsenborn Ridge",
+   "aliases": [
+    "Elsenborn Ridge"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Operation Grenade",
+   "tier": 4
+  },
+  {
+   "answer": "Operation Perch",
+   "tier": 4
+  },
+  {
+   "answer": "Battle of Nuremberg",
+   "tier": 4
+  },
+  {
+   "answer": "Battle of Tolvajärvi",
+   "aliases": [
+    "Tolvajarvi"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Battle of Brody",
+   "aliases": [
+    "Battle of Dubno",
+    "Battle of Brody-Dubno",
+    "Battle of Dubno-Lutsk-Brody"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Battle of Voronezh",
+   "aliases": [
+    "Voronezh"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Operation Kutuzov",
+   "tier": 4
+  },
+  {
+   "answer": "Operation Polkovodets Rumyantsev",
+   "aliases": [
+    "Belgorod-Kharkov Offensive"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Lvov-Sandomierz Offensive",
+   "aliases": [
+    "Lvov-Sandomierz Operation",
+    "Lviv-Sandomierz Offensive"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Battle of Tannenberg Line",
+   "aliases": [
+    "Tannenberg Line"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Battle of Pindus",
+   "tier": 4
+  },
+  {
+   "answer": "Battle of Gela",
+   "tier": 4
+  },
+  {
+   "answer": "Operation Slapstick",
+   "tier": 4
+  },
+  {
+   "answer": "Battle of Rimini",
+   "tier": 4
+  },
+  {
+   "answer": "Battle of the Neretva",
+   "aliases": [
+    "Neretva",
+    "Fourth Enemy Offensive"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Battle of the Sutjeska",
+   "aliases": [
+    "Sutjeska",
+    "Fifth Enemy Offensive",
+    "Case Black"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Battle of Vella Gulf",
+   "aliases": [
+    "Vella Gulf"
+   ],
+   "tier": 4
   },
   {
    "answer": "Merville Battery",
@@ -2221,7 +2397,9 @@
    "answer": "Battle of Calabria",
    "aliases": [
     "Calabria",
-    "Battle for Calabria"
+    "Battle for Calabria",
+    "Punta Stilo",
+    "Battle of Punta Stilo"
    ],
    "tier": 5
   },
@@ -2503,7 +2681,8 @@
    "aliases": [
     "Kamenets-Podolsky",
     "Battle of the Kamenets-Podolsky Pocket",
-    "Kamenets-Podolsky Gap"
+    "Kamenets-Podolsky Gap",
+    "Hube's Pocket"
    ],
    "tier": 5
   },
@@ -2674,7 +2853,9 @@
    "aliases": [
     "Tenaru",
     "Battle for the Tenaru",
-    "Battle of Tenaru"
+    "Battle of Tenaru",
+    "Alligator Creek",
+    "Battle of Alligator Creek"
    ],
    "tier": 5
   },
@@ -3142,7 +3323,8 @@
     "Truk Lagoon raid",
     "Battle of Truk Lagoon",
     "Truk",
-    "Hailstone"
+    "Hailstone",
+    "Truk Raid"
    ],
    "tier": 5
   },

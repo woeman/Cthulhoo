@@ -683,6 +683,9 @@
   },
   {
    "answer": "Metalepsis",
+   "aliases": [
+    "Transumption"
+   ],
    "tier": 4
   },
   {
@@ -708,6 +711,13 @@
   },
   {
    "answer": "Parenthesis",
+   "tier": 4
+  },
+  {
+   "answer": "Tetracolon",
+   "aliases": [
+    "Tetracolon climax"
+   ],
    "tier": 4
   },
   {

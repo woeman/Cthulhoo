@@ -3281,6 +3281,13 @@
    "tier": 4
   },
   {
+   "answer": "Antiochus's Daughter",
+   "aliases": [
+    "Daughter of Antiochus"
+   ],
+   "tier": 4
+  },
+  {
    "answer": "Voltemand",
    "aliases": [
     "Voltimand"
@@ -4560,6 +4567,42 @@
   },
   {
    "answer": "The Tailor",
+   "tier": 5
+  },
+  {
+   "answer": "Haberdasher",
+   "tier": 5
+  },
+  {
+   "answer": "Garter King-at-Arms",
+   "aliases": [
+    "Garter King of Arms"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Lord Chancellor",
+   "tier": 5
+  },
+  {
+   "answer": "Surveyor",
+   "aliases": [
+    "Buckingham's Surveyor"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Aedile",
+   "aliases": [
+    "Aediles"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Jeweller",
+   "aliases": [
+    "Jeweler"
+   ],
    "tier": 5
   },
   {

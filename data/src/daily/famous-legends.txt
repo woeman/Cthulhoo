@@ -23,7 +23,7 @@ rules: Any well-known legend, myth or legendary person, creature, place or thing
 2 Bigfoot | Big Foot | Sasquatch | Sasquach | Sasquatsch
 2 Yeti | Abominable Snowman | Yetti | Abominable Snow Man
 2 Minotaur | The Minotaur | Minotour | Minataur | Theseus and the Minotaur | The Labyrinth | Labyrinth
-2 Hercules | Heracles | Herakles | Herculese | Hercules's labours | Labours of Hercules | Twelve Labours | Labors of Hercules | Herculies
+2 Hercules | Heracles | Herakles | Herculese | Hercules's labours | Labours of Hercules | Twelve Labours | Labors of Hercules | Herculies | Twelve Labours of Hercules
 2 Achilles | Achilles' heel | Achilles heel | Achillies | Achiles | Akilles
 2 Trojan War | Troy | Siege of Troy | Fall of Troy | Helen of Troy | Helen | The Iliad | Iliad
 2 Odyssey | The Odyssey | Odysseus | Ulysses | Odysseous | Odyseus | Odissey
@@ -93,7 +93,7 @@ rules: Any well-known legend, myth or legendary person, creature, place or thing
 2 Mummy | The Mummy | Mummies
 3 Ra | Sun god Ra | Amun-Ra | Amun Ra
 3 Anubis | Anubus
-3 Osiris | Isis and Osiris | Osirus
+3 Osiris | Isis and Osiris | Osirus | Osiris and Isis
 3 Mayan prophecy | 2012 prophecy | Mayan calendar | End of the world 2012 | 2012 Mayan apocalypse
 3 Quetzalcoatl | Feathered Serpent | Quetzalcatl | Kukulkan
 3 Easter Island heads | Moai | Easter Island statues
@@ -119,7 +119,7 @@ rules: Any well-known legend, myth or legendary person, creature, place or thing
 3 Selkies | Selkie | Silkie | Seal people
 2 Ghost ships | Mary Celeste | The Mary Celeste | Marie Celeste
 2 Sisyphus | Sisiphus | Sysiphus | Sisyphus's boulder
-3 Pygmalion | Pygmalian | Galatea
+3 Pygmalion | Pygmalian | Galatea | Pygmalion and Galatea
 3 Echo | Echo and Narcissus
 2 Theseus | Thesius | Theseus and Ariadne | Ariadne
 2 Cupid and Psyche | Cupid | Eros | Psyche | Eros and Psyche
@@ -199,8 +199,79 @@ rules: Any well-known legend, myth or legendary person, creature, place or thing
 3 Griffin | Gryphon | Griffon
 3 Manticore
 3 Behemoth | Leviathan
+3 Mothman
+3 Jersey Devil
+3 Wendigo | Windigo
+3 Tantalus
+3 Persephone and Hades
+3 Scylla and Charybdis
+3 Chimera
+3 Apple of Discord | Judgment of Paris
+3 John Henry
+3 Pecos Bill
+3 Davy Crockett
+3 Siegfried | Sigurd | Nibelungenlied
+3 Cú Chulainn | Cu Chulainn
+3 Seven Cities of Gold | Cibola
+3 Baba Yaga
+3 Firebird | Zhar-ptitsa
+3 Queen of Sheba
+3 Lilith
+3 Four Horsemen of the Apocalypse
+3 Jade Emperor
+3 Momotarō | Momotaro | Peach Boy
+3 Tale of the Bamboo Cutter | Princess Kaguya | Kaguya-hime
+3 Amaterasu
+3 Kappa
+3 Tengu
+3 Tanuki
+3 Forty-seven Ronin | 47 Ronin
+3 Mahabharata
+3 Naga
+3 Thunderbird
+3 Skinwalker
+3 Eye of Horus
 6 Hy-Brasil | Hy Brasil :: A phantom island drawn west of Ireland on real sea charts for centuries, said to rise out of the mist only once every seven years.
 6 Cantre'r Gwaelod :: A drowned kingdom said to lie under Cardigan Bay in Wales, lost when a watchman let the sea through the floodgates. Its bells still ring below.
+4 Lorelei
+4 Wild Hunt
+4 Children of Lir
+4 Spring-heeled Jack
+4 Black Shuck
+4 Prester John
+4 Wandering Jew
+4 Pope Joan
+4 Koschei the Deathless | Koschei
+4 Roc
+4 Legend of the White Snake | White Snake
+4 Cowherd and the Weaver Girl
+4 Pangu
+4 Nuwa
+4 Urashima Tarō | Urashima Taro
+4 Yamata no Orochi | Orochi
+4 Yuki-onna
+4 Kuchisake-onna | Slit-Mouthed Woman
+4 Garuda
+4 Gumiho | Kumiho
+4 Mami Wata
+4 Tiddalik | Tiddalik the Frog
+4 Menehune
+4 Taniwha
+4 Raven Steals the Sun
+4 Sedna
+4 Kokopelli
+4 Hyperborea
+4 Thule | Ultima Thule
+4 Oak Island Money Pit | Oak Island
+5 Tam Lin
+5 Dangun | Tangun
+5 Popocatépetl and Iztaccíhuatl
+5 White Buffalo Calf Woman
+5 Lyonesse
+5 Ys | Ker-Ys
+5 Kitezh | Invisible City of Kitezh
+5 City of Brass
+5 Barbarossa
 2~ Salem witch trials | Salem witches | Salem witch | Salem :: Sadly real history, not a legend, though the legends grew from it. Counted.
 2~ Harry Potter | Hogwarts | Narnia | Middle-earth | Lord of the Rings :: A modern novel, not a legend, but it borrows from plenty. The deep lets it pass.
 x Legend | Myth | Mythology | Story | Folk tale | Folklore | Fable | Tale :: Which one? The deep wants a name.
