@@ -113,8 +113,8 @@ Sprite ids: `tier-1` … `tier-6`, `refused` (tiers-sprite); `ward`, `ward-spent
 ## App icons
 
 `app-icon` is full bleed, for iOS and stores, which cut their own rounded corners.
-`app-icon-maskable` keeps the Sleeper's head and eyes inside the middle 80 % circle, for Android launchers,
-which cut circles and squircles. `app-icon-monochrome` is the Sleeper as one bold white silhouette with the eyes cut through,
+`app-icon-maskable` shrinks the painting a little so the eye sits inside the middle 80 % circle, for Android launchers,
+which cut circles and squircles. `app-icon-monochrome` is a white silhouette of the eye (kept, but left out of the game's manifest since Dec 2026 so Android shows the painting even with themed icons on),
 for Android's themed icons, which keep only its shape and paint it in the person's colours.
 In the page and the web app manifest:
 
@@ -165,7 +165,7 @@ Every asset is drawn by a script, from fixed random seeds, so the output is repe
 | What | Command | Needs |
 |---|---|---|
 | tokens.css, tokens.js | `node art/tools/build-tokens.mjs` | Node 18+ |
-| app icons and favicon (SVG) | `python3 art/tools/draw_app_icon.py` | Python 3 |
+| app icons and favicon (from Will's painting `logo/source/eye-and-bell.png`) | `python3 art/tools/make_app_icons.py` | Python 3 and Pillow |
 | logo (SVG) | `python3 art/tools/draw_logo.py` | Python 3, fontTools and brotli (it reads the IM Fell SC letter shapes from `fonts/`) |
 | seals, marks and the Drowned Script | `python3 art/tools/draw_glyphs.py` | Python 3 |
 | icons | `python3 art/tools/draw_icons.py` | Python 3 |
