@@ -1,0 +1,66 @@
+id: ancient-civilisations
+text: Name an ancient civilisation.
+category: history
+flavor: Empires rise and fall. The deep remembers the ones that sank.
+rules: Any civilisation or culture before roughly 500 CE.
+---
+1 Egypt | Ancient Egypt | Egyptian
+1 Rome | Roman | Ancient Rome
+1 Greece | Ancient Greece | Greek
+1 Mesopotamia | Sumer | Sumerian
+1 Babylon | Babylonian
+1 Persia | Persian | Achaemenid
+1 China | Ancient China | Chinese
+1 Maya | Mayan
+1 Aztec | Aztecs
+1 Inca | Incan
+1 Indus Valley | Harappan
+1 Assyria | Assyrian
+1 Phoenicia | Phoenician
+1 Carthage | Carthaginian
+1 Celts | Celtic
+2 Hittite | Hittites
+2 Akkadian | Akkad
+2 Minoan | Minoans | Crete
+2 Mycenaean | Mycenae
+2 Etruscan | Etruscans
+2 Olmec
+2 Toltec
+2 Zapotec
+2 Kush | Nubian
+2 Ethiopia | Aksum | Axum
+2 Scythian | Scythians
+2 Parthian | Parthia
+2 Seleucid
+2 Ptolemaic
+3 Harappa
+3 Mohenjo-daro
+3 Ur
+3 Elam
+3 Mitanni
+3 Lydia
+3 Phrygia
+3 Illyria
+3 Thracian | Thrace
+3 Dacian | Dacia
+3 Gaul | Gauls
+3 Iberian
+3 Celtiberian
+4 Moche
+4 Nazca
+4 Chavin
+4 Tiwanaku
+4 Wari
+4 Mississippian
+4 Hopewell
+4 Adena
+5 Indus
+5 Vedic
+5 Maurya
+5 Gupta
+6 Xia
+6 Shang
+6 Zhou
+6 Qin
+x Modern | Contemporary | European :: Not ancient.
+x Viking | Norse | Anglo-Saxon :: Later than the usual cutoff.

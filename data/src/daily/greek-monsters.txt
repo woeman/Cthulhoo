@@ -1,151 +1,67 @@
 id: greek-monsters
-text: Name a monster or creature from Greek myth.
+text: Name a Greek monster.
 category: myth
-flavor: Snakes for hair, a bull's head, one great eye. The old Greek seas were never empty.
-rules: Any monster, beast or magical creature from ancient Greek myth, by Greek or Roman name.
+flavor: The deep has its own bestiary. Some of these never truly died.
+rules: Any monster or creature from Greek mythology.
 ---
-1 Medusa | Madusa | Meduza | Medussa | Medusa the Gorgon
-1 Minotaur | The Minotaur | Minotour | Minataur | Minotor | Minator | Minnotaur | Mino Taur
-1 Cyclops | Cyclopes | Cyclopse | Ciclops | Cyclop | Psyclops | Cyclopes the giants
-1 Hydra | Lernaean Hydra | Hydra of Lerna | Hidra | Lernean Hydra | Hyrda
-1 Cerberus | Kerberos | Cerebus | Cerberos | Cereberus | Serberus | Cerburus | Three-headed dog | Three headed dog | Hound of Hades
-1 Pegasus | Pegasos | Pegasis | Pegesus | Pegassus | Winged horse | Flying horse
-1 Centaur | Centaurs | Centuar | Centour | Sentaur | Kentaur | Half man half horse
-1 Siren | Sirens | Sirenes | Syren | Syrens
-1 Harpy | Harpies | Harpie | Harpys | Harpyiai
-2 Gorgon | Gorgons | Gorgan | Gorgen | Gorgones
-2 Chimera | Chimaera | Khimaira | Chimara | Kimera | Chimeara
-2 Sphinx | Sphynx | Sphinks | Sfinx | Theban Sphinx
-2 Griffin | Gryphon | Griffon | Gryphin | Grifin | Gryffin
-2 Satyr | Satyrs | Satire | Sater | Satyre
-2 Scylla | Skylla | Scyla | Silla | Scilla
-2 Charybdis | Kharybdis | Charibdis | Carybdis | Charybdes | Charbidis
-2 Typhon | Typhoeus | Typhaon | Tyfon
-2~ Kraken | The Kraken | Kracken | Krakken :: Really from Norse sailors' tales, but the films set it loose in Greek myth. Counted.
-2 Phoenix | Pheonix | Phenix | Phoenix bird | Fenix
-2 Titan | Titans | Tytan
-2 Giant | Giants | Gigantes | Gigantes the giants
-2 Nemean Lion | Nemean lion | The Nemean Lion | Nemian Lion | Nemaen Lion | Lion of Nemea
-2 Polyphemus | Polyphemos | Polyphemous | Polyfemus | Polephemus | Cyclops Polyphemus
-2 Echidna | Ekhidna | Echidna mother of monsters | Ekidna
-2 Talos | Talus | Bronze giant | Bronze man Talos
-2 Ladon | Ladon the dragon | Dragon of the Hesperides
-2 Stymphalian Birds | Stymphalian birds | Stymphalian Bird | Stymphalean Birds | Stimphalian Birds
-2 Erymanthian Boar | Erymanthian boar | Erimanthian Boar | Erymanthean Boar | Boar of Erymanthos
-2 Cretan Bull | Cretan bull | Bull of Crete | Cretian Bull
-2 Mares of Diomedes | Horses of Diomedes | Man-eating horses | Diomedes horses
-2 Ceryneian Hind | Golden Hind | Cerynitian Hind | Ceryneian Deer | Hind of Ceryneia
-2 Geryon | Geryones | Gerion | Geryon's cattle monster
-2 Orthrus | Orthros | Orthus | Two-headed dog
-2 Calydonian Boar | Calydonian boar | Calidonian Boar | Boar of Calydon
-2 Python | Pytho | Python of Delphi | Pythons
-2 Lamia | Lamiae | Lamya
-2 Empusa | Empousa | Empusae
-2 Hecatoncheires | Hundred-Handers | Hundred Handers | Hekatoncheires | Hecatonchires | Centimanes
-2 Argus | Argus Panoptes | Argos Panoptes | Argos | Hundred-eyed giant
-2 Nymph | Nymphs | Nymphe | Nimph
-2 Dryad | Dryads | Driad | Hamadryad
-2 Naiad | Naiads | Niad | Naiades
-2 Nereid | Nereids | Nereides | Nereyd
-2 Fury | Furies | Erinyes | Erinys | Eumenides | Erinyes the Furies
-2 Fates | Moirai | Moirae | The Fates
-2 Graeae | Graiai | Graii | Grey Sisters | Gray Sisters | Graea
-2 Stheno | Stheino
-2 Euryale | Euriale
-2 Hippocamp | Hippocampus | Hippokampos | Hippocampi | Sea horse monster | Sea-horse
-2 Cetus | Ketos | Sea monster | Sea serpent | Kētos
-2 Chrysomallos | Golden Ram | Ram with the Golden Fleece | Golden-fleeced ram | Golden Fleece ram
-2 Colchian Dragon | Dragon of Colchis | Colchis Dragon | Sleepless Dragon
-2 Teumessian Fox | Teumessian fox | Cadmean Vixen | Theban fox
-2 Laelaps | Lelaps | Laelaps the dog
-2 Pan | Faun | Fauns | Faunus
-2 Automaton | Automatons | Automata | Golden maidens
-2 Basilisk | Basilisc | Basilsk | Basiliskos
-3 Unicorn | Unicorns | Monoceros
-2 Dragon | Drakon | Drakons | Dragons
-3 Minotaur Asterion | Asterion | Asterius
-3 Cacus | Kakos | Fire-breathing giant Cacus
-3 Antaeus | Antaios | Anteus
-3 Cyclops Brontes | Brontes
-3 Cyclops Steropes | Steropes
-3 Cyclops Arges | Arges
-3 Briareus | Briareos | Aegaeon
-3 Cottus | Kottos
-3 Gyges | Gyes
-3 Enceladus | Enkelados
-3 Porphyrion | Porphyrion the giant
-3 Alcyoneus | Alkyoneus
-3 Aloadae | Otus and Ephialtes | Aloads | Aloadai
-3 Tityos | Tityus
-3 Sinis | Sinis the pine-bender
-3 Procrustes | Procrustus | Prokroustes
-3 Sciron | Skiron
-3 Crommyonian Sow | Phaea | Crommyon Sow
-3 Marathonian Bull | Bull of Marathon
-3 Khalkotauroi | Colchian Bulls | Bronze bulls | Fire-breathing bulls | Brazen bulls
-3 Spartoi | Sown Men | Spartoi warriors | Dragon's teeth men
-3 Ismenian Dragon | Dragon of Ares | Theban Dragon
-3 Laestrygonians | Laestrygones | Lestrygonians | Laistrygones
-3 Lotus-eaters | Lotus eaters | Lotophagi
-3 Pygmies | Pygmaioi | Greek pygmies
-3 Arimaspi | Arimaspians
-3 Hyperboreans
-3 Amphisbaena | Amphisbaina | Amphisbena
-3 Manticore | Mantikhoras | Manticora | Mantichore
-3 Hippogriff | Hippogryph | Hippogrif
-3 Onocentaur | Ichthyocentaur | Ichthyocentaurs
-3 Triton | Tritons
-3 Telchines | Telchine
-3 Keres | Ker | Death spirits
-3 Mormo | Mormolyce | Mormolykeia
-3 Gello | Gelo
-3 Siren Parthenope | Parthenope
-3 Siren Ligeia | Ligeia
-3 Siren Leucosia | Leucosia
-3 Harpy Aello | Aello
-3 Harpy Ocypete | Ocypete | Okypete
-3 Harpy Celaeno | Celaeno | Kelaino
-3 Chiron | Cheiron | Kiron | Chyron
-3 Pholus | Pholos
-3 Nessus | Nessos | Nessus the centaur
-3 Eurytion | Eurytion the centaur
-3 Silenus | Seilenos | Sileni | Silenoi
-3 Maenads | Maenad | Bacchantes | Bacchae
-3 Aethiopian Cetus | Andromeda's sea monster | Monster of Andromeda
-3 Trojan Cetus | Hesione's sea monster
-3 Peryton
-3 Kampe | Campe
-3 Ophiotaurus | Serpent-bull
-3 Ichthyocentaur Aphros | Aphros
-3 Pegasus's brother Chrysaor | Chrysaor | Chrysor
-3 Arion | Areion | Arion the horse
-3 Xanthus and Balius | Xanthos and Balios | Horses of Achilles | Balius | Xanthus
-3 Horses of Helios | Sun horses
-3 Aetos Dios | Eagle of Zeus | Caucasian Eagle | Eagle that ate Prometheus's liver | Prometheus's eagle
-3 Charon | Kharon | Ferryman
-3 Satyr Marsyas | Marsyas
-3 Gegenees | Gegeneis | Six-armed giants | Earthborn giants
-3 Myrmidons | Myrmidones
-3 Taraxippus | Taraxippi | Horse-frightener
-3 Lion of Cithaeron | Cithaeronian Lion
-3 Sea serpents of Laocoon | Laocoon's serpents | Serpents of Laocoon
-4 Achlys
-4 Empousai
-4 Alastor
-4 Ceto | Keto
-4 Phorcys | Phorkys
-4 Ophion
-4 Leucrocotta | Crocotta | Leucrota
-4 Cynocephali | Cynocephalus | Dog-headed men
-4 Blemmyes | Headless men
-4 Monopod | Sciapods | Skiapodes | Monopods
-4 Catoblepas
-6 Myrmekes :: Giant ants the size of foxes or dogs that Herodotus said dug up gold dust in the desert, guarding it fiercely from anyone who came to take it.
-6 Karkinos :: A giant crab Hera sent to nip Heracles's feet while he fought the Hydra. He crushed it, and Hera set it in the stars as the constellation Cancer.
-2~ Werewolf | Lycanthrope | Lycaon :: King Lycaon was turned into a wolf by Zeus, so the Greeks got there early. The deep allows it.
-2~ Trojan Horse | Wooden horse :: A trick, not a creature, but a giant horse full of soldiers is monstrous enough. Counted.
-x Monster | Creature | Beast | Greek | Myth | Mythology | Animal :: Which monster? The deep wants a name.
-x Zeus | Poseidon | Hades | Athena | Apollo | Hera | Ares | Hermes :: A god, not a monster. Which creature?
-x Hercules | Heracles | Perseus | Theseus | Odysseus | Jason | Achilles :: A hero, the one who fights the monster. Which creature did they face?
-x Godzilla | King Kong | Frankenstein | Dracula | Vampire | Zombie :: A modern monster, not from Greek myth.
-x Yeti | Bigfoot | Loch Ness Monster | Nessie :: Famous, but not from Greek myth.
+1 Medusa | Gorgon
+1 Minotaur
+1 Cyclops | Polyphemus
+1 Hydra | Lernaean Hydra
+1 Cerberus
+1 Chimera
+1 Sphinx
+1 Siren | Sirens
+1 Harpy | Harpies
+1 Centaur
+1 Satyr
+1 Nymph
+1 Titan | Titans
+1 Pegasus
+1 Griffin | Gryphon
+2 Typhon
+2 Echidna
+2 Scylla
+2 Charybdis
+2 Lamia
+2 Empusa
+2 Manticore
+2 Phoenix
+2 Basilisk
+2 Gorgon | Stheno | Euryale
+2 Orthrus
+2 Ladon
+2 Python
+2 Nemean Lion
+2 Erymanthian Boar
+2 Stymphalian Birds
+2 Cretan Bull
+2 Augean Stables | Augean
+2 Ceryneian Hind
+2 Geryon
+2 Hesperides
+3 Argus | Argus Panoptes
+3 Calydonian Boar
+3 Teumessian Fox
+3 Crommyonian Sow
+3 Mares of Diomedes
+3 Cattle of Geryon
+3 Golden Fleece | Colchian Dragon
+3 Talos
+3 Laestrygonians
+3 Lotus-eaters
+3 Circe
+4 Cetus
+4 Triton
+4 Nereid
+4 Oceanid
+4 Dryad
+4 Oread
+4 Naiad
+5 Empousa
+5 Mormo
+5 Gello
+5 Keres
+6 Typhon and Echidna's children
+x Zeus | Poseidon | Hades | God | Goddess :: A deity, not a monster.
+x Hercules | Heracles | Theseus | Perseus :: A hero, not a monster.
