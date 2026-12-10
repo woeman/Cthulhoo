@@ -6,7 +6,7 @@ Rules: Any monster, beast or magical creature from ancient Greek myth, by Greek 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (140 answers)
+## Accepted now (145 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Euryale — Euriale
 - Hippocamp — Hippocampus | Hippokampos | Hippocampi | Sea horse monster | Sea-horse
 - Cetus — Ketos | Sea monster | Sea serpent
-- Chrysomallos — Golden Ram | Ram with the Golden Fleece | Golden-fleeced ram | Golden Fleece ram
+- Chrysomallos — Golden Ram | Ram with the Golden Fleece | Golden-fleeced ram | Golden Fleece ram | Golden Fleece | Ram of the Golden Fleece
 - Colchian Dragon — Dragon of Colchis | Colchis Dragon | Sleepless Dragon
 - Teumessian Fox — Cadmean Vixen | Theban fox
 - Laelaps — Lelaps | Laelaps the dog
@@ -76,7 +76,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Werewolf — Lycanthrope | Lycaon
 - Trojan Horse — Wooden horse
 
-### Tier 3: known to fans (67)
+### Tier 3: known to fans (71)
 
 - Unicorn — Unicorns | Monoceros
 - Minotaur Asterion — Asterion | Asterius
@@ -145,8 +145,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Taraxippus — Taraxippi | Horse-frightener
 - Lion of Cithaeron — Cithaeronian Lion
 - Sea serpents of Laocoon — Laocoon's serpents | Serpents of Laocoon
+- Oceanid — Oceanids | Oceanides | Ocean nymph
+- Oread — Oreads | Oreades | Mountain nymph
+- Hesperides — Hesperid | Hesperids | Hesperis
+- Circe — Kirke
 
-### Tier 4: obscure (11)
+### Tier 4: obscure (12)
 
 - Achlys
 - Empousai
@@ -159,6 +163,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blemmyes — Headless men
 - Monopod — Sciapods | Skiapodes | Monopods
 - Catoblepas
+- Cattle of Geryon — Geryon's cattle | Red cattle of Geryon
 
 ### Tier 6: rare jackpots (2)
 

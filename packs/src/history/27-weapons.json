@@ -306,7 +306,8 @@
    "aliases": [
     "Claidheamh mòr",
     "Scottish sword",
-    "Highland sword"
+    "Highland sword",
+    "Scottish claymore"
    ],
    "tier": 2
   },
@@ -394,6 +395,18 @@
       "Shanghai"
      ],
      "line": "Australian for a slingshot, not a city. Counted."
+    }
+   ]
+  },
+  {
+   "answer": "Chain",
+   "aliases": [
+    "Chains"
+   ],
+   "tier": 2,
+   "lenient": [
+    {
+     "line": "Made for anchors and gates, not battle, but swung in anger a chain does the job. Counted."
     }
    ]
   },
