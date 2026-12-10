@@ -6,17 +6,17 @@ Rules: Any noun for someone who cheats, cons, swindles, lies or steals by tricke
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (164 answers)
+## Accepted now (198 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (7)
 
 - Cheat — Cheater | Dirty cheat
-- Liar — Pathological liar | Compulsive liar | Habitual liar | Lier | Lyer
+- Liar — Pathological liar | Compulsive liar | Habitual liar | Lier | Lyer | Big fat liar | Liar liar | Lying liar
 - Con artist — Con man | Con woman | Con men | Con merchant
 - Fraud — Fraudster
-- Scammer — Scam artist | Scam merchant
+- Scammer — Scam artist | Scam merchant | Scamster | Scam man
 - Swindler
 - Crook
 
@@ -30,7 +30,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hustler
 - Grifter
 - Snake oil salesman — Snake oil seller
-- Huckster
+- Huckster — Huxter
 - Quack — Quack doctor | Quacksalver
 - Impostor — Imposter | Impersonator
 - Phoney — Phony | Fake
@@ -39,7 +39,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Knave
 - Cad — Bounder | Cads
 - Rat — Dirty rat | Rats | Rat fink | Fink
-- Snake — Snake in the grass
+- Snake — Snake in the grass | Viper
 - Weasel
 - Shark
 - Loan shark
@@ -49,19 +49,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spiv
 - Wide boy
 - Wheeler-dealer
-- Dodgy brothers — Dodgy
-- Shonky — Shonk
+- Dodgy brothers — Dodgy | Dodgy dealer | Dodgy operator
+- Shonky — Shonk | Shonky operator | Shonky dealer
 - Bludger
 - Bushranger
 - Fly-by-night
 
-### Tier 3: known to fans (123)
+### Tier 3: known to fans (157)
 
 - Cozener — Cozen
 - Bunco artist — Bunko
 - Flim-flam man — Flimflammer | Flim flam
 - Confidence trickster — Confidence man | Confidence artist | Confidence woman
-- Pickpocket
+- Pickpocket — Dip | Cutpurse
 - Thief
 - Robber
 - Burglar
@@ -79,7 +79,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fibber
 - Storyteller
 - Pinocchio
-- Bullshitter — BS artist | Bull artist | Bullshit artist
+- Bullshitter — BS artist | Bull artist | Bullshit artist | Bulldust artist | Bulldust merchant
 - Blagger
 - Chancer
 - Wrong'un
@@ -95,7 +95,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hoaxer — Prankster
 - Faker
 - Pretender
-- Catfish
+- Catfish — Catfisher
 - Fox
 - Sly fox
 - Old fox
@@ -180,6 +180,40 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pyramid schemer
 - Bluffer
 - Used car salesman
+- Bamboozler
+- Hoodwinker
+- Hornswoggler
+- Scamp
+- Spieler
+- Rorter
+- Lurk merchant — Lurk man
+- Shicer
+- Magsman
+- Blackleg
+- Tax dodger — Tax cheat | Tax evader
+- Romance scammer — Sweetheart swindler
+- Phisher
+- Drug cheat — Doper
+- Match fixer
+- Plagiarist
+- Cribber
+- Rip-off artist — Rip-off merchant
+- Poseur — Poser
+- Sleazeball — Sleaze
+- Munchausen — Baron Munchausen
+- Shoplifter
+- Bandit
+- Highwayman
+- Cat burglar
+- Crim — Criminal
+- Outlaw
+- Identity thief
+- Fence
+- Bernie Madoff — Madoff
+- Frank Abagnale — Abagnale
+- Anna Delvey — Anna Sorokin
+- Victor Lustig — Lustig
+- Loki
 
 ### Tier 4: obscure (1)
 
@@ -193,4 +227,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Lie | Lies | Fib | Cheating | Scam | Con | Fraudulent | Dishonest — "A word for the deed, not the person. Who does it?"
+- Lie | Lies | Fib | Cheating | Scam | Con | Fraudulent | Dishonest | Trickery | Deception | Lying | Dishonesty | Deceit — "A word for the deed, not the person. Who does it?"

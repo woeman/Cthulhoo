@@ -5,10 +5,10 @@ flavor: Rogues, rascals and fly-by-nights. The deep has met them all, usually af
 rules: Any noun for someone who cheats, cons, swindles, lies or steals by trickery, including slang.
 ---
 1 Cheat | Cheater | Dirty cheat
-1 Liar | Pathological liar | Compulsive liar | Habitual liar | Lier | Lyer
+1 Liar | Pathological liar | Compulsive liar | Habitual liar | Lier | Lyer | Big fat liar | Liar liar | Lying liar
 1 Con artist | Con man | Conman | Con woman | Con men | Con merchant
 1 Fraud | Fraudster
-1 Scammer | Scam artist | Scam merchant
+1 Scammer | Scam artist | Scam merchant | Scamster | Scam man
 1 Swindler
 1 Crook
 2 Rogue
@@ -19,7 +19,7 @@ rules: Any noun for someone who cheats, cons, swindles, lies or steals by tricke
 2 Hustler
 2 Grifter
 2 Snake oil salesman | Snake-oil salesman | Snake oil seller
-2 Huckster
+2 Huckster | Huxter
 2 Quack | Quack doctor | Quacksalver
 2 Impostor | Imposter | Impersonator
 2 Phoney | Phony | Fake
@@ -28,14 +28,14 @@ rules: Any noun for someone who cheats, cons, swindles, lies or steals by tricke
 2 Knave
 2 Cad | Bounder | Cads
 2 Rat | Dirty rat | Rats | Rat fink | Fink
-2 Snake | Snake in the grass
+2 Snake | Snake in the grass | Viper
 2 Weasel
 2+ Shark | Loan shark | Card shark / Card sharp / Cardsharp | Pool shark
 2 Sharper
 2 Spiv
 2 Wide boy
 2 Wheeler-dealer | Wheeler dealer
-2+ Dodgy brothers / Dodgy | Shonky / Shonk
+2+ Dodgy brothers / Dodgy / Dodgy dealer / Dodgy operator | Shonky / Shonk / Shonky operator / Shonky dealer
 2~ Bludger :: More a lazy freeloader than a cheat. The deep allows it.
 2~ Bushranger :: An outlaw rather than a trickster. The deep allows it.
 2 Fly-by-night | Fly by night
@@ -43,7 +43,7 @@ rules: Any noun for someone who cheats, cons, swindles, lies or steals by tricke
 3 Bunco artist | Bunko
 3 Flim-flam man | Flimflammer | Flim flam
 3 Confidence trickster | Confidence man | Confidence artist | Confidence woman
-3 Pickpocket
+3 Pickpocket | Dip | Cutpurse
 3+~ Thief | Robber | Burglar :: A thief rather than a trickster. The deep allows it.
 3 Embezzler
 3+ Forger | Counterfeiter
@@ -51,7 +51,7 @@ rules: Any noun for someone who cheats, cons, swindles, lies or steals by tricke
 3+ Two-timer | Love rat | Philanderer
 3+ Double-crosser | Backstabber | Traitor | Turncoat
 3+ Fibber | Storyteller | Pinocchio
-3 Bullshitter | BS artist | Bull artist | Bullshit artist
+3 Bullshitter | BS artist | Bull artist | Bullshit artist | Bulldust artist | Bulldust merchant
 3 Blagger
 3 Chancer
 3 Wrong'un | Wrong 'un
@@ -65,7 +65,7 @@ rules: Any noun for someone who cheats, cons, swindles, lies or steals by tricke
 3 Hoaxer | Prankster
 3 Faker
 3 Pretender
-3 Catfish
+3 Catfish | Catfisher
 3+ Fox | Sly fox | Old fox
 3 Jackal
 3 Wolf in sheep's clothing
@@ -73,9 +73,14 @@ rules: Any noun for someone who cheats, cons, swindles, lies or steals by tricke
 3 Machiavelli | Machiavellian
 4 Artful Dodger
 6 Mountebank :: From the Italian for one who climbs on a bench: a quack who sold fake cures from a platform in the market square, often with jugglers to draw a crowd.
-x Lie | Lies | Fib | Cheating | Scam | Con | Fraudulent | Dishonest :: A word for the deed, not the person. Who does it?
+x Lie | Lies | Fib | Cheating | Scam | Con | Fraudulent | Dishonest | Trickery | Deception | Lying | Dishonesty | Deceit :: A word for the deed, not the person. Who does it?
 # Widened 29 Nov 2026
 3+ Bilker | Welsher / Welcher | Deadbeat | Chiseller / Chiseler | Diddler | Fiddler | Twister | Double-dealer | Two-face / Two-faced | Snake oil merchant | Pettifogger | Ambulance chaser | Grafter | Shill | Sharpie | Card cheat | Card mechanic | Ringer | Ring-in / Ringin | Sandbagger | Short-changer | Bunco steerer | Roper | Three-card monte dealer / Three card trick man | Thimblerigger | Shell game operator
 3+ Fabulist | Fabricator | Falsifier | Equivocator | Mythomaniac | Deceiver | Dissimulator | Sophist | Spin doctor | Smooth talker / Smooth operator | Silver tongue / Silver-tongued devil | Sweet talker | Gaslighter | Manipulator | Schemer | Conniver | Carpetbagger | Profiteer | Shakedown artist | Freeloader | Sponger
 3+ Ratbag | Urger | Spruiker | Two-bob crook | Tea leaf / Tealeaf | Grub | Rotter | Blighter | Heel | Louse | Skunk | Toad | Slimeball | Sleazebag | Scumbag | Lowlife | Dirtbag | Varlet | Blackguard | Rapscallion | Scallywag / Scalawag | Ne'er-do-well | Miscreant | Reprobate | Cur | Caitiff | Rogue trader | Pyramid schemer
 3+~ Bluffer | Used car salesman :: Not always a cheat, but the deep has been stung by more than one. It lets the word pass.
+# Widened 4 Dec 2026 (N39)
+3+ Bamboozler | Hoodwinker | Hornswoggler | Scamp | Spieler | Rorter | Lurk merchant / Lurk man | Shicer | Magsman | Blackleg | Tax dodger / Tax cheat / Tax evader | Romance scammer / Sweetheart swindler | Phisher | Drug cheat / Doper | Match fixer | Plagiarist | Cribber | Rip-off artist / Rip-off merchant | Poseur / Poser | Sleazeball / Sleaze | Munchausen / Baron Munchausen
+3+~ Shoplifter | Bandit | Highwayman | Cat burglar | Crim / Criminal | Outlaw | Identity thief | Fence :: A thief rather than a trickster. The deep allows it.
+3+~ Bernie Madoff / Madoff | Frank Abagnale / Abagnale | Anna Delvey / Anna Sorokin | Victor Lustig / Lustig :: A name, not a word, but it has come to mean the same. The deep counts it.
+3~ Loki :: A god, not a word, but he wrote the book on lies. The deep counts him.

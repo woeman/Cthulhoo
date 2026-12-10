@@ -4,17 +4,17 @@ category: sport
 flavor: Roaring crowds under floodlights. The deep has its own amphitheatre, but nobody comes to the games.
 rules: Any stadium, ground, arena or sporting venue, past or present, by its name or common nickname.
 ---
-1 MCG | Melbourne Cricket Ground | The G | Melb Cricket Ground
+1 MCG | Melbourne Cricket Ground | The G | Melb Cricket Ground | Melbourne Cricket Ground MCG | The People's Ground
 1 SCG | Sydney Cricket Ground
-1 Wembley | Wembley Stadium | New Wembley | Old Wembley | Empire Stadium
-1 Old Trafford | Theatre of Dreams
-1 The Gabba | Gabba | Brisbane Cricket Ground | Woolloongabba
-1 Lord's | Lords | Lord's Cricket Ground | Home of Cricket
+1 Wembley | Wembley Stadium | New Wembley | Old Wembley | Empire Stadium | Wembley Stadium London | Wemberly | Wemberley
+1 Old Trafford | Theatre of Dreams | Old Trafford Manchester
+1 The Gabba | Gabba | Brisbane Cricket Ground | Woolloongabba | Gabba Brisbane
+1 Lord's | Lords | Lord's Cricket Ground | Home of Cricket | Lord's London
 2 Adelaide Oval
-2 Optus Stadium | Perth Stadium
+2 Optus Stadium | Perth Stadium | Optus | Perth Optus Stadium
 2 Marvel Stadium | Docklands | Etihad Stadium | Telstra Dome | Colonial Stadium
-2 Accor Stadium | Stadium Australia | ANZ Stadium | Homebush | Telstra Stadium | Olympic Stadium Sydney | Sydney Olympic Stadium
-2 Suncorp Stadium | Lang Park | Brisbane Stadium
+2 Accor Stadium | Stadium Australia | ANZ Stadium | Homebush | Telstra Stadium | Olympic Stadium Sydney | Sydney Olympic Stadium | Accor | Homebush Stadium
+2 Suncorp Stadium | Lang Park | Brisbane Stadium | Suncorp
 2 Allianz Stadium | Sydney Football Stadium | SFS | Aussie Stadium
 2 AAMI Park | Melbourne Rectangular Stadium
 2 Rod Laver Arena
@@ -23,9 +23,9 @@ rules: Any stadium, ground, arena or sporting venue, past or present, by its nam
 2 Kardinia Park | GMHBA Stadium | Simonds Stadium | Skilled Stadium | The Cattery
 2 Brookvale Oval | 4 Pines Park
 2 Eden Park
-2 Camp Nou | Nou Camp | Spotify Camp Nou | Estadi Camp Nou
-2 Santiago Bernabéu | Bernabeu | Bernabéu | Estadio Santiago Bernabéu
-2 Anfield | Anfield Road
+2 Camp Nou | Nou Camp | Spotify Camp Nou | Estadi Camp Nou | Nou Camp Barcelona | Barcelona stadium | Camp Nou Barcelona
+2 Santiago Bernabéu | Bernabeu | Bernabéu | Estadio Santiago Bernabéu | Real Madrid stadium
+2 Anfield | Anfield Road | Anfield Stadium | Liverpool stadium
 2 Stamford Bridge | The Bridge
 2 Emirates Stadium | The Emirates
 2 Highbury
@@ -56,7 +56,7 @@ rules: Any stadium, ground, arena or sporting venue, past or present, by its nam
 3 Fenway Park | Fenway
 3 Wrigley Field | Wrigley
 3 Dodger Stadium
-3 Madison Square Garden | MSG
+3 Madison Square Garden | MSG | The Garden | Madison Square Gardens
 3 Lambeau Field
 3 AT&T Stadium | Cowboys Stadium | Jerry World
 3 SoFi Stadium
@@ -64,7 +64,7 @@ rules: Any stadium, ground, arena or sporting venue, past or present, by its nam
 3 Soldier Field
 3 MetLife Stadium
 3 Arrowhead Stadium
-3 Superdome | Caesars Superdome | Louisiana Superdome | Mercedes-Benz Superdome
+3 Superdome | Caesars Superdome | Louisiana Superdome | Mercedes-Benz Superdome | New Orleans Superdome
 3 Staples Center | Crypto.com Arena | Staples
 3 Augusta National | Augusta
 3 St Andrews | Old Course
@@ -82,7 +82,7 @@ rules: Any stadium, ground, arena or sporting venue, past or present, by its nam
 3 Monaco | Circuit de Monaco
 3 Spa | Spa-Francorchamps
 3 Suzuka
-3 Indianapolis Motor Speedway | Indy | The Brickyard
+3 Indianapolis Motor Speedway | Indy | The Brickyard | Indianapolis | Indy 500
 3 Daytona | Daytona International Speedway
 3 Eden Gardens
 3 Narendra Modi Stadium | Motera
@@ -99,8 +99,8 @@ rules: Any stadium, ground, arena or sporting venue, past or present, by its nam
 4 Lancaster Park
 4 Ellis Park
 4 Loftus Versfeld
-4 Bird's Nest | Beijing National Stadium
-4 Colosseum | The Colosseum | Flavian Amphitheatre
+4 Bird's Nest | Beijing National Stadium | Beijing Olympic Stadium
+4 Colosseum | The Colosseum | Flavian Amphitheatre | Coliseum | Roman Colosseum
 4 Circus Maximus
 4 Tokyo Dome
 4 Lusail Stadium
@@ -123,8 +123,17 @@ rules: Any stadium, ground, arena or sporting venue, past or present, by its nam
 4 Canberra Stadium | GIO Stadium
 3 Panathenaic Stadium | Panathinaiko
 6 Rungrado 1st of May Stadium | Rungrado | May Day Stadium :: Pyongyang's great stadium, said to hold 114,000, built in 1989 to look like a magnolia. It hosts North Korea's mass games.
-x Stadium | Ground | Arena | Oval | Field | Pitch | Court | Track :: Which one? The deep wants a name.
+x Stadium | Ground | Arena | Oval | Field | Pitch | Court | Track | Stadia | Sports ground | Cricket ground | Racecourse | Racetrack | Ballpark | Gym | Bowling alley | Footy ground :: Which one? The deep wants a name.
 # Widened 29 Nov 2026
 3+ Metricon Stadium / Carrara / People First Stadium | Riverway Stadium | Queensland Country Bank Stadium / North Queensland Stadium | 1300SMILES Stadium / Willows | Barlow Park | Browne Park | Stadium Mackay | Sunshine Coast Stadium | Coffs Harbour Stadium | WIN Stadium / Wollongong Showground | WIN Entertainment Centre | Campbelltown Stadium | CommBank Stadium / Western Sydney Stadium / Bankwest Stadium / Parramatta Stadium | Giants Stadium / Engie Stadium / Sydney Showground Stadium | Kogarah Oval / Jubilee Oval | North Sydney Oval | Concord Oval | Hindmarsh / Coopers Stadium | Football Park / AAMI Stadium / West Lakes | Norwood Oval | Alberton Oval | Thebarton Oval | Subiaco Oval / Subiaco / Patersons Stadium | HBF Park / Perth Oval / nib Stadium | Fremantle Oval | Leederville Oval | York Park / UTAS Stadium / University of Tasmania Stadium | North Hobart Oval | Marrara Oval / TIO Stadium | Traeger Park | Cazalys Stadium / Cazaly's | Mars Stadium / Eureka Stadium | Western Oval / Whitten Oval | Lakeside Stadium | Kooyong | Melbourne Arena / John Cain Arena / Hisense Arena | Margaret Court Arena | Ken Rosewall Arena | Pat Rafter Arena | Memorial Drive | Sandown | Moonee Valley | Caulfield | Rosehill | Eagle Farm | Morphettville | Phillip Island | Hidden Valley | Symmons Plains | The Bend | Sydney Motorsport Park / Eastern Creek | Wakefield Park | Queensland Raceway | Barbagallo | Winton | Brisbane Entertainment Centre | Qudos Bank Arena | RAC Arena | Adelaide Entertainment Centre | Sydney Olympic Park Aquatic Centre | Melbourne Sports and Aquatic Centre | Dunc Gray Velodrome | Sydney International Regatta Centre / Penrith Lakes
 3+ Elland Road | Hillsborough | Molineux | The Hawthorns | Bramall Lane | Ewood Park | Turf Moor | Deepdale | Craven Cottage | Selhurst Park | Loftus Road | The Den | The Valley | Upton Park / Boleyn Ground | London Stadium / Olympic Stadium London | Portman Road | Carrow Road | City Ground | Pride Park | King Power Stadium / Filbert Street | Vicarage Road | Stadium of Light | Roker Park | Riverside Stadium | Ayresome Park | St Mary's | The Dell | Fratton Park | Ashton Gate | Home Park | Dean Court / Vitality Stadium | Amex Stadium / Falmer | Goldstone Ground | Kenilworth Road | Brentford Community Stadium / Gtech Community Stadium / Griffin Park | Meadow Lane | Maine Road | Tynecastle | Easter Road | Pittodrie | Tannadice | Dens Park | Rugby Park | Fir Park | Windsor Park | Racecourse Ground | Cardiff Arms Park / Arms Park | Liberty Stadium / Swansea.com Stadium | Vetch Field | Kingsholm | Welford Road | Franklin's Gardens | The Rec | Sandy Park | Thomond Park | Ravenhill / Kingspan Stadium | RDS Arena | Dalymount Park | Tolka Park | Semple Stadium | Aintree | Ascot Racecourse | Epsom / Epsom Downs | Cheltenham Racecourse | Goodwood | Newmarket | Brands Hatch | Donington Park | Crucible / Crucible Theatre | Alexandra Palace / Ally Pally | O2 Arena | Wembley Arena | Sophia Gardens | Rose Bowl Southampton / Ageas Bowl / Utilita Bowl | Riverside Ground Chester-le-Street | Carnoustie | Royal Birkdale | Royal Troon | Muirfield | Royal St George's | Royal Lytham | Gleneagles | Celtic Manor | The Belfry | Wentworth
 3+ Los Angeles Memorial Coliseum / LA Coliseum / Memorial Coliseum
+# Widened 4 Dec 2026 (N39)
+3+ Gillette Stadium / Foxborough | Lincoln Financial Field / The Linc | Acrisure Stadium / Heinz Field | M&T Bank Stadium | Highmark Stadium / Ralph Wilson Stadium | Hard Rock Stadium / Joe Robbie Stadium | Raymond James Stadium | Mercedes-Benz Stadium | Bank of America Stadium | Lucas Oil Stadium | Paycor Stadium / Paul Brown Stadium | Huntington Bank Field / FirstEnergy Stadium / Cleveland Browns Stadium | NRG Stadium / Reliant Stadium | Nissan Stadium | EverBank Stadium / TIAA Bank Field | Empower Field at Mile High / Mile High / Invesco Field / Mile High Stadium | Allegiant Stadium | Lumen Field / CenturyLink Field / Qwest Field | Levi's Stadium | State Farm Stadium / University of Phoenix Stadium | U.S. Bank Stadium | Ford Field | FedExField / Northwest Stadium | Candlestick Park / Candlestick | Three Rivers Stadium | Veterans Stadium | Shea Stadium | Astrodome / Houston Astrodome | Kingdome | Orange Bowl | Metrodome | Pontiac Silverdome / Silverdome | RFK Stadium | Texas Stadium | Ebbets Field | Polo Grounds | Tiger Stadium / Death Valley | Comiskey Park | Forbes Field | Crosley Field
+3+ Oracle Park / AT&T Park / Pac Bell Park | Camden Yards / Oriole Park at Camden Yards | Citi Field | PNC Park | Busch Stadium | Coors Field | Petco Park | Truist Park | Minute Maid Park / Daikin Park | Globe Life Field | T-Mobile Park / Safeco Field | Guaranteed Rate Field / Rate Field / New Comiskey | Citizens Bank Park | Great American Ball Park | Kauffman Stadium | Comerica Park | Target Field | Progressive Field / Jacobs Field | Chase Field | Angel Stadium | Tropicana Field | Rogers Centre / SkyDome | Oakland Coliseum | Nationals Park | American Family Field / Miller Park | LoanDepot Park
+3+ TD Garden / Boston Garden | United Center / Chicago Stadium | Chase Center | Barclays Center | Kia Forum / The Forum / Great Western Forum | Little Caesars Arena | Joe Louis Arena | Bell Centre | Montreal Forum | Scotiabank Arena / Air Canada Centre | Maple Leaf Gardens | Rogers Place | Rogers Arena | Ball Arena / Pepsi Center | American Airlines Center | Toyota Center | Kaseya Center / American Airlines Arena | Wells Fargo Center | Capital One Arena | Footprint Center | Fiserv Forum | Target Center | Moda Center | Golden 1 Center | Spectrum Center | State Farm Arena | Smoothie King Center | FedExForum | Paycom Center | Delta Center / Vivint Arena | Frost Bank Center / AT&T Center | Gainbridge Fieldhouse / Bankers Life Fieldhouse | Rocket Arena / Quicken Loans Arena | Intuit Dome | T-Mobile Arena | Climate Pledge Arena / KeyArena | Nassau Coliseum | Michigan Stadium / The Big House | Beaver Stadium | Ohio Stadium / The Horseshoe | Neyland Stadium | Kyle Field | Bryant-Denny Stadium | Notre Dame Stadium | Sanford Stadium | Cotton Bowl | Pauley Pavilion | Cameron Indoor Stadium / Cameron Indoor | Allen Fieldhouse | Hinkle Fieldhouse | Rupp Arena | Carrier Dome | The Palestra
+3+ Louis Armstrong Stadium | Indian Wells / Indian Wells Tennis Garden | Foro Italico | Caja Mágica | Court Philippe-Chatrier / Philippe Chatrier | Queen's Club | Pebble Beach | TPC Sawgrass / Sawgrass | Pinehurst | Oakmont | Shinnecock Hills / Shinnecock | Winged Foot | Bethpage Black / Bethpage | Torrey Pines | Whistling Straits | Medinah | Royal Melbourne | Kingston Heath | Royal Portrush | Valderrama | Le Golf National | Royal Liverpool / Hoylake | The Australian Golf Club | Royal Sydney | Cape Kidnappers
+3+ Nürburgring | Hockenheim / Hockenheimring | Le Mans / Circuit de la Sarthe | Imola | Mugello | Interlagos | Circuit of the Americas / COTA | Yas Marina | Marina Bay Street Circuit / Marina Bay | Shanghai International Circuit | Sepang | Zandvoort | Red Bull Ring / Österreichring / A1-Ring | Hungaroring | Baku City Circuit | Jeddah Corniche Circuit | Bahrain International Circuit / Sakhir | Circuit Gilles Villeneuve | Autódromo Hermanos Rodríguez | Circuit de Barcelona-Catalunya / Catalunya / Montmeló | Laguna Seca | Watkins Glen | Talladega | Bristol Motor Speedway | Snaefell Mountain Course / Isle of Man TT course | Las Vegas Strip Circuit | Miami International Autodrome | Adelaide Street Circuit | Churchill Downs | Belmont Park | Pimlico | Saratoga Race Course / Saratoga | Longchamp / ParisLongchamp | Meydan | Sha Tin | Happy Valley Racecourse / Happy Valley | Tokyo Racecourse | The Curragh | Leopardstown | Ellerslie | Riccarton Park | Doomben
+3+ Metropolitano / Wanda Metropolitano / Riyadh Air Metropolitano | Vicente Calderón | Mestalla | Ramón Sánchez Pizjuán / Sanchez Pizjuan | Benito Villamarín | San Mamés | Anoeta / Reale Arena | Estadio de la Cerámica / El Madrigal | Estádio da Luz / Da Luz | Estádio do Dragão / Dragão | Estádio José Alvalade / Alvalade | Stadio Olimpico | Juventus Stadium | Stadio Diego Armando Maradona / San Paolo | Stadio Artemio Franchi | Stadio delle Alpi | Stade Vélodrome / Velodrome | Groupama Stadium / Parc OL | Stade Geoffroy-Guichard | Stade Pierre-Mauroy | Stade Louis II | Olympiastadion / Berlin Olympiastadion | Munich Olympic Stadium / Olympiapark | Veltins-Arena / Arena AufSchalke | Volksparkstadion | Deutsche Bank Park / Waldstadion | Neckarstadion / MHPArena | RheinEnergieStadion | BayArena | Borussia-Park | Red Bull Arena | Philips Stadion | De Kuip / Feijenoord Stadion | Jan Breydel Stadium | King Baudouin Stadium / Heysel | Ernst Happel Stadium | Puskás Aréna / Népstadion | Luzhniki | Krestovsky Stadium / Gazprom Arena | Ali Sami Yen / Rams Park | Şükrü Saracoğlu | Vodafone Park / Inönü | Atatürk Olympic Stadium | Karaiskakis | Athens Olympic Stadium / OAKA | Parken | Friends Arena / Strawberry Arena | Ullevi | Ullevaal | Stadion Śląski | PGE Narodowy | Rajko Mitić Stadium / Red Star Stadium | Maksimir | Estadi Olímpic Lluís Companys / Montjuïc | Olympic Stadium Montreal / Big O | Helsinki Olympic Stadium | Stockholm Olympic Stadium | Amsterdam Olympic Stadium | Fisht Stadium | Arena di Verona / Verona Arena | Arènes de Nîmes | Pula Arena | Hippodrome of Constantinople | Ancient Olympia | Holmenkollen | Streif / Hahnenkamm | Las Ventas | Palau Blaugrana
+3+ Estadio Centenario | Morumbi / MorumBIS | Mineirão | Arena Corinthians / Neo Química Arena | Pacaembu | Allianz Parque | Estadio Nacional | Estadio El Campín | Estadio Metropolitano Roberto Meléndez | Hernando Siles | Estadio Olímpico Universitario | Estadio Jalisco | Estadio BBVA | FNB Stadium / Soccer City | Cape Town Stadium / DHL Stadium / Green Point Stadium | Moses Mabhida Stadium | Kings Park Durban | Orlando Stadium | Cairo International Stadium | Stade Mohammed V | Japan National Stadium / Kokuritsu | Koshien Stadium / Koshien | Ryogoku Kokugikan / Kokugikan | Saitama Stadium | Seoul World Cup Stadium | Jamsil Olympic Stadium / Jamsil | Gelora Bung Karno | Bukit Jalil | Rajamangala | Singapore National Stadium / Kallang | Hong Kong Stadium / So Kon Po | Workers' Stadium | Beijing National Aquatics Center / Water Cube | Salt Lake Stadium | Arun Jaitley Stadium / Feroz Shah Kotla / Kotla | M. Chinnaswamy Stadium / Chinnaswamy | Chepauk / M. A. Chidambaram Stadium | Gaddafi Stadium | National Stadium Karachi | Sharjah Cricket Stadium | Dubai International Cricket Stadium | Galle International Stadium / Galle | R. Premadasa Stadium / Premadasa | Sher-e-Bangla | Azadi Stadium | Khalifa International Stadium | King Fahd Stadium | Al Bayt Stadium | Stadium 974
+3+ Sabina Park | Kensington Oval | Queen's Park Oval | Antigua Recreation Ground | Kingsmead | SuperSport Park / Centurion | St George's Park | Seddon Park | University Oval | McLean Park | Sky Stadium / Westpac Stadium / Cake Tin | Forsyth Barr Stadium | Stade Ernest-Wallon | Stade Marcel-Michelin | Stade Mayol | Twickenham Stoop / The Stoop | Coventry Building Society Arena / Ricoh Arena | Rodney Parade | Parc y Scarlets | Stradey Park | Glenferrie Oval | Lake Oval | Brunswick Street Oval | Corio Oval | Sydney Sports Ground | Cumberland Oval | Redfern Oval | Pratten Park | Wentworth Park | Harold Park | Lidcombe Oval | Caesars Palace | MGM Grand Garden Arena

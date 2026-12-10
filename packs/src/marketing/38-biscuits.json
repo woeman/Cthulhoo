@@ -10,7 +10,13 @@
    "aliases": [
     "Tim Tams",
     "Double Coat Tim Tam",
-    "Caramel Tim Tam"
+    "Caramel Tim Tam",
+    "Tim Tam Dark",
+    "Dark Choc Tim Tam",
+    "White Tim Tam",
+    "Tim Tam Slam",
+    "Arnott's Tim Tam",
+    "Tim Tam Original"
    ],
    "tier": 1
   },
@@ -20,7 +26,9 @@
     "Anzac",
     "Anzac biscuits",
     "Anzac cookie",
-    "Anzac bikkie"
+    "Anzac bikkie",
+    "Anzac biccy",
+    "Anzac bikkies"
    ],
    "tier": 1
   },
@@ -28,7 +36,13 @@
    "answer": "Oreo",
    "aliases": [
     "Oreos",
-    "Oreo Thins"
+    "Oreo Thins",
+    "Golden Oreo",
+    "Double Stuf Oreo",
+    "Double Stuff Oreo",
+    "Mega Stuf Oreo",
+    "Oreo cookie",
+    "Oreo cookies"
    ],
    "tier": 1
   },
@@ -37,7 +51,12 @@
    "aliases": [
     "Choc chip cookie",
     "Chocolate chip",
-    "Choc chip"
+    "Choc chip",
+    "Toll House cookie",
+    "Toll House",
+    "Chocolate chip cookies",
+    "Choc chip biscuit",
+    "Chocolate chip biscuit"
    ],
    "tier": 1
   },
@@ -47,7 +66,9 @@
     "Shortbread fingers",
     "Scottish shortbread",
     "Walkers shortbread",
-    "Petticoat tails"
+    "Petticoat tails",
+    "Shortbread biscuit",
+    "Shortbread biscuits"
    ],
    "tier": 1
   },
@@ -59,7 +80,12 @@
     "Ginger nuts",
     "Ginger snap",
     "Gingerbread men",
-    "Ginger biscuit"
+    "Ginger biscuit",
+    "Gingerbread biscuit",
+    "Gingerbread cookie",
+    "Gingerbread house",
+    "Ginger nut biscuit",
+    "Gingersnaps"
    ],
    "tier": 1
   },
@@ -74,7 +100,8 @@
   {
    "answer": "Monte Carlo",
    "aliases": [
-    "Monte Carlos"
+    "Monte Carlos",
+    "Arnott's Monte Carlo"
    ],
    "tier": 2
   },
@@ -88,6 +115,10 @@
   },
   {
    "answer": "Mint Slice",
+   "aliases": [
+    "Mint Slices",
+    "Arnott's Mint Slice"
+   ],
    "tier": 2
   },
   {
@@ -116,7 +147,9 @@
    "answer": "Milk Arrowroot",
    "aliases": [
     "Arrowroot",
-    "Milk Arrowroots"
+    "Milk Arrowroots",
+    "Arrowroot biscuit",
+    "Arrowroot biscuits"
    ],
    "tier": 2
   },
@@ -134,7 +167,8 @@
     "Milk Coffee",
     "Maria biscuit",
     "Rich Marie",
-    "Marie Gold"
+    "Marie Gold",
+    "Bolacha Maria"
    ],
    "tier": 2
   },
@@ -170,7 +204,15 @@
   },
   {
    "answer": "Shapes",
-   "tier": 2
+   "tier": 2,
+   "aliases": [
+    "Arnott's Shapes",
+    "Salt and Vinegar Shapes",
+    "Cheese and Bacon Shapes",
+    "Nacho Cheese Shapes",
+    "Sour Cream and Chives Shapes",
+    "Chicken Crimpy Shapes"
+   ]
   },
   {
    "answer": "Barbecue Shapes",
@@ -302,6 +344,10 @@
   },
   {
    "answer": "Club",
+   "aliases": [
+    "Jacob's Club",
+    "Club biscuit"
+   ],
    "tier": 3
   },
   {
@@ -317,7 +363,8 @@
     "Fig rolls",
     "Fig Newton",
     "Fig Newtons",
-    "Fig biscuit"
+    "Fig biscuit",
+    "Fig Newtons cookie"
    ],
    "tier": 3
   },
@@ -335,7 +382,9 @@
     "Macarons",
     "Macaroon",
     "Macaroons",
-    "Coconut macaroon"
+    "Coconut macaroon",
+    "French macaron",
+    "Macaroon biscuit"
    ],
    "tier": 3
   },
@@ -425,7 +474,9 @@
    "aliases": [
     "Biscoff",
     "Lotus biscuit",
-    "Lotus Biscoff"
+    "Lotus Biscoff",
+    "Lotus",
+    "Lotus biscuits"
    ],
    "tier": 3
   },
@@ -477,6 +528,9 @@
   },
   {
    "answer": "Speculaas",
+   "aliases": [
+    "Spekulatius"
+   ],
    "tier": 3
   },
   {
@@ -488,6 +542,10 @@
   },
   {
    "answer": "Langue de chat",
+   "aliases": [
+    "Lenguas de gato",
+    "Cat's tongue"
+   ],
    "tier": 3
   },
   {
@@ -694,7 +752,11 @@
   },
   {
    "answer": "Super Wine",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Wine biscuit",
+    "Wine biscuits"
+   ]
   },
   {
    "answer": "Toffee Pop",
@@ -857,7 +919,9 @@
    "answer": "Linzer cookie",
    "tier": 3,
    "aliases": [
-    "Linzer cookies"
+    "Linzer cookies",
+    "Linzer Augen",
+    "Linzer eyes"
    ]
   },
   {
@@ -926,7 +990,8 @@
    "answer": "Milano",
    "tier": 3,
    "aliases": [
-    "Milano cookies"
+    "Milano cookies",
+    "Mint Milano"
    ]
   },
   {
@@ -1078,7 +1143,11 @@
   },
   {
    "answer": "Vanillekipferl",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Kipferl",
+    "Vanilla crescents"
+   ]
   },
   {
    "answer": "Zimtsterne",
@@ -1145,7 +1214,10 @@
   },
   {
    "answer": "Kaak",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Kahk"
+   ]
   },
   {
    "answer": "Nankhatai",
@@ -1420,6 +1492,397 @@
      "line": "Half biscuit, half something else. The deep lets the crumbs count."
     }
    ]
+  },
+  {
+   "answer": "Farmbake",
+   "aliases": [
+    "Farmbake cookies",
+    "Arnott's Farmbake",
+    "Choc Chip Farmbake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Byron Bay Cookies",
+   "aliases": [
+    "Byron Bay cookie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hokey pokey biscuit",
+   "aliases": [
+    "Hokey pokey biscuits",
+    "Hokey pokey",
+    "Hokey pokey cookies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chocolate Fingers",
+   "aliases": [
+    "Cadbury Fingers",
+    "Choc fingers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Viennese whirl",
+   "aliases": [
+    "Viennese whirls",
+    "Viennese fingers"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lemon puff",
+   "aliases": [
+    "Lemon puffs"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Romany Creams",
+   "aliases": [
+    "Romany Cream"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tennis biscuits",
+   "aliases": [
+    "Tennis biscuit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Eet-Sum-Mor",
+   "tier": 3
+  },
+  {
+   "answer": "Zoo biscuits",
+   "aliases": [
+    "Zoo biscuit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rusk",
+   "aliases": [
+    "Rusks",
+    "Ouma rusks",
+    "Beskuit"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "MoonPie",
+   "aliases": [
+    "Moon pies"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "E.L. Fudge",
+   "tier": 3
+  },
+  {
+   "answer": "Grasshopper cookies",
+   "tier": 3,
+   "aliases": [
+    "Grasshoppers"
+   ]
+  },
+  {
+   "answer": "Vienna Fingers",
+   "tier": 3
+  },
+  {
+   "answer": "Chessmen",
+   "tier": 3
+  },
+  {
+   "answer": "Mrs Fields",
+   "tier": 3,
+   "aliases": [
+    "Mrs. Fields cookies"
+   ]
+  },
+  {
+   "answer": "Crumbl cookie",
+   "tier": 3,
+   "aliases": [
+    "Crumbl"
+   ]
+  },
+  {
+   "answer": "Levain cookie",
+   "tier": 3
+  },
+  {
+   "answer": "Biscuit rose de Reims",
+   "tier": 3,
+   "aliases": [
+    "Biscuits roses"
+   ]
+  },
+  {
+   "answer": "Navettes",
+   "tier": 3
+  },
+  {
+   "answer": "Bredele",
+   "tier": 3
+  },
+  {
+   "answer": "Basler Läckerli",
+   "tier": 3,
+   "aliases": [
+    "Läckerli",
+    "Leckerli"
+   ]
+  },
+  {
+   "answer": "Mailänderli",
+   "tier": 3
+  },
+  {
+   "answer": "Brunsli",
+   "tier": 3
+  },
+  {
+   "answer": "Chräbeli",
+   "tier": 3
+  },
+  {
+   "answer": "Spitzbuben",
+   "tier": 3
+  },
+  {
+   "answer": "Husarenkrapferl",
+   "tier": 3
+  },
+  {
+   "answer": "Taralli",
+   "tier": 3
+  },
+  {
+   "answer": "Pignoli",
+   "tier": 3
+  },
+  {
+   "answer": "Anginetti",
+   "tier": 3
+  },
+  {
+   "answer": "Ossi dei morti",
+   "tier": 3
+  },
+  {
+   "answer": "Zaleti",
+   "tier": 3
+  },
+  {
+   "answer": "Cuccidati",
+   "tier": 3
+  },
+  {
+   "answer": "Toruń gingerbread",
+   "tier": 3,
+   "aliases": [
+    "Piernik",
+    "Pierniki"
+   ]
+  },
+  {
+   "answer": "Pryanik",
+   "tier": 3,
+   "aliases": [
+    "Pryaniki",
+    "Tula pryanik"
+   ]
+  },
+  {
+   "answer": "Koulourakia",
+   "tier": 3
+  },
+  {
+   "answer": "Melomakarona",
+   "tier": 3
+  },
+  {
+   "answer": "Carquinyolis",
+   "tier": 3
+  },
+  {
+   "answer": "Bizcochitos",
+   "tier": 3,
+   "aliases": [
+    "Biscochitos"
+   ]
+  },
+  {
+   "answer": "Chocolinas",
+   "tier": 3
+  },
+  {
+   "answer": "Obleas",
+   "tier": 3
+  },
+  {
+   "answer": "Biscoito de polvilho",
+   "tier": 3
+  },
+  {
+   "answer": "Sequilhos",
+   "tier": 3
+  },
+  {
+   "answer": "Vaniljekranse",
+   "tier": 3,
+   "aliases": [
+    "Danish vanilla rings"
+   ]
+  },
+  {
+   "answer": "Finska pinnar",
+   "tier": 3
+  },
+  {
+   "answer": "Drömmar",
+   "tier": 3
+  },
+  {
+   "answer": "Hallongrottor",
+   "tier": 3,
+   "aliases": [
+    "Raspberry caves"
+   ]
+  },
+  {
+   "answer": "Serinakaker",
+   "tier": 3
+  },
+  {
+   "answer": "Sandbakkels",
+   "tier": 3
+  },
+  {
+   "answer": "Goro",
+   "tier": 3
+  },
+  {
+   "answer": "Barazek",
+   "tier": 3
+  },
+  {
+   "answer": "Koloocheh",
+   "tier": 3
+  },
+  {
+   "answer": "Nan-e berenji",
+   "tier": 3
+  },
+  {
+   "answer": "Pretz",
+   "tier": 3
+  },
+  {
+   "answer": "Alfort",
+   "tier": 3
+  },
+  {
+   "answer": "Country Ma'am",
+   "tier": 3
+  },
+  {
+   "answer": "Khong Guan",
+   "tier": 3
+  },
+  {
+   "answer": "Julie's",
+   "tier": 3,
+   "aliases": [
+    "Julie's Peanut Butter Sandwich"
+   ]
+  },
+  {
+   "answer": "50-50",
+   "tier": 3,
+   "aliases": [
+    "Fifty Fifty"
+   ]
+  },
+  {
+   "answer": "Milk Bikis",
+   "tier": 3
+  },
+  {
+   "answer": "Nice Time",
+   "tier": 3
+  },
+  {
+   "answer": "Little Hearts",
+   "tier": 3
+  },
+  {
+   "answer": "Dark Fantasy",
+   "tier": 3
+  },
+  {
+   "answer": "Walnut cookie",
+   "tier": 3,
+   "aliases": [
+    "Hup toh soh"
+   ]
+  },
+  {
+   "answer": "Pepero",
+   "tier": 3
+  },
+  {
+   "answer": "Brownie",
+   "aliases": [
+    "Brownies",
+    "Blondie",
+    "Blondies"
+   ],
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A bar cookie to American cookbooks, so the deep lets it count."
+    }
+   ]
+  },
+  {
+   "answer": "Kinder Bueno",
+   "tier": 3,
+   "aliases": [
+    "Bueno"
+   ],
+   "lenient": [
+    {
+     "line": "Half biscuit, half chocolate bar. The deep lets the crumbs count."
+    }
+   ]
+  },
+  {
+   "answer": "Time Out",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Half biscuit, half chocolate bar. The deep lets the crumbs count."
+    }
+   ]
+  },
+  {
+   "answer": "Black Thunder",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Half biscuit, half chocolate bar. The deep lets the crumbs count."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1433,7 +1896,18 @@
     "Crackers",
     "Cake",
     "Slice",
-    "Arnott's"
+    "Arnott's",
+    "McVitie's",
+    "Keebler",
+    "Nabisco",
+    "Griffin's",
+    "Bahlsen",
+    "Pepperidge Farm",
+    "Britannia",
+    "Biscuit tin",
+    "Bikkie",
+    "Bikkies",
+    "Biccy"
    ],
    "reason": "Which biscuit? The deep wants a name."
   },
@@ -1446,9 +1920,20 @@
     "Donut",
     "Lamington",
     "Pavlova",
-    "Croissant"
+    "Croissant",
+    "Cupcake",
+    "Cupcakes",
+    "Crumpet",
+    "Crumpets",
+    "Eclair",
+    "Cheesecake",
+    "Danish pastry"
    ],
    "reason": "A sweet treat, but not a biscuit."
+  },
+  {
+   "answer": "Cookie Monster",
+   "reason": "A Muppet who eats them, not one himself."
   }
  ],
  "section": "Brands"

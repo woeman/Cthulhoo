@@ -34,7 +34,7 @@
    "group": "Business",
    "file": "ethics.json",
    "prompts": 100,
-   "answers": 9056
+   "answers": 9121
   },
   {
    "id": "anatomy",
@@ -70,7 +70,7 @@
    "asOf": "2026-11-28",
    "file": "geography.json",
    "prompts": 100,
-   "answers": 23629
+   "answers": 24083
   },
   {
    "id": "languages",
@@ -82,7 +82,7 @@
    "asOf": "2026-11-28",
    "file": "languages.json",
    "prompts": 100,
-   "answers": 20529
+   "answers": 20721
   },
   {
    "id": "history",
@@ -94,7 +94,7 @@
    "asOf": "2026-11-28",
    "file": "history.json",
    "prompts": 100,
-   "answers": 24178
+   "answers": 24290
   },
   {
    "id": "accounting",
@@ -106,7 +106,7 @@
    "asOf": "2026-11-28",
    "file": "accounting.json",
    "prompts": 100,
-   "answers": 10231
+   "answers": 10304
   },
   {
    "id": "marketing",
@@ -118,7 +118,7 @@
    "asOf": "2026-11-28",
    "file": "marketing.json",
    "prompts": 100,
-   "answers": 22832
+   "answers": 22962
   },
   {
    "id": "law",
@@ -142,7 +142,7 @@
    "asOf": "2026-11-28",
    "file": "psychology.json",
    "prompts": 100,
-   "answers": 8314
+   "answers": 8519
   },
   {
    "id": "statistics",
@@ -154,7 +154,7 @@
    "asOf": "2026-11-30",
    "file": "statistics.json",
    "prompts": 100,
-   "answers": 10781
+   "answers": 10870
   },
   {
    "id": "biology",
@@ -166,7 +166,7 @@
    "asOf": "2026-11-30",
    "file": "biology.json",
    "prompts": 100,
-   "answers": 19187
+   "answers": 19233
   },
   {
    "id": "esl",

@@ -20,7 +20,10 @@
     "Compulsive liar",
     "Habitual liar",
     "Lier",
-    "Lyer"
+    "Lyer",
+    "Big fat liar",
+    "Liar liar",
+    "Lying liar"
    ],
    "tier": 1
   },
@@ -45,7 +48,9 @@
    "answer": "Scammer",
    "aliases": [
     "Scam artist",
-    "Scam merchant"
+    "Scam merchant",
+    "Scamster",
+    "Scam man"
    ],
    "tier": 1
   },
@@ -100,6 +105,9 @@
   },
   {
    "answer": "Huckster",
+   "aliases": [
+    "Huxter"
+   ],
    "tier": 2
   },
   {
@@ -159,7 +167,8 @@
   {
    "answer": "Snake",
    "aliases": [
-    "Snake in the grass"
+    "Snake in the grass",
+    "Viper"
    ],
    "tier": 2
   },
@@ -206,14 +215,18 @@
    "answer": "Dodgy brothers",
    "tier": 2,
    "aliases": [
-    "Dodgy"
+    "Dodgy",
+    "Dodgy dealer",
+    "Dodgy operator"
    ]
   },
   {
    "answer": "Shonky",
    "tier": 2,
    "aliases": [
-    "Shonk"
+    "Shonk",
+    "Shonky operator",
+    "Shonky dealer"
    ]
   },
   {
@@ -271,6 +284,10 @@
   },
   {
    "answer": "Pickpocket",
+   "aliases": [
+    "Dip",
+    "Cutpurse"
+   ],
    "tier": 3
   },
   {
@@ -366,7 +383,9 @@
    "aliases": [
     "BS artist",
     "Bull artist",
-    "Bullshit artist"
+    "Bullshit artist",
+    "Bulldust artist",
+    "Bulldust merchant"
    ],
    "tier": 3
   },
@@ -443,6 +462,9 @@
   },
   {
    "answer": "Catfish",
+   "aliases": [
+    "Catfisher"
+   ],
    "tier": 3
   },
   {
@@ -823,6 +845,247 @@
      "line": "Not always a cheat, but the deep has been stung by more than one. It lets the word pass."
     }
    ]
+  },
+  {
+   "answer": "Bamboozler",
+   "tier": 3
+  },
+  {
+   "answer": "Hoodwinker",
+   "tier": 3
+  },
+  {
+   "answer": "Hornswoggler",
+   "tier": 3
+  },
+  {
+   "answer": "Scamp",
+   "tier": 3
+  },
+  {
+   "answer": "Spieler",
+   "tier": 3
+  },
+  {
+   "answer": "Rorter",
+   "tier": 3
+  },
+  {
+   "answer": "Lurk merchant",
+   "tier": 3,
+   "aliases": [
+    "Lurk man"
+   ]
+  },
+  {
+   "answer": "Shicer",
+   "tier": 3
+  },
+  {
+   "answer": "Magsman",
+   "tier": 3
+  },
+  {
+   "answer": "Blackleg",
+   "tier": 3
+  },
+  {
+   "answer": "Tax dodger",
+   "tier": 3,
+   "aliases": [
+    "Tax cheat",
+    "Tax evader"
+   ]
+  },
+  {
+   "answer": "Romance scammer",
+   "tier": 3,
+   "aliases": [
+    "Sweetheart swindler"
+   ]
+  },
+  {
+   "answer": "Phisher",
+   "tier": 3
+  },
+  {
+   "answer": "Drug cheat",
+   "tier": 3,
+   "aliases": [
+    "Doper"
+   ]
+  },
+  {
+   "answer": "Match fixer",
+   "tier": 3
+  },
+  {
+   "answer": "Plagiarist",
+   "tier": 3
+  },
+  {
+   "answer": "Cribber",
+   "tier": 3
+  },
+  {
+   "answer": "Rip-off artist",
+   "tier": 3,
+   "aliases": [
+    "Rip-off merchant"
+   ]
+  },
+  {
+   "answer": "Poseur",
+   "tier": 3,
+   "aliases": [
+    "Poser"
+   ]
+  },
+  {
+   "answer": "Sleazeball",
+   "tier": 3,
+   "aliases": [
+    "Sleaze"
+   ]
+  },
+  {
+   "answer": "Munchausen",
+   "tier": 3,
+   "aliases": [
+    "Baron Munchausen"
+   ]
+  },
+  {
+   "answer": "Shoplifter",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A thief rather than a trickster. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bandit",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A thief rather than a trickster. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Highwayman",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A thief rather than a trickster. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Cat burglar",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A thief rather than a trickster. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Crim",
+   "tier": 3,
+   "aliases": [
+    "Criminal"
+   ],
+   "lenient": [
+    {
+     "line": "A thief rather than a trickster. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Outlaw",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A thief rather than a trickster. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Identity thief",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A thief rather than a trickster. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Fence",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A thief rather than a trickster. The deep allows it."
+    }
+   ]
+  },
+  {
+   "answer": "Bernie Madoff",
+   "tier": 3,
+   "aliases": [
+    "Madoff"
+   ],
+   "lenient": [
+    {
+     "line": "A name, not a word, but it has come to mean the same. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Frank Abagnale",
+   "tier": 3,
+   "aliases": [
+    "Abagnale"
+   ],
+   "lenient": [
+    {
+     "line": "A name, not a word, but it has come to mean the same. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Anna Delvey",
+   "tier": 3,
+   "aliases": [
+    "Anna Sorokin"
+   ],
+   "lenient": [
+    {
+     "line": "A name, not a word, but it has come to mean the same. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Victor Lustig",
+   "tier": 3,
+   "aliases": [
+    "Lustig"
+   ],
+   "lenient": [
+    {
+     "line": "A name, not a word, but it has come to mean the same. The deep counts it."
+    }
+   ]
+  },
+  {
+   "answer": "Loki",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A god, not a word, but he wrote the book on lies. The deep counts him."
+    }
+   ]
   }
  ],
  "traps": [
@@ -835,7 +1098,12 @@
     "Scam",
     "Con",
     "Fraudulent",
-    "Dishonest"
+    "Dishonest",
+    "Trickery",
+    "Deception",
+    "Lying",
+    "Dishonesty",
+    "Deceit"
    ],
    "reason": "A word for the deed, not the person. Who does it?"
   }

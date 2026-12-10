@@ -6,67 +6,67 @@ Rules: Any language with many speakers in India, official or not, by its usual E
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (161 answers)
+## Accepted now (261 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Hindi — Hindhi | Khari Boli
+- Hindi — Hindhi | Khari Boli | Hindavi | Standard Hindi | Modern Standard Hindi
 - English — Indian English
-- Bengali — Bangla | Bengoli
-- Tamil — Thamizh | Tamizh
-- Urdu — Oordoo | Dakhini | Deccani | Hyderabadi Urdu
+- Bengali — Bangla | Bengoli | Bangala | Bangali | Bengalee
+- Tamil — Thamizh | Tamizh | Thamil
+- Urdu — Oordoo | Dakhini | Deccani | Hyderabadi Urdu | Rekhta
 - Punjabi — Panjabi | Punjaabi
 
 ### Tier 2: common (14)
 
-- Telugu — Telegu | Telgu
+- Telugu — Telegu | Telgu | Telungu | Tenugu
 - Marathi — Marati
-- Gujarati — Gujrati | Gujerati
-- Kannada — Kanada | Kannad | Canarese | Kanarese
-- Malayalam — Malyalam | Malayalum
-- Sanskrit — Samskrit | Samskritam
-- Odia — Oriya | Odiya
-- Assamese
-- Kashmiri — Koshur
+- Gujarati — Gujrati | Gujerati | Gujarathi | Gujerathi
+- Kannada — Kanada | Kannad | Canarese | Kanarese | Kannadiga
+- Malayalam — Malyalam | Malayalum | Malayali | Malayalee
+- Sanskrit — Samskrit | Samskritam | Classical Sanskrit
+- Odia — Oriya | Odiya | Utkali
+- Assamese — Asamiya | Axomiya | Ahomiya
+- Kashmiri — Koshur | Kashur | Kasheer
 - Konkani — Konkanni
-- Nepali — Gorkhali | Khaskura
+- Nepali — Gorkhali | Khaskura | Nepalese
 - Sindhi
 - Manipuri — Meitei | Meiteilon | Meetei
 - Maithili
 
-### Tier 3: known to fans (124)
+### Tier 3: known to fans (215)
 
-- Bodo — Boro
+- Bodo — Boro | Mech
 - Dogri
 - Santali — Santhali | Santal
 - Bhojpuri — Bhojapuri
-- Rajasthani — Marwari | Marwadi | Mewari | Dhundhari | Shekhawati | Harauti | Wagdi
+- Rajasthani — Marwari | Marwadi | Mewari | Dhundhari | Shekhawati | Harauti | Wagdi | Bagri | Mewati | Godwari | Dhatki
 - Tulu
-- Kodava — Coorgi | Kodava takk
+- Kodava — Coorgi | Kodava takk | Kodagu
 - Garhwali — Kumaoni | Garwali
 - Awadhi
-- Magahi
+- Magahi — Magadhi
 - Chhattisgarhi
-- Haryanvi
+- Haryanvi — Bangru | Ahirwati
 - Bundeli
-- Gondi
+- Gondi — Gond | Koitur
 - Khasi
 - Garo
-- Mizo — Lushai
+- Mizo — Lushai | Duhlian
 - Nagamese
 - Ladakhi — Bhoti
 - Tibetan
 - Lepcha
 - Sikkimese — Bhutia
-- Kokborok — Tripuri
-- Bhili — Bhil
+- Kokborok — Tripuri | Kakborak
+- Bhili — Bhil | Bhilodi
 - Ho
-- Mundari
+- Mundari — Munda
 - Kutchi — Kachchhi
 - Saurashtra — Sourashtra
-- Lambadi — Banjari | Lambani | Gor Boli
+- Lambadi — Banjari | Lambani | Gor Boli | Gormati | Banjara
 - Kangri
 - Pahari — Himachali
 - Kinnauri
@@ -82,7 +82,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Angika
 - Bajjika
 - Surjapuri
-- Sylheti
+- Sylheti — Siloti
 - Chakma
 - Rabha
 - Mising — Miri
@@ -127,12 +127,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Desia
 - Sambalpuri — Kosli
 - Irula
-- Kurumba
+- Kurumba — Jenu Kurumba | Betta Kurumba | Alu Kurumba
 - Kota
 - Paniya
 - Jeseri — Lakshadweep Malayalam
 - Mahl — Mahal
-- Nicobarese
+- Nicobarese — Car Nicobarese
 - Shompen
 - Onge
 - Jarawa
@@ -162,8 +162,99 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vedic Sanskrit
 - Magadhi Prakrit
 - Shauraseni
+- Gojri
+- Mandeali
+- Chambeali
+- Kullui — Kulluvi
+- Sirmauri
+- Mahasu Pahari — Mahasui
+- Jaunsari
+- Bhadarwahi
+- Kishtwari
+- Poguli
+- Rajbanshi — Rangpuri | Kamtapuri
+- Goalpariya
+- Tharu
+- Buksa
+- Surti
+- Kathiyawadi
+- Parsi Gujarati
+- Vasavi
+- Dhodia
+- Chodri
+- Gamit
+- Kukna
+- Varli — Warli
+- Dangi
+- Pardhi
+- Vaghri
+- Bazigar
+- Kanjari
+- Doabi
+- Majhi
+- Puadhi
+- Chang
+- Phom
+- Yimkhiungrü — Yimchungru
+- Sangtam
+- Pochury
+- Chakhesang
+- Khiamniungan
+- Zeme
+- Liangmai
+- Rongmei
+- Mao
+- Poumai
+- Moyon
+- Kom
+- Gangte
+- Vaiphei
+- Simte
+- Tagin
+- Idu Mishmi — Idu
+- Digaru — Taraon
+- Miji
+- Sherdukpen
+- Aka — Hruso
+- Puroik — Sulung
+- Khamti — Tai Khamti
+- Singpho
+- Tutsa
+- Tai Phake
+- Aiton
+- Ahom — Tai Ahom
+- Toto
+- Dhimal
+- Rai
+- Sunwar
+- Byangsi
+- Darma
+- Rongpo
+- Raji
+- Jad
+- Spiti Bhoti
+- Birhor
+- Asuri
+- Korwa
+- Turi
+- Bonda — Remo
+- Gutob
+- Didayi — Gta
+- Pengo
+- Konda-Dora
+- Naiki
+- Ollari
+- Duruwa
+- Muria
+- Madia
+- Yerukala
+- Kadar
+- Muthuvan
+- Kanikkaran
+- Allar
+- War — War-Jaintia
 
-### Tier 4: obscure (16)
+### Tier 4: obscure (23)
 
 - Kurukh — Kurux | Oraon
 - Sora — Savara
@@ -171,23 +262,33 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Badaga
 - Pali
 - Prakrit
-- Hindustani
+- Hindustani — Bambaiya | Bambaiya Hindi | Bombay Hindi
 - Hinglish
 - Portuguese
 - French
 - Persian — Farsi
 - Arabic
 - Sinhala — Sinhalese
-- Indian Sign Language
+- Indian Sign Language — ISL | Indo-Pakistani Sign Language | IPSL
 - Pashto — Pushto
 - Syriac
+- Tanglish
+- Kanglish
+- Hakka
+- Dzongkha
+- Romani — Romany
+- Saraiki — Multani
+- Harappan — Harappan language | Indus Valley language
 
-### Tier 6: rare jackpots (1)
+### Tier 6: rare jackpots (3)
 
-- Great Andamanese — Jeru
+- Great Andamanese — Jeru | Aka-Bo | Bo | Aka-Jeru
+- Koro
+- Korlai Creole — Korlai Portuguese | Korlai
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Indian | Indian language | Dravidian | Indo-Aryan — "Which language? The deep wants a name."
+- Indian | Indian language | Dravidian | Indo-Aryan | Austroasiatic | Tibeto-Burman | Sino-Tibetan | Indo-European | Indo-Iranian | Bhasha | Mother tongue | Tribal language | Regional language | Official language | Vernacular — "Which language? The deep wants a name."
+- Devanagari | Gurmukhi | Brahmi | Kharosthi | Nastaliq | Grantha — "A script for writing, not a language."

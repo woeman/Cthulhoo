@@ -10,7 +10,9 @@
    "aliases": [
     "Melbourne Cricket Ground",
     "The G",
-    "Melb Cricket Ground"
+    "Melb Cricket Ground",
+    "Melbourne Cricket Ground MCG",
+    "The People's Ground"
    ],
    "tier": 1
   },
@@ -27,14 +29,18 @@
     "Wembley Stadium",
     "New Wembley",
     "Old Wembley",
-    "Empire Stadium"
+    "Empire Stadium",
+    "Wembley Stadium London",
+    "Wemberly",
+    "Wemberley"
    ],
    "tier": 1
   },
   {
    "answer": "Old Trafford",
    "aliases": [
-    "Theatre of Dreams"
+    "Theatre of Dreams",
+    "Old Trafford Manchester"
    ],
    "tier": 1
   },
@@ -42,7 +48,8 @@
    "answer": "The Gabba",
    "aliases": [
     "Brisbane Cricket Ground",
-    "Woolloongabba"
+    "Woolloongabba",
+    "Gabba Brisbane"
    ],
    "tier": 1
   },
@@ -50,7 +57,8 @@
    "answer": "Lord's",
    "aliases": [
     "Lord's Cricket Ground",
-    "Home of Cricket"
+    "Home of Cricket",
+    "Lord's London"
    ],
    "tier": 1
   },
@@ -61,7 +69,9 @@
   {
    "answer": "Optus Stadium",
    "aliases": [
-    "Perth Stadium"
+    "Perth Stadium",
+    "Optus",
+    "Perth Optus Stadium"
    ],
    "tier": 2
   },
@@ -83,7 +93,9 @@
     "Homebush",
     "Telstra Stadium",
     "Olympic Stadium Sydney",
-    "Sydney Olympic Stadium"
+    "Sydney Olympic Stadium",
+    "Accor",
+    "Homebush Stadium"
    ],
    "tier": 2
   },
@@ -91,7 +103,8 @@
    "answer": "Suncorp Stadium",
    "aliases": [
     "Lang Park",
-    "Brisbane Stadium"
+    "Brisbane Stadium",
+    "Suncorp"
    ],
    "tier": 2
   },
@@ -152,7 +165,10 @@
    "aliases": [
     "Nou Camp",
     "Spotify Camp Nou",
-    "Estadi Camp Nou"
+    "Estadi Camp Nou",
+    "Nou Camp Barcelona",
+    "Barcelona stadium",
+    "Camp Nou Barcelona"
    ],
    "tier": 2
   },
@@ -160,14 +176,17 @@
    "answer": "Santiago Bernabéu",
    "aliases": [
     "Bernabeu",
-    "Estadio Santiago Bernabéu"
+    "Estadio Santiago Bernabéu",
+    "Real Madrid stadium"
    ],
    "tier": 2
   },
   {
    "answer": "Anfield",
    "aliases": [
-    "Anfield Road"
+    "Anfield Road",
+    "Anfield Stadium",
+    "Liverpool stadium"
    ],
    "tier": 2
   },
@@ -359,7 +378,9 @@
   {
    "answer": "Madison Square Garden",
    "aliases": [
-    "MSG"
+    "MSG",
+    "The Garden",
+    "Madison Square Gardens"
    ],
    "tier": 3
   },
@@ -400,7 +421,8 @@
    "aliases": [
     "Caesars Superdome",
     "Louisiana Superdome",
-    "Mercedes-Benz Superdome"
+    "Mercedes-Benz Superdome",
+    "New Orleans Superdome"
    ],
    "tier": 3
   },
@@ -527,7 +549,9 @@
    "answer": "Indianapolis Motor Speedway",
    "aliases": [
     "Indy",
-    "The Brickyard"
+    "The Brickyard",
+    "Indianapolis",
+    "Indy 500"
    ],
    "tier": 3
   },
@@ -618,14 +642,17 @@
   {
    "answer": "Bird's Nest",
    "aliases": [
-    "Beijing National Stadium"
+    "Beijing National Stadium",
+    "Beijing Olympic Stadium"
    ],
    "tier": 4
   },
   {
    "answer": "Colosseum",
    "aliases": [
-    "Flavian Amphitheatre"
+    "Flavian Amphitheatre",
+    "Coliseum",
+    "Roman Colosseum"
    ],
    "tier": 4
   },
@@ -1458,6 +1485,1675 @@
     "LA Coliseum",
     "Memorial Coliseum"
    ]
+  },
+  {
+   "answer": "Gillette Stadium",
+   "tier": 3,
+   "aliases": [
+    "Foxborough"
+   ]
+  },
+  {
+   "answer": "Lincoln Financial Field",
+   "tier": 3,
+   "aliases": [
+    "The Linc"
+   ]
+  },
+  {
+   "answer": "Acrisure Stadium",
+   "tier": 3,
+   "aliases": [
+    "Heinz Field"
+   ]
+  },
+  {
+   "answer": "M&T Bank Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Highmark Stadium",
+   "tier": 3,
+   "aliases": [
+    "Ralph Wilson Stadium"
+   ]
+  },
+  {
+   "answer": "Hard Rock Stadium",
+   "tier": 3,
+   "aliases": [
+    "Joe Robbie Stadium"
+   ]
+  },
+  {
+   "answer": "Raymond James Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Mercedes-Benz Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Bank of America Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Lucas Oil Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Paycor Stadium",
+   "tier": 3,
+   "aliases": [
+    "Paul Brown Stadium"
+   ]
+  },
+  {
+   "answer": "Huntington Bank Field",
+   "tier": 3,
+   "aliases": [
+    "FirstEnergy Stadium",
+    "Cleveland Browns Stadium"
+   ]
+  },
+  {
+   "answer": "NRG Stadium",
+   "tier": 3,
+   "aliases": [
+    "Reliant Stadium"
+   ]
+  },
+  {
+   "answer": "Nissan Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "EverBank Stadium",
+   "tier": 3,
+   "aliases": [
+    "TIAA Bank Field"
+   ]
+  },
+  {
+   "answer": "Empower Field at Mile High",
+   "tier": 3,
+   "aliases": [
+    "Mile High",
+    "Invesco Field",
+    "Mile High Stadium"
+   ]
+  },
+  {
+   "answer": "Allegiant Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Lumen Field",
+   "tier": 3,
+   "aliases": [
+    "CenturyLink Field",
+    "Qwest Field"
+   ]
+  },
+  {
+   "answer": "Levi's Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "State Farm Stadium",
+   "tier": 3,
+   "aliases": [
+    "University of Phoenix Stadium"
+   ]
+  },
+  {
+   "answer": "U.S. Bank Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Ford Field",
+   "tier": 3
+  },
+  {
+   "answer": "FedExField",
+   "tier": 3,
+   "aliases": [
+    "Northwest Stadium"
+   ]
+  },
+  {
+   "answer": "Candlestick Park",
+   "tier": 3,
+   "aliases": [
+    "Candlestick"
+   ]
+  },
+  {
+   "answer": "Three Rivers Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Veterans Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Shea Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Astrodome",
+   "tier": 3,
+   "aliases": [
+    "Houston Astrodome"
+   ]
+  },
+  {
+   "answer": "Kingdome",
+   "tier": 3
+  },
+  {
+   "answer": "Orange Bowl",
+   "tier": 3
+  },
+  {
+   "answer": "Metrodome",
+   "tier": 3
+  },
+  {
+   "answer": "Pontiac Silverdome",
+   "tier": 3,
+   "aliases": [
+    "Silverdome"
+   ]
+  },
+  {
+   "answer": "RFK Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Texas Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Ebbets Field",
+   "tier": 3
+  },
+  {
+   "answer": "Polo Grounds",
+   "tier": 3
+  },
+  {
+   "answer": "Tiger Stadium",
+   "tier": 3,
+   "aliases": [
+    "Death Valley"
+   ]
+  },
+  {
+   "answer": "Comiskey Park",
+   "tier": 3
+  },
+  {
+   "answer": "Forbes Field",
+   "tier": 3
+  },
+  {
+   "answer": "Crosley Field",
+   "tier": 3
+  },
+  {
+   "answer": "Oracle Park",
+   "tier": 3,
+   "aliases": [
+    "AT&T Park",
+    "Pac Bell Park"
+   ]
+  },
+  {
+   "answer": "Camden Yards",
+   "tier": 3,
+   "aliases": [
+    "Oriole Park at Camden Yards"
+   ]
+  },
+  {
+   "answer": "Citi Field",
+   "tier": 3
+  },
+  {
+   "answer": "PNC Park",
+   "tier": 3
+  },
+  {
+   "answer": "Busch Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Coors Field",
+   "tier": 3
+  },
+  {
+   "answer": "Petco Park",
+   "tier": 3
+  },
+  {
+   "answer": "Truist Park",
+   "tier": 3
+  },
+  {
+   "answer": "Minute Maid Park",
+   "tier": 3,
+   "aliases": [
+    "Daikin Park"
+   ]
+  },
+  {
+   "answer": "Globe Life Field",
+   "tier": 3
+  },
+  {
+   "answer": "T-Mobile Park",
+   "tier": 3,
+   "aliases": [
+    "Safeco Field"
+   ]
+  },
+  {
+   "answer": "Guaranteed Rate Field",
+   "tier": 3,
+   "aliases": [
+    "Rate Field",
+    "New Comiskey"
+   ]
+  },
+  {
+   "answer": "Citizens Bank Park",
+   "tier": 3
+  },
+  {
+   "answer": "Great American Ball Park",
+   "tier": 3
+  },
+  {
+   "answer": "Kauffman Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Comerica Park",
+   "tier": 3
+  },
+  {
+   "answer": "Target Field",
+   "tier": 3
+  },
+  {
+   "answer": "Progressive Field",
+   "tier": 3,
+   "aliases": [
+    "Jacobs Field"
+   ]
+  },
+  {
+   "answer": "Chase Field",
+   "tier": 3
+  },
+  {
+   "answer": "Angel Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Tropicana Field",
+   "tier": 3
+  },
+  {
+   "answer": "Rogers Centre",
+   "tier": 3,
+   "aliases": [
+    "SkyDome"
+   ]
+  },
+  {
+   "answer": "Oakland Coliseum",
+   "tier": 3
+  },
+  {
+   "answer": "Nationals Park",
+   "tier": 3
+  },
+  {
+   "answer": "American Family Field",
+   "tier": 3,
+   "aliases": [
+    "Miller Park"
+   ]
+  },
+  {
+   "answer": "LoanDepot Park",
+   "tier": 3
+  },
+  {
+   "answer": "TD Garden",
+   "tier": 3,
+   "aliases": [
+    "Boston Garden"
+   ]
+  },
+  {
+   "answer": "United Center",
+   "tier": 3,
+   "aliases": [
+    "Chicago Stadium"
+   ]
+  },
+  {
+   "answer": "Chase Center",
+   "tier": 3
+  },
+  {
+   "answer": "Barclays Center",
+   "tier": 3
+  },
+  {
+   "answer": "Kia Forum",
+   "tier": 3,
+   "aliases": [
+    "The Forum",
+    "Great Western Forum"
+   ]
+  },
+  {
+   "answer": "Little Caesars Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Joe Louis Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Bell Centre",
+   "tier": 3
+  },
+  {
+   "answer": "Montreal Forum",
+   "tier": 3
+  },
+  {
+   "answer": "Scotiabank Arena",
+   "tier": 3,
+   "aliases": [
+    "Air Canada Centre"
+   ]
+  },
+  {
+   "answer": "Maple Leaf Gardens",
+   "tier": 3
+  },
+  {
+   "answer": "Rogers Place",
+   "tier": 3
+  },
+  {
+   "answer": "Rogers Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Ball Arena",
+   "tier": 3,
+   "aliases": [
+    "Pepsi Center"
+   ]
+  },
+  {
+   "answer": "American Airlines Center",
+   "tier": 3
+  },
+  {
+   "answer": "Toyota Center",
+   "tier": 3
+  },
+  {
+   "answer": "Kaseya Center",
+   "tier": 3,
+   "aliases": [
+    "American Airlines Arena"
+   ]
+  },
+  {
+   "answer": "Wells Fargo Center",
+   "tier": 3
+  },
+  {
+   "answer": "Capital One Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Footprint Center",
+   "tier": 3
+  },
+  {
+   "answer": "Fiserv Forum",
+   "tier": 3
+  },
+  {
+   "answer": "Target Center",
+   "tier": 3
+  },
+  {
+   "answer": "Moda Center",
+   "tier": 3
+  },
+  {
+   "answer": "Golden 1 Center",
+   "tier": 3
+  },
+  {
+   "answer": "Spectrum Center",
+   "tier": 3
+  },
+  {
+   "answer": "State Farm Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Smoothie King Center",
+   "tier": 3
+  },
+  {
+   "answer": "FedExForum",
+   "tier": 3
+  },
+  {
+   "answer": "Paycom Center",
+   "tier": 3
+  },
+  {
+   "answer": "Delta Center",
+   "tier": 3,
+   "aliases": [
+    "Vivint Arena"
+   ]
+  },
+  {
+   "answer": "Frost Bank Center",
+   "tier": 3,
+   "aliases": [
+    "AT&T Center"
+   ]
+  },
+  {
+   "answer": "Gainbridge Fieldhouse",
+   "tier": 3,
+   "aliases": [
+    "Bankers Life Fieldhouse"
+   ]
+  },
+  {
+   "answer": "Rocket Arena",
+   "tier": 3,
+   "aliases": [
+    "Quicken Loans Arena"
+   ]
+  },
+  {
+   "answer": "Intuit Dome",
+   "tier": 3
+  },
+  {
+   "answer": "T-Mobile Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Climate Pledge Arena",
+   "tier": 3,
+   "aliases": [
+    "KeyArena"
+   ]
+  },
+  {
+   "answer": "Nassau Coliseum",
+   "tier": 3
+  },
+  {
+   "answer": "Michigan Stadium",
+   "tier": 3,
+   "aliases": [
+    "The Big House"
+   ]
+  },
+  {
+   "answer": "Beaver Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Ohio Stadium",
+   "tier": 3,
+   "aliases": [
+    "The Horseshoe"
+   ]
+  },
+  {
+   "answer": "Neyland Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Kyle Field",
+   "tier": 3
+  },
+  {
+   "answer": "Bryant-Denny Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Notre Dame Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Sanford Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Cotton Bowl",
+   "tier": 3
+  },
+  {
+   "answer": "Pauley Pavilion",
+   "tier": 3
+  },
+  {
+   "answer": "Cameron Indoor Stadium",
+   "tier": 3,
+   "aliases": [
+    "Cameron Indoor"
+   ]
+  },
+  {
+   "answer": "Allen Fieldhouse",
+   "tier": 3
+  },
+  {
+   "answer": "Hinkle Fieldhouse",
+   "tier": 3
+  },
+  {
+   "answer": "Rupp Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Carrier Dome",
+   "tier": 3
+  },
+  {
+   "answer": "The Palestra",
+   "tier": 3
+  },
+  {
+   "answer": "Louis Armstrong Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Indian Wells",
+   "tier": 3,
+   "aliases": [
+    "Indian Wells Tennis Garden"
+   ]
+  },
+  {
+   "answer": "Foro Italico",
+   "tier": 3
+  },
+  {
+   "answer": "Caja Mágica",
+   "tier": 3
+  },
+  {
+   "answer": "Court Philippe-Chatrier",
+   "tier": 3,
+   "aliases": [
+    "Philippe Chatrier"
+   ]
+  },
+  {
+   "answer": "Queen's Club",
+   "tier": 3
+  },
+  {
+   "answer": "Pebble Beach",
+   "tier": 3
+  },
+  {
+   "answer": "TPC Sawgrass",
+   "tier": 3,
+   "aliases": [
+    "Sawgrass"
+   ]
+  },
+  {
+   "answer": "Pinehurst",
+   "tier": 3
+  },
+  {
+   "answer": "Oakmont",
+   "tier": 3
+  },
+  {
+   "answer": "Shinnecock Hills",
+   "tier": 3,
+   "aliases": [
+    "Shinnecock"
+   ]
+  },
+  {
+   "answer": "Winged Foot",
+   "tier": 3
+  },
+  {
+   "answer": "Bethpage Black",
+   "tier": 3,
+   "aliases": [
+    "Bethpage"
+   ]
+  },
+  {
+   "answer": "Torrey Pines",
+   "tier": 3
+  },
+  {
+   "answer": "Whistling Straits",
+   "tier": 3
+  },
+  {
+   "answer": "Medinah",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Melbourne",
+   "tier": 3
+  },
+  {
+   "answer": "Kingston Heath",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Portrush",
+   "tier": 3
+  },
+  {
+   "answer": "Valderrama",
+   "tier": 3
+  },
+  {
+   "answer": "Le Golf National",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Liverpool",
+   "tier": 3,
+   "aliases": [
+    "Hoylake"
+   ]
+  },
+  {
+   "answer": "The Australian Golf Club",
+   "tier": 3
+  },
+  {
+   "answer": "Royal Sydney",
+   "tier": 3
+  },
+  {
+   "answer": "Cape Kidnappers",
+   "tier": 3
+  },
+  {
+   "answer": "Nürburgring",
+   "tier": 3
+  },
+  {
+   "answer": "Hockenheim",
+   "tier": 3,
+   "aliases": [
+    "Hockenheimring"
+   ]
+  },
+  {
+   "answer": "Le Mans",
+   "tier": 3,
+   "aliases": [
+    "Circuit de la Sarthe"
+   ]
+  },
+  {
+   "answer": "Imola",
+   "tier": 3
+  },
+  {
+   "answer": "Mugello",
+   "tier": 3
+  },
+  {
+   "answer": "Interlagos",
+   "tier": 3
+  },
+  {
+   "answer": "Circuit of the Americas",
+   "tier": 3,
+   "aliases": [
+    "COTA"
+   ]
+  },
+  {
+   "answer": "Yas Marina",
+   "tier": 3
+  },
+  {
+   "answer": "Marina Bay Street Circuit",
+   "tier": 3,
+   "aliases": [
+    "Marina Bay"
+   ]
+  },
+  {
+   "answer": "Shanghai International Circuit",
+   "tier": 3
+  },
+  {
+   "answer": "Sepang",
+   "tier": 3
+  },
+  {
+   "answer": "Zandvoort",
+   "tier": 3
+  },
+  {
+   "answer": "Red Bull Ring",
+   "tier": 3,
+   "aliases": [
+    "Österreichring",
+    "A1-Ring"
+   ]
+  },
+  {
+   "answer": "Hungaroring",
+   "tier": 3
+  },
+  {
+   "answer": "Baku City Circuit",
+   "tier": 3
+  },
+  {
+   "answer": "Jeddah Corniche Circuit",
+   "tier": 3
+  },
+  {
+   "answer": "Bahrain International Circuit",
+   "tier": 3,
+   "aliases": [
+    "Sakhir"
+   ]
+  },
+  {
+   "answer": "Circuit Gilles Villeneuve",
+   "tier": 3
+  },
+  {
+   "answer": "Autódromo Hermanos Rodríguez",
+   "tier": 3
+  },
+  {
+   "answer": "Circuit de Barcelona-Catalunya",
+   "tier": 3,
+   "aliases": [
+    "Catalunya",
+    "Montmeló"
+   ]
+  },
+  {
+   "answer": "Laguna Seca",
+   "tier": 3
+  },
+  {
+   "answer": "Watkins Glen",
+   "tier": 3
+  },
+  {
+   "answer": "Talladega",
+   "tier": 3
+  },
+  {
+   "answer": "Bristol Motor Speedway",
+   "tier": 3
+  },
+  {
+   "answer": "Snaefell Mountain Course",
+   "tier": 3,
+   "aliases": [
+    "Isle of Man TT course"
+   ]
+  },
+  {
+   "answer": "Las Vegas Strip Circuit",
+   "tier": 3
+  },
+  {
+   "answer": "Miami International Autodrome",
+   "tier": 3
+  },
+  {
+   "answer": "Adelaide Street Circuit",
+   "tier": 3
+  },
+  {
+   "answer": "Churchill Downs",
+   "tier": 3
+  },
+  {
+   "answer": "Belmont Park",
+   "tier": 3
+  },
+  {
+   "answer": "Pimlico",
+   "tier": 3
+  },
+  {
+   "answer": "Saratoga Race Course",
+   "tier": 3,
+   "aliases": [
+    "Saratoga"
+   ]
+  },
+  {
+   "answer": "Longchamp",
+   "tier": 3,
+   "aliases": [
+    "ParisLongchamp"
+   ]
+  },
+  {
+   "answer": "Meydan",
+   "tier": 3
+  },
+  {
+   "answer": "Sha Tin",
+   "tier": 3
+  },
+  {
+   "answer": "Happy Valley Racecourse",
+   "tier": 3,
+   "aliases": [
+    "Happy Valley"
+   ]
+  },
+  {
+   "answer": "Tokyo Racecourse",
+   "tier": 3
+  },
+  {
+   "answer": "The Curragh",
+   "tier": 3
+  },
+  {
+   "answer": "Leopardstown",
+   "tier": 3
+  },
+  {
+   "answer": "Ellerslie",
+   "tier": 3
+  },
+  {
+   "answer": "Riccarton Park",
+   "tier": 3
+  },
+  {
+   "answer": "Doomben",
+   "tier": 3
+  },
+  {
+   "answer": "Metropolitano",
+   "tier": 3,
+   "aliases": [
+    "Wanda Metropolitano",
+    "Riyadh Air Metropolitano"
+   ]
+  },
+  {
+   "answer": "Vicente Calderón",
+   "tier": 3
+  },
+  {
+   "answer": "Mestalla",
+   "tier": 3
+  },
+  {
+   "answer": "Ramón Sánchez Pizjuán",
+   "tier": 3,
+   "aliases": [
+    "Sanchez Pizjuan"
+   ]
+  },
+  {
+   "answer": "Benito Villamarín",
+   "tier": 3
+  },
+  {
+   "answer": "San Mamés",
+   "tier": 3
+  },
+  {
+   "answer": "Anoeta",
+   "tier": 3,
+   "aliases": [
+    "Reale Arena"
+   ]
+  },
+  {
+   "answer": "Estadio de la Cerámica",
+   "tier": 3,
+   "aliases": [
+    "El Madrigal"
+   ]
+  },
+  {
+   "answer": "Estádio da Luz",
+   "tier": 3,
+   "aliases": [
+    "Da Luz"
+   ]
+  },
+  {
+   "answer": "Estádio do Dragão",
+   "tier": 3,
+   "aliases": [
+    "Dragão"
+   ]
+  },
+  {
+   "answer": "Estádio José Alvalade",
+   "tier": 3,
+   "aliases": [
+    "Alvalade"
+   ]
+  },
+  {
+   "answer": "Stadio Olimpico",
+   "tier": 3
+  },
+  {
+   "answer": "Juventus Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Stadio Diego Armando Maradona",
+   "tier": 3,
+   "aliases": [
+    "San Paolo"
+   ]
+  },
+  {
+   "answer": "Stadio Artemio Franchi",
+   "tier": 3
+  },
+  {
+   "answer": "Stadio delle Alpi",
+   "tier": 3
+  },
+  {
+   "answer": "Stade Vélodrome",
+   "tier": 3,
+   "aliases": [
+    "Velodrome"
+   ]
+  },
+  {
+   "answer": "Groupama Stadium",
+   "tier": 3,
+   "aliases": [
+    "Parc OL"
+   ]
+  },
+  {
+   "answer": "Stade Geoffroy-Guichard",
+   "tier": 3
+  },
+  {
+   "answer": "Stade Pierre-Mauroy",
+   "tier": 3
+  },
+  {
+   "answer": "Stade Louis II",
+   "tier": 3
+  },
+  {
+   "answer": "Olympiastadion",
+   "tier": 3,
+   "aliases": [
+    "Berlin Olympiastadion"
+   ]
+  },
+  {
+   "answer": "Munich Olympic Stadium",
+   "tier": 3,
+   "aliases": [
+    "Olympiapark"
+   ]
+  },
+  {
+   "answer": "Veltins-Arena",
+   "tier": 3,
+   "aliases": [
+    "Arena AufSchalke"
+   ]
+  },
+  {
+   "answer": "Volksparkstadion",
+   "tier": 3
+  },
+  {
+   "answer": "Deutsche Bank Park",
+   "tier": 3,
+   "aliases": [
+    "Waldstadion"
+   ]
+  },
+  {
+   "answer": "Neckarstadion",
+   "tier": 3,
+   "aliases": [
+    "MHPArena"
+   ]
+  },
+  {
+   "answer": "RheinEnergieStadion",
+   "tier": 3
+  },
+  {
+   "answer": "BayArena",
+   "tier": 3
+  },
+  {
+   "answer": "Borussia-Park",
+   "tier": 3
+  },
+  {
+   "answer": "Red Bull Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Philips Stadion",
+   "tier": 3
+  },
+  {
+   "answer": "De Kuip",
+   "tier": 3,
+   "aliases": [
+    "Feijenoord Stadion"
+   ]
+  },
+  {
+   "answer": "Jan Breydel Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "King Baudouin Stadium",
+   "tier": 3,
+   "aliases": [
+    "Heysel"
+   ]
+  },
+  {
+   "answer": "Ernst Happel Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Puskás Aréna",
+   "tier": 3,
+   "aliases": [
+    "Népstadion"
+   ]
+  },
+  {
+   "answer": "Luzhniki",
+   "tier": 3
+  },
+  {
+   "answer": "Krestovsky Stadium",
+   "tier": 3,
+   "aliases": [
+    "Gazprom Arena"
+   ]
+  },
+  {
+   "answer": "Ali Sami Yen",
+   "tier": 3,
+   "aliases": [
+    "Rams Park"
+   ]
+  },
+  {
+   "answer": "Şükrü Saracoğlu",
+   "tier": 3
+  },
+  {
+   "answer": "Vodafone Park",
+   "tier": 3,
+   "aliases": [
+    "Inönü"
+   ]
+  },
+  {
+   "answer": "Atatürk Olympic Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Karaiskakis",
+   "tier": 3
+  },
+  {
+   "answer": "Athens Olympic Stadium",
+   "tier": 3,
+   "aliases": [
+    "OAKA"
+   ]
+  },
+  {
+   "answer": "Parken",
+   "tier": 3
+  },
+  {
+   "answer": "Friends Arena",
+   "tier": 3,
+   "aliases": [
+    "Strawberry Arena"
+   ]
+  },
+  {
+   "answer": "Ullevi",
+   "tier": 3
+  },
+  {
+   "answer": "Ullevaal",
+   "tier": 3
+  },
+  {
+   "answer": "Stadion Śląski",
+   "tier": 3
+  },
+  {
+   "answer": "PGE Narodowy",
+   "tier": 3
+  },
+  {
+   "answer": "Rajko Mitić Stadium",
+   "tier": 3,
+   "aliases": [
+    "Red Star Stadium"
+   ]
+  },
+  {
+   "answer": "Maksimir",
+   "tier": 3
+  },
+  {
+   "answer": "Estadi Olímpic Lluís Companys",
+   "tier": 3,
+   "aliases": [
+    "Montjuïc"
+   ]
+  },
+  {
+   "answer": "Olympic Stadium Montreal",
+   "tier": 3,
+   "aliases": [
+    "Big O"
+   ]
+  },
+  {
+   "answer": "Helsinki Olympic Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Stockholm Olympic Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Amsterdam Olympic Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Fisht Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Arena di Verona",
+   "tier": 3,
+   "aliases": [
+    "Verona Arena"
+   ]
+  },
+  {
+   "answer": "Arènes de Nîmes",
+   "tier": 3
+  },
+  {
+   "answer": "Pula Arena",
+   "tier": 3
+  },
+  {
+   "answer": "Hippodrome of Constantinople",
+   "tier": 3
+  },
+  {
+   "answer": "Ancient Olympia",
+   "tier": 3
+  },
+  {
+   "answer": "Holmenkollen",
+   "tier": 3
+  },
+  {
+   "answer": "Streif",
+   "tier": 3,
+   "aliases": [
+    "Hahnenkamm"
+   ]
+  },
+  {
+   "answer": "Las Ventas",
+   "tier": 3
+  },
+  {
+   "answer": "Palau Blaugrana",
+   "tier": 3
+  },
+  {
+   "answer": "Estadio Centenario",
+   "tier": 3
+  },
+  {
+   "answer": "Morumbi",
+   "tier": 3,
+   "aliases": [
+    "MorumBIS"
+   ]
+  },
+  {
+   "answer": "Mineirão",
+   "tier": 3
+  },
+  {
+   "answer": "Arena Corinthians",
+   "tier": 3,
+   "aliases": [
+    "Neo Química Arena"
+   ]
+  },
+  {
+   "answer": "Pacaembu",
+   "tier": 3
+  },
+  {
+   "answer": "Allianz Parque",
+   "tier": 3
+  },
+  {
+   "answer": "Estadio Nacional",
+   "tier": 3
+  },
+  {
+   "answer": "Estadio El Campín",
+   "tier": 3
+  },
+  {
+   "answer": "Estadio Metropolitano Roberto Meléndez",
+   "tier": 3
+  },
+  {
+   "answer": "Hernando Siles",
+   "tier": 3
+  },
+  {
+   "answer": "Estadio Olímpico Universitario",
+   "tier": 3
+  },
+  {
+   "answer": "Estadio Jalisco",
+   "tier": 3
+  },
+  {
+   "answer": "Estadio BBVA",
+   "tier": 3
+  },
+  {
+   "answer": "FNB Stadium",
+   "tier": 3,
+   "aliases": [
+    "Soccer City"
+   ]
+  },
+  {
+   "answer": "Cape Town Stadium",
+   "tier": 3,
+   "aliases": [
+    "DHL Stadium",
+    "Green Point Stadium"
+   ]
+  },
+  {
+   "answer": "Moses Mabhida Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Kings Park Durban",
+   "tier": 3
+  },
+  {
+   "answer": "Orlando Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Cairo International Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Stade Mohammed V",
+   "tier": 3
+  },
+  {
+   "answer": "Japan National Stadium",
+   "tier": 3,
+   "aliases": [
+    "Kokuritsu"
+   ]
+  },
+  {
+   "answer": "Koshien Stadium",
+   "tier": 3,
+   "aliases": [
+    "Koshien"
+   ]
+  },
+  {
+   "answer": "Ryogoku Kokugikan",
+   "tier": 3,
+   "aliases": [
+    "Kokugikan"
+   ]
+  },
+  {
+   "answer": "Saitama Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Seoul World Cup Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Jamsil Olympic Stadium",
+   "tier": 3,
+   "aliases": [
+    "Jamsil"
+   ]
+  },
+  {
+   "answer": "Gelora Bung Karno",
+   "tier": 3
+  },
+  {
+   "answer": "Bukit Jalil",
+   "tier": 3
+  },
+  {
+   "answer": "Rajamangala",
+   "tier": 3
+  },
+  {
+   "answer": "Singapore National Stadium",
+   "tier": 3,
+   "aliases": [
+    "Kallang"
+   ]
+  },
+  {
+   "answer": "Hong Kong Stadium",
+   "tier": 3,
+   "aliases": [
+    "So Kon Po"
+   ]
+  },
+  {
+   "answer": "Workers' Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Beijing National Aquatics Center",
+   "tier": 3,
+   "aliases": [
+    "Water Cube"
+   ]
+  },
+  {
+   "answer": "Salt Lake Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Arun Jaitley Stadium",
+   "tier": 3,
+   "aliases": [
+    "Feroz Shah Kotla",
+    "Kotla"
+   ]
+  },
+  {
+   "answer": "M. Chinnaswamy Stadium",
+   "tier": 3,
+   "aliases": [
+    "Chinnaswamy"
+   ]
+  },
+  {
+   "answer": "Chepauk",
+   "tier": 3,
+   "aliases": [
+    "M. A. Chidambaram Stadium"
+   ]
+  },
+  {
+   "answer": "Gaddafi Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "National Stadium Karachi",
+   "tier": 3
+  },
+  {
+   "answer": "Sharjah Cricket Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Dubai International Cricket Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Galle International Stadium",
+   "tier": 3,
+   "aliases": [
+    "Galle"
+   ]
+  },
+  {
+   "answer": "R. Premadasa Stadium",
+   "tier": 3,
+   "aliases": [
+    "Premadasa"
+   ]
+  },
+  {
+   "answer": "Sher-e-Bangla",
+   "tier": 3
+  },
+  {
+   "answer": "Azadi Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Khalifa International Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "King Fahd Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Al Bayt Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Stadium 974",
+   "tier": 3
+  },
+  {
+   "answer": "Sabina Park",
+   "tier": 3
+  },
+  {
+   "answer": "Kensington Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Queen's Park Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Antigua Recreation Ground",
+   "tier": 3
+  },
+  {
+   "answer": "Kingsmead",
+   "tier": 3
+  },
+  {
+   "answer": "SuperSport Park",
+   "tier": 3,
+   "aliases": [
+    "Centurion"
+   ]
+  },
+  {
+   "answer": "St George's Park",
+   "tier": 3
+  },
+  {
+   "answer": "Seddon Park",
+   "tier": 3
+  },
+  {
+   "answer": "University Oval",
+   "tier": 3
+  },
+  {
+   "answer": "McLean Park",
+   "tier": 3
+  },
+  {
+   "answer": "Sky Stadium",
+   "tier": 3,
+   "aliases": [
+    "Westpac Stadium",
+    "Cake Tin"
+   ]
+  },
+  {
+   "answer": "Forsyth Barr Stadium",
+   "tier": 3
+  },
+  {
+   "answer": "Stade Ernest-Wallon",
+   "tier": 3
+  },
+  {
+   "answer": "Stade Marcel-Michelin",
+   "tier": 3
+  },
+  {
+   "answer": "Stade Mayol",
+   "tier": 3
+  },
+  {
+   "answer": "Twickenham Stoop",
+   "tier": 3,
+   "aliases": [
+    "The Stoop"
+   ]
+  },
+  {
+   "answer": "Coventry Building Society Arena",
+   "tier": 3,
+   "aliases": [
+    "Ricoh Arena"
+   ]
+  },
+  {
+   "answer": "Rodney Parade",
+   "tier": 3
+  },
+  {
+   "answer": "Parc y Scarlets",
+   "tier": 3
+  },
+  {
+   "answer": "Stradey Park",
+   "tier": 3
+  },
+  {
+   "answer": "Glenferrie Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Lake Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Brunswick Street Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Corio Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Sydney Sports Ground",
+   "tier": 3
+  },
+  {
+   "answer": "Cumberland Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Redfern Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Pratten Park",
+   "tier": 3
+  },
+  {
+   "answer": "Wentworth Park",
+   "tier": 3
+  },
+  {
+   "answer": "Harold Park",
+   "tier": 3
+  },
+  {
+   "answer": "Lidcombe Oval",
+   "tier": 3
+  },
+  {
+   "answer": "Caesars Palace",
+   "tier": 3
+  },
+  {
+   "answer": "MGM Grand Garden Arena",
+   "tier": 3
   }
  ],
  "traps": [
@@ -1469,7 +3165,16 @@
     "Field",
     "Pitch",
     "Court",
-    "Track"
+    "Track",
+    "Stadia",
+    "Sports ground",
+    "Cricket ground",
+    "Racecourse",
+    "Racetrack",
+    "Ballpark",
+    "Gym",
+    "Bowling alley",
+    "Footy ground"
    ],
    "reason": "Which one? The deep wants a name."
   }

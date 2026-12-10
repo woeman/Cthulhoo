@@ -6,29 +6,29 @@ Rules: Any famous computer, computer model or AI from history, fiction or film, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (266 answers)
+## Accepted now (339 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (5)
 
-- HAL 9000 — HAL
-- Apple Macintosh — Macintosh | Mac | Apple Mac | Macintosh 128K | Original Macintosh | Mac Classic
+- HAL 9000 — HAL | HAL computer
+- Apple Macintosh — Macintosh | Mac | Apple Mac | Macintosh 128K | Original Macintosh | Mac Classic | Mac 128K | Macintosh Classic
 - iMac — iMac G3 | Bondi Blue iMac
 - ENIAC
 - Deep Blue — IBM Deep Blue
 
 ### Tier 2: common (36)
 
-- Commodore 64 — C64 | Commodore
-- ZX Spectrum — Spectrum | Sinclair Spectrum | Speccy
-- Apple II — Apple I | Apple IIe
+- Commodore 64 — C64 | Commodore | Commodore 64C
+- ZX Spectrum — Spectrum | Sinclair Spectrum | Speccy | Spectrum 48K | ZX Spectrum 48K | ZX Spectrum+ | ZX Spectrum 128
+- Apple II — Apple I | Apple IIe | Apple II Plus | Apple IIc
 - IBM PC — IBM Personal Computer | IBM 5150 | IBM PC XT | IBM PC AT
 - Colossus
 - Enigma machine
 - Enigma
 - Bombe — Turing's Bombe | Christopher
-- Watson — IBM Watson
+- Watson — IBM Watson | Watson Jeopardy
 - AlphaGo — AlphaZero | DeepMind
 - Skynet
 - Deep Thought
@@ -41,30 +41,30 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Claude
 - Gemini
 - MacBook — MacBook Air | MacBook Pro | PowerBook | iBook
-- Amiga — Commodore Amiga
-- Atari ST — Atari 800 | Atari | Atari 400
-- BBC Micro — BBC Microcomputer | Acorn BBC Micro
-- Raspberry Pi — RasPi
+- Amiga — Commodore Amiga | Amiga 1000
+- Atari ST — Atari 800 | Atari | Atari 400 | Atari 1040ST | Atari 520ST
+- BBC Micro — BBC Microcomputer | Acorn BBC Micro | Beeb
+- Raspberry Pi — RasPi | Raspberry Pi 4 | Raspberry Pi 5
 - Cray-1 — Cray | Cray-2 | Cray supercomputer
 - UNIVAC — UNIVAC I
-- Analytical Engine — Difference Engine | Babbage's engine | Babbage's Analytical Engine | Babbage Difference Engine
+- Analytical Engine — Difference Engine | Babbage's engine | Babbage's Analytical Engine | Babbage Difference Engine | Babbage machine | Babbage's Difference Engine
 - Antikythera mechanism
 - Antikythera
 - Z3 — Zuse Z3
-- Manchester Baby — Baby | SSEM
+- Manchester Baby — Baby | SSEM | Small-Scale Experimental Machine
 - EDSAC
-- CSIRAC
+- CSIRAC — CSIR Mk 1 | CSIR Mark 1
 - Apollo Guidance Computer — AGC | Apollo computer
 - Lisa — Apple Lisa
 
-### Tier 3: known to fans (224)
+### Tier 3: known to fans (295)
 
 - NeXT — NeXTcube
 - Osborne 1
-- TRS-80 — Tandy | Trash-80
+- TRS-80 — Tandy | Trash-80 | Radio Shack TRS-80
 - Microbee
-- Dick Smith VZ200 — VZ200
-- Amstrad CPC — Amstrad
+- Dick Smith VZ200 — VZ200 | VZ300 | Dick Smith VZ300
+- Amstrad CPC — Amstrad | CPC 464 | Amstrad CPC 464
 - MSX
 - ThinkPad — IBM ThinkPad | Lenovo ThinkPad
 - Chromebook
@@ -85,7 +85,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wintermute
 - Multivac
 - Marvin
-- Master Control Program — MCP | Master Control
+- Master Control Program — MCP | Master Control | Master Control Program TRON
 - GLaDOS
 - SHODAN
 - Cerebro
@@ -156,10 +156,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ferranti Atlas — Atlas
 - CDC 6600
 - Cray X-MP
-- Connection Machine
+- Connection Machine — CM-5
 - Blue Gene — IBM Blue Gene
 - Roadrunner
-- Tianhe-2 — Tianhe
+- Tianhe-2 — Tianhe | Tianhe-1A
 - Sunway TaihuLight
 - Earth Simulator
 - K computer
@@ -283,14 +283,93 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - K-9
 - Twiki
 - Vision
+- Ferranti Pegasus
+- Elliott 803
+- IBM 650
+- IBM 7090
+- IBM AS/400 — AS/400
+- IBM mainframe — IBM Z | System z
+- Macintosh Plus — Mac Plus
+- Macintosh LC
+- BBC Master
+- Acorn Atom
+- ZX Spectrum Next — Spectrum Next
+- Timex Sinclair 1000
+- Mattel Aquarius
+- ASCI Red
+- ASCI White
+- Sequoia
+- LUMI
+- Setonix
+- Gadi
+- Harwell Dekatron — WITCH
+- BINAC
+- SEAC
+- SWAC
+- IAS machine — Von Neumann machine
+- BESM
+- MESM
+- Setun
+- Sharp Zaurus
+- Belle
+- Speak & Spell
+- KARR
+- EDITH
+- Durandal
+- Legion
+- Wheatley
+- Mother Brain
+- The Entity
+- Rehoboam
+- Dr Theopolis
+- Batcomputer
+- Eugene Goostman
+- Turing machine
+- Clippy — Clippit
+- Atari 2600
+- Nintendo Entertainment System — NES
+- PlayStation
+- Xbox
+- Game Boy
+- Nintendo Switch
+- iPhone
+- BlackBerry
+- Nokia 3310
+- Palm Treo
+- IBM — Sony
+- Lenovo
+- Acer
+- Asus
+- Toshiba
+- Kryten
+- T-800 — Terminator
+- Johnny 5 — Johnny Five
+- Sonny
+- Chappie
+- Astro Boy
+- Gort
+- Maria
+- Rosie the Robot — Rosie
+- Metal Mickey
+- K-2SO
+- BB-8
+- HK-47
+
+### Tier 4: obscure (2)
+
+- TI-83 — TI-84
+- Casio fx-82
 
 ### Tier 6: rare jackpots (1)
 
 - Mechanical Turk — The Turk
 
-## Refused on purpose (2)
+## Refused on purpose (5)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Computer | PC | Laptop | Desktop | Tablet | Phone | Smartphone | Robot | Calculator | AI — "Which computer? The deep wants a name."
-- Windows | Linux | macOS | Google | Microsoft | Apple | Intel | Nvidia — "A software or company name, not a computer."
+- Computer | PC | Laptop | Desktop | Tablet | Phone | Smartphone | Robot | Calculator | AI | Mainframe | Server | Workstation | Notebook | Netbook | Minicomputer | Quantum computer | Mouse | Keyboard | Monitor | CPU | Hard drive | Floppy disk | Motherboard — "Which computer? The deep wants a name."
+- Windows | Linux | macOS | Google | Microsoft | Apple | Intel | Nvidia | MS-DOS | DOS | Unix | iOS | Excel | Minecraft — "A software or company name, not a computer."
+- Sinclair C5 — "A tiny electric car from the man behind the Spectrum, not a computer."
+- Garry Kasparov | Kasparov | Alan Turing | Turing | Charles Babbage | Babbage | Ada Lovelace | Steve Jobs | Bill Gates | Steve Wozniak | Wozniak — "A person, not a computer."
+- The Internet | World Wide Web | ARPANET — "A network, not one computer."
