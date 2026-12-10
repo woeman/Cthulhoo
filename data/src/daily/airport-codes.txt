@@ -1,0 +1,277 @@
+id: airport-codes
+text: Name a three-letter airport code.
+category: geography
+flavor: Three letters on a luggage tag decide where your bag ends up. Some bags only ever go down.
+rules: Any real three-letter IATA code for an airport, the kind printed on boarding passes and bag tags.
+---
+1 SYD :: Sydney Kingsford Smith
+1 MEL :: Melbourne Tullamarine
+1 BNE :: Brisbane
+1 PER :: Perth
+1 ADL :: Adelaide
+1 LAX :: Los Angeles
+1 JFK :: New York John F. Kennedy
+1 LHR :: London Heathrow
+1 DXB :: Dubai
+1 SIN :: Singapore Changi
+1 AKL :: Auckland
+2 CBR :: Canberra
+2 OOL :: Gold Coast (Coolangatta)
+2 CNS :: Cairns
+2 HBA :: Hobart
+2 DRW :: Darwin
+2 CDG :: Paris Charles de Gaulle
+2 HKG :: Hong Kong
+2 NRT :: Tokyo Narita
+2 HND :: Tokyo Haneda
+2 SFO :: San Francisco
+2 ORD :: Chicago O'Hare
+2 ATL :: Atlanta
+2 DFW :: Dallas Fort Worth
+2 LAS :: Las Vegas
+2 MIA :: Miami
+2 SEA :: Seattle-Tacoma
+2 YVR :: Vancouver
+2 YYZ :: Toronto Pearson
+2 LGW :: London Gatwick
+2 STN :: London Stansted
+2 MAN :: Manchester
+2 FRA :: Frankfurt
+2 AMS :: Amsterdam Schiphol
+2 MAD :: Madrid
+2 BCN :: Barcelona
+2 FCO :: Rome Fiumicino
+2 MUC :: Munich
+2 ZRH :: Zurich
+2 IST :: Istanbul
+2 DOH :: Doha
+2 AUH :: Abu Dhabi
+2 BKK :: Bangkok Suvarnabhumi
+2 KUL :: Kuala Lumpur
+2 DPS :: Bali (Denpasar)
+2 CGK :: Jakarta
+2 MNL :: Manila
+2 ICN :: Seoul Incheon
+2 PEK :: Beijing Capital
+2 PVG :: Shanghai Pudong
+2 DEL :: Delhi
+2 BOM :: Mumbai
+2 WLG :: Wellington
+2 CHC :: Christchurch
+2 ZQN :: Queenstown
+2 NAN :: Nadi, Fiji
+2 HNL :: Honolulu
+2 EWR :: Newark
+2 LGA :: New York LaGuardia
+2 BOS :: Boston
+2 DEN :: Denver
+2 MCO :: Orlando
+3 TSV :: Townsville
+3 MCY :: Sunshine Coast
+3 LST :: Launceston
+3 ASP :: Alice Springs
+3 AYQ :: Ayers Rock (Uluru)
+3 BME :: Broome
+3 NTL :: Newcastle (Williamtown)
+3 CFS :: Coffs Harbour
+3 MKY :: Mackay
+3 ROK :: Rockhampton
+3 BNK :: Ballina Byron
+3 AVV :: Avalon, Victoria
+3 WSI :: Western Sydney International
+3 DUB :: Dublin
+3 CPH :: Copenhagen
+3 OSL :: Oslo
+3 ARN :: Stockholm Arlanda
+3 HEL :: Helsinki
+3 VIE :: Vienna
+3 BRU :: Brussels
+3 LIS :: Lisbon
+3 ATH :: Athens
+3 PRG :: Prague
+3 WAW :: Warsaw
+3 BUD :: Budapest
+3 GVA :: Geneva
+3 MXP :: Milan Malpensa
+3 NCE :: Nice
+3 ORY :: Paris Orly
+3 LTN :: London Luton
+3 LCY :: London City
+3 EDI :: Edinburgh
+3 GLA :: Glasgow
+3 BHX :: Birmingham
+3 KEF :: Reykjavik Keflavik
+3 CAI :: Cairo
+3 JNB :: Johannesburg
+3 CPT :: Cape Town
+3 NBO :: Nairobi
+3 GRU :: Sao Paulo Guarulhos
+3 GIG :: Rio de Janeiro
+3 EZE :: Buenos Aires
+3 SCL :: Santiago
+3 LIM :: Lima
+3 BOG :: Bogota
+3 MEX :: Mexico City
+3 CUN :: Cancun
+3 YUL :: Montreal
+3 YYC :: Calgary
+3 IAD :: Washington Dulles
+3 DCA :: Washington Reagan National
+3 PHX :: Phoenix
+3 MSP :: Minneapolis
+3 DTW :: Detroit
+3 PHL :: Philadelphia
+3 CLT :: Charlotte
+3 IAH :: Houston
+3 SAN :: San Diego
+3 PDX :: Portland
+3 SLC :: Salt Lake City
+3 MSY :: New Orleans
+3 BNA :: Nashville
+3 AUS :: Austin
+3 TPE :: Taipei
+3 KIX :: Osaka Kansai
+3 CTS :: Sapporo
+3 OKA :: Okinawa
+3 SGN :: Ho Chi Minh City
+3 HAN :: Hanoi
+3 PNH :: Phnom Penh
+3 REP :: Siem Reap
+3 CMB :: Colombo
+3 MLE :: Male, Maldives
+3 KTM :: Kathmandu
+3 TLV :: Tel Aviv
+3 RUH :: Riyadh
+3 JED :: Jeddah
+3 POM :: Port Moresby
+3 NOU :: Noumea
+3 PPT :: Tahiti (Papeete)
+3 VLI :: Port Vila
+3 APW :: Apia, Samoa
+3 RAR :: Rarotonga
+3 TBU :: Tonga
+3 CAN :: Guangzhou
+3 SZX :: Shenzhen
+3 CTU :: Chengdu
+3 BLR :: Bengaluru
+3 MAA :: Chennai
+3+~ NYC | LON | PAR | TYO | CHI | WAS | MIL | ROM | YTO | YMQ | BJS | SEL | OSA | RIO | SAO | BUE | STO | MOW :: A city code that covers several airports, not one airport. We'll let it land.
+4 ITM :: Osaka Itami
+4 FUK :: Fukuoka
+4 CJU :: Jeju
+4 GMP :: Seoul Gimpo
+4 DAD :: Da Nang
+4 HKT :: Phuket
+4 CNX :: Chiang Mai
+4 USM :: Koh Samui
+4 LGK :: Langkawi
+4 BKI :: Kota Kinabalu
+4 PEN :: Penang
+4 CEB :: Cebu
+4 DIL :: Dili
+4 DAC :: Dhaka
+4 KHI :: Karachi
+4 ISB :: Islamabad
+4 LHE :: Lahore
+4 AMM :: Amman
+4 BAH :: Bahrain
+4 KWI :: Kuwait
+4 MCT :: Muscat
+4 ADD :: Addis Ababa
+4 LOS :: Lagos
+4 ACC :: Accra
+4 CMN :: Casablanca
+4 RAK :: Marrakesh
+4 TUN :: Tunis
+4 DAR :: Dar es Salaam
+4 MRU :: Mauritius
+4 SEZ :: Seychelles
+4 HRE :: Harare
+4 SVO :: Moscow Sheremetyevo
+4 LED :: St Petersburg
+4 KBP :: Kyiv Boryspil
+4 OTP :: Bucharest
+4 SOF :: Sofia
+4 BEG :: Belgrade
+4 ZAG :: Zagreb
+4 DBV :: Dubrovnik
+4 SPU :: Split
+4 VCE :: Venice
+4 NAP :: Naples
+4 PMI :: Palma de Mallorca
+4 AGP :: Malaga
+4 IBZ :: Ibiza
+4 OPO :: Porto
+4 FAO :: Faro
+4 BER :: Berlin
+4 HAM :: Hamburg
+4 DUS :: Dusseldorf
+4 CGN :: Cologne
+4 BSL :: Basel
+4 LYS :: Lyon
+4 MRS :: Marseille
+4 BFS :: Belfast
+4 CWL :: Cardiff
+4 BRS :: Bristol
+4 LPL :: Liverpool
+4 JER :: Jersey
+4 YOW :: Ottawa
+4 YEG :: Edmonton
+4 YHZ :: Halifax
+4 ANC :: Anchorage
+4 OAK :: Oakland
+4 SJC :: San Jose
+4 SMF :: Sacramento
+4 SNA :: Orange County (John Wayne)
+4 BUR :: Burbank
+4 TPA :: Tampa
+4 FLL :: Fort Lauderdale
+4 MDW :: Chicago Midway
+4 STL :: St Louis
+4 MCI :: Kansas City
+4 BWI :: Baltimore
+4 PIT :: Pittsburgh
+4 CLE :: Cleveland
+4 RDU :: Raleigh-Durham
+4 OGG :: Maui (Kahului)
+4 KOA :: Kona
+4 HAV :: Havana
+4 MBJ :: Montego Bay
+4 PTY :: Panama City
+4 SJO :: San Jose, Costa Rica
+4 UIO :: Quito
+4 MVD :: Montevideo
+4 NLK :: Norfolk Island
+4 LDH :: Lord Howe Island
+4 KTA :: Karratha
+4 KGI :: Kalgoorlie
+4 PHE :: Port Hedland
+4 MQL :: Mildura
+4 WGA :: Wagga Wagga
+4 ABX :: Albury
+4 DBO :: Dubbo
+4 HTI :: Hamilton Island
+4 PPP :: Proserpine (Whitsunday Coast)
+4 ISA :: Mount Isa
+4 KNX :: Kununurra
+4 EMD :: Emerald
+4 GLT :: Gladstone
+4 BDB :: Bundaberg
+4 HVB :: Hervey Bay
+4 TMW :: Tamworth
+4 ARM :: Armidale
+4 PQQ :: Port Macquarie
+4 BHQ :: Broken Hill
+4 DPO :: Devonport
+4 BWT :: Burnie
+5 YUM :: Yuma, Arizona
+5 FAT :: Fresno
+5 PIE :: St Pete-Clearwater
+5 EAT :: Wenatchee, Washington
+5 LOL :: Lovelock, Nevada
+5 OMG :: Omega, Namibia
+5 BOO :: Bodø, Norway
+5 HOT :: Hot Springs, Arkansas
+6 FUN :: Funafuti, the only international airport in Tuvalu. Its runway is so central to the tiny island that locals use it for footy and evening walks.
+x QF | VA | JQ :: That is an airline code, two letters, not an airport.
+x Sydney | Melbourne | Brisbane | Perth | Heathrow | Changi :: That is the name; give its three-letter code, like the one on your bag tag.

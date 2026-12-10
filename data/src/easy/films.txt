@@ -1,0 +1,344 @@
+id: films
+text: Name a film.
+category: culture
+flavor: The projector still flickers in the sunken cinema. The audience never leaves, and never blinks.
+rules: Any feature film, old or new, live action or animated, by its title; a film series counts by its name.
+---
+1 Titanic | Titanik | Titantic | Titannic
+1 Star Wars | Starwars | Star Wars: A New Hope | A New Hope | Star Wors
+1 Frozen | Frozen 2 | Frozen II | Frozzen
+1 Toy Story | Toystory | Toy Story 2 | Toy Story 3 | Toy Story 4 | Toy Stroy
+1 The Lion King | Lion King | The Lion King 2019 | Lion Kng
+1 Harry Potter | Harry Potter and the Philosopher's Stone | Harry Potter and the Sorcerer's Stone | Harry Poter | Harry Potter films
+1 Shrek | Shrek 2 | Shreck | Shrek the Third
+1 Finding Nemo | Finding Nemmo | Findng Nemo | Nemo
+1 Jurassic Park | Jurrasic Park | Jurassic World | Jurasic Park
+1 Home Alone | Home Alone 2 | Homealone | Home Alon
+1 Avatar | Avatar: The Way of Water | Avatar 2 | Avatarr
+1 The Avengers | Avengers | Avengers: Endgame | Endgame | Avengers Infinity War | Infinity War | Avengers Assemble
+1 Jaws | Jaws 1975 | Jors
+1 E.T. the Extra-Terrestrial | E.T. | ET | ET the Extra Terrestrial
+1 Barbie | Barbie movie | Barbie 2023 | Barbi
+2 Moana | Moana 2 | Moanna | Moanah
+2 Encanto | Encantto | Incanto
+2 Coco | Coco 2017 | Koko
+2 Up | Up 2009 | Pixar Up
+2 Cars | Cars 2 | Cars 3 | Carz
+2 Inside Out | Inside Out 2 | Insideout
+2 The Incredibles | Incredibles | Incredibles 2 | The Incredables
+2 Despicable Me | Despicable Me 2 | Dispicable Me | Despicible Me
+2 Minions | Minions: The Rise of Gru | Minyons
+2 Zootopia | Zootropolis | Zootopia 2 | Zootoppia
+2 Aladdin | Alladin | Aladin | Aladdin 2019
+2 Beauty and the Beast | Beauty & the Beast | Beuty and the Beast
+2 The Little Mermaid | Little Mermaid | The Little Mermiad
+2 Cinderella | Cinderela | Cinderalla
+2 Snow White and the Seven Dwarfs | Snow White | Snow White and the Seven Dwarves
+2 Tangled | Tangeld | Rapunzel movie
+2 Mulan | Moolan | Mulan 2020
+3 Pocahontas | Pocohontas | Pocahontus
+2 The Jungle Book | Jungle Book | The Jungle Book 2016
+2 Bambi | Bambie
+2 Dumbo | Dumbo 2019
+2 Pinocchio | Pinochio | Pinnochio
+2 Peter Pan | Peter Pann
+2 Lilo & Stitch | Lilo and Stitch | Stitch | Lilo & Stich
+2 Mary Poppins | Mary Popins | Mary Poppins Returns
+2 The Wizard of Oz | Wizard of Oz | Wizzard of Oz
+3 The Sound of Music | Sound of Music
+2 Grease | Grease movie | Greese
+2 Ghostbusters | Ghost Busters | Ghostbusters Afterlife
+2 Back to the Future | Back To The Future | Back to the Futur
+2 Indiana Jones | Raiders of the Lost Ark | Indiana Jones and the Temple of Doom | Indianna Jones
+2 The Lord of the Rings | Lord of the Rings | LOTR | The Fellowship of the Ring | The Return of the King | The Two Towers | Lord of the Rigns
+3 The Hobbit | Hobbit | The Hobbit: An Unexpected Journey
+2 Spider-Man | Spiderman | Spider Man | Spider-Man: No Way Home | Into the Spider-Verse | Spiderman Homecoming
+2 Batman | The Batman | Batman Begins | Batmann
+3 The Dark Knight | Dark Knight | The Dark Knight Rises
+3 Superman | Superman 2025 | Man of Steel | Superman Returns
+2 Iron Man | Ironman | Iron Man 2 | Iron Man 3
+3 Black Panther | Black Panther: Wakanda Forever
+3 Thor | Thor: Ragnarok | Thor Ragnarok
+3 Captain America | Captain America: The First Avenger | Captain America Civil War
+3 Guardians of the Galaxy | Guardians of the Galaxie
+3 Wonder Woman | WonderWoman
+2 Pirates of the Caribbean | Pirates of the Carribean | Pirates of the Caribean | The Curse of the Black Pearl
+2 The Matrix | Matrix | The Matrics
+2 Forrest Gump | Forest Gump | Forrest Gumpp
+3 The Godfather | Godfather
+2 Jumanji | Jumanji: Welcome to the Jungle | Jumangi | Jumaji
+2 Matilda | Matilda the Musical | Mathilda
+2 Charlie and the Chocolate Factory | Willy Wonka and the Chocolate Factory | Charlie and the Choclate Factory | Willy Wonka
+3 Wonka | Wonka 2023
+2 Paddington | Paddington 2 | Padington
+2 Madagascar | Madagasgar | Madagascar 2
+2 Kung Fu Panda | Kungfu Panda | Kung Fu Panda 4
+2 How to Train Your Dragon | How to Train your Dragon 2 | HTTYD
+2 Ice Age | Iceage | Ice Age 2
+2 Monsters, Inc. | Monsters Inc | Monster Inc | Monsters University
+2 Ratatouille | Ratatoullie | Ratatouile
+2 WALL-E | Wall-E | Walle | Wall E
+2 Happy Feet | Happy Feat
+3 Babe | Babe Pig in the City
+3 Finding Dory | Finding Dorie
+2 Sing | Sing 2
+3 The Secret Life of Pets | Secret Life of Pets
+3 Trolls | Trolls World Tour
+3 Megamind | Mega Mind
+3 Boss Baby | The Boss Baby
+2 The Lego Movie | Lego Movie | The Lego Batman Movie
+2 Wicked | Wicked: For Good | Wiked
+2 The Greatest Showman | Greatest Showman
+2 Mamma Mia! | Mamma Mia | Mama Mia
+2 High School Musical | HSM | High School Musical 2
+3 Hairspray | Hair Spray
+2 Top Gun | Top Gun: Maverick | Topgun
+2 Mission: Impossible | Mission Impossible | Mission Imposible
+2 James Bond | Bond film | Skyfall | Casino Royale | Goldfinger | No Time to Die | Dr. No
+2 Rocky | Rocky Balboa | Creed
+3 The Terminator | Terminator | Terminator 2
+3 Alien | Aliens | Allien
+3 Gremlins | Gremlin
+3 The Goonies | Goonies
+3 Ferris Bueller's Day Off | Ferris Bueller | Ferris Buellers Day Off
+3 The Breakfast Club | Breakfast Club
+3 Dirty Dancing | Dirty Dancin
+2 Mrs. Doubtfire | Mrs Doubtfire | Mrs Doubtfie | Mrs Doubt Fire
+2 Night at the Museum | Night at the Musuem
+2 Elf | Elf movie
+3 The Polar Express | Polar Express
+2 The Grinch | How the Grinch Stole Christmas | Grinch
+3 Love Actually | Love Actualy
+3 The Santa Clause | Santa Clause
+3 The Nightmare Before Christmas | Nightmare Before Christmas
+3 Hocus Pocus | Hocus Pokus
+3 Casper | Casper the Friendly Ghost
+3 Beetlejuice | Beetle Juice | Betelgeuse
+3 Edward Scissorhands | Edward Sissorhands
+3 Coraline | Coralline | Caroline movie
+3 Spirited Away | Spirted Away
+3 My Neighbor Totoro | My Neighbour Totoro | Totoro
+3 Howl's Moving Castle | Howls Moving Castle
+3 Kiki's Delivery Service | Kikis Delivery Service
+3 Ponyo | Ponyo on the Cliff by the Sea
+2 The Super Mario Bros. Movie | Super Mario Bros Movie | Mario movie | Super Mario movie
+2 Sonic the Hedgehog | Sonic movie | Sonic
+3 Pokémon: Detective Pikachu | Detective Pikachu | Pokemon movie
+3 Space Jam | Space Jam: A New Legacy
+3 Who Framed Roger Rabbit | Roger Rabbit | Who Framed Roger Rabit
+3 The Truman Show | Truman Show
+3 Gladiator | Gladiator II
+3 Braveheart | Brave Heart
+3 Brave | Brave Pixar
+3 Luca | Luca Pixar
+3 Turning Red | Turning Red Pixar
+3 Elemental | Elemental Pixar
+3 Soul | Soul Pixar
+3 Onward | Onward Pixar
+3 A Bug's Life | Bugs Life | A Bugs Life
+3 Big Hero 6 | Big Hero Six
+3 Wreck-It Ralph | Wreck It Ralph | Ralph Breaks the Internet
+3 Bolt | Bolt Disney
+3 Wish | Wish Disney
+3 Raya and the Last Dragon | Raya
+3 Hercules | Hercules Disney | Hurcules
+3 Tarzan | Tarzan Disney
+3 101 Dalmatians | One Hundred and One Dalmatians | 101 Dalmations | Cruella
+3 Lady and the Tramp | Lady & the Tramp
+3 The Aristocats | Aristocats
+3 Robin Hood | Robin Hood Disney
+3 The Princess and the Frog | Princess and the Frog
+3 Sleeping Beauty | Sleeping Beuty | Maleficent
+3 Fantasia | Fantasia 2000
+3 Oliver! | Oliver Twist | Oliver
+3 Annie | Annie 1982
+3 Chicken Run | Chicken Run: Dawn of the Nugget
+3 Wallace & Gromit | Wallace and Gromit | The Curse of the Were-Rabbit | A Grand Day Out
+3 Shaun the Sheep Movie | Shaun the Sheep
+3 Fantastic Mr. Fox | Fantastic Mr Fox
+3 The BFG | BFG | The Big Friendly Giant
+3 The Witches | Witches
+3 James and the Giant Peach | James and the Giant Peech
+3 Stuart Little | Stewart Little
+3 Free Willy | Free Willie
+3 Beethoven | Beethoven movie
+3 Marley & Me | Marley and Me
+3 A Dog's Purpose | Dogs Purpose
+3 Hachi: A Dog's Tale | Hachi | Hachiko
+3 Red Dog | Red Dog Australian
+3 Storm Boy | Stormboy
+3 Crocodile Dundee | Croc Dundee | Crocodile Dundy
+3 Mad Max | Mad Max: Fury Road | Fury Road | Furiosa
+3 The Castle | Castle Australian | The Castle 1997
+3 Muriel's Wedding | Muriels Wedding
+3 Strictly Ballroom | Strictly Ball Room
+3 Elvis | Elvis 2022
+3 Oppenheimer | Openheimer | Oppenhiemer
+3 Dune | Dune: Part Two | Dune Part 2
+3 Interstellar | Inter Stellar | Interstellar movie
+3 Inception | Incepshun | Incepton
+3 The Martian | Martian
+3 Gravity | Gravity 2013
+3 Apollo 13 | Apollo Thirteen
+3 Independence Day | ID4
+3 Armageddon | Armagedon
+3 The Day After Tomorrow | Day After Tomorrow
+3 Twister | Twisters
+3 Ghost | Ghost 1990
+3 The Notebook | Notebook
+3 Notting Hill | Nottinghill
+3 Bridget Jones's Diary | Bridget Jones
+3 Legally Blonde | Legaly Blonde
+3 Mean Girls | Mean Girl
+3 Clueless | Clueless 1995
+3 The Princess Diaries | Princess Diaries
+3 Freaky Friday | Freakier Friday
+3 The Parent Trap | Parent Trap
+3 13 Going on 30 | Thirteen Going on Thirty
+3 The Devil Wears Prada | Devil Wears Prada
+3 Pitch Perfect | Pitch Perfect 2
+3 School of Rock | School Of Rock
+3 Dead Poets Society | Dead Poet's Society
+3 Hook | Hook 1991
+3 The Sandlot | Sandlot
+3 Cool Runnings | Cool Running
+3 Remember the Titans | Rememeber the Titans
+3 The Karate Kid | Karate Kid
+3 Kung Fu Hustle | Kungfu Hustle
+3 Rush Hour | Rush Hour 2
+3 The Mask | Mask Jim Carrey
+3 Ace Ventura | Ace Ventura: Pet Detective
+3 Liar Liar | Liar Liar 1997
+3 Dumb and Dumber | Dumb & Dumber
+3 The Shawshank Redemption | Shawshank Redemption | Shawshank
+3 Saving Private Ryan | Saving Private Rian
+3 Jojo Rabbit | JoJo Rabbit
+3 The Sixth Sense | Sixth Sense
+4 Psycho | Psyco
+4 Casablanca | Casa Blanca
+4 Gone with the Wind | Gone With The Wind
+4 Citizen Kane | Citizen Cane
+4 Singin' in the Rain | Singing in the Rain | Singin in the Rain
+3 Breakfast at Tiffany's | Breakfast at Tiffanys
+4 Roman Holiday | Roman Holiday 1953
+3 It's a Wonderful Life | Its a Wonderful Life
+3 King Kong | King Kong 2005
+3 Godzilla | Godzilla Minus One | Godzila
+3 Planet of the Apes | Rise of the Planet of the Apes
+3 Men in Black | MIB | Men In Black
+3 Transformers | Transformer | Bumblebee
+2 Fast & Furious | Fast and Furious | The Fast and the Furious | Fast Five | Furious 7
+2 Twilight | Twilight saga | New Moon
+2 The Hunger Games | Hunger Games | Catching Fire | Mockingjay
+3 Divergent | Divergant
+3 The Maze Runner | Maze Runner
+3 Percy Jackson & the Olympians: The Lightning Thief | Percy Jackson | The Lightning Thief
+3 The Chronicles of Narnia | Narnia | The Lion, the Witch and the Wardrobe | Lion Witch and the Wardrobe
+3 Fantastic Beasts | Fantastic Beasts and Where to Find Them
+3 Willow | Willow 1988
+3 The Princess Bride | Princess Bride
+3 The NeverEnding Story | Neverending Story | Never Ending Story
+3 Labyrinth | Labrynth | Labarynth
+3 The Dark Crystal | Dark Crystal
+3 Honey, I Shrunk the Kids | Honey I Shrunk the Kids
+3 Flubber | Flubber 1997
+3 Holes | Holes 2003
+3 Bridge to Terabithia | Bridge to Terebithia
+3 Wonder | Wonder 2017
+3 Hugo | Hugo 2011
+3 The Iron Giant | Iron Giant
+3 Anastasia | Anastasia 1997
+3 The Land Before Time | Land Before Time
+3 An American Tail | American Tail
+3 The Prince of Egypt | Prince of Egypt
+3 Spirit: Stallion of the Cimarron | Spirit Stallion of the Cimarron | Spirit
+3 Rango | Rango 2011
+3 Hotel Transylvania | Hotel Transilvania
+3 Cloudy with a Chance of Meatballs | Cloudy With a Chance of Meatballs
+3 The Croods | Croods
+3 Rio | Rio 2
+3 Puss in Boots | Puss in Boots: The Last Wish
+3 The Bad Guys | Bad Guys
+3 The Wild Robot | Wild Robot
+3 Flow | Flow 2024
+3 Ballerina | Leap!
+3 Ferdinand | Ferdinand the Bull
+3 Smallfoot | Small Foot
+3 Abominable | Abominable 2019
+3 The Mitchells vs. the Machines | Mitchells vs the Machines
+3 Klaus | Klaus 2019
+3 Nimona | Nimona 2023
+4 Lawrence of Arabia | Laurence of Arabia
+4 Ben-Hur | Ben Hur
+4 Vertigo | Virtigo
+4 Rear Window | Rearwindow
+4 North by Northwest | North By North West
+4 Some Like It Hot | Some like it Hot
+4 Close Encounters of the Third Kind | Close Encounters
+4 2001: A Space Odyssey | 2001 A Space Odyssey | A Space Odyssey
+3 Amélie | Amelie
+3 Life of Pi | Life of Pie
+3 Slumdog Millionaire | Slum Dog Millionaire
+3 The King's Speech | Kings Speech
+3 Parasite | Parasite 2019
+3 Everything Everywhere All at Once | Everything Everywhere
+3 La La Land | Lala Land
+3 The Social Network | Social Network
+3 Moneyball | Money Ball
+3 The Blind Side | Blind Side
+3 Hidden Figures | Hidden Figure
+3 Little Women | Little Women 2019
+3 Pride & Prejudice | Pride and Prejudice
+3 Emma | Emma 2020
+3 Jane Eyre | Jane Air
+3 A Christmas Carol | The Muppet Christmas Carol | Scrooge
+3 The Muppets | The Muppet Movie | Muppets
+3 Charlotte's Web | Charlottes Web
+3 Peter Rabbit | Peter Rabbit 2
+3 Garfield | The Garfield Movie
+3 Scooby-Doo | Scooby Doo | Scooby-Doo movie
+3 Alvin and the Chipmunks | Alvin & the Chipmunks
+3 The Smurfs | Smurfs
+3 Dr. Dolittle | Doctor Dolittle | Dr Doolittle
+3 Cheaper by the Dozen | Cheaper By The Dozen
+3 Diary of a Wimpy Kid | Wimpy Kid
+3 Spy Kids | Spykids
+3 Paul Blart: Mall Cop | Mall Cop
+3 Big | Big 1988
+3 Cast Away | Castaway
+3 Sully | Sully 2016
+3 Catch Me If You Can | Catch Me if You Can
+3 The Terminal | Terminal
+3 The Green Mile | Green Mile
+3 Groundhog Day | Ground Hog Day
+4 Tootsie | Toostie
+4 Rain Man | Rainman
+4 Jerry Maguire | Jerry McGuire
+3 A League of Their Own | League of Their Own
+4 Field of Dreams | Feild of Dreams
+4 Hoosiers | Hoosier
+4 Rudy | Rudy 1993
+4 Chariots of Fire | Chariots Of Fire
+3 Eddie the Eagle | Eddie The Eagle
+3 Ford v Ferrari | Ford vs Ferrari | Le Mans '66
+3 Rush | Rush 2013
+3 F1 | F1 The Movie | F1 2025
+3 Gran Turismo | Gran Turismo movie
+3 Happy Gilmore | Happy Gilmour
+3 The Mighty Ducks | Mighty Ducks
+3 Air Bud | Airbud
+3 Bend It Like Beckham | Bend it like Beckam
+3 Nacho Libre | Nacho Libre 2006
+3 Napoleon Dynamite | Napolean Dynamite
+3 Zoolander | Zoolander 2001
+3 Miracle on 34th Street | Miracle on Thirty-Fourth Street
+4 White Christmas | White Xmas
+3 Jingle All the Way | Jingle all the Way
+3 Arthur Christmas | Arthur Xmas
+3 The Holiday | Holiday 2006
+3 Die Hard | Diehard
+6 The Great Train Robbery | Great Train Robbery 1903 :: A 12-minute Western from 1903, one of the first films to tell a story with editing, ending with a bandit firing straight at the audience.
+6 Le Voyage dans la Lune | A Trip to the Moon | Trip to the Moon :: Georges Méliès's 1902 short in which astronomers fire a rocket into the eye of the Man in the Moon.
+x Netflix | Disney | Pixar | Marvel | DreamWorks :: That's a studio or streaming service, not a film.
+x Bluey | Friends | Stranger Things | Neighbours :: That's a TV show, not a film.
+3 The Simpsons Movie | Simpsons Movie | The Simpsons film

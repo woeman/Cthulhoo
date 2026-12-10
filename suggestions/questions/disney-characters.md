@@ -1,0 +1,429 @@
+# Name a Disney character.
+
+Question id: `disney-characters` · category: culture · source: `data/easy.json`
+
+Rules: Any character from a Disney or Pixar film, cartoon or Disney Channel show, hero, sidekick or villain.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (400 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (15)
+
+- Mickey Mouse — Mickey | Micky Mouse | Mikey Mouse | Micky
+- Minnie Mouse — Minnie | Minny Mouse | Mini Mouse
+- Donald Duck — Donald | Donald Duk
+- Goofy — Goofey | Goofie
+- Pluto — Pluto the dog
+- Elsa — Queen Elsa | Elza | Else
+- Anna — Princess Anna | Ana
+- Olaf — Olaf the snowman | Olaff
+- Simba — Simbah | Simba the lion
+- Cinderella — Cinderela | Cinderalla | Cindy
+- Ariel — Arial | Ariell | The Little Mermaid
+- Woody — Sheriff Woody | Woodie
+- Buzz Lightyear — Buzz | Buz Lightyear
+- Stitch — Stich | Experiment 626
+- Moana — Moanna | Moana Waialiki
+
+### Tier 2: common (147)
+
+- Daisy Duck — Daisy
+- Snow White — Snow Whyte
+- Belle — Bell | Princess Belle
+- The Beast — Prince Adam
+- Aurora — Sleeping Beauty | Briar Rose | Princess Aurora
+- Jasmine — Princess Jasmine | Jasmin
+- Aladdin — Alladin | Aladin
+- Genie — Genie of the lamp
+- Rapunzel — Repunzel | Rapunzle
+- Flynn Rider — Flynn | Eugene Fitzherbert | Flin Rider
+- Mulan — Fa Mulan | Moolan
+- Pocahontas — Pocohontas | Pocahontus
+- Tiana — Princess Tiana | Tianna
+- Merida — Merrida | Princess Merida
+- Raya — Raya Disney
+- Mirabel — Mirabel Madrigal | Mirabelle
+- Bruno — Bruno Madrigal
+- Maui — Maui demigod | Mowee
+- Nala — Nalla
+- Mufasa — Moofasa | Mufassa
+- Scar — Scar the lion
+- Timon — Timone | Timon the meerkat
+- Pumbaa — Pumba | Pumbah | Pumbaa the warthog
+- Rafiki — Raffiki
+- Zazu — Zazoo
+- Sebastian — Sebastian the crab
+- Flounder — Flounder the fish
+- Ursula — Ursela | Ursulla
+- Maleficent — Malificent | Maleficient
+- Cruella de Vil — Cruella | Cruella De Ville | Cruela
+- Jafar — Jaffar
+- Captain Hook — Hook | James Hook
+- Peter Pan
+- Tinker Bell — Tink
+- Winnie the Pooh — Pooh | Pooh Bear | Winny the Pooh
+- Tigger — Tiger | Tiggr
+- Piglet — Piglett
+- Eeyore — Eyore | Eeyor | Eeore
+- Dumbo — Dumbo the elephant
+- Bambi — Bambie
+- Thumper — Thumper the rabbit
+- Pinocchio — Pinochio | Pinnochio
+- Jiminy Cricket — Jimminy Cricket | Jiminy
+- Baloo — Balloo | Baloo the bear
+- Mowgli — Mogli | Mowgly
+- Bagheera — Bageera
+- Shere Khan — Sheer Khan | Shere Kahn
+- Kaa — Ka the snake
+- King Louie — King Louis
+- Mary Poppins — Mary Popins
+- Lightning McQueen — McQueen | Lightening McQueen
+- Mater — Tow Mater
+- Nemo — Nemmo
+- Dory — Dorie | Dori
+- Marlin — Marlin the clownfish
+- Mike Wazowski — Mike | Mike Wazowsky
+- Sulley — Sully | James P. Sullivan | Sulli
+- Boo — Boo Monsters Inc
+- WALL-E
+- Mr. Incredible — Bob Parr
+- Elastigirl — Mrs Incredible | Helen Parr
+- Dash — Dash Parr
+- Violet — Violet Parr
+- Jack-Jack
+- Edna Mode — Edna | E
+- Remy — Remy the rat | Remmy
+- Carl Fredricksen — Carl | Carl Fredrickson
+- Dug — Dug the dog
+- Joy — Joy Inside Out
+- Sadness — Sadness Inside Out
+- Anger
+- Fear
+- Disgust
+- Anxiety
+- Jessie — Jessie the cowgirl | Jesse
+- Rex — Rex the dinosaur
+- Hamm — Ham | Hamm the pig
+- Mr. Potato Head — Mrs Potato Head
+- Slinky Dog — Slinky
+- Bo Peep — Little Bo Peep
+- Forky — Forkey
+- Lotso — Lots-o'-Huggin' Bear | Lotso Bear
+- Zurg — Emperor Zurg
+- Hercules — Herc | Hurcules
+- Meg — Megara
+- Hades — Hayds
+- Tarzan — Tarzan Disney
+- Lady — Lady Lady and the Tramp
+- Tramp
+- Pongo — Pongo dalmatian
+- Robin Hood — Robin Hood fox
+- Kristoff — Kristof | Christoff
+- Sven — Sven reindeer
+- Hans — Prince Hans
+- Pascal — Pascal chameleon
+- Mother Gothel — Gothel
+- Mushu — Mooshu | Mushu dragon
+- Abu — Abu monkey
+- Iago — Iago parrot
+- Lumière — Lumeer
+- Mrs. Potts
+- Chip — Chip Potts
+- Gaston — Gastone
+- The Evil Queen — Wicked Queen | Queen Grimhilde
+- The Seven Dwarfs — Seven Dwarves
+- Dopey
+- Grumpy
+- Doc
+- Happy
+- Sleepy
+- Bashful
+- Sneezy
+- Fairy Godmother
+- Gus
+- Jaq
+- Flora
+- Fauna
+- Merryweather
+- Judy Hopps — Judy | Judy Hops
+- Nick Wilde — Nick | Nick Wild
+- Baymax
+- Wreck-It Ralph — Ralph
+- Chip and Dale — Chip 'n' Dale | Dale
+- Scrooge McDuck — Scrooge | Uncle Scrooge
+- Huey
+- Dewey
+- Louie
+- Hannah Montana — Miley Stewart
+- Phineas — Phineas Flynn
+- Ferb — Ferb Fletcher
+- Perry the Platypus — Perry | Agent P
+- Zack Martin — Zack
+- Cody Martin — Cody
+- Kuzco — Emperor Kuzco | Kusco
+- Esmeralda — Esmerelda
+- Quasimodo — Quasimodo hunchback | Quasi
+- Marie — Marie Aristocats
+- Toulouse
+- Berlioz
+- Mad Hatter — Hatter
+- Cheshire Cat — Chesire Cat | Cheshire
+- Alice — Alice in Wonderland
+- Tweedledum
+- Tweedledee
+- Jack Skellington — Jack Skelington | Jack Skellinton
+- Ian Lightfoot — Ian
+- Barley Lightfoot — Barley
+
+### Tier 3: known to fans (236)
+
+- EVE — Eve robot
+- Russell — Russell Up
+- Bing Bong
+- Miguel — Miguel Rivera
+- Hector
+- Bullseye
+- Aliens — Little green men | Toy Story aliens
+- Pegasus — Pegasus Hercules
+- Jane Porter — Jane
+- Perdita — Perdy
+- Prince John — Prince John lion
+- Meeko — Mieko | Meeko raccoon
+- Rajah — Raja tiger
+- Magic Carpet — Carpet
+- Cogsworth — Cogsworth clock
+- Prince Charming — Prince Charming Cinderella
+- Lady Tremaine — Wicked Stepmother | Stepmother
+- Prince Eric — Eric
+- Flash — Flash the sloth
+- Hiro Hamada — Hiro
+- Vanellope von Schweetz — Vanellope | Vanelope
+- Asha — Asha Wish
+- Heihei — Heihei the rooster
+- Pua — Pua the pig
+- Tamatoa — Tamatoa crab
+- Te Fiti — Te Ka
+- Gramma Tala — Tala
+- Pete — Black Pete | Peg Leg Pete
+- Clarabelle Cow — Clarabelle
+- Horace Horsecollar — Horace
+- Max Goof — Max
+- Oswald the Lucky Rabbit — Oswald
+- Figaro — Figaro the cat
+- Dr. Doofenshmirtz — Doofenshmirtz
+- Candace — Candace Flynn
+- Kim Possible — Kim Posible
+- Lizzie McGuire — Lizzie Maguire
+- Raven Baxter — Raven
+- Doc McStuffins
+- Sofia the First — Sofia | Princess Sofia
+- Dipper Pines — Dipper
+- Mabel Pines — Mabel
+- Grunkle Stan — Stan Pines
+- Bill Cipher — Bill
+- Kronk — Kronk Pepikrankenitz
+- Yzma — Izma | Yzma Emperor's New Groove
+- Pacha — Pacha Emperor's New Groove
+- Frollo — Judge Frollo | Claude Frollo
+- Captain Phoebus — Phoebus
+- Ratigan — Professor Ratigan
+- Basil — Basil of Baker Street
+- Bernard — Bernard mouse
+- Bianca — Miss Bianca
+- Madame Medusa — Medusa
+- Duchess — Duchess cat
+- Thomas O'Malley — O'Malley
+- Edgar — Edgar butler
+- Elliott — Pete's Dragon | Elliot dragon
+- Herbie — Herbie the Love Bug | The Love Bug
+- Kevin — Kevin bird
+- Merlin — Merlin wizard
+- Madam Mim — Madame Mim
+- Wart — Arthur Sword in the Stone
+- White Rabbit
+- Queen of Hearts
+- Smee — Mr Smee
+- Tick-Tock the Crocodile — Tick Tock Croc | Tick Tock | The Crocodile
+- Wendy Darling — Wendy
+- Nana — Nana dog
+- Oogie Boogie — Oogie
+- Sally — Sally Nightmare Before Christmas
+- Zero — Zero ghost dog
+- Riley — Riley Andersen
+- Ember — Ember Lumen
+- Wade — Wade Ripple
+- Luca — Luca Paguro
+- Alberto — Alberto Scorfano
+- Mei — Mei Lee | Meilin Lee
+- Joe Gardner — Joe Soul
+- 22 — Twenty Two | 22 Soul
+- Elio — Elio Solís
+- Lucifer — Lucifer cat
+- Sir Hiss — Hiss
+- Pain
+- Panic
+- Shan Yu
+- Governor Ratcliffe — Ratcliffe
+- Clayton — Clayton Tarzan
+- Sid — Sid Phillips
+- Andy — Andy Davis
+- Al McWhiggin — Al Toy Barn | Al
+- Stinky Pete — The Prospector
+- Wheezy — Wheezy penguin
+- Sarge — Sarge Toy Story
+- Bonnie — Bonnie Anderson
+- Gabby Gabby — Gabby
+- Duke Caboom — Duke Kaboom
+- Ducky
+- Bunny
+- Randall — Randall Boggs
+- Roz — Roz slug
+- Celia — Celia Mae
+- Waternoose — Henry J. Waternoose
+- Syndrome — Buddy Pine
+- Frozone — Lucius Best
+- Gill — Gill fish
+- Bruce — Bruce the shark
+- Crush — Crush turtle
+- Squirt
+- Hank — Hank octopus
+- Destiny — Destiny whale shark
+- Bailey — Bailey beluga
+- Doc Hudson — Doc Hudson Cars
+- Sally Carrera — Sally Cars
+- Luigi
+- Guido
+- Chick Hicks — Chick Hicks Cars
+- Jackson Storm — Storm Cars
+- Cruz Ramirez — Cruz
+- Flik — Flick | Flik ant
+- Hopper — Hopper grasshopper
+- Princess Atta — Atta
+- Dot — Dot ant
+- Heimlich — Heimlich caterpillar
+- Charles Muntz — Muntz
+- Colette — Colette Tatou
+- Linguini — Alfredo Linguini
+- Anton Ego — Ego critic
+- Gusteau — Auguste Gusteau
+- Auto — Auto robot
+- M-O — MO robot
+- Mama Coco — Coco
+- Ernesto de la Cruz — Ernesto
+- Dante — Dante dog
+- Queen Elinor — Elinor
+- Mor'du
+- Ming Lee — Ming
+- Abuela — Abuela Alma | Alma Madrigal
+- Isabela — Isabela Madrigal
+- Luisa — Luisa Madrigal
+- Antonio — Antonio Madrigal
+- Pepa — Pepa Madrigal
+- Camilo — Camilo Madrigal
+- Dolores — Dolores Madrigal
+- Sisu — Sisu dragon
+- Namaari — Namari
+- Tuk Tuk
+- King Magnifico — Magnifico
+- Valentino — Valentino goat
+- Star — Star Wish
+- Gadget Hackwrench — Gadget
+- Darkwing Duck — Darkwing
+- Launchpad McQuack — Launchpad
+- Gyro Gearloose — Gyro
+- Ludwig Von Drake — Ludwig
+- José Carioca
+- Panchito — Panchito Pistoles
+- Big Bad Wolf
+- Three Little Pigs — Three Pigs
+- Ichabod Crane — Ichabod
+- Mr. Toad — J. Thaddeus Toad
+- Horned King
+- Taran — Taran Black Cauldron
+- Gurgi — Gurgi Black Cauldron
+- Milo Thatch — Milo
+- Kida — Princess Kida | Kidagakash
+- Jim Hawkins — Jim Hawkins Treasure Planet
+- Long John Silver — John Silver
+- B.E.N. — BEN robot
+- Kenai — Kenai bear
+- Koda — Koda bear
+- Rutt
+- Tuke
+- Chicken Little — Chicken Little Disney
+- Bolt — Bolt dog
+- Mittens — Mittens cat
+- Rhino — Rhino hamster
+- Penny — Penny Bolt
+- Lewis — Lewis Meet the Robinsons
+- Wilbur Robinson — Wilbur
+- Bowler Hat Guy — Goob
+- Ray — Ray firefly
+- Louis — Louis alligator
+- Mama Odie
+- Dr. Facilier — Facilier | Shadow Man
+- Prince Naveen — Naveen
+- Charlotte La Bouff — Charlotte
+- Calhoun — Sergeant Calhoun
+- Fix-It Felix — Felix
+- King Candy — Turbo
+- Duke of Weselton — Duke of Weaseltown
+- Oaken — Wandering Oaken
+- Marshmallow — Marshmallow snowman
+- Bruni — Bruni salamander
+- Gale — Gale wind
+- Bellwether — Dawn Bellwether
+- Clawhauser — Benjamin Clawhauser
+- Chief Bogo — Bogo
+- Mr. Big — Mr Big Zootopia
+- Finnick — Finnick fennec
+- Gazelle — Gazelle Zootopia
+- Duke Weaselton — Duke Weaselton Zootopia
+- Gary De'Snake — Gary snake
+- Callaghan — Professor Callaghan | Yokai
+- Fred — Fred Big Hero 6
+- GoGo Tomago — GoGo
+- Honey Lemon — Honey
+- Wasabi — Wasabi Big Hero 6
+- Tadashi — Tadashi Hamada
+- Sultan
+- Chernabog — Chernobog
+- Sorcerer's Apprentice — Sorcerer Mickey | Yen Sid
+- Hyacinth Hippo — Hyacinth
+- Cri-Kee — Lucky cricket
+- Khan — Khan horse
+- Li Shang — Shang | Captain Shang
+- Grandmother Willow — Grandmother Willow tree
+- Flit — Flit hummingbird
+- Percy — Percy pug
+- John Smith — Captain John Smith
+- Terk — Terk ape
+- Tantor — Tantor elephant
+- Kerchak — Kerchak gorilla
+- Kala — Kala gorilla
+- Philoctetes — Phil | Phil satyr
+- Zeus — Zeus Hercules
+- The Fates
+- Darth Vader
+- Luke Skywalker
+- Yoda
+- Grogu — Baby Yoda
+- Spider-Man
+- Iron Man
+- Captain America
+- Thor
+- Hulk
+
+### Tier 6: rare jackpots (2)
+
+- Julius — Julius the cat
+- Mortimer Mouse — Mortimer
+
+## Refused on purpose (1)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Bugs Bunny | Shrek | SpongeBob | Scooby-Doo | Tom and Jerry | Peppa Pig | Bluey — "Not a Disney character."

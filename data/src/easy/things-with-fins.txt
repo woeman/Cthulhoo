@@ -1,0 +1,116 @@
+id: things-with-fins
+text: Name something that has fins.
+category: nature
+flavor: A fin cuts the surface, then slides back under. Most of them are friendly. Most.
+rules: Any fish, sea animal, vehicle, board or gadget that has fins, by its everyday name.
+---
+1 Fish | Fishes | Fsh
+1 Shark | Sharks | Sharc | Shak
+1 Dolphin | Dolphins | Dolfin | Dolphen | Dophin
+1 Whale | Whales | Wale | Whail
+1 Goldfish | Gold fish | Goldfsh | Goldfich
+1 Clownfish | Clown fish | Nemo fish | Clownfsh | Anemonefish
+1 Surfboard | Surf board | Surfbord | Surfboards
+1 Salmon | Samon | Salmen | Salman
+1 Tuna | Toona | Tunafish
+1 Flippers | Swim fins | Diving fins | Scuba fins | Flipper | Fins for swimming | Flipers
+2 Rocket | Rockets | Rokket
+2 Aeroplane | Plane | Airplane | Aeroplanes | Jet | Tail fin | Jet plane | Aroplane
+2 Submarine | Sub | Submarene | Submarin
+2+ Stingray / Sting ray / Stingrays / Ray / Stingrey | Manta ray / Manta | Eagle ray
+2 Seahorse | Sea horse | Seahorses | Seahorce
+2 Swordfish | Sword fish | Swordfsh
+2 Marlin | Blue marlin | Black marlin | Marlen
+2 Trout | Rainbow trout | Brown trout | Trowt
+2 Barramundi | Barra | Barramundy | Baramundi
+2 Snapper | Red snapper | Snaper
+2 Flathead | Flat head | Flathed
+2 Bream | Breem
+2 Whiting | Whiteing
+2 Cod | Murray cod | Codfish | Cod fish
+2 Carp | European carp | Karp
+2 Catfish | Cat fish | Catfsh
+2 Piranha | Pirahna | Piranah | Paranha
+2 Pufferfish | Puffer fish | Blowfish | Puffer | Toadfish | Blow fish
+2 Angelfish | Angel fish | Angelfsh
+2 Eel | Eels | Moray eel | Moray | Electric eel | Eal
+2 Flying fish | Flyingfish
+2 Guppy | Guppies | Guppie
+2 Betta | Siamese fighting fish | Fighting fish | Beta fish | Betta fish
+2 Koi | Koi carp | Koy
+2 Orca | Killer whale | Orcas | Orka
+2 Hammerhead shark | Hammerhead | Hammer head
+2 Great white shark | Great white | White pointer | Grate white
+2 Whale shark | Whaleshark
+2+ Tiger shark | Bull shark | Reef shark | Mako shark / Mako | Wobbegong | Port Jackson shark | Nurse shark / Grey nurse shark | Lemon shark | Blue shark
+2 Humpback whale | Humpback | Humpbak
+2 Porpoise | Porpoises | Porpus | Porpise
+2 Sardine | Sardines | Sardeen | Pilchard | Pilchards
+2 Mackerel | Makerel | Mackeral
+2 Herring | Herrings | Hering
+2 Anchovy | Anchovies | Ancovy
+2+ Perch / Redfin / Redfin perch | Golden perch / Yellowbelly | Silver perch
+2 Bass | Sea bass | Australian bass
+2 Lionfish | Lion fish
+2 Sunfish | Ocean sunfish | Mola | Mola mola
+2 Barracuda | Barracooda | Baracuda
+2 Groper | Grouper | Blue groper | Gropper
+2 Anglerfish | Angler fish | Angler
+2 Mullet | Mulet
+2 Kingfish | King fish | Yellowtail kingfish
+2 John Dory | Dory | Jon Dory
+2 Tailor | Taylor
+2+ Flounder / Flounders | Halibut | Sole | Plaice
+2 Pike | Northern pike
+2 Tilapia | Tillapia
+2 Tetra | Neon tetra | Tetras
+2+ Molly / Mollies | Platy | Swordtail
+2 Zebrafish | Zebra fish | Zebra danio | Danio
+2 Sailfish | Sail fish
+2 Narwhal | Narwal | Narwhale
+2 Beluga | Beluga whale | Belooga
+2 Blue whale | Bluewhale
+2+ Minke whale / Minke | Fin whale
+2 Bottlenose dolphin | Bottlenose
+2 Windsurfer | Windsurf board | Sailboard | Windsurfing board
+2 Bodyboard | Boogie board | Body board
+2 Stand-up paddleboard | SUP | Paddleboard | Paddle board
+2+ Wakeboard | Kiteboard / Kitesurf board
+2 Torpedo | Torpedos | Torpedoes
+2 Missile | Missiles
+2 Glider | Gliders
+2 Space shuttle | Shuttle
+2 Sailing boat | Yacht | Sailboat | Fin keel | Keel | Racing yacht
+2~ Mermaid | Mermaids | Mermaid tail :: Fins on the tail, at least in all the stories. We'll count it.
+2 Monofin | Mermaid fin
+3 Heat sink | Heatsink | Computer heat sink | CPU cooler
+3 Radiator | Oil heater | Oil column heater | Heater
+3 Air conditioner | Air con | Aircon | Air conditioning unit
+3 Shark fin antenna | Car antenna | Car aerial
+3 Old car | Cadillac | 1950s car | Tail fins | Car tail fins
+3 Racing car | Race car | Formula One car | F1 car
+3+ Dart / Darts | Arrow / Arrows
+3+ Model rocket | Water rocket / Bottle rocket
+3 Bathtub toy | Toy fish | Toy shark | Rubber fish | Fish toy
+3 Lungfish | Lung fish
+3 Coelacanth | Seelacanth | Coelacanths
+3 Sturgeon | Sturgen
+3 Blobfish | Blob fish
+3 Mudskipper | Mud skipper
+3 Gurnard | Gurnards
+3 Leatherjacket | Leather jacket
+3 Garfish | Gar | Needlefish
+3+ Wrasse | Parrotfish / Parrot fish
+3+ Butterflyfish / Butterfly fish | Surgeonfish / Tang | Blue tang
+3 Sea dragon | Leafy sea dragon | Weedy sea dragon | Seadragon
+3+ Squid / Calamari | Cuttlefish
+3~ Seal | Seals | Sea lion | Sea lions :: Flippers, not fins, strictly. But they flap them like fins, so in it goes.
+3~ Turtle | Sea turtle | Turtles :: Flippers, not fins, strictly. Close enough for a sea turtle.
+3~ Penguin | Penguins :: Wings that work as flippers underwater. Not fins, but we'll let it waddle through.
+3~ Dugong | Dugongs :: Flippers and a whale-like tail fluke rather than true fins. Close enough.
+3~ Manatee | Manatees | Sea cow :: Flippers and a paddle tail rather than true fins. Close enough.
+3+ Ichthyosaur | Plesiosaur | Megalodon | Mosasaur
+3 Finding Nemo | Nemo | Dory from Finding Nemo
+6 Adipose fin :: A small fleshy fin with no spines, on the back of salmon and trout near the tail. Fish farms sometimes clip it off to mark hatchery fish.
+x Fin | Fins | Tail | Gills | Scales | Water | Ocean | Sea :: That is a part or a place. Name the thing with fins.
+x Starfish | Jellyfish | Crab | Lobster | Oyster | Snail | Mussel | Sea urchin :: No fins on that one.

@@ -1,0 +1,67 @@
+id: three-letter-animals
+text: Name an animal with exactly three letters in its name.
+category: nature
+flavor: Three letters, no more. Small names fit through small gaps, and the gaps down here go a long way.
+rules: Any real animal spelled with three letters, including birds, fish, insects, and names for young, male or female animals.
+---
+1 Cat | Catt
+1 Dog | Dogg
+1 Pig | Pigg
+1 Cow | Cowe
+1 Fox | Foxx
+1 Rat | Ratt
+1 Bat | Batt
+1 Owl | Owel
+1 Ant | Ante
+1 Bee
+1 Emu | Emoo | Emew
+1 Hen | Henn
+2 Eel | Eal | Eell
+2 Yak | Yack | Yakk
+2 Elk | Elck
+2 Ram | Ramm
+2 Ewe | Yew
+2 Ape
+2 Gnu | Gnoo
+2 Fly | Flie
+2 Cub | Cubb
+2 Pup | Pupp
+2 Kid
+2 Doe | Dough
+2 Sow | Sowe
+2 Hog | Hogg
+2 Cod | Codd
+2 Koi
+2 Ray
+2 Roo | Rooo
+2 Boa | Boah
+2 Jay | Jaye
+2 Bug | Bugg
+2 Tom
+2 Kit | Kitt
+3 Kea
+3 Tui
+3 Moa
+3 Auk
+3 Asp
+3 Gar
+3 Dab
+3 Ide
+3 Eft
+3 Kob
+3 Dzo | Zho
+3 Nit
+3 Cob
+3 Pen
+3 Roe
+3 Cur
+3 Nag
+3 Gib
+3 Hob
+3 Tup
+3 Pug
+3 Lab
+3 Ayu
+6 Olm :: A blind, pale salamander that lives in caves in the Balkans. It can live for over 100 years and survive about ten years without food.
+x Lion | Bear | Wolf | Deer | Frog | Duck | Goat | Seal | Crab | Swan | Mole | Hare | Toad | Mule :: That is four letters. One too many.
+x Ox :: Only two letters, a tiny bit too short.

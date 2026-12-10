@@ -1,0 +1,79 @@
+id: birthday-party-places
+text: Name a place where you could have a birthday party.
+category: misc
+flavor: Balloons tied to a sunken railing, a cake going soggy on the seabed. Every year, someone still turns up.
+rules: Any place, venue or kind of business where people hold birthday parties, for kids or grown-ups.
+---
+1 Home | House | At home | My house | Your house | Backyard | Back yard | Garden | Lounge room
+1 Park | Local park | The park | Playground | Parks
+1 Beach | The beach | Seaside | Beech
+1 Bowling alley | Bowling | Ten-pin bowling | Tenpin bowling | Bowling centre | Bowlo
+1 McDonald's | Maccas | McDonalds | Macca's | Mcdonalds | Hungry Jack's | Fast food restaurant
+1 Restaurant | Restaurants | Cafe | Café | Pizza restaurant | Pizza place | Pizza Hut | Resteraunt
+1 Trampoline park | Trampoline centre | Bounce | Trampoline place | Trampolining
+1 Laser tag | Lazer tag | Laser Skirmish | Laser zone | Laserzone
+1 Pool | Swimming pool | Aquatic centre | Swim centre | Leisure centre | Pool party
+1 Cinema | Movies | Movie theatre | Picture theatre | The movies | Pictures
+1 Zoo | Wildlife park | Animal park | Petting zoo | Wildlife sanctuary
+2 Indoor play centre | Play centre | Playcentre | Indoor playground | Soft play | Kids gym
+2 Water park | Waterpark | Water slides | Aqua park
+2 Theme park | Amusement park | Fun park | Luna Park | Dreamworld | Movie World | Fun fair
+2 Ice skating rink | Ice rink | Ice skating | Ice arena | Skating rink
+2 Roller skating rink | Roller rink | Roller skating | Roller disco | Rollerdrome
+2 Escape room | Escape rooms
+2 Mini golf | Putt-putt | Putt putt | Mini-golf | Crazy golf | Minigolf
+2 Arcade | Timezone | Games arcade | Amusement arcade | Fun centre
+2 Go-kart track | Go karts | Go-karting | Go kart | Karting
+2 Rock climbing gym | Climbing gym | Climbing centre | Indoor climbing | Rock climbing | Bouldering gym
+2 Museum | Science museum | Questacon | Science centre
+2 Aquarium | Sea life aquarium | SEA LIFE
+2 Farm | Petting farm | Animal farm | Farm stay
+2 Hall | Community hall | Church hall | Scout hall | Function centre | Venue
+2 Pub | Bar | Club | Bowling club | Bowlo club | RSL | Surf club | Leagues club
+2 Picnic area | Picnic spot | Picnic ground | Barbecue area | BBQ area
+2 Camping ground | Campsite | Caravan park | Camping | Holiday park
+2 River | Lake | Creek | Riverbank
+2 School | Classroom | School hall
+2 Gymnastics club | Gym | Gymnastics centre | Kids gym class
+2 Dance studio | Dance school | Disco
+2 Karaoke bar | Karaoke | Karaoke room
+2 Art studio | Pottery studio | Craft studio | Paint and sip
+2 Cooking school | Cooking class | Bakery
+2 Boat | Cruise | Harbour cruise | Party boat | Ferry
+2 Hotel | Motel | Resort | Hotel room
+2 Beach house | Holiday house | Cabin | Airbnb
+2 Sports ground | Oval | Football ground | Sports club | Footy oval
+2 Skate park | Skatepark | Skate rink
+2 Horse riding school | Riding school | Pony club | Stables
+2 Day spa | Spa | Nail salon | Pamper party
+2 Library | Local library
+2 Grandparents' house | Grandma's house | Nan's house | Friend's house | Cousin's house
+2 Bush | Bushland | National park | Forest
+2 Paintball field | Paintball
+2 Mini train | Miniature railway | Model railway
+2 Play café | Play cafe | Kids café
+2 Lego store | Toy shop | Build-A-Bear | Build a Bear Workshop
+2 Hair salon | Makeup studio
+2 Snow | Ski resort | Ski field | Snowfields
+2 Bowling green | Lawn bowls | Barefoot bowls
+2 Cricket nets | Batting cages | Baseball batting cage
+2 Golf course | Golf club | Driving range | Top Golf | Topgolf
+2 Theatre | Show | Pantomime
+2 Stadium | Footy match | Sports game | Football game
+2 Swimming lake | Lagoon
+2 Science lab | Science party
+2 Planetarium | Observatory
+2 Botanic garden | Botanic gardens | Botanical gardens
+2 Rooftop | Rooftop bar
+3 Treehouse | Tree house | Cubby house | Cubby
+3 Castle | Palace
+3 Lighthouse
+3 Train | Steam train | Heritage train | Tram
+3 Hot air balloon | Balloon flight
+3 Glamping site | Glamping | Yurt
+3 Cave | Caves
+3 Haunted house | Ghost tour
+3 Circus | Circus school | Trapeze school
+3 Bubble soccer field | Bubble soccer
+6 Underwater restaurant | Undersea restaurant :: Restaurants like Ithaa in the Maldives sit below the sea, with fish swimming past the glass walls while you eat.
+x Cake | Balloons | Presents :: That's something for the party, not a place to have it.

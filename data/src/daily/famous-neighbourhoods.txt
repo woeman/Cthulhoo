@@ -1,0 +1,199 @@
+id: famous-neighbourhoods
+text: Name a famous neighbourhood or district inside a big city.
+category: geography
+flavor: Every city has its old corners, where the streets bend strangely and the lamps never quite stay lit.
+rules: Any real, well-known named neighbourhood, quarter, district or borough within a city, anywhere in the world.
+---
+1 Hollywood | Holywood | Hollywod
+1 Soho | SoHo | Soho London | SoHo New York
+1 Chinatown | China Town | Chinatowns | Chinatown Sydney | Chinatown San Francisco
+1 Harlem | Harlam | Harlem New York
+1 Brooklyn | Brooklin | Brookyln | Brooklyn New York
+1 Manhattan | Manhatten | Manhatan
+1 Beverly Hills | Beverley Hills | Beverly Hils
+1 Montmartre | Montmarte | Monmartre | Mont Martre
+1 Notting Hill | Nottinghill | Noting Hill
+1 Greenwich Village | Greenwhich Village | The Village | West Village
+2 Shibuya | Shibuiya | Shibuya Crossing
+2 Little Italy | Little Italy New York
+2 The Bronx | Bronx | Bronks
+2 Queens | Queens New York
+2 Staten Island
+2 Camden | Camden Town | Camden Market
+2 Shoreditch | Shordich
+2 Covent Garden | Covent Gardens | Convent Garden
+2 Chelsea | Chelsea London | Chelsea New York
+2 Kensington | South Kensington | Kensinton
+2 Mayfair | May Fair
+2 Westminster | Westminister
+2 Greenwich | Grenich | Greenwhich
+2 Brixton
+2 Hackney
+2 Islington | Islinton
+2 Tribeca | TriBeCa
+2 Upper East Side
+2 Upper West Side
+2 Midtown | Midtown Manhattan
+2 Financial District | FiDi | Lower Manhattan
+2 Lower East Side
+2 East Village
+2 Williamsburg | Williamsberg
+2 Haight-Ashbury | Haight Ashbury | The Haight | Haight
+2 Bel Air | Bel-Air | Belair
+2 Venice Beach | Venice Los Angeles
+2 Le Marais | Marais | The Marais
+2 Latin Quarter | Quartier Latin
+2 Trastevere | Trastevare
+2 Shinjuku | Shinjiku
+2 Harajuku | Harijuku | Harajiku
+2 Akihabara | Akihabra | Akiba | Akihibara
+2 Ginza | Ginsa
+2 Gangnam | Gangnam District | Gangnam-gu
+2 Kowloon | Kowlun
+2 Little India | Little India Singapore
+2 Copacabana | Copacabanna | Copa Cabana
+2 Ipanema | Ipanima
+2 French Quarter | The French Quarter | Vieux Carré
+2 Bondi | Bondi Beach | Bondi Junction
+2 Kings Cross | King's Cross | The Cross
+2 The Rocks | Rocks Sydney
+2 Fitzroy | Fitzroy Melbourne
+2 St Kilda | Saint Kilda | St. Kilda
+3 Surry Hills | Surrey Hills
+3 Newtown | Newtown Sydney
+3 Paddington | Paddo
+3 Darling Harbour | Darling Harbor
+3 Manly
+3 Carlton | Carlton Melbourne
+3 Brunswick | Brunswick Melbourne
+3 South Yarra
+3 Toorak
+3 Fortitude Valley | The Valley | Fortitude Vally
+3 South Bank | Southbank
+3 Northbridge
+3 Ponsonby
+3 Shimokitazawa | Shimokita
+3 Roppongi | Roppongi Hills
+3 Asakusa | Asakusa Tokyo
+3 Gion | Gion Kyoto
+3 Odaiba
+3 Itaewon
+3 Myeongdong | Myeong-dong | Myungdong
+3 Hongdae
+3 Mong Kok | Mongkok
+3 Tsim Sha Tsui | TST
+3 Wan Chai | Wanchai
+3 Kampong Glam
+3 Bukit Bintang
+3 Khao San Road | Khaosan Road | Khao San
+3 Kreuzberg | Kreutzberg
+3 Mitte | Berlin Mitte
+3 Prenzlauer Berg
+3 Jordaan | The Jordaan
+3 Gothic Quarter | Barri Gòtic | Barri Gotic | Barrio Gótico
+3 El Born | Born Barcelona
+3 Gràcia | Gracia
+3 Alfama
+3 Bairro Alto
+3 La Boca | Caminito
+3 Palermo Buenos Aires | Palermo Soho | Palermo Hollywood
+3 San Telmo
+3 Recoleta
+3 Leblon
+3 Back Bay
+3 Beacon Hill
+3 South Beach | SoBe
+3 Little Havana
+3 Wynwood
+3 Gastown
+3 Yaletown
+3 Kitsilano | Kits
+3 Old Montreal | Vieux-Montréal | Vieux Montreal
+3 Georgetown
+3 Hell's Kitchen | Hells Kitchen | Clinton
+3 Flatiron District | Flatiron
+3 Meatpacking District
+3 DUMBO | Dumbo
+3 Park Slope
+3 Brooklyn Heights
+3 Koreatown | K-Town
+3 Little Tokyo
+3 Silver Lake | Silverlake
+3 Castro | The Castro
+3 Nob Hill
+3 Fisherman's Wharf | Fishermans Wharf
+3 Mission District | The Mission
+3 Belgravia
+3 Knightsbridge
+3 Hampstead
+3 Bloomsbury
+3 Marylebone
+3 Canary Wharf
+3 City of London | Square Mile
+3 Southwark
+3 Whitechapel
+3 Peckham
+3 Montparnasse
+3 Pigalle
+3 Saint-Germain-des-Prés | Saint Germain | St Germain | Saint-Germain
+3 La Défense | La Defense
+3 Belleville
+3 Temple Bar
+3 Gamla Stan | Old Town Stockholm
+3 Södermalm | Sodermalm
+3 Nyhavn
+3 Plaka
+3 Monastiraki
+3 Sultanahmet
+3 Beyoğlu | Beyoglu
+3 Kadıköy | Kadikoy
+3 Bandra
+3 Colaba
+3 Connaught Place
+3 Chandni Chowk
+3 Malasaña | Malasana
+3 Chueca
+3 La Latina
+4 Kabukichō | Kabukicho
+4 Nakameguro | Naka-Meguro
+4 Kichijōji | Kichijoji
+4 Daikanyama
+4 Ikebukuro
+4 Yanaka
+4 Bukchon | Bukchon Hanok Village
+4 Insadong | Insa-dong
+4 Sheung Wan
+4 Tiong Bahru
+4 Tanjong Pagar
+4 Grünerløkka | Grunerlokka
+4 Vesterbro
+4 Kalamaja
+4 Lavapiés | Lavapies
+4 Barrio Salamanca | Salamanca Madrid
+4 Neukölln | Neukolln
+4 Schanzenviertel | Sternschanze
+4 Clerkenwell
+4 Fitzrovia
+4 Nolita
+4 NoHo
+4 Wicker Park
+4 Echo Park
+4 Plateau Mont-Royal | Le Plateau | The Plateau
+4 Distillery District
+4 Kensington Market
+4 Te Aro
+5 Balat
+5 Cihangir
+5 Zamalek
+5 Bo-Kaap | Bo Kaap
+5 Maboneng
+5 Polanco
+5 Coyoacán | Coyoacan
+5 Roma Norte | Colonia Roma | La Roma
+5 Miraflores
+5 Barranco
+5 La Candelaria
+6 Freetown Christiania | Christiania :: A car-free, self-governing commune in Copenhagen, set up in 1971 by squatters on an old army base, with its own flag and rules.
+x New York | London | Paris | Tokyo | Sydney | Melbourne | Los Angeles :: That is a whole city; the question wants a named area inside one.
+x Central Park :: A famous park, not a neighbourhood people live in.
+x Suburb | Inner city | Neighbourhood :: A kind of area, not a named one: pick a real place.

@@ -1,0 +1,332 @@
+# Name a TV show.
+
+Question id: `tv-shows` · category: culture · source: `data/easy.json`
+
+Rules: Any television series or programme, old or new, from any country or streaming service, by its title.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (299 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (13)
+
+- The Simpsons — The Simsons
+- Bluey — Bluey cartoon | Blooey | Bluee
+- Friends — Freinds | Friends TV show
+- Stranger Things — Strangers Things | Stranger Thing
+- Neighbours — Neighbors | Nieghbours | Neighbours TV show
+- Home and Away — Home n Away
+- SpongeBob SquarePants — SpongeBob
+- Peppa Pig — Pepper Pig | Peppa | Peppa Pigg
+- MasterChef — MasterChef Australia | Junior MasterChef | Masterchef Junior
+- The Bachelor — The Bachelorette | Bachelor in Paradise
+- Doctor Who — Dr Who | Docter Who
+- Sesame Street — Seseme Street | Sesame St
+- Play School — Play School ABC
+
+### Tier 2: common (74)
+
+- Survivor — Australian Survivor | Survivor Australia
+- Big Brother — Big Brother Australia
+- The Block — The Block Australia
+- My Kitchen Rules — MKR | My Kitchen Rule
+- Married at First Sight — MAFS | Married at 1st Sight
+- I'm a Celebrity... Get Me Out of Here! — I'm a Celebrity | I'm a Celeb
+- The Voice — The Voice Australia
+- Australian Idol — American Idol | Idol | Pop Idol
+- Australia's Got Talent — Britain's Got Talent | America's Got Talent | Got Talent
+- Kath & Kim — Kath n Kim
+- Gogglebox — Gogglebox Australia
+- Hard Quiz — Hard Quizz
+- The Chase — The Chase Australia
+- Who Wants to Be a Millionaire? — Millionaire | Millionaire Hot Seat | Hot Seat
+- Wheel of Fortune — Wheel
+- Family Feud — Family Fued | Family Feud Australia
+- Thomas & Friends — Thomas the Tank Engine | Thomas
+- Paw Patrol — Paw Partol | Paw Petrol
+- Hi-5 — Hi Five
+- Bananas in Pyjamas — Bananas in Pajamas | B1 and B2
+- Teletubbies — Teletubbie | Tellytubbies
+- Bob the Builder
+- Hey Duggee — Hey Dugee
+- Dora the Explorer — Dora | Dora the Exploror
+- Pokémon — Pokémon the Series | Pokemon TV
+- Phineas and Ferb — Phinias and Ferb
+- Scooby-Doo — Scooby-Doo, Where Are You!
+- The Flintstones — Flinstones
+- Tom and Jerry
+- Looney Tunes — Looney Toons | Loony Tunes | Bugs Bunny Show
+- Adventure Time — Adventure Time with Finn and Jake
+- Avatar: The Last Airbender — The Last Airbender
+- Gravity Falls — Gravity Fall
+- The Amazing World of Gumball — Gumball
+- Rugrats
+- Family Guy — Family Guys
+- Futurama — Futurarma
+- The Office — The Office US | The Office UK
+- Seinfeld — Sienfeld | Seinfield
+- The Big Bang Theory — Young Sheldon
+- Modern Family — Modern Familly
+- Brooklyn Nine-Nine — B99
+- Mr. Bean — Mister Bean
+- Fawlty Towers — Faulty Towers | Fawlty Tower
+- The Crown
+- Wednesday — Wednesday Addams | Wensday
+- Squid Game
+- Grey's Anatomy — Grays Anatomy
+- Breaking Bad — Breakin Bad
+- Game of Thrones — Games of Thrones | GOT | House of the Dragon
+- The Mandalorian — Mandolorian
+- Sherlock — Sherlock BBC
+- Ted Lasso — Ted Laso
+- Heartbreak High — Heartbreak Hi
+- Round the Twist
+- H2O: Just Add Water — H20 Just Add Water | H2O
+- Hannah Montana — Hanna Montana
+- Gilmore Girls — Gilmour Girls
+- Gladiators — Australian Gladiators | Gladiators Australia
+- Better Homes and Gardens
+- Today — The Today Show
+- Sunrise — Sunrise Channel 7
+- Have You Been Paying Attention? — HYBPA
+- The Project — The Project Australia
+- Shark Tank — Dragons' Den
+- Lego Masters — Lego Master
+- The Great British Bake Off — Bake Off | GBBO
+- Ninja Warrior — Australian Ninja Warrior | American Ninja Warrior
+- The Muppet Show — Muppets
+- Gabby's Dollhouse
+- CoComelon
+- Ben 10 — Ben Ten
+- Power Rangers — Mighty Morphin Power Rangers
+- Teenage Mutant Ninja Turtles — Ninja Turtles | TMNT
+
+### Tier 3: known to fans (133)
+
+- The Masked Singer
+- Dancing with the Stars — Strictly Come Dancing | Strictly | DWTS
+- Hey Hey It's Saturday — Hey Hey
+- Jeopardy! — Jepardy
+- Postman Pat — Postman Pat TV
+- Fireman Sam — Fireman Sam TV
+- Ben and Holly's Little Kingdom — Ben and Holly
+- Octonauts — Octonaughts
+- Blue's Clues — Blue's Clues & You
+- The Jetsons
+- Teen Titans Go! — Teen Titans
+- Hey Arnold!
+- Arthur — Arthur cartoon
+- How I Met Your Mother — HIMYM | How I Met Your Mum
+- Parks and Recreation — Parks and Rec
+- Only Fools and Horses
+- Downton Abbey — Downtown Abbey | Downton Abby
+- Bridgerton — Bridgeton | Bridgerton Netflix
+- The Walking Dead
+- Summer Heights High — Summer Hieghts High
+- Mako: Island of Secrets — Mako Mermaids
+- The Saddle Club
+- iCarly
+- Glee — Glee TV
+- The Fresh Prince of Bel-Air — Fresh Prince
+- Full House — Fuller House
+- Saved by the Bell
+- Beyblade — Beyblade Burst
+- Dragon Ball Z — Dragon Ball | DBZ
+- Naruto — Naruto Shippuden
+- One Piece — One Peice
+- Sailor Moon — Sailor Moon anime
+- Totally Wild — Totaly Wild
+- 60 Minutes — Sixty Minutes
+- A Current Affair — ACA
+- Bondi Rescue — Bondi Rescue Lifeguards
+- Mythbusters
+- Top Gear — Top Gear Australia
+- Planet Earth — Blue Planet | Planet Earth II | Life on Earth
+- The Apprentice — Celebrity Apprentice
+- The Amazing Race — Amazing Race Australia
+- The Traitors — The Traitors Australia
+- Love Island — Love Island Australia
+- Five Bedrooms
+- Heartland — Heartland TV
+- Lost — Lost TV show
+- 24 — Twenty Four | 24 TV show
+- The X-Files
+- Buffy the Vampire Slayer — Buffy
+- Star Trek — Star Trek: The Next Generation | Star Trek TNG | Star Trek Voyager
+- Frasier — Fraiser | Frazier
+- The Addams Family — Adams Family
+- Blackadder — Black Adda
+- The Vicar of Dibley
+- Coronation Street — Corrie | Coronation St
+- EastEnders
+- Emmerdale — Emerdale
+- Desperate Housewives — Desperate Housewifes
+- Gossip Girl — Gosip Girl
+- Riverdale
+- The Vampire Diaries
+- House — House M.D. | Dr House
+- Scrubs — Scrubs TV
+- ER
+- Suits — Suits TV
+- Law & Order — Law & Order: SVU | SVU
+- CSI — CSI: Crime Scene Investigation | CSI Miami | CSI NY
+- NCIS — NCIS LA
+- Bones — Bones TV
+- Castle — Castle TV
+- Midsomer Murders — Midsummer Murders | Midsomer Murder
+- Death in Paradise
+- Miss Fisher's Murder Mysteries — Miss Fisher
+- Vera — Vera TV
+- Doc Martin — Doc Martin TV
+- Call the Midwife
+- Outlander — Outlander TV
+- The Last of Us
+- The Boys — The Boys TV
+- Loki — Loki TV
+- WandaVision
+- Andor — Andor TV
+- The Witcher
+- The Rings of Power — The Lord of the Rings: The Rings of Power
+- Arcane — Arcane League of Legends
+- Cobra Kai — Kobra Kai
+- Heartstopper
+- Never Have I Ever — Never Have I Ever Netflix
+- Emily in Paris
+- Ginny & Georgia
+- Outer Banks — Outer Bank
+- Abbott Elementary — Abbot Elementary
+- Only Murders in the Building — Only Murders
+- The Good Place
+- Kitchen Nightmares — Ramsay's Kitchen Nightmares | Hell's Kitchen
+- Grand Designs — Grand Designs Australia
+- Antiques Roadshow — Antique Roadshow
+- Deal or No Deal
+- The Price Is Right
+- Wipeout
+- Ridiculousness — Ridiculousnes
+- Australia's Funniest Home Videos — Funniest Home Videos | AFV | America's Funniest Home Videos
+- Ghosts — Ghosts BBC
+- Taskmaster — Taskmaster Australia
+- QI
+- Would I Lie to You?
+- The Graham Norton Show — Graham Norton
+- The Tonight Show — The Late Show
+- Saturday Night Live — SNL
+- The Magic School Bus
+- Bill Nye the Science Guy — Bill Nye
+- Miraculous — Miraculous Ladybug | Miraculous: Tales of Ladybug & Cat Noir
+- Ninjago — Lego Ninjago | Ninjago Masters of Spinjitzu
+- Bob's Burgers
+- King of the Hill
+- The Powerpuff Girls
+- Dexter's Laboratory — Dexter's Lab
+- Kim Possible — Kim Posible
+- Lizzie McGuire — Lizzie Maguire
+- That's So Raven
+- The Suite Life of Zack & Cody — Suite Life
+- Wizards of Waverly Place
+- Transformers — Transformers cartoon
+- The Smurfs
+- Garfield and Friends — Garfield | The Garfield Show
+- DuckTales
+- Recess — Recess Disney
+- The Fairly OddParents
+- Jimmy Neutron — The Adventures of Jimmy Neutron
+- Danny Phantom — Danny Phantom TV
+- Blinky Bill — Blinky Bill cartoon
+- Shaun the Sheep
+- In the Night Garden — Iggle Piggle
+
+### Tier 4: obscure (78)
+
+- Gardening Australia — Gardening Aus
+- The Living Room
+- Q+A — Q&A
+- Gruen — Gruen Transfer
+- Spicks and Specks — Spicks and Specs
+- RBT — Random Breath Testing
+- Border Security — Border Security Australia
+- Bondi Vet — Bondi Vet TV
+- Selling Sydney — Selling Houses Australia
+- Australian Story — Aussie Story
+- Four Corners
+- Behind the News — BTN
+- Utopia — Utopia ABC
+- Rake — Rake ABC
+- Packed to the Rafters — Packed to the Raftors
+- Offspring — Offspring TV
+- McLeod's Daughters
+- Blue Heelers — Blue Healers
+- All Saints — All Saints hospital
+- A Country Practice
+- Underbelly
+- Wentworth — Wentworth Prison
+- Mystery Road — Mystery Road ABC
+- Total Control — Total Control ABC
+- Fisk — Fisk ABC
+- Rosehaven
+- Battlestar Galactica — Battlestar
+- The Twilight Zone
+- I Love Lucy — I Love Lucie
+- The Brady Bunch
+- Happy Days — Happy Days TV
+- M*A*S*H
+- Cheers — Cheers TV
+- The Munsters
+- Bewitched
+- Gilligan's Island
+- Skippy the Bush Kangaroo — Skippy | Skippy the Kangaroo
+- Dad's Army
+- Absolutely Fabulous — Ab Fab
+- Monty Python's Flying Circus — Monty Python
+- The Bear — The Bear TV
+- Severance — Severence
+- Succession — Sucession
+- Yellowstone
+- Bargain Hunt — Bargain Hunt TV
+- Countdown — Letters and Numbers
+- Mastermind — Mastermind TV
+- Pointless — Pointless TV
+- Sale of the Century
+- Mock the Week
+- Fraggle Rock
+- Mister Rogers' Neighborhood — Mr Rogers | Mister Rogers
+- Blue Peter — Blue Peter BBC
+- Art Attack — Art Atack
+- Mr Squiggle — Mister Squiggle
+- Lift Off
+- Johnson and Friends
+- The Ferals
+- Agro's Cartoon Connection — Agro
+- Cheez TV — Cheez TV Channel 10
+- Mother and Son
+- Frontline — Frontline ABC
+- He-Man and the Masters of the Universe — He-Man | Masters of the Universe
+- ThunderCats
+- Inspector Gadget — Inspector Gadjet
+- The Pink Panther Show — Pink Panther
+- Count Duckula — Count Duckular
+- Darkwing Duck
+- Chip 'n Dale: Rescue Rangers — Rescue Rangers | Chip and Dale
+- The Animals of Farthing Wood
+- Captain Planet and the Planeteers — Captain Planet
+- Doug — Doug cartoon
+- Rocko's Modern Life
+- Pingu — Pingu TV
+- Noddy — Noddy TV
+- The Magic Roundabout
+- Thunderbirds — Thunderbirds Are Go
+- Grange Hill — Grange Hill BBC
+
+### Tier 6: rare jackpots (1)
+
+- The Queen's Messenger
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Netflix | ABC | Channel 7 | Stan | YouTube — "That's a channel or streaming service, not a show."
+- Frozen | Shrek | Finding Nemo — "That's a film, not a TV show."

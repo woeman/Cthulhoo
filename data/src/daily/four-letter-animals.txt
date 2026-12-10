@@ -1,0 +1,122 @@
+id: four-letter-animals
+text: Name an animal with exactly four letters in its name.
+category: nature
+flavor: Short names for short lives. Down here, the creatures with the longest names never stop swimming.
+rules: Any real animal, including birds, fish, insects and young or male and female animal names, spelled with four letters.
+---
+1 Bear | Baer
+1 Lion
+1 Wolf | Wolff
+1 Frog | Frogg
+1 Duck | Duk
+1 Goat | Gote
+1 Deer
+1 Seal | Seel
+1 Crab | Crabb
+1 Swan | Swann
+2 Toad
+2 Mole | Moll
+2 Hare | Hair
+2 Mule
+2 Pony | Ponie
+2 Lamb | Lam
+2 Calf
+2 Bull | Bul
+2 Puma | Pumma
+2 Lynx | Links
+2 Mink | Minc
+2 Orca | Orka
+2 Kiwi | Keewee
+2 Crow | Croe
+2 Dove | Duv
+2 Hawk | Hauk
+2 Moth | Mothe
+2 Wasp | Wosp
+2 Flea | Flee
+2 Worm | Wurm
+2 Slug | Slugg
+2 Newt | Neut
+2 Tuna | Toona
+2 Carp | Karp
+2 Boar | Bore
+2 Joey | Joie
+2 Ibis | Ibbis
+2 Foal
+2 Colt | Kolt
+2 Mare | Mair
+2 Stag | Stagg
+2 Fawn | Faun
+2 Buck | Buk
+2 Gull | Gul
+2 Wren | Ren
+3 Vole
+3 Ibex | Ibax
+3 Oryx | Orix
+3 Kudu | Koodoo
+3 Gaur
+3 Zebu
+3 Hind
+3 Coot
+3 Rook
+3 Kite
+3 Tern
+3 Teal
+3 Lark
+3 Loon
+3 Skua
+3 Dodo
+3 Rhea
+3 Kaka
+3 Weka
+3 Myna
+3 Rail
+3 Ruff
+3 Smew
+3 Erne
+3 Knot
+3 Pike
+3 Bass
+3 Sole
+3 Ling
+3 Dory | John Dory
+3 Hake
+3 Goby
+3 Chub
+3 Dace
+3 Rudd
+3 Orfe
+3 Shad
+3 Mako
+3 Tope
+3 Clam
+3 Gnat
+3 Tick
+3 Mite
+3 Grub
+3 Weta
+3 Tegu
+3 Mara
+3 Paca
+3 Cavy
+3 Tahr
+3 Sika
+3 Titi
+3 Manx
+3 Puli
+3 Chow
+3 Cony
+3 Jack
+3 Moke
+6 Anoa :: A tiny buffalo from the island of Sulawesi in Indonesia, under a metre tall at the shoulder.
+4 Saki
+4 Pika
+4 Lory
+4 Nene
+4 Hoki
+4 Huia
+4 Hart
+3~ Croc :: Short for crocodile, and four letters on the nose. The croc approves.
+3~ Mice :: Plural of mouse, and four letters exactly. Fine, the whole family counts.
+3~ Roos :: Several kangaroos at once, four letters. Hop on in.
+x Cat | Dog | Pig | Fox | Rat | Cow | Bat | Hen | Ant | Bee | Owl | Emu | Yak | Eel | Elk | Ram | Ewe :: Only three letters. One short.
+x Tiger | Zebra | Horse | Sheep | Mouse | Snake | Shark | Koala | Camel | Panda | Whale | Eagle | Moose | Llama | Sloth | Otter | Goose | Bison | Hippo | Rhino :: That is five letters. One too many.
