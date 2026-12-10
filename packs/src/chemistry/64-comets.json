@@ -41,7 +41,8 @@
     "Halee's Comet",
     "Halye",
     "Haile",
-    "Halei"
+    "Halei",
+    "1P/1682 Q1"
    ],
    "tier": 1,
    "lore": "Mark Twain was born just after it appeared in 1835, said he would go out with it, and died the day after its return in 1910."
@@ -282,7 +283,8 @@
     "Tempel 1 comet",
     "9P",
     "Comet 9P",
-    "Deep Impact comet"
+    "Deep Impact comet",
+    "9P/Tempel 1"
    ],
    "tier": 3,
    "lore": "Hit by a copper impactor from NASA's Deep Impact probe on 4 July 2005."
@@ -387,7 +389,8 @@
     "C/2019 Q4",
     "2I",
     "Comet 2I/Borisov",
-    "2I/Borisov comet"
+    "2I/Borisov comet",
+    "2I/2019 Q4"
    ],
    "tier": 3,
    "lore": "The first comet seen to come from another star, found in 2019 by an amateur astronomer in Crimea."

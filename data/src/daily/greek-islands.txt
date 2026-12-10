@@ -1,0 +1,81 @@
+id: greek-islands
+text: Name a Greek island.
+category: geography
+flavor: The Aegean holds more islands than the deep holds secrets. Some are still sinking.
+rules: Any island that is part of modern or ancient Greece.
+---
+1 Crete | Kriti
+1 Rhodes | Rodos
+1 Corfu | Kerkyra
+1 Mykonos
+1 Santorini | Thira | Thera
+1 Lesbos | Lesvos
+1 Chios
+1 Samos
+1 Kos | Cos
+1 Naxos
+1 Paros
+1 Ios
+1 Hydra
+1 Spetses
+1 Aegina | Egina
+1 Salamis
+1 Euboea | Evia
+1 Zakynthos | Zante
+1 Kefalonia | Cephalonia
+1 Ithaca
+1 Lefkada | Lefkas
+1 Skiathos
+1 Skopelos
+1 Alonissos
+2 Delos
+2 Syros
+2 Tinos
+2 Andros
+2 Amorgos
+2 Patmos
+2 Leros
+2 Kalymnos
+2 Karpathos
+2 Kasos
+2 Astypalaia
+2 Symi
+2 Tilos
+2 Nisyros
+2 Ikaria
+2 Sifnos
+2 Serifos
+2 Milos
+2 Kimolos
+2 Folegandros
+2 Sikinos
+2 Anafi
+2 Antiparos
+3 Samothrace | Samothraki
+3 Thasos
+3 Lemnos | Limnos
+3 Imbros | Imbros
+3 Tenedos
+3 Skyros
+3 Kythira | Cythera
+3 Antikythira
+3 Elafonisos
+3 Poros
+3 Agistri
+3 Dokos
+4 Fourni
+4 Arki
+4 Lipsi
+4 Agathonisi
+4 Pserimos
+4 Telendos
+4 Kinaros
+4 Levitha
+5 Gavdos
+5 Dia
+5 Spinalonga
+5 Gramvousa
+6 Makronisos
+6 Gyaros
+6 Antimilos
+x Greece | Athens | Aegean | Ionian :: A country, city or sea, not an island.

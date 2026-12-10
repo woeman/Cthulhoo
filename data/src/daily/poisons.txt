@@ -1,0 +1,60 @@
+id: poisons
+text: Name a poison.
+category: nature
+flavor: The deep keeps its own apothecary. Some draughts are more forbidden than others.
+rules: Any toxin, venom or poisonous substance.
+---
+1 Arsenic
+1 Cyanide
+1 Strychnine
+1 Ricin
+1 Botulinum | Botulism
+1 Hemlock | Coniine
+1 Belladonna | Deadly nightshade | Atropine
+1 Curare
+1 Aconite | Monkshood | Wolfsbane
+1 Digitalis | Foxglove
+1 Nicotine
+1 Carbon monoxide
+1 Mercury
+1 Lead
+1 Sarin
+1 VX
+1 Mustard gas
+1 Chlorine
+2 Scorpion venom
+2 Snake venom | Rattlesnake venom | Cobra venom
+2 Tetrodotoxin | Pufferfish poison | Fugu
+2 Batrachotoxin | Poison dart frog
+2 Ciguatera
+2 Saxitoxin
+2 Anthrax
+2 Polonium
+2 Thallium
+2 Antimony
+2 Phosphorus
+2 Formaldehyde
+2 Methanol
+2 Ethylene glycol | Antifreeze
+3 Abrin
+3 Amanitin | Death cap | Amanita
+3 Colchicine
+3 Ergot
+3 Castor bean
+3 Oleander
+3 Water hemlock
+3 Jimsonweed
+3 Nightshade
+4 Novichok
+4 Tabun
+4 Soman
+4 Lewisite
+4 Phosgene
+5 Botox | Botulinum toxin
+5 Conotoxin
+5 Palytoxin
+5 Maitotoxin
+6 Thallium sulfate
+6 Dimethylmercury
+x Poison | Venom | Toxin :: Too broad. Name one.
+x Alcohol | Ethanol :: Not usually counted as a poison here.

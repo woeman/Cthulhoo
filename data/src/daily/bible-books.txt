@@ -1,0 +1,89 @@
+id: bible-books
+text: Name a book of the Bible.
+category: culture
+flavor: The deep has its own canon. Some books sink further than others.
+rules: Any book of the Protestant, Catholic or Orthodox biblical canons.
+---
+1 Genesis | Gen
+1 Exodus | Exod
+1 Leviticus | Lev
+1 Numbers | Num
+1 Deuteronomy | Deut
+1 Psalms | Psalm | Psa
+1 Proverbs | Prov
+1 Isaiah | Isa
+1 Matthew | Matt | Mt
+1 Mark | Mk
+1 Luke | Lk
+1 John | Jn
+1 Acts
+1 Romans | Rom
+1 Revelation | Rev | Apocalypse
+2 Joshua | Josh
+2 Judges | Judg
+2 Ruth
+2 1 Samuel | First Samuel | 1 Sam
+2 2 Samuel | Second Samuel | 2 Sam
+2 1 Kings | First Kings | 1 Kgs
+2 2 Kings | Second Kings | 2 Kgs
+2 Job
+2 Ecclesiastes | Eccles
+2 Song of Solomon | Song of Songs | Canticles
+2 Jeremiah | Jer
+2 Lamentations | Lam
+2 Ezekiel | Ezek
+2 Daniel | Dan
+2 Hosea | Hos
+2 Joel
+2 Amos
+2 Obadiah | Obad
+2 Jonah
+2 Micah | Mic
+2 Nahum | Nah
+2 Habakkuk | Hab
+2 Zephaniah | Zeph
+2 Haggai | Hag
+2 Zechariah | Zech
+2 Malachi | Mal
+2 1 Corinthians | First Corinthians | 1 Cor
+2 2 Corinthians | Second Corinthians | 2 Cor
+2 Galatians | Gal
+2 Ephesians | Eph
+2 Philippians | Phil
+2 Colossians | Col
+2 1 Thessalonians | First Thessalonians | 1 Thess
+2 2 Thessalonians | Second Thessalonians | 2 Thess
+2 1 Timothy | First Timothy | 1 Tim
+2 2 Timothy | Second Timothy | 2 Tim
+2 Titus
+2 Philemon | Phlm
+2 Hebrews | Heb
+2 James | Jas
+2 1 Peter | First Peter | 1 Pet
+2 2 Peter | Second Peter | 2 Pet
+2 1 John | First John | 1 Jn
+2 2 John | Second John | 2 Jn
+2 3 John | Third John | 3 Jn
+2 Jude
+3 Ezra
+3 Nehemiah | Neh
+3 Esther
+3 1 Chronicles | First Chronicles | 1 Chron
+3 2 Chronicles | Second Chronicles | 2 Chron
+4 Tobit
+4 Judith
+4 Wisdom of Solomon | Wisdom
+4 Sirach | Ecclesiasticus
+4 Baruch
+4 1 Maccabees | First Maccabees
+4 2 Maccabees | Second Maccabees
+5 1 Esdras | First Esdras
+5 2 Esdras | Second Esdras
+5 Prayer of Manasseh
+5 3 Maccabees
+5 4 Maccabees
+5 Psalm 151
+6 Enoch | Book of Enoch | 1 Enoch
+6 Jubilees
+6 Assumption of Moses
+x Bible | The Bible | Old Testament | New Testament | Torah | Gospels :: The whole, not a book.
