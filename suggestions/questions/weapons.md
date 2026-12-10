@@ -6,7 +6,7 @@ Rules: Any weapon worked by muscle, string or counterweight, from any land, even
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (396 answers)
+## Accepted now (397 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Katana — Katan | Samurai sword | Japanese sword
 - Knife — Knives | Bowie knife | Hunting knife | Combat knife | Fighting knife | Flint knife | Stone knife | Obsidian knife | Obsidian blade
 
-### Tier 2: common (25)
+### Tier 2: common (26)
 
 - Lance — Jousting lance | Couched lance | Lancea
 - Pike
@@ -45,7 +45,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cutlass — Cutlas | Pirate sword
 - Broadsword
 - Longsword
-- Claymore — Claidheamh mòr | Scottish sword | Highland sword
+- Claymore — Claidheamh mòr | Scottish sword | Highland sword | Scottish claymore
 - Gladius — Roman sword
 - Tomahawk — Tommyhawk | Stone tomahawk | Native American axe
 - Boomerang — Kylie | Throwing stick | Hunting boomerang | Killer boomerang | Non-returning boomerang | Returning boomerang | War boomerang | Hunting stick | Rabbit stick
@@ -53,6 +53,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nunchaku — Nunchucks | Nunchuks | Nunchuku | Numchucks | Nunchucku
 - Quarterstaff — Staff | Staves | Fighting staff
 - Slingshot — Shanghai
+- Chain — Chains
 
 ### Tier 3: known to fans (53)
 
