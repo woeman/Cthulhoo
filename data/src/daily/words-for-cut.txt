@@ -1,0 +1,115 @@
+id: words-for-cut
+text: Name a word that means to cut something.
+category: language
+flavor: Something down here has been sharpening its edge for a very long time. It knows every word for this.
+rules: Any verb for cutting, chopping, trimming or slicing, from the kitchen, garden, barber or workshop.
+---
+1 Chop | Chopping | Chopped | Chopp
+1 Slice | Slicing | Sliced | Slise
+1 Dice | Dicing | Diced | Dyce
+1 Carve | Carving | Carved
+1 Snip | Snipping | Snipped | Snip off
+1 Trim | Trimming | Trimmed
+1 Saw | Sawing | Sawed | Sawn
+1 Slash | Slashing | Slashed
+2 Mince | Mincing | Minced
+2 Shred | Shredding | Shredded
+2 Clip | Clipping | Clipped
+2 Shave | Shaving | Shaved | Shave off
+2 Mow | Mowing | Mowed | Mown
+2 Prune | Pruning | Pruned
+2 Hack | Hacking | Hacked | Hack off | Hack up
+2 Sever | Severing | Severed
+2 Split | Splitting
+2 Slit | Slitting
+2 Lop | Lopping | Lopped | Lop off
+2 Fell | Felling | Felled
+2 Cleave | Cleaving | Cleaved | Cleft
+2 Gash | Gashing | Gashed
+2 Nick | Nicking | Nicked
+2 Score | Scoring | Scored
+2 Julienne | Julliene | Julienned | Julianne
+2 Fillet | Filleting | Filleted | Filet
+2 Whittle | Whittling | Whittled
+2 Crop | Cropping | Cropped
+2 Shear | Shearing | Sheared | Shorn
+2 Halve | Halving | Halved | Cut in half
+2 Cube | Cubing | Cubed
+2 Stab | Stabbing | Stabbed
+2 Pierce | Piercing | Pierced
+2 Dissect | Dissecting | Dissected
+2 Axe | Ax | Axing | Axed
+2 Shorten | Shortening | Shortened
+2 Peel | Peeling | Peeled
+3 Quarter | Quartering | Quartered
+3 Hew | Hewing | Hewed | Hewn
+3 Dock | Docking | Docked
+3 Bisect | Bisecting | Bisected
+3 Hash | Hashing
+3 Lance | Lancing | Lanced
+3 Incise | Incising | Incised | Make an incision
+3 Amputate | Amputating | Amputated
+3 Butcher | Butchering | Butchered
+3 Lacerate | Lacerating | Lacerated
+3 Graze | Grazing | Grazed
+3 Scratch | Scratching | Scratched
+3 Engrave | Engraving | Engraved
+3 Etch | Etching | Etched
+3 Chisel | Chiselling | Chiseled | Chiselled
+3 Bob | Bobbed
+3 Pare | Paring | Pared | Pare down
+3 Skin | Skinning | Skinned
+3 Gouge | Gouging | Gouged
+3 Rend | Rending
+3 Truncate | Truncating | Truncated
+3 Abridge | Abridging | Abridged
+3 Edit | Edit out
+3 Reduce | Reducing | Cut back | Cut down
+3 Excise | Excising | Excised
+3 Chiffonade | Chiffonnade | Shiffonade
+3 Brunoise | Brunois
+3 Spiralize | Spiralise | Spiralizing | Spiralising
+3 Grate | Grating | Grated
+3 Bevel | Bevelling | Beveled
+3 Notch | Notching | Notched
+3 Rout | Routing
+3 Scythe | Scything | Scythed
+3 Hedge | Hedging
+3 Thin out | Thinning
+3 Deadhead | Deadheading | Dead head
+3 Bone | Boning | Debone | Deboning
+3 Butterfly | Butterflying | Butterflied
+3 Spatchcock | Spatchcocking | Spatchcocked
+3 Joint | Jointing | Jointed
+3 Segment | Segmenting
+3 Portion | Portioning
+3 Guillotine | Guillotining
+3 Dismember | Dismembering
+3 Behead | Decapitate | Beheading
+3 Snick | Snicking
+3 Buzz | Buzz cut | Clipper | Clippers
+3 Section | Sectioning
+3 Crosscut | Cross-cut
+3 Sliver | Slivering | Slivered
+3 Pink | Pinking | Pinking shears
+3 Knife | Knifing
+3 Lop and top
+4 Pollard | Pollarding | Pollarded
+4 Coppice | Coppicing
+4 Mangle | Mangling
+4 Shingle | Shingled
+4 Scarify | Scarifying
+4 Sunder | Sundering | Sundered
+4 Rive | Riven
+4 Tonsure | Tonsured
+4 Expurgate
+4 Bowdlerise | Bowdlerize
+4 Resect | Resection
+4 Trephine | Trepan
+4 Scissor | Scissoring
+4 Rip-saw | Ripsaw
+6 Chine :: To chine a joint of meat is to cut through or along its backbone. The old noun chine simply means the spine.
+2~ Tear | Rip | Tearing | Ripping :: Tearing isn't quite cutting, but the trench isn't fussy about the edges.
+x Cut | Cutting :: That's the word itself. Find another way to say it.
+x Stitch | Sew | Glue :: These join things back together. The trench prefers taking them apart.
+x Blade :: That's the sharp part, not the word for what it does.

@@ -1,0 +1,487 @@
+# Name a famous sportsperson.
+
+Question id: `famous-sportspeople` · category: sport · source: `data/easy.json`
+
+Rules: Any famous athlete or player from any sport, past or present, by name or a well-known nickname.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (457 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (16)
+
+- Usain Bolt — Bolt | Usain Bolte | Lightning Bolt
+- Michael Jordan — MJ | Air Jordan | Micheal Jordan
+- Lionel Messi — Messi | Leo Messi | Lionel Mesi
+- Cristiano Ronaldo — Ronaldo | CR7 | Christiano Ronaldo | Cristiano
+- Serena Williams — Serena | Serina Williams
+- Roger Federer — Federer | Roger Fedderer | Roger Federrer
+- Don Bradman — Bradman | The Don | Sir Donald Bradman | Donald Bradman
+- Cathy Freeman — Kathy Freeman | Cathy Freemen
+- Ian Thorpe — Thorpie | The Thorpedo | Ian Thorp
+- Michael Phelps — Phelps | Micheal Phelps
+- Muhammad Ali — Ali | Cassius Clay | Mohammed Ali | Mohamed Ali
+- LeBron James — LeBron | King James
+- Tiger Woods — Tiger | Tiger Wood
+- Shane Warne — Warnie | Shane Warn
+- Sam Kerr — Samantha Kerr | Sam Ker
+- Ash Barty — Ashleigh Barty | Ashley Barty
+
+### Tier 2: common (97)
+
+- Pelé — Edson Arantes do Nascimento
+- Diego Maradona — Maradona | Maradonna
+- David Beckham — Beckham | Becks | David Beckam
+- Kylian Mbappé — Mbappe
+- Erling Haaland — Haaland | Erling Halland
+- Neymar — Neymar Jr | Neymar Junior
+- Mohamed Salah — Salah | Mo Salah | Mohammed Salah
+- Harry Kane — Kane | Harry Cane
+- Wayne Rooney — Rooney | Wayne Roony
+- Zinedine Zidane — Zidane | Zizou | Zinedine Zidan
+- Tim Cahill — Cahill | Timmy Cahill
+- Mary Fowler — Mary Fowlar
+- Rafael Nadal — Nadal | Rafa Nadal | Rafa
+- Novak Djokovic — Djokovic | Novak Jokovic | Nole | Novak Djokovich
+- Carlos Alcaraz — Alcaraz
+- Venus Williams — Venus
+- Rod Laver — Rocket Rod Laver
+- Nick Kyrgios — Kyrgios | Nick Kyrios | Nick Kirgios
+- Lleyton Hewitt — Hewitt | Lleyton Hewit | Layton Hewitt
+- Evonne Goolagong — Evonne Goolagong Cawley | Goolagong
+- Margaret Court — Margaret Smith Court
+- Pat Rafter — Patrick Rafter | Rafter
+- Billie Jean King — Billy Jean King
+- Stephen Curry — Steph Curry | Steven Curry
+- Kobe Bryant — Kobe | Kobi Bryant
+- Shaquille O'Neal — Shaq
+- Magic Johnson — Earvin Johnson
+- Ben Simmons — Simmons
+- Patty Mills — Patrick Mills
+- Lauren Jackson — Lauren Jackson basketball
+- Kevin Durant — KD | Durant
+- Giannis Antetokounmpo — Giannis | Greek Freak | Giannis Antetokounpo
+- Victor Wembanyama — Wembanyama | Wemby
+- Caitlin Clark — Caitlyn Clark
+- Tom Brady — Brady | Tom Bradey
+- Patrick Mahomes — Mahomes | Patrick Mahomes II
+- Babe Ruth — The Babe | Babe Rooth
+- Shohei Ohtani — Ohtani | Shohei Otani
+- Wayne Gretzky — Gretzky | The Great One | Wayne Gretsky
+- Lewis Hamilton — Louis Hamilton
+- Michael Schumacher — Schumacher | Schumi | Micheal Schumacher
+- Max Verstappen — Verstappen | Max Verstapen
+- Ayrton Senna — Senna | Aryton Senna
+- Daniel Ricciardo — Ricciardo | Danny Ric | Daniel Ricardo
+- Oscar Piastri — Piastri | Oscar Piastry
+- Mark Webber — Webber | Mark Weber
+- Jack Brabham — Sir Jack Brabham | Brabham
+- Peter Brock — Brocky | Peter Brock King of the Mountain
+- Valentino Rossi — Rossi | The Doctor
+- Simone Biles — Biles | Simone Byles
+- Nadia Comăneci — Nadia Comenici
+- Dawn Fraser — Dawnie Fraser
+- Emma McKeon — Emma McKeown
+- Ariarne Titmus — Arnie Titmus | Titmus | Ariarne Titmuss
+- Kieren Perkins — Kieran Perkins
+- Grant Hackett — Hackett
+- Carl Lewis — Carl Louis
+- Jesse Owens — Jessie Owens | Jesse Owen
+- Mo Farah — Mohamed Farah | Sir Mo Farah
+- Sally Pearson — Sally McLellan
+- Kelly Slater — Kelly Slatter
+- Layne Beachley — Lane Beachley | Layne Beachly
+- Mick Fanning — Fanning | Mick Fannin
+- Tony Hawk — Tony Hawke | Birdman
+- Steven Bradbury — Steve Bradbury | Bradbury
+- Sachin Tendulkar — Tendulkar | Sachin | The Little Master
+- Virat Kohli — Kohli | Virat Koli
+- Ricky Ponting — Ponting | Punter
+- Steve Waugh — Tugga | Stephen Waugh
+- Steve Smith — Smudge | Steven Smith
+- Pat Cummins — Cummins | Patrick Cummins
+- Glenn McGrath — McGrath | Glen McGrath
+- Adam Gilchrist — Gilly | Gilchrist
+- Dennis Lillee — Lillee | Dennis Lilly
+- Ellyse Perry — Elyse Perry | Ellise Perry
+- Richie Benaud — Benaud | Richie Benoud
+- Jonah Lomu — Lomu | Jonah Lomou
+- Wally Lewis — The King | Wally Louis
+- Johnathan Thurston — JT | Jonathan Thurston
+- Darren Lockyer — Locky | Lockyer
+- Andrew Johns — Joey Johns
+- Cameron Smith — Cam Smith | Cameron Smith NRL
+- Billy Slater — Slater
+- Nathan Cleary — Cleary
+- Latrell Mitchell — Latrell
+- Gary Ablett — Gazza | Gary Ablett Jr
+- Lance Franklin — Buddy | Buddy Franklin
+- Dustin Martin — Dusty
+- Adam Goodes — Goodesy | Adam Goods
+- Jack Nicklaus — Nicklaus | The Golden Bear | Jack Niclaus
+- Greg Norman — The Shark
+- Mike Tyson — Tyson | Iron Mike
+- Floyd Mayweather — Mayweather
+- Conor McGregor — McGregor | Connor McGregor
+- Cadel Evans — Cadel Evens
+- Kurt Fearnley — Fearnley
+- Dylan Alcott — Alcott
+
+### Tier 3: known to fans (342)
+
+- Jannik Sinner — Janik Sinner
+- Steffi Graf — Steffi Graff
+- Martina Navratilova — Navratilova | Martina Navratalova
+- Naomi Osaka — Osaka
+- Nikola Jokić — Jokic | Joker Jokic
+- Casey Stoner — Stoner
+- Kaylee McKeown
+- Mollie O'Callaghan
+- Leisel Jones — Liesel Jones
+- Mack Horton — Mac Horton
+- Katie Ledecky — Ledecky | Katy Ledecky
+- Mark Spitz — Spitz
+- Eliud Kipchoge — Kipchoge
+- Gout Gout — Gout
+- Nina Kennedy — Nina Kenedy
+- Jessica Fox — Jess Fox
+- Stephanie Gilmore — Steph Gilmore
+- Shaun White — Shawn White | The Flying Tomato
+- Torah Bright — Tora Bright
+- Chloe Kim — Chloe Kim snowboard
+- Lindsey Vonn — Lindsay Vonn
+- Mikaela Shiffrin — Shiffrin
+- MS Dhoni — Dhoni | Mahendra Singh Dhoni
+- Brian Lara — Lara
+- Viv Richards — Sir Vivian Richards | Vivian Richards
+- Meg Lanning — Lanning
+- Alyssa Healy — Alyssa Healey
+- Ben Stokes — Stokes
+- Jimmy Anderson — James Anderson
+- Mitchell Starc — Starc | Mitchell Stark
+- Allan Border — Alan Border
+- Richie McCaw — McCaw
+- Dan Carter — DC Carter | Daniel Carter
+- Jonny Wilkinson — Johnny Wilkinson | Wilkinson
+- David Campese — Campo | Campese
+- John Eales — Ealesy
+- Leigh Matthews — Lethal Leigh
+- Patrick Dangerfield — Danger
+- Marcus Bontempelli — Bont
+- Nick Daicos — Nicky D
+- Arnold Palmer — Arnie Palmer
+- Adam Scott — Scotty
+- Rory McIlroy — McIlroy | Rory
+- Scottie Scheffler — Scheffler | Scotty Scheffler
+- Karrie Webb — Kari Webb
+- Manny Pacquiao — Pacquiao | Pacman
+- Tyson Fury — Fury
+- Anthony Joshua — AJ
+- Jeff Fenech — Fenech
+- Kostya Tszyu — Tszyu | Kostya Tzu
+- Tim Tszyu — Tim Tzu
+- Alexander Volkanovski — Volkanovski | Volk
+- Ronda Rousey — Rhonda Rousey
+- Chris Hoy — Sir Chris Hoy
+- Anna Meares — Ana Meares
+- Lance Armstrong — Armstrong
+- Bradley Wiggins — Wiggo
+- Eddy Merckx — Merckx | Eddie Merckx
+- Tadej Pogačar — Pogacar
+- Louise Sauvage — Sauvage
+- Ellie Cole — Elly Cole
+- Liz Ellis — Liz Elis
+- Sharni Layton — Sharni Norder | Sharnie Layton
+- Laura Geitz — Laura Geits
+- Michelle Payne — Michele Payne
+- Frankie Dettori — Dettori
+- Wilt Chamberlain — Wilt the Stilt | Chamberlain
+- Larry Bird
+- Dennis Rodman — Rodman | The Worm
+- Kareem Abdul-Jabbar — Kareem
+- Bill Russell
+- Tim Duncan
+- Dirk Nowitzki — Dirk | Nowitzki
+- Joe Montana
+- Jerry Rice
+- Peyton Manning
+- Travis Kelce — Kelce | Travis Kelsey
+- Derek Jeter — Jeter
+- Jackie Robinson — Jackie Robinson baseball
+- Sidney Crosby — Crosby | Sid the Kid
+- Garry Kasparov — Kasparov | Gary Kasparov
+- Magnus Carlsen — Carlsen | Magnus Carlson
+- Bobby Fischer — Fischer | Bobby Fisher
+- Ronnie O'Sullivan — The Rocket
+- Phil Taylor — The Power | Phil The Power Taylor
+- Mondo Duplantis — Armand Duplantis | Duplantis
+- Florence Griffith Joyner — Flo-Jo
+- Sebastian Coe — Seb Coe | Lord Coe
+- Paula Radcliffe — Radcliffe
+- Robert de Castella — Deek | Rob de Castella
+- Herb Elliott — Herb Elliot
+- Betty Cuthbert — Betty Cuthburt
+- Shirley Strickland — Shirley Strickland de la Hunty
+- Marjorie Jackson — The Lithgow Flash
+- John Landy — Landy
+- Roger Bannister — Bannister | Sir Roger Bannister
+- Jim Thorpe — Jim Thorp
+- Paavo Nurmi — Nurmi
+- Haile Gebrselassie — Gebrselassie | Haile Gebreselassie
+- Allyson Felix — Allison Felix
+- Sha'Carri Richardson
+- Noah Lyles — Lyles
+- Sydney McLaughlin — Sydney McLaughlin-Levrone
+- Faith Kipyegon — Kipyegon
+- Ronaldinho — Ronaldino
+- Thierry Henry — Titi
+- Johan Cruyff — Cruyff | Johan Cruijff
+- Franz Beckenbauer — Beckenbauer | Der Kaiser
+- George Best — Georgie Best
+- Bobby Charlton — Sir Bobby Charlton
+- Luka Modrić — Modric
+- Kevin De Bruyne — De Bruyne | KDB
+- Virgil van Dijk — Van Dijk
+- Andrés Iniesta — Iniesta
+- Xavi — Xavi Hernandez
+- Robert Lewandowski — Lewandowski
+- Gianluigi Buffon — Buffon | Gigi Buffon
+- Mark Viduka — Viduka | Dukes
+- Harry Kewell — Kewell
+- Mile Jedinak — Jedinak
+- Mat Ryan — Matt Ryan goalkeeper | Mathew Ryan
+- Caitlin Foord — Caitlyn Foord
+- Alanna Kennedy — Alana Kennedy
+- Ellie Carpenter — Elly Carpenter
+- Steph Catley — Stephanie Catley
+- Mackenzie Arnold — Mack Arnold
+- Cortnee Vine — Courtney Vine
+- Megan Rapinoe — Rapinoe
+- Alex Morgan — Alex Morgen
+- Marta — Marta Vieira da Silva
+- Aitana Bonmatí — Aitana
+- Alexia Putellas — Putellas
+- Mal Meninga — Big Mal | Meninga
+- Ian Healy — Heals
+- Mark Taylor — Tubby Taylor
+- Merv Hughes — Merv | Fruitfly
+- Doug Walters — Dougie Walters
+- Keith Miller — Nugget Miller
+- Ken Rosewall
+- Pat Cash
+- Wayne Carey — The King of North
+- Tony Lockett — Plugger
+- Ron Barassi — Barassi
+- Polly Farmer — Graham Farmer
+- Ted Whitten — EJ Whitten
+- Shane Gould — Gould
+- Murray Rose — Murray Rose swimmer
+- Susie O'Neill — Madame Butterfly
+- Libby Trickett — Libby Lenton
+- Stephanie Rice — Steph Rice
+- Cate Campbell — Cate Campbell swimmer
+- Bronte Campbell — Bronte Campbell swimmer
+- Jodie Henry — Jodie Henry swimmer
+- Matthew Mitcham — Mitcham
+- Lauren Burns — Lauren Burns taekwondo
+- Kerri Pottharst — Kerri Pottharst volleyball
+- Natalie Cook — Nat Cook
+- James Tomkins — Oarsome Foursome
+- Kim Brennan — Kim Crow
+- Rechelle Hawkes — Rechelle Hawks
+- Ric Charlesworth — Charlesworth
+- Jamie Dwyer — Dwyer
+- Walter Lindrum — Lindrum
+- Eddie Charlton — Steady Eddie
+- Neale Fraser — Neal Fraser
+- Arisa Trew — Arisa True
+- Keegan Palmer — Keegan Palmer skate
+- Saya Sakakibara — Saya Sakakibra
+- Logan Martin — Logan Martin BMX
+- Jai Hindley — Hindley
+- Jack Miller — Jack Miller MotoGP
+- Mick Doohan — Doohan
+- Wayne Gardner
+- Troy Bayliss — Bayliss
+- Craig Lowndes — Lowndes | Lowndesy
+- Jamie Whincup — Whincup
+- Shane van Gisbergen — SVG | Shane Van Gisburgen
+- Alan Jones — Alan Jones F1
+- Jessica Watson — Jess Watson
+- Kay Cottee — Kay Cotee
+- Jim Stynes — Jimmy Stynes
+- Michael Clarke — Pup | Michael Clark
+- Shane Watson — Watto
+- Matthew Hayden — Haydos | Matt Hayden
+- David Warner — Warner
+- Mitchell Johnson — Mitch Johnson
+- Travis Head — Heady
+- Nathan Lyon — Gary Lyon
+- Usman Khawaja — Uzzy | Khawaja
+- Sam Konstas — Konstas
+- Jason Day
+- Minjee Lee
+- Brad Fittler — Freddy | Freddie Fittler
+- Greg Inglis — GI | Inglis
+- James Tedesco — Teddy | Tedesco
+- Payne Haas — Haas
+- Reece Walsh — Walshy
+- Sonny Bill Williams — SBW | Sonny Bill
+- Israel Folau — Folau | Izzy
+- Michael Hooper — Hooper
+- David Pocock — Pocock
+- George Gregan — Gregan
+- Will Genia — Genia
+- Quade Cooper — Quade
+- Mark Ella
+- Charlotte Caslick — Caslick
+- Ellia Green — Elia Green
+- Ruby Tui — Ruby Tuii
+- Beauden Barrett — Barrett
+- Pita Taufatofua — Tongan flag bearer | Pita Taufatofa
+- Eddie the Eagle — Eddie Edwards | Michael Edwards
+- Eric Moussambani — Eric the Eel
+- Greg Louganis — Louganis
+- Tom Daley — Daley | Tom Daly
+- Mary Lou Retton
+- Olga Korbut — Korbut
+- Sunisa Lee — Suni Lee
+- Kohei Uchimura — Uchimura
+- Nathan Chen
+- Yuzuru Hanyu — Hanyu
+- Katarina Witt — Witt
+- Torvill and Dean — Jayne Torvill | Christopher Dean
+- Ingemar Stenmark — Stenmark
+- Marcel Hirscher — Hirscher
+- Alberto Tomba — Tomba
+- Kelly Holmes — Dame Kelly Holmes
+- Jessica Ennis-Hill — Jessica Ennis | Jess Ennis
+- Daley Thompson — Daley Thomson
+- Steve Redgrave — Sir Steve Redgrave
+- Jason Kenny
+- Laura Kenny — Laura Trott
+- Mark Cavendish — Cavendish | Cav
+- Chris Froome — Froome
+- Miguel Indurain — Indurain
+- Bernard Hinault — Hinault
+- Greg LeMond
+- Jonas Vingegaard — Vingegaard
+- Andy Murray — Sir Andy Murray
+- Pete Sampras — Sampras | Pistol Pete
+- Andre Agassi — Agassi
+- Björn Borg — Borg
+- John McEnroe — McEnroe | Johnny Mac
+- Jimmy Connors — Connors
+- Iga Świątek — Swiatek
+- Aryna Sabalenka — Sabalenka
+- Coco Gauff — Gauff
+- Maria Sharapova — Sharapova
+- Monica Seles — Seles
+- Chris Evert — Evert | Chrissie Evert
+- Arthur Ashe — Ashe
+- Alex de Minaur — De Minaur | Demon
+- Sam Stosur — Samantha Stosur | Stosur
+- Bernard Tomic — Tomic
+- Scottie Pippen — Pippen
+- Allen Iverson — Iverson
+- Hakeem Olajuwon — Olajuwon
+- Luka Dončić — Doncic | Luka
+- Ja Morant — Morant
+- Jayson Tatum — Tatum
+- Joel Embiid — Embiid
+- Andrew Bogut — Bogut
+- Josh Giddey — Giddey
+- Joe Ingles — Jingles | Ingles
+- Luc Longley — Longley
+- Andrew Gaze
+- Dyson Daniels — Dyson Daniel
+- Hank Aaron — Aaron
+- Willie Mays
+- Lou Gehrig — Gehrig
+- Mickey Mantle
+- Aaron Judge
+- Ichiro Suzuki — Ichiro
+- Mario Lemieux — Lemieux
+- Bobby Orr
+- Alex Ovechkin — Ovechkin | Ovi
+- Connor McDavid — McDavid
+- Walter Payton
+- Jim Brown — Jim Brown NFL
+- Emmitt Smith — Emmit Smith
+- Jason Kelce
+- Aaron Rodgers — Rodgers
+- Joe Burrow — Burrow
+- Josh Allen — Josh Allen NFL
+- Jordan Mailata — Mailata
+- Seve Ballesteros — Seve | Ballesteros
+- Phil Mickelson — Mickelson | Lefty
+- Nick Faldo — Faldo
+- Gary Player
+- Ben Hogan — Hogan
+- Annika Sörenstam — Sorenstam
+- Lydia Ko
+- Nelly Korda — Korda
+- Peter Thomson — Peter Thompson golfer
+- Jordan Spieth — Spieth
+- Bryson DeChambeau — DeChambeau
+- Joe Louis — Brown Bomber
+- Rocky Marciano — Marciano
+- George Foreman — Foreman | Big George
+- Joe Frazier — Smokin Joe
+- Sugar Ray Leonard — Ray Leonard
+- Sugar Ray Robinson — Sugar Ray
+- Lennox Lewis — Lennox
+- Canelo Álvarez — Canelo
+- Oleksandr Usyk — Usyk
+- Khabib Nurmagomedov — Khabib
+- Israel Adesanya — Adesanya | Izzy Adesanya | The Last Stylebender
+- Robert Whittaker — The Reaper | Whittaker
+- Jon Jones — Bones Jones
+- Fernando Alonso — Alonso
+- Sebastian Vettel — Vettel
+- Niki Lauda — Lauda
+- Alain Prost — Prost
+- Juan Manuel Fangio — Fangio
+- Jackie Stewart — Sir Jackie Stewart
+- Jim Clark — Jim Clarke
+- Lando Norris — Lando | Norris
+- Charles Leclerc — Leclerc
+- Dale Earnhardt — Earnhardt
+- Jeff Gordon
+- Marc Márquez — Marquez
+- Barry Sheene — Sheene
+- Duke Kahanamoku — The Duke | Duke Kahanamoku surfer
+- Bethany Hamilton — Bethany Hamilton surfer
+- Laird Hamilton — Laird Hamilton surfer
+- Mark Richards
+- Tom Carroll — Tom Carrol
+- Tyler Wright — Tyler Wright surfer
+- Kai Lenny — Kai Leny
+- Nyjah Huston — Nyjah | Nyjah Houston
+- Sky Brown — Sky Brown skateboarder
+- Rayssa Leal — Rayssa
+- Eileen Gu — Gu Ailing | Eileen Gu skier
+- Alex Honnold — Honnold
+- Wilma Rudolph
+- Fanny Blankers-Koen
+- Emil Zátopek — Zatopek
+- Abebe Bikila — Bikila
+- Sergey Bubka — Sergei Bubka | Bubka
+- Javier Sotomayor — Sotomayor
+- Bob Beamon — Beamon
+- Michael Johnson
+- Yelena Isinbayeva — Isinbayeva
+
+### Tier 6: rare jackpots (2)
+
+- Fanny Durack
+- Fred Lane — Frederick Lane
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Phar Lap | Black Caviar | Winx | Makybe Diva — "A famous racehorse, but not a person."
+- Footballer | Swimmer | Athlete — "The deep wants a name."

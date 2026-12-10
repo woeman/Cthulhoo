@@ -1,0 +1,72 @@
+id: words-for-sleep
+text: Name a word or phrase that means to sleep.
+category: language
+flavor: Something vast lies dreaming in a sunken city. It has been resting its eyes for a very long time.
+rules: Any word or everyday phrase for sleeping, napping or nodding off, including slang and words for animals' long winter sleeps.
+---
+1 Nap | Napping | Have a nap | Take a nap | Naps
+1 Snooze | Snoozing | Snoozed | Snooz
+1 Doze | Dozing | Doze off | Dozed off | Dozed
+1 Rest | Resting | Have a rest | Rest your eyes | Resting your eyes
+1 Slumber | Slumbering | Slumbered | Slumbr
+1 Kip | Kipping | Have a kip | Kip down
+1 Shut-eye | Shuteye | Shut eye | Get some shut-eye
+1 Hibernate | Hibernating | Hibernation | Hybernate
+2 Forty winks | 40 winks | Forty wink
+2 Siesta | Siestas | Seista
+2 Catnap | Cat nap | Cat-nap
+2 Power nap | Powernap
+2 Nod off | Nodding off | Nodded off | Nod
+2 Drift off | Drifting off | Drift off to sleep
+2 Drop off | Dropping off | Dropped off
+2 Crash | Crash out | Crashing | Crashed out
+2 Conk out | Conked out | Conk
+2 Zonk out | Zonked out | Zonk
+2 Flake out | Flaked out
+2 Pass out | Passed out
+2 Hit the sack | Hit the hay | Hit the pillow
+2 Turn in | Turning in | Turned in
+2 Go to bed | Going to bed | Bedtime | Go to sleep
+2 Bed down | Bedding down
+2 Sleep in | Sleeping in | Lie in | Lie-in | Have a lie-in
+2 Oversleep | Overslept | Oversleeping
+2 Dream | Dreaming | Dreams
+2 Zizz | Have a zizz | Zizzing
+2 Zzz | Z's | Zs | Catch some z's | Get some z's | Catch some zs | Zees | Zeds | Get some zeds
+2 Beauty sleep | Beauty rest
+2 Nana nap | Nanna nap | Granny nap
+2 Lights out | Lights-out
+2 Retire | Retire for the night | Retiring
+2 Snore | Snoring | Sawing logs | Saw logs
+2 Sleep like a log | Sleep like a baby | Sleep like a top | Out like a light
+2 Asleep | Fast asleep | Sound asleep
+2 Dormant | Dormancy | Lie dormant
+3 Repose | Reposing | Reposed
+3 Drowse | Drowsing | Drowsed | Drowsy
+3 Torpor | Torpid | Go into torpor
+3 Aestivate | Estivate | Aestivation | Estivation
+3 Brumate | Brumation
+3 Disco nap | Disco-nap
+3 Kip out | Get your head down | Put your head down | Head down
+3 Doss | Doss down | Dossing
+3 Sack out | Rack out | Rack time | Sack time
+3 Bunk down | Bunking down | Hit the bunk
+3 Nighty-night | Nighty night | Night night | Beddy-byes | Beddy byes | Bye-byes | Sleepy-byes | Sleep tight
+3 Shut your eyes | Close your eyes
+3 Lay your head | Lay down your head | Lie down | Laying down
+3 Rest up | Recharge | Recharge your batteries
+3 Sleep over | Sleepover | Slumber party
+3 Dreamland | Land of Nod | The land of nod | Go to dreamland
+3 Somnolence | Somnolent
+3 Afternoon nap | Arvo nap | Midday nap
+3 Bivouac | Bivvy | Camp out | Camping out | Sleep rough
+4 Slumberland
+3 Bed rest | Bedrest
+3 Quiet time | Rest time | Nap time | Naptime
+3 Sleep mode | Standby
+3 Settle | Settle down | Settling | Self-settle
+3 Put to bed | Tuck in | Tucked in | Tuck into bed
+6 Sloom :: Sloom is an old Scots and northern English word for a light sleep or doze, a close cousin of slumber.
+x Wake | Wake up | Awake :: That's the other end of the night. The trench wants it shut-eyed.
+x Pillow | Bed | Blanket :: That's where it happens, not the word for doing it.
+x Yawn :: A yawn is a warning sign, not the sleep itself.

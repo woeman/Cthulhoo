@@ -1,0 +1,198 @@
+id: ikea-products
+text: Name a product sold at IKEA, by its IKEA name.
+category: misc
+flavor: A maze of showrooms with arrows on the floor. Follow them long enough and the exit never comes.
+rules: Any real IKEA product or range name, past or present, or one of the famous foods from the IKEA restaurant.
+---
+1 BILLY | Billy bookcase | Billy bookshelf | Bily
+1 KALLAX | Kallax shelf | Kalax | Callax
+1 MALM | Malm bed | Malm drawers | Mallm
+1 LACK | Lack table | Lack side table
+1 POÄNG | Poang | Poeng | Poang chair | Poäng armchair
+1 HEMNES | Hemnes drawers | Hemness | Hemnas
+1 BLÅHAJ | Blahaj | Blohaj | Blahai | IKEA shark | Shark plush | Blue shark
+1 Swedish meatballs | Meatballs | IKEA meatballs | HUVUDROLL | Huvudrol | Kottbullar | Köttbullar
+1 FRAKTA | Frakta bag | Blue bag | Big blue bag | IKEA bag | Fracta
+1 EXPEDIT | Expedit shelf | Expidit
+2 EKTORP | Ektorp sofa | Ektrop
+2 KLIPPAN | Klippan sofa | Klipan
+2 PAX | Pax wardrobe
+2 IVAR | Ivar shelf
+2 ALEX | Alex drawers | Alex desk
+2 LINNMON | Linmon | Linnmon desk
+2 MICKE | Micke desk | Mike desk
+2 BEKANT | Bekant desk
+2 MARKUS | Markus chair | Marcus chair
+2 STRANDMON | Strandmon armchair | Strandman
+2 KIVIK | Kivik sofa
+2 SÖDERHAMN | Soderhamn | Söderham
+2 FRIHETEN | Friheten sofa bed | Frihetan
+2 BRIMNES | Brimnes bed | Brimness
+2 TARVA | Tarva bed
+2 NORDLI | Nordli drawers
+2 HAUGA | Hauga wardrobe
+2 KULLEN | Kullen drawers
+2 GLADOM | Gladom tray table
+2 RÅSKOG | Raskog | Raskog trolley | Raskog cart
+2 SKÅDIS | Skadis | Skadis pegboard
+2 RIBBA | Ribba frame
+2 DJUNGELSKOG | Djungelskog bear | Djungleskog | IKEA bear
+2 STEFAN | Stefan chair
+2 ADDE | Adde chair
+2 INGOLF | Ingolf chair
+2 LISABO | Lisabo table
+2 NORDEN | Norden gateleg table
+2 TROFAST | Trofast storage | Trofast toy box
+2 SUNDVIK | Sundvik cot
+2 ANTILOP | Antilop high chair | Antelope high chair
+2 DUKTIG | Duktig play kitchen
+2 FLISAT | Flisat table
+2 KURA | Kura bed | Kura loft bed
+2 SNIGLAR | Sniglar cot
+2 LERBERG | Lerberg trestle
+2 FEJKA | Fejka plant | Fake plant
+2 TERTIAL | Tertial lamp
+2 RAST | Rast drawers
+2 BYGEL | Bygel rail
+2 VARIERA | Variera
+2 METOD | Metod kitchen
+2 Daim cake | Tårta Daim | Daim tart | IKEA chocolate cake
+2 IKEA hot dog | Hot dog | Korv | Hotdog
+2 Lingonberry jam | Lingonberry sauce | Sylt Lingon | Lingonberries
+2 Allen key | Allen wrench | Hex key | Allan key
+2 Cinnamon bun | Cinnamon buns | Kanelbulle | Kanelbullar | Cinnamon roll
+2 Soft serve | IKEA soft serve | Soft-serve ice cream | 50 cent ice cream
+2 LILLABO | Lillabo train set | IKEA train set
+2 STUVA | Stuva storage
+2 SAMLA | Samla box | Samla boxes
+2 SKUBB | Skubb box
+3 HÖVÅG | Hovag mattress
+3 MORGONGÅVA | Morgongava
+3 HYLLESTAD | Hyllestad mattress
+3 DVALA | Dvala sheets
+3 GOSIG | Gosig plush
+3 GRUNDTAL
+3 FINTORP
+3 RATIONELL
+3 EKBY | Ekby shelf
+3 MOSSLANDA | Mosslanda picture ledge
+3 FISKBO | Fiskbo frame
+3 HOVSTA | Hovsta frame
+3 KNOPPARP | Knopparp sofa
+3 VIMLE | Vimle sofa
+3 LANDSKRONA | Landskrona sofa
+3 UPPLAND | Uppland sofa
+3 FINNALA | Finnala sofa
+3 GLOSTAD | Glostad sofa
+3 VALLENTUNA | Vallentuna sofa
+3 GRÖNLID | Gronlid | Grönlid sofa
+3 FÄRLÖV | Farlov
+3 HYLTARP
+3 JÄTTEBO | Jattebo
+3 KUNGSHAMN
+3 EKENÄSET | Ekenaset
+3 STOCKHOLM range | IKEA Stockholm
+3 IKEA PS | PS range
+3 SINNERLIG
+3 YPPERLIG
+3 FADO | Fado lamp
+3 RANARP | Ranarp lamp
+3 HEKTAR | Hektar lamp
+3 LAMPAN | Lampan lamp
+3 NOT | Not lamp
+3 REGOLIT | Regolit shade
+3 JANSJÖ | Jansjo
+3 FORSÅ | Forsa lamp
+3 ÅRSTID | Arstid
+3 KUNGSBACKA
+3 ENHET | Enhet kitchen
+3 KNOXHULT
+3 BODBYN
+3 VOXTORP
+3 ASKERSUND
+3 RINGHULT
+3 VEDDINGE
+3 GODMORGON | Godmorgon vanity
+3 SILVERÅN | Silveran
+3 SMÅSTAD | Smastad
+3 BUSUNGE
+3 MINNEN | Minnen bed
+3 GULLIVER | Gulliver cot
+3 MAMMUT | Mammut kids chair
+3 LÄTT | Latt table
+3 KRITTER
+3 MULA | Mula toy
+3 BLÅVINGAD | Blavingad
+3 IKEA 365+ | 365 plus
+3 KAVALKAD | Kavalkad pan
+3 PRUTA | Pruta containers
+3 ISTAD | Istad bags
+3 BEVARA | Bevara clips
+3 FÄRGRIK | Fargrik mug
+3 DINERA
+3 OFTAST
+3 VARDAGEN
+3 ORDNING
+3 KUNGSFORS
+3 LOHALS | Lohals rug
+3 TÅNUM | Tanum rug
+3 ADUM | Adum rug
+3 RITVA | Ritva curtains
+3 MERETE | Merete curtains
+3 LILL | Lill net curtain
+3 LOTS | Lots mirror tiles
+3 HOVET | Hovet mirror
+3 STAVE | Stave mirror
+3 NISSEDAL | Nissedal mirror
+3 TRONES | Trones shoe cabinet
+3 BISSA | Bissa shoe cabinet
+3 STÄLL | Stall shoe cabinet
+3 KUGGIS
+3 DRÖNA | Drona box
+3 TJENA
+3 KVARNVIK
+3 BRANÄS | Branas basket
+3 TROTTEN
+3 MITTZON
+3 LAGKAPTEN
+3 SKARSTA | Skarsta desk
+3 FLINTAN
+3 JÄRVFJÄLLET | Jarvfjallet
+3 MILLBERGET
+3 RENBERGET
+3 TERJE | Terje folding chair
+3 FROSTA | Frosta stool
+3 MARIUS | Marius stool
+3 BEKVÄM | Bekvam step stool
+3 NISSE | Nisse folding chair
+3 ODGER
+3 TOBIAS | Tobias chair
+3 JANINGE
+3 TEODORES
+3 INGO | Ingo table
+3 EKEDALEN
+3 MÖRBYLÅNGA | Morbylanga
+3 MELLTORP
+3 DOCKSTA | Docksta table
+3 SONGESAND
+3 SLATTUM
+3 NEIDEN
+3 GJÖRA | Gjora
+3 IDANÄS | Idanas
+3 KLEPPSTAD
+3 MANDAL
+3 RAKKESTAD
+3 SMÅGÖRA | Smagora
+3 Plant balls | HUVUDROLL plant balls | Veggie balls
+3 Salmon plate | IKEA salmon
+3 Elderflower drink | SAFT FLÄDER | Elderflower cordial
+3 Crispbread | Knäckebröd | Knackebrod
+4 LEKSVIK
+4 LERSTA
+4 MELODI
+4 JERKER | Jerker desk
+4 BJURSTA
+4 HENSVIK
+6 FARTFULL :: A real IKEA kids' workbench. In Swedish the name simply means 'speedy', but English-speaking shoppers could not stop giggling.
+x Bookcase | Chair | Table | Sofa | Bed | Desk :: That is the kind of thing, not its IKEA name; try the name on the tag.
+x Fantastic Furniture | Freedom | Amart :: A different furniture shop altogether.

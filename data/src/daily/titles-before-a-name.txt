@@ -1,0 +1,203 @@
+id: titles-before-a-name
+text: Name a title that can go in front of someone's name, like Mr or Dr.
+category: language
+flavor: Every name on a letter wears a little hat. The letters that sink to the bottom are still addressed properly.
+rules: Any real title, rank or form of address that is written or said directly before a person's name, in English or another language.
+---
+1 Mr | Mister | Mr. | Mistah
+1 Mrs | Mrs. | Missus | Missis | Misses
+1 Ms | Ms. | Mz
+1 Miss
+1 Dr | Doctor | Dr. | Doc | Docter
+1 Sir | Sur
+1 Professor | Prof | Prof. | Proffesor | Profesor
+1 Dame
+1 Lord | Lawd
+1 Lady
+1 Captain | Capt | Capt. | Cap'n | Capn | Captian
+2 Master
+2 Mx | Mix
+2 Reverend | Rev | Rev. | The Reverend | Reverand
+2 Father | Fr | Fr.
+2 Sister | Sr
+2 Brother | Br
+2 Pastor
+2 Rabbi
+2 Imam
+2 Bishop
+2 Pope
+2 Saint | St | St.
+2 King
+2 Queen
+2 Prince
+2 Princess | Princes
+2 Duke
+2 Duchess | Dutchess
+2 Earl
+2 Count
+2 Countess
+2 Baron
+2 Baroness
+2 Emperor
+2 Empress
+2 Sheikh | Sheik | Shaykh
+2 Sultan
+2 President | Pres
+2 Prime Minister | PM
+2 Senator | Sen | Sen.
+2 Governor | Gov | Gov.
+2 Mayor | Lord Mayor
+2 Councillor | Councilor | Cr | Cllr
+2 Judge
+2 Justice | Chief Justice
+2 Coach
+2 Chef
+2 Nurse | Sister nurse
+2 Officer
+2 Constable | Senior Constable | PC | Const
+2 Sergeant | Sgt | Sarge | Sergent
+2 Detective | Det | Detective Sergeant | Detective Inspector
+2 Inspector | Insp
+2 Major
+2 Colonel | Col | Kernel
+2 General | Gen
+2 Admiral | Adm
+2 Lieutenant | Lt | Lieut | Leftenant | Lootenant | Lieutenent
+2 Corporal | Cpl
+2 Private | Pte | Pvt
+2 Commander | Cmdr
+2 Commodore
+2 Brigadier
+2 Uncle
+2 Aunty | Auntie | Aunt
+2 The Honourable | Honourable | Hon | Hon. | The Hon | Honorable
+2 Madam | Madame | Mme
+2 Monsieur | Mons
+2 Mademoiselle | Mlle
+2 Señor | Senor
+2 Señora | Senora | Sra
+2 Señorita | Senorita | Srta
+2 Herr
+2 Frau
+3 Right Honourable | Rt Hon | The Right Honourable | Right Honorable
+3 His Majesty | Her Majesty | HM | Their Majesty
+3 His Royal Highness | Her Royal Highness | HRH | Royal Highness
+3 His Holiness | His Excellency | Her Excellency | Excellency
+3 Fräulein | Fraulein
+3 Signor | Signore
+3 Signora
+3 Signorina
+3 Don
+3 Doña | Dona
+3 Dom
+3 Sri | Shri | Shree
+3 Smt | Shrimati
+3 Mullah
+3 Ayatollah
+3 Cardinal
+3 Archbishop
+3 Deacon
+3 Elder
+3 Cantor
+3 Swami
+3 Guru
+3 Lama
+3 Venerable
+3 Mother | Mother Superior
+3 Abbot
+3 Abbess
+3 Friar
+3 Canon
+3 Chaplain | Padre
+3 Viscount
+3 Viscountess
+3 Marquess | Marquis | Marchioness | Marquise
+3 Archduke | Archduchess
+3 Grand Duke
+3 Tsar | Czar | Tsarina | Czarina
+3 Kaiser
+3 Maharaja | Maharajah | Maharani
+3 Raja | Rajah | Rani
+3 Khan
+3 Emir | Amir
+3 Shah
+3 Pharaoh
+3 Chief
+3 Ambassador
+3 Minister
+3 Premier
+3 Speaker | Mr Speaker | Madam Speaker
+3 Chancellor
+3 Dean
+3 Principal
+3 Headmaster | Headmistress | Head Teacher
+3 Associate Professor | Assoc Prof
+3 Emeritus Professor | Professor Emeritus
+3 Agent | Special Agent
+3 Trooper
+3 Cadet
+3 Midshipman
+3 Ensign
+3 Warrant Officer | WO
+3 Squadron Leader | Sqn Ldr
+3 Wing Commander | Wg Cdr
+3 Flight Lieutenant | Flt Lt
+3 Pilot Officer | Flying Officer
+3 Air Marshal | Air Chief Marshal | Air Vice-Marshal
+3 Field Marshal
+3 Lance Corporal | L/Cpl
+3 Bombardier
+3 Gunner
+3 Sapper
+3 Able Seaman
+3 Petty Officer | Chief Petty Officer
+3 Superintendent | Supt
+3 Commissioner
+3 Sheriff
+3 Deputy
+3 Marshal | Marshall
+3 Ranger
+3 Viceroy
+3 Governor-General | Governor General | GG
+3 Senior Sergeant | Staff Sergeant | Sergeant Major
+3 Vice Admiral | Rear Admiral
+3 Major General | Lieutenant General | Brigadier General
+3 Lieutenant Colonel | Lt Col
+4 Tan Sri
+4 Datuk | Dato | Dato' | Datin
+4 Tun
+4 Pandit | Pundit
+4 Ustad | Ustaz
+4 Hajji | Haji | Hajjah
+4 Effendi
+4 Bey
+4 Pasha
+4 Begum
+4 Sahib
+4 Mahatma
+4 Dottore | Dottoressa
+4 Ingeniero | Ing.
+4 Licenciado | Lic.
+4 Meneer | Mevrouw
+4 Pan | Pani
+4 Gospodin
+4 Kyrios
+4 Bhai | Bhaiya
+4 Thakur
+4 Shaikha | Sheikha
+4 Prelate | Monsignor | Msgr
+4 Very Reverend | Most Reverend | Right Reverend
+4 Archdeacon
+4 Primate
+4 Margrave
+4 Landgrave
+4 Burgrave
+4 Elector
+4 Doge
+4 Seigneur
+4 Squire
+4 Goodman | Goodwife | Goody
+4 Dowager | Dowager Countess | Queen Mother
+4 Laird
+6 The Much Honoured :: A real, rare style for the holder of an old Scottish feudal barony, written before the name like The Honourable.
+x Esquire | Esq | Junior | Jr | Senior | PhD | OBE | AM | MBE :: That goes after the name, not in front of it.

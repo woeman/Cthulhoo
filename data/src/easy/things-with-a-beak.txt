@@ -1,0 +1,114 @@
+id: things-with-a-beak
+text: Name something that has a beak.
+category: nature
+flavor: Something pecks at the hull from outside. Tap, tap. Whatever it is, it is very hungry.
+rules: Any bird, or any other real animal with a beak or bill, by its everyday name.
+---
+1 Bird | Birds | Brid | Burd
+1 Parrot | Parrots | Parot | Parrott
+1 Chicken | Chickens | Chook | Chooks | Hen | Rooster | Chiken | Chickin
+1 Duck | Ducks | Duckling | Duk
+1 Eagle | Eagles | Wedge-tailed eagle | Bald eagle | Eegle | Egle
+1 Penguin | Penguins | Pengiun | Pengwin | Penquin
+1 Owl | Owls | Owel
+1 Toucan | Toucans | Tucan | Toocan
+1 Platypus | Platypuses | Platipus | Plattypus | Duck-billed platypus | Platypi
+1 Pelican | Pelicans | Pelecan | Pelikan
+1 Seagull | Gull | Seagulls | Gulls | Sea gull | Seagul
+1 Kookaburra | Kookaburras | Kookabura | Kookaburrah | Cookaburra
+2 Cockatoo | Sulphur-crested cockatoo | Cockatoos | Cokatoo | Cockertoo
+2 Galah | Galahs | Gala
+2 Budgie | Budgerigar | Budgies | Budgy
+2 Lorikeet | Rainbow lorikeet | Lorikeets | Lorrikeet
+2 Rosella | Rosellas | Crimson rosella | Eastern rosella
+2 Magpie | Magpies | Maggie | Magpi
+2+ Crow / Crows | Raven / Ravens
+2 Ibis | Bin chicken | Ibises | White ibis | Bin chook
+2 Emu | Emus | Emoo
+2 Ostrich | Ostriches | Ostrage | Ostrich bird
+2 Cassowary | Cassowaries | Casowary | Cassawary
+2 Kiwi | Kiwis | Kiwi bird
+2 Flamingo | Flamingos | Flamingoes | Flamingo bird | Flamango
+2 Swan | Swans | Black swan | Swann
+2 Goose | Geese | Gosling | Gooce
+2 Turkey | Turkeys | Turky
+2+ Pigeon / Pigeons / Pidgeon / Pidgin | Dove / Doves
+2+ Hawk / Hawks | Falcon / Falcons / Peregrine falcon | Kestrel
+2+ Vulture / Vultures / Vulcher | Condor
+2 Woodpecker | Woodpeckers | Wood pecker
+2 Hummingbird | Humming bird | Hummingbirds
+2 Robin | Robins | Robbin
+2 Sparrow | Sparrows | Sparow
+2 Kingfisher | Kingfishers | King fisher
+2 Stork | Storks
+2+ Heron / Herons | Egret / Egrets
+2+ Crane / Cranes | Brolga / Brolgas
+2 Puffin | Puffins | Puffen
+2 Peacock | Peacocks | Peahen | Peafowl | Peacok
+2 Macaw | Macaws | Mackaw
+2 Cockatiel | Cockatiels | Cockatiel bird
+2 Lyrebird | Lyre bird | Liar bird | Lyrebirds
+2 Willie wagtail | Wagtail | Willy wagtail
+2+ Noisy miner / Miner bird | Myna / Indian myna / Mynah
+2 Albatross | Albatrosses | Albatros
+2 Tawny frogmouth | Frogmouth | Tawny frog mouth
+2 Blue wren | Fairy wren | Wren | Superb fairywren | Blue wrens
+2+ Honeyeater / Honey eater | Wattlebird | Friarbird
+2+ Butcherbird / Butcher bird | Currawong / Currawongs
+2 Spoonbill | Spoonbills | Royal spoonbill
+2 Cormorant | Cormorants | Shag
+2 Tern | Terns
+2 Finch | Finches | Zebra finch | Goldfinch
+2 Canary | Canaries | Canery
+2 Starling | Starlings
+2+ Swallow / Swallows / Welcome swallow | Martin
+2 Kite | Black kite | Whistling kite | Brahminy kite
+2+ Osprey | Sea eagle / White-bellied sea eagle / Fish eagle
+2 Lovebird | Love bird | Lovebirds
+2 Dodo | Dodos
+2 Hornbill | Hornbills
+2 Quail | Quails
+2 Pheasant | Pheasants | Pheasent
+2 Bowerbird | Bower bird | Satin bowerbird
+2 Roadrunner | Road runner
+2 Blackbird | Black bird | Blackbirds
+2 Bluejay | Blue jay | Jay
+2 Cardinal | Cardinals | Red cardinal
+2 Plover | Masked lapwing | Lapwing | Spur-winged plover
+2 Rainbow bee-eater | Bee-eater | Bee eater
+2+ Turtle / Sea turtle / Turtles | Tortoise / Tortoises
+2 Octopus | Octopuses | Octopi | Octapus
+2+ Squid / Squids / Giant squid / Calamari | Cuttlefish
+3~ Echidna | Echidnas :: A beak-like snout rather than a true beak. Close enough to count.
+3 Parrotfish | Parrot fish
+3 Triceratops | Tricerotops | Triceratop
+3 Pteranodon | Pterodactyl | Pterosaur | Terodactyl
+3+ Velociraptor | Oviraptor | Beaked dinosaur / Dinosaur
+3 Beaked whale | Cuvier's beaked whale
+3 Snapping turtle | Alligator snapping turtle
+3 Shoebill | Shoebill stork
+3 Secretary bird | Secretarybird
+3+ Kea | Kaka | Kakapo
+3+ Takahe | Pukeko / Purple swamphen
+3 Jabiru | Black-necked stork
+3 Hoopoe
+3 Curlew | Bush stone-curlew | Stone curlew
+3+ Sandpiper | Godwit | Snipe
+3 Oystercatcher | Oyster catcher
+3+ Gannet | Booby / Blue-footed booby
+3 Frigatebird | Frigate bird
+3 Nightjar | Owlet-nightjar
+3+ Grebe | Coot | Moorhen
+3 Aracari
+3 Crossbill
+3+ Avocet | Stilt
+3 Rhea | Rheas
+3+ Moa | Elephant bird
+3 Archaeopteryx | Archeopteryx
+3+ Sunbird | Spinebill
+3 Pardalote | Spotted pardalote
+3+ Woodswallow | Dollarbird
+3+ Big Bird | Tweety | Woody Woodpecker | Donald Duck | Daffy Duck | Zazu | Iago | Scrooge McDuck | Pingu | Hedwig
+6 Spoon-billed sandpiper :: A tiny Asian wading bird whose bill ends in a flat spoon shape; it is critically endangered, with only a few hundred adults left.
+x Beak | Bill | Feathers | Wings | Nest | Egg | Eggs :: That's a part of a bird or what it makes. Name the creature.
+x Bat | Bats | Flying fox | Butterfly | Bee | Dragonfly | Moth :: It flies, but it has no beak.

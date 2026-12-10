@@ -1,0 +1,136 @@
+id: school-acronyms
+text: Name an acronym or abbreviation used at school, uni or in exams.
+category: misc
+flavor: Letters on a timetable, letters on a report, letters on a form. Down here the bell still rings, unheard.
+rules: Any initials or short form commonly used for a school subject, exam, test, staff role, school group or place of learning.
+---
+1 PE :: Physical Education
+1 HSC :: Higher School Certificate (NSW)
+1 ATAR :: Australian Tertiary Admission Rank
+1 NAPLAN | Naplan | Napplan | NAPLAN test :: National Assessment Program - Literacy and Numeracy
+1 VCE :: Victorian Certificate of Education
+1 STEM :: Science, Technology, Engineering and Maths
+1 SRC :: Student Representative Council
+1 TAFE | Tafe :: Technical and Further Education
+1 P&C | P and C | PandC | P n C :: Parents and Citizens Association
+1 IT :: Information Technology
+2 PDHPE :: Personal Development, Health and Physical Education
+2 HSIE :: Human Society and Its Environment
+2 PTA :: Parent Teacher Association
+2 P&F | P and F | P n F :: Parents and Friends Association
+2 QCE :: Queensland Certificate of Education
+2 WACE :: Western Australian Certificate of Education
+2 SACE :: South Australian Certificate of Education
+2 TCE :: Tasmanian Certificate of Education
+2 IB | International Baccalaureate :: International Baccalaureate
+2 ESL :: English as a Second Language
+2 EAL/D | EALD | EAL :: English as an Additional Language or Dialect
+2 ICT :: Information and Communication Technology
+2 STEAM :: Science, Technology, Engineering, Arts and Maths
+2 HASS :: Humanities and Social Sciences
+2 OSHC | OOSH | OOSHC :: Outside School Hours Care
+2 BYOD :: Bring Your Own Device
+2 CRT :: Casual Relief Teacher
+2 PD | PL :: Professional Development (or Learning)
+2 AP :: Assistant Principal, or Advanced Placement in the US
+2 DP :: Deputy Principal
+2 HT | HOD | HoD :: Head Teacher / Head of Department
+2 OC | OC class :: Opportunity Class (NSW)
+2 ICAS :: International Competitions and Assessments for Schools
+2 SAT | SATs :: The US college test, or the UK primary school tests
+2 GPA :: Grade Point Average
+2 GCSE | GCSEs :: General Certificate of Secondary Education (UK)
+2 UAC :: Universities Admissions Centre (NSW)
+2 VTAC :: Victorian Tertiary Admissions Centre
+2 QTAC :: Queensland Tertiary Admissions Centre
+2 VET :: Vocational Education and Training
+2 VCAL :: Victorian Certificate of Applied Learning
+2 LOTE :: Languages Other Than English
+2 CAPA :: Creative and Performing Arts
+2 TAS :: Technological and Applied Studies
+2 D&T | DT | D and T :: Design and Technology
+2 SLSO | SSO | LSO | ESO :: School learning or support officer
+2 TA :: Teacher's Aide or Teaching Assistant
+2 IEP | ILP :: Individual Education (or Learning) Plan
+2 NCEA :: National Certificate of Educational Achievement (NZ)
+2 GATS | GAT :: Gifted and Talented (or the Victorian General Achievement Test)
+2 K-12 | K to 12 | K12 :: Kindergarten to Year 12
+2 UNSW :: University of New South Wales
+2 UTS :: University of Technology Sydney
+2 ANU :: Australian National University
+2 RMIT :: Royal Melbourne Institute of Technology
+2 QUT :: Queensland University of Technology
+2 UWA :: University of Western Australia
+2 MIT :: Massachusetts Institute of Technology
+2 UCLA :: University of California, Los Angeles
+3 RoSA | ROSA :: Record of School Achievement (NSW)
+3 SC | School Certificate :: The old NSW School Certificate
+3 NESA :: NSW Education Standards Authority
+3 ACARA :: Australian Curriculum, Assessment and Reporting Authority
+3 VCAA :: Victorian Curriculum and Assessment Authority
+3 QCAA :: Queensland Curriculum and Assessment Authority
+3 SCSA :: School Curriculum and Standards Authority (WA)
+3 DET | DoE :: Department of Education (and Training)
+3 SBAT :: School-Based Apprenticeship or Traineeship
+3 VM | VCE VM :: VCE Vocational Major
+3 NTCET :: Northern Territory Certificate of Education and Training
+3 PDH | HPE :: Personal Development and Health / Health and Physical Education
+3 SOSE :: Studies of Society and Environment
+3 KLA :: Key Learning Area
+3 RFF :: Relief From Face-to-face teaching (NSW)
+3 DOTT :: Duties Other Than Teaching (Victoria)
+3 NIT :: Non-Instructional Time (Queensland)
+3 SAC :: School-Assessed Coursework (Victoria)
+3 PBL | PB4L :: Positive Behaviour for Learning, or Project-Based Learning
+3 SEL :: Social and Emotional Learning
+3 WWCC | WWC :: Working With Children Check
+3 PAT | PAT tests :: Progressive Achievement Tests
+3 OLNA :: Online Literacy and Numeracy Assessment (WA)
+3 ICSEA :: Index of Community Socio-Educational Advantage
+3 LBOTE :: Language Background Other Than English
+3 SEN | SENCO :: Special Educational Needs (Coordinator), UK
+3 NQT | ECT :: Newly Qualified / Early Career Teacher, UK
+3 PGCE :: Postgraduate Certificate in Education
+3 BEd | B.Ed | DipEd :: Bachelor or Diploma of Education
+3 VIT :: Victorian Institute of Teaching
+3 RTO :: Registered Training Organisation
+3 IELTS :: International English Language Testing System
+3 TOEFL :: Test of English as a Foreign Language
+3 UCAT :: University Clinical Aptitude Test
+3 GAMSAT :: Graduate Medical School Admissions Test
+3 ACT :: American College Testing, a US entrance exam
+3 PSAT :: Preliminary SAT
+3 GED :: General Educational Development, a US school-leaving test
+3 KS1 | KS2 | KS3 | KS4 :: Key Stage, UK
+3 Ofsted | OFSTED :: Office for Standards in Education, UK
+3 ELC :: Early Learning Centre
+3 HECS | HECS-HELP | HELP :: Higher Education Contribution Scheme
+3 LSE :: London School of Economics
+3 UCL :: University College London
+3 NYU :: New York University
+3 USYD | Usyd :: The University of Sydney
+3 UQ :: The University of Queensland
+3 UoM | UniMelb :: The University of Melbourne
+3 MQ | Macquarie Uni :: Macquarie University
+3 WSU | UWS :: Western Sydney University
+3 ACU :: Australian Catholic University
+3 QCS :: Queensland Core Skills test (old)
+3 TEE :: Tertiary Entrance Exam (old WA)
+3 UAI | TER | ENTER | OP :: Older university entrance ranks before the ATAR
+4 BASC :: Before and After School Care
+4 HOLA :: Head of Learning Area
+4 SIG :: Special Interest Group
+4 CBL :: Challenge-Based Learning
+4 TPA :: Teaching Performance Assessment
+4 LANTITE :: Literacy and Numeracy Test for Initial Teacher Education
+4 AITSL :: Australian Institute for Teaching and School Leadership
+4 ACER :: Australian Council for Educational Research
+4 CSU :: Charles Sturt University
+4 UNE :: University of New England
+4 JCU :: James Cook University
+4 CDU :: Charles Darwin University
+4 UTAS :: University of Tasmania
+4 MUN :: Model United Nations
+6 COLA :: Covered Outdoor Learning Area: the big shade roof over a NSW playground, where assemblies and wet-weather lunch happen.
+x LOL | BRB | OMG :: That is texting shorthand, not a school one.
+x NASA | FBI :: A real acronym, but not one from school.

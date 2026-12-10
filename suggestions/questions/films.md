@@ -1,0 +1,369 @@
+# Name a film.
+
+Question id: `films` · category: culture · source: `data/easy.json`
+
+Rules: Any feature film, old or new, live action or animated, by its title; a film series counts by its name.
+
+The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
+
+## Accepted now (336 answers)
+
+Each answer is followed by the other spellings the game takes for it, separated by " | ".
+
+### Tier 1: what most people say (15)
+
+- Titanic — Titanik | Titantic | Titannic
+- Star Wars — Star Wars: A New Hope | A New Hope | Star Wors
+- Frozen — Frozen 2 | Frozen II | Frozzen
+- Toy Story — Toy Story 2 | Toy Story 3 | Toy Story 4 | Toy Stroy
+- The Lion King — The Lion King 2019 | Lion Kng
+- Harry Potter — Harry Potter and the Philosopher's Stone | Harry Potter and the Sorcerer's Stone | Harry Poter | Harry Potter films
+- Shrek — Shrek 2 | Shreck | Shrek the Third
+- Finding Nemo — Finding Nemmo | Findng Nemo | Nemo
+- Jurassic Park — Jurrasic Park | Jurassic World | Jurasic Park
+- Home Alone — Home Alone 2 | Home Alon
+- Avatar — Avatar: The Way of Water | Avatar 2 | Avatarr
+- The Avengers — Avengers: Endgame | Endgame | Avengers Infinity War | Infinity War | Avengers Assemble
+- Jaws — Jaws 1975 | Jors
+- E.T. the Extra-Terrestrial — E.T.
+- Barbie — Barbie movie | Barbie 2023 | Barbi
+
+### Tier 2: common (67)
+
+- Moana — Moana 2 | Moanna | Moanah
+- Encanto — Encantto | Incanto
+- Coco — Coco 2017 | Koko
+- Up — Up 2009 | Pixar Up
+- Cars — Cars 2 | Cars 3 | Carz
+- Inside Out — Inside Out 2
+- The Incredibles — Incredibles 2 | The Incredables
+- Despicable Me — Despicable Me 2 | Dispicable Me | Despicible Me
+- Minions — Minions: The Rise of Gru | Minyons
+- Zootopia — Zootropolis | Zootopia 2 | Zootoppia
+- Aladdin — Alladin | Aladin | Aladdin 2019
+- Beauty and the Beast — Beuty and the Beast
+- The Little Mermaid — The Little Mermiad
+- Cinderella — Cinderela | Cinderalla
+- Snow White and the Seven Dwarfs — Snow White | Snow White and the Seven Dwarves
+- Tangled — Tangeld | Rapunzel movie
+- Mulan — Moolan | Mulan 2020
+- The Jungle Book — The Jungle Book 2016
+- Bambi — Bambie
+- Dumbo — Dumbo 2019
+- Pinocchio — Pinochio | Pinnochio
+- Peter Pan — Peter Pann
+- Lilo & Stitch — Stitch | Lilo & Stich
+- Mary Poppins — Mary Popins | Mary Poppins Returns
+- The Wizard of Oz — Wizzard of Oz
+- Grease — Grease movie | Greese
+- Ghostbusters — Ghostbusters Afterlife
+- Back to the Future — Back to the Futur
+- Indiana Jones — Raiders of the Lost Ark | Indiana Jones and the Temple of Doom | Indianna Jones
+- The Lord of the Rings — LOTR | The Fellowship of the Ring | The Return of the King | The Two Towers | Lord of the Rigns
+- Spider-Man — Spider-Man: No Way Home | Into the Spider-Verse | Spiderman Homecoming
+- Batman — Batman Begins | Batmann
+- Iron Man — Iron Man 2 | Iron Man 3
+- Pirates of the Caribbean — Pirates of the Carribean | Pirates of the Caribean | The Curse of the Black Pearl
+- The Matrix — The Matrics
+- Forrest Gump — Forest Gump | Forrest Gumpp
+- Jumanji — Jumanji: Welcome to the Jungle | Jumangi | Jumaji
+- Matilda — Matilda the Musical | Mathilda
+- Charlie and the Chocolate Factory — Willy Wonka and the Chocolate Factory | Charlie and the Choclate Factory | Willy Wonka
+- Paddington — Paddington 2 | Padington
+- Madagascar — Madagasgar | Madagascar 2
+- Kung Fu Panda — Kung Fu Panda 4
+- How to Train Your Dragon — How to Train your Dragon 2 | HTTYD
+- Ice Age — Ice Age 2
+- Monsters, Inc. — Monster Inc | Monsters University
+- Ratatouille — Ratatoullie | Ratatouile
+- WALL-E
+- Happy Feet — Happy Feat
+- Sing — Sing 2
+- The Lego Movie — The Lego Batman Movie
+- Wicked — Wicked: For Good | Wiked
+- The Greatest Showman
+- Mamma Mia! — Mama Mia
+- High School Musical — HSM | High School Musical 2
+- Top Gun — Top Gun: Maverick
+- Mission: Impossible — Mission Imposible
+- James Bond — Bond film | Skyfall | Casino Royale | Goldfinger | No Time to Die | Dr. No
+- Rocky — Rocky Balboa | Creed
+- Mrs. Doubtfire — Mrs Doubtfie
+- Night at the Museum — Night at the Musuem
+- Elf — Elf movie
+- The Grinch — How the Grinch Stole Christmas
+- The Super Mario Bros. Movie — Mario movie | Super Mario movie
+- Sonic the Hedgehog — Sonic movie | Sonic
+- Fast & Furious — The Fast and the Furious | Fast Five | Furious 7
+- Twilight — Twilight saga | New Moon
+- The Hunger Games — Catching Fire | Mockingjay
+
+### Tier 3: known to fans (230)
+
+- Pocahontas — Pocohontas | Pocahontus
+- The Sound of Music
+- The Hobbit — The Hobbit: An Unexpected Journey
+- The Dark Knight — The Dark Knight Rises
+- Superman — Superman 2025 | Man of Steel | Superman Returns
+- Black Panther — Black Panther: Wakanda Forever
+- Thor — Thor: Ragnarok
+- Captain America — Captain America: The First Avenger | Captain America Civil War
+- Guardians of the Galaxy — Guardians of the Galaxie
+- Wonder Woman
+- The Godfather
+- Wonka — Wonka 2023
+- Babe — Babe Pig in the City
+- Finding Dory — Finding Dorie
+- The Secret Life of Pets
+- Trolls — Trolls World Tour
+- Megamind
+- Boss Baby
+- Hairspray
+- The Terminator — Terminator 2
+- Alien — Aliens | Allien
+- Gremlins — Gremlin
+- The Goonies
+- Ferris Bueller's Day Off — Ferris Bueller
+- The Breakfast Club
+- Dirty Dancing — Dirty Dancin
+- The Polar Express
+- Love Actually — Love Actualy
+- The Santa Clause
+- The Nightmare Before Christmas
+- Hocus Pocus — Hocus Pokus
+- Casper — Casper the Friendly Ghost
+- Beetlejuice — Betelgeuse
+- Edward Scissorhands — Edward Sissorhands
+- Coraline — Coralline | Caroline movie
+- Spirited Away — Spirted Away
+- My Neighbor Totoro — My Neighbour Totoro | Totoro
+- Howl's Moving Castle
+- Kiki's Delivery Service
+- Ponyo — Ponyo on the Cliff by the Sea
+- Pokémon: Detective Pikachu — Detective Pikachu | Pokemon movie
+- Space Jam — Space Jam: A New Legacy
+- Who Framed Roger Rabbit — Roger Rabbit | Who Framed Roger Rabit
+- The Truman Show
+- Gladiator — Gladiator II
+- Braveheart
+- Brave — Brave Pixar
+- Luca — Luca Pixar
+- Turning Red — Turning Red Pixar
+- Elemental — Elemental Pixar
+- Soul — Soul Pixar
+- Onward — Onward Pixar
+- A Bug's Life
+- Big Hero 6 — Big Hero Six
+- Wreck-It Ralph — Ralph Breaks the Internet
+- Bolt — Bolt Disney
+- Wish — Wish Disney
+- Raya and the Last Dragon — Raya
+- Hercules — Hercules Disney | Hurcules
+- Tarzan — Tarzan Disney
+- 101 Dalmatians — One Hundred and One Dalmatians | 101 Dalmations | Cruella
+- Lady and the Tramp
+- The Aristocats
+- Robin Hood — Robin Hood Disney
+- The Princess and the Frog
+- Sleeping Beauty — Sleeping Beuty | Maleficent
+- Fantasia — Fantasia 2000
+- Oliver! — Oliver Twist
+- Annie — Annie 1982
+- Chicken Run — Chicken Run: Dawn of the Nugget
+- Wallace & Gromit — The Curse of the Were-Rabbit | A Grand Day Out
+- Shaun the Sheep Movie — Shaun the Sheep
+- Fantastic Mr. Fox
+- The BFG — The Big Friendly Giant
+- The Witches
+- James and the Giant Peach — James and the Giant Peech
+- Stuart Little — Stewart Little
+- Free Willy — Free Willie
+- Beethoven — Beethoven movie
+- Marley & Me
+- A Dog's Purpose
+- Hachi: A Dog's Tale — Hachi | Hachiko
+- Red Dog — Red Dog Australian
+- Storm Boy
+- Crocodile Dundee — Croc Dundee | Crocodile Dundy
+- Mad Max — Mad Max: Fury Road | Fury Road | Furiosa
+- The Castle — Castle Australian | The Castle 1997
+- Muriel's Wedding
+- Strictly Ballroom
+- Elvis — Elvis 2022
+- Oppenheimer — Openheimer | Oppenhiemer
+- Dune — Dune: Part Two
+- Interstellar — Interstellar movie
+- Inception — Incepshun | Incepton
+- The Martian
+- Gravity — Gravity 2013
+- Apollo 13 — Apollo Thirteen
+- Independence Day — ID4
+- Armageddon — Armagedon
+- The Day After Tomorrow
+- Twister — Twisters
+- Ghost — Ghost 1990
+- The Notebook
+- Notting Hill
+- Bridget Jones's Diary — Bridget Jones
+- Legally Blonde — Legaly Blonde
+- Mean Girls — Mean Girl
+- Clueless — Clueless 1995
+- The Princess Diaries
+- Freaky Friday — Freakier Friday
+- The Parent Trap
+- 13 Going on 30 — Thirteen Going on Thirty
+- The Devil Wears Prada
+- Pitch Perfect — Pitch Perfect 2
+- School of Rock
+- Dead Poets Society
+- Hook — Hook 1991
+- The Sandlot
+- Cool Runnings — Cool Running
+- Remember the Titans — Rememeber the Titans
+- The Karate Kid
+- Kung Fu Hustle
+- Rush Hour — Rush Hour 2
+- The Mask — Mask Jim Carrey
+- Ace Ventura — Ace Ventura: Pet Detective
+- Liar Liar — Liar Liar 1997
+- Dumb and Dumber
+- The Shawshank Redemption — Shawshank
+- Saving Private Ryan — Saving Private Rian
+- Jojo Rabbit
+- The Sixth Sense
+- Breakfast at Tiffany's
+- It's a Wonderful Life
+- King Kong — King Kong 2005
+- Godzilla — Godzilla Minus One | Godzila
+- Planet of the Apes — Rise of the Planet of the Apes
+- Men in Black — MIB
+- Transformers — Transformer | Bumblebee
+- Divergent — Divergant
+- The Maze Runner
+- Percy Jackson & the Olympians: The Lightning Thief — Percy Jackson | The Lightning Thief
+- The Chronicles of Narnia — Narnia | The Lion, the Witch and the Wardrobe | Lion Witch and the Wardrobe
+- Fantastic Beasts — Fantastic Beasts and Where to Find Them
+- Willow — Willow 1988
+- The Princess Bride
+- The NeverEnding Story
+- Labyrinth — Labrynth | Labarynth
+- The Dark Crystal
+- Honey, I Shrunk the Kids
+- Flubber — Flubber 1997
+- Holes — Holes 2003
+- Bridge to Terabithia — Bridge to Terebithia
+- Wonder — Wonder 2017
+- Hugo — Hugo 2011
+- The Iron Giant
+- Anastasia — Anastasia 1997
+- The Land Before Time
+- An American Tail
+- The Prince of Egypt
+- Spirit: Stallion of the Cimarron — Spirit
+- Rango — Rango 2011
+- Hotel Transylvania — Hotel Transilvania
+- Cloudy with a Chance of Meatballs
+- The Croods
+- Rio — Rio 2
+- Puss in Boots — Puss in Boots: The Last Wish
+- The Bad Guys
+- The Wild Robot
+- Flow — Flow 2024
+- Ballerina — Leap!
+- Ferdinand — Ferdinand the Bull
+- Smallfoot
+- Abominable — Abominable 2019
+- The Mitchells vs. the Machines
+- Klaus — Klaus 2019
+- Nimona — Nimona 2023
+- Amélie
+- Life of Pi — Life of Pie
+- Slumdog Millionaire
+- The King's Speech
+- Parasite — Parasite 2019
+- Everything Everywhere All at Once — Everything Everywhere
+- La La Land
+- The Social Network
+- Moneyball
+- The Blind Side
+- Hidden Figures — Hidden Figure
+- Little Women — Little Women 2019
+- Pride & Prejudice
+- Emma — Emma 2020
+- Jane Eyre — Jane Air
+- A Christmas Carol — The Muppet Christmas Carol | Scrooge
+- The Muppets — The Muppet Movie
+- Charlotte's Web
+- Peter Rabbit — Peter Rabbit 2
+- Garfield — The Garfield Movie
+- Scooby-Doo — Scooby-Doo movie
+- Alvin and the Chipmunks
+- The Smurfs
+- Dr. Dolittle — Dr Doolittle
+- Cheaper by the Dozen
+- Diary of a Wimpy Kid — Wimpy Kid
+- Spy Kids
+- Paul Blart: Mall Cop — Mall Cop
+- Big — Big 1988
+- Cast Away
+- Sully — Sully 2016
+- Catch Me If You Can
+- The Terminal
+- The Green Mile
+- Groundhog Day
+- A League of Their Own
+- Eddie the Eagle
+- Ford v Ferrari — Ford vs Ferrari | Le Mans '66
+- Rush — Rush 2013
+- F1 — F1 The Movie | F1 2025
+- Gran Turismo — Gran Turismo movie
+- Happy Gilmore — Happy Gilmour
+- The Mighty Ducks
+- Air Bud
+- Bend It Like Beckham — Bend it like Beckam
+- Nacho Libre — Nacho Libre 2006
+- Napoleon Dynamite — Napolean Dynamite
+- Zoolander — Zoolander 2001
+- Miracle on 34th Street — Miracle on Thirty-Fourth Street
+- Jingle All the Way
+- Arthur Christmas — Arthur Xmas
+- The Holiday — Holiday 2006
+- Die Hard
+- The Simpsons Movie — The Simpsons film
+
+### Tier 4: obscure (22)
+
+- Psycho — Psyco
+- Casablanca
+- Gone with the Wind
+- Citizen Kane — Citizen Cane
+- Singin' in the Rain — Singing in the Rain
+- Roman Holiday — Roman Holiday 1953
+- Lawrence of Arabia — Laurence of Arabia
+- Ben-Hur
+- Vertigo — Virtigo
+- Rear Window
+- North by Northwest
+- Some Like It Hot
+- Close Encounters of the Third Kind — Close Encounters
+- 2001: A Space Odyssey — A Space Odyssey
+- Tootsie — Toostie
+- Rain Man
+- Jerry Maguire — Jerry McGuire
+- Field of Dreams — Feild of Dreams
+- Hoosiers — Hoosier
+- Rudy — Rudy 1993
+- Chariots of Fire
+- White Christmas — White Xmas
+
+### Tier 6: rare jackpots (2)
+
+- The Great Train Robbery — Great Train Robbery 1903
+- Le Voyage dans la Lune — A Trip to the Moon
+
+## Refused on purpose (2)
+
+These are refused with the reason shown. If one of them is in fact a right answer, say so.
+
+- Netflix | Disney | Pixar | Marvel | DreamWorks — "That's a studio or streaming service, not a film."
+- Bluey | Friends | Stranger Things | Neighbours — "That's a TV show, not a film."

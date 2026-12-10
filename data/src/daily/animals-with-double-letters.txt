@@ -1,0 +1,182 @@
+id: animals-with-double-letters
+text: Name an animal whose name has a double letter in it.
+category: language
+flavor: Two of the same, side by side, like a pair of eyes in the dark water. Count the letters carefully.
+rules: Any real animal whose everyday name has the same letter twice in a row somewhere, like the ee in sheep or the bb in rabbit.
+---
+1 Rabbit | Rabbits | Rabbitt
+1 Kitten | Kittens
+1 Puppy | Puppies | Puppys
+1 Sheep | Sheeps
+1 Bee | Bees | Bumblebee | Bumble bee | Honeybee | Honey bee
+1 Kangaroo | Kangaroos | Kangeroo | Roo
+1 Giraffe | Giraffes | Girraffe | Giraff
+1 Kookaburra | Kookaburras | Kookabura | Kookaberra
+1 Parrot | Parrots | Parott
+1 Hippopotamus | Hippo | Hippos | Hippopotamous | Hippopotamuses | Pygmy hippo
+2 Goose | Geese | Gooses
+2 Eel | Eels | Electric eel
+2 Bull | Bulls | Bullock | Bullocks
+2 Gorilla | Gorillas | Gorrilla
+2 Raccoon | Racoon | Raccoons | Rackoon
+2 Moose | Mooses
+2 Cheetah | Cheetahs | Cheeta
+2 Buffalo | Buffaloes | Water buffalo | Bufalo
+2 Squirrel | Squirrels | Squirell | Squirrell
+2 Ferret | Ferrets | Ferrit
+2 Otter | Otters | Sea otter | River otter
+2 Wallaby | Wallabies | Walaby
+2 Cockatoo | Cockatoos | Cocatoo | Cockatoo bird
+2 Possum | Possums | Opossum | Oppossum | Opposum
+2 Llama | Llamas
+2 Gazelle | Gazelles | Gazell
+2 Seagull | Seagulls | Gull | Gulls
+2 Deer | Reindeer | Rain deer | Deers
+2 Bunny | Bunnies | Bunny rabbit
+2 Kitty | Kitty cat | Kitties | Pussycat | Puss
+2 Doggy | Doggo | Doggie | Puppy dog
+2 Poodle | Poodles | Labradoodle | Cavoodle | Spoodle | Groodle | Cockapoo | Schnoodle
+2 Terrier | Terriers | Bull terrier | Jack Russell | Jack Russell terrier | Staffordshire bull terrier
+2 Bulldog | Bulldogs | French bulldog | Bull dog
+2 Collie | Border collie | Rough collie | Bearded collie
+2 Rottweiler | Rottie | Rotweiler | Rottwiler
+2 Rooster | Roosters | Roostor
+2 Cattle | Cattle dog | Australian cattle dog | Blue heeler | Heeler
+2 Jellyfish | Jelly fish | Box jellyfish | Jellyfishes
+2 Butterfly | Butterflies | Butterflys
+2 Caterpillar | Caterpillars | Catapillar | Caterpiller
+2 Grasshopper | Grasshoppers | Grass hopper
+2 Quokka | Quokkas | Quoka
+2 Quoll | Quolls | Spotted-tailed quoll
+2 Chimpanzee | Chimpanzees | Chimpanzy
+2 Baboon | Baboons | Babboon
+2 Alligator | Alligators | Aligator
+2 Rattlesnake | Rattlesnakes | Rattle snake
+2 Puffin | Puffins | Pufin
+2 Albatross | Albatrosses | Albatros
+2 Sparrow | Sparrows | Sparow
+2 Swallow | Swallows | Swalow
+2 Woodpecker | Woodpeckers | Wood pecker
+2 Cuckoo | Cuckoos | Cukoo
+2 Lorikeet | Rainbow lorikeet | Lorikeets
+2 Rosella | Rosellas | Crimson rosella | Eastern rosella
+2 Hammerhead shark | Hammerhead | Hammer head
+2 Killer whale | Killer whales
+2 Armadillo | Armadillos | Armadilo
+2 Aardvark | Aardvarks | Ardvark
+2 Mongoose | Mongooses | Mongeese
+2 Meerkat | Meerkats | Meercat | Meer kat
+2 Wildebeest | Wildebeests | Wilderbeest
+2 Grizzly bear | Grizzly | Grizzlies
+2 Tyrannosaurus | Tyrannosaurus rex
+2 Woolly mammoth | Mammoth | Wooly mammoth | Mammoths
+3 Mussel | Mussels
+3 Scallop | Scallops
+3 Cuttlefish | Cuttle fish
+3 Krill
+3 Snapper | Red snapper | Snappers
+3 Barramundi | Barra | Baramundi
+3 Murray cod | Murray Cod fish
+3 Pufferfish | Puffer fish | Puffer
+3 Barracuda | Barracudas | Baracuda
+3 Haddock
+3 Herring | Herrings
+3 Mullet | Mullets
+3 Bass | Sea bass | Largemouth bass
+3 Guppy | Guppies
+3 Minnow | Minnows
+3 Trevally | Giant trevally
+3 Mulloway
+3 Wrasse
+3 Manatee | Manatees
+3 Gibbon | Gibbons
+3 Mandrill | Mandrills
+3 Chinchilla | Chinchillas | Chinchila
+3 Cassowary | Cassowaries | Casowary
+3 Goanna | Goannas
+3 Frilled lizard | Frill-necked lizard | Frillneck
+3 Wallaroo | Wallaroos
+3 Bandicoot | Bandicoots
+3 Potoroo | Potoroos
+3 Bettong | Bettongs
+3 Dunnart | Dunnarts
+3 Tree kangaroo | Tree kangaroos
+3 Tree frog | Green tree frog | Red-eyed tree frog
+3 Bellbird | Bell miner | Bellbirds
+3 Currawong | Pied currawong | Currawongs
+3 Willie wagtail | Willy wagtail | Willie Wagtail bird
+3 Peewee | Peewit | Pee-wee
+3 Spoonbill | Royal spoonbill
+3 Boobook | Boobook owl | Southern boobook
+3 Bee-eater | Rainbow bee-eater | Bee eater
+3 Hummingbird | Hummingbirds | Humming bird
+3 Roadrunner | Road runner | Roadrunners
+3 Chickadee | Chickadees
+3 Bullfinch | Chaffinch | Greenfinch
+3 Woodpigeon | Wood pigeon
+3 Collared dove | Collared doves
+3 Mallard | Mallard duck | Mallards
+3 Coot | Coots | Eurasian coot
+3 Moorhen | Moorhens | Dusky moorhen
+3 Bittern | Australasian bittern | Bitterns
+3 Gannet | Gannets | Australasian gannet
+3 Buzzard | Buzzards
+3 Harrier | Swamp harrier | Marsh harrier
+3 Parakeet | Parakeets | Paraqueet
+3 Rook | Rooks
+3 Millipede | Millipedes | Milipede
+3 Leech | Leeches
+3 Daddy longlegs | Daddy long legs
+3 Funnel-web spider | Funnel-web | Funnel web | Sydney funnel-web
+3 Bluebottle | Bluebottles | Blue bottle
+3 Yabby | Yabbies | Yabbie
+3 Marron
+3 Copperhead | Copperhead snake
+3 Cottonmouth | Cottonmouth snake
+3 Puff adder | Puff adders
+3 Boomslang
+3 Mastiff | Bullmastiff | English mastiff
+3 Whippet | Whippets
+3 Setter | Irish setter | English setter
+3 Basset hound | Basset | Bassett hound
+3 Bloodhound | Bloodhounds | Blood hound
+3 Pit bull | Pitbull | Pit bull terrier
+3 Staffy | Staffie | Staffies | Staffordshire terrier
+3 Sheepdog | Old English sheepdog | Shetland sheepdog | Sheep dog
+3 Papillon | Papillons
+3 Tabby | Tabby cat | Tabbies
+3 Ragdoll | Ragdoll cat | Rag doll cat
+3 Abyssinian | Abyssinian cat
+3 Russian blue | Russian Blue cat
+3 Maine coon | Maine Coon cat | Main coon
+3 Moggy | Moggie
+3 Mutt | Mutts
+3 Filly | Fillies
+3 Stallion | Stallions | Stalion
+3 Billy goat | Billygoat | Nanny goat | Nannygoat
+3 Steer | Steers
+3 Piggy | Piggies | Piggy wiggy
+3 Woolly monkey
+4 Gallinule | Purple gallinule
+4 Dotterel | Dotterels
+4 Whippoorwill | Whip-poor-will
+4 Dunnock | Hedge sparrow
+4 Hinny | Hinnies
+4 Jenny | Jenny donkey | Jennet
+4 Hoggett | Hogget
+4 Tommy ruff | Australian herring
+4 Cobbler | Cobbler fish
+4 Woodcock | Woodcocks
+4 Bullfrog | Bull frog | American bullfrog
+4 Pygmy possum | Mountain pygmy possum
+4 Leadbeater's possum
+4 Hartebeest
+4 Kittiwake | Kittiwakes
+4 Puffbird
+4 Shoebill
+4 Goosander
+3 Hoopoe | Hoopoes
+6 Addax :: The addax is a pale antelope of the Sahara with long spiral horns. It can go for months without drinking, getting water from plants.
+x Cat | Dog | Horse | Lion :: No twin letters there. Try a kitten or a puppy instead.
+x Monkey | Elephant | Penguin :: Not a single double letter in that name.
+x Wombat | Koala | Emu | Platypus :: Lovely Aussie animal, but no letter appears twice in a row.

@@ -1,0 +1,95 @@
+id: things-that-dig
+text: Name something that digs.
+category: nature
+flavor: Something under the sand is digging towards you. It has been digging for a very long time.
+rules: Any animal, machine, tool or person known for digging holes, burrows, tunnels or nests in the ground.
+---
+1 Dog | Dogs | Puppy | Doggo | Dogg
+1 Wombat | Wombats | Wombatt | Wambat
+1 Mole | Moles | Mol
+1 Rabbit | Rabbits | Bunny | Rabbitt | Rabit
+1 Excavator | Digger | Excavater | Escavator | Exkavator
+1+ Spade / Spades | Shovel / Shovels / Shovle / Shovell
+1 Echidna | Echidnas | Echnida | Ekidna | Echidner
+1 Worm | Worms | Earthworm | Earthworms | Wurm
+1 Ant | Ants | Ant colony | Antz
+1 Meerkat | Meerkats | Meerkatt | Mearkat
+2 Badger | Badgers | Honey badger | Bager
+2 Aardvark | Aardvarks | Ardvark | Aardvak
+2 Armadillo | Armadillos | Armadilo | Armerdillo
+2 Bilby | Bilbies | Bilbys | Bilbee
+2 Bandicoot | Bandicoots | Bandicot
+2 Prairie dog | Prairie dogs | Prairie dawg | Prarie dog
+2 Gopher | Gophers | Gofer
+2 Groundhog | Woodchuck | Groundhogs | Ground hog
+2 Fox | Foxes | Red fox | Fennec fox
+2 Crab | Crabs | Soldier crab | Ghost crab | Sand crab | Fiddler crab
+2 Platypus | Platypuses | Platipus
+2+ Turtle / Sea turtle / Turtles / Turtle laying eggs | Tortoise / Tortoises
+2+ Pig / Pigs / Wild pig / Feral pig | Boar | Warthog
+2 Chicken | Chickens | Chook | Chooks | Hen | Hens
+2 Bulldozer | Dozer | Bull dozer | Buldozer
+2+ Backhoe / Backhoe loader | Bobcat / Skid steer | Front-end loader
+2 Trowel | Garden trowel | Hand trowel | Trowl
+2+ Pickaxe / Pick / Pick axe / Pick-axe | Mattock
+2+ Hoe / Garden hoe | Rake | Garden fork / Pitchfork
+2 Tunnel boring machine | TBM | Tunnel borer | Boring machine
+2+ Drill / Drilling rig / Oil rig | Auger / Post hole digger
+2 Gardener | Gardeners | Landscaper
+2 Miner | Miners | Coal miner | Gold miner | Prospector
+2+ Archaeologist / Archaeologists / Archeologist | Palaeontologist / Paleontologist / Fossil hunter
+2 Kids at the beach | Children | Kids | Child building a sandcastle | Toddler
+2+ Pirates / Pirate | Treasure hunter
+2+ Dung beetle / Dung beetles | Beetle / Beetles
+2+ Trapdoor spider | Funnel-web spider / Funnel web | Spider / Spiders | Tarantula
+2+ Mole cricket | Cricket / Crickets
+2 Cicada | Cicada nymph | Cicadas
+2 Naked mole-rat | Naked mole rat | Mole rat | Mole-rat
+2+ Lyrebird / Lyre bird | Brush turkey / Scrub turkey | Malleefowl / Mallee fowl
+2+ Squirrel / Squirrels | Chipmunk / Chipmunks
+2+ Hamster / Hamsters | Gerbil / Gerbils | Guinea pig
+2+ Vole / Voles | Mouse / Mice | Rat / Rats
+2+ Puffin / Puffins | Burrowing owl | Penguin / Little penguin / Fairy penguin
+2+ Crocodile / Crocodiles / Croc | Alligator
+2+ Lizard / Lizards | Goanna / Monitor lizard | Skink | Bearded dragon
+2 Snake | Snakes
+2+ Frog / Frogs / Burrowing frog | Toad / Spadefoot toad / Cane toad
+2 Wasp | Wasps | Digger wasp | Mud wasp
+2 Bee | Bees | Mining bee | Ground bee
+2 Termite | Termites | White ants
+2 Ant lion | Antlion | Doodlebug
+2+ Octopus / Octopuses | Stingray / Rays
+2 Bear | Bears | Grizzly bear | Polar bear | Brown bear
+2+ Coyote | Dingo / Dingoes | Wolf / Wolves | Jackal | Hyena
+2 Elephant | Elephants
+2 Pangolin | Pangolins
+2 Tasmanian devil | Tassie devil | Devil
+2 Numbat | Numbats
+2+ Kangaroo rat | Hopping mouse
+2+ Clam / Clams / Razor clam | Pipi / Pipis
+3 Gravedigger | Grave digger
+3+ Construction worker / Builder / Road worker | Tradie | Plumber
+3 Metal detectorist | Detectorist
+3 Dredge | Dredger | Dredging ship
+3 Trencher | Ditch digger | Trenching machine
+3+ Plough / Plow | Tractor | Rotary hoe / Rotavator
+3+ Bucket-wheel excavator | Dragline
+3 Mars rover | Rover | Curiosity rover | Moon rover
+3+ Hand / Hands / Fingers / Fingernails | Claws | Paws
+3+ Spoon / Teaspoon | Ice cream scoop / Scoop
+3 Stick | Sticks
+3+ Toy digger / Tonka truck | Sandpit toys / Bucket and spade
+3+ Cockatoo | Galah | Corella
+3+ Kookaburra | Kingfisher | Bee-eater / Rainbow bee-eater | Pardalote
+3 Sand martin | Bank swallow
+3 Aye-aye | Aye aye
+3 Sea urchin | Urchins
+3+ Lugworm | Bloodworm | Beachworm / Beach worm
+3+ Yabby / Yabbies / Crayfish / Burrowing crayfish | Ghost shrimp / Nippers / Shrimp
+3+ Mudskipper | Goby | Jawfish | Garden eel
+3 Desert tortoise | Gopher tortoise
+3+ Kowari | Mulgara
+3 Cat | Cats | Kitten
+3 Horse | Horses | Pawing horse
+6 Marsupial mole | Itjaritjari | Kakarratul :: A blind, golden Australian desert marsupial that swims through sand and leaves no tunnel behind, as the sand falls in after it.
+x Hole | Holes | Tunnel | Burrow | Dirt | Soil | Sand | Ground :: That's what gets dug. Name the digger.

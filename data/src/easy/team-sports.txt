@@ -1,0 +1,83 @@
+id: team-sports
+text: Name a sport played in teams.
+category: sport
+flavor: Down here nobody dives alone. You pass, you call, you watch each other's backs in the dark.
+rules: Any sport where players compete together as a team or crew, including relays, pairs and rowing crews.
+---
+1 Soccer | Football | Futbol | Socer | Socca | Footy soccer | Association football
+1 Netball | Net ball | Netbal
+1 Basketball | Basket ball | Baskteball | Bball | Basketbal
+1 Cricket | Crickit | Criket
+1 Rugby league | League | NRL | Rugby League | Rugbi league | Footy league
+1 Rugby union | Union | Rugby | Rugby Union | Rugbi | Rugger
+1 AFL | Australian rules football | Aussie rules | Australian football | Footy | Aussie Rules football | Australian rules
+1 Hockey | Field hockey | Hocky | Hockey field
+1 Volleyball | Volley ball | Volleybal | Volly ball
+1 Baseball | Base ball | Basebal
+2 Ice hockey | Ice-hockey | Hockey on ice | Ice hocky
+2 Water polo | Waterpolo | Water-polo
+2 American football | Gridiron | NFL | American footy
+2 Softball | Soft ball | Softbal
+2 Touch football | Touch | Touch footy | Oztag | Tag rugby | Touch rugby
+2 Rugby sevens | Sevens | 7s rugby | Rugby 7s
+2 Beach volleyball | Beach volley ball
+2 Handball | Team handball | Hand ball
+2 Futsal | Indoor soccer | Futsall
+2 Indoor cricket | Indoor Cricket
+3 Lacrosse | Lacross | La crosse
+3 Polo | Horse polo
+2 Rowing | Rowing eights | Crew | Sculling | Rowing crew | Rowing team
+3 Dragon boat racing | Dragon boating | Dragon boat | Dragonboat
+2 Tee-ball | T-ball | Teeball | Tee ball
+2 Relay | Relay race | Relays | Swimming relay | 4 x 100 relay
+3 Gaelic football | Gaelic footy | Gaelic
+3 Hurling | Hurley
+2 Dodgeball | Dodge ball | Dodgeball game
+3 Korfball | Korf ball
+2 Ultimate frisbee | Ultimate | Frisbee | Ultimate Frisbee
+2 Sailing | Yacht racing | Yachting | Sailing crew
+2 Synchronised swimming | Artistic swimming | Synchronized swimming | Synchro
+2 Tug of war | Tug-of-war | Tug o war
+3 Bobsleigh | Bobsled | Bob sleigh | Bobsledding
+3 Curling | Curlling
+2 Cheerleading | Cheer | Cheerleader
+3 Paintball | Paint ball
+3 Laser tag | Lazer tag | Laser skirmish
+3 Rugby wheelchair | Wheelchair rugby
+3 Wheelchair basketball | Wheelchair basket ball
+3 Esports | E-sports | Electronic sports | Competitive gaming
+3 Team cycling | Team pursuit | Cycling team | Team time trial
+2 Bowls | Lawn bowls | Pairs bowls | Fours bowls
+3 Rounders | Rounder
+3 Newcomb ball | Newcombe | Newcomb | Newcombe ball
+3 Kabaddi | Kabadi
+3 Roller derby | Rollerderby
+3 Floorball | Floor ball | Unihockey
+3 Underwater hockey | Octopush
+3 Canoe polo | Kayak polo
+3 Quidditch | Quadball
+3 Sepak takraw | Takraw | Kick volleyball
+3 Bandy | Bandy hockey
+3 Goalball | Goal ball
+3 Sitting volleyball | Sitting volley ball
+3 Ringette
+3 Tchoukball | Tchouk ball
+3 Shinty | Camanachd
+3 Camogie
+3 Fistball | Faustball
+3 Rugby league nines | Nines | Rugby 9s
+3 Team sailing | America's Cup | Americas Cup
+6 Bossaball | Bosaball :: Invented in Spain in 2004 by a Belgian, it is volleyball played on an inflatable court with a trampoline on each side.
+3 Synchronised diving | Synchro diving | Synchronized diving
+3 Netball fast5 | Fast5 | Fast 5 netball
+3 Baseball5 | Baseball 5
+3 Ringball | Ring ball
+3~ Doubles tennis | Tennis doubles | Tennis | Doubles :: Only two to a side, but a doubles pair is still a team, so the deep lets it pass.
+3~ Badminton | Doubles badminton | Badmington :: Played in pairs at doubles, so it squeaks in as a team sport.
+3~ Beach cricket | Backyard cricket :: Not an official sport, but you can't play it alone, so it counts.
+3~ Swimming | Swim | Swiming :: Mostly solo, but relay teams make it count.
+3~ Athletics | Track and field | Running :: Mostly solo, but relay teams make it count.
+3~ Cycling | Road cycling | Tour de France | Bike racing :: Road racers ride in sponsored teams, so the deep lets it pass.
+3~ Golf | Ryder Cup :: Mostly solo, but team events like the Ryder Cup make it count.
+x Boxing | Weightlifting | Skateboarding :: That one is done on your own, not as a team.
+x Sport | Team | Ball :: The deep wants the name of a sport.
