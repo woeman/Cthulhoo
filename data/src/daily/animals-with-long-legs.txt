@@ -4,56 +4,56 @@ category: nature
 flavor: Something stalks the shallows on thin, jointed legs, so still it could be driftwood. Until it moves.
 rules: Any animal known for long legs compared with its body, by its common name.
 ---
-1 Giraffe | Giraffes | Girafe | Giraff | Jiraffe
-1 Flamingo | Flamingos | Flamingoes | Flamingo bird | Flamango
+1 Giraffe | Giraffes | Girafe | Giraff | Jiraffe | Reticulated giraffe | Masai giraffe | Camelopard
+1 Flamingo | Flamingos | Flamingoes | Flamingo bird | Flamango | Greater flamingo | Pink flamingo | Lesser flamingo
 1 Ostrich | Ostriches | Ostritch | Ostrich bird
 1 Emu | Emus | Emoo
-1 Heron | Herons | Grey heron | White-faced heron
+1 Heron | Herons | Grey heron | White-faced heron | Great blue heron | Purple heron | Goliath heron
 1+ Spider / Spiders | Daddy long legs / Daddy longlegs / Daddy-long-legs / Cellar spider
-1 Horse | Horses | Racehorse | Thoroughbred | Foal
-1 Kangaroo | Kangaroos | Roo | Roos | Red kangaroo | Kangaru
-1 Stork | Storks | White stork
-1+ Crane / Cranes / Sarus crane / Whooping crane / Crowned crane / Demoiselle crane | Brolga / Brolgas
+1 Horse | Horses | Racehorse | Thoroughbred | Foal | Clydesdale | Stallion | Colt | Arabian horse | Shire horse
+1 Kangaroo | Kangaroos | Roo | Roos | Red kangaroo | Kangaru | Eastern grey kangaroo | Western grey kangaroo | Grey kangaroo
+1 Stork | Storks | White stork | Black stork | Wood stork
+1+ Crane / Cranes / Sarus crane / Whooping crane / Crowned crane / Demoiselle crane / Grey crane / Siberian crane / Red-crowned crane / Sandhill crane / Japanese crane | Brolga / Brolgas
 2 Camel | Camels | Dromedary | Bactrian camel | Camal
-2 Deer | Deers | Red deer | Fallow deer | Fawn
-2+ Moose | Elk
+2 Deer | Deers | Red deer | Fallow deer | Fawn | Roe deer | White-tailed deer | Mule deer | Sika deer | Chital | Rusa deer | Sambar
+2+ Moose | Elk / Wapiti
 2+ Greyhound / Greyhounds / Grey hound | Whippet | Borzoi | Saluki | Afghan hound | Great Dane | Irish wolfhound
 2 Cheetah | Cheetahs | Cheeta
 2+ Antelope / Antelopes | Gazelle / Gazelles / Thomson's gazelle | Impala | Springbok
 2+ Llama / Llamas / Lama | Alpaca / Alpacas
-2 Stick insect | Stick insects | Phasmid | Walking stick
+2 Stick insect | Stick insects | Phasmid | Walking stick | Walking stick insect | Giant stick insect
 2+ Grasshopper / Grasshoppers | Locust | Cricket | Katydid
 2 Crane fly | Craneflies | Crane flies | Mosquito hawk
 2 Harvestman | Harvestmen | Harvest spider
 2 Spider crab | Japanese spider crab | Giant spider crab
-2 Egret | Egrets | Great egret | Cattle egret
-2 Ibis | Ibises | Bin chicken
+2 Egret | Egrets | Great egret | Cattle egret | Little egret | Snowy egret | Intermediate egret
+2 Ibis | Ibises | Bin chicken | Australian white ibis | Scarlet ibis | Sacred ibis | Straw-necked ibis
 2 Cassowary | Cassowaries | Casowary
-2 Rhea | Rheas | Nandu
+2 Rhea | Rheas | Nandu | Greater rhea | Darwin's rhea
 2 Secretary bird | Secretarybird
-2 Stilt | Stilts | Black-winged stilt | Banded stilt | Pied stilt
-2 Avocet | Avocets | Red-necked avocet
+2 Stilt | Stilts | Black-winged stilt | Banded stilt | Pied stilt | Black-necked stilt
+2 Avocet | Avocets | Red-necked avocet | Pied avocet
 2 Jabiru | Black-necked stork
-2 Spoonbill | Spoonbills | Royal spoonbill
+2 Spoonbill | Spoonbills | Royal spoonbill | Roseate spoonbill | Yellow-billed spoonbill
 2 Maned wolf | Maned wolves
 2 Okapi | Okapis
 2 Serval | Servals | Serval cat
-2+ Hare / Hares | Jackrabbit / Jack rabbit
-2 Wallaby | Wallabies
-2+ Huntsman spider / Huntsman | Tarantula
-2 Praying mantis | Mantis
+2+ Hare / Hares / Brown hare / European hare / Mountain hare | Jackrabbit / Jack rabbit
+2 Wallaby | Wallabies | Red-necked wallaby | Agile wallaby
+2+ Huntsman spider / Huntsman | Tarantula / Goliath birdeater
+2 Praying mantis | Mantis | Orchid mantis
 2 Gerenuk | Giraffe gazelle
 2+ Kudu / Greater kudu | Eland | Oryx / Gemsbok | Hartebeest | Wildebeest / Gnu
-2 Zebra | Zebras
+2 Zebra | Zebras | Grevy's zebra | Plains zebra
 3+ Sandpiper / Sandpipers | Curlew | Godwit | Whimbrel
 3 Lapwing | Plover | Masked lapwing
 3+ Bittern | Night heron
-3 Jacana | Lotusbird | Lily trotter | Comb-crested jacana
+3 Jacana | Lotusbird | Lily trotter | Comb-crested jacana | Wattled jacana
 3 Shoebill | Shoebill stork | Whale-headed stork
 3+ Marabou / Marabou stork | Adjutant stork | Saddle-billed stork
 3 Hammerkop | Hamerkop
-3 Seriema | Red-legged seriema
-3 Bustard | Australian bustard | Kori bustard | Great bustard | Plains turkey
+3 Seriema | Red-legged seriema | Cariama
+3 Bustard | Australian bustard | Kori bustard | Great bustard | Plains turkey | Great Indian bustard
 3 Roadrunner | Greater roadrunner
 3 Water strider | Pond skater | Water skater
 3 Golden orb weaver | Orb weaver | Orb-weaving spider
@@ -67,5 +67,22 @@ rules: Any animal known for long legs compared with its body, by its common name
 3 Ghost crab | Ghost crabs
 6 Sea spider | Sea spiders | Pycnogonid :: Not true spiders: these ocean creatures have legs so long and bodies so thin that some of their gut and organs reach down inside their legs.
 6 Dibatag | Clarke's gazelle :: A slender gazelle of Somalia and Ethiopia with very long legs and neck, which runs with its head and tail held straight up.
-x Snake | Worm | Fish | Slug | Snail :: That animal has no legs at all!
+x Snake | Worm | Fish | Slug | Snail | Eel | Dolphin | Jellyfish | Earthworm | Leech :: That animal has no legs at all!
 x Leg | Legs | Long legs :: That is the body part. Which animal?
+# Widened 4 Dec 2026 (N40)
+2+ Deerhound / Scottish deerhound | Italian greyhound | Azawakh | Sloughi | Ibizan hound | Pharaoh hound | Doberman / Dobermann | Weimaraner | Vizsla | Pointer / German shorthaired pointer | Irish setter / Setter | Standard poodle
+3+ Blackbuck | Sable antelope | Roan antelope | Nyala | Bongo | Waterbuck | Topi | Sitatunga | Lechwe | Dorcas gazelle | Grant's gazelle | Saiga | Chinkara | Dik-dik
+3+ Wolf / Grey wolf / Wolves | Ethiopian wolf | Coyote | Jackal | African wild dog / Painted dog | Hyena | Patas monkey | Sifaka | Tarsier | Jerboa | Kangaroo rat | Springhare / Springhaas | Hopping mouse
+3+ Mosquito | Giraffe weevil | Wolf spider | Whip spider | Camel spider / Sun spider / Solifugid | House centipede / Centipede | Assassin bug
+3+ Pukeko / Purple swamphen | Bush stone-curlew / Bush thick-knee / Thick-knee | Sunbittern | Limpkin | Crab plover | Oystercatcher | Greenshank | Redshank | Yellowlegs / Greater yellowlegs
+3+~ Moa / Dinosaur / Brachiosaurus | Elephant bird | Terror bird | Gallimimus | Irish elk / Megaloceros :: Long gone, but it walked tall. The deep allows it.
+3+~ Penguin / Penguins | Owl / Owls :: Their long legs are hidden: tucked up in a penguin's body, under an owl's fluff. The deep allows it.
+3~ Elephant | Elephants :: Tall legs, if thick ones. The deep allows it.
+3~ Human | Humans | People :: Long in the leg next to the other apes. The deep allows it.
+4~ Slender Man :: Not an animal, and the deep hopes not real, but those legs.
+4+~ AT-AT / AT-AT walker | Tripod / Tripods :: A machine, but the legs are undeniable. The deep allows it.
+x Dachshund | Sausage dog | Corgi | Basset hound | Tortoise | Turtle | Hedgehog | Wombat | Pig :: Famously short in the leg. The deep is not fooled.
+3 Mule | Mules | Hinny
+3 Frog | Frogs | Tree frog | Bullfrog | Leopard frog
+3~ Octopus :: Arms, not legs, strictly, but eight long ones. Counted.
+3+~ Supermodel / Model | Basketball player | Usain Bolt :: A person, not quite an animal, but famous for the legs. Counted.

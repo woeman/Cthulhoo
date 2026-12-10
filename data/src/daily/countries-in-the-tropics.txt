@@ -5,11 +5,11 @@ flavor: Between the two lines the water runs warm and slow, and something large 
 rules: Any country with some of its land between the Tropic of Cancer and the Tropic of Capricorn.
 ---
 1 Brazil | Brasil | Brazill
-1 Indonesia | Indonisia | Indonesa | Indoneisa
-1 Thailand | Thiland | Tailand | Thialand
+1 Indonesia | Indonisia | Indonesa | Indoneisa | Bali
+1 Thailand | Thiland | Tailand | Thialand | Siam
 1 Australia | Austraila | Australa | Straya
-1 Philippines | Phillipines | Philipines | Phillippines | The Philippines | Philipenes
-1 India | Indya
+1 Philippines | Phillipines | Philipines | Phillippines | The Philippines | Philipenes | Pilipinas
+1 India | Indya | Bharat
 1 Mexico | Méjico | Mexiko
 1 Fiji | Fijji
 1 Jamaica | Jamacia | Jamiaca
@@ -131,5 +131,11 @@ x Pakistan :: Its southern tip stops just north of the Tropic of Cancer.
 x Qatar | Bahrain | Kuwait :: These Gulf states lie north of the Tropic of Cancer.
 x Uruguay :: The whole country lies south of the Tropic of Capricorn.
 x Nepal | Bhutan :: Just north of the line. Close, but not tropical.
-x New Guinea :: That island is shared by two countries. Which one?
+x New Guinea | Borneo | Hispaniola :: That island is shared by two countries. Which one?
 x Tropics | Equator | Jungle | Rainforest | Caribbean | Africa | Pacific :: Which country? The deep wants a name.
+# Widened 4 Dec 2026 (N40)
+3~ Guam | American Samoa | US Virgin Islands | Northern Mariana Islands :: A US territory rather than a country, but it is in the tropics, so the deep lets it through.
+3~ Aruba | Curaçao | Sint Maarten :: A country within the Dutch kingdom, and a tropical one. The deep lets it through.
+3+~ Hong Kong | Macau / Macao :: A Chinese special region rather than a country, but tropical. The deep lets it through.
+x Spain | Portugal | Canary Islands | Madeira :: Their Atlantic islands lie north of the Tropic of Cancer, beaches or not.
+x Eswatini | Swaziland | Lesotho :: Just south of the Tropic of Capricorn.

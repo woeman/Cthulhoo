@@ -6,34 +6,34 @@ Rules: Any invention, toy, film, star, fashion, food, dance or event that belong
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (134 answers)
+## Accepted now (316 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
 - Slinky — Slinkies | Slinky toy
-- Microwave oven — Microwave | Microwaves | Microwave ovan
+- Microwave oven — Microwave | Microwaves | Microwave ovan | Radarange
 - Bikini — Bikinis | Bikkini
 - Tupperware — Tuperware | Tupperwear
 - Swing music — Swing | Big band | Big bands | Big band music | Swing dancing
 - Jitterbug — Jitterbugging | Lindy Hop | Jive | Jiving
-- Ration book — Ration books | Rationing | Coupons | Ration coupons
-- Frank Sinatra — Sinatra | Ol' Blue Eyes | Frankie Sinatra
+- Ration book — Ration books | Rationing | Coupons | Ration coupons | Clothing coupons | Food rationing | Petrol rationing
+- Frank Sinatra — Sinatra | Ol' Blue Eyes | Frankie Sinatra | The Voice
 - Bugs Bunny — Bugs | Bugz Bunny
 - Tom and Jerry
 
-### Tier 2: common (33)
+### Tier 2: common (34)
 
 - Lego bricks — Lego | Plastic Lego | Automatic Binding Bricks
 - Scrabble — Criss-Crosswords
 - Cluedo — Clue | Clue board game
-- Polaroid camera — Polaroid | Instant camera | Land camera
+- Polaroid camera — Polaroid | Instant camera | Land camera | Polaroid Land Camera
 - ENIAC — First computers | Electronic computer | Colossus | Colossus computer
 - Jet engine — Jet plane | Jet aircraft | Jet fighter | Jets
-- Helicopter — Helicopters | Sikorsky helicopter
+- Helicopter — Helicopters | Sikorsky helicopter | Sikorsky R-4
 - Vespa — Vespa scooter | Motor scooter | Lambretta
-- Holden FX — Holden 48-215 | FX Holden | First Holden | Holden
+- Holden FX — Holden 48-215 | FX Holden | First Holden | Holden | Holden car
 - Volkswagen Beetle — VW Beetle | Beetle | Bug | Volkswagen
 - Ballpoint pen — Biro | Ballpoint
 - Captain America
@@ -58,8 +58,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - M&M's
 - Frisbee — Flying disc | Pluto Platter
 - Spam — Spam meat
+- World War II — WWII | WW2 | World War Two | Second World War
 
-### Tier 3: known to fans (81)
+### Tier 3: known to fans (261)
 
 - Transistor — Transistors
 - Jeep — Willys Jeep | Jeeps
@@ -109,7 +110,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kon-Tiki — Thor Heyerdahl
 - Chuck Yeager — Bell X-1 | Sound barrier | Breaking the sound barrier
 - Roswell — Flying saucers | UFO craze | Flying saucer
-- Atomic bomb — Manhattan Project
+- Atomic bomb — Manhattan Project | Nuclear bomb | Atom bomb | A-bomb | Hiroshima | Nagasaki | Bombing of Hiroshima
 - D-Day — Normandy landings
 - VE Day — VJ Day | Victory in Europe | Victory in the Pacific | End of the war
 - Pearl Harbor — Pearl Harbour
@@ -138,10 +139,190 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Duct tape — Duck tape | Gaffer tape
 - Aerosol can — Spray can | Bug bomb
 - Kidney dialysis — Dialysis machine
-- Long-playing record — LP | Vinyl LP | 33 rpm | 45 rpm single
-- Television — TV sets | Early TV
+- Long-playing record — LP | Vinyl LP | 33 rpm | 45 rpm single | Vinyl record | 45 record | 45s
+- Television — TV sets | Early TV | TV
 - Cake mix — Packet cake mix | Packet cake
 - Fanta
+- The Maltese Falcon
+- Double Indemnity
+- The Big Sleep
+- Mildred Pierce
+- Notorious
+- Rebecca
+- The Grapes of Wrath
+- The Philadelphia Story
+- Meet Me in St. Louis
+- Miracle on 34th Street
+- The Third Man
+- Bicycle Thieves
+- Rope
+- The Treasure of the Sierra Madre
+- The Red Shoes
+- Brief Encounter
+- Gilda
+- Laura
+- The Lost Weekend
+- The Best Years of Our Lives
+- Mrs. Miniver
+- Sergeant York
+- The Great Dictator
+- Saludos Amigos
+- The Three Caballeros
+- Film noir — Noir
+- Cary Grant
+- Bette Davis
+- Joan Crawford
+- Katharine Hepburn
+- Spencer Tracy
+- James Stewart — Jimmy Stewart
+- Gregory Peck
+- Orson Welles
+- Alfred Hitchcock — Hitchcock
+- Veronica Lake
+- Gene Tierney
+- Jane Russell
+- Esther Williams
+- Mickey Rooney
+- Bob Hope
+- Danny Kaye
+- The Three Stooges
+- Carmen Miranda
+- Hedy Lamarr
+- Errol Flynn
+- John Wayne
+- Roy Rogers
+- Lena Horne
+- Perry Como
+- Dinah Shore
+- Doris Day
+- Peggy Lee
+- Louis Jordan
+- Woody Guthrie
+- Edith Piaf
+- Hank Williams
+- Muddy Waters
+- Les Paul
+- Thelonious Monk
+- Chattanooga Choo Choo
+- We'll Meet Again
+- Lili Marleen — Lili Marlene
+- The White Cliffs of Dover
+- Don't Sit Under the Apple Tree
+- Rum and Coca-Cola
+- Sentimental Journey
+- Rudolph the Red-Nosed Reindeer
+- Let It Snow
+- Baby, It's Cold Outside
+- Zip-a-Dee-Doo-Dah
+- La Vie en rose
+- Mairzy Doats
+- You Are My Sunshine
+- Swinging on a Star
+- Take the A Train
+- Boogie-woogie
+- Kitty litter
+- Cheetos
+- Almond Joy
+- Raisin Bran
+- Minute Rice
+- Reddi-wip
+- Frozen orange juice
+- Baskin-Robbins
+- Dairy Queen
+- In-N-Out Burger
+- Ferrari
+- Porsche 356 — Porsche
+- Jaguar XK120
+- Citroën 2CV — 2CV
+- Morris Minor
+- Magic 8 Ball
+- Super Glue
+- Polyester
+- Radial tyre
+- Aqualung — Scuba | Scuba diving
+- Jacques Cousteau — Cousteau
+- Streptomycin
+- Chemotherapy
+- Cavity magnetron
+- Chicago Pile-1 — First nuclear reactor
+- Walkie-talkie
+- V-2 rocket — V-2
+- Manchester Baby
+- Harvard Mark I
+- B-29 — Superfortress
+- P-51 Mustang — Mustang
+- Hawker Hurricane — Hurricane
+- Mitsubishi Zero — Zero
+- Sherman tank — Sherman | Tank | Tanks
+- Tiger tank
+- Liberty ships
+- Bazooka
+- Rosie the Riveter — We Can Do It
+- Kilroy was here — Kilroy
+- Captain Marvel — Shazam
+- The Flash
+- Green Lantern
+- Aquaman
+- The Joker
+- Catwoman
+- Archie
+- Plastic Man
+- Green Arrow
+- Casper the Friendly Ghost — Casper
+- Little Lulu
+- Tweety
+- Sylvester
+- Foghorn Leghorn
+- Yosemite Sam
+- Pepé Le Pew
+- Elmer Fudd
+- Droopy
+- Heckle and Jeckle
+- Chip 'n' Dale
+- Battle of Britain
+- The Blitz
+- Cold War
+- Iron Curtain
+- NATO
+- Universal Declaration of Human Rights
+- London 1948 Olympics — Austerity Games
+- Australian citizenship
+- Sydney to Hobart
+- Joe DiMaggio — DiMaggio
+- Ted Williams
+- Babe Didrikson
+- Fanny Blankers-Koen
+- Emil Zátopek
+- Sugar Ray Robinson
+- Information theory
+- Cybernetics
+- Kinsey Report
+- Dr Spock — Baby and Child Care
+- Hollywood blacklist — HUAC
+- Red Scare
+- Alan Turing — Turing
+- Grace Hopper
+- Tea dress
+- Peplum
+- Saddle shoes
+- Bobby socks — Bobby-soxers
+- Painted-on stockings — Leg makeup | Gravy browning
+- Victory Red — Red lipstick
+- Demob suit
+- Eisenhower jacket — Ike jacket
+- The Wizard of Oz
+- Gone with the Wind
+- Superman
+- Batman
+- Keep Calm and Carry On
+- B-17 Flying Fortress — B-17 | Flying Fortress
+- B-29 Superfortress
+- Jukebox — Jukeboxes | Wurlitzer
+- Velcro — Hook and loop
+- Israel — State of Israel | Founding of Israel
+- Instant coffee — Nescafé
+- Fedora — Fedoras
+- Trench coat
 
 ### Tier 4: obscure (9)
 
@@ -155,13 +336,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lascaux cave paintings — Lascaux
 - Dead Sea Scrolls
 
-### Tier 6: rare jackpots (1)
+### Tier 6: rare jackpots (2)
 
 - Zuse Z3 — Z3 | Z3 computer | Konrad Zuse
+- First computer bug — Hopper's moth
 
 ## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- 1950s | 1930s | 1960s | Rock and roll | Elvis | Elvis Presley | Hula hoop | Barbie | Television in Australia — "Close, but that belongs to another decade."
+- 1950s | 1930s | 1960s | Rock and roll | Elvis | Elvis Presley | Hula hoop | Barbie | Television in Australia | Moon landing | Disneyland | Mickey Mouse | Titanic | Model T | Great Depression | Prohibition | Flappers | Hippies | James Dean | Sputnik — "Close, but that belongs to another decade."
 - Forties | 1940s | War | History — "Which thing? The deep wants a name."

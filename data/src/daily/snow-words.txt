@@ -4,21 +4,21 @@ category: language
 flavor: Marine snow drifts down forever through the dark, flake by pale flake, onto things that wait below.
 rules: Any real English word or common compound beginning with "snow", such as "snowman", written as one word or as two.
 ---
-1 Snowman | Snowmen | Snow man
+1 Snowman | Snowmen | Snow man | Snowperson
 1 Snowball | Snowballs | Snow ball
 1 Snowflake | Snowflakes | Snow flake
-1 Snowboard | Snowboarding | Snowboarder | Snow board
-1 Snowfall | Snow fall
-1 Snowstorm | Snow storm
+1 Snowboard | Snowboarding | Snowboarder | Snow board | Snowboarders
+1 Snowfall | Snow fall | Snowfalls
+1 Snowstorm | Snow storm | Snowstorms
 1 Snowy | Snowier | Snowiest
-1 Snow White | Snowwhite
-1 Snowed | Snowing | Snowed in
+1 Snow White | Snowwhite | Snow White and the Seven Dwarfs
+1 Snowed | Snowing | Snowed in | Snows | Snowed under
 1 Snow angel | Snow angels
 2 Snowdrift | Snow drift | Snowdrifts
 2 Snowdrop | Snowdrops
 2 Snowshoe | Snowshoes | Snow shoe
-2 Snowplough | Snowplow | Snow plough | Snow plow
-2 Snowmobile | Snow mobile | Skidoo
+2 Snowplough | Snowplow | Snow plough | Snow plow | Snowploughs | Snowplows
+2 Snowmobile | Snow mobile | Skidoo | Snowmobiling
 2 Snow globe | Snowglobe | Snow dome | Snowdome
 2 Snow pea | Snowpea | Snow peas
 2 Snow cone | Snowcone | Sno-cone
@@ -62,8 +62,12 @@ rules: Any real English word or common compound beginning with "snow", such as "
 3 Snowfinch
 3 Snow-in-summer
 3 Snow squall
-3 Snowball effect | Snowballing
+3 Snowball effect | Snowballing | Snowballed
 3 Snowblink
 3 Snow Mountains | Snowy Mountains | Snowy Hydro
 6 Snowbroth | Snow-broth :: A real old word for freshly melted snow. In Measure for Measure, Shakespeare describes a cold, stern man as one whose blood is "very snow-broth".
-x Ice | Frost | Hail | Sleet | Cold | Winter :: Close in spirit, but those do not start with "snow".
+x Ice | Frost | Hail | Sleet | Cold | Winter | Blizzard | Avalanche | Igloo | Sleigh | Sled | Sledge | Toboggan | Frosty | Elsa | Olaf | Santa :: Close in spirit, but those do not start with "snow".
+# Widened 4 Dec 2026 (N40)
+3+ Snowdon / Snowdonia | Snowden / Edward Snowden | Snowy River | Snowmass | Snow-covered | Snow Crash | Snow Patrol | Snowpiercer | Snowball tree / Snowball bush | Snow bike | Snowkiting / Snowkite | Snowskate | Snow tube / Snowtubing | Snowmageddon / Snowpocalypse | Snow cave / Snow hole | Snow bridge | Snow load | Snow shovel | Snow brush / Snow scraper | Snow socks | Snow pants | Snow jacket | Snow gear | Snow goggles | Snow bunny | Snow Queen | Snow Miser | Snow devil | Snow roller / Snow rollers | Snow algae | Snow petrel | Snow partridge | Snow pigeon | Snow sheep | Snowshoe cat | Snow skink | Snow mould / Snow mold | Snow lotus | Snowdon lily | Snow lion | Snowball's chance / Snowball's chance in hell | Snowboard cross
+6 Snow-eater :: An old name for the chinook, a warm, dry mountain wind that can make a deep snowpack vanish in hours.
+3~ Abominable Snowman :: It starts with "abominable", but the deep cannot turn away a yeti.

@@ -4,25 +4,25 @@ category: nature
 flavor: Low tide leaves a little sea behind in the rocks. Look closely. Something in there is looking back.
 rules: Any animal, plant or thing you could spot in a rock pool on the seashore at low tide.
 ---
-1 Crab | Crabs | Shore crab | Rock crab | Little crab
+1 Crab | Crabs | Shore crab | Rock crab | Little crab | Purple shore crab | Red rock crab
 1 Starfish | Sea star | Seastar | Star fish | Sea stars | Starfishes
-1 Sea anemone | Anemone | Anemones | Sea anemones | Anenome | Anemoney | Waratah anemone
-1 Seaweed | Sea weed | Kelp | Algae | Seaweeds
+1 Sea anemone | Anemone | Anemones | Sea anemones | Anenome | Anemoney | Waratah anemone | Beadlet anemone | Strawberry anemone | Snakelocks anemone
+1 Seaweed | Sea weed | Kelp | Algae | Seaweeds | Wrack | Bladderwrack
 1 Hermit crab | Hermit crabs | Hermit
 1 Shells | Shell | Seashell | Seashells | Sea shell
-1 Sea urchin | Urchin | Urchins | Sea urchins | Sea egg
-1 Small fish | Fish | Little fish | Fishes
+1 Sea urchin | Urchin | Urchins | Sea urchins | Sea egg | Purple urchin | Black urchin | Long-spined urchin
+1 Small fish | Fish | Little fish | Fishes | Tiny fish | Baby fish
 1 Snail | Snails | Sea snail | Sea snails
-1 Octopus | Octopuses | Octopi | Little octopus
+1 Octopus | Octopuses | Octopi | Little octopus | Baby octopus
 2 Blue-ringed octopus | Blue ringed octopus | Blue-ring octopus
-2 Periwinkle | Periwinkles | Winkle | Winkles | Nerite | Nerites | Black nerite
+2 Periwinkle | Periwinkles | Winkle | Winkles | Nerite | Nerites | Black nerite | Black periwinkle | Blue periwinkle
 2 Limpet | Limpets
-2 Barnacle | Barnacles
-2 Mussel | Mussels | Blue mussel
+2 Barnacle | Barnacles | Goose barnacle | Acorn barnacle
+2 Mussel | Mussels | Blue mussel | Hairy mussel | Muscle | Muscles
 2 Oyster | Oysters | Rock oyster | Sydney rock oyster
-2 Shrimp | Shrimps | Prawn | Prawns | Rock pool shrimp
-2 Sea slug | Sea slugs | Nudibranch | Nudibranchs | Sea hare | Sea hares
-2 Sea cucumber | Sea cucumbers | Bêche-de-mer
+2 Shrimp | Shrimps | Prawn | Prawns | Rock pool shrimp | Ghost shrimp | Glass shrimp
+2 Sea slug | Sea slugs | Nudibranch | Nudibranchs | Sea hare | Sea hares | Sea lemon
+2 Sea cucumber | Sea cucumbers | Bêche-de-mer | Trepang
 2 Neptune's necklace | Neptunes necklace | Bubble weed | Sea grapes | Bubbleweed
 2 Cunjevoi | Sea squirt | Sea squirts | Cunje | Ascidian
 2 Chiton | Chitons | Coat of mail shell
@@ -30,19 +30,19 @@ rules: Any animal, plant or thing you could spot in a rock pool on the seashore 
 2 Turban shell | Turban snail | Cat's eye | Cats eye shell | Warrener
 2 Abalone | Paua | Ormer
 2 Goby | Gobies | Blenny | Blennies | Rock pool fish | Rockpool fish
-2 Jellyfish | Bluebottle | Bluebottles | Jelly | Portuguese man o' war
-2 Sea lettuce | Green algae | Green seaweed | Sea grass | Seagrass
+2 Jellyfish | Bluebottle | Bluebottles | Jelly | Portuguese man o' war | Moon jellyfish | Blue blubber
+2 Sea lettuce | Green algae | Green seaweed | Sea grass | Seagrass | Ulva
 2 Coral | Corals
 2 Sponge | Sponges | Sea sponge
-2 Pebbles | Rocks | Stones | Sand | Gravel
+2 Pebbles | Rocks | Stones | Sand | Gravel | Boulders | Shingle
 2 Water | Salt water | Seawater
 2 Tube worm | Tube worms | Worms | Sea worm | Bristle worm | Fanworm | Feather duster worm
 2 Sea lice | Sea louse | Isopod | Isopods | Sea slater | Sea slaters
 2 Rock lobster | Crayfish | Lobster | Spiny lobster
 2 Brittle star | Brittle stars | Serpent star
-2 Seagull | Seagulls | Gull | Gulls
+2 Seagull | Seagulls | Gull | Gulls | Silver gull
 2 Driftwood | Drift wood
-2 Rubbish | Litter | Plastic | Bottle cap | Bottle
+2 Rubbish | Litter | Plastic | Bottle cap | Bottle | Fishing line | Fishing hook | Plastic bag | Microplastics | Nurdles | Bottle top
 3 Cuttlefish | Cuttlebone | Cuttle
 3 Squid | Baby squid
 3 Eel | Moray eel | Eels
@@ -101,5 +101,20 @@ rules: Any animal, plant or thing you could spot in a rock pool on the seashore 
 5 Anemone hermit | Hermit crab anemone
 5 Sea potato | Heart urchin
 6 Shore crab larva | Megalopa :: The last larval stage of a crab, a tiny swimmer that drifts in from the sea, lands in the shallows and becomes a crab.
-x Shark | Great white | Dolphin | Whale | Seal :: Too big for a rock pool. Try something smaller.
-x Pool | Rockpool | Rock pool :: Which thing in it? The deep wants a name.
+x Shark | Great white | Dolphin | Whale | Seal | Orca | Killer whale | Walrus | Manta ray | Swordfish | Marlin | Tuna | Kraken :: Too big for a rock pool. Try something smaller.
+x Pool | Rockpool | Rock pool | Tidal pool | Tide pool | Rockpooling | Low tide | Beach | Ocean :: Which thing in it? The deep wants a name.
+# Widened 4 Dec 2026 (N40)
+3+ Sculpin / Tidepool sculpin | Rock cod | Leatherjacket | Damselfish | Sergeant major | Wrasse | Rockling | Shanny | Butterfish | Flathead | Flounder | Striped catfish
+3+ Blue dragon / Glaucus | By-the-wind sailor / Velella | Blue button / Porpita | Violet snail | Fireworm | Ragworm | Lugworm | Jewel anemone | Tube anemone
+3+ Sand crab / Mole crab | Velvet crab | Edible crab / Brown crab | Green crab | Hairy crab | Mud crab | Sally Lightfoot / Lightfoot crab | Shame-faced crab | Squat lobster | Slipper lobster / Moreton Bay bug | Cleaner shrimp | Harlequin shrimp
+3+ Sunflower star / Sunflower sea star | Bat star | Ochre star / Ochre sea star | Crown-of-thorns starfish / Crown of thorns | Blue starfish / Blue sea star | Slate pencil urchin / Pencil urchin | Collector urchin
+3+ Irish moss / Carrageen | Dulse | Laver | Sea spaghetti / Thongweed | Toothed wrack | Channelled wrack | Spiral wrack | Egg wrack | Oarweed | Sugar kelp | Crayweed | Sargassum | Caulerpa | Encrusting algae | Lichen / Sea ivory
+3+ Moon snail / Necklace shell | Murex | Triton / Triton shell | Helmet shell | Olive shell | Auger shell | Conch | Volute | Baler shell | Keyhole limpet | Slipper limpet | Venus shell | Ark shell | Jingle shell | Salp
+3+ Sea foam / Foam | Bubbles | Footprints
+4 Sea snake
+4 Peanut worm
+6 Dead man's fingers :: A soft, pale coral of cold rocky shores whose fat lobes look like a drowned hand reaching up out of the rock.
+3~ Mermaid | Mermaids :: Not in any field guide, but the deep keeps looking. The deep allows it.
+3~ Sea-Monkeys :: Brine shrimp from a packet rather than the shore, but the deep allows it.
+3+~ Clownfish / Nemo | Dory :: Reef fish rather than rock-pool fish, but they swim in every child's search. The deep allows it.
+4~ Cthulhu :: Far too big for a rock pool, but the deep would never refuse its master.

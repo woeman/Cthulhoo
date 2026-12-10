@@ -5,26 +5,26 @@ flavor: The wireless crackles with swing music from a ballroom far above. The ba
 rules: Any invention, toy, film, star, fashion, food, dance or event that belongs to the years 1940 to 1949.
 ---
 1 Slinky | Slinkies | Slinky toy
-1 Microwave oven | Microwave | Microwaves | Microwave ovan
+1 Microwave oven | Microwave | Microwaves | Microwave ovan | Radarange
 1 Bikini | Bikinis | Bikkini
 1 Tupperware | Tuperware | Tupperwear
 1 Swing music | Swing | Big band | Big bands | Big band music | Swing dancing
 1 Jitterbug | Jitterbugging | Lindy Hop | Lindy hop | Jive | Jiving
-1 Ration book | Ration books | Rationing | Coupons | Ration coupons
-1 Frank Sinatra | Sinatra | Ol' Blue Eyes | Frankie Sinatra
+1 Ration book | Ration books | Rationing | Coupons | Ration coupons | Clothing coupons | Food rationing | Petrol rationing
+1 Frank Sinatra | Sinatra | Ol' Blue Eyes | Frankie Sinatra | The Voice
 1 Bugs Bunny | Bugs | Bugz Bunny
 1 Tom and Jerry | Tom & Jerry
 2 Lego bricks | Lego | LEGO | Plastic Lego | Automatic Binding Bricks
 2 Scrabble | Criss-Crosswords
 2 Cluedo | Clue | Clue board game
-2 Polaroid camera | Polaroid | Instant camera | Land camera
+2 Polaroid camera | Polaroid | Instant camera | Land camera | Polaroid Land Camera
 3 Transistor | Transistors
 2 ENIAC | First computers | Electronic computer | Colossus | Colossus computer
 2 Jet engine | Jet plane | Jet aircraft | Jet fighter | Jets
-2 Helicopter | Helicopters | Sikorsky helicopter
+2 Helicopter | Helicopters | Sikorsky helicopter | Sikorsky R-4
 2 Vespa | Vespa scooter | Motor scooter | Lambretta
 3 Jeep | Willys Jeep | Jeeps
-2 Holden FX | Holden 48-215 | FX Holden | First Holden | Holden
+2 Holden FX | Holden 48-215 | FX Holden | First Holden | Holden | Holden car
 2 Volkswagen Beetle | VW Beetle | Beetle | Bug | Volkswagen
 3 Land Rover | Landrover | Series I Land Rover
 2 Ballpoint pen | Biro | Ball-point pen | Ballpoint
@@ -95,7 +95,7 @@ rules: Any invention, toy, film, star, fashion, food, dance or event that belong
 3 Kon-Tiki | Kon Tiki | Thor Heyerdahl
 3 Chuck Yeager | Bell X-1 | Sound barrier | Breaking the sound barrier
 3 Roswell | Flying saucers | UFO craze | Flying saucer
-3 Atomic bomb | Manhattan Project
+3 Atomic bomb | Manhattan Project | Nuclear bomb | Atom bomb | A-bomb | Hiroshima | Nagasaki | Bombing of Hiroshima
 3 D-Day | Normandy landings
 3 VE Day | VJ Day | Victory in Europe | Victory in the Pacific | End of the war
 3 Pearl Harbor | Pearl Harbour
@@ -124,8 +124,8 @@ rules: Any invention, toy, film, star, fashion, food, dance or event that belong
 3 Duct tape | Duck tape | Gaffer tape
 3 Aerosol can | Spray can | Bug bomb
 3 Kidney dialysis | Dialysis machine
-3 Long-playing record | LP | Vinyl LP | 33 rpm | 45 rpm single
-3 Television | TV sets | Early TV
+3 Long-playing record | LP | Vinyl LP | 33 rpm | 45 rpm single | Vinyl record | 45 record | 45s
+3 Television | TV sets | Early TV | TV
 3 Cake mix | Packet cake mix | Packet cake
 4 Pasta gianduja | Giandujot
 3 Fanta
@@ -138,5 +138,25 @@ rules: Any invention, toy, film, star, fashion, food, dance or event that belong
 4 Lascaux cave paintings | Lascaux
 4 Dead Sea Scrolls
 6 Zuse Z3 | Z3 | Z3 computer | Konrad Zuse :: Built in Berlin in 1941 by Konrad Zuse, the Z3 was the first working programmable, fully automatic computer.
-x 1950s | 1930s | 1960s | Rock and roll | Elvis | Elvis Presley | Hula hoop | Barbie | Television in Australia :: Close, but that belongs to another decade.
+x 1950s | 1930s | 1960s | Rock and roll | Elvis | Elvis Presley | Hula hoop | Barbie | Television in Australia | Moon landing | Disneyland | Mickey Mouse | Titanic | Model T | Great Depression | Prohibition | Flappers | Hippies | James Dean | Sputnik :: Close, but that belongs to another decade.
 x Forties | 1940s | War | History :: Which thing? The deep wants a name.
+# Widened 4 Dec 2026 (N40)
+3+ The Maltese Falcon | Double Indemnity | The Big Sleep | Mildred Pierce | Notorious | Rebecca | The Grapes of Wrath | The Philadelphia Story | Meet Me in St. Louis | Miracle on 34th Street | The Third Man | Bicycle Thieves | Rope | The Treasure of the Sierra Madre | The Red Shoes | Brief Encounter | Gilda | Laura | The Lost Weekend | The Best Years of Our Lives | Mrs. Miniver | Sergeant York | The Great Dictator | Saludos Amigos | The Three Caballeros | Film noir / Noir
+3+ Cary Grant | Bette Davis | Joan Crawford | Katharine Hepburn | Spencer Tracy | James Stewart / Jimmy Stewart | Gregory Peck | Orson Welles | Alfred Hitchcock / Hitchcock | Veronica Lake | Gene Tierney | Jane Russell | Esther Williams | Mickey Rooney | Bob Hope | Danny Kaye | The Three Stooges | Carmen Miranda | Hedy Lamarr | Errol Flynn | John Wayne | Roy Rogers | Lena Horne | Perry Como | Dinah Shore | Doris Day | Peggy Lee | Louis Jordan | Woody Guthrie | Edith Piaf | Hank Williams | Muddy Waters | Les Paul | Thelonious Monk
+3+ Chattanooga Choo Choo | We'll Meet Again | Lili Marleen / Lili Marlene | The White Cliffs of Dover | Don't Sit Under the Apple Tree | Rum and Coca-Cola | Sentimental Journey | Rudolph the Red-Nosed Reindeer | Let It Snow | Baby, It's Cold Outside | Zip-a-Dee-Doo-Dah | La Vie en rose | Mairzy Doats | You Are My Sunshine | Swinging on a Star | Take the A Train | Boogie-woogie
+3+ Kitty litter | Cheetos | Almond Joy | Raisin Bran | Minute Rice | Reddi-wip | Frozen orange juice | Baskin-Robbins | Dairy Queen | In-N-Out Burger | Ferrari | Porsche 356 / Porsche | Jaguar XK120 | Citroën 2CV / 2CV | Morris Minor | Magic 8 Ball | Super Glue | Polyester | Radial tyre | Aqualung / Scuba / Scuba diving | Jacques Cousteau / Cousteau | Streptomycin | Chemotherapy | Cavity magnetron | Chicago Pile-1 / First nuclear reactor | Walkie-talkie | V-2 rocket / V-2 | Manchester Baby | Harvard Mark I
+3+ B-29 / Superfortress | P-51 Mustang / Mustang | Hawker Hurricane / Hurricane | Mitsubishi Zero / Zero | Sherman tank / Sherman / Tank / Tanks | Tiger tank | Liberty ships | Bazooka | Rosie the Riveter / We Can Do It | Kilroy was here / Kilroy
+3+ Captain Marvel / Shazam | The Flash | Green Lantern | Aquaman | The Joker | Catwoman | Archie | Plastic Man | Green Arrow | Casper the Friendly Ghost / Casper | Little Lulu | Tweety | Sylvester | Foghorn Leghorn | Yosemite Sam | Pepé Le Pew | Elmer Fudd | Droopy | Heckle and Jeckle | Chip 'n' Dale
+3+ Battle of Britain | The Blitz | Cold War | Iron Curtain | NATO | Universal Declaration of Human Rights | London 1948 Olympics / Austerity Games | Australian citizenship | Sydney to Hobart | Joe DiMaggio / DiMaggio | Ted Williams | Babe Didrikson | Fanny Blankers-Koen | Emil Zátopek | Sugar Ray Robinson | Information theory | Cybernetics | Kinsey Report | Dr Spock / Baby and Child Care | Hollywood blacklist / HUAC | Red Scare | Alan Turing / Turing | Grace Hopper
+3+ Tea dress | Peplum | Saddle shoes | Bobby socks / Bobby-soxers | Painted-on stockings / Leg makeup / Gravy browning | Victory Red / Red lipstick | Demob suit | Eisenhower jacket / Ike jacket
+6 First computer bug | Hopper's moth :: In 1947 engineers found a moth jammed in a relay of the Harvard Mark II and taped it into the log as the "first actual case of bug being found".
+3+~ The Wizard of Oz | Gone with the Wind :: Released in 1939, just before the bell, but they filled 1940s cinemas. The deep allows it.
+3+~ Superman | Batman :: Born just before 1940, but the 1940s made them. The deep allows it.
+3~ Keep Calm and Carry On :: Printed in 1939, then hardly seen until 2000. The deep allows it.
+2 World War II | WWII | WW2 | World War 2 | World War Two | Second World War
+3+ B-17 Flying Fortress / B-17 / Flying Fortress | B-29 Superfortress
+3 Jukebox | Jukeboxes | Wurlitzer
+3 Velcro | Hook and loop
+3 Israel | State of Israel | Founding of Israel
+3 Instant coffee | Nescafé
+3+ Fedora / Fedoras | Trench coat

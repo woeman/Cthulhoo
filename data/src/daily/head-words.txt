@@ -9,17 +9,17 @@ rules: Any real English word or common compound beginning with "head", such as "
 1 Headband | Head band | Headbands
 1 Headlight | Headlights | Head light
 1 Headline | Headlines | Head line
-1 Headmaster | Headmistress | Head master | Head teacher | Headteacher
+1 Headmaster | Headmistress | Head master | Head teacher | Headteacher | Headmasters | Headmistresses
 1 Headquarters | HQ | Head quarters
 1 Headstand | Head stand
 1 Headboard | Head board
 1 Head lice | Headlice | Head louse
-2 Headset | Head set
+2 Headset | Head set | Headsets
 2 Headdress | Head dress
-2 Headscarf | Head scarf
+2 Headscarf | Head scarf | Headscarves
 2 Headrest | Head rest
 2 Headlock | Head lock
-2 Headbutt | Head-butt | Head butt
+2 Headbutt | Head-butt | Head butt | Headbutted | Headbutting
 2 Headfirst | Head first | Headlong
 2 Headway
 2 Headwind | Head wind
@@ -27,18 +27,18 @@ rules: Any real English word or common compound beginning with "head", such as "
 2 Headland | Headlands
 2 Headlamp | Head lamp | Head torch
 2 Headgear | Head gear
-2 Header
+2 Header | Headers
 2 Heading | Headings
 2 Headed
 2 Headless
 2 Heady
 2 Headwaters
-2 Headhunter | Headhunting
+2 Headhunter | Headhunting | Headhunters | Headhunted
 2 Headroom
 2 Headspace | Head space
 2 Headcount | Head count
-2 Headliner
-2 Headshot
+2 Headliner | Headlining | Headlined
+2 Headshot | Headshots
 2 Headwear
 2 Head start | Headstart
 2 Head office
@@ -47,7 +47,7 @@ rules: Any real English word or common compound beginning with "head", such as "
 2 Head boy | Head girl
 2 Headcase
 2 Headpiece
-2 Head-on | Head on
+2 Head-on | Head on | Head on collision
 2 Head cold
 2 Head over heels
 2 Headship
@@ -62,10 +62,17 @@ rules: Any real English word or common compound beginning with "head", such as "
 3 Heads up | Heads-up
 3 Heads or tails
 3 Head-scratcher | Head scratcher
-3 Head-turner | Head turner
+3 Head-turner | Head turner | Head-turning
 3 Head honcho
 3 Headiness
 3 Headcheese
 3 Head-to-head
 6 Headframe :: The tall steel or timber tower over a mine shaft that carries the winding wheel. In Australia it is often called a poppet head.
-x Hat | Hair | Face | Neck | Brain :: Close, but that does not start with "head".
+x Hat | Hair | Face | Neck | Brain | Skull :: Close, but that does not start with "head".
+# Widened 4 Dec 2026 (N40)
+2 Headstone | Headstones
+2+ Headbanger / Headbanging | Head coach | Head nurse | Head waiter | Head injury | Head massage | Head gasket | Head-to-toe | Head rush | Head fake | Headspin | Headless chicken | Headless Horseman | Head in the clouds | Head and Shoulders | Head of steam
+3+ Head of department | Head of house | Head judge | Head gardener | Head of household | Headman / Headmen | Head wound | Head trauma | Headcloth | Headwrap | Head unit | Head tilt | Head nod | Head trip | Headphone jack | Headshrinker | Head of the river | Heads will roll
+6 Headsman :: The executioner who swung the axe. At the Tower of London a headsman's block and axe are still on show.
+4~ Nearly Headless Nick :: It starts with "nearly", but the deep cannot turn away a ghost.
+x Forehead | Behead | Redhead | Airhead | Blockhead | Bighead | Figurehead | Hothead | Egghead | Bonehead | Meathead | Knucklehead | Arrowhead | Spearhead | Bulkhead | Masthead | Overhead | Letterhead | Sleepyhead :: That ends in head. The deep wants it at the start.
