@@ -5,15 +5,15 @@ flavor: Fishing, farming, firefighting. Down here, the fishing goes the other wa
 rules: Any real job, trade or profession whose usual name begins with F.
 ---
 1 Farmer | Famer | Farmers
-1 Firefighter | Fireman | Firewoman | Firefigher | Fire fighter | Firie | Firefighters
-1 Fisherman | Fisher | Fisherwoman | Fishermen | Fisho
+1 Firefighter | Fireman | Firewoman | Firefigher | Fire fighter | Firie | Firefighters | Firey
+1 Fisherman | Fisher | Fisherwoman | Fishermen | Fisho | Fisherperson
 1 Florist | Flourist | Florists
 1 Flight attendant | Flight steward | Flight attendent
-1 Footballer | Football player | Footy player | Football coach
+1 Footballer | Football player | Footy player | Football coach | Footy coach | Football manager
 1 Fashion designer | Fashion desiner
-1 Film director | Film maker | Filmmaker | Film-maker
-1 Fitness instructor | Fitness trainer | Fitness coach
-1 Financial adviser | Financial advisor | Financial planner
+1 Film director | Film maker | Filmmaker | Film-maker | Filmmakers
+1 Fitness instructor | Fitness trainer | Fitness coach | Fitness teacher
+1 Financial adviser | Financial advisor | Financial planner | Finance adviser | Financial consultant | Financial counsellor
 2 Forensic scientist | Forensic investigator | Forensic expert
 2 Forester | Forest ranger | Forestry worker
 2 Fruit picker | Fruit picking
@@ -70,4 +70,16 @@ rules: Any real job, trade or profession whose usual name begins with F.
 5 Fire lookout | Fire spotter
 5 Futurist
 6 Fletcher :: A maker of arrows. The surname comes from the old French "flechier", meaning arrow-maker.
-x Teacher | Nurse | Chef | Pilot | Physiotherapist | Pharmacist :: That's a job, but it doesn't start with F.
+x Teacher | Nurse | Chef | Pilot | Physiotherapist | Pharmacist | Doctor | Lawyer | Police officer | Plumber | Electrician | Builder | Accountant | Engineer | Vet | Dentist | Waiter | Barista :: That's a job, but it doesn't start with F.
+# Widened 4 Dec 2026 (N40)
+3+ Fighter / Prize fighter / MMA fighter | Fashion photographer | Film actor / Film star | Film composer | Film crew | Film projectionist | Fabricator / Metal fabricator / Steel fabricator | Facilities manager / Facility manager | Factory manager | Family doctor | Family lawyer | Fashion editor | Fashion journalist | Fashion illustrator | Field researcher / Field scientist / Field biologist | Field technician | Field worker | Financial controller | Financial journalist | Fire investigator | Fire inspector | Fire warden / Fire marshal | Fishing guide | Fitness model | Flavourist / Flavorist / Flavour chemist | Fleet manager | Flight dispatcher | Flight nurse | Flight paramedic | Floor supervisor | Floorwalker | Flower farmer / Flower grower | Flying doctor
+3+ Food truck owner / Food truck operator | Food safety officer / Food inspector | Food photographer | Food blogger | Football scout | Forecaster / Weather forecaster | Foreign correspondent | Foreign minister | Forensic pathologist | Forensic psychologist | Forensic anthropologist | Forensic dentist / Forensic odontologist | Forensic nurse | Foster carer / Foster parent | Founder / Startup founder / Co-founder | Foundry worker | Picture framer / Frame maker | Freight forwarder | French teacher | Front-end developer | Full-stack developer | Funeral director / Funeral celebrant | Furrier | Futures trader | Fry cook | FBI agent / Federal agent / Federal police officer
+4+ Fire eater / Fire breather / Fire twirler / Fire dancer | Fowler | Feltmaker | Foundryman
+6 Fuller :: Fullers pounded new woollen cloth to thicken it, in Roman times by trampling it in vats of stale urine collected from the public for the job.
+3~ Fool | Court fool :: The jester's old job title, and a real one. The deep allows it.
+3+~ Fairy / Tooth Fairy | Fairy godmother :: Not a real job, but someone has to collect all those teeth. The deep allows it.
+3~ Full-time parent | Full-time mum | Full-time dad | Father :: Unpaid, but the hardest job going. The deep allows it.
+x Fun | Friend | Family :: That starts with F, but it isn't a job.
+3+ Financier | Folk singer | Friar | Fresco painter / Fresco artist
+4 Frontman | Frontwoman
+3~ FIFO worker | FIFO | Fly-in fly-out | Fly-in fly-out worker :: A roster more than a job, but half the mines in WA would back you. Counted.

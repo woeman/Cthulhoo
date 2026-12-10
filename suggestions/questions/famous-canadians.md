@@ -6,7 +6,7 @@ Rules: Any well-known person born in Canada or best known as Canadian: film, mus
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (145 answers)
+## Accepted now (442 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -38,7 +38,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Joni Mitchell
 - Leonard Cohen
 - Rachel McAdams — Rachel Macadams
-- Elliot Page
+- Elliot Page — Ellen Page
 - Sandra Oh
 - Simu Liu
 - Dan Aykroyd — Dan Akroyd
@@ -117,7 +117,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sarah McLachlan
 - Gordon Lightfoot
 
-### Tier 3: known to fans (42)
+### Tier 3: known to fans (330)
 
 - Alice Munro
 - Yann Martel
@@ -161,6 +161,306 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Farley Mowat
 - Marshall McLuhan
 - Donna Strickland
+- Chad Kroeger
+- Alex Lifeson
+- Burton Cummings
+- Randy Bachman
+- Tom Cochrane
+- Corey Hart
+- Deryck Whibley
+- Tory Lanez
+- PartyNextDoor
+- Daniel Caesar
+- Jessie Reyez
+- Charlotte Cardin
+- Mac DeMarco
+- Rufus Wainwright
+- Stompin' Tom Connors
+- Hank Snow
+- Glenn Gould
+- Oscar Peterson
+- Jann Arden
+- Serena Ryder
+- Jeff Healey
+- Tegan and Sara
+- Ruth B
+- Kiesza
+- Kaytranada
+- Peaches
+- Celine
+- Nickelback
+- Rush
+- The Tragically Hip
+- Arcade Fire
+- Barenaked Ladies
+- Simple Plan
+- Sum 41
+- Billy Talent
+- Our Lady Peace
+- Metric
+- The Guess Who
+- Bachman-Turner Overdrive — BTO
+- Loverboy
+- Crash Test Dummies
+- Arkells
+- Mother Mother
+- Elisha Cuthbert
+- Emily VanCamp
+- Kristin Kreuk
+- Tom Green
+- Jason Priestley
+- Rick Moranis
+- Andrea Martin
+- Dave Thomas
+- Phil Hartman
+- Tommy Chong
+- Glenn Ford
+- Walter Pidgeon
+- Norma Shearer
+- Yvonne De Carlo
+- Margot Kidder
+- Geneviève Bujold
+- Kim Cattrall
+- Victor Garber
+- James Doohan
+- Paul Gross
+- Rick Mercer
+- Colin Mochrie
+- Shay Mitchell
+- Taylor Kitsch
+- Jared Keeso
+- Mena Massoud
+- Avan Jogia
+- Annie Murphy
+- Emily Hampshire
+- Nathan Fielder
+- Mike Holmes
+- Property Brothers — Drew and Jonathan Scott
+- Don Cherry
+- Ron MacLean
+- Peter Mansbridge
+- Peter Jennings
+- Morley Safer
+- Monty Hall
+- Jason Reitman
+- Norman Jewison
+- Atom Egoyan
+- Xavier Dolan
+- Sarah Polley
+- Guy Maddin
+- Jean-Marc Vallée
+- Mack Sennett
+- Jack Warner
+- Linus Sebastian — Linus Tech Tips
+- xQc
+- VanossGaming
+- Mark Messier
+- Steve Yzerman
+- Patrick Roy
+- Martin Brodeur
+- Joe Sakic
+- Jean Béliveau
+- Bobby Hull
+- Brett Hull
+- Marcel Dionne
+- Paul Henderson
+- Eric Lindros
+- Jarome Iginla
+- Carey Price
+- Nathan MacKinnon
+- Mitch Marner
+- Marie-Philip Poulin
+- Cassie Campbell
+- Jonathan Toews
+- Scotty Bowman
+- Phil Esposito
+- Tim Horton
+- RJ Barrett
+- Kelly Olynyk
+- Tristan Thompson
+- Kia Nurse
+- Joey Votto
+- Larry Walker
+- Fergie Jenkins
+- Justin Morneau
+- Vladimir Guerrero Jr.
+- Russell Martin
+- Éric Gagné
+- Alphonso Davies
+- Christine Sinclair
+- Jonathan David
+- Kadeisha Buchanan
+- Atiba Hutchinson
+- Owen Hargreaves
+- Vasek Pospisil
+- Daniel Nestor
+- Ben Johnson
+- Bruny Surin
+- Perdita Felicien
+- Damian Warner
+- Marco Arop
+- Ethan Katzberg
+- Camryn Rogers
+- Percy Williams
+- Kylie Masse
+- Maggie Mac Neil
+- Mark Tewksbury
+- Kurt Browning
+- Elvis Stojko
+- Patrick Chan
+- Tessa Virtue
+- Scott Moir
+- Barbara Ann Scott
+- Brian Orser
+- Joannie Rochette
+- Nancy Greene
+- Mikaël Kingsbury
+- Erik Guay
+- Catriona Le May Doan
+- Cindy Klassen
+- Charles Hamelin
+- Kevin Martin
+- Jennifer Jones
+- Brad Gushue
+- Sandra Schmirler
+- Lennox Lewis
+- George Chuvalo
+- Rory MacDonald
+- Trish Stratus
+- Edge
+- Christian
+- Chris Jericho
+- Owen Hart
+- Kevin Owens
+- Sami Zayn
+- Roddy Piper — Rowdy Roddy Piper
+- Natalya
+- Nicholas Latifi
+- Paul Tracy
+- James Hinchcliffe
+- Brooke Henderson
+- Corey Conners
+- Nick Taylor
+- Adam Hadwin
+- Moe Norman
+- Sandra Post
+- Steve Bauer
+- Ryder Hesjedal
+- Silken Laumann
+- Rick Hansen
+- Chantal Petitclerc
+- Steve Fonyo
+- Charles Best
+- Wilder Penfield
+- William Osler
+- Reginald Fessenden
+- Sandford Fleming
+- Joseph-Armand Bombardier — Bombardier
+- Elijah McCoy
+- Arthur McDonald
+- James Peebles
+- Willard Boyle
+- Geoffrey Hinton
+- Yoshua Bengio
+- James Gosling
+- Mike Lazaridis
+- Stewart Butterfield
+- Tobi Lütke
+- Vitalik Buterin
+- Abraham Gesner
+- John Hopps
+- Maud Menten
+- Nellie McClung
+- Emily Murphy
+- Agnes Macphail
+- Viola Desmond
+- Mary Ann Shadd
+- Kim Campbell
+- Paul Martin
+- Joe Clark
+- John Diefenbaker
+- Jack Layton
+- Mackenzie King — William Lyon Mackenzie King
+- Robert Borden
+- Louis St. Laurent
+- John Turner
+- René Lévesque
+- Pierre Poilievre
+- Jagmeet Singh
+- Chrystia Freeland
+- Doug Ford
+- Rob Ford
+- Adrienne Clarkson
+- Julie Payette
+- Michaëlle Jean
+- Mary Simon
+- Joseph Brant — Thayendanegea
+- Isaac Brock
+- Samuel de Champlain — Champlain
+- Billy Bishop
+- John McCrae
+- Roméo Dallaire
+- Robertson Davies
+- Margaret Laurence
+- Gabrielle Roy
+- Mavis Gallant
+- Douglas Coupland
+- William Gibson
+- Emily St. John Mandel
+- Rohinton Mistry
+- Lawrence Hill
+- Stephen Leacock
+- Robert Service
+- Pauline Johnson
+- Dennis Lee
+- Gordon Korman
+- Kenneth Oppel
+- Louise Penny
+- Malcolm Gladwell
+- Naomi Klein
+- Steven Pinker
+- Jordan Peterson
+- Tom Thomson
+- Lawren Harris
+- A. Y. Jackson
+- Norval Morrisseau
+- Alex Colville
+- Kenojuak Ashevak
+- Robert Bateman
+- Jean-Paul Riopelle
+- Edward Burtynsky
+- Frank Gehry
+- Moshe Safdie
+- Arthur Erickson
+- Linda Evangelista
+- Coco Rocha
+- Daria Werbowy
+- Winnie Harlow
+- Maye Musk
+- Kevin O'Leary
+- Arlene Dickinson
+- Robert Herjavec
+- Ted Rogers
+- Jim Pattison
+- Garrett Camp
+- Tim Hortons — Timmies
+- Anne of Green Gables — Anne Shirley
+- Group of Seven
+- Tecumseh
+- Grey Owl — Archibald Belaney
+- Mountie — Mounties | RCMP
+
+### Tier 4: obscure (9)
+
+- Wolverine — Logan
+- Robin Scherbatsky
+- Terrance and Phillip
+- Bob and Doug McKenzie
+- Dudley Do-Right
+- Captain Canuck
+- Santa Claus — Santa | Father Christmas
+- Elon Musk
+- Harriet Tubman
 
 ### Tier 6: rare jackpots (2)
 
@@ -171,4 +471,4 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Taylor Swift | Tom Hanks | Beyoncé | Barack Obama | Oprah | Ariana Grande | Hugh Jackman — "Famous, yes, but not Canadian."
+- Taylor Swift | Tom Hanks | Beyoncé | Barack Obama | Oprah | Ariana Grande | Hugh Jackman | Nicki Minaj | Selena Gomez | Ed Sheeran | Harry Styles | Adele | Jason Momoa — "Famous, yes, but not Canadian."

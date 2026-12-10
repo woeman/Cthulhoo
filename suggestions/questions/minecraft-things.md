@@ -6,7 +6,7 @@ Rules: Any mob, block, item, tool, food, biome or structure that appears in Mine
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (321 answers)
+## Accepted now (350 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,11 +21,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cow — Cows | Mooshroom
 - Sword — Diamond sword | Iron sword | Wooden sword | Stone sword | Netherite sword | Gold sword | Golden sword
 - Pickaxe — Diamond pickaxe | Pick | Iron pickaxe | Pickax
-- Steve — Alex
+- Steve — Alex | Steve skin | Alex skin
 - Ender Dragon — Dragon
 - TNT — Dynamite
 
-### Tier 2: common (106)
+### Tier 2: common (107)
 
 - Spider — Spiders | Cave spider
 - Villager — Villagers | Librarian | Farmer villager
@@ -90,7 +90,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bedrock
 - Dirt — Grass block | Grass | Coarse dirt | Podzol | Mycelium
 - Stone — Cobblestone | Cobble | Mossy cobblestone | Smooth stone
-- Wood — Oak log | Log | Planks | Wood planks | Oak planks | Spruce | Birch | Jungle wood | Acacia | Dark oak | Mangrove | Cherry | Pale oak | Bamboo
+- Wood — Oak log | Log | Planks | Wood planks | Oak planks | Spruce | Birch | Jungle wood | Acacia | Dark oak | Mangrove | Cherry | Pale oak | Bamboo | Oak | Oak wood
 - Sand — Sandstone | Red sand | Gravel
 - Glass — Glass pane | Stained glass
 - Crafting table — Workbench | Crafting bench
@@ -133,8 +133,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Note block — Jukebox | Music disc
 - Piston — Sticky piston | Observer | Hopper | Dispenser | Dropper | Lever | Button | Pressure plate | Repeater | Comparator
 - Spawner — Monster spawner | Trial spawner
+- Flint
 
-### Tier 3: known to fans (181)
+### Tier 3: known to fans (208)
 
 - Netherrack
 - Soul sand
@@ -317,8 +318,35 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Giant
 - Brown mooshroom
 - Tropical fish bucket — Axolotl bucket | Bucket of fish
+- Pillager captain — Raid captain
+- Copper golem
+- Ghastling
+- Dried ghast
+- Resin — Resin clump | Resin bricks
+- Eyeblossom
+- Sniffer egg
+- Tinted glass
+- Mangrove propagule
+- Chiseled bookshelf
+- Bamboo raft
+- Pink petals
+- Rabbit stew
+- Beetroot soup
+- Honey bottle
+- Sweet berries
+- Carpet
+- Flower pot
+- Respawn anchor
+- Lodestone
+- Ari
+- Kai
+- Makena
+- Efe
+- Zuri
+- Notch — Markus Persson
+- Enchantment — Enchantments | Mending | Silk Touch | Unbreaking | Sharpness
 
-### Tier 4: obscure (21)
+### Tier 4: obscure (22)
 
 - Command block minecart
 - Jigsaw block
@@ -341,14 +369,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ominous banner
 - Ominous bottle
 - Breeze rod
+- Jack Black
 
 ### Tier 6: rare jackpots (1)
 
 - Petrified oak slab
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
 - Herobrine — "A creepypasta legend, never actually in the game. Mojang still jokes it was removed."
-- Roblox | Fortnite | Terraria | Mario | Pokémon — "That is a different game, diver."
+- Roblox | Fortnite | Terraria | Mario | Pokémon | Among Us | Zelda | Sonic | Animal Crossing | Stardew Valley | Grand Theft Auto | GTA — "That is a different game, diver."
+- Entity 303 — "Another creepypasta ghost. Never in the game, whatever the forums say."

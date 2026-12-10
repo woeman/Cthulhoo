@@ -6,18 +6,18 @@ Rules: Any country with some of its land between the Tropic of Cancer and the Tr
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (123 answers)
+## Accepted now (127 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
 - Brazil — Brasil | Brazill
-- Indonesia — Indonisia | Indonesa | Indoneisa
-- Thailand — Thiland | Tailand | Thialand
+- Indonesia — Indonisia | Indonesa | Indoneisa | Bali
+- Thailand — Thiland | Tailand | Thialand | Siam
 - Australia — Austraila | Australa | Straya
-- Philippines — Phillipines | Philipines | Phillippines | Philipenes
-- India — Indya
+- Philippines — Phillipines | Philipines | Phillippines | Philipenes | Pilipinas
+- India — Indya | Bharat
 - Mexico — Méjico | Mexiko
 - Fiji — Fijji
 - Jamaica — Jamacia | Jamiaca
@@ -56,7 +56,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Egypt — Egipt
 - Puerto Rico
 
-### Tier 3: known to fans (57)
+### Tier 3: known to fans (61)
 
 - Bolivia — Bolivar
 - Paraguay — Paraguai
@@ -115,6 +115,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mauritius — Mauritious
 - Seychelles
 - United Kingdom — UK | Britain | Cayman Islands | British Virgin Islands | Turks and Caicos | Anguilla | Montserrat
+- Guam — American Samoa | US Virgin Islands | Northern Mariana Islands
+- Aruba — Curaçao | Sint Maarten
+- Hong Kong
+- Macau — Macao
 
 ### Tier 4: obscure (24)
 
@@ -151,7 +155,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Japan — Nippon
 
-## Refused on purpose (6)
+## Refused on purpose (8)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
@@ -159,5 +163,7 @@ These are refused with the reason shown. If one of them is in fact a right answe
 - Qatar | Bahrain | Kuwait — "These Gulf states lie north of the Tropic of Cancer."
 - Uruguay — "The whole country lies south of the Tropic of Capricorn."
 - Nepal | Bhutan — "Just north of the line. Close, but not tropical."
-- New Guinea — "That island is shared by two countries. Which one?"
+- New Guinea | Borneo | Hispaniola — "That island is shared by two countries. Which one?"
 - Tropics | Equator | Jungle | Rainforest | Caribbean | Africa | Pacific — "Which country? The deep wants a name."
+- Spain | Portugal | Canary Islands | Madeira — "Their Atlantic islands lie north of the Tropic of Cancer, beaches or not."
+- Eswatini | Swaziland | Lesotho — "Just south of the Tropic of Capricorn."

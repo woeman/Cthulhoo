@@ -6,34 +6,34 @@ Rules: Any animal, plant or thing you could spot in a rock pool on the seashore 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (97 answers)
+## Accepted now (178 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (10)
 
-- Crab — Crabs | Shore crab | Rock crab | Little crab
+- Crab — Crabs | Shore crab | Rock crab | Little crab | Purple shore crab | Red rock crab
 - Starfish — Sea star | Sea stars | Starfishes
-- Sea anemone — Anemone | Anemones | Sea anemones | Anenome | Anemoney | Waratah anemone
-- Seaweed — Kelp | Algae | Seaweeds
+- Sea anemone — Anemone | Anemones | Sea anemones | Anenome | Anemoney | Waratah anemone | Beadlet anemone | Strawberry anemone | Snakelocks anemone
+- Seaweed — Kelp | Algae | Seaweeds | Wrack | Bladderwrack
 - Hermit crab — Hermit crabs | Hermit
 - Shells — Shell | Seashell | Seashells
-- Sea urchin — Urchin | Urchins | Sea urchins | Sea egg
-- Small fish — Fish | Little fish | Fishes
+- Sea urchin — Urchin | Urchins | Sea urchins | Sea egg | Purple urchin | Black urchin | Long-spined urchin
+- Small fish — Fish | Little fish | Fishes | Tiny fish | Baby fish
 - Snail — Snails | Sea snail | Sea snails
-- Octopus — Octopuses | Octopi | Little octopus
+- Octopus — Octopuses | Octopi | Little octopus | Baby octopus
 
 ### Tier 2: common (29)
 
 - Blue-ringed octopus — Blue-ring octopus
-- Periwinkle — Periwinkles | Winkle | Winkles | Nerite | Nerites | Black nerite
+- Periwinkle — Periwinkles | Winkle | Winkles | Nerite | Nerites | Black nerite | Black periwinkle | Blue periwinkle
 - Limpet — Limpets
-- Barnacle — Barnacles
-- Mussel — Mussels | Blue mussel
+- Barnacle — Barnacles | Goose barnacle | Acorn barnacle
+- Mussel — Mussels | Blue mussel | Hairy mussel | Muscle | Muscles
 - Oyster — Oysters | Rock oyster | Sydney rock oyster
-- Shrimp — Shrimps | Prawn | Prawns | Rock pool shrimp
-- Sea slug — Sea slugs | Nudibranch | Nudibranchs | Sea hare | Sea hares
-- Sea cucumber — Sea cucumbers | Bêche-de-mer
+- Shrimp — Shrimps | Prawn | Prawns | Rock pool shrimp | Ghost shrimp | Glass shrimp
+- Sea slug — Sea slugs | Nudibranch | Nudibranchs | Sea hare | Sea hares | Sea lemon
+- Sea cucumber — Sea cucumbers | Bêche-de-mer | Trepang
 - Neptune's necklace — Bubble weed | Sea grapes
 - Cunjevoi — Sea squirt | Sea squirts | Cunje | Ascidian
 - Chiton — Chitons | Coat of mail shell
@@ -41,21 +41,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Turban shell — Turban snail | Cat's eye | Cats eye shell | Warrener
 - Abalone — Paua | Ormer
 - Goby — Gobies | Blenny | Blennies | Rock pool fish
-- Jellyfish — Bluebottle | Bluebottles | Jelly | Portuguese man o' war
-- Sea lettuce — Green algae | Green seaweed | Sea grass
+- Jellyfish — Bluebottle | Bluebottles | Jelly | Portuguese man o' war | Moon jellyfish | Blue blubber
+- Sea lettuce — Green algae | Green seaweed | Sea grass | Ulva
 - Coral — Corals
 - Sponge — Sponges | Sea sponge
-- Pebbles — Rocks | Stones | Sand | Gravel
+- Pebbles — Rocks | Stones | Sand | Gravel | Boulders | Shingle
 - Water — Salt water | Seawater
 - Tube worm — Tube worms | Worms | Sea worm | Bristle worm | Fanworm | Feather duster worm
 - Sea lice — Sea louse | Isopod | Isopods | Sea slater | Sea slaters
 - Rock lobster — Crayfish | Lobster | Spiny lobster
 - Brittle star — Brittle stars | Serpent star
-- Seagull — Seagulls | Gull | Gulls
+- Seagull — Seagulls | Gull | Gulls | Silver gull
 - Driftwood
-- Rubbish — Litter | Plastic | Bottle cap | Bottle
+- Rubbish — Litter | Plastic | Bottle cap | Bottle | Fishing line | Fishing hook | Plastic bag | Microplastics | Nurdles | Bottle top
 
-### Tier 3: known to fans (47)
+### Tier 3: known to fans (124)
 
 - Cuttlefish — Cuttlebone | Cuttle
 - Squid — Baby squid
@@ -104,8 +104,85 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ripples — Reflection | Clouds | Sky
 - Kids with buckets — Bucket | Net | Fishing net | Magnifying glass | Kids
 - Bird — Oystercatcher | Heron | Reef heron | Egret | Cormorant | Kingfisher
+- Sculpin — Tidepool sculpin
+- Rock cod
+- Leatherjacket
+- Damselfish
+- Sergeant major
+- Wrasse
+- Rockling
+- Shanny
+- Butterfish
+- Flathead
+- Flounder
+- Striped catfish
+- Blue dragon — Glaucus
+- By-the-wind sailor — Velella
+- Blue button — Porpita
+- Violet snail
+- Fireworm
+- Ragworm
+- Lugworm
+- Jewel anemone
+- Tube anemone
+- Sand crab — Mole crab
+- Velvet crab
+- Edible crab — Brown crab
+- Green crab
+- Hairy crab
+- Mud crab
+- Sally Lightfoot — Lightfoot crab
+- Shame-faced crab
+- Squat lobster
+- Slipper lobster — Moreton Bay bug
+- Cleaner shrimp
+- Harlequin shrimp
+- Sunflower star — Sunflower sea star
+- Bat star
+- Ochre star — Ochre sea star
+- Crown-of-thorns starfish — Crown of thorns
+- Blue starfish — Blue sea star
+- Slate pencil urchin — Pencil urchin
+- Collector urchin
+- Irish moss — Carrageen
+- Dulse
+- Laver
+- Sea spaghetti — Thongweed
+- Toothed wrack
+- Channelled wrack
+- Spiral wrack
+- Egg wrack
+- Oarweed
+- Sugar kelp
+- Crayweed
+- Sargassum
+- Caulerpa
+- Encrusting algae
+- Lichen — Sea ivory
+- Moon snail — Necklace shell
+- Murex
+- Triton — Triton shell
+- Helmet shell
+- Olive shell
+- Auger shell
+- Conch
+- Volute
+- Baler shell
+- Keyhole limpet
+- Slipper limpet
+- Venus shell
+- Ark shell
+- Jingle shell
+- Salp
+- Sea foam — Foam
+- Bubbles
+- Footprints
+- Mermaid — Mermaids
+- Sea-Monkeys
+- Clownfish — Nemo
+- Dory
 
-### Tier 4: obscure (8)
+### Tier 4: obscure (11)
 
 - Sea hare ink — Purple ink
 - Sea gooseberry — Ctenophore
@@ -115,19 +192,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spanish dancer
 - Pink sea fan — Sea fan | Gorgonian
 - Sea mat — Bryozoan | Bryozoans | Lace coral
+- Sea snake
+- Peanut worm
+- Cthulhu
 
 ### Tier 5: expert (2)
 
 - Anemone hermit — Hermit crab anemone
 - Sea potato — Heart urchin
 
-### Tier 6: rare jackpots (1)
+### Tier 6: rare jackpots (2)
 
 - Shore crab larva — Megalopa
+- Dead man's fingers
 
 ## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Shark | Great white | Dolphin | Whale | Seal — "Too big for a rock pool. Try something smaller."
-- Pool | Rockpool — "Which thing in it? The deep wants a name."
+- Shark | Great white | Dolphin | Whale | Seal | Orca | Killer whale | Walrus | Manta ray | Swordfish | Marlin | Tuna | Kraken — "Too big for a rock pool. Try something smaller."
+- Pool | Rockpool | Tidal pool | Tide pool | Rockpooling | Low tide | Beach | Ocean — "Which thing in it? The deep wants a name."

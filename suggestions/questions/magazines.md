@@ -6,16 +6,16 @@ Rules: Any real magazine, past or present, printed or online, for any audience; 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (298 answers)
+## Accepted now (463 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (11)
 
 - Time — Time Magazine | Tyme
-- Vogue — Vogue magazine | Vouge | Voge | Teen Vogue
+- Vogue — Vogue magazine | Vouge | Voge | Teen Vogue | Vogue Australia | British Vogue | Vogue Italia
 - National Geographic — Nat Geo | National Geographic Magazine | National Geographics | Nat Geographic
-- Rolling Stone — Rolling Stone magazine | Rolling Stones magazine
+- Rolling Stone — Rolling Stone magazine | Rolling Stones magazine | Rolling Stone Australia
 - The Economist
 - Cosmopolitan — Cosmo | Cosmopoliton
 - Woman's Day — Women's Day | Woman's Day magazine
@@ -24,15 +24,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The New Yorker
 - Australian Women's Weekly — Women's Weekly | AWW
 
-### Tier 2: common (92)
+### Tier 2: common (99)
 
-- Forbes — Forbes magazine
+- Forbes — Forbes magazine | Forbes Australia
 - Fortune — Fortune magazine
 - Wired — Wired magazine
-- Elle — Elle magazine
+- Elle — Elle magazine | Elle Australia
 - Harper's Bazaar — Harper's Bazar | Bazaar
 - Vanity Fair — Vanity Fare
-- GQ — Gentlemen's Quarterly
+- GQ — Gentlemen's Quarterly | GQ Australia
 - Esquire — Esquire magazine
 - Marie Claire — Marie Clare | Mary Claire
 - Glamour — Glamour magazine | Glamor
@@ -118,8 +118,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Prospect — Prospect magazine
 - The Bulletin — The Sydney Bulletin
 - Time Out
+- Playboy
+- Ralph
+- FHM
+- Maxim
+- Zoo Weekly
+- Loaded
+- Arena
 
-### Tier 3: known to fans (140)
+### Tier 3: known to fans (286)
 
 - Interview — Interview magazine
 - W — W magazine
@@ -261,8 +268,154 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sight & Sound
 - Cahiers du Cinéma
 - Premiere — Premiere magazine
+- TV Hits
+- Barbie magazine
+- Disney Adventures
+- Sesame Street magazine
+- Scholastic News
+- Weekly Reader
+- Boy's Own — Boy's Own Paper
+- Tiger Beat
+- Bop
+- J-14
+- Twist
+- Popstar!
+- Sugar
+- Bliss
+- Mizz
+- Just Seventeen — J17
+- Jackie
+- Cracked
+- National Lampoon
+- Spy
+- New Weekly
+- Madison
+- Vogue Living
+- House Beautiful
+- Homes & Gardens
+- Ideal Home
+- Real Simple
+- Martha Stewart Living
+- O, The Oprah Magazine — O magazine | Oprah magazine
+- Redbook
+- Ladies' Home Journal
+- Woman's Own
+- Family Circle
+- Parents
+- Mother & Baby
+- Good Weekend
+- Sunday Life
+- Olive
+- Jamie magazine
+- Healthy Food Guide
+- Foreign Affairs
+- Foreign Policy
+- The Walrus
+- Maclean's
+- The Listener
+- North & South
+- Reason
+- Dissent
+- Adbusters
+- Utne Reader
+- Whole Earth Catalog
+- Bust
+- Popular Photography
+- Digital Camera
+- Amateur Photographer
+- Make: — Make magazine
+- 2600 — 2600: The Hacker Quarterly
+- Linux Format
+- Maximum PC
+- T3
+- Stuff
+- Zzap!64
+- Your Sinclair
+- Amiga Power
+- Official PlayStation Magazine — OPM
+- Official Xbox Magazine — OXM
+- GamesMaster
+- Famitsu
+- GameFan
+- Next Generation
+- PC Format
+- PC Zone
+- Computer and Video Games — CVG
+- Mean Machines
+- The Surfer's Journal
+- Skateboarder
+- Transworld Snowboarding
+- Powder
+- Climbing — Rock and Ice
+- Backpacker
+- Mountain Bike Action
+- Dirt Rider
+- Cycle World
+- Motorcyclist
+- Golf World
+- Tennis magazine
+- The Cricketer — Wisden Cricket Monthly
+- Triathlete
+- Muscle & Fitness
+- Flex
+- Men's Fitness
+- Shape
+- Self
+- Yoga Journal
+- Classic Rock
+- Prog
+- Under the Radar
+- The Fader
+- Vibe
+- The Source
+- XXL
+- Paste
+- Clash
+- Beat magazine
+- Drum Media
+- Time Off
+- Rip It Up
+- DownBeat
+- JazzTimes
+- Gramophone
+- Limelight
+- Heat
+- Closer
+- Now magazine
+- Reveal
+- Life & Style
+- Chat
+- Pick Me Up
+- Take a Break
+- Woman & Home
+- AFR Magazine
+- Smart Investor
+- MoneyWeek
+- Investors Chronicle
+- Barron's
+- Entrepreneur
+- History Today
+- BBC History
+- American Heritage
+- Military History
+- Archaeology magazine
+- Geographical
+- Canadian Geographic
+- Air & Space
+- Flight International
+- Aviation Week
+- Nexus
+- Skeptical Inquirer — Skeptic
+- UFO Magazine
+- Nature
+- Science
+- The Lancet
+- BMJ
+- Viz — 2000 AD
+- The Dandy
+- Zine — Zines | Fanzine
 
-### Tier 4: obscure (54)
+### Tier 4: obscure (65)
 
 - Artforum
 - Frieze
@@ -318,14 +471,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kids Discover
 - Muse
 - Ask magazine
+- The Black Cat
+- Argosy
+- Black Mask
+- Galaxy Science Fiction
+- Fantasy & Science Fiction — F&SF
+- Asimov's
+- Interzone
+- Clarkesworld
+- Rue Morgue
+- HorrorHound
+- Video Watchdog
 
-### Tier 6: rare jackpots (1)
+### Tier 6: rare jackpots (2)
 
 - The Gentleman's Magazine
+- Fortean Times
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- The Age | Sydney Morning Herald | Herald Sun | The Australian | Daily Telegraph | New York Times | Washington Post | The Guardian | The Times — "That is a newspaper, not a magazine."
-- Marvel | DC Comics | Phantom — "A comic publisher or comic, not a magazine."
+- The Age | Sydney Morning Herald | Herald Sun | The Australian | Daily Telegraph | New York Times | Washington Post | The Guardian | The Times | The Saturday Paper | Financial Times | Wall Street Journal | The Courier-Mail | The Advertiser | The West Australian | USA Today | Daily Mail — "That is a newspaper, not a magazine."
+- Marvel | DC Comics | Phantom | Archie | Superman | Spider-Man | X-Men | Batman | Asterix | Tintin | Garfield | Peanuts — "A comic publisher or comic, not a magazine."
+- Facebook | Instagram | Reddit | YouTube | TikTok | Wikipedia | Google — "A website or app, not a magazine."
+- Dictionary | Encyclopedia | Phone book | Yellow Pages — "A book, not a magazine."
