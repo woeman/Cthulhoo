@@ -6,56 +6,56 @@ Rules: Any city in mainland China, Hong Kong or Macau, by its current or older E
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (359 answers)
+## Accepted now (477 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (3)
 
-- Beijing — Peking | Peiking | Bejing | Beijin | Beiping | Khanbaliq | Dadu
-- Shanghai — Shangai
-- Hong Kong — HK | Kowloon
+- Beijing — Peking | Peiking | Bejing | Beijin | Beiping | Khanbaliq | Dadu | Pekin | Peping | Cambaluc | Peking City | Beijing City
+- Shanghai — Shangai | Shanghai City
+- Hong Kong — HK | Kowloon | Hong Kong SAR | Victoria City | Heung Kong | Xianggang
 
 ### Tier 2: common (10)
 
-- Shenzhen — Shenzen
-- Guangzhou — Canton | Kwangchow
-- Wuhan
-- Chengdu — Chengtu
-- Xi'an — Sian | Chang'an
-- Macau — Macao | Macao SAR
-- Chongqing — Chungking
-- Tianjin — Tientsin
-- Nanjing — Nanking
-- Hangzhou — Hangchow
+- Shenzhen — Shenzen | Shumchun
+- Guangzhou — Canton | Kwangchow | Kwangchou | Guangchow
+- Wuhan — Hankou | Hankow | Wuchang
+- Chengdu — Chengtu | Chengdo
+- Xi'an — Sian | Chang'an | Hsi-an
+- Macau — Macao | Macao SAR | Aomen | Ou Mun
+- Chongqing — Chungking | Chongching | Chungching
+- Tianjin — Tientsin | Tianjing
+- Nanjing — Nanking | Nanching | Jinling | Jiankang | Nanjin
+- Hangzhou — Hangchow | Quinsay | Kinsay
 
-### Tier 3: known to fans (280)
+### Tier 3: known to fans (376)
 
-- Suzhou — Soochow
-- Harbin
-- Qingdao — Tsingtao | Tsingtau
-- Dalian — Dairen | Port Dalny
-- Xiamen — Amoy
+- Suzhou — Soochow | Suchow
+- Harbin — Haerbin | Kharbin
+- Qingdao — Tsingtao | Tsingtau | Chingtao
+- Dalian — Dairen | Port Dalny | Dalny
+- Xiamen — Amoy | Hsiamen
 - Kunming — Yunnan-fu
 - Guilin — Kweilin
 - Lhasa — Lasa
-- Shenyang — Mukden
+- Shenyang — Mukden | Fengtian | Moukden
 - Changsha
-- Zhengzhou
+- Zhengzhou — Chengchow
 - Jinan — Tsinan
-- Ningbo
-- Fuzhou — Foochow
+- Ningbo — Ningpo
+- Fuzhou — Foochow | Fuchow
 - Hefei
 - Nanning
-- Urumqi — Wulumuqi | Urumchi
-- Kashgar — Kashi
+- Urumqi — Wulumuqi | Urumchi | Tihwa | Dihua
+- Kashgar — Kashi | Kashghar
 - Dunhuang
-- Luoyang
-- Kaifeng
-- Datong
+- Luoyang — Loyang
+- Kaifeng — Bianliang
+- Datong — Tatung
 - Pingyao
 - Lijiang
-- Dali
+- Dali — Xiaguan
 - Yangshuo
 - Zhuhai
 - Dongguan
@@ -64,14 +64,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Haikou
 - Shantou — Swatow
 - Qufu
-- Changchun
+- Changchun — Hsinking
 - Taiyuan — Taiyuen
-- Shijiazhuang
+- Shijiazhuang — Shihkiachwang
 - Lanzhou — Lanchow
-- Xining
+- Xining — Sining
 - Yinchuan
-- Hohhot — Huhhot | Huhehaote
-- Guiyang
+- Hohhot — Huhhot | Huhehaote | Huhehot | Kweisui | Guisui
+- Guiyang — Kweiyang
 - Nanchang
 - Wuxi
 - Yangzhou
@@ -80,9 +80,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yiwu
 - Zhangjiajie
 - Chengde
-- Baotou
+- Baotou — Paotow
 - Tangshan
-- Yichang
+- Yichang — Ichang
 - Jingdezhen
 - Shaoguan
 - Meizhou
@@ -95,7 +95,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yunfu
 - Maoming
 - Yangjiang
-- Wuzhou
+- Wuzhou — Wuchow
 - Yulin
 - Guigang
 - Qinzhou
@@ -108,8 +108,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Qujing
 - Baoshan
 - Zhaotong
-- Pu'er
-- Tengchong
+- Pu'er — Simao | Szemao
+- Tengchong — Tengyueh
 - Shangri-La — Zhongdian
 - Ruili
 - Liupanshui
@@ -128,7 +128,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ziyang
 - Dujiangyan
 - Kangding
-- Wanzhou
+- Wanzhou — Wanhsien | Wanxian
 - Fuling
 - Hanzhong
 - Ankang
@@ -185,7 +185,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Penglai
 - Qinhuangdao
 - Beidaihe
-- Zhangjiakou
+- Zhangjiakou — Kalgan
 - Langfang
 - Cangzhou
 - Hengshui
@@ -267,9 +267,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Baicheng
 - Yanji
 - Hunchun
-- Dandong
+- Dandong — Antung | Andong
 - Jinzhou
-- Yingkou
+- Yingkou — Newchwang
 - Fuxin
 - Liaoyang
 - Panjin
@@ -277,7 +277,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chaoyang
 - Huludao
 - Benxi
-- Lushun
+- Lushun — Port Arthur | Ryojun
 - Jixi
 - Hegang
 - Shuangyashan
@@ -285,16 +285,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Heihe
 - Suihua
 - Mohe
-- Nyingchi
+- Nyingchi — Linzhi
 - Qamdo — Chamdo
 - Nagqu
-- Gyantse
+- Gyantse — Gyangze
 - Tsetang — Zedang
 - Delingha
 - Yushu
-- Korla
+- Korla — Kuerle
 - Aksu
-- Yining — Ghulja
+- Yining — Ghulja | Kuldja | Kulja
 - Altay
 - Hami — Kumul
 - Shihezi
@@ -311,52 +311,148 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wanning
 - Boao
 - Sansha
+- Jiyuan
+- Gongyi
+- Xinzheng
+- Shouguang
+- Zoucheng
+- Longkou
+- Laizhou
+- Rongcheng
+- Jimo
+- Jiaozhou — Kiaochow
+- Zhuozhou
+- Dingzhou
+- Renqiu
+- Shanhaiguan
+- Jiexiu
+- Xiaoyi
+- Fenyang
+- Wutaishan — Wutai
+- Xilinhot
+- Ulanhot
+- Arxan — Arshan
+- Dongsheng
+- Wafangdian
+- Pulandian
+- Xingcheng
+- Meihekou
+- Tumen
+- Gongzhuling
+- Suifenhe
+- Wudalianchi
+- Hulin
+- Hailin
+- Ning'an
+- Acheng
+- Jinjiang
+- Shishi
+- Cixi
+- Yuyao
+- Zhuji
+- Dongyang
+- Rui'an
+- Yueqing
+- Taicang
+- Jishou
+- Liuyang
+- Liling
+- Ruijin
+- Jinggangshan
+- Xiantao
+- Tianmen
+- Qianjiang
+- Wudangshan — Wudang
+- Wuyuan
+- Xingyi
+- Duyun
+- Renhuai — Maotai | Moutai
+- Lincang
+- Chuxiong
+- Mengzi
+- Gejiu
+- Jianshui
+- Wenshan
+- Mangshi — Luxi
+- Langzhong
+- Xichang
+- Barkam — Ma'erkang
+- Guanghan
+- Songpan
+- Jiuzhaigou
+- Huayin
+- Hancheng
+- Lintong
+- Jinchang
+- Baiyin
+- Hezuo
+- Xiahe
+- Yumen
+- Lingwu
+- Qingtongxia
+- Wuzhishan
+- Dongfang
+- Lingshui
+- Dongxing
+- Yongchuan
+- Hechuan
+- Jiangjin
+- Fengjie
+- Wujiaqu
+- Alashankou
+- Khorgas — Horgos
+- Fukang
+- Tashkurgan
+- Shannan — Lhoka
+- Shiquanhe — Ngari
+- Tingri
+- Zhangmu
 
-### Tier 4: obscure (65)
+### Tier 4: obscure (86)
 
 - Anshan
 - Fushun
 - Jilin
 - Daqing
-- Qiqihar
+- Qiqihar — Tsitsihar
 - Mudanjiang
 - Jiamusi
-- Baoding
+- Baoding — Paoting
 - Handan
 - Zibo
-- Yantai
-- Weihai
+- Yantai — Chefoo | Zhifu
+- Weihai — Weihaiwei
 - Linyi
 - Weifang
 - Xuzhou
 - Lianyungang
 - Nantong
 - Changzhou
-- Zhenjiang
+- Zhenjiang — Chinkiang
 - Huzhou
 - Jiaxing
 - Jinhua
-- Quanzhou
+- Quanzhou — Zaitun | Zayton
 - Zhangzhou
 - Putian
 - Ganzhou
-- Jiujiang
+- Jiujiang — Kiukiang
 - Wuhu
 - Anqing
-- Huangshan
+- Huangshan — Tunxi
 - Xiangyang
-- Jingzhou
-- Yueyang
+- Jingzhou — Shashi | Jiangling
+- Yueyang — Yochow
 - Hengyang
 - Zhuzhou
 - Xiangtan
 - Shaoshan
 - Zhanjiang
 - Huizhou
-- Jiangmen
+- Jiangmen — Kongmoon
 - Zhongshan
 - Liuzhou
-- Beihai
+- Beihai — Pakhoi
 - Zunyi
 - Panzhihua
 - Mianyang
@@ -368,25 +464,49 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nanchong
 - Xianyang
 - Baoji
-- Yan'an
+- Yan'an — Yenan
 - Tianshui
 - Jiayuguan
-- Golmud
+- Golmud — Ge'ermu | Golmo
 - Karamay
-- Turpan
-- Hotan
-- Shigatse
+- Turpan — Turfan | Tulufan
+- Hotan — Khotan | Hetian
+- Shigatse — Xigaze | Rikaze
 - Kaili
 - Yuxi
-- Jinghong
+- Jinghong — Xishuangbanna | Banna | Sipsongpanna
+- Tsuen Wan
+- Sha Tin
+- Tuen Mun
+- Yuen Long
+- Tai Po
+- Tseung Kwan O
+- Tung Chung
+- Mong Kok
+- Causeway Bay
+- Lantau
+- Taipa
+- Coloane
+- Cotai
+- Zhouzhuang
+- Tongli
+- Xitang
+- Nanxun
+- Luzhi
+- Zhujiajiao
+- Xanadu
+- Kowloon Walled City — Walled City
 
-### Tier 6: rare jackpots (1)
+### Tier 6: rare jackpots (2)
 
 - Kangbashi — Ordos Kangbashi
+- Fengdu — Fengdu Ghost City | Ghost City | Ghost City of Fengdu
 
-## Refused on purpose (2)
+## Refused on purpose (4)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- China | Tibet | Xinjiang | Guangdong | Sichuan | Yunnan | Inner Mongolia | Manchuria | Yangtze | Great Wall — "A province, region or landmark, not a city."
-- Taipei | Tokyo | Seoul | Singapore | Ulaanbaatar | Pyongyang | Hanoi — "A great city, but not in China."
+- China | Tibet | Xinjiang | Guangdong | Sichuan | Yunnan | Inner Mongolia | Manchuria | Yangtze | Great Wall | Shaanxi | Jiangsu | Heilongjiang | Forbidden City | Terracotta Army | Three Gorges | Three Gorges Dam | West Lake | The Bund | Potala Palace — "A province, region or landmark, not a city."
+- Taipei | Tokyo | Seoul | Singapore | Ulaanbaatar | Pyongyang | Hanoi | Vladivostok | Kathmandu | Bangkok | Kuala Lumpur | Manila | Osaka | Kyoto — "A great city, but not in China."
+- Cathay | Middle Kingdom — "An old name for China itself, not a city."
+- Chinatown — "A neighbourhood far from China, not a city in it."

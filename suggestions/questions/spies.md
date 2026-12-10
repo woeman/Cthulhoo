@@ -6,17 +6,17 @@ Rules: Any famous spy, secret agent, double agent or spymaster from history or f
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (345 answers)
+## Accepted now (457 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- James Bond — Bond | 007 | Double O Seven | Agent 007 | Bond James Bond | Jame Bond | Commander Bond
+- James Bond — Bond | 007 | Double O Seven | Agent 007 | Bond James Bond | Jame Bond | Commander Bond | Bond 007 | Agent James Bond | 007 James Bond
 - Mata Hari — Margaretha Zelle | Margaretha MacLeod | Mata Harry
-- Jason Bourne — Bourne | David Webb | The Bourne Identity
+- Jason Bourne — Bourne | David Webb | The Bourne Identity | Bourne CIA
 - Kim Philby — Philby | Harold Philby | Harold Kim Philby | Kim Philbey
-- Ethan Hunt — Mission Impossible
+- Ethan Hunt — Mission Impossible | IMF agent | Impossible Missions Force
 - Austin Powers — International Man of Mystery | Austin Danger Powers
 
 ### Tier 2: common (94)
@@ -116,7 +116,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tokyo Rose
 - Axis Sally
 
-### Tier 3: known to fans (244)
+### Tier 3: known to fans (356)
 
 - Bridge of Spies — Glienicke Bridge
 - Fritz Duquesne — Duquesne
@@ -362,13 +362,126 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chelsea Manning
 - Reality Winner
 - Julian Assange — Assange
+- Kitty Harris
+- George Koval
+- Sylvia Rafael
+- Sidney Cotton
+- Charles Spry — Sir Charles Spry
+- Witness K
+- Yvonne Cormeau
+- Cecily Lefort
+- Diana Rowden
+- Madeleine Damerment
+- Sonia Butt
+- Phyllis Latour
+- Jan Karski
+- Witold Pilecki — Pilecki
+- Hans Oster
+- Fritz Kolbe — George Wood
+- Josef Jakobs
+- Velvalee Dickinson — Doll Woman
+- Anatoliy Golitsyn — Golitsyn
+- Yuri Nosenko — Nosenko
+- Igor Gouzenko — Gouzenko
+- Pyotr Popov
+- Robert Lipka
+- Clayton Lonetree
+- Christopher Steele
+- Rainer Rupp — Topaz
+- Gabriele Gast
+- Valerie Plame — Plame
+- Jeffrey Delisle
+- Christine Fang — Fang Fang
+- Robert Cecil
+- John Thurloe — Thurloe
+- Sarah Emma Edmonds — Emma Edmonds
+- Control
+- Sun Tzu
+- Robert Baden-Powell — Baden-Powell
+- Noël Coward
+- Ernest Hemingway — Hemingway
+- Sherlock Holmes
+- Mycroft Holmes — Mycroft
+- Nomi
+- Paloma
+- René Mathis — Mathis
+- Bill Tanner
+- Alexander Conklin — Conklin
+- Rollin Hand
+- Cinnamon Carter
+- Barney Collier
+- Jerry Westerby
+- Ricki Tarr
+- Toby Esterhase
+- Percy Alleline
+- Magnus Pym
+- Diana Taverner
+- Roddy Ho
+- Catherine Standish
+- Shirley Dander
+- Louisa Guy
+- Min Harper
+- Lucas North
+- Zoe Reynolds
+- Chloe O'Brian
+- Tony Almeida
+- Michael Vaughn
+- Marcus Dixon
+- Arvin Sloane
+- Carolyn Martens
+- Konstantin
+- Jonathan Pine
+- Angela Burr
+- Malotru
+- John Clark
+- Owen Hendricks
+- Mason Kane
+- Nadia Sinh
+- Helen Webb
+- Cyril Figgis
+- Pam Poovey
+- Cheryl Tunt
+- Ray Gillette
+- Malory Archer
+- Hymie
+- Siegfried
+- Alexander Waverly
+- Tara King
+- Cathy Gale
+- Purdey
+- Neil Burnside
+- Nathan Muir
+- Tom Bishop
+- Roxy
+- Lorraine Broughton
+- Dominika Egorova
+- Susan Cooper
+- Rick Ford
+- EVA
+- Ada Wong
+- Totally Spies
+- Walter Beckett
+- Agent Oso
+- Spy Fox
+- Lucy Wilde
+- Yor Forger
+- Sean Connery — Connery
+- Roger Moore
+- Daniel Craig
+- Pierce Brosnan — Brosnan
+- Timothy Dalton
+- George Lazenby — Lazenby
+- Matt Damon
+- Tom Cruise
+- Alec Guinness
 
 ### Tier 6: rare jackpots (1)
 
 - Ninja — Shinobi | Mochizuki Chiyome | Hattori Hanzō
 
-## Refused on purpose (1)
+## Refused on purpose (2)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Spy | Secret agent | Agent | Double agent | Mole | Sleeper | Sleeper agent | Operative | Undercover cop | Assassin | MI5 | MI6 | CIA | KGB | ASIO | ASIS | FBI — "An agency or a kind of spy. Which one?"
+- Spy | Secret agent | Agent | Double agent | Mole | Sleeper | Sleeper agent | Operative | Undercover cop | Assassin | MI5 | MI6 | CIA | KGB | ASIO | ASIS | FBI | SIS | GCHQ | NSA | Mossad | Stasi | SVR | FSB | GRU | SMERSH | SPECTRE | KAOS | Five Eyes | OSS | SOE | Cheka | NKVD | Spook | Spooks | Secret service | Intelligence agency — "An agency or a kind of spy. Which one?"
+- Hercule Poirot | Poirot | Miss Marple | Inspector Clouseau | Clouseau — "A detective, not a spy."

@@ -10,21 +10,25 @@
    "aliases": [
     "Big Brother",
     "Orwell's 1984",
-    "Ninteen Eighty Four"
+    "Ninteen Eighty Four",
+    "Nineteen Eighty Four Orwell"
    ],
    "tier": 1
   },
   {
    "answer": "Brave New World",
    "aliases": [
-    "Brave New Word"
+    "Brave New Word",
+    "BNW",
+    "Brave New World Huxley"
    ],
    "tier": 1
   },
   {
    "answer": "The Handmaid's Tale",
    "aliases": [
-    "The Handmaiden's Tale"
+    "The Handmaiden's Tale",
+    "The Handmaid"
    ],
    "tier": 1
   },
@@ -33,7 +37,9 @@
    "aliases": [
     "Farenheit 451",
     "Fahrenheit",
-    "Farenheit"
+    "Farenheit",
+    "Farenheight 451",
+    "Fahrenheit 451 Bradbury"
    ],
    "tier": 1
   },
@@ -91,6 +97,9 @@
   },
   {
    "answer": "The Giver",
+   "aliases": [
+    "The Giver Quartet"
+   ],
    "tier": 2
   },
   {
@@ -99,12 +108,16 @@
     "The Scorch Trials",
     "The Death Cure",
     "The Kill Order",
-    "The Fever Code"
+    "The Fever Code",
+    "Maze Runner series"
    ],
    "tier": 2
   },
   {
    "answer": "A Clockwork Orange",
+   "aliases": [
+    "Clockwork"
+   ],
    "tier": 2
   },
   {
@@ -119,7 +132,9 @@
    "answer": "Do Androids Dream of Electric Sheep?",
    "aliases": [
     "Blade Runner",
-    "Electric Sheep"
+    "Electric Sheep",
+    "Do Androids Dream",
+    "Androids Dream of Electric Sheep"
    ],
    "tier": 2
   },
@@ -142,7 +157,8 @@
    "answer": "Oryx and Crake",
    "aliases": [
     "The Year of the Flood",
-    "MaddAddam"
+    "MaddAddam",
+    "Oryx"
    ],
    "tier": 2
   },
@@ -322,7 +338,8 @@
    "answer": "Scythe",
    "aliases": [
     "Thunderhead",
-    "The Toll"
+    "The Toll",
+    "Arc of a Scythe"
    ],
    "tier": 3
   },
@@ -352,7 +369,8 @@
     "Silo",
     "Shift",
     "Dust",
-    "Silo series"
+    "Silo series",
+    "Silo trilogy"
    ],
    "tier": 3
   },
@@ -777,7 +795,10 @@
   },
   {
    "answer": "The Slynx",
-   "tier": 3
+   "tier": 3,
+   "aliases": [
+    "Kys"
+   ]
   },
   {
    "answer": "Day of the Oprichnik",
@@ -1031,6 +1052,318 @@
   {
    "answer": "Prophet Song",
    "tier": 3
+  },
+  {
+   "answer": "Gathering Blue",
+   "aliases": [
+    "Messenger"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Mortal Engines",
+   "aliases": [
+    "Predator's Gold",
+    "Infernal Devices",
+    "A Darkling Plain"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "The House of the Scorpion",
+   "tier": 3
+  },
+  {
+   "answer": "Among the Hidden",
+   "tier": 3,
+   "aliases": [
+    "Shadow Children"
+   ]
+  },
+  {
+   "answer": "City of Ember",
+   "tier": 3,
+   "aliases": [
+    "The People of Sparks"
+   ]
+  },
+  {
+   "answer": "Rot & Ruin",
+   "tier": 3
+  },
+  {
+   "answer": "Across the Universe",
+   "tier": 3
+  },
+  {
+   "answer": "Under the Never Sky",
+   "tier": 3
+  },
+  {
+   "answer": "The Jewel",
+   "tier": 3
+  },
+  {
+   "answer": "The Last Book in the Universe",
+   "tier": 3
+  },
+  {
+   "answer": "The Adoration of Jenna Fox",
+   "tier": 3
+  },
+  {
+   "answer": "The Book of Dave",
+   "tier": 3
+  },
+  {
+   "answer": "The Heart Goes Last",
+   "tier": 3
+  },
+  {
+   "answer": "High-Rise",
+   "tier": 3
+  },
+  {
+   "answer": "Kingdom Come",
+   "tier": 3
+  },
+  {
+   "answer": "The Unit",
+   "tier": 3
+  },
+  {
+   "answer": "Moxyland",
+   "tier": 3
+  },
+  {
+   "answer": "The Book of M",
+   "tier": 3
+  },
+  {
+   "answer": "The Plot Against America",
+   "tier": 3
+  },
+  {
+   "answer": "Fatherland",
+   "tier": 3
+  },
+  {
+   "answer": "SS-GB",
+   "tier": 3
+  },
+  {
+   "answer": "The Sound of His Horn",
+   "tier": 3
+  },
+  {
+   "answer": "The Possibility of an Island",
+   "tier": 3
+  },
+  {
+   "answer": "Submission",
+   "tier": 3
+  },
+  {
+   "answer": "Shades of Grey",
+   "tier": 3
+  },
+  {
+   "answer": "Infinite Detail",
+   "tier": 3
+  },
+  {
+   "answer": "Level 7",
+   "tier": 3
+  },
+  {
+   "answer": "Warday",
+   "tier": 3
+  },
+  {
+   "answer": "Malevil",
+   "tier": 3
+  },
+  {
+   "answer": "The Wild Shore",
+   "tier": 3
+  },
+  {
+   "answer": "Hard to Be a God",
+   "tier": 3
+  },
+  {
+   "answer": "The Ugly Swans",
+   "tier": 3
+  },
+  {
+   "answer": "The Emissary",
+   "tier": 3,
+   "aliases": [
+    "The Last Children of Tokyo"
+   ]
+  },
+  {
+   "answer": "Harmony",
+   "tier": 3
+  },
+  {
+   "answer": "Genocidal Organ",
+   "tier": 3
+  },
+  {
+   "answer": "The Fat Years",
+   "tier": 3
+  },
+  {
+   "answer": "Waste Tide",
+   "tier": 3
+  },
+  {
+   "answer": "The Light Pirate",
+   "tier": 3
+  },
+  {
+   "answer": "Our Missing Hearts",
+   "tier": 3
+  },
+  {
+   "answer": "The School for Good Mothers",
+   "tier": 3
+  },
+  {
+   "answer": "Chain-Gang All-Stars",
+   "tier": 3
+  },
+  {
+   "answer": "Terra Nullius",
+   "tier": 3
+  },
+  {
+   "answer": "The Old Lie",
+   "tier": 3
+  },
+  {
+   "answer": "Clade",
+   "tier": 3
+  },
+  {
+   "answer": "The Rain Heron",
+   "tier": 3
+  },
+  {
+   "answer": "Metropolis",
+   "tier": 3
+  },
+  {
+   "answer": "Island",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A utopia, the dystopia's hopeful twin. The deep lets it in, grudgingly."
+    }
+   ]
+  },
+  {
+   "answer": "Walden Two",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A utopia, the dystopia's hopeful twin. The deep lets it in, grudgingly."
+    }
+   ]
+  },
+  {
+   "answer": "Ecotopia",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A utopia, the dystopia's hopeful twin. The deep lets it in, grudgingly."
+    }
+   ]
+  },
+  {
+   "answer": "V for Vendetta",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A graphic novel, not a prose one, but the deep reads those too."
+    }
+   ]
+  },
+  {
+   "answer": "Snowpiercer",
+   "tier": 3,
+   "aliases": [
+    "Le Transperceneige"
+   ],
+   "lenient": [
+    {
+     "line": "A graphic novel, not a prose one, but the deep reads those too."
+    }
+   ]
+  },
+  {
+   "answer": "Y: The Last Man",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A graphic novel, not a prose one, but the deep reads those too."
+    }
+   ]
+  },
+  {
+   "answer": "Akira",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "A graphic novel, not a prose one, but the deep reads those too."
+    }
+   ]
+  },
+  {
+   "answer": "Ender's Game",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "Children trained for war by a world that lies to them. Close enough."
+    }
+   ]
+  },
+  {
+   "answer": "Dune",
+   "tier": 3,
+   "lenient": [
+    {
+     "line": "An empire of spice and fanatics. Not quite a dystopia, but the deep lets it in."
+    }
+   ]
+  },
+  {
+   "answer": "The Lottery",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A short story, not a novel, but the stones say enough."
+    }
+   ]
+  },
+  {
+   "answer": "The Minority Report",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "A short story, not a novel, but its pre-crime police are grim enough."
+    }
+   ]
+  },
+  {
+   "answer": "1Q84",
+   "tier": 4,
+   "lenient": [
+    {
+     "line": "Murakami's nod to Orwell, more strange than dystopian. The deep lets it in."
+    }
+   ]
   }
  ],
  "traps": [
@@ -1055,9 +1388,35 @@
     "Harry Potter",
     "Dracula",
     "The Hobbit",
-    "Pride and Prejudice"
+    "Pride and Prejudice",
+    "Frankenstein",
+    "Jane Eyre",
+    "Moby-Dick",
+    "Wuthering Heights",
+    "The Great Gatsby",
+    "To Kill a Mockingbird",
+    "The Catcher in the Rye",
+    "Of Mice and Men",
+    "Twilight",
+    "The Da Vinci Code"
    ],
    "reason": "A grim book in places, but not a dystopia."
+  },
+  {
+   "answer": "Gattaca",
+   "aliases": [
+    "The Matrix",
+    "Mad Max",
+    "Idiocracy",
+    "Equilibrium",
+    "The Purge",
+    "Elysium",
+    "Black Mirror",
+    "Squid Game",
+    "Westworld",
+    "Brazil"
+   ],
+   "reason": "A film or a show, not a novel."
   }
  ],
  "section": "Word play"

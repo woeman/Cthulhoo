@@ -6,37 +6,37 @@ Rules: Any brand or kind of sweet or savoury biscuit, cookie or cracker, by its 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (245 answers)
+## Accepted now (315 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (6)
 
-- Tim Tam — Tim Tams | Double Coat Tim Tam | Caramel Tim Tam
-- Anzac biscuit — Anzac | Anzac biscuits | Anzac cookie | Anzac bikkie
-- Oreo — Oreos | Oreo Thins
-- Chocolate chip cookie — Choc chip cookie | Chocolate chip | Choc chip
-- Shortbread — Shortbread fingers | Scottish shortbread | Walkers shortbread | Petticoat tails
-- Gingerbread — Gingerbread man | Ginger nut | Ginger nuts | Ginger snap | Gingerbread men | Ginger biscuit
+- Tim Tam — Tim Tams | Double Coat Tim Tam | Caramel Tim Tam | Tim Tam Dark | Dark Choc Tim Tam | White Tim Tam | Tim Tam Slam | Arnott's Tim Tam | Tim Tam Original
+- Anzac biscuit — Anzac | Anzac biscuits | Anzac cookie | Anzac bikkie | Anzac biccy | Anzac bikkies
+- Oreo — Oreos | Oreo Thins | Golden Oreo | Double Stuf Oreo | Double Stuff Oreo | Mega Stuf Oreo | Oreo cookie | Oreo cookies
+- Chocolate chip cookie — Choc chip cookie | Chocolate chip | Choc chip | Toll House cookie | Toll House | Chocolate chip cookies | Choc chip biscuit | Chocolate chip biscuit
+- Shortbread — Shortbread fingers | Scottish shortbread | Walkers shortbread | Petticoat tails | Shortbread biscuit | Shortbread biscuits
+- Gingerbread — Gingerbread man | Ginger nut | Ginger nuts | Ginger snap | Gingerbread men | Ginger biscuit | Gingerbread biscuit | Gingerbread cookie | Gingerbread house | Ginger nut biscuit | Gingersnaps
 
 ### Tier 2: common (32)
 
 - Arnott's Scotch Finger — Scotch Finger | Scotch Fingers
-- Monte Carlo — Monte Carlos
+- Monte Carlo — Monte Carlos | Arnott's Monte Carlo
 - Iced VoVo — Vovo | Ice VoVo
-- Mint Slice
+- Mint Slice — Mint Slices | Arnott's Mint Slice
 - Kingston — Kingstons
 - Venetian — Venetians
 - Teddy Bear — Teddy Bear biscuits | Teddies
-- Milk Arrowroot — Arrowroot | Milk Arrowroots
+- Milk Arrowroot — Arrowroot | Milk Arrowroots | Arrowroot biscuit | Arrowroot biscuits
 - Nice — Nice biscuits
-- Marie — Marie biscuit | Milk Coffee | Maria biscuit | Rich Marie | Marie Gold
+- Marie — Marie biscuit | Milk Coffee | Maria biscuit | Rich Marie | Marie Gold | Bolacha Maria
 - Granita
 - Butternut Snap — Butternut Snaps
 - Choc Ripple — Chocolate Ripple | Choc Ripples
 - Wagon Wheel — Wagon Wheels
 - Gaiety
-- Shapes
+- Shapes — Arnott's Shapes | Salt and Vinegar Shapes | Cheese and Bacon Shapes | Nacho Cheese Shapes | Sour Cream and Chives Shapes | Chicken Crimpy Shapes
 - Barbecue Shapes — BBQ Shapes
 - Pizza Shapes
 - Chicken Crimpy
@@ -54,18 +54,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Custard cream — Custard creams
 - Bourbon — Bourbon biscuit | Bourbons | Chocolate bourbon | Bourbon cream
 
-### Tier 3: known to fans (204)
+### Tier 3: known to fans (274)
 
 - Rich Tea
 - Jaffa Cake — Jaffa Cakes
 - Garibaldi
 - Penguin
-- Club
+- Club — Jacob's Club | Club biscuit
 - Party Ring — Party Rings
-- Fig roll — Fig rolls | Fig Newton | Fig Newtons | Fig biscuit
+- Fig roll — Fig rolls | Fig Newton | Fig Newtons | Fig biscuit | Fig Newtons cookie
 - Chips Ahoy
 - Snickerdoodle
-- Macaron — Macarons | Macaroon | Macaroons | Coconut macaroon
+- Macaron — Macarons | Macaroon | Macaroons | Coconut macaroon | French macaron | Macaroon biscuit
 - Biscotti — Cantucci | Biscotto | Cantuccini
 - Amaretti — Amaretto biscuit
 - Florentine — Florentines
@@ -77,7 +77,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oatmeal raisin — Oatmeal cookie | Oat cookie
 - Peanut butter cookie
 - Stroopwafel — Stroopwafels | Stroop waffle | Syrup waffle
-- Speculoos — Biscoff | Lotus biscuit | Lotus Biscoff
+- Speculoos — Biscoff | Lotus biscuit | Lotus Biscoff | Lotus | Lotus biscuits
 - Pocky
 - Fortune cookie — Fortune cookies
 - Wafer — Wafers | Pink wafer | Pink wafers
@@ -86,9 +86,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tiny Teddy — Tiny Teddies
 - Lebkuchen
 - Pfeffernüsse
-- Speculaas
+- Speculaas — Spekulatius
 - Madeleine — Madeleines
-- Langue de chat
+- Langue de chat — Lenguas de gato | Cat's tongue
 - Alfajor — Alfajores
 - Polvorón — Polvorones | Mexican wedding cookie | Russian tea cake | Snowball cookie
 - Rugelach
@@ -121,7 +121,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Strawberry Creams — Strawberry Cream
 - Coconut ring — Coconut rings
 - Malt biscuit — Malt biscuits
-- Super Wine
+- Super Wine — Wine biscuit | Wine biscuits
 - Toffee Pop — Toffee Pops
 - Krispie — Krispies
 - Mallowpuff — Mallowpuffs
@@ -149,7 +149,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sugar cookie — Sugar cookies
 - Butter cookie — Butter cookies | Danish butter cookies | Royal Dansk
 - Black and white cookie
-- Linzer cookie — Linzer cookies
+- Linzer cookie — Linzer cookies | Linzer Augen | Linzer eyes
 - Pinwheel cookies
 - Mallomars
 - Nutter Butter
@@ -164,7 +164,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Do-si-dos
 - Trefoils
 - Famous Amos
-- Milano — Milano cookies
+- Milano — Milano cookies | Mint Milano
 - Hydrox
 - Oatmeal chocolate chip
 - White chocolate macadamia — White choc macadamia | Macadamia cookie
@@ -191,7 +191,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sablé — Sables
 - Tuile — Tuiles
 - Spritz cookies — Spritzgebäck
-- Vanillekipferl
+- Vanillekipferl — Kipferl | Vanilla crescents
 - Zimtsterne — Zimtstern
 - Springerle
 - Pizzelle
@@ -206,7 +206,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gocciole
 - Ma'amoul
 - Ghraybeh
-- Kaak
+- Kaak — Kahk
 - Nankhatai
 - Parle-G
 - Good Day
@@ -260,6 +260,76 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Choco Pie
 - Tunnock's Teacake — Teacake
 - Chocolate wheaten
+- Farmbake — Farmbake cookies | Arnott's Farmbake | Choc Chip Farmbake
+- Byron Bay Cookies — Byron Bay cookie
+- Hokey pokey biscuit — Hokey pokey biscuits | Hokey pokey | Hokey pokey cookies
+- Chocolate Fingers — Cadbury Fingers | Choc fingers
+- Viennese whirl — Viennese whirls | Viennese fingers
+- Lemon puff — Lemon puffs
+- Romany Creams — Romany Cream
+- Tennis biscuits — Tennis biscuit
+- Eet-Sum-Mor
+- Zoo biscuits — Zoo biscuit
+- Rusk — Rusks | Ouma rusks | Beskuit
+- MoonPie — Moon pies
+- E.L. Fudge
+- Grasshopper cookies — Grasshoppers
+- Vienna Fingers
+- Chessmen
+- Mrs Fields — Mrs. Fields cookies
+- Crumbl cookie — Crumbl
+- Levain cookie
+- Biscuit rose de Reims — Biscuits roses
+- Navettes
+- Bredele
+- Basler Läckerli — Läckerli | Leckerli
+- Mailänderli
+- Brunsli
+- Chräbeli
+- Spitzbuben
+- Husarenkrapferl
+- Taralli
+- Pignoli
+- Anginetti
+- Ossi dei morti
+- Zaleti
+- Cuccidati
+- Toruń gingerbread — Piernik | Pierniki
+- Pryanik — Pryaniki | Tula pryanik
+- Koulourakia
+- Melomakarona
+- Carquinyolis
+- Bizcochitos — Biscochitos
+- Chocolinas
+- Obleas
+- Biscoito de polvilho
+- Sequilhos
+- Vaniljekranse — Danish vanilla rings
+- Finska pinnar
+- Drömmar
+- Hallongrottor — Raspberry caves
+- Serinakaker
+- Sandbakkels
+- Goro
+- Barazek
+- Koloocheh
+- Nan-e berenji
+- Pretz
+- Alfort
+- Country Ma'am
+- Khong Guan
+- Julie's — Julie's Peanut Butter Sandwich
+- 50-50 — Fifty Fifty
+- Milk Bikis
+- Nice Time
+- Little Hearts
+- Dark Fantasy
+- Walnut cookie — Hup toh soh
+- Pepero
+- Brownie — Brownies | Blondie | Blondies
+- Kinder Bueno — Bueno
+- Time Out
+- Black Thunder
 
 ### Tier 4: obscure (2)
 
@@ -270,9 +340,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Anzac tile — Anzac wafer
 
-## Refused on purpose (2)
+## Refused on purpose (3)
 
 These are refused with the reason shown. If one of them is in fact a right answer, say so.
 
-- Biscuit | Biscuits | Cookie | Cookies | Cracker | Crackers | Cake | Slice | Arnott's — "Which biscuit? The deep wants a name."
-- Scone | Scones | Muffin | Doughnut | Donut | Lamington | Pavlova | Croissant — "A sweet treat, but not a biscuit."
+- Biscuit | Biscuits | Cookie | Cookies | Cracker | Crackers | Cake | Slice | Arnott's | McVitie's | Keebler | Nabisco | Griffin's | Bahlsen | Pepperidge Farm | Britannia | Biscuit tin | Bikkie | Bikkies | Biccy — "Which biscuit? The deep wants a name."
+- Scone | Scones | Muffin | Doughnut | Donut | Lamington | Pavlova | Croissant | Cupcake | Cupcakes | Crumpet | Crumpets | Eclair | Cheesecake | Danish pastry — "A sweet treat, but not a biscuit."
+- Cookie Monster — "A Muppet who eats them, not one himself."
