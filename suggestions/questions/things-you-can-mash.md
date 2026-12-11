@@ -6,7 +6,7 @@ Rules: Any food that people commonly mash with a fork or masher, or squash smoot
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (69 answers)
+## Accepted now (71 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peas — Mushy peas | Pea | Smashed peas
 - Egg — Eggs | Egg and lettuce | Egg salad | Curried egg
 
-### Tier 2: common (22)
+### Tier 2: common (24)
 
 - Cauliflower — Cauli mash | Caulifower
 - Apple — Apples | Apple sauce | Stewed apple
@@ -31,7 +31,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beans — Refried beans | Baked beans | Black beans | Cannellini beans | Bean
 - Garlic — Garlic paste | Crushed garlic
 - Tuna — Tuna mornay | Salmon | Canned salmon | Sardines
-- Parsnip — Parsnips | Swede | Turnip | Turnips
+- Parsnip — Parsnips
+- Swede
+- Turnip — Turnips
 - Broccoli — Brocoli | Brocolli
 - Lentils — Lentil | Dal | Dhal
 - Butter — Garlic butter | Herb butter

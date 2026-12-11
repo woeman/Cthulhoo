@@ -110,9 +110,12 @@
    "answer": "Doorbell",
    "aliases": [
     "Doorbells",
-    "Buzzer",
-    "Intercom"
+    "Buzzer"
    ],
+   "tier": 1
+  },
+  {
+   "answer": "Intercom",
    "tier": 1
   },
   {
@@ -179,8 +182,13 @@
    "answer": "ATM",
    "aliases": [
     "Cash machine",
-    "Bank machine",
-    "Eftpos machine",
+    "Bank machine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eftpos machine",
+   "aliases": [
     "Eftpos",
     "Card machine",
     "Payment terminal"
@@ -364,12 +372,23 @@
   },
   {
    "answer": "Hair dryer",
+   "tier": 2
+  },
+  {
+   "answer": "Shaver",
    "aliases": [
-    "Shaver",
-    "Electric toothbrush",
-    "Electric razor",
-    "Straightener",
-    "Hair straightener"
+    "Electric razor"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Electric toothbrush",
+   "tier": 2
+  },
+  {
+   "answer": "Hair straightener",
+   "aliases": [
+    "Straightener"
    ],
    "tier": 2
   },

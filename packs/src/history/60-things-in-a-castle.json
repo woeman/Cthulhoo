@@ -538,14 +538,31 @@
   {
    "answer": "Catapult",
    "aliases": [
-    "Catapults",
-    "Trebuchet",
-    "Battering ram",
-    "Siege tower",
-    "Cannon",
-    "Cannons",
-    "Boiling oil"
+    "Catapults"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Battering ram",
+   "tier": 2
+  },
+  {
+   "answer": "Siege tower",
+   "tier": 2
+  },
+  {
+   "answer": "Cannon",
+   "aliases": [
+    "Cannons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Boiling oil",
+   "tier": 2
+  },
+  {
+   "answer": "Trebuchet",
    "tier": 2
   },
   {

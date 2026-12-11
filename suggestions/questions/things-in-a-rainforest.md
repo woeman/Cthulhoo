@@ -6,7 +6,7 @@ Rules: Any animal, plant, feature or thing you could find or see in a tropical o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (105 answers)
+## Accepted now (109 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -87,13 +87,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Logging — Deforestation | Chainsaw | Bulldozer
 - Noise — Bird calls | Buzzing | Croaking
 
-### Tier 3: known to fans (33)
+### Tier 3: known to fans (37)
 
 - Kinkajou
 - Coati — Coatimundi
 - Ocelot
 - Marmoset — Tamarin | Golden lion tamarin
-- Howler monkey — Spider monkey | Capuchin
+- Howler monkey
+- Spider monkey
+- Capuchin
 - Tarsier
 - Pangolin
 - Gibbon
@@ -115,7 +117,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rubber tree — Rubber
 - Vanilla
 - Pepper — Cinnamon | Spices
-- Mahogany — Teak | Ebony
+- Mahogany
+- Teak
+- Ebony
 - Queensland Daintree — Daintree | Amazon | Congo
 - Lyrebird
 - Bowerbird

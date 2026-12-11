@@ -6,7 +6,7 @@ Rules: Any machine, appliance, cooking method or power source that works by usin
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (73 answers)
+## Accepted now (75 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -48,16 +48,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Steam pump — Pumping engine | Mine pump | Newcomen engine
 - Steam catapult — Aircraft carrier | Carrier catapult
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (32)
 
 - Cappuccino — Latte | Flat white | Babyccino
-- Geyser — Old Faithful | Geysers | Hot springs | Fumarole
+- Geyser — Old Faithful | Geysers
+- Hot springs
+- Fumarole
 - Volcano — Volcanoes | Volcanic vent
 - Nuclear submarine — Submarine | Battleship | Warship
 - Hot water system — Hot water heater | Boiler | Water heater | Central heating | Radiator | Radiators
 - Steam heating — District heating | Steam pipes | Manhole steam
 - Distillery — Still | Distiller | Distillation | Water still
-- Steam distilled oils — Eucalyptus oil | Essential oils | Lavender oil
+- Essential oils — Steam distilled oils | Eucalyptus oil | Lavender oil
 - Brewery — Beer brewing | Brewing
 - Cannery — Canning | Bottling | Fowlers Vacola | Preserving jar
 - Laundry — Commercial laundry | Steam laundry | Steam press | Trouser press
@@ -74,7 +76,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Steam fire engine — Steam pumper | Fire engine
 - Flying Scotsman — Mallard | Stephenson's Rocket
 - Zig Zag Railway — Puffing Billy Railway
-- Titanic — RMS Titanic | Queen Mary | Ocean liner | Liners
+- Ocean liner — Titanic | RMS Titanic | Queen Mary | Liners
 - Steam tram — Steam bus | Steam omnibus
 - Clothes press — Tie press | Ironing press
 - Tamales — Idli | Couscous | Couscoussier | Puto | Bánh bao | Siopao

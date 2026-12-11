@@ -17,7 +17,9 @@ rules: Any person, room, machine or thing you would find in a hospital, by its e
 2 Thermometer | Thermometers | Temperature | Thermomiter
 2 X-ray | X-rays | Xray | X ray | X-ray machine | Scan | Scans
 2 Plaster cast | Cast | Casts | Broken arm | Broken leg | Sling | Splint
-2 Crutches | Crutch | Walking stick | Walker | Walking frame | Zimmer frame
+2 Crutches | Crutch
+2 Walking stick
+2 Walking frame | Walker | Zimmer frame
 2 Drip | IV | IV drip | Intravenous drip | Cannula | Saline | Drip stand
 2 Mask | Masks | Face mask | Surgical mask | Gloves | Rubber gloves | Gown | Hospital gown | Scrubs
 2 Heart monitor | Monitor | Machine that beeps | Beeping machine | Heart rate monitor | ECG | EKG

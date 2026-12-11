@@ -30,8 +30,12 @@ rules: Anything adults commonly carry to work in a bag, backpack, handbag or bri
 2 Book | Books | Kindle | E-reader | Novel | Magazine
 2 Tablet | iPad
 2 Travel card | Opal card | Myki | Go card | Transport card | Bus pass
-2 Hairbrush | Comb | Hair ties | Hair tie | Bobby pins | Hair clips | Scrunchie
-2 Deodorant | Perfume | Cologne | Body spray
+2 Hairbrush
+2 Comb
+2 Hair ties | Hair tie | Scrunchie
+2 Bobby pins | Hair clips
+2 Deodorant | Body spray
+2 Perfume | Cologne
 2 Sunscreen | Suncream | Sunblock
 2 Mints | Chewing gum | Gum | Breath mints | Lollies to share
 2 Toothbrush | Toothpaste | Floss | Dental floss
@@ -41,7 +45,9 @@ rules: Anything adults commonly carry to work in a bag, backpack, handbag or bri
 2 Mask | Face mask | Masks
 2 Business cards | Business card
 2 Spare clothes | Change of clothes | Spare shirt | Socks | Stockings | Tights
-2 Teacher's marking | Marking | Assignments | Exercise books | Test papers | Lesson plans | Whiteboard markers
+2 Teacher's marking | Marking | Assignments | Exercise books | Test papers
+2 Lesson plans
+2 Whiteboard markers
 2 Tool | Tools | Tape measure | Multitool | Pocket knife | Torch | Flashlight
 2 Uniform | Work uniform | Apron | Hi-vis | Hi vis | Safety vest | Name tag
 3 Pencil case | Stationery | Highlighters | Highlighter | Sticky notes | Post-it notes | Stapler
@@ -49,7 +55,8 @@ rules: Anything adults commonly carry to work in a bag, backpack, handbag or bri
 3 Tampons | Pads | Sanitary pads | Period products
 3 Nail file | Nail clippers | Tweezers
 3 Mirror | Compact | Compact mirror
-3 Band-aids | Bandaids | Plasters | First aid kit
+3 Band-aids | Bandaids | Plasters
+3 First aid kit
 3 Reusable bag | Shopping bag | Tote bag | Green bag
 3 Laptop stand | Mouse pad | Webcam | Adapter | Dongle | HDMI cable
 3 Tea bags | Teabags | Coffee sachets | Sugar | Milk
@@ -75,7 +82,7 @@ rules: Anything adults commonly carry to work in a bag, backpack, handbag or bri
 3 Lanyard with keys | Key card | Locker key
 3 Stethoscope | Scrubs | Nurse watch | Fob watch
 3 Hard hat | Steel cap boots | Steel caps | Work boots | Safety glasses | Earmuffs
-3 Paintbrush | Sketchbook | Drawing pad | Art supplies
+3 Art supplies | Paintbrush | Sketchbook | Drawing pad
 3 Camera | Camera lens | SD card | Memory card
 3 Knitting | Crochet | Knitting needles | Wool
 3 Protein bar | Protein shake | Shaker | Energy drink

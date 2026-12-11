@@ -6,7 +6,7 @@ Rules: Anything you might see, hear, wear or do at a street parade or march, lik
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (61 answers)
+## Accepted now (65 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clowns — Clown | Klowns
 - Police — Police officers | Cops | Police horses | Mounted police
 
-### Tier 2: common (30)
+### Tier 2: common (31)
 
 - Marching — March | Marchers | Soldiers | Veterans
 - Dancers — Dancing | Dance troupe | Dance group
@@ -31,11 +31,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Horses — Horse | Ponies
 - Fire engine — Fire truck | Firefighters | Firies
 - Vintage cars — Old cars | Classic cars | Convertible
-- Santa — Father Christmas | Santa Claus | Elves
+- Santa — Father Christmas | Santa Claus
+- Elves
 - Stilt walkers — Stilts | Stilt walker
 - Giant puppets — Puppets | Big heads | Mascots | Mascot
 - Bagpipes — Pipe band | Pipers | Bagpiper
-- Trumpets — Trombones | Tubas | Horns | Saxophone
+- Horns — Trumpets | Trombones | Tubas | Saxophone
 - Fireworks — Firework
 - Glitter — Sparkles | Sequins
 - Face paint — Face painting | Painted faces
@@ -56,7 +57,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wreaths — Poppies | Rosemary | Wreath
 - Rainbow flags — Rainbow | Pride flag | Mardi Gras
 
-### Tier 3: known to fans (20)
+### Tier 3: known to fans (23)
 
 - Grand marshal — Leader | Drum major | Mace
 - Majorettes — Majorette
@@ -65,14 +66,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bubbles — Bubble machine
 - Lanterns — Paper lanterns
 - Sashes — Sash | Rosettes
-- Megaphone — Microphone | Commentator | Announcer
+- Megaphone
+- Microphone
+- Announcer — Commentator
 - Route — Road closed | Detour
 - Portaloos — Toilets | Port-a-loo
 - Rubbish — Mess | Street sweepers | Clean-up
 - Folding chairs — Picnic rug | Esky
 - Sunscreen — Hats | Umbrellas
 - Ambulance — First aid | St John
-- Cowboys — Rodeo | Cattle
+- Cowboys — Rodeo
+- Cattle
 - Samba — Samba dancers | Feathers | Headdresses
 - Steel drums — Cymbals | Xylophone | Glockenspiel
 - Beads — Necklaces | Mardi Gras beads

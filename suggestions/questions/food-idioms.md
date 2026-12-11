@@ -6,7 +6,7 @@ Rules: Any common English idiom, saying or expression built on a food, drink or 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (156 answers)
+## Accepted now (157 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Walking on eggshells — Walk on eggshells | Treading on eggshells
 - Go bananas — Going bananas | Gone bananas | Bananas | Go banana
 
-### Tier 2: common (76)
+### Tier 2: common (77)
 
 - Have your cake and eat it — Have your cake and eat it too | You can't have your cake and eat it | Can't have your cake and eat it too
 - The icing on the cake — Cherry on top | Cherry on the cake
@@ -62,7 +62,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pie in the sky — Pie in sky
 - Have a finger in every pie — Finger in every pie | Fingers in many pies | A finger in the pie
 - Eat humble pie — Humble pie | Eating humble pie | Ate humble pie
-- Not worth a bean — Full of beans | Not a bean | Beans
+- Not worth a bean — Not a bean | Beans
+- Full of beans
 - Use your noodle — Use ya noodle
 - Carrot and stick — Carrot or stick | The carrot and the stick | Dangle a carrot | Carrot on a stick
 - When life gives you lemons — When life gives you lemons make lemonade | Make lemonade | Life gives you lemons

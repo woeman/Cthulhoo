@@ -30,7 +30,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trampoline — Trampolining | Trampolinist
 - Aerial silks — Silks | Aerial silk | Tissu | Spanish web
 - Hula hoop — Hula hooping | Hoops | Hoop act
-- Plate spinning — Plate spinner | Spinning plates
+- Plate spinning — Plate spinner | Spinning plates | Spin plates
 - Sword swallowing — Sword swallower
 - Strongman — Strongwoman
 - Magician — Magic | Magic act | Magic tricks
@@ -57,7 +57,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fortune teller — Fortune telling
 - Balancing act — Balancing
 - Trick cycling — Trick bike | BMX tricks
-- Skipping — Jump rope | Skipping rope
+- Skipping — Jump rope | Skipping rope | Skip | Skip rope
 - Whip cracking — Whip act
 - Rope tricks — Lasso | Trick roping
 - Cyr wheel
@@ -81,7 +81,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Catcher — Flyer | Base
 - Foot juggling — Antipodism | Icarian games
 - Hoop diving
-- Glass walking — Walking on glass
+- Glass walking — Walking on glass | Walk on glass
 - Quick change — Quick-change act
 - Equilibrist — Equilibristics
 - Funambulist — Funambulism | Ropewalker | Rope walking

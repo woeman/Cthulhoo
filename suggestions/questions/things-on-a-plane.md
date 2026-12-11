@@ -6,7 +6,7 @@ Rules: Anything you would see, use, eat or hear inside or on an aeroplane during
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (38 answers)
+## Accepted now (45 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pillow — Pillows | Blanket | Blankets | Neck pillow | Eye mask | Earplugs
 - Screen — Screens | TV | Movies | Films | Seat-back screen | In-flight entertainment | Entertainment
 
-### Tier 2: common (20)
+### Tier 2: common (25)
 
 - Tray table — Tray | Tray tables | Fold-down table
 - Overhead locker — Overhead lockers | Overhead bin | Overhead compartment | Luggage | Bags | Carry-on | Hand luggage | Suitcase
@@ -37,20 +37,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Passengers — Passenger | People | Babies | Crying baby | Kids
 - Sick bag — Barf bag | Airsick bag | Vomit bag
 - Magazine — Inflight magazine | Duty free | Duty-free catalogue | Seat pocket | Menu
-- Announcements — Announcement | Captain speaking | Ding | Chime | Seatbelt sign | No smoking sign | Fasten seatbelt sign
+- Announcements — Announcement | Captain speaking | Ding | Chime
+- Seatbelt sign — Fasten seatbelt sign
+- No smoking sign
 - Turbulence — Bumps | Clouds | Sky | Sunrise | View
 - Arm rest — Armrests | Footrest | Leg room | Recline button
 - Passport — Boarding pass | Ticket | Arrival card | Customs form | Immigration card
-- USB port — Charger | Power socket | Wi-Fi | Phone | Tablet | Laptop
+- USB port — Charger | Power socket | WiFi
+- Phone
+- Tablet
+- Laptop
 - Black box — Flight recorder | Radio | Instruments | Controls | Joystick | Yoke | Autopilot
 - Fuel — Jet fuel | Fuel tank
 - Lights — Landing lights | Flashing lights | Navigation lights | Wingtip lights
 
-### Tier 3: known to fans (7)
+### Tier 3: known to fans (9)
 
 - Amenity kit — Toothbrush | Socks | Slippers | Lip balm | Hot towel
 - Flight map — Moving map | Altitude | Air speed | Flight path
-- Fire extinguisher — Defibrillator | First aid kit
+- Fire extinguisher
+- Defibrillator
+- First aid kit
 - Pram — Stroller | Bassinet | Baby bassinet
 - Lie-flat bed — Flat bed | Pod | Bar | Onboard lounge
 - Wing flaps — Flaps | Ailerons | Rudder | Spoilers | Winglets

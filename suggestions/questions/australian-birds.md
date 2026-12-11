@@ -6,7 +6,7 @@ Rules: Any bird species that lives in Australia, native or introduced, by its co
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (240 answers)
+## Accepted now (266 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rainbow lorikeet — Lorikeet | Lorikeets | Lorrikeet | Scaly-breasted lorikeet | Musk lorikeet | Little lorikeet | Red-collared lorikeet | Rainbow lory
 - Ibis — Australian white ibis | Bin chicken | Tip turkey | Ibises | Bin chook | Straw-necked ibis | Glossy ibis | White ibis
 
-### Tier 2: common (151)
+### Tier 2: common (171)
 
 - Cassowary — Southern cassowary | Cassowaries
 - Black swan — Swan | Swans
@@ -34,7 +34,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Willie wagtail — Wagtail | Willy wagtail
 - Noisy miner — Miner | Noisy myna | Yellow-throated miner | Soldier bird
 - Tawny frogmouth — Frogmouth | Papuan frogmouth | Marbled frogmouth
-- Superb fairywren — Fairy wren | Wren | Blue wren | Splendid fairywren | Variegated fairywren | Red-backed fairywren | Blue-breasted fairywren | Lovely fairywren | Purple-crowned fairywren | Red-winged fairywren | White-winged fairywren | Purple-backed fairywren
+- Fairy wren — Superb fairywren | Wren | Blue wren | Splendid fairywren | Variegated fairywren | Red-backed fairywren | Blue-breasted fairywren | Lovely fairywren | Purple-crowned fairywren | Red-winged fairywren | White-winged fairywren | Purple-backed fairywren
 - Bowerbird — Satin bowerbird | Great bowerbird | Regent bowerbird | Spotted bowerbird | Golden bowerbird | Tooth-billed bowerbird | Green catbird | Spotted catbird | Black-eared catbird | Catbird | Fawn-breasted bowerbird | Western bowerbird
 - Brolga — Crane | Native companion | Australian crane | Sarus crane
 - Plover — Masked lapwing | Spur-winged plover | Masked plover | Lapwing | Spurwing plover | Banded lapwing | Red-capped plover | Hooded plover | Black-fronted dotterel | Dotterel | Red-kneed dotterel | Inland dotterel | Double-banded plover | Pacific golden plover | Golden plover | Grey plover | Greater sand plover | Lesser sand plover | Oriental plover | Sand plover
@@ -51,7 +51,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Honeyeater — New Holland honeyeater | Wattlebird | Red wattlebird | Blue-faced honeyeater | White-plumed honeyeater | Lewin's honeyeater | Yellow-faced honeyeater | Brown honeyeater | Singing honeyeater | Scarlet honeyeater | White-naped honeyeater | Little wattlebird
 - Pardalote — Spotted pardalote | Striated pardalote | Forty-spotted pardalote | Red-browed pardalote
 - Silvereye — Wax-eye | White-eye
-- Superb parrot — King parrot | Australian king parrot | Eclectus parrot | Red-winged parrot | Red-rumped parrot | Mulga parrot | Blue bonnet | Turquoise parrot | Scarlet-chested parrot | Elegant parrot | Blue-winged parrot | Rock parrot | Bourke's parrot | Princess parrot | Regent parrot | Hooded parrot | Golden-shouldered parrot | Paradise parrot | Red-cheeked parrot | Double-eyed fig parrot | Fig parrot | Naretha bluebonnet | Red-capped parrot | Alexandra's parrot | Rose-throated parrot | Red-browed fig-parrot | Macleay's fig-parrot
+- Superb parrot
+- King parrot — Australian king parrot
+- Eclectus parrot
+- Red-winged parrot
+- Red-rumped parrot
+- Mulga parrot
+- Blue bonnet — Naretha bluebonnet
+- Turquoise parrot
+- Scarlet-chested parrot
+- Elegant parrot
+- Blue-winged parrot
+- Rock parrot
+- Bourke's parrot
+- Princess parrot — Alexandra's parrot | Rose-throated parrot
+- Regent parrot
+- Hooded parrot
+- Golden-shouldered parrot
+- Paradise parrot
+- Red-cheeked parrot
+- Double-eyed fig parrot — Fig parrot | Red-browed fig-parrot | Macleay's fig-parrot
+- Red-capped parrot
 - Rockwarbler — Origma
 - Pilotbird
 - Fernwren
@@ -174,7 +194,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yellow-throated honeyeater
 - Yellow wattlebird
 
-### Tier 3: known to fans (57)
+### Tier 3: known to fans (63)
 
 - Owl — Powerful owl | Morepork | Barn owl | Boobook | Southern boobook | Barking owl | Masked owl | Owls | Sooty owl | Grass owl | Rufous owl | Eastern grass owl
 - Whistling kite — Black kite | Kite | Brahminy kite | Black-shouldered kite | Square-tailed kite | Letter-winged kite | Black-breasted buzzard
@@ -190,7 +210,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Musk duck — Freckled duck | Pink-eared duck
 - Grebe — Australasian grebe | Hoary-headed grebe | Great crested grebe | Dabchick
 - Purple swamphen — Swamphen | Pukeko | Australasian swamphen
-- Coot — Eurasian coot | Dusky moorhen | Moorhen | Australasian coot | Black-tailed native-hen | Tasmanian native-hen | Native hen | Crake | Rail | Buff-banded rail | Lewin's rail | Spotless crake | Baillon's crake | Australian crake | Red-necked crake | Chestnut rail | Bush-hen | Pale-vented bush-hen | Swamp crake
+- Coot — Eurasian coot | Australasian coot
+- Dusky moorhen — Moorhen
+- Black-tailed native-hen
+- Tasmanian native-hen — Native hen
+- Crake — Spotless crake | Baillon's crake | Australian crake | Red-necked crake | Swamp crake
+- Rail — Buff-banded rail | Lewin's rail | Chestnut rail
+- Bush-hen — Pale-vented bush-hen
 - Bush stone-curlew — Stone-curlew | Curlew | Bush thick-knee | Beach stone-curlew | Far Eastern curlew | Eastern curlew
 - Eastern whipbird — Whipbird | Western whipbird | Black-throated whipbird
 - Paradise riflebird — Bird of paradise | Victoria's riflebird | Riflebird | Magnificent riflebird | Trumpet manucode
@@ -204,7 +230,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dollarbird — Oriental dollarbird
 - Rainbow bee-eater — Bee-eater | Rainbowbird
 - Pitta — Noisy pitta | Rainbow pitta | Red-bellied pitta | Papuan pitta
-- Koel — Pacific koel | Storm bird | Channel-billed cuckoo | Cuckoo | Eastern koel | Common koel | Pallid cuckoo | Fan-tailed cuckoo | Shining bronze cuckoo | Horsfield's bronze cuckoo | Pheasant coucal | Coucal | Brush cuckoo | Oriental cuckoo | Black-eared cuckoo | Chestnut-breasted cuckoo | Little bronze cuckoo | Bronze-cuckoo | Rainbird
+- Cuckoo — Koel | Pacific koel | Storm bird | Channel-billed cuckoo | Eastern koel | Common koel | Pallid cuckoo | Fan-tailed cuckoo | Shining bronze cuckoo | Horsfield's bronze cuckoo | Pheasant coucal | Coucal | Brush cuckoo | Oriental cuckoo | Black-eared cuckoo | Chestnut-breasted cuckoo | Little bronze cuckoo | Bronze-cuckoo | Rainbird
 - Fantail — Grey fantail | Rufous fantail
 - Robin — Eastern yellow robin | Scarlet robin | Flame robin | Rose robin | Red-capped robin | Hooded robin | Pink robin | Pale-yellow robin | Jacky winter | Western yellow robin | Dusky robin | White-faced robin | Grey-headed robin | Mangrove robin | Lemon-bellied flyrobin | Lemon-bellied flycatcher | Southern scrub-robin | Northern scrub-robin | Scrub-robin | Buff-sided robin | White-browed robin | Yellow robin
 - Thornbill — Brown thornbill | Yellow-rumped thornbill | Striated thornbill | Weebill | Yellow thornbill | Buff-rumped thornbill | Inland thornbill | Slender-billed thornbill | Chestnut-rumped thornbill | Mountain thornbill | Tasmanian thornbill | Western thornbill

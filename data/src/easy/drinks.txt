@@ -10,7 +10,8 @@ pool: coffee-drinks, teas, cocktails, spirits-liqueurs, beer-styles
 1 Coffee | Latte | Cappuccino | Flat white | Espresso | Long black | Iced coffee | Mocha
 1 Tea | Cup of tea | Cuppa | Green tea | Black tea | Iced tea | Chai | Herbal tea
 1 Juice | Orange juice | OJ | Apple juice | Fruit juice | Pineapple juice | Grape juice | Cranberry juice | Tomato juice | Juice box
-1 Coke | Coca-Cola | Coca Cola | Cola | Pepsi | Diet Coke | Coke Zero
+1 Cola | Coke | Coca-Cola | Coca Cola | Diet Coke | Coke Zero
+1 Pepsi
 1 Lemonade | Sprite | 7 Up | 7Up | Fanta | Solo | Lift | Soft drink | Soda | Pop | Fizzy drink | Ginger beer | Ginger ale | Root beer | Dr Pepper | Creaming soda | Pasito | Lemon squash | Lemon Lime and Bitters | LLB | Passiona | Kirks | Sarsaparilla soft drink
 1 Beer | Lager | Ale | Pint | Stubby | Schooner | Middy | Pot | Cold one | Brew | Coldie
 1 Wine | Red wine | White wine | Rosé | Rose | Champagne | Prosecco | Sparkling wine | Bubbly | Goon
@@ -35,7 +36,15 @@ pool: coffee-drinks, teas, cocktails, spirits-liqueurs, beer-styles
 3 Matcha | Matcha latte
 3 Turmeric latte | Golden milk | Chai latte | Dirty chai
 3 Ovaltine | Horlicks | Bournvita
-3 Irn-Bru | Irn Bru | Inca Kola | Tizer | Vimto | Mountain Dew | Tab | Fresca | Schweppes | Bundaberg
+3 Irn-Bru | Irn Bru
+3 Inca Kola
+3 Tizer
+3 Vimto
+3 Mountain Dew
+3 Tab
+3 Fresca
+3 Schweppes
+3 Bundaberg
 3 Tonic water | Tonic | Bitters
 3 Absinthe | Ouzo | Sambuca | Grappa | Limoncello | Baileys | Kahlua | Schnapps | Jägermeister | Jagermeister | Pastis | Raki
 3 Kava
@@ -44,7 +53,9 @@ pool: coffee-drinks, teas, cocktails, spirits-liqueurs, beer-styles
 3 Buttermilk
 3 Soy milk | Almond milk | Oat milk | Rice milk | Coconut milk
 3 Shandy | Radler
-3 Hot toddy | Irish coffee | Grog
+3 Hot toddy
+3 Irish coffee
+3 Grog
 3 Lemon water | Lime cordial | Rose water | Barley water
 4 Pulque
 4 Chicha

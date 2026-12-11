@@ -55,7 +55,9 @@ rules: Anything you'd see, use or do at a caravan park, campground or holiday pa
 2 Car | Cars | Ute | 4WD | Four-wheel drive | Four wheel drive
 2 Tow bar | Towbar | Hitch | Tow hitch
 2 Tent pegs | Pegs | Mallet | Tent poles | Guy ropes | Ropes
-2 Tarp | Tarps | Gazebo | Shade sail | Shade
+2 Tarp | Tarps
+2 Gazebo
+2 Shade sail | Shade
 2 Rug | Outdoor rug | Mat | Matting
 2 Gravel | Grass | Dirt | Sand | Mud
 2 Trees | Tree | Gum trees | Shade trees
@@ -86,7 +88,10 @@ rules: Anything you'd see, use or do at a caravan park, campground or holiday pa
 3 Tide chart | Tide times
 3 Book swap | Book exchange
 3 Dog wash | Dog washing bay
-3 Boat trailer | Trailer boat | Kayak | Kayaks | Canoe | Paddleboard | SUP
+3 Boat trailer | Trailer boat
+3 Kayak | Kayaks
+3 Canoe
+3 Paddleboard | SUP
 3 Ice machine
 3 Pizza oven
 3 Glamping tent | Glamping | Safari tent | Bell tent

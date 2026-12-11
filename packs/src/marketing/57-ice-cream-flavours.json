@@ -197,9 +197,14 @@
     "Honeycomb",
     "Crunchie",
     "Violet Crumble",
-    "Golden Gaytime",
-    "Gaytime",
     "Cinder toffee"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Golden Gaytime",
+   "aliases": [
+    "Gaytime"
    ],
    "tier": 2
   },
@@ -511,12 +516,12 @@
    "tier": 3
   },
   {
-   "answer": "Blueberry",
+   "answer": "Berry",
    "aliases": [
+    "Blueberry",
     "Blueberries",
     "Blueberry cheesecake",
     "Mixed berry",
-    "Berry",
     "Mixed berries",
     "Forest berries",
     "Frutti di bosco",
@@ -590,11 +595,21 @@
    "aliases": [
     "Fudge swirl",
     "Hot fudge",
-    "Fudge brownie",
-    "Brownie",
+    "Fudge ripple"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Brownie",
+   "aliases": [
     "Chocolate brownie",
-    "Fudge ripple",
-    "Choc ripple",
+    "Fudge brownie"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Choc ripple",
+   "aliases": [
     "Chocolate ripple"
    ],
    "tier": 3

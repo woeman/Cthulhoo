@@ -44,9 +44,13 @@ rules: Any object, machine or place that has a chain as one of its parts, or tha
 2 Basketball hoop | Chain net | Chain basketball net
 2 Disc golf basket | Disc golf
 3 Hammock | Hanging chair | Porch swing | Egg chair
-3 Elevator | Lift | Dumbwaiter
+3 Elevator | Lift
+3 Dumbwaiter
 3 Ski lift | Chairlift | Chair lift | Gondola | T-bar
-3 Moped | Scooter | E-bike | Electric bike | BMX | Mountain bike
+3 Moped | Scooter
+3 E-bike | Electric bike
+3 BMX
+3 Mountain bike
 3 Car engine | Engine | Timing chain | Camshaft | Cam chain
 3 Conveyor belt | Conveyor | Factory line | Assembly line
 3 Dock | Wharf | Jetty | Mooring | Mooring chain | Buoy | Pontoon

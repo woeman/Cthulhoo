@@ -29,9 +29,14 @@ rules: Anything you wear, eat, use, see or do in winter, by its everyday name. A
 2 Stew | Casserole | Roast | Roast dinner | Pie | Pies | Meat pie | Shepherd's pie | Porridge | Oats
 2 Hot water bottle | Hottie | Hot water bottles | Wheat bag | Heat pack
 2 Electric blanket | Blanket | Blankets | Doona | Quilt | Duvet | Thick blanket | Flannelette sheets | Flanno sheets
-2 Ugg boots | Uggs | Ugg | Uggies | Boots | Gumboots | Gummies | Snow boots | Slippers
+2 Ugg boots | Uggs | Ugg | Uggies | Boots
+2 Gumboots | Gummies
+2 Snow boots
+2 Slippers
 2 Trackpants | Trackies | Track pants | Tracksuit | Trakkies | Sweatpants | Thermals | Long johns | Thermal underwear
-2 Pyjamas | PJs | Jarmies | Flannelette pyjamas | Onesie | Dressing gown | Bathrobe
+2 Pyjamas | PJs | Jarmies | Flannelette pyjamas
+2 Onesie
+2 Dressing gown | Bathrobe
 2 Woolly socks | Socks | Thick socks | Bed socks | Thermal socks
 2 Cold and flu | Common cold | Flu | Runny nose | Sniffles | Cough | Sneezing | Tissues | Flu shot
 2 Short days | Long nights | Dark mornings | Early sunsets | Winter solstice | Shortest day
@@ -43,14 +48,22 @@ rules: Anything you wear, eat, use, see or do in winter, by its everyday name. A
 2 Bare trees | Leafless trees | Pine tree | Pine trees | Evergreens
 2 Cuddles | Snuggling | Staying inside | Movie night | Doona day | Rugging up | Rug up
 2 Tea | Cup of tea | Coffee | Hot drinks | Mulled wine | Chai | Thermos
-2 Toasted marshmallows | Marshmallows | S'mores | Campfire | Bonfire
+2 Toasted marshmallows | Marshmallows | S'mores
+2 Campfire | Bonfire
 2 Earmuffs | Ear muffs | Balaclava | Neck gaiter
-2 Chilblains | Chapped lips | Lip balm | Dry skin | Cracked lips | Moisturiser | Lip gloss
+2 Chilblains
+2 Chapped lips | Cracked lips
+2 Lip balm | Lip gloss
+2 Dry skin | Moisturiser
 2 Puddles | Splashing in puddles | Umbrella | Brolly | Wet shoes
 2 Winter Olympics | Winter Games | Bobsled | Bobsleigh | Curling | Ice hockey | Luge | Biathlon
 2 Igloo | Igloos | Snow fort | Snow cave | Snow angel | Snow angels
 2 Frozen | Elsa | Anna | Let It Go
-2 Antarctica | North Pole | South Pole | The Arctic | Arctic | Snowy Mountains | Alps
+2 Antarctica | South Pole | Arctic
+2 North Pole
+2 The Arctic
+2 Snowy Mountains
+2 Alps
 2 Blizzard | Snowstorm | Snow storm | Hail | Sleet | Hailstorm | Avalanche
 2 Frozen pipes | Defrosting the windscreen | Foggy windscreen | Ice scraper | Car heater
 2 School holidays | Winter holidays | Mid-year holidays
@@ -60,10 +73,17 @@ rules: Anything you wear, eat, use, see or do in winter, by its everyday name. A
 3 Pumpkin scones | Scones | Damper
 3 Fondue | Raclette | Gluhwein | Glühwein | Eggnog
 3 Hanukkah | Yule | Yule log | Winter festival | Dark Mofo | Vivid | Vivid Sydney
-3 Knitting | Pom-pom | Pompom | Crochet | Knitted
-3 Groundhog Day | Groundhog | Snowdrop | Snowdrops | Holly | Ivy | Mistletoe
+3 Knitting | Pom-pom | Pompom | Crochet | Knitted | Knit
+3 Groundhog Day | Groundhog
+3 Snowdrop | Snowdrops
+3 Holly
+3 Ivy
+3 Mistletoe
 3 Aurora | Southern lights | Northern lights | Aurora australis | Aurora borealis
-3 Frostbite | Hypothermia | Goosebumps | Shivering | Chattering teeth
+3 Frostbite
+3 Hypothermia
+3 Goosebumps
+3 Shivering | Chattering teeth
 3 Pantomime | Panto | Gingerbread | Gingerbread house
 3 Cross-country skiing | Ski jump | Ski jumping | Mogul | Moguls | Snow cannon | Snow-making | Chairlift
 3 Woolly mammoth | Mammoth | Ice age | The Ice Age

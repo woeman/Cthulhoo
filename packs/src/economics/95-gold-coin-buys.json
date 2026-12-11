@@ -370,31 +370,74 @@
    "answer": "Cupcake",
    "aliases": [
     "Cake",
-    "Slice",
-    "Brownie",
-    "Bake sale",
-    "Cake stall",
-    "Lamington",
-    "Fairy bread",
-    "Honey joy",
-    "Chocolate crackle",
     "Patty cake"
    ],
    "tier": 2
   },
   {
-   "answer": "Fizzer",
+   "answer": "Slice",
+   "tier": 2
+  },
+  {
+   "answer": "Brownie",
+   "tier": 2
+  },
+  {
+   "answer": "Bake sale",
    "aliases": [
-    "Sherbet",
-    "Sherbet cone",
-    "Wizz Fizz",
-    "Warhead",
-    "Sour straps",
-    "Sour worms",
-    "Snakes",
-    "Jelly snakes",
-    "Gummy bears"
+    "Cake stall"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamington",
+   "tier": 2
+  },
+  {
+   "answer": "Fairy bread",
+   "tier": 2
+  },
+  {
+   "answer": "Honey joy",
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate crackle",
+   "tier": 2
+  },
+  {
+   "answer": "Fizzer",
+   "tier": 2
+  },
+  {
+   "answer": "Sherbet",
+   "aliases": [
+    "Sherbet cone",
+    "Wizz Fizz"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Warhead",
+   "tier": 2
+  },
+  {
+   "answer": "Sour straps",
+   "tier": 2
+  },
+  {
+   "answer": "Sour worms",
+   "tier": 2
+  },
+  {
+   "answer": "Snakes",
+   "aliases": [
+    "Jelly snakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gummy bears",
    "tier": 2
   },
   {
@@ -526,14 +569,27 @@
   {
    "answer": "Charity wristband",
    "aliases": [
-    "Wristband",
-    "Charity pin",
-    "Red Nose",
+    "Wristband"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Charity pin",
+   "aliases": [
+    "Badge for charity",
     "Daffodil",
-    "Legacy badge",
-    "Remembrance poppy",
-    "Poppy",
-    "Badge for charity"
+    "Legacy badge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red Nose",
+   "tier": 2
+  },
+  {
+   "answer": "Remembrance poppy",
+   "aliases": [
+    "Poppy"
    ],
    "tier": 2
   },
@@ -622,9 +678,15 @@
   },
   {
    "answer": "Crumpet",
+   "tier": 3
+  },
+  {
+   "answer": "English muffin",
+   "tier": 3
+  },
+  {
+   "answer": "Pikelet",
    "aliases": [
-    "English muffin",
-    "Pikelet",
     "Pancake"
    ],
    "tier": 3

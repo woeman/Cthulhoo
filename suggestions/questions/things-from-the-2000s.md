@@ -6,7 +6,7 @@ Rules: Any event, person, invention, fashion, toy, game, show, film, band or tre
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (163 answers)
+## Accepted now (167 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -160,7 +160,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bakugan
 - Razor scooter — Scooters | Scooter
 
-### Tier 3: known to fans (17)
+### Tier 3: known to fans (21)
 
 - Spirit and Opportunity — Mars rovers | Spirit rover | Opportunity rover | Opportunity
 - Space tourism — Dennis Tito | SpaceShipOne
@@ -168,7 +168,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hurricane Katrina — Katrina
 - Millennium Bridge — Wobbly bridge
 - Segway — Segways
-- Friendster — Bebo | Hi5 | Piczo | Xanga | LiveJournal
+- Friendster — Live Journal
+- Bebo
+- Hi5
+- Piczo
+- Xanga
 - Flash games — Miniclip | Newgrounds | Addicting Games | Club Penguin puffles
 - Tamagotchi Connection — Brain Training | Brain Age
 - Second Life — Habbo Hotel | Moshi Monsters

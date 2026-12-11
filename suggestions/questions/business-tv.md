@@ -6,7 +6,7 @@ Rules: Any TV series, drama, comedy or reality show set mainly around a business
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (307 answers)
+## Accepted now (311 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -80,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Pitt
 - Squid Game
 
-### Tier 3: known to fans (126)
+### Tier 3: known to fans (130)
 
 - 30 Rock
 - Veep
@@ -113,7 +113,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mrs America
 - Bad Sisters
 - Dragons' Den Australia — Shark Tank Australia
-- The Dropout — WeCrashed | Super Pumped | Inventing Anna | The Crowded Room
+- The Dropout
+- WeCrashed
+- Super Pumped
+- Inventing Anna
+- The Crowded Room
 - Narcos
 - The Sopranos
 - Boardwalk Empire

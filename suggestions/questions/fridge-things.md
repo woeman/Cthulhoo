@@ -6,7 +6,7 @@ Rules: Any food, drink or thing you would usually keep in the fridge or freezer,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (126 answers)
+## Accepted now (130 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fruit — Fruits | Froot
 - Ice cream — Gelato | Ice creem
 
-### Tier 2: common (70)
+### Tier 2: common (74)
 
 - Water — Cold water | Water bottle | Water jug | Sparkling water | Soda water | Mineral water
 - Soft drink — Coke | Lemonade | Fanta | Sprite | Pepsi | Fizzy drink | Soda | Pop | Cans
@@ -84,7 +84,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wine — Beer | Champagne | Bubbles | Cider | Drinks
 - Iced coffee — Iced tea | Cold brew | Kombucha | Flavoured milk | Chocolate milk | Strawberry milk | Big M | Oak
 - Medicine — Medication | Insulin | Antibiotics | Eye drops | Vaccine
-- Magnets — Fridge magnets | Magnet | Drawings | Kids' drawings | Shopping list | Calendar | Photos | Notes
+- Magnets — Fridge magnets | Magnet
+- Drawings — Kids' drawings
+- Shopping list — Notes
+- Calendar
+- Photos
 - Light — Fridge light | Shelves | Shelf | Crisper drawer | Door shelf | Egg tray | Ice tray | Ice cube tray
 - Mould — Mold | Mouldy cheese | Old food | Something smelly | Science experiment
 - Baking soda — Bicarb | Bicarbonate of soda | Box of bicarb

@@ -6,7 +6,7 @@ Rules: Anything a student might pack for school, in a pencil case or bag, by its
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (58 answers)
+## Accepted now (59 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,10 +23,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Glue stick — Glue | Clag | PVA
 - Scissors — Sissors | Pair of scissors
 
-### Tier 2: common (39)
+### Tier 2: common (40)
 
 - Coloured pencils — Colour pencils | Colored pencils | Pencils colours | Crayons | Crayon
-- Textas — Texta | Felt tips | Felt tip pens | Markers | Marker | Felt pens | Highlighter | Highlighters
+- Textas — Texta | Felt tips | Felt tip pens | Markers | Marker | Felt pens
+- Highlighter — Highlighters
 - Calculator — Scientific calculator
 - Protractor — Compass | Set square | Maths set | Geometry set
 - Pencil case — Pencil tin

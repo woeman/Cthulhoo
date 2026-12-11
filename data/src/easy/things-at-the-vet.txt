@@ -41,7 +41,7 @@ rules: Any person, animal, object, check-up or treatment you might find at a vet
 2 Posters | Poster | Anatomy chart | Pet health poster | Brochures | Pamphlets
 2 Owner | Owners | Pet owner | Family | Kids
 2 Toys | Dog toys | Chew toys | Squeaky toy
-2 Shampoo | Medicated shampoo | Bath | Grooming | Wash | Brush
+2 Grooming | Shampoo | Medicated shampoo | Bath | Wash | Brush
 2 Ear check | Otoscope | Ear cleaning | Ear cleaner
 3 Torch | Pen light | Penlight
 3 Clipboard | Form | Forms | Patient file | Record | Medical record | Records
@@ -52,7 +52,10 @@ rules: Any person, animal, object, check-up or treatment you might find at a vet
 3 Wildlife | Possum | Kangaroo | Joey | Wombat | Koala | Echidna | Bat | Flying fox
 3 Towel | Towels | Blanket | Blankets | Heat pad | Heat mat
 3 Pill pockets | Pill treats | Pill popper
-3 Suture kit | Sutures | Scalpel | Forceps | Tweezers | Scissors
+3 Suture kit | Sutures
+3 Scalpel
+3 Forceps | Tweezers
+3 Scissors
 3 Cast | Casts | Plaster cast
 3 Pregnancy scan | Pregnant | Puppy scan
 3 Smell of disinfectant | Disinfectant | Cleaning spray | Mop

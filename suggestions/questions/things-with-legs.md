@@ -6,7 +6,7 @@ Rules: Any animal, person or object with legs, like a dog, a spider or a table.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (90 answers)
+## Accepted now (98 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bird — Birds | Duck | Ducks | Emu | Emus | Ostrich | Flamingo | Seagull | Magpie
 - Pants — Trousers | Jeans | Shorts | Leggings | Tights | Trackies | Trackpants
 
-### Tier 2: common (46)
+### Tier 2: common (48)
 
 - Elephant — Elephants | Elefant
 - Giraffe — Giraffes | Girafe | Jiraffe
@@ -57,7 +57,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bath — Clawfoot bath | Bathtub
 - Cupboard — Dresser | Chest of drawers | Wardrobe | Cabinet | Bedside table | TV unit
 - Bookcase — Bookshelf
-- Crib — Highchair | Playpen | Change table
+- Crib — High chair
+- Playpen
+- Change table
 - Cradle — Bassinet
 - Clothes horse — Clothes airer | Drying rack
 - Music stand — Microphone stand | Mic stand | Lamp | Floor lamp
@@ -75,7 +77,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Desk — Desks | School desk
 - Centaur — Giant | Troll | Alien | Monster | Dragon | Unicorn | Pegasus | Zombie
 
-### Tier 3: known to fans (29)
+### Tier 3: known to fans (35)
 
 - Daddy long legs — Harvestman
 - Flea — Fleas | Louse | Lice | Nit
@@ -89,7 +91,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Milking stool — Three-legged stool
 - Tea trolley — Trolley
 - Hall table — Console table | Side table | Nesting tables
-- Rocking chair — Deckchair | Beach chair | Camp chair | Director's chair
+- Rocking chair — Deck chair
+- Beach chair
+- Camp chair
+- Director's chair
 - Folding table — Card table
 - Workbench
 - Desk chair — Office chair
@@ -99,7 +104,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Puppet — Marionette
 - Pinocchio
 - Bluey — Bingo
-- Mickey Mouse — Peppa Pig | Spider-Man | Batman
+- Mickey Mouse
+- Peppa Pig
+- Spider-Man
+- Batman
 - Camel spider — Sun spider
 - Sea spider
 - Water strider — Pond skater

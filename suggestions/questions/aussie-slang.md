@@ -6,7 +6,7 @@ Rules: Any word or short phrase of Australian slang or Strine, with its usual sp
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (348 answers)
+## Accepted now (350 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,14 +21,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Esky — Eski | Eskies
 - Servo — Service station
 
-### Tier 2: common (41)
+### Tier 2: common (43)
 
 - Ute
 - Bogan
 - Fair dinkum — Dinkum | Dinky-di | Fair dinkum mate
 - No worries — No wukkas | No wuckin furries | No worries mate | No wuckas | No dramas
 - Stubby — Stubbie | Stubby holder | Stubbies | Stubbie holder | Stubby cooler
-- Sanger — Sanga | Snag | Sausage sizzle | Sambo | Sammie | Sanga sanger | Snag sanger | Democracy sausage
+- Sanger — Sanga | Sambo | Sammie | Sanga sanger | Snag sanger
+- Snag
+- Democracy sausage — Sausage sizzle
 - Footy — Footie
 - Bottle-o — Bottle shop | Bottlo | Bottle oh
 - Maccas — Mackers

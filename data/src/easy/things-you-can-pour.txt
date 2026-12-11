@@ -38,7 +38,11 @@ rules: Any liquid, or anything runny, grainy or powdery that you can pour from a
 2 Concrete | Cement
 2 Glue | PVA | PVA glue
 2 Glitter
-2 Shampoo | Conditioner | Body wash | Bubble bath | Liquid soap | Hand wash
+2 Shampoo
+2 Conditioner
+2 Body wash
+2 Bubble bath
+2 Liquid soap | Hand wash
 2 Detergent | Dishwashing liquid | Washing-up liquid | Laundry liquid | Washing powder | Laundry powder | Fabric softener
 2 Bleach | Disinfectant | Cleaning spray
 2 Petrol | Gas | Gasoline | Diesel | Fuel
@@ -77,15 +81,20 @@ rules: Any liquid, or anything runny, grainy or powdery that you can pour from a
 3 Condensed milk | Evaporated milk
 3 Egg | Eggs | Egg yolk | Egg whites
 3 Melted cheese | Cheese sauce | Fondue
-3 Hollandaise | Béchamel | Bechamel | White sauce
-3 Pesto | Salsa | Hummus
-3 Ganache | Icing | Glaze
+3 Hollandaise | Bechamel
+3 Béchamel | White sauce
+3 Pesto
+3 Salsa
+3 Hummus
+3 Ganache
+3 Icing | Glaze
 3 Resin | Epoxy | Epoxy resin
 3 Plaster | Plaster of Paris
 3 Mortar | Grout
 3 Asphalt | Bitumen | Tar
 3 Salt water | Seawater | Sea water
-3 Lotion | Moisturiser | Sunscreen
+3 Lotion | Moisturiser
+3 Sunscreen
 3 Coolant | Antifreeze | Brake fluid
 3 Acid
 3 Hand sanitiser | Hand sanitizer

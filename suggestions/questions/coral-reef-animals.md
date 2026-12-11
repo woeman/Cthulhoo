@@ -18,7 +18,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Octopus — Octopuses | Octopi | Blue-ringed octopus
 - Starfish — Sea star | Sea stars | Starfishes
 - Coral — Corals | Coral polyp | Polyp
-- Stingray — Stingrays | Ray | Rays | Manta ray | Manta
+- Ray — Stingray | Stingrays | Rays | Manta ray | Manta
 - Parrotfish
 - Dory — Blue tang | Regal tang | Palette surgeonfish | Tang
 - Crab — Crabs

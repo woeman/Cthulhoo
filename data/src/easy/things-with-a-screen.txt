@@ -8,14 +8,17 @@ rules: Anything with a screen, from glowing displays to the mesh kind on doors, 
 1 TV | Television | Telly | Tv | Televisions | Smart TV | Flat screen | Flatscreen | Tele
 1 Computer | Computers | PC | Desktop | Desktop computer | Monitor | Computer monitor | Computor | Compooter
 1 Laptop | Laptops | Lap top | Notebook | MacBook | Chromebook | Labtop
-1 iPad | Tablet | Tablets | iPads | Ipad | Kindle | E-reader | Ereader | Samsung tablet
-1 Nintendo Switch | Switch | Game Boy | Gameboy | Nintendo DS | DS | 3DS | Handheld console | PSP | Steam Deck
+1 Tablet | iPad | Tablets | iPads | Ipad | Ereader | Samsung tablet
+1 Kindle | E-reader
+1 Handheld console | Nintendo Switch | Switch | Game Boy | Gameboy | Nintendo DS | DS | 3DS | PSP | Steam Deck
 1 Watch | Smartwatch | Smart watch | Apple Watch | Fitbit | Digital watch | Watches
 1 Cinema | Movie theatre | Movie theater | Movies | Picture theatre | Pictures | Drive-in | Movie screen | IMAX
 1 Calculator | Calculators | Calculater | Calulator | Graphics calculator
 1 Microwave | Microwaves | Microwave oven
 2 Car | Cars | Car screen | Car dashboard | GPS | Sat nav | Satnav | Reversing camera | Dashboard
-2 ATM | Cash machine | Eftpos machine | Eftpos | Card machine | Payment terminal | Self-checkout | Self checkout
+2 ATM | Cash machine | Self checkout
+2 Eftpos machine | Eftpos | Card machine | Payment terminal
+2 Self-checkout
 2 Camera | Cameras | Digital camera | Video camera | Camcorder | GoPro
 2 Projector | Projector screen | Smartboard | Smart board | Interactive whiteboard | Promethean board
 2 Arcade machine | Arcade game | Arcade | Pinball machine | Vending machine
@@ -34,14 +37,19 @@ rules: Anything with a screen, from glowing displays to the mesh kind on doors, 
 2 Satellite phone | Walkie-talkie | Radio | Digital radio | Clock radio | Alarm clock | Digital clock
 2 Thermometer | Digital thermometer | Thermostat | Air conditioner remote | Aircon remote
 2 Scales | Bathroom scales | Kitchen scales | Weighing scales
-2 Hospital monitor | Heart monitor | Ultrasound | Ultrasound machine | X-ray screen | Medical monitor
+2 Hospital monitor | Heart monitor | Medical monitor
+2 Ultrasound | Ultrasound machine
+2 X-ray screen
 2 Cash register | Till | Point of sale | POS
 2 Printer | Photocopier | Copier | Fax machine
 2 VR headset | Virtual reality headset | Oculus | Meta Quest | VR goggles
 2 Drone controller | Drone remote
-2 Tamagotchi | Virtual pet | Electronic toy | LeapFrog | Kids tablet
+2 Tamagotchi | Virtual pet | Electronic toy
+2 LeapFrog | Kids tablet
 2 Digital photo frame | Photo frame | E-ink display
-3 Speedometer | Odometer | Fuel gauge
+3 Speedometer
+3 Odometer
+3 Fuel gauge
 2 Lift | Elevator | Lift display
 2 Smart speaker | Echo Show | Google Nest Hub | Nest Hub
 2 Taxi meter | Parking meter | Parking machine | Ticket machine | Opal machine | Myki machine
@@ -51,7 +59,9 @@ rules: Anything with a screen, from glowing displays to the mesh kind on doors, 
 3 Sieve | Sifter | Mesh screen | Garden sieve | Gold pan | Screen printing | Silk screen
 3 Smart glasses | Google Glass | Head-up display | HUD
 3 E-book reader | Kobo | Nook
-3 Pager | Beeper | PDA | Palm Pilot | BlackBerry
+3 Pager | Beeper
+3 PDA | Palm Pilot
+3 BlackBerry
 3 Game & Watch | Etch A Sketch | Magna Doodle | Lite-Brite
 3 Smart mirror
 3 Blood pressure machine | Blood glucose meter | Pulse oximeter

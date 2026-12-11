@@ -315,11 +315,11 @@
    "tier": 2
   },
   {
-   "answer": "Gecko",
+   "answer": "Lizard",
    "aliases": [
+    "Gecko",
     "Leopard gecko",
     "Geckos",
-    "Lizard",
     "Lizards",
     "Goanna",
     "Lace monitor",
@@ -518,12 +518,18 @@
    "tier": 2
   },
   {
-   "answer": "Striped possum",
+   "answer": "Possum",
    "aliases": [
-    "Possum",
-    "Sugar glider",
-    "Ringtail possum"
+    "Striped possum"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Sugar glider",
+   "tier": 2
+  },
+  {
+   "answer": "Ringtail possum",
    "tier": 2
   },
   {

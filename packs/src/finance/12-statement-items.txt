@@ -75,7 +75,7 @@ section: Accounting
 3 Telephone | Internet | Communications expense
 3 Motor vehicle expenses | Fuel | Travel | Travel expenses
 3 Office supplies | Stationery | Supplies | Consumables
-3 Audit fees | Professional fees | Legal fees | Accounting fees | Consulting fees
+3 Professional fees | Audit fees | Legal fees | Accounting fees | Consulting fees
 3 Bank fees | Bank charges
 3 Commission | Commissions | Commission income | Commission expense
 3 Royalties | Royalty income | Licence fees
@@ -104,7 +104,9 @@ section: Accounting
 4 Preference share capital | Preference shares | Preferred stock
 4 Franking account | Franking credits
 4 Current tax liability | Current tax payable | Current tax asset | Tax refund receivable
-4 PAYG withholding | PAYG | PAYG payable | Payroll tax | Fringe benefits tax | FBT
+4 PAYG withholding | PAYG | PAYG payable
+4 Payroll tax
+4 Fringe benefits tax | FBT
 4 Loans to directors | Related party loans | Loans to related parties | Director loans
 4 Term deposits | Short-term investments | Marketable securities | Short term deposits
 4 Capitalised development costs | Capitalised software | Capitalised interest
@@ -128,7 +130,7 @@ section: Accounting
 4 Onerous contracts | Onerous contract provision
 4 Government grants | Grant income | JobKeeper | Grants
 4 Donations | Sponsorship
-4 Entertainment | Staff training | Training | Subscriptions | Cleaning | Security | Rates | Council rates | Postage | Printing | Licences and permits | Uniforms | Recruitment | Sundry expenses | Miscellaneous expenses | Waste disposal
+4 Sundry expenses | Entertainment | Staff training | Training | Subscriptions | Cleaning | Security | Rates | Council rates | Postage | Printing | Licences and permits | Uniforms | Recruitment | Miscellaneous expenses | Waste disposal
 5 Suspense account | Suspense
 5 Formation costs | Preliminary expenses | Borrowing costs capitalised
 5 Goods in transit | Consignment stock

@@ -6,7 +6,7 @@ Rules: Any furniture, object or everyday thing you would commonly see in a bedro
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (93 answers)
+## Accepted now (96 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -94,11 +94,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Candle — Candles
 - Diffuser — Air freshener
 
-### Tier 3: known to fans (14)
+### Tier 3: known to fans (17)
 
 - Valance — Bed skirt
 - Mosquito net — Canopy | Four-poster bed
-- Trundle bed — Trundle | Sofa bed | Futon | Daybed
+- Trundle bed — Trundle
+- Sofa bed
+- Futon
+- Daybed
 - Blackout curtains — Blackout blind
 - Linen press — Blanket box
 - Cushions — Cushion | Throw pillows | Scatter cushions | Decorative pillows

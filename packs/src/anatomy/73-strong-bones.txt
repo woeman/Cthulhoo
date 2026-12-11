@@ -20,7 +20,12 @@ section: Skeleton
 2 Less alcohol | Not drinking alcohol
 2 Less soft drink | Less cola
 2 Sleep | Rest | Getting enough sleep
-2 Vitamin K | Magnesium | Phosphorus | Zinc | Vitamins | Minerals
+2 Vitamin K
+2 Magnesium
+2 Phosphorus
+2 Zinc
+2 Vitamins
+2 Minerals
 2 Climbing | Tennis | Netball | Basketball | Football | Gymnastics | Hiking
 2 Water | Drinking water
 2 Yoga | Balance exercises | Tai chi :: Balance exercises like tai chi don't just build bone; they help stop the falls that break bones.
@@ -32,7 +37,9 @@ section: Skeleton
 2 Stairs | Climbing stairs | Taking the stairs
 2 Calcium in tap water | Hard water | Mineral water
 3 Collagen :: Bones are about a third collagen, a stretchy protein; the rest is mostly calcium phosphate, which makes them hard.
-3 Oestrogen | Estrogen | Testosterone | Hormones
+3 Oestrogen | Estrogen
+3 Testosterone
+3 Hormones
 6 Wolff's law | Bone loading | Load-bearing exercise :: Wolff's law (1892) says bone grows stronger where it's loaded; tennis players' hitting arms have denser bones.
 2 Sun | Sunshine | Getting sun | Being outside
 x Bones | Skeleton | Cast | Plaster cast :: Name what makes bones strong.

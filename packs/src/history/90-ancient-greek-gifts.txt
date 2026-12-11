@@ -4,7 +4,10 @@ flavor: The Greeks gave us the word for chaos. They also gave us the word for wh
 rules: Any idea, invention, practice, art form or thing that the ancient Greeks invented, named or made famous.
 section: World
 ---
-1 Olympics | Olympic Games | The Olympics | Olympic | Marathon | Javelin | Discus
+1 Olympics | Olympic Games | The Olympics | Olympic
+1 Marathon
+1 Javelin
+1 Discus
 1 Democracy | Voting | Juries | Jury | Trial by jury
 1 Theatre | Drama | Plays | Tragedy | Comedy | Theater | Acting | Masks
 1 Philosophy | Socrates | Plato | Aristotle | Logic
@@ -37,13 +40,25 @@ section: World
 3 Stoicism | Stoic | Stoics | Cynic | Cynics | Epicurean | Epicureanism | Skeptic | Sceptic
 3 Calendar | Leap year | Metonic cycle | Hours
 3 Cartography | Anaximander | Thales | Hipparchus | Aristarchus | Heliocentrism | Sun at the centre
-3 Pentathlon | Relay | Torch relay | Olympic flame | Olympic torch | Laurel wreath | Olive wreath | Chariot racing
+3 Pentathlon
+3 Torch relay | Relay | Olympic flame | Olympic torch
+3 Laurel wreath | Olive wreath
+3 Chariot racing
 3 Theatre words | Thespian | Protagonist | Catharsis | Hypocrite | Scene | Episode
 3 Mosaic | Mosaics | Pottery | Vases | Black-figure pottery | Red-figure pottery | Amphora | Urn
 3 Cheese pie | Spanakopita | Baklava | Filo | Phyllo | Moussaka | Tzatziki | Dolmades
 3 Marathon race | Pheidippides | Battle of Marathon
 3 Euclid's Elements | Elements | Proof | Proofs | Axioms | Theorems | Theorem
-3 Tragic hero | Hubris | Nemesis | Achilles heel | Achilles' heel | Pandora's box | Narcissism | Echo | Panic | Labyrinth | Herculean
+3 Tragic hero | Achilles' heel
+3 Hubris
+3 Nemesis
+3 Achilles heel
+3 Pandora's box
+3 Narcissism
+3 Echo
+3 Panic
+3 Labyrinth
+3 Herculean
 4 Thermae | Hypocaust | Showers | Bathhouse | Public baths
 4 Sundial | Gnomon | Astrolabe | Armillary sphere
 4 Symposium | Dinner party | Toasting

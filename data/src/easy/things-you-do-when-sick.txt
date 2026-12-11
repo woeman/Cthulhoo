@@ -21,7 +21,7 @@ rules: Anything people do, take, use or eat to feel well again when they have a 
 2 Hot water bottle | Heat pack | Wheat bag | Hot pack
 2 Ice pack | Cold compress | Cold flannel | Wet face washer | Washcloth
 2 Watch TV | TV | Television | Movies | Watch movies | Netflix | Cartoons
-2 Read | Read a book | Books | Comics
+2 Read | Read a book | Books | Comics | Reading
 2 Video games | Play games | iPad | Tablet | Phone
 2 Wash your hands | Hand washing | Handwash | Hand sanitiser | Hand sanitizer | Sanitiser
 2 Cover your cough | Cough into your elbow | Sneeze into your elbow
@@ -31,18 +31,26 @@ rules: Anything people do, take, use or eat to feel well again when they have a 
 2 Prescription | Script
 2 Vitamins | Vitamin C | Vitamin tablets | Zinc
 2 Orange juice | Juice | OJ
-2 Hydrolyte | Electrolytes | Gastrolyte | Sports drink | Lemonade | Flat lemonade | Ginger ale | Ice blocks | Icy poles | Hydralyte
+2 Hydrolyte | Electrolytes | Gastrolyte | Hydralyte
+2 Lemonade | Flat lemonade
+2 Ginger ale
+2 Icy poles | Ice blocks
+2 Sports drink
 2 Toast | Dry toast | Crackers | Plain crackers | Jatz | Rice | Bananas | Dry biscuits
 2 Bucket | Spew bucket | Sick bucket | Vomit bucket | Bowl
-2 Steam | Steam inhalation | Hot shower | Shower | Bath
+2 Steam | Steam inhalation | Hot shower | Shower | Bath | Steaming
 2 Vapour rub | Vicks | Vicks VapoRub | Vapor rub
 2 Nasal spray | Nose spray | Saline spray | Decongestant
 2 Inhaler | Puffer | Ventolin
 2 Gargle | Gargle salt water | Salt water gargle
 2 Sore throat spray | Throat spray
 2 Cuddle | Cuddles | Hugs | Teddy | Teddy bear | Pet
-2 Pyjamas | Pajamas | PJs | Jammies | Trackies | Dressing gown
-2 Ugg boots | Uggs | Slippers | Socks | Warm socks
+2 Pyjamas | Pajamas | PJs | Jammies
+2 Trackies
+2 Dressing gown
+2 Ugg boots | Uggs
+2 Slippers
+2 Socks | Warm socks
 2 Pillow | Pillows | Extra pillow
 2 Couch | Sofa | Lie on the couch | Lounge
 2 Fan | Air conditioner | Open the window | Fresh air
@@ -62,13 +70,18 @@ rules: Anything people do, take, use or eat to feel well again when they have a 
 2 Porridge | Congee | Jook
 2 Ginger | Garlic | Chilli
 2 Sleep in | Lie in | Stay in pyjamas
-2 Cry | Moan | Complain | Whinge
+2 Cry | Moan | Complain | Whinge | Crying
 2 Cough | Sneeze | Blow nose | Sniffle
 3 Get better | Recover | Get well | Heal
 3 Get well card | Get well soon card | Flowers | Grapes
 3 Puzzle | Jigsaw | Colouring in | Colouring book | Drawing
-3 Audiobook | Podcast | Music | Radio
-3 Humidifier | Diffuser | Eucalyptus oil | Eucalyptus
+3 Audiobook
+3 Podcast
+3 Music
+3 Radio
+3 Humidifier
+3 Eucalyptus oil | Eucalyptus
+3 Diffuser
 3 Neti pot | Sinus rinse | Saline rinse
 3 Throat lozenge | Butter menthol | Fisherman's Friend
 3 Chicken broth | Bone broth | Broth | Miso soup

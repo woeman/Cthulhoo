@@ -6,7 +6,7 @@ Rules: Anything people commonly paint, colour or decorate with paint, by its eve
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (71 answers)
+## Accepted now (77 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car — Cars | Car paint | Paint job
 - Rock — Rocks | Stone | Stones | Pebble | Pebbles | Painted rocks | Kindness rocks
 
-### Tier 2: common (50)
+### Tier 2: common (56)
 
 - Ceiling — Ceilings | Celing | Cieling
 - Furniture — Chair | Chairs | Table | Tables | Desk | Cupboard | Dresser | Chest of drawers | Bookshelf
@@ -42,7 +42,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Roof — Roofs | Gutters | Downpipes
 - Deck — Decking | Verandah | Veranda | Porch | Pergola
 - Wood — Timber | Plank | Wooden spoon | Wooden box
-- T-shirt — Shirt | Clothes | Fabric | Sneakers | Shoes | Tote bag | Jacket | Jeans
+- T-shirt — Shirt | Clothes | Fabric
+- Sneakers — Shoes
+- Tote bag
+- Jacket
+- Jeans
 - Body — Arm | Arms | Hands | Handprint | Handprints | Footprints | Feet | Cheeks | Body paint
 - Sign — Signs | Banner | Placard
 - Road — Road lines | Lines | Car park lines | Zebra crossing | Pedestrian crossing
@@ -50,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plane — Aeroplane | Train | Bus | Tram | Truck | Ute
 - Toy — Toys | Doll's house | Dollhouse | Rocking horse | Puppet
 - Statue — Statues | Sculpture | Plaster cast | Garden gnome | Gnome
-- Christmas decorations — Baubles | Ornaments | Pine cones
+- Christmas decorations — Baubles | Ornaments | Pinecones
 - Leaves — Leaf | Sticks | Twigs | Branches
 - Pumpkin — Pumpkins | Jack-o'-lantern
 - Box — Boxes | Cardboard box | Shoebox | Jewellery box | Toy box | Treasure chest
@@ -60,7 +64,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stairs — Staircase | Steps | Banister | Railing | Handrail
 - Gate — Gates | Garden gate
 - Bench — Park bench | Garden bench | Picnic table
-- Wheelbarrow — Watering can | Garden tools | Garden furniture
+- Wheelbarrow — Garden tools
+- Watering can
+- Garden furniture
 - Fridge — Appliances | Radiator | Heater
 - Guitar — Drum | Drums | Ukulele | Instrument
 - Helmet — Helmets | Bike helmet | Football helmet

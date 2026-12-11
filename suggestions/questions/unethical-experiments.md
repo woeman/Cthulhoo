@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Willowbrook hepatitis study — Willowbrook | Willowbrook State School | Willowbrook study | Saul Krugman
 - Chelmsford Private Hospital — Chelmsford | Deep sleep therapy | Harry Bailey | Chelmsford deep sleep therapy | Chelmsford hospital | Deep sleep treatment
-- Maralinga — Maralinga tests | British nuclear tests | Emu Field | Maralinga nuclear tests | Monte Bello Islands | Maralinga atomic tests | Operation Buffalo | Operation Antler | Operation Totem | British atomic tests
+- British nuclear tests — Maralinga | Maralinga tests | Emu Field | Maralinga nuclear tests | Monte Bello Islands | Maralinga atomic tests | Operation Buffalo | Operation Antler | Operation Totem | British atomic tests
 - Project 4.1 — Marshall Islands radiation study | Bikini Atoll
 - Plutonium injections — Plutonium files | Human radiation experiments | Plutonium experiments | Ebb Cade | Albert Stevens
 - Operation Sea-Spray — Sea-Spray

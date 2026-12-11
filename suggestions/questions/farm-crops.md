@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grapes — Grapevines | Vines | Wine grapes
 - Apples — Apple | Apple trees
 - Bananas — Banana | Plantains
-- Oranges — Citrus | Lemons | Limes | Mandarins | Grapefruit | Citrus fruit
+- Citrus — Oranges | Lemons | Limes | Mandarins | Grapefruit | Citrus fruit
 - Carrots — Carrot | Carrotts
 - Onions — Onion | Shallots | Spring onions | Leeks
 - Peanuts — Groundnuts | Monkey nuts
@@ -47,7 +47,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Avocados — Avocado
 - Almonds — Macadamias | Nuts | Walnuts | Pecans | Pistachios | Hazelnuts | Cashews | Chestnuts
 - Olives — Olive | Olive trees
-- Chickpeas — Lentils | Peas | Beans | Pulses | Lupins | Field peas | Faba beans | Fava beans | Broad beans | Mung beans | Kidney beans | Navy beans | Green beans | Snow peas | Sugar snap peas | Split peas | Grass pea | Urad | Black gram | Horse gram | Moth bean | Tepary bean | Lablab | Bambara groundnut
+- Pulses — Chickpeas | Lentils | Peas | Beans | Lupins | Field peas | Faba beans | Fava beans | Broad beans | Mung beans | Kidney beans | Navy beans | Green beans | Snow peas | Sugar snap peas | Split peas | Grass pea | Urad | Black gram | Horse gram | Moth bean | Tepary bean | Lablab | Bambara groundnut
 - Hay — Lucerne | Alfalfa | Pasture | Clover | Silage | Fodder | Ryegrass
 - Hemp — Cannabis | Industrial hemp
 - Flax — Linseed | Flaxseed

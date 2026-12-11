@@ -6,7 +6,7 @@ Rules: Anything soft that squashes when you squeeze or step on it, such as toys,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (79 answers)
+## Accepted now (80 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -47,7 +47,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dough — Bread dough | Pizza dough | Cookie dough
 - Bread — White bread | Soft bread | Bread roll
 - Cake — Sponge cake | Cupcake
-- Brie — Camembert | Soft cheese | Cream cheese
+- Soft cheese — Brie | Camembert | Cream cheese
 - Butter — Soft butter
 - Toothpaste — Tube of toothpaste
 - Worm — Worms | Earthworm
@@ -76,7 +76,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rotten fruit — Rotten apple | Rotten egg
 - Soggy cereal — Weet-Bix | Porridge
 
-### Tier 3: known to fans (18)
+### Tier 3: known to fans (19)
 
 - Blob — Blobfish
 - Anemone — Sea anemone
@@ -93,7 +93,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gel insole — Gel shoe insert
 - Water bed
 - Jumping castle — Bouncy castle | Inflatable castle
-- Airbag — Air mattress | Pool float | Lilo
+- Airbag
+- Air mattress — Lilo | Pool float
 - Eyeball — Eyeballs
 - Brain — Brains
 

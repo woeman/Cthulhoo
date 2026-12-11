@@ -138,7 +138,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Saladas
 - Cream cracker — Crackers
 - Aero bar — Aero | Bubbly chocolate | Chocolate with bubbles
-- Crunchie — Honeycomb toffee | Violet Crumble | Hokey pokey
+- Honeycomb toffee — Crunchie | Violet Crumble | Hokey pokey
 - Snorkel — Snorkels
 
 ### Tier 6: rare jackpots (1)

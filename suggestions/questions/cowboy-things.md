@@ -6,7 +6,7 @@ Rules: Anything a cowboy wears, uses, rides or does, or that you would see in a 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (44 answers)
+## Accepted now (69 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,11 +23,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Saloon — Saloons | Saloon doors | Swinging doors | Bar | Tavern
 - Ranch — Ranches | Farm | Barn | Corral | Stable | Stables | Homestead
 
-### Tier 2: common (27)
+### Tier 2: common (51)
 
-- Revolver — Six-shooter | Pistol | Gun | Guns | Holster | Holsters | Gun belt | Rifle
+- Revolver — Six-shooter | Pistol | Gun | Guns
+- Holster — Holsters | Gun belt
+- Rifle
 - Bandana — Bandanna | Neckerchief | Scarf
-- Chaps — Leather chaps | Vest | Waistcoat | Fringed jacket | Jeans | Denim
+- Chaps — Leather chaps
+- Vest — Waistcoat
+- Fringed jacket
+- Jeans — Denim
 - Rodeo — Rodeos | Bull riding | Bronc riding | Bucking bronco | Calf roping | Barrel racing | Rodeo clown
 - Tumbleweed — Tumbleweeds
 - Desert — Cactus | Cacti | Canyon | Mesa | Prairie | Plains | Dust | Sand
@@ -41,22 +46,42 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cattle drive — Round-up | Muster | Mustering | Herding | Stampede
 - Branding iron — Brand | Branding
 - Horseshoe — Horseshoes | Blacksmith | Farrier
-- Harmonica — Banjo | Guitar | Country music | Square dance | Line dancing | Yee-haw | Howdy | Howdy partner | Giddy up
+- Harmonica — Yeehaw | Giddyup
+- Banjo
+- Guitar
+- Country music
+- Square dance — Line dancing
+- Howdy — Howdy partner
 - Wild West — Old West | Frontier | Western | Westerns
 - Jail — Jailhouse | Jail cell
 - Sunset — Riding into the sunset | Moon | Stars
 - Coyote — Coyotes | Rattlesnake | Rattlesnakes | Vultures | Buzzards | Eagle
 - Cowboy films — Toy Story | Woody | Sheriff Woody | Jessie | Bullseye
-- Lone Ranger — Silver | Tonto | Zorro | Billy the Kid | Jesse James | Wyatt Earp | Calamity Jane | Annie Oakley | Buffalo Bill | Butch Cassidy | Sundance Kid
+- Lone Ranger
+- Silver
+- Tonto
+- Zorro
+- Billy the Kid
+- Jesse James
+- Wyatt Earp
+- Calamity Jane
+- Annie Oakley
+- Buffalo Bill
+- Butch Cassidy
+- Sundance Kid
 - John Wayne — Clint Eastwood | Lucky Luke | Yosemite Sam
-- Hitching post — Water trough | Trough | Well | Windmill
+- Hitching post
+- Water trough — Trough
+- Well
+- Windmill
 - Poker — Cards | Playing cards | Dice
 - Bedroll — Blanket | Sleeping under the stars
 
-### Tier 3: known to fans (6)
+### Tier 3: known to fans (7)
 
 - Spittoon
-- Jerky — Beef jerky | Hardtack | Biscuits
+- Jerky — Beef jerky
+- Hardtack — Biscuits
 - Bolo tie — Belt buckle | Big belt buckle
 - Ghost town — Boomtown
 - Pony Express

@@ -6,7 +6,7 @@ Rules: Any building, vehicle, person, place or object you would expect to see in
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (100 answers)
+## Accepted now (102 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Restaurants — Restaurant | Cafe | Cafes | Coffee shop | Food court
 - Apartments — Apartment | Flats | Units | Apartment block
 
-### Tier 2: common (73)
+### Tier 2: common (75)
 
 - Office — Offices | Office building | Office block
 - Bridge — Bridges | Harbour Bridge
@@ -82,7 +82,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tollway — Toll | Toll road
 - Footbridge — Pedestrian bridge
 - Square — Plaza | Town square | Mall walk
-- Chinatown — Little Italy | Laneways | Alleys | Lanes
+- Chinatown
+- Little Italy
+- Laneways — Alleys | Lanes
 - Skyline — City lights | Rooftop | Rooftops
 - Observation deck — Lookout | Sky tower | Viewing deck
 - Ferris wheel — Big wheel | Eye

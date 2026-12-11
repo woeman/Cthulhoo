@@ -17,7 +17,7 @@ rules: Anything you use, do or see at bedtime or while sleeping, by its everyday
 2 Lullaby | Lullabies | Lulaby | Song | Singing | Twinkle Twinkle Little Star | Rock-a-bye Baby | Brahms' lullaby
 2 Goodnight | Good night | Night night | Nighty night | Sleep tight | Goodnight kiss | Kiss goodnight | Sweet dreams
 2 Hug | Hugs | Cuddle | Cuddles | Snuggle | Snuggles | Tuck in | Tucked in | Tucking in
-2 Bath | Bath time | Bathtime | Shower | Bubble bath | Wash face | Washing face
+2 Bath | Bath time | Bathtime | Shower | Bubble bath | Wash face | Washing face | Bathing
 2 Toilet | Go to the toilet | Wee | Last wee | Potty
 2 Glass of water | Water | Drink of water | Warm milk | Milk | Cup of milk | Hot chocolate | Milo | Chamomile tea | Sleepy tea
 2 Moon | Stars | Night sky | Dark | Darkness | Night | Night time | Nighttime
@@ -25,11 +25,14 @@ rules: Anything you use, do or see at bedtime or while sleeping, by its everyday
 2 Alarm clock | Alarm | Clock | Wake up | Waking up | Morning
 2 Yawn | Yawning | Yawns | Tired | Sleepy eyes | Rubbing eyes
 2 Snore | Snoring | Snores | Zzz | Zzzz | ZZZ
-2 Slippers | Bed socks | Socks | Dressing gown | Robe | Bathrobe | Ugg boots
+2 Slippers
+2 Bed socks | Socks
+2 Dressing gown | Robe | Bathrobe
+2 Ugg boots
 2 Sheets | Sheet | Bed sheets | Fitted sheet | Flannelette sheets | Mattress | Mattress protector
 2 Electric blanket | Hot water bottle | Wheat bag | Heat pack
 2 Monster under the bed | Monsters | Monster | Boogeyman | Bogeyman | Under the bed | Closet monster
-2 Prayers | Saying prayers | Prayer
+2 Prayers | Saying prayers | Prayer | Say prayers
 2 Tooth fairy | Tooth Fairy | Lost tooth
 2 Sandman | The Sandman | Mr Sandman | Sleep in your eyes | Eye crust
 2 Counting sheep | Count sheep | Sheep
@@ -47,7 +50,9 @@ rules: Anything you use, do or see at bedtime or while sleeping, by its everyday
 2 Phone | Phone charger | Charger | Tablet | iPad | Screen time | Phone off
 2 Dog | Cat | Pet | Pets | Dog in the bed | Cat on the bed
 2 Mum | Mom | Dad | Parents | Mummy | Daddy | Grandma | Grandpa | Babysitter
-2 Hairbrush | Brush hair | Hair tie | Plait | Braid | Bonnet | Hair bonnet
+2 Hairbrush | Brush hair
+2 Plait | Braid | Hair tie
+2 Bonnet | Hair bonnet
 2 Floss | Flossing | Mouthwash | Retainer | Plate
 2 Stuffed bunny | Bunny | Comfort blanket | Security blanket | Blankie toy | Comforter toy
 2 Goodnight Moon | Where the Wild Things Are | The Very Hungry Caterpillar | The Gruffalo | Guess How Much I Love You | Peppa Pig | Bluey

@@ -6,18 +6,20 @@ Rules: Any event, person, invention, app, game, show, film or trend strongly lin
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (175 answers)
+## Accepted now (177 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (12)
 
 - COVID — Covid-19 | Coronavirus | Pandemic | COVID pandemic | Corona
 - Lockdown — Lockdowns | Stay at home | Iso | Isolation | Quarantine
 - Masks — Face masks | Mask | Face mask
-- Zoom — Zoom calls | Video calls | Zoom meetings | Teams meetings | Online school | Remote learning | Working from home | WFH
+- Zoom — Zoom calls | Video calls | Zoom meetings | Teams meetings
+- Online school — Remote learning
+- Working from home — WFH
 - Wordle — Wordel | Worddle
-- ChatGPT — AI chatbots | AI | Artificial intelligence | Chatbots | Claude | Gemini
+- AI chatbots — ChatGPT | AI | Artificial intelligence | Chatbots | Claude | Gemini
 - TikTok — TikTok dances
 - Bluey — Bluey Heeler | Bingo
 - Taylor Swift — Eras Tour | Swifties | Tay Tay
@@ -121,7 +123,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Elon Musk — Twitter becomes X | X
 - Mark Zuckerberg — Meta | Metaverse
 - NFTs — NFT
-- Bitcoin — Crypto | Dogecoin
+- Cryptocurrency — Crypto | Bitcoin | Dogecoin
 - Joe Biden — Biden
 - Donald Trump — Trump
 - Kamala Harris

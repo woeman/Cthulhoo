@@ -29,8 +29,17 @@ section: Microeconomics
 2 Optometrist | Optician | Eyewear shop | Glasses shop
 2 Dentist | Doctor | Medical centre | Physio | Physiotherapist | Chiropractor | Clinic | Massage | Day spa | Spa
 2 Gym | Fitness centre | Yoga studio | Pilates studio | Dance studio | Martial arts school
-2 Laundromat | Laundrette | Dry cleaner | Dry cleaners | Tailor | Alterations | Shoe repair | Cobbler | Key cutting | Shoe repairer
-2 Mechanic | Garage | Car wash | Tyre shop | Car dealership | Car yard | Panel beater | Auto electrician
+2 Laundromat | Laundrette
+2 Dry cleaner | Dry cleaners
+2 Tailor | Alterations
+2 Shoe repair | Cobbler | Shoe repairer
+2 Key cutting
+2 Mechanic | Garage
+2 Car wash
+2 Tyre shop
+2 Car dealership | Car yard
+2 Panel beater
+2 Auto electrician
 2 Real estate agent | Real estate agency | Estate agent | Travel agent | Travel agency | Insurance broker | Accountant | Lawyer | Solicitor | Bank | Credit union | Post office
 2 Tattoo parlour | Tattoo shop | Tattoo studio | Piercing studio
 2 Ice cream shop | Ice creamery | Gelato shop | Gelateria | Donut shop | Doughnut shop | Sweet shop | Lolly shop | Candy store | Chocolate shop | Chocolatier | Confectioner
@@ -40,7 +49,10 @@ section: Microeconomics
 2 Market stall | Market | Farmers market | Food truck | Stall | Kiosk | Vending machine | Pop-up shop
 2 Discount store | $2 shop | Two dollar shop | Dollar store | Variety store | Department store | Bargain shop | Reject shop
 2 Tobacconist | Vape shop | Smoke shop
-2 Childcare centre | Daycare | Tutoring centre | Tutor | Driving school | Music school
+2 Childcare centre | Daycare
+2 Tutoring centre | Tutor
+2 Driving school
+2 Music school
 2 Cake decorator | Caterer | Catering | Wedding shop | Bridal shop | Formal wear | Suit hire | Costume shop | Costume hire
 2 Funeral home | Funeral parlour | Undertaker
 3 Milliner | Hat shop | Hatter
@@ -48,7 +60,15 @@ section: Microeconomics
 3 Saddler | Saddlery | Produce store | Stock and station agent | Farm supplies | Rural supplies | Feed store
 3 Bicycle repair | Watch repair | Phone repair | Computer repair | Repair shop
 3 Bookmaker | TAB | Betting shop | Bookie | Newsagent lotto | Lotto shop
-3 Cheesemonger | Cheese shop | Spice shop | Tea shop | Health food shop | Bulk food store | Organic shop | Asian grocer | Halal butcher | Kosher deli
+3 Cheesemonger | Cheese shop
+3 Spice shop
+3 Tea shop
+3 Health food shop
+3 Bulk food store
+3 Organic shop
+3 Asian grocer
+3 Halal butcher
+3 Kosher deli
 3 Chandler | Ship chandler | Candle shop | Candlemaker
 3 Herbalist | Naturopath
 3 Picture framer | Framer | Art gallery | Gallery | Art supplies

@@ -6,7 +6,7 @@ Rules: Anything that is pink, or mostly pink, as people usually picture it.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (88 answers)
+## Accepted now (93 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,18 +23,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tongue — Tongues | Gums
 - Pink Panther
 
-### Tier 2: common (51)
+### Tier 2: common (56)
 
 - Prawn — Prawns | Shrimp | Cooked prawns | Salmon | Smoked salmon | Lobster
 - Ham — Bacon | Pork | Salami | Devon | Fritz
 - Watermelon — Watermelon flesh | Inside of a watermelon
 - Dragon fruit — Pink grapefruit | Guava | Lychee | Pink Lady apple | Pink lady | Rhubarb | Raspberry | Raspberries
 - Strawberry ice cream — Pink ice cream | Neapolitan | Strawberry yoghurt | Pink yoghurt
-- Iced donut — Pink donut | Pink doughnut | Iced doughnut | Pink iced bun | Iced bun | Cupcake | Pink cupcake | Pink icing | Icing
+- Iced donut — Pink donut | Pink doughnut | Iced doughnut
+- Pink iced bun — Iced bun
+- Cupcake — Pink cupcake
+- Icing — Pink icing
 - Marshmallow — Marshmallows | Pink marshmallows | Musk sticks | Musk stick | Pink lollies | Turkish delight | Fairy bread sprinkles
 - Lamington — Raspberry lamington | Pink lamington | Pink coconut ice | Coconut ice
 - Pink lemonade — Lemonade | Rose wine | Raspberry cordial | Pink cordial
-- Galah — Galahs | Pink cockatoo | Major Mitchell's cockatoo | Major Mitchell cockatoo | Roseate spoonbill | Spoonbill
+- Galah — Galahs
+- Pink cockatoo — Major Mitchell's cockatoo | Major Mitchell cockatoo
+- Roseate spoonbill — Spoonbill
 - Axolotl — Axolotls | Axalotl
 - Pink dolphin — River dolphin | Amazon river dolphin | Pink river dolphin | Boto
 - Worm — Worms | Earthworm | Earthworms

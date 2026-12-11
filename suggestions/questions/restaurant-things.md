@@ -6,7 +6,7 @@ Rules: Anything you would find, use or see in a restaurant, cafe or bistro, by i
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (62 answers)
+## Accepted now (67 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chef — Chefs | Cook | Cooks | Head chef | Kitchen hand | Dishwasher | Kitchen staff
 - Napkin — Napkins | Serviette | Serviettes | Napkin ring
 
-### Tier 2: common (36)
+### Tier 2: common (41)
 
 - Tablecloth — Tablecloths | Placemat | Placemats | Table runner
 - Salt and pepper — Salt | Pepper | Salt shaker | Pepper grinder | Pepper mill | Salt and pepper shakers
@@ -46,11 +46,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tray — Trays | Serving tray
 - Chopsticks — Chopstick
 - Ice — Ice bucket | Wine bucket | Ice cubes
-- Toothpicks — Toothpick | Mints | After-dinner mints | Fortune cookies | Fortune cookie
+- Toothpicks — Toothpick
+- Mints — After-dinner mints
+- Fortune cookies — Fortune cookie
 - Kids menu — Colouring sheet | Crayons | Colouring in | Pencils | Activity sheet
 - Doggy bag — Takeaway container | Takeaway box | Leftovers | Containers
 - Order pad — Notepad | Order notepad | iPad | Tablet | Order docket | Buzzer
-- Aprons — Apron | Uniform | Chef's hat | Chef hat | Toque | Bow tie
+- Aprons — Apron
+- Chef's hat — Chef hat | Toque
+- Bow tie
+- Uniform
 - Cake display — Dessert cabinet | Cake stand | Cabinet | Display fridge | Fridge
 - Desserts — Ice cream | Cake | Tiramisu | Pavlova | Sundae | Cheesecake | Pudding | Crème brûlée
 - Soup — Soup spoon | Salad | Pasta | Pizza | Steak | Fish | Chips | Burgers | Rice | Noodles | Curry

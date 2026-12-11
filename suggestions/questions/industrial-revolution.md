@@ -6,7 +6,7 @@ Rules: Any real invention, machine, person, place, idea or event linked to the I
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (276 answers)
+## Accepted now (285 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Iron — Cast iron | Wrought iron | Ironworks
 - Locomotive — Locomotives | Steam locomotive
 
-### Tier 2: common (94)
+### Tier 2: common (98)
 
 - George Stephenson — Stephenson | Stevenson
 - Rocket — Stephenson's Rocket
@@ -61,13 +61,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Telephone — Alexander Graham Bell | Graham Bell | Bell
 - Light bulb — Thomas Edison | Edison | Electric light
 - Electricity — Michael Faraday | Faraday | Dynamo | Electric motor
-- Nikola Tesla — Tesla | Alternating current | AC
-- Steamship — Steamships | Steamboat | Paddle steamer | Robert Fulton | Fulton
+- Nikola Tesla — Tesla
+- Alternating current — AC
+- Steamship — Steamships | Steamboat | Paddle steamer
+- Robert Fulton — Fulton
 - Sewing machine — Isaac Singer | Singer | Elias Howe
 - Gas lighting — Gas lamps | Gaslight | Street lamps
 - Machine — Machines | Machinery
 - Engine — Engines
-- Smokestack — Chimneys | Chimney stacks | Smoke | Smog | Pollution | Soot
+- Smokestack — Chimneys | Chimney stacks
+- Pollution — Smog | Smoke | Soot
 - Chimney sweep — Chimney sweeps | Climbing boys
 - Workhouse — Workhouses
 - Slums — Slum | Back-to-back houses | Back to backs | Terraced houses
@@ -82,7 +85,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Adam Smith — Wealth of Nations | Capitalism | Free market
 - Robert Owen — Owen | New Lanark
 - Titus Salt — Saltaire
-- Cadbury — Bournville | Lever Brothers | Port Sunlight
+- Cadbury — Bournville
+- Lever Brothers — Port Sunlight
 - Manchester — Cottonopolis
 - Birmingham — Black Country
 - Sheffield — Leeds | Bradford
@@ -120,7 +124,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lunar Society
 - Patent — Patents | Patent Office
 
-### Tier 3: known to fans (143)
+### Tier 3: known to fans (148)
 
 - Separate condenser — Condenser
 - Watt governor — Centrifugal governor
@@ -166,7 +170,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ironclad — Ironclads | HMS Warrior | USS Monitor
 - Transatlantic cable — Atlantic telegraph cable | Cyrus Field
 - William Fothergill Cooke — Charles Wheatstone | Cooke and Wheatstone
-- Analytical Engine — Difference Engine | Charles Babbage | Babbage | Ada Lovelace | Lovelace
+- Analytical Engine
+- Difference Engine
+- Charles Babbage — Babbage
+- Ada Lovelace — Lovelace
 - Mechanical calculator — Arithmometer
 - Water wheel — Water mill
 - Cromford Mill — Cromford
@@ -204,7 +211,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - John Snow — Broad Street pump
 - Great Stink — Joseph Bazalgette | Bazalgette | Sewers
 - London Underground — Metropolitan Railway | The Tube
-- Elevator — Lift | Elisha Otis | Otis
+- Elevator — Lift
+- Elisha Otis — Otis
 - Skyscraper — Home Insurance Building
 - Eiffel Tower — Gustave Eiffel
 - Brooklyn Bridge — John Roebling | Roebling
@@ -249,7 +257,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Zollverein
 - Second Industrial Revolution — Technological Revolution
 - Electric tram — Electric railway | Werner von Siemens
-- Phonograph — Gramophone | Emile Berliner
+- Phonograph
+- Gramophone — Emile Berliner
 - Internal combustion engine — Nikolaus Otto | Otto engine | Rudolf Diesel | Diesel engine | Gottlieb Daimler | Daimler
 - Petrol — Gasoline
 - Oil well — Drake Well | Edwin Drake | Titusville

@@ -6,7 +6,7 @@ Rules: Anything you might find, eat, play or do at a birthday party, by its ever
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (107 answers)
+## Accepted now (110 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -117,12 +117,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thank-you card — Thank you cards | RSVP | Invitation | Invitations | Invite | Invites
 - Tears — Tantrum | Sugar rush | Crying
 
-### Tier 3: known to fans (5)
+### Tier 3: known to fans (8)
 
 - Fairy floss — Cotton candy | Snow cones | Chocolate fountain
-- Candelabra — Sparklers | Sparkler | Fireworks | Cake sparkler
+- Candelabra
+- Sparklers — Sparkler | Cake sparkler
+- Fireworks
 - Coin in the cake — Lucky coin | Pudding coin
-- Grandma's sponge — Women's Weekly cake | Duck cake | Train cake | Swimming pool cake | Dolly Varden cake
+- Grandma's sponge
+- Women's Weekly cake — Duck cake | Train cake | Swimming pool cake | Dolly Varden cake
 - Speech from Dad — Embarrassing photos | Slideshow
 
 ### Tier 6: rare jackpots (1)

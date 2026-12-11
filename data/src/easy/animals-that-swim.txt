@@ -28,12 +28,16 @@ rules: Any animal that swims, in the sea, rivers or ponds, including ones that a
 2 Hippo | Hippopotamus | Hippos | Hipo
 2 Polar bear | Polar bears | Bear | Bears | Grizzly bear
 2 Walrus | Walruses
-2 Manatee | Manatees | Dugong | Dugongs | Sea cow
-2 Stingray | Stingrays | Ray | Manta ray | Manta | Sting ray
+2 Sea cow | Manatee | Manatees | Dugong | Dugongs
+2 Ray | Stingray | Stingrays | Manta ray | Manta | Sting ray
 2 Eel | Eels | Moray eel | Electric eel
 2 Seahorse | Seahorses | Sea horse | Sea dragon | Leafy sea dragon | Weedy sea dragon
 2 Salmon | Trout | Tuna | Cod | Barramundi | Snapper | Flathead | Bream | Whiting | Mackerel | Sardine | Herring
-2 Clownfish | Clown fish | Nemo | Dory | Blue tang | Angelfish | Parrotfish | Pufferfish | Puffer fish
+2 Clownfish | Clown fish | Nemo | Puffer fish
+2 Blue tang | Dory
+2 Angelfish
+2 Parrotfish
+2 Pufferfish
 2 Swordfish | Marlin | Sailfish
 2 Piranha | Piranhas | Catfish | Carp | Koi | Pike
 2 Sea snake | Water snake | Anaconda
@@ -70,7 +74,12 @@ rules: Any animal that swims, in the sea, rivers or ponds, including ones that a
 3 Lionfish
 3 Stonefish
 3 Archerfish
-3 Betta | Siamese fighting fish | Guppy | Guppies | Tetra | Neon tetra | Molly | Platy | Zebra fish
+3 Betta | Siamese fighting fish
+3 Guppy | Guppies
+3 Tetra | Neon tetra
+3 Molly
+3 Platy
+3 Zebra fish
 3 Sturgeon
 3 Mullet
 3 Murray cod

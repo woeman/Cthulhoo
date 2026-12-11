@@ -6,7 +6,7 @@ Rules: Anything that is part of a normal morning routine, like brushing your tee
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (64 answers)
+## Accepted now (65 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -58,16 +58,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Iron clothes — Ironing | Iron shirt | Iron uniform
 - Kiss — Cuddle
 
-### Tier 3: known to fans (21)
+### Tier 3: known to fans (22)
 
 - Cold plunge — Cold shower | Ice bath
 - Watch the sunrise — Sunrise walk
-- Surf — Go for a surf | Dawn patrol
+- Surf — Go for a surf | Dawn patrol | Surfing
 - Swim training — Swimming training | Squad | Before-school training | Training
 - Paper round — Newspaper round | Paper run | Delivery round
 - Milk the cows — Milking | Morning milking
 - Feed the animals — Feed the horses | Collect eggs | Check the eggs | Let the chooks out
-- Duolingo — Wordle | Crossword | Sudoku | Puzzle
+- Duolingo
+- Puzzle — Wordle | Crossword | Sudoku
 - Before-school care — OSHC | Breakfast club
 - Tongue scraping — Oil pulling
 - Skincare — Skincare routine | Serum | Toner | Cleanser

@@ -16,12 +16,28 @@ rules: Any tool, device or piece of equipment that people use to do their work, 
 2 Tape measure | Measuring tape | Ruler | Measure | Spirit level | Level | Tape meassure
 2 Ladder | Ladders | Step ladder | Stepladder | Scaffolding
 2 Pliers | Wire cutters | Pincers | Multigrip | Multi-grips | Side cutters
-2 Shovel | Spade | Rake | Hoe | Wheelbarrow | Pitchfork | Trowel | Garden fork | Shovle
+2 Shovel | Spade | Shovle
+2 Rake
+2 Hoe
+2 Wheelbarrow
+2 Pitchfork | Garden fork
+2 Trowel
 2 Calculator | Calculater | Cash register | Till | EFTPOS machine | Card machine | Register | Scanner | Barcode scanner
-2 Thermometer | Blood pressure cuff | Syringe | Needle | Scalpel | X-ray machine | Otoscope | Tongue depressor
+2 Thermometer
+2 Blood pressure cuff
+2 Syringe | Needle
+2 Scalpel
+2 X-ray machine
+2 Otoscope
+2 Tongue depressor
 2 Whistle | Stopwatch | Clipboard | Cones | Scoreboard
 2 Microphone | Mic | Camera | Video camera | Tripod | Lights
-2 Paintbrush | Paint brush | Roller | Paint roller | Paint | Easel | Palette | Drop sheet
+2 Paintbrush | Paint brush
+2 Paint roller | Roller
+2 Paint
+2 Easel
+2 Palette
+2 Drop sheet
 2 Scissors | Clippers | Hair clippers | Hairdryer | Hair dryer | Comb | Brush | Straightener | Curling iron | Razor
 2 Knife | Knives | Chef's knife | Cleaver | Chopping board | Frying pan | Pan | Wok | Pot | Oven | Whisk | Spatula | Ladle | Tongs
 2 Tractor | Harvester | Plough | Plow | Header | Quad bike | Ute
@@ -29,12 +45,38 @@ rules: Any tool, device or piece of equipment that people use to do their work, 
 2 Microscope | Test tube | Beaker | Bunsen burner | Pipette | Petri dish | Lab coat | Goggles | Safety glasses
 2 Handcuffs | Radio | Baton | Body camera | Body cam | Torch | Flashlight | Breathalyser | Speed camera | Radar gun
 2 Fire hose | Hose | Fire extinguisher | Fire truck | Axe | Breathing apparatus | Jaws of life
-2 Stretcher | Defibrillator | Defib | First aid kit | Oxygen tank | Ambulance
+2 Stretcher
+2 Defibrillator | Defib
+2 First aid kit
+2 Oxygen tank
+2 Ambulance
 2 Hard hat | Helmet | Hi-vis vest | Hi-vis | Safety boots | Steel caps | Steel-capped boots | Gloves | Earmuffs | Ear plugs
 2 Welder | Welding torch | Welding mask | Blowtorch | Grinder | Angle grinder | Soldering iron
-2 Sander | Plane | Chisel | Router | File | Rasp | Lathe | Nail gun | Staple gun | Glue gun | Clamp | Vice
-2 Stapler | Hole punch | Printer | Photocopier | Paper clips | Sticky notes | Post-it notes | Filing cabinet | Desk | Office chair
-2 Whiteboard | Projector | Smartboard | Interactive whiteboard | Textbook | Chalkboard | Blackboard
+2 Sander
+2 Plane
+2 Chisel
+2 Router
+2 File | Rasp
+2 Lathe
+2 Nail gun
+2 Staple gun
+2 Glue gun
+2 Clamp
+2 Vice
+2 Stapler
+2 Hole punch
+2 Printer
+2 Photocopier
+2 Paper clips
+2 Sticky notes | Post-it notes
+2 Filing cabinet
+2 Desk
+2 Office chair
+2 Whiteboard
+2 Projector
+2 Smartboard | Interactive whiteboard
+2 Textbook
+2 Blackboard | Chalkboard
 2 Mop | Bucket | Broom | Vacuum | Vacuum cleaner | Duster | Squeegee | Cleaning spray
 2 Needle and thread | Sewing machine | Pins | Tape measure for sewing | Pin cushion | Thimble | Overlocker
 2 Fishing rod | Net | Fishing net | Nets | Trawl | Crab pots | Lobster pots
@@ -52,14 +94,29 @@ rules: Any tool, device or piece of equipment that people use to do their work, 
 2 Magnifying glass | Fingerprint kit | Evidence bag | Notebook
 2 Spray gun | Spray painter | Compressor | Air compressor
 2 Plunger | Pipe wrench | Plumber's snake | Drain snake | Pipe cutter | Plumber's tape
-2 Multimeter | Voltmeter | Wire strippers | Electrical tape | Fuse | Circuit tester
+2 Multimeter | Voltmeter
+2 Wire strippers
+2 Electrical tape
+2 Fuse
+2 Circuit tester
 2 Rolling pin | Mixer | Stand mixer | Piping bag | Cake tin | Baking tray | Proving drawer | Bread oven
 2 Trolley | Hand truck | Pallet jack | Sack truck | Dolly
 3 Total station | Surveyor's level | Dumpy level
-3 Sextant | Chronometer | Ship's wheel | Anchor | Sonar | Radar
+3 Sextant
+3 Chronometer
+3 Ship's wheel
+3 Anchor
+3 Sonar
+3 Radar
 3 Metal detector | Sieve | Brush for digging | Archaeologist's trowel
-3 Loupe | Jeweller's loupe | Jeweller's saw | Tweezers
-3 Diagnostic scanner | OBD scanner | Car jack | Jack | Torque wrench | Tyre lever | Air gun | Impact wrench
+3 Loupe | Jeweller's loupe
+3 Jeweller's saw
+3 Tweezers
+3 Diagnostic scanner | OBD scanner
+3 Car jack | Jack
+3 Torque wrench
+3 Tyre lever
+3 Impact wrench | Air gun
 3 Anvil | Forge | Bellows
 3 Abacus | Ledger | Account book | Adding machine
 3 Hoof pick | Rasp for hooves | Farrier's knife
@@ -69,13 +126,16 @@ rules: Any tool, device or piece of equipment that people use to do their work, 
 3 Climbing harness | Ropes | Carabiner | Pulley | Winch
 3 Water blaster | Pressure washer | Gurney
 3 Tattoo machine | Tattoo gun
-3 Hawk and trowel | Plastering trowel | Float | Bricklayer's trowel
+3 Hawk and trowel | Plastering trowel
+3 Float
+3 Bricklayer's trowel
 3 Chalk line | Plumb bob | Plumb line | Square | Set square | Builder's square
 3 Hard drive | Server | Modem
 3 Scales | Weighing scales | Balance
 3 Stamp | Rubber stamp | Ink pad | Franking machine
 3 Ticket machine | Ticket punch | Myki reader | Opal reader
-3 Pager | Walkie-talkie | Two-way radio | CB radio
+3 Pager
+3 Walkie-talkie | Two-way radio | CB radio
 3 Drone | Survey drone
 3 Snow plough | Snow shovel | Snowblower
 6 Theodolite :: Surveyors use a theodolite, a telescope on a stand that measures angles very precisely, to map land and lay out roads and buildings.

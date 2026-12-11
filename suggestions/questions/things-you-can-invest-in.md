@@ -6,7 +6,7 @@ Rules: Anything people commonly put money, time or effort into hoping it pays of
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (58 answers)
+## Accepted now (59 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shares — Stocks | The stock market | Share market | Equities | Shares in a company
 - Property — Real estate | Houses | House | Land | Investment property | Apartments | Flats | Propperty
 - Gold — Gold bars | Gold bullion | Bullion | Gold coins | Goald
-- Bitcoin — Crypto | Cryptocurrency | Cryptocurrencies | Ethereum | Dogecoin | Bitcoins
+- Cryptocurrency — Bitcoin | Crypto | Cryptocurrencies | Ethereum | Dogecoin | Bitcoins
 - Education — School | University | Uni | A degree | Study | Studies | Courses | Your education
 - A business — Businesses | Small business | Start-up | Startups | A company
 - Bonds — Government bonds | Bond | Treasury bonds | Corporate bonds | Gilts
@@ -56,7 +56,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Holiday home — Holiday house | Beach house | Airbnb | Holiday rental | Rental property
 - Time — Time with family | Sleep | Rest | Quality time
 
-### Tier 3: known to fans (17)
+### Tier 3: known to fans (18)
 
 - Options — Derivatives | CFDs | Warrants | Hedge funds | Private equity
 - Real estate investment trusts — REITs | REIT | Property trust | Property trusts
@@ -71,7 +71,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Premium bonds — Savings bonds | Treasury bills | T-bills | Notes
 - NFTs — Digital art | Virtual land | Metaverse
 - A food truck — Coffee cart | Market stall | Vending business
-- Sports memorabilia — Signed jerseys | Signed bats | Autographs | Movie memorabilia | Posters
+- Sports memorabilia — Signed jerseys | Signed bats | Autographs
+- Movie memorabilia — Posters
 - Gold ETFs — Commodity ETFs | Thematic ETFs | Ethical funds | ESG funds | Green bonds
 - Mental health — Therapy | Counselling | Meditation | Mindfulness
 - A good suit — Clothes | Wardrobe | Quality clothes

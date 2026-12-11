@@ -6,7 +6,7 @@ Rules: Anything kids commonly see while walking, riding or being driven to schoo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (79 answers)
+## Accepted now (81 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -87,9 +87,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car park
 - Bakery — Bakeries
 
-### Tier 4: obscure (10)
+### Tier 4: obscure (12)
 
-- Gumnuts — Acorns | Pine cones
+- Gumnuts
+- Acorns
+- Pine cones
 - Snails — Worms | Slugs
 - Butterflies — Bees
 - Speed bumps

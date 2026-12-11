@@ -6,7 +6,7 @@ Rules: Any food, drink ingredient or kitchen staple kept in a pantry or cupboard
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (67 answers)
+## Accepted now (85 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -28,7 +28,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Salt — Table salt | Sea salt | Salt and pepper
 - Pepper — Black pepper | Pepper grinder | Peppercorns
 
-### Tier 2: common (33)
+### Tier 2: common (38)
 
 - Spices — Spice rack | Herbs | Dried herbs | Cinnamon | Paprika | Cumin | Oregano | Mixed herbs | Curry powder | Chilli flakes | Nutmeg | Turmeric | Garlic powder | Spises
 - Oil — Olive oil | Vegetable oil | Canola oil | Cooking oil | Sesame oil | Coconut oil | Cooking spray | Oyl
@@ -61,22 +61,40 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lunchbox snacks — Le Snak | Roll-ups | Fruit roll-ups | Fruit straps | Fruit leather | Shapes packets | Shapes box
 - Dog food — Cat food | Pet food | Dog biscuits | Kibble
 - Water — Bottled water | Soft drink | Lemonade | Cordial | Juice | Juice boxes | Poppers | Fizzy drink | Coke | Soda
-- Cupcake cases — Patty pans | Baking paper | Foil | Aluminium foil | Tin foil | Glad wrap | Cling wrap | Cling film | Plastic wrap | Sandwich bags | Zip-lock bags | Freezer bags | Paper towel
+- Cupcake cases — Patty pans
+- Baking paper
+- Foil — Aluminium foil | Tin foil
+- Glad wrap — Cling wrap | Cling film | Plastic wrap
+- Sandwich bags — Zip-lock bags | Freezer bags
+- Paper towel
 - Lunch boxes — Lunchbox | Drink bottles | Containers | Tupperware | Jars | Mason jars | Canisters
 
-### Tier 3: known to fans (18)
+### Tier 3: known to fans (31)
 
 - Quinoa — Couscous | Polenta | Semolina | Bulgur | Burghul | Barley | Pearl barley | Buckwheat | Millet | Kinwa
-- Cornflour — Cornstarch | Arrowroot | Tapioca | Potato starch | Rice flour
+- Cornflour — Cornstarch
+- Arrowroot
+- Tapioca
+- Potato starch
+- Rice flour
 - Desiccated coconut — Coconut | Shredded coconut | Coconut flakes | Dessicated coconut | Desicated coconut
 - Gelatine — Gelatin | Agar | Agar agar
 - Seeds — Chia seeds | Sesame seeds | Pumpkin seeds | Pepitas | Sunflower seeds | Linseed | Flaxseed | Poppy seeds
-- Tahini — Hummus | Miso | Miso paste | Fish sauce | Oyster sauce | Hoisin sauce | Hoisin | Sriracha | Hot sauce | Tabasco | Curry paste | Tom yum paste
+- Tahini
+- Hummus
+- Miso — Miso paste
+- Fish sauce
+- Oyster sauce
+- Hoisin sauce — Hoisin
+- Hot sauce — Sriracha | Tabasco
+- Curry paste — Tom yum paste
 - Tinned salmon — Sardines | Anchovies | Canned salmon | Tinned sardines
 - Sun-dried tomatoes — Tomato paste | Passata | Roasted capsicum | Artichokes | Antipasto
 - Rice paper — Rice noodles | Vermicelli | Egg noodles | Udon | Soba | Ramen | Glass noodles
 - Nori — Seaweed | Seaweed snacks | Seaweed sheets
-- Ghee — Shortening | Copha | Lard
+- Ghee
+- Shortening — Copha
+- Lard
 - Gluten-free flour — Almond meal | Almond flour | Protein powder | Coconut flour | Spelt flour
 - Ice cream cones — Cones | Waffle cones | Ice cream wafers
 - Marshmallows — Marshmallow | Marshmellows | Marshmellow

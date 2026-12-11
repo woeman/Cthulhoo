@@ -20,7 +20,7 @@ rules: Anything that is usually powered by a battery, built-in or replaceable, b
 2 Hearing aid | Hearing aids | Cochlear implant
 2 Pacemaker | Heart pacemaker
 2 Game controller | Controller | Xbox controller | PS5 controller | Joystick | Gamepad
-2 Nintendo Switch | Switch | Game Boy | Gameboy | Nintendo DS | Handheld console | PSP
+2 Handheld console | Nintendo Switch | Switch | Game Boy | Gameboy | Nintendo DS | PSP
 2 Electric toothbrush | Electric tooth brush
 2 Electric shaver | Shaver | Electric razor | Hair clippers | Trimmer
 2 Drone | Drones | Quadcopter
@@ -54,7 +54,8 @@ rules: Anything that is usually powered by a battery, built-in or replaceable, b
 2 Musical card | Singing card | Musical birthday card
 2 Light-up shoes | Light up shoes | Flashing shoes
 2 Lantern | Camping lantern | Camp light
-2 GPS | Sat nav | Satnav | GPS tracker | AirTag | Tracker
+2 GPS | Sat nav | Satnav
+2 Tracker | GPS tracker | AirTag
 2 Electric lawnmower | Cordless mower | Battery mower | Robot mower
 2 Leaf blower | Cordless leaf blower | Battery blower
 2 Whipper snipper | Cordless trimmer | Line trimmer

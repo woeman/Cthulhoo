@@ -79,7 +79,9 @@ rules: Any animal, plant, feature or thing you could find or see in a tropical o
 3 Coati | Coatimundi
 3 Ocelot
 3 Marmoset | Tamarin | Golden lion tamarin
-3 Howler monkey | Spider monkey | Capuchin
+3 Howler monkey
+3 Spider monkey
+3 Capuchin
 3 Tarsier
 3 Pangolin
 3 Gibbon
@@ -101,7 +103,9 @@ rules: Any animal, plant, feature or thing you could find or see in a tropical o
 3 Rubber tree | Rubber
 3 Vanilla
 3 Pepper | Cinnamon | Spices
-3 Mahogany | Teak | Ebony
+3 Mahogany
+3 Teak
+3 Ebony
 3 Queensland Daintree | Daintree | Amazon | Congo
 3 Lyrebird
 3 Bowerbird

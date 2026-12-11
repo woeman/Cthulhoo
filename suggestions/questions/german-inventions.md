@@ -44,7 +44,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Harmonica — Mouth organ
 - Teddy bear — Steiff | Steiff bear | Teddy
 - Currywurst
-- Frankfurter — Frankfurters | Bratwurst | Sausages | Wurst
+- Sausages — Frankfurter | Frankfurters | Bratwurst | Wurst
 - Black Forest cake — Black Forest gateau | Black forest
 - Nivea — Nivea cream
 - Hole punch — Hole puncher | Paper punch

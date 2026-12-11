@@ -6,7 +6,7 @@ Rules: Anything that hits, jumps into or moves through water and sends drops fly
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (96 answers)
+## Accepted now (99 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Puddle — Puddles | Jumping in puddles | Puddle jumping
 - Kids — Children | Kids in the pool | Swimmers | Swimming
 
-### Tier 2: common (57)
+### Tier 2: common (60)
 
 - Dog — Dogs | Dog jumping in water
 - Duck — Ducks | Ducks landing
@@ -37,7 +37,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bucket of water — Bucket | Buckets
 - Fountain — Fountains
 - Waterfall — Waterfalls
-- Pelican — Pelicans | Gannet | Gannets | Diving birds | Seabird
+- Pelican — Pelicans | Diving birds | Seabird
+- Gannet — Gannets
 - Seal — Seals | Sea lion | Sea lions
 - Penguin — Penguins
 - Crocodile — Crocodiles | Croc | Hippo | Hippos
@@ -75,9 +76,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Splash pad — Splash park | Water play
 - Platypus — Otter | Otters | Beaver | Beavers
 - Turtle — Turtles
-- Stingray — Manta ray | Ray
+- Ray — Stingray | Manta ray
 - Swan — Swans | Goose | Geese
-- Kingfisher — Kingfishers | Osprey | Sea eagle
+- Kingfisher — Kingfishers
+- Osprey
+- Sea eagle
 - Tadpole — Tadpoles
 - Moose
 - Bear — Bears

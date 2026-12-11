@@ -6,7 +6,7 @@ Rules: Any family relation, by its usual word, including informal names like Nan
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (41 answers)
+## Accepted now (44 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Uncle — Uncles | Unc | Zio | Tio | Onkel
 - Cousin — Cousins | Cuz | Coz | First cousin | Second cousin
 
-### Tier 2: common (25)
+### Tier 2: common (28)
 
 - Baby — Babies | Newborn | Bub | Bubba
 - Son — Sons
@@ -37,7 +37,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stepmum — Stepmother | Stepmom | Stepdad | Stepfather | Step-parent | Stepbrother | Stepsister | Stepson | Stepdaughter | Stepkids
 - Half-brother — Half-sister | Half-sibling
 - Mother-in-law — Father-in-law | In-laws | Brother-in-law | Sister-in-law | Son-in-law | Daughter-in-law | Outlaws
-- Godmother — Godfather | Godparent | Godson | Goddaughter | Godchild | Godparents
+- Godmother
+- Godfather
+- Godchild — Godson | Goddaughter
+- Godparent — Godparents
 - Parents — Parent | Folks | Oldies | The olds
 - Grandparents — Grandparent
 - Sibling — Siblings | Sibs

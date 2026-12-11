@@ -6,7 +6,7 @@ Rules: Any meat, cut, poultry, smallgoods or other item a typical butcher sells 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (94 answers)
+## Accepted now (95 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beef — Roast beef | Beef roast
 - Lamb — Leg of lamb | Lamb roast | Lamb shanks | Lamb leg | Lam
 
-### Tier 2: common (37)
+### Tier 2: common (38)
 
 - Rump — Rump steak
 - Sirloin — Sirloin steak | Porterhouse | Striploin | New York strip
@@ -48,7 +48,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chorizo — Chorizos
 - Kransky — Kranskies | Kransky sausage
 - Frankfurts — Frankfurters | Frankfurt | Franks | Hot dogs
-- Cocktail frankfurts — Cheerios | Little boys | Saveloys | Savs | Saveloy
+- Cocktail frankfurts — Cheerios | Little boys
+- Saveloys — Savs | Saveloy
 - Devon — Fritz | Polony | Luncheon meat | Bologna | Baloney | Strasburg
 - Corned beef — Silverside | Salt beef
 - Gravy beef — Chuck steak | Stewing steak | Stew meat | Diced beef | Casserole steak | Braising steak

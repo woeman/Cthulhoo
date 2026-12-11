@@ -43,7 +43,10 @@ rules: Any animal native to and living wild in Canada, the USA or Mexico, by its
 2 Weasel | Ermine | Stoat | Weasels
 2 Marten | Pine marten | American marten | Fisher
 2 Muskrat | Muskrats
-2 Jackrabbit | Jack rabbit | Snowshoe hare | Arctic hare | Cottontail | Rabbit | Hare
+2 Jackrabbit | Jack rabbit | Hare
+2 Snowshoe hare
+2 Arctic hare
+2 Cottontail | Rabbit
 2 Bat | Bats | Little brown bat | Big brown bat
 2 Alligator | American alligator | Gator | Alligators | Aligator
 2 American crocodile | Crocodile
@@ -62,7 +65,7 @@ rules: Any animal native to and living wild in Canada, the USA or Mexico, by its
 2 Harbour seal | Harbor seal | Seal | Seals | Harp seal | Elephant seal | Northern elephant seal
 2 Sea lion | California sea lion | Steller sea lion | Sea lions
 2 Orca | Killer whale | Orcas
-2 Humpback whale | Grey whale | Gray whale | Blue whale | Whale | Whales | Beluga | Bowhead whale | Narwhal
+2 Whale | Humpback whale | Grey whale | Gray whale | Blue whale | Whales | Beluga | Bowhead whale | Narwhal
 2 Bottlenose dolphin | Dolphin | Dolphins
 2 Wild turkey | Turkey | Turkeys
 2 Blue jay | Bluejay | Blue jays
@@ -73,9 +76,11 @@ rules: Any animal native to and living wild in Canada, the USA or Mexico, by its
 2 Woodpecker | Pileated woodpecker | Downy woodpecker | Flicker | Northern flicker | Sapsucker
 2 Great horned owl | Snowy owl | Barn owl | Owl | Burrowing owl | Spotted owl
 2 Red-tailed hawk | Hawk | Osprey | Peregrine falcon | Golden eagle | Kestrel | American kestrel
-2 California condor | Condor | Turkey vulture | Vulture | Black vulture | Buzzard
+2 Vulture | California condor | Condor | Turkey vulture | Black vulture | Buzzard
 2 Canada goose | Canadian goose | Goose | Snow goose
-2 Mallard | Wood duck | Duck | Loon | Common loon
+2 Mallard | Duck
+2 Wood duck
+2 Loon | Common loon
 2 Sandhill crane | Whooping crane | Crane
 2 Brown pelican | Pelican | American white pelican
 2 Flamingo | American flamingo
@@ -88,9 +93,11 @@ rules: Any animal native to and living wild in Canada, the USA or Mexico, by its
 2 Scorpion | Bark scorpion
 2 Salmon | Chinook | Coho | Sockeye | King salmon | Pacific salmon
 2 Rainbow trout | Trout | Brook trout | Steelhead | Lake trout
-2 Largemouth bass | Bass | Smallmouth bass | Striped bass
+2 Bass | Largemouth bass | Smallmouth bass | Striped bass
 2 Catfish | Channel catfish
-2 Sturgeon | Lake sturgeon | Paddlefish | Gar | Alligator gar
+2 Sturgeon | Lake sturgeon
+2 Paddlefish
+2 Gar | Alligator gar
 2 Lobster | American lobster | Maine lobster
 2 Blue crab | Dungeness crab | King crab | Crab
 3 Javelina | Peccary | Collared peccary
@@ -114,7 +121,10 @@ rules: Any animal native to and living wild in Canada, the USA or Mexico, by its
 3 Kodiak bear | Kodiak
 3 Spirit bear | Kermode bear
 3 Island fox | Channel Islands fox
-3 Muskellunge | Musky | Muskie | Northern pike | Pike | Walleye | Yellow perch
+3 Muskellunge | Musky | Muskie
+3 Northern pike | Pike
+3 Walleye
+3 Yellow perch
 3 Bluegill | Sunfish | Crappie
 3 Halibut | Pacific halibut
 3 Horseshoe crab
@@ -122,13 +132,22 @@ rules: Any animal native to and living wild in Canada, the USA or Mexico, by its
 3 Chuckwalla
 3 Beaded lizard | Mexican beaded lizard
 3 Collared lizard | Fence lizard | Anole | Green anole | Carolina anole | Skink | Whiptail
-3 Spadefoot toad | American toad | Spring peeper | Tree frog | Green tree frog | Leopard frog
-3 Diamondback terrapin | Terrapin | Map turtle | Softshell turtle | Wood turtle
-3 Loggerhead turtle | Leatherback | Green sea turtle | Kemp's ridley | Sea turtle
+3 Spadefoot toad
+3 American toad
+3 Spring peeper
+3 Tree frog | Green tree frog
+3 Leopard frog
+3 Diamondback terrapin | Terrapin
+3 Map turtle
+3 Softshell turtle
+3 Wood turtle
+3 Sea turtle | Loggerhead turtle | Leatherback | Green sea turtle | Kemp's ridley
 3 Vaquita
 3 Steller's jay | Scrub jay | Gray jay | Canada jay
 3 Northern goshawk | Goshawk | Cooper's hawk | Harris's hawk | Swainson's hawk
-3 Gyrfalcon | Prairie falcon | Merlin
+3 Gyrfalcon
+3 Prairie falcon
+3 Merlin
 3 Prairie chicken | Sage grouse | Ruffed grouse | Ptarmigan | Grouse
 3 Bobwhite | Northern bobwhite | Quail | California quail
 3 Belted kingfisher | Kingfisher

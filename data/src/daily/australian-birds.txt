@@ -23,7 +23,7 @@ rules: Any bird species that lives in Australia, native or introduced, by its co
 2 Willie wagtail | Wagtail | Willy wagtail
 2 Noisy miner | Miner | Noisy myna | Yellow-throated miner | Soldier bird
 2 Tawny frogmouth | Frogmouth | Papuan frogmouth | Marbled frogmouth
-2 Superb fairywren | Fairy wren | Wren | Fairywren | Blue wren | Superb fairy-wren | Splendid fairywren | Variegated fairywren | Red-backed fairywren | Blue-breasted fairywren | Lovely fairywren | Purple-crowned fairywren | Red-winged fairywren | White-winged fairywren | Purple-backed fairywren
+2 Fairy wren | Superb fairywren | Wren | Fairywren | Blue wren | Superb fairy-wren | Splendid fairywren | Variegated fairywren | Red-backed fairywren | Blue-breasted fairywren | Lovely fairywren | Purple-crowned fairywren | Red-winged fairywren | White-winged fairywren | Purple-backed fairywren
 2 Bowerbird | Satin bowerbird | Great bowerbird | Regent bowerbird | Spotted bowerbird | Golden bowerbird | Tooth-billed bowerbird | Green catbird | Spotted catbird | Black-eared catbird | Catbird | Fawn-breasted bowerbird | Western bowerbird
 2 Brolga | Crane | Native companion | Australian crane | Sarus crane
 2 Plover | Masked lapwing | Spur-winged plover | Masked plover | Lapwing | Spurwing plover | Banded lapwing | Red-capped plover | Hooded plover | Black-fronted dotterel | Dotterel | Red-kneed dotterel | Inland dotterel | Double-banded plover | Pacific golden plover | Golden plover | Grey plover | Greater sand plover | Lesser sand plover | Oriental plover | Sand plover
@@ -40,7 +40,27 @@ rules: Any bird species that lives in Australia, native or introduced, by its co
 2 Honeyeater | New Holland honeyeater | Wattlebird | Red wattlebird | Blue-faced honeyeater | White-plumed honeyeater | Lewin's honeyeater | Yellow-faced honeyeater | Brown honeyeater | Singing honeyeater | Scarlet honeyeater | White-naped honeyeater | Little wattlebird
 2 Pardalote | Spotted pardalote | Striated pardalote | Forty-spotted pardalote | Red-browed pardalote
 2 Silvereye | Wax-eye | White-eye
-2 Superb parrot | King parrot | Australian king parrot | Eclectus parrot | Red-winged parrot | Red-rumped parrot | Mulga parrot | Blue bonnet | Turquoise parrot | Scarlet-chested parrot | Elegant parrot | Blue-winged parrot | Rock parrot | Bourke's parrot | Princess parrot | Regent parrot | Hooded parrot | Golden-shouldered parrot | Paradise parrot | Red-cheeked parrot | Double-eyed fig parrot | Fig parrot | Naretha bluebonnet | Red-capped parrot | Alexandra's parrot | Rose-throated parrot | Red-browed fig-parrot | Macleay's fig-parrot
+2 Superb parrot
+2 King parrot | Australian king parrot
+2 Eclectus parrot
+2 Red-winged parrot
+2 Red-rumped parrot
+2 Mulga parrot
+2 Blue bonnet | Naretha bluebonnet
+2 Turquoise parrot
+2 Scarlet-chested parrot
+2 Elegant parrot
+2 Blue-winged parrot
+2 Rock parrot
+2 Bourke's parrot
+2 Princess parrot | Alexandra's parrot | Rose-throated parrot
+2 Regent parrot
+2 Hooded parrot
+2 Golden-shouldered parrot
+2 Paradise parrot
+2 Red-cheeked parrot
+2 Double-eyed fig parrot | Fig parrot | Red-browed fig-parrot | Macleay's fig-parrot
+2 Red-capped parrot
 3 Owl | Powerful owl | Morepork | Barn owl | Boobook | Southern boobook | Barking owl | Masked owl | Owls | Sooty owl | Grass owl | Rufous owl | Eastern grass owl
 3 Whistling kite | Black kite | Kite | Brahminy kite | Black-shouldered kite | Square-tailed kite | Letter-winged kite | Black-breasted buzzard
 3 Peregrine falcon | Nankeen kestrel | Brown falcon | Kestrel | Falcon | Black falcon | Grey falcon | Australian hobby | Hobby | Little falcon
@@ -55,7 +75,13 @@ rules: Any bird species that lives in Australia, native or introduced, by its co
 3 Musk duck | Freckled duck | Pink-eared duck
 3 Grebe | Australasian grebe | Hoary-headed grebe | Great crested grebe | Dabchick
 3 Purple swamphen | Swamphen | Pukeko | Australasian swamphen
-3 Coot | Eurasian coot | Dusky moorhen | Moorhen | Australasian coot | Black-tailed native-hen | Tasmanian native-hen | Native hen | Crake | Rail | Buff-banded rail | Lewin's rail | Spotless crake | Baillon's crake | Australian crake | Red-necked crake | Chestnut rail | Bush-hen | Pale-vented bush-hen | Swamp crake
+3 Coot | Eurasian coot | Australasian coot
+3 Dusky moorhen | Moorhen
+3 Black-tailed native-hen
+3 Tasmanian native-hen | Native hen
+3 Crake | Spotless crake | Baillon's crake | Australian crake | Red-necked crake | Swamp crake
+3 Rail | Buff-banded rail | Lewin's rail | Chestnut rail
+3 Bush-hen | Pale-vented bush-hen
 3 Bush stone-curlew | Stone-curlew | Curlew | Bush thick-knee | Beach stone-curlew | Far Eastern curlew | Eastern curlew
 3 Eastern whipbird | Whipbird | Western whipbird | Black-throated whipbird
 3 Paradise riflebird | Bird of paradise | Victoria's riflebird | Riflebird | Magnificent riflebird | Trumpet manucode
@@ -69,7 +95,7 @@ rules: Any bird species that lives in Australia, native or introduced, by its co
 3 Dollarbird | Oriental dollarbird
 3 Rainbow bee-eater | Bee-eater | Rainbowbird
 3 Pitta | Noisy pitta | Rainbow pitta | Red-bellied pitta | Papuan pitta
-3 Koel | Pacific koel | Storm bird | Channel-billed cuckoo | Cuckoo | Eastern koel | Common koel | Pallid cuckoo | Fan-tailed cuckoo | Shining bronze cuckoo | Horsfield's bronze cuckoo | Pheasant coucal | Coucal | Brush cuckoo | Oriental cuckoo | Black-eared cuckoo | Chestnut-breasted cuckoo | Little bronze cuckoo | Bronze-cuckoo | Rainbird
+3 Cuckoo | Koel | Pacific koel | Storm bird | Channel-billed cuckoo | Eastern koel | Common koel | Pallid cuckoo | Fan-tailed cuckoo | Shining bronze cuckoo | Horsfield's bronze cuckoo | Pheasant coucal | Coucal | Brush cuckoo | Oriental cuckoo | Black-eared cuckoo | Chestnut-breasted cuckoo | Little bronze cuckoo | Bronze-cuckoo | Rainbird
 3 Fantail | Grey fantail | Rufous fantail
 3 Robin | Eastern yellow robin | Scarlet robin | Flame robin | Rose robin | Red-capped robin | Hooded robin | Pink robin | Pale-yellow robin | Jacky winter | Western yellow robin | Dusky robin | White-faced robin | Grey-headed robin | Mangrove robin | Lemon-bellied flyrobin | Lemon-bellied flycatcher | Southern scrub-robin | Northern scrub-robin | Scrub-robin | Buff-sided robin | White-browed robin | Yellow robin
 3 Thornbill | Brown thornbill | Yellow-rumped thornbill | Striated thornbill | Weebill | Yellow thornbill | Buff-rumped thornbill | Inland thornbill | Slender-billed thornbill | Chestnut-rumped thornbill | Mountain thornbill | Tasmanian thornbill | Western thornbill

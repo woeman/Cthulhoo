@@ -6,7 +6,7 @@ Rules: Anything commonly sold or bought tied or grouped in a bunch, at a shop, m
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (115 answers)
+## Accepted now (116 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Carrots — Carrot | Dutch carrots | Bunch of carrots | Carots
 - Balloons — Balloon | Bunch of balloons | Baloons | Ballons
 
-### Tier 2: common (52)
+### Tier 2: common (53)
 
 - Basil — Bazil | Thai basil
 - Mint — Fresh mint | Mints
@@ -44,7 +44,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oregano — Origano | Oreganno
 - Chives — Chive | Chieves
 - Lemongrass
-- Watercress — Cress | Rocket | Arugula | Bunch of rocket
+- Watercress — Cress
+- Rocket — Arugula | Bunch of rocket
 - Bunch of keys — Keys | Key | Keyring
 - Tulips — Tulip | Tulips bunch | Tullips
 - Sunflowers — Sunflower

@@ -21,10 +21,17 @@ rules: Any event, person, invention, fashion, toy, game, show, film, band or tre
 2 Space Hopper | Space hoppers | Hoppity hop
 2 Clackers | Clacker balls | Klackers
 2 Skateboards | Skateboarding | Roller skates | Rollerskates | Roller disco
-2 Atari | Atari 2600 | Pong | Space Invaders | Arcade games
+2 Atari | Atari 2600 | Pong
+2 Space Invaders
+2 Arcade games
 2 Concorde | Concorde flights | Supersonic jet
 2 Jumbo jet | Boeing 747
-2 Skylab | Apollo 13 | Apollo-Soyuz | Voyager | Voyager 1 | Voyager 2 | Viking lander | Pioneer
+2 Skylab
+2 Apollo 13
+2 Apollo-Soyuz
+2 Voyager | Voyager 1 | Voyager 2
+2 Viking lander
+2 Pioneer
 2 Moon buggy | Lunar rover
 2 Jaws | Rocky | Grease | The Godfather | Godfather | Close Encounters | Superman | Alien | Mad Max | Picnic at Hanging Rock | Caddyshack
 2 Happy Days | The Fonz | Fonzie | M*A*S*H | MASH | Charlie's Angels | Wonder Woman | The Brady Bunch | Brady Bunch | Fawlty Towers | Basil Fawlty | The Muppet Show | Muppets | Sesame Street
@@ -35,7 +42,8 @@ rules: Any event, person, invention, fashion, toy, game, show, film, band or tre
 2 Microwave oven | Microwave
 2 VCR | Betamax | VHS
 2 Pocket calculator | Calculator | Digital watch | Casio
-2 Apple II | Apple Computer | Apple | Microsoft | Bill Gates | Steve Jobs | Steve Wozniak
+2 Apple II | Apple Computer | Apple | Steve Jobs | Steve Wozniak
+2 Microsoft | Bill Gates
 2 Floppy disk | Floppy disks
 2 Cassette | Cassette tapes | Eight-track | 8-track
 2 Polaroid | Polaroid SX-70 | Instant camera
@@ -43,7 +51,8 @@ rules: Any event, person, invention, fashion, toy, game, show, film, band or tre
 2 Oil crisis | Petrol queues | Fuel crisis
 2 Cyclone Tracy :: The storm that flattened Darwin on Christmas Day 1974.
 2 Muhammad Ali | Rumble in the Jungle | Thrilla in Manila | Ali v Foreman
-2 Mark Spitz | Seven golds | Nadia Comăneci | Nadia Comaneci | Perfect 10
+2 Mark Spitz | Seven golds | Nadia Comaneci
+2 Nadia Comăneci | Perfect 10
 2 World Series Cricket | Kerry Packer | Packer | Coloured clothing | Night cricket | Dennis Lillee | Lillee and Thomson
 2 Queen's Silver Jubilee | Silver Jubilee
 2 Margaret Thatcher elected | Thatcher
@@ -53,8 +62,16 @@ rules: Any event, person, invention, fashion, toy, game, show, film, band or tre
 3 Leisure suit | Safari suit | Body shirt | Wide collars | Wide ties | Kipper tie | Turtleneck | Skivvy | Tank top | Hot pants
 3 Shag pile carpet | Shag carpet | Orange and brown decor | Avocado bathroom | Macramé | Macrame | Fondue set | Beanbag | Beanbags
 3 Rubik's Cube :: Invented in 1974, though the craze really hit in 1980.
-3 Mastermind board game | Mastermind | Simon game | Simon | Connect Four | Uno
-3 Stretch Armstrong | Evel Knievel | Evel Knievel stunt cycle | Weebles | Star Wars figures | Action Man | Holly Hobbie
+3 Mastermind board game | Mastermind
+3 Simon game | Simon
+3 Connect Four
+3 Uno
+3 Stretch Armstrong
+3 Evel Knievel | Evel Knievel stunt cycle
+3 Weebles
+3 Star Wars figures
+3 Action Man
+3 Holly Hobbie
 3 Chopper bike | Raleigh Chopper | Dragster bike | Malvern Star
 3 Holden Kingswood | HQ Holden | Ford Falcon GT | Torana | Holden Torana | Valiant Charger | Leyland P76 | P76
 3 Ford Pinto | AMC Gremlin | Datsun | Datsun 120Y | Toyota Corolla
@@ -70,7 +87,10 @@ rules: Any event, person, invention, fashion, toy, game, show, film, band or tre
 3 Ford Cortina | Mini Moke | Moke
 4 Atari Breakout | Breakout | Magnavox Odyssey
 4 Leyland Brothers | Ask the Leyland Brothers
-4 The Paul Hogan Show | Paul Hogan Show | Number 96 | Prisoner | The Sullivans
+4 The Paul Hogan Show | Paul Hogan Show
+4 Number 96
+4 Prisoner
+4 The Sullivans
 4 Sony Walkman :: The first Walkman went on sale in Japan in mid-1979.
 6 Skylab at Esperance | Skylab fell on Esperance | Esperance littering fine :: When Skylab fell in 1979, pieces landed near Esperance, WA, and the shire playfully fined NASA $400 for littering.
 x Pac-Man | E.T. | Madonna | Neighbours | Back to the Future | Shoulder pads :: That belongs to the 1980s.

@@ -6,7 +6,7 @@ Rules: Any animal, thing, process or everyday experience that is famously slow.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (107 answers)
+## Accepted now (108 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,13 +22,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Slow internet — Internet | Wi-Fi | Buffering | Loading | Dial-up | Lag | Laggy wifi
 - Caterpillar — Caterpillars | Worm | Worms | Earthworm
 
-### Tier 2: common (80)
+### Tier 2: common (81)
 
 - Koala — Koalas
 - Starfish — Sea star | Sea stars
 - Sea cucumber — Sea cucumbers
 - Seahorse — Seahorses
-- Manatee — Manatees | Dugong | Dugongs | Sea cow
+- Sea cow — Manatee | Manatees | Dugong | Dugongs
 - Slow loris — Loris
 - Banana slug
 - Jellyfish — Jellyfish drifting
@@ -79,7 +79,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bike up a hill — Cycling uphill | Walking uphill | Climbing stairs
 - Barge — Barges | Canal boat | Narrowboat | Houseboat
 - Hot air balloon — Blimp | Airship
-- Escalator — Lift | Elevator | Slow lift
+- Escalator
+- Lift — Elevator | Slow lift
 - Mail — Post | Snail mail | Letters | Parcel delivery
 - Old computer — Old phone | Slow computer | Updates | Software update | Windows update
 - Download — Downloads | Upload | Loading screen | Loading bar | Progress bar

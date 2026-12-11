@@ -142,16 +142,24 @@
   {
    "answer": "DNA",
    "aliases": [
-    "Chromosomes",
-    "Chromosome",
     "Genes",
     "Chromatin",
     "Deoxyribonucleic acid",
     "Genome",
-    "Genetic material",
-    "Chromatid",
-    "Histones"
+    "Genetic material"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Chromosomes",
+   "aliases": [
+    "Chromosome",
+    "Chromatid"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Histones",
    "tier": 2
   },
   {

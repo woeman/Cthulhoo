@@ -6,7 +6,7 @@ Rules: Any real protest, march, sit-in, strike, boycott or uprising with a name,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (329 answers)
+## Accepted now (335 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eureka Stockade — Eureka | Eureka Rebellion | Eureka Stockade rebellion | Battle of the Eureka Stockade
 - Freedom Ride — Freedom Rides | 1965 Freedom Ride | Freedom Riders | Moree Baths | Moree baths protest | Walgett RSL | Charles Perkins Freedom Ride | Australian Freedom Ride
 
-### Tier 2: common (175)
+### Tier 2: common (181)
 
 - Wave Hill walk-off — Wave Hill | Gurindji strike | Gurindji walk-off | Vincent Lingiari
 - Aboriginal Tent Embassy — Tent Embassy | Tent Embassy Canberra
@@ -47,7 +47,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peterloo — Peterloo Massacre | St Peter's Field
 - Chartists — Chartism | Kennington Common | People's Charter | Newport Rising
 - Tolpuddle Martyrs — Tolpuddle
-- Luddites — Luddite riots | Luddism | Swing Riots | Captain Swing | Rebecca Riots
+- Luddites — Luddite riots | Luddism
+- Swing Riots — Captain Swing
+- Rebecca Riots
 - Match Girls Strike — Bryant and May strike
 - General Strike — General Strike 1926 | 1926 General Strike | Great Strike
 - Miners' strike — 1984 miners' strike | UK miners' strike | Battle of Orgreave | Orgreave | Miners' strike 1984
@@ -63,12 +65,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gilets jaunes — Yellow vests | Yellow vest protests | Yellow vest movement | Gilets Jaunes movement
 - People Power Revolution — People Power | EDSA Revolution | EDSA | Yellow Revolution
 - 8888 Uprising — Saffron Revolution | Milk Tea Alliance
-- Gwangju Uprising — Gwangju | Candlelight protests | Candlelight Revolution | June Democratic Struggle
+- Gwangju Uprising — Gwangju
+- Candlelight protests — Candlelight Revolution
+- June Democratic Struggle
 - Mahsa Amini protests — Woman Life Freedom | Women Life Freedom | Green Movement | Green Revolution Iran
 - Bersih — Reformasi | Aragalaya | Gen Z protests | Kenya Finance Bill protests
 - Bastille — Storming of the Bastille | Women's March on Versailles | March on Versailles | Bread march | Fall of the Bastille
 - Rum Rebellion — Castle Hill Rebellion | Castle Hill convict rebellion | Lambing Flat riots
-- Shearers' strike — 1891 shearers' strike | Great Shearers' Strike | Barcaldine | Tree of Knowledge | Maritime Strike | Great Strike 1917 | 1917 General Strike | Great Strike of 1917
+- Shearers' strike — 1891 shearers' strike | Great Shearers' Strike | Barcaldine | Tree of Knowledge
+- Maritime Strike
+- Great Strike 1917 — 1917 General Strike | Great Strike of 1917
 - Bra burning — Miss America protest | Miss America 1968
 - Green bans — Builders Labourers Federation | BLF green bans | The Rocks green ban | Kelly's Bush | Jack Mundey
 - Me Too — #MeToo

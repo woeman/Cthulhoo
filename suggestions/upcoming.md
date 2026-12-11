@@ -34,7 +34,7 @@ Each day's dive has seven questions, the same for every player on that local dat
 
 ## Monday, 14 December 2026
 
-1. [Name a character from a fairy tale.](questions/fairy-tale-characters.md) (`fairy-tale-characters`, 200 answers so far)
+1. [Name a character from a fairy tale.](questions/fairy-tale-characters.md) (`fairy-tale-characters`, 205 answers so far)
 2. [Name a genre of music.](questions/music-genres.md) (`music-genres`, 853 answers so far)
 3. [Name a volcano.](questions/volcanoes.md) (`volcanoes`, 504 answers so far)
 4. [Name a geometric shape.](questions/shapes.md) (`shapes`, 401 answers so far)

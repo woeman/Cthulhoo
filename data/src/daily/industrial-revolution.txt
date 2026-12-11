@@ -50,13 +50,16 @@ rules: Any real invention, machine, person, place, idea or event linked to the I
 2 Telephone | Alexander Graham Bell | Graham Bell | Bell
 2 Light bulb | Lightbulb | Thomas Edison | Edison | Electric light
 2 Electricity | Michael Faraday | Faraday | Dynamo | Electric motor
-2 Nikola Tesla | Tesla | Alternating current | AC
-2 Steamship | Steamships | Steamboat | Paddle steamer | Robert Fulton | Fulton
+2 Nikola Tesla | Tesla
+2 Alternating current | AC
+2 Steamship | Steamships | Steamboat | Paddle steamer
+2 Robert Fulton | Fulton
 2 Sewing machine | Isaac Singer | Singer | Elias Howe
 2 Gas lighting | Gas lamps | Gaslight | Street lamps
 2 Machine | Machines | Machinery
 2 Engine | Engines
-2 Smokestack | Chimneys | Chimney stacks | Smoke | Smog | Pollution | Soot
+2 Smokestack | Chimneys | Chimney stacks
+2 Pollution | Smog | Smoke | Soot
 2 Chimney sweep | Chimney sweeps | Climbing boys
 2 Workhouse | Workhouses
 2 Slums | Slum | Back-to-back houses | Back to backs | Terraced houses
@@ -71,7 +74,8 @@ rules: Any real invention, machine, person, place, idea or event linked to the I
 2 Adam Smith | Wealth of Nations | Capitalism | Free market
 2 Robert Owen | Owen | New Lanark
 2 Titus Salt | Saltaire
-2 Cadbury | Bournville | Lever Brothers | Port Sunlight
+2 Cadbury | Bournville
+2 Lever Brothers | Port Sunlight
 2 Manchester | Cottonopolis
 2 Birmingham | Black Country
 2 Sheffield | Leeds | Bradford
@@ -152,7 +156,10 @@ rules: Any real invention, machine, person, place, idea or event linked to the I
 3 Ironclad | Ironclads | HMS Warrior | USS Monitor
 3 Transatlantic cable | Atlantic telegraph cable | Cyrus Field
 3 William Fothergill Cooke | Charles Wheatstone | Cooke and Wheatstone
-3 Analytical Engine | Difference Engine | Charles Babbage | Babbage | Ada Lovelace | Lovelace
+3 Analytical Engine
+3 Difference Engine
+3 Charles Babbage | Babbage
+3 Ada Lovelace | Lovelace
 3 Mechanical calculator | Arithmometer
 3 Water wheel | Waterwheel | Water mill | Watermill
 3 Cromford Mill | Cromford
@@ -190,7 +197,8 @@ rules: Any real invention, machine, person, place, idea or event linked to the I
 3 John Snow | Broad Street pump
 3 Great Stink | Joseph Bazalgette | Bazalgette | Sewers
 3 London Underground | Metropolitan Railway | The Tube
-3 Elevator | Lift | Elisha Otis | Otis
+3 Elevator | Lift
+3 Elisha Otis | Otis
 3 Skyscraper | Home Insurance Building
 3 Eiffel Tower | Gustave Eiffel
 3 Brooklyn Bridge | John Roebling | Roebling
@@ -231,7 +239,8 @@ rules: Any real invention, machine, person, place, idea or event linked to the I
 3 Zollverein
 3 Second Industrial Revolution | Technological Revolution
 3 Electric tram | Electric railway | Werner von Siemens
-3 Phonograph | Gramophone | Emile Berliner
+3 Phonograph
+3 Gramophone | Emile Berliner
 3 Internal combustion engine | Nikolaus Otto | Otto engine | Rudolf Diesel | Diesel engine | Gottlieb Daimler | Daimler
 3 Petrol | Gasoline
 3 Oil well | Drake Well | Edwin Drake | Titusville

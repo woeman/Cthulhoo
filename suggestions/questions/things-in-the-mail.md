@@ -6,7 +6,7 @@ Rules: Anything that commonly comes by post or gets left in a letterbox or mailb
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (70 answers)
+## Accepted now (73 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -58,7 +58,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Card from the postie — Missed delivery card | Sorry we missed you | Collection card | Delivery note
 - Advertising letter — Advertisements | Ads | Ad | Advertising
 
-### Tier 3: known to fans (24)
+### Tier 3: known to fans (27)
 
 - Telegram — Telegrams
 - Stamps — Stamp | Stamp collection | First day cover
@@ -68,7 +68,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Air mail — Aerogramme | Aerogram
 - Registered post — Registered mail | Express post | Recorded delivery | Signed for
 - Comic — Comics | Comic book
-- Vinyl record — CD | DVD | Video game
+- Vinyl record
+- CD
+- DVD
+- Video game
 - Medal — Certificate | Award | Diploma | Degree certificate
 - Postal order — Money order
 - Sweepstakes — Prize draw

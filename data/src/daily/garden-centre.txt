@@ -17,10 +17,16 @@ rules: Any plant, seed, tool, garden supply or outdoor decoration commonly sold 
 2 Shovel | Spade | Shovels | Garden spade
 2 Trowel | Hand trowel | Garden trowel
 2 Rake | Rakes | Leaf rake
-2 Secateurs | Pruners | Pruning shears | Clippers | Garden shears | Shears | Loppers | Hedge trimmers
+2 Secateurs | Pruners | Pruning shears | Clippers | Garden shears | Shears
+2 Loppers
+2 Hedge trimmers
 2 Gardening gloves | Gloves | Garden gloves
 2 Wheelbarrow | Wheel barrow | Barrow
-2 Hoe | Garden fork | Pitchfork | Fork | Weeder | Cultivator
+2 Hoe
+2 Garden fork | Fork
+2 Pitchfork
+2 Weeder
+2 Cultivator
 2 Roses | Rose bush | Rose | Rosebush
 2 Herbs | Herb plants | Basil | Mint | Parsley | Rosemary | Coriander | Thyme | Chives
 2 Vegetable seedlings | Veggie seedlings | Tomato plants | Tomato seedlings | Lettuce seedlings
@@ -40,7 +46,9 @@ rules: Any plant, seed, tool, garden supply or outdoor decoration commonly sold 
 2 Fountain | Water feature | Pond | Pond pump | Fish pond | Water fountain
 2 Wind chimes | Wind chime | Windchimes
 2 Solar lights | Garden lights | Fairy lights | Lanterns | Path lights
-2 Pavers | Paving stones | Stepping stones | Pebbles | Gravel | River stones | Decorative stones | Rocks
+2 Pavers | Paving stones | Stepping stones
+2 Pebbles | River stones | Decorative stones | Rocks
+2 Gravel
 2 Edging | Garden edging | Lawn edging | Border edging
 2 Stakes | Garden stakes | Tomato stakes | Bamboo stakes | Trellis | Plant supports | Obelisk
 2 Garden furniture | Outdoor furniture | Outdoor setting | Garden bench | Bench | Chairs
@@ -62,7 +70,10 @@ rules: Any plant, seed, tool, garden supply or outdoor decoration commonly sold 
 2 Garden hat | Sun hat | Wide-brim hat
 2 Insect hotel | Bug hotel | Bee hotel
 2 Seed raising mix | Seed tray | Seed trays | Propagator | Mini greenhouse | Greenhouse | Hothouse | Cloche
-2 Coir | Coco peat | Coir peat | Peat moss | Peat | Sphagnum moss | Perlite | Vermiculite
+2 Coir | Coco peat | Coir peat
+2 Peat moss | Peat | Sphagnum moss
+2 Perlite
+2 Vermiculite
 2 Lime | Garden lime | Dolomite | Gypsum | Clay breaker | Sulphur
 2 Wetting agent | Saturaid | Soil wetter
 2 Manure | Cow manure | Sheep manure | Chicken manure | Horse manure | Pelletised chicken manure | Dynamic Lifter
@@ -119,7 +130,11 @@ rules: Any plant, seed, tool, garden supply or outdoor decoration commonly sold 
 3 Avocado tree | Mango tree | Apple tree | Peach tree | Plum tree | Cherry tree | Pear tree | Nectarine tree
 3 Passionfruit vine | Passion fruit vine | Grapevine | Grape vine | Kiwi fruit vine
 3 Bamboo | Clumping bamboo
-3 Yucca | Cordyline | Dracaena | Agave | Bird of paradise | Strelitzia
+3 Yucca
+3 Cordyline
+3 Dracaena
+3 Agave
+3 Bird of paradise | Strelitzia
 3 Hippeastrum | Amaryllis
 6 Wardian case | Wardian cases :: A sealed glass case invented by Nathaniel Ward in the 1830s; it let living plants survive long sea voyages and started the craze for terrariums.
 x Weeds | Weed :: Nobody pays for those; they turn up free.

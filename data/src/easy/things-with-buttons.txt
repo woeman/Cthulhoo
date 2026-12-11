@@ -13,13 +13,15 @@ rules: Anything that has buttons to press, or buttons to do up, by its everyday 
 1 Game controller | Controller | Gamepad | PlayStation controller | Xbox controller | Switch controller | Joy-Con | Joystick | Video game controller
 1 Coat | Coats | Jacket | Jackets | Cardigan | Cardi | Blazer | School blazer | Raincoat
 1 Microwave | Microwaves | Microwave oven | Mikrowave
-1 Doorbell | Door bell | Doorbells | Buzzer | Intercom
+1 Doorbell | Door bell | Doorbells | Buzzer
+1 Intercom
 2 Computer | Laptop | Computer mouse | Mouse | Mice | PC
 2 TV | Television | Telly | Tv
 2 Video game | Gameboy | Game Boy | Nintendo Switch | Nintendo DS | Arcade machine | Arcade game | Pinball machine | PlayStation | Xbox
 2 Washing machine | Washer | Dryer | Clothes dryer | Dishwasher
 2 Oven | Stove | Cooktop | Air fryer | Toaster | Kettle | Blender | Food processor | Coffee machine | Rice cooker | Thermomix | Bread maker
-2 ATM | Cash machine | Bank machine | Eftpos machine | Eftpos | Card machine | Payment terminal
+2 ATM | Cash machine | Bank machine
+2 Eftpos machine | Eftpos | Card machine | Payment terminal
 2 Vending machine | Vending machines | Drink machine | Snack machine
 2 Car | Cars | Car radio | Dashboard | Car keys | Key fob | Car key | Car stereo
 2 Radio | Stereo | Speaker | Bluetooth speaker | CD player | Record player | iPod | MP3 player | Walkman
@@ -35,7 +37,10 @@ rules: Anything that has buttons to press, or buttons to do up, by its everyday 
 2 Toilet | Toilet flush | Flush button | Dual flush
 2 Light switch | Switch | Switches | Power point | Power switch
 2 Printer | Photocopier | Copier | Scanner | Fax machine | Fax
-2 Hair dryer | Hairdryer | Shaver | Electric toothbrush | Electric razor | Straightener | Hair straightener
+2 Hair dryer | Hairdryer
+2 Shaver | Electric razor
+2 Electric toothbrush
+2 Hair straightener | Straightener
 2 Vacuum cleaner | Vacuum | Robot vacuum | Roomba | Hoover
 2 Fan | Ceiling fan | Air conditioner | Air con | Aircon | Heater | Thermostat
 2 Bus | Bus stop button | Stop button on the bus | Train | Tram | Train doors

@@ -6,7 +6,7 @@ Rules: Any object, tool or animal that has a hook or hooked part, or that is use
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (75 answers)
+## Accepted now (77 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Velcro — Velkro | Hook and loop
 - Crochet hook — Crochet | Crotchet hook | Crochet needle
 
-### Tier 2: common (29)
+### Tier 2: common (31)
 
 - Christmas ornament — Bauble | Baubles | Ornament hook | Christmas decorations
 - Picture hook — Picture frame | Painting | Frame
@@ -48,7 +48,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fishing lure — Lure | Lures | Spinner | Soft plastic | Jig
 - Toolbox — Pegboard | Tool rack | Tool hook
 - Bunk bed ladder — Ladder | Ladder hooks
-- Trailer — Caravan | Boat trailer | Winch
+- Trailer — Boat trailer
+- Caravan
+- Winch
 - Helicopter — Cargo helicopter | Sling load
 - Tape measure — Measuring tape | Tape
 - Bat — Bats | Fruit bat | Flying fox | Bat wings

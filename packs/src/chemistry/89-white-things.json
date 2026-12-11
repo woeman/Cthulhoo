@@ -155,21 +155,53 @@
   },
   {
    "answer": "Cauliflower",
+   "tier": 2
+  },
+  {
+   "answer": "Potato",
    "aliases": [
-    "Potato",
     "Mashed potato",
-    "Mash",
-    "Onion",
-    "Garlic",
-    "Parsnip",
-    "Turnip",
-    "Daikon",
-    "Mushroom",
-    "Mushrooms",
-    "Tofu",
-    "Noodles",
-    "Pasta"
+    "Mash"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Onion",
+   "tier": 2
+  },
+  {
+   "answer": "Garlic",
+   "tier": 2
+  },
+  {
+   "answer": "Parsnip",
+   "tier": 2
+  },
+  {
+   "answer": "Turnip",
+   "tier": 2
+  },
+  {
+   "answer": "Daikon",
+   "tier": 2
+  },
+  {
+   "answer": "Mushroom",
+   "aliases": [
+    "Mushrooms"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tofu",
+   "tier": 2
+  },
+  {
+   "answer": "Noodles",
+   "tier": 2
+  },
+  {
+   "answer": "Pasta",
    "tier": 2
   },
   {
@@ -393,12 +425,28 @@
   {
    "answer": "Chef's hat",
    "aliases": [
-    "Chef hat",
-    "Chef's jacket",
-    "Lab coat",
-    "Doctor's coat",
-    "Nurse's uniform",
-    "Karate uniform",
+    "Chef hat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chef's jacket",
+   "tier": 2
+  },
+  {
+   "answer": "Lab coat",
+   "aliases": [
+    "Doctor's coat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nurse's uniform",
+   "tier": 2
+  },
+  {
+   "answer": "Karate uniform",
+   "aliases": [
     "Gi",
     "Martial arts uniform"
    ],
@@ -790,10 +838,14 @@
   },
   {
    "answer": "Dandruff",
-   "aliases": [
-    "Whitehead",
-    "Blister"
-   ],
+   "tier": 2
+  },
+  {
+   "answer": "Whitehead",
+   "tier": 2
+  },
+  {
+   "answer": "Blister",
    "tier": 2
   },
   {

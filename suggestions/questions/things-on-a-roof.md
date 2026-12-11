@@ -6,7 +6,7 @@ Rules: Anything that is often part of a roof, fixed to it, or found sitting or l
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (67 answers)
+## Accepted now (70 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ball — Balls | Tennis ball | Footballs | Frisbee | Frisbees | Lost ball
 - Possums — Possum | Possom
 
-### Tier 2: common (36)
+### Tier 2: common (39)
 
 - Corrugated iron — Tin | Tin roof | Iron sheeting | Metal roof | Colorbond | Roofing iron | Corrugated
 - Shingles — Shingle | Slate | Slates | Slate tiles | Wooden shingles
@@ -38,10 +38,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water tank — Hot water tank | Water tower | Header tank | Water heater
 - Lightning rod — Lightning conductor | Lighting rod
 - Ridge capping — Ridge | Ridge cap | Ridge tiles | Ridgeline | Peak | Apex
-- Flashing — Flashings | Lead flashing | Valley | Valleys | Eaves | Fascia | Soffit | Barge board
-- Roofer — Roofers | Builder | Tradie | Plumber | Electrician | Solar installer | Antenna man
+- Flashing — Flashings | Lead flashing | Bargeboard
+- Eaves — Fascia | Soffit
+- Valley — Valleys
+- Tradie — Roofer | Roofers | Builder | Plumber | Electrician | Solar installer | Antenna man
 - Ladder — Ladders | Harness | Safety rail | Scaffolding | Scaffold
-- Santa — Santa Claus | Father Christmas | Reindeer | Sleigh | Christmas lights | Fairy lights | Decorations | Christmas decorations
+- Santa — Santa Claus | Father Christmas | Reindeer | Sleigh
+- Christmas lights — Fairy lights | Decorations | Christmas decorations
 - Cat — Cats | Possum family | Rats | Rat | Mice | Bats | Flying fox | Squirrels
 - Spiders — Spider | Spider webs | Cobwebs | Webs | Insects | Wasps | Wasp nest | Bees | Beehive | Ants
 - Rooftop garden — Roof garden | Green roof | Plants | Pot plants | Garden | Vegetable garden | Beehives

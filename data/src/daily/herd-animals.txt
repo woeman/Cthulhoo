@@ -59,7 +59,8 @@ rules: Any animal that usually lives or moves in a herd of its own kind, wild or
 2 Walrus | Walruses :: Gather in huge herds on the ice.
 2 Seal | Seals | Elephant seal | Fur seal | Harp seal :: Seal groups on land are sometimes called herds.
 2 Sea lion | Sea lions
-2 Manatee | Manatees | Dugong | Dugongs :: A group of dugongs can be called a herd.
+2 Manatee | Manatees :: A group of dugongs can be called a herd.
+2 Dugong | Dugongs
 2 Capybara | Capybaras | Capibara
 2 Peccary | Peccaries | Javelina
 2 Ostrich | Ostriches | Ostrich herd :: Ostriches live in groups, sometimes called herds.
@@ -67,7 +68,10 @@ rules: Any animal that usually lives or moves in a herd of its own kind, wild or
 2 Rhea | Rheas
 3 Przewalski's horse | Takhi | Przewalskis horse
 3 Kiang | Tibetan wild ass
-3 Grevy's zebra | Plains zebra | Mountain zebra | Quagga
+3 Grevy's zebra
+3 Plains zebra
+3 Mountain zebra
+3 Quagga
 3 Lechwe | Red lechwe
 3 Reedbuck
 3 Bontebok | Blesbok

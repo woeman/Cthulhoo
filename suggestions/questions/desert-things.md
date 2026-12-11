@@ -6,7 +6,7 @@ Rules: Any plant, animal, landform, weather or thing people bring or build in a 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (115 answers)
+## Accepted now (117 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -83,7 +83,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rainbow — Sunset | Sunrise | Red sky
 - Moon — Full moon
 
-### Tier 3: known to fans (47)
+### Tier 3: known to fans (49)
 
 - Bilby — Bilbies | Greater bilby
 - Hopping mouse — Spinifex hopping mouse | Jerboa | Kangaroo rat
@@ -98,7 +98,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Butterfly — Moth | Moths
 - Bat — Bats
 - Owl — Owls | Elf owl
-- Budgerigar — Budgie | Budgies | Galah | Galahs | Cockatoo | Parrot | Parrots
+- Parrot — Budgerigar | Budgie | Budgies | Galah | Galahs | Cockatoo | Parrots
 - Crow — Crows | Raven | Ravens
 - Honey ant — Honeypot ant | Honey ants
 - Witchetty grub — Witchety grub | Grubs
@@ -123,7 +123,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rocket launch — Rocket range | Woomera
 - Dog fence — Dingo fence | Rabbit-proof fence
 - Sand boarding — Sandboard | Sand surfing
-- Dune buggy — Quad bike | Dirt bike | Motorbike
+- Dune buggy
+- Quad bike
+- Dirt bike — Motorbike
 - Hot air balloon — Balloon
 - Map — Compass | GPS
 - Rope — Shovel | Spade

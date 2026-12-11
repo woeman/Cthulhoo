@@ -261,15 +261,18 @@
    "tier": 2
   },
   {
-   "answer": "Yabby",
+   "answer": "Crayfish",
    "aliases": [
+    "Yabby",
     "Yabbies",
-    "Crayfish",
     "Crawfish",
     "Crawdad",
-    "Freshwater crayfish",
-    "Marron"
+    "Freshwater crayfish"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Marron",
    "tier": 2
   },
   {

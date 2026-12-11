@@ -6,7 +6,7 @@ Rules: Any animal or plant that commonly lives in, on or beside a pond, dam, bil
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (131 answers)
+## Accepted now (132 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Turtle — Turtles | Long-necked turtle | Freshwater turtle | Terrapin
 - Reeds — Reed | Bulrush | Bulrushes | Cumbungi | Cattail | Cattails | Rushes | Rush
 
-### Tier 2: common (49)
+### Tier 2: common (50)
 
 - Toad — Toads | Cane toad | Common toad
 - Newt — Newts | Salamander
@@ -42,7 +42,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ibis — White ibis
 - Platypus — Platypuses
 - Water rat — Rakali | Water vole | Vole
-- Yabby — Yabbies | Crayfish | Crawfish | Crawdad | Freshwater crayfish | Marron
+- Crayfish — Yabby | Yabbies | Crawfish | Crawdad | Freshwater crayfish
+- Marron
 - Shrimp — Freshwater shrimp | Pond shrimp | Glass shrimp
 - Water flea — Daphnia | Water fleas
 - Algae — Pond scum | Green algae | Blue-green algae | Slime

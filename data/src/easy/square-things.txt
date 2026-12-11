@@ -22,9 +22,23 @@ rules: Anything that is square, or a cube, as people usually picture it.
 2 Screen | TV | Television | Computer screen | Monitor | Tablet | iPad
 2 Calculator button | Button | Buttons | Key | Keys | Keyboard keys | Keyboard
 2 Sugar cube | Sugar cubes | Stock cube | Stock cubes | Oxo cube | Tofu | Tofu cubes
-2 Brownie | Brownies | Slice | Caramel slice | Lamington | Lamingtons | Waffle | Waffles | Cake slice | Fudge | Rocky road | Weet-Bix | Weetbix | Shredded wheat | Chocolate square | Chocolate block | Chocolate bar | Cadbury block | Ravioli | Wonton | Wontons | Hash brown | Hash browns | Pizza square
-2 Lego | Lego brick | Lego bricks | Duplo | Building blocks | Blocks | Block | Wooden blocks | Alphabet blocks
-2 Minecraft | Minecraft block | Minecraft Steve | Steve | Creeper | Pixel | Pixels | Tetris | Tetris block | Tetris blocks
+2 Brownie | Brownies | Weetbix
+2 Lamington | Lamingtons
+2 Waffle | Waffles
+2 Fudge
+2 Rocky road
+2 Weet-Bix | Shredded wheat
+2 Chocolate block | Chocolate square | Chocolate bar | Cadbury block
+2 Ravioli
+2 Wonton | Wontons
+2 Hash brown | Hash browns
+2 Pizza square
+2 Slice | Caramel slice | Cake slice
+2 Lego | Lego brick | Lego bricks | Duplo
+2 Building blocks | Blocks | Block | Wooden blocks | Alphabet blocks
+2 Minecraft | Minecraft block | Minecraft Steve | Steve | Creeper
+2 Tetris | Tetris block | Tetris blocks
+2 Pixel | Pixels
 2 SpongeBob | SpongeBob SquarePants | Spongebob Squarepants | Sponge Bob
 2 Sponge | Sponges | Kitchen sponge | Dish sponge
 2 Square | Squares | A square
@@ -32,7 +46,13 @@ rules: Anything that is square, or a cube, as people usually picture it.
 2 Box of tissues | Tissue box | Cereal box | Juice box | Milk carton | Lunch box | Lunchbox | Shoebox | Shoe box | Pizza box
 2 Envelope | Card | Cards | Birthday card | Christmas card | Gift card
 2 Paper | Origami paper | Origami | Notepad | Note pad | Graph paper | Grid paper | Grid | Graph
-2 Checkers | Draughts | Board game | Board games | Scrabble board | Scrabble tiles | Scrabble tile | Bingo card | Noughts and crosses | Tic-tac-toe | Hopscotch squares | Four square | Four square court | Handball court
+2 Checkers | Draughts
+2 Scrabble board | Scrabble tiles | Scrabble tile
+2 Bingo card
+2 Noughts and crosses | Tic-tac-toe
+2 Hopscotch squares
+2 Four square | Four square court | Handball court
+2 Board game | Board games
 2 Quilt | Patchwork | Patchwork quilt | Blanket | Picnic rug | Gingham | Tablecloth | Checked tablecloth | Tartan | Plaid
 2 Table | Square table | Coffee table | Desk | Stool | Ottoman | Footstool | Crate | Milk crate
 2 Clock | Square clock | Digital clock | Alarm clock
@@ -42,11 +62,20 @@ rules: Anything that is square, or a cube, as people usually picture it.
 2 House | Houses | Building | Buildings | Wall | Walls | Room | Rooms | Floor | Ceiling | Bricks | Brick | Concrete block | Besser block | Cinder block
 2 Garden bed | Veggie patch | Sandpit | Sandbox | Lawn | Paddock | Field | Plot
 2 Stamp | Stamps | Sticker | Stickers | Label | Badge | Patch
-2 QR code | Barcode | QR codes | Microchip | Computer chip | SIM card | Memory card | SD card | Floppy disk | Floppy disc
+2 QR code | QR codes
+2 Barcode
+2 Microchip | Computer chip
+2 SIM card
+2 SD card | Memory card
+2 Floppy disk | Floppy disc
 2 Speaker | Speakers | Amp | Amplifier
 2 Pin pad | Number pad | Keypad | Phone keypad | Light switch | Power point | Switch
 2 Bed | Mattress | Pillow case | Square bed
-2 Napoleon pastry | Pop-Tart | Pop Tart | Poptart | Square biscuit | Cheese crackers | Wheat Thins | Cheez-Its | Cheezits
+2 Napoleon pastry | Pop Tart | Poptart | Cheezits
+2 Pop-Tart
+2 Square biscuit
+2 Cheese crackers | Cheez-Its
+2 Wheat Thins
 2 Hay bale | Hay bales | Haybale | Bale of hay | Straw bale
 2 Ice cube tray | Ice tray | Muffin tray | Baking tray | Tray | Trays | Cake tin
 2 Tissue paper | Wrapping paper | Gift wrap | Present box

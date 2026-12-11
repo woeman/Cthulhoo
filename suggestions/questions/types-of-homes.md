@@ -6,7 +6,7 @@ Rules: Any kind of house, building or shelter that people live in, past or prese
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (128 answers)
+## Accepted now (130 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treehouse — Tree houses
 - Bungalow — Bungalows | Bungalo | Bungelow
 
-### Tier 2: common (44)
+### Tier 2: common (46)
 
 - Townhouse — Townhouses | Terrace | Terrace house | Terraced house | Row house
 - Unit — Units | Granny flat | Granny flats | Studio | Studio apartment | Bedsit | Studio flat
@@ -41,7 +41,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Farmhouse — Homestead | Station homestead | Ranch house | Ranch
 - Queenslander — Queenslanders | Queensland house | Queenslander house
 - Federation house — Weatherboard | Weatherboard house | Fibro | Fibro house | Brick veneer
-- Hostel — Hostels | Youth hostel | Boarding house | Dorm | Dormitory | Dorms | Halls of residence
+- Hostel — Hostels | Youth hostel
+- Boarding house
+- Dorm — Dormitory | Dorms | Halls of residence
 - Hotel — Motel | Inn
 - Retirement village — Nursing home | Retirement home | Aged care home | Care home
 - Tiny house — Tiny home | Tiny houses

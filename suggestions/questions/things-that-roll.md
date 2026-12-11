@@ -6,7 +6,7 @@ Rules: Anything that rolls along, or that people roll, by its everyday name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (57 answers)
+## Accepted now (58 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Snowball — Snowballs | Snowman
 - Log — Logs
 
-### Tier 2: common (43)
+### Tier 2: common (44)
 
 - Orange — Oranges | Apple | Apples | Fruit | Grapes | Peas | Tomato | Tomatoes | Lemon
 - Egg — Eggs | Easter egg
@@ -41,7 +41,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rolls — Bread roll | Bread rolls | Swiss roll | Sushi roll | Spring roll | Sausage roll | Cinnamon roll
 - Rock — Rocks | Boulder | Boulders | Stone | Stones | Pebble
 - Dog — Dogs | Puppy | Horse | Pig | Cat
-- Rolling down a hill — Forward roll | Roll over | Somersault | Kids | Children | People | Hamster ball | Zorb | Zorbing
+- Rolling down a hill — Forward roll | Roll over | Somersault | Kids | Children | People
+- Zorb — Zorbing | Hamster ball
 - Eyes — Eyeballs | Roll your eyes | Rolling your eyes
 - Pill bug — Slater | Slaters | Woodlouse | Roly poly | Armadillo | Hedgehog | Pangolin | Echidna
 - Dung beetle — Dung beetles

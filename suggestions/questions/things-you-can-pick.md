@@ -6,7 +6,7 @@ Rules: Anything you can pick, whether you pluck it, choose it or pick at it: flo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (113 answers)
+## Accepted now (114 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Winner
 - Card — Cards | Pick a card
 
-### Tier 2: common (81)
+### Tier 2: common (82)
 
 - Daisies — Daisy
 - Roses — Rose
@@ -87,7 +87,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chocolate — Choc from the box
 - Pocket — Pockets | Pickpocket
 - Brain — Someone's brain | Your brain
-- Nits — Lice | Fleas | Head lice
+- Nits — Lice | Head lice
+- Fleas
 - Lint — Fluff | Pills | Bobbles
 - Splinter — Splinters
 - Bones — Bone | Chicken bone | Bones clean

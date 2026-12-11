@@ -63,7 +63,7 @@ rules: Any mammal, living or recently extinct, by its everyday or species name. 
 2 Donkey | Mule | Ass
 2 Bison | Buffalo | Yak | Water buffalo
 2 Antelope | Gazelle | Impala | Wildebeest | Gnu
-2 Manatee | Dugong | Sea cow
+2 Sea cow | Manatee | Dugong
 2 Anteater | Aardvark
 2 Armadillo
 2 Lemur | Lemurs
@@ -82,13 +82,24 @@ rules: Any mammal, living or recently extinct, by its everyday or species name. 
 3 Puma | Cougar | Mountain lion
 3 Snow leopard
 3 Gibbon | Bonobo
-3 Marmoset | Tamarin | Capuchin | Howler monkey | Spider monkey
-3 Tarsier | Slow loris | Loris | Aye-aye | Bushbaby
+3 Marmoset
+3 Tamarin
+3 Capuchin
+3 Howler monkey
+3 Spider monkey
+3 Tarsier
+3 Slow loris | Loris
+3 Aye-aye
+3 Bushbaby
 3 Mongoose
 3 Jackal | Coyote
 3 African wild dog | Dhole
 3 Warthog
-3 Gerbil | Jerboa | Dormouse | Vole | Lemming
+3 Gerbil
+3 Jerboa
+3 Dormouse
+3 Vole
+3 Lemming
 3 Shrew | Tree shrew
 3 Mole rat | Naked mole rat
 3 Kinkajou | Coati
@@ -103,7 +114,9 @@ rules: Any mammal, living or recently extinct, by its everyday or species name. 
 3 Hartebeest | Topi | Dik-dik
 3 Pronghorn
 3 Vicuña | Vicuna | Guanaco
-3 Zebu | Gaur | Banteng
+3 Zebu
+3 Gaur
+3 Banteng
 3 Elephant seal | Leopard seal | Fur seal
 3 Pilot whale | Minke whale | Fin whale | Bowhead whale | Right whale | Grey whale | Gray whale
 3 Fossa

@@ -32,7 +32,9 @@ rules: Any paid or official role in sport besides playing: coaching, officiating
 2 Selector | Chairman of selectors | Selection panel
 2 Chief executive | CEO | Club CEO | President | Club president | Chairman | Chair
 2 Sports administrator | Administrator | General manager | Football director | Director of football
-2 Timekeeper | Time keeper | Scorer | Scorekeeper | Statistician | Stats person
+2 Timekeeper | Time keeper
+2 Scorer | Scorekeeper
+2 Statistician | Stats person
 2 Sports scientist | Exercise physiologist | Biomechanist
 2 Trainer of racehorses | Horse trainer | Racehorse trainer
 2+ Riding instructor | Swimming instructor / Swim teacher | Ski instructor | Surf coach

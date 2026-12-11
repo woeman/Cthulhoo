@@ -69,7 +69,9 @@ rules: Any part of a car, inside or out, from the engine bay to the boot, by its
 3 Starter motor | Starter | Solenoid
 3 Differential | Diff | Diff lock | Driveshaft | Drive shaft | Tailshaft | CV joint | CV joints
 3 Mudflaps | Mud flaps | Mudguards | Mud guards | Wheel arches | Wheel arch
-3 Spoiler | Rear spoiler | Wing | Diffuser | Splitter
+3 Spoiler | Rear spoiler | Wing
+3 Diffuser
+3 Splitter
 3 Fuse box | Fuses | Fuse | Wiring | Wiring loom | ECU | Computer
 3 Brake fluid | Master cylinder | Brake lines | Callipers | Calipers | Brake calipers
 3 Water pump | Thermostat | Head gasket | Cylinder head | Valves | Rocker cover

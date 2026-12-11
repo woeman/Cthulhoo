@@ -6,7 +6,7 @@ Rules: Anything you commonly order from a shop, cafe, restaurant, app or service
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (64 answers)
+## Accepted now (76 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - A book — Books | Library book | Textbook | Bok
 - Groceries — Shopping | Grocery delivery | Food shopping | Supermarket order | Online shopping | Grocerys
 
-### Tier 2: common (40)
+### Tier 2: common (45)
 
 - Chinese — Chinese food | Dumplings | Fried rice | Noodles | Sweet and sour pork | Dim sum
 - Indian — Indian food | Curry | Butter chicken | Naan | Naan bread
@@ -48,7 +48,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Medicine — Medication | Prescription | Repeat prescription | Vitamins | Contact lenses | Glasses
 - Parts — Spare parts | Car parts | Replacement part | Parts for a bike
 - Stock — Supplies | Inventory | Office supplies | Stationery | Paper | Printer ink | Ink
-- Mocktail — Mocktails | Lemonade | Lemon lime and bitters | LLB | Spider | Coke
+- Mocktail — Mocktails
+- Lemonade
+- Lemon lime and bitters — LLB
+- Spider
+- Coke
 - Pasta — Spaghetti | Spaghetti bolognese | Lasagne | Lasagna | Carbonara | Gnocchi | Risotto
 - Tacos — Taco | Burrito | Burritos | Nachos | Quesadilla | Mexican | Mexican food
 - Doughnuts — Donuts | Doughnut | Donut | Bagels | Muffins | Muffin | Scones
@@ -58,7 +62,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toys — Toy | Lego | Games | Video games | Board games | Puzzles
 - Makeup — Perfume | Skincare | Shampoo | Toiletries
 - Paint — Tools | Timber | Hardware | Bricks | Tiles | Concrete | Sand | Mulch | Soil
-- Fruit and veg — Fruit box | Veggie box | Vegie box | Meal kit | Meal kits | HelloFresh
+- Fruit and veg — Fruit box | Veggie box | Vegie box
+- Meal kit — Meal kits | HelloFresh
 - Catering — Platters | Party food | Finger food | Sausage rolls | Party pies
 - Seafood — Prawns | Oysters | Calamari | Salt and pepper squid | Crab | Lobster
 - Sides — Garlic bread | Wedges | Onion rings | Coleslaw | Potato salad | Mashed potato | Gravy
@@ -66,20 +71,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Specials — The special | Chef's special | Daily special | Set menu | Combo | Meal deal | Value meal | Kids meal | Happy Meal
 - Seconds — More | Another round | Refill | Top up | The same again
 
-### Tier 3: known to fans (13)
+### Tier 3: known to fans (20)
 
 - Printing — Business cards | Photos | Photo prints | Prints | Posters | Banners | Signs
 - A uniform — School uniform | Work uniform | Hi-vis | Team jerseys | Jerseys | Kits
 - Pizza toppings — Extra cheese | Extra toppings | Add bacon | Dipping sauce | Sauce
 - A replacement card — New card | Bank card | Cheque book | Credit card
 - Wood — Firewood | Gas bottle | LPG | Heating oil
-- Glasses prescription — Hearing aids | Wheelchair | Walking frame
+- Glasses prescription
+- Hearing aids
+- Wheelchair
+- Walking frame
 - Seeds — Seedlings | Bulbs | Fertiliser | Fertilizer | Compost
 - Pizza oven — Barbecue | BBQ | Outdoor furniture | Trampoline | Pool
 - Removalists — Skip bin | Skip | Portaloo | Portable toilet
 - Tests — Blood test | Scan | X-ray | Ultrasound
 - Silence — Quiet
-- A retreat — Attack | Ceasefire | Evacuation | Lockdown
+- A retreat
+- Attack
+- Ceasefire
+- Evacuation
+- Lockdown
 - Things alphabetically — Alphabetical order | Numbers | Cards | Books on a shelf
 
 ### Tier 6: rare jackpots (1)

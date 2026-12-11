@@ -55,7 +55,9 @@ rules: Any kind of insurance cover, by what it protects against or what it is ca
 2 Aviation insurance | Aviation | Aircraft insurance | Space insurance | Satellite insurance | Drone insurance | Plane insurance | Airline insurance
 3+ Terrorism insurance / Terrorism / Pool Re | Political risk / Political risk insurance / War risk / War risk insurance | Kidnap and ransom / K&R / Kidnap insurance / Ransom insurance / Hostage insurance
 2 Environmental insurance | Pollution insurance | Pollution liability | Environmental liability
-2 Parametric insurance | Catastrophe bond | Cat bond | Weather insurance | Rain insurance | Index insurance | Drought insurance | Weather derivative
+2 Parametric insurance | Weather insurance | Rain insurance | Index insurance | Drought insurance
+2 Catastrophe bond | Cat bond
+2 Weather derivative
 2~ Medicare | NHS | Social insurance | National insurance | Social security :: Public cover, paid through tax. The deep counts it.
 3+ Self insurance / Self-insurance | Captive insurance / Captive | Mutual insurance / Fraternal insurance / Friendly society | Takaful | Lloyd's / Lloyds / Lloyd's of London
 3 Body part insurance | Leg insurance | Voice insurance | Hand insurance | Celebrity body part insurance

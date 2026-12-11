@@ -6,7 +6,7 @@ Rules: Any famous building, statue, museum, park, street, bridge, market, stadiu
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (101 answers)
+## Accepted now (104 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -71,7 +71,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Red phone box — Phone box | Red bus | Double-decker bus | Black cab | Routemaster
 - Windsor Castle — Windsor
 
-### Tier 3: known to fans (35)
+### Tier 3: known to fans (38)
 
 - Walkie-Talkie — 20 Fenchurch Street | Sky Garden
 - Cheesegrater — Leadenhall Building
@@ -93,8 +93,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Canary Wharf — One Canada Square | Docklands
 - Southwark Cathedral — Westminster Cathedral | Temple Church
 - Clarence House — St James's Palace | Lancaster House
-- Royal Albert Dock — ExCeL | ExCeL London | Emirates Air Line | IFS Cloud Cable Car | Cable car
-- Olympic Park — Queen Elizabeth Olympic Park | ArcelorMittal Orbit | Orbit | Stratford
+- Royal Albert Dock
+- ExCeL — ExCeL London
+- Emirates Air Line — IFS Cloud Cable Car | Cable car
+- Olympic Park — Queen Elizabeth Olympic Park | Stratford
+- ArcelorMittal Orbit — Orbit
 - Shoreditch — Brick Lane | Columbia Road | Spitalfields | Spitalfields Market
 - Little Venice — Regent's Canal
 - Tower Hill — St Katharine Docks

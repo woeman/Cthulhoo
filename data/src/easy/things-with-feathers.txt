@@ -21,7 +21,7 @@ rules: Any bird, or anything made with or decorated with feathers, from pillows 
 2 Pigeon | Pigeons | Dove | Doves
 2 Turkey | Turkeys
 2 Flamingo | Flamingos | Flamingoes
-2 Seagull | Gull | Pelican | Albatross | Seabird
+2 Seabird | Seagull | Gull | Pelican | Albatross
 2 Magpie | Magpies | Crow | Raven | Kookaburra
 2 Robin | Sparrow | Finch | Wren | Blue wren | Fairy wren | Willy wagtail
 2 Hummingbird | Humming bird | Kingfisher | Bird of paradise | Lyrebird | Lyre bird
@@ -53,7 +53,10 @@ rules: Any bird, or anything made with or decorated with feathers, from pillows 
 2 Bookmark | Bookmarks
 2 Cloak | Feather cloak | Maori cloak | Kahu huruhuru
 2 Ballet costume | Swan Lake costume | Black swan tutu
-3 Ptarmigan | Grouse | Pheasant | Partridge | Quail
+3 Ptarmigan | Grouse
+3 Pheasant
+3 Partridge
+3 Quail
 3 Toucan | Hornbill | Cassowary chick
 3 Fletching | Flights | Dart flights
 3 Panache | Plumed hat

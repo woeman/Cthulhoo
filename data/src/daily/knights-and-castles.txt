@@ -41,7 +41,8 @@ rules: Any word for a part of a castle, a knight's arms, armour or horse, a medi
 2 Feudalism | Feudal system | Fief | Vassal | Fealty
 2 Crusade | Crusades | Crusader | Crusaders
 2 Siege | Besiege
-2 Catapult | Trebuchet | Mangonel
+2 Catapult | Mangonel
+2 Trebuchet
 2 Battering ram | Ram
 2 Siege tower
 2 Longbow | Bow | Crossbow | Bow and arrow
@@ -85,10 +86,14 @@ rules: Any word for a part of a castle, a knight's arms, armour or horse, a medi
 3 Tapestry | Tapestries
 3 Torch | Torches | Sconce
 3 Banquet | Feast
-3 Minstrel | Jester | Troubadour | Bard
+3 Minstrel | Troubadour | Bard
+3 Jester
 3 Falconry | Falconer | Hawk
 3 Hunting | Hunt
-3 Steward | Chamberlain | Constable | Castellan
+3 Steward
+3 Chamberlain
+3 Constable
+3 Castellan
 3 Marshal
 3 Knight errant
 3 Paladin
@@ -121,7 +126,10 @@ rules: Any word for a part of a castle, a knight's arms, armour or horse, a medi
 3 Barding | Caparison
 3 Stirrups
 3 Reins | Bridle
-3 Halberd | Pike | Glaive | Bill
+3 Halberd
+3 Pike
+3 Glaive
+3 Bill
 3 Warhammer
 3 Arrows | Quiver
 3 Siege engine | Siege engines
@@ -140,7 +148,12 @@ rules: Any word for a part of a castle, a knight's arms, armour or horse, a medi
 3 Quintain
 3 Ring tilt | Tilting at the ring
 3 Blazon
-3 Gules | Azure | Or | Argent | Sable | Vert
+3 Gules
+3 Azure
+3 Or
+3 Argent
+3 Sable
+3 Vert
 3 Escutcheon
 3 Lion rampant | Rampant
 3 Fleur-de-lis | Fleur de lis

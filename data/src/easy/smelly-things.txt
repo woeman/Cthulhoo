@@ -43,7 +43,10 @@ rules: Anything with a strong smell, good or bad, that people would call smelly,
 2 Bleach | Disinfectant | Chlorine | Pool | Cleaning products | Ammonia
 2 Gas | Gas leak | Gas stove | Natural gas
 2 Hair | Greasy hair | Unwashed hair | Smelly hair
-2 Brussels sprouts | Brussel sprouts | Cabbage | Broccoli | Cauliflower | Boiled cabbage
+2 Brussels sprouts | Brussel sprouts
+2 Cabbage | Boiled cabbage
+2 Broccoli
+2 Cauliflower
 2 Vomit | Vomit smell | Spew | Puke | Sick
 2 Bat cave | Bats | Fruit bats | Flying foxes
 2 Fox | Foxes | Possum wee | Ferret | Ferrets | Tasmanian devil | Polecat | Wolverine | Stoat | Musk ox

@@ -18,7 +18,9 @@ rules: Any object that is often made of gold or covered in it, from jewellery to
 2 Oscar | Oscars | Academy Award | Oscar statue :: Bronze plated in 24-carat gold, but gold on the outside.
 2 Treasure | Pirate treasure | Treasure chest | Buried treasure
 2 Jewellery | Jewelry | Jewels | Bling
-2 Brooch | Brooches | Pin | Cufflinks | Cuff links | Tie pin | Tie clip
+2 Brooch | Brooches | Pin | Cuff links
+2 Cufflinks
+2 Tie pin | Tie clip
 2 Goblet | Chalice | Cup of gold | Grail | Holy Grail
 2 Plate | Plates | Gold plate | Platter | Cutlery | Spoon | Golden spoon
 2 Statue | Statues | Golden statue | Golden Buddha | Idol | Golden calf
@@ -50,7 +52,9 @@ rules: Any object that is often made of gold or covered in it, from jewellery to
 3 Ballon d'Or | Golden Boot | Golden Globe :: Gold-coloured or gold-plated awards.
 3 Sovereign ring | Signet ring
 3 Hairpin | Hair clip | Comb
-3 Snuff box | Pill box | Compact
+3 Snuff box
+3 Pill box
+3 Compact
 3 Dental crown | Bridge | Dental bridge
 6 Golden Record | Voyager Golden Record | Voyager record :: Gold-plated copper discs of sounds and pictures from Earth, carried into deep space on Voyager 1 and 2 since 1977.
 x Silver | Bronze | Copper | Platinum | Iron :: That is a different metal.

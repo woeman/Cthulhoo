@@ -1390,12 +1390,24 @@
   {
    "answer": "Groats",
    "aliases": [
-    "Groat",
-    "Shilling",
-    "Sovereign",
-    "Angel coin",
-    "Testoon"
+    "Groat"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Shilling",
+   "tier": 3
+  },
+  {
+   "answer": "Sovereign",
+   "tier": 3
+  },
+  {
+   "answer": "Angel coin",
+   "tier": 3
+  },
+  {
+   "answer": "Testoon",
    "tier": 3
   },
   {

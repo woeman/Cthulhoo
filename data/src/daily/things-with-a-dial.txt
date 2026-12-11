@@ -13,9 +13,11 @@ rules: Anything with a dial you turn, or a dial face with a needle or numbers th
 1 Washing machine | Washer | Dryer | Clothes dryer | Tumble dryer
 1 Radio | Old radio | Car radio | Tuning dial | Transistor radio | Wireless
 1 Compass | Compasses | Compas
-1 Speedometer | Speedo | Car dashboard | Dashboard | Odometer | Rev counter | Tachometer
+1 Car dashboard | Speedometer | Speedo | Dashboard | Odometer | Rev counter | Tachometer
 2 Sundial | Sun dial | Sundials
-2 Thermostat | Heater | Air conditioner | Aircon | Thermostat dial
+2 Thermostat | Thermostat dial
+2 Heater
+2 Air conditioner | Aircon
 2 Microwave | Microwave oven | Microwave timer
 2 Kitchen timer | Egg timer | Timer
 2 Bathroom scales | Scales | Kitchen scales | Weighing scales
@@ -40,7 +42,10 @@ rules: Anything with a dial you turn, or a dial face with a needle or numbers th
 2 Ship's compass | Ship's telegraph | Engine order telegraph | Ship's bridge
 2 Stopwatch | Chess clock | Game clock
 2 Metronome
-2 Sound mixer | Mixing desk | Synthesiser | Synthesizer | DJ deck | DJ controller | Guitar
+2 Sound mixer | Mixing desk
+2 Synthesiser | Synthesizer
+2 DJ deck | DJ controller
+2 Guitar
 2 TV | Old TV | Television | Channel dial | Old television
 3 Car heater | Car air con | Climate control
 3 Gas heater | Fireplace | Wood heater | Barbecue | BBQ | Gas barbecue
@@ -67,7 +72,9 @@ rules: Anything with a dial you turn, or a dial face with a needle or numbers th
 3 Wheel of Fortune | Prize wheel | Spinner
 3 Dial indicator | Dial gauge | Vernier caliper | Dial caliper
 3 Torque wrench
-3 Welder | Welding machine | Generator | Air compressor | Compressor
+3 Welder | Welding machine
+3 Generator
+3 Air compressor | Compressor
 3 Oxygen tank | Oxygen cylinder | Fire extinguisher
 3 Sundial watch | Moon phase watch | Tide clock | Tide watch
 3 Astrolabe | Armillary sphere | Orrery

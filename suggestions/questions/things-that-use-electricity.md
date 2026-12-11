@@ -6,7 +6,7 @@ Rules: Any machine, gadget, appliance or vehicle that runs on mains power or bat
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (95 answers)
+## Accepted now (102 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Air conditioner — Aircon | AC | Air conditioning
 - Fan — Ceiling fan | Pedestal fan | Desk fan
 
-### Tier 2: common (59)
+### Tier 2: common (66)
 
 - Dishwasher — Dishwasher machine
 - Clothes dryer — Dryer | Tumble dryer | Drier
@@ -34,7 +34,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hair dryer — Blow dryer | Hair drier
 - Hair straightener — Straightener | Curling iron | Curling wand
 - Electric toothbrush
-- Electric shaver — Shaver | Razor | Clippers | Hair clippers
+- Electric shaver — Shaver | Razor
+- Clippers — Hair clippers
 - Heater — Electric heater | Fan heater | Oil heater | Heat pump
 - Electric blanket
 - Tablet — iPad | E-reader | Kindle
@@ -55,7 +56,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Traffic lights — Traffic light | Street lights
 - Blender — Food processor | Mixer | Stand mixer | Thermomix | Smoothie maker
 - Coffee machine — Coffee maker | Espresso machine | Nespresso
-- Rice cooker — Slow cooker | Pressure cooker | Air fryer | Deep fryer | Sandwich press | Waffle maker | Toastie maker
+- Rice cooker
+- Slow cooker
+- Pressure cooker
+- Air fryer
+- Deep fryer
+- Sandwich press — Toastie maker
+- Waffle maker
 - Electric frying pan — Frypan
 - Garage door — Garage door opener | Electric gate | Automatic door | Sliding doors
 - Doorbell — Video doorbell

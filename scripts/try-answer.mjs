@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Try answers against one prompt, or one riddle, with the reference matcher.
+// Try answers against one prompt (daily or class pack), or one riddle, with the reference matcher.
 //
 //   node scripts/try-answer.mjs landlocked-countries "Lichtenstein" "Australia" "Swaziland"
 //   node scripts/try-answer.mjs fog "Mist" "Cloud"
@@ -22,6 +22,13 @@ for (const file of readdirSync(dataDir).filter((f) => f.endsWith(".json") && f !
   const data = JSON.parse(readFileSync(join(dataDir, file), "utf8"));
   prompt ??= data.prompts?.find((p) => p.id === id) ?? null;
   riddle ??= data.riddles?.find((r) => r.id === id) ?? null;
+}
+// Class-pack prompts too, so a pack question can be tried the same way.
+const packsDir = join(dataDir, "..", "packs");
+for (const file of readdirSync(packsDir).filter((f) => f.endsWith(".json") && f !== "index.json")) {
+  if (prompt) break;
+  const data = JSON.parse(readFileSync(join(packsDir, file), "utf8"));
+  prompt = data.prompts?.find((p) => p.id === id) ?? null;
 }
 if (!prompt && riddle) {
   // Every answer to a riddle is equally right, so it is judged as tier 1.

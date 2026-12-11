@@ -73,7 +73,9 @@ rules: Any real word, unit, part or idea from the science of electricity and cir
 2 Coulomb | Coulombs
 2 Farad | Farads
 2 Joule | Joules
-2 Henry | Henries | Inductance | Inductor | Coil
+2 Henry | Henries
+2 Inductance
+2 Inductor | Coil
 2 Frequency | Hertz | Hz | 50 hertz
 2 Volta | Alessandro Volta
 2 Faraday | Michael Faraday

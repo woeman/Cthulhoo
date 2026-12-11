@@ -574,12 +574,18 @@
   },
   {
    "answer": "Candelabra",
+   "tier": 3
+  },
+  {
+   "answer": "Sparklers",
    "aliases": [
-    "Sparklers",
     "Sparkler",
-    "Fireworks",
     "Cake sparkler"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Fireworks",
    "tier": 3
   },
   {
@@ -592,8 +598,11 @@
   },
   {
    "answer": "Grandma's sponge",
+   "tier": 3
+  },
+  {
+   "answer": "Women's Weekly cake",
    "aliases": [
-    "Women's Weekly cake",
     "Duck cake",
     "Train cake",
     "Swimming pool cake",

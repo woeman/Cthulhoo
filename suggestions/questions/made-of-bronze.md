@@ -66,7 +66,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dog on the Tuckerbox
 - Il Porcellino — Porcellino | Bronze boar | Sydney Hospital boar | Florence boar
 - Captain Cook statue — Cook statue
-- Brooch — Brooches | Bracelet | Bracelets | Torc | Torcs | Jewellery | Jewelry | Pin | Fibula
+- Jewellery — Brooch | Brooches | Bracelet | Bracelets | Torc | Torcs | Jewelry | Pin | Fibula
 - Razor — Bronze razor | Fish hook | Fish hooks | Needle | Needles | Sickle
 - Bronze wool — Boat screws | Bronze screws | Boat nails | Nails | Rivets
 - Springs — Spring | Electrical contacts | Phosphor bronze

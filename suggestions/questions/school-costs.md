@@ -28,7 +28,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hat — School hat | Sun hat | Bucket hat | Broad brim hat | Cap | Legionnaire hat
 - Sports uniform — PE uniform | Sport uniform | Tracksuit | Trackies | House shirt | Sports shirt
 - Camp — School camp | Camps | Year 6 camp | Year 9 camp | Overnight camp
-- Bus fare — Bus | School bus | Transport | Train fare | Opal card | Myki | Go card | Petrol | Driving | Bus pass
+- Transport — Bus fare | Bus | School bus | Train fare | Opal card | Myki | Go card | Petrol | Driving | Bus pass
 - Water bottle — Drink bottle | Bottle
 - Sports — Sport fees | Sports carnival | Swimming carnival | Athletics carnival | Swimming lessons | Interschool sport
 - Music lessons — Instrument | Instrument hire | Band | Music | Piano lessons | Guitar lessons | Instrumental program

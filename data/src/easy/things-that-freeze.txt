@@ -29,7 +29,8 @@ rules: Anything that can freeze solid or freeze over when it gets cold enough, p
 2 Berries | Frozen berries | Blueberries | Strawberries | Mango | Bananas | Frozen fruit
 2 Soup | Leftovers | Stew | Curry | Casserole
 2 Yoghurt | Frozen yoghurt | Froyo
-2 Slushie | Slushy | Slurpee | Frozen Coke | Smoothie
+2 Slushie | Slushy | Slurpee | Frozen Coke
+2 Smoothie
 2 Butter | Cheese
 2 Eggs | Egg
 2 Cake | Ice cream cake | Cookie dough | Pastry | Puff pastry
@@ -56,7 +57,9 @@ rules: Anything that can freeze solid or freeze over when it gets cold enough, p
 2 Nitrogen | Oxygen | Carbon dioxide | Dry ice | Air
 2 Woolly mammoth | Ötzi | Iceman
 3 Antarctica | Arctic | North Pole | South Pole
-3 Lake Baikal | Great Lakes | Niagara Falls
+3 Lake Baikal
+3 Great Lakes
+3 Niagara Falls
 3 Water vapour | Steam | Clouds | Fog
 3 Car door lock | Locks | Door handle
 3 Bubbles | Soap bubbles

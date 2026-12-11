@@ -11,7 +11,13 @@ rules: Any of the seven from Disney's 1937 film, or a dwarf's name from another 
 2 Sneezy | Sneezey | Sneezy Dwarf | Sneazy
 2 Doc | Doctor | The Doc | Doc Dwarf
 3 Bashful | Bashfull | Bashful Dwarf | Shy
-5 Blick | Flick | Glick | Snick | Plick | Whick | Quee :: The seven in the 1912 Broadway play of Snow White, a quarter of a century before Disney named his.
+5 Blick :: The seven in the 1912 Broadway play of Snow White, a quarter of a century before Disney named his.
+5 Flick
+5 Glick
+5 Snick
+5 Plick
+5 Whick
+5 Quee
 5+ Butch | Half Pint | Grimm | Napoleon | Wolf | Gus | Gorm
 5+ Beith | Muir | Gort | Nion | Duir | Coll | Quert
 5+ Monday dwarf | Tuesday dwarf | Wednesday dwarf | Thursday dwarf | Friday dwarf | Saturday dwarf | Sunday dwarf

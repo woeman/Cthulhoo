@@ -376,10 +376,20 @@
   {
    "answer": "Toothpicks",
    "aliases": [
-    "Toothpick",
-    "Mints",
-    "After-dinner mints",
-    "Fortune cookies",
+    "Toothpick"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mints",
+   "aliases": [
+    "After-dinner mints"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fortune cookies",
+   "aliases": [
     "Fortune cookie"
    ],
    "tier": 2
@@ -420,13 +430,24 @@
   {
    "answer": "Aprons",
    "aliases": [
-    "Apron",
-    "Uniform",
-    "Chef's hat",
-    "Chef hat",
-    "Toque",
-    "Bow tie"
+    "Apron"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Chef's hat",
+   "aliases": [
+    "Chef hat",
+    "Toque"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bow tie",
+   "tier": 2
+  },
+  {
+   "answer": "Uniform",
    "tier": 2
   },
   {

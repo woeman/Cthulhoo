@@ -6,7 +6,7 @@ Rules: Any equipment, fitting, worker or item commonly found in a storage wareho
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (64 answers)
+## Accepted now (70 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,13 +22,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ladders — Ladder | Step ladder | Steps | Rolling ladder
 - Loading dock — Loading docks | Loading bay | Dock | Docks | Loading area | Dock doors
 
-### Tier 2: common (37)
+### Tier 2: common (43)
 
 - Pallet jack — Pallet jacks | Hand pallet truck | Pallet truck | Jigger | Hand jack | Pallet mover
 - Trolley — Trolleys | Hand trolley | Hand truck | Sack truck | Dolly | Dollies | Cart | Carts
 - Conveyor belt — Conveyor | Conveyors | Conveyer belt | Conveyor belts | Rollers
 - Barcode scanner — Scanner | Scanners | Scan gun | Handheld scanner | RF scanner
-- Barcodes — Barcode | Labels | Label | Shipping labels | QR codes | Stickers
+- Barcodes — Barcode
+- Labels — Label | Shipping labels | Stickers
+- QR codes
 - Packing tape — Tape | Tape gun | Tape dispenser | Sticky tape | Duct tape | Strapping
 - Shrink wrap — Stretch wrap | Pallet wrap | Plastic wrap | Cling wrap | Glad wrap | Wrapping
 - Bubble wrap — Packing peanuts | Foam | Polystyrene | Air pillows | Padding | Packaging | Packing paper
@@ -43,7 +45,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Supervisor — Manager | Warehouse manager | Boss | Team leader | Foreman | Shift manager
 - Office — Warehouse office | Lunch room | Break room | Kitchen | Toilets | Lockers
 - Security cameras — CCTV | Cameras | Alarm | Alarm system | Security guard | Gate | Fences | Fence | Security gate
-- Fire extinguishers — Fire extinguisher | Sprinklers | Fire sprinklers | Fire hose reel | Smoke alarms | Exit signs
+- Fire extinguishers — Fire extinguisher
+- Sprinklers — Fire sprinklers
+- Fire hose reel
+- Smoke alarms
+- Exit signs
 - Safety signs — Signs | Warning signs | Floor markings | Yellow lines | Aisle markings | Hazard tape | Safety barriers | Bollards
 - Aisles — Aisle | Rows | Bays | Bay numbers | Aisle numbers | Locations
 - Lights — Fluorescent lights | High bay lights | Floodlights | LED lights | Skylights

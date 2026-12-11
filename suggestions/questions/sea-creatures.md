@@ -6,7 +6,7 @@ Rules: Any animal that lives in the sea or the ocean, by its everyday name or it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2187 answers)
+## Accepted now (2198 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jellyfish — Jellies | Box jellyfish | Bluebottle | Portuguese man o' war | Man o' war | Stinger
 - Crab — Crabs | Hermit crab | Mud crab | Blue swimmer | Carb | True crab | Brachyuran | Kekda | Hermit | Common hermit crab | Pagurus | Pagurus bernhardus | Paguridae | Paguroidea | Mangrove crab | Giant mud crab | Scylla | Scylla serrata | Muddy | Muddie | Muddies | Blue Swimmer Crab | Flower crab | Blue manna crab | Portunus pelagicus | Portunus armatus | Blue manna
 
-### Tier 2: common (28)
+### Tier 2: common (31)
 
 - Starfish — Sea star | Sea stars
 - Seal — Seals | Fur seal | Elephant seal | Leopard seal | Southern elephant seal | Northern elephant seal
@@ -31,7 +31,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Prawn — Prawns | Shrimp | Shrimps | Ebi | Camarones | Camaron | Caridean | Jumbo shrimp | Jhinga | Jheenga | Chingri | Udang | Gamba | Gambas | Penaeid | Penaeus | Penaeidae
 - Orca — Killer whale | Orcas | Willy | Free Willy | Shamu | Keiko | Tilikum | Orca whale | Orcinus orca | Killer | Old Tom | Lolita | Tokitae | Tahlequah | Luna | Springer | Corky | Killers of Eden | Eden killer whales | Southern resident | Southern resident killer whale | Transient orca | Bigg's killer whale | Type D orca | Ross Sea killer whale | Killa whale | Old Tom the killer whale
 - Clownfish — Nemo | Anemonefish | Clowfish | Clown anemonefish | Ocellaris | Ocellaris clownfish | False percula | Percula | Percula clownfish | Orange clownfish
-- Stingray — Stingrays | Ray | Manta ray | Manta | Eagle ray | Blue-spotted stingray | Blue-spotted maskray | Rays | Giant manta | Oceanic manta | Reef manta | Mobula birostris
+- Ray — Stingray | Stingrays | Manta ray | Manta | Eagle ray | Blue-spotted stingray | Blue-spotted maskray | Rays | Giant manta | Oceanic manta | Reef manta | Mobula birostris
 - Seahorse — Seahorses
 - Eel — Eels | Moray | Moray eel | Elver | Glass eel | Eel fish | Short-finned eel | Long-finned eel | Longfin eel | Shortfin eel | Speckled longfin eel | Anguilla reinhardtii | Anguilla australis
 - Tuna — Bluefin tuna | Tunny | Maguro | Tuna fish | Toro | Otoro | Atlantic bluefin | Southern bluefin tuna | Bluefin | Thunnus thynnus
@@ -41,17 +41,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oyster — Oysters | Mussel | Mussels | Clam | Clams | Scallop | Scallops | Cockle | Pipi | Pipis
 - Walrus — Walruses
 - Narwhal — Narwhals | Narwhale | Unicorn of the sea | Narwal | Monodon monoceros | Unicorn whale | Monodon
-- Manatee — Dugong | Sea cow
+- Sea cow — Manatee | Dugong
 - Sea anemone — Anemone | Anemones
 - Barracuda — Barracuda fish | Cuda | Great barracuda | Sea pike | Snook pike | Pickhandle barracuda | Striped seapike
-- Swordfish — Marlin | Sailfish | Broadbill | Marlin fish | Xiphias | Xiphias gladius
+- Swordfish — Broadbill | Xiphias | Xiphias gladius
+- Marlin — Marlin fish
+- Sailfish
 - Pufferfish — Blowfish | Toadfish | Puffer | Fugu | Globefish | Balloonfish | Oyster toadfish | Toado | Toadie | Blowie | Blowies | Common blowfish | Common toadfish | Smooth toadfish
-- Sardine — Sardines | Anchovy | Anchovies | Pilchard | Sardine fish | Pacific sardine | Iwashi | Mathi | Chaala | Oil sardine | Indian oil sardine | Anchovie | Anchovy fish | Northern anchovy | Boquerones | Nethili | Kozhuva | Australian anchovy | Engraulis australis | Australian pilchard
+- Sardine — Sardines | Pilchard | Sardine fish | Pacific sardine | Iwashi | Mathi | Chaala | Oil sardine | Indian oil sardine | Australian pilchard
+- Anchovy — Anchovies | Anchovie | Anchovy fish | Northern anchovy | Boquerones | Nethili | Kozhuva | Australian anchovy | Engraulis australis
 - Cod — Codfish | Atlantic cod | Saltfish | Bacalao | Bacalhau | Baccalà | Stockfish | Klippfisk | Clipfish | Lutefisk | Cabillaud | Morue | Tara
 - Snapper — Squire | Snapper fish | Pink snapper | Tamure | Pagrus auratus | Squire snapper
 - Barramundi — Barra | Asian sea bass | Bhetki | Bekti | Giant perch | Barramundi fish
 
-### Tier 3: known to fans (27)
+### Tier 3: known to fans (32)
 
 - Sea slug — Nudibranch | Sea hare
 - Sea cucumber — Sea cucumbers | Beche-de-mer
@@ -65,7 +68,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barnacle — Barnacles | Cirripede | Cirripedia
 - Anglerfish — Angler | Anglefish | Deep-sea anglerfish | Deep sea angler | Sea devil | Ceratioid | Fish with a light | Fish with a light on its head | Fish with the light | Fish with a lantern | Finding Nemo anglerfish | Lophiiformes
 - Sunfish — Ocean sunfish | Mola | Mola mola | Sunny
-- Flounder — Flatfish | Sole | Plaice | Halibut | Turbot | European plaice | Pleuronectes platessa | Common sole | Sole fish | Atlantic halibut | Pacific halibut | Halibut fish | European flounder | Platichthys flesus | Hirame | Karei | Greenback flounder | Small-toothed flounder | Smalltooth flounder
+- Flatfish — Flounder | Sole | Plaice | Halibut | Turbot | European plaice | Pleuronectes platessa | Common sole | Sole fish | Atlantic halibut | Pacific halibut | Halibut fish | European flounder | Platichthys flesus | Hirame | Karei | Greenback flounder | Small-toothed flounder | Smalltooth flounder
 - Mackerel — Herring | Atlantic mackerel | Saba | Mackerel fish | Kipper | Bloater | Atlantic herring | Silver darling | Herring fish | Sild | Red herring | Rollmop | Matjes | Buckling | Pacific herring | Nishin
 - Grouper — Groper | Grouper fish | Rock cod
 - Parrotfish — Blue parrotfish | Steephead parrotfish
@@ -74,14 +77,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blue-ringed octopus — Hapalochlaena | Hapalochlaena lunulata | Blue ring | Blue ringed | Blue ring octopus | Blue ringer
 - Whale shark — Rhincodon | Rhincodon typus | Rhincodontidae
 - Beluga — Beluga whale | Beluga Sturgeon | Huso | Great sturgeon | White Whale | Sea Canary | Belukha | Delphinapterus leucas | Hvaldimir | Belooga | Baby beluga | Delphinapterus
-- Minke whale — Fin whale | Right whale | Southern right whale | Grey whale | Bowhead | Gray Whale | Grey | Gray | Eschrichtius robustus | Minke | Common Minke Whale | Lesser rorqual | Little piked whale | Piked whale | Balaenoptera acutorostrata | Finback | Finback Whale | Fin | Razorback | Common rorqual | Herring whale | Balaenoptera physalus | Eubalaena | Bowhead Whale | Greenland Right Whale | Greenland whale | Arctic whale | Polar whale | Arctic right whale | Balaena mysticetus | Balaena | Eubalaena australis | Southern right
+- Minke whale — Minke | Common Minke Whale | Lesser rorqual | Little piked whale | Piked whale | Balaenoptera acutorostrata
+- Fin whale — Finback | Finback Whale | Fin | Razorback | Common rorqual | Herring whale | Balaenoptera physalus
+- Right whale — Southern right whale | Eubalaena | Eubalaena australis | Southern right
+- Grey whale — Gray Whale | Grey | Gray | Eschrichtius robustus
+- Bowhead — Bowhead Whale | Greenland Right Whale | Greenland whale | Arctic whale | Polar whale | Arctic right whale | Balaena mysticetus | Balaena
 - Abalone — Paua
-- Limpet — Limpets | Periwinkle | Whelk | Sea snail | Cowrie | Conch | Snailfish | Striped seasnail | Liparis | Liparid | Mariana snailfish | Hadal snailfish | Pseudoliparis | Bumpy snailfish | Dark snailfish | Sleek snailfish
+- Limpet — Limpets
+- Sea snail — Periwinkle | Whelk | Cowrie | Conch | Snailfish | Striped seasnail | Liparis | Liparid | Mariana snailfish | Hadal snailfish | Pseudoliparis | Bumpy snailfish | Dark snailfish | Sleek snailfish
 - Sea dragon — Leafy sea dragon | Weedy sea dragon
 - Flying fish
 - Moon jelly — Lion's mane jellyfish | Irukandji
 
-### Tier 4: obscure (373)
+### Tier 4: obscure (376)
 
 - Giant isopod — Giant deep-sea isopod | Bathynomus | Bathynomus giganteus | Bathynomus jamesi | Isopod | Giant slater | Giant woodlouse | Giant pill bug | Giant roly poly | Giant sea louse
 - Vampire squid — Vampyroteuthis | Vampire Squid from Hell | Vampyroteuthis infernalis | Vampyromorph
@@ -95,7 +103,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tube worm — Giant tube worm | Riftia | Riftia pachyptila
 - Mantis shrimp — Stomatopod | Stomatopoda | Thumb splitter | Prawn killer | Shako | Squilla | Squilla mantis | Mantis prawn
 - Horseshoe crab
-- Basking shark — Megamouth shark | Goblin shark | Greenland shark | Basking | Cetorhinus | Cetorhinus maximus | Gurry shark | Grey shark | Greenland sleeper | Somniosus microcephalus | Goblin | Mitsukurina | Megamouth | Megachasma | Cetorhinidae | Mitsukurina owstoni | Mitsukurinidae | Greenland | Megachasma pelagios
+- Basking shark — Basking | Cetorhinus | Cetorhinus maximus | Cetorhinidae
+- Megamouth shark — Megamouth | Megachasma | Megachasma pelagios
+- Goblin shark — Goblin | Mitsukurina | Mitsukurina owstoni | Mitsukurinidae
+- Greenland shark — Gurry shark | Grey shark | Greenland sleeper | Somniosus microcephalus | Greenland
 - Trout fish
 - Haddock — Finnan haddie | Haddock fish | Arbroath smokie | Smokie
 - Common carp — Carps | Carp fish | Ghost carp | Cyprinus carpio | European carp

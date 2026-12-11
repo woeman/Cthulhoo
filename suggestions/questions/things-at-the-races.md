@@ -6,7 +6,7 @@ Rules: Anything you would see, wear, eat or do at a day at the horse races, from
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (42 answers)
+## Accepted now (45 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,13 +23,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trophy — Cup | Gold cup | Melbourne Cup | Prize | Prize money
 - Starting gates — Starting gate | Barrier | Barriers | Starting stalls | Gates
 
-### Tier 2: common (24)
+### Tier 2: common (27)
 
 - Grandstand — Stands | Seats | Members | Members enclosure | Birdcage | Marquee | Marquees
 - Saddle — Saddles | Saddlecloth | Number cloth | Reins | Bridle | Bit | Stirrups | Whip | Blinkers
 - Silks — Jockey silks | Colours | Racing colours | Helmet | Skull cap
 - Trainer — Trainers | Strapper | Strappers | Owner | Owners | Stable hand
-- Mounting yard — Parade ring | Paddock | Stables | Stalls
+- Mounting yard — Parade ring | Paddock
+- Stables — Stalls
 - Race caller — Commentator | Caller | Commentary | Loudspeaker | PA
 - Big screen — Screens | Replay | Photo finish | Photo-finish camera
 - Champagne — Bubbles | Sparkling wine | Drinks | Beer | Picnic | Food | Hot chips | Sandwiches | Strawberries | Lunch
@@ -39,7 +40,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Odds — Favourite | Long shot | Roughie | Outsider | Each way | Trifecta | Quinella | Sweep | Sweepstakes | Office sweep
 - Celebrities — Celebs | Famous people | Royals | The Queen | The King
 - Heels — High heels | Shoes | Sandals | Flats | Sore feet
-- Sunglasses — Sunnies | Umbrella | Parasol | Sunscreen
+- Sunglasses — Sunnies
+- Umbrella — Parasol
+- Sunscreen
 - Clerk of the course — Stewards | Officials | Steward | Vet
 - Clock — Timer | Race time | Starter | Bell | Starter's flag
 - Lawn — Lawns | Picnic rug | Grass | Car park | Car park picnic | Picnic in the car park

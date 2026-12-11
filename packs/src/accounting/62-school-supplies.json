@@ -119,8 +119,13 @@
     "Felt tip pens",
     "Markers",
     "Marker",
-    "Felt pens",
-    "Highlighter",
+    "Felt pens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Highlighter",
+   "aliases": [
     "Highlighters"
    ],
    "tier": 2

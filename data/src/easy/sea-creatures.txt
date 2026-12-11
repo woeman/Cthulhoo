@@ -21,7 +21,7 @@ pool: fish, sharks, whales-dolphins, cephalopods, crustaceans, deep-sea-creature
 2 Prawn | Prawns | Shrimp | Shrimps
 2 Orca | Killer whale | Orcas
 2 Clownfish | Clown fish | Nemo | Anemonefish
-2 Stingray | Stingrays | Ray | Manta ray | Manta | Eagle ray
+2 Ray | Stingray | Stingrays | Manta ray | Manta | Eagle ray
 2 Seahorse | Sea horse | Seahorses
 2 Eel | Eels | Moray | Moray eel
 2 Tuna | Bluefin tuna
@@ -31,12 +31,15 @@ pool: fish, sharks, whales-dolphins, cephalopods, crustaceans, deep-sea-creature
 2 Oyster | Oysters | Mussel | Mussels | Clam | Clams | Scallop | Scallops | Cockle | Pipi | Pipis
 2 Walrus | Walruses
 2 Narwhal | Narwhals
-2 Manatee | Dugong | Sea cow
+2 Sea cow | Manatee | Dugong
 2 Sea anemone | Anemone | Anemones
 2 Barracuda
-2 Swordfish | Marlin | Sailfish
+2 Swordfish
+2 Marlin
+2 Sailfish
 2 Pufferfish | Puffer fish | Blowfish | Toadfish
-2 Sardine | Sardines | Anchovy | Anchovies | Pilchard
+2 Sardine | Sardines | Pilchard
+2 Anchovy | Anchovies
 2 Cod
 2 Snapper
 2 Barramundi | Barra
@@ -52,7 +55,7 @@ pool: fish, sharks, whales-dolphins, cephalopods, crustaceans, deep-sea-creature
 3 Barnacle | Barnacles
 3 Anglerfish | Angler fish | Angler
 3 Sunfish | Ocean sunfish | Mola
-3 Flounder | Flatfish | Sole | Plaice | Halibut | Turbot
+3 Flatfish | Flounder | Sole | Plaice | Halibut | Turbot
 3 Mackerel | Herring
 3 Grouper | Groper
 3 Parrotfish | Parrot fish
@@ -61,9 +64,14 @@ pool: fish, sharks, whales-dolphins, cephalopods, crustaceans, deep-sea-creature
 3 Blue-ringed octopus | Blue ringed octopus
 3 Whale shark
 3 Beluga | Beluga whale
-3 Minke whale | Fin whale | Right whale | Southern right whale | Grey whale | Bowhead
+3 Minke whale
+3 Fin whale
+3 Right whale | Southern right whale
+3 Grey whale
+3 Bowhead
 3 Abalone | Paua
-3 Limpet | Limpets | Periwinkle | Whelk | Sea snail | Cowrie | Conch
+3 Limpet | Limpets
+3 Sea snail | Periwinkle | Whelk | Cowrie | Conch
 3 Sea dragon | Leafy sea dragon | Weedy sea dragon
 3 Flying fish
 3 Moon jelly | Lion's mane jellyfish | Irukandji
@@ -79,7 +87,10 @@ pool: fish, sharks, whales-dolphins, cephalopods, crustaceans, deep-sea-creature
 4 Tube worm | Tubeworm | Giant tube worm
 4 Mantis shrimp
 4 Horseshoe crab
-4 Basking shark | Megamouth shark | Goblin shark | Greenland shark
+4 Basking shark
+4 Megamouth shark
+4 Goblin shark
+4 Greenland shark
 5 Immortal jellyfish | Turritopsis :: A tiny jellyfish that can turn itself young again when hurt or starving, and begin its life over.
 6 Yeti crab :: A pale, hairy crab first found in 2005 at deep-sea vents. It grows bacteria on its bristly arms, and eats them.
 x Kraken | Mermaid | Leviathan | Loch Ness Monster | Nessie | Cthulhu | Sea serpent :: A creature of story. The deep wants one that is real, or at least proven.

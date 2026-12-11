@@ -27,12 +27,18 @@
    "aliases": [
     "Master",
     "Mastercard Debit",
-    "Maestro",
-    "Cirrus",
     "Mastercard World",
     "World Elite Mastercard",
     "Mastercharge"
    ],
+   "tier": 1
+  },
+  {
+   "answer": "Maestro",
+   "tier": 1
+  },
+  {
+   "answer": "Cirrus",
    "tier": 1
   },
   {
@@ -120,11 +126,14 @@
    "answer": "EFTPOS",
    "aliases": [
     "Eftpos Australia",
-    "Interac",
     "Debit card",
     "EFTPOS card",
     "Savings card"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Interac",
    "tier": 2
   },
   {
@@ -498,9 +507,9 @@
    "tier": 3
   },
   {
-   "answer": "Bitcoin",
+   "answer": "Crypto",
    "aliases": [
-    "Crypto",
+    "Bitcoin",
     "Crypto.com card",
     "Coinbase Card",
     "Binance Card",

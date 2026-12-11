@@ -162,7 +162,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bike — Bicycle | Bicycles | Bikes | Push bike | Pushy | Cycle | Bycicle | Bicycel
 - MAMIL — Middle-aged man in Lycra
 - Strava — Segment | KOM segment
-- Turbo trainer — Turbo | Indoor trainer | Rollers | Zwift | Smart trainer
+- Indoor trainer — Turbo trainer | Turbo | Rollers | Zwift | Smart trainer
 - Hill repeats — Intervals
 - Brevet — Audax | Randonneur | Randonnée
 - Century — Century ride

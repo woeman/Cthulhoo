@@ -19,7 +19,10 @@ rules: Anything you would see, hear, eat, wear or do at a tennis match, on court
 2 Towel | Towels | Sweatband | Sweatbands | Headband | Wristband | Wristbands
 2 Water bottle | Drinks | Sports drink | Water | Bananas | Banana | Energy gel
 2 Players' chairs | Players chairs | Benches | Umbrella | Ice towel | Ice vest
-2 Visor | Cap | Hat | Hats | Sunglasses | Sunnies | Sunscreen
+2 Visor
+2 Cap | Hat | Hats
+2 Sunglasses | Sunnies
+2 Sunscreen
 2 Tennis shoes | Sneakers | Shoes | Socks
 2 Tennis whites | Whites | Tennis skirt | Tennis dress | Shorts | Polo shirt | Outfits
 2 Trophy | Trophies | Cup | Plate | Prize money | Cheque | Presentation
@@ -37,7 +40,14 @@ rules: Anything you would see, hear, eat, wear or do at a tennis match, on court
 2 Autographs | Autograph | Giant tennis balls | Signed balls | Signing
 2 Stands | Seats | Grandstand | Royal box | Tickets
 3 String | Strings | Restringing | Grip | Overgrip | Vibration dampener | Dampener
-3 Forehand | Backhand | Volley | Smash | Lob | Drop shot | Slice | Rally
+3 Forehand
+3 Backhand
+3 Volley
+3 Smash
+3 Lob
+3 Drop shot
+3 Slice
+3 Rally
 3 Mexican wave | Wave
 3 Statue | Statues | Champions walk
 3 Net cord | Net sensor | Let sensor

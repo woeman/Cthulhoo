@@ -6,7 +6,7 @@ Rules: Any object, vehicle, sports gear or part that is commonly made from carbo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (42 answers)
+## Accepted now (48 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,15 +21,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drone — Drones | Quadcopter | Drone frame
 - Helmet — Helmets | Bike helmet | Motorcycle helmet | Racing helmet
 
-### Tier 2: common (25)
+### Tier 2: common (31)
 
 - Hockey stick — Hockey sticks | Ice hockey stick | Lacrosse stick
 - Kayak — Canoe | Paddle | Kayak paddle | Rowing boat | Rowing shell | Scull | Oars | Oar
-- Surfboard — Surfboards | Snowboard | Skis | Ski | Skateboard | Wakeboard
+- Surfboard — Surfboards
+- Snowboard
+- Skis — Ski
+- Skateboard
+- Wakeboard
 - Yacht — Racing yacht | Mast | Yacht mast | Hull | America's Cup yacht | Catamaran
 - Prosthetic leg — Prosthetic | Prosthetics | Running blade | Blade runner | Prosthetic blade | Artificial leg
 - Wheelchair — Racing wheelchair | Sports wheelchair
-- Tripod — Camera tripod | Selfie stick | Monopod
+- Tripod — Camera tripod
+- Selfie stick
+- Monopod
 - Rocket — Rockets | Space rocket | Rocket Lab | Electron rocket
 - Satellite — Satellites | Space telescope | Space probe
 - Wind turbine blade — Wind turbine | Turbine blade | Wind turbine blades

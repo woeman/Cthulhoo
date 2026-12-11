@@ -20,9 +20,17 @@ rules: Any object or target people hit, or anything from a common saying like hi
 2 The shops | Shops | The mall | The beach | The waves | The surf | The slopes | The town
 2 Home run | A home run | Six | A six | Boundary | A four | Four
 2 Wall | A wall | Brick wall
-2 Pothole | Speed bump | A bump | Bump | Kerb | Curb | Rock
+2 Pothole | Bump
+2 Speed bump | A bump
+2 Kerb | Curb
+2 Rock
 2 Tree | A tree | Branch | Post | Pole | Lamp post | Goalpost | Goal post | Crossbar | The crossbar | Upright
-2 Gong | Bell | Bells | Cymbal | Cymbals | Triangle | Xylophone | Tambourine
+2 Gong
+2 Bell | Bells
+2 Cymbal | Cymbals
+2 Triangle
+2 Xylophone
+2 Tambourine
 2 Keys | Keyboard | Piano keys | Typewriter | Key
 2 Ground | The ground | The floor | Floor | The deck | Deck | Dirt
 2 Water | The water | The pool | Splash

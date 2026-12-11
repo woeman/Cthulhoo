@@ -6,14 +6,15 @@ Rules: Anything people eat, make, do, see or celebrate at Easter, including the 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (41 answers)
+## Accepted now (42 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (11)
 
 - Easter eggs — Easter egg | Chocolate eggs | Chocolate egg | Eggs | Egg | Easter eggz | Ester eggs | Chocklate eggs
-- Easter Bunny — Bunny | Easter rabbit | Rabbit | Rabbits | Bunnies | Ester bunny | Easter bilby | Bilby
+- Easter Bunny — Bunny | Easter rabbit | Rabbit | Rabbits | Bunnies | Ester bunny
+- Easter bilby — Bilby
 - Egg hunt — Easter egg hunt | Hunting for eggs | Egg hunting | Easter hunt
 - Hot cross buns — Hot cross bun | Hot X buns | Hot cross bunz | Buns
 - Chocolate — Chocolates | Choc | Chockie | Chocky | Chocolate bunny | Lindt bunny | Chocolate rabbit
@@ -43,7 +44,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Carrots — Carrot | Carrots for the bunny
 - Simnel cake — Easter bread | Easter cake | Hot cross loaf | Easter biscuits
 - Easter crafts — Crafts | Bunny masks | Paper chicks | Egg cartons
-- Camping — Easter camping | Road trip | Going away
+- Camping — Easter camping | Road trip | Going away | Camp
 - Easter parade — Parade
 - Grass — Easter grass | Nest | Easter nest
 - Ribbon — Ribbons | Bows | Wrapping | Foil

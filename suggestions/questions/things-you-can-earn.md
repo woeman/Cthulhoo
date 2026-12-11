@@ -6,7 +6,7 @@ Rules: Anything you can earn or win through effort or good behaviour, apart from
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (57 answers)
+## Accepted now (58 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - A holiday — Break | Day off | Rest | Time off | Your weekend
 - Free time — Screen time | Extra screen time | Playtime | Golden time | Fun time | Free choice
 
-### Tier 2: common (30)
+### Tier 2: common (31)
 
 - A certificate — Award | Awards | Certificates | Merit award | Merit certificate | Principal's award
 - A degree — Diploma | Qualification | Qualifications | Masters | PhD | Doctorate
@@ -38,7 +38,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Friends — Friendship | Loyalty | Love | Affection | Gratitude | Thanks | Goodwill
 - A licence — License | Driver's licence | P plates | Pen licence | Permit
 - A captaincy — Captain | Prefect | School captain | Vice captain | Leadership role
-- A rest day — Long service leave | Annual leave | Leave | Sick leave | Days in lieu | Flex time | Flexi day
+- Leave — A rest day | Long service leave | Annual leave | Sick leave | Days in lieu | Flex time | Flexi day
 - Air miles — Frequent flyer miles | Miles | Status | Gold status | Lounge access
 - Coins — Gems | Tokens | Credits | V-Bucks | Robux | Lives | Extra lives | Unlocks | Skins
 - Achievements — Trophies | Unlockables | High score | Rank | Ranking | Rating
@@ -46,7 +46,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - A title — Belt title | Championship | Champion | Crown | Premiership | Flag
 - Your stripes — Stripes | Rank badge | Rank stripes
 - A second chance — Chance | Opportunity | Shot | Another go
-- A nickname — Name | Title of honour | Knighthood | Honour | Honours
+- A nickname — Name
+- Title of honour — Knighthood | Honour | Honours
 - Dessert — Pudding | Ice cream | Lollies | Chocolate | Pizza night
 - A gold coin — Pocket money
 - Your keep — Keep | Room and board | Board

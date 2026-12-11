@@ -306,10 +306,15 @@
    "answer": "Childcare",
    "aliases": [
     "Day care",
-    "Nanny",
-    "Babysitter",
     "Family day care",
     "Creche"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nanny",
+   "aliases": [
+    "Babysitter"
    ],
    "tier": 2
   },
@@ -579,14 +584,23 @@
    "tier": 3
   },
   {
-   "answer": "Nail clippers",
+   "answer": "Grooming kit",
    "aliases": [
-    "Baby nail scissors",
-    "Nail file",
-    "Hairbrush",
-    "Comb",
-    "Grooming kit"
+    "Nail clippers",
+    "Baby nail scissors"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Nail file",
+   "tier": 3
+  },
+  {
+   "answer": "Hairbrush",
+   "tier": 3
+  },
+  {
+   "answer": "Comb",
    "tier": 3
   },
   {

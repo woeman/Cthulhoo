@@ -6,7 +6,7 @@ Rules: Any object, instrument or food with strings, cords or laces as a main par
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (181 answers)
+## Accepted now (184 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cello — Cellos | Chello | Violincello | Violoncello
 - Balloon — Balloons | Helium balloon
 
-### Tier 2: common (68)
+### Tier 2: common (70)
 
 - Ukulele — Ukelele | Uke | Ukulale
 - Banjo — Banjos
@@ -37,7 +37,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Zither — Zithers
 - Bow and arrow — Bow | Bows | Archery bow | Longbow | Crossbow
 - Badminton racquet — Badminton racket | Squash racquet | Squash racket
-- Hoodie — Hoodies | Drawstring | Drawstrings | Trackpants | Trackies | Board shorts | Boardies
+- Hoodie — Hoodies | Drawstring | Drawstrings
+- Trackpants — Trackies
+- Board shorts — Boardies
 - Tea bag — Tea bags
 - Drawstring bag — Library bag | Swimming bag | Gym bag | Drawstring backpack
 - Apron — Aprons
@@ -95,7 +97,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Christmas lights — Fairy lights | String lights
 - Loom — Weaving loom | Loom bands
 
-### Tier 3: known to fans (78)
+### Tier 3: known to fans (79)
 
 - Koto
 - Shamisen
@@ -137,7 +139,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sling — David's sling
 - Bolas
 - Spinning wheel — Distaff
-- Trebuchet — Ballista
+- Trebuchet
+- Ballista
 - Butterfly net — Landing net | Scoop net
 - Craypot — Crab pot | Drop net | Prawn net | Yabby net
 - Cast net — Seine net | Trawl net | Gill net

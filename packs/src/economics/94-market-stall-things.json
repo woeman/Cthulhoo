@@ -197,10 +197,21 @@
    "aliases": [
     "Donuts",
     "Hot jam donuts",
-    "Jam doughnuts",
-    "Churros",
-    "Crepes",
-    "Pancakes",
+    "Jam doughnuts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Churros",
+   "tier": 2
+  },
+  {
+   "answer": "Crepes",
+   "tier": 2
+  },
+  {
+   "answer": "Pancakes",
+   "aliases": [
     "Poffertjes"
    ],
    "tier": 2

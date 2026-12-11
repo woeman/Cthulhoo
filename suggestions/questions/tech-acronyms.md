@@ -6,7 +6,7 @@ Rules: Any common abbreviation from computers, phones, the internet or electroni
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (110 answers)
+## Accepted now (116 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -27,7 +27,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - SMS — Short Message Service
 - WWW — World Wide Web | The Web
 
-### Tier 2: common (42)
+### Tier 2: common (46)
 
 - URL — Uniform Resource Locator
 - HTML — Hypertext Markup Language
@@ -60,7 +60,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - FAQ — Frequently Asked Questions
 - DM — Direct Message | DMs
 - CC — BCC | Carbon Copy | Blind Carbon Copy
-- Ctrl — Control key | Alt | Esc | Escape | Del | Tab
+- Ctrl — Control key
+- Alt
+- Esc — Escape
+- Del
+- Tab
 - OLED — Organic Light Emitting Diode
 - 5G — 4G | 3G | 2G | LTE
 - GB — Gigabyte | MB | Megabyte | KB | Kilobyte | TB | Terabyte
@@ -72,7 +76,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - SD card — SD | Secure Digital | microSD
 - LOL — OMG | BRB | IDK | TBH | BTW
 
-### Tier 3: known to fans (53)
+### Tier 3: known to fans (55)
 
 - API — Application Programming Interface
 - CSS — Cascading Style Sheets
@@ -106,10 +110,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - ML — Machine Learning
 - OCR — Optical Character Recognition
 - RGB — Red Green Blue | CMYK
-- DPI — Dots per inch | PPI | Pixels per inch
+- DPI — Dots per inch
+- PPI — Pixels per inch
 - FPS — Frames per second
 - Hz — Hertz | GHz | Gigahertz | MHz
-- AC — DC | Alternating current | Direct current
+- AC — Alternating current
+- DC — Direct current
 - UPS — Uninterruptible Power Supply
 - NAS — Network Attached Storage
 - 2FA — Two-factor authentication | MFA | Multi-factor authentication

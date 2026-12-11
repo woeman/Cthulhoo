@@ -6,7 +6,7 @@ Rules: Any appliance, utensil, piece of cookware, fitting or food you would find
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2616 answers)
+## Accepted now (2622 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toaster — Sandwich press | Jaffle iron | Toastie maker
 - Frying pan — Pan | Skillet | Fry pan | Wok
 
-### Tier 2: common (32)
+### Tier 2: common (38)
 
 - Saucepan — Pot | Pots | Pots and pans | Stockpot | Casserole dish | Dutch oven
 - Cup — Cups | Mug | Mugs | Teacup | Glass | Glasses | Tumbler
@@ -53,7 +53,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oven mitt — Oven gloves | Pot holder
 - Apron
 - Tupperware — Container | Lunchbox | Glad wrap | Cling film | Foil | Tin foil | Aluminium foil | Baking paper
-- Rice cooker — Slow cooker | Pressure cooker | Air fryer | Deep fryer | Bread maker | Waffle maker
+- Rice cooker
+- Slow cooker
+- Pressure cooker
+- Air fryer
+- Deep fryer
+- Bread maker
+- Waffle maker
 - Salt and pepper — Salt shaker | Pepper grinder | Pepper mill
 - Kitchen table — Table | Chairs | Stool | Bar stool
 - Dish rack — Dish drainer | Drying rack

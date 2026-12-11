@@ -6,7 +6,7 @@ Rules: Any meal or food normally eaten with a knife and fork at the table, by it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (84 answers)
+## Accepted now (106 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fish — Grilled fish | Fish fillet | Salmon | Salmon fillet | Grilled salmon | Barramundi | Fish and chips | Fried fish | Battered fish | Baked fish
 - Pie — Meat pie | Pies | Chicken pie | Steak pie | Pot pie | Cottage pie | Shepherd's pie | Pi
 
-### Tier 2: common (33)
+### Tier 2: common (36)
 
 - Spaghetti — Spag bol | Spaghetti bolognese | Spag bog | Spagetti | Spaghetti bolognaise | Pasta | Bolognese | Spaghetti and meatballs | Penne | Fettuccine | Carbonara | Ravioli | Tortellini
 - Waffles — Waffle | Wafflez
@@ -52,14 +52,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ribs — Pork ribs | Spare ribs | Beef ribs | BBQ ribs | Barbecue ribs | Short ribs
 - Liver — Liver and onions | Kidneys | Steak and kidney pie | Lamb's fry | Offal
 - Calamari — Squid | Octopus | Salt and pepper squid
-- Ravioli bake — Pasta bake | Mac and cheese | Macaroni cheese | Macaroni and cheese | Cannelloni | Gnocchi
+- Ravioli bake — Pasta bake
+- Mac and cheese — Macaroni cheese | Macaroni and cheese
+- Cannelloni
+- Gnocchi
 - Yorkshire pudding — Yorkshire puddings | Toad in the hole
 - Tart — Tarts | Apple tart | Lemon tart | Tarte tatin | Fruit flan | Flan
 - Apple pie — Cherry pie | Pumpkin pie | Pecan pie | Lemon meringue pie | Key lime pie
 - Strudel — Apple strudel | Streudel
 - Sticky date pudding — Sticky toffee pudding | Christmas pudding | Bread and butter pudding | Steamed pudding | Self-saucing pudding | Pudding
 
-### Tier 3: known to fans (33)
+### Tier 3: known to fans (52)
 
 - Steak and chips — Steak frites | Steak and eggs | Surf and turf | Reef and beef
 - Pork knuckle — Schweinshaxe | Pork hock
@@ -71,20 +74,39 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trout — Snapper | Flathead | Whiting | Flounder | Sole | John Dory | Cod | Tuna steak | Swordfish
 - Lobster — Crayfish | Lobster thermidor | Crab | Mud crab | Crab legs | Bugs | Moreton Bay bugs | Balmain bugs | Prawns | Scampi | Garlic prawns
 - Venison — Kangaroo | Kangaroo steak | Roo steak | Emu | Crocodile | Rabbit | Goat
-- Quail — Spatchcock | Pheasant | Poussin | Goose | Roast goose
+- Quail
+- Spatchcock — Poussin
+- Pheasant
+- Goose — Roast goose
 - Haggis — Black pudding | White pudding | Bubble and squeak | Corned beef hash | Hash
-- Stuffed capsicum — Stuffed peppers | Stuffed zucchini | Cabbage rolls | Stuffed tomatoes | Dolmades
+- Stuffed capsicum — Stuffed peppers
+- Stuffed zucchini
+- Cabbage rolls
+- Stuffed tomatoes
+- Dolmades
 - Eggplant parmigiana — Eggplant parmi | Parmigiana di melanzane | Eggplant parma | Aubergine parmigiana
 - Nut roast — Lentil loaf | Veggie burger | Tofu | Tofu steak | Cauliflower steak | Vegie bake | Vegetable bake | Ratatouille
-- Polenta — Couscous | Quinoa | Quinoa salad | Grain bowl | Buddha bowl
+- Polenta
+- Couscous
+- Quinoa — Quinoa salad | Grain bowl | Buddha bowl
 - Croque monsieur — Croque madame | Welsh rarebit | Rarebit
-- Eggs Florentine — Eggs royale | Shakshuka | Huevos rancheros | Smashed avo | Avocado toast
+- Eggs Florentine
+- Eggs royale
+- Shakshuka
+- Huevos rancheros
+- Smashed avo — Avocado toast
 - Crepe suzette — Crêpes Suzette | Galette | Galettes | Blini | Blinis
 - Dutch baby — Dutch pancake | Poffertjes | Pikelet stack
 - Trifle — Tiramisu
 - Pithivier — Vol-au-vent | Cornish pasty | Pasty | Pastie
 - Empanada — Empanadas
-- Bratwurst — Kransky | Frankfurt | Chorizo | Weisswurst | Boerewors | Cumberland sausage
+- Bratwurst
+- Kransky
+- Frankfurt
+- Chorizo
+- Weisswurst
+- Boerewors
+- Cumberland sausage
 - Meat and three veg — Meat and veg
 - Bacon — Bacon rashers | Hash browns | Hash brown | Mushrooms | Grilled tomato
 - Frittata slice — Zucchini slice | Impossible pie

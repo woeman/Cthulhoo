@@ -6,7 +6,7 @@ Rules: Any character type, creature, object, place or magic you would meet in fa
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (81 answers)
+## Accepted now (95 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Giant — Giants | Ogre | Ogres | Troll | Trolls
 - Once upon a time — Happily ever after | The end | Happy ending
 
-### Tier 2: common (50)
+### Tier 2: common (63)
 
 - Glass slipper — Glass slippers | Slipper | Shoe | Glass shoe
 - Pumpkin — Pumpkin carriage | Carriage | Coach | Golden carriage
@@ -55,7 +55,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treasure — Gold coins | Jewels | Gems | Riches | Chest
 - Pea — The princess and the pea | Mattresses | Mattress
 - Ball — Royal ball | Dance | Midnight | Clock striking midnight
-- Cinderella — Snow White | Sleeping Beauty | Rapunzel | Belle | Ariel | Aurora | Hansel | Gretel | Hansel and Gretel | Jack | Rumpelstiltskin | Pinocchio | Peter Pan | Tinker Bell | Thumbelina | Little Red Riding Hood
+- Cinderella
+- Snow White
+- Sleeping Beauty — Aurora
+- Rapunzel
+- Belle
+- Ariel
+- Hansel and Gretel — Hansel | Gretel
+- Jack
+- Rumpelstiltskin
+- Pinocchio
+- Peter Pan
+- Tinker Bell
+- Thumbelina
+- Little Red Riding Hood
 - Genie — Magic lamp | Lamp | Three wishes | Wish | Wishes | Flying carpet | Magic carpet
 - Wishing well — Well | Wishing star | Shooting star
 - Talking tree — Trees | Magic tree | Thorns | Briars | Rose | Enchanted rose | Roses
@@ -77,7 +90,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sleep — Hundred years | Asleep for 100 years | Spell of sleep | Sleeping spell
 - Hood — Cloak | Cape | Gown | Ball gown | Dress | Rags
 
-### Tier 3: known to fans (19)
+### Tier 3: known to fans (20)
 
 - Hag — Crone | Old woman | Old lady | Old man | Beggar | Peddler | Pedlar
 - Changeling — Changelings
@@ -88,7 +101,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Golden ball — Golden key | Key | Keys | Locked door
 - Spinning straw — Name guessing | Guess my name
 - Thirteenth fairy — Bad fairy | Evil fairy | Maleficent
-- Wishbone — Fish | Magic fish | Golden fish | Flounder
+- Wishbone
+- Magic fish — Fish | Golden fish | Flounder
 - Bluebeard — Forbidden room | Forbidden door
 - Baba Yaga — Chicken leg house | House on chicken legs | Hut on chicken legs
 - Firebird — Phoenix | Golden bird | Nightingale

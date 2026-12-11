@@ -78,9 +78,14 @@
     "Cereal bar",
     "Musli bar",
     "Mueslie bar",
-    "Uncle Tobys bar",
-    "Roll-up",
-    "Fruit roll-up"
+    "Uncle Tobys bar"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Fruit roll-up",
+   "aliases": [
+    "Roll-up"
    ],
    "tier": 1
   },
@@ -175,25 +180,54 @@
    "answer": "Pear",
    "aliases": [
     "Pears",
-    "Kiwi fruit",
-    "Kiwi",
-    "Peach",
-    "Plum",
-    "Apricot",
-    "Nectarine"
+    "Kiwifruit"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Kiwi",
+   "tier": 2
+  },
+  {
+   "answer": "Peach",
+   "tier": 2
+  },
+  {
+   "answer": "Plum",
+   "tier": 2
+  },
+  {
+   "answer": "Apricot",
+   "tier": 2
+  },
+  {
+   "answer": "Nectarine",
    "tier": 2
   },
   {
    "answer": "Watermelon",
    "aliases": [
-    "Rockmelon",
-    "Melon",
-    "Honeydew",
-    "Cantaloupe",
-    "Pineapple",
-    "Mango"
+    "Melon"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Rockmelon",
+   "aliases": [
+    "Cantaloupe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Honeydew",
+   "tier": 2
+  },
+  {
+   "answer": "Pineapple",
+   "tier": 2
+  },
+  {
+   "answer": "Mango",
    "tier": 2
   },
   {
@@ -407,8 +441,13 @@
    "answer": "Pikelets",
    "aliases": [
     "Pikelet",
-    "Pancakes",
-    "Crumpets",
+    "Pancakes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crumpets",
+   "aliases": [
     "Crumpet"
    ],
    "tier": 2

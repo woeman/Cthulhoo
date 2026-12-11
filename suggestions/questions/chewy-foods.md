@@ -6,7 +6,7 @@ Rules: Any food or lolly that is chewy to eat, from gummy lollies and toffee to 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (91 answers)
+## Accepted now (100 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bagel — Bagels | Baigel
 - Marshmallow — Marshmallows | Marshmellow | Mallow
 
-### Tier 2: common (49)
+### Tier 2: common (58)
 
 - Mochi — Daifuku | Mochi ice cream
 - Squid — Calamari | Octopus | Calamari rings
@@ -40,8 +40,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jelly — Jello | Gelatin | Gelatine
 - Chewy lollies — Chews | Fruit chews | Chewy sweets
 - Tootsie Roll — Tootsie Rolls
-- Hubba Bubba — Juicy Fruit | Wrigley's | Extra gum | Extra
-- Mars bar — Mars | Snickers | Milky Way | Caramello | Caramello Koala | Moro
+- Hubba Bubba — Wrigley's
+- Juicy Fruit
+- Extra gum — Extra
+- Mars bar — Mars
+- Snickers
+- Milky Way
+- Caramello — Caramello Koala
+- Moro
 - Anzac biscuits — Anzac biscuit | Anzac bikkies | Chewy Anzacs
 - Brownies — Brownie | Chewy brownie | Blondies | Blondie
 - Cookies — Chewy cookies | Choc chip cookie | Chocolate chip cookie
@@ -54,8 +60,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Croissant — Croissants
 - Crumpet — Crumpets
 - English muffin — Muffin | Muffins
-- Naan — Naan bread | Turkish bread | Pita | Pitta | Flatbread | Roti
-- Ciabatta — Focaccia | Baguette | French stick | Pide
+- Flatbread — Naan | Naan bread | Turkish bread | Pita | Pitta | Roti
+- Ciabatta
+- Focaccia
+- Baguette — French stick
+- Pide
 - Beef brisket — Brisket | Short ribs | Ribs | Spare ribs | Pork ribs
 - Chicken gizzards — Gizzards | Gizzard
 - Tripe

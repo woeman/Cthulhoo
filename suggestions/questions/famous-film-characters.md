@@ -6,7 +6,7 @@ Rules: Any well-known character from a live-action movie, by name. Characters wh
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (202 answers)
+## Accepted now (203 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -104,7 +104,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mrs Trunchbull — Miss Trunchbull | Agatha Trunchbull | The Trunchbull
 - Matilda — Matilda Wormwood
 
-### Tier 3: known to fans (113)
+### Tier 3: known to fans (114)
 
 - Loki
 - Black Widow — Natasha Romanoff
@@ -126,7 +126,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dracula — Count Dracula
 - Frankenstein's monster — Frankenstein
 - The Dude — Jeffrey Lebowski
-- Vito Corleone — Don Corleone | Michael Corleone | The Godfather
+- Vito Corleone — Don Corleone | The Godfather
+- Michael Corleone
 - Tyler Durden
 - Travis Bickle
 - Rick Blaine

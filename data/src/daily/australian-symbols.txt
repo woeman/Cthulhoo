@@ -22,7 +22,9 @@ rules: Any national symbol, emblem, icon or colour that stands for Australia, of
 2 Sydney Harbour Bridge | Harbour Bridge | Coathanger | The Coathanger | Sydney Harbor Bridge
 2 Uluru | Ayers Rock | Ularu | Uluru rock
 2 Vegemite | Vegimite | Vegemite toast
-2 Akubra | Akubra hat | Slouch hat | Bush hat | Cork hat | Hat with corks
+2 Akubra | Akubra hat | Bush hat
+2 Slouch hat
+2 Cork hat | Hat with corks
 2 Boxing kangaroo | Boxing roo | The Boxing Kangaroo
 2 Great Barrier Reef | Barrier Reef | The Reef | GBR | Great Barrier Reaf
 2 Gum tree | Gum trees | Eucalyptus | Eucalypt | Eucalypts | Gum leaf | Gumtree
@@ -33,13 +35,19 @@ rules: Any national symbol, emblem, icon or colour that stands for Australia, of
 2 Didgeridoo | Didgeridoos | Didjeridu | Yidaki | Didgeridu
 2 Australian dollar | Aussie dollar | Dollar | AUD | Pineapple | Fifty dollar note | Polymer notes | Plastic money
 2 Map of Australia | Australia map | Map outline | Outline of Australia
-2 Anzac | Anzacs | Digger | Diggers | Anzac Day | Rising Sun badge | Rising Sun | Poppy | Red poppy | Rosemary
+2 Anzac | Anzacs | Digger | Diggers | Anzac Day
+2 Poppy | Red poppy
+2 Rosemary
+2 Rising Sun badge | Rising Sun
 2 Swagman | Swaggie | Jolly swagman
 2 Ute | Holden | Holden ute | Holden Commodore | Commodore
 2 Meat pie | Pie | Pie and sauce | Mince pie
 2 Pavlova | Pav | Lamington | Lamingtons | Anzac biscuits | Anzac biscuit | Tim Tam | Tim Tams
 2 Thongs | Thong | Ugg boots | Uggs | Driza-Bone | Drizabone | RM Williams | Blundstones | Blunnies
-2 Bondi Beach | Bondi | Surf lifesaver | Lifesavers | Red and yellow flags | Budgie smugglers | Speedos
+2 Bondi Beach | Bondi
+2 Surf lifesaver | Lifesavers
+2 Budgie smugglers | Speedos
+2 Red and yellow flags
 2 Hills Hoist | Hills hoist | Rotary clothesline | Clothes hoist
 2 Barbecue | BBQ | Barbie | Snag | Sausage sizzle | Democracy sausage
 2 Union Jack | Union flag
@@ -47,7 +55,13 @@ rules: Any national symbol, emblem, icon or colour that stands for Australia, of
 2 Big Things | Big Banana | Big Pineapple | Big Prawn | Big Merino | Big Lobster | Big Things of Australia
 2 Cricket | Baggy green | Baggy Green cap | The Ashes | Ashes urn
 2 AFL | Footy | Aussie rules | Australian rules football | Sherrin
-2 Wallabies | Kangaroos rugby league team | Socceroos | Matildas | Boomers | Opals team | Diamonds
+2 Wallabies
+2 Kangaroos rugby league team
+2 Socceroos
+2 Matildas
+2 Boomers
+2 Opals team
+2 Diamonds
 2 Melbourne Cup | The Cup | Race that stops a nation
 3 Wattle Day | National Wattle Day
 3 Federation | Federation 1901 | Commonwealth of Australia | Australian Constitution | Constitution
@@ -59,20 +73,35 @@ rules: Any national symbol, emblem, icon or colour that stands for Australia, of
 3 Ned Kelly | Ned Kelly helmet | Bushranger | Ned Kelly armour
 3 Swag | Billy | Billycan | Billy can | Damper | Camp oven
 3 Kombi | Caravan | Road train | Roo bar | Bull bar
-3 Waratah | Sturt's desert pea | Kangaroo paw | Cooktown orchid | Golden wattle blossom
+3 Waratah
+3 Sturt's desert pea
+3 Kangaroo paw
+3 Cooktown orchid
+3 Golden wattle blossom
 3 Twelve Apostles | Bungle Bungles | Kakadu | Kata Tjuta | Olgas | Daintree | Blue Mountains | Three Sisters
 3 Lyrebird | Lyrebird ten cent coin | Echidna five cent coin | Platypus twenty cent coin
-3 Fair dinkum | G'day | G'day mate | Mate | No worries | She'll be right | Crikey
+3 Fair dinkum
+3 G'day | G'day mate
+3 Mate
+3 No worries
+3 She'll be right
+3 Crikey
 3 Lucky Country | The Lucky Country | Land Down Under | Down Under | Oz | Straya | Aus
 3 Wallaby | Wallabies animal | Wallaroo | Pademelon
-3 Corrugated iron | Tin roof | Queenslander | Queenslander house | Verandah | Veranda
+3 Corrugated iron | Tin roof
+3 Queenslander | Queenslander house
+3 Verandah | Veranda
 3 Royal Flying Doctor Service | Flying Doctor | RFDS | School of the Air
 3 Holden lion | Qantas kangaroo | Flying kangaroo | Spirit of Australia
 3 Esky | Stubby holder | Stubbie holder | Stubby cooler | Akubra and stockwhip | Stockwhip | Stock whip
-3 Dreamtime | Dreaming | Rainbow Serpent | Dot painting | Dot paintings | Aboriginal art
+3 Dreamtime | Dreaming
+3 Rainbow Serpent
+3 Aboriginal art | Dot painting | Dot paintings
 3 Sydney New Year's Eve fireworks | New Year's Eve fireworks | NYE fireworks
 3 Shearer | Shearers | Merino | Merino sheep | Riding on the sheep's back | Golden fleece
-3 Drover | Jackaroo | Jillaroo | Stockman | Swagmen | Squatter
+3 Drover | Jackaroo | Jillaroo | Stockman
+3 Swagmen
+3 Squatter
 3 Bush | The bush | Outback | The outback | Never Never | Back of Bourke
 6 Australian Coat of Arms motto scroll | Motto scroll | Scroll reading Australia :: The 1912 coat of arms carries a scroll that simply says "Australia" rather than a Latin motto, below the shield of state badges.
 x America | Bald eagle | Maple leaf | Kiwi | Silver fern | Lion :: That one belongs to another country (or New Zealand), not Australia.

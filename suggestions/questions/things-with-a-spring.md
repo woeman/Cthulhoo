@@ -6,7 +6,7 @@ Rules: Any object or machine that works using a spring (coil, leaf, torsion or c
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (78 answers)
+## Accepted now (82 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car — Car suspension | Suspension | Shock absorber | Shock absorbers | Shocks | Coil springs | Leaf springs
 - Jack-in-the-box — Jack in a box
 
-### Tier 2: common (52)
+### Tier 2: common (56)
 
 - Toaster — Pop-up toaster
 - Clock — Wind-up clock | Grandfather clock | Alarm clock | Cuckoo clock
@@ -39,12 +39,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Retractable tape measure — Tape measure | Measuring tape
 - Retractable lead — Retractable leash | Retractable dog lead
 - Hole punch — Paper punch
-- Bulldog clip — Binder clip | Bag clip | Chip clip | Hair clip | Claw clip | Bobby pin
+- Bulldog clip — Binder clip
+- Bag clip — Chip clip
+- Hair clip — Claw clip | Bobby pin
 - Tongs — Kitchen tongs | BBQ tongs | Salad tongs
 - Scissors — Secateurs | Pruning shears | Garden shears | Spring scissors
 - Garlic press — Nutcracker | Can opener
 - Pliers — Locking pliers | Vice grips | Vise grips
-- Nail clippers — Tweezers | Eyelash curler
+- Nail clippers
+- Tweezers
+- Eyelash curler
 - Mechanical pencil — Clutch pencil | Propelling pencil
 - Lighter — Cigarette lighter | Gas lighter | Barbecue lighter
 - Light switch — Push button | Doorbell | Keyboard | Computer keyboard | Mouse | Computer mouse

@@ -6,7 +6,7 @@ Rules: Anything you would see, hear, eat, wear or do at a school disco or dance 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (38 answers)
+## Accepted now (47 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Teachers — Teacher | Principal | Parents | Parent helpers | Mums and dads
 - Friends — Kids | Students | Classmates | Mates | Best friend
 
-### Tier 2: common (21)
+### Tier 2: common (30)
 
 - Speakers — Speaker | Sound system | Microphone | Mic | Subwoofer | Bass
 - Smoke machine — Fog machine | Smoke | Fog | Haze
@@ -33,7 +33,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sneakers — Runners | Shoes | Light-up shoes | Platform shoes
 - Decorations — Balloons | Streamers | Banners | Bunting | Fairy lights | Tinsel | Posters
 - School hall — Hall | Gym | Gymnasium | Stage | Basketball court
-- Limbo — Limbo stick | Conga line | Conga | Musical chairs | Musical statues | Freeze dance | Dance-off | Dance competition | Chicken dance | Macarena | Nutbush | Nutbush City Limits | YMCA | Hokey pokey | Hokey cokey
+- Limbo — Limbo stick
+- Conga line — Conga
+- Musical chairs
+- Musical statues — Freeze dance
+- Dance-off — Dance competition
+- Chicken dance
+- Macarena
+- Nutbush — Nutbush City Limits
+- YMCA
+- Hokey pokey — Hokey cokey
 - Photo booth — Photos | Selfies | Camera | Phones
 - Tickets — Ticket | Entry | Wristband | Hand stamp | Stamp
 - Canteen — Snack table | Tuck shop | Sausage sizzle | Pizza | Hot dogs | Cupcakes | Fairy bread

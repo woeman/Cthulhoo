@@ -54,7 +54,9 @@ rules: Anything you would pack for a snow trip or ski holiday, or see, do or eat
 2 Soup | Hot soup | Pie | Meat pie | Chips | Hot chips | Pizza | Hot food
 2 Marshmallows | Toasted marshmallows | S'mores
 2 Coffee | Hot drink | Tea
-2 Thermos | Flask | Hot water bottle | Heat packs | Hand warmers
+2 Thermos | Flask
+2 Hot water bottle
+2 Heat packs | Hand warmers
 2 Esky | Snacks | Lunch | Picnic | Sandwiches
 2 Car | Bus | Shuttle bus | Ski tube | Coach
 2 Road trip | Long drive | Windy road
@@ -94,7 +96,8 @@ rules: Anything you would pack for a snow trip or ski holiday, or see, do or eat
 3 Bobsleigh | Bobsled | Luge | Skeleton
 3 Dog sled | Sled dogs | Mushing | Dog sledding
 3 Yeti | Abominable Snowman | Bigfoot
-3 Sauna | Spa | Hot tub | Jacuzzi
+3 Sauna
+3 Spa | Hot tub | Jacuzzi
 3 Fondue
 6 Sastrugi :: Sharp, wave-like ridges carved into hard snow by wind; in Antarctica they can stand taller than a person.
 x Beach | Sunbaking | Surfboard | Swimmers :: Wrong kind of holiday.

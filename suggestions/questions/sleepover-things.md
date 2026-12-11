@@ -6,7 +6,7 @@ Rules: Anything you would bring, eat, play or do at a sleepover or slumber party
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (59 answers)
+## Accepted now (74 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Torch — Torches | Flashlight | Flashlights | Tourch
 - Teddy bear — Teddy | Teddies | Soft toy | Stuffed animal | Plushie | Plushies | Toys | Soft toys | Teddy bare
 
-### Tier 2: common (37)
+### Tier 2: common (52)
 
 - Ghost stories — Scary stories | Spooky stories | Telling stories | Stories | Campfire stories
 - Truth or dare
@@ -42,14 +42,29 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sleeping — Sleep | Falling asleep | Snoring | Dreaming
 - Dressing gown — Robe | Slippers | Ugg boots | Uggs | Fluffy socks | Bed socks
 - Hide and seek — Sardines | Murder in the dark | Wink murder | Spotlight
-- Cluedo — Scrabble | Jenga | Connect Four | Guess Who | Pictionary | Charades
-- Mario Kart — Minecraft | Fortnite | Nintendo Switch | PlayStation | Xbox | Just Dance
+- Cluedo
+- Scrabble
+- Jenga
+- Connect Four
+- Guess Who
+- Pictionary
+- Charades
+- Mario Kart
+- Minecraft
+- Fortnite
+- Nintendo Switch
+- PlayStation
+- Xbox
+- Just Dance
 - Phone — Phones | iPad | Tablet | Selfies | Photos | TikTok dances
 - Fairy lights — Night light | Lamp | Glow sticks | Glow-in-the-dark stars | Lava lamp
 - Would you rather — Never have I ever | Two truths and a lie | 20 Questions | Spin the wheel
 - Sleepover bag — Overnight bag | Backpack | Bag | Suitcase
 - Ice cream — Ice cream sundaes | Sundaes | Make your own sundae | Brownies | Cookies | Cupcakes | Baking | Cake
-- Marshmallows — S'mores | Toasting marshmallows | Fairy bread | Hot dogs | Nachos
+- Marshmallows — S'mores | Toasting marshmallows
+- Fairy bread
+- Hot dogs
+- Nachos
 - Birthday — Birthday party | Party | Slumber party | Pyjama party | Pajama party
 - Pets — Dog | Cat | Family dog
 - Crafts — Friendship bracelets | Bracelet making | Drawing | Colouring in | Slime | Making slime

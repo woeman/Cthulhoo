@@ -31,7 +31,11 @@ rules: Anything people commonly paint, colour or decorate with paint, by its eve
 2 Roof | Roofs | Gutters | Downpipes
 2 Deck | Decking | Verandah | Veranda | Porch | Pergola
 2 Wood | Timber | Plank | Wooden spoon | Wooden box
-2 T-shirt | Shirt | Clothes | Fabric | Sneakers | Shoes | Tote bag | Jacket | Jeans
+2 T-shirt | Shirt | Clothes | Fabric
+2 Sneakers | Shoes
+2 Tote bag
+2 Jacket
+2 Jeans
 2 Body | Arm | Arms | Hands | Handprint | Handprints | Footprints | Feet | Cheeks | Body paint
 2 Sign | Signs | Banner | Placard
 2 Road | Road lines | Lines | Car park lines | Zebra crossing | Pedestrian crossing
@@ -39,7 +43,8 @@ rules: Anything people commonly paint, colour or decorate with paint, by its eve
 2 Plane | Aeroplane | Train | Bus | Tram | Truck | Ute
 2 Toy | Toys | Doll's house | Dollhouse | Rocking horse | Puppet
 2 Statue | Statues | Sculpture | Plaster cast | Garden gnome | Gnome
-2 Christmas decorations | Baubles | Ornaments | Pine cones | Pinecones
+2 Christmas decorations | Baubles | Ornaments | Pinecones
+2 Pine cones
 2 Leaves | Leaf | Sticks | Twigs | Branches
 2 Pumpkin | Pumpkins | Jack-o'-lantern
 2 Box | Boxes | Cardboard box | Shoebox | Jewellery box | Toy box | Treasure chest
@@ -49,7 +54,9 @@ rules: Anything people commonly paint, colour or decorate with paint, by its eve
 2 Stairs | Staircase | Steps | Banister | Railing | Handrail
 2 Gate | Gates | Garden gate
 2 Bench | Park bench | Garden bench | Picnic table
-2 Wheelbarrow | Watering can | Garden tools | Garden furniture
+2 Wheelbarrow | Garden tools
+2 Watering can
+2 Garden furniture
 2 Fridge | Appliances | Radiator | Heater
 2 Guitar | Drum | Drums | Ukulele | Instrument
 2 Helmet | Helmets | Bike helmet | Football helmet

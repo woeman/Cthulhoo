@@ -36,7 +36,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bronze — Bronze tools | Bronze Age
 - Iron — Iron smelting | Iron tools | Iron Age
 - Bricks — Mud bricks | Brick
-- Catapult — Catapults | Ballista | Trebuchet | Siege engine | Onager | Battering ram
+- Siege engine — Catapult | Catapults | Ballista | Trebuchet | Onager | Battering ram
 - Water clock — Clepsydra
 - Lever — Levers | Fulcrum
 - Pulley — Pulleys | Crane | Block and tackle

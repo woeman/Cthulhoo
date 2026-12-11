@@ -28,7 +28,8 @@ rules: Anything sold at, found at or seen at a petrol station (servo, gas statio
 2 EFTPOS | Card machine | Tap and go | EFTPOS machine | Paywave
 2 ATM | Cash machine | Cash out | Hole in the wall
 2 Price sign | Fuel prices | Price board | Petrol prices | Big sign | Sign
-2 Squeegee | Windscreen squeegee | Windscreen cleaner | Window washer | Sponge
+2 Squeegee | Windscreen squeegee | Windscreen cleaner | Window washer
+2 Sponge
 2 Bin | Bins | Rubbish bin | Trash can
 2 Paper towel | Paper towels | Towels | Gloves | Plastic gloves
 2 Jerry can | Jerry cans | Fuel can | Petrol can | Jerrycan

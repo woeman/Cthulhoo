@@ -17,7 +17,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Turtle — Turtles | Sea turtle | Sea turtles | Turtel | Tertle
 - Jellyfish — Jellies | Jelly | Jellyfishes | Jelyfish
 - Octopus — Octopuses | Octopi | Octopuss | Octapus | Octupus
-- Stingray — Stingrays | Ray | Rays | Manta ray | Stingrey
+- Ray — Stingray | Stingrays | Rays | Manta ray | Stingrey
 - Penguin — Penguins | Pengiun | Pengwin | Little penguin | Fairy penguin
 - Tank — Fish tank | Tanks | Big tank | Aquarium tank
 - Starfish — Sea star | Sea stars | Starfishes
@@ -32,7 +32,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coral — Coral reef | Corals | Reef
 - Seaweed — Kelp | Kelp forest
 - Seal — Seals | Sea lion | Sea lions | Fur seal
-- Dugong — Dugongs | Manatee | Sea cow
+- Sea cow — Dugong | Dugongs | Manatee
 - Glass tunnel — Tunnel | Underwater tunnel | Shark tunnel | Glass walls | Glass
 - Touch pool — Touch tank | Rock pool | Touch table
 - Feeding time — Feeding | Feeding show | Fish feeding | Shark feeding | Diver feeding the fish

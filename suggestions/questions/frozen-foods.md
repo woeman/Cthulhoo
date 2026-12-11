@@ -6,7 +6,7 @@ Rules: Any food or treat that is commonly sold frozen in supermarkets, by its ev
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (174 answers)
+## Accepted now (180 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -112,11 +112,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Onion rings — Onion ring
 - Corn dogs — Dagwood dogs | Pluto pups
 
-### Tier 3: known to fans (73)
+### Tier 3: known to fans (79)
 
 - Crab sticks — Seafood sticks | Surimi
 - Barramundi — Frozen barramundi
-- Basa — Hoki | Flathead | Whiting | Dory | Hake | Pollock
+- Basa
+- Hoki
+- Flathead
+- Whiting
+- Dory
+- Hake
+- Pollock
 - Arancini — Arancini balls
 - Croquettes — Potato croquettes
 - Potato scallops — Potato cakes | Potato fritters

@@ -300,15 +300,34 @@
   {
    "answer": "Lamingtons",
    "aliases": [
-    "Lamington",
-    "Fairy bread",
-    "Pavlova",
-    "Pav",
-    "Tart",
-    "Jelly",
-    "Jelly cups",
-    "Trifle"
+    "Lamington"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Fairy bread",
+   "tier": 2
+  },
+  {
+   "answer": "Pavlova",
+   "aliases": [
+    "Pav"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tart",
+   "tier": 2
+  },
+  {
+   "answer": "Jelly",
+   "aliases": [
+    "Jelly cups"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trifle",
    "tier": 2
   },
   {
@@ -506,14 +525,26 @@
   },
   {
    "answer": "Bottle opener",
+   "tier": 2
+  },
+  {
+   "answer": "Corkscrew",
+   "tier": 2
+  },
+  {
+   "answer": "Can opener",
+   "tier": 2
+  },
+  {
+   "answer": "Knife",
    "aliases": [
-    "Corkscrew",
-    "Can opener",
-    "Cheese knife",
-    "Chopping board",
-    "Knife",
-    "Sharp knife"
+    "Sharp knife",
+    "Cheese knife"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Chopping board",
    "tier": 2
   },
   {
@@ -577,12 +608,23 @@
   {
    "answer": "Pikelets",
    "aliases": [
-    "Pancakes",
-    "Crumpets",
-    "Scrolls",
-    "Cinnamon scrolls",
-    "Croissants"
+    "Pancakes"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Crumpets",
+   "tier": 2
+  },
+  {
+   "answer": "Scrolls",
+   "aliases": [
+    "Cinnamon scrolls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Croissants",
    "tier": 2
   },
   {

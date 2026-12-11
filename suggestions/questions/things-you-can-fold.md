@@ -6,7 +6,7 @@ Rules: Anything that people fold, or that folds up or folds away, by its everyda
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (77 answers)
+## Accepted now (78 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sheet — Sheets | Bed sheet | Fitted sheet | Bed sheets
 - Map — Maps | Street map | Road map
 
-### Tier 2: common (46)
+### Tier 2: common (47)
 
 - Arms — Your arms | Folded arms | Fold your arms | Crossed arms
 - Hands — Your hands | Fold your hands | Clasped hands
@@ -46,7 +46,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ironing board — Ironing boards | Ironin board
 - Clothes horse — Clothes airer | Drying rack | Airer
 - Ladder — Ladders | Step ladder | Folding ladder
-- Sunglasses — Glasses | Sunnies | Spectacles | Specs | Reading glasses
+- Sunglasses — Sunnies
+- Glasses — Spectacles | Specs | Reading glasses
 - Pocket knife — Swiss Army knife | Penknife | Folding knife
 - Gift wrap — Wrapping paper | Present | Presents | Gift
 - Flag — Flags

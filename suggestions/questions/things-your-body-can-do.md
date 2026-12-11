@@ -6,7 +6,7 @@ Rules: Any action or thing the human body does, on purpose or by itself, like ru
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (73 answers)
+## Accepted now (76 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dance — Dancing
 - See — Look | Watch | Seeing | Hear | Listen | Hearing | Smell | Taste | Touch | Feel
 
-### Tier 2: common (51)
+### Tier 2: common (54)
 
 - Sing — Singing | Hum | Humming | Whistle | Whistling
 - Laugh — Laughing | Giggle | Chuckle | Smile | Smiling | Grin
@@ -56,11 +56,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pump blood — Heartbeat | Beat | Circulate blood
 - Bleed — Bleeding
 - Blush — Blushing | Go red
-- Frown — Frowning | Pout | Raise an eyebrow
+- Frown — Frowning
+- Pout
+- Raise an eyebrow
 - Nod — Nodding | Shake your head
 - Flex — Flex muscles | Make a muscle
 - Spit — Spitting | Drool | Dribble | Lick | Licking
-- Pee — Wee | Poo | Go to the toilet | Use the toilet
+- Pee — Wee | Go to the toilet | Use the toilet
+- Poo
 - Fight germs — Fight infection | Fever
 - Snore — Snoring | Sleep talk | Sleepwalk | Sleepwalking
 - Wake up — Waking up

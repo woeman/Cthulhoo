@@ -40,7 +40,8 @@ rules: Anything that turns up in video games: items, features, enemies, menus, m
 2 Tutorial | Training | Practice mode
 2 Difficulty | Easy | Normal | Hard | Hard mode | Easy mode
 2 Respawn | Respawning | Spawn | Spawn point
-2 Glitch | Glitches | Bug | Bugs | Lag | Laggy
+2 Glitch | Glitches | Bug | Bugs
+2 Lag | Laggy
 2 Cheat | Cheats | Cheat code | Cheat codes | Konami code
 2 Secret | Secrets | Secret level | Hidden level | Easter egg | Easter eggs | Warp pipe | Warp zone
 2 Combo | Combos | Special move | Super move | Finisher | Combo attack
@@ -54,7 +55,11 @@ rules: Anything that turns up in video games: items, features, enemies, menus, m
 2 Banana peel | Shell | Red shell | Blue shell | Green shell
 2 Rings | Ring | Gold rings
 2 Blocks | Block | Question block | Question mark block | Brick | Bricks
-2 Creeper | Zombie | Skeleton | Goomba | Koopa
+2 Creeper
+2 Zombie
+2 Skeleton
+2 Goomba
+2 Koopa
 2 Dragon | Dragons
 2 Castle | Dungeon | Tower | Temple
 2 World | Worlds | Open world | Island | Kingdom | Village | City
@@ -74,12 +79,15 @@ rules: Anything that turns up in video games: items, features, enemies, menus, m
 2 Medkit | Med kit | First aid kit | Health pack | Bandage
 2 Battle royale | Storm | Circle | Safe zone | Victory royale
 2 Emote | Emotes | Dance | Dances | Floss
-2 DLC | Expansion | Update | Patch
+2 DLC | Expansion
+2 Update | Patch
 2 Server | Servers | Online | Lobby | Matchmaking
 2 Chat | Voice chat | Headset | Mic | Microphone
 2 Team | Teams | Squad | Duo | Clan | Guild | Party
 2 PvP | Player versus player | Co-op | Coop | Split screen | Splitscreen
-2 Noob | Newbie | Newb | Pro | Gamer | Gamers
+2 Noob | Newbie | Newb
+2 Pro
+2 Gamer | Gamers
 2 GG | Good game | Win | Winner | Victory | Lose | Defeat
 2 Pixels | Pixel | Pixel art | Graphics | 8-bit | 16-bit | Sprites | Sprite
 2 Music | Soundtrack | Sound effects | Theme tune

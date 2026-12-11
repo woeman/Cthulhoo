@@ -6,7 +6,7 @@ Rules: Any animal, bug or mould that commonly turns up as an unwanted guest in a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (73 answers)
+## Accepted now (78 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -58,9 +58,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Feral cat — Stray cat | Stray cats | Feral cats
 - Seagull — Seagulls | Gull | Gulls
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (35)
 
-- German cockroach — American cockroach | Oriental cockroach | Australian cockroach | Brown-banded cockroach | Smokybrown cockroach
+- German cockroach
+- American cockroach
+- Oriental cockroach
+- Australian cockroach
+- Brown-banded cockroach
+- Smokybrown cockroach
 - Argentine ant — Coastal brown ant | Fire ant | Red imported fire ant | Pharaoh ant | Carpenter ant | Ghost ant | Odorous house ant
 - Drywood termite — Subterranean termite | Coptotermes
 - Grain borer — Lesser grain borer | Sawtoothed grain beetle

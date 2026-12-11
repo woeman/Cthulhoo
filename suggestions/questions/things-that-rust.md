@@ -6,7 +6,7 @@ Rules: Anything usually made of iron or steel that can rust when left out in the
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (82 answers)
+## Accepted now (85 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fence — Fences | Wire fence | Barbed wire | Metal fence
 - Tools — Tool | Hammer | Spanner | Wrench | Screwdriver | Pliers | Saw | Shovel | Spade
 
-### Tier 2: common (54)
+### Tier 2: common (57)
 
 - Corrugated iron — Tin roof | Roof | Iron roof | Shed | Tin shed
 - Pipe — Pipes | Water pipe | Drainpipe
@@ -78,7 +78,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Old nails in wood — Rusty nail
 - Barrel — Oil drum | Drum | 44-gallon drum
 - Stove — Wood stove | Pot belly stove | Fireplace grate
-- Mattock — Pick | Axe | Crowbar | Sledgehammer
+- Mattock — Pick
+- Axe
+- Crowbar
+- Sledgehammer
 
 ### Tier 3: known to fans (17)
 

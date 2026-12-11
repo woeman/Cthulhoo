@@ -6,7 +6,7 @@ Rules: Anything that is yellow, or mostly yellow, as people usually picture it.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (120 answers)
+## Accepted now (124 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Taxi — Taxis | Cab | Yellow cab | Taxi cab
 - Egg yolk — Yolk | Yoke | Egg yoke | Yolks
 
-### Tier 2: common (82)
+### Tier 2: common (86)
 
 - Corn — Sweetcorn | Corn on the cob | Popcorn | Maize
 - Butter — Margarine
@@ -103,7 +103,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hair — Blonde hair | Blond hair | Blonde | Blond
 - Teeth — Yellow teeth
 - Autumn leaves — Leaves | Yellow leaves
-- Bulldozer — Digger | Excavator | Tractor | Dump truck | Crane
+- Bulldozer
+- Digger — Excavator
+- Tractor
+- Dump truck
+- Crane
 - Sponge — Kitchen sponge
 - Cheese sauce
 - Butterfly — Butterflies | Yellow butterfly | Caterpillar

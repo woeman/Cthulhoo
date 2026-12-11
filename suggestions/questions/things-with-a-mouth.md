@@ -6,7 +6,7 @@ Rules: Any person or animal with a mouth, plus things that have a part called a 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (53 answers)
+## Accepted now (57 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -50,21 +50,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Glove puppet — Hand puppet
 - Funnel — Funnels | Hopper
 
-### Tier 3: known to fans (18)
+### Tier 3: known to fans (22)
 
 - Cannon — Cannons
 - Sea cucumber — Sea squirt | Coral polyp | Coral
 - Barnacle — Barnacles | Clam | Mussel | Oyster
 - Anglerfish — Gulper eel | Viperfish | Deep-sea fish
 - Lamprey — Hagfish | Leech | Leeches
-- Baleen whale — Humpback whale | Basking shark | Whale shark
+- Baleen whale — Humpback whale
+- Basking shark
+- Whale shark
 - Pelican pouch — Pelican beak
 - Tadpole — Tadpoles
 - Gargoyle — Gargoyles | Fountain | Lion fountain
 - Glacier — Fjord
 - Wind sock
 - Harbour entrance — Heads | Sydney Heads
-- Pothole — Sinkhole | Blowhole
+- Pothole
+- Sinkhole
+- Blowhole
 - Gorge — Canyon | Valley
 - Furnace — Kiln | Oven | Fireplace
 - Bellows — Bagpipes

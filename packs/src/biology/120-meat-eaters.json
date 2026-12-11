@@ -340,9 +340,12 @@
     "Lynxes",
     "Bobcat",
     "Bobcats",
-    "Caracal",
     "Links"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Caracal",
    "tier": 2
   },
   {
@@ -363,13 +366,24 @@
   {
    "answer": "Weasel",
    "aliases": [
-    "Weasels",
-    "Stoat",
-    "Stoats",
-    "Ermine",
-    "Mink",
-    "Polecat"
+    "Weasels"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Stoat",
+   "aliases": [
+    "Stoats",
+    "Ermine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mink",
+   "tier": 2
+  },
+  {
+   "answer": "Polecat",
    "tier": 2
   },
   {
@@ -1058,10 +1072,14 @@
   },
   {
    "answer": "Venus flytrap",
-   "aliases": [
-    "Pitcher plant",
-    "Sundew"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pitcher plant",
+   "tier": 3
+  },
+  {
+   "answer": "Sundew",
    "tier": 3
   },
   {

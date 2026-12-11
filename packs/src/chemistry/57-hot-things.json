@@ -473,17 +473,40 @@
   },
   {
    "answer": "Egypt",
+   "tier": 2
+  },
+  {
+   "answer": "Australia",
    "aliases": [
-    "Australia",
-    "Darwin",
-    "Africa",
-    "India",
-    "Dubai",
-    "Death Valley",
-    "Arizona",
-    "Mexico",
-    "Spain"
+    "Darwin"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Africa",
+   "tier": 2
+  },
+  {
+   "answer": "India",
+   "tier": 2
+  },
+  {
+   "answer": "Dubai",
+   "tier": 2
+  },
+  {
+   "answer": "Death Valley",
+   "aliases": [
+    "Arizona"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mexico",
+   "tier": 2
+  },
+  {
+   "answer": "Spain",
    "tier": 2
   },
   {

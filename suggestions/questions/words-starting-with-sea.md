@@ -6,7 +6,7 @@ Rules: Any real English word or common compound that begins with the letters s-e
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (59 answers)
+## Accepted now (64 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -64,13 +64,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sea spray — Sea foam | Sea fog | Sea mist
 - Sea bass — Sea bream | Sea trout
 
-### Tier 3: known to fans (10)
+### Tier 3: known to fans (15)
 
 - Seance — Seances
 - Seaward — Seawards | Seaway | Seaways
 - Seamount — Seamounts | Seaquake | Seaquakes
 - Seaborne — Seacoast | Seagoing | Seamark
-- Sea kale — Sea lettuce | Sea grape | Sea grapes | Sea holly | Sea lavender | Sea buckthorn
+- Sea kale
+- Sea lettuce
+- Sea grape — Sea grapes
+- Sea holly
+- Sea lavender
+- Sea buckthorn
 - Sea pen — Sea squirt | Sea sponge | Sea pickle | Sea wasp | Sea louse | Sea lice
 - Sea anchor — Sea chest | Sea mile | Sea power | Sea change
 - Sea Scouts — Sea Scout | Sea rescue | Sea wolf

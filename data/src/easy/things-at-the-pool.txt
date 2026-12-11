@@ -17,7 +17,9 @@ rules: Anything you would see, wear, use or do at a public swimming pool or aqua
 1 Chlorine | Clorine | Chlorine smell | Pool chemicals
 2 Swimming cap | Swim cap | Bathing cap | Cap | Swimming hat
 2 Sunscreen | Sunblock | Suncream | Sun cream | Zinc
-2 Thongs | Flip-flops | Flip flops | Sandals | Jandals | Pool slides
+2 Thongs | Flip-flops | Flip flops | Jandals
+2 Sandals
+2 Pool slides
 2 Pool noodle | Noodle | Noodles | Pool noodles | Swim noodle
 2 Inflatables | Inflatable | Pool toys | Blow-up toys | Lilo | Li-lo | Air mattress | Pool float | Rubber ring | Swim ring | Ring | Donut float | Inflatable flamingo
 2 Ladder | Ladders | Steps | Pool steps | Rails | Handrail
@@ -27,7 +29,11 @@ rules: Anything you would see, wear, use or do at a public swimming pool or aqua
 2 Change rooms | Changing rooms | Change room | Locker room | Lockers | Locker | Cubicles
 2 Showers | Shower | Hot showers | Foot shower
 2 Toilets | Toilet | Bathroom | Loos
-2 Kiosk | Canteen | Snack bar | Café | Cafe | Chips | Hot chips | Ice cream | Icy poles | Icy pole | Paddle pop | Ice blocks | Slushie
+2 Kiosk | Canteen | Snack bar | Café | Cafe
+2 Hot chips | Chips
+2 Ice cream
+2 Icy poles | Icy pole | Paddle pop | Ice blocks
+2 Slushie
 2 Rules sign | No running | No running sign | Pool rules | Signs | No diving | No bombing | No dive bombs | Depth markers | Depth signs
 2 Clock | Pace clock | Lap clock | Stopwatch | Timer
 2 Starting blocks | Blocks | Diving blocks | Starting block | Starting platforms
@@ -44,7 +50,8 @@ rules: Anything you would see, wear, use or do at a public swimming pool or aqua
 2 Laps | Lap swimming | Swimming laps | Freestyle | Backstroke | Breaststroke | Butterfly | Doggy paddle | Dog paddle
 2 Swimming carnival | Swim carnival | Races | Relay | Ribbons | Medals | Heats
 2 Kids | Children | Families | Swimmers | Lap swimmers | Mums and bubs
-2 Sunglasses | Sunnies | Hat | Hats
+2 Sunglasses | Sunnies
+2 Hat | Hats
 2 Water bottle | Drink bottle | Bubbler | Water fountain
 2 Wet floor sign | Wet floor | Slippery | Puddles | Wet footprints
 2 Spa | Hot tub | Jacuzzi | Sauna | Steam room

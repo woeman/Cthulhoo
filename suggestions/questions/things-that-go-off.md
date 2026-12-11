@@ -6,7 +6,7 @@ Rules: Anything that can go off in any sense: alarms and fireworks that sound or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (120 answers)
+## Accepted now (122 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Air conditioner — Aircon | Air conditioning | AC
 - Heater — Heating | Electric heater
 
-### Tier 3: known to fans (53)
+### Tier 3: known to fans (54)
 
 - Car horn — Horn | Horns | Fog horn | Ship's horn | Hooter
 - Whistle — Referee's whistle | Ref's whistle | Whistles
@@ -89,10 +89,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Computer — Laptop | Computer screen | Screen
 - Radio — Clock radio
 - Wi-Fi — Internet | Wireless
-- Notification — Notifications | Reminder | Calendar reminder | Alert | Phone alert | Pager | Beeper
+- Notification — Notifications | Reminder | Calendar reminder | Alert | Phone alert
+- Pager — Beeper
 - Mayonnaise — Mayo | Aioli
 - Custard — Gravy
-- Hummus — Dip | Dips | Guacamole | Tzatziki | Pesto
+- Dip — Hummus | Dips | Guacamole | Tzatziki | Pesto
 - Tofu — Bean curd
 - Sushi — Sashimi | Sushi roll
 - Oysters — Oyster | Mussels | Scallops
@@ -121,7 +122,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mobile signal — Phone signal | Reception
 - Pressure cooker — Pressure valve
 
-### Tier 4: obscure (16)
+### Tier 4: obscure (17)
 
 - Smoke bomb — Smoke bombs
 - Torpedo — Torpedoes | Depth charge
@@ -133,7 +134,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fuse — Fuses | Circuit breaker | Safety switch
 - Old perfume — Perfume | Aftershave
 - Stopwatch — Countdown clock | Shot clock
-- Courgette — Zucchini | Cucumber
+- Courgette — Zucchini
+- Cucumber
 - Coconut milk — Coconut cream
 - Tuna — Tinned tuna
 - Ice cream — Gelato

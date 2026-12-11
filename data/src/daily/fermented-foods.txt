@@ -17,7 +17,8 @@ rules: Any food, sauce or non-alcoholic drink made with the help of bacteria, ye
 1 Miso | Miso paste | Miso soup | Meeso
 2 Kefir | Milk kefir | Water kefir | Keffir | Kafir
 2 Tempeh | Tempe | Tempay | Tempei
-2 Salami | Pepperoni | Chorizo | Salame | Salamis | Saucisson
+2 Salami | Pepperoni | Salame | Salamis | Saucisson
+2 Chorizo
 2 Sour cream | Soured cream | Crème fraîche | Creme fraiche | Sour creme
 2 Buttermilk | Cultured buttermilk | Butter milk
 2 Fish sauce | Nam pla | Nuoc mam | Nước mắm | Patis
@@ -51,7 +52,14 @@ rules: Any food, sauce or non-alcoholic drink made with the help of bacteria, ye
 2 Kvass | Kvas | Bread kvass :: Only very slightly alcoholic, and drunk by kids in Russia and Ukraine.
 2 Ginger beer | Homemade ginger beer | Ginger bug :: The soft drink: traditionally brewed with a ginger bug starter.
 2 Lassi | Chaas | Doogh | Ayran | Dahi | Curd
-3 Mozzarella | Feta | Halloumi | Gouda | Roquefort | Stilton | Gorgonzola | Swiss cheese | Emmental
+3 Mozzarella
+3 Feta
+3 Halloumi
+3 Gouda
+3 Roquefort
+3 Stilton
+3 Gorgonzola
+3 Swiss cheese | Emmental
 3 Surströmming | Surstromming | Fermented herring :: Swedish soured Baltic herring, so smelly that tins are opened outdoors.
 3 Hákarl | Hakarl | Fermented shark :: Iceland's fermented and dried Greenland shark, eaten in small cubes.
 3 Kimchi jjigae | Kimchi stew | Kimchi fried rice

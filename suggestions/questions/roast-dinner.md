@@ -70,7 +70,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Apple pie — Apple tart | Pie
 - Cheesecake
 - Christmas pudding — Plum pudding | Figgy pudding
-- Spotted dick — Jam roly-poly | Roly poly | Steamed pudding | Treacle sponge | Syrup sponge
+- Steamed pudding — Spotted dick | Jam roly-poly | Roly poly | Treacle sponge | Syrup sponge
 
 ### Tier 3: known to fans (22)
 

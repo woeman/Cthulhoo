@@ -6,7 +6,7 @@ Rules: Anything that weighs very little and is easy to pick up, by its everyday 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (60 answers)
+## Accepted now (62 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Air — Wind
 - Pencil — Pen | Pencils | Pens | Crayon
 
-### Tier 2: common (39)
+### Tier 2: common (41)
 
 - Popcorn — Chips | Crisps | Rice crackers | Fairy floss | Cotton candy | Marshmallow | Marshmallows
 - Ping pong ball — Table tennis ball | Shuttlecock | Birdie
@@ -43,7 +43,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toilet paper — Toilet roll | Paper towel | Napkin | Serviette
 - Cardboard — Cardboard box | Empty box
 - Plastic cup — Paper cup | Cup | Empty bottle | Plastic bottle
-- Chopstick — Chopsticks | Toothpick | Toothpicks | Matchstick | Matches
+- Chopstick — Chopsticks
+- Toothpick — Toothpicks
+- Matchstick — Matches
 - Coin — Coins | Button | Buttons
 - Key — Keys
 - Spoon — Plastic spoon | Plastic fork

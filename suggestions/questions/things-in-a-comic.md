@@ -6,7 +6,7 @@ Rules: Anything that appears in comics, graphic novels or manga: parts of the pa
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (96 answers)
+## Accepted now (110 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Words — Text | Writing | Dialogue | Speech
 - Cover — Front cover | Cover art | Comic cover | Back cover
 
-### Tier 2: common (65)
+### Tier 2: common (79)
 
 - Zap — Wham | Whack | Thwack | Biff | Bonk | Kapow | Splat | Crash | Smash | Zoom | Whoosh | Swoosh
 - Sound effects — Sound effect | SFX | Onomatopoeia | Onomatopia
@@ -55,7 +55,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Origin story — Origin | Backstory | Flashback
 - Crossover — Team-up
 - Team — Superhero team | Avengers | Justice League | X-Men
-- Marvel — DC | DC Comics | Marvel Comics | Image | Dark Horse
+- Marvel — Marvel Comics
+- DC — DC Comics
+- Image
+- Dark Horse
 - Artist — Artists | Illustrator | Penciller | Inker | Colourist | Colorist | Letterer
 - Writer — Author | Cartoonist | Creator
 - Signature — Autograph
@@ -74,9 +77,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sketch — Sketches | Pencils | Pencil
 - Variant cover — Variant covers | Variant
 - Collector's item — Collector | Collectors | Mint condition | Plastic sleeve | Comic bag | Backing board
-- Tintin — Asterix | Garfield | Snoopy | Peanuts | Calvin and Hobbes | Archie | Beano | Dandy
+- Tintin
+- Asterix
+- Garfield
+- Peanuts — Snoopy
+- Calvin and Hobbes
+- Archie
+- Beano
+- Dandy
 - Spider-Man — Batman | Superman | Wonder Woman | Iron Man | Hulk | Captain America | Black Panther
-- Joker — Lex Luthor | Doctor Doom | Magneto | Green Goblin
+- Joker
+- Lex Luthor
+- Doctor Doom
+- Magneto
+- Green Goblin
 - Dog Man — Captain Underpants | Bone | Diary of a Wimpy Kid
 - Kryptonite
 - Batmobile — Batsignal

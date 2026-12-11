@@ -6,7 +6,7 @@ Rules: Any animal with fur or a furry coat, wild or tame, from cats and dogs to 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (81 answers)
+## Accepted now (100 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fox — Foxes | Red fox | Arctic fox | Fennec fox | Fennec
 - Sheep — Lamb | Lambs | Ram | Ewe
 
-### Tier 2: common (46)
+### Tier 2: common (52)
 
 - Polar bear — Polar bears
 - Panda — Pandas | Giant panda | Red panda
@@ -39,7 +39,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kangaroo — Kangaroos | Wallaby | Wallabies | Joey | Quokka | Quokkas | Pademelon
 - Sugar glider — Sugar gliders | Glider
 - Chinchilla — Chinchillas | Gerbil | Gerbils | Degu
-- Ferret — Ferrets | Stoat | Weasel | Mink | Ermine | Polecat
+- Ferret — Ferrets | Polecat
+- Stoat — Ermine
+- Weasel
+- Mink
 - Otter — Otters | Sea otter | River otter
 - Beaver — Beavers
 - Seal — Seals | Fur seal | Sea lion | Seal pup
@@ -62,7 +65,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hyena — Hyenas
 - Bumblebee — Bee | Bees | Fuzzy bee
 - Caterpillar — Woolly bear | Hairy caterpillar | Fuzzy caterpillar
-- Lemming — Lemmings | Vole | Voles | Shrew | Shrews | Dormouse
+- Lemming — Lemmings
+- Vole — Voles
+- Shrew — Shrews
+- Dormouse
 - Prairie dog — Prairie dogs | Marmot | Groundhog | Woodchuck
 - Mammoth — Woolly mammoth | Woolly rhino | Woolly rhinoceros
 - Hedgehog — Hedgehogs
@@ -72,7 +78,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Porcupine — Porcupines
 - Anteater — Giant anteater
 
-### Tier 3: known to fans (24)
+### Tier 3: known to fans (37)
 
 - Pika — Pikas
 - Capybara — Capybaras
@@ -84,15 +90,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Takin
 - Saiga — Saiga antelope
 - Snub-nosed monkey — Golden snub-nosed monkey | Japanese macaque | Snow monkey
-- Slow loris — Loris | Bushbaby | Galago | Aye-aye | Tarsier
+- Slow loris — Loris | Bush baby
+- Galago
+- Aye-aye
+- Tarsier
 - Colugo — Flying lemur
 - Numbat — Numbats
-- Antechinus — Dunnart | Pygmy possum | Feathertail glider | Greater glider
+- Antechinus
+- Dunnart
+- Pygmy possum
+- Feathertail glider
+- Greater glider
 - Hairy-nosed wombat — Northern hairy-nosed wombat
 - Cuscus — Tree kangaroo
 - Aardwolf
-- Serval — Caracal | Margay | Sand cat
-- Maned wolf — Red wolf | Dhole | African wild dog | Painted dog
+- Serval
+- Caracal
+- Margay
+- Sand cat
+- Maned wolf
+- Red wolf
+- Dhole
+- African wild dog — Painted dog
 - Spectacled bear — Sun bear | Sloth bear | Moon bear | Kodiak bear
 - Ringtail lemur — Ring-tailed lemur | Sifaka
 - Angora rabbit

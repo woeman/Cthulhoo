@@ -47,7 +47,8 @@ rules: Any game or outdoor activity commonly played in a backyard, garden or on 
 2 Bike riding | Riding bikes | Bikes | Cycling
 2 Scooter | Scootering | Riding scooters
 2 Swing | Swings | Swinging | Tyre swing | Rope swing
-2 Cubby house | Cubby | Fort | Cubbyhouse | Building a fort | Treehouse | Tree house
+2 Cubby house | Cubby | Fort | Cubbyhouse | Building a fort | Tree house
+2 Treehouse
 2 Mud pies | Making mud pies | Mud kitchen
 2 Sandpit | Sand pit | Sandbox
 2 Hula hoop | Hula hooping | Hoola hoop
@@ -60,7 +61,10 @@ rules: Any game or outdoor activity commonly played in a backyard, garden or on 
 2 Keepings off | Keepy-off | Keep away | Keepings-off
 2 Keepy uppy | Keepie uppie | Keepy-uppy | Keepy ups
 2 Penalties | Penalty shootout | Shootout | Goalie
-2 Rounders | Softball | Baseball | T-ball | Tee ball
+2 Rounders
+2 Softball
+2 Baseball
+2 T-ball | Tee ball
 2 Bullrush | British Bulldog | Bull rush | Bulldog
 2 Cops and robbers | Cops & robbers
 2 Follow the leader
@@ -68,7 +72,7 @@ rules: Any game or outdoor activity commonly played in a backyard, garden or on 
 2 Obstacle course
 2 Nerf war | Nerf guns | Nerf | Nerf battle
 2 Climbing trees | Tree climbing | Climbing
-2 Cartwheels | Handstands | Gymnastics | Cartwheel
+2 Gymnastics | Cartwheels | Handstands | Cartwheel
 2 Tennis | Hit and giggle
 2 Limbo
 2 Twister

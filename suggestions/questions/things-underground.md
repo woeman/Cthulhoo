@@ -6,7 +6,7 @@ Rules: Anything that lives, grows, is buried or is built below the surface of th
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (58 answers)
+## Accepted now (60 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water — Groundwater | Underground river | Underground lake | Spring | Bore water
 - Pipes — Pipe | Water pipes | Sewer | Sewers | Sewer pipes | Drains | Drainpipe | Stormwater drain
 
-### Tier 2: common (39)
+### Tier 2: common (41)
 
 - Tunnels — Tunnel | Tunels
 - Underground train — Subway | Metro | Tube | Train tunnel | Train station | Underground station
@@ -56,7 +56,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ancient ruins — Ruins | Artefacts | Artifacts | Pottery | Arrowheads | Coins | Old coins
 - Dinosaur fossils — Dinosaur | Dinosaurs | T. rex bones
 - Fault lines — Tectonic plates | Earthquakes
-- Earth's core — The core | Mantle | Crust | Earth's crust | Inner core | Outer core
+- Earth's core — The core | Inner core | Outer core
+- Mantle
+- Crust — Earth's crust
 - Salt — Rock salt | Salt mine
 - Ice — Permafrost | Frozen ground
 - Toads — Frogs | Burrowing frogs

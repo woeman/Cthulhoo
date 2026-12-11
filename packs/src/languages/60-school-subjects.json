@@ -240,23 +240,37 @@
    "tier": 2
   },
   {
-   "answer": "Woodwork",
+   "answer": "Manual arts",
    "aliases": [
+    "Woodwork",
     "Woodworking",
     "Wood tech",
     "Timber",
     "Timber technology",
     "Carpentry",
-    "Metalwork",
-    "Metal tech",
+    "Metal work",
     "Shop",
-    "Shop class",
-    "Manual arts",
-    "Tech drawing",
-    "Technical drawing",
-    "Automotive",
-    "Construction"
+    "Shop class"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Metal tech",
+   "tier": 2
+  },
+  {
+   "answer": "Tech drawing",
+   "aliases": [
+    "Technical drawing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Automotive",
+   "tier": 2
+  },
+  {
+   "answer": "Construction",
    "tier": 2
   },
   {
@@ -477,9 +491,9 @@
    "tier": 3
   },
   {
-   "answer": "Latin",
+   "answer": "Classics",
    "aliases": [
-    "Classics",
+    "Latin",
     "Classical studies",
     "Ancient Greek",
     "Classical Greek",

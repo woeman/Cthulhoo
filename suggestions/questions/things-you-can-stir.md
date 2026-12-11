@@ -6,7 +6,7 @@ Rules: Anything you mix by moving a spoon or stick around in it, in the kitchen 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (98 answers)
+## Accepted now (101 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Custard — Custad
 - Curry — Curries
 
-### Tier 2: common (54)
+### Tier 2: common (57)
 
 - Risotto — Risoto
 - Pot — Saucepan | Pan | Stockpot | Cauldron
@@ -75,7 +75,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ramen — Instant noodles | Two-minute noodles | Maggi noodles
 - Baked beans — Beans
 - Dal — Dahl | Dhal | Lentils
-- Chowder — Laksa | Pho | Broth | Stock
+- Chowder
+- Laksa
+- Pho
+- Broth — Stock
 - Mayonnaise — Mayo | Aioli
 - Hollandaise — Béarnaise
 - Mousse

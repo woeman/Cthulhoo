@@ -6,7 +6,7 @@ Rules: Anything soft and fluffy, like a cloud, a kitten, a pillow, fairy floss o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (77 answers)
+## Accepted now (85 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Towel — Towels | Fluffy towel | Bath towel | Bathrobe | Dressing gown
 - Chick — Chicks | Baby chick | Baby chicken | Duckling | Ducklings
 
-### Tier 2: common (44)
+### Tier 2: common (52)
 
 - Marshmallow — Marshmallows | Marshmellow | Marshmellows
 - Blanket — Blankets | Doona | Duvet | Quilt | Comforter | Throw | Fluffy blanket
@@ -49,12 +49,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Whipped cream — Cream | Meringue | Pavlova | Mousse | Souffle
 - Popcorn
 - Bread — White bread | Bread roll | Brioche | Bao | Steamed buns | Dinner roll
-- Cupcake — Cupcakes | Sponge cake | Sponge | Angel cake | Chiffon cake | Muffin
+- Cupcake — Cupcakes
+- Sponge cake — Sponge
+- Angel cake
+- Chiffon cake
+- Muffin
 - Rice — Fluffy rice | Couscous
 - Fluffy (Hagrid's dog) — Fluffy the dog | Fluffy from Harry Potter
-- Muppet — Muppets | Elmo | Cookie Monster | Grover | Big Bird | Furby | Furbies | Gremlin | Mogwai | Gizmo
+- Muppet — Muppets | Elmo | Cookie Monster | Grover | Big Bird
+- Furby — Furbies
+- Gremlin — Mogwai | Gizmo
 - Jumper — Fluffy jumper | Fleece jacket | Hoodie | Mohair | Cardigan | Onesie | Pyjamas | Pajamas
-- Beanie — Earmuffs | Scarf | Mittens | Gloves
+- Beanie — Ear muffs
+- Scarf
+- Mittens — Gloves
 - Tutu — Tulle | Ballet tutu
 - Dust bunny — Dust bunnies | Fluff | Lint | Belly button fluff | Navel fluff
 - Seeds — Thistle | Thistledown | Milkweed | Cottonwood fluff | Plane tree fluff

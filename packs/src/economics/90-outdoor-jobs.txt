@@ -19,19 +19,27 @@ section: Australia
 2 Tour guide | Outdoor guide | Bushwalking guide | Surf instructor | Ski instructor
 2 Sportsperson | Athlete | Cricketer | Footballer | Golfer | Coach | Umpire | Referee
 2 Zookeeper | Wildlife carer | Vet | Animal trainer | Dog walker
-2 Arborist | Tree lopper | Tree surgeon | Forester | Logger | Lumberjack | Logger | Forester | Timber worker
+2 Arborist | Tree lopper | Tree surgeon | Logger | Forester
+2 Forester
+2 Logger | Lumberjack | Timber worker
 2 Electrician | Linesman | Lineworker | Powerline worker
 2 Window cleaner | Pool cleaner | Painter
 2 Scientist | Marine biologist | Ecologist | Archaeologist | Field scientist
 2 Soldier | Army | Navy | Sailor
-2 Shearer | Shearers | Jackaroo | Jackeroo | Jillaroo | Stockman | Station hand | Drover :: A jackaroo or jillaroo is a young trainee on an outback station, learning to muster, fence and work stock.
+2 Shearer | Shearers :: A jackaroo or jillaroo is a young trainee on an outback station, learning to muster, fence and work stock.
+2 Jackaroo | Jackeroo | Jillaroo | Station hand
+2 Stockman
+2 Drover
 2 Fruit picker | Grape picker | Harvest worker | Orchardist
 2 Pilot | Crop duster | Helicopter pilot
 2 Truck driver | Bus driver | Taxi driver
 2 Photographer | Wildlife photographer | Film crew
 2 Street vendor | Market stall holder | Busker | Ice cream seller
 2 Crossing supervisor | Car park attendant | Parking inspector
-2 Golf caddie | Groundsman | Curator | Cricket curator | Golf greenkeeper | Greenkeeper :: A cricket curator prepares the pitch; some grounds, like the MCG, use drop-in pitches grown elsewhere.
+2 Golf caddie | Greenkeeper :: A cricket curator prepares the pitch; some grounds, like the MCG, use drop-in pitches grown elsewhere.
+2 Groundsman
+2 Curator | Cricket curator
+2 Golf greenkeeper
 2 Beekeeper | Apiarist
 2 Snow plough driver | Ski patrol
 3 Farrier | Ferrier | Blacksmith

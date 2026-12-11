@@ -6,7 +6,7 @@ Rules: Anything you see, eat, wear, do or celebrate in autumn (fall), by its eve
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (78 answers)
+## Accepted now (84 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -66,7 +66,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grape harvest — Vintage | Grape picking
 - Truffles — Truffle hunting | Truffle dog
 
-### Tier 3: known to fans (27)
+### Tier 3: known to fans (33)
 
 - Fruit bats — Flying foxes
 - Indian summer — Second summer
@@ -76,9 +76,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Moon viewing — Tsukimi
 - Momijigari — Koyo | Autumn leaf viewing
 - Leaf peeping — Leaf peepers
-- Apple bobbing — Bobbing for apples
+- Apple bobbing — Bobbing for apples | Bob for apples
 - Caramel apples — Candy apples | Caramel apple
-- Pecan pie — Sweet potato pie | Cranberry sauce | Stuffing | Cornbread
+- Pecan pie
+- Sweet potato pie
+- Cranberry sauce
+- Stuffing
+- Cornbread
 - Gourds — Gourd | Decorative gourds | Squashes
 - Wreath — Autumn wreath | Door wreath
 - Bushfire burn-offs — Burn-off | Hazard reduction burn | Controlled burn
@@ -90,8 +94,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Monarch butterflies — Butterfly migration
 - Colds — Flu | Flu shot | Flu season | Runny nose | Sniffles
 - Thermos — Flask | Hot water bottle | Heat pack | Wheat bag
-- Woolly socks — Socks | Thick socks | Gloves | Mittens | Earmuffs
-- Knitting — Crochet | Reading | Board games | Indoor games | Movie night
+- Woolly socks — Socks | Thick socks
+- Gloves — Mittens
+- Earmuffs
+- Knitting — Crochet | Reading | Board games | Indoor games | Movie night | Knit
 - Cosy — Cozy | Hygge | Snuggly | Snuggle
 - Spooky — Scary | Spooky season | Haunted house | Haunted houses
 - Darker mornings — Frosty mornings | Frosty | Ice on the car

@@ -6,7 +6,7 @@ Rules: Any animal, machine or gadget that makes a buzzing sound, like a bee, a f
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (83 answers)
+## Accepted now (84 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -83,11 +83,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tinnitus — Ringing in the ears | Ringing ears
 - Crane fly — Daddy long legs | Tsetse fly | Botfly | Deer fly
 
-### Tier 3: known to fans (15)
+### Tier 3: known to fans (16)
 
 - Carpenter bee — Blue-banded bee | Teddy bear bee | Native bee | Stingless bee | Mason bee
 - Hawk moth — Hummingbird hawk-moth | Hummingbird moth
-- Flower chafer — Rose chafer | Dung beetle
+- Flower chafer — Rose chafer
+- Dung beetle
 - Bee-fly — Bombyliid
 - Robber fly
 - Stable fly — Fruit fly | Vinegar fly

@@ -51,9 +51,16 @@ rules: Any exhibit, object, display or everyday museum thing you could see on a 
 2 Lifts | Elevator | Stairs | Escalator | Ramps
 2 Exhibition | Exhibit | Exhibits | Gallery | Galleries | Halls | Rooms
 2 Pharaoh | Sarcophagus | Coffin | Tomb | Egyptian tomb
-2 Hieroglyphics | Hieroglyphs | Rosetta Stone | Papyrus
-2 Totem pole | Masks | Mask | Headdress
-2 Tapestry | Tapestries | Rugs | Quilts | Flags
+2 Hieroglyphics | Hieroglyphs
+2 Rosetta Stone
+2 Papyrus
+2 Totem pole
+2 Masks | Mask
+2 Headdress
+2 Tapestry | Tapestries
+2 Rugs
+2 Quilts
+2 Flags
 2 Clocks | Clock | Old clocks | Grandfather clock | Sundial
 2 Telescope | Microscope | Scientific instruments
 2 Old phones | Old computers | Typewriter | Radio | Gramophone | Record player | Old TV
@@ -69,10 +76,15 @@ rules: Any exhibit, object, display or everyday museum thing you could see on a 
 3 Bog body | Bog bodies
 3 Pendulum | Foucault pendulum
 3 Dodo | Dodo skeleton | Thylacine | Tasmanian tiger
-3 Rocking horse | Penny-farthing | Penny farthing | Old bicycle | Bicycles
+3 Rocking horse | Penny farthing
+3 Penny-farthing | Old bicycle | Bicycles
 3 Wax figures | Waxworks | Wax statues | Mannequins
-3 Holograms | Virtual reality | VR | Projection
-3 Conservator | Curator | Archivist | Restorer
+3 Holograms
+3 Virtual reality | VR
+3 Projection
+3 Conservator | Restorer
+3 Curator
+3 Archivist
 3 Climate control | Dim lights | Humidity meter
 3 Donation box | Donations box | Donations
 3 Lanyard | Visitor badge | Wristband | Sticker

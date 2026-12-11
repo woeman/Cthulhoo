@@ -58,7 +58,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Energy audit — Energy monitor | Smart meter | Check the bill | Read the meter
 - Hot water bottle — Wheat bag | Electric blanket | Heat pack
 - Fix the dripping hot tap — Fix hot water leaks
-- Walk — Ride a bike | Cycle | Public transport | Carpool | Walk to school | Ride to school | Bus
+- Walk — Ride a bike | Cycle | Public transport | Carpool | Walk to school | Ride to school | Bus | Walking
 - Electric car — EV | Electric vehicle | Hybrid car
 - Switch off pool pump — Pool pump timer | Pool pump | Pool cover | Solar pool heating
 - Turn off lights in empty rooms — Lights off when you leave | Turn off lights when leaving

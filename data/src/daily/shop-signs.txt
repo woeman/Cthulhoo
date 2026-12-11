@@ -42,7 +42,9 @@ rules: Any short sign, notice or label commonly shown in or outside a shop, by i
 2 Help wanted | Staff wanted | Now hiring | We're hiring | Job vacancy | Vacancy | Apply within
 2 Under new management | New management | Grand opening | Now open | Opening soon | Coming soon
 2 Gift vouchers available | Gift cards | Gift cards available | Gift vouchers
-2 Lay-by available | Laybuy | Lay-by | Layby | Afterpay available | Afterpay | Zip | Buy now pay later
+2 Lay-by available | Laybuy | Lay-by | Layby
+2 Afterpay available | Afterpay | Buy now pay later
+2 Zip
 2 Free delivery | Free shipping | Click and collect | Click & collect | Home delivery
 2 Free Wi-Fi | Free WiFi | Wifi available | WiFi password
 2 Price match | Price beat | Price match guarantee | Lowest price guaranteed | Price promise
@@ -61,7 +63,13 @@ rules: Any short sign, notice or label commonly shown in or outside a shop, by i
 2 Thank you for shopping with us | Thank you | Thanks for visiting | Please come again | Have a nice day | Come again soon
 2 Made in Australia | Australian made | Locally made | Handmade | Proudly Australian | Australian owned
 2 Fresh | Fresh today | Baked fresh daily | Freshly baked | Hot | Hot food
-2 Gluten free | Vegan | Vegetarian | Halal | Kosher | Organic | Allergy warning | May contain nuts
+2 Gluten free
+2 Vegan
+2 Vegetarian
+2 Halal
+2 Kosher
+2 Organic
+2 Allergy warning | May contain nuts
 2 Locally owned | Family owned | Family business | Small business
 2 Bags 15c | Bags 15 cents | Bring your own bag | BYO bag | No plastic bags | Bags for sale
 2 Recycling | Recycle here | Battery recycling | Soft plastics recycling | Container deposit

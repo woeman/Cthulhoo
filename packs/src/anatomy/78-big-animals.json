@@ -237,11 +237,11 @@
    "tier": 2
   },
   {
-   "answer": "Manta ray",
+   "answer": "Ray",
    "aliases": [
+    "Manta ray",
     "Manta",
     "Stingray",
-    "Ray",
     "Giant manta ray"
    ],
    "tier": 2
@@ -251,13 +251,28 @@
    "aliases": [
     "Ocean sunfish",
     "Mola",
-    "Mola mola",
-    "Oarfish",
-    "Basking shark",
-    "Tiger shark",
-    "Greenland shark",
-    "Megamouth shark"
+    "Mola mola"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Oarfish",
+   "tier": 2
+  },
+  {
+   "answer": "Basking shark",
+   "tier": 2
+  },
+  {
+   "answer": "Tiger shark",
+   "tier": 2
+  },
+  {
+   "answer": "Greenland shark",
+   "tier": 2
+  },
+  {
+   "answer": "Megamouth shark",
    "tier": 2
   },
   {
@@ -276,25 +291,47 @@
   {
    "answer": "Anaconda",
    "aliases": [
-    "Green anaconda",
-    "Python",
-    "Reticulated python",
-    "Burmese python",
-    "Snake",
-    "King cobra",
-    "Boa constrictor"
+    "Green anaconda"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Python",
+   "aliases": [
+    "Reticulated python",
+    "Burmese python"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "King cobra",
+   "tier": 2
+  },
+  {
+   "answer": "Boa constrictor",
+   "tier": 2
+  },
+  {
+   "answer": "Snake",
    "tier": 2
   },
   {
    "answer": "Komodo dragon",
    "aliases": [
     "Komodo dragons",
-    "Komodo",
-    "Perentie",
+    "Komodo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Perentie",
+   "tier": 2
+  },
+  {
+   "answer": "Monitor lizard",
+   "aliases": [
     "Goanna",
-    "Lace monitor",
-    "Monitor lizard"
+    "Lace monitor"
    ],
    "tier": 2
   },
@@ -378,12 +415,23 @@
   {
    "answer": "Plesiosaur",
    "aliases": [
-    "Mosasaurus",
-    "Mosasaur",
-    "Ichthyosaur",
-    "Liopleurodon",
     "Elasmosaurus"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Mosasaurus",
+   "aliases": [
+    "Mosasaur"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ichthyosaur",
+   "tier": 2
+  },
+  {
+   "answer": "Liopleurodon",
    "tier": 2
   },
   {
@@ -456,17 +504,33 @@
    "tier": 2
   },
   {
-   "answer": "Great Dane",
+   "answer": "Big dog",
    "aliases": [
-    "Mastiff",
-    "English Mastiff",
-    "Saint Bernard",
-    "St Bernard",
-    "Newfoundland",
-    "Irish Wolfhound",
-    "Big dog",
+    "Great Dane",
     "Big dogs"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Mastiff",
+   "aliases": [
+    "English Mastiff"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Saint Bernard",
+   "aliases": [
+    "St Bernard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Newfoundland",
+   "tier": 2
+  },
+  {
+   "answer": "Irish Wolfhound",
    "tier": 2
   },
   {
@@ -487,15 +551,23 @@
    ]
   },
   {
-   "answer": "Manatee",
+   "answer": "Sea cow",
    "aliases": [
+    "Manatee",
     "Manatees",
-    "Dugong",
-    "Dugongs",
-    "Sea cow",
-    "Sea cows",
-    "Steller's sea cow"
+    "Sea cows"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Dugong",
+   "aliases": [
+    "Dugongs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Steller's sea cow",
    "tier": 2
   },
   {
@@ -510,14 +582,34 @@
   },
   {
    "answer": "Goliath beetle",
+   "tier": 2
+  },
+  {
+   "answer": "Atlas moth",
+   "tier": 2
+  },
+  {
+   "answer": "Hercules beetle",
+   "tier": 2
+  },
+  {
+   "answer": "Goliath birdeater",
+   "tier": 2
+  },
+  {
+   "answer": "Huntsman spider",
+   "tier": 2
+  },
+  {
+   "answer": "Stick insect",
    "aliases": [
-    "Atlas moth",
-    "Hercules beetle",
-    "Goliath birdeater",
-    "Huntsman spider",
-    "Stick insect",
-    "Giant stick insect",
-    "Giant weta",
+    "Giant stick insect"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant weta",
+   "aliases": [
     "Weta"
    ],
    "tier": 2
@@ -563,13 +655,26 @@
   {
    "answer": "Giant anteater",
    "aliases": [
-    "Anteater",
-    "Giant armadillo",
-    "Armadillo",
-    "Giant sloth",
-    "Megatherium",
-    "Glyptodon"
+    "Anteater"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant armadillo",
+   "aliases": [
+    "Armadillo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Giant sloth",
+   "aliases": [
+    "Megatherium"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Glyptodon",
    "tier": 2
   },
   {

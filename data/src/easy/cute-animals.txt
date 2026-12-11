@@ -49,7 +49,19 @@ rules: Any animal widely thought of as cute or adorable, including baby animals 
 2 Fawn | Deer | Bambi | Baby deer
 2 Owl | Owls | Owlet | Baby owl
 2 Parrot | Parrots | Budgie | Budgerigar | Cockatiel | Lovebird | Lovebirds
-2 Pomeranian | Corgi | Pug | Golden retriever | Labrador | Shih tzu | Cavoodle | Spoodle | Beagle | Dachshund | Sausage dog | Chihuahua | Maltese | Samoyed
+2 Pomeranian
+2 Corgi
+2 Pug
+2 Golden retriever
+2 Labrador
+2 Shih tzu
+2 Cavoodle
+2 Spoodle
+2 Beagle
+2 Dachshund | Sausage dog
+2 Chihuahua
+2 Maltese
+2 Samoyed
 2 Monkey | Monkeys | Baby monkey | Capuchin | Marmoset | Pygmy marmoset | Tamarin
 2 Baby gorilla | Baby chimp | Baby orangutan | Orangutan
 2 Lemur | Lemurs | Ring-tailed lemur
@@ -67,7 +79,7 @@ rules: Any animal widely thought of as cute or adorable, including baby animals 
 2 Seahorse | Seahorses | Sea horse
 2 Octopus | Baby octopus | Dumbo octopus
 2 Beluga | Beluga whale
-2 Manatee | Manatees | Dugong | Sea cow
+2 Sea cow | Manatee | Manatees | Dugong
 2 Puffin | Puffins
 2 Hummingbird | Hummingbirds
 2 Robin | Robins

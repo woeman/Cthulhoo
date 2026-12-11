@@ -13,7 +13,9 @@ rules: Any boat, structure, piece of gear, job, animal or business you might fin
 1 Rope | Ropes | Mooring line | Mooring lines | Lines | Dock line
 1 Anchor | Anchors | Ankor
 1 Fishing boat | Fishing boats | Trawler | Trawlers | Fishing charter | Charter boat
-1 Speedboat | Speed boat | Powerboat | Motorboat | Motor boat | Runabout | Tinnie | Tinny | Dinghy | Tender
+1 Speedboat | Speed boat | Powerboat | Motorboat | Motor boat | Runabout
+1 Tinnie | Tinny
+1 Dinghy | Tender
 2 Catamaran | Catamarans | Cat | Trimaran
 2 Jet ski | Jetski | Jet skis | Personal watercraft | PWC | Wave runner | Waverunner
 2 Kayak | Kayaks | Canoe | Canoes | Paddleboard | Paddle board | SUP | Stand up paddleboard
@@ -25,7 +27,8 @@ rules: Any boat, structure, piece of gear, job, animal or business you might fin
 2 Fender | Fenders | Boat fender | Bumper | Bumpers
 2 Lifebuoy | Life buoy | Life ring | Lifering | Life preserver | Lifesaver ring
 2 Life jacket | Life jackets | Lifejacket | Life vest | PFD
-2 Boat ramp | Ramp | Slipway | Launching ramp | Boat trailer | Trailer
+2 Boat ramp | Ramp | Slipway | Launching ramp
+2 Boat trailer | Trailer
 2 Fuel dock | Fuel pump | Fuel bowser | Petrol pump
 2 Boat shed | Boatshed | Boat sheds | Dry stack | Boat storage | Boathouse
 2 Crane | Travel lift | Boat lift | Hoist | Forklift
@@ -39,14 +42,18 @@ rules: Any boat, structure, piece of gear, job, animal or business you might fin
 2 Yacht club | Sailing club | Boat club | Clubhouse
 2 Restaurant | Restaurants | Cafe | Café | Cafes | Seafood restaurant | Fish and chip shop | Fish and chips
 2 Chandlery | Ship chandler | Chandler | Marine shop | Boat shop | Marine store
-2 Mechanic | Marine mechanic | Shipwright | Boat builder | Rigger | Sailmaker
+2 Mechanic | Marine mechanic
+2 Shipwright | Boat builder
+2 Rigger
+2 Sailmaker
 2 Outboard motor | Outboard | Outboards | Engine | Inboard
 2 Propeller | Propellers | Prop
 2 Flags | Flag | Burgee | Pennant | Ensign
 2 Seaweed | Barnacles | Barnacle | Algae | Oysters | Mussels
 2 Lights | Lighthouse | Navigation lights | Beacon | Leading lights
 2 Breakwater | Breakwaters | Sea wall | Seawall | Rock wall | Groyne
-2 Boardwalk | Promenade | Walkway | Gangway | Gangplank | Brow
+2 Boardwalk | Promenade | Walkway
+2 Gangway | Gangplank | Brow
 2 Wind | Breeze | Wind vane | Windsock | Weather station
 2 Showers | Toilets | Amenities | Laundry
 2 Parking | Car park | Carpark | Trailer parking
@@ -56,7 +63,10 @@ rules: Any boat, structure, piece of gear, job, animal or business you might fin
 2 Ice | Ice machine | Ice box | Esky | Cooler
 3 Dolphins | Dolphin | Seals | Seal | Sea lion | Sea lions
 3 Jellyfish | Bluebottle | Bluebottles
-3 Kingfisher | Heron | Egret | Terns | Tern
+3 Kingfisher
+3 Heron
+3 Egret
+3 Terns | Tern
 3 Wakeboard | Water skis | Water skiing | Ski boat | Wakeboarding
 3 Sailing school | Learn to sail | Sailing lessons | Optimists | Opti dinghies
 3 Regatta | Race | Sailing race | Twilight race

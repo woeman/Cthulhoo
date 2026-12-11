@@ -6,7 +6,7 @@ Rules: Any job, trade or profession, paid or not, by its everyday name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (138 answers)
+## Accepted now (146 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -64,7 +64,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Designer — Graphic designer | Fashion designer
 - Salesperson — Sales rep | Real estate agent | Estate agent | Realtor
 
-### Tier 3: known to fans (73)
+### Tier 3: known to fans (76)
 
 - Lifeguard — Lifesaver
 - Zookeeper
@@ -88,11 +88,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Model
 - YouTuber — Influencer | Streamer
 - Detective — Private investigator | Spy
-- Undertaker — Funeral director | Mortician | Embalmer | Gravedigger
+- Undertaker — Funeral director | Mortician
+- Embalmer
+- Gravedigger
 - Diver — Commercial diver | Deep-sea diver
 - Sailor — Captain | Ship's captain | Lighthouse keeper
 - Blacksmith — Farrier
-- Shearer — Jackaroo | Jillaroo | Stockman
+- Shearer
+- Jackaroo — Jillaroo | Stockman
 - Tour guide — Park ranger | Ranger
 - Crane operator — Forklift driver
 - Train driver — Engine driver | Conductor
@@ -140,7 +143,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dishwasher
 - Fruit picker
 
-### Tier 4: obscure (14)
+### Tier 4: obscure (19)
 
 - Cartographer
 - Archaeologist — Palaeontologist | Paleontologist
@@ -148,7 +151,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sommelier
 - Chimney sweep
 - Taxidermist
-- Cooper — Wheelwright | Thatcher | Cobbler | Chandler | Fletcher
+- Cooper
+- Wheelwright
+- Thatcher
+- Cobbler
+- Chandler
+- Fletcher
 - Auctioneer
 - Stenographer — Court reporter
 - Lexicographer

@@ -157,19 +157,46 @@
   {
    "answer": "Flossie",
    "aliases": [
-    "Flossie and Glossie",
-    "Glossie",
-    "Racer",
-    "Pacer",
-    "Reckless",
-    "Speckless",
-    "Fearless",
-    "Peerless",
-    "Ready",
-    "Steady"
+    "Flossie and Glossie"
    ],
    "tier": 5,
    "lore": "L. Frank Baum, author of The Wizard of Oz, gave Santa ten reindeer with rhyming names in a 1902 book."
+  },
+  {
+   "answer": "Glossie",
+   "tier": 5
+  },
+  {
+   "answer": "Racer",
+   "tier": 5
+  },
+  {
+   "answer": "Pacer",
+   "tier": 5
+  },
+  {
+   "answer": "Reckless",
+   "tier": 5
+  },
+  {
+   "answer": "Speckless",
+   "tier": 5
+  },
+  {
+   "answer": "Fearless",
+   "tier": 5
+  },
+  {
+   "answer": "Peerless",
+   "tier": 5
+  },
+  {
+   "answer": "Ready",
+   "tier": 5
+  },
+  {
+   "answer": "Steady",
+   "tier": 5
   },
   {
    "answer": "Niko",

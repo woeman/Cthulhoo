@@ -152,11 +152,11 @@
    "tier": 2
   },
   {
-   "answer": "Greyhound",
+   "answer": "Dog",
    "aliases": [
+    "Greyhound",
     "Greyhounds",
     "Whippet",
-    "Dog",
     "Dogs",
     "Border collie",
     "Kelpie"
@@ -277,7 +277,7 @@
   {
    "answer": "Speedboat",
    "aliases": [
-    "Jet ski",
+    "Jetski",
     "Racing boat",
     "Hydroplane",
     "Powerboat"

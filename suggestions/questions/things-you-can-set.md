@@ -6,7 +6,7 @@ Rules: Anything you can set or that can set: clocks and timers, goals and rules,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (73 answers)
+## Accepted now (76 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sun — Sunset | Sun sets
 - Rules — Rule | House rules | Ground rules
 
-### Tier 2: common (17)
+### Tier 2: common (20)
 
 - Jelly — Jellies | Jello | Jelly set
 - Concrete — Cement | Mortar | Plaster | Grout
@@ -41,7 +41,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hair — Your hair | Curls | Hairdo | Hairstyle
 - Password — Passwords | PIN | Pin number | Passcode | Code
 - Ringtone — Wallpaper | Settings | Preferences | Profile | Phone settings
-- Thermostat — Temperature | Air conditioner | Aircon | Heater | Oven | Oven temperature
+- Thermostat — Temperature
+- Air conditioner — Aircon
+- Heater
+- Oven — Oven temperature
 
 ### Tier 3: known to fans (38)
 

@@ -35,7 +35,9 @@ section: Stats in life
 3 Specialist teachers | Library | Health
 3 Student number | Student ID
 3 Homeroom | Roll class | Home group
-4 Quartile | Quartiles | Percentile | Band
+4 Quartile | Quartiles
+4 Percentile
+4 Band
 4 Learning support | Individual learning plan | ILP | IEP
 6 Victorian Curriculum level :: Some Australian schools report students against curriculum levels rather than grades, from Foundation to Level 10.
 x Lunch order | Canteen menu :: Found at school, but not on a report.

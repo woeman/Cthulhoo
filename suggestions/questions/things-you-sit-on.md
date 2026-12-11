@@ -6,7 +6,7 @@ Rules: Anything people sit on, from chairs and couches to bikes, horses, swings,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (62 answers)
+## Accepted now (70 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,14 +23,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Swing — Swings | Swing set | Tyre swing | Rope swing | Porch swing
 - Toilet — Loo | Dunny | Toilet seat | Potty | Lav | Lavatory | Toilette
 
-### Tier 2: common (31)
+### Tier 2: common (37)
 
 - Bean bag — Bean bag chair | Bean bags
 - Rocking chair — Rocker | Recliner | Recliner chair | La-Z-Boy | Massage chair
 - Deck chair — Camp chair | Camping chair | Folding chair | Banana lounge | Sun lounger | Lounger | Picnic chair
 - Car seat — Booster seat | Booster | Seat | Seats | Front seat | Back seat
 - Bus seat — Train seat | Plane seat | Aeroplane seat | Tram seat | Bus | Train | Plane
-- Highchair — Baby chair | Bouncer | Pram | Stroller
+- Highchair — Baby chair
+- Bouncer
+- Pram — Stroller
 - Wheelchair — Mobility scooter
 - Throne — Thrones | King's throne
 - Cushion — Cushions | Pillow | Pillows | Floor cushion | Pouffe | Pouf | Ottoman
@@ -43,7 +45,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Motorbike — Motorcycle | Scooter | Moped | Quad bike | Jet ski | Skateboard | Hoverboard
 - Lap — Someone's lap | Mum's lap | Dad's lap | Santa's lap | Knee | Knees
 - Shoulders — Someone's shoulders | Dad's shoulders | Piggyback
-- Seesaw — Merry-go-round | Roundabout | Slide | Monkey bars | Climbing frame
+- Seesaw
+- Merry-go-round — Roundabout
+- Slide
+- Monkey bars
+- Climbing frame
 - Rocking horse — Hobby horse | Ride-on toy | Ride-on car | Ride on | Trike toy
 - Boat — Kayak | Canoe | Surfboard | Paddleboard | Rowing boat | Lilo | Pool float | Inflatable | Pool noodle
 - Fit ball — Swiss ball | Exercise ball | Yoga ball | Gym ball | Bouncy ball | Space hopper
@@ -57,7 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cinema seat — Theatre seat | Movie seat
 - Bath — Bathtub | Bath edge | Spa | Hot tub | Shower stool
 
-### Tier 3: known to fans (20)
+### Tier 3: known to fans (22)
 
 - Chaise longue — Chaise lounge | Chaise | Daybed
 - Loveseat — Two-seater | Chesterfield | Divan | Sectional | Modular
@@ -73,7 +79,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bucket seat — Racing seat | Gaming chair
 - Director's chair — Barber's chair | Barber chair | Dentist's chair | Dentist chair
 - Pillion — Pillion seat | Sidecar
-- Rickshaw — Tuk-tuk | Cart | Wagon | Carriage | Buggy | Sulky
+- Rickshaw — Tuk tuk
+- Cart — Wagon
+- Carriage — Buggy | Sulky
 - Sedan chair
 - Howdah
 - Shooting stick

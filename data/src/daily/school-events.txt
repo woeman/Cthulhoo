@@ -26,7 +26,11 @@ rules: Any regular school event, day or occasion in a school year, by its everyd
 2 NAPLAN | Naplan | National tests | SATs | Standardised tests
 2 Harmony Day | Harmony week
 2 Anzac Day service | Anzac Day assembly | Remembrance Day | Anzac service | Remembrance Day service
-2 Mufti day | Free dress day | Casual clothes day | Dress-up day | Pyjama day | Crazy hair day | Odd socks day | Crazy sock day
+2 Mufti day | Free dress day | Casual clothes day
+2 Dress-up day
+2 Pyjama day
+2 Crazy hair day
+2 Odd socks day | Crazy sock day
 2 Science fair | Science week | Science expo
 2 Talent quest | Talent show | School talent show
 2 Fun run | Colour run | Walkathon | Readathon
@@ -53,7 +57,9 @@ rules: Any regular school event, day or occasion in a school year, by its everyd
 2 Pupil free day | Staff development day | Curriculum day | Professional development day | PD day | Student free day | Teacher only day | Inset day
 2 Report day | Reports | Report cards
 2 Fire drill | Lockdown drill | Evacuation drill | Emergency drill | Drill
-2 Immunisations | Vaccinations | School vaccinations | Needles day | Dental van | Hearing test
+2 Immunisations | Vaccinations | School vaccinations | Needles day
+2 Dental van
+2 Hearing test
 2 Year book | Yearbook
 2 Sports trials | Tryouts | Trials
 2 Chess club | Clubs day | Club day

@@ -98,7 +98,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rope — Line through a pulley
 - Ball — Feed the ball
 - Striker — Forward | Teammate
-- Tamagotchi — Virtual pet | Nintendogs
+- Virtual pet — Tamagotchi | Nintendogs
 - Ant farm — Ants
 - Bees — Beehive
 - Butterflies

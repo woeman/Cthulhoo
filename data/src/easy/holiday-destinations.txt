@@ -33,10 +33,15 @@ rules: Any country, city, island, resort town or kind of place that people trave
 2 Greece | Greek islands | Santorini | Mykonos | Athens | Crete
 2 Croatia | Dubrovnik | Split
 2 Portugal | Lisbon | Algarve
-2 England | UK | United Kingdom | Scotland | Edinburgh | Ireland | Dublin | Wales
+2 England | UK | United Kingdom
+2 Scotland | Edinburgh
+2 Ireland | Dublin
+2 Wales
 2 Germany | Berlin | Munich | Switzerland | Swiss Alps | Austria | Vienna
 2 Netherlands | Amsterdam | Holland
-2 Iceland | Norway | Fjords | Northern lights | Lapland | Finland
+2 Iceland | Northern lights
+2 Norway | Fjords
+2 Lapland | Finland
 2 USA | America | United States | Los Angeles | LA | Las Vegas | Vegas | San Francisco | Miami | Orlando
 2 Canada | Vancouver | Toronto | Banff | Whistler
 2 Mexico | Cancún | Cancun | Tulum
@@ -54,8 +59,13 @@ rules: Any country, city, island, resort town or kind of place that people trave
 2 Dubai | Abu Dhabi | United Arab Emirates | UAE
 2 Egypt | Pyramids | Cairo | Nile cruise
 2 Morocco | Marrakesh | Marrakech
-2 South Africa | Cape Town | Safari | Kenya | Kruger
-2 Vanuatu | New Caledonia | Noumea | Cook Islands | Rarotonga | Samoa | Tonga
+2 South Africa | Cape Town | Safari | Kruger
+2 Kenya
+2 Vanuatu
+2 New Caledonia | Noumea
+2 Cook Islands | Rarotonga
+2 Samoa
+2 Tonga
 2 Tahiti | Bora Bora | French Polynesia
 2 Peru | Machu Picchu | Cusco
 2 Brazil | Rio | Rio de Janeiro | Argentina | Buenos Aires | Chile | Patagonia
@@ -70,7 +80,11 @@ rules: Any country, city, island, resort town or kind of place that people trave
 3 Kangaroo Island | Phillip Island | Fraser Island | K'gari | Magnetic Island | Lord Howe Island
 3 Great Ocean Road | Twelve Apostles | Grampians | Margaret River | Broome | Kakadu | Kimberley
 3 Hunter Valley | Barossa | Barossa Valley | Yarra Valley
-3 Jervis Bay | Port Stephens | Coffs Harbour | Port Macquarie | South Coast | Batemans Bay
+3 Jervis Bay
+3 Port Stephens
+3 Coffs Harbour
+3 Port Macquarie
+3 South Coast | Batemans Bay
 3 Daintree | Mission Beach
 3 Monaco | Monte Carlo | Malta | Cyprus | Sicily | Sardinia | Amalfi Coast | Capri | Lake Como | Cinque Terre
 3 Prague | Budapest | Kraków | Krakow | Czech Republic | Hungary | Poland
@@ -82,7 +96,11 @@ rules: Any country, city, island, resort town or kind of place that people trave
 3 Mauritius | Seychelles | Zanzibar | Madagascar
 3 Tanzania | Serengeti | Kilimanjaro | Botswana | Okavango
 3 Costa Rica | Panama | Galápagos | Galapagos | Ecuador
-3 Alaska | Yellowstone | Grand Canyon | Yosemite | Niagara Falls
+3 Alaska
+3 Yellowstone
+3 Grand Canyon
+3 Yosemite
+3 Niagara Falls
 3 Disneyland Hong Kong | Legoland
 6 Tristan da Cunha :: The most remote inhabited island on Earth, in the South Atlantic. There is no airport, so visitors must sail for about six days from Cape Town.
 x Home | Work | School | Office :: That is where you go when the holiday is over!

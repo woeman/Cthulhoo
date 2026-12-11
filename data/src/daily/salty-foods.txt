@@ -15,7 +15,8 @@ rules: Any food that tastes clearly salty, whether naturally, from curing or bri
 1 Pickles | Pickle | Gherkin | Gherkins | Dill pickle | Pickled cucumber | Pikles
 1 Soy sauce | Soya sauce | Soy | Shoyu | Tamari | Soy sorce
 2 Anchovy | Anchovies | Anchovie | Anchovys | Anchovey
-2 Salami | Salamis | Pepperoni | Chorizo | Salame
+2 Salami | Salamis | Pepperoni | Salame
+2 Chorizo
 2 Ham | Hams | Prosciutto | Prosciuto | Jamón | Jamon | Serrano ham | Parma ham
 2 Sausage | Sausages | Snag | Snags | Hot dog | Frankfurt | Frankfurter | Saveloy | Cheerio | Cocktail frankfurts
 2 Beef jerky | Jerky | Biltong | Dried beef | Beef jurky
@@ -57,7 +58,11 @@ rules: Any food that tastes clearly salty, whether naturally, from curing or bri
 2 Bacon bits | Bacos
 2 Salted fish | Dried fish | Ikan bilis | Dried anchovies | Dried shrimp | Bombay duck
 2 Spam | Luncheon meat | Devon | Fritz | Polony | Belgium sausage | Bologna
-2 Pastrami | Bresaola | Pancetta | Speck | Guanciale
+2 Pastrami
+2 Bresaola
+2 Pancetta
+2 Speck
+2 Guanciale
 3 Umeboshi | Pickled plum | Salted plum | Ume
 3 Preserved lemon | Preserved lemons | Salted lemon
 3 Natto | Nattō

@@ -816,11 +816,18 @@
   },
   {
    "answer": "Kia ora",
-   "aliases": [
-    "Ka pai",
-    "Chur",
-    "Sweet as"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ka pai",
+   "tier": 3
+  },
+  {
+   "answer": "Chur",
+   "tier": 3
+  },
+  {
+   "answer": "Sweet as",
    "tier": 3
   },
   {

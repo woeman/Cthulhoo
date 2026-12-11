@@ -6,7 +6,7 @@ Rules: Any animal, wild or kept, for which fish is a big part of its diet. Group
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (157 answers)
+## Accepted now (163 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Seagull — Gull | Gulls | Seagulls | Silver gull
 - Crocodile — Crocodiles | Croc | Saltwater crocodile | Saltie | Crocodille | Crocadile
 
-### Tier 2: common (68)
+### Tier 2: common (74)
 
 - Sea lion — Sea lions | Australian sea lion | Steller sea lion | Californian sea lion
 - Osprey — Ospreys | Fish hawk | Ospray
@@ -64,7 +64,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Electric eel — Electric eels
 - Arapaima — Pirarucu
 - Catfish — Wels catfish
-- Walleye — Zander | Perch | Redfin
+- Walleye
+- Zander
+- Perch — Redfin
 - Snakehead — Snakeheads
 - Gar — Alligator gar | Longnose gar | Garfish
 - Bluefish — Tailor
@@ -87,7 +89,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tiger — Tigers | Bengal tiger
 - Polar bear — Polar bears
 - Sperm whale — Sperm whales
-- Humpback whale — Humpback | Minke whale | Fin whale | Bryde's whale | Sei whale
+- Humpback whale — Humpback
+- Minke whale
+- Fin whale
+- Bryde's whale
+- Sei whale
 - Beluga — Beluga whale | Belugas | White whale
 - Narwhal — Narwhals | Narwal
 - Porpoise — Porpoises | Harbour porpoise | Vaquita

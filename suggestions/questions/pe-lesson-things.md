@@ -6,7 +6,7 @@ Rules: Any game, sport, exercise, piece of gear or thing you'd see in a school P
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (102 answers)
+## Accepted now (103 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Soccer
 - Basketball — Baskettball
 
-### Tier 2: common (73)
+### Tier 2: common (74)
 
 - Netball
 - Cricket
@@ -38,7 +38,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rounders — Kickball | Danish rounders | Newcombe ball | Newcombe
 - Capture the flag
 - Tag games — Tiggy | Tip | Chasey | Chasings | Freeze tag | Stuck in the mud
-- Bullrush — British bulldog | Red rover
+- Bullrush — British bulldog
+- Red rover
 - Skipping — Skipping rope | Jump rope | Jumping rope | Skipping ropes
 - Hula hoops — Hula hoop | Hoola hoop
 - Bean bags — Beanbag

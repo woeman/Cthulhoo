@@ -36,7 +36,11 @@ rules: Any product commonly sold with a manufacturer's warranty or guarantee aga
 2 Printer | Scanner | Monitor | Keyboard | Mouse | Router | Modem
 2 Speaker | Bluetooth speaker | Soundbar | Stereo | Sound system | Home theatre
 2 Fitness tracker | Fitbit | Garmin | Treadmill | Exercise bike | Rowing machine | Gym equipment
-2 Hair dryer | Hairdryer | Straightener | Hair straightener | Curling iron | Shaver | Electric toothbrush | Razor
+2 Hair dryer | Hairdryer
+2 Straightener | Hair straightener
+2 Curling iron
+2 Shaver | Razor
+2 Electric toothbrush
 2 Solar panels | Solar | Solar system | Home battery | Inverter | Tesla Powerwall
 2 Roof | New roof | Roofing | Gutters | Guttering
 2 House | New home | New house | Home | Building work | Renovation | Extension | Kitchen
@@ -47,7 +51,9 @@ rules: Any product commonly sold with a manufacturer's warranty or guarantee aga
 2 Water tank | Rainwater tank | Water filter | Water purifier
 2 Shed | Garden shed | Carport | Pergola | Fence | Gates
 2 Trampoline | Play equipment | Swing set | Cubby house
-2 BBQ | Barbecue | Grill | Pizza oven | Smoker | Weber
+2 BBQ | Barbecue | Grill | Weber
+2 Pizza oven
+2 Smoker
 2 Boat | Outboard motor | Jet ski | Kayak
 2 Motorbike | Motorcycle | Caravan | Camper | Motorhome | Trailer
 2 Tent | Camping gear | Sleeping bag | Esky | Cooler | Camp fridge
@@ -64,11 +70,16 @@ rules: Any product commonly sold with a manufacturer's warranty or guarantee aga
 3 Plumbing work | Electrical work | Plumber's work | Repairs | Car repairs | Car service | Panel beating
 3 Dental work | Dental implant | Crown | Braces | Invisalign
 3 Artificial grass | Turf | Synthetic turf
-3 Pavers | Concrete | Driveway | Retaining wall | Decking | Deck
+3 Pavers
+3 Concrete | Driveway
+3 Retaining wall
+3 Decking | Deck
 3 Waterproofing | Shower screen | Shower | Toilet | Bathroom | Taps | Vanity
 3 Air purifier | Dehumidifier | Humidifier
 3 Sewing machine | Overlocker
-3 3D printer | Drone | VR headset
+3 3D printer
+3 Drone
+3 VR headset
 3 Electric car | EV | Tesla | Car charger | EV charger
 3 Car paint protection | Paint protection | Window tinting | Tint | Rust proofing | Undercoating
 3 Second-hand goods | Refurbished phone | Refurbished laptop | Refurbished | Ex-demo

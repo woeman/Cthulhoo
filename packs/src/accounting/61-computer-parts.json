@@ -156,8 +156,13 @@
   {
    "answer": "USB port",
    "aliases": [
-    "USB",
-    "USB stick",
+    "USB"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "USB stick",
+   "aliases": [
     "Flash drive",
     "Thumb drive",
     "Pen drive"

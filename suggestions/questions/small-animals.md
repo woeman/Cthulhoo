@@ -6,7 +6,7 @@ Rules: Any animal that is small, roughly pet-sized or smaller, from mice and fro
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (79 answers)
+## Accepted now (84 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Guinea pig — Guinea pigs | Ginea pig
 - Bee — Bees | Honey bee | Bumblebee
 
-### Tier 2: common (46)
+### Tier 2: common (51)
 
 - Rat — Rats
 - Gerbil — Gerbils | Chinchilla | Degu
@@ -42,7 +42,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kitten — Kittens | Puppy | Puppies | Chihuahua | Chiuaua
 - Hedgehog — Hedgehogs
 - Bat — Bats | Microbat | Bumblebee bat
-- Shrew — Shrews | Vole | Voles | Mole | Moles | Dormouse
+- Shrew — Shrews
+- Vole — Voles
+- Mole — Moles
+- Dormouse
 - Turtle — Small turtle | Baby turtle | Hatchling turtle | Tortoise
 - Crab — Crabs | Hermit crab | Soldier crab | Fiddler crab
 - Shrimp — Prawn | Krill | Sea monkey | Sea monkeys | Brine shrimp
@@ -52,7 +55,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Newt — Salamander | Axolotl
 - Cockroach — Cockroaches | Roach | Silverfish | Earwig
 - Flea — Fleas | Tick | Ticks | Mite | Mites | Louse | Lice | Head lice | Nits
-- Centipede — Millipede | Slater | Slaters | Woodlouse | Pill bug | Roly poly
+- Centipede
+- Millipede
+- Slater — Slaters | Woodlouse | Pill bug | Roly poly
 - Wasp — Wasps | Hornet
 - Sugar glider — Feathertail glider | Pygmy possum | Possum
 - Quokka — Quokkas | Bilby | Bandicoot

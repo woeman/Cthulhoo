@@ -18,11 +18,19 @@ rules: Any job whose main purpose is helping, caring for, protecting, teaching o
 2 Pharmacist | Chemist
 2 Vet | Veterinarian
 2 Librarian | Library worker
-2 Childcare worker | Child care worker | Early childhood educator | Kindy teacher | Nanny | Babysitter | Au pair
+2 Childcare worker | Child care worker | Early childhood educator | Kindy teacher
+2 Nanny | Babysitter | Au pair
 2 Charity worker | Volunteer | Aid worker | Red Cross worker | Salvos | Salvation Army | Vinnies
 2 Lawyer | Solicitor | Legal aid lawyer | Barrister | Advocate
-2 Physio | Physiotherapist | Occupational therapist | OT | Speech pathologist | Speech therapist
-2 Chaplain | Priest | Minister | Pastor | Imam | Rabbi | Nun
+2 Physio | Physiotherapist
+2 Occupational therapist | OT
+2 Speech pathologist | Speech therapist
+2 Chaplain
+2 Priest
+2 Minister | Pastor
+2 Imam
+2 Rabbi
+2 Nun
 2 SES volunteer | SES | Rescue worker | Search and rescue | Lifeboat crew | Coast guard
 2 Interpreter | Translator | Sign language interpreter | Auslan interpreter
 2 Crossing guard | Lollipop lady | Lollipop man | School crossing supervisor
@@ -61,7 +69,9 @@ rules: Any job whose main purpose is helping, caring for, protecting, teaching o
 3 Remedial massage therapist | Massage therapist | Masseuse
 3 Diplomat | Ambassador | Consul
 3 Union organiser | Union rep | Delegate
-3 Mechanic | Roadside assistance | NRMA patrol | RACV patrol | Tow truck driver
+3 Mechanic
+3 Roadside assistance | NRMA patrol | RACV patrol
+3 Tow truck driver
 3 IT support | Tech support
 3 Kids' entertainer | Clown | Magician | Party entertainer
 3 Music therapist | Art therapist | Play therapist

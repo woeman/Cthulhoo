@@ -6,7 +6,7 @@ Rules: Any item, service, job or task that commonly goes with moving to a new ho
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (67 answers)
+## Accepted now (71 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Change of address — New address | Update address | Address change | Redirect mail | Mail redirection | Mail redirect
 - Keys — Key | New keys | House keys | Handing back keys | Key handover | Lock change | Changing the locks
 
-### Tier 2: common (36)
+### Tier 2: common (40)
 
 - Marker — Markers | Texta | Textas | Sharpie | Permanent marker | Labels | Labelling boxes | Label boxes
 - Trolley — Hand truck | Dolly | Sack truck | Furniture dolly | Moving dolly | Furniture trolley
@@ -36,7 +36,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Inspection — Condition report | Final inspection | Entry condition report | Exit inspection | Rental inspection
 - Electricity — Power | Connect power | Utilities | Gas | Water | Connect utilities | Disconnect utilities
 - Internet — Wi-Fi | NBN | Broadband | Phone | Modem | Router
-- Driver's licence — Licence | Rego | Car registration | Update licence | Electoral roll | Enrolment | Medicare | Bank | Bank details
+- Driver's licence — Licence | Update licence
+- Rego — Car registration
+- Electoral roll — Enrolment
+- Medicare
+- Bank — Bank details
 - Mail — Post | Mail redirection service | Australia Post | Post office box | PO box | Letterbox
 - Garage sale — Selling stuff | Decluttering | Declutter | Op shop | Donating | Charity bins | Facebook Marketplace | Marketplace | Gumtree
 - Rubbish — Skip bin | Skip | Tip run | Tip | Hard rubbish | Council clean-up | Rubbish bags | Garbage bags | Bin bags

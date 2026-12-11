@@ -6,7 +6,7 @@ Rules: Any dish, sausage, bread, cake or snack from German cooking, by its Germa
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (151 answers)
+## Accepted now (152 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Currywurst — Curry sausage | Currywurst mit Pommes
 - Apple strudel — Apfelstrudel | Strudel | Apple strudle | Strudl
 
-### Tier 2: common (108)
+### Tier 2: common (109)
 
 - Bockwurst — Bock sausage
 - Weisswurst — White sausage | Weisswürste | Bavarian white sausage
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grünkohl — Gruenkohl | Grünkohl mit Pinkel | Kale and Pinkel | Braunkohl
 - Himmel und Erde — Heaven and earth
 - Labskaus — Lobscouse
-- Rollmops — Rollmop | Rollmöpse | Pickled herring | Bismarck herring | Bismarckhering | Matjes | Matjeshering | Brathering
+- Pickled herring — Rollmops | Rollmop | Rollmöpse | Bismarck herring | Bismarckhering | Matjes | Matjeshering | Brathering
 - Fischbrötchen — Fish roll | Bismarckbrötchen
 - Flammkuchen — Tarte flambée | Flammekueche | Flammkuche
 - Zwiebelkuchen — Onion tart | Onion cake | Zwiebelkuche
@@ -85,7 +85,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Herrentorte
 - Sachertorte — Sacher cake
 - Linzer torte — Linzer
-- Gugelhupf — Kugelhopf | Guglhupf | Napfkuchen | Marmorkuchen | Marble cake
+- Gugelhupf — Kugelhopf | Guglhupf | Napfkuchen
+- Marmorkuchen — Marble cake
 - Berliner — Krapfen | Pfannkuchen doughnut | Berliner Pfannkuchen | Jam doughnut | Kreppel | Berliners
 - Kaiserschmarrn — Kaiserschmarren | Schmarrn | Emperor's mess | Shredded pancake
 - Dampfnudeln — Dampfnudel | Germknödel | Rohrnudeln | Buchteln

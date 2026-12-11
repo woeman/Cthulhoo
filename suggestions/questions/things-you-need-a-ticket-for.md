@@ -6,7 +6,7 @@ Rules: Any event, place, ride or trip that usually needs a ticket, pass or booki
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (48 answers)
+## Accepted now (55 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Theatre — Theater | Play | Plays | Musical | Musicals | Show | Shows | Ballet | Opera | Pantomime
 - Museum — Museums | Art gallery | Gallery | Exhibition
 
-### Tier 2: common (29)
+### Tier 2: common (36)
 
 - Ferry — Ferries | Boat | Boat trip | Cruise | Ship
 - Tram — Trams | Light rail
@@ -34,10 +34,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ride — Rides | Roller coaster | Ferris wheel
 - Car park — Parking | Parking ticket | Pay and display
 - Ski lift — Ski fields | Chairlift | Gondola | Cable car
-- Olympics — Olympic Games | Commonwealth Games | World Cup | Grand Prix | Tennis | Australian Open | Melbourne Cup | Races
+- Olympics — Olympic Games
+- Commonwealth Games
+- World Cup
+- Grand Prix
+- Australian Open — Tennis
+- Melbourne Cup — Races
 - Magic show — Magician
 - School formal — Formal | Ball | Prom | Gala | Dance | Dinner dance
-- Planetarium — Science centre | Questacon | Observatory
+- Planetarium
+- Science centre — Questacon
+- Observatory
 - Tour — Tours | Bus tour | Guided tour | Ghost tour | Walking tour
 - Escape room — Escape rooms
 - Ice skating — Ice rink | Ice skating rink

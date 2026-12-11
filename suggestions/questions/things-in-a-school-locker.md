@@ -6,7 +6,7 @@ Rules: Anything students commonly keep (or forget) in their school locker.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (72 answers)
+## Accepted now (74 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sports uniform — PE uniform | Sports gear | Sport clothes | Gym clothes | PE clothes | Sport uniform
 - Phone — Mobile | Mobile phone
 
-### Tier 2: common (38)
+### Tier 2: common (40)
 
 - Snacks — Chips | Muesli bar | Lollies | Chocolate
 - Blazer — School blazer
@@ -52,7 +52,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Glue stick — Glue
 - Eraser — Rubber
 - Sharpener — Pencil sharpener
-- Highlighters — Highlighter | Textas | Coloured pencils | Markers
+- Highlighters — Highlighter
+- Textas — Markers
+- Coloured pencils
 - Rubbish — Wrappers | Mess
 - Mouldy food — Old banana | Mouldy sandwich | Rotten apple | Mouldy lunch
 - Smelly socks — Socks | Dirty socks

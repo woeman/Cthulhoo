@@ -35,7 +35,9 @@ rules: Anything that is round, like a circle or a ball, as people usually pictur
 2 Belly button | Bellybutton | Navel | Belly
 2 Circle | Circles | Sircle
 2 Sphere | Spheres | Orb | Globe shape
-2 CD | CDs | DVD | DVDs | Disc | Disk | Record | Vinyl record
+2 Disc | CD | CDs | Disk
+2 DVD | DVDs
+2 Record | Vinyl record
 2 Steering wheel
 2 Lid | Lids | Jar lid | Bottle cap | Bottle top | Cap
 2 Cup | Mug | Glass | Cups | Mugs
@@ -50,7 +52,8 @@ rules: Anything that is round, like a circle or a ball, as people usually pictur
 2 Cheese wheel | Babybel | Round cheese | Camembert | Brie
 2 Hole | Holes | Tunnel
 2 Pipe | Pipes | Tube | Straw | Straws | Toilet roll
-2 Ferris wheel | Big wheel | Merry-go-round | Merry go round | Carousel | Roundabout at the park
+2 Ferris wheel | Big wheel | Merry go round
+2 Merry-go-round | Carousel | Roundabout at the park
 2 Trampoline | Round trampoline
 2 Pool | Wading pool | Paddling pool | Round pool
 2 Plughole | Drain | Sink plug | Plug
@@ -75,7 +78,8 @@ rules: Anything that is round, like a circle or a ball, as people usually pictur
 2 Hat | Bowler hat | Sombrero | Bucket hat
 2 Shield | Round shield
 2 Sea urchin | Puffer fish | Pufferfish | Blowfish | Jellyfish
-2 Ladybird | Ladybug | Pill bug | Slater | Roly poly
+2 Ladybird | Ladybug
+2 Slater | Pill bug | Roly poly
 2 Spider web | Cobweb | Spiderweb
 2 Nest | Bird's nest | Birds nest
 2 Ripple | Ripples

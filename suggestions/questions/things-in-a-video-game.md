@@ -6,7 +6,7 @@ Rules: Anything that turns up in video games: items, features, enemies, menus, m
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (119 answers)
+## Accepted now (127 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Controller — Control | Controls | Joystick | Gamepad | Joypad | Remote | Controler
 - Enemies — Enemy | Bad guys | Baddies | Monsters | Mobs | Villain
 
-### Tier 2: common (81)
+### Tier 2: common (89)
 
 - Power-up — Powerups | Mushroom | Star | Super star | Fire flower
 - Checkpoint — Save point | Checkpoints
@@ -51,7 +51,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tutorial — Training | Practice mode
 - Difficulty — Easy | Normal | Hard | Hard mode | Easy mode
 - Respawn — Respawning | Spawn | Spawn point
-- Glitch — Glitches | Bug | Bugs | Lag | Laggy
+- Glitch — Glitches | Bug | Bugs
+- Lag — Laggy
 - Cheat — Cheats | Cheat code | Cheat codes | Konami code
 - Secret — Secrets | Secret level | Hidden level | Easter egg | Easter eggs | Warp pipe | Warp zone
 - Combo — Combos | Special move | Super move | Finisher | Combo attack
@@ -65,7 +66,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Banana peel — Shell | Red shell | Blue shell | Green shell
 - Rings — Ring | Gold rings
 - Blocks — Block | Question block | Question mark block | Brick | Bricks
-- Creeper — Zombie | Skeleton | Goomba | Koopa
+- Creeper
+- Zombie
+- Skeleton
+- Goomba
+- Koopa
 - Dragon — Dragons
 - Castle — Dungeon | Tower | Temple
 - World — Worlds | Open world | Island | Kingdom | Village | City
@@ -85,12 +90,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Medkit — First aid kit | Health pack | Bandage
 - Battle royale — Storm | Circle | Safe zone | Victory royale
 - Emote — Emotes | Dance | Dances | Floss
-- DLC — Expansion | Update | Patch
+- DLC — Expansion
+- Update — Patch
 - Server — Servers | Online | Lobby | Matchmaking
 - Chat — Voice chat | Headset | Mic | Microphone
 - Team — Teams | Squad | Duo | Clan | Guild | Party
 - PvP — Player versus player | Co-op | Split screen
-- Noob — Newbie | Newb | Pro | Gamer | Gamers
+- Noob — Newbie | Newb
+- Pro
+- Gamer — Gamers
 - GG — Good game | Win | Winner | Victory | Lose | Defeat
 - Pixels — Pixel | Pixel art | Graphics | 8-bit | 16-bit | Sprites | Sprite
 - Music — Soundtrack | Sound effects | Theme tune

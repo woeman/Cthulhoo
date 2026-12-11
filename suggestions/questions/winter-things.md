@@ -6,7 +6,7 @@ Rules: Anything you wear, eat, use, see or do in winter, by its everyday name. A
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (65 answers)
+## Accepted now (84 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Heater — Heaters | Heating | Heat pump | Radiator | Oil heater | Fan heater | Reverse cycle
 - Fireplace — Fire | Open fire | Log fire | Wood fire | Combustion heater | Wood heater
 
-### Tier 2: common (42)
+### Tier 2: common (54)
 
 - Jumper — Jumpers | Sweater | Sweaters | Pullover | Hoodie | Hoodies | Trackie top | Fleece | Cardigan | Cardie
 - Ice — Icicle | Icicles | Black ice | Frozen pond | Frozen lake
@@ -40,9 +40,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stew — Casserole | Roast | Roast dinner | Pie | Pies | Meat pie | Shepherd's pie | Porridge | Oats
 - Hot water bottle — Hottie | Hot water bottles | Wheat bag | Heat pack
 - Electric blanket — Blanket | Blankets | Doona | Quilt | Duvet | Thick blanket | Flannelette sheets | Flanno sheets
-- Ugg boots — Uggs | Ugg | Uggies | Boots | Gumboots | Gummies | Snow boots | Slippers
+- Ugg boots — Uggs | Ugg | Uggies | Boots
+- Gumboots — Gummies
+- Snow boots
+- Slippers
 - Trackpants — Trackies | Tracksuit | Trakkies | Sweatpants | Thermals | Long johns | Thermal underwear
-- Pyjamas — PJs | Jarmies | Flannelette pyjamas | Onesie | Dressing gown | Bathrobe
+- Pyjamas — PJs | Jarmies | Flannelette pyjamas
+- Onesie
+- Dressing gown — Bathrobe
 - Woolly socks — Socks | Thick socks | Bed socks | Thermal socks
 - Cold and flu — Common cold | Flu | Runny nose | Sniffles | Cough | Sneezing | Tissues | Flu shot
 - Short days — Long nights | Dark mornings | Early sunsets | Winter solstice | Shortest day
@@ -54,30 +59,44 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bare trees — Leafless trees | Pine tree | Pine trees | Evergreens
 - Cuddles — Snuggling | Staying inside | Movie night | Doona day | Rugging up | Rug up
 - Tea — Cup of tea | Coffee | Hot drinks | Mulled wine | Chai | Thermos
-- Toasted marshmallows — Marshmallows | S'mores | Campfire | Bonfire
+- Toasted marshmallows — Marshmallows | S'mores
+- Campfire — Bonfire
 - Earmuffs — Balaclava | Neck gaiter
-- Chilblains — Chapped lips | Lip balm | Dry skin | Cracked lips | Moisturiser | Lip gloss
+- Chilblains
+- Chapped lips — Cracked lips
+- Lip balm — Lip gloss
+- Dry skin — Moisturiser
 - Puddles — Splashing in puddles | Umbrella | Brolly | Wet shoes
 - Winter Olympics — Winter Games | Bobsled | Bobsleigh | Curling | Ice hockey | Luge | Biathlon
 - Igloo — Igloos | Snow fort | Snow cave | Snow angel | Snow angels
 - Frozen — Elsa | Anna | Let It Go
-- Antarctica — North Pole | South Pole | The Arctic | Snowy Mountains | Alps
+- Antarctica — South Pole | Arctic
+- North Pole
+- Snowy Mountains
+- Alps
 - Blizzard — Snowstorm | Hail | Sleet | Hailstorm | Avalanche
 - Frozen pipes — Defrosting the windscreen | Foggy windscreen | Ice scraper | Car heater
 - School holidays — Winter holidays | Mid-year holidays
 - Wattle — Wattle season | Daffodils | Camellias | Jonquils
 - Whales — Whale migration | Whale watching | Humpback whales
 
-### Tier 3: known to fans (12)
+### Tier 3: known to fans (19)
 
 - Snow plough — Snow plow | Snow chains | Snowmobile | Snow shoes
 - Pumpkin scones — Scones | Damper
 - Fondue — Raclette | Gluhwein | Eggnog
 - Hanukkah — Yule | Yule log | Winter festival | Dark Mofo | Vivid | Vivid Sydney
-- Knitting — Pom-pom | Crochet | Knitted
-- Groundhog Day — Groundhog | Snowdrop | Snowdrops | Holly | Ivy | Mistletoe
+- Knitting — Pom-pom | Crochet | Knitted | Knit
+- Groundhog Day — Groundhog
+- Snowdrop — Snowdrops
+- Holly
+- Ivy
+- Mistletoe
 - Aurora — Southern lights | Northern lights | Aurora australis | Aurora borealis
-- Frostbite — Hypothermia | Goosebumps | Shivering | Chattering teeth
+- Frostbite
+- Hypothermia
+- Goosebumps
+- Shivering — Chattering teeth
 - Pantomime — Panto | Gingerbread | Gingerbread house
 - Cross-country skiing — Ski jump | Ski jumping | Mogul | Moguls | Snow cannon | Snow-making | Chairlift
 - Woolly mammoth — Mammoth | Ice age

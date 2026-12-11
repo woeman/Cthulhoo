@@ -13,7 +13,9 @@ section: Starters
 2 Bad location | Poor location | Wrong location
 2 Bad product | Poor quality | Product nobody wants | Bad service | Poor customer service
 2 Fraud | Theft | Embezzlement | Staff theft | Scams | Scammed
-2 Recession | Economic downturn | Bad economy | Depression | Global financial crisis | GFC | Interest rate rises | Interest rates | Inflation
+2 Recession | Economic downturn | Bad economy | Depression | Global financial crisis | GFC
+2 Interest rate rises | Interest rates
+2 Inflation
 2 Pandemic | COVID | Covid-19 | Lockdowns | Covid lockdowns
 2 Natural disaster | Fire | Bushfire | Flood | Floods | Cyclone | Drought | Storm
 2 Growing too fast | Overexpansion | Over-expansion | Expanding too quickly | Overtrading
@@ -40,7 +42,9 @@ section: Starters
 3 Margin squeeze | Thin margins | Low margins | No profit | Losses
 3 Succession | No successor | No one to take over
 3 Phoenixing | Phoenix activity :: Phoenixing is when owners shut a company to dodge its debts, then start the same business under a new name. It's illegal in Australia.
-3 Liquidation | Administration | Receivership | Voluntary administration | Wound up
+3 Liquidation | Wound up
+3 Administration | Voluntary administration
+3 Receivership
 4 Hubris | Arrogance | Overconfidence | Ego
 4 Founder's syndrome
 5 Black swan | Black swan event

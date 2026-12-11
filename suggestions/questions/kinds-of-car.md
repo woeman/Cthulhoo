@@ -6,7 +6,7 @@ Rules: Any type, body shape or class of car, like a sedan or a ute. Brands and m
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (62 answers)
+## Accepted now (67 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -53,7 +53,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sleeper — Sleeper car | Q-car
 - Lowrider — Lowriders
 
-### Tier 3: known to fans (24)
+### Tier 3: known to fans (29)
 
 - Grand tourer — GT | Gran turismo | Grand touring car
 - Off-road vehicle — All-terrain vehicle | Overlander | Expedition vehicle | Bush basher
@@ -66,13 +66,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kit car — Replica | Homebuilt car
 - Show car — Concept car | Prototype
 - Drift car — Touring car | GT car | Sprint car | Midget car
-- Soapbox car — Billycart | Pedal car | Gravity racer
+- Soapbox car — Billycart | Gravity racer
+- Pedal car
 - Bumper car — Dodgem | Dodgems | Bumper cars
 - Coupe utility — Ute coupe
 - Crew cab — Extra cab | Space cab | King cab | Cab chassis | Tray back
 - Woodie — Woody | Wood-panelled wagon
 - Three-door — Five-door | Four-door
-- Landau — Brougham | Town car | Phaeton | Tourer
+- Landau
+- Brougham
+- Town car
+- Phaeton
+- Tourer
 - Speedster — Spyder | Spider | Barchetta
 - Microvan — Kei truck | Kei van
 - Quadricycle — Neighbourhood electric vehicle | NEV

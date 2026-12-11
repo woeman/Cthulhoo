@@ -17,7 +17,7 @@ rules: Any animal, thing, process or everyday experience that is famously slow.
 2 Starfish | Sea star | Sea stars
 2 Sea cucumber | Sea cucumbers
 2 Seahorse | Seahorses | Sea horse
-2 Manatee | Manatees | Dugong | Dugongs | Sea cow
+2 Sea cow | Manatee | Manatees | Dugong | Dugongs
 2 Slow loris | Loris
 2 Banana slug
 2 Jellyfish | Jellyfish drifting
@@ -68,7 +68,8 @@ rules: Any animal, thing, process or everyday experience that is famously slow.
 2 Bike up a hill | Cycling uphill | Walking uphill | Climbing stairs
 2 Barge | Barges | Canal boat | Narrowboat | Houseboat
 2 Hot air balloon | Hot-air balloon | Blimp | Airship
-2 Escalator | Lift | Elevator | Slow lift
+2 Escalator
+2 Lift | Elevator | Slow lift
 2 Mail | Post | Snail mail | Letters | Parcel delivery
 2 Old computer | Old phone | Slow computer | Updates | Software update | Windows update
 2 Download | Downloads | Upload | Loading screen | Loading bar | Progress bar

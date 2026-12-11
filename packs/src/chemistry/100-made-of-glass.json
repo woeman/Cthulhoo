@@ -184,12 +184,20 @@
   {
    "answer": "Teapot",
    "aliases": [
-    "Glass teapot",
-    "Coffee plunger",
-    "Plunger",
-    "French press",
-    "Coffee pot"
+    "Glass teapot"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Coffee plunger",
+   "aliases": [
+    "Plunger",
+    "French press"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Coffee pot",
    "tier": 2
   },
   {

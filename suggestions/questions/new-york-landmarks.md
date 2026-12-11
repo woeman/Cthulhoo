@@ -6,7 +6,7 @@ Rules: Any famous building, monument, museum, park, street, bridge, district or 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (92 answers)
+## Accepted now (96 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tribeca
 - Nolita
 
-### Tier 3: known to fans (36)
+### Tier 3: known to fans (40)
 
 - Manhattan Bridge — Williamsburg Bridge | Queensboro Bridge | 59th Street Bridge
 - George Washington Bridge — GW Bridge | GWB
@@ -72,7 +72,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - FAO Schwarz — Big piano
 - Bronx Zoo — Central Park Zoo
 - Barclays Center — Barclays Centre
-- Citi Field — Shea Stadium | Flushing Meadows | Unisphere | US Open | Arthur Ashe Stadium
+- Citi Field
+- Shea Stadium
+- Flushing Meadows
+- Unisphere
+- Arthur Ashe Stadium — US Open
 - Intrepid Museum — USS Intrepid | Intrepid Sea, Air & Space Museum
 - Woolworth Building — Woolworth
 - Dakota Building — The Dakota | Strawberry Fields | Imagine mosaic

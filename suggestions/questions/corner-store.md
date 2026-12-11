@@ -6,7 +6,7 @@ Rules: Anything commonly sold at a small local corner shop, milk bar, convenienc
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (96 answers)
+## Accepted now (107 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eggs — Egg | Dozen eggs | Carton of eggs
 - Water — Bottled water | Bottle of water | Water bottle
 
-### Tier 2: common (54)
+### Tier 2: common (61)
 
 - Butter — Margarine | Marg
 - Cheese — Cheeses | Sliced cheese | Cheese slices
@@ -54,7 +54,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Light bulbs — Light bulb | Globes | Light globe
 - Soap — Dishwashing liquid | Dish soap | Detergent | Washing powder | Laundry powder
 - Toothpaste — Toothbrush
-- Shampoo — Conditioner | Deodorant | Razors
+- Shampoo
+- Conditioner
+- Deodorant
+- Razors
 - Painkillers — Panadol | Paracetamol | Headache tablets | Nurofen | Ibuprofen | Band-aids
 - Sunscreen — Suncream | Sunblock
 - Chewing gum — Gum | Bubblegum | Mints | Mentos | Tic Tacs | Tic tac
@@ -70,7 +73,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hamburger — Hamburgers | Burger | Burgers | Steak sandwich | Hot dog | Hot dogs
 - Fish and chips — Battered fish | Dim sims | Dim sim | Spring rolls | Spring roll
 - Slushie — Slushies | Slurpee | Slushy | Frozen Coke | Frozen drink
-- Donuts — Doughnuts | Donut | Doughnut | Cakes | Cake | Muffins | Muffin | Vanilla slice | Lamington | Lamingtons
+- Donuts — Doughnuts | Donut | Doughnut
+- Cakes — Cake
+- Muffins — Muffin
+- Vanilla slice
+- Lamington — Lamingtons
 - Flour — Plain flour | Self-raising flour | Baking powder
 - Cooking oil — Oil | Olive oil | Vegetable oil
 - Salt — Pepper | Salt and pepper | Tomato sauce | Sauce | Barbecue sauce | Mayonnaise | Mayo
@@ -80,7 +87,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toys — Small toys | Bouncy balls | Bouncy ball | Water pistols | Bubbles | Stickers | Cheap toys
 - Pens — Pen | Pencils | Notebooks | Exercise books | Sticky tape | Glue
 
-### Tier 3: known to fans (23)
+### Tier 3: known to fans (27)
 
 - Penny lollies — Mixed lolly bag | Twenty cent mixes | 20 cent mix | Cobbers | Milk bottles | Snakes | Redskins | Freckles
 - Choc-top — Choc tops | Bubble O' Bill | Splice | Zooper Dooper | Zooper Doopers | Sunny Boy
@@ -96,7 +103,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Local paper — Weekly paper | Racing form | Form guide | TV guide
 - Flowers — Bunch of flowers
 - Big M — Farmers Union | Oak | Dare
-- Pikelets — Crumpets | English muffins | Croissants | Raisin toast | Fruit loaf
+- Pikelets
+- Crumpets
+- English muffins
+- Croissants
+- Raisin toast — Fruit loaf
 - Cheese and bacon roll — Pizza roll | Pizza slice | Pizza | Pizza pockets
 - Corn chips — Doritos | Cheezels | Twisties | Burger Rings | Smiths | Shapes
 - Two-dollar toys — Yo-yo | Marbles | Footy cards | Trading cards | Pokemon cards

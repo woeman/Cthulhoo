@@ -6,7 +6,7 @@ Rules: Any animal, object or place with a part called a neck, like a bottle, a g
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (68 answers)
+## Accepted now (71 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,9 +23,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vase — Flower vase
 - Ukulele — Uke | Ukelele
 
-### Tier 2: common (32)
+### Tier 2: common (34)
 
-- Cello — Double bass | Viola | Bass
+- Cello
+- Double bass — Bass
+- Viola
 - Banjo — Mandolin | Lute | Sitar
 - Goose — Geese
 - Flamingo — Flamingos | Flamingoes
@@ -58,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pumpkin — Gourd | Squash | Butternut pumpkin | Butternut squash | Bottle gourd
 - Pear — Pears
 
-### Tier 3: known to fans (25)
+### Tier 3: known to fans (26)
 
 - Bowling pin — Skittle | Tenpin
 - Chess knight — Knight
@@ -70,7 +72,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Okapi
 - Vulture — Condor
 - Cormorant — Darter | Anhinga | Snakebird
-- Plesiosaur — Elasmosaurus | Loch Ness Monster | Nessie
+- Plesiosaur — Elasmosaurus
+- Loch Ness Monster — Nessie
 - Tanystropheus
 - Grebe — Loon
 - Swan-neck flask

@@ -58,7 +58,9 @@ rules: Any equipment, exercise, person or everyday thing you would find at a gym
 2 Sled | Prowler | Tyre | Tire | Tyre flip | Sledgehammer
 2 Rings | Gymnastic rings | TRX | Suspension trainer
 2 Ab roller | Ab wheel | Sit-up bench | Decline bench
-2 Heart rate monitor | Fitness tracker | Smartwatch | Apple Watch | Fitbit
+2 Heart rate monitor
+2 Fitness tracker | Fitbit
+2 Smartwatch | Apple Watch
 2 Boxing ring | Ring | Octagon | Wrestling mat
 2 Stretching area | Stretch zone | Stretching
 2 Members | People | Gym goers | Gym members
@@ -84,7 +86,9 @@ rules: Any equipment, exercise, person or everyday thing you would find at a gym
 3 Grunting | Clanging | Loud music
 3 Bumper plates | Rubber plates | Change plates | Fractional plates
 3 Wobble board | Balance board | Bosu ball | BOSU
-3 Agility ladder | Cones | Hurdles | Speed ladder
+3 Agility ladder | Speed ladder
+3 Cones
+3 Hurdles
 3 Trampoline | Mini trampoline | Rebounder
 3 Climbing wall | Rope climb | Climbing rope
 3 Physio | Physiotherapist | Nutritionist | Dietitian

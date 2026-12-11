@@ -6,7 +6,7 @@ Rules: Any animal that changes its skin, fur or feather colour, quickly to blend
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (66 answers)
+## Accepted now (68 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -17,16 +17,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cuttlefish — Cuttlefishes | Cuttel fish | Giant cuttlefish
 - Squid — Squids | Sqid | Reef squid
 - Arctic fox — Arctic foxes | Polar fox | Snow fox | Artic fox
-- Flounder — Flounders | Flatfish | Plaice | Sole | Founder fish
+- Flatfish — Flounder | Flounders | Plaice | Sole | Founder fish
 - Anole — Anoles | Green anole | Carolina anole | American chameleon | Anoll
 - Frog — Frogs | Tree frog | Green tree frog | Grey tree frog | Gray treefrog | Frogg
 
-### Tier 2: common (31)
+### Tier 2: common (33)
 
 - Seahorse — Seahorses | Seahorce
 - Snowshoe hare — Snowshoe hares | Varying hare
 - Mountain hare — Arctic hare | Blue hare | Mountain hares
-- Stoat — Stoats | Ermine | Short-tailed weasel | Least weasel | Weasel | Long-tailed weasel
+- Stoat — Stoats | Ermine | Short-tailed weasel
+- Weasel — Least weasel
+- Long-tailed weasel
 - Ptarmigan — Ptarmigans | Rock ptarmigan | Willow ptarmigan | Tarmigan | Ptarmigen
 - Collared lemming — Lemming | Lemmings | Arctic lemming
 - Bearded dragon — Beardie | Bearded dragons | Beardy

@@ -14,7 +14,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Escape room — Escape rooms | Escape game
 - Trivia — Trivia night | Quiz | Quiz night | Pub quiz | Trivia quiz
-- Bowling — Ten pin bowling | Bowlling
+- Bowling — Ten pin bowling | Bowlling | Bowl
 - Trust fall — Trust falls | Trust exercise | Trust exercises | Trust game
 - Laser tag — Laser skirmish | Lazer tag | Laserforce
 - Cooking class — Cooking classes | Cook-off | Cooking competition | Bake-off
@@ -34,12 +34,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Karaoke
 - Barbecue — BBQ | Barbie | Sausage sizzle
 - Picnic — Picnics
-- Volunteering — Volunteer day | Charity day | Community service | Tree planting | Beach clean-up | Clean Up Australia Day
+- Volunteering — Volunteer day | Charity day | Community service | Tree planting | Beach clean-up | Clean Up Australia Day | Volunteer
 - Sports day — Sports carnival | Fun run | Relay | Relays | Tug of war | Egg and spoon race | Sack race
 - Workshop — Workshops | Training day | Professional development | PD | Seminar | Retreat
 - Personality test — Personality tests | Myers-Briggs | DISC profile | Strengths test
 - Board games — Board game | Games night | Game night | Card games
-- Drumming — Drumming circle | Drum circle | Choir | Singing
+- Drumming — Drumming circle | Drum circle | Choir | Singing | Drum
 - Art class — Painting class | Paint and sip | Pottery class | Pottery | Craft
 - Dance class — Dancing | Salsa class | Flash mob
 - Escape the office — Off-site | Day out | Away day | Outing
@@ -51,14 +51,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Murder mystery — Murder mystery night | Mystery dinner
 - Hiking — Bushwalk | Bushwalking | Walking | Hike
 - Camping — Camp | Overnight camp
-- Rock climbing — Indoor climbing | Bouldering | Climbing
+- Rock climbing — Indoor climbing | Bouldering | Climbing | Climb
 - Ice skating — Roller skating | Skating
 - Axe throwing — Archery | Archery tag
 - Team sport — Cricket | Footy | Touch footy | Netball | Soccer | Volleyball | Dodgeball | Softball
 - Social club — Friday drinks | Drinks | After-work drinks
 - Christmas party — End of year party | Kris Kringle | Secret Santa
 - Wine tasting — Brewery tour | Cheese tasting | Chocolate making
-- Sailing — Boat trip | Harbour cruise | Cruise
+- Sailing — Boat trip | Harbour cruise | Cruise | Sail
 - Team challenge — Challenges | Problem solving challenge | Puzzle | Puzzles | Jigsaw
 
 ### Tier 3: known to fans (30)

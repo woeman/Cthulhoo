@@ -6,7 +6,7 @@ Rules: Any food you dunk or dip, like a biscuit in tea, bread in soup, chips in 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (74 answers)
+## Accepted now (85 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,10 +23,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chicken nuggets — Nuggets | Chicken nugget | Nuggies | Chicken tenders | Chicken strips | Chicken wings | Wings
 - Strawberries — Strawberry | Chocolate strawberries | Fruit
 
-### Tier 2: common (39)
+### Tier 2: common (50)
 
 - Oreo — Oreos | Oreo in milk
-- Scotch Finger — Arnott's Scotch Finger | Shortbread | Digestive | Digestives | Ginger nut | Ginger nuts | Marie biscuit | Arrowroot biscuit | Milk Arrowroot | Nice biscuit | Rich Tea | Hobnob | Hobnobs | Anzac biscuit | Anzac biscuits
+- Scotch Finger — Arnott's Scotch Finger | Shortbread | Gingernut
+- Digestive — Digestives
+- Ginger nuts
+- Marie biscuit
+- Arrowroot biscuit — Milk Arrowroot
+- Nice biscuit
+- Rich Tea
+- Hobnob — Hobnobs
+- Anzac biscuit — Anzac biscuits
 - Biscotti — Cantucci | Rusk | Rusks
 - Churros — Churro | Churros in chocolate
 - Croissant — Croissants | Pain au chocolat
@@ -37,7 +45,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Egg and soldiers — Boiled egg | Soft-boiled egg | Dippy egg | Dippy eggs | Runny egg | Egg yolk
 - Dumplings — Dumpling | Gyoza | Dim sum | Spring rolls | Spring roll | Dim sims | Dim sim | Wontons
 - Sushi — Sushi roll | Sashimi | Nori roll | Hand roll
-- Prawn — Prawns | Shrimp | Prawn crackers | Calamari | Fish | Fish fingers | Fish and chips
+- Prawn — Prawns | Shrimp
+- Prawn crackers
+- Calamari
+- Fish — Fish fingers | Fish and chips
 - Sausage roll — Sausage rolls | Party pies | Meat pie | Pie | Pies | Pasty | Pastie
 - Sausage — Sausages | Snag | Snags | Hot dog | Frankfurt | Cocktail frankfurts | Saveloy | Cheerios
 - Marshmallow — Marshmallows | Marshmallow in hot chocolate

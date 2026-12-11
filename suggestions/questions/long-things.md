@@ -6,7 +6,7 @@ Rules: Anything known for being long, as people usually picture it: animals, obj
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (77 answers)
+## Accepted now (89 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ruler — Rulers | Metre ruler | Metre stick | Tape measure | Measuring tape | Ruller
 - Pencil — Pencils | Pen | Pens | Crayon | Pencel
 
-### Tier 2: common (51)
+### Tier 2: common (55)
 
 - Spaghetti — Noodles | Pasta | Linguine | Fettuccine | Spagetti | Spahgetti
 - Worm — Worms | Earthworm | Earthworms | Giant earthworm | Tapeworm
@@ -34,7 +34,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tunnel — Tunnels | Harbour Tunnel | Train tunnel
 - Great Wall of China — Great Wall
 - Wall — Walls | Fence | Fences | Dingo fence | Dog fence | Rabbit-proof fence
-- Limousine — Limo | Stretch limo | Bus | Bendy bus | Road train | Semi-trailer | Truck
+- Limousine — Limo | Stretch limo
+- Bus — Bendy bus
+- Road train — Semi-trailer | Truck
 - Ladder — Ladders | Extension ladder
 - Stick — Sticks | Pole | Poles | Broomstick | Broom | Mop | Walking stick | Flagpole
 - Sword — Swords | Spear | Spears | Lance | Javelin | Pole vault pole
@@ -53,7 +55,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Legs — Long legs | Flamingo legs | Stilts | Daddy long legs
 - Neck — Necks | Ostrich | Emu | Swan | Flamingo | Heron | Llama
 - Dinosaur — Dinosaurs | Diplodocus | Brontosaurus | Argentinosaurus | Long-neck dinosaur
-- Centipede — Centipedes | Millipede | Millipedes | Caterpillar | Caterpillars
+- Centipede — Centipedes
+- Millipede — Millipedes
+- Caterpillar — Caterpillars
 - Runway — Runways | Airstrip | Racetrack | Running track | Track
 - Jump rope — Skipping rope | Long rope
 - Chain — Chains | Paper chain | Daisy chain | Necklace | Necklaces
@@ -77,11 +81,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kite string — Kite tail | Kite
 - Lightsaber — Wand | Magic wand
 
-### Tier 3: known to fans (15)
+### Tier 3: known to fans (23)
 
-- Oarfish — Giant oarfish | Ribbon worm | Bootlace worm | Lion's mane jellyfish
+- Oarfish — Giant oarfish
+- Ribbon worm — Bootlace worm
+- Lion's mane jellyfish
 - Trans-Siberian Railway — Trans-Siberian | Indian Pacific | The Ghan
-- Nullarbor — Eyre Highway | Nullarbor Plain | Stuart Highway | Route 66
+- Nullarbor — Eyre Highway | Nullarbor Plain
+- Stuart Highway
+- Route 66
 - Silk Road — Pan-American Highway
 - Intestines — Gut | Small intestine | Large intestine | Bowel
 - Spine — Backbone | Femur | Thigh bone | Leg bone
@@ -91,7 +99,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alphabet — Long word | Supercalifragilisticexpialidocious | Antidisestablishmentarianism | Pneumonoultramicroscopicsilicosis
 - Bayeux Tapestry — Scroll | Scrolls
 - Didgeridoo — Alphorn | Alpenhorn | Trombone | Bassoon | Flute
-- Saltwater crocodile — Reticulated python | Titanoboa | King cobra | Green anaconda
+- Saltwater crocodile
+- Reticulated python
+- Titanoboa
+- King cobra
+- Green anaconda
 - Ball of wool — Yarn | Wool | Thread | Cotton thread | Spool of thread
 - Long jump — Long jumper | Marathon | Marathons | Ultramarathon | Long-distance race
 

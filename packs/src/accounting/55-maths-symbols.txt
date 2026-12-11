@@ -41,7 +41,14 @@ section: Tools
 2 For all | There exists | ∀ | ∃
 2 Proportional to | ∝
 2 Implies | Arrow | If and only if | ⇒ | ⇔
-2 Lambda | Mu | Alpha | Beta | Gamma | Omega | Phi | Epsilon
+2 Lambda
+2 Mu
+2 Alpha
+2 Beta
+2 Gamma
+2 Omega
+2 Phi
+2 Epsilon
 2 Prime | Dash | Prime symbol
 2 Nabla | Del | ∇
 2 Partial derivative | ∂

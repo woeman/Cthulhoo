@@ -371,14 +371,24 @@
    "tier": 2
   },
   {
-   "answer": "CD",
+   "answer": "Disc",
    "aliases": [
+    "CD",
     "CDs",
-    "DVD",
-    "DVDs",
-    "Disc",
-    "Disk",
-    "Record",
+    "Disk"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "DVD",
+   "aliases": [
+    "DVDs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Record",
+   "aliases": [
     "Vinyl record"
    ],
    "tier": 2
@@ -521,8 +531,13 @@
    "answer": "Ferris wheel",
    "aliases": [
     "Big wheel",
-    "Merry-go-round",
-    "Carousel",
+    "Merry go round"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Carousel",
+   "aliases": [
     "Roundabout at the park"
    ],
    "tier": 2
@@ -765,9 +780,14 @@
   {
    "answer": "Ladybird",
    "aliases": [
-    "Ladybug",
+    "Ladybug"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slater",
+   "aliases": [
     "Pill bug",
-    "Slater",
     "Roly poly"
    ],
    "tier": 2

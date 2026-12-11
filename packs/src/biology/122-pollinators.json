@@ -252,12 +252,27 @@
   {
    "answer": "Mason bee",
    "aliases": [
-    "Mason bees",
-    "Leafcutter bee",
-    "Leafcutter bees",
-    "Sweat bee",
-    "Sweat bees",
-    "Stingless bee",
+    "Mason bees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leafcutter bee",
+   "aliases": [
+    "Leafcutter bees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sweat bee",
+   "aliases": [
+    "Sweat bees"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Stingless bee",
+   "aliases": [
     "Sugarbag bee"
    ],
    "tier": 2

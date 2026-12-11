@@ -20,7 +20,9 @@ rules: Any clothing, fabric item or object that is commonly made from silk, past
 2 Lingerie | Underwear | Slip | Slips | Petticoat | Nightie | Nightgown | Negligee | Boxers | Bra
 2 Stockings | Stocking | Tights | Socks | Hosiery
 2 Sleep mask | Eye mask | Eyemask | Sleeping mask
-2 Scrunchie | Scrunchies | Hair tie | Hair ribbon | Headband
+2 Scrunchie | Scrunchies | Hair tie
+2 Hair ribbon
+2 Headband
 2 Handkerchief | Hanky | Hankie | Pocket square | Pocket handkerchief
 2 Ribbon | Ribbons
 2 Gloves | Glove | Opera gloves | Glove liners
@@ -61,7 +63,18 @@ rules: Any clothing, fabric item or object that is commonly made from silk, past
 3 Cocoon | Cocoons | Silk cocoon
 3 Spider web | Cobweb | Spiderweb | Web | Webs
 3 Batik | Batik cloth | Ikat
-3 Brocade | Damask | Satin | Taffeta | Chiffon | Crepe de chine | Organza | Charmeuse | Shantung | Tussah | Velvet | Georgette
+3 Brocade
+3 Damask
+3 Satin
+3 Taffeta
+3 Chiffon
+3 Crepe de chine
+3 Organza
+3 Charmeuse
+3 Shantung
+3 Tussah
+3 Velvet
+3 Georgette
 3 Wedding favours | Favour bags | Pouch | Pouches | Jewellery pouch
 3 Dressing screen | Folding screen | Screen
 3 Bulletproof vest | Silk armour | Silk vest

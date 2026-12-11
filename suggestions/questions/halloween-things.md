@@ -6,7 +6,7 @@ Rules: Anything linked with Halloween: costumes, monsters, sweets, decorations o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (48 answers)
+## Accepted now (53 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -56,10 +56,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - 31 October — October | October 31 | All Hallows' Eve | Hallowe'en | Samhain
 - Day of the Dead — Dia de los Muertos | Sugar skull | All Saints' Day | All Souls' Day
 
-### Tier 3: known to fans (7)
+### Tier 3: known to fans (12)
 
-- Banshee — Wraith | Poltergeist | Will-o'-the-wisp
-- Ouija board — Ouija | Séance | Tarot cards | Crystal ball
+- Banshee
+- Wraith
+- Poltergeist
+- Will-o'-the-wisp
+- Ouija board — Ouija | Seance
+- Tarot cards
+- Crystal ball
 - Toilet paper — TP | Egging | Eggs | Prank | Pranks
 - Turnip lantern — Turnip | Swede lantern
 - Soul cakes — Souling | Guising

@@ -11,7 +11,8 @@ rules: Anything that commonly goes with a Year 10 or Year 12 formal, formal danc
 1 Photos | Photo | Photographer | Photo booth | Photobooth | Pictures | Selfies | Selfie | Group photo
 1 Limo | Limousine | Stretch limo | Hummer limo | Hire car | Fancy car | Limosine
 1 Date | Partner | Dates | Formal date | Boyfriend | Girlfriend | Friends
-1 Corsage | Wrist corsage | Buttonhole | Boutonniere | Boutonnière | Flowers | Corsages | Corsarge
+1 Corsage | Wrist corsage | Boutonnière | Flowers | Corsages | Corsarge
+1 Buttonhole | Boutonniere
 1 Shoes | Heels | High heels | Dress shoes | Formal shoes | Sneakers | Stilettos
 1 Makeup | Make-up | Make up | Lipstick | Eyeshadow | Mascara | Fake tan | Spray tan | Tan
 2 Hair | Hairdo | Updo | Hairstyle | Hair done | Curls | Hairspray | Hair spray
@@ -47,18 +48,26 @@ rules: Anything that commonly goes with a Year 10 or Year 12 formal, formal danc
 2 Glitter | Sequins | Sparkles | Tulle | Satin | Silk | Velvet | Lace
 3 Formal hire | Suit hire | Dress hire | Hired suit | Rental suit | Op shop dress
 3 Tailor | Alterations | Hemming | Dressmaker | Seamstress
-3 Sparklers | Confetti | Confetti cannon | Bubble machine | Smoke machine | Fog machine | Dry ice
+3 Sparklers
+3 Confetti | Confetti cannon
+3 Bubble machine
+3 Smoke machine | Fog machine | Dry ice
 3 Vintage car | Classic car | Sports car | Tractor | Fire truck | Helicopter | Horse and carriage | Party bus | Bus
 3 Matching outfits | Matching ties | Tie matching dress | Colour coordinated
 3 Clear heels | Platform shoes | Dance flats | Slippers | Flip flops
 3 Phone | Phones | Mobile | Phone torch | Social media posts | Instagram | TikTok | Snapchat
-3 Photo props | Props | Photo wall | Backdrop | Flower wall | Neon sign
+3 Photo props | Props
+3 Photo wall | Backdrop | Flower wall
+3 Neon sign
 3 Lanyard | Lanyards | Name badge | Formal booklet | Menu | Menu card
-3 Kahoot | Trivia | Games | Raffle | Prizes | Lucky door prize
+3 Kahoot | Trivia | Games
+3 Raffle
+3 Prizes | Lucky door prize
 3 Waiters | Wait staff | Catering staff | Bar staff | Caterers
 3 Fascinator | Hair clips | Hair pins | Bobby pins | Hairpins | Headband
 3 Shawl | Wrap | Pashmina | Bolero | Cardigan | Coat
-3 Cologne | Perfume | Aftershave | Deodorant | Body spray
+3 Cologne | Perfume | Aftershave
+3 Deodorant | Body spray
 3 Toilets | Bathroom queue | Mirror | Mirrors | Touch-ups | Powder room
 3 Year 12 jersey | Year 12 jumper | Leavers jacket | Leavers jumper
 3 Graduation | Graduation ceremony | Certificates | Mortarboards | Caps and gowns | Valedictory | Valedictorian

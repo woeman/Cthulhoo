@@ -10,7 +10,8 @@
    "aliases": [
     "Reading books",
     "Read",
-    "Raeding"
+    "Raeding",
+    "Read books"
    ],
    "tier": 1
   },
@@ -102,7 +103,8 @@
    "answer": "Sport",
    "aliases": [
     "Sports",
-    "Playing sport"
+    "Playing sport",
+    "Play sport"
    ],
    "tier": 1
   },
@@ -113,7 +115,8 @@
     "Playing an instrument",
     "Listening to music",
     "Guitar",
-    "Piano"
+    "Piano",
+    "Play music"
    ],
    "tier": 1
   },
@@ -145,7 +148,8 @@
     "Journaling",
     "Diary",
     "Blogging",
-    "Writing stories"
+    "Writing stories",
+    "Write"
    ],
    "tier": 2
   },
@@ -184,6 +188,9 @@
   },
   {
    "answer": "Camping",
+   "aliases": [
+    "Camp"
+   ],
    "tier": 2
   },
   {
@@ -192,7 +199,8 @@
     "Bike riding",
     "Riding a bike",
     "Mountain biking",
-    "BMX"
+    "BMX",
+    "Cycle"
    ],
    "tier": 2
   },
@@ -200,19 +208,24 @@
    "answer": "Running",
    "aliases": [
     "Jogging",
-    "Parkrun"
+    "Parkrun",
+    "Run"
    ],
    "tier": 2
   },
   {
    "answer": "Swimming",
+   "aliases": [
+    "Swim"
+   ],
    "tier": 2
   },
   {
    "answer": "Surfing",
    "aliases": [
     "Bodyboarding",
-    "Boogie boarding"
+    "Boogie boarding",
+    "Surf"
    ],
    "tier": 2
   },
@@ -220,10 +233,20 @@
    "answer": "Skateboarding",
    "aliases": [
     "Skating",
-    "Rollerskating",
-    "Rollerblading",
-    "Inline skating",
-    "Scootering",
+    "Roller skating"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rollerblading",
+   "aliases": [
+    "Inline skating"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scootering",
+   "aliases": [
     "Scooter"
    ],
    "tier": 2
@@ -251,7 +274,8 @@
    "answer": "Lego",
    "aliases": [
     "Building Lego",
-    "Lego building"
+    "Lego building",
+    "Build Lego"
    ],
    "tier": 2
   },
@@ -347,7 +371,8 @@
     "Watching TV",
     "TV",
     "Binge-watching",
-    "Netflix"
+    "Netflix",
+    "Watch movies"
    ],
    "tier": 2
   },
@@ -363,7 +388,8 @@
    "aliases": [
     "Programming",
     "Computers",
-    "Making apps"
+    "Making apps",
+    "Code"
    ],
    "tier": 2
   },
@@ -371,7 +397,8 @@
    "answer": "Volunteering",
    "aliases": [
     "Volunteer work",
-    "Charity work"
+    "Charity work",
+    "Volunteer"
    ],
    "tier": 2
   },
@@ -406,14 +433,16 @@
    "answer": "Rock climbing",
    "aliases": [
     "Climbing",
-    "Bouldering"
+    "Bouldering",
+    "Climb"
    ],
    "tier": 2
   },
   {
    "answer": "Skiing",
    "aliases": [
-    "Snowboarding"
+    "Snowboarding",
+    "Ski"
    ],
    "tier": 2
   },
@@ -446,7 +475,8 @@
     "Diving",
     "Snorkelling",
     "Snorkeling",
-    "Freediving"
+    "Freediving",
+    "Dive"
    ],
    "tier": 2
   },
@@ -457,7 +487,8 @@
     "Canoeing",
     "Rowing",
     "Paddleboarding",
-    "Stand up paddle"
+    "Stand up paddle",
+    "Sail"
    ],
    "tier": 2
   },
@@ -504,7 +535,8 @@
   {
    "answer": "Brewing",
    "aliases": [
-    "Home brewing"
+    "Home brewing",
+    "Brew"
    ],
    "tier": 2
   },
@@ -534,7 +566,8 @@
    "aliases": [
     "Aquariums",
     "Keeping fish",
-    "Aquascaping"
+    "Aquascaping",
+    "Keep fish"
    ],
    "tier": 2
   },
@@ -543,7 +576,8 @@
    "aliases": [
     "Keeping pets",
     "Dog training",
-    "Dog walking"
+    "Dog walking",
+    "Keep pets"
    ],
    "tier": 2
   },
@@ -568,7 +602,8 @@
    "answer": "Anime",
    "aliases": [
     "Manga",
-    "Watching anime"
+    "Watching anime",
+    "Watch anime"
    ],
    "tier": 2
   },
@@ -587,7 +622,8 @@
     "Footy cards",
     "Sports cards",
     "Magic: The Gathering",
-    "Yu-Gi-Oh cards"
+    "Yu-Gi-Oh cards",
+    "Trade cards"
    ],
    "tier": 2
   },
@@ -595,7 +631,8 @@
    "answer": "Kite flying",
    "aliases": [
     "Flying kites",
-    "Kites"
+    "Kites",
+    "Fly kites"
    ],
    "tier": 2
   },
@@ -605,7 +642,8 @@
     "Flying drones",
     "Drone racing",
     "Remote control cars",
-    "RC cars"
+    "RC cars",
+    "Fly drones"
    ],
    "tier": 2
   },
@@ -645,7 +683,8 @@
    "aliases": [
     "Coloring",
     "Colouring",
-    "Adult colouring"
+    "Adult colouring",
+    "Colour"
    ],
    "tier": 2
   },
@@ -1611,7 +1650,8 @@
     "Napping",
     "Eating",
     "Scrolling",
-    "Doomscrolling"
+    "Doomscrolling",
+    "Sleep"
    ],
    "tier": 2,
    "lenient": [

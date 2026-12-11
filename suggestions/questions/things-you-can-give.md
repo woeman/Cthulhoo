@@ -6,7 +6,7 @@ Rules: Anything you can give someone, from presents and money to advice, a hug, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (81 answers)
+## Accepted now (85 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Love — Your love | Affection | Kindness
 - Help — A hand | A helping hand | Support | Assistance
 
-### Tier 2: common (47)
+### Tier 2: common (51)
 
 - Compliment — Compliments | Praise | Complement
 - Answer — Answers | Reply | Response
@@ -37,7 +37,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Homework — Test | Quiz | Spelling test | Exam | Assignment
 - Mark — Marks | Grade | Grades | Score
 - Award — Prize | Prizes | Medal | Trophy | Certificate | Ribbon
-- Sticker — Stickers | Gold star | Stamp | Merit | Merit award | House points
+- Sticker — Stickers
+- Gold star
+- Stamp
+- Merit award — Merit
+- House points
 - Card — Cards | Birthday card | Christmas card | Thank you card | Letter
 - Flowers — Bunch of flowers | Bouquet | Roses | Rose
 - Chocolates — Chocolate | Box of chocolates | Lollies | Sweets | Treats

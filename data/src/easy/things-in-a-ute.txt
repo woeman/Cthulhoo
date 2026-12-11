@@ -48,13 +48,19 @@ rules: Anything commonly carried in a ute's tray or tub, or fitted to the back o
 3 Sheep | Calf | Livestock | Goat | Pig | Poddy calf
 3 Paint | Paint tins | Paint cans
 3 Pipes | PVC pipe | Plumbing pipes | Pipe
-3 Spotlights | Snorkel | UHF radio | CB radio | Aerial | Antenna
+3 Spotlights
+3 Snorkel
+3 UHF radio | CB radio
+3 Aerial | Antenna
 3 Kayak | Canoe | Paddleboard
 3 Water tank | Water container | Water drums
 3 Generator
 3 Jack | Car jack | Wheel brace
-3 Recovery tracks | Maxtrax | Snatch strap | Winch
-3 Akubra | Hat | Sunnies | Sunglasses
+3 Recovery tracks | Maxtrax
+3 Snatch strap
+3 Winch
+3 Akubra | Hat
+3 Sunglasses | Sunnies
 3 Lunchbox | Crib tin | Thermos
 3 Mud | Dust
 3 Wetsuit
@@ -65,7 +71,8 @@ rules: Anything commonly carried in a ute's tray or tub, or fitted to the back o
 4 Shopping | Groceries
 4 Christmas tree
 4 Oil drum | 44 gallon drum | Drum
-4 Plasterboard | Gyprock | Tiles
+4 Plasterboard | Gyprock
+4 Tiles
 4 Scaffolding
 4 Wheelie bin
 4 Trampoline

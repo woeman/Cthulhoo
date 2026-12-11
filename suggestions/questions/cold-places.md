@@ -6,7 +6,7 @@ Rules: Any country, region, city, mountain or wild place well known for cold wea
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (73 answers)
+## Accepted now (79 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Norway — Norwey | Norge
 - Mount Everest — Everest | Mt Everest | Himalayas | Himalaya
 
-### Tier 2: common (51)
+### Tier 2: common (57)
 
 - Finland — Finnland | Lapland | Lappland
 - Sweden — Sweeden
@@ -36,7 +36,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ballarat — Ballaratt
 - Hobart — Hobbart
 - Falls Creek — Mount Buller | Mt Buller | Mount Hotham | Victorian Alps
-- Oberon — Cooma | Orange | Blue Mountains | Katoomba | Lithgow
+- Oberon
+- Cooma
+- Orange
+- Blue Mountains — Katoomba
+- Lithgow
 - New Zealand — NZ | South Island | Queenstown
 - Mount Cook — Aoraki | Southern Alps
 - Chicago — Windy City | Chicargo
@@ -68,7 +72,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Austria — Innsbruck | Austrian Alps
 - Aspen — Colorado | Rocky Mountains | Rockies | Denver
 - North Dakota — Fargo | Montana | Wyoming | Maine | Vermont
-- Antarctic Ocean — Southern Ocean | Arctic Ocean | Bering Sea
+- Antarctic Ocean — Southern Ocean
+- Arctic Ocean
+- Bering Sea
 - Hudson Bay — Baffin Island | Labrador | Newfoundland
 - Mount Washington — New Hampshire
 - Kamchatka — Vladivostok | Murmansk | Saint Petersburg | St Petersburg

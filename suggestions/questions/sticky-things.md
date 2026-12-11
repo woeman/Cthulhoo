@@ -6,7 +6,7 @@ Rules: Anything sticky, gluey or gooey that sticks to your fingers or to other t
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (97 answers)
+## Accepted now (99 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toffee — Caramel | Caramels | Butterscotch | Fudge
 - Fairy floss — Cotton candy
 
-### Tier 2: common (44)
+### Tier 2: common (46)
 
 - Peanut butter — Penut butter | PB
 - Nutella — Chocolate spread | Melted chocolate
@@ -68,7 +68,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pine cone — Pine cones | Pine needles
 - Frozen pole — Tongue on a frozen pole
 - Plaster cast — Paper mache | Papier mache | Wallpaper paste | Paste
-- Cement — Concrete | Wet cement | Grout | Silicone | Sealant | Caulk | No More Gaps
+- Cement — Concrete | Wet cement
+- Silicone — Sealant | Caulk | No More Gaps
+- Grout
 
 ### Tier 3: known to fans (42)
 

@@ -6,7 +6,7 @@ Rules: Any garment worn on the body, including underwear, outerwear, footwear an
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (513 answers)
+## Accepted now (526 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,26 +24,39 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hoodie — Hoody | Hooded jumper
 - Coat — Raincoat | Overcoat | Trench coat | Winter coat
 
-### Tier 2: common (18)
+### Tier 2: common (31)
 
 - Blouse
 - Singlet — Tank top | Muscle top | Wifebeater
 - Leggings — Tights | Jeggings | Yoga pants
 - Boots — Boot | Ugg boots | Uggs | Gumboots | Wellies | Blundstones | Blunnies | Work boots | Steel caps | RM Williams | Wellington boots | Welly | Wellingtons | Rain boots | Rubber boots | Welly boots | Wellie boots | Galosh boots | Muck boots | Gummies | Gummy boots | Safety boots | Steel-toe boots | Rigger boots | Steel-toecap boots | Toetectors | Steelies | Work shoes | Steel-capped boots | Ugg | Ugh boots | Sheepskin boots | Ugg slippers
-- Thongs — Flip flops | Sandals | Sandal | Slides | Pluggers | Jandals | Double pluggers | Chappals | Chappal | Sandles | Birkenstock sandals | Teva sandals | Hawaii chappals | Chanclas | Thong sandals | Rubber slippers | Hawaii slippers | Bathroom slippers | Rubber chappals | Slippahs | Tsinelas | Japanese slippers | Slops | Sliders | Pool slides | Slide sandals | Sliders sandals
+- Thongs — Flip flops | Pluggers | Jandals | Double pluggers | Hawaii chappals | Chanclas | Thong sandals | Rubber slippers | Hawaii slippers | Bathroom slippers | Rubber chappals | Slippahs | Tsinelas | Japanese slippers | Slops
+- Sandals — Sandal | Chappals | Chappal | Sandles | Birkenstock sandals | Teva sandals
+- Slides — Sliders | Pool slides | Slide sandals | Sliders sandals
 - Cardigan — Cardy | Cardie
 - Beanie — Beany | Woolly hat | Wooly hat | Knit cap | Watch cap | Toboggan | Stocking cap | Ski hat | Knit hat | Winter hat | Beanie hat | Tuque hat | Toboggan hat | Wool hat | Woollen hat | Ski cap | Sock hat | Slouchy beanie | Knitted hat | Bobble beanie | Bini | Beeny | Touque | Fisherman beanie | Docker hat | Docker beanie
 - Cap — Baseball cap | Snapback | Trucker cap | Ball cap | Fitted cap | Baseball | Dad hat | Dad cap | Strapback | Five-panel cap | Six-panel cap | Fitted hat | Baseball hat | Trucker hat | Trucker | Snapback cap | Snapback hat
 - Shorts — Short | Boardshorts | Boardies | Footy shorts | Stubbies | Bike shorts | Bermuda shorts | Hot pants | Cargo shorts | Short shorts | Jorts | Skort | Bike pants | Ruggers | Cut-offs
 - Skirt — Skirts | Mini skirt | Maxi skirt | Pencil skirt | Kilt | Tutu | Sarong | Pleated skirt | A-line skirt | Petticoat | Lavalava | Sulu | Pareo | Wrap skirt | Grass skirt | Hula skirt | Poodle skirt
 - Underpants — Undies | Underwear | Jocks | Knickers | Boxers | Briefs | Panties | Boxer shorts | Reg Grundies | Grundies | Y-fronts | Trunks | G-string | Thong | Bloomers | Long johns | Thermals | Thermal underwear | Smalls | Unmentionables | Drawers | Jockstrap | Nappy | Diaper | Boxer briefs | Underdaks | Scungies | Bum shorts | Tighty whities
-- Bra — Brassiere | Bras | Sports bra | Bralette | Corset | Bustier | Bodice | Girdle | Lingerie | Slip | Negligee | Teddy | Bodysuit | Leotard | Unitard | Shapewear | Spanx | Basque | Chemise
+- Bra — Brassiere | Bras | Sports bra | Bralette
+- Corset — Bustier | Bodice | Basque
+- Girdle — Shapewear | Spanx
+- Lingerie
+- Slip — Chemise
+- Negligee
+- Teddy — Bodysuit
+- Leotard — Unitard
 - Scarf — Scarves | Scarfs | Neck warmer | Muffler | Neckerchief | Cravat | Snood | Buff | Snood hat
 - Gloves — Glove | Mittens | Mitts | Mitten | Gauntlets | Fingerless gloves
 - Tie — Necktie | Bow tie | Bolo tie | School tie | Dicky bow
 - Belt — Belts | Braces | Suspenders | Sash | Cummerbund | Garter | Garters
 - Swimmers — Bathers | Togs | Cossie | Cozzie | Swimsuit | Swimming costume | Bikini | Budgie smugglers | Speedos | Speedo | Swimwear | One-piece | Swim trunks | Swimming trunks | Wetsuit | Tankini | Burkini | Bathing suit | Cossies | Swimming togs | Sluggos | Dick togs | DTs | Stinger suit
-- Pyjamas — Pajamas | PJs | Jammies | Nightie | Nightgown | Nightdress | Dressing gown | Bathrobe | Robe | Onesie | Nightshirt | Housecoat | Oodie | Sleepwear | Jim-jams | Jarmies | Nightwear | Snuggie | Peignoir
+- Pyjamas — Pajamas | PJs | Jammies | Sleepwear | Jim-jams | Jarmies | Nightwear
+- Nightie — Nightgown | Nightdress | Nightshirt | Peignoir
+- Dressing gown — Bathrobe | Robe | Housecoat
+- Onesie
+- Oodie — Snuggie
 
 ### Tier 3: known to fans (3)
 

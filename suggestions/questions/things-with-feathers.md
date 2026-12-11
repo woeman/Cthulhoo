@@ -6,7 +6,7 @@ Rules: Any bird, or anything made with or decorated with feathers, from pillows 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (55 answers)
+## Accepted now (58 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -32,7 +32,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pigeon — Pigeons | Dove | Doves
 - Turkey — Turkeys
 - Flamingo — Flamingos | Flamingoes
-- Seagull — Gull | Pelican | Albatross | Seabird
+- Seabird — Seagull | Gull | Pelican | Albatross
 - Magpie — Magpies | Crow | Raven | Kookaburra
 - Robin — Sparrow | Finch | Wren | Blue wren | Fairy wren | Willy wagtail
 - Hummingbird — Kingfisher | Bird of paradise | Lyrebird
@@ -65,9 +65,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cloak — Feather cloak | Maori cloak | Kahu huruhuru
 - Ballet costume — Swan Lake costume | Black swan tutu
 
-### Tier 3: known to fans (5)
+### Tier 3: known to fans (8)
 
-- Ptarmigan — Grouse | Pheasant | Partridge | Quail
+- Ptarmigan — Grouse
+- Pheasant
+- Partridge
+- Quail
 - Toucan — Hornbill | Cassowary chick
 - Fletching — Flights | Dart flights
 - Panache — Plumed hat

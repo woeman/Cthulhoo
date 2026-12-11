@@ -14,10 +14,18 @@ section: Medicine
 2 Tongue depressor | Tongue stick | Paddle pop stick | Icy pole stick
 2 Otoscope | Ear light | Ear torch | Light | Torch | Penlight
 2 X-ray | X-ray machine | X-rays
-2 MRI | MRI machine | CT scan | CT scanner | Ultrasound | Scans
-2 Stretcher | Wheelchair | Crutches | Hospital bed | Bed
+2 MRI | MRI machine | Scans
+2 CT scan | CT scanner
+2 Ultrasound
+2 Stretcher
+2 Wheelchair
+2 Crutches
+2 Hospital bed | Bed
 2 Defibrillator | Defib | AED | Paddles | Shock paddles
-2 Prescription pad | Prescriptions | Computer | Medical records | Notes | Clipboard
+2 Prescription pad | Prescriptions
+2 Computer
+2 Medical records | Notes
+2 Clipboard
 2 Medicine | Medicines | Tablets | Pills | Antibiotics | Drugs | Painkillers
 2 Reflex hammer | Little hammer | Knee hammer | Rubber hammer
 2 Stitches | Sutures | Thread | Staples | Steri-strips
@@ -27,14 +35,22 @@ section: Medicine
 2 Eye chart | Snellen chart | Eye test chart
 2 Pulse oximeter | Finger clip | Oximeter
 2 Heart monitor | ECG | EKG | Heart rate monitor
-2 Sling | Splint | Cast | Plaster cast | Neck brace
-2 Hand sanitiser | Antiseptic | Alcohol wipes | Swabs | Cotton wool | Cotton balls
+2 Sling
+2 Splint
+2 Cast | Plaster cast
+2 Neck brace
+2 Hand sanitiser
+2 Antiseptic
+2 Alcohol wipes | Swabs
+2 Cotton wool | Cotton balls
 2 Microscope | Test tubes | Blood tests | Urine sample | Sample jars
 2 Gown | Scrubs | White coat | Lab coat
 2 Ice pack | Heat pack
 2 Glucose meter | Blood sugar tester | Finger prick
 2 Endoscope | Camera | Keyhole surgery tools | Laparoscope
-2 Spacer | Puffer | Inhaler | Nebuliser
+2 Spacer
+2 Inhaler | Puffer
+2 Nebuliser
 2 Speculum
 2 Anaesthetic | Gas | Laughing gas | Local anaesthetic
 2 Robot | Surgical robot | Da Vinci robot

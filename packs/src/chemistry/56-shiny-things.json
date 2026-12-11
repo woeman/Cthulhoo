@@ -321,13 +321,25 @@
   },
   {
    "answer": "Christmas decorations",
+   "tier": 2
+  },
+  {
+   "answer": "Party decorations",
    "aliases": [
-    "Party decorations",
-    "Streamers",
-    "Confetti",
-    "Party hat",
-    "Party popper"
+    "Streamers"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Confetti",
+   "tier": 2
+  },
+  {
+   "answer": "Party hat",
+   "tier": 2
+  },
+  {
+   "answer": "Party popper",
    "tier": 2
   },
   {
@@ -423,18 +435,45 @@
   {
    "answer": "Magpie",
    "aliases": [
-    "Magpies",
-    "Crow",
-    "Raven",
-    "Bowerbird",
-    "Satin bowerbird",
-    "Starling",
-    "Starlings",
-    "Peacock",
-    "Peacocks",
-    "Hummingbird",
-    "Kingfisher"
+    "Magpies"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Crow",
+   "tier": 2
+  },
+  {
+   "answer": "Raven",
+   "tier": 2
+  },
+  {
+   "answer": "Bowerbird",
+   "aliases": [
+    "Satin bowerbird"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Starling",
+   "aliases": [
+    "Starlings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Peacock",
+   "aliases": [
+    "Peacocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hummingbird",
+   "tier": 2
+  },
+  {
+   "answer": "Kingfisher",
    "tier": 2
   },
   {
@@ -645,18 +684,39 @@
   },
   {
    "answer": "Saucepan lid",
+   "tier": 2
+  },
+  {
+   "answer": "Frying pan",
+   "tier": 2
+  },
+  {
+   "answer": "Wok",
+   "tier": 2
+  },
+  {
+   "answer": "Bin lid",
+   "tier": 2
+  },
+  {
+   "answer": "Trophy cabinet",
+   "tier": 2
+  },
+  {
+   "answer": "Dog bowl",
+   "tier": 2
+  },
+  {
+   "answer": "Can",
    "aliases": [
-    "Frying pan",
-    "Wok",
-    "Bin lid",
-    "Trophy cabinet",
-    "Dog bowl",
-    "Can",
     "Cans",
     "Soft drink can",
-    "Tin can",
-    "Baking tray"
+    "Tin can"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Baking tray",
    "tier": 2
   },
   {

@@ -85,11 +85,24 @@
   {
    "answer": "Blackberry",
    "aliases": [
-    "Blackberries",
-    "Mulberry",
-    "Mulberries",
-    "Blueberries",
-    "Boysenberry",
+    "Blackberries"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Mulberry",
+   "aliases": [
+    "Mulberries"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Blueberries",
+   "tier": 1
+  },
+  {
+   "answer": "Boysenberry",
+   "aliases": [
     "Boysenberries"
    ],
    "tier": 1
@@ -124,14 +137,31 @@
   {
    "answer": "Passionfruit",
    "aliases": [
-    "Fig",
-    "Figs",
-    "Acai",
-    "Acai bowl",
-    "Dragon fruit skin",
-    "Mangosteen",
-    "Purple corn"
+    "Açaí"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Fig",
+   "aliases": [
+    "Figs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Acai bowl",
+   "tier": 2
+  },
+  {
+   "answer": "Dragon fruit skin",
+   "tier": 2
+  },
+  {
+   "answer": "Mangosteen",
+   "tier": 2
+  },
+  {
+   "answer": "Purple corn",
    "tier": 2
   },
   {
@@ -166,10 +196,15 @@
    "answer": "Ube",
    "aliases": [
     "Ube ice cream",
-    "Taro",
-    "Taro bubble tea",
-    "Taro ice cream",
     "Purple yam"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Taro",
+   "aliases": [
+    "Taro bubble tea",
+    "Taro ice cream"
    ],
    "tier": 2
   },

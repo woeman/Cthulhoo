@@ -172,9 +172,9 @@
    "tier": 2
   },
   {
-   "answer": "Oranges",
+   "answer": "Citrus",
    "aliases": [
-    "Citrus",
+    "Oranges",
     "Lemons",
     "Limes",
     "Mandarins",
@@ -275,12 +275,12 @@
    "tier": 2
   },
   {
-   "answer": "Chickpeas",
+   "answer": "Pulses",
    "aliases": [
+    "Chickpeas",
     "Lentils",
     "Peas",
     "Beans",
-    "Pulses",
     "Lupins",
     "Field peas",
     "Faba beans",

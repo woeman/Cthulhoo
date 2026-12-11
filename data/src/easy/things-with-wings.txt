@@ -23,7 +23,13 @@ rules: Any animal, machine, building, object or character that has wings, real o
 2 Cicada | Cicadas | Locust | Locusts | Grasshopper
 2 Owl | Owls
 2 Parrot | Parrots | Cockatoo | Galah | Budgie | Rosella | Lorikeet
-2 Magpie | Crow | Raven | Pigeon | Seagull | Gull | Sparrow | Robin
+2 Magpie
+2 Crow
+2 Raven
+2 Pigeon
+2 Seagull | Gull
+2 Sparrow
+2 Robin
 2 Duck | Ducks | Goose | Geese | Swan | Swans
 2 Chicken | Chickens | Hen | Rooster | Chook | Chooks | Turkey
 2 Penguin | Penguins :: Their wings work as flippers underwater.
@@ -41,14 +47,15 @@ rules: Any animal, machine, building, object or character that has wings, real o
 2 Gargoyle | Gargoyles
 2~ Sugar glider | Flying squirrel :: Gliding flaps rather than true wings, but the deep lets them soar.
 2 Flying fish :: Its huge fins act like wings as it glides above the waves.
-2 Manta ray | Stingray | Ray :: Its broad fins are called wings and beat like them as it flies through the water.
+2 Ray | Manta ray | Stingray :: Its broad fins are called wings and beat like them as it flies through the water.
 2~ Red Bull :: It gives you wings, or so the ads claim. The deep allows it.
 2 Chicken wings | Hot wings | Buffalo wings | Wings
 2 Car wing | Spoiler | Rear wing | Racing car wing | F1 car :: Racing cars carry upside-down wings to hold them on the road.
 3 Termite | Flying ant | Flying ants | Alate
 3 Lacewing | Mayfly | Caddisfly | Stonefly
 3 Pterodactyl | Pterosaur | Pteranodon | Archaeopteryx
-3 Hermes | Mercury | Winged sandals | Icarus :: Wings of wax, in his case.
+3 Hermes | Mercury | Winged sandals :: Wings of wax, in his case.
+3 Icarus
 3 Snitch | Golden Snitch
 3 Hedwig | Fawkes
 3 Wing nut | Wingnut

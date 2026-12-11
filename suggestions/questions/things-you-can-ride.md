@@ -6,7 +6,7 @@ Rules: Any vehicle, animal, toy or thing that people ride on or in, like a bike,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (94 answers)
+## Accepted now (106 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,10 +26,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Elephant — Elephants | Elefant
 - Camel — Camels | Camal
 
-### Tier 2: common (47)
+### Tier 2: common (59)
 
 - Donkey — Donkeys | Mule | Mules
-- Surfboard — Surfboards | Boogie board | Bodyboard | Waves | Wave
+- Surfboard — Surfboards | Body board
+- Boogie board
+- Waves — Wave
 - Tricycle — Trike | Tricycles | Three-wheeler
 - Unicycle — Unicycles
 - Roller skates — Rollerblades | Inline skates | Skates
@@ -41,7 +43,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rocket — Spaceship | Space shuttle
 - Truck — Trucks | Lorry | Semi | Fire truck | Fire engine | Garbage truck | Tow truck | Monster truck
 - Tractor — Tractors | Ride-on mower | Lawn mower
-- Go-kart — Billy cart | Kart | Dodgem | Dodgems | Bumper cars | Bumper car
+- Go-kart — Billycart | Kart
+- Dodgems — Dodgem | Bumper cars | Bumper car
 - Merry-go-round — Carousel | Roundabout | Carrousel
 - Ferris wheel — Big wheel | Farris wheel
 - Swing — Swings | Seesaw | Slide | Flying fox | Zip line
@@ -52,7 +55,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kayak — Canoe | Raft | Paddleboard | SUP | Rowboat | Dinghy
 - Jet ski — Speedboat | Banana boat | Tube | Water ski | Water skis | Wakeboard
 - Submarine
-- Gondola — Cable car | Chairlift | Ski lift | Escalator | Lift | Elevator
+- Gondola — Cable car | Chair lift
+- Ski lift
+- Escalator
+- Lift — Elevator
 - Ostrich — Ostriches
 - Zebra
 - Llama — Alpaca
@@ -61,8 +67,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pig — Sheep | Goat | Mutton busting
 - Dad's shoulders — Piggyback | Shoulders | Horsey ride
 - Mechanical bull — Rodeo bull | Bucking bronco | Bronco
-- Segway — Hoverboard | Electric skateboard | E-bike | Electric bike | Onewheel
-- Quad bike — Quad | ATV | Four-wheeler | Buggy | Dune buggy | Golf cart | Golf buggy
+- Segway
+- Hoverboard
+- Electric skateboard
+- E-bike — Electric bike
+- Onewheel
+- Quad bike — Quad | ATV | Four-wheeler
+- Dune buggy — Buggy
+- Golf cart — Golf buggy
 - Tandem — Tandem bike | Penny-farthing | Recumbent
 - Rickshaw — Tuk-tuk | Pedicab | Cycle rickshaw
 - Horse and cart — Carriage | Horse and carriage | Stagecoach | Chariot | Cart | Buggy ride

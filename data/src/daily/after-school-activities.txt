@@ -4,7 +4,7 @@ category: misc
 flavor: The bell rings at three, and the real timetable begins. The deep has a club for night diving.
 rules: Any organised class, club, sport or lesson that children commonly do after school or on weekends, by its everyday name.
 ---
-1 Swimming | Swimming lessons | Swim lessons | Swim squad | Swim club | Swiming
+1 Swimming | Swimming lessons | Swim lessons | Swim squad | Swim club | Swiming | Swim
 1 Soccer | Football | Soccer training | Football training | Futsal | Socer
 1 Dance | Dancing | Dance class | Dance classes | Ballet | Jazz dance | Tap dance | Hip hop dance | Contemporary dance
 1 Music lessons | Piano | Piano lessons | Guitar | Guitar lessons | Violin | Violin lessons | Drums | Drum lessons | Music
@@ -13,7 +13,8 @@ rules: Any organised class, club, sport or lesson that children commonly do afte
 1 Tutoring | Tutor | Kumon | Homework club | Maths tutoring | Tutering
 1 Martial arts | Karate | Taekwondo | Tae kwon do | Judo | Kung fu | Jiu-jitsu | Jiu jitsu | BJJ | Kickboxing
 1 Gymnastics | Gym | Jimnastics | Gymnastic
-1 Scouts | Cubs | Joeys | Scouting | Girl Guides | Guides | Brownies | Cub Scouts | Venturers
+1 Scouts | Cubs | Joeys | Scouting | Cub Scouts | Venturers
+1 Girl Guides | Guides | Brownies
 2 Cricket | Cricket training | Kanga cricket
 2 Tennis | Tennis lessons | Hot Shots
 2 AFL | Aussie rules | Australian rules football | Auskick | Footy
@@ -22,7 +23,7 @@ rules: Any organised class, club, sport or lesson that children commonly do afte
 2 Drama | Drama class | Theatre | Acting | Acting classes | Musical theatre | Performing arts
 2 Art | Art class | Art classes | Painting | Drawing | Pottery | Ceramics | Craft
 2 Band | School band | Orchestra | Concert band | Jazz band | String ensemble
-2 Coding | Coding club | Programming | Robotics | Robotics club | Lego club | STEM club | Lego robotics | Code club
+2 Coding | Coding club | Programming | Robotics | Robotics club | Lego club | STEM club | Lego robotics | Code club | Code
 2 Chess | Chess club | Chess lessons
 2 Debating | Debate | Debating club | Public speaking | Mock trial
 2 Language class | Language school | Chinese school | Greek school | Japanese class | French lessons | Saturday school
@@ -32,24 +33,24 @@ rules: Any organised class, club, sport or lesson that children commonly do afte
 2 Surf Life Saving | Nippers | Surf lifesaving | Nipper
 2 Horse riding | Pony club | Riding lessons | Equestrian
 2 Ice skating | Figure skating | Skating
-2 Rock climbing | Climbing | Bouldering
+2 Rock climbing | Climbing | Bouldering | Climb
 2 Volleyball | Beach volleyball
 2 Water polo | Waterpolo
-2 Cycling | BMX | Mountain biking
+2 Cycling | BMX | Mountain biking | Cycle
 2 Skateboarding | Scooter | Skate park
-2 Sailing | Kayaking | Rowing | Canoeing
-2 Surfing | Surf lessons | Surf school
+2 Sailing | Kayaking | Rowing | Canoeing | Sail
+2 Surfing | Surf lessons | Surf school | Surf
 2 Golf | Golf lessons
 2 Badminton
 2 Table tennis | Ping pong
-2 Fencing
-2 Boxing
+2 Fencing | Fence
+2 Boxing | Box
 2 Calisthenics | Callisthenics
 2 Cheerleading | Cheer | Cheerleaders
 2 Aerobics | Zumba | Yoga | Kids yoga
 2 Circus skills | Circus school | Juggling | Trapeze | Acrobatics
 2 Magic | Magic club | Magic lessons
-2 Cooking | Cooking class | Baking class | Junior chefs
+2 Cooking | Cooking class | Baking class | Junior chefs | Cook
 2 Book club | Reading club | Library club
 2 Science club | Science experiments | Mad Science
 2 Maths club | Maths Olympiad | Math club | Maths competition
@@ -57,15 +58,16 @@ rules: Any organised class, club, sport or lesson that children commonly do afte
 2 OSHC | After school care | Afterschool care | Before and after school care | Vacation care
 2 Youth group | Church group | Sunday school
 2 Duke of Edinburgh | Duke of Ed | Duke of Edinburgh's Award
-2 Volunteering | Volunteer work | Community service
+2 Volunteering | Volunteer work | Community service | Volunteer
 2 Photography | Photography club
 2 Film club | Film making | Movie making | Animation club
-2 Sewing | Knitting | Crochet
-2 Bowling | Ten pin bowling | Lawn bowls
+2 Sewing | Knitting | Crochet | Sew
+2 Bowling | Ten pin bowling | Lawn bowls | Bowl
 2 Archery
-2 Ninja warrior | Ninja class | Parkour | Free running
+2 Ninja warrior | Ninja class
+2 Parkour | Free running
 2 Trampolining | Trampoline | Tramp
-2 Diving | Springboard diving
+2 Diving | Springboard diving | Dive
 2 Lacrosse
 2 Squash
 3 Ukulele | Ukelele | Uke

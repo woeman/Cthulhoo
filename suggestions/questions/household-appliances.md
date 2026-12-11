@@ -6,7 +6,7 @@ Rules: Any electrical or gas machine used around the home, big or small, by its 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (138 answers)
+## Accepted now (140 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Freezer — Chest freezer | Deep freezer | Deep freeze
 - Television — TV | Telly | Tele | Smart TV | Televison | Televsion
 
-### Tier 2: common (82)
+### Tier 2: common (84)
 
 - Air conditioner — Air con | Air conditioning | AC | Split system | Reverse cycle | Air conditoner
 - Heater — Fan heater | Oil heater | Column heater | Space heater | Gas heater | Panel heater | Radiator | Bar heater
@@ -72,7 +72,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Computer — Laptop | PC | Desktop computer
 - Printer — Printers
 - Game console — Gaming console | PlayStation | Xbox | Nintendo Switch | Console
-- DVD player — Blu-ray player | VCR | Video player | Video recorder
+- DVD player
+- Blu-ray player
+- VCR — Video player | Video recorder
 - Phone — Telephone | Landline | Cordless phone
 - Router — Modem | Wi-Fi router
 - Security camera — Doorbell camera | Video doorbell | Ring doorbell

@@ -6,7 +6,7 @@ Rules: Any vehicle, place, building or object that commonly has seats or a seat 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (59 answers)
+## Accepted now (73 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toilet — Toilets | Loo | Toilet seat | Dunny | Toylet
 - Classroom — School | Classrooms | Lecture theatre | Lecture hall
 
-### Tier 2: common (38)
+### Tier 2: common (43)
 
 - Theatre — Theater | Opera house | Concert hall | Auditorium | Playhouse
 - Restaurant — Cafe | Restaurants | Food court | Diner | Pub
@@ -50,9 +50,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kitchen table — Dining table | Table | Dinner table | Kitchen bench | Breakfast bar
 - Bar — Stools | Bar stools | Stool | Pub stools
 - Horse and cart — Cart | Carriage | Wagon | Stagecoach | Sleigh | Chariot
-- Go-kart — Kart | Billycart | Race car | Racing car | F1 car
+- Go-kart — Kart
+- Billycart
+- Race car — Racing car | F1 car
 - Gym — Exercise bike | Rowing machine | Weight bench | Spin bike
-- Toboggan — Sled | Sledge | Bobsled | Ski lift | Chairlift | Cable car | Gondola
+- Toboggan — Sled | Sledge | Chair lift
+- Bobsled
+- Ski lift
+- Cable car — Gondola
 - Jet ski — Speedboat | Quad bike | Dune buggy | Snowmobile
 - Lift — Elevator
 - Concert — Festival | Show | Circus | Circus tent | Big top | Rodeo
@@ -64,17 +69,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spa — Hot tub | Jacuzzi | Sauna | Swimming pool | Pool
 - Chair — Chairs
 
-### Tier 3: known to fans (10)
+### Tier 3: known to fans (19)
 
 - Cockpit — Flight deck | Pilot's seat | Ejector seat | Ejection seat
-- Commentary box — Corporate box | Dugout | Bench for subs | Interchange bench | Players' box
-- Rickshaw — Tuk-tuk | Pedicab | Sedan chair | Palanquin
+- Commentary box
+- Corporate box
+- Dugout — Bench for subs | Interchange bench
+- Players' box
+- Rickshaw — Tuk tuk | Pedicab
+- Sedan chair — Palanquin
 - Paddle boat — Pedal boat | Pedalo | Swan boat | Dinghy | Raft | Gondola boat
 - Committee — Board | Board of directors | Council | Parliament seat | Seat in parliament
 - Barber's chair — Massage chair | Salon chair | Tattoo chair
-- Bleachers — Terraces | Hill | Members stand | Stands
-- Hammock chair — Egg chair | Bean bag | Ottoman | Pouffe | Pouf
-- Wheelbarrow — Lawn chair | Garden chair | Garden bench | Swing seat | Porch swing
+- Stands — Bleachers | Terraces | Hill | Members stand
+- Hammock chair — Beanbag
+- Egg chair
+- Ottoman — Pouffe | Pouf
+- Wheelbarrow
+- Garden chair — Lawn chair
+- Garden bench
+- Porch swing — Swing seat
 - Bike trailer — Child bike seat | Kids bike seat | Sidecar
 
 ### Tier 6: rare jackpots (1)

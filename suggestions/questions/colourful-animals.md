@@ -6,7 +6,7 @@ Rules: Any real animal famous for bright or many colours, such as vivid feathers
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (173 answers)
+## Accepted now (176 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -66,7 +66,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Superb fairywren — Blue wren | Fairy wren | Splendid fairywren
 - Lilac-breasted roller — Roller
 
-### Tier 3: known to fans (122)
+### Tier 3: known to fans (125)
 
 - Cardinal — Northern cardinal | Cardinals
 - Blue jay — Blue jays
@@ -99,7 +99,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Turaco — Turacos
 - Eclectus parrot — Eclectus
 - King parrot — Australian king parrot
-- Red-capped parrot — Turquoise parrot | Scarlet-chested parrot | Paradise parrot
+- Red-capped parrot
+- Turquoise parrot
+- Scarlet-chested parrot
+- Paradise parrot
 - Princess parrot
 - Mulga parrot
 - Sun conure — Sun parakeet

@@ -6,7 +6,7 @@ Rules: Any food (or other thing) people commonly bake in an oven, sweet or savou
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (84 answers)
+## Accepted now (86 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,15 +23,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pizza — Pizzas | Piza | Homemade pizza
 - Potatoes — Potato | Baked potato | Baked potatoes | Jacket potato | Spuds | Roast potatoes
 
-### Tier 2: common (52)
+### Tier 2: common (54)
 
 - Banana bread — Banana loaf | Banana cake
-- Lasagne — Lasagna | Pasta bake | Mac and cheese bake | Baked ziti
+- Pasta bake — Lasagne | Lasagna | Mac and cheese bake | Baked ziti
 - Quiche — Quiches | Keesh | Quiche lorraine
 - Tart — Tarts | Lemon tart | Jam tarts | Custard tart | Egg tarts | Portuguese tarts
 - Slice — Slices | Caramel slice | Lemon slice | Hedgehog slice
 - Pavlova — Pav | Meringue | Meringues
-- Croissants — Croissant | Pastries | Pastry | Danish | Danish pastry
+- Pastries — Croissants | Croissant | Pastry | Danish | Danish pastry
 - Sausage rolls — Sausage roll
 - Fish — Baked fish | Salmon | Fish fillets
 - Chicken — Roast chicken | Baked chicken | Chicken drumsticks
@@ -47,7 +47,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Doughnuts — Baked doughnuts | Donuts
 - Bagels — Bagel
 - Garlic bread — Cheesy bread | Cheese and bacon rolls
-- Focaccia — Ciabatta | Baguette | French bread
+- Focaccia
+- Ciabatta
+- Baguette — French bread
 - Pretzels — Pretzel
 - Cinnamon rolls — Cinnamon scrolls | Scrolls | Cheese scrolls | Vegemite scrolls | Cheesymite scrolls
 - Hot cross buns — Buns | Finger buns | Bun
@@ -57,7 +59,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Carrot cake — Mud cake | Red velvet cake | Lemon drizzle cake | Orange cake
 - Friands — Friand | Financiers
 - Macarons — Macaroons | Coconut macaroons
-- Eclairs — Profiteroles | Choux pastry | Cream puffs
+- Choux pastry — Eclairs | Profiteroles | Cream puffs
 - Strudel — Apple strudel
 - Baklava
 - Pita bread — Naan | Flatbread | Pita

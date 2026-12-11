@@ -37,7 +37,10 @@ rules: Anything people read, from books and signs to maps, faces and minds, in i
 2 Scoreboard | Score | The scores
 2 Weather forecast | Forecast | Weather
 2 Thermometer | Temperature
-2 Speedometer | Gauge | Meter | Odometer | Fuel gauge | Electricity meter
+2 Speedometer | Gauge
+2 Odometer
+2 Fuel gauge
+2 Electricity meter | Meter
 2 Ruler | Tape measure | Scales
 2 Music | Sheet music | Notes on a stave
 2 Braille

@@ -6,7 +6,7 @@ Rules: Any word, abbreviation or slang used about the internet, the web, email, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (174 answers)
+## Accepted now (176 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Follow — Follower | Followers
 - Share — Reshare
 
-### Tier 3: known to fans (108)
+### Tier 3: known to fans (110)
 
 - HTML
 - HTTP — HTTPS
@@ -120,7 +120,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Reel — Reels
 - Livestream — Going live
 - Subscribe — Subscriber | Subscribers
-- Unfollow — Block | Mute
+- Unfollow
+- Block
+- Mute
 - DM — Direct message | PM | Private message
 - Tag — Tagging
 - Mention — At sign

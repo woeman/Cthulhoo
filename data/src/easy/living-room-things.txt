@@ -7,7 +7,8 @@ rules: Anything you might see or use in a living room, lounge room or family roo
 1 Couch | Sofa | Couches | Sofas | Lounge | Lounge suite | Settee | Coach | Cowch
 1 TV | Television | Telly | Tv | Smart TV | Flat screen | Tele | Televison
 1 Remote | Remote control | TV remote | Clicker | Remotes
-1 Armchair | Arm chair | Chair | Chairs | Recliner | Recliner chair | La-Z-Boy | Lazy Boy | Beanbag | Bean bag | Bean bags
+1 Armchair | Arm chair | Chair | Chairs | Recliner | Recliner chair | La-Z-Boy | Lazy Boy | Bean bag
+1 Beanbag | Bean bags
 1 Coffee table | Table | Side table | Coffee tables | Cofee table | Lamp table
 1 Cushions | Cushion | Pillows | Pillow | Throw pillow | Throw pillows | Cusion
 1 Lamp | Lamps | Floor lamp | Table lamp | Reading lamp | Light | Lights | Ceiling light | Chandelier
@@ -57,7 +58,12 @@ rules: Anything you might see or use in a living room, lounge room or family roo
 2 Trophies | Trophy | Medals | Certificates | Awards
 2 Display cabinet | China cabinet | Glass cabinet | Curio cabinet
 2 Vacuum | Vacuum cleaner | Robot vacuum | Roomba
-3 Chaise longue | Chaise | Daybed | Day bed | Futon | Sofa bed | Chesterfield | Love seat | Loveseat | Corner lounge | Modular
+3 Chaise longue | Chaise | Day bed | Loveseat
+3 Daybed
+3 Futon | Sofa bed
+3 Chesterfield
+3 Love seat
+3 Corner lounge | Modular
 3 Hatstand | Hat stand | Coat rack | Umbrella stand
 3 Globe | World globe | Atlas | Encyclopaedias | Encyclopedias
 3 Bar cart | Drinks cabinet | Decanter

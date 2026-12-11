@@ -443,11 +443,18 @@
   },
   {
    "answer": "Erhu",
-   "aliases": [
-    "Guzheng",
-    "Pipa",
-    "Guqin"
-   ],
+   "tier": 2
+  },
+  {
+   "answer": "Guzheng",
+   "tier": 2
+  },
+  {
+   "answer": "Pipa",
+   "tier": 2
+  },
+  {
+   "answer": "Guqin",
    "tier": 2
   },
   {

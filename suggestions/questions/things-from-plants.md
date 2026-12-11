@@ -45,7 +45,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shade — Shelter | Shade from trees
 - Food for animals — Hay | Straw | Grass | Animal feed
 - Peanut butter — Nutella | Tahini
-- Tofu — Soy | Soy milk | Soybeans | Edamame
+- Soy — Tofu | Soy milk | Soybeans | Edamame
 - Almond milk — Oat milk | Coconut milk | Rice milk
 - Popcorn — Corn | Corn chips | Cornflakes
 - Chips — Hot chips | Potato chips | Crisps

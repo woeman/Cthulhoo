@@ -33,7 +33,9 @@ rules: Anything people commonly have or see in a home backyard: built things, ge
 2 Whipper snipper | Line trimmer | Edger | Whippersnipper
 2 Wheelbarrow | Wheel barrow | Barrow
 2 Rake | Leaf rake
-2 Shovel | Spade | Garden fork | Trowel
+2 Shovel | Spade
+2 Garden fork
+2 Trowel
 2 Leaves | Leaf | Leaf litter | Fallen leaves
 2 Compost bin | Compost | Compost heap | Worm farm
 2 Wheelie bin | Bins | Rubbish bin | Recycling bin | Green bin | Wheely bin
@@ -125,7 +127,10 @@ rules: Anything people commonly have or see in a home backyard: built things, ge
 3 Cactus | Succulents | Aloe vera
 3 Bamboo
 3 Palm tree | Palms
-3 Jacaranda | Frangipani | Hibiscus | Bougainvillea
+3 Jacaranda
+3 Frangipani
+3 Hibiscus
+3 Bougainvillea
 3 Mango tree | Mulberry tree | Avocado tree | Fig tree | Orange tree | Apple tree
 3 Passionfruit vine | Grapevine | Vine
 4 Echidna

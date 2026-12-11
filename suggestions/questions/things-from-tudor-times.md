@@ -6,7 +6,7 @@ Rules: Any real person, object, place, event, custom or idea from England under 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (260 answers)
+## Accepted now (264 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -123,7 +123,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Perkin Warbeck — Warbeck
 - Princes in the Tower
 
-### Tier 3: known to fans (134)
+### Tier 3: known to fans (138)
 
 - Elizabeth of York
 - Margaret Beaufort — Lady Margaret Beaufort
@@ -224,7 +224,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Apprentice — Apprentices
 - Guilds — Guild
 - Mercers — Mercer
-- Groats — Groat | Shilling | Sovereign | Angel coin | Testoon
+- Groats — Groat
+- Shilling
+- Sovereign
+- Angel coin
+- Testoon
 - Debasement — Great Debasement
 - Gillyflowers — Gillyflower
 - Sugar — Sugar teeth | Black teeth

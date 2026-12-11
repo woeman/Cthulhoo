@@ -6,7 +6,7 @@ Rules: Anything whose weight or mass is normally given in kilograms (or kilos), 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (60 answers)
+## Accepted now (63 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,9 +23,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rice — Bag of rice
 - Parcel — Parcels | Package | Packages | Postage | Mail | Box
 
-### Tier 2: common (26)
+### Tier 2: common (29)
 
-- Dumbbells — Dumbbell | Weights | Barbell | Kettlebell | Weight plates | Plates | Gym weights
+- Weights — Dumbbells | Dumbbell | Barbell | Kettlebell | Weight plates | Plates | Gym weights
 - Weightlifting — Bench press | Deadlift | Squat | Clean and jerk | Snatch | Personal best | PB
 - Boxer's weight — Boxing weight class | Weigh-in | Weight class | Jockey weight
 - Dog — Dogs | Pet | Pets | Cat | Cats
@@ -34,7 +34,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cheese — Block of cheese
 - Coffee beans — Coffee | Tea leaves
 - Dog food — Pet food | Bird seed | Chook food
-- Potting mix — Fertiliser | Fertilizer | Soil | Compost | Mulch
+- Potting mix — Soil
+- Fertiliser — Fertilizer
+- Compost
+- Mulch
 - Cement — Concrete | Bag of cement | Sand | Gravel
 - Firewood — Wood | Charcoal | Coal
 - Gas bottle — Gas cylinder | LPG | Barbecue gas

@@ -620,12 +620,22 @@
   },
   {
    "answer": "The Dropout",
-   "aliases": [
-    "WeCrashed",
-    "Super Pumped",
-    "Inventing Anna",
-    "The Crowded Room"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "WeCrashed",
+   "tier": 3
+  },
+  {
+   "answer": "Super Pumped",
+   "tier": 3
+  },
+  {
+   "answer": "Inventing Anna",
+   "tier": 3
+  },
+  {
+   "answer": "The Crowded Room",
    "tier": 3
   },
   {

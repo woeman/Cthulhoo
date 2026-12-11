@@ -279,9 +279,12 @@
    "aliases": [
     "Windscreen squeegee",
     "Windscreen cleaner",
-    "Window washer",
-    "Sponge"
+    "Window washer"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Sponge",
    "tier": 2
   },
   {

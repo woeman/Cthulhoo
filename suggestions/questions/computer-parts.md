@@ -6,7 +6,7 @@ Rules: Any hardware part inside a computer or plugged into one, by its name, abb
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (176 answers)
+## Accepted now (177 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Power supply — PSU | Power supply unit
 - Fan — Cooling fan | Case fan | CPU fan
 
-### Tier 2: common (48)
+### Tier 2: common (49)
 
 - SSD — Solid state drive | NVMe | M.2 drive
 - Case — Tower | Computer case | Chassis
@@ -34,7 +34,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Headphones — Headset
 - Printer
 - Scanner
-- USB port — USB | USB stick | Flash drive | Thumb drive | Pen drive
+- USB port — USB
+- USB stick — Flash drive | Thumb drive | Pen drive
 - CD drive — DVD drive | Optical drive | CD-ROM | Disc drive | Blu-ray drive
 - Floppy disk — Floppy drive | Floppy | Diskette
 - Trackpad — Touchpad

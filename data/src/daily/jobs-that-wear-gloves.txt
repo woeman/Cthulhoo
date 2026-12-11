@@ -48,11 +48,18 @@ rules: Any job whose workers commonly wear gloves for safety, hygiene, grip or w
 2 Waiter | Silver service waiter | Ballroom waiter
 2 Mortician | Undertaker | Embalmer | Funeral director
 2 Pest controller | Exterminator | Pest control
-2 Arborist | Tree lopper | Tree surgeon | Lumberjack | Logger
+2 Arborist | Tree lopper | Tree surgeon
+2 Lumberjack | Logger
 2 Glazier | Glass cutter | Glassblower | Window installer
-2 Roofer | Tiler | Concreter | Plasterer | Carpenter | Chippy | Joiner
+2 Roofer
+2 Tiler
+2 Concreter
+2 Plasterer
+2 Carpenter | Chippy | Joiner
 2 Painter | House painter | Spray painter
-2 Removalist | Mover | Furniture removalist | Warehouse worker | Storeperson | Forklift driver
+2 Removalist | Mover | Furniture removalist
+2 Warehouse worker | Storeperson
+2 Forklift driver
 2 Factory worker | Process worker | Machine operator
 2 Miner | Coal miner | Underground miner
 2 Traffic controller | Lollipop man | Lollipop lady | Crossing guard

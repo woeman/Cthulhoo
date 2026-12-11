@@ -411,10 +411,18 @@
   },
   {
    "answer": "Toolkit",
+   "tier": 2
+  },
+  {
+   "answer": "Duct tape",
    "aliases": [
-    "Duct tape",
-    "Gaffer tape",
-    "Cable ties",
+    "Gaffer tape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cable ties",
+   "aliases": [
     "Zip ties"
    ],
    "tier": 2

@@ -6,7 +6,7 @@ Rules: Anything commonly seen in or around a voting centre on election day: peop
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (53 answers)
+## Accepted now (55 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -51,7 +51,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Postal votes — Postal voting | Pre-poll | Early voting | Absent votes | Absentee voting | Declaration vote | Declaration votes
 - Security — Police | Police officer | Security guard
 
-### Tier 3: known to fans (17)
+### Tier 3: known to fans (19)
 
 - Interpreters — Interpreter | Translated guides | Translated how-to-vote | Language help
 - Seals — Ballot box seals | Seal | Security seals | Tamper seal | Sealed box
@@ -65,7 +65,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Egg and bacon rolls — Bacon and egg rolls | Hamburgers | Veggie sausage | Vegetarian sausages | Halal sausages | Gluten free bread
 - Democracy sausage map — Sausage map | Selfies | Photos
 - Lollies — Lollipops | Stickers | I voted sticker | I voted stickers
-- Seniors — Older voters | Wheelchairs | Walking frames | Walkers
+- Seniors — Older voters
+- Wheelchairs
+- Walking frames — Walkers
 - Mobile polling — Mobile voting | Remote polling | Hospital voting | Nursing home voting
 - Sports field — Oval | Car park | Footpath | Fence | School gate | Gates | Footpaths
 - Toilets — Portaloos | Bathrooms

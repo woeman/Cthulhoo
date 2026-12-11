@@ -6,7 +6,7 @@ Rules: Any object, tool or machine that has a lever, or that is a lever, such as
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (50 answers)
+## Accepted now (52 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,16 +23,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tongs — Kitchen tongs | BBQ tongs | Salad tongs | Tweezers
 - Nutcracker — Nutcrackers
 
-### Tier 2: common (27)
+### Tier 2: common (29)
 
-- Stapler — Staplers | Hole punch | Paper punch | Guillotine | Paper cutter
+- Stapler — Staplers
+- Hole punch — Paper punch
+- Guillotine — Paper cutter
 - Oar — Oars | Paddle | Rowing boat | Rowboat
 - Fishing rod — Fishing rods | Fishing pole
 - Broom — Mop | Rake | Shovel | Spade | Hoe | Garden fork
 - Bike brakes — Brake lever | Brake levers | Bicycle brakes | Gear lever | Gear stick | Handbrake
 - Car — Car jack | Jack | Trolley jack
 - Crane — Cranes | Tower crane | Construction crane
-- Catapult — Trebuchet | Siege engine | Mangonel
+- Siege engine — Catapult | Trebuchet | Mangonel
 - Slot machine — Pokie | Pokies | Poker machine | One-armed bandit | Fruit machine
 - Light switch — Switch | Toggle switch | Dimmer
 - Door handle — Lever handle | Lever door handle | Door latch

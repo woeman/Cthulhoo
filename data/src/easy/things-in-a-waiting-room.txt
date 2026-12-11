@@ -40,8 +40,11 @@ rules: Anything you commonly see in the waiting room of a doctor, dentist, vet, 
 2 Payment machine | EFTPOS machine | Eftpos machine | Card machine | Payment terminal | Card reader
 2 Computer | Computers | Check-in kiosk | Self check-in | Kiosk | Tablet | iPad
 2 Newspaper | Newspapers | Paper
-2 Puzzles | Puzzle | Jigsaw | Crossword | Colouring in | Colouring sheets | Crayons
-2 Wifi sign | WiFi password | Wi-Fi | Wifi | Charging station | Phone charger | Power point
+2 Puzzles | Puzzle | Jigsaw
+2 Crossword
+2 Colouring in | Colouring sheets | Crayons
+2 Wifi sign | WiFi password | Wi-Fi | Wifi
+2 Charging station | Phone charger | Power point
 2 Fire extinguisher | Fire exit sign | Exit sign | Emergency exit
 2 Coat rack | Coat hooks | Hat stand | Umbrella stand
 2 Notice board | Noticeboard | Corkboard | Bulletin board
@@ -59,10 +62,13 @@ rules: Anything you commonly see in the waiting room of a doctor, dentist, vet, 
 3 Security guard | Guard | Security camera | CCTV
 3 Patient list | Sign-in sheet | Sign in sheet | Visitor book
 3 Price list | Fee schedule | Fees sign | Price board
-3 Air freshener | Diffuser | Reed diffuser | Candles
+3 Air freshener | Diffuser | Reed diffuser
+3 Candles
 3 Mirror | Mirrors
 3 Photo of staff | Staff photos | Doctor certificates | Certificates | Diplomas | Degrees on the wall
-3 Bunting | Christmas tree | Decorations | Seasonal decorations | Balloons
+3 Bunting | Decorations | Seasonal decorations
+3 Christmas tree
+3 Balloons
 3 Thermometer | Temperature check | Temperature scanner
 3 Glasses display | Frames | Spectacle frames | Sunglasses | Contact lens solution
 3 Hair products | Shampoo for sale | Products for sale | Retail shelf | Display cabinet | Display shelf

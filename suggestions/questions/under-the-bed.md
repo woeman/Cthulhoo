@@ -57,7 +57,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Underbed drawer — Drawer | Drawers | Trundle | Trundle bed
 - Bed slats — Slats | Bed frame | Bed legs | Bed base
 - Vacuum cleaner — Vacuum | Robot vacuum
-- Lost earring — Earrings | Jewellery | Ring | Necklace
+- Jewellery — Lost earring | Earrings | Ring | Necklace
 - Batteries — Battery
 - Glasses — Sunglasses | Reading glasses
 - Watch — Wristwatch | Smartwatch

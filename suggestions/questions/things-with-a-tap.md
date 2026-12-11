@@ -6,7 +6,7 @@ Rules: Anything with a tap (a faucet or spigot) for letting water or another liq
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (44 answers)
+## Accepted now (45 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,12 +23,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water cooler — Water dispenser | Office water cooler | Water bottle dispenser | Cooler
 - Urn — Hot water urn | Tea urn | Water urn | Zip | Zip tap | Boiling water tap
 
-### Tier 2: common (26)
+### Tier 2: common (27)
 
 - Keg — Kegs | Beer keg | Keg tap
 - Barrel — Barrels | Wine barrel | Cask | Water barrel
 - Pub — Pubs | Bar | Bars | Beer tap | Taps at a bar | Beer garden
-- Drinks dispenser — Juice dispenser | Cordial dispenser | Drink dispenser | Slushie machine | Slurpee machine | Soft drink machine | Soda fountain
+- Drinks dispenser — Juice dispenser | Cordial dispenser | Drink dispenser | Soft drink machine | Soda fountain
+- Slushie machine — Slurpee machine
 - Esky — Cooler box | Eskies | Drink cooler with tap | Water jug with tap | Water jug
 - Fridge — Refrigerator | Fridge water | Fridge water dispenser | Water dispenser on fridge
 - Coffee machine — Coffee urn | Espresso machine

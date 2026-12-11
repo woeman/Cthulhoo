@@ -6,7 +6,7 @@ Rules: Anything a person might dress up as for book week, a fancy-dress party or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (155 answers)
+## Accepted now (186 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -27,11 +27,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wizard — Wizzard | Wizard costume
 - Clown — Clowns | Klown
 
-### Tier 2: common (120)
+### Tier 2: common (151)
 
 - Superman — Supergirl
 - Wonder Woman
-- Elsa — Anna | Frozen
+- Elsa — Frozen
+- Anna
 - Harry Potter — Hermione | Hermione Granger | Ron Weasley | Hogwarts student
 - Mummy — Egyptian mummy | Mummies
 - Skeleton — Skeletons | Skelton | Skeliton
@@ -88,12 +89,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Detective — Sherlock Holmes | Sherlock
 - Spy — Secret agent | James Bond
 - Magician — Magic man
-- Genie — Aladdin | Jasmine
-- Peter Pan — Tinkerbell | Captain Hook | Wendy
+- Genie
+- Aladdin
+- Jasmine
+- Peter Pan — Tinker Bell
+- Captain Hook
+- Wendy
 - Little Red Riding Hood — Red Riding Hood | Big Bad Wolf
 - Snow White — Cinderella | Belle | Ariel | Rapunzel | Moana | Mulan | Aurora | Tiana | Merida
-- Alice — Alice in Wonderland | Mad Hatter | White Rabbit | Queen of Hearts | Cheshire Cat
-- Dorothy — Wizard of Oz | Tin Man | Cowardly Lion
+- Alice — Alice in Wonderland
+- Mad Hatter
+- White Rabbit
+- Queen of Hearts
+- Cheshire Cat
+- Dorothy — Wizard of Oz
+- Tin Man
+- Cowardly Lion
 - Willy Wonka — Oompa Loompa | Charlie
 - Matilda — Miss Trunchbull | Miss Honey
 - Where's Wally — Wally | Waldo | Where's Waldo
@@ -102,21 +113,41 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gruffalo
 - Very Hungry Caterpillar — Hungry caterpillar | Caterpillar
 - Paddington — Paddington Bear
-- Winnie the Pooh — Pooh Bear | Tigger | Eeyore | Piglet
-- Pikachu — Pokemon | Ash
-- Mario — Luigi | Princess Peach | Toad | Yoshi | Bowser
+- Winnie the Pooh — Pooh Bear
+- Tigger
+- Eeyore
+- Piglet
+- Pikachu — Pokemon
+- Ash
+- Mario
+- Luigi
+- Princess Peach
+- Toad
+- Yoshi
+- Bowser
 - Sonic — Sonic the Hedgehog
 - Minecraft — Steve | Creeper | Minecraft Steve
 - Minion — Minions | Gru
-- Shrek — Fiona | Donkey
-- Buzz Lightyear — Woody | Jessie
+- Shrek
+- Fiona
+- Donkey
+- Buzz Lightyear
+- Woody
+- Jessie
 - Bluey — Bingo | Bandit
 - Peppa Pig — George Pig
 - Paw Patrol — Chase | Marshall | Skye
 - Spongebob — SpongeBob SquarePants | Patrick
-- Scooby-Doo — Shaggy | Velma | Daphne | Fred
+- Scooby-Doo
+- Shaggy
+- Velma
+- Daphne
+- Fred
 - Iron Man — Captain America | Thor | Hulk | Black Widow | Black Panther | Captain Marvel | Hawkeye | Ant-Man
-- Joker — Harley Quinn | Catwoman | Robin
+- Joker
+- Harley Quinn
+- Catwoman
+- Robin
 - Wednesday Addams — Wednesday | Morticia | Addams Family
 - Star Wars — Darth Vader | Jedi | Luke Skywalker | Princess Leia | Stormtrooper | Yoda | Chewbacca
 - Ghostbuster — Ghostbusters

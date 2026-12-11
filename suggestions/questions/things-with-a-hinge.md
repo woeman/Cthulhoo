@@ -6,7 +6,7 @@ Rules: Any object that opens, closes or folds on a hinge, around the house or an
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (76 answers)
+## Accepted now (86 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toilet seat — Toilet lid | Toilet | Loo seat
 - Glasses — Spectacles | Sunglasses | Sunnies | Specs | Glasses arms
 
-### Tier 2: common (54)
+### Tier 2: common (64)
 
 - Fridge — Fridge door | Refrigerator | Freezer | Freezer door
 - Washing machine — Washing machine lid | Dryer | Dryer door | Tumble dryer
@@ -39,13 +39,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Suitcase — Briefcase | Instrument case | Guitar case | Violin case | Glasses case
 - Bin — Wheelie bin | Rubbish bin | Pedal bin | Bin lid
 - Esky — Cooler | Cool box
-- Waffle iron — Waffle maker | Sandwich press | Jaffle iron | Toastie maker | Panini press
+- Waffle iron — Waffle maker
+- Sandwich press — Jaffle iron | Toastie maker | Panini press
 - Ironing board — Folding chair | Deck chair | Camp chair | Folding table | Card table
 - Ladder — Stepladder
 - Scissors — Shears | Pruning shears | Secateurs | Garden shears | Hedge clippers
-- Pliers — Tongs | Nutcracker | Garlic press | Nail clippers | Tweezers | Bolt cutters
+- Pliers
+- Tongs
+- Nutcracker
+- Garlic press
+- Nail clippers
+- Tweezers
+- Bolt cutters
 - Stapler — Staplers
-- Clipboard — Bulldog clip | Hair clip | Peg | Pegs | Clothes peg
+- Clipboard
+- Bulldog clip
+- Hair clip
+- Peg — Pegs | Clothes peg
 - Pocket knife — Penknife | Swiss Army knife | Folding knife
 - Mousetrap — Rat trap
 - Ring binder — Lever arch file | Folder | Binder

@@ -24,7 +24,8 @@ rules: Anything people commonly upgrade to a newer, bigger or better version, by
 2 Meal | Large meal | Upsize | Supersize | Make it a large | Go large | Meal deal
 2 Coffee | Large coffee | Extra shot
 2 Bike | Bicycle | Mountain bike | E-bike | Ebike
-2 Headphones | Earbuds | AirPods | Speakers | Sound system | Soundbar | Stereo
+2 Headphones | Earbuds | AirPods
+2 Speakers | Sound system | Soundbar | Stereo
 2 Camera | Lens | Lenses | Camera lens
 2 Tablet | iPad | Kindle | E-reader
 2 Mattress | Bed | Pillows | Bedding
@@ -52,7 +53,9 @@ rules: Anything people commonly upgrade to a newer, bigger or better version, by
 3 Hot water system | Air conditioning | Air conditioner | Aircon | Heating | Heater | Heat pump
 3 Security system | Alarm | Security cameras | Doorbell camera | Smart lock
 3 Fence | Fencing | Gates | Driveway
-3 Double glazing | Insulation | Roof | New roof
+3 Double glazing
+3 Insulation
+3 Roof | New roof
 3 Bed size | Queen bed | King bed
 3 Pram | Stroller | Car seat
 3 Baby monitor | Cot
@@ -72,7 +75,10 @@ rules: Anything people commonly upgrade to a newer, bigger or better version, by
 3 Website | Domain | Web hosting | Hosting
 3 Email storage | Google storage | Dropbox | Cloud
 3 Antivirus | Security software | VPN
-3 Processor | CPU | Motherboard | Power supply | Cooling
+3 Processor | CPU
+3 Motherboard
+3 Power supply
+3 Cooling
 3 Phone screen | Screen protector | Phone case | Charger | Fast charger
 3 Train ticket | First class carriage | Sleeper | Sleeper cabin
 3 Lounge access | Airport lounge | Priority boarding | Extra legroom | Exit row
@@ -83,7 +89,9 @@ rules: Anything people commonly upgrade to a newer, bigger or better version, by
 3 Makeup | Skincare
 3 Haircut | Hair colour | Hair extensions
 3 Bike parts | Gears | Groupset | Bike wheels
-3 Dashcam | Reversing camera | GPS | Sat nav | Satnav
+3 Dashcam | Satnav
+3 Reversing camera
+3 GPS | Sat nav
 3 Car seats | Leather seats | Sunroof | Tow bar | Towbar | Roof racks | Bull bar
 3 Engine | Turbo | Performance chip | Remap
 3 Lawn mower | Ride-on mower | Mower | Whipper snipper | Leaf blower

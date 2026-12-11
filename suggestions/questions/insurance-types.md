@@ -6,7 +6,7 @@ Rules: Any kind of insurance cover, by what it protects against or what it is ca
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (237 answers)
+## Accepted now (239 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Travel insurance — Travel | Holiday insurance | Travel cover | Overseas travel insurance | Trip insurance | Trip cancellation insurance | Holiday cover
 - Contents insurance — Contents | Home contents | Contents cover | Personal effects insurance | New for old | New for old cover
 
-### Tier 2: common (36)
+### Tier 2: common (38)
 
 - Pet insurance — Pet | Pets | Dog insurance | Cat insurance | Pet cover | Animal insurance | Horse insurance | Equine insurance | Vet insurance
 - Income protection — Income protection insurance | Salary continuance | Disability income | Income insurance | Salary protection | Wage protection | Sick pay insurance
@@ -71,7 +71,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sports insurance — Ski insurance | Golf insurance | Snow sports cover
 - Aviation insurance — Aviation | Aircraft insurance | Space insurance | Satellite insurance | Drone insurance | Plane insurance | Airline insurance
 - Environmental insurance — Pollution insurance | Pollution liability | Environmental liability
-- Parametric insurance — Catastrophe bond | Cat bond | Weather insurance | Rain insurance | Index insurance | Drought insurance | Weather derivative
+- Parametric insurance — Weather insurance | Rain insurance | Index insurance | Drought insurance
+- Catastrophe bond — Cat bond
+- Weather derivative
 - Medicare — NHS | Social insurance | National insurance | Social security
 
 ### Tier 3: known to fans (177)

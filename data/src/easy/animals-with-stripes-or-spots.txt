@@ -37,7 +37,7 @@ rules: Any animal known for having stripes, spots, bands or rings on its body or
 2 Whale shark | Whale sharks
 2 Shark | Tiger shark | Leopard shark | Zebra shark | Wobbegong | Port Jackson shark | Epaulette shark | Bamboo shark
 2 Stingray | Spotted eagle ray | Blue-spotted stingray | Ray | Rays
-2 Gecko | Leopard gecko | Geckos | Lizard | Lizards | Goanna | Lace monitor | Shingleback | Skink | Blue tongue
+2 Lizard | Gecko | Leopard gecko | Geckos | Lizards | Goanna | Lace monitor | Shingleback | Skink | Blue tongue
 2 Salamander | Fire salamander | Spotted salamander | Newt | Axolotl
 2 Pig | Spotted pig | Wild boar piglet | Piglet | Boar piglet
 2 Horse | Appaloosa | Pinto | Paint horse | Dapple grey | Spotted horse | Pony
@@ -58,7 +58,9 @@ rules: Any animal known for having stripes, spots, bands or rings on its body or
 2 Trout | Rainbow trout | Brown trout | Speckled trout
 2 Koi | Koi carp
 2 Bandicoot | Eastern barred bandicoot | Barred bandicoot
-2 Striped possum | Possum | Sugar glider | Ringtail possum
+2 Possum | Striped possum
+2 Sugar glider
+2 Ringtail possum
 2 Chicken | Speckled hen | Chook | Barred Rock | Chickens
 2 Eel | Moray eel | Snowflake moray | Ribbon eel
 3+ Banded mongoose | Meerkat / Meerkats | Aardwolf | Zorilla / Striped polecat | Striped skunk | Spotted skunk | Civet | Genet

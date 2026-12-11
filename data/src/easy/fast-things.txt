@@ -18,7 +18,7 @@ rules: Anything known for being fast, from animals and vehicles to people and ch
 2 Lightning McQueen | McQueen | Cars movie
 2 Road Runner | Roadrunner | Meep meep
 2 Horse | Horses | Racehorse | Race horse | Racehorses | Thoroughbred | Stallion | Phar Lap | Winx | Black Caviar
-2 Greyhound | Greyhounds | Whippet | Dog | Dogs | Border collie | Kelpie
+2 Dog | Greyhound | Greyhounds | Whippet | Dogs | Border collie | Kelpie
 2 Falcon | Falcons | Peregrine falcon | Peregrine | Hawk | Eagle | Golden eagle | Swift | Swifts | Swallow | Hummingbird
 2 Sailfish | Marlin | Swordfish | Tuna | Bluefin tuna | Mako shark | Shark | Dolphin | Dolphins | Orca | Killer whale | Barracuda
 2 Kangaroo | Kangaroos | Roo | Red kangaroo | Emu | Emus | Ostrich | Ostriches
@@ -27,7 +27,8 @@ rules: Anything known for being fast, from animals and vehicles to people and ch
 2 Lion | Lions | Leopard | Jaguar | Tiger | Cat | Cats | Lioness
 2 Mouse | Mice | Rat | Squirrel | Squirrels | Lizard | Gecko
 2 Fly | Flies | Dragonfly | Dragonflies | Housefly | Mosquito | Bee | Bees | Cockroach | Cockroaches | Horsefly
-2 Speedboat | Speed boat | Jet ski | Jetski | Racing boat | Hydroplane | Powerboat
+2 Speedboat | Speed boat | Jetski | Racing boat | Hydroplane | Powerboat
+2 Jet ski
 2 Bike | Bicycle | Racing bike | Road bike | BMX | E-bike | Electric scooter | Scooter | Skateboard | Rollerblades | Roller skates | Ice skates | Skis | Snowboard | Sled | Toboggan | Bobsled | Bobsleigh
 2 Roller coaster | Rollercoaster | Roller-coaster | Waterslide | Water slide | Flying fox | Zip line | Slide
 2+ Sprinter / Sprinters / Runner / Runners / Athlete | Cathy Freeman | Florence Griffith Joyner / Flo-Jo | Carl Lewis | Jesse Owens | Gout Gout | Michael Johnson

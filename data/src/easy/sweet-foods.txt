@@ -50,7 +50,11 @@ rules: Any food or treat that mostly tastes sweet, like lollies, cake, fruit or 
 2 Juice | Orange juice | Apple juice | Cordial | Fruit juice
 2 Ice block | Icy pole | Paddle Pop | Ice lolly | Popsicle | Zooper Dooper | Splice | Calippo
 2 Sundae | Banana split | Ice cream sundae
-2 Trifle | Tiramisu | Cheesecake | Mousse | Chocolate mousse | Pudding | Sticky date pudding | Rice pudding | Bread and butter pudding
+2 Trifle
+2 Tiramisu
+2 Cheesecake
+2 Mousse | Chocolate mousse
+2 Pudding | Sticky date pudding | Rice pudding | Bread and butter pudding
 2 Fairy bread | Hundreds and thousands | Sprinkles
 2 Honeycomb | Hokey pokey | Violet Crumble
 2 Scones | Scone | Jam and cream
@@ -61,14 +65,25 @@ rules: Any food or treat that mostly tastes sweet, like lollies, cake, fruit or 
 2 Condensed milk | Sweetened condensed milk
 2 Yoghurt | Yogurt | Frozen yoghurt | Froyo
 2 Cereal | Coco Pops | Froot Loops | Fruit Loops | Nutri-Grain | Frosties | Honey Puffs
-2 Muesli bar | Muesli bars | Granola bar | LCMs | Rice Bubble slice | Chocolate crackles | Chocolate crackle
+2 Muesli bar | Muesli bars | Granola bar
+2 LCMs | Rice Bubble slice
+2 Chocolate crackles | Chocolate crackle
 2 Slice | Caramel slice | Hedgehog slice | Rocky road | Rocky Road | Lolly cake
 2 Gingerbread | Gingerbread man | Ginger nuts | Gingernuts
-2 Shortbread | Macarons | Macaron | Macaroons | Coconut ice
+2 Shortbread
+2 Macarons | Macaron | Macaroons
+2 Coconut ice
 2 Berries | Blueberries | Raspberries | Blackberries
-2 Kiwi fruit | Kiwi | Passionfruit | Papaya | Pawpaw | Lychee | Lychees | Dragon fruit
+2 Kiwi fruit | Kiwi
+2 Passionfruit
+2 Papaya | Pawpaw
+2 Lychee | Lychees
+2 Dragon fruit
 2 Candy cane | Candy canes | Christmas pudding | Mince pies | Gingerbread house | Easter eggs | Easter egg | Hot cross buns
-3 Baklava | Turkish delight | Halva | Nougat
+3 Baklava
+3 Turkish delight
+3 Halva
+3 Nougat
 3 Mochi | Red bean buns | Taiyaki | Dorayaki
 3 Gulab jamun | Jalebi | Barfi | Ladoo | Laddu | Kheer
 3 Bubble tea | Boba
@@ -76,7 +91,12 @@ rules: Any food or treat that mostly tastes sweet, like lollies, cake, fruit or 
 3 Eclair | Eclairs | Profiteroles | Cream puff | Cream puffs
 3 Apple crumble | Crumble | Cobbler | Apple strudel | Strudel
 3 Fruit mince | Christmas cake | Fruitcake | Fruit cake
-3 Golden Gaytime | Magnum | Drumstick | Bubble O' Bill | Weis bar | Choc top
+3 Golden Gaytime
+3 Magnum
+3 Drumstick
+3 Bubble O' Bill
+3 Weis bar
+3 Choc top
 3 Sherbet | Wizz Fizz | Sherbert
 3 Musk sticks | Milk bottles | Bananas lollies | Strawberries and cream | Pineapple lumps | Minties | Fantales | Jaffas | Clinkers
 3 Chocolate frog | Freddo Frog | Caramello Koala | Polly Waffle

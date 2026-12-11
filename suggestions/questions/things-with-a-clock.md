@@ -72,7 +72,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Smart display
 - Game console — PlayStation | Xbox | Nintendo Switch
 - Video games
-- Game Boy — Nintendo DS
+- Handheld console — Game Boy | Nintendo DS
 - Taxi meter
 - Bus
 - Train dashboard — Train cab

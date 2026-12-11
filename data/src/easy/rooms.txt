@@ -20,7 +20,13 @@ rules: Any room or enclosed space of a house or home, grand or humble, by its Br
 3 Ensuite | En suite | En-suite | Ensuite bathroom | On suite | Onsuite | Master bath
 3 Nursery | Baby's room | Babys room | Playroom | Play room | Games room | Toy room | Billiard room | Billiards room | Pool room | Rec room | Recreation room | Theatre room | Home theatre | Home cinema | Media room | Cinema room | Home gym | Gym | Bar | Activity room
 3 Walk-in wardrobe | Walk-in robe | Walk in wardrobe | Dressing room | Wardrobe | Walk-in closet | WIR | Robe | Walk in robe
-3 Sunroom | Sun room | Conservatory | Verandah | Veranda | Balcony | Patio | Deck | Alfresco | Solarium | Orangery | Florida room | Lanai | Pergola | Terrace | Courtyard | Enclosed verandah | Back porch | Garden room | Greenhouse | Winter garden | Loggia
+3 Sunroom | Sun room | Conservatory | Alfresco | Solarium | Orangery | Florida room | Lanai | Pergola | Back porch | Garden room | Greenhouse | Winter garden | Loggia
+3 Verandah | Veranda | Enclosed verandah
+3 Balcony
+3 Patio
+3 Deck
+3 Terrace
+3 Courtyard
 4+ Ballroom | Great hall | Gallery | Long gallery | Chapel | Armoury | Smoking room | Morning room | Servants' quarters | Servants' hall | Butler's room | Maid's room | Granny flat | Guest suite | Bedsit | Studio apartment | Annex | Annexe | Tower | Turret | Throne room | Banquet hall | Banqueting hall | Trophy room | Gun room | Map room | Observatory | Sauna | Steam room | Spa | Pool house | Indoor pool | Bowling alley | Wine room | Cigar room | Tasting room | Darkroom | Dark room | Server room | Plant room | Boiler room | Furnace room | Meter room | Cistern | Icehouse | Dairy | Bakehouse | Brewhouse | Gatehouse | Stable | Stables | Tack room | Kennel | Aviary | Nook | Breakfast nook | Alcove | Inglenook | Cubby | Cubby house | Treehouse | Secret room | Secret passage | Priest hole | Oubliette | Tatami room | Washitsu | Genkan | Hammam | Majlis | Zenana | Harem | Solar | Minstrels' gallery | Withdrawing room | Antechamber | Anteroom | Oratory | Shrine room | Prayer room | Pooja room | Puja room | Meditation room | Yoga room | Mancave
 6 Conversation pit | Sunken lounge :: A sunken, cushion-lined square in the floor, the height of 1960s style. Many were later filled in after guests kept falling into them.
 6 Garderobe :: A medieval castle toilet: a small room jutting from the wall with a hole over the moat. Clothes were hung in it, as the smell kept moths away.

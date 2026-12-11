@@ -20,7 +20,13 @@ rules: Anything known for being heavy, as people usually picture it: animals, ve
 2 Bus | Buses | Train | Trains | Tram | Locomotive | Steam train | Tank | Army tank
 2 Plane | Aeroplane | Airplane | Jumbo jet | Airbus A380 | Boeing 747 | Jet
 2 Ship | Ships | Cruise ship | Oil tanker | Tanker | Container ship | Aircraft carrier | Titanic | Anchor | Anchors
-2 Bulldozer | Digger | Excavator | Crane | Dump truck | Tractor | Steamroller | Road roller | Forklift
+2 Bulldozer
+2 Digger | Excavator
+2 Crane
+2 Dump truck
+2 Tractor
+2 Steamroller | Road roller
+2 Forklift
 2 Mountain | Mountains | Mount Everest | Everest | Uluru | Ayers Rock | Hill
 2 Planet | Planets | Earth | The Earth | Jupiter | Sun | The Sun | Moon | Star | Stars | Black hole
 2 Building | Buildings | House | Houses | Skyscraper | Skyscrapers | Tower | Castle | Pyramid | Pyramids

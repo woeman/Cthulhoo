@@ -6,7 +6,7 @@ Rules: Any food that tastes clearly salty, whether naturally, from curing or bri
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (92 answers)
+## Accepted now (97 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,10 +23,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pickles — Pickle | Gherkin | Gherkins | Dill pickle | Pickled cucumber | Pikles
 - Soy sauce — Soya sauce | Soy | Shoyu | Tamari | Soy sorce
 
-### Tier 2: common (54)
+### Tier 2: common (59)
 
 - Anchovy — Anchovies | Anchovie | Anchovys | Anchovey
-- Salami — Salamis | Pepperoni | Chorizo | Salame
+- Salami — Salamis | Pepperoni | Salame
+- Chorizo
 - Ham — Hams | Prosciutto | Prosciuto | Jamón | Serrano ham | Parma ham
 - Sausage — Sausages | Snag | Snags | Hot dog | Frankfurt | Frankfurter | Saveloy | Cheerio | Cocktail frankfurts
 - Beef jerky — Jerky | Biltong | Dried beef | Beef jurky
@@ -78,7 +79,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bacon bits — Bacos
 - Salted fish — Dried fish | Ikan bilis | Dried anchovies | Dried shrimp | Bombay duck
 - Spam — Luncheon meat | Devon | Fritz | Polony | Belgium sausage | Bologna
-- Pastrami — Bresaola | Pancetta | Speck | Guanciale
+- Pastrami
+- Bresaola
+- Pancetta
+- Speck
+- Guanciale
 
 ### Tier 3: known to fans (27)
 

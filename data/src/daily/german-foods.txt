@@ -39,7 +39,7 @@ rules: Any dish, sausage, bread, cake or snack from German cooking, by its Germa
 2 Grünkohl | Gruenkohl | Grünkohl mit Pinkel | Kale and Pinkel | Braunkohl
 2 Himmel und Erde | Heaven and earth
 2 Labskaus | Lobscouse
-2 Rollmops | Rollmop | Rollmöpse | Pickled herring | Bismarck herring | Bismarckhering | Matjes | Matjeshering | Brathering
+2 Pickled herring | Rollmops | Rollmop | Rollmöpse | Bismarck herring | Bismarckhering | Matjes | Matjeshering | Brathering
 2 Fischbrötchen | Fish roll | Fischbrotchen | Bismarckbrötchen
 2 Flammkuchen | Tarte flambée | Flammekueche | Flammkuche
 2 Zwiebelkuchen | Onion tart | Onion cake | Zwiebelkuche
@@ -74,7 +74,8 @@ rules: Any dish, sausage, bread, cake or snack from German cooking, by its Germa
 2 Herrentorte
 2 Sachertorte | Sacher torte | Sacher cake
 2 Linzer torte | Linzertorte | Linzer
-2 Gugelhupf | Kugelhopf | Guglhupf | Napfkuchen | Marmorkuchen | Marble cake
+2 Gugelhupf | Kugelhopf | Guglhupf | Napfkuchen
+2 Marmorkuchen | Marble cake
 2 Berliner | Krapfen | Pfannkuchen doughnut | Berliner Pfannkuchen | Jam doughnut | Kreppel | Berliners
 2 Kaiserschmarrn | Kaiserschmarren | Schmarrn | Emperor's mess | Shredded pancake
 2 Dampfnudeln | Dampfnudel | Germknödel | Rohrnudeln | Buchteln

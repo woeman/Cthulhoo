@@ -6,7 +6,7 @@ Rules: Anything that grows on, lives in, hangs from or gets stuck in a tree, by 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (103 answers)
+## Accepted now (106 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Swing — Tyre swing | Tire swing | Rope swing | Swings
 - Owl — Owls | Owel
 
-### Tier 2: common (53)
+### Tier 2: common (56)
 
 - Bark — Tree bark
 - Trunk — Tree trunk | Stump
@@ -66,7 +66,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Moss — Lichen | Fungus | Mushroom | Mushrooms | Bracket fungus
 - Vine — Vines | Ivy | Creeper | Mistletoe
 - Hollow — Tree hollow | Hole | Knot | Knothole
-- Christmas lights — Fairy lights | Lights | Decorations | Baubles | Tinsel | Star
+- Christmas lights — Fairy lights | Lights | Decorations
+- Baubles
+- Tinsel
+- Star
 - Birdhouse — Nesting box | Nest box | Bird feeder
 - Rope — Ladder | Rope ladder
 - Child — Kids | Kid | Climbing kids | Person

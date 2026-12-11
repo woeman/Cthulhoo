@@ -6,7 +6,7 @@ Rules: Any animal that has a tail, by its everyday name. Groups like birds or fi
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (57 answers)
+## Accepted now (105 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cow — Cows | Bull | Bulls | Calf | Ox | Oxen | Cattle | Buffalo | Bison
 - Squirrel — Squirrels | Squirel | Squirrell | Chipmunk | Chipmunks
 
-### Tier 2: common (31)
+### Tier 2: common (52)
 
 - Fox — Foxes | Wolf | Wolves | Dingo | Dingoes | Dingos | Coyote | Jackal
 - Lizard — Lizards | Gecko | Geckos | Skink | Skinks | Goanna | Goannas | Blue-tongue | Bluey | Iguana | Chameleon | Bearded dragon | Frilled lizard | Monitor lizard | Komodo dragon
@@ -41,37 +41,85 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scorpion — Scorpions
 - Tadpole — Tadpoles | Newt | Newts | Salamander | Axolotl | Axolotls
 - Seahorse — Seahorses
-- Stingray — Stingrays | Ray | Manta ray
+- Ray — Stingray | Stingrays | Manta ray
 - Lemur — Lemurs | Ring-tailed lemur | Ringtail lemur
-- Anteater — Anteaters | Aardvark | Armadillo | Pangolin
+- Anteater — Anteaters
+- Aardvark
+- Armadillo
+- Pangolin
 - Sheep — Lamb | Lambs | Goat | Goats | Deer | Reindeer | Moose | Elk | Antelope | Gazelle | Camel | Camels | Llama | Alpaca
 - Hamster — Hamsters | Gerbil | Gerbils | Ferret | Ferrets | Chinchilla | Degu
-- Meerkat — Meerkats | Mongoose | Weasel | Stoat | Mink | Badger | Wolverine
-- Tasmanian devil — Tassie devil | Quoll | Quolls | Numbat | Bandicoot | Bilby | Thylacine | Tasmanian tiger
+- Meerkat — Meerkats
+- Mongoose
+- Weasel
+- Stoat
+- Mink
+- Badger
+- Wolverine
+- Tasmanian devil — Tassie devil
+- Quoll — Quolls
+- Numbat
+- Bandicoot
+- Bilby
+- Thylacine — Tasmanian tiger
 - Turtle — Turtles | Tortoise | Tortoises
 - Guinea pig — Guinea pigs
 - Mermaid — Mermaids | Merman | Dragon | Dragons | Unicorn | Unicorns | Phoenix | Griffin
-- Hyena — Hyenas | Lynx | Bobcat | Puma | Cougar | Panther | Snow leopard | Ocelot | Serval
+- Hyena — Hyenas
+- Lynx
+- Bobcat
+- Puma — Cougar
+- Panther
+- Snow leopard
+- Ocelot
+- Serval
 - Seal — Seals | Sea lion | Walrus
 - Shrimp — Prawn | Prawns | Lobster | Crayfish | Yabby | Yabbies
 - Bat — Bats | Flying fox
 - Wombat — Wombats | Koala | Koalas
 
-### Tier 3: known to fans (15)
+### Tier 3: known to fans (42)
 
-- Binturong — Kinkajou | Coati | Genet | Civet
-- Woolly monkey — Marmoset | Tamarin | Squirrel monkey | Mandrill
+- Binturong
+- Kinkajou
+- Coati
+- Genet
+- Civet
+- Woolly monkey
+- Marmoset
+- Tamarin
+- Squirrel monkey
+- Mandrill
 - Echidna — Echidnas
-- Jerboa — Kangaroo rat | Kangaroo mouse | Springhare
-- Mudskipper — Eel | Eels | Moray eel | Lamprey | Hagfish
+- Jerboa
+- Kangaroo rat
+- Kangaroo mouse
+- Springhare
+- Mudskipper
+- Eel — Eels | Moray eel
+- Lamprey
+- Hagfish
 - Thorny devil — Shingleback | Stumpy-tail lizard | Sleepy lizard
 - Tuatara — Basilisk lizard | Jesus lizard | Gila monster
 - Tree kangaroo — Quokka | Pademelon | Potoroo | Bettong
-- Manatee — Dugong | Sea cow
+- Sea cow — Manatee | Dugong
 - Tamandua — Sloth | Sloths
-- Minke whale — Narwhal | Beluga | Humpback whale | Blue whale
-- Shrew — Mole | Hedgehog | Vole | Dormouse
-- Mongrel — Pug | Corgi | Dachshund | Sausage dog | Labrador | Golden retriever
+- Minke whale
+- Narwhal
+- Beluga
+- Humpback whale
+- Blue whale
+- Shrew
+- Mole
+- Hedgehog
+- Vole
+- Dormouse
+- Mongrel
+- Pug
+- Corgi
+- Dachshund — Sausage dog
+- Labrador
+- Golden retriever
 - Leafy seadragon — Weedy seadragon | Sea dragon
 - Bird of paradise — Quetzal | Resplendent quetzal | Long-tailed tit
 

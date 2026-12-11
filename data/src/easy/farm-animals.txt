@@ -51,7 +51,9 @@ rules: Any animal commonly kept or bred on farms anywhere in the world for food,
 5 Catfish
 5 Mussel | Mussels
 5 Abalone
-5 Yabby | Yabbies | Marron | Crayfish | Redclaw | Crawfish
+5 Crayfish | Yabby | Yabbies | Crawfish
+5 Marron
+5 Redclaw
 5 Tuna | Southern bluefin tuna | Kingfish
 5 Snail | Snails | Escargot
 5+ Cricket | Crickets | Mealworm | Mealworms | Black soldier fly | Worm | Worms | Earthworm
@@ -67,7 +69,9 @@ rules: Any animal commonly kept or bred on farms anywhere in the world for food,
 5 Sturgeon | Caviar sturgeon | Eel | Eels
 5 Frog | Bullfrog | Turtle | Softshell turtle
 5 Cochineal | Lac insect
-5 Nutria | Coypu | Raccoon dog | Sable
+5 Nutria | Coypu
+5 Raccoon dog
+5 Sable
 5 Ferret | Ferrets
 5+ Lobster | Crab | Scallop | Scallops | Clam | Clams | Sea cucumber | Seahorse
 6 Vicuña | Vicuna :: Never truly tamed: herds are rounded up in the Andes every few years, shorn of the world's costliest wool, and set free.

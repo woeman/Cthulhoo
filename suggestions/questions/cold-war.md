@@ -6,7 +6,7 @@ Rules: Any event, crisis, leader, spy, place, weapon, treaty, alliance or term t
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (281 answers)
+## Accepted now (282 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -62,7 +62,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Capitalism
 - ICBM — Intercontinental ballistic missile
 
-### Tier 3: known to fans (193)
+### Tier 3: known to fans (194)
 
 - China — People's Republic of China | PRC
 - Cuba
@@ -218,7 +218,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Robert Hanssen — Hanssen
 - Oleg Gordievsky — Gordievsky
 - Oleg Penkovsky — Penkovsky
-- Rudolf Abel — Bridge of Spies | Glienicke Bridge
+- Rudolf Abel
+- Glienicke Bridge — Bridge of Spies
 - Klaus Fuchs — Fuchs
 - Alger Hiss — Hiss
 - Whittaker Chambers

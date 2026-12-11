@@ -6,7 +6,7 @@ Rules: Anything people commonly have delivered to their home, by post, courier, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (97 answers)
+## Accepted now (103 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flowers — Bouquet | Bunch of flowers | Roses | Flower delivery
 - Furniture — Couch | Sofa | Bed | Mattress | Fridge | Washing machine | Appliances
 
-### Tier 2: common (54)
+### Tier 2: common (60)
 
 - Meal kits — Meal kit | HelloFresh | Marley Spoon | Dinnerly | Meal boxes | Recipe boxes
 - Ready meals — Frozen meals | Prepared meals | Youfoodz | Lite n' Easy | Meals on Wheels
@@ -69,7 +69,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Christmas tree — Real Christmas tree
 - Ice cream — Gelato
 - Fast food — McDonald's | McDelivery | KFC | Hungry Jack's | Burger King | Maccas
-- Chinese food — Chinese | Indian | Thai | Sushi | Curry | Kebabs | Fish and chips | Noodles
+- Chinese food — Chinese
+- Indian — Curry
+- Thai
+- Sushi
+- Kebabs
+- Fish and chips
+- Noodles
 - Seeds — Seed packets | Bulbs
 - Paint — Tins of paint
 - Hardware — Tools | Bunnings order

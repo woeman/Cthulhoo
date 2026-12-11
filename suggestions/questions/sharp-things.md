@@ -6,7 +6,7 @@ Rules: Anything with a sharp point or edge, as people usually picture it. Other 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (71 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thorn — Thorns | Rose | Roses | Rose thorn | Rose bush | Prickles | Bindi | Bindii | Bindi-eye | Burr
 - Glass — Broken glass | Shards | Glass shards
 
-### Tier 2: common (37)
+### Tier 2: common (38)
 
 - Axe — Axes | Ax | Hatchet | Tomahawk | Cleaver | Meat cleaver
 - Razor — Razors | Shaver | Razor blade | Blade | Blades | Shaving razor
@@ -59,11 +59,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spur — Spurs | Crampons | Spiked shoes | Running spikes | Golf spikes
 - Triangle — Triangles | Corner of a table | Corner of a desk | Pyramid | Pyramids
 - Ninja star — Throwing star | Shuriken
-- Blackberry bush — Blackberries | Bramble | Brambles | Lantana
+- Blackberry bush — Blackberries | Bramble | Brambles
+- Lantana
 - Grass seeds — Prickly seeds | Paspalum
 - Tree branch — Branches | Twig | Twigs | Splinter | Splinters
 
-### Tier 3: known to fans (23)
+### Tier 3: known to fans (39)
 
 - Lemon — Lemons | Vinegar | Sharp cheese | Tangy taste
 - Mind — Smart | Clever | Sharp mind | Sharp-witted | Quick thinker
@@ -75,10 +76,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lion claws — Bear claws | Cat claws | Tiger claws | Cat
 - Velociraptor — T. rex | Tyrannosaurus | Dinosaur teeth | Dinosaur claws
 - Ferret teeth — Rat teeth | Beaver teeth | Rodent teeth
-- Stingray — Lionfish | Stonefish | Pufferfish | Blowfish | Swordfish | Sawfish | Narwhal
+- Stingray
+- Lionfish
+- Stonefish
+- Pufferfish — Blowfish
+- Swordfish
+- Sawfish
+- Narwhal
 - Cone shell — Cone snail
 - Spear grass — Spinifex | Saw sedge | Sword grass | Cutty grass | Pampas grass | Yucca | Agave | Aloe vera
-- Bayonet — Pike | Halberd | Lance | Machete | Scythe | Sickle
+- Bayonet
+- Pike
+- Halberd
+- Lance
+- Machete
+- Scythe
+- Sickle
 - Guillotine paper cutter — Paper trimmer | Paper guillotine
 - Can opener — Tin opener | Bottle opener | Letter opener
 - Cocktail stick — Hat pin | Brooch pin | Badge pin | Earring back
@@ -86,7 +99,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fondue fork — Carving fork | Toasting fork | Meat thermometer
 - Lobster claw — Crab claw | Pincers | Nippers
 - Mosquito — Mozzie | Mozzies | Mosquitoes
-- Thorny devil — Horned lizard | Spiny anteater | Stegosaurus | Ankylosaurus
+- Thorny devil
+- Horned lizard
+- Spiny anteater
+- Stegosaurus
+- Ankylosaurus
 - Graphite lead — Pencil lead | Lead
 
 ### Tier 6: rare jackpots (1)

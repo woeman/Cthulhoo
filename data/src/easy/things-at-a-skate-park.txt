@@ -31,7 +31,10 @@ rules: Anything you would see, ride, wear, hear or do at a skate park: gear, ram
 2 Phone | Filming | Camera | GoPro | Videos | Photos
 2 Water bottle | Drinks | Energy drink | Water
 2 Sneakers | Skate shoes | Shoes | Vans | Runners
-2 Hoodie | Hoodies | Beanie | Cap | Baggy pants | Baggy jeans
+2 Hoodie | Hoodies
+2 Beanie
+2 Cap
+2 Baggy pants | Baggy jeans
 2 Sunscreen | Sunglasses | Hat
 2 Bench | Benches | Seats | Picnic table
 2 Rubbish bin | Bin | Bins | Litter
@@ -52,8 +55,14 @@ rules: Anything you would see, ride, wear, hear or do at a skate park: gear, ram
 2 Bank | Banks | Bank ramp | Wedge
 2 Hip | Spine | Volcano | Hubba | Pole jam | Manny pad
 2 Flatground | Flat ground | Flat
-2 Heelflip | Shove-it | Shuvit | Pop shove-it | 360 flip | Tre flip | Manual | Wheelie
-2 Tailwhip | Barspin | Bunny hop | Bunnyhop | Peg | Pegs
+2 Heelflip
+2 Shove-it | Shuvit | Pop shove-it
+2 360 flip | Tre flip
+2 Manual | Wheelie
+2 Tailwhip | Bunnyhop
+2 Barspin
+2 Bunny hop
+2 Pegs | Peg
 2 Air | Aerial | Grab | Grabs | Big air
 2 Drop | Drops | Stair gap | Gap
 2 Pigeons | Seagulls | Birds | Magpies
@@ -66,8 +75,16 @@ rules: Anything you would see, ride, wear, hear or do at a skate park: gear, ram
 3 Carve | Carving
 3 Pumping | Pump
 3 Kickturn | Kick turn
-3 Stoked | Sick | Gnarly | Rad | Shred | Shredding | Sketchy
-3 Goofy | Regular | Switch | Fakie
+3 Stoked
+3 Sick
+3 Gnarly
+3 Rad
+3 Shred | Shredding
+3 Sketchy
+3 Goofy
+3 Regular
+3 Switch
+3 Fakie
 3 Grom | Groms | Grommet
 3 Session | Sesh | Skate session
 3 Skate video | Skate clip

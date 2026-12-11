@@ -15,7 +15,15 @@ rules: Any food you dunk or dip, like a biscuit in tea, bread in soup, chips in 
 1 Chicken nuggets | Nuggets | Chicken nugget | Nuggies | Chicken tenders | Chicken strips | Chicken wings | Wings
 1 Strawberries | Strawberry | Chocolate strawberries | Fruit
 2 Oreo | Oreos | Oreo in milk
-2 Scotch Finger | Arnott's Scotch Finger | Shortbread | Digestive | Digestives | Ginger nut | Gingernut | Ginger nuts | Marie biscuit | Arrowroot biscuit | Milk Arrowroot | Nice biscuit | Rich Tea | Hobnob | Hobnobs | Anzac biscuit | Anzac biscuits
+2 Scotch Finger | Arnott's Scotch Finger | Shortbread | Gingernut
+2 Digestive | Digestives
+2 Ginger nut | Ginger nuts
+2 Marie biscuit
+2 Arrowroot biscuit | Milk Arrowroot
+2 Nice biscuit
+2 Rich Tea
+2 Hobnob | Hobnobs
+2 Anzac biscuit | Anzac biscuits
 2 Biscotti | Cantucci | Rusk | Rusks
 2 Churros | Churro | Churros in chocolate
 2 Croissant | Croissants | Pain au chocolat
@@ -26,7 +34,10 @@ rules: Any food you dunk or dip, like a biscuit in tea, bread in soup, chips in 
 2 Egg and soldiers | Boiled egg | Soft-boiled egg | Dippy egg | Dippy eggs | Runny egg | Egg yolk
 2 Dumplings | Dumpling | Gyoza | Dim sum | Spring rolls | Spring roll | Dim sims | Dim sim | Wontons
 2 Sushi | Sushi roll | Sashimi | Nori roll | Hand roll
-2 Prawn | Prawns | Shrimp | Prawn crackers | Calamari | Fish | Fish fingers | Fish and chips
+2 Prawn | Prawns | Shrimp
+2 Prawn crackers
+2 Calamari
+2 Fish | Fish fingers | Fish and chips
 2 Sausage roll | Sausage rolls | Party pies | Meat pie | Pie | Pies | Pasty | Pastie
 2 Sausage | Sausages | Snag | Snags | Hot dog | Frankfurt | Cocktail frankfurts | Saveloy | Cheerios
 2 Marshmallow | Marshmallows | Marshmallow in hot chocolate

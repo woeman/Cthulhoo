@@ -6,17 +6,18 @@ Rules: Any place, venue or kind of business where people hold birthday parties, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (72 answers)
+## Accepted now (73 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (11)
+### Tier 1: what most people say (12)
 
 - Home — House | At home | My house | Your house | Backyard | Garden | Lounge room
 - Park — Local park | Playground | Parks
 - Beach — Seaside | Beech
 - Bowling alley — Bowling | Ten-pin bowling | Bowling centre | Bowlo
-- McDonald's — Maccas | Hungry Jack's | Fast food restaurant
+- McDonald's — Maccas | Fast food restaurant
+- Hungry Jack's
 - Restaurant — Restaurants | Cafe | Pizza restaurant | Pizza place | Pizza Hut | Resteraunt
 - Trampoline park — Trampoline centre | Bounce | Trampoline place | Trampolining
 - Laser tag — Lazer tag | Laser Skirmish | Laser zone
@@ -63,7 +64,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paintball field — Paintball
 - Mini train — Miniature railway | Model railway
 - Play café — Kids café
-- Lego store — Toy shop | Build-A-Bear | Build a Bear Workshop
+- Toy shop — Lego store | Build-A-Bear | Build a Bear Workshop
 - Hair salon — Makeup studio
 - Snow — Ski resort | Ski field | Snowfields
 - Bowling green — Lawn bowls | Barefoot bowls

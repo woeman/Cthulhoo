@@ -6,7 +6,7 @@ Rules: Any gift people commonly give a dad, grandad or father figure on Father's
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (117 answers)
+## Accepted now (119 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,10 +20,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Breakfast in bed — Breakfast | Brekkie in bed | Breakkie in bed | Pancakes
 - Tools — Tool | Toolbox | Tool kit | Tool set | Drill | Power drill | Screwdriver | Screwdriver set | Hammer | Spanner set
 - BBQ tools — Barbecue tools | BBQ set | Tongs | BBQ tongs | Barbecue set | BBQ apron | Apron | Spatula
-- Aftershave — Cologne | Perfume | Fragrance | Eau de toilette
+- Fragrance — Aftershave | Cologne | Perfume | Eau de toilette
 - Book — Books
 
-### Tier 2: common (77)
+### Tier 2: common (79)
 
 - Wallet
 - Watch — Wristwatch | Smartwatch | Apple Watch
@@ -50,7 +50,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Camping chair — Camp chair | Esky | Cooler | Camping gear
 - Car accessories — Car wash kit | Car cleaning kit | Car vacuum | Dash cam
 - Gadget — Gadgets | Tech gadget
-- Headphones — Earbuds | AirPods | Bluetooth speaker | Speaker
+- Headphones — Earbuds | AirPods
+- Bluetooth speaker — Speaker
 - Phone — Phone case | Phone charger | Charger | Power bank
 - Video game — Video games | Game | Console | PlayStation | Xbox | Nintendo Switch
 - Board game — Puzzle | Jigsaw | Jigsaw puzzle | Crossword book
@@ -88,7 +89,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - DVD — Movie | Blu-ray | Film
 - Music — Record | Vinyl | CD | Album
 - Magazine subscription — Subscription | Streaming subscription | Netflix
-- Kindle — E-reader | Tablet | iPad
+- Kindle — E-reader
+- Tablet — iPad
 - Camera — GoPro
 - Binoculars — Telescope
 - Pocket watch

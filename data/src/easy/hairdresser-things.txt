@@ -12,7 +12,7 @@ rules: Anything you would find, use, buy or see at a hairdresser, hair salon or 
 1 Clippers | Hair clippers | Trimmer | Trimmers | Electric clippers | Buzzer
 1 Shampoo | Conditioner | Hair wash | Washing hair
 1 Hairbrush | Brush | Brushes | Round brush | Paddle brush
-1 Hairspray | Hair spray | Hair gel | Gel | Wax | Mousse | Pomade | Hair product | Hair products | Clay
+1 Hair product | Hairspray | Hair spray | Hair gel | Gel | Wax | Mousse | Pomade | Hair products | Clay
 1 Hair | Cut hair | Hair on the floor | Hair clippings | Fallen hair
 2 Cape | Hair cape | Gown | Smock | Apron | Barber cape | Bib
 2 Basin | Sink | Hair-washing basin | Washbasin | Wash basin
@@ -42,7 +42,9 @@ rules: Anything you would find, use, buy or see at a hairdresser, hair salon or 
 2 Cash register | Till | EFTPOS | Card machine | Tip jar | Tips | Gift cards | Gift vouchers
 2 Hair accessories | Headbands | Bows | Hair bows | Hair bands | Barrettes
 2 Beard oil | Beard trim | Beard | Moustache | Mustache | Beard balm | Moustache wax
-2 Booster seat | Kids chair | Car chair | Lollipop | Lollipops | Stickers
+2 Booster seat | Kids chair | Car chair
+2 Lollipop | Lollipops
+2 Stickers
 2 Plug | Power point | Extension cord | Cords
 2 Wash | Head massage | Scalp massage
 3 Timer | Clock

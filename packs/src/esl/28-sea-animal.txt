@@ -24,7 +24,7 @@ section: Animals
 2 Salmon | Salmons | Samon | Sake
 2 Clownfish | Clown fish | Nemo
 2 Killer whale | Orca | Orcas
-3 Stingray | Ray | Manta ray | Manta | Stingrays
+3 Ray | Stingray | Manta ray | Manta | Stingrays
 3 Eel | Eels | Moray eel | Moray | Unagi
 3 Sea urchin | Urchin | Uni
 3 Oyster | Oysters | Clam | Clams | Mussel | Mussels | Scallop | Scallops
@@ -46,7 +46,8 @@ section: Animals
 3 Mackerel | Saba
 3 Plankton | Krill
 3 Sea cucumber
-3 Dugong | Manatee | Sea cow
+3 Dugong | Sea cow
+3 Manatee
 3 Anglerfish | Angler fish | Angler
 3 Snail | Sea snail | Abalone | Whelk
 4 Narwhal
@@ -61,7 +62,7 @@ section: Animals
 4 Lionfish
 4 Sperm whale
 4 Whale shark
-4 Flounder | Flatfish | Halibut | Sole
+4 Flatfish | Flounder | Halibut | Sole
 4 Hermit crab
 4 Seabird | Albatross | Pelican | Gull
 4 Sea dragon | Leafy sea dragon

@@ -6,7 +6,7 @@ Rules: Any object or machine with a nozzle, a narrow spout that directs a spray 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (46 answers)
+## Accepted now (52 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water pistol — Water gun | Super Soaker | Squirt gun | Water blaster
 - Piping bag — Icing bag | Icing nozzle | Pastry bag | Cake decorator | Piping nozzle
 
-### Tier 2: common (24)
+### Tier 2: common (29)
 
 - Shower — Shower head | Shower hose
 - Sprinkler — Sprinklers | Lawn sprinkler | Irrigation | Drip irrigation
@@ -33,7 +33,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Caulking gun — Silicone gun | Sealant gun | Silicone tube
 - 3D printer — Printer | Inkjet printer
 - Airbrush — Spray painter | Paint sprayer
-- Nasal spray — Inhaler | Puffer | Asthma puffer | Ventolin | Nebuliser | Nebulizer
+- Nasal spray
+- Inhaler — Puffer | Asthma puffer | Ventolin
+- Nebuliser — Nebulizer
 - Coffee machine — Espresso machine | Milk frother | Steam wand
 - Soda siphon — Soda stream | Whipped cream can | Cream whipper | Squirty cream
 - Sauce bottle — Squeeze bottle | Tomato sauce bottle | Ketchup bottle | Mustard bottle | Mayonnaise bottle | Squeezy bottle
@@ -41,19 +43,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Air compressor — Air hose | Tyre inflator | Air pump | Bike pump | Ball pump
 - Blowtorch — Welding torch | Bunsen burner | Gas torch | Crème brûlée torch
 - Balloon pump — Helium tank | Helium bottle | Party balloon tank
-- Dishwasher — Washing machine | Spray arm | Car wash | Bidet | Toilet bidet
+- Dishwasher — Spray arm
+- Washing machine
+- Car wash
+- Bidet — Toilet bidet
 - Fountain — Fountains | Drinking fountain | Bubbler | Water fountain
 - Crop duster — Crop sprayer | Farm sprayer | Boom sprayer | Weed sprayer | Backpack sprayer | Knapsack sprayer
 - Snow cannon — Snow machine | Snow gun | Fog machine | Smoke machine | Bubble machine
 - Pool cleaner — Pool jets | Spa jets | Spa | Hot tub | Jacuzzi
 - Perfume — Perfume bottle | Cologne | Body spray | Atomiser | Atomizer
 
-### Tier 3: known to fans (13)
+### Tier 3: known to fans (14)
 
 - Squid — Octopus | Cuttlefish
 - Fire-fighting plane — Water bomber | Water-bombing helicopter | Helitak
 - Dentist's water spray — Dental syringe | Water flosser | Waterpik
-- Grease gun — Oil can | Oiler | Lubricant can
+- Grease gun
+- Oil can — Oiler | Lubricant can
 - Sandblaster — Soda blaster
 - Fuel injector — Fuel injectors | Carburettor | Carburetor
 - Steam iron — Iron | Clothes steamer

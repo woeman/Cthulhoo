@@ -14,7 +14,8 @@ rules: Any word for part of a ship or boat, or any term sailors use, by its name
 1 Hull
 2 Keel | Even keel | On an even keel
 2 Rudder
-2 Helm | Wheel | Tiller | Ship's wheel
+2 Helm | Wheel | Ship's wheel
+2 Tiller
 2+ Sail / Sails | Mainsail | Jib | Spinnaker
 2 Galley | Ship's galley
 2 Cabin | Berth | Bunk | Berthing

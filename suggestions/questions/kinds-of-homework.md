@@ -75,7 +75,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tessellation — Tessellations
 - Persuasive letter — Letter to the editor
 - Plant a seed — Grow a plant | Bean sprout | Grow beans
-- Haiku — Poem | Poetry | Write a poem | Acrostic poem | Limerick
+- Poem — Haiku | Poetry | Write a poem | Acrostic poem | Limerick
 - Comic strip — Comic | Storyboard
 - Mobile — Hanging mobile
 - Volcano model — Baking soda volcano

@@ -6,7 +6,7 @@ Rules: Any well-known brand name for a product, shop, company or service, from a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (94 answers)
+## Accepted now (174 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toyota — Toyotta | Toyata
 - Amazon — Amazon.com | Amazone
 
-### Tier 2: common (81)
+### Tier 2: common (161)
 
 - Microsoft — Microsft
 - Netflix — Netflicks
@@ -37,7 +37,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Starbucks — Starbuck
 - Subway — Subways
 - Burger King — Hungry Jack's
-- Domino's — Domino's Pizza | Pizza Hut
+- Domino's — Domino's Pizza
+- Pizza Hut
 - Cadbury — Cadburys
 - Nestlé — Nestlay
 - Mars — M&M's | Snickers | Twix
@@ -69,44 +70,123 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tesla — Teslar
 - Volkswagen — VW | Volkswagon
 - Mazda — Hyundai | Kia | Nissan | Subaru | Mitsubishi
-- Audi — Porsche | Lamborghini | Jaguar | Land Rover | Volvo
+- Audi
+- Porsche
+- Lamborghini
+- Jaguar
+- Land Rover
+- Volvo
 - Sony — Sonny | PlayStation
 - Nintendo — Nintendo Switch
 - Xbox
-- LG — Panasonic | Philips | Toshiba | Hitachi | Sharp
+- LG
+- Panasonic
+- Philips
+- Toshiba
+- Hitachi
+- Sharp
 - Dell — HP | Hewlett-Packard | Lenovo | Asus | Acer
 - Intel — AMD | Nvidia
 - Canon — Nikon | Fujifilm | GoPro | Kodak
-- Dyson — Hoover | Breville | Kenwood | Sunbeam | KitchenAid | Smeg
+- Dyson
+- Hoover
+- Breville
+- Kenwood
+- Sunbeam
+- KitchenAid
+- Smeg
 - IKEA — Ikia
-- Kmart — Target | Big W | Walmart | Costco
-- Woolworths — Woolies | Coles | Aldi | IGA | Tesco | Sainsbury's | Lidl
+- Kmart
+- Target
+- Big W
+- Walmart
+- Costco
+- Woolworths — Woolies | Tesco | Sainsbury's | Lidl
+- Coles
+- Aldi
+- IGA
 - Bunnings — JB Hi-Fi | Harvey Norman | Officeworks
 - Visa — Mastercard | American Express | Amex | PayPal | Afterpay
 - Uber — Uber Eats | Airbnb | Spotify | Snapchat | WhatsApp | X | Twitter | Zoom
 - Red Bull — Monster | Gatorade | Powerade | V | Mother
-- Fanta — Sprite | Schweppes | Dr Pepper | 7 Up | Solo | Bundaberg
+- Fanta
+- Sprite
+- Schweppes
+- Dr Pepper
+- 7 Up
+- Solo
+- Bundaberg
 - Arnott's — Tim Tam | Tim Tams | Shapes
 - Vegemite — Marmite | Kraft | Nutella | Kraft Heinz
 - Oreo — Oreos | Pringles | Doritos | Smith's | Cheetos | Lay's
 - Lindt — Toblerone | Ferrero | Ferrero Rocher | Kinder | Hershey's | Haribo | Skittles
-- Colgate — Oral-B | Dove | Lynx | Axe | Rexona | Gillette | Nivea | L'Oréal | Maybelline
-- Johnson & Johnson — Band-Aid | Panadol | Nurofen | Dettol
+- Colgate — Loreal
+- Oral-B
+- Dove
+- Lynx — Axe
+- Rexona
+- Gillette
+- Nivea
+- Maybelline
+- Johnson & Johnson — Band-Aid
+- Panadol
+- Nurofen
+- Dettol
 - Huggies — Pampers | Kleenex | Sorbent | Quilton
 - Barbie — Mattel | Hot Wheels | Hasbro | Nerf | Monopoly | Fisher-Price | Play-Doh
-- Pokémon — Marvel | Star Wars | Harry Potter | Hello Kitty
-- Qantas — Virgin | Virgin Australia | Jetstar | Emirates | Qatar | Singapore Airlines | Air New Zealand
+- Pokémon
+- Marvel
+- Star Wars
+- Harry Potter
+- Hello Kitty
+- Qantas
+- Virgin — Virgin Australia
+- Jetstar
+- Emirates
+- Qatar
+- Singapore Airlines
+- Air New Zealand
 - Shell — BP | Ampol | Caltex | 7-Eleven | Exxon | Mobil
 - Telstra — Optus | Vodafone | Verizon | AT&T
 - Ray-Ban — Oakley
 - Crocs — Ugg | Uggs | Havaianas | Birkenstock | Dr Martens | Doc Martens | Skechers | Timberland
 - Billabong — Quiksilver | Rip Curl | Bonds | Cotton On | Country Road | Lululemon | Gymshark | The North Face | Patagonia | Champion | Supreme | Fila | Kappa | Asics
 - Tiffany — Tiffany & Co | Pandora | Swarovski | Cartier | Hermès | Versace | Dior | Burberry | Armani | Balenciaga
-- Bic — Crayola | Faber-Castell | Staedtler | Sharpie | Post-it | Smiggle | Kikki K
-- Canva — Adobe | Photoshop | Microsoft Word | Excel | Windows | Android | iPhone | Chrome
+- Bic
+- Crayola
+- Faber-Castell
+- Staedtler
+- Sharpie
+- Post-it
+- Smiggle
+- Kikki K
+- Canva
+- Adobe — Photoshop
+- Microsoft Word
+- Excel
+- Windows
+- Android
+- iPhone
+- Chrome
 - Weet-Bix — Uncle Tobys | Sanitarium | Milo | Nesquik
-- Ben & Jerry's — Magnum | Streets | Paddle Pop | Peters | Häagen-Dazs | Baskin-Robbins | Cornetto | Bulla
-- Nando's — Guzman y Gomez | GYG | Grill'd | Red Rooster | Oporto | Zambrero | Taco Bell | Wendy's | Five Guys | Chick-fil-A | Krispy Kreme | Dunkin' | Tim Hortons
+- Ben & Jerry's — Haagen Dazs
+- Streets — Magnum | Paddle Pop | Cornetto
+- Peters
+- Baskin-Robbins
+- Bulla
+- Nando's
+- Guzman y Gomez — GYG
+- Grill'd
+- Red Rooster
+- Oporto
+- Zambrero
+- Taco Bell
+- Wendy's
+- Five Guys
+- Chick-fil-A
+- Krispy Kreme
+- Dunkin'
+- Tim Hortons
 - Gap — Old Navy | Forever 21 | Primark | Shein | Temu | ASOS
 
 ### Tier 6: rare jackpots (1)

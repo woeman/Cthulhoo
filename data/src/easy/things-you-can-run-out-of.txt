@@ -57,7 +57,10 @@ rules: Anything people commonly say they have run out of, from milk and petrol t
 2 Salt | Pepper
 2 Oil | Cooking oil | Olive oil
 2 Tomato sauce | Sauce | Ketchup
-2 Vegemite | Peanut butter | Jam | Nutella
+2 Vegemite
+2 Peanut butter
+2 Jam
+2 Nutella
 2 Ice | Ice cubes
 2 Juice | Soft drink | Cordial
 2 Dog food | Cat food | Pet food
@@ -118,10 +121,12 @@ rules: Anything people commonly say they have run out of, from milk and petrol t
 3 Coolant | Engine oil | Windscreen washer fluid | Brake fluid
 3 Tyre tread | Tread
 3 Fizz | Bubbles
-3 Mana | Health | Hit points | HP
+3 Mana
+3 Health | Hit points | HP
 3 Gems | Coins in a game | V-Bucks | Robux
 3 Rubber | Eraser
-3 Highlighters | Textas | Markers
+3 Highlighters
+3 Textas | Markers
 3 Exercise books | Pages | Notebook
 4 Helium
 4 Natural resources | Oil reserves | Fossil fuels

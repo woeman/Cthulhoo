@@ -6,11 +6,11 @@ Rules: Anything that has buttons to press, or buttons to do up, by its everyday 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (82 answers)
+## Accepted now (87 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (11)
 
 - Phone — Phones | Mobile | Mobile phone | Cell phone | Telephone | Smartphone | iPhone | Fone
 - Remote — Remote control | TV remote | Controller | Clicker | Remote controll
@@ -21,16 +21,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Game controller — Gamepad | PlayStation controller | Xbox controller | Switch controller | Joy-Con | Joystick | Video game controller
 - Coat — Coats | Jacket | Jackets | Cardigan | Cardi | Blazer | School blazer | Raincoat
 - Microwave — Microwaves | Microwave oven | Mikrowave
-- Doorbell — Doorbells | Buzzer | Intercom
+- Doorbell — Doorbells | Buzzer
+- Intercom
 
-### Tier 2: common (41)
+### Tier 2: common (45)
 
 - Computer — Laptop | Computer mouse | Mouse | Mice | PC
 - TV — Television | Telly
 - Video game — Gameboy | Nintendo Switch | Nintendo DS | Arcade machine | Arcade game | Pinball machine | PlayStation | Xbox
 - Washing machine — Washer | Dryer | Clothes dryer | Dishwasher
 - Oven — Stove | Cooktop | Air fryer | Toaster | Kettle | Blender | Food processor | Coffee machine | Rice cooker | Thermomix | Bread maker
-- ATM — Cash machine | Bank machine | Eftpos machine | Eftpos | Card machine | Payment terminal
+- ATM — Cash machine | Bank machine
+- Eftpos machine — Eftpos | Card machine | Payment terminal
 - Vending machine — Vending machines | Drink machine | Snack machine
 - Car — Cars | Car radio | Dashboard | Car keys | Key fob | Car key | Car stereo
 - Radio — Stereo | Speaker | Bluetooth speaker | CD player | Record player | iPod | MP3 player | Walkman
@@ -46,7 +48,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toilet — Toilet flush | Flush button | Dual flush
 - Light switch — Switch | Switches | Power point | Power switch
 - Printer — Photocopier | Copier | Scanner | Fax machine | Fax
-- Hair dryer — Shaver | Electric toothbrush | Electric razor | Straightener | Hair straightener
+- Hair dryer
+- Shaver — Electric razor
+- Electric toothbrush
+- Hair straightener — Straightener
 - Vacuum cleaner — Vacuum | Robot vacuum | Roomba | Hoover
 - Fan — Ceiling fan | Air conditioner | Air con | Heater | Thermostat
 - Bus — Bus stop button | Stop button on the bus | Train | Tram | Train doors

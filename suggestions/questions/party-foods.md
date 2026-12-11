@@ -6,17 +6,19 @@ Rules: Any food commonly served at parties, from kids' birthday classics to cock
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (168 answers)
+## Accepted now (170 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (12)
 
 - Fairy bread — Hundreds and thousands bread | Fairy bead
 - Sausage rolls — Sausage roll | Sausies | Sausage rolls with sauce
 - Party pies — Party pie | Mini pies | Little pies | Mini meat pies
 - Chips — Crisps | Potato chips | Bowl of chips
-- Cocktail frankfurts — Cheerios | Little boys | Cocktail sausages | Mini frankfurts | Cocktail franks | Saveloys | Savs | Frankfurts | Hot dogs
+- Cocktail frankfurts — Cheerios | Little boys | Cocktail sausages | Mini frankfurts | Cocktail franks | Frankfurts
+- Saveloys — Savs
+- Hot dogs
 - Pizza — Pizza slices | Mini pizzas | Pizza bites
 - Cake — Birthday cake | Cupcakes | Cupcake | Patty cakes
 - Chocolate crackles — Chocolate crackle | Choc crackles | Crackles
@@ -55,7 +57,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cheezels
 - Burger Rings
 - Smiths chips
-- Doritos — Corn chips | Tortilla chips | Nachos
+- Corn chips — Doritos | Tortilla chips | Nachos
 - Guacamole — Guac
 - Salsa
 - Hummus — Houmous

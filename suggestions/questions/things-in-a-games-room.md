@@ -6,7 +6,7 @@ Rules: Any game, table, machine, toy or comfy thing you'd find in a home games r
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (96 answers)
+## Accepted now (99 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Couch — Sofa | Lounge | Lounge suite | Couches
 - Beanbag — Beanbags | Beenbag
 
-### Tier 2: common (69)
+### Tier 2: common (71)
 
 - Arcade machine — Arcade game | Arcade | Pinball | Pinball machine | Claw machine | Pac-Man machine
 - Card table — Cards | Card games | Deck of cards | Playing cards | Poker table | Uno
@@ -70,7 +70,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Punching bag — Boxing bag | Punch bag
 - Exercise bike — Treadmill | Gym equipment | Weights | Rowing machine
 - Trampoline — Mini trampoline
-- Rocking chair — Armchair | Recliner | Chairs | Stools | Bar stools
+- Rocking chair — Chairs
+- Armchair — Recliner
+- Stools — Bar stools
 - Bar — Home bar | Bar counter
 - Coffee table — Table | Side table
 - Clock — Wall clock
@@ -95,7 +97,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pool cue rack — Cue rack
 - Pool balls — Balls | Eight ball | Cue ball | Triangle | Rack
 
-### Tier 3: known to fans (16)
+### Tier 3: known to fans (17)
 
 - Pachinko — Pachinko machine
 - Carrom — Carrom board
@@ -111,7 +113,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lite-Brite
 - Spirograph
 - Marble run — Marbles
-- Yo-yo — Spinning top | Beyblades | Beyblade
+- Yo-yo
+- Spinning top — Beyblades | Beyblade
 - Trophy — Trophies | Trophy cabinet
 
 ### Tier 6: rare jackpots (1)

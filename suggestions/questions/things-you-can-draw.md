@@ -6,7 +6,7 @@ Rules: Anything you can draw a picture of, plus anything else you can 'draw', li
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (86 answers)
+## Accepted now (91 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Map — Maps | Treasure map
 - Star — Stars | Shooting star
 
-### Tier 2: common (49)
+### Tier 2: common (53)
 
 - Animal — Animals | Horse | Unicorn | Elephant | Lion | Tiger | Bird | Fish | Butterfly | Dinosaur | Dragon | Shark | Kangaroo | Koala
 - Car — Cars | Truck | Bus | Train | Plane | Rocket | Boat | Ship
@@ -42,7 +42,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Crowd — Crowds | Attention | Interest | Fans
 - Breath — Deep breath
 - Line in the sand
-- Conclusion — Conclusions | Comparison | Comparisons | Inference | Lesson
+- Conclusion — Conclusions
+- Comparison — Comparisons
+- Inference
+- Lesson
 - Lots — Straws | Short straw | A name out of a hat | Names | Raffle | Ticket | Winning ticket
 - Card — Cards | Draw a card | Card from the deck
 - Water — Water from a well | Bucket of water
@@ -62,7 +65,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Character — Characters | Mickey Mouse | Pikachu | Bluey | Hello Kitty | Garfield | Snoopy
 - Pirate — Pirate ship | Treasure | Treasure chest
 - Snowman — Snowmen | Snowflake | Snowflakes
-- Tattoo — Tattoos | Henna | Face paint
+- Tattoo — Tattoos | Henna
+- Face paint
 - Hopscotch — Hopscotch grid | Chalk drawing | Pavement art
 - Maze — Mazes | Labyrinth
 - Dots — Dot to dot | Join the dots | Connect the dots
@@ -77,7 +81,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Insect — Insects | Bee | Spider | Ladybug | Ladybird | Ant | Caterpillar | Snail
 - Self — Myself | Me | Yourself
 
-### Tier 3: known to fans (24)
+### Tier 3: known to fans (25)
 
 - Inspiration — Comfort | Strength | Courage
 - Support — Votes | Criticism | Applause | Laughter | Praise | Fire from critics
@@ -98,7 +102,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Family tree
 - Timeline
 - Venn diagram
-- Flowchart — Mind map | Brainstorm
+- Flowchart
+- Mind map — Brainstorm
 - Storyboard — Comic panel | Frame
 - Number line
 - Pictogram — Tally chart | Tally

@@ -6,7 +6,7 @@ Rules: Any food, drink or other product commonly sold in a metal can or tin, inc
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (81 answers)
+## Accepted now (105 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,14 +23,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beer — Can of beer | Tinnie | Tinny | Cider
 - Energy drink — Red Bull | Monster | V | Mother | Energy drinks
 
-### Tier 2: common (38)
+### Tier 2: common (53)
 
 - Salmon — Tinned salmon | Canned salmon | Pink salmon | Red salmon
-- Sardines — Sardine | Pilchards | Anchovies | Mackerel | Kippers
-- Chickpeas — Kidney beans | Black beans | Lentils | Four bean mix | Butter beans | Cannellini beans | Borlotti beans | Refried beans
+- Sardines — Sardine | Pilchards
+- Anchovies
+- Mackerel
+- Kippers
+- Chickpeas
+- Kidney beans
+- Black beans
+- Lentils
+- Four bean mix
+- Butter beans
+- Cannellini beans
+- Borlotti beans
+- Refried beans
 - Coconut milk — Coconut cream
 - Condensed milk — Sweetened condensed milk | Evaporated milk | Carnation milk
-- Spam — Corned beef | Luncheon meat | Ham | Tinned ham | Camp pie
+- Spam — Luncheon meat | Camp pie
+- Corned beef
+- Ham — Tinned ham
 - Peas — Mushy peas | Green beans | Carrots | Peas and carrots | Mixed vegetables | Beetroot | Asparagus | Mushrooms | Potatoes | Artichokes | Spinach
 - Pet food — Dog food | Cat food | Whiskas | Pal | Chum | Tinned dog food | Fancy Feast | My Dog | Dine
 - Paint — Tin of paint | Spray paint | Paint tin
@@ -54,20 +67,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Juice — Pineapple juice | Tomato juice | V8 | Orange juice | Apple juice
 - Olive oil — Oil | Tin of oil | Vegetable oil
 - Chilli — Chili con carne | Chilli beans | Stew | Irish stew | Beef stew | Curry | Tinned curry
-- Ravioli — Pasta | Macaroni | Tinned pasta
-- Olives — Capers | Pickles | Gherkins
+- Tinned pasta — Ravioli | Pasta | Macaroni
+- Olives
+- Capers
+- Pickles — Gherkins
 - Crab — Crab meat | Oysters | Smoked oysters | Mussels | Clams | Prawns | Shrimp
 - Tennis balls — Can of tennis balls | Tennis ball
 - Spray-on sunscreen — Sunscreen | Sun spray
 - Polish — Shoe polish | Furniture polish | Mr Sheen | Pledge | Brasso | Silvo
-- WD-40 — Lubricant | Oil can | Spray lubricant
+- Lubricant — WD-40 | Oil can | Spray lubricant
 - Petrol — Fuel | Jerry can | Kerosene | Gas canister | Butane | Camping gas
 - Glue — Contact cement | Spray glue | Silly String
 
-### Tier 3: known to fans (27)
+### Tier 3: known to fans (36)
 
 - Pumpkin — Pumpkin puree | Tinned pumpkin
-- Sauerkraut — Bamboo shoots | Water chestnuts | Bean sprouts | Lychees | Jackfruit
+- Sauerkraut
+- Bamboo shoots
+- Water chestnuts
+- Bean sprouts
+- Lychees
+- Jackfruit
 - Cherries — Tinned cherries | Black cherries
 - Pie filling — Apple pie filling | Cherry pie filling | Tinned apple
 - Gravy — Gravy powder | Bisto
@@ -82,7 +102,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tinned bread — Brown bread | Boston brown bread | B&M brown bread
 - Paint thinners — Turps | Methylated spirits | Metho
 - Popcorn tin — Popcorn | Christmas popcorn
-- Fruitcake — Christmas cake | Plum pudding
+- Fruitcake — Christmas cake
+- Plum pudding
 - Bandaids — Band-aid tin | First aid tin
 - Spray starch — Ironing spray | Starch
 - Oven cleaner — Spray cleaner | Spray-and-wipe
@@ -90,7 +111,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Glitter spray — Hair colour spray | Coloured hairspray
 - Play-Doh — Playdough
 - Baking powder — Bicarb soda | Bicarbonate of soda | Cocoa | Cocoa powder | Custard powder
-- Tamales — Enchilada sauce | Salsa | Jalapeños | Chipotle
+- Tamales — Jalapenos
+- Enchilada sauce
+- Salsa
+- Chipotle
 - Spaghettios — Alphabet spaghetti
 - Ambrosia — Ambrosia custard
 

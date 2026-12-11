@@ -6,7 +6,7 @@ Rules: Anything that costs money to play or train in a sport, from fees and gear
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (59 answers)
+## Accepted now (80 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mouthguard — Mouthgard | Gumshield | Gum guard | Mouth gaurd
 - Petrol — Driving | Travel | Transport | Fuel | Getting to games | Car trips
 
-### Tier 2: common (34)
+### Tier 2: common (51)
 
 - Bat — Cricket bat | Baseball bat | Softball bat | Bats
 - Racquet — Racket | Tennis racquet | Badminton racquet | Squash racquet | Strings | Restringing | Racquet strings
@@ -33,19 +33,36 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water bottle — Drink bottle | Sports drinks | Gatorade | Powerade | Electrolytes | Water
 - Snacks — Oranges | Orange slices | Lollies | Canteen | Sausage sizzle | Food | Lunch | Protein bars | Bananas
 - Sports bag — Bag | Kit bag | Cricket bag | Gear bag | Duffel bag | Boot bag
-- Physio — Physiotherapy | Strapping | Tape | Strapping tape | Sports tape | Massage | Ice packs | First aid | Bandages | Injury treatment
+- Injury treatment — Physio | Physiotherapy
+- Strapping tape — Strapping | Tape | Sports tape
+- Massage
+- Ice packs
+- First aid — Bandages
 - Swimmers — Togs | Bathers | Goggles | Swimming cap | Swim cap | Cossie | Rash vest | Wetsuit
-- Tracksuit — Trackies | Warm-up gear | Hoodie | Club jacket | Spray jacket | Rain jacket | Beanie | Cap | Hat
+- Tracksuit — Trackies | Warm-up gear
+- Cap — Hat
+- Beanie
+- Hoodie
+- Club jacket
+- Spray jacket — Rain jacket
 - Trophies — Medals | Presentation night | End of season party | Awards night | Trophy fee
 - Tournament fees — Carnival fees | Competition entry | Entry fees | Race entry | Grading fees | Belt tests | Gradings
 - Travel costs — Flights | Accommodation | Hotels | Away games | Interstate trips | Tours | Camps
 - Bike — Bicycle | Road bike | Mountain bike | BMX | Bike service | Tubes | Tyres | Bike lights | Cycling shoes | Lycra
 - Golf clubs — Clubs | Golf balls | Golf bag | Tees | Golf buggy | Golf cart | Caddie
 - Skates — Ice skates | Roller skates | Inline skates | Skateboard | Board | Skate park | Rink entry
-- Surfboard — Board wax | Wax | Leg rope | Fins | Boardshorts | Wettie
+- Surfboard — Board shorts
+- Board wax — Wax
+- Leg rope
+- Fins
+- Wettie
 - Skis — Snowboard | Lift pass | Lift tickets | Ski hire | Snow gear | Goggles for skiing | Ski boots | Ski lessons
 - Saddle — Horse | Riding lessons | Jodhpurs | Riding boots | Riding helmet | Horse float
-- Leotard — Gymnastics leotard | Grips | Hand grips | Chalk | Dance shoes | Ballet shoes | Tap shoes | Costume | Costumes | Concert costume
+- Leotard — Gymnastics leotard
+- Grips — Hand grips
+- Chalk
+- Dance shoes — Ballet shoes | Tap shoes
+- Costume — Costumes | Concert costume
 - Belt — Karate belt | Gi | Dobok | Sparring gear | Martial arts uniform | Hand wraps
 - Sunscreen — Sun cream | Zinc | Sunglasses | Sunnies
 - Fitness tracker — Watch | Smartwatch | Garmin | Fitbit | Heart rate monitor | Stopwatch
@@ -57,10 +74,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Photos — Team photo | Action photos | Photographer
 - Team bonding — Team dinner | Pizza night | Breakup party
 
-### Tier 3: known to fans (17)
+### Tier 3: known to fans (21)
 
 - Umpire fees — Referee fees | Ref fees | Umpiring course | Coaching course | Accreditation | Working with children check
-- Orthotics — Insoles | Podiatrist | Braces | Knee brace | Ankle brace | Compression gear | Skins
+- Orthotics — Insoles
+- Podiatrist
+- Braces — Knee brace | Ankle brace
+- Compression gear — Skins
 - Grip tape — Overgrip | Bat grip | Racquet grip | Handle grip
 - Cricket whites — Whites | Creams
 - Spikes — Running spikes | Track spikes
@@ -73,7 +93,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cue — Pool cue | Table hire | Snooker table
 - Dart — Darts | Dartboard
 - Skipping rope — Jump rope | Weights | Dumbbells | Kettlebell | Yoga mat | Resistance bands
-- Video analysis — Hudl | Game footage | Streaming subscription | Kayo | Live stream
+- Video analysis — Hudl | Game footage
+- Streaming subscription — Kayo | Live stream
 - Tuition at sports school — Sports academy | Scholarship program | High performance program
 - Stringing machine
 

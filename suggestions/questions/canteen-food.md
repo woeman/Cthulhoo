@@ -6,7 +6,7 @@ Rules: Any food, drink or snack commonly sold at a school canteen, tuckshop or c
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (80 answers)
+## Accepted now (86 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,17 +23,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flavoured milk — Chocolate milk | Strawberry milk | Iced coffee | Milk | Moove | Big M | Choc milk
 - Juice — Orange juice | Apple juice | Popper | Poppers | Prima | Juice box
 
-### Tier 2: common (44)
+### Tier 2: common (50)
 
 - Wrap — Wraps | Chicken wrap | Burrito
 - Burger — Hamburger | Chicken burger | Cheeseburger
 - Toastie — Toasted sandwich | Jaffle | Cheese toastie | Ham and cheese toastie | Toasty
 - Roll — Bread roll | Salad roll | Ham roll | Cheese and bacon roll | Bacon and cheese roll
 - Sushi — Sushi roll | Hand roll
-- Spaghetti bolognese — Spag bol | Pasta | Mac and cheese | Macaroni cheese | Lasagne | Lasagna | Pasta bake
+- Pasta — Spaghetti bolognese | Spag bol | Mac and cheese | Macaroni cheese | Lasagne | Lasagna | Pasta bake
 - Fried rice — Rice | Noodles | Two-minute noodles | Cup noodles | Fried noodles
 - Dim sim — Dim sims | Spring roll | Spring rolls | Dumplings
-- Muffin — Muffins | Banana bread | Cake | Cupcake | Slice | Brownie | Cookie | Biscuit | Biscuits
+- Muffin — Muffins
+- Cookie — Biscuit | Biscuits
+- Slice — Brownie
+- Cake — Cupcake | Banana bread
 - Yoghurt — Yogurt | Frozen yoghurt | Yoghurt tub | Fruche
 - Ice block — Icy pole | Ice pole | Ice lolly | Ice cream | Paddle Pop | Zooper Dooper | Zooper Doopers | Frozen orange | Quelch | Frozen yoghurt stick | Frozie
 - Popcorn
@@ -42,7 +45,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Salad — Salad box | Salad cup | Garden salad
 - Corn cup — Corn on the cob | Corn | Corn cob
 - Soup — Pumpkin soup | Cup of soup
-- Nachos — Taco | Tacos | Quesadilla
+- Nachos
+- Taco — Tacos
+- Quesadilla
 - Chicken drumsticks — Drumsticks | Chicken wings | Chicken schnitzel | Schnitzel | Chicken tenders | Chicken strips
 - Meatballs — Meatball sub | Rissoles
 - Lollies — Sweets | Candy | Lolly bag | Lollipop | Chupa Chups
@@ -60,7 +65,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fruit straps — Fruit roll-up | Roll-ups | Fruit leather
 - Jelly cup — Jelly | Jelly cups | Custard | Custard cup | Rice pudding | Pudding
 - Boiled egg — Egg | Eggs | Egg and lettuce sandwich
-- Veggie sticks — Carrot sticks | Celery sticks | Cucumber sticks | Dips | Hummus | Veggie cup
+- Veggie sticks — Carrot sticks | Celery sticks | Cucumber sticks | Veggie cup
+- Dips — Hummus
 - Curry — Butter chicken | Chicken curry | Curry and rice
 - Pita — Pita bread | Kebab | Souvlaki | Yiros | Gyros
 - Bagel — Bagels

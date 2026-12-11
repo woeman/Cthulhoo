@@ -6,7 +6,7 @@ Rules: Any product commonly sold with a manufacturer's warranty or guarantee aga
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (74 answers)
+## Accepted now (85 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Watch — Wristwatch | Smartwatch | Apple Watch | Rolex
 - Tablet — iPad
 
-### Tier 2: common (47)
+### Tier 2: common (53)
 
 - Headphones — Earphones | Earbuds | AirPods | Headset
 - Camera — Digital camera | DSLR | GoPro
@@ -47,7 +47,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Printer — Scanner | Monitor | Keyboard | Mouse | Router | Modem
 - Speaker — Bluetooth speaker | Soundbar | Stereo | Sound system | Home theatre
 - Fitness tracker — Fitbit | Garmin | Treadmill | Exercise bike | Rowing machine | Gym equipment
-- Hair dryer — Straightener | Hair straightener | Curling iron | Shaver | Electric toothbrush | Razor
+- Hair dryer
+- Straightener — Hair straightener
+- Curling iron
+- Shaver — Razor
+- Electric toothbrush
 - Solar panels — Solar | Solar system | Home battery | Inverter | Tesla Powerwall
 - Roof — New roof | Roofing | Gutters | Guttering
 - House — New home | New house | Home | Building work | Renovation | Extension | Kitchen
@@ -58,7 +62,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water tank — Rainwater tank | Water filter | Water purifier
 - Shed — Garden shed | Carport | Pergola | Fence | Gates
 - Trampoline — Play equipment | Swing set | Cubby house
-- BBQ — Barbecue | Grill | Pizza oven | Smoker | Weber
+- BBQ — Barbecue | Grill | Weber
+- Pizza oven
+- Smoker
 - Boat — Outboard motor | Jet ski | Kayak
 - Motorbike — Motorcycle | Caravan | Camper | Motorhome | Trailer
 - Tent — Camping gear | Sleeping bag | Esky | Cooler | Camp fridge
@@ -73,16 +79,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Massage chair — Massage gun
 - Wheelchair — Mobility scooter | Walking frame
 
-### Tier 3: known to fans (16)
+### Tier 3: known to fans (21)
 
 - Plumbing work — Electrical work | Plumber's work | Repairs | Car repairs | Car service | Panel beating
 - Dental work — Dental implant | Crown | Braces | Invisalign
 - Artificial grass — Turf | Synthetic turf
-- Pavers — Concrete | Driveway | Retaining wall | Decking | Deck
+- Pavers
+- Concrete — Driveway
+- Retaining wall
+- Decking — Deck
 - Waterproofing — Shower screen | Shower | Toilet | Bathroom | Taps | Vanity
 - Air purifier — Dehumidifier | Humidifier
 - Sewing machine — Overlocker
-- 3D printer — Drone | VR headset
+- 3D printer
+- Drone
+- VR headset
 - Electric car — EV | Tesla | Car charger | EV charger
 - Car paint protection — Paint protection | Window tinting | Tint | Rust proofing | Undercoating
 - Second-hand goods — Refurbished phone | Refurbished laptop | Refurbished | Ex-demo

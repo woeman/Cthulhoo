@@ -6,7 +6,7 @@ Rules: Any regular event, meeting, celebration or occasion that commonly happens
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (93 answers)
+## Accepted now (100 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Strike — Industrial action | Union meeting | Stop-work meeting
 - Shift handover — Handover | Changeover | Shift change
 
-### Tier 3: known to fans (37)
+### Tier 3: known to fans (44)
 
 - Exit interview — Exit interviews
 - Probation review — Probation | Probation period
@@ -76,7 +76,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lunch and learn — Brown bag session | Book club
 - Mentoring session — Mentoring | Coaching session | Coaching
 - Steps challenge — Step challenge | Fitness challenge | Fun run | City2Surf | City to Surf | Corporate games
-- Diwali celebration — Lunar New Year | Chinese New Year | Eid celebration | Harmony Day | Multicultural day | NAIDOC Week | Reconciliation Week | International Women's Day | Pride
+- Diwali celebration
+- Lunar New Year — Chinese New Year
+- Eid celebration
+- Harmony Day — Multicultural day
+- NAIDOC Week
+- Reconciliation Week
+- International Women's Day
+- Pride
 - Australia Day — Australia Day barbecue | ANZAC Day
 - Christmas decorating — Decorating the office | Christmas tree | Ugly Christmas sweater day | Ugly jumper day
 - Graduation — Graduations | Presentation night | Speech night | Prize giving

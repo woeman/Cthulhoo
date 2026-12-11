@@ -13,7 +13,9 @@ rules: Any food commonly sold or served as single slices, at a café, bakery, de
 1 Cheesecake | Cheese cake | Baked cheesecake | New York cheesecake
 1 Watermelon | Melon | Rockmelon | Honeydew | Watermelon slice | Cantaloupe
 1 Salami | Pepperoni | Mortadella | Prosciutto | Cold meat | Cold meats | Deli meat | Luncheon meat | Devon | Fritz | Polony | Strasburg | Bologna | Baloney
-1 Quiche | Quiche Lorraine | Frittata | Spanish omelette | Tortilla
+1 Quiche | Quiche Lorraine
+1 Frittata
+1 Spanish omelette | Tortilla
 2 Banana bread | Banana loaf | Slice of banana bread
 2 Vanilla slice | Custard slice | Snot block | Vanilla slices | Mille-feuille | Custard square
 2 Caramel slice | Millionaire's shortbread | Chocolate caramel slice | Millionaires shortbread
@@ -67,7 +69,11 @@ rules: Any food commonly sold or served as single slices, at a café, bakery, de
 3 Cassata | Cassata siciliana
 3 Galette | Galette des rois | King cake
 3 Pithivier
-3 Coppa | Capicola | Bresaola | Jamón | Jamon | Serrano ham | Parma ham | Speck
+3 Coppa | Capicola | Jamon
+3 Bresaola
+3 Jamón | Serrano ham
+3 Parma ham
+3 Speck
 3 Chorizo | Soppressata | Sopressa | Cacciatore | Kabana | Cabanossi
 3 Black pudding | White pudding
 3 Brawn | Head cheese

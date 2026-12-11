@@ -6,7 +6,7 @@ Rules: Any product commonly sold as a matching set or kit of several pieces, by 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (100 answers)
+## Accepted now (103 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pens — Pen set | Fountain pen set | Highlighters
 - Speakers — Speaker set | Surround sound | Home theatre | Sound system
 
-### Tier 3: known to fans (43)
+### Tier 3: known to fans (44)
 
 - Canisters — Canister set | Spice jars | Spice rack | Storage jars
 - Salt and pepper shakers — Salt and pepper | Salt and pepper grinders | Cruet set | Condiment set
@@ -89,7 +89,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hangers — Coat hangers | Clothes hangers
 - Shelving — Shelves | Floating shelves
 - Tyres — Set of tyres | Hubcaps | Wheels | Car mats | Floor mats | Seat covers
-- Christmas lights — Fairy lights | Baubles | Christmas decorations | Bauble set
+- Christmas lights — Fairy lights | Christmas decorations
+- Baubles — Bauble set
 - Bells — Handbells | Wind chimes | Chimes
 - Encyclopedia set — Dictionary set
 - Golf irons — Wedges
@@ -106,7 +107,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Strings — Guitar strings | Violin strings | Set of strings
 - Sheet music — Music books
 
-### Tier 4: obscure (12)
+### Tier 4: obscure (14)
 
 - Matched luggage — Steamer trunk set
 - Graded brushes — Calligraphy set | Calligraphy pens | Nib set
@@ -118,7 +119,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wine accessories — Corkscrew set | Wine tool set
 - Scrabble tiles — Mahjong set | Mah-jong | Mahjong tiles | Backgammon set
 - Bowls and cups set — Melamine set | Picnic set | Picnic hamper set
-- Ludo — Snakes and ladders | Draughts | Checkers | Checkers set
+- Ludo
+- Snakes and ladders
+- Draughts — Checkers | Checkers set
 - Tangram — Tangrams
 
 ### Tier 6: rare jackpots (1)

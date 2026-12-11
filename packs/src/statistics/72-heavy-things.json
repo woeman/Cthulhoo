@@ -202,16 +202,36 @@
   },
   {
    "answer": "Bulldozer",
+   "tier": 2
+  },
+  {
+   "answer": "Digger",
    "aliases": [
-    "Digger",
-    "Excavator",
-    "Crane",
-    "Dump truck",
-    "Tractor",
-    "Steamroller",
-    "Road roller",
-    "Forklift"
+    "Excavator"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Crane",
+   "tier": 2
+  },
+  {
+   "answer": "Dump truck",
+   "tier": 2
+  },
+  {
+   "answer": "Tractor",
+   "tier": 2
+  },
+  {
+   "answer": "Steamroller",
+   "aliases": [
+    "Road roller"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Forklift",
    "tier": 2
   },
   {

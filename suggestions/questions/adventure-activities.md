@@ -14,11 +14,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Skydiving — Parachuting | Skydive
 - Bungee jumping — Bungy jumping | Bungee | Bungy | Bungee jump | Bungy jump | Bungie jumping
-- Rock climbing — Climbing | Bouldering | Indoor climbing
+- Rock climbing — Climbing | Bouldering | Indoor climbing | Climb
 - Abseiling — Rappelling | Abseil | Absailing | Abseilling | Rapelling
 - Zip-lining — Zipline | Flying fox
-- White-water rafting — Rafting
-- Scuba diving — Scuba | Diving | Scuba dive
+- White-water rafting — Rafting | Raft
+- Scuba diving — Scuba | Diving | Scuba dive | Dive
 - Surfing — Surf
 - Snowboarding
 - Skiing — Ski | Downhill skiing
@@ -32,8 +32,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hang gliding
 - Parasailing
 - Hot air ballooning — Hot air balloon ride | Ballooning | Hot-air balloon
-- Canyoning — Canyoneering
-- Caving — Spelunking | Potholing
+- Canyoning — Canyoneering | Canyon
+- Caving — Spelunking | Potholing | Cave
 - Mountain biking — Mountain bike | MTB | Downhill biking
 - Mountaineering — Mountain climbing | Alpine climbing
 - Snorkelling — Snorkeling | Snorkel
@@ -46,7 +46,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cliff jumping — Tombstoning
 - Cliff diving
 - Shark cage diving — Cage diving | Swimming with sharks
-- Swimming with dolphins
+- Swimming with dolphins — Swim with dolphins
 - Freediving
 - Sandboarding — Sand surfing
 - Quad biking — ATV riding | Quad bikes
@@ -55,8 +55,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Horse riding — Trail riding | Horseback riding
 - High ropes course — Ropes course | Treetop adventure | Tree top walk | Tree surfing
 - Bridge climb — Sydney Harbour Bridge climb
-- Sailing
-- Camping
+- Sailing — Sail
+- Camping — Camp
 - Skateboarding
 - Snowmobiling — Snowmobile
 - Ice climbing
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Parkour — Free running
 - BASE jumping — Base jump
 - Wingsuit flying — Wingsuit | Wingsuiting
-- Gliding
+- Gliding — Glide
 - Indoor skydiving — iFly
 - Zorbing — Zorb
 - Tobogganing — Sledding | Toboggan
@@ -82,7 +82,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Backcountry skiing — Off-piste skiing | Ski touring
 - Cross-country skiing
 - Snowshoeing
-- Snow tubing — Tubing
+- Snow tubing — Tubing | Tube
 - Dog sledding — Husky sledding | Mushing
 - Camel trekking — Camel riding
 - Orienteering
@@ -109,7 +109,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dune bashing
 - Glacier hiking
 - Volcano hiking
-- Swimming with whales — Swimming with whale sharks
+- Swimming with whales — Swimming with whale sharks | Swim with whales
 - Crocodile cage diving — Cage of Death
 
 ### Tier 6: rare jackpots (1)

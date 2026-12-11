@@ -46,7 +46,10 @@ rules: Any animal, person or object with legs, like a dog, a spider or a table.
 2 Bath | Clawfoot bath | Claw-foot bath | Bathtub
 2 Cupboard | Dresser | Chest of drawers | Wardrobe | Cabinet | Bedside table | TV unit
 2 Bookcase | Bookshelf
-2 Crib | Highchair | High chair | Playpen | Change table
+2 Crib | High chair
+2 Highchair
+2 Playpen
+2 Change table
 2 Cradle | Bassinet
 2 Clothes horse | Clothes airer | Drying rack
 2 Music stand | Microphone stand | Mic stand | Lamp | Floor lamp
@@ -73,7 +76,10 @@ rules: Any animal, person or object with legs, like a dog, a spider or a table.
 3 Milking stool | Three-legged stool
 3 Tea trolley | Trolley
 3 Hall table | Console table | Side table | Nesting tables
-3 Rocking chair | Deckchair | Deck chair | Beach chair | Camp chair | Director's chair
+3 Rocking chair | Deck chair
+3 Deckchair | Beach chair
+3 Camp chair
+3 Director's chair
 3 Folding table | Card table
 3 Workbench | Work bench
 3 Desk chair | Office chair
@@ -83,7 +89,10 @@ rules: Any animal, person or object with legs, like a dog, a spider or a table.
 3 Puppet | Marionette
 3 Pinocchio
 3 Bluey | Bingo
-3 Mickey Mouse | Peppa Pig | Spider-Man | Batman
+3 Mickey Mouse
+3 Peppa Pig
+3 Spider-Man
+3 Batman
 4 Walking fish | Mudskipper | Frogfish | Batfish
 6 Illacme plenipes :: A tiny Californian millipede with up to 750 legs. Lost to science for about 80 years, it was found again in 2005.
 2 Desk | Desks | School desk

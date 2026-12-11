@@ -9,7 +9,9 @@ rules: Anything with a handle to hold, grip, turn or pull, by its everyday name.
 1 Bag | Bags | Handbag | Shopping bag | Tote bag | Purse | Briefcase | Handbags
 1 Suitcase | Suitcases | Luggage | Carry-on | Travel bag | Suit case
 1 Bucket | Buckets | Pail | Paint tin | Paint can
-1 Saucepan | Saucepans | Pan | Pans | Frying pan | Frypan | Fry pan | Pot | Pots | Wok | Sauce pan
+1 Saucepan | Saucepans | Fry pan | Pot | Pots | Sauce pan
+1 Frying pan | Frypan | Pan | Pans
+1 Wok
 1 Kettle | Kettles | Jug | Jugs | Teapot | Tea pot | Water jug | Milk jug | Kettel
 1 Umbrella | Umbrellas | Brolly | Brollies | Umbrela
 1 Broom | Brooms | Mop | Mops | Dustpan | Dustpan and brush | Broomstick | Broom stick
@@ -27,8 +29,18 @@ rules: Anything with a handle to hold, grip, turn or pull, by its everyday name.
 2 Lawn mower | Lawnmower | Mower | Victa
 2 Vacuum cleaner | Vacuum | Vacuum cleaners | Hoover | Dyson | Stick vacuum
 2 Iron | Irons | Clothes iron | Steam iron
-2 Hairbrush | Hair brush | Brush | Brushes | Comb | Toothbrush | Toothbrushes | Paintbrush | Paint brush | Scrubbing brush
-2 Screwdriver | Screwdrivers | Spanner | Wrench | Pliers | Saw | Handsaw | Hacksaw | Chisel | File | Drill
+2 Hairbrush | Hair brush | Brush | Brushes | Paint brush
+2 Comb
+2 Toothbrush | Toothbrushes
+2 Paintbrush
+2 Scrubbing brush
+2 Screwdriver | Screwdrivers
+2 Spanner | Wrench
+2 Pliers
+2 Saw | Handsaw | Hacksaw
+2 Chisel
+2 File
+2 Drill
 2 Axe | Axes | Hatchet | Shovel | Spade | Rake | Hoe | Trowel | Pitchfork | Garden fork
 2 Racquet | Racket | Tennis racquet | Tennis racket | Badminton racquet | Squash racquet | Ping pong bat | Paddle
 2 Bat | Bats | Cricket bat | Baseball bat | Softball bat
@@ -72,10 +84,13 @@ rules: Anything with a handle to hold, grip, turn or pull, by its everyday name.
 3 Pump | Bike pump | Air pump | Water pump | Well pump | Hand pump
 3 Mailbox | Letterbox | Post box
 3 Pinball machine | Pinball plunger
-3 Sledgehammer | Pickaxe | Pick axe | Pick | Crowbar | Mattock
+3 Sledgehammer | Pick axe
+3 Pickaxe | Pick | Mattock
+3 Crowbar
 3 Tennis ball launcher | Ball thrower | Chuckit
-3 Hurricane lamp | Kerosene lamp | Oil lamp | Candlestick holder | Candle holder
-3 Dumbbell | Dumbbells | Kettlebell | Kettlebells | Weights
+3 Hurricane lamp | Kerosene lamp | Oil lamp
+3 Candle holder | Candlestick holder
+3 Weights | Dumbbell | Dumbbells | Kettlebell | Kettlebells
 3 Ship's wheel | Tiller
 6 Amphora :: An ancient two-handled jar used by Greeks and Romans to carry wine and olive oil; some shipwrecks held thousands of them.
 x Handle | Handles | Grip | Knob :: That is the handle itself. What has one?

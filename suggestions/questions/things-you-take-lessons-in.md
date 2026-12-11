@@ -91,7 +91,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cycling — Bike riding | Riding a bike | Bike
 - Roller skating — Rollerblading | Skateboarding | Skateboard
 - First aid — CPR
-- Bronze Medallion — Lifesaving | Nippers
+- Lifesaving — Bronze Medallion | Nippers
 - Magic — Magic tricks
 - Calligraphy — Handwriting
 - Typing — Touch typing

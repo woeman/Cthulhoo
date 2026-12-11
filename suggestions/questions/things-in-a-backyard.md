@@ -6,7 +6,7 @@ Rules: Anything people commonly have or see in a home backyard: built things, ge
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (129 answers)
+## Accepted now (134 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tree — Trees | Gum tree | Fruit tree | Lemon tree
 - Garden — Veggie patch | Vegetable garden | Veggie garden | Vegie patch | Flower bed | Garden bed
 
-### Tier 2: common (65)
+### Tier 2: common (67)
 
 - Flowers — Flower | Roses | Rose bush
 - Plants — Pot plants | Pots | Plant pots | Potted plants
@@ -44,7 +44,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Whipper snipper — Line trimmer | Edger
 - Wheelbarrow — Barrow
 - Rake — Leaf rake
-- Shovel — Spade | Garden fork | Trowel
+- Shovel — Spade
+- Garden fork
+- Trowel
 - Leaves — Leaf | Leaf litter | Fallen leaves
 - Compost bin — Compost | Compost heap | Worm farm
 - Wheelie bin — Bins | Rubbish bin | Recycling bin | Green bin | Wheely bin
@@ -91,7 +93,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Outdoor kitchen — Pizza oven
 - Spa — Hot tub | Jacuzzi
 
-### Tier 3: known to fans (49)
+### Tier 3: known to fans (52)
 
 - Pool filter — Pool pump | Pool cleaner | Kreepy Krauly | Pool noodle
 - Sun dial
@@ -139,7 +141,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cactus — Succulents | Aloe vera
 - Bamboo
 - Palm tree — Palms
-- Jacaranda — Frangipani | Hibiscus | Bougainvillea
+- Jacaranda
+- Frangipani
+- Hibiscus
+- Bougainvillea
 - Mango tree — Mulberry tree | Avocado tree | Fig tree | Orange tree | Apple tree
 - Passionfruit vine — Grapevine | Vine
 

@@ -6,7 +6,7 @@ Rules: Anything people commonly dry, with a towel, dryer, the sun or air, includ
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (83 answers)
+## Accepted now (89 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -64,17 +64,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Baby — Babies | Toddler | Kids
 - Horse — Horses
 
-### Tier 3: known to fans (34)
+### Tier 3: known to fans (40)
 
 - Salt — Sea salt | Salt pans
 - Spices — Paprika | Vanilla beans | Vanilla | Peppercorns
-- Chamomile — Lavender | Rose petals | Petals | Potpourri
+- Chamomile
+- Lavender
+- Rose petals — Petals | Potpourri
 - Corn husks — Corn cobs
 - Pumpkin — Gourds | Gourd
 - Garlic — Onions | Shallots
 - Bread — Breadcrumbs | Croutons | Stale bread
 - Seaweed — Nori | Kelp
-- Plums — Prunes | Dates | Figs | Dried figs | Cranberries | Dried cranberries | Goji berries
+- Plums — Prunes
+- Dates
+- Figs — Dried figs
+- Cranberries — Dried cranberries
+- Goji berries
 - Peaches — Apricots | Pears | Nectarines
 - Sausage — Salami | Pepperoni | Prosciutto | Ham
 - Squid — Dried squid | Dried shrimp | Bonito flakes

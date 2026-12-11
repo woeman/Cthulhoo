@@ -29,7 +29,11 @@ rules: Anything with a blade, from knives and tools to fans, propellers, skates 
 2 Windscreen wiper | Windscreen wipers | Wiper | Wipers | Wiper blade | Windshield wiper
 2 Ice hockey stick | Hockey stick | Hockey sticks
 2 Rollerblades | Inline skates | Roller blades
-2 Bulldozer | Dozer | Grader | Snowplough | Snow plough | Snowplow | Tractor | Plough | Plow
+2 Bulldozer | Dozer | Snow plough
+2 Grader
+2 Snowplough | Snowplow
+2 Tractor
+2 Plough | Plow
 2 Can opener | Tin opener | Bottle opener
 2 Pizza cutter | Pizza wheel | Cheese slicer | Mandoline | Grater | Peeler | Vegetable peeler | Potato peeler
 2 Spatula | Egg flip | Fish slice | Palette knife | Cake slice | Cake server | Pie server
@@ -37,7 +41,11 @@ rules: Anything with a blade, from knives and tools to fans, propellers, skates 
 2 Juicer | Coffee grinder | Spice grinder | Grinder
 2 Shredder | Paper shredder | Garbage disposal | Waste disposal | Insinkerator
 2 Clippers | Hair clippers | Beard trimmer | Nail clippers | Electric shaver
-2 Scythe | Sickle | Machete | Cutlass | Dagger | Daggers
+2 Scythe
+2 Sickle
+2 Machete
+2 Cutlass
+2 Dagger | Daggers
 2 Combine harvester | Harvester | Header | Hay mower | Slasher
 2 Leaf | Leaves | Leaf blade | Shoulder blade | Shoulder blades | Scapula
 2 Air conditioner | Air con | Aircon | Heater fan | Fan heater | Exhaust fan | Range hood
@@ -50,7 +58,11 @@ rules: Anything with a blade, from knives and tools to fans, propellers, skates 
 2 Ice scraper | Window scraper | Squeegee | Paint scraper | Scraper
 3 Rotary hoe | Rotary tiller | Rotavator | Rototiller
 3 Pocket multitool | Multitool | Leatherman
-3 Mezzaluna | Cleaver | Meat cleaver | Santoku | Chef's knife | Bread knife
+3 Mezzaluna
+3 Cleaver | Meat cleaver
+3 Santoku
+3 Chef's knife
+3 Bread knife
 3 Turbine engine | Jet turbine | Gas turbine | Steam turbine
 6 Ulu | Ulu knife | Inuit knife :: The ulu is a crescent-shaped knife used for centuries by Inuit people for cutting food, skins and even blocks of snow.
 x Fork | Spoon | Chopsticks :: That is cutlery, but it has no blade.

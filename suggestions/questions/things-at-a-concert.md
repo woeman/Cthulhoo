@@ -6,7 +6,7 @@ Rules: Anything you would see, hear, use, buy or do at a live music concert or f
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (78 answers)
+## Accepted now (82 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,14 +23,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tickets — Ticket | E-ticket | Wristband | Wristbands | Tikets
 - Merch — Merchandise | T-shirt | T-shirts | Band shirt | Band T-shirt | Tour shirt | Hoodie | Posters | Merch stand
 
-### Tier 2: common (47)
+### Tier 2: common (51)
 
 - Screens — Big screen | Big screens | Video screens | Jumbotron | LED screens
 - Keyboard — Keyboards | Piano | Synthesiser | Synthesizer | Synth | Keytar
 - Security — Security guards | Bouncers | Guards | Bag check | Barrier | Crowd barrier | Fence
 - Smoke — Smoke machine | Fog | Fog machine | Haze
 - Fireworks — Pyrotechnics | Pyro | Flames | Fire
-- Confetti — Confetti cannon | Streamers | Balloons | Beach balls | Glitter
+- Confetti — Confetti cannon
+- Streamers
+- Balloons
+- Beach balls
+- Glitter
 - Phones — Phone | Phone torches | Phone lights | Phone flashlights | Filming | Videos | Selfies | Photos
 - Glow sticks — Light-up wristbands | Light sticks | LED wristbands | Xylobands
 - Signs — Fan signs | Banners | Handmade signs | Placards | Flags

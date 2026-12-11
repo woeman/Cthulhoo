@@ -103,7 +103,12 @@ rules: Any doing word, an action you can do, in its plain form (run, not running
 2 Wear | Wearing | Wore | Dress | Dressing | Tie | Tying | Zip | Zipping | Button
 2 Pour | Pouring | Stir | Stirring | Mix | Mixing | Fry | Frying | Boil | Boiling | Toast
 2 Swing | Swinging | Swung | Rock | Rocking | Balance | Balancing
-2 Juggle | Juggling | Cartwheel | Cartwheels | Somersault | Handstand | Flip | Flipping | Tumble | Tumbling
+2 Juggle | Juggling
+2 Cartwheel | Cartwheels
+2 Somersault
+2 Handstand
+2 Flip | Flipping
+2 Tumble | Tumbling
 2 Hum | Humming | Whistle | Whistling | Drum | Drumming | Strum
 2 Love | Like | Hate | Want | Need | Wish | Hope
 2 Dream | Dreaming | Dreamt | Dreamed | Wake | Waking | Woke | Rest | Resting | Nap | Napping

@@ -527,9 +527,12 @@
   {
    "answer": "Wack",
    "aliases": [
-    "Whack",
-    "La"
+    "Whack"
    ],
+   "tier": 5
+  },
+  {
+   "answer": "La",
    "tier": 5
   },
   {

@@ -501,10 +501,18 @@
   },
   {
    "answer": "Pet sitter app",
+   "tier": 3
+  },
+  {
+   "answer": "Pet camera",
    "aliases": [
-    "Pet camera",
-    "Pet cam",
-    "GPS tracker",
+    "Pet cam"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "GPS tracker",
+   "aliases": [
     "Tracker",
     "AirTag"
    ],

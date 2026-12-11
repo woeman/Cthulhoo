@@ -6,7 +6,7 @@ Rules: Any common way of travelling to work or school, by its everyday name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (58 answers)
+## Accepted now (62 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tram — Trams | Light rail | Streetcar | Trolley car
 - Ferry — Ferries | Ferrys | Boat | By boat | Water taxi | Rivercat | River ferry
 
-### Tier 2: common (27)
+### Tier 2: common (31)
 
 - Taxi — Taxis | Cab | Cabs | Taxi cab
 - Uber — Rideshare | Didi | Ola | Lyft
@@ -36,7 +36,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plane — Flying | Fly | Aeroplane | Airplane | Fly in fly out | FIFO | Charter flight
 - Helicopter — Chopper
 - Horse — Horse riding | On horseback | Riding a horse | Pony
-- Monorail — Cable car | Gondola | Funicular
+- Monorail
+- Cable car — Gondola
+- Funicular
 - Ute — Truck | Work van | Van | Company car | Work ute
 - Electric car — EV | Tesla | Hybrid
 - Park and ride — Kiss and ride | Kiss and drop | Drop-off
@@ -44,7 +46,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kayak — Kayaking | Canoe | Paddleboard | Stand up paddleboard | Rowing boat | Row boat
 - Work from home — Working from home | WFH | Remote work | Home | Stay home | Online | Zoom
 - School of the Air — Distance education | Home school | Homeschooling
-- Tandem bike — Tandem | Cargo bike | Bakfiets | Trike | Tricycle
+- Tandem bike — Tandem
+- Cargo bike — Bakfiets
+- Trike — Tricycle
 - Wheelchair — Mobility scooter | Power chair
 - Pram — Stroller | Carried | Piggyback | Shoulders
 - Coach bus — Express bus | Bus rapid transit | Rapid bus | B-Line | Night bus

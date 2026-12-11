@@ -6,7 +6,7 @@ Rules: Any dish or snack that is normally cooked by frying, deep-frying or pan-f
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (173 answers)
+## Accepted now (174 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bacon — Fried bacon | Bacon rashers | Crispy bacon | Bakon
 - Schnitzel — Chicken schnitzel | Schnitty | Snitzel | Shnitzel | Schnitzle | Parmi | Parma | Chicken parmigiana | Chicken parmi | Wiener schnitzel
 
-### Tier 2: common (38)
+### Tier 2: common (39)
 
 - Churros — Churro | Churos | Chorros
 - Falafel — Falafels | Felafel | Falafal | Felafal | Taameya
@@ -54,7 +54,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fried noodles — Chow mein | Mee goreng | Pad thai | Yakisoba | Lo mein
 - Fried tofu — Agedashi tofu | Tofu puffs | Salt and pepper tofu
 - Scotch egg — Scotch eggs | Scoth egg
-- Kofta — Rissoles | Rissole | Meatballs | Kofte
+- Kofta — Meatballs | Kofte
+- Rissoles — Rissole
 - Hamburger patty — Burger patty | Patty | Burger
 - Fried mushrooms — Crumbed mushrooms
 - Sweet potato fries — Sweet potato chips | Kumara chips

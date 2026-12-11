@@ -6,7 +6,7 @@ Rules: Any building, structure, part of a building or thing that is commonly bui
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (49 answers)
+## Accepted now (50 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Path — Paths | Pathway | Driveway | Paving | Pavers | Footpath | Patio | Courtyard
 - Factory — Factories | Warehouse | Warehouses | Mill | Mills | Brickworks
 
-### Tier 2: common (29)
+### Tier 2: common (30)
 
 - Garage — Garages | Shed | Sheds
 - Apartment — Apartments | Flats | Block of flats | Apartment block | Unit | Units
@@ -33,7 +33,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tunnel — Tunnels | Railway tunnel | Sewer | Sewers | Drain | Drains | Stormwater drain
 - Steps — Stairs | Front steps | Staircase | Stoop
 - Pillar — Pillars | Column | Columns | Gate pillar | Letterbox pillar | Letterbox
-- Planter box — Garden bed | Raised garden bed | Flower bed | Retaining wall
+- Planter box — Garden bed | Raised garden bed | Flower bed
+- Retaining wall
 - Castle — Castles | Fort | Fortress | Fortifications
 - Lighthouse — Lighthouses
 - Kiln — Kilns | Furnace | Smelter

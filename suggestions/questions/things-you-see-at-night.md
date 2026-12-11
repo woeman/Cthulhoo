@@ -6,7 +6,7 @@ Rules: Anything in the night sky, any night-time animal, or any light or sight y
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (62 answers)
+## Accepted now (66 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Darkness — Dark | Black sky | Shadows | Shadow
 - Car headlights — Headlights | Car lights | Tail lights
 
-### Tier 2: common (36)
+### Tier 2: common (39)
 
 - Fireworks — Firework | Sparklers | Sparkler
 - Milky Way — Galaxy
@@ -50,7 +50,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lighthouse — Lighthouse beam
 - Campfire — Bonfire | Fire | Fire pit
 - Torch — Torches | Flashlight | Head torch | Torchlight
-- Porch light — Fairy lights | Christmas lights | Lanterns | Lantern | Candles
+- Porch light
+- Fairy lights — Christmas lights
+- Lanterns — Lantern
+- Candles
 - Moonlight — Moonbeam | Moon shadow
 - Dew — Frost | Mist | Fog
 - Snails — Snail | Slugs | Slug | Worms
@@ -62,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drones — Drone show | Laser show | Light show
 - Glow sticks — Glowstick | Glow-in-the-dark stars
 
-### Tier 3: known to fans (15)
+### Tier 3: known to fans (16)
 
 - Bioluminescence — Glowing waves | Glowing sea | Sea sparkle
 - Eclipse — Lunar eclipse | Blood moon
@@ -75,7 +78,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Curlew — Bush stone-curlew | Stone curlew
 - Telescope — Stargazers | Observatory
 - Magellanic Clouds — Large Magellanic Cloud | Small Magellanic Cloud
-- Pointers — Alpha Centauri | Sirius | Dog star
+- Pointers — Alpha Centauri
+- Sirius — Dog star
 - Night markets — Night market
 - Night shift workers — Garbage truck | Bin truck | Street sweeper
 - Halo around the moon — Moon halo | Moonbow

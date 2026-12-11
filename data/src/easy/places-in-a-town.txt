@@ -43,7 +43,7 @@ rules: Any kind of building, shop, service or public place you would find in a t
 2 Hairdresser | Hairdressers | Barber | Barbers | Hair salon | Salon
 2 Bottle shop | Bottle-o | Bottlo | Liquor store | Off-licence
 2 Fish and chip shop | Fish and chips | Chippy | Chip shop | Takeaway | Take away
-2 McDonald's | Maccas | McDonalds | KFC | Hungry Jack's | Fast food | Burger King
+2 Fast food | McDonald's | Maccas | McDonalds | KFC | Hungry Jack's | Burger King
 2 Pizza shop | Pizza place | Pizzeria | Dominos
 2 Fruit shop | Greengrocer | Fruit and veg shop | Green grocer
 2 Hardware store | Hardware | Bunnings | Hardware shop
@@ -117,7 +117,9 @@ rules: Any kind of building, shop, service or public place you would find in a t
 3 Bike path | Cycleway | Walking track
 3 Lookout | Look out | Scenic lookout
 3 Lighthouse | Light house
-3 Showground | Show grounds | Racecourse | Race track | Speedway
+3 Showground | Show grounds
+3 Racecourse | Race track
+3 Speedway
 3 Caravan park | Campground | Holiday park
 3 Picnic area | Barbecue area | BBQ area
 3 Public toilet | Toilets | Toilet block | Dunny | Restroom

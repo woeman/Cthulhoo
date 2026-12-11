@@ -41,7 +41,10 @@ rules: Any container or thing people commonly fill with water, air, food or anyt
 2 Pillow | Pillows | Cushion | Cushions | Doona | Duvet | Beanbag | Bean bag | Teddy bear | Stuffed toy
 2 Pie | Pies | Pie crust | Tart | Tarts | Pastry case | Taco | Tacos | Sandwich | Wrap | Burrito
 2 Doughnut | Donut | Cupcake | Eclair | Cream puff | Croissant
-2 Piñata | Pinata | Christmas stocking | Stocking | Party bag | Lolly bag | Showbag
+2 Piñata | Pinata
+2 Christmas stocking | Stocking
+2 Party bag | Lolly bag
+2 Showbag
 2 Syringe | Needle | Medicine cup | Medicine syringe
 2 Bird feeder | Pet bowl | Dog bowl | Cat bowl | Water bowl | Food bowl
 2 Fish tank | Aquarium | Pond
@@ -64,13 +67,21 @@ rules: Any container or thing people commonly fill with water, air, food or anyt
 2 Thermos | Flask | Keep cup | KeepCup
 2 Ice cream cone | Cone | Waffle cone
 2 Sausage | Sausage skin | Sausage casing
-2 Capsicum | Stuffed capsicum | Mushroom | Stuffed mushroom | Zucchini | Tomato | Avocado
+2 Capsicum | Stuffed capsicum
+2 Mushroom | Stuffed mushroom
+2 Zucchini
+2 Tomato
+2 Avocado
 2 Turkey | Chicken | Stuffing | Roast chicken
 2 Envelope | Envelopes | Parcel | Mailbox | Letterbox
 2 Pencil case | Pencil cases
 2 Sock | Socks
 3 Hourglass | Egg timer
-3 Petri dish | Beaker | Test tube | Measuring cylinder | Measuring cup | Measuring jug
+3 Petri dish
+3 Beaker
+3 Test tube
+3 Measuring cylinder
+3 Measuring jug | Measuring cup
 3 Inkwell | Ink well
 3 Hopper | Silo | Grain silo
 3 Trough | Water trough | Horse trough

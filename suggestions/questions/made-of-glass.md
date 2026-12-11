@@ -6,7 +6,7 @@ Rules: Any everyday object that is normally made mostly of glass, or has glass a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (105 answers)
+## Accepted now (107 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sunglasses — Sunnies | Shades
 - Windscreen — Windshield | Car window | Car windows
 
-### Tier 2: common (48)
+### Tier 2: common (50)
 
 - Fish tank — Aquarium | Fishbowl | Fish tanks
 - Marbles — Marble | Glass marbles
@@ -33,7 +33,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wine glass — Champagne flute | Goblet | Wine glasses
 - Measuring jug — Pyrex jug | Jug | Pitcher | Carafe | Decanter
 - Bowl — Glass bowl | Pyrex | Pyrex dish | Casserole dish | Baking dish
-- Teapot — Glass teapot | Coffee plunger | Plunger | French press | Coffee pot
+- Teapot — Glass teapot
+- Coffee plunger — Plunger | French press
+- Coffee pot
 - Salt shaker — Salt and pepper shakers | Pepper shaker
 - Perfume bottle — Perfume
 - Snow globe — Snow dome

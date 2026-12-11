@@ -86,11 +86,13 @@ rules: Anything commonly found at a shopping centre or mall: shops, places, peop
 3 Busker | Buskers | Street performer
 3 Pop-up shop | Pop-up stall | Market stall | Farmers' market
 3 Christmas wrapping | Gift wrapping | Gift wrapping stall
-3 Seagulls | Pigeons | Birds | Sparrows | Ibis | Bin chicken
+3 Birds | Seagulls | Pigeons | Sparrows | Ibis | Bin chicken
 3 Loading dock | Delivery trucks | Service corridor | Storeroom
 3 CCTV | Security cameras | Cameras
 3 Defibrillator | AED | First aid room | First aid
-3 Fire extinguisher | Fire exit | Sprinklers | Emergency exit
+3 Fire extinguisher
+3 Fire exit | Emergency exit
+3 Sprinklers
 3 Water fountain | Bubbler | Drinking fountain
 3 Car showroom | Tesla showroom | Car display | Car on display | Raffle car
 3 Department store perfume counter | Perfume counter | Makeup counter | Make-up counter

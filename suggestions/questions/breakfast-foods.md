@@ -6,7 +6,7 @@ Rules: Any food or drink commonly had at breakfast or brunch somewhere in the wo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (346 answers)
+## Accepted now (355 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -18,7 +18,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bacon — Bacon and eggs | Rasher | Rashers | Bacon rashers | Streaky bacon | Back bacon | Bacon and egg | Crispy bacon | Bakon
 - Pancakes — Pancake | Hotcakes | Flapjacks | Pikelets | Pikelet | Crepes | Crepe | Griddle cakes | Pancaks | Blini
 
-### Tier 2: common (12)
+### Tier 2: common (17)
 
 - Porridge — Oats | Oatmeal | Porrige | Rolled oats | Overnight oats | Quick oats | Poridge | Uncle Tobys | Gruel | Congee | Jook | Rice porridge | Grits | Semolina
 - Coffee — Cup of coffee | Flat white | Latte | Cappuccino | Espresso | Long black | Cuppa | Instant coffee | Morning coffee | Black coffee | Kopi
@@ -30,14 +30,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tea — Cup of tea | English breakfast | English breakfast tea | Earl Grey | Green tea | Chai | Morning tea | Black tea | Herbal tea | Builder's tea
 - Vegemite on toast — Vegemite | Vegemite toast | Marmite | Marmite on toast | Promite | Vegimite
 - Waffles — Waffle | Belgian waffles | Eggo | Waffels
-- Croissant — Croissants | Crossant | Croisant | Pain au chocolat | Chocolate croissant | Almond croissant | Pastry | Pastries | Danish | Danish pastry | Brioche | Cinnamon scroll | Cinnamon roll
+- Croissant — Croissants | Crossant | Croisant | Almond croissant
+- Pain au chocolat — Chocolate croissant
+- Pastry — Pastries
+- Danish — Danish pastry
+- Brioche
+- Cinnamon scroll — Cinnamon roll
 - Milk — Glass of milk | Chocolate milk | Milo | Hot chocolate | Hot Milo | Oat milk | Soy milk | Almond milk | Milkshake | Ovaltine | Cocoa
 
-### Tier 3: known to fans (14)
+### Tier 3: known to fans (18)
 
 - Avocado toast — Smashed avo | Avocado on toast | Smashed avocado | Avo on toast | Avo toast | Avocado | Smashed avo on toast | Avo
 - Baked beans — Beans | Beans on toast | Baked beans on toast | Heinz beans
-- Hash browns — Hash brown | Potato gems | Home fries | Potato cakes | Potato scallop | Rosti | Bubble and squeak | Fried potatoes | Tater tots | Hash
+- Hash browns — Hash brown | Rösti | Hash
+- Potato gems — Tater tots
+- Home fries — Fried potatoes
+- Potato cakes — Potato scallop
+- Bubble and squeak
 - Bagel — Bagels | Bagel and cream cheese | Lox and bagel | Bagle
 - Omelette — Omelet | Omlette | Omlet | Frittata | Spanish omelette | Egg white omelette | Tortilla española
 - French toast — Eggy bread | French tost | Pain perdu | Gypsy toast

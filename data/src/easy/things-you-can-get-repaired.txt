@@ -19,8 +19,12 @@ rules: Anything people commonly take to a repairer or pay a tradie or technician
 2 Glasses | Sunglasses | Spectacles | Frames | Glasses frames
 2 Tablet | iPad | Kindle | E-reader
 2 Game console | Games console | PlayStation | Xbox | Nintendo Switch | Switch | Controller | Game controller
-2 Dishwasher | Dish washer | Oven | Stove | Cooktop | Microwave
-2 Air conditioner | Aircon | Air con | Heater | Heating | Heat pump | Ducted heating
+2 Dishwasher | Dish washer
+2 Oven
+2 Stove | Cooktop
+2 Microwave
+2 Air conditioner | Aircon | Air con | Heat pump
+2 Heater | Heating | Ducted heating
 2 Hot water system | Hot water | Water heater | Hot water heater
 2 Plumbing | Pipes | Tap | Taps | Leaking tap | Dripping tap | Toilet | Blocked toilet | Blocked drain | Drains | Sink
 2 Electrical | Wiring | Power points | Lights | Light switch | Switchboard | Fuse box
@@ -31,7 +35,10 @@ rules: Anything people commonly take to a repairer or pay a tradie or technician
 2 Door | Doors | Garage door | Lock | Locks | Door handle | Screen door | Sliding door
 2 Window | Windows | Broken window | Glass | Window glass | Fly screen | Flyscreen
 2 Camera | Cameras | Lens | Camera lens
-2 Headphones | Earphones | Speakers | Speaker | Stereo | Sound system | Record player | Turntable
+2 Headphones | Earphones
+2 Speakers | Speaker
+2 Stereo | Sound system
+2 Record player | Turntable
 2 Guitar | Guitars | Instrument | Musical instrument | Violin | Piano | Piano tuning | Drums | Ukulele | Saxophone | Trumpet
 2 Vacuum cleaner | Vacuum | Vacuums | Hoover | Robot vacuum
 2 Lawn mower | Lawnmower | Mower | Ride-on mower | Whipper snipper | Brushcutter | Chainsaw | Leaf blower
@@ -49,7 +56,11 @@ rules: Anything people commonly take to a repairer or pay a tradie or technician
 2 Solar panels | Solar | Solar system | Inverter
 2 Toy | Toys | Doll | Dolls | Teddy bear | Teddy | Teddies | Doll's hospital | Dolls hospital
 2 Umbrella | Umbrellas | Pram | Stroller | Car seat
-2 Skateboard | Scooter wheels | Surfboard | Surfboard ding | Ding repair | Skis | Snowboard
+2 Skateboard
+2 Scooter wheels
+2 Surfboard | Surfboard ding | Ding repair
+2 Skis
+2 Snowboard
 2 Tennis racquet | Racquet | Restringing | Golf clubs | Cricket bat | Fishing rod | Reel
 2 Books | Book | Book binding | Bookbinding | Rebinding
 2 Painting | Paintings | Artwork | Picture frame | Frame | Photo restoration | Old photos
@@ -61,7 +72,9 @@ rules: Anything people commonly take to a repairer or pay a tradie or technician
 3 Hearing aid | Hearing aids | Wheelchair | Mobility scooter | Walking frame
 3 Chimney | Fireplace | Wood heater | Flue
 3 Deck | Decking | Pergola | Verandah | Veranda | Balcony | Stairs | Steps | Handrail
-3 Driveway | Concrete | Paving | Pavers | Retaining wall
+3 Driveway | Concrete
+3 Paving | Pavers
+3 Retaining wall
 3 Water tank | Rainwater tank | Septic tank | Pump | Water pump
 3 Garage | Shed | Carport | Cubby house
 3 Tent | Tents | Swag | Camping gear | Sleeping bag | Air mattress
@@ -81,7 +94,11 @@ rules: Anything people commonly take to a repairer or pay a tradie or technician
 3 Mailbox | Letterbox | Letter box
 3 Irrigation | Sprinkler | Sprinklers | Reticulation | Garden hose | Hose
 3 Security system | Alarm | Security camera | Intercom | Doorbell | Smoke alarm
-3 NBN | Internet | Modem | Router | Wifi | Phone line | Antenna | TV antenna | Satellite dish
+3 NBN | Internet
+3 Modem | Router | Wifi
+3 Phone line
+3 TV antenna | Antenna
+3 Satellite dish
 3 Phone case | Charger | Cable | Charging cable
 3 Horse shoes | Horseshoe | Farrier
 3 Piano keys | Piano strings | Organ | Accordion | Harp

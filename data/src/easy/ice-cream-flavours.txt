@@ -18,7 +18,8 @@ pool: fruits, nuts
 2 Banana | Bananna | Banana split | Banana caramel | Chunky Monkey
 2 Cookie dough | Choc chip cookie dough | Chocolate chip cookie dough | Cookie doh
 2 Lemon | Lemon sorbet | Lemon gelato | Limone | Lemon lime | Lemon meringue | Lemon curd | Lemon cheesecake | Sicilian lemon
-2 Hokey pokey | Hokey-pokey | Honeycomb | Honey comb | Crunchie | Violet Crumble | Golden Gaytime | Gaytime | Cinder toffee
+2 Hokey pokey | Hokey-pokey | Honeycomb | Honey comb | Crunchie | Violet Crumble | Cinder toffee
+2 Golden Gaytime | Gaytime
 2 Coffee | Espresso | Mocha | Cappuccino | Caffe | Caffè | Coffee bean | Latte | Affogato | Kahlua | Vietnamese coffee | Coffee choc | Irish coffee
 2 Mango | Mango sorbet | Mango gelato | Weis bar | Mango and cream | Alphonso mango
 2 Rum and raisin | Rum & raisin | Rum raisin | Rum n raisin | Malaga
@@ -37,12 +38,14 @@ pool: fruits, nuts
 3 Lime | Lime sorbet | Key lime | Key lime pie | Lime and coconut | Lemon and lime
 3 Dark chocolate | Dark choc | Cioccolato fondente | Fondente | Bitter chocolate | 70% chocolate | Chocolate sorbet
 3 White chocolate | White choc | Cioccolato bianco | Milkybar
-3 Blueberry | Blueberries | Blueberry cheesecake | Blue berry | Mixed berry | Berry | Mixed berries | Forest berries | Frutti di bosco | Wild berry | Triple berry | Berries | Summer berries | Blackberry | Blackcurrant | Cassis | Mulberry | Cranberry | Loganberry | Bramble
+3 Berry | Blueberry | Blueberries | Blueberry cheesecake | Blue berry | Mixed berry | Mixed berries | Forest berries | Frutti di bosco | Wild berry | Triple berry | Berries | Summer berries | Blackberry | Blackcurrant | Cassis | Mulberry | Cranberry | Loganberry | Bramble
 3 Watermelon | Melon | Rockmelon | Cantaloupe | Honeydew
 3 Pineapple | Pineapple sorbet | Ananas | Pine lime | Pine-lime | Splice
 3 Cheesecake | Strawberry cheesecake | New York cheesecake | Baked cheesecake
 3 Green tea | Matcha | Macha | Matcha green tea | Hojicha
-3 Fudge | Fudge swirl | Hot fudge | Fudge brownie | Brownie | Chocolate brownie | Fudge ripple | Choc ripple | Chocolate ripple
+3 Fudge | Fudge swirl | Hot fudge | Fudge ripple
+3 Brownie | Chocolate brownie | Fudge brownie
+3 Choc ripple | Chocolate ripple
 3 Peach | Peaches and cream | Peach melba | Nectarine | Apricot | Pesca
 3 Maple | Maple walnut | Maple syrup | Maple pecan | Maple bacon | Walnut | Pecan | Butter pecan | Pecan pie | Pralines and cream | Praline | Pralines & cream | Almond | Toasted almond | Burnt almond | Mandorla | Amaretto | Amaretti | Marzipan | Cashew | Nut | Nuts | Brazil nut | Chestnut | Marron glacé | Pine nut | Pinoli | Burnt fig honeycomb and caramelised walnut
 4+ Fior di latte | Fiordilatte | Milk | Sweet cream | Clotted cream | Panna | Crema | Custard | Egg custard | Zabaglione | Zabaione | Malt | Malted milk | Malteser | Maltesers | Milo | Ovaltine | Horlicks | Condensed milk | Dulce de leche | Cajeta | Caramelised milk | Buttermilk | Yoghurt | Yogurt | Frozen yoghurt | Greek yoghurt | Honey | Honey and yoghurt | Milk and honey | Leatherwood honey | Manuka honey

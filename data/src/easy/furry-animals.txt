@@ -28,7 +28,10 @@ rules: Any animal with fur or a furry coat, wild or tame, from cats and dogs to 
 2 Kangaroo | Kangaroos | Wallaby | Wallabies | Joey | Quokka | Quokkas | Pademelon
 2 Sugar glider | Sugar gliders | Glider
 2 Chinchilla | Chinchillas | Gerbil | Gerbils | Degu
-2 Ferret | Ferrets | Stoat | Weasel | Mink | Ermine | Polecat
+2 Ferret | Ferrets | Polecat
+2 Stoat | Ermine
+2 Weasel
+2 Mink
 2 Otter | Otters | Sea otter | River otter
 2 Beaver | Beavers
 2 Seal | Seals | Fur seal | Sea lion | Seal pup
@@ -51,7 +54,10 @@ rules: Any animal with fur or a furry coat, wild or tame, from cats and dogs to 
 2 Hyena | Hyenas
 2 Bumblebee | Bumble bee | Bee | Bees | Fuzzy bee
 2 Caterpillar | Woolly bear | Hairy caterpillar | Fuzzy caterpillar
-2 Lemming | Lemmings | Vole | Voles | Shrew | Shrews | Dormouse
+2 Lemming | Lemmings
+2 Vole | Voles
+2 Shrew | Shrews
+2 Dormouse
 2 Prairie dog | Prairie dogs | Marmot | Groundhog | Woodchuck
 2 Mammoth | Woolly mammoth | Woolly rhino | Woolly rhinoceros
 3 Pika | Pikas
@@ -64,15 +70,28 @@ rules: Any animal with fur or a furry coat, wild or tame, from cats and dogs to 
 3 Takin
 3 Saiga | Saiga antelope
 3 Snub-nosed monkey | Golden snub-nosed monkey | Japanese macaque | Snow monkey
-3 Slow loris | Loris | Bushbaby | Bush baby | Galago | Aye-aye | Tarsier
+3 Slow loris | Loris | Bush baby
+3 Bushbaby | Galago
+3 Aye-aye
+3 Tarsier
 3 Colugo | Flying lemur
 3 Numbat | Numbats
-3 Antechinus | Dunnart | Pygmy possum | Feathertail glider | Greater glider
+3 Antechinus
+3 Dunnart
+3 Pygmy possum
+3 Feathertail glider
+3 Greater glider
 3 Hairy-nosed wombat | Northern hairy-nosed wombat
 3 Cuscus | Tree kangaroo
 3 Aardwolf
-3 Serval | Caracal | Margay | Sand cat
-3 Maned wolf | Red wolf | Dhole | African wild dog | Painted dog
+3 Serval
+3 Caracal
+3 Margay
+3 Sand cat
+3 Maned wolf
+3 Red wolf
+3 Dhole
+3 African wild dog | Painted dog
 3 Spectacled bear | Sun bear | Sloth bear | Moon bear | Kodiak bear
 3 Ringtail lemur | Ring-tailed lemur | Sifaka
 3 Angora rabbit

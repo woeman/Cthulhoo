@@ -6,7 +6,7 @@ Rules: Any animal, person, place or thing you could see on a day at the zoo, by 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (90 answers)
+## Accepted now (101 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -80,15 +80,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Poo — Animal poo | Dung | Zoo poo | Smell
 - Rock — Rocks | Log | Logs | Climbing frame | Ropes | Tyre swing
 
-### Tier 3: known to fans (25)
+### Tier 3: known to fans (36)
 
-- Aardvark — Anteater | Armadillo | Sloth | Pangolin
+- Aardvark
+- Anteater
+- Armadillo
+- Sloth
+- Pangolin
 - Tapir — Tapirs
 - Warthog — Wild pig | Babirusa
 - Gibbon — Siamang | Spider monkey | Capuchin | Marmoset | Tamarin | Mandrill
 - Lemur island — Monkey island | Island
-- Fennec fox — Red fox | Arctic fox
-- Hornbill — Toucan | Pelican | Stork | Crane | Vulture
+- Fennec fox
+- Red fox
+- Arctic fox
+- Hornbill
+- Toucan
+- Pelican
+- Stork
+- Crane
+- Vulture
 - Kookaburra — Cockatiel | Galah | Budgie | Finch
 - Sea turtle — Green turtle
 - Alligator snapping turtle — Snapping turtle

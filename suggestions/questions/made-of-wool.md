@@ -6,7 +6,7 @@ Rules: Any clothing, item or material often made from wool, from sheep or from g
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (54 answers)
+## Accepted now (58 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,17 +23,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coat — Coats | Overcoat | Duffel coat | Duffle coat | Peacoat | Trench coat
 - Suit — Suits | Wool suit | Blazer
 
-### Tier 2: common (31)
+### Tier 2: common (35)
 
 - Ugg boots — Uggs | Ugg | Ug boots | Sheepskin boots
-- Doona — Quilt | Duvet | Wool quilt | Underlay | Mattress topper
+- Doona — Quilt | Duvet | Wool quilt
+- Underlay — Mattress topper
 - Felt — Felt hat | Fedora | Akubra
 - Yarn — Knitting yarn | Wool ball | Ball of wool | Knitting | Crochet
 - Tartan — Kilt | Kilts | Plaid
 - Tweed — Tweed jacket | Harris Tweed
 - Cashmere — Cashmere jumper
 - Merino — Merino wool | Merino top | Thermal | Thermals | Base layer
-- Poncho — Shawl | Cape | Wrap | Pashmina
+- Poncho
+- Shawl — Wrap | Pashmina
+- Cape
 - Balaclava — Ski mask
 - Leg warmers — Arm warmers
 - Earmuffs
@@ -44,7 +47,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - School jumper — School uniform
 - Toy — Teddy | Teddy bear | Knitted toy | Soft toy
 - Tea cosy — Tea cozy | Egg cosy
-- Tapestry — Wall hanging | Embroidery | Cross-stitch
+- Tapestry — Wall hanging
+- Embroidery — Cross-stitch
 - Pompom — Pompoms
 - Insulation — Wool insulation | Roof insulation
 - Tennis ball felt — Tennis ball | Pool table felt | Billiard cloth

@@ -6,7 +6,7 @@ Rules: Any container or thing people commonly fill with water, air, food or anyt
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (75 answers)
+## Accepted now (86 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pool — Swimming pool | Paddling pool | Wading pool | Kiddie pool
 - Jar — Jars | Glass jar | Cookie jar | Biscuit jar | Lolly jar | Jam jar
 
-### Tier 2: common (54)
+### Tier 2: common (61)
 
 - Kettle — Kettles | Electric kettle
 - Jug — Jugs | Water jug | Pitcher | Milk jug
@@ -52,7 +52,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pillow — Pillows | Cushion | Cushions | Doona | Duvet | Beanbag | Teddy bear | Stuffed toy
 - Pie — Pies | Pie crust | Tart | Tarts | Pastry case | Taco | Tacos | Sandwich | Wrap | Burrito
 - Doughnut — Donut | Cupcake | Eclair | Cream puff | Croissant
-- Piñata — Christmas stocking | Stocking | Party bag | Lolly bag | Showbag
+- Piñata
+- Christmas stocking — Stocking
+- Party bag — Lolly bag
+- Showbag
 - Syringe — Needle | Medicine cup | Medicine syringe
 - Bird feeder — Pet bowl | Dog bowl | Cat bowl | Water bowl | Food bowl
 - Fish tank — Aquarium | Pond
@@ -75,16 +78,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thermos — Flask | Keep cup
 - Ice cream cone — Cone | Waffle cone
 - Sausage — Sausage skin | Sausage casing
-- Capsicum — Stuffed capsicum | Mushroom | Stuffed mushroom | Zucchini | Tomato | Avocado
+- Capsicum — Stuffed capsicum
+- Mushroom — Stuffed mushroom
+- Zucchini
+- Tomato
+- Avocado
 - Turkey — Chicken | Stuffing | Roast chicken
 - Envelope — Envelopes | Parcel | Mailbox | Letterbox
 - Pencil case — Pencil cases
 - Sock — Socks
 
-### Tier 3: known to fans (9)
+### Tier 3: known to fans (13)
 
 - Hourglass — Egg timer
-- Petri dish — Beaker | Test tube | Measuring cylinder | Measuring cup | Measuring jug
+- Petri dish
+- Beaker
+- Test tube
+- Measuring cylinder
+- Measuring jug — Measuring cup
 - Inkwell
 - Hopper — Silo | Grain silo
 - Trough — Water trough | Horse trough

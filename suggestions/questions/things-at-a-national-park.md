@@ -6,7 +6,7 @@ Rules: Anything you could see, find, use or do in a national park, from plants a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (75 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -61,7 +61,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mud — Puddles | Dirt
 - Wind — Rain | Fog | Mist | Snow
 
-### Tier 3: known to fans (29)
+### Tier 3: known to fans (42)
 
 - Lyrebird call — Bird calls | Birdsong | Frog calls | Cicadas
 - Glow worms — Glowworm cave
@@ -69,7 +69,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Owl — Owls | Tawny frogmouth | Powerful owl
 - Eagle — Wedge-tailed eagle | Sea eagle | Hawk | Falcon
 - Black cockatoo — Gang-gang | Rosella | King parrot | Fairy-wren | Wren | Robin
-- Quoll — Bandicoot | Bilby | Sugar glider | Glider | Potoroo | Pademelon
+- Quoll
+- Bandicoot
+- Bilby
+- Sugar glider — Glider
+- Potoroo
+- Pademelon
 - Seals — Whales | Whale watching | Dolphins | Penguins
 - Crocodile — Crocodiles | Croc warning sign | Croc sign
 - Leech — Tick | Ticks | March fly | Sandflies | Flies
@@ -91,7 +96,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Footprints — Animal tracks | Scats | Poo
 - Feathers — Feather | Bones | Shed snake skin | Snake skin
 - Nest — Nests | Burrow | Burrows | Hollow | Tree hollow
-- Uluru — Kakadu | Blue Mountains | Grampians | Royal National Park | Cradle Mountain | Daintree | Yellowstone | Yosemite
+- Uluru
+- Kakadu
+- Blue Mountains
+- Grampians
+- Royal National Park
+- Cradle Mountain
+- Daintree
+- Yellowstone
+- Yosemite
 
 ### Tier 6: rare jackpots (1)
 

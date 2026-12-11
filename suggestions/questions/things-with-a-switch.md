@@ -6,7 +6,7 @@ Rules: Anything you turn on or off with a switch, button or toggle, around the h
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (62 answers)
+## Accepted now (68 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Heater — Heaters | Fan heater | Oil heater | Heeter | Space heater
 - Air conditioner — Air con | AC | Air conditioning | Split system | Aircondition
 
-### Tier 2: common (45)
+### Tier 2: common (51)
 
 - Microwave — Microwaves | Microwave oven | Microwav
 - Oven — Stove | Cooktop | Ovens | Oven light
@@ -36,7 +36,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blender — Blenders | Food processor | Mixer | Stick blender | Juicer | Thermomix
 - Iron — Clothes iron | Steam iron | Irons
 - Electric toothbrush — Electric toothbrushes | Sonic toothbrush
-- Shaver — Electric shaver | Razor | Electric razor | Clippers | Hair clippers | Trimmer | Beard trimmer
+- Shaver — Electric shaver | Razor | Electric razor
+- Clippers — Hair clippers | Trimmer | Beard trimmer
 - Radio — Radios | Clock radio | Stereo | Speaker | Speakers | Bluetooth speaker
 - Game console — Console | Xbox | PlayStation | PS5 | Nintendo Switch | Switch | Wii
 - Printer — Printers | Photocopier | Copier | Scanner | Printor
@@ -50,7 +51,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Night light — Lava lamp | Salt lamp | Fish tank | Aquarium | Fish tank filter
 - Electric blanket — Electric blankets | Heat pad | Heated throw
 - Coffee machine — Coffee maker | Espresso machine | Nespresso
-- Rice cooker — Slow cooker | Air fryer | Sandwich press | Waffle maker | Deep fryer | Frypan
+- Rice cooker — Airfryer
+- Slow cooker
+- Sandwich press
+- Waffle maker
+- Deep fryer
+- Frypan
 - Power tools — Drill | Electric drill | Saw | Circular saw | Jigsaw | Angle grinder | Sander | Leaf blower | Lawn mower | Whipper snipper | Hedge trimmer
 - Smoke alarm — Smoke detector | Alarm | Burglar alarm | Alarm system
 - Exhaust fan — Bathroom fan | Rangehood | Extractor fan

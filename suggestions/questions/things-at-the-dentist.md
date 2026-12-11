@@ -6,7 +6,7 @@ Rules: Any tool, person, treatment, object or thing you do at a dental visit, by
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (73 answers)
+## Accepted now (76 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - X-ray — X-rays | Dental x-ray
 - Check-up — Clean | Cleaning | Teeth cleaning | Scale and clean
 
-### Tier 2: common (46)
+### Tier 2: common (47)
 
 - Braces — Brace | Brases
 - Retainer — Retainers | Plate | Invisalign | Aligners
@@ -60,7 +60,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dental nurse — Nurse | Assistant | Dental assistant
 - Hygienist — Dental hygienist | Oral health therapist
 - Orthodontist — Ortho
-- Sticker — Stickers | Prize | Lollipop
+- Sticker — Stickers | Prize
+- Lollipop
 - Appointment — Booking | Reminder card
 - Bill — Payment | Health fund | Medicare
 - Tongue — Lips | Mouth | Cheek
@@ -73,13 +74,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bad breath — Halitosis
 - Sugar — Lollies | Sweets | Candy | Soft drink
 
-### Tier 3: known to fans (15)
+### Tier 3: known to fans (17)
 
 - Polish — Polishing | Prophy paste | Gritty paste
 - Bite block — Bite wing
 - Impression — Mould | Mold | Goo
 - Amalgam — Composite | White filling | Silver filling
-- Enamel — Dentine | Dentin | Pulp | Nerve
+- Enamel
+- Dentine — Dentin
+- Pulp — Nerve
 - Abscess — Swelling
 - Chipped tooth — Broken tooth | Cracked tooth
 - Overbite — Underbite | Crooked teeth

@@ -6,7 +6,7 @@ Rules: Any regular school event, day or occasion in a school year, by its everyd
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (77 answers)
+## Accepted now (83 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Graduation — Year 6 graduation | Year 12 graduation | Grad | Graduation ceremony
 - Exams — Exam week | Exam | Tests | Final exams | Mid-year exams | HSC | VCE | Year 12 exams
 
-### Tier 2: common (46)
+### Tier 2: common (52)
 
 - School fete — Fete | Fair | School fair | Spring fair
 - Cross country — Cross country run | Cross country carnival | X-country
@@ -37,7 +37,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - NAPLAN — National tests | SATs | Standardised tests
 - Harmony Day — Harmony week
 - Anzac Day service — Anzac Day assembly | Remembrance Day | Anzac service | Remembrance Day service
-- Mufti day — Free dress day | Casual clothes day | Dress-up day | Pyjama day | Crazy hair day | Odd socks day | Crazy sock day
+- Mufti day — Free dress day | Casual clothes day
+- Dress-up day
+- Pyjama day
+- Crazy hair day
+- Odd socks day — Crazy sock day
 - Science fair — Science week | Science expo
 - Talent quest — Talent show | School talent show
 - Fun run — Colour run | Walkathon | Readathon
@@ -64,7 +68,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pupil free day — Staff development day | Curriculum day | Professional development day | PD day | Student free day | Teacher only day | Inset day
 - Report day — Reports | Report cards
 - Fire drill — Lockdown drill | Evacuation drill | Emergency drill | Drill
-- Immunisations — Vaccinations | School vaccinations | Needles day | Dental van | Hearing test
+- Immunisations — Vaccinations | School vaccinations | Needles day
+- Dental van
+- Hearing test
 - Year book
 - Sports trials — Tryouts | Trials
 - Chess club — Clubs day | Club day

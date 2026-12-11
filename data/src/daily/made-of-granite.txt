@@ -16,7 +16,8 @@ rules: Any object, building, monument or natural rock formation made mostly of g
 2 Half Dome | El Capitan | Yosemite | Yosemite Valley
 2 Sugarloaf Mountain | Sugarloaf | Pão de Açúcar | Sugar Loaf
 2 Wilsons Promontory | Wilson's Prom | The Prom | Squeaky Beach
-2 Wineglass Bay | Freycinet | The Hazards | Bay of Fires
+2 Wineglass Bay | Freycinet | The Hazards
+2 Bay of Fires
 2 Remarkable Rocks | Kangaroo Island rocks
 2 Devils Marbles | Karlu Karlu | Devil's Marbles
 2 Granite Island | Victor Harbor
@@ -37,7 +38,10 @@ rules: Any object, building, monument or natural rock formation made mostly of g
 2 Steps | Stairs | Staircase | Front steps
 2 Sink | Kitchen sink | Granite sink | Basin
 2 Fountain | Fountains | Water feature | Birdbath
-2 Bollards | Bollard | Sea wall | Seawall | Breakwater | Rock wall | Groyne
+2 Bollards | Bollard | Seawall
+2 Sea wall | Rock wall
+2 Breakwater
+2 Groyne
 2 Bank | Banks | Bank building | Courthouse | Office tower | Office building
 2 Sculpture | Sculptures | Garden sculpture | Stone lantern | Japanese lantern
 2~ Great Pyramid | Pyramids | King's Chamber | Kings Chamber :: Mostly limestone, but its King's Chamber is lined with huge red granite blocks.

@@ -32,7 +32,8 @@ rules: Any person, job, piece of gear or thing you would see where a film or TV 
 2 Steadicam | Gimbal | Handheld rig
 2 Reflector | Bounce board | Diffuser | Silks | Flags
 2 Cables | Wires | Power cords | Extension leads | Generator | Generators
-2 Headphones | Headsets | Walkie-talkie | Walkie talkie | Walkies | Radio
+2 Headphones | Headsets | Walkie talkie
+2 Walkie-talkie | Walkies | Radio
 2 Hair stylist | Hairdresser | Hair and makeup | Wigs | Wig
 2 Fake snow | Rain machine | Wind machine | Smoke machine | Fog machine | Dry ice
 2 Special effects | SFX | Visual effects | VFX | CGI | Pyrotechnics | Explosions
@@ -52,10 +53,15 @@ rules: Any person, job, piece of gear or thing you would see where a film or TV 
 2 Security | Security guard | Fans | Paparazzi | Photographers
 2 Studio | Sound stage | Soundstage | Backlot | Lot
 2 Location | On location | Location scout | Location manager
-2 Stunt mat | Crash mat | Airbag | Safety harness | Harness | Wires for flying
+2 Stunt mat | Crash mat
+2 Airbag
+2 Harness | Safety harness | Wires for flying
 2 Animatronics | Puppets | Puppeteer | Animatronic
-2 Prosthetics | Masks | Mask | Fake nose | Latex
-2 Sandbags | Sandbag | C-stand | C stands | Apple box | Apple boxes
+2 Prosthetics | Fake nose | Latex
+2 Masks | Mask
+2 Sandbags | Sandbag
+2 C-stand | C stands
+2 Apple box | Apple boxes
 2 Film reel | Reel | Memory cards | Hard drives | Film stock
 2 Editor | Film editor | Editing
 2 Folding chairs | Chairs

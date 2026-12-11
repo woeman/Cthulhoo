@@ -6,7 +6,7 @@ Rules: Any event, person, invention, fashion, toy, game, show, film, band or tre
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (167 answers)
+## Accepted now (179 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -157,7 +157,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - John Howard
 - Mars Pathfinder — Sojourner | Pathfinder
 
-### Tier 3: known to fans (24)
+### Tier 3: known to fans (36)
 
 - Mir space station — Mir | Mir crash
 - Netscape Navigator — Internet Explorer | Browser wars
@@ -170,7 +170,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Where's Wally — Magic Eye | Magic Eye posters | Stereograms
 - Tickle Me Elmo craze — Teletubbies | Tinky Winky | Po | Bananas in Pyjamas | Bananas in Pajamas | Johnson and Friends
 - Hypercolor — Hypercolour | Global Hypercolor | Colour-changing T-shirt
-- Lego Technic — Lego Bionicle | Bionicle | Micro Machines | Hot Wheels
+- Lego Technic
+- Lego Bionicle — Bionicle
+- Micro Machines
+- Hot Wheels
 - Space Shuttle — Discovery | Atlantis | Endeavour | Columbia
 - Republic referendum — 1999 referendum | Republic vote
 - Mabo — Mabo decision | Native title
@@ -180,8 +183,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blockbuster video — Blockbuster | Video Ezy | Video rental
 - Swatch Beat — Baby-G | G-Shock | Casio G-Shock
 - TGIF — Full House | Family Matters | Steve Urkel | Urkel | Home Improvement
-- Daria — Beavis and Butt-Head | South Park | King of the Hill | Animaniacs | Pinky and the Brain | Captain Planet | Arthur
-- Sega Saturn — Sega Dreamcast | Dreamcast | Virtual Boy | Atari Jaguar
+- Daria
+- Beavis and Butt-Head
+- South Park
+- King of the Hill
+- Animaniacs — Pinky and the Brain
+- Captain Planet
+- Arthur
+- Sega Saturn
+- Sega Dreamcast — Dreamcast
+- Virtual Boy
+- Atari Jaguar
 - Nintendo Virtual Boy — Game Gear | Sega Game Gear
 
 ### Tier 6: rare jackpots (2)

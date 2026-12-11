@@ -57,10 +57,10 @@
    "tier": 1
   },
   {
-   "answer": "Flounder",
+   "answer": "Flatfish",
    "aliases": [
+    "Flounder",
     "Flounders",
-    "Flatfish",
     "Plaice",
     "Sole",
     "Founder fish"
@@ -120,11 +120,19 @@
    "aliases": [
     "Stoats",
     "Ermine",
-    "Short-tailed weasel",
-    "Least weasel",
-    "Weasel",
-    "Long-tailed weasel"
+    "Short-tailed weasel"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Weasel",
+   "aliases": [
+    "Least weasel"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Long-tailed weasel",
    "tier": 2
   },
   {

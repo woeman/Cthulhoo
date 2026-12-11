@@ -6,14 +6,16 @@ Rules: Anything that commonly does up with a zip or zipper, by its everyday name
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (61 answers)
+## Accepted now (63 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (12)
+### Tier 1: what most people say (14)
 
 - Jacket — Jackets | Coat | Coats | Rain jacket | Raincoat | Puffer jacket | Puffer | Windcheater | Jakket
-- Hoodie — Hoodies | Hoody | Zip hoodie | Zip-up hoodie | Jumper | Zip-up jumper | Trackie top | Tracksuit top
+- Hoodie — Hoodies | Hoody | Zip hoodie | Zip-up hoodie
+- Jumper — Zip-up jumper
+- Trackie top — Tracksuit top
 - Bag — Bags | Backpack | Schoolbag | Handbag | Purse | Gym bag | Duffel bag | Sports bag | Bakpack
 - Pencil case — Pencil cases | Pensil case
 - Suitcase — Suitcases | Luggage | Carry-on | Sootcase

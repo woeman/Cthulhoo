@@ -6,7 +6,7 @@ Rules: Anything that can be locked with a key, a code or a setting, like a door,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (87 answers)
+## Accepted now (92 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Display cabinet — Glass cabinet | Trophy cabinet
 - Cash register — Till
 
-### Tier 3: known to fans (37)
+### Tier 3: known to fans (42)
 
 - Seatbelt — Child lock | Child safety lock
 - Pram — Stroller | Pram brake | Pram wheels
@@ -79,14 +79,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wrestling hold — Headlock | Arm lock | Leg lock | Wristlock
 - Car seat — ISOFIX
 - Differential — Diff lock | Diff | 4WD | Four-wheel drive | Hubs | Locking hubs
-- Thermostat — Air conditioner | Aircon | Remote
+- Thermostat
+- Air conditioner — Aircon
+- Remote
 - TV — Television | Parental lock | Parental controls
 - Game console — PlayStation | Xbox | Nintendo Switch | Switch
 - SIM card — SIM | Sim lock
 - Target — Missile lock | Lock on | Lock onto
 - Turnstile
 - Bike rack — Roof rack | Ski rack | Kayak | Surfboard rack
-- Trailer — Caravan | Campervan | Motorhome | Horse float
+- Trailer
+- Caravan
+- Campervan — Motorhome
+- Horse float
 - Boat — Dinghy | Outboard | Outboard motor
 - Shipping container — Container
 - Bin — Wheelie bin | Bin lid

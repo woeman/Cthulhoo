@@ -452,9 +452,12 @@
    "answer": "South African Large Telescope",
    "aliases": [
     "SALT",
-    "MeerKAT",
     "Southern African Large Telescope"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "MeerKAT",
    "tier": 3
   },
   {

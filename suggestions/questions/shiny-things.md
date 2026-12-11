@@ -6,7 +6,7 @@ Rules: Anything shiny, glossy, sparkly or gleaming, as people usually picture it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (118 answers)
+## Accepted now (136 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Crown — Crowns | Tiara | Tiaras | Kings crown | Queen's crown
 - Star — Stars | Twinkle | Twinkling stars | Shooting star
 
-### Tier 2: common (48)
+### Tier 2: common (66)
 
 - Ring — Rings | Wedding ring | Necklace | Necklaces | Bracelet | Bracelets | Earrings | Earring | Chain | Locket | Brooch | Watch | Watches
 - Treasure — Treasure chest | Pirate treasure | Pirate gold | Doubloons | Gold doubloons
@@ -38,14 +38,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sun — Moon | Full moon | Sunshine | Light | Lights | Torch | Lamp | Lightbulb | Disco ball | Mirror ball | Glitter ball
 - Bubble — Bubbles | Soap bubble | Soap bubbles
 - Balloon — Balloons | Foil balloon | Foil balloons | Helium balloon | Party balloon
-- Christmas decorations — Party decorations | Streamers | Confetti | Party hat | Party popper
+- Christmas decorations
+- Party decorations — Streamers
+- Confetti
+- Party hat
+- Party popper
 - Shiny shoes — Shoes | Patent leather | Patent leather shoes | School shoes | Tap shoes | Dancing shoes | Ruby slippers | Glass slipper
 - Lip gloss — Nail polish | Nail varnish | Shiny nails | Glitter nails | Lipstick | Highlighter makeup | Hair gel | Shiny hair
 - Robot — Robots | Tin Man | Knight's armour | Armour | Armor | Sword | Swords | Shield | Helmet | Knight
 - Rocket — Rockets | Spaceship | Space suit | Astronaut helmet | Visor | Satellite | Space shuttle | Silver rocket
 - Phone — Phones | Phone screen | Screen | TV screen | iPad | Tablet | Laptop | CD | CDs | DVD | DVDs | Disc
 - Pokemon card — Shiny Pokemon | Holographic card | Holo card | Shiny card | Trading card | Shiny sticker | Holographic sticker | Sticker
-- Magpie — Magpies | Crow | Raven | Bowerbird | Satin bowerbird | Starling | Starlings | Peacock | Peacocks | Hummingbird | Kingfisher
+- Magpie — Magpies
+- Crow
+- Raven
+- Bowerbird — Satin bowerbird
+- Starling — Starlings
+- Peacock — Peacocks
+- Hummingbird
+- Kingfisher
 - Beetle — Beetles | Christmas beetle | Jewel beetle | Scarab | Scarab beetle | Ladybird | Ladybug | Dragonfly | Dragonflies | Fly | Blowfly | Butterfly | Butterflies | Blue butterfly
 - Fish — Fish scales | Scales | Goldfish | Silver fish | Mackerel | Sardine | Salmon | Herring | Dolphin | Seal | Wet seal | Orca | Shark
 - Snake — Snakes | Snake skin | Lizard | Gecko
@@ -59,7 +70,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wand — Magic wand | Fairy wand | Fairy wings | Fairy | Tiara wand | Unicorn horn | Unicorn
 - Sparkler — Sparklers | Fireworks | Glow stick | Glowsticks | Lava lamp | Neon sign | Neon lights
 - Car keys — Key | Keys | Padlock | Lock | Zip | Zipper | Buckle | Belt buckle | Buttons | Studs | Badge | Badges | Pin | Safety pin | Paper clip
-- Saucepan lid — Frying pan | Wok | Bin lid | Trophy cabinet | Dog bowl | Can | Cans | Soft drink can | Tin can | Baking tray
+- Saucepan lid
+- Frying pan
+- Wok
+- Bin lid
+- Trophy cabinet
+- Dog bowl
+- Can — Cans | Soft drink can | Tin can
+- Baking tray
 - Elsa's dress — Elsa
 - Cinderella — Cinderella's dress
 - Princess dress — Ballgown

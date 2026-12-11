@@ -24,7 +24,7 @@ rules: Any plant grown as a farm crop for food, fibre, fuel or trade.
 2 Grapes | Grapevines | Vines | Wine grapes
 2 Apples | Apple | Apple trees
 2 Bananas | Banana | Plantains
-2 Oranges | Citrus | Lemons | Limes | Mandarins | Grapefruit | Citrus fruit
+2 Citrus | Oranges | Lemons | Limes | Mandarins | Grapefruit | Citrus fruit
 2 Carrots | Carrot | Carrotts
 2 Onions | Onion | Shallots | Spring onions | Leeks
 2 Peanuts | Groundnuts | Monkey nuts
@@ -36,7 +36,7 @@ rules: Any plant grown as a farm crop for food, fibre, fuel or trade.
 2 Avocados | Avocado
 2 Almonds | Macadamias | Nuts | Walnuts | Pecans | Pistachios | Hazelnuts | Cashews | Chestnuts
 2 Olives | Olive | Olive trees
-2 Chickpeas | Lentils | Peas | Beans | Pulses | Lupins | Field peas | Faba beans | Fava beans | Broad beans | Mung beans | Kidney beans | Navy beans | Green beans | Snow peas | Sugar snap peas | Split peas | Grass pea | Urad | Black gram | Horse gram | Moth bean | Tepary bean | Lablab | Bambara groundnut
+2 Pulses | Chickpeas | Lentils | Peas | Beans | Lupins | Field peas | Faba beans | Fava beans | Broad beans | Mung beans | Kidney beans | Navy beans | Green beans | Snow peas | Sugar snap peas | Split peas | Grass pea | Urad | Black gram | Horse gram | Moth bean | Tepary bean | Lablab | Bambara groundnut
 2 Hay | Lucerne | Alfalfa | Pasture | Clover | Silage | Fodder | Ryegrass
 2 Hemp | Cannabis | Industrial hemp
 2 Flax | Linseed | Flaxseed

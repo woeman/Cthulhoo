@@ -20,13 +20,24 @@ rules: Any food with a smooth, creamy texture, from yoghurt and custard to mashe
 2 Risotto | Mushroom risotto
 2 Creamy pasta | Pasta bake | Creamy chicken pasta
 2 Soup | Cream of mushroom soup | Pumpkin soup | Potato and leek soup | Leek and potato soup | Chowder | Clam chowder | Bisque | Lobster bisque | Cream of chicken soup
-2 Brie | Camembert | Cream cheese | Philadelphia | Philly | Mascarpone | Ricotta | Burrata | Cottage cheese | Goat's cheese | Brie cheese
+2 Brie | Brie cheese
+2 Camembert
+2 Cream cheese | Philadelphia | Philly
+2 Mascarpone
+2 Ricotta
+2 Burrata
+2 Cottage cheese
+2 Goat's cheese
 2 Cheese sauce | White sauce | Bechamel | Béchamel | Mornay
 2 Hollandaise | Hollandaise sauce | Bearnaise | Béarnaise
 2 Mayonnaise | Mayo | Aioli | Aïoli | Garlic aioli
 2 Ranch dressing | Ranch | Caesar dressing | Thousand Island | Coleslaw | Slaw
 2 Hummus | Houmous | Hommus | Humus
-2 Tzatziki | Raita | Sour cream dip | French onion dip | Onion dip | Spinach dip
+2 Tzatziki
+2 Raita
+2 Sour cream dip
+2 French onion dip | Onion dip
+2 Spinach dip
 2 Panna cotta | Pannacotta
 2 Crème brûlée | Creme brulee | Crème caramel | Creme caramel | Flan
 2 Rice pudding | Creamed rice | Rice cream | Sago pudding
@@ -38,8 +49,13 @@ rules: Any food with a smooth, creamy texture, from yoghurt and custard to mashe
 2 Tahini | Almond butter | Cashew butter | Nut butter
 2 Porridge | Oats | Oatmeal | Bircher muesli | Overnight oats
 2 Polenta | Grits | Creamy polenta
-2 Korma | Chicken korma | Butter chicken | Tikka masala | Chicken tikka masala | Coconut curry
-2 Laksa | Green curry | Thai green curry | Massaman | Massaman curry
+2 Korma | Chicken korma
+2 Butter chicken
+2 Tikka masala | Chicken tikka masala
+2 Coconut curry
+2 Laksa
+2 Green curry | Thai green curry
+2 Massaman | Massaman curry
 2 Stroganoff | Beef stroganoff | Mushroom stroganoff
 2 Chicken pie | Chicken and mushroom pie | Pot pie
 2 Potato bake | Scalloped potatoes | Gratin | Dauphinoise | Potatoes gratin | Gratin dauphinois
@@ -48,25 +64,32 @@ rules: Any food with a smooth, creamy texture, from yoghurt and custard to mashe
 2 Tiramisu | Tiramisù
 2 Pudding | Chocolate pudding | Instant pudding | Pudding cup | Dessert cup
 2 Lemon curd | Passionfruit curd | Lemon butter
-2 Buttercream | Butter icing | Cream cheese frosting | Frosting | Icing
+2 Icing | Buttercream | Butter icing | Cream cheese frosting | Frosting
 2 Vanilla slice | Custard slice | Snot block | Eclair | Éclair | Cream puff | Profiteroles | Profiterole | Cannoli
 2 Cream bun | Kitchener bun | Berliner | Custard tart | Portuguese tart | Pastel de nata | Egg tart
 2 Key lime pie | Lemon meringue pie | Banoffee pie | Banoffee
-2 Fudge | Caramel | Dulce de leche | Condensed milk | Sweetened condensed milk
+2 Fudge
+2 Caramel
+2 Dulce de leche
+2 Condensed milk | Sweetened condensed milk
 2 Milk | Full cream milk | Coconut milk | Coconut cream | Evaporated milk
 2 Coconut yoghurt | Kefir | Frozen yoghurt | Froyo | Fro-yo
 2 Mango | Mangoes | Mango pulp | Mango lassi | Lassi
 2 Silken tofu | Tofu | Soy milk | Soy yoghurt
 2 Scrambled eggs | Scrambled egg | Soft scrambled eggs | Eggs Benedict | Omelette
-2 Deviled eggs | Devilled eggs | Egg salad | Egg mayo
+2 Deviled eggs | Devilled eggs
+2 Egg salad | Egg mayo
 2 Pâté | Pate | Chicken liver pâté | Parfait | Chicken liver parfait | Rillettes
-2 Taramasalata | Tarama | Baba ganoush | Baba ghanoush | Dip | Dips
+2 Dip | Taramasalata | Tarama | Baba ganoush | Baba ghanoush | Dips
 2 Pea soup | Split pea soup | Dal | Dhal | Daal | Lentil soup
 2 Refried beans | Bean dip
 2 Quiche | Quiche Lorraine
 2 Pumpkin pie | Sweet potato pie | Custard pie
 2 Mascarpone cream | Zabaglione | Sabayon
-2 Semifreddo | Parfait dessert | Knickerbocker glory | Sundae | Banana split
+2 Semifreddo | Parfait dessert
+2 Knickerbocker glory
+2 Sundae
+2 Banana split
 2 Cheese fondue | Fondue | Chocolate fondue
 3 Velouté | Veloute
 3 Blancmange
@@ -77,7 +100,11 @@ rules: Any food with a smooth, creamy texture, from yoghurt and custard to mashe
 3 Pots de crème | Pot de creme
 3 Crème pâtissière | Creme patissiere | Pastry cream
 3 Crème anglaise | Creme anglaise
-3 Labneh | Labne | Skyr | Quark | Fromage frais | Petit Suisse
+3 Labneh | Labne
+3 Skyr
+3 Quark
+3 Fromage frais
+3 Petit Suisse
 3 Stracciatella | Burrata cream
 3 Taleggio | Gorgonzola dolce | Dolcelatte | Saint Agur | Délice de Bourgogne
 3 Bone marrow | Marrow

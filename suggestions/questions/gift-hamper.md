@@ -6,7 +6,7 @@ Rules: Any food, drink or small treat commonly packed in a gift hamper or gift b
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (72 answers)
+## Accepted now (89 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,17 +23,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coffee — Coffee beans | Ground coffee
 - Fruit — Fresh fruit | Apples | Oranges | Grapes | Pears | Fruit basket
 
-### Tier 2: common (44)
+### Tier 2: common (61)
 
 - Christmas pudding — Plum pudding | Pudding | Xmas pudding
-- Christmas cake — Fruit cake | Panettone | Stollen | Pandoro
-- Fudge — Toffee | Nougat | Caramels | Peanut brittle | Brittle | Rocky road
+- Christmas cake — Fruit cake
+- Panettone
+- Stollen
+- Pandoro
+- Fudge
+- Toffee
+- Nougat
+- Caramels
+- Peanut brittle — Brittle
+- Rocky road
 - Candy canes — Candy cane | Lollies | Sweets | Jelly beans | Gummies
 - Chutney — Relish | Pickle | Tomato relish | Onion jam | Pickles | Pickled onions
 - Olives — Marinated olives | Olive tapenade | Tapenade
 - Olive oil — Extra virgin olive oil | Infused oil | Balsamic vinegar | Balsamic glaze | Vinegar
 - Honey — Honeycomb | Manuka honey
-- Salami — Prosciutto | Cured meats | Chorizo | Ham | Leg ham | Christmas ham
+- Cured meats — Salami | Prosciutto | Chorizo | Ham | Leg ham | Christmas ham
 - Pâté — Terrine | Rillettes
 - Dried fruit — Dates | Dried figs | Dried apricots | Glacé fruit | Candied fruit | Muscatels
 - Quince paste — Fig paste | Membrillo | Quince
@@ -59,15 +67,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Macarons — Macaroons | Amaretti
 - Turkish delight — Halva | Baklava | Lokum
 - Peanut butter — Spreads | Nutella | Lemon curd | Curd | Dulce de leche | Caramel sauce
-- Muesli — Granola | Porridge | Oats
-- Sardines — Anchovies | Tinned fish | Caviar | Roe
+- Muesli — Granola
+- Porridge — Oats
+- Sardines — Tinned fish
+- Anchovies
+- Caviar — Roe
 - Truffle oil — Truffle salt | Truffle
 - Dukkah — Dukka | Za'atar
 - Maple syrup — Syrup | Golden syrup
 - Cocktail mixers — Tonic water | Tonic
 - Mints — After Dinner Mints | After Eights | Peppermints
 - Licorice — Liquorice | Licorice allsorts
-- Toblerone — Lindt | Ferrero Rocher | Lindor | Quality Street | Roses | Celebrations | Cadbury
+- Toblerone
+- Lindt — Lindor
+- Ferrero Rocher
+- Quality Street
+- Roses
+- Celebrations
+- Cadbury
 - Tim Tams — Arnott's | Shortbread fingers | Walkers shortbread
 
 ### Tier 3: known to fans (17)

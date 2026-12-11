@@ -6,7 +6,7 @@ Rules: Any kind of keepsake or gift commonly sold to tourists, or a famous local
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (125 answers)
+## Accepted now (126 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -93,7 +93,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wristband — Festival wristband
 - Ticket stub — Ticket | Tickets | Programme | Program
 
-### Tier 3: known to fans (47)
+### Tier 3: known to fans (48)
 
 - Opal — Opals | Opal ring | Opal pendant
 - Pearl — Pearls | Pearl necklace
@@ -121,7 +121,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Worry dolls — Worry doll
 - Panama hat — Panama hats
 - Rum cake — Tim Tams | Vegemite | Haggis | Shortbread tin
-- Toblerone — Swiss chocolate | Swiss Army knife | Pocket knife | Swiss knife
+- Toblerone — Swiss chocolate
+- Swiss Army knife — Pocket knife | Swiss knife
 - Rubber duck — Rubber ducks
 - Paperweight
 - Pebble — Stone | Rock from the beach | Crystal | Crystals | Geode

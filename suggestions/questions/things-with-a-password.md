@@ -6,7 +6,7 @@ Rules: Any account, device, app, door, card or place you unlock with a password,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (85 answers)
+## Accepted now (100 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,13 +25,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Video game account — Gaming account | PlayStation | Xbox | Nintendo account | Steam | Fortnite | Roblox | Minecraft
 - Streaming account — Netflix | Disney+ | Stan | Spotify | YouTube | Binge
 
-### Tier 2: common (36)
+### Tier 2: common (45)
 
-- Combination lock — Padlock | Bike lock | Locker | School locker | Gym locker | Lockbox | Key safe
+- Combination lock — Padlock | Bike lock
+- Locker — School locker | Gym locker
+- Lockbox — Key safe
 - Front door — Keypad door | Smart lock | Door lock | Security door | Garage door | Gate
 - Alarm system — Burglar alarm | House alarm | Security system | Alarm
 - Online shopping account — Amazon | eBay | Shopping account
-- PayPal — Afterpay | Apple Pay | Google Pay | Digital wallet
+- Digital wallet — PayPal | Apple Pay | Google Pay
+- Afterpay
 - School account — School portal | School laptop | Student portal | Google Classroom | Compass | Mathletics
 - Work computer — Work login | Work email | Office computer | Intranet
 - Website — Websites | Online account | Account | Login
@@ -41,7 +44,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Smart TV — TV | Television | Set-top box
 - Smart watch — Apple Watch | Fitbit
 - Diary — Secret diary | Lock diary | Journal
-- Treehouse — Cubby house | Clubhouse | Secret club | Secret clubhouse | Fort
+- Treehouse
+- Cubby house
+- Clubhouse — Secret club | Secret clubhouse
+- Fort
 - Speakeasy — Secret door | Secret room | Secret passage
 - Building — Office building | Apartment building | Apartment lobby | Intercom | Lift | Elevator
 - Car — Keyless car | Car keypad | Car app
@@ -62,11 +68,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Laptop bag — Briefcase | Suitcase | Luggage lock | Travel lock | TSA lock
 - Gun safe — Gun cabinet | Medicine cabinet | Cash box | Cash register | Till
 - Wi-Fi hotspot — Hotspot | Mobile hotspot
-- Baby monitor — Security camera | CCTV | Doorbell camera | Smart doorbell | Smart home | Smart speaker | Alexa | Google Home
+- Baby monitor
+- Security camera — CCTV
+- Doorbell camera — Smart doorbell
+- Smart speaker — Alexa | Google Home | Smart home
 
-### Tier 3: known to fans (29)
+### Tier 3: known to fans (35)
 
-- Server — Servers | Database | Network | Company network | VPN
+- Server — Servers
+- Database
+- Network — Company network | VPN
 - Military base — Army base | Missile silo | Secure facility | Top secret room | Control room
 - Spaceship — Space station | Batcave | Secret lair | Secret base | Spy base
 - Escape room — Escape rooms | Puzzle box | Puzzle boxes
@@ -74,7 +85,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drone — Robot | Robot vacuum
 - Fridge — Smart fridge
 - Website admin — Admin panel | Router settings | Parental controls | Screen time
-- Encrypted file — Zip file | PDF | Locked document | Spreadsheet | Word document
+- Encrypted file — Locked document
+- Zip file
+- PDF
+- Spreadsheet
+- Word document
 - Hard drive — USB stick | USB drive | Flash drive | External hard drive
 - Group chat — Private group | Private forum | Members area
 - Online class — Zoom meeting | Webinar | Meeting room

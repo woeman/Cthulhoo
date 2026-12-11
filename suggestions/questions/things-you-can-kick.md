@@ -6,7 +6,7 @@ Rules: Anything you can kick, literally or as a saying, like a ball, a can, the 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (68 answers)
+## Accepted now (69 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Goal — Goals | Field goal | Penalty | Conversion
 - Habit — Bad habit
 
-### Tier 2: common (39)
+### Tier 2: common (40)
 
 - Punching bag — Kick bag | Bag | Heavy bag | Kick pad | Pads | Strike shield
 - Shin — Shins | Someone's shin
@@ -31,7 +31,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shoes — Shoes off | Kick off your shoes | Thongs | Sandals | Boots
 - Snow — Snowdrift
 - Mud — Puddle | Puddles
-- Hacky sack — Footbag | Shuttlecock | Jianzi
+- Hacky sack — Footbag
+- Shuttlecock — Jianzi
 - Box — Cardboard box | Boxes
 - Bin — Rubbish bin | Wheelie bin
 - Fence — Wall | Gate | Post

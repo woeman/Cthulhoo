@@ -19,11 +19,16 @@ rules: Any fixed object found on a public street or footpath, such as signs, bin
 2 Bubbler | Drinking fountain | Water fountain | Bottle refill station | Water tap | Drinking tap
 2 Phone box | Phone booth | Payphone | Telephone box | Telephone booth | Pay phone | Public phone
 2 Power pole | Telegraph pole | Electricity pole | Power lines | Wires
-2 Kerb | Curb | Gutter | Drain | Stormwater drain | Storm drain | Grate | Gutters
+2 Kerb | Curb
+2 Gutter | Gutters
+2 Drain | Stormwater drain | Storm drain | Grate
 2 Bollard | Bollards | Posts | Post
 2 Pedestrian button | Crossing button | Beg button | Walk button | Push button | Ped button
 2 Fence | Railing | Railings | Barrier | Guard rail | Handrail | Pedestrian fence
-2 Speed hump | Speed bump | Speed humps | Roundabout | Traffic island | Median strip | Chicane
+2 Speed hump | Speed bump | Speed humps
+2 Roundabout
+2 Traffic island | Median strip
+2 Chicane
 2 Manhole | Manhole cover | Drain cover | Access cover | Pit lid
 2 Map | Street map | Town map | Information board | Notice board | Noticeboard | Directory | Wayfinding sign
 2 Public toilet | Toilets | Toilet block | Public toilets | Dunny | Loo

@@ -6,7 +6,7 @@ Rules: Anything found in a bathroom: fittings, toiletries or bits and pieces, by
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (66 answers)
+## Accepted now (67 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mirror — Bathroom mirror | Mirrors
 - Shampoo — Conditioner | Shampoo and conditioner
 
-### Tier 2: common (48)
+### Tier 2: common (49)
 
 - Tap — Taps | Faucet
 - Plug — Plughole | Drain
@@ -39,7 +39,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toilet brush — Plunger | Toilet cleaner | Bleach | Cleaning spray | Sponge | Scrubbing brush
 - Scales — Bathroom scales | Weighing scales
 - Rubber duck — Rubber ducky | Bath toys | Duck
-- Moisturiser — Moisturizer | Lotion | Body lotion | Face cream | Hand cream | Sunscreen
+- Moisturiser — Moisturizer | Lotion | Body lotion | Face cream | Hand cream
+- Sunscreen
 - Makeup
 - Lipstick
 - Mascara

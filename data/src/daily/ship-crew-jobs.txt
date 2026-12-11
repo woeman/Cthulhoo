@@ -24,7 +24,8 @@ rules: Any job, rank or role held by crew on a ship, past or present, naval, mer
 2 Commander | Lieutenant commander
 2 Lieutenant | Leftenant | Lootenant | Lieutenent | Sub-lieutenant | Sublieutenant
 2 Midshipman | Middy | Midshipmen
-2 Able seaman | AB | Able-bodied seaman | Ordinary seaman | OS | Rating
+2 Able seaman | AB | Able-bodied seaman | Rating
+2 Ordinary seaman | OS
 2 Cabin boy | Ship's boy | Cabin girl
 2 Ship's doctor | Surgeon | Doctor | Medic | Ship's surgeon | Ship's nurse
 2 Radio operator | Radioman | Sparks | Wireless operator | Radio officer
@@ -59,7 +60,9 @@ rules: Any job, rank or role held by crew on a ship, past or present, naval, mer
 3 Sonar operator | Sonar technician | Sonarman
 3 Radar operator | Radar plotter
 3 Executive officer | XO | Second in command | Exec
-3 Chief petty officer | Petty officer | CPO | PO | Warrant officer
+3 Chief petty officer | CPO
+3 Petty officer | PO
+3 Warrant officer
 3 Ensign
 3 Leading seaman | Leading hand
 3 Second engineer | Third engineer | Fourth engineer | Junior engineer

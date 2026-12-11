@@ -592,13 +592,26 @@
   {
    "answer": "Swedish Empire",
    "aliases": [
-    "Sweden",
-    "Danish Empire",
-    "Denmark",
-    "Kalmar Union",
-    "North Sea Empire",
+    "Sweden"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Danish Empire",
+   "aliases": [
+    "Denmark"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "North Sea Empire",
+   "aliases": [
     "Cnut"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Kalmar Union",
    "tier": 2
   },
   {

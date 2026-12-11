@@ -6,7 +6,7 @@ Rules: Any subject or class taught at primary or high school in Australia or els
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (151 answers)
+## Accepted now (155 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,7 +19,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - PE — Physical education | Phys ed | Sport | Sports | PDHPE | HPE | Health and physical education | Gym | Gym class | Physical ed | Games | Swimming | Outdoor ed | Outdoor education | Sport and recreation | Fitness | PDH
 - History — Modern history | Ancient history | Australian history | Histroy | Hist | Humanities | HASS | HSIE | SOSE | Social studies | Society and culture | Studies of society and environment | Extension history
 
-### Tier 2: common (16)
+### Tier 2: common (20)
 
 - Music — Musik | Choir | Band | Singing | Music theory | Instrumental music | Orchestra | Music extension
 - Geography — Geo | Geog | Geografy | Geograpy
@@ -31,7 +31,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Japanese — Nihongo
 - Languages — LOTE | Language | Foreign languages | Modern languages | Languages other than English
 - Technology — Design and technology | D&T | DT | Design tech | Tech | Technologies | Design | Technical studies | Industrial technology | Industrial arts | Materials technology | Product design | Systems engineering | Engineering | Engineering studies | STEM | Mechatronics | Robotics
-- Woodwork — Woodworking | Wood tech | Timber | Timber technology | Carpentry | Metalwork | Metal tech | Shop | Shop class | Manual arts | Tech drawing | Technical drawing | Automotive | Construction
+- Manual arts — Woodwork | Woodworking | Wood tech | Timber | Timber technology | Carpentry | Metal work | Shop | Shop class
+- Metal tech
+- Tech drawing — Technical drawing
+- Automotive
+- Construction
 - Home economics — Home ec | Food technology | Food tech | Cooking | Cookery | Hospitality | Food studies | Domestic science | Home science | Food and nutrition | Textiles | Sewing | Needlework | Textiles and design | Fashion
 - Computing — IT | ICT | Computer science | Information technology | Digital technologies | Computers | Coding | Programming | Digitech | Software design | Information processes and technology | IPT | Informatics | Computer studies | Typing | Software development | Data science
 - Religion — RE | Religious education | Religious studies | Religion and society | Studies of religion | RS | Scripture | Divinity | Theology | Christian studies | Chapel | Bible studies | Catechism | Texts and traditions | Islamic studies | Jewish studies
@@ -50,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chinese — Mandarin | Mandarin Chinese | Cantonese
 - Indonesian — Bahasa Indonesia | Bahasa | Indo
 - Spanish — Español
-- Latin — Classics | Classical studies | Ancient Greek | Classical Greek | Greek | Classical civilisation
+- Classics — Latin | Classical studies | Ancient Greek | Classical Greek | Greek | Classical civilisation
 - Environmental science — Earth science | Earth and environmental science | Geology | Marine science | Marine studies | Agriculture | Ag | Agricultural science | Ag science | Horticulture | Astronomy | Investigating science | Science extension | Earth and space science | Aquaculture | Animal studies
 - Algebra — Geometry | Calculus | Trigonometry | Trig | Statistics | Stats | Times tables | Fractions | Pre-calculus | Further mathematics
 - Library — Library lessons | Study period | Private study | Show and tell

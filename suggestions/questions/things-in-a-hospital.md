@@ -6,7 +6,7 @@ Rules: Any person, room, machine or thing you would find in a hospital, by its e
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (90 answers)
+## Accepted now (92 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,12 +23,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bandage — Bandages | Band-Aid | Plaster | Plasters | Gauze | Dressing
 - Stethoscope — Stethescope | Stethoscop | Stephoscope | Stethascope
 
-### Tier 2: common (41)
+### Tier 2: common (43)
 
 - Thermometer — Thermometers | Temperature | Thermomiter
 - X-ray — X-rays | X-ray machine | Scan | Scans
 - Plaster cast — Cast | Casts | Broken arm | Broken leg | Sling | Splint
-- Crutches — Crutch | Walking stick | Walker | Walking frame | Zimmer frame
+- Crutches — Crutch
+- Walking stick
+- Walking frame — Walker | Zimmer frame
 - Drip — IV | IV drip | Intravenous drip | Cannula | Saline | Drip stand
 - Mask — Masks | Face mask | Surgical mask | Gloves | Rubber gloves | Gown | Hospital gown | Scrubs
 - Heart monitor — Monitor | Machine that beeps | Beeping machine | Heart rate monitor | ECG | EKG

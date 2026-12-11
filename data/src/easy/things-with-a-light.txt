@@ -37,7 +37,8 @@ rules: Any machine, vehicle, gadget, appliance or place that has its own light (
 2 Fish tank | Aquarium
 2 Kettle | Toaster | Coffee machine | Washing machine | Dishwasher | Air fryer
 2 Power board | Power point | Charger | Phone charger | Power bank
-2 Router | Wi-Fi router | Modem | Printer
+2 Router | Wi-Fi router | Modem
+2 Printer
 2 Speaker | Smart speaker | Alexa | Google Home
 2 Fan | Ceiling fan | Air conditioner | Air con
 2 Billboard | Neon sign | Sign | Shop sign | Scoreboard
@@ -45,14 +46,17 @@ rules: Any machine, vehicle, gadget, appliance or place that has its own light (
 2 Pedestrian crossing | Walk sign | Crossing button
 2 Runway | Airport | Control tower
 2 Stadium | Stadium lights | Floodlights | Cricket ground
-2 Ferris wheel | Carnival ride | Carousel | Merry-go-round | Fun park | Luna Park
+2 Ferris wheel | Carnival ride
+2 Carousel | Merry-go-round
+2 Luna Park | Fun park
 2 Theatre | Cinema | Movie theatre | Projector
 2 Microscope | Magnifying glass with light
 2 Dentist chair | Dentist | Operating theatre
 2 Mirror | Makeup mirror | Bathroom mirror
 2 Satellite | Space station | ISS | Rocket
 2 Drone | Remote control car | RC car
-2 Kindle | E-reader | Tablet | iPad
+2 Kindle | E-reader
+2 Tablet | iPad
 2 Firefly | Fireflies | Glow-worm | Glow worm | Glowworms
 2 Anglerfish | Angler fish | Lantern fish | Jellyfish
 3 Treadmill | Exercise bike | Gym machine

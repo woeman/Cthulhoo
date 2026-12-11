@@ -6,7 +6,7 @@ Rules: Anything commonly sold in a carton, such as a cardboard drink carton, an 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (73 answers)
+## Accepted now (75 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Soy milk — Almond milk | Oat milk | Rice milk | Plant milk | Coconut milk | Soya milk | Oat mylk
 - Ice cream — Tub of ice cream | Ice cream carton
 
-### Tier 2: common (42)
+### Tier 2: common (43)
 
 - Custard — Custards | Vanilla custard | Pouring custard
 - Stock — Chicken stock | Beef stock | Vegetable stock | Liquid stock | Broth | Bone broth
@@ -57,7 +57,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tea bags — Box of tea | Tea
 - Sugar — Caster sugar | Icing sugar | Brown sugar | Salt | Rock salt
 - Baking soda — Bicarb soda | Bicarbonate of soda | Baking powder | Cornflour
-- Chai latte mix — Hot chocolate | Milo | Drinking chocolate
+- Chai latte mix
+- Hot chocolate — Milo | Drinking chocolate
 - Shoes — Shoe box | Sneakers | Boots
 - Toys — Toy | Lego | Board games | Board game | Games
 - Moving boxes — Boxes | Removal boxes | Cardboard boxes
@@ -66,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Envelopes — Box of envelopes | Pens | Box of pens
 - Nappies — Diapers | Baby wipes | Baby formula | Formula
 
-### Tier 3: known to fans (19)
+### Tier 3: known to fans (20)
 
 - Gelato — Sorbet | Frozen yoghurt | Ice cream sandwich | Ice cream cones
 - Mince — Meat tray | Chicken breast | Sausages | Burger patties | Steak
@@ -83,7 +84,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ginger beer — Kombucha | Sparkling water | Mineral water | Soda water
 - Milkshake — Milkshakes | Thickshake | Milkshake carton
 - Toilet paper — Paper towels
-- Christmas crackers — Bon bons | Baubles | Decorations
+- Christmas crackers — Bon bons
+- Baubles — Decorations
 - Frozen spinach — Frozen corn | Frozen berries
 - Sherbet — Lollies | Lolly box | Smarties | Jaffas | Milk Duds | Choc-top
 - Nuggets — Chicken nuggets | Nugget box | Happy Meal | Happy Meal box | Kids meal

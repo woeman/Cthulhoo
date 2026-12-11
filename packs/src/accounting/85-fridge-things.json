@@ -566,14 +566,30 @@
    "answer": "Magnets",
    "aliases": [
     "Fridge magnets",
-    "Magnet",
-    "Drawings",
-    "Kids' drawings",
-    "Shopping list",
-    "Calendar",
-    "Photos",
+    "Magnet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Drawings",
+   "aliases": [
+    "Kids' drawings"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shopping list",
+   "aliases": [
     "Notes"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Calendar",
+   "tier": 2
+  },
+  {
+   "answer": "Photos",
    "tier": 2
   },
   {

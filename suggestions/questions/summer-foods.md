@@ -27,7 +27,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Cherries — Cherry | Cherrys
 - Strawberries — Strawberry | Berries | Blueberries | Raspberries
-- Peaches — Peach | Nectarines | Nectarine | Apricots | Apricot | Plums | Plum | Stone fruit
+- Stone fruit — Peaches | Peach | Nectarines | Nectarine | Apricots | Apricot | Plums | Plum
 - Pineapple — Pineapples
 - Grapes — Grape
 - Rockmelon — Cantaloupe | Honeydew | Honeydew melon | Melon

@@ -6,7 +6,7 @@ Rules: Anything you would see, hear, eat or do at a live football game of any co
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (66 answers)
+## Accepted now (68 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Siren — Hooter | Final siren | Whistle | Whistles | Full-time whistle
 - Grass — Field | Ground | Oval | Pitch | Turf | Feild
 
-### Tier 2: common (40)
+### Tier 2: common (42)
 
 - Stadium — Stands | Grandstand | Bleachers | Seats | Terraces | MCG | The G
 - Tickets — Ticket | Membership | Member's card | Season ticket | Gates | Turnstiles
@@ -65,7 +65,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Goal celebrations — Celebration | Celebrations | High fives
 - Bloke — Old blokes | Dads | Mum | Mums | Grandparents | Families
 - Sausage sizzle — Sausage in bread | Snag | Snags
-- Chiko roll — Dim sims | Dim sim | Potato cakes | Scallops
+- Chiko roll
+- Dim sims — Dim sim
+- Potato cakes — Scallops
 
 ### Tier 3: known to fans (14)
 

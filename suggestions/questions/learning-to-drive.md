@@ -43,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Handbrake — Parking brake
 - Brake — Brakes | Braking | Brake pedal
 - Accelerator — Accelerate | Gas pedal | Acceleration | Accelerating
-- Steering — Steering wheel
+- Steering — Steering wheel | Steer
 - Blind spot — Head check | Shoulder check | Over the shoulder check | Head checks
 - Roundabout — Roundabouts
 - Give way — Giving way | Right of way | Yield
@@ -93,7 +93,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Horn — Beep
 - Insurance — Car insurance
 - Rego — Registration | Car rego
-- Scanning — Observation | Observations | Looking ahead
+- Scanning — Observation | Observations | Looking ahead | Scan
 - Cyclists — Cyclist
 - Revving — Rev | Revs
 - Testing centre — Test centre | Testing station

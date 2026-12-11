@@ -6,7 +6,7 @@ Rules: Any small treat, toy or trinket that children commonly take home in a par
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (79 answers)
+## Accepted now (82 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toy — Small toy | Toys | Little toy | Plastic toy | Mini toy
 - Bouncy ball — Bouncing ball | Super ball | Ball | Rubber ball | Bouncy balls
 
-### Tier 2: common (56)
+### Tier 2: common (59)
 
 - Temporary tattoo — Temporary tattoos | Tattoos | Tattoo | Transfers
 - Yo-yo
@@ -37,7 +37,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Colouring book — Coloring book | Activity book | Colouring sheet | Puzzle book
 - Pencil sharpener — Sharpener | Eraser | Rubber | Novelty eraser | Pencil topper
 - Notepad — Notebook | Mini notebook
-- Playdough — Play-Doh | Slime | Putty | Silly Putty | Kinetic sand
+- Playdough — Play-Doh
+- Slime
+- Putty — Silly Putty
+- Kinetic sand
 - Party hat — Hat | Paper crown | Crown | Tiara
 - Mask — Masks | Eye mask
 - Jelly beans — Jelly babies | Snakes | Gummy bears | Gummies | Jelly snakes | Redskins | Milk bottles | Freckles | Sherbet | Fizzers | Chupa chup | Warheads | Jaffas | Smarties | M&Ms | Skittles | Nerds

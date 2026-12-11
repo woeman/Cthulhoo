@@ -24,7 +24,9 @@ rules: Anything people commonly tie, knot or tie up, by its everyday name.
 2 Present | Presents | Gift | Gifts | Parcel | Package | Parcel string
 2 Cape | Cloak
 2 Bikini | Bikini top | Swimmers | Halter neck | Halterneck
-2 Boardshorts | Board shorts | Trackpants | Track pants | Drawstring | Drawstrings | Pyjama pants | Shorts
+2 Boardshorts | Board shorts | Track pants | Drawstring | Drawstrings | Shorts
+2 Trackpants
+2 Pyjama pants
 2 Hoodie strings | Hoodie | Hood
 2 Hammock | Hammocks
 2 Tent | Tent ropes | Guy ropes | Guy rope | Tarp | Tarpaulin
@@ -34,16 +36,19 @@ rules: Anything people commonly tie, knot or tie up, by its everyday name.
 2 Washing line | Clothesline | Clothes line
 2 Load | Trailer load | Ute load | Roof rack | Surfboard on the roof | Luggage | Mattress on the car
 2 Tomato plant | Tomatoes | Plant | Plants | Stake | Climbing plant | Vine | Rose bush
-2 Garland | Bunting | Decorations | Streamers
+2 Decorations | Garland | Bunting | Streamers
 2 Sausage | Sausages | Salami | Roast | Rolled roast | Pork roast | Lamb roast
 2 Bread bag | Bread clip | Bread tie | Twist tie | Twist ties
 2 Curtains | Curtain ties | Curtain tie-backs | Tie-backs
 2 Sheets | Bedsheets | Knotted sheets | Sheet rope
-2 Friendship bracelet | Friendship bracelets | Bracelet | Anklet | Necklace | Cord necklace
+2 Friendship bracelet | Friendship bracelets | Bracelet
+2 Anklet
+2 Necklace | Cord necklace
 2 Bag of lollies | Lolly bag | Party bag | Showbag
 2 Hessian sack | Sack | Sacks
 2 Three-legged race | Legs | Three legged race
-2 Cheesecloth | Muslin | Bouquet garni | Herbs
+2 Cheesecloth | Muslin
+2 Bouquet garni | Herbs
 2 Stick | Sticks | Bundle of sticks | Firewood | Logs
 2 Flowers | Bunch of flowers | Bouquet | Posy | Flower bouquet
 2 Corset | Bodice | Ballet shoes | Pointe shoes | Football boots | Ice skates | Skates | Roller skates | Boots | Sneakers | Runners

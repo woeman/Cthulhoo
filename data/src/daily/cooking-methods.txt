@@ -40,8 +40,8 @@ rules: Any method or technique for cooking or preparing food with heat, or a com
 2 Basting | Baste
 2 Pickling | Pickle | Pickled
 2 Curing | Cured | Salting | Salt curing
-2 Fermenting | Fermentation | Fermented
-2 Drying | Dried | Dehydrating | Sun drying
+2 Fermenting | Fermentation | Fermented | Ferment
+2 Drying | Dried | Dehydrating | Sun drying | Dry
 2 Marinating | Marinade | Marinate
 2~ Raw | Eating raw | Ceviche :: No heat at all, but it is a way to serve food. The deep allows it.
 2 Campfire cooking | Open fire | Cooking over a fire | Campfire
@@ -59,10 +59,10 @@ rules: Any method or technique for cooking or preparing food with heat, or a com
 3 Gratin | Au gratin | Gratinating
 3 Parboiling | Parboil | Par-boil
 3 Double boiling | Double boiler | Bain-marie | Bain marie
-3 Tempering | Tadka | Tarka
+3 Tempering | Tadka | Tarka | Temper
 3 Dry frying | Dry fry | Dry roasting | Toasting spices
 3 Blackening | Blackened
-3 Torching | Blowtorch | Brûlée | Brulee
+3 Torching | Blowtorch | Brûlée | Brulee | Torch
 3 Salt baking | Salt crust | Salt-crust baking
 3 Plank grilling | Cedar plank
 3 Shallow poaching
@@ -72,17 +72,17 @@ rules: Any method or technique for cooking or preparing food with heat, or a com
 3 Reverse searing | Reverse sear
 3 Low and slow
 3 Red cooking | Red braising | Hong shao
-3 Velveting
+3 Velveting | Velvet
 3 Twice cooking | Twice-cooked
-3 Jugging | Jugged
-3 Potting | Potted
+3 Jugging | Jugged | Jug
+3 Potting | Potted | Pot
 3 Rendering | Render
 3 Freeze drying | Freeze-drying
-3 Canning | Bottling | Preserving
-3 Candying | Candied
-3 Puffing | Popping
+3 Canning | Bottling | Preserving | Can
+3 Candying | Candied | Candy
+3 Puffing | Popping | Puff
 3 Nixtamalisation | Nixtamalization
-4 Ageing | Dry ageing | Dry-aging | Aging
+4 Ageing | Dry ageing | Dry-aging | Aging | Age
 4 Smoking with tea | Tea smoking
 4 Hot stone cooking | Stone grilling
 4 Teppanyaki

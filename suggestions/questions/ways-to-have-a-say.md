@@ -6,7 +6,7 @@ Rules: Any lawful way citizens or residents take part in decisions, share views 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (76 answers)
+## Accepted now (77 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Referendum — Vote in a referendum | Plebiscite
 - Write a letter to the editor — Letter to the editor | Letters to the editor | Write to the paper
 
-### Tier 2: common (27)
+### Tier 2: common (28)
 
 - Join a union — Trade union | Union
 - Go to a council meeting — Council meeting | Attend council meetings | Local council | Speak at council
@@ -49,7 +49,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Citizens' jury — Citizens' assembly
 - Crowdfunding — Crowdfund
 - Wear a badge — Badge | Ribbon | Wear a ribbon
-- Bumper sticker — Sticker | Placard | Sign | Banner | Poster
+- Bumper sticker — Sticker
+- Placard — Sign | Banner | Poster
 
 ### Tier 3: known to fans (34)
 

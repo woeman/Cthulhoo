@@ -6,7 +6,7 @@ Rules: One of the six classic simple machines, or a common object that works mai
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (139 answers)
+## Accepted now (140 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -59,7 +59,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bolt — Nut and bolt
 - Jar lid — Bottle cap
 
-### Tier 3: known to fans (84)
+### Tier 3: known to fans (85)
 
 - Tongs — Kitchen tongs
 - Stapler
@@ -100,7 +100,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fork — Spoon
 - Chopsticks
 - Hockey stick — Golf club
-- Catapult — Trebuchet
+- Catapult
+- Trebuchet
 - Shaduf — Shadoof
 - Wheel of a car — Car wheel
 - Skateboard — Scooter | Roller skates

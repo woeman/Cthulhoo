@@ -49,7 +49,8 @@ rules: Any tool, person, treatment, object or thing you do at a dental visit, by
 2 Dental nurse | Nurse | Assistant | Dental assistant
 2 Hygienist | Dental hygienist | Oral health therapist
 2 Orthodontist | Ortho
-2 Sticker | Stickers | Prize | Lollipop
+2 Sticker | Stickers | Prize
+2 Lollipop
 2 Appointment | Booking | Reminder card
 2 Bill | Payment | Health fund | Medicare
 2 Tongue | Lips | Mouth | Cheek
@@ -65,7 +66,9 @@ rules: Any tool, person, treatment, object or thing you do at a dental visit, by
 3 Bite block | Bite wing
 3 Impression | Mould | Mold | Goo
 3 Amalgam | Composite | White filling | Silver filling
-3 Enamel | Dentine | Dentin | Pulp | Nerve
+3 Enamel
+3 Dentine | Dentin
+3 Pulp | Nerve
 3 Abscess | Swelling
 3 Chipped tooth | Broken tooth | Cracked tooth
 3 Overbite | Underbite | Crooked teeth

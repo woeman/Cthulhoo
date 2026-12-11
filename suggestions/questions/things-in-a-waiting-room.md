@@ -6,7 +6,7 @@ Rules: Anything you commonly see in the waiting room of a doctor, dentist, vet, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (74 answers)
+## Accepted now (80 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water cooler — Water | Water dispenser | Water fountain | Bubbler | Water jug | Cups
 - Patients — Patient | People | Other patients | Sick people | People waiting | Kids | Babies
 
-### Tier 2: common (37)
+### Tier 2: common (40)
 
 - Books — Book | Picture books | Kids books | Children's books
 - Brochures — Brochure | Pamphlets | Pamphlet | Leaflets | Leaflet | Flyers | Information sheets
@@ -51,8 +51,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Payment machine — EFTPOS machine | Card machine | Payment terminal | Card reader
 - Computer — Computers | Check-in kiosk | Self check-in | Kiosk | Tablet | iPad
 - Newspaper — Newspapers | Paper
-- Puzzles — Puzzle | Jigsaw | Crossword | Colouring in | Colouring sheets | Crayons
-- Wifi sign — WiFi password | Wi-Fi | Charging station | Phone charger | Power point
+- Puzzles — Puzzle | Jigsaw
+- Crossword
+- Colouring in — Colouring sheets | Crayons
+- Wifi sign — WiFi password | Wi-Fi
+- Charging station — Phone charger | Power point
 - Fire extinguisher — Fire exit sign | Exit sign | Emergency exit
 - Coat rack — Coat hooks | Hat stand | Umbrella stand
 - Notice board — Corkboard | Bulletin board
@@ -63,7 +66,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Suggestion box — Feedback form | Complaints form | Comment cards
 - Business cards — Appointment cards | Reminder cards
 
-### Tier 3: known to fans (22)
+### Tier 3: known to fans (25)
 
 - Pet food — Pet shop items | Leads for sale | Dog treats | Flea treatment | Worming tablets
 - Toothbrushes — Free toothbrush | Tooth model | Teeth model | Giant toothbrush
@@ -73,10 +76,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Security guard — Guard | Security camera | CCTV
 - Patient list — Sign-in sheet | Visitor book
 - Price list — Fee schedule | Fees sign | Price board
-- Air freshener — Diffuser | Reed diffuser | Candles
+- Air freshener — Diffuser | Reed diffuser
+- Candles
 - Mirror — Mirrors
 - Photo of staff — Staff photos | Doctor certificates | Certificates | Diplomas | Degrees on the wall
-- Bunting — Christmas tree | Decorations | Seasonal decorations | Balloons
+- Bunting — Decorations | Seasonal decorations
+- Christmas tree
+- Balloons
 - Thermometer — Temperature check | Temperature scanner
 - Glasses display — Frames | Spectacle frames | Sunglasses | Contact lens solution
 - Hair products — Shampoo for sale | Products for sale | Retail shelf | Display cabinet | Display shelf

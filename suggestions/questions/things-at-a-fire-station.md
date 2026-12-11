@@ -6,7 +6,7 @@ Rules: Anything commonly found at a fire station: vehicles, gear, people, rooms 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (64 answers)
+## Accepted now (67 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -66,7 +66,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fire hose nozzle — Nozzle | Nozzles | Branch | Hose branch
 - Helicopter — Water bomber | Helitack | Planes
 
-### Tier 3: known to fans (13)
+### Tier 3: known to fans (16)
 
 - Hazmat suit — Hazmat suits | Chemical suit | Splash suit | Spill kit
 - Turntable ladder — Aerial platform | Bronto | Cherry picker | Snorkel
@@ -80,7 +80,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Washing machine — Gear dryer | Drying room | Laundry
 - Ventilation fan — Smoke fan | PPV fan | Blower
 - Life jackets — Rescue boat | Boat | Inflatable boat | Water rescue gear
-- Ear muffs — Goggles | Safety glasses | Visor | Face shield | Flash hood | Balaclava
+- Ear muffs
+- Goggles — Safety glasses
+- Visor — Face shield
+- Flash hood — Balaclava
 
 ### Tier 6: rare jackpots (1)
 

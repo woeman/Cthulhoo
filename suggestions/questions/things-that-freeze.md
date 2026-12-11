@@ -6,7 +6,7 @@ Rules: Anything that can freeze solid or freeze over when it gets cold enough, p
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (57 answers)
+## Accepted now (60 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Milk — Milk bottle
 - Peas — Frozen peas | Frozen vegetables | Frozen veggies | Corn | Frozen corn
 
-### Tier 2: common (41)
+### Tier 2: common (42)
 
 - Rain — Raindrops | Sleet | Hail | Snow | Snowflakes
 - Puddles — Puddle
@@ -40,7 +40,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Berries — Frozen berries | Blueberries | Strawberries | Mango | Bananas | Frozen fruit
 - Soup — Leftovers | Stew | Curry | Casserole
 - Yoghurt — Frozen yoghurt | Froyo
-- Slushie — Slushy | Slurpee | Frozen Coke | Smoothie
+- Slushie — Slushy | Slurpee | Frozen Coke
+- Smoothie
 - Butter — Cheese
 - Eggs — Egg
 - Cake — Ice cream cake | Cookie dough | Pastry | Puff pastry
@@ -67,10 +68,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nitrogen — Oxygen | Carbon dioxide | Dry ice | Air
 - Woolly mammoth — Ötzi | Iceman
 
-### Tier 3: known to fans (5)
+### Tier 3: known to fans (7)
 
 - Antarctica — Arctic | North Pole | South Pole
-- Lake Baikal — Great Lakes | Niagara Falls
+- Lake Baikal
+- Great Lakes
+- Niagara Falls
 - Water vapour — Steam | Clouds | Fog
 - Car door lock — Locks | Door handle
 - Bubbles — Soap bubbles

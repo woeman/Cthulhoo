@@ -6,7 +6,7 @@ Rules: Any animal, plant, landform, weather or thing people bring or build on a 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (131 answers)
+## Accepted now (138 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Climber — Climbers | Mountain climber | Mountaineer | Rock climber | Hiker | Hikers
 - Eagle — Eagles | Golden eagle | Wedge-tailed eagle | Condor | Hawk | Falcon
 
-### Tier 2: common (78)
+### Tier 2: common (81)
 
 - Snowboard — Snowboarding | Snowboarder
 - Ski lift — Chairlift | T-bar | Gondola | Cable car | Ski tow
@@ -102,9 +102,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stars — Starry sky | Milky Way | Moon
 - Mount Everest — Everest | Mt Everest
 - Mount Kosciuszko — Kosciuszko | Mt Kosciusko | Kozzie
-- Thredbo — Perisher | Falls Creek | Mount Hotham | Mt Buller
+- Thredbo — Mount Buller
+- Perisher
+- Falls Creek
+- Mount Hotham
 
-### Tier 3: known to fans (42)
+### Tier 3: known to fans (46)
 
 - Cornice — Cornices
 - Crevasse — Crevasses
@@ -136,14 +139,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spectacled bear — Andean bear
 - Alpine dingo — Dingo | Dingoes
 - Corroboree frog — Alpine tree frog
-- Ptarmigan — Chough | Lammergeier | Bearded vulture
+- Ptarmigan
+- Chough
+- Lammergeier — Bearded vulture
 - Bogong High Plains — High plains | Plateau | Tableland
 - Stone hut — Shepherd's hut | Stockman's hut | Cattlemen's hut
 - Prayer wheel — Prayer wheels | Stupa | Chorten
 - Cross on summit — Summit cross | Statue | Christ the Redeemer
 - Mount Rushmore — Carved faces
 - Rope tow — Poma | Button lift
-- Avalanche beacon — Transceiver | Probe | Shovel | Snow shovel
+- Avalanche beacon — Transceiver
+- Probe
+- Shovel — Snow shovel
 - Snowshoes — Cross-country skis | Nordic skis
 - Wind turbine — Wind turbines | Wind farm
 - Pylons — Power lines | Transmission lines

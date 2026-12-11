@@ -6,7 +6,7 @@ Rules: Any part of a castle, or any person, animal or thing you would find in or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (152 answers)
+## Accepted now (157 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dragon — Dragons | Dragan
 - Dungeon — Dungeons | Dungon | Prison | Jail | Cell | Cells
 
-### Tier 2: common (71)
+### Tier 2: common (76)
 
 - Crown — Crowns | Crown jewels | Tiara | Sceptre | Scepter | Orb | Jewels
 - Armour — Armor | Suit of armour | Suit of armor | Helmet | Chainmail | Shield | Shields | Breastplate | Gauntlet
@@ -76,7 +76,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peeves
 - Courtyard — Courtyards | Garden | Gardens | Hedge maze | Maze | Fountain | Orchard | Well | Water well
 - Chapel — Church | Library | Books | Scrolls | Map room | Study
-- Catapult — Catapults | Trebuchet | Battering ram | Siege tower | Cannon | Cannons | Boiling oil
+- Catapult — Catapults
+- Battering ram
+- Siege tower
+- Cannon — Cannons
+- Boiling oil
+- Trebuchet
 - Hill — Hilltop | Mountain | Cliff | Clifftop | Lake | Forest | Village | Town | Peasants | Villagers | Farmers | Market
 - Dog — Dogs | Hunting dogs | Hounds | Hawk | Falcon | Falcons | Cat | Owl
 - Trumpet — Trumpets | Fanfare | Herald | Heralds | Drum | Drums | Lute | Harp | Music

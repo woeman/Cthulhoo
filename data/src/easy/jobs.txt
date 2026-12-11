@@ -74,11 +74,14 @@ rules: Any job, trade or profession, paid or not, by its everyday name.
 3 Model
 3 YouTuber | Influencer | Streamer
 3 Detective | Private investigator | Spy
-3 Undertaker | Funeral director | Mortician | Embalmer | Gravedigger
+3 Undertaker | Funeral director | Mortician
+3 Embalmer
+3 Gravedigger
 3 Diver | Commercial diver | Deep-sea diver
 3 Sailor | Captain | Ship's captain | Lighthouse keeper
 3 Blacksmith | Farrier
-3 Shearer | Jackaroo | Jillaroo | Stockman
+3 Shearer
+3 Jackaroo | Jillaroo | Stockman
 3 Tour guide | Park ranger | Ranger
 3 Crane operator | Forklift driver
 3 Train driver | Engine driver | Conductor
@@ -88,7 +91,12 @@ rules: Any job, trade or profession, paid or not, by its everyday name.
 4 Sommelier
 4 Chimney sweep
 4 Taxidermist
-4 Cooper | Wheelwright | Thatcher | Cobbler | Chandler | Fletcher
+4 Cooper
+4 Wheelwright
+4 Thatcher
+4 Cobbler
+4 Chandler
+4 Fletcher
 4 Auctioneer
 4 Stenographer | Court reporter
 4 Lexicographer

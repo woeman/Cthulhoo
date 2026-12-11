@@ -6,7 +6,7 @@ Rules: Anything with keys you press, like a piano or keyboard, or anything you o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (56 answers)
+## Accepted now (61 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treasure chest — Chest | Treasure box
 - Safe — Safes | Bank safe
 
-### Tier 2: common (35)
+### Tier 2: common (36)
 
 - Map — Maps | Map key | Legend
 - Organ — Church organ | Electric organ | Keyboard instrument
@@ -51,7 +51,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bank — Bank vault | Vault | Safety deposit box
 - School — Classroom | Office
 - Remote control — Remote | TV remote
-- ATM — Cash machine | Card machine | EFTPOS machine | Eftpos
+- ATM — Cash machine
+- EFTPOS machine — Eftpos | Card machine
 - Game controller — Controller | Gamepad
 - Synthesizer — Synth | Keytar | Melodica | Harpsichord
 - Xylophone — Glockenspiel
@@ -61,10 +62,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Piggy bank
 - Secret box — Puzzle box | Locked box | Box
 
-### Tier 3: known to fans (10)
+### Tier 3: known to fans (14)
 
 - Sardine tin — Sardine can | Tin can
-- Clarinet — Saxophone | Flute | Oboe | Bassoon
+- Clarinet
+- Saxophone
+- Flute
+- Oboe
+- Bassoon
 - Harmonium — Celesta | Clavichord | Spinet
 - Telegraph — Morse code key | Telegraph key
 - Cryptography — Encryption | Password key | Security key

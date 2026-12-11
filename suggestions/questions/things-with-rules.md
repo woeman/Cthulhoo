@@ -6,7 +6,7 @@ Rules: Any game, sport, place, group, activity or system that has its own set of
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (137 answers)
+## Accepted now (142 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sport — Sports | Any sport
 - Home — House | Household | Family | My house | Parents
 
-### Tier 2: common (91)
+### Tier 2: common (96)
 
 - Tennis — Tenis
 - Golf — Golf course
@@ -49,7 +49,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Handball — Four square | Downball
 - Simon Says
 - Musical chairs — Musical statues | Pass the parcel
-- Charades — Pictionary | Celebrity Heads
+- Charades
+- Pictionary
+- Celebrity Heads
 - Truth or dare
 - Rock paper scissors — Paper scissors rock | Scissors paper rock
 - Noughts and crosses — Tic-tac-toe
@@ -108,7 +110,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cooking — Recipes | Kitchen | Food safety
 - Science fair — Spelling bee | Debate | Debating | Public speaking
 - Pokémon — Pokémon cards | Trading cards
-- Minecraft — Fortnite | Roblox | Among Us
+- Minecraft
+- Fortnite
+- Roblox
+- Among Us
 - Dungeons & Dragons — D&D
 - Social media — Instagram | TikTok | YouTube | Internet | Online games
 - Sleepover — Sleepovers | Slumber party

@@ -14,14 +14,16 @@ rules: Any object, tool or machine that has a lever, or that is a lever, such as
 1 Toilet | Toilet flush | Flush handle | Toilet handle | Cistern
 1 Tongs | Kitchen tongs | BBQ tongs | Salad tongs | Tweezers
 1 Nutcracker | Nut cracker | Nutcrackers
-2 Stapler | Staplers | Hole punch | Paper punch | Guillotine | Paper cutter
+2 Stapler | Staplers
+2 Hole punch | Paper punch
+2 Guillotine | Paper cutter
 2 Oar | Oars | Paddle | Rowing boat | Rowboat
 2 Fishing rod | Fishing rods | Fishing pole
 2 Broom | Mop | Rake | Shovel | Spade | Hoe | Garden fork
 2 Bike brakes | Brake lever | Brake levers | Bicycle brakes | Gear lever | Gear stick | Gearstick | Handbrake | Hand brake
 2 Car | Car jack | Jack | Trolley jack
 2 Crane | Cranes | Tower crane | Construction crane
-2 Catapult | Trebuchet | Siege engine | Mangonel
+2 Siege engine | Catapult | Trebuchet | Mangonel
 2 Slot machine | Pokie | Pokies | Poker machine | One-armed bandit | Fruit machine
 2 Light switch | Switch | Toggle switch | Dimmer
 2 Door handle | Lever handle | Lever door handle | Door latch

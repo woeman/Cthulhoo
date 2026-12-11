@@ -6,7 +6,7 @@ Rules: Any made-up island from a book, film, TV show, game or comic, by its name
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (74 answers)
+## Accepted now (81 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -66,7 +66,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Monster Island — Monsterland | Monster Isle | Godzilla island
 - Infant Island — Mothra island
 
-### Tier 3: known to fans (22)
+### Tier 3: known to fans (29)
 
 - Lone Islands — Dragon Island | Deathwater Island | Dark Island | Ramandu's Island | Burnt Island | Felimath | Doorn
 - Glubbdubdrib — Glubdubdrib | Luggnagg | Balnibarbi
@@ -78,7 +78,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - N. Sanity Island — Wumpa Island | Crash Bandicoot island
 - Cinnabar Island — Cinnabar | Shamouti Island | Faraway Island | Birth Island | Sevii Islands | Isle of Armor | Isle of Armour | Alola
 - Rook Islands — Rook Island | Far Cry island
-- Pyke — Iron Islands | Dragonstone | Tarth | Bear Island | Naath | Skagos | Braavos | Bravos
+- Pyke
+- Iron Islands
+- Dragonstone
+- Tarth
+- Bear Island
+- Naath
+- Skagos
+- Braavos — Bravos
 - Gont — Roke | Havnor | Earthsea | Isle of Gont
 - Plastic Beach
 - Isle of Naboombu — Naboombu

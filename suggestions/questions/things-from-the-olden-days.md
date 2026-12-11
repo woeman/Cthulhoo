@@ -6,16 +6,18 @@ Rules: Any object, machine or way of doing things that was common long ago but i
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (88 answers)
+## Accepted now (99 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (11)
+### Tier 1: what most people say (13)
 
 - Horse and cart — Horse and carriage | Horse and buggy | Cart | Carriage | Buggy | Wagon | Stagecoach
 - Candle — Candles | Candlestick | Candel
 - Typewriter — Typewritter | Typwriter
-- Quill — Quill pen | Feather pen | Ink and quill | Inkwell | Ink pot | Dip pen | Fountain pen
+- Quill — Quill pen | Feather pen | Ink and quill | Dip pen
+- Inkwell — Ink pot
+- Fountain pen
 - Telegram — Telegraph | Morse code | Telegrams
 - Rotary phone — Dial phone | Landline | Old phone | Phone box | Phone booth | Telephone box | Payphone
 - Record player — Gramophone | Vinyl | Records | Turntable | Phonograph | Gramaphone
@@ -24,10 +26,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Steam train — Steam engine | Steam trains | Locomotive
 - Letter — Letters | Writing letters | Pen pal | Snail mail
 
-### Tier 2: common (60)
+### Tier 2: common (69)
 
 - Oil lamp — Kerosene lamp | Lantern | Gas lamp | Hurricane lamp
-- Washboard — Wash tub | Mangle | Wringer | Copper | Washing copper
+- Washboard — Wash tub
+- Mangle — Wringer
+- Copper — Washing copper
 - Ice box — Iceman
 - Butter churn — Churn | Churning butter
 - Spinning wheel — Loom
@@ -48,7 +52,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Phone book — White Pages | Yellow Pages | Street directory | Gregory's | Melways | Paper map | Map
 - Milkman — Milk bottles | Glass milk bottle | Milk float
 - Coal fire — Fireplace | Wood stove | Coal stove | Fuel stove | Kerosene heater
-- Outhouse — Outside toilet | Dunny | Long drop | Chamber pot | Thunderbox
+- Outhouse — Outside toilet | Dunny | Long drop | Thunderbox
+- Chamber pot
 - Tin bath — Bathtub in front of the fire
 - Cheque — Cheques | Cheque book | Checkbook
 - Coins — Pennies | Penny | Shilling | Shillings | Pounds shillings and pence | Halfpenny | Ha'penny
@@ -74,7 +79,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hand-drawn map — Treasure map | Compass | Sextant | Telescope | Spyglass
 - Washing line — Hills Hoist | Clothes peg | Pegs
 - Hand mower — Push mower | Scythe | Sickle | Plough | Plow
-- Billycart — Soapbox car | Hoop | Spinning top | Marbles | Jacks | Knucklebones | Yo-yo | Hopscotch
+- Billycart — Soapbox car
+- Hoop
+- Spinning top
+- Marbles
+- Jacks — Knucklebones
+- Yo-yo
+- Hopscotch
 - Ration book — Rations | Ration cards
 - Gas mask
 - School bell — Hand bell | Dunce cap | Ink monitor

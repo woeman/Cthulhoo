@@ -6,7 +6,7 @@ Rules: Any shared space, feature, fitting or person you commonly find in or arou
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (73 answers)
+## Accepted now (77 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Intercom — Buzzer | Doorbell | Intercom panel | Video intercom | Entry phone | Interkom
 - Hallway — Hallways | Corridor | Corridors | Hall | Landing | Halway
 
-### Tier 2: common (35)
+### Tier 2: common (39)
 
 - Lobby — Foyer | Reception | Entrance hall | Vestibule | Atrium
 - Security door — Swipe card | Fob | Key fob | Access card | Security gate | Key card | Keys | Swipe tag
@@ -33,7 +33,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barbecue — BBQ | Barbecue area | BBQ area | Communal barbecue
 - Laundry — Laundry room | Shared laundry | Washing machines | Dryers | Clothesline | Drying room
 - Storage cage — Storage | Storage unit | Storage room | Cage | Bike storage | Bike room | Bike racks | Lockers
-- Concierge — Doorman | Porter | Front desk | Security guard | Guard | Building manager | Caretaker | Super | Superintendent | Janitor
+- Concierge — Doorman | Porter | Front desk
+- Security guard — Guard
+- Building manager
+- Caretaker — Super | Superintendent | Janitor
 - CCTV — Security cameras | Cameras | Camera
 - Fire alarm — Fire alarms | Smoke detector | Smoke alarm | Smoke detectors | Fire alarm panel | Sprinklers | Fire sprinklers | Sprinkler
 - Fire extinguisher — Fire extinguishers | Fire hose | Hose reel | Fire hose reel | Fire blanket
@@ -58,7 +61,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Real estate agent — Agent | Property manager | Landlord | Landlady | Lease | Rent | Bond
 - Moving truck — Removalists | Furniture | Boxes | Moving boxes | Lift padding | Lift blankets
 - Bike — Bikes | Scooters | Pram | Prams | Strollers | Shopping trolley | Trolley | Trolleys
-- Plumbing — Pipes | Water pipes | Drains | Hot water system | Hot water | Boiler
+- Plumbing — Pipes | Water pipes | Drains
+- Hot water system — Hot water | Boiler
 
 ### Tier 3: known to fans (28)
 

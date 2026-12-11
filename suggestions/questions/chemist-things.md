@@ -6,28 +6,32 @@ Rules: Anything sold at a chemist or pharmacy, by its everyday or brand name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (61 answers)
+## Accepted now (72 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (13)
 
 - Medicine — Medication | Medicines | Tablets | Pills | Capsules | Prescription | Script | Prescriptions | Meds
 - Panadol — Paracetamol | Pain relief | Painkillers | Tylenol | Panadeine | Headache tablets
 - Band-Aids — Plasters | Bandaid | Elastoplast | Bandage | Bandages
-- Nurofen — Ibuprofen | Advil | Aspirin | Disprin | Anti-inflammatories
+- Nurofen — Ibuprofen | Advil | Anti-inflammatories
+- Aspirin — Disprin
 - Cough syrup — Cough medicine | Cough mixture | Cough drops | Lozenges | Strepsils | Throat lozenges | Cough lollies | Bisolvon
 - Sunscreen — Sunblock | Suncream | Sunscream | SPF | Zinc | Cancer Council sunscreen
 - Vitamins — Vitamin C | Multivitamins | Supplements | Fish oil | Vitamin D | Berocca | Gummy vitamins | Iron tablets
 - Toothpaste — Toothbrush | Floss | Dental floss | Mouthwash | Colgate | Oral-B | Electric toothbrush
-- Shampoo — Conditioner | Hair dye | Hair colour | Dry shampoo
+- Shampoo — Dry shampoo
+- Conditioner
+- Hair dye — Hair colour
 - Makeup — Lipstick | Mascara | Foundation | Eyeliner | Nail polish | Nail varnish | Blush | Concealer | Maybelline
 
-### Tier 2: common (35)
+### Tier 2: common (39)
 
 - Tissues — Kleenex | Tissue | Hankies
 - Soap — Body wash | Hand wash | Shower gel | Dove | Hand sanitiser | Hand sanitizer | Sanitiser
-- Moisturiser — Moisturizer | Lotion | Body lotion | Hand cream | Sorbolene | Cetaphil | QV | Nivea | Vaseline | Lip balm | Chapstick | Paw Paw cream | Lucas Papaw
+- Moisturiser — Moisturizer | Lotion | Body lotion | Hand cream | Sorbolene | Cetaphil | QV | Nivea | Vaseline
+- Lip balm — Chapstick | Paw Paw cream | Lucas Papaw
 - Deodorant — Deoderant | Roll-on | Antiperspirant | Rexona | Lynx | Body spray
 - Perfume — Cologne | Aftershave | Fragrance
 - Razors — Razor | Shaving cream | Shaving foam | Gillette | Wax strips | Hair removal | Veet
@@ -36,7 +40,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thermometer — Thermometers
 - Hay fever tablets — Antihistamine | Antihistamines | Claratyne | Telfast | Zyrtec | Allergy tablets | Nasal spray | Eye drops
 - Cold and flu tablets — Cold and flu | Codral | Sudafed | Lemsip | Vicks | Vicks VapoRub | Lemon drink
-- Ventolin — Puffer | Asthma puffer | Inhaler | Spacer
+- Ventolin — Puffer | Asthma puffer | Inhaler
+- Spacer
 - Hot water bottle — Heat pack | Wheat bag | Ice pack | Cold pack | Deep Heat | Voltaren | Tiger Balm | Dencorub
 - Glasses — Reading glasses | Readers | Sunglasses | Contact lens solution | Contact lenses
 - First aid kit — Gauze | Crepe bandage | Sling | Tweezers | Tape | Medical tape | Cotton wool
@@ -56,17 +61,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Head lice treatment — Nit comb | Lice shampoo | KP24 | Nit treatment
 - Hair gel — Hairspray | Wax | Mousse
 - Face wash — Cleanser | Face mask | Face masks | Serum | Toner | Skin care | Acne cream | Clearasil | Pimple patches
-- Hair straightener — Hair dryer | Curling iron | Electric shaver | Shaver
+- Hair straightener — Hairdryer
+- Curling iron
+- Electric shaver — Shaver
 - Walking stick — Crutches | Wheelchair | Walker | Walking frame | Mobility aids
 - Pill box — Pill organiser | Webster pack | Dose box
 - Bath salts — Epsom salts | Bath bombs | Bubble bath
 
-### Tier 3: known to fans (15)
+### Tier 3: known to fans (19)
 
 - Smoking patches — Nicotine patches | Nicotine gum | Quit smoking
-- Glucose tablets — Jelly beans | Blood glucose meter | Glucose monitor | Test strips | Insulin
+- Glucose tablets
+- Blood glucose meter — Glucose monitor | Test strips
+- Insulin
+- Jelly beans
 - Rubbing alcohol — Isopropyl alcohol | Hydrogen peroxide | Saline | Salt water spray | Nasal rinse
-- Calamine lotion — Calamine | After-sun | Aloe vera | Aloe vera gel
+- Calamine lotion — Calamine
+- After-sun — Aloe vera | Aloe vera gel
 - Teething gel — Teething ring | Bonjela | Infant Panadol | Children's Panadol | Baby medicine
 - Syringe — Medicine cup | Measuring spoon | Dropper | Oral syringe
 - Fake tan — Tanning lotion | Self tanner | Bronzer

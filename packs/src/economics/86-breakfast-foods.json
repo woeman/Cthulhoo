@@ -284,15 +284,38 @@
     "Croissants",
     "Crossant",
     "Croisant",
-    "Pain au chocolat",
-    "Chocolate croissant",
-    "Almond croissant",
-    "Pastry",
-    "Pastries",
-    "Danish",
-    "Danish pastry",
-    "Brioche",
-    "Cinnamon scroll",
+    "Almond croissant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pain au chocolat",
+   "aliases": [
+    "Chocolate croissant"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pastry",
+   "aliases": [
+    "Pastries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Danish",
+   "aliases": [
+    "Danish pastry"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Brioche",
+   "tier": 2
+  },
+  {
+   "answer": "Cinnamon scroll",
+   "aliases": [
     "Cinnamon roll"
    ],
    "tier": 2
@@ -342,16 +365,34 @@
    "answer": "Hash browns",
    "aliases": [
     "Hash brown",
-    "Potato gems",
-    "Home fries",
-    "Potato cakes",
-    "Potato scallop",
-    "Rosti",
-    "Bubble and squeak",
-    "Fried potatoes",
-    "Tater tots",
+    "Rösti",
     "Hash"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Potato gems",
+   "aliases": [
+    "Tater tots"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Home fries",
+   "aliases": [
+    "Fried potatoes"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Potato cakes",
+   "aliases": [
+    "Potato scallop"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bubble and squeak",
    "tier": 3
   },
   {

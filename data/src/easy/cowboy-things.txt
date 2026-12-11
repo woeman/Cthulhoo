@@ -14,9 +14,14 @@ rules: Anything a cowboy wears, uses, rides or does, or that you would see in a 
 1 Sheriff | Sheriff's badge | Badge | Star badge | Marshal | Deputy | Lawman
 1 Saloon | Saloons | Saloon doors | Swinging doors | Bar | Tavern
 1 Ranch | Ranches | Farm | Barn | Corral | Stable | Stables | Homestead
-2 Revolver | Six-shooter | Six shooter | Pistol | Gun | Guns | Holster | Holsters | Gun belt | Rifle
+2 Revolver | Six-shooter | Six shooter | Pistol | Gun | Guns
+2 Holster | Holsters | Gun belt
+2 Rifle
 2 Bandana | Bandanna | Neckerchief | Scarf
-2 Chaps | Leather chaps | Vest | Waistcoat | Fringed jacket | Jeans | Denim
+2 Chaps | Leather chaps
+2 Vest | Waistcoat
+2 Fringed jacket
+2 Jeans | Denim
 2 Rodeo | Rodeos | Bull riding | Bronc riding | Bucking bronco | Calf roping | Barrel racing | Rodeo clown
 2 Tumbleweed | Tumbleweeds
 2 Desert | Cactus | Cacti | Canyon | Mesa | Prairie | Plains | Dust | Sand
@@ -30,19 +35,39 @@ rules: Anything a cowboy wears, uses, rides or does, or that you would see in a 
 2 Cattle drive | Round-up | Roundup | Muster | Mustering | Herding | Stampede
 2 Branding iron | Brand | Branding
 2 Horseshoe | Horseshoes | Blacksmith | Farrier
-2 Harmonica | Banjo | Guitar | Country music | Square dance | Line dancing | Yee-haw | Yeehaw | Howdy | Howdy partner | Giddy up | Giddyup
+2 Harmonica | Yeehaw | Giddyup
+2 Banjo
+2 Guitar
+2 Country music
+2 Square dance | Line dancing
+2 Yee-haw | Howdy | Howdy partner | Giddy up
 2 Wild West | The Wild West | Old West | Frontier | Western | Westerns
 2 Jail | Jailhouse | Jail cell
 2 Sunset | Riding into the sunset | Moon | Stars
 2 Coyote | Coyotes | Rattlesnake | Rattlesnakes | Vultures | Buzzards | Eagle
 2 Cowboy films | Toy Story | Woody | Sheriff Woody | Jessie | Bullseye
-2 Lone Ranger | Silver | Tonto | Zorro | Billy the Kid | Jesse James | Wyatt Earp | Calamity Jane | Annie Oakley | Buffalo Bill | Butch Cassidy | Sundance Kid
+2 Lone Ranger
+2 Silver
+2 Tonto
+2 Zorro
+2 Billy the Kid
+2 Jesse James
+2 Wyatt Earp
+2 Calamity Jane
+2 Annie Oakley
+2 Buffalo Bill
+2 Butch Cassidy
+2 Sundance Kid
 2 John Wayne | Clint Eastwood | Lucky Luke | Yosemite Sam
-2 Hitching post | Water trough | Trough | Well | Windmill
+2 Hitching post
+2 Water trough | Trough
+2 Well
+2 Windmill
 2 Poker | Cards | Playing cards | Dice
 2 Bedroll | Blanket | Sleeping under the stars
 3 Spittoon
-3 Jerky | Beef jerky | Hardtack | Biscuits
+3 Jerky | Beef jerky
+3 Hardtack | Biscuits
 3 Bolo tie | Belt buckle | Big belt buckle
 3 Ghost town | Boomtown
 3 Pony Express

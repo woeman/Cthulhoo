@@ -18,9 +18,9 @@ rules: Any game, pastime or thing people do to stay busy on a long car ride, by 
 2 Would you rather | Would You Rather? | Wood you rather
 2 Celebrity heads | Heads Up | Heads up
 2 Alphabet game | ABC game | Alphabet | A to Z
-2 Counting cows | Cows on my side | Count the cows | My side your side
-2 Counting cars | Car counting | Counting red cars | Count the cars | Car colours
-2 Getting trucks to honk | Truck honking | Honk the horn | Truck horn
+2 Counting cows | Cows on my side | Count the cows | My side your side | Count cows
+2 Counting cars | Car counting | Counting red cars | Count the cars | Car colours | Count cars
+2 Getting trucks to honk | Truck honking | Honk the horn | Truck horn | Get trucks to honk
 2 Rock paper scissors | Rock, paper, scissors | Paper scissors rock | Scissors paper rock | Roshambo
 2 Thumb war | Thumb wars | Thumb wrestling
 2 Hangman | Hang man
@@ -30,8 +30,8 @@ rules: Any game, pastime or thing people do to stay busy on a long car ride, by 
 2 Storytelling | Story telling | Make up a story | Story chain | Once upon a time
 2 Word association | Word chain | Last letter game | Word games
 2 Categories | Category game
-2 Colouring in | Colouring | Coloring | Colouring book
-2 Drawing | Doodling | Sketching
+2 Colouring in | Colouring | Coloring | Colouring book | Colour
+2 Drawing | Doodling | Sketching | Draw
 2 Activity book | Sticker book | Puzzle book | Stickers
 2 Word search | Wordsearch | Word find
 2 Crossword | Crosswords | Sudoku
@@ -40,9 +40,9 @@ rules: Any game, pastime or thing people do to stay busy on a long car ride, by 
 2 Card games | Cards | Uno | Go Fish | Snap
 2+ Rubik's cube / Rubiks cube | Fidget toys / Fidget spinner / Fidget
 2 Looking out the window | Window watching | Sightseeing | Looking at the view | Scenery
-2 Spotting animals | Kangaroo spotting | Spot a kangaroo | Counting kangaroos | Animal spotting
+2 Spotting animals | Kangaroo spotting | Spot a kangaroo | Counting kangaroos | Animal spotting | Spot animals
 2 Waving at people | Waving at cars | Waving
-2 Map reading | Navigating | Reading the map | Following the map
+2 Map reading | Navigating | Reading the map | Following the map | Read the map
 2 Quiet game | The quiet game | Silent game | Who can be quiet longest
 2 Name that tune | Guess the song | Song quiz
 2 Trivia | Quiz | Quizzes | Quiz questions | General knowledge
@@ -53,10 +53,10 @@ rules: Any game, pastime or thing people do to stay busy on a long car ride, by 
 2 Cat's cradle | String games
 2 Fortune teller | Paper fortune teller | Chatterbox | Cootie catcher
 2 Origami | Paper folding
-2 Knitting | Crochet
-2 Talking | Chatting | Conversation | Having a chat
-2 Daydreaming | Thinking | Staring into space
-2 Spotting big things | Big things | Big Banana | Big Merino | Big Prawn
+2 Knitting | Crochet | Knit
+2 Talking | Chatting | Conversation | Having a chat | Talk
+2 Daydreaming | Thinking | Staring into space | Daydream
+2 Spotting big things | Big things | Big Banana | Big Merino | Big Prawn | Spot big things
 2 I went to the market | Granny went to market | I packed my suitcase | Grandma's trunk | Going on a picnic
 2 Yes no game | Yes/no game | Yes or no game
 2 Fizz buzz | Fizzbuzz | Buzz
@@ -65,7 +65,7 @@ rules: Any game, pastime or thing people do to stay busy on a long car ride, by 
 2 Lego | Building Lego
 2 Toys | Playing with toys | Soft toy
 2 Simon says | Simon Says
-2 Counting trucks | Spot the truck
+2 Counting trucks | Spot the truck | Count trucks
 2 Homework | Doing homework
 2 Spot the state plates | Interstate plates | State plates
 2 Mad Libs
@@ -79,7 +79,7 @@ rules: Any game, pastime or thing people do to stay busy on a long car ride, by 
 3 Plane spotting
 3 Counting bridges
 3 Tunnel breath | Holding breath in tunnels
-3 Nail painting | Painting nails
+3 Nail painting | Painting nails | Paint nails
 3 Brain teasers
 6 Ghost :: A spelling game where players take turns adding letters; whoever completes a real word earns a letter of G-H-O-S-T.
 2~ Are we there yet | Are we there yet? | Asking are we there yet :: Not really a game, but it's the most-played one on any road trip.

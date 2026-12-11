@@ -519,9 +519,10 @@
   },
   {
    "answer": "Catapult",
-   "aliases": [
-    "Trebuchet"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Trebuchet",
    "tier": 3
   },
   {

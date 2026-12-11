@@ -6,7 +6,7 @@ Rules: Any product commonly sold packed in a cardboard box, from the supermarket
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (81 answers)
+## Accepted now (93 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tea — Tea bags | Box of tea
 - Eggs — Egg carton | Dozen eggs | Carton of eggs
 
-### Tier 2: common (57)
+### Tier 2: common (62)
 
 - Biscuits — Cookies | Crackers | Shapes | Jatz | Bikkies
 - Cake mix — Packet mix | Brownie mix | Pancake mix | Cake
@@ -49,7 +49,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Perfume — Aftershave | Cologne | Make-up | Lipstick
 - Phone — Mobile phone | iPhone | Smartphone
 - Laptop — Computer | Tablet | iPad | TV | Television
-- Headphones — Earbuds | AirPods | Speaker | Camera | Watch
+- Headphones — Earbuds | AirPods
+- Speaker
+- Camera
+- Watch
 - Video game — Video games | Games console | PlayStation | Xbox | Nintendo Switch
 - Kitchen appliance — Toaster | Kettle | Blender | Microwave | Air fryer | Coffee machine
 - Fridge — Washing machine | Dishwasher | Oven
@@ -61,7 +64,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dolls — Doll | Barbie | Action figures | Action figure | Teddy bear | Soft toy
 - Model kit — Model aeroplane | Model car | Airfix | Science kit | Craft kit
 - Cards — Playing cards | Deck of cards | Uno | Trading cards | Card game
-- Christmas decorations — Baubles | Christmas tree | Tinsel | Christmas crackers | Bon bons
+- Christmas decorations — Baubles | Tinsel
+- Christmas tree
+- Christmas crackers — Bon bons
 - Greeting cards — Birthday cards | Christmas cards | Thank-you cards | Stationery | Envelopes
 - Paper — Printer paper | A4 paper | Copy paper | Ream of paper
 - Pens — Ballpoint pens | Highlighters | Paper clips | Staples | Sticky notes
@@ -83,7 +88,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ice cream cones — Cones | Wafer cones
 - Mystery box — Blind box | Surprise box | Subscription box
 
-### Tier 3: known to fans (13)
+### Tier 3: known to fans (20)
 
 - Fishing tackle — Hooks | Lures | Fishing lures
 - Golf balls — Tennis balls | Shuttlecocks | Ping pong balls
@@ -93,10 +98,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plant — Seeds | Seed potatoes | Bulbs | Garden kit
 - Ant farm — Sea-Monkeys | Butterfly kit | Caterpillar kit
 - Live crickets — Crickets | Mealworms | Feeder insects
-- Shoelaces — Socks | Undies | Underwear | Ties | Tie | Bow tie | Cufflinks
+- Shoelaces
+- Socks
+- Undies — Underwear
+- Tie — Ties | Bow tie
+- Cufflinks
 - Jewellery — Jewelry | Ring | Watch box | Necklace | Earrings
 - Sunglasses — Glasses | Contact lenses | Contacts
-- Thermometer — Blood pressure monitor | Pregnancy test | Hearing aid batteries
+- Thermometer
+- Blood pressure monitor
+- Pregnancy test
+- Hearing aid batteries
 - Fuses — Smoke alarm | Smoke detector | Door bell
 
 ### Tier 6: rare jackpots (1)

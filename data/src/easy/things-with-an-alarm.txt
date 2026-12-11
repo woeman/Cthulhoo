@@ -24,7 +24,9 @@ rules: Anything with a built-in alarm that rings, beeps or sounds to wake, warn 
 2 Office | Office building | Building | Buildings | Factory | Factories | Warehouse
 2 Train | Trains | Train door | Level crossing | Railway crossing | Boom gate
 2 Lift | Elevator | Lift alarm button
-2 Dishwasher | Washing machine | Dryer | Clothes dryer
+2 Dishwasher
+2 Washing machine
+2 Dryer | Clothes dryer
 2 Computer | Laptop | Tablet | iPad
 2 Bike | Bike lock | Bike alarm | Motorbike | Motorcycle | Scooter
 2 Garage | Garage door | Shed | Gate | Front gate
@@ -35,14 +37,20 @@ rules: Anything with a built-in alarm that rings, beeps or sounds to wake, warn 
 2 Medical alert | Personal alarm | Medical alert button | Panic button | Duress alarm
 2 Fish tank | Aquarium | Incubator | Greenhouse
 2 Diving computer | Dive computer | Scuba computer | Depth gauge
-2 Thermostat | Air conditioner | Heater | Hot water system
+2 Thermostat
+2 Air conditioner
+2 Heater
+2 Hot water system
 2 Wallet | Key finder | AirTag | Tile tracker | Luggage | Suitcase | Smart luggage
 2 Prison | Jail | Gaol | Police station
 2 Airport | Airport security | Metal detector | Security scanner | Body scanner
 2 Fire station | Fire engine | Fire truck
 2 Nuclear power plant | Power station | Dam | Mine | Mines
 2 Sleep app | Sleep tracker | Smart ring
-2 Rice cooker | Slow cooker | Air fryer | Coffee machine
+2 Rice cooker
+2 Slow cooker
+2 Air fryer
+2 Coffee machine
 2 Water leak detector | Leak detector | Flood sensor
 2 Server room | Data centre | Data center
 3 Seismograph | Earthquake warning | Earthquake alarm | Earthquake early warning

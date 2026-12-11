@@ -21,7 +21,8 @@ section: Contracts
 2 Recall | Product recall
 2 Cancel | Cancel the contract | Cancel the order
 2 Chargeback | Credit card chargeback | Dispute the charge :: A chargeback asks your bank to reverse a card payment, for example when goods never arrive.
-2 Ombudsman | Tribunal | NCAT | VCAT | QCAT | Small claims
+2 Ombudsman
+2 Tribunal | NCAT | VCAT | QCAT | Small claims
 2 Free shipping | Return postage | Free returns
 2 Cooling-off period | Cooling off :: Some contracts, such as many door-to-door sales, come with a 10-business-day cooling-off period.
 2 Change of mind :: Shops do not have to refund a change of mind, though many choose to.

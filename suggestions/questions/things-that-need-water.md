@@ -6,7 +6,7 @@ Rules: Any living thing, machine, job or activity that needs water to live, grow
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (55 answers)
+## Accepted now (56 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toilet — Toilets | Loo | Dunny
 - Farms — Farm | Farmers | Crops | Cows | Cattle | Sheep | Horses
 
-### Tier 2: common (36)
+### Tier 2: common (37)
 
 - Cooking — Pasta | Rice | Noodles | Soup | Boiling eggs | Eggs
 - Cleaning — Mopping | Washing up | Washing dishes | Dishes | Car wash | Washing the car
@@ -35,7 +35,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gardeners — Sprinklers | Watering can | Hose | Garden hose
 - Lawn — Vegetables | Veggie patch | Fruit trees | Tomatoes
 - Steam train — Steam engine
-- Car radiator — Car engine | Radiator | Windscreen washer
+- Car radiator — Car engine | Radiator
+- Windscreen washer
 - Ice — Ice cubes | Ice blocks | Icy poles | Ice machine
 - Coffee machine — Espresso machine | Iron | Steam iron
 - Fish tank — Aquarium | Pond | Fountain

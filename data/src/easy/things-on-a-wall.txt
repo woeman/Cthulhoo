@@ -13,11 +13,16 @@ rules: Anything people hang, mount, pin or stick on a wall at home, school or wo
 1 TV | Television | Telly | Flat-screen TV | Flat screen | Smart TV | Mounted TV
 1 Shelf | Shelves | Bookshelf | Floating shelf | Floating shelves | Wall shelf | Shelfs
 1 Light switch | Switch | Light switches | Power point | Powerpoint | Socket | Power socket | Outlet | Plug socket
-1 Whiteboard | White board | Blackboard | Black board | Chalkboard | Pinboard | Corkboard | Cork board | Notice board | Noticeboard | Bulletin board
+1 Whiteboard | White board | Black board | Cork board | Noticeboard
+1 Blackboard | Chalkboard
+1 Pinboard | Corkboard | Notice board | Bulletin board
 1 Hooks | Hook | Coat hooks | Key hooks | Key rack | Coat rack | Hat rack | Towel hooks | Towel rail
 2 Wallpaper | Wall paper | Wall sticker | Wall stickers | Wall decals | Decals | Mural | Murals
 2 Lights | Wall light | Wall lamp | Sconce | Sconces | Fairy lights | String lights | Neon sign | LED strip
-2 Air conditioner | Air con | Aircon | Split system | Heater | Wall heater | Fan | Thermostat
+2 Air conditioner | Air con | Aircon | Split system
+2 Heater | Wall heater
+2 Fan
+2 Thermostat
 2 Smoke alarm | Smoke detector | Fire alarm | Alarm panel | Intercom | Doorbell | Security camera
 2 Map | Maps | World map | Map of the world
 2 Flag | Flags | Banner | Banners | Bunting | Pennant | Team flag | Footy scarf | Scarf
@@ -28,7 +33,7 @@ rules: Anything people hang, mount, pin or stick on a wall at home, school or wo
 2 Rules | Class rules | House rules | Sign | Signs | Exit sign | Warning sign | Welcome sign
 2 Plates | Decorative plates | Plate | China plates
 2 Wreath | Christmas wreath | Christmas decorations | Christmas stocking | Stockings | Halloween decorations | Easter decorations | Birthday banner | Streamers | Balloons
-2 Tapestry | Tapestries | Wall hanging | Wall hangings | Rug | Quilt | Macramé | Macrame | Weaving
+2 Wall hanging | Tapestry | Tapestries | Wall hangings | Rug | Quilt | Macramé | Macrame | Weaving
 2 Plant | Plants | Hanging plant | Hanging plants | Pot plant | Vertical garden | Planter | Air plant | Staghorn
 2 Guitar | Guitars | Guitar hook | Ukulele | Instruments
 2 Bike | Bike rack | Bike hook | Surfboard | Surfboard rack | Skateboard | Skateboard rack :: Hung up in the garage.
@@ -48,7 +53,11 @@ rules: Anything people hang, mount, pin or stick on a wall at home, school or wo
 2 Mailbox | Letterbox | Letter box | House number | Number plate | Street number | Name plate | Plaque | Plaques
 2 Gutter | Downpipe | Drainpipe | Spouting
 2 Mosquito net | Fly screen | Flyscreen | Insect screen
-2 Gecko | Geckos | Spider | Spiders | Huntsman | Lizard | Moth | Mozzie | Mosquito | Fly | Flies :: Uninvited wall visitors.
+2 Gecko | Geckos | Lizard :: Uninvited wall visitors.
+2 Spider | Spiders | Huntsman
+2 Moth
+2 Mosquito | Mozzie
+2 Fly | Flies
 3 Dartboard | Dart board | Darts
 3 Basketball hoop | Hoop | Netball ring | Ring
 3 Hammock hook | Swing hook
@@ -63,13 +72,18 @@ rules: Anything people hang, mount, pin or stick on a wall at home, school or wo
 3 Skateboard deck | Snowboard
 3 Postcards | Postcard | Cards | Birthday cards | Greeting cards | Christmas cards
 3 Quote | Quotes | Inspirational quote | Word art | Canvas | Canvas print | Canvases
-3 Washi tape | Blu Tack | Blu-tack | Blue tack | Command hooks | Command strips | Drawing pins | Thumbtacks | Thumb tacks | Push pins | Pins :: What holds it all up.
+3 Washi tape | Blu-tack | Thumb tacks :: What holds it all up.
+3 Blu Tack | Blue tack
+3 Command hooks | Command strips
+3 Drawing pins | Thumbtacks | Push pins | Pins
 3 Stained glass | Suncatcher | Sun catcher
 3 Antique | Antiques | Old tools | Old sign | Tin sign
 3 Hanging basket | Hanging baskets
 3 Taxidermy | Butterfly collection | Bug collection | Framed butterflies
 3 Speakers | Wall speakers | Soundbar
-3 Router | Wi-Fi router | Modem | Meter box | Fuse box | Switchboard | Electricity meter
+3 Router | Wi-Fi router | Modem
+3 Meter box | Electricity meter
+3 Fuse box | Switchboard
 3 Bat house | Birdhouse | Bird house | Nest box | Bird feeder
 6 Sampler | Embroidery sampler | Cross-stitch sampler :: A piece of embroidery stitched by children long ago to practise their stitches, often with the alphabet, then framed and hung up.
 x Floor | Ceiling | Roof | Carpet | Bed | Couch | Sofa | Table | Fridge :: That is not hung on a wall.

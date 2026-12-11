@@ -120,7 +120,8 @@
     "Wet clothes",
     "Wet hair",
     "Drenched",
-    "Sopping wet"
+    "Sopping wet",
+    "Get wet"
    ],
    "tier": 1
   },
@@ -172,7 +173,8 @@
     "Read a book",
     "Book",
     "Books",
-    "Comics"
+    "Comics",
+    "Read"
    ],
    "tier": 2
   },
@@ -187,7 +189,8 @@
     "Crafts",
     "Art",
     "Play-Doh",
-    "Playdough"
+    "Playdough",
+    "Draw"
    ],
    "tier": 2
   },

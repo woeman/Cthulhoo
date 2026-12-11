@@ -108,13 +108,21 @@
     "Nutela",
     "Nutellar",
     "Chocolate hazelnut spread",
-    "Biscoff",
+    "Gianduja"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Biscoff",
+   "aliases": [
     "Biscoff spread",
     "Cookie butter",
-    "Speculoos",
-    "Gianduja",
-    "Milo spread"
+    "Speculoos"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Milo spread",
    "tier": 2
   },
   {
@@ -258,22 +266,60 @@
     "Hommus",
     "Houmous",
     "Humus",
-    "Hummous",
-    "Baba ganoush",
-    "Baba ghanoush",
-    "Tzatziki",
-    "Taramasalata",
-    "Tarama",
-    "Dip",
-    "Beetroot dip",
-    "French onion dip",
-    "Tapenade",
-    "Olive tapenade",
-    "Pesto",
-    "Basil pesto",
-    "Tahini",
-    "Muhammara"
+    "Hummous"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Baba ganoush",
+   "aliases": [
+    "Baba ghanoush"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tzatziki",
+   "tier": 3
+  },
+  {
+   "answer": "Taramasalata",
+   "aliases": [
+    "Tarama"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Beetroot dip",
+   "tier": 3
+  },
+  {
+   "answer": "French onion dip",
+   "tier": 3
+  },
+  {
+   "answer": "Tapenade",
+   "aliases": [
+    "Olive tapenade"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pesto",
+   "aliases": [
+    "Basil pesto"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Tahini",
+   "tier": 3
+  },
+  {
+   "answer": "Muhammara",
+   "tier": 3
+  },
+  {
+   "answer": "Dip",
    "tier": 3
   },
   {
@@ -281,22 +327,52 @@
    "aliases": [
     "Liver pâté",
     "Chicken liver pâté",
-    "Liverwurst",
-    "Rillettes",
-    "Foie gras",
-    "Potted meat",
-    "Meat paste",
-    "Fish paste",
-    "Peck's paste",
-    "Anchovette",
-    "Devon paste",
-    "Salmon paste",
-    "Gentleman's Relish",
-    "Potted shrimp",
-    "Terrine",
-    "Leberwurst",
-    "Teewurst"
+    "Pecks paste"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Liverwurst",
+   "aliases": [
+    "Leberwurst"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rillettes",
+   "tier": 3
+  },
+  {
+   "answer": "Foie gras",
+   "tier": 3
+  },
+  {
+   "answer": "Meat paste",
+   "aliases": [
+    "Potted meat",
+    "Devon paste"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Fish paste",
+   "aliases": [
+    "Anchovette",
+    "Salmon paste",
+    "Gentleman's Relish"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Potted shrimp",
+   "tier": 3
+  },
+  {
+   "answer": "Terrine",
+   "tier": 3
+  },
+  {
+   "answer": "Teewurst",
    "tier": 3
   },
   {

@@ -6,7 +6,7 @@ Rules: Any animal, machine, building, object or character that has wings, real o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (54 answers)
+## Accepted now (61 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fairy — Fairies | Tinker Bell
 - Moth — Moths
 
-### Tier 2: common (31)
+### Tier 2: common (37)
 
 - Eagle — Eagles | Wedge-tailed eagle | Bald eagle
 - Dragonfly — Dragonflies | Damselfly
@@ -34,7 +34,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cicada — Cicadas | Locust | Locusts | Grasshopper
 - Owl — Owls
 - Parrot — Parrots | Cockatoo | Galah | Budgie | Rosella | Lorikeet
-- Magpie — Crow | Raven | Pigeon | Seagull | Gull | Sparrow | Robin
+- Magpie
+- Crow
+- Raven
+- Pigeon
+- Seagull — Gull
+- Sparrow
+- Robin
 - Duck — Ducks | Goose | Geese | Swan | Swans
 - Chicken — Chickens | Hen | Rooster | Chook | Chooks | Turkey
 - Penguin — Penguins
@@ -52,17 +58,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gargoyle — Gargoyles
 - Sugar glider — Flying squirrel
 - Flying fish
-- Manta ray — Stingray | Ray
+- Ray — Manta ray | Stingray
 - Red Bull
 - Chicken wings — Hot wings | Buffalo wings | Wings
 - Car wing — Spoiler | Rear wing | Racing car wing | F1 car
 
-### Tier 3: known to fans (12)
+### Tier 3: known to fans (13)
 
 - Termite — Flying ant | Flying ants | Alate
 - Lacewing — Mayfly | Caddisfly | Stonefly
 - Pterodactyl — Pterosaur | Pteranodon | Archaeopteryx
-- Hermes — Mercury | Winged sandals | Icarus
+- Hermes — Mercury | Winged sandals
+- Icarus
 - Snitch — Golden Snitch
 - Hedwig — Fawkes
 - Wing nut

@@ -24,7 +24,7 @@ rules: Anything you would see, do or find in an art gallery or art museum, from 
 2 Rope | Ropes | Barriers | Velvet rope | Do not touch | Do not touch signs | Glass cases | Display cases
 2 Exhibitions | Exhibition | Exhibit | Exhibits | Installation | Installations | Collection
 2 Modern art | Abstract art | Contemporary art | Pop art | Impressionism | Ancient art
-2 Mona Lisa | Starry Night | Sunflowers | The Scream | Blue Poles | Famous paintings
+2 Famous paintings | Mona Lisa | Starry Night | Sunflowers | The Scream | Blue Poles
 2 Canvas | Canvases | Oil paint | Paint | Brushstrokes | Watercolours | Acrylics
 2 Map | Gallery map | Floor plan | Brochure | Catalogue | Program
 2 Café | Cafe | Coffee | Restaurant | Lunch
@@ -33,13 +33,14 @@ rules: Anything you would see, do or find in an art gallery or art museum, from 
 2 Students sketching | Sketchbooks | Sketchbook | Easel | Easels
 2 Video art | Screens | Projections | Light installation | Sound art
 2 Pottery | Ceramics | Vases | Vase | Bowls
-2 Tapestries | Tapestry | Textiles | Quilts | Weaving
+2 Textiles | Tapestries | Tapestry | Quilts | Weaving
 2 Aboriginal art | Dot paintings | Dot painting | Bark paintings | Indigenous art
 2 Masks | Jewellery | Gold | Ancient objects | Artefacts | Artifacts
 2 Glass art | Stained glass | Mosaics | Mosaic | Murals | Mural
 2 Curator | Curators | Conservator | Restorer | Gallery staff | Volunteers
 2 Quiet | Silence | Whispering | Echoes | Footsteps
-2 Openings | Opening night | Wine | Canapés | Art critics | Critic
+2 Openings | Opening night | Wine | Canapés
+2 Art critics | Critic
 3 Archibald Prize | The Archibald | Archibald portraits
 3 Triptych | Diptych | Fresco | Frescoes
 3 Pedestal | Plinth | Plinths

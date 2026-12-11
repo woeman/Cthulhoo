@@ -6,7 +6,7 @@ Rules: Any plant, animal, fungus, landform or thing people bring or build in a f
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (117 answers)
+## Accepted now (130 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Moss — Mossy | Lichen | Mosses
 - Stick — Sticks | Branch | Branches | Twig | Twigs | Log | Logs
 
-### Tier 2: common (69)
+### Tier 2: common (74)
 
 - Fox — Foxes | Red fox
 - Wolf — Wolves | Wolfs | Wolfe
@@ -33,7 +33,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Possum — Possums | Opossum | Ringtail possum | Brushtail possum | Sugar glider
 - Wombat — Wombats | Wombatt
 - Kangaroo — Wallaby | Wallabies | Pademelon | Tree kangaroo
-- Lyrebird — Kookaburra | Kookaburras | Cockatoo | Cockatoos | Rosella | Parrot | Parrots
+- Lyrebird
+- Kookaburra — Kookaburras
+- Cockatoo — Cockatoos
+- Rosella — Parrot | Parrots
 - Woodpecker — Woodpeckers
 - Eagle — Hawk | Falcon | Bird of prey
 - Snake — Snakes | Python | Carpet python
@@ -85,7 +88,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bridge — Wooden bridge | Rope bridge | Swing bridge
 - Sign — Signpost | Map board | Trail marker
 - Picnic table — Picnic | Bench | Barbecue | BBQ
-- Lumberjack — Logger | Woodcutter | Axe | Chainsaw | Saw
+- Lumberjack — Logger | Woodcutter
+- Axe
+- Chainsaw — Saw
 - Firewood — Wood pile | Kindling | Fallen tree
 - Feather — Feathers | Eggs | Egg
 - Footprints — Animal tracks | Paw prints | Tracks
@@ -95,7 +100,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Seeds — Seed | Seedling | Sapling | Saplings
 - Fruit — Wild fruit | Apples | Figs | Fig tree
 
-### Tier 3: known to fans (37)
+### Tier 3: known to fans (45)
 
 - Glow worm — Glow worms | Fireflies | Firefly
 - Cassowary — Cassowaries
@@ -110,12 +115,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pheasant — Grouse | Turkey | Brush turkey | Bush turkey
 - Cuckoo — Cuckoos | Nightingale | Robin | Wren | Thrush | Magpie | Whipbird | Bellbird
 - Kiwi — Kiwis | Kea | Kākā | Tūī
-- Weta — Wetas | Stick insect | Stick insects | Praying mantis | Cicada | Cicadas
+- Weta — Wetas
+- Stick insect — Stick insects
+- Praying mantis
+- Cicada — Cicadas
 - Centipede — Centipedes | Millipede | Millipedes
 - Strangler fig — Strangler figs | Banyan | Banyan tree | Moreton Bay fig
 - Redwood — Redwoods | Sequoia | Giant sequoia
 - Mountain ash — Kauri | Huon pine | Antarctic beech | Myrtle beech
-- Birch — Birch tree | Silver birch | Maple | Maple tree | Willow | Elm | Beech | Ash tree
+- Birch — Birch tree | Silver birch
+- Maple — Maple tree
+- Willow
+- Elm
+- Beech
+- Ash tree
 - Palm — Palms | Bangalow palm | Cabbage palm
 - Bamboo — Bamboo forest
 - Pitcher plant — Venus flytrap | Carnivorous plant

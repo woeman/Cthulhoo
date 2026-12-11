@@ -48,7 +48,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Laptop — Tablet | iPad
 - Nail file — Nail clippers | Tweezers | Emery board
 - Mask — Face mask | Masks
-- Inhaler — Puffer | Asthma puffer | EpiPen
+- Inhaler — Puffer | Asthma puffer | Epipen
 - Reusable bag — Shopping bag | Tote bag | Fold-up bag | Green bag
 - Coffee cup — Keep cup | Reusable cup
 - Toothbrush — Toothpaste | Floss | Breath mints | Breath spray

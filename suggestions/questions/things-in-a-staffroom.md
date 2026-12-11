@@ -6,7 +6,7 @@ Rules: Anything commonly found in a staffroom, tearoom or break room at a school
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (81 answers)
+## Accepted now (90 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Teachers — Teacher | Staff | Workers | Colleagues | Co-workers | Principal | Boss
 - Sink — Kitchen sink | Sinks | Dishes in the sink | Dirty dishes | Dishes
 
-### Tier 2: common (40)
+### Tier 2: common (42)
 
 - Milk — Milk carton | Bottle of milk | Out-of-date milk | Soy milk | Oat milk | Almond milk
 - Sugar — Sugar bowl | Sweetener | Sugar sachets | Sugar jar
@@ -59,17 +59,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Footy tipping — Footy tipping sheet | Tipping ladder | Sweepstake | Melbourne Cup sweep | Sweep
 - Union noticeboard — Union notice | Union rep | Workplace rights poster | Fair Work poster
 - Staff meeting — Meetings | Meeting agenda | Agenda | Minutes
-- Kris Kringle — Secret Santa | Christmas tree | Decorations | Tinsel
+- Kris Kringle — Secret Santa
+- Christmas tree
+- Decorations — Tinsel
 - Container — Containers | Tupperware | Lunch containers | Plastic containers | Lost containers
 - Spare uniform — Uniforms | Name badges | Lanyards | Lanyard
 - Marking — Exercise books | Workbooks | Test papers | Assignments | Piles of marking | Marking pile
 - Pens — Pen | Pencils | Red pens | Stationery | Stapler | Sticky tape | Scissors | Highlighters
 - Laminator — Laminating | Laminated signs | Laminating pouches
 
-### Tier 3: known to fans (26)
+### Tier 3: known to fans (33)
 
 - Honour board — Photo board | Staff photos | Staff photo board | Who's who board
-- Toastie press — Pie warmer | Hot plate | Stove | Oven | Cooktop | Air fryer
+- Toastie press
+- Pie warmer
+- Stove — Hot plate | Cooktop
+- Oven
+- Air fryer
 - Coffee club — Coffee kitty | Tea money | Tea fund | Honesty box | Social club tin
 - Bulk biscuit box — Assorted creams | Monte Carlos | Kingstons | Scotch Finger | Scotch Fingers | Iced VoVos | Mint Slice
 - Vegemite — Peanut butter | Butter | Margarine | Jam | Honey | Spreads
@@ -89,7 +95,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sign-in book — Visitor sign-in | Daily organiser
 - Charity chocolates — Fundraiser chocolates | Chocolate box fundraiser | Fundraising chocolates
 - Book swap — Book shelf | Library shelf
-- Dartboard — Table tennis | Ping pong | Foosball | Pool table
+- Dartboard
+- Table tennis — Ping pong
+- Foosball
+- Pool table
 - Massage chair — Bean bag | Nap pod
 - Recycling — Bottle return | Container deposit bin | Cans | Soft drink cans
 - Cordial — Juice | Soft drink | Bottled water

@@ -12,7 +12,8 @@ section: Starters
 1 Secretary | Personal assistant | PA | Executive assistant | EA | Assistant
 2 CFO | Chief financial officer | Finance director
 2 COO | Chief operating officer
-2 CTO | Chief technology officer | CIO | Chief information officer
+2 CTO | Chief technology officer
+2 CIO | Chief information officer
 2 CMO | Chief marketing officer | Marketing manager | Marketing director
 2 Chair | Chairman | Chairwoman | Chairperson | Chair of the board
 2 Director | Board member | Non-executive director
@@ -27,7 +28,9 @@ section: Starters
 2 Analyst | Business analyst | Financial analyst | Data analyst
 2 Consultant
 2 Administrator | Admin assistant | Office manager | Clerk | Office worker
-2 Intern | Graduate | Trainee | Apprentice | Work experience
+2 Intern | Trainee | Work experience
+2 Apprentice
+2 Graduate
 2 Engineer | Software engineer | Developer | Programmer
 2 Designer
 2 Project manager

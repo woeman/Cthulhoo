@@ -6,7 +6,7 @@ Rules: Any food or treat that mostly tastes sweet, like lollies, cake, fruit or 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (93 answers)
+## Accepted now (113 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jelly — Jello | Jelly cups
 - Fairy floss — Cotton candy | Candy floss
 
-### Tier 2: common (52)
+### Tier 2: common (64)
 
 - Banana — Bananas | Bananna
 - Apple — Apples | Toffee apple | Candy apple
@@ -61,7 +61,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Juice — Orange juice | Apple juice | Cordial | Fruit juice
 - Ice block — Icy pole | Paddle Pop | Ice lolly | Popsicle | Zooper Dooper | Splice | Calippo
 - Sundae — Banana split | Ice cream sundae
-- Trifle — Tiramisu | Cheesecake | Mousse | Chocolate mousse | Pudding | Sticky date pudding | Rice pudding | Bread and butter pudding
+- Trifle
+- Tiramisu
+- Cheesecake
+- Mousse — Chocolate mousse
+- Pudding — Sticky date pudding | Rice pudding | Bread and butter pudding
 - Fairy bread — Hundreds and thousands | Sprinkles
 - Honeycomb — Hokey pokey | Violet Crumble
 - Scones — Scone | Jam and cream
@@ -72,17 +76,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Condensed milk — Sweetened condensed milk
 - Yoghurt — Yogurt | Frozen yoghurt | Froyo
 - Cereal — Coco Pops | Froot Loops | Fruit Loops | Nutri-Grain | Frosties | Honey Puffs
-- Muesli bar — Muesli bars | Granola bar | LCMs | Rice Bubble slice | Chocolate crackles | Chocolate crackle
+- Muesli bar — Muesli bars | Granola bar
+- LCMs — Rice Bubble slice
+- Chocolate crackles — Chocolate crackle
 - Slice — Caramel slice | Hedgehog slice | Rocky road | Lolly cake
 - Gingerbread — Gingerbread man | Ginger nuts
-- Shortbread — Macarons | Macaron | Macaroons | Coconut ice
+- Shortbread
+- Macarons — Macaron | Macaroons
+- Coconut ice
 - Berries — Blueberries | Raspberries | Blackberries
-- Kiwi fruit — Kiwi | Passionfruit | Papaya | Pawpaw | Lychee | Lychees | Dragon fruit
+- Kiwi fruit — Kiwi
+- Passionfruit
+- Papaya — Pawpaw
+- Lychee — Lychees
+- Dragon fruit
 - Candy cane — Candy canes | Christmas pudding | Mince pies | Gingerbread house | Easter eggs | Easter egg | Hot cross buns
 
-### Tier 3: known to fans (22)
+### Tier 3: known to fans (30)
 
-- Baklava — Turkish delight | Halva | Nougat
+- Baklava
+- Turkish delight
+- Halva
+- Nougat
 - Mochi — Red bean buns | Taiyaki | Dorayaki
 - Gulab jamun — Jalebi | Barfi | Ladoo | Laddu | Kheer
 - Bubble tea — Boba
@@ -90,7 +105,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eclair — Eclairs | Profiteroles | Cream puff | Cream puffs
 - Apple crumble — Crumble | Cobbler | Apple strudel | Strudel
 - Fruit mince — Christmas cake | Fruitcake
-- Golden Gaytime — Magnum | Drumstick | Bubble O' Bill | Weis bar | Choc top
+- Golden Gaytime
+- Magnum
+- Drumstick
+- Bubble O' Bill
+- Weis bar
+- Choc top
 - Sherbet — Wizz Fizz | Sherbert
 - Musk sticks — Milk bottles | Bananas lollies | Strawberries and cream | Pineapple lumps | Minties | Fantales | Jaffas | Clinkers
 - Chocolate frog — Freddo Frog | Caramello Koala | Polly Waffle

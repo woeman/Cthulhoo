@@ -6,11 +6,11 @@ Rules: Any money that has stopped being legal tender, from ancient coins to curr
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (322 answers)
+## Accepted now (323 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (13)
+### Tier 1: what most people say (14)
 
 - Deutsche Mark — Deutschmark | West German mark | Mark of Germany
 - Mark
@@ -24,7 +24,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peseta — Spanish peseta | Pesetas | Peseta española
 - Shilling — Shillings | Bob | Australian shilling | British shilling | Two-shilling | Florin two shillings | Shilling coin
 - Australian pound — Aussie pound | Pound Scots | Pound Australian | Commonwealth pound | Scottish pound | Scots pound
-- Guilder — Dutch guilder | Gulden | Florin | Guilders | Netherlands guilder | Gilder | Guilder Dutch | Two-bob bit | Two bob
+- Guilder — Dutch guilder | Gulden | Florin | Guilders | Netherlands guilder | Gilder | Guilder Dutch
+- Two-bob bit — Two bob
 
 ### Tier 2: common (178)
 

@@ -6,7 +6,7 @@ Rules: Any object, building part or thing that is commonly made from copper, or 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (60 answers)
+## Accepted now (61 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,10 +21,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jewellery — Jewelry | Bracelet | Bracelets | Copper bracelet | Bangle | Ring | Rings | Necklace | Earrings
 - Kettle — Kettles | Teapot | Tea kettle
 
-### Tier 2: common (28)
+### Tier 2: common (29)
 
 - Motor — Motors | Electric motor | Generator | Generators | Dynamo
-- Transformer — Transformers | Coil | Coils | Electromagnet | Electromagnets | Windings
+- Transformer — Transformers | Coil | Coils | Windings
+- Electromagnet — Electromagnets
 - Circuit board — Circuit boards | PCB | Printed circuit board | Computer chip | Microchip | Circuits
 - Battery — Batteries | Battery terminals
 - Phone — Phones | Mobile phone | Smartphone | Computer | Laptop | Electronics

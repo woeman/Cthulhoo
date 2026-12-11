@@ -6,7 +6,7 @@ Rules: Anything a business commonly pays to sponsor in exchange for its name or 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (64 answers)
+## Accepted now (67 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Races — Race | Car racing | Formula 1 | F1 | Motor racing | Horse races | Marathons | Marathon
 - YouTubers — YouTube videos | Influencers | Podcasts | Podcast | Streamers | Content creators | Videos
 
-### Tier 2: common (40)
+### Tier 2: common (43)
 
 - Schools — School events | School sport | School fete | School awards | School programs
 - Scholarships — Scholarship | Bursaries | Prizes | Awards | Awards nights | Grants
@@ -31,7 +31,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Theatre — Theatre shows | Plays | Musicals | Opera | Ballet | Orchestras | Symphony orchestra
 - Film festivals — Film festival | Movie premieres | Films
 - Conferences — Conference | Expos | Trade shows | Summits
-- Olympics — Olympic Games | Commonwealth Games | World Cup | Paralympics
+- Olympics — Olympic Games
+- Commonwealth Games
+- World Cup
+- Paralympics
 - Cricket — Test cricket | Cricket series | Big Bash
 - Golf tournaments — Golf | Golf day | Golf days | Holes in one
 - Tennis — Australian Open | Tennis tournaments

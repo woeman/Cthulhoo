@@ -253,19 +253,32 @@
    "answer": "Doubloons",
    "aliases": [
     "Doubloon",
-    "Pieces of eight",
-    "Piece of eight",
-    "Jewels",
+    "Coins"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jewels",
+   "aliases": [
     "Gems",
     "Pearls",
     "Necklaces",
     "Rubies",
     "Emeralds",
     "Diamonds",
-    "Crown",
-    "Silver",
-    "Coins"
+    "Crown"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Pieces of eight",
+   "aliases": [
+    "Piece of eight"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silver",
    "tier": 2
   },
   {

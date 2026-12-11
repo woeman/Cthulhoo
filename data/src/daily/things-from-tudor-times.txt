@@ -207,7 +207,11 @@ rules: Any real person, object, place, event, custom or idea from England under 
 3 Apprentice | Apprentices
 3 Guilds | Guild
 3 Mercers | Mercer
-3 Groats | Groat | Shilling | Sovereign | Angel coin | Testoon
+3 Groats | Groat
+3 Shilling
+3 Sovereign
+3 Angel coin
+3 Testoon
 3 Debasement | Great Debasement
 3 Gillyflowers | Gillyflower
 3 Sugar | Sugar teeth | Black teeth

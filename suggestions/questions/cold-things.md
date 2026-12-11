@@ -6,7 +6,7 @@ Rules: Anything that is cold, keeps things cold, or is a cold place, as people u
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (120 answers)
+## Accepted now (132 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Penguin — Penguins | Pengiun | Pengwin
 - Antarctica — South Pole | Antartica | Antarctic
 
-### Tier 2: common (62)
+### Tier 2: common (74)
 
 - North Pole — Arctic | Artic
 - Polar bear — Polar bears
@@ -32,13 +32,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Frost — Frosty morning | Frosty grass | Jack Frost
 - Hail — Hailstones | Hailstone | Sleet
 - Igloo — Igloos | Iglu
-- Elsa — Frozen | Olaf | Anna
+- Elsa — Frozen
+- Olaf
+- Anna
 - Esky — Cooler | Ice box | Chilly bin | Ice pack | Ice packs | Cool box | Freezer brick
-- Slushie — Slushy | Slurpee | Frozen Coke | Slush puppy | Thickshake | Milkshake | Smoothie
+- Slushie — Slushy | Slurpee | Frozen Coke | Slush puppy
+- Milkshake — Thickshake
+- Smoothie
 - Cold drink — Cold water | Iced water | Ice water | Iced tea | Iced coffee | Cold milk | Ice cold drink
 - Frozen peas — Frozen food | Frozen chips | Frozen pizza | Ice cream cake
 - Snow cone — Shaved ice | Bingsu | Granita | Sorbet | Frozen yoghurt | Froyo
-- Air conditioner — Air con | Air conditioning | AC | Fan | Cooler fan
+- Air conditioner — Air con | Air conditioning | AC
+- Fan — Cooler fan
 - Cold shower — Cold bath | Ice bath
 - Ocean — Sea | Cold sea | Cold water swim | Beach in winter
 - Mountain — Mountains | Snowy mountains | Mountain top | Snow fields | Ski slopes | Ski field
@@ -49,7 +54,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cold feet — Cold toes
 - Cold nose
 - Runny nose
-- A cold — Common cold | Flu | Sniffles | Chills | Shivers | Shivering
+- A cold — Common cold | Sniffles
+- Flu
+- Shivers — Chills | Shivering
 - Seal — Seals
 - Walrus
 - Arctic fox
@@ -86,7 +93,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Frozen lake — Frozen pond | Frozen river | Ice sheet | Permafrost | Tundra
 - Yeti — Abominable snowman | Bigfoot in the snow
 - Snow globe
-- Beanie — Gloves | Scarf | Mittens | Winter coat | Puffer jacket | Earmuffs | Ugg boots | Uggs
+- Beanie
+- Gloves — Mittens
+- Scarf
+- Winter coat — Puffer jacket
+- Earmuffs
+- Ugg boots — Uggs
 
 ### Tier 3: known to fans (47)
 

@@ -42,13 +42,17 @@ rules: Any warm, filling or nostalgic food people eat to feel better, from any c
 2 Chicken parmigiana | Parmi | Parma | Chicken parma | Chicken parmi | Parmy
 2 Chicken schnitzel | Schnitzel | Schnitty | Snitzel
 2 Curry | Butter chicken | Chicken curry | Korma | Tikka masala | Chicken tikka masala | Dal | Dhal | Daal
-2 Ramen | Noodles | Instant noodles | Two-minute noodles | 2 minute noodles | Maggi noodles | Pho | Laksa | Udon
+2 Noodles | Ramen | Instant noodles | Two-minute noodles | 2 minute noodles | Maggi noodles | Pho | Laksa | Udon
 2 Fried rice | Rice | Congee | Jook | Rice porridge
 2 Dumplings | Dumpling | Gyoza | Dim sims | Dim sim | Bao | Pierogi
 2 Risotto | Mushroom risotto
 2 Pasta | Carbonara | Fettuccine alfredo | Alfredo | Penne | Pasta bake | Tuna bake | Tuna mornay | Gnocchi
 2 Chilli con carne | Chili | Chilli | Chili con carne
-2 Nachos | Tacos | Burritos | Quesadilla | Enchiladas
+2 Nachos
+2 Tacos
+2 Burritos
+2 Quesadilla
+2 Enchiladas
 2 Pot roast | Braise | Slow-cooked lamb | Slow cooker | Lamb shanks | Beef cheeks
 2 Corned beef | Silverside | Corned beef and white sauce
 2 Bacon and eggs | Eggs | Scrambled eggs | Boiled eggs | Soldiers | Eggs and soldiers | Fried eggs | Omelette | Egg on toast
@@ -57,7 +61,9 @@ rules: Any warm, filling or nostalgic food people eat to feel better, from any c
 2 Poutine | Cheesy chips | Gravy and chips | Chips and gravy | Loaded fries
 2 Popcorn | Chips and dip | Crisps | Potato chips
 2 Jelly | Jelly and custard | Trifle | Fairy bread
-2 Milkshake | Milo | Hot Milo | Warm milk | Milk and honey
+2 Milkshake
+2 Milo | Hot Milo
+2 Warm milk | Milk and honey
 2 Tea | Cup of tea | Cuppa | Chai | Chai latte
 3 Bubble and squeak
 3 Toad in the hole

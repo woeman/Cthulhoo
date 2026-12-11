@@ -25,7 +25,11 @@ rules: Any item, service, job or task that commonly goes with moving to a new ho
 2 Inspection | Condition report | Final inspection | Entry condition report | Exit inspection | Rental inspection
 2 Electricity | Power | Connect power | Utilities | Gas | Water | Connect utilities | Disconnect utilities
 2 Internet | Wi-Fi | WiFi | NBN | Broadband | Phone | Modem | Router
-2 Driver's licence | Licence | Rego | Car registration | Update licence | Electoral roll | Enrolment | Medicare | Bank | Bank details
+2 Driver's licence | Licence | Update licence
+2 Rego | Car registration
+2 Electoral roll | Enrolment
+2 Medicare
+2 Bank | Bank details
 2 Mail | Post | Mail redirection service | Australia Post | Post office box | PO box | Letterbox
 2 Garage sale | Selling stuff | Decluttering | Declutter | Op shop | Donating | Charity bins | Facebook Marketplace | Marketplace | Gumtree
 2 Rubbish | Skip bin | Skip | Tip run | Tip | Hard rubbish | Council clean-up | Rubbish bags | Garbage bags | Bin bags

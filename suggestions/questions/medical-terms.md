@@ -6,7 +6,7 @@ Rules: Any real word doctors and nurses use about illness, the body or treatment
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (262 answers)
+## Accepted now (267 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pulse — Heart rate | Heartbeat | Pluse
 - Surgery — Operation | Surgical | Surgury
 
-### Tier 2: common (95)
+### Tier 2: common (98)
 
 - Prognosis
 - Chronic — Acute
@@ -76,7 +76,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cream — Ointment | Lotion
 - Inhaler — Puffer | Ventolin | Asthma puffer
 - Insulin
-- Paracetamol — Ibuprofen | Aspirin | Panadol | Nurofen
+- Paracetamol — Panadol
+- Ibuprofen — Nurofen
+- Aspirin
 - Asthma
 - Diabetes — Diabetic
 - Cancer — Tumour | Tumor
@@ -84,7 +86,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pneumonia — Bronchitis
 - Flu — Influenza | Cold | Common cold
 - Rash — Hives | Itch | Itchy
-- Nausea — Vomiting | Vomit | Spew
+- Nausea
+- Vomiting — Vomit | Spew
 - Diarrhoea — Diarrhea | Constipation
 - Dehydration — Dehydrated
 - Headache — Migraine
@@ -121,7 +124,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Orthopaedics — Orthopedics | Orthopaedic
 - Obstetrics — Gynaecology | Gynecology | Obstetrician
 
-### Tier 3: known to fans (135)
+### Tier 3: known to fans (137)
 
 - Aetiology — Etiology
 - Pathogen — Pathogens
@@ -182,7 +185,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Incision
 - Scalpel
 - Forceps
-- Sterile — Sterilise | Sterilize | Antiseptic | Disinfectant
+- Sterile — Sterilise | Sterilize
+- Antiseptic
+- Disinfectant
 - Hygiene — Hand hygiene | Hand washing
 - Quarantine — Isolation
 - Herd immunity

@@ -6,7 +6,7 @@ Rules: Anything commonly carried in a ute's tray or tub, or fitted to the back o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (68 answers)
+## Accepted now (75 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -57,24 +57,30 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Canopy — Ute canopy | Tray | Tub | Tray back
 - Roof rack — Ladder rack | Rack
 
-### Tier 3: known to fans (14)
+### Tier 3: known to fans (20)
 
 - Sheep — Calf | Livestock | Goat | Pig | Poddy calf
 - Paint — Paint tins | Paint cans
 - Pipes — PVC pipe | Plumbing pipes | Pipe
-- Spotlights — Snorkel | UHF radio | CB radio | Aerial | Antenna
+- Spotlights
+- Snorkel
+- UHF radio — CB radio
+- Aerial — Antenna
 - Kayak — Canoe | Paddleboard
 - Water tank — Water container | Water drums
 - Generator
 - Jack — Car jack | Wheel brace
-- Recovery tracks — Maxtrax | Snatch strap | Winch
-- Akubra — Hat | Sunnies | Sunglasses
+- Recovery tracks — Maxtrax
+- Snatch strap
+- Winch
+- Akubra — Hat
+- Sunglasses — Sunnies
 - Lunchbox — Crib tin | Thermos
 - Mud — Dust
 - Wetsuit
 - Footy — Cricket bat | Cricket gear | Football
 
-### Tier 4: obscure (12)
+### Tier 4: obscure (13)
 
 - Compressor — Air compressor
 - Pressure washer — Gerni
@@ -82,7 +88,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shopping — Groceries
 - Christmas tree
 - Oil drum — 44 gallon drum | Drum
-- Plasterboard — Gyprock | Tiles
+- Plasterboard — Gyprock
+- Tiles
 - Scaffolding
 - Wheelie bin
 - Trampoline

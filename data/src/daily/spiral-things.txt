@@ -6,7 +6,8 @@ rules: Anything in nature, science, food or everyday life that is shaped like a 
 ---
 1 Snail shell | Snail | Snails | Snail shells
 1 Galaxy | Galaxies | Spiral galaxy | Milky Way | The Milky Way | Andromeda | Andromeda Galaxy
-1 Tornado | Tornadoes | Tornados | Twister | Whirlwind | Willy-willy | Dust devil
+1 Tornado | Tornadoes | Tornados | Twister
+1 Dust devil | Willy-willy | Whirlwind
 1 Cyclone | Hurricane | Typhoon | Cyclones | Hurricanes | Typhoons | Storm
 1 Spiral staircase | Spiral stairs | Staircase | Stairs | Circular staircase
 1 Spring | Springs | Coil | Coil spring | Mattress spring
@@ -19,7 +20,10 @@ rules: Anything in nature, science, food or everyday life that is shaped like a 
 2 Corkscrew | Cork screw | Wine opener
 2 Screw | Screws | Bolt | Drill bit | Auger
 2 Spiral notebook | Notebook | Spiral-bound notebook | Spiral binding
-2 Cinnamon scroll | Cinnamon roll | Scroll | Scrolls | Chelsea bun | Danish | Pinwheel scone
+2 Cinnamon scroll | Cinnamon roll | Scroll | Scrolls
+2 Chelsea bun
+2 Danish
+2 Pinwheel scone
 2 Swiss roll | Jelly roll | Roll cake | Sponge roll
 2 Fusilli | Spiral pasta | Rotini | Spirals | Pasta spirals
 2 Soft serve | Soft-serve ice cream | Ice cream swirl | Mr Whippy | Cone swirl
@@ -66,7 +70,8 @@ rules: Anything in nature, science, food or everyday life that is shaped like a 
 3 Barber pole | Barber's pole
 3 Spiral binding comb | Spiral bound book | Wire binding
 3 Tape measure | Measuring tape | Tape roll | Sticky tape roll
-3 Paper streamer | Streamers | Party streamer | Curling ribbon | Ribbon
+3 Paper streamer | Streamers | Party streamer
+3 Curling ribbon | Ribbon
 3 Apple peel | Orange peel | Spiral peel
 3 Spiral potato | Tornado potato | Potato twister | Curly fries | Spiralised zucchini | Zoodles
 3 Cheese twist | Cheese stick twist
@@ -89,11 +94,19 @@ rules: Anything in nature, science, food or everyday life that is shaped like a 
 3 Mattress coils | Box spring
 3 Celtic spiral | Triskele | Triskelion | Spiral tattoo
 3 Labyrinth | Maze | Spiral maze
-3 Aloe | Spiral aloe | Succulent | Romanesco | Romanesco broccoli
-3 Cauliflower | Broccoli | Artichoke | Cabbage | Rose | Roses | Rosebud
+3 Aloe | Spiral aloe | Succulent
+3 Romanesco | Romanesco broccoli
+3 Cauliflower
+3 Broccoli
+3 Artichoke
+3 Cabbage
+3 Rose | Roses | Rosebud
 3 Seed head | Dandelion | Coneflower
 3 Twisted willow | Corkscrew willow | Corkscrew hazel
-3 Bindweed | Morning glory | Honeysuckle | Wisteria | Hops
+3 Bindweed | Morning glory
+3 Honeysuckle
+3 Wisteria
+3 Hops
 3 Sea worm | Christmas tree worm | Fanworm | Feather duster worm
 4 Fibonacci spiral | Golden spiral | Golden ratio
 4 Logarithmic spiral | Archimedean spiral

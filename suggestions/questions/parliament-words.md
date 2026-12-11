@@ -6,7 +6,7 @@ Rules: Any common word or phrase for parliament's parts, processes, documents or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (97 answers)
+## Accepted now (99 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Government — Govt | Gov | Goverment | Govenment
 - Speaker — Mr Speaker | Madam Speaker | Speaker of the House
 
-### Tier 2: common (41)
+### Tier 2: common (43)
 
 - Senate — Senators | Senator | Upper house | Legislative Council
 - House of Representatives — Lower house | House of Reps | The House | Legislative Assembly | House of Commons
@@ -35,7 +35,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Amendment — Amendments | Amend
 - Motion — Motions | Move a motion
 - Division — Divisions | Call a division | Ring the bells | Division bells | Bells
-- Majority — Minority government | Hung parliament | Majority government
+- Majority — Majority government
+- Minority government
+- Hung parliament
 - Coalition — Coalitions | Coalition government
 - Party — Political party | Parties | Political parties | Party room
 - Whip — Whips | Party whip | Chief whip

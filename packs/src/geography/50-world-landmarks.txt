@@ -37,7 +37,9 @@ section: World
 2 Central Park
 2 Mount Rushmore
 2 Hollywood Sign | Hollywood
-2 Kremlin | Red Square | St Basil's Cathedral | Saint Basil's
+2 Kremlin
+2 Red Square
+2 St Basil's Cathedral | Saint Basil's
 2 Forbidden City
 2 Mount Fuji | Fuji | Fujisan
 2 Chichen Itza | Chichén Itzá
@@ -83,7 +85,9 @@ section: World
 2 Yellowstone | Old Faithful
 2 Alcatraz
 2 White House
-2 Lincoln Memorial | Washington Monument | Capitol
+2 Lincoln Memorial
+2 Washington Monument
+2 Capitol
 2 Disneyland | Disney World
 2 Stari Most | Charles Bridge | Chain Bridge
 2 Atomium | Manneken Pis

@@ -6,7 +6,7 @@ Rules: Anything worn, given, said, done or seen at a school or university gradua
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (58 answers)
+## Accepted now (60 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,12 +23,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Families — Family | Parents | Proud parents | Grandparents | Mum and Dad
 - Graduates — Graduate | Students | Grads | Graduands | Class
 
-### Tier 2: common (33)
+### Tier 2: common (35)
 
 - Stage — Podium | Lectern | Walking across the stage | Crossing the stage
 - Handshake — Shaking hands | Shake hands
 - Applause — Clapping | Cheering | Cheers | Standing ovation
-- Valedictorian — Dux | School captain | Class captain | Salutatorian
+- Valedictorian — Dux
+- School captain — Class captain
+- Salutatorian
 - Principal — Head teacher | Headmaster | Headmistress
 - Chancellor — Vice-chancellor | Dean | Professors | Lecturers
 - Guest speaker — Keynote speaker | Commencement speaker

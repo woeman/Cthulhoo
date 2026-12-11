@@ -26,7 +26,10 @@ rules: Any event, person, invention, fashion, toy, show, film, band or trend str
 2 Elvis | Elvis Presley
 2 The Supremes | Supremes | Diana Ross | Motown | Tamla Motown | The Temptations
 2 The Beach Boys | Beach Boys | Surf music | Surfing | Surfies
-2 Mods and Rockers | Mods | Rockers | Vespa | Lambretta | Scooters
+2 Mods and Rockers | Mods | Rockers
+2 Vespa
+2 Lambretta
+2 Scooters
 2 Mini | Mini Cooper | Austin Mini | Morris Mini
 2 Volkswagen Kombi | Kombi | VW Kombi | VW Beetle | Volkswagen Beetle | Beetle | Kombi van | VW van
 2 Ford Mustang | Mustang
@@ -50,7 +53,12 @@ rules: Any event, person, invention, fashion, toy, show, film, band or trend str
 2 Thunderbirds | Thunderbirds Are Go
 2 Batman TV series | Adam West | Batman 1966 | Batman and Robin
 2 Skippy the Bush Kangaroo | Skippy | Skippy the Kangaroo
-2 Bewitched | I Dream of Jeannie | Gilligan's Island | The Addams Family | The Munsters | Get Smart
+2 Bewitched
+2 I Dream of Jeannie
+2 Gilligan's Island
+2 The Addams Family
+2 The Munsters
+2 Get Smart
 2 Decimal currency | Decimal Day | Dollars and cents | Changeover to decimal | Dollar Bill
 2 Muhammad Ali | Cassius Clay | Ali
 2 1966 World Cup | World Cup 1966 | England win the World Cup | Bobby Moore | Geoff Hurst
@@ -64,24 +72,45 @@ rules: Any event, person, invention, fashion, toy, show, film, band or trend str
 2 Telstar | Telstar satellite | Satellite TV broadcast
 2 Concorde | Boeing 747 | Jumbo jet
 2 Che Guevara | Che
-2 Prague Spring | Cultural Revolution | Mao | Little Red Book
+2 Prague Spring
+2 Cultural Revolution | Mao | Little Red Book
 3 The Seekers | Seekers | Easybeats | The Easybeats | Normie Rowe | Bee Gees | Johnny O'Keefe | Col Joye
 3 The Who | The Kinks | Kinks | The Animals | The Doors | Jim Morrison | Janis Joplin | Jefferson Airplane | Grateful Dead | The Byrds | Simon & Garfunkel
 3 The Monkees | Monkees | The Mamas & the Papas | Mamas and the Papas
 3 Aretha Franklin | Aretha | Ray Charles | Otis Redding | Stevie Wonder | Little Stevie Wonder
-3 Psycho | Hitchcock | Alfred Hitchcock | The Birds
-3 2001: A Space Odyssey | 2001 A Space Odyssey | HAL 9000 | Planet of the Apes | Easy Rider | The Graduate | West Side Story | Lawrence of Arabia film | Dr Strangelove
+3 Psycho | Hitchcock | Alfred Hitchcock
+3 The Birds
+3 2001: A Space Odyssey | 2001 A Space Odyssey | HAL 9000
+3 Planet of the Apes
+3 Easy Rider
+3 The Graduate
+3 West Side Story
+3 Lawrence of Arabia film
+3 Dr Strangelove
 3 Malcolm X | Rosa Parks | Black Panthers | Selma | Selma marches
-3 Freedom Ride Australia | Charles Perkins | 1967 referendum | Wave Hill walk-off | Vincent Lingiari
+3 Freedom Ride Australia | Charles Perkins
+3 1967 referendum
+3 Wave Hill walk-off | Vincent Lingiari
 3 Sydney Opera House | Opera House building | Jørn Utzon | Utzon
 3 Beatles tour of Australia | Beatles in Australia | Beatles 1964 tour
 3 Hovercraft | Hovercraft crossing
 3 Polaroid | Instamatic | Kodak Instamatic
 3 Sea-Monkeys | Sea Monkeys
-3 Lego bricks | Lego | Matchbox cars | Hot Wheels
-3 Tupperware | Tupperware parties | Fondue | Prawn cocktail | Instant coffee | TV dinners
+3 Lego bricks | Lego
+3 Matchbox cars
+3 Hot Wheels
+3 Tupperware | Tupperware parties
+3 Fondue
+3 Prawn cocktail
+3 Instant coffee
+3 TV dinners
 3 Space-age fashion | Paco Rabanne | Pierre Cardin | Shift dress | PVC
-3 Nehru jacket | Kaftan | Kaftans | Love beads | Headbands | Sandals | Paisley
+3 Nehru jacket
+3 Kaftan | Kaftans
+3 Love beads
+3 Headbands
+3 Sandals
+3 Paisley
 3 Afro | Afros | Long hair | Mop-top | Mop top | Moptop
 3 Psychedelia | Psychedelic | Psychedelic art | Psychedelic rock
 3 Sit-ins | Love-in | Be-in | Draft card burning | Draft

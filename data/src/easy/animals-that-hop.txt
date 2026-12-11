@@ -50,7 +50,10 @@ rules: Any animal that moves by hopping, jumping or leaping, by its common name.
 3 Klipspringer
 3 Springhare | Springhaas
 3 Chamois
-3 Puma | Cougar | Mountain lion | Snow leopard | Caracal | Serval
+3 Puma | Cougar | Mountain lion
+3 Snow leopard
+3 Caracal
+3 Serval
 3 Fox | Red fox | Arctic fox
 3 Dunnart
 3 Antechinus

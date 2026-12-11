@@ -7,7 +7,9 @@ rules: Any object, machine or way of doing things that was common long ago but i
 1 Horse and cart | Horse and carriage | Horse and buggy | Cart | Carriage | Buggy | Wagon | Stagecoach
 1 Candle | Candles | Candlestick | Candel
 1 Typewriter | Type writer | Typewritter | Typwriter
-1 Quill | Quill pen | Feather pen | Ink and quill | Inkwell | Ink pot | Dip pen | Fountain pen
+1 Quill | Quill pen | Feather pen | Ink and quill | Dip pen
+1 Inkwell | Ink pot
+1 Fountain pen
 1 Telegram | Telegraph | Morse code | Telegrams
 1 Rotary phone | Dial phone | Landline | Old phone | Phone box | Phone booth | Telephone box | Payphone
 1 Record player | Gramophone | Vinyl | Records | Turntable | Phonograph | Gramaphone
@@ -16,7 +18,9 @@ rules: Any object, machine or way of doing things that was common long ago but i
 1 Steam train | Steam engine | Steam trains | Locomotive
 1 Letter | Letters | Writing letters | Pen pal | Snail mail
 2 Oil lamp | Kerosene lamp | Lantern | Gas lamp | Hurricane lamp
-2 Washboard | Wash tub | Mangle | Wringer | Copper | Washing copper
+2 Washboard | Wash tub
+2 Mangle | Wringer
+2 Copper | Washing copper
 2 Ice box | Icebox | Iceman
 2 Butter churn | Churn | Churning butter
 2 Spinning wheel | Loom
@@ -37,7 +41,8 @@ rules: Any object, machine or way of doing things that was common long ago but i
 2 Phone book | White Pages | Yellow Pages | Street directory | Gregory's | Melways | Paper map | Map
 2 Milkman | Milk bottles | Glass milk bottle | Milk float
 2 Coal fire | Fireplace | Wood stove | Coal stove | Fuel stove | Kerosene heater
-2 Outhouse | Outside toilet | Dunny | Long drop | Chamber pot | Thunderbox
+2 Outhouse | Outside toilet | Dunny | Long drop | Thunderbox
+2 Chamber pot
 2 Tin bath | Bathtub in front of the fire
 2 Cheque | Cheques | Cheque book | Checkbook
 2 Coins | Pennies | Penny | Shilling | Shillings | Pounds shillings and pence | Halfpenny | Ha'penny
@@ -63,7 +68,13 @@ rules: Any object, machine or way of doing things that was common long ago but i
 2 Hand-drawn map | Treasure map | Compass | Sextant | Telescope | Spyglass
 2 Washing line | Hills Hoist | Clothes peg | Pegs
 2 Hand mower | Push mower | Scythe | Sickle | Plough | Plow
-2 Billycart | Billy cart | Soapbox car | Hoop | Spinning top | Marbles | Jacks | Knucklebones | Yo-yo | Hopscotch
+2 Billycart | Billy cart | Soapbox car
+2 Hoop
+2 Spinning top
+2 Marbles
+2 Jacks | Knucklebones
+2 Yo-yo
+2 Hopscotch
 2 Ration book | Rations | Ration cards
 2 Gas mask
 2 School bell | Hand bell | Dunce cap | Ink monitor

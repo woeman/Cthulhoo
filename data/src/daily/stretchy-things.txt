@@ -10,7 +10,9 @@ rules: Anything elastic that stretches and springs back (or stretches a long way
 1 Slime | Slimes | Gak | Flubber | Silly Putty | Putty
 1 Bungee cord | Bungee | Bungy | Bungee rope | Occy strap | Ocky strap | Octopus strap | Bungee jumping
 1 Spandex | Lycra | Elastane | Stretch fabric
-1 Leggings | Tights | Stockings | Pantyhose | Yoga pants | Activewear | Stretch jeans
+1 Leggings | Yoga pants | Activewear
+1 Tights | Stockings | Pantyhose
+1 Stretch jeans
 1 Chewing gum | Gum | Bubble gum | Bubblegum
 1 Spring | Springs | Slinky | Coil
 1 Cheese | Melted cheese | Mozzarella | Pizza cheese | Cheese pull | Cheesy
@@ -48,7 +50,9 @@ rules: Anything elastic that stretches and springs back (or stretches a long way
 2 Bandage | Crepe bandage | Compression bandage | Tubigrip | Elastic bandage | Kinesio tape | Sports tape | Strapping tape
 2 Compression socks | Compression stockings | Flight socks
 2 Fitted sheet | Bed sheet
-2 Beanie | Knitted jumper | Jumper | Cardigan | Wool
+2 Beanie | Wool
+2 Knitted jumper | Jumper
+2 Cardigan
 2 Silicone | Silicone mould | Silicone cases | Phone case
 2 Jelly | Jelly worms | Gummy | Gummies | Snakes | Lollies | Sour straps | Licorice | Liquorice
 2 Eyelids | Earlobes | Lips | Cheeks
@@ -68,7 +72,10 @@ rules: Anything elastic that stretches and springs back (or stretches a long way
 3 Glutinous rice | Tteok
 3 Cheese strings | Cheestring | Cheese stick
 3 Hammock
-3 Mr Fantastic | Elastigirl | Plastic Man | Monkey D. Luffy | Luffy
+3 Mr Fantastic
+3 Elastigirl
+3 Plastic Man
+3 Monkey D. Luffy | Luffy
 3 Bra strap | Suspenders | Braces | Garter
 3 Jumping castle | Bouncy castle
 6 Resilin :: A rubbery protein found in insects. It powers a flea's jump and is one of the springiest materials known.

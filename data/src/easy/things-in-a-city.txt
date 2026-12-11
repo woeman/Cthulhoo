@@ -71,7 +71,9 @@ rules: Any building, vehicle, person, place or object you would expect to see in
 2 Tollway | Toll | Toll road
 2 Footbridge | Pedestrian bridge
 2 Square | Plaza | Town square | Mall walk
-2 Chinatown | Little Italy | Laneways | Alleys | Lanes
+2 Chinatown
+2 Little Italy
+2 Laneways | Alleys | Lanes
 2 Skyline | City lights | Rooftop | Rooftops
 2 Observation deck | Lookout | Sky tower | Viewing deck
 2 Ferris wheel | Big wheel | Eye

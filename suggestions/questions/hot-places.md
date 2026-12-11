@@ -6,7 +6,7 @@ Rules: Any country, region, city, desert or place well known for hot weather or 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (66 answers)
+## Accepted now (71 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - India — Indea | Delhi | New Delhi
 - Arizona — Phoenix | Phenix
 
-### Tier 2: common (46)
+### Tier 2: common (51)
 
 - Las Vegas — Vegas | Nevada | Mojave Desert | Mojave
 - Texas — Houston | Dallas
@@ -41,7 +41,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Libya — Al Aziziyah | Tripoli
 - Morocco — Marrakesh | Marrakech
 - Algeria — Tunisia
-- Mali — Timbuktu | Niger | Chad
+- Mali — Timbuktu
+- Niger
+- Chad
 - Ethiopia — Danakil Depression | Danakil
 - Kenya — Nairobi | Tanzania | Serengeti
 - Namibia — Namib Desert | Namib | Kalahari | Kalahari Desert
@@ -60,7 +62,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oodnadatta — Coober Pedy | Birdsville | Simpson Desert | Nullarbor | Nullarbor Plain
 - Cairns — Townsville | Mount Isa | Katherine | Kununurra
 - Broome — Pilbara | Port Hedland | Karratha | Kalgoorlie
-- Bourke — Back o' Bourke | Wilcannia | Broken Hill | Mildura
+- Bourke — Back o' Bourke
+- Wilcannia
+- Broken Hill
+- Mildura
 - Western Sydney — Penrith | Richmond
 - Rockhampton — Longreach | Winton | Cloncurry
 - Gobi Desert — Gobi | Atacama Desert | Atacama | Thar Desert

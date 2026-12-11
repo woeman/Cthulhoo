@@ -6,7 +6,7 @@ Rules: Any building, vehicle or shelter with a roof or top covering, plus things
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (74 answers)
+## Accepted now (76 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shop — Shops | Shopping centre | Mall | Supermarket | Store
 - Cubby house — Cubby | Treehouse | Playhouse
 
-### Tier 2: common (45)
+### Tier 2: common (47)
 
 - Apartment — Apartments | Flat | Flats | Unit | Units | Block of flats
 - Skyscraper — Skyscrapers | Office building | Office block | Tower
@@ -43,7 +43,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Factory — Factories | Warehouse | Warehouses
 - Kennel — Dog kennel | Kennels | Doghouse
 - Chicken coop — Chook pen | Chook shed | Hen house
-- Birdhouse — Nesting box | Aviary
+- Birdhouse — Nesting box
+- Aviary
 - Hutch — Rabbit hutch | Guinea pig hutch
 - Caravan — Caravans | Campervan | Motorhome | RV
 - Truck — Trucks | Ute | Van | Vans | Lorry
@@ -66,7 +67,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bunk bed — Four-poster bed | Canopy bed
 - Pram — Stroller | Baby pram
 - Golf cart — Golf buggy
-- Tuk-tuk — Rickshaw | Carriage | Horse and carriage | Stagecoach
+- Tuk-tuk — Rickshaw
+- Horse and carriage — Carriage | Stagecoach
 - Dollhouse — Dolls house
 - Market stall — Stall | Food truck | Ice cream van
 - Toilet block — Public toilet | Dunny | Outhouse | Long drop

@@ -10,7 +10,7 @@
    "group": "Business",
    "file": "finance.json",
    "prompts": 103,
-   "answers": 20023
+   "answers": 20155
   },
   {
    "id": "economics",
@@ -22,7 +22,7 @@
    "group": "Business",
    "file": "economics.json",
    "prompts": 109,
-   "answers": 12491
+   "answers": 12809
   },
   {
    "id": "ethics",
@@ -34,7 +34,7 @@
    "group": "Business",
    "file": "ethics.json",
    "prompts": 100,
-   "answers": 9121
+   "answers": 9270
   },
   {
    "id": "anatomy",
@@ -46,7 +46,7 @@
    "asOf": "2026-11-28",
    "file": "anatomy.json",
    "prompts": 100,
-   "answers": 11016
+   "answers": 11242
   },
   {
    "id": "chemistry",
@@ -58,7 +58,7 @@
    "asOf": "2026-11-28",
    "file": "chemistry.json",
    "prompts": 100,
-   "answers": 18222
+   "answers": 18375
   },
   {
    "id": "geography",
@@ -70,7 +70,7 @@
    "asOf": "2026-11-28",
    "file": "geography.json",
    "prompts": 100,
-   "answers": 24083
+   "answers": 24256
   },
   {
    "id": "languages",
@@ -82,7 +82,7 @@
    "asOf": "2026-11-28",
    "file": "languages.json",
    "prompts": 100,
-   "answers": 20721
+   "answers": 20779
   },
   {
    "id": "history",
@@ -94,7 +94,7 @@
    "asOf": "2026-11-28",
    "file": "history.json",
    "prompts": 100,
-   "answers": 24291
+   "answers": 24437
   },
   {
    "id": "accounting",
@@ -106,7 +106,7 @@
    "asOf": "2026-11-28",
    "file": "accounting.json",
    "prompts": 100,
-   "answers": 10304
+   "answers": 10585
   },
   {
    "id": "marketing",
@@ -118,7 +118,7 @@
    "asOf": "2026-11-28",
    "file": "marketing.json",
    "prompts": 100,
-   "answers": 22962
+   "answers": 23163
   },
   {
    "id": "law",
@@ -130,7 +130,7 @@
    "asOf": "2026-11-28",
    "file": "law.json",
    "prompts": 100,
-   "answers": 8033
+   "answers": 8086
   },
   {
    "id": "psychology",
@@ -142,7 +142,7 @@
    "asOf": "2026-11-28",
    "file": "psychology.json",
    "prompts": 100,
-   "answers": 8519
+   "answers": 8586
   },
   {
    "id": "statistics",
@@ -154,7 +154,7 @@
    "asOf": "2026-11-30",
    "file": "statistics.json",
    "prompts": 100,
-   "answers": 10870
+   "answers": 11044
   },
   {
    "id": "biology",
@@ -166,7 +166,7 @@
    "asOf": "2026-11-30",
    "file": "biology.json",
    "prompts": 100,
-   "answers": 19233
+   "answers": 19355
   },
   {
    "id": "esl",
@@ -178,7 +178,7 @@
    "asOf": "2026-12-04",
    "file": "esl.json",
    "prompts": 60,
-   "answers": 4431
+   "answers": 4451
   },
   {
    "id": "eslplus",

@@ -6,7 +6,7 @@ Rules: Any ingredient commonly used in baking cakes, biscuits, breads, pastries 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (169 answers)
+## Accepted now (172 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -51,7 +51,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mixed spice — All spice | Pumpkin spice
 - Cloves — Ground cloves
 - Cardamom — Cardamon
-- Sultanas — Sultana | Raisins | Raisin | Currants | Currant | Dried fruit | Mixed fruit
+- Dried fruit — Sultanas | Sultana | Raisins | Raisin | Currants | Currant | Mixed fruit
 - Dates — Date
 - Glacé cherries — Cherries | Maraschino cherries
 - Dried apricots — Apricots
@@ -115,7 +115,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water — Warm water | Boiling water
 - Cheese — Cheddar | Grated cheese | Parmesan
 
-### Tier 3: known to fans (57)
+### Tier 3: known to fans (60)
 
 - Arrowroot — Arrowroot powder | Arrowroot flour
 - Tapioca flour — Tapioca starch | Tapioca
@@ -167,7 +167,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pears — Pear
 - Pineapple — Crushed pineapple
 - Rhubarb
-- Skim milk — Almond milk | Soy milk | Oat milk
+- Skim milk
+- Almond milk
+- Soy milk
+- Oat milk
 - Mixed peel — Candied peel | Candied orange peel
 - Lavender — Culinary lavender
 - Ube — Ube extract | Ube halaya

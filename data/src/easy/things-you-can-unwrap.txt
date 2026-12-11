@@ -29,7 +29,9 @@ rules: Anything that comes wrapped so you can unwrap it: presents, food, sweets,
 2 Furniture | Mattress | New mattress | Couch | Chair | Bed
 2 Bike | New bike | Scooter | Skateboard
 2 Video game | Game | Board game | Puzzle | Jigsaw | Card game | Pack of cards | Playing cards | Trading cards | Pokemon cards | Footy cards
-2 DVD | CD | Vinyl | Record | Blu-ray
+2 DVD | Blu-ray
+2 CD
+2 Vinyl | Record
 2 Flowers | Bouquet | Bunch of flowers | Plant
 2 Hamper | Gift basket | Christmas hamper | Gift box | Basket
 2 Cake | Cupcake | Birthday cake | Slice | Fruit cake | Christmas pudding | Pudding | Muffin | Brownie
@@ -75,7 +77,9 @@ rules: Anything that comes wrapped so you can unwrap it: presents, food, sweets,
 3 Lunch order | Lunch order bag
 3 Lucky envelope | Red envelope | Red envelopes | Hongbao
 3 Crêpe | Crepe | Pancake | Pancakes
-3 Ferrero Rocher | Lindt ball | Lindt balls | Truffle | Truffles | Chocolate truffle
+3 Ferrero Rocher
+3 Lindt balls | Lindt ball
+3 Truffles | Truffle | Chocolate truffle
 3 Chupa Chup | Chupa Chups
 3 Minties | Fantales
 3 Cherry Ripe | Violet Crumble | Crunchie | Picnic | Twirl | Boost | Snickers | Bounty | Milky Way | Wagon Wheel

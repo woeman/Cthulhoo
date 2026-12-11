@@ -6,7 +6,7 @@ Rules: Anything that bounces, or that people or animals bounce on or with, by it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (63 answers)
+## Accepted now (70 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -59,7 +59,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marble — Marbles
 - Skimming stone — Skipping stone | Flat stone on water | Stone skipping
 
-### Tier 3: known to fans (19)
+### Tier 3: known to fans (26)
 
 - Cheque — Bounced cheque | Check
 - Light — Sound | Echo | Echoes | Sound waves
@@ -68,9 +68,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bubble — Bubbles | Soap bubble
 - Hail — Hailstones | Hailstone
 - Hacky sack — Footbag
-- Lacrosse ball — Hockey ball | Baseball | Softball | Teeball | T-ball | Bocce ball | Polo ball
-- Wallaby joey — Joey | Joeys | Tree kangaroo
-- Springbok — Springboks | Gazelle | Gazelles | Impala | Antelope
+- Lacrosse ball
+- Hockey ball
+- Baseball
+- Softball
+- Teeball — T-ball
+- Bocce ball
+- Polo ball
+- Wallaby joey — Joey | Joeys
+- Tree kangaroo
+- Antelope — Springbok | Springboks | Gazelle | Gazelles | Impala
 - Bounce pad — Air track | Tumbling track | Foam pit
 - Kangaroo mouse — Jerboa | Jerboas | Springhare
 - Electrons — Atoms | Gas molecules | Particles

@@ -30,7 +30,8 @@ rules: Any food famous for dripping, crumbling, splattering or getting all over 
 2 Doughnut | Donut | Jam doughnut | Jam donut | Doughnuts | Donuts | Custard doughnut | Powdered doughnut
 2 Vanilla slice | Custard slice | Snot block | Snot blocks | Vanilla slices
 2 Cream bun | Cream buns | Finger bun | Kitchener bun | Berliner
-2 Eclair | Éclair | Eclairs | Profiteroles | Cream puffs | Cream puff
+2 Eclair | Éclair | Eclairs
+2 Profiteroles | Cream puffs | Cream puff
 2 Lamington | Lamingtons
 2 Cupcake | Cupcakes | Cake | Birthday cake | Cake with icing
 2 Pavlova | Pav | Meringue
@@ -79,7 +80,7 @@ rules: Any food famous for dripping, crumbling, splattering or getting all over 
 2 Mud cake | Chocolate mud cake
 2 Popcorn
 2 Bread crusts | Crusty bread | Baguette | Crumbs
-2 Pita and hummus | Hummus | Dips | Guacamole | Salsa | Chips and dip
+2 Dips | Pita and hummus | Hummus | Guacamole | Salsa | Chips and dip
 3 Banana split | Sundae | Ice cream sundae | Thick shake | Milkshake
 3 Cannoli
 3 Mille-feuille | Millefeuille | Napoleon | Custard square

@@ -81,9 +81,12 @@
    "answer": "Helm",
    "aliases": [
     "Wheel",
-    "Tiller",
     "Ship's wheel"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Tiller",
    "tier": 2
   },
   {

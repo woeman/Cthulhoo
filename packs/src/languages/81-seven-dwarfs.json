@@ -68,16 +68,32 @@
   },
   {
    "answer": "Blick",
-   "aliases": [
-    "Flick",
-    "Glick",
-    "Snick",
-    "Plick",
-    "Whick",
-    "Quee"
-   ],
    "tier": 5,
    "lore": "The seven in the 1912 Broadway play of Snow White, a quarter of a century before Disney named his."
+  },
+  {
+   "answer": "Flick",
+   "tier": 5
+  },
+  {
+   "answer": "Glick",
+   "tier": 5
+  },
+  {
+   "answer": "Snick",
+   "tier": 5
+  },
+  {
+   "answer": "Plick",
+   "tier": 5
+  },
+  {
+   "answer": "Whick",
+   "tier": 5
+  },
+  {
+   "answer": "Quee",
+   "tier": 5
   },
   {
    "answer": "Butch",

@@ -14,11 +14,17 @@ rules: Any object, vehicle, sports gear or part that is commonly made from carbo
 1 Helmet | Helmets | Bike helmet | Motorcycle helmet | Racing helmet
 2 Hockey stick | Hockey sticks | Ice hockey stick | Lacrosse stick
 2 Kayak | Canoe | Paddle | Kayak paddle | Rowing boat | Rowing shell | Scull | Oars | Oar
-2 Surfboard | Surfboards | Snowboard | Skis | Ski | Skateboard | Wakeboard
+2 Surfboard | Surfboards
+2 Snowboard
+2 Skis | Ski
+2 Skateboard
+2 Wakeboard
 2 Yacht | Racing yacht | Mast | Yacht mast | Hull | America's Cup yacht | Catamaran
 2 Prosthetic leg | Prosthetic | Prosthetics | Running blade | Blade runner | Prosthetic blade | Artificial leg
 2 Wheelchair | Racing wheelchair | Sports wheelchair
-2 Tripod | Camera tripod | Selfie stick | Monopod
+2 Tripod | Camera tripod
+2 Selfie stick
+2 Monopod
 2 Rocket | Rockets | Space rocket | Rocket Lab | Electron rocket
 2 Satellite | Satellites | Space telescope | Space probe
 2 Wind turbine blade | Wind turbine | Turbine blade | Wind turbine blades

@@ -6,7 +6,7 @@ Rules: Any clothing, shoes, accessory or other wearable item that shoppers commo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (72 answers)
+## Accepted now (97 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wedding dress — Wedding gown | Bridal gown | Bridal dress | Weding dress
 - Suit — Suits | Tuxedo | Tux | Dinner suit
 
-### Tier 2: common (36)
+### Tier 2: common (44)
 
 - Ring — Rings | Engagement ring | Wedding ring | Wedding band
 - Jumper — Jumpers | Sweater | Hoodie | Hoody | Cardigan | Cardi | Pullover | Sweatshirt | Windcheater
@@ -52,29 +52,54 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hearing aids — Hearing aid
 - Backpack — Backpacks | School bag | Handbag | Bag | Bags | Purse
 - Mouthguard — Shin pads | Shin guards | Cricket pads | Batting gloves
-- Pyjamas — PJs | Pajamas | Nightie | Nightgown | Onesie | Dressing gown | Robe
+- Pyjamas — PJs | Pajamas | Nightie | Nightgown
+- Onesie
+- Dressing gown — Robe
 - Overalls — Dungarees | Jumpsuit | Playsuit | Romper
-- Leotard — Leotards | Dance shoes | Ballet shoes | Tap shoes | Tutu
+- Leotard — Leotards
+- Dance shoes — Ballet shoes | Tap shoes
+- Tutu
 - Hi-vis — High-vis | Steel caps | Steel-capped boots | Work boots | Work clothes
 - Cap and gown — Graduation gown | Mortarboard | Academic gown
-- Veil — Tiara | Crown | Headband | Fascinator | Hair clip
+- Veil
+- Tiara — Crown
+- Headband
+- Fascinator
+- Hair clip
 - Knee brace — Brace | Orthotics | Insoles
 - Earmuffs — Headphones | Earphones | Earbuds
 - Goggles — Swimming goggles | Ski goggles | Snorkel mask | Mask
 
-### Tier 3: known to fans (21)
+### Tier 3: known to fans (38)
 
-- Lederhosen — Kilt | Sari | Saree | Kimono | Hanbok | Cheongsam | Qipao | Kaftan
-- Waistcoat — Vest | Gilet | Puffer vest
+- Lederhosen
+- Kilt
+- Sari — Saree
+- Kimono
+- Hanbok
+- Cheongsam — Qipao
+- Kaftan
+- Waistcoat — Vest
+- Gilet — Puffer vest
 - Corset — Bodysuit | Shapewear | Spanx
-- Cufflinks — Brooch | Lapel pin | Pocket square
+- Cufflinks
+- Brooch
+- Lapel pin
+- Pocket square
 - Riding helmet — Jodhpurs | Riding jodhpurs | Equestrian gear
 - Life jacket — Buoyancy vest | PFD
 - Climbing harness — Harness | Climbing shoes
 - Boxing gloves — Martial arts uniform | Gi | Karate uniform
 - Bike shoes — Cycling shoes | Cleats | Cycling knicks | Knicks | Lycra
 - Hiking pack — Rucksack | Day pack
-- Sombrero — Beret | Top hat | Bowler hat | Panama hat | Cowboy hat | Trilby | Boater
+- Sombrero
+- Beret
+- Top hat
+- Bowler hat
+- Panama hat
+- Cowboy hat
+- Trilby
+- Boater
 - Cape — Cloak | Poncho | Kimono jacket
 - Maternity clothes — Maternity dress | Maternity jeans
 - Wedding shoes — Bridesmaid dress | Bridesmaid dresses | Flower girl dress

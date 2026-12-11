@@ -6,7 +6,7 @@ Rules: Anything people read, from books and signs to maps, faces and minds, in i
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (104 answers)
+## Accepted now (107 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Text — Texts | Text message | Message | Messages | SMS
 - Email — Emails
 
-### Tier 2: common (45)
+### Tier 2: common (48)
 
 - Poem — Poems | Poetry | Poetry book
 - Recipe — Recipes | Cookbook | Recipe book
@@ -48,7 +48,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scoreboard — Score | The scores
 - Weather forecast — Forecast | Weather
 - Thermometer — Temperature
-- Speedometer — Gauge | Meter | Odometer | Fuel gauge | Electricity meter
+- Speedometer — Gauge
+- Odometer
+- Fuel gauge
+- Electricity meter — Meter
 - Ruler — Tape measure | Scales
 - Music — Sheet music | Notes on a stave
 - Braille

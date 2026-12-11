@@ -6,7 +6,7 @@ Rules: Any kind of test, exam or graded schoolwork that students commonly do, in
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (56 answers)
+## Accepted now (71 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,12 +22,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Assignment — Assignments | Project | Projects | Research project | Asignment
 - HSC — Higher School Certificate | HSC exam | HSC exams | Year 12 exams
 
-### Tier 2: common (24)
+### Tier 2: common (35)
 
 - Reading test — Reading assessment | Reading level | Running record | Reading comprehension | Comprehension | Comprehension test
 - Science test — Science experiment | Science report | Prac report | Practical | Practical exam | Prac | Lab report | Science fair
 - Trial exams — Trials | Trial HSC | Mock exam | Mock exams | Practice exam | Practice test | Past paper | Past papers
-- ATAR — VCE | QCE | WACE | SACE | Year 12 | Leaving Certificate | GCSE | GCSEs | A-levels | SATs | SAT | ACT
+- ATAR — Year 12 | A levels
+- VCE
+- QCE
+- WACE
+- SACE
+- Leaving Certificate
+- GCSE — GCSEs
+- SATs
+- SAT
+- ACT
 - Selective school test — Selective test | Opportunity class test | OC test | Scholarship test | Entrance exam
 - Multiple choice — Multiple-choice test | True or false | True false quiz | Short answer | Short answer test
 - Open book test — Open-book exam | Closed book exam | Take-home test | Take home exam
@@ -43,22 +52,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drama performance — Drama assessment | Monologue | Play | Performance | Dance assessment | Dance performance
 - Handwriting test — Handwriting | Pen licence | Pen license | Writing sample
 - Typing test — Coding project | Computer test | Online test | Online quiz
-- Self assessment — Peer assessment | Peer review | Reflection | Learning journal | Journal
+- Self assessment — Reflection
+- Peer assessment — Peer review
+- Learning journal — Journal
 - Research task — Investigation | Inquiry project | Source analysis | Historical inquiry | Case study
 - Exit ticket — Exit slip | Entry ticket | Quick write | Warm-up quiz
 - Video project — Podcast | Film project | Slideshow | PowerPoint | Slides | Website project
 - Exam essay — Timed essay | In-class essay | Extended response | Short story
 
-### Tier 3: known to fans (22)
+### Tier 3: known to fans (26)
 
-- Socratic seminar — Class discussion | Fishbowl | Viva | Viva voce | Interview | Conference
+- Socratic seminar — Class discussion | Fishbowl
+- Viva — Viva voce
+- Interview
+- Conference
 - Spelling bee final — Maths Olympiad | Maths competition | Australian Maths Competition | ICAS | Science competition | Tournament of Minds | Da Vinci Decathlon | AMC
 - Mapping test — Map skills test | Atlas test | Geography fieldwork | Fieldwork report | Field trip report
 - Cooking assessment — Food tech practical | Recipe assessment | Design project | Woodwork project | Metalwork project | Sewing project
 - Driving test — Learner's test | Driver knowledge test | DKT | L's test
 - Swimming assessment — Swim test | Swimming test | Swimming carnival | Athletics carnival
 - Formative assessment — Summative assessment | Formative | Summative | Assessment task | Assessment | Assessment for learning
-- Standardised test — Standardized test | PAT test | PAT | PAT Maths | PAT Reading | Allwell test | IQ test
+- Standardised test — Standardized test | PAT test | PAT | PAT Maths | PAT Reading | Allwell test
+- IQ test
 - Oral exam — Speaking test | Speaking exam | Aural test | Aural exam | Sight reading | Sight-reading test
 - Experiment write-up — Data analysis | Graph task | Statistics project | Survey project
 - Literacy test — Numeracy test | Literacy and numeracy test | Writing test | Persuasive text test

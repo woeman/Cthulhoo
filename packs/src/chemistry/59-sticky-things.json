@@ -542,13 +542,21 @@
    "answer": "Cement",
    "aliases": [
     "Concrete",
-    "Wet cement",
-    "Grout",
-    "Silicone",
+    "Wet cement"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Silicone",
+   "aliases": [
     "Sealant",
     "Caulk",
     "No More Gaps"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Grout",
    "tier": 2
   },
   {

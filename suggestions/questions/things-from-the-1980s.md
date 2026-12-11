@@ -6,7 +6,7 @@ Rules: Any event, person, invention, fashion, toy, game, show, film, band or tre
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (80 answers)
+## Accepted now (132 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Back to the Future — DeLorean | Marty McFly | Doc Brown
 - E.T. — E.T. the Extra-Terrestrial
 
-### Tier 2: common (50)
+### Tier 2: common (96)
 
 - Leg warmers — Leg warmer
 - Big hair — Perm | Perms | Hairspray | Crimped hair
@@ -35,7 +35,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Swatch — Swatch watch | Calculator watch | Casio watch | Digital watch
 - Aerobics — Jane Fonda | Jane Fonda workout | Workout videos | Sweatbands | Lycra
 - Break dancing — Breakdance | B-boys | Hip hop | Rap | Boom box | Ghetto blaster
-- MTV — Music videos | Video Hits | Countdown | Molly Meldrum
+- MTV — Music videos
+- Video Hits
+- Countdown — Molly Meldrum
 - Cabbage Patch Kids — Cabbage Patch Dolls | Cabbage Patch
 - Transformers — Optimus Prime | Megatron
 - He-Man — Masters of the Universe | Skeletor | She-Ra
@@ -43,10 +45,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Teenage Mutant Ninja Turtles — TMNT | Ninja Turtles | Hero Turtles | Teenage Mutant Hero Turtles
 - Nintendo — NES | Nintendo Entertainment System | Super Mario Bros | Mario | Zelda | Legend of Zelda | Donkey Kong
 - Game Boy — Tetris
-- Atari — Atari 2600 | Space Invaders | Arcade | Arcades | Video arcade | Galaga | Frogger | Asteroids
-- Commodore 64 — C64 | Commodore | Amiga | ZX Spectrum | Spectrum | BBC Micro | Microbee
-- Apple Macintosh — Macintosh | Mac | Apple Mac | IBM PC | Personal computer | MS-DOS
-- VCR — VHS | Video recorder | Betamax | Video shop | Video store
+- Atari — Atari 2600 | Asteroids
+- Arcade — Arcades | Video arcade
+- Space Invaders
+- Galaga
+- Frogger
+- Commodore 64 — C64 | Commodore
+- Amiga
+- ZX Spectrum — Spectrum
+- BBC Micro
+- Microbee
+- Apple Macintosh — Macintosh | Mac | Apple Mac | Personal computer
+- IBM PC
+- MS-DOS
+- VCR — VHS | Video recorder
+- Betamax
+- Video shop — Video store
 - CD — Compact disc | CD player
 - Brick phone — Mobile phone | Car phone | Motorola DynaTAC | Mobile brick
 - Space Shuttle — Shuttle | Columbia | Discovery
@@ -64,30 +78,68 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Neighbours — Home and Away | Ramsay Street | Summer Bay
 - Kylie Minogue — Kylie | Jason Donovan | Scott and Charlene | Charlene
 - Men at Work — INXS | Michael Hutchence | Midnight Oil | Peter Garrett | Crowded House | Cold Chisel | Jimmy Barnes | Icehouse | Hunters and Collectors | Australian Crawl
-- Ghostbusters — The Goonies | Top Gun | Indiana Jones | Raiders of the Lost Ark | Dirty Dancing | The Breakfast Club | Ferris Bueller | Ferris Bueller's Day Off
+- Ghostbusters — Goonies | Breakfast Club
+- Top Gun
+- Indiana Jones — Raiders of the Lost Ark
+- Dirty Dancing
+- Ferris Bueller — Ferris Bueller's Day Off
 - Die Hard — Rambo | The Terminator | RoboCop | Rocky IV | Gremlins | Beetlejuice
 - Star Wars sequels — The Empire Strikes Back | Return of the Jedi | Ewoks
 - Knight Rider — KITT | David Hasselhoff | The A-Team | A-Team | Mr T | Miami Vice | MacGyver | Magnum P.I.
-- Dallas — Who shot J.R. | Dynasty | Cheers | Family Ties | The Cosby Show | Golden Girls | Full House | Fraggle Rock
+- Dallas — Who shot J.R. | The Golden Girls
+- Dynasty
+- Cheers
+- Family Ties
+- The Cosby Show
+- Full House
+- Fraggle Rock
 - The Simpsons — Bart Simpson
-- Whitney Houston — Prince | Cyndi Lauper | Bon Jovi | Guns N' Roses | Duran Duran | Wham! | George Michael | Culture Club | Boy George | Def Leppard | Bananarama | The Bangles | Queen | U2
+- Whitney Houston — Wham
+- Prince
+- Cyndi Lauper
+- Bon Jovi
+- Guns N' Roses
+- Duran Duran
+- George Michael
+- Culture Club — Boy George
+- Def Leppard
+- Bananarama
+- The Bangles
+- Queen
+- U2
 - Trivial Pursuit — Pictionary
-- BMX — BMX bikes | Skateboards | Roller skates | Roller disco | Rollerblades
+- BMX — BMX bikes | Rollerskates
+- Skateboards
+- Roller disco
+- Rollerblades
 - Yuppies — Yuppie | Filofax | Power suit | Power dressing | Greed is good | Wall Street film
-- Garbage Pail Kids — Pound Puppies | Teddy Ruxpin | Glo Worm | Glow Worm | Popples | Polly Pocket | Micro Machines | Sylvanian Families
+- Garbage Pail Kids
+- Pound Puppies
+- Teddy Ruxpin
+- Glo Worm — Glow Worm
+- Popples
+- Polly Pocket
+- Micro Machines
+- Sylvanian Families
 
-### Tier 3: known to fans (15)
+### Tier 3: known to fans (21)
 
 - Members Only jacket — Bomber jacket | Parachute pants | Hammer pants | Ra-ra skirt | Rah-rah skirt | Puffball skirt
 - Fingerless gloves — Lace gloves | Rubber bracelets | Jelly bracelets
 - Mohawk — Mohican | New Romantics | Goths | Goth | Punks | Preppy | Valley girl | Valspeak
-- Synthesizer — Synth-pop | Keytar | Drum machine
+- Synthesizer — Synth-pop
+- Drum machine
+- Keytar
 - Solidarity — Lech Wałęsa
 - Falklands War — Falklands | Miners' strike
 - Tiananmen Square protests — Tiananmen Square
 - Iran-Contra — Reagan-Gorbachev summit | Star Wars defence | Strategic Defense Initiative | SDI
 - Old Parliament House move — New Parliament House | Parliament House Canberra | Parliament House opens
-- Advance Australia Fair — National anthem change | Medicare | Floating the dollar | Dollar float | One dollar coin | Two dollar coin
+- Advance Australia Fair — National anthem change
+- Medicare
+- Floating the dollar — Dollar float
+- One dollar coin
+- Two dollar coin
 - Daryl Somers — Hey Hey It's Saturday | Hey Hey | Countdown Molly
 - Pat Cash — Wimbledon 1987 | Allan Border | Greg Norman | The Great White Shark
 - Ronald McDonald — Happy Meal toys | Hacky sack | Koosh ball

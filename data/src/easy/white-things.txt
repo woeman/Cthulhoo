@@ -19,7 +19,17 @@ rules: Anything that is white, or mostly white, as people usually picture it.
 2 Flour | Plain flour | Self-raising flour | Cornflour
 2 Cream | Whipped cream | Ice cream | Vanilla ice cream | Yoghurt | Yogurt | Sour cream | Cream cheese
 2 Marshmallow | Marshmallows | Marshmellow | Meringue | Meringues | Pavlova | Pav | Coconut | Desiccated coconut
-2 Cauliflower | Potato | Mashed potato | Mash | Onion | Garlic | Parsnip | Turnip | Daikon | Mushroom | Mushrooms | Tofu | Noodles | Pasta
+2 Cauliflower
+2 Potato | Mashed potato | Mash
+2 Onion
+2 Garlic
+2 Parsnip
+2 Turnip
+2 Daikon
+2 Mushroom | Mushrooms
+2 Tofu
+2 Noodles
+2 Pasta
 2 Swan | Swans | White swan | Dove | Doves | Seagull | Seagulls | Gull | Egret | Ibis | Cockatoo | Cockatoos | White cockatoo | Sulphur-crested cockatoo | Snowy owl | Pelican | Albatross | Goose | Geese | Duck
 2 Sheep | Lamb | Lambs | Sheep's wool | Wool | Fleece
 2 Rabbit | White rabbit | Bunny | Arctic hare | Arctic fox | Snowshoe hare | Ermine | Stoat
@@ -35,7 +45,11 @@ rules: Anything that is white, or mostly white, as people usually picture it.
 2 Plate | Plates | Bowl | Bowls | Cup | Cups | China | Mug | Teacup | Teapot
 2 Sheets | Sheet | Bed sheets | Pillow | Pillows | Pillowcase | Towel | Towels | Bathrobe
 2 Shirt | White shirt | T-shirt | School shirt | Socks | White socks | Sneakers | White sneakers | Undies | Singlet | Cricket whites | Tennis whites
-2 Chef's hat | Chef hat | Chef's jacket | Lab coat | Doctor's coat | Nurse's uniform | Karate uniform | Gi | Martial arts uniform
+2 Chef's hat | Chef hat
+2 Chef's jacket
+2 Lab coat | Doctor's coat
+2 Nurse's uniform
+2 Karate uniform | Gi | Martial arts uniform
 2 Chalk | Chalk dust | White chalk | Whiteboard | White board | Whiteout | Liquid paper | White-out | Correction tape | Glue
 2 Cotton | Cotton wool | Cotton balls | Cotton buds | Q-tips | Bandage | Bandages
 2 Toothpaste | Soap | Shaving cream | Foam | Bubbles | Sunscreen | Zinc | Moisturiser | Hand cream | Lotion
@@ -64,7 +78,9 @@ rules: Anything that is white, or mostly white, as people usually picture it.
 2 Spider web | Cobweb | Spiderweb | Silk | Silkworm
 2 Mouse | White mouse | Rat | White rat | Lab rat | Guinea pig
 2 Grub | Grubs | Maggot | Maggots | Witchetty grub | Witchetty grubs | Larvae
-2 Dandruff | Whitehead | Blister
+2 Dandruff
+2 Whitehead
+2 Blister
 3+ Beluga sturgeon | Kermode bear / Spirit bear | White rhino / White rhinoceros | Dall sheep | Mountain goat | Barn owl | Snow goose | Ptarmigan | Little corella / Corella | White ibis | Gannet | Tropicbird / White-tailed tropicbird | Fairy tern / White tern
 3+ Cliffs of Dover / White Cliffs of Dover | Pamukkale | Salar de Uyuni | White Sands
 3+ Chalk cliffs | Limestone | Gypsum | Alabaster | Calcite | Kaolin | Talc | Quartz sand

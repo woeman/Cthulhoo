@@ -6,7 +6,7 @@ Rules: Any brand, shop, company or famous product whose name includes a number, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (100 answers)
+## Accepted now (102 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Heinz 57 — Heinz 57 varieties | Heinz Fifty Seven
 - Levi's 501 — 501 | 501s
 
-### Tier 2: common (51)
+### Tier 2: common (53)
 
 - Five Guys
 - V8 — V8 juice
@@ -40,7 +40,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - 2XU — Two X U
 - Peugeot 208 — Peugeot 308 | Peugeot 3008 | Peugeot 206 | Peugeot 205
 - Mazda 3 — Mazda 6 | Mazda 2 | Mazda CX-5 | CX-5 | Mazda MX-5 | MX-5
-- BMW 3 Series — 3 Series | BMW 5 Series | 5 Series | BMW X5 | X5
+- BMW 3 Series — 3 Series
+- BMW 5 Series — 5 Series
+- BMW X5 — X5
 - Audi A4 — A4 | Audi A3 | Audi Q5 | Audi Q7 | Audi R8 | R8
 - Porsche 911 — 911 | Nine Eleven
 - Fiat 500 — Fiat Cinquecento | Fiat 500 car

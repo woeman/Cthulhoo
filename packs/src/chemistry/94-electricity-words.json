@@ -559,9 +559,17 @@
   {
    "answer": "Henry",
    "aliases": [
-    "Henries",
-    "Inductance",
-    "Inductor",
+    "Henries"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Inductance",
+   "tier": 2
+  },
+  {
+   "answer": "Inductor",
+   "aliases": [
     "Coil"
    ],
    "tier": 2

@@ -242,8 +242,13 @@
    "answer": "Bathrobe",
    "aliases": [
     "Robe",
-    "Dressing gown",
-    "Slippers",
+    "Dressing gown"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slippers",
+   "aliases": [
     "Hotel slippers"
    ],
    "tier": 2
@@ -287,12 +292,23 @@
    "answer": "Air conditioner",
    "aliases": [
     "Air con",
-    "AC",
-    "Heater",
-    "Fan",
-    "Ceiling fan",
-    "Thermostat"
+    "AC"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Heater",
+   "tier": 2
+  },
+  {
+   "answer": "Fan",
+   "aliases": [
+    "Ceiling fan"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Thermostat",
    "tier": 2
   },
   {
@@ -309,9 +325,14 @@
    "aliases": [
     "Nightstand",
     "Side table",
-    "Bedside drawer",
-    "Drawers",
-    "Chest of drawers"
+    "Bedside drawer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chest of drawers",
+   "aliases": [
+    "Drawers"
    ],
    "tier": 2
   },

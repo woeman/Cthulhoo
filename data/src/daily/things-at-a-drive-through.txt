@@ -9,7 +9,8 @@ rules: Any food, drink, service or business that is offered drive-through somewh
 1 Coffee | Coffees | Cofee | Coffe | Latte | Flat white | Cappuccino | Iced coffee
 1 Fast food | Takeaway | Take away | Takeout | Fast-food | Meal | Happy Meal | Combo
 1 Fried chicken | Chicken | Chicken nuggets | Nuggets | Chicken wings | KFC
-1 Thickshake | Milkshake | Milk shake | Shake | Thick shake | Smoothie | Smoothies
+1 Thickshake | Milkshake | Milk shake | Shake | Thick shake
+1 Smoothie | Smoothies
 1 Ice cream | Ice-cream | Sundae | Soft serve | Cone | Soft-serve | McFlurry | Frozen yoghurt
 1 Soft drink | Soft drinks | Fizzy drink | Soda | Coke | Cola | Drink | Drinks
 2 Bottle shop | Bottle-o | Bottleo | Drive-through bottle shop | Bottle shop drive-through
@@ -48,7 +49,10 @@ rules: Any food, drink, service or business that is offered drive-through somewh
 3 Fish and chips | Fish & chips
 3 Kebabs | Kebab | Gozleme
 3 Fried rice | Noodles | Asian food | Dumplings
-3 Bagels | Bagel | Pretzels | Pretzel | Cookies | Cookie | Muffins | Muffin
+3 Bagels | Bagel
+3 Pretzels | Pretzel
+3 Cookies | Cookie
+3 Muffins | Muffin
 3 Salad | Salads | Bowls | Poke bowl | Poke
 3 Dog treat | Dog treats | Puppuccino | Pup cup
 3 Recycling | Container deposit | Bottle return | Recycling depot | Tip | Rubbish tip
@@ -67,6 +71,9 @@ rules: Any food, drink, service or business that is offered drive-through somewh
 4 Tree tunnel | Drive-through tree | Drive-through redwood
 4 Bakery drive-through | Doughnut van | Coffee van | Coffee cart | Food truck
 4 Order number | Receipt | Docket
-4 Bollards | Kerb | Curb | Lane | Drive-through lane | Arrows | Arrow
+4 Bollards
+4 Kerb | Curb
+4 Lane | Drive-through lane
+4 Arrows | Arrow
 6 Pneumatic tube :: Many old drive-through banks sent cash and papers between car and teller through a pneumatic tube, a sealed capsule pushed along a pipe by air.
 x Dine in | Restaurant table | Sit down meal | Table service :: That's eating inside. A drive-through means staying in the car.

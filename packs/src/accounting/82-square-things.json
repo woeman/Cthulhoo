@@ -206,27 +206,72 @@
    "answer": "Brownie",
    "aliases": [
     "Brownies",
-    "Slice",
-    "Caramel slice",
-    "Lamington",
-    "Lamingtons",
-    "Waffle",
-    "Waffles",
-    "Cake slice",
-    "Fudge",
-    "Rocky road",
-    "Weet-Bix",
-    "Shredded wheat",
+    "Weetbix"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lamington",
+   "aliases": [
+    "Lamingtons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waffle",
+   "aliases": [
+    "Waffles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fudge",
+   "tier": 2
+  },
+  {
+   "answer": "Rocky road",
+   "tier": 2
+  },
+  {
+   "answer": "Shredded wheat",
+   "tier": 2
+  },
+  {
+   "answer": "Chocolate block",
+   "aliases": [
     "Chocolate square",
-    "Chocolate block",
     "Chocolate bar",
-    "Cadbury block",
-    "Ravioli",
-    "Wonton",
-    "Wontons",
-    "Hash brown",
-    "Hash browns",
-    "Pizza square"
+    "Cadbury block"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ravioli",
+   "tier": 2
+  },
+  {
+   "answer": "Wonton",
+   "aliases": [
+    "Wontons"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hash brown",
+   "aliases": [
+    "Hash browns"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pizza square",
+   "tier": 2
+  },
+  {
+   "answer": "Slice",
+   "aliases": [
+    "Caramel slice",
+    "Cake slice"
    ],
    "tier": 2
   },
@@ -235,8 +280,13 @@
    "aliases": [
     "Lego brick",
     "Lego bricks",
-    "Duplo",
-    "Building blocks",
+    "Duplo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Building blocks",
+   "aliases": [
     "Blocks",
     "Block",
     "Wooden blocks",
@@ -250,12 +300,22 @@
     "Minecraft block",
     "Minecraft Steve",
     "Steve",
-    "Creeper",
-    "Pixel",
-    "Pixels",
-    "Tetris",
+    "Creeper"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tetris",
+   "aliases": [
     "Tetris block",
     "Tetris blocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pixel",
+   "aliases": [
+    "Pixels"
    ],
    "tier": 2
   },
@@ -330,19 +390,45 @@
   {
    "answer": "Checkers",
    "aliases": [
-    "Draughts",
-    "Board game",
-    "Board games",
-    "Scrabble board",
+    "Draughts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scrabble board",
+   "aliases": [
     "Scrabble tiles",
-    "Scrabble tile",
-    "Bingo card",
-    "Noughts and crosses",
-    "Tic-tac-toe",
-    "Hopscotch squares",
-    "Four square",
+    "Scrabble tile"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bingo card",
+   "tier": 2
+  },
+  {
+   "answer": "Noughts and crosses",
+   "aliases": [
+    "Tic-tac-toe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hopscotch squares",
+   "tier": 2
+  },
+  {
+   "answer": "Four square",
+   "aliases": [
     "Four square court",
     "Handball court"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Board game",
+   "aliases": [
+    "Board games"
    ],
    "tier": 2
   },
@@ -467,14 +553,35 @@
   {
    "answer": "QR code",
    "aliases": [
-    "Barcode",
-    "QR codes",
-    "Microchip",
-    "Computer chip",
-    "SIM card",
-    "Memory card",
-    "SD card",
-    "Floppy disk",
+    "QR codes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Barcode",
+   "tier": 2
+  },
+  {
+   "answer": "Microchip",
+   "aliases": [
+    "Computer chip"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "SIM card",
+   "tier": 2
+  },
+  {
+   "answer": "SD card",
+   "aliases": [
+    "Memory card"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floppy disk",
+   "aliases": [
     "Floppy disc"
    ],
    "tier": 2
@@ -512,12 +619,21 @@
   {
    "answer": "Napoleon pastry",
    "aliases": [
-    "Pop-Tart",
-    "Square biscuit",
-    "Cheese crackers",
-    "Wheat Thins",
-    "Cheez-Its"
+    "Pop Tart",
+    "Cheezits"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Square biscuit",
+   "tier": 2
+  },
+  {
+   "answer": "Cheese crackers",
+   "tier": 2
+  },
+  {
+   "answer": "Wheat Thins",
    "tier": 2
   },
   {

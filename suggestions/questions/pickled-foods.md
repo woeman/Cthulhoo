@@ -6,7 +6,7 @@ Rules: Any food commonly preserved in vinegar, brine or by fermenting, either th
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (87 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Eggs — Egg | Pickled eggs | Pickled egg
 - Jalapeños — Jalapeno | Halapeno | Jalepeno
 
-### Tier 2: common (41)
+### Tier 2: common (42)
 
 - Capers — Caper | Caper berries
 - Carrots — Carrot | Pickled carrots
@@ -53,7 +53,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fish — Pickled fish | Soused herring | Soused mackerel | Escabeche
 - Pig's trotters — Pigs feet | Pickled pigs feet
 - Ham hock — Corned beef | Silverside | Corned silverside
-- Sardines — Anchovies | White anchovies | Boquerones
+- Sardines
+- Anchovies — White anchovies | Boquerones
 - Red onion — Pink pickled onions | Quick pickled red onion
 - Zucchini — Courgette | Pickled zucchini | Bread and butter zucchini
 - Bread and butter pickles — Bread and butter cucumbers

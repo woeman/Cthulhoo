@@ -6,7 +6,7 @@ Rules: Any animal with antennae or feelers, or any device with an antenna or aer
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (77 answers)
+## Accepted now (82 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -54,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ship — Ships | Boat | Navy ship | Submarine | Yacht | Fishing boat
 - Plane — Aeroplane | Airplane | Aircraft | Helicopter | Fighter jet
 
-### Tier 3: known to fans (33)
+### Tier 3: known to fans (38)
 
 - Barnacle — Barnacles
 - Woodworm — Longhorn beetle | Longicorn beetle
@@ -86,7 +86,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toy robot — Antenna headband | Alien headband | Bee costume
 - Teletubbies — Tinky Winky | Dipsy | Laa-Laa | Po
 - Alien from Toy Story — Toy Story aliens
-- Hornworm — Silk moth | Atlas moth | Luna moth | Emperor gum moth | Bogong moth
+- Hornworm
+- Silk moth
+- Atlas moth
+- Luna moth
+- Emperor gum moth
+- Bogong moth
 - Weta — Wetas | Cave weta | Giant weta
 - Cave cricket — Camel cricket
 

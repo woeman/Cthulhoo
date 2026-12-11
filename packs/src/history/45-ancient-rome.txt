@@ -28,7 +28,17 @@ section: World
 2 Forum | Roman Forum
 2 Pantheon
 2 Jupiter | Zeus
-2 Mars | Venus | Neptune | Mercury | Juno | Minerva | Apollo | Diana | Vulcan | Saturn | Pluto
+2 Mars
+2 Venus
+2 Neptune
+2 Mercury
+2 Juno
+2 Minerva
+2 Apollo
+2 Diana
+2 Vulcan
+2 Saturn
+2 Pluto
 2 Mosaics | Mosaic
 2 Concrete | Roman concrete
 2 Hadrian's Wall | Hadrian
@@ -71,7 +81,8 @@ section: World
 3 Boudica | Boadicea
 3 Tarquin | Kings of Rome
 3 Hypocaust | Underfloor heating
-3 Ballista | Onager | Catapult
+3 Ballista | Onager
+3 Catapult
 3 Tribune | Tribunes
 3 Praetorian Guard
 3 Cursus honorum

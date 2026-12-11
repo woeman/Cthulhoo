@@ -20,18 +20,22 @@ section: Starters
 2 Heart monitor | Monitor | ECG machine | Beeping machines | Machines
 2 Defibrillator | Defib | AED | Paddles
 2 Hospital gown | Gowns | Gown | Scrubs
-2 MRI | MRI machine | CT scanner | CT | CAT scanner | Ultrasound | Scanner
+2 MRI | MRI machine | Scanner
+2 CT scanner | CT | CAT scanner
+2 Ultrasound
 2 Waiting room | Reception | Front desk | Triage
 2 Pharmacy | Hospital pharmacy | Pharmacist
 2 ICU | Intensive care | Intensive care unit | NICU
 2 Maternity ward | Labour ward | Birth suite | Babies | Newborns | Nursery
 2 Ward | Wards | Children's ward | Wards and rooms
-2 Cafeteria | Cafe | Kiosk | Canteen | Vending machine | Vending machines | Hospital food
+2 Cafeteria | Cafe | Kiosk | Canteen | Hospital food
+2 Vending machine | Vending machines
 2 Gift shop | Flowers | Balloons | Get well cards
 2 Visitors | Visiting hours
 2 Masks | Face masks | Surgical masks | Gloves | Hand sanitiser | Hand gel
 2 Bedpan | Bedpans | Commode | Catheter
-2 Crutches | Walking frame | Walker | Zimmer frame
+2 Crutches
+2 Walking frame | Walker | Zimmer frame
 2 Oxygen | Oxygen tank | Oxygen mask | Ventilator | Breathing machine
 2 Bandages | Plaster cast | Cast | Casts | Slings
 2 Helipad | Helicopter | Rescue helicopter
@@ -45,7 +49,8 @@ section: Starters
 2 Chapel | Chaplain | Prayer room
 2 Cleaners | Orderlies | Wardsperson | Porters
 2 Wristband | Hospital band | ID bracelet | Name band
-2 Thermometer | Blood pressure cuff | Blood pressure monitor | Sphygmomanometer
+2 Thermometer
+2 Blood pressure cuff | Blood pressure monitor | Sphygmomanometer
 2 Scalpel | Forceps | Clamps | Surgical instruments | Sutures | Stitches
 2 Curtains | Privacy curtain
 2 Incubator | Humidicrib :: "Humidicrib" is the Australian word for a newborn's incubator.

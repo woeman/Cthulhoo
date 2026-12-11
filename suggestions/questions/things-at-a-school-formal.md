@@ -6,11 +6,11 @@ Rules: Anything that commonly goes with a Year 10 or Year 12 formal, formal danc
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (62 answers)
+## Accepted now (71 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (11)
 
 - Dress — Dresses | Formal dress | Gown | Ball gown | Evening dress | Formal gown | Dres
 - Suit — Suits | Tuxedo | Tux | Dinner suit | Blazer | Jacket | Tuxedos | Tuxido
@@ -19,7 +19,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Photos — Photo | Photographer | Photo booth | Pictures | Selfies | Selfie | Group photo
 - Limo — Limousine | Stretch limo | Hummer limo | Hire car | Fancy car | Limosine
 - Date — Partner | Dates | Formal date | Boyfriend | Girlfriend | Friends
-- Corsage — Wrist corsage | Buttonhole | Boutonniere | Flowers | Corsages | Corsarge
+- Corsage — Wrist corsage | Boutonnière | Flowers | Corsages | Corsarge
+- Buttonhole
 - Shoes — Heels | High heels | Dress shoes | Formal shoes | Sneakers | Stilettos
 - Makeup — Lipstick | Eyeshadow | Mascara | Fake tan | Spray tan | Tan
 
@@ -57,22 +58,30 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bouquet — Roses | Rose | Flower crown
 - Glitter — Sequins | Sparkles | Tulle | Satin | Silk | Velvet | Lace
 
-### Tier 3: known to fans (20)
+### Tier 3: known to fans (28)
 
 - Formal hire — Suit hire | Dress hire | Hired suit | Rental suit | Op shop dress
 - Tailor — Alterations | Hemming | Dressmaker | Seamstress
-- Sparklers — Confetti | Confetti cannon | Bubble machine | Smoke machine | Fog machine | Dry ice
+- Sparklers
+- Confetti — Confetti cannon
+- Bubble machine
+- Smoke machine — Fog machine | Dry ice
 - Vintage car — Classic car | Sports car | Tractor | Fire truck | Helicopter | Horse and carriage | Party bus | Bus
 - Matching outfits — Matching ties | Tie matching dress | Colour coordinated
 - Clear heels — Platform shoes | Dance flats | Slippers | Flip flops
 - Phone — Phones | Mobile | Phone torch | Social media posts | Instagram | TikTok | Snapchat
-- Photo props — Props | Photo wall | Backdrop | Flower wall | Neon sign
+- Photo props — Props
+- Photo wall — Backdrop | Flower wall
+- Neon sign
 - Lanyard — Lanyards | Name badge | Formal booklet | Menu | Menu card
-- Kahoot — Trivia | Games | Raffle | Prizes | Lucky door prize
+- Kahoot — Trivia | Games
+- Raffle
+- Prizes — Lucky door prize
 - Waiters — Wait staff | Catering staff | Bar staff | Caterers
 - Fascinator — Hair clips | Hair pins | Bobby pins | Headband
 - Shawl — Wrap | Pashmina | Bolero | Cardigan | Coat
-- Cologne — Perfume | Aftershave | Deodorant | Body spray
+- Cologne — Perfume | Aftershave
+- Deodorant — Body spray
 - Toilets — Bathroom queue | Mirror | Mirrors | Touch-ups | Powder room
 - Year 12 jersey — Year 12 jumper | Leavers jacket | Leavers jumper
 - Graduation — Graduation ceremony | Certificates | Mortarboards | Caps and gowns | Valedictory | Valedictorian

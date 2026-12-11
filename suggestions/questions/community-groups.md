@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - SES — State Emergency Service | State Emergency Services
 - Surf Life Saving — Surf lifesavers | Surf club | Nippers | Surf Life Saving Club | SLSC | Lifesaving club
 - St John Ambulance — St Johns Ambulance | St John
-- Rural Fire Service — RFS | CFA | Country Fire Authority | Volunteer fire brigade | Fire brigade | Volunteer firefighters | Bush fire brigade
+- Volunteer fire brigade — Rural Fire Service | RFS | CFA | Country Fire Authority | Fire brigade | Volunteer firefighters | Bush fire brigade
 
 ### Tier 2: common (44)
 

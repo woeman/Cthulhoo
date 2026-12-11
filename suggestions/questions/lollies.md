@@ -19,7 +19,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Minties — Mintie
 - Mentos — Mento
 - Gummy bears — Gummi bears | Gummy bear | Jelly bears | Gummies | Gummy | Gummi | Haribo goldbears
-- Chupa Chups — Lollipop | Lollipops | Lollypop | Chuppa Chups | Chupa Chup | Lollypops | Suckers | Sucker | Chuppa | Chuppa Chupps
+- Lollipop — Chupa Chups | Lollipops | Lollypop | Chuppa Chups | Chupa Chup | Lollypops | Suckers | Sucker | Chuppa | Chuppa Chupps
 
 ### Tier 2: common (33)
 

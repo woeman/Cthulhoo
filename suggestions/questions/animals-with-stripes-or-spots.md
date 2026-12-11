@@ -6,7 +6,7 @@ Rules: Any animal known for having stripes, spots, bands or rings on its body or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (104 answers)
+## Accepted now (106 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jaguar — Jaguars | Jagwar | Jagwah
 - Skunk — Skunks
 
-### Tier 2: common (47)
+### Tier 2: common (49)
 
 - Wasp — Wasps | Hornet | Hornets | Yellow jacket
 - Clownfish — Nemo | Anemonefish
@@ -48,7 +48,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Whale shark — Whale sharks
 - Shark — Tiger shark | Leopard shark | Zebra shark | Wobbegong | Port Jackson shark | Epaulette shark | Bamboo shark
 - Stingray — Spotted eagle ray | Blue-spotted stingray | Ray | Rays
-- Gecko — Leopard gecko | Geckos | Lizard | Lizards | Goanna | Lace monitor | Shingleback | Skink | Blue tongue
+- Lizard — Gecko | Leopard gecko | Geckos | Lizards | Goanna | Lace monitor | Shingleback | Skink | Blue tongue
 - Salamander — Fire salamander | Spotted salamander | Newt | Axolotl
 - Pig — Spotted pig | Wild boar piglet | Piglet | Boar piglet
 - Horse — Appaloosa | Pinto | Paint horse | Dapple grey | Spotted horse | Pony
@@ -69,7 +69,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trout — Rainbow trout | Brown trout | Speckled trout
 - Koi — Koi carp
 - Bandicoot — Eastern barred bandicoot | Barred bandicoot
-- Striped possum — Possum | Sugar glider | Ringtail possum
+- Possum — Striped possum
+- Sugar glider
+- Ringtail possum
 - Chicken — Speckled hen | Chook | Barred Rock | Chickens
 - Eel — Moray eel | Snowflake moray | Ribbon eel
 

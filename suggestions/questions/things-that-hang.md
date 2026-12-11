@@ -6,7 +6,7 @@ Rules: Anything that hangs down, or that people commonly hang up, around the hou
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (80 answers)
+## Accepted now (84 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Christmas decorations — Baubles | Bauble | Christmas ornaments | Tinsel | Christmas stocking | Stockings | Stocking | Wreath | Christmas wreath
 - Fruit — Apples | Bananas | Grapes | Mangoes | Oranges | Cherries | Lemons | Coconuts
 
-### Tier 2: common (61)
+### Tier 2: common (65)
 
 - Monkey — Monkeys | Sloth | Sloths | Possum | Possums | Orangutan | Gibbon | Koala | Spider monkey
 - Spider — Spiders | Spider web | Cobweb
@@ -36,7 +36,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flag — Flags | Banner | Bunting | Streamers | Banners
 - Piñata
 - Bell — Bells | Church bell | Doorbell | Cow bell
-- Earrings — Earring | Necklace | Necklaces | Pendant | Locket | Charm
+- Earrings — Earring | Charm
+- Necklace — Necklaces
+- Pendant — Locket
 - Hat — Hats | Cap | Caps | Hat on a hook
 - Bag — Bags | Handbag | Schoolbag | Backpack | Shopping bag | Tote
 - Towel rail — Tea towel | Tea towels | Dish cloth | Bath towel
@@ -45,7 +47,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bike — Bikes | Bicycle | Bike on a hook
 - Calendar — Calendars | Noticeboard | Whiteboard | Corkboard | Certificate | Certificates
 - Sign — Signs | Shop sign | Open sign | Do not disturb sign | Street sign | Number plate
-- Hammock chair — Egg chair | Swing chair | Hanging chair | Porch swing
+- Hammock chair — Swing chair | Hanging chair
+- Egg chair
+- Porch swing
 - Punching bag — Boxing bag | Heavy bag | Speed bag
 - Chin-up bar — Monkey bars | Rings | Gymnastic rings | Trapeze | Flying trapeze
 - Rope — Ropes | Climbing rope | Chain | Chains

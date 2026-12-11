@@ -6,7 +6,7 @@ Rules: Anything you might see, use or play on at a park or playground, by its ev
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (87 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dog — Dogs | Puppy | Dog walker | Dog park
 - Ducks — Duck | Duck pond | Ducklings
 
-### Tier 2: common (39)
+### Tier 2: common (40)
 
 - Pond — Lake | Fountain | Water fountain | Drinking fountain | Bubbler | Bubblers | Creek | Stream
 - Flowers — Flower | Flower bed | Garden | Gardens | Roses | Rose garden
@@ -57,7 +57,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car park — Parking lot
 - Hill — Hills | Grassy hill | Mound
 - Tap — Taps | Water tap | Hose | Sprinklers | Sprinkler | Splash pad | Water play | Spray park
-- Cubby — Cubby house | Treehouse | Tunnel | Tunnels | Tube
+- Cubby — Cubby house | Tree house
+- Tunnel — Tunnels | Tube
 - Rocking horse — Spring rider | Spring horse | Rocker | Bouncy animal
 - Hopscotch — Four square | Handball court | Chalk | Chalk drawings
 - Bubbles — Bubble wand | Bubble blower

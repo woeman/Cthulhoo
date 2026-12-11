@@ -29,7 +29,7 @@ rules: Anything you might see, hear, meet or carry on a walk through the Austral
 2 Birds | Bird | Birdsong | Bird calls
 2 Lyrebird | Lyrebirds | Liarbird
 2 Cockatoo | Cockatoos | Sulphur-crested cockatoo | Galah | Galahs
-2 Lorikeets | Rainbow lorikeet | Rosella | Rosellas | Parrots
+2 Parrots | Lorikeets | Rainbow lorikeet | Rosella | Rosellas
 2 Magpie | Magpies | Swooping magpie
 2 Lizards | Lizard | Goanna | Goannas | Blue-tongue | Skink | Skinks | Water dragon | Bearded dragon
 2 Koala | Koalas
@@ -79,7 +79,9 @@ rules: Anything you might see, hear, meet or carry on a walk through the Austral
 2 Whistle | Emergency beacon | PLB
 2 Hiking app | AllTrails | Strava
 2 Lollies | Chocolate | Muesli bars | Jelly snakes
-2 Thermos | Billy | Billy tea | Damper
+2 Thermos
+2 Billy | Billy tea
+2 Damper
 2 Grass | Grass trees | Grasstree | Xanthorrhoea | Spinifex
 2 Mangroves | Swamp | Wetland
 2 Beach | Ocean view | Sea

@@ -25,7 +25,8 @@ rules: Any common thing workers do during a lunch or meal break, by its everyday
 2 Play games | Games | Video games | Phone games | Mobile games | Candy Crush | Play cards | Cards | Card games
 2 Wordle | Crossword | Do the crossword | Sudoku | Puzzles | Word puzzles | Jigsaw | Word search
 2 Listen to music | Music | Listen to a podcast | Podcast | Podcasts | Audiobook | Radio
-2 Meditate | Meditation | Breathing exercises | Mindfulness | Pray | Prayer
+2 Meditate | Meditation | Breathing exercises | Mindfulness
+2 Pray | Prayer
 2 Sit in the sun | Sunbathe | Get some sun | Sit outside | Fresh air | Get fresh air | Sit in the park | Park
 2 Have a picnic | Picnic | Eat outside | Eat in the park
 2 Play sport | Kick a ball | Footy | Basketball | Touch footy | Soccer | Netball | Cricket | Ping pong | Table tennis | Pool | Darts | Foosball
@@ -35,10 +36,10 @@ rules: Any common thing workers do during a lunch or meal break, by its everyday
 2 Go to the doctor | Doctor | Dentist | Appointment | Doctor's appointment | Physio | Haircut | Hairdresser | Barber
 2 Post office | Post a parcel | Pick up a parcel | Collect a parcel | Post a letter | Mail
 2 Go home | Pop home | Walk the dog | Let the dog out | Feed the pets
-2 Study | Homework | Online course | Learn a language | Duolingo | Practise
-2 Work | Keep working | Work through lunch | Catch up on work | Answer calls | Skip lunch
+2 Study | Homework | Online course | Learn a language | Duolingo | Practise | Studying
+2 Work | Keep working | Work through lunch | Catch up on work | Answer calls | Skip lunch | Working
 2 Meetings | Lunch meeting | Working lunch | Lunch and learn | Business lunch | Client lunch
-2 Write | Journal | Diary | Write a letter | Write a story
+2 Write | Journal | Diary | Write a letter | Write a story | Writing
 2 Draw | Doodle | Sketch | Drawing | Paint | Knit | Knitting | Crochet | Sew | Craft
 2 Daydream | Stare into space | Look out the window | Relax | Chill | Rest | Do nothing | Unwind
 2 Brush teeth | Freshen up | Fix makeup | Do makeup | Change clothes | Shower
@@ -55,14 +56,15 @@ rules: Any common thing workers do during a lunch or meal break, by its everyday
 3 Choir | Lunchtime choir | Sing | Singing
 3 Book club | Lunchtime book club
 3 Chess | Play chess | Board games
-3 Gardening | Water the plants | Community garden
+3 Gardening | Water the plants | Community garden | Garden
 3 Meal prep | Plan dinner | Order dinner | Online groceries
 3 Lunch with partner | Date | Lunch date | Meet a friend | Meet up | Meet friends
 3 Pick up dry cleaning | Dry cleaning | Laundry | Laundromat
-3 Get a massage | Massage | Get nails done | Manicure | Nails | Beauty appointment | Eyebrows
+3 Get a massage | Massage | Beauty appointment | Eyebrows
+3 Get nails done | Manicure | Nails
 3 Blood donation | Donate blood | Give blood
-3 Vote | Early voting | Pre-poll
-3 Fishing | Go fishing
+3 Vote | Early voting | Pre-poll | Voting
+3 Fishing | Go fishing | Fish
 3 Surf | Surfing | Go for a surf
 3 Cycle | Bike ride | Ride a bike | Cycling
 3 Climb stairs | Stair climbing | Take the stairs

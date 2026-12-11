@@ -226,7 +226,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 4: obscure (1)
 
-- Game Boy — Nintendo Switch | Nintendo DS
+- Handheld console — Game Boy | Nintendo Switch | Nintendo DS
 
 ### Tier 6: rare jackpots (2)
 

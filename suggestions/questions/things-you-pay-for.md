@@ -6,7 +6,7 @@ Rules: Any everyday cost, bill, purchase or fee that adults commonly pay, weekly
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (76 answers)
+## Accepted now (81 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,11 +23,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tax — Taxes | Income tax | GST | Taxs
 - Insurance — Car insurance | Home insurance | Health insurance | Contents insurance | Life insurance | Pet insurance | Travel insurance
 
-### Tier 2: common (47)
+### Tier 2: common (52)
 
 - Gas bill — Gas | Heating
 - School fees — Fees | Uni fees | University fees | HECS | Tuition | School uniform | Uniforms | Excursions | School camp
-- Childcare — Day care | Babysitter | Babysitting | Nanny
+- Childcare — Day care
+- Babysitter — Babysitting
+- Nanny
 - Car — Car payments | Car loan | Car repayments
 - Car registration — Rego | Registration | Car rego
 - Car service — Mechanic | Car repairs | Tyres | Servicing
@@ -54,7 +56,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bank fees — Account fees | ATM fees
 - Licence — Driver's licence | Licence renewal | Passport | Passport renewal
 - Fines — Speeding fine | Speeding ticket | Library fines | Late fees
-- Movies — Cinema | Movie tickets | Concerts | Concert tickets | Theatre tickets | Footy tickets | Tickets | Entertainment
+- Movies — Cinema | Movie tickets | Tickets | Entertainment
+- Concerts — Concert tickets
+- Theatre tickets
+- Footy tickets
 - Computer — Laptop | Phone repairs | New phone | Tablet | Printer ink
 - Gardener — Lawn mowing | Gardening | Cleaner | House cleaning | Window cleaning | Pest control
 - Postage — Stamps | Post | Shipping | Delivery fees

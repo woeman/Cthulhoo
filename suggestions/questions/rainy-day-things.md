@@ -21,15 +21,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thunder — Thunderstorm | Storm | Storms | Thunderclap | Lightning | Lightening
 - Rainbow — Rainbows | Rainbo
 - Mud — Muddy | Mud puddle | Muddy boots | Mud pie | Mud pies
-- Wet — Getting wet | Soaked | Soggy | Wet clothes | Wet hair | Drenched | Sopping wet
+- Wet — Getting wet | Soaked | Soggy | Wet clothes | Wet hair | Drenched | Sopping wet | Get wet
 
 ### Tier 2: common (42)
 
 - Movie — Movies | Watch a movie | Movie day | TV | Television | Netflix | Cartoons | Watch TV
 - Board games — Board game | Games | Monopoly | Cards | Card games | Uno | Puzzles | Puzzle | Jigsaw | Jigsaw puzzle
 - Video games — Computer games | Gaming | Minecraft | PlayStation | Xbox | Nintendo
-- Reading — Read a book | Book | Books | Comics
-- Drawing — Colouring | Coloring | Colouring in | Painting | Craft | Crafts | Art | Play-Doh | Playdough
+- Reading — Read a book | Book | Books | Comics | Read
+- Drawing — Colouring | Coloring | Colouring in | Painting | Craft | Crafts | Art | Play-Doh | Playdough | Draw
 - Blanket fort — Fort | Cubby | Cubby house | Pillow fort | Indoor cubby
 - Hot chocolate — Hot choc | Milo | Soup | Tea | Cup of tea | Cuppa
 - Baking — Bake | Cooking | Cookies | Cake | Pancakes | Scones

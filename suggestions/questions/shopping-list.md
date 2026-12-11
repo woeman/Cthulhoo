@@ -6,7 +6,7 @@ Rules: Any food, drink or household item people commonly buy at the supermarket.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (77 answers)
+## Accepted now (82 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pasta — Spaghetti | Penne | Macaroni | Noodles | Pasta sauce
 - Rice — Rices | Bag of rice | Brown rice | Basmati
 
-### Tier 2: common (64)
+### Tier 2: common (69)
 
 - Yoghurt — Yogurt | Yoghurts | Yogourt | Yoghert
 - Juice — Orange juice | Apple juice | OJ | Jucie
@@ -57,7 +57,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water — Bottled water | Sparkling water | Mineral water
 - Tomato sauce — Ketchup | Tomato ketchup | Sauce | BBQ sauce | Barbecue sauce
 - Mayonnaise — Mayo | Mayonaise
-- Vegemite — Peanut butter | Jam | Honey | Nutella | Spreads
+- Spreads — Vegemite | Peanut butter | Jam | Honey | Nutella
 - Tinned food — Tins | Cans | Baked beans | Canned tomatoes | Tinned tomatoes | Spaghetti tins | Soup
 - Frozen peas — Peas | Frozen veg | Frozen vegetables | Corn | Sweetcorn
 - Frozen pizza — Pizza | Pies | Meat pies | Frozen meals | Party pies | Sausage rolls
@@ -76,7 +76,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dog food — Cat food | Pet food | Kitty litter | Cat litter | Dog biscuits
 - Batteries — Light bulbs | Globes
 - Cleaning spray — Spray and Wipe | Bleach | Disinfectant | Sponges | Chux
-- Deodorant — Razors | Sunscreen | Tampons | Pads | Shaving cream
+- Deodorant
+- Razors
+- Sunscreen
+- Tampons — Pads
+- Shaving cream
 - Crackers — Rice crackers | Shapes | Jatz | Rice cakes
 - Muesli bars — Muesli bar | Snack bars | Granola bars | Lunchbox snacks
 - Lollies — Sweets | Candy | Gum | Chewing gum
@@ -89,7 +93,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cake — Cakes | Muffins | Donuts | Doughnuts | Croissants | Crumpets | English muffins
 - Custard — Jelly | Pudding
 - Stock — Stock cubes | Gravy | Gravy powder | Gravox
-- Tofu — Hummus | Dips | Dip
+- Tofu
+- Dips — Dip | Hummus
 - Flowers — Bunch of flowers | Birthday card | Card | Magazine | Newspaper
 
 ### Tier 6: rare jackpots (1)

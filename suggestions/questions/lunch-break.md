@@ -6,7 +6,7 @@ Rules: Any common thing workers do during a lunch or meal break, by its everyday
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (64 answers)
+## Accepted now (66 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Go shopping — Shopping | Shop | Run errands | Errands | Do errands | Grocery shopping
 - Buy lunch — Get takeaway | Takeaway | Food court | Get lunch | Order lunch | Uber Eats | Grab lunch
 
-### Tier 2: common (33)
+### Tier 2: common (34)
 
 - Go for a run — Run | Running | Jog | Jogging
 - Go for a swim — Swim | Swimming | Lap swimming
@@ -36,7 +36,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Play games — Games | Video games | Phone games | Mobile games | Candy Crush | Play cards | Cards | Card games
 - Wordle — Crossword | Do the crossword | Sudoku | Puzzles | Word puzzles | Jigsaw | Word search
 - Listen to music — Music | Listen to a podcast | Podcast | Podcasts | Audiobook | Radio
-- Meditate — Meditation | Breathing exercises | Mindfulness | Pray | Prayer
+- Meditate — Meditation | Breathing exercises | Mindfulness
+- Pray — Prayer
 - Sit in the sun — Sunbathe | Get some sun | Sit outside | Fresh air | Get fresh air | Sit in the park | Park
 - Have a picnic — Picnic | Eat outside | Eat in the park
 - Play sport — Kick a ball | Footy | Basketball | Touch footy | Soccer | Netball | Cricket | Ping pong | Table tennis | Pool | Darts | Foosball
@@ -46,10 +47,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Go to the doctor — Doctor | Dentist | Appointment | Doctor's appointment | Physio | Haircut | Hairdresser | Barber
 - Post office — Post a parcel | Pick up a parcel | Collect a parcel | Post a letter | Mail
 - Go home — Pop home | Walk the dog | Let the dog out | Feed the pets
-- Study — Homework | Online course | Learn a language | Duolingo | Practise
-- Work — Keep working | Work through lunch | Catch up on work | Answer calls | Skip lunch
+- Study — Homework | Online course | Learn a language | Duolingo | Practise | Studying
+- Work — Keep working | Work through lunch | Catch up on work | Answer calls | Skip lunch | Working
 - Meetings — Lunch meeting | Working lunch | Lunch and learn | Business lunch | Client lunch
-- Write — Journal | Diary | Write a letter | Write a story
+- Write — Journal | Diary | Write a letter | Write a story | Writing
 - Draw — Doodle | Sketch | Drawing | Paint | Knit | Knitting | Crochet | Sew | Craft
 - Daydream — Stare into space | Look out the window | Relax | Chill | Rest | Do nothing | Unwind
 - Brush teeth — Freshen up | Fix makeup | Do makeup | Change clothes | Shower
@@ -59,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Get fuel — Fill up the car | Petrol | Car wash | Move the car | Feed the meter | Parking
 - Birthday cake — Office birthday | Cake in the staff room | Celebrate a birthday | Farewell | Morning tea
 
-### Tier 3: known to fans (20)
+### Tier 3: known to fans (21)
 
 - Tai chi
 - Lunchtime concert — Concert | Busker | Watch buskers
@@ -69,14 +70,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Choir — Lunchtime choir | Sing | Singing
 - Book club — Lunchtime book club
 - Chess — Play chess | Board games
-- Gardening — Water the plants | Community garden
+- Gardening — Water the plants | Community garden | Garden
 - Meal prep — Plan dinner | Order dinner | Online groceries
 - Lunch with partner — Date | Lunch date | Meet a friend | Meet up | Meet friends
 - Pick up dry cleaning — Dry cleaning | Laundry | Laundromat
-- Get a massage — Massage | Get nails done | Manicure | Nails | Beauty appointment | Eyebrows
+- Get a massage — Massage | Beauty appointment | Eyebrows
+- Get nails done — Manicure | Nails
 - Blood donation — Donate blood | Give blood
-- Vote — Early voting | Pre-poll
-- Fishing — Go fishing
+- Vote — Early voting | Pre-poll | Voting
+- Fishing — Go fishing | Fish
 - Surf — Surfing | Go for a surf
 - Cycle — Bike ride | Ride a bike | Cycling
 - Climb stairs — Stair climbing | Take the stairs

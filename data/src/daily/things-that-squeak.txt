@@ -34,7 +34,8 @@ rules: Any animal, object or thing that squeaks, like a mouse, a door hinge, sne
 2 Wet fingers | Finger on glass | Wet glass rim | Wine glass rim | Rubbing a wet finger on glass
 2 Sliding door | Screen door | Fly screen door | Cupboard door | Wardrobe door
 2 Trampoline | Trampoline springs | Pogo stick
-2 Seesaw | See-saw | Merry-go-round | Roundabout
+2 Seesaw | See-saw
+2 Merry-go-round | Roundabout
 2 Bird | Birds | Chick | Chicks | Baby bird | Baby birds | Duckling | Ducklings
 2 Squirrel | Squirrels | Chipmunk
 2 Rabbit | Bunny | Rabbits
@@ -51,7 +52,9 @@ rules: Any animal, object or thing that squeaks, like a mouse, a door hinge, sne
 2 Rubber band | Rubber bands
 2 Plastic | Plastic chair | Plastic bag
 2 Old fan | Ceiling fan | Fan
-2 Weathervane | Weather vane | Windmill | Old windmill | Sign | Hanging sign | Pub sign
+2 Weathervane | Weather vane
+2 Windmill | Old windmill
+2 Sign | Hanging sign | Pub sign
 2 Rope | Ship's rope | Mooring rope | Rigging | Wooden ship | Old ship | Boat | Jetty | Pier
 2 Tree branches | Branches | Tree | Trees | Bamboo
 2 Ice | Ice cubes | Ice in a glass
@@ -65,13 +68,16 @@ rules: Any animal, object or thing that squeaks, like a mouse, a door hinge, sne
 3 Mole | Moles
 3 Hedgehog | Hedgehogs
 3 Beluga | Beluga whale | Sea canary
-3 Manatee | Dugong
+3 Manatee
+3 Dugong
 3 Seal pup | Seal pups | Sea otter | Otter | Otters
 3 Penguin | Penguins | Little penguin | Fairy penguin
 3 Gecko | Geckos | Tokay gecko
 3 Death's-head hawkmoth | Death's head hawkmoth | Deaths head moth
 3 Cricket | Crickets
-3 Treefrog | Tree frog | Squeaker frog | Rain frog | Desert rain frog
+3 Treefrog | Tree frog
+3 Rain frog | Desert rain frog
+3 Squeaker frog
 3 Opossum
 3 Coati
 3 Prairie dog | Prairie dogs

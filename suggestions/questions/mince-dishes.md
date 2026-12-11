@@ -6,7 +6,7 @@ Rules: Any dish from any cuisine where minced or ground meat (beef, lamb, pork, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (80 answers)
+## Accepted now (81 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rissoles — Rissole | Risoles
 - Sausage rolls — Sausage roll
 
-### Tier 2: common (61)
+### Tier 2: common (62)
 
 - Meat pie — Mince pie | Pie | Party pies | Pie floater | Beef pie
 - Nachos — Beef nachos
@@ -56,7 +56,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scotch eggs — Scotch egg
 - Sausages — Snags | Sausage | Bangers
 - Hot dogs — Hot dog | Frankfurt | Frankfurter | Saveloy
-- Salami — Pepperoni | Chorizo
+- Salami — Pepperoni
+- Chorizo
 - Meat sauce — Mince sauce | Pasta sauce | Mince pasta
 - Taco pie — Taco bake | Nacho bake
 - Hamburger Helper — Beef and pasta bake | Pasta bake

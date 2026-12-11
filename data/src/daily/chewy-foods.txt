@@ -29,8 +29,14 @@ rules: Any food or lolly that is chewy to eat, from gummy lollies and toffee to 
 2 Jelly | Jello | Jell-O | Gelatin | Gelatine
 2 Chewy lollies | Chews | Fruit chews | Chewy sweets
 2 Tootsie Roll | Tootsie Rolls
-2 Hubba Bubba | Juicy Fruit | Wrigley's | Extra gum | Extra
-2 Mars bar | Mars | Snickers | Milky Way | Caramello | Caramello Koala | Moro
+2 Hubba Bubba | Wrigley's
+2 Juicy Fruit
+2 Extra gum | Extra
+2 Mars bar | Mars
+2 Snickers
+2 Milky Way
+2 Caramello | Caramello Koala
+2 Moro
 2 Anzac biscuits | Anzac biscuit | Anzac bikkies | Chewy Anzacs
 2 Brownies | Brownie | Chewy brownie | Blondies | Blondie
 2 Cookies | Chewy cookies | Choc chip cookie | Chocolate chip cookie
@@ -43,8 +49,11 @@ rules: Any food or lolly that is chewy to eat, from gummy lollies and toffee to 
 2 Croissant | Croissants
 2 Crumpet | Crumpets
 2 English muffin | Muffin | Muffins
-2 Naan | Naan bread | Turkish bread | Pita | Pitta | Flatbread | Roti
-2 Ciabatta | Focaccia | Baguette | French stick | Pide
+2 Flatbread | Naan | Naan bread | Turkish bread | Pita | Pitta | Roti
+2 Ciabatta
+2 Focaccia
+2 Baguette | French stick
+2 Pide
 2 Beef brisket | Brisket | Short ribs | Ribs | Spare ribs | Pork ribs
 2 Chicken gizzards | Gizzards | Gizzard
 2 Tripe

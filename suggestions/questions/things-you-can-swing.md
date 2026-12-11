@@ -6,7 +6,7 @@ Rules: Anything people swing, from bats and swings to arms and moods, including 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (57 answers)
+## Accepted now (64 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,13 +23,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rope — Skipping rope | Jump rope | Lasso
 - Hips — Your hips | Hip | Hula hoop | Hula hooping
 
-### Tier 2: common (37)
+### Tier 2: common (44)
 
 - Hammock — Hammocks
 - Monkey bars — Rings | Gymnastic rings | Trapeze | High bar | Bars | Uneven bars
 - Vine — Vines | Tarzan | Jungle vine
 - Door — Doors | Gate | Gates | Swinging door | Saloon doors
-- Pendulum — Clock pendulum | Grandfather clock | Metronome
+- Pendulum — Clock pendulum | Grandfather clock
+- Metronome
 - Sword — Swords | Lightsaber | Light sabre | Sabre | Foil
 - Stick — Sticks | Hockey stick | Lacrosse stick | Hurley | Polo mallet
 - Bag — Handbag | Your bag | School bag
@@ -44,17 +45,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Censer — Thurible | Incense burner
 - Wrecking ball — Crane hook | Hook
 - Punch — Punches | Fist | Fists | Haymaker
-- Ponytail — Hair | Plait | Pigtails | Braid
+- Ponytail — Hair
+- Plait — Braid
+- Pigtails
 - Tail — Tails | Dog's tail | Cat's tail | Monkey tail
 - Trunk — Elephant's trunk
 - Keys — Keyring | Lanyard
 - Yo-yo
 - Necklace — Pendant | Locket | Crystal
 - Watch on a chain — Pocket watch | Hypnotist's watch
-- Kettlebell — Kettlebells | Dumbbell | Dumbbells | Weights
+- Weights — Kettlebell | Kettlebells | Dumbbell | Dumbbells
 - Shovel — Spade
-- Scythe — Sickle | Machete
-- Flail — Nunchucks | Nunchaku | Mace | Morning star
+- Scythe
+- Sickle
+- Machete
+- Flail
+- Nunchucks — Nunchaku
+- Mace — Morning star
 - Bell — Bells | Church bell | Bell rope
 - Flag — Flags | Banner | Scarf | Team scarf
 - Rattle — Football rattle | Noise maker

@@ -6,7 +6,7 @@ Rules: Anything kept in a home garage or backyard shed, by its everyday name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (76 answers)
+## Accepted now (107 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,23 +25,35 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boxes — Box | Cardboard boxes | Moving boxes | Storage boxes | Tubs | Plastic tubs | Storage tubs | Crates
 - Spider — Spiders | Spider webs | Cobwebs | Cobweb | Huntsman | Redback | Daddy long legs | Spiderweb | Spidder
 
-### Tier 2: common (45)
+### Tier 2: common (66)
 
 - Saw — Saws | Hand saw | Hacksaw | Circular saw | Jigsaw | Chainsaw | Power saw
 - Nails — Screws | Nuts and bolts | Bolts | Washers | Nail | Screw | Jar of screws
-- Pliers — Pincers | Pinchers | Multigrips | Vice grips | Vice | Bench vice | Clamps | Clamp | G-clamp
+- Pliers — Pincers | Pinchers | Multigrips | Vice grips
+- Vice — Bench vice
+- Clamps — Clamp | G-clamp
 - Tape measure — Measuring tape | Tape | Ruler | Spirit level | Level | Square | Set square
 - Sandpaper — Sander | Orbital sander | Belt sander | Steel wool | File
 - Glue — Superglue | Wood glue | PVA | Silicone | Caulk | Caulking gun | Glue gun | Hot glue gun
-- Duct tape — Gaffer tape | Masking tape | Electrical tape | Sticky tape | Packing tape | Duck tape | Gaffa tape | Gaffa
-- WD-40 — Lubricant | Oil can | Grease | Oil | Motor oil | Engine oil
+- Duct tape — Gaffer tape | Duck tape | Gaffa tape | Gaffa
+- Masking tape
+- Electrical tape
+- Sticky tape
+- Packing tape
+- Lubricant — WD-40 | Oil can | Grease | Oil | Motor oil | Engine oil
 - Petrol — Petrol can | Jerry can | Fuel can | Gas can | Diesel
 - Hose — Garden hose | Hoses | Hose reel | Sprinkler | Watering can | Nozzle
-- Rake — Rakes | Leaf rake | Spade | Shovel | Shovels | Spades | Trowel | Hoe | Pitchfork | Garden fork | Fork
+- Rake — Rakes | Leaf rake
+- Shovel — Shovels | Spade | Spades
+- Trowel
+- Hoe
+- Pitchfork — Garden fork | Fork
 - Wheelbarrow — Barrow | Wheelbarrel
 - Whipper snipper — Line trimmer | Strimmer | Weed whacker | Edger | Brushcutter | Hedge trimmer | Hedge clippers
 - Leaf blower — Blower | Blower vac
-- Secateurs — Pruners | Shears | Loppers | Garden shears | Clippers
+- Secateurs — Pruners | Clippers
+- Shears — Garden shears
+- Loppers
 - Pot plants — Pots | Plant pots | Potting mix | Soil | Fertiliser | Fertilizer | Seeds | Mulch | Snail pellets | Seed trays
 - Bin — Bins | Wheelie bin | Rubbish bin | Recycling bin | Green bin | Garbage bin | Otto bin
 - Freezer — Chest freezer | Second fridge | Bar fridge | Old fridge | Spare fridge
@@ -49,18 +61,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Esky — Cooler | Cooler box | Chilly bin | Eskies
 - Camping gear — Tent | Tents | Sleeping bags | Sleeping bag | Camping chairs | Camp chairs | Gazebo | Swag | Air mattress | Camp stove | Lantern
 - Fishing rod — Fishing rods | Fishing gear | Tackle box | Fishing tackle | Rods | Fishing net | Crab pots
-- Surfboard — Surfboards | Boogie board | Bodyboard | Kayak | Canoe | Paddleboard | SUP | Paddles | Oars
+- Surfboard — Surfboards
+- Boogie board — Bodyboard
+- Kayak
+- Canoe
+- Paddleboard — SUP
+- Paddles — Oars
 - Skateboard — Skateboards | Scooter | Scooters | Roller skates | Rollerblades | Skates | Inline skates
 - Balls — Ball | Footy | Football | Soccer ball | Basketball | Netball | Tennis balls | Cricket bat | Cricket set | Sports gear | Golf clubs | Golf bag | Hockey stick | Tennis racquet
 - Helmet — Helmets | Bike helmet | Bike pump | Pump | Tyre pump | Air pump
 - Car jack — Jack | Jumper leads | Jumper cables | Tyre | Tyres | Spare tyre | Wheel | Battery charger | Car battery | Car wash stuff | Bucket and sponge
 - Bucket — Buckets | Mop | Broom | Brooms | Dustpan | Dustpan and brush | Pressure washer | Gurney
 - Shelves — Shelving | Shelf | Pegboard | Hooks | Storage racks | Cupboard | Cabinets | Drawers
-- Christmas decorations — Christmas tree | Fake Christmas tree | Christmas lights | Decorations | Tinsel | Halloween decorations
+- Christmas decorations — Christmas tree | Fake Christmas tree | Christmas lights | Decorations | Tinsel
+- Halloween decorations
 - Old furniture — Old couch | Chairs | Old chairs | Old table | Mattress | Old mattress
 - Junk — Rubbish | Stuff | Clutter | Old stuff | Old toys | Toys | Bric-a-brac
 - Motorbike — Motorcycle | Dirt bike | Trailbike | Quad bike | Moped
-- Trailer — Box trailer | Boat | Tinny | Jet ski | Caravan | Camper trailer
+- Trailer — Box trailer
+- Boat — Tinny
+- Jet ski
+- Caravan — Camper trailer
 - Extension cord — Extension lead | Power board | Cord | Cables | Leads | Power cords
 - Torch — Flashlight | Torches | Work light | Head torch | Batteries
 - Rope — Ropes | Ocky straps | Octopus straps | Bungee cords | Bungees | Tie-down straps | Ratchet straps | Chain | Chains | Padlock
@@ -73,11 +94,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ping pong table — Table tennis table | Pool table | Dart board | Punching bag | Gym equipment | Weights | Treadmill | Exercise bike | Home gym
 - Roller door — Garage door | Garage door opener | Remote | Door remote
 
-### Tier 3: known to fans (18)
+### Tier 3: known to fans (28)
 
-- Angle grinder — Grinder | Welder | Welding mask | Soldering iron | Router | Drill press | Lathe | Nail gun | Staple gun | Rivet gun
+- Angle grinder — Grinder
+- Welder — Welding mask
+- Soldering iron
+- Router
+- Drill press
+- Lathe
+- Nail gun
+- Staple gun
+- Rivet gun
 - Chisel — Chisels | Plane | Wood plane | Crowbar | Pry bar | Spud bar | Pick | Mattock | Axe | Hatchet | Splitting maul
-- Compressor — Air compressor | Generator | Inverter | Pressure cleaner
+- Compressor — Air compressor
+- Generator — Inverter
+- Pressure cleaner
 - Sawhorse — Saw horses | Trestles | Workmate | Saw bench
 - Paint thinners — Turps | Mineral turps | Methylated spirits | Metho | Paint stripper | Varnish | Stain | Wood stain | Primer | Undercoat
 - Timber — Wood | Planks | Offcuts | Plywood | MDF | Firewood | Logs | Kindling

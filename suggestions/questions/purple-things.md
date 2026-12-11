@@ -6,11 +6,11 @@ Rules: Anything that is purple, violet or lilac, or mostly so, as people usually
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (103 answers)
+## Accepted now (112 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (13)
 
 - Grapes — Grape | Purple grapes | Red grapes | Graps
 - Eggplant — Eggplants | Aubergine | Aubergines
@@ -20,16 +20,25 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Violet — Violets | Purple flower | Purple flowers | African violet | Pansy | Pansies
 - Jacaranda — Jacarandas | Jacaranda tree | Jakaranda | Jacaranda flowers
 - Beetroot — Beet | Beets | Beetroot juice
-- Blackberry — Blackberries | Mulberry | Mulberries | Blueberries | Boysenberry | Boysenberries
+- Blackberry — Blackberries
+- Mulberry — Mulberries
+- Blueberries
+- Boysenberry — Boysenberries
 - Cadbury — Cadbury chocolate | Cadbury wrapper | Dairy Milk | Cadbury Dairy Milk | Freddo wrapper
 
-### Tier 2: common (62)
+### Tier 2: common (68)
 
 - Purple cabbage — Red cabbage | Red onion | Red onions | Purple onion | Purple carrot | Purple sweet potato | Purple potato | Radicchio | Purple cauliflower | Purple kale
-- Passionfruit — Fig | Figs | Acai | Acai bowl | Dragon fruit skin | Mangosteen | Purple corn
+- Passionfruit — Açaí
+- Fig — Figs
+- Acai bowl
+- Dragon fruit skin
+- Mangosteen
+- Purple corn
 - Grape juice — Ribena | Blackcurrant juice | Grape Fanta | Purple Fanta | Grape soda | Grape drink | Red wine | Wine
 - Grape jelly — Purple jelly | Grape lollies | Purple Skittles | Purple Smarties | Purple M&M | Violet Crumble | Purple lollipop | Grape Hubba Bubba
-- Ube — Ube ice cream | Taro | Taro bubble tea | Taro ice cream | Purple yam
+- Ube — Ube ice cream | Purple yam
+- Taro — Taro bubble tea | Taro ice cream
 - Amethyst — Amethysts | Purple gem | Purple crystal | Tanzanite | Lepidolite
 - Bruise — Bruises | Black and blue | Bruised knee
 - Sea urchin — Purple sea urchin | Octopus | Jellyfish | Purple jellyfish | Sea slug | Nudibranch | Starfish | Purple starfish | Coral

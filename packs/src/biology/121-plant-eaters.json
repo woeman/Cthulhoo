@@ -286,13 +286,18 @@
    "tier": 2
   },
   {
-   "answer": "Manatee",
+   "answer": "Sea cow",
    "aliases": [
+    "Manatee",
     "Manatees",
-    "Dugong",
-    "Dugongs",
-    "Sea cow",
     "Sea cows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dugong",
+   "aliases": [
+    "Dugongs"
    ],
    "tier": 2
   },
@@ -879,11 +884,18 @@
   },
   {
    "answer": "Markhor",
-   "aliases": [
-    "Ibex",
-    "Chamois",
-    "Tahr"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ibex",
+   "tier": 3
+  },
+  {
+   "answer": "Chamois",
+   "tier": 3
+  },
+  {
+   "answer": "Tahr",
    "tier": 3
   },
   {

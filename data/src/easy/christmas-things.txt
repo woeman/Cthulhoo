@@ -16,7 +16,16 @@ rules: Anything linked with Christmas: food, decorations, characters, songs, cus
 1 Turkey | Roast turkey
 1 Ham | Christmas ham | Glazed ham
 2 Pudding | Christmas pudding | Plum pudding | Figgy pudding | Christmas pud
-2 Pavlova | Pav | Trifle | Christmas cake | Fruit cake | Mince pies | Mince pie | Gingerbread | Gingerbread man | Gingerbread house | Candy cane | Candy canes | Shortbread | Panettone | Yule log | Stollen
+2 Pavlova | Pav
+2 Trifle
+2 Christmas cake | Fruit cake
+2 Mince pies | Mince pie
+2 Gingerbread | Gingerbread man | Gingerbread house
+2 Candy cane | Candy canes
+2 Shortbread
+2 Panettone
+2 Yule log
+2 Stollen
 2 Bon bons | Bonbons | Crackers | Christmas crackers | Paper hats | Paper crown | Bad jokes
 2 Elves | Elf | Santa's elves | Elf on the Shelf
 2 Snow | Snowman | Snowflake | Snowflakes | Sleigh | Sleigh bells
@@ -34,8 +43,16 @@ rules: Anything linked with Christmas: food, decorations, characters, songs, cus
 2 Christmas card | Christmas cards | Cards
 2 North Pole | Workshop | Toy workshop | Naughty list | Nice list | Naughty or nice
 2 Chimney | Fireplace | Milk and cookies | Carrots for the reindeer | Biscuits for Santa
-2 Grinch | The Grinch | Scrooge | Ebenezer Scrooge | Frosty | Frosty the Snowman | Mrs Claus | Kevin McCallister | Home Alone | Elf film | Love Actually
-2 Eggnog | Mulled wine | Champagne | Bubbly
+2 Grinch | The Grinch
+2 Scrooge | Ebenezer Scrooge
+2 Frosty | Frosty the Snowman
+2 Mrs Claus
+2 Home Alone | Kevin McCallister
+2 Elf film
+2 Love Actually
+2 Eggnog
+2 Mulled wine
+2 Champagne | Bubbly
 2 Christmas jumper | Ugly sweater | Christmas sweater | Santa hat | Reindeer antlers
 2 Secret Santa | Kris Kringle swap | White elephant
 2 Holidays | School holidays | Summer holidays
@@ -50,7 +67,9 @@ rules: Anything linked with Christmas: food, decorations, characters, songs, cus
 3 Boxing Day leftovers | Leftovers | Turkey sandwich
 3 Christmas Island
 3 Nutcracker | The Nutcracker
-3 Myrrh | Frankincense | Gold
+3 Myrrh
+3 Frankincense
+3 Gold
 3 Pantomime | Panto
 3 King's speech | Queen's speech | Royal Christmas message
 6 Befana | La Befana :: In Italy an old witch on a broomstick brings sweets to good children on the night before Epiphany, and coal to the rest.

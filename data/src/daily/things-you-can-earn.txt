@@ -27,7 +27,7 @@ rules: Anything you can earn or win through effort or good behaviour, apart from
 2 Friends | Friendship | Loyalty | Love | Affection | Gratitude | Thanks | Goodwill
 2 A licence | Licence | License | Driver's licence | P plates | Pen licence | Permit
 2 A captaincy | Captain | Captaincy | Prefect | School captain | Vice captain | Leadership role
-2 A rest day | Long service leave | Annual leave | Leave | Sick leave | Days in lieu | Flex time | Flexi day
+2 Leave | A rest day | Long service leave | Annual leave | Sick leave | Days in lieu | Flex time | Flexi day
 2 Air miles | Frequent flyer miles | Miles | Status | Gold status | Lounge access
 2 Coins | Gems | Tokens | Credits | V-Bucks | Robux | Lives | Extra lives | Unlocks | Skins
 2 Achievements | Trophies | Unlockables | High score | Rank | Ranking | Rating
@@ -35,7 +35,8 @@ rules: Anything you can earn or win through effort or good behaviour, apart from
 2 A title | Belt title | Championship | Champion | Crown | Premiership | Flag
 2 Your stripes | Stripes | Rank badge | Rank stripes
 2 A second chance | Second chance | Chance | Opportunity | Shot | Another go
-2 A nickname | Nickname | Name | Title of honour | Knighthood | Honour | Honours
+2 A nickname | Nickname | Name
+2 Title of honour | Knighthood | Honour | Honours
 2 Dessert | Pudding | Ice cream | Lollies | Chocolate | Pizza night
 2~ A gold coin | Pocket money :: That one is money, but kids earn it with chores, so fair enough.
 2 Your keep | Keep | Room and board | Board

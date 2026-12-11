@@ -6,7 +6,7 @@ Rules: Anything you see, eat, wear, do or celebrate in spring, by its everyday n
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (83 answers)
+## Accepted now (96 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -52,7 +52,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ladybirds — Ladybugs | Ladybird | Ladybug
 - Worms — Worm | Earthworms
 - Buds — Bud | New leaves | Green leaves | Leaf buds | Shoots | Fresh leaves
-- Waking up — Hibernation ends | Bears waking up | Hedgehogs waking
+- Waking up — Hibernation ends | Bears waking up | Hedgehogs waking | Wake up
 - Bird migration — Birds coming back | Swallows | Migrating birds | Cuckoo
 - Pollinating — Pollination
 - Ducks — Duck | Ducklings in a row
@@ -70,25 +70,38 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ice melting — Snow melting | Thaw | Melting snow | Floods | Rivers rising
 - Weddings — Wedding season | Brides
 
-### Tier 3: known to fans (28)
+### Tier 3: known to fans (41)
 
 - Spring lamb — Roast lamb
 - Spring rolls — Spring water
 - Bouncing lambs — Gambolling lambs | Gamboling
-- Peonies — Peony | Lilacs | Magnolias | Magnolia | Wisteria | Camellias | Azaleas | Waratah | Waratahs | Kangaroo paw | Bottlebrush
+- Peonies — Peony
+- Lilacs
+- Magnolias — Magnolia
+- Wisteria
+- Camellias
+- Azaleas
+- Waratah — Waratahs
+- Kangaroo paw
+- Bottlebrush
 - Wildflowers — Western Australian wildflowers | Everlasting daisies | Paper daisies
 - Apple blossom — Peach blossom | Plum blossom | Orange blossom | Almond blossom
 - Dawn chorus — Morning birdsong | Kookaburras laughing
 - Koel — Storm bird | Channel-billed cuckoo
 - Cicadas — Cicada | Christmas beetles
 - Mozzies — Mosquitoes | Flies | Blowflies | March flies
-- Bluetongue lizard — Blue tongue | Lizards | Geckos | Skinks
+- Lizards — Bluetongue lizard | Blue tongue | Geckos | Skinks
 - Echidna — Echidna trains
 - Whales migrating — Whale watching | Humpback whales | Whales
 - Mulberries — Mulberry | Loquats | Loquat
-- Rhubarb — Elderflower | Wild garlic | Nettles
+- Rhubarb
+- Elderflower
+- Wild garlic
+- Nettles
 - Stone fruit — Apricots | Peaches | Nectarines
-- Pruning — Weeding | Weeds | Fertilising | Compost
+- Pruning
+- Weeding — Weeds
+- Fertilising — Compost
 - Hose — Sprinkler | Watering | Watering the garden
 - Swimming pool opening — Pool | First swim | Cleaning the pool
 - Sunscreen — Slip slop slap | Sunburn

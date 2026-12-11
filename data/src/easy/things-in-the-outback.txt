@@ -19,7 +19,11 @@ rules: Anything you might see, find, meet, eat or do in the Australian outback o
 2 Dirt road | Dirt roads | Gravel road | Unsealed road | Corrugations | Track | Outback track
 2 Windmill | Windmills | Water tank | Tank | Bore | Dam | Water trough | Trough
 2 Gum tree | Gum trees | Ghost gum | River red gum | Eucalyptus | Eucalypt | Coolibah | Coolabah
-2 Spinifex | Saltbush | Mulga | Bluebush | Tussock | Porcupine grass
+2 Spinifex | Porcupine grass
+2 Saltbush
+2 Mulga
+2 Bluebush
+2 Tussock
 2 Tumbleweed | Tumbleweeds | Roly-poly | Rolypoly
 2 Boab | Boab tree | Baobab
 2 Desert oak | Desert oaks
@@ -37,7 +41,7 @@ rules: Anything you might see, find, meet, eat or do in the Australian outback o
 2 Scorpion | Scorpions
 2 Centipede | Centipedes
 2 Wedge-tailed eagle | Wedgie | Wedge-tail | Eagle | Eagles
-2 Galah | Galahs | Cockatoo | Cockatoos | Corella | Corellas
+2 Cockatoo | Galah | Galahs | Cockatoos | Corella | Corellas
 2 Budgie | Budgies | Budgerigar | Budgerigars
 2 Crow | Crows | Raven | Ravens
 2 Kite | Black kite | Hawks | Hawk | Falcon
@@ -52,7 +56,8 @@ rules: Anything you might see, find, meet, eat or do in the Australian outback o
 2 Stockman | Stockmen | Jackaroo | Jillaroo | Drover | Drovers | Ringer | Cowboy | Station hand
 2 Swag | Swags | Bedroll
 2 Campfire | Camp fire | Fire | Billy | Billy tea | Billycan | Damper
-2 Akubra | Akubra hat | Cowboy hat | Hat | Fly net | Fly veil
+2 Akubra | Akubra hat | Cowboy hat | Hat
+2 Fly net | Fly veil
 2 Esky | Cooler | Ice box
 2 Jerry can | Jerrycan | Fuel can | Petrol can | Spare tyre | Spare tire
 2 Roadhouse | Roadhouses | Servo | Petrol station | Service station
@@ -65,7 +70,8 @@ rules: Anything you might see, find, meet, eat or do in the Australian outback o
 2 Birdsville | Birdsville races
 2 Royal Flying Doctor | Flying Doctor | RFDS | Flying Doctors | Light plane | Airstrip
 2 School of the Air | School of the air
-2 The Ghan | Ghan | Train | Indian Pacific
+2 The Ghan | Ghan | Train
+2 Indian Pacific
 2 Dingo fence | Dog fence | Fence | Fences | Barbed wire
 2 Cattle grid | Cattle grids | Gate | Gates
 2 Road sign | Road signs | Kangaroo sign | Next fuel sign
@@ -87,7 +93,10 @@ rules: Anything you might see, find, meet, eat or do in the Australian outback o
 3 Bustard | Bush turkey | Australian bustard
 3 Zebra finch | Finches | Finch
 3 Major Mitchell cockatoo | Pink cockatoo
-3 Kowari | Mulgara | Dunnart | Hopping mouse
+3 Kowari
+3 Mulgara
+3 Dunnart
+3 Hopping mouse
 3 Marsupial mole
 3 Desert frog | Water-holding frog
 3 Bogong moth
@@ -111,7 +120,8 @@ rules: Anything you might see, find, meet, eat or do in the Australian outback o
 3 Cattle muster | Muster | Mustering | Helicopter muster
 3 Rodeo | Rodeos | Campdraft
 3 Bush poet | Bush poetry | Banjo Paterson
-3 Ringer's hut | Shearing shed | Woolshed | Shearers
+3 Ringer's hut
+3 Shearing shed | Woolshed | Shearers
 3 Corrugated iron | Tin shed | Tin roof
 3 Long drop | Dunny | Outhouse
 3 Satellite phone | Sat phone | UHF radio | CB radio

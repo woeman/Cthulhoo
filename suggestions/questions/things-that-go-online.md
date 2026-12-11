@@ -6,7 +6,7 @@ Rules: Any everyday device, appliance, toy or vehicle that can go online through
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (64 answers)
+## Accepted now (66 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Smartwatch — Apple Watch | Watch | Fitbit
 - Smart speaker — Alexa | Echo | Google Home | Google Nest | HomePod | Siri speaker
 
-### Tier 2: common (35)
+### Tier 2: common (37)
 
 - Fridge — Smart fridge | Refrigerator
 - Car — Cars | Tesla | Electric car | Smart car
@@ -43,7 +43,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fitness tracker — Exercise bike | Peloton | Treadmill
 - VR headset — Virtual reality headset | Meta Quest | Oculus
 - Car GPS — GPS | Sat nav
-- ATM — Cash machine | EFTPOS machine | Card reader | Payment terminal
+- ATM — Cash machine
+- EFTPOS machine — Card reader | Payment terminal
 - Vending machine — Self-checkout | Ticket machine
 - Digital photo frame — Photo frame
 - Coffee machine — Kettle | Smart kettle | Air fryer
@@ -55,7 +56,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Train — Bus | Tram
 - Electric scooter — E-scooter | E-bike | Electric bike
 - Satellite — Space station | ISS | Starlink
-- Digital whiteboard — Smartboard | Interactive whiteboard | Projector
+- Digital whiteboard — Smartboard | Interactive whiteboard
+- Projector
 - Hearing aid — Hearing aids
 - Insulin pump — Glucose monitor | Heart monitor
 

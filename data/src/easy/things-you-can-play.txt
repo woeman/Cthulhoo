@@ -24,8 +24,11 @@ rules: Any game, sport, instrument, toy, role or anything else people say they "
 2 Baseball | Softball | T-ball | Teeball
 2 Hockey | Ice hockey | Field hockey
 2 Volleyball | Beach volleyball
-2 Badminton | Squash | Pickleball
-2 Dodgeball | Dodge ball | Handball | Four square | Downball
+2 Badminton
+2 Squash
+2 Pickleball
+2 Dodgeball | Dodge ball
+2 Handball | Downball | Four square
 2 Marbles
 2 Jacks | Knucklebones | Fivestones
 2 Hopscotch
@@ -60,7 +63,12 @@ rules: Any game, sport, instrument, toy, role or anything else people say they "
 2 Harp
 2 Harmonica | Mouth organ
 3 Accordion
-3 Xylophone | Glockenspiel | Triangle | Tambourine | Maracas | Bongos
+3 Xylophone
+3 Glockenspiel
+3 Triangle
+3 Tambourine
+3 Maracas
+3 Bongos
 3 Bagpipes
 3 Didgeridoo | Didjeridu | Yidaki
 3 Organ
@@ -83,7 +91,10 @@ rules: Any game, sport, instrument, toy, role or anything else people say they "
 3 Battleship | Battleships
 3 Connect Four | Connect 4
 3 Trivial Pursuit | Trivia | Quiz
-3 Crossword | Sudoku | Word search | Wordle
+3 Crossword
+3 Sudoku
+3 Word search
+3 Wordle
 3 Hot potato
 3 Sardines
 3 Spotlight

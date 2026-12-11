@@ -20,7 +20,11 @@ rules: Any subject or class taught at primary or high school in Australia or els
 2 Japanese | Nihongo
 2 Languages | LOTE | Language | Foreign languages | Modern languages | Languages other than English | A language
 2 Technology | Design and technology | D&T | DT | Design tech | Tech | Technologies | Design | Technical studies | Industrial technology | Industrial arts | Materials technology | Product design | Systems engineering | Engineering | Engineering studies | STEM | Mechatronics | Robotics
-2 Woodwork | Wood work | Woodworking | Wood tech | Timber | Timber technology | Carpentry | Metalwork | Metal work | Metal tech | Shop | Shop class | Manual arts | Tech drawing | Technical drawing | Automotive | Construction
+2 Manual arts | Woodwork | Wood work | Woodworking | Wood tech | Timber | Timber technology | Carpentry | Metal work | Shop | Shop class
+2 Metalwork | Metal tech
+2 Tech drawing | Technical drawing
+2 Automotive
+2 Construction
 2 Home economics | Home ec | Food technology | Food tech | Cooking | Cookery | Hospitality | Food studies | Domestic science | Home science | Food and nutrition | Textiles | Sewing | Needlework | Textiles and design | Fashion
 2 Computing | IT | ICT | Computer science | Information technology | Digital technologies | Computers | Coding | Programming | Digitech | Digi tech | Software design | Information processes and technology | IPT | Informatics | Computer studies | Typing | Software development | Data science
 2 Religion | RE | Religious education | Religious studies | Religion and society | Studies of religion | RS | Scripture | Divinity | Theology | Christian studies | Chapel | Bible studies | Catechism | Texts and traditions | Islamic studies | Jewish studies
@@ -36,7 +40,7 @@ rules: Any subject or class taught at primary or high school in Australia or els
 3 Chinese | Mandarin | Mandarin Chinese | Cantonese
 3 Indonesian | Bahasa Indonesia | Bahasa | Indo
 3 Spanish | Español | Espanol
-3 Latin | Classics | Classical studies | Ancient Greek | Classical Greek | Greek | Classical civilisation
+3 Classics | Latin | Classical studies | Ancient Greek | Classical Greek | Greek | Classical civilisation
 3 Environmental science | Earth science | Earth and environmental science | Geology | Marine science | Marine studies | Agriculture | Ag | Agricultural science | Ag science | Horticulture | Astronomy | Investigating science | Science extension | Earth and space science | Aquaculture | Animal studies
 3 Algebra | Geometry | Calculus | Trigonometry | Trig | Statistics | Stats | Times tables | Fractions | Pre-calculus | Further mathematics
 3 Library | Library lessons | Study period | Private study | Show and tell

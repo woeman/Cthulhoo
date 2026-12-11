@@ -6,7 +6,7 @@ Rules: Any country, city, island, resort town or kind of place that people trave
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (81 answers)
+## Accepted now (99 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -27,7 +27,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Italy — Rome | Venice | Florence | Itally
 - Queenstown — Queenstown NZ
 
-### Tier 2: common (49)
+### Tier 2: common (59)
 
 - Byron Bay — Byron
 - Sunshine Coast — Noosa | Mooloolaba
@@ -44,10 +44,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Greece — Greek islands | Santorini | Mykonos | Athens | Crete
 - Croatia — Dubrovnik | Split
 - Portugal — Lisbon | Algarve
-- England — UK | United Kingdom | Scotland | Edinburgh | Ireland | Dublin | Wales
+- England — UK | United Kingdom
+- Scotland — Edinburgh
+- Ireland — Dublin
+- Wales
 - Germany — Berlin | Munich | Switzerland | Swiss Alps | Austria | Vienna
 - Netherlands — Amsterdam | Holland
-- Iceland — Norway | Fjords | Northern lights | Lapland | Finland
+- Iceland — Northern lights
+- Norway — Fjords
+- Lapland — Finland
 - USA — America | United States | Los Angeles | LA | Las Vegas | Vegas | San Francisco | Miami | Orlando
 - Canada — Vancouver | Toronto | Banff | Whistler
 - Mexico — Cancún | Tulum
@@ -65,8 +70,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dubai — Abu Dhabi | United Arab Emirates | UAE
 - Egypt — Pyramids | Cairo | Nile cruise
 - Morocco — Marrakesh | Marrakech
-- South Africa — Cape Town | Safari | Kenya | Kruger
-- Vanuatu — New Caledonia | Noumea | Cook Islands | Rarotonga | Samoa | Tonga
+- South Africa — Cape Town | Safari | Kruger
+- Kenya
+- Vanuatu
+- New Caledonia — Noumea
+- Cook Islands — Rarotonga
+- Samoa
+- Tonga
 - Tahiti — Bora Bora | French Polynesia
 - Peru — Machu Picchu | Cusco
 - Brazil — Rio | Rio de Janeiro | Argentina | Buenos Aires | Chile | Patagonia
@@ -79,12 +89,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mountains — Blue Mountains | Alps
 - Island — Tropical island | Island resort | Resort
 
-### Tier 3: known to fans (17)
+### Tier 3: known to fans (25)
 
 - Kangaroo Island — Phillip Island | Fraser Island | K'gari | Magnetic Island | Lord Howe Island
 - Great Ocean Road — Twelve Apostles | Grampians | Margaret River | Broome | Kakadu | Kimberley
 - Hunter Valley — Barossa | Barossa Valley | Yarra Valley
-- Jervis Bay — Port Stephens | Coffs Harbour | Port Macquarie | South Coast | Batemans Bay
+- Jervis Bay
+- Port Stephens
+- Coffs Harbour
+- Port Macquarie
+- South Coast — Batemans Bay
 - Daintree — Mission Beach
 - Monaco — Monte Carlo | Malta | Cyprus | Sicily | Sardinia | Amalfi Coast | Capri | Lake Como | Cinque Terre
 - Prague — Budapest | Kraków | Czech Republic | Hungary | Poland
@@ -96,7 +110,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mauritius — Seychelles | Zanzibar | Madagascar
 - Tanzania — Serengeti | Kilimanjaro | Botswana | Okavango
 - Costa Rica — Panama | Galápagos | Ecuador
-- Alaska — Yellowstone | Grand Canyon | Yosemite | Niagara Falls
+- Alaska
+- Yellowstone
+- Grand Canyon
+- Yosemite
+- Niagara Falls
 - Disneyland Hong Kong — Legoland
 
 ### Tier 6: rare jackpots (1)

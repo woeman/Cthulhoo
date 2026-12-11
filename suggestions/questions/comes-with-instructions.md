@@ -6,7 +6,7 @@ Rules: Any product commonly sold with an instruction leaflet, manual, directions
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (100 answers)
+## Accepted now (112 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tent — Camping tent | Pop-up tent
 - Hair dye — Hair colour | Hair color | Box dye
 
-### Tier 2: common (40)
+### Tier 2: common (48)
 
 - Printer — Printers | Ink cartridge | Toner
 - TV — Television | Smart TV
@@ -46,14 +46,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pregnancy test — Test kit | RAT | Rapid antigen test | COVID test
 - Contact lenses — Eye drops | Hearing aid
 - Watch — Smartwatch | Fitness tracker | Fitbit | Apple Watch
-- Headphones — Earbuds | Bluetooth speaker | Speaker
-- Router — Modem | Wi-Fi router | Smart speaker | Alexa | Google Home
+- Headphones — Earbuds
+- Bluetooth speaker — Speaker
+- Router — Modem | Wi-Fi router
+- Smart speaker — Alexa | Google Home
 - Power tools — Drill | Lawn mower | Chainsaw | Whipper snipper | Leaf blower | Pressure washer
-- BBQ — Barbecue | Barbeque | Pizza oven | Smoker
+- BBQ — Barbecue | Barbeque
+- Pizza oven
+- Smoker
 - Pram — Stroller | Car seat | Baby car seat | Cot | Highchair | Baby monitor
 - Fake tan — Self-tan | Self tanner | Teeth whitening | Teeth whitening kit
 - Gym equipment — Treadmill | Exercise bike | Rowing machine | Home gym | Weights bench
-- Air conditioner — Heater | Fan | Heat pump | Dehumidifier | Air purifier
+- Air conditioner — Heat pump
+- Heater
+- Fan
+- Dehumidifier
+- Air purifier
 - Fish tank — Aquarium | Fish tank filter
 - Recipe kit — Meal kit | HelloFresh | Marley Spoon
 - Frozen meals — Frozen pizza | Ready meal | Microwave meal | Pot noodle
@@ -66,7 +74,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water filter — Water jug filter
 - Safe — Padlock | Combination lock | Lock box
 
-### Tier 3: known to fans (39)
+### Tier 3: known to fans (43)
 
 - Kombucha kit — Home brew kit | Brewing kit
 - Jelly — Jelly crystals | Pudding mix
@@ -97,7 +105,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Metal detector
 - Fishing rod — Fishing reel | Fishing kit
 - Camping stove — Gas cooker | Gas bottle
-- Skateboard — Scooter | Roller skates | Rollerblades | Hoverboard | Electric scooter | E-bike
+- Skateboard
+- Scooter — Electric scooter
+- Roller skates — Rollerblades
+- Hoverboard
+- E-bike
 - Car battery — Jump starter | Car jack | Snow chains
 - GPS — Sat nav
 - Baby formula — Formula | Baby bottle | Breast pump

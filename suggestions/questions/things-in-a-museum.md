@@ -6,7 +6,7 @@ Rules: Any exhibit, object, display or everyday museum thing you could see on a 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (77 answers)
+## Accepted now (89 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gift shop — Museum shop | Souvenir shop | Souvenirs | Gift store | Shop
 - Signs — Labels | Information signs | Plaques | Placard | Info boards | Captions
 
-### Tier 2: common (50)
+### Tier 2: common (57)
 
 - Artefacts — Artifacts | Artefact | Artifact | Relics | Antiques | Old things
 - Gems — Gemstones | Crystals | Minerals | Rocks | Diamonds | Gold
@@ -62,9 +62,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lifts — Elevator | Stairs | Escalator | Ramps
 - Exhibition — Exhibit | Exhibits | Gallery | Galleries | Halls | Rooms
 - Pharaoh — Sarcophagus | Coffin | Tomb | Egyptian tomb
-- Hieroglyphics — Hieroglyphs | Rosetta Stone | Papyrus
-- Totem pole — Masks | Mask | Headdress
-- Tapestry — Tapestries | Rugs | Quilts | Flags
+- Hieroglyphics — Hieroglyphs
+- Rosetta Stone
+- Papyrus
+- Totem pole
+- Masks — Mask
+- Headdress
+- Tapestry — Tapestries
+- Rugs
+- Quilts
+- Flags
 - Clocks — Clock | Old clocks | Grandfather clock | Sundial
 - Telescope — Microscope | Scientific instruments
 - Old phones — Old computers | Typewriter | Radio | Gramophone | Record player | Old TV
@@ -76,17 +83,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Volcano model — Earthquake simulator | Planetarium | Dome
 - Water fountain — Bubbler
 
-### Tier 3: known to fans (16)
+### Tier 3: known to fans (21)
 
 - Mosaic — Mosaics | Fresco | Frescos | Stained glass
 - Tablets — Clay tablets | Cuneiform
 - Bog body — Bog bodies
 - Pendulum — Foucault pendulum
 - Dodo — Dodo skeleton | Thylacine | Tasmanian tiger
-- Rocking horse — Penny-farthing | Old bicycle | Bicycles
+- Rocking horse — Penny farthing
+- Old bicycle — Bicycles
 - Wax figures — Waxworks | Wax statues | Mannequins
-- Holograms — Virtual reality | VR | Projection
-- Conservator — Curator | Archivist | Restorer
+- Holograms
+- Virtual reality — VR
+- Projection
+- Conservator — Restorer
+- Curator
+- Archivist
 - Climate control — Dim lights | Humidity meter
 - Donation box — Donations box | Donations
 - Lanyard — Visitor badge | Wristband | Sticker

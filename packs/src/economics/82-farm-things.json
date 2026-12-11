@@ -195,13 +195,26 @@
   {
    "answer": "Alpaca",
    "aliases": [
-    "Alpacas",
-    "Llama",
-    "Llamas",
-    "Emu",
-    "Emus",
-    "Ostrich"
+    "Alpacas"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Llama",
+   "aliases": [
+    "Llamas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Emu",
+   "aliases": [
+    "Emus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ostrich",
    "tier": 2
   },
   {
@@ -352,11 +365,21 @@
    "answer": "Quad bike",
    "aliases": [
     "Quad",
-    "Quad bikes",
-    "Motorbike",
+    "Quad bikes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Motorbike",
+   "aliases": [
     "Farm bike",
-    "Ag bike",
-    "Side-by-side",
+    "Ag bike"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Side-by-side",
+   "aliases": [
     "Buggy"
    ],
    "tier": 2
@@ -365,19 +388,49 @@
    "answer": "Harvester",
    "aliases": [
     "Combine harvester",
-    "Header",
-    "Plough",
-    "Plow",
-    "Seeder",
-    "Baler",
-    "Hay baler",
-    "Slasher",
-    "Mower",
-    "Rotary hoe",
-    "Trailer",
-    "Spray rig",
-    "Irrigator"
+    "Header"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Plough",
+   "aliases": [
+    "Plow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seeder",
+   "tier": 2
+  },
+  {
+   "answer": "Baler",
+   "aliases": [
+    "Hay baler"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slasher",
+   "aliases": [
+    "Mower"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rotary hoe",
+   "tier": 2
+  },
+  {
+   "answer": "Trailer",
+   "tier": 2
+  },
+  {
+   "answer": "Spray rig",
+   "tier": 2
+  },
+  {
+   "answer": "Irrigator",
    "tier": 2
   },
   {
@@ -462,46 +515,99 @@
    "answer": "Gumboots",
    "aliases": [
     "Boots",
-    "Overalls",
     "Work boots",
-    "Flannel shirt",
-    "Flanno",
-    "Drizabone",
-    "Raincoat"
+    "Driza-Bone"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Overalls",
+   "tier": 2
+  },
+  {
+   "answer": "Flannel shirt",
+   "aliases": [
+    "Flanno"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Raincoat",
    "tier": 2
   },
   {
    "answer": "Scarecrow",
    "aliases": [
-    "Scarecrows",
+    "Scarecrows"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Birds",
+   "aliases": [
     "Crow",
     "Crows",
     "Cockatoos",
     "Galahs",
-    "Magpies",
-    "Birds",
-    "Kangaroos",
-    "Wombats"
+    "Magpies"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Kangaroos",
+   "tier": 2
+  },
+  {
+   "answer": "Wombats",
    "tier": 2
   },
   {
    "answer": "Pitchfork",
    "aliases": [
-    "Hay fork",
-    "Shovel",
-    "Spade",
-    "Rake",
-    "Hoe",
-    "Wheelbarrow",
-    "Barrow",
-    "Axe",
-    "Chainsaw",
-    "Fencing pliers",
-    "Post hole digger",
-    "Crowbar"
+    "Hay fork"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Shovel",
+   "aliases": [
+    "Spade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rake",
+   "tier": 2
+  },
+  {
+   "answer": "Hoe",
+   "tier": 2
+  },
+  {
+   "answer": "Wheelbarrow",
+   "aliases": [
+    "Barrow"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Axe",
+   "tier": 2
+  },
+  {
+   "answer": "Chainsaw",
+   "tier": 2
+  },
+  {
+   "answer": "Fencing pliers",
+   "tier": 2
+  },
+  {
+   "answer": "Post hole digger",
+   "tier": 2
+  },
+  {
+   "answer": "Crowbar",
    "tier": 2
   },
   {
@@ -640,16 +746,36 @@
    "answer": "Old MacDonald",
    "aliases": [
     "Old MacDonald's farm",
-    "E-I-E-I-O",
-    "Babe",
-    "Charlotte's Web",
-    "Wilbur",
-    "Charlotte",
-    "Shaun the Sheep",
-    "Peppa Pig",
-    "Farmer Pickles",
-    "Animal Farm"
+    "E-I-E-I-O"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Babe",
+   "tier": 2
+  },
+  {
+   "answer": "Charlotte's Web",
+   "aliases": [
+    "Wilbur",
+    "Charlotte"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shaun the Sheep",
+   "tier": 2
+  },
+  {
+   "answer": "Peppa Pig",
+   "tier": 2
+  },
+  {
+   "answer": "Farmer Pickles",
+   "tier": 2
+  },
+  {
+   "answer": "Animal Farm",
    "tier": 2
   },
   {

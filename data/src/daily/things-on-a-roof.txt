@@ -27,10 +27,13 @@ rules: Anything that is often part of a roof, fixed to it, or found sitting or l
 2 Water tank | Hot water tank | Water tower | Header tank | Water heater
 2 Lightning rod | Lightning conductor | Lighting rod
 2 Ridge capping | Ridge | Ridge cap | Ridge tiles | Ridgeline | Peak | Apex
-2 Flashing | Flashings | Lead flashing | Valley | Valleys | Eaves | Fascia | Soffit | Barge board | Bargeboard
-2 Roofer | Roofers | Builder | Tradie | Plumber | Electrician | Solar installer | Antenna man
+2 Flashing | Flashings | Lead flashing | Bargeboard
+2 Eaves | Fascia | Soffit | Barge board
+2 Valley | Valleys
+2 Tradie | Roofer | Roofers | Builder | Plumber | Electrician | Solar installer | Antenna man
 2 Ladder | Ladders | Harness | Safety rail | Scaffolding | Scaffold
-2 Santa | Santa Claus | Father Christmas | Reindeer | Sleigh | Christmas lights | Fairy lights | Decorations | Christmas decorations
+2 Santa | Santa Claus | Father Christmas | Reindeer | Sleigh
+2 Christmas lights | Fairy lights | Decorations | Christmas decorations
 2 Cat | Cats | Possum family | Rats | Rat | Mice | Bats | Flying fox | Squirrels
 2 Spiders | Spider | Spider webs | Cobwebs | Webs | Insects | Wasps | Wasp nest | Bees | Beehive | Ants
 2 Rooftop garden | Roof garden | Green roof | Plants | Pot plants | Garden | Vegetable garden | Beehives

@@ -6,7 +6,7 @@ Rules: Anything, or anyone, well known for making a mess at home, at school or o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (78 answers)
+## Accepted now (81 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -64,7 +64,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Smoothie — Blender without the lid | Blender
 - Fizzy drink — Shaken soft drink | Shaken can | Coke and Mentos | Mentos
 - Science experiment — Volcano experiment | Baking soda volcano | Bicarb and vinegar
-- Watermelon — Mango | Juicy fruit | Peach | Oranges
+- Juicy fruit — Watermelon | Mango | Peach | Oranges
 - Burger — Burgers | Tacos | Taco | Kebab | Pizza
 - Gravy — Soup
 - Pens — Leaky pen | Ink | Fountain pen
@@ -72,7 +72,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Muddy football — Footy | Sports gear | Sports bag
 - Halloween — Easter | Christmas | Easter egg hunt
 
-### Tier 3: known to fans (21)
+### Tier 3: known to fans (24)
 
 - Pomegranate — Pomegranates
 - Beetroot — Beetroot juice
@@ -88,7 +88,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cockatoos — Sulphur-crested cockatoo | Galahs
 - Goats — Goat | Pigs | Pig | Pig sty
 - Monkeys — Monkey | Raccoon | Raccoons
-- Tornado — Hurricane | Earthquake | Volcano
+- Tornado
+- Hurricane
+- Earthquake
+- Volcano
 - Fireworks — Fire crackers
 - Garage sale — Garage | Shed
 - Printer — Toner | Shredder

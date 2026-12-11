@@ -30,12 +30,17 @@ section: Data
 3 JASP | Jamovi
 3 Looker | Looker Studio | Google Data Studio | Data Studio
 3 Fathom | TinkerPlots | CODAP
-3 Julia | Scala | Spark | Apache Spark | Hadoop
+3 Julia
+3 Scala
+3 Spark | Apache Spark
+3 Hadoop
 3 Airtable | Notion | Smartsheet
 3 LibreOffice Calc | OpenOffice Calc | Calc | Lotus 1-2-3 | LibreOffice | OpenOffice
 3 D3 | D3.js | ggplot | ggplot2 | Matplotlib
 3 Kaggle | Colab | Google Colab
-3 BigQuery | Snowflake | Databricks
+3 BigQuery
+3 Snowflake
+3 Databricks
 3 QGIS | ArcGIS | GIS
 3 TI-84 | Graphics calculator | Graphing calculator | CAS calculator | Casio
 4 Gnuplot | Origin | Prism | GraphPad

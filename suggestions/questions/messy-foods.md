@@ -6,7 +6,7 @@ Rules: Any food famous for dripping, crumbling, splattering or getting all over 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (93 answers)
+## Accepted now (94 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Corn on the cob — Corn cob | Corn | Sweetcorn | Corn on cob
 - Meat pie — Pie | Pies | Party pies | Pie with sauce
 
-### Tier 2: common (66)
+### Tier 2: common (67)
 
 - Sloppy joe — Sloppy joes
 - Nachos — Loaded nachos
@@ -41,7 +41,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Doughnut — Donut | Jam doughnut | Jam donut | Doughnuts | Donuts | Custard doughnut | Powdered doughnut
 - Vanilla slice — Custard slice | Snot block | Snot blocks | Vanilla slices
 - Cream bun — Cream buns | Finger bun | Kitchener bun | Berliner
-- Eclair — Eclairs | Profiteroles | Cream puffs | Cream puff
+- Eclair — Eclairs
+- Profiteroles — Cream puffs | Cream puff
 - Lamington — Lamingtons
 - Cupcake — Cupcakes | Cake | Birthday cake | Cake with icing
 - Pavlova — Pav | Meringue
@@ -90,7 +91,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mud cake — Chocolate mud cake
 - Popcorn
 - Bread crusts — Crusty bread | Baguette | Crumbs
-- Pita and hummus — Hummus | Dips | Guacamole | Salsa | Chips and dip
+- Dips — Pita and hummus | Hummus | Guacamole | Salsa | Chips and dip
 
 ### Tier 3: known to fans (16)
 

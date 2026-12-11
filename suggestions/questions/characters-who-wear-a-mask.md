@@ -36,7 +36,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Daredevil — Matt Murdock
 - Captain America — Steve Rogers | Cap
 - Ant-Man — Scott Lang
-- Mr Incredible — Elastigirl | The Incredibles | Violet | Dash
+- The Incredibles — Mr Incredible | Elastigirl | Violet | Dash
 - Green Lantern — Hal Jordan
 - Green Arrow — Oliver Queen
 - Green Hornet — Kato

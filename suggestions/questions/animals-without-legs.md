@@ -6,7 +6,7 @@ Rules: Any real animal with no legs at all, such as snakes, fish, worms, slugs a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (62 answers)
+## Accepted now (72 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shark — Sharks | Great white shark | Great white | Hammerhead | Shork
 - Eel — Eels | Moray eel | Electric eel | Moray | Conger eel
 
-### Tier 2: common (31)
+### Tier 2: common (41)
 
 - Python — Pythons | Carpet python | Pithon
 - Cobra — Cobras | King cobra | Kobra
@@ -45,8 +45,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sponge — Sea sponge | Sponges
 - Oyster — Oysters | Mussel | Mussels | Clam | Clams | Scallop | Scallops | Pipi | Cockle
 - Seal — Seals | Sea lion | Sea lions | Fur seal | Leopard seal | Elephant seal | Walrus
-- Dugong — Dugongs | Manatee | Manatees | Sea cow
-- Stingray — Ray | Manta ray | Manta | Eagle ray
+- Sea cow — Dugong | Dugongs | Manatee | Manatees
+- Ray — Stingray | Manta ray | Manta | Eagle ray
 - Seahorse — Seahorses | Sea dragon | Leafy sea dragon | Weedy sea dragon
 - Salmon — Tuna | Cod | Trout | Barramundi | Carp | Clownfish | Nemo | Pufferfish | Swordfish | Catfish | Snapper | Flathead
 - Lamprey — Lampreys | Hagfish
@@ -55,7 +55,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Maggot — Maggots | Grub | Grubs
 - Comb jelly — Ctenophore | Sea gooseberry
 - Blind snake — Worm snake | Thread snake
-- Krait — Mamba | Black mamba | Green mamba | Viper | Adder | Asp | Copperhead | Cottonmouth | Garter snake | Grass snake | Corn snake | Milk snake
+- Krait
+- Mamba — Black mamba | Green mamba
+- Viper
+- Adder
+- Asp
+- Copperhead
+- Cottonmouth
+- Garter snake
+- Grass snake
+- Corn snake
+- Milk snake
 
 ### Tier 3: known to fans (20)
 

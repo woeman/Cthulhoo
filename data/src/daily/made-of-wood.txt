@@ -69,7 +69,10 @@ rules: Any everyday object that is normally made mostly of wood or timber, now o
 2 Clipboard
 2 Clock | Cuckoo clock | Grandfather clock
 2 Jewellery box | Jewelry box | Music box | Trinket box
-2 Birdhouse | Bird house | Nesting box | Kennel | Dog kennel | Chicken coop | Hutch | Rabbit hutch
+2 Birdhouse | Bird house | Nesting box
+2 Kennel | Dog kennel
+2 Chicken coop
+2 Hutch | Rabbit hutch
 2 Shed | Garden shed | Barn | Cubby house | Cubby
 2 Planter box | Garden bed | Raised garden bed | Planter
 2 Cart | Wagon | Wheel | Cartwheel | Wagon wheel
@@ -112,7 +115,10 @@ rules: Any everyday object that is normally made mostly of wood or timber, now o
 3 Windmill
 3 Water wheel | Waterwheel
 3 Stocks | Pillory
-3 Catapult | Trebuchet | Siege tower | Battering ram
+3 Catapult
+3 Trebuchet
+3 Siege tower
+3 Battering ram
 3 Drawbridge
 3 Ship's wheel | Helm
 3 Gangplank | Gang plank
@@ -159,7 +165,10 @@ rules: Any everyday object that is normally made mostly of wood or timber, now o
 3 Rainstick | Rain stick
 3 Marimba
 3 Harp
-3 Lute | Mandolin | Banjo | Sitar
+3 Lute
+3 Mandolin
+3 Banjo
+3 Sitar
 3 Harpsichord
 3 Bassoon | Oboe
 3 Shakuhachi

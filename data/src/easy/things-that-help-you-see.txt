@@ -31,7 +31,8 @@ rules: Anything that helps people see better, further, closer or in the dark, fr
 2 Spotlight | Spotlights | Floodlight | Floodlights | Searchlight
 2 Night light | Nightlight | Lava lamp | Fairy lights
 2 Glow stick | Glow sticks | Glowsticks
-2 Optometrist | Optician | Eye doctor | Eye test | Eye chart
+2 Optometrist | Optician | Eye doctor | Eye test
+2 Eye chart
 2 Laser eye surgery | LASIK | Eye surgery | Cataract surgery
 2 Eye drops | Eyedrops
 2 Monocle
@@ -41,7 +42,9 @@ rules: Anything that helps people see better, further, closer or in the dark, fr
 2 Hat | Cap | Visor | Sun visor
 2 Window | Windows | Windscreen | Windshield | Wipers | Windscreen wipers
 2 Spyglass | Monocular | Pirate telescope
-2 X-ray | X-rays | MRI | Ultrasound | Scan
+2 X-ray | X-rays | Scan
+2 MRI
+2 Ultrasound
 2 Thermal camera | Thermal imaging | Infrared camera
 2 Radar | Sonar
 2 Security camera | CCTV | Doorbell camera
@@ -60,7 +63,8 @@ rules: Anything that helps people see better, further, closer or in the dark, fr
 2 Stage lights | Torchlight
 2 Bike light | Bicycle light | Bike lights
 2 Lightning | Lightning flash
-2 Fireflies | Firefly | Glow worms | Glowworms | Bioluminescence
+2 Fireflies | Firefly | Glowworms | Bioluminescence
+2 Glow worms
 2 Neon sign | Neon lights
 3 Fresnel lens | Page magnifier
 3 Loupe | Jeweller's loupe

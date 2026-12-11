@@ -6,7 +6,7 @@ Rules: Any tool, device or piece of equipment that people use to do their work, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (75 answers)
+## Accepted now (135 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,17 +22,33 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spanner — Wrench | Shifter | Adjustable spanner | Socket set | Ratchet | Spaner
 - Pen — Pencil | Pens | Marker | Whiteboard marker | Chalk | Biro | Highlighter
 
-### Tier 2: common (42)
+### Tier 2: common (88)
 
 - Tape measure — Measuring tape | Ruler | Measure | Spirit level | Level | Tape meassure
 - Ladder — Ladders | Step ladder | Scaffolding
 - Pliers — Wire cutters | Pincers | Multigrip | Multi-grips | Side cutters
-- Shovel — Spade | Rake | Hoe | Wheelbarrow | Pitchfork | Trowel | Garden fork | Shovle
+- Shovel — Spade | Shovle
+- Rake
+- Hoe
+- Wheelbarrow
+- Pitchfork — Garden fork
+- Trowel
 - Calculator — Calculater | Cash register | Till | EFTPOS machine | Card machine | Register | Scanner | Barcode scanner
-- Thermometer — Blood pressure cuff | Syringe | Needle | Scalpel | X-ray machine | Otoscope | Tongue depressor
+- Thermometer
+- Blood pressure cuff
+- Syringe — Needle
+- Scalpel
+- X-ray machine
+- Otoscope
+- Tongue depressor
 - Whistle — Stopwatch | Clipboard | Cones | Scoreboard
 - Microphone — Mic | Camera | Video camera | Tripod | Lights
-- Paintbrush — Roller | Paint roller | Paint | Easel | Palette | Drop sheet
+- Paintbrush
+- Paint roller — Roller
+- Paint
+- Easel
+- Palette
+- Drop sheet
 - Scissors — Clippers | Hair clippers | Hairdryer | Comb | Brush | Straightener | Curling iron | Razor
 - Knife — Knives | Chef's knife | Cleaver | Chopping board | Frying pan | Pan | Wok | Pot | Oven | Whisk | Spatula | Ladle | Tongs
 - Tractor — Harvester | Plough | Plow | Header | Quad bike | Ute
@@ -40,12 +56,38 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Microscope — Test tube | Beaker | Bunsen burner | Pipette | Petri dish | Lab coat | Goggles | Safety glasses
 - Handcuffs — Radio | Baton | Body camera | Body cam | Torch | Flashlight | Breathalyser | Speed camera | Radar gun
 - Fire hose — Hose | Fire extinguisher | Fire truck | Axe | Breathing apparatus | Jaws of life
-- Stretcher — Defibrillator | Defib | First aid kit | Oxygen tank | Ambulance
+- Stretcher
+- Defibrillator — Defib
+- First aid kit
+- Oxygen tank
+- Ambulance
 - Hard hat — Helmet | Hi-vis vest | Hi-vis | Safety boots | Steel caps | Steel-capped boots | Gloves | Earmuffs | Ear plugs
 - Welder — Welding torch | Welding mask | Blowtorch | Grinder | Angle grinder | Soldering iron
-- Sander — Plane | Chisel | Router | File | Rasp | Lathe | Nail gun | Staple gun | Glue gun | Clamp | Vice
-- Stapler — Hole punch | Printer | Photocopier | Paper clips | Sticky notes | Post-it notes | Filing cabinet | Desk | Office chair
-- Whiteboard — Projector | Smartboard | Interactive whiteboard | Textbook | Chalkboard | Blackboard
+- Sander
+- Plane
+- Chisel
+- Router
+- File — Rasp
+- Lathe
+- Nail gun
+- Staple gun
+- Glue gun
+- Clamp
+- Vice
+- Stapler
+- Hole punch
+- Printer
+- Photocopier
+- Paper clips
+- Sticky notes — Post-it notes
+- Filing cabinet
+- Desk
+- Office chair
+- Whiteboard
+- Projector
+- Smartboard — Interactive whiteboard
+- Textbook
+- Blackboard — Chalkboard
 - Mop — Bucket | Broom | Vacuum | Vacuum cleaner | Duster | Squeegee | Cleaning spray
 - Needle and thread — Sewing machine | Pins | Tape measure for sewing | Pin cushion | Thimble | Overlocker
 - Fishing rod — Net | Fishing net | Nets | Trawl | Crab pots | Lobster pots
@@ -63,17 +105,32 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Magnifying glass — Fingerprint kit | Evidence bag | Notebook
 - Spray gun — Spray painter | Compressor | Air compressor
 - Plunger — Pipe wrench | Plumber's snake | Drain snake | Pipe cutter | Plumber's tape
-- Multimeter — Voltmeter | Wire strippers | Electrical tape | Fuse | Circuit tester
+- Multimeter — Voltmeter
+- Wire strippers
+- Electrical tape
+- Fuse
+- Circuit tester
 - Rolling pin — Mixer | Stand mixer | Piping bag | Cake tin | Baking tray | Proving drawer | Bread oven
 - Trolley — Hand truck | Pallet jack | Sack truck | Dolly
 
-### Tier 3: known to fans (23)
+### Tier 3: known to fans (37)
 
 - Total station — Surveyor's level | Dumpy level
-- Sextant — Chronometer | Ship's wheel | Anchor | Sonar | Radar
+- Sextant
+- Chronometer
+- Ship's wheel
+- Anchor
+- Sonar
+- Radar
 - Metal detector — Sieve | Brush for digging | Archaeologist's trowel
-- Loupe — Jeweller's loupe | Jeweller's saw | Tweezers
-- Diagnostic scanner — OBD scanner | Car jack | Jack | Torque wrench | Tyre lever | Air gun | Impact wrench
+- Loupe — Jeweller's loupe
+- Jeweller's saw
+- Tweezers
+- Diagnostic scanner — OBD scanner
+- Car jack — Jack
+- Torque wrench
+- Tyre lever
+- Impact wrench — Air gun
 - Anvil — Forge | Bellows
 - Abacus — Ledger | Account book | Adding machine
 - Hoof pick — Rasp for hooves | Farrier's knife
@@ -83,13 +140,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Climbing harness — Ropes | Carabiner | Pulley | Winch
 - Water blaster — Pressure washer | Gurney
 - Tattoo machine — Tattoo gun
-- Hawk and trowel — Plastering trowel | Float | Bricklayer's trowel
+- Hawk and trowel — Plastering trowel
+- Float
+- Bricklayer's trowel
 - Chalk line — Plumb bob | Plumb line | Square | Set square | Builder's square
 - Hard drive — Server | Modem
 - Scales — Weighing scales | Balance
 - Stamp — Rubber stamp | Ink pad | Franking machine
 - Ticket machine — Ticket punch | Myki reader | Opal reader
-- Pager — Walkie-talkie | Two-way radio | CB radio
+- Pager
+- Walkie-talkie — Two-way radio | CB radio
 - Drone — Survey drone
 - Snow plough — Snow shovel | Snowblower
 

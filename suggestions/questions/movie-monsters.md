@@ -6,11 +6,11 @@ Rules: Any famous monster, creature or beast from a film or TV show, by name or 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (279 answers)
+## Accepted now (280 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (11)
+### Tier 1: what most people say (12)
 
 - Godzilla — Gojira | Godzila | Godzillah
 - King Kong — Kong | King Kongg
@@ -22,7 +22,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Predator — Yautja
 - Jaws — Bruce | The shark from Jaws | Jaws shark
 - Sulley — James P. Sullivan | Sully | Mike Wazowski | Mike | Wazowski
-- The Gremlins — Gremlin | Stripe | Gizmo | Mogwai
+- The Gremlins — Gremlin | Stripe
+- Gizmo — Mogwai
 
 ### Tier 2: common (74)
 

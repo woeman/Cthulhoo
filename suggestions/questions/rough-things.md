@@ -6,7 +6,7 @@ Rules: Anything with a bumpy, scratchy or gritty surface that feels rough to tou
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (63 answers)
+## Accepted now (64 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sponge scourer — Scourer | Scrubbing brush | Steel wool | Pot scrubber | Scrub brush
 - Pineapple — Pineapple skin | Rockmelon | Rockmelon skin | Coconut | Kiwi fruit
 
-### Tier 2: common (42)
+### Tier 2: common (43)
 
 - Shark skin — Shark
 - Crocodile skin — Croc skin | Crocodile | Lizard skin
@@ -33,7 +33,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wool — Woollen jumper | Itchy jumper | Scratchy jumper
 - Denim — Jeans | Canvas | Tweed
 - Towel — Old towel | Dry towel
-- Pumice — Pumice stone | Foot file | Nail file | Emery board
+- Pumice — Pumice stone | Foot file
+- Nail file — Emery board
 - Brush — Hairbrush | Toothbrush | Broom
 - Velcro — Velcro hooks
 - Cheese grater — Grater | Rasp | File

@@ -6,7 +6,7 @@ Rules: Any animal that moves by hopping, jumping or leaping, by its common name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (77 answers)
+## Accepted now (80 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -57,14 +57,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Salmon — Fish | Flying fish
 - Mudskipper — Mudskippers
 
-### Tier 3: known to fans (32)
+### Tier 3: known to fans (35)
 
 - Galago — Bushbaby
 - Tarsier — Tarsiers
 - Klipspringer
 - Springhare — Springhaas
 - Chamois
-- Puma — Cougar | Mountain lion | Snow leopard | Caracal | Serval
+- Puma — Cougar | Mountain lion
+- Snow leopard
+- Caracal
+- Serval
 - Fox — Red fox | Arctic fox
 - Dunnart
 - Antechinus

@@ -6,7 +6,7 @@ Rules: Anything that makes a ringing, dinging or chiming sound, from a phone to 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (84 answers)
+## Accepted now (85 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Timer — Kitchen timer | Oven timer | Egg timer
 - Microwave — Microwave beep
 
-### Tier 2: common (47)
+### Tier 2: common (48)
 
 - Wind chimes — Wind chime | Chimes | Chime
 - Sleigh bells — Jingle bells | Jingle bell | Christmas bells
@@ -59,7 +59,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pager — Beeper
 - Intercom — Buzzer | Door buzzer
 - Video call — FaceTime | Zoom call | Skype
-- Landline — Home phone | Cordless phone | Rotary phone | Payphone | Phone box | Telephone box | Phone booth
+- Landline — Home phone | Cordless phone | Rotary phone
+- Payphone — Phone box | Telephone box | Phone booth
 - Walkie-talkie
 - Elevator — Lift | Lift bell | Elevator ding
 - Toaster — Toaster ding

@@ -6,14 +6,16 @@ Rules: Any card network, card, digital wallet, buy-now-pay-later firm or payment
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (400 answers)
+## Accepted now (403 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (9)
+### Tier 1: what most people say (11)
 
 - Visa — Visa card | Visa Debit | Visa Credit | Visa Electron | Visa Infinite | Visa Platinum | Visa Signature | Visa Gold | Visa prepaid | Viza | Visa gift card
-- Mastercard — Master | Mastercard Debit | Maestro | Cirrus | Mastercard World | World Elite Mastercard | Mastercharge
+- Mastercard — Master | Mastercard Debit | Mastercard World | World Elite Mastercard | Mastercharge
+- Maestro
+- Cirrus
 - American Express — Amex Gold
 - Amex — Amex card
 - Centurion
@@ -22,12 +24,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Apple Pay — Apple Card | Apple Wallet | Apple Cash
 - Afterpay — Clearpay | Cash App Afterpay
 
-### Tier 2: common (17)
+### Tier 2: common (18)
 
 - Google Pay — Google Wallet | G Pay | Android Pay | Google Pay Send | Google Wallet Pay | Tap to Pay
 - Diners Club — Diners | Diners Club International | Diners Club Card | Diners International
 - Discover — Discover Card | Discover Network | Discover It
-- EFTPOS — Eftpos Australia | Interac | Debit card | EFTPOS card | Savings card
+- EFTPOS — Eftpos Australia | Debit card | EFTPOS card | Savings card
+- Interac
 - Zip — Zip Pay | Zip Money | Quadpay | Zip Co
 - Klarna
 - Samsung Pay — Samsung Wallet | Samsung
@@ -40,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - WeChat Pay — Weixin Pay | Tenpay | Weixin
 - BPAY
 - PayID — Osko | NPP | New Payments Platform
-- Bitcoin — Crypto | Crypto.com card | Coinbase Card | Binance Card | BTC | BNB
+- Crypto — Bitcoin | Crypto.com card | Coinbase Card | Binance Card | BTC | BNB
 
 ### Tier 3: known to fans (305)
 

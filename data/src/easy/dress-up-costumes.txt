@@ -20,7 +20,8 @@ rules: Anything a person might dress up as for book week, a fancy-dress party or
 1 Clown | Clowns | Klown
 2 Superman | Super man | Supergirl
 2 Wonder Woman | Wonderwoman
-2 Elsa | Anna | Frozen
+2 Elsa | Frozen
+2 Anna
 2 Harry Potter | Hermione | Hermione Granger | Ron Weasley | Hogwarts student
 2 Mummy | Egyptian mummy | Mummies
 2 Skeleton | Skeletons | Skelton | Skeliton
@@ -77,12 +78,23 @@ rules: Anything a person might dress up as for book week, a fancy-dress party or
 2 Detective | Sherlock Holmes | Sherlock
 2 Spy | Secret agent | James Bond
 2 Magician | Magic man
-2 Genie | Aladdin | Jasmine
-2 Peter Pan | Tinkerbell | Tinker Bell | Captain Hook | Wendy
+2 Genie
+2 Aladdin
+2 Jasmine
+2 Peter Pan | Tinker Bell
+2 Tinkerbell
+2 Captain Hook
+2 Wendy
 2 Little Red Riding Hood | Red Riding Hood | Big Bad Wolf
 2 Snow White | Cinderella | Belle | Ariel | Rapunzel | Moana | Mulan | Aurora | Tiana | Merida
-2 Alice | Alice in Wonderland | Mad Hatter | White Rabbit | Queen of Hearts | Cheshire Cat
-2 Dorothy | Wizard of Oz | Tin Man | Cowardly Lion
+2 Alice | Alice in Wonderland
+2 Mad Hatter
+2 White Rabbit
+2 Queen of Hearts
+2 Cheshire Cat
+2 Dorothy | Wizard of Oz
+2 Tin Man
+2 Cowardly Lion
 2 Willy Wonka | Oompa Loompa | Charlie
 2 Matilda | Miss Trunchbull | Miss Honey
 2 Where's Wally | Wally | Waldo | Where's Waldo
@@ -91,21 +103,41 @@ rules: Anything a person might dress up as for book week, a fancy-dress party or
 2 Gruffalo | The Gruffalo
 2 Very Hungry Caterpillar | Hungry caterpillar | Caterpillar
 2 Paddington | Paddington Bear
-2 Winnie the Pooh | Pooh Bear | Tigger | Eeyore | Piglet
-2 Pikachu | Pokemon | Ash | Pokémon
-2 Mario | Luigi | Princess Peach | Toad | Yoshi | Bowser
+2 Winnie the Pooh | Pooh Bear
+2 Tigger
+2 Eeyore
+2 Piglet
+2 Pikachu | Pokemon | Pokémon
+2 Ash
+2 Mario
+2 Luigi
+2 Princess Peach
+2 Toad
+2 Yoshi
+2 Bowser
 2 Sonic | Sonic the Hedgehog
 2 Minecraft | Steve | Creeper | Minecraft Steve
 2 Minion | Minions | Gru
-2 Shrek | Fiona | Donkey
-2 Buzz Lightyear | Woody | Jessie
+2 Shrek
+2 Fiona
+2 Donkey
+2 Buzz Lightyear
+2 Woody
+2 Jessie
 2 Bluey | Bingo | Bandit
 2 Peppa Pig | George Pig
 2 Paw Patrol | Chase | Marshall | Skye
 2 Spongebob | SpongeBob SquarePants | Patrick
-2 Scooby-Doo | Scooby Doo | Shaggy | Velma | Daphne | Fred
+2 Scooby-Doo | Scooby Doo
+2 Shaggy
+2 Velma
+2 Daphne
+2 Fred
 2 Iron Man | Captain America | Thor | Hulk | Black Widow | Black Panther | Captain Marvel | Hawkeye | Ant-Man
-2 Joker | The Joker | Harley Quinn | Catwoman | Robin
+2 Joker | The Joker
+2 Harley Quinn
+2 Catwoman
+2 Robin
 2 Wednesday Addams | Wednesday | Morticia | Addams Family
 2 Star Wars | Darth Vader | Jedi | Luke Skywalker | Princess Leia | Stormtrooper | Yoda | Chewbacca
 2 Ghostbuster | Ghostbusters

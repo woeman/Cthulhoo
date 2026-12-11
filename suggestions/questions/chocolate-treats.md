@@ -6,7 +6,7 @@ Rules: Any food, drink or treat with chocolate in it, from brownies and choc-chi
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (70 answers)
+## Accepted now (71 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chocolate frog — Freddo Frog | Chocolate frogs
 - Chocolate ice cream — Choc ice cream | Chocolate gelato | Choc top | Choc tops | Magnum | Golden Gaytime | Drumstick | Chocolate Paddle Pop
 
-### Tier 2: common (36)
+### Tier 2: common (37)
 
 - Tim Tam — Tim Tams | Tim Tam slam
 - Chocolate muffin — Choc muffin | Double choc muffin | Chocolate chip muffin
@@ -48,7 +48,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chocolate-coated nuts — Chocolate almonds | Chocolate peanuts | Scorched almonds | Chocolate sultanas | Chocolate raisins | Choc-coated sultanas
 - Chocolate-dipped banana — Frozen chocolate banana | Choc banana
 - Choc-chip muesli bar — Muesli bar | Chocolate muesli bar
-- Chocolate Advent calendar — Advent calendar | Christmas chocolates | Box of chocolates | Chocolate box | Favourites | Celebrations | Roses | Quality Street | Ferrero Rocher
+- Chocolate Advent calendar — Advent calendar
+- Box of chocolates — Chocolate box | Christmas chocolates | Favourites | Celebrations | Roses | Quality Street | Ferrero Rocher
 - Chocolate log — Yule log | Bûche de Noël
 - Chocolate popcorn — Choc popcorn
 - Chocolate pretzels — Choc pretzels

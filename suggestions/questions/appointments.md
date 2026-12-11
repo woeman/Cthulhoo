@@ -76,7 +76,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bra fitting
 - Key cutting — Locksmith
 - School tour — School enrolment | School interview | Uni open day | Childcare tour
-- Centrelink — Government office | Service NSW | Service centre | Customs | Immigration interview | Visa interview | Citizenship test | Citizenship ceremony
+- Government office — Centrelink | Service NSW | Service centre | Customs | Immigration interview | Visa interview | Citizenship test | Citizenship ceremony
 - Court date — Court hearing | Mediation | Hearing
 - Blood donation — Donating blood | Plasma donation | Red Cross | Lifeblood
 - Pet boarding — Kennel | Kennels | Cattery | Doggy day care | Dog daycare

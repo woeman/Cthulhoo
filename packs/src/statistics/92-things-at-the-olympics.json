@@ -482,10 +482,15 @@
    "answer": "Heats",
    "aliases": [
     "Heat",
-    "Semi-final",
-    "Final",
-    "Finals",
+    "Semi final",
     "Qualifying"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Final",
+   "aliases": [
+    "Finals"
    ],
    "tier": 2
   },

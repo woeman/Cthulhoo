@@ -1,0 +1,22 @@
+# Answer families: a family name, a colon, then its members.
+#
+# A member must never be the display name of an answer that also takes
+# another member of its family, because the game shows the display name
+# whatever the player typed. "Bitcoin | Crypto | Ethereum" told a player who
+# typed Ethereum that they had said Bitcoin. Use the family name as the
+# display name ("Cryptocurrency | Crypto | Bitcoin | Ethereum"), or give each
+# member its own answer. Two names for the same thing share a slot: A = B.
+# tests/answer-families.test.ts checks every question.
+Cryptocurrency: Bitcoin, Ethereum, Dogecoin, Litecoin, Solana, XRP, Tether, Cardano
+Streaming service: Netflix, Stan, Disney+, Binge, Kayo, Foxtel, Prime Video = Amazon Prime Video, Paramount+, Apple TV+, Hulu, Max
+Supermarket: Woolworths, Coles, Aldi, IGA, Foodworks, Costco
+Fast food: McDonald's, KFC, Hungry Jack's = Burger King, Subway, Domino's, Pizza Hut, Red Rooster
+Digital wallet: PayPal, Apple Pay, Google Pay, Samsung Pay
+Buy now pay later: Afterpay, Zip, Klarna, Humm
+Handheld console: Nintendo Switch, Game Boy, Nintendo DS, PSP, Steam Deck
+Content creator: YouTube, TikTok, Twitch
+Ray: Stingray, Manta ray, Eagle ray, Thornback ray
+Sea cow: Dugong, Manatee
+Racehorse: Phar Lap, Black Caviar, Winx, Makybe Diva
+Giant tortoise: Galápagos tortoise, Aldabra tortoise
+Siege engine: Catapult, Trebuchet, Ballista, Battering ram

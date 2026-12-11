@@ -33,7 +33,9 @@ rules: Any machine, appliance, cooking method or power source that works by usin
 2 Wallpaper steamer | Wallpaper stripper
 2 Combi oven | Steam oven | Steam ovens
 3 Cappuccino | Latte | Flat white | Babyccino
-3 Geyser | Old Faithful | Geysers | Hot springs | Fumarole
+3 Geyser | Old Faithful | Geysers
+3 Hot springs
+3 Fumarole
 3 Volcano | Volcanoes | Volcanic vent
 2 Factory | Factories | Mill | Cotton mill | Textile mill | Steam mill
 2 Steam hammer | Steam crane | Steam shovel | Steam digger
@@ -43,7 +45,7 @@ rules: Any machine, appliance, cooking method or power source that works by usin
 3 Hot water system | Hot water heater | Boiler | Water heater | Central heating | Radiator | Radiators
 3 Steam heating | District heating | Steam pipes | Manhole steam
 3 Distillery | Still | Distiller | Distillation | Water still
-3 Steam distilled oils | Eucalyptus oil | Essential oils | Lavender oil
+3 Essential oils | Steam distilled oils | Eucalyptus oil | Lavender oil
 3 Brewery | Beer brewing | Brewing
 3 Cannery | Canning | Bottling | Fowlers Vacola | Preserving jar
 3 Laundry | Commercial laundry | Steam laundry | Steam press | Trouser press
@@ -60,7 +62,7 @@ rules: Any machine, appliance, cooking method or power source that works by usin
 3 Steam fire engine | Steam pumper | Fire engine
 3 Flying Scotsman | Mallard | Stephenson's Rocket
 3 Zig Zag Railway | Puffing Billy Railway
-3 Titanic | RMS Titanic | Queen Mary | Ocean liner | Liners
+3 Ocean liner | Titanic | RMS Titanic | Queen Mary | Liners
 3 Steam tram | Steam bus | Steam omnibus
 3 Clothes press | Tie press | Ironing press
 3 Tamales | Idli | Couscous | Couscoussier | Puto | Bánh bao | Siopao

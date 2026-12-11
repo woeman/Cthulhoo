@@ -6,7 +6,7 @@ Rules: Anything with a smooth, sleek or silky feel, from objects and materials t
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (89 answers)
+## Accepted now (94 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,14 +23,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paper — Sheet of paper | Printer paper | Paper sheet
 - Plastic — Plastic bag | Plastic toy | Plastic cup
 
-### Tier 2: common (62)
+### Tier 2: common (67)
 
 - Phone screen — Screen | iPad | Tablet | TV screen | Touch screen
 - Egg — Eggs | Eggshell
 - Apple — Apples | Apple skin
 - Banana skin — Banana | Bananas | Banana peel
 - Plum — Plums | Cherry | Cherries | Grapes | Grape | Capsicum | Tomato
-- Eggplant — Aubergine | Cucumber
+- Eggplant — Aubergine
+- Cucumber
 - Smoothie — Smoothies | Milkshake | Smoothy
 - Peanut butter — Smooth peanut butter
 - Yoghurt — Yogurt | Custard | Pudding | Mousse
@@ -83,7 +84,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wax — Candle | Candles | Crayon | Crayons
 - Chalkboard — Whiteboard | Blackboard
 - Book cover — Glossy magazine | Magazine | Photo | Photograph | Glossy paper
-- Surfboard — Skateboard | Snowboard | Skis | Boogie board
+- Surfboard
+- Skateboard
+- Snowboard
+- Skis
+- Boogie board
 - Guitar — Piano keys | Piano | Violin
 - Bowling lane — Bowling alley lane
 - Wood — Polished wood | Sanded wood | Timber

@@ -19,10 +19,13 @@ rules: Any food, drink or snack commonly sold at a school canteen, tuckshop or c
 2 Toastie | Toasted sandwich | Jaffle | Cheese toastie | Ham and cheese toastie | Toasty
 2 Roll | Bread roll | Salad roll | Ham roll | Cheese and bacon roll | Bacon and cheese roll
 2 Sushi | Sushi roll | Hand roll
-2 Spaghetti bolognese | Spag bol | Pasta | Mac and cheese | Macaroni cheese | Lasagne | Lasagna | Pasta bake
+2 Pasta | Spaghetti bolognese | Spag bol | Mac and cheese | Macaroni cheese | Lasagne | Lasagna | Pasta bake
 2 Fried rice | Rice | Noodles | Two-minute noodles | Cup noodles | Fried noodles
 2 Dim sim | Dim sims | Spring roll | Spring rolls | Dumplings
-2 Muffin | Muffins | Banana bread | Cake | Cupcake | Slice | Brownie | Cookie | Biscuit | Biscuits
+2 Muffin | Muffins
+2 Cookie | Biscuit | Biscuits
+2 Slice | Brownie
+2 Cake | Cupcake | Banana bread
 2 Yoghurt | Yogurt | Frozen yoghurt | Yoghurt tub | Fruche
 2 Ice block | Icy pole | Ice pole | Ice lolly | Ice cream | Paddle Pop | Zooper Dooper | Zooper Doopers | Frozen orange | Quelch | Frozen yoghurt stick | Frozie
 2 Popcorn | Pop corn
@@ -31,7 +34,9 @@ rules: Any food, drink or snack commonly sold at a school canteen, tuckshop or c
 2 Salad | Salad box | Salad cup | Garden salad
 2 Corn cup | Corn on the cob | Corn | Corn cob
 2 Soup | Pumpkin soup | Cup of soup
-2 Nachos | Taco | Tacos | Quesadilla
+2 Nachos
+2 Taco | Tacos
+2 Quesadilla
 2 Chicken drumsticks | Drumsticks | Chicken wings | Chicken schnitzel | Schnitzel | Chicken tenders | Chicken strips
 2 Meatballs | Meatball sub | Rissoles
 2 Lollies | Sweets | Candy | Lolly bag | Lollipop | Chupa Chups
@@ -49,7 +54,8 @@ rules: Any food, drink or snack commonly sold at a school canteen, tuckshop or c
 2 Fruit straps | Fruit roll-up | Roll-ups | Fruit leather
 2 Jelly cup | Jelly | Jelly cups | Custard | Custard cup | Rice pudding | Pudding
 2 Boiled egg | Egg | Eggs | Egg and lettuce sandwich
-2 Veggie sticks | Carrot sticks | Celery sticks | Cucumber sticks | Dips | Hummus | Veggie cup
+2 Veggie sticks | Carrot sticks | Celery sticks | Cucumber sticks | Veggie cup
+2 Dips | Hummus
 2 Curry | Butter chicken | Chicken curry | Curry and rice
 2 Pita | Pita bread | Kebab | Souvlaki | Yiros | Gyros
 2 Bagel | Bagels

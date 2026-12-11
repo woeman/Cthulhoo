@@ -15,12 +15,12 @@ rules: Any food (or other thing) people commonly bake in an oven, sweet or savou
 1 Pizza | Pizzas | Piza | Homemade pizza
 1 Potatoes | Potato | Baked potato | Baked potatoes | Jacket potato | Spuds | Roast potatoes
 2 Banana bread | Banana loaf | Banana cake
-2 Lasagne | Lasagna | Pasta bake | Mac and cheese bake | Baked ziti
+2 Pasta bake | Lasagne | Lasagna | Mac and cheese bake | Baked ziti
 2 Quiche | Quiches | Keesh | Quiche lorraine
 2 Tart | Tarts | Lemon tart | Jam tarts | Custard tart | Egg tarts | Portuguese tarts
 2 Slice | Slices | Caramel slice | Lemon slice | Hedgehog slice
 2 Pavlova | Pav | Meringue | Meringues
-2 Croissants | Croissant | Pastries | Pastry | Danish | Danish pastry
+2 Pastries | Croissants | Croissant | Pastry | Danish | Danish pastry
 2 Sausage rolls | Sausage roll
 2 Fish | Baked fish | Salmon | Fish fillets
 2 Chicken | Roast chicken | Baked chicken | Chicken drumsticks
@@ -36,7 +36,9 @@ rules: Any food (or other thing) people commonly bake in an oven, sweet or savou
 2 Doughnuts | Baked doughnuts | Donuts
 2 Bagels | Bagel
 2 Garlic bread | Cheesy bread | Cheese and bacon rolls
-2 Focaccia | Ciabatta | Baguette | French bread
+2 Focaccia
+2 Ciabatta
+2 Baguette | French bread
 2 Pretzels | Pretzel
 2 Cinnamon rolls | Cinnamon scrolls | Scrolls | Cheese scrolls | Vegemite scrolls | Cheesymite scrolls
 2 Hot cross buns | Buns | Finger buns | Bun
@@ -46,7 +48,7 @@ rules: Any food (or other thing) people commonly bake in an oven, sweet or savou
 2 Carrot cake | Mud cake | Red velvet cake | Lemon drizzle cake | Orange cake
 2 Friands | Friand | Financiers
 2 Macarons | Macaroons | Coconut macaroons
-2 Eclairs | Éclairs | Profiteroles | Choux pastry | Cream puffs
+2 Choux pastry | Eclairs | Éclairs | Profiteroles | Cream puffs
 2 Strudel | Apple strudel
 2 Baklava
 2 Pita bread | Naan | Flatbread | Pita

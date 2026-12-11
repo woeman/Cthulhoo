@@ -31,7 +31,10 @@ rules: Any animal that is small, roughly pet-sized or smaller, from mice and fro
 2 Kitten | Kittens | Puppy | Puppies | Chihuahua | Chiuaua
 2 Hedgehog | Hedgehogs
 2 Bat | Bats | Microbat | Bumblebee bat
-2 Shrew | Shrews | Vole | Voles | Mole | Moles | Dormouse
+2 Shrew | Shrews
+2 Vole | Voles
+2 Mole | Moles
+2 Dormouse
 2 Turtle | Small turtle | Baby turtle | Hatchling turtle | Tortoise
 2 Crab | Crabs | Hermit crab | Soldier crab | Fiddler crab
 2 Shrimp | Prawn | Krill | Sea monkey | Sea monkeys | Brine shrimp
@@ -41,7 +44,9 @@ rules: Any animal that is small, roughly pet-sized or smaller, from mice and fro
 2 Newt | Salamander | Axolotl
 2 Cockroach | Cockroaches | Roach | Silverfish | Earwig
 2 Flea | Fleas | Tick | Ticks | Mite | Mites | Louse | Lice | Head lice | Nits
-2 Centipede | Millipede | Slater | Slaters | Woodlouse | Pill bug | Roly poly
+2 Centipede
+2 Millipede
+2 Slater | Slaters | Woodlouse | Pill bug | Roly poly
 2 Wasp | Wasps | Hornet
 2 Sugar glider | Feathertail glider | Pygmy possum | Possum
 2 Quokka | Quokkas | Bilby | Bandicoot

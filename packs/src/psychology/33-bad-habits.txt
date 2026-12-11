@@ -4,13 +4,13 @@ flavor: Every diver has a bad habit. Going deeper is the one nobody manages to b
 rules: Any common bad habit people often want to quit.
 section: Emotion and motivation
 ---
-1 Biting your nails | Nail biting | Nail-biting | Biting nails
-1 Smoking | Cigarettes | Vaping
+1 Biting your nails | Nail biting | Nail-biting | Biting nails | Bite nails
+1 Smoking | Cigarettes | Vaping | Smoke
 1 Procrastinating | Procrastination | Leaving things to the last minute
 1 Too much screen time | Phone addiction | Scrolling | Doomscrolling | Being on your phone | Social media | Screen time | Screens
-1 Junk food | Eating junk food | Snacking | Eating too much sugar | Sugar | Lollies
-1 Swearing | Cursing | Bad language
-2 Staying up late | Going to bed late | Not enough sleep
+1 Junk food | Eating junk food | Snacking | Eating too much sugar | Sugar | Lollies | Eat junk food
+1 Swearing | Cursing | Bad language | Swear
+2 Staying up late | Going to bed late | Not enough sleep | Stay up late
 2 Being late | Lateness | Running late
 2 Picking your nose | Nose picking
 2 Cracking your knuckles | Knuckle cracking | Cracking knuckles | Cracking fingers
@@ -18,20 +18,20 @@ section: Emotion and motivation
 2 Gossiping | Gossip
 2 Drinking too much | Alcohol | Drinking
 2 Overspending | Impulse buying | Shopping too much | Spending too much
-2 Hitting snooze | Snooze button | Sleeping in
+2 Hitting snooze | Snooze button | Sleeping in | Hit snooze
 2 Slouching | Bad posture
-2 Skipping breakfast | Skipping meals
+2 Skipping breakfast | Skipping meals | Skip breakfast
 2 Not drinking enough water
 2 Too much coffee | Caffeine | Energy drinks
 2 Hair twirling | Playing with your hair | Pulling your hair
-2 Chewing pens | Chewing pencils | Chewing your lip | Lip biting
-2 Picking at skin | Picking scabs | Popping pimples
+2 Chewing pens | Chewing pencils | Chewing your lip | Lip biting | Chew pens
+2 Picking at skin | Picking scabs | Popping pimples | Pick at skin
 2 Grinding your teeth | Teeth grinding | Bruxism
-2 Saying "like" | Saying um | Filler words | Saying "um"
-2 Complaining | Whinging | Negativity
-2 Leaving dishes | Messiness | Being messy | Not cleaning your room
-2 Gambling | Betting
-2 Gaming too much | Video games
+2 Saying "like" | Saying um | Filler words | Saying "um" | Say "like"
+2 Complaining | Whinging | Negativity | Complain
+2 Leaving dishes | Messiness | Being messy | Not cleaning your room | Leave dishes
+2 Gambling | Betting | Gamble
+2 Gaming too much | Video games | Game too much
 2 Binge-watching | Binge watching | Watching too much TV
 2 Eating late at night | Midnight snacking
 2 Talking with your mouth full | Chewing with your mouth open
@@ -41,10 +41,10 @@ section: Emotion and motivation
 2 Overthinking | Worrying
 2 Not exercising | Being lazy | Laziness
 2 Multitasking
-2 Sitting too long
+2 Sitting too long | Sit too long
 2 Not flossing | Forgetting to brush
 2 Sucking your thumb | Thumb sucking
-2 Clicking pens | Pen clicking
+2 Clicking pens | Pen clicking | Click pens
 2 Saying yes to everything | People pleasing
 2 Road rage
 3 Trichotillomania :: Trichotillomania is a condition where people feel a strong urge to pull out their own hair.

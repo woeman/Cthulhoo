@@ -6,7 +6,7 @@ Rules: Any device, format, machine or service that was once common but is now ra
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (84 answers)
+## Accepted now (86 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Quill pen — Quill | Inkwell | Dip pen
 - Punch cards — Punched cards | Punch card
 
-### Tier 3: known to fans (35)
+### Tier 3: known to fans (37)
 
 - Gestetner — Spirit duplicator | Banda machine | Roneo | Mimeograph | Stencil duplicator
 - Microfiche — Microfilm
@@ -76,7 +76,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flash cube — Flashbulb | Magicube
 - Car cassette player — Car tape deck | Car CD changer
 - Ice box — Ice chest | Iceman
-- Mangle — Wringer | Wringer washer | Copper | Washboard
+- Mangle — Wringer | Wringer washer
+- Copper
+- Washboard
 - Gas lamp — Gas lamps | Oil lamp | Kerosene lamp | Hurricane lamp | Lamplighter
 - Penny-farthing — High wheeler
 - Steam train — Steam locomotive | Steam engine | Steam trains

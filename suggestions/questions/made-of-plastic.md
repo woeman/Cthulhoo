@@ -6,7 +6,7 @@ Rules: Any everyday object that is usually made mostly of plastic.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (90 answers)
+## Accepted now (97 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plate — Plates | Plastic plate | Picnic plates | Bowl | Bowls
 - Fork — Spoon | Plastic cutlery | Cutlery | Plastic fork | Plastic spoon | Knife
 
-### Tier 2: common (54)
+### Tier 2: common (61)
 
 - Phone case — Phone cover | Case
 - Comb — Hairbrush | Brush
@@ -42,14 +42,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beach ball — Plastic ball | Ball
 - Pool toy — Pool noodle | Inflatable | Floaties | Lilo | Blow-up mattress
 - Raincoat — Poncho | Rain poncho
-- Thongs — Flip flops | Crocs | Jelly shoes | Sandals
+- Thongs — Flip flops
+- Crocs
+- Jelly shoes
+- Sandals
 - Helmet — Bike helmet
 - Lid — Lids | Bottle cap | Bottle top | Cap
 - Pencil case — Pencil sharpener | Sharpener | Eraser
 - Plant pot — Pot | Flower pot | Pots
 - Ice cube tray — Ice tray
 - Chopping board — Cutting board
-- Spatula — Kitchen utensils | Measuring cup | Measuring spoons | Jug
+- Spatula — Kitchen utensils
+- Measuring cup — Measuring spoons
+- Jug
 - Watch strap — Watch | Kids watch
 - Doll — Dolls | Barbie doll
 - Building blocks — Blocks | Duplo
@@ -69,7 +74,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clothes — Polyester | Fleece | Lycra | Nylon | Activewear
 - Carpet — Rug
 - Plastic flowers — Fake flowers | Fake plants | Artificial plants | Fake grass | Artificial turf
-- Christmas tree — Fake Christmas tree | Tinsel | Baubles
+- Christmas tree — Fake Christmas tree
+- Tinsel
+- Baubles
 - Recorder — Plastic recorder
 - Keyring — Key chain
 - Hair clip — Hair clips | Hair tie | Headband | Scrunchie

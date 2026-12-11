@@ -251,9 +251,12 @@
    "aliases": [
     "Optician",
     "Eye doctor",
-    "Eye test",
-    "Eye chart"
+    "Eye test"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Eye chart",
    "tier": 2
   },
   {
@@ -325,10 +328,16 @@
    "answer": "X-ray",
    "aliases": [
     "X-rays",
-    "MRI",
-    "Ultrasound",
     "Scan"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "MRI",
+   "tier": 2
+  },
+  {
+   "answer": "Ultrasound",
    "tier": 2
   },
   {
@@ -481,7 +490,7 @@
    "answer": "Fireflies",
    "aliases": [
     "Firefly",
-    "Glow worms",
+    "Glowworms",
     "Bioluminescence"
    ],
    "tier": 2

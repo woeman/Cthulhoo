@@ -6,7 +6,7 @@ Rules: Anything you would see, wear, use or do at a public swimming pool or aqua
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (70 answers)
+## Accepted now (77 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,11 +24,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Floaties — Floaty | Arm floats | Arm bands | Water wings | Swimmies | Floats
 - Chlorine — Clorine | Chlorine smell | Pool chemicals
 
-### Tier 2: common (42)
+### Tier 2: common (49)
 
 - Swimming cap — Swim cap | Bathing cap | Cap | Swimming hat
 - Sunscreen — Sunblock | Suncream | Zinc
-- Thongs — Flip-flops | Sandals | Jandals | Pool slides
+- Thongs — Flip-flops | Jandals
+- Sandals
+- Pool slides
 - Pool noodle — Noodle | Noodles | Pool noodles | Swim noodle
 - Inflatables — Inflatable | Pool toys | Blow-up toys | Lilo | Air mattress | Pool float | Rubber ring | Swim ring | Ring | Donut float | Inflatable flamingo
 - Ladder — Ladders | Steps | Pool steps | Rails | Handrail
@@ -38,7 +40,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Change rooms — Changing rooms | Change room | Locker room | Lockers | Locker | Cubicles
 - Showers — Shower | Hot showers | Foot shower
 - Toilets — Toilet | Bathroom | Loos
-- Kiosk — Canteen | Snack bar | Café | Chips | Hot chips | Ice cream | Icy poles | Icy pole | Paddle pop | Ice blocks | Slushie
+- Kiosk — Canteen | Snack bar | Café
+- Hot chips — Chips
+- Ice cream
+- Icy poles — Icy pole | Paddle pop | Ice blocks
+- Slushie
 - Rules sign — No running | No running sign | Pool rules | Signs | No diving | No bombing | No dive bombs | Depth markers | Depth signs
 - Clock — Pace clock | Lap clock | Stopwatch | Timer
 - Starting blocks — Blocks | Diving blocks | Starting block | Starting platforms
@@ -55,7 +61,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Laps — Lap swimming | Swimming laps | Freestyle | Backstroke | Breaststroke | Butterfly | Doggy paddle | Dog paddle
 - Swimming carnival — Swim carnival | Races | Relay | Ribbons | Medals | Heats
 - Kids — Children | Families | Lap swimmers | Mums and bubs
-- Sunglasses — Sunnies | Hat | Hats
+- Sunglasses — Sunnies
+- Hat — Hats
 - Water bottle — Drink bottle | Bubbler | Water fountain
 - Wet floor sign — Wet floor | Slippery | Puddles | Wet footprints
 - Spa — Hot tub | Jacuzzi | Sauna | Steam room

@@ -6,16 +6,17 @@ Rules: Any real city, ruler, building, object, food, custom or idea from the Azt
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (197 answers)
+## Accepted now (198 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (11)
 
 - Machu Picchu — Machu Pichu | Machu Piccu | Macchu Picchu
 - Pyramid — Pyramids | Step pyramid | Stepped pyramid | Mayan pyramid | Aztec pyramid
 - Chocolate — Cacao | Cocoa | Xocolatl | Hot chocolate | Chocolatl
-- Maya calendar — Mayan calendar | Calendar | Long Count | Aztec calendar | Sun Stone | Calendar stone
+- Maya calendar — Mayan calendar | Calendar | Long Count
+- Aztec calendar — Sun Stone | Calendar stone
 - Chichén Itzá — Chichen Itsa | Chichen Itza pyramid | El Castillo | Temple of Kukulcan
 - Tenochtitlan — Tenochtitlan city | Tenotchitlan
 - Gold — Gold treasure | Inca gold
@@ -180,7 +181,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Corbel arch — Corbelled arch
 - Patolli
 - Danza de los Voladores — Voladores | Flying men
-- Teponaztli — Huehuetl | Drums
+- Drums — Teponaztli | Huehuetl
 - Conch trumpet — Conch shell trumpet
 - Pan pipes — Siku | Zampoña
 - Quena — Bamboo flute

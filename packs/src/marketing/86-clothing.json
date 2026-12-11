@@ -560,17 +560,9 @@
    "answer": "Thongs",
    "aliases": [
     "Flip flops",
-    "Sandals",
-    "Sandal",
-    "Slides",
     "Pluggers",
     "Jandals",
     "Double pluggers",
-    "Chappals",
-    "Chappal",
-    "Sandles",
-    "Birkenstock sandals",
-    "Teva sandals",
     "Hawaii chappals",
     "Chanclas",
     "Thong sandals",
@@ -581,13 +573,31 @@
     "Slippahs",
     "Tsinelas",
     "Japanese slippers",
-    "Slops",
+    "Slops"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandals",
+   "aliases": [
+    "Sandal",
+    "Chappals",
+    "Chappal",
+    "Sandles",
+    "Birkenstock sandals",
+    "Teva sandals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slides",
+   "tier": 2,
+   "aliases": [
     "Sliders",
     "Pool slides",
     "Slide sandals",
     "Sliders sandals"
-   ],
-   "tier": 2
+   ]
   },
   {
    "answer": "Hoodie",
@@ -799,22 +809,53 @@
     "Brassiere",
     "Bras",
     "Sports bra",
-    "Bralette",
-    "Corset",
+    "Bralette"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Corset",
+   "aliases": [
     "Bustier",
     "Bodice",
-    "Girdle",
-    "Lingerie",
-    "Slip",
-    "Negligee",
-    "Teddy",
-    "Bodysuit",
-    "Leotard",
-    "Unitard",
+    "Basque"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Girdle",
+   "aliases": [
     "Shapewear",
-    "Spanx",
-    "Basque",
+    "Spanx"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lingerie",
+   "tier": 2
+  },
+  {
+   "answer": "Slip",
+   "aliases": [
     "Chemise"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Negligee",
+   "tier": 2
+  },
+  {
+   "answer": "Teddy",
+   "aliases": [
+    "Bodysuit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leotard",
+   "aliases": [
+    "Unitard"
    ],
    "tier": 2
   },
@@ -905,22 +946,40 @@
     "Pajamas",
     "PJs",
     "Jammies",
-    "Nightie",
-    "Nightgown",
-    "Nightdress",
-    "Dressing gown",
-    "Bathrobe",
-    "Robe",
-    "Onesie",
-    "Nightshirt",
-    "Housecoat",
-    "Oodie",
     "Sleepwear",
     "Jim-jams",
     "Jarmies",
-    "Nightwear",
-    "Snuggie",
+    "Nightwear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nightie",
+   "aliases": [
+    "Nightgown",
+    "Nightdress",
+    "Nightshirt",
     "Peignoir"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dressing gown",
+   "aliases": [
+    "Bathrobe",
+    "Robe",
+    "Housecoat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Onesie",
+   "tier": 2
+  },
+  {
+   "answer": "Oodie",
+   "aliases": [
+    "Snuggie"
    ],
    "tier": 2
   },

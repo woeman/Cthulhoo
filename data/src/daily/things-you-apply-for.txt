@@ -26,7 +26,10 @@ rules: Anything people commonly fill in an application for, such as jobs, docume
 2 Membership | Club membership | Club | Society
 2 Bank account | Account | Savings account
 2 Tax refund | Tax return
-2 Medicare card | Medicare | Health care card | Concession card | Seniors card | Student card
+2 Medicare card | Medicare
+2 Health care card | Concession card
+2 Seniors card
+2 Student card
 2 Birth certificate | Marriage certificate | Certificate | Certificates
 2 Development approval | DA | Planning permission | Building approval | Council approval
 2 Liquor licence | Business licence | Business permit | Trading licence | Food licence

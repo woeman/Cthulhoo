@@ -49,11 +49,19 @@
     "Cocktail sausages",
     "Mini frankfurts",
     "Cocktail franks",
-    "Saveloys",
-    "Savs",
-    "Frankfurts",
-    "Hot dogs"
+    "Frankfurts"
    ],
+   "tier": 1
+  },
+  {
+   "answer": "Saveloys",
+   "aliases": [
+    "Savs"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Hot dogs",
    "tier": 1
   },
   {
@@ -332,9 +340,9 @@
    "tier": 2
   },
   {
-   "answer": "Doritos",
+   "answer": "Corn chips",
    "aliases": [
-    "Corn chips",
+    "Doritos",
     "Tortilla chips",
     "Nachos"
    ],

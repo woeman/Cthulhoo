@@ -21,7 +21,10 @@ section: Animals
 2 Jellyfish | Jellyfishes :: Jellyfish start as polyps and change into swimming medusae.
 2 Starfish | Sea star | Sea urchin | Sea urchins
 2 Crab | Crabs | Lobster | Lobsters | Prawn | Prawns | Shrimp | Barnacle | Barnacles
-2 Christmas beetle | Dung beetle | Weevil | Firefly | Fireflies
+2 Christmas beetle
+2 Dung beetle
+2 Weevil
+2 Firefly | Fireflies
 2 Mealworm | Mealworms | Witchetty grub | Grubs | Grub | Larvae | Larva
 3 Eel | Eels | Glass eel | Elver
 3 Lamprey | Lampreys
@@ -40,9 +43,16 @@ section: Animals
 4 Leptocephalus | Leptocephali | Eel larva
 4 Sea cucumber | Brittle star | Feather star | Crinoid
 4 Horseshoe crab | Mantis shrimp | Copepod | Krill
-4 Hellbender | Olm | Mudpuppy | Siren
-4 Strepsiptera | Twisted-wing parasite | Scale insect | Mealybug
-5 Bot fly | Botfly | Tsetse fly | Hoverfly | Drone fly | Rat-tailed maggot
-6 Flounder | Flatfish | Sole | Halibut | Plaice | Turbot :: Young flounder swim upright like other fish, then one eye moves across the head as they turn to lie flat on the seabed.
+4 Hellbender
+4 Olm
+4 Mudpuppy
+4 Siren
+4 Strepsiptera | Twisted-wing parasite
+4 Scale insect
+4 Mealybug
+5 Bot fly | Botfly
+5 Tsetse fly
+5 Hoverfly | Drone fly | Rat-tailed maggot
+6 Flatfish | Flounder | Sole | Halibut | Plaice | Turbot :: Young flounder swim upright like other fish, then one eye moves across the head as they turn to lie flat on the seabed.
 x Axolotl :: Axolotls famously don't metamorphose: they keep their gills and stay larva-like all their lives.
 x Human | Dog | Cat | Bird :: These grow bigger but keep the same basic body shape.

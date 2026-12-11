@@ -6,7 +6,7 @@ Rules: Anything people watch, from screens and shows to sport, nature, pets and 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (78 answers)
+## Accepted now (82 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,14 +16,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Movie — Movies | Film | Films | Flick | Pictures
 - YouTube — YouTube videos | Videos | Video
 - Sport — Sports | A game | Match | The footy | Cricket | Soccer | The tennis | Grand final
-- Netflix — Streaming | Stan | Disney+ | Binge
+- Streaming — Netflix | Stan | Disney+ | Binge
 - TV show — Show | Shows | Series | TV series | Program | Programme | Episode | Cartoon | Cartoons
 - Sunset — Sunrise | Sun going down
 - Fireworks — Firework
 - Birds — Bird watching | Birds flying
 - Clouds — Rain | Storm | Lightning | Thunderstorm | Snow falling | The weather
 
-### Tier 2: common (45)
+### Tier 2: common (49)
 
 - Stars — Night sky | Shooting stars | Meteor shower | Moon | Eclipse
 - Waves — The ocean | The sea | Surf | Surfers | Tide | The water
@@ -45,10 +45,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Road — Traffic | Cars | Trains | Planes | Planes taking off | Boats | Ships
 - Screen — Phone | iPad | Tablet | Computer | Laptop
 - Live stream — Twitch | Stream | Streamers
-- TikTok — Reels | Shorts | Instagram
+- TikTok
+- Instagram — Reels
+- Shorts
 - Documentary — Documentaries | Nature documentary | David Attenborough
 - Game show — Quiz show | Reality show | Reality TV | Talk show | Soap opera | Soap | Sitcom
-- Olympics — World Cup | Commonwealth Games
+- Olympics
+- World Cup
+- Commonwealth Games
 - Wedding — Graduation | Ceremony | Speech | Speeches
 - Video game — Someone gaming | Gaming | Esports
 - Trailer — Movie trailer | Ads | Advertisements | Commercials | Ad

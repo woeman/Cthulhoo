@@ -6,7 +6,7 @@ Rules: Anything people keep in, or find in, their pockets, by its everyday name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (71 answers)
+## Accepted now (75 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Receipt — Receipts | Docket | Dockets | Reciept | Reciepts
 - Hands — Hand | Your hands | Cold hands
 
-### Tier 2: common (41)
+### Tier 2: common (45)
 
 - Pen — Pens | Pencil | Pencils | Biro | Crayon | Crayons | Texta | Marker
 - Card — Cards | Bank card | Credit card | Debit card | Opal card | Myki | Go card | Student card | ID card | Library card | Gift card
@@ -31,7 +31,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Note — Notes to self | Note from school | Shopping list | List | Letter | Love note | Sticky note
 - Earphones — Headphones | AirPods | Earbuds
 - Lip balm — Lip gloss | Chapstick | Lipstick | Paw paw ointment | Lucas Papaw
-- Sunglasses — Sunnies | Glasses | Reading glasses | Glasses case
+- Sunglasses — Sunnies
+- Glasses — Reading glasses | Glasses case
 - Rocks — Rock | Pebble | Pebbles | Stones | Stone | Gravel | Sand
 - Shells — Shell | Seashell | Seashells
 - Sticks — Stick | Leaves | Leaf | Gumnuts | Gumnut | Acorns | Pine cones | Flowers | Seeds
@@ -39,7 +40,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bugs — Bug | Snail | Snails | Worm | Worms | Beetle | Caterpillar | Lizard | Frog
 - Hair tie — Hair ties | Hair elastic | Scrunchie | Bobby pin | Bobby pins | Hair clip | Hairpin | Hair band
 - Rubber band — Rubber bands | Elastic band | Paperclip | Paper clips | Safety pin | Pins
-- Charger — Phone charger | Charging cable | Power bank | Battery | Batteries | USB | USB stick
+- Charger — Phone charger | Charging cable
+- Power bank
+- Batteries — Battery
+- USB stick — USB
 - Snack — Snacks | Muesli bar | Biscuit | Chips | Packet of chips | Apple | Banana | Sultanas | Crumbs
 - Hand sanitiser — Hand sanitizer | Sanitiser | Hand cream | Sunscreen
 - Mask — Face mask | Masks

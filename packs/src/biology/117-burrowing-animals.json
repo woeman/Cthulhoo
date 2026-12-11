@@ -487,10 +487,20 @@
   {
    "answer": "Coyote",
    "aliases": [
-    "Coyotes",
-    "Wolf",
-    "Wolves",
-    "Dingo",
+    "Coyotes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Wolf",
+   "aliases": [
+    "Wolves"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dingo",
+   "aliases": [
     "Dingoes"
    ],
    "tier": 2

@@ -23,7 +23,9 @@ rules: Anything known for being long, as people usually picture it: animals, obj
 2 Tunnel | Tunnels | Harbour Tunnel | Train tunnel
 2 Great Wall of China | Great Wall | Great Wall of china | The Great Wall
 2 Wall | Walls | Fence | Fences | Dingo fence | Dog fence | Rabbit-proof fence
-2 Limousine | Limo | Stretch limo | Bus | Bendy bus | Road train | Semi-trailer | Truck
+2 Limousine | Limo | Stretch limo
+2 Bus | Bendy bus
+2 Road train | Semi-trailer | Truck
 2 Ladder | Ladders | Extension ladder
 2 Stick | Sticks | Pole | Poles | Broomstick | Broom | Mop | Walking stick | Flagpole | Flag pole
 2 Sword | Swords | Spear | Spears | Lance | Javelin | Pole vault pole
@@ -42,7 +44,9 @@ rules: Anything known for being long, as people usually picture it: animals, obj
 2 Legs | Long legs | Flamingo legs | Stilts | Daddy long legs | Daddy longlegs
 2 Neck | Necks | Ostrich | Emu | Swan | Flamingo | Heron | Llama
 2 Dinosaur | Dinosaurs | Diplodocus | Brontosaurus | Argentinosaurus | Long-neck dinosaur
-2 Centipede | Centipedes | Millipede | Millipedes | Caterpillar | Caterpillars
+2 Centipede | Centipedes
+2 Millipede | Millipedes
+2 Caterpillar | Caterpillars
 2 Runway | Runways | Airstrip | Racetrack | Race track | Running track | Track
 2 Jump rope | Skipping rope | Long rope
 2 Chain | Chains | Paper chain | Daisy chain | Necklace | Necklaces
@@ -65,9 +69,13 @@ rules: Anything known for being long, as people usually picture it: animals, obj
 2 Telescope | Telescopes
 2 Kite string | Kite tail | Kite
 2 Lightsaber | Wand | Magic wand
-3 Oarfish | Giant oarfish | Ribbon worm | Bootlace worm | Lion's mane jellyfish
+3 Oarfish | Giant oarfish
+3 Ribbon worm | Bootlace worm
+3 Lion's mane jellyfish
 3 Trans-Siberian Railway | Trans-Siberian | Indian Pacific | The Ghan
-3 Nullarbor | Eyre Highway | Nullarbor Plain | Stuart Highway | Route 66
+3 Nullarbor | Eyre Highway | Nullarbor Plain
+3 Stuart Highway
+3 Route 66
 3 Silk Road | Silk road | Pan-American Highway | Pan American Highway
 3 Intestines | Gut | Small intestine | Large intestine | Bowel
 3 Spine | Backbone | Femur | Thigh bone | Leg bone
@@ -77,7 +85,11 @@ rules: Anything known for being long, as people usually picture it: animals, obj
 3 Alphabet | Long word | Supercalifragilisticexpialidocious | Antidisestablishmentarianism | Pneumonoultramicroscopicsilicosis
 3 Bayeux Tapestry | Scroll | Scrolls
 3 Didgeridoo | Alphorn | Alpenhorn | Trombone | Bassoon | Flute
-3 Saltwater crocodile | Reticulated python | Titanoboa | King cobra | Green anaconda
+3 Saltwater crocodile
+3 Reticulated python
+3 Titanoboa
+3 King cobra
+3 Green anaconda
 3 Ball of wool | Yarn | Wool | Thread | Cotton thread | Spool of thread
 3 Long jump | Long jumper | Marathon | Marathons | Ultramarathon | Long-distance race
 6 Siphonophore :: A deep-sea string of tiny linked animals; one filmed off Western Australia in 2020 was estimated at about 47 metres long.

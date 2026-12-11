@@ -6,7 +6,7 @@ Rules: Any product commonly sold in a paper, foil or plastic packet, from the su
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (102 answers)
+## Accepted now (104 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tissues — Pocket tissues | Tissue packet | Kleenex
 - Cards — Playing cards | Trading cards | Pokémon cards | Footy cards
 
-### Tier 2: common (61)
+### Tier 2: common (63)
 
 - Crackers — Rice crackers | Jatz | Shapes | Savoury biscuits
 - Popcorn — Microwave popcorn | Popcorn kernels
@@ -76,7 +76,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sanitary pads — Pads | Tampons | Panty liners
 - Nappies — Diapers
 - Bin bags — Garbage bags | Freezer bags | Zip-lock bags | Sandwich bags | Snap lock bags
-- Sponges — Sponge | Scourers | Steel wool | Chux | Cleaning cloths
+- Sponges — Sponge | Scourers
+- Steel wool
+- Chux — Cleaning cloths
 - Pegs — Clothes pegs | Clothespins
 - Screws — Nails | Nuts and bolts | Hooks | Picture hooks | Wall plugs | Rawl plugs
 - Sandpaper

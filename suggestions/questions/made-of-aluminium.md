@@ -6,7 +6,7 @@ Rules: Anything commonly made mostly of aluminium (aluminum), from cans and foil
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (93 answers)
+## Accepted now (97 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -56,7 +56,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Suitcase — Rimowa | Briefcase | Camera case
 - Garden furniture — Patio set | Sun lounge | Sun lounger
 
-### Tier 3: known to fans (46)
+### Tier 3: known to fans (48)
 
 - Medal — Coin | Coins | Medals | Trophy
 - Christmas tree — Aluminium Christmas tree | Tinsel tree
@@ -84,7 +84,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Satellite dish — TV antenna | Aerial
 - Lighting rig — Truss | Stage truss | Stage lighting
 - Drone — Drones | Quadcopter
-- Camera tripod — Tripod | Monopod | Selfie stick
+- Camera tripod — Tripod
+- Monopod
+- Selfie stick
 - Microphone stand — Music stand | Speaker stand
 - Wind chimes — Wind chime
 - Cookie cutter — Cookie cutters | Jelly mould | Pudding basin
@@ -105,12 +107,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Antiperspirant — Antacid
 - Ruby — Sapphire | Corundum
 
-### Tier 4: obscure (6)
+### Tier 4: obscure (8)
 
 - Lillee's aluminium bat — Aluminium cricket bat | ComBat | Dennis Lillee bat
 - Capstone — Washington Monument tip | Pyramidion
 - Hindenburg frame — Zeppelin frame | Airship frame | Duralumin
-- Ariane — Saturn V | Space capsule | Apollo capsule
+- Ariane
+- Saturn V
+- Space capsule — Apollo capsule
 - Mobile home — Caravan | Airstream | Airstream trailer
 - Eros — Eros statue | Piccadilly Circus statue | Shaftesbury Memorial
 

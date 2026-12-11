@@ -11,7 +11,7 @@ rules: Anything commonly made mostly of steel or stainless steel, from cutlery a
 1 Sink | Kitchen sink | Stainless steel sink | Laundry tub
 1 Ship | Ships | Boat | Cargo ship | Container ship | Ferry | Cruise ship | Navy ship | Warship
 1 Train | Trains | Railway tracks | Train tracks | Rails | Railway line | Tram
-1 Saucepan | Pot | Pots | Pans | Frying pan | Wok | Cookware
+1 Cookware | Saucepan | Pot | Pots | Pans | Frying pan | Wok
 1 Skyscraper | Skyscrapers | Building frame | Steel beams | Girders | I-beam | Beam
 1 Scissors | Sizzors | Shears
 2 Hammer | Spanner | Wrench | Screwdriver | Pliers | Tools | Saw | Chisel | Drill bit
@@ -31,21 +31,29 @@ rules: Anything commonly made mostly of steel or stainless steel, from cutlery a
 2 Wire | Wires | Steel cable | Cable | Wire coat hanger
 2 Springs | Spring | Mattress springs | Trampoline springs
 2 Razor | Razor blade | Blade | Blades
-2 Wheelbarrow | Shovel | Spade | Rake | Garden fork
+2 Wheelbarrow
+2 Shovel | Spade
+2 Rake
+2 Garden fork
 2 Needle | Needles | Pins | Safety pin | Sewing needle
 2 Trampoline frame | Swing set | Monkey bars | Playground
 2 Anchor | Anchors | Chain | Chains
 2 Watch | Wristwatch | Watch band | Watch strap
 2 Tank | Army tank | Armour | Armor
 2 Crane | Cranes | Forklift | Bulldozer | Excavator
-2 Railings | Handrail | Hand rail | Balustrade | Stairs
+2 Railings | Handrail | Hand rail | Balustrade
+2 Stairs
 2~ Eiffel Tower | Eiffel Tour :: Mostly wrought iron, steel's close cousin. Lenient.
 3 Kettle | Toaster | Coffee machine | Espresso machine
-3 Grater | Peeler | Whisk | Tongs | Ladle | Cheese grater
+3 Grater | Cheese grater
+3 Peeler
+3 Whisk
+3 Tongs
+3 Ladle
 3 Cake tin | Baking tray | Muffin tin | Roasting pan
 3 Rubbish bin | Pedal bin | Trash can
 3 Mailbox | Letterbox | Postbox
-3 Barbell | Dumbbell | Dumbbells | Weights | Kettlebell
+3 Weights | Barbell | Dumbbell | Dumbbells | Kettlebell
 3 Golf club | Golf clubs
 3 Ice skates | Skate blades | Skates
 3 Guitar strings | Piano wire | Strings
@@ -71,7 +79,9 @@ rules: Anything commonly made mostly of steel or stainless steel, from cutlery a
 3 Tunnel boring machine | Drill | Power drill | Angle grinder
 3 Steel drum | Steel pan | Oil drum | Drum
 3 Railway sleepers | Steel sleepers | Points
-3 Wrench set | Socket set | Allen key | Allen keys | Hex key
+3 Wrench set
+3 Socket set
+3 Allen key | Allen keys | Hex key
 3 Fish hook | Hooks | Hook
 3 Tent pegs | Tent poles | Star pickets | Star picket
 3 Car jack | Jack | Tyre lever

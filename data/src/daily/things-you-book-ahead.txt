@@ -32,9 +32,10 @@ rules: Anything people commonly reserve or set up a time for in advance, from ta
 2 Car service | Service | Mechanic | Car repair | Rego check | Pink slip | Roadworthy
 2 Nails | Manicure | Nail appointment | Pedicure | Nail salon | Mani pedi
 2 Sports match | Footy tickets | Game tickets | Match tickets | Sporting event | Grand final tickets
-2 Airbnb | Holiday house | Holiday home | Holiday rental | Beach house | Cabin | Cottage | Shack
+2 Holiday rental | Airbnb | Holiday house | Holiday home | Beach house | Cabin | Cottage | Shack
 2 Cooking class | Class | Lesson | Lessons | Classes | Yoga class | Gym class | Dance class | Swimming lessons
-2 Babysitter | Nanny | Childcare | Day care | Daycare | Before school care | Vacation care
+2 Babysitter | Nanny | Daycare
+2 Childcare | Day care | Before school care | Vacation care
 2 Tradesman | Tradie | Plumber | Electrician | Builder
 2 Eye test | Optometrist | Eye check | Glasses fitting
 2 Theme park | Theme park tickets | Zoo | Zoo tickets | Aquarium | Museum | Museum tickets | Gallery | Escape room
@@ -51,12 +52,18 @@ rules: Anything people commonly reserve or set up a time for in advance, from ta
 3 Conference | Conference ticket | Seminar | Workshop | Course
 3 Photographer | Photo shoot | Family photos | Photoshoot
 3 Caterer | Catering | Cake | Birthday cake | Wedding cake
-3 DJ | Band | Entertainer | Clown | Magician | Jumping castle | Bouncy castle
+3 DJ
+3 Band
+3 Entertainer | Clown | Magician
+3 Jumping castle | Bouncy castle
 3 Limo | Limousine | Wedding car | Formal car
 3 Lawyer | Solicitor | Accountant | Tax agent | Financial adviser | Financial advisor
 3 Counsellor | Counselor | Psychologist | Therapist | Therapy
 3 Tattoo | Tattoo appointment | Tattoo artist | Piercing | Ear piercing
-3 Pet sitter | Dog sitter | Kennel | Kennels | Cattery | Dog walker | Dog groomer | Grooming
+3 Pet sitter | Dog sitter
+3 Kennel | Kennels | Cattery
+3 Dog walker
+3 Dog groomer | Grooming
 3 Cleaner | Cleaners | Carpet cleaning | House cleaner | Window cleaner
 3 Exam | Test | Sitting an exam | Citizenship test
 3 Passport appointment | Passport interview | Visa appointment | Visa | Embassy appointment
@@ -66,7 +73,12 @@ rules: Anything people commonly reserve or set up a time for in advance, from ta
 3 Kayak | Kayak hire | Bike hire | Boat hire | Surf lesson | Surf lessons
 3 High tea | Brunch | Lunch | Christmas lunch | Christmas party | Work party
 3 Cabin on a ship | Cabin berth | Berth | Sleeper | Sleeping car
-3 Glamping | Safari | Safari tent | Lodge | Resort | Bed and breakfast | B&B | Hostel
+3 Glamping
+3 Safari | Safari tent
+3 Lodge
+3 Resort
+3 Bed and breakfast | B&B
+3 Hostel
 3 Driving range | Mini golf | Putt putt | Bowling | Bowling lane | Laser tag | Go karts | Go-karts
 3 Polling booth | Postal vote | Early voting
 3 Delivery | Delivery slot | Click and collect | Grocery delivery | Home delivery

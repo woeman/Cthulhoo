@@ -6,7 +6,7 @@ Rules: Any present that students or families commonly give a teacher as a thank-
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (79 answers)
+## Accepted now (83 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -61,7 +61,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fudge — Rocky road | Truffles | Homemade fudge | Toffee
 - Nuts — Macadamias | Almonds | Chocolate-coated nuts | Scorched almonds
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (34)
 
 - Personalised gifts — Personalised mug | Teacher sign | Classroom sign | Name plaque | Desk sign | Wooden sign
 - Lunchbox — Lunch bag | Bento box
@@ -71,7 +71,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fridge magnet — Magnet | Magnets
 - Cheese — Cheese board | Crackers | Cheese platter | Olive oil | Fancy olive oil
 - Sunscreen — Sunscreen pack
-- Beanie — Gloves | Pyjamas | PJs
+- Beanie
+- Gloves
+- Pyjamas — PJs
 - Bunch of herbs — Herb pot | Basil plant
 - Gourmet sauce — Gourmet food
 - Phone case — Phone holder | Phone stand | Wireless charger | Power bank
@@ -89,7 +91,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Makeup bag — Toiletry bag | Pencil pouch | Pouch
 - Hair ties — Scrunchie | Scrunchies | Hair clip | Claw clip
 - Highlighter set — Pastel highlighters | Gel pens | Coloured pens | Felt pens
-- Laminator — Label maker | Stapler | Fancy stapler
+- Laminator
+- Label maker
+- Stapler — Fancy stapler
 - Lolly bouquet — Chocolate bouquet | Candy bouquet
 - Homemade granola — Granola | Muesli
 - Lemons — Fruit | Mangoes | Mango | Cherries | Box of mangoes | Tray of mangoes

@@ -366,12 +366,20 @@
   {
    "answer": "Starling",
    "aliases": [
-    "Starlings",
-    "Myna",
-    "Mynas",
-    "Indian myna",
-    "Noisy miner"
+    "Starlings"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Myna",
+   "aliases": [
+    "Mynas",
+    "Indian myna"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Noisy miner",
    "tier": 2
   },
   {

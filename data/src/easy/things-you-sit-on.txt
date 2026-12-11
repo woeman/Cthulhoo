@@ -19,7 +19,9 @@ rules: Anything people sit on, from chairs and couches to bikes, horses, swings,
 2 Deck chair | Deckchair | Camp chair | Camping chair | Folding chair | Banana lounge | Sun lounger | Lounger | Picnic chair
 2 Car seat | Booster seat | Booster | Seat | Seats | Front seat | Back seat
 2 Bus seat | Train seat | Plane seat | Aeroplane seat | Tram seat | Bus | Train | Plane
-2 Highchair | High chair | Baby chair | Bouncer | Pram | Stroller
+2 Highchair | High chair | Baby chair
+2 Bouncer
+2 Pram | Stroller
 2 Wheelchair | Wheel chair | Mobility scooter
 2 Throne | Thrones | King's throne
 2 Cushion | Cushions | Pillow | Pillows | Floor cushion | Pouffe | Pouf | Ottoman
@@ -32,7 +34,11 @@ rules: Anything people sit on, from chairs and couches to bikes, horses, swings,
 2 Motorbike | Motorcycle | Scooter | Moped | Quad bike | Jet ski | Jetski | Skateboard | Hoverboard
 2 Lap | Someone's lap | Mum's lap | Dad's lap | Santa's lap | Knee | Knees
 2 Shoulders | Someone's shoulders | Dad's shoulders | Piggyback | Piggy back
-2 Seesaw | See-saw | Merry-go-round | Roundabout | Slide | Monkey bars | Climbing frame
+2 Seesaw | See-saw
+2 Merry-go-round | Roundabout
+2 Slide
+2 Monkey bars
+2 Climbing frame
 2 Rocking horse | Hobby horse | Ride-on toy | Ride-on car | Ride on | Trike toy
 2 Boat | Kayak | Canoe | Surfboard | Paddleboard | Paddle board | Rowing boat | Lilo | Li-lo | Pool float | Inflatable | Pool noodle
 2 Fit ball | Fitball | Swiss ball | Exercise ball | Yoga ball | Gym ball | Bouncy ball | Space hopper
@@ -59,7 +65,10 @@ rules: Anything people sit on, from chairs and couches to bikes, horses, swings,
 3 Bucket seat | Racing seat | Gaming chair
 3 Director's chair | Directors chair | Barber's chair | Barber chair | Dentist's chair | Dentist chair
 3 Pillion | Pillion seat | Sidecar
-3 Rickshaw | Tuk-tuk | Tuk tuk | Cart | Wagon | Carriage | Buggy | Sulky
+3 Rickshaw | Tuk tuk
+3 Tuk-tuk
+3 Cart | Wagon
+3 Carriage | Buggy | Sulky
 3 Sedan chair
 3 Howdah
 3 Shooting stick

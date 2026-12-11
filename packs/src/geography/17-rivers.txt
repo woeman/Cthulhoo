@@ -27,7 +27,15 @@ section: World
 2 Hudson | Hudson River
 2 Zambezi | Zambesi
 2 Indus
-2 Brisbane River | Swan River | Swan | Murrumbidgee | Parramatta River | Hawkesbury | Derwent | Snowy River | Snowy | Torrens | Franklin
+2 Brisbane River
+2 Swan River | Swan
+2 Murrumbidgee
+2 Parramatta River
+2 Hawkesbury
+2 Derwent
+2 Snowy River | Snowy
+2 Torrens
+2 Franklin
 2 Rio Grande | Río Bravo | Rio Bravo
 2 Missouri | Missouri River
 2 Niger | Niger River
@@ -73,7 +81,15 @@ section: World
 3 Shannon | River Shannon
 3 Liffey | River Liffey
 3 Tay | Spey | Forth | Tweed
-3 Humber | Ouse | Wye | Dee | Cam | Tees | Wear | Exe | Medway
+3 Humber
+3 Ouse
+3 Wye
+3 Dee
+3 Cam
+3 Tees
+3 Wear
+3 Exe
+3 Medway
 3 Orinoco
 3 Paraná | Parana
 3 Paraguay | Paraguay River
@@ -95,7 +111,11 @@ section: World
 3 Snake | Snake River
 3 Delaware | Delaware River
 3 Sacramento | San Joaquin
-3 Chicago River | Charles River | East River | Cuyahoga | Los Angeles River
+3 Chicago River
+3 Charles River
+3 East River
+3 Cuyahoga
+3 Los Angeles River
 3 Fraser | Fraser River
 3 Limpopo
 3 Orange | Orange River | Gariep
@@ -114,16 +134,41 @@ section: World
 3 Kwai | River Kwai | Khwae
 3 Han River | Han
 3 Yalu | Tumen
-3 Sumida | Shinano | Tone
+3 Sumida
+3 Shinano
+3 Tone
 3 Clutha | Whanganui | Waitaki | Rangitikei
-3 Lachlan | Hunter | Clarence | Fitzroy | Ord | Daintree | Todd | Maribyrnong | Georges River | Molonglo | Goulburn | Murchison | Burdekin | Cooper Creek | Diamantina | Finke | Gordon | Huon | Katherine River
+3 Lachlan
+3 Hunter
+3 Clarence
+3 Fitzroy
+3 Ord
+3 Daintree
+3 Todd
+3 Maribyrnong
+3 Georges River
+3 Molonglo
+3 Goulburn
+3 Murchison
+3 Burdekin
+3 Cooper Creek
+3 Diamantina
+3 Finke
+3 Gordon
+3 Huon
+3 Katherine River
 6 Rubicon | River Rubicon | Rubicone :: A shallow stream in northern Italy. Julius Caesar marched his army across it in 49 BC, which was treason, and "crossing the Rubicon" has meant no way back ever since.
 3 Lethe | Acheron | Cocytus | Phlegethon
 4 Vltava | Moldau
 4 Neva
 4 Moskva | Moscow River
 4 Spree | Havel
-4 Isar | Inn | Neckar | Weser | Ruhr | Saar
+4 Isar
+4 Inn
+4 Neckar
+4 Weser
+4 Ruhr
+4 Saar
 4 Meuse | Maas | Scheldt | Schelde
 4 Marne | Somme | Oise | Aisne | Saône | Saone
 4 Sava | Drava | Tisza | Morava | Drina | Neretva | Vardar | Maritsa
@@ -139,13 +184,91 @@ section: World
 4 Essequibo | Demerara | Courantyne | Suriname River | Maroni
 4 Putumayo | Japurá | Caquetá | Ucayali | Marañón | Maranon | Purus | Juruá | Beni | Mamoré | Pilcomayo | Iguazu | Iguaçu | Tietê | Tiete
 4 Usumacinta | Grijalva | Balsas | Lerma | San Juan River
-4 Platte | Red River of the South | Brazos | Pecos | Gila | Wabash | Cumberland | Susquehanna | Connecticut River | Mohawk | Allegheny | Monongahela | Savannah | Chattahoochee | James River | Shenandoah | Rappahannock | Kennebec | Penobscot | Willamette | Klamath | Yellowstone | Green River | Illinois River | Wisconsin River | Minnesota River | Des Moines River | Canadian River | Cimarron | Yazoo | Pearl | Suwannee | St Johns River | Truckee | Humboldt | Kuskokwim | Tanana | Copper River
-4 Ottawa River | Saguenay | Saskatchewan | Athabasca | Peace River | Nelson River | Churchill River | Red River of the North | Assiniboine | Skeena | Thompson | Klondike | Bow River | Saint John River
+4 Platte
+4 Red River of the South
+4 Brazos
+4 Pecos
+4 Gila
+4 Wabash
+4 Cumberland
+4 Susquehanna
+4 Connecticut River
+4 Mohawk
+4 Allegheny
+4 Monongahela
+4 Savannah
+4 Chattahoochee
+4 James River
+4 Shenandoah
+4 Rappahannock
+4 Kennebec
+4 Penobscot
+4 Willamette
+4 Klamath
+4 Yellowstone
+4 Green River
+4 Illinois River
+4 Wisconsin River
+4 Minnesota River
+4 Des Moines River
+4 Canadian River
+4 Cimarron
+4 Yazoo
+4 Pearl
+4 Suwannee
+4 St Johns River
+4 Truckee
+4 Humboldt
+4 Kuskokwim
+4 Tanana
+4 Copper River
+4 Ottawa River
+4 Saguenay
+4 Saskatchewan
+4 Athabasca
+4 Peace River
+4 Nelson River
+4 Churchill River
+4 Red River of the North
+4 Assiniboine
+4 Skeena
+4 Thompson
+4 Klondike
+4 Bow River
+4 Saint John River
 4 Kizil Irmak | Kızılırmak | Sakarya | Meander | Büyük Menderes | Halys
 4 Aras | Kura | Terek | Kuban | Rioni
 4 Tarim | Ili | Chu | Zeravshan | Hari | Murghab
 4 Liao | Huai | Songhua | Min | Jialing | Wei | Xi | Li River | Gan | Xiang | Hai | Wu | Nen
-4 Kapuas | Mahakam | Barito | Musi | Mamberamo | Solo | Brantas | Citarum | Rajang | Kinabatangan | Pahang | Perak | Cagayan | Pasig | Agusan
-4 Kosi | Gandaki | Ghaghara | Son | Chambal | Betwa | Tapti | Tapi | Sabarmati | Mahi | Teesta | Meghna | Padma | Karnaphuli | Mahaweli | Kelani
+4 Kapuas
+4 Mahakam
+4 Barito
+4 Musi
+4 Mamberamo
+4 Solo
+4 Brantas
+4 Citarum
+4 Rajang
+4 Kinabatangan
+4 Pahang
+4 Perak
+4 Cagayan
+4 Pasig
+4 Agusan
+4 Kosi
+4 Gandaki
+4 Ghaghara
+4 Son
+4 Chambal
+4 Betwa
+4 Tapti | Tapi
+4 Sabarmati
+4 Mahi
+4 Teesta
+4 Meghna
+4 Padma
+4 Karnaphuli
+4 Mahaweli
+4 Kelani
 x Sydney Harbour | Lake Eyre | Loch Ness | Dead Sea | Suez Canal | Panama Canal | Niagara Falls | Victoria Falls | English Channel | Bosphorus | Great Barrier Reef | Lake Victoria :: Water, but not a river.
 x River | Creek | Stream | Waterfall | Delta | Estuary :: Which one? Name the river.

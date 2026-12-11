@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aladdin — Aladin | Alladin | Aladdin on the magic carpet
 - Harry Potter — Harry | Harry Poter | Hary Potter
 - Santa — Santa Claus | Father Christmas | Saint Nick | Santa Clause | Santa's sleigh
-- Rudolph — Rudolph the Red-Nosed Reindeer | Rudolf | Santa's reindeer | Reindeer | Dasher | Dancer | Prancer | Vixen | Comet | Cupid's reindeer | Donner | Blitzen
+- Santa's reindeer — Rudolph | Rudolph the Red-Nosed Reindeer | Rudolf | Reindeer | Dasher | Dancer | Prancer | Vixen | Comet | Cupid's reindeer | Donner | Blitzen
 - Toothless — Toothless the dragon | Night Fury | Toothles
 - Iron Man — Tony Stark
 

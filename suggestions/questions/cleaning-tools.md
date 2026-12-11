@@ -6,7 +6,7 @@ Rules: Any tool, machine or product used to clean a home, car, body or object, b
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (110 answers)
+## Accepted now (111 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dishwashing liquid — Dish soap | Washing-up liquid | Dishwashing detergent | Morning Fresh | Fairy liquid | Dish liquid
 - Duster — Feather duster | Dusters | Dusting cloth | Dustter
 
-### Tier 2: common (61)
+### Tier 2: common (62)
 
 - Scrubbing brush — Scrub brush | Brush | Brushes | Bristle brush
 - Toilet brush — Loo brush | Toilet brushes
@@ -70,7 +70,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plunger — Plungers | Plunjer
 - Drain cleaner — Drano | Draino | Drain unblocker | Plumbing snake | Drain snake
 - Sugar soap
-- Methylated spirits — Metho | Isopropyl alcohol | Rubbing alcohol | Alcohol wipes
+- Methylated spirits — Metho
+- Isopropyl alcohol — Rubbing alcohol | Alcohol wipes
 - Lemon — Lemons | Lemon juice
 - Salt — Coarse salt | Rock salt
 - Ammonia — Cloudy ammonia

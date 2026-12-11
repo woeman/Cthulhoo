@@ -6,7 +6,7 @@ Rules: Anything commonly found at a shopping centre or mall: shops, places, peop
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (97 answers)
+## Accepted now (99 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -81,7 +81,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mobile phone charging station — Charging station | Phone charger
 - Wi-Fi — Free Wi-Fi
 
-### Tier 3: known to fans (29)
+### Tier 3: known to fans (31)
 
 - Easter Bunny — Easter display
 - Car wash — Hand car wash
@@ -100,11 +100,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Busker — Buskers | Street performer
 - Pop-up shop — Pop-up stall | Market stall | Farmers' market
 - Christmas wrapping — Gift wrapping | Gift wrapping stall
-- Seagulls — Pigeons | Birds | Sparrows | Ibis | Bin chicken
+- Birds — Seagulls | Pigeons | Sparrows | Ibis | Bin chicken
 - Loading dock — Delivery trucks | Service corridor | Storeroom
 - CCTV — Security cameras | Cameras
 - Defibrillator — AED | First aid room | First aid
-- Fire extinguisher — Fire exit | Sprinklers | Emergency exit
+- Fire extinguisher
+- Fire exit — Emergency exit
+- Sprinklers
 - Water fountain — Bubbler | Drinking fountain
 - Car showroom — Tesla showroom | Car display | Car on display | Raffle car
 - Department store perfume counter — Perfume counter | Makeup counter

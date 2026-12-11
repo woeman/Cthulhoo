@@ -6,7 +6,7 @@ Rules: Any event, person, invention, fashion, toy, game, show, film, band or tre
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (69 answers)
+## Accepted now (89 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Dismissal — Whitlam dismissal | Gough Whitlam | Whitlam | Malcolm Fraser | Kerr | John Kerr | It's Time
 - Sydney Opera House — Opera House opening | Opera House
 
-### Tier 2: common (36)
+### Tier 2: common (45)
 
 - Lava lamp — Lava lamps
 - Afro — Afros | Big hair | Feathered hair | Farrah Fawcett hair | Farrah Fawcett
@@ -32,10 +32,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Space Hopper — Space hoppers | Hoppity hop
 - Clackers — Clacker balls | Klackers
 - Skateboards — Skateboarding | Roller skates | Roller disco
-- Atari — Atari 2600 | Pong | Space Invaders | Arcade games
+- Atari — Atari 2600 | Pong
+- Space Invaders
+- Arcade games
 - Concorde — Concorde flights | Supersonic jet
 - Jumbo jet — Boeing 747
-- Skylab — Apollo 13 | Apollo-Soyuz | Voyager | Voyager 1 | Voyager 2 | Viking lander | Pioneer
+- Skylab
+- Apollo 13
+- Apollo-Soyuz
+- Voyager — Voyager 1 | Voyager 2
+- Viking lander
+- Pioneer
 - Moon buggy — Lunar rover
 - Jaws — Rocky | Grease | The Godfather | Close Encounters | Superman | Alien | Mad Max | Picnic at Hanging Rock | Caddyshack
 - Happy Days — The Fonz | Fonzie | M*A*S*H | Charlie's Angels | Wonder Woman | The Brady Bunch | Fawlty Towers | Basil Fawlty | The Muppet Show | Muppets | Sesame Street
@@ -46,7 +53,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Microwave oven — Microwave
 - VCR — Betamax | VHS
 - Pocket calculator — Calculator | Digital watch | Casio
-- Apple II — Apple Computer | Apple | Microsoft | Bill Gates | Steve Jobs | Steve Wozniak
+- Apple II — Apple Computer | Apple | Steve Jobs | Steve Wozniak
+- Microsoft — Bill Gates
 - Floppy disk — Floppy disks
 - Cassette — Cassette tapes | Eight-track
 - Polaroid — Polaroid SX-70 | Instant camera
@@ -54,7 +62,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oil crisis — Petrol queues | Fuel crisis
 - Cyclone Tracy
 - Muhammad Ali — Rumble in the Jungle | Thrilla in Manila | Ali v Foreman
-- Mark Spitz — Seven golds | Nadia Comăneci | Perfect 10
+- Mark Spitz — Seven golds | Nadia Comaneci
+- Perfect 10
 - World Series Cricket — Kerry Packer | Packer | Coloured clothing | Night cricket | Dennis Lillee | Lillee and Thomson
 - Queen's Silver Jubilee — Silver Jubilee
 - Margaret Thatcher elected — Thatcher
@@ -62,13 +71,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mao — Death of Mao | Nixon in China
 - Test-tube baby — IVF | Louise Brown
 
-### Tier 3: known to fans (18)
+### Tier 3: known to fans (26)
 
 - Leisure suit — Safari suit | Body shirt | Wide collars | Wide ties | Kipper tie | Turtleneck | Skivvy | Tank top | Hot pants
 - Shag pile carpet — Shag carpet | Orange and brown decor | Avocado bathroom | Macramé | Fondue set | Beanbag | Beanbags
 - Rubik's Cube
-- Mastermind board game — Mastermind | Simon game | Simon | Connect Four | Uno
-- Stretch Armstrong — Evel Knievel | Evel Knievel stunt cycle | Weebles | Star Wars figures | Action Man | Holly Hobbie
+- Mastermind board game — Mastermind
+- Simon game — Simon
+- Connect Four
+- Uno
+- Stretch Armstrong
+- Evel Knievel — Evel Knievel stunt cycle
+- Weebles
+- Star Wars figures
+- Action Man
+- Holly Hobbie
 - Chopper bike — Raleigh Chopper | Dragster bike | Malvern Star
 - Holden Kingswood — HQ Holden | Ford Falcon GT | Torana | Holden Torana | Valiant Charger | Leyland P76 | P76
 - Ford Pinto — AMC Gremlin | Datsun | Datsun 120Y | Toyota Corolla
@@ -83,11 +100,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tutankhamun exhibition — King Tut exhibition | Treasures of Tutankhamun
 - Ford Cortina — Mini Moke | Moke
 
-### Tier 4: obscure (4)
+### Tier 4: obscure (7)
 
 - Atari Breakout — Breakout | Magnavox Odyssey
 - Leyland Brothers — Ask the Leyland Brothers
-- The Paul Hogan Show — Number 96 | Prisoner | The Sullivans
+- The Paul Hogan Show
+- Number 96
+- Prisoner
+- The Sullivans
 - Sony Walkman
 
 ### Tier 6: rare jackpots (1)

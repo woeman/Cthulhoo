@@ -12,31 +12,36 @@ rules: Any action people do with a ball, in sport or play, as a single word or s
 1 Hit | Hitting | Hit it | Whack | Smack | Bat | Strike
 1 Pass | Passing | Pass it | Handball | Handpass | Share
 1 Shoot | Shooting | Score | Score a goal | Goal | Shoot a goal
-1 Play | Play catch | Play with it | Play a game | Play fetch | Fetch
+1 Play | Play catch | Play with it | Play a game | Play fetch | Fetch | Playing
 2 Head | Header | Heading | Head it | Head the ball
 2 Juggle | Juggling | Keepy-uppy | Keepy uppy | Keepie uppie | Kick-ups | Keep it up
 2 Spin | Spinning | Spin it on your finger | Spin bowling
 2 Volley | Volleying | Spike | Set | Dig | Serve | Smash | Block
 2 Dunk | Slam dunk | Lay-up | Layup | Three-pointer | Free throw
-2 Putt | Putting | Drive | Chip | Tee off | Hole in one
+2 Putt | Putting
+2 Drive | Tee off
+2 Chip
+2 Hole in one
 2 Bowl it | Bowling | Ten-pin bowling
 2 Trap | Trapping | Control | First touch | Stop it
-2 Tackle | Steal | Intercept | Interception
+2 Tackle
+2 Steal
+2 Intercept | Interception
 2 Run with it | Carry | Carry it | Score a try | Try | Touch down | Ground it
-2 Hold | Hold it | Hug it | Squeeze | Squeeze it | Stress ball
+2 Hold | Hold it | Hug it | Squeeze | Squeeze it | Stress ball | Holding
 2 Pump up | Pump it up | Inflate | Blow up | Blow it up | Pump
 2 Pop | Pop it | Burst | Puncture | Let it down | Deflate
-2 Lose it | Lose | Lose it over the fence | Lose it in the bushes
+2 Lose it | Lose | Lose it over the fence | Lose it in the bushes | Losing
 2 Sit on it | Sit | Balance on it | Exercise ball | Yoga ball | Fitball
-2 Sign it | Sign | Autograph | Signed ball
+2 Sign it | Sign | Autograph | Signed ball | Signing
 2 Wash it | Clean it | Polish | Shine | Shine the ball
-2 Chase | Chase it | Run after it | Fetch it
+2 Chase | Chase it | Run after it | Fetch it | Chasing
 2 Dodge | Dodgeball | Dodge it
 2 Rebound | Rebounding | Off the wall | Wall ball | Downball
 2 Hand it over | Give it back | Give | Return it
-2 Buy | Buy a ball | Sell | Borrow | Lend
-2 Paint | Paint it | Decorate | Draw on it
-2 Collect | Collect balls | Ball boy | Ball girl | Ball kid
+2 Buy | Buy a ball | Sell | Borrow | Lend | Buying
+2 Paint | Paint it | Decorate | Draw on it | Painting
+2 Collect | Collect balls | Ball boy | Ball girl | Ball kid | Collecting
 2 Flick | Flick it | Tap | Tap it | Nudge | Push
 2 Swing | Swing at it | Miss | Miss it | Swing and miss
 2 Drop | Drop it | Drop kick | Drop punt
@@ -46,14 +51,17 @@ rules: Any action people do with a ball, in sport or play, as a single word or s
 2 Pocket | Pot | Sink | Potting | Break
 2 Skim | Skip
 2 Stack | Pyramid
-2 Hide | Hide it
+2 Hide | Hide it | Hiding
 2 Swap | Trade
-3 Sweep | Reverse sweep | Hook | Pull | Cut | Cover drive | Leg glance
+3 Sweep | Reverse sweep | Hook | Pull | Cut | Cover drive | Leg glance | Sweeping
 3 Scoop | Ramp shot
 3 Bunt
 3 Curve | Curl | Bend it | Swerve
 3 Stop | Save | Parry | Tip over the bar
 3 Chest pass | Bounce pass | Overhead pass
 3 Tip-off | Jump ball | Ball-up | Bounce down
-3 Moonball | Drop shot | Slice | Topspin
+3 Moonball
+3 Drop shot
+3 Slice
+3 Topspin
 6 Doosra :: A cricket ball from an off-spinner that turns the opposite way to normal. The name means the other one in Hindi and Urdu.

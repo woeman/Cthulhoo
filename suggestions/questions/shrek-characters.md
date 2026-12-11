@@ -6,7 +6,7 @@ Rules: Any named or clearly described character from the Shrek films, specials o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (58 answers)
+## Accepted now (59 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -47,7 +47,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kitty Softpaws — Kitty | Kitty Softpaw
 - Humpty Dumpty — Humpty | Humpty Alexander Dumpty
 
-### Tier 3: known to fans (22)
+### Tier 3: known to fans (23)
 
 - Cyclops — Cyclopes
 - Robin Hood — Monsieur Hood | Monsieur Robin Hood
@@ -62,7 +62,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mama Luna — Mama Luna the cat lady
 - Imelda — Puss's adoptive mother
 - Jack and Jill — Jack | Jill
-- Goldilocks — Goldi | Goldilocks and the Three Bears | Baby Bear | Mama Bear | Papa Bear | The Three Bears
+- Goldilocks — Goldi | Goldilocks and the Three Bears
+- The Three Bears — Baby Bear | Mama Bear | Papa Bear
 - Lancelot — Sir Lancelot
 - Guinevere — Gwen
 - Evil Queen — Wicked Queen | Snow White's stepmother

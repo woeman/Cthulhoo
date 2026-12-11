@@ -818,14 +818,22 @@
   {
    "answer": "Parametric insurance",
    "aliases": [
-    "Catastrophe bond",
-    "Cat bond",
     "Weather insurance",
     "Rain insurance",
     "Index insurance",
-    "Drought insurance",
-    "Weather derivative"
+    "Drought insurance"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Catastrophe bond",
+   "aliases": [
+    "Cat bond"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Weather derivative",
    "tier": 2
   },
   {

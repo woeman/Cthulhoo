@@ -8,7 +8,8 @@ rules: Any place, venue or kind of business where people hold birthday parties, 
 1 Park | Local park | The park | Playground | Parks
 1 Beach | The beach | Seaside | Beech
 1 Bowling alley | Bowling | Ten-pin bowling | Tenpin bowling | Bowling centre | Bowlo
-1 McDonald's | Maccas | McDonalds | Macca's | Mcdonalds | Hungry Jack's | Fast food restaurant
+1 McDonald's | Maccas | McDonalds | Macca's | Mcdonalds | Fast food restaurant
+1 Hungry Jack's
 1 Restaurant | Restaurants | Cafe | Café | Pizza restaurant | Pizza place | Pizza Hut | Resteraunt
 1 Trampoline park | Trampoline centre | Bounce | Trampoline place | Trampolining
 1 Laser tag | Lazer tag | Laser Skirmish | Laser zone | Laserzone
@@ -52,7 +53,7 @@ rules: Any place, venue or kind of business where people hold birthday parties, 
 2 Paintball field | Paintball
 2 Mini train | Miniature railway | Model railway
 2 Play café | Play cafe | Kids café
-2 Lego store | Toy shop | Build-A-Bear | Build a Bear Workshop
+2 Toy shop | Lego store | Build-A-Bear | Build a Bear Workshop
 2 Hair salon | Makeup studio
 2 Snow | Ski resort | Ski field | Snowfields
 2 Bowling green | Lawn bowls | Barefoot bowls

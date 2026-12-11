@@ -6,7 +6,7 @@ Rules: Any material, object, food or living thing that absorbs water or other sp
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (54 answers)
+## Accepted now (56 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plants — Plant | Roots | Trees | Tree roots | Flowers
 - Paper — Newspaper | Cardboard | Blotting paper | Paper napkin | Napkin | Serviette
 
-### Tier 2: common (29)
+### Tier 2: common (31)
 
 - Bread — Toast | Bread roll
 - Rice — Uncooked rice | Rice grains
@@ -35,7 +35,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chalk
 - Biscuit — Biscuits | Cookies | Tim Tam | Dunked biscuit
 - Cake — Sponge cake
-- Chia seeds — Chia | Oats | Porridge | Weet-Bix | Cereal
+- Chia seeds — Chia | Weetbix
+- Oats — Porridge
+- Cereal
 - Pasta — Noodles | Couscous
 - Dried fruit — Raisins | Sultanas | Prunes
 - Beans — Dried beans | Lentils | Chickpeas

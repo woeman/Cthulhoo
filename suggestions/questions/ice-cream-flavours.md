@@ -6,7 +6,7 @@ Rules: Any flavour of ice cream, gelato or sorbet you could buy in a shop or sco
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (737 answers)
+## Accepted now (740 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -16,7 +16,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chocolate — Choc | Choccy | Chocolat | Milk chocolate | Cioccolato | Choclate | Chocolate fudge | Double chocolate | Triple chocolate | Death by chocolate | Belgian chocolate | Chocolate fudge brownie | Double choc | Choc fudge
 - Strawberry — Strawbery | Strawberries | Strawberries and cream | Fragola | Stawberry | Strawbs | Strawb | Strawbies
 
-### Tier 2: common (14)
+### Tier 2: common (15)
 
 - Mint choc chip — Mint chocolate chip | Mint choc | Choc mint | Mint | Peppermint | Mint chip | Choc chip mint | Chocolate mint | Peppermint choc chip | Menta | After dinner mint
 - Cookies and cream — Cookies n cream | Cookie and cream | Oreo | Cookies and creme
@@ -28,12 +28,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Banana — Bananna | Banana split | Banana caramel | Chunky Monkey | Bananas | Cavendish | Cavendish banana | Lady finger banana | Red banana | Gros Michel | Nana | Lady finger | Sugar banana
 - Cookie dough — Choc chip cookie dough | Chocolate chip cookie dough | Cookie doh
 - Lemon — Lemon sorbet | Lemon gelato | Limone | Lemon lime | Lemon meringue | Lemon curd | Lemon cheesecake | Sicilian lemon | Bush lemon
-- Hokey pokey — Honeycomb | Crunchie | Violet Crumble | Golden Gaytime | Gaytime | Cinder toffee
+- Hokey pokey — Honeycomb | Crunchie | Violet Crumble | Cinder toffee
+- Golden Gaytime — Gaytime
 - Coffee — Espresso | Mocha | Cappuccino | Caffe | Coffee bean | Latte | Affogato | Kahlua | Vietnamese coffee | Coffee choc | Irish coffee | Coffee cherry | Coffee berry | Coffee fruit | Cascara
 - Mango — Mango sorbet | Mango gelato | Weis bar | Mango and cream | Alphonso mango | Bowen mango | Kensington Pride | Kensington Pride mango | R2E2 | R2E2 mango | Honey Gold | Honey Gold mango | Calypso mango | Calypso
 - Rum and raisin — Rum raisin | Rum n raisin | Malaga
 
-### Tier 3: known to fans (23)
+### Tier 3: known to fans (25)
 
 - Pistachio — Pistacchio | Pistachio nut | Pistacio | Pistaccio | Pistachio almond | Pista | Pista nut
 - Raspberry — Raspberry ripple | Raspberry sorbet | Raspberry swirl | Rasberry | Lampone | White chocolate raspberry | White choc raspberry | Red raspberry | Golden raspberry | Yellow raspberry | Native raspberry | Atherton raspberry | Rasberries
@@ -50,12 +51,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lime — Lime sorbet | Key lime | Key lime pie | Lime and coconut | Lemon and lime | Persian lime | Tahiti lime | Mexican lime
 - Dark chocolate — Dark choc | Cioccolato fondente | Fondente | Bitter chocolate | 70% chocolate | Chocolate sorbet
 - White chocolate — White choc | Cioccolato bianco | Milkybar
-- Blueberry — Blueberries | Blueberry cheesecake | Mixed berry | Berry | Mixed berries | Forest berries | Frutti di bosco | Wild berry | Triple berry | Berries | Summer berries | Blackberry | Blackcurrant | Cassis | Mulberry | Cranberry | Loganberry | Bramble | Wild blueberry | Highbush blueberry | Lowbush blueberry | Brambles | Currant | Currants | Black mulberry | White mulberry
+- Berry — Blueberry | Blueberries | Blueberry cheesecake | Mixed berry | Mixed berries | Forest berries | Frutti di bosco | Wild berry | Triple berry | Berries | Summer berries | Blackberry | Blackcurrant | Cassis | Mulberry | Cranberry | Loganberry | Bramble | Wild blueberry | Highbush blueberry | Lowbush blueberry | Brambles | Currant | Currants | Black mulberry | White mulberry
 - Watermelon — Melon | Rockmelon | Cantaloupe | Honeydew | Muskmelon | Cantaloup | Spanspek | Honeydew melon
 - Pineapple — Pineapple sorbet | Ananas | Pine lime | Splice
 - Cheesecake — Strawberry cheesecake | New York cheesecake | Baked cheesecake
 - Green tea — Matcha | Macha | Matcha green tea | Hojicha
-- Fudge — Fudge swirl | Hot fudge | Fudge brownie | Brownie | Chocolate brownie | Fudge ripple | Choc ripple | Chocolate ripple
+- Fudge — Fudge swirl | Hot fudge | Fudge ripple
+- Brownie — Chocolate brownie | Fudge brownie
+- Choc ripple — Chocolate ripple
 - Peach — Peaches and cream | Peach melba | Nectarine | Apricot | Pesca | White peach | Yellow peach | Dried apricot | Dried apricots
 - Maple — Maple walnut | Maple syrup | Maple pecan | Maple bacon | Walnut | Pecan | Butter pecan | Pecan pie | Pralines and cream | Praline | Almond | Toasted almond | Burnt almond | Mandorla | Amaretto | Amaretti | Marzipan | Cashew | Nut | Nuts | Brazil nut | Chestnut | Marron glacé | Pine nut | Pinoli | Burnt fig honeycomb and caramelised walnut | Sweet almond | Bitter almond | Marcona almond | Jordan almond | Sugared almond | Roasted almond | Smoked almond | Flaked almond | Badam | Almond nut | Kaju | Salted cashew | Roasted cashew | Cashew nut | Salted cashew nut | Roasted cashew nut | English walnut | Persian walnut | Common walnut | Carpathian walnut | Pickled walnut | Akhrot | Cream nut | Castanha-do-pará | Para nut | Brazil | Castanha-do-pará nut | Candied pecan | Pecan nut | Candied pecan nut | Sweet chestnut | Spanish chestnut | Chinese chestnut | Marron | Roast chestnut | Roasted chestnut | Castaña | Châtaigne | Pine kernel | Pignoli | Pignolia | Piñon | Pinyon | Cedar nut | Chilgoza | Chilgoza pine nut | Neoza
 

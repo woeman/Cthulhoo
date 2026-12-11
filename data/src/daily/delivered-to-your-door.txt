@@ -58,7 +58,13 @@ rules: Anything people commonly have delivered to their home, by post, courier, 
 2 Christmas tree | Real Christmas tree
 2 Ice cream | Gelato | Ice-cream
 2 Fast food | McDonald's | McDelivery | KFC | Hungry Jack's | Burger King | Maccas
-2 Chinese food | Chinese | Indian | Thai | Sushi | Curry | Kebabs | Fish and chips | Noodles
+2 Chinese food | Chinese
+2 Indian | Curry
+2 Thai
+2 Sushi
+2 Kebabs
+2 Fish and chips
+2 Noodles
 2 Seeds | Seed packets | Bulbs
 2 Paint | Tins of paint
 2 Hardware | Tools | Bunnings order

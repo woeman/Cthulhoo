@@ -299,14 +299,17 @@
    "tier": 1
   },
   {
-   "answer": "Coke",
+   "answer": "Cola",
    "aliases": [
+    "Coke",
     "Coca-Cola",
-    "Cola",
-    "Pepsi",
     "Diet Coke",
     "Coke Zero"
    ],
+   "tier": 1
+  },
+  {
+   "answer": "Pepsi",
    "tier": 1
   },
   {
@@ -749,16 +752,38 @@
   },
   {
    "answer": "Irn-Bru",
-   "aliases": [
-    "Inca Kola",
-    "Tizer",
-    "Vimto",
-    "Mountain Dew",
-    "Tab",
-    "Fresca",
-    "Schweppes",
-    "Bundaberg"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Inca Kola",
+   "tier": 3
+  },
+  {
+   "answer": "Tizer",
+   "tier": 3
+  },
+  {
+   "answer": "Vimto",
+   "tier": 3
+  },
+  {
+   "answer": "Mountain Dew",
+   "tier": 3
+  },
+  {
+   "answer": "Tab",
+   "tier": 3
+  },
+  {
+   "answer": "Fresca",
+   "tier": 3
+  },
+  {
+   "answer": "Schweppes",
+   "tier": 3
+  },
+  {
+   "answer": "Bundaberg",
    "tier": 3
   },
   {
@@ -861,24 +886,34 @@
   },
   {
    "answer": "Hot toddy",
+   "tier": 3,
    "aliases": [
-    "Irish coffee",
-    "Grog",
+    "Toddy",
+    "Hot whisky",
+    "Hot whiskey",
+    "Whisky toddy"
+   ]
+  },
+  {
+   "answer": "Irish coffee",
+   "tier": 3,
+   "aliases": [
     "Irish",
     "Whiskey coffee",
     "Whisky coffee",
     "Coffee with whiskey",
     "Coffee with whisky",
     "Jameson coffee",
-    "Gaelic coffee",
-    "Toddy",
-    "Hot whisky",
-    "Hot whiskey",
-    "Whisky toddy",
+    "Gaelic coffee"
+   ]
+  },
+  {
+   "answer": "Grog",
+   "tier": 3,
+   "aliases": [
     "Naval grog",
     "Rum grog"
-   ],
-   "tier": 3
+   ]
   },
   {
    "answer": "Lemon water",

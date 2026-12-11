@@ -81,7 +81,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lotus root
 - Tofu — Steamed tofu
 - Tempeh
-- Kale — Silverbeet | Chard | Leafy greens | Greens
+- Leafy greens — Kale | Silverbeet | Chard | Greens
 - Beetroot — Beets
 - Leeks — Leek
 - Fennel

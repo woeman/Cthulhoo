@@ -6,7 +6,7 @@ Rules: Anything you would see, do or find in an art gallery or art museum, from 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (43 answers)
+## Accepted now (44 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tour guide — Guide | Guided tour | Tour | Tours | Docent | Audio guide | Audio tour | Headphones
 - Gift shop — Shop | Souvenirs | Postcards | Posters | Art books
 
-### Tier 2: common (26)
+### Tier 2: common (27)
 
 - Photographs — Photography | Photos | Photo | Camera | No photos sign | No flash sign
 - Drawings — Drawing | Sketches | Sketch | Charcoal drawings | Pencil drawings
@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rope — Ropes | Barriers | Velvet rope | Do not touch | Do not touch signs | Glass cases | Display cases
 - Exhibitions — Exhibition | Exhibit | Exhibits | Installation | Installations | Collection
 - Modern art — Abstract art | Contemporary art | Pop art | Impressionism | Ancient art
-- Mona Lisa — Starry Night | Sunflowers | The Scream | Blue Poles | Famous paintings
+- Famous paintings — Mona Lisa | Starry Night | Sunflowers | The Scream | Blue Poles
 - Canvas — Canvases | Oil paint | Paint | Brushstrokes | Watercolours | Acrylics
 - Map — Gallery map | Floor plan | Brochure | Catalogue | Program
 - Café — Coffee | Restaurant | Lunch
@@ -44,13 +44,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Students sketching — Sketchbooks | Sketchbook | Easel | Easels
 - Video art — Screens | Projections | Light installation | Sound art
 - Pottery — Ceramics | Vases | Vase | Bowls
-- Tapestries — Tapestry | Textiles | Quilts | Weaving
+- Textiles — Tapestries | Tapestry | Quilts | Weaving
 - Aboriginal art — Dot paintings | Dot painting | Bark paintings | Indigenous art
 - Masks — Jewellery | Gold | Ancient objects | Artefacts | Artifacts
 - Glass art — Stained glass | Mosaics | Mosaic | Murals | Mural
 - Curator — Curators | Conservator | Restorer | Gallery staff | Volunteers
 - Quiet — Silence | Whispering | Echoes | Footsteps
-- Openings — Opening night | Wine | Canapés | Art critics | Critic
+- Openings — Opening night | Wine | Canapés
+- Art critics — Critic
 
 ### Tier 3: known to fans (6)
 
