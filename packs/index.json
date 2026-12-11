@@ -9,8 +9,8 @@
    "asOf": "2026-11-28",
    "group": "Business",
    "file": "finance.json",
-   "prompts": 100,
-   "answers": 19931
+   "prompts": 103,
+   "answers": 20023
   },
   {
    "id": "economics",
@@ -21,8 +21,8 @@
    "asOf": "2026-11-28",
    "group": "Business",
    "file": "economics.json",
-   "prompts": 105,
-   "answers": 12390
+   "prompts": 109,
+   "answers": 12491
   },
   {
    "id": "ethics",

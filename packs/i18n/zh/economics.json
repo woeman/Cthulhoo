@@ -421,6 +421,22 @@
   "economics-monetary-policy-tools": {
    "text": "说出一种货币政策工具。",
    "rules": "中央银行用来调控利率和信贷的任何工具或手段。"
+  },
+  "economics-balance-of-payments": {
+   "text": "说出国际收支中的一个账户或项目。",
+   "rules": "一个国家国际收支表中记录的任何账户、子账户或项目。"
+  },
+  "economics-demand-shifters": {
+   "text": "说出一个使需求曲线移动的因素。",
+   "rules": "除该商品自身价格以外，在任何价格下改变买方需求量的任何因素。"
+  },
+  "economics-supply-shifters": {
+   "text": "说出一个使供给曲线移动的因素。",
+   "rules": "除该商品自身价格以外，在任何价格下改变卖方供给量的任何因素。"
+  },
+  "economics-types-of-inflation": {
+   "text": "说出一种通货膨胀的类型。",
+   "rules": "经济学课程中认可的任何通货膨胀类型、成因、速度或衡量方式。"
   }
  }
 }

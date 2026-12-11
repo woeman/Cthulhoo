@@ -1,0 +1,42 @@
+id: finance-sources-of-business-finance
+text: Name a way a business can raise money.
+flavor: Every venture needs coin to sail. Some borrow it, some sell a share of the ship.
+rules: Any source of finance or funding a business can use, from inside the firm or outside it.
+section: Banking
+---
+1 Bank loan | Bank loans | Loan | Loans | Business loan | Borrowing | Debt
+1 Issuing shares | Shares | Equity | Share capital | Selling shares | Share issue | Equity finance
+1 Retained earnings | Retained profits | Reinvested profits | Profits | Internal funds
+1 Overdraft | Bank overdraft
+2 Venture capital | VC | Venture capitalists
+2 Angel investors | Angel investor | Business angels | Angels
+2 Crowdfunding | Kickstarter | Equity crowdfunding
+2 Owner's savings | Personal savings | Owner's funds | Owner's equity | Bootstrapping
+2 Government grants | Grants | Government grant | Government funding
+2 Credit card | Credit cards | Business credit card
+2 Family and friends | Friends and family | Loans from family
+2 Leasing | Lease | Leases | Equipment leasing
+3 Trade credit | Supplier credit
+3 Bonds | Corporate bonds | Debentures | Issuing bonds
+3 Private equity
+3 Initial public offering | IPO | Going public | Floating | Listing on the stock exchange | Float
+3 Hire purchase
+3 Factoring | Debt factoring | Invoice factoring
+3 Selling assets | Sale of assets | Asset sales
+3 Mortgage | Commercial mortgage
+4 Invoice finance | Invoice discounting | Invoice financing
+4 Peer-to-peer lending | P2P lending | P2P
+4 Preference shares | Preferred shares | Preferred stock
+4 Convertible notes | Convertible bonds | Convertible note
+4 Rights issue | Rights offering
+4 Commercial paper
+4 Microfinance | Microloans | Microloan
+4 Line of credit | Credit line | Revolving credit
+5 Sale and leaseback | Sale-and-leaseback
+5 Mezzanine finance | Mezzanine debt | Mezzanine
+5 Revenue-based financing | Revenue based finance
+5 Asset finance | Equipment finance
+5 Reducing working capital | Working capital management | Chasing debtors
+6 Placement | Private placement | Share placement :: Rather than offer shares to everyone, a company sells a parcel straight to a few big investors. It is quick and quiet, a favourite on the ASX.
+x Revenue | Sales | Turnover :: Money a business earns from customers, not a source of finance it raises.
+x Gambling | Lottery | Bank robbery :: The deep admires the ambition, but no.

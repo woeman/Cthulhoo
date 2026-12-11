@@ -1,0 +1,35 @@
+id: economics-balance-of-payments
+text: Name an account or item in the balance of payments.
+flavor: Every coin that crosses the border is written down. The ones never found go under errors.
+rules: Any account, sub-account or item recorded in a country's balance of payments.
+section: Trade
+---
+1 Current account | Current account balance | Current account deficit | Current account surplus | CAD
+1 Exports | Export | Exports of goods | Goods exports
+1 Imports | Import | Imports of goods | Goods imports
+2 Capital account
+2 Financial account
+2 Balance of trade | Trade balance | Goods and services balance | Net exports | Trade deficit | Trade surplus
+2 Goods | Trade in goods | Merchandise trade | Balance on goods | Goods balance
+2 Services | Trade in services | Balance on services | Services balance
+3 Capital and financial account | Capital & financial account
+3 Primary income | Net primary income | Investment income | Income account | Net income | Net income from abroad | Primary income account
+3 Secondary income | Net secondary income | Current transfers | Transfers | Secondary income account
+3 Foreign direct investment | FDI | Direct investment
+3 Portfolio investment | Portfolio flows
+3 Tourism | Travel | Travel services | International students | Education exports
+3 Interest | Interest payments | Interest on foreign debt
+3 Dividends | Dividend payments | Profits sent overseas | Repatriated profits
+3 Remittances | Workers' remittances | Money sent home
+3 Foreign aid | Aid | Overseas aid | Development assistance
+4 Reserve assets | Official reserves | Foreign exchange reserves | Reserves | Change in reserves
+4 Other investment | Loans | Bank deposits | Trade credit
+4 Net errors and omissions | Errors and omissions | Balancing item | Statistical discrepancy
+4 Freight | Transport services | Shipping
+4 Compensation of employees | Wages earned abroad
+4 Financial derivatives
+5 Capital transfers | Debt forgiveness | Migrants' transfers
+5 Royalties | Licence fees | Charges for the use of intellectual property
+5 Non-produced non-financial assets | Patents and trademarks | Sale of land to embassies
+6 Monetary gold :: Gold held by a central bank as a reserve asset is the one kind of gold that counts as a financial claim. The rest is just shiny metal on the books.
+x GDP | Budget | Budget deficit | Government debt :: These measure a country's output or its government's books, not its dealings with the rest of the world.

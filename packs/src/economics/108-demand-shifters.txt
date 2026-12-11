@@ -1,0 +1,32 @@
+id: economics-demand-shifters
+text: Name something that shifts the demand curve.
+flavor: The curve sways like kelp in a current. Everything moves it except the one thing you keep pulling on.
+rules: Any factor other than the good's own price that changes how much buyers want at every price.
+section: Microeconomics
+---
+1 Income | Change in income | Consumer income | Incomes | Higher income | Lower income
+1 Tastes | Preferences | Tastes and preferences | Consumer preferences | Fashion | Trends
+2 Price of substitutes | Substitutes | Substitute goods | Price of substitute goods
+2 Price of complements | Complements | Complementary goods | Price of complementary goods
+2 Population | Number of buyers | Number of consumers | Population growth | Market size
+2 Expectations | Expected prices | Expectations of future prices | Price expectations | Consumer expectations
+2 Advertising | Marketing | Promotion
+3 Expected income | Expectations of future income | Income expectations
+3 Interest rates | Cost of borrowing
+3 Credit | Availability of credit | Access to credit | Easier credit
+3 Wealth | Household wealth | House prices | Wealth effect
+3 Seasons | Season | Weather | Time of year | Seasonal changes
+3 Consumer confidence | Confidence | Sentiment
+3 Government policy | Regulation | Bans | Laws
+4 Age structure | Demographics | Ageing population | Age distribution
+4 Income distribution | Distribution of income | Inequality
+4 Health scares | Health warnings | Health trends | Food scares
+4 Subsidies to buyers | Consumer subsidies | Rebates | Vouchers
+4 Taxes on income | Income tax | Tax cuts
+4 Exchange rates | Exchange rate | Value of the dollar
+4 Celebrity endorsement | Influencers | Social media
+5 Network effects | Bandwagon effect | Fads
+5 Snob effect | Veblen effect
+6 Expectations of shortages | Panic buying | Hoarding :: In early 2020 the fear of empty shelves shifted demand for toilet paper so far that it emptied them. Expectations alone moved the curve.
+x Price | Its own price | Price of the good | The good's own price | Change in price :: A change in the good's own price moves you along the demand curve. It never shifts it.
+x Supply | Cost of production | Technology :: These shift the supply curve, not the demand curve.
