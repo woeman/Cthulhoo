@@ -1,7 +1,7 @@
 // Music: recorded ambient beds laid under the synthesised sound (engine.ts).
 // Tracks for four places: the surface, the mid-depths, the abyss, and the
 // séance, two or more for each. The mid-depths also have Gemini's The Descent
-// (middepths-c) and The Sunken City (middepths-d), and the abyss has its
+// (middepths-c) and The Sunken City (middepths-d), and the abyss has
 // The Abyss Wakes (abyss-c). A dive plays the bed of the depth it is at and changes
 // bed as it sinks; the séance plays its own. Within a place the tracks take
 // turns, each coming in under the other's tail, and a bed begins somewhere in
