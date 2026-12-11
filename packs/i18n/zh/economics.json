@@ -437,6 +437,38 @@
   "economics-types-of-inflation": {
    "text": "说出一种通货膨胀的类型。",
    "rules": "经济学课程中认可的任何通货膨胀类型、成因、速度或衡量方式。"
+  },
+  "economics-types-of-cost": {
+   "text": "说出一种经济学中的成本类型。",
+   "rules": "从固定成本到沉没成本，任何经济学入门课程会用到的成本类型都可以。"
+  },
+  "economics-fiscal-policy-tools": {
+   "text": "说出一种财政政策工具或概念。",
+   "rules": "政府通过征税、支出或借款来调节经济的任何方式，或财政政策中的任何术语。"
+  },
+  "economics-trade-ideas": {
+   "text": "说出一个国际贸易中的概念或术语。",
+   "rules": "关于国家之间贸易的任何经济学概念、政策、模型或术语。"
+  },
+  "economics-oligopoly-models": {
+   "text": "说出一种寡头垄断中企业的模型或行为。",
+   "rules": "任何有名称的寡头模型，或少数大企业竞争、合作或阻止对手进入的方式。"
+  },
+  "economics-inequality-measures": {
+   "text": "说出一种衡量不平等或贫困的指标。",
+   "rules": "用于衡量不平等、贫困或社会流动性的任何指数、曲线、比率或界线。"
+  },
+  "economics-business-cycle": {
+   "text": "说出商业周期的一个阶段，或描述它的词语。",
+   "rules": "商业周期的任何阶段，或形容经济上升或下滑的常用词语。"
+  },
+  "economics-perfect-competition": {
+   "text": "说出完全竞争的一个假设或特征。",
+   "rules": "完全竞争模型的任何假设或结论，用通俗说法或教科书术语都可以。"
+  },
+  "economics-left-out-of-gdp": {
+   "text": "说出一样没有计入GDP的东西。",
+   "rules": "官方GDP遗漏或难以准确计算的任何东西，从二手交易到无偿劳动。"
   }
  }
 }

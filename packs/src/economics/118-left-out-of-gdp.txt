@@ -1,0 +1,38 @@
+id: economics-left-out-of-gdp
+text: Name something that is left out of GDP.
+flavor: GDP counts what is bought and sold. A great deal of life slips beneath the surface uncounted.
+rules: Anything that official GDP leaves out, or counts badly, from second-hand sales to unpaid work.
+section: Measurement
+---
+1 Second-hand goods | Second-hand sales | Used goods | Used cars | Resale
+1 Unpaid work | Housework | Household work | Home duties | Unpaid domestic work
+1 Volunteering | Volunteer work | Charity work
+1 Black market | Illegal activity | Illegal drugs | Crime
+2 Cash-in-hand work | Cash jobs | Underground economy | Shadow economy | Informal economy
+2 Transfer payments | Welfare payments | Pensions | Unemployment benefits
+2 Leisure | Free time
+2 Pollution | Environmental damage | Depletion of resources
+2 Intermediate goods | Intermediate goods and services | Inputs
+2 Shares | Buying shares | Financial transactions | Stocks
+2 Gifts | Gift-giving
+3 Caring for family | Childcare at home | Unpaid care | Caring
+3 Inequality | Income distribution
+3 Happiness | Wellbeing | Well-being | Quality of life
+3 DIY | Home improvements done yourself
+3 Barter | Bartering | Swaps
+3 Growing your own food | Home-grown food | Vegetable garden
+3 Quality improvements | Better products
+4 Free online services | Free apps | Free software | Open source
+4 Health | Life expectancy
+4 Sustainability | Natural capital
+4 Gambling winnings | Lottery winnings
+4 Inheritances | Inheritance
+4 Capital gains | House price gains
+4 Remittances
+5 Subsistence farming
+4~ Defensive spending | Clean-up spending :: Counted, but counted badly: spending to repair harm, like cleaning up a spill, adds to GDP. The deep lets it through.
+5 Commuting time | Time spent commuting
+6 Breast milk | Breastfeeding | Mothers' milk :: Food made at home, so GDP skips it. ANU economist Julie Smith has valued the world's output of mothers' milk in the trillions of dollars a year.
+x Government spending | Consumption | Investment | Net exports :: Parts that GDP adds up, not things it leaves out.
+x New cars | New houses :: New goods made this year are counted.
+x Imputed rent | Owner-occupied housing :: Counted: GDP adds an estimated rent for homes that their owners live in.

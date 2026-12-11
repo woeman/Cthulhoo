@@ -1,0 +1,50 @@
+id: tennis-tournaments
+text: Name a major tennis tournament or team cup.
+category: sport
+flavor: Grass, clay and hard court. Every year the same pilgrimage, city to city, chasing the same four great prizes.
+rules: Any Grand Slam, tour event or team competition in professional tennis, by its usual name or the city it is played in.
+---
+1 Wimbledon | The Championships | All England Championships
+1 Australian Open | Aus Open | AO
+1 US Open | U.S. Open | Flushing Meadows
+1 French Open | Roland Garros | Roland-Garros
+2 Davis Cup
+2 ATP Finals | ATP World Tour Finals | Year-end championships
+2 Olympic tennis | Olympics | Olympic Games
+3 Indian Wells | Indian Wells Masters
+3 Miami Open | Miami Masters
+3 Monte Carlo Masters | Monte-Carlo Masters | Monte Carlo
+3 Madrid Open | Madrid Masters
+3 Italian Open | Rome Masters | Internazionali d'Italia | Rome
+3 Canadian Open | Canada Masters
+3 Cincinnati Masters | Cincinnati Open | Cincinnati
+3 Shanghai Masters | Shanghai
+3 Paris Masters | Paris-Bercy | Bercy
+3 WTA Finals
+3 Billie Jean King Cup | Fed Cup | Federation Cup
+3 Laver Cup
+3 United Cup
+4 Hopman Cup
+4 Queen's Club Championships | Queen's | Queen's Club
+4 Halle Open | Halle
+4 Brisbane International | Brisbane
+4 Adelaide International | Adelaide
+4 Sydney International | Sydney
+4 Dubai Tennis Championships | Dubai
+4 Barcelona Open | Barcelona | Trofeo Conde de Godó
+4 Rotterdam Open | Rotterdam
+4 Basel | Swiss Indoors
+4 Vienna Open | Vienna
+4 Washington Open | Washington
+4 Wimbledon juniors | Junior Wimbledon | Junior Grand Slam | Junior Australian Open
+5 Qatar Open | Doha
+5 Acapulco | Mexican Open
+5 Hamburg Open | Hamburg
+5 Eastbourne International | Eastbourne
+5 Next Gen ATP Finals | Next Gen Finals
+5 Kooyong Classic | Kooyong
+5 Wightman Cup
+6 Tennis Masters Cup :: The old name of the season-ending ATP Finals from 2000 to 2008, staged in Lisbon, Sydney, Shanghai and Houston.
+x Grand Slam | Masters 1000 | ATP 500 | ATP 250 :: Names for a tier of tournaments, not a tournament itself.
+x Ryder Cup | Solheim Cup :: Golf's team cups, not tennis.
+x The Ashes :: Cricket's prize, not tennis.

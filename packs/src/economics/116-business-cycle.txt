@@ -1,0 +1,40 @@
+id: economics-business-cycle
+text: Name a phase of the business cycle, or a word for one.
+flavor: The economy breathes in and out like the sea. Boom, bust and the long grey water in between.
+rules: Any stage of the business cycle or a common word for a rising or falling economy.
+section: Macroeconomics
+---
+1 Recession
+1 Boom
+1 Expansion | Growth | Economic growth
+1 Depression | Great Depression
+2 Peak
+2 Trough
+2 Contraction
+2 Recovery | Upswing | Upturn
+2 Downturn | Downswing | Slowdown
+2 Bust | Slump | Crash
+3 Stagflation
+3 Technical recession | Two quarters of negative growth
+3 Double-dip recession | Double dip | W-shaped recession
+3 Soft landing
+3 Hard landing
+3 Overheating | Overheated economy
+3 Stagnation
+3 Turning point
+4 V-shaped recovery | V-shaped
+4 U-shaped recovery | U-shaped
+4 L-shaped recovery | L-shaped
+4 K-shaped recovery | K-shaped
+4 Jobless recovery
+4 Growth recession
+4 Bubble | Asset bubble
+4 Output gap | Positive output gap | Negative output gap
+4 Secular stagnation
+5 Rolling recession
+5 Balance sheet recession
+5 Reflation
+5 Kondratiev wave | Kondratieff wave | Long wave | Kitchin cycle | Juglar cycle
+6 Recession we had to have | The recession we had to have :: Paul Keating's phrase for Australia's 1990 slump, the last full recession the country had for almost three decades.
+x Inflation | Deflation | Interest rates :: Things that move with the cycle, but not phases of it.
+x Unemployment :: Rises in a downturn, but is not a phase itself.

@@ -1,0 +1,42 @@
+id: economics-fiscal-policy-tools
+text: Name a tool or idea of fiscal policy.
+flavor: The treasury opens the tap or closes it, and the whole economy feels the tide change.
+rules: Any way a government taxes, spends or borrows to steer the economy, or a named idea from fiscal policy.
+section: Government
+---
+1 Government spending | Public spending | Government expenditure | Spending
+1 Taxation | Taxes | Tax | Tax cuts | Tax rises | Tax increases
+1 Budget | Federal budget | Government budget
+2 Transfer payments | Welfare payments | Welfare | Pensions | Unemployment benefits | Dole | JobSeeker
+2 Subsidies | Subsidy
+2 Budget deficit | Deficit | Deficit spending
+2 Budget surplus | Surplus
+2 Infrastructure spending | Public works | Public investment | Capital spending
+2 Stimulus package | Stimulus | Fiscal stimulus | Cash handouts
+2 Government borrowing | Borrowing | Government bonds | Public debt | National debt
+3 Automatic stabilisers | Automatic stabilizers
+3 Discretionary fiscal policy | Discretionary policy
+3 Expansionary fiscal policy | Expansionary policy
+3 Contractionary fiscal policy | Contractionary policy | Austerity
+3 Balanced budget
+3 Progressive tax | Progressive taxation
+3 Regressive tax | Regressive taxation
+3 Tax credits | Tax credit | Tax offsets | Tax offset | Tax rebate
+3 Fiscal multiplier | Multiplier | Multiplier effect | Spending multiplier | Tax multiplier
+3 Crowding out
+4 Proportional tax | Flat tax
+4 Countercyclical fiscal policy | Countercyclical policy
+4 Procyclical fiscal policy | Procyclical policy
+4 Balanced budget multiplier
+4 Fiscal drag | Bracket creep
+4 Tax expenditure | Tax concessions | Tax breaks
+4 Fiscal rule | Fiscal rules | Debt ceiling | Debt limit
+4 Structural deficit
+4 Cyclical deficit
+5 Ricardian equivalence
+5 Helicopter money
+5 Fiscal consolidation
+5 Pump priming
+5 Fiscal space
+6 Sequestration | Sequester :: Automatic cuts across the board when deficit targets are missed. The 2013 US sequester took about $85 billion out of federal spending.
+x Interest rates | Cash rate | Money supply | Quantitative easing :: Tools of monetary policy, run by the central bank rather than the treasury.
