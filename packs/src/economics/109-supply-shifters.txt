@@ -1,0 +1,30 @@
+id: economics-supply-shifters
+text: Name something that shifts the supply curve.
+flavor: Sellers bring more to the shore, or less, for reasons that have nothing to do with the price on the sign.
+rules: Any factor other than the good's own price that changes how much sellers offer at every price.
+section: Microeconomics
+---
+1 Cost of production | Production costs | Input prices | Costs | Price of inputs | Input costs | Costs of production
+1 Technology | Technological change | New technology | Better technology | Automation
+2 Wages | Labour costs | Minimum wage | Wage rises
+2 Raw materials | Price of raw materials | Raw material costs | Commodity prices
+2 Number of sellers | Number of firms | Number of producers | New firms | Firms entering
+2 Taxes | Indirect taxes | Tax on production | Excise | GST
+2 Subsidies | Subsidy | Producer subsidies | Government subsidies
+2 Weather | Natural disasters | Drought | Floods | Climate | Bushfires
+3 Expectations | Expected prices | Expectations of future prices | Producer expectations
+3 Government regulation | Regulation | Regulations | Red tape | Rules
+3 Energy prices | Fuel prices | Oil prices | Electricity prices
+3 Productivity | Labour productivity | Efficiency
+3 Price of related goods | Substitutes in production | Price of other goods | Alternative products
+4 Joint products | Complements in production | By-products
+4 Disease | Pests | Crop disease | Pandemic
+4 Strikes | Industrial action
+4 Tariffs on inputs | Import costs | Exchange rate | Exchange rates
+4 Interest rates | Cost of borrowing | Cost of capital
+4 Supply chain disruptions | Supply chain | Shipping delays
+4 Quotas | Production limits | Licences
+5 War | Conflict | Sanctions
+6 Fish stocks | Overfishing | Collapse of fish stocks :: When the North Sea herring collapsed in the 1970s, no price could bring them back to the nets. Nature had shifted supply all on its own.
+x Price | Its own price | Price of the good | The good's own price | Change in price :: A change in the good's own price moves you along the supply curve. It never shifts it.
+x Income | Tastes | Preferences | Price of substitutes :: These shift the demand curve, not the supply curve.

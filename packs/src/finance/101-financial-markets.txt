@@ -1,0 +1,36 @@
+id: finance-financial-markets
+text: Name a type of financial market.
+flavor: Under the trading floor there is another floor, and under that, another. The deep is the last market of all.
+rules: Any kind of market where money, securities, currencies, commodities or contracts on them are traded.
+section: Markets
+---
+1 Stock market | Share market | Equity market | Stock exchange | Equities | Sharemarket
+1 Bond market | Debt market | Fixed income market | Fixed income
+1 Foreign exchange market | Forex | FX market | Forex market | Currency market | FX
+2 Money market | Money markets
+2 Derivatives market | Derivatives
+2 Commodity market | Commodities market | Commodities
+2 Capital market | Capital markets
+2 Cryptocurrency market | Crypto market | Crypto
+3 Primary market | New issues market | IPO market
+3 Secondary market
+3 Futures market | Futures
+3 Options market | Options
+3 Over-the-counter market | OTC market | Over the counter | OTC
+3 Interbank market
+3 Mortgage market | Home loan market
+4 Credit market | Loan market
+4 Spot market | Cash market
+4 Swaps market | Swap market
+4 Repo market | Repurchase market
+4 Insurance market
+4 Private equity market | Private markets
+4 Treasury market | Government bond market
+5 Eurodollar market | Eurocurrency market
+5 Dark pool | Dark pools
+5 Commercial paper market
+5 Securitisation market | Asset-backed securities market | ABS market | Securitization market
+5 Carbon market | Emissions trading market | Carbon credits
+6 Catastrophe bond market | Cat bond market | Cat bonds :: Insurers sell bonds that pay well unless a hurricane or earthquake strikes, and then investors lose their money. Investors are betting against the storm.
+x Real estate market | Property market | Housing market :: Markets for physical property, not financial ones. A mortgage on the house is the financial part.
+x Supermarket | Black market | Labour market :: Markets, yes, but not for money or securities.

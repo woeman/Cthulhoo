@@ -1,0 +1,38 @@
+id: finance-types-of-financial-crisis
+text: Name a type of financial crisis.
+flavor: Panics come in a few shapes, and they all end the same way, with people running for the door at once.
+rules: Any general kind of financial or economic crisis, not a named event like the 2008 crash.
+section: Markets
+---
+1 Banking crisis | Bank crisis | Bank failure | Bank collapse
+1 Stock market crash | Market crash | Crash | Share market crash
+1 Recession
+2 Bank run | Run on the bank | Bank runs
+2 Currency crisis | Currency collapse | Devaluation crisis
+2 Debt crisis
+2 Sovereign debt crisis | Government debt crisis | Sovereign default | Default
+2 Speculative bubble | Bubble | Asset bubble | Bubble bursting
+2 Housing crash | Housing bubble | Property crash | Real estate crash
+2 Depression | Economic depression
+2 Hyperinflation
+3 Liquidity crisis | Liquidity crunch
+3 Credit crunch | Credit crisis
+3 Balance of payments crisis
+3 Stagflation
+3 Inflation crisis | Inflation shock
+3 Deflationary spiral | Deflation | Deflation spiral
+3 Flash crash
+4 Twin crisis
+4 Solvency crisis | Insolvency crisis
+4 Contagion | Financial contagion
+4 Capital flight
+4 Fire sale | Fire sales
+4 Margin call | Margin calls
+4 Pension crisis
+5 Sudden stop
+5 Debt deflation
+5 Short squeeze
+5 Systemic crisis
+6 Minsky moment :: The point where years of easy borrowing turn and everyone must sell to repay debts at once. Named after the economist Hyman Minsky.
+x Global financial crisis | GFC | Great Depression | Wall Street Crash | Black Monday :: Named events, not types. The deep wants the kind of crisis, not a famous one.
+x Natural disaster | Pandemic | War :: These can start a financial crisis, but they are not one.

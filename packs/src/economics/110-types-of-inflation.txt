@@ -1,0 +1,35 @@
+id: economics-types-of-inflation
+text: Name a type of inflation.
+flavor: Money loses its weight slowly, then all at once. The deep has seen paper currencies sink without a ripple.
+rules: Any named type, cause, speed or measure of inflation that an economics course would recognise.
+section: Macroeconomics
+---
+1 Demand-pull inflation | Demand pull | Demand-pull | Demand inflation
+1 Cost-push inflation | Cost push | Cost-push | Supply-side inflation | Supply shock inflation
+1 Hyperinflation | Hyper inflation
+2 Stagflation
+2 Wage-price spiral | Built-in inflation | Wage inflation | Wage push inflation | Wage-push inflation
+2 Imported inflation | Import inflation
+2 Monetary inflation | Money supply inflation | Printing money
+2 Headline inflation | CPI inflation | Consumer price inflation
+3 Core inflation | Underlying inflation | Trimmed mean | Weighted median
+3 Creeping inflation | Mild inflation
+3 Galloping inflation | Runaway inflation
+3 Asset price inflation | Asset inflation | House price inflation
+3 Food inflation | Food price inflation
+3 Shrinkflation
+4 Walking inflation | Trotting inflation
+4 Greedflation | Profit-push inflation | Profit inflation | Sellers' inflation
+4 Structural inflation
+4 Expected inflation | Anticipated inflation | Inflation expectations
+4 Unexpected inflation | Unanticipated inflation
+4 Energy inflation | Fuel inflation
+4 Producer price inflation | PPI inflation
+5 Skimpflation
+5 Reflation
+5 Sectoral inflation | Bottleneck inflation
+5 Open inflation
+6 Repressed inflation | Suppressed inflation :: Inflation hidden by price controls. The prices on the shelf stay put, and the shelves go empty instead, as Soviet shoppers learned in the queues.
+3~ Disinflation :: Prices still rising, only more slowly. A slowing of inflation rather than a type of it, but the deep lets it through.
+x Deflation | Falling prices :: The opposite of inflation, prices falling across the economy.
+x Recession | Unemployment :: A shrinking economy and people without work, not rising prices.

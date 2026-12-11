@@ -421,6 +421,22 @@
   "economics-monetary-policy-tools": {
    "text": "金融政策の手段を一つ挙げてください。",
    "rules": "中央銀行が金利や貸し出しを動かすために使う手段なら何でも。"
+  },
+  "economics-balance-of-payments": {
+   "text": "国際収支の項目を一つ挙げてください。",
+   "rules": "国の国際収支に記録される収支、内訳、項目なら何でも。"
+  },
+  "economics-demand-shifters": {
+   "text": "需要曲線をシフトさせる要因を一つ挙げてください。",
+   "rules": "その財自体の価格以外で、どの価格でも買い手の需要量を変える要因なら何でも。"
+  },
+  "economics-supply-shifters": {
+   "text": "供給曲線をシフトさせる要因を一つ挙げてください。",
+   "rules": "その財自体の価格以外で、どの価格でも売り手の供給量を変える要因なら何でも。"
+  },
+  "economics-types-of-inflation": {
+   "text": "インフレの種類を一つ挙げてください。",
+   "rules": "経済学の授業で扱うインフレの種類、原因、速さ、指標なら何でも。"
   }
  }
 }

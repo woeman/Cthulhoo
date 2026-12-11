@@ -401,6 +401,18 @@
   "finance-pharma-companies": {
    "text": "说出一家制药、疫苗或医疗公司。",
    "rules": "任何过去或现在生产药品、疫苗、医疗器械或健康产品的真实公司。"
+  },
+  "finance-financial-markets": {
+   "text": "说出一种金融市场。",
+   "rules": "交易货币、证券、外汇、大宗商品或相关合约的任何市场。"
+  },
+  "finance-sources-of-business-finance": {
+   "text": "说出一种企业筹集资金的方式。",
+   "rules": "企业可以使用的任何资金来源，无论来自企业内部还是外部。"
+  },
+  "finance-types-of-financial-crisis": {
+   "text": "说出一种金融危机的类型。",
+   "rules": "任何一般类型的金融或经济危机，不包括2008年金融危机这类具体事件。"
   }
  }
 }
