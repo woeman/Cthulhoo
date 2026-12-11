@@ -53,7 +53,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jury verdict — Jury | Verdict | Guilty or not guilty
 - Speaker of the House — Speaker | Speaker of Parliament
 - Party leader — Leader of the Opposition | Leadership spill | Spill | Party room vote
-- Senate — Senators | Congress | House of Representatives | Parliament | MPs
+- Parliament — Senate | Senators | Congress | House of Representatives | MPs
 - Hall of Fame — Rock and Roll Hall of Fame | Baseball Hall of Fame | Hall of Fame inductees
 - Group decisions — Family movie night | Where to eat | Pizza toppings | What to watch | Class pet name
 - Team captain — Captain | Vice-captain | Club captain

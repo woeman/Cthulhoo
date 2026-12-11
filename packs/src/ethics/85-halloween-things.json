@@ -405,21 +405,34 @@
   },
   {
    "answer": "Banshee",
-   "aliases": [
-    "Wraith",
-    "Poltergeist",
-    "Will-o'-the-wisp"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Wraith",
+   "tier": 3
+  },
+  {
+   "answer": "Poltergeist",
+   "tier": 3
+  },
+  {
+   "answer": "Will-o'-the-wisp",
    "tier": 3
   },
   {
    "answer": "Ouija board",
    "aliases": [
     "Ouija",
-    "Séance",
-    "Tarot cards",
-    "Crystal ball"
+    "Seance"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Tarot cards",
+   "tier": 3
+  },
+  {
+   "answer": "Crystal ball",
    "tier": 3
   },
   {

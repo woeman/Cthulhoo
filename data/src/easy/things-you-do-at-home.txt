@@ -24,7 +24,7 @@ rules: Any everyday activity people do at home, from chores and meals to hobbies
 2 Set the table | Clear the table | Lay the table
 2 Get dressed | Change clothes | Put on pyjamas | Get changed
 2 Brush hair | Do my hair | Wash hair | Dry my hair
-2 Talk | Chat | Talk to family | Family time | Hang out | Spend time with family
+2 Talk | Chat | Talk to family | Family time | Hang out | Spend time with family | Talking
 2 Phone | Use my phone | Text | Texting | Call friends | FaceTime | Video call | Scroll | Social media | TikTok | YouTube
 2 Music | Listen to music | Play music | Sing | Singing | Dance | Dancing
 2 Draw | Drawing | Paint | Painting | Colouring in | Colouring | Art | Craft | Crafts
@@ -37,7 +37,7 @@ rules: Any everyday activity people do at home, from chores and meals to hobbies
 2 Make a snack | Snack | Snacking | Make a sandwich | Make toast | Make a cuppa | Make tea | Make coffee
 2 Have friends over | Sleepover | Sleepovers | Visitors | Have guests | Party | Parties | Birthday party
 2 Wash the car | Clean the car
-2 Shopping online | Online shopping | Order food | Order takeaway | Uber Eats | Get takeaway
+2 Shopping online | Online shopping | Order food | Order takeaway | Uber Eats | Get takeaway | Shop online
 2 Pay bills | Bills | Budget | Paperwork
 2 Fix things | Repairs | DIY | Fix the tap | Change a light bulb | Odd jobs
 2 Write | Writing | Diary | Journal | Write a story
@@ -66,7 +66,8 @@ rules: Any everyday activity people do at home, from chores and meals to hobbies
 3 Home school | Homeschool | Online school | Remote learning
 3 Play with slime | Make slime
 3 Watch the footy | Watch sport | Watch the cricket
-3 Grow vegies | Grow vegetables | Veggie patch | Compost
+3 Grow vegies | Grow vegetables | Veggie patch
+3 Compost
 6 Ikebana :: The Japanese art of arranging flowers; it began in Buddhist temples more than 500 years ago, and a quiet arrangement at home is still a calm daily habit for many.
 x Home | House :: That is the place. What do you do there?
 x Go to school | Go to work | Go shopping | Swim at the beach | Go to the park :: That happens away from home.

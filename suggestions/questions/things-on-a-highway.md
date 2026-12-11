@@ -6,7 +6,7 @@ Rules: Anything commonly seen on, over or beside a major road, from road marking
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (66 answers)
+## Accepted now (68 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -43,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Street lights — Lights | Light poles | Lamp posts | Lamp poles
 - Cat's eyes — Reflectors | Road reflectors | Raised pavement markers | Guide posts | White posts
 - Rumble strips — Rumble strip | Audio tactile line | Wake-up line | Vibraline
-- Roundabout — Roundabouts | Intersection | Intersections | Traffic lights | Interchange | Cloverleaf | Junction
+- Intersection — Roundabout | Roundabouts | Intersections | Traffic lights | Interchange | Cloverleaf | Junction
 - Tunnels — Tunnel | Motorway tunnel
 - Fences — Fence | Noise walls | Noise barriers | Sound walls | Wildlife fences | Animal fences
 - Emergency phones — Emergency phone | SOS phone | Help phone | Roadside phone
@@ -62,7 +62,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Overtaking lane — Overtaking lanes | Passing lane | Climbing lane | Truck lane | Keep left unless overtaking
 - Transit lane — T2 lane | T3 lane | Bus lane | Carpool lane | HOV lane | Bus only lane
 
-### Tier 3: known to fans (19)
+### Tier 3: known to fans (21)
 
 - Weigh station — Weighbridge | Heavy vehicle checking station | Truck inspection station
 - Runaway truck ramp — Arrester bed | Safety ramp | Escape ramp
@@ -73,7 +73,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Speed humps — Chicane | Chicanes | Slow points
 - Truckies — Truck drivers | CB radios | Truckie
 - Dust — Smoke | Bushfire | Fog | Mist | Rain | Sun glare | Heat haze | Mirage
-- Wind turbines — Wind farms | Power lines | Transmission towers | Pylons | Silos | Grain silos
+- Wind turbines — Wind farms | Powerlines
+- Transmission towers — Pylons
+- Silos — Grain silos
 - Picnic tables — BBQs | Public toilets | Toilets | Dump point | Water tap
 - Hazard markers — Chevron signs | Chevrons | Curve signs | Corner signs | Winding road sign
 - Give way sign — Stop sign | Merge sign | Merge lane | Zip merge | Lane ends sign

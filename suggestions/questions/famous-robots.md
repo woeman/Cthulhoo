@@ -6,7 +6,7 @@ Rules: Any named robot, android, cyborg or AI with a body, from film, TV, books,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (341 answers)
+## Accepted now (343 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bender — Bender Rodriguez | Bender Bending Rodriguez
 - Robocop — Alex Murphy | Murphy
 
-### Tier 2: common (66)
+### Tier 2: common (68)
 
 - Data — Lieutenant Commander Data | Commander Data
 - Bumblebee
@@ -42,7 +42,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ava — Ex Machina
 - Maria — False Maria | Maschinenmensch | Machine Man | Metropolis robot | Metropolis
 - Gort — Klaatu barada nikto
-- David — David 8 | Walter | AI Artificial Intelligence | A.I. Artificial Intelligence
+- David — David 8
+- Walter
+- AI Artificial Intelligence — A.I. Artificial Intelligence
 - Ash — Ash from Alien | Ash Alien
 - Bishop — Bishop from Aliens | Bishop Aliens
 - Roy Batty — Batty | Replicant | Replicants | Blade Runner

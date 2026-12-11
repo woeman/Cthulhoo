@@ -6,7 +6,7 @@ Rules: Any person, job, piece of gear or thing you would see where a film or TV 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (65 answers)
+## Accepted now (71 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Costumes — Costume | Costume designer | Wardrobe | Costume department
 - Green screen — Blue screen | Chroma key
 
-### Tier 2: common (45)
+### Tier 2: common (51)
 
 - Camera operator — Cameraman | Camerawoman | Cinematographer | Director of photography | DOP | DP
 - Producer — Producers | Executive producer
@@ -43,7 +43,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Steadicam — Gimbal | Handheld rig
 - Reflector — Bounce board | Diffuser | Silks | Flags
 - Cables — Wires | Power cords | Extension leads | Generator | Generators
-- Headphones — Headsets | Walkie-talkie | Walkies | Radio
+- Headphones — Headsets | Walkie talkie
+- Walkies — Radio
 - Hair stylist — Hairdresser | Hair and makeup | Wigs | Wig
 - Fake snow — Rain machine | Wind machine | Smoke machine | Fog machine | Dry ice
 - Special effects — SFX | Visual effects | VFX | CGI | Pyrotechnics | Explosions
@@ -63,10 +64,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Security — Security guard | Fans | Paparazzi | Photographers
 - Studio — Sound stage | Backlot | Lot
 - Location — On location | Location scout | Location manager
-- Stunt mat — Crash mat | Airbag | Safety harness | Harness | Wires for flying
+- Stunt mat — Crash mat
+- Airbag
+- Harness — Safety harness | Wires for flying
 - Animatronics — Puppets | Puppeteer | Animatronic
-- Prosthetics — Masks | Mask | Fake nose | Latex
-- Sandbags — Sandbag | C-stand | C stands | Apple box | Apple boxes
+- Prosthetics — Fake nose | Latex
+- Masks — Mask
+- Sandbags — Sandbag
+- C-stand — C stands
+- Apple box — Apple boxes
 - Film reel — Reel | Memory cards | Hard drives | Film stock
 - Editor — Film editor | Editing
 - Folding chairs — Chairs

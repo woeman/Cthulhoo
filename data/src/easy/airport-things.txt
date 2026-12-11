@@ -22,7 +22,9 @@ rules: Any person, place, machine or thing you would find at an airport, by its 
 2 Cafe | Cafes | Coffee | Coffee shop | Food court | Restaurant | Restaurants | McDonald's | Hungry Jack's | Bar | Vending machine | Snacks
 2 Toilets | Toilet | Bathroom | Restroom | Loos | Baby change room | Showers
 2 Trolley | Trolleys | Luggage trolley | Baggage trolley | Cart | Carts
-2 Escalator | Escalators | Travelator | Moving walkway | Travelators | Lift | Lifts | Elevator
+2 Escalator | Escalators
+2 Travelator | Moving walkway | Travelators
+2 Lift | Lifts | Elevator
 2 Customs | Customs officer | Border force | Immigration | Border control | SmartGate | Passport scanner | Visa
 2 Sniffer dog | Sniffer dogs | Beagle | Detector dog | Drug dog | Police dog | Police | Federal police | Police officer
 2 Helicopter | Helicopters | Cargo plane | Private jet | Small plane | Light aircraft | Seaplane | Glider | A380 | Airbus | Boeing | 747 | Dreamliner
@@ -30,10 +32,18 @@ rules: Any person, place, machine or thing you would find at an airport, by its 
 2 Fuel truck | Fuel tanker | Baggage train | Tug | Tow tractor | Pushback tug | Catering truck | Fire truck | Airport fire engine | Bus | Shuttle bus | Shuttle
 2 Ground crew | Baggage handler | Baggage handlers | Marshaller | Marshal | Ramp worker | Engineer | Engineers | Mechanic | Cleaners | Cleaner
 2 Hangar | Hangars | Hanger | Workshop | Maintenance hangar
-2 Windsock | Wind sock | Runway lights | Landing lights | Radar | Beacon | Taxiway | Apron | Helipad
+2 Windsock | Wind sock
+2 Runway lights | Landing lights | Beacon
+2 Radar
+2 Taxiway
+2 Apron
+2 Helipad
 2 Taxi | Taxis | Taxi rank | Uber | Car park | Parking | Long-term parking | Drop-off zone | Kiss and drop | Pick-up zone | Airport train | Skybus | Bus stop | Hire car | Rental car | Car hire
 2 Families | People | Travellers | Travelers | Tourists | Business people | Backpackers | Crowds | Queue | Queues | Line | Lines
-2 Hugs | Hugging | Crying | Goodbyes | Hellos | Welcome sign | Name sign | Balloons | Flowers | Reunion
+2 Hugs | Hugging | Crying | Goodbyes | Hellos | Reunion
+2 Welcome sign | Name sign
+2 Balloons
+2 Flowers
 2 Neck pillow | Travel pillow | Headphones | Earphones | Eye mask | Book | Magazine | Phone | Phone charger | Charging station | Laptop | Tablet | iPad
 2 Passport photo | Visa papers | Arrival card | Incoming passenger card | Customs form | Tag | Luggage tag | Bag tag | Name tag | Sticker
 2 Scales | Luggage scales | Weighing scales | Overweight bag | Excess baggage | Liquids bag | Clear bag | Tray | Trays | Plastic tray | Boarding call | Announcement | Announcements | Loudspeaker

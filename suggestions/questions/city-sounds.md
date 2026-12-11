@@ -6,7 +6,7 @@ Rules: Any noise or sound commonly heard in a city, named by its source or by th
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (73 answers)
+## Accepted now (82 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Music — Street music | Busker | Buskers | Busking | Street performer | Guitar | Live music
 - Trains — Train | Train horn | Train tracks | Rattling train | Subway | Metro | Underground train
 
-### Tier 2: common (38)
+### Tier 2: common (47)
 
 - Motorbikes — Motorbike | Motorcycles | Motorcycle | Revving | Revving engines | Engine revving
 - Trams — Tram | Tram bell | Tram bells | Light rail | Streetcar | Tram dinging
@@ -40,7 +40,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bells — Church bells | Clock tower | Chimes | Bell ringing | Ringing bells
 - Wind — Wind whistling | Gusts | Wind tunnel
 - Rain — Rain on the footpath | Thunder | Storm | Rain on roofs
-- Leaf blower — Leaf blowers | Lawn mower | Hedge trimmer | Whipper snipper | Mowing
+- Leaf blower — Leaf blowers | Lawnmower
+- Mowing
+- Hedge trimmer
+- Whipper snipper
 - Air conditioners — Air conditioning | Air con | Humming | Hum | Fans | Vents | Exhaust fans
 - Coffee machines — Coffee machine | Espresso machine | Milk frother | Cafe noise | Cafes | Clinking cups | Cutlery | Dishes
 - Street sweeper — Street sweepers | Road sweeper | Sweeping
@@ -52,7 +55,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fireworks — Firework | Crackers
 - Protest — Protesters | Chanting | Marching | Parade | Marching band | Drums | Drumming
 - Sports crowd — Stadium | Cheering | Cheers | Applause | Clapping | Crowd roar
-- Hammering — Hammer | Banging | Nail gun | Power tools | Saws | Saw | Angle grinder | Grinder
+- Hammering — Hammer | Banging
+- Power tools — Nail gun | Saws | Saw | Angle grinder | Grinder
 - Crane — Cranes | Beeping crane | Machinery | Excavator | Bulldozer | Diggers
 - Taxis — Taxi | Taxi horn | Rideshare
 - Ferry horn — Ferry | Ferries | Ship horn | Boat horn | Foghorn | Ships
@@ -60,7 +64,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - EFTPOS beeps — Checkout beeps | Scanners | Barcode scanners | Cash register | Till | Tills
 - Ice cream van — Mr Whippy | Ice cream truck
 - Water — Fountain | Fountains | Running water | Drains | Gurgling drains
-- Coughing — Sneezing | Sniffing | Whistling | Humming a tune | Singing
+- Coughing
+- Sneezing
+- Sniffing
+- Whistling
+- Humming a tune
+- Singing
 - Restaurant noise — Clatter | Clattering | Plates
 
 ### Tier 3: known to fans (25)

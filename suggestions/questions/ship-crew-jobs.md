@@ -6,7 +6,7 @@ Rules: Any job, rank or role held by crew on a ship, past or present, naval, mer
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (84 answers)
+## Accepted now (87 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cook — Ship's cook | Galley cook | Chef | Cookie
 - Engineer — Ship's engineer | Marine engineer | Engineer officer
 
-### Tier 2: common (30)
+### Tier 2: common (31)
 
 - Bosun — Boatswain | Bosn | Bosun's mate | Boatswain's mate
 - Helmsman — Helmswoman | Steersman | Helmsperson | Coxswain | Cox
@@ -35,7 +35,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Commander — Lieutenant commander
 - Lieutenant — Leftenant | Lootenant | Lieutenent | Sub-lieutenant
 - Midshipman — Middy | Midshipmen
-- Able seaman — AB | Able-bodied seaman | Ordinary seaman | OS | Rating
+- Able seaman — AB | Able-bodied seaman | Rating
+- Ordinary seaman — OS
 - Cabin boy — Ship's boy | Cabin girl
 - Ship's doctor — Surgeon | Doctor | Medic | Ship's surgeon | Ship's nurse
 - Radio operator — Radioman | Sparks | Wireless operator | Radio officer
@@ -53,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Officer of the watch — Watch officer | Officer on watch | OOW
 - Galley hand — Kitchen hand | Mess hand | Messman
 
-### Tier 3: known to fans (43)
+### Tier 3: known to fans (45)
 
 - Cabin crew manager — Hotel director | Hotel manager
 - Bartender — Barman | Bar staff | Bartendor
@@ -73,7 +74,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sonar operator — Sonar technician | Sonarman
 - Radar operator — Radar plotter
 - Executive officer — XO | Second in command | Exec
-- Chief petty officer — Petty officer | CPO | PO | Warrant officer
+- Chief petty officer — CPO
+- Petty officer — PO
+- Warrant officer
 - Ensign
 - Leading seaman — Leading hand
 - Second engineer — Third engineer | Fourth engineer | Junior engineer

@@ -6,7 +6,7 @@ Rules: Any machine, device or gadget that commonly beeps, from around the home, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (111 answers)
+## Accepted now (112 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dishwasher
 - Heart monitor — Heart rate monitor | Hospital monitor | ECG | ECG machine | Cardiac monitor | Patient monitor
 
-### Tier 2: common (84)
+### Tier 2: common (85)
 
 - Car alarm — Car alarms
 - Pedestrian crossing — Crossing button | Traffic lights | Crossing | Walk signal
@@ -38,7 +38,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Printer — Printers
 - Photocopier — Copier
 - Fax machine — Fax
-- ATM — Cash machine | Automatic teller | EFTPOS | Eftpos machine | Card reader | Tap and go | Card machine
+- ATM — Cash machine | Automatic teller
+- EFTPOS — Eftpos machine | Card reader | Tap and go | Card machine
 - Metal detector — Metal detectors | Airport scanner | Security scanner | Wand
 - Opal card reader — Myki reader | Go card reader | Train card reader | Ticket reader | Bus card reader | Turnstile | Ticket gate
 - Car keys — Key fob | Car remote | Car lock | Remote locking

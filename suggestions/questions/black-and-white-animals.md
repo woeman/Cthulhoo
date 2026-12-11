@@ -6,7 +6,7 @@ Rules: Any animal, or well-known breed, whose colouring is mainly black and whit
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (131 answers)
+## Accepted now (134 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Badger — Badgers | European badger
 - Puffin — Puffins | Atlantic puffin
 
-### Tier 2: common (54)
+### Tier 2: common (57)
 
 - Border collie — Collie | Border collies | Boarder collie
 - Peewee — Magpie-lark | Mudlark | Peewit
@@ -43,7 +43,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Zebra finch
 - Pied flycatcher
 - Black-and-white warbler
-- Commerson's dolphin — Dall's porpoise | Hector's dolphin | Dusky dolphin
+- Commerson's dolphin
+- Dall's porpoise
+- Hector's dolphin
+- Dusky dolphin
 - Sea krait — Banded sea krait | Banded krait
 - California kingsnake — Kingsnake
 - Albatross — Laysan albatross | Black-browed albatross

@@ -6,7 +6,7 @@ Rules: Anything people commonly hand in, hand over or submit at school, work, a 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (78 answers)
+## Accepted now (79 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Answer sheet — Answer booklet | Workbook | Exercise book | Exercise books | Workbooks
 - Notice of absence — Leave form | Leave application | Leave request
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (31)
 
 - Police report — Statement | Witness statement | Incident report | Accident report
 - Claim form — Insurance claim | Warranty claim | Medicare claim
@@ -90,7 +90,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Treasure hunt map — Scavenger hunt list | Checklist
 - Reference — References | Referee report
 - Wedding RSVP — RSVP | RSVPs
-- Visa — Visa application | Arrival card | Incoming passenger card | Customs form | Declaration
+- Visa — Visa application
+- Arrival card — Incoming passenger card | Customs form | Declaration
 - Electoral enrolment — Enrolment form | Enrollment form
 
 ### Tier 4: obscure (3)

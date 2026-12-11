@@ -6,7 +6,7 @@ Rules: Anything people commonly fill in an application for, such as jobs, docume
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (87 answers)
+## Accepted now (90 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scholarship — Scholarships | Bursary | Bursaries | Scolarship
 - Licence — License | Driver's licence | Learner's permit | L plates | P plates
 
-### Tier 2: common (34)
+### Tier 2: common (37)
 
 - Rental — Rental property | Rental application | House to rent | Flat | Apartment | Lease | Tenancy
 - Grant — Grants | Government grant | Research grant | Arts grant | Community grant
@@ -37,7 +37,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Membership — Club membership | Club | Society
 - Bank account — Account | Savings account
 - Tax refund — Tax return
-- Medicare card — Medicare | Health care card | Concession card | Seniors card | Student card
+- Medicare card — Medicare
+- Health care card — Concession card
+- Seniors card
+- Student card
 - Birth certificate — Marriage certificate | Certificate | Certificates
 - Development approval — DA | Planning permission | Building approval | Council approval
 - Liquor licence — Business licence | Business permit | Trading licence | Food licence

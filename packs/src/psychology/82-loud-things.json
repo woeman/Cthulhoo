@@ -202,8 +202,9 @@
    "tier": 2
   },
   {
-   "answer": "Jackhammer",
+   "answer": "Construction",
    "aliases": [
+    "Jackhammer",
     "Drill",
     "Power drill",
     "Hammer",
@@ -211,7 +212,6 @@
     "Angle grinder",
     "Grinder",
     "Building site",
-    "Construction",
     "Roadworks",
     "Bulldozer",
     "Excavator",
@@ -478,15 +478,33 @@
   {
    "answer": "Burp",
    "aliases": [
-    "Burping",
-    "Fart",
-    "Farts",
-    "Sneeze",
-    "Sneezing",
-    "Cough",
-    "Coughing",
-    "Hiccups"
+    "Burping"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Fart",
+   "aliases": [
+    "Farts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sneeze",
+   "aliases": [
+    "Sneezing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cough",
+   "aliases": [
+    "Coughing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hiccups",
    "tier": 2
   },
   {

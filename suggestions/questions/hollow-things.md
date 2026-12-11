@@ -6,7 +6,7 @@ Rules: Anything with an empty space inside it, made by people or found in nature
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (94 answers)
+## Accepted now (95 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -79,7 +79,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Geode — Geodes | Thunder egg | Thundereggs
 - Lava tube — Lava tubes
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (31)
 
 - Bird's nest — Nest
 - Tooth — Teeth | Root canal | Fang | Snake fang
@@ -104,7 +104,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pen — Biro | Pen barrel | Pencil case
 - Torch — Flashlight
 - Cardboard tube — Toilet roll | Paper towel roll | Toilet paper roll | Loo roll
-- Drainpipe — Downpipe | Gutter
+- Drainpipe — Downpipe
+- Gutter
 - Organ pipes — Pipe organ
 - Bagpipes — Bagpipe
 - Football bladder — Rugby ball

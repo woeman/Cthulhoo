@@ -6,7 +6,7 @@ Rules: Anything you'd see, ride, wear, bring, eat or do at a water park, by its 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (90 answers)
+## Accepted now (92 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Queue — Queues | Line | Lines | Waiting in line | Lining up
 - Goggles — Gogles | Goggs
 
-### Tier 2: common (57)
+### Tier 2: common (59)
 
 - Raft — Rafts | Family raft | Raft ride
 - Tunnel slide — Tunnel | Tunnels | Dark slide | Black hole
@@ -50,7 +50,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ice cream — Icy pole | Ice block | Ice blocks | Slushie | Slushy | Slurpee
 - Hot dogs — Hot dog | Burgers | Pizza | Nuggets
 - Drinks — Water bottle | Soft drink | Water
-- Thongs — Flip-flops | Sandals | Crocs
+- Thongs — Flip-flops
+- Sandals
+- Crocs
 - Hat — Hats | Bucket hat | Cap
 - Sunglasses — Sunnies
 - Rash vest — Rash shirt

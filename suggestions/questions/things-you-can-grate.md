@@ -6,7 +6,7 @@ Rules: Any food (or common kitchen ingredient) people rub on a grater, zester or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (66 answers)
+## Accepted now (73 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -48,7 +48,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Crayons — Crayon | Crayon shavings
 - Wax — Candle | Candle wax | Beeswax
 
-### Tier 3: known to fans (32)
+### Tier 3: known to fans (39)
 
 - Turmeric — Fresh turmeric | Turmeric root
 - Wasabi — Fresh wasabi
@@ -64,8 +64,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bread — Stale bread | Breadcrumbs | Crusts
 - Hard-boiled egg — Boiled egg | Egg | Eggs
 - Mango — Green mango | Green papaya | Papaya
-- Kohlrabi — Turnip | Swede
-- Jicama — Yam | Cassava | Taro
+- Kohlrabi
+- Turnip
+- Swede
+- Jicama
+- Yam
+- Cassava
+- Taro
 - Cauliflower — Cauliflower rice | Broccoli stalk | Broccoli
 - Fennel — Fennel bulb
 - Shallots — Shallot | Leek
@@ -73,7 +78,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Biscuits — Cookies
 - Frozen fruit — Frozen banana
 - Tofu — Frozen tofu
-- Grapefruit — Grapefruit zest | Mandarin | Mandarin zest | Yuzu
+- Grapefruit — Grapefruit zest
+- Mandarin — Mandarin zest
+- Yuzu
 - Bonito — Katsuobushi | Bonito flakes
 - Palm sugar — Jaggery | Piloncillo
 - Licorice root — Liquorice root

@@ -6,7 +6,7 @@ Rules: Anything you commonly see, get, attend or do at a work conference or a bi
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (84 answers)
+## Accepted now (89 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Microphone — Microphones | Mic | Mike | Lapel mic | Handheld mic
 - Projector — Screen | Big screen | Screens | Slides | PowerPoint | Slideshow
 
-### Tier 2: common (36)
+### Tier 2: common (38)
 
 - Registration — Registration desk | Check-in | Sign in | Sign-in desk | Rego desk
 - Program — Programme | Schedule | Agenda | Timetable | Conference program
@@ -41,7 +41,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Brochures — Brochure | Flyers | Pamphlets | Leaflets | Handouts | Catalogues
 - Banner — Banners | Pull-up banner | Signage | Signs
 - Sponsors — Sponsor | Sponsor logos | Sponsorship
-- Laptops — Laptop | Tablets | iPads | Clicker | Slide clicker | Remote
+- Laptops — Laptop
+- Tablets — iPads
+- Clicker — Slide clicker | Remote
 - Conference dinner — Gala dinner | Awards dinner | Dinner | Awards night
 - Delegates — Delegate | Attendees | Attendee | Guests | Participants
 - MC — Master of ceremonies | Host | Emcee | Moderator | Facilitator | Chair
@@ -61,7 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cloakroom — Coat check | Luggage storage
 - Toilets — Bathrooms | Restrooms | Loos
 
-### Tier 3: known to fans (33)
+### Tier 3: known to fans (36)
 
 - Exhibitor prospectus — Floor plan | Map | Venue map
 - Poster session — Posters | Research posters | Poster boards
@@ -83,7 +85,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coffee van — Barista | Baristas | Smoothie bar | Juice bar
 - Badge scanner — Lead scanner | Scanning badges
 - Coloured lanyards — Ribbons | Speaker ribbon | First timer ribbon
-- Masterclass — Masterclasses | Tutorial | Tutorials | Seminar | Seminars | Lecture | Lectures | Talk | Talks
+- Masterclass — Masterclasses
+- Tutorial — Tutorials
+- Seminar — Seminars
+- Lecture — Lectures | Talk | Talks
 - Roundtable — Fireside chat | Unconference | Lightning talks
 - Exhibitor badge — VIP | VIP lounge | VIP pass | Day pass | Full pass | Ticket | Tickets
 - Hashtag — Social media wall | Twitter wall | Live tweeting

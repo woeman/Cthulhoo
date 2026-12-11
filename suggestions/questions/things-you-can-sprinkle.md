@@ -6,7 +6,7 @@ Rules: Anything you can scatter in small bits or drops over something, in the ki
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (104 answers)
+## Accepted now (105 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cinnamon — Cinnamon sugar | Cinamon | Cinnimon
 - Flour — Flower
 
-### Tier 2: common (60)
+### Tier 2: common (61)
 
 - Herbs — Parsley | Basil | Oregano | Chives | Dill | Mint | Coriander | Rosemary | Thyme
 - Spices — Paprika | Chilli flakes | Chili flakes | Chilli | Nutmeg | Cumin | Curry powder | Turmeric | Mixed spice
@@ -54,7 +54,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Oil — Olive oil
 - Raisins — Sultanas | Dried fruit | Cranberries
 - Berries — Blueberries | Raspberries
-- Granola — Muesli | Oats | Rolled oats
+- Granola — Muesli
+- Oats — Rolled oats
 - Crushed biscuits — Biscuit crumbs | Crumbs | Crumble
 - Cereal — Rice Bubbles | Cornflakes
 - Marshmallows — Mini marshmallows

@@ -42,10 +42,14 @@ rules: Any tradesperson, delivery worker, carer or service worker who commonly v
 2 Vet | Mobile vet | Veterinarian
 2 Tutor | Home tutor | Music teacher | Piano teacher | Private tutor
 2 Carer | Aged carer | Home carer | Disability support worker | Support worker | Personal carer
-2 Physio | Physiotherapist | Occupational therapist | OT | Speech therapist
+2 Physio | Physiotherapist
+2 Occupational therapist | OT
+2 Speech therapist
 2 Hairdresser | Mobile hairdresser | Barber | Mobile barber
 2 Massage therapist | Masseuse | Massage
-2 Beautician | Makeup artist | Nail technician
+2 Beautician
+2 Makeup artist
+2 Nail technician
 2 Personal trainer | PT | Fitness trainer
 2 Chef | Private chef | Personal chef | Caterer | Cook
 2 Real estate agent | Estate agent | Realtor | Property manager | Agent

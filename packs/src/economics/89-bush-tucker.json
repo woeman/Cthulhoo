@@ -220,12 +220,15 @@
    "tier": 2
   },
   {
-   "answer": "Yabby",
+   "answer": "Crayfish",
    "aliases": [
-    "Yabbies",
-    "Crayfish",
-    "Marron"
+    "Yabby",
+    "Yabbies"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Marron",
    "tier": 2
   },
   {

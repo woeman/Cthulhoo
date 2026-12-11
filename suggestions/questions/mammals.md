@@ -6,7 +6,7 @@ Rules: Any mammal, living or recently extinct, by its everyday or species name. 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (113 answers)
+## Accepted now (126 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -74,14 +74,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Donkey — Mule | Ass
 - Bison — Buffalo | Yak | Water buffalo
 - Antelope — Gazelle | Impala | Wildebeest | Gnu
-- Manatee — Dugong | Sea cow
+- Sea cow — Manatee | Dugong
 - Anteater — Aardvark
 - Armadillo
 - Lemur — Lemurs
 - Baboon — Mandrill
 - Bandicoot — Bilby | Numbat | Quoll
 
-### Tier 3: known to fans (47)
+### Tier 3: known to fans (60)
 
 - Narwhal — Beluga
 - Pangolin
@@ -96,13 +96,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Puma — Cougar | Mountain lion
 - Snow leopard
 - Gibbon — Bonobo
-- Marmoset — Tamarin | Capuchin | Howler monkey | Spider monkey
-- Tarsier — Slow loris | Loris | Aye-aye | Bushbaby
+- Marmoset
+- Tamarin
+- Capuchin
+- Howler monkey
+- Spider monkey
+- Tarsier
+- Slow loris — Loris
+- Aye-aye
+- Bushbaby
 - Mongoose
 - Jackal — Coyote
 - African wild dog — Dhole
 - Warthog
-- Gerbil — Jerboa | Dormouse | Vole | Lemming
+- Gerbil
+- Jerboa
+- Dormouse
+- Vole
+- Lemming
 - Shrew — Tree shrew
 - Mole rat — Naked mole rat
 - Kinkajou — Coati
@@ -117,7 +128,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hartebeest — Topi | Dik-dik
 - Pronghorn
 - Vicuña — Guanaco
-- Zebu — Gaur | Banteng
+- Zebu
+- Gaur
+- Banteng
 - Elephant seal — Leopard seal | Fur seal
 - Pilot whale — Minke whale | Fin whale | Bowhead whale | Right whale | Grey whale | Gray whale
 - Fossa

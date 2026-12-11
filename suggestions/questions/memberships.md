@@ -6,7 +6,7 @@ Rules: Any kind of club, organisation, program or service that people commonly j
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (76 answers)
+## Accepted now (77 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,13 +20,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Library — Library card | Libary | Library membership
 - Union — Trade union | Unions | Teachers union | Nurses union
 
-### Tier 2: common (32)
+### Tier 2: common (33)
 
 - Roadside assistance — NRMA | RACV | RAA | RACQ | RAC | RACT | AANT | Motoring club | Car club
 - Zoo — Zoo membership | Zoo pass | Aquarium | Taronga
 - Museum — Museum membership | Art gallery | Gallery | Gallery membership
 - Surf club — Surf lifesaving club | Nippers | Lifesaving club
-- Scouts — Girl Guides | Guides | Cubs | Brownies | Joeys | Scouting
+- Scouts — Cubs | Joeys | Scouting
+- Girl Guides — Guides | Brownies
 - Frequent flyer — Frequent flyer program | Qantas Frequent Flyer | Velocity | Airline lounge | Qantas Club | Airport lounge
 - Book club — Book clubs | Reading group
 - Political party — Party member | Party membership

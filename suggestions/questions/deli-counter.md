@@ -6,7 +6,7 @@ Rules: Any sliced meat, cheese, dip, salad, pickle or prepared food a supermarke
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (121 answers)
+## Accepted now (127 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dips — Dip | Hummus | Houmous | Hommus | Tzatziki | Taramasalata | Beetroot dip | Baba ganoush
 - Coleslaw — Slaw
 
-### Tier 2: common (72)
+### Tier 2: common (78)
 
 - Pastrami — Pastrami beef
 - Roast beef — Rare roast beef | Silverside | Corned beef | Beef
@@ -57,7 +57,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Potato salad — Pasta salad | Rice salad | Greek salad | Salads | Salad | Tabouli | Tabbouleh | Caesar salad
 - Sushi — Sushi rolls | Hand rolls
 - Spring rolls — Samosas | Curry puffs | Dim sims | Dim sum
-- Quiche — Quiches | Frittata | Spanakopita | Pies
+- Quiche — Quiches
+- Frittata
+- Spanakopita
+- Pies
 - Sausage rolls — Party pies | Pasties
 - Arancini — Arancini balls | Rice balls
 - Meatballs — Kofta
@@ -90,7 +93,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pulled pork — Pulled beef | Brisket
 - Bratwurst — Weisswurst | German sausage | Knackwurst
 - Black pudding — Blood sausage | Morcilla
-- Scotch eggs — Scotch egg | Boiled eggs | Devilled eggs | Egg salad
+- Scotch eggs — Scotch egg
+- Boiled eggs
+- Devilled eggs
+- Egg salad
 - Pork pie — Pork pies | Melton Mowbray pie | Game pie
 - Falafel — Falafels
 - Nuts — Mixed nuts | Pistachios | Almonds | Cashews | Macadamias

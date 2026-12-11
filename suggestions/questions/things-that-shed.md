@@ -6,7 +6,7 @@ Rules: Any living thing known for shedding skin, fur, feathers, shells, antlers,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (77 answers)
+## Accepted now (86 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bird — Birds | Feathers | Chicken | Chickens | Hen | Hens
 - Caterpillar — Caterpillars | Catapillar
 
-### Tier 2: common (30)
+### Tier 2: common (32)
 
 - Spider — Spiders | Tarantula | Huntsman
 - Cicada — Cicadas | Cicada shell | Locust | Grasshopper | Grasshoppers
@@ -33,7 +33,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rabbit — Rabbits | Bunny | Bunnies
 - Guinea pig — Guinea pigs | Hamster | Hamsters
 - Sheep — Lamb | Merino | Wool
-- Alpaca — Llama | Camel | Camels
+- Alpaca
+- Llama
+- Camel — Camels
 - Bear — Bears | Polar bear | Brown bear
 - Human — Humans | People | Person | Me | Hair | Skin | Baby teeth | Milk teeth
 - Penguin — Penguins
@@ -56,16 +58,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cherry blossom — Blossom | Blossoms | Petals | Flowers | Roses
 - Pine tree — Pine | Pine cones | Pinecone
 
-### Tier 3: known to fans (28)
+### Tier 3: known to fans (35)
 
 - Iguana — Chameleon | Monitor lizard | Goanna | Komodo dragon
 - Tick — Ticks | Mite | Mites | Flea
-- Millipede — Centipede | Woodlouse | Slater | Slaters
+- Millipede
+- Centipede
+- Woodlouse — Slater | Slaters
 - Barnacle — Barnacles | Krill | Copepod
 - Sea urchin — Starfish | Sea star
 - Axolotl — Newt | Salamander
 - Hedgehog — Echidna | Porcupine
-- Ferret — Mink | Stoat | Ermine | Snowshoe hare | Arctic hare | Arctic fox
+- Ferret
+- Mink
+- Stoat — Ermine
+- Snowshoe hare
+- Arctic hare
+- Arctic fox
 - Musk ox — Yak | Bison | Buffalo
 - Chinchilla — Rat | Mouse | Mice
 - Ginkgo — Ginkgo tree | Larch | Bald cypress | Dawn redwood

@@ -6,15 +6,16 @@ Rules: Anything in nature, science, food or everyday life that is shaped like a 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (103 answers)
+## Accepted now (116 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (11)
 
 - Snail shell — Snail | Snails | Snail shells
 - Galaxy — Galaxies | Spiral galaxy | Milky Way | Andromeda | Andromeda Galaxy
-- Tornado — Tornadoes | Tornados | Twister | Whirlwind | Willy-willy | Dust devil
+- Tornado — Tornadoes | Tornados | Twister
+- Dust devil — Willy-willy | Whirlwind
 - Cyclone — Hurricane | Typhoon | Cyclones | Hurricanes | Typhoons | Storm
 - Spiral staircase — Spiral stairs | Staircase | Stairs | Circular staircase
 - Spring — Springs | Coil | Coil spring | Mattress spring
@@ -23,14 +24,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - DNA — Double helix | Helix | DNA strand | DNA molecule
 - Whirlpool — Whirlpools | Vortex | Maelstrom
 
-### Tier 2: common (28)
+### Tier 2: common (31)
 
 - Fern — Ferns | Fern frond | Fiddlehead | Koru | Unfurling fern
 - Seashell — Shell | Shells | Conch | Conch shell | Nautilus | Nautilus shell | Ammonite
 - Corkscrew — Wine opener
 - Screw — Screws | Bolt | Drill bit | Auger
 - Spiral notebook — Notebook | Spiral-bound notebook | Spiral binding
-- Cinnamon scroll — Cinnamon roll | Scroll | Scrolls | Chelsea bun | Danish | Pinwheel scone
+- Cinnamon scroll — Cinnamon roll | Scroll | Scrolls
+- Chelsea bun
+- Danish
+- Pinwheel scone
 - Swiss roll — Jelly roll | Roll cake | Sponge roll
 - Fusilli — Spiral pasta | Rotini | Spirals | Pasta spirals
 - Soft serve — Soft-serve ice cream | Ice cream swirl | Mr Whippy | Cone swirl
@@ -54,7 +58,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wave — Waves | Barrel wave | Breaking wave | Tube wave
 - Bathtub drain — Plughole | Drain | Water draining | Sink drain
 
-### Tier 3: known to fans (52)
+### Tier 3: known to fans (61)
 
 - Millipede — Curled-up millipede | Pill bug | Slater
 - Spiral ham — Sausage coil | Cumberland sausage | Coiled sausage | Boerewors
@@ -79,7 +83,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barber pole — Barber's pole
 - Spiral binding comb — Spiral bound book | Wire binding
 - Tape measure — Measuring tape | Tape roll | Sticky tape roll
-- Paper streamer — Streamers | Party streamer | Curling ribbon | Ribbon
+- Paper streamer — Streamers | Party streamer
+- Curling ribbon — Ribbon
 - Apple peel — Orange peel | Spiral peel
 - Spiral potato — Tornado potato | Potato twister | Curly fries | Spiralised zucchini | Zoodles
 - Cheese twist — Cheese stick twist
@@ -102,11 +107,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mattress coils — Box spring
 - Celtic spiral — Triskele | Triskelion | Spiral tattoo
 - Labyrinth — Maze | Spiral maze
-- Aloe — Spiral aloe | Succulent | Romanesco | Romanesco broccoli
-- Cauliflower — Broccoli | Artichoke | Cabbage | Rose | Roses | Rosebud
+- Aloe — Spiral aloe | Succulent
+- Romanesco — Romanesco broccoli
+- Cauliflower
+- Broccoli
+- Artichoke
+- Cabbage
+- Rose — Roses | Rosebud
 - Seed head — Dandelion | Coneflower
 - Twisted willow — Corkscrew willow | Corkscrew hazel
-- Bindweed — Morning glory | Honeysuckle | Wisteria | Hops
+- Bindweed — Morning glory
+- Honeysuckle
+- Wisteria
+- Hops
 - Sea worm — Christmas tree worm | Fanworm | Feather duster worm
 
 ### Tier 4: obscure (12)

@@ -82,7 +82,10 @@ rules: Any product that is usually mass-produced in a factory or plant, rather t
 3 Petrol | Fuel | Diesel | Oil | Motor oil :: Fuel is made in a refinery, a kind of factory for oil.
 3 Vaccines | Vaccine | Insulin
 3 Contact lenses | Glasses frames | Hearing aids
-3 Wheelchairs | Crutches | Prams | Strollers | Car seats
+3 Wheelchairs
+3 Crutches
+3 Prams | Strollers
+3 Car seats
 3 Shipping containers | Containers
 3 Sheet metal | Corrugated iron | Roofing iron
 3 Pipes | PVC pipes | Water pipes | Garden hose | Hoses
@@ -90,12 +93,16 @@ rules: Any product that is usually mass-produced in a factory or plant, rather t
 3 Zips | Zippers | Buttons | Velcro | Safety pins | Paperclips | Paper clips | Staples | Staplers
 3 Envelopes | Stamps | Wrapping paper | Greeting cards | Birthday cards
 3 Plastic straws | Straws | Paper cups | Coffee cups | Takeaway containers | Pizza boxes
-3 Lollipop sticks | Popsicle sticks | Toothpicks | Chopsticks
+3 Lollipop sticks | Popsicle sticks
+3 Toothpicks
+3 Chopsticks
 3 Teabags | Tea bags | Instant coffee | Coffee pods | Coffee capsules
 3 Tomato paste | Stock cubes | Gravy | Custard powder | Jelly crystals | Jelly
 3 Marshmallows | Fairy floss | Candy floss
 3 Lamingtons | Meat pies | Pies | Sausage rolls | Frozen pies
-3 Crumpets | Wraps | Tortillas | Hot cross buns
+3 Crumpets
+3 Wraps | Tortillas
+3 Hot cross buns
 3 Dog collars | Leads | Pet toys
 3 Ceramic tiles | Toilets | Sinks | Baths | Bathtubs | Taps
 3 Windows | Doors | Garage doors | Fences

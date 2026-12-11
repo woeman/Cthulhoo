@@ -6,7 +6,7 @@ Rules: Anything to do with magic, from magic tricks and magicians to wizards, sp
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (199 answers)
+## Accepted now (201 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -15,7 +15,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wand — Wands | Magic wand | Want | Wannd
 - Wizard — Wizards | Wizzard | Sorcerer | Sorcerers | Warlock | Mage
 - Witch — Witches | Wich | Good witch | Wicked witch
-- Spell — Spells | Magic spell | Casting spells | Curse | Curses | Hex | Charm | Charms | Enchantment
+- Spell — Spells | Magic spell | Casting spells | Curse | Curses | Hex | Charm | Charms | Enchantment | Cast spells
 - Magician — Magicians | Magishan | Magic show | Illusionist | Conjuror | Conjurer
 - Rabbit in a hat — Rabbit out of a hat | Top hat | Magician's hat | Bunny in a hat | Rabbit | Hat
 - Abracadabra — Abrakadabra | Hocus pocus | Alakazam | Presto | Ta-da | Bibbidi-bobbidi-boo | Magic words
@@ -23,14 +23,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fairy — Fairies | Fairy godmother | Tooth fairy | Tinker Bell | Pixie | Pixies | Fairy dust | Pixie dust
 - Unicorn — Unicorns | Unicorn horn | Unicorne
 
-### Tier 2: common (127)
+### Tier 2: common (129)
 
 - Potion — Potions | Magic potion | Love potion | Cauldron | Cauldrons | Brew | Bubbling cauldron
 - Broomstick — Broom | Brooms | Flying broomstick | Flying broom | Nimbus 2000 | Firebolt
 - Crystal ball — Crystal balls | Fortune teller | Fortune telling | Tarot cards | Tarot | Palm reading | Tea leaves
 - Card trick — Card tricks | Magic trick | Magic tricks | Trick | Tricks | Pick a card | Deck of cards | Cards
 - Disappearing — Vanishing | Disappear | Vanish | Invisibility | Invisible | Invisibility cloak | Cloak of invisibility | Cloak | Cape | Magician's cape
-- Sawing a person in half — Sawing in half | Saw in half | Levitation | Levitating | Floating | Escape act | Escape trick | Straitjacket | Handcuffs
+- Sawing a person in half — Sawing in half | Saw in half
+- Levitation — Levitating | Floating
+- Escape act — Escape trick | Straitjacket | Handcuffs
 - Coin trick — Coin behind the ear | Coin from ear | Scarves trick | Endless scarves | Silk scarves | Linking rings | Cups and balls | Mind reading | Mentalism
 - Merlin
 - Gandalf

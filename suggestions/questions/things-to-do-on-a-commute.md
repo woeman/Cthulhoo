@@ -30,7 +30,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - YouTube — Watch YouTube
 - Audiobook — Audiobooks | Audible | Listen to an audiobook
 - Emails — Check emails | Answer emails | Email | Check your email
-- Work — Do some work | Laptop | Work on laptop | Get work done
+- Work — Do some work | Laptop | Work on laptop | Get work done | Working
 - Crossword — Crosswords | Do the crossword
 - Sudoku
 - Wordle — Word games | Word search | Puzzles | Puzzle book | Puzzle
@@ -82,7 +82,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 6: rare jackpots (1)
 
-- Trainspotting — Spotting trains
+- Trainspotting — Spotting trains | Spot trains
 
 ## Refused on purpose (1)
 

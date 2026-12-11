@@ -6,7 +6,7 @@ Rules: Anything people take out of the earth by mining or quarrying, such as met
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (121 answers)
+## Accepted now (122 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Opals — Opal | Black opal | Opels
 - Uranium — Uranium ore | Yellowcake
 
-### Tier 2: common (37)
+### Tier 2: common (38)
 
 - Bauxite — Aluminium | Aluminum | Bauxite ore | Boxite
 - Lithium — Spodumene | Lithium ore
@@ -52,7 +52,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Quartz — Crystals | Crystal
 - Jade — Jadeite | Nephrite
 - Manganese
-- Titanium — Rutile | Ilmenite | Zircon
+- Titanium — Rutile | Ilmenite
+- Zircon
 - Tungsten — Wolfram
 - Mercury — Cinnabar
 - Sulphur — Sulfur

@@ -24,11 +24,22 @@ rules: Any animal, alive or extinct, that is huge or among the biggest of its ki
 2 Walrus | Walruses | Elephant seal | Elephant seals | Sea lion | Sea lions | Seal | Leopard seal
 2 Orca | Orcas | Killer whale | Killer whales | Humpback whale | Humpback | Sperm whale | Fin whale | Right whale | Grey whale | Gray whale | Bowhead whale | Minke whale | Beluga
 2 Giant squid | Colossal squid | Squid | Kraken | Giant Pacific octopus | Octopus
-2 Manta ray | Manta | Stingray | Ray | Giant manta ray
-2 Sunfish | Ocean sunfish | Mola | Mola mola | Oarfish | Basking shark | Tiger shark | Greenland shark | Megamouth shark
+2 Ray | Manta ray | Manta | Stingray | Giant manta ray
+2 Sunfish | Ocean sunfish | Mola | Mola mola
+2 Oarfish
+2 Basking shark
+2 Tiger shark
+2 Greenland shark
+2 Megamouth shark
 2 Turtle | Sea turtle | Leatherback turtle | Leatherback | Giant tortoise | Galapagos tortoise | Aldabra tortoise | Tortoise
-2 Anaconda | Green anaconda | Python | Reticulated python | Burmese python | Snake | King cobra | Boa constrictor
-2 Komodo dragon | Komodo dragons | Komodo | Perentie | Goanna | Lace monitor | Monitor lizard
+2 Anaconda | Green anaconda
+2 Python | Reticulated python | Burmese python
+2 King cobra
+2 Boa constrictor
+2 Snake
+2 Komodo dragon | Komodo dragons | Komodo
+2 Perentie
+2 Monitor lizard | Goanna | Lace monitor
 2 Ostrich | Ostriches | Emu | Emus | Cassowary | Cassowaries
 2 Kangaroo | Kangaroos | Red kangaroo | Big Red | Grey kangaroo | Eastern grey kangaroo | Roo
 2 Mammoth | Mammoths | Woolly mammoth | Mastodon
@@ -36,7 +47,10 @@ rules: Any animal, alive or extinct, that is huge or among the biggest of its ki
 2 Triceratops | Stegosaurus | Spinosaurus | Ankylosaurus | Allosaurus | Giganotosaurus | Iguanodon | Parasaurolophus
 2 Megalodon | Megalodons | Meg
 2 Pterodactyl | Pteranodon | Quetzalcoatlus | Pterosaur
-2 Plesiosaur | Mosasaurus | Mosasaur | Ichthyosaur | Liopleurodon | Elasmosaurus
+2 Plesiosaur | Elasmosaurus
+2 Mosasaurus | Mosasaur
+2 Ichthyosaur
+2 Liopleurodon
 2 Albatross | Wandering albatross | Condor | Andean condor | Eagle | Harpy eagle | Wedge-tailed eagle | Pelican | Swan
 2 Wombat | Diprotodon | Giant wombat
 2 Gaur | Banteng | Musk ox | Muskox | Wildebeest | Eland | Giant eland
@@ -44,16 +58,31 @@ rules: Any animal, alive or extinct, that is huge or among the biggest of its ki
 2 Llama | Llamas | Alpaca | Alpacas
 2 Tapir | Tapirs | Okapi
 2 Pig | Pigs | Hog | Boar | Wild boar | Giant forest hog
-2 Great Dane | Mastiff | English Mastiff | Saint Bernard | St Bernard | Newfoundland | Irish Wolfhound | Big dog | Big dogs
+2 Big dog | Great Dane | Big dogs
+2 Mastiff | English Mastiff
+2 Saint Bernard | St Bernard
+2 Newfoundland
+2 Irish Wolfhound
 2~ Dragon | Dragons | Godzilla | Loch Ness Monster | Nessie | Yeti | Bigfoot :: Not a real animal, but it would be enormous if it were, so we will let it count.
-2 Manatee | Manatees | Dugong | Dugongs | Sea cow | Sea cows | Steller's sea cow
+2 Sea cow | Manatee | Manatees | Sea cows
+2 Dugong | Dugongs
+2 Steller's sea cow
 2 Coconut crab | Japanese spider crab | Spider crab | King crab | Lobster
-2 Goliath beetle | Atlas moth | Hercules beetle | Goliath birdeater | Huntsman spider | Stick insect | Giant stick insect | Giant weta | Weta
+2 Goliath beetle
+2 Atlas moth
+2 Hercules beetle
+2 Goliath birdeater
+2 Huntsman spider
+2 Stick insect | Giant stick insect
+2 Giant weta | Weta
 2 Giant clam | Giant clams | Clam
 2 Jellyfish | Lion's mane jellyfish | Box jellyfish | Portuguese man o' war
 2 Big cat | Big cats | Jaguar | Leopard | Cougar | Mountain lion | Puma
 2 Capybara | Capybaras | Giant rodent | Beaver
-2 Giant anteater | Anteater | Giant armadillo | Armadillo | Giant sloth | Megatherium | Glyptodon
+2 Giant anteater | Anteater
+2 Giant armadillo | Armadillo
+2 Giant sloth | Megatherium
+2 Glyptodon
 2 Narwhal | Narwhals
 3+ Paraceratherium / Indricotherium | Deinotherium | Woolly rhino / Woolly rhinoceros | Megaloceros / Irish elk | Smilodon / Sabre-toothed tiger / Sabertooth | Short-faced bear | Cave bear | Dire wolf | Megalania | Thylacoleo / Marsupial lion
 3+ Titanoboa | Sarcosuchus | Deinosuchus | Purussaurus | Gigantopithecus | Arthropleura | Meganeura | Jaekelopterus / Sea scorpion | Dunkleosteus | Helicoprion | Leedsichthys | Livyatan

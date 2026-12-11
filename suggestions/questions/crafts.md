@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beading — Beadwork | Beads
 - Candle making — Candles
 - Soap making
-- Card making — Making cards
+- Card making — Making cards | Make cards
 - Calligraphy — Caligraphy
 - Hand lettering — Lettering
 - Papier-mâché — Paper mache
@@ -45,10 +45,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stained glass — Leadlight
 - Glassblowing
 - Leatherwork — Leathercraft | Leather working
-- Wood carving — Carving
+- Wood carving — Carving | Carve
 - Whittling — Whitling
-- Model making — Model building | Modelling | Scale models | Model kits | Making models
-- Felting — Needle felting | Wet felting
+- Model making — Model building | Modelling | Scale models | Model kits | Making models | Make models
+- Felting — Needle felting | Wet felting | Felt
 - Paper cutting
 - Kirigami
 - Quilling — Paper quilling
@@ -57,7 +57,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Screen printing
 - Tie-dye — Dyeing
 - Batik
-- Spinning — Yarn spinning | Spinning wool
+- Spinning — Yarn spinning | Spinning wool | Spin
 - Rug making — Rug hooking
 - Basket weaving — Basketry | Basket making
 - Upholstery
@@ -73,12 +73,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - French knitting — Spool knitting | Knitting nancy
 - Paint by numbers — Painting by numbers
 - Diamond painting
-- Colouring in — Colouring | Coloring | Adult colouring | Colouring books
+- Colouring in — Colouring | Coloring | Adult colouring | Colouring books | Colour
 - Sketching — Sketch
 - Watercolour — Watercolor | Watercolours
 - Bookbinding
-- Journaling — Bullet journaling | Bullet journal | Junk journaling
-- Stamping — Rubber stamping
+- Journaling — Bullet journaling | Bullet journal | Junk journaling | Journal
+- Stamping — Rubber stamping | Stamp
 - Cake decorating — Cake decoration
 - Flower arranging — Floristry | Floral arranging
 - Ikebana

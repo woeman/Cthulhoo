@@ -46,7 +46,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nappies — Disposable nappies | Diapers
 - Coffee cups — Takeaway cups | Takeaway containers | Polystyrene | Styrofoam
 - Fast fashion — Clothes | Textiles | Synthetic clothes
-- Air conditioners — Refrigerators | Fridges | Refrigerants | HFCs
+- Refrigerants — Air conditioners | Refrigerators | Fridges | HFCs
 - Lawn mowers — Leaf blower | Two-stroke engines | Jet skis
 - Bushfires — Wildfires | Forest fires | Burning off | Burn-offs
 - Volcanoes — Volcanic eruptions | Volcanic ash | Dust storms

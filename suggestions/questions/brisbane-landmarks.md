@@ -6,7 +6,7 @@ Rules: Any well-known building, bridge, park, museum, stadium, island, district 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (153 answers)
+## Accepted now (157 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Streets Beach — South Bank beach | Southbank lagoon
 - Wheel of Brisbane — Brisbane Wheel | Ferris wheel
 
-### Tier 2: common (30)
+### Tier 2: common (34)
 
 - Kangaroo Point Cliffs — Kangaroo Point | KP cliffs
 - GOMA — Gallery of Modern Art | QAGOMA | Queensland Art Gallery
@@ -37,7 +37,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fortitude Valley — The Valley | Chinatown Mall
 - New Farm Park — New Farm | Brisbane Powerhouse | Powerhouse
 - Howard Smith Wharves — Howard Smith
-- Kurilpa Bridge — Goodwill Bridge | Victoria Bridge | Captain Cook Bridge | William Jolly Bridge
+- Kurilpa Bridge
+- Goodwill Bridge
+- Victoria Bridge
+- Captain Cook Bridge
+- William Jolly Bridge
 - Gateway Bridges — Gateway Bridge | Sir Leo Hielscher Bridges
 - CityCat — Ferries | Brisbane ferries | Kingfisher ferry
 - Riverwalk — New Farm Riverwalk

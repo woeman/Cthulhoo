@@ -24,7 +24,9 @@ rules: Any weather, sound, sight or everyday thing you'd notice during a storm, 
 2 Cyclone | Hurricane | Typhoon | Tornado | Twister | Willy-willy | Waterspout
 2 Sleet | Snow | Blizzard | Ice
 2 Mud | Muddy | Mud puddles
-2 Gutters | Overflowing gutters | Drains | Stormwater drain | Downpipe
+2 Gutters | Overflowing gutters
+2 Drains | Stormwater drain
+2 Downpipe
 2 Window | Rattling windows | Rain on the window | Raindrops on the window
 2 Roof | Rain on the roof | Leaking roof | Leak | Leaks | Bucket under a leak
 2 Raindrops | Rain drops | Drops | Drizzle | Sprinkles

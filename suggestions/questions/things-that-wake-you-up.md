@@ -6,7 +6,7 @@ Rules: Any sound, light, person, animal or feeling that can wake someone from sl
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (76 answers)
+## Accepted now (81 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Phone — Phone ringing | Mobile | Ringtone | Phone call | Text message | Notification
 - Thunder — Thunderstorm | Storm | Lightning
 
-### Tier 2: common (49)
+### Tier 2: common (50)
 
 - Cat — Cats | Kitten | Cat walking on you | Meowing
 - Brother — Sister | Siblings | Little brother | Little sister | Big brother | Big sister
@@ -72,21 +72,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sleepover friends — Friends | Friend | Mate | Mates
 - Falling out of bed — Fall out of bed | Rolling out of bed
 - Garbage bins — Wheelie bins | Bins
-- Babysitter — Grandma | Grandpa | Nan | Nana | Pop | Grandparents
+- Babysitter
+- Grandparents — Grandma | Grandpa | Nan | Nana | Pop
 - Husband — Wife | Partner | Boyfriend | Girlfriend | Spouse
 
-### Tier 3: known to fans (16)
+### Tier 3: known to fans (20)
 
 - Earthquake — Tremor | Earth tremor
-- Christmas morning — Christmas | Birthday | Santa | Excited kids
-- Alarm on a watch — Smartwatch | Watch | Fitbit | Wake-up light | Sunrise alarm
+- Christmas morning — Christmas | Santa | Excited kids
+- Birthday
+- Alarm on a watch — Smartwatch | Watch | Fitbit
+- Wake-up light — Sunrise alarm
 - Possum — Possums | Possum on the roof | Fruit bats | Flying foxes
 - Cicadas — Cicada | Crickets | Frogs | Croaking frogs
 - Sleepwalking — Sleep talking | Talking in your sleep
 - Bed bugs — Fleas | Ants in bed
 - Delivery — Delivery driver | Postie | Parcel | Courier
-- Milkman — Milk truck | Newspaper delivery | Paperboy
-- Bugle — Reveille | Trumpet | Bagpipes
+- Milkman — Milk truck
+- Newspaper delivery — Paperboy
+- Bugle — Reveille | Trumpet
+- Bagpipes
 - Jet lag — Body clock | Habit
 - Daylight saving — Daylight savings | Clock change
 - Wind chimes — Wind chime | Rattling window | Banging door | Door slamming | Slamming door | Creaking

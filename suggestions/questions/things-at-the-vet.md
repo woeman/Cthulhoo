@@ -6,7 +6,7 @@ Rules: Any person, animal, object, check-up or treatment you might find at a vet
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (58 answers)
+## Accepted now (61 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -52,10 +52,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Posters — Poster | Anatomy chart | Pet health poster | Brochures | Pamphlets
 - Owner — Owners | Pet owner | Family | Kids
 - Toys — Dog toys | Chew toys | Squeaky toy
-- Shampoo — Medicated shampoo | Bath | Grooming | Wash | Brush
+- Grooming — Shampoo | Medicated shampoo | Bath | Wash | Brush
 - Ear check — Otoscope | Ear cleaning | Ear cleaner
 
-### Tier 3: known to fans (18)
+### Tier 3: known to fans (21)
 
 - Torch — Pen light
 - Clipboard — Form | Forms | Patient file | Record | Medical record | Records
@@ -66,7 +66,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wildlife — Possum | Kangaroo | Joey | Wombat | Koala | Echidna | Bat | Flying fox
 - Towel — Towels | Blanket | Blankets | Heat pad | Heat mat
 - Pill pockets — Pill treats | Pill popper
-- Suture kit — Sutures | Scalpel | Forceps | Tweezers | Scissors
+- Suture kit — Sutures
+- Scalpel
+- Forceps — Tweezers
+- Scissors
 - Cast — Casts | Plaster cast
 - Pregnancy scan — Pregnant | Puppy scan
 - Smell of disinfectant — Disinfectant | Cleaning spray | Mop

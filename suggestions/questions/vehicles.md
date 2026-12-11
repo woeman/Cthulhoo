@@ -6,7 +6,7 @@ Rules: Any kind of vehicle for carrying people or goods on land, water, rails or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (395 answers)
+## Accepted now (404 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plane — Aeroplane | Airplane | Aircraft | Jet | Planes | Airliner | Jumbo jet | Jumbo | Jet plane | Passenger plane | Biplane | Seaplane | Floatplane | Fighter jet | Glider | Light aircraft | Private jet | Bomber | Cargo plane | Jetliner | Aeroplain | Propeller plane | Fighter | Crop duster | Warplane
 - Boat — Boats | Ship | Ships | Dinghy | Tinnie | Tinny | Rowboat | Rowing boat | Motorboat | Speedboat | Yacht | Sailboat | Sailing boat | Vessel | Cruise ship | Liner | Ocean liner | Tugboat | Tug | Trawler | Fishing boat | Houseboat | Lifeboat | Cargo ship | Container ship | Tanker | Steamship | Steamer | Paddle steamer | Battleship | Warship | Aircraft carrier | Destroyer | Frigate | Galleon | Longship | Catamaran | Barge | Narrowboat | Punt | Gondola | Junk | Dhow | Clipper | Schooner | Sloop | Cutter | Runabout | Cabin cruiser | Paper boat | Toy boat | Model boat | Superyacht | Sailing yacht | Megayacht | Motor yacht | Racing yacht | Royal yacht | Steam yacht | Luxury yacht | Gigayacht | Yacht boat | Yot | Yatch | Yaught | Maxi yacht | Maxi | Supermaxi | Sailing ship | Sailing vessel | Sailing dinghy | Sailing craft | Powerboat | F1 powerboat | Racing powerboat | Cruise liner | Cruise boat | River cruise ship | Cruise vessel | Rowing dinghy | Dinghy boat | Dingee | Dingie | Dingi | Hobie Cat | Power catamaran | Catamaran boat | Cat | Hobie | Gondola boat | Venetian gondola | Gondoler | Canal barge | River barge | Dumb barge | Hopper barge | Dutch barge | Coal barge | Barge boat | Crane barge | Harbour tug | Harbor tug | Tractor tug | Ocean tug | Salvage tug | Tug ship | Fishing trawler | Beam trawler | Stern trawler | Side trawler | Prawn trawler | Prawn boat | Prawner | Oil tanker | Chemical tanker | Product tanker | Tanker ship | Crude carrier | Rescue boat | Inshore lifeboat | Lifeboat ship | Canal boat | Carrier | Supercarrier | Flattop | Fleet carrier | Carrier ship | Nuclear carrier | Battlewagon | Guided-missile destroyer | Torpedo boat destroyer | Tin can | Destroyer ship | Guided-missile frigate | Frigate ship | Frigit | Frigget | Spanish galleon | Manila galleon | Treasure galleon | Galleon ship | Gallion | Viking ship | Viking longship | Drakkar | Viking boat | Viking longboat | Dragon ship | Dreki | Drekar | Paddle wheeler | Side-wheeler | Punt boat | Floating home | Fishing vessel | Fishing ship | Container vessel | Box ship | Container boat | Feeder ship | Transatlantic liner | Passenger liner | Motor launch | Launch | Steam launch | Freighter | Cargo vessel | Merchant ship | Merchantman | Merchant vessel | General cargo ship | Cargo boat | Revenue cutter | Coast Guard cutter | Pilot cutter | Chinese junk | Junk boat | Arab dhow | Dhow boat | Dow | Clipper ship | Tea clipper | Baltimore clipper | Extreme clipper | Topsail schooner | Grand Banks schooner | Pilot schooner | Schooner ship | Skooner | Motor cruiser | Half cabin | Half cabin boat | Tinnies | Tinny boat | Tinnie boat | Aluminium dinghy | Aluminium boat | Tin boat | Newspaper boat | Origami boat | Model ship | RC boat | Remote control boat | Radio-controlled boat | Pond yacht
 
-### Tier 2: common (13)
+### Tier 2: common (22)
 
 - Motorbike — Motorcycle | Motorbikes | Dirt bike | Trail bike | Hog | Harley | Motocross bike | Superbike | Postie bike | Quad bike | Quad | ATV | Four-wheeler | Sidecar
 - Van — Vans | Minivan | Campervan | Kombi | Combi | Delivery van | People mover | People carrier | Panel van | Transit | Camper | Motorhome | RV | Winnebago | Caravan | Trailer | Horse float | Sandman
@@ -34,7 +34,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ambulance — Ambo | Fire engine | Fire truck | Police car | Cop car | Paddy wagon | Divvy van | Squad car | Hearse | Patrol car | Panda car | Black Maria | Booze bus
 - Submarine — Sub | Subs | U-boat | Submersible | Bathyscaphe | Bathysphere | Nuclear submarine | Midget submarine | Nuclear sub | Attack submarine | Ballistic missile submarine | Hunter-killer submarine | Diesel submarine | Diesel-electric submarine | Submarine boat | Yellow submarine | Unterseeboot | Deep-sea submersible | DSV | Midget sub | Mini-sub | Mini submarine | X-craft | Bathyscaph
 - Rocket — Rocket ship | Spaceship | Spacecraft | Space shuttle | Shuttle | Space rocket | Starship | Capsule | Lunar module | Lander | Rover | Moon buggy | Lunar rover | Mars rover | Satellite | Space probe | Probe | Space station | UFO | Flying saucer
-- Skateboard — Longboard | Roller skates | Rollerblades | Heelys | Hoverboard | Segway | Onewheel | Ripstik | Billy cart | Go-kart | Go-cart | Soapbox | Pedal car
+- Skateboard — Roller blades | Rollerskates | Billycart | Go kart
+- Longboard
+- Heelys
+- Hoverboard
+- Segway
+- Onewheel
+- Ripstik
+- Soapbox
+- Go-cart
+- Pedal car
 
 ### Tier 3: known to fans (4)
 

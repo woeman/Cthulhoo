@@ -496,8 +496,13 @@
    "answer": "Cubby",
    "aliases": [
     "Cubby house",
-    "Treehouse",
-    "Tunnel",
+    "Tree house"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tunnel",
+   "aliases": [
     "Tunnels",
     "Tube"
    ],

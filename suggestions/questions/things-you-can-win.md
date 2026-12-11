@@ -6,7 +6,7 @@ Rules: Anything people can win: prizes, contests, games, matches, awards, money 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (63 answers)
+## Accepted now (71 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,11 +23,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Competition — Comp | Competitions | Contest | Contests | Competiton
 - Award — Awards | Certificate | Ribbon | Rosette | Blue ribbon | Sash
 
-### Tier 2: common (28)
+### Tier 2: common (32)
 
 - Grand Final — Premiership | Flag | Championship | Title | League title
 - World Cup — Olympics | Olympic gold | Commonwealth Games gold | Gold at the Olympics
-- Oscar — Academy Award | Emmy | Grammy | Logie | Gold Logie | ARIA
+- Oscar — Academy Award
+- Emmy
+- Grammy
+- Logie — Gold Logie
+- ARIA
 - Nobel Prize — Nobel Peace Prize
 - Car — New car | Ute
 - Holiday — Trip | Free trip | Cruise | Holiday to Bali | Overseas trip
@@ -54,13 +58,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hand — Poker | Pot | Bingo | Bingo game | Tournament
 - Lucky dip — Lucky door prize | Giveaway | Sweepstake | Sweepstakes | Sweep
 
-### Tier 3: known to fans (24)
+### Tier 3: known to fans (28)
 
 - Rock paper scissors — Scissors paper rock | Paper scissors rock | Thumb war | Staring contest | Arm wrestle
 - Hearts and minds — Minds
 - Freedom — Independence | Rights | Liberty
 - Time — Extra time | More time
-- Battle of wits — Battle of the bands | Talent show | Eurovision | Beauty pageant
+- Battle of wits
+- Battle of the bands
+- Talent show
+- Eurovision
+- Beauty pageant
 - Hamper — Food hamper | Christmas hamper | Easter hamper
 - Bike — Bicycle | Scooter | Skateboard
 - Phone — iPhone | iPad | TV | Laptop | Console | PlayStation | Xbox | Nintendo Switch

@@ -30,7 +30,8 @@ section: Courts
 2 Mediator | Arbitrator | Conciliator
 2 Conveyancer
 2 Prisoner | Inmate | Convict | Offender
-2 Parole officer | Probation officer | Corrections officer | Prison guard | Corrective services officer
+2 Parole officer | Probation officer
+2 Corrections officer | Prison guard | Corrective services officer
 2 Journalist | Sketch artist | Court artist | Public gallery | Spectators | Public
 3 Instructing solicitor | Junior counsel | Junior
 3 Amicus curiae | Friend of the court | Intervener

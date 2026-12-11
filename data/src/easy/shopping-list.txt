@@ -46,7 +46,7 @@ rules: Any food, drink or household item people commonly buy at the supermarket.
 2 Water | Bottled water | Sparkling water | Mineral water
 2 Tomato sauce | Ketchup | Tomato ketchup | Sauce | BBQ sauce | Barbecue sauce
 2 Mayonnaise | Mayo | Mayonaise
-2 Vegemite | Peanut butter | Jam | Honey | Nutella | Spreads
+2 Spreads | Vegemite | Peanut butter | Jam | Honey | Nutella
 2 Tinned food | Tins | Cans | Baked beans | Canned tomatoes | Tinned tomatoes | Spaghetti tins | Soup
 2 Frozen peas | Peas | Frozen veg | Frozen vegetables | Corn | Sweetcorn
 2 Frozen pizza | Pizza | Pies | Meat pies | Frozen meals | Party pies | Sausage rolls
@@ -65,7 +65,11 @@ rules: Any food, drink or household item people commonly buy at the supermarket.
 2 Dog food | Cat food | Pet food | Kitty litter | Cat litter | Dog biscuits
 2 Batteries | Light bulbs | Globes
 2 Cleaning spray | Spray and Wipe | Bleach | Disinfectant | Sponges | Chux
-2 Deodorant | Razors | Sunscreen | Tampons | Pads | Shaving cream
+2 Deodorant
+2 Razors
+2 Sunscreen
+2 Tampons | Pads
+2 Shaving cream
 2 Crackers | Rice crackers | Shapes | Jatz | Rice cakes
 2 Muesli bars | Muesli bar | Snack bars | Granola bars | Lunchbox snacks
 2 Lollies | Sweets | Candy | Gum | Chewing gum
@@ -78,7 +82,8 @@ rules: Any food, drink or household item people commonly buy at the supermarket.
 2 Cake | Cakes | Muffins | Donuts | Doughnuts | Croissants | Crumpets | English muffins
 2 Custard | Jelly | Pudding
 2 Stock | Stock cubes | Gravy | Gravy powder | Gravox
-2 Tofu | Hummus | Dips | Dip
+2 Tofu
+2 Dips | Dip | Hummus
 2 Flowers | Bunch of flowers | Birthday card | Card | Magazine | Newspaper
 6 Sago | Sago pearls | Tapioca pearls :: Little starch balls made from the pith of sago palms, once a pantry staple for milky puddings that children nicknamed "frogspawn".
 x Food | Groceries | Shopping | Stuff :: That is the whole trolley; name one thing on the list.

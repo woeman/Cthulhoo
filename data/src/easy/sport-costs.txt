@@ -22,19 +22,37 @@ rules: Anything that costs money to play or train in a sport, from fees and gear
 2 Water bottle | Drink bottle | Sports drinks | Gatorade | Powerade | Electrolytes | Water
 2 Snacks | Oranges | Orange slices | Lollies | Canteen | Sausage sizzle | Food | Lunch | Protein bars | Bananas
 2 Sports bag | Bag | Kit bag | Cricket bag | Gear bag | Duffel bag | Boot bag
-2 Physio | Physiotherapy | Strapping | Tape | Strapping tape | Sports tape | Massage | Ice packs | First aid | Bandages | Injury treatment
+2 Injury treatment | Physio | Physiotherapy
+2 Strapping tape | Strapping | Tape | Sports tape
+2 Massage
+2 Ice packs
+2 First aid | Bandages
 2 Swimmers | Togs | Bathers | Goggles | Swimming cap | Swim cap | Cossie | Rash vest | Wetsuit
-2 Tracksuit | Trackies | Warm-up gear | Hoodie | Club jacket | Spray jacket | Rain jacket | Beanie | Cap | Hat
+2 Tracksuit | Trackies | Warm-up gear
+2 Cap | Hat
+2 Beanie
+2 Hoodie
+2 Club jacket
+2 Spray jacket | Rain jacket
 2 Trophies | Medals | Presentation night | End of season party | Awards night | Trophy fee
 2 Tournament fees | Carnival fees | Competition entry | Entry fees | Race entry | Grading fees | Belt tests | Gradings
 2 Travel costs | Flights | Accommodation | Hotels | Away games | Interstate trips | Tours | Camps
 2 Bike | Bicycle | Road bike | Mountain bike | BMX | Bike service | Tubes | Tyres | Bike lights | Cycling shoes | Lycra
 2 Golf clubs | Clubs | Golf balls | Golf bag | Tees | Golf buggy | Golf cart | Caddie
 2 Skates | Ice skates | Roller skates | Inline skates | Skateboard | Board | Skate park | Rink entry
-2 Surfboard | Board wax | Wax | Leg rope | Fins | Boardshorts | Board shorts | Wettie
+2 Surfboard | Board shorts
+2 Board wax | Wax
+2 Leg rope
+2 Fins
+2 Boardshorts
+2 Wettie
 2 Skis | Snowboard | Lift pass | Lift tickets | Ski hire | Snow gear | Goggles for skiing | Ski boots | Ski lessons
 2 Saddle | Horse | Riding lessons | Jodhpurs | Riding boots | Riding helmet | Horse float
-2 Leotard | Gymnastics leotard | Grips | Hand grips | Chalk | Dance shoes | Ballet shoes | Tap shoes | Costume | Costumes | Concert costume
+2 Leotard | Gymnastics leotard
+2 Grips | Hand grips
+2 Chalk
+2 Dance shoes | Ballet shoes | Tap shoes
+2 Costume | Costumes | Concert costume
 2 Belt | Karate belt | Gi | Dobok | Sparring gear | Martial arts uniform | Hand wraps
 2 Sunscreen | Sun cream | Zinc | Sunglasses | Sunnies
 2 Fitness tracker | Watch | Smartwatch | Garmin | Fitbit | Heart rate monitor | Stopwatch
@@ -46,7 +64,10 @@ rules: Anything that costs money to play or train in a sport, from fees and gear
 2 Photos | Team photo | Action photos | Photographer
 2 Team bonding | Team dinner | Pizza night | Breakup party
 3 Umpire fees | Referee fees | Ref fees | Umpiring course | Coaching course | Accreditation | Working with children check
-3 Orthotics | Insoles | Podiatrist | Braces | Knee brace | Ankle brace | Compression gear | Skins
+3 Orthotics | Insoles
+3 Podiatrist
+3 Braces | Knee brace | Ankle brace
+3 Compression gear | Skins
 3 Grip tape | Overgrip | Bat grip | Racquet grip | Handle grip
 3 Cricket whites | Whites | Creams
 3 Spikes | Running spikes | Track spikes
@@ -59,7 +80,8 @@ rules: Anything that costs money to play or train in a sport, from fees and gear
 3 Cue | Pool cue | Table hire | Snooker table
 3 Dart | Darts | Dartboard
 3 Skipping rope | Jump rope | Weights | Dumbbells | Kettlebell | Yoga mat | Resistance bands
-3 Video analysis | Hudl | Game footage | Streaming subscription | Kayo | Live stream
+3 Video analysis | Hudl | Game footage
+3 Streaming subscription | Kayo | Live stream
 3 Tuition at sports school | Sports academy | Scholarship program | High performance program
 3 Stringing machine
 6 Lamé | Lame | Fencing lamé :: In foil and sabre fencing, the lamé is a metal-threaded jacket worn over the whites, so the scoring machine can tell when a hit lands.

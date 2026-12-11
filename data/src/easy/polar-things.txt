@@ -24,7 +24,7 @@ rules: Any animal, plant, landform, weather or thing people bring or build in th
 2 Snowy owl | Snow owl | Arctic owl
 2 Albatross | Albatrosses | Albatros
 2 Puffin | Puffins | Puffen
-2 Seagull | Gulls | Skua | Skuas | Petrel | Petrels | Tern | Arctic tern | Seabirds
+2 Seabirds | Seagull | Gulls | Skua | Skuas | Petrel | Petrels | Tern | Arctic tern
 2 Krill | Plankton | Krills
 2 Fish | Icefish | Arctic char | Cod | Toothfish
 2 Squid | Colossal squid | Giant squid
@@ -70,13 +70,22 @@ rules: Any animal, plant, landform, weather or thing people bring or build in th
 3 Emperor penguin colony | Penguin colony | Rookery | Penguin rookery
 3 Chinstrap penguin | Gentoo penguin | Macaroni penguin | Rockhopper penguin
 3 Sea lion | Sea lions | Fur seal | Fur seals
-3 Ross seal | Crabeater seal | Ribbon seal | Ringed seal | Bearded seal | Hooded seal
+3 Ross seal
+3 Crabeater seal
+3 Ribbon seal
+3 Ringed seal
+3 Bearded seal
+3 Hooded seal
 3 Sperm whale | Minke whale | Fin whale | Right whale | Sei whale
 3 Greenland shark | Sleeper shark
 3 Sea spider | Sea spiders | Sea star | Starfish | Sea urchin | Jellyfish
 3 Ptarmigan | Ptarmigans
-3 Gyrfalcon | Snow bunting | Raven | Ravens
-3 Wolverine | Wolverines | Ermine | Stoat | Weasel
+3 Gyrfalcon
+3 Snow bunting
+3 Raven | Ravens
+3 Wolverine | Wolverines
+3 Ermine | Stoat
+3 Weasel
 3 Eider duck | Eider | Snow goose | Geese
 3 Midge | Antarctic midge | Springtail | Mites
 3 Tardigrade | Water bear | Water bears

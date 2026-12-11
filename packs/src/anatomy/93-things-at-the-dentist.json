@@ -395,9 +395,12 @@
    "answer": "Sticker",
    "aliases": [
     "Stickers",
-    "Prize",
-    "Lollipop"
+    "Prize"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Lollipop",
    "tier": 2
   },
   {
@@ -520,10 +523,18 @@
   },
   {
    "answer": "Enamel",
+   "tier": 3
+  },
+  {
+   "answer": "Dentine",
    "aliases": [
-    "Dentine",
-    "Dentin",
-    "Pulp",
+    "Dentin"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pulp",
+   "aliases": [
     "Nerve"
    ],
    "tier": 3

@@ -6,7 +6,7 @@ Rules: Any sound, or thing making a sound, that people often hear at night from 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (76 answers)
+## Accepted now (79 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clock ticking — Ticking | Clock | Tick tock
 - Possums — Possum | Possum on the roof | Possums fighting | Possums screeching
 
-### Tier 2: common (40)
+### Tier 2: common (43)
 
 - Cat — Cats | Cats fighting | Meowing | Meow | Cat yowling | Purring
 - Mosquito — Mosquitoes | Mozzie | Mozzies | Buzzing | Buzzing mosquito
@@ -59,7 +59,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Heartbeat — My heartbeat | Breathing | Tummy rumbling | Stomach rumbling
 - Silence — Nothing | Quiet
 - Music — Radio | Lullaby | White noise | Rain sounds
-- Dishwasher — Washing machine | Dryer | Fridge ice maker
+- Dishwasher
+- Washing machine
+- Dryer
+- Fridge ice maker
 - Pet dog — Dog scratching | Dog snoring | Dog drinking | Cat on the bed
 - Fireworks — Firecrackers
 - Party — Party music | Loud party

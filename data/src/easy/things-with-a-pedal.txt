@@ -25,7 +25,10 @@ rules: Anything you push with your foot on a pedal, such as vehicles, instrument
 2 Electric bike | E-bike | Ebike | Electric bicycle
 2 Motorbike | Motorcycle | Motorbikes | Dirt bike | Moped
 2 Plane | Aeroplane | Airplane | Cockpit | Rudder pedals | Helicopter
-2 Forklift | Bulldozer | Excavator | Digger | Crane
+2 Forklift
+2 Bulldozer
+2 Excavator | Digger
+2 Crane
 2 Dentist's chair | Dentist chair | Barber's chair | Barber chair | Hairdresser's chair | Salon chair
 2 Pottery wheel | Potter's wheel | Potters wheel
 2 Lathe | Treadle lathe | Treadle
@@ -39,7 +42,8 @@ rules: Anything you push with your foot on a pedal, such as vehicles, instrument
 2 Vibraphone | Timpani | Kettle drums | Kettledrum
 2 Bike trainer | Indoor trainer | Smart trainer | Wattbike | Peloton
 2 Train | Trains | Tram | Trams | Driver's cab
-2 Velodrome | Track bike | Track cycling | Tour de France | Bike race
+2 Velodrome | Track bike | Track cycling
+2 Tour de France | Bike race
 3 Penny-farthing | Penny farthing | High wheeler | Ordinary bicycle
 3 Pedal-powered generator | Pedal generator | Bike generator | Smoothie bike | Blender bike
 3 Celesta | Harmonium | Pump organ | Reed organ

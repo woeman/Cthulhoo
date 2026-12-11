@@ -6,7 +6,7 @@ Rules: Any food you dip into a sauce, dip or drink, or anything else you can dip
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (118 answers)
+## Accepted now (119 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pen
 - Marshmallows — Marshmallow
 
-### Tier 2: common (72)
+### Tier 2: common (73)
 
 - Doughnut — Donut | Donuts | Doughnuts
 - Churros — Churro
@@ -63,7 +63,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Egg — Boiled egg | Dippy egg | Soft-boiled egg
 - Lamington — Lamingtons
 - Candles — Candle | Candle wick | Wick
-- Quill pen — Fountain pen | Dip pen | Nib
+- Quill pen — Dip pen | Nib
+- Fountain pen
 - Headlights — Headlight | High beam
 - Flag — Flags
 - Ladle — Spoon | Cup

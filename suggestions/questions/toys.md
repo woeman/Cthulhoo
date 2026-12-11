@@ -6,7 +6,7 @@ Rules: Any toy or plaything, by its everyday name or a famous brand of toy. Boar
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (87 answers)
+## Accepted now (97 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -37,7 +37,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bike — Bicycle | Tricycle | Trike | Balance bike
 - Soft toy — Plush toy | Plushie | Stuffed animal | Stuffed toy | Cuddly toy
 - Play-Doh — Playdough | Plasticine
-- Nerf gun — Nerf | Water pistol | Water gun | Super Soaker | Cap gun | Toy gun
+- Toy gun — Nerf gun | Nerf | Water pistol | Water gun | Super Soaker | Cap gun
 - Marbles — Marble
 - Jack-in-the-box
 - Dollhouse — Dolls' house
@@ -56,14 +56,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Puppet — Puppets | Hand puppet | Glove puppet | Sock puppet | Marionette
 - Drone — Remote control helicopter | Toy plane
 
-### Tier 3: known to fans (34)
+### Tier 3: known to fans (44)
 
 - Magic 8 Ball — Magic eight ball
 - Mr. Potato Head
 - Cabbage Patch Kids — Cabbage Patch doll
-- Polly Pocket — Sylvanian Families | Calico Critters | My Little Pony | Care Bears | Trolls | Troll doll
+- Polly Pocket
+- Sylvanian Families — Calico Critters
+- My Little Pony
+- Care Bears
+- Trolls — Troll doll
 - Bratz — American Girl | Baby Born
-- Transformers — He-Man | Masters of the Universe | Power Rangers | Teenage Mutant Ninja Turtles | Ninja Turtles
+- Transformers
+- He-Man — Masters of the Universe
+- Power Rangers
+- Teenage Mutant Ninja Turtles — Ninja Turtles
 - Hot Wheels track — Scalextric | Slot cars
 - Meccano — K'Nex | Duplo | Mega Bloks | Lincoln Logs | Magnatiles
 - Tonka truck — Tonka | Toy truck | Dump truck
@@ -79,7 +86,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hoop and stick
 - Jacks — Knucklebones
 - Cup and ball — Kendama | Bilboquet
-- Russian doll — Matryoshka | Nesting dolls | Stacking cups
+- Russian doll — Matryoshka | Nesting dolls
+- Stacking cups
 - Shape sorter
 - Toy kitchen — Play kitchen | Tea set
 - Doctor's kit — Toy tool set
@@ -90,7 +98,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Snow globe
 - Model kit — Airfix
 - Bluey toys — Bluey | LOL Surprise | Shopkins | Beanie Babies | Beanie Baby | Funko Pop | Squishmallow | Squishmallows | Labubu
-- Pokemon cards — Trading cards | Football cards | Hatchimals
+- Pokemon cards
+- Hatchimals
+- Trading cards — Football cards
 - Gyroscope
 
 ### Tier 4: obscure (11)

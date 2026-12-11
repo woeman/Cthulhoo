@@ -277,11 +277,19 @@
     "Sat nav",
     "Navigation",
     "Map",
-    "Maps",
-    "Street directory",
-    "Phone holder",
+    "Maps"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Phone holder",
+   "aliases": [
     "Phone mount"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Street directory",
    "tier": 2
   },
   {
@@ -354,13 +362,32 @@
   {
    "answer": "Sunglasses",
    "aliases": [
-    "Sunnies",
-    "Hat",
-    "Umbrella",
-    "Brolly",
-    "Jacket",
-    "Blanket",
-    "Pillow",
+    "Sunnies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hat",
+   "tier": 2
+  },
+  {
+   "answer": "Umbrella",
+   "aliases": [
+    "Brolly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Jacket",
+   "tier": 2
+  },
+  {
+   "answer": "Blanket",
+   "tier": 2
+  },
+  {
+   "answer": "Pillow",
+   "aliases": [
     "Travel pillow"
    ],
    "tier": 2
@@ -491,16 +518,29 @@
   {
    "answer": "Armrest",
    "aliases": [
-    "Headrest",
-    "Floor mats",
+    "Head rest"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Floor mats",
+   "aliases": [
     "Car mats",
     "Mats",
-    "Carpet",
-    "Sunroof",
-    "Moonroof",
-    "Roof",
-    "Child lock"
+    "Carpet"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunroof",
+   "aliases": [
+    "Moonroof",
+    "Roof"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Child lock",
    "tier": 2
   },
   {
@@ -540,15 +580,31 @@
   {
    "answer": "Bumper sticker",
    "aliases": [
-    "Stickers",
-    "Baby on board sign",
-    "Fluffy dice",
-    "Dice",
-    "Bobblehead",
-    "Nodding dog",
-    "Hula girl",
-    "Car flag"
+    "Stickers"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Baby on board sign",
+   "tier": 2
+  },
+  {
+   "answer": "Fluffy dice",
+   "aliases": [
+    "Dice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bobblehead",
+   "aliases": [
+    "Nodding dog",
+    "Hula girl"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Car flag",
    "tier": 2
   },
   {

@@ -6,7 +6,7 @@ Rules: Anything you commonly pull with your hands or a vehicle, or that goes wit
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (60 answers)
+## Accepted now (67 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Weeds — Weed | Pull weeds | Weeding | Weeding the garden | Weads
 - Leg — Someone's leg | Pulling your leg | Your leg
 
-### Tier 2: common (40)
+### Tier 2: common (44)
 
 - Cracker — Christmas cracker | Bon bon | Crackers | Party popper
 - String — Strings | Thread | Yarn | Wool | Shoelace | Shoelaces | Ribbon
@@ -48,7 +48,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Horse — Horses | Reins | Lead | Leash | Dog | Dog lead | Dog leash
 - Anchor — Boat anchor | Sail | Sails | Mooring rope | Oars | Oar
 - Tissue — Tissues | Paper towel | Toilet paper | Tape | Sticky tape | Glad wrap | Cling wrap | Foil
-- Splinter — Splinters | Thorn | Bandaid | Plaster | Stitches | Nail
+- Splinter — Splinters | Band-Aid
+- Thorn
+- Plaster
+- Stitches
+- Nail
 - Puppet — Marionette | Yo-yo | Kite | Kite string | Balloon | Balloon string
 - Wishbone — Cracker joke | Party favour
 - Bow — Bow string | Arrow | Slingshot | Catapult
@@ -66,9 +70,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plough — Plow | Cart horse | Barge | Rickshaw | Dog sled
 - Window shade — Garage door | Roller door | Roller shutter | Flag | Flag up a pole
 
-### Tier 3: known to fans (9)
+### Tier 3: known to fans (12)
 
-- Taffy — Toffee | Pulled pork | Pulled toffee | Pulled noodles | Hand-pulled noodles | Mozzarella
+- Taffy — Toffee | Pulled toffee
+- Pulled pork
+- Pulled noodles — Hand-pulled noodles
+- Mozzarella
 - Espresso shot — Shot of coffee | Espresso
 - Church bell — Bell | Bells
 - Outboard motor — Chainsaw | Generator | Whipper snipper | Leaf blower

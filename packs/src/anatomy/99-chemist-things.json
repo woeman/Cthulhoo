@@ -48,9 +48,14 @@
    "aliases": [
     "Ibuprofen",
     "Advil",
-    "Aspirin",
-    "Disprin",
     "Anti-inflammatories"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Aspirin",
+   "aliases": [
+    "Disprin"
    ],
    "tier": 1
   },
@@ -110,10 +115,18 @@
   {
    "answer": "Shampoo",
    "aliases": [
-    "Conditioner",
-    "Hair dye",
-    "Hair colour",
     "Dry shampoo"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Conditioner",
+   "tier": 1
+  },
+  {
+   "answer": "Hair dye",
+   "aliases": [
+    "Hair colour"
    ],
    "tier": 1
   },
@@ -165,8 +178,13 @@
     "Cetaphil",
     "QV",
     "Nivea",
-    "Vaseline",
-    "Lip balm",
+    "Vaseline"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lip balm",
+   "aliases": [
     "Chapstick",
     "Paw Paw cream",
     "Lucas Papaw"
@@ -275,9 +293,12 @@
    "aliases": [
     "Puffer",
     "Asthma puffer",
-    "Inhaler",
-    "Spacer"
+    "Inhaler"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Spacer",
    "tier": 2
   },
   {
@@ -498,9 +519,17 @@
   {
    "answer": "Hair straightener",
    "aliases": [
-    "Hair dryer",
-    "Curling iron",
-    "Electric shaver",
+    "Hairdryer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Curling iron",
+   "tier": 2
+  },
+  {
+   "answer": "Electric shaver",
+   "aliases": [
     "Shaver"
    ],
    "tier": 2
@@ -545,13 +574,22 @@
   },
   {
    "answer": "Glucose tablets",
+   "tier": 3
+  },
+  {
+   "answer": "Blood glucose meter",
    "aliases": [
-    "Jelly beans",
-    "Blood glucose meter",
     "Glucose monitor",
-    "Test strips",
-    "Insulin"
+    "Test strips"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Insulin",
+   "tier": 3
+  },
+  {
+   "answer": "Jelly beans",
    "tier": 3
   },
   {
@@ -568,8 +606,13 @@
   {
    "answer": "Calamine lotion",
    "aliases": [
-    "Calamine",
-    "After-sun",
+    "Calamine"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "After-sun",
+   "aliases": [
     "Aloe vera",
     "Aloe vera gel"
    ],

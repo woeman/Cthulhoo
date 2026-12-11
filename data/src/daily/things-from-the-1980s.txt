@@ -24,7 +24,9 @@ rules: Any event, person, invention, fashion, toy, game, show, film, band or tre
 2 Swatch | Swatch watch | Calculator watch | Casio watch | Digital watch
 2 Aerobics | Jane Fonda | Jane Fonda workout | Workout videos | Sweatbands | Lycra
 2 Break dancing | Breakdancing | Breakdance | B-boys | Hip hop | Rap | Boom box | Boombox | Ghetto blaster
-2 MTV | Music videos | Video Hits | Countdown | Molly Meldrum
+2 MTV | Music videos
+2 Video Hits
+2 Countdown | Molly Meldrum
 2 Cabbage Patch Kids | Cabbage Patch Dolls | Cabbage Patch
 2 Transformers | Optimus Prime | Megatron
 2 He-Man | He Man | Masters of the Universe | Skeletor | She-Ra | She Ra
@@ -32,10 +34,22 @@ rules: Any event, person, invention, fashion, toy, game, show, film, band or tre
 2 Teenage Mutant Ninja Turtles | TMNT | Ninja Turtles | Hero Turtles | Teenage Mutant Hero Turtles
 2 Nintendo | NES | Nintendo Entertainment System | Super Mario Bros | Mario | Zelda | Legend of Zelda | Donkey Kong
 2 Game Boy | Gameboy | Tetris
-2 Atari | Atari 2600 | Space Invaders | Arcade | Arcades | Video arcade | Galaga | Frogger | Asteroids
-2 Commodore 64 | C64 | Commodore | Amiga | ZX Spectrum | Spectrum | BBC Micro | Microbee
-2 Apple Macintosh | Macintosh | Mac | Apple Mac | IBM PC | Personal computer | MS-DOS
-2 VCR | VHS | Video recorder | Betamax | Video shop | Video store
+2 Atari | Atari 2600 | Asteroids
+2 Arcade | Arcades | Video arcade
+2 Space Invaders
+2 Galaga
+2 Frogger
+2 Commodore 64 | C64 | Commodore
+2 Amiga
+2 ZX Spectrum | Spectrum
+2 BBC Micro
+2 Microbee
+2 Apple Macintosh | Macintosh | Mac | Apple Mac | Personal computer
+2 IBM PC
+2 MS-DOS
+2 VCR | VHS | Video recorder
+2 Betamax
+2 Video shop | Video store
 2 CD | Compact disc | CD player
 2 Brick phone | Mobile phone | Car phone | Motorola DynaTAC | Mobile brick
 2 Space Shuttle | Shuttle | Columbia | Discovery
@@ -53,27 +67,68 @@ rules: Any event, person, invention, fashion, toy, game, show, film, band or tre
 2 Neighbours | Home and Away | Ramsay Street | Summer Bay
 2 Kylie Minogue | Kylie | Jason Donovan | Scott and Charlene | Charlene
 2 Men at Work | INXS | Michael Hutchence | Midnight Oil | Peter Garrett | Crowded House | Cold Chisel | Jimmy Barnes | Icehouse | Hunters and Collectors | Australian Crawl
-2 Ghostbusters | The Goonies | Goonies | Top Gun | Indiana Jones | Raiders of the Lost Ark | Dirty Dancing | The Breakfast Club | Breakfast Club | Ferris Bueller | Ferris Bueller's Day Off
+2 Ghostbusters | Goonies | Breakfast Club
+2 The Goonies
+2 Top Gun
+2 Indiana Jones | Raiders of the Lost Ark
+2 Dirty Dancing
+2 The Breakfast Club
+2 Ferris Bueller | Ferris Bueller's Day Off
 2 Die Hard | Rambo | The Terminator | Terminator | RoboCop | Robocop | Rocky IV | Gremlins | Beetlejuice
 2 Star Wars sequels | The Empire Strikes Back | Empire Strikes Back | Return of the Jedi | Ewoks
 2 Knight Rider | KITT | David Hasselhoff | The A-Team | A-Team | Mr T | Miami Vice | MacGyver | Magnum P.I. | Magnum PI
-2 Dallas | Who shot J.R. | Dynasty | Cheers | Family Ties | The Cosby Show | Golden Girls | The Golden Girls | Full House | Fraggle Rock
+2 Dallas | Who shot J.R. | The Golden Girls
+2 Dynasty
+2 Cheers
+2 Family Ties
+2 The Cosby Show
+2 Golden Girls
+2 Full House
+2 Fraggle Rock
 2 The Simpsons | Simpsons | Bart Simpson
-2 Whitney Houston | Prince | Cyndi Lauper | Bon Jovi | Guns N' Roses | Duran Duran | Wham! | Wham | George Michael | Culture Club | Boy George | Def Leppard | Bananarama | The Bangles | Queen | U2
+2 Whitney Houston | Wham
+2 Prince
+2 Cyndi Lauper
+2 Bon Jovi
+2 Guns N' Roses
+2 Duran Duran
+2 Wham! | George Michael
+2 Culture Club | Boy George
+2 Def Leppard
+2 Bananarama
+2 The Bangles
+2 Queen
+2 U2
 2 Trivial Pursuit | Pictionary
-2 BMX | BMX bikes | Skateboards | Roller skates | Rollerskates | Roller disco | Rollerblades
+2 BMX | BMX bikes | Rollerskates
+2 Skateboards
+2 Roller skates | Roller disco
+2 Rollerblades
 2 Yuppies | Yuppie | Filofax | Power suit | Power dressing | Greed is good | Wall Street film
-2 Garbage Pail Kids | Pound Puppies | Teddy Ruxpin | Glo Worm | Glow Worm | Popples | Polly Pocket | Micro Machines | Sylvanian Families
+2 Garbage Pail Kids
+2 Pound Puppies
+2 Teddy Ruxpin
+2 Glo Worm | Glow Worm
+2 Popples
+2 Polly Pocket
+2 Micro Machines
+2 Sylvanian Families
 3 Members Only jacket | Bomber jacket | Parachute pants | Hammer pants | Ra-ra skirt | Rah-rah skirt | Puffball skirt
 3 Fingerless gloves | Lace gloves | Rubber bracelets | Jelly bracelets
 3 Mohawk | Mohican | New Romantics | Goths | Goth | Punks | Preppy | Valley girl | Valspeak
-3 Synthesizer | Synth-pop | Synthpop | Keytar | Drum machine
+3 Synthesizer | Synth-pop | Synthpop
+3 Drum machine
+3 Keytar
 3 Solidarity | Lech Wałęsa | Lech Walesa
 3 Falklands War | Falklands | Miners' strike | Miners strike
 3 Tiananmen Square protests | Tiananmen Square
 3 Iran-Contra | Reagan-Gorbachev summit | Star Wars defence | Strategic Defense Initiative | SDI
 3 Old Parliament House move | New Parliament House | Parliament House Canberra | Parliament House opens
-3 Advance Australia Fair | National anthem change | Medicare | Floating the dollar | Dollar float | One dollar coin | Two dollar coin
+3 Advance Australia Fair | National anthem change
+3 Medicare
+3 Floating the dollar | Dollar float
+3 One dollar coin
+3 Two dollar coin
 3 Daryl Somers | Hey Hey It's Saturday | Hey Hey | Countdown Molly
 3 Pat Cash | Wimbledon 1987 | Allan Border | Greg Norman | The Great White Shark
 3 Ronald McDonald | Happy Meal toys | Hacky sack | Koosh ball

@@ -6,7 +6,7 @@ Rules: Any animal that carries pollen between flowers while feeding or visiting,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (84 answers)
+## Accepted now (87 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beetle — Beetles | Flower beetle | Flower chafer | Scarab | Beatle
 - Ant — Ants
 
-### Tier 2: common (28)
+### Tier 2: common (31)
 
 - Honeyeater — Honeyeaters | New Holland honeyeater
 - Lorikeet — Lorikeets | Rainbow lorikeet | Lorrikeet | Musk lorikeet
@@ -41,7 +41,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blowfly — Blowflies | Carrion fly
 - Bird — Birds
 - Carpenter bee — Carpenter bees | Blue-banded bee | Teddy bear bee
-- Mason bee — Mason bees | Leafcutter bee | Leafcutter bees | Sweat bee | Sweat bees | Stingless bee | Sugarbag bee
+- Mason bee — Mason bees
+- Leafcutter bee — Leafcutter bees
+- Sweat bee — Sweat bees
+- Stingless bee — Sugarbag bee
 - Orchid bee — Orchid bees | Euglossine bee
 - Tarantula hawk — Spider wasp
 - Hummingbird moth — Bee hawk-moth

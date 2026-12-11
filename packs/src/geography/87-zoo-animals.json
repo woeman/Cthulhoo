@@ -538,10 +538,16 @@
   {
    "answer": "Anteater",
    "aliases": [
-    "Giant anteater",
-    "Armadillo",
-    "Aardvark"
+    "Giant anteater"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Armadillo",
+   "tier": 3
+  },
+  {
+   "answer": "Aardvark",
    "tier": 3
   },
   {
@@ -677,26 +683,36 @@
   },
   {
    "answer": "Numbat",
+   "tier": 3,
    "aliases": [
-    "Bilby",
-    "Quoll",
     "Banded Anteater",
     "Walpurti",
     "Myrmecobius",
-    "Myrmecobius fasciatus",
+    "Myrmecobius fasciatus"
+   ]
+  },
+  {
+   "answer": "Bilby",
+   "tier": 3,
+   "aliases": [
     "Rabbit-eared Bandicoot",
     "Greater Bilby",
     "Bilbie",
     "Dalgyte",
     "Easter bilby",
     "Macrotis",
-    "Macrotis lagotis",
+    "Macrotis lagotis"
+   ]
+  },
+  {
+   "answer": "Quoll",
+   "tier": 3,
+   "aliases": [
     "Native Cat",
     "Dasyure",
     "Dasyurus",
     "Kwoll"
-   ],
-   "tier": 3
+   ]
   },
   {
    "answer": "Mongoose",
@@ -707,23 +723,43 @@
   },
   {
    "answer": "Ocelot",
+   "tier": 3,
    "aliases": [
-    "Serval",
-    "Lynx",
-    "Caracal",
-    "Puma",
+    "Leopardus pardalis"
+   ]
+  },
+  {
+   "answer": "Serval",
+   "tier": 3,
+   "aliases": [
+    "Leptailurus serval"
+   ]
+  },
+  {
+   "answer": "Lynx",
+   "tier": 3,
+   "aliases": [
+    "Links"
+   ]
+  },
+  {
+   "answer": "Caracal",
+   "tier": 3,
+   "aliases": [
+    "Caracal caracal",
+    "Desert lynx",
+    "Persian lynx",
+    "African lynx"
+   ]
+  },
+  {
+   "answer": "Puma",
+   "aliases": [
     "Cougar",
     "Mountain Lion",
     "Catamount",
     "Puma concolor",
-    "Pooma",
-    "Links",
-    "Leopardus pardalis",
-    "Caracal caracal",
-    "Desert lynx",
-    "Persian lynx",
-    "African lynx",
-    "Leptailurus serval"
+    "Pooma"
    ],
    "tier": 3
   },

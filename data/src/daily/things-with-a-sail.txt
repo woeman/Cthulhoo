@@ -46,8 +46,10 @@ rules: Any boat, ship, vehicle, machine, animal or thing that has a sail or sail
 3 America's Cup yacht | AC75 | Australia II
 3 Wild Oats | Wild Oats XI | Sydney to Hobart yacht | Maxi yacht | Supermaxi
 3 Windjammer | Square rigger | Square-rigger | Full-rigged ship
-3 Trireme | Triremes | Galley | Galleys | Bireme
-3 Cog | Hulk | Fluyt | Fluit
+3 Galley | Trireme | Triremes | Galleys | Bireme
+3 Cog
+3 Hulk
+3 Fluyt | Fluit
 3 Ocean racer | Ocean racing yacht
 3 Sampan | Sampans | Jangada
 6 Pearling lugger | Pearling luggers | Broome pearling lugger :: Broome's wooden pearling luggers sailed out with helmet divers who walked the sea floor gathering pearl shell.

@@ -6,7 +6,7 @@ Rules: Any machine, tool, toy or vehicle that works using toothed gear wheels, c
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (148 answers)
+## Accepted now (149 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -29,7 +29,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drill — Hand drill | Power drill | Electric drill | Cordless drill
 - Truck — Trucks | Lorry | Semi-trailer | Semi
 
-### Tier 2: common (102)
+### Tier 2: common (103)
 
 - Windmill — Windmills
 - Wind turbine — Wind turbines
@@ -51,7 +51,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Robot — Robots | Robot arm
 - Crane — Cranes | Tower crane
 - Winch — Winches
-- Elevator — Lift | Escalator
+- Elevator — Lift
+- Escalator
 - Steam engine
 - Steam train — Locomotive | Train | Trains
 - Boat — Ship | Ship's engine

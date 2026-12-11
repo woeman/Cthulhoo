@@ -6,7 +6,7 @@ Rules: Anything that is red, or mostly red, as people usually picture it.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (111 answers)
+## Accepted now (113 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stop sign — Stop signs | Red light | Traffic light | Stop light
 - Heart — Hearts | Love heart
 
-### Tier 2: common (84)
+### Tier 2: common (86)
 
 - Ladybird — Ladybug | Ladybirds
 - Santa — Santa's suit | Santa Claus | Father Christmas
@@ -48,7 +48,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tulip
 - Red tulip
 - Mars — The Red Planet
-- Uluru — Ayers Rock | Red Centre | Outback dirt | Red dirt
+- Uluru — Ayers Rock | Red Centre
+- Red dirt — Outback dirt
 - Rudolph's nose — Clown nose | Rudolph
 - Robin — Robin redbreast
 - Cardinal
@@ -106,7 +107,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arsenal
 - Sydney Swans
 - Red Sox
-- Chinese lantern — Red envelope | Lucky envelope | Ang pow | Hongbao
+- Chinese lantern
+- Red envelope — Lucky envelope | Ang pow | Hongbao
 - Firefighter's helmet — Fire helmet
 
 ### Tier 3: known to fans (17)

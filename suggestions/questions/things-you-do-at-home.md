@@ -6,7 +6,7 @@ Rules: Any everyday activity people do at home, from chores and meals to hobbies
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (64 answers)
+## Accepted now (65 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Set the table — Clear the table | Lay the table
 - Get dressed — Change clothes | Put on pyjamas | Get changed
 - Brush hair — Do my hair | Wash hair | Dry my hair
-- Talk — Chat | Talk to family | Family time | Hang out | Spend time with family
+- Talk — Chat | Talk to family | Family time | Hang out | Spend time with family | Talking
 - Phone — Use my phone | Text | Texting | Call friends | FaceTime | Video call | Scroll | Social media | TikTok | YouTube
 - Music — Listen to music | Play music | Sing | Singing | Dance | Dancing
 - Draw — Drawing | Paint | Painting | Colouring in | Colouring | Art | Craft | Crafts
@@ -48,7 +48,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Make a snack — Snack | Snacking | Make a sandwich | Make toast | Make a cuppa | Make tea | Make coffee
 - Have friends over — Sleepover | Sleepovers | Visitors | Have guests | Party | Parties | Birthday party
 - Wash the car — Clean the car
-- Shopping online — Online shopping | Order food | Order takeaway | Uber Eats | Get takeaway
+- Shopping online — Online shopping | Order food | Order takeaway | Uber Eats | Get takeaway | Shop online
 - Pay bills — Bills | Budget | Paperwork
 - Fix things — Repairs | DIY | Fix the tap | Change a light bulb | Odd jobs
 - Write — Writing | Diary | Journal | Write a story
@@ -65,7 +65,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wrap presents — Wrapping presents
 - Look after siblings — Babysit | Babysitting | Look after the baby | Change nappies
 
-### Tier 3: known to fans (14)
+### Tier 3: known to fans (15)
 
 - Clean the bathroom — Clean the toilet | Scrub the shower
 - Clean the windows — Wipe the benches | Wipe the table
@@ -80,7 +80,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Home school — Online school | Remote learning
 - Play with slime — Make slime
 - Watch the footy — Watch sport | Watch the cricket
-- Grow vegies — Grow vegetables | Veggie patch | Compost
+- Grow vegies — Grow vegetables | Veggie patch
+- Compost
 
 ### Tier 6: rare jackpots (1)
 

@@ -162,10 +162,16 @@
   {
    "answer": "Elsa",
    "aliases": [
-    "Frozen",
-    "Olaf",
-    "Anna"
+    "Frozen"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Olaf",
+   "tier": 2
+  },
+  {
+   "answer": "Anna",
    "tier": 2
   },
   {
@@ -187,11 +193,19 @@
     "Slushy",
     "Slurpee",
     "Frozen Coke",
-    "Slush puppy",
-    "Thickshake",
-    "Milkshake",
-    "Smoothie"
+    "Slush puppy"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Milkshake",
+   "aliases": [
+    "Thickshake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smoothie",
    "tier": 2
   },
   {
@@ -234,8 +248,13 @@
    "aliases": [
     "Air con",
     "Air conditioning",
-    "AC",
-    "Fan",
+    "AC"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fan",
+   "aliases": [
     "Cooler fan"
    ],
    "tier": 2
@@ -326,10 +345,18 @@
    "answer": "A cold",
    "aliases": [
     "Common cold",
-    "Flu",
-    "Sniffles",
+    "Sniffles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flu",
+   "tier": 2
+  },
+  {
+   "answer": "Shivers",
+   "aliases": [
     "Chills",
-    "Shivers",
     "Shivering"
    ],
    "tier": 2
@@ -611,14 +638,33 @@
   },
   {
    "answer": "Beanie",
+   "tier": 2
+  },
+  {
+   "answer": "Gloves",
    "aliases": [
-    "Gloves",
-    "Scarf",
-    "Mittens",
-    "Winter coat",
-    "Puffer jacket",
-    "Earmuffs",
-    "Ugg boots",
+    "Mittens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scarf",
+   "tier": 2
+  },
+  {
+   "answer": "Winter coat",
+   "aliases": [
+    "Puffer jacket"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Earmuffs",
+   "tier": 2
+  },
+  {
+   "answer": "Ugg boots",
+   "aliases": [
     "Uggs"
    ],
    "tier": 2

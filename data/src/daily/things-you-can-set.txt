@@ -43,7 +43,10 @@ rules: Anything you can set or that can set: clocks and timers, goals and rules,
 3 Ball rolling | The ball rolling | Wheels in motion | The wheels in motion
 2 Password | Passwords | PIN | Pin number | Passcode | Code
 2 Ringtone | Wallpaper | Settings | Preferences | Profile | Phone settings
-2 Thermostat | Temperature | Air conditioner | Aircon | Heater | Oven | Oven temperature
+2 Thermostat | Temperature
+2 Air conditioner | Aircon
+2 Heater
+2 Oven | Oven temperature
 3 Cruise control | GPS | Sat nav | Satnav | Navigation
 3 Place | Places | Place setting | Cutlery | Knives and forks
 3 Board | Chessboard | Chess pieces | Pieces | Game | Board game

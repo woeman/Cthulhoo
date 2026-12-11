@@ -6,27 +6,29 @@ Rules: Anything with a screen, from glowing displays to the mesh kind on doors, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (57 answers)
+## Accepted now (66 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (11)
 
 - Phone — Phones | Mobile | Mobile phone | Smartphone | Cell phone | iPhone | Android | Fone | Samsung
 - TV — Television | Telly | Televisions | Smart TV | Flat screen | Tele
 - Computer — Computers | PC | Desktop | Desktop computer | Monitor | Computer monitor | Computor | Compooter
 - Laptop — Laptops | Notebook | MacBook | Chromebook | Labtop
-- iPad — Tablet | Tablets | iPads | Kindle | E-reader | Samsung tablet
-- Nintendo Switch — Switch | Game Boy | Nintendo DS | DS | 3DS | Handheld console | PSP | Steam Deck
+- Tablet — iPad | Tablets | iPads | Ereader | Samsung tablet
+- Kindle
+- Handheld console — Nintendo Switch | Switch | Game Boy | Nintendo DS | DS | 3DS | PSP | Steam Deck
 - Watch — Smartwatch | Apple Watch | Fitbit | Digital watch | Watches
 - Cinema — Movie theatre | Movie theater | Movies | Picture theatre | Pictures | Drive-in | Movie screen | IMAX
 - Calculator — Calculators | Calculater | Calulator | Graphics calculator
 - Microwave — Microwaves | Microwave oven
 
-### Tier 2: common (31)
+### Tier 2: common (35)
 
 - Car — Cars | Car screen | Car dashboard | GPS | Sat nav | Reversing camera | Dashboard
-- ATM — Cash machine | Eftpos machine | Eftpos | Card machine | Payment terminal | Self-checkout
+- ATM — Cash machine | Self checkout
+- Eftpos machine — Eftpos | Card machine | Payment terminal
 - Camera — Cameras | Digital camera | Video camera | Camcorder | GoPro
 - Projector — Projector screen | Smartboard | Interactive whiteboard | Promethean board
 - Arcade machine — Arcade game | Arcade | Pinball machine | Vending machine
@@ -45,27 +47,34 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Satellite phone — Walkie-talkie | Radio | Digital radio | Clock radio | Alarm clock | Digital clock
 - Thermometer — Digital thermometer | Thermostat | Air conditioner remote | Aircon remote
 - Scales — Bathroom scales | Kitchen scales | Weighing scales
-- Hospital monitor — Heart monitor | Ultrasound | Ultrasound machine | X-ray screen | Medical monitor
+- Hospital monitor — Heart monitor | Medical monitor
+- Ultrasound — Ultrasound machine
+- X-ray screen
 - Cash register — Till | Point of sale | POS
 - Printer — Photocopier | Copier | Fax machine
 - VR headset — Virtual reality headset | Oculus | Meta Quest | VR goggles
 - Drone controller — Drone remote
-- Tamagotchi — Virtual pet | Electronic toy | LeapFrog | Kids tablet
+- Tamagotchi — Virtual pet | Electronic toy
+- LeapFrog — Kids tablet
 - Digital photo frame — Photo frame | E-ink display
 - Lift — Elevator | Lift display
 - Smart speaker — Echo Show | Google Nest Hub | Nest Hub
 - Taxi meter — Parking meter | Parking machine | Ticket machine | Opal machine | Myki machine
 - Petrol pump — Bowser | Fuel pump
 
-### Tier 3: known to fans (15)
+### Tier 3: known to fans (19)
 
-- Speedometer — Odometer | Fuel gauge
+- Speedometer
+- Odometer
+- Fuel gauge
 - Oscilloscope — Sonar | Radar | Radar screen | Fish finder | Depth sounder
 - Spacecraft — Space station | Cockpit | Plane cockpit | Flight simulator
 - Sieve — Sifter | Mesh screen | Garden sieve | Gold pan | Screen printing | Silk screen
 - Smart glasses — Google Glass | Head-up display | HUD
 - E-book reader — Kobo | Nook
-- Pager — Beeper | PDA | Palm Pilot | BlackBerry
+- Pager — Beeper
+- PDA — Palm Pilot
+- BlackBerry
 - Game & Watch — Etch A Sketch | Magna Doodle | Lite-Brite
 - Smart mirror
 - Blood pressure machine — Blood glucose meter | Pulse oximeter

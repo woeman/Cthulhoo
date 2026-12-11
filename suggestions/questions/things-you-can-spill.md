@@ -6,7 +6,7 @@ Rules: Anything that can be spilled, from drinks, powders and little loose bits 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (102 answers)
+## Accepted now (105 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Secret — Secrets | Secretes | Secrats
 - Tea — Cup of tea | Cuppa | Tee
 
-### Tier 2: common (41)
+### Tier 2: common (44)
 
 - Soft drink — Coke | Lemonade | Fizzy drink | Soda | Pop | Cola | Fanta | Sprite | Pepsi
 - Spill the tea — Gossip | Goss | Rumours | Rumors
@@ -55,7 +55,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Guts — Spill your guts | Your guts
 - Wine — Red wine | Glass of wine
 - Slime — Goo | Gloop
-- Shampoo — Conditioner | Body wash | Soap | Liquid soap
+- Shampoo
+- Conditioner
+- Body wash
+- Soap — Liquid soap
 - Perfume — Cologne | Aftershave
 - Yoghurt — Yogurt | Custard
 - Honey — Syrup | Maple syrup | Golden syrup

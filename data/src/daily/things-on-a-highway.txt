@@ -32,7 +32,7 @@ rules: Anything commonly seen on, over or beside a major road, from road marking
 2 Street lights | Streetlights | Lights | Light poles | Lamp posts | Lamp poles
 2 Cat's eyes | Cats eyes | Reflectors | Road reflectors | Raised pavement markers | Guide posts | Guideposts | White posts
 2 Rumble strips | Rumble strip | Audio tactile line | Wake-up line | Vibraline
-2 Roundabout | Roundabouts | Intersection | Intersections | Traffic lights | Interchange | Cloverleaf | Junction
+2 Intersection | Roundabout | Roundabouts | Intersections | Traffic lights | Interchange | Cloverleaf | Junction
 2 Tunnels | Tunnel | Motorway tunnel
 2 Fences | Fence | Noise walls | Noise barriers | Sound walls | Wildlife fences | Animal fences
 2 Emergency phones | Emergency phone | SOS phone | Help phone | Roadside phone
@@ -59,7 +59,9 @@ rules: Anything commonly seen on, over or beside a major road, from road marking
 3 Speed humps | Chicane | Chicanes | Slow points
 3 Truckies | Truck drivers | CB radios | Truckie
 3 Dust | Smoke | Bushfire | Fog | Mist | Rain | Sun glare | Heat haze | Mirage
-3 Wind turbines | Wind farms | Power lines | Powerlines | Transmission towers | Pylons | Silos | Grain silos
+3 Wind turbines | Wind farms | Powerlines
+3 Power lines | Transmission towers | Pylons
+3 Silos | Grain silos
 3 Picnic tables | BBQs | Public toilets | Toilets | Dump point | Water tap
 3 Hazard markers | Chevron signs | Chevrons | Curve signs | Corner signs | Winding road sign
 3 Give way sign | Stop sign | Merge sign | Merge lane | Zip merge | Lane ends sign

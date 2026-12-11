@@ -53,7 +53,9 @@ rules: Any animal, wild or kept, for which fish is a big part of its diet. Group
 2 Electric eel | Electric eels
 2 Arapaima | Pirarucu
 2 Catfish | Wels catfish | Cat fish
-2 Walleye | Zander | Perch | Redfin
+2 Walleye
+2 Zander
+2 Perch | Redfin
 2 Snakehead | Snakeheads
 2 Gar | Alligator gar | Longnose gar | Garfish
 2 Bluefish | Tailor
@@ -76,7 +78,11 @@ rules: Any animal, wild or kept, for which fish is a big part of its diet. Group
 2 Tiger | Tigers | Bengal tiger
 2 Polar bear | Polar bears
 2 Sperm whale | Sperm whales
-2 Humpback whale | Humpback | Minke whale | Fin whale | Bryde's whale | Sei whale
+2 Humpback whale | Humpback
+2 Minke whale
+2 Fin whale
+2 Bryde's whale
+2 Sei whale
 2 Beluga | Beluga whale | Belugas | White whale
 2 Narwhal | Narwhals | Narwal
 2 Porpoise | Porpoises | Harbour porpoise | Vaquita

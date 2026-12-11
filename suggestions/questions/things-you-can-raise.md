@@ -6,7 +6,7 @@ Rules: Anything that goes with the verb "raise": things you lift, increase, brin
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (59 answers)
+## Accepted now (60 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Animals — Cattle | Sheep | Chickens | Pigs | Livestock | Horses | Pets | Puppies | Calves
 - Your eyebrows — Eyebrows | Eyebrow
 
-### Tier 2: common (31)
+### Tier 2: common (32)
 
 - A glass — Toast | Cup | Your glass | Mug
 - Wages — Pay | Salary | Pay rise | Minimum wage | Pocket money | Allowance
@@ -32,7 +32,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The roof — Roof off | Raise the roof
 - A building — Barn | House | Tower | Wall | Walls | Frame
 - Your arm — Arm | Arms | Leg | Legs | Your feet | Feet | Head | Your head | Chin
-- A sail — Sails | Mainsail | Anchor | Mast
+- A sail — Sails | Mainsail | The anchor
+- Mast
 - A wreck — Shipwreck | Ship | Sunken ship | Mary Rose
 - Bread — Dough | Loaf | Cake | Rise
 - The stakes — The bet | Bid | Ante | Pot

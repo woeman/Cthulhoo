@@ -6,7 +6,7 @@ Rules: Anything people commonly leave behind at school, on transport or at an ev
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (60 answers)
+## Accepted now (62 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -58,9 +58,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Camera — Cameras | GoPro
 - Sunscreen — Sun cream | Sunblock
 
-### Tier 3: known to fans (17)
+### Tier 3: known to fans (19)
 
-- Dentures — False teeth | Retainer | Mouthguard case | Plate
+- Dentures — False teeth | Plate
+- Retainer
+- Mouthguard case
 - Crutches — Walking stick | Cane | Wheelchair
 - Wedding ring — Engagement ring
 - Cash — Money | Coins | Notes | Envelope of cash

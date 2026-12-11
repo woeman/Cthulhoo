@@ -180,10 +180,20 @@
    "answer": "Slippers",
    "aliases": [
     "Slipper",
-    "Ugg boots",
-    "Uggs",
-    "Fluffy slippers",
-    "Socks",
+    "Fluffy slippers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ugg boots",
+   "aliases": [
+    "Uggs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Socks",
+   "aliases": [
     "Bed socks",
     "Fluffy socks"
    ],
@@ -322,11 +332,22 @@
    "aliases": [
     "Playdough",
     "Clay",
-    "Plasticine",
-    "Slime",
-    "Kinetic sand",
-    "Putty",
-    "Silly putty"
+    "Plasticine"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slime",
+   "tier": 2
+  },
+  {
+   "answer": "Kinetic sand",
+   "tier": 2
+  },
+  {
+   "answer": "Silly putty",
+   "aliases": [
+    "Putty"
    ],
    "tier": 2
   },
@@ -370,11 +391,21 @@
   {
    "answer": "Beanbag",
    "aliases": [
-    "Bean bags",
-    "Couch",
+    "Bean bags"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Couch",
+   "aliases": [
     "Sofa",
-    "Lounge",
-    "Armchair",
+    "Lounge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Armchair",
+   "aliases": [
     "Recliner"
    ],
    "tier": 2
@@ -555,16 +586,41 @@
   },
   {
    "answer": "Elmo",
+   "tier": 2
+  },
+  {
+   "answer": "Snoopy",
+   "tier": 2
+  },
+  {
+   "answer": "Winnie the Pooh",
    "aliases": [
-    "Snoopy",
-    "Pooh",
-    "Winnie the Pooh",
-    "Paddington",
-    "Care Bears",
-    "Care Bear",
-    "Totoro",
-    "Kirby",
-    "Baby Yoda",
+    "Pooh"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Paddington",
+   "tier": 2
+  },
+  {
+   "answer": "Care Bears",
+   "aliases": [
+    "Care Bear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Totoro",
+   "tier": 2
+  },
+  {
+   "answer": "Kirby",
+   "tier": 2
+  },
+  {
+   "answer": "Baby Yoda",
+   "aliases": [
     "Grogu"
    ],
    "tier": 2

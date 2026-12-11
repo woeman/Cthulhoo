@@ -65,7 +65,9 @@ rules: Any real word doctors and nurses use about illness, the body or treatment
 2 Cream | Ointment | Lotion
 2 Inhaler | Puffer | Ventolin | Asthma puffer
 2 Insulin
-2 Paracetamol | Ibuprofen | Aspirin | Panadol | Nurofen
+2 Paracetamol | Panadol
+2 Ibuprofen | Nurofen
+2 Aspirin
 2 Asthma
 2 Diabetes | Diabetic
 2 Cancer | Tumour | Tumor
@@ -73,7 +75,8 @@ rules: Any real word doctors and nurses use about illness, the body or treatment
 2 Pneumonia | Bronchitis
 2 Flu | Influenza | Cold | Common cold
 2 Rash | Hives | Itch | Itchy
-2 Nausea | Vomiting | Vomit | Spew
+2 Nausea
+2 Vomiting | Vomit | Spew
 2 Diarrhoea | Diarrhea | Constipation
 2 Dehydration | Dehydrated
 2 Headache | Migraine
@@ -168,7 +171,9 @@ rules: Any real word doctors and nurses use about illness, the body or treatment
 3 Incision
 3 Scalpel
 3 Forceps
-3 Sterile | Sterilise | Sterilize | Antiseptic | Disinfectant
+3 Sterile | Sterilise | Sterilize
+3 Antiseptic
+3 Disinfectant
 3 Hygiene | Hand hygiene | Hand washing
 3 Quarantine | Isolation
 3 Herd immunity

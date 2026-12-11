@@ -19,10 +19,17 @@ section: Trade
 2 Barge | Barges | River boat | Paddle steamer | Riverboat | Canal boat | Narrowboat | Ferry | Ferries | Tugboat | Tug
 2 Tanker | Oil tanker | Supertanker | LNG carrier | Bulk carrier | Ore carrier | Roll-on roll-off | Ro-ro | Car carrier
 2 Shipping container | Containers | Containerisation | Container | Intermodal | Shipping containers :: Malcom McLean's first container ship sailed from New Jersey to Houston in 1956. Loading costs fell by more than 90 per cent.
-2 Forklift | Forklifts | Pallet jack | Pallets | Crane | Cranes | Conveyor belt | Conveyor | Trolley | Hand truck | Dolly | Wheelbarrow
+2 Forklift | Forklifts
+2 Pallet jack
+2 Pallets
+2 Crane | Cranes
+2 Conveyor belt | Conveyor
+2 Hand truck | Trolley | Dolly
+2 Wheelbarrow
 2 Walking | On foot | Carrying | By hand | Porters | Porter | Sherpas | Backpack
 2 Food delivery | Uber Eats | DoorDash | Menulog | Deliveroo | Delivery apps
-2 Freight forwarder | Freight forwarding | Logistics | Supply chain | Warehousing | Distribution centre | Warehouse
+2 Freight forwarder | Freight forwarding | Logistics | Supply chain
+2 Warehouse | Warehousing | Distribution centre
 2 Helicopter | Helicopters | Airship | Zeppelin | Blimp | Hot air balloon
 2 Sled | Sledge | Dog sled | Sleigh | Reindeer | Santa
 2 Rocket | Rockets | Spacecraft | Cargo spacecraft | Space freight

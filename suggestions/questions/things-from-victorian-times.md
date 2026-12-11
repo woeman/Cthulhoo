@@ -6,7 +6,7 @@ Rules: Any real person, object, invention, place, event or custom from Britain a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (252 answers)
+## Accepted now (257 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chimney sweep — Chimney sweeps | Climbing boys | Sweep
 - Gas lamp — Gas lamps | Gaslight | Gas lights | Gas lighting | Lamplighter
 
-### Tier 2: common (162)
+### Tier 2: common (167)
 
 - Crinoline — Crinolines | Hoop skirt | Bustle | Bustles
 - Great Exhibition — Great Exhibition of 1851 | 1851 Exhibition
@@ -120,7 +120,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fountain pen — Dip pen | Quill | Ink well
 - Typewriter — Typewriters
 - Sewing machine — Singer sewing machine
-- Phonograph — Gramophone | Thomas Edison | Edison
+- Phonograph — Thomas Edison | Edison
+- Gramophone
 - Pneumatic tyre — Dunlop | John Boyd Dunlop
 - Postal service — Royal Mail | Penny Post | Rowland Hill
 - Anaesthetic — Chloroform | Ether
@@ -171,13 +172,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gothic Revival — Neo-Gothic
 - Terraced houses — Terrace houses | Terrace house
 - Back-to-back houses — Slums | Slum
-- Outhouse — Chamber pot | Privy
+- Outhouse — Privy
+- Chamber pot
 - Flushing toilet — Water closet | WC
 - Tin bath — Bath by the fire
 - Coal fire — Fireplace | Range | Kitchen range
 - Oil lamp — Candles | Candle
 - Icebox
-- Mangle — Washboard | Wash day | Copper
+- Mangle — Wash day
+- Washboard
+- Copper
 - Flat iron — Smoothing iron
 - Lace — Lace doilies
 - Aspidistra
@@ -185,7 +189,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Taxidermy — Stuffed animals | Bell jar
 - Séance — Seances | Spiritualism | Ouija board
 - Phrenology
-- Freak show — Circus | Barnum
+- Freak show — Barnum
+- Circus
 - Jumbo the elephant — Jumbo
 
 ### Tier 3: known to fans (79)

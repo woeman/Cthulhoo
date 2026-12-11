@@ -15,8 +15,9 @@ rules: Anything people commonly lose or misplace, like keys, socks, the TV remot
 1 Hat | School hat | Cap | Beanie | Hats
 1 Jumper | Sweater | Jacket | Hoodie | School jumper | Coat | Cardigan
 2 Hair tie | Hair ties | Hair elastic | Scrunchie | Bobby pin | Bobby pins | Hair clip | Hairclip | Headband
-2 Earring | Earrings | Ring | Rings | Wedding ring | Necklace | Bracelet | Jewellery | Jewelry | Watch
-2 Earbuds | AirPods | Air Pods | Headphones | Earphones | Ear buds | Charger | Phone charger | Cable
+2 Jewellery | Earring | Earrings | Ring | Rings | Wedding ring | Necklace | Bracelet | Jewelry | Watch
+2 Earbuds | AirPods | Air Pods | Headphones | Earphones | Ear buds
+2 Charger | Phone charger | Cable
 2 Lunchbox | Lunch box | Drink bottle | Water bottle | Lunch | Container | Tupperware | Tupperware lid | Lid
 2 Library book | Library books | Book | Books | Homework | Assignment | Notes | Permission slip | Note
 2 Ticket | Tickets | Bus ticket | Train ticket | Opal card | Myki | Go card | Travel card | Boarding pass | Receipt
@@ -60,7 +61,8 @@ rules: Anything people commonly lose or misplace, like keys, socks, the TV remot
 2 Hairbrush | Comb | Brush
 2 Lip balm | Lip gloss | Lipstick | Chapstick
 2 Spoon | Teaspoon | Fork | Cutlery
-2 USB | USB stick | Thumb drive | Memory stick | Flash drive | SD card | Memory card
+2 USB | USB stick | Thumb drive | Memory stick | Flash drive
+2 SD card | Memory card
 2 Stylus | Apple Pencil | Pen lid | Lid of the pen | Pen cap
 2 Calculator
 2 Ruler
@@ -78,7 +80,9 @@ rules: Anything people commonly lose or misplace, like keys, socks, the TV remot
 3 Accent | Your accent
 3 Lucky charm | Good luck charm | Rabbit's foot
 3 Engagement ring | Signet ring
-3 Cufflink | Cufflinks | Tie clip | Brooch
+3 Cufflink | Cufflinks
+3 Tie clip
+3 Brooch
 3 Collar | Dog collar | Pet tag
 3 Season ticket
 2 Bookmark | Bookmarks

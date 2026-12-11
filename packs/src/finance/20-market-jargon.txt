@@ -22,7 +22,8 @@ section: Markets
 2 Volatility | Volatile | VIX | Fear index | Fear gauge | Choppy | Whipsaw | Whipsawed | Sideways | Sideways market | Range bound | Range-bound | Trading range
 2 Bid | Ask | Bid-ask spread | Offer | Spread | Bid price | Ask price | Asking price | Bid and ask
 2 Market order | Limit order | Stop loss | Stop-loss | Stop order | Stop-loss order | Trailing stop | Order
-2 Liquidity | Liquid | Illiquid | Volume | Turnover
+2 Liquidity | Liquid | Illiquid
+2 Volume | Turnover
 2 Hedge | Hedging | Hedge fund | Hedged
 2 Diversification | Diversify | Diversified | Don't put all your eggs in one basket
 2 Capital gain | Capital gains | Capital loss | Profit | Return | Returns | Yield | Gains | Losses
@@ -49,7 +50,9 @@ section: Markets
 2 Unicorn | Unicorns | Decacorn
 2 FOMO | Fear of missing out | Panic selling | Panic buying | Capitulation | Herd mentality | Fear and greed
 2 Pump and dump | Pump-and-dump | Ramping | Ramp | Ponzi | Ponzi scheme | Market manipulation | Wash trading | Spoofing | Pumping | Dumping | Rug pull | Rugpull
-2 Retail investor | Retail investors | Mum and dad investors | Mom and pop investors | Institutional investor | Institutional investors | Smart money | Dumb money | Whale | Whales
+2 Retail investor | Retail investors | Mum and dad investors | Mom and pop investors | Dumb money
+2 Institutional investor | Institutional investors | Smart money
+2 Whale | Whales
 2 Day trading | Day trader | Day traders | Swing trading | Scalping | Momentum trading | Algorithmic trading | Algo trading | High-frequency trading | HFT | Quant | Quants
 2 Bonds | Bond | Fixed income | Yield curve | Inverted yield curve | Treasuries
 3 Ex-dividend | Ex dividend | Ex-date | Record date | Franking credits | Franked dividend | Fully franked

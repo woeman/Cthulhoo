@@ -301,26 +301,46 @@
    "answer": "Sunroom",
    "aliases": [
     "Conservatory",
-    "Verandah",
-    "Veranda",
-    "Balcony",
-    "Patio",
-    "Deck",
     "Alfresco",
     "Solarium",
     "Orangery",
     "Florida room",
     "Lanai",
     "Pergola",
-    "Terrace",
-    "Courtyard",
-    "Enclosed verandah",
     "Back porch",
     "Garden room",
     "Greenhouse",
     "Winter garden",
     "Loggia"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Verandah",
+   "aliases": [
+    "Veranda",
+    "Enclosed verandah"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Balcony",
+   "tier": 3
+  },
+  {
+   "answer": "Patio",
+   "tier": 3
+  },
+  {
+   "answer": "Deck",
+   "tier": 3
+  },
+  {
+   "answer": "Terrace",
+   "tier": 3
+  },
+  {
+   "answer": "Courtyard",
    "tier": 3
   },
   {

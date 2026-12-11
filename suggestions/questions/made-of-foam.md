@@ -6,7 +6,7 @@ Rules: Any everyday item made mostly of foam, such as foam rubber, polystyrene, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (65 answers)
+## Accepted now (67 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -53,13 +53,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Camping mat — Sleeping mat | Swag mattress | Roll mat
 - Gym crash mat — Crash mat | High jump mat | Landing mat | Bouldering mat
 
-### Tier 3: known to fans (23)
+### Tier 3: known to fans (25)
 
 - Foam glider — Polystyrene plane | Foam plane | Glider
 - Fishing float — Float | Floats | Bobber | Rod handle
 - Handlebar grips — Bike grips | Grips | Racquet grip
 - Cricket bat grip — Bat handle
-- Armrest — Headrest | Car headrest | Seat
+- Armrest
+- Headrest — Car headrest
+- Seat
 - Mousepad — Wrist rest
 - Draught stopper — Window seal | Door seal | Weather strip
 - Bean bag filling — Beanbag beans | Polystyrene balls | Filling | Stuffing

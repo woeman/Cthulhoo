@@ -6,7 +6,7 @@ Rules: Anything linked with Christmas: food, decorations, characters, songs, cus
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (53 answers)
+## Accepted now (72 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,10 +24,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Turkey — Roast turkey
 - Ham — Christmas ham | Glazed ham
 
-### Tier 2: common (30)
+### Tier 2: common (47)
 
 - Pudding — Christmas pudding | Plum pudding | Figgy pudding | Christmas pud
-- Pavlova — Pav | Trifle | Christmas cake | Fruit cake | Mince pies | Mince pie | Gingerbread | Gingerbread man | Gingerbread house | Candy cane | Candy canes | Shortbread | Panettone | Yule log | Stollen
+- Pavlova — Pav
+- Trifle
+- Christmas cake — Fruit cake
+- Mince pies — Mince pie
+- Gingerbread — Gingerbread man | Gingerbread house
+- Candy cane — Candy canes
+- Shortbread
+- Panettone
+- Yule log
+- Stollen
 - Bon bons — Crackers | Christmas crackers | Paper hats | Paper crown | Bad jokes
 - Elves — Elf | Santa's elves | Elf on the Shelf
 - Snow — Snowman | Snowflake | Snowflakes | Sleigh | Sleigh bells
@@ -45,8 +54,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Christmas card — Christmas cards | Cards
 - North Pole — Workshop | Toy workshop | Naughty list | Nice list | Naughty or nice
 - Chimney — Fireplace | Milk and cookies | Carrots for the reindeer | Biscuits for Santa
-- Grinch — Scrooge | Ebenezer Scrooge | Frosty | Frosty the Snowman | Mrs Claus | Kevin McCallister | Home Alone | Elf film | Love Actually
-- Eggnog — Mulled wine | Champagne | Bubbly
+- Grinch
+- Scrooge — Ebenezer Scrooge
+- Frosty — Frosty the Snowman
+- Mrs Claus
+- Home Alone — Kevin McCallister
+- Elf film
+- Love Actually
+- Eggnog
+- Mulled wine
+- Champagne — Bubbly
 - Christmas jumper — Ugly sweater | Christmas sweater | Santa hat | Reindeer antlers
 - Secret Santa — Kris Kringle swap | White elephant
 - Holidays — School holidays | Summer holidays
@@ -57,7 +74,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toys — Bike | New bike
 - Merry Christmas — Happy Christmas | Feliz Navidad | Ho ho ho | Season's greetings | Happy holidays
 
-### Tier 3: known to fans (11)
+### Tier 3: known to fans (13)
 
 - Hanukkah
 - Kwanzaa
@@ -67,7 +84,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boxing Day leftovers — Leftovers | Turkey sandwich
 - Christmas Island
 - Nutcracker
-- Myrrh — Frankincense | Gold
+- Myrrh
+- Frankincense
+- Gold
 - Pantomime — Panto
 - King's speech — Queen's speech | Royal Christmas message
 

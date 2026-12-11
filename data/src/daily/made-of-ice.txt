@@ -19,7 +19,9 @@ rules: Anything made mostly of frozen water, natural or made by people, from ice
 3 Ice shelf | Ice shelves | Ross Ice Shelf
 2 Frozen lake | Frozen pond | Frozen river | Frozen waterfall
 2 Snowflake | Snowflakes | Snow | Snowball | Snowballs | Snowman
-2 Slushie | Slushy | Slurpee | Slush | Snow cone | Snowcone | Shaved ice | Granita
+2 Slushie | Slushy | Slurpee | Slush | Snowcone
+2 Snow cone | Shaved ice
+2 Granita
 2 Ice pack | Icepack | Cold pack
 3 Ice bath | Ice tub | Ice water
 3 Ice lantern | Ice candle holder | Ice luminary
@@ -37,7 +39,8 @@ rules: Anything made mostly of frozen water, natural or made by people, from ice
 2 Black ice | Road ice | Icy road
 2 Frozen puddle | Icy puddle
 3 Ice crystals | Ice crystal | Ice fog | Diamond dust
-2 Sleet | Freezing rain | Graupel
+2 Sleet | Freezing rain
+2 Graupel
 3 Ice storm | Ice glaze | Glaze ice
 3 Ice slide | Ice slope | Toboggan run | Bobsled track | Luge track
 3 Ice stupa | Artificial glacier

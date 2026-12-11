@@ -6,7 +6,7 @@ Rules: Any famous real person from the past who is no longer living, known for a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (122 answers)
+## Accepted now (124 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -120,9 +120,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bob Marley — Marley
 - King Arthur — Robin Hood
 
-### Tier 3: known to fans (17)
+### Tier 3: known to fans (19)
 
-- Mary Seacole — Edith Cavell | Grace Darling
+- Mary Seacole
+- Edith Cavell
+- Grace Darling
 - Mary Anning
 - Ada Lovelace — Charles Babbage
 - Hypatia

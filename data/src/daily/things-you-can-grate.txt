@@ -50,8 +50,13 @@ rules: Any food (or common kitchen ingredient) people rub on a grater, zester or
 3 Bread | Stale bread | Breadcrumbs | Crusts
 3 Hard-boiled egg | Boiled egg | Egg | Eggs
 3 Mango | Green mango | Green papaya | Papaya
-3 Kohlrabi | Turnip | Swede
-3 Jicama | Yam | Cassava | Taro
+3 Kohlrabi
+3 Turnip
+3 Swede
+3 Jicama
+3 Yam
+3 Cassava
+3 Taro
 3 Cauliflower | Cauliflower rice | Broccoli stalk | Broccoli
 3 Fennel | Fennel bulb
 3 Shallots | Shallot | Leek
@@ -59,7 +64,9 @@ rules: Any food (or common kitchen ingredient) people rub on a grater, zester or
 3 Biscuits | Cookies
 3 Frozen fruit | Frozen banana
 3 Tofu | Frozen tofu
-3 Grapefruit | Grapefruit zest | Mandarin | Mandarin zest | Yuzu
+3 Grapefruit | Grapefruit zest
+3 Mandarin | Mandarin zest
+3 Yuzu
 3 Bonito | Katsuobushi | Bonito flakes
 3 Palm sugar | Jaggery | Piloncillo
 3 Licorice root | Liquorice root

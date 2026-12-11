@@ -18,19 +18,31 @@ rules: Anything kept in a home garage or backyard shed, by its everyday name.
 1 Spider | Spiders | Spider webs | Cobwebs | Cobweb | Huntsman | Redback | Daddy long legs | Spiderweb | Spidder
 2 Saw | Saws | Hand saw | Handsaw | Hacksaw | Circular saw | Jigsaw | Chainsaw | Chain saw | Power saw
 2 Nails | Screws | Nuts and bolts | Bolts | Washers | Nail | Screw | Jar of screws
-2 Pliers | Pincers | Pinchers | Multigrips | Vice grips | Vice | Bench vice | Clamps | Clamp | G-clamp
+2 Pliers | Pincers | Pinchers | Multigrips | Vice grips
+2 Vice | Bench vice
+2 Clamps | Clamp | G-clamp
 2 Tape measure | Measuring tape | Tape | Ruler | Spirit level | Level | Square | Set square
 2 Sandpaper | Sander | Orbital sander | Belt sander | Sand paper | Steel wool | File
 2 Glue | Superglue | Super glue | Wood glue | PVA | Silicone | Caulk | Caulking gun | Glue gun | Hot glue gun
-2 Duct tape | Gaffer tape | Masking tape | Electrical tape | Sticky tape | Packing tape | Duck tape | Gaffa tape | Gaffa
-2 WD-40 | WD40 | Lubricant | Oil can | Grease | Oil | Motor oil | Engine oil :: The magic can that fixes everything.
+2 Duct tape | Gaffer tape | Duck tape | Gaffa tape | Gaffa
+2 Masking tape
+2 Electrical tape
+2 Sticky tape
+2 Packing tape
+2 Lubricant | WD-40 | WD40 | Oil can | Grease | Oil | Motor oil | Engine oil :: The magic can that fixes everything.
 2 Petrol | Petrol can | Jerry can | Fuel can | Gas can | Jerrycan | Diesel
 2 Hose | Garden hose | Hoses | Hose reel | Sprinkler | Watering can | Nozzle
-2 Rake | Rakes | Leaf rake | Spade | Shovel | Shovels | Spades | Trowel | Hoe | Pitchfork | Garden fork | Fork
+2 Rake | Rakes | Leaf rake
+2 Shovel | Shovels | Spade | Spades
+2 Trowel
+2 Hoe
+2 Pitchfork | Garden fork | Fork
 2 Wheelbarrow | Wheel barrow | Barrow | Wheelbarrel | Wheel barrel
 2 Whipper snipper | Whippersnipper | Line trimmer | Strimmer | Weed whacker | Edger | Brushcutter | Hedge trimmer | Hedge clippers | Whipper-snipper
 2 Leaf blower | Blower | Blower vac | Leafblower
-2 Secateurs | Pruners | Shears | Loppers | Garden shears | Clippers
+2 Secateurs | Pruners | Clippers
+2 Shears | Garden shears
+2 Loppers
 2 Pot plants | Pots | Plant pots | Potting mix | Soil | Fertiliser | Fertilizer | Seeds | Mulch | Snail pellets | Seed trays
 2 Bin | Bins | Wheelie bin | Rubbish bin | Recycling bin | Green bin | Garbage bin | Otto bin
 2 Freezer | Chest freezer | Second fridge | Bar fridge | Old fridge | Spare fridge
@@ -38,18 +50,27 @@ rules: Anything kept in a home garage or backyard shed, by its everyday name.
 2 Esky | Cooler | Cooler box | Chilly bin | Eskies
 2 Camping gear | Tent | Tents | Sleeping bags | Sleeping bag | Camping chairs | Camp chairs | Gazebo | Swag | Air mattress | Camp stove | Lantern
 2 Fishing rod | Fishing rods | Fishing gear | Tackle box | Fishing tackle | Rods | Fishing net | Crab pots
-2 Surfboard | Surfboards | Boogie board | Bodyboard | Kayak | Canoe | Paddleboard | SUP | Paddles | Oars
+2 Surfboard | Surfboards
+2 Boogie board | Bodyboard
+2 Kayak
+2 Canoe
+2 Paddleboard | SUP
+2 Paddles | Oars
 2 Skateboard | Skateboards | Scooter | Scooters | Roller skates | Rollerblades | Skates | Inline skates
 2 Balls | Ball | Footy | Football | Soccer ball | Basketball | Netball | Tennis balls | Cricket bat | Cricket set | Sports gear | Golf clubs | Golf bag | Hockey stick | Tennis racquet
 2 Helmet | Helmets | Bike helmet | Bike pump | Pump | Tyre pump | Air pump
 2 Car jack | Jack | Jumper leads | Jumper cables | Tyre | Tyres | Spare tyre | Wheel | Battery charger | Car battery | Car wash stuff | Bucket and sponge
 2 Bucket | Buckets | Mop | Broom | Brooms | Dustpan | Dustpan and brush | Pressure washer | Gurney
 2 Shelves | Shelving | Shelf | Pegboard | Hooks | Storage racks | Cupboard | Cabinets | Drawers
-2 Christmas decorations | Christmas tree | Fake Christmas tree | Christmas lights | Decorations | Tinsel | Halloween decorations
+2 Christmas decorations | Christmas tree | Fake Christmas tree | Christmas lights | Decorations | Tinsel
+2 Halloween decorations
 2 Old furniture | Old couch | Chairs | Old chairs | Old table | Mattress | Old mattress
 2 Junk | Rubbish | Stuff | Clutter | Old stuff | Old toys | Toys | Bric-a-brac
 2 Motorbike | Motorcycle | Dirt bike | Trailbike | Quad bike | Moped
-2 Trailer | Box trailer | Boat | Tinny | Jet ski | Caravan | Camper trailer
+2 Trailer | Box trailer
+2 Boat | Tinny
+2 Jet ski
+2 Caravan | Camper trailer
 2 Extension cord | Extension lead | Power board | Powerboard | Cord | Cables | Leads | Power cords
 2 Torch | Flashlight | Torches | Work light | Head torch | Batteries
 2 Rope | Ropes | Ocky straps | Octopus straps | Bungee cords | Bungees | Tie-down straps | Ratchet straps | Chain | Chains | Padlock
@@ -61,9 +82,19 @@ rules: Anything kept in a home garage or backyard shed, by its everyday name.
 2 Barbecue | BBQ | Barbie | Gas bottle | Gas cylinder | Weber | Grill | Barbeque
 2 Ping pong table | Table tennis table | Pool table | Dart board | Dartboard | Punching bag | Gym equipment | Weights | Treadmill | Exercise bike | Home gym
 2 Roller door | Garage door | Garage door opener | Remote | Door remote | Roller-door
-3 Angle grinder | Grinder | Welder | Welding mask | Soldering iron | Router | Drill press | Lathe | Nail gun | Staple gun | Rivet gun
+3 Angle grinder | Grinder
+3 Welder | Welding mask
+3 Soldering iron
+3 Router
+3 Drill press
+3 Lathe
+3 Nail gun
+3 Staple gun
+3 Rivet gun
 3 Chisel | Chisels | Plane | Wood plane | Crowbar | Pry bar | Spud bar | Pick | Mattock | Axe | Hatchet | Splitting maul
-3 Compressor | Air compressor | Generator | Inverter | Pressure cleaner
+3 Compressor | Air compressor
+3 Generator | Inverter
+3 Pressure cleaner
 3 Sawhorse | Saw horses | Trestles | Workmate | Saw bench
 3 Paint thinners | Turps | Mineral turps | Methylated spirits | Metho | Paint stripper | Varnish | Stain | Wood stain | Primer | Undercoat :: Keep away from little hands.
 3 Timber | Wood | Planks | Offcuts | Off-cuts | Plywood | MDF | Firewood | Logs | Kindling

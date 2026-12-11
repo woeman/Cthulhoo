@@ -6,7 +6,7 @@ Rules: Any notable telescope, space telescope or observatory, by its name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (264 answers)
+## Accepted now (265 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -45,7 +45,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Giant Magellan Telescope — GMT
 - Royal Observatory — Royal Greenwich Observatory | Greenwich Royal Observatory | Flamsteed House
 
-### Tier 3: known to fans (184)
+### Tier 3: known to fans (185)
 
 - Thirty Meter Telescope — TMT
 - Gaia — Gaia mission
@@ -70,7 +70,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Molonglo — Molonglo Observatory | Mills Cross | MOST | Molonglo Observatory Synthesis Telescope
 - Perth Observatory
 - Paranal — Paranal Observatory | La Silla | Cerro Tololo | Cerro Paranal | CTIO
-- South African Large Telescope — SALT | MeerKAT | Southern African Large Telescope
+- South African Large Telescope — SALT | Southern African Large Telescope
+- MeerKAT
 - Green Bank Telescope — Green Bank | Robert C. Byrd Green Bank Telescope | GBT
 - Effelsberg — Effelsberg radio telescope | Effelsberg 100-m
 - Leviathan of Parsonstown — Leviathan | Birr Castle | Rosse telescope | Lord Rosse

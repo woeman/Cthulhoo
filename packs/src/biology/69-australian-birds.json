@@ -208,9 +208,9 @@
    "tier": 2
   },
   {
-   "answer": "Superb fairywren",
+   "answer": "Fairy wren",
    "aliases": [
-    "Fairy wren",
+    "Superb fairywren",
     "Wren",
     "Blue wren",
     "Splendid fairywren",
@@ -420,35 +420,101 @@
   },
   {
    "answer": "Superb parrot",
+   "tier": 2
+  },
+  {
+   "answer": "King parrot",
    "aliases": [
-    "King parrot",
-    "Australian king parrot",
-    "Eclectus parrot",
-    "Red-winged parrot",
-    "Red-rumped parrot",
-    "Mulga parrot",
-    "Blue bonnet",
-    "Turquoise parrot",
-    "Scarlet-chested parrot",
-    "Elegant parrot",
-    "Blue-winged parrot",
-    "Rock parrot",
-    "Bourke's parrot",
-    "Princess parrot",
-    "Regent parrot",
-    "Hooded parrot",
-    "Golden-shouldered parrot",
-    "Paradise parrot",
-    "Red-cheeked parrot",
-    "Double-eyed fig parrot",
-    "Fig parrot",
-    "Naretha bluebonnet",
-    "Red-capped parrot",
+    "Australian king parrot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eclectus parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Red-winged parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Red-rumped parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Mulga parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Blue bonnet",
+   "aliases": [
+    "Naretha bluebonnet"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Turquoise parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Scarlet-chested parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Elegant parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Blue-winged parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Rock parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Bourke's parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Princess parrot",
+   "aliases": [
     "Alexandra's parrot",
-    "Rose-throated parrot",
+    "Rose-throated parrot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Regent parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Hooded parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Golden-shouldered parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Paradise parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Red-cheeked parrot",
+   "tier": 2
+  },
+  {
+   "answer": "Double-eyed fig parrot",
+   "aliases": [
+    "Fig parrot",
     "Red-browed fig-parrot",
     "Macleay's fig-parrot"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Red-capped parrot",
    "tier": 2
   },
   {
@@ -633,24 +699,52 @@
    "answer": "Coot",
    "aliases": [
     "Eurasian coot",
-    "Dusky moorhen",
-    "Moorhen",
-    "Australasian coot",
-    "Black-tailed native-hen",
-    "Tasmanian native-hen",
-    "Native hen",
-    "Crake",
-    "Rail",
-    "Buff-banded rail",
-    "Lewin's rail",
+    "Australasian coot"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Dusky moorhen",
+   "aliases": [
+    "Moorhen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Black-tailed native-hen",
+   "tier": 3
+  },
+  {
+   "answer": "Tasmanian native-hen",
+   "aliases": [
+    "Native hen"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Crake",
+   "aliases": [
     "Spotless crake",
     "Baillon's crake",
     "Australian crake",
     "Red-necked crake",
-    "Chestnut rail",
-    "Bush-hen",
-    "Pale-vented bush-hen",
     "Swamp crake"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Rail",
+   "aliases": [
+    "Buff-banded rail",
+    "Lewin's rail",
+    "Chestnut rail"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Bush-hen",
+   "aliases": [
+    "Pale-vented bush-hen"
    ],
    "tier": 3
   },
@@ -777,12 +871,12 @@
    "tier": 3
   },
   {
-   "answer": "Koel",
+   "answer": "Cuckoo",
    "aliases": [
+    "Koel",
     "Pacific koel",
     "Storm bird",
     "Channel-billed cuckoo",
-    "Cuckoo",
     "Eastern koel",
     "Common koel",
     "Pallid cuckoo",

@@ -38,7 +38,7 @@ rules: Any type of train, railway or rail vehicle, named by its power, job or st
 2 Driverless train | Automated train | Driverless metro | Autonomous train
 2 Car train | Motorail | Auto train | Car carrier train | Piggyback train | Container train | Intermodal
 2 Tilting train | Tilt train | Pendolino
-2 Boxcar | Box car | Freight car | Flatcar | Flat wagon | Tanker wagon | Tank car | Hopper | Hopper wagon | Gondola car | Wagons | Carriages | Carriage
+2 Freight car | Boxcar | Box car | Flatcar | Flat wagon | Tanker wagon | Tank car | Hopper | Hopper wagon | Gondola car | Wagons | Carriages | Carriage
 2 Caboose | Guard's van | Brake van | Guards van
 2 Interurban | Radial railway | Light railway
 3 Atmospheric railway | Atmospheric train | Pneumatic railway

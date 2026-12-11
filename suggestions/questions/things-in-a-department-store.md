@@ -6,7 +6,7 @@ Rules: Anything commonly sold in a big department store such as Myer, David Jone
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (111 answers)
+## Accepted now (120 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bedding — Sheets | Bed sheets | Doona | Duvet | Quilt | Doona cover | Pillows | Pillow | Pillowcases | Blankets | Blanket
 - Kitchenware — Pots | Pans | Pots and pans | Frying pan | Saucepan | Cookware | Kitchen stuff
 
-### Tier 2: common (53)
+### Tier 2: common (54)
 
 - Dresses — Dress | Dreses
 - Shirts — Shirt | T-shirts | T-shirt | Tees | Tops | Blouses
@@ -33,7 +33,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Suits — Suit | Ties | Tie | Bow ties
 - Socks — Sock | Stockings | Tights
 - Underwear — Undies | Bras | Boxers | Briefs | Knickers
-- Pyjamas — Pajamas | PJs | Jammies | Pyjams | Dressing gown | Robe | Nightie
+- Pyjamas — Pajamas | PJs | Jammies | Pyjams | Nightie
+- Dressing gown — Robe
 - Swimwear — Swimmers | Bathers | Togs | Cossies | Swimsuit | Bikini | Board shorts | Boardies
 - Hats — Hat | Caps | Cap | Beanie | Beanies
 - Scarves — Scarf | Scarfs
@@ -52,7 +53,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rugs — Rug | Mats | Doormat | Bath mat | Bath mats
 - Lamps — Lamp | Lights | Light globes | Globes
 - Candles — Candle | Scented candles | Diffuser | Diffusers
-- Vases — Vase | Ornaments | Decorations | Home decor | Homewares
+- Homewares — Vases | Vase | Ornaments | Decorations | Home decor
 - Photo frames — Picture frames | Frames | Frame
 - Plates — Dinnerware | Dinner set | Bowls | Crockery | Dishes
 - Cutlery — Knives and forks | Forks | Spoons | Knives | Silverware
@@ -79,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Furniture — Tables | Chairs | Sofa | Couch | Bookshelf | Desk
 - Mattress — Mattresses | Beds | Bed
 
-### Tier 3: known to fans (40)
+### Tier 3: known to fans (43)
 
 - Gift wrap — Wrapping paper | Gift bags | Ribbon | Greeting cards | Birthday cards | Cards
 - Batteries — Battery
@@ -106,7 +107,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Food — Gourmet food | Food hall | Biscuits | Tea | Coffee beans | Jams | Hampers | Hamper
 - Bakeware — Baking trays | Cake tins | Muffin tray | Rolling pin | Mixing bowls
 - Chopping board — Chopping boards | Cutting board | Kitchen knives | Knife block | Utensils | Spatula
-- Lunchboxes — Lunchbox | Water bottle | Water bottles | Drink bottle | Thermos | Keep cup
+- Lunchboxes — Lunchbox | KeepCup
+- Water bottle — Water bottles | Drink bottle
+- Thermos
 - Hair accessories — Hair ties | Scrunchies | Hair clips | Headbands | Bobby pins
 - Cufflinks — Tie clips
 - Wedding dresses — Formal wear | Formal dresses | Ball gowns | Tuxedo
@@ -119,18 +122,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Washing machine — Dryer | Dishwasher | Fridge | Freezer
 - Shower curtain — Toilet brush | Bathroom things | Soap dispenser | Soap
 - Tea towels — Tea towel | Tablecloth | Tablecloths | Placemats | Napkins | Aprons | Oven mitts
-- Puzzles — Jigsaw | Jigsaw puzzle | Card games | Playing cards
+- Puzzles — Jigsaw | Jigsaw puzzle
+- Playing cards — Card games
 - Keyrings — Keychains
 
-### Tier 4: obscure (7)
+### Tier 4: obscure (12)
 
 - Bed linen — Manchester | Mattress protector | Mattress topper | Electric throw
 - Hosiery — Pantyhose
 - Fascinators — Fascinator | Hat pins
-- Nail clippers — Tweezers | Manicure set
+- Nail clippers — Manicure set
+- Tweezers
 - Shoe polish — Shoe laces | Shoe horn
 - Christmas crackers — Advent calendar | Stockings for Santa
-- Cot sheets — Bassinet | Baby monitor | High chair | Change table
+- Cot sheets
+- Bassinet
+- Baby monitor
+- High chair
+- Change table
 
 ### Tier 6: rare jackpots (1)
 

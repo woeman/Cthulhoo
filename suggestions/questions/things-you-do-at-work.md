@@ -6,7 +6,7 @@ Rules: Anything a person commonly does during a working day, in any kind of job.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (111 answers)
+## Accepted now (116 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -69,7 +69,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Travel — Business trips | Fly | Travel for work | Go on trips
 - Commute — Travel to work | Catch the train | Catch the bus | Drive to work | Get to work
 
-### Tier 3: known to fans (48)
+### Tier 3: known to fans (53)
 
 - Write code — Coding | Code | Program | Programming
 - Design — Designing | Draw | Drawing | Sketch
@@ -80,7 +80,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Translate — Translating
 - Negotiate — Negotiating | Make deals | Deals | Close deals
 - Interview people — Interviews | Hire people | Hire staff | Hiring | Recruit | Recruiting
-- Invoices — Send invoices | Bills | Pay bills | Payroll | Do the payroll | Pay staff | Budget | Budgets
+- Invoices — Send invoices | Bills | Pay bills
+- Payroll — Do the payroll | Pay staff
+- Budget — Budgets
 - Check stock — Stocktake | Order stock | Order supplies | Inventory | Count stock
 - Pack orders — Pack | Packing | Pack boxes | Post parcels | Ship | Shipping | Wrap
 - Unload trucks — Load trucks | Unload | Loading | Unloading | Use a forklift | Forklift | Drive a forklift
@@ -105,7 +107,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Network — Networking
 - Update — Updates | Install updates | Back up files | Back up | Save files | Save
 - Sign for parcels — Get the mail | Sort the mail | Sort mail | Mail | Post
-- Write a CV — Apply for jobs | Ask for a pay rise | Pay rise | Promotion | Get promoted
+- Write a CV
+- Apply for jobs
+- Pay rise — Ask for a pay rise
+- Promotion — Get promoted
 - Volunteer — Fundraise | Charity day
 - Work overtime — Overtime | Stay late | Night shift | Shift work | Do shifts | Work shifts
 - Wear a headset — Headset | Call centre | Take calls

@@ -81,7 +81,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pistol — Flintlock | Flintlock pistol
 - Cannonball — Cannonballs
 - Bottle — Message in a bottle | Old bottle
-- Wishbone — Lucky charm | Rabbit's foot
+- Lucky charm — Wishbone | Rabbit's foot
 - Feathers — Peacock feather | Quill
 - Ship in a bottle
 - Royal seal — Seal | Signet ring

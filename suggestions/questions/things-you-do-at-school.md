@@ -6,7 +6,7 @@ Rules: Any activity students commonly do during a school day, in class, at lunch
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (69 answers)
+## Accepted now (72 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -69,11 +69,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Photos — School photos | Class photo | Photo day
 - Parades — Book Week parade | Dress up | Book Week | Costume parade | Harmony Day
 
-### Tier 3: known to fans (15)
+### Tier 3: known to fans (18)
 
 - Peer support — Buddy | Buddies | Buddy class | Mentoring | Tutor | Tutoring
 - Student council — SRC | Leadership | Vote | Elections | Captain
-- Meditation — Mindfulness | Yoga | Brain break | Brain breaks | Stretch
+- Meditation — Mindfulness
+- Yoga
+- Brain break — Brain breaks
+- Stretch
 - Sharpen pencils — Sharpening | Rubbing out | Erase | Ruling margins | Rule lines
 - Sign out — Sign in | Late note | Go to sick bay | Sick bay | Office
 - Swap cards — Trading cards | Swap lunch | Trade | Trading

@@ -124,22 +124,57 @@
   {
    "answer": "Pavlova",
    "aliases": [
-    "Pav",
-    "Trifle",
-    "Christmas cake",
-    "Fruit cake",
-    "Mince pies",
-    "Mince pie",
-    "Gingerbread",
-    "Gingerbread man",
-    "Gingerbread house",
-    "Candy cane",
-    "Candy canes",
-    "Shortbread",
-    "Panettone",
-    "Yule log",
-    "Stollen"
+    "Pav"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Trifle",
+   "tier": 2
+  },
+  {
+   "answer": "Christmas cake",
+   "aliases": [
+    "Fruit cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mince pies",
+   "aliases": [
+    "Mince pie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Gingerbread",
+   "aliases": [
+    "Gingerbread man",
+    "Gingerbread house"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Candy cane",
+   "aliases": [
+    "Candy canes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Shortbread",
+   "tier": 2
+  },
+  {
+   "answer": "Panettone",
+   "tier": 2
+  },
+  {
+   "answer": "Yule log",
+   "tier": 2
+  },
+  {
+   "answer": "Stollen",
    "tier": 2
   },
   {
@@ -316,24 +351,52 @@
   },
   {
    "answer": "Grinch",
+   "tier": 2
+  },
+  {
+   "answer": "Scrooge",
    "aliases": [
-    "Scrooge",
-    "Ebenezer Scrooge",
-    "Frosty",
-    "Frosty the Snowman",
-    "Mrs Claus",
-    "Kevin McCallister",
-    "Home Alone",
-    "Elf film",
-    "Love Actually"
+    "Ebenezer Scrooge"
    ],
    "tier": 2
   },
   {
-   "answer": "Eggnog",
+   "answer": "Frosty",
    "aliases": [
-    "Mulled wine",
-    "Champagne",
+    "Frosty the Snowman"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Mrs Claus",
+   "tier": 2
+  },
+  {
+   "answer": "Home Alone",
+   "aliases": [
+    "Kevin McCallister"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Elf film",
+   "tier": 2
+  },
+  {
+   "answer": "Love Actually",
+   "tier": 2
+  },
+  {
+   "answer": "Eggnog",
+   "tier": 2
+  },
+  {
+   "answer": "Mulled wine",
+   "tier": 2
+  },
+  {
+   "answer": "Champagne",
+   "aliases": [
     "Bubbly"
    ],
    "tier": 2
@@ -476,10 +539,14 @@
   },
   {
    "answer": "Myrrh",
-   "aliases": [
-    "Frankincense",
-    "Gold"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Frankincense",
+   "tier": 3
+  },
+  {
+   "answer": "Gold",
    "tier": 3
   },
   {

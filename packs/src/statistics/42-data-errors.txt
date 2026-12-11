@@ -28,7 +28,8 @@ section: Data
 3 Confounding | Confounding variable | Lurking variable
 3 Data entry error | Human error | Keying error
 3 Sampling error | Random error | Systematic error
-3 Truncation | Cut off | Overflow
+3 Truncation | Cut off
+3 Overflow
 3 Leading questions | Bad questions
 3 Contamination | Cross contamination
 3 Fabrication | Falsification | Fraud | Data fraud

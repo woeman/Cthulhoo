@@ -6,7 +6,7 @@ Rules: Anything people commonly upgrade to a newer, bigger or better version, by
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (91 answers)
+## Accepted now (99 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Software — Apps | App | Operating system | Windows | iOS | Program | Programs | Software update
 - Phone plan — Mobile plan | Plan | Data plan | Internet plan | Data | Broadband | Internet | NBN | Wi-Fi
 
-### Tier 2: common (37)
+### Tier 2: common (38)
 
 - House — Home | Bigger house | New house | Renovation | Renovate | Renovations
 - Kitchen — New kitchen | Kitchen renovation | Bathroom | Bathroom renovation
@@ -35,7 +35,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Meal — Large meal | Upsize | Supersize | Make it a large | Go large | Meal deal
 - Coffee — Large coffee | Extra shot
 - Bike — Bicycle | Mountain bike | E-bike
-- Headphones — Earbuds | AirPods | Speakers | Sound system | Soundbar | Stereo
+- Headphones — Earbuds | AirPods
+- Speakers — Sound system | Soundbar | Stereo
 - Camera — Lens | Lenses | Camera lens
 - Tablet — iPad | Kindle | E-reader
 - Mattress — Bed | Pillows | Bedding
@@ -61,12 +62,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lighting — Lights | LED lights | Light bulbs | Smart lights | Smart home
 - Solar panels — Solar | Battery | Home battery | Solar battery
 
-### Tier 3: known to fans (39)
+### Tier 3: known to fans (46)
 
 - Hot water system — Air conditioning | Air conditioner | Aircon | Heating | Heater | Heat pump
 - Security system — Alarm | Security cameras | Doorbell camera | Smart lock
 - Fence — Fencing | Gates | Driveway
-- Double glazing — Insulation | Roof | New roof
+- Double glazing
+- Insulation
+- Roof — New roof
 - Bed size — Queen bed | King bed
 - Pram — Stroller | Car seat
 - Baby monitor — Cot
@@ -86,7 +89,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Website — Domain | Web hosting | Hosting
 - Email storage — Google storage | Dropbox | Cloud
 - Antivirus — Security software | VPN
-- Processor — CPU | Motherboard | Power supply | Cooling
+- Processor — CPU
+- Motherboard
+- Power supply
+- Cooling
 - Phone screen — Screen protector | Phone case | Charger | Fast charger
 - Train ticket — First class carriage | Sleeper | Sleeper cabin
 - Lounge access — Airport lounge | Priority boarding | Extra legroom | Exit row
@@ -97,7 +103,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Makeup — Skincare
 - Haircut — Hair colour | Hair extensions
 - Bike parts — Gears | Groupset | Bike wheels
-- Dashcam — Reversing camera | GPS | Sat nav
+- Dashcam — Satnav
+- Reversing camera
+- GPS
 - Car seats — Leather seats | Sunroof | Tow bar | Roof racks | Bull bar
 - Engine — Turbo | Performance chip | Remap
 - Lawn mower — Ride-on mower | Mower | Whipper snipper | Leaf blower

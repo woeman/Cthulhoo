@@ -212,9 +212,17 @@
   {
    "answer": "David",
    "aliases": [
-    "David 8",
-    "Walter",
-    "AI Artificial Intelligence",
+    "David 8"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walter",
+   "tier": 2
+  },
+  {
+   "answer": "AI Artificial Intelligence",
+   "aliases": [
     "A.I. Artificial Intelligence"
    ],
    "tier": 2

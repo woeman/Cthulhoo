@@ -6,7 +6,7 @@ Rules: Anything you might see, hear, meet or carry on a walk through the Austral
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (134 answers)
+## Accepted now (136 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lookout — View | Scenic lookout | Lookouts
 - Leeches — Leech | Leaches
 
-### Tier 2: common (71)
+### Tier 2: common (73)
 
 - Sunscreen — Suncream | Sunblock | Sunscream
 - Insect repellent — Bug spray | Aerogard | Mozzie spray | Repellent | Rid
@@ -40,7 +40,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Birds — Bird | Birdsong | Bird calls
 - Lyrebird — Lyrebirds | Liarbird
 - Cockatoo — Cockatoos | Sulphur-crested cockatoo | Galah | Galahs
-- Lorikeets — Rainbow lorikeet | Rosella | Rosellas | Parrots
+- Parrots — Lorikeets | Rainbow lorikeet | Rosella | Rosellas
 - Magpie — Magpies | Swooping magpie
 - Lizards — Lizard | Goanna | Goannas | Blue-tongue | Skink | Skinks | Water dragon | Bearded dragon
 - Koala — Koalas
@@ -90,7 +90,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Whistle — Emergency beacon | PLB
 - Hiking app — AllTrails | Strava
 - Lollies — Chocolate | Muesli bars | Jelly snakes
-- Thermos — Billy | Billy tea | Damper
+- Thermos
+- Billy — Billy tea
+- Damper
 - Grass — Grass trees | Grasstree | Xanthorrhoea | Spinifex
 - Mangroves — Swamp | Wetland
 - Beach — Ocean view | Sea

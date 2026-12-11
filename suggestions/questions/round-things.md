@@ -6,7 +6,7 @@ Rules: Anything that is round, like a circle or a ball, as people usually pictur
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (150 answers)
+## Accepted now (154 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clock — Clocks | Clock face | Watch | Wall clock
 - Coin — Coins | Money | Gold coin | Dollar coin | Two dollar coin | Penny | Cent
 
-### Tier 2: common (90)
+### Tier 2: common (94)
 
 - Apple — Apples
 - Balloon — Balloons | Ballon | Baloon
@@ -56,7 +56,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Belly button — Navel | Belly
 - Circle — Circles | Sircle
 - Sphere — Spheres | Orb | Globe shape
-- CD — CDs | DVD | DVDs | Disc | Disk | Record | Vinyl record
+- Disc — CD | CDs | Disk
+- DVD — DVDs
+- Record — Vinyl record
 - Steering wheel
 - Lid — Lids | Jar lid | Bottle cap | Bottle top | Cap
 - Cup — Mug | Glass | Cups | Mugs
@@ -71,7 +73,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cheese wheel — Babybel | Round cheese | Camembert | Brie
 - Hole — Holes | Tunnel
 - Pipe — Pipes | Tube | Straw | Straws | Toilet roll
-- Ferris wheel — Big wheel | Merry-go-round | Carousel | Roundabout at the park
+- Ferris wheel — Big wheel | Merry go round
+- Carousel — Roundabout at the park
 - Trampoline — Round trampoline
 - Pool — Wading pool | Paddling pool | Round pool
 - Plughole — Drain | Sink plug | Plug
@@ -105,7 +108,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hat — Bowler hat | Sombrero | Bucket hat
 - Shield — Round shield
 - Sea urchin — Puffer fish | Blowfish | Jellyfish
-- Ladybird — Ladybug | Pill bug | Slater | Roly poly
+- Ladybird — Ladybug
+- Slater — Pill bug | Roly poly
 - Spider web — Cobweb
 - Nest — Bird's nest
 - Ripple — Ripples

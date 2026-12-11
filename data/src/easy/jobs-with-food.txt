@@ -47,7 +47,8 @@ rules: Any job that grows, catches, makes, cooks, sells, serves, delivers or stu
 2 Orchardist | Fruit grower | Apple grower | Fruit picker | Fruitpicker
 2 Market gardener | Vegetable grower | Veggie grower
 2 Rice farmer | Rice grower
-2 Grazier | Cattle station owner | Rancher | Stockman | Jackaroo | Jillaroo
+2 Grazier | Cattle station owner | Rancher
+2 Stockman | Jackaroo | Jillaroo
 2 Dairy worker | Milker | Dairy hand | Milkmaid
 2 Poultry farmer | Chicken farmer | Egg farmer
 2 Pig farmer | Pig breeder

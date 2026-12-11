@@ -31,7 +31,10 @@ rules: Anything that moves up and down, or rises and falls, by its everyday name
 2 Drawbridge | Bridge | Lift bridge | Opening bridge | Bascule bridge | Tower Bridge
 2 Boom gate | Boom gates | Railway crossing gate | Car park barrier | Barrier arm | Level crossing
 2 Window | Windows | Car window | Power windows | Sash window
-2 Blinds | Blind | Roller blind | Venetian blinds | Curtains | Roller door | Garage door | Shutters
+2 Blinds | Blind | Roller blind | Venetian blinds
+2 Curtains
+2 Roller door | Garage door
+2 Shutters
 2 Flag | Flags | Flagpole | Flag on a flagpole :: Raised and lowered every day.
 2 Temperature | Thermometer | Mercury | The weather
 2 Prices | Price | Petrol prices | Fuel price | House prices | Stock market | Shares | Stocks | Share prices | Interest rates
@@ -73,7 +76,10 @@ rules: Anything that moves up and down, or rises and falls, by its everyday name
 2 Volcano | Lava | Lava lamp | Lava lamps
 2 Mood | Feelings | Emotions | Moods | Grades | Marks | Scores | Weight :: Life has its ups and downs.
 2 Line graph | Graph | Chart | Sound wave | Heart monitor | ECG
-2 Gondola | Cable car | Chairlift | Chair lift | Ski lift | T-bar | Funicular | Ski tow
+2 Gondola | Cable car | Chair lift
+2 Chairlift | Ski lift
+2 T-bar | Ski tow
+2 Funicular
 2 Ferris wheel | Big wheel | Giant wheel | London Eye | Farris wheel
 2 Drop tower | Freefall ride | Free fall | Giant drop | Tower of Terror | Bungee jump | Bungy jump | Bungee | Bungy
 2 Zip line | Flying fox
@@ -100,7 +106,9 @@ rules: Anything that moves up and down, or rises and falls, by its everyday name
 3 Theatre curtain | Stage curtain
 3 Bobblehead | Bobble head | Nodding dog | Hula girl :: The dashboard toys that nod.
 3 Woodpecker | Woodpeckers :: Peck, peck, peck.
-3 Meerkat | Meerkats | Prairie dog | Prairie dogs | Gopher :: Pop up, pop down.
+3 Meerkat | Meerkats :: Pop up, pop down.
+3 Prairie dog | Prairie dogs
+3 Gopher
 3 Jumping spider | Flea | Fleas | Cricket | Crickets
 3 Jellyfish :: They pulse up through the water.
 3 Seahorse | Seahorses

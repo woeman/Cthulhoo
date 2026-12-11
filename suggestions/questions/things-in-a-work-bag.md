@@ -6,7 +6,7 @@ Rules: Anything adults commonly carry to work in a bag, backpack, handbag or bri
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (84 answers)
+## Accepted now (91 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pens — Pen | Pencil | Pencils | Biro
 - Headphones — Earphones | Earbuds | AirPods | Headset
 
-### Tier 2: common (31)
+### Tier 2: common (37)
 
 - Notebook — Notepad | Diary | Planner | Journal | Notebooks
 - Glasses — Sunglasses | Reading glasses | Sunnies | Glasses case | Contact lenses
@@ -41,8 +41,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Book — Books | Kindle | E-reader | Novel | Magazine
 - Tablet — iPad
 - Travel card — Opal card | Myki | Go card | Transport card | Bus pass
-- Hairbrush — Comb | Hair ties | Hair tie | Bobby pins | Hair clips | Scrunchie
-- Deodorant — Perfume | Cologne | Body spray
+- Hairbrush
+- Comb
+- Hair ties — Hair tie | Scrunchie
+- Bobby pins — Hair clips
+- Deodorant — Body spray
+- Perfume — Cologne
 - Sunscreen — Suncream | Sunblock
 - Mints — Chewing gum | Gum | Breath mints | Lollies to share
 - Toothbrush — Toothpaste | Floss | Dental floss
@@ -52,18 +56,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mask — Face mask | Masks
 - Business cards — Business card
 - Spare clothes — Change of clothes | Spare shirt | Socks | Stockings | Tights
-- Teacher's marking — Marking | Assignments | Exercise books | Test papers | Lesson plans | Whiteboard markers
+- Teacher's marking — Marking | Assignments | Exercise books | Test papers
+- Lesson plans
+- Whiteboard markers
 - Tool — Tools | Tape measure | Multitool | Pocket knife | Torch | Flashlight
 - Uniform — Work uniform | Apron | Hi-vis | Safety vest | Name tag
 
-### Tier 3: known to fans (37)
+### Tier 3: known to fans (38)
 
 - Pencil case — Stationery | Highlighters | Highlighter | Sticky notes | Post-it notes | Stapler
 - Calculator — Ruler | Scissors
 - Tampons — Pads | Sanitary pads | Period products
 - Nail file — Nail clippers | Tweezers
 - Mirror — Compact | Compact mirror
-- Band-aids — Plasters | First aid kit
+- Band-aids — Plasters
+- First aid kit
 - Reusable bag — Shopping bag | Tote bag | Green bag
 - Laptop stand — Mouse pad | Webcam | Adapter | Dongle | HDMI cable
 - Tea bags — Coffee sachets | Sugar | Milk
@@ -89,7 +96,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lanyard with keys — Key card | Locker key
 - Stethoscope — Scrubs | Nurse watch | Fob watch
 - Hard hat — Steel cap boots | Steel caps | Work boots | Safety glasses | Earmuffs
-- Paintbrush — Sketchbook | Drawing pad | Art supplies
+- Art supplies — Paintbrush | Sketchbook | Drawing pad
 - Camera — Camera lens | SD card | Memory card
 - Knitting — Crochet | Knitting needles | Wool
 - Protein bar — Protein shake | Shaker | Energy drink

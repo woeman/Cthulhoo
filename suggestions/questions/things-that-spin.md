@@ -6,7 +6,7 @@ Rules: Anything that spins, twirls or turns round and round, by its everyday nam
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (71 answers)
+## Accepted now (78 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Windmill — Windmills | Wind turbine | Wind turbines | Wind farm
 - Ballerina — Ballet dancer | Dancer | Dancers | Pirouette | Ballerinas | Balerina
 
-### Tier 2: common (46)
+### Tier 2: common (47)
 
 - Helicopter — Helicopters | Chopper | Rotor | Rotor blades | Helecopter
 - Propeller — Propellers | Propellor | Plane propeller | Boat propeller | Prop
@@ -33,7 +33,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Record — Records | Vinyl | Record player | Turntable | CD | CDs | DVD | CD player
 - Office chair — Swivel chair | Spinny chair | Computer chair | Desk chair
 - Hamster wheel — Exercise wheel | Hamster
-- Tornado — Tornadoes | Twister | Whirlwind | Willy-willy | Dust devil | Cyclone | Hurricane | Typhoon
+- Tornado — Tornadoes | Twister | Whirlwind | Willy-willy | Dust devil
+- Cyclone — Hurricane | Typhoon
 - Whirlpool — Whirlpools | Vortex | Plughole | Water down the drain | Drain
 - Yo-yo — Diabolo
 - Hula hoop — Hula hoops | Hoola hoop | Hoop
@@ -47,7 +48,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Salad spinner — Lettuce spinner
 - Lazy Susan — Turntable tray | Revolving tray
 - Revolving door — Revolving doors | Turnstile | Turnstiles
-- Teacups ride — Teacups | Spinning teacups | Rides | Ride | Gravitron | Rotor ride | Tilt-a-whirl | Waltzer
+- Rides — Teacups ride | Teacups | Spinning teacups | Ride | Gravitron | Rotor ride | Tilt-a-whirl | Waltzer
 - Roulette wheel — Prize wheel | Wheel of Fortune | Spinning wheel game | Board game spinner | Twister spinner
 - Moon — Sun | Stars | Galaxy | Galaxies | Milky Way | Black hole
 - Drill — Drills | Power drill | Drill bit | Electric drill | Screwdriver
@@ -72,14 +73,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Electric toothbrush — Electric toothbrushes
 - Hard drive — Computer fan | Laptop fan | Disk drive
 
-### Tier 3: known to fans (14)
+### Tier 3: known to fans (20)
 
 - Gyroscope — Gyroscopes | Flywheel
 - Whirling dervish — Dervishes | Sufi whirling
 - Neutron star — Pulsar | Pulsars
 - Electrons — Electron spin
-- Bobbin — Spool | Fishing reel | Reel | Sewing machine
-- Rifle bullet — Football spiral | Spiral pass | Frisbee | Boomerang | Discus
+- Bobbin — Spool
+- Fishing reel — Reel
+- Sewing machine
+- Rifle bullet
+- Football spiral — Spiral pass
+- Frisbee
+- Boomerang
+- Discus
 - Water wheel — Paddle wheel | Paddle steamer
 - Centrifuge — Centrifuges | Spin dryer
 - Prayer wheel — Prayer wheels

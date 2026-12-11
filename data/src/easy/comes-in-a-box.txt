@@ -38,7 +38,10 @@ rules: Any product commonly sold packed in a cardboard box, from the supermarket
 2 Perfume | Aftershave | Cologne | Make-up | Makeup | Lipstick
 2 Phone | Mobile phone | iPhone | Smartphone
 2 Laptop | Computer | Tablet | iPad | TV | Television
-2 Headphones | Earbuds | AirPods | Speaker | Camera | Watch
+2 Headphones | Earbuds | AirPods
+2 Speaker
+2 Camera
+2 Watch
 2 Video game | Video games | Games console | PlayStation | Xbox | Nintendo Switch
 2 Kitchen appliance | Toaster | Kettle | Blender | Microwave | Air fryer | Coffee machine
 2 Fridge | Washing machine | Dishwasher | Oven
@@ -50,7 +53,9 @@ rules: Any product commonly sold packed in a cardboard box, from the supermarket
 2 Dolls | Doll | Barbie | Action figures | Action figure | Teddy bear | Soft toy
 2 Model kit | Model aeroplane | Model car | Airfix | Science kit | Craft kit
 2 Cards | Playing cards | Deck of cards | Uno | Trading cards | Card game
-2 Christmas decorations | Baubles | Christmas tree | Tinsel | Christmas crackers | Bon bons
+2 Christmas decorations | Baubles | Tinsel
+2 Christmas tree
+2 Christmas crackers | Bon bons
 2 Greeting cards | Birthday cards | Christmas cards | Thank-you cards | Stationery | Envelopes
 2 Paper | Printer paper | A4 paper | Copy paper | Ream of paper
 2 Pens | Ballpoint pens | Highlighters | Paper clips | Staples | Sticky notes
@@ -79,10 +84,17 @@ rules: Any product commonly sold packed in a cardboard box, from the supermarket
 3 Plant | Seeds | Seed potatoes | Bulbs | Garden kit
 3 Ant farm | Sea-Monkeys | Sea Monkeys | Butterfly kit | Caterpillar kit
 3 Live crickets | Crickets | Mealworms | Feeder insects
-3 Shoelaces | Socks | Undies | Underwear | Ties | Tie | Bow tie | Cufflinks
+3 Shoelaces
+3 Socks
+3 Undies | Underwear
+3 Tie | Ties | Bow tie
+3 Cufflinks
 3 Jewellery | Jewelry | Ring | Watch box | Necklace | Earrings
 3 Sunglasses | Glasses | Contact lenses | Contacts
-3 Thermometer | Blood pressure monitor | Pregnancy test | Hearing aid batteries
+3 Thermometer
+3 Blood pressure monitor
+3 Pregnancy test
+3 Hearing aid batteries
 3 Fuses | Smoke alarm | Smoke detector | Door bell | Doorbell
 6 Cracker Jack | Crackerjack | Cracker Jacks :: Caramel popcorn and peanuts sold in a box since 1896, with a "prize inside" every box from 1912 onward; baseball's anthem even mentions it.
 x Box | Boxes | Cardboard | Carton :: That's the packaging; name what is inside it.

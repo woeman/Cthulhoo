@@ -26,7 +26,8 @@ rules: Anything that hits, jumps into or moves through water and sends drops fly
 2 Bucket of water | Bucket | Buckets
 2 Fountain | Fountains
 2 Waterfall | Waterfalls
-2 Pelican | Pelicans | Gannet | Gannets | Diving birds | Seabird
+2 Pelican | Pelicans | Diving birds | Seabird
+2 Gannet | Gannets
 2 Seal | Seals | Sea lion | Sea lions
 2 Penguin | Penguins
 2 Crocodile | Crocodiles | Croc | Hippo | Hippos
@@ -64,9 +65,11 @@ rules: Anything that hits, jumps into or moves through water and sends drops fly
 2 Splash pad | Splash park | Water play
 2 Platypus | Otter | Otters | Beaver | Beavers
 2 Turtle | Turtles
-2 Stingray | Manta ray | Ray
+2 Ray | Stingray | Manta ray
 2 Swan | Swans | Goose | Geese
-2 Kingfisher | Kingfishers | Osprey | Sea eagle
+2 Kingfisher | Kingfishers
+2 Osprey
+2 Sea eagle
 2 Tadpole | Tadpoles
 2+ Moose | Bear / Bears | Tiger / Tigers
 3+ Meteorite / Asteroid / Meteor | Volcano / Lava hitting the sea | Geyser | Blowhole / Kiama Blowhole | Tsunami

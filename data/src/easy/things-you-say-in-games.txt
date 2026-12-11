@@ -61,7 +61,11 @@ rules: Any word or phrase called out in a board, card, playground, party, car, s
 2 Time's up | Times up | Time | Time out | Timeout
 2 Hurry up | Hurry up!
 2 Pause | Pause it | Save | Save the game
-2 Respawn | Lag | Noob | Level up | Player one | Ready player one
+2 Respawn
+2 Lag
+2 Noob
+2 Level up
+2 Player one | Ready player one
 2 Jenga | Jenga!
 2 Truce | Barley | Barlies | Pax
 2 Olly olly oxen free | Ollie ollie oxen free | All-y all-y in come free

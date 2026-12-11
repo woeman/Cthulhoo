@@ -6,7 +6,7 @@ Rules: Any drink, food, cleaning, beauty or other product commonly sold in a bot
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (61 answers)
+## Accepted now (68 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Perfume — Cologne | Aftershave | Body spray | Perfum
 - Oil — Olive oil | Cooking oil | Vegetable oil | Canola oil
 
-### Tier 2: common (38)
+### Tier 2: common (42)
 
 - Beer — Beers | Cider | Ginger beer | Root beer
 - Sports drink — Gatorade | Powerade | Energy drink | Red Bull | Monster
@@ -55,21 +55,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spirits — Whisky | Whiskey | Vodka | Gin | Rum | Tequila | Brandy
 - Lemon juice — Lime juice | Lemon
 - Pasta sauce — Passata | Tomato passata | Salsa
-- Olives — Pickles | Gherkins | Capers
+- Olives
+- Pickles — Gherkins
+- Capers
 - Milkshake — Thickshake | Up and Go
 - Plant food — Liquid fertiliser | Seasol | Weed killer | Fly spray | Insect spray
 - Air freshener — Room spray | Reed diffuser | Essential oil | Essential oils | Oil burner oil
 - Gas bottle — Gas | LPG | BBQ gas | Gas cylinder
 - Oxygen — Oxygen tank | Scuba tank | Air tank | Helium | Helium tank | Balloon gas
 - Fire extinguisher — Extinguisher
-- Message in a bottle — Ship in a bottle | Sand art | Sand in a bottle
+- Message in a bottle
+- Ship in a bottle
+- Sand art — Sand in a bottle
 
-### Tier 3: known to fans (12)
+### Tier 3: known to fans (15)
 
 - Hot water bottle
 - Holy water — Lourdes water
 - Saline — Contact lens solution | Contact solution | Lens solution
-- Hydrogen peroxide — Peroxide | Methylated spirits | Metho | Turps | Turpentine | Rubbing alcohol
+- Hydrogen peroxide — Peroxide
+- Methylated spirits — Metho
+- Turps — Turpentine
+- Rubbing alcohol
 - Distilled water — Demineralised water | Battery water | Iron water
 - Lighter fluid — Kerosene | Lamp oil
 - Tonic water — Soda water | Club soda | Bitters | Angostura bitters

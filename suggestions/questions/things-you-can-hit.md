@@ -6,7 +6,7 @@ Rules: Any object or target people hit, or anything from a common saying like hi
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (63 answers)
+## Accepted now (71 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The road — Hit the road
 - The jackpot — Hit the jackpot
 
-### Tier 2: common (45)
+### Tier 2: common (53)
 
 - The hay — Hit the hay | The sack | Bed | Hit the sack
 - The brakes — Brake pedal
@@ -31,9 +31,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The shops — The mall | The beach | The waves | The surf | The slopes | The town
 - Home run — Six | Boundary | A four
 - Wall — Brick wall
-- Pothole — Speed bump | A bump | Kerb | Curb | Rock
+- Pothole — Bump
+- Speed bump
+- Kerb — Curb
+- Rock
 - Tree — Branch | Post | Pole | Lamp post | Goalpost | Crossbar | Upright
-- Gong — Bell | Bells | Cymbal | Cymbals | Triangle | Xylophone | Tambourine
+- Gong
+- Bell — Bells
+- Cymbal — Cymbals
+- Triangle
+- Xylophone
+- Tambourine
 - Keys — Keyboard | Piano keys | Typewriter | Key
 - Ground — The floor | The deck | Dirt
 - Water — The pool | Splash

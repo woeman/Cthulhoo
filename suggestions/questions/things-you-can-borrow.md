@@ -6,7 +6,7 @@ Rules: Anything people commonly borrow from a friend, neighbour, library, school
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (76 answers)
+## Accepted now (84 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sugar — Cup of sugar | Milk | Eggs | Butter | Flour
 - Movie — DVD | Movies | Film | Video | Blu-ray
 
-### Tier 2: common (36)
+### Tier 2: common (44)
 
 - Game — Video game | Board game | Games | Console
 - Bike — Bicycle | Scooter | Skateboard
@@ -40,8 +40,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Camping gear — Tent | Sleeping bag | Esky | Camping chairs
 - Kitchen gear — Pot | Pan | Baking tray | Cake tin | Blender | Slow cooker | Plates | Chairs | Tables | Folding chairs
 - Cleaning gear — Vacuum | Vacuum cleaner | Mop | Broom | Bucket
-- Trailer — Wheelbarrow | Trolley | Hand truck
-- Shovel — Spade | Rake | Hose | Garden hose | Hedge trimmer | Whipper snipper | Leaf blower | Chainsaw
+- Trailer
+- Wheelbarrow
+- Trolley — Hand truck
+- Shovel — Spade
+- Rake
+- Hose — Garden hose
+- Hedge trimmer
+- Whipper snipper
+- Leaf blower
+- Chainsaw
 - Key — Keys | Spare key
 - Torch — Flashlight | Batteries | Extension cord | Power board
 - Air mattress — Blow-up bed | Spare mattress | Blanket | Pillow | Spare bed

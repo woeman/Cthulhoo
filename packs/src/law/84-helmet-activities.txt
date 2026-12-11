@@ -4,31 +4,36 @@ flavor: The old diving helmet in the museum fogs up from the inside. The museum 
 rules: Any sport, activity or job where helmets are required by law or by the rules, or are strongly recommended for safety.
 section: Starters
 ---
-1 Riding a bike | Cycling | Bike riding | Bike | Bicycle | Biking | Mountain biking | BMX | Road cycling
+1 Riding a bike | Cycling | Bike riding | Bike | Bicycle | Biking | Mountain biking | BMX | Road cycling | Ride a bike
 1 Riding a motorbike | Motorbike | Motorcycle | Motorcycling | Motorbike riding | Dirt bike | Scooter riding | Moped
 1 Construction | Building site | Construction worker | Builder | Hard hat | Construction site | Building
-1 Horse riding | Horseriding | Riding a horse | Equestrian | Show jumping | Pony riding | Jockey | Horse racing | Eventing
+1 Horse riding | Horseriding | Riding a horse | Equestrian | Show jumping | Pony riding | Jockey | Horse racing | Eventing | Ride a horse
 1 Skateboarding | Skateboard | Scootering | Scooter | Kick scooter | Rollerblading | Roller skating | Inline skating
 1 Cricket | Batting | Wicketkeeping | Fielding at short leg | Batter
 2 Ice hockey | Hockey | Field hockey goalkeeper | Goalie | Hockey goalie
 2 Rock climbing | Climbing | Abseiling | Caving | Canyoning | Mountaineering | Bouldering | Rappelling
 2 Skiing | Snowboarding | Ski | Snowboard | Tobogganing | Sledding
-2 American football | Gridiron | NFL | Baseball | Softball | Batting in baseball
+2 American football | Gridiron | NFL
+2 Baseball | Batting in baseball
+2 Softball
 2 Firefighter | Firefighting | Fireman | Firie | Fire brigade
 2 Car racing | Motor racing | Formula One | F1 | Racing driver | Go-karting | Karting | Go karts | Rally driving | Speedway | Motocross | Supercars
 2 Miner | Mining | Underground mining | Coal miner
-2 Boxing | Amateur boxing | Kickboxing | Martial arts | Taekwondo | Sparring | Fencing | Fencing mask
+2 Boxing | Amateur boxing | Kickboxing | Martial arts | Taekwondo | Sparring | Fencing | Fencing mask | Box
 2 Police | Riot police | Soldier | Army | Military | Defence force
 2 Astronaut | Spacewalk | Space
 2 Quad biking | Quad bike | ATV | Four-wheeler | Trail bike | Side-by-side
 2 Pilot | Fighter pilot | Jet pilot | Helicopter pilot
 2 Polo | Polocrosse
 2 Rugby | Scrum cap | Headgear | AFL headgear
-2 Diving | Deep-sea diving | Commercial diving | Hard-hat diving | Diving helmet
+2 Diving | Deep-sea diving | Commercial diving | Hard-hat diving | Diving helmet | Dive
 2 Arborist | Tree lopper | Tree surgeon | Logging | Chainsaw work | Forestry
 2 Electrician | Linesman | Powerline worker | Lineworker | Scaffolder | Crane operator | Factory worker | Welder | Welding
-3 Bobsled | Bobsleigh | Luge | Skeleton | Speed skating
-3 Kayaking | Whitewater rafting | Rafting | Canoeing | White-water kayaking | Canoe slalom
+3 Bobsled | Bobsleigh
+3 Luge
+3 Skeleton
+3 Speed skating
+3 Kayaking | Whitewater rafting | Rafting | Canoeing | White-water kayaking | Canoe slalom | Kayak
 3 Hang gliding | Paragliding | Skydiving | Base jumping | Wingsuit
 3 Lacrosse | Camogie | Shinty
 3 Jockey skull cap | Trackwork rider | Harness racing | Trotting | Pacing
@@ -36,17 +41,22 @@ section: Starters
 3 Downhill mountain biking | Freestyle motocross | FMX | Trials
 3 Zip line | Zipline | Flying fox | High ropes | Ropes course | Treetop adventure
 3 Paintball | Laser tag | Airsoft
-3 Sailing | Foiling | Kitesurfing | Kiteboarding | Jet ski
+3 Sailing | Foiling | Kitesurfing | Kiteboarding | Jet ski | Sail
 3 Bomb disposal | Bomb squad | SWAT | Tactical police
 3 Roller derby | Inline hockey | Bandy | Ringette
 3 Mine rescue | Rescue worker | SES | Search and rescue | Cave rescue
 3 Ice climbing | Via ferrata | Glacier climbing
 3 Surf lifesaving | IRB | Inflatable rescue boat | Rescue boat
-4 Segway | E-scooter | Electric scooter | E-bike | Electric bike | Hoverboard | Unicycle | Penny-farthing
+4 Segway
+4 E-scooter | Electric scooter
+4 E-bike | Electric bike
+4 Hoverboard
+4 Unicycle
+4 Penny-farthing
 4 Medieval jousting | Jousting | Knight | Armoured combat | HEMA
 4 Beekeeper | Beekeeping | Bee veil
 4 Stunt performer | Stuntman | Stunt double | Cannonball act | Human cannonball
 4 Wheelchair rugby | Para-cycling | Handcycling
 5 Pith helmet | Explorer | Safari
-6 Hurling :: Helmets with face guards have been compulsory for every hurling player in Ireland, at all levels, since 2010.
+6 Hurling | Hurl :: Helmets with face guards have been compulsory for every hurling player in Ireland, at all levels, since 2010.
 x Swimming | Tennis | Golf | Running :: No helmet needed for these, just sunscreen.

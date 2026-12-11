@@ -6,7 +6,7 @@ Rules: Any animal native to and living wild in Canada, the USA or Mexico, by its
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (174 answers)
+## Accepted now (193 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beaver — Beavers | American beaver | Beever
 - Coyote — Coyotes | Coyotee | Kiyote
 
-### Tier 2: common (79)
+### Tier 2: common (86)
 
 - Polar bear — Polar bears | Polar bare
 - Cougar — Mountain lion | Puma | Panther | Florida panther | Catamount | Cougars
@@ -54,7 +54,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Weasel — Ermine | Stoat | Weasels
 - Marten — Pine marten | American marten | Fisher
 - Muskrat — Muskrats
-- Jackrabbit — Snowshoe hare | Arctic hare | Cottontail | Rabbit | Hare
+- Jackrabbit — Hare
+- Snowshoe hare
+- Arctic hare
+- Cottontail — Rabbit
 - Bat — Bats | Little brown bat | Big brown bat
 - Alligator — American alligator | Gator | Alligators | Aligator
 - American crocodile — Crocodile
@@ -73,7 +76,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Harbour seal — Harbor seal | Seal | Seals | Harp seal | Elephant seal | Northern elephant seal
 - Sea lion — California sea lion | Steller sea lion | Sea lions
 - Orca — Killer whale | Orcas
-- Humpback whale — Grey whale | Gray whale | Blue whale | Whale | Whales | Beluga | Bowhead whale | Narwhal
+- Whale — Humpback whale | Grey whale | Gray whale | Blue whale | Whales | Beluga | Bowhead whale | Narwhal
 - Bottlenose dolphin — Dolphin | Dolphins
 - Wild turkey — Turkey | Turkeys
 - Blue jay — Blue jays
@@ -84,9 +87,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Woodpecker — Pileated woodpecker | Downy woodpecker | Flicker | Northern flicker | Sapsucker
 - Great horned owl — Snowy owl | Barn owl | Owl | Burrowing owl | Spotted owl
 - Red-tailed hawk — Hawk | Osprey | Peregrine falcon | Golden eagle | Kestrel | American kestrel
-- California condor — Condor | Turkey vulture | Vulture | Black vulture | Buzzard
+- Vulture — California condor | Condor | Turkey vulture | Black vulture | Buzzard
 - Canada goose — Canadian goose | Goose | Snow goose
-- Mallard — Wood duck | Duck | Loon | Common loon
+- Mallard — Duck
+- Wood duck
+- Loon — Common loon
 - Sandhill crane — Whooping crane | Crane
 - Brown pelican — Pelican | American white pelican
 - Flamingo — American flamingo
@@ -99,13 +104,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scorpion — Bark scorpion
 - Salmon — Chinook | Coho | Sockeye | King salmon | Pacific salmon
 - Rainbow trout — Trout | Brook trout | Steelhead | Lake trout
-- Largemouth bass — Bass | Smallmouth bass | Striped bass
+- Bass — Largemouth bass | Smallmouth bass | Striped bass
 - Catfish — Channel catfish
-- Sturgeon — Lake sturgeon | Paddlefish | Gar | Alligator gar
+- Sturgeon — Lake sturgeon
+- Paddlefish
+- Gar — Alligator gar
 - Lobster — American lobster | Maine lobster
 - Blue crab — Dungeness crab | King crab | Crab
 
-### Tier 3: known to fans (77)
+### Tier 3: known to fans (89)
 
 - Javelina — Peccary | Collared peccary
 - Ringtail — Ringtail cat | Cacomistle
@@ -128,7 +135,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kodiak bear — Kodiak
 - Spirit bear — Kermode bear
 - Island fox — Channel Islands fox
-- Muskellunge — Musky | Muskie | Northern pike | Pike | Walleye | Yellow perch
+- Muskellunge — Musky | Muskie
+- Northern pike — Pike
+- Walleye
+- Yellow perch
 - Bluegill — Sunfish | Crappie
 - Halibut — Pacific halibut
 - Horseshoe crab
@@ -136,13 +146,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chuckwalla
 - Beaded lizard — Mexican beaded lizard
 - Collared lizard — Fence lizard | Anole | Green anole | Carolina anole | Skink | Whiptail
-- Spadefoot toad — American toad | Spring peeper | Tree frog | Green tree frog | Leopard frog
-- Diamondback terrapin — Terrapin | Map turtle | Softshell turtle | Wood turtle
-- Loggerhead turtle — Leatherback | Green sea turtle | Kemp's ridley | Sea turtle
+- Spadefoot toad
+- American toad
+- Spring peeper
+- Tree frog — Green tree frog
+- Leopard frog
+- Diamondback terrapin — Terrapin
+- Map turtle
+- Softshell turtle
+- Wood turtle
+- Sea turtle — Loggerhead turtle | Leatherback | Green sea turtle | Kemp's ridley
 - Vaquita
 - Steller's jay — Scrub jay | Gray jay | Canada jay
 - Northern goshawk — Goshawk | Cooper's hawk | Harris's hawk | Swainson's hawk
-- Gyrfalcon — Prairie falcon | Merlin
+- Gyrfalcon
+- Prairie falcon
+- Merlin
 - Prairie chicken — Sage grouse | Ruffed grouse | Ptarmigan | Grouse
 - Bobwhite — Northern bobwhite | Quail | California quail
 - Belted kingfisher — Kingfisher

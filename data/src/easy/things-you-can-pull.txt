@@ -37,7 +37,11 @@ rules: Anything you commonly pull with your hands or a vehicle, or that goes wit
 2 Horse | Horses | Reins | Lead | Leash | Dog | Dog lead | Dog leash
 2 Anchor | Boat anchor | Sail | Sails | Mooring rope | Oars | Oar
 2 Tissue | Tissues | Paper towel | Toilet paper | Tape | Sticky tape | Glad wrap | Cling wrap | Foil
-2 Splinter | Splinters | Thorn | Bandaid | Band-Aid | Plaster | Stitches | Nail
+2 Splinter | Splinters | Band-Aid
+2 Thorn
+2 Bandaid | Plaster
+2 Stitches
+2 Nail
 2 Puppet | Marionette | Yo-yo | Kite | Kite string | Balloon | Balloon string
 2 Wishbone | Wish bone | Cracker joke | Party favour
 2 Bow | Bow string | Arrow | Slingshot | Catapult
@@ -54,7 +58,10 @@ rules: Anything you commonly pull with your hands or a vehicle, or that goes wit
 2 Seat | Chair | Chair out | Stool | Bench
 2 Plough | Plow | Cart horse | Barge | Rickshaw | Dog sled
 2 Window shade | Garage door | Roller door | Roller shutter | Flag | Flag up a pole
-3 Taffy | Toffee | Pulled pork | Pulled toffee | Pulled noodles | Hand-pulled noodles | Mozzarella
+3 Taffy | Toffee | Pulled toffee
+3 Pulled pork
+3 Pulled noodles | Hand-pulled noodles
+3 Mozzarella
 3 Espresso shot | Shot of coffee | Espresso
 3 Church bell | Bell | Bells
 3 Outboard motor | Chainsaw | Generator | Whipper snipper | Leaf blower

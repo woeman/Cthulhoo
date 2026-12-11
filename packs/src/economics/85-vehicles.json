@@ -640,20 +640,47 @@
   {
    "answer": "Skateboard",
    "aliases": [
-    "Longboard",
-    "Roller skates",
-    "Rollerblades",
-    "Heelys",
-    "Hoverboard",
-    "Segway",
-    "Onewheel",
-    "Ripstik",
-    "Billy cart",
-    "Go-kart",
-    "Go-cart",
-    "Soapbox",
-    "Pedal car"
+    "Roller blades",
+    "Rollerskates",
+    "Billycart",
+    "Go kart"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Longboard",
+   "tier": 2
+  },
+  {
+   "answer": "Heelys",
+   "tier": 2
+  },
+  {
+   "answer": "Hoverboard",
+   "tier": 2
+  },
+  {
+   "answer": "Segway",
+   "tier": 2
+  },
+  {
+   "answer": "Onewheel",
+   "tier": 2
+  },
+  {
+   "answer": "Ripstik",
+   "tier": 2
+  },
+  {
+   "answer": "Soapbox",
+   "tier": 2
+  },
+  {
+   "answer": "Go-cart",
+   "tier": 2
+  },
+  {
+   "answer": "Pedal car",
    "tier": 2
   },
   {

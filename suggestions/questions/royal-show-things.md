@@ -6,7 +6,7 @@ Rules: Anything you would see, ride, eat, win or buy at an agricultural show, ro
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (61 answers)
+## Accepted now (65 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -60,10 +60,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pony rides — Camel rides | Camel | Camels
 - Lost kids — Lost children | Information booth | First aid | First aid tent
 
-### Tier 3: known to fans (16)
+### Tier 3: known to fans (20)
 
 - Strongman — Strongest man | High striker | Strength tester | Hammer bell
-- Hook a duck — Duck pond | Ring toss | Hoopla | Coconut shy | Shooting gallery | Darts
+- Hook a duck — Duck pond
+- Ring toss — Hoopla
+- Coconut shy
+- Shooting gallery
+- Darts
 - Laughing clown game — Clown heads
 - Horse racing — Harness racing | Trotting | Pacers
 - Wine judging — Cheese judging | Butter sculpture | Wool judging | Wool

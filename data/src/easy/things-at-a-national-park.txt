@@ -55,7 +55,12 @@ rules: Anything you could see, find, use or do in a national park, from plants a
 3 Owl | Owls | Tawny frogmouth | Powerful owl
 3 Eagle | Wedge-tailed eagle | Sea eagle | Hawk | Falcon
 3 Black cockatoo | Gang-gang | Rosella | King parrot | Fairy-wren | Wren | Robin
-3 Quoll | Bandicoot | Bilby | Sugar glider | Glider | Potoroo | Pademelon
+3 Quoll
+3 Bandicoot
+3 Bilby
+3 Sugar glider | Glider
+3 Potoroo
+3 Pademelon
 3 Seals | Whales | Whale watching | Dolphins | Penguins
 3 Crocodile | Crocodiles | Croc warning sign | Croc sign
 3 Leech | Tick | Ticks | March fly | Sandflies | Flies
@@ -77,7 +82,15 @@ rules: Anything you could see, find, use or do in a national park, from plants a
 3 Footprints | Animal tracks | Scats | Poo
 3 Feathers | Feather | Bones | Shed snake skin | Snake skin
 3 Nest | Nests | Burrow | Burrows | Hollow | Tree hollow
-3 Uluru | Kakadu | Blue Mountains | Grampians | Royal National Park | Cradle Mountain | Daintree | Yellowstone | Yosemite
+3 Uluru
+3 Kakadu
+3 Blue Mountains
+3 Grampians
+3 Royal National Park
+3 Cradle Mountain
+3 Daintree
+3 Yellowstone
+3 Yosemite
 6 Wollemi pine :: A tree once known only from fossils, found alive in 1994 in a gorge in Wollemi National Park. Its exact location is kept secret to protect it.
 x National park | Park :: What is there? The deep wants a thing.
 x Shopping centre | Mall | Skyscraper | Traffic lights | Supermarket :: That belongs in a city, not a national park.

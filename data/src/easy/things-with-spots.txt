@@ -16,17 +16,19 @@ rules: Any animal, plant, food, object or pattern that usually has spots or dots
 1 Toadstool | Mushroom | Fly agaric | Red mushroom with white spots
 2 Jaguar | Jaguars
 2 Hyena | Hyenas | Spotted hyena
-2 Ocelot | Serval | Lynx | Bobcat | Wild cat
+2 Wild cat | Ocelot | Serval | Lynx | Bobcat
 2 Deer | Fawn | Baby deer | Bambi | Chital | Spotted deer
 2 Cow | Cows | Dairy cow | Friesian | Holstein
 2 Horse | Appaloosa | Pony | Spotted horse | Pinto | Dalmatian horse
 2 Pig | Pigs | Spotted pig
 2 Dog | Dogs | Puppy | Spot the dog
 2 Frog | Frogs | Poison dart frog | Leopard frog | Toad
-2 Gecko | Leopard gecko | Lizard | Salamander | Fire salamander | Newt
+2 Gecko | Leopard gecko | Lizard
+2 Salamander | Fire salamander
+2 Newt
 2 Snake | Python | Carpet python | Spotted python
 2 Fish | Fishes | Pufferfish | Puffer fish | Boxfish | Trout | Spotted trout | Koi
-2 Stingray | Ray | Spotted eagle ray | Manta ray
+2 Ray | Stingray | Spotted eagle ray | Manta ray
 2 Whale shark | Leopard shark | Shark | Spotted shark
 2 Octopus | Blue-ringed octopus | Blue ringed octopus
 2 Seal | Leopard seal | Harbour seal
@@ -44,7 +46,10 @@ rules: Any animal, plant, food, object or pattern that usually has spots or dots
 2 Bread | Raisin toast | Fruit bread | Fruit loaf
 2 Cheese | Blue cheese | Swiss cheese
 2 Muffin | Blueberry muffin
-2 Smarties | M&Ms | Freckles lollies | Jaffas | Lollies
+2 Smarties | Lollies
+2 M&Ms
+2 Freckles lollies
+2 Jaffas
 2 Ice cream | Cookies and cream | Choc chip ice cream
 2 Egg | Eggs | Quail egg | Speckled egg | Bird egg
 2 Bean | Pinto beans | Beans
@@ -77,12 +82,18 @@ rules: Any animal, plant, food, object or pattern that usually has spots or dots
 2 Clown | Clown costume | Clown suit
 2 Leopard print | Animal print | Cheetah print
 2 Sponge | Sponges | Kitchen sponge
-2 Crumpet | Crumpets | Pikelet | Pancake
+2 Crumpet | Crumpets
+2 Pikelet
+2 Pancake
 3 Cowrie | Cowrie shell | Leopard cowrie
 3 Morel | Morels
 3 Snowy owl | Barn owl
 3 Tapir calf | Baby tapir | Wild boar piglet | Boar piglet | Piglet
-3 Genet | Civet | Spotted genet | Fishing cat | Margay | Leopard cat
+3 Genet | Spotted genet
+3 Civet
+3 Fishing cat
+3 Margay
+3 Leopard cat
 3 Fritillary | Snake's head fritillary
 3 Freckled duck | Spotted pardalote | Pardalote | Diamond firetail | Spotted dove
 6 Ben-Day dots | Benday dots :: The tiny coloured dots used to print old comic books cheaply. Roy Lichtenstein painted them huge in his pop art.

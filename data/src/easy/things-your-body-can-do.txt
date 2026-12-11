@@ -45,11 +45,14 @@ rules: Any action or thing the human body does, on purpose or by itself, like ru
 2 Pump blood | Heartbeat | Heart beat | Beat | Circulate blood
 2 Bleed | Bleeding
 2 Blush | Blushing | Go red
-2 Frown | Frowning | Pout | Raise an eyebrow
+2 Frown | Frowning
+2 Pout
+2 Raise an eyebrow
 2 Nod | Nodding | Shake your head
 2 Flex | Flex muscles | Make a muscle
 2 Spit | Spitting | Drool | Dribble | Lick | Licking
-2 Pee | Wee | Poo | Go to the toilet | Use the toilet
+2 Pee | Wee | Go to the toilet | Use the toilet
+2 Poo
 2 Fight germs | Fight infection | Fever
 2 Snore | Snoring | Sleep talk | Sleepwalk | Sleepwalking
 2 Wake up | Waking up

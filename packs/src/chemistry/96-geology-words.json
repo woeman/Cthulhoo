@@ -985,11 +985,20 @@
   },
   {
    "answer": "Aquifer",
+   "tier": 3
+  },
+  {
+   "answer": "Groundwater",
+   "tier": 3
+  },
+  {
+   "answer": "Water table",
+   "tier": 3
+  },
+  {
+   "answer": "Great Artesian Basin",
    "aliases": [
-    "Groundwater",
-    "Water table",
-    "Artesian",
-    "Great Artesian Basin"
+    "Artesian"
    ],
    "tier": 3
   },

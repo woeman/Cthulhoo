@@ -59,7 +59,8 @@ rules: Any plant, seed, bulb, tree, herb, flower, fruit or vegetable people comm
 2 Peach tree | Peach | Nectarine | Plum | Apricot | Cherry tree
 2 Olive tree | Olive | Olives
 2 Pumpkin | Pumpkins
-2 Zucchini | Courgette | Squash
+2 Zucchini | Courgette
+2 Squash
 2 Cucumber | Cucumbers | Cucumba
 2 Beans | Bean | Green beans | Runner beans | Broad beans
 2 Peas | Pea | Snow peas | Sugar snap peas
@@ -73,7 +74,9 @@ rules: Any plant, seed, bulb, tree, herb, flower, fruit or vegetable people comm
 2 Beetroot | Beets | Radish | Radishes | Turnip
 2 Sweet potato | Kumara | Sweet potatoes
 2 Watermelon | Melon | Rockmelon | Cantaloupe
-2 Blueberries | Blueberry | Raspberries | Raspberry | Blackberries
+2 Blueberries | Blueberry
+2 Raspberries | Raspberry
+2 Blackberries
 2 Passionfruit | Passion fruit
 2 Rhubarb
 2 Celery
@@ -135,7 +138,10 @@ rules: Any plant, seed, bulb, tree, herb, flower, fruit or vegetable people comm
 3 Feijoa
 3 Finger lime
 3 Macadamia
-3 Pecan | Walnut | Almond | Hazelnut
+3 Pecan
+3 Walnut
+3 Almond
+3 Hazelnut
 3 Artichoke
 3 Kohlrabi
 3 Parsnip

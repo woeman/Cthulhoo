@@ -6,7 +6,7 @@ Rules: Anything that drops, falls or tumbles out of a tree, from leaves and frui
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (85 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gumnuts — Gumnut
 - Seeds — Seed | Helicopter seeds | Seed pods | Pods
 
-### Tier 2: common (53)
+### Tier 2: common (56)
 
 - Bark — Tree bark | Peeling bark
 - Flowers — Flower | Petals | Blossom | Blossoms | Jacaranda flowers | Cherry blossom
@@ -52,7 +52,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sap — Resin | Gum | Amber
 - Pollen — Pollen dust
 - Mangoes — Mango
-- Oranges — Orange | Lemons | Lemon | Limes | Mandarins
+- Oranges — Orange
+- Lemons — Lemon
+- Limes
+- Mandarins
 - Pears — Pear
 - Cherries — Cherry
 - Plums — Plum | Peaches | Peach | Apricots | Nectarines

@@ -6,7 +6,7 @@ Rules: Anything people carve, cut or shape with a knife or chisel, from roasts a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (69 answers)
+## Accepted now (80 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Totem pole — Totem poles | Totem
 - Spoon — Wooden spoon | Spoons | Bowl | Wooden bowl
 
-### Tier 2: common (41)
+### Tier 2: common (44)
 
 - Initials — Name | Your name | Names | Letters | Heart | Love heart
 - Mountain — Mountainside | Cliff | Cliffs | Mount Rushmore | Rock face
@@ -55,24 +55,35 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Guitar — Violin | Flute | Wooden flute | Instrument
 - Chopping board — Cutting board | Breadboard
 - Gargoyle — Gargoyles | Angel | Angels | Columns | Pillars
-- Tiki — Tiki statue | Moai | Easter Island heads | Easter Island statues
+- Tiki — Tiki statue
+- Moai — Easter Island heads | Easter Island statues
 - Dinosaur — Dragon | Unicorn | Monster
-- Spatula — Utensils | Kitchen utensils | Salad servers | Ladle | Chopsticks
+- Utensils — Spatula | Kitchen utensils | Salad servers | Ladle | Chopsticks
 - Frame — Picture frame | Mirror frame | Box | Jewellery box | Trinket box | Treasure chest
 - Coconut — Coconuts | Coconut shell
-- Gourd — Gourds | Squash | Butternut | Zucchini
+- Gourd — Gourds
+- Squash — Butternut
+- Zucchini
 - Ring — Rings | Pendant | Necklace | Bead | Beads
 - Pipe — Pipes
 - Slice — Slices | Portion | Portions | Share | Your share | Slice of the pie | Piece of the pie
 - Bread — Loaf | Loaves
 - Doll — Dolls | Matryoshka | Russian doll | Russian dolls
 
-### Tier 3: known to fans (17)
+### Tier 3: known to fans (25)
 
 - Kebab — Doner kebab | Shawarma | Gyros | Rotisserie
-- Brisket — Pork belly | Prime rib | Rib roast | Sirloin | Rump | Topside | Corned beef
+- Brisket
+- Pork belly
+- Prime rib — Rib roast
+- Sirloin
+- Rump
+- Topside
+- Corned beef
 - Fish — Salmon | Whole fish | Sashimi
-- Bonsai — Topiary | Hedge | Hedges | Bushes
+- Bonsai
+- Topiary
+- Hedge — Hedges | Bushes
 - Cork — Corks | Bottle cork
 - Rubber — Eraser | Erasers
 - Netsuke

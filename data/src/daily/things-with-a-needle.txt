@@ -11,7 +11,7 @@ rules: Anything with a needle: sewing or medical needles, a pointer on a dial or
 1 Record player | Turntable | Gramophone | Phonograph | Record needle | Stylus | Vinyl player | Recrod player
 1 Sewing kit | Sewing box | Pin cushion | Pincushion | Needle and thread | Thread
 1 Knitting | Knitting needles | Knitting needle | Knitter | Crochet hook | Knittting
-1 Speedometer | Speedo | Speedometre | Car dashboard | Dashboard | Rev counter | Tachometer | Fuel gauge | Petrol gauge
+1 Car dashboard | Speedometer | Speedo | Speedometre | Dashboard | Rev counter | Tachometer | Fuel gauge | Petrol gauge
 2 Gauge | Gauges | Dial | Dials | Pressure gauge | Tyre gauge | Temperature gauge | Water gauge
 2 Cactus | Cacti | Cactuses | Prickly pear | Saguaro
 2 Hedgehog | Hedgehogs | Echidna | Echidnas | Porcupine | Porcupines | Spiny anteater
@@ -25,7 +25,8 @@ rules: Anything with a needle: sewing or medical needles, a pointer on a dial or
 2 Barometer | Barometers | Weather glass
 2 Scales | Kitchen scales | Bathroom scales | Weighing scales
 2 Voltmeter | Ammeter | Multimeter | Galvanometer | Meter | Meters
-2 Seismograph | Seismometer | Lie detector | Polygraph
+2 Seismograph | Seismometer
+2 Lie detector | Polygraph
 2 Sea urchin | Sea urchins | Urchin | Stonefish | Pufferfish | Porcupinefish | Lionfish
 2 Cleopatra's Needle | Cleopatras Needle
 2 Space Needle | Seattle Space Needle | The Space Needle
@@ -34,11 +35,20 @@ rules: Anything with a needle: sewing or medical needles, a pointer on a dial or
 2~ Clock | Watch | Stopwatch | Clock hands :: A clock has hands, not needles, but they point the same way, so we'll allow it.
 2~ Mosquito | Mosquitoes | Mozzie | Mozzies | Bee | Bees | Wasp | Wasps | Stinger :: A sting or a mozzie's mouth isn't a needle, strictly, but it feels exactly like one.
 2~ Haystack | Needle in a haystack | Hay stack :: Only in the saying, but good luck finding it.
-2 Altimeter | Airspeed indicator | Cockpit | Cockpit instruments | Plane dashboard
+2 Cockpit instruments | Altimeter | Airspeed indicator | Cockpit | Plane dashboard
 3 Needle-nose pliers | Needlenose pliers | Needle nose pliers
 3 Darning | Darning needle | Bodkin | Tapestry needle | Mattress needle
 3 Hypodermic | Hypodermic needle | Biopsy | Biopsy needle | Lumbar puncture
-3 Larch | Cedar | Hemlock | Yew | Redwood | Cypress | Juniper | Norfolk Island pine | Hoop pine | Bunya pine
+3 Larch
+3 Cedar
+3 Hemlock
+3 Yew
+3 Redwood
+3 Cypress
+3 Juniper
+3 Norfolk Island pine
+3 Hoop pine
+3 Bunya pine
 3 Casuarina | She-oak | Sheoak | She oak
 3 Hakea | Needlebush | Needle bush
 3 Hygrometer | Dial thermometer | Oven thermometer | Meat thermometer

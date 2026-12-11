@@ -6,7 +6,7 @@ Rules: Any kind of place a school group visits on an excursion or field trip, li
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (87 answers)
+## Accepted now (89 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -64,7 +64,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bunnings — Hardware store
 - Garden centre — Nursery | Community garden | Orchard | Strawberry farm | Pick-your-own farm | Berry farm
 
-### Tier 3: known to fans (38)
+### Tier 3: known to fans (40)
 
 - Lighthouse — Fort | Old fort
 - Arboretum
@@ -92,7 +92,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Maze — Hedge maze
 - Sculpture park — Sculpture by the Sea | Sculpture walk
 - Chinatown — Cultural precinct
-- Immigration museum — Migration museum | Hyde Park Barracks | The Rocks
+- Immigration museum — Migration museum
+- Hyde Park Barracks
+- The Rocks
 - Penal colony — Port Arthur | Fremantle Prison | Old Melbourne Gaol | Cockatoo Island
 - Desalination plant
 - Dam — Hydro scheme | Snowy Hydro | Snowy Mountains

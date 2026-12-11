@@ -6,18 +6,24 @@ Rules: Anything that travels in an orbit around a bigger body, natural or human-
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (82 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (9)
+### Tier 1: what most people say (15)
 
 - Moon — Our Moon | Luna
 - Earth — Planet Earth | Erth
 - Planets — Planet
 - Satellite — Satellites | Satelite | Sattelite | Satalite | Artificial satellite
 - International Space Station — ISS | Space station
-- Mars — Jupiter | Saturn | Venus | Mercury | Neptune | Uranus
+- Mars
+- Jupiter
+- Saturn
+- Venus
+- Mercury
+- Neptune
+- Uranus
 - Comet — Comets | Halley's Comet | Haley's Comet
 - Asteroid — Asteroids | Asteroid belt
 - Electron — Electrons

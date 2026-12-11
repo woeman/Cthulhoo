@@ -6,7 +6,7 @@ Rules: Anything that is white, or mostly white, as people usually picture it.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (126 answers)
+## Accepted now (142 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,14 +23,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Polar bear — Polar bears
 - Egg — Eggs | Egg white | Egg whites | Eggshell
 
-### Tier 2: common (61)
+### Tier 2: common (77)
 
 - Rice — White rice | Steamed rice | Boiled rice
 - Bread — White bread | Bread roll | Slice of bread
 - Flour — Plain flour | Self-raising flour | Cornflour
 - Cream — Whipped cream | Ice cream | Vanilla ice cream | Yoghurt | Yogurt | Sour cream | Cream cheese
 - Marshmallow — Marshmallows | Marshmellow | Meringue | Meringues | Pavlova | Pav | Coconut | Desiccated coconut
-- Cauliflower — Potato | Mashed potato | Mash | Onion | Garlic | Parsnip | Turnip | Daikon | Mushroom | Mushrooms | Tofu | Noodles | Pasta
+- Cauliflower
+- Potato — Mashed potato | Mash
+- Onion
+- Garlic
+- Parsnip
+- Turnip
+- Daikon
+- Mushroom — Mushrooms
+- Tofu
+- Noodles
+- Pasta
 - Swan — Swans | White swan | Dove | Doves | Seagull | Seagulls | Gull | Egret | Ibis | Cockatoo | Cockatoos | White cockatoo | Sulphur-crested cockatoo | Snowy owl | Pelican | Albatross | Goose | Geese | Duck
 - Sheep — Lamb | Lambs | Sheep's wool | Wool | Fleece
 - Rabbit — White rabbit | Bunny | Arctic hare | Arctic fox | Snowshoe hare | Ermine | Stoat
@@ -46,7 +56,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plate — Plates | Bowl | Bowls | Cup | Cups | China | Mug | Teacup | Teapot
 - Sheets — Sheet | Bed sheets | Pillow | Pillows | Pillowcase | Towel | Towels | Bathrobe
 - Shirt — White shirt | T-shirt | School shirt | Socks | White socks | Sneakers | White sneakers | Undies | Singlet | Cricket whites | Tennis whites
-- Chef's hat — Chef hat | Chef's jacket | Lab coat | Doctor's coat | Nurse's uniform | Karate uniform | Gi | Martial arts uniform
+- Chef's hat — Chef hat
+- Chef's jacket
+- Lab coat — Doctor's coat
+- Nurse's uniform
+- Karate uniform — Gi | Martial arts uniform
 - Chalk — Chalk dust | White chalk | Whiteboard | Whiteout | Liquid paper | Correction tape | Glue
 - Cotton — Cotton wool | Cotton balls | Cotton buds | Q-tips | Bandage | Bandages
 - Toothpaste — Soap | Shaving cream | Foam | Bubbles | Sunscreen | Zinc | Moisturiser | Hand cream | Lotion
@@ -85,7 +99,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spider web — Cobweb | Silk | Silkworm
 - Mouse — White mouse | Rat | White rat | Lab rat | Guinea pig
 - Grub — Grubs | Maggot | Maggots | Witchetty grub | Witchetty grubs | Larvae
-- Dandruff — Whitehead | Blister
+- Dandruff
+- Whitehead
+- Blister
 
 ### Tier 3: known to fans (54)
 

@@ -6,7 +6,7 @@ Rules: Anything with a bell, from bikes and doors to churches, clocks, animals' 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (46 answers)
+## Accepted now (50 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ice cream van — Ice cream truck | Mr Whippy | Ice cream man
 - Big Ben — Elizabeth Tower | Westminster clock
 
-### Tier 2: common (25)
+### Tier 2: common (29)
 
 - Tram — Trams | Trolley | Cable car | Streetcar
 - Fire engine — Fire truck | Fire engines | Fire trucks | Old fire engine
@@ -33,7 +33,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Christmas tree — Christmas | Sleigh | Sleigh bells | Santa's sleigh | Jingle bells | Reindeer | Christmas decorations
 - Tambourine — Tambourines | Tamborine | Tamberine
 - Trumpet — Trumpets | Trombone | Tuba | French horn | Saxophone | Clarinet | Brass instruments | Horn
-- Glockenspiel — Xylophone | Handbells | Hand bell | Tubular bells | Chimes | Wind chime | Wind chimes
+- Glockenspiel — Hand bells
+- Xylophone
+- Hand bell
+- Tubular bells
+- Wind chimes — Wind chime | Chimes
 - Telephone — Phone | Old phone | Rotary phone | Landline | Telephones
 - Typewriter — Typewriters | Old typewriter
 - Liberty Bell

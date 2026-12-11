@@ -35,7 +35,7 @@ rules: Any animal or plant that lives in or around swamps, marshes, billabongs, 
 2 Papyrus | Papyrus reed
 2 Lotus | Sacred lotus | Lotus flower
 2 Duckweed | Duck weed | Pond weed | Pondweed | Algae
-2 Venus flytrap | Venus fly trap | Pitcher plant | Sundew | Sundews | Carnivorous plant | Bladderwort
+2 Carnivorous plant | Venus flytrap | Venus fly trap | Pitcher plant | Sundew | Sundews | Bladderwort
 2 Water hyacinth | Salvinia | Water fern | Azolla
 2 Fish | Fishes | Catfish | Eel | Eels | Carp | Mudskipper | Mudskippers | Lungfish
 2 Yabby | Yabbies | Crayfish | Crawfish | Crawdad | Freshwater crayfish
@@ -47,14 +47,18 @@ rules: Any animal or plant that lives in or around swamps, marshes, billabongs, 
 2 Capybara | Capybaras
 2 Otter | Otters | River otter
 2 Beaver | Beavers
-2 Muskrat | Water rat | Rakali | Nutria | Coypu
+2 Muskrat
+2 Water rat | Rakali
+2 Nutria | Coypu
 2 Water buffalo | Buffalo
 2 Anaconda | Green anaconda
 2 Salamander | Newt | Axolotl | Newts | Salamanders
 3 Bog turtle
 3 Moose | Elk | Marsh deer | Swamp deer | Barasingha | Sitatunga | Lechwe
 3 Swamp wallaby | Black wallaby
-3 Mudfish | Bowfin | Gar | Alligator gar | Pike | Northern pike
+3 Mudfish | Bowfin
+3 Gar | Alligator gar
+3 Pike | Northern pike
 3 Bittern | Australasian bittern | American bittern
 3 Rail | Crake | Rails | Buff-banded rail
 3 Grebe | Grebes | Little grebe | Dabchick
@@ -63,10 +67,16 @@ rules: Any animal or plant that lives in or around swamps, marshes, billabongs, 
 3 Osprey | Sea eagle | White-bellied sea eagle | Fish eagle | African fish eagle | Bald eagle
 3 Whistling duck | Whistling ducks | Plumed whistling duck | Pink-eared duck | Teal
 3 Shoebill | Shoebill stork
-3 Snipe | Latham's snipe | Sandpiper | Sandpipers | Godwit | Curlew | Stilt | Avocet
+3 Snipe | Latham's snipe
+3 Sandpiper | Sandpipers
+3 Godwit
+3 Curlew
+3 Stilt
+3 Avocet
 3 Swallow | Swallows | Martin | Fairy martin
 3 Red-winged blackbird | Blackbird
-3 Water monitor | Monitor lizard | Water dragon | Eastern water dragon
+3 Water monitor | Monitor lizard
+3 Water dragon | Eastern water dragon
 3 Cottonmouth | Water moccasin | Copperhead
 3 Corroboree frog | Growling grass frog | Green and golden bell frog | Bell frog
 3 Cane toad | Cane toads
@@ -99,13 +109,16 @@ rules: Any animal or plant that lives in or around swamps, marshes, billabongs, 
 3 Jaguar | Tapir | Tapirs
 3 Panther | Florida panther
 3 Raccoon | Raccoons | Opossum
-3 Bobcat | Lynx | Fishing cat
+3 Bobcat | Lynx
+3 Fishing cat
 3 Mink | Water vole | Vole
 3 Shrew | Water shrew
 3 Bat | Bats | Fruit bat | Flying fox
 3 Tadpole shrimp | Fairy shrimp | Shield shrimp | Triops
 3 Water flea | Water fleas | Daphnia
-3 Hydra | Rotifer | Rotifers | Amoeba
+3 Hydra
+3 Rotifer | Rotifers
+3 Amoeba
 4 Pig-nosed turtle | Fly River turtle
 4 Pied heron | Nankeen night heron | Night heron
 4 Black-necked crane | Siberian crane | Red-crowned crane

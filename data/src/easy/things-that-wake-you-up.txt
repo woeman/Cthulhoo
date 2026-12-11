@@ -56,8 +56,10 @@ rules: Any sound, light, person, animal or feeling that can wake someone from sl
 2 Cough | Coughing | Sneeze | Sneezing | Being sick | Sore throat
 2 Pain | Toothache | Leg cramp | Cramp | Headache | Itch | Itchy
 2 Worry | Stress | Anxiety | Nerves | Excitement
-3 Christmas morning | Christmas | Birthday | Santa | Excited kids
-3 Alarm on a watch | Smartwatch | Watch | Fitbit | Wake-up light | Sunrise alarm
+3 Christmas morning | Christmas | Santa | Excited kids
+3 Birthday
+3 Alarm on a watch | Smartwatch | Watch | Fitbit
+3 Wake-up light | Sunrise alarm
 2 Snooze button | Snooze | Second alarm
 3 Possum | Possums | Possum on the roof | Fruit bats | Flying foxes
 3 Cicadas | Cicada | Crickets | Frogs | Croaking frogs
@@ -69,14 +71,17 @@ rules: Any sound, light, person, animal or feeling that can wake someone from sl
 2 Falling out of bed | Fall out of bed | Rolling out of bed
 2 Garbage bins | Wheelie bins | Bins
 3 Delivery | Delivery driver | Postie | Parcel | Courier
-3 Milkman | Milk truck | Newspaper delivery | Paperboy
-3 Bugle | Reveille | Trumpet | Bagpipes
+3 Milkman | Milk truck
+3 Newspaper delivery | Paperboy
+3 Bugle | Reveille | Trumpet
+3 Bagpipes
 3 Jet lag | Body clock | Habit
 3 Daylight saving | Daylight savings | Clock change
 3 Wind chimes | Wind chime | Rattling window | Banging door | Door slamming | Slamming door | Creaking
 3 Dripping tap | Drip | Leaking tap | Leaky tap
 3 Hiccups | Hiccup
-2 Babysitter | Grandma | Grandpa | Nan | Nana | Pop | Grandparents
+2 Babysitter
+2 Grandparents | Grandma | Grandpa | Nan | Nana | Pop
 2 Husband | Wife | Partner | Boyfriend | Girlfriend | Spouse
 3 Roommate | Flatmate | Housemate
 6 Knocker-up :: Before alarm clocks were cheap, British towns had a knocker-up, paid to tap on bedroom windows with a long pole to wake workers.

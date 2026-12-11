@@ -27,7 +27,9 @@ rules: Any brand, shop, company or famous product whose name includes a number, 
 2 2XU | Two X U | 2 XU
 2 Peugeot 208 | Peugeot 308 | Peugeot 3008 | Peugeot 206 | Peugeot 205
 2 Mazda 3 | Mazda3 | Mazda 6 | Mazda 2 | Mazda CX-5 | CX-5 | Mazda MX-5 | MX-5
-2 BMW 3 Series | 3 Series | BMW 5 Series | 5 Series | BMW X5 | X5
+2 BMW 3 Series | 3 Series
+2 BMW 5 Series | 5 Series
+2 BMW X5 | X5
 2 Audi A4 | A4 | Audi A3 | Audi Q5 | Audi Q7 | Audi R8 | R8
 2 Porsche 911 | 911 | Nine Eleven
 2 Fiat 500 | Fiat Cinquecento | Fiat 500 car

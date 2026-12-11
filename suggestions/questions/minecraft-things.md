@@ -6,7 +6,7 @@ Rules: Any mob, block, item, tool, food, biome or structure that appears in Mine
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (350 answers)
+## Accepted now (360 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ender Dragon — Dragon
 - TNT — Dynamite
 
-### Tier 2: common (107)
+### Tier 2: common (117)
 
 - Spider — Spiders | Cave spider
 - Villager — Villagers | Librarian | Farmer villager
@@ -116,7 +116,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Steak — Cooked beef | Porkchop | Raw beef | Cooked chicken | Mutton
 - Carrot — Golden carrot | Potato | Baked potato | Poisonous potato | Beetroot
 - Cake — Cookie | Pumpkin pie
-- Melon — Melon slice | Pumpkin | Jack o'lantern | Carved pumpkin
+- Melon — Melon slice
+- Pumpkin — Carved pumpkin | Jack o'lantern
 - Sugar cane — Sugar | Paper | Book | Bookshelf
 - Enchanting table — Enchantment table | Enchanted book
 - Anvil — Grindstone | Smithing table
@@ -131,7 +132,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Totem of Undying — Totem
 - Beacon
 - Note block — Jukebox | Music disc
-- Piston — Sticky piston | Observer | Hopper | Dispenser | Dropper | Lever | Button | Pressure plate | Repeater | Comparator
+- Piston — Sticky piston
+- Observer
+- Hopper
+- Dispenser
+- Dropper
+- Lever
+- Button
+- Pressure plate
+- Repeater
+- Comparator
 - Spawner — Monster spawner | Trial spawner
 - Flint
 

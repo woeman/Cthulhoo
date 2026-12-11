@@ -30,7 +30,9 @@ rules: Any kind of house, building or shelter that people live in, past or prese
 2 Farmhouse | Farm house | Homestead | Station homestead | Ranch house | Ranch
 2 Queenslander | Queenslanders | Queensland house | Queenslander house
 2 Federation house | Weatherboard | Weatherboard house | Fibro | Fibro house | Brick veneer :: Classic Aussie suburban styles.
-2 Hostel | Hostels | Youth hostel | Boarding house | Dorm | Dormitory | Dorms | Halls of residence
+2 Hostel | Hostels | Youth hostel
+2 Boarding house
+2 Dorm | Dormitory | Dorms | Halls of residence
 2~ Hotel | Motel | Inn :: Mostly for visitors, but some people really do live in them. Fine.
 2 Retirement village | Nursing home | Retirement home | Aged care home | Care home
 2 Tiny house | Tiny home | Tiny houses

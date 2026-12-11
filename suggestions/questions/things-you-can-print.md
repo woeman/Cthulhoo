@@ -6,7 +6,7 @@ Rules: Anything that is commonly printed, on paper or otherwise: documents, pict
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (58 answers)
+## Accepted now (62 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Homework — Assignment | Assignments | Worksheet | Worksheets | Essay | Essays | Homwork
 - Labels — Label | Stickers | Sticker | Address labels | Name labels | Lables
 
-### Tier 2: common (36)
+### Tier 2: common (40)
 
 - Magazine — Magazines | Comic | Comics | Comic book | Comic books | Zine | Catalogue | Catalog
 - Cards — Card | Birthday card | Birthday cards | Christmas cards | Greeting cards | Business cards | Business card
@@ -38,13 +38,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - 3D model — 3D print | 3D printing | 3D printer models | Toy | Toys | Figurine | Plastic parts
 - Mugs — Mug | Cups | Phone case | Phone cases | Tote bag | Bags | Caps | Hats | Socks
 - Wrapping paper — Gift wrap | Wallpaper | Fabric | Curtains | Tea towels | Tablecloth
-- Fingerprints — Fingerprint | Footprints | Footprint | Handprint | Handprints | Paw print
+- Fingerprints — Fingerprint
+- Footprints — Footprint
+- Handprints — Handprint
+- Paw print
 - Art — Artwork | Art prints | Prints | Painting | Paintings | Drawings | Drawing | Canvas print
 - Colouring pages — Colouring in | Coloring pages | Colouring sheet | Coloring sheets | Puzzles | Word search | Crossword | Sudoku
 - Report — Reports | Report card | School report | Essay draft | Slides | PowerPoint | Spreadsheet
 - Forms — Form | Application form | Permission note | Permission slip | Note | Contract | Contracts | Lease
 - Bus ticket — Train ticket | Parking ticket | Ticket stub
-- Photo ID — Passport photo | ID card | Student card | Name badge | Name tag | Lanyard card
+- Photo ID — Passport photo | ID card | Student card | Lanyard card
+- Name badge — Name tag
 - Barcode — Barcodes | QR code | QR codes | Price tags | Price tag | Shipping label | Postage label
 - Coupons — Coupon | Vouchers | Voucher | Gift voucher | Gift certificate
 - Letter — Letters | Newsletter | Newsletters | Email | Emails | Memo

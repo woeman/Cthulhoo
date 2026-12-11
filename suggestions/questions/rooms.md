@@ -6,7 +6,7 @@ Rules: Any room or enclosed space of a house or home, grand or humble, by its Br
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (103 answers)
+## Accepted now (109 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -28,13 +28,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Study — Office | Home office | Library | Reading room | Studio | Computer room | Study nook | Workroom | Sewing room | Craft room | Art studio | Music room
 - Hallway — Hall | Entrance hall | Corridor | Passage | Passageway | Entry | Entryway | Foyer | Vestibule | Lobby | Entrance | Landing | Stairwell | Stairs | Staircase | Atrium | Breezeway | Porch | Front porch | Entry hall
 
-### Tier 3: known to fans (5)
+### Tier 3: known to fans (11)
 
 - Pantry — Larder | Walk-in pantry | Butler's pantry | Scullery | Buttery | Stillroom | Storeroom | Storage room | Cupboard | Linen cupboard | Broom cupboard | Closet | Under the stairs | Cupboard under the stairs | Linen closet | Airing cupboard | Cool room | Pantries
 - Ensuite — Ensuite bathroom | On suite | Master bath
 - Nursery — Baby's room | Playroom | Games room | Toy room | Billiard room | Billiards room | Pool room | Rec room | Recreation room | Theatre room | Home theatre | Home cinema | Media room | Cinema room | Home gym | Gym | Bar | Activity room
 - Walk-in wardrobe — Walk-in robe | Dressing room | Wardrobe | Walk-in closet | WIR | Robe
-- Sunroom — Conservatory | Verandah | Veranda | Balcony | Patio | Deck | Alfresco | Solarium | Orangery | Florida room | Lanai | Pergola | Terrace | Courtyard | Enclosed verandah | Back porch | Garden room | Greenhouse | Winter garden | Loggia
+- Sunroom — Conservatory | Alfresco | Solarium | Orangery | Florida room | Lanai | Pergola | Back porch | Garden room | Greenhouse | Winter garden | Loggia
+- Verandah — Veranda | Enclosed verandah
+- Balcony
+- Patio
+- Deck
+- Terrace
+- Courtyard
 
 ### Tier 4: obscure (83)
 

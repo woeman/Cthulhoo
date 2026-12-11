@@ -6,7 +6,7 @@ Rules: Anything people commonly take to a repairer or pay a tradie or technician
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (91 answers)
+## Accepted now (108 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,15 +23,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fridge — Refrigerator | Freezer | Frige
 - Roof — Roofs | Leaking roof | Leaky roof | Gutters | Guttering | Rooof
 
-### Tier 2: common (41)
+### Tier 2: common (52)
 
 - Jewellery — Jewelry | Necklace | Ring | Rings | Bracelet | Chain | Broken chain | Jewlery
 - Clothes — Clothing | Jeans | Zip | Zipper | Hem | Alterations | Pants | Trousers | Dress | Jacket | Holes | Mending
 - Glasses — Sunglasses | Spectacles | Frames | Glasses frames
 - Tablet — iPad | Kindle | E-reader
 - Game console — Games console | PlayStation | Xbox | Nintendo Switch | Switch | Controller | Game controller
-- Dishwasher — Oven | Stove | Cooktop | Microwave
-- Air conditioner — Aircon | Heater | Heating | Heat pump | Ducted heating
+- Dishwasher
+- Oven
+- Stove — Cooktop
+- Microwave
+- Air conditioner — Aircon | Heat pump
+- Heater — Heating | Ducted heating
 - Hot water system — Hot water | Water heater | Hot water heater
 - Plumbing — Pipes | Tap | Taps | Leaking tap | Dripping tap | Toilet | Blocked toilet | Blocked drain | Drains | Sink
 - Electrical — Wiring | Power points | Lights | Light switch | Switchboard | Fuse box
@@ -42,7 +46,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Door — Doors | Garage door | Lock | Locks | Door handle | Screen door | Sliding door
 - Window — Windows | Broken window | Glass | Window glass | Fly screen
 - Camera — Cameras | Lens | Camera lens
-- Headphones — Earphones | Speakers | Speaker | Stereo | Sound system | Record player | Turntable
+- Headphones — Earphones
+- Speakers — Speaker
+- Stereo — Sound system
+- Record player — Turntable
 - Guitar — Guitars | Instrument | Musical instrument | Violin | Piano | Piano tuning | Drums | Ukulele | Saxophone | Trumpet
 - Vacuum cleaner — Vacuum | Vacuums | Hoover | Robot vacuum
 - Lawn mower — Mower | Ride-on mower | Whipper snipper | Brushcutter | Chainsaw | Leaf blower
@@ -60,14 +67,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Solar panels — Solar | Solar system | Inverter
 - Toy — Toys | Doll | Dolls | Teddy bear | Teddy | Teddies | Doll's hospital
 - Umbrella — Umbrellas | Pram | Stroller | Car seat
-- Skateboard — Scooter wheels | Surfboard | Surfboard ding | Ding repair | Skis | Snowboard
+- Skateboard
+- Scooter wheels
+- Surfboard — Surfboard ding | Ding repair
+- Skis
+- Snowboard
 - Tennis racquet — Racquet | Restringing | Golf clubs | Cricket bat | Fishing rod | Reel
 - Books — Book | Book binding | Rebinding
 - Painting — Paintings | Artwork | Picture frame | Frame | Photo restoration | Old photos
 - Car body — Panel beating | Dent | Dents | Bumper | Scratches | Smash repairs | Spray painting
 - Engine — Gearbox | Transmission | Brakes | Clutch | Exhaust | Battery | Car battery | Radiator | Air conditioning in the car
 
-### Tier 3: known to fans (33)
+### Tier 3: known to fans (39)
 
 - Antique — Antiques | Antique furniture | Old furniture | Family heirloom | Heirloom
 - Sewing machine — Sewing machines | Typewriter | Typewriters
@@ -75,7 +86,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hearing aid — Hearing aids | Wheelchair | Mobility scooter | Walking frame
 - Chimney — Fireplace | Wood heater | Flue
 - Deck — Decking | Pergola | Verandah | Veranda | Balcony | Stairs | Steps | Handrail
-- Driveway — Concrete | Paving | Pavers | Retaining wall
+- Driveway — Concrete
+- Paving — Pavers
+- Retaining wall
 - Water tank — Rainwater tank | Septic tank | Pump | Water pump
 - Garage — Shed | Carport | Cubby house
 - Tent — Tents | Swag | Camping gear | Sleeping bag | Air mattress
@@ -95,7 +108,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mailbox — Letterbox
 - Irrigation — Sprinkler | Sprinklers | Reticulation | Garden hose | Hose
 - Security system — Alarm | Security camera | Intercom | Doorbell | Smoke alarm
-- NBN — Internet | Modem | Router | Wifi | Phone line | Antenna | TV antenna | Satellite dish
+- NBN — Internet
+- Modem — Router | Wifi
+- Phone line
+- TV antenna — Antenna
+- Satellite dish
 - Phone case — Charger | Cable | Charging cable
 - Horse shoes — Horseshoe | Farrier
 - Piano keys — Piano strings | Organ | Accordion | Harp

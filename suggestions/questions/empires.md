@@ -6,7 +6,7 @@ Rules: Any historical empire, by its usual name or the people or dynasty that ru
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (367 answers)
+## Accepted now (370 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Aztec Empire — Aztec | Aztecs | Mexica | Triple Alliance | Tenochtitlan
 - Inca Empire — Inca | Incas | Tawantinsuyu | Inka | Incan Empire | Inca civilisation
 
-### Tier 2: common (94)
+### Tier 2: common (97)
 
 - Byzantine Empire — Byzantium | Byzantine | Byzantines | Eastern Roman Empire | East Roman Empire | Constantinople
 - Holy Roman Empire — HRE | Sacrum Imperium Romanum | Holy Roman | First Reich
@@ -73,7 +73,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Seljuk Empire — Seljuk | Seljuks | Timurid Empire | Timurid | Tamerlane | Timur
 - Carolingian Empire — Carolingian | Charlemagne | Frankish Empire | Franks | Frankish Empire of Charlemagne
 - Angevin Empire — Angevin | Plantagenet
-- Swedish Empire — Sweden | Danish Empire | Denmark | Kalmar Union | North Sea Empire | Cnut
+- Swedish Empire — Sweden
+- Danish Empire — Denmark
+- North Sea Empire — Cnut
+- Kalmar Union
 - Polish-Lithuanian Commonwealth — Poland-Lithuania | Lithuania
 - Venetian Empire — Venice | Republic of Venice | Genoa
 - Brazilian Empire — Empire of Brazil | Mexican Empire | First Mexican Empire

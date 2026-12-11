@@ -112,9 +112,12 @@
     "Photo",
     "Photographs",
     "Camera",
-    "Wedding photos",
-    "Videographer"
+    "Wedding photos"
    ],
+   "tier": 1
+  },
+  {
+   "answer": "Videographer",
    "tier": 1
   },
   {
@@ -364,13 +367,26 @@
   {
    "answer": "Confetti",
    "aliases": [
-    "Rice",
-    "Throwing rice",
-    "Bubbles",
-    "Sparklers",
-    "Bubbles send-off",
     "Petal toss"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Rice",
+   "aliases": [
+    "Throwing rice"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bubbles",
+   "aliases": [
+    "Bubbles send-off"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sparklers",
    "tier": 2
   },
   {
@@ -478,10 +494,18 @@
   {
    "answer": "Honeymoon",
    "aliases": [
-    "Going away",
-    "Getaway car",
-    "Send-off",
     "Holiday"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Getaway car",
+   "tier": 2
+  },
+  {
+   "answer": "Send-off",
+   "aliases": [
+    "Going away"
    ],
    "tier": 2
   },
@@ -523,30 +547,62 @@
    "tier": 2
   },
   {
-   "answer": "Wedding planner",
+   "answer": "Staff",
    "aliases": [
-    "Planner",
-    "Caterer",
-    "Catering",
-    "Waiter",
+    "Wedding planner",
+    "Planner"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caterer",
+   "aliases": [
+    "Catering"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Waiter",
+   "aliases": [
     "Waiters",
-    "Waitress",
-    "Florist",
-    "Baker",
-    "Cake maker",
-    "Staff"
+    "Waitress"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Florist",
+   "tier": 2
+  },
+  {
+   "answer": "Baker",
+   "aliases": [
+    "Cake maker"
    ],
    "tier": 2
   },
   {
    "answer": "Bucks party",
    "aliases": [
-    "Hens party",
-    "Hens night",
-    "Bucks night",
-    "Engagement party",
-    "Rehearsal dinner",
-    "Kitchen tea",
+    "Hen's party",
+    "Bucks night"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hens night",
+   "tier": 2
+  },
+  {
+   "answer": "Engagement party",
+   "tier": 2
+  },
+  {
+   "answer": "Rehearsal dinner",
+   "tier": 2
+  },
+  {
+   "answer": "Kitchen tea",
+   "aliases": [
     "Bridal shower"
    ],
    "tier": 2

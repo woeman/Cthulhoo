@@ -131,7 +131,10 @@ rules: Any real word, process, landform, type of rock or idea from the study of 
 3 Geological map | Geologic map
 3 Cross-section | Cross section
 3 Bore | Borehole
-3 Aquifer | Groundwater | Water table | Artesian | Great Artesian Basin
+3 Aquifer
+3 Groundwater
+3 Water table
+3 Great Artesian Basin | Artesian
 3 Spring | Seep
 3 Doline | Cenote | Swallow hole
 3 Tufa | Travertine | Flowstone

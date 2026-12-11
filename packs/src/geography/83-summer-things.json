@@ -140,10 +140,21 @@
    "answer": "Thongs",
    "aliases": [
     "Flip-flops",
-    "Jandals",
-    "Sandals",
-    "Slides",
-    "Bare feet",
+    "Jandals"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sandals",
+   "tier": 2
+  },
+  {
+   "answer": "Slides",
+   "tier": 2
+  },
+  {
+   "answer": "Bare feet",
+   "aliases": [
     "Barefoot"
    ],
    "tier": 2
@@ -180,13 +191,27 @@
    "answer": "Christmas",
    "aliases": [
     "Xmas",
-    "Christmas Day",
-    "Boxing Day",
-    "New Year's Eve",
-    "New Year",
-    "Fireworks",
-    "Australia Day"
+    "Christmas Day"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Boxing Day",
+   "tier": 2
+  },
+  {
+   "answer": "New Year's Eve",
+   "aliases": [
+    "New Year"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Fireworks",
+   "tier": 2
+  },
+  {
+   "answer": "Australia Day",
    "tier": 2
   },
   {
@@ -204,8 +229,9 @@
    "tier": 2
   },
   {
-   "answer": "Watermelon",
+   "answer": "Summer fruit",
    "aliases": [
+    "Watermelon",
     "Mango",
     "Mangoes",
     "Cherries",
@@ -216,7 +242,6 @@
     "Lychees",
     "Pineapple",
     "Strawberries",
-    "Summer fruit",
     "Stone fruit"
    ],
    "tier": 2
@@ -423,18 +448,28 @@
    "aliases": [
     "Mozzies",
     "Mozzie",
-    "Mosquito bites",
-    "Flies",
+    "Mosquito bites"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Flies",
+   "aliases": [
     "Fly",
     "Blowflies",
     "March flies",
-    "Bug spray",
-    "Aerogard",
-    "Insect repellent",
-    "Citronella",
-    "Mozzie coil",
     "Fly screen",
     "Fly swat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Insect repellent",
+   "aliases": [
+    "Bug spray",
+    "Aerogard",
+    "Citronella",
+    "Mozzie coil"
    ],
    "tier": 2
   },
@@ -512,10 +547,21 @@
    "answer": "Seagulls",
    "aliases": [
     "Seagull",
-    "Gulls",
-    "Pelicans",
-    "Dolphins",
-    "Jellyfish",
+    "Gulls"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pelicans",
+   "tier": 2
+  },
+  {
+   "answer": "Dolphins",
+   "tier": 2
+  },
+  {
+   "answer": "Jellyfish",
+   "aliases": [
     "Bluebottles",
     "Bluebottle",
     "Stingers"
@@ -539,17 +585,39 @@
   },
   {
    "answer": "Frisbee",
+   "tier": 2
+  },
+  {
+   "answer": "Beach ball",
+   "tier": 2
+  },
+  {
+   "answer": "Kite",
    "aliases": [
-    "Beach ball",
-    "Kite",
-    "Kites",
-    "Volleyball",
-    "Beach volleyball",
-    "Totem tennis",
-    "Swingball",
-    "Bocce",
-    "Quoits"
+    "Kites"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Volleyball",
+   "aliases": [
+    "Beach volleyball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Totem tennis",
+   "aliases": [
+    "Swingball"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bocce",
+   "tier": 2
+  },
+  {
+   "answer": "Quoits",
    "tier": 2
   },
   {

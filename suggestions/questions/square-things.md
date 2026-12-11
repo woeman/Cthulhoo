@@ -6,7 +6,7 @@ Rules: Anything that is square, or a cube, as people usually picture it.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (78 answers)
+## Accepted now (106 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cracker — Crackers | Jatz | Saladas | Cruskits | Sao
 - Ice cube — Ice cubes | Ice
 
-### Tier 2: common (42)
+### Tier 2: common (70)
 
 - Cheese slice — Cheese slices | Sliced cheese | Kraft single | Kraft singles | Cheese cube | Cheese cubes
 - Napkin — Serviette | Napkins | Tissue | Tissues | Hanky | Handkerchief | Tea towel | Face washer | Face cloth
@@ -33,9 +33,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Screen — TV | Television | Computer screen | Monitor | Tablet | iPad
 - Calculator button — Button | Buttons | Key | Keys | Keyboard keys | Keyboard
 - Sugar cube — Sugar cubes | Stock cube | Stock cubes | Oxo cube | Tofu | Tofu cubes
-- Brownie — Brownies | Slice | Caramel slice | Lamington | Lamingtons | Waffle | Waffles | Cake slice | Fudge | Rocky road | Weet-Bix | Shredded wheat | Chocolate square | Chocolate block | Chocolate bar | Cadbury block | Ravioli | Wonton | Wontons | Hash brown | Hash browns | Pizza square
-- Lego — Lego brick | Lego bricks | Duplo | Building blocks | Blocks | Block | Wooden blocks | Alphabet blocks
-- Minecraft — Minecraft block | Minecraft Steve | Steve | Creeper | Pixel | Pixels | Tetris | Tetris block | Tetris blocks
+- Brownie — Brownies | Weetbix
+- Lamington — Lamingtons
+- Waffle — Waffles
+- Fudge
+- Rocky road
+- Shredded wheat
+- Chocolate block — Chocolate square | Chocolate bar | Cadbury block
+- Ravioli
+- Wonton — Wontons
+- Hash brown — Hash browns
+- Pizza square
+- Slice — Caramel slice | Cake slice
+- Lego — Lego brick | Lego bricks | Duplo
+- Building blocks — Blocks | Block | Wooden blocks | Alphabet blocks
+- Minecraft — Minecraft block | Minecraft Steve | Steve | Creeper
+- Tetris — Tetris block | Tetris blocks
+- Pixel — Pixels
 - SpongeBob — SpongeBob SquarePants
 - Sponge — Sponges | Kitchen sponge | Dish sponge
 - Square — Squares
@@ -43,7 +57,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Box of tissues — Tissue box | Cereal box | Juice box | Milk carton | Lunch box | Shoebox | Pizza box
 - Envelope — Card | Cards | Birthday card | Christmas card | Gift card
 - Paper — Origami paper | Origami | Notepad | Graph paper | Grid paper | Grid | Graph
-- Checkers — Draughts | Board game | Board games | Scrabble board | Scrabble tiles | Scrabble tile | Bingo card | Noughts and crosses | Tic-tac-toe | Hopscotch squares | Four square | Four square court | Handball court
+- Checkers — Draughts
+- Scrabble board — Scrabble tiles | Scrabble tile
+- Bingo card
+- Noughts and crosses — Tic-tac-toe
+- Hopscotch squares
+- Four square — Four square court | Handball court
+- Board game — Board games
 - Quilt — Patchwork | Patchwork quilt | Blanket | Picnic rug | Gingham | Tablecloth | Checked tablecloth | Tartan | Plaid
 - Table — Square table | Coffee table | Desk | Stool | Ottoman | Footstool | Crate | Milk crate
 - Clock — Square clock | Digital clock | Alarm clock
@@ -53,11 +73,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - House — Houses | Building | Buildings | Wall | Walls | Room | Rooms | Floor | Ceiling | Bricks | Brick | Concrete block | Besser block | Cinder block
 - Garden bed — Veggie patch | Sandpit | Sandbox | Lawn | Paddock | Field | Plot
 - Stamp — Stamps | Sticker | Stickers | Label | Badge | Patch
-- QR code — Barcode | QR codes | Microchip | Computer chip | SIM card | Memory card | SD card | Floppy disk | Floppy disc
+- QR code — QR codes
+- Barcode
+- Microchip — Computer chip
+- SIM card
+- SD card — Memory card
+- Floppy disk — Floppy disc
 - Speaker — Speakers | Amp | Amplifier
 - Pin pad — Number pad | Keypad | Phone keypad | Light switch | Power point | Switch
 - Bed — Mattress | Pillow case | Square bed
-- Napoleon pastry — Pop-Tart | Square biscuit | Cheese crackers | Wheat Thins | Cheez-Its
+- Napoleon pastry — Pop Tart | Cheezits
+- Square biscuit
+- Cheese crackers
+- Wheat Thins
 - Hay bale — Hay bales | Bale of hay | Straw bale
 - Ice cube tray — Ice tray | Muffin tray | Baking tray | Tray | Trays | Cake tin
 - Tissue paper — Wrapping paper | Gift wrap | Present box

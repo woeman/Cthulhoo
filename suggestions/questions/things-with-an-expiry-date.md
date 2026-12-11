@@ -6,7 +6,7 @@ Rules: Any food, product, card, document or deal that stops being good, safe or 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (93 answers)
+## Accepted now (97 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Butter — Margarine | Cream | Sour cream | Custard
 - Juice — Orange juice | Apple juice | Fruit juice
 
-### Tier 2: common (53)
+### Tier 2: common (57)
 
 - Gift card — Gift voucher | Voucher | Vouchers | Gift cards | Gift certificate
 - Coupon — Coupons | Discount code | Promo code | Store coupon | Coupon code
@@ -59,7 +59,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car seat — Baby car seat | Bike helmet | Helmet
 - Seeds — Seed packet | Seed packets
 - Fertiliser — Fertilizer | Weed killer | Bug spray | Insect spray | Fly spray
-- Shampoo — Conditioner | Toothpaste | Soap | Deodorant
+- Shampoo
+- Conditioner
+- Toothpaste
+- Soap
+- Deodorant
 - Paint — Glue | Superglue
 - Film — Camera film | Photo paper
 - Tea — Coffee | Coffee beans | Teabags
@@ -67,7 +71,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nuts — Peanuts | Almonds | Trail mix
 - Spices — Herbs | Dried herbs
 - Salad — Lettuce | Bagged salad | Salad mix | Coleslaw
-- Hummus — Dips | Dip | Guacamole | Tzatziki
+- Dips — Hummus | Dip | Guacamole | Tzatziki
 - Sandwich — Sandwiches | Sushi | Ready meal | Frozen meal
 - Cake — Cakes | Muffins | Donuts | Doughnuts | Pastries | Pies
 - Tofu — Fresh pasta | Gnocchi

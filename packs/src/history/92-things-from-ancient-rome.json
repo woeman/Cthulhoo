@@ -274,9 +274,12 @@
   {
    "answer": "Ballista",
    "aliases": [
-    "Catapult",
     "Onager"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Catapult",
    "tier": 3
   },
   {

@@ -51,8 +51,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Basting — Baste
 - Pickling — Pickle | Pickled
 - Curing — Cured | Salting | Salt curing
-- Fermenting — Fermentation | Fermented
-- Drying — Dried | Dehydrating | Sun drying
+- Fermenting — Fermentation | Fermented | Ferment
+- Drying — Dried | Dehydrating | Sun drying | Dry
 - Marinating — Marinade | Marinate
 - Raw — Eating raw | Ceviche
 - Campfire cooking — Open fire | Cooking over a fire | Campfire
@@ -73,10 +73,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gratin — Au gratin | Gratinating
 - Parboiling — Parboil
 - Double boiling — Double boiler | Bain-marie
-- Tempering — Tadka | Tarka
+- Tempering — Tadka | Tarka | Temper
 - Dry frying — Dry fry | Dry roasting | Toasting spices
 - Blackening — Blackened
-- Torching — Blowtorch | Brûlée
+- Torching — Blowtorch | Brûlée | Torch
 - Salt baking — Salt crust | Salt-crust baking
 - Plank grilling — Cedar plank
 - Shallow poaching
@@ -86,20 +86,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Reverse searing — Reverse sear
 - Low and slow
 - Red cooking — Red braising | Hong shao
-- Velveting
+- Velveting — Velvet
 - Twice cooking — Twice-cooked
-- Jugging — Jugged
-- Potting — Potted
+- Jugging — Jugged | Jug
+- Potting — Potted | Pot
 - Rendering — Render
 - Freeze drying
-- Canning — Bottling | Preserving
-- Candying — Candied
-- Puffing — Popping
+- Canning — Bottling | Preserving | Can
+- Candying — Candied | Candy
+- Puffing — Popping | Puff
 - Nixtamalisation — Nixtamalization
 
 ### Tier 4: obscure (18)
 
-- Ageing — Dry ageing | Dry-aging | Aging
+- Ageing — Dry ageing | Dry-aging | Aging | Age
 - Smoking with tea — Tea smoking
 - Hot stone cooking — Stone grilling
 - Teppanyaki

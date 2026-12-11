@@ -6,7 +6,7 @@ Rules: Any city, town, state, territory, island, region or famous natural place 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (117 answers)
+## Accepted now (127 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -32,7 +32,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Australian Capital Territory — ACT | A.C.T.
 - Great Barrier Reef — The Reef | Barrier Reef
 
-### Tier 2: common (66)
+### Tier 2: common (69)
 
 - Cairns — Cains | Carins
 - Townsville — Townsvile
@@ -86,7 +86,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kimberley — Bungle Bungles | Purnululu
 - Coober Pedy — Coober Peedy
 - Mount Gambier — Mt Gambier | Blue Lake
-- Port Arthur — Cradle Mountain | Freycinet | Wineglass Bay | Bruny Island
+- Port Arthur
+- Cradle Mountain
+- Freycinet — Wineglass Bay
+- Bruny Island
 - Lord Howe Island — Lord Howe
 - Norfolk Island — Christmas Island | Cocos Islands | Cocos Keeling Islands
 - Torres Strait — Torres Strait Islands | Thursday Island
@@ -101,7 +104,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jervis Bay — Hyams Beach | Huskisson
 - Gosford — Central Coast | Terrigal
 
-### Tier 3: known to fans (31)
+### Tier 3: known to fans (38)
 
 - Tennant Creek — Mount Isa | Longreach | Winton | Charleville | Birdsville
 - Broken Hill — Silverton
@@ -112,11 +115,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Goulburn — Big Merino
 - Echuca — Swan Hill
 - Devonport — Burnie | Strahan | Queenstown
-- Hervey Bay — Maryborough | Gympie
+- Hervey Bay
+- Maryborough
+- Gympie
 - Port Douglas — Mission Beach | Magnetic Island
 - Arnhem Land — Tiwi Islands | Groote Eylandt
 - Pilbara — Karijini | Port Hedland | Karratha
-- Pinnacles — Nambung | Wave Rock | Hyden
+- Pinnacles — Nambung
+- Wave Rock — Hyden
 - Flinders Ranges — Wilpena Pound | Ikara
 - Grampians — Gariwerd | Halls Gap
 - Dandenongs — Dandenong Ranges | Puffing Billy
@@ -132,8 +138,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Litchfield — Litchfield National Park | Mindil Beach
 - Moreton Island — Stradbroke Island | Straddie | North Stradbroke
 - Heron Island — Lady Elliot Island | Hamilton Island | Hayman Island
-- Maria Island — Flinders Island | King Island
-- Macquarie Island — Heard Island | Australian Antarctic Territory
+- Maria Island
+- Flinders Island
+- King Island
+- Macquarie Island
+- Heard Island
+- Australian Antarctic Territory
 
 ### Tier 6: rare jackpots (1)
 

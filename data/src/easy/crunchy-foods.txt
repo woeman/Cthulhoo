@@ -25,7 +25,9 @@ rules: Any food or snack that crunches when you bite it, by its everyday name.
 2 Taco | Tacos | Taco shell | Nachos | Tortilla chips | Doritos | Corn chips with salsa
 2 Rice crackers | Rice cakes | Rice cake | Corn thins | Vita-Weat | Jatz | Shapes | Savoy | Saladas | Ritz
 2 Muesli bar | Muesli bars | Granola bar | Nut bar | Cereal bar | Le Snak
-2 Croutons | Crouton | Breadcrumbs | Crumbed fish | Fish fingers | Fish and chips | Battered fish | Calamari | Squid rings
+2 Croutons | Crouton | Breadcrumbs
+2 Crumbed fish | Fish fingers | Fish and chips | Battered fish
+2 Calamari | Squid rings
 2 Spring rolls | Spring roll | Samosa | Samosas | Wontons | Fried wontons | Dim sims | Dim sim
 2 Lollies | Hard lollies | Boiled lollies | Candy | Rock candy | Lollipop | Lollipops | Chupa Chups | Candy cane | Candy canes
 2 Honeycomb | Crunchie | Violet Crumble | Cinder toffee | Hokey pokey
@@ -64,7 +66,7 @@ rules: Any food or snack that crunches when you bite it, by its everyday name.
 3 Bhaji | Onion bhaji | Pakora | Pakoras | Falafel | Arancini
 3 Chicken skin | Fish skin | Crispy skin salmon
 3 Crispy rice | Socarrat | Tahdig | Scorched rice
-3 Cannoli | Churros | Churro | Profiteroles | Croissant | Croissants | Pastry | Puff pastry | Baklava
+3 Pastry | Cannoli | Churros | Churro | Profiteroles | Croissant | Croissants | Puff pastry | Baklava
 3 Roasted chickpeas | Wasabi peas | Corn nuts | Roasted broad beans
 3 Sugar cube | Sugar cubes | Rock sugar | Sherbet
 3 Granita | Snow cone | Shaved ice

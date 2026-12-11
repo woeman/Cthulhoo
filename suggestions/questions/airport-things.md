@@ -6,7 +6,7 @@ Rules: Any person, place, machine or thing you would find at an airport, by its 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (78 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Check-in — Check-in desk | Check-in counter | Bag drop | Kiosk | Self check-in
 - Control tower — Air traffic control | Tower | Air traffic controller | Air traffic controllers | ATC
 
-### Tier 2: common (31)
+### Tier 2: common (41)
 
 - Gate — Gates | Departure gate | Boarding gate | Aerobridge | Air bridge | Jet bridge | Jetway | Stairs | Boarding stairs
 - Baggage claim — Baggage carousel | Carousel | Luggage carousel | Conveyor belt | Baggage belt | Lost luggage | Baggage reclaim
@@ -33,7 +33,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cafe — Cafes | Coffee | Coffee shop | Food court | Restaurant | Restaurants | McDonald's | Hungry Jack's | Bar | Vending machine | Snacks
 - Toilets — Toilet | Bathroom | Restroom | Loos | Baby change room | Showers
 - Trolley — Trolleys | Luggage trolley | Baggage trolley | Cart | Carts
-- Escalator — Escalators | Travelator | Moving walkway | Travelators | Lift | Lifts | Elevator
+- Escalator — Escalators
+- Travelator — Moving walkway | Travelators
+- Lift — Lifts | Elevator
 - Customs — Customs officer | Border force | Immigration | Border control | SmartGate | Passport scanner | Visa
 - Sniffer dog — Sniffer dogs | Beagle | Detector dog | Drug dog | Police dog | Police | Federal police | Police officer
 - Helicopter — Helicopters | Cargo plane | Private jet | Small plane | Light aircraft | Seaplane | Glider | A380 | Airbus | Boeing | 747 | Dreamliner
@@ -41,10 +43,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fuel truck — Fuel tanker | Baggage train | Tug | Tow tractor | Pushback tug | Catering truck | Fire truck | Airport fire engine | Bus | Shuttle bus | Shuttle
 - Ground crew — Baggage handler | Baggage handlers | Marshaller | Marshal | Ramp worker | Engineer | Engineers | Mechanic | Cleaners | Cleaner
 - Hangar — Hangars | Hanger | Workshop | Maintenance hangar
-- Windsock — Runway lights | Landing lights | Radar | Beacon | Taxiway | Apron | Helipad
+- Windsock
+- Runway lights — Landing lights | Beacon
+- Radar
+- Taxiway
+- Apron
+- Helipad
 - Taxi — Taxis | Taxi rank | Uber | Car park | Parking | Long-term parking | Drop-off zone | Kiss and drop | Pick-up zone | Airport train | Skybus | Bus stop | Hire car | Rental car | Car hire
 - Families — People | Travellers | Travelers | Tourists | Business people | Backpackers | Crowds | Queue | Queues | Line | Lines
-- Hugs — Hugging | Crying | Goodbyes | Hellos | Welcome sign | Name sign | Balloons | Flowers | Reunion
+- Hugs — Hugging | Crying | Goodbyes | Hellos | Reunion
+- Welcome sign — Name sign
+- Balloons
+- Flowers
 - Neck pillow — Travel pillow | Headphones | Earphones | Eye mask | Book | Magazine | Phone | Phone charger | Charging station | Laptop | Tablet | iPad
 - Passport photo — Visa papers | Arrival card | Incoming passenger card | Customs form | Tag | Luggage tag | Bag tag | Name tag | Sticker
 - Scales — Luggage scales | Weighing scales | Overweight bag | Excess baggage | Liquids bag | Clear bag | Tray | Trays | Plastic tray | Boarding call | Announcement | Announcements | Loudspeaker

@@ -6,7 +6,7 @@ Rules: Any state, city, town, national park, river, mountain, island or famous l
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (65 answers)
+## Accepted now (87 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - San Francisco — Frisco | San Fran | Golden Gate Bridge
 - Chicago — Chicargo | Windy City
 
-### Tier 2: common (44)
+### Tier 2: common (62)
 
 - Alaska — Anchorage
 - Boston — Massachusetts | Massachussets
@@ -35,7 +35,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grand Canyon — Arizona | Phoenix
 - Yellowstone — Yellowstone National Park | Old Faithful | Wyoming
 - Yosemite — Yosemite National Park
-- Statue of Liberty — Empire State Building | Times Square | Central Park | Brooklyn | Brooklyn Bridge
+- Statue of Liberty
+- Empire State Building
+- Times Square
+- Central Park
+- Brooklyn — Brooklyn Bridge
 - Mount Rushmore — South Dakota
 - Niagara Falls
 - Death Valley — Mojave Desert
@@ -43,7 +47,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Atlanta — Georgia
 - Philadelphia — Pennsylvania | Pittsburgh | Liberty Bell
 - Detroit — Michigan
-- Denver — Colorado | Rocky Mountains | Rockies | Aspen
+- Colorado — Denver | Rocky Mountains | Rockies | Aspen
 - Salt Lake City — Utah
 - Portland — Oregon
 - San Diego — Sacramento | Napa Valley | Malibu | Santa Monica | Beverly Hills | Silicon Valley
@@ -55,7 +59,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Illinois — Indiana | Indianapolis | Iowa | Kansas | Nebraska | Missouri | St Louis | Kansas City
 - Kentucky — Louisville | Virginia | West Virginia | North Carolina | South Carolina | Charleston
 - Alabama — Arkansas | Oklahoma | New Mexico | Santa Fe | Albuquerque | Nevada | Reno
-- Maine — Vermont | New Hampshire | Rhode Island | Connecticut | New Jersey | Delaware | Maryland | Baltimore
+- Maine
+- Vermont
+- New Hampshire
+- Rhode Island
+- Connecticut
+- New Jersey
+- Delaware
+- Maryland — Baltimore
 - Montana — Idaho | North Dakota
 - Key West — Florida Keys | Everglades | Tampa | Cape Canaveral | Kennedy Space Center
 - Pearl Harbor — Pearl Harbour | Waikiki | Maui | Hawaiian Islands
@@ -64,13 +75,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Appalachian Mountains — Appalachians | Great Smoky Mountains | Blue Ridge Mountains
 - Cape Cod — Martha's Vineyard | Nantucket | Hamptons | Long Island
 - Gettysburg — Plymouth Rock | Jamestown | Williamsburg
-- Hoover Dam — Lake Mead | Monument Valley | Arches National Park | Zion | Bryce Canyon
-- Lincoln Memorial — Washington Monument | Capitol | Capitol Building | Pentagon
+- Hoover Dam — Lake Mead
+- Monument Valley
+- Arches National Park
+- Zion
+- Bryce Canyon
+- Lincoln Memorial
+- Washington Monument
+- Capitol — Capitol Building
+- Pentagon
 - Puerto Rico — Guam
 - Atlantic City — Fort Lauderdale | Myrtle Beach
 - Harvard — MIT | Yale | Princeton | Stanford
 
-### Tier 3: known to fans (10)
+### Tier 3: known to fans (14)
 
 - Roswell — Area 51
 - Sedona — Antelope Canyon | Horseshoe Bend
@@ -78,10 +96,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Galveston — El Paso | Corpus Christi
 - Juneau — Fairbanks | Kodiak
 - Boise — Cheyenne | Bismarck | Pierre | Helena
-- Tombstone — Deadwood | Dodge City
+- Tombstone
+- Deadwood
+- Dodge City
 - Crater Lake — Olympic National Park | Glacier National Park | Grand Teton
 - Mount Whitney — Pikes Peak | Mount Washington
-- Okefenokee — Mammoth Cave | Carlsbad Caverns
+- Okefenokee
+- Mammoth Cave
+- Carlsbad Caverns
 
 ### Tier 6: rare jackpots (1)
 

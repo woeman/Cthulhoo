@@ -6,7 +6,7 @@ Rules: Anything known for being heavy, as people usually picture it: animals, ve
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (66 answers)
+## Accepted now (72 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hippo — Hippos | Hippopotamus | Rhino | Rhinos | Rhinoceros
 - Fridge — Fridges | Refrigerator | Freezer | Washing machine | Dryer | Dishwasher | Frige
 
-### Tier 2: common (40)
+### Tier 2: common (46)
 
 - Iron — Steel | Metal | Metals | Lead | Gold | Gold bar | Gold bars | Tungsten | Uranium | Osmium
 - School bag — Backpack | Heavy backpack | Rucksack
@@ -31,7 +31,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bus — Buses | Train | Trains | Tram | Locomotive | Steam train | Tank | Army tank
 - Plane — Aeroplane | Airplane | Jumbo jet | Airbus A380 | Boeing 747 | Jet
 - Ship — Ships | Cruise ship | Oil tanker | Tanker | Container ship | Aircraft carrier | Titanic | Anchor | Anchors
-- Bulldozer — Digger | Excavator | Crane | Dump truck | Tractor | Steamroller | Road roller | Forklift
+- Bulldozer
+- Digger — Excavator
+- Crane
+- Dump truck
+- Tractor
+- Steamroller — Road roller
+- Forklift
 - Mountain — Mountains | Mount Everest | Everest | Uluru | Ayers Rock | Hill
 - Planet — Planets | Earth | Jupiter | Sun | Moon | Star | Stars | Black hole
 - Building — Buildings | House | Houses | Skyscraper | Skyscrapers | Tower | Castle | Pyramid | Pyramids

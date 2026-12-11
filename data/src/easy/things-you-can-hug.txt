@@ -12,7 +12,7 @@ rules: Any person, pet, toy or thing you could give a hug, like your mum, a tedd
 1 Cat | Cats | Kitten | Kittens | Kitty
 1 Pillow | Pillows | Cushion | Cushions | Pilow
 1 Baby | Babies | Baby brother | Baby sister | Newborn
-1 Grandma | Grandpa | Nan | Nanna | Nana | Grandmother | Grandfather | Granny | Grandad | Granddad | Pop | Poppy | Grandparents | Gran | Oma | Opa | Yiayia | Nonna | Nonno
+1 Grandparents | Grandma | Grandpa | Nan | Nanna | Nana | Grandmother | Grandfather | Granny | Grandad | Granddad | Pop | Poppy | Gran | Oma | Opa | Yiayia | Nonna | Nonno
 1 Tree | Trees | Tree trunk | Tree hugger
 2 Brother | Sister | Siblings | Sibling | Bro | Sis
 2 Aunt | Auntie | Aunty | Uncle | Cousin | Cousins | Family | Relatives
@@ -58,7 +58,10 @@ rules: Any person, pet, toy or thing you could give a hug, like your mum, a tedd
 3 Llama | Capybara | Quokka
 3 Hugging machine | Hug machine | Squeeze machine
 3 Weighted blanket
-3 Giant redwood | Redwood | Sequoia | Gum tree | Eucalyptus | Oak tree | Oak | Baobab
+3 Giant redwood | Redwood | Sequoia
+3 Gum tree | Eucalyptus
+3 Oak tree | Oak
+3 Baobab
 3 Pillar | Column
 3 The ground | Ground | Earth | Mother Earth | Planet
 3 Inflatable | Inflatable toy | Pool floatie | Pool noodle

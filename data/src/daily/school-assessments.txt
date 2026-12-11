@@ -16,7 +16,17 @@ rules: Any kind of test, exam or graded schoolwork that students commonly do, in
 2 Reading test | Reading assessment | Reading level | Running record | Reading comprehension | Comprehension | Comprehension test
 2 Science test | Science experiment | Science report | Prac report | Practical | Practical exam | Prac | Lab report | Science fair
 2 Trial exams | Trials | Trial HSC | Mock exam | Mock exams | Practice exam | Practice test | Past paper | Past papers
-2 ATAR | VCE | QCE | WACE | SACE | Year 12 | Leaving Certificate | GCSE | GCSEs | A-levels | A levels | SATs | SAT | ACT
+2 ATAR | Year 12 | A levels
+2 VCE
+2 QCE
+2 WACE
+2 SACE
+2 Leaving Certificate
+2 GCSE | GCSEs
+2 A-levels
+2 SATs
+2 SAT
+2 ACT
 2 Selective school test | Selective test | Opportunity class test | OC test | Scholarship test | Entrance exam
 2 Multiple choice | Multiple-choice test | True or false | True false quiz | Short answer | Short answer test
 2 Open book test | Open-book exam | Closed book exam | Take-home test | Take home exam
@@ -32,19 +42,25 @@ rules: Any kind of test, exam or graded schoolwork that students commonly do, in
 2 Drama performance | Drama assessment | Monologue | Play | Performance | Dance assessment | Dance performance
 2 Handwriting test | Handwriting | Pen licence | Pen license | Writing sample
 2 Typing test | Coding project | Computer test | Online test | Online quiz
-2 Self assessment | Peer assessment | Peer review | Reflection | Learning journal | Journal
+2 Self assessment | Reflection
+2 Peer assessment | Peer review
+2 Learning journal | Journal
 2 Research task | Investigation | Inquiry project | Source analysis | Historical inquiry | Case study
 2 Exit ticket | Exit slip | Entry ticket | Quick write | Warm-up quiz
 2 Video project | Podcast | Film project | Slideshow | PowerPoint | Slides | Website project
 2 Exam essay | Timed essay | In-class essay | Extended response | Short story
-3 Socratic seminar | Class discussion | Fishbowl | Viva | Viva voce | Interview | Conference
+3 Socratic seminar | Class discussion | Fishbowl
+3 Viva | Viva voce
+3 Interview
+3 Conference
 3 Spelling bee final | Maths Olympiad | Maths competition | Australian Maths Competition | ICAS | Science competition | Tournament of Minds | Da Vinci Decathlon | AMC
 3 Mapping test | Map skills test | Atlas test | Geography fieldwork | Fieldwork report | Field trip report
 3 Cooking assessment | Food tech practical | Recipe assessment | Design project | Woodwork project | Metalwork project | Sewing project
 3 Driving test | Learner's test | Driver knowledge test | DKT | L's test
 3 Swimming assessment | Swim test | Swimming test | Swimming carnival | Athletics carnival
 3 Formative assessment | Summative assessment | Formative | Summative | Assessment task | Assessment | Assessment for learning
-3 Standardised test | Standardized test | PAT test | PAT | PAT Maths | PAT Reading | Allwell test | IQ test
+3 Standardised test | Standardized test | PAT test | PAT | PAT Maths | PAT Reading | Allwell test
+3 IQ test
 3 Oral exam | Speaking test | Speaking exam | Aural test | Aural exam | Sight reading | Sight-reading test
 3 Experiment write-up | Data analysis | Graph task | Statistics project | Survey project
 3 Literacy test | Numeracy test | Literacy and numeracy test | Writing test | Persuasive text test

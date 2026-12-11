@@ -134,7 +134,8 @@
    "answer": "Plate spinning",
    "aliases": [
     "Plate spinner",
-    "Spinning plates"
+    "Spinning plates",
+    "Spin plates"
    ],
    "tier": 2
   },
@@ -332,7 +333,9 @@
    "answer": "Skipping",
    "aliases": [
     "Jump rope",
-    "Skipping rope"
+    "Skipping rope",
+    "Skip",
+    "Skip rope"
    ],
    "tier": 2
   },
@@ -467,7 +470,8 @@
   {
    "answer": "Glass walking",
    "aliases": [
-    "Walking on glass"
+    "Walking on glass",
+    "Walk on glass"
    ],
    "tier": 3
   },

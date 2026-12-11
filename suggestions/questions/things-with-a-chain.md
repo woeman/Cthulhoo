@@ -6,7 +6,7 @@ Rules: Any object, machine or place that has a chain as one of its parts, or tha
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (68 answers)
+## Accepted now (72 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -53,14 +53,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Basketball hoop — Chain net | Chain basketball net
 - Disc golf basket — Disc golf
 
-### Tier 3: known to fans (24)
+### Tier 3: known to fans (28)
 
 - Lawn mower — Ride-on mower
 - Tractor — Bulldozer | Excavator | Digger
 - Hammock — Hanging chair | Porch swing | Egg chair
-- Elevator — Lift | Dumbwaiter
+- Elevator — Lift
+- Dumbwaiter
 - Ski lift — Chairlift | Gondola | T-bar
-- Moped — Scooter | E-bike | Electric bike | BMX | Mountain bike
+- Moped — Scooter
+- E-bike — Electric bike
+- BMX
+- Mountain bike
 - Car engine — Engine | Timing chain | Camshaft | Cam chain
 - Conveyor belt — Conveyor | Factory line | Assembly line
 - Dock — Wharf | Jetty | Mooring | Mooring chain | Buoy | Pontoon

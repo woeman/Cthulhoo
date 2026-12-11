@@ -102,7 +102,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Captain Underpants — The Adventures of Captain Underpants
 - Dog Man
 - Big Nate
-- Mr. Tickle — Mr. Happy | Mr. Greedy | Mr. Bump | Mr. Men books | Little Miss Sunshine
+- Mr. Men books — Mr. Tickle | Mr. Happy | Mr. Greedy | Mr. Bump | Little Miss Sunshine
 - Mr Gum — You're a Bad Man, Mr Gum!
 - Grug
 - Blinky Bill

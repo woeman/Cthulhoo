@@ -6,7 +6,7 @@ Rules: Anything you would see, use or buy at a train or railway station, by its 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (61 answers)
+## Accepted now (62 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Passengers — People | Commuters | Travellers | Crowds | Crowd
 - Suitcases — Suitcase | Luggage | Bags | Backpacks | Bag
 
-### Tier 2: common (34)
+### Tier 2: common (35)
 
 - Ticket barrier — Barriers | Gates | Ticket gates | Turnstile | Turnstiles | Fare gates
 - Yellow line — Safety line | Tactile strip | Bumpy tiles | Mind the gap | Platform edge
@@ -35,7 +35,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Map — Network map | Train map | Route map | Line map
 - Station sign — Sign | Signs | Station name | Exit sign | Platform number | Way out
 - Toilets — Toilet | Restrooms | Bathrooms | Loos
-- Kiosk — Newsagent | Shop | Convenience store | Cafe | Coffee cart | Food stall
+- Kiosk — Newsagent | Shop | Convenience store | Café | Food stall
+- Coffee cart
 - Coffee — Coffees | Takeaway coffee
 - Vending machine — Vending machines | Snack machine | Drinks machine | Snacks | Chocolate | Chips | Drinks
 - Newspaper — Newspapers | Free newspaper | Magazines

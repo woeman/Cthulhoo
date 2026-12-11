@@ -6,7 +6,7 @@ Rules: Any animal that people commonly keep as a pet or companion somewhere in t
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (823 answers)
+## Accepted now (828 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hermit crab — Hermit crabs | Crab | Crazy crab
 - Chinchillas
 
-### Tier 4: obscure (149)
+### Tier 4: obscure (150)
 
 - Goat — Pygmy goat | Miniature goat
 - Pig — Miniature pig | Pot-bellied pig | Micro pig | Teacup pig | Mini pig | Piglet
@@ -55,7 +55,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Snail — Giant African land snail | Garden snail | Snails | Mystery snail
 - Ant — Ants | Ant farm
 - Alpaca — Llama
-- Yabby — Yabbies | Crayfish | Marron
+- Crayfish — Yabby | Yabbies
+- Marron
 - Cow — Calf | Pet cow | Miniature cow
 - Rock — Pet rock
 - Rottweiler — Rottie | Rotweiler | Rottweiller | Rott | Rottweiler dog | Rottie dog | Rotweiler dog | Rottweiller dog | Rott dog | Tott | Rottweiler cross | Rottweiler x | Rottweiler mix | Rottie cross | Rottie x | Rottie mix
@@ -193,7 +194,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Donskoy — Don Sphynx | Donskoy cat | Don Hairless | Russian Hairless
 - British Longhair — British Longhair cat
 
-### Tier 5: expert (650)
+### Tier 5: expert (654)
 
 - Sugar glider — Sugar gliders | Glider
 - Degu
@@ -204,7 +205,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Skunk
 - Raccoon
 - Fox — Fennec fox | Fennec
-- Wallaby — Kangaroo | Joey | Possum | Quoll | Dingo | Australian Dingo | Warrigal | Dingo dog | Australian Dingo dog | Warrigal dog
+- Wallaby
+- Kangaroo — Joey
+- Possum
+- Quoll
+- Dingo — Australian Dingo | Warrigal | Dingo dog | Australian Dingo dog | Warrigal dog
 - Owl — Hawk | Falcon | Eagle
 - Peacock — Peafowl | Quail | Turkey | Emu
 - Silkworm

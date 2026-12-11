@@ -6,7 +6,7 @@ Rules: Any animal that digs its own burrow or tunnel, or lives mostly in holes i
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (92 answers)
+## Accepted now (94 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fox — Foxes | Red fox | Fennec fox | Fennec | Arctic fox
 - Prairie dog — Prairie dogs | Prarie dog | Prairie dogg
 
-### Tier 2: common (48)
+### Tier 2: common (50)
 
 - Echidna — Echidnas | Ekidna | Echidner | Spiny anteater
 - Platypus — Platypuses | Platypi | Platipus | Platapus | Duck-billed platypus
@@ -68,7 +68,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kiwi — Kiwis | Kiwi bird
 - Jerboa — Jerboas | Jerbo
 - Mongoose — Mongooses | Mongeese
-- Coyote — Coyotes | Wolf | Wolves | Dingo | Dingoes
+- Coyote — Coyotes
+- Wolf — Wolves
+- Dingo — Dingoes
 - Hyena — Hyenas | Hyaena | Spotted hyena
 - Clam — Clams | Razor clam | Pipi | Pipis | Cockle | Cockles
 - Ghost shrimp — Yabby pump | Bait yabby | Mud shrimp

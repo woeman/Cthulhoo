@@ -6,7 +6,7 @@ Rules: Anything commonly found in a school hall or assembly hall, including the 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (64 answers)
+## Accepted now (67 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -52,7 +52,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Props — Scenery | Backdrop | Set
 - School crest — School logo | School motto
 
-### Tier 3: known to fans (18)
+### Tier 3: known to fans (21)
 
 - Photos — Class photos | Old photos
 - Heaters — Fans | Ceiling fans | Air conditioning | Air con
@@ -67,7 +67,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Parents — Audience
 - Disco ball — Mirror ball | School disco | Dance
 - Climbing ropes — Ropes | Wall bars | Climbing wall
-- Vaulting box — Vault | Springboard | Trampoline | Balance beam | Beam
+- Vaulting box — Vault
+- Springboard
+- Trampoline
+- Balance beam — Beam
 - Scoreboard
 - School bell — Bell
 - Echo — Echoes

@@ -6,7 +6,7 @@ Rules: Any performer, act, prop, animal, snack or part of the tent you might see
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (66 answers)
+## Accepted now (69 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -71,7 +71,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Daredevil — Stuntman | Stunt
 - Cirque du Soleil — Circus Oz | Moscow Circus | Barnum | Ringling Brothers | Flying Fruit Fly Circus | Circus Vargas | Lennon Bros
 
-### Tier 3: known to fans (10)
+### Tier 3: known to fans (13)
 
 - Rola bola — Balance board
 - Russian swing — Russian bar | Banquine
@@ -79,7 +79,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Whip cracking — Whip | Whip cracker
 - Lasso — Rope spinning | Trick roping
 - Catcher — Flyer | Flyers | Catchers
-- Auguste — Whiteface clown | Tramp clown | Pierrot | Harlequin
+- Auguste — White-face clown
+- Tramp clown
+- Pierrot
+- Harlequin
 - Jester — Court jester
 - Barker — Spruiker | Ringmaster's whistle
 - Ringside — Ring curb | Ring fence

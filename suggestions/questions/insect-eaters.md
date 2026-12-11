@@ -6,7 +6,7 @@ Rules: Any animal that eats insects as a main part of its diet, whether it hunts
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (112 answers)
+## Accepted now (114 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chameleon — Chameleons | Chamelion | Chamelon | Kameleon
 - Gecko — Geckos | Geckoes | Gekko | House gecko
 
-### Tier 2: common (60)
+### Tier 2: common (62)
 
 - Aardvark — Aardvarks | Ardvark | Aardvarc
 - Pangolin — Pangolins | Pangolen
@@ -54,7 +54,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Nightjar — Nightjars | Whip-poor-will | Nighthawk
 - Chicken — Chickens | Hen | Chooks | Chook
 - Duck — Ducks
-- Starling — Starlings | Myna | Mynas | Indian myna | Noisy miner
+- Starling — Starlings
+- Myna — Mynas | Indian myna
+- Noisy miner
 - Trout — Trout fish | Rainbow trout | Brown trout
 - Fish — Archerfish | Mosquitofish | Gambusia
 - Salamander — Salamanders | Newt | Newts | Axolotl | Salamandar

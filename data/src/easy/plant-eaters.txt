@@ -30,7 +30,8 @@ rules: Any animal that mainly eats grass, leaves, fruit, seeds, nectar or other 
 2 Snail | Snails | Slug | Slugs | Snale
 2 Bison | Buffalo | Buffaloes | American bison | Water buffalo | Cape buffalo
 2 Antelope | Antelopes | Gazelle | Gazelles | Impala | Springbok | Wildebeest | Gnu | Oryx | Kudu | Antilope
-2 Manatee | Manatees | Dugong | Dugongs | Sea cow | Sea cows
+2 Sea cow | Manatee | Manatees | Sea cows
+2 Dugong | Dugongs
 2 Hamster | Hamsters | Hampster
 2 Squirrel | Squirrels | Squirel | Chipmunk | Chipmunks
 2 Mouse | Mice | Rat | Rats
@@ -101,7 +102,10 @@ rules: Any animal that mainly eats grass, leaves, fruit, seeds, nectar or other 
 3 Onager | Kiang | Wild ass
 3 Pygmy hippo | Pygmy hippopotamus
 3 Gaur | Banteng | Zebu
-3 Markhor | Ibex | Chamois | Tahr
+3 Markhor
+3 Ibex
+3 Chamois
+3 Tahr
 3 Mountain goat | Bighorn sheep | Mouflon | Argali
 3 Proboscis monkey
 3 Gelada | Gelada baboon

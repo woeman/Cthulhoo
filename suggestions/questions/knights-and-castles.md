@@ -6,7 +6,7 @@ Rules: Any word for a part of a castle, a knight's arms, armour or horse, a medi
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (160 answers)
+## Accepted now (173 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Horse — Steed | Warhorse | Charger | Destrier
 - Jousting — Joust | Tournament | Tourney
 
-### Tier 2: common (40)
+### Tier 2: common (41)
 
 - Battlements — Crenellations | Crenels | Merlons
 - Keep — Donjon
@@ -52,7 +52,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Feudalism — Feudal system | Fief | Vassal | Fealty
 - Crusade — Crusades | Crusader | Crusaders
 - Siege — Besiege
-- Catapult — Trebuchet | Mangonel
+- Catapult — Mangonel
+- Trebuchet
 - Battering ram — Ram
 - Siege tower
 - Longbow — Bow | Crossbow | Bow and arrow
@@ -67,7 +68,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Axe — Battle axe | Poleaxe
 - Dagger
 
-### Tier 3: known to fans (89)
+### Tier 3: known to fans (101)
 
 - Barbican
 - Machicolations — Machicolation
@@ -99,10 +100,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tapestry — Tapestries
 - Torch — Torches | Sconce
 - Banquet — Feast
-- Minstrel — Jester | Troubadour | Bard
+- Minstrel — Troubadour | Bard
+- Jester
 - Falconry — Falconer | Hawk
 - Hunting — Hunt
-- Steward — Chamberlain | Constable | Castellan
+- Steward
+- Chamberlain
+- Constable
+- Castellan
 - Marshal
 - Knight errant
 - Paladin
@@ -135,7 +140,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barding — Caparison
 - Stirrups
 - Reins — Bridle
-- Halberd — Pike | Glaive | Bill
+- Halberd
+- Pike
+- Glaive
+- Bill
 - Warhammer
 - Arrows — Quiver
 - Siege engine — Siege engines
@@ -154,7 +162,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Quintain
 - Ring tilt — Tilting at the ring
 - Blazon
-- Gules — Azure | Or | Argent | Sable | Vert
+- Gules
+- Azure
+- Or
+- Argent
+- Sable
+- Vert
 - Escutcheon
 - Lion rampant — Rampant
 - Fleur-de-lis

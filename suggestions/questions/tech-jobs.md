@@ -6,7 +6,7 @@ Rules: Any real job title in computing, software, IT, data or the tech industry.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (87 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Data scientist — Data science
 - Cybersecurity analyst — Cyber security | Security analyst | Ethical hacker | Penetration tester | Pen tester | White hat hacker
 
-### Tier 2: common (29)
+### Tier 2: common (30)
 
 - Data analyst — Data analytics | Business intelligence analyst | BI analyst
 - Systems administrator — Sysadmin | System administrator | Systems admin
@@ -47,7 +47,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hardware engineer — Computer engineer | Chip designer | Electronics engineer
 - Technical writer — Documentation writer
 - Robotics engineer — Roboticist
-- Animator — 3D artist | 3D modeller | 3D modeler | Graphic designer
+- Animator — 3D artist | 3D modeller | 3D modeler
+- Graphic designer
 - Content moderator — Community manager
 - Social media manager — Digital marketer | SEO specialist | SEO
 - Computer repair technician — PC technician | Computer technician | Phone repair technician

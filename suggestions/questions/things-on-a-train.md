@@ -6,7 +6,7 @@ Rules: Anything commonly found inside or on a passenger train: fittings, people,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (66 answers)
+## Accepted now (67 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Announcements — Announcement | Speakers | PA | Loudspeaker | Next station announcement | Mind the gap
 - Phones — Phone | Mobile phones | People on phones | Headphones | Earphones | Earbuds | AirPods
 
-### Tier 2: common (39)
+### Tier 2: common (40)
 
 - Map — Train map | Route map | Line map | Network map | Diagram
 - Screens — Screen | Display | Destination display | Next stop screen | Information screen | Monitors
@@ -50,7 +50,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cabin — Sleeper cabin | Sleeping berth | Berth | Bunks | Bunk beds | Couchette | Compartment
 - Graffiti — Scratched windows | Tags | Vandalism
 - Upstairs — Downstairs | Stairs | Double-decker | Upper deck | Lower deck | Vestibule
-- CCTV — Security cameras | Cameras | Transit officers | Police | Security guards
+- CCTV — Security cameras | Cameras
+- Transit officers — Police | Security guards
 - Fire extinguisher — Extinguisher | Emergency exit | Emergency door release | Evacuation instructions
 - Dogs — Assistance dog | Guide dog | Service dog | Pets
 - Floor — Carpet | Vinyl floor | Footrest | Footrests | Feet on seats

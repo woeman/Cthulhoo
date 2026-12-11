@@ -6,17 +6,18 @@ Rules: Any person, animal or object with arms or parts called arms, like an octo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (49 answers)
+## Accepted now (50 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (11)
 
 - Person — People | Human | Humans | Me | You | Baby | Kids
 - Octopus — Octopuses | Octopi | Octopusses
 - Starfish — Sea star | Sea stars
 - Monkey — Monkeys | Gorilla | Chimp | Chimpanzee | Orangutan | Ape | Apes
-- Armchair — Armchairs | Couch | Sofa | Lounge | Recliner
+- Armchair — Armchairs | Recliner
+- Couch — Sofa | Lounge
 - Chair — Chairs | Office chair | Dining chair
 - Teddy bear — Teddy | Doll | Dolls | Soft toy | Action figure
 - Robot — Robots | Robot arm | Robotic arm

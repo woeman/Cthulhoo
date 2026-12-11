@@ -6,7 +6,7 @@ Rules: Anything you might see, find, meet, eat or do in the Australian outback o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (113 answers)
+## Accepted now (123 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,14 +23,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dingo — Dingoes | Dingos | Wild dog | Wild dogs
 - Camel — Camels | Wild camels
 
-### Tier 2: common (69)
+### Tier 2: common (75)
 
 - Road train — Road trains | Truck | Trucks | Semi | Big rig
 - Ute — Utes | 4WD | Four-wheel drive | 4x4 | Land Cruiser | Jeep
 - Dirt road — Dirt roads | Gravel road | Unsealed road | Corrugations | Track | Outback track
 - Windmill — Windmills | Water tank | Tank | Bore | Dam | Water trough | Trough
 - Gum tree — Gum trees | Ghost gum | River red gum | Eucalyptus | Eucalypt | Coolibah | Coolabah
-- Spinifex — Saltbush | Mulga | Bluebush | Tussock | Porcupine grass
+- Spinifex — Porcupine grass
+- Saltbush
+- Mulga
+- Bluebush
+- Tussock
 - Tumbleweed — Tumbleweeds | Roly-poly
 - Boab — Boab tree | Baobab
 - Desert oak — Desert oaks
@@ -48,7 +52,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scorpion — Scorpions
 - Centipede — Centipedes
 - Wedge-tailed eagle — Wedgie | Wedge-tail | Eagle | Eagles
-- Galah — Galahs | Cockatoo | Cockatoos | Corella | Corellas
+- Cockatoo — Galah | Galahs | Cockatoos | Corella | Corellas
 - Budgie — Budgies | Budgerigar | Budgerigars
 - Crow — Crows | Raven | Ravens
 - Kite — Black kite | Hawks | Hawk | Falcon
@@ -63,7 +67,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stockman — Stockmen | Jackaroo | Jillaroo | Drover | Drovers | Ringer | Cowboy | Station hand
 - Swag — Swags | Bedroll
 - Campfire — Fire | Billy | Billy tea | Billycan | Damper
-- Akubra — Akubra hat | Cowboy hat | Hat | Fly net | Fly veil
+- Akubra — Akubra hat | Cowboy hat | Hat
+- Fly net — Fly veil
 - Esky — Cooler | Ice box
 - Jerry can — Fuel can | Petrol can | Spare tyre | Spare tire
 - Roadhouse — Roadhouses | Servo | Petrol station | Service station
@@ -76,7 +81,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Birdsville — Birdsville races
 - Royal Flying Doctor — Flying Doctor | RFDS | Flying Doctors | Light plane | Airstrip
 - School of the Air
-- The Ghan — Train | Indian Pacific
+- The Ghan — Train
+- Indian Pacific
 - Dingo fence — Dog fence | Fence | Fences | Barbed wire
 - Cattle grid — Cattle grids | Gate | Gates
 - Road sign — Road signs | Kangaroo sign | Next fuel sign
@@ -95,13 +101,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fly spray — Aeroguard | Insect repellent | Sunscreen | Water bottle | Water
 - Tent — Tents | Camping | Campsite | Caravan | Caravans | Camper trailer | Grey nomads
 
-### Tier 3: known to fans (33)
+### Tier 3: known to fans (37)
 
 - Brolga — Brolgas
 - Bustard — Bush turkey | Australian bustard
 - Zebra finch — Finches | Finch
 - Major Mitchell cockatoo — Pink cockatoo
-- Kowari — Mulgara | Dunnart | Hopping mouse
+- Kowari
+- Mulgara
+- Dunnart
+- Hopping mouse
 - Marsupial mole
 - Desert frog — Water-holding frog
 - Bogong moth
@@ -125,7 +134,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cattle muster — Muster | Mustering | Helicopter muster
 - Rodeo — Rodeos | Campdraft
 - Bush poet — Bush poetry | Banjo Paterson
-- Ringer's hut — Shearing shed | Woolshed | Shearers
+- Ringer's hut
+- Shearing shed — Woolshed | Shearers
 - Corrugated iron — Tin shed | Tin roof
 - Long drop — Dunny | Outhouse
 - Satellite phone — Sat phone | UHF radio | CB radio

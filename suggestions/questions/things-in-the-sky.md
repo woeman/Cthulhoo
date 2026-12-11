@@ -6,7 +6,7 @@ Rules: Anything you could see up in the sky, by day or night, natural or made by
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (86 answers)
+## Accepted now (94 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -63,7 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - UFO — UFOs | Flying saucer | Aliens | Alien spaceship
 - Superman — Santa | Santa's sleigh | Dragon | Witch on a broomstick
 
-### Tier 3: known to fans (32)
+### Tier 3: known to fans (40)
 
 - Venus at dawn — Morning star | Evening star
 - Wedge-tailed eagle — Hawk | Kite bird | Falcon | Owl | Pelican | Swallow | Swift
@@ -77,7 +77,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pleiades — Seven Sisters
 - Emu in the sky
 - Magellanic Clouds
-- Noctilucent clouds — Mammatus | Cumulus | Cirrus | Stratus | Nimbus | Cumulonimbus | Lenticular clouds
+- Noctilucent clouds
+- Mammatus
+- Cumulus
+- Cirrus
+- Stratus
+- Nimbus
+- Cumulonimbus
+- Lenticular clouds
 - Thunderhead — Anvil cloud
 - Waterspout
 - Virga
@@ -92,7 +99,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Seeds — Dandelion seeds | Dandelion
 - Snow geese
 - Albatross
-- Gondola — Cable car | Chairlift | Ski lift
+- Gondola — Cable car
+- Chairlift — Ski lift
 - Zip line — Flying fox ride
 - Crane — Construction crane
 - Power lines — Wires

@@ -6,7 +6,7 @@ Rules: Any person, pet, toy or thing you could give a hug, like your mum, a tedd
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (60 answers)
+## Accepted now (63 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cat — Cats | Kitten | Kittens | Kitty
 - Pillow — Pillows | Cushion | Cushions | Pilow
 - Baby — Babies | Baby brother | Baby sister | Newborn
-- Grandma — Grandpa | Nan | Nanna | Nana | Grandmother | Grandfather | Granny | Grandad | Granddad | Pop | Poppy | Grandparents | Gran | Oma | Opa | Yiayia | Nonna | Nonno
+- Grandparents — Grandma | Grandpa | Nan | Nanna | Nana | Grandmother | Grandfather | Granny | Grandad | Granddad | Pop | Poppy | Gran | Oma | Opa | Yiayia | Nonna | Nonno
 - Tree — Trees | Tree trunk | Tree hugger
 
 ### Tier 2: common (35)
@@ -61,7 +61,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pumpkin — Watermelon
 - Car — Steering wheel | Motorbike
 
-### Tier 3: known to fans (14)
+### Tier 3: known to fans (17)
 
 - Octopus — Octopuses
 - Sloth — Sloths
@@ -72,7 +72,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Llama — Capybara | Quokka
 - Hugging machine — Hug machine | Squeeze machine
 - Weighted blanket
-- Giant redwood — Redwood | Sequoia | Gum tree | Eucalyptus | Oak tree | Oak | Baobab
+- Giant redwood — Redwood | Sequoia
+- Gum tree — Eucalyptus
+- Oak tree — Oak
+- Baobab
 - Pillar — Column
 - The ground — Earth | Mother Earth | Planet
 - Inflatable — Inflatable toy | Pool floatie | Pool noodle

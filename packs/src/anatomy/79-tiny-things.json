@@ -231,8 +231,9 @@
    "tier": 2
   },
   {
-   "answer": "Chick",
+   "answer": "Baby animals",
    "aliases": [
+    "Chick",
     "Chicks",
     "Duckling",
     "Ducklings",
@@ -244,8 +245,7 @@
     "Baby rabbit",
     "Joey",
     "Joeys",
-    "Baby kangaroo",
-    "Baby animals"
+    "Baby kangaroo"
    ],
    "tier": 2
   },
@@ -316,18 +316,42 @@
     "Tiny Lego",
     "Lego minifigure",
     "Minifigure",
-    "Minifig",
-    "Polly Pocket",
-    "Shopkins",
-    "Toy soldier",
-    "Toy soldiers",
-    "Marble",
-    "Marbles",
-    "Dollhouse",
-    "Doll's house",
-    "Dollhouse furniture",
-    "Matchbox car"
+    "Minifig"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Polly Pocket",
+   "tier": 2
+  },
+  {
+   "answer": "Shopkins",
+   "tier": 2
+  },
+  {
+   "answer": "Toy soldier",
+   "aliases": [
+    "Toy soldiers"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Marble",
+   "aliases": [
+    "Marbles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Dollhouse",
+   "aliases": [
+    "Doll's house",
+    "Dollhouse furniture"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Matchbox car",
    "tier": 2
   },
   {
@@ -376,19 +400,51 @@
   {
    "answer": "Freckle",
    "aliases": [
-    "Freckles",
-    "Pimple",
-    "Splinter",
-    "Eyelash",
-    "Eyelashes",
-    "Hair",
-    "Toenail",
-    "Baby tooth",
-    "Baby teeth",
+    "Freckles"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pimple",
+   "tier": 2
+  },
+  {
+   "answer": "Splinter",
+   "tier": 2
+  },
+  {
+   "answer": "Eyelash",
+   "aliases": [
+    "Eyelashes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Hair",
+   "tier": 2
+  },
+  {
+   "answer": "Toenail",
+   "tier": 2
+  },
+  {
+   "answer": "Baby tooth",
+   "aliases": [
+    "Baby teeth"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little finger",
+   "aliases": [
     "Pinky finger",
-    "Little finger",
-    "Pinkie",
-    "Little toe",
+    "Pinkie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Little toe",
+   "aliases": [
     "Baby toe"
    ],
    "tier": 2
@@ -625,58 +681,151 @@
   {
    "answer": "Bonsai",
    "aliases": [
-    "Bonsai tree",
-    "Moss",
-    "Clover",
-    "Daisy",
-    "Tiny flower",
-    "Forget-me-not",
-    "Bud",
-    "Buds",
-    "Sprout",
-    "Sprouts",
-    "Seedling",
-    "Seedlings",
-    "Leaf",
-    "Acorn",
-    "Pollen"
+    "Bonsai tree"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Moss",
+   "tier": 2
+  },
+  {
+   "answer": "Clover",
+   "tier": 2
+  },
+  {
+   "answer": "Daisy",
+   "tier": 2
+  },
+  {
+   "answer": "Forget-me-not",
+   "tier": 2
+  },
+  {
+   "answer": "Tiny flower",
+   "tier": 2
+  },
+  {
+   "answer": "Bud",
+   "aliases": [
+    "Buds"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Seedling",
+   "aliases": [
+    "Seedlings",
+    "Sprout",
+    "Sprouts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leaf",
+   "tier": 2
+  },
+  {
+   "answer": "Acorn",
+   "tier": 2
+  },
+  {
+   "answer": "Pollen",
    "tier": 2
   },
   {
    "answer": "Chihuahua",
    "aliases": [
-    "Chihuahuas",
-    "Pomeranian",
-    "Teacup dog",
-    "Teacup pig",
-    "Miniature horse",
-    "Mini horse",
-    "Pygmy goat",
-    "Pygmy hippo",
-    "Dwarf rabbit",
-    "Mini pony",
-    "Shetland pony",
-    "Yorkie",
-    "Toy poodle",
-    "Pug"
+    "Chihuahuas"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Pomeranian",
+   "tier": 2
+  },
+  {
+   "answer": "Teacup dog",
+   "tier": 2
+  },
+  {
+   "answer": "Teacup pig",
+   "tier": 2
+  },
+  {
+   "answer": "Miniature horse",
+   "aliases": [
+    "Mini horse",
+    "Mini pony",
+    "Shetland pony"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pygmy goat",
+   "tier": 2
+  },
+  {
+   "answer": "Pygmy hippo",
+   "tier": 2
+  },
+  {
+   "answer": "Dwarf rabbit",
+   "tier": 2
+  },
+  {
+   "answer": "Yorkie",
+   "tier": 2
+  },
+  {
+   "answer": "Toy poodle",
+   "tier": 2
+  },
+  {
+   "answer": "Pug",
    "tier": 2
   },
   {
    "answer": "Marmoset",
    "aliases": [
-    "Pygmy marmoset",
-    "Tarsier",
-    "Mouse lemur",
-    "Sugar glider",
-    "Pygmy possum",
-    "Feathertail glider",
-    "Honey possum",
-    "Dunnart",
-    "Planigale",
-    "Bilby"
+    "Pygmy marmoset"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Tarsier",
+   "tier": 2
+  },
+  {
+   "answer": "Mouse lemur",
+   "tier": 2
+  },
+  {
+   "answer": "Sugar glider",
+   "tier": 2
+  },
+  {
+   "answer": "Pygmy possum",
+   "tier": 2
+  },
+  {
+   "answer": "Feathertail glider",
+   "tier": 2
+  },
+  {
+   "answer": "Honey possum",
+   "tier": 2
+  },
+  {
+   "answer": "Dunnart",
+   "tier": 2
+  },
+  {
+   "answer": "Planigale",
+   "tier": 2
+  },
+  {
+   "answer": "Bilby",
    "tier": 2
   },
   {

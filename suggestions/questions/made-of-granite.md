@@ -6,7 +6,7 @@ Rules: Any object, building, monument or natural rock formation made mostly of g
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (44 answers)
+## Accepted now (48 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,13 +21,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paving — Pavers | Cobblestones | Cobbles | Setts | Footpath | Paving stones
 - Monument — Monuments | Memorial | Memorials | War memorial | Statue | Statues | Obelisk
 
-### Tier 2: common (29)
+### Tier 2: common (33)
 
 - Sydney Harbour Bridge pylons — Harbour Bridge pylons | Pylons | Harbour Bridge
 - Half Dome — El Capitan | Yosemite | Yosemite Valley
 - Sugarloaf Mountain — Sugarloaf | Pão de Açúcar
 - Wilsons Promontory — Wilson's Prom | The Prom | Squeaky Beach
-- Wineglass Bay — Freycinet | The Hazards | Bay of Fires
+- Wineglass Bay — Freycinet | The Hazards
+- Bay of Fires
 - Remarkable Rocks — Kangaroo Island rocks
 - Devils Marbles — Karlu Karlu
 - Granite Island — Victor Harbor
@@ -48,7 +49,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Steps — Stairs | Staircase | Front steps
 - Sink — Kitchen sink | Granite sink | Basin
 - Fountain — Fountains | Water feature | Birdbath
-- Bollards — Bollard | Sea wall | Breakwater | Rock wall | Groyne
+- Bollards — Bollard | Seawall
+- Rock wall
+- Breakwater
+- Groyne
 - Bank — Banks | Bank building | Courthouse | Office tower | Office building
 - Sculpture — Sculptures | Garden sculpture | Stone lantern | Japanese lantern
 - Great Pyramid — Pyramids | King's Chamber

@@ -49,7 +49,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Driverless train — Automated train | Driverless metro | Autonomous train
 - Car train — Motorail | Auto train | Car carrier train | Piggyback train | Container train | Intermodal
 - Tilting train — Tilt train | Pendolino
-- Boxcar — Freight car | Flatcar | Flat wagon | Tanker wagon | Tank car | Hopper | Hopper wagon | Gondola car | Wagons | Carriages | Carriage
+- Freight car — Boxcar | Flatcar | Flat wagon | Tanker wagon | Tank car | Hopper | Hopper wagon | Gondola car | Wagons | Carriages | Carriage
 - Caboose — Guard's van | Brake van
 - Interurban — Radial railway | Light railway
 

@@ -6,7 +6,7 @@ Rules: Anything you might see, do, eat or use on a holiday cruise ship, from the
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (70 answers)
+## Accepted now (72 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Life jacket — Life jackets | Life vest | Life preserver | Life ring
 - Sea — Ocean | Water | Waves
 
-### Tier 2: common (33)
+### Tier 2: common (35)
 
 - Crew — Sailors | Staff | Waiters | Stewards | Cabin steward
 - Theatre — Theater | Show | Shows | Musical | Stage
@@ -47,7 +47,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rock climbing wall — Climbing wall
 - Cinema — Movies | Movie under the stars | Big screen
 - Games room — Arcade | Video games | Table tennis | Ping pong
-- Trivia — Quiz | Bingo | Karaoke
+- Trivia — Quiz
+- Bingo
+- Karaoke
 - Dancing — Disco | Dance floor | Nightclub | Party
 - Band — Live music | DJ | Singer
 - Towels — Towel animals | Towel art | Towel swan

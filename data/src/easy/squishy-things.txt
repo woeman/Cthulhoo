@@ -36,7 +36,7 @@ rules: Anything soft that squashes when you squeeze or step on it, such as toys,
 2 Dough | Bread dough | Pizza dough | Cookie dough
 2 Bread | White bread | Soft bread | Bread roll
 2 Cake | Sponge cake | Cupcake
-2 Brie | Camembert | Soft cheese | Cream cheese
+2 Soft cheese | Brie | Camembert | Cream cheese
 2 Butter | Soft butter
 2 Toothpaste | Tube of toothpaste
 2 Worm | Worms | Earthworm
@@ -79,7 +79,8 @@ rules: Anything soft that squashes when you squeeze or step on it, such as toys,
 3 Gel insole | Gel shoe insert
 3 Water bed | Waterbed
 3 Jumping castle | Bouncy castle | Inflatable castle
-3 Airbag | Air mattress | Pool float | Lilo
+3 Airbag
+3 Air mattress | Lilo | Pool float
 3 Eyeball | Eyeballs
 3 Brain | Brains
 6 Ambergris :: A waxy lump from a sperm whale's gut, soft and squishy when fresh, and once worth more than gold to perfume makers.

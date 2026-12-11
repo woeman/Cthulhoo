@@ -6,11 +6,11 @@ Rules: Anything people hang, mount, pin or stick on a wall at home, school or wo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (68 answers)
+## Accepted now (82 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (11)
+### Tier 1: what most people say (13)
 
 - Picture — Pictures | Painting | Paintings | Art | Artwork | Pitcher | Pictcher | Peinting
 - Photo — Photos | Photograph | Photographs | Family photo | Photo frame | Picture frame | Frame | Frames | Foto
@@ -21,14 +21,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - TV — Television | Telly | Flat-screen TV | Flat screen | Smart TV | Mounted TV
 - Shelf — Shelves | Bookshelf | Floating shelf | Floating shelves | Wall shelf | Shelfs
 - Light switch — Switch | Light switches | Power point | Socket | Power socket | Outlet | Plug socket
-- Whiteboard — Blackboard | Chalkboard | Pinboard | Corkboard | Notice board | Bulletin board
+- Whiteboard — Black board | Cork board | Noticeboard
+- Chalkboard
+- Pinboard — Bulletin board
 - Hooks — Hook | Coat hooks | Key hooks | Key rack | Coat rack | Hat rack | Towel hooks | Towel rail
 
-### Tier 2: common (34)
+### Tier 2: common (41)
 
 - Wallpaper — Wall sticker | Wall stickers | Wall decals | Decals | Mural | Murals
 - Lights — Wall light | Wall lamp | Sconce | Sconces | Fairy lights | String lights | Neon sign | LED strip
-- Air conditioner — Air con | Split system | Heater | Wall heater | Fan | Thermostat
+- Air conditioner — Air con | Split system
+- Heater — Wall heater
+- Fan
+- Thermostat
 - Smoke alarm — Smoke detector | Fire alarm | Alarm panel | Intercom | Doorbell | Security camera
 - Map — Maps | World map | Map of the world
 - Flag — Flags | Banner | Banners | Bunting | Pennant | Team flag | Footy scarf | Scarf
@@ -39,7 +44,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rules — Class rules | House rules | Sign | Signs | Exit sign | Warning sign | Welcome sign
 - Plates — Decorative plates | Plate | China plates
 - Wreath — Christmas wreath | Christmas decorations | Christmas stocking | Stockings | Halloween decorations | Easter decorations | Birthday banner | Streamers | Balloons
-- Tapestry — Tapestries | Wall hanging | Wall hangings | Rug | Quilt | Macramé | Weaving
+- Wall hanging — Tapestry | Tapestries | Wall hangings | Rug | Quilt | Macramé | Weaving
 - Plant — Plants | Hanging plant | Hanging plants | Pot plant | Vertical garden | Planter | Air plant | Staghorn
 - Guitar — Guitars | Guitar hook | Ukulele | Instruments
 - Bike — Bike rack | Bike hook | Surfboard | Surfboard rack | Skateboard | Skateboard rack
@@ -59,9 +64,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mailbox — Letterbox | House number | Number plate | Street number | Name plate | Plaque | Plaques
 - Gutter — Downpipe | Drainpipe | Spouting
 - Mosquito net — Fly screen | Insect screen
-- Gecko — Geckos | Spider | Spiders | Huntsman | Lizard | Moth | Mozzie | Mosquito | Fly | Flies
+- Gecko — Geckos | Lizard
+- Spider — Spiders | Huntsman
+- Moth
+- Mosquito — Mozzie
+- Fly — Flies
 
-### Tier 3: known to fans (22)
+### Tier 3: known to fans (27)
 
 - Dartboard — Darts
 - Basketball hoop — Hoop | Netball ring | Ring
@@ -77,13 +86,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Skateboard deck — Snowboard
 - Postcards — Postcard | Cards | Birthday cards | Greeting cards | Christmas cards
 - Quote — Quotes | Inspirational quote | Word art | Canvas | Canvas print | Canvases
-- Washi tape — Blu Tack | Blue tack | Command hooks | Command strips | Drawing pins | Thumbtacks | Push pins | Pins
+- Washi tape — Blu-tack | Thumb tacks
+- Blue tack
+- Command hooks — Command strips
+- Drawing pins — Push pins | Pins
 - Stained glass — Suncatcher
 - Antique — Antiques | Old tools | Old sign | Tin sign
 - Hanging basket — Hanging baskets
 - Taxidermy — Butterfly collection | Bug collection | Framed butterflies
 - Speakers — Wall speakers | Soundbar
-- Router — Wi-Fi router | Modem | Meter box | Fuse box | Switchboard | Electricity meter
+- Router — Wi-Fi router | Modem
+- Meter box — Electricity meter
+- Fuse box — Switchboard
 - Bat house — Birdhouse | Nest box | Bird feeder
 
 ### Tier 6: rare jackpots (1)

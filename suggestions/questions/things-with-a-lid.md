@@ -6,7 +6,7 @@ Rules: Anything that opens and closes with a lid, from a jar to a piano. Even ey
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (103 answers)
+## Accepted now (106 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Laptop — Laptops | Computer | Notebook computer
 - Piano — Pianos | Grand piano | Piano lid | Keyboard lid
 
-### Tier 2: common (51)
+### Tier 2: common (53)
 
 - Tin — Tins | Biscuit tin | Cake tin | Paint tin | Paint can | Can | Lolly tin
 - Treasure chest — Chest | Chests | Toy box | Toy chest | Trunk | Trunks
@@ -47,7 +47,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pill bottle — Medicine bottle | Pill box | Medicine cabinet
 - Paint can lid — Paint pot
 - Cooking oil bottle — Sauce bottle | Tomato sauce bottle | Ketchup bottle | Squeeze bottle
-- Shampoo bottle — Shampoo | Conditioner | Body wash
+- Shampoo bottle — Shampoo
+- Conditioner
+- Body wash
 - Toothpaste — Toothpaste tube | Tube
 - Glue stick — Glue
 - Texta — Textas | Marker | Markers | Felt pen | Highlighter
@@ -79,7 +81,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Time capsule — Capsule
 - Jack-in-the-box — Jack in a box
 
-### Tier 3: known to fans (39)
+### Tier 3: known to fans (40)
 
 - Pitcher plant — Pitcher plants | Monkey cup
 - Trapdoor spider — Trapdoor spiders
@@ -102,7 +104,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drum — Oil drum
 - Mailbox for parcels — Parcel locker | Parcel box
 - Steamer — Bamboo steamer | Steamer basket
-- Clamshell — Clamshell phone | Flip phone | Nintendo DS | 3DS
+- Clamshell — Clamshell phone | Flip phone
+- Nintendo DS — 3DS
 - Coffee plunger — Plunger | French press
 - Coffee machine
 - Coffee pod

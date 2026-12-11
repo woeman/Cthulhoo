@@ -349,10 +349,20 @@
   {
    "answer": "Cockerel",
    "aliases": [
-    "Pullet",
-    "Pullets",
-    "Cockerels",
-    "Poussin",
+    "Cockerels"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Pullet",
+   "aliases": [
+    "Pullets"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Poussin",
+   "aliases": [
     "Spring chicken"
    ],
    "tier": 4

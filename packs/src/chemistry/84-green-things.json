@@ -802,9 +802,12 @@
   {
    "answer": "Peppermint",
    "aliases": [
-    "Mint leaves",
-    "Spearmint"
+    "Mint leaves"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Spearmint",
    "tier": 2
   },
   {

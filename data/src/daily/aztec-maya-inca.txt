@@ -7,7 +7,8 @@ rules: Any real city, ruler, building, object, food, custom or idea from the Azt
 1 Machu Picchu | Machu Pichu | Machu Piccu | Macchu Picchu | Machupicchu
 1 Pyramid | Pyramids | Step pyramid | Stepped pyramid | Mayan pyramid | Aztec pyramid
 1 Chocolate | Cacao | Cocoa | Xocolatl | Hot chocolate | Chocolatl
-1 Maya calendar | Mayan calendar | Calendar | Long Count | Aztec calendar | Sun Stone | Calendar stone
+1 Maya calendar | Mayan calendar | Calendar | Long Count
+1 Aztec calendar | Sun Stone | Calendar stone
 1 Chichén Itzá | Chichen Itza | Chichen Itsa | Chichen Itza pyramid | El Castillo | Temple of Kukulcan
 1 Tenochtitlan | Tenochtitlán | Tenochtitlan city | Tenotchitlan
 1 Gold | Gold treasure | Inca gold
@@ -166,7 +167,7 @@ rules: Any real city, ruler, building, object, food, custom or idea from the Azt
 3 Corbel arch | Corbelled arch
 3 Patolli
 3 Danza de los Voladores | Voladores | Flying men
-3 Teponaztli | Huehuetl | Drums
+3 Drums | Teponaztli | Huehuetl
 3 Conch trumpet | Conch shell trumpet
 3 Pan pipes | Siku | Zampoña
 3 Quena | Bamboo flute

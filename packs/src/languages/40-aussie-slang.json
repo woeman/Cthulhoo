@@ -117,13 +117,21 @@
    "answer": "Sanger",
    "aliases": [
     "Sanga",
-    "Snag",
-    "Sausage sizzle",
     "Sambo",
     "Sammie",
     "Sanga sanger",
-    "Snag sanger",
-    "Democracy sausage"
+    "Snag sanger"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Snag",
+   "tier": 2
+  },
+  {
+   "answer": "Democracy sausage",
+   "aliases": [
+    "Sausage sizzle"
    ],
    "tier": 2
   },

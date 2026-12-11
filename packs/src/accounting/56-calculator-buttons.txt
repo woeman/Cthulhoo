@@ -29,7 +29,9 @@ section: Tools
 2 Factorial | x! | !
 2 1/x | Reciprocal | x⁻¹
 2 Degrees | Deg | Rad | Grad | Degrees minutes seconds
-2 Alpha | Store | STO | Recall | RCL
+2 Alpha
+2 Store | STO
+2 Recall | RCL
 2 Arrow keys | Left | Right | Replay
 2 Cube root | Cubed
 2 e | Euler's number | e^x

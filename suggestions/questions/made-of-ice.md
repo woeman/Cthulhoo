@@ -6,7 +6,7 @@ Rules: Anything made mostly of frozen water, natural or made by people, from ice
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (65 answers)
+## Accepted now (68 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,20 +23,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Frost — Jack Frost | Frosty grass | Hoar frost
 - Ice hotel — Ice palace | Ice castle | Elsa's ice palace | Elsa's castle
 
-### Tier 2: common (13)
+### Tier 2: common (16)
 
 - Ice sheet — Ice sheets | Antarctic ice sheet | Greenland ice sheet | Ice cap | Ice caps | Polar ice cap
 - Sea ice — Pack ice | Ice floe | Ice floes
 - Frozen lake — Frozen pond | Frozen river | Frozen waterfall
 - Snowflake — Snowflakes | Snow | Snowball | Snowballs | Snowman
-- Slushie — Slushy | Slurpee | Slush | Snow cone | Shaved ice | Granita
+- Slushie — Slushy | Slurpee | Slush | Snowcone
+- Shaved ice
+- Granita
 - Ice pack — Cold pack
 - Comet — Comets | Comet tail | Halley's Comet
 - Saturn's rings — Rings of Saturn | Planetary rings
 - Ice cave — Ice caves | Glacier cave
 - Black ice — Road ice | Icy road
 - Frozen puddle — Icy puddle
-- Sleet — Freezing rain | Graupel
+- Sleet — Freezing rain
+- Graupel
 - Icy pole — Ice lolly | Ice pop | Popsicle | Freezer pop | Zooper Dooper
 
 ### Tier 3: known to fans (38)

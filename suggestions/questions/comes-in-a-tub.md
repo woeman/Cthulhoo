@@ -6,7 +6,7 @@ Rules: Any product commonly sold in a plastic or cardboard tub with a lid, from 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (84 answers)
+## Accepted now (86 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,11 +23,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paint — Paints | Tub of paint | Tin of paint
 - Play-Doh — Playdough | Plasticine | Modelling clay
 
-### Tier 2: common (63)
+### Tier 2: common (65)
 
 - Custard — Pudding | Rice pudding | Creamed rice | Chocolate mousse | Mousse | Jelly cups
 - Cream — Thickened cream | Double cream | Crème fraîche | Clotted cream | Mascarpone
-- Labneh — Labne | Quark | Skyr
+- Labneh — Labne
+- Quark
+- Skyr
 - Feta — Fetta | Marinated feta | Bocconcini | Mozzarella balls
 - Olives — Olive tub
 - Coleslaw — Potato salad | Pasta salad | Salads | Salad
@@ -54,7 +56,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bath salts — Epsom salts | Magnesium flakes
 - Slime — Slime kit | Putty | Thinking Putty | Silly Putty | Kinetic sand | Moon sand
 - Glitter — Craft glitter | Pom-poms | Beads | Sequins
-- PVA glue — Glue | Craft glue | Wood glue | Clag | Paste
+- Glue — PVA glue | Craft glue | Wood glue | Clag | Paste
 - Spackle — Polyfilla | Filler | Gap filler | Plaster filler | Wood putty | Putty filler | Spakfilla
 - Grout — Tile adhesive | Tile grout
 - Plaster — Plaster of Paris

@@ -6,7 +6,7 @@ Rules: Any job where workers usually wear a uniform, special outfit or work clot
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (80 answers)
+## Accepted now (81 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flight attendant — Air hostess | Hostie | Steward | Stewardess | Cabin crew | Flight attendent
 - Paramedic — Ambulance | Ambulance officer | Ambo | Paramedics | Paramedik
 
-### Tier 2: common (49)
+### Tier 2: common (50)
 
 - Security guard — Security | Bouncer | Guard | Securty guard
 - Mail carrier — Postie | Postman | Postwoman | Mail man | Post office worker
@@ -58,7 +58,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mascot
 - Dancer
 - Astronaut
-- Sailor on a ship — Ship's crew | Deckhand | Ship captain
+- Sailor on a ship — Ship's crew | Deckhand
+- Ship captain
 - Guard at Buckingham Palace — King's Guard | Queen's Guard | Royal guard
 - Butcher
 - Baker

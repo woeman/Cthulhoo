@@ -8,7 +8,8 @@ section: Ecology
 1 Whales | Whale | Humpback whale | Humpback | Humpbacks
 1 Monarch butterfly | Monarch | Monarchs | Butterflies | Butterfly
 1 Salmon | Fish | Trout
-1 Wildebeest | Gnu | Zebra | Zebras
+1 Wildebeest | Gnu
+1 Zebra | Zebras
 1 Turtles | Sea turtles | Turtle | Green turtle | Loggerhead
 2 Caribou | Reindeer
 2 Arctic tern | Terns | Tern
@@ -22,7 +23,8 @@ section: Ecology
 2 Southern right whale | Right whale | Blue whale | Grey whale | Gray whale
 2 Swifts | Swift | Cranes | Crane | Pelicans
 2 Elephants | Elephant | Bison | Elk
-2 Locusts | Locust | Dragonflies | Dragonfly | Globe skimmer
+2 Locusts | Locust
+2 Dragonflies | Dragonfly | Globe skimmer
 2 Sardines | Sardine run | Herring | Tuna
 2 Penguins | Emperor penguins | Penguin
 2 Bats | Flying foxes | Fruit bats
@@ -30,10 +32,15 @@ section: Ecology
 2 Sharks | Great white shark | Whale shark
 2 Lobsters | Spiny lobster | Rock lobster
 3 Rainbow bee-eater | Bee-eater
-3 Sacred kingfisher | Channel-billed cuckoo | Koel | Eastern koel | Cuckoos
+3 Sacred kingfisher
+3 Channel-billed cuckoo
+3 Koel | Eastern koel
+3 Cuckoos
 3 Painted lady
 3 Mexican free-tailed bat
-3 Saiga | Pronghorn | Mongolian gazelle
+3 Saiga
+3 Pronghorn
+3 Mongolian gazelle
 3 Leatherback turtle | Leatherback
 3 Silver eel | Glass eel | Elver
 3 Shining bronze cuckoo

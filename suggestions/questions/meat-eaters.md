@@ -6,7 +6,7 @@ Rules: Any animal whose diet is mostly other animals, whether it hunts, ambushes
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (117 answers)
+## Accepted now (123 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Polar bear — Polar bears | Ice bear | Polar bare
 - Snake — Snakes | Python | Pythons | Cobra | Rattlesnake | Boa constrictor | Anaconda | Snaik
 
-### Tier 2: common (56)
+### Tier 2: common (60)
 
 - Alligator — Alligators | Gator | Gators | Aligator | Alligater
 - Jaguar — Jaguars | Jagwar | Jaguare
@@ -45,10 +45,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Komodo dragon — Komodo dragons | Komodo | Komodo monitor
 - Goanna — Goannas | Monitor lizard | Monitor | Perentie | Lace monitor | Goana
 - Cougar — Cougars | Puma | Pumas | Mountain lion | Panther | Catamount
-- Lynx — Lynxes | Bobcat | Bobcats | Caracal | Links
+- Lynx — Lynxes | Bobcat | Bobcats | Links
+- Caracal
 - Snow leopard — Snow leopards | Ounce
 - Black panther — Panthers
-- Weasel — Weasels | Stoat | Stoats | Ermine | Mink | Polecat
+- Weasel — Weasels
+- Stoat — Stoats | Ermine
+- Mink
+- Polecat
 - Ferret — Ferrets | Black-footed ferret
 - Wolverine — Wolverines | Gulo
 - Otter — Otters | Sea otter | River otter | Giant otter
@@ -82,7 +86,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sperm whale — Sperm whales | Cachalot
 - Tyrannosaurus rex — T. rex | Tyrannosaurus | Velociraptor | Raptor | Spinosaurus | Allosaurus | Giganotosaurus
 
-### Tier 3: known to fans (50)
+### Tier 3: known to fans (52)
 
 - Serval — Servals
 - Ocelot — Ocelots
@@ -133,7 +137,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ant lion — Antlions
 - Army ant — Army ants | Bull ant | Bulldog ant
 - Hornet — Hornets | Wasp | Wasps | Tarantula hawk
-- Venus flytrap — Pitcher plant | Sundew
+- Venus flytrap
+- Pitcher plant
+- Sundew
 
 ### Tier 6: rare jackpots (1)
 

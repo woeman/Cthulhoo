@@ -1337,9 +1337,12 @@
   },
   {
    "answer": "Rudolf Abel",
+   "tier": 3
+  },
+  {
+   "answer": "Glienicke Bridge",
    "aliases": [
-    "Bridge of Spies",
-    "Glienicke Bridge"
+    "Bridge of Spies"
    ],
    "tier": 3
   },

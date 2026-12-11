@@ -44,7 +44,8 @@ rules: Any gadget or machine that commonly pairs with other devices using Blueto
 3 Barcode scanner | Scanner | Handheld scanner
 3 Card reader | EFTPOS machine | Eftpos | Payment terminal | Square reader
 3 Smart ring | Oura ring
-3 Smart thermostat | Thermostat | Air conditioner | Aircon | Heat pump
+3 Smart thermostat | Thermostat
+3 Air conditioner | Aircon | Heat pump
 3 Robot vacuum | Robot vacuum cleaner | Roomba | Robovac
 3 Smart fridge | Fridge | Washing machine | Dishwasher | Oven | Coffee machine
 3 Smart plug | Power point | Smart switch

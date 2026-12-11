@@ -34,10 +34,14 @@ rules: Any animal whose diet is mostly other animals, whether it hunts, ambushes
 2 Komodo dragon | Komodo dragons | Komodo | Komodo monitor
 2 Goanna | Goannas | Monitor lizard | Monitor | Perentie | Lace monitor | Goana
 2 Cougar | Cougars | Puma | Pumas | Mountain lion | Panther | Catamount
-2 Lynx | Lynxes | Bobcat | Bobcats | Caracal | Links
+2 Lynx | Lynxes | Bobcat | Bobcats | Links
+2 Caracal
 2 Snow leopard | Snow leopards | Ounce
 2 Black panther | Panthers
-2 Weasel | Weasels | Stoat | Stoats | Ermine | Mink | Polecat
+2 Weasel | Weasels
+2 Stoat | Stoats | Ermine
+2 Mink
+2 Polecat
 2 Ferret | Ferrets | Black-footed ferret
 2 Wolverine | Wolverines | Gulo
 2 Otter | Otters | Sea otter | River otter | Giant otter
@@ -119,7 +123,9 @@ rules: Any animal whose diet is mostly other animals, whether it hunts, ambushes
 3 Ant lion | Antlion | Antlions
 3 Army ant | Army ants | Bull ant | Bulldog ant
 3 Hornet | Hornets | Wasp | Wasps | Tarantula hawk
-3 Venus flytrap | Pitcher plant | Sundew
+3 Venus flytrap
+3 Pitcher plant
+3 Sundew
 6 Kodkod :: The smallest wild cat in the Americas, about two kilograms, hunting birds and rodents in the forests of Chile.
 x Panda | Giant panda | Koala | Cow | Horse | Rabbit | Elephant | Giraffe :: A plant-eater. Leaves, grass or bamboo, not meat.
 x Animal | Predator | Hunter | Carnivore | Bird | Fish :: Too general. Which one?

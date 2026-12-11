@@ -405,9 +405,12 @@
    "answer": "Sailor on a ship",
    "aliases": [
     "Ship's crew",
-    "Deckhand",
-    "Ship captain"
+    "Deckhand"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Ship captain",
    "tier": 2
   },
   {

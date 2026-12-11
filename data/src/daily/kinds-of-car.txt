@@ -52,13 +52,18 @@ rules: Any type, body shape or class of car, like a sedan or a ute. Brands and m
 3 Kit car | Replica | Homebuilt car
 3 Show car | Concept car | Prototype
 3 Drift car | Touring car | GT car | Sprint car | Midget car
-3 Soapbox car | Billycart | Billy cart | Soap box car | Pedal car | Gravity racer
+3 Soapbox car | Billycart | Billy cart | Soap box car | Gravity racer
+3 Pedal car
 3 Bumper car | Dodgem | Dodgems | Bumper cars
 3 Coupe utility | Coupé utility | Ute coupe
 3 Crew cab | Extra cab | Space cab | King cab | Cab chassis | Tray back | Tray-back
 3 Woodie | Woody | Wood-panelled wagon
 3 Three-door | Five-door | Four-door | 3-door | 5-door | 4-door
-3 Landau | Brougham | Town car | Phaeton | Tourer
+3 Landau
+3 Brougham
+3 Town car
+3 Phaeton
+3 Tourer
 3 Speedster | Spyder | Spider | Barchetta
 3 Microvan | Kei truck | Kei van
 3 Quadricycle | Neighbourhood electric vehicle | NEV

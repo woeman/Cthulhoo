@@ -160,13 +160,28 @@
    "aliases": [
     "Pink donut",
     "Pink doughnut",
-    "Iced doughnut",
-    "Pink iced bun",
-    "Iced bun",
-    "Cupcake",
-    "Pink cupcake",
-    "Pink icing",
-    "Icing"
+    "Iced doughnut"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink iced bun",
+   "aliases": [
+    "Iced bun"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cupcake",
+   "aliases": [
+    "Pink cupcake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Icing",
+   "aliases": [
+    "Pink icing"
    ],
    "tier": 2
   },
@@ -206,11 +221,21 @@
   {
    "answer": "Galah",
    "aliases": [
-    "Galahs",
-    "Pink cockatoo",
+    "Galahs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pink cockatoo",
+   "aliases": [
     "Major Mitchell's cockatoo",
-    "Major Mitchell cockatoo",
-    "Roseate spoonbill",
+    "Major Mitchell cockatoo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Roseate spoonbill",
+   "aliases": [
     "Spoonbill"
    ],
    "tier": 2

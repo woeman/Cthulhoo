@@ -6,7 +6,7 @@ Rules: Anything that comes wrapped so you can unwrap it: presents, food, sweets,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (79 answers)
+## Accepted now (83 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gum — Chewing gum | Bubblegum
 - Muesli bar — Muesli bars | Granola bar | Snack bar | Energy bar | Protein bar
 
-### Tier 2: common (50)
+### Tier 2: common (52)
 
 - Toy — Toys | New toy | Lego | Doll | Teddy
 - Christmas cracker — Bon bon | Cracker
@@ -40,7 +40,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Furniture — Mattress | New mattress | Couch | Chair | Bed
 - Bike — New bike | Scooter | Skateboard
 - Video game — Game | Board game | Puzzle | Jigsaw | Card game | Pack of cards | Playing cards | Trading cards | Pokemon cards | Footy cards
-- DVD — CD | Vinyl | Record | Blu-ray
+- DVD — Blu-ray
+- CD
+- Vinyl — Record
 - Flowers — Bouquet | Bunch of flowers | Plant
 - Hamper — Gift basket | Christmas hamper | Gift box | Basket
 - Cake — Cupcake | Birthday cake | Slice | Fruit cake | Christmas pudding | Pudding | Muffin | Brownie
@@ -76,7 +78,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pencils — New pencils | Pens | Textas | Crayons | Stationery | New stationery | Exercise books
 - School uniform — Uniform | New uniform
 
-### Tier 3: known to fans (18)
+### Tier 3: known to fans (20)
 
 - Mystery — Secret | Plot | Story twist | Riddle | Truth | Clue
 - Dolmades — Stuffed vine leaves | Cabbage rolls
@@ -89,7 +91,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lunch order — Lunch order bag
 - Lucky envelope — Red envelope | Red envelopes | Hongbao
 - Crêpe — Pancake | Pancakes
-- Ferrero Rocher — Lindt ball | Lindt balls | Truffle | Truffles | Chocolate truffle
+- Ferrero Rocher
+- Lindt balls — Lindt ball
+- Truffles — Truffle | Chocolate truffle
 - Chupa Chup — Chupa Chups
 - Minties — Fantales
 - Cherry Ripe — Violet Crumble | Crunchie | Picnic | Twirl | Boost | Snickers | Bounty | Milky Way | Wagon Wheel

@@ -6,7 +6,7 @@ Rules: Any animal living wild in Europe today, native or long settled there, by 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (255 answers)
+## Accepted now (268 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -77,8 +77,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - White stork — Stork | Black stork
 - Grey heron — Heron | Egret | Little egret
 - Mute swan — Swan | Whooper swan | Bewick's swan
-- Mallard — Duck | Teal | Wigeon | Tufted duck | Eider
-- Greylag goose — Goose | Barnacle goose | Brent goose
+- Duck — Mallard | Teal | Wigeon | Tufted duck | Eider
+- Goose — Greylag goose | Barnacle goose | Brent goose
 - Puffin — Atlantic puffin | Puffins
 - Gannet — Northern gannet
 - Seagull — Gull | Herring gull | Black-headed gull | Kittiwake
@@ -113,7 +113,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Perch — Roach | Bream | Tench | Chub | Barbel | Zander | Grayling
 - Sturgeon — Beluga sturgeon | Beluga
 - Cod — Atlantic cod | Haddock | Herring | Mackerel | Sardine | Anchovy | Plaice | Sole | Turbot
-- Basking shark — Blue shark | Shark | Porbeagle
+- Shark — Basking shark | Blue shark | Porbeagle
 - Octopus — Squid | Cuttlefish
 - Lobster — European lobster | Crab | Edible crab | Shore crab | Spider crab
 - Stag beetle — Beetle | Ladybird | Ladybug
@@ -127,7 +127,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Glow-worm — Firefly
 - Mink — European mink
 
-### Tier 3: known to fans (117)
+### Tier 3: known to fans (130)
 
 - Musk ox
 - Saiga — Saiga antelope
@@ -166,10 +166,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chough — Alpine chough | Red-billed chough
 - Shag — Cormorant
 - Razorbill — Guillemot | Common murre
-- Manx shearwater — Shearwater | Storm petrel | Fulmar
+- Manx shearwater — Shearwater
+- Storm petrel
+- Fulmar
 - Great skua — Skua | Arctic skua
 - Arctic tern — Tern | Common tern
-- Eleonora's falcon — Red-footed falcon | Saker falcon | Gyrfalcon | Lanner falcon
+- Eleonora's falcon
+- Red-footed falcon
+- Saker falcon
+- Gyrfalcon
+- Lanner falcon
 - Montagu's harrier — Hen harrier | Marsh harrier | Harrier
 - Short-toed eagle — Booted eagle | Bonelli's eagle
 - Black-winged stilt — Stilt
@@ -188,7 +194,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Blackcap — Chiffchaff | Willow warbler | Warbler | Reed warbler | Sedge warbler
 - Cetti's warbler
 - Horned viper — Lataste's viper | Orsini's viper
-- Montpellier snake — Ladder snake | Dice snake | Viperine snake | Whip snake
+- Montpellier snake
+- Ladder snake
+- Dice snake
+- Viperine snake
+- Whip snake
 - Ocellated lizard — Jewelled lizard
 - Gecko — Moorish gecko | Mediterranean house gecko
 - Glass lizard — Sheltopusik
@@ -203,14 +213,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Arctic char — Char
 - Huchen — Danube salmon
 - Bitterling
-- Stickleback — Minnow | Gudgeon | Loach
+- Stickleback
+- Minnow
+- Gudgeon
+- Loach
 - Lamprey
 - Shad — Allis shad
 - Atlantic bluefin tuna — Bluefin tuna | Tuna
 - Sunfish — Ocean sunfish | Mola
 - Greenland shark
 - Angel shark
-- Thornback ray — Ray | Skate | Stingray
+- Ray — Thornback ray | Skate | Stingray
 - John Dory
 - Seahorse — Seahorses
 - Moray eel — Conger eel | Conger

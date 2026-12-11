@@ -6,7 +6,7 @@ Rules: Any gadget, app, piece of furniture, habit or everyday hazard of working 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (120 answers)
+## Accepted now (123 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,11 +19,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Webcam — Camera
 - Desk — Home office | Study | Standing desk | Sit-stand desk | Kitchen table | Dining table | Desk setup | Workstation | Home workstation
 - Office chair — Desk chair | Ergonomic chair | Chair | Gaming chair | Herman Miller | Swivel chair
-- Pyjamas — Pajamas | PJs | Trackies | Trackpants | Sweatpants | Slippers | Uggs | Ugg boots | Dressing gown | Onesie | Hoodie | Comfy clothes | Sweats | Pyjama pants | Fluffy socks
+- Comfy clothes — Pyjamas | Pajamas | PJs | Trackies | Trackpants | Sweatpants | Slippers | Uggs | Ugg boots | Dressing gown | Onesie | Hoodie | Sweats | Pyjama pants | Fluffy socks
 - Coffee — Tea | Cuppa | Coffee machine | Kettle | Mug | Coffee pod | Nespresso | Espresso machine | Coffee plunger | Instant coffee | Coffee break | Tea break | Smoko
 - Microsoft Teams — Teams | MS Teams
 
-### Tier 2: common (39)
+### Tier 2: common (42)
 
 - Slack — Discord
 - Google Meet — Meet | Skype | Webex | FaceTime
@@ -39,7 +39,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Snacks — Fridge | Kitchen | Lunch | Toastie | Snacking | Pantry | Fridge raid | Snack drawer | Lunch break | Second breakfast
 - VPN — Remote desktop | Log in remotely | Citrix | Remote access
 - Calendar — Google Calendar | Shared calendar | Diary | Planner | Outlook calendar | Calendar invite | Meeting invite
-- Google Docs — Google Drive | Microsoft Office | Word | Excel | OneDrive | Dropbox | SharePoint | Cloud storage | Microsoft 365 | Office 365 | Google Sheets | Spreadsheet | PowerPoint | Cloud
+- Google Docs — Google Sheets | Spreadsheet
+- Microsoft Office — Word | Excel | Microsoft 365 | Office 365 | PowerPoint
+- Cloud storage — Google Drive | OneDrive | Dropbox | SharePoint | Cloud
 - Notebook — Notepad | Sticky notes | Post-it notes | Pens | Pen and paper
 - Couch — Sofa | Bed | Working from bed | Lounge | Bean bag
 - Collared shirt on top — Business on top | Shirt on top, shorts below | Mullet outfit | Shorts | Business up top | No pants | Pants optional | Zoom shirt | Mullet
@@ -52,7 +54,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - No commute — Commute | Saving on petrol | Saving on travel | No traffic | Fake commute
 - Flexible hours — Flexitime | Flex time | Working hours | Start early | Finish early
 - Timesheet — Clocking in | Logging in | Status | Online status | Green dot | Away status | Teams status | Slack status
-- Doorbell — Deliveries | Parcels | Courier | Postie | Delivery driver | Parcel delivery | Amazon delivery
+- Doorbell
+- Deliveries — Parcels | Courier | Postie | Delivery driver | Parcel delivery | Amazon delivery
 - Noise — Neighbours | Lawn mower | Leaf blower | Construction noise | Noisy neighbours | Barking | Bin day | Garbage truck | Renovations next door
 - Bad connection — Frozen screen | Dropped call | Lag | Connection issues | Your internet is unstable | Internet dropout | Buffering | Can you hear me now
 - Power bank — Charger | Power board | Extension cord | Cables | Power cord

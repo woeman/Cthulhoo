@@ -151,10 +151,18 @@
   {
    "answer": "Crutches",
    "aliases": [
-    "Crutch",
-    "Walking stick",
+    "Crutch"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Walking stick",
+   "tier": 2
+  },
+  {
+   "answer": "Walking frame",
+   "aliases": [
     "Walker",
-    "Walking frame",
     "Zimmer frame"
    ],
    "tier": 2

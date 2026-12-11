@@ -165,7 +165,8 @@
     "Shower",
     "Bubble bath",
     "Wash face",
-    "Washing face"
+    "Washing face",
+    "Bathing"
    ],
    "tier": 2
   },
@@ -250,14 +251,25 @@
   },
   {
    "answer": "Slippers",
+   "tier": 2
+  },
+  {
+   "answer": "Bed socks",
    "aliases": [
-    "Bed socks",
-    "Socks",
-    "Dressing gown",
-    "Robe",
-    "Bathrobe",
-    "Ugg boots"
+    "Socks"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Dressing gown",
+   "aliases": [
+    "Robe",
+    "Bathrobe"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ugg boots",
    "tier": 2
   },
   {
@@ -297,7 +309,8 @@
    "answer": "Prayers",
    "aliases": [
     "Saying prayers",
-    "Prayer"
+    "Prayer",
+    "Say prayers"
    ],
    "tier": 2
   },
@@ -484,11 +497,21 @@
   {
    "answer": "Hairbrush",
    "aliases": [
-    "Brush hair",
-    "Hair tie",
-    "Plait",
+    "Brush hair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Plait",
+   "aliases": [
     "Braid",
-    "Bonnet",
+    "Hair tie"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bonnet",
+   "aliases": [
     "Hair bonnet"
    ],
    "tier": 2

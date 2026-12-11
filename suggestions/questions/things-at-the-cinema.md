@@ -6,7 +6,7 @@ Rules: Anything you would see, buy, use or do at a movie theatre, by its everyda
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (64 answers)
+## Accepted now (68 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -62,11 +62,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kids — Children | Babies | Booster seat | Booster cushion
 - Choc top — Choc tops
 
-### Tier 3: known to fans (17)
+### Tier 3: known to fans (21)
 
 - Projector beam — Light beam | Dust in the light
 - Film reel — Reels | 35mm | Film roll | Celluloid
-- Hotdog roller — Popcorn machine | Popcorn maker | Slushie machine
+- Hotdog roller
+- Popcorn machine — Popcorn maker
+- Slushie machine
 - Gift cards — Vouchers | Movie vouchers | Loyalty card
 - Cardboard tray — Food tray | Tray
 - Seat numbers — Row letters | Reserved seats | Seat allocation
@@ -74,7 +76,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Security — Bag check | Manager
 - Stroller parking — Pram parking | Cloakroom
 - Sneaking in food — Smuggled snacks | Lollies from the supermarket
-- Mints — Gum | Chewing gum | Mentos | Fantales
+- Mints — Mentos
+- Gum — Chewing gum
+- Fantales
 - Pre-show — Pre-show ads | Don't pirate | Piracy warning | Mobile phone warning
 - Intermission — Interval
 - Drive-in — Drive-in cinema | Car radio | Outdoor cinema | Moonlight cinema | Open air cinema

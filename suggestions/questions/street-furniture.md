@@ -6,7 +6,7 @@ Rules: Any fixed object found on a public street or footpath, such as signs, bin
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (57 answers)
+## Accepted now (62 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Trees — Tree | Street tree | Street trees | Tree guard | Planter box | Planter | Garden bed
 - Pedestrian crossing — Zebra crossing | Crossing | Crosswalk | Lollipop sign | Wombat crossing
 
-### Tier 2: common (30)
+### Tier 2: common (35)
 
 - Fire hydrant — Hydrant | Fire plug | Hydrant marker | Fire hydrant sign
 - Parking meter — Parking machine | Ticket machine | Pay and display | Meter
@@ -30,11 +30,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bubbler — Drinking fountain | Water fountain | Bottle refill station | Water tap | Drinking tap
 - Phone box — Phone booth | Payphone | Telephone box | Telephone booth | Public phone
 - Power pole — Telegraph pole | Electricity pole | Power lines | Wires
-- Kerb — Curb | Gutter | Drain | Stormwater drain | Storm drain | Grate | Gutters
+- Kerb — Curb
+- Gutter — Gutters
+- Drain — Stormwater drain | Storm drain | Grate
 - Bollard — Bollards | Posts | Post
 - Pedestrian button — Crossing button | Beg button | Walk button | Push button | Ped button
 - Fence — Railing | Railings | Barrier | Guard rail | Handrail | Pedestrian fence
-- Speed hump — Speed bump | Speed humps | Roundabout | Traffic island | Median strip | Chicane
+- Speed hump — Speed bump | Speed humps
+- Roundabout
+- Traffic island — Median strip
+- Chicane
 - Manhole — Manhole cover | Drain cover | Access cover | Pit lid
 - Map — Street map | Town map | Information board | Notice board | Directory | Wayfinding sign
 - Public toilet — Toilets | Toilet block | Public toilets | Dunny | Loo

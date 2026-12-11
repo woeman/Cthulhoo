@@ -6,24 +6,24 @@ section: Microeconomics
 ---
 1 Budgeting | Budget | Make a budget | Have a budget
 1 Cooking at home | Cook at home | Home cooking | Not eating out | Packed lunch | Bring your lunch | Make your own lunch
-1 Savings account | Put money in the bank | High-interest savings | Bank account
+1 Savings account | Put money in the bank | High-interest savings | Bank account | High interest account | High-interest account | High interest savings account
 1 Buying second-hand | Op shops | Second-hand | Buying used
-1 Shopping around | Comparing prices | Compare prices | Price comparison
+1 Shopping around | Comparing prices | Compare prices | Price comparison | Shop around
 1 Using coupons | Coupons | Discount codes | Vouchers | Specials | Buying on sale | Sales
 1 Not buying takeaway | Less takeaway | No takeaway | Skip the coffee | Make your own coffee
-1 Walking | Riding a bike | Cycling | Public transport | Catching the bus
+1 Walking | Riding a bike | Cycling | Public transport | Catching the bus | Walk
 1 Turning off lights | Saving electricity | Turn off appliances | Unplug things
 1 Piggy bank | Money box | Coin jar
-2 Cancelling subscriptions | Fewer subscriptions | Cancel Netflix | Cancel streaming
-2 Buying in bulk | Bulk buying | Costco
+2 Cancelling subscriptions | Fewer subscriptions | Cancel Netflix | Cancel streaming | Cancel subscriptions
+2 Buying in bulk | Bulk buying | Costco | Buy in bulk
 2 Home brand | Generic brands | Store brand | No-name brands | House brand
 2 Meal planning | Shopping list | Make a list
-2 Paying off debt | Paying off your credit card | No credit card debt
+2 Paying off debt | Paying off your credit card | No credit card debt | Pay off debt
 2 Avoiding impulse buys | No impulse buying | Wait 24 hours | Sleep on it
 2 Saving a set amount | Pay yourself first | Automatic savings | Direct debit
 2 Growing your own food | Veggie garden | Vegetable garden
-2 Fixing things | Repairing | DIY | Do it yourself
-2 Borrowing | Library | Borrow books | Sharing
+2 Fixing things | Repairing | DIY | Do it yourself | Fix things
+2 Borrowing | Library | Borrow books | Sharing | Borrow
 2 Switching energy providers | Cheaper electricity | Solar panels
 2 Car pooling | Carpooling | Sharing lifts
 2 Shorter showers | Saving water
@@ -31,8 +31,8 @@ section: Microeconomics
 2 Refunds | Returning things
 2 Containers for Change | Bottle refunds | Return and Earn | Can deposits :: Most Australian states pay 10 cents for each empty can or bottle returned, through schemes like Return and Earn.
 2 Free entertainment | Free activities | Picnics | Parks
-2 Selling things | Selling old stuff | Marketplace
-2 Making gifts | Homemade gifts
+2 Selling things | Selling old stuff | Marketplace | Sell things
+2 Making gifts | Homemade gifts | Make gifts
 2 Insurance comparison | Cheaper insurance
 2 Fewer holidays | Staycation | Cheap holidays
 2 Living with family | Living with parents | Share house | Flatmates
@@ -50,6 +50,9 @@ section: Microeconomics
 2 Hand-me-downs
 2 Pack snacks | Bring water | Water bottle
 2 Avoiding ATM fees | Avoiding bank fees
+2 Investing | Invest | Investments | Investment | Invest your money | Investing your money | Buy shares | Buying shares | Shares | Stocks
+2 Compound interest | Earning interest | Interest
+2 Index funds | Index fund | ETFs | ETF | Exchange-traded funds
 3 FIRE | Financial independence | Retire early
 3 Sinking fund
 3 Kakeibo :: Kakeibo, a Japanese budgeting diary from 1904, asks four questions each month, like "How much would you like to save?"

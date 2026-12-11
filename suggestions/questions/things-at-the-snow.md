@@ -6,7 +6,7 @@ Rules: Anything you would pack for a snow trip or ski holiday, or see, do or eat
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (93 answers)
+## Accepted now (96 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hot chocolate — Hot choc | Hot cocoa | Cocoa | Hot chocolat | Hot milo | Milo
 - Ski lift — Chairlift | T-bar | Gondola | Lift | Lifts | Poma | Rope tow | Magic carpet
 
-### Tier 2: common (62)
+### Tier 2: common (64)
 
 - Ski boots — Boots | Snow boots | Ugg boots | Uggs | Gumboots
 - Ski poles — Poles | Stocks
@@ -65,7 +65,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Soup — Hot soup | Pie | Meat pie | Chips | Hot chips | Pizza | Hot food
 - Marshmallows — Toasted marshmallows | S'mores
 - Coffee — Hot drink | Tea
-- Thermos — Flask | Hot water bottle | Heat packs | Hand warmers
+- Thermos — Flask
+- Hot water bottle
+- Heat packs — Hand warmers
 - Esky — Snacks | Lunch | Picnic | Sandwiches
 - Car — Bus | Shuttle bus | Ski tube | Coach
 - Road trip — Long drive | Windy road
@@ -90,7 +92,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hand cream — Moisturiser | Chapstick
 - Frozen lake — Ice rink | Ice skating | Skates | Ice skates
 
-### Tier 3: known to fans (18)
+### Tier 3: known to fans (19)
 
 - Mogul — Moguls
 - Corduroy — Groomed snow
@@ -108,7 +110,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bobsleigh — Bobsled | Luge | Skeleton
 - Dog sled — Sled dogs | Mushing | Dog sledding
 - Yeti — Abominable Snowman | Bigfoot
-- Sauna — Spa | Hot tub | Jacuzzi
+- Sauna
+- Spa — Hot tub | Jacuzzi
 - Fondue
 
 ### Tier 6: rare jackpots (1)

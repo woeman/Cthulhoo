@@ -6,7 +6,7 @@ Rules: Any doing word, an action you can do, in its plain form (run, not running
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (214 answers)
+## Accepted now (219 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -27,7 +27,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Catch — Catching | Caught | Catches
 - Sing — Singing | Sang | Sings
 
-### Tier 2: common (89)
+### Tier 2: common (94)
 
 - Clap — Clapping | Clapped | Claps
 - Crawl — Crawling | Crawled | Crawls
@@ -114,7 +114,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wear — Wearing | Wore | Dress | Dressing | Tie | Tying | Zip | Zipping | Button
 - Pour — Pouring | Stir | Stirring | Mix | Mixing | Fry | Frying | Boil | Boiling | Toast
 - Swing — Swinging | Swung | Rock | Rocking | Balance | Balancing
-- Juggle — Juggling | Cartwheel | Cartwheels | Somersault | Handstand | Flip | Flipping | Tumble | Tumbling
+- Juggle — Juggling
+- Cartwheel — Cartwheels
+- Somersault
+- Handstand
+- Flip — Flipping
+- Tumble — Tumbling
 - Hum — Humming | Whistle | Whistling | Drum | Drumming | Strum
 - Love — Like | Hate | Want | Need | Wish | Hope
 - Dream — Dreaming | Dreamt | Dreamed | Wake | Waking | Woke | Rest | Resting | Nap | Napping

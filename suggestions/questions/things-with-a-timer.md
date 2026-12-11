@@ -6,7 +6,7 @@ Rules: Anything with a built-in timer or countdown, or that is used to time thin
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (54 answers)
+## Accepted now (57 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,11 +22,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alarm clock — Clock | Clocks | Alarm | Clock radio | Allarm clock
 - Sprinkler — Sprinklers | Sprinkler system | Irrigation | Reticulation | Garden sprinkler
 
-### Tier 2: common (35)
+### Tier 2: common (38)
 
 - Dishwasher — Dishwashers
 - Air fryer — Air fryers
-- Rice cooker — Slow cooker | Pressure cooker | Instant Pot | Thermomix | Bread maker
+- Rice cooker — Breadmaker
+- Slow cooker
+- Pressure cooker — Instant Pot
+- Thermomix
 - Toaster — Toasters | Toaster oven
 - Coffee machine — Coffee maker | Espresso machine
 - Heater — Heaters | Air conditioner | Air con | Heat pump

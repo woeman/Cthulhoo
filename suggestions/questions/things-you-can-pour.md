@@ -6,7 +6,7 @@ Rules: Any liquid, or anything runny, grainy or powdery that you can pour from a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (107 answers)
+## Accepted now (116 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cordial — Cordiel
 - Paint — Paints | Pant
 
-### Tier 2: common (54)
+### Tier 2: common (58)
 
 - Sugar — Shugar | Suger
 - Salt — Salt shaker
@@ -49,7 +49,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Concrete — Cement
 - Glue — PVA | PVA glue
 - Glitter
-- Shampoo — Conditioner | Body wash | Bubble bath | Liquid soap | Hand wash
+- Shampoo
+- Conditioner
+- Body wash
+- Bubble bath
+- Liquid soap — Hand wash
 - Detergent — Dishwashing liquid | Washing-up liquid | Laundry liquid | Washing powder | Laundry powder | Fabric softener
 - Bleach — Disinfectant | Cleaning spray
 - Petrol — Gas | Gasoline | Diesel | Fuel
@@ -81,7 +85,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Confetti
 - Lava — Magma
 
-### Tier 3: known to fans (38)
+### Tier 3: known to fans (43)
 
 - Grain — Wheat | Oats | Barley | Corn
 - Coffee beans — Ground coffee
@@ -95,15 +99,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Condensed milk — Evaporated milk
 - Egg — Eggs | Egg yolk | Egg whites
 - Melted cheese — Cheese sauce | Fondue
-- Hollandaise — Béchamel | White sauce
-- Pesto — Salsa | Hummus
-- Ganache — Icing | Glaze
+- Hollandaise — Bechamel
+- White sauce
+- Pesto
+- Salsa
+- Hummus
+- Ganache
+- Icing — Glaze
 - Resin — Epoxy | Epoxy resin
 - Plaster — Plaster of Paris
 - Mortar — Grout
 - Asphalt — Bitumen | Tar
 - Salt water — Seawater
-- Lotion — Moisturiser | Sunscreen
+- Lotion — Moisturiser
+- Sunscreen
 - Coolant — Antifreeze | Brake fluid
 - Acid
 - Hand sanitiser — Hand sanitizer

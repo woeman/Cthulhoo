@@ -8,7 +8,7 @@ rules: Anything people watch, from screens and shows to sport, nature, pets and 
 1 Movie | Movies | Film | Films | Flick | Pictures | The movies
 1 YouTube | YouTube videos | Youtube | You tube | Videos | Video
 1 Sport | Sports | A game | The game | Match | The footy | Footy | Cricket | Soccer | The tennis | Grand final
-1 Netflix | Streaming | Stan | Disney+ | Disney Plus | Binge
+1 Streaming | Netflix | Stan | Disney+ | Disney Plus | Binge
 1 TV show | Show | Shows | Series | TV series | Program | Programme | Episode | Cartoon | Cartoons
 1 Sunset | Sunrise | The sunset | Sun going down
 1 Fireworks | Firework | Fire works
@@ -34,10 +34,14 @@ rules: Anything people watch, from screens and shows to sport, nature, pets and 
 2 Road | Traffic | Cars | Trains | Planes | Planes taking off | Boats | Ships
 2 Screen | Phone | iPad | Tablet | Computer | Laptop
 2 Live stream | Livestream | Twitch | Stream | Streamers
-2 TikTok | Tik Tok | Reels | Shorts | Instagram
+2 TikTok | Tik Tok
+2 Instagram | Reels
+2 Shorts
 2 Documentary | Documentaries | Nature documentary | David Attenborough
 2 Game show | Quiz show | Reality show | Reality TV | Talk show | Soap opera | Soap | Sitcom
-2 Olympics | The Olympics | World Cup | Commonwealth Games
+2 Olympics | The Olympics
+2 World Cup
+2 Commonwealth Games
 2 Wedding | Graduation | Ceremony | Speech | Speeches
 2 Video game | Someone gaming | Gaming | Esports | E-sports
 2 Trailer | Movie trailer | Ads | Advertisements | Commercials | Ad

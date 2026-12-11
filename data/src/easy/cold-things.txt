@@ -21,13 +21,18 @@ rules: Anything that is cold, keeps things cold, or is a cold place, as people u
 2 Frost | Frosty morning | Frosty grass | Jack Frost
 2 Hail | Hailstones | Hailstone | Sleet
 2 Igloo | Igloos | Iglu
-2 Elsa | Frozen | Olaf | Anna
+2 Elsa | Frozen
+2 Olaf
+2 Anna
 2 Esky | Cooler | Ice box | Chilly bin | Ice pack | Ice packs | Cool box | Freezer brick
-2 Slushie | Slushy | Slurpee | Frozen Coke | Slush puppy | Thickshake | Milkshake | Smoothie
+2 Slushie | Slushy | Slurpee | Frozen Coke | Slush puppy
+2 Milkshake | Thickshake
+2 Smoothie
 2 Cold drink | Cold water | Iced water | Ice water | Iced tea | Iced coffee | Cold milk | Ice cold drink
 2 Frozen peas | Frozen food | Frozen chips | Frozen pizza | Ice cream cake
 2 Snow cone | Snowcone | Shaved ice | Bingsu | Granita | Sorbet | Frozen yoghurt | Froyo
-2 Air conditioner | Air con | Aircon | Air conditioning | AC | Fan | Cooler fan
+2 Air conditioner | Air con | Aircon | Air conditioning | AC
+2 Fan | Cooler fan
 2 Cold shower | Cold bath | Ice bath
 2 Ocean | Sea | Cold sea | Cold water swim | Beach in winter
 2 Mountain | Mountains | Snowy mountains | Mountain top | Snow fields | Ski slopes | Ski field
@@ -35,7 +40,9 @@ rules: Anything that is cold, keeps things cold, or is a cold place, as people u
 2 Rain | Cold rain | Rainy day
 2 Night | Night time | Cold night | Morning | Early morning
 2+ Cold hands / Cold fingers | Cold feet / Cold toes | Cold nose | Runny nose
-2 A cold | Common cold | Flu | Sniffles | Chills | Shivers | Shivering
+2 A cold | Common cold | Sniffles
+2 Flu
+2 Shivers | Chills | Shivering
 2+ Seal / Seals | Walrus | Arctic fox | Snowy owl | Narwhal | Orca / Killer whale | Reindeer | Husky / Huskies | Yak | Snow leopard | Beluga / Beluga whale | Musk ox
 2 Snake | Lizard | Cold-blooded animals | Reptile | Frog | Fish
 2 Ice rink | Ice skating rink | Ice skating | Ice skates | Skating rink
@@ -59,7 +66,12 @@ rules: Anything that is cold, keeps things cold, or is a cold place, as people u
 2 Frozen lake | Frozen pond | Frozen river | Ice sheet | Permafrost | Tundra
 2 Yeti | Abominable snowman | Bigfoot in the snow
 2 Snow globe | Snowglobe
-2 Beanie | Gloves | Scarf | Mittens | Winter coat | Puffer jacket | Earmuffs | Ugg boots | Uggs
+2 Beanie
+2 Gloves | Mittens
+2 Scarf
+2 Winter coat | Puffer jacket
+2 Earmuffs
+2 Ugg boots | Uggs
 3+ Liquid nitrogen | Cryogenics | Absolute zero | Kelvin
 3+ Vostok / Vostok Station | Oymyakon | Yakutsk | Dome A | Mount Everest | Everest | K2 | Denali
 3+ Thredbo | Perisher | Falls Creek | Mount Buller | Mount Hotham | Charlotte Pass

@@ -6,7 +6,7 @@ Rules: Anything people commonly lose or misplace, like keys, socks, the TV remot
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (80 answers)
+## Accepted now (84 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,11 +23,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hat — School hat | Cap | Beanie | Hats
 - Jumper — Sweater | Jacket | Hoodie | School jumper | Coat | Cardigan
 
-### Tier 2: common (52)
+### Tier 2: common (54)
 
 - Hair tie — Hair ties | Hair elastic | Scrunchie | Bobby pin | Bobby pins | Hair clip | Headband
-- Earring — Earrings | Ring | Rings | Wedding ring | Necklace | Bracelet | Jewellery | Jewelry | Watch
-- Earbuds — AirPods | Headphones | Earphones | Charger | Phone charger | Cable
+- Jewellery — Earring | Earrings | Ring | Rings | Wedding ring | Necklace | Bracelet | Jewelry | Watch
+- Earbuds — AirPods | Headphones | Earphones
+- Charger — Phone charger | Cable
 - Lunchbox — Drink bottle | Water bottle | Lunch | Container | Tupperware | Tupperware lid | Lid
 - Library book — Library books | Book | Books | Homework | Assignment | Notes | Permission slip | Note
 - Ticket — Tickets | Bus ticket | Train ticket | Opal card | Myki | Go card | Travel card | Boarding pass | Receipt
@@ -71,14 +72,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hairbrush — Comb | Brush
 - Lip balm — Lip gloss | Lipstick | Chapstick
 - Spoon — Teaspoon | Fork | Cutlery
-- USB — USB stick | Thumb drive | Memory stick | Flash drive | SD card | Memory card
+- USB — USB stick | Thumb drive | Memory stick | Flash drive
+- SD card — Memory card
 - Stylus — Apple Pencil | Pen lid | Lid of the pen | Pen cap
 - Calculator
 - Ruler
 - Bookmark — Bookmarks
 - Football boots — Footy boots | Boots | Shin pads
 
-### Tier 3: known to fans (17)
+### Tier 3: known to fans (19)
 
 - Garage remote — Garage door remote | Car key fob | Key fob | Fob
 - Gate key — Shed key | Spare key | Spare keys
@@ -94,7 +96,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Accent — Your accent
 - Lucky charm — Good luck charm | Rabbit's foot
 - Engagement ring — Signet ring
-- Cufflink — Cufflinks | Tie clip | Brooch
+- Cufflink — Cufflinks
+- Tie clip
+- Brooch
 - Collar — Dog collar | Pet tag
 - Season ticket
 

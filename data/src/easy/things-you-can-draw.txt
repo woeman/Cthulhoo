@@ -30,7 +30,10 @@ rules: Anything you can draw a picture of, plus anything else you can 'draw', li
 2 Crowd | Crowds | A crowd | Attention | Interest | Fans
 2 Breath | A breath | Deep breath
 2 Line in the sand
-2 Conclusion | Conclusions | Comparison | Comparisons | Inference | Lesson
+2 Conclusion | Conclusions
+2 Comparison | Comparisons
+2 Inference
+2 Lesson
 2 Lots | Straws | Short straw | A name out of a hat | Names | Raffle | Ticket | Winning ticket
 2 Card | Cards | Draw a card | Card from the deck
 2 Water | Water from a well | Bucket of water
@@ -50,7 +53,8 @@ rules: Anything you can draw a picture of, plus anything else you can 'draw', li
 2 Character | Characters | Mickey Mouse | Pikachu | Bluey | Hello Kitty | Garfield | Snoopy
 2 Pirate | Pirate ship | Treasure | Treasure chest
 2 Snowman | Snowmen | Snowflake | Snowflakes
-2 Tattoo | Tattoos | Henna | Face paint
+2 Tattoo | Tattoos | Henna
+2 Face paint
 2 Hopscotch | Hopscotch grid | Chalk drawing | Pavement art
 2 Maze | Mazes | Labyrinth
 2 Dots | Dot to dot | Join the dots | Connect the dots
@@ -83,7 +87,8 @@ rules: Anything you can draw a picture of, plus anything else you can 'draw', li
 3 Family tree
 3 Timeline
 3 Venn diagram
-3 Flowchart | Flow chart | Mind map | Brainstorm
+3 Flowchart | Flow chart
+3 Mind map | Brainstorm
 3 Storyboard | Comic panel | Frame
 3 Number line
 3 Pictogram | Tally chart | Tally

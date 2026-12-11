@@ -32,7 +32,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bluebottle — Portuguese man o' war | Portuguese man-of-war | Man o' war | Man-of-war | Physalia
 - Cone snail — Cone shell | Geographer cone | Textile cone | Conus
 - Sea snake — Sea snakes | Olive sea snake | Beaked sea snake | Yellow-bellied sea snake | Sea krait | Stokes' sea snake | Turtle-headed sea snake | Banded sea krait
-- Stingray — Stingrays | Ray | Smooth stingray | Eagle ray | Bull ray | Fiddler ray | Stingaree
+- Ray — Stingray | Stingrays | Smooth stingray | Eagle ray | Bull ray | Fiddler ray | Stingaree
 - Bull ant — Bull ants | Jack jumper | Jack jumper ant | Inchman | Bulldog ant | Jumper ant | Hopper ant | Green-head ant | Green-headed ant | Myrmecia | Jumping ant
 - Scorpion — Scorpions | Desert scorpion | Marbled scorpion | Black rock scorpion | Wood scorpion
 - Centipede — Centipedes | Giant centipede | Giant desert centipede | Banded centipede | Scolopendra

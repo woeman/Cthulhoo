@@ -6,11 +6,11 @@ Rules: Any everyday thing commonly made from rubber or rubbery material, natural
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (110 answers)
+## Accepted now (112 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (11)
+### Tier 1: what most people say (13)
 
 - Tyre — Tyres | Tire | Tires | Car tyre | Bike tyre | Tyer
 - Rubber band — Rubber bands | Elastic band | Elastic bands | Lacky band | Lacky bands | Laggy band | Gummy band
@@ -20,7 +20,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gumboots — Rain boots | Wellies | Wellingtons | Wellington boots | Galoshes | Rubber boots | Gummies
 - Ball — Balls | Bouncy ball | Super ball | Tennis ball | Basketball | Netball | Rubber ball | Handball
 - Rubber duck — Rubber ducky | Rubber duckie | Duck toy | Bath duck | Rubber ducks
-- Thongs — Flip-flops | Jandals | Slides | Sandals | Thong
+- Thongs — Flip-flops | Jandals | Thong
+- Slides
+- Sandals
 - Hot water bottle — Hottie | Hot water bag
 - Shoes — Shoe soles | Soles | Sole | Sneakers | Runners | Joggers | Gym shoes | Trainers
 

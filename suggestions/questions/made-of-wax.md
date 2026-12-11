@@ -34,7 +34,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wax melts — Wax melt | Scented wax | Oil burner | Wax burner
 - Lava lamp — Lava lamps
 - Ski wax — Snowboard wax
-- Mascara — Eyeliner | Eyebrow pencil | Make-up
+- Make-up — Mascara | Eyeliner | Eyebrow pencil
 - Moisturiser — Hand cream | Lotion | Cold cream | Moisturizer
 - Batik — Batik fabric | Wax resist
 - Oilskin — Drizabone | Waxed jacket | Wax jacket | Barbour jacket

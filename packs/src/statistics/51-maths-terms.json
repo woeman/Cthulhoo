@@ -348,10 +348,14 @@
   },
   {
    "answer": "Pentagon",
-   "aliases": [
-    "Hexagon",
-    "Octagon"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Hexagon",
+   "tier": 3
+  },
+  {
+   "answer": "Octagon",
    "tier": 3
   },
   {

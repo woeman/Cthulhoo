@@ -240,9 +240,12 @@
     "Lotion",
     "Body lotion",
     "Face cream",
-    "Hand cream",
-    "Sunscreen"
+    "Hand cream"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Sunscreen",
    "tier": 2
   },
   {

@@ -6,7 +6,7 @@ Rules: Any job done on stage, backstage, front of house or in the office of a li
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (84 answers)
+## Accepted now (87 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Singer — Singers | Chorus | Chorister | Opera singer
 - Dancer — Dancers | Ballet dancer | Ballerina | Chorus line
 
-### Tier 2: common (56)
+### Tier 2: common (59)
 
 - Playwright — Playwrite | Play writer | Dramatist | Writer | Scriptwriter
 - Producer — Theatre producer | Producers
@@ -71,7 +71,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Automation operator — Automation | Stage automation
 - Electrician — Sparky | Theatre electrician
 - Mic technician — Radio mic tech | RF technician | Mic tech
-- Orchestrator — Arranger | Composer | Lyricist | Songwriter
+- Orchestrator — Arranger
+- Composer
+- Lyricist
+- Songwriter
 - Rehearsal director — Dance captain | Resident director | Associate director | Assistant director
 - Company manager — Tour manager
 - Cloakroom attendant — Cloakroom | Coat check

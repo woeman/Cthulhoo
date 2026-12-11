@@ -6,7 +6,7 @@ Rules: Anything with a blade, from knives and tools to fans, propellers, skates 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (49 answers)
+## Accepted now (61 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grass — Blade of grass | Blades of grass | Lawn | Grass blade
 - Sword — Swords | Sward | Swoard | Lightsaber
 
-### Tier 2: common (34)
+### Tier 2: common (42)
 
 - Propeller — Propellers | Plane propeller | Boat propeller | Prop | Propellor
 - Wind turbine — Wind turbines | Windmill | Windmills | Wind farm
@@ -40,7 +40,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Windscreen wiper — Windscreen wipers | Wiper | Wipers | Wiper blade | Windshield wiper
 - Ice hockey stick — Hockey stick | Hockey sticks
 - Rollerblades — Inline skates
-- Bulldozer — Dozer | Grader | Snowplough | Snowplow | Tractor | Plough | Plow
+- Bulldozer — Dozer | Snow plough
+- Grader
+- Snowplow
+- Tractor
+- Plough — Plow
 - Can opener — Tin opener | Bottle opener
 - Pizza cutter — Pizza wheel | Cheese slicer | Mandoline | Grater | Peeler | Vegetable peeler | Potato peeler
 - Spatula — Egg flip | Fish slice | Palette knife | Cake slice | Cake server | Pie server
@@ -48,7 +52,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Juicer — Coffee grinder | Spice grinder | Grinder
 - Shredder — Paper shredder | Garbage disposal | Waste disposal | Insinkerator
 - Clippers — Hair clippers | Beard trimmer | Nail clippers | Electric shaver
-- Scythe — Sickle | Machete | Cutlass | Dagger | Daggers
+- Scythe
+- Sickle
+- Machete
+- Cutlass
+- Dagger — Daggers
 - Combine harvester — Harvester | Header | Hay mower | Slasher
 - Leaf — Leaves | Leaf blade | Shoulder blade | Shoulder blades | Scapula
 - Air conditioner — Air con | Heater fan | Fan heater | Exhaust fan | Range hood
@@ -60,11 +68,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chisel — Chisels | Wood plane | Hand plane | Spokeshave | Gouge
 - Ice scraper — Window scraper | Squeegee | Paint scraper | Scraper
 
-### Tier 3: known to fans (4)
+### Tier 3: known to fans (8)
 
 - Rotary hoe — Rotary tiller | Rotavator | Rototiller
 - Pocket multitool — Multitool | Leatherman
-- Mezzaluna — Cleaver | Meat cleaver | Santoku | Chef's knife | Bread knife
+- Mezzaluna
+- Cleaver — Meat cleaver
+- Santoku
+- Chef's knife
+- Bread knife
 - Turbine engine — Jet turbine | Gas turbine | Steam turbine
 
 ### Tier 6: rare jackpots (1)

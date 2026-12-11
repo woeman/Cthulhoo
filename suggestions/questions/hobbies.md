@@ -6,13 +6,13 @@ Rules: Any pastime people do for fun in their spare time: making, collecting, pl
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (243 answers)
+## Accepted now (245 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
 ### Tier 1: what most people say (12)
 
-- Reading — Reading books | Read | Raeding
+- Reading — Reading books | Read | Raeding | Read books
 - Gaming — Video games | Playing video games | Gamer | Video gaming | Computer games
 - Drawing — Sketching | Draw | Doodling
 - Painting — Paint | Watercolour | Watercolor
@@ -22,26 +22,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fishing — Fish | Angling | Fishin
 - Photography — Taking photos | Photos | Photographer | Photograpy
 - Collecting — Stamp collecting | Philately | Coin collecting | Collect
-- Sport — Sports | Playing sport
-- Music — Playing music | Playing an instrument | Listening to music | Guitar | Piano
+- Sport — Sports | Playing sport | Play sport
+- Music — Playing music | Playing an instrument | Listening to music | Guitar | Piano | Play music
 
-### Tier 2: common (64)
+### Tier 2: common (66)
 
 - Dancing — Dance | Ballet | Hip hop dance | Ballroom dancing | Line dancing
 - Singing — Karaoke | Choir | Sing
-- Writing — Creative writing | Poetry | Journaling | Diary | Blogging | Writing stories
+- Writing — Creative writing | Poetry | Journaling | Diary | Blogging | Writing stories | Write
 - Crochet — Crocheting | Crochetting | Crotchet
 - Sewing — Sew | Quilting | Embroidery | Cross-stitch | Needlepoint | Tapestry
 - Hiking — Bushwalking | Trekking | Rambling | Tramping | Walking | Hillwalking
-- Camping
-- Cycling — Bike riding | Riding a bike | Mountain biking | BMX
-- Running — Jogging | Parkrun
-- Swimming
-- Surfing — Bodyboarding | Boogie boarding
-- Skateboarding — Skating | Rollerskating | Rollerblading | Inline skating | Scootering | Scooter
+- Camping — Camp
+- Cycling — Bike riding | Riding a bike | Mountain biking | BMX | Cycle
+- Running — Jogging | Parkrun | Run
+- Swimming — Swim
+- Surfing — Bodyboarding | Boogie boarding | Surf
+- Skateboarding — Skating | Roller skating
+- Rollerblading — Inline skating
+- Scootering — Scooter
 - Yoga — Pilates | Meditation
 - Going to the gym — Gym | Weightlifting | Working out | Bodybuilding | Exercise
-- Lego — Building Lego | Lego building
+- Lego — Building Lego | Lego building | Build Lego
 - Jigsaw puzzles — Jigsaws | Puzzles | Jigsaw | Crosswords | Sudoku | Wordle
 - Board games — Chess | Card games | Tabletop games | Dungeons and Dragons | D&D | Tabletop RPG
 - Model building — Model making | Model trains | Model railways | Model planes | Scale models | Airfix | Warhammer | Miniature painting
@@ -50,47 +52,47 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pottery — Ceramics | Clay | Sculpting | Sculpture
 - Woodworking — Woodwork | Carpentry | Whittling | Wood carving | Woodturning
 - Travelling — Traveling | Travel
-- Watching movies — Movies | Films | Watching TV | TV | Binge-watching | Netflix
+- Watching movies — Movies | Films | Watching TV | TV | Binge-watching | Netflix | Watch movies
 - Podcasts — Listening to podcasts
-- Coding — Programming | Computers | Making apps
-- Volunteering — Volunteer work | Charity work
+- Coding — Programming | Computers | Making apps | Code
+- Volunteering — Volunteer work | Charity work | Volunteer
 - Learning a language — Languages | Language learning | Duolingo
 - Magic — Magic tricks | Juggling
 - Horse riding — Horseback riding | Riding | Equestrian | Pony club
-- Rock climbing — Climbing | Bouldering
-- Skiing — Snowboarding
+- Rock climbing — Climbing | Bouldering | Climb
+- Skiing — Snowboarding | Ski
 - Golf — Mini golf
 - Tennis — Pickleball
 - Bowling — Tenpin bowling | Lawn bowls | Bowls
-- Scuba diving — Diving | Snorkelling | Snorkeling | Freediving
-- Sailing — Kayaking | Canoeing | Rowing | Paddleboarding | Stand up paddle
+- Scuba diving — Diving | Snorkelling | Snorkeling | Freediving | Dive
+- Sailing — Kayaking | Canoeing | Rowing | Paddleboarding | Stand up paddle | Sail
 - Martial arts — Karate | Taekwondo | Judo | Boxing | Kickboxing | Jiu-jitsu | BJJ | Kung fu
 - Calligraphy — Hand lettering | Lettering
 - Jewellery making — Jewelry making | Beading | Beadwork | Friendship bracelets | Bracelet making
 - Candle making — Soap making
-- Brewing — Home brewing
+- Brewing — Home brewing | Brew
 - Fossil hunting — Rock collecting | Rockhounding | Fossicking | Gem fossicking | Gold panning | Metal detecting | Beachcombing | Shell collecting
 - Astronomy — Stargazing
-- Fishkeeping — Aquariums | Keeping fish | Aquascaping
-- Pets — Keeping pets | Dog training | Dog walking
+- Fishkeeping — Aquariums | Keeping fish | Aquascaping | Keep fish
+- Pets — Keeping pets | Dog training | Dog walking | Keep pets
 - Thrifting — Op shopping | Antiquing | Garage sales | Vintage shopping
 - Cosplay — Costume making
-- Anime — Manga | Watching anime
+- Anime — Manga | Watching anime | Watch anime
 - Comic books — Comics | Collecting comics
-- Trading cards — Pokémon cards | Footy cards | Sports cards | Magic: The Gathering | Yu-Gi-Oh cards
-- Kite flying — Flying kites | Kites
-- Drones — Flying drones | Drone racing | Remote control cars | RC cars
+- Trading cards — Pokémon cards | Footy cards | Sports cards | Magic: The Gathering | Yu-Gi-Oh cards | Trade cards
+- Kite flying — Flying kites | Kites | Fly kites
+- Drones — Flying drones | Drone racing | Remote control cars | RC cars | Fly drones
 - Geocaching
 - Escape rooms
 - Quizzes — Trivia | Pub trivia | Quiz nights
 - Stand-up comedy — Improv | Acting | Theatre | Drama
 - Card making
-- Colouring in — Coloring | Colouring | Adult colouring
+- Colouring in — Coloring | Colouring | Adult colouring | Colour
 - Diamond painting — Paint by numbers
 - Rubik's cube — Speedcubing | Cubing
 - Yo-yo — Kendama | Fidget spinning
 - Tie-dye — Screen printing | Lino printing | Printmaking
-- Sleeping — Napping | Eating | Scrolling | Doomscrolling
+- Sleeping — Napping | Eating | Scrolling | Doomscrolling | Sleep
 
 ### Tier 3: known to fans (137)
 

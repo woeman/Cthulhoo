@@ -6,7 +6,7 @@ Rules: Anything commonly built mostly of concrete or cement, including famous bu
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (74 answers)
+## Accepted now (77 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -51,14 +51,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Power station — Cooling tower | Nuclear power station
 - Silo — Silos | Grain silo
 
-### Tier 3: known to fans (29)
+### Tier 3: known to fans (32)
 
 - Paving — Pavers | Paving stones | Stepping stones | Patio | Courtyard
 - Concrete mixer — Cement mixer | Wheelbarrow of concrete
 - Fence post — Fence posts | Letterbox post | Clothesline base
 - Mailbox — Letterbox | Post box
 - Light pole — Telegraph pole | Power pole | Stobie pole
-- Speed hump — Speed bump | Roundabout | Traffic island | Median strip
+- Speed hump — Speed bump
+- Roundabout
+- Traffic island
+- Median strip
 - Wheel stop — Car stop | Parking block
 - Tennis court — Basketball court | Netball court | Court | Cricket pitch
 - Water tower — Reservoir | Water tank tower

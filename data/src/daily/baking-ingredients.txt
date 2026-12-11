@@ -40,7 +40,7 @@ rules: Any ingredient commonly used in baking cakes, biscuits, breads, pastries 
 2 Mixed spice | All spice | Allspice | Pumpkin spice
 2 Cloves | Ground cloves
 2 Cardamom | Cardamon
-2 Sultanas | Sultana | Raisins | Raisin | Currants | Currant | Dried fruit | Mixed fruit
+2 Dried fruit | Sultanas | Sultana | Raisins | Raisin | Currants | Currant | Mixed fruit
 2 Dates | Date
 2 Glacé cherries | Glace cherries | Cherries | Maraschino cherries
 2 Dried apricots | Apricots
@@ -159,7 +159,10 @@ rules: Any ingredient commonly used in baking cakes, biscuits, breads, pastries 
 3 Pears | Pear
 3 Pineapple | Crushed pineapple
 3 Rhubarb
-3 Skim milk | Almond milk | Soy milk | Oat milk
+3 Skim milk
+3 Almond milk
+3 Soy milk
+3 Oat milk
 3 Mixed peel | Candied peel | Candied orange peel
 3 Lavender | Culinary lavender
 3 Ube | Ube extract | Ube halaya

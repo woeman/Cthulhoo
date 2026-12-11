@@ -6,16 +6,17 @@ Rules: Anything you might see or use in a living room, lounge room or family roo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (69 answers)
+## Accepted now (73 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (11)
 
 - Couch — Sofa | Couches | Sofas | Lounge | Lounge suite | Settee | Coach | Cowch
 - TV — Television | Telly | Smart TV | Flat screen | Tele | Televison
 - Remote — Remote control | TV remote | Clicker | Remotes
-- Armchair — Chair | Chairs | Recliner | Recliner chair | La-Z-Boy | Lazy Boy | Beanbag | Bean bags
+- Armchair — Chair | Chairs | Recliner | Recliner chair | La-Z-Boy | Lazy Boy | Bean bag
+- Bean bags
 - Coffee table — Table | Side table | Coffee tables | Cofee table | Lamp table
 - Cushions — Cushion | Pillows | Pillow | Throw pillow | Throw pillows | Cusion
 - Lamp — Lamps | Floor lamp | Table lamp | Reading lamp | Light | Lights | Ceiling light | Chandelier
@@ -69,9 +70,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Display cabinet — China cabinet | Glass cabinet | Curio cabinet
 - Vacuum — Vacuum cleaner | Robot vacuum | Roomba
 
-### Tier 3: known to fans (15)
+### Tier 3: known to fans (18)
 
-- Chaise longue — Chaise | Daybed | Futon | Sofa bed | Chesterfield | Love seat | Corner lounge | Modular
+- Chaise longue — Chaise | Day bed | Loveseat
+- Futon — Sofa bed
+- Chesterfield
+- Corner lounge — Modular
 - Hatstand — Coat rack | Umbrella stand
 - Globe — World globe | Atlas | Encyclopaedias | Encyclopedias
 - Bar cart — Drinks cabinet | Decanter

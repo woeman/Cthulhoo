@@ -6,7 +6,7 @@ Rules: Any word or phrase from the world of stage plays and musicals: parts of a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (232 answers)
+## Accepted now (241 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spotlight — Follow spot | Limelight
 - Break a leg — Brake a leg
 
-### Tier 2: common (60)
+### Tier 2: common (69)
 
 - Backstage — Wings | Offstage | In the wings
 - Interval — Intermission | Entr'acte
@@ -54,8 +54,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chorus — Ensemble | Chorus line
 - Lead — Leading role | Leading man | Leading lady | Star | Starring role | Principal
 - Cameo — Bit part | Walk-on | Extra | Supporting role
-- Tragedy — Comedy | Farce | Musical | Drama | Melodrama | Pantomime | Panto | Opera | Ballet
-- Stage fright — Nerves | Butterflies | Corpsing | Corpse
+- Tragedy
+- Comedy
+- Farce
+- Musical
+- Drama
+- Melodrama
+- Pantomime — Panto
+- Opera
+- Ballet
+- Stage fright — Nerves | Butterflies
+- Corpsing — Corpse
 - The Scottish Play — Macbeth curse | Saying Macbeth | Don't say Macbeth
 - Ghost light — Ghost lamp
 - Fourth wall — Breaking the fourth wall

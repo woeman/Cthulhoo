@@ -6,7 +6,7 @@ Rules: Any food, place, landmark, brand, artist, invention or tradition strongly
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (145 answers)
+## Accepted now (149 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -59,7 +59,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hand gestures — Talking with hands | Hand talking
 - Nutella
 
-### Tier 3: known to fans (96)
+### Tier 3: known to fans (100)
 
 - Sardinia
 - Capri
@@ -153,7 +153,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Radio — Marconi | Guglielmo Marconi
 - Battery — Alessandro Volta | Volta
 - Spanish Steps — Pantheon | Roman Forum
-- Ponte Vecchio — Rialto Bridge | Bridge of Sighs | St Mark's Square | Grand Canal
+- Ponte Vecchio
+- Rialto Bridge
+- Bridge of Sighs
+- St Mark's Square
+- Grand Canal
 - Olive groves — Cypress trees
 - Pizza oven — Wood-fired pizza
 - Super Mario — Mario | Luigi

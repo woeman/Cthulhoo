@@ -6,7 +6,7 @@ Rules: Anything you might see, ride, eat, win or do at a fair, carnival or agric
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (71 answers)
+## Accepted now (73 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hot dog — Hot dogs | Dagwood dog | Dagwood dogs | Pluto pup | Pluto pups | Corn dog | Corn dogs
 - Prizes — Prize | Giant teddy | Big teddy bear | Stuffed toy | Plush toy | Soft toy prize
 
-### Tier 2: common (46)
+### Tier 2: common (48)
 
 - Haunted house — Ghost train | Ghost house | Haunted castle | Spooky house
 - Hall of mirrors — Funny mirrors | Fun house | Crazy house | Mirror maze
@@ -36,7 +36,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Horses — Horse | Pony rides | Pony ride | Show jumping | Horse riding | Equestrian
 - Chickens — Chicken | Chooks | Poultry | Roosters | Ducks | Baby chicks | Chicks
 - Goats — Goat | Alpacas | Alpaca | Llamas | Camels | Camel rides
-- Rodeo — Bull riding | Woodchopping | Axemen | Tractor pull
+- Rodeo — Bull riding | Wood chopping
+- Axemen
+- Tractor pull
 - Ribbons — Blue ribbon | First prize | Rosettes | Rosette | Trophies | Trophy | Judging | Prize-winning
 - Giant pumpkin — Biggest pumpkin | Pumpkins | Giant vegetables | Produce displays | District displays | Show displays
 - Cakes — Cake | Scones | Jam | Baking competition | Cooking competition | Jam competition | Preserves

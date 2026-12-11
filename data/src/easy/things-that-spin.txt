@@ -22,7 +22,8 @@ rules: Anything that spins, twirls or turns round and round, by its everyday nam
 2 Record | Records | Vinyl | Record player | Turntable | CD | CDs | DVD | CD player
 2 Office chair | Swivel chair | Spinny chair | Computer chair | Desk chair
 2 Hamster wheel | Exercise wheel | Hamster
-2 Tornado | Tornadoes | Twister | Whirlwind | Willy-willy | Willy willy | Dust devil | Cyclone | Hurricane | Typhoon
+2 Tornado | Tornadoes | Twister | Whirlwind | Willy-willy | Willy willy | Dust devil
+2 Cyclone | Hurricane | Typhoon
 2 Whirlpool | Whirlpools | Vortex | Plughole | Water down the drain | Drain
 2 Yo-yo | Yoyo | Yo yo | Diabolo
 2 Hula hoop | Hula hoops | Hoola hoop | Hoop
@@ -36,7 +37,7 @@ rules: Anything that spins, twirls or turns round and round, by its everyday nam
 2 Salad spinner | Lettuce spinner
 2 Lazy Susan | Lazy susan | Turntable tray | Revolving tray
 2 Revolving door | Revolving doors | Turnstile | Turnstiles
-2 Teacups ride | Teacups | Spinning teacups | Rides | Ride | Gravitron | Rotor ride | Tilt-a-whirl | Waltzer
+2 Rides | Teacups ride | Teacups | Spinning teacups | Ride | Gravitron | Rotor ride | Tilt-a-whirl | Waltzer
 2 Roulette wheel | Prize wheel | Wheel of Fortune | Spinning wheel game | Board game spinner | Twister spinner
 2 Moon | The Moon | Sun | The Sun | Stars | Galaxy | Galaxies | Milky Way | Black hole
 2 Drill | Drills | Power drill | Drill bit | Electric drill | Screwdriver
@@ -64,8 +65,14 @@ rules: Anything that spins, twirls or turns round and round, by its everyday nam
 3 Whirling dervish | Dervishes | Sufi whirling
 3 Neutron star | Pulsar | Pulsars
 3 Electrons | Electron spin
-3 Bobbin | Spool | Fishing reel | Reel | Sewing machine
-3 Rifle bullet | Football spiral | Spiral pass | Frisbee | Boomerang | Discus
+3 Bobbin | Spool
+3 Fishing reel | Reel
+3 Sewing machine
+3 Rifle bullet
+3 Football spiral | Spiral pass
+3 Frisbee
+3 Boomerang
+3 Discus
 3 Water wheel | Waterwheel | Paddle wheel | Paddle steamer
 3 Centrifuge | Centrifuges | Spin dryer
 3 Prayer wheel | Prayer wheels

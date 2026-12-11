@@ -96,7 +96,11 @@ rules: Any term, quantity, force, particle, effect or idea used in physics. Not 
 3 Superconductor | Superconductivity
 3 Plasma
 3 States of matter | Solid | Liquid | Gas
-3 Evaporation | Condensation | Melting | Freezing | Boiling point | Melting point
+3 Evaporation
+3 Condensation
+3 Melting | Melting point
+3 Freezing
+3 Boiling point
 3 Conduction | Convection
 3 Thermodynamics | Laws of thermodynamics
 3 Entropy

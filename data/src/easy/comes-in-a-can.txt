@@ -15,11 +15,24 @@ rules: Any food, drink or other product commonly sold in a metal can or tin, inc
 1 Beer | Can of beer | Tinnie | Tinny | Cider
 1 Energy drink | Red Bull | Monster | V | Mother | Energy drinks
 2 Salmon | Tinned salmon | Canned salmon | Pink salmon | Red salmon
-2 Sardines | Sardine | Pilchards | Anchovies | Mackerel | Kippers
-2 Chickpeas | Kidney beans | Black beans | Lentils | Four bean mix | Butter beans | Cannellini beans | Borlotti beans | Refried beans
+2 Sardines | Sardine | Pilchards
+2 Anchovies
+2 Mackerel
+2 Kippers
+2 Chickpeas
+2 Kidney beans
+2 Black beans
+2 Lentils
+2 Four bean mix
+2 Butter beans
+2 Cannellini beans
+2 Borlotti beans
+2 Refried beans
 2 Coconut milk | Coconut cream
 2 Condensed milk | Sweetened condensed milk | Evaporated milk | Carnation milk
-2 Spam | Corned beef | Luncheon meat | Ham | Tinned ham | Camp pie
+2 Spam | Luncheon meat | Camp pie
+2 Corned beef
+2 Ham | Tinned ham
 2 Peas | Mushy peas | Green beans | Carrots | Peas and carrots | Mixed vegetables | Beetroot | Asparagus | Mushrooms | Potatoes | Artichokes | Spinach
 2 Pet food | Dog food | Cat food | Whiskas | Pal | Chum | Tinned dog food | Fancy Feast | My Dog | Dine
 2 Paint | Tin of paint | Spray paint | Paint tin
@@ -43,17 +56,24 @@ rules: Any food, drink or other product commonly sold in a metal can or tin, inc
 2 Juice | Pineapple juice | Tomato juice | V8 | Orange juice | Apple juice
 2 Olive oil | Oil | Tin of oil | Vegetable oil
 2 Chilli | Chili con carne | Chilli beans | Stew | Irish stew | Beef stew | Curry | Tinned curry
-2 Ravioli | Pasta | Macaroni | Tinned pasta
-2 Olives | Capers | Pickles | Gherkins
+2 Tinned pasta | Ravioli | Pasta | Macaroni
+2 Olives
+2 Capers
+2 Pickles | Gherkins
 2 Crab | Crab meat | Oysters | Smoked oysters | Mussels | Clams | Prawns | Shrimp
 2 Tennis balls | Can of tennis balls | Tennis ball
 2 Spray-on sunscreen | Sunscreen | Sun spray
 2 Polish | Shoe polish | Furniture polish | Mr Sheen | Pledge | Brasso | Silvo
-2 WD-40 | WD40 | Lubricant | Oil can | Spray lubricant
+2 Lubricant | WD-40 | WD40 | Oil can | Spray lubricant
 2 Petrol | Fuel | Jerry can | Kerosene | Gas canister | Butane | Camping gas
 2 Glue | Contact cement | Spray glue | Silly String | Silly string
 3 Pumpkin | Pumpkin puree | Tinned pumpkin
-3 Sauerkraut | Bamboo shoots | Water chestnuts | Bean sprouts | Lychees | Jackfruit
+3 Sauerkraut
+3 Bamboo shoots
+3 Water chestnuts
+3 Bean sprouts
+3 Lychees
+3 Jackfruit
 3 Cherries | Tinned cherries | Black cherries
 3 Pie filling | Apple pie filling | Cherry pie filling | Tinned apple
 3 Gravy | Gravy powder | Bisto
@@ -68,7 +88,8 @@ rules: Any food, drink or other product commonly sold in a metal can or tin, inc
 3 Tinned bread | Brown bread | Boston brown bread | B&M brown bread
 3 Paint thinners | Turps | Methylated spirits | Metho
 3 Popcorn tin | Popcorn | Christmas popcorn
-3 Fruitcake | Christmas cake | Plum pudding
+3 Fruitcake | Christmas cake
+3 Plum pudding
 3 Bandaids | Band-Aids | Band-aid tin | First aid tin
 3 Spray starch | Ironing spray | Starch
 3 Oven cleaner | Spray cleaner | Spray-and-wipe
@@ -76,7 +97,11 @@ rules: Any food, drink or other product commonly sold in a metal can or tin, inc
 3 Glitter spray | Hair colour spray | Coloured hairspray
 3 Play-Doh | Playdough | Play-doh
 3 Baking powder | Bicarb soda | Bicarbonate of soda | Cocoa | Cocoa powder | Custard powder
-3 Tamales | Enchilada sauce | Salsa | Jalapeños | Jalapenos | Chipotle
+3 Tamales | Jalapenos
+3 Enchilada sauce
+3 Salsa
+3 Jalapeños
+3 Chipotle
 3 Spaghettios | SpaghettiOs | Alphabet spaghetti
 3 Ambrosia | Ambrosia custard
 4 Pâté | Pate | Foie gras

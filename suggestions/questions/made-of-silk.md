@@ -6,7 +6,7 @@ Rules: Any clothing, fabric item or object that is commonly made from silk, past
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (62 answers)
+## Accepted now (75 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wedding dress — Wedding gown | Bridal gown | Veil | Wedding veil
 - Blouse — Blouses | Shirt | Shirts | Silk shirt | Top | Camisole | Cami
 
-### Tier 2: common (37)
+### Tier 2: common (39)
 
 - Kimono — Kimonos | Kimona
 - Sari — Saree | Saris | Sarees
@@ -31,7 +31,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lingerie — Underwear | Slip | Slips | Petticoat | Nightie | Nightgown | Negligee | Boxers | Bra
 - Stockings — Stocking | Tights | Socks | Hosiery
 - Sleep mask — Eye mask | Sleeping mask
-- Scrunchie — Scrunchies | Hair tie | Hair ribbon | Headband
+- Scrunchie — Scrunchies | Hair tie
+- Hair ribbon
+- Headband
 - Handkerchief — Hanky | Hankie | Pocket square | Pocket handkerchief
 - Ribbon — Ribbons
 - Gloves — Glove | Opera gloves | Glove liners
@@ -61,7 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kite — Kites
 - Tent — Tents | Canopy | Tent canopy
 
-### Tier 3: known to fans (16)
+### Tier 3: known to fans (27)
 
 - Obi — Kimono sash | Sash
 - Hijab — Turban
@@ -75,7 +77,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cocoon — Cocoons | Silk cocoon
 - Spider web — Cobweb | Web | Webs
 - Batik — Batik cloth | Ikat
-- Brocade — Damask | Satin | Taffeta | Chiffon | Crepe de chine | Organza | Charmeuse | Shantung | Tussah | Velvet | Georgette
+- Brocade
+- Damask
+- Satin
+- Taffeta
+- Chiffon
+- Crepe de chine
+- Organza
+- Charmeuse
+- Shantung
+- Tussah
+- Velvet
+- Georgette
 - Wedding favours — Favour bags | Pouch | Pouches | Jewellery pouch
 - Dressing screen — Folding screen | Screen
 - Bulletproof vest — Silk armour | Silk vest

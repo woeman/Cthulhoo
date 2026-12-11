@@ -25,7 +25,11 @@ rules: Any country, region, city, mountain or wild place well known for cold wea
 2 Ballarat | Ballaratt
 2 Hobart | Hobbart
 2 Falls Creek | Mount Buller | Mt Buller | Mount Hotham | Victorian Alps
-2 Oberon | Cooma | Orange | Blue Mountains | Katoomba | Lithgow
+2 Oberon
+2 Cooma
+2 Orange
+2 Blue Mountains | Katoomba
+2 Lithgow
 2 New Zealand | NZ | South Island | Queenstown
 2 Mount Cook | Aoraki | Southern Alps
 2 Chicago | Windy City | Chicargo
@@ -57,7 +61,9 @@ rules: Any country, region, city, mountain or wild place well known for cold wea
 2 Austria | Innsbruck | Austrian Alps
 2 Aspen | Colorado | Rocky Mountains | Rockies | Denver
 2 North Dakota | Fargo | Montana | Wyoming | Maine | Vermont
-2 Antarctic Ocean | Southern Ocean | Arctic Ocean | Bering Sea
+2 Antarctic Ocean | Southern Ocean
+2 Arctic Ocean
+2 Bering Sea
 2 Hudson Bay | Baffin Island | Labrador | Newfoundland
 2 Mount Washington | New Hampshire
 2 Kamchatka | Vladivostok | Murmansk | Saint Petersburg | St Petersburg

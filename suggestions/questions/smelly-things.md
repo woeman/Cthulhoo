@@ -6,7 +6,7 @@ Rules: Anything with a strong smell, good or bad, that people would call smelly,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (90 answers)
+## Accepted now (93 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toilet — Toilets | Loo | Dunny | Public toilet | Portaloo | Bathroom
 - Fish — Old fish | Dead fish | Rotten fish | Fishy | Fish market | Bait | Prawn heads | Prawn shells
 
-### Tier 2: common (35)
+### Tier 2: common (38)
 
 - Armpits — Armpit | Sweaty armpits | BO | Body odour | Body odor | Sweat | Sweaty | Pits
 - Bad breath — Morning breath | Dog breath | Garlic breath | Stinky breath | Halitosis
@@ -54,7 +54,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bleach — Disinfectant | Chlorine | Pool | Cleaning products | Ammonia
 - Gas — Gas leak | Gas stove | Natural gas
 - Hair — Greasy hair | Unwashed hair | Smelly hair
-- Brussels sprouts — Brussel sprouts | Cabbage | Broccoli | Cauliflower | Boiled cabbage
+- Brussels sprouts — Brussel sprouts
+- Cabbage — Boiled cabbage
+- Broccoli
+- Cauliflower
 - Vomit — Vomit smell | Spew | Puke | Sick
 - Bat cave — Bats | Fruit bats | Flying foxes
 - Fox — Foxes | Possum wee | Ferret | Ferrets | Tasmanian devil | Polecat | Wolverine | Stoat | Musk ox

@@ -6,7 +6,7 @@ Rules: Anything you would commonly see on or aboard a passenger or car ferry, in
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (59 answers)
+## Accepted now (60 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lifebuoy — Life ring | Lifesaver ring | Life preserver | Lifebouy
 - Engine — Engines | Motor
 
-### Tier 2: common (29)
+### Tier 2: common (30)
 
 - Deckhand — Crew | Sailor | Ferry crew
 - Cars — Vehicles | Car deck | Trucks
@@ -32,7 +32,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cafe — Kiosk | Snack bar | Canteen | Coffee
 - Toilet — Toilets | Bathroom | Heads
 - Bikes — Bicycles | Bike rack
-- Seagulls — Gulls | Birds | Pelicans | Seagull
+- Seagulls — Gulls | Birds | Seagull
+- Pelicans
 - Waves — Water | Spray | Sea spray | Sea
 - Wake
 - Views — View | Scenery | City skyline

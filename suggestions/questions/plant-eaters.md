@@ -6,7 +6,7 @@ Rules: Any animal that mainly eats grass, leaves, fruit, seeds, nectar or other 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (102 answers)
+## Accepted now (106 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -28,7 +28,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Guinea pig — Guinea pigs | Guinnea pig | Cavy
 - Tortoise — Tortoises | Tortise | Tortoyse | Giant tortoise
 
-### Tier 2: common (54)
+### Tier 2: common (55)
 
 - Wombat — Wombats | Wombatt
 - Rhinoceros — Rhino | Rhinos | Rinoceros | Rhinocerous | White rhino | Black rhino
@@ -41,7 +41,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Snail — Snails | Slug | Slugs | Snale
 - Bison — Buffalo | Buffaloes | American bison | Water buffalo | Cape buffalo
 - Antelope — Antelopes | Gazelle | Gazelles | Impala | Springbok | Wildebeest | Gnu | Oryx | Kudu | Antilope
-- Manatee — Manatees | Dugong | Dugongs | Sea cow | Sea cows
+- Sea cow — Manatee | Manatees | Sea cows
+- Dugong — Dugongs
 - Hamster — Hamsters | Hampster
 - Squirrel — Squirrels | Squirel | Chipmunk | Chipmunks
 - Mouse — Mice | Rat | Rats
@@ -85,7 +86,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pika — Pikas
 - Hyrax — Rock hyrax | Dassie
 
-### Tier 3: known to fans (32)
+### Tier 3: known to fans (35)
 
 - Muntjac — Barking deer
 - Gerenuk — Giraffe gazelle
@@ -115,7 +116,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Onager — Kiang | Wild ass
 - Pygmy hippo — Pygmy hippopotamus
 - Gaur — Banteng | Zebu
-- Markhor — Ibex | Chamois | Tahr
+- Markhor
+- Ibex
+- Chamois
+- Tahr
 - Mountain goat — Bighorn sheep | Mouflon | Argali
 - Proboscis monkey
 - Gelada — Gelada baboon

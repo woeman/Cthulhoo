@@ -6,7 +6,7 @@ Rules: Any real person, object, invention, fashion, event or craze that belongs 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (286 answers)
+## Accepted now (288 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Marilyn Monroe — Marilyn | Marylin Monroe | Marilyn Monro
 - Coronation of Elizabeth II — Coronation | Queen's coronation | 1953 coronation
 
-### Tier 2: common (189)
+### Tier 2: common (191)
 
 - Queen Elizabeth II — Elizabeth II | The Queen | Young Queen
 - 1956 Melbourne Olympics — Melbourne Olympics | Melbourne 1956 | Friendly Games
@@ -178,7 +178,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ford Thunderbird — Thunderbird
 - Volkswagen Beetle — VW Beetle | Beetle
 - Mini — Austin Mini | Morris Mini-Minor
-- Vespa — Lambretta | Scooter | Mods
+- Vespa — Scooter
+- Lambretta
+- Mods
 - Fiat 500
 - Citroën DS
 - Jet airliner — Comet | de Havilland Comet | Boeing 707

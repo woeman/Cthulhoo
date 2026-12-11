@@ -39,7 +39,8 @@ rules: Anything commonly found inside or on a passenger train: fittings, people,
 2 Cabin | Sleeper cabin | Sleeping berth | Berth | Bunks | Bunk beds | Couchette | Compartment
 2 Graffiti | Scratched windows | Tags | Vandalism
 2 Upstairs | Downstairs | Stairs | Double-decker | Upper deck | Lower deck | Vestibule
-2 CCTV | Security cameras | Cameras | Transit officers | Police | Security guards
+2 CCTV | Security cameras | Cameras
+2 Transit officers | Police | Security guards
 2 Fire extinguisher | Extinguisher | Emergency exit | Emergency door release | Evacuation instructions
 2 Dogs | Assistance dog | Guide dog | Service dog | Pets
 2 Floor | Carpet | Vinyl floor | Footrest | Footrests | Feet on seats

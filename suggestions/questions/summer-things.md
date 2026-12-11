@@ -6,7 +6,7 @@ Rules: Anything you wear, eat, use, see or do in summer, by its everyday name. A
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (81 answers)
+## Accepted now (99 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,15 +23,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sunglasses — Sunnies | Shades
 - Hat — Sunhat | Bucket hat | Cap | Wide-brimmed hat | Legionnaire hat
 
-### Tier 2: common (34)
+### Tier 2: common (52)
 
 - Swimmers — Swimsuit | Bathers | Togs | Cozzie | Cossie | Bikini | Boardies | Board shorts | Budgie smugglers | Speedos | Rashie | Rash vest | Swimming costume
-- Thongs — Flip-flops | Jandals | Sandals | Slides | Bare feet | Barefoot
+- Thongs — Flip-flops | Jandals
+- Sandals
+- Slides
+- Bare feet — Barefoot
 - Shorts — T-shirt | Singlet | Sundress | Summer dress | Tank top | Light clothes
 - Barbecue — BBQ | Barbie | Barbeque | Sausage sizzle | Snags | Sausages | Burgers | Prawns | Prawns on the barbie | Lamb chops
-- Christmas — Xmas | Christmas Day | Boxing Day | New Year's Eve | New Year | Fireworks | Australia Day
+- Christmas — Xmas | Christmas Day
+- Boxing Day
+- New Year's Eve — New Year
+- Fireworks
+- Australia Day
 - Cricket — Backyard cricket | Beach cricket | Test cricket | Boxing Day Test | Big Bash | BBL | Tennis | Australian Open
-- Watermelon — Mango | Mangoes | Cherries | Peaches | Nectarines | Apricots | Plums | Lychees | Pineapple | Strawberries | Summer fruit | Stone fruit
+- Summer fruit — Watermelon | Mango | Mangoes | Cherries | Peaches | Nectarines | Apricots | Plums | Lychees | Pineapple | Strawberries | Stone fruit
 - Salad — Salads | Pavlova | Pav | Trifle | Fruit salad | Cold drinks | Lemonade | Iced tea | Iced coffee | Slushie | Slurpee | Frozen Coke | Smoothie | Milkshake | Cordial
 - Fish and chips — Hot chips | Seafood
 - Surfing — Surf | Surfboard | Boogie board | Bodyboard | Body boarding | Waves | Bodysurfing
@@ -45,15 +52,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Boat — Boating | Kayak | Kayaking | Canoe | Jet ski | Sailing | Fishing | Snorkelling | Snorkeling | Snorkel | Diving | Paddleboarding | Paddle board | SUP | Waterskiing | Tubing | Wakeboarding
 - Sunburn — Sunburnt | Sunburned | Tan | Suntan | Tan lines | Freckles | Peeling skin | Heat stroke | Sweat | Sweating | Sweaty
 - Fan — Fans | Ceiling fan | Air conditioner | Air con | Evaporative cooler | Cold shower | Ice | Ice cubes
-- Mosquitoes — Mozzies | Mozzie | Mosquito bites | Flies | Fly | Blowflies | March flies | Bug spray | Aerogard | Insect repellent | Citronella | Mozzie coil | Fly screen | Fly swat
+- Mosquitoes — Mozzies | Mozzie | Mosquito bites
+- Flies — Fly | Blowflies | March flies | Fly screen | Fly swat
+- Insect repellent — Bug spray | Aerogard | Citronella | Mozzie coil
 - Cicadas — Cicada | Crickets | Christmas beetles | Bees | Wasps | Snakes | Snake | Blue tongue lizards | Lizards | Dragonflies
 - Thunderstorm — Storm | Storms | Summer storm | Afternoon storm | Hail | Rain | Humidity | Humid | Muggy | Sticky weather
 - Bushfire — Bushfires | Fire danger | Total fire ban | Smoke
 - Long days — Daylight saving | Late sunsets | Sunset | Sunsets | Twilight | Warm nights | Balmy nights
 - Lifeguard — Lifesaver | Lifesavers | Surf lifesaver | Flags | Red and yellow flags | Between the flags | Nippers | Surf club | Lifeguard tower
-- Seagulls — Seagull | Gulls | Pelicans | Dolphins | Jellyfish | Bluebottles | Bluebottle | Stingers
+- Seagulls — Seagull | Gulls
+- Pelicans
+- Dolphins
+- Jellyfish — Bluebottles | Bluebottle | Stingers
 - Outdoor cinema — Movies under the stars | Moonlight cinema | Drive-in | Drive in movie | Festival | Music festival | Concerts | Carols by Candlelight | Carols
-- Frisbee — Beach ball | Kite | Kites | Volleyball | Beach volleyball | Totem tennis | Swingball | Bocce | Quoits
+- Frisbee
+- Beach ball
+- Kite — Kites
+- Volleyball — Beach volleyball
+- Totem tennis — Swingball
+- Bocce
+- Quoits
 - Picnic rug — Picnic blanket | Picnic basket | Sandwiches | Lunch outside | Eating outside | Al fresco
 - Flowers — Sunflowers | Sunflower | Frangipani | Jacaranda | Jacarandas | Christmas bush | Poinciana | Hibiscus | Bougainvillea | Agapanthus | Hydrangeas
 - Summer camp — Holiday program | Vacation care | Swimming lessons | Swim lessons | Learn to swim | Vacswim

@@ -239,9 +239,14 @@
    "answer": "Uluru",
    "aliases": [
     "Ayers Rock",
-    "Red Centre",
-    "Outback dirt",
-    "Red dirt"
+    "Red Centre"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Red dirt",
+   "aliases": [
+    "Outback dirt"
    ],
    "tier": 2
   },
@@ -530,8 +535,11 @@
   },
   {
    "answer": "Chinese lantern",
+   "tier": 2
+  },
+  {
+   "answer": "Red envelope",
    "aliases": [
-    "Red envelope",
     "Lucky envelope",
     "Ang pow",
     "Hongbao"

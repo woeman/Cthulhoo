@@ -6,7 +6,7 @@ Rules: Anything you might see, hear or find at a harbour, port, marina or wharf,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (117 answers)
+## Accepted now (120 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water — Sea | Ocean | Waves
 - Lighthouse — Lighthouses
 
-### Tier 2: common (66)
+### Tier 2: common (69)
 
 - Pelicans — Pelican | Pelecans
 - Fish — Fishes | Fishing
@@ -34,7 +34,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cranes — Crane | Container cranes | Gantry cranes
 - Shipping containers — Containers | Container
 - Marina — Marinas | Boat ramp | Boat ramps
-- Speedboat — Speedboats | Motorboat | Jet ski | Jet skis
+- Speedboat — Speedboats | Motorboat
+- Jet ski — Jet skis
 - Kayaks — Kayak | Canoes | Canoe | Paddleboards | Paddle board
 - Rowing boats — Row boat | Dinghy | Dinghies | Tinnie | Tinny
 - Sailors — Sailor | Captain | Skipper | Crew
@@ -87,7 +88,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ferris wheel — Carousel
 - Statue — Statues | Monument
 - Island — Islands
-- Hydrofoil — Catamaran | Catamarans | Hovercraft
+- Hydrofoil
+- Catamaran — Catamarans
+- Hovercraft
 - Seaplane — Helicopter
 - Opera House — Sydney Opera House
 

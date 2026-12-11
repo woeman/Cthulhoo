@@ -6,7 +6,7 @@ Rules: Any job that grows, catches, makes, cooks, sells, serves, delivers or stu
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (144 answers)
+## Accepted now (145 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fast food worker — McDonald's worker | Maccas worker | Burger flipper | Crew member | Fast food crew
 - Food delivery driver — Delivery driver | Uber Eats driver | Pizza delivery driver | Pizza delivery | DoorDash driver | Deliveroo rider | Menulog driver
 
-### Tier 2: common (64)
+### Tier 2: common (65)
 
 - Kitchen hand — Dishwasher | Dish hand | Dishie | Dish pig | Scullery maid
 - Bartender — Barman | Barmaid | Bar staff | Barkeep | Mixologist | Cocktail maker
@@ -58,7 +58,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Orchardist — Fruit grower | Apple grower | Fruit picker
 - Market gardener — Vegetable grower | Veggie grower
 - Rice farmer — Rice grower
-- Grazier — Cattle station owner | Rancher | Stockman | Jackaroo | Jillaroo
+- Grazier — Cattle station owner | Rancher
+- Stockman — Jackaroo | Jillaroo
 - Dairy worker — Milker | Dairy hand | Milkmaid
 - Poultry farmer — Chicken farmer | Egg farmer
 - Pig farmer — Pig breeder

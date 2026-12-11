@@ -53,7 +53,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rolos — Rolo
 - Polo mints — Polos | Mentos | Life Savers | Tic Tacs
 - Go-Gurt — Yoghurt tubes | Yogurt tubes | Frubes | Squeezie yoghurt
-- Zooper Dooper — Zooper Doopers | Icy poles | Ice poles | Freezer pops | Ice blocks | Otter Pops | Calippo
+- Icy poles — Zooper Dooper | Zooper Doopers | Ice poles | Freezer pops | Ice blocks | Otter Pops | Calippo
 - Cookie dough — Pillsbury dough | Biscuit dough | Pastry dough | Crescent rolls
 - Anchovy paste — Fish paste | Shrimp paste
 - Pesto — Pesto tube

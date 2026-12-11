@@ -34,8 +34,8 @@ rules: Any real animal with no legs at all, such as snakes, fish, worms, slugs a
 2 Sponge | Sea sponge | Sponges
 2 Oyster | Oysters | Mussel | Mussels | Clam | Clams | Scallop | Scallops | Pipi | Cockle
 2~ Seal | Seals | Sea lion | Sea lions | Fur seal | Leopard seal | Elephant seal | Walrus :: Seal flippers are really little legs in disguise, but they flop along so we'll let it slide.
-2 Dugong | Dugongs | Manatee | Manatees | Sea cow
-2 Stingray | Sting ray | Ray | Manta ray | Manta | Eagle ray
+2 Sea cow | Dugong | Dugongs | Manatee | Manatees
+2 Ray | Stingray | Sting ray | Manta ray | Manta | Eagle ray
 2 Seahorse | Sea horse | Seahorses | Sea dragon | Leafy sea dragon | Weedy sea dragon
 2 Salmon | Tuna | Cod | Trout | Barramundi | Carp | Clownfish | Nemo | Pufferfish | Swordfish | Catfish | Snapper | Flathead
 2 Lamprey | Lampreys | Hagfish | Hag fish
@@ -44,7 +44,17 @@ rules: Any real animal with no legs at all, such as snakes, fish, worms, slugs a
 2 Maggot | Maggots | Grub | Grubs
 2 Comb jelly | Ctenophore | Sea gooseberry
 2 Blind snake | Worm snake | Thread snake
-2 Krait | Mamba | Black mamba | Green mamba | Viper | Adder | Asp | Copperhead | Cottonmouth | Garter snake | Grass snake | Corn snake | Milk snake
+2 Krait
+2 Mamba | Black mamba | Green mamba
+2 Viper
+2 Adder
+2 Asp
+2 Copperhead
+2 Cottonmouth
+2 Garter snake
+2 Grass snake
+2 Corn snake
+2 Milk snake
 3 Lancelet | Amphioxus
 3 Sea squirt | Tunicate | Cunjevoi
 3 Salp | Salps

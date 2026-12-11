@@ -42,7 +42,10 @@ rules: Any object, building part or everyday item that is commonly made from bam
 2 Bird cage | Birdcage | Cage | Cricket cage
 2 Boat | Boats | Canoe | Sail battens
 2 Bamboo shoots | Shoots | Bamboo shoot
-2 Sunglasses | Glasses frames | Sunnies | Watch | Phone case | Phone cover | Headphones
+2 Sunglasses | Glasses frames | Sunnies
+2 Watch
+2 Phone case | Phone cover
+2 Headphones
 2 Hair brush | Hairbrush | Comb | Brush | Paintbrush | Paint brush | Calligraphy brush
 2 Lamp | Lampshade | Lantern | Lanterns | Light shade
 2 Wok brush | Whisk | Tea whisk | Matcha whisk | Chasen
@@ -55,10 +58,15 @@ rules: Any object, building part or everyday item that is commonly made from bam
 3 Charcoal | Bamboo charcoal
 3 Tray | Trays | Serving tray | Lazy Susan
 3 Clothes peg | Pegs | Clothes pegs | Hangers | Coat hangers | Clothes hanger
-3 Skateboard | Snowboard | Surfboard | Skis
+3 Skateboard
+3 Snowboard
+3 Surfboard
+3 Skis
 3 Didgeridoo | Didjeridu | Didge
 3 Xylophone | Angklung | Marimba
-3 Hammock | Rocking chair | Lounge | Daybed | Sofa
+3 Hammock
+3 Rocking chair
+3 Lounge | Sofa | Daybed
 3 Picture frame | Photo frame | Frame | Frames
 3 Tiki torch | Tiki torches | Garden torch
 3 Tool handles | Handle | Handles

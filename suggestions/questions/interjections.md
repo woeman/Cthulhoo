@@ -6,7 +6,7 @@ Rules: Any English word or short cry used on its own to show surprise, pain, joy
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (112 answers)
+## Accepted now (115 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -81,7 +81,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ho hum
 - Zzz — Zzzz
 
-### Tier 3: known to fans (46)
+### Tier 3: known to fans (49)
 
 - Egad — Egads | Begad | By Jove | Good heavens | Heavens | Heavens above | Heavens to Betsy
 - Lawks — Lordy | Lawdy
@@ -105,7 +105,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sacré bleu — Zut | Zut alors
 - Wunderbar
 - Ole
-- Kia ora — Ka pai | Chur | Sweet as
+- Kia ora
+- Ka pai
+- Chur
+- Sweet as
 - Aloha — Mahalo
 - Hasta la vista — Hasta luego
 - Gee willikers — Jeepers willikers | Gee willickers | Willikers

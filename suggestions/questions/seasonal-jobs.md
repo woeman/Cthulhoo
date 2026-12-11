@@ -6,13 +6,14 @@ Rules: Any job or paid role that is mostly seasonal, holiday-based or done at on
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (74 answers)
+## Accepted now (75 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (8)
+### Tier 1: what most people say (9)
 
-- Santa — Santa Claus | Shopping centre Santa | Father Christmas | Mall Santa | Santa Clause | Santa's helper | Elf | Christmas elf
+- Santa — Santa Claus | Shopping centre Santa | Father Christmas | Mall Santa | Santa Clause | Santas helper
+- Elf — Christmas elf
 - Fruit picker — Fruit picking | Grape picker | Apple picker | Strawberry picker | Picker | Cherry picker | Mango picker
 - Lifeguard — Lifesaver | Beach lifeguard | Pool lifeguard
 - Ski instructor — Snowboard instructor | Ski teacher | Ski patrol | Ski patroller

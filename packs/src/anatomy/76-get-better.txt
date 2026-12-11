@@ -14,8 +14,10 @@ section: Medicine
 2 Vitamin C | Oranges | Orange juice | Vitamins | Zinc | Multivitamin
 2 Cough syrup | Cough medicine | Cough lollies | Throat lozenges | Lozenges | Strepsils
 2 Tissues | Blow your nose | Nasal spray | Saline spray
-2 Steam | Hot shower | Steam inhalation | Vicks | Vapour rub | Vicks VapoRub | Shower | Have a shower | Take a shower
-2 Antibiotics | Prescription | Pharmacy | Chemist | Pharmacist
+2 Steam | Hot shower | Steam inhalation | Vicks | Vapour rub | Vicks VapoRub | Shower | Have a shower | Take a shower | Steaming
+2 Antibiotics
+2 Prescription
+2 Pharmacy | Chemist | Pharmacist
 2 Gargle salt water | Salt water gargle | Gargling | Mouthwash
 2 Hot drinks | Tea | Herbal tea | Ginger tea | Peppermint tea | Hot water | Hot tea
 2 Watch TV | Movies | Netflix | Cartoons | Read books
@@ -23,9 +25,12 @@ section: Medicine
 2 Blankets | Keep warm | Doona | Warm clothes
 2 Ginger | Garlic | Turmeric | Echinacea
 2 Eat healthy | Fruit | Vegetables | Toast | Plain food | Dry toast | Crackers
-2 Electrolytes | Hydralyte | Sports drinks | Gastrolyte | Ice blocks | Icy poles
+2 Electrolytes | Hydralyte | Gastrolyte
+2 Sports drinks
+2 Ice blocks | Icy poles
 2 Wash your hands | Hand sanitiser
-2 Humidifier | Open a window | Fresh air
+2 Humidifier
+2 Fresh air | Open a window
 2 Hospital | Emergency department | ER
 2 Lemonade | Flat lemonade | Ginger ale | Flat Coke
 2 Cuddles | Being looked after | Mum | Pets

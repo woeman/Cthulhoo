@@ -535,8 +535,13 @@
   {
    "answer": "Methylated spirits",
    "aliases": [
-    "Metho",
-    "Isopropyl alcohol",
+    "Metho"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Isopropyl alcohol",
+   "aliases": [
     "Rubbing alcohol",
     "Alcohol wipes"
    ],

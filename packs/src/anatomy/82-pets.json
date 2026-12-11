@@ -741,12 +741,15 @@
    "tier": 4
   },
   {
-   "answer": "Yabby",
+   "answer": "Crayfish",
    "aliases": [
-    "Yabbies",
-    "Crayfish",
-    "Marron"
+    "Yabby",
+    "Yabbies"
    ],
+   "tier": 4
+  },
+  {
+   "answer": "Marron",
    "tier": 4
   },
   {
@@ -831,19 +834,33 @@
   },
   {
    "answer": "Wallaby",
+   "tier": 5
+  },
+  {
+   "answer": "Kangaroo",
    "aliases": [
-    "Kangaroo",
-    "Joey",
-    "Possum",
-    "Quoll",
-    "Dingo",
+    "Joey"
+   ],
+   "tier": 5
+  },
+  {
+   "answer": "Possum",
+   "tier": 5
+  },
+  {
+   "answer": "Quoll",
+   "tier": 5
+  },
+  {
+   "answer": "Dingo",
+   "tier": 5,
+   "aliases": [
     "Australian Dingo",
     "Warrigal",
     "Dingo dog",
     "Australian Dingo dog",
     "Warrigal dog"
-   ],
-   "tier": 5
+   ]
   },
   {
    "answer": "Owl",

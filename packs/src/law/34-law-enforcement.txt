@@ -31,7 +31,11 @@ section: Courts
 2 Europol
 2 Scotland Yard | Metropolitan Police | Met Police | The Met
 2 CIA
-2 DEA | ATF | US Marshals | Secret Service | ICE
+2 DEA
+2 ATF
+2 US Marshals
+2 Secret Service
+2 ICE
 2 NYPD | LAPD
 2 RCMP | Mounties | Royal Canadian Mounted Police
 2 Garda | Gardaí | Garda Síochána
@@ -52,7 +56,12 @@ section: Courts
 2 Crime Stoppers
 2 Prison guards | Corrective services | Corrections officers
 2 Bow Street Runners :: The Bow Street Runners, set up in London around 1749, are often called Britain's first professional police force.
-2 KGB | FSB | Stasi | MI5 | MI6 | Mossad
+2 KGB
+2 FSB
+2 Stasi
+2 MI5
+2 MI6
+2 Mossad
 2 Texas Rangers
 3 Native Police | Native Mounted Police :: Queensland's Native Mounted Police, set up in 1848, were used in violent frontier killings of Aboriginal people.
 3 Rum Corps | New South Wales Corps

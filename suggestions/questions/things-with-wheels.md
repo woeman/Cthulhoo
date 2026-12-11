@@ -6,7 +6,7 @@ Rules: Anything that has wheels or rolls along on them, by its everyday name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (60 answers)
+## Accepted now (67 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pram — Stroller | Pusher | Baby pram | Buggy | Pushchair | Baby stroller
 - Shopping trolley — Trolley | Shopping cart | Cart | Trolly | Trolleys
 
-### Tier 2: common (34)
+### Tier 2: common (41)
 
 - Wheelbarrow — Barrow | Wheelbarrel | Wheely barrow
 - Tricycle — Trike | Three-wheeler | Balance bike | Training wheels | Tricycel
@@ -37,10 +37,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ambulance — Fire truck | Fire engine | Police car | Cop car
 - Plane — Aeroplane | Airplane | Jet | Planes
 - Office chair — Desk chair | Computer chair | Swivel chair | Spinny chair
-- Go-kart — Billy cart | Soapbox car | Kart
+- Go-kart — Billycart | Kart
+- Soapbox car
 - Toy car — Toy cars | Matchbox car | Hot Wheels | Remote control car | RC car | Toy truck
 - Caravan — Caravans | Trailer | Trailers | Box trailer | Horse float | Camper trailer
-- Digger — Excavator | Bulldozer | Dump truck | Tip truck | Crane | Cement mixer | Concrete mixer | Steamroller | Forklift
+- Digger — Excavator
+- Bulldozer
+- Dump truck — Tip truck
+- Crane
+- Cement mixer — Concrete mixer
+- Steamroller
+- Forklift
 - Golf cart — Golf buggy | Buggy cart | Dune buggy | Quad bike | Quad | ATV
 - Unicycle — Unicycles | Unicycel
 - Hand truck — Sack truck | Trolley jack | Dolly | Furniture dolly

@@ -45,7 +45,7 @@ section: Australia
 3 Pearls
 3 Rice
 3 Oats
-3 Chickpeas | Lentils | Pulses | Lupins | Faba beans
+3 Pulses | Chickpeas | Lentils | Lupins | Faba beans
 3 Sorghum
 3 Almonds
 3 Macadamias | Macadamia nuts
@@ -84,7 +84,12 @@ section: Australia
 3 Scrap metal | Waste | Recycling
 6 Banknotes | Polymer banknotes | Coins | Plastic money | Plastic banknotes :: Australia invented the polymer banknote in 1988 and has since printed plastic money for dozens of other countries.
 3 Sand | Silica sand | Gypsum | Phosphate
-3 Tungsten | Antimony | Vanadium | Graphite | Magnesite | Tantalum
+3 Tungsten
+3 Antimony
+3 Vanadium
+3 Graphite
+3 Magnesite
+3 Tantalum
 3 Platinum | Palladium
 3 Sapphires | Gemstones
 3 Crocodile skins | Crocodile leather | Crocodile meat

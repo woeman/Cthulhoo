@@ -6,16 +6,22 @@ rules: Anything that goes with the verb "charge": things you put power into, ask
 ---
 1 A phone | Phone | Mobile | Mobile phone | Smartphone | iPhone | Cell phone | Fone
 1 A battery | Battery | Batteries | Car battery | Power bank | Powerbank | Battery pack | Batery
-1 A laptop | Laptop | Computer | Notebook | Tablet | iPad | Laptops | Lap top
+1 A laptop | Laptop | Computer | Notebook | Laptops | Lap top
+1 Tablet | iPad
 1 An electric car | Electric car | EV | Tesla | Car | Electric vehicle | E-bike | Electric bike | Scooter | E-scooter
 1 A fee | Fee | Fees | Price | Money | Rent | Interest | A fortune | Too much
 1 A customer | Customer | Customers | Client | Clients | Shopper
 1 A credit card | Credit card | Card | Account | Your card | Tab | Bill
 1 A criminal | Criminal | Suspect | Thief | Accused | Defendant
-1 Headphones | Earbuds | AirPods | Earphones | Smartwatch | Watch | Fitbit | Speaker | Bluetooth speaker
+1 Headphones | Earbuds | AirPods | Earphones
+1 Smartwatch | Watch | Fitbit
+1 Speaker | Bluetooth speaker
 1 The enemy | Enemy | Army | Troops | At the enemy | Forward | Attack
-2 A toothbrush | Electric toothbrush | Shaver | Electric razor | Razor | Trimmer
-2 A camera | Camera | GoPro | Drone | Torch | Flashlight | Headlamp
+2 A toothbrush | Electric toothbrush
+2 Shaver | Electric razor | Razor | Trimmer
+2 A camera | Camera | GoPro
+2 Drone
+2 Torch | Flashlight | Headlamp
 2 A gaming controller | Controller | Game controller | Nintendo Switch | Switch | PlayStation controller | Console
 2 Postage | Delivery | Shipping | Delivery fee | Surcharge | Booking fee | Service charge | Admin fee
 2 Tax | GST | Taxes | VAT | Levy | Duty
@@ -23,11 +29,15 @@ rules: Anything that goes with the verb "charge": things you put power into, ask
 2 A capacitor | Capacitor | Particle | Particles | Ion | Ions | Balloon | Static
 2 Admission | Entry | Entry fee | Cover charge | Ticket | Tickets | Door charge
 2 Electric bus | Electric truck | Electric ferry | Electric train | Electric plane
-2 A vacuum | Vacuum | Stick vacuum | Robot vacuum | Cordless vacuum | Cordless drill | Drill | Power tools | Leaf blower | Whipper snipper
-2 A hearing aid | Hearing aid | Hearing aids | Pacemaker | Wheelchair | Mobility scooter
+2 A vacuum | Vacuum | Stick vacuum | Robot vacuum | Cordless vacuum
+2 Power tools | Cordless drill | Drill | Leaf blower | Whipper snipper
+2 A hearing aid | Hearing aid | Hearing aids
+2 Pacemaker
+2 Wheelchair | Mobility scooter
 2 A tenant | Tenant | Tenants | Renter | Lodger | Guest | Guests
 2 A player | Player | Defender | Goalkeeper | Opposition | Tackle | Charge down a kick | Kick
-2 A jury | Jury | Someone with a task | Task | Responsibility
+2 A jury | Jury
+2 Someone with a task | Task | Responsibility
 2 Parking | Parking fee | Tolls | Toll | Fare | Fares
 2 Hourly rate | Rate | Rates | By the hour | Per hour | Commission | Wages
 2 Penalty | Fine | Fines | Late fee | Overdue fine | Interest charges
@@ -37,7 +47,8 @@ rules: Anything that goes with the verb "charge": things you put power into, ask
 2 Down the field | Up the hill | Into battle | Into the room | Ahead
 3 A cheque | Cheque | Overdraft | Loan | Mortgage | Debt
 3 An e-reader | E-reader | Kindle | Kobo | Ereader
-3 A pacemaker battery | Defibrillator | Defib | Paddles
+3 A pacemaker battery
+3 Defibrillator | Defib | Paddles
 3 Ultimate | Super | Special move | Power-up | Charge attack | Charge shot
 3 Cavalry | Knights | Horsemen
 3 Electric fence | Electric fence energiser | Taser

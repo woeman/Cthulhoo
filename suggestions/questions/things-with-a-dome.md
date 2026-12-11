@@ -43,7 +43,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Australian War Memorial — War Memorial | Hall of Memory
 - Eden Project — Biomes | Geodesic dome | Geodesic domes | Buckminster Fuller dome | Biosphere | Montreal Biosphere
 - Gardens by the Bay — Flower Dome | Cloud Forest
-- Superdome — Louisiana Superdome | Astrodome | Tokyo Dome | Stadium | Stadiums | Indoor stadium
+- Stadium — Superdome | Louisiana Superdome | Astrodome | Tokyo Dome | Stadiums | Indoor stadium
 - Library of Congress — British Museum Reading Room | British Museum | Radcliffe Camera
 - State capitol — Capitol buildings | Texas Capitol | Massachusetts State House
 - Jefferson Memorial — Monticello

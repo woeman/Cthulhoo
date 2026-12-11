@@ -32,7 +32,8 @@ rules: Any building, vehicle or shelter with a roof or top covering, plus things
 2 Factory | Factories | Warehouse | Warehouses
 2 Kennel | Dog kennel | Kennels | Doghouse | Dog house
 2 Chicken coop | Chook pen | Chook shed | Hen house | Henhouse
-2 Birdhouse | Bird house | Nesting box | Aviary
+2 Birdhouse | Bird house | Nesting box
+2 Aviary
 2 Hutch | Rabbit hutch | Guinea pig hutch
 2 Caravan | Caravans | Campervan | Motorhome | Camper van | RV
 2 Truck | Trucks | Ute | Van | Vans | Lorry
@@ -55,7 +56,8 @@ rules: Any building, vehicle or shelter with a roof or top covering, plus things
 2 Bunk bed | Four-poster bed | Canopy bed
 2 Pram | Stroller | Baby pram
 2 Golf cart | Golf buggy
-2 Tuk-tuk | Rickshaw | Carriage | Horse and carriage | Stagecoach
+2 Tuk-tuk | Rickshaw
+2 Horse and carriage | Carriage | Stagecoach
 2 Dollhouse | Dolls house | Doll's house
 2 Market stall | Stall | Food truck | Ice cream van
 2 Toilet block | Public toilet | Dunny | Outhouse | Long drop

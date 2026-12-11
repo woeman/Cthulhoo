@@ -11,7 +11,9 @@ rules: Any device, machine, vehicle or system that uses a built-in sensor to det
 1 Automatic tap | Sensor tap | Touchless tap | Automatic taps
 1 Hand dryer | Hand dryers | Automatic hand dryer | Dyson Airblade
 1 Car | Cars | Reversing sensors | Parking sensors | Car alarm
-1 Thermostat | Air conditioner | Aircon | Heater
+1 Thermostat
+1 Air conditioner | Aircon
+1 Heater
 1 Smartwatch | Apple Watch | Fitness tracker | Fitbit | Heart rate monitor
 1 Burglar alarm | Alarm system | Security system | Home alarm | Motion detector
 2+ Soap dispenser / Automatic soap dispenser | Automatic toilet flush / Sensor toilet / Automatic flush | Paper towel dispenser | Hand sanitiser dispenser

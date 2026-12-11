@@ -6,7 +6,7 @@ Rules: Any animal, plant, food, object or pattern that usually has spots or dots
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (82 answers)
+## Accepted now (93 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,21 +23,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Measles — Chickenpox | Spots | Pimples | Pimple | Acne | Zits | Freckles
 - Toadstool — Mushroom | Fly agaric | Red mushroom with white spots
 
-### Tier 2: common (64)
+### Tier 2: common (71)
 
 - Jaguar — Jaguars
 - Hyena — Hyenas | Spotted hyena
-- Ocelot — Serval | Lynx | Bobcat | Wild cat
+- Wild cat — Ocelot | Serval | Lynx | Bobcat
 - Deer — Fawn | Baby deer | Bambi | Chital | Spotted deer
 - Cow — Cows | Dairy cow | Friesian | Holstein
 - Horse — Appaloosa | Pony | Spotted horse | Pinto | Dalmatian horse
 - Pig — Pigs | Spotted pig
 - Dog — Dogs | Puppy | Spot the dog
 - Frog — Frogs | Poison dart frog | Leopard frog | Toad
-- Gecko — Leopard gecko | Lizard | Salamander | Fire salamander | Newt
+- Gecko — Leopard gecko | Lizard
+- Salamander — Fire salamander
+- Newt
 - Snake — Python | Carpet python | Spotted python
 - Fish — Fishes | Pufferfish | Boxfish | Trout | Spotted trout | Koi
-- Stingray — Ray | Spotted eagle ray | Manta ray
+- Ray — Stingray | Spotted eagle ray | Manta ray
 - Whale shark — Leopard shark | Shark | Spotted shark
 - Octopus — Blue-ringed octopus
 - Seal — Leopard seal | Harbour seal
@@ -55,7 +57,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bread — Raisin toast | Fruit bread | Fruit loaf
 - Cheese — Blue cheese | Swiss cheese
 - Muffin — Blueberry muffin
-- Smarties — M&Ms | Freckles lollies | Jaffas | Lollies
+- Smarties — Lollies
+- M&Ms
+- Freckles lollies
+- Jaffas
 - Ice cream — Cookies and cream | Choc chip ice cream
 - Egg — Eggs | Quail egg | Speckled egg | Bird egg
 - Bean — Pinto beans | Beans
@@ -88,15 +93,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clown — Clown costume | Clown suit
 - Leopard print — Animal print | Cheetah print
 - Sponge — Sponges | Kitchen sponge
-- Crumpet — Crumpets | Pikelet | Pancake
+- Crumpet — Crumpets
+- Pikelet
+- Pancake
 
-### Tier 3: known to fans (7)
+### Tier 3: known to fans (11)
 
 - Cowrie — Cowrie shell | Leopard cowrie
 - Morel — Morels
 - Snowy owl — Barn owl
 - Tapir calf — Baby tapir | Wild boar piglet | Boar piglet | Piglet
-- Genet — Civet | Spotted genet | Fishing cat | Margay | Leopard cat
+- Genet — Spotted genet
+- Civet
+- Fishing cat
+- Margay
+- Leopard cat
 - Fritillary — Snake's head fritillary
 - Freckled duck — Spotted pardalote | Pardalote | Diamond firetail | Spotted dove
 

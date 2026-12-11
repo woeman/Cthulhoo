@@ -6,7 +6,7 @@ Rules: Any animal kept in zoos, wildlife parks or aquariums somewhere, by its ev
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (2457 answers)
+## Accepted now (2465 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -53,7 +53,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Echidna — Echidnas
 - Gibbon — Gibbons
 
-### Tier 3: known to fans (40)
+### Tier 3: known to fans (48)
 
 - Dingo — Dingoes | Dingos
 - Lizard — Komodo dragon | Iguana | Goanna | Monitor lizard | Frilled lizard | Bearded dragon
@@ -62,7 +62,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Okapi
 - Tapir — Tapirs
 - Sloth — Sloths
-- Anteater — Giant anteater | Armadillo | Aardvark
+- Anteater — Giant anteater
+- Armadillo
+- Aardvark
 - Llama — Llamas
 - Warthog — Warthogs
 - Fennec fox — Fox | Arctic fox
@@ -74,9 +76,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tarantula — Spider
 - Capybara — Capybaras
 - Quokka — Quokkas | Kwokka | Setonix | Setonix brachyurus | Quoker | Quokker | Quaka
-- Numbat — Bilby | Quoll | Banded Anteater | Walpurti | Myrmecobius | Myrmecobius fasciatus | Rabbit-eared Bandicoot | Greater Bilby | Bilbie | Dalgyte | Easter bilby | Macrotis | Macrotis lagotis | Native Cat | Dasyure | Dasyurus | Kwoll
+- Numbat — Banded Anteater | Walpurti | Myrmecobius | Myrmecobius fasciatus
+- Bilby — Rabbit-eared Bandicoot | Greater Bilby | Bilbie | Dalgyte | Easter bilby | Macrotis | Macrotis lagotis
+- Quoll — Native Cat | Dasyure | Dasyurus | Kwoll
 - Mongoose — Mongooses
-- Ocelot — Serval | Lynx | Caracal | Puma | Cougar | Mountain Lion | Catamount | Puma concolor | Pooma | Links | Leopardus pardalis | Caracal caracal | Desert lynx | Persian lynx | African lynx | Leptailurus serval
+- Ocelot — Leopardus pardalis
+- Serval — Leptailurus serval
+- Lynx — Links
+- Caracal — Caracal caracal | Desert lynx | Persian lynx | African lynx
+- Puma — Cougar | Mountain Lion | Catamount | Puma concolor | Pooma
 - Hyrax — Rock hyrax
 - Yak
 - Shark — Sharks | Stingray | Ray

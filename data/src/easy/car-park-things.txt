@@ -50,7 +50,8 @@ rules: Anything you would find in or around a car park, from the parking spaces 
 3 Lost car | Lost ticket | Lost ticket fee
 3 Pram | Prams | Stroller | Baby capsule
 3 Charity bin | Clothing bin | Donation bin | Clothes bin | Charity clothing bin
-3 Trailer | Trailers | Caravan | Camper
+3 Trailer | Trailers
+3 Caravan | Camper
 3 Dog in car | Dog | Dogs
 3 Coin | Coins | Change | Cash
 3 Pigeons | Pigeon | Seagulls | Seagull | Ibis | Bin chicken

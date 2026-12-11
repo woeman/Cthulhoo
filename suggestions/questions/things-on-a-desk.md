@@ -6,7 +6,7 @@ Rules: Anything you would commonly keep or find on top of a desk at home, school
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (98 answers)
+## Accepted now (99 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stapler — Staples | Staple | Stapeler
 - Phone — Mobile | Mobile phone | Telephone | Desk phone | Smartphone | Cell phone
 
-### Tier 2: common (54)
+### Tier 2: common (55)
 
 - Notebook — Notepad | Exercise book | Writing pad
 - Books — Book | Textbook | Textbooks | Diary | Planner
@@ -36,7 +36,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Scissors — Sisors | Scisors
 - Sticky tape — Tape | Sellotape | Scotch tape | Tape dispenser | Sticky tape dispenser
 - Glue — Glue stick | Clag
-- Highlighter — Highlighters | Texta | Textas | Markers | Marker | Felt-tip pens | Felt tips
+- Highlighter — Highlighters
+- Texta — Textas | Markers | Marker | Felt-tip pens | Felt tips
 - Pen holder — Pencil holder | Pen pot | Pen cup | Mug of pens
 - Pencil case
 - Calculator — Calculater

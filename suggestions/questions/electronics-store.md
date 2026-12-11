@@ -6,7 +6,7 @@ Rules: Any device, gadget, accessory or appliance commonly sold at a big electro
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (104 answers)
+## Accepted now (109 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -79,18 +79,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car stereo — Dash cam | GPS | Sat nav | TomTom
 - Walkie-talkies — Two-way radio | UHF radio
 
-### Tier 3: known to fans (40)
+### Tier 3: known to fans (45)
 
 - Graphics card — GPU | Video card | Graphics cards
 - RAM — Memory
-- Motherboard — CPU | Processor | Power supply | PC parts | Computer parts | PC case
+- Computer parts — Motherboard | CPU | Processor | Power supply | PC parts | PC case
 - Gaming PC — Gaming laptop
 - Streaming stick — Chromecast | Apple TV | Fire Stick | Fire TV Stick | Roku
 - Set-top box — Foxtel box | Freeview box
 - Antenna — TV antenna | Aerial
 - TV wall mount — Wall mount | TV bracket | TV stand
 - Surge protector
-- Tripod — Selfie stick | Gimbal | Ring light
+- Tripod
+- Selfie stick
+- Gimbal
+- Ring light
 - Camera lens — Lens | Lenses
 - Synthesiser — Synthesizer | Keyboard piano | Digital piano | Electric keyboard
 - Electric guitar — Amp | Amplifier | Guitar amp
@@ -107,7 +110,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Laminator
 - Electric blanket — Heated throw
 - Dehumidifier — Humidifier | Air purifier
-- Rice cooker — Slow cooker | Pressure cooker | Instant Pot | Multicooker
+- Rice cooker
+- Slow cooker
+- Pressure cooker — Instant Pot | Multicooker
 - Juicer — Juice extractor
 - Waffle maker — Pancake maker | Popcorn maker | Ice cream maker | Fairy floss machine
 - Massage gun — Massager

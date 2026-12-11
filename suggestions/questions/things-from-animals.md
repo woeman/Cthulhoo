@@ -6,7 +6,7 @@ Rules: Any food, material or product that comes from an animal, such as milk, wo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (65 answers)
+## Accepted now (67 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fish — Seafood | Prawns | Fish fingers
 - Feathers — Feather | Down | Duck down | Feather pillow
 
-### Tier 2: common (42)
+### Tier 2: common (44)
 
 - Yoghurt — Yogurt | Cream | Ice cream | Sour cream
 - Silk — Silkworm silk | Silk scarf
@@ -51,7 +51,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shellac
 - Royal jelly — Propolis | Bee pollen
 - Goat cheese — Feta | Halloumi | Mozzarella | Buffalo mozzarella
-- Ghee — Buttermilk | Custard
+- Ghee
+- Buttermilk
+- Custard
 - Mayonnaise — Mayo | Meringue | Pavlova
 - Leather boots — Boots | Shoes | Handbag | Wallet | Belt | Saddle
 - Pet food — Dog food | Cat food

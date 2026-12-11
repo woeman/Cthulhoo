@@ -953,11 +953,14 @@
    "answer": "Ninja",
    "aliases": [
     "Shinobi",
-    "Mochizuki Chiyome",
-    "Hattori Hanzō"
+    "Hattori Hanzo"
    ],
    "tier": 6,
    "lore": "Japan's medieval shinobi were spies and saboteurs before legend made them assassins. Mochizuki Chiyome is said to have trained women as agents."
+  },
+  {
+   "answer": "Mochizuki Chiyome",
+   "tier": 5
   },
   {
    "answer": "Felix Leiter",

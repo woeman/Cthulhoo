@@ -6,7 +6,7 @@ Rules: Anything with a dial you turn, or a dial face with a needle or numbers th
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (83 answers)
+## Accepted now (90 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,12 +21,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Washing machine — Washer | Dryer | Clothes dryer | Tumble dryer
 - Radio — Old radio | Car radio | Tuning dial | Transistor radio | Wireless
 - Compass — Compasses | Compas
-- Speedometer — Speedo | Car dashboard | Dashboard | Odometer | Rev counter | Tachometer
+- Car dashboard — Speedometer | Speedo | Dashboard | Odometer | Rev counter | Tachometer
 
-### Tier 2: common (28)
+### Tier 2: common (33)
 
 - Sundial — Sundials
-- Thermostat — Heater | Air conditioner | Aircon | Thermostat dial
+- Thermostat — Thermostat dial
+- Heater
+- Air conditioner — Aircon
 - Microwave — Microwave oven | Microwave timer
 - Kitchen timer — Egg timer | Timer
 - Bathroom scales — Scales | Kitchen scales | Weighing scales
@@ -51,10 +53,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ship's compass — Ship's telegraph | Engine order telegraph | Ship's bridge
 - Stopwatch — Chess clock | Game clock
 - Metronome
-- Sound mixer — Mixing desk | Synthesiser | Synthesizer | DJ deck | DJ controller | Guitar
+- Sound mixer — Mixing desk
+- Synthesiser — Synthesizer
+- DJ deck — DJ controller
+- Guitar
 - TV — Old TV | Television | Channel dial | Old television
 
-### Tier 3: known to fans (36)
+### Tier 3: known to fans (38)
 
 - Car heater — Car air con | Climate control
 - Gas heater — Fireplace | Wood heater | Barbecue | BBQ | Gas barbecue
@@ -81,7 +86,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wheel of Fortune — Prize wheel | Spinner
 - Dial indicator — Dial gauge | Vernier caliper | Dial caliper
 - Torque wrench
-- Welder — Welding machine | Generator | Air compressor | Compressor
+- Welder — Welding machine
+- Generator
+- Air compressor — Compressor
 - Oxygen tank — Oxygen cylinder | Fire extinguisher
 - Sundial watch — Moon phase watch | Tide clock | Tide watch
 - Astrolabe — Armillary sphere | Orrery

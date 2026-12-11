@@ -6,7 +6,7 @@ Rules: Any boat, ship, vehicle, machine, animal or thing that has a sail or sail
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (47 answers)
+## Accepted now (49 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -50,7 +50,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Solar sail — Solar sails | Space sail | IKAROS | LightSail
 - Sail drone — Rotor ship | Flettner rotor
 
-### Tier 3: known to fans (12)
+### Tier 3: known to fans (14)
 
 - Hang glider — Hang gliders | Hang gliding
 - Xebec — Lorcha | Polacca
@@ -60,8 +60,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - America's Cup yacht — AC75 | Australia II
 - Wild Oats — Wild Oats XI | Sydney to Hobart yacht | Maxi yacht | Supermaxi
 - Windjammer — Square rigger | Full-rigged ship
-- Trireme — Triremes | Galley | Galleys | Bireme
-- Cog — Hulk | Fluyt | Fluit
+- Galley — Trireme | Triremes | Galleys | Bireme
+- Cog
+- Hulk
+- Fluyt — Fluit
 - Ocean racer — Ocean racing yacht
 - Sampan — Sampans | Jangada
 

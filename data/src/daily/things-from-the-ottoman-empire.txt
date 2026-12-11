@@ -86,7 +86,9 @@ rules: Any real ruler, person, place, building, object, food, custom or idea fro
 2 Gallipoli | Gallipoli campaign | Çanakkale | Dardanelles campaign | Anzacs
 2 Mustafa Kemal | Atatürk | Ataturk | Mustafa Kemal Atatürk
 2 Lawrence of Arabia | T. E. Lawrence | Arab Revolt
-2 Bosphorus | Bosporus | Golden Horn | Dardanelles
+2 Bosphorus | Bosporus
+2 Golden Horn
+2 Dardanelles
 2 Bursa | Edirne | Adrianople
 2 Smyrna | İzmir | Izmir
 2 Ottoman Turkish | Ottoman language | Osmanlıca
@@ -110,7 +112,8 @@ rules: Any real ruler, person, place, building, object, food, custom or idea fro
 2 Timar | Timar system | Land grants
 2 Akçe | Akce | Kuruş | Kurus | Lira | Para | Sultani
 2 Kanunname | Kanun | Law code
-2 Sharia | Kadı | Qadi | Judges
+2 Sharia
+2 Kadı | Qadi | Judges
 2 Sheikh ul-Islam | Şeyhülislam | Mufti
 2 Coffee ban | Murad IV's ban
 3 Ertuğrul | Ertugrul

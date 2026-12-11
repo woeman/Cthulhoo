@@ -6,7 +6,7 @@ Rules: Any kind of building, shop, service or public place you would find in a t
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (131 answers)
+## Accepted now (133 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -54,7 +54,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hairdresser — Hairdressers | Barber | Barbers | Hair salon | Salon
 - Bottle shop — Bottle-o | Bottlo | Liquor store | Off-licence
 - Fish and chip shop — Fish and chips | Chippy | Chip shop | Takeaway
-- McDonald's — Maccas | KFC | Hungry Jack's | Fast food | Burger King
+- Fast food — McDonald's | Maccas | KFC | Hungry Jack's | Burger King
 - Pizza shop — Pizza place | Pizzeria | Dominos
 - Fruit shop — Greengrocer | Fruit and veg shop
 - Hardware store — Hardware | Bunnings | Hardware shop
@@ -107,7 +107,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lawyer — Solicitor | Law firm
 - Gaol — Jail | Prison | Lock-up
 
-### Tier 3: known to fans (39)
+### Tier 3: known to fans (41)
 
 - Arcade — Video arcade | Timezone | Amusement arcade
 - Escape room — Laser tag | Trampoline park
@@ -131,7 +131,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bike path — Cycleway | Walking track
 - Lookout — Scenic lookout
 - Lighthouse
-- Showground — Show grounds | Racecourse | Race track | Speedway
+- Showground — Show grounds
+- Racecourse — Race track
+- Speedway
 - Caravan park — Campground | Holiday park
 - Picnic area — Barbecue area | BBQ area
 - Public toilet — Toilets | Toilet block | Dunny | Restroom

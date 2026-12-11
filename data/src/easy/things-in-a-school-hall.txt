@@ -53,7 +53,10 @@ rules: Anything commonly found in a school hall or assembly hall, including the 
 3 Parents | Audience
 3 Disco ball | Mirror ball | School disco | Dance
 3 Climbing ropes | Ropes | Wall bars | Climbing wall
-3 Vaulting box | Vault | Springboard | Trampoline | Balance beam | Beam
+3 Vaulting box | Vault
+3 Springboard
+3 Trampoline
+3 Balance beam | Beam
 3 Scoreboard
 3 School bell | Bell
 3 Echo | Echoes

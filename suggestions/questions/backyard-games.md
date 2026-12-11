@@ -6,7 +6,7 @@ Rules: Any game or outdoor activity commonly played in a backyard, garden or on 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (97 answers)
+## Accepted now (100 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water fight — Water balloons | Water bombs | Water balloon fight | Water pistols | Water guns | Super Soaker
 - Handball — Four square | Downball | King ball
 
-### Tier 2: common (60)
+### Tier 2: common (63)
 
 - Slip 'n Slide — Slip and slide
 - Croquet — Crocket
@@ -58,7 +58,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bike riding — Riding bikes | Bikes | Cycling
 - Scooter — Scootering | Riding scooters
 - Swing — Swings | Swinging | Tyre swing | Rope swing
-- Cubby house — Cubby | Fort | Building a fort | Treehouse
+- Cubby house — Cubby | Fort | Building a fort | Tree house
 - Mud pies — Making mud pies | Mud kitchen
 - Sandpit — Sandbox
 - Hula hoop — Hula hooping | Hoola hoop
@@ -71,7 +71,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Keepings off — Keepy-off | Keep away
 - Keepy uppy — Keepie uppie | Keepy ups
 - Penalties — Penalty shootout | Shootout | Goalie
-- Rounders — Softball | Baseball | T-ball | Tee ball
+- Rounders
+- Softball
+- Baseball
+- T-ball — Tee ball
 - Bullrush — British Bulldog | Bulldog
 - Cops and robbers
 - Follow the leader
@@ -79,7 +82,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Obstacle course
 - Nerf war — Nerf guns | Nerf | Nerf battle
 - Climbing trees — Tree climbing | Climbing
-- Cartwheels — Handstands | Gymnastics | Cartwheel
+- Gymnastics — Cartwheels | Handstands | Cartwheel
 - Tennis — Hit and giggle
 - Limbo
 - Twister

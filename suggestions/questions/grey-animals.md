@@ -42,7 +42,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Horse — Grey horse | Dapple grey | Gray horse | Pony
 - Rabbit — Grey rabbit | Bunny | Hare
 - Chinchilla
-- Manatee — Dugong | Sea cow
+- Sea cow — Manatee | Dugong
 - Badger
 - Raccoon — Racoon
 - Lemur — Ring-tailed lemur

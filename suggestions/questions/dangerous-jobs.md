@@ -139,7 +139,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cable car technician — Rope access technician | Abseiler | Rope access worker
 - Bridge builder — Bridge worker | Bridge construction worker
 - Lighthouse keeper — Lighthouse keepers
-- Tightrope walker — Highwire walker | Funambulist | Trapeze artist | Acrobat | Circus performer
+- Circus performer — Tightrope walker | Highwire walker | Funambulist | Trapeze artist | Acrobat
 - Fire breather — Fire eater | Fire performer | Knife thrower | Sword swallower
 - Alligator wrestler — Gator wrestler | Crocodile wrestler
 - Radiographer — X-ray technician | Radiologist

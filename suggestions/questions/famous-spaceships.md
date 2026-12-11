@@ -6,16 +6,17 @@ Rules: Any named spacecraft, real or from a film, TV show, book or game, by its 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (114 answers)
+## Accepted now (115 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (11)
 
 - Millennium Falcon — Falcon | Millenium Falcon
 - USS Enterprise — Enterprise | Starship Enterprise | NCC-1701
 - TARDIS
-- Apollo 11 — Apollo | Apollo 13 | Columbia | Eagle | Apollo spacecraft
+- Apollo 11 — Apollo | Columbia | Eagle | Apollo spacecraft
+- Apollo 13
 - Space Shuttle — Shuttle | Challenger | Discovery | Atlantis | Endeavour | Space Shuttle Columbia
 - International Space Station — ISS | Space station
 - Death Star

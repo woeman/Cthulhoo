@@ -22,7 +22,8 @@ rules: Anything commonly sold in a big department store such as Myer, David Jone
 2 Suits | Suit | Ties | Tie | Bow ties
 2 Socks | Sock | Stockings | Tights
 2 Underwear | Undies | Bras | Boxers | Briefs | Knickers
-2 Pyjamas | Pajamas | PJs | Jammies | Pyjams | Dressing gown | Robe | Nightie
+2 Pyjamas | Pajamas | PJs | Jammies | Pyjams | Nightie
+2 Dressing gown | Robe
 2 Swimwear | Swimmers | Bathers | Togs | Cossies | Swimsuit | Bikini | Board shorts | Boardies
 2 Hats | Hat | Caps | Cap | Beanie | Beanies
 2 Scarves | Scarf | Scarfs
@@ -41,7 +42,7 @@ rules: Anything commonly sold in a big department store such as Myer, David Jone
 2 Rugs | Rug | Mats | Doormat | Bath mat | Bath mats
 2 Lamps | Lamp | Lights | Light globes | Globes
 2 Candles | Candle | Scented candles | Diffuser | Diffusers
-2 Vases | Vase | Ornaments | Decorations | Home decor | Homewares
+2 Homewares | Vases | Vase | Ornaments | Decorations | Home decor
 2 Photo frames | Picture frames | Frames | Frame
 2 Plates | Dinnerware | Dinner set | Bowls | Crockery | Dishes
 2 Cutlery | Knives and forks | Forks | Spoons | Knives | Silverware
@@ -92,7 +93,10 @@ rules: Anything commonly sold in a big department store such as Myer, David Jone
 3 Food | Gourmet food | Food hall | Biscuits | Tea | Coffee beans | Jams | Hampers | Hamper
 3 Bakeware | Baking trays | Cake tins | Muffin tray | Rolling pin | Mixing bowls
 3 Chopping board | Chopping boards | Cutting board | Kitchen knives | Knife block | Utensils | Spatula
-3 Lunchboxes | Lunchbox | Lunch box | Water bottle | Water bottles | Drink bottle | Thermos | Keep cup | KeepCup
+3 Lunchboxes | Lunchbox | Lunch box | KeepCup
+3 Water bottle | Water bottles | Drink bottle
+3 Thermos
+3 Keep cup
 3 Hair accessories | Hair ties | Scrunchies | Hair clips | Headbands | Bobby pins
 3 Cufflinks | Tie clips
 3 Wedding dresses | Formal wear | Formal dresses | Ball gowns | Tuxedo
@@ -105,15 +109,21 @@ rules: Anything commonly sold in a big department store such as Myer, David Jone
 3 Washing machine | Dryer | Dishwasher | Fridge | Freezer
 3 Shower curtain | Toilet brush | Bathroom things | Soap dispenser | Soap
 3 Tea towels | Tea towel | Tablecloth | Tablecloths | Placemats | Napkins | Aprons | Oven mitts
-3 Puzzles | Jigsaw | Jigsaw puzzle | Card games | Playing cards
+3 Puzzles | Jigsaw | Jigsaw puzzle
+3 Playing cards | Card games
 3 Keyrings | Keychains | Key rings
 4 Bed linen | Manchester | Mattress protector | Mattress topper | Electric throw
 4 Hosiery | Pantyhose
 4 Fascinators | Fascinator | Hat pins
-4 Nail clippers | Tweezers | Manicure set
+4 Nail clippers | Manicure set
+4 Tweezers
 4 Shoe polish | Shoe laces | Shoelaces | Shoe horn
 4 Christmas crackers | Advent calendar | Stockings for Santa
-4 Cot sheets | Bassinet | Baby monitor | High chair | Change table
+4 Cot sheets
+4 Bassinet
+4 Baby monitor
+4 High chair
+4 Change table
 6 Haberdashery | Notions :: The old department-store name for small sewing goods such as buttons, ribbons, zips, thread and pins.
 x Petrol | Fuel | Diesel :: You buy that at a servo, not a department store.
 x House | Land :: Far too big for any department store, even one with a lift.

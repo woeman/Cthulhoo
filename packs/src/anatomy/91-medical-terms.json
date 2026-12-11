@@ -502,11 +502,19 @@
   {
    "answer": "Paracetamol",
    "aliases": [
-    "Ibuprofen",
-    "Aspirin",
-    "Panadol",
+    "Panadol"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ibuprofen",
+   "aliases": [
     "Nurofen"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Aspirin",
    "tier": 2
   },
   {
@@ -563,8 +571,11 @@
   },
   {
    "answer": "Nausea",
+   "tier": 2
+  },
+  {
+   "answer": "Vomiting",
    "aliases": [
-    "Vomiting",
     "Vomit",
     "Spew"
    ],
@@ -1218,10 +1229,16 @@
    "answer": "Sterile",
    "aliases": [
     "Sterilise",
-    "Sterilize",
-    "Antiseptic",
-    "Disinfectant"
+    "Sterilize"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Antiseptic",
+   "tier": 3
+  },
+  {
+   "answer": "Disinfectant",
    "tier": 3
   },
   {

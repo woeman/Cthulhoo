@@ -43,7 +43,10 @@ rules: Anything commonly sold at a small local corner shop, milk bar, convenienc
 2 Light bulbs | Light bulb | Globes | Light globe
 2 Soap | Dishwashing liquid | Dish soap | Detergent | Washing powder | Laundry powder
 2 Toothpaste | Toothbrush | Tooth paste
-2 Shampoo | Conditioner | Deodorant | Razors
+2 Shampoo
+2 Conditioner
+2 Deodorant
+2 Razors
 2 Painkillers | Panadol | Paracetamol | Headache tablets | Nurofen | Ibuprofen | Band-aids | Bandaids
 2 Sunscreen | Suncream | Sunblock
 2 Chewing gum | Gum | Bubblegum | Bubble gum | Mints | Mentos | Tic Tacs | Tic tac
@@ -59,7 +62,11 @@ rules: Anything commonly sold at a small local corner shop, milk bar, convenienc
 2 Hamburger | Hamburgers | Burger | Burgers | Steak sandwich | Hot dog | Hot dogs
 2 Fish and chips | Fish & chips | Battered fish | Dim sims | Dim sim | Spring rolls | Spring roll
 2 Slushie | Slushies | Slurpee | Slushy | Frozen Coke | Frozen drink
-2 Donuts | Doughnuts | Donut | Doughnut | Cakes | Cake | Muffins | Muffin | Vanilla slice | Lamington | Lamingtons
+2 Donuts | Doughnuts | Donut | Doughnut
+2 Cakes | Cake
+2 Muffins | Muffin
+2 Vanilla slice
+2 Lamington | Lamingtons
 2 Flour | Plain flour | Self-raising flour | Baking powder
 2 Cooking oil | Oil | Olive oil | Vegetable oil
 2 Salt | Pepper | Salt and pepper | Tomato sauce | Sauce | Barbecue sauce | Mayonnaise | Mayo
@@ -82,7 +89,11 @@ rules: Anything commonly sold at a small local corner shop, milk bar, convenienc
 3 Local paper | Weekly paper | Racing form | Form guide | TV guide
 3 Flowers | Bunch of flowers
 3 Big M | Farmers Union | Oak | Dare
-3 Pikelets | Crumpets | English muffins | Croissants | Raisin toast | Fruit loaf
+3 Pikelets
+3 Crumpets
+3 English muffins
+3 Croissants
+3 Raisin toast | Fruit loaf
 3 Cheese and bacon roll | Pizza roll | Pizza slice | Pizza | Pizza pockets
 3 Corn chips | Doritos | Cheezels | Twisties | Burger Rings | Smiths | Shapes
 3 Two-dollar toys | Yo-yo | Yoyo | Marbles | Footy cards | Trading cards | Pokemon cards

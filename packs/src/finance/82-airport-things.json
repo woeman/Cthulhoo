@@ -240,11 +240,21 @@
   {
    "answer": "Escalator",
    "aliases": [
-    "Escalators",
-    "Travelator",
+    "Escalators"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Travelator",
+   "aliases": [
     "Moving walkway",
-    "Travelators",
-    "Lift",
+    "Travelators"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lift",
+   "aliases": [
     "Lifts",
     "Elevator"
    ],
@@ -356,15 +366,30 @@
   },
   {
    "answer": "Windsock",
+   "tier": 2
+  },
+  {
+   "answer": "Runway lights",
    "aliases": [
-    "Runway lights",
     "Landing lights",
-    "Radar",
-    "Beacon",
-    "Taxiway",
-    "Apron",
-    "Helipad"
+    "Beacon"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Radar",
+   "tier": 2
+  },
+  {
+   "answer": "Taxiway",
+   "tier": 2
+  },
+  {
+   "answer": "Apron",
+   "tier": 2
+  },
+  {
+   "answer": "Helipad",
    "tier": 2
   },
   {
@@ -412,12 +437,23 @@
     "Crying",
     "Goodbyes",
     "Hellos",
-    "Welcome sign",
-    "Name sign",
-    "Balloons",
-    "Flowers",
     "Reunion"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Welcome sign",
+   "aliases": [
+    "Name sign"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Balloons",
+   "tier": 2
+  },
+  {
+   "answer": "Flowers",
    "tier": 2
   },
   {

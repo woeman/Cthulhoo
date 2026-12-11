@@ -199,7 +199,8 @@
    "aliases": [
     "Read a book",
     "Books",
-    "Comics"
+    "Comics",
+    "Reading"
    ],
    "tier": 2
   },
@@ -285,14 +286,30 @@
    "aliases": [
     "Electrolytes",
     "Gastrolyte",
-    "Sports drink",
-    "Lemonade",
-    "Flat lemonade",
-    "Ginger ale",
-    "Ice blocks",
-    "Icy poles",
     "Hydralyte"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Lemonade",
+   "aliases": [
+    "Flat lemonade"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Ginger ale",
+   "tier": 2
+  },
+  {
+   "answer": "Icy poles",
+   "aliases": [
+    "Ice blocks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Sports drink",
    "tier": 2
   },
   {
@@ -324,7 +341,8 @@
     "Steam inhalation",
     "Hot shower",
     "Shower",
-    "Bath"
+    "Bath",
+    "Steaming"
    ],
    "tier": 2
   },
@@ -385,18 +403,32 @@
    "aliases": [
     "Pajamas",
     "PJs",
-    "Jammies",
-    "Trackies",
-    "Dressing gown"
+    "Jammies"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Trackies",
+   "tier": 2
+  },
+  {
+   "answer": "Dressing gown",
    "tier": 2
   },
   {
    "answer": "Ugg boots",
    "aliases": [
-    "Uggs",
-    "Slippers",
-    "Socks",
+    "Uggs"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slippers",
+   "tier": 2
+  },
+  {
+   "answer": "Socks",
+   "aliases": [
     "Warm socks"
    ],
    "tier": 2
@@ -572,7 +604,8 @@
    "aliases": [
     "Moan",
     "Complain",
-    "Whinge"
+    "Whinge",
+    "Crying"
    ],
    "tier": 2
   },
@@ -615,20 +648,33 @@
   },
   {
    "answer": "Audiobook",
-   "aliases": [
-    "Podcast",
-    "Music",
-    "Radio"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Podcast",
+   "tier": 3
+  },
+  {
+   "answer": "Music",
+   "tier": 3
+  },
+  {
+   "answer": "Radio",
    "tier": 3
   },
   {
    "answer": "Humidifier",
+   "tier": 3
+  },
+  {
+   "answer": "Eucalyptus oil",
    "aliases": [
-    "Diffuser",
-    "Eucalyptus oil",
     "Eucalyptus"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Diffuser",
    "tier": 3
   },
   {

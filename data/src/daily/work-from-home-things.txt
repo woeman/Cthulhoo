@@ -11,7 +11,7 @@ rules: Any gadget, app, piece of furniture, habit or everyday hazard of working 
 1 Webcam | Camera | Web cam
 1 Desk | Home office | Study | Standing desk | Sit-stand desk | Kitchen table | Dining table | Desk setup | Workstation | Home workstation
 1 Office chair | Desk chair | Ergonomic chair | Chair | Gaming chair | Herman Miller | Swivel chair
-1 Pyjamas | Pajamas | PJs | Trackies | Trackpants | Sweatpants | Track pants | Slippers | Uggs | Ugg boots | Dressing gown | Onesie | Hoodie | Comfy clothes | Sweats | Pyjama pants | Fluffy socks
+1 Comfy clothes | Pyjamas | Pajamas | PJs | Trackies | Trackpants | Sweatpants | Track pants | Slippers | Uggs | Ugg boots | Dressing gown | Onesie | Hoodie | Sweats | Pyjama pants | Fluffy socks
 1 Coffee | Tea | Cuppa | Coffee machine | Kettle | Mug | Coffee pod | Nespresso | Espresso machine | Coffee plunger | Instant coffee | Coffee break | Tea break | Smoko
 1 Microsoft Teams | Teams | MS Teams
 2 Slack | Discord
@@ -28,7 +28,9 @@ rules: Any gadget, app, piece of furniture, habit or everyday hazard of working 
 2 Snacks | Fridge | Kitchen | Lunch | Toastie | Snacking | Pantry | Fridge raid | Snack drawer | Lunch break | Second breakfast
 2 VPN | Remote desktop | Log in remotely | Citrix | Remote access
 2 Calendar | Google Calendar | Shared calendar | Diary | Planner | Outlook calendar | Calendar invite | Meeting invite
-2 Google Docs | Google Drive | Microsoft Office | Word | Excel | OneDrive | Dropbox | SharePoint | Cloud storage | Microsoft 365 | Office 365 | Google Sheets | Spreadsheet | PowerPoint | Cloud
+2 Google Docs | Google Sheets | Spreadsheet
+2 Microsoft Office | Word | Excel | Microsoft 365 | Office 365 | PowerPoint
+2 Cloud storage | Google Drive | OneDrive | Dropbox | SharePoint | Cloud
 2 Notebook | Notepad | Sticky notes | Post-it notes | Pens | Pen and paper
 2 Couch | Sofa | Bed | Working from bed | Lounge | Bean bag
 2 Collared shirt on top | Business on top | Shirt on top, shorts below | Mullet outfit | Shorts | Business up top | No pants | Pants optional | Zoom shirt | Mullet
@@ -41,7 +43,8 @@ rules: Any gadget, app, piece of furniture, habit or everyday hazard of working 
 2 No commute | Commute | Saving on petrol | Saving on travel | No traffic | Fake commute
 2 Flexible hours | Flexitime | Flex time | Working hours | Start early | Finish early
 2 Timesheet | Clocking in | Logging in | Status | Online status | Green dot | Away status | Teams status | Slack status
-2 Doorbell | Deliveries | Parcels | Courier | Postie | Delivery driver | Parcel delivery | Amazon delivery
+2 Doorbell
+2 Deliveries | Parcels | Courier | Postie | Delivery driver | Parcel delivery | Amazon delivery
 2 Noise | Neighbours | Lawn mower | Leaf blower | Construction noise | Noisy neighbours | Barking | Bin day | Garbage truck | Renovations next door
 2 Bad connection | Frozen screen | Dropped call | Lag | Connection issues | Your internet is unstable | Internet dropout | Buffering | Can you hear me now
 2 Power bank | Charger | Power board | Extension cord | Cables | Power cord

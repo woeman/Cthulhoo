@@ -6,7 +6,7 @@ Rules: Anything you would see or find at an Olympics: sports, people, medals, ce
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (94 answers)
+## Accepted now (95 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flags — Flag | National flags | Flag bearer
 - Opening ceremony — Opening ceremonies | Closing ceremony | Parade of nations | Ceremony
 
-### Tier 2: common (62)
+### Tier 2: common (63)
 
 - Stadium — Olympic stadium | Arena | Venue | Venues
 - Olympic Village — Athletes' village | Village
@@ -64,7 +64,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Starting blocks — Starting gun | Starter's gun | Starting pistol | Blocks
 - Finish line — Photo finish | Finish tape
 - Lanes — Lane | Running track | Track lanes
-- Heats — Heat | Semi-final | Final | Finals | Qualifying
+- Heats — Heat | Semi final | Qualifying
+- Final — Finals
 - Uniforms — Uniform | Team uniform | Kit | Green and gold | Tracksuit
 - Coach — Coaches | Trainer | Team manager
 - Volunteers — Volunteer

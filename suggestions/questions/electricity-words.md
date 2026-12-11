@@ -6,7 +6,7 @@ Rules: Any real word, unit, part or idea from the science of electricity and cir
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (175 answers)
+## Accepted now (177 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Power — Electric power | Power point
 - Light bulb — Bulb | Globe | Lamp
 
-### Tier 2: common (72)
+### Tier 2: common (74)
 
 - Watt — Watts | Wattage | Kilowatt | Kilowatts | kW | Megawatt
 - Ohm — Ohms | Resistance | Resistence
@@ -84,7 +84,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coulomb — Coulombs
 - Farad — Farads
 - Joule — Joules
-- Henry — Henries | Inductance | Inductor | Coil
+- Henry — Henries
+- Inductance
+- Inductor — Coil
 - Frequency — Hertz | Hz | 50 hertz
 - Volta — Alessandro Volta
 - Faraday — Michael Faraday

@@ -21,7 +21,9 @@ rules: Anything you would see at a fun run, charity run, colour run, marathon or
 2 Ambulance | Paramedics | First aid | First aid tent | St John Ambulance | Medical tent
 2 Timer | Clock | Race clock | Stopwatch | Timing chip | Chip | Timing mat | Results | Results board
 2 Kilometre markers | Distance markers | Km markers | Mile markers | 5k | 10k | 5 km | 10 km
-2 T-shirt | T-shirts | Shirts | Event shirt | Race shirt | Singlet | Shorts | Leggings | Activewear | Lycra
+2 T-shirt | T-shirts | Shirts | Event shirt | Race shirt | Singlet
+2 Shorts
+2 Leggings | Lycra | Activewear
 2 Hats | Caps | Visors | Sunglasses | Sunnies | Sunscreen | Headband | Sweatband | Sweatbands
 2 Bananas | Banana | Oranges | Orange slices | Fruit | Jelly beans | Lollies | Snacks | Energy gels | Gels | Muesli bars
 2 Sports drinks | Gatorade | Powerade | Electrolytes | Juice
@@ -48,9 +50,13 @@ rules: Anything you would see at a fun run, charity run, colour run, marathon or
 2 Clapping | High fives | High-fives | Hugs | Cheers | Whistles | Cowbells | Noisemakers
 2 Signs for runners | Funny signs | Posters | Run signs
 2 Smartwatch | Fitness tracker | Fitbit | GPS watch | Apple Watch | Watch | Headphones | Earbuds | Armband | Phone holder
-2 Bum bag | Running belt | Hydration pack | CamelBak | Backpack
+2 Bum bag | Running belt
+2 Hydration pack | CamelBak
+2 Backpack
 2 Carnival | Cross country | Athletics | School cross country | Ribbon | Ribbons | House colours
-3 Massage | Massage tent | Physio | Physios | Foam roller
+3 Massage | Massage tent
+3 Physio | Physios
+3 Foam roller
 3 Bag check | Cloakroom | Lost property
 3 Shuttle bus | Buses | Train | Trains | Car park | Parking
 3 Personal best | PB | Race time | Split times | Splits

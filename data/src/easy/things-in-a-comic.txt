@@ -44,7 +44,10 @@ rules: Anything that appears in comics, graphic novels or manga: parts of the pa
 2 Origin story | Origin | Backstory | Flashback
 2 Crossover | Team-up | Team up
 2 Team | Superhero team | Avengers | Justice League | X-Men
-2 Marvel | DC | DC Comics | Marvel Comics | Image | Dark Horse
+2 Marvel | Marvel Comics
+2 DC | DC Comics
+2 Image
+2 Dark Horse
 2 Artist | Artists | Illustrator | Penciller | Inker | Colourist | Colorist | Letterer
 2 Writer | Author | Cartoonist | Creator
 2 Signature | Autograph
@@ -63,9 +66,20 @@ rules: Anything that appears in comics, graphic novels or manga: parts of the pa
 2 Sketch | Sketches | Pencils | Pencil
 2 Variant cover | Variant covers | Variant
 2 Collector's item | Collector | Collectors | Mint condition | Plastic sleeve | Comic bag | Backing board
-2 Tintin | Asterix | Garfield | Snoopy | Peanuts | Calvin and Hobbes | Archie | Beano | Dandy
+2 Tintin
+2 Asterix
+2 Garfield
+2 Peanuts | Snoopy
+2 Calvin and Hobbes
+2 Archie
+2 Beano
+2 Dandy
 2 Spider-Man | Batman | Superman | Wonder Woman | Iron Man | Hulk | Captain America | Black Panther
-2 Joker | Lex Luthor | Doctor Doom | Magneto | Green Goblin
+2 Joker
+2 Lex Luthor
+2 Doctor Doom
+2 Magneto
+2 Green Goblin
 2 Dog Man | Captain Underpants | Bone | Diary of a Wimpy Kid
 2 Kryptonite
 2 Batmobile | Batsignal | Bat-signal

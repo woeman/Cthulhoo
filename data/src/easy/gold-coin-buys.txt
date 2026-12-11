@@ -36,8 +36,21 @@ rules: Anything that you can often buy in Australia for $2 or less, or that is p
 2 Postage stamp | Stamp | Stamps | Postcard
 2 Op shop clothes | Second-hand book | Book from an op shop | Op shop | Charity shop | Garage sale toy | Garage sale
 2 Plant | Seedling | Seedlings | Seeds | Packet of seeds | Punnet
-2 Cupcake | Cake | Slice | Brownie | Bake sale | Cake stall | Lamington | Fairy bread | Honey joy | Chocolate crackle | Patty cake
-2 Fizzer | Sherbet | Sherbet cone | Wizz Fizz | Warhead | Sour straps | Sour worms | Snakes | Jelly snakes | Gummy bears
+2 Cupcake | Cake | Patty cake
+2 Slice
+2 Brownie
+2 Bake sale | Cake stall
+2 Lamington
+2 Fairy bread
+2 Honey joy
+2 Chocolate crackle
+2 Fizzer
+2 Sherbet | Sherbet cone | Wizz Fizz
+2 Warhead
+2 Sour straps
+2 Sour worms
+2 Snakes | Jelly snakes
+2 Gummy bears
 2 Hair tie | Hair ties | Hair clip | Scrunchie | Bobby pins
 2 Batteries | Battery | AA battery
 2 Bandaid | Band-aid | Bandaids | Plaster | Plasters
@@ -51,7 +64,10 @@ rules: Anything that you can often buy in Australia for $2 or less, or that is p
 2 Water pistol | Bubbles | Bubble wand | Chalk | Sidewalk chalk | Glow stick | Glowsticks
 2 Party popper | Party hat | Party bag
 2 Bookmark | Key ring | Keyring | Badge
-2 Charity wristband | Wristband | Charity pin | Red Nose | Daffodil | Legacy badge | Remembrance poppy | Poppy | Badge for charity
+2 Charity wristband | Wristband
+2 Charity pin | Badge for charity | Daffodil | Legacy badge
+2 Red Nose
+2 Remembrance poppy | Poppy
 3 Bucket of balls | Range balls | Golf balls
 3 Ride | Pony ride | Kiddie ride | Coin ride | Merry-go-round ride | Carousel ride
 3 Fishing bait | Bait | Worms | Pilchards
@@ -61,7 +77,9 @@ rules: Anything that you can often buy in Australia for $2 or less, or that is p
 3 Pool entry | Swimming pool entry | Kids pool entry | Pool
 3 Library fine | Overdue book | Library printing | Printing | Photocopy | Photocopying
 3 Phone call | Payphone | Pay phone | Phone box
-3 Crumpet | English muffin | Pikelet | Pancake
+3 Crumpet
+3 English muffin
+3 Pikelet | Pancake
 3 Vegemite toast | Toast | Cheese toastie
 3 Fairy floss | Cotton candy | Toffee apple | Popcorn
 3 Sachet | Sauce sachet | Tomato sauce

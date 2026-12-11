@@ -5,19 +5,26 @@ rules: Anything that commonly makes skin or eyes itch: bites, plants, fabrics, c
 section: Skin
 ---
 1 Mosquito bites | Mosquitoes | Mozzies | Mozzie bites | Bug bites | Insect bites | Bites
-1 Fleas | Flea bites | Bed bugs | Lice | Head lice | Nits | Mites
+1 Fleas | Flea bites
+1 Bed bugs
+1 Lice | Head lice | Nits
+1 Mites
 1 Wool | Woolly jumper | Itchy jumper | Scratchy clothes | Tags | Clothing labels
 1 Rash | Rashes | Heat rash | Hives | Allergic reaction | Allergies
 1 Sunburn | Peeling skin | Healing sunburn
 1 Dry skin | Eczema | Dermatitis | Cold weather
 2 Grass | Freshly cut grass | Hay | Hay fever | Pollen
 2 Poison ivy | Stinging nettles | Nettles | Plants | Prickly plants
-2 Chickenpox | Chicken pox | Measles | Shingles
+2 Chickenpox | Chicken pox
+2 Measles
+2 Shingles
 2 Sand flies | Sandflies | Midges | Ants | Ant bites | Spiders | Ticks
 2 Healing wounds | Scabs | Scars | Healing cuts | Stitches
 2 Soap | Washing powder | Laundry detergent | Bubble bath | Shampoo | Perfume
 2 Sweat | Sweating | Heat | Hot weather
-2 Fibreglass | Insulation | Sawdust | Dust
+2 Fibreglass | Insulation
+2 Sawdust
+2 Dust
 2 Pets | Cat hair | Dog hair | Animal fur | Dust mites
 2 Hair | Hair cut | Haircut | Hair clippings | Regrowth | Shaving | Stubble
 2 Bandaid | Band-Aid | Bandages | Plaster | Cast | Plaster cast

@@ -6,7 +6,7 @@ Rules: Any country, city, town, island, region, river, mountain or famous landma
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (81 answers)
+## Accepted now (105 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Greece — Grece | Greese
 - Ireland — Irland | Eire
 
-### Tier 2: common (52)
+### Tier 2: common (76)
 
 - United Kingdom — UK | Britain | Great Britain
 - Scotland — Scottland
@@ -64,18 +64,42 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - San Marino — Vatican City | Vatican | Andorra | Liechtenstein
 - Turkey — Türkiye | Istanbul
 - Madrid — Barcelona | Seville | Valencia | Ibiza | Majorca | Mallorca | Canary Islands | Tenerife
-- Berlin — Munich | Hamburg | Frankfurt | Cologne | Bavaria | Black Forest
+- Berlin
+- Munich — Bavaria
+- Hamburg
+- Frankfurt
+- Cologne
+- Black Forest
 - Milan — Venice | Florence | Naples | Pisa | Turin | Verona | Sicily | Sardinia | Tuscany | Amalfi Coast | Lake Como
 - Athens — Santorini | Mykonos | Crete | Corfu | Rhodes
 - Nice — Marseille | Lyon | Bordeaux | Normandy | Provence | Riviera | French Riviera | Corsica | Cannes
-- Manchester — Liverpool | Birmingham | Leeds | Bristol | Oxford | Cambridge | Bath | York | Brighton | Cornwall
-- Edinburgh — Glasgow | Loch Ness | Isle of Skye | Highlands
-- Dublin — Cork | Galway
+- Manchester
+- Liverpool
+- Birmingham
+- Leeds
+- Bristol
+- Oxford
+- Cambridge
+- Bath
+- York
+- Brighton
+- Cornwall
+- Edinburgh
+- Glasgow
+- Loch Ness
+- Isle of Skye
+- Highlands
+- Dublin
+- Cork
+- Galway
 - Cardiff — Snowdonia
 - Eiffel Tower — Big Ben | Colosseum | Leaning Tower of Pisa | Acropolis | Stonehenge | Sagrada Família | Brandenburg Gate | Neuschwanstein Castle | Louvre
 - Alps — Mont Blanc | Matterhorn | Pyrenees | Dolomites
 - Danube — River Danube | Rhine | Thames | Seine | Volga
-- Mediterranean — Mediterranean Sea | Adriatic | Baltic Sea | North Sea
+- Mediterranean — Mediterranean Sea
+- Adriatic
+- Baltic Sea
+- North Sea
 - Scandinavia — Balkans | Iberia | Iberian Peninsula
 
 ### Tier 3: known to fans (18)

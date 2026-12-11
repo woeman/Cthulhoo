@@ -6,24 +6,26 @@ Rules: Anything with a handle to hold, grip, turn or pull, by its everyday name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (74 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (12)
 
 - Cup — Cups | Mug | Mugs | Teacup | Coffee cup | Coffee mug
 - Door — Doors | Door handle | Doorknob | Front door | Car door
 - Bag — Bags | Handbag | Shopping bag | Tote bag | Purse | Briefcase | Handbags
 - Suitcase — Suitcases | Luggage | Carry-on | Travel bag
 - Bucket — Buckets | Pail | Paint tin | Paint can
-- Saucepan — Saucepans | Pan | Pans | Frying pan | Frypan | Pot | Pots | Wok
+- Saucepan — Saucepans | Fry pan | Pot | Pots
+- Frying pan — Pan | Pans
+- Wok
 - Kettle — Kettles | Jug | Jugs | Teapot | Water jug | Milk jug | Kettel
 - Umbrella — Umbrellas | Brolly | Brollies | Umbrela
 - Broom — Brooms | Mop | Mops | Dustpan | Dustpan and brush | Broomstick
 - Hammer — Hammers | Mallet | Hamer
 
-### Tier 2: common (47)
+### Tier 2: common (56)
 
 - Knife — Knives | Fork | Forks | Spoon | Spoons | Cutlery | Ladle | Spatula | Whisk | Tongs | Wooden spoon
 - Drawer — Drawers | Chest of drawers | Kitchen drawer | Desk drawer
@@ -38,8 +40,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lawn mower — Mower | Victa
 - Vacuum cleaner — Vacuum | Vacuum cleaners | Hoover | Dyson | Stick vacuum
 - Iron — Irons | Clothes iron | Steam iron
-- Hairbrush — Brush | Brushes | Comb | Toothbrush | Toothbrushes | Paintbrush | Scrubbing brush
-- Screwdriver — Screwdrivers | Spanner | Wrench | Pliers | Saw | Handsaw | Hacksaw | Chisel | File | Drill
+- Hairbrush — Brush | Brushes | Paint brush
+- Comb
+- Toothbrush — Toothbrushes
+- Scrubbing brush
+- Screwdriver — Screwdrivers
+- Spanner — Wrench
+- Pliers
+- Saw — Handsaw | Hacksaw
+- Chisel
+- File
+- Drill
 - Axe — Axes | Hatchet | Shovel | Spade | Rake | Hoe | Trowel | Pitchfork | Garden fork
 - Racquet — Racket | Tennis racquet | Tennis racket | Badminton racquet | Squash racquet | Ping pong bat | Paddle
 - Bat — Bats | Cricket bat | Baseball bat | Softball bat
@@ -73,7 +84,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bell — Hand bell | School bell | Bells
 - Shield — Shields
 
-### Tier 3: known to fans (16)
+### Tier 3: known to fans (19)
 
 - Pommel horse — Gymnastics horse | Rings
 - Pestle — Mortar and pestle
@@ -86,10 +97,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pump — Bike pump | Air pump | Water pump | Well pump | Hand pump
 - Mailbox — Letterbox | Post box
 - Pinball machine — Pinball plunger
-- Sledgehammer — Pickaxe | Pick | Crowbar | Mattock
+- Sledgehammer — Pick axe
+- Pick — Mattock
+- Crowbar
 - Tennis ball launcher — Ball thrower | Chuckit
-- Hurricane lamp — Kerosene lamp | Oil lamp | Candlestick holder | Candle holder
-- Dumbbell — Dumbbells | Kettlebell | Kettlebells | Weights
+- Hurricane lamp — Kerosene lamp | Oil lamp
+- Candle holder — Candlestick holder
+- Weights — Dumbbell | Dumbbells | Kettlebell | Kettlebells
 - Ship's wheel — Tiller
 
 ### Tier 6: rare jackpots (1)

@@ -22,7 +22,9 @@ rules: Any living thing known for shedding skin, fur, feathers, shells, antlers,
 2 Rabbit | Rabbits | Bunny | Bunnies
 2 Guinea pig | Guinea pigs | Hamster | Hamsters
 2 Sheep | Lamb | Merino | Wool
-2 Alpaca | Llama | Camel | Camels
+2 Alpaca
+2 Llama
+2 Camel | Camels
 2 Bear | Bears | Polar bear | Brown bear
 2 Human | Humans | People | Person | Me | Hair | Skin | Baby teeth | Milk teeth
 2 Penguin | Penguins
@@ -46,12 +48,19 @@ rules: Any living thing known for shedding skin, fur, feathers, shells, antlers,
 2 Pine tree | Pine | Pine cones | Pinecone
 3 Iguana | Chameleon | Monitor lizard | Goanna | Komodo dragon
 3 Tick | Ticks | Mite | Mites | Flea
-3 Millipede | Centipede | Woodlouse | Slater | Slaters
+3 Millipede
+3 Centipede
+3 Woodlouse | Slater | Slaters
 3 Barnacle | Barnacles | Krill | Copepod
 3 Sea urchin | Starfish | Sea star
 3 Axolotl | Newt | Salamander
 3 Hedgehog | Echidna | Porcupine
-3 Ferret | Mink | Stoat | Ermine | Snowshoe hare | Arctic hare | Arctic fox
+3 Ferret
+3 Mink
+3 Stoat | Ermine
+3 Snowshoe hare
+3 Arctic hare
+3 Arctic fox
 3 Musk ox | Yak | Bison | Buffalo
 3 Chinchilla | Rat | Mouse | Mice
 3 Ginkgo | Ginkgo tree | Larch | Bald cypress | Dawn redwood

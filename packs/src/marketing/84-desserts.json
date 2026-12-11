@@ -218,10 +218,16 @@
    "aliases": [
     "Cupcakes",
     "Fairy cake",
-    "Muffin",
     "Bun",
     "Iced fairy cake",
-    "Patty cake",
+    "Patty cake"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Muffin",
+   "tier": 2,
+   "aliases": [
     "Blueberry muffin",
     "Chocolate muffin",
     "Double chocolate muffin",
@@ -229,8 +235,7 @@
     "American muffin",
     "Banana muffin",
     "Choc chip muffin"
-   ],
-   "tier": 2
+   ]
   },
   {
    "answer": "Banoffee pie",
@@ -282,15 +287,23 @@
     "Profiterole",
     "Cream puff",
     "Cream puffs",
-    "Eclair",
-    "Eclairs",
-    "Croquembouche",
+    "Éclair"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Eclairs",
+   "tier": 2
+  },
+  {
+   "answer": "Croquembouche",
+   "tier": 2,
+   "aliases": [
     "Pièce montée",
     "Croquembouche cake",
     "Pièce montée cake",
     "Croquembush"
-   ],
-   "tier": 2
+   ]
   },
   {
    "answer": "Baklava",
@@ -355,7 +368,13 @@
    "answer": "Self-saucing pudding",
    "aliases": [
     "Chocolate pudding",
-    "Lava cake",
+    "Chocolate self-saucing pudding"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lava cake",
+   "aliases": [
     "Chocolate fondant",
     "Molten chocolate cake",
     "Fondant",
@@ -366,17 +385,24 @@
     "Chocolate fondant cake",
     "Fondant cake",
     "Moelleux au chocolat cake",
-    "Fondant au chocolat cake",
-    "Chocolate self-saucing pudding"
+    "Fondant au chocolat cake"
    ],
    "tier": 2
   },
   {
    "answer": "Spotted dick",
+   "tier": 2
+  },
+  {
+   "answer": "Jam roly-poly",
    "aliases": [
-    "Jam roly-poly",
-    "Roly poly",
-    "Christmas pudding",
+    "Roly poly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Christmas pudding",
+   "aliases": [
     "Plum pudding",
     "Figgy pudding"
    ],
@@ -467,9 +493,15 @@
   },
   {
    "answer": "Syllabub",
+   "tier": 3
+  },
+  {
+   "answer": "Posset",
+   "tier": 3
+  },
+  {
+   "answer": "Fool",
    "aliases": [
-    "Posset",
-    "Fool",
     "Gooseberry fool"
    ],
    "tier": 3

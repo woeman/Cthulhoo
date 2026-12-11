@@ -6,7 +6,7 @@ Rules: Any real word, process, landform, type of rock or idea from the study of 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (192 answers)
+## Accepted now (195 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -101,7 +101,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lustre — Luster | Streak | Cleavage
 - Rock — Stone | Rocks
 
-### Tier 3: known to fans (86)
+### Tier 3: known to fans (89)
 
 - Asthenosphere
 - Lithosphere
@@ -146,7 +146,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Geological map — Geologic map
 - Cross-section
 - Bore — Borehole
-- Aquifer — Groundwater | Water table | Artesian | Great Artesian Basin
+- Aquifer
+- Groundwater
+- Water table
+- Great Artesian Basin — Artesian
 - Spring — Seep
 - Doline — Cenote | Swallow hole
 - Tufa — Travertine | Flowstone

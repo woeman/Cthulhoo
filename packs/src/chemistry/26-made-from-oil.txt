@@ -26,9 +26,11 @@ section: Organic chemistry
 2 Perfume | Fragrance
 2 Polystyrene | Styrofoam | Foam cups | Foam boxes
 2 Chewing gum | Gum
-2 Lino | Linoleum | Vinyl | Vinyl flooring | Vinyl records | Records | LPs
+2 Lino | Linoleum | Vinyl | Vinyl flooring
+2 Vinyl records | Records | LPs
 2 PVC | PVC pipes | Plumbing pipes
-2 Garbage bags | Bin bags | Cling wrap | Glad wrap | Plastic wrap
+2 Garbage bags | Bin bags
+2 Cling wrap | Glad wrap | Plastic wrap
 2 Toothbrushes | Toothpaste tubes | Combs
 2 Sunglasses | Contact lenses | Glasses frames
 2 Credit cards | Bank cards
@@ -36,7 +38,10 @@ section: Organic chemistry
 2 Phone cases | Phones | Computers | Keyboards
 2 Footballs | Basketballs | Tennis balls | Sports balls
 2 Running shoes | Sneakers | Thongs | Flip-flops | Crocs
-2 Raincoats | Umbrellas | Tents | Backpacks
+2 Raincoats
+2 Umbrellas
+2 Tents
+2 Backpacks
 2 Carpet | Rugs
 2 Pillows | Mattresses | Foam | Foam mattress
 2 Fishing line | Fishing rods
@@ -70,7 +75,9 @@ section: Organic chemistry
 2 Cassette tapes | VHS tapes
 3 Naphtha
 3 Ethylene | Propylene
-3 Benzene | Toluene | Xylene
+3 Benzene
+3 Toluene
+3 Xylene
 3 Carbon black
 3 Petrochemicals
 4 Paraffin oil | Mineral oil | Baby oil

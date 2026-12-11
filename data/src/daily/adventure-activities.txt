@@ -6,11 +6,11 @@ rules: Any outdoor adventure or adrenaline activity people do for fun, on land, 
 ---
 1 Skydiving | Sky diving | Parachuting | Skydive | Sky-diving
 1 Bungee jumping | Bungy jumping | Bungee | Bungy | Bungee jump | Bungy jump | Bungie jumping
-1 Rock climbing | Climbing | Bouldering | Rockclimbing | Indoor climbing
+1 Rock climbing | Climbing | Bouldering | Rockclimbing | Indoor climbing | Climb
 1 Abseiling | Rappelling | Abseil | Absailing | Abseilling | Rapelling
 1 Zip-lining | Zipline | Zip line | Flying fox | Ziplining | Zip-line
-1 White-water rafting | Rafting | Whitewater rafting | White water rafting
-1 Scuba diving | Scuba | Diving | Scuba dive
+1 White-water rafting | Rafting | Whitewater rafting | White water rafting | Raft
+1 Scuba diving | Scuba | Diving | Scuba dive | Dive
 1 Surfing | Surf
 1 Snowboarding | Snow boarding
 1 Skiing | Ski | Downhill skiing
@@ -21,8 +21,8 @@ rules: Any outdoor adventure or adrenaline activity people do for fun, on land, 
 2 Hang gliding | Hang-gliding
 2 Parasailing | Para sailing
 2 Hot air ballooning | Hot air balloon ride | Ballooning | Hot-air balloon
-2 Canyoning | Canyoneering
-2 Caving | Spelunking | Potholing
+2 Canyoning | Canyoneering | Canyon
+2 Caving | Spelunking | Potholing | Cave
 2 Mountain biking | Mountain bike | MTB | Downhill biking
 2 Mountaineering | Mountain climbing | Alpine climbing
 2 Snorkelling | Snorkeling | Snorkel
@@ -35,7 +35,7 @@ rules: Any outdoor adventure or adrenaline activity people do for fun, on land, 
 2 Cliff jumping | Tombstoning
 2 Cliff diving
 2 Shark cage diving | Cage diving | Swimming with sharks
-2 Swimming with dolphins
+2 Swimming with dolphins | Swim with dolphins
 2 Freediving | Free diving
 2 Sandboarding | Sand boarding | Sand surfing
 2 Quad biking | ATV riding | Quad bikes
@@ -44,8 +44,8 @@ rules: Any outdoor adventure or adrenaline activity people do for fun, on land, 
 2 Horse riding | Trail riding | Horseback riding
 2 High ropes course | Ropes course | Treetop adventure | Tree top walk | Tree surfing
 2 Bridge climb | Sydney Harbour Bridge climb | BridgeClimb
-2 Sailing
-2 Camping
+2 Sailing | Sail
+2 Camping | Camp
 2 Skateboarding
 2 Snowmobiling | Snowmobile
 2 Ice climbing
@@ -54,7 +54,7 @@ rules: Any outdoor adventure or adrenaline activity people do for fun, on land, 
 2 Parkour | Free running
 2 BASE jumping | Base jumping | Base jump
 2 Wingsuit flying | Wingsuit | Wingsuiting
-2 Gliding
+2 Gliding | Glide
 2 Indoor skydiving | iFly
 2 Zorbing | Zorb
 2 Tobogganing | Sledding | Toboggan
@@ -68,7 +68,7 @@ rules: Any outdoor adventure or adrenaline activity people do for fun, on land, 
 3 Backcountry skiing | Off-piste skiing | Ski touring
 3 Cross-country skiing
 3 Snowshoeing
-3 Snow tubing | Tubing
+3 Snow tubing | Tubing | Tube
 3 Dog sledding | Husky sledding | Mushing
 3 Camel trekking | Camel riding
 3 Orienteering
@@ -95,7 +95,7 @@ rules: Any outdoor adventure or adrenaline activity people do for fun, on land, 
 3 Dune bashing
 3 Glacier hiking
 3 Volcano hiking
-3 Swimming with whales | Swimming with whale sharks
+3 Swimming with whales | Swimming with whale sharks | Swim with whales
 3 Crocodile cage diving | Cage of Death
 6 Volcano boarding :: Riders sled down the black gravel slopes of Cerro Negro, a young active volcano in Nicaragua, at up to about 90 km/h.
 x Reading | Knitting | Watching TV | Chess | Sleeping | Gaming | Napping :: Lovely, but not much of an adrenaline rush.

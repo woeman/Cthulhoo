@@ -433,9 +433,12 @@
    "answer": "Clothesline",
    "aliases": [
     "Hills Hoist",
-    "Washing line",
-    "Pegs"
+    "Washing line"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Pegs",
    "tier": 2
   },
   {

@@ -78,7 +78,9 @@ rules: Any object, instrument or food with strings, cords or laces as a main par
 4 Harp lute
 4 Kithara
 4 Lyre of Ur
-2 Hoodie | Hoodies | Drawstring | Drawstrings | Trackpants | Trackies | Board shorts | Boardies
+2 Hoodie | Hoodies | Drawstring | Drawstrings
+2 Trackpants | Trackies
+2 Board shorts | Boardies
 2 Tea bag | Teabag | Tea bags | Teabags
 2 Drawstring bag | Library bag | Swimming bag | Gym bag | Drawstring backpack
 2 Apron | Aprons
@@ -141,7 +143,8 @@ rules: Any object, instrument or food with strings, cords or laces as a main par
 3 Sling | David's sling
 3 Bolas
 3 Spinning wheel | Distaff
-3 Trebuchet | Ballista
+3 Trebuchet
+3 Ballista
 3 Butterfly net | Landing net | Scoop net
 3 Craypot | Crab pot | Drop net | Prawn net | Yabby net
 3 Cast net | Seine net | Trawl net | Gill net

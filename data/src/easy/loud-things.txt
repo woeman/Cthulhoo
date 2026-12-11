@@ -20,7 +20,7 @@ rules: Anything that makes a loud noise, as people usually picture it.
 2 Truck | Trucks | Garbage truck | Rubbish truck | Bin truck | Semi-trailer | Road train | Monster truck
 2 Helicopter | Helicopters | Chopper | Rocket launch | Rocket | Space shuttle launch
 2 Lawn mower | Lawnmower | Mower | Leaf blower | Whipper snipper | Whipper-snipper | Brush cutter | Chainsaw | Chain saw
-2 Jackhammer | Jack hammer | Drill | Power drill | Hammer | Hammering | Angle grinder | Grinder | Building site | Construction | Roadworks | Bulldozer | Excavator | Digger
+2 Construction | Jackhammer | Jack hammer | Drill | Power drill | Hammer | Hammering | Angle grinder | Grinder | Building site | Roadworks | Bulldozer | Excavator | Digger
 2 Vacuum cleaner | Vacuum | Hoover | Blender | Hair dryer | Hairdryer | Washing machine | Dishwasher | Coffee grinder | Smoothie maker
 2 Shouting | Shout | Yelling | Yell | Screaming | Scream | Screams | Cheering | Cheer | Crowd | Crowds | Clapping | Applause
 2 Teacher | Teachers | Coach | Whistle | Whistles | Referee's whistle | PE teacher
@@ -38,7 +38,11 @@ rules: Anything that makes a loud noise, as people usually picture it.
 2 Explosion | Explosions | Bang | Boom | Blast | Volcano | Volcanic eruption | Earthquake | Avalanche | Landslide | Demolition
 2 Waterfall | Waves | Crashing waves | Surf | Wind | Gale | Cyclone | Hurricane | Tornado | Hail | Hail storm | Heavy rain
 2 Snoring | Snore | Snores 
-2 Burp | Burping | Fart | Farts | Sneeze | Sneezing | Cough | Coughing | Hiccups
+2 Burp | Burping
+2 Fart | Farts
+2 Sneeze | Sneezing
+2 Cough | Coughing
+2 Hiccups
 2 Door slam | Slamming door | Slam | Doorbell | Knocking | Knock
 2 Balloon popping | Balloon pop | Popping balloon | Party popper | Party poppers | Bubble wrap popping | Cap gun | Starting gun | Starter's pistol
 2 Popcorn | Popcorn popping | Kettle | Whistling kettle | Microwave beep | Pressure cooker

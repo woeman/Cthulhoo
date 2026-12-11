@@ -288,9 +288,12 @@
   {
    "answer": "Catapult",
    "aliases": [
-    "Trebuchet",
     "Mangonel"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Trebuchet",
    "tier": 2
   },
   {
@@ -557,10 +560,13 @@
   {
    "answer": "Minstrel",
    "aliases": [
-    "Jester",
     "Troubadour",
     "Bard"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Jester",
    "tier": 3
   },
   {
@@ -580,11 +586,18 @@
   },
   {
    "answer": "Steward",
-   "aliases": [
-    "Chamberlain",
-    "Constable",
-    "Castellan"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chamberlain",
+   "tier": 3
+  },
+  {
+   "answer": "Constable",
+   "tier": 3
+  },
+  {
+   "answer": "Castellan",
    "tier": 3
   },
   {
@@ -790,11 +803,18 @@
   },
   {
    "answer": "Halberd",
-   "aliases": [
-    "Pike",
-    "Glaive",
-    "Bill"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Pike",
+   "tier": 3
+  },
+  {
+   "answer": "Glaive",
+   "tier": 3
+  },
+  {
+   "answer": "Bill",
    "tier": 3
   },
   {
@@ -902,13 +922,26 @@
   },
   {
    "answer": "Gules",
-   "aliases": [
-    "Azure",
-    "Or",
-    "Argent",
-    "Sable",
-    "Vert"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Azure",
+   "tier": 3
+  },
+  {
+   "answer": "Or",
+   "tier": 3
+  },
+  {
+   "answer": "Argent",
+   "tier": 3
+  },
+  {
+   "answer": "Sable",
+   "tier": 3
+  },
+  {
+   "answer": "Vert",
    "tier": 3
   },
   {

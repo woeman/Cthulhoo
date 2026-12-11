@@ -6,7 +6,7 @@ Rules: Any animal commonly kept or bred on farms anywhere in the world for food,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (82 answers)
+## Accepted now (86 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -60,7 +60,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Prawn — Prawns | Shrimp
 - Silkworm — Silkworms | Silk moth
 
-### Tier 5: expert (42)
+### Tier 5: expert (46)
 
 - Zebu — Zebu cattle
 - Elk — Wapiti | Moose
@@ -71,7 +71,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Catfish
 - Mussel — Mussels
 - Abalone
-- Yabby — Yabbies | Marron | Crayfish | Redclaw | Crawfish
+- Crayfish — Yabby | Yabbies | Crawfish
+- Marron
+- Redclaw
 - Tuna — Southern bluefin tuna | Kingfish
 - Snail — Snails | Escargot
 - Cricket
@@ -94,7 +96,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sturgeon — Caviar sturgeon | Eel | Eels
 - Frog — Bullfrog | Turtle | Softshell turtle
 - Cochineal — Lac insect
-- Nutria — Coypu | Raccoon dog | Sable
+- Nutria — Coypu
+- Raccoon dog
+- Sable
 - Ferret — Ferrets
 - Lobster
 - Crab

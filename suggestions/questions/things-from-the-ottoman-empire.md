@@ -6,7 +6,7 @@ Rules: Any real ruler, person, place, building, object, food, custom or idea fro
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (276 answers)
+## Accepted now (279 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Harem — Harems | Imperial Harem
 - Fez — Fezzes | Tarbush
 
-### Tier 2: common (99)
+### Tier 2: common (102)
 
 - Mehmed the Conqueror — Mehmed II | Mehmet II | Fatih Sultan Mehmed | Mehmet the Conqueror
 - Osman I — Osman | Osman Gazi
@@ -97,7 +97,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gallipoli — Gallipoli campaign | Çanakkale | Dardanelles campaign | Anzacs
 - Mustafa Kemal — Atatürk | Mustafa Kemal Atatürk
 - Lawrence of Arabia — T. E. Lawrence | Arab Revolt
-- Bosphorus — Bosporus | Golden Horn | Dardanelles
+- Bosphorus — Bosporus
+- Golden Horn
+- Dardanelles
 - Bursa — Edirne | Adrianople
 - Smyrna — İzmir
 - Ottoman Turkish — Ottoman language | Osmanlıca
@@ -121,7 +123,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Timar — Timar system | Land grants
 - Akçe — Kuruş | Lira | Para | Sultani
 - Kanunname — Kanun | Law code
-- Sharia — Kadı | Qadi | Judges
+- Sharia
+- Kadı — Qadi | Judges
 - Sheikh ul-Islam — Şeyhülislam | Mufti
 - Coffee ban — Murad IV's ban
 

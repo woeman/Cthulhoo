@@ -6,7 +6,7 @@ Rules: Any gadget or machine that commonly pairs with other devices using Blueto
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (76 answers)
+## Accepted now (77 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -49,7 +49,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stylus — Apple Pencil | S Pen | Smart pen
 - VR headset — Virtual reality headset | Meta Quest | Oculus | Oculus Quest | Quest
 
-### Tier 3: known to fans (36)
+### Tier 3: known to fans (37)
 
 - Turntable — Record player | Hi-fi | Stereo | Amplifier | Receiver
 - Radio — Clock radio | Digital radio | DAB radio
@@ -58,7 +58,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barcode scanner — Scanner | Handheld scanner
 - Card reader — EFTPOS machine | Eftpos | Payment terminal | Square reader
 - Smart ring — Oura ring
-- Smart thermostat — Thermostat | Air conditioner | Aircon | Heat pump
+- Smart thermostat — Thermostat
+- Air conditioner — Aircon | Heat pump
 - Robot vacuum — Robot vacuum cleaner | Roomba | Robovac
 - Smart fridge — Fridge | Washing machine | Dishwasher | Oven | Coffee machine
 - Smart plug — Power point | Smart switch

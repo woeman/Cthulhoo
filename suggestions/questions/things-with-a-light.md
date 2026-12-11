@@ -6,7 +6,7 @@ Rules: Any machine, vehicle, gadget, appliance or place that has its own light (
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (75 answers)
+## Accepted now (79 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Christmas tree — Fairy lights | Christmas lights | Tree lights
 - TV — Television | Telly | Screen
 
-### Tier 2: common (40)
+### Tier 2: common (44)
 
 - Computer — Laptop | Keyboard | Gaming keyboard | Monitor
 - Plane — Aeroplane | Airplane | Jet | Helicopter
@@ -48,7 +48,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fish tank — Aquarium
 - Kettle — Toaster | Coffee machine | Washing machine | Dishwasher | Air fryer
 - Power board — Power point | Charger | Phone charger | Power bank
-- Router — Wi-Fi router | Modem | Printer
+- Router — Wi-Fi router | Modem
+- Printer
 - Speaker — Smart speaker | Alexa | Google Home
 - Fan — Ceiling fan | Air conditioner | Air con
 - Billboard — Neon sign | Sign | Shop sign | Scoreboard
@@ -56,14 +57,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pedestrian crossing — Walk sign | Crossing button
 - Runway — Airport | Control tower
 - Stadium — Stadium lights | Floodlights | Cricket ground
-- Ferris wheel — Carnival ride | Carousel | Merry-go-round | Fun park | Luna Park
+- Ferris wheel — Carnival ride
+- Carousel — Merry-go-round
+- Luna Park — Fun park
 - Theatre — Cinema | Movie theatre | Projector
 - Microscope — Magnifying glass with light
 - Dentist chair — Dentist | Operating theatre
 - Mirror — Makeup mirror | Bathroom mirror
 - Satellite — Space station | ISS | Rocket
 - Drone — Remote control car | RC car
-- Kindle — E-reader | Tablet | iPad
+- Kindle — E-reader
+- Tablet — iPad
 - Firefly — Fireflies | Glow-worm | Glowworms
 - Anglerfish — Lantern fish | Jellyfish
 - Sun — Moon | Stars

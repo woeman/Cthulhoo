@@ -6,7 +6,7 @@ Rules: Any food or dish normally eaten with a spoon rather than a fork or finger
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (99 answers)
+## Accepted now (101 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mousse — Chocolate mousse | Mouse | Moose
 - Stew — Stews | Beef stew | Irish stew | Casserole
 
-### Tier 2: common (53)
+### Tier 2: common (55)
 
 - Curry — Dal | Dahl | Dhal | Daal | Lentil soup | Curry and rice
 - Chilli con carne — Chili con carne | Chilli | Chili
@@ -38,7 +38,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Baked beans — Beans on toast | Baked beanz | Bakes beans
 - Spaghetti in a tin — Tinned spaghetti | Spaghetti hoops | Spagetti
 - Congee — Jook | Rice porridge | Juk
-- Laksa — Pho | Ramen | Noodle soup | Udon soup
+- Noodle soup — Laksa | Pho | Ramen | Udon soup
 - Miso soup — Miso
 - Tom yum — Tom yum soup | Tom yam
 - French onion soup — Onion soup
@@ -76,7 +76,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Apple sauce — Stewed apple | Stewed fruit | Compote
 - Jam — Lemon curd | Marmalade
 - Cottage cheese — Ricotta | Quark
-- Brownie sundae — Banana split | Knickerbocker glory
+- Brownie sundae
+- Banana split
+- Knickerbocker glory
 - Bolognese — Spag bol | Spaghetti bolognese
 
 ### Tier 3: known to fans (35)
@@ -102,7 +104,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Junket
 - Blancmange — Blamange | Blancmanger
 - Semolina — Semolina pudding | Cream of wheat
-- Jam roly-poly — Treacle sponge | Sponge pudding | Steamed pudding
+- Steamed pudding — Jam roly-poly | Treacle sponge | Sponge pudding
 - Sticky toffee pudding — Sticky date
 - Summer pudding
 - Bread pudding

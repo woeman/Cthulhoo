@@ -27,7 +27,9 @@ section: Skeleton
 2 Metacarpals | Metacarpal
 2 Phalanges | Phalanx | Finger bones
 2 Scaphoid
-2 Cuticle | Cuticles | Nail bed | Lunula | Half-moon
+2 Cuticle | Cuticles
+2 Nail bed
+2 Lunula | Half-moon
 2 Back of the hand
 2 Webbing | Web of the hand
 2 Veins | Vein | Arteries
@@ -44,7 +46,8 @@ section: Skeleton
 2 Hand muscles | Lumbricals | Interossei
 2 Skin | Hair | Arm hair
 2 Lines on the palm | Palm lines | Heart line | Life line
-2 Clavicle | Collarbone | Scapula | Shoulder blade
+2 Clavicle | Collarbone
+2 Scapula | Shoulder blade
 3 Anatomical snuffbox :: The anatomical snuffbox is the hollow at the base of the thumb when you stretch it out. People once sniffed snuff from it.
 3 Hypothenar eminence
 6 Olecranon :: The olecranon is the bony point of your elbow: the top end of the ulna, which hooks around the humerus.

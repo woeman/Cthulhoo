@@ -6,7 +6,7 @@ Rules: Any part of a car, or anything people usually keep or use in a car, by it
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (97 answers)
+## Accepted now (111 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Door — Doors | Car door | Car doors
 - Horn — Car horn | Beep | Beeper
 
-### Tier 2: common (37)
+### Tier 2: common (51)
 
 - Windscreen wipers — Wipers | Wiper | Windshield wipers | Window wipers
 - Headlights — Headlight | Lights | Tail lights | Brake lights | Indicators | Indicator | Blinker | Blinkers | Fog lights | High beam | Hazard lights
@@ -37,13 +37,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Petrol — Fuel | Gas | Diesel | Petrol tank | Fuel tank | Battery | Car battery | Electric charger | Charging cable
 - Air conditioning — Air con | AC | Heater | Fan | Vents | Air vents | Demister
 - Sun visor — Sun visors | Visor | Sunshade | Window shade
-- GPS — Sat nav | Navigation | Map | Maps | Street directory | Phone holder | Phone mount
+- GPS — Sat nav | Navigation | Map | Maps
+- Phone holder — Phone mount
+- Street directory
 - Phone — Phone charger | Charger | USB cable | Bluetooth | Car charger | Phone cable
 - Air freshener — Car air freshener | Little tree air freshener | Little trees
 - Tissues — Tissue box | Wet wipes | Wipes | Napkins | Serviettes | Paper towel | Hand sanitiser | Hand sanitizer
 - Rubbish — Wrappers | Chip packets | Lolly wrappers | Crumbs | Receipts | Parking tickets | Coins | Loose change | Toll pass | E-tag | E-toll tag
 - Water bottle — Drink bottle | Drinks | Snacks | Lollies | Chips | Takeaway | Fast food | Coffee cup | Coffee
-- Sunglasses — Sunnies | Hat | Umbrella | Brolly | Jacket | Blanket | Pillow | Travel pillow
+- Sunglasses — Sunnies
+- Hat
+- Umbrella — Brolly
+- Jacket
+- Blanket
+- Pillow — Travel pillow
 - Toys — Toy | Books | Colouring books | iPad | Tablet | Headphones | Games | Car games | I spy | Movies
 - Kids — Children | Baby | Babies | Family | Mum | Dad | Driver | Passenger | Passengers | Dog | Dog in the back
 - Shopping bags — Shopping | Groceries | Reusable bags | Green bags | Esky | Cooler
@@ -54,10 +61,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Exhaust — Exhaust pipe | Muffler | Tail pipe
 - Wheel arch — Mudflaps | Hubcaps | Hubcap | Rims | Alloy wheels | Mag wheels | Mags
 - Airbag — Airbags
-- Armrest — Headrest | Floor mats | Car mats | Mats | Carpet | Sunroof | Moonroof | Roof | Child lock
+- Armrest — Head rest
+- Floor mats — Car mats | Mats | Carpet
+- Sunroof — Moonroof | Roof
+- Child lock
 - Brake fluid — Oil | Engine oil | Coolant | Water | Windscreen washer | Washer fluid | Radiator | Fan belt | Spark plugs | Spark plug | Pistons | Alternator | Gearbox oil | Dipstick | Air filter
 - Camera — Reversing camera | Reverse camera | Parking sensors | Dash cam | Screen | Touchscreen | Cruise control
-- Bumper sticker — Stickers | Baby on board sign | Fluffy dice | Dice | Bobblehead | Nodding dog | Hula girl | Car flag
+- Bumper sticker — Stickers
+- Baby on board sign
+- Fluffy dice — Dice
+- Bobblehead — Nodding dog | Hula girl
+- Car flag
 - Bike rack — Bike | Bikes | Surfboard | Surfboards | Roof box | Trailer | Caravan | Kayak
 - Sick bag — Bucket | Vomit bag | Car sickness | Plastic bag
 - Fuel cap — Petrol cap | Fuel flap | Petrol flap | Charging port

@@ -6,7 +6,7 @@ Rules: Anything sold at a farmers' market, craft market, night market or weekend
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (63 answers)
+## Accepted now (66 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,14 +23,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jam — Jams | Preserves | Marmalade | Chutney | Relish | Pickles
 - Cheese — Cheeses | Fetta | Feta | Brie | Goat's cheese | Cheddar
 
-### Tier 2: common (37)
+### Tier 2: common (40)
 
 - Sausage sizzle — Sausage | Sausages | Snag | Snags | Bacon and egg roll | Bacon and egg rolls
 - Meat — Steak | Lamb | Chicken | Pork | Mince | Butcher | Beef
 - Fish — Seafood | Prawns | Oysters | Smoked salmon | Mussels
 - Cakes — Cake | Slices | Biscuits | Cookies | Brownies | Muffins | Cupcakes | Lamingtons | Scones
 - Pastries — Croissants | Croissant | Danishes | Pies | Pie | Quiche | Sausage rolls
-- Doughnuts — Donuts | Hot jam donuts | Jam doughnuts | Churros | Crepes | Pancakes | Poffertjes
+- Doughnuts — Donuts | Hot jam donuts | Jam doughnuts
+- Churros
+- Crepes
+- Pancakes — Poffertjes
 - Olive oil — Olives | Dips | Hummus | Pesto | Tapenade
 - Nuts — Macadamias | Almonds | Pecans | Peanuts | Cashews | Walnuts
 - Juice — Fresh juice | Orange juice | Smoothie | Smoothies | Lemonade | Kombucha | Cold drinks | Sugarcane juice

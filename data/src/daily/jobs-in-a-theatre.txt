@@ -60,7 +60,10 @@ rules: Any job done on stage, backstage, front of house or in the office of a li
 2 Automation operator | Automation | Stage automation
 2 Electrician | Sparky | Theatre electrician
 2 Mic technician | Radio mic tech | RF technician | Mic tech
-2 Orchestrator | Arranger | Composer | Lyricist | Songwriter
+2 Orchestrator | Arranger
+2 Composer
+2 Lyricist
+2 Songwriter
 2 Rehearsal director | Dance captain | Resident director | Associate director | Assistant director
 2 Company manager | Tour manager
 2 Cloakroom attendant | Cloakroom | Coat check

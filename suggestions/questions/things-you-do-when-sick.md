@@ -6,7 +6,7 @@ Rules: Anything people do, take, use or eat to feel well again when they have a 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (75 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thermometer — Take your temperature | Temperature | Thermomiter
 - Blanket — Blankets | Doona | Duvet | Quilt | Rug
 
-### Tier 2: common (50)
+### Tier 2: common (58)
 
 - Tablets — Pills | Panadol | Paracetamol | Nurofen | Ibuprofen | Painkillers | Tylenol | Aspirin
 - Cough syrup — Cough medicine | Cough mixture | Syrup | Cough lollies | Lozenges | Throat lozenges | Strepsils | Cough drops
@@ -32,7 +32,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hot water bottle — Heat pack | Wheat bag | Hot pack
 - Ice pack — Cold compress | Cold flannel | Wet face washer | Washcloth
 - Watch TV — TV | Television | Movies | Watch movies | Netflix | Cartoons
-- Read — Read a book | Books | Comics
+- Read — Read a book | Books | Comics | Reading
 - Video games — Play games | iPad | Tablet | Phone
 - Wash your hands — Hand washing | Handwash | Hand sanitiser | Hand sanitizer | Sanitiser
 - Cover your cough — Cough into your elbow | Sneeze into your elbow
@@ -42,18 +42,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Prescription — Script
 - Vitamins — Vitamin C | Vitamin tablets | Zinc
 - Orange juice — Juice | OJ
-- Hydrolyte — Electrolytes | Gastrolyte | Sports drink | Lemonade | Flat lemonade | Ginger ale | Ice blocks | Icy poles | Hydralyte
+- Hydrolyte — Electrolytes | Gastrolyte | Hydralyte
+- Lemonade — Flat lemonade
+- Ginger ale
+- Icy poles — Ice blocks
+- Sports drink
 - Toast — Dry toast | Crackers | Plain crackers | Jatz | Rice | Bananas | Dry biscuits
 - Bucket — Spew bucket | Sick bucket | Vomit bucket | Bowl
-- Steam — Steam inhalation | Hot shower | Shower | Bath
+- Steam — Steam inhalation | Hot shower | Shower | Bath | Steaming
 - Vapour rub — Vicks | Vicks VapoRub | Vapor rub
 - Nasal spray — Nose spray | Saline spray | Decongestant
 - Inhaler — Puffer | Ventolin
 - Gargle — Gargle salt water | Salt water gargle
 - Sore throat spray — Throat spray
 - Cuddle — Cuddles | Hugs | Teddy | Teddy bear | Pet
-- Pyjamas — Pajamas | PJs | Jammies | Trackies | Dressing gown
-- Ugg boots — Uggs | Slippers | Socks | Warm socks
+- Pyjamas — Pajamas | PJs | Jammies
+- Trackies
+- Dressing gown
+- Ugg boots — Uggs
+- Slippers
+- Socks — Warm socks
 - Pillow — Pillows | Extra pillow
 - Couch — Sofa | Lie on the couch | Lounge
 - Fan — Air conditioner | Open the window | Fresh air
@@ -73,16 +81,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Porridge — Congee | Jook
 - Ginger — Garlic | Chilli
 - Sleep in — Lie in | Stay in pyjamas
-- Cry — Moan | Complain | Whinge
+- Cry — Moan | Complain | Whinge | Crying
 - Cough — Sneeze | Blow nose | Sniffle
 
-### Tier 3: known to fans (14)
+### Tier 3: known to fans (19)
 
 - Get better — Recover | Get well | Heal
 - Get well card — Get well soon card | Flowers | Grapes
 - Puzzle — Jigsaw | Colouring in | Colouring book | Drawing
-- Audiobook — Podcast | Music | Radio
-- Humidifier — Diffuser | Eucalyptus oil | Eucalyptus
+- Audiobook
+- Podcast
+- Music
+- Radio
+- Humidifier
+- Eucalyptus oil — Eucalyptus
+- Diffuser
 - Neti pot — Sinus rinse | Saline rinse
 - Throat lozenge — Butter menthol | Fisherman's Friend
 - Chicken broth — Bone broth | Broth | Miso soup

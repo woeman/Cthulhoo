@@ -6,7 +6,7 @@ Rules: Any kind of pants, trousers, shorts or leggings, by style, fabric, nickna
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (89 answers)
+## Accepted now (90 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,10 +23,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dress pants — Suit pants | Suit trousers | Slacks | Dress trousers | Work pants | Formal pants
 - School shorts — School pants | Grey shorts | Uniform shorts | Uniform pants
 
-### Tier 2: common (49)
+### Tier 2: common (50)
 
 - Skinny jeans — Skinnies | Skinny pants | Skinny jean
-- Flares — Flared jeans | Flared pants | Bell-bottoms | Bootcut | Bootleg | Kick flares
+- Flares — Flared jeans | Flared pants | Bell-bottoms | Boot cut | Kick flares
+- Bootleg
 - Mom jeans — Mum jeans | Boyfriend jeans | Straight-leg jeans | Straight leg | Wide-leg jeans | Baggy jeans | Baggies | Relaxed fit
 - Stubbies — Stubbie shorts | Stubbies shorts
 - Footy shorts — Football shorts | Soccer shorts | Basketball shorts | Gym shorts | Running shorts | Sports shorts | Athletic shorts

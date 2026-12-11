@@ -44,7 +44,8 @@ section: Data
 4 Life satisfaction | Gross National Happiness | World Happiness Report
 4 Likert scale | Rating scale | 1 to 10 | Star rating | Scale of 1 to 5
 4 Dream job | Future plans | What you want to be
-4 Superstitions | Belief in ghosts | Aliens | UFOs | Ghosts
+4 Superstitions | Belief in ghosts | Ghosts
+4 Aliens | UFOs
 5 Kinsey survey | Gallup poll | Gallup | Newspoll | Roy Morgan | Essential poll | Resolve poll
 6 Mass Observation :: A British project from 1937 in which volunteers recorded everyday life in diaries and reports: one of the biggest surveys of ordinary life ever made.
 x Password | PIN | Bank details :: A real survey should never ask for these.

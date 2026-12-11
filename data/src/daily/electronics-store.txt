@@ -69,14 +69,17 @@ rules: Any device, gadget, accessory or appliance commonly sold at a big electro
 2 Walkie-talkies | Walkie talkies | Two-way radio | UHF radio
 3 Graphics card | GPU | Video card | Graphics cards
 3 RAM | Memory
-3 Motherboard | CPU | Processor | Power supply | PC parts | Computer parts | PC case
+3 Computer parts | Motherboard | CPU | Processor | Power supply | PC parts | PC case
 3 Gaming PC | Gaming laptop
 3 Streaming stick | Chromecast | Apple TV | Fire Stick | Fire TV Stick | Roku
 3 Set-top box | Set top box | Foxtel box | Freeview box
 3 Antenna | TV antenna | Aerial
 3 TV wall mount | Wall mount | TV bracket | TV stand
 3 Surge protector
-3 Tripod | Selfie stick | Gimbal | Ring light
+3 Tripod
+3 Selfie stick
+3 Gimbal
+3 Ring light
 3 Camera lens | Lens | Lenses
 3 Synthesiser | Synthesizer | Keyboard piano | Digital piano | Electric keyboard
 3 Electric guitar | Amp | Amplifier | Guitar amp
@@ -93,7 +96,9 @@ rules: Any device, gadget, accessory or appliance commonly sold at a big electro
 3 Laminator
 3 Electric blanket | Heated throw
 3 Dehumidifier | Humidifier | Air purifier
-3 Rice cooker | Slow cooker | Pressure cooker | Instant Pot | Multicooker
+3 Rice cooker
+3 Slow cooker
+3 Pressure cooker | Instant Pot | Multicooker
 3 Juicer | Juice extractor
 3 Waffle maker | Pancake maker | Popcorn maker | Ice cream maker | Fairy floss machine
 3 Massage gun | Massager

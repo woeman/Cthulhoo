@@ -14,7 +14,9 @@ rules: Any real word, process, zone, tool or idea from oceanography and marine s
 1 Seabed | Sea floor | Seafloor | Ocean floor | Sea bed
 1 Submarine | Submarines | Sub | Submersible
 1 Pressure | Water pressure
-2 Phytoplankton | Zooplankton | Krill
+2 Phytoplankton
+2 Zooplankton
+2 Krill
 2 Algae | Seaweed | Kelp | Kelp forest
 2 Gulf Stream
 2 East Australian Current | EAC
@@ -152,7 +154,9 @@ rules: Any real word, process, zone, tool or idea from oceanography and marine s
 3 Wavelength | Wave height | Wave period | Fetch
 3 Rogue wave | Rogue waves
 3 Swash | Backwash
-3 Groyne | Seawall | Breakwater
+3 Groyne
+3 Seawall
+3 Breakwater
 3 Longshore drift
 3 Spit | Tombolo
 3 Sea stack | Sea arch | Sea cave

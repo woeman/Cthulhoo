@@ -6,7 +6,7 @@ Rules: Anything you use, do or see at bedtime or while sleeping, by its everyday
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (94 answers)
+## Accepted now (99 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,12 +23,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dreams — Dream | Dreaming | Nightmare | Nightmares | Bad dream | Good dream
 - Night light — Lamp | Bedside lamp
 
-### Tier 2: common (40)
+### Tier 2: common (45)
 
 - Lullaby — Lullabies | Lulaby | Song | Singing | Twinkle Twinkle Little Star | Rock-a-bye Baby | Brahms' lullaby
 - Goodnight — Night night | Nighty night | Sleep tight | Goodnight kiss | Kiss goodnight | Sweet dreams
 - Hug — Hugs | Cuddle | Cuddles | Snuggle | Snuggles | Tuck in | Tucked in | Tucking in
-- Bath — Bath time | Shower | Bubble bath | Wash face | Washing face
+- Bath — Bath time | Shower | Bubble bath | Wash face | Washing face | Bathing
 - Toilet — Go to the toilet | Wee | Last wee | Potty
 - Glass of water — Water | Drink of water | Warm milk | Milk | Cup of milk | Hot chocolate | Milo | Chamomile tea | Sleepy tea
 - Moon — Stars | Night sky | Dark | Darkness | Night | Night time
@@ -36,11 +36,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alarm clock — Alarm | Clock | Wake up | Waking up | Morning
 - Yawn — Yawning | Yawns | Tired | Sleepy eyes | Rubbing eyes
 - Snore — Snoring | Snores | Zzz | Zzzz
-- Slippers — Bed socks | Socks | Dressing gown | Robe | Bathrobe | Ugg boots
+- Slippers
+- Bed socks — Socks
+- Dressing gown — Robe | Bathrobe
+- Ugg boots
 - Sheets — Sheet | Bed sheets | Fitted sheet | Flannelette sheets | Mattress | Mattress protector
 - Electric blanket — Hot water bottle | Wheat bag | Heat pack
 - Monster under the bed — Monsters | Monster | Boogeyman | Bogeyman | Under the bed | Closet monster
-- Prayers — Saying prayers | Prayer
+- Prayers — Saying prayers | Prayer | Say prayers
 - Tooth fairy — Lost tooth
 - Sandman — Mr Sandman | Sleep in your eyes | Eye crust
 - Counting sheep — Count sheep | Sheep
@@ -58,7 +61,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Phone — Phone charger | Charger | Tablet | iPad | Screen time | Phone off
 - Dog — Cat | Pet | Pets | Dog in the bed | Cat on the bed
 - Mum — Mom | Dad | Parents | Mummy | Daddy | Grandma | Grandpa | Babysitter
-- Hairbrush — Brush hair | Hair tie | Plait | Braid | Bonnet | Hair bonnet
+- Hairbrush — Brush hair
+- Plait — Braid | Hair tie
+- Bonnet — Hair bonnet
 - Floss — Flossing | Mouthwash | Retainer | Plate
 - Stuffed bunny — Bunny | Comfort blanket | Security blanket | Blankie toy | Comforter toy
 - Goodnight Moon — Where the Wild Things Are | The Very Hungry Caterpillar | The Gruffalo | Guess How Much I Love You | Peppa Pig | Bluey

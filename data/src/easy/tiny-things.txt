@@ -22,15 +22,29 @@ rules: Anything very small, as people usually picture it: tiny animals, objects,
 2 Snail | Snails | Baby snail | Slug | Worm | Worms | Earthworm | Inchworm | Caterpillar
 2 Hummingbird | Hummingbirds | Bee hummingbird | Wren | Fairy wren | Finch | Sparrow | Pardalote | Thornbill | Silvereye | Robin
 2 Hamster | Hamsters | Gerbil | Guinea pig | Rat | Shrew | Pygmy shrew | Mole | Bat | Little bat
-2 Chick | Chicks | Duckling | Ducklings | Kitten | Kittens | Puppy | Puppies | Bunny | Baby rabbit | Joey | Joeys | Baby kangaroo | Baby animals
+2 Baby animals | Chick | Chicks | Duckling | Ducklings | Kitten | Kittens | Puppy | Puppies | Bunny | Baby rabbit | Joey | Joeys | Baby kangaroo
 2 Frog | Frogs | Tadpole | Tadpoles | Baby frog | Froglet | Tree frog
 2 Goldfish | Guppy | Guppies | Tiny fish | Minnow | Minnows | Neon tetra | Tetra | Seahorse | Seahorses | Pygmy seahorse | Shrimp | Krill | Plankton | Sea monkey | Sea monkeys | Brine shrimp
 2 Gecko | Geckos | Baby lizard | Skink | Skinks | Chameleon
 2 Bee | Bees | Honey bee | Native bee | Wasp | Fly | Flies | Butterfly | Moth
-2 Lego | Lego piece | Lego brick | Tiny Lego | Lego minifigure | Minifigure | Minifig | Polly Pocket | Shopkins | Toy soldier | Toy soldiers | Marble | Marbles | Dollhouse | Doll's house | Dollhouse furniture | Matchbox car
+2 Lego | Lego piece | Lego brick | Tiny Lego | Lego minifigure | Minifigure | Minifig
+2 Polly Pocket
+2 Shopkins
+2 Toy soldier | Toy soldiers
+2 Marble | Marbles
+2 Dollhouse | Doll's house | Dollhouse furniture
+2 Matchbox car
 2 Sprinkles | Hundreds and thousands | Fairy bread sprinkles | Salt | Salt crystal | Sugar | Grain of sugar | Grain of rice | Rice | Pepper
 2 Pea | Peas | Lentil | Lentils | Blueberry | Blueberries | Grape | Grapes | Raisin | Raisins | Currant | Currants | Cherry tomato | Baby carrot | Corn kernel | Popcorn kernel | Tic Tac | Tic Tacs | Mini M&Ms | Smarties | Nerds | Jelly beans | Mini eggs
-2 Freckle | Freckles | Pimple | Splinter | Eyelash | Eyelashes | Hair | Toenail | Baby tooth | Baby teeth | Pinky finger | Little finger | Pinkie | Little toe | Baby toe
+2 Freckle | Freckles
+2 Pimple
+2 Splinter
+2 Eyelash | Eyelashes
+2 Hair
+2 Toenail
+2 Baby tooth | Baby teeth
+2 Little finger | Pinky finger | Pinkie
+2 Little toe | Baby toe
 2 Cell | Cells | Blood cell | Red blood cell | White blood cell | Skin cell | Egg cell
 2 Snowflake | Snowflakes | Raindrop | Raindrops | Dew drop | Dewdrop | Droplet | Bubble | Bubbles | Spark | Sparks
 2 Far away star | Distant star | Star in the sky
@@ -43,9 +57,38 @@ rules: Anything very small, as people usually picture it: tiny animals, objects,
 2 Pebble | Pebbles | Stone | Small stone | Gravel | Rock | Little rock
 2+ Tinker Bell / Tinkerbell | Thumbelina | Tom Thumb | The Borrowers / Borrowers / Arrietty | Lilliputians | Ant-Man / Antman | Stuart Little | Remy | Jerry / Jerry the mouse | Mickey Mouse | Minions | Smurfs / Smurf | Fairy / Fairies / Pixie / Pixies | Elf / Elves | Leprechaun | Gnome / Garden gnome
 2 Tooth Fairy
-2 Bonsai | Bonsai tree | Moss | Clover | Daisy | Tiny flower | Forget-me-not | Bud | Buds | Sprout | Sprouts | Seedling | Seedlings | Leaf | Acorn | Pollen
-2 Chihuahua | Chihuahuas | Pomeranian | Teacup dog | Teacup pig | Miniature horse | Mini horse | Pygmy goat | Pygmy hippo | Dwarf rabbit | Mini pony | Shetland pony | Yorkie | Toy poodle | Pug
-2 Marmoset | Pygmy marmoset | Tarsier | Mouse lemur | Sugar glider | Pygmy possum | Feathertail glider | Honey possum | Dunnart | Planigale | Bilby
+2 Bonsai | Bonsai tree
+2 Moss
+2 Clover
+2 Daisy
+2 Forget-me-not
+2 Tiny flower
+2 Bud | Buds
+2 Seedling | Seedlings | Sprout | Sprouts
+2 Leaf
+2 Acorn
+2 Pollen
+2 Chihuahua | Chihuahuas
+2 Pomeranian
+2 Teacup dog
+2 Teacup pig
+2 Miniature horse | Mini horse | Mini pony | Shetland pony
+2 Pygmy goat
+2 Pygmy hippo
+2 Dwarf rabbit
+2 Yorkie
+2 Toy poodle
+2 Pug
+2 Marmoset | Pygmy marmoset
+2 Tarsier
+2 Mouse lemur
+2 Sugar glider
+2 Pygmy possum
+2 Feathertail glider
+2 Honey possum
+2 Dunnart
+2 Planigale
+2 Bilby
 2 Teaspoon | Thimble | Doll's teacup | Tiny cup | Shot glass | Egg cup
 2 Mini | Miniature | Miniatures | Model | Model train | Model car | Model plane | Model ship | Ship in a bottle
 3+ Amoeba | Paramecium | Tardigrade / Tardigrades / Water bear | Rotifer | Diatom / Diatoms | Algae | Yeast | Phytoplankton | Copepod / Copepods | Daphnia / Water flea

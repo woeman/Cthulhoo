@@ -6,7 +6,7 @@ Rules: Anything people commonly reserve or set up a time for in advance, from ta
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (67 answers)
+## Accepted now (79 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Concert — Concert tickets | Concert ticket | Gig | Gig tickets | Show
 - Movie — Movie tickets | Movies | Cinema | Cinema tickets | Film | Movie ticket
 
-### Tier 2: common (27)
+### Tier 2: common (28)
 
 - Taxi — Cab | Uber | Rideshare | Airport transfer | Shuttle | Taxy
 - Train — Train ticket | Train tickets | Train seat | Sleeper train
@@ -43,16 +43,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car service — Service | Mechanic | Car repair | Rego check | Pink slip | Roadworthy
 - Nails — Manicure | Nail appointment | Pedicure | Nail salon | Mani pedi
 - Sports match — Footy tickets | Game tickets | Match tickets | Sporting event | Grand final tickets
-- Airbnb — Holiday house | Holiday home | Holiday rental | Beach house | Cabin | Cottage | Shack
+- Holiday rental — Airbnb | Holiday house | Holiday home | Beach house | Cabin | Cottage | Shack
 - Cooking class — Class | Lesson | Lessons | Classes | Yoga class | Gym class | Dance class | Swimming lessons
-- Babysitter — Nanny | Childcare | Day care | Before school care | Vacation care
+- Babysitter — Nanny | Daycare
+- Childcare — Before school care | Vacation care
 - Tradesman — Tradie | Plumber | Electrician | Builder
 - Eye test — Optometrist | Eye check | Glasses fitting
 - Theme park — Theme park tickets | Zoo | Zoo tickets | Aquarium | Museum | Museum tickets | Gallery | Escape room
 - Seat — Seats | Aisle seat | Window seat | Seat on a plane
 - Ferry — Ferry ticket | Boat | Boat trip | Boat ride | Whale watching
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (41)
 
 - Bus ticket — Coach | Coach ticket | Long distance bus
 - Parking — Car park | Parking spot | Airport parking | Parking space
@@ -65,12 +66,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Conference — Conference ticket | Seminar | Workshop | Course
 - Photographer — Photo shoot | Family photos
 - Caterer — Catering | Cake | Birthday cake | Wedding cake
-- DJ — Band | Entertainer | Clown | Magician | Jumping castle | Bouncy castle
+- DJ
+- Band
+- Entertainer — Clown | Magician
+- Jumping castle — Bouncy castle
 - Limo — Limousine | Wedding car | Formal car
 - Lawyer — Solicitor | Accountant | Tax agent | Financial adviser | Financial advisor
 - Counsellor — Counselor | Psychologist | Therapist | Therapy
 - Tattoo — Tattoo appointment | Tattoo artist | Piercing | Ear piercing
-- Pet sitter — Dog sitter | Kennel | Kennels | Cattery | Dog walker | Dog groomer | Grooming
+- Pet sitter — Dog sitter
+- Kennel — Kennels | Cattery
+- Dog walker
+- Dog groomer — Grooming
 - Cleaner — Cleaners | Carpet cleaning | House cleaner | Window cleaner
 - Exam — Test | Sitting an exam | Citizenship test
 - Passport appointment — Passport interview | Visa appointment | Visa | Embassy appointment
@@ -80,7 +87,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kayak — Kayak hire | Bike hire | Boat hire | Surf lesson | Surf lessons
 - High tea — Brunch | Lunch | Christmas lunch | Christmas party | Work party
 - Cabin on a ship — Cabin berth | Berth | Sleeper | Sleeping car
-- Glamping — Safari | Safari tent | Lodge | Resort | Bed and breakfast | B&B | Hostel
+- Glamping
+- Safari — Safari tent
+- Lodge
+- Resort
+- Bed and breakfast — B&B
+- Hostel
 - Driving range — Mini golf | Putt putt | Bowling | Bowling lane | Laser tag | Go karts
 - Polling booth — Postal vote | Early voting
 - Delivery — Delivery slot | Click and collect | Grocery delivery | Home delivery

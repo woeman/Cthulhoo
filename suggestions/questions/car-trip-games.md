@@ -29,9 +29,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Would you rather — Wood you rather
 - Celebrity heads — Heads Up
 - Alphabet game — ABC game | Alphabet | A to Z
-- Counting cows — Cows on my side | Count the cows | My side your side
-- Counting cars — Car counting | Counting red cars | Count the cars | Car colours
-- Getting trucks to honk — Truck honking | Honk the horn | Truck horn
+- Counting cows — Cows on my side | Count the cows | My side your side | Count cows
+- Counting cars — Car counting | Counting red cars | Count the cars | Car colours | Count cars
+- Getting trucks to honk — Truck honking | Honk the horn | Truck horn | Get trucks to honk
 - Rock paper scissors — Paper scissors rock | Scissors paper rock | Roshambo
 - Thumb war — Thumb wars | Thumb wrestling
 - Hangman
@@ -41,8 +41,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Storytelling — Make up a story | Story chain | Once upon a time
 - Word association — Word chain | Last letter game | Word games
 - Categories — Category game
-- Colouring in — Colouring | Coloring | Colouring book
-- Drawing — Doodling | Sketching
+- Colouring in — Colouring | Coloring | Colouring book | Colour
+- Drawing — Doodling | Sketching | Draw
 - Activity book — Sticker book | Puzzle book | Stickers
 - Word search — Word find
 - Crossword — Crosswords | Sudoku
@@ -52,9 +52,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rubik's cube
 - Fidget toys — Fidget spinner | Fidget
 - Looking out the window — Window watching | Sightseeing | Looking at the view | Scenery
-- Spotting animals — Kangaroo spotting | Spot a kangaroo | Counting kangaroos | Animal spotting
+- Spotting animals — Kangaroo spotting | Spot a kangaroo | Counting kangaroos | Animal spotting | Spot animals
 - Waving at people — Waving at cars | Waving
-- Map reading — Navigating | Reading the map | Following the map
+- Map reading — Navigating | Reading the map | Following the map | Read the map
 - Quiet game — Silent game | Who can be quiet longest
 - Name that tune — Guess the song | Song quiz
 - Trivia — Quiz | Quizzes | Quiz questions | General knowledge
@@ -65,10 +65,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cat's cradle — String games
 - Fortune teller — Paper fortune teller | Chatterbox | Cootie catcher
 - Origami — Paper folding
-- Knitting — Crochet
-- Talking — Chatting | Conversation | Having a chat
-- Daydreaming — Thinking | Staring into space
-- Spotting big things — Big things | Big Banana | Big Merino | Big Prawn
+- Knitting — Crochet | Knit
+- Talking — Chatting | Conversation | Having a chat | Talk
+- Daydreaming — Thinking | Staring into space | Daydream
+- Spotting big things — Big things | Big Banana | Big Merino | Big Prawn | Spot big things
 - I went to the market — Granny went to market | I packed my suitcase | Grandma's trunk | Going on a picnic
 - Yes no game — Yes or no game
 - Fizz buzz — Buzz
@@ -77,7 +77,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lego — Building Lego
 - Toys — Playing with toys | Soft toy
 - Simon says
-- Counting trucks — Spot the truck
+- Counting trucks — Spot the truck | Count trucks
 - Homework — Doing homework
 - Spot the state plates — Interstate plates | State plates
 - Mad Libs
@@ -95,7 +95,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Plane spotting
 - Counting bridges
 - Tunnel breath — Holding breath in tunnels
-- Nail painting — Painting nails
+- Nail painting — Painting nails | Paint nails
 - Brain teasers
 
 ### Tier 6: rare jackpots (1)

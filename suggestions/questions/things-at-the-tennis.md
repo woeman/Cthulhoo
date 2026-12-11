@@ -6,7 +6,7 @@ Rules: Anything you would see, hear, eat, wear or do at a tennis match, on court
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (39 answers)
+## Accepted now (49 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,14 +23,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Crowd — Spectators | Fans | Audience | Clapping | Cheering | Applause
 - Serve — Serving | Ace | Aces | Double fault | Fault | Let
 
-### Tier 2: common (22)
+### Tier 2: common (25)
 
 - Lines — Baseline | Service line | Tramlines | Sideline | Service box
 - Hawk-Eye — Challenge | Replay | Electronic line calling | Out call | Out!
 - Towel — Towels | Sweatband | Sweatbands | Headband | Wristband | Wristbands
 - Water bottle — Drinks | Sports drink | Water | Bananas | Banana | Energy gel
 - Players' chairs — Benches | Umbrella | Ice towel | Ice vest
-- Visor — Cap | Hat | Hats | Sunglasses | Sunnies | Sunscreen
+- Visor
+- Cap — Hat | Hats
+- Sunglasses — Sunnies
+- Sunscreen
 - Tennis shoes — Sneakers | Shoes | Socks
 - Tennis whites — Whites | Tennis skirt | Tennis dress | Shorts | Polo shirt | Outfits
 - Trophy — Trophies | Cup | Plate | Prize money | Cheque | Presentation
@@ -48,10 +51,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Autographs — Autograph | Giant tennis balls | Signed balls | Signing
 - Stands — Seats | Grandstand | Royal box | Tickets
 
-### Tier 3: known to fans (6)
+### Tier 3: known to fans (13)
 
 - String — Strings | Restringing | Grip | Overgrip | Vibration dampener | Dampener
-- Forehand — Backhand | Volley | Smash | Lob | Drop shot | Slice | Rally
+- Forehand
+- Backhand
+- Volley
+- Smash
+- Lob
+- Drop shot
+- Slice
+- Rally
 - Mexican wave — Wave
 - Statue — Statues | Champions walk
 - Net cord — Net sensor | Let sensor

@@ -390,14 +390,31 @@
   {
    "answer": "Pimple",
    "aliases": [
-    "Pimples",
-    "Wart",
-    "Warts",
-    "Bruise",
-    "Scab",
-    "Mole",
-    "Freckles"
+    "Pimples"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Wart",
+   "aliases": [
+    "Warts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bruise",
+   "tier": 2
+  },
+  {
+   "answer": "Scab",
+   "tier": 2
+  },
+  {
+   "answer": "Mole",
+   "tier": 2
+  },
+  {
+   "answer": "Freckles",
    "tier": 2
   },
   {
@@ -437,10 +454,16 @@
    "answer": "Giant sequoia",
    "aliases": [
     "Sequoia",
-    "Redwood",
-    "Mountain ash",
-    "Baobab"
+    "Redwood"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Mountain ash",
+   "tier": 3
+  },
+  {
+   "answer": "Baobab",
    "tier": 3
   },
   {
@@ -557,9 +580,12 @@
   {
    "answer": "Rafflesia",
    "aliases": [
-    "Corpse flower",
-    "Titan arum"
+    "Corpse flower"
    ],
+   "tier": 4
+  },
+  {
+   "answer": "Titan arum",
    "tier": 4
   },
   {

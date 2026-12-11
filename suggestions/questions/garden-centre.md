@@ -6,7 +6,7 @@ Rules: Any plant, seed, tool, garden supply or outdoor decoration commonly sold 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (118 answers)
+## Accepted now (133 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,15 +23,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Watering can — Watering cans | Water can
 - Hose — Garden hose | Hosepipe | Sprinkler | Sprinklers | Hose fittings | Hose reel | Hoses
 
-### Tier 2: common (68)
+### Tier 2: common (79)
 
 - Shovel — Spade | Shovels | Garden spade
 - Trowel — Hand trowel | Garden trowel
 - Rake — Rakes | Leaf rake
-- Secateurs — Pruners | Pruning shears | Clippers | Garden shears | Shears | Loppers | Hedge trimmers
+- Secateurs — Pruners | Pruning shears | Clippers | Garden shears | Shears
+- Loppers
+- Hedge trimmers
 - Gardening gloves — Gloves | Garden gloves
 - Wheelbarrow — Barrow
-- Hoe — Garden fork | Pitchfork | Fork | Weeder | Cultivator
+- Hoe
+- Garden fork — Fork
+- Pitchfork
+- Weeder
+- Cultivator
 - Roses — Rose bush | Rose
 - Herbs — Herb plants | Basil | Mint | Parsley | Rosemary | Coriander | Thyme | Chives
 - Vegetable seedlings — Veggie seedlings | Tomato plants | Tomato seedlings | Lettuce seedlings
@@ -51,7 +57,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fountain — Water feature | Pond | Pond pump | Fish pond | Water fountain
 - Wind chimes — Wind chime
 - Solar lights — Garden lights | Fairy lights | Lanterns | Path lights
-- Pavers — Paving stones | Stepping stones | Pebbles | Gravel | River stones | Decorative stones | Rocks
+- Pavers — Paving stones | Stepping stones
+- Pebbles — River stones | Decorative stones | Rocks
+- Gravel
 - Edging — Garden edging | Lawn edging | Border edging
 - Stakes — Garden stakes | Tomato stakes | Bamboo stakes | Trellis | Plant supports | Obelisk
 - Garden furniture — Outdoor furniture | Outdoor setting | Garden bench | Bench | Chairs
@@ -73,7 +81,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Garden hat — Sun hat | Wide-brim hat
 - Insect hotel — Bug hotel | Bee hotel
 - Seed raising mix — Seed tray | Seed trays | Propagator | Mini greenhouse | Greenhouse | Hothouse | Cloche
-- Coir — Coco peat | Coir peat | Peat moss | Peat | Sphagnum moss | Perlite | Vermiculite
+- Coir — Coco peat | Coir peat
+- Peat moss — Peat | Sphagnum moss
+- Perlite
+- Vermiculite
 - Lime — Garden lime | Dolomite | Gypsum | Clay breaker | Sulphur
 - Wetting agent — Saturaid | Soil wetter
 - Manure — Cow manure | Sheep manure | Chicken manure | Horse manure | Pelletised chicken manure | Dynamic Lifter
@@ -94,7 +105,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Seed potatoes — Seed garlic | Onion sets | Asparagus crowns
 - Chicken feed — Chook food | Layer pellets | Chicken coop | Chook pen
 
-### Tier 3: known to fans (39)
+### Tier 3: known to fans (43)
 
 - Espalier — Espaliered tree | Espalier fruit tree
 - Topiary — Topiary ball | Standard rose | Lollipop tree
@@ -133,7 +144,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Avocado tree — Mango tree | Apple tree | Peach tree | Plum tree | Cherry tree | Pear tree | Nectarine tree
 - Passionfruit vine — Grapevine | Kiwi fruit vine
 - Bamboo — Clumping bamboo
-- Yucca — Cordyline | Dracaena | Agave | Bird of paradise | Strelitzia
+- Yucca
+- Cordyline
+- Dracaena
+- Agave
+- Bird of paradise — Strelitzia
 - Hippeastrum — Amaryllis
 
 ### Tier 6: rare jackpots (1)

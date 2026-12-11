@@ -6,7 +6,7 @@ Rules: Any rule or policy commonly found in workplaces, from offices and shops t
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (87 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -58,7 +58,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Safety first — Work safely | Health and safety | OH&S | OHS | WHS | Work health and safety
 - Induction — Do your induction | Safety induction | Training
 
-### Tier 3: known to fans (36)
+### Tier 3: known to fans (37)
 
 - Two-person rule — Buddy system | Never work alone | Lone worker policy
 - Lockout tagout — LOTO | Isolate the power
@@ -83,7 +83,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hand sanitiser — Sanitise | Hand sanitizer | Sanitise your hands
 - Stay home when sick — Stay home if you're sick
 - No horseplay — No mucking around | No skylarking | No pranks
-- Seatbelts in work vehicles — Wear a seatbelt | Logbook | Vehicle logbook
+- Seatbelts in work vehicles — Wear a seatbelt
+- Logbook — Vehicle logbook
 - Speed limit on site — Site speed limit
 - Escorted visitors — Escort visitors
 - Hearing protection — Earmuffs | Earplugs | Ear protection

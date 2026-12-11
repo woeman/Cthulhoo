@@ -6,7 +6,7 @@ Rules: Any battle, place, person, weapon, object, idea or event closely linked w
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (94 answers)
+## Accepted now (96 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -69,7 +69,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Diggers — Digger | Tommies | Tommy | Doughboys | Poilus
 - War Horse — 1917 | All Quiet on the Western Front | Blackadder Goes Forth
 
-### Tier 3: known to fans (33)
+### Tier 3: known to fans (35)
 
 - Battle of Jutland — Jutland
 - Dreadnought — HMS Dreadnought | Dreadnoughts | Battleships
@@ -92,7 +92,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lee-Enfield — Rifle | Bayonet | Bayonets
 - Periscope — Trench periscope | Periscope rifle
 - Rats — Trench rats | Lice | Chats
-- Bully beef — Hardtack | Rum ration
+- Bully beef
+- Hardtack
+- Rum ration
 - Conscription — Conscription referendums | Conscripts
 - Mud — Duckboards | Sandbags | Dugout | Over the top
 - Carrier pigeons — Pigeons | Messenger dogs | War horses | Horses

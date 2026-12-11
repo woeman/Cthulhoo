@@ -22,7 +22,7 @@ rules: Anything you might see, find, eat or do on a tropical island or desert is
 2 Starfish | Sea star | Sea stars
 2 Dolphins | Dolphin
 2 Sharks | Shark | Reef shark
-2 Stingray | Stingrays | Manta ray | Ray
+2 Ray | Stingray | Stingrays | Manta ray
 2 Jellyfish
 2 Seagulls | Seagull | Gulls | Seabirds | Frigatebird | Booby | Boobies | Terns
 2 Parrot | Parrots | Macaw | Cockatoo
@@ -35,10 +35,12 @@ rules: Anything you might see, find, eat or do on a tropical island or desert is
 2 Mango | Mangoes | Mangos
 2 Papaya | Pawpaw | Paw paw
 2 Passionfruit | Passion fruit
-2 Lychee | Rambutan | Tropical fruit | Fruit
+2 Tropical fruit | Lychee | Rambutan | Fruit
 2 Fresh fish | Grilled fish | Seafood | Prawns | Lobster
 2 Fire | Campfire | Bonfire | Signal fire
-2 SOS | SOS sign | Message in a bottle | Bottle | Flare
+2 SOS | SOS sign
+2 Message in a bottle | Bottle
+2 Flare
 2 Footprints | Footprint | Footprints in the sand
 2 Sandcastle | Sand castle | Sandcastles
 2 Snorkel | Snorkelling | Snorkeling | Mask and snorkel | Flippers | Goggles
@@ -87,7 +89,7 @@ rules: Anything you might see, find, eat or do on a tropical island or desert is
 3 Pufferfish | Puffer fish | Blowfish
 3 Flying fish
 3 Whale | Whales | Humpback whale | Whale shark
-3 Dugong | Manatee | Sea cow
+3 Sea cow | Dugong | Manatee
 3 Fruit bat | Fruit bats | Flying fox | Flying foxes
 3 Giant tortoise | Tortoises
 3 Albatross

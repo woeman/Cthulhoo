@@ -6,7 +6,7 @@ Rules: Anything you would expect to find in a hotel or motel room or its bathroo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (68 answers)
+## Accepted now (73 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Soap — Shampoo | Conditioner | Body wash | Little shampoo | Mini shampoo | Toiletries | Lotion | Shower gel
 - Key card — Room key | Key | Card key | Swipe card
 
-### Tier 2: common (37)
+### Tier 2: common (42)
 
 - Blanket — Blankets | Doona | Duvet | Quilt | Bedspread | Comforter | Throw | Sheets | Bed sheets | Linen
 - Wardrobe — Closet | Cupboard | Coat hangers | Hangers | Clothes hangers
@@ -36,14 +36,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mirror — Mirrors | Full-length mirror | Makeup mirror
 - Hair dryer — Hair drier | Blow dryer
 - Iron — Ironing board | Iron and ironing board
-- Bathrobe — Robe | Dressing gown | Slippers | Hotel slippers
+- Bathrobe — Robe | Dressing gown
+- Slippers — Hotel slippers
 - Do not disturb sign — Do Not Disturb | DND sign | Please make up room sign
 - Bible — Gideon Bible | Holy Bible
 - Room service menu — Menu | Room service | Breakfast menu
 - Wi-Fi — Wifi password | Internet | Wi-fi card
-- Air conditioner — Air con | AC | Heater | Fan | Ceiling fan | Thermostat
+- Air conditioner — Air con | AC
+- Heater
+- Fan — Ceiling fan
+- Thermostat
 - Alarm clock — Clock | Clock radio | Bedside clock
-- Bedside table — Nightstand | Side table | Bedside drawer | Drawers | Chest of drawers
+- Bedside table — Nightstand | Side table | Bedside drawer
+- Chest of drawers — Drawers
 - Power point — Power points | Power socket | Plug | USB port | Charger | Adapter | Power adapter
 - Rubbish bin — Bin | Wastepaper basket | Trash can
 - Toilet paper — Toilet roll | Loo paper | Tissues | Tissue box | Kleenex

@@ -6,7 +6,7 @@ Rules: Anything pirates had, wore, said or did, or a famous pirate from history 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (129 answers)
+## Accepted now (132 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peg leg — Wooden leg
 - Captain Jack Sparrow — Jack Sparrow | Captain Sparrow | Pirates of the Caribbean
 
-### Tier 2: common (56)
+### Tier 2: common (59)
 
 - Pirate hat — Hat | Tricorn hat | Tricorn | Tricorne | Captain's hat | Bandana | Bandanna | Headscarf
 - Ahoy — Ahoy matey | Arr | Arrr | Arrgh | Argh | Aye | Aye aye | Aye aye captain | Shiver me timbers | Yo ho ho | Avast | Matey | Me hearties | Landlubber | Savvy
@@ -34,7 +34,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Telescope — Spyglass | Compass | Sextant | Hourglass
 - Barrel — Barrels | Rum | Bottle of rum | Grog | Ship's biscuit | Hardtack | Salted meat | Water barrel
 - Island — Desert island | Deserted island | Buried treasure | Shovel | Spade | Dig | Digging
-- Doubloons — Doubloon | Pieces of eight | Piece of eight | Jewels | Gems | Pearls | Necklaces | Rubies | Emeralds | Diamonds | Crown | Silver | Coins
+- Doubloons — Doubloon | Coins
+- Jewels — Gems | Pearls | Necklaces | Rubies | Emeralds | Diamonds | Crown
+- Pieces of eight — Piece of eight
+- Silver
 - Skull — Skulls | Skeleton | Skeletons | Crossbones | Bones
 - Ocean — Sea | Seas | High seas | The seven seas | Waves | Caribbean | Caribbean Sea | Storm
 - Earring — Earrings | Gold earring | Gold tooth | Beard | Long beard | Boots | Long boots | Coat | Long coat | Belt | Sash | Striped shirt | Puffy shirt | Waistcoat

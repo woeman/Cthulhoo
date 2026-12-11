@@ -6,7 +6,7 @@ Rules: Any object that is often made of gold or covered in it, from jewellery to
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (49 answers)
+## Accepted now (52 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,13 +23,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bar — Gold bar | Gold bars | Bullion | Ingot | Gold ingot | Nugget | Gold nugget
 - Trophy — Trophies | Cup | Gold cup
 
-### Tier 2: common (30)
+### Tier 2: common (31)
 
 - Tooth — Teeth | Gold tooth | Gold teeth | Filling | Crown on a tooth | Grill | Grills
 - Oscar — Oscars | Academy Award | Oscar statue
 - Treasure — Pirate treasure | Treasure chest | Buried treasure
 - Jewellery — Jewelry | Jewels | Bling
-- Brooch — Brooches | Pin | Cufflinks | Tie pin | Tie clip
+- Brooch — Brooches | Pin | Cuff links
+- Tie pin — Tie clip
 - Goblet — Chalice | Cup of gold | Grail | Holy Grail
 - Plate — Plates | Gold plate | Platter | Cutlery | Spoon | Golden spoon
 - Statue — Statues | Golden statue | Golden Buddha | Idol | Golden calf
@@ -56,7 +57,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paint — Gold paint | Gold leaf paint
 - Pharaoh's coffin — Sarcophagus | Coffin of Tutankhamun | Tutankhamun's coffin
 
-### Tier 3: known to fans (8)
+### Tier 3: known to fans (10)
 
 - Astronaut visor — Helmet visor | Space helmet
 - James Webb mirror — JWST mirror | Telescope mirror
@@ -64,7 +65,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ballon d'Or — Golden Boot | Golden Globe
 - Sovereign ring — Signet ring
 - Hairpin — Hair clip | Comb
-- Snuff box — Pill box | Compact
+- Snuff box
+- Pill box
+- Compact
 - Dental crown — Bridge | Dental bridge
 
 ### Tier 6: rare jackpots (1)

@@ -6,7 +6,7 @@ Rules: Any animal, food, place, person, sport, film or tradition strongly linked
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (137 answers)
+## Accepted now (140 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Queenstown
 - Bungee jumping — Bungy jumping | Bungee | Bungy | Bungee jump | Kawarau Bridge
 
-### Tier 2: common (45)
+### Tier 2: common (48)
 
 - Kiwifruit — Kiwifruits | Zespri
 - Pavlova — Pav | Pavlovas
@@ -69,7 +69,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rugby World Cup — World Cup wins
 - America's Cup — Team New Zealand | Emirates Team New Zealand | Sailing
 - Lamb — Roast lamb | NZ lamb
-- Fush and chups — Kiwi accent | Sweet as | Chur | Yeah nah
+- Fush and chups — Kiwi accent
+- Sweet as
+- Chur
+- Yeah nah
 
 ### Tier 3: known to fans (81)
 

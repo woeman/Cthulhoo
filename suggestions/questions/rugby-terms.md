@@ -6,7 +6,7 @@ Rules: Any word or phrase from either code of rugby: positions, plays, rules, pe
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (206 answers)
+## Accepted now (215 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Forward pass — Forward | Thrown forward
 - Sin bin — Yellow card | Binned
 
-### Tier 2: common (53)
+### Tier 2: common (62)
 
 - Hooker — Hookers
 - Prop — Props | Loosehead prop | Tighthead prop | Loosehead | Tighthead
@@ -44,7 +44,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drop goal — Field goal | Dropped goal | One-pointer | Drop kick
 - Grubber — Grubber kick | Chip kick | Chip and chase | Up and under | Bomb | Box kick | Banana kick
 - Offload — Offloads
-- Sidestep — Step | Goose step | Swerve | Fend | Hand-off | Don't argue
+- Sidestep — Step | Goose step | Swerve
+- Fend — Hand-off | Don't argue
 - Dummy — Dummy pass | Sell a dummy | Show and go
 - Spiral pass — Spin pass | Cut-out pass | Flick pass | Pop pass | Inside ball | Short ball | Long ball
 - High tackle — Head-high tackle | Head high | Coat hanger | Spear tackle | Lifting tackle | Shoulder charge | Dangerous tackle | Hip-drop tackle
@@ -78,7 +79,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Referee — Ref | Touch judge | Linesman | Assistant referee | Touchie
 - Mouthguard — Scrum cap | Headgear | Shoulder pads | Boots | Footy boots | Gumshield
 - Footy — Football | Rugby ball | Ball | Steeden | Gilbert | Pill
-- Wallabies — All Blacks | Kangaroos | Kiwis | Springboks | British and Irish Lions | Lions | Pumas | Wallaroos | Black Ferns
+- Wallabies
+- All Blacks
+- Kangaroos
+- Kiwis
+- Springboks
+- British and Irish Lions — Lions
+- Pumas
+- Wallaroos
+- Black Ferns
 
 ### Tier 3: known to fans (113)
 

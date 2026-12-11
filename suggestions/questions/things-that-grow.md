@@ -6,7 +6,7 @@ Rules: Anything that gets bigger or longer by itself over time, like a plant, a 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (86 answers)
+## Accepted now (94 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fruit — Fruits | Apples | Oranges | Bananas | Strawberries | Mangoes
 - Weeds — Weed | Dandelion | Dandelions
 
-### Tier 2: common (34)
+### Tier 2: common (39)
 
 - Seeds — Seed | Seedling | Seedlings | Sprouts | Sprout | Bean sprouts
 - Mushrooms — Mushroom | Toadstool | Fungus | Fungi | Mould | Mold
@@ -51,7 +51,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - City — Cities | Town | Towns | Population
 - Forest — Forests | Jungle | Rainforest
 - Pine cone — Acorn | Acorns | Gumnut | Gumnuts | Nut | Nuts
-- Pimple — Pimples | Wart | Warts | Bruise | Scab | Mole | Freckles
+- Pimple — Pimples
+- Wart — Warts
+- Bruise
+- Scab
+- Mole
+- Freckles
 - Grapes — Grapevine | Berries
 - Sea monkeys — Brine shrimp
 - Grow toys — Water beads | Orbeez | Chia pet | Grow-a-frog | Magic grow toys
@@ -62,10 +67,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Money — Savings | Interest | Business | Economy
 - Snowball — Balloon | Puddle | Fire | Bushfire
 
-### Tier 3: known to fans (29)
+### Tier 3: known to fans (31)
 
 - Mangrove — Mangroves
-- Giant sequoia — Sequoia | Redwood | Mountain ash | Baobab
+- Giant sequoia — Sequoia | Redwood
+- Mountain ash
+- Baobab
 - Bonsai
 - Orchid — Orchids
 - Venus flytrap — Pitcher plant
@@ -94,12 +101,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Termite mound — Anthill | Ant nest
 - Yoghurt culture
 
-### Tier 4: obscure (9)
+### Tier 4: obscure (10)
 
 - Honey fungus — Armillaria
 - Bristlecone pine
 - Welwitschia
-- Rafflesia — Corpse flower | Titan arum
+- Rafflesia — Corpse flower
+- Titan arum
 - Wollemi pine
 - Huon pine
 - Fairy ring — Fairy rings

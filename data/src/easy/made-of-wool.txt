@@ -15,14 +15,17 @@ rules: Any clothing, item or material often made from wool, from sheep or from g
 1 Coat | Coats | Overcoat | Duffel coat | Duffle coat | Peacoat | Pea coat | Trench coat
 1 Suit | Suits | Wool suit | Blazer
 2 Ugg boots | Uggs | Ugg | Ug boots | Sheepskin boots :: Made of sheepskin with the wool still on.
-2 Doona | Quilt | Duvet | Wool quilt | Underlay | Mattress topper
+2 Doona | Quilt | Duvet | Wool quilt
+2 Underlay | Mattress topper
 2 Felt | Felt hat | Fedora | Akubra :: Many hats like these are made from pressed felt.
 2 Yarn | Knitting yarn | Wool ball | Ball of wool | Knitting | Crochet
 2 Tartan | Kilt | Kilts | Plaid
 2 Tweed | Tweed jacket | Harris Tweed
 2 Cashmere | Cashmere jumper
 2 Merino | Merino wool | Merino top | Thermal | Thermals | Base layer
-2 Poncho | Shawl | Cape | Wrap | Pashmina
+2 Poncho
+2 Shawl | Wrap | Pashmina
+2 Cape
 2 Balaclava | Ski mask
 2 Leg warmers | Legwarmers | Arm warmers
 2 Earmuffs | Ear muffs
@@ -33,7 +36,8 @@ rules: Any clothing, item or material often made from wool, from sheep or from g
 2 School jumper | School uniform
 2 Toy | Teddy | Teddy bear | Knitted toy | Soft toy
 2 Tea cosy | Tea cozy | Egg cosy
-2 Tapestry | Wall hanging | Embroidery | Cross-stitch
+2 Tapestry | Wall hanging
+2 Embroidery | Cross-stitch
 2 Pompom | Pom-pom | Pompoms | Pom pom
 2 Insulation | Wool insulation | Roof insulation
 2 Tennis ball felt | Tennis ball | Pool table felt | Billiard cloth :: The felt covering is traditionally wool.

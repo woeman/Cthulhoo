@@ -10,7 +10,7 @@ section: Australia
 1 Eureka Stockade | Eureka Rebellion | Eureka | Eureka flag | Southern Cross flag | Battle of Eureka Stockade
 1 Miners | Diggers | Digger | Gold miners | Gold diggers | Prospectors | Prospector | Fossickers | Fossicker | Fossicking
 1 Pick | Pickaxe | Shovel | Spade | Pick and shovel
-2 Bendigo | Castlemaine | Beechworth | Victoria | Goldfields | Victorian goldfields
+2 Victorian goldfields | Bendigo | Castlemaine | Beechworth | Victoria | Goldfields
 2 Mine shaft | Shaft | Mine | Mines | Gold mine | Tunnel | Mineshaft | Diggings
 2 Tent | Tents | Tent city | Canvas town | Camp
 2 Cradle | Rocker | Sluice | Sluice box | Long tom | Puddling | Puddling machine | Windlass
@@ -18,13 +18,20 @@ section: Australia
 2 Peter Lalor | Lalor
 2 Chinese miners | Chinese diggers | Chinese | Chinese immigrants | Chinatown | Joss house
 2 Kalgoorlie | Coolgardie | Western Australia | Super Pit
-2 Bathurst | Ophir | Hill End | Sofala | Gulgong | New South Wales
+2 New South Wales | Bathurst | Ophir | Hill End | Sofala | Gulgong
 2 Edward Hargraves | Hargraves
 2 Bushrangers | Bushranger | Gold escort | Escort Rock | Eugowra | Ned Kelly | Ben Hall | Frank Gardiner | Captain Thunderbolt | Highway robbery
 2 Welcome Stranger | Welcome Stranger nugget | Hand of Faith | Holtermann Nugget | Holtermann | Welcome nugget
 2 Immigration | Immigrants | Migrants | Population boom | Boom | Gold fever | Rush | Get rich quick
-2 Melbourne | Marvellous Melbourne | Bank of Victoria | Royal Mint | Melbourne Mint | Sydney Mint | Mint | Sovereign | Sovereigns | Gold coins
-2 Damper | Billy tea | Billy | Mutton | Swag | Swagman | Bush hut | Slab hut
+2 Melbourne | Marvellous Melbourne
+2 Mint | Royal Mint | Melbourne Mint | Sydney Mint
+2 Sovereign | Sovereigns | Gold coins
+2 Bank of Victoria
+2 Damper
+2 Billy tea | Billy
+2 Mutton
+2 Swag | Swagman
+2 Bush hut | Slab hut
 3 Lambing Flat | Lambing Flat riots | Buckland riot | Riots | Young
 3 Red ribbon | Red Ribbon Rebellion | Bendigo Petition | Petition
 3 Commissioner | Gold commissioner | Troopers | Police | Traps | Goldfields police | Governor Hotham | Hotham

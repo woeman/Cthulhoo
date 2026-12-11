@@ -30,34 +30,82 @@ rules: Any animal that has a tail, by its everyday name. Groups like birds or fi
 2 Scorpion | Scorpions
 2 Tadpole | Tadpoles | Newt | Newts | Salamander | Axolotl | Axolotls
 2 Seahorse | Seahorses | Sea horse
-2 Stingray | Stingrays | Ray | Manta ray
+2 Ray | Stingray | Stingrays | Manta ray
 2 Lemur | Lemurs | Ring-tailed lemur | Ringtail lemur
-2 Anteater | Anteaters | Aardvark | Armadillo | Pangolin
+2 Anteater | Anteaters
+2 Aardvark
+2 Armadillo
+2 Pangolin
 2 Sheep | Lamb | Lambs | Goat | Goats | Deer | Reindeer | Moose | Elk | Antelope | Gazelle | Camel | Camels | Llama | Alpaca
 2 Hamster | Hamsters | Gerbil | Gerbils | Ferret | Ferrets | Chinchilla | Degu
-2 Meerkat | Meerkats | Mongoose | Weasel | Stoat | Mink | Badger | Wolverine
-2 Tasmanian devil | Tassie devil | Quoll | Quolls | Numbat | Bandicoot | Bilby | Thylacine | Tasmanian tiger
+2 Meerkat | Meerkats
+2 Mongoose
+2 Weasel
+2 Stoat
+2 Mink
+2 Badger
+2 Wolverine
+2 Tasmanian devil | Tassie devil
+2 Quoll | Quolls
+2 Numbat
+2 Bandicoot
+2 Bilby
+2 Thylacine | Tasmanian tiger
 2 Turtle | Turtles | Tortoise | Tortoises
 2~ Guinea pig | Guinea pigs :: Its tail is only a few tiny bones hidden under the fur, but the deep counts it.
 2~ Mermaid | Mermaids | Merman | Dragon | Dragons | Unicorn | Unicorns | Phoenix | Griffin :: Not a real animal, but that tail is famous, so in it swims.
-2 Hyena | Hyenas | Lynx | Bobcat | Puma | Cougar | Panther | Snow leopard | Ocelot | Serval
+2 Hyena | Hyenas
+2 Lynx
+2 Bobcat
+2 Puma | Cougar
+2 Panther
+2 Snow leopard
+2 Ocelot
+2 Serval
 2 Seal | Seals | Sea lion | Walrus
 2 Shrimp | Prawn | Prawns | Lobster | Crayfish | Yabby | Yabbies
 2 Bat | Bats | Flying fox
 2 Wombat | Wombats | Koala | Koalas
-3 Binturong | Kinkajou | Coati | Genet | Civet
-3 Woolly monkey | Marmoset | Tamarin | Squirrel monkey | Mandrill
+3 Binturong
+3 Kinkajou
+3 Coati
+3 Genet
+3 Civet
+3 Woolly monkey
+3 Marmoset
+3 Tamarin
+3 Squirrel monkey
+3 Mandrill
 3 Echidna | Echidnas
-3 Jerboa | Kangaroo rat | Kangaroo mouse | Springhare
-3 Mudskipper | Eel | Eels | Moray eel | Lamprey | Hagfish
+3 Jerboa
+3 Kangaroo rat
+3 Kangaroo mouse
+3 Springhare
+3 Mudskipper
+3 Eel | Eels | Moray eel
+3 Lamprey
+3 Hagfish
 3 Thorny devil | Shingleback | Stumpy-tail lizard | Sleepy lizard
 3 Tuatara | Basilisk lizard | Jesus lizard | Gila monster
 3 Tree kangaroo | Quokka | Pademelon | Potoroo | Bettong
-3 Manatee | Dugong | Sea cow
+3 Sea cow | Manatee | Dugong
 3 Tamandua | Sloth | Sloths
-3 Minke whale | Narwhal | Beluga | Humpback whale | Blue whale
-3 Shrew | Mole | Hedgehog | Vole | Dormouse
-3 Mongrel | Pug | Corgi | Dachshund | Sausage dog | Labrador | Golden retriever
+3 Minke whale
+3 Narwhal
+3 Beluga
+3 Humpback whale
+3 Blue whale
+3 Shrew
+3 Mole
+3 Hedgehog
+3 Vole
+3 Dormouse
+3 Mongrel
+3 Pug
+3 Corgi
+3 Dachshund | Sausage dog
+3 Labrador
+3 Golden retriever
 3 Leafy seadragon | Weedy seadragon | Sea dragon | Seadragon
 3 Bird of paradise | Quetzal | Resplendent quetzal | Long-tailed tit
 6 Long-tailed widowbird :: The male African widowbird grows a tail up to half a metre long to impress females, much longer than its body.

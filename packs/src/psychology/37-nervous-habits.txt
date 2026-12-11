@@ -4,7 +4,7 @@ flavor: Nervous divers fidget with their straps and check their air again and ag
 rules: Any behaviour or body reaction people commonly show when nervous or anxious.
 section: Emotion and motivation
 ---
-1 Bite their nails | Nail biting | Biting nails
+1 Bite their nails | Nail biting | Biting nails | Bite nails
 1 Sweat | Sweating | Sweaty palms | Clammy hands
 1 Fidget | Fidgeting | Tapping their foot | Shaking their leg | Bouncing their knee | Tapping
 1 Talk fast | Talk too much | Babble | Ramble | Talk quickly | Talking fast | Talking too much | Rambling
@@ -28,7 +28,7 @@ section: Emotion and motivation
 2 Dry mouth | Swallow a lot | Lick their lips
 2 Go quiet | Stay silent | Freeze | Go blank | Mind goes blank
 2 Overthink | Worry | Overplan
-2 Eat | Stress eating | Can't eat | Lose appetite
+2 Eat | Stress eating | Can't eat | Lose appetite | Eating
 2 Can't sleep | Insomnia
 2 Check their phone | Check things again and again | Re-check
 2 Apologise | Say sorry a lot
@@ -38,7 +38,7 @@ section: Emotion and motivation
 2 Sigh | Deep breaths
 2 Stand awkwardly | Shift their weight
 2 Pick at skin | Pick at their nails
-2 Cry | Tear up
+2 Cry | Tear up | Crying
 2 Cold hands | Cold feet
 2 Make jokes | Joke around | Humour
 3 Self-soothing | Pacifying behaviours :: Touching your neck or face when stressed is a "pacifying behaviour" that calms the body.

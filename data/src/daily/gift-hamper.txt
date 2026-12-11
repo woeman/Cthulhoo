@@ -15,14 +15,22 @@ rules: Any food, drink or small treat commonly packed in a gift hamper or gift b
 1 Coffee | Coffee beans | Ground coffee
 1 Fruit | Fresh fruit | Apples | Oranges | Grapes | Pears | Fruit basket
 2 Christmas pudding | Plum pudding | Pudding | Xmas pudding
-2 Christmas cake | Fruit cake | Fruitcake | Panettone | Stollen | Pandoro
-2 Fudge | Toffee | Nougat | Caramels | Peanut brittle | Brittle | Rocky road
+2 Christmas cake | Fruit cake | Fruitcake
+2 Panettone
+2 Stollen
+2 Pandoro
+2 Fudge
+2 Toffee
+2 Nougat
+2 Caramels
+2 Peanut brittle | Brittle
+2 Rocky road
 2 Candy canes | Candy cane | Lollies | Sweets | Jelly beans | Gummies
 2 Chutney | Relish | Pickle | Tomato relish | Onion jam | Pickles | Pickled onions
 2 Olives | Marinated olives | Olive tapenade | Tapenade
 2 Olive oil | Extra virgin olive oil | Infused oil | Balsamic vinegar | Balsamic glaze | Vinegar
 2 Honey | Honeycomb | Manuka honey
-2 Salami | Prosciutto | Cured meats | Chorizo | Ham | Leg ham | Christmas ham
+2 Cured meats | Salami | Prosciutto | Chorizo | Ham | Leg ham | Christmas ham
 2 Pâté | Pate | Terrine | Rillettes
 2 Dried fruit | Dates | Dried figs | Dried apricots | Glacé fruit | Glace fruit | Candied fruit | Muscatels
 2 Quince paste | Fig paste | Membrillo | Quince
@@ -48,15 +56,24 @@ rules: Any food, drink or small treat commonly packed in a gift hamper or gift b
 2 Macarons | Macaroons | Amaretti
 2 Turkish delight | Halva | Baklava | Lokum
 2 Peanut butter | Spreads | Nutella | Lemon curd | Curd | Dulce de leche | Caramel sauce
-2 Muesli | Granola | Porridge | Oats
-2 Sardines | Anchovies | Tinned fish | Caviar | Roe
+2 Muesli | Granola
+2 Porridge | Oats
+2 Sardines | Tinned fish
+2 Anchovies
+2 Caviar | Roe
 2 Truffle oil | Truffle salt | Truffle
 2 Dukkah | Dukka | Za'atar | Zaatar
 2 Maple syrup | Syrup | Golden syrup
 2 Cocktail mixers | Tonic water | Tonic
 2 Mints | After Dinner Mints | After Eights | Peppermints
 2 Licorice | Liquorice | Licorice allsorts
-2 Toblerone | Lindt | Ferrero Rocher | Lindor | Quality Street | Roses | Celebrations | Cadbury
+2 Toblerone
+2 Lindt | Lindor
+2 Ferrero Rocher
+2 Quality Street
+2 Roses
+2 Celebrations
+2 Cadbury
 2 Tim Tams | Arnott's | Shortbread fingers | Walkers shortbread
 3 Panforte | Pfeffernüsse | Pfeffernusse | Speculaas | Biscoff | Lotus biscuits
 3 Florentines | Florentine

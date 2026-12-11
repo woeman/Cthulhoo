@@ -30,7 +30,9 @@ rules: Any country, region, city, desert or place well known for hot weather or 
 2 Libya | Al Aziziyah | Tripoli
 2 Morocco | Marrakesh | Marrakech
 2 Algeria | Tunisia
-2 Mali | Timbuktu | Niger | Chad
+2 Mali | Timbuktu
+2 Niger
+2 Chad
 2 Ethiopia | Danakil Depression | Danakil
 2 Kenya | Nairobi | Tanzania | Serengeti
 2 Namibia | Namib Desert | Namib | Kalahari | Kalahari Desert
@@ -49,7 +51,10 @@ rules: Any country, region, city, desert or place well known for hot weather or 
 2 Oodnadatta | Coober Pedy | Birdsville | Simpson Desert | Nullarbor | Nullarbor Plain
 2 Cairns | Townsville | Mount Isa | Katherine | Kununurra
 2 Broome | Pilbara | Port Hedland | Karratha | Kalgoorlie
-2 Bourke | Back o' Bourke | Wilcannia | Broken Hill | Mildura
+2 Bourke | Back o' Bourke
+2 Wilcannia
+2 Broken Hill
+2 Mildura
 2 Western Sydney | Penrith | Richmond :: Penrith often beats the rest of Sydney for heat.
 2 Rockhampton | Longreach | Winton | Cloncurry
 2 Gobi Desert | Gobi | Atacama Desert | Atacama | Thar Desert

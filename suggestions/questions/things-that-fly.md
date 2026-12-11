@@ -6,7 +6,7 @@ Rules: Any creature, machine or object that flies or glides through the air, by 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (101 answers)
+## Accepted now (102 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kite — Kites
 - Rocket — Rockets | Space shuttle | Spaceship | Spacecraft
 
-### Tier 2: common (86)
+### Tier 2: common (87)
 
 - Hot air balloon — Balloon | Balloons
 - Drone — Drones | Quadcopter
@@ -54,7 +54,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Angel — Angels | Cupid
 - Witch on a broomstick — Broomstick | Broom | Witch
 - Peter Pan
-- Santa — Santa's sleigh | Reindeer | Rudolph
+- Santa — Santa's sleigh
+- Reindeer — Rudolph
 - Pegasus — Flying horse | Griffin | Phoenix
 - Flying carpet — Magic carpet
 - Flying fish

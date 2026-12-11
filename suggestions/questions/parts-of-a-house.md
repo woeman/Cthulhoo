@@ -6,7 +6,7 @@ Rules: Any part of the structure or outside of a house, such as its roof, walls,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (152 answers)
+## Accepted now (154 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -64,7 +64,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Landing — Stair landing
 - Hallway — Hall | Corridor | Entrance hall | Entry | Foyer
 
-### Tier 3: known to fans (103)
+### Tier 3: known to fans (105)
 
 - Bedroom — Bedrooms
 - Bathroom — Bathrooms | Ensuite
@@ -78,7 +78,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cupboard — Cupboards | Built-in wardrobe | Wardrobe | Linen cupboard | Linen press
 - Fireplace — Mantelpiece | Mantel | Hearth
 - Pipes — Plumbing | Water pipes
-- Wiring — Electrics | Electrical wiring | Powerpoint | Power points | Light switch | Switch
+- Wiring — Electrics | Electrical wiring | Power point
+- Power points
+- Light switch — Switch
 - Meter box — Fuse box | Switchboard | Electricity meter
 - Hot water system — Hot water tank | Hot water heater
 - Water tank — Rainwater tank

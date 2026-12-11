@@ -33,7 +33,8 @@ rules: Any word or phrase from either code of rugby: positions, plays, rules, pe
 2 Drop goal | Field goal | Dropped goal | One-pointer | Drop kick
 2 Grubber | Grubber kick | Chip kick | Chip and chase | Up and under | Bomb | Box kick | Banana kick
 2 Offload | Off-load | Offloads
-2 Sidestep | Side-step | Step | Goose step | Swerve | Fend | Hand-off | Don't argue
+2 Sidestep | Side-step | Step | Goose step | Swerve
+2 Fend | Hand-off | Don't argue
 2 Dummy | Dummy pass | Sell a dummy | Show and go
 2 Spiral pass | Spin pass | Cut-out pass | Flick pass | Pop pass | Inside ball | Short ball | Long ball
 2 High tackle | Head-high tackle | Head high | Coat hanger | Spear tackle | Lifting tackle | Shoulder charge | Dangerous tackle | Hip-drop tackle
@@ -67,7 +68,15 @@ rules: Any word or phrase from either code of rugby: positions, plays, rules, pe
 2 Referee | Ref | Touch judge | Linesman | Assistant referee | Touchie
 2 Mouthguard | Scrum cap | Headgear | Shoulder pads | Boots | Footy boots | Mouth guard | Gumshield
 2 Footy | Football | Rugby ball | Ball | Steeden | Gilbert | Pill
-2 Wallabies | All Blacks | Kangaroos | Kiwis | Springboks | British and Irish Lions | Lions | Pumas | Wallaroos | Black Ferns
+2 Wallabies
+2 All Blacks
+2 Kangaroos
+2 Kiwis
+2 Springboks
+2 British and Irish Lions | Lions
+2 Pumas
+2 Wallaroos
+2 Black Ferns
 3+ Front row / Front-rower | Tight five | Pack / Forward pack | Backs / Back line / Backline | Halves / Spine | Utility / Utility back | Interchange / Bench / Impact player / Finisher | Replacement / Sub / Substitute | Blood bin | HIA / Head injury assessment | Captain's run | Tackle count | Six again / Set restart | Zero tackle | Seven tackle set | Error / Handling error | Charge down / Charged down | Captain / Skipper | Vice-captain | Pick and go / Pick and drive | Crash ball / Hit up / Hit-up | Tap and go / Quick tap | Scrum feed / Feed / Put-in / Not straight | Strike / Hooking | Ball steal | Pushover try | Penalty try | Eight-point try | Try assist | Try-saver / Try saving tackle | Ankle tap | Cover defence / Cover tackle | Rush defence / Blitz defence / Up and in | Drift defence / Slide | Umbrella defence | Line speed | Markers / Marker | Ten metres / Ten metre rule | Ruck speed / Quick ruck | Wrestle / Grapple / Chicken wing / Crusher tackle | Lifting in the lineout / Lifter / Jumper / Throw-in / Not straight lineout | Quick throw / Quick lineout | Maul defence / Sack the maul | Phase / Phases / Phase play | Recycle | Set piece | Broken play | Counter-attack / Counter attack | Kick return / Kick chase | Territory / Field position | Exit / Exit set | Overlap | Wraparound / Round the corner / Run around | Switch / Scissors / Scissor pass | Decoy run / Decoy | Block play / Lead runner | Second-man play | Shift / Spread | Backline move | Loop | Torpedo / Torpedo kick | Spiral bomb | Punt / Touch finder / Find touch | Kick for touch / Into touch / Touch | Out on the full | Ball in touch | Tap penalty | Penalty advantage | Kickable penalty | Goal kicker / Place kicker / Kicking tee / Tee / Sand | Hitting the post | Sideline conversion | Golden point | Extra time | Sudden death | Finals / Semis / Qualifying final / Elimination final | Minor premiership / Minor premiers / Premiers / Premiership | Ladder / Top eight / Top four | Bye / Byes | Magic Round | Biff / Stink / Push and shove / Handbags / Melee | On report / Put on report / Judiciary / Suspension | Professional foul | Cynical play | Repeated infringement | Team warning | Ten in the bin | Scrum penalty / Free kick | Short-arm penalty / Short arm | Long-arm penalty | Pick up and run | Rugby league / Rugby union | Thirteen-a-side / Fifteen-a-side | Leaguie / Rah rah | Rugger | Super League | NRL | NRLW | Challenge Cup | Heineken Cup / Champions Cup | Premiership Rugby | Top 14 | Currie Cup | Ranfurly Shield | Shute Shield | Calcutta Cup | Triple Crown | Grand Slam | Test / Test match | Tour / Lions tour | Barbarians / Baa-baas | Anzac Test | Four Nations / Pacific Championships
 4+ Ellis / William Webb Ellis | Rugby School | Gilbert ball | Crocodile roll | Death roll | Cannonball tackle | Grapple tackle | Voluntary tackle | Blind side | Short side / Open side / Open | Hospital pass | Cut-out | Inside pass | Sling-shot / Slingshot | Tunnel | Gate / Through the gate / Back of the gate | Last feet | Jackler | Clean out / Cleanout / Cleaner | Latching | Pod / Forward pod | Dummy runner | Blind-side winger / Blindside wing | Rover | Twelve / Thirteen / Fifteen | Wing three-quarter / Three-quarter / Three-quarters | Prop forward | Fetcher | Eighth man | Number nine
 x Touchdown | Behind | Goal umpire | Quarterback | Ruckman :: That is from gridiron or AFL, not rugby.

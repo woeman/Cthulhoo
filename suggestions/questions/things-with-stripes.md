@@ -6,7 +6,7 @@ Rules: Any animal, flag, object or piece of clothing that usually has stripes, b
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (75 answers)
+## Accepted now (84 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,13 +23,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rainbow — Rainbows
 - Shirt — T-shirt | Striped shirt | Stripy shirt | Polo shirt | Rugby jumper | Footy jumper | Football jersey | Jersey | Guernsey
 
-### Tier 2: common (54)
+### Tier 2: common (63)
 
 - Wasp — Wasps | Hornet | Yellow jacket
 - Skunk — Skunks
 - Raccoon — Racoon | Raccoon tail | Ring-tailed lemur | Lemur | Red panda
 - Chipmunk — Chipmunks
-- Clownfish — Nemo | Angelfish | Zebra fish | Tiger shark | Fish
+- Clownfish — Nemo | Zebrafish | Fish
+- Angelfish
+- Tiger shark
 - Snake — Snakes | Coral snake | Sea snake | Banded sea krait | Tiger snake
 - Caterpillar — Caterpillars | Monarch caterpillar
 - Numbat — Numbats | Thylacine | Tasmanian tiger | Okapi | Bongo | Tabby cat | Tabby | Ginger cat
@@ -45,7 +47,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mint — Humbug | Humbugs | Peppermint | Bullseye lolly | Rock candy | Seaside rock | Stick of rock
 - Toothpaste — Striped toothpaste
 - Watermelon — Watermelons
-- Zucchini — Squash | Courgette | Pumpkin
+- Zucchini — Courgette
+- Squash
+- Pumpkin
 - Beach ball — Ball
 - Straw — Drinking straw | Straws | Paper straw
 - Wallpaper — Curtains | Blinds | Venetian blinds | Rug | Cushion | Sheets
@@ -54,11 +58,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ruler — Rulers | Tape measure | Measuring tape
 - Keyboard — Piano | Piano keys
 - Sergeant — Army uniform | Military stripes | Rank stripes | Chevrons
-- Tracksuit — Adidas | Three stripes | Sports shoes | Sneakers | Runners
+- Tracksuit
+- Adidas — Three stripes
+- Sneakers — Sports shoes | Runners
 - Racing car — Race car | Racing stripes | Muscle car | Sports car
-- Jupiter — Saturn | Planets
+- Jupiter — Planets
+- Saturn
 - Rock — Rocks | Sandstone | Cliff | Layers of rock | Strata
-- Agate — Tiger's eye | Onyx | Marble
+- Agate — Tigers eye
+- Onyx
+- Marble
 - Bacon — Streaky bacon | Rashers
 - Layer cake — Neapolitan ice cream | Neapolitan | Liquorice allsorts | Rainbow cake
 - Wood — Wood grain | Tree rings | Bark | Silver birch

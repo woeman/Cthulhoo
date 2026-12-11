@@ -16,7 +16,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Canoeing — Canoe | Kayaking | Kayak | Canoing | Kayacking | Paddling
 - Campfire — Bonfire | Campfire songs | Toasting marshmallows | Marshmallows | Roasting marshmallows
 - Flying fox — Zipline | Flying foxes
-- Rock climbing — Climbing | Climbing wall | Rock wall | Bouldering
+- Rock climbing — Climbing | Climbing wall | Rock wall | Bouldering | Climb
 - Archery — Bow and arrow | Archary
 - Hiking — Bushwalking | Bushwalk | Hike | Walking | Trekking | Tramping
 - Orienteering — Orientering | Map reading | Compass
@@ -33,30 +33,30 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Movie night — Film night
 - Mountain biking — Bike riding | Cycling | Mountain bike | BMX
 - Horse riding — Horseback riding | Riding
-- Surfing — Surf lessons | Bodyboarding | Boogie boarding | Snorkelling | Snorkeling
+- Surfing — Surf lessons | Bodyboarding | Boogie boarding | Snorkelling | Snorkeling | Surf
 - Sailing — Sail | Stand-up paddleboarding | Paddleboarding | SUP
 - Initiative games — Team building | Team challenges | Problem solving games | Initiatives
 - Scavenger hunt — Treasure hunt | Amazing race
 - Tent pitching — Camping | Putting up tents | Sleeping in tents | Tents | Overnight hike | Sleeping under the stars
 - Fishing — Fish
-- Caving — Cave exploring | Potholing | Spelunking
+- Caving — Cave exploring | Potholing | Spelunking | Cave
 - Mini golf — Putt putt
-- Cooking — Camp cooking | Trangia cooking | Cooking on a trangia | Barbecue | BBQ | Sausage sizzle
+- Cooking — Camp cooking | Trangia cooking | Cooking on a trangia | Barbecue | BBQ | Sausage sizzle | Cook
 - Ghost stories — Scary stories | Storytelling
 - Stargazing — Looking at stars
 - Games — Capture the flag | Spotlight | Hide and seek | Tag | Dodgeball | Sardines | Wide game
 - Sports — Volleyball | Soccer | Cricket | Basketball | Tennis
 - Bush survival — Survival skills | Shelter building | Building a shelter | Bush craft | Cubby building
-- Fire lighting — Lighting a fire | Fire making
+- Fire lighting — Lighting a fire | Fire making | Light a fire
 - Knot tying — Knots | Tying knots
 - Art and craft — Craft | Arts and crafts
 - Cabin inspection — Cabin clean | Dorm inspection | Bed making
-- Washing up — Dishes | Kitchen duty | Chores
+- Washing up — Dishes | Kitchen duty | Chores | Wash up
 - Mud run — Obstacle course | Commando course | Mud crawl
 - Laser tag — Paintball | Laser skirmish
-- Bowling — Ten pin bowling
+- Bowling — Ten pin bowling | Bowl
 - Ice skating — Ice rink | Skating | Roller skating
-- Skiing — Snowboarding | Ski trip | Snow camp | Tobogganing
+- Skiing — Snowboarding | Ski trip | Snow camp | Tobogganing | Ski
 - Farm visit — Milking cows | Feeding animals | Farm stay
 - Zoo — Wildlife park | Sanctuary visit
 - Beach — Rock pooling | Beach walk
@@ -83,7 +83,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vertical playpen — Jacob's ladder
 - Giant ladder — Giant's ladder
 - Yabbying — Yabby fishing
-- Gold panning — Panning for gold
+- Gold panning — Panning for gold | Pan for gold
 - Bush dance — Barn dance | Bush dancing
 - Lip sync battle — Lip sync
 - Solo time — Solo | Solo night

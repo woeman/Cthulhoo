@@ -16,8 +16,8 @@ rules: Anything that is flat, thin and level, or known for being flat, from pape
 1 Map | Maps | Poster | Posters | Picture | Photo | Photos | Painting
 1 Book | Books | Notebook | Exercise book | Page | Pages
 1 Mat | Doormat | Yoga mat | Rug | Carpet | Mouse pad | Mousepad
-2 Stingray | Ray | Manta ray | Stingrays
-2 Flounder | Flatfish | Sole | Halibut | Flathead | Plaice
+2 Ray | Stingray | Manta ray | Stingrays
+2 Flatfish | Flounder | Sole | Halibut | Flathead | Plaice
 2 Flatworm | Flatworms | Tapeworm
 2~ Flat tyre | Flat tire | Puncture | Flat battery | Flat lemonade | Flat drink :: A different kind of flat, but the deep lets it through.
 2 Lake | Calm sea | Pond | Still water | Calm water
@@ -53,14 +53,18 @@ rules: Anything that is flat, thin and level, or known for being flat, from pape
 2 Tile | Tiles | Floor tile | Paver | Pavers
 2 Tray table | Tabletop game | Board game | Game board | Chessboard | Jigsaw
 2 Puzzle piece | Jigsaw piece | Domino | Dominoes
-2 Frisbee | Flying disc | Discus | Hockey puck | Puck
+2 Frisbee | Flying disc
+2 Discus
+2 Hockey puck | Puck
 2 Flip-flops | Thongs | Flat shoes | Flats | Ballet flats | Slippers
 2 Flat cap | Beret | Mortarboard
 2 Flat-pack furniture | Flatpack | IKEA box
 2 Flat roof | Rooftop | Car park roof
 2 Stencil | Stencils | Cut-out | Paper doll | Paper dolls
 2 Flag | Flags | Banner | Sign | Signs | Number plate
-2 Whiteboard | Blackboard | Chalkboard | Noticeboard | Pinboard | Corkboard
+2 Whiteboard
+2 Blackboard | Chalkboard
+2 Noticeboard | Pinboard | Corkboard
 2 Laptop | Keyboard | Mouse mat
 2 Solar panel | Solar panels
 2 Pressed coin | Squashed penny | Elongated coin
@@ -68,7 +72,10 @@ rules: Anything that is flat, thin and level, or known for being flat, from pape
 3 Leaf-tailed gecko | Flat lizard | Flat rock spider
 3 Sand dollar | Sea biscuit
 3 Stick insect | Leaf insect
-3 Bedbug | Bed bug | Tick | Ticks | Louse | Lice | Cockroach
+3 Bedbug | Bed bug
+3 Tick | Ticks
+3 Louse | Lice
+3 Cockroach
 3 Platypus tail | Beaver tail | Duck bill | Duck's bill
 3 Pebble | Skimming stone | Flat stone | Flat rock | Slate
 3 Ice sheet | Ice shelf | Iceberg top | Tabular iceberg

@@ -52,7 +52,8 @@ rules: Anything with a sharp point or edge, as people usually picture it. Other 
 3 Sharp turn | Hairpin bend | Corner | Hairpin turn
 2 Triangle | Triangles | Corner of a table | Corner of a desk | Pyramid | Pyramids
 2 Ninja star | Throwing star | Shuriken
-2 Blackberry bush | Blackberries | Bramble | Brambles | Lantana
+2 Blackberry bush | Blackberries | Bramble | Brambles
+2 Lantana
 2 Grass seeds | Prickly seeds | Paspalum
 2 Tree branch | Branches | Twig | Twigs | Splinter | Splinters
 3 Sharp note | Music sharp | Hashtag | Hash symbol | C sharp | F sharp
@@ -61,10 +62,22 @@ rules: Anything with a sharp point or edge, as people usually picture it. Other 
 3 Lion claws | Bear claws | Cat claws | Tiger claws | Cat
 3 Velociraptor | T. rex | T-rex | Tyrannosaurus | Dinosaur teeth | Dinosaur claws
 3 Ferret teeth | Rat teeth | Beaver teeth | Rodent teeth
-3 Stingray | Lionfish | Stonefish | Pufferfish | Blowfish | Swordfish | Sawfish | Narwhal
+3 Stingray
+3 Lionfish
+3 Stonefish
+3 Pufferfish | Blowfish
+3 Swordfish
+3 Sawfish
+3 Narwhal
 3 Cone shell | Cone snail
 3 Spear grass | Spinifex | Saw sedge | Sword grass | Cutty grass | Pampas grass | Yucca | Agave | Aloe vera
-3 Bayonet | Pike | Halberd | Lance | Machete | Scythe | Sickle
+3 Bayonet
+3 Pike
+3 Halberd
+3 Lance
+3 Machete
+3 Scythe
+3 Sickle
 3 Guillotine paper cutter | Paper trimmer | Paper guillotine
 3 Can opener | Tin opener | Bottle opener | Letter opener
 3 Cocktail stick | Hat pin | Hatpin | Brooch pin | Badge pin | Earring back
@@ -72,7 +85,11 @@ rules: Anything with a sharp point or edge, as people usually picture it. Other 
 3 Fondue fork | Carving fork | Toasting fork | Meat thermometer
 3 Lobster claw | Crab claw | Pincers | Nippers
 3 Mosquito | Mozzie | Mozzies | Mosquitoes
-3 Thorny devil | Horned lizard | Spiny anteater | Stegosaurus | Ankylosaurus
+3 Thorny devil
+3 Horned lizard
+3 Spiny anteater
+3 Stegosaurus
+3 Ankylosaurus
 3 Graphite lead | Pencil lead | Lead
 6 Obsidian scalpel :: Volcanic glass flakes to an edge many times finer than steel, and a few surgeons have used obsidian blades for very fine cuts.
 x Sharp | Pointy | Spiky | Prickly | Edge | Point :: That is the sharpness. What is sharp?

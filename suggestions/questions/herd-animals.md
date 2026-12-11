@@ -6,7 +6,7 @@ Rules: Any animal that usually lives or moves in a herd of its own kind, wild or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (92 answers)
+## Accepted now (96 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Reindeer — Caribou | Raindeer | Carribou
 - Camel — Camels | Dromedary | Bactrian camel | Camal
 
-### Tier 2: common (48)
+### Tier 2: common (49)
 
 - Antelope — Antelopes | Antilope | Antelop
 - Gazelle — Gazelles | Thomson's gazelle | Grant's gazelle | Gazel
@@ -70,18 +70,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Walrus — Walruses
 - Seal — Seals | Elephant seal | Fur seal | Harp seal
 - Sea lion — Sea lions
-- Manatee — Manatees | Dugong | Dugongs
+- Manatee — Manatees
+- Dugong — Dugongs
 - Capybara — Capybaras | Capibara
 - Peccary — Peccaries | Javelina
 - Ostrich — Ostriches | Ostrich herd
 - Emu — Emus | Mob of emus
 - Rhea — Rheas
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (33)
 
 - Przewalski's horse — Takhi
 - Kiang — Tibetan wild ass
-- Grevy's zebra — Plains zebra | Mountain zebra | Quagga
+- Grevy's zebra
+- Plains zebra
+- Mountain zebra
+- Quagga
 - Lechwe — Red lechwe
 - Reedbuck
 - Bontebok — Blesbok

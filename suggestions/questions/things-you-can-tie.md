@@ -6,7 +6,7 @@ Rules: Anything people commonly tie, knot or tie up, by its everyday name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (74 answers)
+## Accepted now (78 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rubbish bag — Garbage bag | Bin bag | Bin liner | Plastic bag | Bag | Bags | Shopping bag
 - Boat — Boats | Dinghy | Canoe | Kayak | Yacht | Tie up a boat
 
-### Tier 2: common (51)
+### Tier 2: common (55)
 
 - Scarf — Scarves | Scarfs
 - Apron — Aprons
@@ -35,7 +35,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Present — Presents | Gift | Gifts | Parcel | Package | Parcel string
 - Cape — Cloak
 - Bikini — Bikini top | Swimmers | Halter neck
-- Boardshorts — Trackpants | Drawstring | Drawstrings | Pyjama pants | Shorts
+- Boardshorts — Track pants | Drawstring | Drawstrings | Shorts
+- Pyjama pants
 - Hoodie strings — Hoodie | Hood
 - Hammock — Hammocks
 - Tent — Tent ropes | Guy ropes | Guy rope | Tarp | Tarpaulin
@@ -45,16 +46,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Washing line — Clothesline
 - Load — Trailer load | Ute load | Roof rack | Surfboard on the roof | Luggage | Mattress on the car
 - Tomato plant — Tomatoes | Plant | Plants | Stake | Climbing plant | Vine | Rose bush
-- Garland — Bunting | Decorations | Streamers
+- Decorations — Garland | Bunting | Streamers
 - Sausage — Sausages | Salami | Roast | Rolled roast | Pork roast | Lamb roast
 - Bread bag — Bread clip | Bread tie | Twist tie | Twist ties
 - Curtains — Curtain ties | Curtain tie-backs | Tie-backs
 - Sheets — Bedsheets | Knotted sheets | Sheet rope
-- Friendship bracelet — Friendship bracelets | Bracelet | Anklet | Necklace | Cord necklace
+- Friendship bracelet — Friendship bracelets | Bracelet
+- Anklet
+- Necklace — Cord necklace
 - Bag of lollies — Lolly bag | Party bag | Showbag
 - Hessian sack — Sack | Sacks
 - Three-legged race — Legs
-- Cheesecloth — Muslin | Bouquet garni | Herbs
+- Cheesecloth — Muslin
+- Bouquet garni — Herbs
 - Stick — Sticks | Bundle of sticks | Firewood | Logs
 - Flowers — Bunch of flowers | Bouquet | Posy | Flower bouquet
 - Corset — Bodice | Ballet shoes | Pointe shoes | Football boots | Ice skates | Skates | Roller skates | Boots | Sneakers | Runners

@@ -6,11 +6,11 @@ Rules: Any feature film first released in cinemas or on a streaming service betw
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (173 answers)
+## Accepted now (176 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (13)
 
 - Frozen — Frozen 2 | Frozen II | Frozan
 - Toy Story 3 — Toy Story 4
@@ -21,7 +21,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coco
 - Despicable Me — Despicable Me 2 | Despicable Me 3 | Minions
 - Black Panther
-- Star Wars: The Force Awakens — The Force Awakens | The Last Jedi | Star Wars: The Last Jedi | The Rise of Skywalker | Rogue One | Solo
+- Star Wars: The Force Awakens — The Force Awakens | Rise of Skywalker
+- The Last Jedi — Star Wars: The Last Jedi
+- Rogue One
+- Solo
 
 ### Tier 2: common (40)
 

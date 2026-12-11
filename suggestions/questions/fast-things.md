@@ -29,7 +29,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lightning McQueen — McQueen | Cars movie
 - Road Runner — Meep meep
 - Horse — Horses | Racehorse | Racehorses | Thoroughbred | Stallion | Phar Lap | Winx | Black Caviar
-- Greyhound — Greyhounds | Whippet | Dog | Dogs | Border collie | Kelpie
+- Dog — Greyhound | Greyhounds | Whippet | Dogs | Border collie | Kelpie
 - Falcon — Falcons | Peregrine falcon | Peregrine | Hawk | Eagle | Golden eagle | Swift | Swifts | Swallow | Hummingbird
 - Sailfish — Marlin | Swordfish | Tuna | Bluefin tuna | Mako shark | Shark | Dolphin | Dolphins | Orca | Killer whale | Barracuda
 - Kangaroo — Kangaroos | Roo | Red kangaroo | Emu | Emus | Ostrich | Ostriches
@@ -38,7 +38,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lion — Lions | Leopard | Jaguar | Tiger | Cat | Cats | Lioness
 - Mouse — Mice | Rat | Squirrel | Squirrels | Lizard | Gecko
 - Fly — Flies | Dragonfly | Dragonflies | Housefly | Mosquito | Bee | Bees | Cockroach | Cockroaches | Horsefly
-- Speedboat — Jet ski | Racing boat | Hydroplane | Powerboat
+- Speedboat — Jetski | Racing boat | Hydroplane | Powerboat
 - Bike — Bicycle | Racing bike | Road bike | BMX | E-bike | Electric scooter | Scooter | Skateboard | Rollerblades | Roller skates | Ice skates | Skis | Snowboard | Sled | Toboggan | Bobsled | Bobsleigh
 - Roller coaster — Waterslide | Flying fox | Zip line | Slide
 - Sprinter — Sprinters | Runner | Runners | Athlete

@@ -6,7 +6,7 @@ Rules: Any genre or common type of video game, by its usual name or abbreviation
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (180 answers)
+## Accepted now (181 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Adventure — Adventure game | Action-adventure
 - Horror — Survival horror | Horror game | Horor
 
-### Tier 2: common (30)
+### Tier 2: common (31)
 
 - Sandbox — Open world | Sandbox game
 - Strategy — Strategy game | Real-time strategy | RTS | Turn-based strategy | TBS
@@ -52,7 +52,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flight simulator — Flight sim | Flight simulation
 - Shoot 'em up — Shmup | Bullet hell
 - Mobile game — Mobile | Phone game | Casual | Casual game | Hyper-casual
-- VR — Virtual reality | VR game | AR | Augmented reality
+- VR — Virtual reality | VR game
+- AR — Augmented reality
 - Idle game — Idle | Clicker | Incremental | Clicker game
 - Tactical shooter — Tactics | Tactical RPG | Tactics game | TRPG
 

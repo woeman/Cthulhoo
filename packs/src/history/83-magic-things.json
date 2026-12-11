@@ -48,7 +48,8 @@
     "Hex",
     "Charm",
     "Charms",
-    "Enchantment"
+    "Enchantment",
+    "Cast spells"
    ],
    "tier": 1
   },
@@ -196,11 +197,21 @@
    "answer": "Sawing a person in half",
    "aliases": [
     "Sawing in half",
-    "Saw in half",
-    "Levitation",
+    "Saw in half"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Levitation",
+   "aliases": [
     "Levitating",
-    "Floating",
-    "Escape act",
+    "Floating"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Escape act",
+   "aliases": [
     "Escape trick",
     "Straitjacket",
     "Handcuffs"

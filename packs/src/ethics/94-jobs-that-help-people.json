@@ -145,8 +145,13 @@
    "answer": "Childcare worker",
    "aliases": [
     "Early childhood educator",
-    "Kindy teacher",
-    "Nanny",
+    "Kindy teacher"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Nanny",
+   "aliases": [
     "Babysitter",
     "Au pair"
    ],
@@ -177,24 +182,49 @@
   {
    "answer": "Physio",
    "aliases": [
-    "Physiotherapist",
-    "Occupational therapist",
-    "OT",
-    "Speech pathologist",
+    "Physiotherapist"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Occupational therapist",
+   "aliases": [
+    "OT"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Speech pathologist",
+   "aliases": [
     "Speech therapist"
    ],
    "tier": 2
   },
   {
    "answer": "Chaplain",
+   "tier": 2
+  },
+  {
+   "answer": "Priest",
+   "tier": 2
+  },
+  {
+   "answer": "Minister",
    "aliases": [
-    "Priest",
-    "Minister",
-    "Pastor",
-    "Imam",
-    "Rabbi",
-    "Nun"
+    "Pastor"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Imam",
+   "tier": 2
+  },
+  {
+   "answer": "Rabbi",
+   "tier": 2
+  },
+  {
+   "answer": "Nun",
    "tier": 2
   },
   {
@@ -531,12 +561,18 @@
   },
   {
    "answer": "Mechanic",
+   "tier": 3
+  },
+  {
+   "answer": "Roadside assistance",
    "aliases": [
-    "Roadside assistance",
     "NRMA patrol",
-    "RACV patrol",
-    "Tow truck driver"
+    "RACV patrol"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Tow truck driver",
    "tier": 3
   },
   {

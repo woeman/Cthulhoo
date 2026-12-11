@@ -6,7 +6,7 @@ Rules: Any job whose workers commonly climb a ladder, stepladder or extension la
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (79 answers)
+## Accepted now (81 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -55,7 +55,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mechanic — Aircraft mechanic | Aircraft engineer | Aviation engineer
 - Removalist — Mover
 
-### Tier 3: known to fans (37)
+### Tier 3: known to fans (39)
 
 - Photographer — Wedding photographer
 - Lifeguard — Lifeguard tower | Lifesaver | Pool lifeguard
@@ -72,7 +72,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Circus performer — Acrobat | Trapeze artist | Circus rigger | Stunt performer | Stuntman
 - Wind turbine technician — Wind tech
 - Lighthouse keeper — Lighthouse technician
-- Bell ringer — Campanologist | Clock winder | Clockmaker
+- Bell ringer — Campanologist
+- Clock winder
+- Clockmaker
 - Street light technician — Street lighting worker
 - Steeplejack
 - Rope access technician — Abseiler | Industrial abseiler

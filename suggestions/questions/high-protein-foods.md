@@ -6,7 +6,7 @@ Rules: Any everyday food that is a good source of protein, from animals or from 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (139 answers)
+## Accepted now (143 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -69,7 +69,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Venison — Deer meat
 - Duck — Duck breast
 
-### Tier 3: known to fans (85)
+### Tier 3: known to fans (89)
 
 - Chicken nuggets — Nuggets
 - Liver — Chicken liver | Lamb's fry
@@ -86,7 +86,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lean meat — Meat | Red meat
 - Split peas — Peas | Green peas
 - Broad beans — Fava beans
-- Pinto beans — Borlotti beans | Cannellini beans | Butter beans | Navy beans
+- Pinto beans
+- Borlotti beans
+- Cannellini beans
+- Butter beans
+- Navy beans
 - Mung beans — Mung bean
 - Lentil soup — Dal | Dhal | Dahl
 - Paneer

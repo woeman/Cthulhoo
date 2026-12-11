@@ -26,13 +26,20 @@ rules: Any part of a car, or anything people usually keep or use in a car, by it
 2 Petrol | Fuel | Gas | Diesel | Petrol tank | Fuel tank | Battery | Car battery | Electric charger | Charging cable
 2 Air conditioning | Air con | Aircon | AC | Heater | Fan | Vents | Air vents | Demister
 2 Sun visor | Sun visors | Visor | Sunshade | Sun shade | Window shade
-2 GPS | Sat nav | Satnav | Navigation | Map | Maps | Street directory | Phone holder | Phone mount
+2 GPS | Sat nav | Satnav | Navigation | Map | Maps
+2 Phone holder | Phone mount
+2 Street directory
 2 Phone | Phone charger | Charger | USB cable | Bluetooth | Car charger | Phone cable
 2 Air freshener | Car air freshener | Little tree air freshener | Little trees
 2 Tissues | Tissue box | Wet wipes | Wipes | Napkins | Serviettes | Paper towel | Hand sanitiser | Hand sanitizer
 2 Rubbish | Wrappers | Chip packets | Lolly wrappers | Crumbs | Receipts | Parking tickets | Coins | Loose change | Toll pass | E-tag | E-toll tag
 2 Water bottle | Drink bottle | Drinks | Snacks | Lollies | Chips | Takeaway | Fast food | Coffee cup | Coffee
-2 Sunglasses | Sunnies | Hat | Umbrella | Brolly | Jacket | Blanket | Pillow | Travel pillow
+2 Sunglasses | Sunnies
+2 Hat
+2 Umbrella | Brolly
+2 Jacket
+2 Blanket
+2 Pillow | Travel pillow
 2 Toys | Toy | Books | Colouring books | iPad | Tablet | Headphones | Games | Car games | I spy | Movies
 2 Kids | Children | Baby | Babies | Family | Mum | Dad | Driver | Passenger | Passengers | Dog | Dog in the back
 2 Shopping bags | Shopping | Groceries | Reusable bags | Green bags | Esky | Cooler
@@ -43,10 +50,18 @@ rules: Any part of a car, or anything people usually keep or use in a car, by it
 2 Exhaust | Exhaust pipe | Muffler | Tail pipe | Tailpipe
 2 Wheel arch | Mudflaps | Mud flaps | Hubcaps | Hubcap | Rims | Alloy wheels | Mag wheels | Mags
 2 Airbag | Airbags | Air bag | Air bags
-2 Armrest | Arm rest | Headrest | Head rest | Floor mats | Car mats | Mats | Carpet | Sunroof | Moonroof | Roof | Child lock
+2 Armrest | Arm rest | Head rest
+2 Headrest
+2 Floor mats | Car mats | Mats | Carpet
+2 Sunroof | Moonroof | Roof
+2 Child lock
 2 Brake fluid | Oil | Engine oil | Coolant | Water | Windscreen washer | Washer fluid | Radiator | Fan belt | Spark plugs | Spark plug | Pistons | Alternator | Gearbox oil | Dipstick | Air filter
 2 Camera | Reversing camera | Reverse camera | Parking sensors | Dash cam | Dashcam | Screen | Touchscreen | Cruise control
-2 Bumper sticker | Stickers | Baby on board sign | Fluffy dice | Dice | Bobblehead | Nodding dog | Hula girl | Car flag
+2 Bumper sticker | Stickers
+2 Baby on board sign
+2 Fluffy dice | Dice
+2 Bobblehead | Nodding dog | Hula girl
+2 Car flag
 2 Bike rack | Bike | Bikes | Surfboard | Surfboards | Roof box | Trailer | Caravan | Kayak
 2 Sick bag | Bucket | Vomit bag | Car sickness | Plastic bag
 2 Fuel cap | Petrol cap | Fuel flap | Petrol flap | Charging port

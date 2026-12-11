@@ -6,7 +6,7 @@ Rules: Anything you'd see, use or do at a caravan park, campground or holiday pa
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (98 answers)
+## Accepted now (103 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toilet block — Toilets | Amenities | Amenities block | Bathrooms | Loos | Dunny | Showers | Shower block
 - Campfire — Fire pit | Fire
 
-### Tier 2: common (72)
+### Tier 2: common (74)
 
 - Reception — Office | Check-in | Front desk | Kiosk | Shop | Park shop
 - Motorhome — Campervan | Camper | RV | Kombi
@@ -77,7 +77,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car — Cars | Ute | 4WD | Four-wheel drive
 - Tow bar — Hitch | Tow hitch
 - Tent pegs — Pegs | Mallet | Tent poles | Guy ropes | Ropes
-- Tarp — Tarps | Gazebo | Shade sail | Shade
+- Tarp — Tarps
+- Gazebo
+- Shade sail — Shade
 - Rug — Outdoor rug | Mat | Matting
 - Gravel — Grass | Dirt | Sand | Mud
 - Trees — Tree | Gum trees | Shade trees
@@ -98,7 +100,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wheel chocks — Chocks | Ramps | Levelling ramps
 - Outdoor shower — Foot wash | Foot tap
 
-### Tier 3: known to fans (15)
+### Tier 3: known to fans (18)
 
 - Toilet cassette — Cassette toilet | Chemical toilet
 - Grey water — Grey water hose
@@ -111,7 +113,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tide chart — Tide times
 - Book swap — Book exchange
 - Dog wash — Dog washing bay
-- Boat trailer — Trailer boat | Kayak | Kayaks | Canoe | Paddleboard | SUP
+- Boat trailer — Trailer boat
+- Kayak — Kayaks
+- Canoe
+- Paddleboard — SUP
 - Ice machine
 - Pizza oven
 - Glamping tent — Glamping | Safari tent | Bell tent

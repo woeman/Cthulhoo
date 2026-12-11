@@ -363,25 +363,57 @@
   },
   {
    "answer": "Faline",
-   "aliases": [
-    "Bambi's mother",
-    "Duchess",
-    "Lady",
-    "Perdita",
-    "Marie"
-   ],
+   "tier": 4
+  },
+  {
+   "answer": "Bambi's mother",
+   "tier": 4
+  },
+  {
+   "answer": "Duchess",
+   "tier": 4
+  },
+  {
+   "answer": "Lady",
+   "tier": 4
+  },
+  {
+   "answer": "Perdita",
+   "tier": 4
+  },
+  {
+   "answer": "Marie",
    "tier": 4
   },
   {
    "answer": "Odette",
+   "tier": 4
+  },
+  {
+   "answer": "Anastasia",
+   "tier": 4
+  },
+  {
+   "answer": "Thumbelina",
+   "tier": 4
+  },
+  {
+   "answer": "Fiona",
    "aliases": [
-    "Anastasia",
-    "Thumbelina",
-    "Fiona",
-    "Princess Fiona",
-    "Princess Peach",
-    "Peach",
-    "Zelda",
+    "Princess Fiona"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Princess Peach",
+   "aliases": [
+    "Peach"
+   ],
+   "tier": 4
+  },
+  {
+   "answer": "Zelda",
+   "aliases": [
     "Princess Zelda"
    ],
    "tier": 4

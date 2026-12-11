@@ -51,7 +51,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Catfish
 - Carp — Koi | Goldfish | Barbel
 - Sturgeon
-- Manatee — Sea cow | Dugong | Manatees
+- Sea cow — Manatee | Dugong | Manatees
 - Hedgehog — Hedgehogs
 - Ferret — Ferrets | Stoat | Weasel | Mink | Polecat
 - Badger — Badgers | Honey badger

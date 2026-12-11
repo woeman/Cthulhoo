@@ -86,7 +86,9 @@ rules: Anything you can keep, look after or hold on to, including animals, recor
 3 Bond | Deposit | Security deposit | Bond money
 3 Sourdough starter | Starter | Mother dough
 3 Seeds | Seed bank | Seedlings
-3 Bonsai | Cactus | Succulents | Orchids
+3 Bonsai
+3 Cactus | Succulents
+3 Orchids
 3 Stable | Stables
 3 Snails | Stick insects | Hermit crabs | Axolotl | Axolotls | Lizard | Bearded dragon | Snake | Tortoise | Turtle
 3 Silkworms | Silkworm
@@ -96,13 +98,18 @@ rules: Anything you can keep, look after or hold on to, including animals, recor
 3 Stamps | Stamp collection | Collection | Collectables
 3 Lock of hair | Baby teeth | Baby tooth | First tooth | Hospital bracelet
 3 Box | Shoebox | Memory box | Time capsule
-3 Scrapbook | Photo book | Yearbook | School reports | Report card | Artwork | Drawings
+3 Scrapbook | Photo book
+3 Yearbook
+3 School reports | Report card
+3 Artwork | Drawings
 3 Recipe | Recipes | Family recipe | Recipe book
 3 Heirloom | Family heirloom | Heirlooms | Antique | Grandma's ring | Ring | Jewellery
 3 Name | Your name | Maiden name | Surname
 3 Copyright | Rights | Title deeds | Deeds | Property | Land
 3 Prisoner | Prisoners | Captive
-3 Sabbath | Lent | Ramadan | Holy day
+3 Sabbath | Holy day
+3 Lent
+3 Ramadan
 3 Kosher | Keep kosher
 3 Cool head | Level head | Your wits | Wits about you
 4 Tryst | A tryst

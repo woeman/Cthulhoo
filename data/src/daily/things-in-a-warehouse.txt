@@ -17,7 +17,9 @@ rules: Any equipment, fitting, worker or item commonly found in a storage wareho
 2 Trolley | Trolleys | Hand trolley | Hand truck | Sack truck | Dolly | Dollies | Cart | Carts
 2 Conveyor belt | Conveyor | Conveyors | Conveyer belt | Conveyor belts | Rollers
 2 Barcode scanner | Scanner | Scanners | Scan gun | Handheld scanner | RF scanner
-2 Barcodes | Barcode | Labels | Label | Shipping labels | QR codes | Stickers
+2 Barcodes | Barcode
+2 Labels | Label | Shipping labels | Stickers
+2 QR codes
 2 Packing tape | Tape | Tape gun | Tape dispenser | Sticky tape | Duct tape | Strapping
 2 Shrink wrap | Stretch wrap | Pallet wrap | Plastic wrap | Cling wrap | Glad wrap | Wrapping
 2 Bubble wrap | Packing peanuts | Foam | Polystyrene | Air pillows | Padding | Packaging | Packing paper
@@ -32,7 +34,11 @@ rules: Any equipment, fitting, worker or item commonly found in a storage wareho
 2 Supervisor | Manager | Warehouse manager | Boss | Team leader | Foreman | Shift manager
 2 Office | Warehouse office | Lunch room | Break room | Lunchroom | Kitchen | Toilets | Lockers
 2 Security cameras | CCTV | Cameras | Alarm | Alarm system | Security guard | Gate | Fences | Fence | Security gate
-2 Fire extinguishers | Fire extinguisher | Sprinklers | Fire sprinklers | Fire hose reel | Smoke alarms | Exit signs
+2 Fire extinguishers | Fire extinguisher
+2 Sprinklers | Fire sprinklers
+2 Fire hose reel
+2 Smoke alarms
+2 Exit signs
 2 Safety signs | Signs | Warning signs | Floor markings | Yellow lines | Aisle markings | Hazard tape | Safety barriers | Bollards
 2 Aisles | Aisle | Rows | Bays | Bay numbers | Aisle numbers | Locations
 2 Lights | Fluorescent lights | High bay lights | Floodlights | LED lights | Skylights

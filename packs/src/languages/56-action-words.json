@@ -1039,14 +1039,35 @@
   {
    "answer": "Juggle",
    "aliases": [
-    "Juggling",
-    "Cartwheel",
-    "Cartwheels",
-    "Somersault",
-    "Handstand",
-    "Flip",
-    "Flipping",
-    "Tumble",
+    "Juggling"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cartwheel",
+   "aliases": [
+    "Cartwheels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Somersault",
+   "tier": 2
+  },
+  {
+   "answer": "Handstand",
+   "tier": 2
+  },
+  {
+   "answer": "Flip",
+   "aliases": [
+    "Flipping"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Tumble",
+   "aliases": [
     "Tumbling"
    ],
    "tier": 2

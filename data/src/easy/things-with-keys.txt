@@ -40,7 +40,8 @@ rules: Anything with keys you press, like a piano or keyboard, or anything you o
 2 Bank | Bank vault | Vault | Safety deposit box
 2 School | Classroom | Office
 2 Remote control | Remote | TV remote
-2 ATM | Cash machine | Card machine | EFTPOS machine | Eftpos
+2 ATM | Cash machine
+2 EFTPOS machine | Eftpos | Card machine
 2 Game controller | Controller | Gamepad
 2 Synthesizer | Synth | Keytar | Melodica | Harpsichord
 2~ Xylophone | Glockenspiel :: Those have bars rather than keys, but they are laid out like a piano. Fair enough.
@@ -50,7 +51,11 @@ rules: Anything with keys you press, like a piano or keyboard, or anything you o
 2 Shop | Shops | Store
 2 Piggy bank | Piggybank
 2 Secret box | Puzzle box | Locked box | Box
-3 Clarinet | Saxophone | Flute | Oboe | Bassoon
+3 Clarinet
+3 Saxophone
+3 Flute
+3 Oboe
+3 Bassoon
 3 Harmonium | Celesta | Clavichord | Spinet
 3 Telegraph | Morse code key | Telegraph key
 3 Cryptography | Encryption | Password key | Security key

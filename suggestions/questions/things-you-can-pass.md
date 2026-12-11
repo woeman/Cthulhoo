@@ -6,7 +6,7 @@ Rules: Anything that goes with the verb "pass": things you hand over, get past, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (66 answers)
+## Accepted now (67 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -62,7 +62,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gates — Gate | Barrier | Turnstile | Ticket barrier
 - Wicket keeper — Fielder | Defender | Defenders | Opponent | Opponents | Goalkeeper
 
-### Tier 3: known to fans (19)
+### Tier 3: known to fans (20)
 
 - Flame — Mantle | Leadership | Crown | Title | Throne
 - Pass Go — Collect 200 dollars
@@ -71,7 +71,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bar exam — Bar | Board exam | Boards | Licensing exam
 - Ambition — Threshold | Limit | Point of no return | Boundary
 - Comet — Planet | Moon | Satellite | Asteroid | Meteor
-- Hurricane — Cyclone | Typhoon | Bushfire front
+- Hurricane — Cyclone | Typhoon
+- Bushfire front
 - Pastry — Dough | Through a sieve | Sieve | Strainer
 - Through — Pass through | Tunnel | Customs | Immigration | Passport control
 - Muster point — Assembly point | Inspection point

@@ -49,7 +49,11 @@ rules: Any common abbreviation from computers, phones, the internet or electroni
 2 FAQ | F.A.Q. | Frequently Asked Questions
 2 DM | Direct Message | DMs
 2 CC | BCC | Carbon Copy | Blind Carbon Copy
-2 Ctrl | Control key | Alt | Esc | Escape | Del | Tab
+2 Ctrl | Control key
+2 Alt
+2 Esc | Escape
+2 Del
+2 Tab
 2 OLED | O.L.E.D. | Organic Light Emitting Diode
 2 5G | 4G | 3G | 2G | LTE
 2 GB | Gigabyte | MB | Megabyte | KB | Kilobyte | TB | Terabyte
@@ -91,10 +95,12 @@ rules: Any common abbreviation from computers, phones, the internet or electroni
 3 ML | Machine Learning
 3 OCR | Optical Character Recognition
 3 RGB | Red Green Blue | CMYK
-3 DPI | Dots per inch | PPI | Pixels per inch
+3 DPI | Dots per inch
+3 PPI | Pixels per inch
 3 FPS | Frames per second | fps
 3 Hz | Hertz | GHz | Gigahertz | MHz
-3 AC | DC | Alternating current | Direct current
+3 AC | Alternating current
+3 DC | Direct current
 3 UPS | Uninterruptible Power Supply
 3 NAS | Network Attached Storage
 3 2FA | Two-factor authentication | MFA | Multi-factor authentication

@@ -23,7 +23,8 @@ rules: Anything you might see, hear or find at a harbour, port, marina or wharf,
 2 Cranes | Crane | Container cranes | Gantry cranes
 2 Shipping containers | Containers | Container
 2 Marina | Marinas | Boat ramp | Boat ramps
-2 Speedboat | Speedboats | Motorboat | Motor boat | Jet ski | Jet skis
+2 Speedboat | Speedboats | Motorboat | Motor boat
+2 Jet ski | Jet skis
 2 Kayaks | Kayak | Canoes | Canoe | Paddleboards | Paddle board
 2 Rowing boats | Row boat | Dinghy | Dinghies | Tinnie | Tinny
 2 Sailors | Sailor | Captain | Skipper | Crew
@@ -76,7 +77,9 @@ rules: Anything you might see, hear or find at a harbour, port, marina or wharf,
 2 Ferris wheel | Carousel
 2 Statue | Statues | Monument
 2 Island | Islands
-2 Hydrofoil | Catamaran | Catamarans | Hovercraft
+2 Hydrofoil
+2 Catamaran | Catamarans
+2 Hovercraft
 2 Seaplane | Sea plane | Helicopter
 2 Opera House | Sydney Opera House
 3+ Whale | Whales | Turtle / Turtles | Penguins / Little penguins | Sea horse / Seahorse | Starfish | Sea urchin | Eel / Eels | Mullet | Bream | Leatherjacket | Toadfish / Blowfish

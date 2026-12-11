@@ -6,7 +6,7 @@ Rules: Any part of a car, inside or out, from the engine bay to the boot, by its
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (92 answers)
+## Accepted now (94 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -77,13 +77,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Catalytic converter — Cat converter | Catalytic convertor
 - Bull bar — Roo bar | Nudge bar | Towbar | Tow hitch | Tow ball
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (32)
 
 - Crankshaft — Camshaft
 - Starter motor — Starter | Solenoid
 - Differential — Diff | Diff lock | Driveshaft | Tailshaft | CV joint | CV joints
 - Mudflaps — Mudguards | Wheel arches | Wheel arch
-- Spoiler — Rear spoiler | Wing | Diffuser | Splitter
+- Spoiler — Rear spoiler | Wing
+- Diffuser
+- Splitter
 - Fuse box — Fuses | Fuse | Wiring | Wiring loom | ECU | Computer
 - Brake fluid — Master cylinder | Brake lines | Callipers | Calipers | Brake calipers
 - Water pump — Thermostat | Head gasket | Cylinder head | Valves | Rocker cover

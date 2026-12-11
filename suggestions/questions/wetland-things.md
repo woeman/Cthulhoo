@@ -6,7 +6,7 @@ Rules: Any animal or plant that lives in or around swamps, marshes, billabongs, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (112 answers)
+## Accepted now (125 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dragonfly — Dragonflies | Damselfly | Damselflies
 - Snake — Snakes | Water snake | Red-bellied black snake | Tiger snake | Python
 
-### Tier 2: common (37)
+### Tier 2: common (39)
 
 - Turtle — Turtles | Long-necked turtle | Snapping turtle | Freshwater turtle | Terrapin
 - Platypus — Platypuses | Duck-billed platypus
@@ -46,7 +46,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Papyrus — Papyrus reed
 - Lotus — Sacred lotus | Lotus flower
 - Duckweed — Pond weed | Algae
-- Venus flytrap — Pitcher plant | Sundew | Sundews | Carnivorous plant | Bladderwort
+- Carnivorous plant — Venus flytrap | Pitcher plant | Sundew | Sundews | Bladderwort
 - Water hyacinth — Salvinia | Water fern | Azolla
 - Fish — Fishes | Catfish | Eel | Eels | Carp | Mudskipper | Mudskippers | Lungfish
 - Yabby — Yabbies | Crayfish | Crawfish | Crawdad | Freshwater crayfish
@@ -58,17 +58,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Capybara — Capybaras
 - Otter — Otters | River otter
 - Beaver — Beavers
-- Muskrat — Water rat | Rakali | Nutria | Coypu
+- Muskrat
+- Water rat — Rakali
+- Nutria — Coypu
 - Water buffalo — Buffalo
 - Anaconda — Green anaconda
 - Salamander — Newt | Axolotl | Newts | Salamanders
 
-### Tier 3: known to fans (55)
+### Tier 3: known to fans (66)
 
 - Bog turtle
 - Moose — Elk | Marsh deer | Swamp deer | Barasingha | Sitatunga | Lechwe
 - Swamp wallaby — Black wallaby
-- Mudfish — Bowfin | Gar | Alligator gar | Pike | Northern pike
+- Mudfish — Bowfin
+- Gar — Alligator gar
+- Pike — Northern pike
 - Bittern — Australasian bittern | American bittern
 - Rail — Crake | Rails | Buff-banded rail
 - Grebe — Grebes | Little grebe | Dabchick
@@ -77,10 +81,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Osprey — Sea eagle | White-bellied sea eagle | Fish eagle | African fish eagle | Bald eagle
 - Whistling duck — Whistling ducks | Plumed whistling duck | Pink-eared duck | Teal
 - Shoebill — Shoebill stork
-- Snipe — Latham's snipe | Sandpiper | Sandpipers | Godwit | Curlew | Stilt | Avocet
+- Snipe — Latham's snipe
+- Sandpiper — Sandpipers
+- Godwit
+- Curlew
+- Stilt
+- Avocet
 - Swallow — Swallows | Martin | Fairy martin
 - Red-winged blackbird — Blackbird
-- Water monitor — Monitor lizard | Water dragon | Eastern water dragon
+- Water monitor — Monitor lizard
+- Water dragon — Eastern water dragon
 - Cottonmouth — Water moccasin | Copperhead
 - Corroboree frog — Growling grass frog | Green and golden bell frog | Bell frog
 - Cane toad — Cane toads
@@ -113,13 +123,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jaguar — Tapir | Tapirs
 - Panther — Florida panther
 - Raccoon — Raccoons | Opossum
-- Bobcat — Lynx | Fishing cat
+- Bobcat — Lynx
+- Fishing cat
 - Mink — Water vole | Vole
 - Shrew — Water shrew
 - Bat — Bats | Fruit bat | Flying fox
 - Tadpole shrimp — Fairy shrimp | Shield shrimp | Triops
 - Water flea — Water fleas | Daphnia
-- Hydra — Rotifer | Rotifers | Amoeba
+- Hydra
+- Rotifer — Rotifers
+- Amoeba
 
 ### Tier 4: obscure (9)
 

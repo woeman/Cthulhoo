@@ -6,7 +6,7 @@ Rules: Anything soft to touch, squish or snuggle, as people usually picture it.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (88 answers)
+## Accepted now (102 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,14 +23,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cloud — Clouds | Fluffy cloud
 - Soft toy — Soft toys | Plush | Plushie | Plushies | Stuffed animal | Stuffed animals | Stuffed toy | Squishmallow | Squishmallows
 
-### Tier 2: common (42)
+### Tier 2: common (56)
 
 - Puppy — Puppies | Dog | Dogs | Fluffy dog | Puppy fur
 - Bunny — Bunnies | Rabbit | Rabbits | Bunny rabbit
 - Sheep — Lamb | Wool | Lambswool | Fleece | Merino
 - Chick — Chicks | Duckling | Ducklings | Baby bird
 - Hamster — Guinea pig | Mouse | Chinchilla | Ferret | Koala | Wombat | Panda | Alpaca | Llama
-- Slippers — Slipper | Ugg boots | Uggs | Fluffy slippers | Socks | Bed socks | Fluffy socks
+- Slippers — Slipper | Fluffy slippers
+- Ugg boots — Uggs
+- Socks — Bed socks | Fluffy socks
 - Dressing gown — Bathrobe | Robe | Pyjamas | Pajamas | PJs | Onesie | Onesies | Trackies | Tracksuit | Hoodie | Jumper | Sweater | Cardigan
 - Towel — Towels | Bath towel | Fluffy towel | Face washer | Flannel
 - Scarf — Scarves | Beanie | Gloves | Mittens | Earmuffs
@@ -41,11 +43,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Butter — Soft butter | Cream cheese | Brie | Camembert | Soft cheese
 - Banana — Bananas | Ripe banana | Avocado | Peach | Mango | Ripe fruit | Kiwi fruit
 - Tofu — Mashed potato | Mash | Scrambled eggs | Porridge
-- Play-Doh — Playdough | Clay | Plasticine | Slime | Kinetic sand | Putty | Silly putty
+- Play-Doh — Playdough | Clay | Plasticine
+- Slime
+- Kinetic sand
+- Silly putty — Putty
 - Stress ball — Squishy | Squishies | Squishy toy | Squeeze ball | Foam ball | Nerf ball | Sponge ball
 - Sponge — Sponges | Kitchen sponge | Bath sponge | Loofah | Sea sponge
 - Bubble — Bubbles | Foam | Bubble bath | Soap suds | Suds | Shaving cream | Shaving foam
-- Beanbag — Bean bags | Couch | Sofa | Lounge | Armchair | Recliner
+- Beanbag — Bean bags
+- Couch — Sofa | Lounge
+- Armchair — Recliner
 - Carpet — Carpets | Bath mat | Fluffy rug | Shag pile
 - Grass — Moss | Lawn | Fresh grass | Clover
 - Sand — Beach sand | Mud | Snow | Fresh snow
@@ -63,7 +70,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dough — Pizza dough | Bread dough | Cookie dough
 - Fairy — Fairies | Fluffy unicorn | Unicorn toy
 - Sock puppet — Puppet | Muppet | Puppets
-- Elmo — Snoopy | Pooh | Winnie the Pooh | Paddington | Care Bears | Care Bear | Totoro | Kirby | Baby Yoda | Grogu
+- Elmo
+- Snoopy
+- Winnie the Pooh — Pooh
+- Paddington
+- Care Bears — Care Bear
+- Totoro
+- Kirby
+- Baby Yoda — Grogu
 - Dandelion fluff — Dandelion | Dandelion seeds | Thistledown | Wattle flowers
 - Petals — Flower petals | Rose petals | Flowers | Rose
 - Butter cake — Lamington | Lamingtons

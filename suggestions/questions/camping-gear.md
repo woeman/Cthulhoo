@@ -6,7 +6,7 @@ Rules: Anything you would pack for a camping trip, by its everyday name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (54 answers)
+## Accepted now (56 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water — Water bottle | Drink bottle | Water bottles | Jerry can of water
 - Matches — Lighter | Firelighters | Fire starter | Flint
 
-### Tier 2: common (41)
+### Tier 2: common (43)
 
 - Esky — Cooler | Cool box | Chilly bin | Ice | Ice packs
 - Camp stove — Stove | Gas stove | Gas bottle | Burner | Trangia | Billy | Billycan | Pots | Pans | Frying pan | Camp oven | Kettle
@@ -62,7 +62,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dog
 - Family
 - Friends
-- Toolkit — Duct tape | Gaffer tape | Cable ties | Zip ties
+- Toolkit
+- Duct tape — Gaffer tape
+- Cable ties — Zip ties
 
 ### Tier 3: known to fans (5)
 

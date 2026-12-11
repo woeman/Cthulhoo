@@ -27,7 +27,9 @@ section: Data
 3 Block | Sector | Page | Cluster
 3 Character | Characters | Token | Tokens
 4 Trit | Qubit | Qutrit
-4 Shannon | Nat | Hartley | Ban :: Units of information in information theory; the shannon is the same size as a bit.
+4 Shannon :: Units of information in information theory; the shannon is the same size as a bit.
+4 Nat
+4 Hartley | Ban
 4 Crumb | Two bits
 4 Doublet | Quadlet | Dibit | Tribit
 6 Library of Congress | Libraries of Congress :: A joke unit for huge amounts of data, after the US national library: about 10 terabytes of text by one common estimate.

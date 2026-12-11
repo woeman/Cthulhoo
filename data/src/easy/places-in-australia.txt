@@ -75,7 +75,10 @@ rules: Any city, town, state, territory, island, region or famous natural place 
 2 Kimberley | The Kimberley | Bungle Bungles | Purnululu
 2 Coober Pedy | Cooberpedy | Coober Peedy
 2 Mount Gambier | Mt Gambier | Blue Lake
-2 Port Arthur | Cradle Mountain | Freycinet | Wineglass Bay | Bruny Island
+2 Port Arthur
+2 Cradle Mountain
+2 Freycinet | Wineglass Bay
+2 Bruny Island
 2 Lord Howe Island | Lord Howe
 2 Norfolk Island | Christmas Island | Cocos Islands | Cocos Keeling Islands
 2 Torres Strait | Torres Strait Islands | Thursday Island
@@ -98,11 +101,14 @@ rules: Any city, town, state, territory, island, region or famous natural place 
 3 Goulburn | Big Merino
 3 Echuca | Swan Hill
 3 Devonport | Burnie | Strahan | Queenstown
-3 Hervey Bay | Maryborough | Gympie
+3 Hervey Bay
+3 Maryborough
+3 Gympie
 3 Port Douglas | Mission Beach | Magnetic Island
 3 Arnhem Land | Tiwi Islands | Groote Eylandt
 3 Pilbara | Karijini | Port Hedland | Karratha
-3 Pinnacles | Nambung | Wave Rock | Hyden
+3 Pinnacles | Nambung
+3 Wave Rock | Hyden
 3 Flinders Ranges | Wilpena Pound | Ikara
 3 Grampians | Gariwerd | Halls Gap
 3 Dandenongs | Dandenong Ranges | Puffing Billy
@@ -118,8 +124,12 @@ rules: Any city, town, state, territory, island, region or famous natural place 
 3 Litchfield | Litchfield National Park | Mindil Beach
 3 Moreton Island | Stradbroke Island | Straddie | North Stradbroke
 3 Heron Island | Lady Elliot Island | Hamilton Island | Hayman Island
-3 Maria Island | Flinders Island | King Island
-3 Macquarie Island | Heard Island | Australian Antarctic Territory
+3 Maria Island
+3 Flinders Island
+3 King Island
+3 Macquarie Island
+3 Heard Island
+3 Australian Antarctic Territory
 6 Mount Augustus | Burringurrah :: A huge rock in outback WA, often called the biggest rock in the world. It is about two and a half times the size of Uluru.
 x Australia | Oz | Down Under :: Which place in Australia? The deep wants a name.
 x Auckland | Wellington | New Zealand | Fiji | Bali :: Close by, but not in Australia.

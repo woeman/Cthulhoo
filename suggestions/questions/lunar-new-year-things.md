@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 2: common (40)
 
-- Oranges — Mandarins | Mandarin oranges | Tangerines | Kumquats | Citrus
+- Citrus — Oranges | Mandarins | Mandarin oranges | Tangerines | Kumquats
 - Noodles — Longevity noodles | Long noodles
 - Spring rolls — Spring roll | Egg rolls
 - Fish — Whole fish | Steamed fish

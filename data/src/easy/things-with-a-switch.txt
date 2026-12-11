@@ -25,7 +25,8 @@ rules: Anything you turn on or off with a switch, button or toggle, around the h
 2 Blender | Blenders | Food processor | Mixer | Stick blender | Juicer | Thermomix
 2 Iron | Clothes iron | Steam iron | Irons
 2 Electric toothbrush | Electric toothbrushes | Sonic toothbrush
-2 Shaver | Electric shaver | Razor | Electric razor | Clippers | Hair clippers | Trimmer | Beard trimmer
+2 Shaver | Electric shaver | Razor | Electric razor
+2 Clippers | Hair clippers | Trimmer | Beard trimmer
 2 Radio | Radios | Clock radio | Stereo | Speaker | Speakers | Bluetooth speaker
 2 Game console | Console | Xbox | PlayStation | PS5 | Nintendo Switch | Switch | Wii
 2 Printer | Printers | Photocopier | Copier | Scanner | Printor
@@ -39,7 +40,13 @@ rules: Anything you turn on or off with a switch, button or toggle, around the h
 2 Night light | Nightlight | Lava lamp | Salt lamp | Fish tank | Aquarium | Fish tank filter
 2 Electric blanket | Electric blankets | Heat pad | Heated throw
 2 Coffee machine | Coffee maker | Espresso machine | Nespresso
-2 Rice cooker | Slow cooker | Air fryer | Airfryer | Sandwich press | Waffle maker | Deep fryer | Frypan
+2 Rice cooker | Airfryer
+2 Slow cooker
+2 Air fryer
+2 Sandwich press
+2 Waffle maker
+2 Deep fryer
+2 Frypan
 2 Power tools | Drill | Electric drill | Saw | Circular saw | Jigsaw | Angle grinder | Sander | Leaf blower | Lawn mower | Lawnmower | Whipper snipper | Hedge trimmer
 2 Smoke alarm | Smoke detector | Alarm | Burglar alarm | Alarm system
 2 Exhaust fan | Bathroom fan | Rangehood | Range hood | Extractor fan

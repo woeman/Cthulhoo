@@ -6,7 +6,7 @@ Rules: Anything commonly sold in airport duty-free or departure shops, by produc
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (66 answers)
+## Accepted now (73 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Skincare — Moisturiser | Moisturizer | Face cream | Serum | Lip balm | Hand cream
 - Electronics — Headphones | Earphones | AirPods | Camera | Cameras | Tablet | iPad | Phone charger | Power bank | Chargers
 
-### Tier 2: common (27)
+### Tier 2: common (34)
 
 - Whisky — Whiskey | Scotch | Bourbon | Johnnie Walker | Jack Daniel's
 - Wine — Champagne | Red wine | Sparkling wine | Prosecco
@@ -35,7 +35,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Travel adaptor — Adaptor | Power adaptor | Plug adaptor | Travel adapter | Adapter
 - Magazines — Books | Newspapers | Novels | Paperbacks | Travel guides | Puzzle books
 - Snacks — Chips | Nuts | Biscuits | Cookies | Shortbread | Macadamias | Pringles | Crisps
-- Scarves — Scarf | Silk scarf | Pashmina | Ties | Tie
+- Scarves — Scarf | Silk scarf | Pashmina
+- Ties — Tie
 - Hats — Cap | Akubra | Sun hat
 - Clothes — T-shirts | Hoodies | Jumpers | Socks | Swimwear | Ugg boots | Uggs | Thongs | Flip-flops
 - Luggage — Suitcase | Carry-on | Backpack | Luggage tags | Luggage scales | Luggage locks | Packing cubes
@@ -46,8 +47,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pens — Mont Blanc | Pen | Stationery | Notebook
 - Cigarettes — Tobacco | Cigars | Cigarillos
 - Macarons — Ladurée | Pastries
-- Vegemite — Tim Tams | Manuka honey | Honey | Maple syrup
-- Lego — Board games | Puzzles | Jigsaw | Colouring books
+- Vegemite
+- Tim Tams
+- Manuka honey — Honey
+- Maple syrup
+- Lego
+- Board games
+- Puzzles — Jigsaw
+- Colouring books
 - Chanel — Dior | Gucci | Louis Vuitton | Hermès | Prada | Burberry | Designer goods | Luxury brands
 - Lancôme — Estée Lauder | Clinique | MAC | Clarins | Shiseido | SK-II
 - Phone accessories — Phone case | Charging cable | Selfie stick | SIM card

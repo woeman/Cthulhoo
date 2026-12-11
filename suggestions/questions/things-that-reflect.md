@@ -93,7 +93,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Silver tray — Silver platter | Silverware | Candlestick
 - Bike spokes — Wheel rims | Mag wheels
 - Clouds — White clouds | Cloud
-- Venus — Planets | Mars | Jupiter
+- Planets — Venus | Mars | Jupiter
 - Sand — Wet sand | Salt flat | Salt lake | Desert
 
 ### Tier 4: obscure (9)

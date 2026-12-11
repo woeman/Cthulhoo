@@ -6,7 +6,7 @@ Rules: Any animal, plant, landform, weather or thing people bring or build in th
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (114 answers)
+## Accepted now (123 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Snowy owl — Snow owl | Arctic owl
 - Albatross — Albatrosses | Albatros
 - Puffin — Puffins | Puffen
-- Seagull — Gulls | Skua | Skuas | Petrel | Petrels | Tern | Arctic tern | Seabirds
+- Seabirds — Seagull | Gulls | Skua | Skuas | Petrel | Petrels | Tern | Arctic tern
 - Krill — Plankton | Krills
 - Fish — Icefish | Arctic char | Cod | Toothfish
 - Squid — Colossal squid | Giant squid
@@ -79,18 +79,27 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Footprints — Paw prints | Penguin tracks
 - Rocks — Rock | Gravel | Pebbles | Stones
 
-### Tier 3: known to fans (50)
+### Tier 3: known to fans (59)
 
 - Emperor penguin colony — Penguin colony | Rookery | Penguin rookery
 - Chinstrap penguin — Gentoo penguin | Macaroni penguin | Rockhopper penguin
 - Sea lion — Sea lions | Fur seal | Fur seals
-- Ross seal — Crabeater seal | Ribbon seal | Ringed seal | Bearded seal | Hooded seal
+- Ross seal
+- Crabeater seal
+- Ribbon seal
+- Ringed seal
+- Bearded seal
+- Hooded seal
 - Sperm whale — Minke whale | Fin whale | Right whale | Sei whale
 - Greenland shark — Sleeper shark
 - Sea spider — Sea spiders | Sea star | Starfish | Sea urchin | Jellyfish
 - Ptarmigan — Ptarmigans
-- Gyrfalcon — Snow bunting | Raven | Ravens
-- Wolverine — Wolverines | Ermine | Stoat | Weasel
+- Gyrfalcon
+- Snow bunting
+- Raven — Ravens
+- Wolverine — Wolverines
+- Ermine — Stoat
+- Weasel
 - Eider duck — Eider | Snow goose | Geese
 - Midge — Antarctic midge | Springtail | Mites
 - Tardigrade — Water bear | Water bears

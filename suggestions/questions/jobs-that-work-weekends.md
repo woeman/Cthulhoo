@@ -6,7 +6,7 @@ Rules: Any real job where weekend shifts are a normal part of the work.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (77 answers)
+## Accepted now (78 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paramedic — Ambo | Ambulance officer | Ambulance driver | Paramedics
 - Lifeguard — Lifesaver | Surf lifesaver | Pool lifeguard | Lifeguards
 
-### Tier 2: common (42)
+### Tier 2: common (43)
 
 - Bartender — Barman | Barmaid | Bar staff | Bar worker
 - Hotel receptionist — Hotel worker | Concierge | Front desk
@@ -45,7 +45,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Farmer — Dairy farmer
 - Real estate agent — Estate agent
 - Photographer — Wedding photographer
-- Wedding planner — Event planner | Celebrant | Marriage celebrant
+- Wedding planner — Event planner
+- Celebrant — Marriage celebrant
 - Security guard — Bouncer | Security
 - Cleaner — Cleaners
 - Hairdresser — Barber | Hair stylist

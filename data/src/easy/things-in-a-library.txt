@@ -17,8 +17,11 @@ rules: Anything you would see, use, borrow or do in a library, by its everyday n
 2 Newspapers | Newspaper | Papers
 2 Picture books | Kids books | Children's books | Children's section | Kids corner | Story books
 2 Novels | Fiction | Non-fiction | Nonfiction | Chapter books
-2 DVDs | DVD | Movies | Films | CDs | Audiobooks | Audio books | Blu-rays
-2 E-books | Ebooks | Kindle | E-readers | Tablets | iPads
+2 DVDs | DVD | Movies | Films | Audio books | Blu-rays
+2 CDs
+2 Audiobooks
+2 E-books | Ebooks | Kindle | E-readers
+2 Tablets | iPads
 2 Returns chute | Book return | Returns box | Return slot | Drop box | Returns
 2 Borrowing desk | Front desk | Circulation desk | Help desk | Counter | Loans desk
 2 Self-checkout | Self checkout | Self-service machine | Scanner | Barcode scanner | Barcode | Barcodes
@@ -55,7 +58,12 @@ rules: Anything you would see, use, borrow or do in a library, by its everyday n
 2 Languages | Foreign language books | Language books | Community language collection
 2 Biographies | Autobiographies | Memoirs
 2 Fantasy books | Mystery books | Horror books | Sci-fi books | Romance novels | Series | Book series
-2 Harry Potter | Roald Dahl books | Dr Seuss | Diary of a Wimpy Kid | Treehouse books | The Treehouse series | Goosebumps
+2 Harry Potter
+2 Roald Dahl books
+2 Dr Seuss
+2 Diary of a Wimpy Kid
+2 Treehouse books | The Treehouse series
+2 Goosebumps
 2 Clock | Clocks
 2 Air con | Air conditioning | Heater
 2 Plants | Pot plants

@@ -27,7 +27,9 @@ section: Data
 2 Likert scale | Likert | Strongly agree to strongly disagree
 2 Fire danger rating | Fire Danger Rating | Catastrophic | Bushfire danger | Fire danger index
 2 Consumer Price Index | CPI | Inflation index
-2 ATAR | Australian Tertiary Admission Rank | NAPLAN bands | Grades | A to E | Report card | NAPLAN | Naplan
+2 ATAR | Australian Tertiary Admission Rank | Naplan
+2 NAPLAN bands | NAPLAN
+2 Grades | A to E | Report card
 2 Glasgow Coma Scale | GCS | Coma scale
 2 Apgar score | Apgar
 2 Sound scale | Musical scale | Major scale | Minor scale

@@ -309,26 +309,58 @@
   },
   {
    "answer": "Cluedo",
-   "aliases": [
-    "Scrabble",
-    "Jenga",
-    "Connect Four",
-    "Guess Who",
-    "Pictionary",
-    "Charades"
-   ],
+   "tier": 2
+  },
+  {
+   "answer": "Scrabble",
+   "tier": 2
+  },
+  {
+   "answer": "Jenga",
+   "tier": 2
+  },
+  {
+   "answer": "Connect Four",
+   "tier": 2
+  },
+  {
+   "answer": "Guess Who",
+   "tier": 2
+  },
+  {
+   "answer": "Pictionary",
+   "tier": 2
+  },
+  {
+   "answer": "Charades",
    "tier": 2
   },
   {
    "answer": "Mario Kart",
-   "aliases": [
-    "Minecraft",
-    "Fortnite",
-    "Nintendo Switch",
-    "PlayStation",
-    "Xbox",
-    "Just Dance"
-   ],
+   "tier": 2
+  },
+  {
+   "answer": "Minecraft",
+   "tier": 2
+  },
+  {
+   "answer": "Fortnite",
+   "tier": 2
+  },
+  {
+   "answer": "Nintendo Switch",
+   "tier": 2
+  },
+  {
+   "answer": "PlayStation",
+   "tier": 2
+  },
+  {
+   "answer": "Xbox",
+   "tier": 2
+  },
+  {
+   "answer": "Just Dance",
    "tier": 2
   },
   {
@@ -392,11 +424,20 @@
    "answer": "Marshmallows",
    "aliases": [
     "S'mores",
-    "Toasting marshmallows",
-    "Fairy bread",
-    "Hot dogs",
-    "Nachos"
+    "Toasting marshmallows"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Fairy bread",
+   "tier": 2
+  },
+  {
+   "answer": "Hot dogs",
+   "tier": 2
+  },
+  {
+   "answer": "Nachos",
    "tier": 2
   },
   {

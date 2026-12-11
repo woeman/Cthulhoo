@@ -22,7 +22,7 @@ section: Travel
 2 Ferry | Ferries | Ferri
 2 Bullet train | Shinkansen | High-speed train | High speed train | Fast train
 2 Van | Vans | Minivan
-3 Horse | Horse riding | Riding a horse
+3 Horse | Horse riding | Riding a horse | Ride a horse
 3 Skateboard | Skateboarding
 3 Scooter | E-scooter | Electric scooter | Kick scooter
 3 Rocket | Spaceship | Space shuttle | Spacecraft
@@ -38,7 +38,8 @@ section: Travel
 3 Cable car | Gondola | Chairlift | Ski lift
 3 Rickshaw | Tuk-tuk | Tuk tuk | Pedicab
 3 Camel | Camel riding
-3 Elevator | Lift | Escalator
+3 Elevator | Lift
+3 Escalator
 4 Submarine
 4 Hovercraft
 4 Monorail

@@ -19,7 +19,8 @@ rules: Anything with a smooth, sleek or silky feel, from objects and materials t
 2 Apple | Apples | Apple skin
 2 Banana skin | Banana | Bananas | Banana peel
 2 Plum | Plums | Cherry | Cherries | Grapes | Grape | Capsicum | Tomato
-2 Eggplant | Aubergine | Cucumber
+2 Eggplant | Aubergine
+2 Cucumber
 2 Smoothie | Smoothies | Milkshake | Smoothy
 2 Peanut butter | Smooth peanut butter
 2 Yoghurt | Yogurt | Custard | Pudding | Mousse
@@ -72,7 +73,11 @@ rules: Anything with a smooth, sleek or silky feel, from objects and materials t
 2 Wax | Candle | Candles | Crayon | Crayons
 2 Chalkboard | Whiteboard | Blackboard
 2 Book cover | Glossy magazine | Magazine | Photo | Photograph | Glossy paper
-2 Surfboard | Skateboard | Snowboard | Skis | Boogie board
+2 Surfboard
+2 Skateboard
+2 Snowboard
+2 Skis
+2 Boogie board
 2 Guitar | Piano keys | Piano | Violin
 2 Bowling lane | Bowling alley lane
 2 Wood | Polished wood | Sanded wood | Timber

@@ -6,7 +6,7 @@ Rules: Anything that is usually powered by a battery, built-in or replaceable, b
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (93 answers)
+## Accepted now (94 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Smoke alarm — Smoke detector | Fire alarm | Smoke alarm battery
 - Electric car — Tesla | EV | Electric vehicle | E car | Hybrid car
 
-### Tier 2: common (51)
+### Tier 2: common (52)
 
 - Calculator — Calculater | Calculator watch
 - Camera — Digital camera | GoPro | Video camera | Camcorder
@@ -31,7 +31,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hearing aid — Hearing aids | Cochlear implant
 - Pacemaker — Heart pacemaker
 - Game controller — Controller | Xbox controller | PS5 controller | Joystick | Gamepad
-- Nintendo Switch — Switch | Game Boy | Nintendo DS | Handheld console | PSP
+- Handheld console — Nintendo Switch | Switch | Game Boy | Nintendo DS | PSP
 - Electric toothbrush
 - Electric shaver — Shaver | Electric razor | Hair clippers | Trimmer
 - Drone — Drones | Quadcopter
@@ -65,7 +65,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Musical card — Singing card | Musical birthday card
 - Light-up shoes — Flashing shoes
 - Lantern — Camping lantern | Camp light
-- GPS — Sat nav | GPS tracker | AirTag | Tracker
+- GPS — Sat nav
+- Tracker — GPS tracker | AirTag
 - Electric lawnmower — Cordless mower | Battery mower | Robot mower
 - Leaf blower — Cordless leaf blower | Battery blower
 - Whipper snipper — Cordless trimmer | Line trimmer

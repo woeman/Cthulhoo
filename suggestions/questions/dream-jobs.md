@@ -6,7 +6,7 @@ Rules: Any job that children often say they want to do when they grow up, from a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (126 answers)
+## Accepted now (128 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Actor — Actress | Movie star | Film star | Actors | Hollywood star
 - Professional athlete — Athlete | Sports star | Olympian | Sportsperson
 
-### Tier 2: common (83)
+### Tier 2: common (85)
 
 - Ballerina — Ballet dancer | Dancer | Dancers
 - Artist — Painter | Artists | Illustrator | Cartoonist
@@ -79,7 +79,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Referee — Umpire
 - Dentist — Dentists
 - Pharmacist — Chemist
-- Pet groomer — Dog groomer | Dog walker | Dog trainer
+- Pet groomer — Dog groomer
+- Dog walker
+- Dog trainer
 - Wildlife ranger — Park ranger | Ranger | Crocodile hunter | Wildlife warrior
 - Shark scientist — Shark expert
 - Storm chaser — Tornado chaser | Weather scientist | Meteorologist

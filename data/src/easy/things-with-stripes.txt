@@ -18,7 +18,10 @@ rules: Any animal, flag, object or piece of clothing that usually has stripes, b
 2 Skunk | Skunks
 2 Raccoon | Racoon | Raccoon tail | Ring-tailed lemur | Lemur | Red panda
 2 Chipmunk | Chipmunks
-2 Clownfish | Clown fish | Nemo | Angelfish | Zebra fish | Zebrafish | Tiger shark | Fish
+2 Clownfish | Clown fish | Nemo | Zebrafish | Fish
+2 Angelfish
+2 Zebra fish
+2 Tiger shark
 2 Snake | Snakes | Coral snake | Sea snake | Banded sea krait | Tiger snake
 2 Caterpillar | Caterpillars | Monarch caterpillar
 2 Numbat | Numbats | Thylacine | Tasmanian tiger | Okapi | Bongo | Tabby cat | Tabby | Ginger cat
@@ -34,7 +37,9 @@ rules: Any animal, flag, object or piece of clothing that usually has stripes, b
 2 Mint | Humbug | Humbugs | Peppermint | Bullseye lolly | Rock candy | Seaside rock | Stick of rock
 2 Toothpaste | Striped toothpaste
 2 Watermelon | Watermelons | Water melon
-2 Zucchini | Squash | Courgette | Pumpkin
+2 Zucchini | Courgette
+2 Squash
+2 Pumpkin
 2 Beach ball | Beachball | Ball
 2 Straw | Drinking straw | Straws | Paper straw
 2 Wallpaper | Curtains | Blinds | Venetian blinds | Rug | Cushion | Sheets
@@ -43,11 +48,17 @@ rules: Any animal, flag, object or piece of clothing that usually has stripes, b
 2 Ruler | Rulers | Tape measure | Measuring tape
 2 Keyboard | Piano | Piano keys
 2 Sergeant | Army uniform | Military stripes | Rank stripes | Chevrons
-2 Tracksuit | Adidas | Three stripes | Sports shoes | Sneakers | Runners
+2 Tracksuit
+2 Adidas | Three stripes
+2 Sneakers | Sports shoes | Runners
 2 Racing car | Race car | Racing stripes | Muscle car | Sports car
-2 Jupiter | Saturn | Planets
+2 Jupiter | Planets
+2 Saturn
 2 Rock | Rocks | Sandstone | Cliff | Layers of rock | Strata
-2 Agate | Tiger's eye | Tigers eye | Onyx | Marble
+2 Agate | Tigers eye
+2 Tiger's eye
+2 Onyx
+2 Marble
 2 Bacon | Streaky bacon | Rashers
 2 Layer cake | Neapolitan ice cream | Neapolitan | Liquorice allsorts | Rainbow cake
 2 Wood | Wood grain | Tree rings | Bark | Silver birch

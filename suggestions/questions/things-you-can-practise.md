@@ -6,7 +6,7 @@ Rules: Any skill, sport, instrument, subject, habit or activity that people prac
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (79 answers)
+## Accepted now (86 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,13 +24,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Singing — Sing | Songs | Song | Vocals
 - Instrument — Musical instrument | Violin | Drums | Recorder | Trumpet | Flute | Saxophone | Clarinet | Cello | Ukulele | Trombone | Harp | Bass | Viola
 
-### Tier 2: common (51)
+### Tier 2: common (54)
 
 - Maths — Math | Mathematics | Sums | Adding | Subtraction | Division | Fractions | Mental maths
 - Kicking — Goal kicking | Kicking goals | Kicking a ball | Penalty kicks | Free kicks
 - Shooting — Shooting hoops | Free throws | Goal shooting | Shooting goals
 - Bowling — Batting | Catching | Throwing | Fielding | Passing | Dribbling | Tackling | Serving | Serve | Pitching
-- Skateboarding — Skating | Ice skating | Roller skating | Tricks | Kickflip | Ollie
+- Skateboarding — Skating | Tricks | Kickflip | Ollie
+- Ice skating
+- Roller skating
 - Riding a bike — Bike riding | Cycling | Riding | Horse riding
 - Gymnastics — Cartwheels | Cartwheel | Handstands | Handstand | Backflip | Flips | Splits | Somersault | Somersaults | Tumbling | Round off
 - Yoga — Pilates | Stretching | Meditation | Mindfulness | Breathing | Deep breathing
@@ -69,7 +71,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Smiling — Laughing | Eye contact | Handshake | Posture
 - Hygiene — Brushing teeth | Handwashing | Washing hands | Good habits | Habits
 - Fitness — Exercise | Push-ups | Sit-ups | Squats | Weights | Lifting weights | Planks
-- Hairdressing — Make-up | Braiding | Plaiting | Nail art
+- Hairdressing — Makeup | Braiding | Plaiting
+- Nail art
 - Dog tricks — Training the dog | Dog training | Sit | Shake hands
 - Scales — Arpeggios | Chords | Sight reading
 - Choir — Band | Orchestra | Band practice | Choir practice | Concert
@@ -78,14 +81,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Phonics — Sounding out | Letters | Alphabet | Sight words | Counting | Numbers
 - Accent — Accents | Pronunciation | Tongue twisters | Tongue twister
 
-### Tier 3: known to fans (16)
+### Tier 3: known to fans (20)
 
 - What you preach
 - Witchcraft — Wizardry | Spells
 - Ventriloquism
 - Origami
 - Unicycling — Unicycle | Stilts | Stilt walking
-- Hula hooping — Hula hoop | Yo-yo | Yo-yo tricks | Kendama | Diabolo | Devil sticks
+- Hula hooping — Hula hoop
+- Yo-yo — Yo-yo tricks
+- Kendama
+- Diabolo
+- Devil sticks
 - Beatboxing — Rapping
 - Morse code — Semaphore
 - Sword fighting — Swordplay

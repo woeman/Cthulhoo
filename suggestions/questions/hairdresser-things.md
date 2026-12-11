@@ -6,7 +6,7 @@ Rules: Anything you would find, use, buy or see at a hairdresser, hair salon or 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (53 answers)
+## Accepted now (55 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,10 +20,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clippers — Hair clippers | Trimmer | Trimmers | Electric clippers | Buzzer
 - Shampoo — Conditioner | Hair wash | Washing hair
 - Hairbrush — Brush | Brushes | Round brush | Paddle brush
-- Hairspray — Hair gel | Gel | Wax | Mousse | Pomade | Hair product | Hair products | Clay
+- Hair product — Hairspray | Hair gel | Gel | Wax | Mousse | Pomade | Hair products | Clay
 - Hair — Cut hair | Hair on the floor | Hair clippings | Fallen hair
 
-### Tier 2: common (31)
+### Tier 2: common (33)
 
 - Cape — Hair cape | Gown | Smock | Apron | Barber cape | Bib
 - Basin — Sink | Hair-washing basin | Washbasin
@@ -53,7 +53,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cash register — Till | EFTPOS | Card machine | Tip jar | Tips | Gift cards | Gift vouchers
 - Hair accessories — Headbands | Bows | Hair bows | Hair bands | Barrettes
 - Beard oil — Beard trim | Beard | Moustache | Mustache | Beard balm | Moustache wax
-- Booster seat — Kids chair | Car chair | Lollipop | Lollipops | Stickers
+- Booster seat — Kids chair | Car chair
+- Lollipop — Lollipops
+- Stickers
 - Plug — Power point | Extension cord | Cords
 - Wash — Head massage | Scalp massage
 

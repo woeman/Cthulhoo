@@ -264,12 +264,23 @@
   },
   {
    "answer": "Godmother",
+   "tier": 2
+  },
+  {
+   "answer": "Godfather",
+   "tier": 2
+  },
+  {
+   "answer": "Godchild",
    "aliases": [
-    "Godfather",
-    "Godparent",
     "Godson",
-    "Goddaughter",
-    "Godchild",
+    "Goddaughter"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Godparent",
+   "aliases": [
     "Godparents"
    ],
    "tier": 2

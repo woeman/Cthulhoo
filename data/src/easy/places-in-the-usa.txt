@@ -24,7 +24,11 @@ rules: Any state, city, town, national park, river, mountain, island or famous l
 2 Grand Canyon | Arizona | Phoenix
 2 Yellowstone | Yellowstone National Park | Old Faithful | Wyoming
 2 Yosemite | Yosemite National Park
-2 Statue of Liberty | Empire State Building | Times Square | Central Park | Brooklyn | Brooklyn Bridge
+2 Statue of Liberty
+2 Empire State Building
+2 Times Square
+2 Central Park
+2 Brooklyn | Brooklyn Bridge
 2 Mount Rushmore | South Dakota
 2 Niagara Falls
 2 Death Valley | Mojave Desert
@@ -32,7 +36,7 @@ rules: Any state, city, town, national park, river, mountain, island or famous l
 2 Atlanta | Georgia
 2 Philadelphia | Pennsylvania | Pittsburgh | Liberty Bell
 2 Detroit | Michigan
-2 Denver | Colorado | Rocky Mountains | Rockies | Aspen
+2 Colorado | Denver | Rocky Mountains | Rockies | Aspen
 2 Salt Lake City | Utah
 2 Portland | Oregon
 2 San Diego | Sacramento | Napa Valley | Malibu | Santa Monica | Beverly Hills | Silicon Valley
@@ -44,7 +48,14 @@ rules: Any state, city, town, national park, river, mountain, island or famous l
 2 Illinois | Indiana | Indianapolis | Iowa | Kansas | Nebraska | Missouri | St Louis | Kansas City
 2 Kentucky | Louisville | Virginia | West Virginia | North Carolina | South Carolina | Charleston
 2 Alabama | Arkansas | Oklahoma | New Mexico | Santa Fe | Albuquerque | Nevada | Reno
-2 Maine | Vermont | New Hampshire | Rhode Island | Connecticut | New Jersey | Delaware | Maryland | Baltimore
+2 Maine
+2 Vermont
+2 New Hampshire
+2 Rhode Island
+2 Connecticut
+2 New Jersey
+2 Delaware
+2 Maryland | Baltimore
 2 Montana | Idaho | North Dakota
 2 Key West | Florida Keys | Everglades | Tampa | Cape Canaveral | Kennedy Space Center
 2 Pearl Harbor | Pearl Harbour | Waikiki | Maui | Hawaiian Islands
@@ -53,8 +64,15 @@ rules: Any state, city, town, national park, river, mountain, island or famous l
 2 Appalachian Mountains | Appalachians | Great Smoky Mountains | Blue Ridge Mountains
 2 Cape Cod | Martha's Vineyard | Nantucket | Hamptons | Long Island
 2 Gettysburg | Plymouth Rock | Jamestown | Williamsburg
-2 Hoover Dam | Lake Mead | Monument Valley | Arches National Park | Zion | Bryce Canyon
-2 Lincoln Memorial | Washington Monument | Capitol | Capitol Building | Pentagon
+2 Hoover Dam | Lake Mead
+2 Monument Valley
+2 Arches National Park
+2 Zion
+2 Bryce Canyon
+2 Lincoln Memorial
+2 Washington Monument
+2 Capitol | Capitol Building
+2 Pentagon
 2~ Puerto Rico | Guam :: A US territory rather than a state, but under the same flag.
 2 Atlantic City | Fort Lauderdale | Myrtle Beach
 2 Harvard | MIT | Yale | Princeton | Stanford
@@ -64,10 +82,14 @@ rules: Any state, city, town, national park, river, mountain, island or famous l
 3 Galveston | El Paso | Corpus Christi
 3 Juneau | Fairbanks | Kodiak
 3 Boise | Cheyenne | Bismarck | Pierre | Helena
-3 Tombstone | Deadwood | Dodge City
+3 Tombstone
+3 Deadwood
+3 Dodge City
 3 Crater Lake | Olympic National Park | Glacier National Park | Grand Teton
 3 Mount Whitney | Pikes Peak | Mount Washington
-3 Okefenokee | Mammoth Cave | Carlsbad Caverns
+3 Okefenokee
+3 Mammoth Cave
+3 Carlsbad Caverns
 6 Monowi :: A village in Nebraska with a population of one; its only resident is the mayor, the clerk and the librarian.
 x Toronto | Vancouver | Montreal | Canada | Mexico City | Cancun | Mexico :: Close, but over the border.
 x London | Sydney | Paris | Tokyo :: A great city, but not in the United States.

@@ -6,7 +6,7 @@ Rules: Any animal that swims, in the sea, rivers or ponds, including ones that a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (101 answers)
+## Accepted now (109 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dog — Dogs | Puppy | Labrador | Golden retriever
 - Crocodile — Crocodiles | Croc | Crocs | Alligator | Alligators | Crocodyle | Aligator
 
-### Tier 2: common (41)
+### Tier 2: common (44)
 
 - Jellyfish — Box jellyfish | Bluebottle | Jellyfishes
 - Squid — Squids | Giant squid | Calamari
@@ -39,12 +39,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hippo — Hippopotamus | Hippos | Hipo
 - Polar bear — Polar bears | Bear | Bears | Grizzly bear
 - Walrus — Walruses
-- Manatee — Manatees | Dugong | Dugongs | Sea cow
-- Stingray — Stingrays | Ray | Manta ray | Manta
+- Sea cow — Manatee | Manatees | Dugong | Dugongs
+- Ray — Stingray | Stingrays | Manta ray | Manta
 - Eel — Eels | Moray eel | Electric eel
 - Seahorse — Seahorses | Sea dragon | Leafy sea dragon | Weedy sea dragon
 - Salmon — Trout | Tuna | Cod | Barramundi | Snapper | Flathead | Bream | Whiting | Mackerel | Sardine | Herring
-- Clownfish — Nemo | Dory | Blue tang | Angelfish | Parrotfish | Pufferfish
+- Clownfish — Nemo | Puffer fish
+- Blue tang — Dory
+- Angelfish
+- Parrotfish
 - Swordfish — Marlin | Sailfish
 - Piranha — Piranhas | Catfish | Carp | Koi | Pike
 - Sea snake — Water snake | Anaconda
@@ -69,7 +72,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cat — Cats | Turkish Van
 - Sea slug — Nudibranch | Spanish dancer
 
-### Tier 3: known to fans (40)
+### Tier 3: known to fans (45)
 
 - Coelacanth
 - Lungfish
@@ -85,7 +88,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lionfish
 - Stonefish
 - Archerfish
-- Betta — Siamese fighting fish | Guppy | Guppies | Tetra | Neon tetra | Molly | Platy | Zebra fish
+- Betta — Siamese fighting fish
+- Guppy — Guppies
+- Tetra — Neon tetra
+- Molly
+- Platy
+- Zebra fish
 - Sturgeon
 - Mullet
 - Murray cod

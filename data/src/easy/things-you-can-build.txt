@@ -38,7 +38,9 @@ rules: Anything people commonly build or put together, big or small, by its ever
 2 Ramp | Ramps | Skate ramp | Bike ramp | Half pipe | Halfpipe
 2 Pool | Swimming pool
 2 Card house | House of cards | Card tower
-2 Domino run | Dominoes | Marble run | Marble maze | Rube Goldberg machine | Chain reaction
+2 Domino run | Dominoes
+2 Marble run | Marble maze
+2 Rube Goldberg machine | Chain reaction
 2 Jigsaw | Jigsaw puzzle | Puzzle
 2 Volcano | Model volcano | Science project | Diorama
 2 Dollhouse | Doll's house | Dolls house | Fairy garden
@@ -63,7 +65,8 @@ rules: Anything people commonly build or put together, big or small, by its ever
 2 Float | Parade float
 2 Robot arm | Circuit | Circuits | Electronics | Radio
 2 Popstick bridge | Popsicle stick bridge | Paddle pop stick bridge | Spaghetti bridge
-3 Catapult | Trebuchet
+3 Catapult
+3 Trebuchet
 3 Hovercraft
 3 Wigwam | Teepee | Tipi
 3 Yurt

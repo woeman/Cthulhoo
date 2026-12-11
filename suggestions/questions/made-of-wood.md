@@ -6,7 +6,7 @@ Rules: Any everyday object that is normally made mostly of wood or timber, now o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (204 answers)
+## Accepted now (213 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paper — Cardboard | Paper towel | Tissues
 - Matches — Matchstick | Matchsticks | Match
 
-### Tier 2: common (90)
+### Tier 2: common (93)
 
 - Boat — Boats | Canoe | Rowboat | Dinghy | Raft | Ship | Sailing ship | Kayak
 - Desk — Desks | School desk | Writing desk
@@ -80,7 +80,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clipboard
 - Clock — Cuckoo clock | Grandfather clock
 - Jewellery box — Jewelry box | Music box | Trinket box
-- Birdhouse — Nesting box | Kennel | Dog kennel | Chicken coop | Hutch | Rabbit hutch
+- Birdhouse — Nesting box
+- Kennel — Dog kennel
+- Chicken coop
+- Hutch — Rabbit hutch
 - Shed — Garden shed | Barn | Cubby house | Cubby
 - Planter box — Garden bed | Raised garden bed | Planter
 - Cart — Wagon | Wheel | Cartwheel | Wagon wheel
@@ -117,7 +120,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jigsaw puzzle — Wooden puzzle
 - Pew — Pews | Church pew
 
-### Tier 3: known to fans (78)
+### Tier 3: known to fans (84)
 
 - Abacus
 - Loom — Spinning wheel
@@ -129,7 +132,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Windmill
 - Water wheel
 - Stocks — Pillory
-- Catapult — Trebuchet | Siege tower | Battering ram
+- Catapult
+- Trebuchet
+- Siege tower
+- Battering ram
 - Drawbridge
 - Ship's wheel — Helm
 - Gangplank
@@ -176,7 +182,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rainstick
 - Marimba
 - Harp
-- Lute — Mandolin | Banjo | Sitar
+- Lute
+- Mandolin
+- Banjo
+- Sitar
 - Harpsichord
 - Bassoon — Oboe
 - Shakuhachi

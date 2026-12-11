@@ -6,13 +6,13 @@ Rules: Any organised class, club, sport or lesson that children commonly do afte
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (94 answers)
+## Accepted now (96 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (11)
 
-- Swimming — Swimming lessons | Swim lessons | Swim squad | Swim club | Swiming
+- Swimming — Swimming lessons | Swim lessons | Swim squad | Swim club | Swiming | Swim
 - Soccer — Football | Soccer training | Football training | Futsal | Socer
 - Dance — Dancing | Dance class | Dance classes | Ballet | Jazz dance | Tap dance | Hip hop dance | Contemporary dance
 - Music lessons — Piano | Piano lessons | Guitar | Guitar lessons | Violin | Violin lessons | Drums | Drum lessons | Music
@@ -21,9 +21,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tutoring — Tutor | Kumon | Homework club | Maths tutoring | Tutering
 - Martial arts — Karate | Taekwondo | Judo | Kung fu | Jiu-jitsu | BJJ | Kickboxing
 - Gymnastics — Gym | Jimnastics | Gymnastic
-- Scouts — Cubs | Joeys | Scouting | Girl Guides | Guides | Brownies | Cub Scouts | Venturers
+- Scouts — Cubs | Joeys | Scouting | Cub Scouts | Venturers
+- Girl Guides — Guides | Brownies
 
-### Tier 2: common (54)
+### Tier 2: common (55)
 
 - Cricket — Cricket training | Kanga cricket
 - Tennis — Tennis lessons | Hot Shots
@@ -33,7 +34,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drama — Drama class | Theatre | Acting | Acting classes | Musical theatre | Performing arts
 - Art — Art class | Art classes | Painting | Drawing | Pottery | Ceramics | Craft
 - Band — School band | Orchestra | Concert band | Jazz band | String ensemble
-- Coding — Coding club | Programming | Robotics | Robotics club | Lego club | STEM club | Lego robotics | Code club
+- Coding — Coding club | Programming | Robotics | Robotics club | Lego club | STEM club | Lego robotics | Code club | Code
 - Chess — Chess club | Chess lessons
 - Debating — Debate | Debating club | Public speaking | Mock trial
 - Language class — Language school | Chinese school | Greek school | Japanese class | French lessons | Saturday school
@@ -43,24 +44,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Surf Life Saving — Nippers | Nipper
 - Horse riding — Pony club | Riding lessons | Equestrian
 - Ice skating — Figure skating | Skating
-- Rock climbing — Climbing | Bouldering
+- Rock climbing — Climbing | Bouldering | Climb
 - Volleyball — Beach volleyball
 - Water polo
-- Cycling — BMX | Mountain biking
+- Cycling — BMX | Mountain biking | Cycle
 - Skateboarding — Scooter | Skate park
-- Sailing — Kayaking | Rowing | Canoeing
-- Surfing — Surf lessons | Surf school
+- Sailing — Kayaking | Rowing | Canoeing | Sail
+- Surfing — Surf lessons | Surf school | Surf
 - Golf — Golf lessons
 - Badminton
 - Table tennis — Ping pong
-- Fencing
-- Boxing
+- Fencing — Fence
+- Boxing — Box
 - Calisthenics — Callisthenics
 - Cheerleading — Cheer | Cheerleaders
 - Aerobics — Zumba | Yoga | Kids yoga
 - Circus skills — Circus school | Juggling | Trapeze | Acrobatics
 - Magic — Magic club | Magic lessons
-- Cooking — Cooking class | Baking class | Junior chefs
+- Cooking — Cooking class | Baking class | Junior chefs | Cook
 - Book club — Reading club | Library club
 - Science club — Science experiments | Mad Science
 - Maths club — Maths Olympiad | Math club | Maths competition
@@ -68,15 +69,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - OSHC — After school care | Before and after school care | Vacation care
 - Youth group — Church group | Sunday school
 - Duke of Edinburgh — Duke of Ed | Duke of Edinburgh's Award
-- Volunteering — Volunteer work | Community service
+- Volunteering — Volunteer work | Community service | Volunteer
 - Photography — Photography club
 - Film club — Film making | Movie making | Animation club
-- Sewing — Knitting | Crochet
-- Bowling — Ten pin bowling | Lawn bowls
+- Sewing — Knitting | Crochet | Sew
+- Bowling — Ten pin bowling | Lawn bowls | Bowl
 - Archery
-- Ninja warrior — Ninja class | Parkour | Free running
+- Ninja warrior — Ninja class
+- Parkour — Free running
 - Trampolining — Trampoline | Tramp
-- Diving — Springboard diving
+- Diving — Springboard diving | Dive
 - Lacrosse
 - Squash
 

@@ -6,7 +6,7 @@ Rules: Any equipment, exercise, person or everyday thing you would find at a gym
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (85 answers)
+## Accepted now (89 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Personal trainer — Trainer | PT | Coach | Instructor | Fitness instructor
 - Towel — Towels | Sweat towel
 
-### Tier 2: common (47)
+### Tier 2: common (49)
 
 - Bench — Weight bench | Bench press | Benches
 - Squat rack — Power rack | Rack | Squat cage | Smith machine
@@ -69,12 +69,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sled — Prowler | Tyre | Tire | Tyre flip | Sledgehammer
 - Rings — Gymnastic rings | TRX | Suspension trainer
 - Ab roller — Ab wheel | Sit-up bench | Decline bench
-- Heart rate monitor — Fitness tracker | Smartwatch | Apple Watch | Fitbit
+- Heart rate monitor
+- Fitness tracker — Fitbit
+- Smartwatch — Apple Watch
 - Boxing ring — Ring | Octagon | Wrestling mat
 - Stretching area — Stretch zone | Stretching
 - Members — People | Gym goers | Gym members
 
-### Tier 3: known to fans (26)
+### Tier 3: known to fans (28)
 
 - Hex bar — Trap bar | EZ bar | EZ curl bar | Curl bar
 - Preacher curl — Preacher bench
@@ -98,7 +100,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grunting — Clanging | Loud music
 - Bumper plates — Rubber plates | Change plates | Fractional plates
 - Wobble board — Balance board | Bosu ball | BOSU
-- Agility ladder — Cones | Hurdles | Speed ladder
+- Agility ladder — Speed ladder
+- Cones
+- Hurdles
 - Trampoline — Mini trampoline | Rebounder
 - Climbing wall — Rope climb | Climbing rope
 - Physio — Physiotherapist | Nutritionist | Dietitian

@@ -6,7 +6,7 @@ Rules: Anything people commonly stack or pile up neatly, one on top of another.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (79 answers)
+## Accepted now (87 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coins — Coin | Money | Pile of coins | Stack of coins
 - Paper — Papers | Sheets of paper | Pile of paper | Paperwork | Newspapers | Magazines
 
-### Tier 2: common (57)
+### Tier 2: common (65)
 
 - Bowls — Bowl | Cereal bowls | Mixing bowls
 - Tins — Cans | Tin cans | Cans of food | Tin
@@ -46,14 +46,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Burger — Burgers | Big Mac | Burger patties | Patties
 - Cookies — Biscuits | Oreos | Crackers | Rice crackers | Jatz | Wafers
 - Cheese slices — Cheese | Slices of cheese | Ham | Deli meats
-- Tortillas — Wraps | Pita bread | Crepes
+- Tortillas — Wraps
+- Pita bread
+- Crepes
 - Cake layers — Layer cake | Wedding cake | Tiers | Cupcakes
 - Scoops of ice cream — Ice cream scoops | Ice cream | Ice cream cone
 - Chips — Potato chips | Pringles
 - Macarons — Macaroons
 - Jenga — Jenga blocks
 - Dominoes — Domino
-- Checkers — Draughts | Poker chips | Counters | Tiddlywinks
+- Checkers — Draughts
+- Poker chips
+- Counters
+- Tiddlywinks
 - Rings — Stacking rings | Ring stacker | Stacking toy
 - Cubes — Dice | Rubik's cubes | Sugar cubes
 - Marshmallows — Lollies
@@ -65,7 +70,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shoeboxes — Shoes
 - Suitcases — Luggage | Bags
 - Envelopes — Letters | Mail | Bills | Parcels
-- CDs — DVDs | Records | Video games | Games
+- CDs
+- DVDs
+- Records
+- Video games — Games
 - Board games — Puzzle boxes | Jigsaw boxes
 - Photos — Photographs | Photo albums
 - Folders — Files | Exercise books | Workbooks | Homework | Notebooks

@@ -6,7 +6,7 @@ Rules: Any object that people commonly have engraved with names, dates, messages
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (85 answers)
+## Accepted now (88 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -56,14 +56,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wallet — Leather wallet | Money clip
 - Desk set — Paperweight | Letter opener | Business card holder
 
-### Tier 3: known to fans (35)
+### Tier 3: known to fans (38)
 
 - Bike — Bicycle | Bike frame | Skateboard
 - Wooden spoon — Rolling pin | Kitchen utensils
 - Car key — Car keys
 - Lunchbox — Pencil case | School bag tag | Bag tag | Luggage tag
 - Puzzle box — Chess board | Chess set | Board game box
-- Clipboard — Ruler | Stapler | Calculator
+- Clipboard
+- Ruler
+- Stapler
+- Calculator
 - Torch — Flashlight | Multi-tool | Leatherman | Hammer | Tool handle | Tools
 - Glass block — Crystal | Crystal block | Glass award | Acrylic award | Crystal award
 - Shield — Shields | Perpetual shield | Perpetual trophy | Honour roll

@@ -36,7 +36,9 @@ rules: Any real protest, march, sit-in, strike, boycott or uprising with a name,
 2 Peterloo | Peterloo Massacre | St Peter's Field
 2 Chartists | Chartism | Kennington Common | People's Charter | Newport Rising
 2 Tolpuddle Martyrs | Tolpuddle
-2 Luddites | Luddite riots | Luddism | Swing Riots | Captain Swing | Rebecca Riots
+2 Luddites | Luddite riots | Luddism
+2 Swing Riots | Captain Swing
+2 Rebecca Riots
 2 Match Girls Strike | Matchgirls strike | Matchgirls' strike | Bryant and May strike
 2 General Strike | General Strike 1926 | 1926 General Strike | Great Strike
 2 Miners' strike | Miners strike | 1984 miners' strike | UK miners' strike | Battle of Orgreave | Orgreave | Miners' strike 1984
@@ -58,12 +60,16 @@ rules: Any real protest, march, sit-in, strike, boycott or uprising with a name,
 2 Gilets jaunes | Yellow vests | Yellow vest protests | Yellow vest movement | Gilets Jaunes movement
 2 People Power Revolution | People Power | EDSA Revolution | EDSA | Yellow Revolution
 2 8888 Uprising | Saffron Revolution | Milk Tea Alliance
-2 Gwangju Uprising | Gwangju | Candlelight protests | Candlelight Revolution | June Democratic Struggle
+2 Gwangju Uprising | Gwangju
+2 Candlelight protests | Candlelight Revolution
+2 June Democratic Struggle
 2 Mahsa Amini protests | Woman Life Freedom | Women Life Freedom | Green Movement | Green Revolution Iran
 2 Bersih | Reformasi | Aragalaya | Gen Z protests | Kenya Finance Bill protests
 2 Bastille | Storming of the Bastille | Women's March on Versailles | March on Versailles | Bread march | Fall of the Bastille
 2 Rum Rebellion | Castle Hill Rebellion | Castle Hill convict rebellion | Lambing Flat riots
-2 Shearers' strike | 1891 shearers' strike | Great Shearers' Strike | Barcaldine | Tree of Knowledge | Maritime Strike | Great Strike 1917 | 1917 General Strike | Great Strike of 1917
+2 Shearers' strike | 1891 shearers' strike | Great Shearers' Strike | Barcaldine | Tree of Knowledge
+2 Maritime Strike
+2 Great Strike 1917 | 1917 General Strike | Great Strike of 1917
 2~ Bra burning | Miss America protest | Miss America 1968 :: No bras were actually burned, but the deep enjoys the legend.
 2 Green bans | Green Bans | Builders Labourers Federation | BLF green bans | The Rocks green ban | Kelly's Bush | Jack Mundey
 3+ Terania Creek | Nightcap | Daintree blockade | Bloomfield Road | Jabiluka blockade / Jabiluka / Roxby Downs blockade | Pine Gap protests | Bentley blockade / Leard blockade | Stop Adani / Adani protests

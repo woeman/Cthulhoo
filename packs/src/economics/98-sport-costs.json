@@ -243,18 +243,34 @@
    "tier": 2
   },
   {
-   "answer": "Physio",
+   "answer": "Injury treatment",
    "aliases": [
-    "Physiotherapy",
+    "Physio",
+    "Physiotherapy"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Strapping tape",
+   "aliases": [
     "Strapping",
     "Tape",
-    "Strapping tape",
-    "Sports tape",
-    "Massage",
-    "Ice packs",
-    "First aid",
-    "Bandages",
-    "Injury treatment"
+    "Sports tape"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Massage",
+   "tier": 2
+  },
+  {
+   "answer": "Ice packs",
+   "tier": 2
+  },
+  {
+   "answer": "First aid",
+   "aliases": [
+    "Bandages"
    ],
    "tier": 2
   },
@@ -276,14 +292,33 @@
    "answer": "Tracksuit",
    "aliases": [
     "Trackies",
-    "Warm-up gear",
-    "Hoodie",
-    "Club jacket",
-    "Spray jacket",
-    "Rain jacket",
-    "Beanie",
-    "Cap",
+    "Warm-up gear"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cap",
+   "aliases": [
     "Hat"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Beanie",
+   "tier": 2
+  },
+  {
+   "answer": "Hoodie",
+   "tier": 2
+  },
+  {
+   "answer": "Club jacket",
+   "tier": 2
+  },
+  {
+   "answer": "Spray jacket",
+   "aliases": [
+    "Rain jacket"
    ],
    "tier": 2
   },
@@ -369,13 +404,27 @@
   {
    "answer": "Surfboard",
    "aliases": [
-    "Board wax",
-    "Wax",
-    "Leg rope",
-    "Fins",
-    "Boardshorts",
-    "Wettie"
+    "Board shorts"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Board wax",
+   "aliases": [
+    "Wax"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Leg rope",
+   "tier": 2
+  },
+  {
+   "answer": "Fins",
+   "tier": 2
+  },
+  {
+   "answer": "Wettie",
    "tier": 2
   },
   {
@@ -407,14 +456,32 @@
   {
    "answer": "Leotard",
    "aliases": [
-    "Gymnastics leotard",
-    "Grips",
-    "Hand grips",
-    "Chalk",
-    "Dance shoes",
+    "Gymnastics leotard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Grips",
+   "aliases": [
+    "Hand grips"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Chalk",
+   "tier": 2
+  },
+  {
+   "answer": "Dance shoes",
+   "aliases": [
     "Ballet shoes",
-    "Tap shoes",
-    "Costume",
+    "Tap shoes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Costume",
+   "aliases": [
     "Costumes",
     "Concert costume"
    ],
@@ -537,12 +604,25 @@
   {
    "answer": "Orthotics",
    "aliases": [
-    "Insoles",
-    "Podiatrist",
-    "Braces",
+    "Insoles"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Podiatrist",
+   "tier": 3
+  },
+  {
+   "answer": "Braces",
+   "aliases": [
     "Knee brace",
-    "Ankle brace",
-    "Compression gear",
+    "Ankle brace"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Compression gear",
+   "aliases": [
     "Skins"
    ],
    "tier": 3
@@ -667,8 +747,13 @@
    "answer": "Video analysis",
    "aliases": [
     "Hudl",
-    "Game footage",
-    "Streaming subscription",
+    "Game footage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Streaming subscription",
+   "aliases": [
     "Kayo",
     "Live stream"
    ],

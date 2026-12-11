@@ -84,7 +84,7 @@ rules: Any plant, animal, landform, weather or thing people bring or build in a 
 3 Butterfly | Moth | Moths
 3 Bat | Bats
 3 Owl | Owls | Elf owl
-3 Budgerigar | Budgie | Budgies | Galah | Galahs | Cockatoo | Parrot | Parrots
+3 Parrot | Budgerigar | Budgie | Budgies | Galah | Galahs | Cockatoo | Parrots
 3 Crow | Crows | Raven | Ravens
 3 Honey ant | Honeypot ant | Honey ants
 3 Witchetty grub | Witchety grub | Grubs
@@ -109,7 +109,9 @@ rules: Any plant, animal, landform, weather or thing people bring or build in a 
 3 Rocket launch | Rocket range | Woomera
 3 Dog fence | Dingo fence | Rabbit-proof fence | Rabbit proof fence
 3 Sand boarding | Sandboard | Sand surfing
-3 Dune buggy | Quad bike | Dirt bike | Motorbike
+3 Dune buggy
+3 Quad bike
+3 Dirt bike | Motorbike
 3 Hot air balloon | Balloon
 3 Map | Compass | GPS
 3 Rope | Shovel | Spade

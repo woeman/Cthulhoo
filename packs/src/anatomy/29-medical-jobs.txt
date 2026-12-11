@@ -30,7 +30,9 @@ section: Medicine
 2 Obstetrician | Gynaecologist | Gynecologist | OBGYN
 2 Orthopaedic surgeon | Orthopedic surgeon
 2 Orthodontist | Dental hygienist | Dental nurse | Dental assistant
-2 Pathologist | Lab technician | Medical scientist | Phlebotomist
+2 Pathologist
+2 Lab technician | Medical scientist
+2 Phlebotomist
 2 Coroner | Forensic pathologist | Medical examiner
 2 Audiologist
 2 Exercise physiologist
@@ -55,7 +57,9 @@ section: Medicine
 2 Plastic surgeon | Cosmetic surgeon
 2 ENT | Ear nose and throat surgeon | Otolaryngologist
 2 Pulmonologist | Respiratory physician
-2 Intern | Resident | Registrar | Junior doctor | Consultant | Specialist
+2 Intern | Resident | Junior doctor
+2 Registrar
+2 Consultant | Specialist
 2 Nurse practitioner | Clinical nurse specialist
 2 Lifeguard | First aider | Lifesaver
 2 Masseur | Massage therapist | Myotherapist

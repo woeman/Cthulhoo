@@ -75,10 +75,11 @@ rules: Anything that can go off in any sense: alarms and fireworks that sound or
 3 Computer | Laptop | Computer screen | Screen
 3 Radio | Clock radio
 3 Wi-Fi | Wifi | Internet | The internet | Wireless
-3 Notification | Notifications | Reminder | Calendar reminder | Alert | Phone alert | Pager | Beeper
+3 Notification | Notifications | Reminder | Calendar reminder | Alert | Phone alert
+3 Pager | Beeper
 3 Mayonnaise | Mayo | Aioli
 3 Custard | Gravy
-3 Hummus | Dip | Dips | Guacamole | Tzatziki | Pesto
+3 Dip | Hummus | Dips | Guacamole | Tzatziki | Pesto
 3 Tofu | Bean curd
 3 Sushi | Sashimi | Sushi roll
 3 Oysters | Oyster | Mussels | Scallops
@@ -116,7 +117,8 @@ rules: Anything that can go off in any sense: alarms and fireworks that sound or
 4 Fuse | Fuses | Circuit breaker | Safety switch
 4 Old perfume | Perfume | Aftershave
 4 Stopwatch | Countdown clock | Shot clock
-4 Courgette | Zucchini | Cucumber
+4 Courgette | Zucchini
+4 Cucumber
 4 Coconut milk | Coconut cream
 4 Tuna | Tinned tuna
 4 Ice cream | Gelato

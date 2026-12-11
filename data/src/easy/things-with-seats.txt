@@ -39,9 +39,14 @@ rules: Any vehicle, place, building or object that commonly has seats or a seat 
 2 Kitchen table | Dining table | Table | Dinner table | Kitchen bench | Breakfast bar
 2 Bar | Stools | Bar stools | Stool | Pub stools
 2 Horse and cart | Cart | Carriage | Wagon | Stagecoach | Sleigh | Chariot
-2 Go-kart | Go kart | Kart | Billycart | Race car | Racing car | F1 car
+2 Go-kart | Go kart | Kart
+2 Billycart
+2 Race car | Racing car | F1 car
 2 Gym | Exercise bike | Rowing machine | Weight bench | Spin bike
-2 Toboggan | Sled | Sledge | Bobsled | Ski lift | Chairlift | Chair lift | Cable car | Gondola
+2 Toboggan | Sled | Sledge | Chair lift
+2 Bobsled
+2 Chairlift | Ski lift
+2 Cable car | Gondola
 2 Jet ski | Jetski | Speedboat | Quad bike | Dune buggy | Snowmobile
 2~ Lift | Elevator :: Only some lifts have a fold-down seat, but close enough!
 2 Concert | Festival | Show | Circus | Circus tent | Big top | Rodeo
@@ -52,14 +57,25 @@ rules: Any vehicle, place, building or object that commonly has seats or a seat 
 2 Piano | Piano stool | Organ | Drum kit | Drum stool | Drum throne
 2 Spa | Hot tub | Jacuzzi | Sauna | Swimming pool | Pool
 3 Cockpit | Flight deck | Pilot's seat | Ejector seat | Ejection seat
-3 Commentary box | Corporate box | Dugout | Bench for subs | Interchange bench | Players' box
-3 Rickshaw | Tuk-tuk | Tuk tuk | Pedicab | Sedan chair | Palanquin
+3 Commentary box
+3 Corporate box
+3 Dugout | Bench for subs | Interchange bench
+3 Players' box
+3 Rickshaw | Tuk tuk | Pedicab
+3 Tuk-tuk
+3 Sedan chair | Palanquin
 3 Paddle boat | Pedal boat | Pedalo | Swan boat | Dinghy | Raft | Gondola boat
 3 Committee | Board | Board of directors | Council | Parliament seat | Seat in parliament
 3 Barber's chair | Massage chair | Salon chair | Tattoo chair
-3 Bleachers | Terraces | Hill | Members stand | Members' stand | Stands
-3 Hammock chair | Egg chair | Bean bag | Beanbag | Ottoman | Pouffe | Pouf
-3 Wheelbarrow | Lawn chair | Garden chair | Garden bench | Swing seat | Porch swing
+3 Stands | Bleachers | Terraces | Hill | Members stand | Members' stand
+3 Hammock chair | Beanbag
+3 Egg chair
+3 Bean bag
+3 Ottoman | Pouffe | Pouf
+3 Wheelbarrow
+3 Garden chair | Lawn chair
+3 Garden bench
+3 Porch swing | Swing seat
 3 Bike trailer | Child bike seat | Kids bike seat | Sidecar
 6 Misericord | Misericords :: A hinged choir seat in old churches with a small ledge underneath, so monks could half-sit during long services while seeming to stand.
 x Seat | Seats :: That is the seat itself. What has seats?

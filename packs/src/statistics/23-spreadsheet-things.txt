@@ -18,7 +18,10 @@ section: Data
 2 VLOOKUP | XLOOKUP | HLOOKUP | Lookup | INDEX MATCH | Index and match
 2 IF | IF function | IF statement | IFS | Nested IF
 2 COUNT | COUNTIF | COUNTIFS | COUNTA | SUMIF | SUMIFS | AVERAGEIF
-2 MAX | MIN | Maximum | Minimum | MEDIAN | MODE | Median function
+2 MAX | Maximum
+2 MIN | Minimum
+2 MEDIAN | Median function
+2 MODE
 2 Cell reference | Reference | A1 | Absolute reference | Relative reference | Dollar sign | $A$1
 2 Header | Headers | Header row | Column headings | Labels | Freeze panes | Frozen rows
 2 Fill handle | Autofill | Fill down | Drag down | Flash Fill
@@ -31,25 +34,59 @@ section: Data
 2 Comments | Notes | Comment
 2 Toolbar | Ribbon | Menu | Formula bar | Name box
 2 Data | Numbers | Text | Dates | Percentages | Currency | Number format
-2 Excel | Google Sheets | Numbers app | LibreOffice Calc | Lotus 1-2-3 | VisiCalc
+2 Excel
+2 Google Sheets
+2 Numbers app
+2 LibreOffice Calc
+2 Lotus 1-2-3
+2 VisiCalc
 3 ROUND | ROUNDUP | ROUNDDOWN | INT | ABS | SQRT | POWER | MOD
-3 CONCATENATE | CONCAT | TEXTJOIN | LEFT | RIGHT | MID | LEN | TRIM | UPPER | LOWER | PROPER
+3 CONCATENATE | CONCAT
+3 TEXTJOIN
+3 LEFT
+3 RIGHT
+3 MID
+3 LEN
+3 TRIM
+3 UPPER
+3 LOWER
+3 PROPER
 3 TODAY | NOW | DATE | WEEKDAY | NETWORKDAYS | EOMONTH | DATEDIF
-3 STDEV | STDEV.S | STDEV.P | VAR | QUARTILE | PERCENTILE | CORREL | RSQ | SLOPE | FORECAST | TREND
+3 STDEV | STDEV.S | STDEV.P
+3 VAR
+3 QUARTILE
+3 PERCENTILE
+3 CORREL
+3 RSQ
+3 SLOPE
+3 FORECAST
+3 TREND
 3 RAND | RANDBETWEEN | RANDARRAY | Random numbers
 3 Macros | Macro | VBA | Apps Script | Script
 3 Circular reference | Circular references
 3 Table | Tables | Format as table | Structured references
 3 Goal Seek | Solver | What-if analysis | Scenario manager | Data table
-3 Import | Export | CSV | CSV file | XLSX | Paste special | Text to columns
+3 Import
+3 Export
+3 CSV | CSV file
+3 XLSX
+3 Paste special
+3 Text to columns
 3 Protect sheet | Password | Locked cells | Permissions | Sharing
 3 Hyperlink | Hyperlinks | Images | Shapes | Text box
 3 Print area | Page break | Page layout | Gridlines
 3 Trendline | Trend line | Line of best fit | Regression
 3 Histogram tool | Analysis ToolPak | Data Analysis ToolPak | Descriptive statistics
-3 Slicers | Timeline | Dashboard
+3 Slicers
+3 Timeline
+3 Dashboard
 3 UNIQUE | FILTER function | SORT function | SEQUENCE | LET | LAMBDA | Dynamic arrays | Spill
-3 Undo | Redo | Copy | Paste | Cut | Find and replace | Find
+3 Undo
+3 Redo
+3 Copy
+3 Paste
+3 Cut
+3 Find and replace | Find
 3 Version history | Autosave | Collaboration | Live editing
 3 PMT | NPV | IRR | FV | PV | Loan calculator | Financial functions
 4 Power Query | Power Pivot | Get and transform

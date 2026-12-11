@@ -35,7 +35,12 @@ section: Starters
 2 Precipitate | Precipitation
 2 Indicator | Litmus | Litmus paper | Universal indicator
 2 Neutral | Neutralisation | Neutralization
-2 Evaporation | Condensation | Melting | Freezing | Boiling | Sublimation
+2 Evaporation
+2 Condensation
+2 Melting
+2 Freezing
+2 Boiling
+2 Sublimation
 2 Distillation | Filtration | Filtering | Chromatography | Crystallisation | Crystallization
 2 Density
 2 Mass | Volume | Temperature
@@ -54,14 +59,23 @@ section: Starters
 2 Corrosion
 2 Fermentation
 2 Experiment | Hypothesis | Variable | Control | Fair test | Method | Results | Conclusion
-2 Beaker | Test tube | Bunsen burner | Conical flask | Pipette | Burette
+2 Beaker
+2 Test tube
+2 Bunsen burner
+2 Conical flask
+2 Pipette
+2 Burette
 2 Titration
 2 Yield | Percentage yield
 2 Limiting reagent | Excess reagent
 2 Ideal gas | Gas laws | Boyle's law | Charles's law
 2 Le Chatelier's principle | Equilibrium
 2 Enthalpy | Entropy
-2 Radioactivity | Half-life | Radiation | Alpha | Beta | Gamma
+2 Radioactivity | Radiation
+2 Half-life
+2 Alpha
+2 Beta
+2 Gamma
 2 Endpoint | Equivalence point
 2 Molecular mass | Molar mass
 2 Empirical formula

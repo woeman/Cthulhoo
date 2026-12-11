@@ -90,7 +90,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Heihachi — Heihachi Mishima
 - Kazuya — Kazuya Mishima
 - Albert Wesker — Wesker
-- Nemesis — Mr X | Tyrant
+- Tyrant — Nemesis | Mr X
 - Umbrella Corporation — Umbrella
 - Lady Dimitrescu — Alcina Dimitrescu
 - GLaDOS — Glaedos

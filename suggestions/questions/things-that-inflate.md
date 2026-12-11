@@ -6,7 +6,7 @@ Rules: Anything that is inflated with air or gas to work, from balloons and tyre
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (82 answers)
+## Accepted now (84 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -53,7 +53,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Inflatable tent — Air tent | Air beam tent
 - Bounce pillow — Jumping pillow
 
-### Tier 3: known to fans (33)
+### Tier 3: known to fans (35)
 
 - Bicycle tube — Bike tube | Tube | Tubes
 - Car tyre spare — Wheelbarrow tyre | Tractor tyre | Truck tyre | Plane tyre
@@ -80,7 +80,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Porcupinefish — Burrfish
 - Hooded seal — Elephant seal
 - Sage grouse — Prairie chicken | Grouse
-- Chameleon — Puff adder | Hognose snake
+- Chameleon
+- Puff adder
+- Hognose snake
 - Siamang — Gibbon | Orangutan
 - Cheeks — Puffy cheeks | Trumpet player | Hamster cheeks
 - Spacesuit — Pressure suit

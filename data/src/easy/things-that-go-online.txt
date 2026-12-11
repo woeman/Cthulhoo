@@ -32,7 +32,8 @@ rules: Any everyday device, appliance, toy or vehicle that can go online through
 2 Fitness tracker | Exercise bike | Peloton | Treadmill
 2 VR headset | Virtual reality headset | Meta Quest | Oculus
 2 Car GPS | GPS | Sat nav
-2 ATM | Cash machine | EFTPOS machine | Card reader | Payment terminal
+2 ATM | Cash machine
+2 EFTPOS machine | Card reader | Payment terminal
 2 Vending machine | Self-checkout | Ticket machine
 2 Digital photo frame | Photo frame
 2 Coffee machine | Kettle | Smart kettle | Air fryer
@@ -44,7 +45,8 @@ rules: Any everyday device, appliance, toy or vehicle that can go online through
 2 Train | Bus | Tram
 2 Electric scooter | E-scooter | E-bike | Electric bike
 2 Satellite | Space station | ISS | Starlink
-2 Digital whiteboard | Smartboard | Interactive whiteboard | Projector
+2 Digital whiteboard | Smartboard | Interactive whiteboard
+2 Projector
 2 Hearing aid | Hearing aids
 2 Insulin pump | Glucose monitor | Heart monitor
 3 Mirror | Smart mirror

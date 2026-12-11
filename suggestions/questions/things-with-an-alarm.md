@@ -6,7 +6,7 @@ Rules: Anything with a built-in alarm that rings, beeps or sounds to wake, warn 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (47 answers)
+## Accepted now (55 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - School — Schools | Fire drill | School fire alarm | Lockdown alarm
 - Microwave — Oven | Oven timer | Kitchen timer | Timer | Microwave oven
 
-### Tier 2: common (32)
+### Tier 2: common (40)
 
 - Fridge — Refrigerator | Fridge door alarm | Freezer
 - Carbon monoxide detector — CO detector | Carbon monoxide alarm | Gas detector | Gas alarm
@@ -35,7 +35,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Office — Office building | Building | Buildings | Factory | Factories | Warehouse
 - Train — Trains | Train door | Level crossing | Railway crossing | Boom gate
 - Lift — Elevator | Lift alarm button
-- Dishwasher — Washing machine | Dryer | Clothes dryer
+- Dishwasher
+- Washing machine
+- Dryer — Clothes dryer
 - Computer — Laptop | Tablet | iPad
 - Bike — Bike lock | Bike alarm | Motorbike | Motorcycle | Scooter
 - Garage — Garage door | Shed | Gate | Front gate
@@ -46,14 +48,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Medical alert — Personal alarm | Medical alert button | Panic button | Duress alarm
 - Fish tank — Aquarium | Incubator | Greenhouse
 - Diving computer — Dive computer | Scuba computer | Depth gauge
-- Thermostat — Air conditioner | Heater | Hot water system
+- Thermostat
+- Air conditioner
+- Heater
+- Hot water system
 - Wallet — Key finder | AirTag | Tile tracker | Luggage | Suitcase | Smart luggage
 - Prison — Jail | Gaol | Police station
 - Airport — Airport security | Metal detector | Security scanner | Body scanner
 - Fire station — Fire engine | Fire truck
 - Nuclear power plant — Power station | Dam | Mine | Mines
 - Sleep app — Sleep tracker | Smart ring
-- Rice cooker — Slow cooker | Air fryer | Coffee machine
+- Rice cooker
+- Slow cooker
+- Air fryer
+- Coffee machine
 - Water leak detector — Leak detector | Flood sensor
 - Server room — Data centre | Data center
 - Doorbell — Video doorbell | Ring doorbell

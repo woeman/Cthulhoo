@@ -8,10 +8,10 @@ section: Starters
 1 Cash | Money | Notes | Coins | Banknotes | Paper money | Bills
 1 Credit card | Credit | Visa | Mastercard | MasterCard | Amex | American Express
 1 Debit card | Debit | Bank card | Card | EFTPOS | Eftpos | Tap | Tap and go | Paywave | PayWave | Contactless
-2 Apple Pay | Google Pay | Samsung Pay | Phone | Tap with phone | Smartwatch | Mobile payment | Digital wallet | Wallet app
+2 Digital wallet | Apple Pay | Google Pay | Samsung Pay | Phone | Tap with phone | Smartwatch | Mobile payment | Wallet app
 2 Bank transfer | Transfer | Direct deposit | Online banking | Internet banking | Osko | PayID | Pay ID | BSB and account number | Wire transfer | Wire | EFT | Electronic funds transfer
 2 PayPal | Paypal
-2 Afterpay | Buy now pay later | BNPL | Zip | Zip Pay | Klarna | Humm | Laybuy
+2 Buy now pay later | Afterpay | BNPL | Zip | Zip Pay | Klarna | Humm | Laybuy
 2 Cheque | Check | Cheques | Bank cheque
 2 BPAY | B Pay | Bpay
 2 Direct debit | Standing order | Automatic payment | Autopay
@@ -19,11 +19,23 @@ section: Starters
 2 Lay-by | Layby | Layaway
 2 IOU | I owe you | Tab | Running a tab | On account | Invoice | Trade credit | Credit account
 2 Loan | Personal loan | Mortgage | Home loan | Car loan | Overdraft | Payday loan | Borrowing
-2 Bitcoin | Crypto | Cryptocurrency | Ethereum | Stablecoin | USDT | Tether
+2 Cryptocurrency | Bitcoin | Crypto | Ethereum | Stablecoin | USDT | Tether
 2 Instalments | Installments | Instalment plan | Payment plan | Hire purchase
 3 Barter | Bartering | Swap | Trade | Exchange | Trading goods
 3 Money order | Postal order | Bank draft
-3 Venmo | Zelle | Cash App | Revolut | Wise | Alipay | WeChat Pay | M-Pesa | Paytm | UPI | Beem | Beem It | Stripe | Square
+3 Venmo
+3 Zelle
+3 Cash App
+3 Revolut
+3 Wise
+3 Alipay
+3 WeChat Pay
+3 M-Pesa
+3 Paytm
+3 UPI
+3 Beem | Beem It
+3 Stripe
+3 Square
 3 Store card | Charge card | Diners Club | Discover | JCB | UnionPay
 3 Prepaid card | Travel card | Travel money card
 3 Points | Loyalty points | Frequent flyer points | Reward points | Flybuys | Everyday Rewards | Air miles

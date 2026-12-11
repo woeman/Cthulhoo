@@ -6,7 +6,7 @@ Rules: Any animal, object or thing that squeaks, like a mouse, a door hinge, sne
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (93 answers)
+## Accepted now (99 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rat — Rats
 - Hamster — Hamsters | Gerbil | Gerbils
 
-### Tier 2: common (41)
+### Tier 2: common (44)
 
 - Bike — Bicycle | Bike chain | Chain | Bike brakes | Brakes | Squeaky brakes | Car brakes
 - Swing — Swings | Swing set | Playground swing
@@ -45,7 +45,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wet fingers — Finger on glass | Wet glass rim | Wine glass rim | Rubbing a wet finger on glass
 - Sliding door — Screen door | Fly screen door | Cupboard door | Wardrobe door
 - Trampoline — Trampoline springs | Pogo stick
-- Seesaw — Merry-go-round | Roundabout
+- Seesaw
+- Merry-go-round — Roundabout
 - Bird — Birds | Chick | Chicks | Baby bird | Baby birds | Duckling | Ducklings
 - Squirrel — Squirrels | Chipmunk
 - Rabbit — Bunny | Rabbits
@@ -62,12 +63,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Rubber band — Rubber bands
 - Plastic — Plastic chair | Plastic bag
 - Old fan — Ceiling fan | Fan
-- Weathervane — Windmill | Old windmill | Sign | Hanging sign | Pub sign
+- Weathervane
+- Windmill — Old windmill
+- Sign — Hanging sign | Pub sign
 - Rope — Ship's rope | Mooring rope | Rigging | Wooden ship | Old ship | Boat | Jetty | Pier
 - Tree branches — Branches | Tree | Trees | Bamboo
 - Ice — Ice cubes | Ice in a glass
 
-### Tier 3: known to fans (41)
+### Tier 3: known to fans (44)
 
 - Pika
 - Shrew — Shrews
@@ -79,13 +82,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mole — Moles
 - Hedgehog — Hedgehogs
 - Beluga — Beluga whale | Sea canary
-- Manatee — Dugong
+- Manatee
+- Dugong
 - Seal pup — Seal pups | Sea otter | Otter | Otters
 - Penguin — Penguins | Little penguin | Fairy penguin
 - Gecko — Geckos | Tokay gecko
 - Death's-head hawkmoth — Deaths head moth
 - Cricket — Crickets
-- Treefrog — Squeaker frog | Rain frog | Desert rain frog
+- Treefrog
+- Rain frog — Desert rain frog
+- Squeaker frog
 - Opossum
 - Coati
 - Prairie dog — Prairie dogs

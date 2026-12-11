@@ -657,10 +657,14 @@
   },
   {
    "answer": "Unfollow",
-   "aliases": [
-    "Block",
-    "Mute"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Block",
+   "tier": 3
+  },
+  {
+   "answer": "Mute",
    "tier": 3
   },
   {

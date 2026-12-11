@@ -6,7 +6,7 @@ Rules: Anything you would find in or around a car park, from the parking spaces 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (58 answers)
+## Accepted now (59 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -56,7 +56,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car alarm — Car alarms | Beeping | Horn | Car horn
 - Parking app — Pay by phone | QR code | Licence plate recognition | Ticketless parking
 
-### Tier 3: known to fans (17)
+### Tier 3: known to fans (18)
 
 - Shade sails — Shade sail | Shade cloth | Carport | Covered parking | Undercover parking
 - Valet parking — Valet | Premium parking | Reserved parking | Staff parking | Reserved sign
@@ -64,7 +64,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lost car — Lost ticket | Lost ticket fee
 - Pram — Prams | Stroller | Baby capsule
 - Charity bin — Clothing bin | Donation bin | Clothes bin | Charity clothing bin
-- Trailer — Trailers | Caravan | Camper
+- Trailer — Trailers
+- Caravan — Camper
 - Dog in car — Dog | Dogs
 - Coin — Coins | Change | Cash
 - Pigeons — Pigeon | Seagulls | Seagull | Ibis | Bin chicken

@@ -6,7 +6,7 @@ Rules: Any event, person, invention, fashion, toy, show, film, band or trend str
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (89 answers)
+## Accepted now (118 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vietnam War — Vietnam | War in Vietnam | Anti-war protests | Vietnam protests | Moratorium
 - Space race
 
-### Tier 2: common (51)
+### Tier 2: common (60)
 
 - Civil rights movement — Civil rights | March on Washington | Freedom Riders | Freedom Ride
 - Cuban Missile Crisis — Bay of Pigs
@@ -37,7 +37,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Elvis — Elvis Presley
 - The Supremes — Diana Ross | Motown | Tamla Motown | The Temptations
 - The Beach Boys — Surf music | Surfing | Surfies
-- Mods and Rockers — Mods | Rockers | Vespa | Lambretta | Scooters
+- Mods and Rockers — Mods | Rockers
+- Vespa
+- Lambretta
+- Scooters
 - Mini — Mini Cooper | Austin Mini | Morris Mini
 - Volkswagen Kombi — Kombi | VW Kombi | VW Beetle | Volkswagen Beetle | Beetle | Kombi van | VW van
 - Ford Mustang — Mustang
@@ -61,7 +64,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thunderbirds — Thunderbirds Are Go
 - Batman TV series — Adam West | Batman 1966 | Batman and Robin
 - Skippy the Bush Kangaroo — Skippy | Skippy the Kangaroo
-- Bewitched — I Dream of Jeannie | Gilligan's Island | The Addams Family | The Munsters | Get Smart
+- Bewitched
+- I Dream of Jeannie
+- Gilligan's Island
+- The Addams Family
+- The Munsters
+- Get Smart
 - Decimal currency — Decimal Day | Dollars and cents | Changeover to decimal | Dollar Bill
 - Muhammad Ali — Cassius Clay | Ali
 - 1966 World Cup — World Cup 1966 | England win the World Cup | Bobby Moore | Geoff Hurst
@@ -75,27 +83,48 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Telstar — Telstar satellite | Satellite TV broadcast
 - Concorde — Boeing 747 | Jumbo jet
 - Che Guevara — Che
-- Prague Spring — Cultural Revolution | Mao | Little Red Book
+- Prague Spring
+- Cultural Revolution — Mao | Little Red Book
 
-### Tier 3: known to fans (21)
+### Tier 3: known to fans (41)
 
 - The Seekers — Easybeats | Normie Rowe | Bee Gees | Johnny O'Keefe | Col Joye
 - The Who — The Kinks | The Animals | The Doors | Jim Morrison | Janis Joplin | Jefferson Airplane | Grateful Dead | The Byrds | Simon & Garfunkel
 - The Monkees — The Mamas & the Papas
 - Aretha Franklin — Aretha | Ray Charles | Otis Redding | Stevie Wonder | Little Stevie Wonder
-- Psycho — Hitchcock | Alfred Hitchcock | The Birds
-- 2001: A Space Odyssey — HAL 9000 | Planet of the Apes | Easy Rider | The Graduate | West Side Story | Lawrence of Arabia film | Dr Strangelove
+- Psycho — Hitchcock | Alfred Hitchcock
+- The Birds
+- 2001: A Space Odyssey — HAL 9000
+- Planet of the Apes
+- Easy Rider
+- The Graduate
+- West Side Story
+- Lawrence of Arabia film
+- Dr Strangelove
 - Malcolm X — Rosa Parks | Black Panthers | Selma | Selma marches
-- Freedom Ride Australia — Charles Perkins | 1967 referendum | Wave Hill walk-off | Vincent Lingiari
+- Freedom Ride Australia — Charles Perkins
+- 1967 referendum
+- Wave Hill walk-off — Vincent Lingiari
 - Sydney Opera House — Opera House building | Jørn Utzon | Utzon
 - Beatles tour of Australia — Beatles in Australia | Beatles 1964 tour
 - Hovercraft — Hovercraft crossing
 - Polaroid — Instamatic | Kodak Instamatic
 - Sea-Monkeys
-- Lego bricks — Lego | Matchbox cars | Hot Wheels
-- Tupperware — Tupperware parties | Fondue | Prawn cocktail | Instant coffee | TV dinners
+- Lego bricks — Lego
+- Matchbox cars
+- Hot Wheels
+- Tupperware — Tupperware parties
+- Fondue
+- Prawn cocktail
+- Instant coffee
+- TV dinners
 - Space-age fashion — Paco Rabanne | Pierre Cardin | Shift dress | PVC
-- Nehru jacket — Kaftan | Kaftans | Love beads | Headbands | Sandals | Paisley
+- Nehru jacket
+- Kaftan — Kaftans
+- Love beads
+- Headbands
+- Sandals
+- Paisley
 - Afro — Afros | Long hair | Mop-top
 - Psychedelia — Psychedelic | Psychedelic art | Psychedelic rock
 - Sit-ins — Love-in | Be-in | Draft card burning | Draft

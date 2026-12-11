@@ -6,7 +6,7 @@ Rules: Any job whose workers commonly wear gloves for safety, hygiene, grip or w
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (91 answers)
+## Accepted now (98 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cleaner — Cleaners | Janitor | Housekeeper | Custodian
 - Firefighter — Firefighters | Fireman | Firemen
 
-### Tier 2: common (51)
+### Tier 2: common (58)
 
 - Chef — Cook | Kitchen hand | Food handler | Sandwich maker | Deli worker
 - Butcher — Butchers | Meat worker | Abattoir worker | Boner | Slaughterman
@@ -59,11 +59,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Waiter — Silver service waiter | Ballroom waiter
 - Mortician — Undertaker | Embalmer | Funeral director
 - Pest controller — Exterminator | Pest control
-- Arborist — Tree lopper | Tree surgeon | Lumberjack | Logger
+- Arborist — Tree lopper | Tree surgeon
+- Lumberjack — Logger
 - Glazier — Glass cutter | Glassblower | Window installer
-- Roofer — Tiler | Concreter | Plasterer | Carpenter | Chippy | Joiner
+- Roofer
+- Tiler
+- Concreter
+- Plasterer
+- Carpenter — Chippy | Joiner
 - Painter — House painter | Spray painter
-- Removalist — Mover | Furniture removalist | Warehouse worker | Storeperson | Forklift driver
+- Removalist — Mover | Furniture removalist
+- Warehouse worker — Storeperson
+- Forklift driver
 - Factory worker — Process worker | Machine operator
 - Miner — Coal miner | Underground miner
 - Traffic controller — Lollipop man | Lollipop lady | Crossing guard

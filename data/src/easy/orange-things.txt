@@ -18,7 +18,9 @@ rules: Anything that is orange, or mostly orange, as people usually picture it.
 2 Apricot | Apricots | Peach | Peaches | Mango | Mangoes | Mangos | Papaya | Pawpaw | Persimmon | Rockmelon | Cantaloupe | Nectarine | Kumquat | Cumquat | Passionfruit pulp
 2 Cheese | Cheddar | Cheese slice | Orange cheese | Red Leicester | Mac and cheese | Cheezels | Twisties | Doritos | Cheetos
 2 Fish fingers | Crumbed fish
-2 Jaffa | Jaffas | Orange lolly | Orange Smarties | Orange M&M | Fruit tingles | Candy corn | Orange jelly | Orange ice block | Splice | Orange Splice | Calippo
+2 Jaffa | Jaffas
+2 Orange lolly | Orange Smarties | Orange M&M | Fruit tingles | Candy corn | Orange jelly
+2 Orange ice block | Splice | Orange Splice | Calippo
 2 Orange cake | Carrot cake | Orange muffin | Jaffa cake | Jaffa cakes | Pumpkin pie | Pumpkin soup | Apricot jam | Marmalade
 2 Egg yolk | Free range yolk | Yolk | Yolks
 2 Salmon | Salmon roe | Smoked salmon | Trout | Roe
@@ -36,12 +38,15 @@ rules: Anything that is orange, or mostly orange, as people usually picture it.
 2 Crab | Crabs | Prawn | Prawns | Lobster | Crayfish | Coral | Starfish
 2 Orange frog | Poison dart frog | Golden frog | Salamander | Newt | Corn snake | Orange snake
 2 Robin | Robin's chest | Oriole | Kingfisher | Flame robin | Toucan beak | Toucan | Puffin beak | Puffin
-2 Marigold | Marigolds | Orange flowers | Tiger lily | Tiger lilies | Bird of paradise | Poppy | California poppy | Zinnia | Gerbera | Nasturtium | Banksia | Kangaroo paw | Orange blossom | Calendula
+2 Orange flowers | Marigold | Marigolds | Tiger lily | Tiger lilies | Bird of paradise | Poppy | California poppy | Zinnia | Gerbera | Nasturtium | Banksia | Kangaroo paw | Orange blossom | Calendula
 2 Hair | Red hair | Ginger hair | Ginger beard | Orange hair | Redhead
 2 Fake tan | Spray tan | Tan | Sunburn
 2 Rust | Rusty | Rusty nail | Copper | Brick | Bricks | Terracotta | Terracotta pot | Clay pot | Flower pot
 2 Desert | Desert sand | Outback | Red Centre | Red dirt | Uluru | Ayers Rock | Mars dust
-2 Mars | Jupiter | Sun | The sun | Harvest moon
+2 Mars | The sun
+2 Jupiter
+2 Sun
+2 Harvest moon
 2 Basketball court | Basketball hoop | Netball
 2 Hazard sign | Warning sign | Caution light | Flashing light | Indicator | Indicators | Traffic light amber
 2 Hard hat | Hardhat | Construction worker | Builder | Tradie | Tradie shirt | Road worker
@@ -50,7 +55,9 @@ rules: Anything that is orange, or mostly orange, as people usually picture it.
 2 Orange balloon | Balloon | Orange crayon | Orange texta | Orange paint | Highlighter
 2 Netherlands | Dutch team | Dutch | Holland | Orange army | Irish flag | Indian flag
 2 Halloween | Halloween pumpkin | Candy bucket | Trick-or-treat bucket
-2 Nerf gun | Nerf | Nerf darts | Hot Wheels track | Hot wheels | Lego Technic
+2 Nerf gun | Nerf | Nerf darts
+2 Hot Wheels track | Hot wheels
+2 Lego Technic
 2 Life saver | Lifesaver | Lifesavers | Lifeguard
 3 Black box | Flight recorder | Plane black box
 2 Spaghetti | Bolognese | Tomato soup | Butter chicken | Tikka masala | Curry | Satay | Satay sauce | Sweet chilli | Pumpkin scones

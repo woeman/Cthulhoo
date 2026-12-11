@@ -6,7 +6,7 @@ Rules: Anything people commonly polish or buff to make it shine, from shoes and 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (76 answers)
+## Accepted now (82 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -64,13 +64,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Teapot — Tea set | Silver teapot
 - Plates — China | Fine china | Porcelain
 
-### Tier 3: known to fans (27)
+### Tier 3: known to fans (33)
 
 - Tiles — Bathroom tiles | Floor tiles
 - Concrete — Polished concrete | Concrete floor
 - Speech — Essay | Writing | Story | Resume | CV | Assignment | Your work
 - Skills — Your skills | Performance | Routine | Act | Your French
-- Surfboard — Skateboard | Skis | Snowboard
+- Surfboard
+- Skateboard
+- Skis
+- Snowboard
 - Silver locket — Locket
 - Amber
 - Jade
@@ -81,7 +84,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Petrified wood
 - Fossils — Fossil | Ammonite
 - Horn — Horns | Antlers
-- Mahogany — Oak | Walnut | Teak
+- Mahogany
+- Oak
+- Walnut
+- Teak
 - Stair rails — Banister | Bannister | Handrail
 - Cannon — Cannons
 - Telescope — Microscope

@@ -6,7 +6,7 @@ Rules: Any product that is usually mass-produced in a factory or plant, rather t
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (104 answers)
+## Accepted now (111 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -90,13 +90,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bottled water — Juice | Juice boxes | Poppers | Cordial
 - Sugar — Flour | Salt
 
-### Tier 3: known to fans (25)
+### Tier 3: known to fans (32)
 
 - Fertiliser — Fertilizer | Chemicals | Plastics | Plastic pellets
 - Petrol — Fuel | Diesel | Oil | Motor oil
 - Vaccines — Vaccine | Insulin
 - Contact lenses — Glasses frames | Hearing aids
-- Wheelchairs — Crutches | Prams | Strollers | Car seats
+- Wheelchairs
+- Crutches
+- Prams — Strollers
+- Car seats
 - Shipping containers — Containers
 - Sheet metal — Corrugated iron | Roofing iron
 - Pipes — PVC pipes | Water pipes | Garden hose | Hoses
@@ -104,12 +107,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Zips — Zippers | Buttons | Velcro | Safety pins | Paperclips | Staples | Staplers
 - Envelopes — Stamps | Wrapping paper | Greeting cards | Birthday cards
 - Plastic straws — Straws | Paper cups | Coffee cups | Takeaway containers | Pizza boxes
-- Lollipop sticks — Popsicle sticks | Toothpicks | Chopsticks
+- Lollipop sticks — Popsicle sticks
+- Toothpicks
+- Chopsticks
 - Teabags — Instant coffee | Coffee pods | Coffee capsules
 - Tomato paste — Stock cubes | Gravy | Custard powder | Jelly crystals | Jelly
 - Marshmallows — Fairy floss | Candy floss
 - Lamingtons — Meat pies | Pies | Sausage rolls | Frozen pies
-- Crumpets — Wraps | Tortillas | Hot cross buns
+- Crumpets
+- Wraps — Tortillas
+- Hot cross buns
 - Dog collars — Leads | Pet toys
 - Ceramic tiles — Toilets | Sinks | Baths | Bathtubs | Taps
 - Windows — Doors | Garage doors | Fences

@@ -6,11 +6,11 @@ Rules: Any food commonly sold or served as single slices, at a café, bakery, de
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (88 answers)
+## Accepted now (94 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (12)
 
 - Pizza — Pizza slice | Slice of pizza | Piza | Pizzas
 - Cake — Cakes | Slice of cake | Chocolate cake | Carrot cake | Sponge cake | Mud cake | Birthday cake
@@ -21,7 +21,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cheesecake — Baked cheesecake | New York cheesecake
 - Watermelon — Melon | Rockmelon | Honeydew | Watermelon slice | Cantaloupe
 - Salami — Pepperoni | Mortadella | Prosciutto | Cold meat | Cold meats | Deli meat | Luncheon meat | Devon | Fritz | Polony | Strasburg | Bologna | Baloney
-- Quiche — Quiche Lorraine | Frittata | Spanish omelette | Tortilla
+- Quiche — Quiche Lorraine
+- Frittata
+- Spanish omelette — Tortilla
 
 ### Tier 2: common (43)
 
@@ -69,7 +71,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Jelly slice — Jelly cheesecake slice | Strawberry jelly slice
 - Muesli slice — Oat slice | Flapjack | Flapjacks | Anzac slice
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (34)
 
 - Hummingbird cake
 - Opera cake
@@ -81,7 +83,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cassata — Cassata siciliana
 - Galette — Galette des rois | King cake
 - Pithivier
-- Coppa — Capicola | Bresaola | Jamón | Serrano ham | Parma ham | Speck
+- Coppa — Capicola | Jamon
+- Bresaola
+- Serrano ham
+- Parma ham
+- Speck
 - Chorizo — Soppressata | Sopressa | Cacciatore | Kabana | Cabanossi
 - Black pudding — White pudding
 - Brawn — Head cheese

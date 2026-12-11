@@ -6,7 +6,7 @@ Rules: Anything people commonly build or put together, big or small, by its ever
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (89 answers)
+## Accepted now (92 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,7 +24,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Model — Models | Model car | Model plane | Model ship | Model aeroplane | Model kit | Airfix
 - Furniture — IKEA furniture | Flat pack | Flat-pack furniture | Bookshelf | Bookcase | Table | Desk | Chair | Bed | Cupboard | Wardrobe
 
-### Tier 2: common (62)
+### Tier 2: common (64)
 
 - Shed — Sheds | Garden shed | Garage | Carport
 - Deck — Decking | Pergola | Verandah | Veranda | Patio
@@ -49,7 +49,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ramp — Ramps | Skate ramp | Bike ramp | Half pipe
 - Pool — Swimming pool
 - Card house — House of cards | Card tower
-- Domino run — Dominoes | Marble run | Marble maze | Rube Goldberg machine | Chain reaction
+- Domino run — Dominoes
+- Marble run — Marble maze
+- Rube Goldberg machine — Chain reaction
 - Jigsaw — Jigsaw puzzle | Puzzle
 - Volcano — Model volcano | Science project | Diorama
 - Dollhouse — Doll's house | Fairy garden
@@ -89,9 +91,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Robot arm — Circuit | Circuits | Electronics | Radio
 - Popstick bridge — Popsicle stick bridge | Paddle pop stick bridge | Spaghetti bridge
 
-### Tier 3: known to fans (15)
+### Tier 3: known to fans (16)
 
-- Catapult — Trebuchet
+- Catapult
+- Trebuchet
 - Hovercraft
 - Wigwam — Teepee | Tipi
 - Yurt

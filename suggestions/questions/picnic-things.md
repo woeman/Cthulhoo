@@ -6,7 +6,7 @@ Rules: Anything you would pack for a picnic or find at one, including the foods,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (99 answers)
+## Accepted now (111 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Biscuits — Biscuit | Cookies | Cookie | Bikkies | Bickies | Tim Tams | Anzac biscuits
 - Plates — Plate | Paper plates | Cups | Paper cups | Plastic cups | Cutlery | Knives and forks | Napkins | Serviettes
 
-### Tier 2: common (52)
+### Tier 2: common (64)
 
 - Strawberries — Strawberry
 - Grapes
@@ -44,7 +44,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Salad — Pasta salad | Potato salad | Coleslaw | Green salad | Rice salad | Garden salad
 - Ham — Salami | Cold meats | Prosciutto | Devon | Boiled eggs | Hard-boiled eggs | Egg sandwiches | Curried eggs
 - Bread — Baguette | French stick | Bread rolls | Damper | Scones | Scones with jam and cream
-- Lamingtons — Lamington | Fairy bread | Pavlova | Pav | Tart | Jelly | Jelly cups | Trifle
+- Lamingtons — Lamington
+- Fairy bread
+- Pavlova — Pav
+- Tart
+- Jelly — Jelly cups
+- Trifle
 - Lollies — Lolly | Chocolate | Chocolates | Snacks | Muesli bars | Muesli bar | Popcorn
 - Thermos — Flask | Tea | Coffee | Hot chocolate | Thermos of tea | Cuppa
 - Wine — Champagne | Bubbly | Beer | Cider
@@ -62,13 +67,20 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chairs — Chair | Camp chairs | Camping chairs | Folding chairs | Picnic table | Table | Park bench
 - Bin bag — Rubbish bag | Garbage bag | Bin | Rubbish bin | Trash bag
 - Wet wipes — Wipes | Baby wipes | Tissues | Paper towel | Hand sanitiser | Hand sanitizer | Tea towel
-- Bottle opener — Corkscrew | Can opener | Cheese knife | Chopping board | Knife | Sharp knife
+- Bottle opener
+- Corkscrew
+- Can opener
+- Knife — Sharp knife | Cheese knife
+- Chopping board
 - Speaker — Music | Radio | Bluetooth speaker | Guitar | Ukulele
 - Phone — Camera | Photos
 - Friends — Family | Dog | Pets | Teddy bear | Teddy | Teddy bears' picnic
 - Park — Grass | Tree | Shade tree | Beach | Lake | River | Garden
 - Tomato sauce — Sauce | Ketchup | Mustard | Mayo | Mayonnaise | Butter | Vegemite | Jam
-- Pikelets — Pancakes | Crumpets | Scrolls | Cinnamon scrolls | Croissants
+- Pikelets — Pancakes
+- Crumpets
+- Scrolls — Cinnamon scrolls
+- Croissants
 - Sushi — Sushi rolls | Rice paper rolls | Dumplings | Onigiri | Samosas
 - Nuts — Trail mix | Scroggin | Dried fruit | Sultanas | Raisins | Almonds | Peanuts
 - Yoghurt — Yogurt | Yoghurt tubes | Cheese sticks | Cheese strings | Babybel

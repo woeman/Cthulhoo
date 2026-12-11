@@ -6,7 +6,7 @@ Rules: Any job whose main purpose is helping, caring for, protecting, teaching o
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (68 answers)
+## Accepted now (78 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Paramedic — Ambulance officer | Ambo | Paramedics | Ambulance driver
 - Lifeguard — Lifesaver | Surf lifesaver
 
-### Tier 2: common (37)
+### Tier 2: common (45)
 
 - Counsellor — Counselor | Psychologist | Therapist | Psychiatrist | Councellor
 - Social worker — Case worker | Youth worker | Community worker
@@ -29,11 +29,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pharmacist — Chemist
 - Vet — Veterinarian
 - Librarian — Library worker
-- Childcare worker — Early childhood educator | Kindy teacher | Nanny | Babysitter | Au pair
+- Childcare worker — Early childhood educator | Kindy teacher
+- Nanny — Babysitter | Au pair
 - Charity worker — Volunteer | Aid worker | Red Cross worker | Salvos | Salvation Army | Vinnies
 - Lawyer — Solicitor | Legal aid lawyer | Barrister | Advocate
-- Physio — Physiotherapist | Occupational therapist | OT | Speech pathologist | Speech therapist
-- Chaplain — Priest | Minister | Pastor | Imam | Rabbi | Nun
+- Physio — Physiotherapist
+- Occupational therapist — OT
+- Speech pathologist — Speech therapist
+- Chaplain
+- Priest
+- Minister — Pastor
+- Imam
+- Rabbi
+- Nun
 - SES volunteer — SES | Rescue worker | Search and rescue | Lifeboat crew | Coast guard
 - Interpreter — Translator | Sign language interpreter | Auslan interpreter
 - Crossing guard — Lollipop lady | Lollipop man | School crossing supervisor
@@ -60,7 +68,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pilot — Flight attendant | Cabin crew
 - Security guard — Bouncer | Guard
 
-### Tier 3: known to fans (23)
+### Tier 3: known to fans (25)
 
 - Ranger — Park ranger | Wildlife carer
 - Refugee worker — Settlement worker | Migration agent
@@ -75,7 +83,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Remedial massage therapist — Massage therapist | Masseuse
 - Diplomat — Ambassador | Consul
 - Union organiser — Union rep | Delegate
-- Mechanic — Roadside assistance | NRMA patrol | RACV patrol | Tow truck driver
+- Mechanic
+- Roadside assistance — NRMA patrol | RACV patrol
+- Tow truck driver
 - IT support — Tech support
 - Kids' entertainer — Clown | Magician | Party entertainer
 - Music therapist — Art therapist | Play therapist

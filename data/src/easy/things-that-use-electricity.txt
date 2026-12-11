@@ -23,7 +23,8 @@ rules: Any machine, gadget, appliance or vehicle that runs on mains power or bat
 2 Hair dryer | Hairdryer | Blow dryer | Hair drier
 2 Hair straightener | Straightener | Curling iron | Curling wand
 2 Electric toothbrush | Electric tooth brush
-2 Electric shaver | Shaver | Razor | Clippers | Hair clippers
+2 Electric shaver | Shaver | Razor
+2 Clippers | Hair clippers
 2 Heater | Electric heater | Fan heater | Oil heater | Heat pump
 2 Electric blanket
 2 Tablet | iPad | E-reader | Kindle
@@ -44,7 +45,13 @@ rules: Any machine, gadget, appliance or vehicle that runs on mains power or bat
 2 Traffic lights | Traffic light | Street lights | Streetlights
 2 Blender | Food processor | Mixer | Stand mixer | Thermomix | Smoothie maker
 2 Coffee machine | Coffee maker | Espresso machine | Nespresso
-2 Rice cooker | Slow cooker | Pressure cooker | Air fryer | Deep fryer | Sandwich press | Waffle maker | Toastie maker
+2 Rice cooker
+2 Slow cooker
+2 Pressure cooker
+2 Air fryer
+2 Deep fryer
+2 Sandwich press | Toastie maker
+2 Waffle maker
 2 Electric frying pan | Frypan
 2 Garage door | Garage door opener | Electric gate | Automatic door | Sliding doors
 2 Doorbell | Video doorbell

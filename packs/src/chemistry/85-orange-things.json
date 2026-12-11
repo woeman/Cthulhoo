@@ -159,14 +159,24 @@
   {
    "answer": "Jaffa",
    "aliases": [
-    "Jaffas",
-    "Orange lolly",
+    "Jaffas"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orange lolly",
+   "aliases": [
     "Orange Smarties",
     "Orange M&M",
     "Fruit tingles",
     "Candy corn",
-    "Orange jelly",
-    "Orange ice block",
+    "Orange jelly"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Orange ice block",
+   "aliases": [
     "Splice",
     "Orange Splice",
     "Calippo"
@@ -424,10 +434,10 @@
    "tier": 2
   },
   {
-   "answer": "Marigold",
+   "answer": "Orange flowers",
    "aliases": [
+    "Marigold",
     "Marigolds",
-    "Orange flowers",
     "Tiger lily",
     "Tiger lilies",
     "Bird of paradise",
@@ -494,10 +504,16 @@
   {
    "answer": "Mars",
    "aliases": [
-    "Jupiter",
-    "Sun",
-    "Harvest moon"
+    "The sun"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Jupiter",
+   "tier": 2
+  },
+  {
+   "answer": "Harvest moon",
    "tier": 2
   },
   {
@@ -582,11 +598,19 @@
    "answer": "Nerf gun",
    "aliases": [
     "Nerf",
-    "Nerf darts",
-    "Hot Wheels track",
-    "Hot wheels",
-    "Lego Technic"
+    "Nerf darts"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Hot Wheels track",
+   "aliases": [
+    "Hot wheels"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lego Technic",
    "tier": 2
   },
   {

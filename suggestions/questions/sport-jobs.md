@@ -6,7 +6,7 @@ Rules: Any paid or official role in sport besides playing: coaching, officiating
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (104 answers)
+## Accepted now (106 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -20,7 +20,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Team doctor — Club doctor | Sports doctor | Sports physician | Doctor
 - Manager — Team manager | Football manager
 
-### Tier 2: common (37)
+### Tier 2: common (39)
 
 - Assistant coach — Assistant | Development coach | Line coach
 - Personal trainer — PT | Fitness coach | Strength and conditioning coach | S&C coach | Conditioning coach
@@ -43,7 +43,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Selector — Chairman of selectors | Selection panel
 - Chief executive — CEO | Club CEO | President | Club president | Chairman | Chair
 - Sports administrator — Administrator | General manager | Football director | Director of football
-- Timekeeper — Scorer | Scorekeeper | Statistician | Stats person
+- Timekeeper
+- Scorer — Scorekeeper
+- Statistician — Stats person
 - Sports scientist — Exercise physiologist | Biomechanist
 - Trainer of racehorses — Horse trainer | Racehorse trainer
 - Riding instructor

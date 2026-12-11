@@ -31,7 +31,9 @@ section: Money
 2 GBP | EUR | JPY | ISO codes | Currency codes
 2 Pence | p | Penny | d :: Before 1971, Britain wrote pence as "d", from the Roman denarius.
 2 Shilling | s | /-
-2 Riyal | Dirham | Dinar
+2 Riyal
+2 Dirham
+2 Dinar
 2 Rupiah | Rp
 2 Ringgit | RM
 2 Zloty | zł
@@ -48,6 +50,8 @@ section: Money
 2 Ether | Ethereum | Ξ | ETH
 2 Generic currency sign | ¤
 2 Libra | L for libra :: The £ sign is a fancy L, for libra, the Roman pound weight.
-3 Deutsche Mark | Mark | DM | Peseta | Pts | Drachma | ₯
+3 Deutsche Mark | Mark | DM | ₯
+3 Peseta | Pts
+3 Drachma
 6 Florin sign | ƒ | Florin | Guilder | Aruban florin :: The ƒ sign stands for the florin or guilder; Aruba's florin still uses it today.
 x Money | Coins | Notes | Cash | Currency :: Name the sign, not the money.

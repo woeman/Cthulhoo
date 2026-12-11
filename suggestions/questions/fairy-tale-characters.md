@@ -6,7 +6,7 @@ Rules: Anyone from a Grimm, Perrault or Andersen tale, or another well-known fol
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (200 answers)
+## Accepted now (205 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -28,7 +28,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Little Mermaid — Ariel | Mermaid | Little Mermiad
 - Prince Charming — Prince Charmming | Prince Charmin | Charming
 
-### Tier 2: common (86)
+### Tier 2: common (91)
 
 - Evil Queen — Wicked Queen | Queen Grimhilde | Grimhilde | Snow White's stepmother
 - Wicked Stepmother — Lady Tremaine | Cinderella's stepmother | Stepmother | Evil Stepmother
@@ -106,11 +106,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mulan — Hua Mulan | Fa Mulan | Moolan
 - Gus — Jaq | Gus and Jaq
 - Pumpkin coach — Coach | Pumpkin Carriage
-- Lumiere — Cogsworth | Mrs Potts | Chip
+- Lumiere — Mrs. Potts
+- Cogsworth
+- Chip
 - Gaston — Gastone | Gastonn
 - Sebastian — Flounder | Scuttle
 - Jasmine — Princess Jasmine | Jafar | Abu | Iago
-- Geppetto — Gepetto | Geppeto | Gepeto | Jiminy Cricket | Talking Cricket | Blue Fairy | Figaro
+- Geppetto — Gepetto | Geppeto | Gepeto
+- Jiminy Cricket — Talking Cricket
+- Blue Fairy
+- Figaro
 - Stromboli — Monstro | Monstro the whale | Pleasure Island | Lampwick
 - Sea King — Mer-King | King Triton | Triton
 - Tiana — Princess Tiana | Prince Naveen | Naveen

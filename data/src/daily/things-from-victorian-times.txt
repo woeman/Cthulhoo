@@ -109,7 +109,8 @@ rules: Any real person, object, invention, place, event or custom from Britain a
 2 Fountain pen | Dip pen | Quill | Ink well | Inkwell
 2 Typewriter | Typewriters
 2 Sewing machine | Singer sewing machine
-2 Phonograph | Gramophone | Thomas Edison | Edison
+2 Phonograph | Thomas Edison | Edison
+2 Gramophone
 2 Pneumatic tyre | Dunlop | John Boyd Dunlop
 2 Postal service | Royal Mail | Penny Post | Rowland Hill
 2 Anaesthetic | Chloroform | Ether
@@ -160,13 +161,16 @@ rules: Any real person, object, invention, place, event or custom from Britain a
 2 Gothic Revival | Neo-Gothic
 2 Terraced houses | Terrace houses | Terrace house
 2 Back-to-back houses | Slums | Slum
-2 Outhouse | Chamber pot | Privy
+2 Outhouse | Privy
+2 Chamber pot
 2 Flushing toilet | Water closet | WC
 2 Tin bath | Bath by the fire
 2 Coal fire | Fireplace | Range | Kitchen range
 2 Oil lamp | Candles | Candle
 2 Icebox
-2 Mangle | Washboard | Wash day | Copper
+2 Mangle | Wash day
+2 Washboard
+2 Copper
 2 Flat iron | Smoothing iron
 2 Lace | Lace doilies
 2 Aspidistra
@@ -174,7 +178,8 @@ rules: Any real person, object, invention, place, event or custom from Britain a
 2 Taxidermy | Stuffed animals | Bell jar
 2 Séance | Seances | Spiritualism | Ouija board
 2 Phrenology
-2 Freak show | Circus | Barnum
+2 Freak show | Barnum
+2 Circus
 2 Jumbo the elephant | Jumbo
 3 Great Famine | Irish famine | An Gorta Mór
 3 Indian Rebellion of 1857 | Indian Mutiny | Sepoy Mutiny

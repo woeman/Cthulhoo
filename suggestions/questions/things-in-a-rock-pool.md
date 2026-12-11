@@ -6,7 +6,7 @@ Rules: Any animal, plant or thing you could spot in a rock pool on the seashore 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (178 answers)
+## Accepted now (181 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -55,7 +55,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Driftwood
 - Rubbish — Litter | Plastic | Bottle cap | Bottle | Fishing line | Fishing hook | Plastic bag | Microplastics | Nurdles | Bottle top
 
-### Tier 3: known to fans (124)
+### Tier 3: known to fans (127)
 
 - Cuttlefish — Cuttlebone | Cuttle
 - Squid — Baby squid
@@ -66,7 +66,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clingfish — Shore clingfish
 - Triplefin — Weedfish
 - Mullet — Baby mullet | Luderick | Blackfish
-- Crested weedfish — Sea dragon | Weedy sea dragon | Seahorse | Pipefish
+- Crested weedfish — Sea horse
+- Sea dragon — Weedy sea dragon
+- Pipefish
 - Sea spider — Sea spiders
 - Feather star — Feather stars
 - Biscuit star — Cushion star | Eleven-armed sea star | Elevenarm
@@ -74,7 +76,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mermaid's purse — Shark egg | Egg case | Egg cases
 - Port Jackson shark egg — Horn shark egg
 - Snail eggs — Egg ribbon | Nudibranch eggs | Eggs
-- Pippi — Pipi | Cockle | Cockles | Clam | Clams
+- Pippi — Pipi | Clam | Clams
+- Cockle — Cockles
 - Razor clam — Razor shell
 - Scallop — Scallops
 - Cowrie — Cowries | Cowry

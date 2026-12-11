@@ -6,7 +6,7 @@ Rules: Any English word, slang or nickname that means a friend or close companio
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (77 answers)
+## Accepted now (78 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -95,10 +95,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chuckaboo
 - Frenemy — Frenemies
 
-### Tier 5: expert (3)
+### Tier 5: expert (4)
 
 - Gossip
-- Wack — Whack | La
+- Wack — Whack
+- La
 - Marrow
 
 ### Tier 6: rare jackpots (1)

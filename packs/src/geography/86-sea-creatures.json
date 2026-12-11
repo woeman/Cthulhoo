@@ -352,10 +352,10 @@
    "tier": 2
   },
   {
-   "answer": "Stingray",
+   "answer": "Ray",
    "aliases": [
+    "Stingray",
     "Stingrays",
-    "Ray",
     "Manta ray",
     "Manta",
     "Eagle ray",
@@ -481,10 +481,10 @@
    "tier": 2
   },
   {
-   "answer": "Manatee",
+   "answer": "Sea cow",
    "aliases": [
-    "Dugong",
-    "Sea cow"
+    "Manatee",
+    "Dugong"
    ],
    "tier": 2
   },
@@ -511,14 +511,22 @@
   },
   {
    "answer": "Swordfish",
+   "tier": 2,
    "aliases": [
-    "Marlin",
-    "Sailfish",
     "Broadbill",
-    "Marlin fish",
     "Xiphias",
     "Xiphias gladius"
-   ],
+   ]
+  },
+  {
+   "answer": "Marlin",
+   "tier": 2,
+   "aliases": [
+    "Marlin fish"
+   ]
+  },
+  {
+   "answer": "Sailfish",
    "tier": 2
   },
   {
@@ -545,8 +553,6 @@
    "answer": "Sardine",
    "aliases": [
     "Sardines",
-    "Anchovy",
-    "Anchovies",
     "Pilchard",
     "Sardine fish",
     "Pacific sardine",
@@ -555,6 +561,14 @@
     "Chaala",
     "Oil sardine",
     "Indian oil sardine",
+    "Australian pilchard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Anchovy",
+   "aliases": [
+    "Anchovies",
     "Anchovie",
     "Anchovy fish",
     "Northern anchovy",
@@ -562,8 +576,7 @@
     "Nethili",
     "Kozhuva",
     "Australian anchovy",
-    "Engraulis australis",
-    "Australian pilchard"
+    "Engraulis australis"
    ],
    "tier": 2
   },
@@ -730,9 +743,9 @@
    "tier": 3
   },
   {
-   "answer": "Flounder",
+   "answer": "Flatfish",
    "aliases": [
-    "Flatfish",
+    "Flounder",
     "Sole",
     "Plaice",
     "Halibut",
@@ -855,30 +868,53 @@
   },
   {
    "answer": "Minke whale",
+   "tier": 3,
    "aliases": [
-    "Fin whale",
-    "Right whale",
-    "Southern right whale",
-    "Grey whale",
-    "Bowhead",
-    "Gray Whale",
-    "Grey",
-    "Gray",
-    "Eschrichtius robustus",
     "Minke",
     "Common Minke Whale",
     "Lesser rorqual",
     "Little piked whale",
     "Piked whale",
-    "Balaenoptera acutorostrata",
+    "Balaenoptera acutorostrata"
+   ]
+  },
+  {
+   "answer": "Fin whale",
+   "tier": 3,
+   "aliases": [
     "Finback",
     "Finback Whale",
     "Fin",
     "Razorback",
     "Common rorqual",
     "Herring whale",
-    "Balaenoptera physalus",
+    "Balaenoptera physalus"
+   ]
+  },
+  {
+   "answer": "Right whale",
+   "aliases": [
+    "Southern right whale",
     "Eubalaena",
+    "Eubalaena australis",
+    "Southern right"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Grey whale",
+   "tier": 3,
+   "aliases": [
+    "Gray Whale",
+    "Grey",
+    "Gray",
+    "Eschrichtius robustus"
+   ]
+  },
+  {
+   "answer": "Bowhead",
+   "tier": 3,
+   "aliases": [
     "Bowhead Whale",
     "Greenland Right Whale",
     "Greenland whale",
@@ -886,11 +922,8 @@
     "Polar whale",
     "Arctic right whale",
     "Balaena mysticetus",
-    "Balaena",
-    "Eubalaena australis",
-    "Southern right"
-   ],
-   "tier": 3
+    "Balaena"
+   ]
   },
   {
    "answer": "Abalone",
@@ -902,10 +935,15 @@
   {
    "answer": "Limpet",
    "aliases": [
-    "Limpets",
+    "Limpets"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Sea snail",
+   "aliases": [
     "Periwinkle",
     "Whelk",
-    "Sea snail",
     "Cowrie",
     "Conch",
     "Snailfish",
@@ -1081,28 +1119,43 @@
   },
   {
    "answer": "Basking shark",
+   "tier": 4,
    "aliases": [
-    "Megamouth shark",
-    "Goblin shark",
-    "Greenland shark",
     "Basking",
     "Cetorhinus",
     "Cetorhinus maximus",
+    "Cetorhinidae"
+   ]
+  },
+  {
+   "answer": "Megamouth shark",
+   "tier": 4,
+   "aliases": [
+    "Megamouth",
+    "Megachasma",
+    "Megachasma pelagios"
+   ]
+  },
+  {
+   "answer": "Goblin shark",
+   "tier": 4,
+   "aliases": [
+    "Goblin",
+    "Mitsukurina",
+    "Mitsukurina owstoni",
+    "Mitsukurinidae"
+   ]
+  },
+  {
+   "answer": "Greenland shark",
+   "tier": 4,
+   "aliases": [
     "Gurry shark",
     "Grey shark",
     "Greenland sleeper",
     "Somniosus microcephalus",
-    "Goblin",
-    "Mitsukurina",
-    "Megamouth",
-    "Megachasma",
-    "Cetorhinidae",
-    "Mitsukurina owstoni",
-    "Mitsukurinidae",
-    "Greenland",
-    "Megachasma pelagios"
-   ],
-   "tier": 4
+    "Greenland"
+   ]
   },
   {
    "answer": "Immortal jellyfish",

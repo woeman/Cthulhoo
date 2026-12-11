@@ -35,14 +35,22 @@ rules: Any product commonly sold with an instruction leaflet, manual, directions
 2 Pregnancy test | Test kit | RAT | Rapid antigen test | COVID test | Covid test
 2 Contact lenses | Eye drops | Hearing aid
 2 Watch | Smartwatch | Fitness tracker | Fitbit | Apple Watch
-2 Headphones | Earbuds | Bluetooth speaker | Speaker
-2 Router | Modem | Wi-Fi router | Smart speaker | Alexa | Google Home
+2 Headphones | Earbuds
+2 Bluetooth speaker | Speaker
+2 Router | Modem | Wi-Fi router
+2 Smart speaker | Alexa | Google Home
 2 Power tools | Drill | Lawn mower | Chainsaw | Whipper snipper | Leaf blower | Pressure washer
-2 BBQ | Barbecue | Barbeque | Pizza oven | Smoker
+2 BBQ | Barbecue | Barbeque
+2 Pizza oven
+2 Smoker
 2 Pram | Stroller | Car seat | Baby car seat | Cot | Highchair | High chair | Baby monitor
 2 Fake tan | Self-tan | Self tanner | Teeth whitening | Teeth whitening kit
 2 Gym equipment | Treadmill | Exercise bike | Rowing machine | Home gym | Weights bench
-2 Air conditioner | Heater | Fan | Heat pump | Dehumidifier | Air purifier
+2 Air conditioner | Heat pump
+2 Heater
+2 Fan
+2 Dehumidifier
+2 Air purifier
 2 Fish tank | Aquarium | Fish tank filter
 2 Recipe kit | Meal kit | HelloFresh | Marley Spoon
 2 Frozen meals | Frozen pizza | Ready meal | Microwave meal | Pot noodle
@@ -83,7 +91,11 @@ rules: Any product commonly sold with an instruction leaflet, manual, directions
 3 Metal detector
 3 Fishing rod | Fishing reel | Fishing kit
 3 Camping stove | Gas cooker | Gas bottle
-3 Skateboard | Scooter | Roller skates | Rollerblades | Hoverboard | Electric scooter | E-bike
+3 Skateboard
+3 Scooter | Electric scooter
+3 Roller skates | Rollerblades
+3 Hoverboard
+3 E-bike
 3 Car battery | Jump starter | Car jack | Snow chains
 3 GPS | Sat nav | Satnav
 3 Baby formula | Formula | Baby bottle | Breast pump

@@ -9,7 +9,13 @@ rules: Anything that travels in an orbit around a bigger body, natural or human-
 1 Planets | Planet | The planets
 1 Satellite | Satellites | Satelite | Sattelite | Satalite | Artificial satellite
 1 International Space Station | ISS | Space station | Space Station
-1 Mars | Jupiter | Saturn | Venus | Mercury | Neptune | Uranus
+1 Mars
+1 Jupiter
+1 Saturn
+1 Venus
+1 Mercury
+1 Neptune
+1 Uranus
 1 Comet | Comets | Halley's Comet | Halleys Comet | Haley's Comet
 1 Asteroid | Asteroids | Asteroid belt
 1 Electron | Electrons

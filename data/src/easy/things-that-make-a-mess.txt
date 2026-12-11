@@ -53,7 +53,7 @@ rules: Anything, or anyone, well known for making a mess at home, at school or o
 2 Smoothie | Blender without the lid | Blender
 2 Fizzy drink | Shaken soft drink | Shaken can | Coke and Mentos | Mentos
 2 Science experiment | Volcano experiment | Baking soda volcano | Bicarb and vinegar
-2 Watermelon | Mango | Juicy fruit | Peach | Oranges
+2 Juicy fruit | Watermelon | Mango | Peach | Oranges
 2 Burger | Burgers | Tacos | Taco | Kebab | Pizza
 2 Gravy | Soup
 2 Pens | Leaky pen | Ink | Fountain pen
@@ -74,7 +74,10 @@ rules: Anything, or anyone, well known for making a mess at home, at school or o
 3 Cockatoos | Sulphur-crested cockatoo | Galahs
 3 Goats | Goat | Pigs | Pig | Pig sty | Pigsty
 3 Monkeys | Monkey | Raccoon | Raccoons
-3 Tornado | Hurricane | Earthquake | Volcano
+3 Tornado
+3 Hurricane
+3 Earthquake
+3 Volcano
 3 Fireworks | Fire crackers
 3 Garage sale | Garage | Shed
 3 Printer | Toner | Shredder

@@ -588,13 +588,25 @@
   },
   {
    "answer": "Evaporation",
+   "tier": 3
+  },
+  {
+   "answer": "Condensation",
+   "tier": 3
+  },
+  {
+   "answer": "Melting",
    "aliases": [
-    "Condensation",
-    "Melting",
-    "Freezing",
-    "Boiling point",
     "Melting point"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Freezing",
+   "tier": 3
+  },
+  {
+   "answer": "Boiling point",
    "tier": 3
   },
   {

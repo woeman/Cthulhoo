@@ -20,11 +20,12 @@ rules: Anything you might see, hear, wear or do at a street parade or march, lik
 2 Horses | Horse | Ponies
 2 Fire engine | Fire truck | Firefighters | Firies
 2 Vintage cars | Old cars | Classic cars | Convertible
-2 Santa | Father Christmas | Santa Claus | Elves
+2 Santa | Father Christmas | Santa Claus
+2 Elves
 2 Stilt walkers | Stilts | Stilt walker
 2 Giant puppets | Puppets | Big heads | Mascots | Mascot
 2 Bagpipes | Pipe band | Pipers | Bagpiper
-2 Trumpets | Trombones | Tubas | Horns | Saxophone
+2 Horns | Trumpets | Trombones | Tubas | Saxophone
 2 Fireworks | Firework
 2 Glitter | Sparkles | Sequins
 2 Face paint | Face painting | Painted faces
@@ -51,14 +52,17 @@ rules: Anything you might see, hear, wear or do at a street parade or march, lik
 3 Bubbles | Bubble machine
 3 Lanterns | Paper lanterns
 3 Sashes | Sash | Rosettes
-3 Megaphone | Microphone | Commentator | Announcer
+3 Megaphone
+3 Microphone
+3 Announcer | Commentator
 3 Route | Road closed | Detour
 3 Portaloos | Toilets | Port-a-loo
 3 Rubbish | Mess | Street sweepers | Clean-up
 3 Folding chairs | Picnic rug | Esky
 3 Sunscreen | Hats | Umbrellas
 3 Ambulance | First aid | St John
-3 Cowboys | Rodeo | Cattle
+3 Cowboys | Rodeo
+3 Cattle
 3 Samba | Samba dancers | Feathers | Headdresses
 3 Steel drums | Cymbals | Xylophone | Glockenspiel
 3 Beads | Necklaces | Mardi Gras beads

@@ -462,12 +462,23 @@
   {
    "answer": "Brussels sprouts",
    "aliases": [
-    "Brussel sprouts",
-    "Cabbage",
-    "Broccoli",
-    "Cauliflower",
+    "Brussel sprouts"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Cabbage",
+   "aliases": [
     "Boiled cabbage"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Broccoli",
+   "tier": 2
+  },
+  {
+   "answer": "Cauliflower",
    "tier": 2
   },
   {

@@ -6,7 +6,7 @@ Rules: Any tradesperson, delivery worker, carer or service worker who commonly v
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (90 answers)
+## Accepted now (94 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Babysitter — Nanny | Au pair | Babysiter
 - Doctor — GP | Home doctor | Nurse | Home nurse | Visiting nurse | Midwife
 
-### Tier 2: common (63)
+### Tier 2: common (67)
 
 - Garbage collector — Garbo | Garbage man | Rubbish collector | Bin man | Dustman
 - Removalist — Removalists | Movers | Removal man | Furniture removalist
@@ -53,10 +53,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vet — Mobile vet | Veterinarian
 - Tutor — Home tutor | Music teacher | Piano teacher | Private tutor
 - Carer — Aged carer | Home carer | Disability support worker | Support worker | Personal carer
-- Physio — Physiotherapist | Occupational therapist | OT | Speech therapist
+- Physio — Physiotherapist
+- Occupational therapist — OT
+- Speech therapist
 - Hairdresser — Mobile hairdresser | Barber | Mobile barber
 - Massage therapist — Masseuse | Massage
-- Beautician — Makeup artist | Nail technician
+- Beautician
+- Makeup artist
+- Nail technician
 - Personal trainer — PT | Fitness trainer
 - Chef — Private chef | Personal chef | Caterer | Cook
 - Real estate agent — Estate agent | Realtor | Property manager | Agent

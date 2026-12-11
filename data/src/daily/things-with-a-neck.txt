@@ -14,7 +14,9 @@ rules: Any animal, object or place with a part called a neck, like a bottle, a g
 1 Horse | Horses | Pony
 1 Vase | Flower vase
 1 Ukulele | Uke | Ukelele
-2 Cello | Double bass | Viola | Bass
+2 Cello
+2 Double bass | Bass
+2 Viola
 2 Banjo | Mandolin | Lute | Sitar
 2 Goose | Geese
 2 Flamingo | Flamingos | Flamingoes
@@ -56,7 +58,8 @@ rules: Any animal, object or place with a part called a neck, like a bottle, a g
 3 Okapi
 3 Vulture | Condor
 3 Cormorant | Darter | Anhinga | Snakebird
-3 Plesiosaur | Elasmosaurus | Loch Ness Monster | Nessie
+3 Plesiosaur | Elasmosaurus
+3 Loch Ness Monster | Nessie
 3 Tanystropheus
 3 Grebe | Loon
 3 Swan-neck flask | Swan neck flask

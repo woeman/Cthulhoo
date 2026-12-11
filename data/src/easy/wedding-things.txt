@@ -13,7 +13,8 @@ rules: Any person, thing, food or tradition you would usually see at a wedding, 
 1 Veil | Veils | Bridal veil | Vail
 1 Kiss | Kissing | First kiss | You may kiss the bride
 1 Suit | Suits | Tuxedo | Tux | Tuxedos | Bow tie | Tie | Waistcoat | Buttonhole | Boutonniere | Corsage
-1 Photographer | Photos | Photo | Photographs | Camera | Wedding photos | Videographer
+1 Photographer | Photos | Photo | Photographs | Camera | Wedding photos
+1 Videographer
 2 Bridesmaid | Bridesmaids | Maid of honour | Maid of honor | Matron of honour | Bridesmaid dress | Bridesmaid dresses
 2 Best man | Groomsman | Groomsmen | Usher | Ushers | Best man's speech
 2 Flower girl | Flower girls | Page boy | Page boys | Ring bearer | Petals | Rose petals | Flower petals
@@ -31,7 +32,10 @@ rules: Any person, thing, food or tradition you would usually see at a wedding, 
 2 Table | Tables | Chairs | Seating plan | Seating chart | Place cards | Name cards | Tablecloth | Centrepiece | Centerpieces | Candles | Candle | Fairy lights | Lanterns | Bunting | Balloons | Decorations | Streamers
 2 Throwing the bouquet | Bouquet toss | Garter | Garter toss | Catching the bouquet
 2 Cutting the cake | Cake cutting | Cake knife | Cake topper | Cake toppers
-2 Confetti | Rice | Throwing rice | Bubbles | Sparklers | Bubbles send-off | Petal toss
+2 Confetti | Petal toss
+2 Rice | Throwing rice
+2 Bubbles | Bubbles send-off
+2 Sparklers
 2 Car | Wedding car | Limo | Limousine | Horse and carriage | Carriage | Just Married sign | Cans on the car | Tin cans | Vintage car
 2 Invitation | Invitations | Invites | Wedding invitation | RSVP | Save the date
 2 Gifts | Gift | Presents | Present | Wedding presents | Gift table | Card box | Wishing well | Envelopes | Cards | Wedding cards
@@ -39,12 +43,22 @@ rules: Any person, thing, food or tradition you would usually see at a wedding, 
 2 Shoes | High heels | Heels | Fancy shoes | Something old | Something new | Something borrowed | Something blue | Sixpence
 2 Tiara | Hairpiece | Flower crown | Fascinator | Fascinators | Hat | Hats | Hair clips | Updo | Makeup | Hairdresser | Make-up artist | Jewellery | Necklace | Earrings | Pearls
 2 Tears | Crying | Happy tears | Laughing | Smiling | Hugs | Hugging | Clapping | Cheering
-2 Honeymoon | Going away | Getaway car | Send-off | Holiday
+2 Honeymoon | Holiday
+2 Getaway car
+2 Send-off | Going away
 2 Photo booth | Props | Selfies | Polaroids | Instax | Disposable cameras
 2 Kids table | Children | Kids | Babies | Baby crying | Running around
 2 Love heart | Hearts | Heart | Love | Doves | White doves | Dove release | Butterflies | Butterfly release | Swans
-2 Wedding planner | Planner | Caterer | Catering | Waiter | Waiters | Waitress | Florist | Baker | Cake maker | Staff
-2 Bucks party | Buck's party | Hens party | Hen's party | Hens night | Bucks night | Engagement party | Rehearsal dinner | Kitchen tea | Bridal shower
+2 Staff | Wedding planner | Planner
+2 Caterer | Catering
+2 Waiter | Waiters | Waitress
+2 Florist
+2 Baker | Cake maker
+2 Bucks party | Buck's party | Hen's party | Bucks night
+2 Hens party | Hens night
+2 Engagement party
+2 Rehearsal dinner
+2 Kitchen tea | Bridal shower
 2 Gown train | Train | Lace | Silk | Satin | Tulle | Beading | Sequins
 3+ Breaking the glass | Chuppah / Huppah | Hora / Chair dance | Ketubah
 3+ Mehndi / Henna | Sangeet | Baraat | Mandap | Lehenga | Sherwani | Sari / Saree | Garland exchange / Jaimala / Varmala

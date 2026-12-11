@@ -6,11 +6,11 @@ Rules: Anything elastic that stretches and springs back (or stretches a long way
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (68 answers)
+## Accepted now (75 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (12)
 
 - Rubber band — Rubber bands | Elastic band | Elastic bands | Lacky band | Lackey band | Gacky band | Laggy band | Hair tie
 - Elastic — Elastics | Elastic waistband | Waistband
@@ -18,12 +18,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Slime — Slimes | Gak | Flubber | Silly Putty | Putty
 - Bungee cord — Bungee | Bungy | Bungee rope | Occy strap | Ocky strap | Octopus strap | Bungee jumping
 - Spandex — Lycra | Elastane | Stretch fabric
-- Leggings — Tights | Stockings | Pantyhose | Yoga pants | Activewear | Stretch jeans
+- Leggings — Yoga pants | Activewear
+- Tights — Stockings | Pantyhose
+- Stretch jeans
 - Chewing gum — Gum | Bubble gum
 - Spring — Springs | Slinky | Coil
 - Cheese — Melted cheese | Mozzarella | Pizza cheese | Cheese pull | Cheesy
 
-### Tier 2: common (39)
+### Tier 2: common (41)
 
 - Rubber — Latex | Natural rubber
 - Skin — Human skin
@@ -59,13 +61,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bandage — Crepe bandage | Compression bandage | Tubigrip | Elastic bandage | Kinesio tape | Sports tape | Strapping tape
 - Compression socks — Compression stockings | Flight socks
 - Fitted sheet — Bed sheet
-- Beanie — Knitted jumper | Jumper | Cardigan | Wool
+- Beanie — Wool
+- Knitted jumper — Jumper
+- Cardigan
 - Silicone — Silicone mould | Silicone cases | Phone case
 - Jelly — Jelly worms | Gummy | Gummies | Snakes | Lollies | Sour straps | Licorice | Liquorice
 - Eyelids — Earlobes | Lips | Cheeks
 - Lungs — Blood vessels | Arteries
 
-### Tier 3: known to fans (18)
+### Tier 3: known to fans (21)
 
 - Belly — Pregnant belly | Uterus | Womb
 - Elastin — Collagen
@@ -82,7 +86,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Glutinous rice — Tteok
 - Cheese strings — Cheestring | Cheese stick
 - Hammock
-- Mr Fantastic — Elastigirl | Plastic Man | Monkey D. Luffy | Luffy
+- Mr Fantastic
+- Elastigirl
+- Plastic Man
+- Monkey D. Luffy — Luffy
 - Bra strap — Suspenders | Braces | Garter
 - Jumping castle — Bouncy castle
 

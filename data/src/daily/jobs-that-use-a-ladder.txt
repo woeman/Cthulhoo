@@ -58,7 +58,9 @@ rules: Any job whose workers commonly climb a ladder, stepladder or extension la
 3 Circus performer | Acrobat | Trapeze artist | Circus rigger | Stunt performer | Stuntman
 3 Wind turbine technician | Wind tech
 3 Lighthouse keeper | Lighthouse technician
-3 Bell ringer | Bellringer | Campanologist | Clock winder | Clockmaker
+3 Bell ringer | Bellringer | Campanologist
+3 Clock winder
+3 Clockmaker
 3 Street light technician | Street lighting worker
 3 Steeplejack | Steeple jack
 3 Rope access technician | Abseiler | Industrial abseiler

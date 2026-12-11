@@ -6,7 +6,7 @@ Rules: Any real invention, building, object, custom, idea, place or person from 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (245 answers)
+## Accepted now (248 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kung fu — Martial arts | Wushu
 - Confucius — Kong Fuzi | Kongzi
 
-### Tier 2: common (70)
+### Tier 2: common (73)
 
 - Printing — Woodblock printing | Movable type | Block printing
 - Porcelain — China | Fine china | Ming vase | Ming vases
@@ -78,7 +78,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hanfu
 - Fan — Folding fan | Paper fan
 - Gong — Gongs
-- Erhu — Guzheng | Pipa | Guqin
+- Erhu
+- Guzheng
+- Pipa
+- Guqin
 - Peking Opera — Beijing Opera
 - Shadow puppets — Shadow puppetry
 - Wok

@@ -6,7 +6,7 @@ Rules: Any animal widely thought of as cute or adorable, including baby animals 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (110 answers)
+## Accepted now (122 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -27,7 +27,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Red panda — Red pandas | Lesser panda | Firefox
 - Lamb — Lambs | Sheep | Baby lamb
 
-### Tier 2: common (57)
+### Tier 2: common (69)
 
 - Kangaroo — Kangaroos | Joey | Joeys | Kangeroo
 - Wallaby — Wallabies
@@ -60,7 +60,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fawn — Deer | Bambi | Baby deer
 - Owl — Owls | Owlet | Baby owl
 - Parrot — Parrots | Budgie | Budgerigar | Cockatiel | Lovebird | Lovebirds
-- Pomeranian — Corgi | Pug | Golden retriever | Labrador | Shih tzu | Cavoodle | Spoodle | Beagle | Dachshund | Sausage dog | Chihuahua | Maltese | Samoyed
+- Pomeranian
+- Corgi
+- Pug
+- Golden retriever
+- Labrador
+- Shih tzu
+- Cavoodle
+- Spoodle
+- Beagle
+- Dachshund — Sausage dog
+- Chihuahua
+- Maltese
+- Samoyed
 - Monkey — Monkeys | Baby monkey | Capuchin | Marmoset | Pygmy marmoset | Tamarin
 - Baby gorilla — Baby chimp | Baby orangutan | Orangutan
 - Lemur — Lemurs | Ring-tailed lemur
@@ -78,7 +90,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Seahorse — Seahorses
 - Octopus — Baby octopus | Dumbo octopus
 - Beluga — Beluga whale
-- Manatee — Manatees | Dugong | Sea cow
+- Sea cow — Manatee | Manatees | Dugong
 - Puffin — Puffins
 - Hummingbird — Hummingbirds
 - Robin — Robins

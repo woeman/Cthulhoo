@@ -6,7 +6,7 @@ Rules: Any animal, food, plant or thing that feels slimy, slippery or gooey, by 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (100 answers)
+## Accepted now (113 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,11 +25,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Octopus — Octopuses | Octopi | Squid | Ocktopus | Octapus
 - Spit — Saliva | Drool | Dribble | Slobber | Dog slobber | Spitt
 
-### Tier 2: common (55)
+### Tier 2: common (66)
 
 - Jelly — Jello | Jelly cubes | Jelley
 - Oyster — Oysters | Raw oysters | Oister
-- Mussel — Mussels | Clam | Clams | Pipi | Pipis | Cockles
+- Mussel — Mussels
+- Clam — Clams
+- Pipi — Pipis
+- Cockles
 - Okra — Ladies fingers | Lady fingers | Gumbo
 - Banana skin — Banana peel | Rotten banana | Squashed banana
 - Mushroom — Mushrooms | Wet mushrooms | Slimy mushrooms | Fungus | Fungi | Slime mould | Slime mold
@@ -47,7 +50,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hippo — Hippopotamus
 - Snail mucus — Snail slime
 - Wet soap — Soap | Bar of soap | Slippery soap
-- Shampoo — Conditioner | Hair gel | Gel | Hand cream | Lotion | Shower gel | Body wash | Hand soap
+- Shampoo
+- Conditioner
+- Hair gel — Gel
+- Lotion — Hand cream
+- Shower gel — Body wash
+- Hand soap
 - Toothpaste
 - Glue — PVA glue | Wet glue | Glue stick
 - Paint — Wet paint | Finger paint | Finger paints
@@ -64,7 +72,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Avocado — Mushy avocado | Overripe avocado | Avo
 - Tomato seeds — Tomato insides | Tomato goo | Cucumber seeds | Pumpkin guts | Pumpkin insides
 - Kiwi fruit — Passionfruit
-- Lychee — Lychees | Peeled lychee | Peeled grapes | Grapes | Peeled grape
+- Lychee — Lychees | Peeled lychee
+- Peeled grapes — Grapes | Peeled grape
 - Rotten fruit — Rotten vegetables | Mouldy food | Rotten lettuce | Slimy lettuce | Old celery | Bag of rotten spinach | Gone-off food | Mushy fruit
 - Bin juice — Garbage juice | Rubbish | Compost | Compost bin | Food scraps
 - Drain gunk — Drain | Plug hole | Hair in the drain | Sink gunk
@@ -76,20 +85,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Monster — Slime monster | Blob | Alien | Aliens | Ghost slime | Ectoplasm
 - Slimer
 - Shrek — Jabba the Hutt | Jabba | Gollum
-- Cthulhu — Kraken | Sea monster | Tentacles | Tentacle
+- Cthulhu
+- Kraken — Sea monster
+- Tentacles — Tentacle
 - Baby — Babies | Newborn | Baby food | Baby dribble | Mushy baby food
 - Dog — Dogs | Dog's nose | Puppy kisses | Dog tongue | Tongue | Tongues
 - Lizard — Lizards | Gecko | Geckos
 - Snake — Snakes
 - Fish tank — Aquarium | Fish bowl
 
-### Tier 3: known to fans (32)
+### Tier 3: known to fans (34)
 
 - Cod liver oil — Fish oil
 - Raw liver — Liver | Kidney | Tripe | Offal | Brains
 - Bone marrow — Marrow
 - Escargot — Escargots
-- Sea urchin roe — Uni | Roe | Fish eggs | Caviar | Salmon roe | Ikura
+- Roe — Sea urchin roe | Uni | Fish eggs | Caviar | Salmon roe | Ikura
 - Snot otter
 - Banana slug — Banana slugs
 - Caecilian — Caecilians
@@ -97,7 +108,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flatworm — Flatworms | Planarian
 - Velvet worm
 - Glow worm — Glow-worms | Fungus gnat larva
-- Sundew — Sundews | Venus flytrap | Pitcher plant | Butterwort | Carnivorous plant
+- Carnivorous plant — Sundew | Sundews | Venus flytrap | Pitcher plant | Butterwort
 - Slippery jack — Slippery jack mushroom | Suillus
 - Jelly fungus — Wood ear | Tree ear | Jelly ear | Witches' butter
 - Stinkhorn — Stinkhorns
@@ -107,7 +118,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Grease — Oil | Engine grease | Cooking oil | Motor oil | WD-40
 - Agar — Agar agar | Gelatine | Gelatin
 - Konjac — Konjac jelly | Shirataki | Konnyaku
-- Mozuku — Wakame | Nori | Seaweed salad
+- Mozuku
+- Wakame — Seaweed salad
+- Nori
 - Jellied eels
 - Aspic — Meat jelly
 - Pickled onions — Pickled eggs | Gherkins | Pickles

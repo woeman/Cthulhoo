@@ -6,7 +6,7 @@ Rules: Anything people commonly pack in a suitcase or travel bag for a trip away
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (84 answers)
+## Accepted now (86 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,14 +24,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sunscreen — Sunblock | Sun cream
 - Jumper — Sweater | Hoodie | Jacket | Coat | Cardigan | Jumpers | Pullover | Fleece | Windcheater | Rain jacket | Raincoat
 
-### Tier 2: common (50)
+### Tier 2: common (52)
 
 - T-shirts — T-shirt | Tee | Tees | Shirts | Shirt | Top | Tops | Singlet
 - Shorts — Short | Pants | Jeans | Trousers | Leggings | Track pants | Trackies | Skirt | Dress | Dresses
 - Hat — Hats | Cap | Sunhat | Beanie | Bucket hat
 - Sunglasses — Sunnies | Shades
 - Hairbrush — Comb | Brush
-- Shampoo — Conditioner | Shampoo and conditioner | Body wash | Soap | Shower gel
+- Shampoo — Shampoo and conditioner
+- Conditioner
+- Body wash — Soap | Shower gel
 - Deodorant — Deoderant | Deo | Roll-on | Antiperspirant
 - Razor — Shaver | Shaving cream | Electric razor
 - Makeup — Makeup bag | Lipstick | Mascara | Foundation

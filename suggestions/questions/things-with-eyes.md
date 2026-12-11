@@ -6,7 +6,7 @@ Rules: Any animal or person with eyes, plus toys, things and plants that have so
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (62 answers)
+## Accepted now (75 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Spider — Spiders | Huntsman | Tarantula | Jumping spider
 - Fly — Flies | Blowfly | House fly | Dragonfly | Dragonflies | Bee | Bees
 
-### Tier 2: common (28)
+### Tier 2: common (31)
 
 - Frog — Frogs | Toad | Tadpole
 - Snake — Snakes | Lizard | Lizards | Gecko | Crocodile | Croc
@@ -45,26 +45,35 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Snowman — Snowmen | Frosty
 - Emoji — Emojis | Smiley face | Smiley
 - Googly eyes — Googly-eyed toy | Craft eyes
-- Scarecrow — Mr Potato Head | Potato Head | Puppet | Puppets | Muppet
+- Scarecrow
+- Mr Potato Head — Potato Head
+- Puppet — Puppets | Muppet
 - Statue — Statues | Painting | Mona Lisa | Portrait | Photo
 - Mask — Masks | Halloween mask
 - Hook and eye — Eyelet | Eyelets | Shoe eyelets
-- Bull's-eye — Target | Dartboard
+- Bull's-eye — Target
+- Dartboard
 - Camera — Security camera | CCTV | Webcam
 - Pirate — Eye patch | Captain Hook
 - London Eye
 - Coconut — Coconuts
 - Eye of Sauron — Sauron | Big eye
 
-### Tier 3: known to fans (21)
+### Tier 3: known to fans (31)
 
 - Car — Cars | Headlights
 - Pineapple — Pineapples
 - Cyclops — Polyphemus
 - Wolf spider — Scorpion
-- Mantis shrimp — Praying mantis | Grasshopper | Cicada
-- Chameleon — Iguana | Tuatara
-- Hammerhead shark — Flounder | Flatfish | Halibut
+- Mantis shrimp
+- Praying mantis
+- Grasshopper
+- Cicada
+- Chameleon
+- Iguana
+- Tuatara
+- Hammerhead shark
+- Flatfish — Flounder | Halibut
 - Four-eyed fish — Anableps
 - Owl butterfly — Eyed hawk-moth | Peacock butterfly
 - Slug — Slugs | Sea slug
@@ -76,7 +85,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hook — Fish hook | Fishing hook
 - Deer — Moose | Reindeer | Camel
 - Bat — Bats | Flying fox
-- Shrek — Elsa | Olaf | Woody | Buzz Lightyear
+- Shrek
+- Elsa
+- Olaf
+- Woody
+- Buzz Lightyear
 - Smurf — Smurfs | Pikachu | Pokémon
 - Sewing machine
 

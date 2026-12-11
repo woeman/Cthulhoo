@@ -6,7 +6,7 @@ Rules: Any national symbol, emblem, icon or colour that stands for Australia, of
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (71 answers)
+## Accepted now (100 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -22,7 +22,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Southern Cross — Crux | Southern Cross stars | Southern cross constellation
 - Advance Australia Fair — National anthem | Anthem | Australian anthem | Advance Australia Fare
 
-### Tier 2: common (36)
+### Tier 2: common (50)
 
 - Opal — Opals | Black opal | National gemstone | Opel
 - Commonwealth Star — Star of Federation | Seven-pointed star | Federation star
@@ -33,7 +33,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sydney Harbour Bridge — Harbour Bridge | Coathanger | Sydney Harbor Bridge
 - Uluru — Ayers Rock | Ularu | Uluru rock
 - Vegemite — Vegimite | Vegemite toast
-- Akubra — Akubra hat | Slouch hat | Bush hat | Cork hat | Hat with corks
+- Akubra — Akubra hat | Bush hat
+- Slouch hat
+- Cork hat — Hat with corks
 - Boxing kangaroo — Boxing roo
 - Great Barrier Reef — Barrier Reef | The Reef | GBR | Great Barrier Reaf
 - Gum tree — Gum trees | Eucalyptus | Eucalypt | Eucalypts | Gum leaf
@@ -44,13 +46,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Didgeridoo — Didgeridoos | Didjeridu | Yidaki | Didgeridu
 - Australian dollar — Aussie dollar | Dollar | AUD | Pineapple | Fifty dollar note | Polymer notes | Plastic money
 - Map of Australia — Australia map | Map outline | Outline of Australia
-- Anzac — Anzacs | Digger | Diggers | Anzac Day | Rising Sun badge | Rising Sun | Poppy | Red poppy | Rosemary
+- Anzac — Anzacs | Digger | Diggers | Anzac Day
+- Poppy — Red poppy
+- Rosemary
+- Rising Sun badge — Rising Sun
 - Swagman — Swaggie | Jolly swagman
 - Ute — Holden | Holden ute | Holden Commodore | Commodore
 - Meat pie — Pie | Pie and sauce | Mince pie
 - Pavlova — Pav | Lamington | Lamingtons | Anzac biscuits | Anzac biscuit | Tim Tam | Tim Tams
 - Thongs — Thong | Ugg boots | Uggs | Driza-Bone | RM Williams | Blundstones | Blunnies
-- Bondi Beach — Bondi | Surf lifesaver | Lifesavers | Red and yellow flags | Budgie smugglers | Speedos
+- Bondi Beach — Bondi
+- Surf lifesaver — Lifesavers
+- Budgie smugglers — Speedos
+- Red and yellow flags
 - Hills Hoist — Rotary clothesline | Clothes hoist
 - Barbecue — BBQ | Barbie | Snag | Sausage sizzle | Democracy sausage
 - Union Jack — Union flag
@@ -58,10 +66,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Big Things — Big Banana | Big Pineapple | Big Prawn | Big Merino | Big Lobster | Big Things of Australia
 - Cricket — Baggy green | Baggy Green cap | The Ashes | Ashes urn
 - AFL — Footy | Aussie rules | Australian rules football | Sherrin
-- Wallabies — Kangaroos rugby league team | Socceroos | Matildas | Boomers | Opals team | Diamonds
+- Wallabies
+- Kangaroos rugby league team
+- Socceroos
+- Matildas
+- Boomers
+- Opals team
+- Diamonds
 - Melbourne Cup — The Cup | Race that stops a nation
 
-### Tier 3: known to fans (25)
+### Tier 3: known to fans (40)
 
 - Wattle Day — National Wattle Day
 - Federation — Federation 1901 | Commonwealth of Australia | Australian Constitution | Constitution
@@ -73,20 +87,35 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ned Kelly — Ned Kelly helmet | Bushranger | Ned Kelly armour
 - Swag — Billy | Billycan | Damper | Camp oven
 - Kombi — Caravan | Road train | Roo bar | Bull bar
-- Waratah — Sturt's desert pea | Kangaroo paw | Cooktown orchid | Golden wattle blossom
+- Waratah
+- Sturt's desert pea
+- Kangaroo paw
+- Cooktown orchid
+- Golden wattle blossom
 - Twelve Apostles — Bungle Bungles | Kakadu | Kata Tjuta | Olgas | Daintree | Blue Mountains | Three Sisters
 - Lyrebird — Lyrebird ten cent coin | Echidna five cent coin | Platypus twenty cent coin
-- Fair dinkum — G'day | G'day mate | Mate | No worries | She'll be right | Crikey
+- Fair dinkum
+- G'day — G'day mate
+- Mate
+- No worries
+- She'll be right
+- Crikey
 - Lucky Country — Land Down Under | Down Under | Oz | Straya | Aus
 - Wallaby — Wallabies animal | Wallaroo | Pademelon
-- Corrugated iron — Tin roof | Queenslander | Queenslander house | Verandah | Veranda
+- Corrugated iron — Tin roof
+- Queenslander — Queenslander house
+- Verandah — Veranda
 - Royal Flying Doctor Service — Flying Doctor | RFDS | School of the Air
 - Holden lion — Qantas kangaroo | Flying kangaroo | Spirit of Australia
 - Esky — Stubby holder | Stubbie holder | Stubby cooler | Akubra and stockwhip | Stockwhip
-- Dreamtime — Dreaming | Rainbow Serpent | Dot painting | Dot paintings | Aboriginal art
+- Dreamtime — Dreaming
+- Rainbow Serpent
+- Aboriginal art — Dot painting | Dot paintings
 - Sydney New Year's Eve fireworks — New Year's Eve fireworks | NYE fireworks
 - Shearer — Shearers | Merino | Merino sheep | Riding on the sheep's back | Golden fleece
-- Drover — Jackaroo | Jillaroo | Stockman | Swagmen | Squatter
+- Drover — Jackaroo | Jillaroo | Stockman
+- Swagmen
+- Squatter
 - Bush — Outback | Never Never | Back of Bourke
 
 ### Tier 6: rare jackpots (1)

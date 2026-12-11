@@ -6,11 +6,11 @@ Rules: Anything with a built-in loudspeaker that plays sound, music or voices.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (48 answers)
+## Accepted now (52 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (12)
 
 - Phone — Mobile | Mobile phone | Smartphone | iPhone | Cell phone | Fone | Moblie
 - TV — Television | Telly | Smart TV | Televison | Telivision
@@ -19,11 +19,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car — Cars | Car stereo | Car audio | Kar
 - Headphones — Headphone | Earphones | Earbuds | AirPods | Headset
 - Smart speaker — Alexa | Echo | Google Home | Google Nest | HomePod | Siri speaker | Amazon Echo
-- Bluetooth speaker — Portable speaker | Boombox | Stereo | Hi-fi | Sound system | Ghetto blaster
+- Bluetooth speaker — Portable speaker | Boom box | Hifi
+- Ghetto blaster
+- Stereo — Sound system
 - Tablet — iPad | Tablets | Kindle Fire
 - Game console — Console | Nintendo Switch | Switch | Game Boy | PlayStation | PS5 | Xbox | DS | Nintendo DS
 
-### Tier 2: common (31)
+### Tier 2: common (33)
 
 - Intercom — Intercoms | Doorbell | Video doorbell | Ring doorbell
 - PA system — PA | Public address | Loudspeaker | Megaphone | Loud hailer | Bullhorn
@@ -35,7 +37,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toy — Toys | Talking toy | Talking doll | Toy robot | Furby | Tamagotchi | Teddy bear | Musical toy
 - Baby monitor — Baby monitors
 - Projector — Smartboard | Interactive whiteboard | Soundbar | Home theatre | Home theater | Subwoofer
-- Guitar amp — Amp | Amplifier | Bass amp | Keyboard amp | Keyboard | Electric piano | Synth
+- Guitar amp — Amp | Amplifier | Bass amp | Keyboard amp
+- Keyboard — Electric piano | Synth
 - Jukebox — Record player | Turntable | Gramophone | CD player | Cassette player | Walkman | iPod | MP3 player
 - Hearing aid — Hearing aids | Cochlear implant
 - Microwave — Oven | Washing machine | Dishwasher | Fridge | Smart fridge
@@ -45,7 +48,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ice cream van — Ice cream truck | Mr Whippy
 - Police car — Fire truck | Fire engine | Ambulance | Siren
 - Walkie-talkie — Two-way radio | CB radio | Radio scanner
-- Landline — Telephone | Home phone | Cordless phone | Payphone | Phone box
+- Landline — Telephone | Home phone | Cordless phone | Pay phone
+- Phone box
 - Arcade game — Arcade machine | Pinball | Pinball machine | Poker machine | Slot machine
 - Smartwatch — Apple Watch | Watch | Fitness tracker
 - GPS — Sat nav | Navigation system

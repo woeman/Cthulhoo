@@ -6,7 +6,7 @@ Rules: Any food, sauce or non-alcoholic drink made with the help of bacteria, ye
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (124 answers)
+## Accepted now (132 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,11 +24,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Kombucha — Kombutcha | Komboocha | Kambucha
 - Miso — Miso paste | Miso soup | Meeso
 
-### Tier 2: common (36)
+### Tier 2: common (37)
 
 - Kefir — Milk kefir | Water kefir | Keffir | Kafir
 - Tempeh — Tempe | Tempay | Tempei
-- Salami — Pepperoni | Chorizo | Salame | Salamis | Saucisson
+- Salami — Pepperoni | Salame | Salamis | Saucisson
+- Chorizo
 - Sour cream — Soured cream | Crème fraîche | Sour creme
 - Buttermilk — Cultured buttermilk
 - Fish sauce — Nam pla | Nuoc mam | Patis
@@ -63,9 +64,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ginger beer — Homemade ginger beer | Ginger bug
 - Lassi — Chaas | Doogh | Ayran | Dahi | Curd
 
-### Tier 3: known to fans (74)
+### Tier 3: known to fans (81)
 
-- Mozzarella — Feta | Halloumi | Gouda | Roquefort | Stilton | Gorgonzola | Swiss cheese | Emmental
+- Mozzarella
+- Feta
+- Halloumi
+- Gouda
+- Roquefort
+- Stilton
+- Gorgonzola
+- Swiss cheese — Emmental
 - Surströmming — Fermented herring
 - Hákarl — Fermented shark
 - Kimchi jjigae — Kimchi stew | Kimchi fried rice

@@ -9,34 +9,34 @@ rules: Any practical everyday skill that helps you look after yourself, your hom
 1 Driving | Drive | Driving a car | Learning to drive
 1 Budgeting | Budget | Saving money | Managing money | Money management | Saving | Budjeting
 1 First aid | First-aid | CPR | Firstaid
-1 Cleaning | Housework | Cleaning the house | Tidying | Cleaning up
-1 Washing clothes | Laundry | Doing the washing | Doing laundry | Washing
+1 Cleaning | Housework | Cleaning the house | Tidying | Cleaning up | Clean
+1 Washing clothes | Laundry | Doing the washing | Doing laundry | Washing | Wash clothes
 1 Reading | Read | Reading and writing | Literacy
 1 Riding a bike | Bike riding | Cycling | Ride a bike
 1 Tying shoelaces | Tying your shoes | Tie shoelaces | Shoelaces | Tying laces
-2 Ironing | Iron clothes
-2 Sewing | Sewing on a button | Mending | Hemming
-2 Writing | Handwriting | Spelling
+2 Ironing | Iron clothes | Iron
+2 Sewing | Sewing on a button | Mending | Hemming | Sew
+2 Writing | Handwriting | Spelling | Write
 2 Maths | Math | Arithmetic | Counting | Mental maths | Numeracy
-2 Telling the time | Reading a clock | Telling time
+2 Telling the time | Reading a clock | Telling time | Tell the time | Tell time
 2 Time management | Being on time | Organisation | Organising | Planning
 2 Communication | Talking | Listening | Speaking up
 2 Public speaking | Speaking in public
 2 Teamwork | Working in a team | Cooperation
 2 Problem solving | Problem-solving | Thinking
-2 Making a bed | Making your bed
-2 Washing up | Doing the dishes | Dishes | Washing dishes | Loading the dishwasher
+2 Making a bed | Making your bed | Make a bed | Make your bed
+2 Washing up | Doing the dishes | Dishes | Washing dishes | Loading the dishwasher | Wash up
 2 Grocery shopping | Shopping | Food shopping | Writing a shopping list
-2 Paying bills | Paying the bills
+2 Paying bills | Paying the bills | Pay bills | Pay the bills
 2 Doing taxes | Tax return | Filing a tax return | Taxes
-2 Banking | Opening a bank account | Online banking
-2 Typing | Touch typing
+2 Banking | Opening a bank account | Online banking | Bank
+2 Typing | Touch typing | Type
 2 Using a computer | Computer skills | Computers | Using the internet
 2 Online safety | Internet safety | Cyber safety | Spotting scams
 2 Changing a tyre | Changing a tire | Change a tyre | Fixing a flat tyre
-2 Checking tyres | Checking the oil | Car maintenance
-2 Reading a map | Map reading | Navigation | Using a compass
-2 Gardening | Growing vegetables | Growing food
+2 Checking tyres | Checking the oil | Car maintenance | Check tyres
+2 Reading a map | Map reading | Navigation | Using a compass | Read a map
+2 Gardening | Growing vegetables | Growing food | Garden
 2 Basic repairs | DIY | Fixing things | Hanging a picture | Using a drill
 2 Using tools | Hammering a nail | Using a hammer
 2 Changing a light bulb | Changing a lightbulb
@@ -45,7 +45,7 @@ rules: Any practical everyday skill that helps you look after yourself, your hom
 2 Job interviews | Interviewing | Getting a job
 2 Writing a letter | Writing an email | Email
 2 Making a phone call | Phone calls | Answering the phone
-2 Caring for a pet | Looking after a pet | Walking the dog | Feeding the pet
+2 Caring for a pet | Looking after a pet | Walking the dog | Feeding the pet | Care for a pet
 2 Babysitting | Looking after kids | Childcare
 2 Self-defence | Self defence | Self-defense
 2 Crossing the road | Road safety | Stop, look and listen
@@ -53,91 +53,94 @@ rules: Any practical everyday skill that helps you look after yourself, your hom
 2 Fire safety | Using a fire extinguisher | Fire drill
 2 Water safety | Floating | Treading water | Survival swimming
 2 Sun safety | Slip slop slap | Putting on sunscreen
-2 Packing a bag | Packing a suitcase | Packing
+2 Packing a bag | Packing a suitcase | Packing | Pack a bag
 2 Catching public transport | Using public transport | Catching a bus | Reading a timetable
-2 Cooking eggs | Boiling an egg | Making toast | Making a sandwich
-2 Baking | Baking a cake | Baking bread
+2 Cooking eggs | Boiling an egg | Making toast | Making a sandwich | Cook eggs
+2 Baking | Baking a cake | Baking bread | Bake
 2 Healthy eating | Nutrition | Eating well
 2 Exercise | Keeping fit | Fitness
 2 Hygiene | Brushing teeth | Washing hands | Showering | Personal hygiene
-2 Getting dressed | Dressing yourself
+2 Getting dressed | Dressing yourself | Get dressed
 2 Doing up buttons | Zipping a zip
 2 Tying a tie | Tie a tie
 2 Tying knots | Knots | Knot tying
 2 Using chopsticks | Chopsticks
 2 Using a knife and fork | Table manners | Manners
-2 Saying sorry | Apologising | Being polite | Saying please and thank you
-2 Making friends | Getting along | Kindness | Empathy
+2 Saying sorry | Apologising | Being polite | Saying please and thank you | Say sorry
+2 Making friends | Getting along | Kindness | Empathy | Make friends
 2 Managing stress | Staying calm | Calming down | Mindfulness
-2 Saying no | Standing up for yourself | Being assertive
+2 Saying no | Standing up for yourself | Being assertive | Say no
 2 Negotiating | Haggling | Bargaining
 2 Decision making | Making decisions
 2 Critical thinking | Spotting fake news | Fact checking
 2 Learning a language | Speaking another language | Languages
 2 Playing an instrument | Music
-2 Camping | Building a fire | Lighting a fire | Putting up a tent | Pitching a tent
-2 Fishing
+2 Camping | Building a fire | Lighting a fire | Putting up a tent | Pitching a tent | Camp
+2 Fishing | Fish
 2 Recycling | Sorting the rubbish | Taking out the bins | Putting out the bins
 2 Using a washing machine
-2 Folding clothes | Folding washing
-2 Mopping | Vacuuming | Sweeping | Dusting
+2 Folding clothes | Folding washing | Fold clothes
+2 Mopping | Mop
+2 Vacuuming
+2 Sweeping
+2 Dusting
 2 Cleaning a toilet | Scrubbing the bathroom
 2 Following a recipe | Reading a recipe | Measuring ingredients
 2 Meal planning | Meal prep
-2 Reading labels | Reading food labels | Nutrition labels
+2 Reading labels | Reading food labels | Nutrition labels | Read labels
 2 Comparing prices | Unit pricing | Finding a bargain
-2 Paying rent | Renting | Signing a lease
-2 Filling in a form | Filling out forms
+2 Paying rent | Renting | Signing a lease | Pay rent
+2 Filling in a form | Filling out forms | Fill in a form
 2 Signing your name | Writing a signature | Signature
 2 Addressing an envelope | Posting a letter | Sending a parcel
 2 Using a calculator
-2 Keeping a diary | Using a calendar | Keeping appointments
-2 Setting an alarm | Getting up on time | Waking up
+2 Keeping a diary | Using a calendar | Keeping appointments | Keep a diary
+2 Setting an alarm | Getting up on time | Waking up | Set an alarm
 3 Changing a nappy | Changing a diaper
 3 Plumbing basics | Fixing a leaky tap | Changing a tap washer
-3 Painting a wall | Painting
+3 Painting a wall | Painting | Paint a wall
 3 Mowing the lawn | Lawn mowing
 3 Jump-starting a car | Jump starting a car | Using jumper cables
 3 Parallel parking | Reverse parking | Parking
 3 Reading a payslip
 3 Understanding interest | Compound interest
-3 Investing | Shares | Superannuation | Super
+3 Investing | Shares | Superannuation | Super | Invest
 3 Insurance
 3 Credit | Using a credit card | Avoiding debt
-3 Cooking rice
+3 Cooking rice | Cook rice
 3 Sharpening a knife | Knife skills | Chopping
-3 Carving a roast
+3 Carving a roast | Carve a roast
 3 Preserving | Making jam | Pickling
-3 Composting
-3 Saving water | Saving energy | Turning off lights
+3 Composting | Compost
+3 Saving water | Saving energy | Turning off lights | Save water
 3 Reading body language
 3 Bushwalking | Hiking
 3 Orienteering
 3 Morse code
 3 Sign language | Auslan
 3 Lifesaving | Rescuing a swimmer | Bronze Medallion
-3 Rowing | Paddling | Kayaking
-3 Sailing
+3 Rowing | Paddling | Kayaking | Row
+3 Sailing | Sail
 3 Horse riding
-3 Surfing
-3 Wrapping a present | Gift wrapping
+3 Surfing | Surf
+3 Wrapping a present | Gift wrapping | Wrap a present
 3 Writing a thank-you card | Thank-you notes
 3 Remembering birthdays
-3 Hosting a party | Hosting guests
-3 Barbecuing | BBQ | Cooking a barbecue
-3 Making coffee | Making a cuppa | Making tea
-3 Packing a lunch | Making lunch
-3 Shining shoes | Polishing shoes
+3 Hosting a party | Hosting guests | Host a party
+3 Barbecuing | BBQ | Cooking a barbecue | Barbecue
+3 Making coffee | Making a cuppa | Making tea | Make coffee
+3 Packing a lunch | Making lunch | Pack a lunch
+3 Shining shoes | Polishing shoes | Shine shoes
 3 Darning socks
-3 Cutting hair | Haircutting
-3 Knitting
+3 Cutting hair | Haircutting | Cut hair
+3 Knitting | Knit
 3 Woodwork
-3 Resetting a fuse | Resetting the safety switch
+3 Resetting a fuse | Resetting the safety switch | Reset a fuse
 3 Turning off the water | Turning off the mains
-3 Reading a meter
+3 Reading a meter | Read a meter
 3 Password safety | Strong passwords
-3 Backing up files
-3 Cooking pasta
+3 Backing up files | Back up files
+3 Cooking pasta | Cook pasta
 4 Bush survival | Finding water | Survival skills
 4 Building a shelter
 4 Starting a fire without matches

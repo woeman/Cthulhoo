@@ -65,14 +65,19 @@ rules: Anything that can be locked with a key, a code or a setting, like a door,
 3 Wrestling hold | Headlock | Arm lock | Armlock | Leg lock | Wristlock
 3 Car seat | ISOFIX
 3 Differential | Diff lock | Diff | 4WD | Four-wheel drive | Hubs | Locking hubs
-3 Thermostat | Air conditioner | Aircon | Remote
+3 Thermostat
+3 Air conditioner | Aircon
+3 Remote
 3 TV | Television | Parental lock | Parental controls
 3 Game console | PlayStation | Xbox | Nintendo Switch | Switch
 3 SIM card | SIM | Sim lock
 3 Target | Missile lock | Lock on | Lock onto
 3 Turnstile
 3 Bike rack | Roof rack | Ski rack | Kayak | Surfboard rack
-3 Trailer | Caravan | Campervan | Motorhome | Horse float
+3 Trailer
+3 Caravan
+3 Campervan | Motorhome
+3 Horse float
 3 Boat | Dinghy | Outboard | Outboard motor
 3 Shipping container | Container
 3 Bin | Wheelie bin | Bin lid

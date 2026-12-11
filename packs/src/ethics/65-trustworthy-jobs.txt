@@ -12,19 +12,27 @@ section: Character
 1 Pilot | Pilots | Bus driver | Train driver | Air traffic controller
 2 Politician | Prime Minister | Member of Parliament | President | Mayor
 2 Pharmacist | Dentist | Psychologist | Counsellor | Therapist
-2 Firefighter | Lifeguard | Lifesaver | Soldier | Security guard | Bodyguard
+2 Firefighter
+2 Lifeguard | Lifesaver
+2 Soldier
+2 Security guard
+2 Bodyguard
 2 Spy | Intelligence officer | ASIO officer | Secret agent
 2 Journalist | Reporter | News reader
 2 Priest | Minister | Pastor | Imam | Rabbi | Religious leader
-2 Locksmith | Electrician | Plumber | Builder | Mechanic | Tradie
+2 Tradie | Locksmith | Electrician | Plumber | Builder | Mechanic
 2 Real estate agent | Property manager | Conveyancer
 2 Scientist | Researcher | Pathologist | Lab technician | Librarian
 2 Cashier | Shop assistant | Casino dealer | Cash-in-transit guard
 2 Carer | Aged care worker | Disability support worker | Social worker
 2 Referee | Umpire | Judge at a competition
-2 Executor | Trustee | Guardian
+2 Executor
+2 Trustee
+2 Guardian
 2 Engineer | Architect | Building inspector
-2 IT administrator | Cybersecurity expert | Programmer | Hacker
+2 IT administrator
+2 Cybersecurity expert | Hacker
+2 Programmer
 2 Election official | Vote counter | AEC worker
 2 Postie | Courier | Delivery driver
 2 Interpreter | Translator

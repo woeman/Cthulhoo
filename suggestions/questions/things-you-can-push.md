@@ -6,7 +6,7 @@ Rules: Anything you commonly push with your hands, feet or body, or that goes wi
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (57 answers)
+## Accepted now (61 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bike — Bicycle | Push bike | Scooter | Kick scooter
 - Wheelchair — Wheelchairs | Weelchair
 
-### Tier 2: common (37)
+### Tier 2: common (40)
 
 - Doorbell — Bell | Buzzer | Intercom
 - Lift button — Elevator button | Lift | Elevator | Crossing button | Pedestrian button | Traffic light button
@@ -32,7 +32,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drawer — Drawers | Draw | Draws
 - Pedal — Pedals | Brake pedal | Accelerator | Gas pedal | Clutch
 - Keys — Key | Keyboard | Piano keys | Piano | Keyboard keys
-- Plunger — Syringe | Pump | Bike pump | Hand pump | Soap pump | Sauce pump
+- Plunger
+- Syringe
+- Pump — Bike pump | Hand pump
+- Soap pump — Sauce pump
 - Toy car — Toy cars | Matchbox car | Toy truck | Push toy | Walker | Baby walker | Toy pram
 - Sled — Sledge | Toboggan | Bobsled | Bobsleigh | Billycart | Go-kart
 - Boat — Canoe | Kayak | Dinghy | Surfboard | Boogie board | Raft
@@ -63,11 +66,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bowling ball — Cue ball | Marble | Marbles | Bocce ball
 - Glue — Clay | Playdough | Play-Doh | Dough
 
-### Tier 3: known to fans (9)
+### Tier 3: known to fans (10)
 
 - Plough — Plow | Seed drill | Hand plough | Cultivator
 - Curling stone — Curling stones | Sledge hockey sled
-- Pallet jack — Hand truck | Dolly | Sack truck
+- Pallet jack
+- Hand truck — Dolly | Sack truck
 - Pushpin map — Map pins | Pinboard | Corkboard
 - Bogged car — Bogged ute
 - Rugby scrum — Scrum | Maul | Ruck

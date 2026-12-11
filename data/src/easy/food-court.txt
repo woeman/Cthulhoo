@@ -16,13 +16,16 @@ rules: Any meal, snack or drink commonly sold at a shopping centre food court, b
 1 Bubble tea | Boba | Boba tea | Pearl milk tea | Bubbletea | Milk tea
 2 Dumplings | Dumpling | Dim sum | Dim sims | Dim sim | Gyoza | Bao | Bao buns | Steamed buns | Pork buns | Xiao long bao
 2 Laksa | Laksa soup | Curry laksa
-2 Pho | Pho soup | Vietnamese noodle soup | Banh mi | Bánh mì | Vietnamese roll | Pork roll
-2 Ramen | Ramen noodles | Udon | Soba | Noodle soup | Noodle bowl
-2 Pad Thai | Pad thai | Thai food | Thai | Green curry | Red curry | Massaman curry
+2 Pho | Pho soup | Vietnamese noodle soup | Bánh mì
+2 Banh mi | Vietnamese roll | Pork roll
+2 Ramen | Ramen noodles | Noodle soup | Noodle bowl
+2 Udon
+2 Soba
+2 Thai food | Pad Thai | Pad thai | Thai | Green curry | Red curry | Massaman curry
 2 Curry | Curries | Butter chicken | Indian food | Indian | Naan | Naan bread | Biryani | Tikka masala | Samosas | Samosa
 2 Teriyaki chicken | Teriyaki | Chicken teriyaki | Teriyaki bowl | Japanese food | Bento | Bento box | Katsu | Chicken katsu | Katsu curry
 2 Salad | Salads | Salad bowl | Poke bowl | Poke | Poké | Burrito bowl | Grain bowl | Buddha bowl
-2 Burritos | Burrito | Tacos | Taco | Nachos | Quesadilla | Quesadillas | Mexican food | Mexican | Guzman y Gomez | Zambrero
+2 Mexican food | Burritos | Burrito | Tacos | Taco | Nachos | Quesadilla | Quesadillas | Mexican | Guzman y Gomez | Zambrero
 2 Smoothie | Smoothies | Juice | Juices | Fresh juice | Orange juice | Boost Juice | Acai bowl | Açaí bowl
 2 Ice cream | Ice-cream | Gelato | Frozen yoghurt | Frozen yogurt | Froyo | Sundae | Soft serve | McFlurry
 2 Donuts | Doughnuts | Donut | Doughnut | Cinnamon donuts | Hot jam donuts
@@ -35,14 +38,22 @@ rules: Any meal, snack or drink commonly sold at a shopping centre food court, b
 2 Chicken schnitzel | Schnitzel | Schnitty | Chicken parma | Parma | Parmy | Chicken parmigiana
 2 Roast | Roast dinner | Roast meat | Carvery | Roast pork | Roast beef | Roast chicken | Charcoal chicken | Chicken and chips | Rotisserie chicken
 2 Pasta | Spaghetti | Lasagne | Lasagna | Carbonara | Bolognese | Spag bol | Gnocchi
-2 Muffins | Muffin | Cakes | Cake | Slice | Slices | Brownies | Brownie | Cookies | Cookie | Croissant | Croissants
-2 Crepes | Crêpes | Crepe | Pancakes | Pancake | Waffles | Waffle
+2 Muffins | Muffin
+2 Cakes | Cake
+2 Slice | Slices | Brownies | Brownie
+2 Cookies | Cookie
+2 Croissant | Croissants
+2 Crepes | Crêpes | Crepe
+2 Pancakes | Pancake
+2 Waffles | Waffle
 2 Hot chocolate | Hot choc | Chai latte | Chai | Tea | Matcha latte | Matcha
 2 Korean fried chicken | Korean chicken | Korean food | Bibimbap | Bulgogi | Tteokbokki | Korean BBQ
 2 Turkish food | Gozleme | Gözleme | Turkish pide | Pide | Falafel | Falafel wrap | Hummus | Lebanese food
 2 Rice paper rolls | Rice paper roll | Spring rolls | Spring roll | Fresh rolls
 2 Satay | Satay chicken | Chicken satay | Nasi goreng | Mee goreng | Malaysian food | Indonesian food | Roti | Roti canai
-2 Hainanese chicken rice | Chicken rice | Hainan chicken | Roast duck | Roast duck rice | BBQ pork | Char siu
+2 Hainanese chicken rice | Chicken rice | Hainan chicken
+2 Roast duck | Roast duck rice
+2 BBQ pork | Char siu
 2 Chicken wrap | Wrap meal | Caesar wrap | Chicken Caesar | Caesar salad
 2 Meal deal | Combo | Combo meal | Value meal | Happy Meal | Kids meal
 2 Sausage | Sausages | Bratwurst | Sausage in bread
@@ -52,8 +63,17 @@ rules: Any meal, snack or drink commonly sold at a shopping centre food court, b
 2 Steak | Steak sandwich | Steak and chips | Steak roll
 2 Soup | Soups | Pumpkin soup | Chicken soup | Wonton soup | Wontons | Wonton
 2 Toasted cheese | Cheese toastie | Ham and cheese toastie | Jaffle | Jaffles
-3 Mongolian beef | Beef and black bean | Sweet and sour pork | Lemon chicken | Honey chicken | Sweet and sour chicken | Combination short soup
-3 Takoyaki | Okonomiyaki | Onigiri | Rice ball | Rice balls | Inari | Karaage | Chicken karaage
+3 Mongolian beef
+3 Beef and black bean
+3 Sweet and sour pork | Sweet and sour chicken
+3 Lemon chicken
+3 Honey chicken
+3 Combination short soup
+3 Takoyaki
+3 Okonomiyaki
+3 Onigiri | Rice ball | Rice balls
+3 Inari
+3 Karaage | Chicken karaage
 3 Hokkien noodles | Singapore noodles | Char kway teow | Char kuey teow | Hokkien mee | Mee goreng noodles
 3 Butter chicken pie | Party pies | Chunky pie | Pepper steak pie | Chicken and mushroom pie
 3 Japanese crepes | Taiyaki | Mochi | Mochi ice cream | Bingsu | Shaved ice | Snow ice
@@ -69,11 +89,17 @@ rules: Any meal, snack or drink commonly sold at a shopping centre food court, b
 3 Baked potato | Jacket potato | Loaded potato | Potato bake
 3 Greek salad | Tabouli | Tabbouleh | Fattoush | Coleslaw
 3 Chicken burrito | Fish tacos | Fish taco | Enchiladas | Enchilada
-3 Cheesecake | Tiramisu | Banana bread | Carrot cake
+3 Cheesecake
+3 Tiramisu
+3 Banana bread
+3 Carrot cake
 3 Bagels | Bagel | Bagel with cream cheese
 3 Pork and chive dumplings | Pan-fried dumplings | Potstickers | Siu mai | Shumai | Har gow
-3 Teppanyaki | Hibachi | Yakitori | Chicken skewers | Skewers
-4 Kaya toast | Kopi | Teh tarik
+3 Teppanyaki | Hibachi
+3 Yakitori | Chicken skewers | Skewers
+4 Kaya toast
+4 Kopi
+4 Teh tarik
 4 Arepas | Empanadas | Empanada
 4 Pierogi | Pelmeni
 6 Lor bak | Loh bak | Ngoh hiang :: A Penang and Singapore hawker favourite: five-spice pork rolled in thin beancurd skin and deep-fried until crisp.

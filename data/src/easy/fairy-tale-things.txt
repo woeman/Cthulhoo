@@ -44,7 +44,20 @@ rules: Any character type, creature, object, place or magic you would meet in fa
 2 Treasure | Gold coins | Jewels | Gems | Riches | Chest
 2 Pea | The princess and the pea | Mattresses | Mattress
 2 Ball | Royal ball | Dance | Midnight | Clock striking midnight
-2 Cinderella | Snow White | Sleeping Beauty | Rapunzel | Belle | Ariel | Aurora | Hansel | Gretel | Hansel and Gretel | Jack | Rumpelstiltskin | Pinocchio | Peter Pan | Tinker Bell | Thumbelina | Little Red Riding Hood
+2 Cinderella
+2 Snow White
+2 Sleeping Beauty | Aurora
+2 Rapunzel
+2 Belle
+2 Ariel
+2 Hansel and Gretel | Hansel | Gretel
+2 Jack
+2 Rumpelstiltskin
+2 Pinocchio
+2 Peter Pan
+2 Tinker Bell
+2 Thumbelina
+2 Little Red Riding Hood
 2 Genie | Magic lamp | Lamp | Three wishes | Wish | Wishes | Flying carpet | Magic carpet
 2 Wishing well | Well | Wishing star | Shooting star
 2 Talking tree | Trees | Magic tree | Thorns | Briars | Rose | Enchanted rose | Roses
@@ -74,7 +87,8 @@ rules: Any character type, creature, object, place or magic you would meet in fa
 3 Golden ball | Golden key | Key | Keys | Locked door
 3 Spinning straw | Name guessing | Guess my name
 3 Thirteenth fairy | Bad fairy | Evil fairy | Maleficent
-3 Wishbone | Fish | Magic fish | Golden fish | Flounder
+3 Wishbone
+3 Magic fish | Fish | Golden fish | Flounder
 3 Bluebeard | Forbidden room | Forbidden door
 3 Baba Yaga | Chicken leg house | House on chicken legs | Hut on chicken legs
 3 Firebird | Phoenix | Golden bird | Nightingale

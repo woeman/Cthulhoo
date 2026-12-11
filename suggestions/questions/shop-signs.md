@@ -6,7 +6,7 @@ Rules: Any short sign, notice or label commonly shown in or outside a shop, by i
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (102 answers)
+## Accepted now (110 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Back in 5 minutes — Back in five minutes | Back soon | Back in 10 minutes | Be right back | Back in 5 | Back in 5 mins | Back in five mins | Back in 10 mins | Back in a minute | Back in 15 minutes | Back shortly | Will be back soon | Back in 2 minutes
 - Opening hours — Trading hours | Hours | Open hours | Store hours | Business hours
 
-### Tier 2: common (68)
+### Tier 2: common (76)
 
 - Toilets — Restrooms | Customer toilets | Toilet | No public toilets | Washrooms
 - Checkout — Checkouts | Self checkout | Self-serve | Pay here | Please pay here | Tills | Express lane
@@ -53,7 +53,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Help wanted — Staff wanted | Now hiring | We're hiring | Job vacancy | Vacancy | Apply within
 - Under new management — New management | Grand opening | Now open | Opening soon | Coming soon
 - Gift vouchers available — Gift cards | Gift cards available | Gift vouchers
-- Lay-by available — Laybuy | Lay-by | Afterpay available | Afterpay | Zip | Buy now pay later
+- Lay-by available — Laybuy | Lay-by
+- Afterpay available — Afterpay | Buy now pay later
+- Zip
 - Free delivery — Free shipping | Click and collect | Home delivery
 - Free Wi-Fi — Wifi available | WiFi password
 - Price match — Price beat | Price match guarantee | Lowest price guaranteed | Price promise
@@ -72,7 +74,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thank you for shopping with us — Thank you | Thanks for visiting | Please come again | Have a nice day | Come again soon
 - Made in Australia — Australian made | Locally made | Handmade | Proudly Australian | Australian owned
 - Fresh — Fresh today | Baked fresh daily | Freshly baked | Hot | Hot food
-- Gluten free — Vegan | Vegetarian | Halal | Kosher | Organic | Allergy warning | May contain nuts
+- Gluten free
+- Vegan
+- Vegetarian
+- Halal
+- Kosher
+- Organic
+- Allergy warning — May contain nuts
 - Locally owned — Family owned | Family business | Small business
 - Bags 15c — Bags 15 cents | Bring your own bag | BYO bag | No plastic bags | Bags for sale
 - Recycling — Recycle here | Battery recycling | Soft plastics recycling | Container deposit

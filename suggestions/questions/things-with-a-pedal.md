@@ -6,7 +6,7 @@ Rules: Anything you push with your foot on a pedal, such as vehicles, instrument
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (43 answers)
+## Accepted now (47 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pedal boat — Paddle boat | Pedalo | Swan boat | Pedal boats
 - Go-kart — Pedal car | Pedal kart | Billy cart
 
-### Tier 2: common (26)
+### Tier 2: common (30)
 
 - Truck — Trucks | Bus | Buses | Tractor | Ute | Van | Lorry
 - Organ — Pipe organ | Church organ | Electric organ
@@ -36,7 +36,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Electric bike — E-bike | Electric bicycle
 - Motorbike — Motorcycle | Motorbikes | Dirt bike | Moped
 - Plane — Aeroplane | Airplane | Cockpit | Rudder pedals | Helicopter
-- Forklift — Bulldozer | Excavator | Digger | Crane
+- Forklift
+- Bulldozer
+- Excavator — Digger
+- Crane
 - Dentist's chair — Dentist chair | Barber's chair | Barber chair | Hairdresser's chair | Salon chair
 - Pottery wheel — Potter's wheel
 - Lathe — Treadle lathe | Treadle
@@ -50,7 +53,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Vibraphone — Timpani | Kettle drums | Kettledrum
 - Bike trainer — Indoor trainer | Smart trainer | Wattbike | Peloton
 - Train — Trains | Tram | Trams | Driver's cab
-- Velodrome — Track bike | Track cycling | Tour de France | Bike race
+- Velodrome — Track bike | Track cycling
+- Tour de France — Bike race
 
 ### Tier 3: known to fans (6)
 

@@ -6,11 +6,11 @@ Rules: Any device, machine, vehicle or system that uses a built-in sensor to det
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (144 answers)
+## Accepted now (146 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (12)
 
 - Automatic doors — Automatic door | Sliding doors | Sensor door | Supermarket doors
 - Smoke alarm — Smoke detector | Smoke alarms | Fire alarm
@@ -19,7 +19,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Automatic tap — Sensor tap | Touchless tap | Automatic taps
 - Hand dryer — Hand dryers | Automatic hand dryer | Dyson Airblade
 - Car — Cars | Reversing sensors | Parking sensors | Car alarm
-- Thermostat — Air conditioner | Aircon | Heater
+- Thermostat
+- Air conditioner — Aircon
+- Heater
 - Smartwatch — Apple Watch | Fitness tracker | Fitbit | Heart rate monitor
 - Burglar alarm — Alarm system | Security system | Home alarm | Motion detector
 

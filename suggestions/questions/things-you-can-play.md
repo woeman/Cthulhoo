@@ -6,7 +6,7 @@ Rules: Any game, sport, instrument, toy, role or anything else people say they "
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (112 answers)
+## Accepted now (123 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hide and seek — Hide and go seek | Hidey
 - Board games — Board game | Monopoly | Chess | Checkers | Draughts | Scrabble | Snakes and ladders | Cluedo | Clue
 
-### Tier 2: common (45)
+### Tier 2: common (48)
 
 - Tag — Tiggy | Chasey | Chasings | Tips | It | Tiggy tag
 - Drums — Drum | Drum kit
@@ -35,8 +35,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Baseball — Softball | T-ball | Teeball
 - Hockey — Ice hockey | Field hockey
 - Volleyball — Beach volleyball
-- Badminton — Squash | Pickleball
-- Dodgeball — Handball | Four square | Downball
+- Badminton
+- Squash
+- Pickleball
+- Dodgeball
+- Handball — Downball | Four square
 - Marbles
 - Jacks — Knucklebones | Fivestones
 - Hopscotch
@@ -71,10 +74,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Harp
 - Harmonica — Mouth organ
 
-### Tier 3: known to fans (56)
+### Tier 3: known to fans (64)
 
 - Accordion
-- Xylophone — Glockenspiel | Triangle | Tambourine | Maracas | Bongos
+- Xylophone
+- Glockenspiel
+- Triangle
+- Tambourine
+- Maracas
+- Bongos
 - Bagpipes
 - Didgeridoo — Didjeridu | Yidaki
 - Organ
@@ -97,7 +105,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battleship — Battleships
 - Connect Four
 - Trivial Pursuit — Trivia | Quiz
-- Crossword — Sudoku | Word search | Wordle
+- Crossword
+- Sudoku
+- Word search
+- Wordle
 - Hot potato
 - Sardines
 - Spotlight

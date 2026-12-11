@@ -22,7 +22,10 @@ rules: Any shared space, feature, fitting or person you commonly find in or arou
 2 Barbecue | BBQ | Barbecue area | BBQ area | Communal barbecue
 2 Laundry | Laundry room | Shared laundry | Washing machines | Dryers | Clothesline | Clothes line | Drying room
 2 Storage cage | Storage | Storage unit | Storage room | Cage | Bike storage | Bike room | Bike racks | Lockers
-2 Concierge | Doorman | Door man | Porter | Front desk | Security guard | Guard | Building manager | Caretaker | Super | Superintendent | Janitor
+2 Concierge | Doorman | Door man | Porter | Front desk
+2 Security guard | Guard
+2 Building manager
+2 Caretaker | Super | Superintendent | Janitor
 2 CCTV | Security cameras | Cameras | Camera
 2 Fire alarm | Fire alarms | Smoke detector | Smoke alarm | Smoke detectors | Fire alarm panel | Sprinklers | Fire sprinklers | Sprinkler
 2 Fire extinguisher | Fire extinguishers | Fire hose | Hose reel | Fire hose reel | Fire blanket
@@ -44,7 +47,8 @@ rules: Any shared space, feature, fitting or person you commonly find in or arou
 2 Real estate agent | Agent | Property manager | Landlord | Landlady | Lease | Rent | Bond
 2 Moving truck | Removalists | Furniture | Boxes | Moving boxes | Lift padding | Lift blankets
 2 Bike | Bikes | Scooters | Pram | Prams | Strollers | Shopping trolley | Trolley | Trolleys
-2 Plumbing | Pipes | Water pipes | Drains | Hot water system | Hot water | Boiler
+2 Plumbing | Pipes | Water pipes | Drains
+2 Hot water system | Hot water | Boiler
 3 Visitor parking | Visitor car spaces | Loading dock | Loading zone | Driveway | Car lift | Boom gate | Roller door | Garage door
 3 Common room | Residents' lounge | Function room | Games room | Cinema room | Theatre room | Library room | Co-working space
 3 Playground | Kids' play area | Children's playground | Sandpit

@@ -32,7 +32,7 @@ rules: Any word, rule, skill, test, car control or paperwork that learner driver
 2 Handbrake | Hand brake | Parking brake
 2 Brake | Brakes | Braking | Brake pedal
 2 Accelerator | Accelerate | Gas pedal | Acceleration | Accelerating
-2 Steering | Steering wheel
+2 Steering | Steering wheel | Steer
 2 Blind spot | Head check | Shoulder check | Over the shoulder check | Blindspot | Head checks
 2 Roundabout | Roundabouts
 2 Give way | Giving way | Right of way | Yield
@@ -76,7 +76,7 @@ rules: Any word, rule, skill, test, car control or paperwork that learner driver
 4 Horn | Beep
 4 Insurance | Car insurance
 4 Rego | Registration | Car rego
-4 Scanning | Observation | Observations | Looking ahead
+4 Scanning | Observation | Observations | Looking ahead | Scan
 4 Cyclists | Cyclist
 4 Revving | Rev | Revs
 4 Testing centre | Test centre | Testing station

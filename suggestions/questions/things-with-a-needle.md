@@ -6,7 +6,7 @@ Rules: Anything with a needle: sewing or medical needles, a pointer on a dial or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (41 answers)
+## Accepted now (51 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,9 +19,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Record player — Turntable | Gramophone | Phonograph | Record needle | Stylus | Vinyl player | Recrod player
 - Sewing kit — Sewing box | Pin cushion | Needle and thread | Thread
 - Knitting — Knitting needles | Knitting needle | Knitter | Crochet hook | Knittting
-- Speedometer — Speedo | Speedometre | Car dashboard | Dashboard | Rev counter | Tachometer | Fuel gauge | Petrol gauge
+- Car dashboard — Speedometer | Speedo | Speedometre | Dashboard | Rev counter | Tachometer | Fuel gauge | Petrol gauge
 
-### Tier 2: common (23)
+### Tier 2: common (24)
 
 - Gauge — Gauges | Dial | Dials | Pressure gauge | Tyre gauge | Temperature gauge | Water gauge
 - Cactus — Cacti | Cactuses | Prickly pear | Saguaro
@@ -36,7 +36,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Barometer — Barometers | Weather glass
 - Scales — Kitchen scales | Bathroom scales | Weighing scales
 - Voltmeter — Ammeter | Multimeter | Galvanometer | Meter | Meters
-- Seismograph — Seismometer | Lie detector | Polygraph
+- Seismograph — Seismometer
+- Lie detector — Polygraph
 - Sea urchin — Sea urchins | Urchin | Stonefish | Pufferfish | Porcupinefish | Lionfish
 - Cleopatra's Needle
 - Space Needle — Seattle Space Needle
@@ -45,14 +46,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clock — Watch | Stopwatch | Clock hands
 - Mosquito — Mosquitoes | Mozzie | Mozzies | Bee | Bees | Wasp | Wasps | Stinger
 - Haystack — Needle in a haystack
-- Altimeter — Airspeed indicator | Cockpit | Cockpit instruments | Plane dashboard
+- Cockpit instruments — Altimeter | Airspeed indicator | Cockpit | Plane dashboard
 
-### Tier 3: known to fans (9)
+### Tier 3: known to fans (18)
 
 - Needle-nose pliers
 - Darning — Darning needle | Bodkin | Tapestry needle | Mattress needle
 - Hypodermic — Hypodermic needle | Biopsy | Biopsy needle | Lumbar puncture
-- Larch — Cedar | Hemlock | Yew | Redwood | Cypress | Juniper | Norfolk Island pine | Hoop pine | Bunya pine
+- Larch
+- Cedar
+- Hemlock
+- Yew
+- Redwood
+- Cypress
+- Juniper
+- Norfolk Island pine
+- Hoop pine
+- Bunya pine
 - Casuarina — She-oak
 - Hakea — Needlebush
 - Hygrometer — Dial thermometer | Oven thermometer | Meat thermometer

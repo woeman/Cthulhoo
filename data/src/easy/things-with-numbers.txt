@@ -21,7 +21,10 @@ rules: Anything that has numbers printed, shown or written on it, by its everyda
 2 Scoreboard | Scoreboards | Scoreboard at the footy | Score sheet | Scorecard | Score card
 2 Thermometer | Thermometers | Thermostat | Temperature gauge
 2 Scales | Bathroom scales | Kitchen scales | Weighing scales | Scale
-2 Speedometer | Speedo | Odometer | Dashboard | Fuel gauge | Petrol gauge
+2 Speedometer | Speedo
+2 Odometer
+2 Dashboard
+2 Fuel gauge | Petrol gauge
 2 Speed sign | Speed limit sign | Road sign | Road signs | Street sign | Signs
 2 Price tag | Price tags | Price | Prices | Label | Labels | Barcode | Barcodes | Receipt | Docket | Receipts
 2 Credit card | Bank card | Debit card | Card number | Gift card | Membership card | Library card
@@ -33,7 +36,10 @@ rules: Anything that has numbers printed, shown or written on it, by its everyda
 2 Maths book | Maths | Math | Maths worksheet | Worksheet | Times tables | Times table chart | Number line | Hundreds chart
 2 Map | Maps | Grid map | Street directory | Gregory's | Melway | Atlas
 2 Measuring cup | Measuring cups | Measuring jug | Measuring spoons | Jug
-2 Sudoku | Crossword | Puzzle book | Dot-to-dot | Dot to dot | Colour by numbers | Paint by numbers
+2 Puzzle book | Sudoku | Dot to dot
+2 Crossword
+2 Dot-to-dot
+2 Paint by numbers | Colour by numbers
 2 Room door | Hotel room | Hotel room door | Classroom door | Locker | Lockers | Seat
 2 Exit sign | Gate | Airport gate | Gate number | Departures board | Flight board | Flight number
 2 Hopscotch | Hopscotch grid | Number mat | Number puzzle | Abacus
@@ -42,7 +48,11 @@ rules: Anything that has numbers printed, shown or written on it, by its everyda
 2 Medicine bottle | Medicine | Medicine cup | Syringe | Panadol packet | Pill packet
 2 Milk carton | Food packet | Packet | Cereal box | Tin | Can | Nutrition label | Use-by date | Best before date
 2 Bank statement | Bill | Bills | Invoice | Payslip | Cheque
-2 Combination lock | Padlock | Safe | Lock | Bike lock | PIN pad | ATM | Eftpos machine | Card machine
+2 Combination lock | Padlock | Lock | Bike lock
+2 Safe
+2 PIN pad
+2 ATM
+2 Eftpos machine | Card machine
 2 Petrol pump | Bowser | Fuel pump | Parking meter | Taxi meter | Ticket machine
 2 Race bib | Running bib | Bib | Racehorse | Race car | Racing car | Formula One car
 2 Graph | Graphs | Chart | Charts | Data table
@@ -50,7 +60,9 @@ rules: Anything that has numbers printed, shown or written on it, by its everyda
 2 Sports field | Football field | Rugby field | Yard lines | Golf hole | Golf course | Flag numbers
 2 Mailing label | Envelope | Postcode | Parcel | Stamp | Stamps
 2 Newspaper | Newspapers | Magazine | Magazines | Comic | Comics
-2 Dartboard | Dart board | Darts | Pinball machine | Arcade game
+2 Dartboard | Dart board | Darts
+2 Pinball machine
+2 Arcade game
 2 Phone book | Address book | Contacts | Business card | Business cards
 2 Volume knob | Dial | Dials | Radio | Radio dial | Stereo
 2 Shoe | Shoes | Shoe size | Clothes tag | Clothing label | Size tag
@@ -58,7 +70,10 @@ rules: Anything that has numbers printed, shown or written on it, by its everyda
 2 Baby bottle | Measuring bottle
 2 Train timetable | Timetable | Bus timetable | School timetable | Timetables
 3 Domino | Dominoes | Dominos
-3 Protractor | Set square | Compass | Trundle wheel
+3 Protractor
+3 Set square
+3 Compass
+3 Trundle wheel
 3 Fridge dial | Freezer dial
 3 Sundial | Sundials | Pocket watch | Grandfather clock | Cuckoo clock
 3 Measuring wheel | Tyre pressure gauge | Pressure gauge | Barometer

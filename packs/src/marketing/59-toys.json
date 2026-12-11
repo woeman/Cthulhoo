@@ -191,14 +191,14 @@
    "tier": 2
   },
   {
-   "answer": "Nerf gun",
+   "answer": "Toy gun",
    "aliases": [
+    "Nerf gun",
     "Nerf",
     "Water pistol",
     "Water gun",
     "Super Soaker",
-    "Cap gun",
-    "Toy gun"
+    "Cap gun"
    ],
    "tier": 2
   },
@@ -332,12 +332,26 @@
   },
   {
    "answer": "Polly Pocket",
+   "tier": 3
+  },
+  {
+   "answer": "Sylvanian Families",
    "aliases": [
-    "Sylvanian Families",
-    "Calico Critters",
-    "My Little Pony",
-    "Care Bears",
-    "Trolls",
+    "Calico Critters"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "My Little Pony",
+   "tier": 3
+  },
+  {
+   "answer": "Care Bears",
+   "tier": 3
+  },
+  {
+   "answer": "Trolls",
+   "aliases": [
     "Troll doll"
    ],
    "tier": 3
@@ -352,11 +366,22 @@
   },
   {
    "answer": "Transformers",
+   "tier": 3
+  },
+  {
+   "answer": "He-Man",
    "aliases": [
-    "He-Man",
-    "Masters of the Universe",
-    "Power Rangers",
-    "Teenage Mutant Ninja Turtles",
+    "Masters of the Universe"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Power Rangers",
+   "tier": 3
+  },
+  {
+   "answer": "Teenage Mutant Ninja Turtles",
+   "aliases": [
     "Ninja Turtles"
    ],
    "tier": 3
@@ -470,9 +495,12 @@
    "answer": "Russian doll",
    "aliases": [
     "Matryoshka",
-    "Nesting dolls",
-    "Stacking cups"
+    "Nesting dolls"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Stacking cups",
    "tier": 3
   },
   {
@@ -544,10 +572,16 @@
   },
   {
    "answer": "Pokemon cards",
+   "tier": 3
+  },
+  {
+   "answer": "Hatchimals",
+   "tier": 3
+  },
+  {
+   "answer": "Trading cards",
    "aliases": [
-    "Trading cards",
-    "Football cards",
-    "Hatchimals"
+    "Football cards"
    ],
    "tier": 3
   },

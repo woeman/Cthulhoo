@@ -41,7 +41,10 @@ rules: Any meal or food normally eaten with a knife and fork at the table, by it
 2 Ribs | Pork ribs | Spare ribs | Beef ribs | BBQ ribs | Barbecue ribs | Short ribs
 2 Liver | Liver and onions | Kidneys | Steak and kidney pie | Lamb's fry | Lambs fry | Offal
 2 Calamari | Squid | Octopus | Salt and pepper squid
-2 Ravioli bake | Pasta bake | Mac and cheese | Macaroni cheese | Macaroni and cheese | Cannelloni | Gnocchi
+2 Ravioli bake | Pasta bake
+2 Mac and cheese | Macaroni cheese | Macaroni and cheese
+2 Cannelloni
+2 Gnocchi
 2 Yorkshire pudding | Yorkshire puddings | Toad in the hole
 2 Tart | Tarts | Apple tart | Lemon tart | Tarte tatin | Fruit flan | Flan
 2 Apple pie | Cherry pie | Pumpkin pie | Pecan pie | Lemon meringue pie | Key lime pie
@@ -57,20 +60,39 @@ rules: Any meal or food normally eaten with a knife and fork at the table, by it
 3 Trout | Snapper | Flathead | Whiting | Flounder | Sole | John Dory | Cod | Tuna steak | Swordfish
 3 Lobster | Crayfish | Lobster thermidor | Crab | Mud crab | Crab legs | Bugs | Moreton Bay bugs | Balmain bugs | Prawns | Scampi | Garlic prawns
 3 Venison | Kangaroo | Kangaroo steak | Roo steak | Emu | Crocodile | Rabbit | Goat
-3 Quail | Spatchcock | Pheasant | Poussin | Goose | Roast goose
+3 Quail
+3 Spatchcock | Poussin
+3 Pheasant
+3 Goose | Roast goose
 3 Haggis | Black pudding | White pudding | Bubble and squeak | Corned beef hash | Hash
-3 Stuffed capsicum | Stuffed peppers | Stuffed zucchini | Cabbage rolls | Stuffed tomatoes | Dolmades
+3 Stuffed capsicum | Stuffed peppers
+3 Stuffed zucchini
+3 Cabbage rolls
+3 Stuffed tomatoes
+3 Dolmades
 3 Eggplant parmigiana | Eggplant parmi | Parmigiana di melanzane | Eggplant parma | Aubergine parmigiana
 3 Nut roast | Lentil loaf | Veggie burger | Tofu | Tofu steak | Cauliflower steak | Vegie bake | Vegetable bake | Ratatouille
-3 Polenta | Couscous | Quinoa | Quinoa salad | Grain bowl | Buddha bowl
+3 Polenta
+3 Couscous
+3 Quinoa | Quinoa salad | Grain bowl | Buddha bowl
 3 Croque monsieur | Croque madame | Welsh rarebit | Rarebit
-3 Eggs Florentine | Eggs royale | Shakshuka | Huevos rancheros | Smashed avo | Avocado toast
+3 Eggs Florentine
+3 Eggs royale
+3 Shakshuka
+3 Huevos rancheros
+3 Smashed avo | Avocado toast
 3 Crepe suzette | Crêpes Suzette | Galette | Galettes | Blini | Blinis
 3 Dutch baby | Dutch pancake | Poffertjes | Pikelet stack
 3 Trifle | Tiramisu | Tiramisù
 3 Pithivier | Vol-au-vent | Vol au vent | Cornish pasty | Pasty | Pastie
 3 Empanada | Empanadas
-3 Bratwurst | Kransky | Frankfurt | Chorizo | Weisswurst | Boerewors | Cumberland sausage
+3 Bratwurst
+3 Kransky
+3 Frankfurt
+3 Chorizo
+3 Weisswurst
+3 Boerewors
+3 Cumberland sausage
 3 Meat and three veg | Meat and 3 veg | Meat and veg
 3 Bacon | Bacon rashers | Hash browns | Hash brown | Mushrooms | Grilled tomato
 3 Frittata slice | Zucchini slice | Impossible pie

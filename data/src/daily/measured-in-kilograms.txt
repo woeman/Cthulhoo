@@ -14,7 +14,7 @@ rules: Anything whose weight or mass is normally given in kilograms (or kilos), 
 1 Sugar | Bag of sugar
 1 Rice | Bag of rice
 1 Parcel | Parcels | Package | Packages | Postage | Mail | Box
-2 Dumbbells | Dumbbell | Weights | Barbell | Kettlebell | Weight plates | Plates | Gym weights
+2 Weights | Dumbbells | Dumbbell | Barbell | Kettlebell | Weight plates | Plates | Gym weights
 2 Weightlifting | Bench press | Deadlift | Squat | Clean and jerk | Snatch | Personal best | PB
 2 Boxer's weight | Boxing weight class | Weigh-in | Weight class | Jockey weight
 2 Dog | Dogs | Pet | Pets | Cat | Cats
@@ -23,7 +23,10 @@ rules: Anything whose weight or mass is normally given in kilograms (or kilos), 
 2 Cheese | Block of cheese
 2 Coffee beans | Coffee | Tea leaves
 2 Dog food | Pet food | Bird seed | Chook food
-2 Potting mix | Fertiliser | Fertilizer | Soil | Compost | Mulch
+2 Potting mix | Soil
+2 Fertiliser | Fertilizer
+2 Compost
+2 Mulch
 2 Cement | Concrete | Bag of cement | Sand | Gravel
 2 Firewood | Wood | Charcoal | Coal
 2 Gas bottle | Gas cylinder | LPG | Barbecue gas

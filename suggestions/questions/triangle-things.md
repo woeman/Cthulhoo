@@ -19,7 +19,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toblerone — Toblerones | Tobblerone | Toberlone
 - Tent — Tents | Teepee | Tipi | Tepee | Pup tent
 - Roof — Roofs | Rooftop | Gable | House roof | Rooves
-- Doritos — Dorito | Corn chips | Tortilla chips | Nachos | Nacho
+- Corn chips — Doritos | Dorito | Tortilla chips | Nachos | Nacho
 - Shark fin — Shark fins | Fin | Dorsal fin
 - Coat hanger — Hanger | Clothes hanger
 - Musical triangle — Triangle instrument | Triangle

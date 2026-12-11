@@ -26,7 +26,7 @@ rules: Any toy or plaything, by its everyday name or a famous brand of toy. Boar
 2 Bike | Bicycle | Tricycle | Trike | Balance bike
 2 Soft toy | Plush toy | Plushie | Stuffed animal | Stuffed toy | Cuddly toy
 2 Play-Doh | Playdough | Play dough | Plasticine
-2 Nerf gun | Nerf | Water pistol | Water gun | Super Soaker | Cap gun | Toy gun
+2 Toy gun | Nerf gun | Nerf | Water pistol | Water gun | Super Soaker | Cap gun
 2 Marbles | Marble
 2 Jack-in-the-box | Jack in the box
 2 Dollhouse | Dolls' house | Doll's house | Dolls house
@@ -47,9 +47,16 @@ rules: Any toy or plaything, by its everyday name or a famous brand of toy. Boar
 3 Magic 8 Ball | Magic eight ball
 3 Mr. Potato Head | Mr Potato Head
 3 Cabbage Patch Kids | Cabbage Patch doll
-3 Polly Pocket | Sylvanian Families | Calico Critters | My Little Pony | Care Bears | Trolls | Troll doll
+3 Polly Pocket
+3 Sylvanian Families | Calico Critters
+3 My Little Pony
+3 Care Bears
+3 Trolls | Troll doll
 3 Bratz | American Girl | Baby Born
-3 Transformers | He-Man | Masters of the Universe | Power Rangers | Teenage Mutant Ninja Turtles | Ninja Turtles
+3 Transformers
+3 He-Man | Masters of the Universe
+3 Power Rangers
+3 Teenage Mutant Ninja Turtles | Ninja Turtles
 3 Hot Wheels track | Scalextric | Slot cars
 3 Meccano | K'Nex | Knex | Duplo | Mega Bloks | Lincoln Logs | Magnatiles | Magna-Tiles
 3 Tonka truck | Tonka | Toy truck | Dump truck
@@ -65,7 +72,8 @@ rules: Any toy or plaything, by its everyday name or a famous brand of toy. Boar
 3 Hoop and stick
 3 Jacks | Knucklebones
 3 Cup and ball | Kendama | Bilboquet
-3 Russian doll | Matryoshka | Nesting dolls | Stacking cups
+3 Russian doll | Matryoshka | Nesting dolls
+3 Stacking cups
 3 Shape sorter
 3 Toy kitchen | Play kitchen | Tea set
 3 Doctor's kit | Toy tool set
@@ -76,7 +84,9 @@ rules: Any toy or plaything, by its everyday name or a famous brand of toy. Boar
 3 Snow globe
 3 Model kit | Airfix
 3 Bluey toys | Bluey | LOL Surprise | Shopkins | Beanie Babies | Beanie Baby | Funko Pop | Squishmallow | Squishmallows | Labubu
-3 Pokemon cards | Trading cards | Football cards | Hatchimals
+3 Pokemon cards
+3 Hatchimals
+3 Trading cards | Football cards
 3 Gyroscope
 4 Zoetrope | Thaumatrope
 4 Diabolo | Devil sticks

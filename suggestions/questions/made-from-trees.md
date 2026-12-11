@@ -63,7 +63,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 ### Tier 3: known to fans (12)
 
 - Cellulose — Wood pulp | Pulp
-- Ethanol — Biofuel | Wood pellets
+- Biofuel — Ethanol | Wood pellets
 - Tannin — Tannins | Leather tanning
 - Coconut milk — Coconut water | Coconut oil | Copra
 - Palm oil — Palm sugar

@@ -413,10 +413,16 @@
   {
    "answer": "Frown",
    "aliases": [
-    "Frowning",
-    "Pout",
-    "Raise an eyebrow"
+    "Frowning"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Pout",
+   "tier": 2
+  },
+  {
+   "answer": "Raise an eyebrow",
    "tier": 2
   },
   {
@@ -450,10 +456,13 @@
    "answer": "Pee",
    "aliases": [
     "Wee",
-    "Poo",
     "Go to the toilet",
     "Use the toilet"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Poo",
    "tier": 2
   },
   {

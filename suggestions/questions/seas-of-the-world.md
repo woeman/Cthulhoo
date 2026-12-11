@@ -6,7 +6,7 @@ Rules: Any named sea on Earth, including inland seas and the seas around the edg
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (74 answers)
+## Accepted now (77 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -59,7 +59,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Greenland Sea — Greenland
 - Gulf of Mexico — Persian Gulf | Arabian Gulf | Bay of Bengal | Gulf of Carpentaria | Hudson Bay | Gulf of Thailand
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (33)
 
 - Solomon Sea — Solomon
 - Bismarck Sea — Bismarck
@@ -90,7 +90,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lakshadweep Sea — Laccadive Sea
 - Seto Inland Sea — Inland Sea | Seto Naikai
 - Davis Sea — Mawson Sea | D'Urville Sea | Dumont d'Urville Sea
-- Riiser-Larsen Sea — Lazarev Sea | Cosmonauts Sea | Cooperation Sea
+- Riiser-Larsen Sea
+- Lazarev Sea
+- Cosmonauts Sea
+- Cooperation Sea
 
 ### Tier 6: rare jackpots (1)
 

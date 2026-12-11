@@ -93,8 +93,13 @@
    "answer": "The Gremlins",
    "aliases": [
     "Gremlin",
-    "Stripe",
-    "Gizmo",
+    "Stripe"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Gizmo",
+   "aliases": [
     "Mogwai"
    ],
    "tier": 1

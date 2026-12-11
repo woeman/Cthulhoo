@@ -6,7 +6,7 @@ Rules: Anything commonly made mostly of steel or stainless steel, from cutlery a
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (81 answers)
+## Accepted now (91 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,11 +19,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sink — Kitchen sink | Stainless steel sink | Laundry tub
 - Ship — Ships | Boat | Cargo ship | Container ship | Ferry | Cruise ship | Navy ship | Warship
 - Train — Trains | Railway tracks | Train tracks | Rails | Railway line | Tram
-- Saucepan — Pot | Pots | Pans | Frying pan | Wok | Cookware
+- Cookware — Saucepan | Pot | Pots | Pans | Frying pan | Wok
 - Skyscraper — Skyscrapers | Building frame | Steel beams | Girders | I-beam | Beam
 - Scissors — Sizzors | Shears
 
-### Tier 2: common (26)
+### Tier 2: common (30)
 
 - Hammer — Spanner | Wrench | Screwdriver | Pliers | Tools | Saw | Chisel | Drill bit
 - Fridge — Refrigerator | Washing machine | Dishwasher | Oven | Stove | Barbecue | BBQ
@@ -42,24 +42,32 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Wire — Wires | Steel cable | Cable | Wire coat hanger
 - Springs — Spring | Mattress springs | Trampoline springs
 - Razor — Razor blade | Blade | Blades
-- Wheelbarrow — Shovel | Spade | Rake | Garden fork
+- Wheelbarrow
+- Shovel — Spade
+- Rake
+- Garden fork
 - Needle — Needles | Pins | Safety pin | Sewing needle
 - Trampoline frame — Swing set | Monkey bars | Playground
 - Anchor — Anchors | Chain | Chains
 - Watch — Wristwatch | Watch band | Watch strap
 - Tank — Army tank | Armour | Armor
 - Crane — Cranes | Forklift | Bulldozer | Excavator
-- Railings — Handrail | Balustrade | Stairs
+- Railings — Handrail | Balustrade
+- Stairs
 - Eiffel Tower — Eiffel Tour
 
-### Tier 3: known to fans (35)
+### Tier 3: known to fans (41)
 
 - Kettle — Toaster | Coffee machine | Espresso machine
-- Grater — Peeler | Whisk | Tongs | Ladle | Cheese grater
+- Grater — Cheese grater
+- Peeler
+- Whisk
+- Tongs
+- Ladle
 - Cake tin — Baking tray | Muffin tin | Roasting pan
 - Rubbish bin — Pedal bin | Trash can
 - Mailbox — Letterbox | Postbox
-- Barbell — Dumbbell | Dumbbells | Weights | Kettlebell
+- Weights — Barbell | Dumbbell | Dumbbells | Kettlebell
 - Golf club — Golf clubs
 - Ice skates — Skate blades | Skates
 - Guitar strings — Piano wire | Strings
@@ -85,7 +93,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tunnel boring machine — Drill | Power drill | Angle grinder
 - Steel drum — Steel pan | Oil drum | Drum
 - Railway sleepers — Steel sleepers | Points
-- Wrench set — Socket set | Allen key | Allen keys | Hex key
+- Wrench set
+- Socket set
+- Allen key — Allen keys | Hex key
 - Fish hook — Hooks | Hook
 - Tent pegs — Tent poles | Star pickets | Star picket
 - Car jack — Jack | Tyre lever

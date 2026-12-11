@@ -66,7 +66,9 @@ rules: Anything a person commonly does during a working day, in any kind of job.
 3 Translate | Translating
 3 Negotiate | Negotiating | Make deals | Deals | Close deals
 3 Interview people | Interviews | Hire people | Hire staff | Hiring | Recruit | Recruiting
-3 Invoices | Send invoices | Bills | Pay bills | Payroll | Do the payroll | Pay staff | Budget | Budgets
+3 Invoices | Send invoices | Bills | Pay bills
+3 Payroll | Do the payroll | Pay staff
+3 Budget | Budgets
 3 Check stock | Stocktake | Stock take | Order stock | Order supplies | Inventory | Count stock
 3 Pack orders | Pack | Packing | Pack boxes | Post parcels | Ship | Shipping | Wrap
 3 Unload trucks | Load trucks | Unload | Loading | Unloading | Use a forklift | Forklift | Drive a forklift
@@ -91,7 +93,10 @@ rules: Anything a person commonly does during a working day, in any kind of job.
 3 Network | Networking
 3 Update | Updates | Install updates | Back up files | Back up | Save files | Save
 3 Sign for parcels | Get the mail | Sort the mail | Sort mail | Mail | Post
-3 Write a CV | Apply for jobs | Ask for a pay rise | Pay rise | Promotion | Get promoted
+3 Write a CV
+3 Apply for jobs
+3 Pay rise | Ask for a pay rise
+3 Promotion | Get promoted
 3 Volunteer | Fundraise | Charity day
 3 Work overtime | Overtime | Stay late | Night shift | Shift work | Do shifts | Work shifts
 3 Wear a headset | Headset | Call centre | Take calls

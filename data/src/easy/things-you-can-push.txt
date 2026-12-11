@@ -21,7 +21,10 @@ rules: Anything you commonly push with your hands, feet or body, or that goes wi
 2 Drawer | Drawers | Draw | Draws
 2 Pedal | Pedals | Brake pedal | Accelerator | Gas pedal | Clutch
 2 Keys | Key | Keyboard | Piano keys | Piano | Keyboard keys
-2 Plunger | Syringe | Pump | Bike pump | Hand pump | Soap pump | Sauce pump
+2 Plunger
+2 Syringe
+2 Pump | Bike pump | Hand pump
+2 Soap pump | Sauce pump
 2 Toy car | Toy cars | Matchbox car | Toy truck | Push toy | Walker | Baby walker | Toy pram
 2 Sled | Sledge | Toboggan | Bobsled | Bobsleigh | Billycart | Go-kart
 2 Boat | Canoe | Kayak | Dinghy | Surfboard | Boogie board | Raft
@@ -53,7 +56,8 @@ rules: Anything you commonly push with your hands, feet or body, or that goes wi
 2 Glue | Clay | Playdough | Play-Doh | Dough
 3 Plough | Plow | Seed drill | Hand plough | Cultivator
 3 Curling stone | Curling stones | Sledge hockey sled
-3 Pallet jack | Hand truck | Dolly | Sack truck
+3 Pallet jack
+3 Hand truck | Dolly | Sack truck
 3 Pushpin map | Map pins | Pinboard | Corkboard
 3 Bogged car | Bogged ute
 3 Rugby scrum | Scrum | Maul | Ruck

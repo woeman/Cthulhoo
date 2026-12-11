@@ -28,7 +28,8 @@ rules: Anything parents pay for when a baby arrives, from nappies and bottles to
 2 Nappy rash cream | Bum cream | Sudocrem | Bepanthen | Zinc cream | Barrier cream | Baby lotion | Moisturiser | Baby oil | Baby powder | Talc
 2 Medicine | Panadol | Baby Panadol | Nurofen | Thermometer | Teething gel | Saline drops | Nasal aspirator | Snot sucker
 2 Doctor | Paediatrician | Pediatrician | GP | Maternal health nurse | Hospital | Hospital bills | Obstetrician | Midwife | Birth costs
-2 Childcare | Day care | Daycare | Child care | Nanny | Babysitter | Family day care | Creche | Crèche
+2 Childcare | Day care | Daycare | Child care | Family day care | Creche | Crèche
+2 Nanny | Babysitter
 2 Bouncer | Rocker | Baby bouncer | Swing | Baby swing | Rocking chair
 2 Playpen | Play yard | Portacot | Porta cot | Travel cot | Pack and play
 2 Safety gates | Baby gate | Stair gate | Socket covers | Cupboard locks | Safety locks | Corner guards | Baby proofing | Babyproofing
@@ -53,7 +54,10 @@ rules: Anything parents pay for when a baby arrives, from nappies and bottles to
 3 Life insurance | Health insurance | Savings account | Education fund | Baby bonds
 3 Time off work | Parental leave | Maternity leave | Paternity leave | Lost wages
 3 White noise machine | White noise | Sleep aid | Sleep consultant | Sleep school
-3 Nail clippers | Baby nail scissors | Nail file | Hairbrush | Comb | Grooming kit
+3 Grooming kit | Nail clippers | Baby nail scissors
+3 Nail file
+3 Hairbrush
+3 Comb
 3 Bumbo | Floor seat | Baby seat chair
 3 Bottle prep machine | Formula maker | Tommee Tippee Perfect Prep
 3 Cot mobile | Musical mobile | Night projector

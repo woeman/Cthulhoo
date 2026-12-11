@@ -6,7 +6,7 @@ Rules: Anything very small, as people usually picture it: tiny animals, objects,
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (103 answers)
+## Accepted now (146 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Flea — Fleas | Nit | Nits | Head lice | Louse | Lice | Mite | Mites | Dust mite | Dust mites
 - Baby — Babies | Newborn | Newborn baby | Tiny baby
 
-### Tier 2: common (49)
+### Tier 2: common (92)
 
 - Dust — Speck of dust | Speck | Specks | Crumb | Crumbs | Dust bunny
 - Pin — Pins | Pinhead | Needle | Needles | Safety pin | Drawing pin | Thumbtack
@@ -33,15 +33,29 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Snail — Snails | Baby snail | Slug | Worm | Worms | Earthworm | Inchworm | Caterpillar
 - Hummingbird — Hummingbirds | Bee hummingbird | Wren | Fairy wren | Finch | Sparrow | Pardalote | Thornbill | Silvereye | Robin
 - Hamster — Hamsters | Gerbil | Guinea pig | Rat | Shrew | Pygmy shrew | Mole | Bat | Little bat
-- Chick — Chicks | Duckling | Ducklings | Kitten | Kittens | Puppy | Puppies | Bunny | Baby rabbit | Joey | Joeys | Baby kangaroo | Baby animals
+- Baby animals — Chick | Chicks | Duckling | Ducklings | Kitten | Kittens | Puppy | Puppies | Bunny | Baby rabbit | Joey | Joeys | Baby kangaroo
 - Frog — Frogs | Tadpole | Tadpoles | Baby frog | Froglet | Tree frog
 - Goldfish — Guppy | Guppies | Tiny fish | Minnow | Minnows | Neon tetra | Tetra | Seahorse | Seahorses | Pygmy seahorse | Shrimp | Krill | Plankton | Sea monkey | Sea monkeys | Brine shrimp
 - Gecko — Geckos | Baby lizard | Skink | Skinks | Chameleon
 - Bee — Bees | Honey bee | Native bee | Wasp | Fly | Flies | Butterfly | Moth
-- Lego — Lego piece | Lego brick | Tiny Lego | Lego minifigure | Minifigure | Minifig | Polly Pocket | Shopkins | Toy soldier | Toy soldiers | Marble | Marbles | Dollhouse | Doll's house | Dollhouse furniture | Matchbox car
+- Lego — Lego piece | Lego brick | Tiny Lego | Lego minifigure | Minifigure | Minifig
+- Polly Pocket
+- Shopkins
+- Toy soldier — Toy soldiers
+- Marble — Marbles
+- Dollhouse — Doll's house | Dollhouse furniture
+- Matchbox car
 - Sprinkles — Hundreds and thousands | Fairy bread sprinkles | Salt | Salt crystal | Sugar | Grain of sugar | Grain of rice | Rice | Pepper
 - Pea — Peas | Lentil | Lentils | Blueberry | Blueberries | Grape | Grapes | Raisin | Raisins | Currant | Currants | Cherry tomato | Baby carrot | Corn kernel | Popcorn kernel | Tic Tac | Tic Tacs | Mini M&Ms | Smarties | Nerds | Jelly beans | Mini eggs
-- Freckle — Freckles | Pimple | Splinter | Eyelash | Eyelashes | Hair | Toenail | Baby tooth | Baby teeth | Pinky finger | Little finger | Pinkie | Little toe | Baby toe
+- Freckle — Freckles
+- Pimple
+- Splinter
+- Eyelash — Eyelashes
+- Hair
+- Toenail
+- Baby tooth — Baby teeth
+- Little finger — Pinky finger | Pinkie
+- Little toe — Baby toe
 - Cell — Cells | Blood cell | Red blood cell | White blood cell | Skin cell | Egg cell
 - Snowflake — Snowflakes | Raindrop | Raindrops | Dew drop | Droplet | Bubble | Bubbles | Spark | Sparks
 - Far away star — Distant star | Star in the sky
@@ -69,9 +83,38 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Leprechaun
 - Gnome — Garden gnome
 - Tooth Fairy
-- Bonsai — Bonsai tree | Moss | Clover | Daisy | Tiny flower | Forget-me-not | Bud | Buds | Sprout | Sprouts | Seedling | Seedlings | Leaf | Acorn | Pollen
-- Chihuahua — Chihuahuas | Pomeranian | Teacup dog | Teacup pig | Miniature horse | Mini horse | Pygmy goat | Pygmy hippo | Dwarf rabbit | Mini pony | Shetland pony | Yorkie | Toy poodle | Pug
-- Marmoset — Pygmy marmoset | Tarsier | Mouse lemur | Sugar glider | Pygmy possum | Feathertail glider | Honey possum | Dunnart | Planigale | Bilby
+- Bonsai — Bonsai tree
+- Moss
+- Clover
+- Daisy
+- Forget-me-not
+- Tiny flower
+- Bud — Buds
+- Seedling — Seedlings | Sprout | Sprouts
+- Leaf
+- Acorn
+- Pollen
+- Chihuahua — Chihuahuas
+- Pomeranian
+- Teacup dog
+- Teacup pig
+- Miniature horse — Mini horse | Mini pony | Shetland pony
+- Pygmy goat
+- Pygmy hippo
+- Dwarf rabbit
+- Yorkie
+- Toy poodle
+- Pug
+- Marmoset — Pygmy marmoset
+- Tarsier
+- Mouse lemur
+- Sugar glider
+- Pygmy possum
+- Feathertail glider
+- Honey possum
+- Dunnart
+- Planigale
+- Bilby
 - Teaspoon — Thimble | Doll's teacup | Tiny cup | Shot glass | Egg cup
 - Mini — Miniature | Miniatures | Model | Model train | Model car | Model plane | Model ship | Ship in a bottle
 

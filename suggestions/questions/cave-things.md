@@ -6,7 +6,7 @@ Rules: Any animal, rock formation, natural feature or thing people bring, leave 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (113 answers)
+## Accepted now (116 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -76,7 +76,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Waitomo Caves — Waitomo | Waitomo glowworm caves
 - Mammoth Cave — Mammoth Caves
 
-### Tier 3: known to fans (52)
+### Tier 3: known to fans (55)
 
 - Flowstone — Cave curtain | Curtains | Shawls
 - Column — Columns | Pillar | Pillars
@@ -94,7 +94,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shaft — Pit | Abyss | Drop
 - Natural bridge — Rock arch | Arch
 - Cave diver — Cave diving | Scuba diver | Scuba
-- Wetsuit — Dry suit | Overalls | Gumboots | Knee pads
+- Wetsuit — Dry suit
+- Overalls
+- Gumboots
+- Knee pads
 - Camera — Photos | Photographer
 - Scientist — Archaeologist | Geologist | Biologist
 - Mummies — Mummy | Burial | Tomb | Tombs

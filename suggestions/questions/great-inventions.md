@@ -84,7 +84,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stirrup — Stirrups
 - Crossbow
 - Cannon
-- Musket — Gun | Firearm | Rifle
+- Gun — Musket | Firearm | Rifle
 - Spinning wheel
 - Spinning jenny
 - Power loom — Loom | Jacquard loom

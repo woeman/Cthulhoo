@@ -10,7 +10,9 @@ rules: Any device, vehicle, app, service or activity that relies on GPS or other
 1 Plane | Planes | Aeroplane | Airplane | Aircraft | Jet
 1 Ship | Ships | Boat | Boats | Yacht | Cruise ship
 1 Drone | Drones | Quadcopter
-1 Uber | Rideshare | Taxi | Taxis | Didi | Ola
+1 Uber
+1 Rideshare | Didi | Ola
+1 Taxi | Taxis
 1 Smartwatch | Smart watch | Apple Watch | Fitbit | Fitness tracker | Garmin watch
 1 Pokemon Go | Pokemon GO | Pokémon Go
 1 Food delivery | Uber Eats | Menulog | DoorDash | Delivery driver | Pizza tracker

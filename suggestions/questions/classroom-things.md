@@ -6,7 +6,7 @@ Rules: Any object, furniture or person you would normally find in a school class
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (103 answers)
+## Accepted now (110 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,7 +26,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ruler — Rulers | Rular
 - Eraser — Rubber | Erasers | Rubbers | Errasor
 
-### Tier 2: common (47)
+### Tier 2: common (54)
 
 - Scissors — Sissors | Scisors
 - Glue — Glue stick | Clag | PVA | Glue sticks
@@ -46,7 +46,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Light — Lights | Fan | Ceiling fan | Air conditioner | Aircon | Heater
 - Noticeboard — Pinboard | Corkboard | Bulletin board
 - Pins — Drawing pins | Thumbtacks | Blu-Tack | Blue tack | Sticky tape | Tape
-- Stapler — Staples | Hole punch | Paper clips
+- Stapler — Staples | Paperclips
+- Hole punch
 - Tissues — Tissue box | Kleenex | Hand sanitiser | Hand sanitizer
 - Lunchbox — Water bottle | Drink bottle | Lunch
 - Hat — Hats | School hat | Hat rack | Hooks | Bag hooks
@@ -58,7 +59,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tub — Tubs | Trays | Pigeonholes | Lockers | Locker | Cubbies | Cubby holes
 - Paint — Paints | Paintbrush | Easel | Art supplies
 - Playdough — Play-Doh | Plasticine | Clay
-- Lego — Blocks | Counters | MAB blocks | Unifix cubes | Dice
+- Lego — Blocks
+- Counters
+- MAB blocks
+- Unifix cubes
+- Dice
 - Rug — Mat | Carpet | Floor mat | Bean bag | Bean bags
 - Speaker — Speakers | PA speaker | Bell | School bell | Intercom
 - Headphones — Headphone | Earphones
@@ -70,7 +75,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Student work — Artwork | Drawings | Projects | Display
 - Behaviour chart — Reward chart | Class rules | Rules poster
 - Glue gun — Hot glue gun
-- Laminator — Laminating machine | Printer | Photocopier
+- Laminator — Laminating machine
+- Printer
+- Photocopier
 - Recorder — Recorders | Musical instruments | Keyboard | Guitar | Xylophone
 - Ball — Balls | Sport equipment | Skipping rope
 - Mobile phone — Phone | Phones

@@ -29,7 +29,10 @@ rules: Any noise or sound commonly heard in a city, named by its source or by th
 2 Bells | Church bells | Clock tower | Chimes | Bell ringing | Ringing bells
 2 Wind | Wind whistling | Gusts | Wind tunnel
 2 Rain | Rain on the footpath | Thunder | Storm | Rain on roofs
-2 Leaf blower | Leaf blowers | Lawn mower | Lawnmower | Hedge trimmer | Whipper snipper | Mowing
+2 Leaf blower | Leaf blowers | Lawnmower
+2 Lawn mower | Mowing
+2 Hedge trimmer
+2 Whipper snipper
 2 Air conditioners | Air conditioning | Air con | Aircon | Humming | Hum | Fans | Vents | Exhaust fans
 2 Coffee machines | Coffee machine | Espresso machine | Milk frother | Cafe noise | Cafes | Clinking cups | Cutlery | Dishes
 2 Street sweeper | Street sweepers | Road sweeper | Sweeping
@@ -41,7 +44,8 @@ rules: Any noise or sound commonly heard in a city, named by its source or by th
 2 Fireworks | Firework | Crackers
 2 Protest | Protesters | Chanting | Marching | Parade | Marching band | Drums | Drumming
 2 Sports crowd | Stadium | Cheering | Cheers | Applause | Clapping | Crowd roar
-2 Hammering | Hammer | Banging | Nail gun | Power tools | Saws | Saw | Angle grinder | Grinder
+2 Hammering | Hammer | Banging
+2 Power tools | Nail gun | Saws | Saw | Angle grinder | Grinder
 2 Crane | Cranes | Beeping crane | Machinery | Excavator | Bulldozer | Diggers
 2 Taxis | Taxi | Taxi horn | Rideshare
 2 Ferry horn | Ferry | Ferries | Ship horn | Boat horn | Foghorn | Fog horn | Ships
@@ -49,7 +53,12 @@ rules: Any noise or sound commonly heard in a city, named by its source or by th
 2 EFTPOS beeps | Checkout beeps | Scanners | Barcode scanners | Cash register | Till | Tills
 2 Ice cream van | Mr Whippy | Ice cream truck
 2 Water | Fountain | Fountains | Running water | Drains | Gurgling drains
-2 Coughing | Sneezing | Sniffing | Whistling | Humming a tune | Singing
+2 Coughing
+2 Sneezing
+2 Sniffing
+2 Whistling
+2 Humming a tune
+2 Singing
 2 Restaurant noise | Clatter | Clattering | Plates
 3 Garage door | Roller door | Roller doors | Shutters | Shop shutters
 3 Lift ding | Elevator ding | Lift bell | Lifts

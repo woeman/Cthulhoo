@@ -6,7 +6,7 @@ Rules: Any well-known building, museum, gallery, lake, hill, park or attraction 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (99 answers)
+## Accepted now (101 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - National Gallery of Australia — National Gallery | NGA | Blue Poles
 - National Museum of Australia — National Museum | NMA
 
-### Tier 2: common (35)
+### Tier 2: common (37)
 
 - National Library of Australia — National Library | NLA
 - National Portrait Gallery — Portrait Gallery
@@ -47,7 +47,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mount Stromlo — Mt Stromlo | Mount Stromlo Observatory
 - National Film and Sound Archive — NFSA | Film and Sound Archive
 - Canberra Centre — City Walk | Civic
-- Glebe Park — Garema Place | Petrie Plaza | Civic carousel | Merry-go-round
+- Glebe Park
+- Garema Place
+- Petrie Plaza — Civic carousel | Merry-go-round
 - Australian National University — ANU
 - Canberra Stadium — GIO Stadium | Bruce Stadium
 - Manuka Oval — Manuka | Kingston foreshore | Kingston

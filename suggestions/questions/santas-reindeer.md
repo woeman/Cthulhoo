@@ -6,7 +6,7 @@ Rules: Any reindeer from the 1823 poem, the famous song, or a later Christmas bo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (32 answers)
+## Accepted now (41 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -32,7 +32,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Olive — Olive the Other Reindeer
 
-### Tier 5: expert (21)
+### Tier 5: expert (30)
 
 - Clarice
 - Fireball
@@ -47,7 +47,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sven
 - Bruce
 - Scratcher
-- Flossie — Flossie and Glossie | Glossie | Racer | Pacer | Reckless | Speckless | Fearless | Peerless | Ready | Steady
+- Flossie — Flossie and Glossie
+- Glossie
+- Racer
+- Pacer
+- Reckless
+- Speckless
+- Fearless
+- Peerless
+- Ready
+- Steady
 - Niko
 - Blizzard
 - Rainbow — Raymond

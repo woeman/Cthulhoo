@@ -6,7 +6,7 @@ Rules: Any word or phrase from the world of real estate: buying, selling, rentin
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (112 answers)
+## Accepted now (116 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -75,9 +75,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Property — Properties | Real property
 - Under the hammer — Sold under the hammer | Hammer | Fall of the hammer
 
-### Tier 3: known to fans (34)
+### Tier 3: known to fans (38)
 
-- Townhouse — Villa | Duplex | Terrace | Terrace house | Semi-detached | Semi
+- Townhouse
+- Villa
+- Duplex
+- Terrace — Terrace house
+- Semi-detached — Semi
 - Mansion — Luxury home | Prestige home | Prestige property
 - Views — Water views | Harbour views | Ocean views | City views | Sea views
 - Sea change — Tree change

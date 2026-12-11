@@ -218,10 +218,20 @@
    "answer": "Limousine",
    "aliases": [
     "Limo",
-    "Stretch limo",
-    "Bus",
-    "Bendy bus",
-    "Road train",
+    "Stretch limo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Bus",
+   "aliases": [
+    "Bendy bus"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Road train",
+   "aliases": [
     "Semi-trailer",
     "Truck"
    ],
@@ -451,10 +461,20 @@
   {
    "answer": "Centipede",
    "aliases": [
-    "Centipedes",
-    "Millipede",
-    "Millipedes",
-    "Caterpillar",
+    "Centipedes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Millipede",
+   "aliases": [
+    "Millipedes"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Caterpillar",
+   "aliases": [
     "Caterpillars"
    ],
    "tier": 2
@@ -689,11 +709,19 @@
   {
    "answer": "Oarfish",
    "aliases": [
-    "Giant oarfish",
-    "Ribbon worm",
-    "Bootlace worm",
-    "Lion's mane jellyfish"
+    "Giant oarfish"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Ribbon worm",
+   "aliases": [
+    "Bootlace worm"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Lion's mane jellyfish",
    "tier": 3
   },
   {
@@ -709,10 +737,16 @@
    "answer": "Nullarbor",
    "aliases": [
     "Eyre Highway",
-    "Nullarbor Plain",
-    "Stuart Highway",
-    "Route 66"
+    "Nullarbor Plain"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Stuart Highway",
+   "tier": 3
+  },
+  {
+   "answer": "Route 66",
    "tier": 3
   },
   {
@@ -799,12 +833,22 @@
   },
   {
    "answer": "Saltwater crocodile",
-   "aliases": [
-    "Reticulated python",
-    "Titanoboa",
-    "King cobra",
-    "Green anaconda"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Reticulated python",
+   "tier": 3
+  },
+  {
+   "answer": "Titanoboa",
+   "tier": 3
+  },
+  {
+   "answer": "King cobra",
+   "tier": 3
+  },
+  {
+   "answer": "Green anaconda",
    "tier": 3
   },
   {

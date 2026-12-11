@@ -39,7 +39,8 @@ pool: dog-breeds, cat-breeds
 4 Snail | Giant African land snail | Garden snail | Snails | Mystery snail
 4 Ant | Ants | Ant farm
 4 Alpaca | Llama
-4 Yabby | Yabbies | Crayfish | Marron
+4 Crayfish | Yabby | Yabbies
+4 Marron
 4 Cow | Calf | Pet cow | Miniature cow
 4 Rock | Pet rock :: Sold in 1975 in a cardboard box with air holes and a training manual. Its inventor became a millionaire in six months.
 5 Sugar glider | Sugar gliders | Glider
@@ -51,7 +52,11 @@ pool: dog-breeds, cat-breeds
 5 Skunk
 5 Raccoon
 5 Fox | Fennec fox | Fennec
-5 Wallaby | Kangaroo | Joey | Possum | Quoll | Dingo
+5 Wallaby
+5 Kangaroo | Joey
+5 Possum
+5 Quoll
+5 Dingo
 5 Owl | Hawk | Falcon | Eagle
 5 Peacock | Peafowl | Quail | Turkey | Emu
 5+ Silkworm | Silkworms | Caterpillar | Butterfly | Bee | Bees | Cricket | Worm | Worms | Mealworm

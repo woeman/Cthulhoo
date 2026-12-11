@@ -111,8 +111,13 @@
     "Guilders",
     "Netherlands guilder",
     "Gilder",
-    "Guilder Dutch",
-    "Two-bob bit",
+    "Guilder Dutch"
+   ],
+   "tier": 1
+  },
+  {
+   "answer": "Two-bob bit",
+   "aliases": [
     "Two bob"
    ],
    "tier": 1

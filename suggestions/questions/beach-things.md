@@ -6,7 +6,7 @@ Rules: Anything you would pack for the beach, or see on the sand or in the shall
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (58 answers)
+## Accepted now (60 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sand — Sandcastle | Sandcastles
 - Shells — Shell | Seashell | Seashells
 
-### Tier 2: common (39)
+### Tier 2: common (41)
 
 - Surfboard — Board | Boogie board | Bodyboard | Paddleboard | SUP | Skimboard
 - Esky — Cooler | Cool box | Chilly bin | Cooler box | Ice box
@@ -53,7 +53,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fishing rod — Rod | Fishing line | Bait | Esky full of fish
 - Pier — Jetty | Wharf | Boardwalk
 - Lighthouse
-- Sandfly — Sand flies | March flies | Flies | Mozzies | Mosquitoes
+- Sandfly — Sand flies | Flies
+- March flies
+- Mozzies — Mosquitoes
 - Starfish — Sea star | Sea urchin | Urchin
 - Dolphin — Dolphins | Whale | Whales | Seal | Seals | Penguin | Penguins
 - Shark — Sharks | Shark net | Shark alarm

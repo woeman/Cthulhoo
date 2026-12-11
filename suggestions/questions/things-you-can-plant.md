@@ -6,7 +6,7 @@ Rules: Any plant, seed, bulb, tree, herb, flower, fruit or vegetable people comm
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (151 answers)
+## Accepted now (157 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Strawberries — Strawberry | Strawberrys | Strawbery
 - Grass — Lawn | Turf | Grass seed
 
-### Tier 2: common (89)
+### Tier 2: common (92)
 
 - Bulbs — Bulb | Tulips | Tulip | Daffodils | Daffodil | Hyacinth | Bluebells | Jonquils
 - Basil
@@ -70,7 +70,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peach tree — Peach | Nectarine | Plum | Apricot | Cherry tree
 - Olive tree — Olive | Olives
 - Pumpkin — Pumpkins
-- Zucchini — Courgette | Squash
+- Zucchini — Courgette
+- Squash
 - Cucumber — Cucumbers | Cucumba
 - Beans — Bean | Green beans | Runner beans | Broad beans
 - Peas — Pea | Snow peas | Sugar snap peas
@@ -84,7 +85,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Beetroot — Beets | Radish | Radishes | Turnip
 - Sweet potato — Kumara | Sweet potatoes
 - Watermelon — Melon | Rockmelon | Cantaloupe
-- Blueberries — Blueberry | Raspberries | Raspberry | Blackberries
+- Blueberries — Blueberry
+- Raspberries — Raspberry
+- Blackberries
 - Passionfruit
 - Rhubarb
 - Celery
@@ -117,7 +120,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Magnolia
 - Frangipani
 
-### Tier 3: known to fans (49)
+### Tier 3: known to fans (52)
 
 - Agapanthus
 - Clivia
@@ -149,7 +152,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Feijoa
 - Finger lime
 - Macadamia
-- Pecan — Walnut | Almond | Hazelnut
+- Pecan
+- Walnut
+- Almond
+- Hazelnut
 - Artichoke
 - Kohlrabi
 - Parsnip

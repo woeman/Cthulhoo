@@ -435,10 +435,18 @@
   },
   {
    "answer": "Lux",
+   "tier": 2
+  },
+  {
+   "answer": "Lumen",
    "aliases": [
-    "Lumen",
-    "Lumens",
-    "Candela",
+    "Lumens"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Candela",
+   "aliases": [
     "Candle power"
    ],
    "tier": 2

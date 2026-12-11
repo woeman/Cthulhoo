@@ -6,7 +6,7 @@ Rules: Anything you might see, find, do or hear in, on or beside a river or cree
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (89 answers)
+## Accepted now (92 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -85,7 +85,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mist — Fog
 - Ice — Frozen river
 
-### Tier 3: known to fans (19)
+### Tier 3: known to fans (22)
 
 - Bunyip — Bunyips
 - Lyrebird
@@ -95,7 +95,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mayfly — Mayflies | Caddisfly
 - Salamander — Newt | Axolotl
 - Piranha — Piranhas
-- Sturgeon — Pike | Catfish | Barramundi | Barra
+- Sturgeon
+- Pike
+- Catfish
+- Barramundi — Barra
 - Eel trap — Fish trap | Fish weir
 - Stepping stones — Stepping stone
 - Ford — Causeway | Crossing

@@ -23,7 +23,13 @@ rules: Any machine or vehicle that runs on an engine or electric motor, by its e
 2 Ambulance | Ambulence | Ambo
 2 Police car | Cop car | Paddy wagon | Police van
 2 Tank | Army tank | Tanks
-2 Digger | Excavator | Bulldozer | Dozer | Backhoe | Bobcat | Crane | Forklift | Fork lift | Dump truck | Steamroller | Road roller
+2 Digger | Excavator | Backhoe | Fork lift
+2 Bulldozer | Dozer
+2 Bobcat
+2 Crane
+2 Forklift
+2 Dump truck
+2 Steamroller | Road roller
 2 Garbage truck | Rubbish truck | Bin truck | Dustcart
 2 Van | Minivan | Camper van | Campervan | Caravan | Motorhome | RV | Kombi
 2 Taxi | Cab | Uber
@@ -44,18 +50,25 @@ rules: Any machine or vehicle that runs on an engine or electric motor, by its e
 2 Dishwasher | Dish washer
 2 Fridge | Refrigerator | Freezer | Frig
 2 Vacuum cleaner | Vacuum | Vacuum cleanor | Hoover | Vacume
-2 Blender | Food processor | Mixer | Stand mixer | Thermomix | Beater
+2 Blender
+2 Food processor
+2 Mixer | Stand mixer | Beater
+2 Thermomix
 2 Fan | Ceiling fan | Pedestal fan | Desk fan | Air conditioner | Aircon | Air con
 2 Hair dryer | Hairdryer | Blow dryer | Hair drier
 2 Electric toothbrush | Electric tooth brush
-2 Shaver | Electric razor | Electric shaver | Clippers | Hair clippers
+2 Shaver | Electric razor | Electric shaver
+2 Clippers | Hair clippers
 2 Drill | Power drill | Electric drill | Cordless drill
 2 Power saw | Circular saw | Jigsaw | Angle grinder | Sander | Electric saw
 2 Pressure washer | Gurney | High pressure cleaner
 2 Pool pump | Pool cleaner | Water pump | Pump
 2 Garage door | Roller door | Electric gate
 2 Lift | Elevator | Escalator | Travelator
-2 Ferris wheel | Roller coaster | Rollercoaster | Merry-go-round | Carousel | Dodgem | Bumper cars
+2 Ferris wheel | Rollercoaster
+2 Roller coaster
+2 Merry-go-round | Carousel
+2 Dodgem | Bumper cars
 2 Golf cart | Golf buggy
 2 Wheelchair | Electric wheelchair | Mobility scooter | Gopher
 2 Tuk-tuk | Tuk tuk | Auto rickshaw
@@ -80,7 +93,9 @@ rules: Any machine or vehicle that runs on an engine or electric motor, by its e
 3 Cherry picker | Scissor lift | Boom lift
 3 Grader | Road grader | Paver
 3 Mining truck | Haul truck | Dragline
-3 Monorail | Maglev | Bullet train | Shinkansen
+3 Monorail
+3 Maglev
+3 Bullet train | Shinkansen
 3 Cable car | Gondola | Chairlift | Ski lift | Funicular
 3 Paddle steamer | Steamboat | Steam ship | Paddleboat
 3 Icebreaker | Ice breaker

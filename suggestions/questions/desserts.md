@@ -6,7 +6,7 @@ Rules: Any pudding, sweet dish or dessert served after a meal, by its everyday n
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (380 answers)
+## Accepted now (388 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pudding — Puddings | Pud
 - Trifle — Trifles
 
-### Tier 2: common (31)
+### Tier 2: common (37)
 
 - Tiramisu — Tiramisu cake
 - Sticky date pudding — Sticky toffee pudding | Sticky date | Sticky toffee | STP | Sticky toffee cake | Toffee cake
@@ -35,12 +35,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fruit salad — Fruit | Fruitcake | Rich fruit cake | Light fruit cake | Rich cake | Boiled fruit cake
 - Sorbet — Sherbet | Granita
 - Doughnut — Donut | Doughnuts | Donuts
-- Cupcake — Cupcakes | Fairy cake | Muffin | Bun | Iced fairy cake | Patty cake | Blueberry muffin | Chocolate muffin | Double chocolate muffin | Chocolate chip muffin | American muffin | Banana muffin | Choc chip muffin
+- Cupcake — Cupcakes | Fairy cake | Bun | Iced fairy cake | Patty cake
+- Muffin — Blueberry muffin | Chocolate muffin | Double chocolate muffin | Chocolate chip muffin | American muffin | Banana muffin | Choc chip muffin
 - Banoffee pie — Banoffee | Banoffi pie
 - Lemon tart — Tart | Treacle tart | Custard tart | Egg tart | Portuguese tart | Pastel de nata
 - Key lime pie — Lemon meringue pie | Pumpkin pie | Pecan pie | Cherry pie | Blueberry pie | Mud pie | Mississippi mud pie
 - Bread and butter pudding — Bread pudding | Rice pudding | Sago | Tapioca | Semolina
-- Profiteroles — Profiterole | Cream puff | Cream puffs | Eclair | Eclairs | Croquembouche | Pièce montée | Croquembouche cake | Pièce montée cake | Croquembush
+- Profiteroles — Profiterole | Cream puff | Cream puffs | Éclair
+- Eclairs
+- Croquembouche — Pièce montée | Croquembouche cake | Pièce montée cake | Croquembush
 - Baklava
 - Churros — Churro
 - Panna cotta
@@ -48,14 +51,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Peach Melba — Pears Belle Hélène | Poached pears
 - Eton mess
 - Arctic roll — Swiss roll | Roulade | Jam roll | Chocolate roll | Roll cake | Jelly roll | Brazo de gitano | Roulade cake | Brazo de gitano cake | Sponge roll | Gypsy's arm
-- Self-saucing pudding — Chocolate pudding | Lava cake | Chocolate fondant | Molten chocolate cake | Fondant | Molten lava cake | Chocolate lava cake | Moelleux au chocolat | Fondant au chocolat | Chocolate fondant cake | Fondant cake | Moelleux au chocolat cake | Fondant au chocolat cake | Chocolate self-saucing pudding
-- Spotted dick — Jam roly-poly | Roly poly | Christmas pudding | Plum pudding | Figgy pudding
+- Self-saucing pudding — Chocolate pudding | Chocolate self-saucing pudding
+- Lava cake — Chocolate fondant | Molten chocolate cake | Fondant | Molten lava cake | Chocolate lava cake | Moelleux au chocolat | Fondant au chocolat | Chocolate fondant cake | Fondant cake | Moelleux au chocolat cake | Fondant au chocolat cake
+- Spotted dick
+- Jam roly-poly — Roly poly
+- Christmas pudding — Plum pudding | Figgy pudding
 - Bombe Alaska — Baked Alaska
 - Cannoli
 - Affogato
 - Milkshake — Thickshake
 
-### Tier 3: known to fans (20)
+### Tier 3: known to fans (22)
 
 - Mochi — Daifuku
 - Gulab jamun — Kulfi | Kheer | Rasgulla | Jalebi
@@ -67,7 +73,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Semifreddo
 - Cobbler — Peach cobbler
 - Knickerbocker glory
-- Syllabub — Posset | Fool | Gooseberry fool
+- Syllabub
+- Posset
+- Fool — Gooseberry fool
 - Summer pudding
 - Ice cream cake — Viennetta
 - Halo-halo

@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sea urchin — Sea urchins | Urchin | Kina
 - Sand dollar — Sand dollars
 - Yabby — Yabbies | Marron | Redclaw | Freshwater crayfish | Crawfish | Crawdad
-- Moreton Bay bug — Balmain bug | Slipper lobster | Bugs
+- Slipper lobster — Moreton Bay bug | Balmain bug | Bugs
 - Horseshoe crab — Horseshoe crabs
 - Terrapin — Terrapins | Slider
 - Box turtle
@@ -52,7 +52,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hawksbill turtle — Hawksbill
 - Flatback turtle — Olive ridley | Kemp's ridley
 - Long-necked turtle — Snake-necked turtle | Eastern long-necked turtle
-- Galápagos tortoise — Giant tortoise | Aldabra giant tortoise | Aldabra tortoise
+- Giant tortoise — Galápagos tortoise | Aldabra giant tortoise | Aldabra tortoise
 - Pig-nosed turtle — Fly River turtle
 - Mary River turtle
 - Coconut crab — Robber crab

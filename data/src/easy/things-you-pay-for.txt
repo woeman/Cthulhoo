@@ -16,7 +16,9 @@ rules: Any everyday cost, bill, purchase or fee that adults commonly pay, weekly
 1 Insurance | Car insurance | Home insurance | Health insurance | Contents insurance | Life insurance | Pet insurance | Travel insurance
 2 Gas bill | Gas | Heating
 2 School fees | Fees | Uni fees | University fees | HECS | Tuition | School uniform | Uniforms | Excursions | School camp
-2 Childcare | Day care | Daycare | Babysitter | Babysitting | Nanny
+2 Childcare | Day care | Daycare
+2 Babysitter | Babysitting
+2 Nanny
 2 Car | Car payments | Car loan | Car repayments
 2 Car registration | Rego | Registration | Car rego
 2 Car service | Mechanic | Car repairs | Tyres | Servicing
@@ -43,7 +45,10 @@ rules: Any everyday cost, bill, purchase or fee that adults commonly pay, weekly
 2 Bank fees | Account fees | ATM fees
 2 Licence | Driver's licence | Drivers licence | Licence renewal | Passport | Passport renewal
 2 Fines | Speeding fine | Speeding ticket | Library fines | Late fees
-2 Movies | Cinema | Movie tickets | Concerts | Concert tickets | Theatre tickets | Footy tickets | Tickets | Entertainment
+2 Movies | Cinema | Movie tickets | Tickets | Entertainment
+2 Concerts | Concert tickets
+2 Theatre tickets
+2 Footy tickets
 2 Computer | Laptop | Phone repairs | New phone | Tablet | Printer ink
 2 Gardener | Lawn mowing | Gardening | Cleaner | House cleaning | Window cleaning | Pest control
 2 Postage | Stamps | Post | Shipping | Delivery fees

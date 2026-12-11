@@ -6,7 +6,7 @@ Rules: Any food people roast in an oven or over a fire, from meats and vegetable
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (73 answers)
+## Accepted now (76 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -52,10 +52,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chickpeas — Chickpea | Roasted chickpeas
 - Mushrooms — Mushroom
 
-### Tier 3: known to fans (35)
+### Tier 3: known to fans (38)
 
 - Goose — Roast goose
-- Quail — Pheasant | Partridge | Pigeon | Squab
+- Quail
+- Pheasant
+- Partridge
+- Pigeon — Squab
 - Rabbit — Hare
 - Veal — Veal shoulder | Osso buco
 - Pork knuckle — Pork hock | Schweinshaxe

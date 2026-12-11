@@ -22,7 +22,10 @@ rules: Any plant, animal, fungus, landform or thing people bring or build in a f
 2 Possum | Possums | Opossum | Ringtail possum | Brushtail possum | Sugar glider
 2 Wombat | Wombats | Wombatt
 2 Kangaroo | Wallaby | Wallabies | Pademelon | Tree kangaroo
-2 Lyrebird | Lyre bird | Kookaburra | Kookaburras | Cockatoo | Cockatoos | Rosella | Parrot | Parrots
+2 Lyrebird | Lyre bird
+2 Kookaburra | Kookaburras
+2 Cockatoo | Cockatoos
+2 Rosella | Parrot | Parrots
 2 Woodpecker | Woodpeckers | Wood pecker
 2 Eagle | Hawk | Falcon | Bird of prey
 2 Snake | Snakes | Python | Carpet python
@@ -74,7 +77,9 @@ rules: Any plant, animal, fungus, landform or thing people bring or build in a f
 2 Bridge | Wooden bridge | Rope bridge | Swing bridge
 2 Sign | Signpost | Map board | Trail marker
 2 Picnic table | Picnic | Bench | Barbecue | BBQ
-2 Lumberjack | Logger | Woodcutter | Axe | Chainsaw | Saw
+2 Lumberjack | Logger | Woodcutter
+2 Axe
+2 Chainsaw | Saw
 2 Firewood | Wood pile | Woodpile | Kindling | Fallen tree
 2 Feather | Feathers | Eggs | Egg
 2 Footprints | Animal tracks | Paw prints | Tracks
@@ -96,12 +101,20 @@ rules: Any plant, animal, fungus, landform or thing people bring or build in a f
 3 Pheasant | Grouse | Turkey | Brush turkey | Bush turkey
 3 Cuckoo | Cuckoos | Nightingale | Robin | Wren | Thrush | Magpie | Whipbird | Bellbird
 3 Kiwi | Kiwis | Kea | Kākā | Kaka | Tūī | Tui
-3 Weta | Wetas | Stick insect | Stick insects | Praying mantis | Cicada | Cicadas
+3 Weta | Wetas
+3 Stick insect | Stick insects
+3 Praying mantis
+3 Cicada | Cicadas
 3 Centipede | Centipedes | Millipede | Millipedes
 3 Strangler fig | Strangler figs | Banyan | Banyan tree | Moreton Bay fig
 3 Redwood | Redwoods | Sequoia | Giant sequoia
 3 Mountain ash | Kauri | Huon pine | Antarctic beech | Myrtle beech
-3 Birch | Birch tree | Silver birch | Maple | Maple tree | Willow | Elm | Beech | Ash tree
+3 Birch | Birch tree | Silver birch
+3 Maple | Maple tree
+3 Willow
+3 Elm
+3 Beech
+3 Ash tree
 3 Palm | Palms | Bangalow palm | Cabbage palm
 3 Bamboo | Bamboo forest
 3 Pitcher plant | Venus flytrap | Carnivorous plant

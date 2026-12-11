@@ -6,7 +6,7 @@ Rules: Anything you can keep, look after or hold on to, including animals, recor
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (108 answers)
+## Accepted now (115 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -67,7 +67,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Awake — Alive | Safe | Dry | Out of reach | Safe and sound
 - Mind — In mind | Something in mind | Keep in mind
 
-### Tier 3: known to fans (50)
+### Tier 3: known to fans (57)
 
 - Books — Bookkeeping | Accounts
 - Peace — Peacekeeping | Peacekeeper
@@ -100,7 +100,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bond — Deposit | Security deposit | Bond money
 - Sourdough starter — Starter | Mother dough
 - Seeds — Seed bank | Seedlings
-- Bonsai — Cactus | Succulents | Orchids
+- Bonsai
+- Cactus — Succulents
+- Orchids
 - Stable — Stables
 - Snails — Stick insects | Hermit crabs | Axolotl | Axolotls | Lizard | Bearded dragon | Snake | Tortoise | Turtle
 - Silkworms — Silkworm
@@ -110,13 +112,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stamps — Stamp collection | Collection | Collectables
 - Lock of hair — Baby teeth | Baby tooth | First tooth | Hospital bracelet
 - Box — Shoebox | Memory box | Time capsule
-- Scrapbook — Photo book | Yearbook | School reports | Report card | Artwork | Drawings
+- Scrapbook — Photo book
+- Yearbook
+- School reports — Report card
+- Artwork — Drawings
 - Recipe — Recipes | Family recipe | Recipe book
 - Heirloom — Family heirloom | Heirlooms | Antique | Grandma's ring | Ring | Jewellery
 - Name — Your name | Maiden name | Surname
 - Copyright — Rights | Title deeds | Deeds | Property | Land
 - Prisoner — Prisoners | Captive
-- Sabbath — Lent | Ramadan | Holy day
+- Sabbath — Holy day
+- Lent
+- Ramadan
 - Kosher — Keep kosher
 - Cool head — Level head | Your wits | Wits about you
 

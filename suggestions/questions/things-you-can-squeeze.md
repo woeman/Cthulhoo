@@ -6,7 +6,7 @@ Rules: Anything you can squeeze with your hands or squash out of a tube or bottl
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (68 answers)
+## Accepted now (80 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -24,19 +24,26 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Balloon — Balloons | Water balloon | Water bomb | Baloon | Balloon animal
 - Pimple — Pimples | Zit | Zits | Blackhead | Spot | Spots | Pimpel
 
-### Tier 2: common (42)
+### Tier 2: common (52)
 
 - Glue — Glue bottle | PVA | Superglue | Glue stick
 - Honey — Honey bottle | Squeezy honey
 - Sunscreen — Sun cream | Sunscream | Lotion | Moisturiser | Hand cream | Body lotion | Moisturizer
-- Shampoo — Conditioner | Body wash | Shower gel | Hand soap | Soap dispenser | Dishwashing liquid | Dish soap | Detergent
+- Shampoo
+- Conditioner
+- Body wash — Shower gel
+- Hand soap — Soap dispenser
+- Dishwashing liquid — Dish soap | Detergent
 - Tube — Tubes | Paint tube | Tube of paint | Paint | Acrylic paint | Oil paint
 - Icing — Icing bag | Piping bag | Whipped cream | Squirty cream | Cream can | Aerosol cream
 - Water bottle — Drink bottle | Bidon | Sports bottle
 - Water pistol — Squirt gun | Super soaker | Water gun
 - Cheese — Squeezy cheese | Cheese spread | Cream cheese | Philly
 - Yoghurt pouch — Squeezie | Squeezy pouch | Pouch | Baby food pouch | Kids yoghurt | Go-Gurt | Yogurt tube
-- Grapefruit — Pomegranate | Passionfruit | Grapes
+- Grapefruit
+- Pomegranate
+- Passionfruit
+- Grapes
 - Juice box — Popper | Poppers | Juice popper
 - Clay — Play-Doh | Playdough | Plasticine | Putty | Silly Putty | Slime | Blu Tack
 - Bubble wrap — Bubble rap
@@ -67,9 +74,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Lip gloss — Chapstick | Lip balm | Vaseline | Tube of lip gloss
 - Hair gel — Gel | Mousse | Hair wax
 - Caulk — Silicone | Silicone gun | Caulking gun | Sealant
-- Grease gun — Oil can | Pump bottle | Soap pump | Hand sanitiser | Hand sanitizer
+- Grease gun
+- Oil can
+- Pump bottle — Soap pump
+- Hand sanitiser — Hand sanitizer
 
-### Tier 3: known to fans (14)
+### Tier 3: known to fans (16)
 
 - Lime wedge — Lemon wedge | Lemon slice
 - Orange segment — Orange quarters
@@ -83,7 +93,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pipette — Dropper | Eye dropper | Baster | Turkey baster
 - Spray can — Aerosol | Air freshener | Deodorant | Hairspray
 - Squeegee — Squeezee | Window squeegee
-- Boa constrictor — Python | Anaconda | Snake
+- Boa constrictor — Snake
+- Python
+- Anaconda
 - Octopus — Squid | Tentacles
 
 ### Tier 6: rare jackpots (1)

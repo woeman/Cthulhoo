@@ -53,18 +53,42 @@ rules: Any country, city, town, island, region, river, mountain or famous landma
 2 San Marino | Vatican City | Vatican | Andorra | Liechtenstein
 2 Turkey | Türkiye | Istanbul
 2 Madrid | Barcelona | Seville | Valencia | Ibiza | Majorca | Mallorca | Canary Islands | Tenerife
-2 Berlin | Munich | Hamburg | Frankfurt | Cologne | Bavaria | Black Forest
+2 Berlin
+2 Munich | Bavaria
+2 Hamburg
+2 Frankfurt
+2 Cologne
+2 Black Forest
 2 Milan | Venice | Florence | Naples | Pisa | Turin | Verona | Sicily | Sardinia | Tuscany | Amalfi Coast | Lake Como
 2 Athens | Santorini | Mykonos | Crete | Corfu | Rhodes
 2 Nice | Marseille | Lyon | Bordeaux | Normandy | Provence | Riviera | French Riviera | Corsica | Cannes
-2 Manchester | Liverpool | Birmingham | Leeds | Bristol | Oxford | Cambridge | Bath | York | Brighton | Cornwall
-2 Edinburgh | Glasgow | Loch Ness | Isle of Skye | Highlands
-2 Dublin | Cork | Galway
+2 Manchester
+2 Liverpool
+2 Birmingham
+2 Leeds
+2 Bristol
+2 Oxford
+2 Cambridge
+2 Bath
+2 York
+2 Brighton
+2 Cornwall
+2 Edinburgh
+2 Glasgow
+2 Loch Ness
+2 Isle of Skye
+2 Highlands
+2 Dublin
+2 Cork
+2 Galway
 2 Cardiff | Snowdonia
 2 Eiffel Tower | Big Ben | Colosseum | Leaning Tower of Pisa | Acropolis | Stonehenge | Sagrada Família | Sagrada Familia | Brandenburg Gate | Neuschwanstein Castle | Louvre
 2 Alps | The Alps | Mont Blanc | Matterhorn | Pyrenees | Dolomites
 2 Danube | River Danube | Rhine | Thames | Seine | Volga
-2 Mediterranean | Mediterranean Sea | Adriatic | Baltic Sea | North Sea
+2 Mediterranean | Mediterranean Sea
+2 Adriatic
+2 Baltic Sea
+2 North Sea
 2 Scandinavia | Balkans | Iberia | Iberian Peninsula
 3 Gibraltar | Rock of Gibraltar
 3 Faroe Islands | Faroes | Svalbard | Åland

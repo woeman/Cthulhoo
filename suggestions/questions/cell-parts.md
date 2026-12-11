@@ -6,7 +6,7 @@ Rules: Any organelle or structure found inside or around a living cell, plant or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (158 answers)
+## Accepted now (160 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,14 +19,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cell wall — Cellulose wall | Cellulose cell wall | Peptidoglycan wall | Peptidoglycan | Murein | Chitin | Cellulose
 - Chloroplast — Chloroplasts | Cloroplast
 
-### Tier 2: common (13)
+### Tier 2: common (15)
 
 - Ribosome — Ribosomes | Ribosone | Ribozome | Ribosomal | Ribosomes 80S | 70S ribosome
 - Vacuole — Vacuoles | Central vacuole | Vaccuole | Vacuol | Large vacuole | Sap vacuole
 - Golgi apparatus — Golgi body | Golgi | Golgi complex | Golgi bodies | Golgi apparatuses | Golgi complexes | Goldgi | Golgy | Dictyosome
 - Endoplasmic reticulum — ER | Rough ER | Smooth ER | Rough endoplasmic reticulum | Smooth endoplasmic reticulum | Endoplasmic reticulim | Endoplasmic reticula | Reticulum | RER | SER | Sarcoplasmic reticulum
 - Lysosome — Lysosomes | Lysozome | Lysosomal
-- DNA — Chromosomes | Chromosome | Genes | Chromatin | Deoxyribonucleic acid | Genome | Genetic material | Chromatid | Histones
+- DNA — Genes | Chromatin | Deoxyribonucleic acid | Genome | Genetic material
+- Chromosomes — Chromosome | Chromatid
+- Histones
 - Nucleolus — Nucleoli | Nucleoulus
 - Nuclear membrane — Nuclear envelope | Nuclear envelop
 - Cytoskeleton

@@ -553,11 +553,19 @@
   },
   {
    "answer": "Heart rate monitor",
+   "tier": 2
+  },
+  {
+   "answer": "Fitness tracker",
    "aliases": [
-    "Fitness tracker",
-    "Smartwatch",
-    "Apple Watch",
     "Fitbit"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Smartwatch",
+   "aliases": [
+    "Apple Watch"
    ],
    "tier": 2
   },
@@ -760,10 +768,16 @@
   {
    "answer": "Agility ladder",
    "aliases": [
-    "Cones",
-    "Hurdles",
     "Speed ladder"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Cones",
+   "tier": 3
+  },
+  {
+   "answer": "Hurdles",
    "tier": 3
   },
   {

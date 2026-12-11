@@ -403,11 +403,19 @@
    "answer": "Luddites",
    "aliases": [
     "Luddite riots",
-    "Luddism",
-    "Swing Riots",
-    "Captain Swing",
-    "Rebecca Riots"
+    "Luddism"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Swing Riots",
+   "aliases": [
+    "Captain Swing"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Rebecca Riots",
    "tier": 2
   },
   {
@@ -713,11 +721,19 @@
   {
    "answer": "Gwangju Uprising",
    "aliases": [
-    "Gwangju",
-    "Candlelight protests",
-    "Candlelight Revolution",
-    "June Democratic Struggle"
+    "Gwangju"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Candlelight protests",
+   "aliases": [
+    "Candlelight Revolution"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "June Democratic Struggle",
    "tier": 2
   },
   {
@@ -766,9 +782,17 @@
     "1891 shearers' strike",
     "Great Shearers' Strike",
     "Barcaldine",
-    "Tree of Knowledge",
-    "Maritime Strike",
-    "Great Strike 1917",
+    "Tree of Knowledge"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Maritime Strike",
+   "tier": 2
+  },
+  {
+   "answer": "Great Strike 1917",
+   "aliases": [
     "1917 General Strike",
     "Great Strike of 1917"
    ],

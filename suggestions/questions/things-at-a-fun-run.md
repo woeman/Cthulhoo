@@ -6,7 +6,7 @@ Rules: Anything you would see at a fun run, charity run, colour run, marathon or
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (56 answers)
+## Accepted now (62 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Costumes — Costume | Fancy dress | Dressed up | Tutus | Tutu | Superhero costume | Onesie | Onesies | Wigs
 - Walkers — Walker | Walking | Prams | Pram | Strollers | Stroller | Dogs | Dog | Dogs on leads
 
-### Tier 2: common (36)
+### Tier 2: common (40)
 
 - Colour powder — Coloured powder | Colour run | Color run | Paint powder | Powder | Holi powder | Colour throw
 - Banners — Banner | Flags | Flag | Signs | Sign | Bunting | Balloons | Balloon arch
@@ -32,7 +32,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ambulance — Paramedics | First aid | First aid tent | St John Ambulance | Medical tent
 - Timer — Clock | Race clock | Stopwatch | Timing chip | Chip | Timing mat | Results | Results board
 - Kilometre markers — Distance markers | Km markers | Mile markers | 5k | 10k | 5 km | 10 km
-- T-shirt — T-shirts | Shirts | Event shirt | Race shirt | Singlet | Shorts | Leggings | Activewear | Lycra
+- T-shirt — T-shirts | Shirts | Event shirt | Race shirt | Singlet
+- Shorts
+- Leggings — Lycra | Activewear
 - Hats — Caps | Visors | Sunglasses | Sunnies | Sunscreen | Headband | Sweatband | Sweatbands
 - Bananas — Banana | Oranges | Orange slices | Fruit | Jelly beans | Lollies | Snacks | Energy gels | Gels | Muesli bars
 - Sports drinks — Gatorade | Powerade | Electrolytes | Juice
@@ -59,12 +61,16 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Clapping — High fives | Hugs | Cheers | Whistles | Cowbells | Noisemakers
 - Signs for runners — Funny signs | Posters | Run signs
 - Smartwatch — Fitness tracker | Fitbit | GPS watch | Apple Watch | Watch | Headphones | Earbuds | Armband | Phone holder
-- Bum bag — Running belt | Hydration pack | CamelBak | Backpack
+- Bum bag — Running belt
+- Hydration pack — CamelBak
+- Backpack
 - Carnival — Cross country | Athletics | School cross country | Ribbon | Ribbons | House colours
 
-### Tier 3: known to fans (9)
+### Tier 3: known to fans (11)
 
-- Massage — Massage tent | Physio | Physios | Foam roller
+- Massage — Massage tent
+- Physio — Physios
+- Foam roller
 - Bag check — Cloakroom | Lost property
 - Shuttle bus — Buses | Train | Trains | Car park | Parking
 - Personal best — PB | Race time | Split times | Splits

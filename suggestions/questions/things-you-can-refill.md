@@ -6,7 +6,7 @@ Rules: Any item people commonly refill, top up or reload once it runs low or emp
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (79 answers)
+## Accepted now (81 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gas bottle — BBQ gas | LPG bottle | Gas cylinder | Barbecue gas | Swap and go | LPG
 - Kettle — Electric kettle | Jug | Kettel
 
-### Tier 2: common (30)
+### Tier 2: common (32)
 
 - Lighter — Gas lighter | Zippo | Cigarette lighter
 - Stapler — Staples
@@ -35,7 +35,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fish tank — Aquarium
 - Watering can
 - Spray bottle — Mister | Squirt bottle | Plant mister
-- Shampoo — Shampoo bottle | Conditioner | Body wash | Refill pack
+- Shampoo — Shampoo bottle | Refill pack
+- Conditioner
+- Body wash
 - Sugar bowl — Sugar | Sugar jar
 - Tyres — Tyre | Air in tyres | Tires | Tire | Pump up tyres | Car tyres | Bike tyres
 - Windscreen washer — Washer fluid | Wiper fluid | Washer bottle | Windscreen wiper fluid

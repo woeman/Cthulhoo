@@ -37,7 +37,11 @@ rules: Anything you commonly order from a shop, cafe, restaurant, app or service
 2 Medicine | Medication | Prescription | Repeat prescription | Vitamins | Contact lenses | Glasses
 2 Parts | Spare parts | Car parts | Replacement part | Parts for a bike
 2 Stock | Supplies | Inventory | Office supplies | Stationery | Paper | Printer ink | Ink
-2 Mocktail | Mocktails | Lemonade | Lemon lime and bitters | LLB | Spider | Coke
+2 Mocktail | Mocktails
+2 Lemonade
+2 Lemon lime and bitters | LLB
+2 Spider
+2 Coke
 2 Pasta | Spaghetti | Spaghetti bolognese | Lasagne | Lasagna | Carbonara | Gnocchi | Risotto
 2 Tacos | Taco | Burrito | Burritos | Nachos | Quesadilla | Mexican | Mexican food
 2 Doughnuts | Donuts | Doughnut | Donut | Bagels | Muffins | Muffin | Scones
@@ -47,7 +51,8 @@ rules: Anything you commonly order from a shop, cafe, restaurant, app or service
 2 Toys | Toy | Lego | Games | Video games | Board games | Puzzles
 2 Makeup | Make-up | Perfume | Skincare | Shampoo | Toiletries
 2 Paint | Tools | Timber | Hardware | Bricks | Tiles | Concrete | Sand | Mulch | Soil
-2 Fruit and veg | Fruit box | Veggie box | Vegie box | Meal kit | Meal kits | HelloFresh
+2 Fruit and veg | Fruit box | Veggie box | Vegie box
+2 Meal kit | Meal kits | HelloFresh
 2 Catering | Platters | Party food | Finger food | Sausage rolls | Party pies
 2 Seafood | Prawns | Oysters | Calamari | Salt and pepper squid | Crab | Lobster
 2 Sides | Garlic bread | Wedges | Onion rings | Coleslaw | Potato salad | Mashed potato | Gravy
@@ -59,13 +64,20 @@ rules: Anything you commonly order from a shop, cafe, restaurant, app or service
 3 Pizza toppings | Extra cheese | Extra toppings | Add bacon | Dipping sauce | Sauce
 3 A replacement card | New card | Bank card | Cheque book | Credit card
 3 Wood | Firewood | Gas bottle | LPG | Heating oil
-3 Glasses prescription | Hearing aids | Wheelchair | Walking frame
+3 Glasses prescription
+3 Hearing aids
+3 Wheelchair
+3 Walking frame
 3 Seeds | Seedlings | Bulbs | Fertiliser | Fertilizer | Compost
 3 Pizza oven | Barbecue | BBQ | Outdoor furniture | Trampoline | Pool
 3 Removalists | Skip bin | Skip | Portaloo | Portable toilet
 3 Tests | Blood test | Scan | X-ray | Ultrasound
 3 Silence | Quiet
-3 A retreat | Attack | Ceasefire | Evacuation | Lockdown
+3 A retreat
+3 Attack
+3 Ceasefire
+3 Evacuation
+3 Lockdown
 3 Things alphabetically | Alphabetical order | Numbers | Cards | Books on a shelf
 6 Omakase :: Japanese for "I will leave it to you": at a sushi bar, ordering omakase means the chef chooses every course for you.
 x Menu | Waiter | Waitress | Restaurant | Cafe :: That's where or how you order, not what you order.

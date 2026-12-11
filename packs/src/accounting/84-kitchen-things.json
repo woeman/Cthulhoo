@@ -362,14 +362,30 @@
   },
   {
    "answer": "Rice cooker",
-   "aliases": [
-    "Slow cooker",
-    "Pressure cooker",
-    "Air fryer",
-    "Deep fryer",
-    "Bread maker",
-    "Waffle maker"
-   ],
+   "tier": 2
+  },
+  {
+   "answer": "Slow cooker",
+   "tier": 2
+  },
+  {
+   "answer": "Pressure cooker",
+   "tier": 2
+  },
+  {
+   "answer": "Air fryer",
+   "tier": 2
+  },
+  {
+   "answer": "Deep fryer",
+   "tier": 2
+  },
+  {
+   "answer": "Bread maker",
+   "tier": 2
+  },
+  {
+   "answer": "Waffle maker",
    "tier": 2
   },
   {

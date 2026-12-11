@@ -29,7 +29,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Seatbelt — Seatbelts | Car seatbelt
 - Zip ties — Zip tie | Cable ties | Cable tie
 - Guitar strings — Strings | Classical guitar strings | Nylon strings | Ukulele strings | Harp strings
-- Leggings — Activewear | Sports bra | Gym clothes | Yoga pants | Bike shorts
+- Activewear — Leggings | Sports bra | Gym clothes | Yoga pants | Bike shorts
 - Socks — Sock
 - Underwear — Undies | Bra | Bras | Knickers
 - Wallet — Wallets | Velcro wallet | Purse
@@ -40,7 +40,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hammock — Hammocks
 - Lanyard — Lanyards | Strap | Straps | Watch strap | Watchband | Webbing
 - Carpet — Carpets | Rug | Rugs | Floor mat | Car mats
-- Spatula — Spatulas | Kitchen utensils | Cooking utensils | Ladle | Tongs | Whisk | Slotted spoon
+- Kitchen utensils — Spatula | Spatulas | Cooking utensils | Ladle | Tongs | Whisk | Slotted spoon
 - Comb — Hairbrush | Paintbrush | Make-up brush
 - Dental floss — Floss
 - Sutures — Stitches | Surgical stitches

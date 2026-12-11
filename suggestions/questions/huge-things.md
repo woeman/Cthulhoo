@@ -72,12 +72,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cloud — Thunderstorm cloud | Cumulonimbus | Clouds
 - Ostrich — Emu | Cassowary
 - Crocodile — Saltwater crocodile | Saltie | Crocodiles
-- Python — Anaconda | Reticulated python | Snake
+- Snake — Python | Anaconda | Reticulated python
 - Komodo dragon
 - Walrus — Elephant seal | Sea lion
 - Orca — Killer whale | Humpback whale | Sperm whale
 - Horse — Clydesdale | Shire horse
-- Great Dane — Mastiff | Big dog
+- Big dog — Great Dane | Mastiff
 - Pumpkin — Giant pumpkin | Watermelon
 - Rocket — Saturn V | Space rocket
 - Space station — International Space Station | ISS

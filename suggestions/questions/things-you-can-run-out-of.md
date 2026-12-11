@@ -6,7 +6,7 @@ Rules: Anything people commonly say they have run out of, from milk and petrol t
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (126 answers)
+## Accepted now (131 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Patience — Pacience | Patients
 - Energy — Steam | Puff | Breath
 
-### Tier 2: common (79)
+### Tier 2: common (82)
 
 - Bread — Bred
 - Eggs — Egg
@@ -68,7 +68,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Salt — Pepper
 - Oil — Cooking oil | Olive oil
 - Tomato sauce — Sauce | Ketchup
-- Vegemite — Peanut butter | Jam | Nutella
+- Vegemite
+- Peanut butter
+- Jam
+- Nutella
 - Ice — Ice cubes
 - Juice — Soft drink | Cordial
 - Dog food — Cat food | Pet food
@@ -105,7 +108,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Thread — Wool
 - Dishes — Clean plates | Clean cups
 
-### Tier 3: known to fans (30)
+### Tier 3: known to fans (32)
 
 - Elbow room
 - Rope — String
@@ -132,10 +135,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Coolant — Engine oil | Windscreen washer fluid | Brake fluid
 - Tyre tread — Tread
 - Fizz — Bubbles
-- Mana — Health | Hit points | HP
+- Mana
+- Health — Hit points | HP
 - Gems — Coins in a game | V-Bucks | Robux
 - Rubber — Eraser
-- Highlighters — Textas | Markers
+- Highlighters
+- Textas — Markers
 - Exercise books — Pages | Notebook
 
 ### Tier 4: obscure (6)

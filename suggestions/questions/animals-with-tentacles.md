@@ -6,7 +6,7 @@ Rules: Any real animal with tentacles, the long bendy feelers used to grab, stin
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (47 answers)
+## Accepted now (51 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -42,7 +42,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Star-nosed mole — Starnose mole
 - Caecilian — Caecilians
 - Siphonophore — Siphonophores | Giant siphonophore
-- Feather duster worm — Feather duster | Fan worm | Christmas tree worm | Tube worm
+- Tube worm — Feather duster worm | Feather duster | Fan worm | Christmas tree worm
 - Spaghetti worm — Spaghetti worms
 - Sea pen — Sea pens
 - Upside-down jellyfish — Cassiopea
@@ -51,11 +51,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Fried egg jellyfish — Egg-yolk jellyfish | Fried egg jelly
 - Catfish — Catfishes
 
-### Tier 3: known to fans (11)
+### Tier 3: known to fans (15)
 
 - Hagfish — Slime eel
 - Starfish — Sea star
-- Bobtail squid — Humboldt squid | Jumbo squid | Firefly squid | Glass squid | Flying squid
+- Bobtail squid
+- Humboldt squid — Jumbo squid
+- Firefly squid
+- Glass squid
+- Flying squid
 - Argonaut — Paper nautilus
 - Mauve stinger — Sea nettle | Crystal jelly | Barrel jellyfish
 - Velella — By-the-wind sailor | Blue button

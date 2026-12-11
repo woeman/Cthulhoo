@@ -146,14 +146,31 @@
    "answer": "Shovel",
    "aliases": [
     "Spade",
-    "Rake",
-    "Hoe",
-    "Wheelbarrow",
-    "Pitchfork",
-    "Trowel",
-    "Garden fork",
     "Shovle"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Rake",
+   "tier": 2
+  },
+  {
+   "answer": "Hoe",
+   "tier": 2
+  },
+  {
+   "answer": "Wheelbarrow",
+   "tier": 2
+  },
+  {
+   "answer": "Pitchfork",
+   "aliases": [
+    "Garden fork"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Trowel",
    "tier": 2
   },
   {
@@ -172,15 +189,33 @@
   },
   {
    "answer": "Thermometer",
+   "tier": 2
+  },
+  {
+   "answer": "Blood pressure cuff",
+   "tier": 2
+  },
+  {
+   "answer": "Syringe",
    "aliases": [
-    "Blood pressure cuff",
-    "Syringe",
-    "Needle",
-    "Scalpel",
-    "X-ray machine",
-    "Otoscope",
-    "Tongue depressor"
+    "Needle"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Scalpel",
+   "tier": 2
+  },
+  {
+   "answer": "X-ray machine",
+   "tier": 2
+  },
+  {
+   "answer": "Otoscope",
+   "tier": 2
+  },
+  {
+   "answer": "Tongue depressor",
    "tier": 2
   },
   {
@@ -206,14 +241,29 @@
   },
   {
    "answer": "Paintbrush",
+   "tier": 2
+  },
+  {
+   "answer": "Paint roller",
    "aliases": [
-    "Roller",
-    "Paint roller",
-    "Paint",
-    "Easel",
-    "Palette",
-    "Drop sheet"
+    "Roller"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Paint",
+   "tier": 2
+  },
+  {
+   "answer": "Easel",
+   "tier": 2
+  },
+  {
+   "answer": "Palette",
+   "tier": 2
+  },
+  {
+   "answer": "Drop sheet",
    "tier": 2
   },
   {
@@ -319,13 +369,25 @@
   },
   {
    "answer": "Stretcher",
+   "tier": 2
+  },
+  {
+   "answer": "Defibrillator",
    "aliases": [
-    "Defibrillator",
-    "Defib",
-    "First aid kit",
-    "Oxygen tank",
-    "Ambulance"
+    "Defib"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "First aid kit",
+   "tier": 2
+  },
+  {
+   "answer": "Oxygen tank",
+   "tier": 2
+  },
+  {
+   "answer": "Ambulance",
    "tier": 2
   },
   {
@@ -357,45 +419,113 @@
   },
   {
    "answer": "Sander",
+   "tier": 2
+  },
+  {
+   "answer": "Plane",
+   "tier": 2
+  },
+  {
+   "answer": "Chisel",
+   "tier": 2
+  },
+  {
+   "answer": "Router",
+   "tier": 2
+  },
+  {
+   "answer": "File",
    "aliases": [
-    "Plane",
-    "Chisel",
-    "Router",
-    "File",
-    "Rasp",
-    "Lathe",
-    "Nail gun",
-    "Staple gun",
-    "Glue gun",
-    "Clamp",
-    "Vice"
+    "Rasp"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Lathe",
+   "tier": 2
+  },
+  {
+   "answer": "Nail gun",
+   "tier": 2
+  },
+  {
+   "answer": "Staple gun",
+   "tier": 2
+  },
+  {
+   "answer": "Glue gun",
+   "tier": 2
+  },
+  {
+   "answer": "Clamp",
+   "tier": 2
+  },
+  {
+   "answer": "Vice",
    "tier": 2
   },
   {
    "answer": "Stapler",
+   "tier": 2
+  },
+  {
+   "answer": "Hole punch",
+   "tier": 2
+  },
+  {
+   "answer": "Printer",
+   "tier": 2
+  },
+  {
+   "answer": "Photocopier",
+   "tier": 2
+  },
+  {
+   "answer": "Paper clips",
+   "tier": 2
+  },
+  {
+   "answer": "Sticky notes",
    "aliases": [
-    "Hole punch",
-    "Printer",
-    "Photocopier",
-    "Paper clips",
-    "Sticky notes",
-    "Post-it notes",
-    "Filing cabinet",
-    "Desk",
-    "Office chair"
+    "Post-it notes"
    ],
    "tier": 2
   },
   {
+   "answer": "Filing cabinet",
+   "tier": 2
+  },
+  {
+   "answer": "Desk",
+   "tier": 2
+  },
+  {
+   "answer": "Office chair",
+   "tier": 2
+  },
+  {
    "answer": "Whiteboard",
+   "tier": 2
+  },
+  {
+   "answer": "Projector",
+   "tier": 2
+  },
+  {
+   "answer": "Smartboard",
    "aliases": [
-    "Projector",
-    "Smartboard",
-    "Interactive whiteboard",
-    "Textbook",
-    "Chalkboard",
-    "Blackboard"
+    "Interactive whiteboard"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Textbook",
+   "tier": 2
+  },
+  {
+   "answer": "Blackboard",
+   "aliases": [
+    "Chalkboard"
    ],
    "tier": 2
   },
@@ -591,12 +721,24 @@
   {
    "answer": "Multimeter",
    "aliases": [
-    "Voltmeter",
-    "Wire strippers",
-    "Electrical tape",
-    "Fuse",
-    "Circuit tester"
+    "Voltmeter"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Wire strippers",
+   "tier": 2
+  },
+  {
+   "answer": "Electrical tape",
+   "tier": 2
+  },
+  {
+   "answer": "Fuse",
+   "tier": 2
+  },
+  {
+   "answer": "Circuit tester",
    "tier": 2
   },
   {
@@ -632,13 +774,26 @@
   },
   {
    "answer": "Sextant",
-   "aliases": [
-    "Chronometer",
-    "Ship's wheel",
-    "Anchor",
-    "Sonar",
-    "Radar"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Chronometer",
+   "tier": 3
+  },
+  {
+   "answer": "Ship's wheel",
+   "tier": 3
+  },
+  {
+   "answer": "Anchor",
+   "tier": 3
+  },
+  {
+   "answer": "Sonar",
+   "tier": 3
+  },
+  {
+   "answer": "Radar",
    "tier": 3
   },
   {
@@ -653,22 +808,44 @@
   {
    "answer": "Loupe",
    "aliases": [
-    "Jeweller's loupe",
-    "Jeweller's saw",
-    "Tweezers"
+    "Jeweller's loupe"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Jeweller's saw",
+   "tier": 3
+  },
+  {
+   "answer": "Tweezers",
    "tier": 3
   },
   {
    "answer": "Diagnostic scanner",
    "aliases": [
-    "OBD scanner",
-    "Car jack",
-    "Jack",
-    "Torque wrench",
-    "Tyre lever",
-    "Air gun",
-    "Impact wrench"
+    "OBD scanner"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Car jack",
+   "aliases": [
+    "Jack"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Torque wrench",
+   "tier": 3
+  },
+  {
+   "answer": "Tyre lever",
+   "tier": 3
+  },
+  {
+   "answer": "Impact wrench",
+   "aliases": [
+    "Air gun"
    ],
    "tier": 3
   },
@@ -750,10 +927,16 @@
   {
    "answer": "Hawk and trowel",
    "aliases": [
-    "Plastering trowel",
-    "Float",
-    "Bricklayer's trowel"
+    "Plastering trowel"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Float",
+   "tier": 3
+  },
+  {
+   "answer": "Bricklayer's trowel",
    "tier": 3
   },
   {
@@ -803,8 +986,11 @@
   },
   {
    "answer": "Pager",
+   "tier": 3
+  },
+  {
+   "answer": "Walkie-talkie",
    "aliases": [
-    "Walkie-talkie",
     "Two-way radio",
     "CB radio"
    ],

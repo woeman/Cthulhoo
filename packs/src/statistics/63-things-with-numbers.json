@@ -207,10 +207,21 @@
   {
    "answer": "Speedometer",
    "aliases": [
-    "Speedo",
-    "Odometer",
-    "Dashboard",
-    "Fuel gauge",
+    "Speedo"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Odometer",
+   "tier": 2
+  },
+  {
+   "answer": "Dashboard",
+   "tier": 2
+  },
+  {
+   "answer": "Fuel gauge",
+   "aliases": [
     "Petrol gauge"
    ],
    "tier": 2
@@ -344,13 +355,21 @@
    "tier": 2
   },
   {
-   "answer": "Sudoku",
+   "answer": "Puzzle book",
    "aliases": [
-    "Crossword",
-    "Puzzle book",
-    "Dot-to-dot",
-    "Colour by numbers",
-    "Paint by numbers"
+    "Sudoku",
+    "Dot to dot"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Crossword",
+   "tier": 2
+  },
+  {
+   "answer": "Paint by numbers",
+   "aliases": [
+    "Colour by numbers"
    ],
    "tier": 2
   },
@@ -450,12 +469,26 @@
    "answer": "Combination lock",
    "aliases": [
     "Padlock",
-    "Safe",
     "Lock",
-    "Bike lock",
-    "PIN pad",
-    "ATM",
-    "Eftpos machine",
+    "Bike lock"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Safe",
+   "tier": 2
+  },
+  {
+   "answer": "PIN pad",
+   "tier": 2
+  },
+  {
+   "answer": "ATM",
+   "tier": 2
+  },
+  {
+   "answer": "Eftpos machine",
+   "aliases": [
     "Card machine"
    ],
    "tier": 2
@@ -538,10 +571,16 @@
   {
    "answer": "Dartboard",
    "aliases": [
-    "Darts",
-    "Pinball machine",
-    "Arcade game"
+    "Darts"
    ],
+   "tier": 2
+  },
+  {
+   "answer": "Pinball machine",
+   "tier": 2
+  },
+  {
+   "answer": "Arcade game",
    "tier": 2
   },
   {
@@ -612,11 +651,18 @@
   },
   {
    "answer": "Protractor",
-   "aliases": [
-    "Set square",
-    "Compass",
-    "Trundle wheel"
-   ],
+   "tier": 3
+  },
+  {
+   "answer": "Set square",
+   "tier": 3
+  },
+  {
+   "answer": "Compass",
+   "tier": 3
+  },
+  {
+   "answer": "Trundle wheel",
    "tier": 3
   },
   {

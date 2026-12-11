@@ -6,7 +6,7 @@ Rules: Anything sold at, found at or seen at a petrol station (servo, gas statio
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (70 answers)
+## Accepted now (71 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Car wash — Car washing | Wash bay
 - Air pump — Air | Tyre pump | Tyre air | Air hose | Air machine | Tire pump | Tyre pressure
 
-### Tier 2: common (33)
+### Tier 2: common (34)
 
 - Oil — Engine oil | Motor oil | Oil can
 - Water for the radiator — Radiator water | Coolant | Water hose | Windscreen wash | Washer fluid
@@ -39,7 +39,8 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - EFTPOS — Card machine | Tap and go | EFTPOS machine | Paywave
 - ATM — Cash machine | Cash out | Hole in the wall
 - Price sign — Fuel prices | Price board | Petrol prices | Big sign | Sign
-- Squeegee — Windscreen squeegee | Windscreen cleaner | Window washer | Sponge
+- Squeegee — Windscreen squeegee | Windscreen cleaner | Window washer
+- Sponge
 - Bin — Bins | Rubbish bin | Trash can
 - Paper towel — Paper towels | Towels | Gloves | Plastic gloves
 - Jerry can — Jerry cans | Fuel can | Petrol can

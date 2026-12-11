@@ -6,7 +6,7 @@ Rules: Any food or snack that crunches when you bite it, by its everyday name.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (71 answers)
+## Accepted now (73 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Celery — Celery sticks | Celary | Celerey
 - Pretzels — Pretzel | Pretzles | Bretzel
 
-### Tier 2: common (44)
+### Tier 2: common (46)
 
 - Cucumber — Cucumbers | Lebanese cucumber | Cucumba | Pickle | Pickles | Gherkin | Gherkins
 - Lettuce — Iceberg lettuce | Cos lettuce | Cabbage | Coleslaw | Slaw | Salad
@@ -36,7 +36,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Taco — Tacos | Taco shell | Nachos | Tortilla chips | Doritos | Corn chips with salsa
 - Rice crackers — Rice cakes | Rice cake | Corn thins | Vita-Weat | Jatz | Shapes | Savoy | Saladas | Ritz
 - Muesli bar — Muesli bars | Granola bar | Nut bar | Cereal bar | Le Snak
-- Croutons — Crouton | Breadcrumbs | Crumbed fish | Fish fingers | Fish and chips | Battered fish | Calamari | Squid rings
+- Croutons — Crouton | Breadcrumbs
+- Crumbed fish — Fish fingers | Fish and chips | Battered fish
+- Calamari — Squid rings
 - Spring rolls — Spring roll | Samosa | Samosas | Wontons | Fried wontons | Dim sims | Dim sim
 - Lollies — Hard lollies | Boiled lollies | Candy | Rock candy | Lollipop | Lollipops | Chupa Chups | Candy cane | Candy canes
 - Honeycomb — Crunchie | Violet Crumble | Cinder toffee | Hokey pokey
@@ -78,7 +80,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bhaji — Onion bhaji | Pakora | Pakoras | Falafel | Arancini
 - Chicken skin — Fish skin | Crispy skin salmon
 - Crispy rice — Socarrat | Tahdig | Scorched rice
-- Cannoli — Churros | Churro | Profiteroles | Croissant | Croissants | Pastry | Puff pastry | Baklava
+- Pastry — Cannoli | Churros | Churro | Profiteroles | Croissant | Croissants | Puff pastry | Baklava
 - Roasted chickpeas — Wasabi peas | Corn nuts | Roasted broad beans
 - Sugar cube — Sugar cubes | Rock sugar | Sherbet
 - Granita — Snow cone | Shaved ice

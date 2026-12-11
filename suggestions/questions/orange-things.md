@@ -6,7 +6,7 @@ Rules: Anything that is orange, or mostly orange, as people usually picture it.
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (103 answers)
+## Accepted now (109 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,13 +23,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Juice — Orange juice | OJ | Fanta | Orange Fanta | Orange cordial | Tango
 - Traffic cone — Traffic cones | Witches hat | Witch's hat | Road cone | Cone | Safety cone
 
-### Tier 2: common (55)
+### Tier 2: common (61)
 
 - Sweet potato — Sweet potatoes | Kumara | Yam | Butternut | Butternut squash | Squash
 - Apricot — Apricots | Peach | Peaches | Mango | Mangoes | Mangos | Papaya | Pawpaw | Persimmon | Rockmelon | Cantaloupe | Nectarine | Kumquat | Cumquat | Passionfruit pulp
 - Cheese — Cheddar | Cheese slice | Orange cheese | Red Leicester | Mac and cheese | Cheezels | Twisties | Doritos | Cheetos
 - Fish fingers — Crumbed fish
-- Jaffa — Jaffas | Orange lolly | Orange Smarties | Orange M&M | Fruit tingles | Candy corn | Orange jelly | Orange ice block | Splice | Orange Splice | Calippo
+- Jaffa — Jaffas
+- Orange lolly — Orange Smarties | Orange M&M | Fruit tingles | Candy corn | Orange jelly
+- Orange ice block — Splice | Orange Splice | Calippo
 - Orange cake — Carrot cake | Orange muffin | Jaffa cake | Jaffa cakes | Pumpkin pie | Pumpkin soup | Apricot jam | Marmalade
 - Egg yolk — Free range yolk | Yolk | Yolks
 - Salmon — Salmon roe | Smoked salmon | Trout | Roe
@@ -62,12 +64,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Crab — Crabs | Prawn | Prawns | Lobster | Crayfish | Coral | Starfish
 - Orange frog — Poison dart frog | Golden frog | Salamander | Newt | Corn snake | Orange snake
 - Robin — Robin's chest | Oriole | Kingfisher | Flame robin | Toucan beak | Toucan | Puffin beak | Puffin
-- Marigold — Marigolds | Orange flowers | Tiger lily | Tiger lilies | Bird of paradise | Poppy | California poppy | Zinnia | Gerbera | Nasturtium | Banksia | Kangaroo paw | Orange blossom | Calendula
+- Orange flowers — Marigold | Marigolds | Tiger lily | Tiger lilies | Bird of paradise | Poppy | California poppy | Zinnia | Gerbera | Nasturtium | Banksia | Kangaroo paw | Orange blossom | Calendula
 - Hair — Red hair | Ginger hair | Ginger beard | Orange hair | Redhead
 - Fake tan — Spray tan | Tan | Sunburn
 - Rust — Rusty | Rusty nail | Copper | Brick | Bricks | Terracotta | Terracotta pot | Clay pot | Flower pot
 - Desert — Desert sand | Outback | Red Centre | Red dirt | Uluru | Ayers Rock | Mars dust
-- Mars — Jupiter | Sun | Harvest moon
+- Mars — The sun
+- Jupiter
+- Harvest moon
 - Basketball court — Basketball hoop | Netball
 - Hazard sign — Warning sign | Caution light | Flashing light | Indicator | Indicators | Traffic light amber
 - Hard hat — Construction worker | Builder | Tradie | Tradie shirt | Road worker
@@ -76,7 +80,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Orange balloon — Balloon | Orange crayon | Orange texta | Orange paint | Highlighter
 - Netherlands — Dutch team | Dutch | Holland | Orange army | Irish flag | Indian flag
 - Halloween — Halloween pumpkin | Candy bucket | Trick-or-treat bucket
-- Nerf gun — Nerf | Nerf darts | Hot Wheels track | Hot wheels | Lego Technic
+- Nerf gun — Nerf | Nerf darts
+- Hot Wheels track — Hot wheels
+- Lego Technic
 - Life saver — Lifesavers | Lifeguard
 - Spaghetti — Bolognese | Tomato soup | Butter chicken | Tikka masala | Curry | Satay | Satay sauce | Sweet chilli | Pumpkin scones
 - Mango ice cream — Mango sorbet | Orange sorbet

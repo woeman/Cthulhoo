@@ -66,8 +66,8 @@ rules: Any animal living wild in Europe today, native or long settled there, by 
 2 White stork | Stork | Black stork
 2 Grey heron | Heron | Egret | Little egret
 2 Mute swan | Swan | Whooper swan | Bewick's swan
-2 Mallard | Duck | Teal | Wigeon | Tufted duck | Eider
-2 Greylag goose | Goose | Barnacle goose | Brent goose
+2 Duck | Mallard | Teal | Wigeon | Tufted duck | Eider
+2 Goose | Greylag goose | Barnacle goose | Brent goose
 2 Puffin | Atlantic puffin | Puffins
 2 Gannet | Northern gannet
 2 Seagull | Gull | Herring gull | Black-headed gull | Kittiwake
@@ -102,7 +102,7 @@ rules: Any animal living wild in Europe today, native or long settled there, by 
 2 Perch | Roach | Bream | Tench | Chub | Barbel | Zander | Grayling
 2 Sturgeon | Beluga sturgeon | Beluga
 2 Cod | Atlantic cod | Haddock | Herring | Mackerel | Sardine | Anchovy | Plaice | Sole | Turbot
-2 Basking shark | Blue shark | Shark | Porbeagle
+2 Shark | Basking shark | Blue shark | Porbeagle
 2 Octopus | Squid | Cuttlefish
 2 Lobster | European lobster | Crab | Edible crab | Shore crab | Spider crab
 2 Stag beetle | Beetle | Ladybird | Ladybug
@@ -151,10 +151,16 @@ rules: Any animal living wild in Europe today, native or long settled there, by 
 3 Chough | Alpine chough | Red-billed chough
 3 Shag | Cormorant
 3 Razorbill | Guillemot | Common murre
-3 Manx shearwater | Shearwater | Storm petrel | Fulmar
+3 Manx shearwater | Shearwater
+3 Storm petrel
+3 Fulmar
 3 Great skua | Skua | Arctic skua
 3 Arctic tern | Tern | Common tern
-3 Eleonora's falcon | Red-footed falcon | Saker falcon | Gyrfalcon | Lanner falcon
+3 Eleonora's falcon
+3 Red-footed falcon
+3 Saker falcon
+3 Gyrfalcon
+3 Lanner falcon
 3 Montagu's harrier | Hen harrier | Marsh harrier | Harrier
 3 Short-toed eagle | Booted eagle | Bonelli's eagle
 3 Black-winged stilt | Stilt
@@ -173,7 +179,11 @@ rules: Any animal living wild in Europe today, native or long settled there, by 
 3 Blackcap | Chiffchaff | Willow warbler | Warbler | Reed warbler | Sedge warbler
 3 Cetti's warbler
 3 Horned viper | Lataste's viper | Orsini's viper
-3 Montpellier snake | Ladder snake | Dice snake | Viperine snake | Whip snake
+3 Montpellier snake
+3 Ladder snake
+3 Dice snake
+3 Viperine snake
+3 Whip snake
 3 Ocellated lizard | Jewelled lizard
 3 Gecko | Moorish gecko | Mediterranean house gecko
 3 Glass lizard | Sheltopusik
@@ -188,14 +198,17 @@ rules: Any animal living wild in Europe today, native or long settled there, by 
 3 Arctic char | Char
 3 Huchen | Danube salmon
 3 Bitterling
-3 Stickleback | Minnow | Gudgeon | Loach
+3 Stickleback
+3 Minnow
+3 Gudgeon
+3 Loach
 3 Lamprey
 3 Shad | Allis shad
 3 Atlantic bluefin tuna | Bluefin tuna | Tuna
 3 Sunfish | Ocean sunfish | Mola
 3 Greenland shark
 3 Angel shark | Angelshark
-3 Thornback ray | Ray | Skate | Stingray
+3 Ray | Thornback ray | Skate | Stingray
 3 John Dory
 3 Seahorse | Seahorses
 3 Moray eel | Conger eel | Conger

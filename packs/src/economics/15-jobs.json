@@ -637,10 +637,16 @@
    "answer": "Undertaker",
    "aliases": [
     "Funeral director",
-    "Mortician",
-    "Embalmer",
-    "Gravedigger"
+    "Mortician"
    ],
+   "tier": 3
+  },
+  {
+   "answer": "Embalmer",
+   "tier": 3
+  },
+  {
+   "answer": "Gravedigger",
    "tier": 3
   },
   {
@@ -669,8 +675,11 @@
   },
   {
    "answer": "Shearer",
+   "tier": 3
+  },
+  {
+   "answer": "Jackaroo",
    "aliases": [
-    "Jackaroo",
     "Jillaroo",
     "Stockman"
    ],
@@ -729,13 +738,26 @@
   },
   {
    "answer": "Cooper",
-   "aliases": [
-    "Wheelwright",
-    "Thatcher",
-    "Cobbler",
-    "Chandler",
-    "Fletcher"
-   ],
+   "tier": 4
+  },
+  {
+   "answer": "Wheelwright",
+   "tier": 4
+  },
+  {
+   "answer": "Thatcher",
+   "tier": 4
+  },
+  {
+   "answer": "Cobbler",
+   "tier": 4
+  },
+  {
+   "answer": "Chandler",
+   "tier": 4
+  },
+  {
+   "answer": "Fletcher",
    "tier": 4
   },
   {

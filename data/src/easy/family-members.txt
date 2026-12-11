@@ -26,7 +26,10 @@ rules: Any family relation, by its usual word, including informal names like Nan
 2 Stepmum | Stepmother | Stepmom | Stepdad | Stepfather | Step-parent | Stepbrother | Stepsister | Stepson | Stepdaughter | Stepkids
 2 Half-brother | Half-sister | Half brother | Half sister | Half-sibling
 2 Mother-in-law | Father-in-law | In-laws | Brother-in-law | Sister-in-law | Son-in-law | Daughter-in-law | Outlaws
-2 Godmother | Godfather | Godparent | Godson | Goddaughter | Godchild | Godparents
+2 Godmother
+2 Godfather
+2 Godchild | Godson | Goddaughter
+2 Godparent | Godparents
 2 Parents | Parent | Folks | Oldies | The olds
 2 Grandparents | Grandparent
 2 Sibling | Siblings | Sibs

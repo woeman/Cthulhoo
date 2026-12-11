@@ -6,7 +6,7 @@ Rules: Anything that moves up and down, or rises and falls, by its everyday name
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (111 answers)
+## Accepted now (119 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -25,7 +25,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tide — Tides | High tide | Low tide
 - Plane — Aeroplane | Airplane | Planes | Jet | Aeroplanes
 
-### Tier 2: common (71)
+### Tier 2: common (77)
 
 - Helicopter — Helicopters | Chopper | Heli | Helicoptor
 - Hot air balloon — Balloon | Balloons | Helium balloon
@@ -42,7 +42,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Drawbridge — Bridge | Lift bridge | Opening bridge | Bascule bridge | Tower Bridge
 - Boom gate — Boom gates | Railway crossing gate | Car park barrier | Barrier arm | Level crossing
 - Window — Windows | Car window | Power windows | Sash window
-- Blinds — Blind | Roller blind | Venetian blinds | Curtains | Roller door | Garage door | Shutters
+- Blinds — Blind | Roller blind | Venetian blinds
+- Curtains
+- Roller door — Garage door
+- Shutters
 - Flag — Flags | Flagpole | Flag on a flagpole
 - Temperature — Thermometer | Mercury | The weather
 - Prices — Price | Petrol prices | Fuel price | House prices | Stock market | Shares | Stocks | Share prices | Interest rates
@@ -84,7 +87,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Volcano — Lava | Lava lamp | Lava lamps
 - Mood — Feelings | Emotions | Moods | Grades | Marks | Scores | Weight
 - Line graph — Graph | Chart | Sound wave | Heart monitor | ECG
-- Gondola — Cable car | Chairlift | Ski lift | T-bar | Funicular | Ski tow
+- Gondola — Cable car | Chair lift
+- Ski lift
+- T-bar — Ski tow
+- Funicular
 - Ferris wheel — Big wheel | Giant wheel | London Eye | Farris wheel
 - Drop tower — Freefall ride | Free fall | Giant drop | Tower of Terror | Bungee jump | Bungy jump | Bungee | Bungy
 - Zip line — Flying fox
@@ -99,7 +105,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Train — Trains | Roller coaster train | Mountain railway
 - Bubbles in a fizzy drink — Fizzy drink | Soft drink bubbles | Lemonade
 
-### Tier 3: known to fans (27)
+### Tier 3: known to fans (29)
 
 - Hiccups — Hiccup | Hiccough
 - Bouncing baby — Baby on a knee | Knee bounce | Horsey ride | Piggyback
@@ -114,7 +120,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Theatre curtain — Stage curtain
 - Bobblehead — Nodding dog | Hula girl
 - Woodpecker — Woodpeckers
-- Meerkat — Meerkats | Prairie dog | Prairie dogs | Gopher
+- Meerkat — Meerkats
+- Prairie dog — Prairie dogs
+- Gopher
 - Jumping spider — Flea | Fleas | Cricket | Crickets
 - Jellyfish
 - Seahorse — Seahorses

@@ -6,11 +6,11 @@ Rules: Any person, thing, food or tradition you would usually see at a wedding, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (100 answers)
+## Accepted now (114 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
-### Tier 1: what most people say (10)
+### Tier 1: what most people say (11)
 
 - Bride — Brides | Bridee
 - Groom — Grooms | Bridegroom | Husband | Wife | Husband and wife
@@ -21,9 +21,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Veil — Veils | Bridal veil | Vail
 - Kiss — Kissing | First kiss | You may kiss the bride
 - Suit — Suits | Tuxedo | Tux | Tuxedos | Bow tie | Tie | Waistcoat | Buttonhole | Boutonniere | Corsage
-- Photographer — Photos | Photo | Photographs | Camera | Wedding photos | Videographer
+- Photographer — Photos | Photo | Photographs | Camera | Wedding photos
+- Videographer
 
-### Tier 2: common (32)
+### Tier 2: common (45)
 
 - Bridesmaid — Bridesmaids | Maid of honour | Maid of honor | Matron of honour | Bridesmaid dress | Bridesmaid dresses
 - Best man — Groomsman | Groomsmen | Usher | Ushers | Best man's speech
@@ -42,7 +43,10 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Table — Tables | Chairs | Seating plan | Seating chart | Place cards | Name cards | Tablecloth | Centrepiece | Centerpieces | Candles | Candle | Fairy lights | Lanterns | Bunting | Balloons | Decorations | Streamers
 - Throwing the bouquet — Bouquet toss | Garter | Garter toss | Catching the bouquet
 - Cutting the cake — Cake cutting | Cake knife | Cake topper | Cake toppers
-- Confetti — Rice | Throwing rice | Bubbles | Sparklers | Bubbles send-off | Petal toss
+- Confetti — Petal toss
+- Rice — Throwing rice
+- Bubbles — Bubbles send-off
+- Sparklers
 - Car — Wedding car | Limo | Limousine | Horse and carriage | Carriage | Just Married sign | Cans on the car | Tin cans | Vintage car
 - Invitation — Invitations | Invites | Wedding invitation | RSVP | Save the date
 - Gifts — Gift | Presents | Present | Wedding presents | Gift table | Card box | Wishing well | Envelopes | Cards | Wedding cards
@@ -50,12 +54,22 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Shoes — High heels | Heels | Fancy shoes | Something old | Something new | Something borrowed | Something blue | Sixpence
 - Tiara — Hairpiece | Flower crown | Fascinator | Fascinators | Hat | Hats | Hair clips | Updo | Makeup | Hairdresser | Make-up artist | Jewellery | Necklace | Earrings | Pearls
 - Tears — Crying | Happy tears | Laughing | Smiling | Hugs | Hugging | Clapping | Cheering
-- Honeymoon — Going away | Getaway car | Send-off | Holiday
+- Honeymoon — Holiday
+- Getaway car
+- Send-off — Going away
 - Photo booth — Props | Selfies | Polaroids | Instax | Disposable cameras
 - Kids table — Children | Kids | Babies | Baby crying | Running around
 - Love heart — Hearts | Heart | Love | Doves | White doves | Dove release | Butterflies | Butterfly release | Swans
-- Wedding planner — Planner | Caterer | Catering | Waiter | Waiters | Waitress | Florist | Baker | Cake maker | Staff
-- Bucks party — Hens party | Hens night | Bucks night | Engagement party | Rehearsal dinner | Kitchen tea | Bridal shower
+- Staff — Wedding planner | Planner
+- Caterer — Catering
+- Waiter — Waiters | Waitress
+- Florist
+- Baker — Cake maker
+- Bucks party — Hen's party | Bucks night
+- Hens night
+- Engagement party
+- Rehearsal dinner
+- Kitchen tea — Bridal shower
 - Gown train — Train | Lace | Silk | Satin | Tulle | Beading | Sequins
 
 ### Tier 3: known to fans (57)

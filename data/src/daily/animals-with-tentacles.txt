@@ -31,7 +31,7 @@ rules: Any real animal with tentacles, the long bendy feelers used to grab, stin
 2 Star-nosed mole | Star nosed mole | Starnose mole
 2 Caecilian | Caecilians
 2 Siphonophore | Siphonophores | Giant siphonophore
-2 Feather duster worm | Feather duster | Fan worm | Christmas tree worm | Tube worm
+2 Tube worm | Feather duster worm | Feather duster | Fan worm | Christmas tree worm
 2 Spaghetti worm | Spaghetti worms
 2 Sea pen | Sea pens
 2 Upside-down jellyfish | Upside down jellyfish | Cassiopea
@@ -41,7 +41,11 @@ rules: Any real animal with tentacles, the long bendy feelers used to grab, stin
 2~ Catfish | Catfishes :: Its whiskers are really barbels, but they work like little tentacles, so we'll allow it.
 3 Hagfish | Hag fish | Slime eel
 3 Starfish | Sea star | Seastar | Star fish
-3 Bobtail squid | Humboldt squid | Jumbo squid | Firefly squid | Glass squid | Flying squid
+3 Bobtail squid
+3 Humboldt squid | Jumbo squid
+3 Firefly squid
+3 Glass squid
+3 Flying squid
 3 Argonaut | Paper nautilus
 3 Mauve stinger | Sea nettle | Crystal jelly | Barrel jellyfish
 3 Velella | By-the-wind sailor | By the wind sailor | Blue button

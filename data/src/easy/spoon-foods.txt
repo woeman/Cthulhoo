@@ -27,7 +27,7 @@ rules: Any food or dish normally eaten with a spoon rather than a fork or finger
 2 Baked beans | Beans on toast | Baked beanz | Bakes beans
 2 Spaghetti in a tin | Tinned spaghetti | Spaghetti hoops | Spagetti
 2 Congee | Jook | Rice porridge | Juk
-2 Laksa | Pho | Ramen | Noodle soup | Udon soup | Phở :: Eaten with chopsticks and a big soup spoon.
+2 Noodle soup | Laksa | Pho | Ramen | Udon soup | Phở :: Eaten with chopsticks and a big soup spoon.
 2 Miso soup | Miso
 2 Tom yum | Tom yum soup | Tom yam
 2 French onion soup | Onion soup
@@ -65,7 +65,9 @@ rules: Any food or dish normally eaten with a spoon rather than a fork or finger
 2 Apple sauce | Applesauce | Stewed apple | Stewed fruit | Compote
 2~ Jam | Lemon curd | Marmalade :: Straight off the spoon from the jar? Cheeky, but fine.
 2 Cottage cheese | Ricotta | Quark
-2 Brownie sundae | Banana split | Knickerbocker glory
+2 Brownie sundae
+2 Banana split
+2 Knickerbocker glory
 2~ Bolognese | Spag bol | Spaghetti bolognese :: Some twirl it with a fork and spoon, so it can come in.
 3 Pozole | Posole
 3 Bouillabaisse | Fish soup
@@ -88,7 +90,7 @@ rules: Any food or dish normally eaten with a spoon rather than a fork or finger
 3 Junket
 3 Blancmange | Blamange | Blancmanger
 3 Semolina | Semolina pudding | Cream of wheat
-3 Jam roly-poly | Treacle sponge | Sponge pudding | Steamed pudding :: Served swimming in custard.
+3 Steamed pudding | Jam roly-poly | Treacle sponge | Sponge pudding :: Served swimming in custard.
 3 Sticky toffee pudding | Sticky date
 3 Summer pudding
 3 Bread pudding

@@ -35,7 +35,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Samus — Samus Aran
 - Fox McCloud — Fox
 - Ness
-- Ash Ketchum — Red | Pokemon Trainer
+- Pokemon Trainer — Ash Ketchum | Red
 - Tails — Miles Prower
 - Knuckles — Knuckles the Echidna
 - Shadow the Hedgehog — Shadow

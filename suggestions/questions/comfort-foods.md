@@ -6,7 +6,7 @@ Rules: Any warm, filling or nostalgic food people eat to feel better, from any c
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (87 answers)
+## Accepted now (93 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pie — Meat pie | Pies | Chicken pie | Pot pie | Chicken pot pie | Steak pie | Mince pie
 - Hot chips — Chips | Fries | French fries | Wedges | Potato wedges
 
-### Tier 2: common (45)
+### Tier 2: common (51)
 
 - Stew — Beef stew | Irish stew | Casserole | Hotpot | Lancashire hotpot
 - Roast dinner — Roast | Roast chicken | Roast lamb | Roast beef | Sunday roast | Roast potatoes | Roast spuds
@@ -53,13 +53,17 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Chicken parmigiana — Parmi | Parma | Chicken parma | Chicken parmi | Parmy
 - Chicken schnitzel — Schnitzel | Schnitty | Snitzel
 - Curry — Butter chicken | Chicken curry | Korma | Tikka masala | Chicken tikka masala | Dal | Dhal | Daal
-- Ramen — Noodles | Instant noodles | Two-minute noodles | Maggi noodles | Pho | Laksa | Udon
+- Noodles — Ramen | Instant noodles | Two-minute noodles | Maggi noodles | Pho | Laksa | Udon
 - Fried rice — Rice | Congee | Jook | Rice porridge
 - Dumplings — Dumpling | Gyoza | Dim sims | Dim sim | Bao | Pierogi
 - Risotto — Mushroom risotto
 - Pasta — Carbonara | Fettuccine alfredo | Alfredo | Penne | Pasta bake | Tuna bake | Tuna mornay | Gnocchi
 - Chilli con carne — Chili | Chilli | Chili con carne
-- Nachos — Tacos | Burritos | Quesadilla | Enchiladas
+- Nachos
+- Tacos
+- Burritos
+- Quesadilla
+- Enchiladas
 - Pot roast — Braise | Slow-cooked lamb | Slow cooker | Lamb shanks | Beef cheeks
 - Corned beef — Silverside | Corned beef and white sauce
 - Bacon and eggs — Eggs | Scrambled eggs | Boiled eggs | Soldiers | Eggs and soldiers | Fried eggs | Omelette | Egg on toast
@@ -68,7 +72,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Poutine — Cheesy chips | Gravy and chips | Chips and gravy | Loaded fries
 - Popcorn — Chips and dip | Crisps | Potato chips
 - Jelly — Jelly and custard | Trifle | Fairy bread
-- Milkshake — Milo | Hot Milo | Warm milk | Milk and honey
+- Milkshake
+- Milo — Hot Milo
+- Warm milk — Milk and honey
 - Tea — Cup of tea | Cuppa | Chai | Chai latte
 
 ### Tier 3: known to fans (31)

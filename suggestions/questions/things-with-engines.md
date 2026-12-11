@@ -6,7 +6,7 @@ Rules: Any machine or vehicle that runs on an engine or electric motor, by its e
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (98 answers)
+## Accepted now (111 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Helicopter — Chopper | Helecopter | Helicoptor | Heli
 - Tractor — Tractors | Tracter
 
-### Tier 2: common (56)
+### Tier 2: common (67)
 
 - Rocket — Rockets | Space shuttle | Spaceship
 - Ship — Ships | Cruise ship | Ferry | Ocean liner | Container ship | Tanker | Tugboat | Tug
@@ -34,7 +34,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ambulance — Ambulence | Ambo
 - Police car — Cop car | Paddy wagon | Police van
 - Tank — Army tank | Tanks
-- Digger — Excavator | Bulldozer | Dozer | Backhoe | Bobcat | Crane | Forklift | Dump truck | Steamroller | Road roller
+- Digger — Excavator | Backhoe | Fork lift
+- Bulldozer — Dozer
+- Bobcat
+- Crane
+- Dump truck
+- Steamroller — Road roller
 - Garbage truck — Rubbish truck | Bin truck | Dustcart
 - Van — Minivan | Camper van | Caravan | Motorhome | RV | Kombi
 - Taxi — Cab | Uber
@@ -55,18 +60,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dishwasher
 - Fridge — Refrigerator | Freezer | Frig
 - Vacuum cleaner — Vacuum | Vacuum cleanor | Hoover | Vacume
-- Blender — Food processor | Mixer | Stand mixer | Thermomix | Beater
+- Blender
+- Food processor
+- Mixer — Stand mixer | Beater
+- Thermomix
 - Fan — Ceiling fan | Pedestal fan | Desk fan | Air conditioner | Aircon
 - Hair dryer — Blow dryer | Hair drier
 - Electric toothbrush
-- Shaver — Electric razor | Electric shaver | Clippers | Hair clippers
+- Shaver — Electric razor | Electric shaver
+- Clippers — Hair clippers
 - Drill — Power drill | Electric drill | Cordless drill
 - Power saw — Circular saw | Jigsaw | Angle grinder | Sander | Electric saw
 - Pressure washer — Gurney | High pressure cleaner
 - Pool pump — Pool cleaner | Water pump | Pump
 - Garage door — Roller door | Electric gate
 - Lift — Elevator | Escalator | Travelator
-- Ferris wheel — Roller coaster | Merry-go-round | Carousel | Dodgem | Bumper cars
+- Ferris wheel — Rollercoaster
+- Merry-go-round — Carousel
+- Dodgem — Bumper cars
 - Golf cart — Golf buggy
 - Wheelchair — Electric wheelchair | Mobility scooter | Gopher
 - Tuk-tuk — Auto rickshaw
@@ -82,7 +93,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sewing machine — Sewing machien
 - Ice cream van — Mr Whippy | Ice cream truck | Food truck
 
-### Tier 3: known to fans (31)
+### Tier 3: known to fans (33)
 
 - Zamboni — Ice resurfacer
 - Segway — Hoverboard | Electric skateboard | Onewheel | Electric unicycle
@@ -94,7 +105,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Cherry picker — Scissor lift | Boom lift
 - Grader — Road grader | Paver
 - Mining truck — Haul truck | Dragline
-- Monorail — Maglev | Bullet train | Shinkansen
+- Monorail
+- Maglev
+- Bullet train — Shinkansen
 - Cable car — Gondola | Chairlift | Ski lift | Funicular
 - Paddle steamer — Steamboat | Steam ship | Paddleboat
 - Icebreaker

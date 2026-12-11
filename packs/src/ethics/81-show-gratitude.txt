@@ -4,7 +4,7 @@ flavor: The diver who pulled you out never asked for thanks. He is still down th
 rules: Any way of thanking someone or showing them you appreciate what they did.
 section: Character
 ---
-1 Say thank you | Thank you | Thank them | Thanks | Saying thanks
+1 Say thank you | Thank you | Thank them | Thanks | Saying thanks | Say thanks
 1 Write a card | Thank-you card | Thank you card | Card | Write a note | Thank-you note | Letter | Write a letter
 1 Give a gift | Gift | Present | Buy them something | Flowers | Chocolates
 1 Hug them | Hug | Hugs | High five | Handshake | Shake their hand
@@ -25,14 +25,14 @@ section: Character
 2 Nominate them | Award | Give them an award | Write a reference
 2 Applause | Clap | Standing ovation | Cheer
 2 Pray for them | Prayer | Grace | Say grace
-2 Text them | Message them | Email them | Send a message | Text | Send a text
+2 Text them | Message them | Email them | Send a message | Text | Send a text | Texting
 2 Give them a day off | Treat them | Spa day | Massage
 2 Gratitude journal | Write it down | Journal
 2 Name something after them | Dedication | Dedicate a book
 2 Donate in their name | Donation
 2 Be a good friend | Loyalty | Kindness
 3 Thank-you speech | Toast | Speech
-3 Bow | Namaste | Wai
+3 Bow | Namaste | Wai | Bowing
 6 Gratitude visit | Gratitude letter :: In a 2005 study, Martin Seligman had people write and deliver a thank-you letter in person; they felt happier for about a month.
 2 A note | Write a note | Sticky note
 2 Be kind | Be nice | Kindness | Be kind back

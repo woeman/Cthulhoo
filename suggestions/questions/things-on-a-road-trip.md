@@ -47,7 +47,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Toll — Tolls | Toll road | E-tag
 - Big Banana — Big Prawn | Big Pineapple | Big Merino | Big things
 - Bakery — Country bakery | Pie | Meat pie | Vanilla slice
-- McDonald's — Maccas | Drive-through | Drive thru | Hungry Jack's | KFC
+- Fast food — McDonald's | Maccas | Drive-through | Drive thru | Hungry Jack's | KFC
 - Fish and chips
 - Ice cream — Ice block | Slushie | Slurpee
 - Cafe — Coffee | Takeaway coffee

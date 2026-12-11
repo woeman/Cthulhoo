@@ -25,7 +25,9 @@ rules: Any common way of travelling to work or school, by its everyday name.
 2 Plane | Flying | Fly | Aeroplane | Airplane | Fly in fly out | FIFO | Charter flight
 2 Helicopter | Chopper
 2 Horse | Horse riding | On horseback | Riding a horse | Pony
-2 Monorail | Cable car | Gondola | Funicular
+2 Monorail
+2 Cable car | Gondola
+2 Funicular
 2 Ute | Truck | Work van | Van | Company car | Work ute
 2 Electric car | EV | Tesla | Hybrid
 2 Park and ride | Park & ride | Kiss and ride | Kiss and drop | Drop-off | Drop off
@@ -33,7 +35,9 @@ rules: Any common way of travelling to work or school, by its everyday name.
 2 Kayak | Kayaking | Canoe | Paddleboard | Stand up paddleboard | Rowing boat | Row boat
 2 Work from home | Working from home | WFH | Remote work | Home | Stay home | Online | Zoom
 2 School of the Air | Distance education | Home school | Homeschooling | Home schooling
-2 Tandem bike | Tandem | Cargo bike | Bakfiets | Trike | Tricycle
+2 Tandem bike | Tandem
+2 Cargo bike | Bakfiets
+2 Trike | Tricycle
 2 Wheelchair | Mobility scooter | Power chair
 2 Pram | Stroller | Carried | Piggyback | Piggy back | Shoulders
 2 Coach bus | Express bus | Bus rapid transit | Rapid bus | B-Line | Night bus

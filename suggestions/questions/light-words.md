@@ -6,7 +6,7 @@ Rules: Any real word, tool, effect, unit or idea from the science of light, colo
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (173 answers)
+## Accepted now (175 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Laser — Lasers | Lazer
 - Light year — Light years
 
-### Tier 2: common (72)
+### Tier 2: common (74)
 
 - Speed of light — 300,000 km per second
 - Photon — Photons
@@ -73,7 +73,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Total internal reflection
 - Optical fibre — Optical fiber | Fibre optics | Fiber optics | Fibre optic cable
 - Brightness — Intensity
-- Lux — Lumen | Lumens | Candela | Candle power
+- Lux
+- Lumen — Lumens
+- Candela — Candle power
 - Light bulb — Lamp | Torch | Flashlight | LED
 - Fluorescent — Fluorescence
 - Phosphorescent — Phosphorescence | Glow in the dark

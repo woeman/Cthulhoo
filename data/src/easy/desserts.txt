@@ -25,12 +25,15 @@ pool: cakes
 2 Fruit salad | Fruit
 2 Sorbet | Sherbet | Granita
 2 Doughnut | Donut | Doughnuts | Donuts
-2 Cupcake | Cupcakes | Fairy cake | Muffin
+2 Cupcake | Cupcakes | Fairy cake
+2 Muffin
 2 Banoffee pie | Banoffee | Banoffi pie
 2 Lemon tart | Tart | Treacle tart | Custard tart | Egg tart | Portuguese tart | Pastel de nata
 2 Key lime pie | Lemon meringue pie | Pumpkin pie | Pecan pie | Cherry pie | Blueberry pie | Mud pie | Mississippi mud pie
 2 Bread and butter pudding | Bread pudding | Rice pudding | Sago | Tapioca | Semolina
-2 Profiteroles | Profiterole | Cream puff | Cream puffs | Eclair | Éclair | Eclairs | Croquembouche
+2 Profiteroles | Profiterole | Cream puff | Cream puffs | Éclair
+2 Eclair | Eclairs
+2 Croquembouche
 2 Baklava
 2 Churros | Churro
 2 Panna cotta | Pannacotta
@@ -38,8 +41,11 @@ pool: cakes
 2 Peach Melba | Pears Belle Hélène | Poached pears
 2 Eton mess
 2 Arctic roll | Swiss roll | Roulade
-2 Self-saucing pudding | Chocolate pudding | Lava cake | Chocolate fondant | Molten chocolate cake | Fondant
-2 Spotted dick | Jam roly-poly | Roly poly | Christmas pudding | Plum pudding | Figgy pudding
+2 Self-saucing pudding | Chocolate pudding
+2 Lava cake | Chocolate fondant | Molten chocolate cake | Fondant
+2 Spotted dick
+2 Jam roly-poly | Roly poly
+2 Christmas pudding | Plum pudding | Figgy pudding
 2 Bombe Alaska | Baked Alaska
 2 Cannoli
 2 Affogato
@@ -54,7 +60,9 @@ pool: cakes
 3 Semifreddo
 3 Cobbler | Peach cobbler
 3 Knickerbocker glory
-3 Syllabub | Posset | Fool | Gooseberry fool
+3 Syllabub
+3 Posset
+3 Fool | Gooseberry fool
 3 Summer pudding
 3 Ice cream cake | Viennetta
 3 Halo-halo

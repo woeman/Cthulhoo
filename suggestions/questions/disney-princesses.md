@@ -6,7 +6,7 @@ Rules: Any of Disney's official princesses, or any other princess, queen or roya
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (148 answers)
+## Accepted now (158 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -46,7 +46,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sofia — Sofia the First | Princess Sofia
 - Elena — Elena of Avalor | Princess Elena
 
-### Tier 4: obscure (18)
+### Tier 4: obscure (28)
 
 - Kida — Kidagakash | Princess Kida | Kidagakash Nedakh | Queen Kida
 - Eilonwy — Princess Eilonwy
@@ -64,8 +64,18 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Mia Thermopolis — Princess Mia | Mia | Amelia Mignonette Thermopolis Renaldi | Queen Clarisse
 - Shuri — Princess Shuri | Gamora | Wanda
 - Padmé — Padmé Amidala | Queen Amidala | Amidala | Rey
-- Faline — Bambi's mother | Duchess | Lady | Perdita | Marie
-- Odette — Anastasia | Thumbelina | Fiona | Princess Fiona | Princess Peach | Peach | Zelda | Princess Zelda
+- Faline
+- Bambi's mother
+- Duchess
+- Lady
+- Perdita
+- Marie
+- Odette
+- Anastasia
+- Thumbelina
+- Fiona — Princess Fiona
+- Princess Peach — Peach
+- Zelda — Princess Zelda
 
 ### Tier 5: expert (101)
 

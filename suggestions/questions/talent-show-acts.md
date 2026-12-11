@@ -6,7 +6,7 @@ Rules: Any act or performance you might see at a school, local or TV talent show
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (98 answers)
+## Accepted now (102 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -23,7 +23,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hip hop — Breakdancing | Breaking
 - Ballet — Ballerina
 
-### Tier 2: common (70)
+### Tier 2: common (74)
 
 - Drums — Drumming | Drummer | Drum solo
 - Violin — Fiddle | Violinist
@@ -66,7 +66,11 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Yodelling — Yodeling
 - Opera singing — Opera
 - Recorder — Flute | Clarinet | Saxophone | Sax | Trumpet | Trombone
-- Cello — Double bass | Harp | Ukulele | Banjo
+- Cello
+- Double bass
+- Harp
+- Ukulele
+- Banjo
 - Bagpipes
 - Spoons — Playing the spoons
 - Didgeridoo — Didjeridu

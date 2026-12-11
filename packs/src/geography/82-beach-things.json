@@ -390,9 +390,17 @@
    "answer": "Sandfly",
    "aliases": [
     "Sand flies",
-    "March flies",
-    "Flies",
-    "Mozzies",
+    "Flies"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "March flies",
+   "tier": 2
+  },
+  {
+   "answer": "Mozzies",
+   "aliases": [
     "Mosquitoes"
    ],
    "tier": 2

@@ -6,7 +6,7 @@ Rules: Any of the seven from Disney's 1937 film, or a dwarf's name from another 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (107 answers)
+## Accepted now (113 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -26,9 +26,15 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Bashful — Bashfull | Bashful Dwarf | Shy
 
-### Tier 5: expert (98)
+### Tier 5: expert (104)
 
-- Blick — Flick | Glick | Snick | Plick | Whick | Quee
+- Blick
+- Flick
+- Glick
+- Snick
+- Plick
+- Whick
+- Quee
 - Butch
 - Half Pint
 - Grimm

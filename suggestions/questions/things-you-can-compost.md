@@ -6,7 +6,7 @@ Rules: Anything that breaks down well in a home compost bin or heap, from food s
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (88 answers)
+## Accepted now (90 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -96,12 +96,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Compostable bags — Compostable cups | Compostable packaging | Corn starch bags
 - Pet poo — Dog poo | Cat poo | Cat litter
 
-### Tier 4: obscure (9)
+### Tier 4: obscure (11)
 
 - Coconut husk — Coconut shell | Coir | Coconut fibre
 - Sugar cane — Bagasse
 - Brewery grain — Spent grain | Brewer's grain | Malt
-- Comfrey — Comfrey leaves | Yarrow | Nettles | Stinging nettles
+- Comfrey — Comfrey leaves
+- Yarrow
+- Nettles — Stinging nettles
 - Banana leaves — Banana stems | Palm fronds
 - Lucerne hay — Alfalfa
 - Kelp meal — Blood and bone | Fish emulsion

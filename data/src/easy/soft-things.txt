@@ -19,7 +19,9 @@ rules: Anything soft to touch, squish or snuggle, as people usually picture it.
 2 Sheep | Lamb | Wool | Lambswool | Fleece | Merino
 2 Chick | Chicks | Duckling | Ducklings | Baby bird
 2 Hamster | Guinea pig | Mouse | Chinchilla | Ferret | Koala | Wombat | Panda | Alpaca | Llama
-2 Slippers | Slipper | Ugg boots | Uggs | Fluffy slippers | Socks | Bed socks | Fluffy socks
+2 Slippers | Slipper | Fluffy slippers
+2 Ugg boots | Uggs
+2 Socks | Bed socks | Fluffy socks
 2 Dressing gown | Bathrobe | Robe | Pyjamas | Pajamas | PJs | Onesie | Onesies | Trackies | Tracksuit | Hoodie | Jumper | Sweater | Cardigan
 2 Towel | Towels | Bath towel | Fluffy towel | Face washer | Flannel
 2 Scarf | Scarves | Beanie | Gloves | Mittens | Earmuffs
@@ -30,11 +32,16 @@ rules: Anything soft to touch, squish or snuggle, as people usually picture it.
 2 Butter | Soft butter | Cream cheese | Brie | Camembert | Soft cheese
 2 Banana | Bananas | Ripe banana | Avocado | Peach | Mango | Ripe fruit | Kiwi fruit
 2 Tofu | Mashed potato | Mash | Scrambled eggs | Porridge
-2 Play-Doh | Playdough | Play dough | Clay | Plasticine | Slime | Kinetic sand | Putty | Silly putty
+2 Play-Doh | Playdough | Play dough | Clay | Plasticine
+2 Slime
+2 Kinetic sand
+2 Silly putty | Putty
 2 Stress ball | Squishy | Squishies | Squishy toy | Squeeze ball | Foam ball | Nerf ball | Sponge ball
 2 Sponge | Sponges | Kitchen sponge | Bath sponge | Loofah | Sea sponge
 2 Bubble | Bubbles | Foam | Bubble bath | Soap suds | Suds | Shaving cream | Shaving foam
-2 Beanbag | Bean bag | Bean bags | Couch | Sofa | Lounge | Armchair | Recliner
+2 Beanbag | Bean bag | Bean bags
+2 Couch | Sofa | Lounge
+2 Armchair | Recliner
 2 Carpet | Carpets | Rug | Bath mat | Fluffy rug | Shag pile
 2 Grass | Moss | Lawn | Fresh grass | Clover
 2 Sand | Beach sand | Mud | Snow | Fresh snow
@@ -52,7 +59,14 @@ rules: Anything soft to touch, squish or snuggle, as people usually picture it.
 2 Dough | Pizza dough | Bread dough | Cookie dough
 2 Fairy | Fairies | Fluffy unicorn | Unicorn toy
 2 Sock puppet | Puppet | Muppet | Puppets
-2 Elmo | Snoopy | Pooh | Winnie the Pooh | Paddington | Care Bears | Care Bear | Totoro | Kirby | Baby Yoda | Grogu
+2 Elmo
+2 Snoopy
+2 Winnie the Pooh | Pooh
+2 Paddington
+2 Care Bears | Care Bear
+2 Totoro
+2 Kirby
+2 Baby Yoda | Grogu
 2 Dandelion fluff | Dandelion | Dandelion seeds | Thistledown | Wattle flowers
 2 Petals | Flower petals | Rose petals | Flowers | Rose
 2 Butter cake | Lamington | Lamingtons

@@ -11,7 +11,7 @@ section: Data
 1 Experiment | Experiments | Testing | Test | Trial | Lab experiment
 1 Random sample | Random sampling | Simple random sample | Simple random sampling | Pick at random | Random selection
 2 Census | Count everyone | Population census
-2 Poll | Polls | Opinion poll | Exit poll | Straw poll | Show of hands | Vote | Voting
+2 Poll | Polls | Opinion poll | Exit poll | Straw poll | Show of hands | Vote | Voting | Polling
 2 Tally | Tally chart | Tally marks | Counting | Count
 2 Measuring | Measurement | Measure | Taking measurements | Ruler | Stopwatch | Timing
 2 Stratified sampling | Stratified sample | Stratified random sample
@@ -32,7 +32,8 @@ section: Data
 3 Multistage sampling | Multi-stage sampling | Two-stage sampling | Multistage | Multi-stage
 3 Quadrat | Quadrats | Quadrat sampling | Transect | Line transect | Belt transect
 3 Diary study | Diary | Time-use diary | Logbook | Journal
-3 Web scraping | Scraping | Cookies | Tracking | Website analytics | Google Analytics | App data | Clicks
+3 Web scraping | Scraping | Scrape
+3 Cookies | Tracking | Website analytics | Google Analytics | App data | Clicks
 3 A/B testing | A/B test | Split test
 3 Mystery shopper | Mystery shopping
 3 Satellite images | Remote sensing | Drone survey | Aerial photos | Camera traps | Trail camera

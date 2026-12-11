@@ -63,7 +63,11 @@ rules: Any job where a hat, cap, helmet or other headwear is usually part of the
 3 Gondolier | Gondoliers
 3 Usher | Cinema usher
 3 Parking inspector | Parking officer | Traffic warden | Meter maid
-3 Steeplejack | Rope access technician | Scaffolder | Rigger | Crane operator
+3 Steeplejack
+3 Rope access technician
+3 Scaffolder
+3 Rigger
+3 Crane operator
 3 Linesman | Lineworker | Powerline worker
 3 Tunneller | Tunnel worker | Sewer worker
 3 Archaeologist | Explorer

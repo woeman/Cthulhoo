@@ -376,8 +376,13 @@
   {
    "answer": "Nikola Tesla",
    "aliases": [
-    "Tesla",
-    "Alternating current",
+    "Tesla"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Alternating current",
+   "aliases": [
     "AC"
    ],
    "tier": 2
@@ -387,8 +392,13 @@
    "aliases": [
     "Steamships",
     "Steamboat",
-    "Paddle steamer",
-    "Robert Fulton",
+    "Paddle steamer"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Robert Fulton",
+   "aliases": [
     "Fulton"
    ],
    "tier": 2
@@ -430,10 +440,15 @@
    "answer": "Smokestack",
    "aliases": [
     "Chimneys",
-    "Chimney stacks",
-    "Smoke",
+    "Chimney stacks"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Pollution",
+   "aliases": [
     "Smog",
-    "Pollution",
+    "Smoke",
     "Soot"
    ],
    "tier": 2
@@ -560,8 +575,13 @@
   {
    "answer": "Cadbury",
    "aliases": [
-    "Bournville",
-    "Lever Brothers",
+    "Bournville"
+   ],
+   "tier": 2
+  },
+  {
+   "answer": "Lever Brothers",
+   "aliases": [
     "Port Sunlight"
    ],
    "tier": 2
@@ -1170,11 +1190,22 @@
   },
   {
    "answer": "Analytical Engine",
+   "tier": 3
+  },
+  {
+   "answer": "Difference Engine",
+   "tier": 3
+  },
+  {
+   "answer": "Charles Babbage",
    "aliases": [
-    "Difference Engine",
-    "Charles Babbage",
-    "Babbage",
-    "Ada Lovelace",
+    "Babbage"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Ada Lovelace",
+   "aliases": [
     "Lovelace"
    ],
    "tier": 3
@@ -1457,8 +1488,13 @@
   {
    "answer": "Elevator",
    "aliases": [
-    "Lift",
-    "Elisha Otis",
+    "Lift"
+   ],
+   "tier": 3
+  },
+  {
+   "answer": "Elisha Otis",
+   "aliases": [
     "Otis"
    ],
    "tier": 3
@@ -1750,8 +1786,11 @@
   },
   {
    "answer": "Phonograph",
+   "tier": 3
+  },
+  {
+   "answer": "Gramophone",
    "aliases": [
-    "Gramophone",
     "Emile Berliner"
    ],
    "tier": 3

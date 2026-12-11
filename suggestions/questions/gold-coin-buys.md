@@ -6,7 +6,7 @@ Rules: Anything that you can often buy in Australia for $2 or less, or that is p
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (67 answers)
+## Accepted now (85 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -21,7 +21,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Sausage sizzle — Sausage in bread | Snag | Sausage | Democracy sausage | Bunnings snag | Snag in bread
 - Stickers — Sticker | Sticker sheet | Sticky label
 
-### Tier 2: common (40)
+### Tier 2: common (56)
 
 - Bread roll — Roll | Bun | Bread | Muffin | Pastry | Croissant | Cookie | Biscuit | Donut | Doughnut
 - Fruit — Banana | Apple | Orange | Pear | Mandarin | Fruit cup
@@ -47,8 +47,21 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Postage stamp — Stamp | Stamps | Postcard
 - Op shop clothes — Second-hand book | Book from an op shop | Op shop | Charity shop | Garage sale toy | Garage sale
 - Plant — Seedling | Seedlings | Seeds | Packet of seeds | Punnet
-- Cupcake — Cake | Slice | Brownie | Bake sale | Cake stall | Lamington | Fairy bread | Honey joy | Chocolate crackle | Patty cake
-- Fizzer — Sherbet | Sherbet cone | Wizz Fizz | Warhead | Sour straps | Sour worms | Snakes | Jelly snakes | Gummy bears
+- Cupcake — Cake | Patty cake
+- Slice
+- Brownie
+- Bake sale — Cake stall
+- Lamington
+- Fairy bread
+- Honey joy
+- Chocolate crackle
+- Fizzer
+- Sherbet — Sherbet cone | Wizz Fizz
+- Warhead
+- Sour straps
+- Sour worms
+- Snakes — Jelly snakes
+- Gummy bears
 - Hair tie — Hair ties | Hair clip | Scrunchie | Bobby pins
 - Batteries — Battery | AA battery
 - Bandaid — Bandaids | Plaster | Plasters
@@ -62,9 +75,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Water pistol — Bubbles | Bubble wand | Chalk | Sidewalk chalk | Glow stick | Glowsticks
 - Party popper — Party hat | Party bag
 - Bookmark — Key ring | Badge
-- Charity wristband — Wristband | Charity pin | Red Nose | Daffodil | Legacy badge | Remembrance poppy | Poppy | Badge for charity
+- Charity wristband — Wristband
+- Charity pin — Badge for charity | Daffodil | Legacy badge
+- Red Nose
+- Remembrance poppy — Poppy
 
-### Tier 3: known to fans (18)
+### Tier 3: known to fans (20)
 
 - Bucket of balls — Range balls | Golf balls
 - Ride — Pony ride | Kiddie ride | Coin ride | Merry-go-round ride | Carousel ride
@@ -75,7 +91,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Pool entry — Swimming pool entry | Kids pool entry | Pool
 - Library fine — Overdue book | Library printing | Printing | Photocopy | Photocopying
 - Phone call — Payphone | Phone box
-- Crumpet — English muffin | Pikelet | Pancake
+- Crumpet
+- English muffin
+- Pikelet — Pancake
 - Vegemite toast — Toast | Cheese toastie
 - Fairy floss — Cotton candy | Toffee apple | Popcorn
 - Sachet — Sauce sachet | Tomato sauce
