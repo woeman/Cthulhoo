@@ -1,5 +1,3 @@
-import { readFileSync, readdirSync } from 'node:fs';
-import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { matchAnswer } from '../src/game/matcher';
 import type { PromptDef } from '../src/game/types';
@@ -9,11 +7,13 @@ import type { PromptDef } from '../src/game/types';
 // told a player who typed Ethereum that they had said Bitcoin). The families are in
 // data/src/answer-families.txt.
 
-const root = join(__dirname, '..');
+const DATA = import.meta.glob('/data/*.json', { eager: true, import: 'default' }) as Record<string, unknown>;
+const PACKS = import.meta.glob('/packs/*.json', { eager: true, import: 'default' }) as Record<string, unknown>;
+const FAMILIES = Object.values(import.meta.glob('/data/src/answer-families.txt', { eager: true, query: '?raw', import: 'default' }))[0] as string;
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 
 const families = new Map<string, string>(); // member -> family
-for (const line of readFileSync(join(root, 'data/src/answer-families.txt'), 'utf8').split('\n')) {
+for (const line of FAMILIES.split('\n')) {
   const m = /^([^#:][^:]*):\s*(.+)$/.exec(line.trim());
   if (!m) continue;
   // Names for the same thing share a slot ("Hungry Jack's = Burger King"), so they count as one member.
@@ -22,9 +22,10 @@ for (const line of readFileSync(join(root, 'data/src/answer-families.txt'), 'utf
 
 function allPrompts(): PromptDef[] {
   const out: PromptDef[] = [];
-  const read = (file: string) => (JSON.parse(readFileSync(file, 'utf8')).prompts ?? []) as PromptDef[];
-  for (const f of readdirSync(join(root, 'data')).filter((f) => f.endsWith('.json') && !['days.json', 'difficulty.json', 'theme.json'].includes(f))) out.push(...read(join(root, 'data', f)));
-  for (const f of readdirSync(join(root, 'packs')).filter((f) => f.endsWith('.json') && f !== 'index.json')) out.push(...read(join(root, 'packs', f)));
+  for (const [path, file] of [...Object.entries(DATA), ...Object.entries(PACKS)]) {
+    if (/\/(days|difficulty|theme|index)\.json$/.test(path)) continue;
+    out.push(...(((file as { prompts?: PromptDef[] }).prompts ?? []) as PromptDef[]));
+  }
   return out;
 }
 
