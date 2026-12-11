@@ -1,0 +1,48 @@
+id: romance-languages
+text: Name a Romance language.
+category: language
+flavor: Latin never died. It went out into the provinces, changed its face a hundred times, and kept talking.
+rules: Any language or major regional language that grew out of Latin, living or extinct.
+---
+1 Spanish | Castilian | Español | Castellano
+1 French | Français
+1 Italian | Italiano
+1 Portuguese | Português
+2 Romanian | Rumanian | Roumanian | Moldovan | Română
+2 Catalan | Català | Valencian
+2 Latin | Vulgar Latin
+3 Galician | Galego
+3 Occitan | Provençal | Langue d'oc | Gascon
+3 Romansh | Romansch | Rumantsch
+3 Sardinian | Sard | Sardu
+3 Sicilian | Sicilianu
+3 Corsican | Corsu
+3 Ladino | Judeo-Spanish | Judaeo-Spanish | Judezmo
+3 Haitian Creole | Haitian | Kreyòl
+4 Neapolitan | Napulitano
+4 Venetian | Vèneto
+4 Asturian | Asturleonese | Bable | Leonese
+4 Aragonese | Aragonés
+4 Walloon | Walon
+4 Friulian | Furlan
+4 Ladin
+4 Franco-Provençal | Arpitan | Franco-Provencal
+4 Aromanian | Vlach | Armãneashti
+4 Mirandese | Mirandés
+4 Papiamento | Papiamentu
+5 Piedmontese | Piemontèis
+5 Lombard | Lumbaart
+5 Ligurian | Genoese
+5 Emilian | Romagnol | Emilian-Romagnol
+5 Norman | Jèrriais | Guernésiais
+5 Picard
+5 Extremaduran
+5 Megleno-Romanian
+5 Istro-Romanian
+5 Mozarabic
+6 Dalmatian | Vegliote :: Once spoken down the Adriatic coast of Croatia. Its last speaker, Tuone Udaina, died in 1898 when a roadworks mine exploded.
+x English :: A Germanic language, though about half its words came from Latin and French.
+x Greek | Albanian :: Old Indo-European languages of the Mediterranean, but not descended from Latin.
+x Basque | Euskara :: Spoken between Spain and France, but older than Latin and related to no other living language.
+- German
+- Maltese

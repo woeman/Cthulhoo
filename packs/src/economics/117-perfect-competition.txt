@@ -1,0 +1,36 @@
+id: economics-perfect-competition
+text: Name an assumption or feature of perfect competition.
+flavor: A market so pure it has never been seen in the wild. Economists draw it anyway, like a drowned map.
+rules: Any assumption or result of the perfect competition model, in plain words or textbook ones.
+section: Microeconomics
+---
+1 Many buyers and sellers | Many sellers | Many buyers | Lots of firms | Many firms | Lots of sellers
+1 Identical products | Homogeneous products | Homogeneous product | Identical goods | Same product
+1 Perfect information | Perfect knowledge | Full information
+1 Free entry and exit | Free entry | Free exit | Easy to enter
+2 Price takers | Price taker | Price taking
+2 No barriers to entry | No barriers
+2 No market power
+2 Normal profit in the long run | Normal profit | Zero economic profit | Zero profit
+2 Price equals marginal cost | P = MC | Price = marginal cost | MC = P
+3 Perfectly elastic demand | Horizontal demand curve | Flat demand curve
+3 Allocative efficiency
+3 Productive efficiency | Lowest average cost
+3 Perfect mobility of factors | Factor mobility | Perfect mobility
+3 No advertising | No branding
+3 No transaction costs
+3 Profit maximisation | Profit maximization | Firms maximise profit
+3 Small firms | Each firm is small
+4 No externalities
+4 No government intervention
+4 Rational buyers and sellers | Rational agents | Rationality
+4 Price equals marginal revenue | P = MR | Price = average revenue
+4 Supernormal profit in the short run | Short-run profit
+4 Pareto efficiency | Pareto efficient | Pareto optimal
+5 Atomistic competition | Atomistic
+5 Constant returns to scale
+5 Shutdown point | Shutdown condition
+5 No collusion
+6 Walrasian auctioneer :: Léon Walras's imaginary caller who announces prices and adjusts them until every market clears before anyone trades.
+x Price makers | Barriers to entry | Market power :: Features of monopoly, the opposite case.
+x Branding | Product differentiation :: Features of monopolistic competition.

@@ -1,0 +1,40 @@
+id: economics-types-of-cost
+text: Name a type of cost in economics.
+flavor: Every choice has a price, even the ones you never paid for in money. The deep keeps careful accounts.
+rules: Any named kind of cost that a first-year economics course would use, from fixed cost to sunk cost.
+section: Microeconomics
+---
+1 Fixed cost | Fixed costs | Overheads | Overhead
+1 Variable cost | Variable costs
+1 Opportunity cost
+1 Total cost | Total costs
+2 Marginal cost | MC
+2 Average cost | Average total cost | ATC | Unit cost | Cost per unit
+2 Sunk cost | Sunk costs
+2 Social cost | Total social cost | Marginal social cost
+2 Private cost | Marginal private cost
+2 External cost | Externality | Negative externality | Marginal external cost
+3 Average fixed cost | AFC
+3 Average variable cost | AVC
+3 Explicit cost | Accounting cost
+3 Implicit cost | Imputed cost
+3 Economic cost
+3 Transaction cost | Transaction costs
+3 Short-run cost | Short-run total cost
+3 Long-run average cost | LRAC | Long-run cost
+3 Menu cost | Menu costs
+4 Shoe-leather cost | Shoe leather cost
+4 Search cost | Search costs
+4 Switching cost | Switching costs
+4 Information cost | Information costs
+4 Adjustment cost | Adjustment costs
+4 Replacement cost
+4 Historical cost
+4 Semi-variable cost | Mixed cost | Semi-fixed cost
+5 Agency cost | Agency costs
+5 User cost of capital | User cost
+5 Compliance cost | Compliance costs
+5 Deadweight loss | Excess burden
+6 Opportunity cost of capital | Cost of capital :: The return a firm could have earned by putting its money elsewhere. An economist counts it as a cost even though no bill ever arrives.
+x Revenue | Total revenue | Profit | Economic profit | Normal profit :: Money coming in, or what is left over, rather than a cost.
+x Price :: What the buyer pays, not the seller's cost of making it.

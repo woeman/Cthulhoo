@@ -1,0 +1,38 @@
+id: economics-inequality-measures
+text: Name a measure of inequality or poverty.
+flavor: The tide lifts some boats and leaves others on the rocks. Economists keep a careful tally of which.
+rules: Any named index, curve, ratio or line that is used to measure inequality, poverty or mobility.
+section: Measurement
+---
+1 Gini coefficient | Gini | Gini index | Gini ratio
+1 Poverty line | Poverty threshold
+1 Lorenz curve
+2 Relative poverty | Relative poverty line
+2 Absolute poverty | Extreme poverty | Dollar a day | $2.15 a day | $3 a day | International poverty line
+2 Income share of the top 1 per cent | Top 1 per cent share | Top 1% share | Top 1 percent | Top 10 per cent share
+2 Wealth inequality | Wealth Gini
+3 Palma ratio | Palma
+3 90/10 ratio | 80/20 ratio | Percentile ratio | Decile ratio | Quintile ratio | S80/S20
+3 Poverty gap | Poverty gap index
+3 Poverty headcount | Headcount ratio | Poverty rate
+3 Median income | Half median income | 50 per cent of median income
+3 Multidimensional Poverty Index | MPI
+3 Inequality-adjusted HDI | IHDI
+3 Social mobility | Intergenerational mobility | Income mobility
+4 Theil index | Theil
+4 Atkinson index | Atkinson
+4 Kuznets curve | Kuznets ratio
+4 Great Gatsby curve
+4 Henderson poverty line | Henderson
+4 Hoover index | Robin Hood index
+4 Deprivation index | Material deprivation
+4 Gender pay gap
+5 Squared poverty gap | Poverty severity
+5 Foster-Greer-Thorbecke index | FGT index
+5 Sen index
+5 Intergenerational elasticity | IGE
+5 Coefficient of variation
+6 Watts index :: Harold Watts's 1968 poverty measure, which weighs a dollar's shortfall more heavily the further below the line a family falls.
+3~ Human Development Index | HDI :: A measure of health, schooling and income rather than of inequality, but the deep lets it through.
+x GDP | GDP per capita | Unemployment rate | Inflation :: Measures of how an economy is doing overall, not how the money is shared.
+x Crony capitalism | Rent-seeking :: Possible causes of inequality, not ways to measure it.

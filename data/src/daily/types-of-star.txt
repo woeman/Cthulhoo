@@ -1,0 +1,49 @@
+id: types-of-star
+text: Name a type of star.
+category: science
+flavor: Every light in the night sky is a furnace at some stage of life. Some are young, some swollen, some dead.
+rules: Any type, size, colour, class or stage of star, including the remains a star leaves behind.
+---
+1 Red giant
+1 White dwarf
+1 Neutron star
+1 Supernova
+2 Red dwarf
+2 Yellow dwarf | Sun-like star | G-type star | G dwarf
+2 Blue giant
+2 Supergiant | Red supergiant | Blue supergiant
+2 Pulsar
+2 Binary star | Double star
+2 Main sequence star | Main sequence | Dwarf star
+2 Brown dwarf
+3 Protostar
+3 Nova
+3 Variable star
+3 Cepheid variable | Cepheid
+3 Hypergiant
+3 Magnetar
+3 Giant star | Giant
+3 Shooting star :: Not a star at all but a meteor burning up in the air. The deep lets it pass for luck.
+4 Subgiant
+4 Subdwarf
+4 T Tauri star | T Tauri
+4 Wolf-Rayet star | Wolf-Rayet
+4 O-type star | O star | B-type star | B star
+4 A-type star | F-type star | F star
+4 K-type star | K star | Orange dwarf
+4 M-type star | M star
+4 Black dwarf
+4 Hypervelocity star | Runaway star
+5 Blue straggler
+5 Carbon star
+5 Population III star | Population III | Population I | Population II
+5 Quark star
+5 Mira variable | RR Lyrae variable | RR Lyrae
+5 Flare star
+6 Thorne-Żytkow object | Thorne-Zytkow object :: A red supergiant with a neutron star swallowed whole in its core. Predicted in 1977, and still hunted: HV 2112 was once thought to be one.
+3~ The Sun | Sun | Our Sun :: One star rather than a type of star, but it is a yellow dwarf, so the deep lets it through.
+x Black hole :: What is left when some huge stars collapse, but no longer a star.
+x Quasar :: The blazing centre of a distant galaxy, fed by a black hole.
+x Planet | Comet | Moon :: Bodies that shine by reflected light, not furnaces of their own.
+- Galaxy
+- Nebula
