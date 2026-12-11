@@ -1,0 +1,24 @@
+id: economics-market-structures
+text: Name a type of market structure.
+flavor: Count the sellers and you know the shape of the market. Count the buyers too, if you dare.
+rules: Any market structure from an economics course, named by its sellers or its buyers.
+section: Microeconomics
+---
+1 Monopoly | Pure monopoly | Single seller | One seller
+1 Perfect competition | Perfectly competitive market | Perfectly competitive | Pure competition | Perfect market
+1 Oligopoly | Few sellers
+2 Monopolistic competition | Monopolistically competitive
+2 Duopoly | Two sellers
+3 Imperfect competition
+3 Natural monopoly
+3 Monopsony | Single buyer | One buyer
+4 Oligopsony | Few buyers
+4~ Cartel :: An oligopoly that has agreed to act as one. Close enough. Counted.
+4 Contestable market | Perfectly contestable market
+4 Legal monopoly | Government monopoly | State monopoly
+5 Duopsony
+5 Dominant firm | Dominant firm model
+6 Bilateral monopoly :: One seller facing one buyer, as when a single union bargains with a single employer. The price is left to haggling.
+x Free market | Market economy | Capitalism | Mixed economy | Command economy | Planned economy :: An economic system, not a market structure.
+x Black market :: A market outside the law, not a market structure.
+x Competition :: Which kind? Name it in full.

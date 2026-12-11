@@ -401,6 +401,26 @@
   "economics-baby-costs": {
    "text": "说出一样新生儿需要买的东西。",
    "rules": "任何宝宝出生时父母需要花钱买的东西，从尿布、奶瓶到婴儿车、婴儿床和托育。"
+  },
+  "economics-market-structures": {
+   "text": "说出一种市场结构。",
+   "rules": "经济学课上讲到的任何市场结构，按卖方或买方的数量来分都可以。"
+  },
+  "economics-types-of-unemployment": {
+   "text": "说出一种失业类型。",
+   "rules": "经济学课上讲到的任何一种失业，按原因或持续时间来分都可以。"
+  },
+  "economics-elasticities": {
+   "text": "说出经济学中的一种弹性。",
+   "rules": "经济学课上测量的任何一种弹性，或描述反应强弱程度的说法。"
+  },
+  "economics-gdp-expenditure": {
+   "text": "说出支出法计算GDP时的一个组成部分。",
+   "rules": "GDP支出公式中的任何一项，用名称或字母回答都可以，也可以是其中更细的一部分。"
+  },
+  "economics-monetary-policy-tools": {
+   "text": "说出一种货币政策工具。",
+   "rules": "中央银行用来调控利率和信贷的任何工具或手段。"
   }
  }
 }

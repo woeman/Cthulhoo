@@ -6,7 +6,7 @@ Rules: Any composer of Western classical music, from medieval chant to living co
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (1100 answers)
+## Accepted now (1107 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -151,7 +151,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Ennio Morricone — Morricone
 - Howard Shore — Shore
 
-### Tier 4: obscure (139)
+### Tier 4: obscure (144)
 
 - Anton Webern — Anton von Webern | Webern
 - Alexander von Zemlinsky — Zemlinsky
@@ -286,14 +286,19 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - André Previn — Previn
 - Michael Giacchino — Giacchino
 - Ludwig Göransson — Göransson
-- Vangelis
+- Vangelis — Evangelos Odysseas Papathanassiou | Papathanassiou
 - Andrew Lloyd Webber — Lloyd Webber | Webber | Sir Andrew Lloyd Webber | Lord Lloyd Webber
 - Fritz Kreisler — Kreisler
 - Alan Menken — Menken
 - Randy Newman — Newman
 - Ferde Grofé — Grofé
+- Julius Eastman — Eastman
+- Bryce Dessner — Dessner
+- Christopher Larkin
+- Masashi Hamauzu — Hamauzu
+- Keiichi Okabe — Okabe
 
-### Tier 5: expert (826)
+### Tier 5: expert (828)
 
 - Léonin — Leoninus
 - Pérotin — Perotinus
@@ -683,7 +688,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Alex North
 - Basil Poledouris — Poledouris
 - Alan Silvestri — Silvestri
-- James Newton Howard
+- James Newton Howard — Newton Howard
 - Mychael Danna — Danna
 - Carter Burwell — Burwell
 - Angelo Badalamenti — Badalamenti
@@ -746,7 +751,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Daniel Blumberg
 - Lalo Schifrin — Schifrin
 - Ron Grainer
-- Delia Derbyshire
+- Delia Derbyshire — Derbyshire
 - Daphne Oram
 - Wendy Carlos
 - Barry Gray
@@ -774,23 +779,23 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Stewart Copeland
 - Cliff Martinez
 - C418 — Daniel Rosenfeld
-- Martin O'Donnell
-- Darren Korb
+- Martin O'Donnell — O'Donnell
+- Darren Korb — Korb
 - Mick Gordon
 - Christopher Tin
-- Akira Yamaoka
+- Akira Yamaoka — Yamaoka
 - Junichi Masuda
 - Yoko Kanno
 - Hiroyuki Sawano
 - Kenji Kawai
-- Shoji Meguro
-- Gareth Coker
+- Shoji Meguro — Meguro
+- Gareth Coker — Coker
 - Lena Raine
 - Jessica Curry
-- Jesper Kyd
+- Jesper Kyd — Kyd
 - Inon Zur
 - Yuka Kitamura
-- Motoi Sakuraba
+- Motoi Sakuraba — Sakuraba
 - David Wise
 - Franz Schreker — Schreker
 - Werner Egk — Egk
@@ -963,7 +968,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Melinda Wagner
 - Yehudi Wyner
 - Paul Moravec — Moravec
-- Gabriela Ortiz
+- Gabriela Ortiz — Ortiz
 - Susie Ibarra
 - Alfred Reed
 - Frank Ticheli — Ticheli
@@ -1121,11 +1126,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Julia Perry
 - Undine Smith Moore
 - Augusta Read Thomas
+- Maddalena Casulana — Casulana
+- Simeon ten Holt — ten Holt
 
 ### Tier 6: rare jackpots (3)
 
 - Conlon Nancarrow — Nancarrow
-- Kaikhosru Sorabji — Sorabji
+- Kaikhosru Sorabji — Sorabji | Kaikhosru Shapurji Sorabji
 - Moondog — Louis Hardin
 
 ## Refused on purpose (15)

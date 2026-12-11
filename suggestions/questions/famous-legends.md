@@ -6,7 +6,7 @@ Rules: Any well-known legend, myth or legendary person, creature, place or thing
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (199 answers)
+## Accepted now (270 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -34,7 +34,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Bigfoot — Sasquatch | Sasquach | Sasquatsch
 - Yeti — Abominable Snowman | Yetti
 - Minotaur — Minotour | Minataur | Theseus and the Minotaur | The Labyrinth
-- Hercules — Heracles | Herakles | Herculese | Hercules's labours | Labours of Hercules | Twelve Labours | Labors of Hercules | Herculies
+- Hercules — Heracles | Herakles | Herculese | Hercules's labours | Labours of Hercules | Twelve Labours | Labors of Hercules | Herculies | Twelve Labours of Hercules
 - Achilles — Achilles' heel | Achillies | Achiles | Akilles
 - Trojan War — Troy | Siege of Troy | Fall of Troy | Helen of Troy | Helen | The Iliad
 - Odyssey — Odysseus | Ulysses | Odysseous | Odyseus | Odissey
@@ -127,7 +127,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Salem witch trials — Salem witches | Salem witch | Salem
 - Harry Potter — Hogwarts | Narnia | Middle-earth | Lord of the Rings
 
-### Tier 3: known to fans (86)
+### Tier 3: known to fans (118)
 
 - Lady Godiva — Godiva
 - Davy Jones' Locker — Davy Jones | Davy Jones's Locker | Davey Jones
@@ -142,7 +142,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Gilgamesh — Epic of Gilgamesh | Gilgamish | Gilgamesh epic
 - Ra — Sun god Ra | Amun-Ra
 - Anubis — Anubus
-- Osiris — Isis and Osiris | Osirus
+- Osiris — Isis and Osiris | Osirus | Osiris and Isis
 - Mayan prophecy — 2012 prophecy | Mayan calendar | End of the world 2012 | 2012 Mayan apocalypse
 - Quetzalcoatl — Feathered Serpent | Quetzalcatl | Kukulkan
 - Easter Island heads — Moai | Easter Island statues
@@ -158,7 +158,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Avalon — Isle of Avalon | Avallon
 - Banshee — Banshees | Bean sidhe | Banchee
 - Selkies — Selkie | Silkie | Seal people
-- Pygmalion — Pygmalian | Galatea
+- Pygmalion — Pygmalian | Galatea | Pygmalion and Galatea
 - Echo — Echo and Narcissus
 - Arachne — Arachne the spider | Arachnae
 - Valkyries — Valkyrie | Valkyries riding
@@ -215,6 +215,83 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Griffin — Gryphon | Griffon
 - Manticore
 - Behemoth — Leviathan
+- Mothman
+- Jersey Devil
+- Wendigo — Windigo
+- Tantalus
+- Persephone and Hades
+- Scylla and Charybdis
+- Chimera
+- Apple of Discord — Judgment of Paris
+- John Henry
+- Pecos Bill
+- Davy Crockett
+- Siegfried — Sigurd | Nibelungenlied
+- Cú Chulainn
+- Seven Cities of Gold — Cibola
+- Baba Yaga
+- Firebird — Zhar-ptitsa
+- Queen of Sheba
+- Lilith
+- Four Horsemen of the Apocalypse
+- Jade Emperor
+- Momotarō — Peach Boy
+- Tale of the Bamboo Cutter — Princess Kaguya | Kaguya-hime
+- Amaterasu
+- Kappa
+- Tengu
+- Tanuki
+- Forty-seven Ronin
+- Mahabharata
+- Naga
+- Thunderbird
+- Skinwalker
+- Eye of Horus
+
+### Tier 4: obscure (30)
+
+- Lorelei
+- Wild Hunt
+- Children of Lir
+- Spring-heeled Jack
+- Black Shuck
+- Prester John
+- Wandering Jew
+- Pope Joan
+- Koschei the Deathless — Koschei
+- Roc
+- Legend of the White Snake — White Snake
+- Cowherd and the Weaver Girl
+- Pangu
+- Nuwa
+- Urashima Tarō
+- Yamata no Orochi — Orochi
+- Yuki-onna
+- Kuchisake-onna — Slit-Mouthed Woman
+- Garuda
+- Gumiho — Kumiho
+- Mami Wata
+- Tiddalik — Tiddalik the Frog
+- Menehune
+- Taniwha
+- Raven Steals the Sun
+- Sedna
+- Kokopelli
+- Hyperborea
+- Thule — Ultima Thule
+- Oak Island Money Pit — Oak Island
+
+### Tier 5: expert (9)
+
+- Tam Lin
+- Dangun — Tangun
+- Popocatépetl and Iztaccíhuatl
+- White Buffalo Calf Woman
+- Lyonesse
+- Ys — Ker-Ys
+- Kitezh — Invisible City of Kitezh
+- City of Brass
+- Barbarossa
 
 ### Tier 6: rare jackpots (2)
 

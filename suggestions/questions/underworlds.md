@@ -6,7 +6,7 @@ Rules: Any realm of the dead, heaven, hell or paradise from myth, folklore or re
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (213 answers)
+## Accepted now (217 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -19,7 +19,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Valhalla — Valhöll | Walhalla | Hall of the Slain | Valhall | Odin's hall | Hall of Odin | Viking heaven | Norse heaven
 - Elysium — Elysian Fields | Elysian Plain | Elysion | Fields of Elysium | Champs Élysées | Greek heaven
 - Paradise — Paradiso | Earthly Paradise
-- Limbo — Limbo of the Fathers | Limbo of Infants | Limbus | Limbo of the Patriarchs | Limbus patrum
+- Limbo — Limbo of the Fathers | Limbo of Infants | Limbus | Limbo of the Patriarchs | Limbus patrum | Limbus Infantium
 
 ### Tier 2: common (20)
 
@@ -44,24 +44,24 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Asgard
 - Nirvana — Nibbana | Parinirvana
 
-### Tier 3: known to fans (28)
+### Tier 3: known to fans (29)
 
 - Erebus — Erebos
 - Isles of the Blessed — Islands of the Blessed | Fortunate Isles | Blessed Isles | Makaron Nesoi | Isles of the Blest | Fortunate Islands | Happy Isles
 - Fólkvangr — Folkvang | Fólkvangar | Sessrúmnir | Freyja's field | Freyja's hall
 - Niflheim — Niflhel | Niflheimr | Nifelheim | Niflheimur
 - Annwn — Annwfn | Annwyn | Annwvyn | Welsh otherworld
-- Mag Mell — Magh Meall | Plain of Delight | Mag Meld | Moy Mell | Tír na mBeo | Land of the Living | Mag Mor
+- Mag Mell — Magh Meall | Plain of Delight | Mag Meld | Moy Mell | Tír na mBeo | Land of the Living | Mag Mor | Plain of Joy
 - Otherworld — Celtic Otherworld | Irish Otherworld | Fairyland | Elfland | Elfame | Elphame | Faerie | Land of Faerie | Fairy realm | Sídhe
 - Irkalla — Kur | Arallu | Kigal | Kurnugi | Kurnugea | Ersetu | Land of No Return | Mesopotamian underworld | Babylonian underworld | Sumerian underworld | Arali | House of Dust
 - Abraham's bosom — Bosom of Abraham | Abraham's side
 - Lake of fire — Lake of fire and brimstone | Lake of burning sulphur | Lake of burning sulfur
 - Seventh heaven — Seven heavens | Arabot | Araboth
 - Barzakh — Barzak | Al-Barzakh | Barzach
-- Yamaloka — Yamalok | Yamapuri | Yampuri | Yama's realm | Yamlok
+- Yamaloka — Yamalok | Yamapuri | Yampuri | Yama's realm | Yamlok | Samyamani
 - Vaikuntha — Vaikunth | Vaikunta | Vaikuntham | Vishnuloka | Vaikunth Dham
 - Patala — Pathala | Paatal | Patal Lok | Patalaloka | Paatal Lok | Patal
-- Pure Land — Sukhavati | Western Paradise | Gokuraku | Jodo | Land of Bliss | Western Pure Land | Amitabha's Pure Land | Jile Shijie | Jile Jingtu | Land of Ultimate Bliss | Gokuraku Jōdo
+- Pure Land — Sukhavati | Western Paradise | Gokuraku | Jodo | Land of Bliss | Western Pure Land | Amitabha's Pure Land | Jile Shijie | Jile Jingtu | Land of Ultimate Bliss | Gokuraku Jōdo | Jingtu
 - Bardo — Bardo state | Intermediate state | Antarabhava | Tibetan Bardo
 - Diyu — Ti-yu | Chinese hell | Ten Courts of Hell | Ten Courts of Yama | Yinjian | Difu | Eighteen levels of hell | Eighteen Hells | Chinese underworld
 - Huangquan — Yellow Springs | Huang-ch'üan | Nine Springs | Jiuquan
@@ -74,13 +74,14 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Hawaiki — Havaiki | Hawaiiki | Hawaiki-nui | Hawaki | Hawaik
 - Davy Jones's Locker — Davy Jones' Locker | Davy Jones | Davey Jones's Locker
 - Moksha — Mukti | Kaivalya
+- Tian — Chinese heaven
 
 ### Tier 4: obscure (55)
 
 - Avernus — Lake Avernus | Averno
 - Orcus — Orkos
 - Dis — City of Dis
-- Amenti — Amentet | Imentet
+- Amenti — Amentet | Imentet | Amenthes
 - Hall of Two Truths — Hall of Ma'at | Hall of Judgement | Hall of the Two Truths | Hall of Judgment
 - Dilmun — Tilmun | Telmun
 - Olam Ha-Ba — World to Come | Olam Habah
@@ -133,7 +134,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Astral plane — Astral realm | Astral world
 - Te Rēinga — Rēinga | Te Rerenga Wairua | Rerenga Wairua | Cape Reinga
 
-### Tier 5: expert (100)
+### Tier 5: expert (103)
 
 - Leuke — White Island | Leuce
 - Field of Offerings — Sekhet-Hetepet | Sekhet Hetep | Field of Hetep
@@ -159,7 +160,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tamisra — Tamishra | Andhatamisra
 - Siddhashila — Siddhaloka | Siddhsila | Isatpragbhara
 - Trāyastriṃśa — Trayastrimsha | Tavatimsa | Heaven of the Thirty-Three
-- Ne-no-kuni — Ne-no-katasu-kuni | Root Country
+- Ne-no-kuni — Ne-no-katasu-kuni | Root Country | Land of Roots
 - Sai no Kawara — Sai River beach
 - Tamag — Tamu | Tamuk
 - Uçmag — Uchmag | Uçmak
@@ -235,6 +236,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Tlillan-Tlapallan
 - Waieruwar
 - Coaybay — Coaibai | Coaybai
+- Ala Mmuo
+- Sand Hills
+- Flath Innis — Noble Island
 
 ### Tier 6: rare jackpots (2)
 

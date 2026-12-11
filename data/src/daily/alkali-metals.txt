@@ -1,0 +1,15 @@
+id: alkali-metals
+text: Name an alkali metal.
+category: science
+flavor: Drop them in water and they fizz, burn or burst. The deep keeps them well away.
+rules: Any element of group 1 of the periodic table except hydrogen, by its name or its symbol.
+---
+1 Sodium | Na | Natrium
+1 Potassium | K | Kalium
+1 Lithium | Li
+3 Caesium | Cesium | Cs
+3 Rubidium | Rb
+6 Francium | Fr :: So rare and short-lived that only about an ounce is thought to exist in the Earth's crust at any moment. Found in 1939 by Marguerite Perey.
+x Hydrogen | H :: It sits at the top of group 1, but it is not an alkali metal.
+x Calcium | Magnesium | Beryllium | Barium | Strontium | Radium :: An alkaline earth metal, one group along.
+x Alkaline | Alkali | Lye | Caustic soda :: The deep wants an element.

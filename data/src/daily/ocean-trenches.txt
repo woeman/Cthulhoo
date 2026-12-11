@@ -1,0 +1,38 @@
+id: ocean-trenches
+text: Name an ocean trench.
+category: geography
+flavor: Where one plate of the Earth slides beneath another, the floor opens into the dark.
+rules: Any named trench in the ocean floor, in any ocean, with or without the word trench.
+---
+1 Mariana Trench | Marianas Trench | Mariana | Marianas
+2 Puerto Rico Trench | Puerto Rico
+2 Java Trench | Sunda Trench | Java | Sunda
+3 Tonga Trench | Tonga
+3 Kermadec Trench | Kermadec
+3 Japan Trench | Japan
+3 Philippine Trench | Philippines Trench | Mindanao Trench | Philippine | Philippines
+3 Peru-Chile Trench | Atacama Trench | Chile Trench | Peru Trench | Peru-Chile | Atacama
+3 Aleutian Trench | Aleutian
+3~ Challenger Deep :: The deepest point of a trench rather than the trench itself. The deep counts it.
+4 Kuril-Kamchatka Trench | Kuril Trench | Kurile Trench | Kamchatka Trench | Kuril-Kamchatka | Kuril | Kurile
+4 Izu-Bonin Trench | Izu-Ogasawara Trench | Izu Trench | Bonin Trench | Izu-Bonin
+4 South Sandwich Trench | South Sandwich
+4 Middle America Trench | Acapulco Trench | Central America Trench | Middle America
+4 Hellenic Trench | Hellenic
+4 Ryukyu Trench | Nansei-Shoto Trench | Ryukyu
+4~ Cayman Trough | Cayman Trench | Cayman :: A trough torn open by sliding plates, not a trench, though many atlases call it one. Counted.
+5 Yap Trench | Yap
+5 Palau Trench | Palau
+5 New Hebrides Trench | Vanuatu Trench | New Hebrides
+5 New Britain Trench | New Britain
+5 Bougainville Trench | Bougainville
+5 San Cristobal Trench | Solomon Trench
+5 Manila Trench | Manila
+5 Hikurangi Trench | Hikurangi Trough | Hikurangi
+5 Puysegur Trench | Puysegur
+5~ Diamantina Trench | Diamantina Deep | Diamantina Fracture Zone | Diamantina :: A fracture zone rather than a trench, far off Western Australia. Counted.
+6 Romanche Trench | Romanche Fracture Zone | Romanche Gap | Romanche :: Named for a French ship of 1883, it cuts across the Mid-Atlantic Ridge near the equator and lets cold Antarctic water through.
+x Mid-Atlantic Ridge | Mid-ocean ridge | Ridge :: A ridge, where the sea floor rises. The opposite of a trench.
+x Grand Canyon | Great Rift Valley | Rift Valley | Dead Sea :: On dry land, not under the sea.
+x Bermuda Triangle :: A legend, not a trench. Its waters are deep, but not that deep.
+x Pacific | Pacific Ocean | Atlantic | Indian Ocean | Ring of Fire :: An ocean or a region. Which trench?

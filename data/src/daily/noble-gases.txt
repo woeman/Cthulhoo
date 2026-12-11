@@ -1,0 +1,17 @@
+id: noble-gases
+text: Name a noble gas.
+category: science
+flavor: They will not bond with anything. The deep understands the feeling.
+rules: Any element of group 18 of the periodic table, by its name or its symbol.
+---
+1 Helium | He
+1 Neon | Ne
+2 Argon | Ar
+2 Krypton | Kr
+3 Xenon | Xe
+4 Radon | Rn
+6 Oganesson | Og | Ununoctium | Uuo | Element 118 :: Only a handful of its atoms have ever been made, each gone in about a millisecond. It may not even be a gas.
+x Hydrogen | Oxygen | Nitrogen | Chlorine | Fluorine | Carbon dioxide | Methane :: A gas, but not a noble one.
+x Radium :: A radioactive metal. The gas it decays into is the one you want.
+x Kryptonite :: Superman's bane, not an element.
+x Gold | Silver | Platinum | Noble metal :: A noble metal. The deep asked for a gas.

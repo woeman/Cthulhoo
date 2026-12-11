@@ -1,0 +1,29 @@
+id: economics-monetary-policy-tools
+text: Name a tool of monetary policy.
+flavor: The central bank pulls a lever far above. Down here, the current changes.
+rules: Any tool or instrument a central bank uses to steer interest rates and lending.
+section: Macroeconomics
+---
+1 Interest rates | Interest rate | Cash rate | Official cash rate | Policy rate | Official interest rate | Base rate | Bank rate | Federal funds rate | Fed funds rate | Target rate | Rate cuts | Rate hikes
+1 Quantitative easing | QE | Money printing | Printing money
+2 Open market operations | Open market operation | OMO | Buying bonds | Selling bonds | Bond buying
+2 Reserve requirements | Reserve requirement | Required reserves | Reserve ratio | Cash reserve ratio
+2 Forward guidance
+3 Discount rate | Discount window | Lending facility | Standing lending facility | Lender of last resort
+3 Quantitative tightening | QT
+3 Negative interest rates | Negative interest rate | Negative rates
+3 Yield curve control | YCC | Yield target
+3 Exchange rate intervention | Currency intervention | Foreign exchange intervention | FX intervention
+3 Repurchase agreements | Repurchase agreement | Repo | Repos | Reverse repo
+3~ Inflation targeting | Inflation target :: A target rather than a tool, but every lever is pulled for it. Counted.
+3~ Money supply | Monetary targeting :: What the tools steer rather than a tool itself. Counted.
+4 Interest on reserves | Interest on reserve balances | Interest on excess reserves | Exchange settlement rate
+4 Term Funding Facility | TFF | Funding for Lending Scheme | Term lending
+4 Deposit facility | Standing deposit facility
+4 Credit controls | Credit ceilings | Lending limits
+4 Moral suasion | Jawboning
+4 Macroprudential policy | Macroprudential | Loan-to-value limits | LVR limits | Capital requirements
+5 Operation Twist
+6 Helicopter money | Helicopter drop :: Milton Friedman's thought experiment of 1969: new money dropped from a helicopter. Often proposed, but no central bank has truly done it.
+x Government spending | Taxes | Tax cuts | Taxation | Budget | Fiscal policy | Stimulus payments :: That is fiscal policy, set by the government, not the central bank.
+x Tariffs | Tariff | Quotas :: Trade policy, not monetary policy.

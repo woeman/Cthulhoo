@@ -1,0 +1,25 @@
+id: economics-types-of-unemployment
+text: Name a type of unemployment.
+flavor: Some are between jobs, some are between seasons, and some were left behind when the work moved on.
+rules: Any kind of unemployment an economics course names, by its cause or by how long it lasts.
+section: Macroeconomics
+---
+1 Frictional | Frictional unemployment | Search unemployment
+1 Structural | Structural unemployment
+1 Cyclical | Cyclical unemployment | Demand-deficient | Demand-deficient unemployment | Deficient-demand | Keynesian unemployment
+2 Seasonal | Seasonal unemployment
+2 Long-term unemployment | Long-term
+2 Hidden unemployment | Hidden | Disguised unemployment | Disguised | Discouraged workers | Discouraged worker
+3~ Underemployment | Underemployed :: A job, just not enough of one. Not strictly unemployment. Counted.
+3~ Natural rate of unemployment | Natural unemployment | Natural rate | Natural | NAIRU :: A rate rather than a kind, but it is the frictional and structural kinds together. Counted.
+3 Voluntary | Voluntary unemployment
+3 Involuntary | Involuntary unemployment
+3 Technological | Technological unemployment | Automation
+4 Classical | Classical unemployment | Real-wage | Real-wage unemployment
+4 Youth unemployment | Youth
+4 Regional unemployment | Regional
+5 Residual unemployment | Residual
+5 Casual unemployment | Casual
+5 Short-term unemployment | Short-term
+6 Wait unemployment :: Workers queue for scarce jobs paid above the market wage, and wait rather than take worse work. A term from labour economics.
+x Inflation | Recession | Unemployment rate | Dole | JobSeeker | Unemployment benefits :: Linked to unemployment, but not a kind of it.

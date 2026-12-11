@@ -1,0 +1,23 @@
+id: phases-of-the-moon
+text: Name a phase of the Moon.
+category: science
+flavor: It shows us a different face each night. It is always the same face.
+rules: Any of the eight named phases, the plain names people use for them, or an old name for a thin crescent.
+---
+1 Full moon | Full
+1 New moon | New | Dark moon
+1 Crescent | Crescent moon
+1 Half moon | Half
+2 Quarter moon | Quarter
+2 First quarter | First quarter moon
+2 Last quarter | Third quarter | Last quarter moon | Third quarter moon
+2 Waxing crescent | Waxing crescent moon
+2 Waning crescent | Waning crescent moon
+3 Gibbous | Gibbous moon
+3 Waxing gibbous | Waxing gibbous moon
+3 Waning gibbous | Waning gibbous moon
+5 Young moon
+5 Old moon
+6 Hilal :: The Arabic name for the first thin crescent after the new moon. Its sighting begins each month of the Islamic calendar.
+x Blue moon | Supermoon | Blood moon | Harvest moon | Hunter's moon | Lunar eclipse | Eclipse | Micromoon :: A kind of Moon, but not one of its phases.
+x Waxing | Waning :: Waxing or waning what? Name the whole phase.
