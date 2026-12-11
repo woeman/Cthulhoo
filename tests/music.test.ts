@@ -5,9 +5,9 @@ import { MUSIC_CHANGE, MUSIC_LUFS, MUSIC_OVERLAP, MUSIC_SETTLE, MUSIC_TRACKS, MU
 const FILES = Object.keys(import.meta.glob('/public/music/*.mp3')).map((f) => f.split('/').pop());
 
 describe('the music beds', () => {
-  it('has two tracks for each place, and every file is in the game', () => {
+  it('has at least two tracks for each place, and every file is in the game', () => {
     for (const place of ['surface', 'middepths', 'abyss', 'seance'] as const) {
-      expect(MUSIC_TRACKS.filter((t) => t.place === place)).toHaveLength(2);
+      expect(MUSIC_TRACKS.filter((t) => t.place === place).length).toBeGreaterThanOrEqual(2);
     }
     expect([...FILES].sort()).toEqual(MUSIC_TRACKS.map((t) => t.file).sort());
   });
@@ -49,6 +49,14 @@ describe('the music beds', () => {
     expect(nextTrack('abyss', null, () => 0.99)).toBe(b);
     // A track of another place says nothing about this one.
     expect(nextTrack('abyss', MUSIC_TRACKS[0], () => 0.99)).toBe(b);
+  });
+
+  it('never plays the same mid-depths track twice running', () => {
+    const own = MUSIC_TRACKS.filter((t) => t.place === 'middepths');
+    expect(own.length).toBe(4);
+    for (const last of own) {
+      for (const r of [0, 0.3, 0.6, 0.99]) expect(nextTrack('middepths', last, () => r)).not.toBe(last);
+    }
   });
 });
 
