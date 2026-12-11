@@ -1,0 +1,52 @@
+id: ocean-currents
+text: Name an ocean current.
+category: geography
+flavor: Rivers inside the sea. Some carry warmth north. Some carry what fell in, a very long way.
+rules: Any named ocean current or current system, warm or cold, at the surface or in the deep.
+---
+1 Gulf Stream
+2 East Australian Current | EAC
+2 Humboldt Current | Peru Current | Humboldt
+2 North Atlantic Drift | North Atlantic Current
+3 Antarctic Circumpolar Current | Circumpolar Current | West Wind Drift | ACC
+3 Kuroshio Current | Kuroshio | Japan Current | Black Current
+3 California Current
+3 Labrador Current
+3 Canary Current
+3 Benguela Current | Benguela
+3 Agulhas Current | Agulhas
+3 Brazil Current
+3 Leeuwin Current | Leeuwin
+3 Oyashio Current | Oyashio | Kurile Current | Kuril Current
+3 North Equatorial Current
+3 South Equatorial Current
+3 Equatorial Counter Current | Equatorial Countercurrent | North Equatorial Countercurrent | Counter current
+3~ Thermohaline circulation | Global conveyor belt | Ocean conveyor belt | Great Ocean Conveyor | Conveyor belt :: A whole circulation more than a single current, but the biggest one there is. Counted.
+2~ Rip current | Rip | Riptide | Rip tide | Undertow :: A beach's current, not the ocean's. Counted, as it carries you out.
+3~ Tidal current | Tidal stream | Tide | Tides :: The tide's coming and going, rather than a current with a name. Counted.
+4~ El Niño | El Nino :: First the fishermen's name for a warm current off Peru near Christmas, now a whole climate pattern. Counted.
+4 Atlantic Meridional Overturning Circulation | AMOC | Meridional overturning circulation
+4 Falkland Current | Falklands Current | Malvinas Current
+4 Alaska Current
+4 Somali Current
+4 Mozambique Current
+4 Norwegian Current
+4 East Greenland Current
+4 West Greenland Current
+4 Irminger Current
+4 West Australian Current
+4 Florida Current
+4 Loop Current
+4 Caribbean Current
+4 Antilles Current
+4 North Pacific Current | North Pacific Drift
+4 Guinea Current
+4 Portugal Current
+4 Aleutian Current | Subarctic Current
+4 Indonesian Throughflow
+4 Cromwell Current | Equatorial Undercurrent | Pacific Equatorial Undercurrent
+5 Deep Western Boundary Current
+6 Lomonosov Current | Atlantic Equatorial Undercurrent :: The Atlantic's undercurrent at the equator, flowing east beneath the surface against the trade winds. Soviet scientists found it in 1959.
+x Jet stream | Trade winds | Monsoon | Westerlies :: A wind, not a current in the sea.
+x La Niña | La Nina :: A cold phase of a climate pattern, not a current of its own.
+- Gulf of Mexico | Gulf of Guinea

@@ -1,0 +1,42 @@
+id: seabed-features
+text: Name a feature of the ocean floor.
+category: geography
+flavor: Mountains no one has climbed and plains no one has walked. Something has, though.
+rules: Any landform, deposit or habitat found on the sea floor, from the continental shelf to the deepest trench.
+---
+1 Trench | Ocean trench
+1 Coral reef | Reef | Coral
+1 Continental shelf | Shelf
+2 Mid-ocean ridge | Mid-Atlantic Ridge | Oceanic ridge | Spreading ridge | Ridge
+2 Seamount | Underwater mountain | Undersea mountain | Submarine mountain
+2 Abyssal plain
+2 Hydrothermal vent | Vent | Black smoker | White smoker | Thermal vent | Hydrothermal chimney
+2 Continental slope
+2 Underwater volcano | Submarine volcano | Volcano
+2 Sandbank | Sandbar | Sand bar | Shoal | Bank
+3~ Shipwreck | Wreck :: Made by people, not the planet, but it lies on the floor all the same. Counted.
+3 Continental rise
+3 Submarine canyon | Underwater canyon | Canyon
+3 Guyot | Tablemount
+3 Rift valley | Rift
+3 Fracture zone | Transform fault
+3 Abyssal hill | Abyssal hills
+3 Cold seep | Seep | Methane seep
+3 Ocean basin | Basin
+3 Oceanic plateau | Submarine plateau | Plateau
+3 Seagrass meadow | Seagrass bed | Seagrass
+3~ Atoll :: Mostly a ring of reef at the surface, but it stands on the floor. Counted.
+4 Ooze | Pelagic ooze | Calcareous ooze | Siliceous ooze
+4 Brine pool | Underwater lake | Undersea lake
+4 Mud volcano
+4 Pockmark
+4 Abyssal fan | Submarine fan | Deep-sea fan
+4 Manganese nodules | Nodules | Polymetallic nodules
+4 Trough
+4 Knoll
+4 Escarpment | Scarp
+4 Pillow lava
+4 Cold-water coral | Deep-sea coral
+6 Whale fall :: A whale's body on the sea floor can feed a crowd of creatures for decades. Some of them live nowhere else.
+x Iceberg | Island | Wave | Tide | Kelp | Kelp forest :: Not on the sea floor.
+x Atlantis | R'lyeh :: A city of legend. The deep neither confirms nor denies.

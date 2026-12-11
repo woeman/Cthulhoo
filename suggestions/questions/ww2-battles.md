@@ -6,7 +6,7 @@ Rules: Any battle, siege, campaign or named military operation of 1939 to 1945, 
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (404 answers)
+## Accepted now (431 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -52,7 +52,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Warsaw Uprising — Warsaw Rising | Powstanie warszawskie | Warsaw | Battle of Warsaw
 - Atomic bombings of Hiroshima and Nagasaki — Hiroshima | Nagasaki | Bombing of Hiroshima | Atomic bombing of Hiroshima | Bombing of Nagasaki | Operation Centerboard | Atomic bombing of Nagasaki | Hiroshima and Nagasaki | Atomic bombings
 
-### Tier 3: known to fans (50)
+### Tier 3: known to fans (55)
 
 - Omaha Beach — Bloody Omaha | Omaha
 - Utah Beach — Utah
@@ -61,7 +61,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle of Caen — Operation Charnwood | Battle for Caen | Caen
 - Falaise Pocket — Battle of the Falaise Pocket | Falaise Gap | Battle of Falaise | Operation Tractable | Falaise
 - Liberation of Paris — Battle for Paris | Battle of Paris | Paris 1944 | Paris
-- Operation Dragoon — Allied invasion of southern France | Operation Anvil | Dragoon
+- Operation Dragoon — Allied invasion of southern France | Operation Anvil | Dragoon | Invasion of Southern France
 - Battle of Hürtgen Forest — Hurtgen Forest | Hürtgenwald | Battle of the Hürtgen Forest | Battle for Hürtgen Forest | Battle of Hurtgen | Battle of the Hurtgen
 - Battle of Remagen — Remagen | Ludendorff Bridge | Bridge at Remagen | Remagen Bridge | Battle for Remagen
 - Dieppe Raid — Operation Jubilee | Battle of Dieppe | Dieppe | Raid on Dieppe
@@ -81,7 +81,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Operation Bagration — Belorussian Offensive | Byelorussian Offensive | Bagration
 - Battle of the Philippine Sea — Great Marianas Turkey Shoot | Marianas Turkey Shoot | Philippine Sea | Battle for the Philippine Sea
 - Battle of Saipan — Saipan | Battle for Saipan
-- Battle of Peleliu — Peleliu | Battle for Peleliu
+- Battle of Peleliu — Peleliu | Battle for Peleliu | Operation Stalemate II
 - Battle of Tarawa — Tarawa Atoll | Operation Galvanic | Battle of Betio | Tarawa | Battle for Tarawa
 - Battle of Wake Island — Wake Island | Battle for Wake Island
 - Battle of Bataan — Bataan | Battle for Bataan
@@ -104,8 +104,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Siege of Bastogne — Bastogne | Battle of Bastogne
 - Bombing of Dresden — Dresden | Firebombing of Dresden | Operation Thunderclap | Raid on Dresden
 - Operation Valkyrie — Valkyrie | 20 July plot | July Plot | Bomb plot
+- Vienna Offensive — Battle of Vienna | Siege of Vienna 1945
+- Fall of the Philippines — Philippines campaign 1941-42
+- Battle of Java
+- Battle for Henderson Field — Battle of Henderson Field | Henderson Field
+- Raid at Cabanatuan — Great Raid | Cabanatuan Raid | Raid on Cabanatuan
 
-### Tier 4: obscure (112)
+### Tier 4: obscure (134)
 
 - Gold Beach — Gold
 - Sword Beach — Sword
@@ -149,7 +154,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle of Brest Fortress — Defence of Brest Fortress | Brest Fortress | Battle for Brest Fortress
 - Siege of Odessa — Odessa | Battle of Odessa
 - Case Blue — Fall Blau | Operation Blue
-- Battle of the Caucasus — Caucasus | Operation Edelweiss | Battle for the Caucasus
+- Battle of the Caucasus — Caucasus | Operation Edelweiss | Battle for the Caucasus | Caucasus Campaign
 - Operation Mars — Mars
 - Battles of Rzhev — Rzhev | Rzhev meat grinder | Battle of Rzhev
 - Battle of Prokhorovka — Prokhorovka | Battle for Prokhorovka
@@ -166,7 +171,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle off Samar — Samar | Battle of Samar | Taffy 3
 - Battle of Tinian — Tinian | Battle for Tinian
 - Battle of Guam — Guam | Battle of Guam 1941 | Battle of Guam 1944 | Battle for Guam
-- Battle of Kwajalein — Kwajalein | Battle for Kwajalein
+- Battle of Kwajalein — Kwajalein | Battle for Kwajalein | Operation Flintlock
 - Battle of Corregidor — Corregidor | Battle for Corregidor
 - Battle of Manila — Manila | Battle of Manila 1945 | Liberation of Manila | Battle for Manila
 - Battle of Luzon — Luzon | Battle for Luzon
@@ -197,7 +202,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle of the Ruhr — Battle for the Ruhr | Battle of Ruhr
 - Big Week — Operation Argument
 - Schweinfurt–Regensburg mission — Schweinfurt raid | Regensburg raid | Black Thursday | Raid on Schweinfurt | Schweinfurt
-- Operation Tidal Wave — Ploiești raid | Raid on Ploiești | Ploiești | Tidal Wave
+- Operation Tidal Wave — Ploiești raid | Raid on Ploiești | Ploiești | Tidal Wave | Bombing of Ploesti
 - Siege of Warsaw — Siege of Warsaw 1939 | Defence of Warsaw | Battle of Warsaw 1939
 - Battle of the Bzura — Bzura | Battle for the Bzura | Battle of Bzura
 - Battle of Westerplatte — Westerplatte | Battle for Westerplatte
@@ -219,6 +224,28 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Solomon Islands campaign — Solomons campaign | Solomon Islands | Solomons
 - Philippines campaign — Liberation of the Philippines
 - Battle of Kota Bharu — Kota Bharu | Kota Baru | Landing at Kota Bharu
+- Operation Lumberjack
+- Battle of Gembloux — Gembloux
+- Operation Lüttich — Mortain Counterattack
+- Battle of St. Vith — Saint-Vith | St Vith | Battle of Saint Vith
+- Battle of Elsenborn Ridge — Elsenborn Ridge
+- Operation Grenade
+- Operation Perch
+- Battle of Nuremberg
+- Battle of Tolvajärvi — Tolvajarvi
+- Battle of Brody — Battle of Dubno | Battle of Brody-Dubno | Battle of Dubno-Lutsk-Brody
+- Battle of Voronezh — Voronezh
+- Operation Kutuzov
+- Operation Polkovodets Rumyantsev — Belgorod-Kharkov Offensive
+- Lvov-Sandomierz Offensive — Lvov-Sandomierz Operation | Lviv-Sandomierz Offensive
+- Battle of Tannenberg Line — Tannenberg Line
+- Battle of Pindus
+- Battle of Gela
+- Operation Slapstick
+- Battle of Rimini
+- Battle of the Neretva — Neretva | Fourth Enemy Offensive
+- Battle of the Sutjeska — Sutjeska | Fifth Enemy Offensive | Case Black
+- Battle of Vella Gulf — Vella Gulf
 
 ### Tier 5: expert (203)
 
@@ -249,7 +276,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Operation Tungsten — Tungsten
 - Operation Catechism — Sinking of the Tirpitz | Tirpitz | Catechism
 - Battle of the Barents Sea — Barents Sea | Battle for the Barents Sea
-- Battle of Calabria — Calabria | Battle for Calabria
+- Battle of Calabria — Calabria | Battle for Calabria | Punta Stilo | Battle of Punta Stilo
 - Battle of Cape Spartivento — Cape Spartivento | Battle for Cape Spartivento
 - Battles of Sirte — Sirte | First Battle of Sirte | Second Battle of Sirte | Battle of Sirte
 - Battle of Beda Fomm — Beda Fomm | Battle for Beda Fomm
@@ -283,7 +310,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Operation Little Saturn — Little Saturn
 - Demyansk Pocket — Demyansk | Battle of the Demyansk Pocket | Demyansk Gap | Battle of Demyansk
 - Kholm Pocket — Kholm | Battle of the Kholm Pocket | Kholm Gap | Battle of Kholm
-- Kamenets-Podolsky Pocket — Kamenets-Podolsky | Battle of the Kamenets-Podolsky Pocket | Kamenets-Podolsky Gap
+- Kamenets-Podolsky Pocket — Kamenets-Podolsky | Battle of the Kamenets-Podolsky Pocket | Kamenets-Podolsky Gap | Hube's Pocket
 - Battle of Narva — Narva | Battle for Narva
 - Jassy–Kishinev offensive — Iasi | Jassy | Battle of Iasi
 - Battle of Debrecen — Debrecen | Battle for Debrecen
@@ -303,7 +330,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Battle of Cape Esperance — Cape Esperance | Battle for Cape Esperance
 - Battle of Tassafaronga — Tassafaronga | Battle for Tassafaronga
 - Battle of Edson's Ridge — Bloody Ridge | Battle of Bloody Ridge | Edson's Ridge | Battle for Edson's Ridge
-- Battle of the Tenaru — Tenaru | Battle for the Tenaru | Battle of Tenaru
+- Battle of the Tenaru — Tenaru | Battle for the Tenaru | Battle of Tenaru | Alligator Creek | Battle of Alligator Creek
 - Battle of Angaur — Angaur | Battle for Angaur
 - Battle of Makin — Makin | Battle for Makin
 - Battle of Eniwetok — Eniwetok | Battle for Eniwetok
@@ -351,7 +378,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - First Battle of Ruweisat Ridge — Battle of Ruweisat Ridge | Ruweisat Ridge
 - Battle of Takrouna — Takrouna | Battle for Takrouna
 - Sinking of HMS Glorious — HMS Glorious | Operation Juno
-- Operation Hailstone — Attack on Truk | Truk Lagoon raid | Battle of Truk Lagoon | Truk | Hailstone
+- Operation Hailstone — Attack on Truk | Truk Lagoon raid | Battle of Truk Lagoon | Truk | Hailstone | Truk Raid
 - Battle of Saint-Lô — Saint-Lô | St Lo | Battle for Saint-Lô
 - Battle of the Hedgerows — Hedgerow fighting | Bocage fighting | Hedgerows | Battle for the Hedgerows
 - Saar Offensive — Saar offensive of 1939 | French invasion of the Saar

@@ -1,0 +1,18 @@
+id: countries-bordering-germany
+text: Name a country that shares a land border with Germany.
+category: geography
+flavor: Nine neighbours press against its borders from every side but the north sea-wind.
+rules: Any of the nine countries with a land border with Germany today.
+---
+1 France | French Republic | République française
+1 Poland | Polska | Republic of Poland
+1 Austria | Österreich | Republic of Austria
+1 Netherlands | Holland | Holand | Nederland | Kingdom of the Netherlands | The Netherlands
+2 Switzerland | Swiss Confederation | Schweiz | Suisse | Svizzera | Helvetia
+2 Czech Republic | Czechia | Czech | Česko | Česká republika
+2 Belgium | Belgique | België | Kingdom of Belgium
+3 Denmark | Danmark | Kingdom of Denmark
+6 Luxembourg | Luxemburg | Lëtzebuerg | Grand Duchy of Luxembourg :: Where the Moselle, Sauer and Our rivers divide them, Germany and Luxembourg own the water together, a shared condominium since 1816.
+4~ Czechoslovakia :: It held this border until 1993. Its western half still does. The deep counts it.
+x Germany | Deutschland | Prussia | Bavaria :: Which neighbour? The deep wants a country across the border.
+x Italy | Hungary | Slovakia | Slovenia | Liechtenstein | Sweden | Norway | Lithuania | Russia | United Kingdom | UK | Britain :: Close to Germany, but no shared land border.

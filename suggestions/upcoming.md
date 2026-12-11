@@ -2,92 +2,92 @@
 
 Each day's dive has seven questions, the same for every player on that local date. Soonest first.
 
-## Sunday, 29 November 2026
+## Friday, 11 December 2026
 
-1. [Name a dead or extinct language.](questions/dead-languages.md) (`dead-languages`, 356 answers so far)
-2. [Name a country with a Mediterranean coastline.](questions/mediterranean-countries.md) (`mediterranean-countries`, 22 answers so far)
-3. [Name a play by William Shakespeare.](questions/shakespeare-plays.md) (`shakespeare-plays`, 40 answers so far)
-4. [Name a board game.](questions/board-games.md) (`board-games`, 365 answers so far)
-5. [Name a card of the tarot's Major Arcana.](questions/tarot-major-arcana.md) (`tarot-major-arcana`, 22 answers so far)
-6. [Name a vegetable.](questions/vegetables.md) (`vegetables`, 224 answers so far)
-7. [Name a republic of the Soviet Union.](questions/soviet-republics.md) (`soviet-republics`, 17 answers so far)
+1. [Name a US national park.](questions/us-national-parks.md) (`us-national-parks`, 64 answers so far)
+2. [Name a type of dumpling.](questions/dumplings.md) (`dumplings`, 151 answers so far)
+3. [Name a crustacean.](questions/crustaceans.md) (`crustaceans`, 261 answers so far)
+4. [Name a golfer who has won a major championship.](questions/golf-major-champions.md) (`golf-major-champions`, 382 answers so far)
+5. [Name a film directed by Alfred Hitchcock.](questions/hitchcock-films.md) (`hitchcock-films`, 60 answers so far)
+6. [Name a treaty.](questions/treaties.md) (`treaties`, 564 answers so far)
+7. [Name a language that is still spoken today.](questions/living-languages.md) (`living-languages`, 846 answers so far)
 
-## Monday, 30 November 2026
+## Saturday, 12 December 2026
 
-1. [Name a letter of the Greek alphabet.](questions/greek-letters.md) (`greek-letters`, 31 answers so far)
-2. [Name a US state.](questions/us-states.md) (`us-states`, 50 answers so far)
-3. [Name a chemical element.](questions/chemical-elements.md) (`chemical-elements`, 118 answers so far)
-4. [Name a type of boat or ship.](questions/boats-ships.md) (`boats-ships`, 316 answers so far)
-5. [Name a god or goddess of Greek mythology.](questions/greek-gods.md) (`greek-gods`, 247 answers so far)
-6. [Name a kind of shark.](questions/sharks.md) (`sharks`, 279 answers so far)
-7. [Name a sport played with a racket or a bat.](questions/racket-bat-sports.md) (`racket-bat-sports`, 65 answers so far)
+1. [Name a spider.](questions/spiders.md) (`spiders`, 252 answers so far)
+2. [Name a gemstone.](questions/gemstones.md) (`gemstones`, 333 answers so far)
+3. [Name a London Underground station.](questions/london-underground.md) (`london-underground`, 269 answers so far)
+4. [Name a god or goddess of Roman mythology.](questions/roman-gods.md) (`roman-gods`, 284 answers so far)
+5. [Name a card game.](questions/card-games.md) (`card-games`, 336 answers so far)
+6. [Name a word for a ghost or spirit.](questions/ghost-words.md) (`ghost-words`, 135 answers so far)
+7. [Name a character from The Simpsons.](questions/simpsons-characters.md) (`simpsons-characters`, 248 answers so far)
 
-## Tuesday, 1 December 2026
+## Sunday, 13 December 2026
 
-1. [Name a bone in the human body.](questions/bones.md) (`bones`, 74 answers so far)
-2. [Name a pharaoh of ancient Egypt.](questions/pharaohs.md) (`pharaohs`, 198 answers so far)
-3. [Name a sea.](questions/seas.md) (`seas`, 158 answers so far)
-4. [Name a shape of pasta.](questions/pasta-shapes.md) (`pasta-shapes`, 165 answers so far)
-5. [Name a bird that cannot fly.](questions/flightless-birds.md) (`flightless-birds`, 142 answers so far)
-6. [Name a type of hat.](questions/hats.md) (`hats`, 232 answers so far)
-7. [Name a club that has won the European Cup or Champions League.](questions/champions-league-winners.md) (`champions-league-winners`, 24 answers so far)
+1. [Name a Prime Minister of the United Kingdom.](questions/uk-prime-ministers.md) (`uk-prime-ministers`, 59 answers so far)
+2. [Name a word English has borrowed from German.](questions/german-loanwords.md) (`german-loanwords`, 312 answers so far)
+3. [Name a book by Roald Dahl.](questions/roald-dahl-books.md) (`roald-dahl-books`, 62 answers so far)
+4. [Name a water sport.](questions/water-sports.md) (`water-sports`, 167 answers so far)
+5. [Name a cake.](questions/cakes.md) (`cakes`, 336 answers so far)
+6. [Name a tree.](questions/trees.md) (`trees`, 848 answers so far)
+7. [Name a country in Africa.](questions/countries-africa.md) (`countries-africa`, 54 answers so far)
 
-## Wednesday, 2 December 2026
+## Monday, 14 December 2026
 
-1. [Name a Pixar film or short.](questions/pixar-films.md) (`pixar-films`, 89 answers so far)
-2. [Name a landlocked country.](questions/landlocked-countries.md) (`landlocked-countries`, 45 answers so far)
-3. [Name a unit of measurement.](questions/units.md) (`units`, 1287 answers so far)
-4. [Name a variety of apple.](questions/apple-varieties.md) (`apple-varieties`, 301 answers so far)
-5. [Name a king or queen of England or Britain.](questions/english-monarchs.md) (`english-monarchs`, 87 answers so far)
-6. [Name a country that has hosted the men's football World Cup.](questions/world-cup-hosts.md) (`world-cup-hosts`, 19 answers so far)
-7. [Name a phobia.](questions/phobias.md) (`phobias`, 393 answers so far)
+1. [Name a character from a fairy tale.](questions/fairy-tale-characters.md) (`fairy-tale-characters`, 200 answers so far)
+2. [Name a genre of music.](questions/music-genres.md) (`music-genres`, 853 answers so far)
+3. [Name a volcano.](questions/volcanoes.md) (`volcanoes`, 504 answers so far)
+4. [Name a geometric shape.](questions/shapes.md) (`shapes`, 401 answers so far)
+5. [Give a two-letter word that is allowed in Scrabble.](questions/two-letter-words.md) (`two-letter-words`, 127 answers so far)
+6. [Name an opera.](questions/operas.md) (`operas`, 1004 answers so far)
+7. [Name a country that has a monarch today.](questions/monarchies-today.md) (`monarchies-today`, 43 answers so far)
 
-## Thursday, 3 December 2026
+## Tuesday, 15 December 2026
 
-1. [Name a song by the Beatles.](questions/beatles-songs.md) (`beatles-songs`, 319 answers so far)
-2. [Name a sea monster or water spirit from myth or folklore.](questions/sea-monsters.md) (`sea-monsters`, 242 answers so far)
-3. [Name a word with no vowels: no A, E, I, O or U.](questions/no-vowel-words.md) (`no-vowel-words`, 123 answers so far)
-4. [Name a fruit.](questions/fruits.md) (`fruits`, 308 answers so far)
-5. [Name a famous shipwreck.](questions/shipwrecks.md) (`shipwrecks`, 537 answers so far)
-6. [Name a whale, dolphin or porpoise.](questions/whales-dolphins.md) (`whales-dolphins`, 169 answers so far)
-7. [Name a knot.](questions/knots.md) (`knots`, 262 answers so far)
+1. [Name a mountain range.](questions/mountain-ranges.md) (`mountain-ranges`, 956 answers so far)
+2. [Name a fairy tale.](questions/fairy-tales.md) (`fairy-tales`, 637 answers so far)
+3. [Name a style of beer.](questions/beer-styles.md) (`beer-styles`, 176 answers so far)
+4. [Name a mushroom or other fungus.](questions/fungi.md) (`fungi`, 373 answers so far)
+5. [Name an infectious disease.](questions/infectious-diseases.md) (`infectious-diseases`, 335 answers so far)
+6. [Name a chess opening or defence.](questions/chess-openings.md) (`chess-openings`, 268 answers so far)
+7. [Name an airline.](questions/airlines.md) (`airlines`, 897 answers so far)
 
-## Friday, 4 December 2026
+## Wednesday, 16 December 2026
 
-1. [Name a cheese.](questions/cheeses.md) (`cheeses`, 640 answers so far)
-2. [Name a moon in our solar system.](questions/moons.md) (`moons`, 202 answers so far)
-3. [Name a currency.](questions/currencies.md) (`currencies`, 242 answers so far)
-4. [Name a breed of dog.](questions/dog-breeds.md) (`dog-breeds`, 616 answers so far)
-5. [Name a god or goddess of ancient Egypt.](questions/egyptian-gods.md) (`egyptian-gods`, 161 answers so far)
-6. [Name a palindrome: a word or phrase that reads the same backwards.](questions/palindromes.md) (`palindromes`, 535 answers so far)
-7. [Name a Disney animated film that isn't from Pixar.](questions/disney-animated.md) (`disney-animated`, 152 answers so far)
+1. [Name a character from Star Wars.](questions/star-wars-characters.md) (`star-wars-characters`, 866 answers so far)
+2. [Name a typeface or font.](questions/typefaces.md) (`typefaces`, 532 answers so far)
+3. [Name a part of the human brain.](questions/brain-parts.md) (`brain-parts`, 216 answers so far)
+4. [Name a word with a Q that isn't followed by a U.](questions/q-without-u.md) (`q-without-u`, 303 answers so far)
+5. [Name a legendary weapon or magical object.](questions/legendary-objects.md) (`legendary-objects`, 432 answers so far)
+6. [Name an island country.](questions/island-countries.md) (`island-countries`, 50 answers so far)
+7. [Name an insect.](questions/insects.md) (`insects`, 810 answers so far)
 
-## Saturday, 5 December 2026
+## Thursday, 17 December 2026
 
-1. [Name a constellation.](questions/constellations.md) (`constellations`, 88 answers so far)
-2. [Name a cocktail.](questions/cocktails.md) (`cocktails`, 417 answers so far)
-3. [Name a Formula One world drivers' champion.](questions/f1-champions.md) (`f1-champions`, 36 answers so far)
-4. [Name a musical instrument.](questions/musical-instruments.md) (`musical-instruments`, 558 answers so far)
-5. [Name a desert.](questions/deserts.md) (`deserts`, 149 answers so far)
-6. [Name a code word from the NATO phonetic alphabet.](questions/nato-alphabet.md) (`nato-alphabet`, 78 answers so far)
-7. [Name a Roman emperor.](questions/roman-emperors.md) (`roman-emperors`, 213 answers so far)
+1. [Name a royal house or dynasty.](questions/royal-houses.md) (`royal-houses`, 586 answers so far)
+2. [Name a book by Stephen King.](questions/stephen-king-books.md) (`stephen-king-books`, 144 answers so far)
+3. [Name a strait.](questions/straits.md) (`straits`, 212 answers so far)
+4. [Name a type of tea.](questions/teas.md) (`teas`, 205 answers so far)
+5. [Name a playing position in a team sport.](questions/team-sport-positions.md) (`team-sport-positions`, 305 answers so far)
+6. [Name a space mission or spacecraft.](questions/space-missions.md) (`space-missions`, 1486 answers so far)
+7. [Name an invented language.](questions/constructed-languages.md) (`constructed-languages`, 147 answers so far)
 
-## Sunday, 6 December 2026
+## Friday, 18 December 2026
 
-1. [Name an -ology: the study of something.](questions/ologies.md) (`ologies`, 536 answers so far)
-2. [Name a country that no longer exists.](questions/lost-countries.md) (`lost-countries`, 787 answers so far)
-3. [Name a breed of cat.](questions/cat-breeds.md) (`cat-breeds`, 126 answers so far)
-4. [Name a god or goddess of Norse mythology.](questions/norse-gods.md) (`norse-gods`, 72 answers so far)
-5. [Name a type of bread.](questions/breads.md) (`breads`, 322 answers so far)
-6. [Name a make of car.](questions/car-makes.md) (`car-makes`, 433 answers so far)
-7. [Name a book or play by Agatha Christie.](questions/agatha-christie.md) (`agatha-christie`, 130 answers so far)
+1. [Name a ship from fiction, film or legend.](questions/fictional-ships.md) (`fictional-ships`, 363 answers so far)
+2. [Name a club that has played in the Premier League.](questions/premier-league-clubs.md) (`premier-league-clubs`, 51 answers so far)
+3. [Name a spirit or liqueur.](questions/spirits-liqueurs.md) (`spirits-liqueurs`, 358 answers so far)
+4. [Name a cephalopod.](questions/cephalopods.md) (`cephalopods`, 193 answers so far)
+5. [Name a classical composer.](questions/classical-composers.md) (`classical-composers`, 1107 answers so far)
+6. [Name an underworld or afterlife from myth or religion.](questions/underworlds.md) (`underworlds`, 217 answers so far)
+7. [Name a battle of the Second World War.](questions/ww2-battles.md) (`ww2-battles`, 431 answers so far)
 
-## Monday, 7 December 2026
+## Saturday, 19 December 2026
 
-1. [Name a comet.](questions/comets.md) (`comets`, 175 answers so far)
-2. [Name a country where traffic drives on the left.](questions/drive-on-left.md) (`drive-on-left`, 56 answers so far)
-3. [Name a character from a Shakespeare play.](questions/shakespeare-characters.md) (`shakespeare-characters`, 752 answers so far)
-4. [Name a figure of speech.](questions/figures-of-speech.md) (`figures-of-speech`, 132 answers so far)
-5. [Name a coffee drink.](questions/coffee-drinks.md) (`coffee-drinks`, 184 answers so far)
-6. [Name a winner of the Ballon d'Or.](questions/ballon-dor-winners.md) (`ballon-dor-winners`, 52 answers so far)
-7. [Name a war.](questions/wars.md) (`wars`, 416 answers so far)
+1. [Name a famous legend or myth.](questions/famous-legends.md) (`famous-legends`, 270 answers so far)
+2. [Name a primate.](questions/primates.md) (`primates`, 568 answers so far)
+3. [Name an acid.](questions/acids.md) (`acids`, 374 answers so far)
+4. [Name an explorer.](questions/explorers.md) (`explorers`, 499 answers so far)
+5. [Name a Pokémon.](questions/pokemon.md) (`pokemon`, 1028 answers so far)
+6. [Name a nut.](questions/nuts.md) (`nuts`, 65 answers so far)
+7. [Name a winner of the Tour de France.](questions/tour-de-france-winners.md) (`tour-de-france-winners`, 88 answers so far)

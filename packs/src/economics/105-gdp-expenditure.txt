@@ -1,0 +1,25 @@
+id: economics-gdp-expenditure
+text: Name a part of GDP in the expenditure approach.
+flavor: Add up everything a nation spends on what it makes. The sea keeps no receipts.
+rules: Any part of the spending formula for GDP, by name or by its letter, or a smaller part inside one of them.
+section: Macroeconomics
+---
+1 Consumption | C | Household consumption | Consumer spending | Private consumption | Household spending | Personal consumption | Consumption expenditure
+1 Investment | I | Business investment | Private investment | Gross investment
+1 Government spending | G | Government expenditure | Government purchases | Public spending | Government consumption | Government
+1 Net exports | NX | X-M | Exports minus imports | Trade balance | Balance of trade
+2 Exports | X
+2~ Imports | M :: Taken away rather than added, but still part of the sum. Counted.
+3 Gross fixed capital formation | GFCF | Fixed investment | Capital formation
+3 Change in inventories | Inventories | Inventory investment | Change in stocks | Inventory
+4 Residential investment | Housing investment | Dwelling investment | New housing
+4 Public investment | Government investment
+4 Business fixed investment | Non-residential investment | Business investment in buildings
+4 Machinery and equipment | Equipment investment
+5 Intellectual property products | Software and research | Research and development
+5 Durable goods | Consumer durables | Durables
+5 Non-durable goods | Nondurable goods | Non-durables
+6 Statistical discrepancy :: Australia measures GDP by spending, income and production. The small gap between the measures is entered as a statistical discrepancy.
+x GDP | Gross domestic product | Income | Wages | Profit | Profits | Rent | Taxes :: Part of the income side or the total, not the spending side.
+x Savings | Saving :: Saved, not spent.
+x Transfer payments | Welfare | Pensions | Unemployment benefits :: Government spending, but not on new goods and services, so it stays out of GDP.

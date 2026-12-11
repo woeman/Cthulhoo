@@ -12,7 +12,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 ### Tier 1: what most people say (3)
 
-- Halley's Comet — Halley | Comet Halley | 1P/Halley | Comet of 1066 | Bayeux comet | Haley's Comet | Hailey's Comet | Hayley's Comet | Haley | Hailey | Comet Haley | Comet Hailey | Halley comet | 1P | Comet 1P | Hale's Comet | Hale comet | Hallies comet | Halle's Comet | Hally's | Bayeux Tapestry comet | Great Comet of 1066 | Comet of 1986 | Hayley's | Hallies | Halle | Hally | Haly | Halee | Halie | Halee's Comet | Halye | Haile | Halei
+- Halley's Comet — Halley | Comet Halley | 1P/Halley | Comet of 1066 | Bayeux comet | Haley's Comet | Hailey's Comet | Hayley's Comet | Haley | Hailey | Comet Haley | Comet Hailey | Halley comet | 1P | Comet 1P | Hale's Comet | Hale comet | Hallies comet | Halle's Comet | Hally's | Bayeux Tapestry comet | Great Comet of 1066 | Comet of 1986 | Hayley's | Hallies | Halle | Hally | Haly | Halee | Halie | Halee's Comet | Halye | Haile | Halei | 1P/1682 Q1
 - Hale–Bopp — Comet Hale–Bopp | C/1995 O1 | Great Comet of 1997 | Bopp | Hale–Bopp comet | Comet Bopp | Hail Bop | Hail Bopp | Hale Bob | Hale and Bopp | Hale Bopp 1997 | Hale
 - Shoemaker–Levy 9 — Comet Shoemaker–Levy 9 | Shoemaker–Levy | SL9 | D/1993 F2 | Shoemaker | Shoemaker–Levy 9 comet | Comet Shoemaker | Schumacher Levy | Schumacher Levy 9 | Shoemaker Levi 9 | Shoemaker and Levy
 
@@ -33,7 +33,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 
 - Comet McNaught — Great Comet of 2007 | C/2006 P1 | McNaught | McNaught comet
 - Comet Lovejoy — Great Comet of 2011 | C/2011 W3 | C/2014 Q2 | Lovejoy | Lovejoy comet | Christmas comet | Great Christmas Comet | Great Christmas Comet of 2011 | Comet Q2 Lovejoy | Q2 Lovejoy
-- Tempel 1 — 9P/Tempel | Tempel | Comet Tempel | Temple 1 | Comet Temple | Comet Tempel 1 | Tempel 1 comet | 9P | Comet 9P | Deep Impact comet
+- Tempel 1 — 9P/Tempel | Tempel | Comet Tempel | Temple 1 | Comet Temple | Comet Tempel 1 | Tempel 1 comet | 9P | Comet 9P | Deep Impact comet | 9P/Tempel 1
 - Comet West — C/1975 V1 | Great Comet of 1976 | West | West comet
 - Comet Ikeya–Seki — C/1965 S1 | Great Comet of 1965 | Ikeya–Seki | Ikeya–Seki comet | Comet Ikeya | Ikeya | Comet Seki
 - Comet Tempel–Tuttle — 55P/Tempel–Tuttle | Tempel–Tuttle | Tempel–Tuttle comet | 55P | Comet 55P
@@ -41,7 +41,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Donati's Comet — Comet Donati | Donati | C/1858 L1 | Great Comet of 1858
 - Comet Holmes — 17P/Holmes | Holmes | Holmes comet | 17P | Comet 17P
 - Comet Pons–Brooks — 12P/Pons–Brooks | Devil Comet | Devil's Comet | Horned comet | Pons–Brooks | Pons–Brooks comet | 12P | Comet 12P | Comet Pons | Mother of Dragons comet | Mother of Dragons | Devil horns comet
-- 2I/Borisov — Borisov | Comet Borisov | C/2019 Q4 | 2I | Comet 2I/Borisov | 2I/Borisov comet
+- 2I/Borisov — Borisov | Comet Borisov | C/2019 Q4 | 2I | Comet 2I/Borisov | 2I/Borisov comet | 2I/2019 Q4
 - Comet PanSTARRS — C/2011 L4 | PanSTARRS | PanSTARRS comet
 - Comet ATLAS — C/2019 Y4 | ATLAS | ATLAS comet
 - Comet ZTF — C/2022 E3 | Green comet | ZTF | ZTF comet | Comet E3 | E3

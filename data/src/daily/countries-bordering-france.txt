@@ -1,0 +1,21 @@
+id: countries-bordering-france
+text: Name a country that shares a land border with France.
+category: geography
+flavor: France keeps land borders on three continents. The longest runs through rainforest.
+rules: Any country with a land border with France, in Europe or around France's regions overseas.
+---
+1 Spain | España | Kingdom of Spain
+1 Italy | Italia | Italian Republic
+1 Germany | Deutschland | Federal Republic of Germany
+1 Belgium | Belgique | België | Kingdom of Belgium
+1 Switzerland | Swiss Confederation | Schweiz | Suisse | Svizzera | Helvetia
+2 Monaco | Principality of Monaco
+2 Luxembourg | Luxemburg | Lëtzebuerg | Grand Duchy of Luxembourg
+3 Andorra | Principality of Andorra
+5 Brazil | Brasil | Federative Republic of Brazil :: France's longest land border, about 730 km, is with Brazil, through the rainforest at the edge of French Guiana.
+5 Suriname | Surinam | Dutch Guiana | Republic of Suriname
+6 Netherlands | Holland | Holand | Nederland | Kingdom of the Netherlands | The Netherlands | Sint Maarten :: Saint Martin has been split since 1648. Legend says a Frenchman with wine and a Dutchman with gin walked round it to draw the line.
+4~ United Kingdom | UK | Britain | Great Britain | England :: Only deep under the Channel, in the tunnel. Not quite land, but the deep counts it.
+x France | French Guiana | Guiana | Corsica | Martinique | Guadeloupe | Réunion :: Part of France itself. Which neighbour?
+x Saint Martin | St Martin :: The French half is France itself. Name the country that holds the other half.
+x Portugal | Austria | Liechtenstein | Ireland | San Marino | Vatican City | Guyana | Venezuela | Colombia | Netherlands Antilles :: No shared land border with France.

@@ -1,0 +1,18 @@
+id: basic-tastes
+text: Name a basic taste.
+category: science
+flavor: Five tastes the tongue was built to know. Down here there is only one, and it is salt.
+rules: Any of the five basic tastes, or one of the tastes scientists have proposed adding to them.
+---
+1 Sweet | Sweetness
+1 Salty | Salt | Saltiness
+1 Sour | Sourness
+1 Bitter | Bitterness
+3 Umami | Savoury | Savory | Savouriness | Savoriness :: Named in 1908 by the chemist Kikunae Ikeda, who traced the taste of kombu broth to glutamate.
+4 Fat | Fatty | Fattiness
+5 Kokumi :: A Japanese word for richness and body in food, set off by certain peptides. Not everyone agrees it is a taste of its own.
+5 Starchy | Starch | Starchiness
+6 Oleogustus :: Proposed in 2015 as the name for the taste of fat, from the Latin for oily and taste.
+x Spicy | Hot | Heat | Peppery | Chilli | Chili :: A burn felt by pain nerves, not a taste.
+x Cold | Cool | Minty | Astringent | Dry :: A feeling in the mouth, not a taste.
+x Delicious | Yummy | Tasty | Bland :: Fair, but not one of the tastes the tongue can tell apart.

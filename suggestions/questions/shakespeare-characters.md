@@ -6,7 +6,7 @@ Rules: Anyone in his plays, co-written ones included: kings, clowns, fairies, gh
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (752 answers)
+## Accepted now (759 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -344,7 +344,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Clown — Young Shepherd
 - The Murderers — Murderer | First Murderer | Second Murderer | Third Murderer
 
-### Tier 4: obscure (185)
+### Tier 4: obscure (186)
 
 - Reynaldo — Rinaldo
 - Bernardo — Barnardo
@@ -531,8 +531,9 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Watch — Watchmen | Watchman | First Watchman | Second Watchman
 - The Fairy — First Fairy
 - Prologue — Epilogue
+- Antiochus's Daughter — Daughter of Antiochus
 
-### Tier 5: expert (239)
+### Tier 5: expert (245)
 
 - Voltemand — Voltimand
 - Cornelius
@@ -773,6 +774,12 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - The Poet
 - The Painter
 - The Tailor
+- Haberdasher
+- Garter King-at-Arms — Garter King of Arms
+- Lord Chancellor
+- Surveyor — Buckingham's Surveyor
+- Aedile — Aediles
+- Jeweller — Jeweler
 
 ### Tier 6: rare jackpots (3)
 

@@ -6,7 +6,7 @@ Rules: Any named rhetorical device or trope, like a metaphor or simile. Name the
 
 The game already forgives capitals, accents, punctuation, a leading "the", simple plurals, "St" for "Saint", number words, a title in front (King, Sir, Dr and the like), the question's own words at the end ("Cheddar cheese"), a year at the end, and small typos (one wrong letter in a short name, more in a long one), so there is no need to suggest those variants.
 
-## Accepted now (140 answers)
+## Accepted now (141 answers)
 
 Each answer is followed by the other spellings the game takes for it, separated by " | ".
 
@@ -82,7 +82,7 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Circumlocution — Periphrasis
 - Epic simile — Homeric simile | Extended simile
 
-### Tier 4: obscure (33)
+### Tier 4: obscure (34)
 
 - Antonomasia
 - Meiosis — Diminution | Diminutio
@@ -111,12 +111,13 @@ Each answer is followed by the other spellings the game takes for it, separated 
 - Dead metaphor
 - Pleonasm
 - Amplification — Amplificatio
-- Metalepsis
+- Metalepsis — Transumption
 - Anacoluthon
 - Paraprosdokian
 - Epanorthosis — Correctio | Metanoia
 - Antiphrasis
 - Parenthesis
+- Tetracolon — Tetracolon climax
 
 ### Tier 5: expert (41)
 
