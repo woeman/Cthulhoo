@@ -42,13 +42,21 @@ describe('the music beds', () => {
   });
 
   it('takes the two tracks of a place in turn', () => {
-    const [a, b] = MUSIC_TRACKS.filter((t) => t.place === 'abyss');
-    expect(nextTrack('abyss', a)).toBe(b);
-    expect(nextTrack('abyss', b)).toBe(a);
-    expect(nextTrack('abyss', null, () => 0)).toBe(a);
-    expect(nextTrack('abyss', null, () => 0.99)).toBe(b);
+    const [a, b] = MUSIC_TRACKS.filter((t) => t.place === 'surface');
+    expect(nextTrack('surface', a)).toBe(b);
+    expect(nextTrack('surface', b)).toBe(a);
+    expect(nextTrack('surface', null, () => 0)).toBe(a);
+    expect(nextTrack('surface', null, () => 0.99)).toBe(b);
     // A track of another place says nothing about this one.
-    expect(nextTrack('abyss', MUSIC_TRACKS[0], () => 0.99)).toBe(b);
+    expect(nextTrack('surface', MUSIC_TRACKS[MUSIC_TRACKS.length - 1], () => 0.99)).toBe(b);
+  });
+
+  it('never plays the same abyss track twice running', () => {
+    const own = MUSIC_TRACKS.filter((t) => t.place === 'abyss');
+    expect(own.length).toBe(3);
+    for (const last of own) {
+      for (const r of [0, 0.5, 0.99]) expect(nextTrack('abyss', last, () => r)).not.toBe(last);
+    }
   });
 
   it('never plays the same mid-depths track twice running', () => {
