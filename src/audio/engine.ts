@@ -67,6 +67,29 @@ const LOOK = 0.3;
 const VOICE_CAP = 48;
 /** No new event at all above this many (the game never gets near it). */
 const HARD_CAP = 96;
+/** The same caps on phones and small machines, where a busy audio thread drops out. */
+const LITE_VOICE_CAP = 28;
+const LITE_HARD_CAP = 56;
+/** Seconds the audio clock may stand still while it says it is running before it is restarted. */
+const STALL = 1.2;
+
+/** A phone, a tablet, or a machine with few cores: give the audio thread room. */
+function liteDevice(): boolean {
+  if (typeof navigator === 'undefined') return false;
+  try {
+    if (/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)) return true;
+    if (typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches) return true;
+    return (navigator.hardwareConcurrency || 8) <= 4;
+  } catch {
+    return false;
+  }
+}
+
+let faults = 0;
+/** Sound is never worth breaking the game over: note the first few faults and carry on. */
+function soundFault(e: unknown) {
+  if (faults++ < 3) console.warn('[sound]', e);
+}
 /**
  * iOS (Safari 17+): 'ambient' respects the ringer switch and mixes with the
  * player's own music, as the art direction asks ("respect the silent switch")
@@ -457,6 +480,13 @@ export class Sound {
   private wokeAt = -1e9;
   private fadeIn = 0.08;
   private sleepTimer = 0;
+  private readonly lite = liteDevice();
+  private voiceCap = VOICE_CAP;
+  private hardCap = HARD_CAP;
+  // the watchdog
+  private seenTime = -1;
+  private stallSince = 0;
+  private kickedAt = 0;
 
   get running(): boolean {
     return this.started && this.ctx?.state === 'running';
@@ -490,11 +520,21 @@ export class Sound {
       const AC = w ? (w.AudioContext ?? w.webkitAudioContext) : undefined;
       if (!AC) return;
       try {
-        ctx = new AC({ latencyHint: 'balanced' });
+        // Phones get the larger 'playback' buffer: a little more latency on a tap,
+        // but the audio thread no longer runs dry and drops out when the CPU is busy.
+        ctx = new AC({ latencyHint: this.lite ? 'playback' : 'balanced' });
       } catch {
-        return;
+        try {
+          ctx = new AC();
+        } catch {
+          return;
+        }
       }
       this.realtime = true;
+      if (this.lite) {
+        this.voiceCap = LITE_VOICE_CAP;
+        this.hardCap = LITE_HARD_CAP;
+      }
     }
     this.ctx = ctx;
     this.started = true;
@@ -504,13 +544,19 @@ export class Sound {
     const woken = this.wake();
     this.build();
     if (this.realtime) {
-      window.setInterval(() => this.pump(), 120);
+      window.setInterval(() => this.tick120(), 120);
       // If iOS suspends or interrupts the context later, the next touch brings it back.
       const unlock = () => {
         if (this.ctx?.state !== 'running') void this.wake();
       };
       for (const type of ['touchend', 'pointerup', 'click', 'keydown']) window.addEventListener(type, unlock, { capture: true, passive: true });
-      ctx.onstatechange = () => this.catchUp();
+      ctx.onstatechange = () => {
+        try {
+          this.catchUp();
+        } catch (e) {
+          soundFault(e);
+        }
+      };
       if (this.muted || this.hidden) this.sleepSoon();
     }
     await woken;
@@ -630,7 +676,7 @@ export class Sound {
         while (s.next < horizon) {
           const at = s.next;
           s.next += s.interval();
-          if (this.voices < VOICE_CAP) s.fire(at);
+          if (this.voices < this.voiceCap) s.fire(at);
         }
       }
       for (const [name, L] of this.layers) {
@@ -659,7 +705,7 @@ export class Sound {
   key(kind?: 'space' | 'back') {
     if (!this.audible()) return;
     const now = this.ctx!.currentTime;
-    if (now - this.lastKey < 0.03 || this.voices >= VOICE_CAP) return;
+    if (now - this.lastKey < 0.03 || this.voices >= this.voiceCap) return;
     this.lastKey = now;
     const buf = kind === 'space' ? this.spaceBuf : kind === 'back' ? this.backBuf : this.keyBufs[Math.floor(this.rand() * this.keyBufs.length)];
     this.play(buf, this.at(0.004), kind === 'space' ? 0.27 : 0.23, { rate: 0.97 + this.rand() * 0.06, pan: (this.rand() - 0.5) * 0.3 });
@@ -1038,6 +1084,54 @@ export class Sound {
     }, 220);
   }
 
+  /** The realtime timer: schedule ahead, then check the context is still alive. */
+  private tick120() {
+    try {
+      this.pump();
+    } catch (e) {
+      soundFault(e);
+    }
+    try {
+      this.watch();
+    } catch (e) {
+      soundFault(e);
+    }
+  }
+
+  /**
+   * Phones drop audio in two ways the page is not told about: the context is
+   * interrupted (a call, another app's sound, headphones pulled) and stays
+   * suspended, or it says it is running while its clock has stopped. Ask for it
+   * back, and restart a stalled one. A browser that wants a tap first says no,
+   * and the next tap wakes it as before.
+   */
+  private watch() {
+    const ctx = this.ctx as AudioContext | null;
+    if (!ctx || !this.built || this.muted || this.hidden || (typeof document !== 'undefined' && document.hidden)) {
+      this.stallSince = 0;
+      return;
+    }
+    const now = performance.now();
+    if (ctx.state === 'running') {
+      if (ctx.currentTime !== this.seenTime) {
+        this.seenTime = ctx.currentTime;
+        this.stallSince = 0;
+        return;
+      }
+      if (!this.stallSince) this.stallSince = now;
+      if (now - this.stallSince < STALL * 1000 || now - this.kickedAt < 4000) return;
+      this.kickedAt = now;
+      this.stallSince = 0;
+      void ctx
+        .suspend()
+        .then(() => ctx.resume())
+        .catch(() => undefined);
+    } else if (ctx.state !== 'closed' && now - this.kickedAt > 2000) {
+      this.kickedAt = now;
+      void ctx.resume().catch(() => undefined);
+    }
+  }
+
   /** The context is producing sound and can be steered. */
   private live(): boolean {
     if (!this.realtime) return true;
@@ -1046,7 +1140,7 @@ export class Sound {
 
   /** An event would be heard now (or in a moment, while a resume is in flight). */
   private audible(): boolean {
-    if (!this.built || this.muted || this.hidden || this.voices >= HARD_CAP) return false;
+    if (!this.built || this.muted || this.hidden || this.voices >= this.hardCap) return false;
     if (!this.realtime) return true;
     return this.ctx!.state === 'running' || performance.now() - this.wokeAt < 1500;
   }
@@ -1124,7 +1218,7 @@ export class Sound {
     // The long tail costs the most to make; build it once the first tap has been answered. It decays as a
     // 7.5 s space would but ends at 3.4 s, faded late: what it leaves out is below -35 dB, and the cost of a
     // convolver grows with the length of its tail (this one is most of the engine's CPU).
-    const longTail = () => (far.buffer = this.impulse(3.4, 7.5, 3));
+    const longTail = () => (far.buffer = this.lite && this.realtime ? this.impulse(2.4, 7.5, 2) : this.impulse(3.4, 7.5, 3));
     if (this.realtime) window.setTimeout(longTail, 30);
     else longTail();
 
@@ -1849,7 +1943,7 @@ export class Sound {
 
   /** The hull: noise through a resonant band that sweeps, stuttering like wood and iron slipping. */
   private creakAt(t: number, vol: number, dest: AudioNode = this.bed, wet = 0.6) {
-    if (this.voices >= VOICE_CAP) return;
+    if (this.voices >= this.voiceCap) return;
     const k = this.voice();
     const dur = 0.6 + this.rand() * 1.3;
     const src = k.noise(this.pink, t, t + dur + 0.05, 0.7);
@@ -2054,7 +2148,7 @@ export class Sound {
 
   /** A brass dial tick for every 100 m; a deeper clunk at each 1,000 m. */
   private dial(t: number, thousand: boolean) {
-    if (this.voices >= VOICE_CAP) return;
+    if (this.voices >= this.voiceCap) return;
     if (thousand) this.play(this.clunkBuf, t, 0.12, { wet: 0.2 });
     else this.play(this.dialBuf, t, 0.06, { rate: 0.95 + this.rand() * 0.1 });
   }
@@ -2199,7 +2293,7 @@ export class Sound {
 
   /** A heartbeat thump, felt more than heard, with a knock that small speakers can carry. */
   private thump(t: number, vol: number, dest: AudioNode) {
-    if (this.voices >= VOICE_CAP) return;
+    if (this.voices >= this.voiceCap) return;
     const k = this.voice();
     const o = k.osc('sine', 70, t, t + 0.34);
     o.frequency.setValueAtTime(70, t);
@@ -2224,7 +2318,7 @@ export class Sound {
 
   /** A whisper: breath shaped into syllables by two moving formants, with a little sibilance, close to one ear. */
   private whisperAt(t: number, vol: number) {
-    if (this.voices >= VOICE_CAP || vol <= 0) return;
+    if (this.voices >= this.voiceCap || vol <= 0) return;
     const k = this.voice();
     const src = k.noise(this.pink, t, undefined, 1);
     const f1 = k.filter('bandpass', 700, 5);
@@ -2263,7 +2357,7 @@ export class Sound {
   }
 
   private bubblesAt(t: number, n: number, vol: number, o: { spread?: number; low?: number; high?: number; dest?: AudioNode; wet?: AudioNode } = {}) {
-    if (n <= 0 || vol <= 0 || this.voices >= VOICE_CAP) return;
+    if (n <= 0 || vol <= 0 || this.voices >= this.voiceCap) return;
     const k = this.voice();
     const out = k.gain(1);
     out.connect(o.dest ?? this.ui);
@@ -2325,4 +2419,34 @@ export class Sound {
     g.connect(k.gain(0.4)).connect(this.verb);
     k.release();
   }
+}
+
+/**
+ * The game's handle on the engine: every call is fenced, so a fault in the
+ * sound (a browser that rejects a value, a context the phone has torn down)
+ * is logged and dropped instead of breaking the screen that asked for it.
+ */
+export function guardSound<T extends object>(target: T): T {
+  const fenced = new Map<PropertyKey, unknown>();
+  return new Proxy(target, {
+    get(t, prop) {
+      const v = Reflect.get(t, prop, t);
+      if (typeof v !== 'function') return v;
+      let f = fenced.get(prop) as ((...a: unknown[]) => unknown) | undefined;
+      if (!f) {
+        f = (...args: unknown[]) => {
+          try {
+            const r = (v as (...a: unknown[]) => unknown).apply(t, args);
+            if (r instanceof Promise) return r.catch((e) => soundFault(e));
+            return r;
+          } catch (e) {
+            soundFault(e);
+            return undefined;
+          }
+        };
+        fenced.set(prop, f);
+      }
+      return f;
+    },
+  });
 }

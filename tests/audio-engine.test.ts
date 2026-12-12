@@ -344,3 +344,32 @@ describe('sound engine', () => {
     expect(params() - auto).toBeLessThan(1500);
   });
 });
+
+describe('guardSound', () => {
+  it('keeps a fault in the sound from reaching the game', async () => {
+    const { guardSound } = await import('../src/audio/engine');
+    const warn = console.warn;
+    console.warn = () => {};
+    try {
+      const raw = {
+        n: 2,
+        ok() {
+          return this.n;
+        },
+        boom(): number {
+          throw new Error('InvalidStateError');
+        },
+        async later(): Promise<void> {
+          throw new Error('NotAllowedError');
+        },
+      };
+      const s = guardSound(raw);
+      expect(s.ok()).toBe(2);
+      expect(s.n).toBe(2);
+      expect(() => s.boom()).not.toThrow();
+      await expect(s.later()).resolves.toBeUndefined();
+    } finally {
+      console.warn = warn;
+    }
+  });
+});

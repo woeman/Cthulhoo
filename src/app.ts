@@ -21,7 +21,7 @@ import { TopicBook, filedUnder, packFetcher } from './game/packs';
 import { dealByTopic, dropCopies, packOfTopic } from './game/topics';
 import { topicPicker } from './ui/topics';
 import type { AnswerDef, AnswerRecord, DayRecord, PromptDef, Settings, ThemeCopy, Tier } from './game/types';
-import { Sound } from './audio/engine';
+import { Sound, guardSound } from './audio/engine';
 import { Music } from './audio/music';
 import { Abyss } from './render/abyss';
 import { fmtMetres, focusables, h, risingWords, sleep } from './ui/dom';
@@ -158,7 +158,7 @@ export class App {
   /** The day whose morrow's questions have been fetched ahead. */
   private aheadFor = 0;
   private settings: Settings = loadSettings();
-  private sound = new Sound();
+  private sound = guardSound(new Sound());
   /** The recorded beds under the engine's own sound: by depth in a dive, their own in the séance. */
   private music = new Music(() => this.sound.musicBus(), document.baseURI);
   private abyss: Abyss;
