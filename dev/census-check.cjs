@@ -264,6 +264,13 @@ async function readLog(page, who) {
 async function reliquary(page, who) {
   await page.locator('.results-screen .btn', { hasText: 'Return to the surface' }).click();
   await page.waitForSelector('.title-screen', { timeout: 20000 });
+  const tab = page.locator('.title-daily .practice-way');
+  await tab.waitFor({ timeout: 10000 });
+  const label = flat(await tab.innerText());
+  if (!/Descend further/i.test(label) || !/Unscored/i.test(label) || !(await page.locator('.title-daily .primary', { hasText: 'Read your log' }).count()))
+    fail('Practice is not tucked under the completed daily log.');
+  else pass(`${who} can now practise below Read your log.`);
+  if (who === 'bram') await shot(page, 'bram-after-daily');
   await page.getByRole('button', { name: 'Logbook', exact: true }).click();
   const keep = page.locator('.lb-keepsake', { hasText: 'The Reliquary' });
   await keep.waitFor({ timeout: 20000 });
@@ -317,7 +324,7 @@ async function reliquary(page, who) {
     const p = await wren.open(`${BASE}?scale=2`);
     await p.waitForSelector('.title-screen', { timeout: 45000 });
     await p.waitForTimeout(1500);
-    if (await p.locator('.ascent-entry').count()) fail('An unplayed phone has already unlocked the reef.');
+    if (await p.locator('.ascent-entry, .practice-way').count()) fail('An unplayed phone already has the reef or practice.');
     // Rarest on every other question, so the Reliquary has something to keep.
     const a = await dive(p, 'wren', (list, q) => (q % 2 === 0 ? list[list.length - 1] : list[0]), true);
     const good = a.filter((x) => /said it\.$|found an answer\.$/.test(x.census));
@@ -396,12 +403,12 @@ async function reliquary(page, who) {
       const css = getComputedStyle(el);
       return { label: el.innerText, width: el.offsetWidth, height: el.offsetHeight, face: css.fontFamily, size: css.fontSize, align: css.textAlign, colour: css.backgroundColor, style: css.fontStyle };
     }));
-    const [daily, practice, ascent, free] = ways;
-    if (ways.length === 4 && /Descend further/i.test(practice.label) && /Unscored/i.test(practice.label) &&
+    const [daily, ascent, free] = ways;
+    if (ways.length === 3 &&
         /^Dare the ascent$/i.test(ascent.label) && /^The Free Dive$/i.test(free.label) &&
         [ascent, free].every((way) => way.align === 'center' && way.width === daily.width && way.height === daily.height && way.size === daily.size) &&
-        ascent.face === daily.face && ascent.colour === daily.colour && practice.colour !== daily.colour && free.style === 'italic') {
-      pass('On the phone, both scored routes match, practice sits under the daily, and the painted Free Dive is centred.');
+        ascent.face === daily.face && ascent.colour === daily.colour && free.style === 'italic') {
+      pass('On the phone, both scored routes match, practice is hidden until completion, and the painted Free Dive is centred.');
     } else fail('Unexpected unlocked title layout ' + JSON.stringify(ways));
     await shot(b, 'bram-title-unlocked');
     // Where a question has a spelling the bank marks as borderline, Bram gives that one.
@@ -425,8 +432,13 @@ async function reliquary(page, who) {
     const r2 = await reliquary(b, 'bram');
     info(`After Bram's dive the Reliquary says: "${r2.note}" (${r2.relics.length} kept).`);
 
-    // ------------------------------------------------ the desktop, opening the log Wren left
+    // Open the completed dive on the desk too. Practice and the revision
+    // shelf only appear on a title with today's questions already answered.
+    const completed = await b.evaluate(() => localStorage.getItem('cthulhoo.v1.days'));
     const desk = await device(browser, 'Desk', { desktop: true });
+    await desk.ctx.addInitScript((days) => {
+      if (days && !localStorage.getItem('cthulhoo.v1.days')) localStorage.setItem('cthulhoo.v1.days', days);
+    }, completed);
     const d = await desk.open(`${BASE}?scale=1`);
     await d.waitForSelector('.title-screen', { timeout: 45000 });
     await d.waitForTimeout(1500);

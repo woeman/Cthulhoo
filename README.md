@@ -51,7 +51,7 @@ the engraved sea with sliders for depth, madness and the Eye.
   dive can be made with no line to the surface. The bank can grow without the
   first load growing with it. A question's id is its file's name: lower-case
   letters, digits and hyphens, 60 at most (the build stops on any other).
-- Topics: a practice dive (**Descend further** opens Charted Waters) or a séance can be held on ticked
+- Topics: a practice dive (**Descend further** opens Charted Waters after the daily descent) or a séance can be held on ticked
   topics only. The ten daily categories are topics, and so is each class pack in
   `packs/` (finance, economics and so on). Several ticked topics are dealt
   evenly. Class packs are never part of the daily dive: the build publishes

@@ -772,14 +772,16 @@ export class App {
       const sw = this.modeSwitch(rec);
       if (sw) actions.append(sw);
     }
-    // Practice stays tucked into the foot of today's action, even on a return visit.
+    // Each day's practice opens under its completed log. The reef unlock is permanent.
+    const routes = h(
+      'div',
+      { class: 'title-main' },
+      h('div', { class: 'title-daily' }, primary, rec.finished ? this.chartEntry() : null),
+      ascentEntry(() => this.enterAscent()),
+      this.freeDiveEntry(),
+    );
     actions.append(
-      h('div', { class: 'title-main' },
-        h('div', { class: 'title-daily' }, primary, this.chartEntry()),
-        ascentEntry(() => this.enterAscent()),
-        this.freeDiveEntry(),
-      ),
-      ...(rec.finished ? [this.countdownEl(rec.day)] : []),
+      routes,
       h('p', { class: 'title-more__label' }, 'Other ways down'),
       h('div', { class: 'title-modes title-more' }, this.riddleEntry(), this.seanceEntry(), this.classEntry()),
       h(
@@ -824,6 +826,9 @@ export class App {
       actions,
     );
     this.show(screen, 'up', { bare: true });
+    // show() disposes the previous screen's timers. Start this one afterwards
+    // so a title left open at midnight loses yesterday's practice tab.
+    if (rec.finished) routes.after(this.countdownEl(rec.day));
     this.renderSoundIcon();
     if (strip && riseFrom) {
       strip.el.classList.add('rising');
@@ -1039,7 +1044,10 @@ export class App {
     // The practice dive: Charted Waters, where you pick the topics (or keep them all) and nothing is kept.
     return h(
       'button',
-      { class: 'btn practice-way', type: 'button', 'aria-description': 'Choose topics for a practice dive in Charted Waters.', onclick: () => this.openChart() },
+      { class: 'btn practice-way', type: 'button', 'aria-description': 'Choose topics for a practice dive in Charted Waters.', onclick: () => {
+        if (dayNumberFor(new Date()) !== this.today) return this.showTitle();
+        this.openChart();
+      } },
       'Descend further',
       h('span', { class: 'practice-note' }, 'Unscored'),
     );
@@ -1981,6 +1989,8 @@ export class App {
     shareBtn.addEventListener('click', () => void doShare(shareBtn, false));
     cardBtn.addEventListener('click', () => void doShare(cardBtn, true));
 
+    const shareRow = h('div', { class: 'share-row' }, shareBtn, cardBtn);
+    const todayLog = !rec.practice && rec.day === dayNumberFor(new Date());
     const totalEl = h('h2', { class: 'total', id: 'total', tabindex: '-1' }, fmtMetres(total), h('small', {}, 'm'));
     const screen = h(
       'section',
@@ -2004,21 +2014,23 @@ export class App {
         h('div', {}, h('span', { class: 'v rank' }, rank.name), h('span', { class: 'k' }, 'rank')),
       ),
       gain?.el ?? null,
-      !rec.practice && rec.day === dayNumberFor(new Date()) ? ascentLedger(true) : null,
+      todayLog ? ascentLedger(true) : null,
       storyEl,
-      h('div', { class: 'share-row' }, shareBtn, cardBtn),
-      !rec.practice && rec.day === dayNumberFor(new Date()) ? this.countdownEl(rec.day) : null,
+      shareRow,
       rec.answers.length ? h('p', { class: 'log-hint' }, 'Tap a question to open it: what other divers said, its rarest answers, and anything the deep refused.') : null,
       log,
       h(
         'div',
         { class: 'title-actions' },
-        h('button', { class: 'btn', type: 'button', onclick: () => void this.beginPractice(rec.practice ? this.diveTopics : null) }, rec.practice ? 'Another practice dive' : 'Practice dive'),
+        todayLog ? this.chartEntry() : rec.practice
+          ? h('button', { class: 'btn', type: 'button', onclick: () => void this.beginPractice(this.diveTopics) }, 'Another practice dive')
+          : null,
         h('button', { class: 'btn ghost', type: 'button', onclick: () => this.showTitle() }, 'Return to the surface'),
       ),
     );
     this.closeEye();
     const token = this.show(screen, 'down', { back: () => this.showTitle() });
+    if (todayLog) shareRow.after(this.countdownEl(rec.day));
     if (this.counts(rec)) this.censusForLog(rec, rows, token);
     const landmarkEl = screen.querySelector<HTMLElement>('.landmark[data-mad]');
     if (landmarkEl) madden(landmarkEl, total, this.reduced);
