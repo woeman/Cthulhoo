@@ -763,8 +763,12 @@ export class App {
     const actions = h('div', { class: 'title-actions' });
     if (rec.finished) {
       const total = totalDepth(rec);
-      primary = h('button', { class: 'btn primary', type: 'button', onclick: () => void this.readLog(rec) }, 'Read your log');
-      actions.append(h('p', { class: 'done-note' }, `You reached ${fmtMetres(total)} m today${rec.easy ? ' on an Easy dive' : ''}.`));
+      primary = h(
+        'button',
+        { class: 'btn daily-log', type: 'button', onclick: () => void this.readLog(rec) },
+        'Read your log',
+        h('span', { class: 'daily-depth' }, `${fmtMetres(total)} m ${rec.easy ? '· Easy' : 'today'}`),
+      );
     } else {
       // A dive already begun (even one reloaded in the middle of its first question) is resumed, not begun.
       const label = progress || rec.active ? `Resume your dive · question ${progress + 1} of ${rec.promptIds.length}` : rec.easy ? 'Begin the Easy descent' : 'Begin the descent';
@@ -772,11 +776,14 @@ export class App {
       const sw = this.modeSwitch(rec);
       if (sw) actions.append(sw);
     }
-    // Each day's practice opens under its completed log. The reef unlock is permanent.
+    // Two independent tap targets share the completed day's frame.
+    const daily = rec.finished
+      ? h('div', { class: 'title-daily is-complete', role: 'group', 'aria-label': "Today's descent" }, primary, this.chartEntry())
+      : h('div', { class: 'title-daily' }, primary);
     const routes = h(
       'div',
       { class: 'title-main' },
-      h('div', { class: 'title-daily' }, primary, rec.finished ? this.chartEntry() : null),
+      daily,
       ascentEntry(() => this.enterAscent()),
       this.freeDiveEntry(),
     );
@@ -827,7 +834,7 @@ export class App {
     );
     this.show(screen, 'up', { bare: true });
     // show() disposes the previous screen's timers. Start this one afterwards
-    // so a title left open at midnight loses yesterday's practice tab.
+    // so a title left open at midnight returns to the new daily descent.
     if (rec.finished) routes.after(this.countdownEl(rec.day));
     this.renderSoundIcon();
     if (strip && riseFrom) {
