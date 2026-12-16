@@ -215,7 +215,7 @@ describe('the music player', () => {
     a.currentTime = 100;
     a.emit('timeupdate');
     expect(r.music.playing).toBe('surface-a.mp3');
-    a.currentTime = 120 - MUSIC_OVERLAP + 0.1;
+    a.currentTime = 120 - MUSIC_OVERLAP;
     a.emit('timeupdate');
     expect(r.music.playing).toBe('surface-b.mp3');
     const b = r.el('surface-b.mp3')!;
@@ -230,6 +230,69 @@ describe('the music player', () => {
     b.currentTime = 119;
     b.emit('timeupdate');
     expect(r.music.playing).toBe('surface-a.mp3');
+  });
+
+  it('keeps the heard track through slow loads and replaces only the pending one on a second change', () => {
+    const r = rig();
+    r.music.unlock();
+    const a = r.el('surface-a.mp3')!;
+    a.arrive();
+    const level = r.params[0].target;
+    r.music.setDepth(900);
+    vi.advanceTimersByTime((MUSIC_SETTLE + MUSIC_CHANGE + 1) * 1000);
+    const incoming = r.el('middepths-a.mp3')!;
+    expect(a.paused).toBe(false);
+    expect(r.params[0].target).toBe(level);
+    r.music.setScene('seance');
+    expect(incoming.file).toBe('seance-a.mp3');
+    expect(a.file).toBe('surface-a.mp3');
+    incoming.arrive();
+    expect(r.params[0].target).toBe(0);
+    expect(r.params[1].target).toBeGreaterThan(0);
+    vi.advanceTimersByTime(MUSIC_CHANGE * 1000 + 400);
+    expect(a.paused).toBe(true);
+    expect(incoming.paused).toBe(false);
+  });
+
+  it('fits both fades into the remaining tail when the next stream arrives late', () => {
+    const r = rig();
+    r.music.unlock();
+    const a = r.el('surface-a.mp3')!;
+    a.arrive(120);
+    a.currentTime = 120 - MUSIC_OVERLAP;
+    a.emit('timeupdate');
+    a.currentTime = 119;
+    a.emit('timeupdate');
+    r.el('surface-b.mp3')!.arrive();
+    expect(r.params[0].over).toBe(1);
+    expect(r.params[1].over).toBe(1);
+  });
+
+  it('holds the old bed over a failed handoff, then fades it on a successful retry', () => {
+    const r = rig();
+    r.music.unlock();
+    const a = r.el('surface-a.mp3')!;
+    a.arrive();
+    r.music.setScene('seance');
+    r.el('seance-a.mp3')!.emit('error');
+    vi.advanceTimersByTime(15_000);
+    expect(a.paused).toBe(false);
+    expect(r.params[0].target).toBeGreaterThan(0);
+    r.el('seance-b.mp3')!.arrive();
+    expect(r.params[0].target).toBe(0);
+  });
+
+  it('silences the held bed if music is turned off while waiting for a retry', () => {
+    const r = rig();
+    r.music.unlock();
+    const a = r.el('surface-a.mp3')!;
+    a.arrive();
+    r.music.setScene('seance');
+    r.el('seance-a.mp3')!.emit('error');
+    r.music.setEnabled(false);
+    vi.advanceTimersByTime(30_000);
+    expect(a.paused).toBe(true);
+    expect(r.music.playing).toBeNull();
   });
 
   it('changes bed when the dive settles in a new zone, not while passing through', () => {

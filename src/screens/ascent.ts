@@ -8,9 +8,8 @@ export function ascentEntry(open: () => void): HTMLButtonElement | null {
   if (!ascentUnlocked()) return null;
   return h(
     'button',
-    { type: 'button', class: 'btn main-way ascent-entry', onclick: open },
-    h('span', { class: 'main-way__name' }, 'Dare the ascent'),
-    h('span', { class: 'main-way__note' }, 'Even the drowned dream of air.'),
+    { type: 'button', class: 'btn primary ascent-entry', onclick: open },
+    'Dare the ascent',
   );
 }
 
@@ -50,7 +49,14 @@ export function openAscent({ settings, reduced, fromDive, exit }: AscentOptions)
   let closed = false;
   let firstWin = false;
   let timer = 0;
-  let frame: HTMLIFrameElement | undefined;
+  type ReefFrame = HTMLIFrameElement & { ascentHost?: { reefMix?: { close(): void } } };
+  let frame: ReefFrame | undefined;
+  function disposeFrame() {
+    const previous = frame;
+    frame = undefined;
+    previous?.ascentHost?.reefMix?.close();
+    previous?.remove();
+  }
   const status = h('p', { role: 'status' }, 'Something stirs below.');
   const back = h('button', { class: 'btn', type: 'button', onclick: () => leave() }, fromDive ? 'Keep diving' : 'To the surface');
   const retry = h('button', { class: 'btn', type: 'button', hidden: true, onclick: () => mount() }, 'Try again');
@@ -60,12 +66,13 @@ export function openAscent({ settings, reduced, fromDive, exit }: AscentOptions)
     if (closed) return;
     closed = true;
     clearTimeout(timer);
+    disposeFrame();
     veil.remove();
     exit(toTitle || !fromDive || firstWin, firstWin);
   };
   function mount() {
     clearTimeout(timer);
-    frame?.remove();
+    disposeFrame();
     retry.hidden = true;
     status.textContent = 'Something stirs below.';
     wait.hidden = false;
@@ -75,8 +82,7 @@ export function openAscent({ settings, reduced, fromDive, exit }: AscentOptions)
     const fail = () => {
       if (!live()) return;
       clearTimeout(timer);
-      frame = undefined;
-      next.remove();
+      disposeFrame();
       status.textContent = 'The reef is out of reach. Check your connection and WebGL.';
       wait.hidden = retry.hidden = false;
       retry.focus({ preventScroll: true });

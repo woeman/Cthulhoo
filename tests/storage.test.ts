@@ -228,6 +228,39 @@ describe('Thalassopolis', () => {
     expect(local.data.has(DAYS)).toBe(false);
   });
 
+  it('reads an older tablet’s Insight after the unlock, with the tablet’s own midnight', async () => {
+    const local = new FakeStorage();
+    const s = await storage(local);
+    const last = { day: '2026-12-16', chosen: 0, points: 188, practice: false };
+    s.ascentStore.setItem('cthulhooThalassopolisCallV2-reef', JSON.stringify({ day: last.day, last, total: 1208 }));
+    expect(s.loadAscentLog()).toBeNull();
+    s.saveFlag('ascent');
+    const next = await storage(local);
+    const log = next.loadAscentLog(new Date('2026-12-16T12:59:59Z'));
+    expect(log).toMatchObject({ today: 188, total: 1208, recent: [{ chosen: 0, points: 188 }] });
+    expect(next.loadAscentLog(new Date('2026-12-16T13:00:00Z'))).toMatchObject({ today: 0, total: 1208 });
+    expect(local.data.has(DAYS)).toBe(false);
+  });
+
+  it('shows seven recent scored ascents only and leaves the bank alone', async () => {
+    const s = await storage(new FakeStorage());
+    s.saveFlag('ascent');
+    const key = 'cthulhooThalassopolisCallV2-reef';
+    const recent = Array.from({ length: 9 }, (_, i) => ({ day: `2026-12-1${i}`, chosen: i % 5, points: 180 }));
+    const last = recent[8];
+    s.ascentStore.setItem(key, JSON.stringify({ total: 2250, last, recent: [
+      { day: '2026-12-19', chosen: 4, points: 196, practice: true },
+      { day: '2026-12-35', chosen: 0, points: 196 },
+      { day: '2026-12-20', chosen: -1, points: 196 },
+      ...recent,
+    ] }));
+    const log = s.loadAscentLog(new Date('2026-12-19T01:00Z'));
+    expect(log?.recent.map((w) => w.day)).toEqual(recent.slice(-7).reverse().map((w) => w.day));
+    expect(log).toMatchObject({ total: 2250, today: 0 });
+    s.ascentStore.setItem(key, '{');
+    expect(s.loadAscentLog()).toEqual({ total: 0, today: 0, recent: [] });
+  });
+
   it('keeps both the preview and its unlock in memory with ?fresh', async () => {
     const local = new FakeStorage();
     const s = await storage(local);

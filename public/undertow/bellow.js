@@ -55,17 +55,97 @@
   return buffer;
  }
  
- let voice=null,take=0,cup=0;
+ // One clock, one peak ceiling. The two frames overlap while the shrine
+ // breaks. Suspending a departing frame must never silence its successor.
+ function createMix(volume){
+   const Context=w.AudioContext||w.webkitAudioContext;
+   const ac=new Context();
+   const level=ac.createGain();
+   level.gain.value=Number.isFinite(volume)?min(1,max(0,volume)):.8;
+   level.connect(ac.destination);
+   const limit=ac.createWaveShaper(),curve=new Float32Array(4097);
+   for(let i=0;i<curve.length;i++){
+     const x=i/2048-1,a=Math.abs(x);
+     curve[i]=a<=.64?x:Math.sign(x)*(.64+.20*Math.tanh((a-.64)/.20));
+   }
+   limit.curve=curve;
+   limit.connect(level);
+   const comp=ac.createDynamicsCompressor();
+   comp.threshold.value=-11;
+   comp.knee.value=6;
+   comp.ratio.value=8;
+   comp.attack.value=.003;
+   comp.release.value=.135;
+   comp.connect(limit);
+   const input=ac.createBiquadFilter(),water=ac.createBiquadFilter();
+   input.type='highpass';input.frequency.value=36;input.Q.value=.6;
+   water.type='lowpass';water.frequency.value=2190;water.Q.value=.62;
+   input.connect(water);water.connect(comp);
+
+   const active=new Set();
+   let closed=false,sleepTimer,watchTimer,seen=-1,lastAdvance=0,lastKick=-1e4;
+   const wanted=()=>!closed&&active.size&&!w.document.hidden&&ac.state!=='closed';
+   function wake(gesture=false){
+     if(!wanted()||ac.state==='running')return;
+     const now=w.performance.now();
+     if(!gesture&&now-lastKick<1600)return;
+     lastKick=now;
+     try{ac.resume()?.catch?.(()=>{});}catch(_){}
+   }
+   // An interrupted iPhone output can claim it is running while its
+   // sample clock is frozen. Only restart on sustained, measured stalls.
+   function watch(){
+     if(!wanted())return;
+     if(ac.state!=='running'){wake();return}
+     const now=w.performance.now();
+     if(ac.currentTime!==seen){seen=ac.currentTime;lastAdvance=now;return}
+     if(now-lastAdvance<1600||now-lastKick<4000)return;
+     lastKick=now;
+     try{Promise.resolve(ac.suspend()).then(()=>wake(true)).catch(()=>{});}catch(_){}
+   }
+   function set(master,playing){
+     if(closed)return;
+     if(playing){
+       active.add(master);
+       clearTimeout(sleepTimer);
+       if(!watchTimer){seen=-1;watchTimer=w.setInterval(watch,800)}
+       wake(true);
+     }else if(active.delete(master)&&!active.size){
+       w.clearInterval(watchTimer);watchTimer=0;
+       sleepTimer=setTimeout(()=>{
+         if(!active.size&&!closed)try{ac.suspend()?.catch?.(()=>{});}catch(_){}
+       },240);
+     }
+   }
+   function close(){
+     if(closed)return;
+     closed=true;active.clear();
+     w.clearInterval(watchTimer);clearTimeout(sleepTimer);
+     try{ac.close()?.catch?.(()=>{});}catch(_){}
+   }
+   w.addEventListener('pagehide',event=>{if(!event.persisted)close()});
+   return {ac,input,set,wake,close};
+ }
+ function channel(host){
+   const mix=host.reefMix||(host.reefMix=createMix(host.volume));
+   // On WebKit, a gesture in the tablet does not bubble into the reef.
+   for(const type of ['touchend','pointerup','keydown']){
+     w.addEventListener(type,()=>mix.wake(true),{capture:true,passive:true});
+   }
+   return mix;
+ }
+
+ let voice=null,tail=null,take=0,cup=0;
  const sockets=new Set(), cache=new WeakMap();
- function fade(a){
+ function fade(a,tau=.018){
   if(!a)return;
   try{
-    a.out.gain.setTargetAtTime(0,a.ac.currentTime,.018);
-    a.node.stop(a.ac.currentTime+.111);
+    a.out.gain.setTargetAtTime(0,a.ac.currentTime,tau);
+    a.node.stop(a.ac.currentTime+6*tau);
   }catch(_){}
  }
  function stop(){
-   fade(voice);voice=null;
+   fade(voice);fade(tail);voice=tail=null;
    for(const a of sockets)fade(a);
    sockets.clear();
  }
@@ -86,6 +166,7 @@
    node.buffer=b;node.playbackRate.value=rate;node.connect(out);
    node.onended=()=>{
      if(voice===job)voice=null;
+     if(tail===job)tail=null;
      sockets.delete(job);
      node.disconnect?.();out.disconnect?.();
      if(dest!==rig.scene.out)dest.disconnect?.();
@@ -100,8 +181,12 @@
    const ac=rig.ac;
    if(voice&&voice.ac===ac&&voice.id===id&&ac.currentTime+.006-voice.start<.06)return false;
    const rate=id===25||id%5===4?1:[1,.981,1.016,.994,1.011][take++%5];
-   fade(voice);
-   voice=start(rig,id,b,rate,1,0);
+   // Let the previous bellow recede under the next seal's attack.
+   // Retain only one tail, even on a chain clear.
+   const next=start(rig,id,b,rate,1,0);
+   fade(tail);
+   tail=voice;fade(tail,.15);
+   voice=next;
    return true;
   }catch(_){return false}
  }
@@ -118,7 +203,7 @@
    sockets.add(a);return true;
   }catch(_){return false}
  }
- w.Bellow={play,suck,stop,warm(rig,kind,index,seal=2){
+ w.Bellow={channel,play,suck,stop,warm(rig,kind,index,seal=2){
    try{sample(rig,voiceIndex(kind,index,seal))}catch(_){}
  }};
 })(window);

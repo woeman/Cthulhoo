@@ -35,6 +35,7 @@ import { bestiaryBody, sightingCard } from './ui/bestiary';
 import { loadPlate } from './ui/plates';
 import { SIGHTING_TIER, sightingAlong, type Sighting } from './game/bestiary';
 import { disputesText } from './game/disputes';
+import { ascentLedger } from './ui/ascent-ledger';
 import { logbookScreen, type Keepsake } from './screens/logbook';
 import { STORY, storyBody, storyFacts, storyNote, storyNotice, storyProgress } from './screens/story';
 import { breathsLeft, codexPages, loadRiddleDeck, todaysRiddle, type RiddleDeck, type RiddleResult } from './game/riddles';
@@ -417,7 +418,10 @@ export class App {
         b.setAttribute('aria-pressed', String(on));
         b.title = on ? 'Sound on' : 'Sound off';
       } else {
-        b.innerHTML = `${icon(on ? 'sound-on' : 'sound-off')}<span>${on ? 'Sound on · best with headphones' : 'Sound off'}</span>`;
+        b.title = on ? 'Sound on · best with headphones' : 'Sound off';
+        b.setAttribute('aria-label', 'Sound');
+        b.setAttribute('aria-pressed', String(on));
+        b.innerHTML = icon(on ? 'sound-on' : 'sound-off');
       }
     }
   }
@@ -509,7 +513,7 @@ export class App {
   private onCamera(camDepth: number) {
     // Whole metres: a camera that comes to rest at 239.6 paints 200 m, the Gloaming, not 199.6 m on the surface.
     const score = Math.max(0, Math.round(camDepth - CAM_OFFSET));
-    this.sound.setDepth(camDepth);
+    this.sound.setDepth(camDepth, this.freeDiving ? 'free' : 'daily');
     this.music.setDepth(camDepth);
     if (score !== this.shown) this.paintDepth(score);
   }
@@ -719,13 +723,14 @@ export class App {
       if (loadDays()[fresh.day]) saveDay(fresh);
       this.showTitle();
     };
-    const opt = (on: boolean, name: string, line: string) =>
-      h('button', { class: `mode-opt${on === easy ? ' on' : ''}`, type: 'button', 'aria-pressed': String(on === easy), onclick: () => pick(on) }, h('span', { class: 'mode-name' }, name), h('span', { class: 'mode-line' }, line));
+    const seconds = (easy: boolean) => timeLimitMs(omenById(rec.omen), easy) / 1000;
+    const opt = (on: boolean, name: string, line: string, note: string) =>
+      h('button', { class: `mode-opt${on === easy ? ' on' : ''}`, type: 'button', 'aria-pressed': String(on === easy), 'aria-description': note, onclick: () => pick(on) }, h('span', { class: 'mode-name' }, name), h('span', { class: 'mode-line' }, line));
     return h(
       'div',
       { class: 'mode-switch', role: 'group', 'aria-label': 'How hard the dive is' },
-      opt(false, 'Classic', '25 seconds · every kind of question'),
-      opt(true, 'Easy', '40 seconds · easier questions · a free hint'),
+      opt(false, 'Classic', `${seconds(false)}s · all questions`, 'Every kind of question'),
+      opt(true, 'Easy', `${seconds(true)}s · free hint`, 'Easier questions and a free hint'),
     );
   }
 
@@ -767,10 +772,16 @@ export class App {
       const sw = this.modeSwitch(rec);
       if (sw) actions.append(sw);
     }
-    // The way up stays under today's action, including Resume and Read your log.
+    // Each day's practice opens under its completed log. The reef unlock is permanent.
+    const routes = h(
+      'div',
+      { class: 'title-main' },
+      h('div', { class: 'title-daily' }, primary, rec.finished ? this.chartEntry() : null),
+      ascentEntry(() => this.enterAscent()),
+      this.freeDiveEntry(),
+    );
     actions.append(
-      h('div', { class: 'title-main' }, primary, ascentEntry(() => this.enterAscent()), this.chartEntry(), this.freeDiveEntry()),
-      ...(rec.finished ? [this.countdownEl(rec.day)] : []),
+      routes,
       h('p', { class: 'title-more__label' }, 'Other ways down'),
       h('div', { class: 'title-modes title-more' }, this.riddleEntry(), this.seanceEntry(), this.classEntry()),
       h(
@@ -785,6 +796,7 @@ export class App {
           h('span', { class: `archive-sigil${archiveLit() ? ' lit' : ''}`, 'aria-hidden': 'true', html: ICONS.archive }),
           ' Archive',
         ),
+        h('button', { class: 'btn ghost sound-toggle', type: 'button', 'data-sound-toggle': '', onclick: () => this.toggleSound() }),
       ),
     );
 
@@ -805,18 +817,18 @@ export class App {
         h(
           'div',
           { class: 'plate omen-plate' },
-          h('p', { class: 'kicker' }, "Today's omen"),
-          h('div', { class: 'glyph', 'aria-hidden': 'true' }, omen.glyph),
+          h('p', { class: 'kicker' }, h('span', { class: 'glyph', 'aria-hidden': 'true' }, omen.glyph), "Today's omen"),
           h('h2', {}, omen.name),
           h('p', { class: 'effect' }, omen.effect, rec.easy && omen.timeMs ? h('span', { class: 'easy-air' }, ' An Easy dive keeps its 40 seconds.') : null),
           h('p', { class: 'flavor' }, omen.flavor),
         ),
       ),
       actions,
-      // The HUD is hidden here, so the title carries its own sound switch.
-      h('button', { class: 'btn ghost sound-toggle', type: 'button', 'data-sound-toggle': '', onclick: () => this.toggleSound() }),
     );
-    this.show(screen, 'up');
+    this.show(screen, 'up', { bare: true });
+    // show() disposes the previous screen's timers. Start this one afterwards
+    // so a title left open at midnight loses yesterday's practice tab.
+    if (rec.finished) routes.after(this.countdownEl(rec.day));
     this.renderSoundIcon();
     if (strip && riseFrom) {
       strip.el.classList.add('rising');
@@ -914,18 +926,13 @@ export class App {
   /** The title's way into the Free Dive: no clock, no score, as deep as you like. */
   private freeDiveEntry(): HTMLElement {
     const kept = loadFreeDive();
-    const note = kept.best ? `Endless, for looking · deepest ${fmtMetres(kept.best)} m` : 'Endless, for looking · no clock, no score';
+    const note = kept.best ? `Deepest swim ${fmtMetres(kept.best)} m` : 'Endless, no clock or score';
     return h(
       'button',
-      { class: 'mode-btn fd-entry fd-long', type: 'button', 'data-state': kept.dives ? 'playing' : 'new', onclick: () => this.openFreeDive() },
-      h('img', { class: 'fd-long__art', src: 'freedive/towers-linocut.webp', alt: '', 'aria-hidden': 'true', decoding: 'async', loading: 'lazy' }),
-      h('span', { class: 'mode-btn__icon', 'aria-hidden': 'true', html: ICONS.freedive }),
-      h(
-        'span',
-        { class: 'mode-btn__text' },
-        h('span', { class: 'mode-btn__name' }, 'The Free Dive'),
-        h('span', { class: 'mode-btn__note' }, ...note.split(' · ').flatMap((part, i) => [i ? ' · ' : null, h('span', {}, part)])),
-      ),
+      { class: 'btn fd-entry fd-long', type: 'button', 'aria-description': note, onclick: () => this.openFreeDive() },
+      h('img', { class: 'fd-long__art', src: 'freedive/towers-linocut.webp', alt: '', decoding: 'async' }),
+      h('img', { class: 'fd-long__art fd-long__diver', src: 'freedive/towers-linocut.webp', alt: '', decoding: 'async' }),
+      'The Free Dive',
     );
   }
 
@@ -970,10 +977,15 @@ export class App {
     this.closeEye();
     this.abyss.jumpTo(14);
     this.show(fd.el, 'down', { bare: true, back: () => fd.back() });
-    this.loops.push(() => fd.stop());
+    this.freeDiving = true;
+    this.loops.push(() => {
+      this.freeDiving = false;
+      fd.stop();
+    });
     this.renderSoundIcon();
   }
 
+  private freeDiving = false;
   private ascentOpen = false;
 
   private enterAscent(resume?: () => void) {
@@ -1032,9 +1044,12 @@ export class App {
     // The practice dive: Charted Waters, where you pick the topics (or keep them all) and nothing is kept.
     return h(
       'button',
-      { class: 'btn main-way practice-way', type: 'button', onclick: () => this.openChart() },
-      h('span', { class: 'main-way__name' }, 'Practice dive'),
-      h('span', { class: 'main-way__note' }, h('span', {}, 'Charted Waters'), ' · ', h('span', {}, 'pick topics, nothing is kept')),
+      { class: 'btn practice-way', type: 'button', 'aria-description': 'Choose topics for a practice dive in Charted Waters.', onclick: () => {
+        if (dayNumberFor(new Date()) !== this.today) return this.showTitle();
+        this.openChart();
+      } },
+      'Descend further',
+      h('span', { class: 'practice-note' }, 'Unscored'),
     );
   }
 
@@ -1974,6 +1989,8 @@ export class App {
     shareBtn.addEventListener('click', () => void doShare(shareBtn, false));
     cardBtn.addEventListener('click', () => void doShare(cardBtn, true));
 
+    const shareRow = h('div', { class: 'share-row' }, shareBtn, cardBtn);
+    const todayLog = !rec.practice && rec.day === dayNumberFor(new Date());
     const totalEl = h('h2', { class: 'total', id: 'total', tabindex: '-1' }, fmtMetres(total), h('small', {}, 'm'));
     const screen = h(
       'section',
@@ -1997,20 +2014,23 @@ export class App {
         h('div', {}, h('span', { class: 'v rank' }, rank.name), h('span', { class: 'k' }, 'rank')),
       ),
       gain?.el ?? null,
+      todayLog ? ascentLedger(true) : null,
       storyEl,
-      h('div', { class: 'share-row' }, shareBtn, cardBtn),
-      !rec.practice && rec.day === dayNumberFor(new Date()) ? this.countdownEl(rec.day) : null,
+      shareRow,
       rec.answers.length ? h('p', { class: 'log-hint' }, 'Tap a question to open it: what other divers said, its rarest answers, and anything the deep refused.') : null,
       log,
       h(
         'div',
         { class: 'title-actions' },
-        h('button', { class: 'btn', type: 'button', onclick: () => void this.beginPractice(rec.practice ? this.diveTopics : null) }, rec.practice ? 'Another practice dive' : 'Practice dive'),
+        todayLog ? this.chartEntry() : rec.practice
+          ? h('button', { class: 'btn', type: 'button', onclick: () => void this.beginPractice(this.diveTopics) }, 'Another practice dive')
+          : null,
         h('button', { class: 'btn ghost', type: 'button', onclick: () => this.showTitle() }, 'Return to the surface'),
       ),
     );
     this.closeEye();
     const token = this.show(screen, 'down', { back: () => this.showTitle() });
+    if (todayLog) shareRow.after(this.countdownEl(rec.day));
     if (this.counts(rec)) this.censusForLog(rec, rows, token);
     const landmarkEl = screen.querySelector<HTMLElement>('.landmark[data-mad]');
     if (landmarkEl) madden(landmarkEl, total, this.reduced);

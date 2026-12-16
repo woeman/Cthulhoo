@@ -285,7 +285,7 @@
   const pitch = (hz, semis) => hz * Math.pow(2, semis / 12);
   const rand = (a, b) => a + Math.random() * (b - a);
   const floor = .00001;
-  let ac, master, mix, receiver, sea, scene, musicTimer, sleepTimer;
+  let ac, master, mix, output, sea, scene, musicTimer, sleepTimer;
   let index = 0, on = false, muted = false, surface = false, phrase = 0;
   let lastTap = -1, lastCall = -20, lastContact = -1, lastDropout = -20;
 
@@ -322,28 +322,16 @@
   }
 
   function setup() {
-    const Context = window.AudioContext || window.webkitAudioContext;
-    if (!Context) return;
-    ac = new Context();
-    master = gain(0, ac.destination);
-    const comp = ac.createDynamicsCompressor();
-    comp.threshold.value = -18;
-    comp.knee.value = 12;
-    comp.ratio.value = 8;
-    comp.attack.value = .004;
-    comp.release.value = .34;
-    comp.connect(master);
-    const dry = filter('highpass', 36, .6, filter('lowpass', 2190, .62, comp));
-    // A failed contact briefly dips the direct signal. The delayed underwater
-    // reflections carry on behind it, and the mute gain remains independent.
-    receiver = gain(1, dry);
-    mix = gain(1, receiver);
+    output = window.Bellow.channel(harbour);
+    ac = output.ac;
+    master = gain(0, output.input);
+    mix = gain(1, master);
     // Unequal, damped returns give the bells long stone reflections in stereo.
     for (const [sec, side] of [[.293, -.72], [.479, .72]]) {
       const delay = ac.createDelay(1);
       delay.delayTime.value = sec;
       mix.connect(delay);
-      const wall = filter('lowpass', 819, .52, gain(.195, pan(side, dry)));
+      const wall = filter('lowpass', 819, .52, gain(.195, pan(side, master)));
       delay.connect(wall);
       wall.connect(gain(.42, delay));
     }
@@ -491,11 +479,7 @@ for(const side of [-1,1]){partial(a+side*.47,a+side*9.3,.29,1.55,.48,4.7,.011,si
     if (surface || t - lastDropout < 1.65) return;
     lastDropout = t;
     const wear = seals / 5, len = .058 + .072 * wear, side = rand(-.47, .47);
-    const g = receiver.gain;
-    g.setValueAtTime(1, t);
-    g.linearRampToValueAtTime(.83 - .21 * wear, t + .011);
-    g.linearRampToValueAtTime(.91, t + len);
-    g.linearRampToValueAtTime(1, t + len + .041);
+    // The failing receiver crackles without muting an ongoing cry.
     surge(t, 1080, .009, .122, .096, side);
     sing(t + .008, [673, 666, 468], .011, .081, .008, side);
     surge(t + len, 647, .008, .104, .068, -side);
@@ -531,7 +515,7 @@ for(const side of [-1,1]){partial(a+side*.47,a+side*9.3,.29,1.55,.48,4.7,.011,si
   function answer(t) {
     hushAnswer();
     const room = scene.room.gain;
-    room.setTargetAtTime(.047, t + .18, .22);
+    room.setTargetAtTime(.50, t + .18, .22);
     room.setTargetAtTime(1, t + 3.47, .91);
     const out = scene.answer = gain(1, scene.out);
     const a = t + 1.51, f = pitch(scene.root, 21) * .987;
@@ -603,14 +587,19 @@ for(const side of [-1,1]){partial(a+side*.47,a+side*9.3,.29,1.55,.48,4.7,.011,si
     clearTimeout(sleepTimer);
     clearTimeout(musicTimer);
     if (on && !muted) {
-      if (ac.state !== 'running') ac.resume().catch(function () {});
+      output.set(master, true);
       if (!scene) change();
-      fade(master.gain, .48 * harbour.volume, .12);
+      fade(master.gain, .70, .12);
       schedule(true);
     } else {
       hushAnswer();hushNave();fade(master.gain, 0, .035);
+      output.set(master, false);
+      // Once the other frame takes over, retire this water bed's loops.
       sleepTimer = setTimeout(function () {
-        if (!on || muted) ac.suspend().catch(function () {});
+        if (!on && scene) {
+          for (const source of scene.bed) source.stop(ac.currentTime);
+          scene = null;
+        }
       }, 240);
     }
   }
@@ -636,7 +625,7 @@ for(const side of [-1,1]){partial(a+side*.47,a+side*9.3,.29,1.55,.48,4.7,.011,si
     if (event === 'start') {surface=false;hushNave()}
     if (event === 'surface') surface = true;
     if (!ac || !on || muted || !scene) return;
-    if (ac.state !== 'running') ac.resume().catch(function () {});
+    output.wake();
     const t = ac.currentTime + .012, r = scene.root;
     const step = Math.max(0, Math.min(4, (n | 0) - 1));
     const f = pitch(r, scores[index][2][step]);
@@ -4723,6 +4712,8 @@ function write(){
     const other=JSON.parse(harbour.store.getItem(KEY)||'null');
     if(other?.day&&(!saved.day||other.day>saved.day)){saved.day=other.day;saved.last=other.last;if(saved.active?.day===other.day)delete saved.active}
     saved.total=Math.max(saved.total||0,other?.total||0);
+    // A tab that was last at the shrine yesterday must not erase a newer log.
+    if(other?.day===saved.day&&Array.isArray(other?.recent))saved.recent=other.recent;
     harbour.store.setItem(KEY,JSON.stringify(saved))
   }catch{if(storeOK)notice('Local saves are unavailable. This session still works.');storeOK=false}
   bank();
@@ -4977,6 +4968,18 @@ function record(){
  let other;try{other=JSON.parse(harbour.store.getItem(KEY)||'{}')}catch{}
  if(other?.day===run.day){saved=other;run=saved.last;bank();return}
  if(other?.day>run.day){saved=other;run.practice=true;bank();return}
+ // The full board and undo stack are only needed for the last result.
+ // Keep the seven latest daily wins as short entries, including the last
+ // score from before the Logbook could show them.
+ const prior=other?.last?other:saved, previous=Array.isArray(prior.recent)?prior.recent:[];
+ const days=new Map();
+ for(const win of [run,prior.last,...previous]){
+   if(!win||win.practice||!win.points||!win.day||days.has(win.day))continue;
+   const {day,chosen,n,points}=win;
+   days.set(day,{day,chosen,n,points});
+   if(days.size===7)break;
+ }
+ saved.recent=[...days.values()];
  saved.total=(other?.total||saved.total||0)+run.points;saved.day=run.day;saved.last=run;delete saved.active;write()
 }
 // Send each *line*, including an arrival or intersection, to the animal.

@@ -147,7 +147,7 @@ window.Kelp = (function () {
   const pitch = (hz, semis) => hz * Math.pow(2, semis / 12);
   const rand = (a, b) => a + Math.random() * (b - a);
   const floor = .00001;
-  let ac, master, mix, receiver, sea, scene, musicTimer, sleepTimer;
+  let ac, master, mix, output, sea, scene, musicTimer, sleepTimer;
   let index = 0, on = false, muted = false, surface = false, phrase = 0;
   let lastTap = -1, lastCall = -20, lastContact = -1, lastDropout = -20;
 
@@ -186,9 +186,7 @@ window.Kelp = (function () {
   // buffer primes older WebKit implementations while the context resumes.
   function resume(fromGesture) {
     if (!ac || !on || muted) return;
-    if (ac.state !== 'running') {
-      try { ac.resume()?.catch?.(() => {}); } catch (_) {}
-    }
+    output.wake(fromGesture);
     if (fromGesture) {
       try {
         const prime = ac.createBufferSource();
@@ -201,28 +199,16 @@ window.Kelp = (function () {
   }
 
   function setup() {
-    const Context = window.AudioContext || window.webkitAudioContext;
-    if (!Context) return;
-    ac = new Context();
-    master = gain(0, ac.destination);
-    const comp = ac.createDynamicsCompressor();
-    comp.threshold.value = -18;
-    comp.knee.value = 12;
-    comp.ratio.value = 8;
-    comp.attack.value = .004;
-    comp.release.value = .34;
-    comp.connect(master);
-    const dry = filter('highpass', 36, .6, filter('lowpass', 2190, .62, comp));
-    // A failed contact briefly dips the direct signal. The delayed underwater
-    // reflections carry on behind it, and the mute gain remains independent.
-    receiver = gain(1, dry);
-    mix = gain(1, receiver);
+    output = window.Bellow.channel(harbour);
+    ac = output.ac;
+    master = gain(0, output.input);
+    mix = gain(1, master);
     // Unequal, damped returns give the bells long stone reflections in stereo.
     for (const [sec, side] of [[.293, -.72], [.479, .72]]) {
       const delay = ac.createDelay(1);
       delay.delayTime.value = sec;
       mix.connect(delay);
-      const wall = filter('lowpass', 819, .52, gain(.195, pan(side, dry)));
+      const wall = filter('lowpass', 819, .52, gain(.195, pan(side, master)));
       delay.connect(wall);
       wall.connect(gain(.42, delay));
     }
@@ -372,11 +358,7 @@ for(const side of [-1,1]){partial(a+side*.47,a+side*9.3,.29,1.55,.48,4.7,.011,si
     if (surface || t - lastDropout < 1.65) return;
     lastDropout = t;
     const wear = seals / 5, len = .058 + .072 * wear, side = rand(-.47, .47);
-    const g = receiver.gain;
-    g.setValueAtTime(1, t);
-    g.linearRampToValueAtTime(.83 - .21 * wear, t + .011);
-    g.linearRampToValueAtTime(.91, t + len);
-    g.linearRampToValueAtTime(1, t + len + .041);
+    // The failing receiver crackles without muting an ongoing cry.
     surge(t, 1080, .009, .122, .096, side);
     sing(t + .008, [673, 666, 468], .011, .081, .008, side);
     surge(t + len, 647, .008, .104, .068, -side);
@@ -412,7 +394,7 @@ for(const side of [-1,1]){partial(a+side*.47,a+side*9.3,.29,1.55,.48,4.7,.011,si
   function answer(t) {
     hushAnswer();
     const room = scene.room.gain;
-    room.setTargetAtTime(.047, t + .18, .22);
+    room.setTargetAtTime(.50, t + .18, .22);
     room.setTargetAtTime(1, t + 3.47, .91);
     const out = scene.answer = gain(1, scene.out);
     const a = t + 1.51, f = pitch(scene.root, 21) * .987;
@@ -630,15 +612,19 @@ for(const side of [-1,1]){partial(a+side*.47,a+side*9.3,.29,1.55,.48,4.7,.011,si
     clearTimeout(sleepTimer);
     clearTimeout(musicTimer);
     if (on && !muted) {
-      resume(fromGesture);
+      output.set(master, true);
+      if (fromGesture) resume(true);
       if (!scene) change();
-      fade(master.gain, .48 * harbour.volume, .12);
+      fade(master.gain, .70, .12);
       schedule(true);
     } else {
       hushAnswer();hushNave();hushCue();fade(master.gain, 0, .035);
+      output.set(master, false);
+      // Once the other frame takes over, retire this water bed's loops.
       sleepTimer = setTimeout(function () {
-        if (!on || muted) {
-          try { ac.suspend()?.catch?.(() => {}); } catch (_) {}
+        if (!on && scene) {
+          for (const source of scene.bed) source.stop(ac.currentTime);
+          scene = null;
         }
       }, 240);
     }

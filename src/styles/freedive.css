@@ -866,12 +866,6 @@
   text-align: center;
 }
 
-/* the title's way in */
-.mode-btn.fd-entry .mode-btn__icon svg {
-  width: 24px;
-  height: 24px;
-}
-
 .archive-sigil {
   opacity: 0.45;
 }

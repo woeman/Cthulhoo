@@ -597,7 +597,7 @@ export class Sound {
   }
 
   /** Call every frame with the camera depth in metres. */
-  setDepth(m: number) {
+  setDepth(m: number, mode: 'daily' | 'free' = 'daily') {
     if (!Number.isFinite(m)) return;
     const prev = this.depth;
     this.depth = m;
@@ -613,7 +613,9 @@ export class Sound {
     } else if (Math.abs(m - this.appliedDepth) >= 4 && now - this.appliedAt >= 0.05) {
       this.applyDepth();
     }
-    if (prev < 7000 && m >= 7000) {
+    // In Free Dive the 7,000 m guardian calls as we pass through it. Only the
+    // daily descent ends here and needs the two seconds of silence.
+    if (mode === 'daily' && prev < 7000 && m >= 7000) {
       this.hush(now);
       // the Eye opened on the way down: it blooms once the floor has fallen silent
       if (now < this.eyeUntil) this.floorEye(this.hushUntil + 0.8);
