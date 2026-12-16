@@ -9,6 +9,7 @@
 import '../styles/freedive.css';
 import {
   AMBIENT_WHISPERS,
+  BUILT_TO,
   CREATURES,
   HOSTILE_LINES,
   LONG_DIVE_LINES,
@@ -82,6 +83,10 @@ export interface FreeDiveEnv {
   onExit(): void;
   /** Open the Free Dive log (bestiary, whispers, archive). */
   onLog(): void;
+  /** Warm the reef only on a dive that can still discover it. */
+  onNearReef?(): void;
+  /** Hold this dive at the crossing. The host can return the diver to the same water. */
+  onUndertow?(resume: () => void): void;
   /** The sound switch, set at the end of the bar. */
   barEnd?: HTMLElement;
 }
@@ -238,6 +243,9 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   let pending = 0;
   let mode: Mode = 'swim';
   let deepest = 0;
+  let bestAtStart = kept.best;
+  let reef: 'above' | 'near' | 'held' | 'past' = 'above';
+  const pageNotes: Array<{ at: number; line: string }> = [];
   let swum = kept.swum;
   let aided = false;
   let t = 0;
@@ -298,7 +306,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   let drag: { id: number; y: number; cam: number; p: number; samples: Array<[number, number]> } | null = null;
   /** Deeper water pushes back: every swipe, wheel and key moves you less, and less again in a thick patch. */
   const heaviness = () => pressureAt(cam) * (patch.thick ? 0.5 : 1);
-  const canSwim = () => mode === 'swim' && !(tentacle && (tentacle.phase === 'wrap' || tentacle.phase === 'plunge'));
+  const canSwim = () => reef !== 'held' && mode === 'swim' && !(tentacle && (tentacle.phase === 'wrap' || tentacle.phase === 'plunge'));
 
   el.addEventListener(
     'wheel',
@@ -346,7 +354,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   canvas.addEventListener('pointerup', release);
   canvas.addEventListener('pointercancel', release);
   const onKey = (e: KeyboardEvent) => {
-    if (!el.isConnected || card.hidden === false) return;
+    if (!el.isConnected || card.hidden === false || reef === 'held') return;
     const tag = (e.target as HTMLElement | null)?.tagName;
     if (tag === 'INPUT' || tag === 'TEXTAREA') return;
     if (document.querySelector('.sheet')) return;
@@ -601,7 +609,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   // ------------------------------------------------------------ rising and surfacing
 
   function rise() {
-    if (mode === 'surfaced') return;
+    if (mode === 'surfaced' || reef === 'held') return;
     if (mode !== 'swim' && mode !== 'caught') return;
     env.sound.click();
     if (cam < 1) {
@@ -623,14 +631,42 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     if (!reduced) el.classList.add('fd-rising');
   }
 
+  function recordDive() {
+    kept = surfaced({ ...kept, swum }, deepest, swum, reef === 'held' || reef === 'past');
+    saveFreeDive(kept);
+  }
+
+  function checkReef() {
+    if (!env.onUndertow || reef === 'past' || reef === 'held' || (mode !== 'swim' && mode !== 'plunge')) return;
+    if (reef === 'above' && cam >= BUILT_TO - 1800) {
+      reef = 'near';
+      env.onNearReef?.();
+    }
+    if (cam < BUILT_TO) return;
+    // This encounter can outlive the page. Bank today's finds now, then keep
+    // updating this very dive if the player carries on to the deeper pages.
+    recordDive();
+    reef = 'held';
+    cancelAnimationFrame(raf);
+    reel.pause();
+    if (drag && canvas.hasPointerCapture(drag.id)) canvas.releasePointerCapture(drag.id);
+    drag = null;
+    pending = vel = 0;
+    let returned = false;
+    env.onUndertow(() => {
+      if (returned || !running) return;
+      returned = true;
+      reef = 'past';
+      onVisible();
+    });
+  }
+
   function finish() {
     mode = 'surfaced';
     el.classList.remove('fd-rising');
-    const before = kept.best;
-    kept = surfaced({ ...kept, swum }, deepest, swum);
-    saveFreeDive(kept);
+    recordDive();
     const metCount = Object.keys(kept.met).length;
-    const isRecord = deepest > before && deepest > 0;
+    const isRecord = deepest > bestAtStart && deepest > 0;
     card.replaceChildren(
       h('img', { class: 'fd-card__window', src: 'freedive/lit-window.webp', alt: '', 'aria-hidden': 'true' }),
       h(
@@ -671,6 +707,9 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     vel = 0;
     pending = 0;
     deepest = 0;
+    bestAtStart = kept.best;
+    reef = 'above';
+    pageNotes.length = 0;
     aided = false;
     diveSecs = 0;
     sinceHostile = 0;
@@ -709,10 +748,11 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
 
   let frameTimes: number[] = [];
   function frame(now: number) {
-    if (!running) return;
+    if (!running || reef === 'held') return;
     raf = requestAnimationFrame(frame);
     const dt = Math.min(0.1, (now - lastFrame) / 1000);
     lastFrame = now;
+    if (document.hidden || el.closest('[inert]')) return;
     t += dt;
     frameTimes.push(dt);
     if (frameTimes.length >= 90) {
@@ -776,7 +816,6 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
         mode = 'swim';
       }
     }
-    deepest = Math.max(deepest, cam);
     if (speaker) {
       const gap = speaker.y - cam;
       if (t > whisperUntil || Math.abs(gap) > SCREEN_M * 0.7 || mode !== 'swim') speaker = null;
@@ -792,6 +831,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     }
     hostileTick(dt);
     tentacleTick();
+    deepest = Math.max(deepest, cam);
     if (mode === 'swim' && diveSecs > nextOmen) {
       if (cam > 2500 && !hostile && !tentacle) omen();
       nextOmen = diveSecs + (cam > 2500 ? omenGap() : 10);
@@ -829,9 +869,11 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
         const n = up.map((p) => String(p.n).padStart(2, '0')).join(', ');
         const chs = [...new Set(up.map(chapterOf))].join(' and ');
         const one = up.length === 1;
-        window.setTimeout(() => running && showWhisper(null, `${one ? 'A page has' : 'Pages have'} surfaced: Chapter ${chs}, ${one ? 'page' : 'pages'} ${n}. ${one ? 'It is' : 'They are'} waiting in the Drowned Archive.`, 'deep'), 6500);
+        // Keep the page announcement on the dive's clock through an Undertow.
+        pageNotes.push({ at: t + 6.5, line: `${one ? 'A page has' : 'Pages have'} surfaced: Chapter ${chs}, ${one ? 'page' : 'pages'} ${n}. ${one ? 'It is' : 'They are'} waiting in the Drowned Archive.` });
       }
     }
+    if (pageNotes.length && t >= pageNotes[0].at) showWhisper(null, pageNotes.shift()!.line, 'deep');
     if (bannerTimer && t > bannerTimer) {
       banner.classList.remove('on');
       bannerTimer = 0;
@@ -853,7 +895,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     env.backdrop(bd);
 
     // the ink
-    if (!ctx) return;
+    if (!ctx) return checkReef();
     const pal = paletteAt(bd);
     const inv = invertAt(bd);
     const cw = canvas.width;
@@ -883,6 +925,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     drawRecord(frameData);
     drawEvents(frameData);
     considerWhispers(vis);
+    checkReef();
   }
 
   // Will's painted plates, from his comic, met once each on the way down; past the named
@@ -1115,7 +1158,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     } else {
       heartUntil = t + 6 + deep * 6;
     }
-    if (deep > 0.3 && Math.random() < deep * 0.6) window.setTimeout(() => running && env.sound.rumble(s * 0.7), 1800);
+    if (deep > 0.3 && Math.random() < deep * 0.6) window.setTimeout(() => running && reef !== 'held' && env.sound.rumble(s * 0.7), 1800);
   }
 
   /** Per frame: the drone and the warp of the abyss grow with depth; past 7 km the colours turn. */
@@ -1285,16 +1328,15 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   // ------------------------------------------------------------ life
 
   const onVisible = () => {
-    if (document.hidden) {
-      cancelAnimationFrame(raf);
-    } else if (running) {
+    cancelAnimationFrame(raf);
+    if (!document.hidden && running && reef !== 'held') {
       lastFrame = performance.now();
       raf = requestAnimationFrame(frame);
     }
   };
   document.addEventListener('visibilitychange', onVisible);
 
-  requestAnimationFrame(() => {
+  raf = requestAnimationFrame(() => {
     resize();
     lastFrame = performance.now();
     raf = requestAnimationFrame(frame);
@@ -1304,6 +1346,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     if (!running) return;
     running = false;
     cancelAnimationFrame(raf);
+    reel.pause();
     window.removeEventListener('keydown', onKey);
     window.removeEventListener('resize', resize);
     document.removeEventListener('visibilitychange', onVisible);
@@ -1311,10 +1354,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     env.sound.setAbyssal(0);
     env.deep(0);
     env.tint('');
-    if (mode !== 'surfaced' && deepest > 0) {
-      kept = surfaced({ ...kept, swum }, deepest, swum);
-      saveFreeDive(kept);
-    }
+    if (mode !== 'surfaced' && deepest > 0) recordDive();
   }
 
   return {

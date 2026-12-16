@@ -1,7 +1,7 @@
 import { defineConfig, type Plugin } from 'vitest/config';
 import { classPacks } from './build/class-packs.mjs';
 import { dailyBank } from './build/daily-bank.mjs';
-import { publicContents } from './build/public-files.mjs';
+import { publicContents, reefFiles } from './build/public-files.mjs';
 
 // Public files that are not part of the bundle but belong in the offline cache.
 const PUBLIC_FILES = [
@@ -39,7 +39,9 @@ function serviceWorker(): Plugin {
       const built = Object.keys(bundle).filter((f) => !f.endsWith('.map') && !f.startsWith('packs/') && !f.startsWith('bank/'));
       const files = ['./', ...[...built, ...PUBLIC_FILES].map((f) => `./${f}`)];
       // Public files keep their names when they change (a new app icon), so their contents go into the version too.
-      const version = fnv(files.join('|') + '|' + fnv(publicContents(PUBLIC_FILES)));
+      // Use the reef's contents for invalidation, but only cache the files a diver visits.
+      const reef = reefFiles();
+      const version = fnv(files.join('|') + '|' + fnv(publicContents([...PUBLIC_FILES, ...reef])));
       const source = `// Generated at build time. Network first for the page and the class packs, cache first for hashed files and the bank's questions.
 const CACHE = 'cthulhoo-${version}';
 const PACKS = 'cthulhoo-packs';
@@ -131,7 +133,7 @@ self.addEventListener('fetch', (event) => {
       (hit) =>
         hit ||
         fetch(req).then((res) => {
-          if (res.ok && url.pathname.includes('/assets/')) {
+          if (res.ok && (url.pathname.includes('/assets/') || url.pathname.includes('/undertow/'))) {
             const copy = res.clone();
             caches.open(CACHE).then((c) => c.put(req, copy));
           }

@@ -213,3 +213,30 @@ describe('census shares kept with the dives', () => {
     expect(kept['430|q6']).toEqual({ total: 30, mine: 2 });
   });
 });
+
+describe('Thalassopolis', () => {
+  it('keeps a checkpoint separate from an escape and remembers a win between visits', async () => {
+    const local = new FakeStorage();
+    const s = await storage(local);
+    expect(s.loadFlag('ascent')).toBe(false);
+    s.ascentStore.setItem('tablet', 'four seals');
+    expect(s.loadFlag('ascent')).toBe(false);
+    s.saveFlag('ascent');
+    const next = await storage(local);
+    expect(next.loadFlag('ascent')).toBe(true);
+    expect(next.ascentStore.getItem('tablet')).toBe('four seals');
+    expect(local.data.has(DAYS)).toBe(false);
+  });
+
+  it('keeps both the preview and its unlock in memory with ?fresh', async () => {
+    const local = new FakeStorage();
+    const s = await storage(local);
+    s.setEphemeral(true);
+    s.ascentStore.setItem('tablet', 'five seals');
+    s.saveFlag('ascent');
+    expect(s.loadFlag('ascent')).toBe(true);
+    expect(s.ascentStore.getItem('tablet')).toBe('five seals');
+    expect(local.writes).toBe(0);
+    expect((await storage(local)).loadFlag('ascent')).toBe(false);
+  });
+});

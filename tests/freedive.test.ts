@@ -89,4 +89,14 @@ describe('Free Dive', () => {
     k = surfaced(k, 800, 800);
     expect([k.best, k.dives, k.swum]).toEqual([1200, 2, 1200]);
   });
+
+  it('counts the reef crossing and a subsequent deeper swim as the same dive', () => {
+    const reef = surfaced({ ...empty(), pages: ['page-10'] }, 10_041, 9_600);
+    expect([reef.best, reef.swum, reef.dives]).toEqual([10_041, 9_600, 1]);
+    expect(surfaced(reef, 10_041, 9_600, true)).toEqual(reef);
+    const deeper = surfaced(reef, 12_000, 9_600, true);
+    expect([deeper.best, deeper.swum, deeper.dives]).toEqual([12_000, 9_600, 1]);
+    expect(deeper.pages).toEqual(['page-10']);
+    expect(surfaced(deeper, 500, 500).dives).toBe(2);
+  });
 });
