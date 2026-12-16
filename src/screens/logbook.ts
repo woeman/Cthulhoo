@@ -13,6 +13,7 @@ import type { MilestoneDef, ThemeCopy } from '../game/types';
 import { loadNumber, saveNumber } from '../game/storage';
 import { zoneFor } from '../game/theme';
 import { paletteAt, zoneForDepth } from '../../art/js/depth.js';
+import { ascentLedger } from '../ui/ascent-ledger';
 import { fmtMetres, h } from '../ui/dom';
 import { icon, madden, madnessForDepth, markSvg, sealSvg, type IconName } from '../ui/art';
 import { FLOOR, careerChart, driftCount } from '../ui/career-chart';
@@ -155,6 +156,7 @@ export function logbookScreen(data: LogbookData, actions: LogbookActions): HTMLE
           ? h('span', { class: 'lb-depth__next' }, 'Every milestone is behind you.')
           : null,
     ),
+    ascentLedger(),
   );
 
   // ---------------------------------------------------------------- the Sigils

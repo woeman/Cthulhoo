@@ -157,6 +157,40 @@ export const ascentStore = {
   setItem: (key: string, value: string) => write('ascent.' + key, value),
 };
 
+export interface AscentWin {
+  day: string;
+  chosen: number;
+  points: number;
+}
+
+export interface AscentLog {
+  total: number;
+  today: number;
+  recent: AscentWin[];
+}
+
+/** Read the tablet's own bank. Never re-score a puzzle or add Insight to career metres. */
+export function loadAscentLog(now = new Date()): AscentLog | null {
+  if (!loadFlag('ascent')) return null;
+  const saved = asObject(readJson('ascent.cthulhooThalassopolisCallV2-reef') ?? readJson('ascent.cthulhooThalassopolisCallV1-reef'));
+  // The tablet changes guardian at Sydney midnight, even for divers overseas.
+  const day = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Australia/Sydney', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+  const wins = new Map<string, AscentWin>();
+  // Before the ledger there was only the last full board. Keep its score.
+  for (const item of [saved.last, ...(Array.isArray(saved.recent) ? saved.recent : [])]) {
+    const { day: key, chosen, points, practice } = asObject(item);
+    if (practice || !isStr(key) || !/^\d{4}-\d\d-\d\d$/.test(key) || wins.has(key)) continue;
+    const date = new Date(key + 'T00:00Z');
+    if (!Number.isFinite(date.getTime()) || date.toISOString().slice(0, 10) !== key) continue;
+    if (!isNum(points) || !Number.isSafeInteger(points) || points <= 0) continue;
+    if (!isNum(chosen) || !Number.isInteger(chosen) || chosen < 0 || chosen >= 5) continue;
+    wins.set(key, { day: key, chosen, points });
+  }
+  const recent = [...wins.values()].sort((a, b) => b.day.localeCompare(a.day)).slice(0, 7);
+  const total = isNum(saved.total) && Number.isSafeInteger(saved.total) && saved.total >= 0 ? saved.total : 0;
+  return { total, today: wins.get(day)?.points ?? 0, recent };
+}
+
 export function loadFlag(name: string): boolean {
   return read(`flag.${name}`) === '1';
 }

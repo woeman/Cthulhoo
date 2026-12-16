@@ -223,6 +223,17 @@ function frames(ctx: FakeContext, s: Sound, seconds: number, depth: (t: number) 
 }
 
 describe('sound engine', () => {
+  it('keeps the leviathan audible when the Free Dive passes the daily floor', async () => {
+    const { sound } = await started();
+    sound.setDepth(6850, 'free');
+    sound.setDepth(7030, 'free');
+    sound.leviathan();
+    expect(sound['hushUntil']).toBe(0);
+    sound.setDepth(30);
+    sound.setDepth(7030);
+    expect(sound['hushUntil']).toBeGreaterThan(2);
+  });
+
   it('is safe to call before it starts, and without Web Audio', async () => {
     const s = new Sound();
     expect(() => {

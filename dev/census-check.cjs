@@ -267,6 +267,14 @@ async function reliquary(page, who) {
   await page.getByRole('button', { name: 'Logbook', exact: true }).click();
   const keep = page.locator('.lb-keepsake', { hasText: 'The Reliquary' });
   await keep.waitFor({ timeout: 20000 });
+  const ledger = page.locator('.insight-log');
+  if (who === 'bram') {
+    await ledger.locator('summary').click();
+    const line = flat(await ledger.innerText());
+    if (/1,208/.test(line) && /The Cathedral Sleeper/.test(line) && /\+188/.test(line)) pass('The Logbook includes the saved Insight bank and last guardian.');
+    else fail('The returning phone lost its Insight. ' + line);
+    await shot(page, 'bram-ascent-log');
+  } else if (await ledger.count()) fail('A diver who has never played the reef sees the ascent log.');
   const note = flat(await keep.locator('.lb-keepsake__note').innerText());
   await keep.scrollIntoViewIfNeeded();
   await page.waitForTimeout(900);
@@ -309,6 +317,7 @@ async function reliquary(page, who) {
     const p = await wren.open(`${BASE}?scale=2`);
     await p.waitForSelector('.title-screen', { timeout: 45000 });
     await p.waitForTimeout(1500);
+    if (await p.locator('.ascent-entry').count()) fail('An unplayed phone has already unlocked the reef.');
     // Rarest on every other question, so the Reliquary has something to keep.
     const a = await dive(p, 'wren', (list, q) => (q % 2 === 0 ? list[list.length - 1] : list[0]), true);
     const good = a.filter((x) => /said it\.$|found an answer\.$/.test(x.census));
@@ -372,8 +381,29 @@ async function reliquary(page, who) {
 
     // ------------------------------------------------ Bram dives too, and is counted as one more
     const bram = await device(browser, 'Bram');
+    // A diver returning from the old tablet, before it stored a list of wins.
+    await bram.ctx.addInitScript(() => {
+      const last = { day: '2026-12-16', chosen: 0, points: 188, n: 9, practice: false };
+      localStorage.setItem('cthulhoo.v1.flag.ascent', '1');
+      localStorage.setItem('cthulhoo.v1.ascent.cthulhooThalassopolisCallV2-reef', JSON.stringify({ day: last.day, total: 1208, last }));
+    });
     const b = await bram.open(`${BASE}?scale=1`);
     await b.waitForSelector('.title-screen', { timeout: 45000 });
+    await b.waitForSelector('.title-main .ascent-entry');
+    await b.evaluate(() => document.fonts.ready.then(() => true));
+    await b.waitForTimeout(1200);
+    const ways = await b.locator('.title-main button').evaluateAll((buttons) => buttons.map((el) => {
+      const css = getComputedStyle(el);
+      return { label: el.innerText, width: el.offsetWidth, height: el.offsetHeight, face: css.fontFamily, size: css.fontSize, align: css.textAlign, colour: css.backgroundColor, style: css.fontStyle };
+    }));
+    const [daily, practice, ascent, free] = ways;
+    if (ways.length === 4 && /Descend further/i.test(practice.label) && /Unscored/i.test(practice.label) &&
+        /^Dare the ascent$/i.test(ascent.label) && /^The Free Dive$/i.test(free.label) &&
+        [ascent, free].every((way) => way.align === 'center' && way.width === daily.width && way.height === daily.height && way.size === daily.size) &&
+        ascent.face === daily.face && ascent.colour === daily.colour && practice.colour !== daily.colour && free.style === 'italic') {
+      pass('On the phone, both scored routes match, practice sits under the daily, and the painted Free Dive is centred.');
+    } else fail('Unexpected unlocked title layout ' + JSON.stringify(ways));
+    await shot(b, 'bram-title-unlocked');
     // Where a question has a spelling the bank marks as borderline, Bram gives that one.
     const bSaid = await dive(b, 'bram', (list) => list[0], false, true);
     const before = divers(a[0].census);
@@ -406,7 +436,7 @@ async function reliquary(page, who) {
     const music = [];
     d.on('response', (r) => r.url().includes('/music/') && music.push(`${r.url().split('/').pop()} ${r.status()}`));
     try {
-      await d.locator('.practice-way, .mode-btn', { hasText: 'Charted Waters' }).click();
+      await d.locator('.practice-way', { hasText: 'Descend further' }).click();
       await d.waitForSelector('.sheet .tp-chip', { timeout: 20000 });
       // The class packs arrive a moment after the daily topics.
       await d.waitForFunction(() => document.querySelectorAll('.sheet .tp-group').length > 1, null, { timeout: 15000 }).catch(() => {});
@@ -636,7 +666,7 @@ async function reliquary(page, who) {
         const slow = { waitUntil: 'commit', timeout: 120000 };
         await d.goto(`${BASE}?scale=1`, slow);
         await d.waitForSelector('.title-screen', { timeout: 120000 });
-        await d.locator('.practice-way, .mode-btn', { hasText: 'Charted Waters' }).click();
+        await d.locator('.practice-way', { hasText: 'Descend further' }).click();
         await d.locator('.sheet button', { hasText: 'Revise a class pack' }).click();
         await d.waitForSelector('.rv-shelf .rv-pack', { timeout: 45000 });
         const shelf = (await d.locator('.rv-pack-name').allInnerTexts()).map(flat);

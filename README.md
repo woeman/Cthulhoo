@@ -51,7 +51,7 @@ the engraved sea with sliders for depth, madness and the Eye.
   dive can be made with no line to the surface. The bank can grow without the
   first load growing with it. A question's id is its file's name: lower-case
   letters, digits and hyphens, 60 at most (the build stops on any other).
-- Topics: a practice dive (Charted Waters) or a séance can be held on ticked
+- Topics: a practice dive (**Descend further** opens Charted Waters) or a séance can be held on ticked
   topics only. The ten daily categories are topics, and so is each class pack in
   `packs/` (finance, economics and so on). Several ticked topics are dealt
   evenly. Class packs are never part of the daily dive: the build publishes
@@ -113,7 +113,11 @@ the engraved sea with sliders for depth, madness and the Eye.
   hold to summon, then break five seals by making lines of four. The first
   victory unlocks **Dare the ascent** beneath the daily button on that device.
   It opens at the reef. Subsequent Free Dives carry on through 10,000 m. Daily
-  Insight is separate from career depth. The host is in `src/screens/ascent.ts`.
+  Insight is separate from career depth. The Logbook shows career Insight
+  and today's gain. Tap The Ascent to see up to seven daily wins, including
+  the last result from older saves. Only the first daily win scores, with
+  the same Sydney day boundary as the tablet. The reef and tablet share a
+  limited audio output during the handoff. The host is in `src/screens/ascent.ts`.
   Its isolated reef and tablet renderers are loaded on demand from `public/undertow/`.
 - Music: eleven recorded ambient tracks lie under the generated sound, two at
   the surface, four at mid-depths, three in the abyss and two for the séance. A dive hears the bed of its depth; the two tracks of a place take

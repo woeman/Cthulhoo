@@ -35,6 +35,7 @@ import { bestiaryBody, sightingCard } from './ui/bestiary';
 import { loadPlate } from './ui/plates';
 import { SIGHTING_TIER, sightingAlong, type Sighting } from './game/bestiary';
 import { disputesText } from './game/disputes';
+import { ascentLedger } from './ui/ascent-ledger';
 import { logbookScreen, type Keepsake } from './screens/logbook';
 import { STORY, storyBody, storyFacts, storyNote, storyNotice, storyProgress } from './screens/story';
 import { breathsLeft, codexPages, loadRiddleDeck, todaysRiddle, type RiddleDeck, type RiddleResult } from './game/riddles';
@@ -509,7 +510,7 @@ export class App {
   private onCamera(camDepth: number) {
     // Whole metres: a camera that comes to rest at 239.6 paints 200 m, the Gloaming, not 199.6 m on the surface.
     const score = Math.max(0, Math.round(camDepth - CAM_OFFSET));
-    this.sound.setDepth(camDepth);
+    this.sound.setDepth(camDepth, this.freeDiving ? 'free' : 'daily');
     this.music.setDepth(camDepth);
     if (score !== this.shown) this.paintDepth(score);
   }
@@ -767,9 +768,13 @@ export class App {
       const sw = this.modeSwitch(rec);
       if (sw) actions.append(sw);
     }
-    // The way up stays under today's action, including Resume and Read your log.
+    // Practice stays tucked into the foot of today's action, even on a return visit.
     actions.append(
-      h('div', { class: 'title-main' }, primary, ascentEntry(() => this.enterAscent()), this.chartEntry(), this.freeDiveEntry()),
+      h('div', { class: 'title-main' },
+        h('div', { class: 'title-daily' }, primary, this.chartEntry()),
+        ascentEntry(() => this.enterAscent()),
+        this.freeDiveEntry(),
+      ),
       ...(rec.finished ? [this.countdownEl(rec.day)] : []),
       h('p', { class: 'title-more__label' }, 'Other ways down'),
       h('div', { class: 'title-modes title-more' }, this.riddleEntry(), this.seanceEntry(), this.classEntry()),
@@ -914,18 +919,13 @@ export class App {
   /** The title's way into the Free Dive: no clock, no score, as deep as you like. */
   private freeDiveEntry(): HTMLElement {
     const kept = loadFreeDive();
-    const note = kept.best ? `Endless, for looking · deepest ${fmtMetres(kept.best)} m` : 'Endless, for looking · no clock, no score';
+    const note = kept.best ? `Deepest swim ${fmtMetres(kept.best)} m` : 'Endless, no clock or score';
     return h(
       'button',
-      { class: 'mode-btn fd-entry fd-long', type: 'button', 'data-state': kept.dives ? 'playing' : 'new', onclick: () => this.openFreeDive() },
-      h('img', { class: 'fd-long__art', src: 'freedive/towers-linocut.webp', alt: '', 'aria-hidden': 'true', decoding: 'async', loading: 'lazy' }),
-      h('span', { class: 'mode-btn__icon', 'aria-hidden': 'true', html: ICONS.freedive }),
-      h(
-        'span',
-        { class: 'mode-btn__text' },
-        h('span', { class: 'mode-btn__name' }, 'The Free Dive'),
-        h('span', { class: 'mode-btn__note' }, ...note.split(' · ').flatMap((part, i) => [i ? ' · ' : null, h('span', {}, part)])),
-      ),
+      { class: 'btn fd-entry fd-long', type: 'button', 'aria-description': note, onclick: () => this.openFreeDive() },
+      h('img', { class: 'fd-long__art', src: 'freedive/towers-linocut.webp', alt: '', decoding: 'async' }),
+      h('img', { class: 'fd-long__art fd-long__diver', src: 'freedive/towers-linocut.webp', alt: '', decoding: 'async' }),
+      'The Free Dive',
     );
   }
 
@@ -970,10 +970,15 @@ export class App {
     this.closeEye();
     this.abyss.jumpTo(14);
     this.show(fd.el, 'down', { bare: true, back: () => fd.back() });
-    this.loops.push(() => fd.stop());
+    this.freeDiving = true;
+    this.loops.push(() => {
+      this.freeDiving = false;
+      fd.stop();
+    });
     this.renderSoundIcon();
   }
 
+  private freeDiving = false;
   private ascentOpen = false;
 
   private enterAscent(resume?: () => void) {
@@ -1032,9 +1037,9 @@ export class App {
     // The practice dive: Charted Waters, where you pick the topics (or keep them all) and nothing is kept.
     return h(
       'button',
-      { class: 'btn main-way practice-way', type: 'button', onclick: () => this.openChart() },
-      h('span', { class: 'main-way__name' }, 'Practice dive'),
-      h('span', { class: 'main-way__note' }, h('span', {}, 'Charted Waters'), ' · ', h('span', {}, 'pick topics, nothing is kept')),
+      { class: 'btn practice-way', type: 'button', 'aria-description': 'Choose topics for a practice dive in Charted Waters.', onclick: () => this.openChart() },
+      'Descend further',
+      h('span', { class: 'practice-note' }, 'Unscored'),
     );
   }
 
@@ -1997,6 +2002,7 @@ export class App {
         h('div', {}, h('span', { class: 'v rank' }, rank.name), h('span', { class: 'k' }, 'rank')),
       ),
       gain?.el ?? null,
+      !rec.practice && rec.day === dayNumberFor(new Date()) ? ascentLedger(true) : null,
       storyEl,
       h('div', { class: 'share-row' }, shareBtn, cardBtn),
       !rec.practice && rec.day === dayNumberFor(new Date()) ? this.countdownEl(rec.day) : null,

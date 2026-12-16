@@ -2422,42 +2422,7 @@ a.btn {
   .title-screen .title-actions {
     margin-top: 0;
     gap: var(--space-2);
-  }
-
-  /* After the day's dive: the log and the practice dive sit side by side. */
-  .title-screen .title-actions {
-    grid-template-columns: 1fr 1fr;
     width: min(100%, 46rem);
-  }
-
-  .title-screen .title-actions > .btn.primary {
-    justify-self: end;
-  }
-
-  .title-screen .title-actions > .btn:not(.primary) {
-    justify-self: start;
-  }
-
-  .title-screen .title-actions > .btn:only-of-type {
-    justify-self: center;
-  }
-
-  /* the four ways down, two by two */
-  .title-screen .title-modes {
-    width: 100%;
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .title-screen .title-actions > * {
-    grid-column: 1 / -1;
-  }
-
-  .title-screen .title-actions > .btn {
-    grid-column: auto;
-  }
-
-  .title-screen .title-actions > .btn:only-of-type {
-    grid-column: 1 / -1;
   }
 
   .title-screen .title-actions .done-note,
@@ -2477,87 +2442,161 @@ a.btn {
   }
 }
 
-/* ------------------------------------------------------------ the title's three ways down
-   Today's dive, a practice dive and the Free Dive stand large and alone; the
-   riddle, the séance and the classroom wait underneath, smaller and quieter. */
-
+/* The three main actions share an engraved rim and type scale. The little
+   tab belongs to the daily descent, and always opens unscored practice. */
 .title-main {
   display: grid;
-  gap: var(--space-3);
+  gap: 14px;
   width: min(100%, 27rem);
   justify-self: center;
+  padding: 5px;
 }
 
-.title-main > .btn {
-  width: 100%;
-}
-
-.title-main > .btn.primary {
-  min-height: 56px;
-  font-size: var(--step-1);
-}
-
-.main-way {
+.title-daily {
   display: grid;
-  gap: 2px;
   justify-items: center;
-  min-height: 56px;
-  padding-block: var(--space-2);
-  background: color-mix(in oklab, var(--color-ground) 94%, transparent);
-  box-shadow: 0 0 12px 6px var(--reserve);
+  isolation: isolate;
 }
 
-.main-way:hover {
-  background: var(--color-ground);
-  border-color: var(--color-glow);
-}
-
-.main-way__name {
+.title-main .primary,
+.title-main .fd-long {
+  width: 100%;
+  min-height: 52px;
+  padding-inline: var(--space-3);
   font-size: var(--step-1);
+  line-height: 1.18;
+  text-wrap: balance;
 }
 
-.main-way__note {
-  font-family: var(--font-log);
-  font-size: var(--step--2);
+.title-daily .primary {
+  z-index: 1;
+}
+
+.title-daily .practice-way {
+  align-self: start;
+  min-height: 44px;
+  gap: var(--space-2);
+  padding: 9px var(--space-4) 5px;
+  font-size: var(--step--1);
+  letter-spacing: .06em;
+  line-height: 1.2;
+  flex-wrap: wrap;
+  border-top: 0;
+  border-radius: 0 0 var(--radius-hair) var(--radius-hair);
+  background: color-mix(in oklab, var(--color-ground) 76%, var(--color-ink-muted));
+  border-color: var(--color-rule);
+  box-shadow: inset 0 6px 6px -4px #100f0a45;
+}
+
+.title-daily .practice-way:is(:hover, :focus-visible) {
+  background: var(--color-ground);
+  border-color: var(--color-ink-muted);
+}
+
+.practice-note {
+  padding-inline-start: var(--space-2);
+  border-inline-start: 1px solid var(--color-rule);
+  font: var(--step--2) / 1.1 var(--font-log);
   letter-spacing: 0;
-  color: var(--color-ink-muted);
 }
 
-.main-way__note > span {
-  white-space: nowrap;
-}
-
-/* the Free Dive: a long painted band, one of Will's plates in it */
-.mode-btn.fd-long {
+/* Two crops of the same linocut. Keep the tiny diver and his reflection
+   visible in the right margin, and the lettering centred on quiet water. */
+.btn.fd-long {
   position: relative;
   overflow: hidden;
   isolation: isolate;
-  width: 100%;
-  min-height: 84px;
-  padding-block: var(--space-3);
-  border-color: color-mix(in oklab, var(--color-glow) 55%, var(--color-rule));
-  background: color-mix(in oklab, var(--color-plate) 94%, transparent);
+  background: #241f18;
+  border-color: var(--color-rule);
+  color: #fff3d6;
+  font-family: var(--font-display);
+  font-style: italic;
+  letter-spacing: .065em;
+  text-shadow: 0 1px 3px #090807, 0 0 10px #090807;
+  box-shadow: 0 0 0 4px var(--color-plate-veil), 0 0 0 5px var(--color-rule-soft);
 }
 
-.fd-long__art {
+.btn.fd-long:hover {
+  box-shadow: 0 0 0 4px var(--color-plate-veil), 0 0 0 5px var(--color-rule);
+}
+
+.btn.fd-long:focus-visible {
+  outline-offset: 7px;
+}
+
+.fd-long__art,
+.fd-long::before {
   position: absolute;
-  z-index: -1;
-  right: -4%;
-  top: 50%;
-  width: 58%;
-  transform: translateY(-36%);
-  opacity: 0.9;
   pointer-events: none;
-  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 50%);
-  mask-image: linear-gradient(to right, transparent 0%, #000 50%);
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 32%;
+  z-index: -2;
 }
 
-.mode-btn.fd-long .mode-btn__name {
-  font-size: var(--step-2);
+.fd-long__diver {
+  left: auto;
+  width: 54%;
+  object-position: center 76%;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 45%);
+  mask-image: linear-gradient(to right, transparent, #000 45%);
 }
 
-.mode-btn.fd-long .mode-btn__text {
-  max-width: 62%;
+.fd-long::before {
+  content: '';
+  z-index: -1;
+  background: linear-gradient(90deg, transparent 6%, #110e0ac9 41%, #110e0ac9 60%, transparent 82%);
+  box-shadow: inset 0 0 9px #0e0b0899;
+}
+
+/* Leave room for the unlocked route without shrinking the touch targets. */
+.title-screen .title-actions {
+  gap: var(--space-3);
+  margin-top: 0;
+}
+
+.title-screen .mode-switch {
+  width: min(100% - 10px, 27rem - 10px);
+}
+
+@media (max-height: 940px) {
+  .title-screen {
+    gap: 10px;
+    padding-top: var(--space-3);
+  }
+
+  .title-screen .title-actions {
+    gap: 9px;
+  }
+
+  .title-main .primary,
+  .title-main .fd-long {
+    min-height: 48px;
+  }
+
+  .title-main {
+    gap: var(--space-3);
+  }
+
+  .title-screen .omen-plate {
+    padding-block: var(--space-3);
+  }
+
+  .title-screen .omen-plate h2 {
+    margin-block: 3px;
+    font-size: var(--step-2);
+  }
+
+  .title-screen .title-plates.two {
+    gap: var(--space-2);
+  }
+
+  .title-screen .career-strip {
+    padding-block: var(--space-3);
+    row-gap: var(--space-2);
+  }
 }
 
 .title-more__label {
@@ -2633,32 +2672,6 @@ a.btn {
   font-size: 0.95rem;
 }
 
-/* The first return from Thalassopolis adds one way up, just below the daily. */
-.title-main .ascent-entry {
-  position: relative;
-  isolation: isolate;
-  border-color: color-mix(in oklab, var(--color-glow) 68%, transparent);
-  background: radial-gradient(ellipse at 50% 115%, #33605c70, transparent 74%), #06171beb;
-}
-.ascent-entry .main-way__name { color: #ede6ce; }
-.ascent-entry .main-way__note { color: #bdd0c8; font-size: max(12px, var(--step--2)); }
-.ascent-entry::before,
-.ascent-entry::after {
-  content: '';
-  position: absolute;
-  width: 16px;
-  height: 16px;
-  top: calc(50% - 8px);
-  border-left: 1px solid #abc7b5;
-  border-top: 1px solid #abc7b5;
-  transform: rotate(45deg) scale(.68);
-  box-shadow: -4px -4px 0 -3px #819989, -8px -8px 0 -6px #59746c;
-}
-.ascent-entry::before { left: 6%; }
-.ascent-entry::after { right: 6%; }
-@media(max-width:365px) {
-  .ascent-entry::before, .ascent-entry::after { display: none; }
-}
 .ascent-veil, .ascent-frame, .ascent-wait {
   position: fixed;
   inset: 0;

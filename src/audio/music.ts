@@ -229,24 +229,28 @@ export class Music {
   private aim(): void {
     if (!this.unlocked || !this.on) return;
     const want = this.want();
-    if (want === this.place) return;
-    this.place = want;
     if (!want) {
-      for (const p of this.players) if (p.track) this.fade(p, MUSIC_CHANGE);
+      // There can still be a bed playing while a failed stream awaits retry.
+      this.place = null;
+      for (const p of this.players) if (p.track && !p.stop) this.fade(p, MUSIC_CHANGE);
       return;
     }
+    if (want === this.place) return;
+    this.place = want;
     // A bed begins somewhere in its track's first half, so no two visits sound alike.
     this.start(nextTrack(want, this.lastOf.get(want), this.rand), MUSIC_CHANGE, true);
   }
 
-  /** Start a track on the player that is free (or the one fading out), fading the other out. */
+  /** Keep the heard bed at full level until the replacement actually plays. */
   private start(track: MusicTrack, seconds: number, midway: boolean): void {
     const bus = this.bus();
     const lead = this.players.find((p) => p.lead);
-    const free = this.players.find((p) => !p.track) ?? this.players.find((p) => p !== lead);
+    // If we change zones again during buffering, reuse the silent stream.
+    const free = lead?.rise ? lead : this.players.find((p) => !p.track) ?? this.players.find((p) => p !== lead);
     if (!bus || !free) return;
-    if (lead && lead !== free) this.fade(lead, seconds);
+    if (lead) lead.lead = false;
     clearTimeout(free.stop);
+    free.stop = 0;
     free.lead = true;
     free.track = track;
     free.rise = seconds;
@@ -266,12 +270,19 @@ export class Music {
     quiet(el.play());
   }
 
-  /** A player's sound has arrived: fade it in. */
+  /** Start both sides of the crossfade on arrival, once per stream. */
   private heard(p: Player): void {
-    if (!p.track) return;
-    this.fails = 0;
+    if (!p.track || !p.lead || !p.rise || !this.on) return;
     const bus = this.bus();
-    if (!p.lead || !p.rise || !bus) return;
+    if (!bus) return;
+    this.fails = 0;
+    const previous = this.players.find((other) => other !== p && other.track && !other.stop);
+    if (previous) {
+      // A late arrival may leave only a sliver of the outgoing track.
+      const left = previous.el.duration - previous.el.currentTime;
+      if (Number.isFinite(left)) p.rise = Math.min(p.rise, Math.max(0.35, left));
+      this.fade(previous, p.rise);
+    }
     const g = p.gain.gain;
     const now = bus.ctx.currentTime;
     g.cancelScheduledValues(now);
@@ -301,7 +312,7 @@ export class Music {
 
   /** A track nears its end: the place's other track comes in under its tail. */
   private near(p: Player): void {
-    if (!p.lead || !p.track || !this.place || !this.on) return;
+    if (!p.lead || !p.track || p.rise || !this.place || !this.on) return;
     const left = p.el.duration - p.el.currentTime;
     if (Number.isFinite(left) && left <= MUSIC_OVERLAP) this.start(nextTrack(this.place, p.track, this.rand), MUSIC_OVERLAP, false);
   }
@@ -323,5 +334,6 @@ export class Music {
     this.place = null;
     this.fails++;
     if (this.fails < MUSIC_TRIES) setTimeout(() => this.aim(), 15_000 * this.fails);
+    else this.aim();
   }
 }
