@@ -264,7 +264,7 @@ async function readLog(page, who) {
 async function reliquary(page, who) {
   await page.locator('.results-screen .btn', { hasText: 'Return to the surface' }).click();
   await page.waitForSelector('.title-screen', { timeout: 20000 });
-  const tile = page.locator('.title-daily.is-complete');
+  const tile = page.getByRole('group', { name: "Today's descent", exact: true });
   await tile.waitFor({ timeout: 10000 });
   const normal = page.viewportSize();
   if (who === 'wren') await page.setViewportSize({ width: 320, height: 640 });
@@ -274,16 +274,20 @@ async function reliquary(page, who) {
     const [log, practice] = buttons;
     if (buttons.length !== 2) return false;
     const left = log.getBoundingClientRect(), right = practice.getBoundingClientRect();
-    return /Read your log/i.test(log.innerText) && /[\d,]+ m/.test(log.innerText) &&
-      /Descend further/i.test(practice.innerText) && /Unscored/i.test(practice.innerText) &&
+    const depth = log.querySelector('.daily-depth'), note = practice.querySelector('.practice-note');
+    if (!depth || !note) return false;
+    return /Read your log/i.test(log.innerText) && /[\d,]+ m/.test(depth.innerText) &&
+      /Descend further/i.test(practice.innerText) && /Unscored/i.test(note.innerText) &&
+      Math.abs(depth.getBoundingClientRect().top - note.getBoundingClientRect().top) < 1 &&
+      getComputedStyle(el).boxShadow !== 'none' &&
       left.top === right.top && left.height === right.height && Math.abs(left.right - right.left) < 1 &&
       buttons.every(b => b.offsetHeight >= 48 && b.offsetWidth >= 100 && b.scrollWidth <= b.clientWidth) &&
       el.getBoundingClientRect().right <= innerWidth;
   });
   if (split) pass(`${who} has a single daily tile with depth and unscored practice side by side at ${page.viewportSize().width}px.`);
   else fail('The completed daily tile needs two separate, full-height tap targets.');
+  await shot(page, `${who}-after-daily`);
   if (who === 'wren') await page.setViewportSize(normal);
-  if (who === 'bram') await shot(page, 'bram-after-daily');
   await page.getByRole('button', { name: 'Logbook', exact: true }).click();
   const keep = page.locator('.lb-keepsake', { hasText: 'The Reliquary' });
   await keep.waitFor({ timeout: 20000 });
