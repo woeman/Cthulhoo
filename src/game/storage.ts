@@ -150,6 +150,13 @@ export function saveDay(rec: DayRecord): boolean {
   return true;
 }
 
+// Insight and unfinished tablets use the same memory fallback and ?fresh
+// behaviour as the log, without changing the daily quiz or career metres.
+export const ascentStore = {
+  getItem: (key: string) => read('ascent.' + key),
+  setItem: (key: string, value: string) => write('ascent.' + key, value),
+};
+
 export function loadFlag(name: string): boolean {
   return read(`flag.${name}`) === '1';
 }

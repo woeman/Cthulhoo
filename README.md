@@ -108,9 +108,15 @@ the engraved sea with sliders for depth, madness and the Eye.
   results of a class, a refused answer to one of your own questions can be
   written into its set with "Count it next time". The format and the storage
   are `src/game/ownsets.ts`; the pages are `src/screens/classroom/sets.ts`.
-- Music: eight recorded ambient tracks (made for the game on Suno) lie under the
-  generated sound, two for each of the surface, the mid-depths, the abyss and
-  the séance. A dive hears the bed of its depth; the two tracks of a place take
+- A first Free Dive to 10,000 m opens Thalassopolis over the dive. Keep diving
+  resumes the very same swim, including its archive finds. Approach the shrine,
+  hold to summon, then break five seals by making lines of four. The first
+  victory unlocks **Dare the ascent** beneath the daily button on that device.
+  It opens at the reef. Subsequent Free Dives carry on through 10,000 m. Daily
+  Insight is separate from career depth. The host is in `src/screens/ascent.ts`.
+  Its isolated reef and tablet renderers are loaded on demand from `public/undertow/`.
+- Music: eleven recorded ambient tracks lie under the generated sound, two at
+  the surface, four at mid-depths, three in the abyss and two for the séance. A dive hears the bed of its depth; the two tracks of a place take
   turns, each coming in under the other's tail, from a random point. They
   stream from `music/` when first needed and are never part of the script
   (`src/audio/music.ts`). Settings has a Music switch beside the sound switch.

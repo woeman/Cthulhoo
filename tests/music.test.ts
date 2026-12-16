@@ -53,7 +53,7 @@ describe('the music beds', () => {
 
   it('never plays the same surface track twice running', () => {
     const own = MUSIC_TRACKS.filter((t) => t.place === 'surface');
-    expect(own.length).toBe(3);
+    expect(own.map((t) => t.file)).toEqual(['surface-a.mp3', 'surface-b.mp3']);
     for (const last of own) {
       for (const r of [0, 0.5, 0.99]) expect(nextTrack('surface', last, () => r)).not.toBe(last);
     }

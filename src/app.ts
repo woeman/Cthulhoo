@@ -50,6 +50,7 @@ import { deskText, type DisputeRow } from './party/disputes';
 import { CENSUS_MIN, airLine, censusLine, censusRows, censusWait, diversSaid, outOfAir, shareTag, type CensusCount } from './party/census';
 import { relayId } from './screens/seance/model';
 import { collectRelics, reliquaryBody, reliquaryNote } from './screens/reliquary';
+import { approachReef, ascentEntry, ascentUnlocked, openAscent } from './screens/ascent';
 import { freeDiveLogBody, freeDiveScreen } from './screens/freedive';
 import { archiveBody, archiveLit } from './screens/archive';
 import { playPrologue, prologueDue } from './screens/prologue';
@@ -262,7 +263,10 @@ export class App {
     window.addEventListener('keydown', unlock);
     document.addEventListener('visibilitychange', () => {
       if (document.hidden) this.sound.suspend();
-      else this.sound.resume();
+      else {
+        if (this.ascentOpen) this.abyss.stop();
+        this.sound.resume();
+      }
       this.syncMusic();
     });
     this.bindViewport();
@@ -430,7 +434,7 @@ export class App {
 
   /** Music plays only while sound is on and the tab is in sight. */
   private syncMusic() {
-    this.music.setOn(!this.settings.muted && !document.hidden);
+    this.music.setOn(!this.ascentOpen && !this.settings.muted && !document.hidden);
   }
 
   private toast(msg: string, ms = 2600) {
@@ -725,7 +729,7 @@ export class App {
     );
   }
 
-  private showTitle() {
+  private showTitle(focusAscent = false) {
     const rec = this.dailyRecord();
     this.fetchAhead(rec);
     const omen = omenById(rec.omen);
@@ -763,10 +767,9 @@ export class App {
       const sw = this.modeSwitch(rec);
       if (sw) actions.append(sw);
     }
-    // The three ways down that matter most, large: today's dive, a practice dive, and the Free Dive
-    // as a long painted band beneath them. Everything else waits, smaller, underneath.
+    // The way up stays under today's action, including Resume and Read your log.
     actions.append(
-      h('div', { class: 'title-main' }, primary, this.chartEntry(), this.freeDiveEntry()),
+      h('div', { class: 'title-main' }, primary, ascentEntry(() => this.enterAscent()), this.chartEntry(), this.freeDiveEntry()),
       ...(rec.finished ? [this.countdownEl(rec.day)] : []),
       h('p', { class: 'title-more__label' }, 'Other ways down'),
       h('div', { class: 'title-modes title-more' }, this.riddleEntry(), this.seanceEntry(), this.classEntry()),
@@ -822,7 +825,10 @@ export class App {
       this.loops.push(() => clearTimeout(settle));
     }
     if (news && fresh) this.telegram(news, this.reduced ? 0 : 1400);
-    if (returning) window.setTimeout(() => primary.isConnected && !this.sheets.length && primary.focus({ preventScroll: true }), this.reduced ? 0 : 500);
+    if (returning) {
+      const target = focusAscent ? screen.querySelector<HTMLElement>('.ascent-entry') ?? primary : primary;
+      window.setTimeout(() => target.isConnected && !this.sheets.length && target.focus({ preventScroll: true }), this.reduced ? 0 : 500);
+    }
   }
 
   /** Time until the next descent. When the day it belongs to is over, the title comes back for the new one. */
@@ -831,6 +837,7 @@ export class App {
     const el = h('p', { class: 'next-dive' }, 'The tide turns in ', span);
     const tick = () => {
       const now = new Date();
+      if (this.ascentOpen) return;
       if (dayNumberFor(now) !== day) {
         this.showTitle();
         return;
@@ -953,6 +960,8 @@ export class App {
       announce: (text, urgent) => (urgent ? this.shout(text) : this.announce(text)),
       onExit: () => this.showTitle(),
       onLog: () => this.openFreeDiveLog(),
+      onNearReef: approachReef,
+      onUndertow: ascentUnlocked() ? undefined : (resume) => this.enterAscent(resume),
       barEnd: soundBtn,
     });
     this.hud.el.hidden = true;
@@ -964,6 +973,46 @@ export class App {
     this.loops.push(() => fd.stop());
     this.renderSoundIcon();
   }
+
+  private ascentOpen = false;
+
+  private enterAscent(resume?: () => void) {
+    if (this.ascentOpen) return;
+    if (resume && ascentUnlocked()) return resume();
+    const previousBack = this.backAction;
+    const origin = document.activeElement;
+    this.ascentOpen = true;
+    this.appEl.inert = true;
+    this.appEl.classList.add('in-ascent');
+    this.abyss.stop();
+    this.sound.setMuted(true);
+    this.syncMusic();
+    this.backAction = openAscent({
+      fromDive: !!resume, reduced: this.reduced, settings: this.settings,
+      exit: (toTitle, firstWin) => {
+        this.ascentOpen = false;
+        this.appEl.inert = false;
+        this.appEl.classList.remove('in-ascent');
+        this.abyss.start();
+        this.sound.setMuted(this.settings.muted);
+        this.syncMusic();
+        this.backAction = previousBack;
+        if (toTitle) {
+          this.showTitle(firstWin);
+          if (firstWin) {
+            this.toast('Dare the ascent is now on the title screen.', 3800);
+            this.stage.querySelector<HTMLElement>('.ascent-entry')?.scrollIntoView({ block: 'center' });
+          }
+        } else {
+          resume?.();
+          if (origin instanceof HTMLElement && origin.isConnected) origin.focus({ preventScroll: true });
+        }
+        this.syncGuard();
+      },
+    });
+    this.syncGuard();
+  }
+
 
   private openFreeDiveLog() {
     this.sound.click();

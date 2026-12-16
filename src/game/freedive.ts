@@ -975,12 +975,12 @@ export function heardAmbient(kept: FreeDiveKept, i: number): FreeDiveKept {
   return kept.ambient.includes(i) ? kept : { ...kept, ambient: [...kept.ambient, i].sort((a, b) => a - b) };
 }
 
-/** A dive's end: the record moves only by a deeper dive. */
-export function surfaced(kept: FreeDiveKept, deepest: number, swum: number): FreeDiveKept {
+/** The reef checkpoints a dive. Continuing that dive may deepen its record only. */
+export function surfaced(kept: FreeDiveKept, deepest: number, swum: number, alreadyCounted = false): FreeDiveKept {
   const d = Math.round(deepest);
   return {
     ...kept,
-    dives: kept.dives + 1,
+    dives: kept.dives + (alreadyCounted ? 0 : 1),
     best: Math.max(kept.best, d),
     bestOn: d > kept.best ? new Date().toISOString().slice(0, 10) : kept.bestOn,
     swum: Math.max(kept.swum, Math.round(swum)),
