@@ -418,7 +418,10 @@ export class App {
         b.setAttribute('aria-pressed', String(on));
         b.title = on ? 'Sound on' : 'Sound off';
       } else {
-        b.innerHTML = `${icon(on ? 'sound-on' : 'sound-off')}<span>${on ? 'Sound on · best with headphones' : 'Sound off'}</span>`;
+        b.title = on ? 'Sound on · best with headphones' : 'Sound off';
+        b.setAttribute('aria-label', 'Sound');
+        b.setAttribute('aria-pressed', String(on));
+        b.innerHTML = icon(on ? 'sound-on' : 'sound-off');
       }
     }
   }
@@ -720,13 +723,14 @@ export class App {
       if (loadDays()[fresh.day]) saveDay(fresh);
       this.showTitle();
     };
-    const opt = (on: boolean, name: string, line: string) =>
-      h('button', { class: `mode-opt${on === easy ? ' on' : ''}`, type: 'button', 'aria-pressed': String(on === easy), onclick: () => pick(on) }, h('span', { class: 'mode-name' }, name), h('span', { class: 'mode-line' }, line));
+    const seconds = (easy: boolean) => timeLimitMs(omenById(rec.omen), easy) / 1000;
+    const opt = (on: boolean, name: string, line: string, note: string) =>
+      h('button', { class: `mode-opt${on === easy ? ' on' : ''}`, type: 'button', 'aria-pressed': String(on === easy), 'aria-description': note, onclick: () => pick(on) }, h('span', { class: 'mode-name' }, name), h('span', { class: 'mode-line' }, line));
     return h(
       'div',
       { class: 'mode-switch', role: 'group', 'aria-label': 'How hard the dive is' },
-      opt(false, 'Classic', '25 seconds · every kind of question'),
-      opt(true, 'Easy', '40 seconds · easier questions · a free hint'),
+      opt(false, 'Classic', `${seconds(false)}s · all questions`, 'Every kind of question'),
+      opt(true, 'Easy', `${seconds(true)}s · free hint`, 'Easier questions and a free hint'),
     );
   }
 
@@ -790,6 +794,7 @@ export class App {
           h('span', { class: `archive-sigil${archiveLit() ? ' lit' : ''}`, 'aria-hidden': 'true', html: ICONS.archive }),
           ' Archive',
         ),
+        h('button', { class: 'btn ghost sound-toggle', type: 'button', 'data-sound-toggle': '', onclick: () => this.toggleSound() }),
       ),
     );
 
@@ -810,18 +815,15 @@ export class App {
         h(
           'div',
           { class: 'plate omen-plate' },
-          h('p', { class: 'kicker' }, "Today's omen"),
-          h('div', { class: 'glyph', 'aria-hidden': 'true' }, omen.glyph),
+          h('p', { class: 'kicker' }, h('span', { class: 'glyph', 'aria-hidden': 'true' }, omen.glyph), "Today's omen"),
           h('h2', {}, omen.name),
           h('p', { class: 'effect' }, omen.effect, rec.easy && omen.timeMs ? h('span', { class: 'easy-air' }, ' An Easy dive keeps its 40 seconds.') : null),
           h('p', { class: 'flavor' }, omen.flavor),
         ),
       ),
       actions,
-      // The HUD is hidden here, so the title carries its own sound switch.
-      h('button', { class: 'btn ghost sound-toggle', type: 'button', 'data-sound-toggle': '', onclick: () => this.toggleSound() }),
     );
-    this.show(screen, 'up');
+    this.show(screen, 'up', { bare: true });
     this.renderSoundIcon();
     if (strip && riseFrom) {
       strip.el.classList.add('rising');
