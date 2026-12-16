@@ -435,7 +435,6 @@ canvas.abyss {
 .title-screen .crest .kicker,
 .title-screen .tagline,
 .title-screen .btn.ghost,
-.done-note,
 .next-dive,
 .results-screen .btn.ghost {
   width: fit-content;
@@ -485,7 +484,8 @@ canvas.abyss {
   transform: translateY(1px) scale(0.99);
 }
 
-.btn.primary {
+.btn.primary,
+.title-daily.is-complete {
   background: var(--color-action);
   border-color: var(--color-action);
   color: var(--color-on-action);
@@ -780,13 +780,6 @@ a.btn {
 
 .whisper-text.easy-hint {
   letter-spacing: 0.04em;
-}
-
-.done-note {
-  text-align: center;
-  margin: 0;
-  font-family: var(--font-log);
-  color: var(--color-ink-muted);
 }
 
 /* the title's own sound switch (the HUD is hidden here) */
@@ -2442,7 +2435,6 @@ a.btn {
     width: min(100%, 46rem);
   }
 
-  .title-screen .title-actions .done-note,
   .title-screen .title-actions .countdown {
     margin: 0;
   }
@@ -2454,9 +2446,9 @@ a.btn {
 
 }
 
-/* The three main actions share an engraved rim and type scale. The little
-   tab belongs to the daily descent, and always opens unscored practice. */
+/* The three main actions share an engraved rim and type scale. */
 .title-main {
+  --route-height: 52px;
   display: grid;
   gap: 14px;
   width: min(100%, 27rem);
@@ -2464,27 +2456,82 @@ a.btn {
   padding: 5px;
 }
 
-.title-daily {
-  display: grid;
-  justify-items: center;
-  isolation: isolate;
-}
-
 .title-main .primary,
 .title-main .fd-long {
   width: 100%;
-  min-height: 52px;
+  min-height: var(--route-height);
   padding-inline: var(--space-3);
   font-size: var(--step-1);
   line-height: 1.18;
   text-wrap: balance;
 }
 
-.title-daily .primary {
-  z-index: 1;
+/* Verdigris and dried red ink. Keep the paper lettering even as the
+   surrounding depth palette changes on the way back to the surface. */
+.title-main .ascent-entry {
+  --color-action: #245850;
+  --color-on-action: #f7efdc;
 }
 
-.title-actions .practice-way {
+.title-daily {
+  display: grid;
+}
+
+.title-daily.is-complete {
+  --color-action: #683c36;
+  --color-on-action: #f7efdc;
+  grid-template-columns: minmax(0, 47fr) minmax(0, 53fr);
+  border-radius: var(--radius-hair);
+}
+
+.title-daily.is-complete .btn {
+  min-width: 0;
+  min-height: var(--route-height);
+  padding: 5px 4px;
+  border: 0;
+  color: inherit;
+  flex-direction: column;
+  gap: 3px;
+  font-size: clamp(.9rem, 4.4vw, 1.06rem);
+  line-height: 1.12;
+  letter-spacing: .045em;
+  text-wrap: balance;
+}
+
+.title-daily .practice-way {
+  position: relative;
+}
+
+.title-daily .practice-way::before {
+  content: '';
+  position: absolute;
+  inset: 14% auto 14% 0;
+  border-left: 1px solid #f7efdc77;
+  box-shadow: -1px 0 #29100b66;
+}
+
+.title-daily :is(.daily-depth, .practice-note) {
+  color: #efdec5;
+  font: var(--step--2) / 1.1 var(--font-log);
+  letter-spacing: .02em;
+}
+
+.title-daily.is-complete .btn:is(:hover, :focus-visible) {
+  background: #f7efdc14;
+}
+
+.title-daily.is-complete .btn:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}
+
+.title-daily.is-complete .btn:active {
+  background: #240d093b;
+  transform: none;
+}
+
+/* The results page also offers practice, as a standalone control. */
+.title-actions > .practice-way {
   align-self: start;
   min-height: 44px;
   gap: var(--space-2);
@@ -2497,18 +2544,12 @@ a.btn {
   border-color: var(--color-rule);
 }
 
-.title-daily .practice-way {
-  border-top: 0;
-  border-radius: 0 0 var(--radius-hair) var(--radius-hair);
-  box-shadow: inset 0 6px 6px -4px #100f0a45;
-}
-
-.title-actions .practice-way:is(:hover, :focus-visible) {
+.title-actions > .practice-way:is(:hover, :focus-visible) {
   background: var(--color-ground);
   border-color: var(--color-ink-muted);
 }
 
-.practice-note {
+.title-actions > .practice-way .practice-note {
   padding-inline-start: var(--space-2);
   border-inline-start: 1px solid var(--color-rule);
   font: var(--step--2) / 1.1 var(--font-log);
@@ -2612,12 +2653,8 @@ a.btn {
   .title-screen .title-plates.two .career-strip .cs-news { display: none; }
   .title-screen { padding-bottom: calc(var(--space-2) + env(safe-area-inset-bottom)); }
 
-  .title-main .primary,
-  .title-main .fd-long {
-    min-height: 48px;
-  }
-
   .title-main {
+    --route-height: 48px;
     gap: var(--space-3);
   }
 

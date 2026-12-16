@@ -264,12 +264,25 @@ async function readLog(page, who) {
 async function reliquary(page, who) {
   await page.locator('.results-screen .btn', { hasText: 'Return to the surface' }).click();
   await page.waitForSelector('.title-screen', { timeout: 20000 });
-  const tab = page.locator('.title-daily .practice-way');
-  await tab.waitFor({ timeout: 10000 });
-  const label = flat(await tab.innerText());
-  if (!/Descend further/i.test(label) || !/Unscored/i.test(label) || !(await page.locator('.title-daily .primary', { hasText: 'Read your log' }).count()))
-    fail('Practice is not tucked under the completed daily log.');
-  else pass(`${who} can now practise below Read your log.`);
+  const tile = page.locator('.title-daily.is-complete');
+  await tile.waitFor({ timeout: 10000 });
+  const normal = page.viewportSize();
+  if (who === 'wren') await page.setViewportSize({ width: 320, height: 640 });
+  const split = await tile.evaluate(async (el) => {
+    await document.fonts.ready;
+    const buttons = [...el.querySelectorAll('button')];
+    const [log, practice] = buttons;
+    if (buttons.length !== 2) return false;
+    const left = log.getBoundingClientRect(), right = practice.getBoundingClientRect();
+    return /Read your log/i.test(log.innerText) && /[\d,]+ m/.test(log.innerText) &&
+      /Descend further/i.test(practice.innerText) && /Unscored/i.test(practice.innerText) &&
+      left.top === right.top && left.height === right.height && Math.abs(left.right - right.left) < 1 &&
+      buttons.every(b => b.offsetHeight >= 48 && b.offsetWidth >= 100 && b.scrollWidth <= b.clientWidth) &&
+      el.getBoundingClientRect().right <= innerWidth;
+  });
+  if (split) pass(`${who} has a single daily tile with depth and unscored practice side by side at ${page.viewportSize().width}px.`);
+  else fail('The completed daily tile needs two separate, full-height tap targets.');
+  if (who === 'wren') await page.setViewportSize(normal);
   if (who === 'bram') await shot(page, 'bram-after-daily');
   await page.getByRole('button', { name: 'Logbook', exact: true }).click();
   const keep = page.locator('.lb-keepsake', { hasText: 'The Reliquary' });
@@ -401,14 +414,15 @@ async function reliquary(page, who) {
     await b.waitForTimeout(1200);
     const ways = await b.locator('.title-main button').evaluateAll((buttons) => buttons.map((el) => {
       const css = getComputedStyle(el);
-      return { label: el.innerText, width: el.offsetWidth, height: el.offsetHeight, face: css.fontFamily, size: css.fontSize, align: css.textAlign, colour: css.backgroundColor, style: css.fontStyle };
+      return { label: el.innerText, width: el.offsetWidth, height: el.offsetHeight, face: css.fontFamily, size: css.fontSize, align: css.textAlign, colour: css.backgroundColor, style: css.fontStyle, frame: css.boxShadow, paper: css.backgroundImage };
     }));
     const [daily, ascent, free] = ways;
     if (ways.length === 3 &&
         /^Dare the ascent$/i.test(ascent.label) && /^The Free Dive$/i.test(free.label) &&
         [ascent, free].every((way) => way.align === 'center' && way.width === daily.width && way.height === daily.height && way.size === daily.size) &&
-        ascent.face === daily.face && ascent.colour === daily.colour && free.style === 'italic') {
-      pass('On the phone, both scored routes match, practice is hidden until completion, and the painted Free Dive is centred.');
+        ascent.face === daily.face && ascent.colour !== daily.colour && ascent.frame === daily.frame &&
+        ascent.paper === daily.paper && free.style === 'italic') {
+      pass('The two inks share a frame and type, practice stays hidden until completion, and the painted Free Dive is centred.');
     } else fail('Unexpected unlocked title layout ' + JSON.stringify(ways));
     await shot(b, 'bram-title-unlocked');
     // Where a question has a spelling the bank marks as borderline, Bram gives that one.
