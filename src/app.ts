@@ -53,6 +53,7 @@ import { relayId } from './screens/seance/model';
 import { collectRelics, reliquaryBody, reliquaryNote } from './screens/reliquary';
 import { approachReef, ascentEntry, ascentUnlocked, openAscent } from './screens/ascent';
 import { freeDiveLogBody, freeDiveScreen } from './screens/freedive';
+import { oracleLine } from './game/freedive';
 import { archiveBody, archiveLit } from './screens/archive';
 import { playPrologue, prologueDue } from './screens/prologue';
 import { loadFreeDive } from './game/storage';
@@ -977,6 +978,7 @@ export class App {
       onNearReef: approachReef,
       onUndertow: ascentUnlocked() ? undefined : (resume) => this.enterAscent(resume),
       barEnd: soundBtn,
+      oracle: () => this.freeDiveOracle(),
     });
     this.hud.el.hidden = true;
     this.sounding.el.hidden = true;
@@ -993,6 +995,33 @@ export class App {
   }
 
   private freeDiving = false;
+
+  /**
+   * For the Free Dive's oracle creatures: one line about another day's dive, a
+   * rare answer from the last fortnight or the first letter of one from the week
+   * ahead. Today's questions, Classic and Easy, are never touched.
+   */
+  private async freeDiveOracle(): Promise<string | null> {
+    const now = new Date();
+    const today = dayNumberFor(now);
+    const todays = new Set([...this.planFor(today, localDateKey(now), false), ...this.planFor(today, localDateKey(now), true), ...(loadDays()[today]?.promptIds ?? [])]);
+    for (let tries = 0; tries < 4; tries++) {
+      const back = Math.random() < 0.6;
+      const offset = back ? -(1 + Math.floor(Math.random() * 14)) : 1 + Math.floor(Math.random() * 7);
+      const day = today + offset;
+      if (day < 1) continue;
+      const ids = promptsForDay(this.bank.prompts, day, this.bank.days, dateKeyForDay(day)).filter((id) => !todays.has(id));
+      if (!ids.length) continue;
+      const id = ids[Math.floor(Math.random() * ids.length)];
+      const [q] = await this.bank.whole([id]);
+      if (!q || q.exact) continue;
+      const rare = q.answers.filter((a) => a.tier >= 5 && !a.lenient && /^[\p{L}\p{N}]/u.test(a.answer));
+      if (!rare.length) continue;
+      const a = rare[Math.floor(Math.random() * rare.length)];
+      return oracleLine(q.text, a.answer, offset);
+    }
+    return null;
+  }
   private ascentOpen = false;
 
   private enterAscent(resume?: () => void) {

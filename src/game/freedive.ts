@@ -19,7 +19,15 @@ export type CreatureKind =
   | 'hymnal' | 'listener' | 'mirroreel' | 'cantor'
   | 'finger' | 'watchers' | 'lastdiver' | 'tide'
   | 'cuttle' | 'mantis' | 'pyrosome' | 'hatchet' | 'giantsquid' | 'oarfish'
-  | 'faceless' | 'ghostshark' | 'bellman' | 'cradle' | 'puppet' | 'echo';
+  | 'faceless' | 'ghostshark' | 'bellman' | 'cradle' | 'puppet' | 'echo'
+  // below the city: the six zones from 10 to 16 km
+  | 'tongue' | 'verger' | 'carillon'
+  | 'spinyfin' | 'blindwife' | 'lampeater'
+  | 'tuner' | 'glasssquid' | 'shard'
+  | 'anchor' | 'upfish' | 'fallingup'
+  | 'kneeler' | 'mute' | 'hushmaw'
+  | 'bellows' | 'cilia' | 'throat'
+  | 'belljelly' | 'spitshrimp' | 'diatom' | 'bubble' | 'otolith' | 'threeheart';
 
 /** How a hostile comes for you: a head from above, a mouth from below, or a ring of teeth closing from every side. */
 export type Attack = 'above' | 'below' | 'ring';
@@ -36,6 +44,11 @@ export interface Creature {
   attack?: Attack;
   /** What it says. Hostile ones say it as they come. */
   whispers: string[];
+  /**
+   * It has heard the surface's questions. Sometimes, instead of its own words, it
+   * tells you about another day's dive (never today's): see oracleLine().
+   */
+  oracle?: boolean;
 }
 
 export interface Ornament {
@@ -43,7 +56,8 @@ export interface Ornament {
     | 'kelp-arch' | 'kelp' | 'shafts' | 'fan' | 'brain' | 'urchin' | 'school' | 'bubbles' | 'jelly' | 'chain' | 'lily' | 'snow' | 'lanterns' | 'ribbon'
     | 'sponge' | 'glasstree' | 'ribs' | 'vertebrae' | 'bonefield' | 'lake' | 'mussels' | 'mist' | 'chimney' | 'tubeworms' | 'shimmer'
     | 'stair' | 'monolith' | 'roots' | 'slab' | 'crack' | 'pipes' | 'rings' | 'mandala' | 'watcher' | 'tendril' | 'motes'
-    | 'reef' | 'coldreef';
+    | 'reef' | 'coldreef'
+    | 'bells' | 'veil' | 'organ' | 'upsnow' | 'hanging' | 'statue' | 'alveoli';
   /** Encounters per 100 m. */
   per100: number;
   /** Depth band within the zone where it appears, as 0..1 of the zone. */
@@ -61,13 +75,36 @@ export interface Zone {
   /** Built and playable in this preview. */
   built: boolean;
   ornaments: Ornament[];
+  /** The zone's own sound, made in code, under the bed while you are in it. */
+  voice?: ZoneVoice;
+  /** What the zone itself does to you now and then, besides its creatures. */
+  hazard?: Hazard;
+  /** Degrees the colours of the zone are turned, below the city. */
+  hue?: number;
 }
 
-export const ZONE_SPAN = 1000;
-/** Hand-built zones run to here; past it the deep shuffles what it has. */
-export const BUILT_TO = 10_000;
+/**
+ * The sound of a zone: bells that sank and still ring, wind through a crack,
+ * wet glass, sounds played backwards, a silence with a heart in it, breathing.
+ */
+export type ZoneVoice = 'bells' | 'wind' | 'glass' | 'reverse' | 'hush' | 'lung' | 'choir';
 
-/** The ten zones, all built. Past 10,000 m the deep shuffles them. */
+/**
+ * What a zone does to you. toll: be still until the bell stops, or be seen.
+ * lampout: your light goes out and only the things with lights of their own show.
+ * shatter: the glass sings, cracks, and drops you. reverse: down is up for a
+ * while. silence: every sound stops, and then something knocks. breath: the deep
+ * breathes in, with you in it, and out again.
+ */
+export type Hazard = 'toll' | 'lampout' | 'shatter' | 'reverse' | 'silence' | 'breath';
+
+export const ZONE_SPAN = 1000;
+/** Where the reef of Thalassopolis waits, the first time down. */
+export const REEF_AT = 10_000;
+/** Hand-built zones run to here; past it the deep shuffles what it has. */
+export const BUILT_TO = 16_000;
+
+/** The sixteen zones, all built. Past 16,000 m the deep shuffles them. */
 export const ZONES: Zone[] = [
   {
     n: 1,
@@ -113,6 +150,7 @@ export const ZONES: Zone[] = [
     top: 2000,
     bottom: 3000,
     built: true,
+    voice: 'glass',
     ornaments: [
       { kind: 'snow', per100: 4 },
       { kind: 'sponge', per100: 3.2 },
@@ -129,6 +167,7 @@ export const ZONES: Zone[] = [
     top: 3000,
     bottom: 4000,
     built: true,
+    voice: 'bells',
     ornaments: [
       { kind: 'snow', per100: 5 },
       { kind: 'ribs', per100: 1.3 },
@@ -173,6 +212,7 @@ export const ZONES: Zone[] = [
     top: 6000,
     bottom: 7000,
     built: true,
+    voice: 'wind',
     ornaments: [
       { kind: 'stair', per100: 1.2 },
       { kind: 'monolith', per100: 2.4 },
@@ -202,6 +242,7 @@ export const ZONES: Zone[] = [
     top: 8000,
     bottom: 9000,
     built: true,
+    voice: 'choir',
     ornaments: [
       { kind: 'pipes', per100: 2 },
       { kind: 'rings', per100: 2.4 },
@@ -217,12 +258,115 @@ export const ZONES: Zone[] = [
     top: 9000,
     bottom: 10_000,
     built: true,
+    voice: 'lung',
     ornaments: [
       { kind: 'tendril', per100: 1.6 },
       { kind: 'watcher', per100: 2.6 },
       { kind: 'motes', per100: 5 },
       { kind: 'mandala', per100: 0.6 },
       { kind: 'crack', per100: 0.6 },
+    ],
+  },
+  {
+    n: 11,
+    name: 'The Hanging Bells',
+    epigraph: 'Every bell that ever sank rang once on the way down. They came here to finish the note.',
+    top: 10_000,
+    bottom: 11_000,
+    built: true,
+    voice: 'bells',
+    hazard: 'toll',
+    hue: 18,
+    ornaments: [
+      { kind: 'bells', per100: 1.8 },
+      { kind: 'chain', per100: 1.4 },
+      { kind: 'motes', per100: 2.4 },
+      { kind: 'snow', per100: 1.6 },
+    ],
+  },
+  {
+    n: 12,
+    name: 'The Lampless Reach',
+    epigraph: 'Your lamp is the last light. Things here have come a long way to look at it.',
+    top: 11_000,
+    bottom: 12_000,
+    built: true,
+    voice: 'wind',
+    hazard: 'lampout',
+    hue: -24,
+    ornaments: [
+      { kind: 'veil', per100: 1.6 },
+      { kind: 'lanterns', per100: 1.4 },
+      { kind: 'watcher', per100: 0.9, from: 0.3 },
+      { kind: 'motes', per100: 2 },
+    ],
+  },
+  {
+    n: 13,
+    name: 'The Glass Harmonium',
+    epigraph: 'Columns of glass, tuned by no one. The current plays them, and something listens.',
+    top: 12_000,
+    bottom: 13_000,
+    built: true,
+    voice: 'glass',
+    hazard: 'shatter',
+    hue: 160,
+    ornaments: [
+      { kind: 'organ', per100: 1.7 },
+      { kind: 'glasstree', per100: 1.2 },
+      { kind: 'shimmer', per100: 1.6 },
+      { kind: 'snow', per100: 2 },
+    ],
+  },
+  {
+    n: 14,
+    name: 'The Upside Sea',
+    epigraph: 'Here the snow falls up. Here you are the only thing that sinks.',
+    top: 13_000,
+    bottom: 14_000,
+    built: true,
+    voice: 'reverse',
+    hazard: 'reverse',
+    hue: 205,
+    ornaments: [
+      { kind: 'upsnow', per100: 5 },
+      { kind: 'hanging', per100: 1.1 },
+      { kind: 'bubbles', per100: 1.4 },
+      { kind: 'jelly', per100: 1.2 },
+    ],
+  },
+  {
+    n: 15,
+    name: 'The Hush',
+    epigraph: 'No sound has ever reached here, and none has ever left. Yours will be the first.',
+    top: 14_000,
+    bottom: 15_000,
+    built: true,
+    voice: 'hush',
+    hazard: 'silence',
+    hue: 270,
+    ornaments: [
+      { kind: 'statue', per100: 1.3 },
+      { kind: 'mist', per100: 2.4 },
+      { kind: 'slab', per100: 1.2 },
+      { kind: 'motes', per100: 1.6 },
+    ],
+  },
+  {
+    n: 16,
+    name: 'The Lung of the World',
+    epigraph: 'The walls are soft, and warm, and moving in and out. You are inside something.',
+    top: 15_000,
+    bottom: 16_000,
+    built: true,
+    voice: 'lung',
+    hazard: 'breath',
+    hue: 330,
+    ornaments: [
+      { kind: 'alveoli', per100: 2.2 },
+      { kind: 'tendril', per100: 1.4 },
+      { kind: 'roots', per100: 0.8 },
+      { kind: 'motes', per100: 3 },
     ],
   },
 ];
@@ -719,6 +863,277 @@ export const CREATURES: Creature[] = [
     weight: 2,
     whispers: ['The sun gave up on you nine kilometres ago. I did not.', 'I am the shape you make in the dark. I will be here when you go.'],
   },
+  // ---------------------------------------------------------------- below the city
+  // The Hanging Bells
+  {
+    id: 'tongue',
+    name: 'The Bell’s Tongue',
+    truly: 'A bell’s clapper that left its bell and swims like a tadpole. What it said is true: the Lutine bell, raised from a wreck, hangs at Lloyd’s of London; it was struck once for a ship lost, twice for one come home.',
+    zone: 11,
+    weight: 3,
+    oracle: true,
+    whispers: [
+      'I left my bell. It still rings without me, and it is angry about it.',
+      'Once for a ship that is lost. Twice for a ship come home. How many times for you?',
+    ],
+  },
+  {
+    id: 'verger',
+    name: 'The Verger',
+    truly: 'A long thin keeper of the bells, with a snuffer where its head should be. What it said is true: the Tsar Bell in Moscow, the largest ever cast, cracked in a fire before it was ever rung.',
+    zone: 11,
+    weight: 2,
+    whispers: [
+      'The greatest bell there is has never been rung. It cracked in the fire, and was glad.',
+      'I put out lights. Yours is very small. I will come back for it.',
+    ],
+  },
+  {
+    id: 'carillon',
+    name: 'The Carillon',
+    truly: 'A ring of drowned bells that closes like a mouth. What it said is true: an instrument needs at least twenty-three bells to be called a carillon.',
+    zone: 11,
+    weight: 1,
+    hostile: true,
+    attack: 'ring',
+    whispers: ['Twenty-three of us, at least, or we are not a carillon. Stand in the middle. Be counted.'],
+  },
+  // The Lampless Reach
+  {
+    id: 'spinyfin',
+    name: 'The Moth of the Reach',
+    truly: 'A pale, soft-winged thing drawn to your lamp. What it said is true: the silver spinyfin, a deep-sea fish, carries dozens of genes for seeing in dim light, and may see colour where there is almost none.',
+    zone: 12,
+    weight: 3,
+    oracle: true,
+    whispers: [
+      'A fish down here has thirty-eight ways of seeing in the dark. I have one. It is you.',
+      'Hold the lamp still. I only want to be near it. Everyone here only wants to be near it.',
+    ],
+  },
+  {
+    id: 'blindwife',
+    name: 'The Widow Without Eyes',
+    truly: 'A veiled figure with nothing behind the veil. What it said is true: the blind cave fish of Mexico are the same species as sighted river fish; in the dark, over generations, their eyes stopped growing.',
+    zone: 12,
+    weight: 2,
+    whispers: [
+      'My family came into the dark, and over many generations stopped making eyes. We do not miss them.',
+      'Lift the veil if you like. There is nothing to see. That is what I am showing you.',
+    ],
+  },
+  {
+    id: 'lampeater',
+    name: 'The Lamp-Eater',
+    truly: 'A mouth that swallows light. What it said is true: some deep fish are ultra-black, their skin taking in more than 99.5 per cent of the light that falls on it.',
+    zone: 12,
+    weight: 1,
+    hostile: true,
+    attack: 'below',
+    whispers: ['My skin keeps all but half a percent of your light. I would like the rest.'],
+  },
+  // The Glass Harmonium
+  {
+    id: 'tuner',
+    name: 'The Tuning Fork',
+    truly: 'A creature of two glass tines that hums when the current strikes it. What it said is true: Benjamin Franklin invented the glass armonica, played with wet fingers on spinning glass bowls.',
+    zone: 13,
+    weight: 3,
+    oracle: true,
+    whispers: [
+      'A man who flew a kite into a storm also made glass sing. People said the sound drove them mad. It did not. That was me.',
+      'Hum with me. No, lower. Lower. There.',
+    ],
+  },
+  {
+    id: 'glasssquid',
+    name: 'The Clear Penitent',
+    truly: 'A glass squid: nearly see-through, with lights beneath its eyes to hide their shadows from anything below.',
+    zone: 13,
+    weight: 2,
+    whispers: [
+      'You can see through me. I have nothing to hide but my eyes, and I hide those with light.',
+      'I keep my sins where you can see them. Look. There are only two.',
+    ],
+  },
+  {
+    id: 'shard',
+    name: 'The Shard Choir',
+    truly: 'A ring of glass splinters that closes on whatever sings. What it said is true: old church windows are thicker at the bottom because of how the glass was made, not because glass flows.',
+    zone: 13,
+    weight: 1,
+    hostile: true,
+    attack: 'ring',
+    whispers: ['Glass does not flow. It waits. We have been waiting in a ring for something that rings.'],
+  },
+  // The Upside Sea
+  {
+    id: 'anchor',
+    name: 'The Risen Anchor',
+    truly: 'An anchor drifting slowly upward. What it said is true: a ship at anchor is held mostly by the weight of chain lying along the bottom, not by the anchor alone.',
+    zone: 14,
+    weight: 3,
+    oracle: true,
+    whispers: [
+      'I held a ship for a hundred years. It was the chain that did it. I only took the credit.',
+      'I am going up. Do you want to hold on? No. I did not think so.',
+    ],
+  },
+  {
+    id: 'upfish',
+    name: 'The Fish That Swims Upside Down',
+    truly: 'The upside-down catfish of the Congo really does swim belly up, and its belly is darker than its back, the other way round from most fish.',
+    zone: 14,
+    weight: 2,
+    whispers: [
+      'I swim belly up, and my belly is dark to match. I am the right way up. You are not.',
+      'Everyone up there is upside down. They just agree with each other about it.',
+    ],
+  },
+  {
+    id: 'fallingup',
+    name: 'The Thing Falling Upward',
+    truly: 'Something huge falling up towards you. What it said is true: in orbit a candle burns in a sphere, because there is no up for the hot air to rise towards.',
+    zone: 14,
+    weight: 1,
+    hostile: true,
+    attack: 'below',
+    whispers: ['In the sky beyond the sky, a flame is round, because nothing is up. Down here nothing is up either. Only me.'],
+  },
+  // The Hush
+  {
+    id: 'kneeler',
+    name: 'The Kneeling Diver',
+    truly: 'A diver kneeling in the silt, turned to something like stone. What it said is true: a test room in America was measured at about minus twenty decibels, quieter than anything a human ear can hear.',
+    zone: 15,
+    weight: 3,
+    oracle: true,
+    whispers: [
+      'People sit in the quietest room on earth and hear their own blood. Down here you will hear something else.',
+      'I knelt to listen. That was a long time ago. I am still listening.',
+    ],
+  },
+  {
+    id: 'mute',
+    name: 'The Mouth Sewn Shut',
+    truly: 'A pale thing with its mouth stitched closed, humming. What it said is true: fish have no voices, yet many talk anyway, drumming on their swim bladders and grinding their teeth.',
+    zone: 15,
+    weight: 2,
+    whispers: [
+      'Fish have no voices, and talk all night anyway. I have a voice. I have been asked not to use it.',
+      'Mm. Mm-mm. Mm.',
+    ],
+  },
+  {
+    id: 'hushmaw',
+    name: 'The Listening Dark',
+    truly: 'The silence itself, with a head. What it said is true: a sperm whale’s click can reach about 230 decibels underwater, the loudest sound made by any animal.',
+    zone: 15,
+    weight: 1,
+    hostile: true,
+    attack: 'above',
+    whispers: ['The loudest voice in the sea is a whale’s. The quietest is mine. You have been very loud.'],
+  },
+  // The Lung of the World
+  {
+    id: 'bellows',
+    name: 'The Bellows',
+    truly: 'A sac that swells and empties on the seven-second breath. What it said is true: a sponge pumps water through itself all day, and a large one can filter thousands of litres.',
+    zone: 16,
+    weight: 3,
+    oracle: true,
+    whispers: [
+      'In. And out. Thousands of litres a day, through me, and none of it stays. Except you, perhaps.',
+      'I am breathing for something much bigger. It has not noticed you. Breathe quietly.',
+    ],
+  },
+  {
+    id: 'cilia',
+    name: 'The Sweeping Hairs',
+    truly: 'A field of hairs that beat together, moving everything one way. What it said is true: the airways of your lungs are lined with tiny hairs that beat many times a second to sweep dirt up and out.',
+    zone: 16,
+    weight: 2,
+    whispers: [
+      'There are hairs inside you, beating, sweeping, every second you have ever lived. We are the same. We are sweeping you out.',
+      'Up. Up. Up. That is the only word we know.',
+    ],
+  },
+  {
+    id: 'throat',
+    name: 'The Throat',
+    truly: 'The way down, opening. What it said is true: a blue whale can take in a mouthful of water and krill weighing about as much as its own body.',
+    zone: 16,
+    weight: 1,
+    hostile: true,
+    attack: 'below',
+    whispers: ['The blue whale takes in its own weight in one mouthful. I am bigger than the whale. Open wide.'],
+  },
+  {
+    id: 'belljelly',
+    name: 'The Bell That Swims',
+    truly: 'A jellyfish. Its body is called its bell, and it is made almost entirely of water: about ninety-five parts in a hundred.',
+    zone: 11,
+    weight: 2,
+    whispers: [
+      'I am a bell made of water. When I ring, nothing hears it, and I like it that way.',
+      'Ninety-five parts of me are the sea. The other five are listening.',
+    ],
+  },
+  {
+    id: 'spitshrimp',
+    name: 'The Shrimp That Spits Light',
+    truly: 'A deep-sea shrimp. Some kinds, chased, spit out a cloud of glowing fluid and slip away behind it.',
+    zone: 12,
+    weight: 2,
+    whispers: [
+      'When something follows me, I spit a little light in its face and go. Do not follow me.',
+      'Your lamp is a very large thing to spit. Who are you running from?',
+    ],
+  },
+  {
+    id: 'diatom',
+    name: 'The Glass House',
+    truly: 'A diatom, hugely grown: one cell that builds its walls of glass. Its tiny kin near the surface make about a fifth of the oxygen on Earth.',
+    zone: 13,
+    weight: 2,
+    whispers: [
+      'I am one cell in a house of glass. Somewhere above, my sisters are making a fifth of everything you breathe.',
+      'Look through my windows. Every one of them is a different shape. I made them all.',
+    ],
+  },
+  {
+    id: 'bubble',
+    name: 'The Breath That Got Away',
+    truly: 'A diver’s breath, still rising. What it said is true: a bubble of air let go ten metres down is twice as big by the time it reaches the surface.',
+    zone: 14,
+    weight: 2,
+    whispers: [
+      'I was the last breath of a diver. I have been going up for a very long time. I am going to be enormous.',
+      'From ten metres I would double before the sky. From here, I will be the size of a church.',
+    ],
+  },
+  {
+    id: 'otolith',
+    name: 'The Ear-Stone',
+    truly: 'An ear made of stone. What it said is true: fish hear with little stones in their heads, otoliths, which lay down a ring every year, like a tree.',
+    zone: 15,
+    weight: 2,
+    whispers: [
+      'A fish hears with stones, and the stones keep count of its years in rings. I have more rings than you have heard of.',
+      'Say something. Anything. It has been so long.',
+    ],
+  },
+  {
+    id: 'threeheart',
+    name: 'The Three Hearts',
+    truly: 'An octopus. It has three hearts, and the one that serves its body stops beating while it swims; that is why it would rather crawl.',
+    zone: 16,
+    weight: 2,
+    whispers: [
+      'I have three hearts, and when I swim, one of them stops. So I walk. Down here, you should walk.',
+      'One heart for me, and two for the gills. None of them is for you. Not yet.',
+    ],
+  },
 ];
 
 /** Things the dark says with no creature near. True, every one. */
@@ -752,6 +1167,61 @@ export const TENTACLE_LINES = {
   grabbed: 'It has you.',
   landed: 'It let go. You were not meant to be here yet.',
 };
+
+/** What a zone's hazard says, as it comes and as it ends. */
+export const HAZARD_LINES: Record<Hazard, { warn: string; ok: string; bad: string }> = {
+  toll: { warn: 'A bell has begun to toll. Be still until it stops.', ok: 'The bell stops. It did not see you.', bad: 'You moved. The bells saw, and threw you up.' },
+  lampout: { warn: 'Your lamp has gone out. Something else is lighting the water.', ok: 'Your lamp comes back. Not everything that was near it has gone.', bad: '' },
+  shatter: { warn: 'The glass is singing. Higher. Higher.', ok: 'It broke, and you fell through.', bad: '' },
+  reverse: { warn: 'Down is up now. Swim the other way.', ok: 'The sea turns the right way round again. You think.', bad: '' },
+  silence: { warn: 'Every sound has stopped.', ok: 'Something has noticed the quiet.', bad: '' },
+  breath: { warn: 'The walls draw in their breath, and you with it.', ok: 'It breathes out. You were nearly kept.', bad: '' },
+};
+
+/** The numbers of the hazards: how long each lasts, and how far each moves you. */
+export const HAZARD = {
+  /** Seconds in a zone before its hazard can come, then about one in this many seconds. */
+  quiet: 40,
+  perSec: 1 / 75,
+  tollSecs: 7.5,
+  /** Metres you may drift during a toll and still count as still. */
+  tollSlack: 12,
+  tollUp: [180, 320] as [number, number],
+  lampoutSecs: 8,
+  shatterSecs: 4,
+  shatterDown: 140,
+  reverseSecs: 8,
+  silenceSecs: 6,
+  breathIn: 260,
+  breathOut: 160,
+  breathSecs: 7,
+};
+
+/** How many whole days apart two day numbers are, in words: "Yesterday", "In three days". */
+function daysWord(offset: number): string {
+  const n = Math.abs(offset);
+  const words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen'];
+  const w = words[n] ?? String(n);
+  if (offset === -1) return 'Yesterday';
+  if (offset === 1) return 'Tomorrow';
+  return offset < 0 ? `${w[0].toUpperCase()}${w.slice(1)} days ago` : `In ${w} days`;
+}
+
+/** A question's words, made to sit inside a sentence: no full stop or question mark at the end. */
+const quiet = (text: string) => text.trim().replace(/[.?!]+$/, '');
+
+/**
+ * What an oracle creature tells you about another day's dive. A past day gives
+ * away a rare answer outright; a day still to come gives only its first letter.
+ * Never call it with today (offset 0).
+ */
+export function oracleLine(prompt: string, answer: string, offset: number): string {
+  const when = daysWord(offset);
+  const q = quiet(prompt);
+  if (offset < 0) return `${when} the surface was asked: ${q}. Almost no one thought of ${answer}. I did.`;
+  const first = answer.trim()[0]?.toUpperCase() ?? '';
+  return `${when} the surface will be asked: ${q}. Go deep with something that begins with ${first}. You did not hear it from me.`;
+}
 
 export const zoneAt = (depth: number): Zone => {
   const i = Math.max(0, Math.floor(depth / ZONE_SPAN));
@@ -812,12 +1282,18 @@ const CALM: Mutation = { intensity: 0, hue: 0, mirror: false, warp: 0, negative:
 export function mutationAt(depth: number): Mutation {
   const km = Math.floor(depth / ZONE_SPAN);
   if (depth < 7000) return CALM;
-  if (depth < BUILT_TO) {
-    // the last three zones are already going wrong
+  if (depth < REEF_AT) {
+    // the last three zones above the city are already going wrong
     const k = (depth - 7000) / 3000;
     return { intensity: k * 0.35, hue: 0, mirror: false, warp: k * 0.4, negative: false, watchers: km >= 9 ? 1 : 0 };
   }
-  const intensity = Math.min(1, 0.3 + (depth - BUILT_TO) / 30_000);
+  if (depth < BUILT_TO) {
+    // below the city each zone keeps its own turned colours, and the wrongness grows steadily
+    const k = (depth - REEF_AT) / (BUILT_TO - REEF_AT);
+    const z = zoneAt(depth);
+    return { intensity: 0.35 + k * 0.15, hue: ((z.hue ?? 0) + 360) % 360, mirror: z.n === 14, warp: 0.4 + k * 0.3, negative: false, watchers: z.hazard === 'lampout' ? 2 : 1 };
+  }
+  const intensity = Math.min(1, 0.5 + (depth - BUILT_TO) / 40_000);
   const r = rng(hash(km * 104729 + 7));
   return {
     intensity,

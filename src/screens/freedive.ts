@@ -9,8 +9,10 @@
 import '../styles/freedive.css';
 import {
   AMBIENT_WHISPERS,
-  BUILT_TO,
   CREATURES,
+  HAZARD,
+  HAZARD_LINES,
+  REEF_AT,
   HOSTILE_LINES,
   LONG_DIVE_LINES,
   RARITY,
@@ -37,6 +39,8 @@ import {
   zoneLabel,
   type Attack,
   type Creature,
+  type Hazard,
+  type ZoneVoice,
   type CreatureKind,
   type FreeDiveKept,
   type Ornament,
@@ -62,6 +66,13 @@ export interface FreeDiveSound {
   setAbyssal(x: number): void;
   rumble(strength?: number): void;
   knock(n?: number, strength?: number): void;
+  /** The zone's own sound, every frame (null for none). */
+  setZoneVoice(kind: ZoneVoice | null): void;
+  /** The drowned steeple's bell, three times. */
+  toll(): void;
+  glassRise(secs: number): void;
+  silence(secs: number): void;
+  inhale(secs: number): void;
 }
 
 export interface FreeDiveEnv {
@@ -89,6 +100,11 @@ export interface FreeDiveEnv {
   onUndertow?(resume: () => void): void;
   /** The sound switch, set at the end of the bar. */
   barEnd?: HTMLElement;
+  /**
+   * A line about another day's dive (never today's) for a creature that has heard
+   * the surface's questions, or null when there is none to be had.
+   */
+  oracle?(): Promise<string | null>;
 }
 
 export interface FreeDiveScreen {
@@ -128,7 +144,9 @@ interface Tentacle {
   from: number;
 }
 
-const SIDE_KINDS = new Set<Ornament['kind']>(['fan', 'brain', 'urchin', 'lily', 'reef', 'coldreef']);
+const SIDE_KINDS = new Set<Ornament['kind']>(['fan', 'brain', 'urchin', 'lily', 'reef', 'coldreef', 'statue', 'organ']);
+/** The tall things below the city, hung from above or standing high: metres above and below their middle. */
+const TALL_REACH: Partial<Record<Ornament['kind'], number>> = { bells: 30, veil: 34, hanging: 30, organ: 16, statue: 12, alveoli: 14 };
 
 /** The ornaments and creatures of one stretch of the deep, the same every time for a dive's seed. */
 function chunkThings(c: number, seed: number): Thing[] {
@@ -144,17 +162,18 @@ function chunkThings(c: number, seed: number): Thing[] {
     while (want > 0) {
       if (r() < want) {
         const roll = r();
-        const layer = o.kind === 'kelp-arch' || o.kind === 'snow' ? 1 : roll < 0.4 ? 0.55 + r() * 0.25 : roll < 0.82 ? 1 : 1.22 + r() * 0.18;
+        const layer = o.kind === 'kelp-arch' || o.kind === 'snow' || o.kind === 'upsnow' ? 1 : roll < 0.4 ? 0.55 + r() * 0.25 : roll < 0.82 ? 1 : 1.22 + r() * 0.18;
         const side = r() < 0.5 ? -1 : 1;
         const x =
-          o.kind === 'kelp-arch' || o.kind === 'snow'
+          o.kind === 'kelp-arch' || o.kind === 'snow' || o.kind === 'upsnow'
             ? 0
             : SIDE_KINDS.has(o.kind)
               ? side * (0.6 + r() * 0.32)
               : o.kind === 'kelp'
                 ? side * (0.35 + r() * 0.6)
                 : (r() - 0.5) * 1.5;
-        const reach = o.kind === 'kelp' ? 26 + r() * 18 : o.kind === 'kelp-arch' ? 40 : o.kind === 'shafts' ? 30 : o.kind === 'snow' ? 18 : o.kind === 'chain' ? 22 : o.kind === 'reef' || o.kind === 'coldreef' ? 20 : 12;
+        const reach =
+          o.kind === 'kelp' ? 26 + r() * 18 : o.kind === 'kelp-arch' ? 40 : o.kind === 'shafts' ? 30 : o.kind === 'snow' || o.kind === 'upsnow' ? 18 : o.kind === 'chain' ? 22 : o.kind === 'reef' || o.kind === 'coldreef' ? 20 : TALL_REACH[o.kind] ?? 12;
         out.push({
           key: `${c}:${oi}:${out.length}`,
           kind: o.kind,
@@ -282,6 +301,18 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   let nextOmen = 45;
   let heartUntil = 0;
   let heartOn = false;
+  // the zones below the city do things to you of their own
+  const HZ = fast ? { ...HAZARD, quiet: 6, perSec: 1 / 4 } : HAZARD;
+  let hz: { kind: Hazard; start: number; from: number; phase: 'on' | 'after'; at: number; step: number } | null = null;
+  let sinceHazard = 0;
+  let hazardZone = -1;
+  let lampDark = 0;
+  let flipY = 1;
+  let frameDt = 1 / 60;
+  let crackAt = -10;
+  // lines about other days' dives, asked for ahead so an oracle creature never keeps you waiting
+  const oracleLines: string[] = [];
+  let oracleAsking = false;
   // past the named zones the plate goes wrong: turned colours, mirrors, sway, eyes
   let mu = mutationAt(0);
   let muKm = -1;
@@ -306,6 +337,8 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
   let drag: { id: number; y: number; cam: number; p: number; samples: Array<[number, number]> } | null = null;
   /** Deeper water pushes back: every swipe, wheel and key moves you less, and less again in a thick patch. */
   const heaviness = () => pressureAt(cam) * (patch.thick ? 0.5 : 1);
+  /** In the Upside Sea's turn, down is up: every stroke goes the other way. */
+  const upside = () => (hz?.kind === 'reverse' && hz.phase === 'on' ? -1 : 1);
   const canSwim = () => reef !== 'held' && mode === 'swim' && !(tentacle && (tentacle.phase === 'wrap' || tentacle.phase === 'plunge'));
 
   el.addEventListener(
@@ -315,7 +348,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
       e.preventDefault();
       if (!canSwim()) return;
       const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? H : 1;
-      pending += ((e.deltaY * unit) / pxPerM) * heaviness();
+      pending += ((e.deltaY * unit) / pxPerM) * heaviness() * upside();
       vel = 0;
       started();
     },
@@ -334,7 +367,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
       drag = null;
       return;
     }
-    cam = Math.max(0, drag.cam + ((drag.y - e.clientY) / pxPerM) * drag.p);
+    cam = Math.max(0, drag.cam + ((drag.y - e.clientY) / pxPerM) * drag.p * upside());
     const now = performance.now();
     drag.samples.push([now, cam]);
     while (drag.samples.length > 2 && now - drag.samples[0][0] > 90) drag.samples.shift();
@@ -367,7 +400,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     const s = step[e.key];
     if (s === undefined || !canSwim()) return;
     e.preventDefault();
-    pending += (e.shiftKey && e.key === ' ' ? -s : s) * heaviness();
+    pending += (e.shiftKey && e.key === ' ' ? -s : s) * heaviness() * upside();
     started();
   };
   window.addEventListener('keydown', onKey);
@@ -381,7 +414,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     if (tentacle?.phase === 'offer') takeOffer();
   });
 
-  if (fast) (window as unknown as { __fd: unknown }).__fd = { hostile: () => startHostile(), tentacle: () => startTentacle(), state: () => ({ cam, mode, hostile, tentacle, patch, mu }), jump: (d: number) => { cam = d; pending = 0; vel = 0; }, omen: () => omen() };
+  if (fast) (window as unknown as { __fd: unknown }).__fd = { hostile: () => startHostile(), tentacle: () => startTentacle(), state: () => ({ cam, mode, hostile, tentacle, patch, mu }), jump: (d: number) => { cam = d; pending = 0; vel = 0; }, omen: () => omen(), hazard: (k?: Hazard) => { hostile = null; tentacle = null; caught = null; mode = 'swim'; sinceHostile = sinceTentacle = 0; el.classList.remove('fd-danger'); clearHazard(); startHazard(k ?? artZoneAt(cam).hazard ?? 'toll'); }, oracle: () => oracleLines.slice() };
 
   let hinted = false;
   function started() {
@@ -590,7 +623,9 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
       const pool = fresh.length ? fresh : c.whispers.map((_, i) => i);
       const i = pool[Math.floor(Math.random() * pool.length)];
       whispered.add(th.key);
-      showWhisper(c.name, c.whispers[i]);
+      // an oracle, once it has said its own words, sometimes tells you about another day
+      const told = c.oracle && !fresh.length && oracleLines.length && Math.random() < 0.6 ? oracleLines.shift()! : null;
+      showWhisper(c.name, told ?? c.whispers[i]);
       speaker = th;
       noteMet(c, th.y, i);
       return;
@@ -606,6 +641,197 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     }
   }
 
+  // ------------------------------------------------------------ what the zones below the city do
+
+  function askOracle() {
+    if (oracleAsking || !env.oracle) return;
+    oracleAsking = true;
+    env
+      .oracle()
+      .then((line) => {
+        if (line && !oracleLines.includes(line)) oracleLines.push(line);
+      })
+      .catch(() => {})
+      .finally(() => {
+        // a refusal is not asked again straight away
+        window.setTimeout(() => (oracleAsking = false), oracleLines.length ? 0 : 30_000);
+      });
+  }
+
+  /** Carry the diver by dm metres (down is positive) over secs, as the hostiles do. */
+  function carry(dm: number, secs: number) {
+    caught = { from: cam, to: Math.max(0, cam + dm), start: t, dur: reduced ? 0.4 : secs };
+    mode = 'caught';
+    vel = 0;
+    pending = 0;
+    drag = null;
+  }
+
+  function clearHazard() {
+    if (!hz) return;
+    el.classList.remove(`fd-hz-${hz.kind}`);
+    hz = null;
+  }
+
+  function startHazard(kind: Hazard) {
+    if (hz || mode !== 'swim') return;
+    hz = { kind, start: t, from: cam, phase: 'on', at: t, step: 0 };
+    sinceHazard = 0;
+    warn(HAZARD_LINES[kind].warn, kind === 'reverse' ? 'either' : 'reach');
+    el.classList.add(`fd-hz-${kind}`);
+    env.announce(HAZARD_LINES[kind].warn, true);
+    switch (kind) {
+      case 'toll':
+        env.sound.toll();
+        env.buzz([60, 2340, 60, 2340, 60]);
+        break;
+      case 'lampout':
+        env.sound.creak();
+        env.sound.whisper(0.3);
+        env.buzz(40);
+        break;
+      case 'shatter':
+        env.sound.glassRise(HZ.shatterSecs);
+        quake('fd-quake', HZ.shatterSecs);
+        break;
+      case 'reverse':
+        env.sound.leviathan();
+        env.buzz([30, 60, 30]);
+        break;
+      case 'silence':
+        env.sound.silence(HZ.silenceSecs);
+        break;
+      case 'breath':
+        env.sound.inhale(HZ.breathSecs * 0.55);
+        carry(HZ.breathIn, HZ.breathSecs * 0.5);
+        break;
+    }
+  }
+
+  function endHazard(line: string, cls = 'calm') {
+    if (!hz) return;
+    el.classList.remove(`fd-hz-${hz.kind}`);
+    hz.phase = 'after';
+    hz.at = t;
+    warn(line, cls);
+  }
+
+  function hazardTick() {
+    if (!hz) return;
+    const age = t - hz.start;
+    if (hz.phase === 'after') {
+      if (t - hz.at > 2.6) {
+        hz = null;
+        unwarn();
+      }
+      return;
+    }
+    const L = HAZARD_LINES[hz.kind];
+    switch (hz.kind) {
+      case 'toll':
+        // the first moment is for stopping: the stroke you were in the middle of is forgiven
+        if (age < 1.4 || mode !== 'swim') hz.from = cam;
+        else if (Math.abs(cam - hz.from) > HZ.tollSlack) {
+          const up = Math.round(HZ.tollUp[0] + Math.random() * (HZ.tollUp[1] - HZ.tollUp[0]));
+          const was = cam;
+          carry(-up, 1.6);
+          env.sound.knock(2, 1);
+          env.sound.timeout();
+          env.pulse(0.5);
+          env.buzz([90, 40, 140]);
+          quake('fd-jolt', 0.9);
+          endHazard(`${L.bad} Up ${fmtMetres(was - Math.max(0, was - up))} m.`, 'caught');
+        } else if (age > HZ.tollSecs) endHazard(L.ok);
+        break;
+      case 'lampout':
+        if (age > HZ.lampoutSecs) {
+          env.sound.creak();
+          endHazard(L.ok);
+        }
+        break;
+      case 'shatter':
+        if (age > HZ.shatterSecs && mode === 'swim') {
+          crackAt = t;
+          carry(HZ.shatterDown, 1.3);
+          env.pulse(0.45);
+          env.buzz([20, 30, 20, 30, 120]);
+          quake('fd-jolt', 0.8);
+          endHazard(`${L.ok} Down ${fmtMetres(HZ.shatterDown)} m.`);
+        }
+        break;
+      case 'reverse':
+        if (age > HZ.reverseSecs) endHazard(L.ok);
+        break;
+      case 'silence':
+        if (age > HZ.silenceSecs) {
+          env.sound.knock(4, 1.2);
+          env.pulse(0.3);
+          env.buzz([45, 380, 45, 380, 45, 380, 45]);
+          quake('fd-jolt', 2.2);
+          endHazard(L.ok, 'caught');
+        }
+        break;
+      case 'breath':
+        if (hz.step === 0 && mode === 'swim') {
+          // held at the bottom of the breath a moment, then let out
+          hz.step = 1;
+          hz.at = t;
+        } else if (hz.step === 1 && t - hz.at > 0.8) {
+          hz.step = 2;
+          env.sound.inhale(HZ.breathSecs * 0.45);
+          carry(-HZ.breathOut, HZ.breathSecs * 0.45);
+        } else if (hz.step === 2 && mode === 'swim') endHazard(L.ok);
+        break;
+    }
+  }
+
+  /** Over the ink: the dark when the lamp goes out, with what is looking in it, and the glass cracking. */
+  function drawHazard(f: InkFrame) {
+    if (!ctx) return;
+    const want = hz?.kind === 'lampout' && hz.phase === 'on' ? 1 : 0;
+    lampDark += (want - lampDark) * (1 - Math.exp(-frameDt * (want ? 3 : 1.2)));
+    if (lampDark > 0.01) {
+      ctx.save();
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.fillStyle = `rgba(0,0,0,${(lampDark * 0.88).toFixed(3)})`;
+      ctx.fillRect(0, 0, f.w, f.h);
+      // two pairs of empty rings, a long way apart, turning to follow you
+      for (const [x, y, s, sd] of [[0.28, 0.36, 0.42, 5], [0.7, 0.62, 0.3, 9]] as const) {
+        ctx.save();
+        ctx.translate(f.w * x, f.h * y);
+        drawDeepOrnament(ink, 'watcher', f.U * s, sd, t, lampDark, 0);
+        ctx.restore();
+      }
+      ctx.restore();
+    }
+    const ca = t - crackAt;
+    if (ca >= 0 && ca < 1.8) {
+      const a = 1 - ca / 1.8;
+      const r = rng(hash(Math.floor(crackAt * 10)));
+      const p = new Path2D();
+      const cx = f.w * (0.35 + r() * 0.3);
+      const cy = f.h * (0.35 + r() * 0.3);
+      for (let i = 0; i < 9; i++) {
+        let ang = (i / 9) * Math.PI * 2 + r() * 0.5;
+        let x = cx;
+        let y = cy;
+        p.moveTo(x, y);
+        for (let j = 0; j < 6; j++) {
+          ang += (r() - 0.5) * 0.7;
+          const L = Math.min(f.w, f.h) * (0.04 + r() * 0.08);
+          x += Math.cos(ang) * L;
+          y += Math.sin(ang) * L;
+          p.lineTo(x, y);
+        }
+      }
+      ctx.save();
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ink.stroke(p, 1.3, a, [0.85, 1, 0.97]);
+      ctx.restore();
+    }
+  }
+
   // ------------------------------------------------------------ rising and surfacing
 
   function rise() {
@@ -618,6 +844,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     }
     hostile = null;
     tentacle = null;
+    clearHazard();
     tapZone.hidden = true;
     unwarn();
     el.classList.remove('fd-danger', 'fd-plunging');
@@ -638,11 +865,11 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
 
   function checkReef() {
     if (!env.onUndertow || reef === 'past' || reef === 'held' || (mode !== 'swim' && mode !== 'plunge')) return;
-    if (reef === 'above' && cam >= BUILT_TO - 1800) {
+    if (reef === 'above' && cam >= REEF_AT - 1800) {
       reef = 'near';
       env.onNearReef?.();
     }
-    if (cam < BUILT_TO) return;
+    if (cam < REEF_AT) return;
     // This encounter can outlive the page. Bank today's finds now, then keep
     // updating this very dive if the player carries on to the deeper pages.
     recordDive();
@@ -714,6 +941,8 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     diveSecs = 0;
     sinceHostile = 0;
     sinceTentacle = 0;
+    clearHazard();
+    sinceHazard = 0;
     safeUntil = 0;
     longTold = 0;
     shownZone = -1;
@@ -754,6 +983,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     lastFrame = now;
     if (document.hidden || el.closest('[inert]')) return;
     t += dt;
+    frameDt = dt;
     frameTimes.push(dt);
     if (frameTimes.length >= 90) {
       const avg = frameTimes.reduce((a, b) => a + b, 0) / frameTimes.length;
@@ -788,7 +1018,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
           cam += vel * dt;
           vel *= Math.exp(-dt * (thick ? 4.2 : 1.7));
         } else vel = 0;
-        if (Math.abs(flow) > 0.2) cam += flow * dt;
+        if (Math.abs(flow) > 0.2 && hz?.kind !== 'toll') cam += flow * dt;
       } else drag.cam += flow * dt;
       if (cam < 0) {
         cam = 0;
@@ -823,7 +1053,18 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     }
 
     // the rare things
-    if (mode === 'swim' && !hostile && !tentacle && cam > 150) {
+    const hzKind = artZoneAt(cam).hazard;
+    const zNow = Math.floor(cam / 1000);
+    if (zNow !== hazardZone) {
+      hazardZone = zNow;
+      sinceHazard = 0;
+    }
+    if (mode === 'swim' && !hostile && !tentacle && !hz && hzKind) {
+      sinceHazard += dt;
+      if (due(sinceHazard, HZ.quiet, HZ.perSec, dt, Math.random())) startHazard(hzKind);
+    }
+    if (cam > REEF_AT - 1500 && oracleLines.length < 2) askOracle();
+    if (mode === 'swim' && !hostile && !tentacle && !hz && cam > 150) {
       const longDive = diveSecs > RARITY.longMinutes[0] * 60;
       const calm = longDive ? 0.4 : 1;
       if (diveSecs > safeUntil && due(sinceHostile, R.hostileQuiet, R.hostilePerSec * calm, dt, Math.random()) && Math.abs(vel) < 300) startHostile();
@@ -831,6 +1072,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     }
     hostileTick(dt);
     tentacleTick();
+    hazardTick();
     deepest = Math.max(deepest, cam);
     if (mode === 'swim' && diveSecs > nextOmen) {
       if (cam > 2500 && !hostile && !tentacle) omen();
@@ -924,6 +1166,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     drawWrongness(frameData);
     drawRecord(frameData);
     drawEvents(frameData);
+    drawHazard(frameData);
     considerWhispers(vis);
     checkReef();
   }
@@ -1163,6 +1406,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
 
   /** Per frame: the drone and the warp of the abyss grow with depth; past 7 km the colours turn. */
   function deepen(dt: number) {
+    env.sound.setZoneVoice(artZoneAt(cam).voice ?? null);
     env.sound.setAbyssal(cam < 2500 ? 0 : Math.pow(clamp((cam - 2500) / 27500, 0, 1), 0.7));
     const km = Math.floor(cam / 1000);
     if (km !== muKm) {
@@ -1187,13 +1431,20 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
       const hue = Math.round(look.hue + (reduced ? 0 : Math.sin(t * 0.07) * 25 * mu.intensity));
       filter = `hue-rotate(${hue}deg) saturate(${(1 + mu.intensity * 0.7).toFixed(2)})${look.neg > 0.02 ? ` sepia(${(look.neg * 0.7).toFixed(2)}) saturate(${(1 + look.neg * 1.4).toFixed(2)}) contrast(${(1 + look.neg * 0.2).toFixed(2)})` : ''}`;
     }
+    // the Hush drains the colour out with the sound
+    if (hz?.kind === 'silence' && hz.phase === 'on') filter = `${filter} grayscale(0.85) brightness(0.8)`.trim();
     if (filter !== lastFilter) {
       lastFilter = filter;
       canvas.style.filter = filter;
       vista.style.filter = filter;
       env.tint(filter);
     }
-    canvas.style.transform = look.warp > 0.02 && !reduced ? `skewX(${(Math.sin(t * 0.13) * 2.2 * look.warp).toFixed(2)}deg) scale(${(1 + Math.sin(t * 0.21) * 0.025 * look.warp).toFixed(3)}, ${(1 + Math.cos(t * 0.17) * 0.04 * look.warp).toFixed(3)})` : '';
+    const warped = look.warp > 0.02 && !reduced ? `skewX(${(Math.sin(t * 0.13) * 2.2 * look.warp).toFixed(2)}deg) scale(${(1 + Math.sin(t * 0.21) * 0.025 * look.warp).toFixed(3)}, ${(1 + Math.cos(t * 0.17) * 0.04 * look.warp).toFixed(3)})` : '';
+    // the Upside Sea turns the plate over while down is up; the Lung swells it on the breath
+    flipY += ((reduced ? 1 : upside()) - flipY) * (1 - Math.exp(-dt * 3.5));
+    const swell = hz?.kind === 'breath' && hz.phase === 'on' && !reduced ? 1 + 0.09 * Math.sin(clamp((t - hz.start) / HZ.breathSecs, 0, 1) * Math.PI) : 1;
+    const turned = Math.abs(flipY - 1) > 0.002 || swell > 1.001 ? ` scale(${swell.toFixed(3)}, ${(flipY * swell).toFixed(3)})` : '';
+    canvas.style.transform = `${warped}${turned}`.trim();
   }
 
   /** The kaleidoscope, the eyes that follow you, and the lines of a current. */
@@ -1275,7 +1526,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
         ctx.translate(f.w / 2, f.h / 2);
         ctx.rotate(t * 0.04);
         const big = Math.hypot(f.w, f.h) * 0.62;
-        const hue = hostile.kind === 'ember' ? 30 : hostile.kind === 'tide' ? 200 : 0;
+        const hue = hostile.kind === 'ember' ? 30 : hostile.kind === 'tide' ? 200 : hostile.kind === 'carillon' ? 40 : hostile.kind === 'shard' ? 150 : 0;
         ringMaw(ink, big * 2 * (1.15 - show * 0.35), t, hostile.phase === 'caught' ? 1 : show * 0.85, hue);
       } else if (hostile.dir === 'below') {
         ctx.translate(f.w / 2, f.h * (1.25 - show * 0.42));
@@ -1352,6 +1603,7 @@ export function freeDiveScreen(env: FreeDiveEnv): FreeDiveScreen {
     document.removeEventListener('visibilitychange', onVisible);
     env.tension(0);
     env.sound.setAbyssal(0);
+    env.sound.setZoneVoice(null);
     env.deep(0);
     env.tint('');
     if (mode !== 'surfaced' && deepest > 0) recordDive();
@@ -1433,7 +1685,7 @@ function paintCreature(canvas: HTMLCanvasElement, id: CreatureKind, unmet: boole
   if (unmet) {
     ctx.filter = 'blur(3px) grayscale(1) brightness(0.5)';
   }
-  const PORTHOLE_SCALE: Partial<Record<CreatureKind, number>> = { siphonophore: 0.25, moray: 0.55, gulper: 0.5, giantsquid: 0.42, oarfish: 0.5, puppet: 0.55, lastdiver: 0.7, finger: 0.6, cantor: 0.6, faceless: 1.3, cradle: 0.8 };
+  const PORTHOLE_SCALE: Partial<Record<CreatureKind, number>> = { siphonophore: 0.25, moray: 0.55, gulper: 0.5, giantsquid: 0.42, oarfish: 0.5, puppet: 0.55, lastdiver: 0.7, finger: 0.6, cantor: 0.6, faceless: 1.3, cradle: 0.8, carillon: 0.85, shard: 0.85, throat: 0.75, hushmaw: 0.8, lampeater: 0.75, fallingup: 0.75, verger: 0.95, blindwife: 0.9, anchor: 0.85, cilia: 0.85 };
   const tall = id === 'siphonophore' || id === 'herald' || id === 'alarm';
   const thing: Thing = { key: id, kind: 'creature', creature: id, y: tall ? -w * 0.0 : 0, x: 0, s: PORTHOLE_SCALE[id] ?? 0.95, layer: 1, seed: 7, flip: false, reach: 0 };
   ctx.translate(0, id === 'herald' ? -hh * 0.18 : id === 'alarm' ? -hh * 0.25 : id === 'angler' ? hh * 0.05 : id === 'moray' ? 0 : 0);
