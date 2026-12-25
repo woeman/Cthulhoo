@@ -11,7 +11,7 @@ import { filedUnder } from '../../game/packs';
 import { pickLine } from '../../game/theme';
 import type { Leniency } from '../../game/types';
 import type { ClassAnswerRow, ClassView } from '../../party/class-types';
-import type { ClassHeard, ClassRefusal } from '../../party/class-link';
+import { DEAF_MS, type ClassHeard, type ClassRefusal } from '../../party/class-link';
 import { signSpoken } from '../../party/codes';
 import { fmtMetres, h } from '../../ui/dom';
 import { lenientNode } from '../../ui/lenient';
@@ -319,7 +319,11 @@ export class DiverAskScene extends Scene {
     }
     // The deep answers from the surface: hold the line until it does.
     this.parts.button.setAttribute('aria-busy', 'true');
-    this.pending = this.later(() => this.release(), 5000);
+    // No word back at all: the line stalled and is being dialled again. Say so, and keep the answer in the box to send again.
+    this.pending = this.later(() => {
+      this.release();
+      if (!this.gone && !this.locked && (this.blitz || !this.sealed.length)) this.note(this.w?.lineLost ?? 'The line to the surface is lost. Say it again when it comes back.');
+    }, DEAF_MS + 1000);
   }
 
   private release() {
