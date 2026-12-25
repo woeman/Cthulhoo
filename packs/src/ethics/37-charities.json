@@ -788,7 +788,8 @@
    "aliases": [
     "Band Aid",
     "USA for Africa",
-    "Farm Aid"
+    "Farm Aid",
+    "We Are the World"
    ],
    "tier": 2
   },
@@ -3097,10 +3098,6 @@
   },
   {
    "answer": "Band Aid 30",
-   "tier": 3
-  },
-  {
-   "answer": "We Are the World",
    "tier": 3
   },
   {

@@ -2,7 +2,7 @@ id: scary-words
 text: Give a word that means scary or frightening.
 category: language
 flavor: Eerie, uncanny, blood-curdling. The deep collects these words; it is described by most of them.
-rules: Any adjective meaning scary, frightening, creepy or horrifying.
+rules: Any word meaning scary, frightening, creepy or horrifying.
 ---
 1 Scary | Scarey | Scarry | Scary as
 1 Frightening | Frightning | Frighting
@@ -87,7 +87,7 @@ rules: Any adjective meaning scary, frightening, creepy or horrifying.
 4~ Terrific :: It once meant terrifying, before it meant great. The deep remembers.
 4~ Awesome :: It once meant full of awe and dread. The deep allows it.
 4 Creepy-crawly | Creepy crawly | Crawly
-6 Cyclopean :: Built of huge rough stones, as if by the Cyclopes. Lovecraft used it so often for R'lyeh's walls that it came to mean vast and terrifying.
+6 Cyclopean :: Built of huge rough stones, as if by the Cyclopes. Lovecraft used it again and again for the dread walls of sunken R'lyeh.
 x Fear | Scared | Afraid | Frightened | Terrified | Horror | Monster | Ghost :: That describes the one who is scared, or the thing itself. Which word means scary?
 # Widened 29 Nov 2026
 2+ Hair-raiser | Spine-tingler | Frightful / Frightfully | Terrorising / Terrorizing | Fear-inducing / Fear inducing | Panic-inducing / Panic inducing | Scaring | Spine-chiller | Goosebump-inducing / Goosebumps / Gives me goosebumps | Shuddersome | Shuddery | Bone-chiller

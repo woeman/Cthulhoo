@@ -2033,7 +2033,7 @@
         {"answer": "Long slip", "tier": 5},
         {"answer": "Seventh slip", "aliases": ["7th slip"], "tier": 5, "lore": "A seventh man in the cordon, set only when a team wants a wall of catchers."},
         {"answer": "Wide slip", "aliases": ["Wider slip"], "tier": 5, "lore": "A slip placed out on his own, wider than the cordon, between slip and gully."},
-        {"answer": "Long stop", "tier": 6, "lore": "Stood behind the wicketkeeper in cricket's early days, and faded away once keepers got better in the 1880s."},
+        {"answer": "Long stop", "tier": 4, "lore": "Stood behind the wicketkeeper in cricket's early days, and faded away once keepers got better in the 1880s."},
         {"answer": "Fly slip", "tier": 6, "lore": "Stands deep behind the slips, halfway to third man, for the edge that flies over the cordon."}
       ],
       "traps": [

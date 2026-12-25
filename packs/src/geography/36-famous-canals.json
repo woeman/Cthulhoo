@@ -156,7 +156,8 @@
    "aliases": [
     "Pontcysyllte Aqueduct",
     "Pontcysyllte",
-    "Ellesmere Canal"
+    "Ellesmere Canal",
+    "Ellesmere Port"
    ],
    "tier": 3
   },
@@ -620,10 +621,6 @@
    "tier": 3
   },
   {
-   "answer": "Ellesmere Port",
-   "tier": 3
-  },
-  {
    "answer": "Anderton Boat Lift",
    "tier": 3,
    "aliases": [
@@ -811,11 +808,11 @@
    ]
   },
   {
-   "answer": "Göta älv",
+   "answer": "Trollhätte Canal",
    "tier": 3,
    "aliases": [
-    "Trollhätte Canal",
-    "Trollhätte kanal"
+    "Trollhätte kanal",
+    "Göta älv"
    ]
   },
   {

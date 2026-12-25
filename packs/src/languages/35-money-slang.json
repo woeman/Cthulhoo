@@ -516,12 +516,13 @@
   {
    "answer": "Spondulicks",
    "aliases": [
+    "Spondulics",
     "Spondulix",
     "Spondoolies",
     "Spondoolicks",
     "Sponduliks"
    ],
-   "tier": 6,
+   "tier": 4,
    "lore": "An old American word for money from the 1850s. Nobody is quite sure where it came from, which the deep finds charming."
   },
   {
@@ -1030,22 +1031,19 @@
    ]
   },
   {
+   "answer": "Ooftish",
+   "aliases": [
+    "Oof"
+   ],
+   "tier": 6,
+   "lore": "Victorian slang for cash, from the Yiddish for 'on the table', where money was laid down. By the 1880s it had shrunk to plain 'oof'."
+  },
+  {
    "answer": "Pelf",
    "tier": 4
   },
   {
    "answer": "Mammon",
-   "tier": 4
-  },
-  {
-   "answer": "Oof",
-   "tier": 4,
-   "aliases": [
-    "Ooftish"
-   ]
-  },
-  {
-   "answer": "Spondulics",
    "tier": 4
   },
   {

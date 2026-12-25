@@ -353,7 +353,9 @@
    "tier": 3,
    "aliases": [
     "Zhou of Wu Zetian",
-    "Second Zhou"
+    "Second Zhou",
+    "Wu Zetian",
+    "Empress Wu"
    ]
   },
   {
@@ -477,7 +479,7 @@
     "Empire of China"
    ],
    "tier": 6,
-   "lore": "In 1915 the president Yuan Shikai declared himself emperor of a new dynasty, Hongxian. It lasted 83 days."
+   "lore": "In 1915 the president Yuan Shikai made himself emperor, with the era name Hongxian. He gave up the throne 83 days into 1916."
   },
   {
    "answer": "Taiping Heavenly Kingdom",
@@ -537,13 +539,6 @@
    "tier": 3,
    "aliases": [
     "Balhae"
-   ]
-  },
-  {
-   "answer": "Wu Zetian",
-   "tier": 3,
-   "aliases": [
-    "Empress Wu"
    ]
   },
   {

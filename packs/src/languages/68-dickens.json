@@ -142,7 +142,8 @@
   {
    "answer": "Barnaby Rudge",
    "aliases": [
-    "Barnaby Rudge book"
+    "Barnaby Rudge book",
+    "Barnaby"
    ],
    "tier": 2
   },
@@ -622,9 +623,8 @@
    "tier": 3
   },
   {
-   "answer": "Barnaby",
+   "answer": "Grip",
    "aliases": [
-    "Grip",
     "Grip the raven"
    ],
    "tier": 3,

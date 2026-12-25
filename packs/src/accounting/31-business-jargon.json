@@ -682,7 +682,7 @@
   },
   {
    "answer": "Brainstorm",
-   "tier": 4
+   "tier": 2
   },
   {
    "answer": "Blamestorming",
@@ -1787,10 +1787,9 @@
    ]
   },
   {
-   "answer": "Learn more",
+   "answer": "Let's connect",
    "tier": 3,
    "aliases": [
-    "Let's connect",
     "Let's talk",
     "Let's chat",
     "Let's discuss",

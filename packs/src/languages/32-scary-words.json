@@ -3,7 +3,7 @@
  "text": "Give a word that means scary or frightening.",
  "category": "language",
  "flavor": "Eerie, uncanny, blood-curdling. The deep collects these words; it is described by most of them.",
- "rules": "Any adjective meaning scary, frightening, creepy or horrifying.",
+ "rules": "Any word meaning scary, frightening, creepy or horrifying.",
  "answers": [
   {
    "answer": "Scary",
@@ -457,7 +457,7 @@
   {
    "answer": "Cyclopean",
    "tier": 6,
-   "lore": "Built of huge rough stones, as if by the Cyclopes. Lovecraft used it so often for R'lyeh's walls that it came to mean vast and terrifying."
+   "lore": "Built of huge rough stones, as if by the Cyclopes. Lovecraft used it again and again for the dread walls of sunken R'lyeh."
   },
   {
    "answer": "Hair-raiser",

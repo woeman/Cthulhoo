@@ -7,13 +7,13 @@ rules: Any card network, card, digital wallet, buy-now-pay-later firm or payment
 1 Visa | VISA | Visa card | Visa Debit | Visa Credit | Visa Electron | Visa Infinite | Visa Platinum | Visa Signature | Visa Gold | Visa prepaid | Viza | Visa gift card
 1 Mastercard | MasterCard | Master Card | Master | Mastercard Debit | Master card | Mastercard World | World Elite Mastercard | Mastercharge
 1 Maestro
-1 Cirrus
-1+ American Express / Amex Gold | Amex / AmEx / AMEX / Am Ex / Amex card | Centurion | Black Card / Amex Black
+3 Cirrus
+1+ American Express / Amex Gold | Amex / AmEx / AMEX / Am Ex / Amex card | Black Card / Amex Black
 1 PayPal | Paypal | Pay Pal | PayPal Pay Later
 1 Apple Pay | ApplePay | Apple Card | Apple Wallet | Apple Cash
 1 Afterpay | After Pay | Clearpay | Cash App Afterpay
 2 Google Pay | GooglePay | Google Wallet | G Pay | GPay | Android Pay | Google Pay Send | Google Wallet Pay | Tap to Pay
-2 Diners Club | Diners | Diners Club International | Diner's Club | Diners Club Card | Diners International :: In 1950 Frank McNamara forgot his wallet at a New York dinner. His cardboard Diners Club card is often called the first modern charge card.
+2 Diners Club | Diners | Diners Club International | Diner's Club | Diners Club Card | Diners International :: The story goes that Frank McNamara forgot his wallet at a New York dinner in 1949. His Diners Club card of 1950 is often called the first modern charge card.
 2 Discover | Discover Card | Discover Network | Discover It
 2 EFTPOS | Eftpos | eftpos | Eftpos Australia | Debit card | EFTPOS card | Savings card
 2 Interac
@@ -50,7 +50,7 @@ x Card | Credit card | A credit card | Debit | Bank card | Plastic | Tap | Conta
 3+ Tyro / Tyro EFTPOS | Adyen | Worldpay / WorldPay | Fiserv / First Data | Global Payments | Braintree | Checkout.com | Paddle | Mollie | Razorpay | PayU | Paysafe / Paysafecard / Paysafe card | Skrill | Neteller | Ecopayz | Payeer | POLi / POLi Payments | Australia Post Load&Go / Load&Go | Vanilla Visa / Vanilla card / Vanilla gift card | Prezzee / Prezzee card | Gift card / Gift cards / Coles Mastercard gift card | Woolworths Everyday / Everyday Pay / Everyday Rewards | Flybuys | Qantas Frequent Flyer | Velocity / Velocity Frequent Flyer | Monzo | Starling / Starling Bank | N26 | Chime | SoFi | Curve / Curve card | Paysend | Xoom | Azimo | Ria / Ria Money Transfer | Small World | Instarem
 3+ Cirrus network | Interlink | Pulse / PULSE network | NYCE | Accel | Shazam | Interac e-Transfer / e-Transfer | Faster Payments | Pay by Bank | Open Banking | SEPA / SEPA Instant | SWIFT / SWIFT transfer | Fedwire | ACH | Zelle Pay | RTP | FedNow | UPI Lite | BHIM / BHIM UPI | Paytm Wallet | PhonePe UPI | Google Pay India / GPay India | Amazon Pay India | MobiKwik | Freecharge | QRIS | ShopeePay / Shopee Pay | Lazada Wallet | LinkAja | Maya / PayMaya | Boost / Boost wallet | Momo / MoMo | ZaloPay | TrueMoney | Rabbit LINE Pay | Samsung Wallet Pay | Merpay | QUICPay | nanaco | WAON | PASMO | ICOCA | Yandex Pay / Yandex Money / YooMoney | Qiwi | SberPay | Mir Pay | M-Pesa Safaricom | MTN MoMo / MTN Mobile Money | Airtel Money | Orange Money | OPay | PalmPay | Chipper Cash | Mercado Pago / MercadoPago | PicPay | Nubank / Nu | PagSeguro / PagBank | Rappi Pay | Nequi | Daviplata | Yape | Plin | Ualá / Uala | OXXO / Oxxo Pay | Boleto / Boleto Bancário
 3+ Ethereum / Ether / ETH | Litecoin | Dogecoin / Doge | Tether / USDT | USDC / USD Coin | Ripple / XRP | Solana | Monero | Kraken | Lightning Network / Lightning | e-CNY / Digital yuan / Digital renminbi | Digital pound / Digital euro / CBDC
-3+ Carte Blanche | Sears card / Sears Discover | Eurocard | Interbank | Chargex | Barclaycard Visa | Optima | Blue from American Express / Amex Blue | Black Amex / Amex Centurion
+3+ Carte Blanche | Sears card / Sears Discover | Eurocard | Interbank | Chargex | Barclaycard Visa | Optima | Blue from American Express / Amex Blue | Black Amex / Amex Centurion / Centurion
 3+ Myer card / Myer one / MYER one | David Jones card / David Jones Amex | Harvey Norman card / GE card | Kmart Pay / Kmart card | Bunnings PowerPass / PowerPass | Target REDcard / Redcard | Costco card / Costco membership | Amazon card / Amazon Prime card / Amazon Store Card | Apple Card Titanium | Uber Cash | Uber Eats | DoorDash | Starbucks card / Starbucks app | PayPal Honey | Afterpay Plus | Latitude 28 Degrees | Coles card / Coles Pay | Woolworths Pay / Everyday Pay Woolworths | Ampol / Ampol card | Shell card / Shell Card | Caltex StarCard / StarCard | Motorpass / MotorPass | WEX
 3+ Cashrewards | ShopBack | Rakuten / Rakuten Cashback | PayPass / Mastercard PayPass | payWave / Visa payWave | Laybuy NZ | Genoapay | Q Card / Q Mastercard | Farmers card | Gem Visa NZ | Kiwibank | ASB | Westpac NZ | BNZ | Paymark | Windcave / Payment Express | POLi NZ | Prezzy card / Prezzy
 3+~ Bitcoin ATM / Crypto ATM | ATM / Cash machine / Hole in the wall / Cashpoint / Redi teller / Redi Teller / Handybank :: A machine for paying, if not a brand. Counted.

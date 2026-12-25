@@ -2,7 +2,7 @@ id: famous-paintings
 text: Name a famous painting.
 category: culture
 flavor: Oils, frames and eyes that follow you. The deep keeps a gallery of things that sank on the way to auction.
-rules: Any well-known painting, by its title or the name it is commonly known by.
+rules: Any well-known painting or famous print, by its title or the name it is commonly known by.
 ---
 1 Mona Lisa | La Gioconda | La Joconde | Monalisa | Mona Liza | Gioconda | Joconde | Portrait of Lisa Gherardini | Lisa Gherardini | Monna Lisa
 1 The Starry Night | Starry Night | Starry Starry Night | The Starry Night Van Gogh
