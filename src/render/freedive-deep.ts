@@ -7,6 +7,7 @@
 import type { CreatureKind, Ornament } from '../game/freedive';
 import type { Ink } from './freedive-ink';
 import { hueTurn } from './freedive-ink';
+import { drawBelowCreature, drawBelowOrnament } from './freedive-below';
 import type { RGB } from './palette';
 
 const TAU = Math.PI * 2;
@@ -99,6 +100,10 @@ export function drawDeepOrnament(ink: Ink, kind: Ornament['kind'] | 'creature', 
       return reef(ink, k, r, T, fade);
     case 'coldreef':
       return coldreef(ink, k, r, T, fade);
+    case 'creature':
+      return;
+    default:
+      drawBelowOrnament(ink, kind, k, seed, T, fade, span);
   }
 }
 
@@ -696,6 +701,8 @@ export function drawDeepCreature(ink: Ink, kind: CreatureKind, k: number, seed: 
       return puppet(ink, k, T);
     case 'echo':
       return echo(ink, k, T);
+    default:
+      drawBelowCreature(ink, kind, k, T);
   }
 }
 

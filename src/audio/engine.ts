@@ -43,6 +43,9 @@ export interface SoundOptions {
 
 // ------------------------------------------------------------------ shapes and tuning
 
+/** The Free Dive zones' own voices (see setZoneVoice). */
+export type ZoneVoiceKind = 'bells' | 'wind' | 'glass' | 'reverse' | 'hush' | 'lung' | 'choir';
+
 const NOTE = (midi: number) => 440 * Math.pow(2, (midi - 69) / 12);
 const clamp01 = (v: number) => (v < 0 ? 0 : v > 1 ? 1 : v);
 /** Smoothstep from a to b; b < a gives a falling edge. */
@@ -145,6 +148,8 @@ const CHORD = {
 /** [ratio to the prime, amplitude, share of the decay] */
 type Partials = ReadonlyArray<readonly [number, number, number]>;
 /** A cast bell, in tune. */
+/** Wet glass: a clean fundamental and two high, quick inharmonic partials. */
+const GLASS: Partials = [[1, 1, 1], [2.76, 0.28, 0.4], [5.4, 0.09, 0.2]];
 const BELL: Partials = [[0.5, 0.35, 1], [1, 1, 0.8], [1.183, 0.45, 0.5], [1.5, 0.3, 0.42], [2, 0.42, 0.32], [2.66, 0.16, 0.2], [3.01, 0.1, 0.15]];
 /** The bell buoy: the same shape with slightly wrong partials. */
 const BUOY: Partials = [[0.5, 0.3, 1], [1, 1, 0.8], [1.21, 0.42, 0.46], [1.53, 0.3, 0.4], [2.03, 0.55, 0.3], [2.79, 0.3, 0.18], [3.4, 0.15, 0.12]];
@@ -453,6 +458,10 @@ export class Sound {
   private abyssLevel = 0;
   private abyssKit: Kit | null = null;
   private abyssGain: GainNode | null = null;
+  private zoneVoiceKind: ZoneVoiceKind | null = null;
+  private zoneVoiceKit: Kit | null = null;
+  private zoneVoiceGain: GainNode | null = null;
+  private zoneVoiceNext = 0;
   private tension = 0;
   private muted = false;
   private hidden = false;
@@ -955,6 +964,162 @@ export class Sound {
       this.abyssKit = null;
       this.abyssGain = null;
     }
+  }
+
+  /**
+   * Free Dive: the zone's own voice, under the bed. Call it every frame with the
+   * zone you are in; it changes over slowly when the zone does, and between calls
+   * it schedules its own sparse events (a far bell, a glass note, a breath).
+   */
+  setZoneVoice(kind: ZoneVoiceKind | null) {
+    if (!this.built || !this.ctx) {
+      this.zoneVoiceKind = kind;
+      return;
+    }
+    const now = this.ctx.currentTime;
+    if (kind !== this.zoneVoiceKind) {
+      this.zoneVoiceKind = kind;
+      if (this.zoneVoiceKit) {
+        const k = this.zoneVoiceKit;
+        this.zoneVoiceGain?.gain.setTargetAtTime(0, now, 1.2);
+        k.stop(now + 6);
+        k.release();
+        this.zoneVoiceKit = null;
+        this.zoneVoiceGain = null;
+      }
+      this.zoneVoiceNext = now + 2 + this.rand() * 3;
+      if (kind === 'wind') {
+        // wind through a crack too narrow to see: pink noise in a narrow, wandering band
+        const k = new Kit(this.ctx, this.rand);
+        const g = k.gain(0);
+        const bp = k.filter('bandpass', 420, 7);
+        k.lfo(0.07, 260, bp.frequency, now);
+        const swell = k.gain(0.6);
+        k.lfo(0.11, 0.4, swell.gain, now);
+        k.noise(this.pink, now).connect(bp).connect(swell).connect(g);
+        g.connect(this.bed);
+        g.connect(k.gain(0.8)).connect(this.bedWet);
+        g.gain.setTargetAtTime(0.09, now, 2);
+        this.zoneVoiceKit = k;
+        this.zoneVoiceGain = g;
+      }
+      return;
+    }
+    if (!kind || now < this.zoneVoiceNext || !this.audible() || this.voices >= this.voiceCap) return;
+    const t = now + 0.05;
+    const pick = <T,>(xs: readonly T[]) => xs[Math.floor(this.rand() * xs.length)];
+    switch (kind) {
+      case 'bells': {
+        // a bell that sank, far off, finishing its note
+        this.bell(t, NOTE(pick([38, 41, 43, 46, 50])), 0.045, 7, BELL, { pan: this.rand() * 1.6 - 0.8, wet: 1.1 });
+        this.zoneVoiceNext = now + 5 + this.rand() * 7;
+        break;
+      }
+      case 'glass': {
+        // a glass column, struck by the current
+        const n = pick([79, 83, 86, 88, 91, 95]);
+        this.bell(t, NOTE(n), 0.02, 3.5, GLASS, { pan: this.rand() * 1.6 - 0.8, wet: 1 });
+        if (this.rand() < 0.4) this.bell(t + 0.35 + this.rand() * 0.4, NOTE(n + pick([-5, 3, 7])), 0.014, 3, GLASS, { pan: this.rand() * 1.6 - 0.8, wet: 1 });
+        this.zoneVoiceNext = now + 2.5 + this.rand() * 5;
+        break;
+      }
+      case 'reverse': {
+        this.reversedSwell(t, NOTE(pick([45, 48, 52, 55])), 2.2 + this.rand() * 1.5);
+        this.zoneVoiceNext = now + 6 + this.rand() * 5;
+        break;
+      }
+      case 'hush': {
+        // a heart, far too slow, and almost nothing else
+        this.thump(t, 0.1, this.bed);
+        this.thump(t + 0.34, 0.06, this.bed);
+        this.zoneVoiceNext = now + 2.3 + this.rand() * 0.4;
+        break;
+      }
+      case 'lung': {
+        // the seven-second breath of something that has not noticed you yet
+        this.breathe(t, 0.07, 6.4, this.bed);
+        this.zoneVoiceNext = now + 7;
+        break;
+      }
+      case 'choir': {
+        this.chord(t, pick([[50, 57], [45, 52, 57], [43, 50, 55]] as const), 0.045, 7, { vowel: VOWEL.oo, attack: 2.5, wet: 1, dest: this.bed, wetDest: this.bedWet });
+        this.zoneVoiceNext = now + 9 + this.rand() * 6;
+        break;
+      }
+      case 'wind': {
+        // and now and then, a whistle in it
+        const k = this.voice();
+        const o = k.osc('sine', 980, t, t + 3.2);
+        o.frequency.setValueAtTime(980, t);
+        o.frequency.exponentialRampToValueAtTime(690, t + 3);
+        const g = k.gain(0);
+        this.pluck(g.gain, t, 1.2, 0.012, 1.9);
+        o.connect(g).connect(k.pan(this.rand() * 1.4 - 0.7)).connect(this.bed);
+        g.connect(k.gain(0.9)).connect(this.bedWet);
+        k.release();
+        this.zoneVoiceNext = now + 11 + this.rand() * 9;
+        break;
+      }
+    }
+  }
+
+  /** A sound played backwards: it swells out of nothing and stops dead. */
+  private reversedSwell(t: number, f: number, dur: number) {
+    const k = this.voice();
+    const g = k.gain(0);
+    g.gain.setValueAtTime(1e-4, t);
+    g.gain.exponentialRampToValueAtTime(0.05, t + dur);
+    g.gain.linearRampToValueAtTime(0, t + dur + 0.04);
+    for (const r of [1, 2, 3.01]) k.osc('sine', f * r, t, t + dur + 0.06).connect(k.gain(1 / (r * r))).connect(g);
+    const n = k.noise(this.pink, t, t + dur + 0.06, 0.7);
+    const bp = k.filter('bandpass', f * 4, 2);
+    n.connect(bp).connect(k.gain(0.5)).connect(g);
+    const p = k.pan(this.rand() * 1.4 - 0.7);
+    g.connect(p).connect(this.bed);
+    p.connect(k.gain(1)).connect(this.bedWet);
+    k.release();
+  }
+
+  /** Glass singing higher and higher, for secs, then breaking. */
+  glassRise(secs: number) {
+    if (!this.audible()) return;
+    const t = this.at(0.02);
+    const k = this.voice();
+    const g = k.gain(0);
+    g.gain.setValueAtTime(0, t);
+    g.gain.linearRampToValueAtTime(0.05, t + secs * 0.9);
+    g.gain.linearRampToValueAtTime(0, t + secs + 0.02);
+    for (const [f, d] of [[880, 0], [883, 0], [1320, 3]] as const) {
+      const o = k.osc('sine', f, t, t + secs + 0.05, d);
+      o.frequency.setValueAtTime(f, t);
+      o.frequency.exponentialRampToValueAtTime(f * 2.2, t + secs);
+      o.connect(g);
+    }
+    g.connect(this.ui);
+    g.connect(k.gain(0.8)).connect(this.verb);
+    // and the break: a bright crash of noise, then little falling glints
+    const c = k.noise(this.pink, t + secs, t + secs + 1.4, 1.6);
+    const hp = k.filter('highpass', 2600, 0.7);
+    const cg = k.gain(0);
+    this.pluck(cg.gain, t + secs, 0.005, 0.22, 1.2);
+    c.connect(hp).connect(cg).connect(this.ui);
+    cg.connect(k.gain(0.7)).connect(this.verb);
+    k.release();
+    for (let i = 0; i < 6; i++) this.bell(t + secs + 0.1 + i * (0.08 + this.rand() * 0.12), NOTE(84 + Math.floor(this.rand() * 14)), 0.02, 1.2, GLASS, { pan: this.rand() * 1.6 - 0.8, wet: 0.7 });
+  }
+
+  /** Every sound stops for secs, as if the sea had put its hand over your ears. */
+  silence(secs: number) {
+    if (!this.built || !this.ctx) return;
+    this.duck(this.at(0.02), 38, Math.max(0.5, secs), 0.15);
+  }
+
+  /** Something breathes in, long and slow, with you inside it. */
+  inhale(secs: number) {
+    if (!this.audible()) return;
+    const t = this.at(0.02);
+    this.breathe(t, 0.16, secs, this.bed);
+    this.lowSwell(t + 0.2, 0.1, secs * 0.8);
   }
 
   /** The deep moves: a long low roll of brown noise and a sub swell, from somewhere off to one side. */

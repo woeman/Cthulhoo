@@ -1,26 +1,57 @@
 import { describe, expect, it } from 'vitest';
-import { AMBIENT_WHISPERS, BUILT_ZONES, CREATURES, HOSTILE_LINES, ZONES, artZoneAt, backdropDepth, dragMetres, due, meet, mutationAt, patchAt, pressureAt, surfaced, totalWhispers, whisperCount, zoneLabel } from '../src/game/freedive';
+import { AMBIENT_WHISPERS, BUILT_TO, BUILT_ZONES, CREATURES, HAZARD_LINES, HOSTILE_LINES, REEF_AT, ZONES, oracleLine, artZoneAt, backdropDepth, dragMetres, due, meet, mutationAt, patchAt, pressureAt, surfaced, totalWhispers, whisperCount, zoneLabel } from '../src/game/freedive';
 import type { FreeDiveKept } from '../src/game/storage';
 
 const empty = (): FreeDiveKept => ({ best: 0, bestOn: null, swum: 0, dives: 0, met: {}, ambient: [], pages: [] });
 
 describe('Free Dive', () => {
-  it('has ten zones of a kilometre each, all built', () => {
-    expect(ZONES).toHaveLength(10);
-    ZONES.forEach((z, i) => expect([z.top, z.bottom]).toEqual([i * 1000, (i + 1) * 1000]));
-    expect(BUILT_ZONES.map((z) => z.n)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+  it('has sixteen zones of a kilometre each, all built, the reef at 10 km among them', () => {
+    expect(ZONES).toHaveLength(16);
+    ZONES.forEach((z, i) => expect([z.top, z.bottom, z.n]).toEqual([i * 1000, (i + 1) * 1000, i + 1]));
+    expect(BUILT_ZONES.map((z) => z.n)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]);
+    expect(REEF_AT).toBe(10_000);
+    expect(BUILT_TO).toBe(16_000);
+  });
+
+  it('gives each zone below the city its own sound, hazard and colours', () => {
+    const below = ZONES.filter((z) => z.top >= REEF_AT);
+    expect(below).toHaveLength(6);
+    expect(new Set(below.map((z) => z.voice)).size).toBe(6);
+    expect(new Set(below.map((z) => z.hazard)).size).toBe(6);
+    for (const z of below) {
+      expect(HAZARD_LINES[z.hazard!].warn).toBeTruthy();
+      expect(HAZARD_LINES[z.hazard!].ok).toBeTruthy();
+      expect(CREATURES.some((c) => c.zone === z.n && c.oracle)).toBe(true);
+    }
+    expect(new Set(below.map((z) => mutationAt(z.top + 500).hue)).size).toBe(6);
+  });
+
+  it('tells of other days, giving the past away and only the first letter of what is to come', () => {
+    expect(oracleLine('Name a moon of Jupiter.', 'Callisto', -1)).toBe('Yesterday the surface was asked: Name a moon of Jupiter. Almost no one thought of Callisto. I did.');
+    const ahead = oracleLine('Name a moon of Jupiter?', 'callisto', 3);
+    expect(ahead).toContain('In three days the surface will be asked: Name a moon of Jupiter.');
+    expect(ahead).toContain('begins with C');
+    expect(ahead).not.toMatch(/callisto/i);
+    expect(oracleLine('Q', 'A', 1)).toMatch(/^Tomorrow/);
+    expect(oracleLine('Q', 'A', -9)).toMatch(/^Nine days ago/);
+  });
+
+  it('gives every creature a unique id and the hostiles below the city a way to come', () => {
+    expect(new Set(CREATURES.map((c) => c.id)).size).toBe(CREATURES.length);
+    for (const c of CREATURES.filter((x) => x.zone > 10 && x.hostile)) expect(c.attack).toBeTruthy();
   });
 
   it('draws only built zones, at any depth', () => {
-    for (const d of [0, 999, 1000, 2500, 7300, 25_000]) expect(artZoneAt(d).built).toBe(true);
+    for (const d of [0, 999, 1000, 2500, 7300, 12_500, 25_000]) expect(artZoneAt(d).built).toBe(true);
     expect(zoneLabel(500).dreamt).toBe(false);
     expect(zoneLabel(3500).dreamt).toBe(false);
-    expect(zoneLabel(14_500).dreamt).toBe(true);
+    expect(zoneLabel(14_500)).toMatchObject({ name: 'The Hush', dreamt: false });
+    expect(zoneLabel(16_500).dreamt).toBe(true);
   });
 
-  it('names the deep past 10 km differently, kilometre by kilometre', () => {
+  it('names the deep past 16 km differently, kilometre by kilometre', () => {
     const names = new Set<string>();
-    for (let km = 10; km < 60; km++) names.add(zoneLabel(km * 1000 + 500).name);
+    for (let km = 16; km < 66; km++) names.add(zoneLabel(km * 1000 + 500).name);
     expect(names.size).toBeGreaterThan(30);
   });
 

@@ -531,6 +531,22 @@
   filter: blur(1.5px);
 }
 
+/* below the city: what the zones themselves do */
+/* the Hanging Bells: be still while the bell tolls */
+.fd-hz-toll .fd-veil {
+  opacity: 0.55;
+}
+
+/* the Lampless Reach: the plates and the moving pictures go dark with the lamp */
+.fd-hz-lampout .fd-vista,
+.fd-hz-lampout .fd-beast,
+.fd-hz-lampout .fd-reel {
+  filter: brightness(0.12) !important;
+  transition: filter 1.2s ease;
+}
+
+/* the Upside Sea, the Hush and the Lung turn, drain and swell the ink from the screen's own frame (src/screens/freedive.ts, deepen) */
+
 /* surfaced */
 .fd-card {
   position: absolute;
