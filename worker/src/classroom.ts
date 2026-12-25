@@ -170,7 +170,7 @@ export class Classroom extends DurableObject<Env> {
       const id = String(msg.id ?? '');
       const known = room.seats.some((s) => s.id === id);
       // Coming back to a sign whose class has since been given to strangers.
-      if (msg.rejoin === true && !known) return this.hangUp(ws, 'gone', 'That class has ended.');
+      if (msg.rejoin === true && !known && !room.banned.includes(id)) return this.hangUp(ws, 'gone', 'That class has ended.');
       const res = takeSeat(room, id, msg.name, now);
       if (!res.ok) return this.hangUp(ws, res.code, res.message);
       ws.serializeAttachment({ id: res.seat.id } satisfies Attachment);

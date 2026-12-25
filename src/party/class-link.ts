@@ -66,6 +66,12 @@ export interface ClassLinkLike {
 
 const FINAL: ClassErrorCode[] = ['gone', 'full', 'name', 'host', 'removed'];
 const PING_MS = 25_000;
+/**
+ * An answer the relay has not replied to in this long means the line has
+ * stalled without closing (school wifi hopping between access points does
+ * this): the socket still looks open, so it is dropped and dialled again.
+ */
+export const DEAF_MS = 4000;
 
 /** The small news the relay sends between pages, folded into the view a device already holds. */
 export function foldClassNews(view: ClassView, msg: Exclude<ClassServerMsg, { t: 'view' | 'heard' | 'refused' | 'error' }>): ClassView {
@@ -93,6 +99,9 @@ export class ClassLink implements ClassLinkLike {
   private retry = 0;
   private ping = 0;
   private done = false;
+  /** When the relay last said anything at all (a pong counts). */
+  private heardAt = 0;
+  private deaf = 0;
   private onWake = () => {
     if (document.visibilityState === 'visible' && !this.done && this.ws?.readyState !== WebSocket.OPEN) this.reconnect(0);
   };
@@ -115,6 +124,15 @@ export class ClassLink implements ClassLinkLike {
   send(msg: ClassClientMsg): boolean {
     if (this.ws?.readyState !== WebSocket.OPEN) return false;
     this.ws.send(JSON.stringify(msg));
+    // Every answer gets a reply: if none comes, the line is dead however open it looks.
+    if (msg.t === 'say' && !this.deaf) {
+      const sentAt = Date.now();
+      const ws = this.ws;
+      this.deaf = window.setTimeout(() => {
+        this.deaf = 0;
+        if (this.ws === ws && !this.done && this.heardAt < sentAt) this.reconnect(0);
+      }, DEAF_MS);
+    }
     return true;
   }
 
@@ -151,6 +169,7 @@ export class ClassLink implements ClassLinkLike {
       this.ping = window.setInterval(() => ws.readyState === WebSocket.OPEN && ws.send('ping'), PING_MS);
     };
     ws.onmessage = (e) => {
+      if (this.ws === ws) this.heardAt = Date.now();
       if (e.data === 'pong' || typeof e.data !== 'string') return;
       let msg: ClassServerMsg;
       try {
@@ -219,7 +238,9 @@ export class ClassLink implements ClassLinkLike {
 
   private stop() {
     clearInterval(this.ping);
+    clearTimeout(this.deaf);
     this.ping = 0;
+    this.deaf = 0;
   }
 
   private setStatus(s: LinkStatus) {
