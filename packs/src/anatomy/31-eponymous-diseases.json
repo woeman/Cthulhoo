@@ -684,6 +684,9 @@
   },
   {
    "answer": "Stendhal syndrome",
+   "aliases": [
+    "Florence syndrome"
+   ],
    "tier": 6,
    "lore": "Named after the French writer Stendhal, who felt faint and dizzy on seeing the art of Florence in 1817. Visitors there still report it."
   },
@@ -756,10 +759,6 @@
   },
   {
    "answer": "Paris syndrome",
-   "tier": 3
-  },
-  {
-   "answer": "Florence syndrome",
    "tier": 3
   },
   {
@@ -987,10 +986,10 @@
    "tier": 3
   },
   {
-   "answer": "Hürthle cell",
+   "answer": "Hürthle cell carcinoma",
    "tier": 3,
    "aliases": [
-    "Hurthle cell carcinoma"
+    "Hürthle cell"
    ]
   },
   {

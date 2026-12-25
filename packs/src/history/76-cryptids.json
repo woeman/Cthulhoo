@@ -3,7 +3,7 @@
  "text": "Name a cryptid: a creature some people swear is real.",
  "category": "myth",
  "flavor": "Blurry photos, big footprints, a shape in the lake. The deep knows which ones are real. It isn't telling.",
- "rules": "Any creature from folklore or modern sightings whose existence is claimed but unproven, by name.",
+ "rules": "Any creature from folklore or modern sightings whose existence is or once was claimed but unproven, by name.",
  "answers": [
   {
    "answer": "Loch Ness Monster",
@@ -70,7 +70,8 @@
   {
    "answer": "Mothman",
    "aliases": [
-    "Mothman of Point Pleasant"
+    "Mothman of Point Pleasant",
+    "Mothman Prophecies"
    ],
    "tier": 2
   },
@@ -838,10 +839,6 @@
    ]
   },
   {
-   "answer": "Mothman Prophecies",
-   "tier": 3
-  },
-  {
    "answer": "Indrid Cold",
    "tier": 3,
    "aliases": [
@@ -1173,6 +1170,13 @@
    ]
   },
   {
+   "answer": "Vampire",
+   "aliases": [
+    "Vampires"
+   ],
+   "tier": 2
+  },
+  {
    "answer": "Barghest",
    "tier": 4
   },
@@ -1349,10 +1353,8 @@
    "reason": "A creature of myth, but hardly anyone swears it is real today."
   },
   {
-   "answer": "Vampire",
+   "answer": "Zombie",
    "aliases": [
-    "Vampires",
-    "Zombie",
     "Zombies"
    ],
    "reason": "A creature of horror stories, not one people go out hunting for."

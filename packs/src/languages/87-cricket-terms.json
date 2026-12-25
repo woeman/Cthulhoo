@@ -3,7 +3,7 @@
  "text": "Name a way to get out in cricket, or a cricket term.",
  "category": "sport",
  "flavor": "Ducks, googlies and silly mid-off. The deep has been out for a golden duck more than once.",
- "rules": "Any way of being dismissed in cricket, or any word or phrase from the game, apart from fielding positions.",
+ "rules": "Any way of being dismissed in cricket, or any word or phrase from the game, fielding positions included.",
  "answers": [
   {
    "answer": "Bowled",
@@ -900,7 +900,7 @@
   },
   {
    "answer": "Timed out",
-   "tier": 6,
+   "tier": 4,
    "lore": "A batter must be ready within minutes of a wicket falling. In 2023 Angelo Mathews became the first man in men's international cricket given out this way."
   },
   {
@@ -1930,7 +1930,7 @@
     "ComBat",
     "Aluminum bat"
    ],
-   "tier": 4,
+   "tier": 6,
    "lore": "Dennis Lillee walked out with one in a 1979 Test. England complained, umpires argued, and Lillee threw it away. Bats must be wood ever since."
   },
   {

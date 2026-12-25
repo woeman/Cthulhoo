@@ -4162,7 +4162,7 @@
         {"answer": "Megapiranha", "tier": 5},
         {"answer": "Blackspotted Croaker", "aliases": ["Protonibea diacanthus"], "tier": 5},
         {"answer": "Sergeant Baker", "tier": 5},
-        {"answer": "Fingermark", "aliases": ["Golden snapper", "Fingermark bream"], "tier": 5, "lore": "A northern Australian snapper with a dark thumbprint below each eye."},
+        {"answer": "Fingermark", "aliases": ["Golden snapper", "Fingermark bream"], "tier": 5, "lore": "A northern Australian snapper with a dark thumbprint-like blotch high on each side of its body."},
         {"answer": "Venus tuskfish", "aliases": ["Bluebone", "Blue tuskfish"], "tier": 5},
         {"answer": "Bony bream", "aliases": ["Bony herring"], "tier": 5},
         {"answer": "Grey Mackerel", "aliases": ["Broad-barred mackerel", "Broadbarred Spanish mackerel", "Scomberomorus semifasciatus"], "tier": 5, "lore": "A mackerel of northern Australia's coastal waters, with faint grey bars down its sides."},

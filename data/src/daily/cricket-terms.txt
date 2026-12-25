@@ -2,7 +2,7 @@ id: cricket-terms
 text: Name a way to get out in cricket, or a cricket term.
 category: sport
 flavor: Ducks, googlies and silly mid-off. The deep has been out for a golden duck more than once.
-rules: Any way of being dismissed in cricket, or any word or phrase from the game, apart from fielding positions.
+rules: Any way of being dismissed in cricket, or any word or phrase from the game, fielding positions included.
 ---
 1 Bowled | Bowled out | Clean bowled | Knocked over
 1 Caught | Caught out | Caught behind | Catch | Caught and bowled | C&B | Caught at slip | Caught in the deep
@@ -95,7 +95,7 @@ rules: Any way of being dismissed in cricket, or any word or phrase from the gam
 4+ Backyard cricket / Street cricket / Beach cricket / Tippity run | Tip and run / Tippy-go
 3 Leg theory | Leg trap | Bodyline | Fast leg theory
 3 Tea | Lunch | Drinks break | Drinks | Stumps drawn | Close of play
-6 Timed out :: A batter must be ready within minutes of a wicket falling. In 2023 Angelo Mathews became the first man in men's international cricket given out this way.
+4 Timed out :: A batter must be ready within minutes of a wicket falling. In 2023 Angelo Mathews became the first man in men's international cricket given out this way.
 2+ Slips / Slip / Slip cordon / First slip / Second slip / Third slip / Fourth slip | Gully | Point / Backward point / Cover point / Deep backward point | Mid-off / Mid off | Mid-on / Mid on | Square leg / Backward square leg | Fine leg / Deep fine leg | Third man / Short third man | Cover / Covers / Extra cover / Short cover / Covers on / Covers off | Silly point | Silly mid-off / Silly mid off | Short leg / Bat pad / Forward short leg | Mid-wicket / Midwicket / Deep midwicket | Long on | Long off | Deep square leg | Long leg | Wicketkeeper / Keeper / Wicket-keeper | Leg slip | Fly slip | Cow corner
 x Cricket :: That is the game itself. Which term?
 # Widened 29 Nov 2026
@@ -114,7 +114,7 @@ x Cricket :: That is the game itself. Which term?
 3+ Ranji Trophy | Zooter | Teesra | Mystery spin / Mystery spinner / Mystery ball | Rough / Footmarks | Outfield | Inside out / Inside-out shot | Through the gate / Bowled through the gate | Played on / Chopped on / Dragged on
 3+ Soft signal | Benefit of the doubt | Dead ball | Groundsman / Curator / Pitch curator | Super sopper | Fielding circle / 30-yard circle / Thirty-yard circle / Inner ring / Fielding restrictions | Debut / Debutant
 3+ Sweet spot / Middle of the bat / Meat of the bat | Toe of the bat / Toe | Splice | Bat handle / Handle | Blade | Shoulder of the bat | Bat grip / Grip | Linseed oil | Knocking in / Knock in / Knocking in the bat | Mongoose bat | Cricket jumper / Cricket sweater
-4 Aluminium bat | ComBat | Aluminum bat :: Dennis Lillee walked out with one in a 1979 Test. England complained, umpires argued, and Lillee threw it away. Bats must be wood ever since.
+6 Aluminium bat | ComBat | Aluminum bat :: Dennis Lillee walked out with one in a 1979 Test. England complained, umpires argued, and Lillee threw it away. Bats must be wood ever since.
 3+ Tape ball / Tape-ball cricket | Tennis ball cricket | Indoor cricket | French cricket | Kanga cricket | Last man stands | Six and out | One hand one bounce | Electric wicket / Auto wicket keeper / Automatic wicketkeeper | Wheelie bin / Wheelie bin wicket | Esky / Esky wicket | Can't get out first ball / Can't be out first ball | Hit and giggle / Slog and giggle
 3+ Skier / Skied / Sky ball | Dolly / Dolly catch / Sitter | Dropped catch / Drop / Grassed / Put down / Butterfingers | Boundary catch / Relay catch | Screamer / Blinder / Worldie | Direct hit / Shy at the stumps | Backing up
 3~ Yes no wait sorry :: The four calls of a run-out in the making. The deep has heard them all. Counted.

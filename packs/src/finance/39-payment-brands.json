@@ -39,7 +39,7 @@
   },
   {
    "answer": "Cirrus",
-   "tier": 1
+   "tier": 3
   },
   {
    "answer": "American Express",
@@ -54,10 +54,6 @@
    "aliases": [
     "Amex card"
    ]
-  },
-  {
-   "answer": "Centurion",
-   "tier": 1
   },
   {
    "answer": "Black Card",
@@ -111,7 +107,7 @@
     "Diners International"
    ],
    "tier": 2,
-   "lore": "In 1950 Frank McNamara forgot his wallet at a New York dinner. His cardboard Diners Club card is often called the first modern charge card."
+   "lore": "The story goes that Frank McNamara forgot his wallet at a New York dinner in 1949. His Diners Club card of 1950 is often called the first modern charge card."
   },
   {
    "answer": "Discover",
@@ -1586,7 +1582,8 @@
    "answer": "Black Amex",
    "tier": 3,
    "aliases": [
-    "Amex Centurion"
+    "Amex Centurion",
+    "Centurion"
    ]
   },
   {

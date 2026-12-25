@@ -5813,7 +5813,7 @@
         {"answer": "Adrastus of Aphrodisias", "tier": 5, "lore": "A Peripatetic of the second century AD who wrote on the order of Aristotle's works."},
         {"answer": "Stephanus of Alexandria", "tier": 5, "lore": "The last great Alexandrian commentator on Plato and Aristotle, around AD 600."},
         {"answer": "Theodorus of Asine", "tier": 5, "lore": "A Neoplatonist of the fourth century AD, a pupil of Iamblichus."},
-        {"answer": "Ctesibius", "aliases": ["Ctesibius of Alexandria", "Ktesibios"], "tier": 5, "lore": "The inventor of Alexandria who built the first water clocks and force pumps, in the third century BC."},
+        {"answer": "Ctesibius", "aliases": ["Ctesibius of Alexandria", "Ktesibios"], "tier": 5, "lore": "The inventor of Alexandria who greatly improved the water clock and built force pumps, in the third century BC."},
         {"answer": "Cratylus", "tier": 6, "lore": "He outdid Heraclitus: you can't step into the same river even once. In the end, Aristotle says, he only wagged his finger."},
         {"answer": "Diogenes of Oenoanda", "aliases": ["Diogenes of Oinoanda"], "tier": 6, "lore": "An Epicurean who had his master's teachings carved on a vast stone wall in his Anatolian town, for passers-by to read."}
       ],

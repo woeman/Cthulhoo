@@ -68,7 +68,7 @@ rules: Any slang or informal word for money, cash or a particular note or sum, f
 4 Megabucks | Big bucks | Mega bucks
 4~ Cha-ching | Ka-ching | Kerching :: The sound rather than the money. The deep allows it.
 4 Brass razoo | Razoo | A brass razoo
-6 Spondulicks | Spondulix | Spondoolies | Spondoolicks | Sponduliks :: An old American word for money from the 1850s. Nobody is quite sure where it came from, which the deep finds charming.
+4 Spondulicks | Spondulics | Spondulix | Spondoolies | Spondoolicks | Sponduliks :: An old American word for money from the 1850s. Nobody is quite sure where it came from, which the deep finds charming.
 x Money | Currency | Dollar | Dollars | Pound | Pounds | Euro | Note | Notes :: The proper word, not slang. Give the deep some slang.
 # Widened 29 Nov 2026
 2+ Dinero | Dollars and cents / Dollaz / Dollas
@@ -82,7 +82,8 @@ x Money | Currency | Dollar | Dollars | Pound | Pounds | Euro | Note | Notes :: 
 3+ Cheddar cheese | Stacks / Stack / Fat stacks | Racks on racks | Blue faces / Blue strips | Hunnids / Hundos / Hunnies | Big ones / Big one | Fetty / Fetti | Guala / Gwala | Kale | Cake | Dead presidents | Franklins / Franklin | Grant / Grants | Jacksons / Jackson | Lincolns | Washingtons | Hamiltons
 3+ Sats | Ching / Chang | Brass monkey | Lettuce leaves / Leaves | Long green | Greenery
 3+ Ready money / Ready cash | Spending money | Petty cash | Walking-around money / Walking around money | Slush fund | Dough-re-mi / Do re mi / Doremi | Iron / Iron horse
-4+ Pelf | Mammon | Oof / Ooftish | Spondulics | Blunt | Rivets | Dust / Gold dust | Shiners / Shiner | Mazoola / Mazooma | Kopecks
+6 Ooftish | Oof :: Victorian slang for cash, from the Yiddish for 'on the table', where money was laid down. By the 1880s it had shrunk to plain 'oof'.
+4+ Pelf | Mammon | Blunt | Rivets | Dust / Gold dust | Shiners / Shiner | Mazoola / Mazooma | Kopecks
 4+ Rand | Shrapnel coins / Loose change / Change / Coppers / Copper / Silver / Small coins | Pennies / Penny / Cents | Nickel / Nickels / Dime / Dimes / Quarter / Quarters | Two cents
 4~ Bling bling :: More jewellery than cash. The deep accepts the sparkle.
 4~ Spare change :: Change, really. The deep lets it jingle.
